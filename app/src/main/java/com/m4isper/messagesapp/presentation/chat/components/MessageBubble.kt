@@ -1,5 +1,6 @@
 package com.m4isper.messagesapp.presentation.chat.components
 
+import androidx.annotation.StringRes
 import androidx.compose.foundation.combinedClickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -17,6 +18,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.ContentCopy
 import androidx.compose.material.icons.filled.Delete
+import androidx.compose.material.icons.filled.DoneAll
 import androidx.compose.material.icons.filled.ErrorOutline
 import androidx.compose.material.icons.filled.Image
 import androidx.compose.material.icons.outlined.Schedule
@@ -35,11 +37,13 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.m4isper.messagesapp.R
+import com.m4isper.messagesapp.domain.model.DeliveryState
 import com.m4isper.messagesapp.domain.model.Message
 import com.m4isper.messagesapp.domain.model.MessageStatus
 import com.m4isper.messagesapp.presentation.common.format.formatMessageTime
@@ -245,17 +249,18 @@ private fun BubbleMeta(
 ) {
     val spacing = LocalSpacing.current
     val failed = message.status == MessageStatus.FAILED
+    val notDelivered =
+        message.isOutgoing && message.status == MessageStatus.SENT && message.delivery == DeliveryState.FAILED
     Row(
         modifier = Modifier.fillMaxWidth(),
         horizontalArrangement = Arrangement.End,
         verticalAlignment = Alignment.CenterVertically,
     ) {
         if (message.isOutgoing && failed) {
-            Text(
-                text = stringResource(R.string.chat_status_failed),
-                style = MaterialTheme.typography.labelSmall,
-                color = MaterialTheme.colorScheme.error,
-            )
+            MetaStatusText(text = stringResource(R.string.chat_status_failed))
+            Spacer(modifier = Modifier.width(spacing.xs))
+        } else if (notDelivered) {
+            MetaStatusText(text = stringResource(R.string.chat_status_not_delivered))
             Spacer(modifier = Modifier.width(spacing.xs))
         }
         Text(
@@ -267,42 +272,59 @@ private fun BubbleMeta(
             Spacer(modifier = Modifier.width(spacing.xs))
             OutgoingStatusIcon(
                 status = message.status,
-                tint = if (failed) MaterialTheme.colorScheme.error else metaColor,
+                delivery = message.delivery,
+                tint = if (failed || notDelivered) MaterialTheme.colorScheme.error else metaColor,
             )
         }
     }
 }
 
 @Composable
+private fun MetaStatusText(text: String) {
+    Text(
+        text = text,
+        style = MaterialTheme.typography.labelSmall,
+        color = MaterialTheme.colorScheme.error,
+    )
+}
+
+@Composable
 private fun OutgoingStatusIcon(
     status: MessageStatus,
+    delivery: DeliveryState?,
     tint: Color,
 ) {
-    when (status) {
-        MessageStatus.SENDING ->
-            Icon(
-                imageVector = Icons.Outlined.Schedule,
-                contentDescription = stringResource(R.string.chat_status_sending),
-                tint = tint,
-                modifier = Modifier.size(STATUS_ICON_SIZE),
-            )
-        MessageStatus.SENT ->
-            Icon(
-                imageVector = Icons.Filled.Check,
-                contentDescription = stringResource(R.string.chat_status_sent),
-                tint = tint,
-                modifier = Modifier.size(STATUS_ICON_SIZE),
-            )
-        MessageStatus.FAILED ->
-            Icon(
-                imageVector = Icons.Filled.ErrorOutline,
-                contentDescription = stringResource(R.string.chat_status_failed),
-                tint = tint,
-                modifier = Modifier.size(STATUS_ICON_SIZE),
-            )
-        else -> Unit
-    }
+    val icon = statusIconOf(status, delivery) ?: return
+    Icon(
+        imageVector = icon.image,
+        contentDescription = stringResource(icon.description),
+        tint = tint,
+        modifier = Modifier.size(STATUS_ICON_SIZE),
+    )
 }
+
+private data class StatusIcon(
+    val image: ImageVector,
+    @StringRes val description: Int,
+)
+
+private fun statusIconOf(
+    status: MessageStatus,
+    delivery: DeliveryState?,
+): StatusIcon? =
+    when {
+        status == MessageStatus.SENDING ->
+            StatusIcon(Icons.Outlined.Schedule, R.string.chat_status_sending)
+        status == MessageStatus.SENT && delivery == DeliveryState.DELIVERED ->
+            StatusIcon(Icons.Filled.DoneAll, R.string.chat_status_delivered)
+        status == MessageStatus.SENT && delivery == DeliveryState.FAILED ->
+            StatusIcon(Icons.Filled.ErrorOutline, R.string.chat_status_not_delivered)
+        status == MessageStatus.SENT ->
+            StatusIcon(Icons.Filled.Check, R.string.chat_status_sent)
+        status == MessageStatus.FAILED ->
+            StatusIcon(Icons.Filled.ErrorOutline, R.string.chat_status_failed)
+        else -> null
+    }
 
 private val BUBBLE_RADIUS = 16.dp
 private val BUBBLE_TAIL_RADIUS = 4.dp

@@ -18,7 +18,8 @@ import dev.zacsweers.metrox.viewmodel.ViewModelGraph
 interface AppGraph :
     ViewModelGraph,
     UseCaseProviders,
-    ModerationUseCaseProviders {
+    ModerationUseCaseProviders,
+    SimUseCaseProviders {
     /** Точки входа Android: приёмник входящих SMS сохраняет их в провайдер. */
     val incomingSmsHandler: IncomingSmsHandler
 

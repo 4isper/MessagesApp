@@ -17,15 +17,21 @@ class RetryMessageUseCaseTest {
         private val result: SendMessageResult = SendMessageResult.Queued(threadId = 1L),
     ) : MessageSender {
         var resent: Message? = null
+        var resentSubscriptionId: Int? = null
 
         override suspend fun send(
             threadId: Long?,
             address: String,
             body: String,
+            subscriptionId: Int?,
         ): SendMessageResult = result
 
-        override suspend fun resend(message: Message): SendMessageResult {
+        override suspend fun resend(
+            message: Message,
+            subscriptionId: Int?,
+        ): SendMessageResult {
             resent = message
+            resentSubscriptionId = subscriptionId
             return result
         }
     }
@@ -54,6 +60,14 @@ class RetryMessageUseCaseTest {
             val result = RetryMessageUseCase(sender)(message())
             assertEquals(SendMessageResult.Queued(threadId = 1L), result)
             assertEquals(10L, sender.resent?.id)
+        }
+
+    @Test
+    fun `retry passes chosen sim to the sender`() =
+        runTest {
+            val sender = RecordingSender()
+            RetryMessageUseCase(sender)(message(), subscriptionId = 3)
+            assertEquals(3, sender.resentSubscriptionId)
         }
 
     @Test

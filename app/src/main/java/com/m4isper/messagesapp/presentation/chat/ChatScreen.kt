@@ -4,6 +4,7 @@ import android.content.ClipData
 import android.content.ClipboardManager
 import android.os.Build
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -48,8 +49,10 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.domain.model.Message
 import com.m4isper.messagesapp.domain.model.SendFailureReason
+import com.m4isper.messagesapp.domain.model.SimInfo
 import com.m4isper.messagesapp.presentation.chat.components.MessageBubble
 import com.m4isper.messagesapp.presentation.chat.components.MessageComposer
+import com.m4isper.messagesapp.presentation.chat.components.SimSelector
 import com.m4isper.messagesapp.presentation.common.Loadable
 import com.m4isper.messagesapp.presentation.common.contacts.addContact
 import com.m4isper.messagesapp.presentation.common.contacts.dialNumber
@@ -138,11 +141,14 @@ fun ChatScreen(
             )
         },
         bottomBar = {
-            MessageComposer(
+            ChatBottomBar(
                 draft = uiState.draft,
                 onDraftChange = viewModel::onDraftChange,
                 onSend = viewModel::send,
                 sending = uiState.isSending,
+                sims = uiState.sims,
+                selectedSimId = uiState.selectedSimId,
+                onSelectSim = viewModel::chooseSim,
             )
         },
         snackbarHost = { SnackbarHost(snackbarHostState) },
@@ -193,6 +199,34 @@ fun ChatScreen(
                 viewModel.deleteMessage(message)
             },
             onDismiss = { pendingDelete = null },
+        )
+    }
+}
+
+@Composable
+private fun ChatBottomBar(
+    draft: String,
+    onDraftChange: (String) -> Unit,
+    onSend: () -> Unit,
+    sending: Boolean,
+    sims: List<SimInfo>,
+    selectedSimId: Int?,
+    onSelectSim: (Int?) -> Unit,
+) {
+    Column {
+        // Чип выбора SIM имеет смысл только при нескольких активных картах.
+        if (sims.size > 1) {
+            SimSelector(
+                sims = sims,
+                selectedSimId = selectedSimId,
+                onSelect = onSelectSim,
+            )
+        }
+        MessageComposer(
+            draft = draft,
+            onDraftChange = onDraftChange,
+            onSend = onSend,
+            sending = sending,
         )
     }
 }

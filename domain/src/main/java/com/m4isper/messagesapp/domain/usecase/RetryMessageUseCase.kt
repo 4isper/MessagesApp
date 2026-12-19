@@ -11,7 +11,10 @@ import com.m4isper.messagesapp.domain.repository.MessageSender
 class RetryMessageUseCase(
     private val sender: MessageSender,
 ) {
-    suspend operator fun invoke(message: Message): SendMessageResult {
+    suspend operator fun invoke(
+        message: Message,
+        subscriptionId: Int? = null,
+    ): SendMessageResult {
         val reason =
             when {
                 message.isMms || message.direction != MessageDirection.OUTGOING -> SendFailureReason.FAILED
@@ -19,6 +22,10 @@ class RetryMessageUseCase(
                 message.address.isBlank() -> SendFailureReason.NO_RECIPIENT
                 else -> null
             }
-        return if (reason == null) sender.resend(message) else SendMessageResult.Rejected(reason)
+        return if (reason == null) {
+            sender.resend(message, subscriptionId)
+        } else {
+            SendMessageResult.Rejected(reason)
+        }
     }
 }

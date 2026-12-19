@@ -22,6 +22,12 @@ enum class MessageStatus {
     FAILED,
 }
 
+/** Отчёт о доставке исходящего SMS: приходит отдельно от статуса отправки. */
+enum class DeliveryState {
+    DELIVERED,
+    FAILED,
+}
+
 /** Одно сообщение в переписке: SMS или MMS. */
 data class Message(
     val id: Long,
@@ -34,6 +40,8 @@ data class Message(
     val isRead: Boolean,
     val isMms: Boolean = false,
     val subscriptionId: Int? = null,
+    /** Известный отчёт о доставке; `null`, пока отчёт не пришёл или не запрашивался. */
+    val delivery: DeliveryState? = null,
 ) {
     /** Ключ для списка: id SMS и MMS живут в разных таблицах провайдера. */
     val stableKey: String

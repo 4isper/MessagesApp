@@ -5,6 +5,7 @@ import android.content.ContentUris
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
+import android.os.Build
 import android.telephony.SmsManager
 import android.util.Log
 import com.m4isper.messagesapp.domain.model.Message
@@ -21,8 +22,9 @@ import kotlinx.coroutines.withContext
 
 /**
  * Отправка SMS: сообщение сначала ложится в outbox провайдера (чтобы сразу
- * появиться в переписке со статусом «отправляется»), затем уходит в SmsManager.
- * Итог приходит в [SmsSentReceiver], который обновляет строку провайдера.
+ * появиться в переписке со статусом «отправляется»), затем уходит в SmsManager
+ * выбранной SIM. Итог отправки приходит в [SmsSentReceiver], отчёт о доставке —
+ * в [SmsDeliveredReceiver].
  */
 @Inject
 @SingleIn(AppScope::class)
@@ -30,11 +32,13 @@ import kotlinx.coroutines.withContext
 class SmsSenderDataSource(
     private val context: Context,
     private val writer: SmsWriterDataSource,
+    private val deliveryStore: SharedPrefsDeliveryStore,
 ) : MessageSender {
     override suspend fun send(
         threadId: Long?,
         address: String,
         body: String,
+        subscriptionId: Int?,
     ): SendMessageResult =
         withContext(Dispatchers.IO) {
             val outbox =
@@ -47,10 +51,13 @@ class SmsSenderDataSource(
                     Log.e(TAG, "SMS provider returned no outbox row", e)
                     return@withContext SendMessageResult.Rejected(SendFailureReason.FAILED)
                 }
-            dispatch(outbox, address, body)
+            dispatch(outbox, address, body, subscriptionId)
         }
 
-    override suspend fun resend(message: Message): SendMessageResult =
+    override suspend fun resend(
+        message: Message,
+        subscriptionId: Int?,
+    ): SendMessageResult =
         withContext(Dispatchers.IO) {
             val uri =
                 try {
@@ -66,6 +73,7 @@ class SmsSenderDataSource(
                 outbox = InsertedMessage(messageUri = uri, threadId = message.threadId),
                 address = message.address,
                 body = message.body,
+                subscriptionId = subscriptionId,
             )
         }
 
@@ -73,19 +81,26 @@ class SmsSenderDataSource(
         outbox: InsertedMessage,
         address: String,
         body: String,
+        subscriptionId: Int?,
     ): SendMessageResult =
         try {
-            val smsManager =
-                context.getSystemService(SmsManager::class.java)
-                    ?: throw IllegalStateException("SmsManager is unavailable")
+            val smsManager = smsManagerFor(subscriptionId)
+            val messageId = ContentUris.parseId(outbox.messageUri)
+            // Повторная отправка могла унаследовать старый отчёт — начинаем заново.
+            deliveryStore.clear(messageId)
             val parts = smsManager.divideMessage(body)
             val sentIntent = sentIntentFor(outbox.messageUri)
+            val deliveryIntent = deliveryIntentFor(messageId)
             if (parts.size <= 1) {
-                smsManager.sendTextMessage(address, null, body, sentIntent, null)
+                smsManager.sendTextMessage(address, null, body, sentIntent, deliveryIntent)
             } else {
                 val sentIntents = ArrayList<PendingIntent>(parts.size)
-                repeat(parts.size) { sentIntents.add(sentIntent) }
-                smsManager.sendMultipartTextMessage(address, null, parts, sentIntents, null)
+                val deliveryIntents = ArrayList<PendingIntent>(parts.size)
+                repeat(parts.size) {
+                    sentIntents.add(sentIntent)
+                    deliveryIntents.add(deliveryIntent)
+                }
+                smsManager.sendMultipartTextMessage(address, null, parts, sentIntents, deliveryIntents)
             }
             SendMessageResult.Queued(threadId = outbox.threadId)
         } catch (e: SecurityException) {
@@ -101,6 +116,19 @@ class SmsSenderDataSource(
             markFailed(outbox)
             SendMessageResult.Rejected(SendFailureReason.FAILED)
         }
+
+    private fun smsManagerFor(subscriptionId: Int?): SmsManager {
+        val base =
+            context.getSystemService(SmsManager::class.java)
+                ?: throw IllegalStateException("SmsManager is unavailable")
+        if (subscriptionId == null) return base
+        return if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
+            base.createForSubscriptionId(subscriptionId)
+        } else {
+            @Suppress("DEPRECATION")
+            SmsManager.getSmsManagerForSubscriptionId(subscriptionId)
+        }
+    }
 
     private fun markFailed(outbox: InsertedMessage) {
         try {
@@ -124,7 +152,22 @@ class SmsSenderDataSource(
         )
     }
 
+    private fun deliveryIntentFor(messageId: Long): PendingIntent {
+        val requestCode = messageId.toInt() + DELIVERY_REQUEST_OFFSET
+        val intent =
+            Intent(context, SmsDeliveredReceiver::class.java)
+                .setAction(SmsDeliveredReceiver.ACTION_SMS_DELIVERED)
+                .putExtra(SmsDeliveredReceiver.EXTRA_MESSAGE_ID, messageId.toString())
+        return PendingIntent.getBroadcast(
+            context,
+            requestCode,
+            intent,
+            PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE,
+        )
+    }
+
     private companion object {
         const val TAG = "SmsSenderDataSource"
+        const val DELIVERY_REQUEST_OFFSET = 100_000
     }
 }

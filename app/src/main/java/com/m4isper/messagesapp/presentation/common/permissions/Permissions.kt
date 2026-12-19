@@ -24,12 +24,17 @@ val coreSmsPermissions: List<String> =
 
 fun hasCoreSmsPermissions(context: Context): Boolean = coreSmsPermissions.all { hasPermission(context, it) }
 
-/** Полный набор разрешений первого запуска: SMS, MMS, контакты и уведомления. */
+/**
+ * Полный набор разрешений первого запуска: SMS, MMS, контакты, телефон (список
+ * SIM для выбора карты) и уведомления. Отказ от контактов или телефона не
+ * блокирует приложение: имена не подставляются, отправка идёт через SIM по умолчанию.
+ */
 fun smsPermissionsToRequest(): Array<String> =
     buildList {
         addAll(coreSmsPermissions)
         add(Manifest.permission.RECEIVE_MMS)
         add(Manifest.permission.READ_CONTACTS)
+        add(Manifest.permission.READ_PHONE_STATE)
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
             add(Manifest.permission.POST_NOTIFICATIONS)
         }

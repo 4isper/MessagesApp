@@ -14,7 +14,7 @@
     <string name="retry">Повторить</string>
 
     <string name="permission_title">Нужен доступ к SMS</string>
-    <string name="permission_rationale">Чтобы читать и отправлять сообщения, разрешите доступ к SMS, контактам и уведомлениям</string>
+    <string name="permission_rationale">Чтобы читать и отправлять сообщения, разрешите доступ к SMS, контактам, телефону и уведомлениям</string>
     <string name="permission_allow">Разрешить</string>
     <string name="permission_open_settings">Открыть настройки</string>
 
@@ -29,7 +29,13 @@
     <string name="chat_mms_placeholder">Медиа-сообщение (MMS)</string>
     <string name="chat_status_sending">Отправляется</string>
     <string name="chat_status_sent">Отправлено</string>
+    <string name="chat_status_delivered">Доставлено</string>
+    <string name="chat_status_not_delivered">Не доставлено</string>
     <string name="chat_status_failed">Не отправлено</string>
+    <string name="chat_sim_choose_title">С какой SIM отправлять</string>
+    <string name="chat_sim_default">SIM по умолчанию</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_sim_done">Готово</string>
     <string name="chat_send_failed_not_default">Назначьте «Сообщения» SMS-приложением по умолчанию, чтобы отправлять</string>
     <string name="chat_send_failed_permission">Разрешите доступ к SMS, чтобы отправлять сообщения</string>
     <string name="chat_send_failed_generic">Не удалось отправить сообщение</string>

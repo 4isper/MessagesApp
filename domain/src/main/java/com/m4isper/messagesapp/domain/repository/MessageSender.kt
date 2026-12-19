@@ -8,13 +8,18 @@ interface MessageSender {
     /**
      * Ставит сообщение в очередь отправки. [threadId] равен `null` для нового
      * диалога: тогда ветку создаёт провайдер по номеру получателя.
+     * [subscriptionId] — выбранная SIM, `null` — SIM по умолчанию.
      */
     suspend fun send(
         threadId: Long?,
         address: String,
         body: String,
+        subscriptionId: Int? = null,
     ): SendMessageResult
 
     /** Повторяет отправку ранее неотправленного сообщения, не создавая дубль в переписке. */
-    suspend fun resend(message: Message): SendMessageResult
+    suspend fun resend(
+        message: Message,
+        subscriptionId: Int? = null,
+    ): SendMessageResult
 }

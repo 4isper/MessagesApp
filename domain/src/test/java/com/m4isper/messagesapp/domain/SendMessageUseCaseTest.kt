@@ -14,17 +14,23 @@ class SendMessageUseCaseTest {
         private val result: SendMessageResult = SendMessageResult.Queued(threadId = 7L),
     ) : MessageSender {
         var lastCall: Triple<Long?, String, String>? = null
+        var lastSubscriptionId: Int? = null
 
         override suspend fun send(
             threadId: Long?,
             address: String,
             body: String,
+            subscriptionId: Int?,
         ): SendMessageResult {
             lastCall = Triple(threadId, address, body)
+            lastSubscriptionId = subscriptionId
             return result
         }
 
-        override suspend fun resend(message: Message): SendMessageResult = result
+        override suspend fun resend(
+            message: Message,
+            subscriptionId: Int?,
+        ): SendMessageResult = result
     }
 
     @Test
@@ -61,6 +67,14 @@ class SendMessageUseCaseTest {
             val result = SendMessageUseCase(sender)(threadId = null, address = "+79990001122", body = "Привет")
             assertEquals(SendMessageResult.Queued(threadId = 42L), result)
             assertEquals(null, sender.lastCall?.first)
+        }
+
+    @Test
+    fun `chosen sim is passed to the sender`() =
+        runTest {
+            val sender = RecordingSender()
+            SendMessageUseCase(sender)(threadId = 1L, address = "+79990001122", body = "Привет", subscriptionId = 2)
+            assertEquals(2, sender.lastSubscriptionId)
         }
 
     @Test
