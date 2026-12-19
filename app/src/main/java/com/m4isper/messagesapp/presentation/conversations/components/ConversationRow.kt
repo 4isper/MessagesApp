@@ -21,7 +21,12 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Archive
 import androidx.compose.material.icons.filled.Block
 import androidx.compose.material.icons.filled.Delete
+import androidx.compose.material.icons.filled.MarkChatRead
+import androidx.compose.material.icons.filled.MarkChatUnread
 import androidx.compose.material.icons.filled.MoreVert
+import androidx.compose.material.icons.filled.Notifications
+import androidx.compose.material.icons.filled.NotificationsOff
+import androidx.compose.material.icons.filled.PushPin
 import androidx.compose.material.icons.filled.Unarchive
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
@@ -38,6 +43,7 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
@@ -60,6 +66,7 @@ import com.m4isper.messagesapp.ui.components.AppMenuState
 import com.m4isper.messagesapp.ui.components.ConversationAvatar
 import com.m4isper.messagesapp.ui.components.HapticImpact
 import com.m4isper.messagesapp.ui.components.LocalSwipeActions
+import com.m4isper.messagesapp.ui.components.SwipeAvailability
 import com.m4isper.messagesapp.ui.components.accentColor
 import com.m4isper.messagesapp.ui.components.availableWith
 import com.m4isper.messagesapp.ui.components.icon
@@ -90,28 +97,27 @@ fun ConversationRow(
     onBlock: (() -> Unit)? = null,
     onDeleteSwipe: () -> Unit = onDelete,
     onMarkRead: (() -> Unit)? = null,
+    onMarkUnread: (() -> Unit)? = null,
+    onTogglePin: (() -> Unit)? = null,
+    onToggleMute: (() -> Unit)? = null,
 ) {
     val spacing = LocalSpacing.current
     val context = LocalContext.current
     val swipe = LocalSwipeActions.current
     // Направление живёт, только если выбранное действие применимо к диалогу:
-    // «Прочитано» у уже прочитанного и блокировка в архиве направление выключают.
-    val startAction =
-        swipe.start.availableWith(
+    // «Прочитано» у прочитанного, «Непрочитано» у непрочитанного,
+    // блокировка в архиве направление выключают.
+    val availability =
+        SwipeAvailability(
             isArchived = isArchived,
             canArchive = onToggleArchive != null,
             canDelete = true,
             canBlock = onBlock != null,
             canMarkRead = onMarkRead != null && conversation.hasUnread,
+            canMarkUnread = onMarkUnread != null && !conversation.hasUnread,
         )
-    val endAction =
-        swipe.end.availableWith(
-            isArchived = isArchived,
-            canArchive = onToggleArchive != null,
-            canDelete = true,
-            canBlock = onBlock != null,
-            canMarkRead = onMarkRead != null && conversation.hasUnread,
-        )
+    val startAction = swipe.start.availableWith(availability)
+    val endAction = swipe.end.availableWith(availability)
     // Отступ строки снаружи свайпа: панель действия живёт в границах карточки, а не экрана.
     val rowModifier = modifier.fillMaxWidth().padding(horizontal = spacing.m, vertical = spacing.xs)
 
@@ -123,6 +129,10 @@ fun ConversationRow(
             onDelete = onDelete,
             onToggleArchive = onToggleArchive,
             onBlock = onBlock,
+            onMarkRead = onMarkRead,
+            onMarkUnread = onMarkUnread,
+            onTogglePin = onTogglePin,
+            onToggleMute = onToggleMute,
             modifier = rowModifier,
         )
         return
@@ -140,6 +150,7 @@ fun ConversationRow(
                 onDelete = onDeleteSwipe,
                 onBlock = onBlock,
                 onMarkRead = onMarkRead,
+                onMarkUnread = onMarkUnread,
             )
         },
         modifier = rowModifier,
@@ -151,6 +162,10 @@ fun ConversationRow(
             onDelete = onDelete,
             onToggleArchive = onToggleArchive,
             onBlock = onBlock,
+            onMarkRead = onMarkRead,
+            onMarkUnread = onMarkUnread,
+            onTogglePin = onTogglePin,
+            onToggleMute = onToggleMute,
             modifier = Modifier.fillMaxWidth(),
         )
     }
@@ -212,6 +227,7 @@ private fun performSwipeAction(
     onDelete: () -> Unit,
     onBlock: (() -> Unit)?,
     onMarkRead: (() -> Unit)?,
+    onMarkUnread: (() -> Unit)?,
 ) {
     when (action) {
         SwipeAction.ARCHIVE -> {
@@ -229,6 +245,10 @@ private fun performSwipeAction(
         SwipeAction.MARK_READ -> {
             performHapticFeedback(context, HapticImpact.Light)
             onMarkRead?.invoke()
+        }
+        SwipeAction.MARK_UNREAD -> {
+            performHapticFeedback(context, HapticImpact.Light)
+            onMarkUnread?.invoke()
         }
         SwipeAction.NONE -> Unit
     }
@@ -271,6 +291,10 @@ private fun ConversationCardSurface(
     onDelete: () -> Unit,
     onToggleArchive: (() -> Unit)?,
     onBlock: (() -> Unit)?,
+    onMarkRead: (() -> Unit)?,
+    onMarkUnread: (() -> Unit)?,
+    onTogglePin: (() -> Unit)?,
+    onToggleMute: (() -> Unit)?,
     modifier: Modifier = Modifier,
 ) {
     val spacing = LocalSpacing.current
@@ -338,6 +362,7 @@ private fun ConversationCardSurface(
                         overflow = TextOverflow.Ellipsis,
                         modifier = Modifier.weight(1f),
                     )
+                    RowFlagIcons(pinned = conversation.pinned, muted = conversation.muted)
                     Spacer(modifier = Modifier.width(spacing.s))
                     Text(
                         text = timeText,
@@ -375,8 +400,15 @@ private fun ConversationCardSurface(
                 menu = menu,
                 threadId = conversation.threadId,
                 isArchived = isArchived,
+                hasUnread = conversation.hasUnread,
+                pinned = conversation.pinned,
+                muted = conversation.muted,
                 onToggleArchive = onToggleArchive,
                 onBlock = onBlock,
+                onMarkRead = onMarkRead,
+                onMarkUnread = onMarkUnread,
+                onTogglePin = onTogglePin,
+                onToggleMute = onToggleMute,
                 onDelete = onDelete,
             )
         }
@@ -384,16 +416,66 @@ private fun ConversationCardSurface(
 }
 
 @Composable
+private fun RowFlagIcons(
+    pinned: Boolean,
+    muted: Boolean,
+) {
+    val spacing = LocalSpacing.current
+    if (pinned) {
+        Spacer(modifier = Modifier.width(spacing.xs))
+        BrandIcon(
+            imageVector = Icons.Filled.PushPin,
+            contentDescription = stringResource(R.string.conversation_pinned_a11y),
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+            modifier = Modifier.size(ROW_FLAG_ICON_SIZE),
+        )
+    }
+    if (muted) {
+        Spacer(modifier = Modifier.width(spacing.xs))
+        BrandIcon(
+            imageVector = Icons.Filled.NotificationsOff,
+            contentDescription = stringResource(R.string.conversation_muted_a11y),
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+            modifier = Modifier.size(ROW_FLAG_ICON_SIZE),
+        )
+    }
+}
+
+@Composable
+private fun RowMenuAction(
+    text: String,
+    icon: ImageVector,
+    onClick: () -> Unit,
+) {
+    AppMenuItem(text = text, onClick = onClick, icon = icon)
+}
+
+@Composable
 private fun ConversationRowMenu(
     menu: AppMenuState,
     threadId: Long,
     isArchived: Boolean,
+    hasUnread: Boolean,
+    pinned: Boolean,
+    muted: Boolean,
     onToggleArchive: (() -> Unit)?,
     onBlock: (() -> Unit)?,
+    onMarkRead: (() -> Unit)?,
+    onMarkUnread: (() -> Unit)?,
+    onTogglePin: (() -> Unit)?,
+    onToggleMute: (() -> Unit)?,
     onDelete: () -> Unit,
 ) {
     val spacing = LocalSpacing.current
     val context = LocalContext.current
+    val archiveAction: (() -> Unit)? =
+        onToggleArchive?.let { action ->
+            {
+                menu.close()
+                performHapticFeedback(context, HapticImpact.Light)
+                action()
+            }
+        }
     Box {
         IconButton(
             onClick = menu::open,
@@ -413,29 +495,50 @@ private fun ConversationRowMenu(
             expanded = menu.expanded,
             onDismissRequest = menu::close,
         ) {
-            if (onToggleArchive != null) {
-                val labelId =
-                    if (isArchived) R.string.conversations_menu_unarchive else R.string.conversations_menu_archive
-                AppMenuItem(
-                    text = stringResource(labelId),
-                    onClick = {
-                        menu.close()
-                        performHapticFeedback(context, HapticImpact.Light)
-                        onToggleArchive()
+            ConversationPinMuteItems(
+                pinned = pinned,
+                muted = muted,
+                onTogglePin =
+                    onTogglePin?.let { action ->
+                        {
+                            menu.close()
+                            action()
+                        }
                     },
-                    icon = if (isArchived) Icons.Filled.Unarchive else Icons.Filled.Archive,
-                )
-            }
-            if (onBlock != null) {
-                AppMenuItem(
-                    text = stringResource(R.string.conversations_menu_block),
-                    onClick = {
-                        menu.close()
-                        onBlock()
+                onToggleMute =
+                    onToggleMute?.let { action ->
+                        {
+                            menu.close()
+                            action()
+                        }
                     },
-                    icon = Icons.Filled.Block,
-                )
-            }
+            )
+            ConversationOrganizeItems(
+                isArchived = isArchived,
+                hasUnread = hasUnread,
+                onToggleArchive = archiveAction,
+                onMarkRead =
+                    onMarkRead?.let { action ->
+                        {
+                            menu.close()
+                            action()
+                        }
+                    },
+                onMarkUnread =
+                    onMarkUnread?.let { action ->
+                        {
+                            menu.close()
+                            action()
+                        }
+                    },
+                onBlock =
+                    onBlock?.let { action ->
+                        {
+                            menu.close()
+                            action()
+                        }
+                    },
+            )
             AppMenuDivider()
             AppMenuItem(
                 text = stringResource(R.string.conversations_menu_delete),
@@ -447,6 +550,71 @@ private fun ConversationRowMenu(
                 destructive = true,
             )
         }
+    }
+}
+
+@Composable
+private fun ConversationPinMuteItems(
+    pinned: Boolean,
+    muted: Boolean,
+    onTogglePin: (() -> Unit)?,
+    onToggleMute: (() -> Unit)?,
+) {
+    if (onTogglePin != null) {
+        RowMenuAction(
+            text = stringResource(if (pinned) R.string.conversations_menu_unpin else R.string.conversations_menu_pin),
+            icon = Icons.Filled.PushPin,
+            onClick = onTogglePin,
+        )
+    }
+    if (onToggleMute != null) {
+        RowMenuAction(
+            text = stringResource(if (muted) R.string.conversations_menu_unmute else R.string.conversations_menu_mute),
+            icon = if (muted) Icons.Filled.Notifications else Icons.Filled.NotificationsOff,
+            onClick = onToggleMute,
+        )
+    }
+}
+
+@Composable
+private fun ConversationOrganizeItems(
+    isArchived: Boolean,
+    hasUnread: Boolean,
+    onToggleArchive: (() -> Unit)?,
+    onMarkRead: (() -> Unit)?,
+    onMarkUnread: (() -> Unit)?,
+    onBlock: (() -> Unit)?,
+) {
+    if (onToggleArchive != null) {
+        RowMenuAction(
+            text =
+                stringResource(
+                    if (isArchived) R.string.conversations_menu_unarchive else R.string.conversations_menu_archive,
+                ),
+            icon = if (isArchived) Icons.Filled.Unarchive else Icons.Filled.Archive,
+            onClick = onToggleArchive,
+        )
+    }
+    if (onMarkRead != null && hasUnread) {
+        RowMenuAction(
+            text = stringResource(R.string.notification_action_mark_read),
+            icon = Icons.Filled.MarkChatRead,
+            onClick = onMarkRead,
+        )
+    }
+    if (onMarkUnread != null && !hasUnread) {
+        RowMenuAction(
+            text = stringResource(R.string.conversations_menu_mark_unread),
+            icon = Icons.Filled.MarkChatUnread,
+            onClick = onMarkUnread,
+        )
+    }
+    if (onBlock != null) {
+        RowMenuAction(
+            text = stringResource(R.string.conversations_menu_block),
+            icon = Icons.Filled.Block,
+            onClick = onBlock,
+        )
     }
 }
 
@@ -472,6 +640,7 @@ private fun UnreadBadge(count: Int) {
 private const val MAX_BADGE_COUNT = 99
 private const val SWIPE_PANEL_ALPHA = 0.16f
 private val SWIPE_ICON_SIZE = 20.dp
+private val ROW_FLAG_ICON_SIZE = 14.dp
 private val BADGE_MIN_SIZE = 20.dp
 private val BADGE_HORIZONTAL_PADDING = 6.dp
 private val BADGE_VERTICAL_PADDING = 2.dp

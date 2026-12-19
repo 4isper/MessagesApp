@@ -1,6 +1,8 @@
 package com.m4isper.messagesapp.domain.repository
 
+import com.m4isper.messagesapp.domain.model.BackupMessage
 import com.m4isper.messagesapp.domain.model.ConversationSummary
+import com.m4isper.messagesapp.domain.model.SearchMessageHit
 import kotlinx.coroutines.flow.Flow
 
 interface ConversationRepository {
@@ -10,6 +12,22 @@ interface ConversationRepository {
     /** Помечает все сообщения диалога прочитанными. */
     suspend fun markRead(threadId: Long)
 
+    /** Возвращает непрочитанность диалогу: последнее сообщение становится непрочитанным. */
+    suspend fun markUnread(threadId: Long)
+
+    /** Ищет сообщения по тексту во всех ветках, новые сверху. */
+    suspend fun searchMessages(
+        query: String,
+        limit: Int = DEFAULT_SEARCH_LIMIT,
+    ): List<SearchMessageHit>
+
+    /** Все SMS для локального экспорта в JSON. */
+    suspend fun loadMessagesForBackup(): List<BackupMessage>
+
     /** Удаляет диалог вместе со всеми сообщениями; false, если удалить не позволили права. */
     suspend fun deleteConversation(threadId: Long): Boolean
+
+    companion object {
+        const val DEFAULT_SEARCH_LIMIT = 50
+    }
 }

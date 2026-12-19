@@ -1,0 +1,10 @@
+package com.m4isper.messagesapp.domain.model
+
+/** Плоская запись SMS для локального экспорта в JSON (без сети и облака). */
+data class BackupMessage(
+    val address: String,
+    val body: String,
+    val timestampMillis: Long,
+    val outgoing: Boolean,
+    val read: Boolean,
+)

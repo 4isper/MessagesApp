@@ -1,0 +1,58 @@
+package com.m4isper.messagesapp.presentation.incoming
+
+import android.content.BroadcastReceiver
+import android.content.Context
+import android.content.Intent
+import android.util.Log
+import com.m4isper.messagesapp.MessagesApplication
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.launch
+
+/**
+ * Напоминание о непрочитанном: через несколько минут после входящего, если чат
+ * так и не открыли и в ветке остались непрочитанные, уведомление обновляется
+ * ещё раз (и планирует следующее напоминание). Беззвучные диалоги не будим.
+ */
+class UnreadReminderReceiver : BroadcastReceiver() {
+    @Suppress("TooGenericExceptionCaught") // Фоновое напоминание не должно ронять процесс.
+    override fun onReceive(
+        context: Context,
+        intent: Intent,
+    ) {
+        val application = context.applicationContext as? MessagesApplication ?: return
+        val threadId = intent.getLongExtra(IncomingSmsNotifier.EXTRA_THREAD_ID, -1L).takeIf { it > 0 } ?: return
+        val address = intent.getStringExtra(IncomingSmsNotifier.EXTRA_ADDRESS).orEmpty()
+        val pendingResult = goAsync()
+        CoroutineScope(SupervisorJob() + Dispatchers.IO).launch {
+            try {
+                val graph = application.appGraph
+                if (VisibleChat.threadId == threadId) return@launch
+                if (!graph.observeSettings().first().notificationsEnabled) return@launch
+                if (graph.observeConversationFlags().first().isMuted(threadId)) return@launch
+                val history = graph.observeMessages(threadId).first()
+                val hasUnread = history.any { message -> !message.isOutgoing && !message.isRead }
+                if (!hasUnread) return@launch
+                val participant = graph.contactsLookup.lookup(address)
+                IncomingSmsNotifier.notifyIncoming(
+                    context = application,
+                    threadId = threadId,
+                    address = address,
+                    contactId = participant.contactId,
+                    title = participant.label,
+                    history = history,
+                )
+            } catch (e: Exception) {
+                Log.e(TAG, "Unread reminder failed", e)
+            } finally {
+                pendingResult.finish()
+            }
+        }
+    }
+
+    private companion object {
+        const val TAG = "UnreadReminder"
+    }
+}

@@ -9,9 +9,12 @@ import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.domain.usecase.BlockConversationUseCase
 import com.m4isper.messagesapp.domain.usecase.DeleteConversationUseCase
 import com.m4isper.messagesapp.domain.usecase.MarkConversationReadUseCase
+import com.m4isper.messagesapp.domain.usecase.MarkConversationUnreadUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveDraftsUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationArchivedUseCase
+import com.m4isper.messagesapp.domain.usecase.SetConversationMutedUseCase
+import com.m4isper.messagesapp.domain.usecase.SetConversationPinnedUseCase
 import com.m4isper.messagesapp.domain.usecase.UnblockAddressUseCase
 import com.m4isper.messagesapp.presentation.common.DeleteWindow
 import com.m4isper.messagesapp.presentation.common.Loadable
@@ -58,6 +61,7 @@ data class ConversationsUiState(
 )
 
 @OptIn(ExperimentalCoroutinesApi::class)
+@Suppress("TooManyFunctions") // Осознанно: у списка диалогов своя функция на каждое действие строки.
 @Inject
 @ViewModelKey
 @ContributesIntoMap(AppScope::class)
@@ -68,6 +72,9 @@ class ConversationsViewModel(
     private val blockConversationUseCase: BlockConversationUseCase,
     private val unblockAddress: UnblockAddressUseCase,
     private val markConversationReadUseCase: MarkConversationReadUseCase,
+    private val markConversationUnreadUseCase: MarkConversationUnreadUseCase,
+    private val setConversationPinned: SetConversationPinnedUseCase,
+    private val setConversationMuted: SetConversationMutedUseCase,
     observeDrafts: ObserveDraftsUseCase,
 ) : ViewModel() {
     private val query = MutableStateFlow("")
@@ -127,6 +134,24 @@ class ConversationsViewModel(
 
     fun onQueryChange(value: String) {
         query.value = value
+    }
+
+    fun togglePinned(
+        threadId: Long,
+        pinned: Boolean,
+    ) {
+        viewModelScope.launch { setConversationPinned(threadId, pinned) }
+    }
+
+    fun toggleMuted(
+        threadId: Long,
+        muted: Boolean,
+    ) {
+        viewModelScope.launch { setConversationMuted(threadId, muted) }
+    }
+
+    fun markConversationUnread(threadId: Long) {
+        viewModelScope.launch { markConversationUnreadUseCase(threadId) }
     }
 
     /** Перечитывает список: после выдачи разрешений или возврата из настроек. */

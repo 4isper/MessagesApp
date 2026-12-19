@@ -1,10 +1,13 @@
 package com.m4isper.messagesapp
 
+import android.content.ClipData
+import android.content.ClipboardManager
 import android.content.Context
 import android.content.Intent
 import android.graphics.Color
 import android.os.Build
 import android.os.Bundle
+import android.widget.Toast
 import androidx.activity.ComponentActivity
 import androidx.activity.SystemBarStyle
 import androidx.activity.compose.setContent
@@ -16,6 +19,7 @@ import androidx.compose.runtime.getValue
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.lifecycleScope
 import com.m4isper.messagesapp.domain.model.AppSettings
+import com.m4isper.messagesapp.presentation.incoming.IncomingSmsNotifier
 import com.m4isper.messagesapp.presentation.intent.StartRequest
 import com.m4isper.messagesapp.presentation.intent.startActionOf
 import com.m4isper.messagesapp.presentation.navigation.MessagesNavHost
@@ -56,7 +60,10 @@ class MainActivity : ComponentActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        if (savedInstanceState == null) publishStartAction(intent)
+        if (savedInstanceState == null) {
+            handleCopyCode(intent)
+            publishStartAction(intent)
+        }
         syncWidgetsAndShortcuts()
         syncLanguageSetting()
         // Превью виджета для списка виджетов: не чаще раза в час, вне критического пути.
@@ -105,7 +112,16 @@ class MainActivity : ComponentActivity() {
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
         setIntent(intent)
+        handleCopyCode(intent)
         publishStartAction(intent)
+    }
+
+    /** Действие «Скопировать код» из уведомления: буфер доступен только активной активити. */
+    private fun handleCopyCode(intent: Intent?) {
+        val code = intent?.getStringExtra(IncomingSmsNotifier.EXTRA_COPY_CODE)?.takeIf { it.isNotBlank() } ?: return
+        intent.removeExtra(IncomingSmsNotifier.EXTRA_COPY_CODE)
+        getSystemService(ClipboardManager::class.java)?.setPrimaryClip(ClipData.newPlainText(null, code))
+        Toast.makeText(this, R.string.chat_copied, Toast.LENGTH_SHORT).show()
     }
 
     /** Виджет и ярлыки следуют за списком диалогов: входящие, прочтение, архив, блокировка, удаление. */

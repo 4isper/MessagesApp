@@ -9,6 +9,7 @@ enum class SwipeAction {
     DELETE,
     BLOCK,
     MARK_READ,
+    MARK_UNREAD,
     NONE,
     ;
 

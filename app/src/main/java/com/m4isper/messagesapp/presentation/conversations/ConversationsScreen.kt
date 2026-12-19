@@ -184,6 +184,12 @@ fun ConversationsScreen(
             IncomingSmsNotifier.cancel(context, conversation.threadId)
             viewModel.markConversationRead(conversation.threadId)
         },
+        onMarkUnreadRequest = { conversation ->
+            IncomingSmsNotifier.cancel(context, conversation.threadId)
+            viewModel.markConversationUnread(conversation.threadId)
+        },
+        onTogglePinRequest = { conversation -> viewModel.togglePinned(conversation.threadId, !conversation.pinned) },
+        onToggleMuteRequest = { conversation -> viewModel.toggleMuted(conversation.threadId, !conversation.muted) },
         onOpenArchive = onOpenArchive,
         onOpenBlocked = onOpenBlocked,
         onOpenSettings = onOpenSettings,
@@ -315,6 +321,9 @@ private fun ConversationsScaffold(
     onArchiveRequest: (ConversationSummary) -> Unit,
     onBlockRequest: (ConversationSummary) -> Unit,
     onMarkReadRequest: (ConversationSummary) -> Unit,
+    onMarkUnreadRequest: (ConversationSummary) -> Unit,
+    onTogglePinRequest: (ConversationSummary) -> Unit,
+    onToggleMuteRequest: (ConversationSummary) -> Unit,
     onOpenArchive: () -> Unit,
     onOpenBlocked: () -> Unit,
     onOpenSettings: () -> Unit,
@@ -416,6 +425,9 @@ private fun ConversationsScaffold(
                                 onToggleArchive = onArchiveRequest,
                                 onBlockRequest = onBlockRequest,
                                 onMarkReadRequest = onMarkReadRequest,
+                                onMarkUnreadRequest = onMarkUnreadRequest,
+                                onTogglePin = onTogglePinRequest,
+                                onToggleMute = onToggleMuteRequest,
                                 bottomPadding = innerPadding.calculateBottomPadding() + spacing.fabClearance,
                             )
                         }

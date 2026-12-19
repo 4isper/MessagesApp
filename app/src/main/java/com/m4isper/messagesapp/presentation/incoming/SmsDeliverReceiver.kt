@@ -81,8 +81,8 @@ class SmsDeliverReceiver : BroadcastReceiver() {
         application: MessagesApplication,
         sms: SavedIncomingSms,
     ) {
-        // Заблокированный номер: сообщение остаётся в провайдере, но не всплывает.
-        if (application.appGraph.isAddressBlocked(sms.address)) return
+        // Заблокированный номер или стоп-слово: сообщение остаётся в провайдере, но не всплывает.
+        if (application.appGraph.isMessageBlocked(sms.address, sms.body)) return
         // Новое входящее возвращает диалог из архива.
         application.appGraph.setConversationArchived(sms.threadId, archived = false)
         // Уведомления можно выключить в настройках приложения.
@@ -104,6 +104,11 @@ class SmsDeliverReceiver : BroadcastReceiver() {
         sms: SavedIncomingSms,
     ) {
         val participant = application.appGraph.contactsLookup.lookup(sms.address)
+        val muted =
+            application.appGraph
+                .observeConversationFlags()
+                .first()
+                .isMuted(sms.threadId)
         IncomingSmsNotifier.notifyIncoming(
             context = application,
             threadId = sms.threadId,
@@ -111,6 +116,7 @@ class SmsDeliverReceiver : BroadcastReceiver() {
             contactId = participant.contactId,
             title = participant.label,
             history = historyOf(application, sms),
+            muted = muted,
         )
     }
 

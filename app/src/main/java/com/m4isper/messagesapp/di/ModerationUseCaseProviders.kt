@@ -4,7 +4,10 @@ import com.m4isper.messagesapp.domain.repository.ArchiveStore
 import com.m4isper.messagesapp.domain.repository.BlockStore
 import com.m4isper.messagesapp.domain.usecase.BlockConversationUseCase
 import com.m4isper.messagesapp.domain.usecase.IsAddressBlockedUseCase
+import com.m4isper.messagesapp.domain.usecase.IsMessageBlockedUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveBlockedAddressesUseCase
+import com.m4isper.messagesapp.domain.usecase.ObserveBlockedKeywordsUseCase
+import com.m4isper.messagesapp.domain.usecase.SetBlockedKeywordsUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationArchivedUseCase
 import com.m4isper.messagesapp.domain.usecase.UnblockAddressUseCase
 import dev.zacsweers.metro.Provides
@@ -28,4 +31,15 @@ interface ModerationUseCaseProviders {
 
     @Provides
     fun provideIsAddressBlockedUseCase(store: BlockStore): IsAddressBlockedUseCase = IsAddressBlockedUseCase(store)
+
+    @Provides
+    fun provideIsMessageBlockedUseCase(store: BlockStore): IsMessageBlockedUseCase = IsMessageBlockedUseCase(store)
+
+    @Provides
+    fun provideObserveBlockedKeywordsUseCase(store: BlockStore): ObserveBlockedKeywordsUseCase =
+        ObserveBlockedKeywordsUseCase(store)
+
+    @Provides
+    fun provideSetBlockedKeywordsUseCase(store: BlockStore): SetBlockedKeywordsUseCase =
+        SetBlockedKeywordsUseCase(store)
 }

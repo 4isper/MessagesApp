@@ -10,6 +10,10 @@ data class ConversationSummary(
     val messageCount: Int,
     /** Сохранённый черновик строки: список показывает его вместо последнего сообщения. */
     val draft: String? = null,
+    /** Диалог закреплён наверху списка. */
+    val pinned: Boolean = false,
+    /** Уведомления этого диалога приходят без звука. */
+    val muted: Boolean = false,
 ) {
     val primary: Participant?
         get() = participants.firstOrNull()

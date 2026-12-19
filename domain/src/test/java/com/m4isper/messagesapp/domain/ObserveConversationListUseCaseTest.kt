@@ -1,9 +1,13 @@
 package com.m4isper.messagesapp.domain
 
+import com.m4isper.messagesapp.domain.model.BackupMessage
+import com.m4isper.messagesapp.domain.model.ConversationFlags
 import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.domain.model.Participant
+import com.m4isper.messagesapp.domain.model.SearchMessageHit
 import com.m4isper.messagesapp.domain.repository.ArchiveStore
 import com.m4isper.messagesapp.domain.repository.BlockStore
+import com.m4isper.messagesapp.domain.repository.ConversationFlagsStore
 import com.m4isper.messagesapp.domain.repository.ConversationRepository
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationArchivedUseCase
@@ -21,6 +25,15 @@ class ObserveConversationListUseCaseTest {
         override fun observeConversations(): Flow<List<ConversationSummary>> = MutableStateFlow(conversations)
 
         override suspend fun markRead(threadId: Long) = Unit
+
+        override suspend fun markUnread(threadId: Long) = Unit
+
+        override suspend fun searchMessages(
+            query: String,
+            limit: Int,
+        ): List<SearchMessageHit> = emptyList()
+
+        override suspend fun loadMessagesForBackup(): List<BackupMessage> = emptyList()
 
         override suspend fun deleteConversation(threadId: Long): Boolean = true
     }
@@ -52,6 +65,44 @@ class ObserveConversationListUseCaseTest {
         }
 
         override suspend fun isBlocked(address: String): Boolean = address in blocked.value
+
+        override fun observeBlockedKeywords(): Flow<Set<String>> = MutableStateFlow(emptySet())
+
+        override suspend fun setBlockedKeywords(keywords: Set<String>) = Unit
+
+        override suspend fun isKeywordBlocked(body: String): Boolean = false
+    }
+
+    private class FakeFlagsStore : ConversationFlagsStore {
+        val flags = MutableStateFlow(ConversationFlags())
+
+        override fun observeFlags(): Flow<ConversationFlags> = flags
+
+        override suspend fun setPinned(
+            threadId: Long,
+            pinned: Boolean,
+        ) {
+            val current = flags.value
+            flags.value =
+                current.copy(
+                    pinnedThreadIds =
+                        if (pinned) {
+                            current.pinnedThreadIds + threadId
+                        } else {
+                            current.pinnedThreadIds -
+                                threadId
+                        },
+                )
+        }
+
+        override suspend fun setMuted(
+            threadId: Long,
+            muted: Boolean,
+        ) {
+            val current = flags.value
+            val next = if (muted) current.mutedThreadIds + threadId else current.mutedThreadIds - threadId
+            flags.value = current.copy(mutedThreadIds = next)
+        }
     }
 
     private val anna = conversation(1L, "+79990001122")
@@ -79,6 +130,7 @@ class ObserveConversationListUseCaseTest {
                     conversations = FakeConversationRepository(listOf(anna, unknown)),
                     archiveStore = archiveStore,
                     blockStore = blockStore,
+                    flagsStore = FakeFlagsStore(),
                 )
 
             assertEquals(listOf(anna, unknown), useCase().first().active)
@@ -92,5 +144,26 @@ class ObserveConversationListUseCaseTest {
             val blocked = useCase().first()
             assertEquals(listOf(unknown), blocked.blocked)
             assertEquals(listOf(anna), blocked.archived)
+        }
+
+    @Test
+    fun `pinned conversation goes first and muted flag reaches the row`() =
+        runTest {
+            val flagsStore = FakeFlagsStore()
+            val useCase =
+                ObserveConversationListUseCase(
+                    conversations = FakeConversationRepository(listOf(anna, unknown)),
+                    archiveStore = FakeArchiveStore(),
+                    blockStore = FakeBlockStore(),
+                    flagsStore = flagsStore,
+                )
+
+            flagsStore.setPinned(threadId = 2L, pinned = true)
+            flagsStore.setMuted(threadId = 1L, muted = true)
+
+            val active = useCase().first().active
+            assertEquals(listOf(2L, 1L), active.map { it.threadId })
+            assertEquals(true, active.first().pinned)
+            assertEquals(true, active.last().muted)
         }
 }

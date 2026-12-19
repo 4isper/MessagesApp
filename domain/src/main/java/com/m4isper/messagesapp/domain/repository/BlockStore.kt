@@ -14,4 +14,11 @@ interface BlockStore {
     suspend fun unblock(address: String)
 
     suspend fun isBlocked(address: String): Boolean
+
+    /** Запрещённые слова: входящее с таким словом в тексте скрывается без уведомления. */
+    fun observeBlockedKeywords(): Flow<Set<String>>
+
+    suspend fun setBlockedKeywords(keywords: Set<String>)
+
+    suspend fun isKeywordBlocked(body: String): Boolean
 }

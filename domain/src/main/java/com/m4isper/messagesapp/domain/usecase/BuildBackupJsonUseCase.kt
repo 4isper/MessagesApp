@@ -1,0 +1,55 @@
+package com.m4isper.messagesapp.domain.usecase
+
+import com.m4isper.messagesapp.domain.model.BackupMessage
+import com.m4isper.messagesapp.domain.repository.ConversationRepository
+
+/** Собирает локальный JSON-бэкап SMS; файл пользователь сохраняет сам через SAF. */
+class BuildBackupJsonUseCase(
+    private val repository: ConversationRepository,
+) {
+    suspend operator fun invoke(): String {
+        val messages = repository.loadMessagesForBackup()
+        return buildBackupJson(messages, System.currentTimeMillis())
+    }
+}
+
+fun buildBackupJson(
+    messages: List<BackupMessage>,
+    exportedAtMillis: Long,
+): String {
+    val items =
+        messages.joinToString(separator = ",") { message ->
+            buildString {
+                append("{\"address\":\"").append(message.address.jsonEscaped()).append("\",")
+                append("\"body\":\"").append(message.body.jsonEscaped()).append("\",")
+                append("\"timestampMillis\":").append(message.timestampMillis).append(",")
+                append("\"outgoing\":").append(message.outgoing).append(",")
+                append("\"read\":").append(message.read)
+                append("}")
+            }
+        }
+    return "{\"version\":1,\"exportedAtMillis\":$exportedAtMillis,\"messages\":[$items]}"
+}
+
+private fun String.jsonEscaped(): String =
+    buildString {
+        for (ch in this@jsonEscaped) {
+            when (ch) {
+                '\\' -> append("\\\\")
+                '"' -> append("\\\"")
+                '\n' -> append("\\n")
+                '\r' -> append("\\r")
+                '\t' -> append("\\t")
+                else ->
+                    if (ch.code < JSON_CONTROL_LIMIT) {
+                        append("\\u").append(ch.code.toString(JSON_HEX_RADIX).padStart(JSON_UNICODE_DIGITS, '0'))
+                    } else {
+                        append(ch)
+                    }
+            }
+        }
+    }
+
+private const val JSON_CONTROL_LIMIT = 32
+private const val JSON_UNICODE_DIGITS = 4
+private const val JSON_HEX_RADIX = 16

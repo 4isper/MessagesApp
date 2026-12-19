@@ -120,6 +120,26 @@ class SmsWriterDataSource(
         return uri
     }
 
+    /**
+     * Возвращает диалогу непрочитанность: последнее сообщение SMS (или MMS,
+     * если SMS в ветке нет) помечается read=0. false — запись не удалась.
+     */
+    fun markThreadUnread(threadId: Long): Boolean {
+        val args = arrayOf(threadId.toString())
+        return try {
+            val target =
+                latestMessageUri(resolver, SmsUris.SMS, args) ?: latestMessageUri(resolver, SmsUris.MMS, args)
+                    ?: return false
+            resolver.update(target, ContentValues().apply { put(SmsColumns.READ, 0) }, null, null) > 0
+        } catch (e: SecurityException) {
+            Log.w(TAG, "Mark thread $threadId unread is not allowed", e)
+            false
+        } catch (e: IllegalArgumentException) {
+            Log.w(TAG, "Mark thread $threadId unread failed", e)
+            false
+        }
+    }
+
     /** Удаляет одно сообщение; false, если провайдер не позволил запись. */
     fun deleteMessage(
         messageId: Long,
@@ -190,3 +210,14 @@ class SmsWriterDataSource(
         const val TAG = "SmsWriterDataSource"
     }
 }
+
+private fun latestMessageUri(
+    resolver: ContentResolver,
+    table: Uri,
+    args: Array<String>,
+): Uri? =
+    resolver
+        .query(table, arrayOf(SmsColumns.ID), "${SmsColumns.THREAD_ID} = ?", args, "${SmsColumns.DATE} DESC")
+        ?.use { cursor ->
+            if (cursor.moveToFirst()) ContentUris.withAppendedId(table, cursor.getLong(0)) else null
+        }

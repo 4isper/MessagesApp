@@ -5,10 +5,13 @@ import android.content.Context
 import com.m4isper.messagesapp.data.contacts.ContactsLookupDataSource
 import com.m4isper.messagesapp.data.sms.IncomingSmsHandler
 import com.m4isper.messagesapp.domain.usecase.IsAddressBlockedUseCase
+import com.m4isper.messagesapp.domain.usecase.IsMessageBlockedUseCase
 import com.m4isper.messagesapp.domain.usecase.MarkConversationReadUseCase
+import com.m4isper.messagesapp.domain.usecase.ObserveConversationFlagsUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveMessagesUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveSettingsUseCase
+import com.m4isper.messagesapp.domain.usecase.RetryMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.SendMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAppLanguageUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationArchivedUseCase
@@ -23,7 +26,9 @@ interface AppGraph :
     UseCaseProviders,
     ModerationUseCaseProviders,
     SimUseCaseProviders,
-    SettingsUseCaseProviders {
+    SettingsUseCaseProviders,
+    ConversationToolsUseCaseProviders,
+    SearchBackupUseCaseProviders {
     /** Точки входа Android: приёмник входящих SMS сохраняет их в провайдер. */
     val incomingSmsHandler: IncomingSmsHandler
 
@@ -43,6 +48,13 @@ interface AppGraph :
     /** Входящее с заблокированного номера не уведомляет, а новое сообщение возвращает диалог из архива. */
     val isAddressBlocked: IsAddressBlockedUseCase
     val setConversationArchived: SetConversationArchivedUseCase
+
+    /** Заблокированные слова в тексте и закреплённые/беззвучные диалоги для уведомлений. */
+    val isMessageBlocked: IsMessageBlockedUseCase
+    val observeConversationFlags: ObserveConversationFlagsUseCase
+
+    /** Повторная отправка упавшего сообщения из уведомления «не отправлено». */
+    val retryMessage: RetryMessageUseCase
 
     /** Настройки читают активити (тема) и приёмник SMS (уведомления включены?). */
     val observeSettings: ObserveSettingsUseCase

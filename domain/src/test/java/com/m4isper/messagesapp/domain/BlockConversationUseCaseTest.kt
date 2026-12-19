@@ -28,6 +28,12 @@ class BlockConversationUseCaseTest {
         }
 
         override suspend fun isBlocked(address: String): Boolean = addresses.value.any { sameAddress(it, address) }
+
+        override fun observeBlockedKeywords(): Flow<Set<String>> = MutableStateFlow(emptySet())
+
+        override suspend fun setBlockedKeywords(keywords: Set<String>) = Unit
+
+        override suspend fun isKeywordBlocked(body: String): Boolean = false
     }
 
     private fun conversation(vararg addresses: String) =

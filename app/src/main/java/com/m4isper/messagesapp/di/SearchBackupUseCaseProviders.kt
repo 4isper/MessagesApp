@@ -1,0 +1,18 @@
+package com.m4isper.messagesapp.di
+
+import com.m4isper.messagesapp.domain.repository.ConversationRepository
+import com.m4isper.messagesapp.domain.usecase.BuildBackupJsonUseCase
+import com.m4isper.messagesapp.domain.usecase.SearchMessagesUseCase
+import dev.zacsweers.metro.Provides
+
+// Поиск по истории и локальный экспорт: отдельная группа, чтобы не разрастался
+// интерфейс провайдеров.
+interface SearchBackupUseCaseProviders {
+    @Provides
+    fun provideSearchMessagesUseCase(repository: ConversationRepository): SearchMessagesUseCase =
+        SearchMessagesUseCase(repository)
+
+    @Provides
+    fun provideBuildBackupJsonUseCase(repository: ConversationRepository): BuildBackupJsonUseCase =
+        BuildBackupJsonUseCase(repository)
+}

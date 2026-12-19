@@ -6,6 +6,7 @@ import androidx.compose.material.icons.filled.Archive
 import androidx.compose.material.icons.filled.Block
 import androidx.compose.material.icons.filled.Delete
 import androidx.compose.material.icons.filled.MarkChatRead
+import androidx.compose.material.icons.filled.MarkChatUnread
 import androidx.compose.material.icons.filled.Unarchive
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
@@ -31,6 +32,16 @@ data class SwipeSides(
     val right: SwipeAction,
     /** Правый край строки — это край «начало»: в LTR да, в RTL нет. */
     val rightIsStart: Boolean,
+)
+
+/** Что свайп реально может сделать у конкретного диалога. */
+data class SwipeAvailability(
+    val isArchived: Boolean = false,
+    val canArchive: Boolean = false,
+    val canDelete: Boolean = false,
+    val canBlock: Boolean = false,
+    val canMarkRead: Boolean = false,
+    val canMarkUnread: Boolean = false,
 )
 
 /**
@@ -59,6 +70,7 @@ internal fun SwipeAction.labelRes(archived: Boolean = false): Int =
         SwipeAction.DELETE -> R.string.delete
         SwipeAction.BLOCK -> R.string.conversations_menu_block
         SwipeAction.MARK_READ -> R.string.notification_action_mark_read
+        SwipeAction.MARK_UNREAD -> R.string.conversations_menu_mark_unread
         SwipeAction.NONE -> R.string.settings_swipe_none
     }
 
@@ -69,6 +81,7 @@ internal fun SwipeAction.icon(archived: Boolean = false): ImageVector? =
         SwipeAction.DELETE -> Icons.Filled.Delete
         SwipeAction.BLOCK -> Icons.Filled.Block
         SwipeAction.MARK_READ -> Icons.Filled.MarkChatRead
+        SwipeAction.MARK_UNREAD -> Icons.Filled.MarkChatUnread
         SwipeAction.NONE -> null
     }
 
@@ -78,6 +91,7 @@ internal fun SwipeAction.accentColor(): Color =
     when (this) {
         SwipeAction.ARCHIVE -> MaterialTheme.colorScheme.primary
         SwipeAction.MARK_READ -> MaterialTheme.colorScheme.tertiary
+        SwipeAction.MARK_UNREAD -> MaterialTheme.colorScheme.tertiary
         SwipeAction.BLOCK -> MaterialTheme.colorScheme.secondary
         SwipeAction.DELETE -> MaterialTheme.colorScheme.error
         SwipeAction.NONE -> MaterialTheme.colorScheme.onSurfaceVariant
@@ -87,19 +101,17 @@ internal fun SwipeAction.accentColor(): Color =
  * Что свайп может сделать у конкретного диалога: действие без подходящего
  * контекста превращается в [SwipeAction.NONE], и направление не включается.
  * В архиве архивное действие возвращает диалог в список, прочие не блокируют
- * и не отмечают прочитанным.
+ * и не меняют прочтение.
  */
-internal fun SwipeAction.availableWith(
-    isArchived: Boolean,
-    canArchive: Boolean,
-    canDelete: Boolean,
-    canBlock: Boolean,
-    canMarkRead: Boolean,
-): SwipeAction =
-    when (this) {
-        SwipeAction.ARCHIVE -> if (canArchive) SwipeAction.ARCHIVE else SwipeAction.NONE
-        SwipeAction.DELETE -> if (canDelete) SwipeAction.DELETE else SwipeAction.NONE
-        SwipeAction.BLOCK -> if (!isArchived && canBlock) SwipeAction.BLOCK else SwipeAction.NONE
-        SwipeAction.MARK_READ -> if (!isArchived && canMarkRead) SwipeAction.MARK_READ else SwipeAction.NONE
-        SwipeAction.NONE -> SwipeAction.NONE
-    }
+internal fun SwipeAction.availableWith(availability: SwipeAvailability): SwipeAction {
+    val allowed =
+        when (this) {
+            SwipeAction.ARCHIVE -> availability.canArchive
+            SwipeAction.DELETE -> availability.canDelete
+            SwipeAction.BLOCK -> !availability.isArchived && availability.canBlock
+            SwipeAction.MARK_READ -> !availability.isArchived && availability.canMarkRead
+            SwipeAction.MARK_UNREAD -> !availability.isArchived && availability.canMarkUnread
+            SwipeAction.NONE -> false
+        }
+    return if (allowed) this else SwipeAction.NONE
+}

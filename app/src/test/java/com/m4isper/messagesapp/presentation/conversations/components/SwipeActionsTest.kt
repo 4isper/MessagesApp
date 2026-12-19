@@ -3,6 +3,7 @@ package com.m4isper.messagesapp.presentation.conversations.components
 import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.domain.model.SwipeAction
 import com.m4isper.messagesapp.ui.components.SwipeActions
+import com.m4isper.messagesapp.ui.components.SwipeAvailability
 import com.m4isper.messagesapp.ui.components.availableWith
 import com.m4isper.messagesapp.ui.components.icon
 import com.m4isper.messagesapp.ui.components.labelRes
@@ -14,6 +15,14 @@ import org.junit.jupiter.api.Assertions.assertTrue
 import org.junit.jupiter.api.Test
 
 class SwipeActionsTest {
+    private val active =
+        SwipeAvailability(
+            canArchive = true,
+            canDelete = true,
+            canBlock = true,
+            canMarkRead = true,
+        )
+
     @Test
     fun `ltr puts the start action on the right and the end action on the left`() {
         val sides = SwipeActions(start = SwipeAction.ARCHIVE, end = SwipeAction.DELETE).sides(rtl = false)
@@ -41,83 +50,54 @@ class SwipeActionsTest {
     }
 
     @Test
-    fun `read conversation cannot be swiped to mark read`() {
+    fun `read mark is only available for unread conversations`() {
+        assertEquals(SwipeAction.MARK_READ, SwipeAction.MARK_READ.availableWith(active))
         assertEquals(
             SwipeAction.NONE,
-            SwipeAction.MARK_READ.availableWith(
-                isArchived = false,
-                canArchive = true,
-                canDelete = true,
-                canBlock = true,
-                canMarkRead = false,
-            ),
-        )
-        assertEquals(
-            SwipeAction.MARK_READ,
-            SwipeAction.MARK_READ.availableWith(
-                isArchived = false,
-                canArchive = true,
-                canDelete = true,
-                canBlock = true,
-                canMarkRead = true,
-            ),
+            SwipeAction.MARK_READ.availableWith(active.copy(canMarkRead = false)),
         )
     }
 
     @Test
-    fun `block and mark read are off inside the archive`() {
+    fun `mark unread is only available where the row can become unread`() {
+        assertEquals(
+            SwipeAction.MARK_UNREAD,
+            SwipeAction.MARK_UNREAD.availableWith(active.copy(canMarkUnread = true)),
+        )
+        assertEquals(SwipeAction.NONE, SwipeAction.MARK_UNREAD.availableWith(active))
         assertEquals(
             SwipeAction.NONE,
-            SwipeAction.BLOCK.availableWith(
-                isArchived = true,
-                canArchive = true,
-                canDelete = true,
-                canBlock = true,
-                canMarkRead = true,
-            ),
+            SwipeAction.MARK_UNREAD.availableWith(active.copy(canMarkUnread = true, isArchived = true)),
         )
-        assertEquals(
-            SwipeAction.NONE,
-            SwipeAction.MARK_READ.availableWith(
-                isArchived = true,
-                canArchive = true,
-                canDelete = true,
-                canBlock = true,
-                canMarkRead = true,
-            ),
-        )
+    }
+
+    @Test
+    fun `block and mark actions are off inside the archive`() {
+        val archived = active.copy(isArchived = true, canMarkUnread = true)
+        assertEquals(SwipeAction.NONE, SwipeAction.BLOCK.availableWith(archived))
+        assertEquals(SwipeAction.NONE, SwipeAction.MARK_READ.availableWith(archived))
+        assertEquals(SwipeAction.NONE, SwipeAction.MARK_UNREAD.availableWith(archived))
     }
 
     @Test
     fun `archive stays available in the archive to unarchive the row`() {
         assertEquals(
             SwipeAction.ARCHIVE,
-            SwipeAction.ARCHIVE.availableWith(
-                isArchived = true,
-                canArchive = true,
-                canDelete = true,
-                canBlock = false,
-                canMarkRead = false,
-            ),
+            SwipeAction.ARCHIVE.availableWith(active.copy(isArchived = true)),
         )
         assertEquals(
             SwipeAction.NONE,
-            SwipeAction.ARCHIVE.availableWith(
-                isArchived = false,
-                canArchive = false,
-                canDelete = true,
-                canBlock = true,
-                canMarkRead = false,
-            ),
+            SwipeAction.ARCHIVE.availableWith(active.copy(canArchive = false)),
         )
     }
 
     @Test
-    fun `archive label flips to unarchive inside the archive`() {
+    fun `labels and icons cover every action`() {
         assertEquals(R.string.conversations_menu_archive, SwipeAction.ARCHIVE.labelRes())
         assertEquals(R.string.conversations_menu_unarchive, SwipeAction.ARCHIVE.labelRes(archived = true))
         assertEquals(R.string.delete, SwipeAction.DELETE.labelRes())
         assertEquals(R.string.notification_action_mark_read, SwipeAction.MARK_READ.labelRes())
+        assertEquals(R.string.conversations_menu_mark_unread, SwipeAction.MARK_UNREAD.labelRes())
         assertEquals(R.string.settings_swipe_none, SwipeAction.NONE.labelRes())
         assertNull(SwipeAction.NONE.icon())
     }

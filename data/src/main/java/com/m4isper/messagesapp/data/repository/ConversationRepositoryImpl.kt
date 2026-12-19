@@ -4,9 +4,12 @@ import android.content.Context
 import com.m4isper.messagesapp.data.common.observeUris
 import com.m4isper.messagesapp.data.contacts.ContactsLookupDataSource
 import com.m4isper.messagesapp.data.sms.SmsReaderDataSource
+import com.m4isper.messagesapp.data.sms.SmsSearchDataSource
 import com.m4isper.messagesapp.data.sms.SmsUris
 import com.m4isper.messagesapp.data.sms.SmsWriterDataSource
+import com.m4isper.messagesapp.domain.model.BackupMessage
 import com.m4isper.messagesapp.domain.model.ConversationSummary
+import com.m4isper.messagesapp.domain.model.SearchMessageHit
 import com.m4isper.messagesapp.domain.repository.ConversationRepository
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.ContributesBinding
@@ -24,6 +27,7 @@ import kotlinx.coroutines.withContext
 class ConversationRepositoryImpl(
     private val context: Context,
     private val reader: SmsReaderDataSource,
+    private val search: SmsSearchDataSource,
     private val writer: SmsWriterDataSource,
     private val contacts: ContactsLookupDataSource,
 ) : ConversationRepository {
@@ -34,6 +38,25 @@ class ConversationRepositoryImpl(
             .flowOn(Dispatchers.IO)
 
     override suspend fun markRead(threadId: Long) = withContext(Dispatchers.IO) { writer.markThreadRead(threadId) }
+
+    override suspend fun markUnread(threadId: Long) {
+        withContext(Dispatchers.IO) { writer.markThreadUnread(threadId) }
+    }
+
+    override suspend fun searchMessages(
+        query: String,
+        limit: Int,
+    ): List<SearchMessageHit> =
+        withContext(Dispatchers.IO) {
+            search
+                .searchSms(query, limit)
+                .map { hit -> hit.copy(senderLabel = senderLabelOf(hit.address)) }
+        }
+
+    override suspend fun loadMessagesForBackup(): List<BackupMessage> =
+        withContext(Dispatchers.IO) { search.loadBackupMessages() }
+
+    private fun senderLabelOf(address: String): String = if (address.isBlank()) "" else contacts.lookup(address).label
 
     override suspend fun deleteConversation(threadId: Long): Boolean =
         withContext(Dispatchers.IO) { writer.deleteThread(threadId) }

@@ -5,6 +5,7 @@ import android.content.ClipboardManager
 import android.content.Context
 import android.content.Intent
 import android.os.Build
+import android.widget.Toast
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.RepeatMode
@@ -36,8 +37,11 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.automirrored.filled.Chat
 import androidx.compose.material.icons.filled.Call
+import androidx.compose.material.icons.filled.ContentCopy
 import androidx.compose.material.icons.filled.ErrorOutline
 import androidx.compose.material.icons.filled.KeyboardArrowDown
+import androidx.compose.material.icons.filled.MarkChatUnread
+import androidx.compose.material.icons.filled.MoreVert
 import androidx.compose.material.icons.filled.Person
 import androidx.compose.material.icons.filled.PersonAdd
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -78,6 +82,7 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.LifecycleResumeEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.m4isper.messagesapp.R
+import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.domain.model.Message
 import com.m4isper.messagesapp.domain.model.SendFailureReason
 import com.m4isper.messagesapp.domain.model.SimInfo
@@ -94,6 +99,8 @@ import com.m4isper.messagesapp.presentation.incoming.IncomingSmsNotifier
 import com.m4isper.messagesapp.presentation.incoming.VisibleChat
 import com.m4isper.messagesapp.ui.adaptive.ReadingColumn
 import com.m4isper.messagesapp.ui.adaptive.ReadingWidth
+import com.m4isper.messagesapp.ui.components.AppMenu
+import com.m4isper.messagesapp.ui.components.AppMenuItem
 import com.m4isper.messagesapp.ui.components.ConfirmDialog
 import com.m4isper.messagesapp.ui.components.EmptyState
 import com.m4isper.messagesapp.ui.components.ErrorState
@@ -115,6 +122,8 @@ fun ChatScreen(
     title: String,
     contactId: Long?,
     isGroup: Boolean,
+    prefill: String? = null,
+    onForward: (ConversationSummary, String) -> Unit = { _, _ -> },
     onBack: () -> Unit,
     showBackButton: Boolean,
     modifier: Modifier = Modifier,
@@ -127,12 +136,13 @@ fun ChatScreen(
     val scope = rememberCoroutineScope()
     var pendingDelete by remember { mutableStateOf<Message?>(null) }
     var detailMessage by remember { mutableStateOf<Message?>(null) }
+    var forwardMessage by remember { mutableStateOf<Message?>(null) }
     val inputFocusRequester = remember { FocusRequester() }
     val keyboard = LocalSoftwareKeyboardController.current
     var autoFocusRequested by remember { mutableStateOf(false) }
 
-    LaunchedEffect(threadId, address, title, contactId) {
-        viewModel.open(threadId = threadId, address = address, title = title, contactId = contactId)
+    LaunchedEffect(threadId, address, title, contactId, prefill) {
+        viewModel.open(threadId = threadId, address = address, title = title, contactId = contactId, prefill = prefill)
     }
 
     val messages = (uiState.content as? Loadable.Content)?.data
@@ -169,6 +179,7 @@ fun ChatScreen(
     }
 
     val copiedText = stringResource(R.string.chat_copied)
+    val onCopyOtp: (String) -> Unit = { code -> copyToClipboard(context, code, copiedText) }
     val onCopy: (Message) -> Unit = { message ->
         context
             .getSystemService(ClipboardManager::class.java)
@@ -186,8 +197,16 @@ fun ChatScreen(
                 title = uiState.title,
                 address = uiState.address,
                 contactId = uiState.contactId,
+                threadId = uiState.threadId,
                 showBackButton = showBackButton,
                 onBack = onBack,
+                onCopyNumber = { copyToClipboard(context, uiState.address, copiedText) },
+                onMarkUnread =
+                    if (uiState.threadId != null) {
+                        { viewModel.markUnreadAndClose(onBack) }
+                    } else {
+                        null
+                    },
             )
         },
         bottomBar = {
@@ -220,7 +239,9 @@ fun ChatScreen(
                     onRefresh = viewModel::refresh,
                     onRetry = viewModel::retry,
                     onCopy = onCopy,
+                    onCopyOtp = onCopyOtp,
                     onShare = { message -> shareMessage(context, message.body) },
+                    onForward = { message -> forwardMessage = message },
                     onDelete = { pendingDelete = it },
                     onDetails = { detailMessage = it },
                 )
@@ -249,6 +270,32 @@ fun ChatScreen(
             onDismiss = { detailMessage = null },
         )
     }
+
+    forwardMessage?.let { message ->
+        ForwardSheet(
+            targets = uiState.forwardTargets,
+            onPick = { target ->
+                forwardMessage = null
+                onForward(target, message.body)
+            },
+            onDismiss = { forwardMessage = null },
+        )
+    }
+}
+
+/** Копирует текст в буфер; на Android 13+ системное подтверждение уже показывает сама система. */
+private fun copyToClipboard(
+    context: Context,
+    text: String,
+    copiedLabel: String,
+) {
+    if (text.isBlank()) return
+    context
+        .getSystemService(ClipboardManager::class.java)
+        ?.setPrimaryClip(ClipData.newPlainText(null, text))
+    if (Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU) {
+        Toast.makeText(context, copiedLabel, Toast.LENGTH_SHORT).show()
+    }
 }
 
 /** Автофокус нужен только новому пустому чату (SENDTO/«Новое сообщение»), и один раз. */
@@ -271,7 +318,9 @@ private fun ChatContent(
     onRefresh: () -> Unit,
     onRetry: (Message) -> Unit,
     onCopy: (Message) -> Unit,
+    onCopyOtp: (String) -> Unit,
     onShare: (Message) -> Unit,
+    onForward: (Message) -> Unit,
     onDelete: (Message) -> Unit,
     onDetails: (Message) -> Unit,
 ) {
@@ -298,7 +347,9 @@ private fun ChatContent(
                 bottomPadding = bottomPadding,
                 onRetry = onRetry,
                 onCopy = onCopy,
+                onCopyOtp = onCopyOtp,
                 onShare = onShare,
+                onForward = onForward,
                 onDelete = onDelete,
                 onDetails = onDetails,
             )
@@ -357,11 +408,15 @@ private fun ChatTopBar(
     title: String,
     address: String?,
     contactId: Long?,
+    threadId: Long?,
     showBackButton: Boolean,
     onBack: () -> Unit,
+    onCopyNumber: () -> Unit,
+    onMarkUnread: (() -> Unit)?,
 ) {
     val context = LocalContext.current
     val spacing = LocalSpacing.current
+    var menuOpen by remember { mutableStateOf(false) }
     val mainTitle = title.ifBlank { stringResource(R.string.conversation_unknown) }.displayLabel()
     val number = address.orEmpty().displayLabel()
     // Для сохранённого контакта шапка показывает и номер: по нему видно, на какой
@@ -438,6 +493,40 @@ private fun ChatTopBar(
                                         },
                                     ),
                             )
+                        }
+                        Box {
+                            IconButton(
+                                onClick = { menuOpen = true },
+                                modifier = Modifier.testTag("chat_more"),
+                            ) {
+                                Icon(
+                                    imageVector = Icons.Filled.MoreVert,
+                                    contentDescription = stringResource(R.string.action_more),
+                                )
+                            }
+                            AppMenu(
+                                expanded = menuOpen,
+                                onDismissRequest = { menuOpen = false },
+                            ) {
+                                AppMenuItem(
+                                    text = stringResource(R.string.chat_copy_number),
+                                    onClick = {
+                                        menuOpen = false
+                                        onCopyNumber()
+                                    },
+                                    icon = Icons.Filled.ContentCopy,
+                                )
+                                if (onMarkUnread != null) {
+                                    AppMenuItem(
+                                        text = stringResource(R.string.conversations_menu_mark_unread),
+                                        onClick = {
+                                            menuOpen = false
+                                            onMarkUnread()
+                                        },
+                                        icon = Icons.Filled.MarkChatUnread,
+                                    )
+                                }
+                            }
                         }
                     }
                 }
@@ -546,7 +635,9 @@ private fun ChatTimelineList(
     bottomPadding: Dp,
     onRetry: (Message) -> Unit,
     onCopy: (Message) -> Unit,
+    onCopyOtp: (String) -> Unit,
     onShare: (Message) -> Unit,
+    onForward: (Message) -> Unit,
     onDelete: (Message) -> Unit,
     onDetails: (Message) -> Unit,
 ) {
@@ -632,7 +723,9 @@ private fun ChatTimelineList(
                             onRetry = { onRetry(message) },
                             onCopy = { onCopy(message) },
                             onShare = { onShare(message) },
+                            onForward = { onForward(message) },
                             onDetails = { onDetails(message) },
+                            onCopyOtp = onCopyOtp,
                             onDelete = { onDelete(message) },
                             modifier = Modifier.padding(vertical = spacing.xs),
                         )

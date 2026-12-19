@@ -66,6 +66,8 @@ data class ChatKey(
     val contactId: Long? = null,
     /** Групповая ветка: входящие пузыри подписываются именем отправителя. */
     val isGroup: Boolean = false,
+    /** Пересланный текст, который нужно подмешать в черновик при открытии. */
+    val prefill: String? = null,
 ) : NavKey
 
 private const val SCENE_CONVERSATIONS = "conversations"
@@ -262,6 +264,21 @@ fun MessagesNavHost(
                             title = key.title,
                             contactId = key.contactId,
                             isGroup = key.isGroup,
+                            prefill = key.prefill,
+                            onForward = { target, body ->
+                                openChat(
+                                    backStack = backStack,
+                                    key =
+                                        ChatKey(
+                                            threadId = target.threadId,
+                                            address = target.primary?.address.orEmpty(),
+                                            title = target.title,
+                                            contactId = target.primary?.contactId,
+                                            isGroup = target.isGroup,
+                                            prefill = body,
+                                        ),
+                                )
+                            },
                             onBack = dropUnlessResumed { backStack.removeLastOrNull() },
                             showBackButton = !isMediumOrWider,
                         )

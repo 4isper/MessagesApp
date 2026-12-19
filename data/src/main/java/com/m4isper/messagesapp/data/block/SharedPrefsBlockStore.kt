@@ -22,6 +22,8 @@ class SharedPrefsBlockStore(
 ) : BlockStore {
     private val prefs = context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
     private val state = MutableStateFlow(read())
+    private val keywordState = MutableStateFlow(prefs.getStringSet(KEY_KEYWORDS, emptySet()).orEmpty().toSet())
+    private val keywords: Flow<Set<String>> = keywordState
 
     override fun observeBlockedAddresses(): Flow<Set<String>> = state
 
@@ -38,6 +40,18 @@ class SharedPrefsBlockStore(
 
     override suspend fun isBlocked(address: String): Boolean = state.value.any { sameAddress(it, address) }
 
+    override fun observeBlockedKeywords(): Flow<Set<String>> = keywords
+
+    override suspend fun setBlockedKeywords(keywords: Set<String>) {
+        val cleaned = keywords.map { it.trim() }.filter { it.isNotEmpty() }.toSet()
+        if (cleaned == keywordState.value) return
+        prefs.edit().putStringSet(KEY_KEYWORDS, cleaned).apply()
+        keywordState.value = cleaned
+    }
+
+    override suspend fun isKeywordBlocked(body: String): Boolean =
+        body.isNotBlank() && keywordState.value.any { keyword -> body.contains(keyword, ignoreCase = true) }
+
     private fun update(next: Set<String>) {
         prefs.edit().putStringSet(KEY, next).apply()
         state.value = next
@@ -48,5 +62,6 @@ class SharedPrefsBlockStore(
     private companion object {
         const val PREFS_NAME = "blocked"
         const val KEY = "addresses"
+        const val KEY_KEYWORDS = "keywords"
     }
 }

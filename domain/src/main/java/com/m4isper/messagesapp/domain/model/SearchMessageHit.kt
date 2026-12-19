@@ -1,0 +1,11 @@
+package com.m4isper.messagesapp.domain.model
+
+/** Найденное по тексту сообщение: куда перейти и что подсветить в выдаче. */
+data class SearchMessageHit(
+    val threadId: Long,
+    val messageKey: String,
+    val address: String,
+    val body: String,
+    val timestampMillis: Long,
+    val senderLabel: String = "",
+)

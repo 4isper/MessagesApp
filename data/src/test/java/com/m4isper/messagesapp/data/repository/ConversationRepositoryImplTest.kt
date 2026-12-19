@@ -5,6 +5,7 @@ import android.database.Cursor
 import com.m4isper.messagesapp.data.contacts.ContactsLookupDataSource
 import com.m4isper.messagesapp.data.sms.SmsColumns
 import com.m4isper.messagesapp.data.sms.SmsReaderDataSource
+import com.m4isper.messagesapp.data.sms.SmsSearchDataSource
 import com.m4isper.messagesapp.data.sms.SmsWriterDataSource
 import com.m4isper.messagesapp.data.testing.FakeProvider
 import com.m4isper.messagesapp.data.testing.cursorOf
@@ -30,6 +31,7 @@ class ConversationRepositoryImplTest {
         ConversationRepositoryImpl(
             context = application,
             reader = SmsReaderDataSource(application),
+            search = SmsSearchDataSource(application),
             writer = SmsWriterDataSource(application),
             contacts = ContactsLookupDataSource(application),
         )

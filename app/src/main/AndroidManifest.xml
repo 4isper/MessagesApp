@@ -93,10 +93,25 @@
             android:name="com.m4isper.messagesapp.data.sms.SmsDeliveredReceiver"
             android:exported="false" />
 
-        <!-- Быстрый ответ и «Прочитано» из уведомления. -->
+        <!-- Быстрый ответ, «Прочитано», копирование кода и повтор из уведомлений. -->
         <receiver
             android:name=".presentation.incoming.SmsNotificationActionReceiver"
             android:exported="false" />
+
+        <!-- Асинхронный провал отправки из фона: уведомление с Retry. -->
+        <receiver
+            android:name=".presentation.incoming.SmsSendFailedReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.m4isper.messagesapp.action.SMS_SEND_FAILED" />
+            </intent-filter>
+        </receiver>
+
+        <!-- Напоминание о непрочитанных через несколько минут после входящего. -->
+        <receiver
+            android:name=".presentation.incoming.UnreadReminderReceiver"
+            android:exported="false" />
+        <!-- Повторная отправка упавшего сообщения из уведомления. -->
 
         <!-- Виджет на главном экране: последние диалоги. -->
         <receiver

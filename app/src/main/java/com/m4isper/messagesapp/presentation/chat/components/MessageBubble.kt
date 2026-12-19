@@ -17,6 +17,7 @@ import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.selection.SelectionContainer
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.Forward
 import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.ContentCopy
 import androidx.compose.material.icons.filled.Delete
@@ -55,6 +56,7 @@ import androidx.compose.ui.text.TextLayoutResult
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.m4isper.messagesapp.R
+import com.m4isper.messagesapp.domain.conversations.extractOtpCode
 import com.m4isper.messagesapp.domain.model.DeliveryState
 import com.m4isper.messagesapp.domain.model.Message
 import com.m4isper.messagesapp.domain.model.MessageStatus
@@ -90,7 +92,9 @@ fun MessageBubble(
     onSelect: () -> Unit = {},
     onExitSelection: () -> Unit = {},
     onShare: () -> Unit = {},
+    onForward: () -> Unit = {},
     onDetails: () -> Unit = {},
+    onCopyOtp: (String) -> Unit = {},
 ) {
     val spacing = LocalSpacing.current
     val outgoing = message.isOutgoing
@@ -137,7 +141,9 @@ fun MessageBubble(
                     onRetry = onRetry,
                     onCopy = onCopy,
                     onShare = onShare,
+                    onForward = onForward,
                     onDetails = onDetails,
+                    onCopyOtp = onCopyOtp,
                     onDelete = onDelete,
                     onSelect = onSelect,
                     onExitSelection = onExitSelection,
@@ -177,7 +183,9 @@ private fun BubbleSurface(
     onRetry: () -> Unit,
     onCopy: () -> Unit,
     onShare: () -> Unit,
+    onForward: () -> Unit,
     onDetails: () -> Unit,
+    onCopyOtp: (String) -> Unit,
     onDelete: () -> Unit,
     onSelect: () -> Unit,
     onExitSelection: () -> Unit,
@@ -186,6 +194,7 @@ private fun BubbleSurface(
     val context = LocalContext.current
     val failed = outgoing && message.status == MessageStatus.FAILED
     val shape = bubbleShape(outgoing)
+    val otpCode = remember(message.body, outgoing) { if (outgoing) null else extractOtpCode(message.body) }
     val directionLabel =
         stringResource(if (outgoing) R.string.chat_message_outgoing_a11y else R.string.chat_message_incoming_a11y)
     var menuOpen by remember { mutableStateOf(false) }
@@ -242,6 +251,14 @@ private fun BubbleSurface(
                     onTap = handleTap,
                     onLongPress = handleLongPress,
                 )
+                if (otpCode != null) {
+                    Spacer(modifier = Modifier.height(spacing.xs))
+                    OtpCopyChip(
+                        code = otpCode,
+                        onClick = { onCopyOtp(otpCode) },
+                        modifier = Modifier.testTag("bubble_otp_${message.stableKey}"),
+                    )
+                }
                 Spacer(modifier = Modifier.height(spacing.xs))
                 BubbleMeta(
                     message = message,
@@ -268,6 +285,10 @@ private fun BubbleSurface(
                 menuOpen = false
                 onShare()
             },
+            onForward = {
+                menuOpen = false
+                onForward()
+            },
             onSelect = {
                 menuOpen = false
                 onSelect()
@@ -293,6 +314,7 @@ private fun BubbleMenu(
     onRetry: () -> Unit,
     onCopy: () -> Unit,
     onShare: () -> Unit,
+    onForward: () -> Unit,
     onSelect: () -> Unit,
     onDetails: () -> Unit,
     onDelete: () -> Unit,
@@ -316,6 +338,11 @@ private fun BubbleMenu(
                 text = stringResource(R.string.action_share),
                 onClick = onShare,
                 icon = Icons.Filled.Share,
+            )
+            AppMenuItem(
+                text = stringResource(R.string.chat_message_menu_forward),
+                onClick = onForward,
+                icon = Icons.AutoMirrored.Filled.Forward,
             )
             AppMenuItem(
                 text = stringResource(R.string.chat_message_menu_select),
@@ -419,6 +446,40 @@ private fun BubbleBody(
         SelectionContainer { body() }
     } else {
         body()
+    }
+}
+
+/** Кнопка «Скопировать код» для входящих SMS с кодом подтверждения. */
+@Composable
+private fun OtpCopyChip(
+    code: String,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    val spacing = LocalSpacing.current
+    Surface(
+        onClick = onClick,
+        shape = PillShape,
+        color = MaterialTheme.colorScheme.secondaryContainer,
+        contentColor = MaterialTheme.colorScheme.onSecondaryContainer,
+        modifier = modifier,
+    ) {
+        Row(
+            modifier = Modifier.padding(horizontal = spacing.s, vertical = spacing.xs),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Icon(
+                imageVector = Icons.Filled.ContentCopy,
+                contentDescription = null,
+                modifier = Modifier.size(OTP_ICON_SIZE),
+            )
+            Spacer(modifier = Modifier.width(spacing.xs))
+            Text(
+                text = stringResource(R.string.chat_otp_copy, code),
+                style = MaterialTheme.typography.labelMedium,
+                maxLines = 1,
+            )
+        }
     }
 }
 
@@ -553,6 +614,7 @@ private val STATUS_ICON_SIZE = 14.dp
 private val SENDER_GAP = 2.dp
 private val ERROR_ICON_GAP = 2.dp
 private val ERROR_PILL_VERTICAL = 1.dp
+private val OTP_ICON_SIZE = 14.dp
 private const val META_ALPHA = 0.9f
 private const val RETRY_SEPARATOR = " · "
 private const val BUBBLE_EDGE_WEIGHT = 0.14f

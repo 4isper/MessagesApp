@@ -12,6 +12,7 @@ import androidx.core.app.Person
 import androidx.core.app.RemoteInput
 import com.m4isper.messagesapp.MainActivity
 import com.m4isper.messagesapp.R
+import com.m4isper.messagesapp.domain.conversations.extractOtpCode
 import com.m4isper.messagesapp.domain.model.Message
 import com.m4isper.messagesapp.presentation.common.format.displayLabel
 import com.m4isper.messagesapp.presentation.common.permissions.hasPermission
@@ -23,11 +24,14 @@ import com.m4isper.messagesapp.presentation.settings.withAppLanguage
  */
 object IncomingSmsNotifier {
     const val CHANNEL_ID = "messages"
+    const val CHANNEL_ID_MUTED = "messages_silent"
     const val EXTRA_THREAD_ID = "com.m4isper.messagesapp.extra.THREAD_ID"
     const val EXTRA_ADDRESS = "com.m4isper.messagesapp.extra.ADDRESS"
     const val EXTRA_TITLE = "com.m4isper.messagesapp.extra.TITLE"
     const val EXTRA_CONTACT_ID = "com.m4isper.messagesapp.extra.CONTACT_ID"
+    const val EXTRA_COPY_CODE = "com.m4isper.messagesapp.extra.COPY_CODE"
     const val KEY_REPLY_TEXT = "com.m4isper.messagesapp.extra.REPLY_TEXT"
+    private const val COPY_CODE_REQUEST_OFFSET = 200_000
 
     fun ensureChannel(context: Context) {
         val ui = context.withAppLanguage()
@@ -40,9 +44,20 @@ object IncomingSmsNotifier {
             ).apply {
                 description = ui.getString(R.string.notification_channel_description)
             }
-        // Повторный вызов с тем же id обновляет название и описание канала: они
+        val muted =
+            NotificationChannel(
+                CHANNEL_ID_MUTED,
+                ui.getString(R.string.notification_channel_messages_silent),
+                NotificationManager.IMPORTANCE_LOW,
+            ).apply {
+                description = ui.getString(R.string.notification_channel_description)
+                setSound(null, null)
+                enableVibration(false)
+            }
+        // Повторный вызов с тем же id обновляет названия и описания каналов: они
         // следуют за выбранным языком приложения, не дожидаясь переустановки.
         manager.createNotificationChannel(channel)
+        manager.createNotificationChannel(muted)
     }
 
     fun notifyIncoming(
@@ -52,6 +67,7 @@ object IncomingSmsNotifier {
         contactId: Long?,
         title: String,
         history: List<Message>,
+        muted: Boolean = false,
     ) {
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU &&
             !hasPermission(context, Manifest.permission.POST_NOTIFICATIONS)
@@ -62,10 +78,12 @@ object IncomingSmsNotifier {
         val manager = ui.getSystemService(NotificationManager::class.java) ?: return
         ensureChannel(ui)
         val contentIntent = contentIntent(ui, threadId, address, title, contactId)
-        val previewText = history.lastOrNull { !it.isOutgoing }?.let { previewOf(ui, it) }.orEmpty()
-        val notification =
+        val latestIncoming = history.lastOrNull { !it.isOutgoing }
+        val previewText = latestIncoming?.let { previewOf(ui, it) }.orEmpty()
+        val otpCode = latestIncoming?.let { extractOtpCode(it.body) }
+        val builder =
             NotificationCompat
-                .Builder(ui, CHANNEL_ID)
+                .Builder(ui, if (muted) CHANNEL_ID_MUTED else CHANNEL_ID)
                 .setSmallIcon(R.drawable.ic_stat_message)
                 .setContentTitle(title.displayLabel())
                 .setContentText(previewText)
@@ -73,11 +91,41 @@ object IncomingSmsNotifier {
                 .setContentIntent(contentIntent)
                 .setAutoCancel(true)
                 .setCategory(NotificationCompat.CATEGORY_MESSAGE)
-                .setPriority(NotificationCompat.PRIORITY_HIGH)
+                .setPriority(if (muted) NotificationCompat.PRIORITY_LOW else NotificationCompat.PRIORITY_HIGH)
                 .addAction(replyAction(ui, threadId, address))
                 .addAction(markReadAction(ui, threadId))
-                .build()
-        manager.notify(threadId.toInt(), notification)
+        if (otpCode != null) {
+            builder.addAction(copyCodeAction(ui, threadId, otpCode))
+        }
+        manager.notify(threadId.toInt(), builder.build())
+        if (!muted) {
+            UnreadReminderScheduler.schedule(ui, threadId, address, title, contactId)
+        }
+    }
+
+    private fun copyCodeAction(
+        context: Context,
+        threadId: Long,
+        code: String,
+    ): NotificationCompat.Action {
+        val intent =
+            Intent(context, MainActivity::class.java).apply {
+                flags = Intent.FLAG_ACTIVITY_CLEAR_TOP or Intent.FLAG_ACTIVITY_SINGLE_TOP
+                putExtra(EXTRA_COPY_CODE, code)
+            }
+        val pendingIntent =
+            PendingIntent.getActivity(
+                context,
+                threadId.toInt() + COPY_CODE_REQUEST_OFFSET,
+                intent,
+                PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE,
+            )
+        return NotificationCompat.Action
+            .Builder(
+                R.drawable.ic_copy,
+                context.getString(R.string.notification_action_copy_code),
+                pendingIntent,
+            ).build()
     }
 
     private fun contentIntent(
@@ -108,6 +156,7 @@ object IncomingSmsNotifier {
         threadId: Long,
     ) {
         context.getSystemService(NotificationManager::class.java)?.cancel(threadId.toInt())
+        UnreadReminderScheduler.cancel(context, threadId)
     }
 
     /** Уведомления выключены в настройках приложения: убираем уже показанные. */

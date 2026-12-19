@@ -3,8 +3,10 @@ package com.m4isper.messagesapp.presentation.chat
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.m4isper.messagesapp.domain.conversations.draftKey
+import com.m4isper.messagesapp.domain.conversations.mergeDraftPrefill
 import com.m4isper.messagesapp.domain.conversations.simKey
 import com.m4isper.messagesapp.domain.model.AppSettings
+import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.domain.model.Message
 import com.m4isper.messagesapp.domain.model.MessageStatus
 import com.m4isper.messagesapp.domain.model.SendFailureReason
@@ -18,6 +20,8 @@ import com.m4isper.messagesapp.domain.usecase.LoadDraftUseCase
 import com.m4isper.messagesapp.domain.usecase.LoadSimChoiceUseCase
 import com.m4isper.messagesapp.domain.usecase.LoadSimsUseCase
 import com.m4isper.messagesapp.domain.usecase.MarkConversationReadUseCase
+import com.m4isper.messagesapp.domain.usecase.MarkConversationUnreadUseCase
+import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveMessagesUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveSettingsUseCase
 import com.m4isper.messagesapp.domain.usecase.RetryMessageUseCase
@@ -81,9 +85,12 @@ data class ChatUiState(
     val chosenSimId: Int? = null,
     /** SIM по умолчанию из настроек, если она активна. */
     val defaultSimId: Int? = null,
+    /** Активные диалоги для листа «Переслать в…». */
+    val forwardTargets: List<ConversationSummary> = emptyList(),
 )
 
 @OptIn(ExperimentalCoroutinesApi::class)
+@Suppress("TooManyFunctions") // Осознанно: у экрана чата своя функция на каждое действие сообщения.
 @Inject
 @ViewModelKey
 @ContributesIntoMap(AppScope::class)
@@ -93,6 +100,8 @@ class ChatViewModel(
     private val retryMessageUseCase: RetryMessageUseCase,
     private val deleteMessageUseCase: DeleteMessageUseCase,
     private val markConversationRead: MarkConversationReadUseCase,
+    private val markConversationUnread: MarkConversationUnreadUseCase,
+    private val observeConversationList: ObserveConversationListUseCase,
     private val loadDraft: LoadDraftUseCase,
     private val saveDraft: SaveDraftUseCase,
     private val clearDraft: ClearDraftUseCase,
@@ -108,6 +117,7 @@ class ChatViewModel(
     private val refreshTrigger = MutableStateFlow(0)
     private val sims = MutableStateFlow<List<SimInfo>>(emptyList())
     private val chosenSimId = MutableStateFlow<Int?>(null)
+    private val forwardTargets = MutableStateFlow<List<ConversationSummary>>(emptyList())
     private val settings: StateFlow<AppSettings> =
         observeSettings().stateIn(
             scope = viewModelScope,
@@ -136,6 +146,12 @@ class ChatViewModel(
         viewModelScope.launch {
             messages.collect { content -> if (content is Loadable.Content) trackFailures(content.data) }
         }
+        viewModelScope.launch {
+            observeConversationList()
+                .map { list -> list.active }
+                .catch { emit(emptyList()) }
+                .collect { active -> forwardTargets.value = active }
+        }
     }
 
     private val conversationState: Flow<ChatUiState> =
@@ -153,12 +169,19 @@ class ChatViewModel(
         }
 
     val uiState: StateFlow<ChatUiState> =
-        combine(conversationState, sims, chosenSimId, settings) { state, availableSims, chosen, prefs ->
+        combine(
+            conversationState,
+            sims,
+            chosenSimId,
+            settings,
+            forwardTargets,
+        ) { state, availableSims, chosen, prefs, targets ->
             state.copy(
                 sims = availableSims,
                 selectedSimId = resolveEffectiveSim(chosen, prefs.defaultSimId, availableSims),
                 chosenSimId = resolveSimChoice(chosen, availableSims),
                 defaultSimId = resolveSimChoice(prefs.defaultSimId, availableSims),
+                forwardTargets = targets,
             )
         }.stateIn(
             scope = viewModelScope,
@@ -176,6 +199,7 @@ class ChatViewModel(
         address: String?,
         title: String,
         contactId: Long?,
+        prefill: String? = null,
     ) {
         val normalizedThreadId = threadId?.takeIf { it > 0 }
         val next =
@@ -185,7 +209,10 @@ class ChatViewModel(
                 title = title.takeIf { it.isNotBlank() } ?: address.orEmpty(),
                 contactId = contactId,
             )
-        if (target.value == next) return
+        if (target.value == next) {
+            applyPrefill(next, prefill)
+            return
+        }
         target.value = next
         event.value = null
         draft.value = ""
@@ -194,7 +221,11 @@ class ChatViewModel(
         viewModelScope.launch {
             val stored = loadDraft(key)
             // Пока читали диск, пользователь мог уже начать печатать — не затираем.
-            if (target.value == next) draft.value = stored
+            if (target.value == next) {
+                val merged = mergeDraftPrefill(stored, prefill)
+                draft.value = merged
+                if (prefill != null && merged != stored) saveDraft(key, merged)
+            }
         }
         viewModelScope.launch {
             val available = loadSims()
@@ -280,6 +311,26 @@ class ChatViewModel(
 
     fun onEventHandled() {
         event.value = null
+    }
+
+    /** «Отметить непрочитанным» из меню чата: возвращает ветку непрочитанной и уводит в список. */
+    fun markUnreadAndClose(onDone: () -> Unit) {
+        val threadId = target.value?.threadId
+        viewModelScope.launch {
+            if (threadId != null) markConversationUnread(threadId)
+            onDone()
+        }
+    }
+
+    private fun applyPrefill(
+        next: ChatTarget,
+        prefill: String?,
+    ) {
+        if (prefill.isNullOrBlank()) return
+        val key = draftKey(next.threadId, next.address)
+        val merged = mergeDraftPrefill(draft.value, prefill)
+        draft.value = merged
+        viewModelScope.launch { saveDraft(key, merged) }
     }
 
     /**
