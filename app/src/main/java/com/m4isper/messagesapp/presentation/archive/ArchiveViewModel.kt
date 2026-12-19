@@ -2,10 +2,12 @@ package com.m4isper.messagesapp.presentation.archive
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.m4isper.messagesapp.domain.conversations.withDraftSnippets
 import com.m4isper.messagesapp.domain.model.ConversationList
 import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.domain.usecase.DeleteConversationUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
+import com.m4isper.messagesapp.domain.usecase.ObserveDraftsUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationArchivedUseCase
 import com.m4isper.messagesapp.presentation.common.DeleteWindow
 import com.m4isper.messagesapp.presentation.common.Loadable
@@ -46,6 +48,7 @@ class ArchiveViewModel(
     observeConversationList: ObserveConversationListUseCase,
     private val setConversationArchived: SetConversationArchivedUseCase,
     deleteConversationUseCase: DeleteConversationUseCase,
+    observeDrafts: ObserveDraftsUseCase,
 ) : ViewModel() {
     private val event = MutableStateFlow<ArchiveEvent?>(null)
     private val pendingDelete =
@@ -62,11 +65,13 @@ class ArchiveViewModel(
             .catch { emit(Loadable.Error(it)) }
 
     val uiState: StateFlow<ArchiveUiState> =
-        combine(archived, event, pendingDelete.window) { content, pendingEvent, window ->
+        combine(archived, event, pendingDelete.window, observeDrafts()) { content, pendingEvent, window, drafts ->
             val pendingIds = window?.threadIds.orEmpty()
             val visible =
                 if (content is Loadable.Content) {
-                    Loadable.Content(content.data.filterNot { it.threadId in pendingIds })
+                    Loadable.Content(
+                        content.data.filterNot { it.threadId in pendingIds }.withDraftSnippets(drafts),
+                    )
                 } else {
                     content
                 }

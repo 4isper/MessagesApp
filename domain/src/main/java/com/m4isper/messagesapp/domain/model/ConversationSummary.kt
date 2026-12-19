@@ -8,6 +8,8 @@ data class ConversationSummary(
     val dateMillis: Long,
     val unreadCount: Int,
     val messageCount: Int,
+    /** Сохранённый черновик строки: список показывает его вместо последнего сообщения. */
+    val draft: String? = null,
 ) {
     val primary: Participant?
         get() = participants.firstOrNull()

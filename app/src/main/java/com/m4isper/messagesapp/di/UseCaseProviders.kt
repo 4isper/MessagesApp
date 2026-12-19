@@ -12,6 +12,7 @@ import com.m4isper.messagesapp.domain.usecase.DeleteMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.LoadDraftUseCase
 import com.m4isper.messagesapp.domain.usecase.MarkConversationReadUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
+import com.m4isper.messagesapp.domain.usecase.ObserveDraftsUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveMessagesUseCase
 import com.m4isper.messagesapp.domain.usecase.RetryMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.SaveDraftUseCase
@@ -63,4 +64,7 @@ interface UseCaseProviders {
 
     @Provides
     fun provideClearDraftUseCase(store: DraftStore): ClearDraftUseCase = ClearDraftUseCase(store)
+
+    @Provides
+    fun provideObserveDraftsUseCase(store: DraftStore): ObserveDraftsUseCase = ObserveDraftsUseCase(store)
 }

@@ -2,6 +2,7 @@ package com.m4isper.messagesapp.data.repository
 
 import android.content.Context
 import com.m4isper.messagesapp.data.common.observeUris
+import com.m4isper.messagesapp.data.contacts.ContactsLookupDataSource
 import com.m4isper.messagesapp.data.sms.SharedPrefsDeliveryStore
 import com.m4isper.messagesapp.data.sms.SmsReaderDataSource
 import com.m4isper.messagesapp.data.sms.SmsUris
@@ -27,14 +28,21 @@ class MessageRepositoryImpl(
     private val reader: SmsReaderDataSource,
     private val writer: SmsWriterDataSource,
     private val deliveryStore: SharedPrefsDeliveryStore,
+    private val contacts: ContactsLookupDataSource,
 ) : MessageRepository {
     override fun observeMessages(threadId: Long): Flow<List<Message>> =
         combine(
             context.contentResolver.observeUris(SmsUris.SMS, SmsUris.MMS),
             deliveryStore.states,
         ) { _, deliveries ->
-            reader.loadMessages(threadId).map { message -> message.withDelivery(deliveries) }
+            reader
+                .loadMessages(threadId)
+                .map { message -> message.withDelivery(deliveries).withSenderLabel() }
         }.flowOn(Dispatchers.IO)
+
+    /** Имя отправителя для групповых веток: контакт из записной книжки, иначе номер. */
+    private fun Message.withSenderLabel(): Message =
+        if (isOutgoing || address.isBlank()) this else copy(senderLabel = contacts.lookup(address).label)
 
     override suspend fun deleteMessage(message: Message): Boolean =
         withContext(Dispatchers.IO) {

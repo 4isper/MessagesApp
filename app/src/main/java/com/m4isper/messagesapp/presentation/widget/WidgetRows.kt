@@ -28,12 +28,13 @@ internal fun widgetStateOf(
     strings: WidgetStrings,
     locale: Locale,
     zone: ZoneId,
+    timePattern: String,
 ): MessagesWidgetState {
     val nowMillis = System.currentTimeMillis()
     val rows =
         active
             .take(MAX_WIDGET_CONVERSATIONS)
-            .map { conversation -> conversation.toWidgetRow(strings, locale, zone, nowMillis) }
+            .map { conversation -> conversation.toWidgetRow(strings, locale, zone, timePattern, nowMillis) }
     return if (rows.isEmpty()) MessagesWidgetState.Empty else MessagesWidgetState.Content(rows)
 }
 
@@ -41,6 +42,7 @@ private fun ConversationSummary.toWidgetRow(
     strings: WidgetStrings,
     locale: Locale,
     zone: ZoneId,
+    timePattern: String,
     nowMillis: Long,
 ): WidgetConversation {
     val displayTitle = title.ifBlank { strings.unknown }.displayLabel()
@@ -60,6 +62,7 @@ private fun ConversationSummary.toWidgetRow(
                 nowMillis = nowMillis,
                 zone = zone,
                 locale = locale,
+                timePattern = timePattern,
                 todayLabel = strings.today,
                 yesterdayLabel = strings.yesterday,
             ),

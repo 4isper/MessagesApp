@@ -57,6 +57,8 @@
 
     <string name="delete">ลบ</string>
     <string name="action_undo">เลิกทำ</string>
+    <string name="action_close">ปิด</string>
+    <string name="action_share">แชร์</string>
     <string name="chat_message_menu_copy">สำเนา</string>
     <string name="chat_message_menu_delete">ลบ</string>
     <string name="chat_delete_message_title">ลบข้อความใช่ไหม</string>
@@ -67,6 +69,20 @@
     <string name="chat_action_call">เรียก</string>
     <string name="chat_action_contact">เปิดการติดต่อ</string>
     <string name="chat_action_add_contact">เพิ่มในรายชื่อติดต่อ</string>
+    <string name="chat_scroll_to_latest">เลื่อนไปที่ล่าสุด</string>
+    <string name="chat_message_actions_a11y">การดำเนินการกับข้อความ</string>
+    <string name="chat_message_incoming_a11y">ข้อความเข้า</string>
+    <string name="chat_message_outgoing_a11y">ข้อความขาออก</string>
+    <string name="chat_message_menu_select">เลือกข้อความ</string>
+    <string name="chat_message_menu_details">รายละเอียด</string>
+    <string name="chat_message_details_title">รายละเอียดข้อความ</string>
+    <string name="chat_detail_from">จาก</string>
+    <string name="chat_detail_to">ถึง</string>
+    <string name="chat_detail_sim">ซิม</string>
+    <string name="chat_detail_time">เวลา</string>
+    <string name="chat_detail_status">สถานะ</string>
+    <string name="chat_detail_type">พิมพ์</string>
+    <string name="chat_draft_prefix">ฉบับร่าง: %1$s</string>
 
     <string name="conversations_menu_delete">ลบการสนทนา</string>
     <string name="conversations_delete_title">ลบการสนทนาใช่ไหม</string>

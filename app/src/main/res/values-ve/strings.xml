@@ -57,6 +57,8 @@
 
     <string name="delete">Thutha</string>
     <string name="action_undo">U humisela murahu</string>
+    <string name="action_close">Vala</string>
+    <string name="action_share">Kovhelani</string>
     <string name="chat_message_menu_copy">Kopa</string>
     <string name="chat_message_menu_delete">Thutha</string>
     <string name="chat_delete_message_title">Phumula mulaedza?</string>
@@ -67,6 +69,20 @@
     <string name="chat_action_call">Mbidzo</string>
     <string name="chat_action_contact">Vula vhukwamani</string>
     <string name="chat_action_add_contact">Engedza kha vhukwamani</string>
+    <string name="chat_scroll_to_latest">Scroll kha zwa zwino</string>
+    <string name="chat_message_actions_a11y">Nyito dza mulaedza</string>
+    <string name="chat_message_incoming_a11y">Mulaedza une wa khou dzhena</string>
+    <string name="chat_message_outgoing_a11y">Mulaedza une wa khou bva</string>
+    <string name="chat_message_menu_select">Khethani maṅwalo</string>
+    <string name="chat_message_menu_details">Zwidodombedzwa</string>
+    <string name="chat_message_details_title">Zwidodombedzwa zwa mulaedza</string>
+    <string name="chat_detail_from">U bva</string>
+    <string name="chat_detail_to">Kha</string>
+    <string name="chat_detail_sim">SIM</string>
+    <string name="chat_detail_time">Tshifhinga</string>
+    <string name="chat_detail_status">Tshiimo</string>
+    <string name="chat_detail_type">Lushaka</string>
+    <string name="chat_draft_prefix">Mvetamveto: %1$s</string>
 
     <string name="conversations_menu_delete">Phumula nyambedzano</string>
     <string name="conversations_delete_title">Phumula nyambedzano?</string>

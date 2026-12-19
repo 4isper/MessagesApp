@@ -64,6 +64,8 @@ data class ChatKey(
     val address: String? = null,
     val title: String = "",
     val contactId: Long? = null,
+    /** Групповая ветка: входящие пузыри подписываются именем отправителя. */
+    val isGroup: Boolean = false,
 ) : NavKey
 
 private const val SCENE_CONVERSATIONS = "conversations"
@@ -176,13 +178,14 @@ fun MessagesNavHost(
                             ),
                     ) {
                         ConversationsScreen(
-                            onOpenChat = { threadId, address, title, contactId ->
+                            onOpenChat = { threadId, address, title, contactId, isGroup ->
                                 backStack.add(
                                     ChatKey(
                                         threadId = threadId,
                                         address = address,
                                         title = title,
                                         contactId = contactId,
+                                        isGroup = isGroup,
                                     ),
                                 )
                             },
@@ -200,13 +203,14 @@ fun MessagesNavHost(
                         metadata = ListDetailSceneStrategy.detailPane(sceneKey = SCENE_CONVERSATIONS),
                     ) {
                         ArchiveScreen(
-                            onOpenChat = { threadId, address, title, contactId ->
+                            onOpenChat = { threadId, address, title, contactId, isGroup ->
                                 backStack.add(
                                     ChatKey(
                                         threadId = threadId,
                                         address = address,
                                         title = title,
                                         contactId = contactId,
+                                        isGroup = isGroup,
                                     ),
                                 )
                             },
@@ -257,6 +261,7 @@ fun MessagesNavHost(
                             address = key.address,
                             title = key.title,
                             contactId = key.contactId,
+                            isGroup = key.isGroup,
                             onBack = dropUnlessResumed { backStack.removeLastOrNull() },
                             showBackButton = !isMediumOrWider,
                         )

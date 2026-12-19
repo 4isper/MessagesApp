@@ -57,6 +57,8 @@
 
     <string name="delete">消去</string>
     <string name="action_undo">元に戻す</string>
+    <string name="action_close">閉じる</string>
+    <string name="action_share">共有</string>
     <string name="chat_message_menu_copy">コピー</string>
     <string name="chat_message_menu_delete">消去</string>
     <string name="chat_delete_message_title">メッセージを削除しますか?</string>
@@ -67,6 +69,20 @@
     <string name="chat_action_call">電話</string>
     <string name="chat_action_contact">オープンコンタクト</string>
     <string name="chat_action_add_contact">連絡先に追加</string>
+    <string name="chat_scroll_to_latest">最新までスクロール</string>
+    <string name="chat_message_actions_a11y">メッセージアクション</string>
+    <string name="chat_message_incoming_a11y">受信メッセージ</string>
+    <string name="chat_message_outgoing_a11y">送信メッセージ</string>
+    <string name="chat_message_menu_select">テキストを選択</string>
+    <string name="chat_message_menu_details">詳細</string>
+    <string name="chat_message_details_title">メッセージの詳細</string>
+    <string name="chat_detail_from">から</string>
+    <string name="chat_detail_to">に</string>
+    <string name="chat_detail_sim">SIM</string>
+    <string name="chat_detail_time">時間</string>
+    <string name="chat_detail_status">状態</string>
+    <string name="chat_detail_type">タイプ</string>
+    <string name="chat_draft_prefix">ドラフト: %1$s</string>
 
     <string name="conversations_menu_delete">会話を削除する</string>
     <string name="conversations_delete_title">会話を削除しますか?</string>

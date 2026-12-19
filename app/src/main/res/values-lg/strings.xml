@@ -57,6 +57,8 @@
 
     <string name="delete">Okusiimuula</string>
     <string name="action_undo">Okuzzaawo</string>
+    <string name="action_close">Ggalawo</string>
+    <string name="action_share">Gabanako</string>
     <string name="chat_message_menu_copy">Koppa</string>
     <string name="chat_message_menu_delete">Okusiimuula</string>
     <string name="chat_delete_message_title">Okusazaamu obubaka?</string>
@@ -67,6 +69,20 @@
     <string name="chat_action_call">Okuyita</string>
     <string name="chat_action_contact">Okukwatagana okuggulawo</string>
     <string name="chat_action_add_contact">Yongera ku bantu b’okwatagana nabo</string>
+    <string name="chat_scroll_to_latest">Ssenda ku bipya</string>
+    <string name="chat_message_actions_a11y">Ebikolwa by\'obubaka</string>
+    <string name="chat_message_incoming_a11y">Obubaka obuyingira</string>
+    <string name="chat_message_outgoing_a11y">Obubaka obufuluma</string>
+    <string name="chat_message_menu_select">Londa ebiwandiiko</string>
+    <string name="chat_message_menu_details">Ebisingawo</string>
+    <string name="chat_message_details_title">Ebikwata ku bubaka</string>
+    <string name="chat_detail_from">Okuva</string>
+    <string name="chat_detail_to">Ku</string>
+    <string name="chat_detail_sim">SIM</string>
+    <string name="chat_detail_time">Omulundi</string>
+    <string name="chat_detail_status">Ennyimirira</string>
+    <string name="chat_detail_type">Okuwandiika</string>
+    <string name="chat_draft_prefix">Ebbago: %1$s</string>
 
     <string name="conversations_menu_delete">Ssaako emboozi</string>
     <string name="conversations_delete_title">Okusazaamu emboozi?</string>

@@ -3,12 +3,14 @@ package com.m4isper.messagesapp.presentation.conversations
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.m4isper.messagesapp.domain.conversations.filterConversations
+import com.m4isper.messagesapp.domain.conversations.withDraftSnippets
 import com.m4isper.messagesapp.domain.model.ConversationList
 import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.domain.usecase.BlockConversationUseCase
 import com.m4isper.messagesapp.domain.usecase.DeleteConversationUseCase
 import com.m4isper.messagesapp.domain.usecase.MarkConversationReadUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
+import com.m4isper.messagesapp.domain.usecase.ObserveDraftsUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationArchivedUseCase
 import com.m4isper.messagesapp.domain.usecase.UnblockAddressUseCase
 import com.m4isper.messagesapp.presentation.common.DeleteWindow
@@ -66,6 +68,7 @@ class ConversationsViewModel(
     private val blockConversationUseCase: BlockConversationUseCase,
     private val unblockAddress: UnblockAddressUseCase,
     private val markConversationReadUseCase: MarkConversationReadUseCase,
+    observeDrafts: ObserveDraftsUseCase,
 ) : ViewModel() {
     private val query = MutableStateFlow("")
     private val refreshTrigger = MutableStateFlow(0)
@@ -86,7 +89,13 @@ class ConversationsViewModel(
         }
 
     val uiState: StateFlow<ConversationsUiState> =
-        combine(conversations, query, event, pendingDelete.window) { content, currentQuery, pendingEvent, window ->
+        combine(
+            conversations,
+            query,
+            event,
+            pendingDelete.window,
+            observeDrafts(),
+        ) { content, currentQuery, pendingEvent, window, drafts ->
             // Удаляемый диалог скрыт, пока открыто окно отмены: провайдер ещё не тронут.
             val pendingIds = window?.threadIds.orEmpty()
             val filtered =
@@ -98,7 +107,7 @@ class ConversationsViewModel(
                                     filterConversations(
                                         content.data.active.filterNot { it.threadId in pendingIds },
                                         currentQuery,
-                                    ),
+                                    ).withDraftSnippets(drafts),
                                 archived = content.data.archived.filterNot { it.threadId in pendingIds },
                             ),
                         )

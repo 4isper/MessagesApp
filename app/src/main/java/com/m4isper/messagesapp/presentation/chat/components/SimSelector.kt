@@ -48,9 +48,15 @@ fun SimSelector(
 ) {
     var sheetOpen by remember { mutableStateOf(false) }
     val spacing = LocalSpacing.current
-    val effectiveSimId = chosenSimId ?: defaultSimId
-    val selected = sims.firstOrNull { it.subscriptionId == effectiveSimId }
-    val label = selected?.label?.takeIf { it.isNotBlank() } ?: stringResource(R.string.chat_sim_default)
+    // Та же подпись, что у строки листа: «Default SIM (SIM 1)» или «SIM 2»,
+    // с фолбэком на номер позиции, если у карты нет имени.
+    val label =
+        if (chosenSimId == null) {
+            defaultSimDisplayLabel(sims, defaultSimId)
+        } else {
+            val index = sims.indexOfFirst { it.subscriptionId == chosenSimId }
+            if (index >= 0) simDisplayLabel(sims[index], index) else defaultSimDisplayLabel(sims, defaultSimId)
+        }
     Surface(
         modifier = modifier.fillMaxWidth(),
         color = MaterialTheme.colorScheme.surfaceContainer,
@@ -96,22 +102,23 @@ private fun SimPickerSheet(
     onDismiss: () -> Unit,
 ) {
     val spacing = LocalSpacing.current
-    val defaultSimLabel = sims.firstOrNull { it.subscriptionId == defaultSimId }?.label?.takeIf { it.isNotBlank() }
-    val defaultLabel =
-        if (defaultSimLabel == null) {
-            stringResource(R.string.chat_sim_default)
-        } else {
-            stringResource(R.string.chat_sim_default_with, defaultSimLabel)
-        }
     val options =
         buildList {
-            add(SimOption(value = null, label = defaultLabel, secondary = null, testTag = "sim_option_default"))
+            add(
+                SimOption(
+                    value = null,
+                    label = defaultSimDisplayLabel(sims, defaultSimId),
+                    secondary = null,
+                    testTag = "sim_option_default",
+                ),
+            )
             sims.forEachIndexed { index, sim ->
+                val name = simDisplayLabel(sim, index)
                 add(
                     SimOption(
                         value = sim.subscriptionId,
-                        label = sim.label.ifBlank { stringResource(R.string.chat_sim_fallback, index + 1) },
-                        secondary = sim.carrierName.takeIf { it.isNotBlank() && it != sim.label },
+                        label = name,
+                        secondary = sim.carrierName.takeIf { it.isNotBlank() && it != name && it != sim.label },
                         testTag = "sim_option_${sim.subscriptionId}",
                     ),
                 )
@@ -165,6 +172,27 @@ private fun SimPickerSheet(
                 }
             }
         }
+    }
+}
+
+/** Имя SIM для строки листа и чипа: имя карты, иначе «SIM <позиция>». */
+@Composable
+internal fun simDisplayLabel(
+    sim: SimInfo,
+    index: Int,
+): String = sim.label.ifBlank { stringResource(R.string.chat_sim_fallback, index + 1) }
+
+/** Подпись режима «SIM по умолчанию»: «Default SIM (SIM 1)» или просто «Default SIM». */
+@Composable
+internal fun defaultSimDisplayLabel(
+    sims: List<SimInfo>,
+    defaultSimId: Int?,
+): String {
+    val index = sims.indexOfFirst { it.subscriptionId == defaultSimId }
+    return if (index >= 0) {
+        stringResource(R.string.chat_sim_default_with, simDisplayLabel(sims[index], index))
+    } else {
+        stringResource(R.string.chat_sim_default)
     }
 }
 

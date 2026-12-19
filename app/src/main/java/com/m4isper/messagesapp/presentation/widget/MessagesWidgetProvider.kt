@@ -8,6 +8,7 @@ import android.content.Intent
 import android.content.pm.PackageManager
 import android.os.Handler
 import android.os.Looper
+import android.text.format.DateFormat
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.unit.DpSize
@@ -20,6 +21,7 @@ import androidx.glance.appwidget.GlanceAppWidget
 import androidx.glance.appwidget.PreviewSizeMode
 import androidx.glance.appwidget.SizeMode
 import androidx.glance.appwidget.provideContent
+import com.m4isper.messagesapp.presentation.common.format.timePatternFor
 import com.m4isper.messagesapp.presentation.settings.withAppLanguage
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -131,11 +133,13 @@ class MessagesGlanceWidget : GlanceAppWidget() {
                 MessagesWidgetState.NoPermission
             } else {
                 val localized = context.withAppLanguage()
+                val locale = localized.resources.configuration.locales[0]
                 widgetStateOf(
                     active = WidgetConversations.load(context),
                     strings = widgetStrings(localized),
-                    locale = localized.resources.configuration.locales[0],
+                    locale = locale,
                     zone = ZoneId.systemDefault(),
+                    timePattern = timePatternFor(locale, DateFormat.is24HourFormat(context)),
                 )
             }
         renderStatic(context, state)
@@ -173,8 +177,10 @@ class MessagesGlanceWidget : GlanceAppWidget() {
                 GlanceTheme {
                     // Канон: на низком виджете шапка отдаёт место списку.
                     val showTitleBar = LocalSize.current.height >= TITLE_BAR_MIN_HEIGHT
+                    val timePattern =
+                        timePatternFor(current.locale, DateFormat.is24HourFormat(context))
                     MessagesWidgetContent(
-                        state = widgetStateOf(current.active, current.strings, current.locale, zone),
+                        state = widgetStateOf(current.active, current.strings, current.locale, zone, timePattern),
                         strings = current.strings,
                         packageName = packageName,
                         openApp = openApp,

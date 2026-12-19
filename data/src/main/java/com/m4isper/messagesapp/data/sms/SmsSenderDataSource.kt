@@ -9,7 +9,6 @@ import android.os.Build
 import android.telephony.SmsManager
 import android.util.Log
 import com.m4isper.messagesapp.domain.model.Message
-import com.m4isper.messagesapp.domain.model.MessageStatus
 import com.m4isper.messagesapp.domain.model.SendFailureReason
 import com.m4isper.messagesapp.domain.model.SendMessageResult
 import com.m4isper.messagesapp.domain.repository.MessageSender
@@ -105,15 +104,15 @@ class SmsSenderDataSource(
             SendMessageResult.Queued(threadId = outbox.threadId)
         } catch (e: SecurityException) {
             Log.w(TAG, "SEND_SMS permission is missing", e)
-            markFailed(outbox)
+            discardOutbox(outbox)
             SendMessageResult.Rejected(SendFailureReason.PERMISSION_DENIED)
         } catch (e: IllegalArgumentException) {
             Log.e(TAG, "SmsManager rejected the message", e)
-            markFailed(outbox)
+            discardOutbox(outbox)
             SendMessageResult.Rejected(SendFailureReason.FAILED)
         } catch (e: IllegalStateException) {
             Log.e(TAG, "SmsManager is unavailable", e)
-            markFailed(outbox)
+            discardOutbox(outbox)
             SendMessageResult.Rejected(SendFailureReason.FAILED)
         }
 
@@ -130,11 +129,16 @@ class SmsSenderDataSource(
         }
     }
 
-    private fun markFailed(outbox: InsertedMessage) {
+    /**
+     * Синхронный отказ SmsManager: сообщение в сеть не ушло и в провайдере ещё
+     * не должно оставаться — убираем outbox-строку, текст остаётся черновиком
+     * (иначе получился бы failed-пузырь и тот же текст в поле ввода).
+     */
+    private fun discardOutbox(outbox: InsertedMessage) {
         try {
-            writer.updateMessageStatus(outbox.messageUri, MessageStatus.FAILED)
+            writer.deleteMessage(ContentUris.parseId(outbox.messageUri), isMms = false)
         } catch (e: SecurityException) {
-            Log.w(TAG, "Failed to mark message ${outbox.messageUri} as failed", e)
+            Log.w(TAG, "Failed to remove rejected outbox ${outbox.messageUri}", e)
         }
     }
 

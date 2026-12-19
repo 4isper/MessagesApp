@@ -6,6 +6,7 @@ import com.m4isper.messagesapp.domain.conversations.draftKey
 import com.m4isper.messagesapp.domain.conversations.simKey
 import com.m4isper.messagesapp.domain.model.AppSettings
 import com.m4isper.messagesapp.domain.model.Message
+import com.m4isper.messagesapp.domain.model.MessageStatus
 import com.m4isper.messagesapp.domain.model.SendFailureReason
 import com.m4isper.messagesapp.domain.model.SendMessageResult
 import com.m4isper.messagesapp.domain.model.SimInfo
@@ -54,6 +55,11 @@ private data class ChatTarget(
 sealed interface ChatEvent {
     data class SendFailed(
         val reason: SendFailureReason,
+    ) : ChatEvent
+
+    /** Асинхронный провал: строка из «Отправляется» перешла в «Не отправлено». */
+    data class Failed(
+        val message: Message,
     ) : ChatEvent
 
     data object MessageNotDeleted : ChatEvent
@@ -123,6 +129,14 @@ class ChatViewModel(
                         .catch { emit(Loadable.Error(it)) }
                 }
             }
+
+    private val seenStatuses = mutableMapOf<String, MessageStatus>()
+
+    init {
+        viewModelScope.launch {
+            messages.collect { content -> if (content is Loadable.Content) trackFailures(content.data) }
+        }
+    }
 
     private val conversationState: Flow<ChatUiState> =
         combine(target, messages, draft, isSending, event) { current, content, draftText, sending, pendingEvent ->
@@ -266,6 +280,26 @@ class ChatViewModel(
 
     fun onEventHandled() {
         event.value = null
+    }
+
+    /**
+     * Ловит асинхронный провал отправки: строка из «Отправляется» стала «Не отправлено».
+     * Синхронный отказ SmsManager сюда не попадает: строку провайдера убирает
+     * SmsSenderDataSource, а пользователю приходит ChatEvent.SendFailed.
+     */
+    private fun trackFailures(list: List<Message>) {
+        val alive = list.mapTo(mutableSetOf()) { it.stableKey }
+        seenStatuses.keys.retainAll(alive)
+        for (message in list) {
+            if (!message.isOutgoing) {
+                seenStatuses[message.stableKey] = message.status
+                continue
+            }
+            val previous = seenStatuses.put(message.stableKey, message.status)
+            if (message.status == MessageStatus.FAILED && previous == MessageStatus.SENDING) {
+                event.value = ChatEvent.Failed(message)
+            }
+        }
     }
 
     private fun markRead(threadId: Long) {

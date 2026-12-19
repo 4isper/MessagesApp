@@ -78,7 +78,7 @@ import kotlinx.coroutines.flow.filterNotNull
 
 @Composable
 fun ConversationsScreen(
-    onOpenChat: (threadId: Long, address: String, title: String, contactId: Long?) -> Unit,
+    onOpenChat: (threadId: Long, address: String, title: String, contactId: Long?, isGroup: Boolean) -> Unit,
     onNewChat: (address: String) -> Unit,
     onOpenArchive: () -> Unit,
     onOpenBlocked: () -> Unit,
@@ -307,7 +307,7 @@ private fun ConversationsScaffold(
     onSearchClose: () -> Unit,
     onQueryChange: (String) -> Unit,
     onRetry: () -> Unit,
-    onOpenChat: (threadId: Long, address: String, title: String, contactId: Long?) -> Unit,
+    onOpenChat: (threadId: Long, address: String, title: String, contactId: Long?, isGroup: Boolean) -> Unit,
     onNewMessageClick: () -> Unit,
     onSetDefault: () -> Unit,
     onDeleteRequest: (ConversationSummary) -> Unit,
@@ -408,6 +408,7 @@ private fun ConversationsScaffold(
                                         conversation.primary?.address.orEmpty(),
                                         conversation.title,
                                         conversation.primary?.contactId,
+                                        conversation.isGroup,
                                     )
                                 },
                                 onDeleteRequest = onDeleteRequest,

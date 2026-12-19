@@ -57,6 +57,8 @@
 
     <string name="delete">Удалить</string>
     <string name="action_undo">Отменить</string>
+    <string name="action_close">Закрыть</string>
+    <string name="action_share">Поделиться</string>
     <string name="chat_message_menu_copy">Копировать</string>
     <string name="chat_message_menu_delete">Удалить</string>
     <string name="chat_delete_message_title">Удалить сообщение?</string>
@@ -67,6 +69,20 @@
     <string name="chat_action_call">Позвонить</string>
     <string name="chat_action_contact">Открыть контакт</string>
     <string name="chat_action_add_contact">Добавить в контакты</string>
+    <string name="chat_scroll_to_latest">К последним сообщениям</string>
+    <string name="chat_message_actions_a11y">Действия с сообщением</string>
+    <string name="chat_message_incoming_a11y">Входящее сообщение</string>
+    <string name="chat_message_outgoing_a11y">Исходящее сообщение</string>
+    <string name="chat_message_menu_select">Выделить текст</string>
+    <string name="chat_message_menu_details">Детали</string>
+    <string name="chat_message_details_title">Детали сообщения</string>
+    <string name="chat_detail_from">От кого</string>
+    <string name="chat_detail_to">Кому</string>
+    <string name="chat_detail_sim">SIM</string>
+    <string name="chat_detail_time">Время</string>
+    <string name="chat_detail_status">Статус</string>
+    <string name="chat_detail_type">Тип</string>
+    <string name="chat_draft_prefix">Черновик: %1$s</string>
 
     <string name="conversations_menu_delete">Удалить диалог</string>
     <string name="conversations_delete_title">Удалить диалог?</string>

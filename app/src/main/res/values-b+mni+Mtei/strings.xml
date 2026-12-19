@@ -57,6 +57,8 @@
 
     <string name="delete">ꯃꯨꯊꯠꯄ</string>
     <string name="action_undo">ꯑꯟꯗꯣ ꯇꯧꯕꯥ꯫</string>
+    <string name="action_close">ꯀ꯭ꯂꯣꯖ ꯇꯧꯕꯥ꯫</string>
+    <string name="action_share">ꯁꯦꯌꯔ ꯇꯧꯕꯤꯌꯨ꯫</string>
     <string name="chat_message_menu_copy">ꯀꯣꯄꯤ ꯇꯧꯕꯥ꯫</string>
     <string name="chat_message_menu_delete">ꯃꯨꯊꯠꯄ</string>
     <string name="chat_delete_message_title">ꯃꯦꯁꯦꯖ ꯃꯨꯠꯊꯠꯄꯥ?</string>
@@ -67,6 +69,20 @@
     <string name="chat_action_call">ꯀꯧꯕ</string>
     <string name="chat_action_contact">ꯑꯣꯄꯟ ꯀꯟꯇꯦꯛꯇ ꯇꯧꯕꯥ꯫</string>
     <string name="chat_action_add_contact">ꯀꯟꯇꯦꯛꯇꯁꯤꯡꯗꯥ ꯍꯥꯄꯆꯤꯅꯕꯥ꯫</string>
+    <string name="chat_scroll_to_latest">ꯈ꯭ꯕꯥꯏꯗꯒꯤ ꯅꯧꯕꯥ ꯑꯣꯏꯅꯥ ꯁ꯭ꯛꯔꯣꯜ ꯇꯧꯕꯤꯌꯨ꯫</string>
+    <string name="chat_message_actions_a11y">ꯃꯦꯁꯦꯖ ꯑꯦꯛꯁꯅꯁꯤꯡ꯫</string>
+    <string name="chat_message_incoming_a11y">ꯂꯥꯀꯄꯥ ꯄꯥꯎꯖꯦꯜ꯫</string>
+    <string name="chat_message_outgoing_a11y">ꯑꯥꯎꯠꯒꯣꯌꯤꯡ ꯃꯦꯁꯦꯖ꯫</string>
+    <string name="chat_message_menu_select">ꯇꯦꯛꯁꯠ ꯈꯜꯂꯨ꯫</string>
+    <string name="chat_message_menu_details">ꯑꯀꯨꯞꯄ ꯃꯔꯣꯜ</string>
+    <string name="chat_message_details_title">ꯃꯦꯁꯦꯖꯒꯤ ꯑꯀꯨꯞꯄꯥ ꯃꯔꯣꯂꯁꯤꯡ꯫</string>
+    <string name="chat_detail_from">ꯗꯒꯤ</string>
+    <string name="chat_detail_to">ꯇꯨ</string>
+    <string name="chat_detail_sim">ꯁꯤꯝ</string>
+    <string name="chat_detail_time">ꯃꯇꯝ</string>
+    <string name="chat_detail_status">ꯊꯥꯛ</string>
+    <string name="chat_detail_type">ꯃꯈꯜ</string>
+    <string name="chat_draft_prefix">ꯗ꯭ꯔꯥꯐ꯭ꯠ: %1$s</string>
 
     <string name="conversations_menu_delete">ꯋꯥꯔꯤ ꯁꯥꯅꯕꯥ ꯑꯗꯨ ꯃꯨꯠꯊꯠꯄꯥ꯫</string>
     <string name="conversations_delete_title">ꯋꯥꯔꯤ ꯁꯥꯅꯕꯥ ꯑꯗꯨ ꯃꯨꯠꯊꯠꯄꯥ?</string>

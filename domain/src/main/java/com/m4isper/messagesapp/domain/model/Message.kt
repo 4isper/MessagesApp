@@ -40,6 +40,8 @@ data class Message(
     val isRead: Boolean,
     val isMms: Boolean = false,
     val subscriptionId: Int? = null,
+    /** Имя отправителя входящего из контактов (или его номер); у исходящих пусто. */
+    val senderLabel: String = "",
     /** Известный отчёт о доставке; `null`, пока отчёт не пришёл или не запрашивался. */
     val delivery: DeliveryState? = null,
 ) {

@@ -26,6 +26,8 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.focus.FocusRequester
+import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.input.KeyboardCapitalization
@@ -33,7 +35,11 @@ import androidx.compose.ui.unit.dp
 import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.ui.theme.LocalSpacing
 
-/** Нижняя панель переписки: поле ввода и круглая кнопка отправки. */
+/**
+ * Нижняя панель переписки: поле ввода и круглая кнопка отправки.
+ * Инсеты клавиатуры и навигационной панели применяются внутри фона Surface,
+ * поэтому панель непрозрачна до самого низа экрана и контент под ней не просвечивает.
+ */
 @Composable
 fun MessageComposer(
     draft: String,
@@ -41,19 +47,19 @@ fun MessageComposer(
     onSend: () -> Unit,
     sending: Boolean,
     modifier: Modifier = Modifier,
+    focusRequester: FocusRequester? = null,
 ) {
     val spacing = LocalSpacing.current
     Surface(
-        modifier =
-            modifier
-                .fillMaxWidth()
-                .windowInsetsPadding(
-                    WindowInsets.ime.union(WindowInsets.navigationBars).only(WindowInsetsSides.Bottom),
-                ),
+        modifier = modifier.fillMaxWidth(),
         color = MaterialTheme.colorScheme.surfaceContainer,
     ) {
         Row(
-            modifier = Modifier.padding(horizontal = spacing.m, vertical = spacing.s),
+            modifier =
+                Modifier
+                    .windowInsetsPadding(
+                        WindowInsets.ime.union(WindowInsets.navigationBars).only(WindowInsetsSides.Bottom),
+                    ).padding(horizontal = spacing.m, vertical = spacing.s),
             verticalAlignment = Alignment.Bottom,
         ) {
             OutlinedTextField(
@@ -66,7 +72,11 @@ fun MessageComposer(
                     KeyboardOptions(
                         capitalization = KeyboardCapitalization.Sentences,
                     ),
-                modifier = Modifier.weight(1f).testTag("chat_input"),
+                modifier =
+                    Modifier
+                        .weight(1f)
+                        .then(if (focusRequester != null) Modifier.focusRequester(focusRequester) else Modifier)
+                        .testTag("chat_input"),
             )
             Spacer(modifier = Modifier.width(spacing.s))
             FilledIconButton(

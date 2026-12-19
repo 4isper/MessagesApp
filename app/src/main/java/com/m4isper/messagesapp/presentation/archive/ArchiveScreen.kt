@@ -46,7 +46,7 @@ import kotlinx.coroutines.flow.filterNotNull
  */
 @Composable
 fun ArchiveScreen(
-    onOpenChat: (threadId: Long, address: String, title: String, contactId: Long?) -> Unit,
+    onOpenChat: (threadId: Long, address: String, title: String, contactId: Long?, isGroup: Boolean) -> Unit,
     onBack: () -> Unit,
     showBackButton: Boolean,
     modifier: Modifier = Modifier,
@@ -133,6 +133,7 @@ fun ArchiveScreen(
                                     conversation.primary?.address.orEmpty(),
                                     conversation.title,
                                     conversation.primary?.contactId,
+                                    conversation.isGroup,
                                 )
                             },
                             onDeleteRequest = { pendingDelete = it },

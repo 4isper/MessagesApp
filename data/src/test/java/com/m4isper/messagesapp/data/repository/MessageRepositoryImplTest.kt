@@ -1,5 +1,6 @@
 package com.m4isper.messagesapp.data.repository
 
+import com.m4isper.messagesapp.data.contacts.ContactsLookupDataSource
 import com.m4isper.messagesapp.data.sms.SharedPrefsDeliveryStore
 import com.m4isper.messagesapp.data.sms.SmsColumns
 import com.m4isper.messagesapp.data.sms.SmsReaderDataSource
@@ -32,6 +33,7 @@ class MessageRepositoryImplTest {
             reader = SmsReaderDataSource(context),
             writer = SmsWriterDataSource(context),
             deliveryStore = deliveryStore,
+            contacts = ContactsLookupDataSource(context),
         )
 
     @Test
@@ -146,4 +148,24 @@ class MessageRepositoryImplTest {
             status = MessageStatus.FAILED,
             isRead = true,
         )
+
+    @Test
+    fun `incoming messages get the sender label from contacts lookup`() =
+        runBlocking {
+            provider.onQuery = { call ->
+                when (call.uri.toString()) {
+                    "content://sms" ->
+                        cursorOf(
+                            smsRow(id = 1, type = SmsColumns.TYPE_INBOX, date = 100, read = 0),
+                            smsRow(id = 2, type = SmsColumns.TYPE_SENT, date = 200),
+                        )
+                    else -> null
+                }
+            }
+
+            val messages = repository.observeMessages(5L).first()
+
+            assertEquals("+79990000005", messages.first { it.id == 1L && !it.isMms }.senderLabel)
+            assertEquals("", messages.first { it.id == 2L && !it.isMms }.senderLabel)
+        }
 }

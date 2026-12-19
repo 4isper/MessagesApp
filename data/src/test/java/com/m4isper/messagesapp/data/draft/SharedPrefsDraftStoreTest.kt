@@ -1,5 +1,6 @@
 package com.m4isper.messagesapp.data.draft
 
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertEquals
 import org.junit.Test
@@ -33,5 +34,15 @@ class SharedPrefsDraftStoreTest {
             store.clear("thread:1")
             assertEquals("", store.load("thread:1"))
             assertEquals("Второй", store.load("thread:2"))
+        }
+
+    @Test
+    fun `observed drafts reflect saves and clears`() =
+        runBlocking {
+            val store = SharedPrefsDraftStore(context)
+            store.save("thread:1", "Черновик")
+            assertEquals(mapOf("thread:1" to "Черновик"), store.observeDrafts().first())
+            store.clear("thread:1")
+            assertEquals(emptyMap<String, String>(), store.observeDrafts().first())
         }
 }

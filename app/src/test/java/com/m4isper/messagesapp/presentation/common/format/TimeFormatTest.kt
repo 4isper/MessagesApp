@@ -9,6 +9,7 @@ import java.util.Locale
 class TimeFormatTest {
     private val zone = ZoneId.of("Europe/Moscow")
     private val locale = Locale.forLanguageTag("ru-RU")
+    private val usLocale = Locale.US
     private val today = LocalDate.of(2026, 12, 19)
     private val nowMillis =
         today
@@ -32,17 +33,33 @@ class TimeFormatTest {
             .toEpochMilli()
 
     @Test
-    fun `today shows hours and minutes`() {
+    fun `today shows time in the system 24 hour pattern`() {
         val result =
             formatConversationTime(
                 timestampMillis = millisOf(2026, 12, 19, 9, 5),
                 nowMillis = nowMillis,
                 zone = zone,
                 locale = locale,
+                timePattern = "HH:mm",
                 todayLabel = "Сегодня",
                 yesterdayLabel = "Вчера",
             )
         assertEquals("09:05", result)
+    }
+
+    @Test
+    fun `today follows the 12 hour pattern for us english`() {
+        val result =
+            formatConversationTime(
+                timestampMillis = millisOf(2026, 12, 19, 9, 5),
+                nowMillis = nowMillis,
+                zone = zone,
+                locale = usLocale,
+                timePattern = "h:mm a",
+                todayLabel = "Today",
+                yesterdayLabel = "Yesterday",
+            )
+        assertEquals("9:05 AM", result)
     }
 
     @Test
@@ -53,6 +70,7 @@ class TimeFormatTest {
                 nowMillis = nowMillis,
                 zone = zone,
                 locale = locale,
+                timePattern = "HH:mm",
                 todayLabel = "Сегодня",
                 yesterdayLabel = "Вчера",
             )
@@ -67,6 +85,7 @@ class TimeFormatTest {
                 nowMillis = nowMillis,
                 zone = zone,
                 locale = locale,
+                timePattern = "HH:mm",
                 todayLabel = "Сегодня",
                 yesterdayLabel = "Вчера",
             )
@@ -81,6 +100,7 @@ class TimeFormatTest {
                 nowMillis = nowMillis,
                 zone = zone,
                 locale = locale,
+                timePattern = "HH:mm",
                 todayLabel = "Сегодня",
                 yesterdayLabel = "Вчера",
             )
@@ -100,19 +120,29 @@ class TimeFormatTest {
     }
 
     @Test
-    fun `day header includes the year only for another year`() {
+    fun `day header earlier dates include the weekday and year only for another year`() {
         assertEquals(
-            "5 декабря",
+            "сб, 5 декабря",
             formatChatDayHeader(LocalDate.of(2026, 12, 5), today, locale, "Сегодня", "Вчера"),
         )
         assertEquals(
-            "5 декабря 2025",
+            "пт, 5 декабря 2025",
             formatChatDayHeader(LocalDate.of(2025, 12, 5), today, locale, "Сегодня", "Вчера"),
         )
     }
 
     @Test
-    fun `message time is hours and minutes`() {
-        assertEquals("07:45", formatMessageTime(millisOf(2026, 12, 19, 7, 45), zone, locale))
+    fun `message time follows the locale and system pattern`() {
+        assertEquals("07:45", formatMessageTime(millisOf(2026, 12, 19, 7, 45), zone, locale, "HH:mm"))
+        assertEquals("7:45 AM", formatMessageTime(millisOf(2026, 12, 19, 7, 45), zone, usLocale, "h:mm a"))
+        assertEquals("7:45 PM", formatMessageTime(millisOf(2026, 12, 19, 19, 45), zone, usLocale, "h:mm a"))
+    }
+
+    @Test
+    fun `message date time combines full date and system time`() {
+        assertEquals(
+            "19 декабря 2026, 09:05",
+            formatMessageDateTime(millisOf(2026, 12, 19, 9, 5), zone, locale, "HH:mm"),
+        )
     }
 }

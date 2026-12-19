@@ -2,6 +2,8 @@ package com.m4isper.messagesapp.domain
 
 import com.m4isper.messagesapp.domain.repository.DraftStore
 import com.m4isper.messagesapp.domain.usecase.SaveDraftUseCase
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.flowOf
 import kotlinx.coroutines.test.runTest
 import org.junit.jupiter.api.Assertions.assertEquals
 import org.junit.jupiter.api.Test
@@ -24,6 +26,8 @@ class SaveDraftUseCaseTest {
             saved.remove(key)
             cleared += key
         }
+
+        override fun observeDrafts(): Flow<Map<String, String>> = flowOf(saved.toMap())
     }
 
     @Test

@@ -52,6 +52,7 @@ import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.domain.model.SwipeAction
 import com.m4isper.messagesapp.presentation.common.format.displayLabel
 import com.m4isper.messagesapp.presentation.common.format.formatConversationTime
+import com.m4isper.messagesapp.presentation.common.format.rememberTimePattern
 import com.m4isper.messagesapp.ui.components.AppMenu
 import com.m4isper.messagesapp.ui.components.AppMenuDivider
 import com.m4isper.messagesapp.ui.components.AppMenuItem
@@ -276,19 +277,26 @@ private fun ConversationCardSurface(
     val context = LocalContext.current
     val locale = LocalConfiguration.current.locales[0]
     val zone = remember { ZoneId.systemDefault() }
+    val timePattern = rememberTimePattern()
     val timeText =
         formatConversationTime(
             timestampMillis = conversation.dateMillis,
             nowMillis = System.currentTimeMillis(),
             zone = zone,
             locale = locale,
+            timePattern = timePattern,
             todayLabel = stringResource(R.string.date_today),
             yesterdayLabel = stringResource(R.string.date_yesterday),
         )
     val title = conversation.title.ifBlank { stringResource(R.string.conversation_unknown) }.displayLabel()
+    val draftText = conversation.draft?.takeIf { it.isNotBlank() }
     val snippet =
-        conversation.snippet.ifBlank {
-            if (conversation.messageCount > 0) stringResource(R.string.chat_mms_placeholder) else ""
+        if (draftText != null) {
+            stringResource(R.string.chat_draft_prefix, draftText)
+        } else {
+            conversation.snippet.ifBlank {
+                if (conversation.messageCount > 0) stringResource(R.string.chat_mms_placeholder) else ""
+            }
         }
     val unreadDescription =
         if (conversation.hasUnread) {
@@ -348,10 +356,10 @@ private fun ConversationCardSurface(
                         text = snippet,
                         style = MaterialTheme.typography.bodyMedium,
                         color =
-                            if (conversation.hasUnread) {
-                                MaterialTheme.colorScheme.onSurface
-                            } else {
-                                MaterialTheme.colorScheme.onSurfaceVariant
+                            when {
+                                draftText != null -> MaterialTheme.colorScheme.primary
+                                conversation.hasUnread -> MaterialTheme.colorScheme.onSurface
+                                else -> MaterialTheme.colorScheme.onSurfaceVariant
                             },
                         maxLines = 1,
                         overflow = TextOverflow.Ellipsis,

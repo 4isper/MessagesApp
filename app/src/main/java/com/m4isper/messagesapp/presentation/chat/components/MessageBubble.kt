@@ -1,7 +1,9 @@
 package com.m4isper.messagesapp.presentation.chat.components
 
 import androidx.annotation.StringRes
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.combinedClickable
+import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -14,6 +16,7 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.text.selection.SelectionContainer
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.ContentCopy
@@ -21,6 +24,10 @@ import androidx.compose.material.icons.filled.Delete
 import androidx.compose.material.icons.filled.DoneAll
 import androidx.compose.material.icons.filled.ErrorOutline
 import androidx.compose.material.icons.filled.Image
+import androidx.compose.material.icons.filled.Info
+import androidx.compose.material.icons.filled.Refresh
+import androidx.compose.material.icons.filled.SelectAll
+import androidx.compose.material.icons.filled.Share
 import androidx.compose.material.icons.outlined.Schedule
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
@@ -30,33 +37,46 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.stateDescription
+import androidx.compose.ui.text.TextLayoutResult
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.domain.model.DeliveryState
 import com.m4isper.messagesapp.domain.model.Message
 import com.m4isper.messagesapp.domain.model.MessageStatus
+import com.m4isper.messagesapp.presentation.common.format.displayLabel
 import com.m4isper.messagesapp.presentation.common.format.formatMessageTime
+import com.m4isper.messagesapp.presentation.common.format.rememberTimePattern
 import com.m4isper.messagesapp.ui.components.AppMenu
+import com.m4isper.messagesapp.ui.components.AppMenuDivider
 import com.m4isper.messagesapp.ui.components.AppMenuItem
 import com.m4isper.messagesapp.ui.components.HapticImpact
 import com.m4isper.messagesapp.ui.components.performHapticFeedback
 import com.m4isper.messagesapp.ui.theme.LocalSpacing
+import com.m4isper.messagesapp.ui.theme.PillShape
 import java.time.ZoneId
 
 /**
  * Пузырь сообщения: входящие слева, исходящие справа, с временем и статусом.
- * Долгое нажатие открывает меню «Копировать / Удалить», тап по неотправленному —
- * повторная отправка.
+ * Ширина — по содержимому до [MAX_BUBBLE_WIDTH], мета-строка прижата к концу
+ * пузыря. Ссылки, почта и номера в тексте кликабельны; долгое нажатие открывает
+ * меню действий (повтор, копировать, поделиться, выделить текст, детали, удалить).
+ * Тап по неотправленному пузырю повторяет отправку.
  */
 @Composable
 fun MessageBubble(
@@ -65,25 +85,23 @@ fun MessageBubble(
     onCopy: () -> Unit,
     onDelete: () -> Unit,
     modifier: Modifier = Modifier,
+    showSender: Boolean = false,
+    selecting: Boolean = false,
+    hasSelection: Boolean = false,
+    onSelect: () -> Unit = {},
+    onExitSelection: () -> Unit = {},
+    onShare: () -> Unit = {},
+    onDetails: () -> Unit = {},
 ) {
+    val spacing = LocalSpacing.current
     val outgoing = message.isOutgoing
-    val containerColor =
-        if (outgoing) {
-            MaterialTheme.colorScheme.primaryContainer
-        } else {
-            MaterialTheme.colorScheme.surfaceContainerHigh
-        }
-    val contentColor =
-        if (outgoing) {
-            MaterialTheme.colorScheme.onPrimaryContainer
-        } else {
-            MaterialTheme.colorScheme.onSurface
-        }
+    val colors = bubbleColors(outgoing, outgoing && message.status == MessageStatus.FAILED)
     val locale = LocalConfiguration.current.locales[0]
+    val timePattern = rememberTimePattern()
     val zone = remember { ZoneId.systemDefault() }
     val timeText =
-        remember(message.timestampMillis, locale) {
-            formatMessageTime(message.timestampMillis, zone, locale)
+        remember(message.timestampMillis, locale, timePattern) {
+            formatMessageTime(message.timestampMillis, zone, locale, timePattern)
         }
 
     Row(
@@ -92,53 +110,131 @@ fun MessageBubble(
     ) {
         if (outgoing) Spacer(modifier = Modifier.weight(BUBBLE_EDGE_WEIGHT))
         Box(modifier = Modifier.weight(BUBBLE_WEIGHT, fill = false)) {
-            BubbleSurface(
-                message = message,
-                containerColor = containerColor,
-                contentColor = contentColor,
-                timeText = timeText,
-                onRetry = onRetry,
-                onCopy = onCopy,
-                onDelete = onDelete,
-            )
+            Column(horizontalAlignment = Alignment.Start) {
+                if (showSender && !outgoing) {
+                    val sender = message.senderLabel.ifBlank { message.address }.displayLabel()
+                    if (sender.isNotBlank()) {
+                        Text(
+                            text = sender,
+                            style = MaterialTheme.typography.labelMedium,
+                            color = MaterialTheme.colorScheme.primary,
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis,
+                            modifier =
+                                Modifier
+                                    .padding(start = spacing.s, bottom = SENDER_GAP)
+                                    .testTag("bubble_sender_${message.stableKey}"),
+                        )
+                    }
+                }
+                BubbleSurface(
+                    message = message,
+                    outgoing = outgoing,
+                    containerColor = colors.container,
+                    contentColor = colors.content,
+                    timeText = timeText,
+                    selecting = selecting,
+                    hasSelection = hasSelection,
+                    onRetry = onRetry,
+                    onCopy = onCopy,
+                    onShare = onShare,
+                    onDetails = onDetails,
+                    onDelete = onDelete,
+                    onSelect = onSelect,
+                    onExitSelection = onExitSelection,
+                )
+            }
         }
         if (!outgoing) Spacer(modifier = Modifier.weight(BUBBLE_EDGE_WEIGHT))
     }
 }
 
+private data class BubbleColors(
+    val container: Color,
+    val content: Color,
+)
+
+/** Цвета пузыря: исходящие — primaryContainer, упавшие — errorContainer, входящие — surfaceContainerHigh. */
+@Composable
+private fun bubbleColors(
+    outgoing: Boolean,
+    failed: Boolean,
+): BubbleColors =
+    when {
+        !outgoing -> BubbleColors(MaterialTheme.colorScheme.surfaceContainerHigh, MaterialTheme.colorScheme.onSurface)
+        failed -> BubbleColors(MaterialTheme.colorScheme.errorContainer, MaterialTheme.colorScheme.onErrorContainer)
+        else -> BubbleColors(MaterialTheme.colorScheme.primaryContainer, MaterialTheme.colorScheme.onPrimaryContainer)
+    }
+
 @Composable
 private fun BubbleSurface(
     message: Message,
+    outgoing: Boolean,
     containerColor: Color,
     contentColor: Color,
     timeText: String,
+    selecting: Boolean,
+    hasSelection: Boolean,
     onRetry: () -> Unit,
     onCopy: () -> Unit,
+    onShare: () -> Unit,
+    onDetails: () -> Unit,
     onDelete: () -> Unit,
+    onSelect: () -> Unit,
+    onExitSelection: () -> Unit,
 ) {
     val spacing = LocalSpacing.current
     val context = LocalContext.current
-    val outgoing = message.isOutgoing
-    val failed = message.status == MessageStatus.FAILED
+    val failed = outgoing && message.status == MessageStatus.FAILED
     val shape = bubbleShape(outgoing)
+    val directionLabel =
+        stringResource(if (outgoing) R.string.chat_message_outgoing_a11y else R.string.chat_message_incoming_a11y)
     var menuOpen by remember { mutableStateOf(false) }
+    val handleTap: () -> Unit = {
+        when {
+            hasSelection -> onExitSelection()
+            failed -> onRetry()
+        }
+    }
+    val handleLongPress: () -> Unit = {
+        if (hasSelection) {
+            onExitSelection()
+        } else {
+            performHapticFeedback(context, HapticImpact.Light)
+            menuOpen = true
+        }
+    }
+    val clickModifier =
+        if (selecting) {
+            Modifier
+        } else {
+            Modifier.combinedClickable(
+                onClick = handleTap,
+                onLongClick = handleLongPress,
+                onLongClickLabel = stringResource(R.string.chat_message_actions_a11y),
+                onClickLabel = if (failed) stringResource(R.string.chat_retry_action) else null,
+            )
+        }
     Box {
         Surface(
             color = containerColor,
             contentColor = contentColor,
             shape = shape,
+            border =
+                if (outgoing) {
+                    null
+                } else {
+                    BorderStroke(
+                        INCOMING_BORDER_WIDTH,
+                        MaterialTheme.colorScheme.outlineVariant.copy(alpha = INCOMING_BORDER_ALPHA),
+                    )
+                },
             modifier =
                 Modifier
                     .widthIn(max = MAX_BUBBLE_WIDTH)
                     .clip(shape)
-                    .combinedClickable(
-                        onClick = { if (failed) onRetry() },
-                        onLongClick = {
-                            performHapticFeedback(context, HapticImpact.Light)
-                            menuOpen = true
-                        },
-                        onClickLabel = if (failed) stringResource(R.string.chat_retry_action) else null,
-                    ),
+                    .then(clickModifier)
+                    .semantics { stateDescription = directionLabel },
         ) {
             Column(
                 modifier =
@@ -149,22 +245,46 @@ private fun BubbleSurface(
                         bottom = spacing.xs,
                     ),
             ) {
-                BubbleBody(message = message, contentColor = contentColor)
+                BubbleBody(
+                    message = message,
+                    contentColor = contentColor,
+                    selecting = selecting,
+                    onTap = handleTap,
+                    onLongPress = handleLongPress,
+                )
                 Spacer(modifier = Modifier.height(spacing.xs))
                 BubbleMeta(
                     message = message,
                     timeText = timeText,
                     metaColor = contentColor.copy(alpha = META_ALPHA),
+                    modifier = Modifier.align(Alignment.End),
                 )
             }
         }
         BubbleMenu(
             expanded = menuOpen,
-            hasText = message.body.isNotBlank(),
+            message = message,
+            failed = failed,
             onDismiss = { menuOpen = false },
+            onRetry = {
+                menuOpen = false
+                onRetry()
+            },
             onCopy = {
                 menuOpen = false
                 onCopy()
+            },
+            onShare = {
+                menuOpen = false
+                onShare()
+            },
+            onSelect = {
+                menuOpen = false
+                onSelect()
+            },
+            onDetails = {
+                menuOpen = false
+                onDetails()
             },
             onDelete = {
                 menuOpen = false
@@ -177,19 +297,48 @@ private fun BubbleSurface(
 @Composable
 private fun BubbleMenu(
     expanded: Boolean,
-    hasText: Boolean,
+    message: Message,
+    failed: Boolean,
     onDismiss: () -> Unit,
+    onRetry: () -> Unit,
     onCopy: () -> Unit,
+    onShare: () -> Unit,
+    onSelect: () -> Unit,
+    onDetails: () -> Unit,
     onDelete: () -> Unit,
 ) {
+    val hasText = message.body.isNotBlank()
     AppMenu(expanded = expanded, onDismissRequest = onDismiss) {
+        if (failed) {
+            AppMenuItem(
+                text = stringResource(R.string.retry),
+                onClick = onRetry,
+                icon = Icons.Filled.Refresh,
+            )
+        }
         if (hasText) {
             AppMenuItem(
                 text = stringResource(R.string.chat_message_menu_copy),
                 onClick = onCopy,
                 icon = Icons.Filled.ContentCopy,
             )
+            AppMenuItem(
+                text = stringResource(R.string.action_share),
+                onClick = onShare,
+                icon = Icons.Filled.Share,
+            )
+            AppMenuItem(
+                text = stringResource(R.string.chat_message_menu_select),
+                onClick = onSelect,
+                icon = Icons.Filled.SelectAll,
+            )
         }
+        AppMenuItem(
+            text = stringResource(R.string.chat_message_menu_details),
+            onClick = onDetails,
+            icon = Icons.Filled.Info,
+        )
+        AppMenuDivider()
         AppMenuItem(
             text = stringResource(R.string.chat_message_menu_delete),
             onClick = onDelete,
@@ -220,6 +369,9 @@ private fun bubbleShape(outgoing: Boolean): RoundedCornerShape =
 private fun BubbleBody(
     message: Message,
     contentColor: Color,
+    selecting: Boolean,
+    onTap: () -> Unit,
+    onLongPress: () -> Unit,
 ) {
     val spacing = LocalSpacing.current
     if (message.isMms && message.body.isBlank()) {
@@ -236,12 +388,47 @@ private fun BubbleBody(
                 color = contentColor,
             )
         }
-    } else {
+        return
+    }
+    val uriHandler = LocalUriHandler.current
+    val linked = remember(message.body, contentColor) { linkifyMessage(message.body, contentColor) }
+    var layoutResult by remember(message.stableKey) { mutableStateOf<TextLayoutResult?>(null) }
+    // Жест читает актуальные layout и колбэки через состояние: иначе pointerInput
+    // с ключом linked навсегда запомнил бы layout = null и старые hasSelection/failed.
+    val currentLayout = rememberUpdatedState(layoutResult)
+    val currentOnTap = rememberUpdatedState(onTap)
+    val currentOnLongPress = rememberUpdatedState(onLongPress)
+    val gestureModifier =
+        if (selecting) {
+            Modifier
+        } else {
+            Modifier.pointerInput(linked) {
+                detectTapGestures(
+                    onTap = { position ->
+                        val link = linkAtTap(linked.links, currentLayout.value, position)
+                        if (link != null) {
+                            runCatching { uriHandler.openUri(link.url) }
+                        } else {
+                            currentOnTap.value()
+                        }
+                    },
+                    onLongPress = { currentOnLongPress.value() },
+                )
+            }
+        }
+    val body: @Composable () -> Unit = {
         Text(
-            text = message.body,
+            text = linked.text,
             style = MaterialTheme.typography.bodyLarge,
             color = contentColor,
+            onTextLayout = { layoutResult = it },
+            modifier = Modifier.testTag("bubble_body_${message.stableKey}").then(gestureModifier),
         )
+    }
+    if (selecting) {
+        SelectionContainer { body() }
+    } else {
+        body()
     }
 }
 
@@ -250,46 +437,84 @@ private fun BubbleMeta(
     message: Message,
     timeText: String,
     metaColor: Color,
+    modifier: Modifier = Modifier,
 ) {
     val spacing = LocalSpacing.current
-    val failed = message.status == MessageStatus.FAILED
+    val failed = message.isOutgoing && message.status == MessageStatus.FAILED
     val notDelivered =
         message.isOutgoing && message.status == MessageStatus.SENT && message.delivery == DeliveryState.FAILED
-    Row(
-        modifier = Modifier.fillMaxWidth(),
-        horizontalArrangement = Arrangement.End,
-        verticalAlignment = Alignment.CenterVertically,
-    ) {
-        if (message.isOutgoing && failed) {
-            MetaStatusText(text = stringResource(R.string.chat_status_failed))
-            Spacer(modifier = Modifier.width(spacing.xs))
-        } else if (notDelivered) {
-            MetaStatusText(text = stringResource(R.string.chat_status_not_delivered))
-            Spacer(modifier = Modifier.width(spacing.xs))
-        }
+    Row(modifier = modifier, verticalAlignment = Alignment.CenterVertically) {
         Text(
             text = timeText,
             style = MaterialTheme.typography.labelSmall,
             color = metaColor,
+            maxLines = 1,
         )
-        if (message.isOutgoing) {
-            Spacer(modifier = Modifier.width(spacing.xs))
-            OutgoingStatusIcon(
-                status = message.status,
-                delivery = message.delivery,
-                tint = if (failed || notDelivered) MaterialTheme.colorScheme.error else metaColor,
-            )
+        when {
+            failed -> {
+                Spacer(modifier = Modifier.width(spacing.xs))
+                ErrorStatus(
+                    text =
+                        stringResource(R.string.chat_status_failed) + RETRY_SEPARATOR + stringResource(R.string.retry),
+                    color = MaterialTheme.colorScheme.error,
+                    pill = false,
+                )
+            }
+            notDelivered -> {
+                Spacer(modifier = Modifier.width(spacing.xs))
+                ErrorStatus(
+                    text = stringResource(R.string.chat_status_not_delivered),
+                    color = MaterialTheme.colorScheme.error,
+                    pill = true,
+                )
+            }
+            message.isOutgoing -> {
+                Spacer(modifier = Modifier.width(spacing.xs))
+                OutgoingStatusIcon(
+                    status = message.status,
+                    delivery = message.delivery,
+                    tint = metaColor,
+                )
+            }
         }
     }
 }
 
+/** Статус ошибки: красный текст с иконкой; у отчёта о доставке — ещё и тональная плашка. */
 @Composable
-private fun MetaStatusText(text: String) {
-    Text(
-        text = text,
-        style = MaterialTheme.typography.labelSmall,
-        color = MaterialTheme.colorScheme.error,
-    )
+private fun ErrorStatus(
+    text: String,
+    color: Color,
+    pill: Boolean,
+) {
+    val spacing = LocalSpacing.current
+    val content: @Composable () -> Unit = {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Icon(
+                imageVector = Icons.Filled.ErrorOutline,
+                contentDescription = null,
+                tint = color,
+                modifier = Modifier.size(STATUS_ICON_SIZE),
+            )
+            Spacer(modifier = Modifier.width(ERROR_ICON_GAP))
+            Text(
+                text = text,
+                style = MaterialTheme.typography.labelSmall,
+                color = color,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis,
+            )
+        }
+    }
+    if (pill) {
+        Surface(color = MaterialTheme.colorScheme.errorContainer, shape = PillShape) {
+            Box(modifier = Modifier.padding(horizontal = spacing.xs, vertical = ERROR_PILL_VERTICAL)) {
+                content()
+            }
+        }
+    } else {
+        content()
+    }
 }
 
 @Composable
@@ -335,6 +560,12 @@ private val BUBBLE_TAIL_RADIUS = 4.dp
 private val MAX_BUBBLE_WIDTH = 420.dp
 private val META_ICON_SIZE = 18.dp
 private val STATUS_ICON_SIZE = 14.dp
-private const val META_ALPHA = 0.72f
+private val SENDER_GAP = 2.dp
+private val ERROR_ICON_GAP = 2.dp
+private val ERROR_PILL_VERTICAL = 1.dp
+private val INCOMING_BORDER_WIDTH = 0.5.dp
+private const val INCOMING_BORDER_ALPHA = 0.7f
+private const val META_ALPHA = 0.9f
+private const val RETRY_SEPARATOR = " · "
 private const val BUBBLE_EDGE_WEIGHT = 0.14f
 private const val BUBBLE_WEIGHT = 0.86f
