@@ -51,6 +51,7 @@ import androidx.lifecycle.compose.LifecycleResumeEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.domain.model.ConversationSummary
+import com.m4isper.messagesapp.domain.model.SearchMessageHit
 import com.m4isper.messagesapp.presentation.common.Loadable
 import com.m4isper.messagesapp.presentation.common.format.displayLabel
 import com.m4isper.messagesapp.presentation.common.permissions.hasCoreSmsPermissions
@@ -59,6 +60,7 @@ import com.m4isper.messagesapp.presentation.common.permissions.smsPermissionsToR
 import com.m4isper.messagesapp.presentation.common.sms.defaultSmsRoleIntent
 import com.m4isper.messagesapp.presentation.common.sms.isDefaultSmsApp
 import com.m4isper.messagesapp.presentation.conversations.components.ConversationList
+import com.m4isper.messagesapp.presentation.conversations.components.ConversationSearchResults
 import com.m4isper.messagesapp.presentation.conversations.components.ConversationsTopBar
 import com.m4isper.messagesapp.presentation.conversations.components.DefaultSmsBanner
 import com.m4isper.messagesapp.presentation.conversations.components.HeaderCollapseState
@@ -79,6 +81,7 @@ import kotlinx.coroutines.flow.filterNotNull
 @Composable
 fun ConversationsScreen(
     onOpenChat: (threadId: Long, address: String, title: String, contactId: Long?, isGroup: Boolean) -> Unit,
+    onOpenSearchHit: (SearchMessageHit, ConversationSummary?) -> Unit = { _, _ -> },
     onNewChat: (address: String) -> Unit,
     onOpenArchive: () -> Unit,
     onOpenBlocked: () -> Unit,
@@ -174,6 +177,8 @@ fun ConversationsScreen(
         onQueryChange = viewModel::onQueryChange,
         onRetry = viewModel::refresh,
         onOpenChat = onOpenChat,
+        onOpenSearchHit = onOpenSearchHit,
+        searchHits = uiState.searchHits,
         onNewMessageClick = { showNewMessageDialog = true },
         onSetDefault = { defaultSmsRoleIntent(context)?.let(roleLauncher::launch) },
         onDeleteRequest = { pendingDelete = it },
@@ -303,6 +308,7 @@ private fun ConversationsEventEffect(
 }
 
 @OptIn(ExperimentalMaterial3Api::class)
+@Suppress("CyclomaticComplexMethod") // Осознанно: каркас собирает поиск, пустые состояния и список в одном месте.
 @Composable
 private fun ConversationsScaffold(
     uiState: ConversationsUiState,
@@ -314,6 +320,8 @@ private fun ConversationsScaffold(
     onQueryChange: (String) -> Unit,
     onRetry: () -> Unit,
     onOpenChat: (threadId: Long, address: String, title: String, contactId: Long?, isGroup: Boolean) -> Unit,
+    onOpenSearchHit: (SearchMessageHit, ConversationSummary?) -> Unit,
+    searchHits: List<SearchMessageHit>,
     onNewMessageClick: () -> Unit,
     onSetDefault: () -> Unit,
     onDeleteRequest: (ConversationSummary) -> Unit,
@@ -405,32 +413,55 @@ private fun ConversationsScaffold(
                         )
                     Loadable.Empty ->
                         ConversationsEmptyState(query = "", onClearSearch = onSearchClose)
-                    is Loadable.Content ->
-                        if (content.data.active.isEmpty()) {
-                            ConversationsEmptyState(query = uiState.query, onClearSearch = onSearchClose)
-                        } else {
-                            ConversationList(
-                                conversations = content.data.active,
-                                onOpenChat = { conversation ->
-                                    onOpenChat(
-                                        conversation.threadId,
-                                        conversation.primary?.address.orEmpty(),
-                                        conversation.title,
-                                        conversation.primary?.contactId,
-                                        conversation.isGroup,
-                                    )
-                                },
-                                onDeleteRequest = onDeleteRequest,
-                                onSwipeDeleteRequest = onSwipeDeleteRequest,
-                                onToggleArchive = onArchiveRequest,
-                                onBlockRequest = onBlockRequest,
-                                onMarkReadRequest = onMarkReadRequest,
-                                onMarkUnreadRequest = onMarkUnreadRequest,
-                                onTogglePin = onTogglePinRequest,
-                                onToggleMute = onToggleMuteRequest,
-                                bottomPadding = innerPadding.calculateBottomPadding() + spacing.fabClearance,
+                    is Loadable.Content -> {
+                        val searching = searchMode && uiState.query.isNotBlank()
+                        val openConversation: (ConversationSummary) -> Unit = { conversation ->
+                            onOpenChat(
+                                conversation.threadId,
+                                conversation.primary?.address.orEmpty(),
+                                conversation.title,
+                                conversation.primary?.contactId,
+                                conversation.isGroup,
                             )
                         }
+                        when {
+                            searching && content.data.active.isEmpty() && searchHits.isEmpty() ->
+                                ConversationsEmptyState(query = uiState.query, onClearSearch = onSearchClose)
+                            searching ->
+                                ConversationSearchResults(
+                                    conversations = content.data.active,
+                                    hits = searchHits,
+                                    query = uiState.query,
+                                    onOpenChat = openConversation,
+                                    onOpenHit = onOpenSearchHit,
+                                    onDeleteRequest = onDeleteRequest,
+                                    onSwipeDeleteRequest = onSwipeDeleteRequest,
+                                    onArchiveRequest = onArchiveRequest,
+                                    onBlockRequest = onBlockRequest,
+                                    onMarkReadRequest = onMarkReadRequest,
+                                    onMarkUnreadRequest = onMarkUnreadRequest,
+                                    onTogglePin = onTogglePinRequest,
+                                    onToggleMute = onToggleMuteRequest,
+                                    bottomPadding = innerPadding.calculateBottomPadding() + spacing.fabClearance,
+                                )
+                            content.data.active.isEmpty() ->
+                                ConversationsEmptyState(query = "", onClearSearch = onSearchClose)
+                            else ->
+                                ConversationList(
+                                    conversations = content.data.active,
+                                    onOpenChat = openConversation,
+                                    onDeleteRequest = onDeleteRequest,
+                                    onSwipeDeleteRequest = onSwipeDeleteRequest,
+                                    onToggleArchive = onArchiveRequest,
+                                    onBlockRequest = onBlockRequest,
+                                    onMarkReadRequest = onMarkReadRequest,
+                                    onMarkUnreadRequest = onMarkUnreadRequest,
+                                    onTogglePin = onTogglePinRequest,
+                                    onToggleMute = onToggleMuteRequest,
+                                    bottomPadding = innerPadding.calculateBottomPadding() + spacing.fabClearance,
+                                )
+                        }
+                    }
                 }
             }
         }

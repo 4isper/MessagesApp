@@ -68,6 +68,8 @@ data class ChatKey(
     val isGroup: Boolean = false,
     /** Пересланный текст, который нужно подмешать в черновик при открытии. */
     val prefill: String? = null,
+    /** Сообщение из поиска: к нему лента прокрутится при открытии. */
+    val focusMessageKey: String? = null,
 ) : NavKey
 
 private const val SCENE_CONVERSATIONS = "conversations"
@@ -191,6 +193,22 @@ fun MessagesNavHost(
                                     ),
                                 )
                             },
+                            onOpenSearchHit = { hit, conversation ->
+                                val address = conversation?.primary?.address?.takeIf { it.isNotBlank() } ?: hit.address
+                                val title =
+                                    conversation?.title?.takeIf { it.isNotBlank() }
+                                        ?: hit.senderLabel.ifBlank { hit.address }
+                                backStack.add(
+                                    ChatKey(
+                                        threadId = hit.threadId,
+                                        address = address,
+                                        title = title,
+                                        contactId = conversation?.primary?.contactId,
+                                        isGroup = conversation?.isGroup ?: false,
+                                        focusMessageKey = hit.messageKey,
+                                    ),
+                                )
+                            },
                             onNewChat = { address ->
                                 backStack.add(ChatKey(threadId = null, address = address, title = address))
                             },
@@ -265,6 +283,7 @@ fun MessagesNavHost(
                             contactId = key.contactId,
                             isGroup = key.isGroup,
                             prefill = key.prefill,
+                            focusMessageKey = key.focusMessageKey,
                             onForward = { target, body ->
                                 openChat(
                                     backStack = backStack,

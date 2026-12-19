@@ -2,10 +2,7 @@ package com.m4isper.messagesapp.presentation.chat
 
 import android.content.ClipData
 import android.content.ClipboardManager
-import android.content.Context
-import android.content.Intent
 import android.os.Build
-import android.widget.Toast
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.RepeatMode
@@ -44,6 +41,7 @@ import androidx.compose.material.icons.filled.MarkChatUnread
 import androidx.compose.material.icons.filled.MoreVert
 import androidx.compose.material.icons.filled.Person
 import androidx.compose.material.icons.filled.PersonAdd
+import androidx.compose.material.icons.filled.Search
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -56,6 +54,7 @@ import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.SnackbarResult
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -79,7 +78,6 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
-import androidx.lifecycle.compose.LifecycleResumeEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.domain.model.ConversationSummary
@@ -95,8 +93,6 @@ import com.m4isper.messagesapp.presentation.common.contacts.dialNumber
 import com.m4isper.messagesapp.presentation.common.contacts.openContact
 import com.m4isper.messagesapp.presentation.common.format.displayLabel
 import com.m4isper.messagesapp.presentation.common.format.formatChatDayHeader
-import com.m4isper.messagesapp.presentation.incoming.IncomingSmsNotifier
-import com.m4isper.messagesapp.presentation.incoming.VisibleChat
 import com.m4isper.messagesapp.ui.adaptive.ReadingColumn
 import com.m4isper.messagesapp.ui.adaptive.ReadingWidth
 import com.m4isper.messagesapp.ui.components.AppMenu
@@ -123,6 +119,7 @@ fun ChatScreen(
     contactId: Long?,
     isGroup: Boolean,
     prefill: String? = null,
+    focusMessageKey: String? = null,
     onForward: (ConversationSummary, String) -> Unit = { _, _ -> },
     onBack: () -> Unit,
     showBackButton: Boolean,
@@ -139,45 +136,40 @@ fun ChatScreen(
     var forwardMessage by remember { mutableStateOf<Message?>(null) }
     val inputFocusRequester = remember { FocusRequester() }
     val keyboard = LocalSoftwareKeyboardController.current
-    var autoFocusRequested by remember { mutableStateOf(false) }
+    var searchOpen by remember { mutableStateOf(false) }
+    var searchQuery by remember { mutableStateOf("") }
+    var matchIndex by remember { mutableStateOf(0) }
 
     LaunchedEffect(threadId, address, title, contactId, prefill) {
         viewModel.open(threadId = threadId, address = address, title = title, contactId = contactId, prefill = prefill)
     }
 
     val messages = (uiState.content as? Loadable.Content)?.data
-    LifecycleResumeEffect(uiState.threadId) {
-        val visibleThreadId = uiState.threadId
-        if (visibleThreadId != null) VisibleChat.enter(visibleThreadId)
-        onPauseOrDispose { if (visibleThreadId != null) VisibleChat.leave(visibleThreadId) }
+    val matchKeys = remember(messages, searchQuery) { matchMessageKeys(messages, searchQuery) }
+    LaunchedEffect(searchQuery) { matchIndex = 0 }
+    val safeMatch = safeMatchIndex(matchIndex, matchKeys.size)
+    val activeMatchKey = matchKeys.getOrNull(safeMatch)
+    BackHandler(enabled = searchOpen) {
+        searchOpen = false
+        searchQuery = ""
     }
-    LaunchedEffect(uiState.threadId, messages?.size) {
-        val visibleThreadId = uiState.threadId
-        if (visibleThreadId != null && messages != null) {
-            // Переписка на экране: уведомление по ней больше не нужно, а входящие прочитаны.
-            IncomingSmsNotifier.cancel(context, visibleThreadId)
-            viewModel.markRead()
-        }
-    }
-    LaunchedEffect(uiState.threadId) {
-        uiState.threadId?.let { IncomingSmsNotifier.cancel(context, it) }
-    }
+    ChatPresenceEffects(
+        threadId = uiState.threadId,
+        address = uiState.address,
+        content = uiState.content,
+        hasMessages = messages != null,
+        onMarkRead = viewModel::markRead,
+        onAutoFocus = {
+            runCatching { inputFocusRequester.requestFocus() }
+            keyboard?.show()
+        },
+    )
     ChatEventEffect(
         event = uiState.event,
         snackbarHostState = snackbarHostState,
         onHandled = viewModel::onEventHandled,
         onRetry = viewModel::retry,
     )
-    // Новый пустой чат (SENDTO/«Новое сообщение») сразу открывает клавиатуру:
-    // для существующих переписок поле ввода не фокусируем, чтобы не мешать чтению.
-    LaunchedEffect(uiState.threadId, uiState.address, uiState.content) {
-        if (shouldAutoFocusNewChat(uiState.threadId, uiState.address, uiState.content, autoFocusRequested)) {
-            autoFocusRequested = true
-            runCatching { inputFocusRequester.requestFocus() }
-            keyboard?.show()
-        }
-    }
-
     val copiedText = stringResource(R.string.chat_copied)
     val onCopyOtp: (String) -> Unit = { code -> copyToClipboard(context, code, copiedText) }
     val onCopy: (Message) -> Unit = { message ->
@@ -193,13 +185,30 @@ fun ChatScreen(
     Scaffold(
         modifier = modifier.fillMaxSize(),
         topBar = {
-            ChatTopBar(
+            ChatTopBarHost(
+                searchOpen = searchOpen,
+                searchQuery = searchQuery,
+                onSearchQueryChange = { searchQuery = it },
+                matchesCount = matchKeys.size,
+                currentIndex = if (matchKeys.isEmpty()) 0 else safeMatch + 1,
+                onPrevMatch = {
+                    if (matchKeys.isNotEmpty()) {
+                        matchIndex =
+                            (safeMatch - 1 + matchKeys.size) % matchKeys.size
+                    }
+                },
+                onNextMatch = { if (matchKeys.isNotEmpty()) matchIndex = (safeMatch + 1) % matchKeys.size },
+                onCloseSearch = {
+                    searchOpen = false
+                    searchQuery = ""
+                },
                 title = uiState.title,
                 address = uiState.address,
                 contactId = uiState.contactId,
                 threadId = uiState.threadId,
                 showBackButton = showBackButton,
                 onBack = onBack,
+                onSearchOpen = { searchOpen = true },
                 onCopyNumber = { copyToClipboard(context, uiState.address, copiedText) },
                 onMarkUnread =
                     if (uiState.threadId != null) {
@@ -236,6 +245,10 @@ fun ChatScreen(
                     threadId = uiState.threadId,
                     showGroupSenders = isGroup,
                     bottomPadding = spacing.s,
+                    initialFocusKey = focusMessageKey,
+                    scrollToKey = if (searchOpen && searchQuery.isNotBlank()) activeMatchKey else null,
+                    highlightQuery = if (searchOpen) searchQuery.trim() else "",
+                    autoScrollPaused = searchOpen,
                     onRefresh = viewModel::refresh,
                     onRetry = viewModel::retry,
                     onCopy = onCopy,
@@ -283,30 +296,49 @@ fun ChatScreen(
     }
 }
 
-/** Копирует текст в буфер; на Android 13+ системное подтверждение уже показывает сама система. */
-private fun copyToClipboard(
-    context: Context,
-    text: String,
-    copiedLabel: String,
-) {
-    if (text.isBlank()) return
-    context
-        .getSystemService(ClipboardManager::class.java)
-        ?.setPrimaryClip(ClipData.newPlainText(null, text))
-    if (Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU) {
-        Toast.makeText(context, copiedLabel, Toast.LENGTH_SHORT).show()
-    }
-}
-
-/** Автофокус нужен только новому пустому чату (SENDTO/«Новое сообщение»), и один раз. */
-internal fun shouldAutoFocusNewChat(
-    threadId: Long?,
+@Composable
+private fun ChatTopBarHost(
+    searchOpen: Boolean,
+    searchQuery: String,
+    onSearchQueryChange: (String) -> Unit,
+    matchesCount: Int,
+    currentIndex: Int,
+    onPrevMatch: () -> Unit,
+    onNextMatch: () -> Unit,
+    onCloseSearch: () -> Unit,
+    title: String,
     address: String,
-    content: Loadable<List<Message>>,
-    alreadyRequested: Boolean,
-): Boolean {
-    if (alreadyRequested || threadId != null || address.isBlank()) return false
-    return content == Loadable.Empty
+    contactId: Long?,
+    threadId: Long?,
+    showBackButton: Boolean,
+    onBack: () -> Unit,
+    onSearchOpen: () -> Unit,
+    onCopyNumber: () -> Unit,
+    onMarkUnread: (() -> Unit)?,
+) {
+    if (searchOpen) {
+        ChatSearchTopBar(
+            query = searchQuery,
+            onQueryChange = onSearchQueryChange,
+            matchesCount = matchesCount,
+            currentIndex = currentIndex,
+            onPrev = onPrevMatch,
+            onNext = onNextMatch,
+            onClose = onCloseSearch,
+        )
+    } else {
+        ChatTopBar(
+            title = title,
+            address = address,
+            contactId = contactId,
+            threadId = threadId,
+            showBackButton = showBackButton,
+            onBack = onBack,
+            onSearch = onSearchOpen,
+            onCopyNumber = onCopyNumber,
+            onMarkUnread = onMarkUnread,
+        )
+    }
 }
 
 @Composable
@@ -315,6 +347,10 @@ private fun ChatContent(
     threadId: Long?,
     showGroupSenders: Boolean,
     bottomPadding: Dp,
+    initialFocusKey: String?,
+    scrollToKey: String?,
+    highlightQuery: String,
+    autoScrollPaused: Boolean,
     onRefresh: () -> Unit,
     onRetry: (Message) -> Unit,
     onCopy: (Message) -> Unit,
@@ -345,6 +381,10 @@ private fun ChatContent(
                 threadId = threadId,
                 showGroupSenders = showGroupSenders,
                 bottomPadding = bottomPadding,
+                initialFocusKey = initialFocusKey,
+                scrollToKey = scrollToKey,
+                highlightQuery = highlightQuery,
+                autoScrollPaused = autoScrollPaused,
                 onRetry = onRetry,
                 onCopy = onCopy,
                 onCopyOtp = onCopyOtp,
@@ -354,18 +394,6 @@ private fun ChatContent(
                 onDetails = onDetails,
             )
     }
-}
-
-private fun shareMessage(
-    context: Context,
-    body: String,
-) {
-    if (body.isBlank()) return
-    val send =
-        Intent(Intent.ACTION_SEND)
-            .setType("text/plain")
-            .putExtra(Intent.EXTRA_TEXT, body)
-    runCatching { context.startActivity(Intent.createChooser(send, context.getString(R.string.action_share))) }
 }
 
 @Composable
@@ -411,6 +439,7 @@ private fun ChatTopBar(
     threadId: Long?,
     showBackButton: Boolean,
     onBack: () -> Unit,
+    onSearch: () -> Unit,
     onCopyNumber: () -> Unit,
     onMarkUnread: (() -> Unit)?,
 ) {
@@ -467,6 +496,15 @@ private fun ChatTopBar(
             actions = {
                 if (!address.isNullOrBlank()) {
                     Row(modifier = Modifier.padding(end = edgeInset)) {
+                        IconButton(
+                            onClick = onSearch,
+                            modifier = Modifier.testTag("chat_search"),
+                        ) {
+                            Icon(
+                                imageVector = Icons.Filled.Search,
+                                contentDescription = stringResource(R.string.chat_search_a11y),
+                            )
+                        }
                         IconButton(
                             onClick = { dialNumber(context, address) },
                             modifier = Modifier.testTag("chat_call"),
@@ -627,12 +665,17 @@ private fun ChatBubblesSkeleton(modifier: Modifier = Modifier) {
     }
 }
 
+@Suppress("CyclomaticComplexMethod") // Осознанно: лента держит автоскролл, пагинацию и поиск в одном состоянии.
 @Composable
 private fun ChatTimelineList(
     messages: List<Message>,
     threadId: Long?,
     showGroupSenders: Boolean,
     bottomPadding: Dp,
+    initialFocusKey: String?,
+    scrollToKey: String?,
+    highlightQuery: String,
+    autoScrollPaused: Boolean,
     onRetry: (Message) -> Unit,
     onCopy: (Message) -> Unit,
     onCopyOtp: (String) -> Unit,
@@ -648,22 +691,40 @@ private fun ChatTimelineList(
     val todayLabel = stringResource(R.string.date_today)
     val yesterdayLabel = stringResource(R.string.date_yesterday)
     val scrollToLatestLabel = stringResource(R.string.chat_scroll_to_latest)
-    val timeline = remember(messages, zone) { buildChatTimeline(messages, zone) }
+    val showOlderLabel = stringResource(R.string.chat_show_older)
+    // Длинные ветки рисуются окном: сначала последние сообщения, более ранние — по кнопке.
+    var visibleCount by remember(threadId) { mutableStateOf(PAGE_SIZE) }
+    val visibleMessages =
+        remember(messages, visibleCount) {
+            if (messages.size <= visibleCount) messages else messages.takeLast(visibleCount)
+        }
+    val timeline = remember(visibleMessages, zone) { buildChatTimeline(visibleMessages, zone) }
     val listState = rememberLazyListState()
     val scope = rememberCoroutineScope()
     var initialScrollDone by remember(threadId) { mutableStateOf(false) }
     var previousCount by remember(threadId) { mutableStateOf(0) }
     var unseenNew by remember(threadId) { mutableStateOf(false) }
     var selectingKey by remember(threadId) { mutableStateOf<String?>(null) }
+    var pendingAnchorKey by remember(threadId) { mutableStateOf<String?>(null) }
+    var pendingAnchorOffset by remember(threadId) { mutableStateOf(0) }
 
     LaunchedEffect(timeline.size, threadId) {
         if (timeline.isEmpty()) {
             previousCount = 0
             return@LaunchedEffect
         }
+        if (pendingAnchorKey != null) {
+            previousCount = timeline.size
+            return@LaunchedEffect
+        }
         val lastIndex = timeline.lastIndex
         if (!initialScrollDone || previousCount == 0) {
-            listState.scrollToItem(lastIndex)
+            val focusIndex =
+                timeline.indexOfFirst { item ->
+                    item is ChatTimelineItem.Bubble &&
+                        item.message.stableKey == initialFocusKey
+                }
+            listState.scrollToItem(if (focusIndex >= 0) focusIndex else lastIndex)
             initialScrollDone = true
             previousCount = timeline.size
             unseenNew = false
@@ -679,12 +740,36 @@ private fun ChatTimelineList(
             appended && (timeline.lastOrNull() as? ChatTimelineItem.Bubble)?.message?.isOutgoing == true
         previousCount = timeline.size
         if (!appended) return@LaunchedEffect
+        if (autoScrollPaused) {
+            unseenNew = true
+            return@LaunchedEffect
+        }
         if (shouldAutoScrollToLatest(previous, visibleLast, ownLast)) {
             unseenNew = false
             listState.animateScrollToItem(lastIndex)
         } else {
             // Пользователь читает историю: не дёргаем ленту, а показываем кнопку «к последним».
             unseenNew = true
+        }
+    }
+    // Догрузка более ранних сообщений: держим на месте сообщение, которое читали до подгрузки.
+    LaunchedEffect(timeline.size, visibleCount) {
+        val anchor = pendingAnchorKey ?: return@LaunchedEffect
+        val index = timeline.indexOfFirst { item -> item.key == anchor }
+        if (index >= 0) {
+            val extra = if (visibleMessages.size < messages.size) 1 else 0
+            listState.scrollToItem(index + extra, pendingAnchorOffset)
+        }
+        pendingAnchorKey = null
+    }
+    // Поиск в переписке: переход к активному совпадению по стрелкам.
+    LaunchedEffect(scrollToKey) {
+        val key = scrollToKey ?: return@LaunchedEffect
+        if (!initialScrollDone) return@LaunchedEffect
+        val index = timeline.indexOfFirst { item -> item is ChatTimelineItem.Bubble && item.message.stableKey == key }
+        if (index >= 0) {
+            val extra = if (visibleMessages.size < messages.size) 1 else 0
+            listState.animateScrollToItem(index + extra)
         }
     }
     // Пользователь сам докрутил до низа — кнопка «к последним» больше не нужна.
@@ -694,6 +779,7 @@ private fun ChatTimelineList(
         }
     }
     BackHandler(enabled = selectingKey != null) { selectingKey = null }
+    val hasOlder = visibleMessages.size < messages.size
 
     Box(modifier = Modifier.fillMaxSize()) {
         LazyColumn(
@@ -701,6 +787,29 @@ private fun ChatTimelineList(
             modifier = Modifier.fillMaxSize().testTag("chat_list"),
             contentPadding = PaddingValues(start = spacing.m, end = spacing.m, top = spacing.s, bottom = bottomPadding),
         ) {
+            if (hasOlder) {
+                item(key = LOAD_OLDER_KEY) {
+                    Box(
+                        modifier = Modifier.fillMaxWidth().padding(vertical = spacing.xs),
+                        contentAlignment = Alignment.Center,
+                    ) {
+                        TextButton(
+                            onClick = {
+                                val visibleItems = listState.layoutInfo.visibleItemsInfo
+                                val anchor =
+                                    visibleItems.firstOrNull { item -> item.key != LOAD_OLDER_KEY }
+                                        ?: visibleItems.firstOrNull()
+                                pendingAnchorKey = anchor?.key as? String
+                                pendingAnchorOffset = anchor?.offset ?: 0
+                                visibleCount = (visibleCount + PAGE_SIZE).coerceAtMost(messages.size)
+                            },
+                            modifier = Modifier.testTag("chat_show_older"),
+                        ) {
+                            Text(showOlderLabel)
+                        }
+                    }
+                }
+            }
             items(
                 items = timeline,
                 key = { item -> item.key },
@@ -727,6 +836,7 @@ private fun ChatTimelineList(
                             onDetails = { onDetails(message) },
                             onCopyOtp = onCopyOtp,
                             onDelete = { onDelete(message) },
+                            highlightQuery = highlightQuery,
                             modifier = Modifier.padding(vertical = spacing.xs),
                         )
                     }
@@ -742,7 +852,7 @@ private fun ChatTimelineList(
             SmallFloatingActionButton(
                 onClick = {
                     unseenNew = false
-                    scope.launch { listState.animateScrollToItem(timeline.lastIndex) }
+                    scope.launch { listState.animateScrollToItem(timeline.lastIndex + if (hasOlder) 1 else 0) }
                 },
                 modifier = Modifier.testTag("chat_scroll_to_latest"),
             ) {
@@ -776,6 +886,8 @@ private fun DayHeader(text: String) {
     }
 }
 
+private const val PAGE_SIZE = 60
+private const val LOAD_OLDER_KEY = "load-older"
 private const val SKELETON_ROWS = 4
 private const val SKELETON_MIN_ALPHA = 0.35f
 private const val SKELETON_MAX_ALPHA = 0.75f

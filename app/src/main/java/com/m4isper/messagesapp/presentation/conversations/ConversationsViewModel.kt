@@ -6,12 +6,14 @@ import com.m4isper.messagesapp.domain.conversations.filterConversations
 import com.m4isper.messagesapp.domain.conversations.withDraftSnippets
 import com.m4isper.messagesapp.domain.model.ConversationList
 import com.m4isper.messagesapp.domain.model.ConversationSummary
+import com.m4isper.messagesapp.domain.model.SearchMessageHit
 import com.m4isper.messagesapp.domain.usecase.BlockConversationUseCase
 import com.m4isper.messagesapp.domain.usecase.DeleteConversationUseCase
 import com.m4isper.messagesapp.domain.usecase.MarkConversationReadUseCase
 import com.m4isper.messagesapp.domain.usecase.MarkConversationUnreadUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveDraftsUseCase
+import com.m4isper.messagesapp.domain.usecase.SearchMessagesUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationArchivedUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationMutedUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationPinnedUseCase
@@ -24,6 +26,8 @@ import dev.zacsweers.metro.ContributesIntoMap
 import dev.zacsweers.metro.Inject
 import dev.zacsweers.metrox.viewmodel.ViewModelKey
 import kotlinx.coroutines.ExperimentalCoroutinesApi
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
@@ -58,6 +62,8 @@ data class ConversationsUiState(
     val content: Loadable<ConversationList> = Loadable.Loading,
     val event: ConversationsEvent? = null,
     val deleteWindow: DeleteWindow? = null,
+    /** Найденные по тексту сообщения во всех ветках (полнотекстовый поиск). */
+    val searchHits: List<SearchMessageHit> = emptyList(),
 )
 
 @OptIn(ExperimentalCoroutinesApi::class)
@@ -75,8 +81,11 @@ class ConversationsViewModel(
     private val markConversationUnreadUseCase: MarkConversationUnreadUseCase,
     private val setConversationPinned: SetConversationPinnedUseCase,
     private val setConversationMuted: SetConversationMutedUseCase,
+    private val searchMessages: SearchMessagesUseCase,
     observeDrafts: ObserveDraftsUseCase,
 ) : ViewModel() {
+    private val searchHits = MutableStateFlow<List<SearchMessageHit>>(emptyList())
+    private var searchJob: Job? = null
     private val query = MutableStateFlow("")
     private val refreshTrigger = MutableStateFlow(0)
     private val event = MutableStateFlow<ConversationsEvent?>(null)
@@ -126,7 +135,7 @@ class ConversationsViewModel(
                 event = pendingEvent,
                 deleteWindow = window,
             )
-        }.stateIn(
+        }.combine(searchHits) { state, hits -> state.copy(searchHits = hits) }.stateIn(
             scope = viewModelScope,
             started = SharingStarted.WhileSubscribed(STOP_TIMEOUT_MILLIS),
             initialValue = ConversationsUiState(),
@@ -134,6 +143,18 @@ class ConversationsViewModel(
 
     fun onQueryChange(value: String) {
         query.value = value
+        searchJob?.cancel()
+        val trimmed = value.trim()
+        if (trimmed.isEmpty()) {
+            searchHits.value = emptyList()
+            return
+        }
+        searchJob =
+            viewModelScope.launch {
+                delay(SEARCH_DEBOUNCE_MS)
+                val hits = runCatching { searchMessages(trimmed) }.getOrDefault(emptyList())
+                if (query.value.trim() == trimmed) searchHits.value = hits
+            }
     }
 
     fun togglePinned(
@@ -217,5 +238,6 @@ class ConversationsViewModel(
 
     private companion object {
         const val STOP_TIMEOUT_MILLIS = 5_000L
+        const val SEARCH_DEBOUNCE_MS = 250L
     }
 }

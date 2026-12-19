@@ -1,0 +1,116 @@
+package com.m4isper.messagesapp.presentation.chat
+
+import android.content.ClipData
+import android.content.ClipboardManager
+import android.content.Context
+import android.content.Intent
+import android.os.Build
+import android.widget.Toast
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.platform.LocalContext
+import androidx.lifecycle.compose.LifecycleResumeEffect
+import com.m4isper.messagesapp.R
+import com.m4isper.messagesapp.domain.model.Message
+import com.m4isper.messagesapp.presentation.common.Loadable
+import com.m4isper.messagesapp.presentation.incoming.IncomingSmsNotifier
+import com.m4isper.messagesapp.presentation.incoming.VisibleChat
+
+/** Ключи сообщений, в тексте которых встречается запрос поиска по переписке. */
+internal fun matchMessageKeys(
+    messages: List<Message>?,
+    query: String,
+): List<String> {
+    val needle = query.trim()
+    if (needle.isEmpty()) return emptyList()
+    return messages
+        .orEmpty()
+        .filter { message ->
+            message.body.contains(needle, ignoreCase = true)
+        }.map { it.stableKey }
+}
+
+/** Индекс активного совпадения всегда в границах списка, даже если выдача изменилась. */
+internal fun safeMatchIndex(
+    index: Int,
+    matchesCount: Int,
+): Int = if (matchesCount == 0) 0 else index.coerceIn(0, matchesCount - 1)
+
+/** Автофокус нужен только новому пустому чату (SENDTO/«Новое сообщение»), и один раз. */
+internal fun shouldAutoFocusNewChat(
+    threadId: Long?,
+    address: String,
+    content: Loadable<List<Message>>,
+    alreadyRequested: Boolean,
+): Boolean {
+    if (alreadyRequested || threadId != null || address.isBlank()) return false
+    return content == Loadable.Empty
+}
+
+/** Копирует текст в буфер; на Android 13+ системное подтверждение уже показывает сама система. */
+internal fun copyToClipboard(
+    context: Context,
+    text: String,
+    copiedLabel: String,
+) {
+    if (text.isBlank()) return
+    context
+        .getSystemService(ClipboardManager::class.java)
+        ?.setPrimaryClip(ClipData.newPlainText(null, text))
+    if (Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU) {
+        Toast.makeText(context, copiedLabel, Toast.LENGTH_SHORT).show()
+    }
+}
+
+internal fun shareMessage(
+    context: Context,
+    body: String,
+) {
+    if (body.isBlank()) return
+    val send =
+        Intent(Intent.ACTION_SEND)
+            .setType("text/plain")
+            .putExtra(Intent.EXTRA_TEXT, body)
+    runCatching { context.startActivity(Intent.createChooser(send, context.getString(R.string.action_share))) }
+}
+
+/**
+ * Эффекты присутствия в открытом чате: вход/выход из VisibleChat, снятие
+ * уведомления и отметка о прочтении, одноразовый автофокус нового пустого чата.
+ */
+@Composable
+internal fun ChatPresenceEffects(
+    threadId: Long?,
+    address: String,
+    content: Loadable<List<Message>>,
+    hasMessages: Boolean,
+    onMarkRead: () -> Unit,
+    onAutoFocus: () -> Unit,
+) {
+    val context = LocalContext.current
+    var autoFocusRequested by remember { mutableStateOf(false) }
+    LifecycleResumeEffect(threadId) {
+        if (threadId != null) VisibleChat.enter(threadId)
+        onPauseOrDispose { if (threadId != null) VisibleChat.leave(threadId) }
+    }
+    LaunchedEffect(threadId, hasMessages) {
+        if (threadId != null && hasMessages) {
+            // Переписка на экране: уведомление по ней больше не нужно, а входящие прочитаны.
+            IncomingSmsNotifier.cancel(context, threadId)
+            onMarkRead()
+        }
+    }
+    LaunchedEffect(threadId) {
+        threadId?.let { IncomingSmsNotifier.cancel(context, it) }
+    }
+    LaunchedEffect(threadId, address, content) {
+        if (shouldAutoFocusNewChat(threadId, address, content, autoFocusRequested)) {
+            autoFocusRequested = true
+            onAutoFocus()
+        }
+    }
+}

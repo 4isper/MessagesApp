@@ -95,6 +95,7 @@ fun MessageBubble(
     onForward: () -> Unit = {},
     onDetails: () -> Unit = {},
     onCopyOtp: (String) -> Unit = {},
+    highlightQuery: String = "",
 ) {
     val spacing = LocalSpacing.current
     val outgoing = message.isOutgoing
@@ -138,6 +139,7 @@ fun MessageBubble(
                     timeText = timeText,
                     selecting = selecting,
                     hasSelection = hasSelection,
+                    highlightQuery = highlightQuery,
                     onRetry = onRetry,
                     onCopy = onCopy,
                     onShare = onShare,
@@ -180,6 +182,7 @@ private fun BubbleSurface(
     timeText: String,
     selecting: Boolean,
     hasSelection: Boolean,
+    highlightQuery: String,
     onRetry: () -> Unit,
     onCopy: () -> Unit,
     onShare: () -> Unit,
@@ -248,6 +251,7 @@ private fun BubbleSurface(
                     message = message,
                     contentColor = contentColor,
                     selecting = selecting,
+                    highlightQuery = highlightQuery,
                     onTap = handleTap,
                     onLongPress = handleLongPress,
                 )
@@ -387,6 +391,7 @@ private fun BubbleBody(
     message: Message,
     contentColor: Color,
     selecting: Boolean,
+    highlightQuery: String,
     onTap: () -> Unit,
     onLongPress: () -> Unit,
 ) {
@@ -408,7 +413,11 @@ private fun BubbleBody(
         return
     }
     val uriHandler = LocalUriHandler.current
-    val linked = remember(message.body, contentColor) { linkifyMessage(message.body, contentColor) }
+    val highlightColor = MaterialTheme.colorScheme.primary.copy(alpha = SEARCH_HIGHLIGHT_ALPHA)
+    val linked =
+        remember(message.body, contentColor, highlightQuery, highlightColor) {
+            linkifyMessage(message.body, contentColor, highlightQuery, highlightColor)
+        }
     var layoutResult by remember(message.stableKey) { mutableStateOf<TextLayoutResult?>(null) }
     // Жест читает актуальные layout и колбэки через состояние: иначе pointerInput
     // с ключом linked навсегда запомнил бы layout = null и старые hasSelection/failed.
@@ -615,6 +624,7 @@ private val SENDER_GAP = 2.dp
 private val ERROR_ICON_GAP = 2.dp
 private val ERROR_PILL_VERTICAL = 1.dp
 private val OTP_ICON_SIZE = 14.dp
+private const val SEARCH_HIGHLIGHT_ALPHA = 0.24f
 private const val META_ALPHA = 0.9f
 private const val RETRY_SEPARATOR = " · "
 private const val BUBBLE_EDGE_WEIGHT = 0.14f

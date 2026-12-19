@@ -22,6 +22,15 @@ class MessageLinksTest {
     }
 
     @Test
+    fun `search query adds highlight style over plain text`() {
+        val linked =
+            linkifyMessage("Код 1234, снова 1234", Color.Blue, highlightQuery = "1234", highlightColor = Color.Yellow)
+
+        assertEquals(2, linked.text.spanStyles.count { it.item.background == Color.Yellow })
+        assertTrue(linked.links.isEmpty())
+    }
+
+    @Test
     fun `plain text has no links`() {
         val linked = linkifyMessage("Просто сообщение без ссылок", Color.Blue)
 

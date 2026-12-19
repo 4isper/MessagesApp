@@ -34,6 +34,8 @@ data class LinkifiedMessage(
 fun linkifyMessage(
     text: String,
     linkColor: Color,
+    highlightQuery: String = "",
+    highlightColor: Color = Color.Unspecified,
 ): LinkifiedMessage {
     val spannable =
         SpannableString(text).also { spannable ->
@@ -45,7 +47,7 @@ fun linkifyMessage(
             .sortedBy { spannable.getSpanStart(it) }
     val linked = spannable.toString()
     val links = mutableListOf<MessageLink>()
-    val annotated =
+    val base =
         buildAnnotatedString {
             var cursor = 0
             for (span in spans) {
@@ -61,7 +63,34 @@ fun linkifyMessage(
             }
             append(linked.substring(cursor))
         }
-    return LinkifiedMessage(text = annotated, links = links)
+    val needle = highlightQuery.trim()
+    val ranges = if (needle.isEmpty()) emptyList() else matchRanges(linked, needle)
+    if (ranges.isEmpty() || highlightColor == Color.Unspecified) return LinkifiedMessage(text = base, links = links)
+    val highlighted =
+        buildAnnotatedString {
+            append(base)
+            ranges.forEach { range ->
+                addStyle(SpanStyle(background = highlightColor), range.first, range.last + 1)
+            }
+        }
+    return LinkifiedMessage(text = highlighted, links = links)
+}
+
+/** Диапазоны вхождений запроса без учёта регистра: для подсветки поиска в пузыре. */
+internal fun matchRanges(
+    text: String,
+    needle: String,
+): List<IntRange> {
+    if (needle.isEmpty()) return emptyList()
+    val result = mutableListOf<IntRange>()
+    var from = 0
+    while (from <= text.length - needle.length) {
+        val index = text.indexOf(needle, from, ignoreCase = true)
+        if (index < 0) break
+        result += index until index + needle.length
+        from = index + needle.length
+    }
+    return result
 }
 
 /** Ссылка под точкой тапа внутри текста; `null`, если попали в обычное слово. */
