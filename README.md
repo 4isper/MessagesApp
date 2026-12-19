@@ -6,20 +6,22 @@ The app is a full default SMS handler: it receives `SMS_DELIVER`, writes incomin
 
 ## Status
 
-Second slice (v0.1.0): conversation list, chat, sending, receiving, notifications, default SMS role request, adaptive layout.
+Current build (v0.1.0): conversation list, archive and blocking, chat with drafts and message actions, sending, receiving, rich notifications, default SMS role request, adaptive layout.
 
-- **Conversation list** — threads from `content://mms-sms/conversations`, last message, time, unread badges, search across names, numbers and message text, avatars from contacts (photo or initials); long-press to delete a thread and its messages.
+- **Conversation list** — threads from `content://mms-sms/conversations`, last message, time, unread badges, search across names, numbers and message text, avatars from contacts (photo or initials); long-press to archive, block the number or delete the thread with its messages.
+- **Archive** — archived conversations are hidden from the main list and shown on a separate screen; a new incoming SMS returns the conversation to the main list.
+- **Blocked numbers** — blocking hides the conversation and silences notifications; blocked messages stay in the provider and come back after unblocking. Numbers are matched by digits, so formatting and the `+7`/`8` prefix don't matter.
 - **Chat** — SMS and MMS messages of a thread, day headers, incoming/outgoing bubbles, delivery status (sending / sent / failed), MMS placeholder, message composer, auto-scroll, marks the thread read and cancels its notification.
 - **Drafts** — the composer text is saved per thread (or per address for a chat that has no thread yet) as you type, restored when the chat is reopened, and cleared after a successful send.
 - **Message actions** — long-press a bubble to copy the text or delete the message; tap a failed message to resend it through the same provider row, so it is updated rather than duplicated.
 - **Header actions** — call the number in the dialer, open the contact card, or add an unknown number to contacts.
 - **Sending** — the message is written to the provider as `outbox` first (so it appears immediately as "sending"), then handed to `SmsManager`; `SmsSentReceiver` moves it to `sent` or `failed`.
-- **Receiving** — `SmsDeliverReceiver` (default SMS app only) reassembles multipart SMS, stores them in `inbox` and posts a notification per thread; a chat that is open on screen is not notified and is marked read automatically.
+- **Receiving** — `SmsDeliverReceiver` (default SMS app only) reassembles multipart SMS, stores them in `inbox` and posts a notification per thread; a chat that is open on screen is not notified and is marked read automatically; messages from blocked numbers are stored silently.
 - **Notifications** — `MessagingStyle` with the conversation history, inline **Reply** (sends the SMS without opening the app and refreshes the notification) and **Mark as read** actions; tapping opens the chat.
 - **New conversations** — from `SENDTO sms:`/`smsto:` intents, from the notification tap, or from the FAB dialog; the provider creates the thread on the first send.
 - **Permissions and role** — rationale screen for SMS / contacts / notifications, a banner with the system role dialog when the app is not the default SMS app, re-checks on resume.
 - **Adaptive layout** — list-detail panes from medium width (foldables, tablets), Material You dynamic color with the Contacts teal/amber brand as fallback, light and dark themes, English and Russian.
-- **Roadmap** — full MMS (PDU parsing, download over MMS network, attachments), per-SIM selection, delivery reports, archive, blocking, widgets, shortcuts, settings, more locales.
+- **Roadmap** — full MMS (PDU parsing, download over MMS network, attachments), per-SIM selection, delivery reports, widgets, shortcuts, settings, more locales. Full MMS needs network access, which would break the no-`INTERNET` guarantee and is therefore a product decision, not just a feature.
 
 ## Architecture
 
@@ -28,7 +30,7 @@ Multi-module Clean Architecture with a build-enforced dependency rule — `:doma
 ```
 MessagesApp/
 ├── domain/   # models, repository ports, use cases, conversation search (+ JVM tests)
-├── data/     # Telephony provider reader/writer, contacts lookup, SmsManager sender, drafts, repositories
+├── data/     # Telephony provider reader/writer, contacts lookup, SmsManager sender, drafts, archive/block stores, repositories
 └── app/      # presentation/, di/, ui/
     ├── presentation/   # conversations/, chat/, navigation/, incoming/, intent/, common/
     ├── di/             # Metro dependency graph (AppGraph, UseCaseProviders)
