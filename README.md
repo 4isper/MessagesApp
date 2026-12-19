@@ -6,16 +6,20 @@ The app is a full default SMS handler: it receives `SMS_DELIVER`, writes incomin
 
 ## Status
 
-First vertical slice (v0.1.0): conversation list, chat, sending, receiving, notifications, default SMS role request, adaptive layout.
+Second slice (v0.1.0): conversation list, chat, sending, receiving, notifications, default SMS role request, adaptive layout.
 
-- **Conversation list** — threads from `content://mms-sms/conversations`, last message, time, unread badges, search across names, numbers and message text, avatars from contacts (photo or initials).
+- **Conversation list** — threads from `content://mms-sms/conversations`, last message, time, unread badges, search across names, numbers and message text, avatars from contacts (photo or initials); long-press to delete a thread and its messages.
 - **Chat** — SMS and MMS messages of a thread, day headers, incoming/outgoing bubbles, delivery status (sending / sent / failed), MMS placeholder, message composer, auto-scroll, marks the thread read and cancels its notification.
+- **Drafts** — the composer text is saved per thread (or per address for a chat that has no thread yet) as you type, restored when the chat is reopened, and cleared after a successful send.
+- **Message actions** — long-press a bubble to copy the text or delete the message; tap a failed message to resend it through the same provider row, so it is updated rather than duplicated.
+- **Header actions** — call the number in the dialer, open the contact card, or add an unknown number to contacts.
 - **Sending** — the message is written to the provider as `outbox` first (so it appears immediately as "sending"), then handed to `SmsManager`; `SmsSentReceiver` moves it to `sent` or `failed`.
 - **Receiving** — `SmsDeliverReceiver` (default SMS app only) reassembles multipart SMS, stores them in `inbox` and posts a notification per thread; a chat that is open on screen is not notified and is marked read automatically.
+- **Notifications** — `MessagingStyle` with the conversation history, inline **Reply** (sends the SMS without opening the app and refreshes the notification) and **Mark as read** actions; tapping opens the chat.
 - **New conversations** — from `SENDTO sms:`/`smsto:` intents, from the notification tap, or from the FAB dialog; the provider creates the thread on the first send.
 - **Permissions and role** — rationale screen for SMS / contacts / notifications, a banner with the system role dialog when the app is not the default SMS app, re-checks on resume.
 - **Adaptive layout** — list-detail panes from medium width (foldables, tablets), Material You dynamic color with the Contacts teal/amber brand as fallback, light and dark themes, English and Russian.
-- **Roadmap** — full MMS (PDU parsing, download over MMS network, attachments), per-SIM selection, delivery reports, drafts, delete/archive, blocking, widgets, shortcuts, settings, more locales.
+- **Roadmap** — full MMS (PDU parsing, download over MMS network, attachments), per-SIM selection, delivery reports, archive, blocking, widgets, shortcuts, settings, more locales.
 
 ## Architecture
 
@@ -24,7 +28,7 @@ Multi-module Clean Architecture with a build-enforced dependency rule — `:doma
 ```
 MessagesApp/
 ├── domain/   # models, repository ports, use cases, conversation search (+ JVM tests)
-├── data/     # Telephony provider reader/writer, contacts lookup, SmsManager sender, repositories
+├── data/     # Telephony provider reader/writer, contacts lookup, SmsManager sender, drafts, repositories
 └── app/      # presentation/, di/, ui/
     ├── presentation/   # conversations/, chat/, navigation/, incoming/, intent/, common/
     ├── di/             # Metro dependency graph (AppGraph, UseCaseProviders)
@@ -48,7 +52,7 @@ Versions below are a snapshot; the source of truth is `gradle/libs.versions.toml
 | Metro DI | 1.6.1 |
 | Navigation3 / Adaptive | 1.2.2 / 1.4.0-alpha03 |
 | Coil / kotlinx.serialization / coroutines | 3.7.0 / 1.13.0 / 1.11.0 |
-| Detekt / ktlint-gradle | 2.0.0-alpha.7 / 15.0.0 |
+| Detekt / ktlint-gradle | 2.0.0-alpha.8 / 15.0.1 |
 
 ## Permissions
 
@@ -72,7 +76,7 @@ Requires JDK 21 toolchain and the Android SDK for `compileSdk` 37.
 
 ```bash
 ./gradlew :app:assembleDebug                     # debug APK
-./gradlew test                                   # unit tests: domain + app
+./gradlew test                                   # unit tests: domain + data + app
 ./gradlew detekt ktlintCheck                     # static analysis, all modules
 ./gradlew checkArchitecture                      # module boundaries, by imports
 ./gradlew :app:lintDebug                         # Android lint (MissingTranslation is an error)
