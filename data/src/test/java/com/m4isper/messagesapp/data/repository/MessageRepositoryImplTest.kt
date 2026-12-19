@@ -1,0 +1,149 @@
+package com.m4isper.messagesapp.data.repository
+
+import com.m4isper.messagesapp.data.sms.SharedPrefsDeliveryStore
+import com.m4isper.messagesapp.data.sms.SmsColumns
+import com.m4isper.messagesapp.data.sms.SmsReaderDataSource
+import com.m4isper.messagesapp.data.sms.SmsWriterDataSource
+import com.m4isper.messagesapp.data.testing.FakeProvider
+import com.m4isper.messagesapp.data.testing.cursorOf
+import com.m4isper.messagesapp.data.testing.registerFakeProvider
+import com.m4isper.messagesapp.domain.model.DeliveryState
+import com.m4isper.messagesapp.domain.model.Message
+import com.m4isper.messagesapp.domain.model.MessageDirection
+import com.m4isper.messagesapp.domain.model.MessageStatus
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.runBlocking
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+import org.junit.runner.RunWith
+import org.robolectric.RobolectricTestRunner
+import org.robolectric.RuntimeEnvironment
+
+@RunWith(RobolectricTestRunner::class)
+class MessageRepositoryImplTest {
+    private val context = RuntimeEnvironment.getApplication()
+    private val provider: FakeProvider = registerFakeProvider("sms", "mms", "mms-sms")
+    private val deliveryStore = SharedPrefsDeliveryStore(context)
+    private val repository =
+        MessageRepositoryImpl(
+            context = context,
+            reader = SmsReaderDataSource(context),
+            writer = SmsWriterDataSource(context),
+            deliveryStore = deliveryStore,
+        )
+
+    @Test
+    fun `messages overlay delivery reports only on outgoing sms`() =
+        runBlocking {
+            provider.onQuery = { call ->
+                when (call.uri.toString()) {
+                    "content://sms" ->
+                        cursorOf(
+                            smsRow(id = 1, type = SmsColumns.TYPE_SENT, date = 100),
+                            smsRow(id = 2, type = SmsColumns.TYPE_OUTBOX, date = 200),
+                            smsRow(id = 3, type = SmsColumns.TYPE_INBOX, date = 300, read = 0),
+                            smsRow(id = 4, type = SmsColumns.TYPE_SENT, date = 400),
+                        )
+                    "content://mms" -> cursorOf(mmsRow(id = 6, box = SmsColumns.MMS_BOX_SENT, dateSeconds = 5))
+                    else -> null
+                }
+            }
+            deliveryStore.record(1L, DeliveryState.DELIVERED)
+            deliveryStore.record(2L, DeliveryState.FAILED)
+            deliveryStore.record(3L, DeliveryState.DELIVERED)
+            deliveryStore.record(4L, DeliveryState.DELIVERED)
+            deliveryStore.record(6L, DeliveryState.DELIVERED)
+
+            val messages = repository.observeMessages(5L).first()
+
+            assertEquals(listOf("sms-1", "sms-2", "sms-3", "sms-4", "mms-6"), messages.map { it.stableKey })
+            assertEquals(
+                listOf(
+                    DeliveryState.DELIVERED,
+                    DeliveryState.FAILED,
+                    null,
+                    DeliveryState.DELIVERED,
+                    null,
+                ),
+                messages.map { it.delivery },
+            )
+            val smsQuery = provider.queries.first { it.uri.toString() == "content://sms" }
+            assertEquals("thread_id = ?", smsQuery.selection)
+            assertEquals(listOf("5"), smsQuery.selectionArgs)
+        }
+
+    @Test
+    fun `delete message removes the row and clears delivery report only for sms`() =
+        runBlocking {
+            provider.onDelete = { 1 }
+            deliveryStore.record(1L, DeliveryState.DELIVERED)
+            deliveryStore.record(6L, DeliveryState.DELIVERED)
+
+            val sms = failedOutgoing(id = 1L)
+            val mms = failedOutgoing(id = 6L).copy(isMms = true)
+
+            assertTrue(repository.deleteMessage(sms))
+            assertTrue(repository.deleteMessage(mms))
+
+            assertEquals(listOf("content://sms/1", "content://mms/6"), provider.deletes.map { it.uri.toString() })
+            assertEquals(mapOf(6L to DeliveryState.DELIVERED), deliveryStore.states.first())
+        }
+
+    @Test
+    fun `forbidden delete keeps the delivery report`() =
+        runBlocking {
+            provider.onDelete = { throw SecurityException("denied") }
+            deliveryStore.record(1L, DeliveryState.DELIVERED)
+
+            val deleted = repository.deleteMessage(failedOutgoing(id = 1L))
+
+            assertFalse(deleted)
+            assertEquals(mapOf(1L to DeliveryState.DELIVERED), deliveryStore.states.first())
+        }
+
+    private fun smsRow(
+        id: Long,
+        type: Int,
+        date: Long,
+        read: Int = 1,
+    ): Map<String, Any?> =
+        mapOf(
+            SmsColumns.ID to id,
+            SmsColumns.THREAD_ID to 5L,
+            SmsColumns.ADDRESS to "+79990000005",
+            SmsColumns.BODY to "Текст $id",
+            SmsColumns.DATE to date,
+            SmsColumns.TYPE to type,
+            SmsColumns.READ to read,
+            SmsColumns.STATUS to SmsColumns.STATUS_NONE,
+            SmsColumns.SUB_ID to null,
+        )
+
+    private fun mmsRow(
+        id: Long,
+        box: Int,
+        dateSeconds: Long,
+    ): Map<String, Any?> =
+        mapOf(
+            SmsColumns.ID to id,
+            SmsColumns.THREAD_ID to 5L,
+            SmsColumns.DATE to dateSeconds,
+            SmsColumns.MMS_MESSAGE_BOX to box,
+            SmsColumns.READ to 1,
+            SmsColumns.MMS_SUBJECT to "Тема",
+        )
+
+    private fun failedOutgoing(id: Long): Message =
+        Message(
+            id = id,
+            threadId = 5L,
+            address = "+79990000005",
+            body = "Текст",
+            timestampMillis = 100L,
+            direction = MessageDirection.OUTGOING,
+            status = MessageStatus.FAILED,
+            isRead = true,
+        )
+}

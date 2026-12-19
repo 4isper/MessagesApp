@@ -1,0 +1,171 @@
+package com.m4isper.messagesapp.data.repository
+
+import android.Manifest
+import android.database.Cursor
+import com.m4isper.messagesapp.data.contacts.ContactsLookupDataSource
+import com.m4isper.messagesapp.data.sms.SmsColumns
+import com.m4isper.messagesapp.data.sms.SmsReaderDataSource
+import com.m4isper.messagesapp.data.sms.SmsWriterDataSource
+import com.m4isper.messagesapp.data.testing.FakeProvider
+import com.m4isper.messagesapp.data.testing.cursorOf
+import com.m4isper.messagesapp.data.testing.registerFakeProvider
+import com.m4isper.messagesapp.domain.model.Participant
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.runBlocking
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Before
+import org.junit.Test
+import org.junit.runner.RunWith
+import org.robolectric.RobolectricTestRunner
+import org.robolectric.RuntimeEnvironment
+import org.robolectric.Shadows.shadowOf
+
+@RunWith(RobolectricTestRunner::class)
+class ConversationRepositoryImplTest {
+    private val application = RuntimeEnvironment.getApplication()
+    private val provider: FakeProvider = registerFakeProvider("sms", "mms", "mms-sms", "com.android.contacts")
+    private val repository =
+        ConversationRepositoryImpl(
+            context = application,
+            reader = SmsReaderDataSource(application),
+            writer = SmsWriterDataSource(application),
+            contacts = ContactsLookupDataSource(application),
+        )
+
+    @Before
+    fun setUpProvider() {
+        provider.onQuery = { call ->
+            when (call.uri.toString()) {
+                "content://mms-sms/conversations?simple=true" ->
+                    cursorOf(
+                        mapOf(
+                            SmsColumns.ID to 1L,
+                            SmsColumns.DATE to 300L,
+                            SmsColumns.MESSAGE_COUNT to 2,
+                            SmsColumns.SNIPPET to "Свежее",
+                            SmsColumns.RECIPIENT_IDS to "10 10 11",
+                        ),
+                        mapOf(
+                            SmsColumns.ID to 2L,
+                            SmsColumns.DATE to 200L,
+                            SmsColumns.MESSAGE_COUNT to 0,
+                            SmsColumns.SNIPPET to "",
+                            SmsColumns.RECIPIENT_IDS to "12",
+                        ),
+                        mapOf(
+                            SmsColumns.ID to 3L,
+                            SmsColumns.DATE to 100L,
+                            SmsColumns.MESSAGE_COUNT to 1,
+                            SmsColumns.SNIPPET to "Старое",
+                            SmsColumns.RECIPIENT_IDS to "13",
+                        ),
+                    )
+                "content://mms-sms/canonical-addresses" ->
+                    cursorOf(
+                        mapOf(SmsColumns.CANONICAL_ID to 10L, SmsColumns.CANONICAL_ADDRESS to "+79990000010"),
+                        mapOf(SmsColumns.CANONICAL_ID to 11L, SmsColumns.CANONICAL_ADDRESS to "+79990000011"),
+                        mapOf(SmsColumns.CANONICAL_ID to 12L, SmsColumns.CANONICAL_ADDRESS to "+79990000012"),
+                        mapOf(SmsColumns.CANONICAL_ID to 13L, SmsColumns.CANONICAL_ADDRESS to "+79990000013"),
+                    )
+                "content://sms" ->
+                    cursorOf(
+                        mapOf(SmsColumns.THREAD_ID to 1L),
+                        mapOf(SmsColumns.THREAD_ID to 3L),
+                    )
+                "content://mms" -> cursorOf(mapOf(SmsColumns.THREAD_ID to 1L))
+                else -> contactsAnswer(call.uri.toString(), call.uri.lastPathSegment)
+            }
+        }
+    }
+
+    @Test
+    fun `conversations drop empty threads and resolve participants and unread counts`() =
+        runBlocking {
+            shadowOf(application).grantPermissions(Manifest.permission.READ_CONTACTS)
+
+            val list = repository.observeConversations().first()
+
+            assertEquals(listOf(1L, 3L), list.map { it.threadId })
+            val first = list[0]
+            assertEquals(
+                listOf(
+                    Participant(
+                        address = "+79990000010",
+                        contactId = 5L,
+                        displayName = "Иван",
+                        photoUri = "content://photo/5",
+                    ),
+                    Participant(address = "+79990000011"),
+                ),
+                first.participants,
+            )
+            assertEquals("Свежее", first.snippet)
+            assertEquals(300L, first.dateMillis)
+            assertEquals(2, first.unreadCount)
+            assertEquals(2, first.messageCount)
+            val second = list[1]
+            assertEquals(listOf(Participant(address = "+79990000013")), second.participants)
+            assertEquals(1, second.unreadCount)
+            assertEquals(1, second.messageCount)
+        }
+
+    @Test
+    fun `without contacts permission participants keep numbers`() =
+        runBlocking {
+            val list = repository.observeConversations().first()
+
+            assertEquals(
+                listOf(Participant(address = "+79990000010"), Participant(address = "+79990000011")),
+                list.first().participants,
+            )
+            assertTrue(provider.queries.none { it.uri.toString().startsWith("content://com.android.contacts") })
+        }
+
+    @Test
+    fun `mark read and delete conversation reach the provider`() =
+        runBlocking {
+            provider.onUpdate = { 1 }
+            provider.onDelete = { 1 }
+
+            repository.markRead(1L)
+            val deleted = repository.deleteConversation(1L)
+
+            assertTrue(deleted)
+            assertEquals(listOf("content://sms", "content://mms"), provider.updates.map { it.uri.toString() })
+            assertTrue(provider.updates.all { it.selectionArgs == listOf("1") })
+            assertEquals(
+                listOf("content://mms-sms/conversations/1", "content://sms", "content://mms"),
+                provider.deletes.map { it.uri.toString() },
+            )
+        }
+
+    @Test
+    fun `delete conversation returns false when provider denies deletion`() =
+        runBlocking {
+            provider.onDelete = { throw SecurityException("denied") }
+
+            assertFalse(repository.deleteConversation(1L))
+        }
+
+    private fun contactsAnswer(
+        uri: String,
+        lastPathSegment: String?,
+    ): Cursor? =
+        if (uri.startsWith("content://com.android.contacts/phone_lookup")) {
+            if (lastPathSegment?.endsWith("10") == true) {
+                cursorOf(
+                    mapOf(
+                        "_id" to 5L,
+                        "display_name" to "Иван",
+                        "photo_uri" to "content://photo/5",
+                    ),
+                )
+            } else {
+                cursorOf()
+            }
+        } else {
+            null
+        }
+}
