@@ -200,6 +200,7 @@ fun ChatScreen(
                 viewModel.deleteMessage(message)
             },
             onDismiss = { pendingDelete = null },
+            danger = true,
         )
     }
 }

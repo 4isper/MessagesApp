@@ -10,25 +10,27 @@ import androidx.compose.foundation.layout.defaultMinSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.sizeIn
 import androidx.compose.foundation.layout.width
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Archive
 import androidx.compose.material.icons.filled.Block
 import androidx.compose.material.icons.filled.Delete
+import androidx.compose.material.icons.filled.MoreVert
 import androidx.compose.material.icons.filled.Unarchive
-import androidx.compose.material3.DropdownMenu
-import androidx.compose.material3.DropdownMenuItem
-import androidx.compose.material3.Icon
+import androidx.compose.material3.Card
+import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
-import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.platform.LocalConfiguration
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.semantics
@@ -38,14 +40,21 @@ import androidx.compose.ui.unit.dp
 import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.presentation.common.format.formatConversationTime
+import com.m4isper.messagesapp.ui.components.AppMenu
+import com.m4isper.messagesapp.ui.components.AppMenuDivider
+import com.m4isper.messagesapp.ui.components.AppMenuItem
+import com.m4isper.messagesapp.ui.components.AppMenuState
 import com.m4isper.messagesapp.ui.components.ConversationAvatar
+import com.m4isper.messagesapp.ui.components.rememberAppMenuState
+import com.m4isper.messagesapp.ui.theme.BrandIcon
 import com.m4isper.messagesapp.ui.theme.LocalSpacing
 import com.m4isper.messagesapp.ui.theme.PillShape
 import java.time.ZoneId
 
 /**
- * Строка диалога: аватар, имя, последнее сообщение, время и счётчик непрочитанных.
- * Долгое нажатие открывает меню действий с диалогом.
+ * Строка диалога — карточка на `surfaceContainerLow` с зазором до соседних строк,
+ * как строки «Контактов»: аватар, имя, последнее сообщение, время, счётчик
+ * непрочитанных и overflow-меню действий. Долгое нажатие открывает то же меню.
  */
 @Composable
 fun ConversationRow(
@@ -80,19 +89,24 @@ fun ConversationRow(
         } else {
             null
         }
-    var menuOpen by remember { mutableStateOf(false) }
-    Box(modifier = modifier.fillMaxWidth()) {
+    val menu = rememberAppMenuState()
+    Card(
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow),
+        modifier =
+            modifier
+                .fillMaxWidth()
+                .padding(horizontal = spacing.m, vertical = spacing.xs)
+                .clip(MaterialTheme.shapes.medium)
+                .testTag("conversation_${conversation.threadId}")
+                .combinedClickable(
+                    onClick = onClick,
+                    onLongClick = menu::open,
+                ).semantics {
+                    if (unreadDescription != null) stateDescription = unreadDescription
+                },
+    ) {
         Row(
-            modifier =
-                Modifier
-                    .fillMaxWidth()
-                    .combinedClickable(
-                        onClick = onClick,
-                        onLongClick = { menuOpen = true },
-                    ).semantics(mergeDescendants = true) {
-                        if (unreadDescription != null) stateDescription = unreadDescription
-                    }.testTag("conversation_${conversation.threadId}")
-                    .padding(horizontal = spacing.l, vertical = spacing.m),
+            modifier = Modifier.padding(horizontal = spacing.m, vertical = spacing.m),
             verticalAlignment = Alignment.CenterVertically,
         ) {
             ConversationAvatar(conversation = conversation)
@@ -103,7 +117,8 @@ fun ConversationRow(
                         text = title,
                         style = MaterialTheme.typography.titleMedium,
                         color = MaterialTheme.colorScheme.onSurface,
-                        maxLines = 1,
+                        // При крупном шрифте имени даём две строки: обрывок из 5–7 символов нечитаем.
+                        maxLines = if (LocalDensity.current.fontScale >= 1.5f) 2 else 1,
                         overflow = TextOverflow.Ellipsis,
                         modifier = Modifier.weight(1f),
                     )
@@ -140,67 +155,80 @@ fun ConversationRow(
                     }
                 }
             }
+            ConversationRowMenu(
+                menu = menu,
+                threadId = conversation.threadId,
+                isArchived = isArchived,
+                onToggleArchive = onToggleArchive,
+                onBlock = onBlock,
+                onDelete = onDelete,
+            )
         }
-        ConversationRowMenu(
-            expanded = menuOpen,
-            isArchived = isArchived,
-            onDismiss = { menuOpen = false },
-            onToggleArchive = onToggleArchive,
-            onBlock = onBlock,
-            onDelete = onDelete,
-        )
     }
 }
 
 @Composable
 private fun ConversationRowMenu(
-    expanded: Boolean,
+    menu: AppMenuState,
+    threadId: Long,
     isArchived: Boolean,
-    onDismiss: () -> Unit,
     onToggleArchive: (() -> Unit)?,
     onBlock: (() -> Unit)?,
     onDelete: () -> Unit,
 ) {
-    DropdownMenu(expanded = expanded, onDismissRequest = onDismiss) {
-        if (onToggleArchive != null) {
-            val labelId =
-                if (isArchived) R.string.conversations_menu_unarchive else R.string.conversations_menu_archive
-            DropdownMenuItem(
-                text = { Text(stringResource(labelId)) },
-                leadingIcon = {
-                    Icon(
-                        imageVector = if (isArchived) Icons.Filled.Unarchive else Icons.Filled.Archive,
-                        contentDescription = null,
-                    )
-                },
-                onClick = {
-                    onDismiss()
-                    onToggleArchive()
-                },
+    val spacing = LocalSpacing.current
+    Box {
+        IconButton(
+            onClick = menu::open,
+            modifier =
+                Modifier
+                    .sizeIn(minWidth = 48.dp, minHeight = 48.dp)
+                    .testTag("conversation_menu_$threadId"),
+        ) {
+            BrandIcon(
+                imageVector = Icons.Filled.MoreVert,
+                contentDescription = stringResource(R.string.action_more),
+                color = MaterialTheme.colorScheme.primary,
+                modifier = Modifier.size(spacing.xl),
             )
         }
-        if (onBlock != null) {
-            DropdownMenuItem(
-                text = { Text(stringResource(R.string.conversations_menu_block)) },
-                leadingIcon = {
-                    Icon(imageVector = Icons.Filled.Block, contentDescription = null)
-                },
+        AppMenu(
+            expanded = menu.expanded,
+            onDismissRequest = menu::close,
+        ) {
+            if (onToggleArchive != null) {
+                val labelId =
+                    if (isArchived) R.string.conversations_menu_unarchive else R.string.conversations_menu_archive
+                AppMenuItem(
+                    text = stringResource(labelId),
+                    onClick = {
+                        menu.close()
+                        onToggleArchive()
+                    },
+                    icon = if (isArchived) Icons.Filled.Unarchive else Icons.Filled.Archive,
+                )
+            }
+            if (onBlock != null) {
+                AppMenuItem(
+                    text = stringResource(R.string.conversations_menu_block),
+                    onClick = {
+                        menu.close()
+                        onBlock()
+                    },
+                    icon = Icons.Filled.Block,
+                )
+            }
+            AppMenuDivider()
+            AppMenuItem(
+                text = stringResource(R.string.conversations_menu_delete),
                 onClick = {
-                    onDismiss()
-                    onBlock()
+                    menu.close()
+                    onDelete()
                 },
+                icon = Icons.Filled.Delete,
+                destructive = true,
             )
         }
-        DropdownMenuItem(
-            text = { Text(stringResource(R.string.conversations_menu_delete)) },
-            leadingIcon = {
-                Icon(imageVector = Icons.Filled.Delete, contentDescription = null)
-            },
-            onClick = {
-                onDismiss()
-                onDelete()
-            },
-        )
     }
 }
 

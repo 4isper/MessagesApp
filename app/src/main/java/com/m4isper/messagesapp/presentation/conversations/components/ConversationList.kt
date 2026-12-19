@@ -2,11 +2,8 @@ package com.m4isper.messagesapp.presentation.conversations.components
 
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.itemsIndexed
-import androidx.compose.material3.HorizontalDivider
-import androidx.compose.material3.MaterialTheme
+import androidx.compose.foundation.lazy.items
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.testTag
@@ -16,7 +13,7 @@ import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.ui.theme.LocalSpacing
 
 /**
- * Список диалогов с аватарами и разделителями. Общий для основного списка и архива:
+ * Список диалогов карточками. Общий для основного списка и архива:
  * набор действий в меню строки задаётся переданными колбэками.
  */
 @Composable
@@ -34,12 +31,12 @@ fun ConversationList(
     val spacing = LocalSpacing.current
     LazyColumn(
         modifier = modifier.fillMaxSize().testTag(testTag),
-        contentPadding = PaddingValues(bottom = bottomPadding),
+        contentPadding = PaddingValues(top = spacing.xs, bottom = bottomPadding),
     ) {
-        itemsIndexed(
+        items(
             items = conversations,
-            key = { _, conversation -> conversation.threadId },
-        ) { index, conversation ->
+            key = { conversation -> conversation.threadId },
+        ) { conversation ->
             ConversationRow(
                 conversation = conversation,
                 onClick = { onOpenChat(conversation) },
@@ -48,12 +45,6 @@ fun ConversationList(
                 onToggleArchive = onToggleArchive?.let { action -> { action(conversation) } },
                 onBlock = onBlockRequest?.let { action -> { action(conversation) } },
             )
-            if (index < conversations.lastIndex) {
-                HorizontalDivider(
-                    modifier = Modifier.padding(start = spacing.l + spacing.avatarList + spacing.m),
-                    color = MaterialTheme.colorScheme.outlineVariant,
-                )
-            }
         }
     }
 }

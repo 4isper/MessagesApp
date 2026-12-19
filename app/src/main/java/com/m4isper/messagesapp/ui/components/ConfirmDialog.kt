@@ -1,16 +1,19 @@
 package com.m4isper.messagesapp.ui.components
 
 import androidx.compose.material3.AlertDialog
-import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import com.m4isper.messagesapp.R
 
-/** Диалог подтверждения destructive-действия: отмена слева, удаление — красным. */
+/**
+ * Диалог подтверждения: отмена слева, подтверждение справа.
+ * [danger] красит подтверждение в `error` — для удаления и других необратимых действий.
+ */
 @Composable
 fun ConfirmDialog(
     title: String,
@@ -19,25 +22,39 @@ fun ConfirmDialog(
     onConfirm: () -> Unit,
     onDismiss: () -> Unit,
     modifier: Modifier = Modifier,
-    dismissLabel: String? = null,
+    danger: Boolean = false,
+    dismissLabel: String = stringResource(R.string.cancel),
+    confirmTestTag: String? = null,
+    dismissTestTag: String? = null,
 ) {
     AlertDialog(
-        modifier = modifier,
         onDismissRequest = onDismiss,
         title = { Text(title) },
         text = { Text(text) },
         confirmButton = {
             TextButton(
                 onClick = onConfirm,
-                colors = ButtonDefaults.textButtonColors(contentColor = MaterialTheme.colorScheme.error),
+                modifier = confirmTestTag?.let { Modifier.testTag(it) } ?: Modifier,
             ) {
-                Text(confirmLabel)
+                Text(
+                    text = confirmLabel,
+                    color =
+                        if (danger) {
+                            MaterialTheme.colorScheme.error
+                        } else {
+                            MaterialTheme.colorScheme.primary
+                        },
+                )
             }
         },
         dismissButton = {
-            TextButton(onClick = onDismiss) {
-                Text(dismissLabel ?: stringResource(R.string.cancel))
+            TextButton(
+                onClick = onDismiss,
+                modifier = dismissTestTag?.let { Modifier.testTag(it) } ?: Modifier,
+            ) {
+                Text(dismissLabel)
             }
         },
+        modifier = modifier,
     )
 }

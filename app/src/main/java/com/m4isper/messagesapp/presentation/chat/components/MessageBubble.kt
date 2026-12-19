@@ -22,8 +22,6 @@ import androidx.compose.material.icons.filled.DoneAll
 import androidx.compose.material.icons.filled.ErrorOutline
 import androidx.compose.material.icons.filled.Image
 import androidx.compose.material.icons.outlined.Schedule
-import androidx.compose.material3.DropdownMenu
-import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
@@ -47,6 +45,8 @@ import com.m4isper.messagesapp.domain.model.DeliveryState
 import com.m4isper.messagesapp.domain.model.Message
 import com.m4isper.messagesapp.domain.model.MessageStatus
 import com.m4isper.messagesapp.presentation.common.format.formatMessageTime
+import com.m4isper.messagesapp.ui.components.AppMenu
+import com.m4isper.messagesapp.ui.components.AppMenuItem
 import com.m4isper.messagesapp.ui.theme.LocalSpacing
 import java.time.ZoneId
 
@@ -175,22 +175,19 @@ private fun BubbleMenu(
     onCopy: () -> Unit,
     onDelete: () -> Unit,
 ) {
-    DropdownMenu(expanded = expanded, onDismissRequest = onDismiss) {
+    AppMenu(expanded = expanded, onDismissRequest = onDismiss) {
         if (hasText) {
-            DropdownMenuItem(
-                text = { Text(stringResource(R.string.chat_message_menu_copy)) },
-                leadingIcon = {
-                    Icon(imageVector = Icons.Filled.ContentCopy, contentDescription = null)
-                },
+            AppMenuItem(
+                text = stringResource(R.string.chat_message_menu_copy),
                 onClick = onCopy,
+                icon = Icons.Filled.ContentCopy,
             )
         }
-        DropdownMenuItem(
-            text = { Text(stringResource(R.string.chat_message_menu_delete)) },
-            leadingIcon = {
-                Icon(imageVector = Icons.Filled.Delete, contentDescription = null)
-            },
+        AppMenuItem(
+            text = stringResource(R.string.chat_message_menu_delete),
             onClick = onDelete,
+            icon = Icons.Filled.Delete,
+            destructive = true,
         )
     }
 }

@@ -22,6 +22,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.m4isper.messagesapp.R
@@ -32,7 +33,7 @@ import com.m4isper.messagesapp.presentation.incoming.IncomingSmsNotifier
 import com.m4isper.messagesapp.ui.components.ConfirmDialog
 import com.m4isper.messagesapp.ui.components.EmptyState
 import com.m4isper.messagesapp.ui.components.ErrorState
-import com.m4isper.messagesapp.ui.components.LoadingState
+import com.m4isper.messagesapp.ui.components.ListSkeleton
 import com.m4isper.messagesapp.ui.theme.LocalSpacing
 import dev.zacsweers.metrox.viewmodel.metroViewModel
 
@@ -80,7 +81,10 @@ fun ArchiveScreen(
                 title = { Text(stringResource(R.string.archive_title)) },
                 navigationIcon = {
                     if (showBackButton) {
-                        IconButton(onClick = onBack) {
+                        IconButton(
+                            onClick = onBack,
+                            modifier = Modifier.testTag("archive_back_button"),
+                        ) {
                             Icon(
                                 imageVector = Icons.AutoMirrored.Filled.ArrowBack,
                                 contentDescription = stringResource(R.string.chat_back),
@@ -99,7 +103,7 @@ fun ArchiveScreen(
                     .padding(top = innerPadding.calculateTopPadding()),
         ) {
             when (val content = uiState.content) {
-                Loadable.Loading -> LoadingState()
+                Loadable.Loading -> ListSkeleton()
                 is Loadable.Error ->
                     ErrorState(
                         icon = Icons.Filled.Archive,
@@ -145,6 +149,7 @@ fun ArchiveScreen(
                 viewModel.deleteConversation(conversation.threadId)
             },
             onDismiss = { pendingDelete = null },
+            danger = true,
         )
     }
 }
