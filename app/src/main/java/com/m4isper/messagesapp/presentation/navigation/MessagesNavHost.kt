@@ -24,6 +24,8 @@ import androidx.navigation3.runtime.rememberSaveableStateHolderNavEntryDecorator
 import androidx.navigation3.ui.NavDisplay
 import androidx.window.core.layout.WindowSizeClass
 import com.m4isper.messagesapp.R
+import com.m4isper.messagesapp.presentation.archive.ArchiveScreen
+import com.m4isper.messagesapp.presentation.blocked.BlockedScreen
 import com.m4isper.messagesapp.presentation.chat.ChatScreen
 import com.m4isper.messagesapp.presentation.conversations.ConversationsScreen
 import com.m4isper.messagesapp.presentation.intent.StartAction
@@ -33,6 +35,12 @@ import kotlinx.serialization.Serializable
 
 @Serializable
 data object ConversationsKey : NavKey
+
+@Serializable
+data object ArchiveKey : NavKey
+
+@Serializable
+data object BlockedKey : NavKey
 
 /** Диалог: существующая ветка ([threadId]) или новый номер ([address]). */
 @Serializable
@@ -138,6 +146,34 @@ fun MessagesNavHost(
                             onNewChat = { address ->
                                 backStack.add(ChatKey(threadId = null, address = address, title = address))
                             },
+                            onOpenArchive = { backStack.add(ArchiveKey) },
+                            onOpenBlocked = { backStack.add(BlockedKey) },
+                        )
+                    }
+                    entry<ArchiveKey>(
+                        metadata = ListDetailSceneStrategy.detailPane(sceneKey = SCENE_CONVERSATIONS),
+                    ) {
+                        ArchiveScreen(
+                            onOpenChat = { threadId, address, title, contactId ->
+                                backStack.add(
+                                    ChatKey(
+                                        threadId = threadId,
+                                        address = address,
+                                        title = title,
+                                        contactId = contactId,
+                                    ),
+                                )
+                            },
+                            onBack = dropUnlessResumed { backStack.removeLastOrNull() },
+                            showBackButton = !isMediumOrWider,
+                        )
+                    }
+                    entry<BlockedKey>(
+                        metadata = ListDetailSceneStrategy.detailPane(sceneKey = SCENE_CONVERSATIONS),
+                    ) {
+                        BlockedScreen(
+                            onBack = dropUnlessResumed { backStack.removeLastOrNull() },
+                            showBackButton = !isMediumOrWider,
                         )
                     }
                     entry<ChatKey>(

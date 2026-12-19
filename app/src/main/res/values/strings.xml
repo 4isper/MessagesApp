@@ -63,6 +63,27 @@
     <string name="conversations_delete_text">All messages with %1$s will be deleted permanently.</string>
     <string name="conversations_deleted">Conversation deleted</string>
     <string name="conversations_delete_failed">Couldn\'t delete the conversation</string>
+    <string name="conversations_action_archive">Archive</string>
+    <string name="conversations_action_blocked">Blocked numbers</string>
+    <string name="conversations_menu_archive">Archive</string>
+    <string name="conversations_menu_unarchive">Unarchive</string>
+    <string name="conversations_menu_block">Block number</string>
+    <string name="conversations_block_title">Block number?</string>
+    <string name="conversations_block_text">Messages from %1$s will be hidden and you won\'t get notifications.</string>
+    <string name="conversations_block_confirm">Block</string>
+    <string name="conversations_archived">Conversation archived</string>
+    <string name="conversations_blocked">Number blocked</string>
+
+    <string name="archive_title">Archive</string>
+    <string name="archive_empty_title">Archive is empty</string>
+    <string name="archive_empty_subtitle">Conversations you archive will appear here</string>
+    <string name="archive_load_error">Couldn\'t load the archive</string>
+
+    <string name="blocked_title">Blocked numbers</string>
+    <string name="blocked_empty_title">No blocked numbers</string>
+    <string name="blocked_empty_subtitle">Messages from blocked numbers are hidden and don\'t notify you</string>
+    <string name="blocked_unblock">Unblock</string>
+    <string name="blocked_load_error">Couldn\'t load blocked numbers</string>
 
     <string name="notification_action_reply">Reply</string>
     <string name="notification_action_mark_read">Mark as read</string>

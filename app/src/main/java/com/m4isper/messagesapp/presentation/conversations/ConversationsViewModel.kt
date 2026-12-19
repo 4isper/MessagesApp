@@ -3,9 +3,12 @@ package com.m4isper.messagesapp.presentation.conversations
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.m4isper.messagesapp.domain.conversations.filterConversations
+import com.m4isper.messagesapp.domain.model.ConversationList
 import com.m4isper.messagesapp.domain.model.ConversationSummary
+import com.m4isper.messagesapp.domain.usecase.BlockConversationUseCase
 import com.m4isper.messagesapp.domain.usecase.DeleteConversationUseCase
-import com.m4isper.messagesapp.domain.usecase.ObserveConversationsUseCase
+import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
+import com.m4isper.messagesapp.domain.usecase.SetConversationArchivedUseCase
 import com.m4isper.messagesapp.presentation.common.Loadable
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.ContributesIntoMap
@@ -30,11 +33,15 @@ sealed interface ConversationsEvent {
     ) : ConversationsEvent
 
     data object DeleteFailed : ConversationsEvent
+
+    data object Archived : ConversationsEvent
+
+    data object Blocked : ConversationsEvent
 }
 
 data class ConversationsUiState(
     val query: String = "",
-    val content: Loadable<List<ConversationSummary>> = Loadable.Loading,
+    val content: Loadable<ConversationList> = Loadable.Loading,
     val event: ConversationsEvent? = null,
 )
 
@@ -43,17 +50,19 @@ data class ConversationsUiState(
 @ViewModelKey
 @ContributesIntoMap(AppScope::class)
 class ConversationsViewModel(
-    private val observeConversations: ObserveConversationsUseCase,
+    private val observeConversationList: ObserveConversationListUseCase,
     private val deleteConversationUseCase: DeleteConversationUseCase,
+    private val setConversationArchived: SetConversationArchivedUseCase,
+    private val blockConversationUseCase: BlockConversationUseCase,
 ) : ViewModel() {
     private val query = MutableStateFlow("")
     private val refreshTrigger = MutableStateFlow(0)
     private val event = MutableStateFlow<ConversationsEvent?>(null)
 
-    private val conversations: Flow<Loadable<List<ConversationSummary>>> =
+    private val conversations: Flow<Loadable<ConversationList>> =
         refreshTrigger.flatMapLatest {
-            observeConversations()
-                .map<List<ConversationSummary>, Loadable<List<ConversationSummary>>> { Loadable.Content(it) }
+            observeConversationList()
+                .map<ConversationList, Loadable<ConversationList>> { Loadable.Content(it) }
                 .onStart { emit(Loadable.Loading) }
                 .catch { emit(Loadable.Error(it)) }
         }
@@ -63,7 +72,9 @@ class ConversationsViewModel(
             val filtered =
                 when (content) {
                     is Loadable.Content ->
-                        Loadable.Content(filterConversations(content.data, currentQuery))
+                        Loadable.Content(
+                            content.data.copy(active = filterConversations(content.data.active, currentQuery)),
+                        )
                     else -> content
                 }
             ConversationsUiState(query = currentQuery, content = filtered, event = pendingEvent)
@@ -90,6 +101,20 @@ class ConversationsViewModel(
                 } else {
                     ConversationsEvent.DeleteFailed
                 }
+        }
+    }
+
+    fun archiveConversation(threadId: Long) {
+        viewModelScope.launch {
+            setConversationArchived(threadId, archived = true)
+            event.value = ConversationsEvent.Archived
+        }
+    }
+
+    fun blockConversation(conversation: ConversationSummary) {
+        viewModelScope.launch {
+            blockConversationUseCase(conversation)
+            event.value = ConversationsEvent.Blocked
         }
     }
 

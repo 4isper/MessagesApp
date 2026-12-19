@@ -286,8 +286,10 @@ private fun ChatEventEffect(
                 ChatEvent.MessageNotDeleted -> deleteFailedText
                 null -> return@LaunchedEffect
             }
-        snackbarHostState.showSnackbar(text)
+        // Событие считаем обработанным до показа снекбара: если экран уйдёт из
+        // композиции раньше, чем снекбар закроется, событие не всплывёт повторно.
         onHandled()
+        snackbarHostState.showSnackbar(text)
     }
 }
 

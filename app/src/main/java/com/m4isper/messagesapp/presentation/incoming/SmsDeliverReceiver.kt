@@ -66,17 +66,26 @@ class SmsDeliverReceiver : BroadcastReceiver() {
         CoroutineScope(SupervisorJob() + Dispatchers.IO).launch {
             try {
                 val saved = application.appGraph.incomingSmsHandler.save(parts)
-                saved.forEach { sms ->
-                    // Открытую переписку не уведомляем: она уже на экране и будет прочитана.
-                    if (VisibleChat.threadId != sms.threadId) {
-                        notifyAbout(application, sms)
-                    }
-                }
+                saved.forEach { sms -> handleSaved(application, sms) }
             } catch (e: Exception) {
                 Log.e(TAG, "Failed to store incoming SMS", e)
             } finally {
                 pendingResult.finish()
             }
+        }
+    }
+
+    private suspend fun handleSaved(
+        application: MessagesApplication,
+        sms: SavedIncomingSms,
+    ) {
+        // Заблокированный номер: сообщение остаётся в провайдере, но не всплывает.
+        if (application.appGraph.isAddressBlocked(sms.address)) return
+        // Новое входящее возвращает диалог из архива.
+        application.appGraph.setConversationArchived(sms.threadId, archived = false)
+        // Открытую переписку не уведомляем: она уже на экране и будет прочитана.
+        if (VisibleChat.threadId != sms.threadId) {
+            notifyAbout(application, sms)
         }
     }
 

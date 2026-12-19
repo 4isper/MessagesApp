@@ -1,5 +1,7 @@
 package com.m4isper.messagesapp.di
 
+import com.m4isper.messagesapp.domain.repository.ArchiveStore
+import com.m4isper.messagesapp.domain.repository.BlockStore
 import com.m4isper.messagesapp.domain.repository.ConversationRepository
 import com.m4isper.messagesapp.domain.repository.DraftStore
 import com.m4isper.messagesapp.domain.repository.MessageRepository
@@ -9,7 +11,7 @@ import com.m4isper.messagesapp.domain.usecase.DeleteConversationUseCase
 import com.m4isper.messagesapp.domain.usecase.DeleteMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.LoadDraftUseCase
 import com.m4isper.messagesapp.domain.usecase.MarkConversationReadUseCase
-import com.m4isper.messagesapp.domain.usecase.ObserveConversationsUseCase
+import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveMessagesUseCase
 import com.m4isper.messagesapp.domain.usecase.RetryMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.SaveDraftUseCase
@@ -20,8 +22,16 @@ import dev.zacsweers.metro.Provides
 // зависимостей в самом домене. Конструкторы use cases не знают про DI.
 interface UseCaseProviders {
     @Provides
-    fun provideObserveConversationsUseCase(repository: ConversationRepository): ObserveConversationsUseCase =
-        ObserveConversationsUseCase(repository)
+    fun provideObserveConversationListUseCase(
+        conversations: ConversationRepository,
+        archiveStore: ArchiveStore,
+        blockStore: BlockStore,
+    ): ObserveConversationListUseCase =
+        ObserveConversationListUseCase(
+            conversations = conversations,
+            archiveStore = archiveStore,
+            blockStore = blockStore,
+        )
 
     @Provides
     fun provideObserveMessagesUseCase(repository: MessageRepository): ObserveMessagesUseCase =

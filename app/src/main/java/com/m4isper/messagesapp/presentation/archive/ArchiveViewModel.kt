@@ -1,0 +1,88 @@
+package com.m4isper.messagesapp.presentation.archive
+
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.viewModelScope
+import com.m4isper.messagesapp.domain.model.ConversationList
+import com.m4isper.messagesapp.domain.model.ConversationSummary
+import com.m4isper.messagesapp.domain.usecase.DeleteConversationUseCase
+import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
+import com.m4isper.messagesapp.domain.usecase.SetConversationArchivedUseCase
+import com.m4isper.messagesapp.presentation.common.Loadable
+import dev.zacsweers.metro.AppScope
+import dev.zacsweers.metro.ContributesIntoMap
+import dev.zacsweers.metro.Inject
+import dev.zacsweers.metrox.viewmodel.ViewModelKey
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.SharingStarted
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.catch
+import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.flow.onStart
+import kotlinx.coroutines.flow.stateIn
+import kotlinx.coroutines.launch
+
+sealed interface ArchiveEvent {
+    data class Deleted(
+        val threadId: Long,
+    ) : ArchiveEvent
+
+    data object DeleteFailed : ArchiveEvent
+}
+
+data class ArchiveUiState(
+    val content: Loadable<List<ConversationSummary>> = Loadable.Loading,
+    val event: ArchiveEvent? = null,
+)
+
+@Inject
+@ViewModelKey
+@ContributesIntoMap(AppScope::class)
+class ArchiveViewModel(
+    observeConversationList: ObserveConversationListUseCase,
+    private val setConversationArchived: SetConversationArchivedUseCase,
+    private val deleteConversationUseCase: DeleteConversationUseCase,
+) : ViewModel() {
+    private val event = MutableStateFlow<ArchiveEvent?>(null)
+
+    private val archived: Flow<Loadable<List<ConversationSummary>>> =
+        observeConversationList()
+            .map<ConversationList, Loadable<List<ConversationSummary>>> { Loadable.Content(it.archived) }
+            .onStart { emit(Loadable.Loading) }
+            .catch { emit(Loadable.Error(it)) }
+
+    val uiState: StateFlow<ArchiveUiState> =
+        combine(archived, event) { content, pendingEvent ->
+            ArchiveUiState(content = content, event = pendingEvent)
+        }.stateIn(
+            scope = viewModelScope,
+            started = SharingStarted.WhileSubscribed(STOP_TIMEOUT_MILLIS),
+            initialValue = ArchiveUiState(),
+        )
+
+    fun unarchive(threadId: Long) {
+        viewModelScope.launch {
+            setConversationArchived(threadId, archived = false)
+        }
+    }
+
+    fun deleteConversation(threadId: Long) {
+        viewModelScope.launch {
+            event.value =
+                if (deleteConversationUseCase(threadId)) {
+                    ArchiveEvent.Deleted(threadId)
+                } else {
+                    ArchiveEvent.DeleteFailed
+                }
+        }
+    }
+
+    fun onEventHandled() {
+        event.value = null
+    }
+
+    private companion object {
+        const val STOP_TIMEOUT_MILLIS = 5_000L
+    }
+}

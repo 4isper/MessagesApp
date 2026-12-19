@@ -4,9 +4,11 @@ import android.app.Application
 import android.content.Context
 import com.m4isper.messagesapp.data.contacts.ContactsLookupDataSource
 import com.m4isper.messagesapp.data.sms.IncomingSmsHandler
+import com.m4isper.messagesapp.domain.usecase.IsAddressBlockedUseCase
 import com.m4isper.messagesapp.domain.usecase.MarkConversationReadUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveMessagesUseCase
 import com.m4isper.messagesapp.domain.usecase.SendMessageUseCase
+import com.m4isper.messagesapp.domain.usecase.SetConversationArchivedUseCase
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.DependencyGraph
 import dev.zacsweers.metro.Provides
@@ -15,7 +17,8 @@ import dev.zacsweers.metrox.viewmodel.ViewModelGraph
 @DependencyGraph(AppScope::class)
 interface AppGraph :
     ViewModelGraph,
-    UseCaseProviders {
+    UseCaseProviders,
+    ModerationUseCaseProviders {
     /** Точки входа Android: приёмник входящих SMS сохраняет их в провайдер. */
     val incomingSmsHandler: IncomingSmsHandler
 
@@ -28,6 +31,10 @@ interface AppGraph :
 
     /** История переписки для MessagingStyle-уведомления. */
     val observeMessages: ObserveMessagesUseCase
+
+    /** Входящее с заблокированного номера не уведомляет, а новое сообщение возвращает диалог из архива. */
+    val isAddressBlocked: IsAddressBlockedUseCase
+    val setConversationArchived: SetConversationArchivedUseCase
 
     @Provides
     fun provideContext(application: Application): Context = application.applicationContext

@@ -12,7 +12,10 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Archive
+import androidx.compose.material.icons.filled.Block
 import androidx.compose.material.icons.filled.Delete
+import androidx.compose.material.icons.filled.Unarchive
 import androidx.compose.material3.DropdownMenu
 import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.Icon
@@ -50,6 +53,9 @@ fun ConversationRow(
     onClick: () -> Unit,
     onDelete: () -> Unit,
     modifier: Modifier = Modifier,
+    isArchived: Boolean = false,
+    onToggleArchive: (() -> Unit)? = null,
+    onBlock: (() -> Unit)? = null,
 ) {
     val spacing = LocalSpacing.current
     val locale = LocalConfiguration.current.locales[0]
@@ -135,18 +141,66 @@ fun ConversationRow(
                 }
             }
         }
-        DropdownMenu(expanded = menuOpen, onDismissRequest = { menuOpen = false }) {
+        ConversationRowMenu(
+            expanded = menuOpen,
+            isArchived = isArchived,
+            onDismiss = { menuOpen = false },
+            onToggleArchive = onToggleArchive,
+            onBlock = onBlock,
+            onDelete = onDelete,
+        )
+    }
+}
+
+@Composable
+private fun ConversationRowMenu(
+    expanded: Boolean,
+    isArchived: Boolean,
+    onDismiss: () -> Unit,
+    onToggleArchive: (() -> Unit)?,
+    onBlock: (() -> Unit)?,
+    onDelete: () -> Unit,
+) {
+    DropdownMenu(expanded = expanded, onDismissRequest = onDismiss) {
+        if (onToggleArchive != null) {
+            val labelId =
+                if (isArchived) R.string.conversations_menu_unarchive else R.string.conversations_menu_archive
             DropdownMenuItem(
-                text = { Text(stringResource(R.string.conversations_menu_delete)) },
+                text = { Text(stringResource(labelId)) },
                 leadingIcon = {
-                    Icon(imageVector = Icons.Filled.Delete, contentDescription = null)
+                    Icon(
+                        imageVector = if (isArchived) Icons.Filled.Unarchive else Icons.Filled.Archive,
+                        contentDescription = null,
+                    )
                 },
                 onClick = {
-                    menuOpen = false
-                    onDelete()
+                    onDismiss()
+                    onToggleArchive()
                 },
             )
         }
+        if (onBlock != null) {
+            DropdownMenuItem(
+                text = { Text(stringResource(R.string.conversations_menu_block)) },
+                leadingIcon = {
+                    Icon(imageVector = Icons.Filled.Block, contentDescription = null)
+                },
+                onClick = {
+                    onDismiss()
+                    onBlock()
+                },
+            )
+        }
+        DropdownMenuItem(
+            text = { Text(stringResource(R.string.conversations_menu_delete)) },
+            leadingIcon = {
+                Icon(imageVector = Icons.Filled.Delete, contentDescription = null)
+            },
+            onClick = {
+                onDismiss()
+                onDelete()
+            },
+        )
     }
 }
 

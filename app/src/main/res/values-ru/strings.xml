@@ -63,6 +63,27 @@
     <string name="conversations_delete_text">Все сообщения с %1$s будут удалены безвозвратно.</string>
     <string name="conversations_deleted">Диалог удалён</string>
     <string name="conversations_delete_failed">Не удалось удалить диалог</string>
+    <string name="conversations_action_archive">Архив</string>
+    <string name="conversations_action_blocked">Заблокированные номера</string>
+    <string name="conversations_menu_archive">В архив</string>
+    <string name="conversations_menu_unarchive">Убрать из архива</string>
+    <string name="conversations_menu_block">Заблокировать номер</string>
+    <string name="conversations_block_title">Заблокировать номер?</string>
+    <string name="conversations_block_text">Сообщения от %1$s будут скрыты, уведомления не будут приходить.</string>
+    <string name="conversations_block_confirm">Заблокировать</string>
+    <string name="conversations_archived">Диалог в архиве</string>
+    <string name="conversations_blocked">Номер заблокирован</string>
+
+    <string name="archive_title">Архив</string>
+    <string name="archive_empty_title">Архив пуст</string>
+    <string name="archive_empty_subtitle">Здесь появятся диалоги, которые вы архивируете</string>
+    <string name="archive_load_error">Не удалось загрузить архив</string>
+
+    <string name="blocked_title">Заблокированные номера</string>
+    <string name="blocked_empty_title">Нет заблокированных номеров</string>
+    <string name="blocked_empty_subtitle">Сообщения с заблокированных номеров скрыты и не присылают уведомлений</string>
+    <string name="blocked_unblock">Разблокировать</string>
+    <string name="blocked_load_error">Не удалось загрузить список блокировки</string>
 
     <string name="notification_action_reply">Ответить</string>
     <string name="notification_action_mark_read">Прочитано</string>
