@@ -50,6 +50,7 @@ MessagesApp/
 - **State** — single `UiState` + sealed `Loadable<T>` per screen, `StateFlow` from ViewModels, `ContentObserver` flows in `:data` so the UI updates as soon as the provider changes.
 - **Data** — `content://mms-sms/conversations?simple=true` for threads, `content://sms` and `content://mms` for messages, `PhoneLookup` for contact names and photos (no contact copies). Sending and receiving write to the provider as the default SMS app.
 - **Static analysis** — Detekt + ktlint on every module (`detekt`, `ktlintCheck`), and `checkArchitecture` that fails the build on an import crossing a module boundary.
+- **Tests** — JVM tests on every module: `:domain` use cases, `:data` on Robolectric with a fake `ContentProvider` (provider reader/writer, multipart intake, send/delivery receivers, repositories, contact lookup, SIM list, `ContentObserver` flow), `:app` formatting and chat timeline helpers.
 
 ## Stack
 
