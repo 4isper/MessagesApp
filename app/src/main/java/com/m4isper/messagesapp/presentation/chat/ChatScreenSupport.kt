@@ -40,6 +40,12 @@ internal fun safeMatchIndex(
     matchesCount: Int,
 ): Int = if (matchesCount == 0) 0 else index.coerceIn(0, matchesCount - 1)
 
+/** Вставляет шаблон быстрого ответа в черновик: заменяет пустой или дописывает к набранному. */
+internal fun applyReplyTemplate(
+    draft: String,
+    template: String,
+): String = if (draft.isBlank()) template else draft.trimEnd() + " " + template
+
 /** Автофокус нужен только новому пустому чату (SENDTO/«Новое сообщение»), и один раз. */
 internal fun shouldAutoFocusNewChat(
     threadId: Long?,

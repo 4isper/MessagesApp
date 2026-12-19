@@ -6,6 +6,9 @@ import android.content.Context
 import android.content.Intent
 import android.os.Build
 import android.provider.Settings
+import android.widget.Toast
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.annotation.StringRes
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
@@ -13,13 +16,18 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Block
 import androidx.compose.material.icons.filled.ColorLens
+import androidx.compose.material.icons.filled.FileDownload
 import androidx.compose.material.icons.filled.Language
+import androidx.compose.material.icons.filled.Lock
 import androidx.compose.material.icons.filled.Notifications
 import androidx.compose.material.icons.filled.Palette
+import androidx.compose.material.icons.filled.Quickreply
 import androidx.compose.material.icons.filled.SimCard
 import androidx.compose.material.icons.filled.SwapHoriz
 import androidx.compose.material.icons.filled.Tune
+import androidx.compose.material.icons.filled.VisibilityOff
 import androidx.compose.material.icons.filled.Widgets
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.MaterialTheme
@@ -29,6 +37,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
@@ -44,6 +53,7 @@ import com.m4isper.messagesapp.domain.model.SimInfo
 import com.m4isper.messagesapp.domain.model.ThemeMode
 import com.m4isper.messagesapp.domain.sim.resolveSimChoice
 import com.m4isper.messagesapp.presentation.incoming.IncomingSmsNotifier
+import com.m4isper.messagesapp.presentation.security.AppLockDialog
 import com.m4isper.messagesapp.presentation.settings.components.SettingsActionRow
 import com.m4isper.messagesapp.presentation.settings.components.SettingsChoice
 import com.m4isper.messagesapp.presentation.settings.components.SettingsChoiceRow
@@ -59,6 +69,9 @@ import com.m4isper.messagesapp.ui.components.labelRes
 import com.m4isper.messagesapp.ui.components.sides
 import com.m4isper.messagesapp.ui.theme.LocalSpacing
 import dev.zacsweers.metrox.viewmodel.metroViewModel
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 
 /** Листы выбора, которые открывает свёрнутая строка настроек. */
 private enum class SettingsSheet {
@@ -78,10 +91,37 @@ fun SettingsScreen(
     modifier: Modifier = Modifier,
     onLanguageClicked: () -> Unit = {},
     onSwipeActionsClicked: () -> Unit = {},
+    onTemplatesClicked: () -> Unit = {},
+    onBlockedWordsClicked: () -> Unit = {},
     viewModel: SettingsViewModel = metroViewModel(),
 ) {
     val context = LocalContext.current
     val spacing = LocalSpacing.current
+    val scope = rememberCoroutineScope()
+    var showAppLockDialog by remember { mutableStateOf(false) }
+    val exportLauncher =
+        rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("application/json")) { uri ->
+            if (uri != null) {
+                scope.launch {
+                    val written =
+                        runCatching {
+                            val json = viewModel.backupJson()
+                            withContext(Dispatchers.IO) {
+                                context.contentResolver.openOutputStream(uri)?.use { stream ->
+                                    stream.write(json.toByteArray(Charsets.UTF_8))
+                                    true
+                                } ?: false
+                            }
+                        }.getOrDefault(false)
+                    Toast
+                        .makeText(
+                            context,
+                            if (written) R.string.export_success else R.string.export_failed,
+                            Toast.LENGTH_SHORT,
+                        ).show()
+                }
+            }
+        }
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
     val settings = uiState.settings
     val rtl = LocalLayoutDirection.current == LayoutDirection.Rtl
@@ -152,6 +192,13 @@ fun SettingsScreen(
                         onClick = onSwipeActionsClicked,
                         testTag = "settings_swipe_actions",
                     )
+                    SettingsActionRow(
+                        icon = Icons.Filled.Quickreply,
+                        title = stringResource(R.string.settings_templates_title),
+                        subtitle = stringResource(R.string.settings_templates_summary),
+                        onClick = onTemplatesClicked,
+                        testTag = "settings_templates",
+                    )
                 }
                 SettingsSection(title = stringResource(R.string.settings_section_notifications)) {
                     SettingsSwitch(
@@ -173,6 +220,13 @@ fun SettingsScreen(
                         onClick = { openNotificationSettings(context) },
                         testTag = "settings_notification_channel",
                     )
+                    SettingsActionRow(
+                        icon = Icons.Filled.Block,
+                        title = stringResource(R.string.settings_blocked_words),
+                        subtitle = stringResource(R.string.settings_blocked_words_summary),
+                        onClick = onBlockedWordsClicked,
+                        testTag = "settings_blocked_words",
+                    )
                 }
                 if (uiState.sims.size > 1) {
                     SettingsSection(title = stringResource(R.string.settings_section_default_sim)) {
@@ -184,6 +238,23 @@ fun SettingsScreen(
                             testTag = "settings_default_sim",
                         )
                     }
+                }
+                SettingsSection(title = stringResource(R.string.settings_section_security)) {
+                    SettingsActionRow(
+                        icon = Icons.Filled.Lock,
+                        title = stringResource(R.string.settings_app_lock_title),
+                        subtitle = stringResource(R.string.settings_app_lock_summary),
+                        onClick = { showAppLockDialog = true },
+                        testTag = "settings_app_lock",
+                    )
+                    SettingsSwitch(
+                        icon = Icons.Filled.VisibilityOff,
+                        label = stringResource(R.string.settings_secure_window_title),
+                        description = stringResource(R.string.settings_secure_window_summary),
+                        checked = uiState.security.secureWindow,
+                        onCheckedChange = viewModel::setSecureWindow,
+                        testTag = "secure_window_switch",
+                    )
                 }
                 if (AppWidgetManager.getInstance(context).isRequestPinAppWidgetSupported) {
                     SettingsSection(title = stringResource(R.string.settings_section_widgets)) {
@@ -197,6 +268,13 @@ fun SettingsScreen(
                     }
                 }
                 SettingsSection(title = stringResource(R.string.settings_section_about)) {
+                    SettingsActionRow(
+                        icon = Icons.Filled.FileDownload,
+                        title = stringResource(R.string.settings_export_title),
+                        subtitle = stringResource(R.string.settings_export_summary),
+                        onClick = { exportLauncher.launch("messages-backup.json") },
+                        testTag = "settings_export",
+                    )
                     SettingsInfo(
                         label = stringResource(R.string.settings_version, BuildConfig.VERSION_NAME),
                         testTag = "app_version",
@@ -222,6 +300,15 @@ fun SettingsScreen(
         onDismiss = { openSheet = null },
         viewModel = viewModel,
     )
+    if (showAppLockDialog) {
+        AppLockDialog(
+            enabled = uiState.security.appLockEnabled,
+            pinHash = uiState.security.pinHash,
+            onEnable = viewModel::enableAppLock,
+            onDisable = viewModel::disableAppLock,
+            onDismiss = { showAppLockDialog = false },
+        )
+    }
 }
 
 /** Один лист выбора за раз: строка применения закрывает его тем же нажатием. */

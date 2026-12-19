@@ -1,0 +1,70 @@
+package com.m4isper.messagesapp.domain
+
+import com.m4isper.messagesapp.domain.model.AppSecurity
+import com.m4isper.messagesapp.domain.repository.SecurityStore
+import com.m4isper.messagesapp.domain.security.hashPin
+import com.m4isper.messagesapp.domain.security.isValidPin
+import com.m4isper.messagesapp.domain.usecase.SetAppLockUseCase
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.test.runTest
+import org.junit.jupiter.api.Assertions.assertEquals
+import org.junit.jupiter.api.Assertions.assertFalse
+import org.junit.jupiter.api.Assertions.assertNotEquals
+import org.junit.jupiter.api.Assertions.assertTrue
+import org.junit.jupiter.api.Test
+
+class SecurityTest {
+    private class FakeSecurityStore : SecurityStore {
+        val state = MutableStateFlow(AppSecurity())
+
+        override fun observeSecurity(): Flow<AppSecurity> = state
+
+        override suspend fun setAppLock(
+            enabled: Boolean,
+            pinHash: String,
+        ) {
+            state.value = state.value.copy(appLockEnabled = enabled, pinHash = pinHash)
+        }
+
+        override suspend fun setSecureWindow(enabled: Boolean) {
+            state.value = state.value.copy(secureWindow = enabled)
+        }
+    }
+
+    @Test
+    fun `pin validation accepts only four digits`() {
+        assertTrue(isValidPin("1234"))
+        assertFalse(isValidPin("123"))
+        assertFalse(isValidPin("12a4"))
+        assertFalse(isValidPin("12345"))
+    }
+
+    @Test
+    fun `hash is deterministic and hides the pin`() {
+        assertEquals(hashPin("1234"), hashPin("1234"))
+        assertNotEquals(hashPin("1234"), hashPin("4321"))
+        assertFalse(hashPin("1234").contains("1234"))
+    }
+
+    @Test
+    fun `enabling app lock stores hash and disabling clears it`() =
+        runTest {
+            val store = FakeSecurityStore()
+            val setAppLock = SetAppLockUseCase(store)
+
+            setAppLock(enabled = true, pin = "1234")
+            val enabled = store.observeSecurity().first()
+            assertTrue(enabled.appLockEnabled)
+            assertEquals(hashPin("1234"), enabled.pinHash)
+
+            setAppLock(enabled = true, pin = "12")
+            assertEquals(hashPin("1234"), store.observeSecurity().first().pinHash)
+
+            setAppLock(enabled = false)
+            val disabled = store.observeSecurity().first()
+            assertFalse(disabled.appLockEnabled)
+            assertEquals("", disabled.pinHash)
+        }
+}

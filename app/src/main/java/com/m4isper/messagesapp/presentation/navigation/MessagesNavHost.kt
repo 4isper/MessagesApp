@@ -33,9 +33,11 @@ import com.m4isper.messagesapp.presentation.chat.ChatScreen
 import com.m4isper.messagesapp.presentation.conversations.ConversationsScreen
 import com.m4isper.messagesapp.presentation.intent.StartAction
 import com.m4isper.messagesapp.presentation.intent.StartRequest
+import com.m4isper.messagesapp.presentation.settings.BlockedWordsScreen
 import com.m4isper.messagesapp.presentation.settings.LanguageScreen
 import com.m4isper.messagesapp.presentation.settings.SettingsScreen
 import com.m4isper.messagesapp.presentation.settings.SwipeActionsScreen
+import com.m4isper.messagesapp.presentation.settings.TemplatesScreen
 import com.m4isper.messagesapp.ui.components.EmptyState
 import kotlinx.serialization.Serializable
 
@@ -57,6 +59,12 @@ data object LanguageKey : NavKey
 @Serializable
 data object SwipeActionsKey : NavKey
 
+@Serializable
+data object TemplatesKey : NavKey
+
+@Serializable
+data object BlockedWordsKey : NavKey
+
 /** Диалог: существующая ветка ([threadId]) или новый номер ([address]). */
 @Serializable
 data class ChatKey(
@@ -70,6 +78,8 @@ data class ChatKey(
     val prefill: String? = null,
     /** Сообщение из поиска: к нему лента прокрутится при открытии. */
     val focusMessageKey: String? = null,
+    /** Дополнительные получатели разовой рассылки из «Нового сообщения». */
+    val extraAddresses: List<String> = emptyList(),
 ) : NavKey
 
 private const val SCENE_CONVERSATIONS = "conversations"
@@ -209,8 +219,16 @@ fun MessagesNavHost(
                                     ),
                                 )
                             },
-                            onNewChat = { address ->
-                                backStack.add(ChatKey(threadId = null, address = address, title = address))
+                            onNewChat = { addresses ->
+                                val first = addresses.firstOrNull().orEmpty()
+                                backStack.add(
+                                    ChatKey(
+                                        threadId = null,
+                                        address = first,
+                                        title = addresses.joinToString(separator = ", "),
+                                        extraAddresses = addresses.drop(1),
+                                    ),
+                                )
                             },
                             onOpenArchive = { backStack.add(ArchiveKey) },
                             onOpenBlocked = { backStack.add(BlockedKey) },
@@ -254,6 +272,24 @@ fun MessagesNavHost(
                             showBackButton = !isMediumOrWider,
                             onLanguageClicked = { backStack.add(LanguageKey) },
                             onSwipeActionsClicked = { backStack.add(SwipeActionsKey) },
+                            onTemplatesClicked = { backStack.add(TemplatesKey) },
+                            onBlockedWordsClicked = { backStack.add(BlockedWordsKey) },
+                        )
+                    }
+                    entry<TemplatesKey>(
+                        metadata = ListDetailSceneStrategy.detailPane(sceneKey = SCENE_CONVERSATIONS),
+                    ) {
+                        TemplatesScreen(
+                            onBack = dropUnlessResumed { backStack.removeLastOrNull() },
+                            showBackButton = !isMediumOrWider,
+                        )
+                    }
+                    entry<BlockedWordsKey>(
+                        metadata = ListDetailSceneStrategy.detailPane(sceneKey = SCENE_CONVERSATIONS),
+                    ) {
+                        BlockedWordsScreen(
+                            onBack = dropUnlessResumed { backStack.removeLastOrNull() },
+                            showBackButton = !isMediumOrWider,
                         )
                     }
                     entry<SwipeActionsKey>(

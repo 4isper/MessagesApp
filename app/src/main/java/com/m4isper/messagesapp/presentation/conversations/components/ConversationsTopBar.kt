@@ -7,6 +7,7 @@ import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Archive
 import androidx.compose.material.icons.filled.Block
+import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.MoreVert
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
@@ -43,6 +44,7 @@ internal fun ConversationsTopBar(
     onSettingsClick: () -> Unit,
     onArchiveClick: () -> Unit,
     onBlockedClick: () -> Unit,
+    onSelectChats: () -> Unit = {},
     collapse: HeaderCollapseState,
     modifier: Modifier = Modifier,
 ) {
@@ -94,6 +96,15 @@ internal fun ConversationsTopBar(
                         expanded = menu.expanded,
                         onDismissRequest = menu::close,
                     ) {
+                        AppMenuItem(
+                            text = stringResource(R.string.conversations_menu_select_chats),
+                            onClick = {
+                                menu.close()
+                                onSelectChats()
+                            },
+                            icon = Icons.Filled.CheckCircle,
+                            modifier = Modifier.testTag("select_chats_menu_item"),
+                        )
                         AppMenuItem(
                             text = stringResource(R.string.archive_title),
                             onClick = {

@@ -21,11 +21,13 @@ import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
@@ -34,6 +36,8 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.automirrored.filled.Chat
 import androidx.compose.material.icons.filled.Call
+import androidx.compose.material.icons.filled.CheckCircle
+import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.ContentCopy
 import androidx.compose.material.icons.filled.ErrorOutline
 import androidx.compose.material.icons.filled.KeyboardArrowDown
@@ -42,6 +46,7 @@ import androidx.compose.material.icons.filled.MoreVert
 import androidx.compose.material.icons.filled.Person
 import androidx.compose.material.icons.filled.PersonAdd
 import androidx.compose.material.icons.filled.Search
+import androidx.compose.material.icons.outlined.Schedule
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -80,8 +85,10 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.m4isper.messagesapp.R
+import com.m4isper.messagesapp.domain.conversations.sameAddress
 import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.domain.model.Message
+import com.m4isper.messagesapp.domain.model.ScheduledMessage
 import com.m4isper.messagesapp.domain.model.SendFailureReason
 import com.m4isper.messagesapp.domain.model.SimInfo
 import com.m4isper.messagesapp.presentation.chat.components.MessageBubble
@@ -93,6 +100,8 @@ import com.m4isper.messagesapp.presentation.common.contacts.dialNumber
 import com.m4isper.messagesapp.presentation.common.contacts.openContact
 import com.m4isper.messagesapp.presentation.common.format.displayLabel
 import com.m4isper.messagesapp.presentation.common.format.formatChatDayHeader
+import com.m4isper.messagesapp.presentation.common.format.formatMessageTime
+import com.m4isper.messagesapp.presentation.common.format.rememberTimePattern
 import com.m4isper.messagesapp.ui.adaptive.ReadingColumn
 import com.m4isper.messagesapp.ui.adaptive.ReadingWidth
 import com.m4isper.messagesapp.ui.components.AppMenu
@@ -111,6 +120,7 @@ import java.time.LocalDate
 import java.time.ZoneId
 
 @OptIn(ExperimentalMaterial3Api::class)
+@Suppress("CyclomaticComplexMethod") // Осознанно: экран собирает чат, поиск, листы и диалоги в одном месте.
 @Composable
 fun ChatScreen(
     threadId: Long?,
@@ -134,6 +144,11 @@ fun ChatScreen(
     var pendingDelete by remember { mutableStateOf<Message?>(null) }
     var detailMessage by remember { mutableStateOf<Message?>(null) }
     var forwardMessage by remember { mutableStateOf<Message?>(null) }
+    var templatesOpen by remember { mutableStateOf(false) }
+    var scheduleOpen by remember { mutableStateOf(false) }
+    var selectionMode by remember { mutableStateOf(false) }
+    var selectedKeys by remember { mutableStateOf<Set<String>>(emptySet()) }
+    var pendingBatchDelete by remember { mutableStateOf<List<Message>?>(null) }
     val inputFocusRequester = remember { FocusRequester() }
     val keyboard = LocalSoftwareKeyboardController.current
     var searchOpen by remember { mutableStateOf(false) }
@@ -149,6 +164,22 @@ fun ChatScreen(
     LaunchedEffect(searchQuery) { matchIndex = 0 }
     val safeMatch = safeMatchIndex(matchIndex, matchKeys.size)
     val activeMatchKey = matchKeys.getOrNull(safeMatch)
+    val chatScheduled =
+        remember(uiState.scheduled, uiState.address) {
+            val address = uiState.address
+            if (address.isBlank()) {
+                emptyList()
+            } else {
+                uiState.scheduled.filter { item -> sameAddress(item.address, address) }
+            }
+        }
+    val messageList = messages.orEmpty()
+    val selectedMessages = messageList.filter { message -> message.stableKey in selectedKeys }
+    val clearBatchSelection = {
+        selectionMode = false
+        selectedKeys = emptySet()
+    }
+    BackHandler(enabled = selectionMode) { clearBatchSelection() }
     BackHandler(enabled = searchOpen) {
         searchOpen = false
         searchQuery = ""
@@ -185,38 +216,66 @@ fun ChatScreen(
     Scaffold(
         modifier = modifier.fillMaxSize(),
         topBar = {
-            ChatTopBarHost(
-                searchOpen = searchOpen,
-                searchQuery = searchQuery,
-                onSearchQueryChange = { searchQuery = it },
-                matchesCount = matchKeys.size,
-                currentIndex = if (matchKeys.isEmpty()) 0 else safeMatch + 1,
-                onPrevMatch = {
-                    if (matchKeys.isNotEmpty()) {
-                        matchIndex =
-                            (safeMatch - 1 + matchKeys.size) % matchKeys.size
-                    }
-                },
-                onNextMatch = { if (matchKeys.isNotEmpty()) matchIndex = (safeMatch + 1) % matchKeys.size },
-                onCloseSearch = {
-                    searchOpen = false
-                    searchQuery = ""
-                },
-                title = uiState.title,
-                address = uiState.address,
-                contactId = uiState.contactId,
-                threadId = uiState.threadId,
-                showBackButton = showBackButton,
-                onBack = onBack,
-                onSearchOpen = { searchOpen = true },
-                onCopyNumber = { copyToClipboard(context, uiState.address, copiedText) },
-                onMarkUnread =
-                    if (uiState.threadId != null) {
-                        { viewModel.markUnreadAndClose(onBack) }
-                    } else {
-                        null
+            if (selectionMode) {
+                ChatSelectionTopBar(
+                    selectedCount = selectedMessages.size,
+                    onClose = clearBatchSelection,
+                    onCopy = {
+                        copyToClipboard(
+                            context,
+                            selectedMessages.joinToString(separator = "\n\n") { message -> message.body },
+                            copiedText,
+                        )
+                        clearBatchSelection()
                     },
-            )
+                    onShare = {
+                        shareMessage(
+                            context,
+                            selectedMessages.joinToString(separator = "\n\n") { message -> message.body },
+                        )
+                        clearBatchSelection()
+                    },
+                    onDelete = { if (selectedMessages.isNotEmpty()) pendingBatchDelete = selectedMessages },
+                )
+            } else {
+                ChatTopBarHost(
+                    searchOpen = searchOpen,
+                    searchQuery = searchQuery,
+                    onSearchQueryChange = { searchQuery = it },
+                    matchesCount = matchKeys.size,
+                    currentIndex = if (matchKeys.isEmpty()) 0 else safeMatch + 1,
+                    onPrevMatch = {
+                        if (matchKeys.isNotEmpty()) {
+                            matchIndex =
+                                (safeMatch - 1 + matchKeys.size) % matchKeys.size
+                        }
+                    },
+                    onNextMatch = { if (matchKeys.isNotEmpty()) matchIndex = (safeMatch + 1) % matchKeys.size },
+                    onCloseSearch = {
+                        searchOpen = false
+                        searchQuery = ""
+                    },
+                    title = uiState.title,
+                    address = uiState.address,
+                    contactId = uiState.contactId,
+                    threadId = uiState.threadId,
+                    showBackButton = showBackButton,
+                    onBack = onBack,
+                    onSearchOpen = { searchOpen = true },
+                    onCopyNumber = { copyToClipboard(context, uiState.address, copiedText) },
+                    onMarkUnread =
+                        if (uiState.threadId != null) {
+                            { viewModel.markUnreadAndClose(onBack) }
+                        } else {
+                            null
+                        },
+                    canSelectMessages = messageList.isNotEmpty(),
+                    onSelectMessages = {
+                        selectionMode = true
+                        selectedKeys = emptySet()
+                    },
+                )
+            }
         },
         bottomBar = {
             ChatBottomBar(
@@ -229,6 +288,20 @@ fun ChatScreen(
                 defaultSimId = uiState.defaultSimId,
                 onSelectSim = viewModel::chooseSim,
                 focusRequester = inputFocusRequester,
+                scheduled = chatScheduled,
+                onCancelScheduled = viewModel::cancelScheduled,
+                onTemplatesClick =
+                    if (uiState.templates.isNotEmpty()) {
+                        { templatesOpen = true }
+                    } else {
+                        null
+                    },
+                onScheduleClick =
+                    if (uiState.draft.isNotBlank()) {
+                        { scheduleOpen = true }
+                    } else {
+                        null
+                    },
             )
         },
         snackbarHost = { SnackbarHost(snackbarHostState) },
@@ -249,6 +322,11 @@ fun ChatScreen(
                     scrollToKey = if (searchOpen && searchQuery.isNotBlank()) activeMatchKey else null,
                     highlightQuery = if (searchOpen) searchQuery.trim() else "",
                     autoScrollPaused = searchOpen,
+                    batchSelectionMode = selectionMode,
+                    selectedKeys = selectedKeys,
+                    onToggleSelected = { key ->
+                        selectedKeys = if (key in selectedKeys) selectedKeys - key else selectedKeys + key
+                    },
                     onRefresh = viewModel::refresh,
                     onRetry = viewModel::retry,
                     onCopy = onCopy,
@@ -276,6 +354,21 @@ fun ChatScreen(
         )
     }
 
+    pendingBatchDelete?.let { batch ->
+        ConfirmDialog(
+            title = stringResource(R.string.chat_delete_many_title, batch.size),
+            text = stringResource(R.string.chat_delete_message_text),
+            confirmLabel = stringResource(R.string.delete),
+            onConfirm = {
+                pendingBatchDelete = null
+                viewModel.deleteMessages(batch)
+                clearBatchSelection()
+            },
+            onDismiss = { pendingBatchDelete = null },
+            danger = true,
+        )
+    }
+
     detailMessage?.let { message ->
         MessageDetailsDialog(
             message = message,
@@ -292,6 +385,27 @@ fun ChatScreen(
                 onForward(target, message.body)
             },
             onDismiss = { forwardMessage = null },
+        )
+    }
+
+    if (templatesOpen) {
+        TemplatesSheet(
+            templates = uiState.templates,
+            onPick = { template ->
+                viewModel.onDraftChange(applyReplyTemplate(uiState.draft, template))
+                templatesOpen = false
+            },
+            onDismiss = { templatesOpen = false },
+        )
+    }
+
+    if (scheduleOpen) {
+        ScheduleSheet(
+            onPick = { delayMillis ->
+                viewModel.scheduleDraft(delayMillis)
+                scheduleOpen = false
+            },
+            onDismiss = { scheduleOpen = false },
         )
     }
 }
@@ -315,6 +429,8 @@ private fun ChatTopBarHost(
     onSearchOpen: () -> Unit,
     onCopyNumber: () -> Unit,
     onMarkUnread: (() -> Unit)?,
+    canSelectMessages: Boolean,
+    onSelectMessages: () -> Unit,
 ) {
     if (searchOpen) {
         ChatSearchTopBar(
@@ -337,6 +453,8 @@ private fun ChatTopBarHost(
             onSearch = onSearchOpen,
             onCopyNumber = onCopyNumber,
             onMarkUnread = onMarkUnread,
+            canSelectMessages = canSelectMessages,
+            onSelectMessages = onSelectMessages,
         )
     }
 }
@@ -351,6 +469,9 @@ private fun ChatContent(
     scrollToKey: String?,
     highlightQuery: String,
     autoScrollPaused: Boolean,
+    batchSelectionMode: Boolean,
+    selectedKeys: Set<String>,
+    onToggleSelected: (String) -> Unit,
     onRefresh: () -> Unit,
     onRetry: (Message) -> Unit,
     onCopy: (Message) -> Unit,
@@ -385,6 +506,9 @@ private fun ChatContent(
                 scrollToKey = scrollToKey,
                 highlightQuery = highlightQuery,
                 autoScrollPaused = autoScrollPaused,
+                batchSelectionMode = batchSelectionMode,
+                selectedKeys = selectedKeys,
+                onToggleSelected = onToggleSelected,
                 onRetry = onRetry,
                 onCopy = onCopy,
                 onCopyOtp = onCopyOtp,
@@ -407,6 +531,10 @@ private fun ChatBottomBar(
     defaultSimId: Int?,
     onSelectSim: (Int?) -> Unit,
     focusRequester: FocusRequester?,
+    scheduled: List<ScheduledMessage>,
+    onCancelScheduled: (String) -> Unit,
+    onTemplatesClick: (() -> Unit)?,
+    onScheduleClick: (() -> Unit)?,
 ) {
     ReadingWidth {
         Column {
@@ -419,13 +547,82 @@ private fun ChatBottomBar(
                     onSelect = onSelectSim,
                 )
             }
+            if (scheduled.isNotEmpty()) {
+                ScheduledMessagesRow(scheduled = scheduled, onCancel = onCancelScheduled)
+            }
             MessageComposer(
                 draft = draft,
                 onDraftChange = onDraftChange,
                 onSend = onSend,
                 sending = sending,
                 focusRequester = focusRequester,
+                onTemplatesClick = onTemplatesClick,
+                onScheduleClick = onScheduleClick,
             )
+        }
+    }
+}
+
+/** Плашка отложенного сообщения над композером: время отправки, превью и отмена. */
+@Composable
+private fun ScheduledMessagesRow(
+    scheduled: List<ScheduledMessage>,
+    onCancel: (String) -> Unit,
+) {
+    val spacing = LocalSpacing.current
+    val zone = remember { ZoneId.systemDefault() }
+    val locale = LocalConfiguration.current.locales[0]
+    val timePattern = rememberTimePattern()
+    Column(
+        modifier = Modifier.fillMaxWidth().padding(horizontal = spacing.m, vertical = spacing.xs),
+        verticalArrangement = Arrangement.spacedBy(spacing.xs),
+    ) {
+        scheduled.forEach { item ->
+            Row(
+                modifier =
+                    Modifier
+                        .fillMaxWidth()
+                        .clip(MaterialTheme.shapes.medium)
+                        .background(MaterialTheme.colorScheme.surfaceContainerHigh)
+                        .padding(start = spacing.s, end = spacing.xs),
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                Icon(
+                    imageVector = Icons.Outlined.Schedule,
+                    contentDescription = null,
+                    tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                    modifier = Modifier.size(SCHEDULED_ICON_SIZE),
+                )
+                Spacer(modifier = Modifier.width(spacing.xs))
+                Column(modifier = Modifier.weight(1f).padding(vertical = spacing.xs)) {
+                    Text(
+                        text =
+                            stringResource(
+                                R.string.scheduled_label,
+                                formatMessageTime(item.sendAtMillis, zone, locale, timePattern),
+                            ),
+                        style = MaterialTheme.typography.labelMedium,
+                        color = MaterialTheme.colorScheme.onSurface,
+                    )
+                    Text(
+                        text = item.body,
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis,
+                    )
+                }
+                IconButton(
+                    onClick = { onCancel(item.id) },
+                    modifier = Modifier.size(SCHEDULED_CANCEL_SIZE).testTag("scheduled_cancel"),
+                ) {
+                    Icon(
+                        imageVector = Icons.Filled.Close,
+                        contentDescription = stringResource(R.string.scheduled_cancel),
+                        modifier = Modifier.size(SCHEDULED_ICON_SIZE),
+                    )
+                }
+            }
         }
     }
 }
@@ -442,6 +639,8 @@ private fun ChatTopBar(
     onSearch: () -> Unit,
     onCopyNumber: () -> Unit,
     onMarkUnread: (() -> Unit)?,
+    canSelectMessages: Boolean,
+    onSelectMessages: () -> Unit,
 ) {
     val context = LocalContext.current
     val spacing = LocalSpacing.current
@@ -564,6 +763,16 @@ private fun ChatTopBar(
                                         icon = Icons.Filled.MarkChatUnread,
                                     )
                                 }
+                                if (canSelectMessages) {
+                                    AppMenuItem(
+                                        text = stringResource(R.string.chat_menu_select_messages),
+                                        onClick = {
+                                            menuOpen = false
+                                            onSelectMessages()
+                                        },
+                                        icon = Icons.Filled.CheckCircle,
+                                    )
+                                }
                             }
                         }
                     }
@@ -676,6 +885,9 @@ private fun ChatTimelineList(
     scrollToKey: String?,
     highlightQuery: String,
     autoScrollPaused: Boolean,
+    batchSelectionMode: Boolean,
+    selectedKeys: Set<String>,
+    onToggleSelected: (String) -> Unit,
     onRetry: (Message) -> Unit,
     onCopy: (Message) -> Unit,
     onCopyOtp: (String) -> Unit,
@@ -837,6 +1049,9 @@ private fun ChatTimelineList(
                             onCopyOtp = onCopyOtp,
                             onDelete = { onDelete(message) },
                             highlightQuery = highlightQuery,
+                            batchSelectionMode = batchSelectionMode,
+                            batchSelected = key in selectedKeys,
+                            onToggleBatchSelect = { onToggleSelected(key) },
                             modifier = Modifier.padding(vertical = spacing.xs),
                         )
                     }
@@ -887,6 +1102,8 @@ private fun DayHeader(text: String) {
 }
 
 private const val PAGE_SIZE = 60
+private val SCHEDULED_ICON_SIZE = 16.dp
+private val SCHEDULED_CANCEL_SIZE = 36.dp
 private const val LOAD_OLDER_KEY = "load-older"
 private const val SKELETON_ROWS = 4
 private const val SKELETON_MIN_ALPHA = 0.35f

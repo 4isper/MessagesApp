@@ -12,17 +12,31 @@ import androidx.activity.ComponentActivity
 import androidx.activity.SystemBarStyle
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
+import androidx.compose.foundation.background
 import androidx.compose.foundation.isSystemInDarkTheme
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.lifecycleScope
+import com.m4isper.messagesapp.di.AppGraph
+import com.m4isper.messagesapp.domain.model.AppSecurity
 import com.m4isper.messagesapp.domain.model.AppSettings
 import com.m4isper.messagesapp.presentation.incoming.IncomingSmsNotifier
 import com.m4isper.messagesapp.presentation.intent.StartRequest
 import com.m4isper.messagesapp.presentation.intent.startActionOf
 import com.m4isper.messagesapp.presentation.navigation.MessagesNavHost
+import com.m4isper.messagesapp.presentation.security.AppLockScreen
+import com.m4isper.messagesapp.presentation.security.LockOnBackground
+import com.m4isper.messagesapp.presentation.security.SecureWindowEffect
 import com.m4isper.messagesapp.presentation.settings.LocaleManagerSystemAppLanguage
 import com.m4isper.messagesapp.presentation.settings.SharedPrefsAppLanguageStore
 import com.m4isper.messagesapp.presentation.settings.withAppLanguage
@@ -70,20 +84,35 @@ class MainActivity : ComponentActivity() {
         WidgetPreviews.publishIfStale(this)
         MessagesWidgetProvider.refreshIfLanguageChanged(this)
         val graph = (application as MessagesApplication).appGraph
-        val vmFactory = graph.metroViewModelFactory
 
         enableEdgeToEdge()
         setContent {
-            CompositionLocalProvider(LocalMetroViewModelFactory provides vmFactory) {
-                val startRequest by startRequests.collectAsStateWithLifecycle()
-                val settings by graph.observeSettings().collectAsStateWithLifecycle(initialValue = AppSettings())
-                val darkTheme = settings.themeMode.isDark(isSystemInDarkTheme())
-                // Иконки системных панелей следуют выбранной теме, а не только системной.
-                LaunchedEffect(darkTheme) { applySystemBarStyle(darkTheme) }
-                MessagesAppTheme(
-                    darkTheme = darkTheme,
-                    dynamicColor = settings.dynamicColor,
-                ) {
+            MainContent(graph = graph)
+        }
+    }
+
+    @Composable
+    private fun MainContent(graph: AppGraph) {
+        val vmFactory = graph.metroViewModelFactory
+        CompositionLocalProvider(LocalMetroViewModelFactory provides vmFactory) {
+            val startRequest by startRequests.collectAsStateWithLifecycle()
+            val settings by graph.observeSettings().collectAsStateWithLifecycle(initialValue = AppSettings())
+            val security by graph.observeSecurity().collectAsStateWithLifecycle(initialValue = null as AppSecurity?)
+            val darkTheme = settings.themeMode.isDark(isSystemInDarkTheme())
+            // Иконки системных панелей следуют выбранной теме, а не только системной.
+            LaunchedEffect(darkTheme) { applySystemBarStyle(darkTheme) }
+            MessagesAppTheme(
+                darkTheme = darkTheme,
+                dynamicColor = settings.dynamicColor,
+            ) {
+                val currentSecurity = security
+                if (currentSecurity == null) {
+                    // Ждём настройки защиты, чтобы не мигнуть содержимым до замка.
+                    Box(modifier = Modifier.fillMaxSize().background(MaterialTheme.colorScheme.surface))
+                } else {
+                    SecureWindowEffect(currentSecurity.secureWindow)
+                    var unlocked by remember { mutableStateOf(false) }
+                    LockOnBackground(enabled = currentSecurity.appLockEnabled) { unlocked = false }
                     CompositionLocalProvider(
                         LocalSwipeActions provides
                             SwipeActions(
@@ -91,10 +120,17 @@ class MainActivity : ComponentActivity() {
                                 end = settings.swipeEndAction,
                             ),
                     ) {
-                        MessagesNavHost(
-                            startRequest = startRequest,
-                            onRestartRequired = { recreate() },
-                        )
+                        if (currentSecurity.appLockEnabled && !unlocked) {
+                            AppLockScreen(
+                                pinHash = currentSecurity.pinHash,
+                                onUnlocked = { unlocked = true },
+                            )
+                        } else {
+                            MessagesNavHost(
+                                startRequest = startRequest,
+                                onRestartRequired = { recreate() },
+                            )
+                        }
                     }
                 }
             }

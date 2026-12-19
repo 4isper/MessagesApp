@@ -17,8 +17,11 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.Send
+import androidx.compose.material.icons.filled.Quickreply
+import androidx.compose.material.icons.filled.ScheduleSend
 import androidx.compose.material3.FilledIconButton
 import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Surface
@@ -48,6 +51,8 @@ fun MessageComposer(
     sending: Boolean,
     modifier: Modifier = Modifier,
     focusRequester: FocusRequester? = null,
+    onTemplatesClick: (() -> Unit)? = null,
+    onScheduleClick: (() -> Unit)? = null,
 ) {
     val spacing = LocalSpacing.current
     Surface(
@@ -62,6 +67,17 @@ fun MessageComposer(
                     ).padding(horizontal = spacing.m, vertical = spacing.s),
             verticalAlignment = Alignment.Bottom,
         ) {
+            if (onTemplatesClick != null) {
+                IconButton(
+                    onClick = onTemplatesClick,
+                    modifier = Modifier.size(ACTION_BUTTON_SIZE).testTag("chat_templates"),
+                ) {
+                    Icon(
+                        imageVector = Icons.Filled.Quickreply,
+                        contentDescription = stringResource(R.string.chat_templates_a11y),
+                    )
+                }
+            }
             OutlinedTextField(
                 value = draft,
                 onValueChange = onDraftChange,
@@ -78,6 +94,17 @@ fun MessageComposer(
                         .then(if (focusRequester != null) Modifier.focusRequester(focusRequester) else Modifier)
                         .testTag("chat_input"),
             )
+            if (onScheduleClick != null) {
+                IconButton(
+                    onClick = onScheduleClick,
+                    modifier = Modifier.size(ACTION_BUTTON_SIZE).testTag("chat_schedule"),
+                ) {
+                    Icon(
+                        imageVector = Icons.Filled.ScheduleSend,
+                        contentDescription = stringResource(R.string.chat_schedule_action),
+                    )
+                }
+            }
             Spacer(modifier = Modifier.width(spacing.s))
             FilledIconButton(
                 onClick = onSend,
@@ -96,3 +123,4 @@ fun MessageComposer(
 
 private const val MAX_INPUT_LINES = 5
 private val SEND_BUTTON_SIZE = 52.dp
+private val ACTION_BUTTON_SIZE = 40.dp

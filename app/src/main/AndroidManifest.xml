@@ -111,6 +111,11 @@
         <receiver
             android:name=".presentation.incoming.UnreadReminderReceiver"
             android:exported="false" />
+
+        <!-- Будильник отложенного SMS: отправляет сообщение в назначенное время. -->
+        <receiver
+            android:name=".presentation.chat.ScheduledSendReceiver"
+            android:exported="false" />
         <!-- Повторная отправка упавшего сообщения из уведомления. -->
 
         <!-- Виджет на главном экране: последние диалоги. -->

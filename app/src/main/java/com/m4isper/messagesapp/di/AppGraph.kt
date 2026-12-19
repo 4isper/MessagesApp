@@ -4,12 +4,14 @@ import android.app.Application
 import android.content.Context
 import com.m4isper.messagesapp.data.contacts.ContactsLookupDataSource
 import com.m4isper.messagesapp.data.sms.IncomingSmsHandler
+import com.m4isper.messagesapp.domain.usecase.CancelScheduledMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.IsAddressBlockedUseCase
 import com.m4isper.messagesapp.domain.usecase.IsMessageBlockedUseCase
 import com.m4isper.messagesapp.domain.usecase.MarkConversationReadUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationFlagsUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveMessagesUseCase
+import com.m4isper.messagesapp.domain.usecase.ObserveSecurityUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveSettingsUseCase
 import com.m4isper.messagesapp.domain.usecase.RetryMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.SendMessageUseCase
@@ -28,7 +30,8 @@ interface AppGraph :
     SimUseCaseProviders,
     SettingsUseCaseProviders,
     ConversationToolsUseCaseProviders,
-    SearchBackupUseCaseProviders {
+    SearchBackupUseCaseProviders,
+    SecurityUseCaseProviders {
     /** Точки входа Android: приёмник входящих SMS сохраняет их в провайдер. */
     val incomingSmsHandler: IncomingSmsHandler
 
@@ -55,6 +58,12 @@ interface AppGraph :
 
     /** Повторная отправка упавшего сообщения из уведомления «не отправлено». */
     val retryMessage: RetryMessageUseCase
+
+    /** Защита приложения читается до показа первого экрана, чтобы не мигнуть содержимым. */
+    val observeSecurity: ObserveSecurityUseCase
+
+    /** Будильник отложенного SMS снимает запись из локального хранилища после отправки. */
+    val cancelScheduledMessage: CancelScheduledMessageUseCase
 
     /** Настройки читают активити (тема) и приёмник SMS (уведомления включены?). */
     val observeSettings: ObserveSettingsUseCase

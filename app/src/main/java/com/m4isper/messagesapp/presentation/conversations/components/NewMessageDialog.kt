@@ -25,14 +25,15 @@ import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.ui.components.AppBottomSheet
 import com.m4isper.messagesapp.ui.theme.LocalSpacing
 
-/** Лист нового сообщения: номер получателя и переход в пустую переписку. */
+/** Лист нового сообщения: один или несколько номеров получателей и переход к переписке. */
 @Composable
 fun NewMessageDialog(
     onDismiss: () -> Unit,
-    onStart: (String) -> Unit,
+    onStart: (List<String>) -> Unit,
 ) {
     val spacing = LocalSpacing.current
     var phone by rememberSaveable { mutableStateOf("") }
+    val recipients = parseRecipients(phone)
     AppBottomSheet(
         onDismissRequest = onDismiss,
         modifier = Modifier.testTag("new_message_sheet"),
@@ -45,16 +46,17 @@ fun NewMessageDialog(
             value = phone,
             onValueChange = { phone = it },
             label = { Text(stringResource(R.string.new_message_phone_label)) },
-            singleLine = true,
+            supportingText = { Text(stringResource(R.string.new_message_recipients_hint)) },
+            maxLines = MULTI_RECIPIENT_LINES,
             shape = MaterialTheme.shapes.medium,
             keyboardOptions =
                 KeyboardOptions(
-                    keyboardType = KeyboardType.Phone,
+                    keyboardType = KeyboardType.Text,
                     imeAction = ImeAction.Done,
                 ),
             keyboardActions =
                 KeyboardActions(
-                    onDone = { if (phone.isNotBlank()) onStart(phone.trim()) },
+                    onDone = { if (recipients.isNotEmpty()) onStart(recipients) },
                 ),
             modifier =
                 Modifier
@@ -74,8 +76,8 @@ fun NewMessageDialog(
                 Text(stringResource(R.string.cancel))
             }
             TextButton(
-                onClick = { onStart(phone.trim()) },
-                enabled = phone.isNotBlank(),
+                onClick = { onStart(recipients) },
+                enabled = recipients.isNotEmpty(),
                 modifier = Modifier.testTag("new_message_start"),
             ) {
                 Text(stringResource(R.string.new_message_start))
@@ -83,3 +85,14 @@ fun NewMessageDialog(
         }
     }
 }
+
+/** Разбирает поле получателей: номера через запятую, точку с запятой или новую строку. */
+fun parseRecipients(input: String): List<String> =
+    input
+        .split(RECIPIENT_SEPARATOR)
+        .map(String::trim)
+        .filter(String::isNotEmpty)
+        .distinct()
+
+private val RECIPIENT_SEPARATOR = Regex("[,;\\n]+")
+private const val MULTI_RECIPIENT_LINES = 3

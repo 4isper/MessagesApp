@@ -9,11 +9,14 @@ import com.m4isper.messagesapp.domain.model.AppSettings
 import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.domain.model.Message
 import com.m4isper.messagesapp.domain.model.MessageStatus
+import com.m4isper.messagesapp.domain.model.ScheduledMessage
 import com.m4isper.messagesapp.domain.model.SendFailureReason
 import com.m4isper.messagesapp.domain.model.SendMessageResult
 import com.m4isper.messagesapp.domain.model.SimInfo
 import com.m4isper.messagesapp.domain.sim.resolveEffectiveSim
 import com.m4isper.messagesapp.domain.sim.resolveSimChoice
+import com.m4isper.messagesapp.domain.usecase.AddScheduledMessageUseCase
+import com.m4isper.messagesapp.domain.usecase.CancelScheduledMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.ClearDraftUseCase
 import com.m4isper.messagesapp.domain.usecase.DeleteMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.LoadDraftUseCase
@@ -23,7 +26,9 @@ import com.m4isper.messagesapp.domain.usecase.MarkConversationReadUseCase
 import com.m4isper.messagesapp.domain.usecase.MarkConversationUnreadUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveMessagesUseCase
+import com.m4isper.messagesapp.domain.usecase.ObserveScheduledMessagesUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveSettingsUseCase
+import com.m4isper.messagesapp.domain.usecase.ObserveTemplatesUseCase
 import com.m4isper.messagesapp.domain.usecase.RetryMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.SaveDraftUseCase
 import com.m4isper.messagesapp.domain.usecase.SaveSimChoiceUseCase
@@ -47,13 +52,20 @@ import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.onStart
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
+import java.util.UUID
 
 /** Открытый диалог: существующая ветка или новый номер без ветки. */
+private data class SendOutcome(
+    val firstQueued: SendMessageResult.Queued? = null,
+    val rejection: SendFailureReason? = null,
+)
+
 private data class ChatTarget(
     val threadId: Long? = null,
     val address: String? = null,
     val title: String = "",
     val contactId: Long? = null,
+    val extraAddresses: List<String> = emptyList(),
 )
 
 sealed interface ChatEvent {
@@ -87,6 +99,10 @@ data class ChatUiState(
     val defaultSimId: Int? = null,
     /** Активные диалоги для листа «Переслать в…». */
     val forwardTargets: List<ConversationSummary> = emptyList(),
+    /** Шаблоны быстрых ответов для композера. */
+    val templates: List<String> = emptyList(),
+    /** Отложенные SMS (экран показывает относящиеся к открытому диалогу). */
+    val scheduled: List<ScheduledMessage> = emptyList(),
 )
 
 @OptIn(ExperimentalCoroutinesApi::class)
@@ -102,6 +118,11 @@ class ChatViewModel(
     private val markConversationRead: MarkConversationReadUseCase,
     private val markConversationUnread: MarkConversationUnreadUseCase,
     private val observeConversationList: ObserveConversationListUseCase,
+    observeTemplates: ObserveTemplatesUseCase,
+    observeScheduled: ObserveScheduledMessagesUseCase,
+    private val addScheduledMessage: AddScheduledMessageUseCase,
+    private val cancelScheduledMessage: CancelScheduledMessageUseCase,
+    private val alarmScheduler: ScheduledSendAlarmScheduler,
     private val loadDraft: LoadDraftUseCase,
     private val saveDraft: SaveDraftUseCase,
     private val clearDraft: ClearDraftUseCase,
@@ -118,6 +139,8 @@ class ChatViewModel(
     private val sims = MutableStateFlow<List<SimInfo>>(emptyList())
     private val chosenSimId = MutableStateFlow<Int?>(null)
     private val forwardTargets = MutableStateFlow<List<ConversationSummary>>(emptyList())
+    private val templates = MutableStateFlow<List<String>>(emptyList())
+    private val scheduled = MutableStateFlow<List<ScheduledMessage>>(emptyList())
     private val settings: StateFlow<AppSettings> =
         observeSettings().stateIn(
             scope = viewModelScope,
@@ -152,6 +175,16 @@ class ChatViewModel(
                 .catch { emit(emptyList()) }
                 .collect { active -> forwardTargets.value = active }
         }
+        viewModelScope.launch {
+            observeTemplates()
+                .catch { emit(emptyList()) }
+                .collect { list -> templates.value = list }
+        }
+        viewModelScope.launch {
+            observeScheduled()
+                .catch { emit(emptyList()) }
+                .collect { list -> scheduled.value = list }
+        }
     }
 
     private val conversationState: Flow<ChatUiState> =
@@ -170,18 +203,22 @@ class ChatViewModel(
 
     val uiState: StateFlow<ChatUiState> =
         combine(
-            conversationState,
-            sims,
-            chosenSimId,
-            settings,
-            forwardTargets,
-        ) { state, availableSims, chosen, prefs, targets ->
+            combine(conversationState, sims, chosenSimId, settings) { state, availableSims, chosen, prefs ->
+                state.copy(
+                    sims = availableSims,
+                    selectedSimId = resolveEffectiveSim(chosen, prefs.defaultSimId, availableSims),
+                    chosenSimId = resolveSimChoice(chosen, availableSims),
+                    defaultSimId = resolveSimChoice(prefs.defaultSimId, availableSims),
+                )
+            },
+            combine(forwardTargets, templates, scheduled) { targets, templateList, scheduledList ->
+                Triple(targets, templateList, scheduledList)
+            },
+        ) { state, extras ->
             state.copy(
-                sims = availableSims,
-                selectedSimId = resolveEffectiveSim(chosen, prefs.defaultSimId, availableSims),
-                chosenSimId = resolveSimChoice(chosen, availableSims),
-                defaultSimId = resolveSimChoice(prefs.defaultSimId, availableSims),
-                forwardTargets = targets,
+                forwardTargets = extras.first,
+                templates = extras.second,
+                scheduled = extras.third,
             )
         }.stateIn(
             scope = viewModelScope,
@@ -200,6 +237,7 @@ class ChatViewModel(
         title: String,
         contactId: Long?,
         prefill: String? = null,
+        extraAddresses: List<String> = emptyList(),
     ) {
         val normalizedThreadId = threadId?.takeIf { it > 0 }
         val next =
@@ -208,6 +246,14 @@ class ChatViewModel(
                 address = address?.takeIf { it.isNotBlank() },
                 title = title.takeIf { it.isNotBlank() } ?: address.orEmpty(),
                 contactId = contactId,
+                extraAddresses =
+                    if (normalizedThreadId ==
+                        null
+                    ) {
+                        extraAddresses.filter { it.isNotBlank() }
+                    } else {
+                        emptyList()
+                    },
             )
         if (target.value == next) {
             applyPrefill(next, prefill)
@@ -217,6 +263,15 @@ class ChatViewModel(
         event.value = null
         draft.value = ""
         chosenSimId.value = null
+        primeTarget(next, prefill)
+        next.threadId?.let(::markRead)
+    }
+
+    /** Поднимает черновик (с пересылкой) и выбор SIM для только что открытого диалога. */
+    private fun primeTarget(
+        next: ChatTarget,
+        prefill: String?,
+    ) {
         val key = draftKey(next.threadId, next.address)
         viewModelScope.launch {
             val stored = loadDraft(key)
@@ -235,7 +290,6 @@ class ChatViewModel(
                 chosenSimId.value = stored
             }
         }
-        next.threadId?.let(::markRead)
     }
 
     fun onDraftChange(value: String) {
@@ -256,31 +310,61 @@ class ChatViewModel(
     fun send() {
         val current = target.value
         val address = current?.address
-        if (current != null && address != null && !isSending.value) {
-            if (draft.value.isNotBlank()) {
-                viewModelScope.launch {
-                    isSending.value = true
-                    val key = draftKey(current.threadId, address)
-                    val chosenSim = chosenSimId.value
-                    val effectiveSim = resolveEffectiveSim(chosenSim, settings.value.defaultSimId, sims.value)
-                    when (val result = sendMessageUseCase(current.threadId, address, draft.value, effectiveSim)) {
-                        is SendMessageResult.Queued -> {
-                            draft.value = ""
-                            clearDraft(key)
-                            if (target.value?.threadId == null) {
-                                target.value = current.copy(threadId = result.threadId)
-                                // Явный выбор SIM для нового диалога переносим на созданную ветку.
-                                if (chosenSim != null) saveSimChoice(simKey(result.threadId, null), chosenSim)
-                            }
-                            markRead(result.threadId)
-                        }
+        if (current == null || address == null) return
+        if (isSending.value || draft.value.isBlank()) return
+        viewModelScope.launch {
+            isSending.value = true
+            val key = draftKey(current.threadId, address)
+            val chosenSim = chosenSimId.value
+            val effectiveSim = resolveEffectiveSim(chosenSim, settings.value.defaultSimId, sims.value)
+            val outcome = dispatchDraft(current, address, draft.value, effectiveSim)
+            applySendOutcome(current, address, key, chosenSim, outcome.firstQueued)
+            if (outcome.rejection != null) event.value = ChatEvent.SendFailed(outcome.rejection)
+            isSending.value = false
+        }
+    }
 
-                        is SendMessageResult.Rejected -> event.value = ChatEvent.SendFailed(result.reason)
-                    }
-                    isSending.value = false
-                }
+    private suspend fun dispatchDraft(
+        current: ChatTarget,
+        address: String,
+        body: String,
+        effectiveSim: Int?,
+    ): SendOutcome {
+        var firstQueued: SendMessageResult.Queued? = null
+        var rejection: SendFailureReason? = null
+        for (recipient in listOf(address) + current.extraAddresses) {
+            val thread = if (recipient == address) current.threadId else null
+            when (val result = sendMessageUseCase(thread, recipient, body, effectiveSim)) {
+                is SendMessageResult.Queued -> if (firstQueued == null) firstQueued = result
+                is SendMessageResult.Rejected -> if (rejection == null) rejection = result.reason
             }
         }
+        return SendOutcome(firstQueued = firstQueued, rejection = rejection)
+    }
+
+    private suspend fun applySendOutcome(
+        current: ChatTarget,
+        address: String,
+        key: String,
+        chosenSim: Int?,
+        queued: SendMessageResult.Queued?,
+    ) {
+        if (queued == null) return
+        draft.value = ""
+        clearDraft(key)
+        if (target.value?.threadId == null) {
+            target.value =
+                current.copy(
+                    threadId = queued.threadId,
+                    title = if (current.extraAddresses.isNotEmpty()) address else current.title,
+                    extraAddresses = emptyList(),
+                )
+            // Явный выбор SIM для нового диалога переносим на созданную ветку.
+            if (chosenSim != null) saveSimChoice(simKey(queued.threadId, null), chosenSim)
+        } else if (current.extraAddresses.isNotEmpty()) {
+            target.value = current.copy(extraAddresses = emptyList())
+        }
+        markRead(queued.threadId)
     }
 
     /** Повторная отправка упавшего сообщения: строка провайдера возвращается в outbox. */
@@ -300,6 +384,15 @@ class ChatViewModel(
         }
     }
 
+    /** Пакетное удаление выбранных сообщений из режима выбора. */
+    fun deleteMessages(messages: List<Message>) {
+        if (messages.isEmpty()) return
+        viewModelScope.launch {
+            val allDeleted = messages.map { message -> deleteMessageUseCase(message) }.all { it }
+            if (!allDeleted) event.value = ChatEvent.MessageNotDeleted
+        }
+    }
+
     /** Отмечает ветку прочитанной; вызывается, когда переписка показана на экране. */
     fun markRead() {
         target.value?.threadId?.let(::markRead)
@@ -311,6 +404,35 @@ class ChatViewModel(
 
     fun onEventHandled() {
         event.value = null
+    }
+
+    /** Откладывает текущий черновик: запись в хранилище + будильник на sendAtMillis. */
+    fun scheduleDraft(delayMillis: Long) {
+        val current = target.value
+        val address = current?.address
+        val text = draft.value.trim()
+        if (current == null || address == null) return
+        if (text.isEmpty() || delayMillis <= 0) return
+        val message =
+            ScheduledMessage(
+                id = UUID.randomUUID().toString(),
+                address = address,
+                body = text,
+                sendAtMillis = System.currentTimeMillis() + delayMillis,
+                subscriptionId = resolveEffectiveSim(chosenSimId.value, settings.value.defaultSimId, sims.value),
+                threadId = current.threadId,
+            )
+        draft.value = ""
+        viewModelScope.launch {
+            addScheduledMessage(message)
+            alarmScheduler.schedule(message)
+            clearDraft(draftKey(current.threadId, address))
+        }
+    }
+
+    fun cancelScheduled(id: String) {
+        alarmScheduler.cancel(id)
+        viewModelScope.launch { cancelScheduledMessage(id) }
     }
 
     /** «Отметить непрочитанным» из меню чата: возвращает ветку непрочитанной и уводит в список. */

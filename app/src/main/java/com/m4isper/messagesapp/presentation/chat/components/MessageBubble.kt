@@ -79,6 +79,7 @@ import java.time.ZoneId
  * меню действий (повтор, копировать, поделиться, выделить текст, детали, удалить).
  * Тап по неотправленному пузырю повторяет отправку.
  */
+@Suppress("CyclomaticComplexMethod") // Осознанно: пузырь держит обычный, текстовый и пакетный режимы выбора.
 @Composable
 fun MessageBubble(
     message: Message,
@@ -96,6 +97,9 @@ fun MessageBubble(
     onDetails: () -> Unit = {},
     onCopyOtp: (String) -> Unit = {},
     highlightQuery: String = "",
+    batchSelectionMode: Boolean = false,
+    batchSelected: Boolean = false,
+    onToggleBatchSelect: (() -> Unit)? = null,
 ) {
     val spacing = LocalSpacing.current
     val outgoing = message.isOutgoing
@@ -113,6 +117,10 @@ fun MessageBubble(
         horizontalArrangement = if (outgoing) Arrangement.End else Arrangement.Start,
     ) {
         if (outgoing) Spacer(modifier = Modifier.weight(BUBBLE_EDGE_WEIGHT))
+        if (batchSelectionMode && !outgoing) {
+            BatchSelectMark(selected = batchSelected, threadKey = message.stableKey)
+            Spacer(modifier = Modifier.width(spacing.xs))
+        }
         Box(modifier = Modifier.weight(BUBBLE_WEIGHT, fill = false)) {
             Column(horizontalAlignment = Alignment.Start) {
                 if (showSender && !outgoing) {
@@ -137,9 +145,11 @@ fun MessageBubble(
                     containerColor = colors.container,
                     contentColor = colors.content,
                     timeText = timeText,
-                    selecting = selecting,
+                    selecting = selecting && !batchSelectionMode,
                     hasSelection = hasSelection,
                     highlightQuery = highlightQuery,
+                    batchSelectionMode = batchSelectionMode,
+                    onToggleBatchSelect = onToggleBatchSelect,
                     onRetry = onRetry,
                     onCopy = onCopy,
                     onShare = onShare,
@@ -151,6 +161,10 @@ fun MessageBubble(
                     onExitSelection = onExitSelection,
                 )
             }
+        }
+        if (batchSelectionMode && outgoing) {
+            Spacer(modifier = Modifier.width(spacing.xs))
+            BatchSelectMark(selected = batchSelected, threadKey = message.stableKey)
         }
         if (!outgoing) Spacer(modifier = Modifier.weight(BUBBLE_EDGE_WEIGHT))
     }
@@ -173,6 +187,7 @@ private fun bubbleColors(
         else -> BubbleColors(MaterialTheme.colorScheme.primaryContainer, MaterialTheme.colorScheme.onPrimaryContainer)
     }
 
+@Suppress("CyclomaticComplexMethod") // Осознанно: поверхность объединяет жесты, меню и оба режима выбора.
 @Composable
 private fun BubbleSurface(
     message: Message,
@@ -183,6 +198,8 @@ private fun BubbleSurface(
     selecting: Boolean,
     hasSelection: Boolean,
     highlightQuery: String,
+    batchSelectionMode: Boolean,
+    onToggleBatchSelect: (() -> Unit)?,
     onRetry: () -> Unit,
     onCopy: () -> Unit,
     onShare: () -> Unit,
@@ -203,16 +220,19 @@ private fun BubbleSurface(
     var menuOpen by remember { mutableStateOf(false) }
     val handleTap: () -> Unit = {
         when {
+            batchSelectionMode -> onToggleBatchSelect?.invoke()
             hasSelection -> onExitSelection()
             failed -> onRetry()
         }
     }
     val handleLongPress: () -> Unit = {
-        if (hasSelection) {
-            onExitSelection()
-        } else {
-            performHapticFeedback(context, HapticImpact.Light)
-            menuOpen = true
+        when {
+            batchSelectionMode -> onToggleBatchSelect?.invoke()
+            hasSelection -> onExitSelection()
+            else -> {
+                performHapticFeedback(context, HapticImpact.Light)
+                menuOpen = true
+            }
         }
     }
     val clickModifier =
@@ -624,6 +644,7 @@ private val SENDER_GAP = 2.dp
 private val ERROR_ICON_GAP = 2.dp
 private val ERROR_PILL_VERTICAL = 1.dp
 private val OTP_ICON_SIZE = 14.dp
+private val BATCH_MARK_SIZE = 24.dp
 private const val SEARCH_HIGHLIGHT_ALPHA = 0.24f
 private const val META_ALPHA = 0.9f
 private const val RETRY_SEPARATOR = " · "

@@ -20,6 +20,7 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Archive
 import androidx.compose.material.icons.filled.Block
+import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.Delete
 import androidx.compose.material.icons.filled.MarkChatRead
 import androidx.compose.material.icons.filled.MarkChatUnread
@@ -27,6 +28,7 @@ import androidx.compose.material.icons.filled.MoreVert
 import androidx.compose.material.icons.filled.Notifications
 import androidx.compose.material.icons.filled.NotificationsOff
 import androidx.compose.material.icons.filled.PushPin
+import androidx.compose.material.icons.filled.RadioButtonUnchecked
 import androidx.compose.material.icons.filled.Unarchive
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
@@ -100,6 +102,9 @@ fun ConversationRow(
     onMarkUnread: (() -> Unit)? = null,
     onTogglePin: (() -> Unit)? = null,
     onToggleMute: (() -> Unit)? = null,
+    selectionMode: Boolean = false,
+    selected: Boolean = false,
+    onToggleSelected: (() -> Unit)? = null,
 ) {
     val spacing = LocalSpacing.current
     val context = LocalContext.current
@@ -133,6 +138,9 @@ fun ConversationRow(
             onMarkUnread = onMarkUnread,
             onTogglePin = onTogglePin,
             onToggleMute = onToggleMute,
+            selectionMode = selectionMode,
+            selected = selected,
+            onToggleSelected = onToggleSelected,
             modifier = rowModifier,
         )
         return
@@ -166,6 +174,9 @@ fun ConversationRow(
             onMarkUnread = onMarkUnread,
             onTogglePin = onTogglePin,
             onToggleMute = onToggleMute,
+            selectionMode = selectionMode,
+            selected = selected,
+            onToggleSelected = onToggleSelected,
             modifier = Modifier.fillMaxWidth(),
         )
     }
@@ -283,6 +294,7 @@ private fun SwipeActionBackground(
     }
 }
 
+@Suppress("CyclomaticComplexMethod") // Осознанно: карточка собирает строку, флаг-иконки и режим выбора.
 @Composable
 private fun ConversationCardSurface(
     conversation: ConversationSummary,
@@ -295,6 +307,9 @@ private fun ConversationCardSurface(
     onMarkUnread: (() -> Unit)?,
     onTogglePin: (() -> Unit)?,
     onToggleMute: (() -> Unit)?,
+    selectionMode: Boolean,
+    selected: Boolean,
+    onToggleSelected: (() -> Unit)?,
     modifier: Modifier = Modifier,
 ) {
     val spacing = LocalSpacing.current
@@ -330,16 +345,30 @@ private fun ConversationCardSurface(
         }
     val menu = rememberAppMenuState()
     Card(
-        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow),
+        colors =
+            CardDefaults.cardColors(
+                containerColor =
+                    if (selected) {
+                        MaterialTheme.colorScheme.secondaryContainer
+                    } else {
+                        MaterialTheme.colorScheme.surfaceContainerLow
+                    },
+            ),
         modifier =
             modifier
                 .clip(MaterialTheme.shapes.medium)
                 .testTag("conversation_${conversation.threadId}")
                 .combinedClickable(
-                    onClick = onClick,
+                    onClick = {
+                        if (selectionMode) onToggleSelected?.invoke() else onClick()
+                    },
                     onLongClick = {
-                        performHapticFeedback(context, HapticImpact.Light)
-                        menu.open()
+                        if (selectionMode) {
+                            onToggleSelected?.invoke()
+                        } else {
+                            performHapticFeedback(context, HapticImpact.Light)
+                            menu.open()
+                        }
                     },
                 ).semantics {
                     if (unreadDescription != null) stateDescription = unreadDescription
@@ -349,8 +378,24 @@ private fun ConversationCardSurface(
             modifier = Modifier.padding(horizontal = spacing.m, vertical = spacing.m),
             verticalAlignment = Alignment.CenterVertically,
         ) {
-            ConversationAvatar(conversation = conversation)
-            Spacer(modifier = Modifier.width(spacing.m))
+            if (selectionMode) {
+                val markColor =
+                    if (selected) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurfaceVariant
+                BrandIcon(
+                    imageVector = if (selected) Icons.Filled.CheckCircle else Icons.Filled.RadioButtonUnchecked,
+                    contentDescription = null,
+                    color = markColor,
+                    modifier =
+                        Modifier
+                            .size(
+                                SELECT_MARK_SIZE,
+                            ).testTag("conversation_selected_${conversation.threadId}"),
+                )
+                Spacer(modifier = Modifier.width(spacing.s))
+            } else {
+                ConversationAvatar(conversation = conversation)
+                Spacer(modifier = Modifier.width(spacing.m))
+            }
             Column(modifier = Modifier.weight(1f)) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Text(
@@ -396,21 +441,23 @@ private fun ConversationCardSurface(
                     }
                 }
             }
-            ConversationRowMenu(
-                menu = menu,
-                threadId = conversation.threadId,
-                isArchived = isArchived,
-                hasUnread = conversation.hasUnread,
-                pinned = conversation.pinned,
-                muted = conversation.muted,
-                onToggleArchive = onToggleArchive,
-                onBlock = onBlock,
-                onMarkRead = onMarkRead,
-                onMarkUnread = onMarkUnread,
-                onTogglePin = onTogglePin,
-                onToggleMute = onToggleMute,
-                onDelete = onDelete,
-            )
+            if (!selectionMode) {
+                ConversationRowMenu(
+                    menu = menu,
+                    threadId = conversation.threadId,
+                    isArchived = isArchived,
+                    hasUnread = conversation.hasUnread,
+                    pinned = conversation.pinned,
+                    muted = conversation.muted,
+                    onToggleArchive = onToggleArchive,
+                    onBlock = onBlock,
+                    onMarkRead = onMarkRead,
+                    onMarkUnread = onMarkUnread,
+                    onTogglePin = onTogglePin,
+                    onToggleMute = onToggleMute,
+                    onDelete = onDelete,
+                )
+            }
         }
     }
 }
@@ -641,6 +688,7 @@ private const val MAX_BADGE_COUNT = 99
 private const val SWIPE_PANEL_ALPHA = 0.16f
 private val SWIPE_ICON_SIZE = 20.dp
 private val ROW_FLAG_ICON_SIZE = 14.dp
+private val SELECT_MARK_SIZE = 24.dp
 private val BADGE_MIN_SIZE = 20.dp
 private val BADGE_HORIZONTAL_PADDING = 6.dp
 private val BADGE_VERTICAL_PADDING = 2.dp

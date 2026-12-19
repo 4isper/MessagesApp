@@ -1,0 +1,59 @@
+package com.m4isper.messagesapp.presentation.chat
+
+import android.app.AlarmManager
+import android.app.PendingIntent
+import android.content.Context
+import android.content.Intent
+import com.m4isper.messagesapp.domain.model.ScheduledMessage
+import dev.zacsweers.metro.AppScope
+import dev.zacsweers.metro.Inject
+import dev.zacsweers.metro.SingleIn
+
+/** Ставит и снимает будильник отложенного SMS (без точных разрешений: setAndAllowWhileIdle). */
+@Inject
+@SingleIn(AppScope::class)
+class ScheduledSendAlarmScheduler(
+    private val context: Context,
+) {
+    fun schedule(message: ScheduledMessage) {
+        val alarm = context.getSystemService(AlarmManager::class.java) ?: return
+        alarm.setAndAllowWhileIdle(
+            AlarmManager.RTC_WAKEUP,
+            message.sendAtMillis,
+            pendingIntent(message, PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE),
+        )
+    }
+
+    fun cancel(id: String) {
+        val alarm = context.getSystemService(AlarmManager::class.java) ?: return
+        val intent =
+            Intent(context, ScheduledSendReceiver::class.java).apply {
+                action = ScheduledSendReceiver.ACTION_SEND_SCHEDULED
+                putExtra(ScheduledSendReceiver.EXTRA_ID, id)
+            }
+        val pending =
+            PendingIntent.getBroadcast(
+                context,
+                id.hashCode(),
+                intent,
+                PendingIntent.FLAG_NO_CREATE or PendingIntent.FLAG_IMMUTABLE,
+            ) ?: return
+        alarm.cancel(pending)
+    }
+
+    private fun pendingIntent(
+        message: ScheduledMessage,
+        flags: Int,
+    ): PendingIntent {
+        val intent =
+            Intent(context, ScheduledSendReceiver::class.java).apply {
+                action = ScheduledSendReceiver.ACTION_SEND_SCHEDULED
+                putExtra(ScheduledSendReceiver.EXTRA_ID, message.id)
+                putExtra(ScheduledSendReceiver.EXTRA_ADDRESS, message.address)
+                putExtra(ScheduledSendReceiver.EXTRA_BODY, message.body)
+                message.subscriptionId?.let { putExtra(ScheduledSendReceiver.EXTRA_SUBSCRIPTION_ID, it) }
+                message.threadId?.let { putExtra(ScheduledSendReceiver.EXTRA_THREAD_ID, it) }
+            }
+        return PendingIntent.getBroadcast(context, message.id.hashCode(), intent, flags)
+    }
+}

@@ -61,6 +61,7 @@ import com.m4isper.messagesapp.presentation.common.sms.defaultSmsRoleIntent
 import com.m4isper.messagesapp.presentation.common.sms.isDefaultSmsApp
 import com.m4isper.messagesapp.presentation.conversations.components.ConversationList
 import com.m4isper.messagesapp.presentation.conversations.components.ConversationSearchResults
+import com.m4isper.messagesapp.presentation.conversations.components.ConversationsSelectionTopBar
 import com.m4isper.messagesapp.presentation.conversations.components.ConversationsTopBar
 import com.m4isper.messagesapp.presentation.conversations.components.DefaultSmsBanner
 import com.m4isper.messagesapp.presentation.conversations.components.HeaderCollapseState
@@ -82,7 +83,7 @@ import kotlinx.coroutines.flow.filterNotNull
 fun ConversationsScreen(
     onOpenChat: (threadId: Long, address: String, title: String, contactId: Long?, isGroup: Boolean) -> Unit,
     onOpenSearchHit: (SearchMessageHit, ConversationSummary?) -> Unit = { _, _ -> },
-    onNewChat: (address: String) -> Unit,
+    onNewChat: (addresses: List<String>) -> Unit,
     onOpenArchive: () -> Unit,
     onOpenBlocked: () -> Unit,
     onOpenSettings: () -> Unit,
@@ -195,6 +196,12 @@ fun ConversationsScreen(
         },
         onTogglePinRequest = { conversation -> viewModel.togglePinned(conversation.threadId, !conversation.pinned) },
         onToggleMuteRequest = { conversation -> viewModel.toggleMuted(conversation.threadId, !conversation.muted) },
+        onArchiveSelected = viewModel::archiveConversations,
+        onDeleteSelected = viewModel::deleteConversations,
+        onMarkReadSelected = { ids ->
+            ids.forEach { id -> IncomingSmsNotifier.cancel(context, id) }
+            viewModel.markConversationsRead(ids)
+        },
         onOpenArchive = onOpenArchive,
         onOpenBlocked = onOpenBlocked,
         onOpenSettings = onOpenSettings,
@@ -204,9 +211,9 @@ fun ConversationsScreen(
     if (showNewMessageDialog) {
         NewMessageDialog(
             onDismiss = { showNewMessageDialog = false },
-            onStart = { address ->
+            onStart = { addresses ->
                 showNewMessageDialog = false
-                onNewChat(address)
+                onNewChat(addresses)
             },
         )
     }
@@ -332,6 +339,9 @@ private fun ConversationsScaffold(
     onMarkUnreadRequest: (ConversationSummary) -> Unit,
     onTogglePinRequest: (ConversationSummary) -> Unit,
     onToggleMuteRequest: (ConversationSummary) -> Unit,
+    onArchiveSelected: (Set<Long>) -> Unit,
+    onDeleteSelected: (Set<Long>) -> Unit,
+    onMarkReadSelected: (Set<Long>) -> Unit,
     onOpenArchive: () -> Unit,
     onOpenBlocked: () -> Unit,
     onOpenSettings: () -> Unit,
@@ -347,6 +357,13 @@ private fun ConversationsScaffold(
     LaunchedEffect(Unit) {
         runCatching { initialFocus.requestFocus() }
     }
+    var selectionMode by remember { mutableStateOf(false) }
+    var selectedIds by remember { mutableStateOf<Set<Long>>(emptySet()) }
+    var pendingBatchDelete by remember { mutableStateOf<Set<Long>?>(null) }
+    val clearSelection = {
+        selectionMode = false
+        selectedIds = emptySet()
+    }
     Scaffold(
         modifier =
             modifier
@@ -354,17 +371,37 @@ private fun ConversationsScaffold(
                 .focusRequester(initialFocus)
                 .focusable(),
         topBar = {
-            ConversationsTopBar(
-                searchQuery = uiState.query,
-                isSearchMode = searchMode,
-                onSearchQueryChange = onQueryChange,
-                onSearchOpen = onSearchOpen,
-                onSearchClose = onSearchClose,
-                onSettingsClick = onOpenSettings,
-                onArchiveClick = onOpenArchive,
-                onBlockedClick = onOpenBlocked,
-                collapse = headerCollapse,
-            )
+            if (selectionMode) {
+                ConversationsSelectionTopBar(
+                    selectedCount = selectedIds.size,
+                    onClose = clearSelection,
+                    onArchive = {
+                        onArchiveSelected(selectedIds)
+                        clearSelection()
+                    },
+                    onMarkRead = {
+                        onMarkReadSelected(selectedIds)
+                        clearSelection()
+                    },
+                    onDelete = { pendingBatchDelete = selectedIds },
+                )
+            } else {
+                ConversationsTopBar(
+                    searchQuery = uiState.query,
+                    isSearchMode = searchMode,
+                    onSearchQueryChange = onQueryChange,
+                    onSearchOpen = onSearchOpen,
+                    onSearchClose = onSearchClose,
+                    onSettingsClick = onOpenSettings,
+                    onArchiveClick = onOpenArchive,
+                    onBlockedClick = onOpenBlocked,
+                    onSelectChats = {
+                        selectionMode = true
+                        selectedIds = emptySet()
+                    },
+                    collapse = headerCollapse,
+                )
+            }
         },
         floatingActionButton = {
             FloatingActionButton(
@@ -458,6 +495,12 @@ private fun ConversationsScaffold(
                                     onMarkUnreadRequest = onMarkUnreadRequest,
                                     onTogglePin = onTogglePinRequest,
                                     onToggleMute = onToggleMuteRequest,
+                                    selectionMode = selectionMode,
+                                    selectedIds = selectedIds,
+                                    onToggleSelected = { conversation ->
+                                        val id = conversation.threadId
+                                        selectedIds = if (id in selectedIds) selectedIds - id else selectedIds + id
+                                    },
                                     bottomPadding = innerPadding.calculateBottomPadding() + spacing.fabClearance,
                                 )
                         }
@@ -465,6 +508,20 @@ private fun ConversationsScaffold(
                 }
             }
         }
+    }
+    pendingBatchDelete?.let { ids ->
+        ConfirmDialog(
+            title = stringResource(R.string.conversations_delete_many_title, ids.size),
+            text = stringResource(R.string.conversations_delete_many_text),
+            confirmLabel = stringResource(R.string.delete),
+            onConfirm = {
+                pendingBatchDelete = null
+                onDeleteSelected(ids)
+                clearSelection()
+            },
+            onDismiss = { pendingBatchDelete = null },
+            danger = true,
+        )
     }
 }
 

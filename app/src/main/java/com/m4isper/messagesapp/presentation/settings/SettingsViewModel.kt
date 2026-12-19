@@ -2,15 +2,25 @@ package com.m4isper.messagesapp.presentation.settings
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.m4isper.messagesapp.domain.model.AppSecurity
 import com.m4isper.messagesapp.domain.model.AppSettings
 import com.m4isper.messagesapp.domain.model.SimInfo
 import com.m4isper.messagesapp.domain.model.SwipeAction
 import com.m4isper.messagesapp.domain.model.ThemeMode
+import com.m4isper.messagesapp.domain.usecase.AddTemplateUseCase
+import com.m4isper.messagesapp.domain.usecase.BuildBackupJsonUseCase
 import com.m4isper.messagesapp.domain.usecase.LoadSimsUseCase
+import com.m4isper.messagesapp.domain.usecase.ObserveBlockedKeywordsUseCase
+import com.m4isper.messagesapp.domain.usecase.ObserveSecurityUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveSettingsUseCase
+import com.m4isper.messagesapp.domain.usecase.ObserveTemplatesUseCase
+import com.m4isper.messagesapp.domain.usecase.RemoveTemplateUseCase
+import com.m4isper.messagesapp.domain.usecase.SetAppLockUseCase
+import com.m4isper.messagesapp.domain.usecase.SetBlockedKeywordsUseCase
 import com.m4isper.messagesapp.domain.usecase.SetDefaultSimIdUseCase
 import com.m4isper.messagesapp.domain.usecase.SetDynamicColorUseCase
 import com.m4isper.messagesapp.domain.usecase.SetNotificationsEnabledUseCase
+import com.m4isper.messagesapp.domain.usecase.SetSecureWindowUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSwipeEndActionUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSwipeStartActionUseCase
 import com.m4isper.messagesapp.domain.usecase.SetThemeModeUseCase
@@ -28,13 +38,26 @@ import kotlinx.coroutines.launch
 data class SettingsUiState(
     val settings: AppSettings = AppSettings(),
     val sims: List<SimInfo> = emptyList(),
+    val security: AppSecurity = AppSecurity(),
+    val templates: List<String> = emptyList(),
+    val blockedKeywords: Set<String> = emptySet(),
 )
 
+@Suppress("TooManyFunctions") // Осознанно: у экрана настроек своя функция на каждую настройку.
 @Inject
 @ViewModelKey
 @ContributesIntoMap(AppScope::class)
 class SettingsViewModel(
     observeSettings: ObserveSettingsUseCase,
+    observeSecurity: ObserveSecurityUseCase,
+    observeTemplates: ObserveTemplatesUseCase,
+    observeBlockedKeywords: ObserveBlockedKeywordsUseCase,
+    private val setAppLockUseCase: SetAppLockUseCase,
+    private val setSecureWindowUseCase: SetSecureWindowUseCase,
+    private val addTemplateUseCase: AddTemplateUseCase,
+    private val removeTemplateUseCase: RemoveTemplateUseCase,
+    private val setBlockedKeywordsUseCase: SetBlockedKeywordsUseCase,
+    private val buildBackupJsonUseCase: BuildBackupJsonUseCase,
     loadSims: LoadSimsUseCase,
     private val setThemeModeUseCase: SetThemeModeUseCase,
     private val setDynamicColorUseCase: SetDynamicColorUseCase,
@@ -46,8 +69,20 @@ class SettingsViewModel(
     private val sims = MutableStateFlow<List<SimInfo>>(emptyList())
 
     val uiState: StateFlow<SettingsUiState> =
-        combine(observeSettings(), sims) { settings, availableSims ->
-            SettingsUiState(settings = settings, sims = availableSims)
+        combine(
+            observeSettings(),
+            sims,
+            observeSecurity(),
+            observeTemplates(),
+            observeBlockedKeywords(),
+        ) { settings, availableSims, security, templates, keywords ->
+            SettingsUiState(
+                settings = settings,
+                sims = availableSims,
+                security = security,
+                templates = templates,
+                blockedKeywords = keywords,
+            )
         }.stateIn(
             scope = viewModelScope,
             started = SharingStarted.WhileSubscribed(STOP_TIMEOUT_MILLIS),
@@ -83,6 +118,38 @@ class SettingsViewModel(
     fun onSwipeEndSelected(action: SwipeAction) {
         viewModelScope.launch { setSwipeEndActionUseCase(action) }
     }
+
+    fun enableAppLock(pin: String) {
+        viewModelScope.launch { setAppLockUseCase(enabled = true, pin = pin) }
+    }
+
+    fun disableAppLock() {
+        viewModelScope.launch { setAppLockUseCase(enabled = false) }
+    }
+
+    fun setSecureWindow(enabled: Boolean) {
+        viewModelScope.launch { setSecureWindowUseCase(enabled) }
+    }
+
+    fun addTemplate(text: String) {
+        viewModelScope.launch { addTemplateUseCase(text) }
+    }
+
+    fun removeTemplate(text: String) {
+        viewModelScope.launch { removeTemplateUseCase(text) }
+    }
+
+    fun addBlockedWord(word: String) {
+        val trimmed = word.trim()
+        if (trimmed.isEmpty()) return
+        viewModelScope.launch { setBlockedKeywordsUseCase(uiState.value.blockedKeywords + trimmed) }
+    }
+
+    fun removeBlockedWord(word: String) {
+        viewModelScope.launch { setBlockedKeywordsUseCase(uiState.value.blockedKeywords - word) }
+    }
+
+    suspend fun backupJson(): String = buildBackupJsonUseCase()
 
     private companion object {
         const val STOP_TIMEOUT_MILLIS = 5_000L

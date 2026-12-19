@@ -200,6 +200,25 @@ class ConversationsViewModel(
         pendingDelete.windowClosed()
     }
 
+    /** Пакетное удаление из режима выбора: одно окно отмены на все выбранные диалоги. */
+    fun deleteConversations(threadIds: Set<Long>) {
+        if (threadIds.isEmpty()) return
+        threadIds.forEach(pendingDelete::stage)
+        event.value = ConversationsEvent.Deleted(threadIds.first())
+    }
+
+    fun archiveConversations(threadIds: Set<Long>) {
+        viewModelScope.launch {
+            threadIds.forEach { id -> setConversationArchived(id, archived = true) }
+        }
+    }
+
+    fun markConversationsRead(threadIds: Set<Long>) {
+        viewModelScope.launch {
+            threadIds.forEach { id -> markConversationReadUseCase(id) }
+        }
+    }
+
     fun archiveConversation(threadId: Long) {
         viewModelScope.launch {
             setConversationArchived(threadId, archived = true)

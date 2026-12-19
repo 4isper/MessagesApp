@@ -6,8 +6,11 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.text.BasicTextField
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Close
+import androidx.compose.material.icons.filled.ContentCopy
+import androidx.compose.material.icons.filled.Delete
 import androidx.compose.material.icons.filled.KeyboardArrowDown
 import androidx.compose.material.icons.filled.KeyboardArrowUp
+import androidx.compose.material.icons.filled.Share
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -95,6 +98,59 @@ internal fun ChatSearchTopBar(
                 Icon(
                     imageVector = Icons.Filled.KeyboardArrowDown,
                     contentDescription = stringResource(R.string.chat_search_next),
+                )
+            }
+        },
+    )
+}
+
+/** Верхняя панель выбора нескольких сообщений: копировать, поделиться, удалить. */
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+internal fun ChatSelectionTopBar(
+    selectedCount: Int,
+    onClose: () -> Unit,
+    onCopy: () -> Unit,
+    onShare: () -> Unit,
+    onDelete: () -> Unit,
+) {
+    val hasSelection = selectedCount > 0
+    TopAppBar(
+        navigationIcon = {
+            IconButton(onClick = onClose, modifier = Modifier.testTag("chat_selection_close")) {
+                Icon(
+                    imageVector = Icons.Filled.Close,
+                    contentDescription = stringResource(R.string.action_close),
+                )
+            }
+        },
+        title = {
+            Text(
+                text = stringResource(R.string.selection_count, selectedCount),
+                style = MaterialTheme.typography.titleMedium,
+            )
+        },
+        actions = {
+            IconButton(onClick = onCopy, enabled = hasSelection, modifier = Modifier.testTag("chat_selection_copy")) {
+                Icon(
+                    imageVector = Icons.Filled.ContentCopy,
+                    contentDescription = stringResource(R.string.chat_message_menu_copy),
+                )
+            }
+            IconButton(onClick = onShare, enabled = hasSelection, modifier = Modifier.testTag("chat_selection_share")) {
+                Icon(
+                    imageVector = Icons.Filled.Share,
+                    contentDescription = stringResource(R.string.action_share),
+                )
+            }
+            IconButton(
+                onClick = onDelete,
+                enabled = hasSelection,
+                modifier = Modifier.testTag("chat_selection_delete"),
+            ) {
+                Icon(
+                    imageVector = Icons.Filled.Delete,
+                    contentDescription = stringResource(R.string.chat_message_menu_delete),
                 )
             }
         },
