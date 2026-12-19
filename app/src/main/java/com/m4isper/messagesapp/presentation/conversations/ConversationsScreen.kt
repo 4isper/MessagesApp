@@ -23,8 +23,10 @@ import androidx.compose.material3.FloatingActionButton
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
+import androidx.compose.material3.SnackbarDuration
 import androidx.compose.material3.SnackbarHost
 import androidx.compose.material3.SnackbarHostState
+import androidx.compose.material3.SnackbarResult
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
@@ -32,12 +34,15 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
+import androidx.compose.ui.input.nestedscroll.nestedScroll
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
@@ -56,15 +61,20 @@ import com.m4isper.messagesapp.presentation.common.sms.isDefaultSmsApp
 import com.m4isper.messagesapp.presentation.conversations.components.ConversationList
 import com.m4isper.messagesapp.presentation.conversations.components.ConversationsTopBar
 import com.m4isper.messagesapp.presentation.conversations.components.DefaultSmsBanner
+import com.m4isper.messagesapp.presentation.conversations.components.HeaderCollapseState
 import com.m4isper.messagesapp.presentation.conversations.components.NewMessageDialog
+import com.m4isper.messagesapp.presentation.conversations.components.rememberHeaderCollapseConnection
 import com.m4isper.messagesapp.presentation.incoming.IncomingSmsNotifier
 import com.m4isper.messagesapp.ui.components.ConfirmDialog
 import com.m4isper.messagesapp.ui.components.EmptyState
 import com.m4isper.messagesapp.ui.components.ErrorState
+import com.m4isper.messagesapp.ui.components.HapticImpact
 import com.m4isper.messagesapp.ui.components.ListSkeleton
+import com.m4isper.messagesapp.ui.components.performHapticFeedback
 import com.m4isper.messagesapp.ui.theme.LocalSpacing
 import com.m4isper.messagesapp.ui.theme.PillShape
 import dev.zacsweers.metrox.viewmodel.metroViewModel
+import kotlinx.coroutines.flow.filterNotNull
 
 @Composable
 fun ConversationsScreen(
@@ -128,7 +138,15 @@ fun ConversationsScreen(
         event = uiState.event,
         snackbarHostState = snackbarHostState,
         onEventHandled = viewModel::onEventHandled,
+        onUndo = viewModel::undo,
     )
+    // Таймер окна удаления истёк: снекбар с «Отменить» пора закрыть.
+    LaunchedEffect(uiState.deleteWindow?.closing) {
+        if (uiState.deleteWindow?.closing == true) {
+            snackbarHostState.currentSnackbarData?.dismiss()
+            viewModel.deleteWindowClosed()
+        }
+    }
 
     val closeSearch = {
         searchMode = false
@@ -159,7 +177,10 @@ fun ConversationsScreen(
         onNewMessageClick = { showNewMessageDialog = true },
         onSetDefault = { defaultSmsRoleIntent(context)?.let(roleLauncher::launch) },
         onDeleteRequest = { pendingDelete = it },
-        onArchiveRequest = { viewModel.archiveConversation(it.threadId) },
+        onArchiveRequest = { conversation ->
+            performHapticFeedback(context, HapticImpact.Light)
+            viewModel.archiveConversation(conversation.threadId)
+        },
         onBlockRequest = { pendingBlock = it },
         onOpenArchive = onOpenArchive,
         onOpenBlocked = onOpenBlocked,
@@ -219,30 +240,57 @@ private fun ConversationsEventEffect(
     event: ConversationsEvent?,
     snackbarHostState: SnackbarHostState,
     onEventHandled: () -> Unit,
+    onUndo: (ConversationsEvent) -> Unit,
 ) {
     val context = LocalContext.current
     val deletedText = stringResource(R.string.conversations_deleted)
     val deleteFailedText = stringResource(R.string.conversations_delete_failed)
     val archivedText = stringResource(R.string.conversations_archived)
     val blockedText = stringResource(R.string.conversations_blocked)
-    LaunchedEffect(event) {
-        val message =
-            when (event) {
-                is ConversationsEvent.Deleted -> {
-                    IncomingSmsNotifier.cancel(context, event.threadId)
-                    deletedText
+    val undoText = stringResource(R.string.action_undo)
+    val currentEvent by rememberUpdatedState(event)
+    val currentOnEventHandled by rememberUpdatedState(onEventHandled)
+    val currentOnUndo by rememberUpdatedState(onUndo)
+    // Событие — одноразовый сигнал: эффект не перезапускается на сброс event в null,
+    // иначе показ снекбара отменялся бы вместе с корутиной эффекта.
+    LaunchedEffect(Unit) {
+        snapshotFlow { currentEvent }
+            .filterNotNull()
+            .collect { pending ->
+                val message =
+                    when (pending) {
+                        is ConversationsEvent.Deleted -> deletedText
+                        ConversationsEvent.DeleteFailed -> deleteFailedText
+                        is ConversationsEvent.Archived -> archivedText
+                        is ConversationsEvent.Blocked -> blockedText
+                    }
+                if (pending is ConversationsEvent.Deleted) IncomingSmsNotifier.cancel(context, pending.threadId)
+                // Событие считаем обработанным до показа снекбара: если экран уйдёт из
+                // композиции раньше, чем снекбар закроется, событие не всплывёт повторно.
+                currentOnEventHandled()
+                if (pending is ConversationsEvent.DeleteFailed) {
+                    snackbarHostState.showSnackbar(message)
+                    return@collect
                 }
-                ConversationsEvent.DeleteFailed -> deleteFailedText
-                ConversationsEvent.Archived -> archivedText
-                ConversationsEvent.Blocked -> blockedText
-                null -> null
+                // Удаление, архивация и блокировка обратны, пока висит снекбар: окно удаления
+                // живёт по таймеру, поэтому его снекбар не закрывается сам.
+                val result =
+                    snackbarHostState.showSnackbar(
+                        message = message,
+                        actionLabel = undoText,
+                        withDismissAction = true,
+                        duration =
+                            if (pending is ConversationsEvent.Deleted) {
+                                SnackbarDuration.Indefinite
+                            } else {
+                                SnackbarDuration.Long
+                            },
+                    )
+                if (result == SnackbarResult.ActionPerformed) {
+                    currentOnUndo(pending)
+                    performHapticFeedback(context, HapticImpact.Light)
+                }
             }
-        if (message != null) {
-            // Событие считаем обработанным до показа снекбара: если экран уйдёт из
-            // композиции раньше, чем снекбар закроется, событие не всплывёт повторно.
-            onEventHandled()
-            snackbarHostState.showSnackbar(message)
-        }
     }
 }
 
@@ -269,6 +317,8 @@ private fun ConversationsScaffold(
     modifier: Modifier = Modifier,
 ) {
     val spacing = LocalSpacing.current
+    // Скольжение панели за скроллом: смена режима поиска сбрасывает панель в раскрытое состояние.
+    val headerCollapse = remember(searchMode) { HeaderCollapseState() }
     // Первый кадр: фокус на самом экране. Иначе Compose отдаёт его первому
     // фокусируемому элементу — полю поиска, и приложение стартует в режиме
     // поиска с открытой клавиатурой поверх половины списка.
@@ -292,6 +342,7 @@ private fun ConversationsScaffold(
                 onSettingsClick = onOpenSettings,
                 onArchiveClick = onOpenArchive,
                 onBlockedClick = onOpenBlocked,
+                collapse = headerCollapse,
             )
         },
         floatingActionButton = {
@@ -311,7 +362,14 @@ private fun ConversationsScaffold(
             modifier =
                 Modifier
                     .fillMaxSize()
-                    .padding(innerPadding),
+                    .padding(innerPadding)
+                    // Сворачивание панели отключается в поиске: там поле ввода — главный инструмент.
+                    .nestedScroll(
+                        rememberHeaderCollapseConnection(
+                            state = headerCollapse,
+                            enabled = !searchMode && uiState.content is Loadable.Content,
+                        ),
+                    ),
         ) {
             if (!isDefaultSms) {
                 DefaultSmsBanner(

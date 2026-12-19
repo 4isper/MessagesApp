@@ -6,6 +6,7 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import com.m4isper.messagesapp.R
@@ -27,13 +28,18 @@ fun ConfirmDialog(
     confirmTestTag: String? = null,
     dismissTestTag: String? = null,
 ) {
+    val context = LocalContext.current
     AlertDialog(
         onDismissRequest = onDismiss,
         title = { Text(title) },
         text = { Text(text) },
         confirmButton = {
             TextButton(
-                onClick = onConfirm,
+                onClick = {
+                    // Необратимое действие подтверждают осознанно: отклик заметнее обычного тапа.
+                    if (danger) performHapticFeedback(context, HapticImpact.Medium)
+                    onConfirm()
+                },
                 modifier = confirmTestTag?.let { Modifier.testTag(it) } ?: Modifier,
             ) {
                 Text(

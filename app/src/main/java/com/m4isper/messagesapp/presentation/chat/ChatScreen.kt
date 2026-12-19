@@ -4,8 +4,10 @@ import android.content.ClipData
 import android.content.ClipboardManager
 import android.os.Build
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
@@ -35,7 +37,9 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.setValue
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalConfiguration
@@ -44,6 +48,7 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.LifecycleResumeEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.m4isper.messagesapp.R
@@ -62,6 +67,7 @@ import com.m4isper.messagesapp.presentation.common.format.formatChatDayHeader
 import com.m4isper.messagesapp.presentation.incoming.IncomingSmsNotifier
 import com.m4isper.messagesapp.presentation.incoming.VisibleChat
 import com.m4isper.messagesapp.ui.adaptive.ReadingColumn
+import com.m4isper.messagesapp.ui.adaptive.ReadingWidth
 import com.m4isper.messagesapp.ui.components.ConfirmDialog
 import com.m4isper.messagesapp.ui.components.EmptyState
 import com.m4isper.messagesapp.ui.components.ErrorState
@@ -69,6 +75,7 @@ import com.m4isper.messagesapp.ui.components.LoadingState
 import com.m4isper.messagesapp.ui.theme.LocalSpacing
 import com.m4isper.messagesapp.ui.theme.PillShape
 import dev.zacsweers.metrox.viewmodel.metroViewModel
+import kotlinx.coroutines.flow.filterNotNull
 import kotlinx.coroutines.launch
 import java.time.LocalDate
 import java.time.ZoneId
@@ -217,22 +224,24 @@ private fun ChatBottomBar(
     defaultSimId: Int?,
     onSelectSim: (Int?) -> Unit,
 ) {
-    Column {
-        // Чип выбора SIM имеет смысл только при нескольких активных картах.
-        if (sims.size > 1) {
-            SimSelector(
-                sims = sims,
-                chosenSimId = chosenSimId,
-                defaultSimId = defaultSimId,
-                onSelect = onSelectSim,
+    ReadingWidth {
+        Column {
+            // Чип выбора SIM имеет смысл только при нескольких активных картах.
+            if (sims.size > 1) {
+                SimSelector(
+                    sims = sims,
+                    chosenSimId = chosenSimId,
+                    defaultSimId = defaultSimId,
+                    onSelect = onSelectSim,
+                )
+            }
+            MessageComposer(
+                draft = draft,
+                onDraftChange = onDraftChange,
+                onSend = onSend,
+                sending = sending,
             )
         }
-        MessageComposer(
-            draft = draft,
-            onDraftChange = onDraftChange,
-            onSend = onSend,
-            sending = sending,
-        )
     }
 }
 
@@ -246,61 +255,73 @@ private fun ChatTopBar(
     onBack: () -> Unit,
 ) {
     val context = LocalContext.current
-    TopAppBar(
-        title = {
-            Text(
-                text = title.ifBlank { stringResource(R.string.conversation_unknown) }.displayLabel(),
-                maxLines = 1,
-                overflow = TextOverflow.Ellipsis,
-            )
-        },
-        navigationIcon = {
+    val spacing = LocalSpacing.current
+    BoxWithConstraints {
+        // На широком окне без стрелки заголовок и действия встают по границам
+        // читаемой колонки — той же, что у сообщений и композера под панелью.
+        val edgeInset =
             if (showBackButton) {
-                IconButton(
-                    onClick = onBack,
-                    modifier = Modifier.testTag("chat_back"),
-                ) {
-                    Icon(
-                        imageVector = Icons.AutoMirrored.Filled.ArrowBack,
-                        contentDescription = stringResource(R.string.chat_back),
-                    )
-                }
+                0.dp
+            } else {
+                ((maxWidth - spacing.contentMaxWidth) / 2 - spacing.xs).coerceAtLeast(0.dp)
             }
-        },
-        actions = {
-            if (address.isNotBlank()) {
-                IconButton(
-                    onClick = { dialNumber(context, address) },
-                    modifier = Modifier.testTag("chat_call"),
-                ) {
-                    Icon(
-                        imageVector = Icons.Filled.Call,
-                        contentDescription = stringResource(R.string.chat_action_call),
-                    )
+        TopAppBar(
+            title = {
+                Text(
+                    text = title.ifBlank { stringResource(R.string.conversation_unknown) }.displayLabel(),
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
+                    modifier = Modifier.padding(start = edgeInset),
+                )
+            },
+            navigationIcon = {
+                if (showBackButton) {
+                    IconButton(
+                        onClick = onBack,
+                        modifier = Modifier.testTag("chat_back"),
+                    ) {
+                        Icon(
+                            imageVector = Icons.AutoMirrored.Filled.ArrowBack,
+                            contentDescription = stringResource(R.string.chat_back),
+                        )
+                    }
                 }
-                IconButton(
-                    onClick = {
-                        if (contactId != null) openContact(context, contactId) else addContact(context, address)
-                    },
-                    modifier = Modifier.testTag("chat_contact"),
-                ) {
-                    Icon(
-                        imageVector = if (contactId != null) Icons.Filled.Person else Icons.Filled.PersonAdd,
-                        contentDescription =
-                            stringResource(
-                                if (contactId !=
-                                    null
-                                ) {
-                                    R.string.chat_action_contact
-                                } else {
-                                    R.string.chat_action_add_contact
-                                },
-                            ),
-                    )
+            },
+            actions = {
+                if (address.isNotBlank()) {
+                    Row(modifier = Modifier.padding(end = edgeInset)) {
+                        IconButton(
+                            onClick = { dialNumber(context, address) },
+                            modifier = Modifier.testTag("chat_call"),
+                        ) {
+                            Icon(
+                                imageVector = Icons.Filled.Call,
+                                contentDescription = stringResource(R.string.chat_action_call),
+                            )
+                        }
+                        IconButton(
+                            onClick = {
+                                if (contactId != null) openContact(context, contactId) else addContact(context, address)
+                            },
+                            modifier = Modifier.testTag("chat_contact"),
+                        ) {
+                            Icon(
+                                imageVector = if (contactId != null) Icons.Filled.Person else Icons.Filled.PersonAdd,
+                                contentDescription =
+                                    stringResource(
+                                        if (contactId != null) {
+                                            R.string.chat_action_contact
+                                        } else {
+                                            R.string.chat_action_add_contact
+                                        },
+                                    ),
+                            )
+                        }
+                    }
                 }
-            }
-        },
-    )
+            },
+        )
+    }
 }
 
 @Composable
@@ -313,22 +334,29 @@ private fun ChatEventEffect(
     val permissionText = stringResource(R.string.chat_send_failed_permission)
     val genericFailureText = stringResource(R.string.chat_send_failed_generic)
     val deleteFailedText = stringResource(R.string.chat_delete_failed)
-    LaunchedEffect(event) {
-        val text =
-            when (event) {
-                is ChatEvent.SendFailed ->
-                    when (event.reason) {
-                        SendFailureReason.NOT_DEFAULT_SMS_APP -> notDefaultText
-                        SendFailureReason.PERMISSION_DENIED -> permissionText
-                        else -> genericFailureText
+    val currentEvent by rememberUpdatedState(event)
+    val currentOnHandled by rememberUpdatedState(onHandled)
+    // Эффект не перезапускается на сброс события в null: иначе показ снекбара
+    // отменялся бы вместе с корутиной эффекта.
+    LaunchedEffect(Unit) {
+        snapshotFlow { currentEvent }
+            .filterNotNull()
+            .collect { pending ->
+                val text =
+                    when (pending) {
+                        is ChatEvent.SendFailed ->
+                            when (pending.reason) {
+                                SendFailureReason.NOT_DEFAULT_SMS_APP -> notDefaultText
+                                SendFailureReason.PERMISSION_DENIED -> permissionText
+                                else -> genericFailureText
+                            }
+                        ChatEvent.MessageNotDeleted -> deleteFailedText
                     }
-                ChatEvent.MessageNotDeleted -> deleteFailedText
-                null -> return@LaunchedEffect
+                // Событие считаем обработанным до показа снекбара: если экран уйдёт из
+                // композиции раньше, чем снекбар закроется, событие не всплывёт повторно.
+                currentOnHandled()
+                snackbarHostState.showSnackbar(text)
             }
-        // Событие считаем обработанным до показа снекбара: если экран уйдёт из
-        // композиции раньше, чем снекбар закроется, событие не всплывёт повторно.
-        onHandled()
-        snackbarHostState.showSnackbar(text)
     }
 }
 

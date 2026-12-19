@@ -1,7 +1,6 @@
 package com.m4isper.messagesapp.presentation.settings
 
 import androidx.compose.foundation.layout.Box
-import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
@@ -12,19 +11,15 @@ import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.selection.selectableGroup
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.SearchOff
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
-import androidx.compose.material3.Icon
-import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.RadioButton
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
-import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -38,12 +33,12 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.style.TextOverflow
-import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.ui.adaptive.ReadingColumn
 import com.m4isper.messagesapp.ui.components.AppSearchField
 import com.m4isper.messagesapp.ui.components.EmptyState
+import com.m4isper.messagesapp.ui.components.ScreenTopBar
 import com.m4isper.messagesapp.ui.theme.LocalSpacing
 import dev.zacsweers.metrox.viewmodel.metroViewModel
 
@@ -76,35 +71,12 @@ fun LanguageScreen(
     Scaffold(
         modifier = modifier.fillMaxSize(),
         topBar = {
-            BoxWithConstraints {
-                val titleInset =
-                    if (showBackButton) {
-                        0.dp
-                    } else {
-                        ((maxWidth - spacing.contentMaxWidth) / 2 - spacing.xs).coerceAtLeast(0.dp)
-                    }
-                TopAppBar(
-                    title = {
-                        Text(
-                            text = stringResource(R.string.settings_language),
-                            modifier = Modifier.padding(start = titleInset),
-                        )
-                    },
-                    navigationIcon = {
-                        if (showBackButton) {
-                            IconButton(
-                                onClick = onBack,
-                                modifier = Modifier.testTag("language_back_button"),
-                            ) {
-                                Icon(
-                                    Icons.AutoMirrored.Filled.ArrowBack,
-                                    contentDescription = stringResource(R.string.chat_back),
-                                )
-                            }
-                        }
-                    },
-                )
-            }
+            ScreenTopBar(
+                title = stringResource(R.string.settings_language),
+                showBackButton = showBackButton,
+                onBack = onBack,
+                backTestTag = "language_back_button",
+            )
         },
     ) { innerPadding ->
         ReadingColumn(modifier = Modifier.padding(innerPadding)) {

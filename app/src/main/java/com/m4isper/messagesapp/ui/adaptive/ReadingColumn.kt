@@ -36,3 +36,27 @@ internal fun ReadingColumn(
         )
     }
 }
+
+/**
+ * Как [ReadingColumn], но высота — по контенту: для слотов вроде нижней
+ * панели чата, где композер должен стоять по центру той же колонки.
+ */
+@Composable
+internal fun ReadingWidth(
+    modifier: Modifier = Modifier,
+    maxWidth: Dp = LocalSpacing.current.contentMaxWidth,
+    content: @Composable BoxScope.() -> Unit,
+) {
+    Box(
+        modifier = modifier.fillMaxWidth(),
+        contentAlignment = Alignment.TopCenter,
+    ) {
+        Box(
+            modifier =
+                Modifier
+                    .widthIn(max = maxWidth)
+                    .fillMaxWidth(),
+            content = content,
+        )
+    }
+}

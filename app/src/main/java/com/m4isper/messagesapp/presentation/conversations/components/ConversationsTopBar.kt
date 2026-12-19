@@ -43,6 +43,7 @@ internal fun ConversationsTopBar(
     onSettingsClick: () -> Unit,
     onArchiveClick: () -> Unit,
     onBlockedClick: () -> Unit,
+    collapse: HeaderCollapseState,
     modifier: Modifier = Modifier,
 ) {
     val menu = rememberAppMenuState()
@@ -50,7 +51,11 @@ internal fun ConversationsTopBar(
         modifier =
             modifier
                 .testTag(if (isSearchMode) "home_search_row" else "home_top_bar")
+                // Инсет статус-бара снаружи collapse-layout: панель сжимается до нуля,
+                // но сам узел стоит ниже инсета, поэтому список под панелью не уезжает
+                // в статус-бар.
                 .statusBarsPadding()
+                .collapsingHeader(collapse)
                 .fillMaxWidth(),
     ) {
         AppSearchField(

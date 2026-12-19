@@ -9,7 +9,10 @@ import com.m4isper.messagesapp.domain.usecase.BlockConversationUseCase
 import com.m4isper.messagesapp.domain.usecase.DeleteConversationUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationArchivedUseCase
+import com.m4isper.messagesapp.domain.usecase.UnblockAddressUseCase
+import com.m4isper.messagesapp.presentation.common.DeleteWindow
 import com.m4isper.messagesapp.presentation.common.Loadable
+import com.m4isper.messagesapp.presentation.common.PendingDelete
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.ContributesIntoMap
 import dev.zacsweers.metro.Inject
@@ -34,15 +37,21 @@ sealed interface ConversationsEvent {
 
     data object DeleteFailed : ConversationsEvent
 
-    data object Archived : ConversationsEvent
+    data class Archived(
+        val threadId: Long,
+    ) : ConversationsEvent
 
-    data object Blocked : ConversationsEvent
+    /** Адреса всех участников: отмена блокировки снимает её со всех сразу. */
+    data class Blocked(
+        val addresses: List<String>,
+    ) : ConversationsEvent
 }
 
 data class ConversationsUiState(
     val query: String = "",
     val content: Loadable<ConversationList> = Loadable.Loading,
     val event: ConversationsEvent? = null,
+    val deleteWindow: DeleteWindow? = null,
 )
 
 @OptIn(ExperimentalCoroutinesApi::class)
@@ -51,13 +60,20 @@ data class ConversationsUiState(
 @ContributesIntoMap(AppScope::class)
 class ConversationsViewModel(
     private val observeConversationList: ObserveConversationListUseCase,
-    private val deleteConversationUseCase: DeleteConversationUseCase,
+    deleteConversationUseCase: DeleteConversationUseCase,
     private val setConversationArchived: SetConversationArchivedUseCase,
     private val blockConversationUseCase: BlockConversationUseCase,
+    private val unblockAddress: UnblockAddressUseCase,
 ) : ViewModel() {
     private val query = MutableStateFlow("")
     private val refreshTrigger = MutableStateFlow(0)
     private val event = MutableStateFlow<ConversationsEvent?>(null)
+    private val pendingDelete =
+        PendingDelete(
+            scope = viewModelScope,
+            deleteConversation = { threadId -> deleteConversationUseCase(threadId) },
+            onFailure = { event.value = ConversationsEvent.DeleteFailed },
+        )
 
     private val conversations: Flow<Loadable<ConversationList>> =
         refreshTrigger.flatMapLatest {
@@ -68,16 +84,30 @@ class ConversationsViewModel(
         }
 
     val uiState: StateFlow<ConversationsUiState> =
-        combine(conversations, query, event) { content, currentQuery, pendingEvent ->
+        combine(conversations, query, event, pendingDelete.window) { content, currentQuery, pendingEvent, window ->
+            // Удаляемый диалог скрыт, пока открыто окно отмены: провайдер ещё не тронут.
+            val pendingIds = window?.threadIds.orEmpty()
             val filtered =
                 when (content) {
                     is Loadable.Content ->
                         Loadable.Content(
-                            content.data.copy(active = filterConversations(content.data.active, currentQuery)),
+                            content.data.copy(
+                                active =
+                                    filterConversations(
+                                        content.data.active.filterNot { it.threadId in pendingIds },
+                                        currentQuery,
+                                    ),
+                                archived = content.data.archived.filterNot { it.threadId in pendingIds },
+                            ),
                         )
                     else -> content
                 }
-            ConversationsUiState(query = currentQuery, content = filtered, event = pendingEvent)
+            ConversationsUiState(
+                query = currentQuery,
+                content = filtered,
+                event = pendingEvent,
+                deleteWindow = window,
+            )
         }.stateIn(
             scope = viewModelScope,
             started = SharingStarted.WhileSubscribed(STOP_TIMEOUT_MILLIS),
@@ -93,28 +123,50 @@ class ConversationsViewModel(
         refreshTrigger.value += 1
     }
 
+    /** Ставит диалог в очередь удаления: снекбар с «Отменить» открывает окно отмены. */
     fun deleteConversation(threadId: Long) {
-        viewModelScope.launch {
-            event.value =
-                if (deleteConversationUseCase(threadId)) {
-                    ConversationsEvent.Deleted(threadId)
-                } else {
-                    ConversationsEvent.DeleteFailed
-                }
+        pendingDelete.stage(threadId)
+        event.value = ConversationsEvent.Deleted(threadId)
+    }
+
+    /** Отмена обратимого действия из снекбара: удаление, архивация или блокировка. */
+    fun undo(event: ConversationsEvent) {
+        when (event) {
+            is ConversationsEvent.Deleted -> pendingDelete.undo()
+            is ConversationsEvent.Archived -> undoArchive(event.threadId)
+            is ConversationsEvent.Blocked -> undoBlock(event.addresses)
+            ConversationsEvent.DeleteFailed -> Unit
         }
+    }
+
+    fun deleteWindowClosed() {
+        pendingDelete.windowClosed()
     }
 
     fun archiveConversation(threadId: Long) {
         viewModelScope.launch {
             setConversationArchived(threadId, archived = true)
-            event.value = ConversationsEvent.Archived
+            event.value = ConversationsEvent.Archived(threadId)
+        }
+    }
+
+    private fun undoArchive(threadId: Long) {
+        viewModelScope.launch {
+            setConversationArchived(threadId, archived = false)
         }
     }
 
     fun blockConversation(conversation: ConversationSummary) {
         viewModelScope.launch {
             blockConversationUseCase(conversation)
-            event.value = ConversationsEvent.Blocked
+            val addresses = conversation.participants.map { it.address }.filter { it.isNotBlank() }
+            event.value = ConversationsEvent.Blocked(addresses)
+        }
+    }
+
+    private fun undoBlock(addresses: List<String>) {
+        viewModelScope.launch {
+            addresses.forEach { address -> unblockAddress(address) }
         }
     }
 

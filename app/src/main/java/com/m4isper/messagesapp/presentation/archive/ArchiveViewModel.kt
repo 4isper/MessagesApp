@@ -7,7 +7,9 @@ import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.domain.usecase.DeleteConversationUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationArchivedUseCase
+import com.m4isper.messagesapp.presentation.common.DeleteWindow
 import com.m4isper.messagesapp.presentation.common.Loadable
+import com.m4isper.messagesapp.presentation.common.PendingDelete
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.ContributesIntoMap
 import dev.zacsweers.metro.Inject
@@ -34,6 +36,7 @@ sealed interface ArchiveEvent {
 data class ArchiveUiState(
     val content: Loadable<List<ConversationSummary>> = Loadable.Loading,
     val event: ArchiveEvent? = null,
+    val deleteWindow: DeleteWindow? = null,
 )
 
 @Inject
@@ -42,9 +45,15 @@ data class ArchiveUiState(
 class ArchiveViewModel(
     observeConversationList: ObserveConversationListUseCase,
     private val setConversationArchived: SetConversationArchivedUseCase,
-    private val deleteConversationUseCase: DeleteConversationUseCase,
+    deleteConversationUseCase: DeleteConversationUseCase,
 ) : ViewModel() {
     private val event = MutableStateFlow<ArchiveEvent?>(null)
+    private val pendingDelete =
+        PendingDelete(
+            scope = viewModelScope,
+            deleteConversation = { threadId -> deleteConversationUseCase(threadId) },
+            onFailure = { event.value = ArchiveEvent.DeleteFailed },
+        )
 
     private val archived: Flow<Loadable<List<ConversationSummary>>> =
         observeConversationList()
@@ -53,8 +62,15 @@ class ArchiveViewModel(
             .catch { emit(Loadable.Error(it)) }
 
     val uiState: StateFlow<ArchiveUiState> =
-        combine(archived, event) { content, pendingEvent ->
-            ArchiveUiState(content = content, event = pendingEvent)
+        combine(archived, event, pendingDelete.window) { content, pendingEvent, window ->
+            val pendingIds = window?.threadIds.orEmpty()
+            val visible =
+                if (content is Loadable.Content) {
+                    Loadable.Content(content.data.filterNot { it.threadId in pendingIds })
+                } else {
+                    content
+                }
+            ArchiveUiState(content = visible, event = pendingEvent, deleteWindow = window)
         }.stateIn(
             scope = viewModelScope,
             started = SharingStarted.WhileSubscribed(STOP_TIMEOUT_MILLIS),
@@ -67,15 +83,18 @@ class ArchiveViewModel(
         }
     }
 
+    /** Скрывает диалог сразу и запускает окно отмены: провайдер чистится по таймеру. */
     fun deleteConversation(threadId: Long) {
-        viewModelScope.launch {
-            event.value =
-                if (deleteConversationUseCase(threadId)) {
-                    ArchiveEvent.Deleted(threadId)
-                } else {
-                    ArchiveEvent.DeleteFailed
-                }
-        }
+        pendingDelete.stage(threadId)
+        event.value = ArchiveEvent.Deleted(threadId)
+    }
+
+    fun undoDelete() {
+        pendingDelete.undo()
+    }
+
+    fun deleteWindowClosed() {
+        pendingDelete.windowClosed()
     }
 
     fun onEventHandled() {

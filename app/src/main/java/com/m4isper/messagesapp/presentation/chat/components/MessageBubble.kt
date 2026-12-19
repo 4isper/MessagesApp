@@ -37,6 +37,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalConfiguration
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
@@ -47,6 +48,8 @@ import com.m4isper.messagesapp.domain.model.MessageStatus
 import com.m4isper.messagesapp.presentation.common.format.formatMessageTime
 import com.m4isper.messagesapp.ui.components.AppMenu
 import com.m4isper.messagesapp.ui.components.AppMenuItem
+import com.m4isper.messagesapp.ui.components.HapticImpact
+import com.m4isper.messagesapp.ui.components.performHapticFeedback
 import com.m4isper.messagesapp.ui.theme.LocalSpacing
 import java.time.ZoneId
 
@@ -114,6 +117,7 @@ private fun BubbleSurface(
     onDelete: () -> Unit,
 ) {
     val spacing = LocalSpacing.current
+    val context = LocalContext.current
     val outgoing = message.isOutgoing
     val failed = message.status == MessageStatus.FAILED
     val shape = bubbleShape(outgoing)
@@ -129,7 +133,10 @@ private fun BubbleSurface(
                     .clip(shape)
                     .combinedClickable(
                         onClick = { if (failed) onRetry() },
-                        onLongClick = { menuOpen = true },
+                        onLongClick = {
+                            performHapticFeedback(context, HapticImpact.Light)
+                            menuOpen = true
+                        },
                         onClickLabel = if (failed) stringResource(R.string.chat_retry_action) else null,
                     ),
         ) {

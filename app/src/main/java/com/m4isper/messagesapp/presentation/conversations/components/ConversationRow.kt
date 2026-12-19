@@ -30,6 +30,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.platform.LocalConfiguration
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
@@ -46,6 +47,8 @@ import com.m4isper.messagesapp.ui.components.AppMenuDivider
 import com.m4isper.messagesapp.ui.components.AppMenuItem
 import com.m4isper.messagesapp.ui.components.AppMenuState
 import com.m4isper.messagesapp.ui.components.ConversationAvatar
+import com.m4isper.messagesapp.ui.components.HapticImpact
+import com.m4isper.messagesapp.ui.components.performHapticFeedback
 import com.m4isper.messagesapp.ui.components.rememberAppMenuState
 import com.m4isper.messagesapp.ui.theme.BrandIcon
 import com.m4isper.messagesapp.ui.theme.LocalSpacing
@@ -68,6 +71,7 @@ fun ConversationRow(
     onBlock: (() -> Unit)? = null,
 ) {
     val spacing = LocalSpacing.current
+    val context = LocalContext.current
     val locale = LocalConfiguration.current.locales[0]
     val zone = remember { ZoneId.systemDefault() }
     val timeText =
@@ -101,7 +105,10 @@ fun ConversationRow(
                 .testTag("conversation_${conversation.threadId}")
                 .combinedClickable(
                     onClick = onClick,
-                    onLongClick = menu::open,
+                    onLongClick = {
+                        performHapticFeedback(context, HapticImpact.Light)
+                        menu.open()
+                    },
                 ).semantics {
                     if (unreadDescription != null) stateDescription = unreadDescription
                 },

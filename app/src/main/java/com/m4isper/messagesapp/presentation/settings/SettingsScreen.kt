@@ -7,14 +7,12 @@ import android.content.Intent
 import android.os.Build
 import android.provider.Settings
 import androidx.annotation.StringRes
-import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.ColorLens
 import androidx.compose.material.icons.filled.Language
 import androidx.compose.material.icons.filled.Notifications
@@ -23,12 +21,9 @@ import androidx.compose.material.icons.filled.SimCard
 import androidx.compose.material.icons.filled.Tune
 import androidx.compose.material.icons.filled.Widgets
 import androidx.compose.material3.ExperimentalMaterial3Api
-import androidx.compose.material3.Icon
-import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
-import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -38,7 +33,6 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.m4isper.messagesapp.BuildConfig
 import com.m4isper.messagesapp.R
@@ -56,6 +50,7 @@ import com.m4isper.messagesapp.presentation.settings.components.SettingsSection
 import com.m4isper.messagesapp.presentation.settings.components.SettingsSwitch
 import com.m4isper.messagesapp.presentation.widget.MessagesWidgetProvider
 import com.m4isper.messagesapp.ui.adaptive.ReadingColumn
+import com.m4isper.messagesapp.ui.components.ScreenTopBar
 import com.m4isper.messagesapp.ui.theme.LocalSpacing
 import dev.zacsweers.metrox.viewmodel.metroViewModel
 
@@ -86,38 +81,12 @@ fun SettingsScreen(
     Scaffold(
         modifier = modifier.fillMaxSize(),
         topBar = {
-            BoxWithConstraints {
-                // Без стрелки заголовок встаёт по колонке контента: иначе на широком
-                // окне он липнет к краю, а карточки стоят по центру.
-                val titleInset =
-                    if (showBackButton) {
-                        0.dp
-                    } else {
-                        ((maxWidth - spacing.contentMaxWidth) / 2 - spacing.xs).coerceAtLeast(0.dp)
-                    }
-                TopAppBar(
-                    title = {
-                        Text(
-                            text = stringResource(R.string.settings_title),
-                            modifier = Modifier.padding(start = titleInset),
-                        )
-                    },
-                    navigationIcon = {
-                        // На широком окне раздел уже выбран в списке слева: стрелка дублирует навигацию.
-                        if (showBackButton) {
-                            IconButton(
-                                onClick = onBack,
-                                modifier = Modifier.testTag("settings_back_button"),
-                            ) {
-                                Icon(
-                                    Icons.AutoMirrored.Filled.ArrowBack,
-                                    contentDescription = stringResource(R.string.chat_back),
-                                )
-                            }
-                        }
-                    },
-                )
-            }
+            ScreenTopBar(
+                title = stringResource(R.string.settings_title),
+                showBackButton = showBackButton,
+                onBack = onBack,
+                backTestTag = "settings_back_button",
+            )
         },
     ) { innerPadding ->
         // Читаемая колонка: на планшете список настроек центрирован, а не растянут на всю ширину.
