@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">စာတို</string>
+
+    <string name="search_label">ရှာရန်</string>
+    <string name="action_clear_search">ရှာဖွေမှုကို ရှင်းလင်းပါ။</string>
+    <string name="action_close_search">ရှာဖွေမှုကို ပိတ်ပါ။</string>
+    <string name="action_more">နောက်ထပ်လုပ်ဆောင်ချက်များ</string>
+    <string name="a11y_expanded">ချဲ့ထွင်သည်။</string>
+    <string name="a11y_collapsed">ပြိုကျသွားတယ်။</string>
+    <string name="a11y_loading_messages">မက်ဆေ့ချ်များ တင်နေသည်။</string>
+    <string name="conversations_empty_title">မက်ဆေ့ချ်များ မရှိသေးပါ။</string>
+    <string name="conversations_empty_subtitle">အဝင် SMS သည် ဤနေရာတွင် ပေါ်လာလိမ့်မည်။</string>
+    <string name="conversations_search_empty">“%1$s” အတွက် ဘာမျှမတွေ့ပါ</string>
+    <string name="conversations_load_error">မက်ဆေ့ဂျ်များကို တင်၍မရပါ။</string>
+    <string name="conversation_unknown">အမည်မသိ နံပါတ်</string>
+    <string name="conversation_unread_a11y">မဖတ်ရသေးသော- %1$d</string>
+    <string name="conversation_select_prompt">စကားဝိုင်းတစ်ခုကို ရွေးပါ။</string>
+    <string name="retry">ပြန်ကြိုးစားပါ။</string>
+
+    <string name="permission_rationale">မက်ဆေ့ဂျ်များကို ဖတ်ရန်နှင့် ပေးပို့ရန်၊ SMS၊ အဆက်အသွယ်များ၊ ဖုန်းနှင့် အကြောင်းကြားချက်များကို ဝင်ရောက်ခွင့်ပေးပါ။</string>
+    <string name="permission_allow">ခွင့်ပြုပါ။</string>
+    <string name="permission_open_settings">ဆက်တင်များကိုဖွင့်ပါ။</string>
+
+    <string name="default_sms_banner_title">မူရင်း SMS အက်ပ်မဟုတ်ပါ။</string>
+    <string name="default_sms_banner_action">ပုံသေအဖြစ် သတ်မှတ်ပါ။</string>
+
+    <string name="chat_back">ကျော</string>
+    <string name="chat_empty">မက်ဆေ့ချ်များ မရှိသေးပါ။</string>
+    <string name="chat_new_hint">ပထမဆုံး စာကိုရေးပါ။</string>
+    <string name="chat_input_placeholder">မက်ဆေ့ချ်</string>
+    <string name="chat_send">ပို့ပါ။</string>
+    <string name="chat_mms_placeholder">မီဒီယာမက်ဆေ့ခ်ျ (MMS)</string>
+    <string name="chat_status_sending">ပေးပို့ခြင်း။</string>
+    <string name="chat_status_sent">ပို့လိုက်ပါတယ်။</string>
+    <string name="chat_status_delivered">ပေးပို့ခဲ့သည်။</string>
+    <string name="chat_status_not_delivered">မပို့ပေးပါ။</string>
+    <string name="chat_status_failed">မပို့ပါ။</string>
+    <string name="chat_sim_choose_title">မှပေးပို့သည်။</string>
+    <string name="chat_sim_default">မူရင်း SIM</string>
+    <string name="chat_sim_default_with">မူရင်း SIM (%1$s)</string>
+    <string name="chat_sim_fallback">ဆင်းမ်ကတ် %1$d</string>
+    <string name="chat_send_failed_not_default">Messages ကို ပေးပို့ရန် မူရင်း SMS အက်ပ်အဖြစ် ပြုလုပ်ပါ။</string>
+    <string name="chat_send_failed_permission">မက်ဆေ့ချ်ပို့ရန် SMS ဝင်ရောက်ခွင့်ကို ခွင့်ပြုပါ။</string>
+    <string name="chat_send_failed_generic">မက်ဆေ့ချ် မပို့နိုင်ခဲ့ပါ။</string>
+    <string name="chat_load_error">မက်ဆေ့ဂျ်များကို တင်၍မရပါ။</string>
+
+    <string name="new_message_title">မက်ဆေ့ခ်ျအသစ်</string>
+    <string name="new_message_phone_label">ဖုန်းနံပါတ်</string>
+    <string name="new_message_start">ရေးပါ။</string>
+    <string name="cancel">မလုပ်တော့</string>
+
+    <string name="notification_channel_messages">စာတို</string>
+    <string name="notification_channel_description">အဝင် SMS</string>
+
+    <string name="date_today">ဒီနေ့</string>
+    <string name="date_yesterday">မနေ့က</string>
+
+    <string name="delete">ဖျက်ပါ။</string>
+    <string name="chat_message_menu_copy">ကော်ပီ</string>
+    <string name="chat_message_menu_delete">ဖျက်ပါ။</string>
+    <string name="chat_delete_message_title">မက်ဆေ့ချ်ကို ဖျက်မလား။</string>
+    <string name="chat_delete_message_text">မက်ဆေ့ချ်ကို အပြီးတိုင် ဖျက်လိုက်ပါမည်။</string>
+    <string name="chat_delete_failed">မက်ဆေ့ချ်ကို ဖျက်၍မရပါ။</string>
+    <string name="chat_copied">ကူးယူသည်။</string>
+    <string name="chat_retry_action">ပြန်ပို့ကြည့်ပါ။</string>
+    <string name="chat_action_call">ဖုန်းဆက်ပါ။</string>
+    <string name="chat_action_contact">အဆက်အသွယ်ဖွင့်ပါ။</string>
+    <string name="chat_action_add_contact">အဆက်အသွယ်များသို့ ထည့်ပါ။</string>
+
+    <string name="conversations_menu_delete">စကားဝိုင်းကို ဖျက်ပါ။</string>
+    <string name="conversations_delete_title">စကားဝိုင်းကို ဖျက်မလား။</string>
+    <string name="conversations_delete_text">%1$s ပါသော စာများအားလုံးကို အပြီးအပိုင် ဖျက်လိုက်ပါမည်။</string>
+    <string name="conversations_deleted">စကားဝိုင်းကို ဖျက်လိုက်ပါပြီ။</string>
+    <string name="conversations_delete_failed">စကားဝိုင်းကို ဖျက်၍မရပါ။</string>
+    <string name="conversations_action_settings">ဆက်တင်များ</string>
+    <string name="conversations_menu_archive">စုစည်းမှု</string>
+    <string name="conversations_menu_unarchive">သိမ်းဆည်းခြင်းမှ ဖျက်ရန်</string>
+    <string name="conversations_menu_block">နံပါတ်ကို ပိတ်ပါ။</string>
+    <string name="conversations_block_title">နံပါတ်ကို ပိတ်မလား။</string>
+    <string name="conversations_block_text">%1$s ထံမှ မက်ဆေ့ဂျ်များကို ဝှက်ထားမည်ဖြစ်ပြီး အကြောင်းကြားချက်များကို သင်ရရှိမည်မဟုတ်ပါ။</string>
+    <string name="conversations_block_confirm">ပိတ်ဆို့သည်။</string>
+    <string name="conversations_archived">စကားဝိုင်းကို သိမ်းဆည်းပြီးပါပြီ။</string>
+    <string name="conversations_blocked">နံပါတ် ပိတ်ဆို့ထားသည်။</string>
+
+    <string name="archive_title">စုစည်းမှု</string>
+    <string name="archive_empty_title">မှတ်တမ်းသည် ဗလာဖြစ်သည်။</string>
+    <string name="archive_empty_subtitle">သင်သိမ်းဆည်းထားသော စကားဝိုင်းများသည် ဤနေရာတွင် ပေါ်လာပါမည်။</string>
+    <string name="archive_load_error">မှတ်တမ်းကို တင်၍မရပါ။</string>
+
+    <string name="blocked_title">ပိတ်ဆို့ထားသော နံပါတ်များ</string>
+    <string name="blocked_empty_title">ပိတ်ဆို့ထားသောနံပါတ်များမရှိပါ။</string>
+    <string name="blocked_empty_subtitle">ပိတ်ဆို့ထားသော နံပါတ်များမှ မက်ဆေ့ဂျ်များကို ဝှက်ထားပြီး သင့်ကို အကြောင်းကြားခြင်း မရှိပါ။</string>
+    <string name="blocked_unblock">ပြန်ဖွင့်ပါ။</string>
+    <string name="blocked_load_error">ပိတ်ဆို့ထားသောနံပါတ်များကို တင်၍မရပါ။</string>
+
+    <string name="settings_title">ဆက်တင်များ</string>
+    <string name="settings_section_appearance">အသွင်အပြင်</string>
+    <string name="settings_theme_title">အပြင်အဆင်</string>
+    <string name="settings_theme_system">စနစ်</string>
+    <string name="settings_theme_light">အလင်း</string>
+    <string name="settings_theme_dark">အမှောင်</string>
+    <string name="settings_dynamic_color_title">ပြောင်းလဲနေသောအရောင်များ</string>
+    <string name="settings_dynamic_color_summary">Android 12 နှင့်အထက်ရှိ နောက်ခံအရောင်များကို အသုံးပြုပါ။</string>
+    <string name="settings_language">ဘာသာစကား</string>
+    <string name="settings_language_system">စနစ်ဘာသာစကား</string>
+    <string name="language_search_empty">“%1$s” အတွက် မည်သည့်ဘာသာစကားမှ ရှာမတွေ့ပါ</string>
+    <string name="settings_section_notifications">အသိပေးချက်များ</string>
+    <string name="settings_notifications_title">အဝင်မက်ဆေ့ဂျ် အသိပေးချက်များ</string>
+    <string name="settings_notifications_summary">အကြောင်းကြားချက်များကို ပြပြီး SMS အသစ်အတွက် အမြန်စာပြန်ပါ။</string>
+    <string name="settings_notification_channel">စနစ်သတိပေးချက် ဆက်တင်များ</string>
+    <string name="settings_notification_channel_summary">အသံ၊ တုန်ခါမှုနှင့် Do Not Disturb</string>
+    <string name="settings_section_default_sim">မူရင်း SIM</string>
+    <string name="settings_default_sim_system">စနစ် ပုံသေ</string>
+    <string name="settings_section_widgets">ပင်မစခရင်</string>
+    <string name="settings_add_widget_title">ဝစ်ဂျက်ထည့်ပါ။</string>
+    <string name="settings_add_widget_summary">ပင်မစခရင်ပေါ်တွင် လတ်တလော စကားဝိုင်းများ</string>
+    <string name="settings_section_about">အကြောင်း</string>
+    <string name="settings_version">ဗားရှင်း %1$s</string>
+    <string name="settings_about_privacy">မက်ဆေ့ဂျ်များကို ဤစက်ပစ္စည်းပေါ်တွင်သာ ဖတ်ပြီး သိမ်းဆည်းထားသည်။ အပလီကေးရှင်းသည် ကွန်ရက်သို့ ဘာမျှမပို့ပါ။</string>
+
+    <string name="notification_action_reply">အကြောင်းပြန်တယ်။</string>
+    <string name="notification_action_mark_read">ဖတ်ပြီးကြောင်း အမှတ်အသားပြုပါ။</string>
+    <string name="notification_reply_label">မက်ဆေ့ချ်</string>
+    <string name="notification_you">မင်း</string>
+
+    <string name="widget_title">စာတို</string>
+    <string name="widget_empty">မက်ဆေ့ချ်များ မရှိသေးပါ။</string>
+    <string name="widget_no_permission">မက်ဆေ့ဂျ်များကို အသုံးပြုခွင့်မရှိပါ။</string>
+    <string name="widget_no_permission_hint">အက်ပ်ကိုဖွင့်ပြီး ဝင်သုံးခွင့်ပြုပါ။</string>
+    <string name="widget_description">ပင်မစခရင်ပေါ်တွင် လတ်တလော စကားဝိုင်းများ</string>
+    <string name="shortcut_new_message">မက်ဆေ့ခ်ျအသစ်</string>
+    <string name="shortcut_archive">စုစည်းမှု</string>
+    <string name="shortcut_chat_long">%1$s နှင့် ချတ်လုပ်ပါ။</string>
+</resources>

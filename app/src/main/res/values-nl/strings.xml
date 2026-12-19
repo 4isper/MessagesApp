@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Berichten</string>
+
+    <string name="search_label">Zoekopdracht</string>
+    <string name="action_clear_search">Duidelijke zoekopdracht</string>
+    <string name="action_close_search">Zoekopdracht sluiten</string>
+    <string name="action_more">Meer acties</string>
+    <string name="a11y_expanded">Uitgebreid</string>
+    <string name="a11y_collapsed">Samengevouwen</string>
+    <string name="a11y_loading_messages">Berichten laden</string>
+    <string name="conversations_empty_title">Nog geen berichten</string>
+    <string name="conversations_empty_subtitle">Hier verschijnen inkomende sms-berichten</string>
+    <string name="conversations_search_empty">Niets gevonden voor “%1$s”</string>
+    <string name="conversations_load_error">Kan berichten niet laden</string>
+    <string name="conversation_unknown">Onbekend nummer</string>
+    <string name="conversation_unread_a11y">Ongelezen: %1$d</string>
+    <string name="conversation_select_prompt">Selecteer een gesprek</string>
+    <string name="retry">Opnieuw proberen</string>
+
+    <string name="permission_rationale">Geef toegang tot sms, contacten, telefoon en meldingen om berichten te lezen en te verzenden</string>
+    <string name="permission_allow">Toestaan</string>
+    <string name="permission_open_settings">Instellingen openen</string>
+
+    <string name="default_sms_banner_title">Niet de standaard sms-app</string>
+    <string name="default_sms_banner_action">Als standaard instellen</string>
+
+    <string name="chat_back">Rug</string>
+    <string name="chat_empty">Nog geen berichten</string>
+    <string name="chat_new_hint">Schrijf het eerste bericht</string>
+    <string name="chat_input_placeholder">Bericht</string>
+    <string name="chat_send">Versturen</string>
+    <string name="chat_mms_placeholder">Mediabericht (MMS)</string>
+    <string name="chat_status_sending">Verzenden</string>
+    <string name="chat_status_sent">Verstuurd</string>
+    <string name="chat_status_delivered">Afgeleverd</string>
+    <string name="chat_status_not_delivered">Niet geleverd</string>
+    <string name="chat_status_failed">Niet verzonden</string>
+    <string name="chat_sim_choose_title">Verzenden vanaf</string>
+    <string name="chat_sim_default">Standaard simkaart</string>
+    <string name="chat_sim_default_with">Standaard simkaart (%1$s)</string>
+    <string name="chat_sim_fallback">Simkaart %1$d</string>
+    <string name="chat_send_failed_not_default">Maak van Berichten de standaard sms-app om te verzenden</string>
+    <string name="chat_send_failed_permission">Sta sms-toegang toe om berichten te verzenden</string>
+    <string name="chat_send_failed_generic">Kan het bericht niet verzenden</string>
+    <string name="chat_load_error">Kan berichten niet laden</string>
+
+    <string name="new_message_title">Nieuw bericht</string>
+    <string name="new_message_phone_label">Telefoonnummer</string>
+    <string name="new_message_start">Schrijven</string>
+    <string name="cancel">Annuleren</string>
+
+    <string name="notification_channel_messages">Berichten</string>
+    <string name="notification_channel_description">Inkomende sms</string>
+
+    <string name="date_today">Vandaag</string>
+    <string name="date_yesterday">Gisteren</string>
+
+    <string name="delete">Verwijderen</string>
+    <string name="chat_message_menu_copy">Kopiëren</string>
+    <string name="chat_message_menu_delete">Verwijderen</string>
+    <string name="chat_delete_message_title">Bericht verwijderen?</string>
+    <string name="chat_delete_message_text">Het bericht wordt definitief verwijderd.</string>
+    <string name="chat_delete_failed">Kan het bericht niet verwijderen</string>
+    <string name="chat_copied">Gekopieerd</string>
+    <string name="chat_retry_action">Probeer opnieuw te verzenden</string>
+    <string name="chat_action_call">Telefoongesprek</string>
+    <string name="chat_action_contact">Contactpersoon openen</string>
+    <string name="chat_action_add_contact">Toevoegen aan contacten</string>
+
+    <string name="conversations_menu_delete">Gesprek verwijderen</string>
+    <string name="conversations_delete_title">Gesprek verwijderen?</string>
+    <string name="conversations_delete_text">Alle berichten met %1$s worden permanent verwijderd.</string>
+    <string name="conversations_deleted">Gesprek verwijderd</string>
+    <string name="conversations_delete_failed">Kan het gesprek niet verwijderen</string>
+    <string name="conversations_action_settings">Instellingen</string>
+    <string name="conversations_menu_archive">Archief</string>
+    <string name="conversations_menu_unarchive">Uit het archief halen</string>
+    <string name="conversations_menu_block">Bloknummer</string>
+    <string name="conversations_block_title">Nummer blokkeren?</string>
+    <string name="conversations_block_text">Berichten van %1$s worden verborgen en je ontvangt geen meldingen.</string>
+    <string name="conversations_block_confirm">Blok</string>
+    <string name="conversations_archived">Gesprek gearchiveerd</string>
+    <string name="conversations_blocked">Nummer geblokkeerd</string>
+
+    <string name="archive_title">Archief</string>
+    <string name="archive_empty_title">Archief is leeg</string>
+    <string name="archive_empty_subtitle">Gesprekken die u archiveert, verschijnen hier</string>
+    <string name="archive_load_error">Kan het archief niet laden</string>
+
+    <string name="blocked_title">Geblokkeerde nummers</string>
+    <string name="blocked_empty_title">Geen geblokkeerde nummers</string>
+    <string name="blocked_empty_subtitle">Berichten van geblokkeerde nummers zijn verborgen en brengen u niet op de hoogte</string>
+    <string name="blocked_unblock">Deblokkeren</string>
+    <string name="blocked_load_error">Kan geblokkeerde nummers niet laden</string>
+
+    <string name="settings_title">Instellingen</string>
+    <string name="settings_section_appearance">Verschijning</string>
+    <string name="settings_theme_title">Thema</string>
+    <string name="settings_theme_system">Systeem</string>
+    <string name="settings_theme_light">Licht</string>
+    <string name="settings_theme_dark">Donker</string>
+    <string name="settings_dynamic_color_title">Dynamische kleuren</string>
+    <string name="settings_dynamic_color_summary">Gebruik de achtergrondkleuren op Android 12 en nieuwer</string>
+    <string name="settings_language">Taal</string>
+    <string name="settings_language_system">Systeem taal</string>
+    <string name="language_search_empty">Geen talen gevonden voor “%1$s”</string>
+    <string name="settings_section_notifications">Meldingen</string>
+    <string name="settings_notifications_title">Meldingen van binnenkomende berichten</string>
+    <string name="settings_notifications_summary">Toon meldingen en snel antwoord voor nieuwe sms-berichten</string>
+    <string name="settings_notification_channel">Instellingen voor systeemmeldingen</string>
+    <string name="settings_notification_channel_summary">Geluid, trillingen en niet storen</string>
+    <string name="settings_section_default_sim">Standaard simkaart</string>
+    <string name="settings_default_sim_system">Systeemstandaard</string>
+    <string name="settings_section_widgets">Startscherm</string>
+    <string name="settings_add_widget_title">Widget toevoegen</string>
+    <string name="settings_add_widget_summary">Recente gesprekken op het startscherm</string>
+    <string name="settings_section_about">Over</string>
+    <string name="settings_version">Versie %1$s</string>
+    <string name="settings_about_privacy">Berichten worden alleen op dit apparaat gelezen en opgeslagen. De app stuurt niets naar het netwerk.</string>
+
+    <string name="notification_action_reply">Antwoord</string>
+    <string name="notification_action_mark_read">Markeer als gelezen</string>
+    <string name="notification_reply_label">Bericht</string>
+    <string name="notification_you">Jij</string>
+
+    <string name="widget_title">Berichten</string>
+    <string name="widget_empty">Nog geen berichten</string>
+    <string name="widget_no_permission">Geen toegang tot berichten</string>
+    <string name="widget_no_permission_hint">Open de app en geef toegang</string>
+    <string name="widget_description">Recente gesprekken op het startscherm</string>
+    <string name="shortcut_new_message">Nieuw bericht</string>
+    <string name="shortcut_archive">Archief</string>
+    <string name="shortcut_chat_long">Chat met %1$s</string>
+</resources>

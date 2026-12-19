@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">پیغام</string>
+
+    <string name="search_label">شوہاز کن</string>
+    <string name="action_clear_search">جست ءَ چہ ھلاس کن</string>
+    <string name="action_close_search">جست بند کن</string>
+    <string name="action_more">گیشتریں کارروائی</string>
+    <string name="a11y_expanded">وسعت دیغ بیثغیں</string>
+    <string name="a11y_collapsed">کپت</string>
+    <string name="a11y_loading_messages">پیغاماں لوڈ کنگ ءَ اِنت</string>
+    <string name="conversations_empty_title">انگت ہچ پیغام نیستیں</string>
+    <string name="conversations_empty_subtitle">آؤکیں ایس ایم ایس ادا دیم ءَ کیت</string>
+    <string name="conversations_search_empty">پہ \"%1$s\" ءَ ھچ نہ رستگ</string>
+    <string name="conversations_load_error">پیغام لوڈ نہ بیثہ</string>
+    <string name="conversation_unknown">نامعلومیں نمبر</string>
+    <string name="conversation_unread_a11y">پڑھغ نہ بیثغیں: %1$d</string>
+    <string name="conversation_select_prompt">یک گپے گچین کن</string>
+    <string name="retry">دوبارہ کوشش کن</string>
+
+    <string name="permission_rationale">پیغاماں وانگ ءُ روان دیگ ءِ ھاترا، ایس ایم ایس، رابطہ، فون ءُ نوٹیفکیشن ءِ رسائی ءِ اجازت بہ دئے اِت</string>
+    <string name="permission_allow">موکل دیگ</string>
+    <string name="permission_open_settings">ترتیباں پچ کن</string>
+
+    <string name="default_sms_banner_title">ڈیفالٹ ایس ایم ایس ایپ نہ ایں</string>
+    <string name="default_sms_banner_action">ڈیفالٹ ئے رنگا سیٹ کن</string>
+
+    <string name="chat_back">پُشت</string>
+    <string name="chat_empty">انگت ہچ پیغام نیستیں</string>
+    <string name="chat_new_hint">اولی پیغام ءَ نبشتہ کن</string>
+    <string name="chat_input_placeholder">کلوہ</string>
+    <string name="chat_send">دیم اِش دئے</string>
+    <string name="chat_mms_placeholder">رسانکدر ءِ پیغام (ایم ایم ایس)</string>
+    <string name="chat_status_sending">روان دیان</string>
+    <string name="chat_status_sent">دیم دات</string>
+    <string name="chat_status_delivered">سرکُرت</string>
+    <string name="chat_status_not_delivered">سر نہ بیثہ</string>
+    <string name="chat_status_failed">دیم نہ داتگ</string>
+    <string name="chat_sim_choose_title">چہ دیم دیئگ</string>
+    <string name="chat_sim_default">ڈیفالٹ سم</string>
+    <string name="chat_sim_default_with">ڈیفالٹ سم (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">پیغاماں روان دیغ واستا ڈیفالٹ ایس ایم ایس ایپ جوڑ کن</string>
+    <string name="chat_send_failed_permission">پیغام دیم دیغ واستا ایس ایم ایس رسائی ئے اجازت ئا دئے</string>
+    <string name="chat_send_failed_generic">پیغام دیم دات نہ کت</string>
+    <string name="chat_load_error">پیغام لوڈ نہ بیثہ</string>
+
+    <string name="new_message_title">نوخیں پیغام</string>
+    <string name="new_message_phone_label">فون نمبر</string>
+    <string name="new_message_start">نبیسگ</string>
+    <string name="cancel">کوتاه کنگ</string>
+
+    <string name="notification_channel_messages">پیغام</string>
+    <string name="notification_channel_description">آؤکیں ایس ایم ایس</string>
+
+    <string name="date_today">مرچی</string>
+    <string name="date_yesterday">زِی</string>
+
+    <string name="delete">گار کنگ</string>
+    <string name="chat_message_menu_copy">کاپی کن</string>
+    <string name="chat_message_menu_delete">گار کنگ</string>
+    <string name="chat_delete_message_title">پیغام حذف کن؟</string>
+    <string name="chat_delete_message_text">پیغام پہ دائمی گار بیث بی</string>
+    <string name="chat_delete_failed">پیغام حذف نہ کت</string>
+    <string name="chat_copied">کاپی کنگ بوتگ</string>
+    <string name="chat_retry_action">روان دیغ ئا پذا کوشش کن</string>
+    <string name="chat_action_call">زَنگ جَت</string>
+    <string name="chat_action_contact">رابطہ ئا پچ کن</string>
+    <string name="chat_action_add_contact">رابطہ آں ھوار کن</string>
+
+    <string name="conversations_menu_delete">گپ ءُ تران ءَ گار کن</string>
+    <string name="conversations_delete_title">گپ ءُ تران ءَ گار کن؟</string>
+    <string name="conversations_delete_text">%1$s ءِ گوں درستیں پیغام پہ دائمی گار کنگ بنت۔</string>
+    <string name="conversations_deleted">گپ گار بیثہ</string>
+    <string name="conversations_delete_failed">گپ ءُ تران گار کنگ نہ بوت</string>
+    <string name="conversations_action_settings">ترتیبات</string>
+    <string name="conversations_menu_archive">پہمیان کرتگیں کاگد</string>
+    <string name="conversations_menu_unarchive">ان آرکائیو کن</string>
+    <string name="conversations_menu_block">بلاک نمبر</string>
+    <string name="conversations_block_title">بلاک نمبر؟</string>
+    <string name="conversations_block_text">%1$s ءِ پیغام پوشیدہ بنت ءُ ترا نوٹیفکیشن نہ رسیت۔</string>
+    <string name="conversations_block_confirm">بند</string>
+    <string name="conversations_archived">گپ ءُ تران آرکائیو کنگ بوتگ</string>
+    <string name="conversations_blocked">نمبر بلاک کنگ بوتگ</string>
+
+    <string name="archive_title">پہمیان کرتگیں کاگد</string>
+    <string name="archive_empty_title">آرکائیو ھالیگ ایں</string>
+    <string name="archive_empty_subtitle">ھما گپ ءُ تران کہ تو آرکائیو کن ئے ادا گندگ بنت</string>
+    <string name="archive_load_error">آرکائیو لوڈ نہ بوت</string>
+
+    <string name="blocked_title">بند کثغیں نمبر</string>
+    <string name="blocked_empty_title">ہچ وڑیں بلاک کثغیں نمبر نیستیں</string>
+    <string name="blocked_empty_subtitle">بلاک نمبرانی پیغام پوشیدہ انت ءُ ترا سرپد نہ کن انت</string>
+    <string name="blocked_unblock">ان بلاک کن</string>
+    <string name="blocked_load_error">بلاک کثغیں نمبر لوڈ نہ بیثہ</string>
+
+    <string name="settings_title">ترتیبات</string>
+    <string name="settings_section_appearance">پیداک</string>
+    <string name="settings_theme_title">ھیال</string>
+    <string name="settings_theme_system">راہبند</string>
+    <string name="settings_theme_light">روشنائی</string>
+    <string name="settings_theme_dark">تہاری</string>
+    <string name="settings_dynamic_color_title">متحرکیں رنگ</string>
+    <string name="settings_dynamic_color_summary">وال پیپر ءِ رنگاں اینڈروئیڈ 12 ءُ نوکیں ءِ سر ءَ کارمرز کن اِت</string>
+    <string name="settings_language">زبان</string>
+    <string name="settings_language_system">نظام ئے زبان</string>
+    <string name="language_search_empty">پہ “%1$s” ءَ ھچ زبان دست نہ کپتگ</string>
+    <string name="settings_section_notifications">نوٹیفکیشن</string>
+    <string name="settings_notifications_title">آؤکیں پیغام ءِ نوٹیفکیشن</string>
+    <string name="settings_notifications_summary">نوکیں ایس ایم ایس ءِ واستہ نوٹیفکیشن ءُ ترندیں پسو ءِ پیشدارگ</string>
+    <string name="settings_notification_channel">سسٹم ئے نوٹیفکیشن ئے ترتیب</string>
+    <string name="settings_notification_channel_summary">آواز، کمپن ءُ پریشان مہ کن</string>
+    <string name="settings_section_default_sim">ڈیفالٹ سم</string>
+    <string name="settings_default_sim_system">سسٹم ڈیفالٹ</string>
+    <string name="settings_section_widgets">ہوم اسکرین</string>
+    <string name="settings_add_widget_title">ویجٹ ءَ ھوار کن</string>
+    <string name="settings_add_widget_summary">ہوم اسکرین ءِ سرا نوکیں گپ ءُ تران</string>
+    <string name="settings_section_about">بابت ءَ</string>
+    <string name="settings_version">ورژن %1$s</string>
+    <string name="settings_about_privacy">پیغاماں ایوک ءَ اے ڈیوائس ءِ سر ءَ وانگ ءُ سٹور کنگ بیت۔ اے ایپ نیٹ ورک ءَ ھچ نہ روان دنت۔</string>
+
+    <string name="notification_action_reply">پسّو</string>
+    <string name="notification_action_mark_read">پڑھغ وڑا نشان</string>
+    <string name="notification_reply_label">کلوہ</string>
+    <string name="notification_you">تو</string>
+
+    <string name="widget_title">پیغام</string>
+    <string name="widget_empty">انگت ہچ پیغام نیستیں</string>
+    <string name="widget_no_permission">پیغاماں رسائی نیستیں</string>
+    <string name="widget_no_permission_hint">ایپ ءَ پچ کن ءُ رسائی ءِ اجازت ءَ دئے</string>
+    <string name="widget_description">ہوم اسکرین ءِ سرا نوکیں گپ ءُ تران</string>
+    <string name="shortcut_new_message">نوخیں پیغام</string>
+    <string name="shortcut_archive">پہمیان کرتگیں کاگد</string>
+    <string name="shortcut_chat_long">%1$s ئا گوں گپ کن</string>
+</resources>

@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">މެސެޖުތައް</string>
+
+    <string name="search_label">ހޯދުން</string>
+    <string name="action_clear_search">ސާފު ހޯދުން</string>
+    <string name="action_close_search">ހޯދުން ބަންދުކުރުން</string>
+    <string name="action_more">އިތުރު އަމަލުތަކެވެ</string>
+    <string name="a11y_expanded">ފުޅާކޮށްފިއެވެ</string>
+    <string name="a11y_collapsed">ވެއްޓިއްޖެއެވެ</string>
+    <string name="a11y_loading_messages">މެސެޖުތައް ލޯޑްކުރުން</string>
+    <string name="conversations_empty_title">އަދި މެސެޖެއް ނެތެވެ</string>
+    <string name="conversations_empty_subtitle">އަންނަ އެސްއެމްއެސް މިތަނުން ފެންނާނެއެވެ</string>
+    <string name="conversations_search_empty">“%1$s” އަށް އެއްވެސް އެއްޗެއް ނުފެނެއެވެ.</string>
+    <string name="conversations_load_error">މެސެޖުތައް ލޯޑް ނުކުރެވުނެވެ</string>
+    <string name="conversation_unknown">ނޭނގޭ ނަންބަރެކެވެ</string>
+    <string name="conversation_unread_a11y">ނުކިޔޭ: %1$d</string>
+    <string name="conversation_select_prompt">ވާހަކައެއް ހޮވާށެވެ</string>
+    <string name="retry">އަލުން މަސައްކަތް ކުރާށެވެ</string>
+
+    <string name="permission_rationale">މެސެޖުތައް ކިޔައި ފޮނުވުމަށް އެސްއެމްއެސް، ކޮންޓެކްޓްސް، ފޯން އަދި ނޮޓިފިކޭޝަންތަކަށް ވަދެވޭނެ ގޮތް ހެދުން</string>
+    <string name="permission_allow">ހުއްދަ ދިނުން</string>
+    <string name="permission_open_settings">ސެޓިންގސް ހުޅުވާލާށެވެ</string>
+
+    <string name="default_sms_banner_title">ޑިފޯލްޓް އެސްއެމްއެސް އެޕް ނޫނެވެ</string>
+    <string name="default_sms_banner_action">ޑިފޯލްޓް ގޮތުގައި ސެޓްކުރުން</string>
+
+    <string name="chat_back">ފަހަތް</string>
+    <string name="chat_empty">އަދި މެސެޖެއް ނެތެވެ</string>
+    <string name="chat_new_hint">ފުރަތަމަ މެސެޖު ލިޔެލާށެވެ</string>
+    <string name="chat_input_placeholder">މެސެޖް</string>
+    <string name="chat_send">ފޮނުވުން</string>
+    <string name="chat_mms_placeholder">މީޑިއާ މެސެޖް (އެމްއެމްއެސް)</string>
+    <string name="chat_status_sending">ފޮނުވަނީ</string>
+    <string name="chat_status_sent">ފޮނުވައިފި</string>
+    <string name="chat_status_delivered">ފޯރުކޮށްދިނުން</string>
+    <string name="chat_status_not_delivered">ޑެލިވަރީއެއް ނުކުރެއެވެ</string>
+    <string name="chat_status_failed">ފޮނުވާފައެއް ނުވެއެވެ</string>
+    <string name="chat_sim_choose_title">އިން ފޮނުވާށެވެ</string>
+    <string name="chat_sim_default">ޑިފޯލްޓް ސިމް</string>
+    <string name="chat_sim_default_with">ޑިފޯލްޓް ސިމް (%1$s)</string>
+    <string name="chat_sim_fallback">ސިމް %1$d</string>
+    <string name="chat_send_failed_not_default">މެސެޖްސް ފޮނުވަން ބޭނުންވާ ޑިފޯލްޓް އެސްއެމްއެސް އެޕް އަކަށް ހަދާށެވެ</string>
+    <string name="chat_send_failed_permission">މެސެޖު ފޮނުވުމަށް އެސްއެމްއެސް އަށް ވަނުމުގެ ހުއްދަ ދިނުން</string>
+    <string name="chat_send_failed_generic">މެސެޖް ފޮނުވޭ ގޮތެއް ނުވިއެވެ</string>
+    <string name="chat_load_error">މެސެޖުތައް ލޯޑް ނުކުރެވުނެވެ</string>
+
+    <string name="new_message_title">އާ މެސެޖެއް</string>
+    <string name="new_message_phone_label">ފޯނު ނަންބަރެވެ</string>
+    <string name="new_message_start">ލިޔުން</string>
+    <string name="cancel">ކެންސަލް</string>
+
+    <string name="notification_channel_messages">މެސެޖުތައް</string>
+    <string name="notification_channel_description">އަންނަ އެސްއެމްއެސް</string>
+
+    <string name="date_today">މިއަދު</string>
+    <string name="date_yesterday">އިއްޔެ</string>
+
+    <string name="delete">ޑިލީޓް</string>
+    <string name="chat_message_menu_copy">ކޮޕީ</string>
+    <string name="chat_message_menu_delete">ޑިލީޓް</string>
+    <string name="chat_delete_message_title">މެސެޖް ޑިލީޓް ކުރަންވީތަ؟</string>
+    <string name="chat_delete_message_text">އެ މެސެޖު ދާއިމީ ގޮތެއްގައި ޑިލީޓް ވާނެ އެވެ.</string>
+    <string name="chat_delete_failed">މެސެޖު ޑިލީޓް ނުކުރެވުނެވެ</string>
+    <string name="chat_copied">ކޮޕީކޮށްފައި</string>
+    <string name="chat_retry_action">އަލުން ފޮނުވަން މަސައްކަތް ކުރާށެވެ</string>
+    <string name="chat_action_call">ގުޅުން</string>
+    <string name="chat_action_contact">އޯޕަން ކޮންޓެކްޓް</string>
+    <string name="chat_action_add_contact">ކޮންޓެކްޓްތަކަށް އިތުރުކުރުން</string>
+
+    <string name="conversations_menu_delete">ވާހަކަ ޑިލީޓް ކުރާށެވެ</string>
+    <string name="conversations_delete_title">ވާހަކަ ޑިލީޓް ކުރަންވީތަ؟</string>
+    <string name="conversations_delete_text">%1$s އެކުލެވޭ ހުރިހާ މެސެޖެއް ދާއިމީ ގޮތެއްގައި ޑިލީޓް ކުރެވޭނެއެވެ.</string>
+    <string name="conversations_deleted">ވާހަކަ ޑިލީޓް ވެއްޖެއެވެ</string>
+    <string name="conversations_delete_failed">ވާހަކަ ޑިލީޓް ނުކުރެވުނެވެ</string>
+    <string name="conversations_action_settings">ސެޓިންގސް</string>
+    <string name="conversations_menu_archive">އާކައިވް</string>
+    <string name="conversations_menu_unarchive">އަންއާރކައިވް ކޮށްލާށެވެ</string>
+    <string name="conversations_menu_block">ބްލޮކް ނަންބަރު</string>
+    <string name="conversations_block_title">ބްލޮކް ނަންބަރު؟</string>
+    <string name="conversations_block_text">%1$s އިން ލިބޭ މެސެޖުތައް ފޮރުވިފައި ހުންނާނެ ކަމަށާއި ނޮޓިފިކޭޝަން ނުލިބޭނެ ކަމަށް ވެސް ވިދާޅުވި އެވެ.</string>
+    <string name="conversations_block_confirm">ބްލޮކް</string>
+    <string name="conversations_archived">ވާހަކަ އަރުޝީފްކޮށްފައި</string>
+    <string name="conversations_blocked">ނަންބަރު ބްލޮކް ކޮށްފި އެވެ</string>
+
+    <string name="archive_title">އާކައިވް</string>
+    <string name="archive_empty_title">އަރުޝީފް އޮތީ ހުސްކޮށެވެ</string>
+    <string name="archive_empty_subtitle">އަރުޝީފް ކުރާ ވާހަކަތައް މިތަނުން ފެންނާނެއެވެ</string>
+    <string name="archive_load_error">އަރުޝީފް ލޯޑް ނުކުރެވުނެވެ</string>
+
+    <string name="blocked_title">ބްލޮކް ކޮށްފައިވާ ނަންބަރުތަކެވެ</string>
+    <string name="blocked_empty_title">ބްލޮކް ކުރެވިފައިވާ ނަންބަރެއް ނެތެވެ</string>
+    <string name="blocked_empty_subtitle">ބްލޮކް ކުރެވިފައިވާ ނަންބަރުތަކުން ފޮނުވާ މެސެޖުތައް ފޮރުވިފައި ހުރުމުން އެކަން އަންގާފައެއް ނުވެއެވެ</string>
+    <string name="blocked_unblock">އަންބްލޮކް ކޮށްލާށެވެ</string>
+    <string name="blocked_load_error">ބްލޮކް ކުރެވިފައިވާ ނަންބަރުތައް ލޯޑް ނުކުރެވުނެވެ</string>
+
+    <string name="settings_title">ސެޓިންގސް</string>
+    <string name="settings_section_appearance">މަލަމަތި</string>
+    <string name="settings_theme_title">ތީމް</string>
+    <string name="settings_theme_system">ސިސްޓަމް</string>
+    <string name="settings_theme_light">އަލި</string>
+    <string name="settings_theme_dark">އަނދިރި</string>
+    <string name="settings_dynamic_color_title">ޑައިނަމިކް ކުލަތަކެވެ</string>
+    <string name="settings_dynamic_color_summary">އެންޑްރޮއިޑް 12 އަދި އޭގެ ފަހުގެ ވޯލްޕޭޕަރ ކުލަތައް ބޭނުން ކުރާށެވެ</string>
+    <string name="settings_language">ބަސް</string>
+    <string name="settings_language_system">ސިސްޓަމް ލޭންގުއޭޖް</string>
+    <string name="language_search_empty">“%1$s” އަށް އެއްވެސް ބަހެއް ނުފެނެއެވެ.</string>
+    <string name="settings_section_notifications">ނޮޓިފިކޭޝަންތައް</string>
+    <string name="settings_notifications_title">އަންނަ މެސެޖް ނޮޓިފިކޭޝަންތަކެވެ</string>
+    <string name="settings_notifications_summary">އާ އެސްއެމްއެސް އަށް ނޮޓިފިކޭޝަންތައް ދެއްކުމާއި އަވަސް ޖަވާބު ދިނުން</string>
+    <string name="settings_notification_channel">ސިސްޓަމް ނޮޓިފިކޭޝަން ސެޓިންގސް</string>
+    <string name="settings_notification_channel_summary">އަޑު، ވައިބަރޭޝަން އަދި ޑޯ ނޮޓް ޑިސްޓަރބް އެވެ</string>
+    <string name="settings_section_default_sim">ޑިފޯލްޓް ސިމް</string>
+    <string name="settings_default_sim_system">ސިސްޓަމް ޑިފޯލްޓް</string>
+    <string name="settings_section_widgets">ހޯމް ސްކްރީން</string>
+    <string name="settings_add_widget_title">ވިޖެޓް އިތުރުކުރުން</string>
+    <string name="settings_add_widget_summary">ހޯމް ސްކްރީންގައި ފަހުގެ ވާހަކަތަކެވެ</string>
+    <string name="settings_section_about">ގުޅިގެން</string>
+    <string name="settings_version">ވަރޝަން %1$s</string>
+    <string name="settings_about_privacy">މެސެޖުތައް ކިޔައި ރައްކާކުރެވެނީ ހަމައެކަނި މި ޑިވައިސްގައެވެ. އެ އެޕް އިން ނެޓްވޯކަށް އެއްވެސް އެއްޗެއް ނުފޮނުވަ އެވެ.</string>
+
+    <string name="notification_action_reply">ޖަވާބުދިނުން</string>
+    <string name="notification_action_mark_read">ކިޔާފައިވާ ގޮތަށް މާކް</string>
+    <string name="notification_reply_label">މެސެޖް</string>
+    <string name="notification_you">ތިބާ</string>
+
+    <string name="widget_title">މެސެޖުތައް</string>
+    <string name="widget_empty">އަދި މެސެޖެއް ނެތެވެ</string>
+    <string name="widget_no_permission">މެސެޖުތަކަށް ވަދެވޭނެ ގޮތެއް ނެތެވެ</string>
+    <string name="widget_no_permission_hint">އެޕް ހުޅުވާލުމަށްފަހު އެކްސެސް އަށް ހުއްދަ ދިނުން</string>
+    <string name="widget_description">ހޯމް ސްކްރީންގައި ފަހުގެ ވާހަކަތަކެވެ</string>
+    <string name="shortcut_new_message">އާ މެސެޖެއް</string>
+    <string name="shortcut_archive">އާކައިވް</string>
+    <string name="shortcut_chat_long">%1$s އާއި ޗެޓް ކުރާށެވެ</string>
+</resources>

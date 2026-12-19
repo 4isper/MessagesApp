@@ -33,6 +33,7 @@ import com.m4isper.messagesapp.presentation.chat.ChatScreen
 import com.m4isper.messagesapp.presentation.conversations.ConversationsScreen
 import com.m4isper.messagesapp.presentation.intent.StartAction
 import com.m4isper.messagesapp.presentation.intent.StartRequest
+import com.m4isper.messagesapp.presentation.settings.LanguageScreen
 import com.m4isper.messagesapp.presentation.settings.SettingsScreen
 import com.m4isper.messagesapp.ui.components.EmptyState
 import kotlinx.serialization.Serializable
@@ -48,6 +49,9 @@ data object BlockedKey : NavKey
 
 @Serializable
 data object SettingsKey : NavKey
+
+@Serializable
+data object LanguageKey : NavKey
 
 /** Диалог: существующая ветка ([threadId]) или новый номер ([address]). */
 @Serializable
@@ -95,6 +99,7 @@ private fun openArchive(backStack: MutableList<NavKey>) {
 fun MessagesNavHost(
     modifier: Modifier = Modifier,
     startRequest: StartRequest? = null,
+    onRestartRequired: () -> Unit = {},
 ) {
     val backStack = rememberNavBackStack(ConversationsKey)
     // Ярлык «Новое сообщение»: запрос на открытие листа, который экран забирает сам.
@@ -219,6 +224,16 @@ fun MessagesNavHost(
                         SettingsScreen(
                             onBack = dropUnlessResumed { backStack.removeLastOrNull() },
                             showBackButton = !isMediumOrWider,
+                            onLanguageClicked = { backStack.add(LanguageKey) },
+                        )
+                    }
+                    entry<LanguageKey>(
+                        metadata = ListDetailSceneStrategy.detailPane(sceneKey = SCENE_CONVERSATIONS),
+                    ) {
+                        LanguageScreen(
+                            onBack = dropUnlessResumed { backStack.removeLastOrNull() },
+                            showBackButton = !isMediumOrWider,
+                            onRestartRequired = onRestartRequired,
                         )
                     }
                     entry<ChatKey>(

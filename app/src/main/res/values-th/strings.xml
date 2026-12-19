@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">ข้อความ</string>
+
+    <string name="search_label">ค้นหา</string>
+    <string name="action_clear_search">ล้างการค้นหา</string>
+    <string name="action_close_search">ปิดการค้นหา</string>
+    <string name="action_more">การดำเนินการเพิ่มเติม</string>
+    <string name="a11y_expanded">ขยายแล้ว</string>
+    <string name="a11y_collapsed">ยุบแล้ว</string>
+    <string name="a11y_loading_messages">กำลังโหลดข้อความ</string>
+    <string name="conversations_empty_title">ยังไม่มีข้อความ</string>
+    <string name="conversations_empty_subtitle">SMS ที่เข้ามาจะปรากฏที่นี่</string>
+    <string name="conversations_search_empty">ไม่พบสิ่งใดสำหรับ “%1$s”</string>
+    <string name="conversations_load_error">ไม่สามารถโหลดข้อความได้</string>
+    <string name="conversation_unknown">หมายเลขที่ไม่รู้จัก</string>
+    <string name="conversation_unread_a11y">ยังไม่ได้อ่าน: %1$d</string>
+    <string name="conversation_select_prompt">เลือกการสนทนา</string>
+    <string name="retry">ลองอีกครั้ง</string>
+
+    <string name="permission_rationale">หากต้องการอ่านและส่งข้อความ โปรดอนุญาตให้เข้าถึง SMS รายชื่อติดต่อ โทรศัพท์ และการแจ้งเตือน</string>
+    <string name="permission_allow">อนุญาต</string>
+    <string name="permission_open_settings">เปิดการตั้งค่า</string>
+
+    <string name="default_sms_banner_title">ไม่ใช่แอป SMS เริ่มต้น</string>
+    <string name="default_sms_banner_action">ตั้งเป็นค่าเริ่มต้น</string>
+
+    <string name="chat_back">กลับ</string>
+    <string name="chat_empty">ยังไม่มีข้อความ</string>
+    <string name="chat_new_hint">เขียนข้อความแรก</string>
+    <string name="chat_input_placeholder">ข้อความ</string>
+    <string name="chat_send">ส่ง</string>
+    <string name="chat_mms_placeholder">ข้อความมีเดีย (MMS)</string>
+    <string name="chat_status_sending">กำลังส่ง</string>
+    <string name="chat_status_sent">ส่งแล้ว</string>
+    <string name="chat_status_delivered">จัดส่งแล้ว</string>
+    <string name="chat_status_not_delivered">ไม่ได้จัดส่ง</string>
+    <string name="chat_status_failed">ไม่ได้ส่ง</string>
+    <string name="chat_sim_choose_title">ส่งจาก</string>
+    <string name="chat_sim_default">ซิมเริ่มต้น</string>
+    <string name="chat_sim_default_with">ซิมเริ่มต้น (%1$s)</string>
+    <string name="chat_sim_fallback">ซิม %1$d</string>
+    <string name="chat_send_failed_not_default">กำหนดให้ Messages เป็นแอป SMS เริ่มต้นที่จะส่ง</string>
+    <string name="chat_send_failed_permission">อนุญาตให้เข้าถึง SMS เพื่อส่งข้อความ</string>
+    <string name="chat_send_failed_generic">ไม่สามารถส่งข้อความได้</string>
+    <string name="chat_load_error">ไม่สามารถโหลดข้อความได้</string>
+
+    <string name="new_message_title">ข้อความใหม่</string>
+    <string name="new_message_phone_label">หมายเลขโทรศัพท์</string>
+    <string name="new_message_start">เขียน</string>
+    <string name="cancel">ยกเลิก</string>
+
+    <string name="notification_channel_messages">ข้อความ</string>
+    <string name="notification_channel_description">SMS เข้ามา</string>
+
+    <string name="date_today">วันนี้</string>
+    <string name="date_yesterday">เมื่อวาน</string>
+
+    <string name="delete">ลบ</string>
+    <string name="chat_message_menu_copy">สำเนา</string>
+    <string name="chat_message_menu_delete">ลบ</string>
+    <string name="chat_delete_message_title">ลบข้อความใช่ไหม</string>
+    <string name="chat_delete_message_text">ข้อความจะถูกลบอย่างถาวร</string>
+    <string name="chat_delete_failed">ไม่สามารถลบข้อความได้</string>
+    <string name="chat_copied">คัดลอกแล้ว</string>
+    <string name="chat_retry_action">ลองส่งอีกครั้ง</string>
+    <string name="chat_action_call">เรียก</string>
+    <string name="chat_action_contact">เปิดการติดต่อ</string>
+    <string name="chat_action_add_contact">เพิ่มในรายชื่อติดต่อ</string>
+
+    <string name="conversations_menu_delete">ลบการสนทนา</string>
+    <string name="conversations_delete_title">ลบการสนทนาใช่ไหม</string>
+    <string name="conversations_delete_text">ข้อความทั้งหมดที่มี %1$s จะถูกลบอย่างถาวร</string>
+    <string name="conversations_deleted">ลบการสนทนาแล้ว</string>
+    <string name="conversations_delete_failed">ไม่สามารถลบการสนทนาได้</string>
+    <string name="conversations_action_settings">การตั้งค่า</string>
+    <string name="conversations_menu_archive">คลังเก็บเอกสารสำคัญ</string>
+    <string name="conversations_menu_unarchive">ยกเลิกการเก็บถาวร</string>
+    <string name="conversations_menu_block">บล็อกหมายเลข</string>
+    <string name="conversations_block_title">บล็อคเบอร์?</string>
+    <string name="conversations_block_text">ข้อความจาก %1$s จะถูกซ่อนและคุณจะไม่ได้รับการแจ้งเตือน</string>
+    <string name="conversations_block_confirm">ปิดกั้น</string>
+    <string name="conversations_archived">เก็บการสนทนาแล้ว</string>
+    <string name="conversations_blocked">หมายเลขถูกบล็อก</string>
+
+    <string name="archive_title">คลังเก็บเอกสารสำคัญ</string>
+    <string name="archive_empty_title">ที่เก็บถาวรว่างเปล่า</string>
+    <string name="archive_empty_subtitle">การสนทนาที่คุณเก็บถาวรจะปรากฏที่นี่</string>
+    <string name="archive_load_error">ไม่สามารถโหลดไฟล์เก็บถาวรได้</string>
+
+    <string name="blocked_title">หมายเลขที่ถูกบล็อก</string>
+    <string name="blocked_empty_title">ไม่มีหมายเลขที่ถูกบล็อก</string>
+    <string name="blocked_empty_subtitle">ข้อความจากหมายเลขที่ถูกบล็อกจะถูกซ่อนไว้และไม่แจ้งให้คุณทราบ</string>
+    <string name="blocked_unblock">เลิกบล็อก</string>
+    <string name="blocked_load_error">ไม่สามารถโหลดหมายเลขที่ถูกบล็อก</string>
+
+    <string name="settings_title">การตั้งค่า</string>
+    <string name="settings_section_appearance">รูปร่าง</string>
+    <string name="settings_theme_title">ธีม</string>
+    <string name="settings_theme_system">ระบบ</string>
+    <string name="settings_theme_light">แสงสว่าง</string>
+    <string name="settings_theme_dark">มืด</string>
+    <string name="settings_dynamic_color_title">สีแบบไดนามิก</string>
+    <string name="settings_dynamic_color_summary">ใช้สีวอลเปเปอร์ใน Android 12 ขึ้นไป</string>
+    <string name="settings_language">ภาษา</string>
+    <string name="settings_language_system">ภาษาของระบบ</string>
+    <string name="language_search_empty">ไม่พบภาษาสำหรับ “%1$s”</string>
+    <string name="settings_section_notifications">การแจ้งเตือน</string>
+    <string name="settings_notifications_title">การแจ้งเตือนข้อความที่เข้ามา</string>
+    <string name="settings_notifications_summary">แสดงการแจ้งเตือนและการตอบกลับอย่างรวดเร็วสำหรับ SMS ใหม่</string>
+    <string name="settings_notification_channel">การตั้งค่าการแจ้งเตือนของระบบ</string>
+    <string name="settings_notification_channel_summary">เสียง การสั่น และห้ามรบกวน</string>
+    <string name="settings_section_default_sim">ซิมเริ่มต้น</string>
+    <string name="settings_default_sim_system">ค่าเริ่มต้นของระบบ</string>
+    <string name="settings_section_widgets">หน้าจอหลัก</string>
+    <string name="settings_add_widget_title">เพิ่มวิดเจ็ต</string>
+    <string name="settings_add_widget_summary">การสนทนาล่าสุดบนหน้าจอหลัก</string>
+    <string name="settings_section_about">เกี่ยวกับ</string>
+    <string name="settings_version">เวอร์ชัน %1$s</string>
+    <string name="settings_about_privacy">ข้อความจะถูกอ่านและเก็บไว้ในอุปกรณ์นี้เท่านั้น แอปไม่ส่งอะไรเลยไปยังเครือข่าย</string>
+
+    <string name="notification_action_reply">ตอบ</string>
+    <string name="notification_action_mark_read">ทำเครื่องหมายว่าอ่านแล้ว</string>
+    <string name="notification_reply_label">ข้อความ</string>
+    <string name="notification_you">คุณ</string>
+
+    <string name="widget_title">ข้อความ</string>
+    <string name="widget_empty">ยังไม่มีข้อความ</string>
+    <string name="widget_no_permission">ไม่มีการเข้าถึงข้อความ</string>
+    <string name="widget_no_permission_hint">เปิดแอปและอนุญาตการเข้าถึง</string>
+    <string name="widget_description">การสนทนาล่าสุดบนหน้าจอหลัก</string>
+    <string name="shortcut_new_message">ข้อความใหม่</string>
+    <string name="shortcut_archive">คลังเก็บเอกสารสำคัญ</string>
+    <string name="shortcut_chat_long">สนทนากับ %1$s</string>
+</resources>

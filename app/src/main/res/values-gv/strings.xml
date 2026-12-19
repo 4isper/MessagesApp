@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Teaghlagh</string>
+
+    <string name="search_label">Briaght</string>
+    <string name="action_clear_search">Soilshey y ronsaghey</string>
+    <string name="action_close_search">Cloie yn ronsaghey</string>
+    <string name="action_more">Mooar gniartaghyn</string>
+    <string name="a11y_expanded">Leshtal</string>
+    <string name="a11y_collapsed">Cur sheese</string>
+    <string name="a11y_loading_messages">Teachtyn y lhoobey</string>
+    <string name="conversations_empty_title">Cha nel teachtyn erbee foast</string>
+    <string name="conversations_empty_subtitle">SMS ta cheet stiagh bee eh er ny hoilshaghey</string>
+    <string name="conversations_search_empty">Cha nel nhee erbee er ny gheddyn son “%1$s”</string>
+    <string name="conversations_load_error">Cha b\'aashagh teachtyn y lhoobey</string>
+    <string name="conversation_unknown">Uimhir neu-ennoil</string>
+    <string name="conversation_unread_a11y">Cha nel eh er ny lhaih: %1$d</string>
+    <string name="conversation_select_prompt">Taght cowrey</string>
+    <string name="retry">Reayll reesht</string>
+
+    <string name="permission_rationale">Son leshtal as cur teyrstey, lhig da SMS, cooneyderyn, phone as fysseree</string>
+    <string name="permission_allow">Fuill</string>
+    <string name="permission_open_settings">Reihyn foshlit</string>
+
+    <string name="default_sms_banner_title">Cha nee yn app SMS ry-hoi</string>
+    <string name="default_sms_banner_action">Soit myr staartey</string>
+
+    <string name="chat_back">Reesht</string>
+    <string name="chat_empty">Cha nel teachtyn erbee foast</string>
+    <string name="chat_new_hint">Screeu yn chied teisht</string>
+    <string name="chat_input_placeholder">Chaghteraght</string>
+    <string name="chat_send">Cur</string>
+    <string name="chat_mms_placeholder">Teaghlagh y mhean (MMS)</string>
+    <string name="chat_status_sending">Cur</string>
+    <string name="chat_status_sent">Currit</string>
+    <string name="chat_status_delivered">Assaid</string>
+    <string name="chat_status_not_delivered">Cha nel eh er ny livrey</string>
+    <string name="chat_status_failed">Cha nel eh er ny choyrt</string>
+    <string name="chat_sim_choose_title">Cur veih</string>
+    <string name="chat_sim_default">SIM ry-hoi</string>
+    <string name="chat_sim_default_with">SIM ry-hoi (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Jeh Messages yn app SMS ry-hoi</string>
+    <string name="chat_send_failed_permission">Cur cooney da SMS dy chur teachtyn</string>
+    <string name="chat_send_failed_generic">Cha b\'aashagh yn teisht y chur</string>
+    <string name="chat_load_error">Cha b\'aashagh teachtyn y lhoobey</string>
+
+    <string name="new_message_title">Teaghlagh noa</string>
+    <string name="new_message_phone_label">Uimmir phone</string>
+    <string name="new_message_start">Screeu</string>
+    <string name="cancel">cur ass</string>
+
+    <string name="notification_channel_messages">Teaghlagh</string>
+    <string name="notification_channel_description">SMS cheet stiagh</string>
+
+    <string name="date_today">Jiu</string>
+    <string name="date_yesterday">Jea</string>
+
+    <string name="delete">Dolley magh</string>
+    <string name="chat_message_menu_copy">Coip.</string>
+    <string name="chat_message_menu_delete">Dolley magh</string>
+    <string name="chat_delete_message_title">Smooinee er teisht?</string>
+    <string name="chat_delete_message_text">Ta\'n teisht er ny scughey dy bragh.</string>
+    <string name="chat_delete_failed">Cha b\'aashagh y theay y scughey</string>
+    <string name="chat_copied">Coip</string>
+    <string name="chat_retry_action">Feayrish y chur reesht</string>
+    <string name="chat_action_call">Eie</string>
+    <string name="chat_action_contact">Foshlit y cheet-stiagh</string>
+    <string name="chat_action_add_contact">Cur rish ny coontinyn</string>
+
+    <string name="conversations_menu_delete">Smooinee er co-chaslys</string>
+    <string name="conversations_delete_title">Smooinee er co-chaslys?</string>
+    <string name="conversations_delete_text">Ta ooilley ny teachtyn lesh %1$s er nyn stroie dy bragh.</string>
+    <string name="conversations_deleted">Cowrey er ny scughey</string>
+    <string name="conversations_delete_failed">Cha dod y cho-chowrey y scughey</string>
+    <string name="conversations_action_settings">Roishtyn</string>
+    <string name="conversations_menu_archive">Tashtlann</string>
+    <string name="conversations_menu_unarchive">Dy archive</string>
+    <string name="conversations_menu_block">Uimhir block</string>
+    <string name="conversations_block_title">Nummer block?</string>
+    <string name="conversations_block_text">Ta teachtyn veih %1$s follit as cha voddagh oo fys \'ghoaill.</string>
+    <string name="conversations_block_confirm">Bluckan</string>
+    <string name="conversations_archived">Yn co-chaslys archiveit</string>
+    <string name="conversations_blocked">Uimhir er ny ghlackey</string>
+
+    <string name="archive_title">Tashtlann</string>
+    <string name="archive_empty_title">Ta\'n Archive foshlit</string>
+    <string name="archive_empty_subtitle">Ta ny cowreydyn ta shiu archiveaghey ry-akin ec shoh</string>
+    <string name="archive_load_error">Cha b\'ee\'n archive ry-loadaghey</string>
+
+    <string name="blocked_title">Uimhreyn blockit</string>
+    <string name="blocked_empty_title">Cha nel uimhreyn blockit</string>
+    <string name="blocked_empty_subtitle">Ta teachtyn veih uimhreyn taitnyssagh follit as cha nel ad cur fys dhyt</string>
+    <string name="blocked_unblock">Fosley</string>
+    <string name="blocked_load_error">Cha b\'aashagh lhoobanyn blockit y lhoobey</string>
+
+    <string name="settings_title">Roishtyn</string>
+    <string name="settings_section_appearance">Caslys</string>
+    <string name="settings_theme_title">Cooish</string>
+    <string name="settings_theme_system">Aght</string>
+    <string name="settings_theme_light">Gillid</string>
+    <string name="settings_theme_dark">Coraa-dorraghey</string>
+    <string name="settings_dynamic_color_title">Litchyn dynamicagh</string>
+    <string name="settings_dynamic_color_summary">Cleays ny colouryn-balley er Android 12 as ny s\'niessey</string>
+    <string name="settings_language">Chengey</string>
+    <string name="settings_language_system">Caghlaa y system</string>
+    <string name="language_search_empty">Cha nel çhengey erbee er ny gheddyn son “%1$s”</string>
+    <string name="settings_section_notifications">Focklyn</string>
+    <string name="settings_notifications_title">Foddeeaghtyn teacht cheet stiagh</string>
+    <string name="settings_notifications_summary">Show fysseree as freggyrt smoo son SMS noa</string>
+    <string name="settings_notification_channel">Roishtyn foill y system</string>
+    <string name="settings_notification_channel_summary">Sound, vibrashon as Nagh jean oo ymmyd jeh</string>
+    <string name="settings_section_default_sim">SIM ry-hoi</string>
+    <string name="settings_default_sim_system">Bun-chowrey y system</string>
+    <string name="settings_section_widgets">Screen thie</string>
+    <string name="settings_add_widget_title">Cur widget rish</string>
+    <string name="settings_add_widget_summary">Co-chowreyderyn rish y traa t\'er n\'gholl shaghey er y screen-base</string>
+    <string name="settings_section_about">Mygeayrt</string>
+    <string name="settings_version">Version %1$s</string>
+    <string name="settings_about_privacy">Ta teachtyn ry-lesh as ry-ghoaill er y ghraih shoh ny lomarcan. Ta\'n app cur red erbee gys y red.</string>
+
+    <string name="notification_action_reply">Cha n’ansoor</string>
+    <string name="notification_action_mark_read">Markee myr lhaiht</string>
+    <string name="notification_reply_label">Chaghteraght</string>
+    <string name="notification_you">Oo</string>
+
+    <string name="widget_title">Teaghlagh</string>
+    <string name="widget_empty">Cha nel teachtyn erbee foast</string>
+    <string name="widget_no_permission">Cha nel ymmyd jeh teachtyn</string>
+    <string name="widget_no_permission_hint">Foshlit yn app as lhig da goll stiagh</string>
+    <string name="widget_description">Co-chowreyderyn rish y traa t\'er n\'gholl shaghey er y screen-base</string>
+    <string name="shortcut_new_message">Teaghlagh noa</string>
+    <string name="shortcut_archive">Tashtlann</string>
+    <string name="shortcut_chat_long">Caghlaa lesh %1$s</string>
+</resources>

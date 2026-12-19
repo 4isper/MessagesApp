@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Mensåhi siha</string>
+
+    <string name="search_label">Aligao</string>
+    <string name="action_clear_search">Na\'suha i inaligao</string>
+    <string name="action_close_search">Na\'suha i inaligao</string>
+    <string name="action_more">Mas aksion</string>
+    <string name="a11y_expanded">Ma\'ekspande</string>
+    <string name="a11y_collapsed">Ma\'utot</string>
+    <string name="a11y_loading_messages">Manma\'a\'agang i mensåhi siha</string>
+    <string name="conversations_empty_title">taya\' mensåhi på\'go</string>
+    <string name="conversations_empty_subtitle">I SMS ni\' manmåtto para u fanhuyong guini</string>
+    <string name="conversations_search_empty">Taya\' ma sodda\' para “%1$s”</string>
+    <string name="conversations_load_error">Ti siña ma\'a\'atan i mensåhi siha</string>
+    <string name="conversation_unknown">Ti ma tungo\' na numero</string>
+    <string name="conversation_unread_a11y">Ti ma taitai: %1$d</string>
+    <string name="conversation_select_prompt">Na\'i un konbetsasion</string>
+    <string name="retry">Prueba ta\'lo</string>
+
+    <string name="permission_rationale">Para un taitai yan un na\'hanao mensåhi siha, na\'i akseso para SMS, kontak siha, tilifon yan notisia siha</string>
+    <string name="permission_allow">Sedi</string>
+    <string name="permission_open_settings">Abri i setbisio siha</string>
+
+    <string name="default_sms_banner_title">Ti i SMS app ni\' ma\'usa</string>
+    <string name="default_sms_banner_action">Na\'setbe komo default</string>
+
+    <string name="chat_back">Tatti</string>
+    <string name="chat_empty">taya\' mensåhi på\'go</string>
+    <string name="chat_new_hint">tuge\' i fine\'nina na mensåhi</string>
+    <string name="chat_input_placeholder">Mensahi</string>
+    <string name="chat_send">Na hanao</string>
+    <string name="chat_mms_placeholder">Mensåhi gi i media (MMS)</string>
+    <string name="chat_status_sending">Manma\'pos</string>
+    <string name="chat_status_sent">Ha nahanao</string>
+    <string name="chat_status_delivered">Ha diliba</string>
+    <string name="chat_status_not_delivered">Ti ma entrega</string>
+    <string name="chat_status_failed">Ti ma na\'hanao</string>
+    <string name="chat_sim_choose_title">Na\'hanao ginen</string>
+    <string name="chat_sim_default">SIM ni\' ma\'usa</string>
+    <string name="chat_sim_default_with">SIM ni\' ma\'usa (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Na\'i i Mensåhi siha i SMS app para un na\'hanao</string>
+    <string name="chat_send_failed_permission">Na\'i siñat SMS para un na\'hanao mensåhi siha</string>
+    <string name="chat_send_failed_generic">Ti siña hu na\'hanao i mensåhi</string>
+    <string name="chat_load_error">Ti siña ma\'a\'atan i mensåhi siha</string>
+
+    <string name="new_message_title">nuebu na mensåhi</string>
+    <string name="new_message_phone_label">Numeron tilifon</string>
+    <string name="new_message_start">Tugi</string>
+    <string name="cancel">Kansela</string>
+
+    <string name="notification_channel_messages">Mensåhi siha</string>
+    <string name="notification_channel_description">SMS ni\' manmåtto</string>
+
+    <string name="date_today">Pagu</string>
+    <string name="date_yesterday">Nigap</string>
+
+    <string name="delete">Funas</string>
+    <string name="chat_message_menu_copy">Kopia</string>
+    <string name="chat_message_menu_delete">Funas</string>
+    <string name="chat_delete_message_title">Na\'suha i mensåhi?</string>
+    <string name="chat_delete_message_text">I mensåhi para u ma\'apåsi para todu i tiempo.</string>
+    <string name="chat_delete_failed">Ti siña ma na\'suha i mensåhi</string>
+    <string name="chat_copied">Ma kopia</string>
+    <string name="chat_retry_action">Prueba ta\'lo ya un na\'hanao</string>
+    <string name="chat_action_call">A\'gang</string>
+    <string name="chat_action_contact">Abri i kontak</string>
+    <string name="chat_action_add_contact">Addåpta gi i kontak-mu siha</string>
+
+    <string name="conversations_menu_delete">Na\'suha i fino\'-mu</string>
+    <string name="conversations_delete_title">Na\'suha i fino\'-mu?</string>
+    <string name="conversations_delete_text">Todu i mensåhi siha ni\' guaha %1$s para u ma na\'suha todu i tiempo.</string>
+    <string name="conversations_deleted">Ma na\'suha i fino\'-ta</string>
+    <string name="conversations_delete_failed">Ti siña hu na\'suha i fino\'-hu</string>
+    <string name="conversations_action_settings">Setbisio siha</string>
+    <string name="conversations_menu_archive">I-arkivu</string>
+    <string name="conversations_menu_unarchive">Na\'suha i archive</string>
+    <string name="conversations_menu_block">Numeron bloke</string>
+    <string name="conversations_block_title">Numeron bloke?</string>
+    <string name="conversations_block_text">I mensåhi siha ginen %1$s para u ma espiha ya ti un risibi notisia siha.</string>
+    <string name="conversations_block_confirm">Pidasu</string>
+    <string name="conversations_archived">Ma\'a\'atan i fino\'-ta</string>
+    <string name="conversations_blocked">Numero ni\' mababa</string>
+
+    <string name="archive_title">I-arkivu</string>
+    <string name="archive_empty_title">taya\' gi i archive</string>
+    <string name="archive_empty_subtitle">I fino\'-mu ni\' un na\'setbe para u fanhuyong guini</string>
+    <string name="archive_load_error">Ti siña ma\'a\'atan i archive</string>
+
+    <string name="blocked_title">Numero siha ni\' mababa</string>
+    <string name="blocked_empty_title">taya\' numeron mababa</string>
+    <string name="blocked_empty_subtitle">I mensåhi siha ginen i numeron ni\' mababa ma espiha ya ti ma na\'tungo\' hao</string>
+    <string name="blocked_unblock">Na\'fanhuyong</string>
+    <string name="blocked_load_error">Ti siña ma\'a\'atan i numeron-ñiha ni\' mababa</string>
+
+    <string name="settings_title">Setbisio siha</string>
+    <string name="settings_section_appearance">Kakko</string>
+    <string name="settings_theme_title">Tema</string>
+    <string name="settings_theme_system">Sistema</string>
+    <string name="settings_theme_light">Nalalang</string>
+    <string name="settings_theme_dark">Homhum</string>
+    <string name="settings_dynamic_color_title">Kulot siha ni\' manma\'å\'ñao</string>
+    <string name="settings_dynamic_color_summary">Usa i kulot i papet gi Android 12 yan mas nuebu</string>
+    <string name="settings_language">Linguahi</string>
+    <string name="settings_language_system">sisteman lengguåhi</string>
+    <string name="language_search_empty">Ti ma sodda\' lengguåhi para “%1$s”</string>
+    <string name="settings_section_notifications">Notifikasion siha</string>
+    <string name="settings_notifications_title">Notifikasion mensåhi siha ni\' manhålom</string>
+    <string name="settings_notifications_summary">Fa\'nu\'i notisia yan ineppe para i nuebu na SMS</string>
+    <string name="settings_notification_channel">Setbisio put notisian sistema</string>
+    <string name="settings_notification_channel_summary">Sunidu, vibrasion yan Cha\'-mu Na\'ma\'å\'ñao</string>
+    <string name="settings_section_default_sim">SIM ni\' ma\'usa</string>
+    <string name="settings_default_sim_system">Sistema ni\' ma\'usa</string>
+    <string name="settings_section_widgets">Pantalan gi i tutuhon</string>
+    <string name="settings_add_widget_title">Na\'i widget</string>
+    <string name="settings_add_widget_summary">I nuebu na fino\' CHamoru gi i pantalan</string>
+    <string name="settings_section_about">Pot</string>
+    <string name="settings_version">I båndan %1$s</string>
+    <string name="settings_about_privacy">I mensåhi siha ma taitai yan ma na\'setbe gi este na dipattamenton ha\'. I app ti ha na\'hanao ni\' hafa para i red.</string>
+
+    <string name="notification_action_reply">Responde</string>
+    <string name="notification_action_mark_read">Marka komo ma taitai</string>
+    <string name="notification_reply_label">Mensahi</string>
+    <string name="notification_you">Hagu</string>
+
+    <string name="widget_title">Mensåhi siha</string>
+    <string name="widget_empty">taya\' mensåhi på\'go</string>
+    <string name="widget_no_permission">Ti siña hu li\'e\' i mensåhi siha</string>
+    <string name="widget_no_permission_hint">Abri i app ya un na\'i akseso</string>
+    <string name="widget_description">I nuebu na fino\' CHamoru gi i pantalan</string>
+    <string name="shortcut_new_message">nuebu na mensåhi</string>
+    <string name="shortcut_archive">I-arkivu</string>
+    <string name="shortcut_chat_long">Chat yan %1$s</string>
+</resources>

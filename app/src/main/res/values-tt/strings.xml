@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Хәбәрләр</string>
+
+    <string name="search_label">Эзләү</string>
+    <string name="action_clear_search">Эзләү</string>
+    <string name="action_close_search">Ябу</string>
+    <string name="action_more">Күбрәк чаралар</string>
+    <string name="a11y_expanded">Киңәйтелгән</string>
+    <string name="a11y_collapsed">Apseимерелде</string>
+    <string name="a11y_loading_messages">Хәбәрләр йөкләү</string>
+    <string name="conversations_empty_title">Хәбәрләр юк</string>
+    <string name="conversations_empty_subtitle">Килгән SMS монда барлыкка киләчәк</string>
+    <string name="conversations_search_empty">\"%1$s\" өчен бернәрсә дә табылмады</string>
+    <string name="conversations_load_error">Хәбәрләрне йөкләп булмады</string>
+    <string name="conversation_unknown">Билгесез номер</string>
+    <string name="conversation_unread_a11y">Укылмаган:%1$d</string>
+    <string name="conversation_select_prompt">Сөйләшүне сайлагыз</string>
+    <string name="retry">Кабатлап карагыз</string>
+
+    <string name="permission_rationale">Хәбәрләрне уку һәм җибәрү өчен, SMS, контактларга, телефонга һәм хәбәрләргә рөхсәт итегез</string>
+    <string name="permission_allow">Рөхсәт итегез</string>
+    <string name="permission_open_settings">Ачык көйләүләр</string>
+
+    <string name="default_sms_banner_title">Килешенгән SMS кушымтасы түгел</string>
+    <string name="default_sms_banner_action">Килешү буенча куегыз</string>
+
+    <string name="chat_back">Кире</string>
+    <string name="chat_empty">Хәбәрләр юк</string>
+    <string name="chat_new_hint">Беренче хәбәр языгыз</string>
+    <string name="chat_input_placeholder">Хәбәр</string>
+    <string name="chat_send">Sendибәр</string>
+    <string name="chat_mms_placeholder">Медиа хәбәр (MMS)</string>
+    <string name="chat_status_sending">Ибәрү</string>
+    <string name="chat_status_sent">Sentибәрелгән</string>
+    <string name="chat_status_delivered">Тапшырылды</string>
+    <string name="chat_status_not_delivered">Тапшырылмый</string>
+    <string name="chat_status_failed">Sentибәрелмәгән</string>
+    <string name="chat_sim_choose_title">Ибәр</string>
+    <string name="chat_sim_default">Килешенгән SIM</string>
+    <string name="chat_sim_default_with">Килешенгән SIM (%1$s)</string>
+    <string name="chat_sim_fallback">SIM%1$d</string>
+    <string name="chat_send_failed_not_default">Хәбәрләрне җибәрү өчен килешү буенча SMS кушымтасы итегез</string>
+    <string name="chat_send_failed_permission">SMS җибәрү өчен хәбәр җибәрергә рөхсәт итегез</string>
+    <string name="chat_send_failed_generic">Хәбәр җибәрә алмадым</string>
+    <string name="chat_load_error">Хәбәрләрне йөкләп булмады</string>
+
+    <string name="new_message_title">Яңа хәбәр</string>
+    <string name="new_message_phone_label">Телефон номеры</string>
+    <string name="new_message_start">Яз</string>
+    <string name="cancel">Баш тарту</string>
+
+    <string name="notification_channel_messages">Хәбәрләр</string>
+    <string name="notification_channel_description">Килгән SMS</string>
+
+    <string name="date_today">Бүген</string>
+    <string name="date_yesterday">Кичә</string>
+
+    <string name="delete">Бетерү</string>
+    <string name="chat_message_menu_copy">Күчермә</string>
+    <string name="chat_message_menu_delete">Бетерү</string>
+    <string name="chat_delete_message_title">Хәбәрне бетерергә?</string>
+    <string name="chat_delete_message_text">Хәбәр мәңгегә бетереләчәк.</string>
+    <string name="chat_delete_failed">Хәбәрне бетерә алмыйм</string>
+    <string name="chat_copied">Күчерелгән</string>
+    <string name="chat_retry_action">Кабат җибәрергә</string>
+    <string name="chat_action_call">Шалтыратыгыз</string>
+    <string name="chat_action_contact">Ачык контакт</string>
+    <string name="chat_action_add_contact">Контактларга өстәргә</string>
+
+    <string name="conversations_menu_delete">Сөйләшүне бетер</string>
+    <string name="conversations_delete_title">Сөйләшүне бетерәсезме?</string>
+    <string name="conversations_delete_text">%1$s булган барлык хәбәрләр даими бетереләчәк.</string>
+    <string name="conversations_deleted">Сөйләшү бетерелде</string>
+    <string name="conversations_delete_failed">Сөйләшүне бетерә алмадым</string>
+    <string name="conversations_action_settings">Көйләүләр</string>
+    <string name="conversations_menu_archive">Архив</string>
+    <string name="conversations_menu_unarchive">Анархив</string>
+    <string name="conversations_menu_block">Блок номеры</string>
+    <string name="conversations_block_title">Блок номеры?</string>
+    <string name="conversations_block_text">%1$s хәбәрләре яшереләчәк һәм сез хәбәрләр алмассыз.</string>
+    <string name="conversations_block_confirm">Блок</string>
+    <string name="conversations_archived">Сөйләшү архивланган</string>
+    <string name="conversations_blocked">Сан блокланган</string>
+
+    <string name="archive_title">Архив</string>
+    <string name="archive_empty_title">Архив буш</string>
+    <string name="archive_empty_subtitle">Сез архивлаган әңгәмәләр монда барлыкка киләчәк</string>
+    <string name="archive_load_error">Архивны йөкләп булмады</string>
+
+    <string name="blocked_title">Блокланган саннар</string>
+    <string name="blocked_empty_title">Блокланган саннар юк</string>
+    <string name="blocked_empty_subtitle">Блокланган саннардан хәбәрләр яшерелгән һәм сезгә хәбәр итмиләр</string>
+    <string name="blocked_unblock">Блокны ачу</string>
+    <string name="blocked_load_error">Блокланган номерларны йөкләп булмады</string>
+
+    <string name="settings_title">Көйләүләр</string>
+    <string name="settings_section_appearance">Күренеш</string>
+    <string name="settings_theme_title">Тема</string>
+    <string name="settings_theme_system">Система</string>
+    <string name="settings_theme_light">Яктылык</string>
+    <string name="settings_theme_dark">Караңгы</string>
+    <string name="settings_dynamic_color_title">Динамик төсләр</string>
+    <string name="settings_dynamic_color_summary">Android 12 һәм яңарак обои төсләрен кулланыгыз</string>
+    <string name="settings_language">Тел</string>
+    <string name="settings_language_system">Система теле</string>
+    <string name="language_search_empty">\"%1$s\" өчен телләр табылмады</string>
+    <string name="settings_section_notifications">Хәбәрләр</string>
+    <string name="settings_notifications_title">Килгән хәбәрләр</string>
+    <string name="settings_notifications_summary">Яңа SMS өчен хәбәрләр һәм тиз җавап күрсәтегез</string>
+    <string name="settings_notification_channel">Система хәбәр итү көйләүләре</string>
+    <string name="settings_notification_channel_summary">Тавыш, тибрәнү һәм борчылмагыз</string>
+    <string name="settings_section_default_sim">Килешенгән SIM</string>
+    <string name="settings_default_sim_system">Система килешү</string>
+    <string name="settings_section_widgets">Төп экран</string>
+    <string name="settings_add_widget_title">Виджет өстәгез</string>
+    <string name="settings_add_widget_summary">Төп экранда соңгы сөйләшүләр</string>
+    <string name="settings_section_about">Турында</string>
+    <string name="settings_version">Вариант%1$s</string>
+    <string name="settings_about_privacy">Хәбәрләр бу җайланмада гына укыла һәм саклана. Кушымта челтәргә бернәрсә дә җибәрми.</string>
+
+    <string name="notification_action_reply">Lyавап бир</string>
+    <string name="notification_action_mark_read">Укылганча билгеләргә</string>
+    <string name="notification_reply_label">Хәбәр</string>
+    <string name="notification_you">Сез</string>
+
+    <string name="widget_title">Хәбәрләр</string>
+    <string name="widget_empty">Хәбәрләр юк</string>
+    <string name="widget_no_permission">Хәбәрләргә рөхсәт юк</string>
+    <string name="widget_no_permission_hint">Кушымтаны ачыгыз һәм керергә рөхсәт итегез</string>
+    <string name="widget_description">Төп экранда соңгы сөйләшүләр</string>
+    <string name="shortcut_new_message">Яңа хәбәр</string>
+    <string name="shortcut_archive">Архив</string>
+    <string name="shortcut_chat_long">%1$s белән чат</string>
+</resources>

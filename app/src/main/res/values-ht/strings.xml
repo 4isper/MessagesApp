@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Mesaj</string>
+
+    <string name="search_label">Rechèch</string>
+    <string name="action_clear_search">Klè rechèch</string>
+    <string name="action_close_search">Fèmen rechèch</string>
+    <string name="action_more">Plis aksyon</string>
+    <string name="a11y_expanded">Elaji</string>
+    <string name="a11y_collapsed">Efondre</string>
+    <string name="a11y_loading_messages">Chaje mesaj yo</string>
+    <string name="conversations_empty_title">Pa gen mesaj ankò</string>
+    <string name="conversations_empty_subtitle">SMS kap vini yo ap parèt isit la</string>
+    <string name="conversations_search_empty">Pa jwenn anyen pou \"%1$s\"</string>
+    <string name="conversations_load_error">Pa t \'kapab chaje mesaj yo</string>
+    <string name="conversation_unknown">Nimewo enkoni</string>
+    <string name="conversation_unread_a11y">Poko li: %1$d</string>
+    <string name="conversation_select_prompt">Chwazi yon konvèsasyon</string>
+    <string name="retry">Eseye ankò</string>
+
+    <string name="permission_rationale">Pou li epi voye mesaj, pèmèt aksè nan SMS, kontak, telefòn ak notifikasyon</string>
+    <string name="permission_allow">Pèmèt</string>
+    <string name="permission_open_settings">Louvri paramèt yo</string>
+
+    <string name="default_sms_banner_title">Se pa aplikasyon SMS default la</string>
+    <string name="default_sms_banner_action">Mete kòm default</string>
+
+    <string name="chat_back">Retounen</string>
+    <string name="chat_empty">Pa gen mesaj ankò</string>
+    <string name="chat_new_hint">Ekri premye mesaj la</string>
+    <string name="chat_input_placeholder">Mesaj</string>
+    <string name="chat_send">Voye</string>
+    <string name="chat_mms_placeholder">Mesaj medya (MMS)</string>
+    <string name="chat_status_sending">Voye</string>
+    <string name="chat_status_sent">Voye</string>
+    <string name="chat_status_delivered">Livre</string>
+    <string name="chat_status_not_delivered">Pa delivre</string>
+    <string name="chat_status_failed">Pa voye</string>
+    <string name="chat_sim_choose_title">Voye soti nan</string>
+    <string name="chat_sim_default">Default SIM</string>
+    <string name="chat_sim_default_with">SIM par défaut (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Fè Messages aplikasyon SMS defo pou voye</string>
+    <string name="chat_send_failed_permission">Pèmèt aksè SMS pou voye mesaj</string>
+    <string name="chat_send_failed_generic">Pa t \'kapab voye mesaj la</string>
+    <string name="chat_load_error">Pa t \'kapab chaje mesaj yo</string>
+
+    <string name="new_message_title">Nouvo mesaj</string>
+    <string name="new_message_phone_label">Nimewo telefòn</string>
+    <string name="new_message_start">Ekri</string>
+    <string name="cancel">Anile</string>
+
+    <string name="notification_channel_messages">Mesaj</string>
+    <string name="notification_channel_description">SMS fèk ap rantre</string>
+
+    <string name="date_today">Jodi a</string>
+    <string name="date_yesterday">Yè</string>
+
+    <string name="delete">Efase</string>
+    <string name="chat_message_menu_copy">Kopi</string>
+    <string name="chat_message_menu_delete">Efase</string>
+    <string name="chat_delete_message_title">Efase mesaj?</string>
+    <string name="chat_delete_message_text">Mesaj la pral efase pou tout tan.</string>
+    <string name="chat_delete_failed">Pa t \'kapab efase mesaj la</string>
+    <string name="chat_copied">Kopi</string>
+    <string name="chat_retry_action">Eseye voye ankò</string>
+    <string name="chat_action_call">Rele</string>
+    <string name="chat_action_contact">Louvri kontak</string>
+    <string name="chat_action_add_contact">Ajoute nan kontak</string>
+
+    <string name="conversations_menu_delete">Efase konvèsasyon</string>
+    <string name="conversations_delete_title">Efase konvèsasyon?</string>
+    <string name="conversations_delete_text">Tout mesaj ki gen %1$s pral efase pou tout tan.</string>
+    <string name="conversations_deleted">Konvèsasyon efase</string>
+    <string name="conversations_delete_failed">Pa t \'kapab efase konvèsasyon an</string>
+    <string name="conversations_action_settings">Anviwònman</string>
+    <string name="conversations_menu_archive">Achiv</string>
+    <string name="conversations_menu_unarchive">Dezachiv</string>
+    <string name="conversations_menu_block">Nimewo blòk</string>
+    <string name="conversations_block_title">Nimewo blòk?</string>
+    <string name="conversations_block_text">Mesaj %1$s yo pral kache epi ou p ap resevwa notifikasyon.</string>
+    <string name="conversations_block_confirm">Blòk</string>
+    <string name="conversations_archived">Konvèsasyon achiv</string>
+    <string name="conversations_blocked">Nimewo bloke</string>
+
+    <string name="archive_title">Achiv</string>
+    <string name="archive_empty_title">Achiv la vid</string>
+    <string name="archive_empty_subtitle">Konvèsasyon ou achiv yo ap parèt isit la</string>
+    <string name="archive_load_error">Pa t \'kapab chaje achiv la</string>
+
+    <string name="blocked_title">Nimewo bloke</string>
+    <string name="blocked_empty_title">Pa gen nimewo bloke</string>
+    <string name="blocked_empty_subtitle">Mesaj ki soti nan nimewo bloke yo kache epi yo pa fè w konnen</string>
+    <string name="blocked_unblock">Debloke</string>
+    <string name="blocked_load_error">Pa t \'kapab chaje nimewo bloke yo</string>
+
+    <string name="settings_title">Anviwònman</string>
+    <string name="settings_section_appearance">Aparans</string>
+    <string name="settings_theme_title">Tèm</string>
+    <string name="settings_theme_system">Sistèm</string>
+    <string name="settings_theme_light">Limyè</string>
+    <string name="settings_theme_dark">Fè nwa</string>
+    <string name="settings_dynamic_color_title">Koulè dinamik</string>
+    <string name="settings_dynamic_color_summary">Sèvi ak koulè photo yo sou Android 12 ak pi nouvo</string>
+    <string name="settings_language">Lang</string>
+    <string name="settings_language_system">Lang sistèm</string>
+    <string name="language_search_empty">Pa jwenn okenn lang pou \"%1$s\"</string>
+    <string name="settings_section_notifications">Notifikasyon</string>
+    <string name="settings_notifications_title">Notifikasyon mesaj kap vini yo</string>
+    <string name="settings_notifications_summary">Montre notifikasyon ak repons rapid pou nouvo SMS</string>
+    <string name="settings_notification_channel">Anviwònman notifikasyon sistèm</string>
+    <string name="settings_notification_channel_summary">Son, Vibration ak Pa deranje</string>
+    <string name="settings_section_default_sim">Default SIM</string>
+    <string name="settings_default_sim_system">Sistèm default</string>
+    <string name="settings_section_widgets">Ekran lakay ou</string>
+    <string name="settings_add_widget_title">Ajoute widje</string>
+    <string name="settings_add_widget_summary">Konvèsasyon ki sot pase yo sou ekran kay la</string>
+    <string name="settings_section_about">Konsènan</string>
+    <string name="settings_version">Vèsyon %1$s</string>
+    <string name="settings_about_privacy">Mesaj yo li epi estoke sèlman sou aparèy sa a. Aplikasyon an pa voye anyen nan rezo a.</string>
+
+    <string name="notification_action_reply">Reply</string>
+    <string name="notification_action_mark_read">Make kòm li</string>
+    <string name="notification_reply_label">Mesaj</string>
+    <string name="notification_you">Ou menm</string>
+
+    <string name="widget_title">Mesaj</string>
+    <string name="widget_empty">Pa gen mesaj ankò</string>
+    <string name="widget_no_permission">Pa gen aksè a mesaj</string>
+    <string name="widget_no_permission_hint">Louvri app a epi pèmèt aksè</string>
+    <string name="widget_description">Konvèsasyon ki sot pase yo sou ekran kay la</string>
+    <string name="shortcut_new_message">Nouvo mesaj</string>
+    <string name="shortcut_archive">Achiv</string>
+    <string name="shortcut_chat_long">Chat ak %1$s</string>
+</resources>

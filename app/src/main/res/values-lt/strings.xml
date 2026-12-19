@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Žinutės</string>
+
+    <string name="search_label">Ieškoti</string>
+    <string name="action_clear_search">Išvalyti paiešką</string>
+    <string name="action_close_search">Uždaryti paiešką</string>
+    <string name="action_more">Daugiau veiksmų</string>
+    <string name="a11y_expanded">Išplėstas</string>
+    <string name="a11y_collapsed">Sugriuvo</string>
+    <string name="a11y_loading_messages">Įkeliami pranešimai</string>
+    <string name="conversations_empty_title">Pranešimų dar nėra</string>
+    <string name="conversations_empty_subtitle">Čia bus rodomi gaunami SMS pranešimai</string>
+    <string name="conversations_search_empty">Nieko nerasta pagal „%1$s“</string>
+    <string name="conversations_load_error">Nepavyko įkelti pranešimų</string>
+    <string name="conversation_unknown">Nežinomas numeris</string>
+    <string name="conversation_unread_a11y">Neskaityta: %1$d</string>
+    <string name="conversation_select_prompt">Pasirinkite pokalbį</string>
+    <string name="retry">Bandykite dar kartą</string>
+
+    <string name="permission_rationale">Jei norite skaityti ir siųsti žinutes, suteikite prieigą prie SMS, kontaktų, telefono ir pranešimų</string>
+    <string name="permission_allow">Leisti</string>
+    <string name="permission_open_settings">Atidarykite nustatymus</string>
+
+    <string name="default_sms_banner_title">Ne numatytoji SMS programa</string>
+    <string name="default_sms_banner_action">Nustatyti kaip numatytąjį</string>
+
+    <string name="chat_back">Atgal</string>
+    <string name="chat_empty">Pranešimų dar nėra</string>
+    <string name="chat_new_hint">Parašykite pirmą žinutę</string>
+    <string name="chat_input_placeholder">Pranešimas</string>
+    <string name="chat_send">Siųsti</string>
+    <string name="chat_mms_placeholder">Žiniasklaidos pranešimas (MMS)</string>
+    <string name="chat_status_sending">Siuntimas</string>
+    <string name="chat_status_sent">Išsiųsta</string>
+    <string name="chat_status_delivered">Pristatyta</string>
+    <string name="chat_status_not_delivered">Nepristatytas</string>
+    <string name="chat_status_failed">Neišsiųsta</string>
+    <string name="chat_sim_choose_title">Siųsti iš</string>
+    <string name="chat_sim_default">Numatytoji SIM kortelė</string>
+    <string name="chat_sim_default_with">Numatytoji SIM kortelė (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Padarykite „Messages“ kaip numatytąją siunčiamą SMS programą</string>
+    <string name="chat_send_failed_permission">Suteikite prieigą prie SMS, kad galėtumėte siųsti pranešimus</string>
+    <string name="chat_send_failed_generic">Nepavyko išsiųsti pranešimo</string>
+    <string name="chat_load_error">Nepavyko įkelti pranešimų</string>
+
+    <string name="new_message_title">Nauja žinutė</string>
+    <string name="new_message_phone_label">Telefono numeris</string>
+    <string name="new_message_start">Rašyti</string>
+    <string name="cancel">Atšaukti</string>
+
+    <string name="notification_channel_messages">Žinutės</string>
+    <string name="notification_channel_description">Gaunamos SMS</string>
+
+    <string name="date_today">Šiandien</string>
+    <string name="date_yesterday">vakar</string>
+
+    <string name="delete">Ištrinti</string>
+    <string name="chat_message_menu_copy">Kopijuoti</string>
+    <string name="chat_message_menu_delete">Ištrinti</string>
+    <string name="chat_delete_message_title">Ištrinti pranešimą?</string>
+    <string name="chat_delete_message_text">Laiškas bus ištrintas visam laikui.</string>
+    <string name="chat_delete_failed">Nepavyko ištrinti pranešimo</string>
+    <string name="chat_copied">Nukopijuota</string>
+    <string name="chat_retry_action">Bandykite siųsti dar kartą</string>
+    <string name="chat_action_call">Skambinti</string>
+    <string name="chat_action_contact">Atidaryti kontaktą</string>
+    <string name="chat_action_add_contact">Pridėti prie kontaktų</string>
+
+    <string name="conversations_menu_delete">Ištrinti pokalbį</string>
+    <string name="conversations_delete_title">Ištrinti pokalbį?</string>
+    <string name="conversations_delete_text">Visi pranešimai su %1$s bus ištrinti visam laikui.</string>
+    <string name="conversations_deleted">Pokalbis ištrintas</string>
+    <string name="conversations_delete_failed">Nepavyko ištrinti pokalbio</string>
+    <string name="conversations_action_settings">Nustatymai</string>
+    <string name="conversations_menu_archive">Archyvas</string>
+    <string name="conversations_menu_unarchive">Išarchyvuoti</string>
+    <string name="conversations_menu_block">Blokuoti numerį</string>
+    <string name="conversations_block_title">Blokuoti numerį?</string>
+    <string name="conversations_block_text">Pranešimai iš %1$s bus paslėpti ir negausite pranešimų.</string>
+    <string name="conversations_block_confirm">Blokuoti</string>
+    <string name="conversations_archived">Pokalbis suarchyvuotas</string>
+    <string name="conversations_blocked">Numeris užblokuotas</string>
+
+    <string name="archive_title">Archyvas</string>
+    <string name="archive_empty_title">Archyvas tuščias</string>
+    <string name="archive_empty_subtitle">Archyvuoti pokalbiai bus rodomi čia</string>
+    <string name="archive_load_error">Nepavyko įkelti archyvo</string>
+
+    <string name="blocked_title">Užblokuoti numeriai</string>
+    <string name="blocked_empty_title">Nėra užblokuotų numerių</string>
+    <string name="blocked_empty_subtitle">Pranešimai iš užblokuotų numerių yra paslėpti ir jums nepraneša</string>
+    <string name="blocked_unblock">Atblokuoti</string>
+    <string name="blocked_load_error">Nepavyko įkelti užblokuotų numerių</string>
+
+    <string name="settings_title">Nustatymai</string>
+    <string name="settings_section_appearance">Išvaizda</string>
+    <string name="settings_theme_title">tema</string>
+    <string name="settings_theme_system">Sistema</string>
+    <string name="settings_theme_light">Šviesa</string>
+    <string name="settings_theme_dark">Tamsus</string>
+    <string name="settings_dynamic_color_title">Dinaminės spalvos</string>
+    <string name="settings_dynamic_color_summary">Naudokite ekrano fono spalvas 12 ir naujesnėse versijose „Android“.</string>
+    <string name="settings_language">Kalba</string>
+    <string name="settings_language_system">Sistemos kalba</string>
+    <string name="language_search_empty">Nerasta „%1$s“ kalbų</string>
+    <string name="settings_section_notifications">Pranešimai</string>
+    <string name="settings_notifications_title">Pranešimai apie gaunamus pranešimus</string>
+    <string name="settings_notifications_summary">Rodyti pranešimus ir greitą atsakymą į naujas SMS</string>
+    <string name="settings_notification_channel">Sistemos pranešimų nustatymai</string>
+    <string name="settings_notification_channel_summary">Garsas, vibracija ir netrukdymo režimas</string>
+    <string name="settings_section_default_sim">Numatytoji SIM kortelė</string>
+    <string name="settings_default_sim_system">Numatytasis sistemos</string>
+    <string name="settings_section_widgets">Pagrindinis ekranas</string>
+    <string name="settings_add_widget_title">Pridėti valdiklį</string>
+    <string name="settings_add_widget_summary">Naujausi pokalbiai pagrindiniame ekrane</string>
+    <string name="settings_section_about">Apie</string>
+    <string name="settings_version">%1$s versija</string>
+    <string name="settings_about_privacy">Pranešimai skaitomi ir saugomi tik šiame įrenginyje. Programa nieko nesiunčia į tinklą.</string>
+
+    <string name="notification_action_reply">Atsakyti</string>
+    <string name="notification_action_mark_read">Pažymėti kaip skaitytą</string>
+    <string name="notification_reply_label">Pranešimas</string>
+    <string name="notification_you">Jūs</string>
+
+    <string name="widget_title">Žinutės</string>
+    <string name="widget_empty">Pranešimų dar nėra</string>
+    <string name="widget_no_permission">Nėra prieigos prie pranešimų</string>
+    <string name="widget_no_permission_hint">Atidarykite programą ir suteikite prieigą</string>
+    <string name="widget_description">Naujausi pokalbiai pagrindiniame ekrane</string>
+    <string name="shortcut_new_message">Nauja žinutė</string>
+    <string name="shortcut_archive">Archyvas</string>
+    <string name="shortcut_chat_long">Kalbėkitės su %1$s</string>
+</resources>

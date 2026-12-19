@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Юӧръяс</string>
+
+    <string name="search_label">Корсьны</string>
+    <string name="action_clear_search">Яснӧй корсьӧм .</string>
+    <string name="action_close_search">Пыртны корсьысьӧм .</string>
+    <string name="action_more">Унджык действие .</string>
+    <string name="a11y_expanded">Паськӧдӧм</string>
+    <string name="a11y_collapsed">Коллапс</string>
+    <string name="a11y_loading_messages">Юӧръяс лэдзӧм .</string>
+    <string name="conversations_empty_title">Юӧръяс абу на .</string>
+    <string name="conversations_empty_subtitle">Воысь СМС-яс лоасны татчӧ .</string>
+    <string name="conversations_search_empty">Нинӧм абу аддзылӧма “%1$s” вылӧ.</string>
+    <string name="conversations_load_error">Эз вермы лэдзны юӧръяс .</string>
+    <string name="conversation_unknown">Тӧдтӧм номер .</string>
+    <string name="conversation_unread_a11y">Лыддьытӧм: %1$d .</string>
+    <string name="conversation_select_prompt">Бӧрйы сёрни .</string>
+    <string name="retry">Перепробуйте</string>
+
+    <string name="permission_rationale">Медым лыддьыны да ыстыны юӧръяс, позяс пырны СМС-яс, контактӧвӧй йитӧдъяс, телефон да юӧртанторъяс .</string>
+    <string name="permission_allow">Лэдзны</string>
+    <string name="permission_open_settings">Восьтыны настройкаяс .</string>
+
+    <string name="default_sms_banner_title">Абу умолчание серти СМС-приложение .</string>
+    <string name="default_sms_banner_action">Установитны кыдзи умолчание .</string>
+
+    <string name="chat_back">Бӧр</string>
+    <string name="chat_empty">Юӧръяс абу на .</string>
+    <string name="chat_new_hint">Гижны медводдза юӧр .</string>
+    <string name="chat_input_placeholder">Юӧр</string>
+    <string name="chat_send">Мӧдӧдны</string>
+    <string name="chat_mms_placeholder">СМИ юӧр (ММС) .</string>
+    <string name="chat_status_sending">Ыстöм</string>
+    <string name="chat_status_sent">Ыстіс</string>
+    <string name="chat_status_delivered">Вайӧм</string>
+    <string name="chat_status_not_delivered">Не доставляется</string>
+    <string name="chat_status_failed">Абу ыстöма .</string>
+    <string name="chat_sim_choose_title">Ыстӧй .</string>
+    <string name="chat_sim_default">СИМ-карта умолчание серти</string>
+    <string name="chat_sim_default_with">СИМ-карта умолчание серти (%1$s)</string>
+    <string name="chat_sim_fallback">СИМ-карта %1$d</string>
+    <string name="chat_send_failed_not_default">Лӧсьӧдӧй «Сообщения» умолчание серти СМС-приложениеӧн, медым ыстыны .</string>
+    <string name="chat_send_failed_permission">Сетны позянлун СМС-ӧн пырны юӧръяс ыстыны .</string>
+    <string name="chat_send_failed_generic">Эз вермы ыстыны юӧрсӧ .</string>
+    <string name="chat_load_error">Эз вермы лэдзны юӧръяс .</string>
+
+    <string name="new_message_title">Выль юӧр .</string>
+    <string name="new_message_phone_label">Телефон номер .</string>
+    <string name="new_message_start">Гижны</string>
+    <string name="cancel">Киритӧм</string>
+
+    <string name="notification_channel_messages">Юӧръяс</string>
+    <string name="notification_channel_description">Воӧм СМС .</string>
+
+    <string name="date_today">Талун</string>
+    <string name="date_yesterday">Тӧрыт</string>
+
+    <string name="delete">Киритны</string>
+    <string name="chat_message_menu_copy">Копируйтны</string>
+    <string name="chat_message_menu_delete">Киритны</string>
+    <string name="chat_delete_message_title">Удалитны юӧр?</string>
+    <string name="chat_delete_message_text">Юӧрсӧ бырӧдасны помтӧг.</string>
+    <string name="chat_delete_failed">Эз вермы бырӧдны юӧрсӧ .</string>
+    <string name="chat_copied">Копируйтӧма</string>
+    <string name="chat_retry_action">Перепробуйте ыстыны .</string>
+    <string name="chat_action_call">Чукӧстӧм</string>
+    <string name="chat_action_contact">Восьса контакт .</string>
+    <string name="chat_action_add_contact">Содты контактӧ .</string>
+
+    <string name="conversations_menu_delete">Удалитны сёрни</string>
+    <string name="conversations_delete_title">Удалитны сёрни?</string>
+    <string name="conversations_delete_text">Став юӧрыс %1$s-ӧн бырӧдӧма помтӧг.</string>
+    <string name="conversations_deleted">Сёрни бырӧдӧма .</string>
+    <string name="conversations_delete_failed">Эз вермы бырӧдны сёрнисӧ .</string>
+    <string name="conversations_action_settings">Настройкаяс</string>
+    <string name="conversations_menu_archive">Архив</string>
+    <string name="conversations_menu_unarchive">Архивысь лэдзӧм</string>
+    <string name="conversations_menu_block">Блок номер 1 .</string>
+    <string name="conversations_block_title">Блок номер?</string>
+    <string name="conversations_block_text">%1$s-ысь юӧръяс лоасны дзебӧмаӧсь да тіянлы оз ковны юӧртанторъяс.</string>
+    <string name="conversations_block_confirm">Блок</string>
+    <string name="conversations_archived">Сёрни архивируйтӧма .</string>
+    <string name="conversations_blocked">Номер блокируйтӧма .</string>
+
+    <string name="archive_title">Архив</string>
+    <string name="archive_empty_title">Архивын абу .</string>
+    <string name="archive_empty_subtitle">Сёрнияс, кодъясӧс ті архивируйтанныд, петасны татчӧ .</string>
+    <string name="archive_load_error">Архивсӧ эз вермы лэдзны .</string>
+
+    <string name="blocked_title">Блокируйтӧм номеръяс .</string>
+    <string name="blocked_empty_title">Некутшӧм блокируйтӧм номеръяс .</string>
+    <string name="blocked_empty_subtitle">Блокируйтӧм номеръясысь юӧръяс дзебсьӧмаӧсь да оз юӧртны тіянлы .</string>
+    <string name="blocked_unblock">Разблокируйтны .</string>
+    <string name="blocked_load_error">Эз вермы лэдзны блокируйтӧм номеръяс .</string>
+
+    <string name="settings_title">Настройкаяс</string>
+    <string name="settings_section_appearance">Мыгӧр</string>
+    <string name="settings_theme_title">Тема</string>
+    <string name="settings_theme_system">Система</string>
+    <string name="settings_theme_light">Югыд</string>
+    <string name="settings_theme_dark">Пемыд</string>
+    <string name="settings_dynamic_color_title">Динамика рӧмъяс .</string>
+    <string name="settings_dynamic_color_summary">Обой рӧмъясӧн вӧдитчӧй Android 12 да выльджык версияяс вылын .</string>
+    <string name="settings_language">Кыв</string>
+    <string name="settings_language_system">Система кыв .</string>
+    <string name="language_search_empty">«%1$s» вылӧ кывъяс абу аддзӧмаӧсь.</string>
+    <string name="settings_section_notifications">Уведомлениеяс</string>
+    <string name="settings_notifications_title">Воӧм юӧр йылысь юӧртанторъяс .</string>
+    <string name="settings_notifications_summary">Петкӧдлы юӧртанторъяс да ӧдйӧ вочавидз выль СМС вылӧ .</string>
+    <string name="settings_notification_channel">Система юӧртан тэчасъяс .</string>
+    <string name="settings_notification_channel_summary">Звук, вибрация да Не мешайт .</string>
+    <string name="settings_section_default_sim">СИМ-карта умолчание серти</string>
+    <string name="settings_default_sim_system">Система умолчание</string>
+    <string name="settings_section_widgets">Гортса экран .</string>
+    <string name="settings_add_widget_title">Содты виджет .</string>
+    <string name="settings_add_widget_summary">Бӧръя кадся сёрнияс гортса экран вылын .</string>
+    <string name="settings_section_about">Йылысь</string>
+    <string name="settings_version">Версия %1$s .</string>
+    <string name="settings_about_privacy">Юӧръяссӧ лыддьӧны да видзӧны сӧмын тайӧ устройство вылын. Приложениеыс нинӧм оз ысты сетьӧ.</string>
+
+    <string name="notification_action_reply">Вочакыв</string>
+    <string name="notification_action_mark_read">Марк кыдз лыддьӧм .</string>
+    <string name="notification_reply_label">Юӧр</string>
+    <string name="notification_you">Тэ</string>
+
+    <string name="widget_title">Юӧръяс</string>
+    <string name="widget_empty">Юӧръяс абу на .</string>
+    <string name="widget_no_permission">Юӧръяс дорӧ воӧдчӧм абу .</string>
+    <string name="widget_no_permission_hint">Восьтӧй приложение да лэдзӧй пырны .</string>
+    <string name="widget_description">Бӧръя кадся сёрнияс гортса экран вылын .</string>
+    <string name="shortcut_new_message">Выль юӧр .</string>
+    <string name="shortcut_archive">Архив</string>
+    <string name="shortcut_chat_long">Чат %1$s дорӧ .</string>
+</resources>

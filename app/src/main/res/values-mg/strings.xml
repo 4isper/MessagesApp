@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Hafatra</string>
+
+    <string name="search_label">karohy</string>
+    <string name="action_clear_search">Fafao ny fikarohana</string>
+    <string name="action_close_search">Akatona ny fikarohana</string>
+    <string name="action_more">Hetsika bebe kokoa</string>
+    <string name="a11y_expanded">nitarina</string>
+    <string name="a11y_collapsed">nirodana</string>
+    <string name="a11y_loading_messages">Loading hafatra</string>
+    <string name="conversations_empty_title">Tsy mbola misy hafatra</string>
+    <string name="conversations_empty_subtitle">Hiseho eto ny SMS miditra</string>
+    <string name="conversations_search_empty">Tsy misy hita ho an\'ny \"%1$s\"</string>
+    <string name="conversations_load_error">Tsy afaka nampiditra hafatra</string>
+    <string name="conversation_unknown">laharana tsy fantatra</string>
+    <string name="conversation_unread_a11y">Tsy novakiana: %1$d</string>
+    <string name="conversation_select_prompt">Mifidiana resaka</string>
+    <string name="retry">Hanandrana indray</string>
+
+    <string name="permission_rationale">Raha hamaky sy handefa hafatra, avelao ny fidirana amin\'ny SMS, ny fifandraisana, ny finday ary ny fampahafantarana</string>
+    <string name="permission_allow">Avelao</string>
+    <string name="permission_open_settings">Sokafy ny fanovana</string>
+
+    <string name="default_sms_banner_title">Tsy ny fampiharana SMS default</string>
+    <string name="default_sms_banner_action">Ataovy ho default</string>
+
+    <string name="chat_back">indray</string>
+    <string name="chat_empty">Tsy mbola misy hafatra</string>
+    <string name="chat_new_hint">Soraty ny hafatra voalohany</string>
+    <string name="chat_input_placeholder">hAFATRA</string>
+    <string name="chat_send">Alefaso</string>
+    <string name="chat_mms_placeholder">Hafatra media (MMS)</string>
+    <string name="chat_status_sending">fandefasana</string>
+    <string name="chat_status_sent">Nalefa</string>
+    <string name="chat_status_delivered">Nafahana</string>
+    <string name="chat_status_not_delivered">Tsy naterina</string>
+    <string name="chat_status_failed">Tsy nalefa</string>
+    <string name="chat_sim_choose_title">Alefaso avy amin\'ny</string>
+    <string name="chat_sim_default">SIM Default</string>
+    <string name="chat_sim_default_with">SIM Default (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Ataovy ny Messages ho fampiharana SMS default halefa</string>
+    <string name="chat_send_failed_permission">Avelao hiditra SMS handefa hafatra</string>
+    <string name="chat_send_failed_generic">Tsy afaka nandefa ny hafatra</string>
+    <string name="chat_load_error">Tsy afaka nampiditra hafatra</string>
+
+    <string name="new_message_title">Hafatra vaovao</string>
+    <string name="new_message_phone_label">Nomeraon-telefaona</string>
+    <string name="new_message_start">soraty</string>
+    <string name="cancel">hanafoana</string>
+
+    <string name="notification_channel_messages">Hafatra</string>
+    <string name="notification_channel_description">SMS miditra</string>
+
+    <string name="date_today">ankehitriny</string>
+    <string name="date_yesterday">Omaly</string>
+
+    <string name="delete">Mamafa</string>
+    <string name="chat_message_menu_copy">dika mitovy</string>
+    <string name="chat_message_menu_delete">Mamafa</string>
+    <string name="chat_delete_message_title">Fafao ny hafatra?</string>
+    <string name="chat_delete_message_text">Ho voafafa mandrakizay ny hafatra.</string>
+    <string name="chat_delete_failed">Tsy voafafa ilay hafatra</string>
+    <string name="chat_copied">dika</string>
+    <string name="chat_retry_action">Andramo indray ny fandefasana</string>
+    <string name="chat_action_call">ANTSO</string>
+    <string name="chat_action_contact">Sokafy ny fifandraisana</string>
+    <string name="chat_action_add_contact">Ampio amin\'ny fifandraisana</string>
+
+    <string name="conversations_menu_delete">Fafao ny resaka</string>
+    <string name="conversations_delete_title">Fafao ny resaka?</string>
+    <string name="conversations_delete_text">Ny hafatra rehetra misy %1$s dia ho voafafa mandrakizay.</string>
+    <string name="conversations_deleted">Voafafa ny resaka</string>
+    <string name="conversations_delete_failed">Tsy voafafa ny resaka</string>
+    <string name="conversations_action_settings">Fikirana</string>
+    <string name="conversations_menu_archive">tahiry</string>
+    <string name="conversations_menu_unarchive">Unarchive</string>
+    <string name="conversations_menu_block">Laharana sakana</string>
+    <string name="conversations_block_title">Laharana sakana?</string>
+    <string name="conversations_block_text">Hafenina ny hafatra avy amin\'ny %1$s ary tsy hahazo fampandrenesana ianao.</string>
+    <string name="conversations_block_confirm">andian-tsoratra</string>
+    <string name="conversations_archived">Resadresaka voatahiry</string>
+    <string name="conversations_blocked">Nosakanana ny isa</string>
+
+    <string name="archive_title">tahiry</string>
+    <string name="archive_empty_title">Foana ny arsiva</string>
+    <string name="archive_empty_subtitle">Hiseho eto ny resaka ataonao tahiry</string>
+    <string name="archive_load_error">Tsy afaka nampiditra ny arisiva</string>
+
+    <string name="blocked_title">Laharana voasakana</string>
+    <string name="blocked_empty_title">Tsy misy isa voasakana</string>
+    <string name="blocked_empty_subtitle">Ny hafatra avy amin\'ny laharana voasakana dia miafina ary tsy mampandre anao</string>
+    <string name="blocked_unblock">Mamaha</string>
+    <string name="blocked_load_error">Tsy afaka mampiditra isa voasakana</string>
+
+    <string name="settings_title">Fikirana</string>
+    <string name="settings_section_appearance">Bika Aman \'endrika</string>
+    <string name="settings_theme_title">FOTO-KEVITRA</string>
+    <string name="settings_theme_system">RAFITRA</string>
+    <string name="settings_theme_light">fahazavana</string>
+    <string name="settings_theme_dark">Maizina</string>
+    <string name="settings_dynamic_color_title">loko mavitrika</string>
+    <string name="settings_dynamic_color_summary">Ampiasao ny loko wallpaper amin\'ny Android 12 sy ny vaovao</string>
+    <string name="settings_language">Fiteny</string>
+    <string name="settings_language_system">Fiteny rafitra</string>
+    <string name="language_search_empty">Tsy misy fiteny hita ho an\'ny \"%1$s\"</string>
+    <string name="settings_section_notifications">fampahatsiahivana</string>
+    <string name="settings_notifications_title">Fampandrenesana hafatra tonga</string>
+    <string name="settings_notifications_summary">Asehoy ny fampandrenesana ary valio haingana ny SMS vaovao</string>
+    <string name="settings_notification_channel">Fikirana fampahafantarana ny rafitra</string>
+    <string name="settings_notification_channel_summary">Feo, hovitrovitra ary Aza manelingelina</string>
+    <string name="settings_section_default_sim">SIM Default</string>
+    <string name="settings_default_sim_system">System default</string>
+    <string name="settings_section_widgets">Efitrano fandraisam-bahiny</string>
+    <string name="settings_add_widget_title">Ampio widget</string>
+    <string name="settings_add_widget_summary">Resadresaka vao haingana teo amin\'ny efijery</string>
+    <string name="settings_section_about">About</string>
+    <string name="settings_version">Version %1$s</string>
+    <string name="settings_about_privacy">Vakina sy tehirizina amin\'ity fitaovana ity ihany ny hafatra. Tsy mandefa na inona na inona amin\'ny tambajotra ny fampiharana.</string>
+
+    <string name="notification_action_reply">navalin\'i</string>
+    <string name="notification_action_mark_read">Mariho ho voavaky</string>
+    <string name="notification_reply_label">hAFATRA</string>
+    <string name="notification_you">ianao</string>
+
+    <string name="widget_title">Hafatra</string>
+    <string name="widget_empty">Tsy mbola misy hafatra</string>
+    <string name="widget_no_permission">Tsy misy fidirana amin\'ny hafatra</string>
+    <string name="widget_no_permission_hint">Sokafy ny fampiharana ary avelao ny fidirana</string>
+    <string name="widget_description">Resadresaka vao haingana teo amin\'ny efijery</string>
+    <string name="shortcut_new_message">Hafatra vaovao</string>
+    <string name="shortcut_archive">tahiry</string>
+    <string name="shortcut_chat_long">Miresaka amin\'ny %1$s</string>
+</resources>

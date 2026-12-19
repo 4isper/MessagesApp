@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Cakuat</string>
+
+    <string name="search_label">Kawl</string>
+    <string name="action_clear_search">Kawlnak thianh</string>
+    <string name="action_close_search">Kawlnak kha khar</string>
+    <string name="action_more">Cawlcanghnak tam deuh</string>
+    <string name="a11y_expanded">Kauh</string>
+    <string name="a11y_collapsed">A rawk</string>
+    <string name="a11y_loading_messages">Cakuat pawl luhternak</string>
+    <string name="conversations_empty_title">Message a um rih lo</string>
+    <string name="conversations_empty_subtitle">A rami SMS cu hika ah a lang lai</string>
+    <string name="conversations_search_empty">“%1$s” caah zeihmanh hmuh a si lo</string>
+    <string name="conversations_load_error">Cakuat pawl a luhter kho lo</string>
+    <string name="conversation_unknown">Theih lomi nambar</string>
+    <string name="conversation_unread_a11y">Rel rih lomi: %1$d</string>
+    <string name="conversation_select_prompt">Biaruahnak pakhat thim</string>
+    <string name="retry">I zuam tthan</string>
+
+    <string name="permission_rationale">Cakuat rel le kuat awkah, SMS, pehtlaihnak, phone le theihternak hna luh khawhnak nawl pe</string>
+    <string name="permission_allow">Onh</string>
+    <string name="permission_open_settings">Settings kha on</string>
+
+    <string name="default_sms_banner_title">A hman tawnmi SMS app a si lo</string>
+    <string name="default_sms_banner_action">A hlankan in chiah</string>
+
+    <string name="chat_back">Kir</string>
+    <string name="chat_empty">Message a um rih lo</string>
+    <string name="chat_new_hint">A hmasa bik thawngthanhnak kha tial</string>
+    <string name="chat_input_placeholder">Cakuat</string>
+    <string name="chat_send">Kuat</string>
+    <string name="chat_mms_placeholder">Media thawngthanhnak (MMS)</string>
+    <string name="chat_status_sending">Kuat</string>
+    <string name="chat_status_sent">Kuat</string>
+    <string name="chat_status_delivered">Pekchanh</string>
+    <string name="chat_status_not_delivered">kuat a si lo</string>
+    <string name="chat_status_failed">Kuat a si lo</string>
+    <string name="chat_sim_choose_title">in kuat</string>
+    <string name="chat_sim_default">A hmanmi SIM</string>
+    <string name="chat_sim_default_with">A hmanmi SIM (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Messages kha kuat dingmi SMS app ah ser</string>
+    <string name="chat_send_failed_permission">Cakuat kuatnak caah SMS hmannak nawl pe</string>
+    <string name="chat_send_failed_generic">Cakuat kuat khawh a si lo</string>
+    <string name="chat_load_error">Cakuat pawl a luhter kho lo</string>
+
+    <string name="new_message_title">Cakuat thar</string>
+    <string name="new_message_phone_label">Phone nambar</string>
+    <string name="new_message_start">Tial</string>
+    <string name="cancel">Letthan</string>
+
+    <string name="notification_channel_messages">Cakuat</string>
+    <string name="notification_channel_description">A lutmi SMS</string>
+
+    <string name="date_today">Nihin</string>
+    <string name="date_yesterday">Nizaan</string>
+
+    <string name="delete">Hlonh</string>
+    <string name="chat_message_menu_copy">Copy</string>
+    <string name="chat_message_menu_delete">Hlonh</string>
+    <string name="chat_delete_message_title">Cakuat hloh?</string>
+    <string name="chat_delete_message_text">Cakuat cu zungzal in hloh a si lai.</string>
+    <string name="chat_delete_failed">Cakuat cu hloh khawh a si lo</string>
+    <string name="chat_copied">Copy tuahmi</string>
+    <string name="chat_retry_action">kuat tthan i zuam</string>
+    <string name="chat_action_call">Chawnhnak</string>
+    <string name="chat_action_contact">Pehtlaihnak on</string>
+    <string name="chat_action_add_contact">Pehtlaihnak ah chap</string>
+
+    <string name="conversations_menu_delete">Biaruahnak kha hloh</string>
+    <string name="conversations_delete_title">Biaruahnak hloh?</string>
+    <string name="conversations_delete_text">%1$s a ngeimi cakuat vialte cu zungzal in hloh dih an si lai.</string>
+    <string name="conversations_deleted">Biaruahnak cu hloh a si cang</string>
+    <string name="conversations_delete_failed">Biaruahnak cu hloh khawh a si lo</string>
+    <string name="conversations_action_settings">Settings</string>
+    <string name="conversations_menu_archive">Catialmi chiahnak</string>
+    <string name="conversations_menu_unarchive">Thil chiahnak kha hloh</string>
+    <string name="conversations_menu_block">Block nambar</string>
+    <string name="conversations_block_title">Block nambar?</string>
+    <string name="conversations_block_text">%1$s in cakuat pawl cu thuh an si lai i thawngthanhnak na hmu lai lo.</string>
+    <string name="conversations_block_confirm">Dawnhkhaan</string>
+    <string name="conversations_archived">Biaruahnak cu chiah a si</string>
+    <string name="conversations_blocked">Nambar kham a si</string>
+
+    <string name="archive_title">Catialmi chiahnak</string>
+    <string name="archive_empty_title">Cauk chiahnak cu a lawng</string>
+    <string name="archive_empty_subtitle">Na chiahmi biaruahnak hna cu hika ah an lang lai</string>
+    <string name="archive_load_error">Cauk chiahnak kha a luhter kho lo</string>
+
+    <string name="blocked_title">Khenhmi nambar</string>
+    <string name="blocked_empty_title">Khenmi nambar a um lo</string>
+    <string name="blocked_empty_subtitle">Block tuahmi nambar hna in cakuat pawl cu an thuh i an in theihter lo</string>
+    <string name="blocked_unblock">Onblock</string>
+    <string name="blocked_load_error">A khammi nambar pawl kha a luhter kho hna lo</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_appearance">Muisam umtuning</string>
+    <string name="settings_theme_title">A biatlangpi</string>
+    <string name="settings_theme_system">Ningcang</string>
+    <string name="settings_theme_light">Meiceu</string>
+    <string name="settings_theme_dark">A muimi</string>
+    <string name="settings_dynamic_color_title">Aa thleng lengmangmi rong</string>
+    <string name="settings_dynamic_color_summary">Android 12 le a thar deuhmi ah hmanthlak rong pawl kha hmang</string>
+    <string name="settings_language">Holh</string>
+    <string name="settings_language_system">System holh</string>
+    <string name="language_search_empty">“%1$s” caah holh pakhat hmanh hmuh a si lo</string>
+    <string name="settings_section_notifications">Theihternak</string>
+    <string name="settings_notifications_title">A lutmi cakuat theihternak</string>
+    <string name="settings_notifications_summary">SMS thar caah theihternak le rang tein lehnak langhter</string>
+    <string name="settings_notification_channel">System theihternak settings</string>
+    <string name="settings_notification_channel_summary">Aw, hninhnak le hnahnawhnak pe hlah</string>
+    <string name="settings_section_default_sim">A hmanmi SIM</string>
+    <string name="settings_default_sim_system">System hmanmi</string>
+    <string name="settings_section_widgets">Home screen</string>
+    <string name="settings_add_widget_title">Widget chap</string>
+    <string name="settings_add_widget_summary">Home screen cung i naite biaruahnak hna</string>
+    <string name="settings_section_about">Deng</string>
+    <string name="settings_version">Version %1$s</string>
+    <string name="settings_about_privacy">Cakuat cu hi thilri lawng ah rel le chiah a si. App nih network ah zeihmanh a kuat lo.</string>
+
+    <string name="notification_action_reply">Lehnak</string>
+    <string name="notification_action_mark_read">Relmi bantukin hmelchunh</string>
+    <string name="notification_reply_label">Cakuat</string>
+    <string name="notification_you">Nangmah</string>
+
+    <string name="widget_title">Cakuat</string>
+    <string name="widget_empty">Message a um rih lo</string>
+    <string name="widget_no_permission">Cakuat luh khawhnak a um lo</string>
+    <string name="widget_no_permission_hint">App kha on law luh khawhnak nawl pe</string>
+    <string name="widget_description">Home screen cung i naite biaruahnak hna</string>
+    <string name="shortcut_new_message">Cakuat thar</string>
+    <string name="shortcut_archive">Catialmi chiahnak</string>
+    <string name="shortcut_chat_long">%1$s he bia i ruah</string>
+</resources>

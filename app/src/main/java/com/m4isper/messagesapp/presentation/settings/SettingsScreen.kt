@@ -16,6 +16,7 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.ColorLens
+import androidx.compose.material.icons.filled.Language
 import androidx.compose.material.icons.filled.Notifications
 import androidx.compose.material.icons.filled.Palette
 import androidx.compose.material.icons.filled.SimCard
@@ -74,6 +75,7 @@ fun SettingsScreen(
     onBack: () -> Unit,
     showBackButton: Boolean,
     modifier: Modifier = Modifier,
+    onLanguageClicked: () -> Unit = {},
     viewModel: SettingsViewModel = metroViewModel(),
 ) {
     val context = LocalContext.current
@@ -145,6 +147,18 @@ fun SettingsScreen(
                             testTag = "dynamic_color_switch",
                         )
                     }
+                    SettingsChoiceRow(
+                        icon = Icons.Filled.Language,
+                        title = stringResource(R.string.settings_language),
+                        value =
+                            if (settings.appLanguage.isEmpty()) {
+                                stringResource(R.string.settings_language_system)
+                            } else {
+                                languageNativeName(settings.appLanguage)
+                            },
+                        onClick = onLanguageClicked,
+                        testTag = "settings_language",
+                    )
                 }
                 SettingsSection(title = stringResource(R.string.settings_section_notifications)) {
                     SettingsSwitch(

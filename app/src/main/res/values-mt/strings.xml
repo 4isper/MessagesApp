@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Messaġġi</string>
+
+    <string name="search_label">Fittex</string>
+    <string name="action_clear_search">Tiftix ċar</string>
+    <string name="action_close_search">Agħlaq it-tfittxija</string>
+    <string name="action_more">Aktar azzjonijiet</string>
+    <string name="a11y_expanded">Estiża</string>
+    <string name="a11y_collapsed">Iġġarrab</string>
+    <string name="a11y_loading_messages">Messaġġi tat-tagħbija</string>
+    <string name="conversations_empty_title">Għadu l-ebda messaġġ</string>
+    <string name="conversations_empty_subtitle">L-SMS deħlin se jidhru hawn</string>
+    <string name="conversations_search_empty">Ma nstab xejn għal “%1$s”</string>
+    <string name="conversations_load_error">Ma setgħetx tagħbija messaġġi</string>
+    <string name="conversation_unknown">Numru mhux magħruf</string>
+    <string name="conversation_unread_a11y">Mhux moqrija: %1$d</string>
+    <string name="conversation_select_prompt">Agħżel konverżazzjoni</string>
+    <string name="retry">Ipprova mill-ġdid</string>
+
+    <string name="permission_rationale">Biex taqra u tibgħat messaġġi, ħalli aċċess għal SMS, kuntatti, telefon u notifiki</string>
+    <string name="permission_allow">Ħalli</string>
+    <string name="permission_open_settings">Iftaħ is-settings</string>
+
+    <string name="default_sms_banner_title">Mhux l-app SMS default</string>
+    <string name="default_sms_banner_action">Issettja bħala default</string>
+
+    <string name="chat_back">Lura</string>
+    <string name="chat_empty">Għadu l-ebda messaġġ</string>
+    <string name="chat_new_hint">Ikteb l-ewwel messaġġ</string>
+    <string name="chat_input_placeholder">Messaġġ</string>
+    <string name="chat_send">Ibgħat</string>
+    <string name="chat_mms_placeholder">Messaġġ tal-midja (MMS)</string>
+    <string name="chat_status_sending">Tibgħat</string>
+    <string name="chat_status_sent">Mibgħuta</string>
+    <string name="chat_status_delivered">Mogħtija</string>
+    <string name="chat_status_not_delivered">Mhux ikkunsinnat</string>
+    <string name="chat_status_failed">Mhux mibgħuta</string>
+    <string name="chat_sim_choose_title">Ibgħat minn</string>
+    <string name="chat_sim_default">SIM default</string>
+    <string name="chat_sim_default_with">SIM default (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Agħmel Messaġġi l-app SMS default li tibgħat</string>
+    <string name="chat_send_failed_permission">Ħalli aċċess SMS biex tibgħat messaġġi</string>
+    <string name="chat_send_failed_generic">Ma setgħetx tibgħat il-messaġġ</string>
+    <string name="chat_load_error">Ma setgħetx tagħbija messaġġi</string>
+
+    <string name="new_message_title">Messaġġ ġdid</string>
+    <string name="new_message_phone_label">Numru tat-telefon</string>
+    <string name="new_message_start">Ikteb</string>
+    <string name="cancel">Ikkanċella</string>
+
+    <string name="notification_channel_messages">Messaġġi</string>
+    <string name="notification_channel_description">SMS deħlin</string>
+
+    <string name="date_today">Illum</string>
+    <string name="date_yesterday">Ilbieraħ</string>
+
+    <string name="delete">Ħassar</string>
+    <string name="chat_message_menu_copy">Kopja</string>
+    <string name="chat_message_menu_delete">Ħassar</string>
+    <string name="chat_delete_message_title">Ħassar il-messaġġ?</string>
+    <string name="chat_delete_message_text">Il-messaġġ se jitħassar b\'mod permanenti.</string>
+    <string name="chat_delete_failed">Ma setax iħassar il-messaġġ</string>
+    <string name="chat_copied">Ikkopjati</string>
+    <string name="chat_retry_action">Erġa\' pprova ibgħat</string>
+    <string name="chat_action_call">Ċempel</string>
+    <string name="chat_action_contact">Kuntatt miftuħ</string>
+    <string name="chat_action_add_contact">Żid mal-kuntatti</string>
+
+    <string name="conversations_menu_delete">Ħassar konverżazzjoni</string>
+    <string name="conversations_delete_title">Tħassar il-konversazzjoni?</string>
+    <string name="conversations_delete_text">Il-messaġġi kollha b\'%1$s se jitħassru b\'mod permanenti.</string>
+    <string name="conversations_deleted">Konversazzjoni mħassra</string>
+    <string name="conversations_delete_failed">Ma setgħetx tħassar il-konversazzjoni</string>
+    <string name="conversations_action_settings">Settings</string>
+    <string name="conversations_menu_archive">Arkivju</string>
+    <string name="conversations_menu_unarchive">Unarchive</string>
+    <string name="conversations_menu_block">Numru tal-blokk</string>
+    <string name="conversations_block_title">Numru tal-blokk?</string>
+    <string name="conversations_block_text">Il-messaġġi minn %1$s se jkunu moħbija u int mhux se tirċievi notifiki.</string>
+    <string name="conversations_block_confirm">Blokk</string>
+    <string name="conversations_archived">Konversazzjoni arkivjata</string>
+    <string name="conversations_blocked">Numru imblukkat</string>
+
+    <string name="archive_title">Arkivju</string>
+    <string name="archive_empty_title">L-arkivju huwa vojt</string>
+    <string name="archive_empty_subtitle">Il-konversazzjonijiet li tarkivja se jidhru hawn</string>
+    <string name="archive_load_error">Ma setgħetx tagħbija l-arkivju</string>
+
+    <string name="blocked_title">Numri imblukkati</string>
+    <string name="blocked_empty_title">Ebda numri mblukkati</string>
+    <string name="blocked_empty_subtitle">Messaġġi minn numri mblukkati huma moħbija u ma jinnotifikawkx</string>
+    <string name="blocked_unblock">Sblokka</string>
+    <string name="blocked_load_error">Ma setgħetx tagħbija numri imblukkati</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_appearance">Dehra</string>
+    <string name="settings_theme_title">Tema</string>
+    <string name="settings_theme_system">Sistema</string>
+    <string name="settings_theme_light">Dawl</string>
+    <string name="settings_theme_dark">Dlam</string>
+    <string name="settings_dynamic_color_title">Kuluri dinamiċi</string>
+    <string name="settings_dynamic_color_summary">Uża l-kuluri tal-wallpaper fuq Android 12 u aktar ġodda</string>
+    <string name="settings_language">Lingwa</string>
+    <string name="settings_language_system">Lingwa tas-sistema</string>
+    <string name="language_search_empty">Ma nstabet l-ebda lingwa għal “%1$s”</string>
+    <string name="settings_section_notifications">Notifiki</string>
+    <string name="settings_notifications_title">Notifiki ta\' messaġġi deħlin</string>
+    <string name="settings_notifications_summary">Uri notifiki u tweġiba mgħaġġla għal SMS ġdid</string>
+    <string name="settings_notification_channel">Is-settings tan-notifika tas-sistema</string>
+    <string name="settings_notification_channel_summary">Ħoss, vibrazzjoni u Tfixkilx</string>
+    <string name="settings_section_default_sim">SIM default</string>
+    <string name="settings_default_sim_system">Sistema default</string>
+    <string name="settings_section_widgets">Skrin tad-dar</string>
+    <string name="settings_add_widget_title">Żid widget</string>
+    <string name="settings_add_widget_summary">Konversazzjonijiet reċenti fuq l-iskrin tad-dar</string>
+    <string name="settings_section_about">Dwar</string>
+    <string name="settings_version">Verżjoni %1$s</string>
+    <string name="settings_about_privacy">Il-messaġġi jinqraw u jinħażnu biss fuq dan l-apparat. L-app ma tibgħat xejn lin-netwerk.</string>
+
+    <string name="notification_action_reply">Irrispondi</string>
+    <string name="notification_action_mark_read">Immarka kif moqri</string>
+    <string name="notification_reply_label">Messaġġ</string>
+    <string name="notification_you">Inti</string>
+
+    <string name="widget_title">Messaġġi</string>
+    <string name="widget_empty">Għadu l-ebda messaġġ</string>
+    <string name="widget_no_permission">Ebda aċċess għall-messaġġi</string>
+    <string name="widget_no_permission_hint">Iftaħ l-app u ħalli aċċess</string>
+    <string name="widget_description">Konversazzjonijiet reċenti fuq l-iskrin tad-dar</string>
+    <string name="shortcut_new_message">Messaġġ ġdid</string>
+    <string name="shortcut_archive">Arkivju</string>
+    <string name="shortcut_chat_long">Chat ma\' %1$s</string>
+</resources>

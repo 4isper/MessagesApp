@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Nkrasɛm ahorow</string>
+
+    <string name="search_label">Hwehwɛ</string>
+    <string name="action_clear_search">Hwehwɛ nhwehwɛmu a emu da hɔ</string>
+    <string name="action_close_search">To hwehwɛ mu</string>
+    <string name="action_more">Nneyɛe pii</string>
+    <string name="a11y_expanded">Wɔatrɛw mu</string>
+    <string name="a11y_collapsed">Wɔabubu</string>
+    <string name="a11y_loading_messages">Nkrasɛm a wɔde rehyɛ mu</string>
+    <string name="conversations_empty_title">Nkrasɛm biara nni hɔ de besi nnɛ</string>
+    <string name="conversations_empty_subtitle">SMS a ɛba no bɛda adi wɔ ha</string>
+    <string name="conversations_search_empty">Biribiara nni hɔ a wɔanhu wɔ “%1$s” ho.</string>
+    <string name="conversations_load_error">Entumi mfa nkrasɛm nhyɛ mu</string>
+    <string name="conversation_unknown">Nnɔmba a wonnim</string>
+    <string name="conversation_unread_a11y">Wɔnkenkanee: %1$d</string>
+    <string name="conversation_select_prompt">Paw nkɔmmɔbɔ bi</string>
+    <string name="retry">San bɔ mmɔden bio</string>
+
+    <string name="permission_rationale">Sɛ wopɛ sɛ wokenkan na wode nkra mena a, ma kwan ma wo kwan ma wokɔ SMS, nkitahodi ahorow, telefon ne amanneɛbɔ ahorow so</string>
+    <string name="permission_allow">Ma kwan</string>
+    <string name="permission_open_settings">Bue nhyehyɛe ahorow</string>
+
+    <string name="default_sms_banner_title">Ɛnyɛ SMS app a wɔahyɛ da ayɛ no</string>
+    <string name="default_sms_banner_action">Set sɛ default</string>
+
+    <string name="chat_back">Akyire</string>
+    <string name="chat_empty">Nkrasɛm biara nni hɔ de besi nnɛ</string>
+    <string name="chat_new_hint">Kyerɛw nkrasɛm a edi kan no</string>
+    <string name="chat_input_placeholder">Nkratoɔ</string>
+    <string name="chat_send">Mane</string>
+    <string name="chat_mms_placeholder">Nsɛm ho amanneɛbɔfo nkrasɛm (MMS) .</string>
+    <string name="chat_status_sending">Nneɛma a wɔde mena</string>
+    <string name="chat_status_sent">De kɔ</string>
+    <string name="chat_status_delivered">De kɔeɛ</string>
+    <string name="chat_status_not_delivered">Ɛnyɛ nea wɔde mae</string>
+    <string name="chat_status_failed">Wɔnsomaa no</string>
+    <string name="chat_sim_choose_title">Send fi</string>
+    <string name="chat_sim_default">SIM a wɔahyɛ da ayɛ</string>
+    <string name="chat_sim_default_with">SIM a wɔahyɛ da ayɛ (%1$s) .</string>
+    <string name="chat_sim_fallback">SIM %1$d na ɛwɔ hɔ</string>
+    <string name="chat_send_failed_not_default">Ma Messages nyɛ SMS app a wɔahyɛ da ayɛ a wode bɛmena</string>
+    <string name="chat_send_failed_permission">Ma kwan ma SMS kwan ma wɔmfa nkra nkɔma</string>
+    <string name="chat_send_failed_generic">Wantumi amfa nkra no ankɔ</string>
+    <string name="chat_load_error">Entumi mfa nkrasɛm nhyɛ mu</string>
+
+    <string name="new_message_title">Nkrasɛm foforo</string>
+    <string name="new_message_phone_label">Telefon nɔma</string>
+    <string name="new_message_start">Twerɛ</string>
+    <string name="cancel">Twam</string>
+
+    <string name="notification_channel_messages">Nkrasɛm ahorow</string>
+    <string name="notification_channel_description">SMS a ɛba</string>
+
+    <string name="date_today">Ɛnnɛ</string>
+    <string name="date_yesterday">Nnora</string>
+
+    <string name="delete">Pepa</string>
+    <string name="chat_message_menu_copy">Kɔpi</string>
+    <string name="chat_message_menu_delete">Pepa</string>
+    <string name="chat_delete_message_title">Popa nkrasɛm?</string>
+    <string name="chat_delete_message_text">Wɔbɛpopa nkrasɛm no koraa.</string>
+    <string name="chat_delete_failed">Entumi mpopa nkrasɛm no</string>
+    <string name="chat_copied">Wɔayɛ ho mfonini</string>
+    <string name="chat_retry_action">San bɔ mmɔden sɛ wode bɛmena</string>
+    <string name="chat_action_call">Frɛ</string>
+    <string name="chat_action_contact">Bue nkitahodi</string>
+    <string name="chat_action_add_contact">Fa ka nkitahodi ahorow ho</string>
+
+    <string name="conversations_menu_delete">Popa nkɔmmɔbɔ no</string>
+    <string name="conversations_delete_title">Popa nkɔmmɔbɔ?</string>
+    <string name="conversations_delete_text">Wɔbɛpopa nkra a ɛwɔ %1$s nyinaa daa.</string>
+    <string name="conversations_deleted">Nkɔmmɔbɔ a wɔapopa</string>
+    <string name="conversations_delete_failed">Antumi mpopa nkɔmmɔbɔ no</string>
+    <string name="conversations_action_settings">Nsiesiei a Wɔde Yɛ Adwuma</string>
+    <string name="conversations_menu_archive">Nsɛm dada</string>
+    <string name="conversations_menu_unarchive">Unarchive a wɔde sie</string>
+    <string name="conversations_menu_block">Block nɔma</string>
+    <string name="conversations_block_title">Block nɔma?</string>
+    <string name="conversations_block_text">Nkrasɛm a ɛfiri %1$s no bɛsie na worennya amanneɛbɔ.</string>
+    <string name="conversations_block_confirm">Si kwan</string>
+    <string name="conversations_archived">Nkɔmmɔbɔ a wɔakora so</string>
+    <string name="conversations_blocked">Nnɔmba a wɔasiw ano</string>
+
+    <string name="archive_title">Nsɛm dada</string>
+    <string name="archive_empty_title">Archive no mu da mpan</string>
+    <string name="archive_empty_subtitle">Nkɔmmɔbɔ a wode sie no bɛda adi wɔ ha</string>
+    <string name="archive_load_error">Entumi nhyɛ archive no mu</string>
+
+    <string name="blocked_title">Nnɔmba a wɔasiw ano</string>
+    <string name="blocked_empty_title">Nɔma biara nni hɔ a wɔasiw ano</string>
+    <string name="blocked_empty_subtitle">Wɔde nkrasɛm a efi nɔma a wɔasiw ano no asie na ɛmmɔ wo amanneɛ</string>
+    <string name="blocked_unblock">Unblock no fi mu</string>
+    <string name="blocked_load_error">Entumi mfa nɔma a wɔasiw ano no nhyɛ mu</string>
+
+    <string name="settings_title">Nsiesiei a Wɔde Yɛ Adwuma</string>
+    <string name="settings_section_appearance">Mmaeɛ</string>
+    <string name="settings_theme_title">Nsɛmpɔ</string>
+    <string name="settings_theme_system">Sestɛm</string>
+    <string name="settings_theme_light">Kanea</string>
+    <string name="settings_theme_dark">Sum</string>
+    <string name="settings_dynamic_color_title">Kɔla ahorow a ɛyɛ nnam</string>
+    <string name="settings_dynamic_color_summary">Fa wallpaper kɔla ahorow a ɛwɔ Android 12 ne nea ɛboro saa no di dwuma</string>
+    <string name="settings_language">Kasa</string>
+    <string name="settings_language_system">System kasa</string>
+    <string name="language_search_empty">Wɔanhu kasa biara mma “%1$s” .</string>
+    <string name="settings_section_notifications">Amanneɛbɔ ahorow</string>
+    <string name="settings_notifications_title">Nkrasɛm a ɛba no ho amanneɛbɔ</string>
+    <string name="settings_notifications_summary">Kyerɛ amanneɛbɔ ne mmuae ntɛm ma SMS foforo</string>
+    <string name="settings_notification_channel">System no amanneɛbɔ nhyehyɛe</string>
+    <string name="settings_notification_channel_summary">Nnyigyei, wosow ne Nhaw adwene</string>
+    <string name="settings_section_default_sim">SIM a wɔahyɛ da ayɛ</string>
+    <string name="settings_default_sim_system">System default</string>
+    <string name="settings_section_widgets">Home screen a ɛwɔ hɔ</string>
+    <string name="settings_add_widget_title">Fa widget ka ho</string>
+    <string name="settings_add_widget_summary">Nkɔmmɔbɔ ahorow a wɔabɔ nnansa yi wɔ home screen no so</string>
+    <string name="settings_section_about">Fa ho</string>
+    <string name="settings_version">Nkyerɛaseɛ %1$s</string>
+    <string name="settings_about_privacy">Wɔkenkan nkrasɛm na wɔde sie wɔ saa afiri yi nkutoo so. App no ​​mfa biribiara nkɔ network no so.</string>
+
+    <string name="notification_action_reply">Yi ano</string>
+    <string name="notification_action_mark_read">Mark sɛnea wɔakenkan no</string>
+    <string name="notification_reply_label">Nkratoɔ</string>
+    <string name="notification_you">Wo</string>
+
+    <string name="widget_title">Nkrasɛm ahorow</string>
+    <string name="widget_empty">Nkrasɛm biara nni hɔ de besi nnɛ</string>
+    <string name="widget_no_permission">Nkrasɛm biara nni hɔ a wobetumi anya</string>
+    <string name="widget_no_permission_hint">Bue app no ​​na ma kwan ma wokɔ mu</string>
+    <string name="widget_description">Nkɔmmɔbɔ ahorow a wɔabɔ nnansa yi wɔ home screen no so</string>
+    <string name="shortcut_new_message">Nkrasɛm foforo</string>
+    <string name="shortcut_archive">Nsɛm dada</string>
+    <string name="shortcut_chat_long">Nkɔmmɔbɔ ne %1$s</string>
+</resources>

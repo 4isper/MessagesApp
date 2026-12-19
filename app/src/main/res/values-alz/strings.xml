@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Lembe</string>
+
+    <string name="search_label">Sayo</string>
+    <string name="action_clear_search">Yeny ma leng</string>
+    <string name="action_close_search">Cek yeny</string>
+    <string name="action_more">Tic mange</string>
+    <string name="a11y_expanded">Medu</string>
+    <string name="a11y_collapsed">Opoto</string>
+    <string name="a11y_loading_messages">Kethu lembe</string>
+    <string name="conversations_empty_title">Podi lembe moko epe</string>
+    <string name="conversations_empty_subtitle">SMS ma bino biwok kany</string>
+    <string name="conversations_search_empty">Piny moko epe pi \"%1$s\"</string>
+    <string name="conversations_load_error">Ecopo ketho ngo lembe</string>
+    <string name="conversation_unknown">Namba ma jungeyo ngo</string>
+    <string name="conversation_unread_a11y">Unread: %1$d</string>
+    <string name="conversation_select_prompt">Yer wec</string>
+    <string name="retry">Tem kendu</string>
+
+    <string name="permission_rationale">Mi kwano man cwalu waraga, yio SMS, dhanu, simu man lwongo</string>
+    <string name="permission_allow">Weki</string>
+    <string name="permission_open_settings">Yab kabedo</string>
+
+    <string name="default_sms_banner_title">Epe app mi SMS macon</string>
+    <string name="default_sms_banner_action">Keth calu macon</string>
+
+    <string name="chat_back">Dwogo</string>
+    <string name="chat_empty">Podi lembe moko epe</string>
+    <string name="chat_new_hint">Kyewo lembe mir acel</string>
+    <string name="chat_input_placeholder">Kwenda</string>
+    <string name="chat_send">Cwal</string>
+    <string name="chat_mms_placeholder">Lembe mi rweyo lembanyong\'a (MMS)</string>
+    <string name="chat_status_sending">Cwalo</string>
+    <string name="chat_status_sent">Cwalo</string>
+    <string name="chat_status_delivered">Jucwalo</string>
+    <string name="chat_status_not_delivered">Jukelo ngo</string>
+    <string name="chat_status_failed">Juoro ngo</string>
+    <string name="chat_sim_choose_title">Cwal kud i</string>
+    <string name="chat_sim_default">SIM macon</string>
+    <string name="chat_sim_default_with">SIM macon (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Tim Messages ni SMS app ma jucwalo</string>
+    <string name="chat_send_failed_permission">Wek SMS ubed ku twero mi cwalu lembe</string>
+    <string name="chat_send_failed_generic">Acopo cwalu ngo lembe ne</string>
+    <string name="chat_load_error">Ecopo ketho ngo lembe</string>
+
+    <string name="new_message_title">Lembe manyen</string>
+    <string name="new_message_phone_label">Namba cim</string>
+    <string name="new_message_start">Kyeo</string>
+    <string name="cancel">ngol</string>
+
+    <string name="notification_channel_messages">Lembe</string>
+    <string name="notification_channel_description">SMS ma bino</string>
+
+    <string name="date_today">Tin</string>
+    <string name="date_yesterday">Ma nyaworu</string>
+
+    <string name="delete">Ruco</string>
+    <string name="chat_message_menu_copy">Kopi</string>
+    <string name="chat_message_menu_delete">Ruco</string>
+    <string name="chat_delete_message_title">Woth lembe?</string>
+    <string name="chat_delete_message_text">Lembe ne jubi jwigo woko rondo ku rondo.</string>
+    <string name="chat_delete_failed">Acopo ngo ni jwigo lembe ne</string>
+    <string name="chat_copied">Jukopi</string>
+    <string name="chat_retry_action">Tem cwalo kendu</string>
+    <string name="chat_action_call">Goyo</string>
+    <string name="chat_action_contact">Yab wec</string>
+    <string name="chat_action_add_contact">Med ikum ju ma ingeyo</string>
+
+    <string name="conversations_menu_delete">Thum wec</string>
+    <string name="conversations_delete_title">Wek wec?</string>
+    <string name="conversations_delete_text">Lembe ceke ma ku %1$s jubi wilu woko rondo ku rondo.</string>
+    <string name="conversations_deleted">Wec ma juweco</string>
+    <string name="conversations_delete_failed">Acopo ngo ni jwigo wec ne</string>
+    <string name="conversations_action_settings">Kabedo</string>
+    <string name="conversations_menu_archive">Kagwok</string>
+    <string name="conversations_menu_unarchive">Wek gwoko piny</string>
+    <string name="conversations_menu_block">Namba mi blok</string>
+    <string name="conversations_block_title">Namba mi blok?</string>
+    <string name="conversations_block_text">Lembe ma wok kud i %1$s bibedo ling man ibinwangu ngo lwongo.</string>
+    <string name="conversations_block_confirm">Ngeng</string>
+    <string name="conversations_archived">Wec jugwoko</string>
+    <string name="conversations_blocked">Namba ma juketho</string>
+
+    <string name="archive_title">Kagwok</string>
+    <string name="archive_empty_title">Ka gwoko piny ubedo nono</string>
+    <string name="archive_empty_subtitle">Wec ma igwoko biwok kany</string>
+    <string name="archive_load_error">Ecopu ngo ketho piny ma jugwoku</string>
+
+    <string name="blocked_title">Namba ma juketho</string>
+    <string name="blocked_empty_title">Namba ma juketho epe</string>
+    <string name="blocked_empty_subtitle">Lembe ma jukyewo kud i namba ma jujuko ubedo ling man ungiyu ngo iri</string>
+    <string name="blocked_unblock">Yab</string>
+    <string name="blocked_load_error">Copu ketho namba ma jujuko ngo</string>
+
+    <string name="settings_title">Kabedo</string>
+    <string name="settings_section_appearance">Lanyuth</string>
+    <string name="settings_theme_title">Wi lembe</string>
+    <string name="settings_theme_system">Kite mi time lembe</string>
+    <string name="settings_theme_light">Yot</string>
+    <string name="settings_theme_dark">Col</string>
+    <string name="settings_dynamic_color_title">Rangi ma loko loko</string>
+    <string name="settings_dynamic_color_summary">Ti ku rangi pa cal iwi Android 12 man manyen</string>
+    <string name="settings_language">Dhok</string>
+    <string name="settings_language_system">Dhok mi yub</string>
+    <string name="language_search_empty">Dho moko ope pi \"%1$s\"</string>
+    <string name="settings_section_notifications">Nyuthu lembe</string>
+    <string name="settings_notifications_title">Lembe ma bino</string>
+    <string name="settings_notifications_summary">Nyuth lwongo man dwokowang pio pio pi SMS manyen</string>
+    <string name="settings_notification_channel">Kite mi poyo wic pa jam tic</string>
+    <string name="settings_notification_channel_summary">Dwol, yeng yeng man kud nyayu lworo</string>
+    <string name="settings_section_default_sim">SIM macon</string>
+    <string name="settings_default_sim_system">Kit tic macon</string>
+    <string name="settings_section_widgets">Jam neno pa ot</string>
+    <string name="settings_add_widget_title">Med widget</string>
+    <string name="settings_add_widget_summary">Wec ma kawoni iwi screen mi acaki</string>
+    <string name="settings_section_about">Ikum</string>
+    <string name="settings_version">Kit %1$s</string>
+    <string name="settings_about_privacy">Lembe jusomo man jugwoko iwi jam tic eni kende. App ne cwalu piny moko ope i intanet.</string>
+
+    <string name="notification_action_reply">Dwoki</string>
+    <string name="notification_action_mark_read">Keth nen calu kwanu</string>
+    <string name="notification_reply_label">Kwenda</string>
+    <string name="notification_you">In</string>
+
+    <string name="widget_title">Lembe</string>
+    <string name="widget_empty">Podi lembe moko epe</string>
+    <string name="widget_no_permission">Pe ku twero mi nwangu lembe</string>
+    <string name="widget_no_permission_hint">Yab app man iwek ebed i iye</string>
+    <string name="widget_description">Wec ma kawoni iwi screen mi acaki</string>
+    <string name="shortcut_new_message">Lembe manyen</string>
+    <string name="shortcut_archive">Kagwok</string>
+    <string name="shortcut_chat_long">Wec ku %1$s</string>
+</resources>

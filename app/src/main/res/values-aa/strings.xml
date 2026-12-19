@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Farmooma</string>
+
+    <string name="search_label">Gorana</string>
+    <string name="action_clear_search">Qado goranah</string>
+    <string name="action_close_search">Goran alifa</string>
+    <string name="action_more">Ossotinah abtoota</string>
+    <string name="a11y_expanded">Baarisen</string>
+    <string name="a11y_collapsed">Raddeh</string>
+    <string name="a11y_loading_messages">Farmooma quuka</string>
+    <string name="conversations_empty_title">Uxih farmo matan</string>
+    <string name="conversations_empty_subtitle">tamaate SMS akkel ambulleele</string>
+    <string name="conversations_search_empty">Tu mageytimta \"%1$s\"</string>
+    <string name="conversations_load_error">Farmooma quukam maduuda</string>
+    <string name="conversation_unknown">Amixxige sinni casri</string>
+    <string name="conversation_unread_a11y">Kawsime waytem: %1$d</string>
+    <string name="conversation_select_prompt">Walal meexa</string>
+    <string name="retry">Qagitaak gibbata</string>
+
+    <string name="permission_rationale">Farmo takriyuh rubtuh, SMS, angaaraw, silki kee maysaxxagoogi guftuh idnis</string>
+    <string name="permission_allow">Idnisso</string>
+    <string name="permission_open_settings">farmooma fak</string>
+
+    <string name="default_sms_banner_title">sugte SMS assabalta hinna</string>
+    <string name="default_sms_banner_action">sugte innal massoosa</string>
+
+    <string name="chat_back">Wadir</string>
+    <string name="chat_empty">Uxih farmo matan</string>
+    <string name="chat_new_hint">Qimbô farmo fiirisa</string>
+    <string name="chat_input_placeholder">Farmo</string>
+    <string name="chat_send">Ruubiyya</string>
+    <string name="chat_mms_placeholder">ratteemah farmo (MMS)</string>
+    <string name="chat_status_sending">Ruubiyyi</string>
+    <string name="chat_status_sent">Ruubumeh</string>
+    <string name="chat_status_delivered">Gufseh</string>
+    <string name="chat_status_not_delivered">Magubinna</string>
+    <string name="chat_status_failed">Maruubinna</string>
+    <string name="chat_sim_choose_title">kak ruuba</string>
+    <string name="chat_sim_default">sugte SIM</string>
+    <string name="chat_sim_default_with">sugte SIM (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">farmooma rubtuh sugte SMS assabalta ab</string>
+    <string name="chat_send_failed_permission">Farmo ruuboonuh SMS wadba idnis</string>
+    <string name="chat_send_failed_generic">Farmo ruubam maduuda</string>
+    <string name="chat_load_error">Farmooma quukam maduuda</string>
+
+    <string name="new_message_title">Qusba farmo</string>
+    <string name="new_message_phone_label">Telfoon casri</string>
+    <string name="new_message_start">Uktub</string>
+    <string name="cancel">Bayis</string>
+
+    <string name="notification_channel_messages">Farmooma</string>
+    <string name="notification_channel_description">tamaate SMS</string>
+
+    <string name="date_today">Asaaku</string>
+    <string name="date_yesterday">Kimal</string>
+
+    <string name="delete">Bayis</string>
+    <string name="chat_message_menu_copy">korraq</string>
+    <string name="chat_message_menu_delete">Bayis</string>
+    <string name="chat_delete_message_title">Farmo duugaa?</string>
+    <string name="chat_delete_message_text">farmo maytanih duugumele.</string>
+    <string name="chat_delete_failed">Farmo baysam maduuda</string>
+    <string name="chat_copied">korseenih</string>
+    <string name="chat_retry_action">Qagitaak ruubaanam gibbat</string>
+    <string name="chat_action_call">Seec</string>
+    <string name="chat_action_contact">angaaraw faka</string>
+    <string name="chat_action_add_contact">angaarawittet osis</string>
+
+    <string name="conversations_menu_delete">walal duuga</string>
+    <string name="conversations_delete_title">Walal duugaa?</string>
+    <string name="conversations_delete_text">Inkih tan farmooma %1$s maytanih duugumele.</string>
+    <string name="conversations_deleted">Walal duugumteh</string>
+    <string name="conversations_delete_failed">Walal baysam maduuda</string>
+    <string name="conversations_action_settings">guddaaqa</string>
+    <string name="conversations_menu_archive">Maysarraqa goli</string>
+    <string name="conversations_menu_unarchive">Kutbe sinni</string>
+    <string name="conversations_menu_block">Hoorô casri</string>
+    <string name="conversations_block_title">Hoorô casrii?</string>
+    <string name="conversations_block_text">farmooma %1$s qeltut tan kee atu maysaxxagoogi mageyta.</string>
+    <string name="conversations_block_confirm">Waaso</string>
+    <string name="conversations_archived">Walal yunkuttubeh</string>
+    <string name="conversations_blocked">Ixxima alfimteh</string>
+
+    <string name="archive_title">Maysarraqa goli</string>
+    <string name="archive_empty_title">Kutbê buxa foyyah tan</string>
+    <string name="archive_empty_subtitle">walalitte atu kobxisse akkel ambulleele</string>
+    <string name="archive_load_error">Kutbeh buxa quukam maduudinna</string>
+
+    <string name="blocked_title">Hoorimte casritte</string>
+    <string name="blocked_empty_title">alfime casritte uli</string>
+    <string name="blocked_empty_subtitle">alfime casrittek temeete farmooma qellitteeh koo maysixxiga</string>
+    <string name="blocked_unblock">alif</string>
+    <string name="blocked_load_error">alfime casritte quukam maduuda</string>
+
+    <string name="settings_title">guddaaqa</string>
+    <string name="settings_section_appearance">Weelo</string>
+    <string name="settings_theme_title">Lafa le mabla</string>
+    <string name="settings_theme_system">Adabi</string>
+    <string name="settings_theme_light">Ifu</string>
+    <string name="settings_theme_dark">Dite</string>
+    <string name="settings_dynamic_color_title">milallaagimiyyi bisitte</string>
+    <string name="settings_dynamic_color_summary">Andiroyix 12 kee qusbih yan gidaar warkat bisittet xoqoysima</string>
+    <string name="settings_language">Afa yaaba</string>
+    <string name="settings_language_system">maknay af</string>
+    <string name="language_search_empty">Wali afitte mageytimta \"%1$s\"</string>
+    <string name="settings_section_notifications">Maysaxxagoogi</string>
+    <string name="settings_notifications_title">Tamaateh tan farmô maysaxxagoogi</string>
+    <string name="settings_notifications_summary">maysaxxagoogi uybulluy qusba SMS sissik gacsa</string>
+    <string name="settings_notification_channel">maknay maysaxxagah guddaaqa</string>
+    <string name="settings_notification_channel_summary">Xongolo, diriirigo kee mataqbina</string>
+    <string name="settings_section_default_sim">sugte SIM</string>
+    <string name="settings_default_sim_system">maknay sugte</string>
+    <string name="settings_section_widgets">Buxah alaalaqa</string>
+    <string name="settings_add_widget_title">widget osis</string>
+    <string name="settings_add_widget_summary">xayi walalitte buxah alaalaqal</string>
+    <string name="settings_section_about">Ama caagidih</string>
+    <string name="settings_version">Mabla %1$s</string>
+    <string name="settings_about_privacy">Farmooma takriyeeh, dubuk tama yahaazal kobxissa. assabalta retteemah tu marubta.</string>
+
+    <string name="notification_action_reply">Kaadu gacsa</string>
+    <string name="notification_action_mark_read">Kawiseenih yaniinim asta</string>
+    <string name="notification_reply_label">Farmo</string>
+    <string name="notification_you">Atu</string>
+
+    <string name="widget_title">Farmooma</string>
+    <string name="widget_empty">Uxih farmo matan</string>
+    <string name="widget_no_permission">farmooma wadba mali</string>
+    <string name="widget_no_permission_hint">assabalta fakaay wadba idnis</string>
+    <string name="widget_description">xayi walalitte buxah alaalaqal</string>
+    <string name="shortcut_new_message">Qusba farmo</string>
+    <string name="shortcut_archive">Maysarraqa goli</string>
+    <string name="shortcut_chat_long">%1$s lih walala</string>
+</resources>

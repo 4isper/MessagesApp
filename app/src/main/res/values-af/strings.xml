@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Boodskappe</string>
+
+    <string name="search_label">Soek</string>
+    <string name="action_clear_search">Vee soektog uit</string>
+    <string name="action_close_search">Maak soektog toe</string>
+    <string name="action_more">Meer aksies</string>
+    <string name="a11y_expanded">Uitgebreid</string>
+    <string name="a11y_collapsed">Ineengestort</string>
+    <string name="a11y_loading_messages">Laai tans boodskappe</string>
+    <string name="conversations_empty_title">Nog geen boodskappe nie</string>
+    <string name="conversations_empty_subtitle">Inkomende SMS sal hier verskyn</string>
+    <string name="conversations_search_empty">Niks gevind vir “%1$s” nie</string>
+    <string name="conversations_load_error">Kon nie boodskappe laai nie</string>
+    <string name="conversation_unknown">Onbekende nommer</string>
+    <string name="conversation_unread_a11y">Ongelees: %1$d</string>
+    <string name="conversation_select_prompt">Kies \'n gesprek</string>
+    <string name="retry">Probeer weer</string>
+
+    <string name="permission_rationale">Om boodskappe te lees en te stuur, laat toegang tot SMS, kontakte, foon en kennisgewings toe</string>
+    <string name="permission_allow">Laat toe</string>
+    <string name="permission_open_settings">Maak instellings oop</string>
+
+    <string name="default_sms_banner_title">Nie die verstek SMS-toepassing nie</string>
+    <string name="default_sms_banner_action">Stel as verstek</string>
+
+    <string name="chat_back">Terug</string>
+    <string name="chat_empty">Nog geen boodskappe nie</string>
+    <string name="chat_new_hint">Skryf die eerste boodskap</string>
+    <string name="chat_input_placeholder">Boodskap</string>
+    <string name="chat_send">Stuur</string>
+    <string name="chat_mms_placeholder">Mediaboodskap (MMS)</string>
+    <string name="chat_status_sending">Stuur tans</string>
+    <string name="chat_status_sent">Gestuur</string>
+    <string name="chat_status_delivered">Afgelewer</string>
+    <string name="chat_status_not_delivered">Nie afgelewer nie</string>
+    <string name="chat_status_failed">Nie gestuur nie</string>
+    <string name="chat_sim_choose_title">Stuur vanaf</string>
+    <string name="chat_sim_default">Verstek SIM</string>
+    <string name="chat_sim_default_with">Verstek SIM (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Maak Boodskappe die verstek SMS-toepassing om te stuur</string>
+    <string name="chat_send_failed_permission">Laat SMS-toegang toe om boodskappe te stuur</string>
+    <string name="chat_send_failed_generic">Kon nie die boodskap stuur nie</string>
+    <string name="chat_load_error">Kon nie boodskappe laai nie</string>
+
+    <string name="new_message_title">Nuwe boodskap</string>
+    <string name="new_message_phone_label">Telefoonnommer</string>
+    <string name="new_message_start">Skryf</string>
+    <string name="cancel">Kanselleer</string>
+
+    <string name="notification_channel_messages">Boodskappe</string>
+    <string name="notification_channel_description">Inkomende SMS</string>
+
+    <string name="date_today">Vandag</string>
+    <string name="date_yesterday">Gister</string>
+
+    <string name="delete">Vee uit</string>
+    <string name="chat_message_menu_copy">Kopieer</string>
+    <string name="chat_message_menu_delete">Vee uit</string>
+    <string name="chat_delete_message_title">Vee boodskap uit?</string>
+    <string name="chat_delete_message_text">Die boodskap sal permanent uitgevee word.</string>
+    <string name="chat_delete_failed">Kon nie die boodskap uitvee nie</string>
+    <string name="chat_copied">Gekopieer</string>
+    <string name="chat_retry_action">Probeer weer stuur</string>
+    <string name="chat_action_call">Bel</string>
+    <string name="chat_action_contact">Maak kontak oop</string>
+    <string name="chat_action_add_contact">Voeg by kontakte</string>
+
+    <string name="conversations_menu_delete">Vee gesprek uit</string>
+    <string name="conversations_delete_title">Vee gesprek uit?</string>
+    <string name="conversations_delete_text">Alle boodskappe met %1$s sal permanent uitgevee word.</string>
+    <string name="conversations_deleted">Gesprek uitgevee</string>
+    <string name="conversations_delete_failed">Kon nie die gesprek uitvee nie</string>
+    <string name="conversations_action_settings">Instellings</string>
+    <string name="conversations_menu_archive">Argief</string>
+    <string name="conversations_menu_unarchive">Deargiveer</string>
+    <string name="conversations_menu_block">Bloknommer</string>
+    <string name="conversations_block_title">Bloknommer?</string>
+    <string name="conversations_block_text">Boodskappe vanaf %1$s sal versteek word en jy sal nie kennisgewings kry nie.</string>
+    <string name="conversations_block_confirm">Blok</string>
+    <string name="conversations_archived">Gesprek geargiveer</string>
+    <string name="conversations_blocked">Nommer geblokkeer</string>
+
+    <string name="archive_title">Argief</string>
+    <string name="archive_empty_title">Argief is leeg</string>
+    <string name="archive_empty_subtitle">Gesprekke wat jy argiveer sal hier verskyn</string>
+    <string name="archive_load_error">Kon nie die argief laai nie</string>
+
+    <string name="blocked_title">Geblokkeerde nommers</string>
+    <string name="blocked_empty_title">Geen geblokkeerde nommers nie</string>
+    <string name="blocked_empty_subtitle">Boodskappe vanaf geblokkeerde nommers word versteek en stel jou nie in kennis nie</string>
+    <string name="blocked_unblock">Deblokkeer</string>
+    <string name="blocked_load_error">Kon nie geblokkeerde nommers laai nie</string>
+
+    <string name="settings_title">Instellings</string>
+    <string name="settings_section_appearance">Voorkoms</string>
+    <string name="settings_theme_title">Tema</string>
+    <string name="settings_theme_system">Stelsel</string>
+    <string name="settings_theme_light">Lig</string>
+    <string name="settings_theme_dark">Donker</string>
+    <string name="settings_dynamic_color_title">Dinamiese kleure</string>
+    <string name="settings_dynamic_color_summary">Gebruik die muurpapierkleure op Android 12 en nuwer</string>
+    <string name="settings_language">Taal</string>
+    <string name="settings_language_system">Stelseltaal</string>
+    <string name="language_search_empty">Geen tale gevind vir “%1$s” nie</string>
+    <string name="settings_section_notifications">Kennisgewings</string>
+    <string name="settings_notifications_title">Kennisgewings oor inkomende boodskappe</string>
+    <string name="settings_notifications_summary">Wys kennisgewings en antwoord vinnig vir nuwe SMS</string>
+    <string name="settings_notification_channel">Stelselkennisgewinginstellings</string>
+    <string name="settings_notification_channel_summary">Klank, vibrasie en Moenie Steur Nie</string>
+    <string name="settings_section_default_sim">Verstek SIM</string>
+    <string name="settings_default_sim_system">Stelsel verstek</string>
+    <string name="settings_section_widgets">Tuisskerm</string>
+    <string name="settings_add_widget_title">Voeg legstuk by</string>
+    <string name="settings_add_widget_summary">Onlangse gesprekke op die tuisskerm</string>
+    <string name="settings_section_about">Oor</string>
+    <string name="settings_version">Weergawe %1$s</string>
+    <string name="settings_about_privacy">Boodskappe word slegs op hierdie toestel gelees en gestoor. Die toepassing stuur niks na die netwerk nie.</string>
+
+    <string name="notification_action_reply">Antwoord</string>
+    <string name="notification_action_mark_read">Merk as gelees</string>
+    <string name="notification_reply_label">Boodskap</string>
+    <string name="notification_you">Jy</string>
+
+    <string name="widget_title">Boodskappe</string>
+    <string name="widget_empty">Nog geen boodskappe nie</string>
+    <string name="widget_no_permission">Geen toegang tot boodskappe nie</string>
+    <string name="widget_no_permission_hint">Maak die toepassing oop en laat toegang toe</string>
+    <string name="widget_description">Onlangse gesprekke op die tuisskerm</string>
+    <string name="shortcut_new_message">Nuwe boodskap</string>
+    <string name="shortcut_archive">Argief</string>
+    <string name="shortcut_chat_long">Klets met %1$s</string>
+</resources>

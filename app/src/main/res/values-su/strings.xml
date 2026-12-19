@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Talatah</string>
+
+    <string name="search_label">Pilarian</string>
+    <string name="action_clear_search">Hapus pilarian</string>
+    <string name="action_close_search">Tutup pilarian</string>
+    <string name="action_more">Langkung lampah</string>
+    <string name="a11y_expanded">Dilegaan</string>
+    <string name="a11y_collapsed">Rubuh</string>
+    <string name="a11y_loading_messages">Ngamuat pesen</string>
+    <string name="conversations_empty_title">Tacan aya pesen</string>
+    <string name="conversations_empty_subtitle">SMS asup bakal muncul di dieu</string>
+    <string name="conversations_search_empty">Euweuh kapanggih pikeun \"%1$s\"</string>
+    <string name="conversations_load_error">Teu tiasa ngamuat pesen</string>
+    <string name="conversation_unknown">Nomer kanyahoan</string>
+    <string name="conversation_unread_a11y">Teu dibaca: %1$d</string>
+    <string name="conversation_select_prompt">Pilih paguneman</string>
+    <string name="retry">Coba deui</string>
+
+    <string name="permission_rationale">Pikeun maca jeung ngirim talatah, ngidinan aksés ka SMS, kontak, telepon jeung bewara</string>
+    <string name="permission_allow">Nyanggakeun</string>
+    <string name="permission_open_settings">Buka setélan</string>
+
+    <string name="default_sms_banner_title">Sanes aplikasi SMS standar</string>
+    <string name="default_sms_banner_action">Setel salaku standar</string>
+
+    <string name="chat_back">Balik deui</string>
+    <string name="chat_empty">Tacan aya pesen</string>
+    <string name="chat_new_hint">Tulis pesen kahiji</string>
+    <string name="chat_input_placeholder">talatah</string>
+    <string name="chat_send">Ngirimkeun</string>
+    <string name="chat_mms_placeholder">Pesen média (MMS)</string>
+    <string name="chat_status_sending">Ngirimkeun</string>
+    <string name="chat_status_sent">Dikirim</string>
+    <string name="chat_status_delivered">Dihaturkeun</string>
+    <string name="chat_status_not_delivered">Teu dianteurkeun</string>
+    <string name="chat_status_failed">Teu dikirim</string>
+    <string name="chat_sim_choose_title">Kirim ti</string>
+    <string name="chat_sim_default">SIM standar</string>
+    <string name="chat_sim_default_with">SIM standar (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Jadikeun Messages aplikasi SMS standar pikeun dikirim</string>
+    <string name="chat_send_failed_permission">Ngidinan aksés SMS pikeun ngirim pesen</string>
+    <string name="chat_send_failed_generic">Teu bisa ngirim talatah</string>
+    <string name="chat_load_error">Teu tiasa ngamuat pesen</string>
+
+    <string name="new_message_title">Pesen anyar</string>
+    <string name="new_message_phone_label">Nomer telepon</string>
+    <string name="new_message_start">Tulis</string>
+    <string name="cancel">Ngabolaykeun</string>
+
+    <string name="notification_channel_messages">Talatah</string>
+    <string name="notification_channel_description">SMS asup</string>
+
+    <string name="date_today">Kiwari</string>
+    <string name="date_yesterday">Kamari</string>
+
+    <string name="delete">Hapus</string>
+    <string name="chat_message_menu_copy">nyalin</string>
+    <string name="chat_message_menu_delete">Hapus</string>
+    <string name="chat_delete_message_title">Hapus pesen?</string>
+    <string name="chat_delete_message_text">Suratna bakal dipupus permanén.</string>
+    <string name="chat_delete_failed">Teu bisa mupus talatah</string>
+    <string name="chat_copied">Disalin</string>
+    <string name="chat_retry_action">Coba deui ngirim</string>
+    <string name="chat_action_call">Nelepon</string>
+    <string name="chat_action_contact">Buka kontak</string>
+    <string name="chat_action_add_contact">Tambahkeun ka kontak</string>
+
+    <string name="conversations_menu_delete">Pupus paguneman</string>
+    <string name="conversations_delete_title">Pupus paguneman?</string>
+    <string name="conversations_delete_text">Sadaya seratan sareng %1$s bakal dipupus permanén.</string>
+    <string name="conversations_deleted">Paguneman dihapus</string>
+    <string name="conversations_delete_failed">Teu bisa mupus paguneman</string>
+    <string name="conversations_action_settings">Setélan</string>
+    <string name="conversations_menu_archive">Arsip</string>
+    <string name="conversations_menu_unarchive">Unarsipkeun</string>
+    <string name="conversations_menu_block">Nomer blok</string>
+    <string name="conversations_block_title">Nomer blok?</string>
+    <string name="conversations_block_text">Pesen ti %1$s bakal disumputkeun sareng anjeun moal nampi bewara.</string>
+    <string name="conversations_block_confirm">Blok</string>
+    <string name="conversations_archived">Paguneman diarsipkeun</string>
+    <string name="conversations_blocked">Nomer dipeungpeuk</string>
+
+    <string name="archive_title">Arsip</string>
+    <string name="archive_empty_title">Arsip kosong</string>
+    <string name="archive_empty_subtitle">Paguneman anu anjeun arsipkeun bakal muncul di dieu</string>
+    <string name="archive_load_error">Teu tiasa ngamuat arsip</string>
+
+    <string name="blocked_title">Nomer diblokir</string>
+    <string name="blocked_empty_title">Taya nomer diblokir</string>
+    <string name="blocked_empty_subtitle">Pesen ti nomer anu diblokir disumputkeun sareng henteu ngabéjaan anjeun</string>
+    <string name="blocked_unblock">Buka blokir</string>
+    <string name="blocked_load_error">Teu tiasa ngamuat nomer anu diblokir</string>
+
+    <string name="settings_title">Setélan</string>
+    <string name="settings_section_appearance">Penampilan</string>
+    <string name="settings_theme_title">Téma</string>
+    <string name="settings_theme_system">Sistem</string>
+    <string name="settings_theme_light">Caang</string>
+    <string name="settings_theme_dark">Poek</string>
+    <string name="settings_dynamic_color_title">Warna dinamis</string>
+    <string name="settings_dynamic_color_summary">Anggo warna wallpaper dina Android 12 sareng anu langkung énggal</string>
+    <string name="settings_language">Basa</string>
+    <string name="settings_language_system">Basa sistem</string>
+    <string name="language_search_empty">Teu kapanggih basa pikeun \"%1$s\"</string>
+    <string name="settings_section_notifications">Bewara</string>
+    <string name="settings_notifications_title">Bewara talatah asup</string>
+    <string name="settings_notifications_summary">Tampilkeun bewara sareng balesan gancang kanggo SMS énggal</string>
+    <string name="settings_notification_channel">Setélan béwara sistem</string>
+    <string name="settings_notification_channel_summary">Sora, geter jeung Ulah Ganggu</string>
+    <string name="settings_section_default_sim">SIM standar</string>
+    <string name="settings_default_sim_system">Sistem standar</string>
+    <string name="settings_section_widgets">Layar utama</string>
+    <string name="settings_add_widget_title">Tambahkeun widget</string>
+    <string name="settings_add_widget_summary">Paguneman panganyarna dina layar utama</string>
+    <string name="settings_section_about">Ngeunaan</string>
+    <string name="settings_version">Vérsi %1$s</string>
+    <string name="settings_about_privacy">Talatah dibaca tur disimpen ngan dina alat ieu. Aplikasi teu ngirimkeun nanaon ka jaringan.</string>
+
+    <string name="notification_action_reply">ngawaler</string>
+    <string name="notification_action_mark_read">Cirian geus dibaca</string>
+    <string name="notification_reply_label">talatah</string>
+    <string name="notification_you">Anjeun</string>
+
+    <string name="widget_title">Talatah</string>
+    <string name="widget_empty">Tacan aya pesen</string>
+    <string name="widget_no_permission">Taya aksés ka pesen</string>
+    <string name="widget_no_permission_hint">Buka aplikasi tur ngidinan aksés</string>
+    <string name="widget_description">Paguneman panganyarna dina layar utama</string>
+    <string name="shortcut_new_message">Pesen anyar</string>
+    <string name="shortcut_archive">Arsip</string>
+    <string name="shortcut_chat_long">Ngobrol jeung %1$s</string>
+</resources>

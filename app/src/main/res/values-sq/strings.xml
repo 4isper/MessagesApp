@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Mesazhet</string>
+
+    <string name="search_label">Kërko</string>
+    <string name="action_clear_search">Pastro kërkimin</string>
+    <string name="action_close_search">Mbyll kërkimin</string>
+    <string name="action_more">Më shumë veprime</string>
+    <string name="a11y_expanded">Zgjeruar</string>
+    <string name="a11y_collapsed">U rrëzua</string>
+    <string name="a11y_loading_messages">Mesazhet po ngarkohen</string>
+    <string name="conversations_empty_title">Nuk ka ende mesazhe</string>
+    <string name="conversations_empty_subtitle">SMS-të hyrëse do të shfaqen këtu</string>
+    <string name="conversations_search_empty">Nuk u gjet asgjë për \"%1$s\"</string>
+    <string name="conversations_load_error">Mesazhet nuk mund të ngarkoheshin</string>
+    <string name="conversation_unknown">Numër i panjohur</string>
+    <string name="conversation_unread_a11y">Të palexuar: %1$d</string>
+    <string name="conversation_select_prompt">Zgjidhni një bisedë</string>
+    <string name="retry">Provo sërish</string>
+
+    <string name="permission_rationale">Për të lexuar dhe dërguar mesazhe, lejo qasjen te SMS, kontaktet, telefonin dhe njoftimet</string>
+    <string name="permission_allow">Lejo</string>
+    <string name="permission_open_settings">Hap cilësimet</string>
+
+    <string name="default_sms_banner_title">Jo aplikacioni i parazgjedhur i SMS-ve</string>
+    <string name="default_sms_banner_action">Cakto si parazgjedhje</string>
+
+    <string name="chat_back">Mbrapa</string>
+    <string name="chat_empty">Nuk ka ende mesazhe</string>
+    <string name="chat_new_hint">Shkruani mesazhin e parë</string>
+    <string name="chat_input_placeholder">Mesazh</string>
+    <string name="chat_send">Dërgo</string>
+    <string name="chat_mms_placeholder">Mesazh mediatik (MMS)</string>
+    <string name="chat_status_sending">Dërgimi</string>
+    <string name="chat_status_sent">Dërguar</string>
+    <string name="chat_status_delivered">Dorëzuar</string>
+    <string name="chat_status_not_delivered">Nuk është dorëzuar</string>
+    <string name="chat_status_failed">Nuk është dërguar</string>
+    <string name="chat_sim_choose_title">Dërgo nga</string>
+    <string name="chat_sim_default">SIM i parazgjedhur</string>
+    <string name="chat_sim_default_with">SIM e paracaktuar (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Bëje Messages aplikacionin e parazgjedhur të SMS-ve për të dërguar</string>
+    <string name="chat_send_failed_permission">Lejo qasjen SMS për të dërguar mesazhe</string>
+    <string name="chat_send_failed_generic">Mesazhi nuk mund të dërgohej</string>
+    <string name="chat_load_error">Mesazhet nuk mund të ngarkoheshin</string>
+
+    <string name="new_message_title">Mesazh i ri</string>
+    <string name="new_message_phone_label">Numri i telefonit</string>
+    <string name="new_message_start">Shkruani</string>
+    <string name="cancel">Anulo</string>
+
+    <string name="notification_channel_messages">Mesazhet</string>
+    <string name="notification_channel_description">SMS në hyrje</string>
+
+    <string name="date_today">Sot</string>
+    <string name="date_yesterday">Dje</string>
+
+    <string name="delete">Fshije</string>
+    <string name="chat_message_menu_copy">Kopjo</string>
+    <string name="chat_message_menu_delete">Fshije</string>
+    <string name="chat_delete_message_title">Të fshihet mesazhi?</string>
+    <string name="chat_delete_message_text">Mesazhi do të fshihet përgjithmonë.</string>
+    <string name="chat_delete_failed">Mesazhi nuk mund të fshihej</string>
+    <string name="chat_copied">E kopjuar</string>
+    <string name="chat_retry_action">Riprovo dërgimin</string>
+    <string name="chat_action_call">Thirrni</string>
+    <string name="chat_action_contact">Hap kontakt</string>
+    <string name="chat_action_add_contact">Shto te kontaktet</string>
+
+    <string name="conversations_menu_delete">Fshi bisedën</string>
+    <string name="conversations_delete_title">Të fshihet biseda?</string>
+    <string name="conversations_delete_text">Të gjitha mesazhet me %1$s do të fshihen përgjithmonë.</string>
+    <string name="conversations_deleted">Biseda u fshi</string>
+    <string name="conversations_delete_failed">Biseda nuk mund të fshihej</string>
+    <string name="conversations_action_settings">Cilësimet</string>
+    <string name="conversations_menu_archive">Arkivi</string>
+    <string name="conversations_menu_unarchive">Unarkivoj</string>
+    <string name="conversations_menu_block">Numri i bllokut</string>
+    <string name="conversations_block_title">Blloko numrin?</string>
+    <string name="conversations_block_text">Mesazhet nga %1$s do të fshihen dhe nuk do të merrni njoftime.</string>
+    <string name="conversations_block_confirm">Blloko</string>
+    <string name="conversations_archived">Biseda u arkivua</string>
+    <string name="conversations_blocked">Numri i bllokuar</string>
+
+    <string name="archive_title">Arkivi</string>
+    <string name="archive_empty_title">Arkivi është bosh</string>
+    <string name="archive_empty_subtitle">Bisedat që arkivoni do të shfaqen këtu</string>
+    <string name="archive_load_error">Arkivi nuk mund të ngarkohej</string>
+
+    <string name="blocked_title">Numrat e bllokuar</string>
+    <string name="blocked_empty_title">Nuk ka numra të bllokuar</string>
+    <string name="blocked_empty_subtitle">Mesazhet nga numrat e bllokuar janë të fshehura dhe nuk ju njoftojnë</string>
+    <string name="blocked_unblock">Zhblloko</string>
+    <string name="blocked_load_error">Numrat e bllokuar nuk mund të ngarkoheshin</string>
+
+    <string name="settings_title">Cilësimet</string>
+    <string name="settings_section_appearance">Pamja e jashtme</string>
+    <string name="settings_theme_title">Tema</string>
+    <string name="settings_theme_system">Sistemi</string>
+    <string name="settings_theme_light">Drita</string>
+    <string name="settings_theme_dark">E errët</string>
+    <string name="settings_dynamic_color_title">Ngjyra dinamike</string>
+    <string name="settings_dynamic_color_summary">Përdorni ngjyrat e sfondit në Android 12 dhe më të reja</string>
+    <string name="settings_language">Gjuha</string>
+    <string name="settings_language_system">Gjuha e sistemit</string>
+    <string name="language_search_empty">Nuk u gjet asnjë gjuhë për \"%1$s\"</string>
+    <string name="settings_section_notifications">Njoftimet</string>
+    <string name="settings_notifications_title">Njoftimet e mesazheve hyrëse</string>
+    <string name="settings_notifications_summary">Shfaq njoftimet dhe përgjigje të shpejtë për SMS të reja</string>
+    <string name="settings_notification_channel">Cilësimet e njoftimit të sistemit</string>
+    <string name="settings_notification_channel_summary">Tingull, dridhje dhe Mos shqetëso</string>
+    <string name="settings_section_default_sim">SIM i parazgjedhur</string>
+    <string name="settings_default_sim_system">Parazgjedhja e sistemit</string>
+    <string name="settings_section_widgets">Ekrani bazë</string>
+    <string name="settings_add_widget_title">Shto miniaplikacion</string>
+    <string name="settings_add_widget_summary">Bisedat e fundit në ekranin bazë</string>
+    <string name="settings_section_about">Rreth</string>
+    <string name="settings_version">Versioni %1$s</string>
+    <string name="settings_about_privacy">Mesazhet lexohen dhe ruhen vetëm në këtë pajisje. Aplikacioni nuk dërgon asgjë në rrjet.</string>
+
+    <string name="notification_action_reply">Përgjigju</string>
+    <string name="notification_action_mark_read">Shënoni si të lexuar</string>
+    <string name="notification_reply_label">Mesazh</string>
+    <string name="notification_you">Ju</string>
+
+    <string name="widget_title">Mesazhet</string>
+    <string name="widget_empty">Nuk ka ende mesazhe</string>
+    <string name="widget_no_permission">Nuk ka qasje në mesazhe</string>
+    <string name="widget_no_permission_hint">Hapni aplikacionin dhe lejoni aksesin</string>
+    <string name="widget_description">Bisedat e fundit në ekranin bazë</string>
+    <string name="shortcut_new_message">Mesazh i ri</string>
+    <string name="shortcut_archive">Arkivi</string>
+    <string name="shortcut_chat_long">Bisedoni me %1$s</string>
+</resources>

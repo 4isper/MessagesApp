@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Mensahe</string>
+
+    <string name="search_label">Anapen</string>
+    <string name="action_clear_search">Linisan so pananap</string>
+    <string name="action_close_search">Isara so pananap</string>
+    <string name="action_more">Dakel nin kiwas</string>
+    <string name="a11y_expanded">Pinalaknab</string>
+    <string name="a11y_collapsed">Atumba</string>
+    <string name="a11y_loading_messages">Mankarga na saray mensahe</string>
+    <string name="conversations_empty_title">Anggapo ni so mensahe</string>
+    <string name="conversations_empty_subtitle">Saray onsasabin SMS et ompaway dia</string>
+    <string name="conversations_search_empty">Anggapoy naromog parad “%1$s”</string>
+    <string name="conversations_load_error">Ag nakarga iray mensahe</string>
+    <string name="conversation_unknown">Ag kabat ya bilang</string>
+    <string name="conversation_unread_a11y">Ag-abasa: %1$d</string>
+    <string name="conversation_select_prompt">Manpili na tongtongan</string>
+    <string name="retry">Salien lamet</string>
+
+    <string name="permission_rationale">Pian makabasa tan makapangipawit na mensahe, abuloyan so access ed SMS, kontak, telepono tan notipikasyon</string>
+    <string name="permission_allow">Abuloyan</string>
+    <string name="permission_open_settings">Lukasan iray setting</string>
+
+    <string name="default_sms_banner_title">Aliwan say default ya SMS app</string>
+    <string name="default_sms_banner_action">Iletneg ya default</string>
+
+    <string name="chat_back">Beneg</string>
+    <string name="chat_empty">Anggapo ni so mensahe</string>
+    <string name="chat_new_hint">Isulat so unonan mensahe</string>
+    <string name="chat_input_placeholder">Mensahe</string>
+    <string name="chat_send">Ibaki</string>
+    <string name="chat_mms_placeholder">Media message (MMS)</string>
+    <string name="chat_status_sending">Manpapawit</string>
+    <string name="chat_status_sent">Inbaki</string>
+    <string name="chat_status_delivered">Niiter</string>
+    <string name="chat_status_not_delivered">Ag-akadeliber</string>
+    <string name="chat_status_failed">Ag-impawit</string>
+    <string name="chat_sim_choose_title">Mangipawit manlapud</string>
+    <string name="chat_sim_default">Default SIM</string>
+    <string name="chat_sim_default_with">Default SIM (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Gawaen so Mensahe ya default ya SMS app ya ipawit</string>
+    <string name="chat_send_failed_permission">Abuloyan so SMS pian makapangipawit na mensahe</string>
+    <string name="chat_send_failed_generic">Agko nayarian ya ipawit so mensahe</string>
+    <string name="chat_load_error">Ag nakarga iray mensahe</string>
+
+    <string name="new_message_title">Balon mensahe</string>
+    <string name="new_message_phone_label">Numero na telepono</string>
+    <string name="new_message_start">Isulat</string>
+    <string name="cancel">Kanselaen</string>
+
+    <string name="notification_channel_messages">Mensahe</string>
+    <string name="notification_channel_description">Onsasabin SMS</string>
+
+    <string name="date_today">Natan</string>
+    <string name="date_yesterday">Karuman</string>
+
+    <string name="delete">Ekalen</string>
+    <string name="chat_message_menu_copy">Kopyaen</string>
+    <string name="chat_message_menu_delete">Ekalen</string>
+    <string name="chat_delete_message_title">Buraen so mensahe?</string>
+    <string name="chat_delete_message_text">Say mensahe et permanente lan nabura.</string>
+    <string name="chat_delete_failed">Ag nabura so mensahe</string>
+    <string name="chat_copied">Kinopya</string>
+    <string name="chat_retry_action">Salien lamet so mangipawit</string>
+    <string name="chat_action_call">Tawagan</string>
+    <string name="chat_action_contact">Manlukas na kontak</string>
+    <string name="chat_action_add_contact">Iyarum ed saray kontak</string>
+
+    <string name="conversations_menu_delete">Buraen so tongtongan</string>
+    <string name="conversations_delete_title">Buraen so tongtongan?</string>
+    <string name="conversations_delete_text">Amin ya mensahe ya walay %1$s et permanente lan nabura.</string>
+    <string name="conversations_deleted">Nabura so tongtongan</string>
+    <string name="conversations_delete_failed">Ag nabura so tongtongan</string>
+    <string name="conversations_action_settings">Settings</string>
+    <string name="conversations_menu_archive">Daan iran koleksion</string>
+    <string name="conversations_menu_unarchive">I-archive</string>
+    <string name="conversations_menu_block">Numero na bloke</string>
+    <string name="conversations_block_title">Numero na bloke?</string>
+    <string name="conversations_block_text">Saray mensahe manlapud %1$s et natago tan ag ka makaawat na notipikasyon.</string>
+    <string name="conversations_block_confirm">Bloke</string>
+    <string name="conversations_archived">In-archive so tongtongan</string>
+    <string name="conversations_blocked">Numero ya aka-block</string>
+
+    <string name="archive_title">Daan iran koleksion</string>
+    <string name="archive_empty_title">Anggapoy karga na archive</string>
+    <string name="archive_empty_subtitle">Saray tongtongan ya in-archive mo et ompaway dia</string>
+    <string name="archive_load_error">Ag nakarga so archive</string>
+
+    <string name="blocked_title">Saray aka-block ya numero</string>
+    <string name="blocked_empty_title">Anggapoy aka-block ya numero</string>
+    <string name="blocked_empty_subtitle">Saray mensahe manlapud saray aka-block ya numero et akaamot tan ag-ira mangipapaamta ed sika</string>
+    <string name="blocked_unblock">I-unblock</string>
+    <string name="blocked_load_error">Agnayarin i-load iray aka-block ya numero</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_appearance">Itsura</string>
+    <string name="settings_theme_title">Tema</string>
+    <string name="settings_theme_system">Sistema</string>
+    <string name="settings_theme_light">Silew</string>
+    <string name="settings_theme_dark">Ambelunget</string>
+    <string name="settings_dynamic_color_title">Dinamikon kolor</string>
+    <string name="settings_dynamic_color_summary">Usaren iray kolor na wallpaper ed Android 12 tan balo ni</string>
+    <string name="settings_language">Lenguahe</string>
+    <string name="settings_language_system">Lenguahe na sistema</string>
+    <string name="language_search_empty">Anggapoy naromog ya lenguahe parad “%1$s”</string>
+    <string name="settings_section_notifications">Saray Notipikasyon</string>
+    <string name="settings_notifications_title">Saray onsasabin mensahe</string>
+    <string name="settings_notifications_summary">Ipanengneng iray abiso tan maples ya ebat parad balon SMS</string>
+    <string name="settings_notification_channel">Saray setting na abiso na sistema</string>
+    <string name="settings_notification_channel_summary">Tanol, yegyeg tan Ag-Istorboen</string>
+    <string name="settings_section_default_sim">Default SIM</string>
+    <string name="settings_default_sim_system">Default na sistema</string>
+    <string name="settings_section_widgets">Home screen</string>
+    <string name="settings_add_widget_title">Mangiyan na widget</string>
+    <string name="settings_add_widget_summary">Saray agano nin tongtongan ed home screen</string>
+    <string name="settings_section_about">Nipaakar ed</string>
+    <string name="settings_version">Bersyon %1$s</string>
+    <string name="settings_about_privacy">Saray mensahe et nabasa tan na-store labat ed sayan device. Anggapoy ipawit na app ed network.</string>
+
+    <string name="notification_action_reply">Ebat</string>
+    <string name="notification_action_mark_read">Markaan ya abasa</string>
+    <string name="notification_reply_label">Mensahe</string>
+    <string name="notification_you">Sika</string>
+
+    <string name="widget_title">Mensahe</string>
+    <string name="widget_empty">Anggapo ni so mensahe</string>
+    <string name="widget_no_permission">Anggapoy access ed saray mensahe</string>
+    <string name="widget_no_permission_hint">Lukasan so app tan abuloyan ya makaloob</string>
+    <string name="widget_description">Saray agano nin tongtongan ed home screen</string>
+    <string name="shortcut_new_message">Balon mensahe</string>
+    <string name="shortcut_archive">Daan iran koleksion</string>
+    <string name="shortcut_chat_long">Mitongtong ed %1$s</string>
+</resources>

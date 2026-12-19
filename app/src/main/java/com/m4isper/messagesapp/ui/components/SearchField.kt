@@ -1,4 +1,4 @@
-package com.m4isper.messagesapp.presentation.conversations.components
+package com.m4isper.messagesapp.ui.components
 
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -40,7 +40,7 @@ import kotlinx.coroutines.flow.drop
  */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-internal fun ConversationsSearchField(
+internal fun AppSearchField(
     query: String,
     expanded: Boolean,
     onQueryChange: (String) -> Unit,

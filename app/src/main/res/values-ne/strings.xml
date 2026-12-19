@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">सन्देशहरू</string>
+
+    <string name="search_label">खोज्नुहोस्</string>
+    <string name="action_clear_search">खोज खाली गर्नुहोस्</string>
+    <string name="action_close_search">खोज बन्द गर्नुहोस्</string>
+    <string name="action_more">थप कार्यहरू</string>
+    <string name="a11y_expanded">विस्तार गरियो</string>
+    <string name="a11y_collapsed">संक्षिप्त गरियो</string>
+    <string name="a11y_loading_messages">सन्देशहरू लोड गर्दै</string>
+    <string name="conversations_empty_title">अहिलेसम्म कुनै सन्देशहरू छैनन्</string>
+    <string name="conversations_empty_subtitle">आगमन SMS यहाँ देखा पर्नेछ</string>
+    <string name="conversations_search_empty">\"%1$s\" को लागि केहि भेटिएन</string>
+    <string name="conversations_load_error">सन्देशहरू लोड गर्न सकिएन</string>
+    <string name="conversation_unknown">अज्ञात नम्बर</string>
+    <string name="conversation_unread_a11y">नपढिएको: %1$d</string>
+    <string name="conversation_select_prompt">कुराकानी चयन गर्नुहोस्</string>
+    <string name="retry">पुन: प्रयास गर्नुहोस्</string>
+
+    <string name="permission_rationale">सन्देशहरू पढ्न र पठाउन, SMS, सम्पर्कहरू, फोन र सूचनाहरूमा पहुँच अनुमति दिनुहोस्</string>
+    <string name="permission_allow">अनुमति दिनुहोस्</string>
+    <string name="permission_open_settings">सेटिङ्हरू खोल्नुहोस्</string>
+
+    <string name="default_sms_banner_title">पूर्वनिर्धारित SMS एप होइन</string>
+    <string name="default_sms_banner_action">पूर्वनिर्धारित रूपमा सेट गर्नुहोस्</string>
+
+    <string name="chat_back">पछाडि</string>
+    <string name="chat_empty">अहिलेसम्म कुनै सन्देशहरू छैनन्</string>
+    <string name="chat_new_hint">पहिलो सन्देश लेख्नुहोस्</string>
+    <string name="chat_input_placeholder">सन्देश</string>
+    <string name="chat_send">पठाउनुहोस्</string>
+    <string name="chat_mms_placeholder">मिडिया सन्देश (MMS)</string>
+    <string name="chat_status_sending">पठाउँदै</string>
+    <string name="chat_status_sent">पठाइयो</string>
+    <string name="chat_status_delivered">डेलिभर गरियो</string>
+    <string name="chat_status_not_delivered">पुर्याएको छैन</string>
+    <string name="chat_status_failed">पठाइएको छैन</string>
+    <string name="chat_sim_choose_title">बाट पठाउनुहोस्</string>
+    <string name="chat_sim_default">पूर्वनिर्धारित सिम</string>
+    <string name="chat_sim_default_with">पूर्वनिर्धारित सिम (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">सन्देशहरूलाई पठाउनको लागि पूर्वनिर्धारित SMS एप बनाउनुहोस्</string>
+    <string name="chat_send_failed_permission">सन्देशहरू पठाउन SMS पहुँच अनुमति दिनुहोस्</string>
+    <string name="chat_send_failed_generic">सन्देश पठाउन सकिएन</string>
+    <string name="chat_load_error">सन्देशहरू लोड गर्न सकिएन</string>
+
+    <string name="new_message_title">नयाँ सन्देश</string>
+    <string name="new_message_phone_label">फोन नम्बर</string>
+    <string name="new_message_start">लेख्नुहोस्</string>
+    <string name="cancel">रद्द गर्नुहोस्</string>
+
+    <string name="notification_channel_messages">सन्देशहरू</string>
+    <string name="notification_channel_description">आगमन एसएमएस</string>
+
+    <string name="date_today">आज</string>
+    <string name="date_yesterday">हिजो</string>
+
+    <string name="delete">मेट्नुहोस्</string>
+    <string name="chat_message_menu_copy">प्रतिलिपि गर्नुहोस्</string>
+    <string name="chat_message_menu_delete">मेट्नुहोस्</string>
+    <string name="chat_delete_message_title">सन्देश मेट्ने हो?</string>
+    <string name="chat_delete_message_text">सन्देश स्थायी रूपमा मेटिनेछ।</string>
+    <string name="chat_delete_failed">सन्देश मेटाउन सकिएन</string>
+    <string name="chat_copied">प्रतिलिपि गरियो</string>
+    <string name="chat_retry_action">पठाउने पुन: प्रयास गर्नुहोस्</string>
+    <string name="chat_action_call">कल गर्नुहोस्</string>
+    <string name="chat_action_contact">सम्पर्क खोल्नुहोस्</string>
+    <string name="chat_action_add_contact">सम्पर्कहरूमा थप्नुहोस्</string>
+
+    <string name="conversations_menu_delete">कुराकानी मेटाउनुहोस्</string>
+    <string name="conversations_delete_title">कुराकानी मेट्ने हो?</string>
+    <string name="conversations_delete_text">%1$s भएका सबै सन्देशहरू स्थायी रूपमा मेटिने छन्।</string>
+    <string name="conversations_deleted">कुराकानी मेटाइयो</string>
+    <string name="conversations_delete_failed">कुराकानी मेटाउन सकिएन</string>
+    <string name="conversations_action_settings">सेटिङहरू</string>
+    <string name="conversations_menu_archive">अभिलेख</string>
+    <string name="conversations_menu_unarchive">सङ्ग्रह रद्द गर्नुहोस्</string>
+    <string name="conversations_menu_block">ब्लक नम्बर</string>
+    <string name="conversations_block_title">ब्लक नम्बर?</string>
+    <string name="conversations_block_text">%1$s बाट सन्देशहरू लुकाइनेछ र तपाईंले सूचनाहरू प्राप्त गर्नुहुने छैन।</string>
+    <string name="conversations_block_confirm">ब्लक</string>
+    <string name="conversations_archived">कुराकानी अभिलेख राखियो</string>
+    <string name="conversations_blocked">नम्बर अवरुद्ध</string>
+
+    <string name="archive_title">अभिलेख</string>
+    <string name="archive_empty_title">अभिलेख खाली छ</string>
+    <string name="archive_empty_subtitle">तपाईंले संग्रह गर्नुभएका कुराकानीहरू यहाँ देखिनेछन्</string>
+    <string name="archive_load_error">अभिलेख लोड गर्न सकिएन</string>
+
+    <string name="blocked_title">अवरुद्ध नम्बरहरू</string>
+    <string name="blocked_empty_title">कुनै अवरुद्ध नम्बरहरू छैनन्</string>
+    <string name="blocked_empty_subtitle">अवरुद्ध नम्बरहरूबाट सन्देशहरू लुकेका छन् र तपाईंलाई सूचित गर्दैनन्</string>
+    <string name="blocked_unblock">अनब्लक गर्नुहोस्</string>
+    <string name="blocked_load_error">अवरुद्ध नम्बरहरू लोड गर्न सकिएन</string>
+
+    <string name="settings_title">सेटिङहरू</string>
+    <string name="settings_section_appearance">उपस्थिति</string>
+    <string name="settings_theme_title">विषयवस्तु</string>
+    <string name="settings_theme_system">प्रणाली</string>
+    <string name="settings_theme_light">उज्यालो</string>
+    <string name="settings_theme_dark">अँध्यारो</string>
+    <string name="settings_dynamic_color_title">गतिशील रंगहरू</string>
+    <string name="settings_dynamic_color_summary">एन्ड्रोइड १२ र नयाँ संस्करणमा वालपेपर रङहरू प्रयोग गर्नुहोस्</string>
+    <string name="settings_language">भाषा</string>
+    <string name="settings_language_system">प्रणाली भाषा</string>
+    <string name="language_search_empty">\"%1$s\" को लागि कुनै भाषा फेला परेन</string>
+    <string name="settings_section_notifications">सूचनाहरू</string>
+    <string name="settings_notifications_title">आगमन सन्देश सूचनाहरू</string>
+    <string name="settings_notifications_summary">नयाँ SMS को लागि सूचनाहरू र द्रुत जवाफ देखाउनुहोस्</string>
+    <string name="settings_notification_channel">प्रणाली सूचना सेटिङहरू</string>
+    <string name="settings_notification_channel_summary">ध्वनि, कम्पन र बाधा नदिनुहोस्</string>
+    <string name="settings_section_default_sim">पूर्वनिर्धारित सिम</string>
+    <string name="settings_default_sim_system">प्रणाली पूर्वनिर्धारित</string>
+    <string name="settings_section_widgets">गृह स्क्रिन</string>
+    <string name="settings_add_widget_title">विजेट थप्नुहोस्</string>
+    <string name="settings_add_widget_summary">गृह स्क्रिनमा भर्खरका कुराकानीहरू</string>
+    <string name="settings_section_about">बारे</string>
+    <string name="settings_version">संस्करण %1$s</string>
+    <string name="settings_about_privacy">सन्देशहरू यस यन्त्रमा मात्र पढ्न र भण्डारण गरिन्छ। एपले नेटवर्कमा केही पठाउँदैन।</string>
+
+    <string name="notification_action_reply">जवाफ दिनुहोस्</string>
+    <string name="notification_action_mark_read">पढेको रूपमा चिन्ह लगाउनुहोस्</string>
+    <string name="notification_reply_label">सन्देश</string>
+    <string name="notification_you">तपाईं</string>
+
+    <string name="widget_title">सन्देशहरू</string>
+    <string name="widget_empty">अहिलेसम्म कुनै सन्देशहरू छैनन्</string>
+    <string name="widget_no_permission">सन्देशहरूमा पहुँच छैन</string>
+    <string name="widget_no_permission_hint">एप खोल्नुहोस् र पहुँच अनुमति दिनुहोस्</string>
+    <string name="widget_description">गृह स्क्रिनमा भर्खरका कुराकानीहरू</string>
+    <string name="shortcut_new_message">नयाँ सन्देश</string>
+    <string name="shortcut_archive">अभिलेख</string>
+    <string name="shortcut_chat_long">%1$s सँग कुराकानी गर्नुहोस्</string>
+</resources>

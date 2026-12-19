@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Yatiyawinaka</string>
+
+    <string name="search_label">Thaqhata</string>
+    <string name="action_clear_search">Qhana thaqhaña</string>
+    <string name="action_close_search">Jist’antaña thaqhaña</string>
+    <string name="action_more">Juk’ampi lurawinakampi</string>
+    <string name="a11y_expanded">Jach’aptayata</string>
+    <string name="a11y_collapsed">Ukax t’unjatawa</string>
+    <string name="a11y_loading_messages">Yatiyawinak apkataña</string>
+    <string name="conversations_empty_title">Janiw kuna yatiyawinakas jichhakamax utjkiti</string>
+    <string name="conversations_empty_subtitle">SMS mantanirinakax akan uñstani</string>
+    <string name="conversations_search_empty">Janiw kunas “%1$s” ukatakix jikxataskiti.</string>
+    <string name="conversations_load_error">Janiw yatiyawinak apkatañjamäkiti</string>
+    <string name="conversation_unknown">Jan uñt’at jakhuwi</string>
+    <string name="conversation_unread_a11y">Jani uñakipt’aña: %1$d</string>
+    <string name="conversation_select_prompt">Mä aruskipäwi ajlliñani</string>
+    <string name="retry">Wasitat yantʼañamawa</string>
+
+    <string name="permission_rationale">Yatiyawinak uñakipañataki ukhamarak apayaniñatakix SMS, contactos, teléfono ukat yatiyawinakar mantañax jaysañawa</string>
+    <string name="permission_allow">Iyawsaña</string>
+    <string name="permission_open_settings">Jisk’a wakichawinaka</string>
+
+    <string name="default_sms_banner_title">Janiw SMS app ukax default ukhamäkiti</string>
+    <string name="default_sms_banner_action">Ukhama utt’ayata</string>
+
+    <string name="chat_back">Qhipa</string>
+    <string name="chat_empty">Janiw kuna yatiyawinakas jichhakamax utjkiti</string>
+    <string name="chat_new_hint">Nayrïr yatiyawi qillqañani</string>
+    <string name="chat_input_placeholder">Yatiya</string>
+    <string name="chat_send">Apayaña</string>
+    <string name="chat_mms_placeholder">Medios de comunicación ukan yatiyawipa (MMS) .</string>
+    <string name="chat_status_sending">Khitaña</string>
+    <string name="chat_status_sent">Apayata</string>
+    <string name="chat_status_delivered">Churata</string>
+    <string name="chat_status_not_delivered">Janiwa puriyatäkiti</string>
+    <string name="chat_status_failed">Janiw khitatakiti</string>
+    <string name="chat_sim_choose_title">Ukax akham sañ muni</string>
+    <string name="chat_sim_default">SIM ukax mä default ukhamawa</string>
+    <string name="chat_sim_default_with">SIM nayraqat (%1$s) .</string>
+    <string name="chat_sim_fallback">SIM %1$d ukat juk’ampinaka</string>
+    <string name="chat_send_failed_not_default">Mensajes ukax SMS app ukax predeterminado ukhamaw apayani</string>
+    <string name="chat_send_failed_permission">SMS ukar mantañax yatiyawinak apayaniñatakiw jaysaña</string>
+    <string name="chat_send_failed_generic">Janiw uka yatiyaw apayañjamäkänti</string>
+    <string name="chat_load_error">Janiw yatiyawinak apkatañjamäkiti</string>
+
+    <string name="new_message_title">Machaq yatiyawi</string>
+    <string name="new_message_phone_label">Teléfono ukan jakhupa</string>
+    <string name="new_message_start">Qillqaña</string>
+    <string name="cancel">Kansilaña</string>
+
+    <string name="notification_channel_messages">Yatiyawinaka</string>
+    <string name="notification_channel_description">SMS ukar mantañapataki</string>
+
+    <string name="date_today">Jichhüru</string>
+    <string name="date_yesterday">Wasüru</string>
+
+    <string name="delete">Phiskhsuña</string>
+    <string name="chat_message_menu_copy">Copia luraña</string>
+    <string name="chat_message_menu_delete">Phiskhsuña</string>
+    <string name="chat_delete_message_title">¿Mä yatiyawi chhaqtayaña?</string>
+    <string name="chat_delete_message_text">Uka yatiyawix wiñayatakiw chhaqtayatäni.</string>
+    <string name="chat_delete_failed">Janiw uka yatiyaw chhaqtayañjamäkiti</string>
+    <string name="chat_copied">Copiata</string>
+    <string name="chat_retry_action">Mayampi khithañataki yant’aña</string>
+    <string name="chat_action_call">Jawsaña</string>
+    <string name="chat_action_contact">Jisk’a uñt’ayawi</string>
+    <string name="chat_action_add_contact">Uñt’atanakaru yapxataña</string>
+
+    <string name="conversations_menu_delete">Arsuwi chhaqtayaña</string>
+    <string name="conversations_delete_title">¿Arst’äwi chhaqtayaña?</string>
+    <string name="conversations_delete_text">Taqi %1$s ukan yatiyawinakax wiñayatakiw chhaqtayatäni.</string>
+    <string name="conversations_deleted">Arsuwix chhaqtayatawa</string>
+    <string name="conversations_delete_failed">Janiw aruskipäwix chhaqtayañjamäkiti</string>
+    <string name="conversations_action_settings">Ukax mä juk’a pachanakanwa</string>
+    <string name="conversations_menu_archive">Imata</string>
+    <string name="conversations_menu_unarchive">Jan archivo uñt’ayaña</string>
+    <string name="conversations_menu_block">Bloque ukaxa jakhuwa</string>
+    <string name="conversations_block_title">Bloque jakhuwixa?</string>
+    <string name="conversations_block_text">%1$s ukan yatiyawinakapax imantatawa ukatx janiw yatiyawinak katuqapkaniti.</string>
+    <string name="conversations_block_confirm">Jark\'aña</string>
+    <string name="conversations_archived">Arsuwix archivado ukhamawa</string>
+    <string name="conversations_blocked">Jakhuwix jark’atawa</string>
+
+    <string name="archive_title">Imata</string>
+    <string name="archive_empty_title">Archivo ukax ch’usawa</string>
+    <string name="archive_empty_subtitle">Arxatatäki uka aruskipäwinakax akan uñstani</string>
+    <string name="archive_load_error">Janiw archivo ukar apkatañjamäkänti</string>
+
+    <string name="blocked_title">Jark’ata jakhunaka</string>
+    <string name="blocked_empty_title">Janiwa jark’ata jakhunaka utjkiti</string>
+    <string name="blocked_empty_subtitle">Jark’at jakhunakat yatiyawinakax imantatawa ukatx janiw yatiyatäkiti</string>
+    <string name="blocked_unblock">Jan jark’aqasiña</string>
+    <string name="blocked_load_error">Janiw jark’at jakhunak apkatañjamäkänti</string>
+
+    <string name="settings_title">Ukax mä juk’a pachanakanwa</string>
+    <string name="settings_section_appearance">Aparinsya</string>
+    <string name="settings_theme_title">Timatika</string>
+    <string name="settings_theme_system">Sistima</string>
+    <string name="settings_theme_light">Qhana</string>
+    <string name="settings_theme_dark">Ch\'amaka</string>
+    <string name="settings_dynamic_color_title">Dinámico saminaka</string>
+    <string name="settings_dynamic_color_summary">Android 12 ukat machaq wallpaper colores ukanakamp apnaqaña</string>
+    <string name="settings_language">Aru</string>
+    <string name="settings_language_system">Sistema aru</string>
+    <string name="language_search_empty">“%1$s” ukatakix janiw kuna arunakas jikxataskiti.</string>
+    <string name="settings_section_notifications">Yatiyawinaka</string>
+    <string name="settings_notifications_title">Yatiyawinak mantanir yatiyawinaka</string>
+    <string name="settings_notifications_summary">Yatiyawinak uñacht’ayaña ukat machaq SMS ukar jank’ak jaysaña</string>
+    <string name="settings_notification_channel">Sistema de notificación ukaxa utt’ayatawa</string>
+    <string name="settings_notification_channel_summary">Sonido, vibración ukat Jan ch’axwaña</string>
+    <string name="settings_section_default_sim">SIM ukax mä default ukhamawa</string>
+    <string name="settings_default_sim_system">Sistema ukax default ukhamawa</string>
+    <string name="settings_section_widgets">Pantalla qalltaña</string>
+    <string name="settings_add_widget_title">Widget ukar yapxataña</string>
+    <string name="settings_add_widget_summary">Jichha aruskipäwinakax pantalla de inicio ukan uñt’ayatawa</string>
+    <string name="settings_section_about">Ukxata</string>
+    <string name="settings_version">Versión ukax %1$s ukankiwa</string>
+    <string name="settings_about_privacy">Yatiyawinakax aka dispositivo ukan uñakipatawa ukat imatarakiwa. App ukax janiw kunas red ukar apayankiti.</string>
+
+    <string name="notification_action_reply">Jaysaña</string>
+    <string name="notification_action_mark_read">Marka kunjamtï liytʼatäki ukhama</string>
+    <string name="notification_reply_label">Yatiya</string>
+    <string name="notification_you">Juma</string>
+
+    <string name="widget_title">Yatiyawinaka</string>
+    <string name="widget_empty">Janiw kuna yatiyawinakas jichhakamax utjkiti</string>
+    <string name="widget_no_permission">Janiw yatiyawinakar mantañax utjkiti</string>
+    <string name="widget_no_permission_hint">App jist’araña ukat mantañax jaysaña</string>
+    <string name="widget_description">Jichha aruskipäwinakax pantalla de inicio ukan uñt’ayatawa</string>
+    <string name="shortcut_new_message">Machaq yatiyawi</string>
+    <string name="shortcut_archive">Imata</string>
+    <string name="shortcut_chat_long">%1$s ukampiw aruskipt’añama</string>
+</resources>

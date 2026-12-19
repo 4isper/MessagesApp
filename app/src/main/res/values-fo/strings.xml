@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Boð</string>
+
+    <string name="search_label">Leita</string>
+    <string name="action_clear_search">Rudda leitingina</string>
+    <string name="action_close_search">Lat leitingina aftur</string>
+    <string name="action_more">Fleiri tiltøk</string>
+    <string name="a11y_expanded">Víðkað</string>
+    <string name="a11y_collapsed">Kollaps</string>
+    <string name="a11y_loading_messages">Heinta boð</string>
+    <string name="conversations_empty_title">Eingi boð enn</string>
+    <string name="conversations_empty_subtitle">Innkomin sms koma at síggjast her</string>
+    <string name="conversations_search_empty">Einki funnið fyri “%1$s”</string>
+    <string name="conversations_load_error">Kundi ikki heinta boð</string>
+    <string name="conversation_unknown">Ókent tal</string>
+    <string name="conversation_unread_a11y">Ólisið: %1$d</string>
+    <string name="conversation_select_prompt">Vel eina samrøðu</string>
+    <string name="retry">Royn aftur</string>
+
+    <string name="permission_rationale">Fyri at lesa og senda boð, loyva atgongd til SMS, kontaktir, telefon og fráboðanir</string>
+    <string name="permission_allow">Loyva</string>
+    <string name="permission_open_settings">Opna innstillingar</string>
+
+    <string name="default_sms_banner_title">Ikki forsetta SMS-appin</string>
+    <string name="default_sms_banner_action">Set sum forsett</string>
+
+    <string name="chat_back">Aftur</string>
+    <string name="chat_empty">Eingi boð enn</string>
+    <string name="chat_new_hint">Skriva fyrstu boðini</string>
+    <string name="chat_input_placeholder">Boð</string>
+    <string name="chat_send">Senda</string>
+    <string name="chat_mms_placeholder">Miðlaboð (MMS)</string>
+    <string name="chat_status_sending">Sendi</string>
+    <string name="chat_status_sent">Sent</string>
+    <string name="chat_status_delivered">Úborið</string>
+    <string name="chat_status_not_delivered">Ikki avhendað</string>
+    <string name="chat_status_failed">Ikki sent</string>
+    <string name="chat_sim_choose_title">Send frá</string>
+    <string name="chat_sim_default">Forsett SIM-kort</string>
+    <string name="chat_sim_default_with">Forsett SIM-kort (%1$s)</string>
+    <string name="chat_sim_fallback">SIM-kort %1$d</string>
+    <string name="chat_send_failed_not_default">Ger Boð til forsetta SMS-appina at senda</string>
+    <string name="chat_send_failed_permission">Loyva SMS atgongd til at senda boð</string>
+    <string name="chat_send_failed_generic">Fekk ikki senda boðini</string>
+    <string name="chat_load_error">Kundi ikki heinta boð</string>
+
+    <string name="new_message_title">Nýggj boð</string>
+    <string name="new_message_phone_label">Telefonnummar</string>
+    <string name="new_message_start">Skriva</string>
+    <string name="cancel">strika</string>
+
+    <string name="notification_channel_messages">Boð</string>
+    <string name="notification_channel_description">Innkomandi sms</string>
+
+    <string name="date_today">Í dag</string>
+    <string name="date_yesterday">Í gjár</string>
+
+    <string name="delete">Strúka burtur</string>
+    <string name="chat_message_menu_copy">Avrit</string>
+    <string name="chat_message_menu_delete">Strúka burtur</string>
+    <string name="chat_delete_message_title">Strika boð?</string>
+    <string name="chat_delete_message_text">Boðini verða strikað endaliga.</string>
+    <string name="chat_delete_failed">Kundi ikki strika boðini</string>
+    <string name="chat_copied">Avritað</string>
+    <string name="chat_retry_action">Royn aftur at senda</string>
+    <string name="chat_action_call">Uppkall</string>
+    <string name="chat_action_contact">Opið samband</string>
+    <string name="chat_action_add_contact">Legg til kontaktir</string>
+
+    <string name="conversations_menu_delete">Strika samrøðu</string>
+    <string name="conversations_delete_title">Strika samrøðu?</string>
+    <string name="conversations_delete_text">Øll boð við %1$s verða strikað endaliga.</string>
+    <string name="conversations_deleted">Samrøða strikað</string>
+    <string name="conversations_delete_failed">Kundi ikki strika samrøðuna</string>
+    <string name="conversations_action_settings">Innstillingar</string>
+    <string name="conversations_menu_archive">Skráseta</string>
+    <string name="conversations_menu_unarchive">Avgoymsla</string>
+    <string name="conversations_menu_block">Blokknummar</string>
+    <string name="conversations_block_title">Blokknummar?</string>
+    <string name="conversations_block_text">Boð frá %1$s verða fjald og tú fært ikki fráboðanir.</string>
+    <string name="conversations_block_confirm">Kubbi</string>
+    <string name="conversations_archived">Samrøða arkiverað</string>
+    <string name="conversations_blocked">Nummar sperrað</string>
+
+    <string name="archive_title">Skráseta</string>
+    <string name="archive_empty_title">Skjalasavnið er tómt</string>
+    <string name="archive_empty_subtitle">Samrøður, sum tú arkiverar, verða vístar her</string>
+    <string name="archive_load_error">Kundi ikki heinta skjalasavnið</string>
+
+    <string name="blocked_title">Blokerað tøl</string>
+    <string name="blocked_empty_title">Eingi sperrað nummur</string>
+    <string name="blocked_empty_subtitle">Boð frá blokeraðum nummum eru fjald og boða tær ikki frá</string>
+    <string name="blocked_unblock">Avsperra</string>
+    <string name="blocked_load_error">Kundi ikki heinta sperrað nummur</string>
+
+    <string name="settings_title">Innstillingar</string>
+    <string name="settings_section_appearance">Koma</string>
+    <string name="settings_theme_title">Evni</string>
+    <string name="settings_theme_system">Skipan</string>
+    <string name="settings_theme_light">Ljós</string>
+    <string name="settings_theme_dark">Myrkur</string>
+    <string name="settings_dynamic_color_title">Dynamiskir litir</string>
+    <string name="settings_dynamic_color_summary">Brúka tapetslitirnar á Android 12 og nýggjari</string>
+    <string name="settings_language">Mál</string>
+    <string name="settings_language_system">Skipanarmál</string>
+    <string name="language_search_empty">Eingi mál eru funnin fyri “%1$s”</string>
+    <string name="settings_section_notifications">Fráboðanir</string>
+    <string name="settings_notifications_title">Innkomandi boð fráboðanir</string>
+    <string name="settings_notifications_summary">Vís fráboðanir og skjótt svar til nýggj SMS</string>
+    <string name="settings_notification_channel">Innstillingar fyri skipanarfráboðanir</string>
+    <string name="settings_notification_channel_summary">Ljóð, vibratiónir og Ikki órógva</string>
+    <string name="settings_section_default_sim">Forsett SIM-kort</string>
+    <string name="settings_default_sim_system">Forsett skipan</string>
+    <string name="settings_section_widgets">Heimaskermur</string>
+    <string name="settings_add_widget_title">Legg widget til</string>
+    <string name="settings_add_widget_summary">Nýggjari samrøður á heimasíðuni</string>
+    <string name="settings_section_about">Um</string>
+    <string name="settings_version">Útgáva %1$s</string>
+    <string name="settings_about_privacy">Boð verða bert lisin og goymd á hesum tólinum. Appin sendir einki til netið.</string>
+
+    <string name="notification_action_reply">Endurtaka</string>
+    <string name="notification_action_mark_read">Merk sum lisið</string>
+    <string name="notification_reply_label">Boð</string>
+    <string name="notification_you">Tú</string>
+
+    <string name="widget_title">Boð</string>
+    <string name="widget_empty">Eingi boð enn</string>
+    <string name="widget_no_permission">Eingin atgongd til boð</string>
+    <string name="widget_no_permission_hint">Lat appina upp og gev atgongd</string>
+    <string name="widget_description">Nýggjari samrøður á heimasíðuni</string>
+    <string name="shortcut_new_message">Nýggj boð</string>
+    <string name="shortcut_archive">Skráseta</string>
+    <string name="shortcut_chat_long">Kjak við %1$s</string>
+</resources>

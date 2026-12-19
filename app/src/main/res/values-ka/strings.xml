@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">შეტყობინებები</string>
+
+    <string name="search_label">ძიება</string>
+    <string name="action_clear_search">ძიების გასუფთავება</string>
+    <string name="action_close_search">დახურეთ ძებნა</string>
+    <string name="action_more">მეტი მოქმედებები</string>
+    <string name="a11y_expanded">გაფართოვდა</string>
+    <string name="a11y_collapsed">ჩამოინგრა</string>
+    <string name="a11y_loading_messages">იტვირთება შეტყობინებები</string>
+    <string name="conversations_empty_title">ჯერ არ არის შეტყობინებები</string>
+    <string name="conversations_empty_subtitle">შემომავალი SMS აქ გამოჩნდება</string>
+    <string name="conversations_search_empty">„%1$s“-ისთვის ვერაფერი მოიძებნა</string>
+    <string name="conversations_load_error">შეტყობინებების ჩატვირთვა ვერ მოხერხდა</string>
+    <string name="conversation_unknown">უცნობი ნომერი</string>
+    <string name="conversation_unread_a11y">წაუკითხავი: %1$d</string>
+    <string name="conversation_select_prompt">აირჩიეთ საუბარი</string>
+    <string name="retry">ხელახლა სცადეთ</string>
+
+    <string name="permission_rationale">შეტყობინებების წასაკითხად და გასაგზავნად, მიეცით წვდომა SMS-ზე, კონტაქტებზე, ტელეფონსა და შეტყობინებებზე</string>
+    <string name="permission_allow">დაშვება</string>
+    <string name="permission_open_settings">გახსენით პარამეტრები</string>
+
+    <string name="default_sms_banner_title">არ არის ნაგულისხმევი SMS აპი</string>
+    <string name="default_sms_banner_action">ნაგულისხმევად დაყენება</string>
+
+    <string name="chat_back">უკან</string>
+    <string name="chat_empty">ჯერ არ არის შეტყობინებები</string>
+    <string name="chat_new_hint">დაწერე პირველი შეტყობინება</string>
+    <string name="chat_input_placeholder">შეტყობინება</string>
+    <string name="chat_send">გაგზავნა</string>
+    <string name="chat_mms_placeholder">მედია შეტყობინება (MMS)</string>
+    <string name="chat_status_sending">გაგზავნა</string>
+    <string name="chat_status_sent">გაგზავნილი</string>
+    <string name="chat_status_delivered">მიწოდებული</string>
+    <string name="chat_status_not_delivered">არ არის მიწოდებული</string>
+    <string name="chat_status_failed">არ არის გაგზავნილი</string>
+    <string name="chat_sim_choose_title">გაგზავნა დან</string>
+    <string name="chat_sim_default">ნაგულისხმევი SIM</string>
+    <string name="chat_sim_default_with">ნაგულისხმევი SIM (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">გახადეთ Messages ნაგულისხმევი SMS აპი გასაგზავნად</string>
+    <string name="chat_send_failed_permission">მიეცით SMS წვდომის დაშვება შეტყობინებების გასაგზავნად</string>
+    <string name="chat_send_failed_generic">შეტყობინების გაგზავნა ვერ მოხერხდა</string>
+    <string name="chat_load_error">შეტყობინებების ჩატვირთვა ვერ მოხერხდა</string>
+
+    <string name="new_message_title">ახალი შეტყობინება</string>
+    <string name="new_message_phone_label">ტელეფონის ნომერი</string>
+    <string name="new_message_start">დაწერე</string>
+    <string name="cancel">გაუქმება</string>
+
+    <string name="notification_channel_messages">შეტყობინებები</string>
+    <string name="notification_channel_description">შემომავალი SMS</string>
+
+    <string name="date_today">დღეს</string>
+    <string name="date_yesterday">გუშინ</string>
+
+    <string name="delete">წაშლა</string>
+    <string name="chat_message_menu_copy">კოპირება</string>
+    <string name="chat_message_menu_delete">წაშლა</string>
+    <string name="chat_delete_message_title">წაშალოთ შეტყობინება?</string>
+    <string name="chat_delete_message_text">შეტყობინება სამუდამოდ წაიშლება.</string>
+    <string name="chat_delete_failed">შეტყობინების წაშლა ვერ მოხერხდა</string>
+    <string name="chat_copied">კოპირებულია</string>
+    <string name="chat_retry_action">ხელახლა სცადეთ გაგზავნა</string>
+    <string name="chat_action_call">დარეკეთ</string>
+    <string name="chat_action_contact">გახსენით კონტაქტი</string>
+    <string name="chat_action_add_contact">კონტაქტებში დამატება</string>
+
+    <string name="conversations_menu_delete">წაშალეთ საუბარი</string>
+    <string name="conversations_delete_title">წაშალოთ საუბარი?</string>
+    <string name="conversations_delete_text">ყველა შეტყობინება %1$s-ით სამუდამოდ წაიშლება.</string>
+    <string name="conversations_deleted">საუბარი წაიშალა</string>
+    <string name="conversations_delete_failed">მიმოწერის წაშლა ვერ მოხერხდა</string>
+    <string name="conversations_action_settings">პარამეტრები</string>
+    <string name="conversations_menu_archive">არქივი</string>
+    <string name="conversations_menu_unarchive">არქივი</string>
+    <string name="conversations_menu_block">ბლოკის ნომერი</string>
+    <string name="conversations_block_title">დაიბლოკოს ნომერი?</string>
+    <string name="conversations_block_text">%1$s-ის შეტყობინებები დაიმალება და თქვენ არ მიიღებთ შეტყობინებებს.</string>
+    <string name="conversations_block_confirm">ბლოკირება</string>
+    <string name="conversations_archived">საუბარი დაარქივებულია</string>
+    <string name="conversations_blocked">ნომერი დაბლოკილია</string>
+
+    <string name="archive_title">არქივი</string>
+    <string name="archive_empty_title">არქივი ცარიელია</string>
+    <string name="archive_empty_subtitle">თქვენ მიერ დაარქივებული საუბრები აქ გამოჩნდება</string>
+    <string name="archive_load_error">არქივის ჩატვირთვა ვერ მოხერხდა</string>
+
+    <string name="blocked_title">დაბლოკილი ნომრები</string>
+    <string name="blocked_empty_title">არ არის დაბლოკილი ნომრები</string>
+    <string name="blocked_empty_subtitle">დაბლოკილი ნომრებიდან შეტყობინებები იმალება და არ შეგატყობინებთ</string>
+    <string name="blocked_unblock">განბლოკვა</string>
+    <string name="blocked_load_error">დაბლოკილი ნომრების ჩატვირთვა ვერ მოხერხდა</string>
+
+    <string name="settings_title">პარამეტრები</string>
+    <string name="settings_section_appearance">გარეგნობა</string>
+    <string name="settings_theme_title">თემა</string>
+    <string name="settings_theme_system">სისტემა</string>
+    <string name="settings_theme_light">სინათლე</string>
+    <string name="settings_theme_dark">ბნელი</string>
+    <string name="settings_dynamic_color_title">დინამიური ფერები</string>
+    <string name="settings_dynamic_color_summary">გამოიყენეთ ფონის ფერები Android 12 და ახალ ვერსიაზე</string>
+    <string name="settings_language">ენა</string>
+    <string name="settings_language_system">სისტემის ენა</string>
+    <string name="language_search_empty">„%1$s“-ისთვის ენები ვერ მოიძებნა</string>
+    <string name="settings_section_notifications">შეტყობინებები</string>
+    <string name="settings_notifications_title">შემომავალი შეტყობინების შეტყობინებები</string>
+    <string name="settings_notifications_summary">შეტყობინებების ჩვენება და სწრაფი პასუხი ახალი SMS-ისთვის</string>
+    <string name="settings_notification_channel">სისტემის შეტყობინებების პარამეტრები</string>
+    <string name="settings_notification_channel_summary">ხმა, ვიბრაცია და არ შემაწუხოთ</string>
+    <string name="settings_section_default_sim">ნაგულისხმევი SIM</string>
+    <string name="settings_default_sim_system">სისტემის ნაგულისხმევი</string>
+    <string name="settings_section_widgets">საწყისი ეკრანი</string>
+    <string name="settings_add_widget_title">დაამატეთ ვიჯეტი</string>
+    <string name="settings_add_widget_summary">ბოლო საუბრები მთავარ ეკრანზე</string>
+    <string name="settings_section_about">შესახებ</string>
+    <string name="settings_version">ვერსია %1$s</string>
+    <string name="settings_about_privacy">შეტყობინებები იკითხება და ინახება მხოლოდ ამ მოწყობილობაზე. აპლიკაცია არაფერს აგზავნის ქსელში.</string>
+
+    <string name="notification_action_reply">პასუხი</string>
+    <string name="notification_action_mark_read">წაკითხულად მონიშვნა</string>
+    <string name="notification_reply_label">შეტყობინება</string>
+    <string name="notification_you">შენ</string>
+
+    <string name="widget_title">შეტყობინებები</string>
+    <string name="widget_empty">ჯერ არ არის შეტყობინებები</string>
+    <string name="widget_no_permission">შეტყობინებებზე წვდომა არ არის</string>
+    <string name="widget_no_permission_hint">გახსენით აპლიკაცია და დაუშვით წვდომა</string>
+    <string name="widget_description">ბოლო საუბრები მთავარ ეკრანზე</string>
+    <string name="shortcut_new_message">ახალი შეტყობინება</string>
+    <string name="shortcut_archive">არქივი</string>
+    <string name="shortcut_chat_long">ჩატი %1$s-თან</string>
+</resources>

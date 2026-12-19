@@ -5,8 +5,8 @@ import com.m4isper.messagesapp.domain.model.ThemeMode
 import kotlinx.coroutines.flow.Flow
 
 /**
- * Локальные настройки приложения: тема, цвета обоев, уведомления и SIM
- * по умолчанию. Наблюдение отдаёт текущее состояние сразу при подписке.
+ * Локальные настройки приложения: тема, цвета обоев, уведомления, SIM
+ * по умолчанию и язык. Наблюдение отдаёт текущее состояние сразу при подписке.
  */
 interface SettingsStore {
     fun observeSettings(): Flow<AppSettings>
@@ -18,4 +18,7 @@ interface SettingsStore {
     suspend fun setNotificationsEnabled(enabled: Boolean)
 
     suspend fun setDefaultSimId(subscriptionId: Int?)
+
+    /** Пустой тег — язык системы. */
+    suspend fun setAppLanguage(language: String)
 }

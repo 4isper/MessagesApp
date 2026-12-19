@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">سنیہے</string>
+
+    <string name="search_label">لبھنا</string>
+    <string name="action_clear_search">تلاش صاف کرو</string>
+    <string name="action_close_search">تلاش بند کرو</string>
+    <string name="action_more">ہور کم</string>
+    <string name="a11y_expanded">ودھایا گیا</string>
+    <string name="a11y_collapsed">ڈگ گیا</string>
+    <string name="a11y_loading_messages">سنیہے لوڈ ہو رئے نیں</string>
+    <string name="conversations_empty_title">اجے تک کوئی سنیہا نئیں آیا</string>
+    <string name="conversations_empty_subtitle">آن آلے ایس ایم ایس ایتھے آ جان گے</string>
+    <string name="conversations_search_empty">\"%1$s\" لئی کجھ نئیں لبھیا</string>
+    <string name="conversations_load_error">سنیہے لوڈ نئیں ہو سکے</string>
+    <string name="conversation_unknown">نامعلوم نمبر</string>
+    <string name="conversation_unread_a11y">نا پڑھیا: %1$d</string>
+    <string name="conversation_select_prompt">گل بات دا انتخاب کرو</string>
+    <string name="retry">دوبارہ کوشش کرو</string>
+
+    <string name="permission_rationale">سنیہے پڑھن تے گھلن لئی، ایس ایم ایس، رابطے، فون تے اطلاعواں تک رسائی دی اجازت دیو</string>
+    <string name="permission_allow">اجازت دینا</string>
+    <string name="permission_open_settings">ترتیبات کھولو</string>
+
+    <string name="default_sms_banner_title">ڈیفالٹ ایس ایم ایس ایپ نئیں</string>
+    <string name="default_sms_banner_action">ڈیفالٹ دے طور تے سیٹ کرو</string>
+
+    <string name="chat_back">کنڈھ</string>
+    <string name="chat_empty">اجے تک کوئی سنیہا نئیں آیا</string>
+    <string name="chat_new_hint">پہلا سنیہا لکھو</string>
+    <string name="chat_input_placeholder">سنیہہ</string>
+    <string name="chat_send">گھلو</string>
+    <string name="chat_mms_placeholder">میڈیا سنیہا (ایم ایم ایس)</string>
+    <string name="chat_status_sending">بھیج رہیا اے</string>
+    <string name="chat_status_sent">گھلیا</string>
+    <string name="chat_status_delivered">پہنچایا</string>
+    <string name="chat_status_not_delivered">پہنچایا نئیں گیا</string>
+    <string name="chat_status_failed">نئیں گھلیا گیا</string>
+    <string name="chat_sim_choose_title">توں بھیجو</string>
+    <string name="chat_sim_default">ڈیفالٹ سم</string>
+    <string name="chat_sim_default_with">ڈیفالٹ سم (%1$s)</string>
+    <string name="chat_sim_fallback">سم %1$d</string>
+    <string name="chat_send_failed_not_default">پیغامات نو بھیجن لئی ڈیفالٹ ایس ایم ایس ایپ بناؤ</string>
+    <string name="chat_send_failed_permission">پیغامات بھیجن لئی ایس ایم ایس تک رسائی دی اجازت دیو</string>
+    <string name="chat_send_failed_generic">سنیہا نئیں گھل سکیا</string>
+    <string name="chat_load_error">سنیہے لوڈ نئیں ہو سکے</string>
+
+    <string name="new_message_title">نواں سنیہا</string>
+    <string name="new_message_phone_label">فون نمبر</string>
+    <string name="new_message_start">لکھو</string>
+    <string name="cancel">منسوخ کرو</string>
+
+    <string name="notification_channel_messages">سنیہے</string>
+    <string name="notification_channel_description">آن آلے ایس ایم ایس</string>
+
+    <string name="date_today">آج</string>
+    <string name="date_yesterday">کل</string>
+
+    <string name="delete">مکاؤ</string>
+    <string name="chat_message_menu_copy">کاپی</string>
+    <string name="chat_message_menu_delete">مکاؤ</string>
+    <string name="chat_delete_message_title">سنیہا مٹاؤ؟</string>
+    <string name="chat_delete_message_text">سنیہا مستقل طور تے مٹا دتا جائے گا۔</string>
+    <string name="chat_delete_failed">سنیہا مٹایا نئیں جا سکیا</string>
+    <string name="chat_copied">کاپی کیتا گیا</string>
+    <string name="chat_retry_action">دوبارہ گھلن دی کوشش کرو</string>
+    <string name="chat_action_call">کال</string>
+    <string name="chat_action_contact">رابطہ کھولو</string>
+    <string name="chat_action_add_contact">رابطیاں چ شامل کرو</string>
+
+    <string name="conversations_menu_delete">گل بات مٹا دیو</string>
+    <string name="conversations_delete_title">گل بات نوں مٹاؤ؟</string>
+    <string name="conversations_delete_text">%1$s آلے سارے سنیہے مستقل طور تے مٹ دتے جان گے۔</string>
+    <string name="conversations_deleted">گل بات مٹا دتی گئی</string>
+    <string name="conversations_delete_failed">گل بات مٹائی نئیں جا سکی</string>
+    <string name="conversations_action_settings">ترتیبات</string>
+    <string name="conversations_menu_archive">آرکائیو کیتا</string>
+    <string name="conversations_menu_unarchive">ان آرکائیو</string>
+    <string name="conversations_menu_block">بلاک نمبر</string>
+    <string name="conversations_block_title">بلاک نمبر؟</string>
+    <string name="conversations_block_text">%1$s توں سنیہے لُکے رہن گے تے تہانوں نوٹیفکیشن نئیں ملے گی۔</string>
+    <string name="conversations_block_confirm">ڈکنا</string>
+    <string name="conversations_archived">گل بات آرکائیو کر دتی گئی</string>
+    <string name="conversations_blocked">نمبر بلاک کر دتا گیا</string>
+
+    <string name="archive_title">آرکائیو کیتا</string>
+    <string name="archive_empty_title">آرکائیو خالی اے</string>
+    <string name="archive_empty_subtitle">تہاڈے ولوں آرکائیو کیتیاں گئیاں گلاں باتاں ایتھے نظر آون گیاں</string>
+    <string name="archive_load_error">آرکائیو لوڈ نئیں ہو سکیا</string>
+
+    <string name="blocked_title">بلاک کیتے گئے نمبر</string>
+    <string name="blocked_empty_title">کوئی بلاک شدہ نمبر نئیں</string>
+    <string name="blocked_empty_subtitle">بلاک کیتے گئے نمبراں دے سنیہے لُکے ہوئے نیں تے تہانوں مطلع نئیں کردے</string>
+    <string name="blocked_unblock">ان بلاک</string>
+    <string name="blocked_load_error">بلاک کیتے گئے نمبر لوڈ نئیں ہو سکے</string>
+
+    <string name="settings_title">ترتیبات</string>
+    <string name="settings_section_appearance">دسنا</string>
+    <string name="settings_theme_title">موضوع</string>
+    <string name="settings_theme_system">نظام</string>
+    <string name="settings_theme_light">روشنی</string>
+    <string name="settings_theme_dark">کالا</string>
+    <string name="settings_dynamic_color_title">متحرک رنگ</string>
+    <string name="settings_dynamic_color_summary">اینڈروئیڈ 12 تے نویں تے وال پیپر دے رنگ ورتو</string>
+    <string name="settings_language">بولی</string>
+    <string name="settings_language_system">سسٹم دی بولی</string>
+    <string name="language_search_empty">\"%1$s\" لئی کوئی بولی نئیں لبھی</string>
+    <string name="settings_section_notifications">نوٹیفکیشن</string>
+    <string name="settings_notifications_title">آن آلے پیغام دی نوٹیفکیشن</string>
+    <string name="settings_notifications_summary">نویں ایس ایم ایس لئی نوٹیفکیشن تے فوری جواب وکھاؤ</string>
+    <string name="settings_notification_channel">سسٹم نوٹیفکیشن دی ترتیبات</string>
+    <string name="settings_notification_channel_summary">آواز، کمپن تے ڈسٹرب نہ کرو</string>
+    <string name="settings_section_default_sim">ڈیفالٹ سم</string>
+    <string name="settings_default_sim_system">سسٹم ڈیفالٹ</string>
+    <string name="settings_section_widgets">ہوم سکرین</string>
+    <string name="settings_add_widget_title">ویجٹ شامل کرو</string>
+    <string name="settings_add_widget_summary">ہوم سکرین تے حالیہ گل باتاں</string>
+    <string name="settings_section_about">دے بارے اچ</string>
+    <string name="settings_version">ورژن %1$s</string>
+    <string name="settings_about_privacy">سنیہے صرف اس آلے تے پڑھے تے محفوظ کیتے جاندے ہن۔ ایپ نیٹ ورک تے کجھ نئیں گھلدی۔</string>
+
+    <string name="notification_action_reply">جواب</string>
+    <string name="notification_action_mark_read">پڑھن دے طور تے نشان زد کرو</string>
+    <string name="notification_reply_label">سنیہہ</string>
+    <string name="notification_you">تسی</string>
+
+    <string name="widget_title">سنیہے</string>
+    <string name="widget_empty">اجے تک کوئی سنیہا نئیں آیا</string>
+    <string name="widget_no_permission">پیغامات تک کوئی رسائی نئیں</string>
+    <string name="widget_no_permission_hint">ایپ کھولو تے رسائی دی اجازت دیو</string>
+    <string name="widget_description">ہوم سکرین تے حالیہ گل باتاں</string>
+    <string name="shortcut_new_message">نواں سنیہا</string>
+    <string name="shortcut_archive">آرکائیو کیتا</string>
+    <string name="shortcut_chat_long">%1$s نال گل بات کرو</string>
+</resources>

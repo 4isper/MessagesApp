@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Shiga ni</string>
+
+    <string name="search_label">Gasawk</string>
+    <string name="action_clear_search">Tam ai hpe asan sha</string>
+    <string name="action_close_search">Tam ai hpe pat kau u</string>
+    <string name="action_more">Grau galaw ai lam ni</string>
+    <string name="a11y_expanded">Jat jat wa ai</string>
+    <string name="a11y_collapsed">Hten za mat sai</string>
+    <string name="a11y_loading_messages">Message ni hpe load galaw nga ai</string>
+    <string name="conversations_empty_title">Message n lu shi ai</string>
+    <string name="conversations_empty_subtitle">Ndai kaw shang wa ai SMS ni pru wa na re .</string>
+    <string name="conversations_search_empty">“%1$s” a matu hpa mung n mu lu ai</string>
+    <string name="conversations_load_error">Message n lu load galaw ai</string>
+    <string name="conversation_unknown">N chye ai nambat</string>
+    <string name="conversation_unread_a11y">N hti shi ai: %1$d</string>
+    <string name="conversation_select_prompt">Ga shaga ai lam hpe lata u</string>
+    <string name="retry">Bai shakut yu u</string>
+
+    <string name="permission_rationale">Message ni hpe hti nna sa na matu, SMS, matut mahkai lam, phone hte ndau shana ai lam ni hpe ahkang jaw u</string>
+    <string name="permission_allow">Ahkang jaw ai</string>
+    <string name="permission_open_settings">Setting ni hpe hpaw u</string>
+
+    <string name="default_sms_banner_title">SMS app n re</string>
+    <string name="default_sms_banner_action">Default hku nna tawn da ai</string>
+
+    <string name="chat_back">Hting nut ai</string>
+    <string name="chat_empty">Message n lu shi ai</string>
+    <string name="chat_new_hint">Shawng na shiga hpe ka u .</string>
+    <string name="chat_input_placeholder">Matsun maroi laika</string>
+    <string name="chat_send">Sa ai</string>
+    <string name="chat_mms_placeholder">Shiga shapoi ai shiga (MMS)</string>
+    <string name="chat_status_sending">Shagun dat ai</string>
+    <string name="chat_status_sent">Shagun dat ai</string>
+    <string name="chat_status_delivered">Hkrang shaw da sai</string>
+    <string name="chat_status_not_delivered">N lu sa ya ai</string>
+    <string name="chat_status_failed">N shagun dat ai</string>
+    <string name="chat_sim_choose_title">kaw nna sa dat u.</string>
+    <string name="chat_sim_default">Default SIM</string>
+    <string name="chat_sim_default_with">SIM hpe shawng tawn da ai (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Messages hpe SMS app hku nna shagun u</string>
+    <string name="chat_send_failed_permission">Message sa na matu SMS shang na ahkang jaw u</string>
+    <string name="chat_send_failed_generic">Message n lu sa dat ai</string>
+    <string name="chat_load_error">Message n lu load galaw ai</string>
+
+    <string name="new_message_title">Shiga nnan</string>
+    <string name="new_message_phone_label">Phone nambat</string>
+    <string name="new_message_start">Ka ai</string>
+    <string name="cancel">dawm kau ai</string>
+
+    <string name="notification_channel_messages">Shiga ni</string>
+    <string name="notification_channel_description">Shang wa ai SMS</string>
+
+    <string name="date_today">Daini</string>
+    <string name="date_yesterday">Mani</string>
+
+    <string name="delete">Shaprai kau ai</string>
+    <string name="chat_message_menu_copy">Copy galaw ai</string>
+    <string name="chat_message_menu_delete">Shaprai kau ai</string>
+    <string name="chat_delete_message_title">Message hpe yeng seng kau na kun?</string>
+    <string name="chat_delete_message_text">Dai message hpe prat tup delete galaw kau na re.</string>
+    <string name="chat_delete_failed">Message hpe n mai yeng seng kau ai</string>
+    <string name="chat_copied">Copy galaw da ai</string>
+    <string name="chat_retry_action">Bai shagun shakut u</string>
+    <string name="chat_action_call">Shaga ai</string>
+    <string name="chat_action_contact">Matut mahkai hpaw u</string>
+    <string name="chat_action_add_contact">Matut mahkai lam ni hta jat bang u</string>
+
+    <string name="conversations_menu_delete">Ga shaga ai lam hpe yeng seng kau u</string>
+    <string name="conversations_delete_title">Ga shaga ai lam hpe delete galaw na kun?</string>
+    <string name="conversations_delete_text">%1$s lawm ai message yawng hpe prat tup delete galaw kau na re.</string>
+    <string name="conversations_deleted">Ga shaga ai lam hpe yeng seng kau sai</string>
+    <string name="conversations_delete_failed">Ga shaga ai lam hpe n mai yeng seng kau ai</string>
+    <string name="conversations_action_settings">Setting ni</string>
+    <string name="conversations_menu_archive">Hkam la lu ai</string>
+    <string name="conversations_menu_unarchive">Archive n galaw ai</string>
+    <string name="conversations_menu_block">Block nambat</string>
+    <string name="conversations_block_title">Block nambat?</string>
+    <string name="conversations_block_text">%1$s kaw na message ni hpe makoi da nna, notification n lu na re.</string>
+    <string name="conversations_block_confirm">Pat shingdang ai</string>
+    <string name="conversations_archived">Ga shaga ai lam hpe shinggyin tawn da ai</string>
+    <string name="conversations_blocked">Nambat pat da ai</string>
+
+    <string name="archive_title">Hkam la lu ai</string>
+    <string name="archive_empty_title">Archive gaw n nga ai</string>
+    <string name="archive_empty_subtitle">Nang archive galaw da ai ga shaga ai lam ni ndai kaw pru wa na re</string>
+    <string name="archive_load_error">Archive hpe n mai hpaw ai</string>
+
+    <string name="blocked_title">Block galaw da ai nambat ni</string>
+    <string name="blocked_empty_title">Block galaw da ai nambat n nga ai</string>
+    <string name="blocked_empty_subtitle">Block galaw da ai nambat ni kaw na message ni hpe makoi da nna nang hpe n shana ya ai</string>
+    <string name="blocked_unblock">Hkap hpaw u</string>
+    <string name="blocked_load_error">Block galaw da ai nambat ni hpe n mai bang ai</string>
+
+    <string name="settings_title">Setting ni</string>
+    <string name="settings_section_appearance">Nsam</string>
+    <string name="settings_theme_title">Ga baw</string>
+    <string name="settings_theme_system">Lai len</string>
+    <string name="settings_theme_light">Nhtoi</string>
+    <string name="settings_theme_dark">Chyang ai</string>
+    <string name="settings_dynamic_color_title">Dynamic nsam ni</string>
+    <string name="settings_dynamic_color_summary">Android 12 hte dai hta grau nnan ai ni hta wallpaper nsam ni hpe lang u</string>
+    <string name="settings_language">Ga</string>
+    <string name="settings_language_system">System ga</string>
+    <string name="language_search_empty">“%1$s” a matu ga n mu lu ai</string>
+    <string name="settings_section_notifications">Shana shana ai lam ni</string>
+    <string name="settings_notifications_title">Shang wa ai shiga shana ai lam ni</string>
+    <string name="settings_notifications_summary">SMS nnan a matu ndau shana ai lam ni hpe madun nna lawan bai htang u</string>
+    <string name="settings_notification_channel">System shana shana ai lam</string>
+    <string name="settings_notification_channel_summary">Nsen, katsi katsang hte hkum sharu shatsang</string>
+    <string name="settings_section_default_sim">Default SIM</string>
+    <string name="settings_default_sim_system">System npawt nhpang</string>
+    <string name="settings_section_widgets">Nta screen</string>
+    <string name="settings_add_widget_title">Widget hpe bang u</string>
+    <string name="settings_add_widget_summary">Home screen kaw na nau nna ai aten hta tsun shaga ai lam ni</string>
+    <string name="settings_section_about">A lam</string>
+    <string name="settings_version">Laksan %1$s</string>
+    <string name="settings_about_privacy">Message ni hpe ndai device kaw sha hti nna shinggyin tawn da ai. Dai app gaw network de hpa mung n sa ya ai.</string>
+
+    <string name="notification_action_reply">Nhtang ai</string>
+    <string name="notification_action_mark_read">Hti ngut sai hpe masat da u</string>
+    <string name="notification_reply_label">Matsun maroi laika</string>
+    <string name="notification_you">Nang</string>
+
+    <string name="widget_title">Shiga ni</string>
+    <string name="widget_empty">Message n lu shi ai</string>
+    <string name="widget_no_permission">Message ni hpe n mai lang ai</string>
+    <string name="widget_no_permission_hint">App hpe hpaw nna shang na ahkang jaw u .</string>
+    <string name="widget_description">Home screen kaw na nau nna ai aten hta tsun shaga ai lam ni</string>
+    <string name="shortcut_new_message">Shiga nnan</string>
+    <string name="shortcut_archive">Hkam la lu ai</string>
+    <string name="shortcut_chat_long">%1$s hte ga shaga u</string>
+</resources>

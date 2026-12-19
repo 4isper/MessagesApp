@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Melaetša</string>
+
+    <string name="search_label">Nyaka</string>
+    <string name="action_clear_search">Patlo e hlakileng</string>
+    <string name="action_close_search">Tswala nyakišišo</string>
+    <string name="action_more">Ditiro tše dingwe</string>
+    <string name="a11y_expanded">E atološitšwe</string>
+    <string name="a11y_collapsed">E phuhlame</string>
+    <string name="a11y_loading_messages">Go laetša melaetša</string>
+    <string name="conversations_empty_title">Ga go na melaetša go fihla ga bjale</string>
+    <string name="conversations_empty_subtitle">SMS yeo e tsenago e tla tšwelela mo</string>
+    <string name="conversations_search_empty">Ga go selo seo se hweditšwego bakeng sa “%1$s” .</string>
+    <string name="conversations_load_error">Ga se ya kgona go laetša melaetša</string>
+    <string name="conversation_unknown">Nomoro yeo e sa tsebjego</string>
+    <string name="conversation_unread_a11y">Ga se ya balwa: %1$d</string>
+    <string name="conversation_select_prompt">Kgetha poledišano</string>
+    <string name="retry">Leka gape</string>
+
+    <string name="permission_rationale">Go bala le go romela melaetša, dumelela phihlelelo go SMS, dikgokagano, mogala le ditsebišo</string>
+    <string name="permission_allow">Dumelela</string>
+    <string name="permission_open_settings">Bula di-setting</string>
+
+    <string name="default_sms_banner_title">E sego tirišo ya SMS ya go se fetoge</string>
+    <string name="default_sms_banner_action">Beha bjalo ka default</string>
+
+    <string name="chat_back">Morago</string>
+    <string name="chat_empty">Ga go na melaetša go fihla ga bjale</string>
+    <string name="chat_new_hint">Ngwala molaetša wa mathomo</string>
+    <string name="chat_input_placeholder">Molaetša</string>
+    <string name="chat_send">Romela</string>
+    <string name="chat_mms_placeholder">Molaetša wa boraditaba (MMS) .</string>
+    <string name="chat_status_sending">Go romela</string>
+    <string name="chat_status_sent">Rometše</string>
+    <string name="chat_status_delivered">Rometšwe</string>
+    <string name="chat_status_not_delivered">Ga se ya tlišwa</string>
+    <string name="chat_status_failed">Ga se ya romelwa</string>
+    <string name="chat_sim_choose_title">Romela go tšwa go</string>
+    <string name="chat_sim_default">SIM ya kamehla</string>
+    <string name="chat_sim_default_with">SIM ya kamehla (%1$s) .</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Dira gore Melaetša e be tirišo ya SMS ya go se fetoge yeo o swanetšego go e romela</string>
+    <string name="chat_send_failed_permission">Dumelela phihlelelo ya SMS go romela melaetša</string>
+    <string name="chat_send_failed_generic">Ga se a kgona go romela molaetša</string>
+    <string name="chat_load_error">Ga se ya kgona go laetša melaetša</string>
+
+    <string name="new_message_title">Molaetša o mofsa</string>
+    <string name="new_message_phone_label">Nomoro ya mogala</string>
+    <string name="new_message_start">Ngwala</string>
+    <string name="cancel">Khansela</string>
+
+    <string name="notification_channel_messages">Melaetša</string>
+    <string name="notification_channel_description">SMS yeo e tsenago</string>
+
+    <string name="date_today">Lehono</string>
+    <string name="date_yesterday">Maabane</string>
+
+    <string name="delete">Phumola</string>
+    <string name="chat_message_menu_copy">Khopiša</string>
+    <string name="chat_message_menu_delete">Phumola</string>
+    <string name="chat_delete_message_title">Phimola molaetsa?</string>
+    <string name="chat_delete_message_text">Molaetša o tla phumolwa sa ruri.</string>
+    <string name="chat_delete_failed">Ga se ya kgona go phumola molaetša</string>
+    <string name="chat_copied">E kopišitšwe</string>
+    <string name="chat_retry_action">Leka gape go romela</string>
+    <string name="chat_action_call">Bitša</string>
+    <string name="chat_action_contact">Bula ikopanye le</string>
+    <string name="chat_action_add_contact">Oketša go dikgokagano</string>
+
+    <string name="conversations_menu_delete">Phimola poledišano</string>
+    <string name="conversations_delete_title">Phimola poledišano?</string>
+    <string name="conversations_delete_text">Melaetša ka moka yeo e nago le %1$s e tla phumolwa sa ruri.</string>
+    <string name="conversations_deleted">Poledišano e phumotšwe</string>
+    <string name="conversations_delete_failed">Ga se ya kgona go phumola poledišano</string>
+    <string name="conversations_action_settings">Dipeakanyo</string>
+    <string name="conversations_menu_archive">Bokgobadingwalo</string>
+    <string name="conversations_menu_unarchive">Unarchive</string>
+    <string name="conversations_menu_block">Nomoro ya boloko</string>
+    <string name="conversations_block_title">Nomoro ya boloko?</string>
+    <string name="conversations_block_text">Melaetša go tšwa go %1$s e tla utilwe gomme o ka se hwetše ditsebišo.</string>
+    <string name="conversations_block_confirm">Thibela</string>
+    <string name="conversations_archived">Poledišano e bolokilwe</string>
+    <string name="conversations_blocked">Nomoro e thibetšwe</string>
+
+    <string name="archive_title">Bokgobadingwalo</string>
+    <string name="archive_empty_title">Archive ga e na selo</string>
+    <string name="archive_empty_subtitle">Dipoledišano tšeo o di bolokago di tla tšwelela mo</string>
+    <string name="archive_load_error">Ga se ya kgona go laetša polokelo</string>
+
+    <string name="blocked_title">Dinomoro tše di thibetšwego</string>
+    <string name="blocked_empty_title">Ga go na dinomoro tše di thibetšwego</string>
+    <string name="blocked_empty_subtitle">Melaetša go tšwa go dinomoro tše di thibetšwego e utilwe gomme ga e go tsebiše</string>
+    <string name="blocked_unblock">Unblock</string>
+    <string name="blocked_load_error">Ga se ya kgona go laetša dinomoro tše di thibetšwego</string>
+
+    <string name="settings_title">Dipeakanyo</string>
+    <string name="settings_section_appearance">Ponagalo</string>
+    <string name="settings_theme_title">Tabataba</string>
+    <string name="settings_theme_system">Tshepedišo</string>
+    <string name="settings_theme_light">Seetša</string>
+    <string name="settings_theme_dark">Leswiswi</string>
+    <string name="settings_dynamic_color_title">Mebala ya mafolofolo</string>
+    <string name="settings_dynamic_color_summary">Diriša mebala ya wallpaper go Android 12 le tše mpsha</string>
+    <string name="settings_language">Polelo</string>
+    <string name="settings_language_system">Polelo ya tshepedišo</string>
+    <string name="language_search_empty">Ga go na maleme a hweditšwego bakeng sa “%1$s” .</string>
+    <string name="settings_section_notifications">Ditsebišo</string>
+    <string name="settings_notifications_title">Ditsebišo tša molaetša wo o tsenago</string>
+    <string name="settings_notifications_summary">Bontšha ditsebišo le karabo ya ka pela ya SMS ye mpsha</string>
+    <string name="settings_notification_channel">Dipeakanyo tša tsebišo ya tshepedišo</string>
+    <string name="settings_notification_channel_summary">Modumo, thothomelo le O se ke wa tshwenya</string>
+    <string name="settings_section_default_sim">SIM ya kamehla</string>
+    <string name="settings_default_sim_system">Tshepedišo ya go se fetoge</string>
+    <string name="settings_section_widgets">Skrine sa lapeng</string>
+    <string name="settings_add_widget_title">Add widget</string>
+    <string name="settings_add_widget_summary">Dipoledišano tša morago bjale skrineng sa gae</string>
+    <string name="settings_section_about">Mabapi le</string>
+    <string name="settings_version">Phetolelo %1$s</string>
+    <string name="settings_about_privacy">Melaetsa e balwa le bolokwa feela ka sesebediswa sena. Tiriso ye ga e romele selo go netweke.</string>
+
+    <string name="notification_action_reply">Fetola</string>
+    <string name="notification_action_mark_read">Swaya bjalo ka ge go balwa</string>
+    <string name="notification_reply_label">Molaetša</string>
+    <string name="notification_you">Wena</string>
+
+    <string name="widget_title">Melaetša</string>
+    <string name="widget_empty">Ga go na melaetša go fihla ga bjale</string>
+    <string name="widget_no_permission">Ga go na phihlelelo ya melaetša</string>
+    <string name="widget_no_permission_hint">Bula tiriso ye gomme o dumelele phihlelelo</string>
+    <string name="widget_description">Dipoledišano tša morago bjale skrineng sa gae</string>
+    <string name="shortcut_new_message">Molaetša o mofsa</string>
+    <string name="shortcut_archive">Bokgobadingwalo</string>
+    <string name="shortcut_chat_long">Moqoqo le %1$s</string>
+</resources>

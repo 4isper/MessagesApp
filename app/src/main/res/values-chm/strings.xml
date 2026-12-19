@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Увер-влак</string>
+
+    <string name="search_label">Кычалаш</string>
+    <string name="action_clear_search">Кычалмашым рашемдыза</string>
+    <string name="action_close_search">Кычалмашым петыраш</string>
+    <string name="action_more">Шукырак действий</string>
+    <string name="a11y_expanded">Кумдаҥдыме</string>
+    <string name="a11y_collapsed">Пудырген</string>
+    <string name="a11y_loading_messages">Увер-влакым загрузка</string>
+    <string name="conversations_empty_title">Эше серыш уке</string>
+    <string name="conversations_empty_subtitle">Тыште пурышо СМС-влак лектыт</string>
+    <string name="conversations_search_empty">«%1$s» верч нимомат мумо огыл</string>
+    <string name="conversations_load_error">Увер-влакым пуртен кертын огыл</string>
+    <string name="conversation_unknown">Палыдыме числа</string>
+    <string name="conversation_unread_a11y">Луддымо: %1$d</string>
+    <string name="conversation_select_prompt">Мутланымашым ойырен налза</string>
+    <string name="retry">Уэш тӧчен ончо</string>
+
+    <string name="permission_rationale">Серышым лудаш да колташ, смс деке пураш йӧным пуаш, контакт, телефон да увертарымаш</string>
+    <string name="permission_allow">Кӧнеда</string>
+    <string name="permission_open_settings">Параметр-влакым почаш</string>
+
+    <string name="default_sms_banner_title">СМС-ан приложений огыл</string>
+    <string name="default_sms_banner_action">Умолчание семын шындаш</string>
+
+    <string name="chat_back">Ончыч</string>
+    <string name="chat_empty">Эше серыш уке</string>
+    <string name="chat_new_hint">Икымше серышым возо</string>
+    <string name="chat_input_placeholder">Каласе</string>
+    <string name="chat_send">Жөнөтүү</string>
+    <string name="chat_mms_placeholder">Медиа-увер (MMS)</string>
+    <string name="chat_status_sending">Колтымаш</string>
+    <string name="chat_status_sent">Колташ</string>
+    <string name="chat_status_delivered">Намиен шукташ</string>
+    <string name="chat_status_not_delivered">Колтымо огыл</string>
+    <string name="chat_status_failed">Колтымо огыл</string>
+    <string name="chat_sim_choose_title">гыч колташ</string>
+    <string name="chat_sim_default">SIM-карта умолчание</string>
+    <string name="chat_sim_default_with">SIM-карта (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Увер-влакым колташ умолчаний SMS-ан приложенийыш савырен</string>
+    <string name="chat_send_failed_permission">Серышым колташ SMS-лан пураш йӧным пуыза</string>
+    <string name="chat_send_failed_generic">Серышым колтен кертме огыл</string>
+    <string name="chat_load_error">Увер-влакым пуртен кертын огыл</string>
+
+    <string name="new_message_title">У серыш</string>
+    <string name="new_message_phone_label">Телефон номер</string>
+    <string name="new_message_start">Возат</string>
+    <string name="cancel">Шӧраш</string>
+
+    <string name="notification_channel_messages">Увер-влак</string>
+    <string name="notification_channel_description">Пурышо СМС-влак</string>
+
+    <string name="date_today">Таче</string>
+    <string name="date_yesterday">Кечээ</string>
+
+    <string name="delete">Кораҥдаш</string>
+    <string name="chat_message_menu_copy">Копий</string>
+    <string name="chat_message_menu_delete">Кораҥдаш</string>
+    <string name="chat_delete_message_title">Уверым кораҥдаш?</string>
+    <string name="chat_delete_message_text">Увер мӧҥгешла кораҥдалтеш.</string>
+    <string name="chat_delete_failed">Уверым кораҥден кертме огыл</string>
+    <string name="chat_copied">Копироватлыме</string>
+    <string name="chat_retry_action">Уэш колташ тӧчен ончо</string>
+    <string name="chat_action_call">Звонитлаш</string>
+    <string name="chat_action_contact">Контакт почаш</string>
+    <string name="chat_action_add_contact">Контакт-влак деке ешараш</string>
+
+    <string name="conversations_menu_delete">Мутланымашым кораҥдаш</string>
+    <string name="conversations_delete_title">Мутланымашым кораҥдаш?</string>
+    <string name="conversations_delete_text">%1$s дене чыла каласымаш мӧҥгешла кораҥдалтеш.</string>
+    <string name="conversations_deleted">Мутланымаш кораҥдыме</string>
+    <string name="conversations_delete_failed">Мутланымашым кораҥден кертме огыл</string>
+    <string name="conversations_action_settings">Параметр-влак</string>
+    <string name="conversations_menu_archive">Архив</string>
+    <string name="conversations_menu_unarchive">Архив деч кораҥдаш</string>
+    <string name="conversations_menu_block">Блок номер</string>
+    <string name="conversations_block_title">Блок номер?</string>
+    <string name="conversations_block_text">%1$s гыч серыш-влак шылтыме лийыт да те увертарымашым огыда нал.</string>
+    <string name="conversations_block_confirm">Блок</string>
+    <string name="conversations_archived">Мутланымаш архивыште</string>
+    <string name="conversations_blocked">Номер блокироватлыме</string>
+
+    <string name="archive_title">Архив</string>
+    <string name="archive_empty_title">Архив пуста</string>
+    <string name="archive_empty_subtitle">Архивироватлыме мутланымаш-влак тыште койыт</string>
+    <string name="archive_load_error">Архивым почын кертме огыл</string>
+
+    <string name="blocked_title">Блокироватлыме номер-влак</string>
+    <string name="blocked_empty_title">Блокироватлыме номер-влак уке улыт</string>
+    <string name="blocked_empty_subtitle">Блокироватлыме номер-влак гыч серыш-влак тайнышт да тендам огыт увертаре</string>
+    <string name="blocked_unblock">Разблокироватлаш</string>
+    <string name="blocked_load_error">Блокироватлыме номер-влакым загрузитлен кертын огыл</string>
+
+    <string name="settings_title">Параметр-влак</string>
+    <string name="settings_section_appearance">Тӱжвал тӱс</string>
+    <string name="settings_theme_title">Темыжат</string>
+    <string name="settings_theme_system">Система</string>
+    <string name="settings_theme_light">Тӱня</string>
+    <string name="settings_theme_dark">Шем</string>
+    <string name="settings_dynamic_color_title">Динамический тӱс-влак</string>
+    <string name="settings_dynamic_color_summary">Android 12 да у версийлаште обойым кучылтман</string>
+    <string name="settings_language">Йылме</string>
+    <string name="settings_language_system">Системный йылме</string>
+    <string name="language_search_empty">«%1$s» йылме-влакым мумо огыл</string>
+    <string name="settings_section_notifications">Увертарымаш-влак</string>
+    <string name="settings_notifications_title">Толшо увертарымаш-влак</string>
+    <string name="settings_notifications_summary">У SMS-лан увертарымашым да писын вашмутым ончыктыза</string>
+    <string name="settings_notification_channel">Системым увертарыме параметр-влак</string>
+    <string name="settings_notification_channel_summary">Йӱк, вибраций да ит тургыжландаре</string>
+    <string name="settings_section_default_sim">SIM-карта умолчание</string>
+    <string name="settings_default_sim_system">Системын умолчанийже</string>
+    <string name="settings_section_widgets">Тӱҥ экран</string>
+    <string name="settings_add_widget_title">Виджетым ешарыза</string>
+    <string name="settings_add_widget_summary">Тӱҥ экраныште пытартыш мутланымаш-влак</string>
+    <string name="settings_section_about">Жөнүндө</string>
+    <string name="settings_version">%1$s версий</string>
+    <string name="settings_about_privacy">Увер-влак тиде ӱзгарыште гына лудалтыт да аралалтыт. Приложений сетьыш нимомат ок колто.</string>
+
+    <string name="notification_action_reply">Жооп бер</string>
+    <string name="notification_action_mark_read">Лудмо семын палемдыза</string>
+    <string name="notification_reply_label">Каласе</string>
+    <string name="notification_you">Сен</string>
+
+    <string name="widget_title">Увер-влак</string>
+    <string name="widget_empty">Эше серыш уке</string>
+    <string name="widget_no_permission">Увер-влак деке пураш лиймаш уке</string>
+    <string name="widget_no_permission_hint">Приложенийым почса да пураш эрыкым пуыза</string>
+    <string name="widget_description">Тӱҥ экраныште пытартыш мутланымаш-влак</string>
+    <string name="shortcut_new_message">У серыш</string>
+    <string name="shortcut_archive">Архив</string>
+    <string name="shortcut_chat_long">%1$s дене мутланымаш</string>
+</resources>

@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Ki khubor</string>
+
+    <string name="search_label">Wad</string>
+    <string name="action_clear_search">Pynkhuid ia ka jingwad</string>
+    <string name="action_close_search">Khang ia ka jingwad</string>
+    <string name="action_more">Kiwei pat ki jingleh</string>
+    <string name="a11y_expanded">La pynheh</string>
+    <string name="a11y_collapsed">La pynpra</string>
+    <string name="a11y_loading_messages">Ka jingpynrung ia ki khubor</string>
+    <string name="conversations_empty_title">Ym pat don khubor</string>
+    <string name="conversations_empty_subtitle">Ki SMS kiba wan kin paw hangne ​​.</string>
+    <string name="conversations_search_empty">Ym shym la lap ei ei na ka bynta “%1$s”</string>
+    <string name="conversations_load_error">Ym lah ban load ia ki khubor</string>
+    <string name="conversation_unknown">U nombar bym tip</string>
+    <string name="conversation_unread_a11y">Ym pat pule: %1$d</string>
+    <string name="conversation_select_prompt">Jied ia ka jingiakren .</string>
+    <string name="retry">Pyrshang biang</string>
+
+    <string name="permission_rationale">Ban pule bad phah khubor, ailad ban ioh ia ki SMS, ki jingiakynduh, ki phone bad ki jingpynbna .</string>
+    <string name="permission_allow">Shah</string>
+    <string name="permission_open_settings">Plie ia ki jingpynbeit</string>
+
+    <string name="default_sms_banner_title">Ka app SMS ba la buh lypa</string>
+    <string name="default_sms_banner_action">Set kum ka jingpynkylla</string>
+
+    <string name="chat_back">Ka met</string>
+    <string name="chat_empty">Ym pat don khubor</string>
+    <string name="chat_new_hint">Thoh ia ka khubor kaba nyngkong .</string>
+    <string name="chat_input_placeholder">Khubor</string>
+    <string name="chat_send">Phah</string>
+    <string name="chat_mms_placeholder">Ka khubor jong ki lad pathai khubor (MMS)</string>
+    <string name="chat_status_sending">Ka jingphah</string>
+    <string name="chat_status_sent">La phah</string>
+    <string name="chat_status_delivered">La pynpoi</string>
+    <string name="chat_status_not_delivered">Ym shym la pynpoi</string>
+    <string name="chat_status_failed">Ym shym la phah</string>
+    <string name="chat_sim_choose_title">Phah na</string>
+    <string name="chat_sim_default">Ka SIM ba la buh lypa</string>
+    <string name="chat_sim_default_with">Ka SIM ba la buh lypa (%1$s)</string>
+    <string name="chat_sim_fallback">ka sim %1$d</string>
+    <string name="chat_send_failed_not_default">Pynlong ia ki khubor kum ka app SMS ba la buh lypa ban phah .</string>
+    <string name="chat_send_failed_permission">Ailad ia ka SMS ban phah khubor .</string>
+    <string name="chat_send_failed_generic">Ym lah ban phah ia ka khubor</string>
+    <string name="chat_load_error">Ym lah ban load ia ki khubor</string>
+
+    <string name="new_message_title">Ka khubor bathymmai</string>
+    <string name="new_message_phone_label">Nombar phone</string>
+    <string name="new_message_start">Thoh</string>
+    <string name="cancel">Pyndam</string>
+
+    <string name="notification_channel_messages">Ki khubor</string>
+    <string name="notification_channel_description">Ka SMS kaba wan</string>
+
+    <string name="date_today">Mynta ka sngi</string>
+    <string name="date_yesterday">Mynnin</string>
+
+    <string name="delete">Pyndam</string>
+    <string name="chat_message_menu_copy">Kopi</string>
+    <string name="chat_message_menu_delete">Pyndam</string>
+    <string name="chat_delete_message_title">Pyndam ia ka khubor?</string>
+    <string name="chat_delete_message_text">Ka khubor kan sa shah pynduh noh shi syndon.</string>
+    <string name="chat_delete_failed">Ym lah ban pyndam ia ka khubor</string>
+    <string name="chat_copied">La kopi</string>
+    <string name="chat_retry_action">Pyrshang ban phah biang</string>
+    <string name="chat_action_call">Jingkhot</string>
+    <string name="chat_action_contact">Plie ia ka jingiakynduh</string>
+    <string name="chat_action_add_contact">Pyndap ia ki jingiakynduh</string>
+
+    <string name="conversations_menu_delete">Pyndam ia ka jingiakren</string>
+    <string name="conversations_delete_title">Pynduh ia ka jingiakren?</string>
+    <string name="conversations_delete_text">Baroh ki message kiba don %1$s kin shah pynduh noh shi syndon.</string>
+    <string name="conversations_deleted">La weng noh ia ka jingiakren</string>
+    <string name="conversations_delete_failed">Ym lah ban pyndam ia ka jingiakren</string>
+    <string name="conversations_action_settings">Ki jingpynbeit</string>
+    <string name="conversations_menu_archive">Dulir barim</string>
+    <string name="conversations_menu_unarchive">Jingpynkylla</string>
+    <string name="conversations_menu_block">Nombar block</string>
+    <string name="conversations_block_title">U nombar blok?</string>
+    <string name="conversations_block_text">Ki khubor na %1$s kin shah buhrieh bad phin ym ioh ia ki jingpynbna.</string>
+    <string name="conversations_block_confirm">Khang lad</string>
+    <string name="conversations_archived">La buh jingthoh ia ka jingiakren</string>
+    <string name="conversations_blocked">La khang ia u nombar</string>
+
+    <string name="archive_title">Dulir barim</string>
+    <string name="archive_empty_title">Ka archive ka thylli</string>
+    <string name="archive_empty_subtitle">Ki jingiakren kiba phi archive kin paw hangne ​​.</string>
+    <string name="archive_load_error">Ym lah ban load ia ka archive</string>
+
+    <string name="blocked_title">Ki nombar ba la khang</string>
+    <string name="blocked_empty_title">Ki nombar ba la khang</string>
+    <string name="blocked_empty_subtitle">Ki khubor na ki nombar ba la khang ki buhrieh bad kim pyntip ia phi .</string>
+    <string name="blocked_unblock">Plie ia ka jingkhang</string>
+    <string name="blocked_load_error">Ym lah ban load ia ki nombar ba la khang</string>
+
+    <string name="settings_title">Ki jingpynbeit</string>
+    <string name="settings_section_appearance">Ka jingwan paw</string>
+    <string name="settings_theme_title">Phang pdeng</string>
+    <string name="settings_theme_system">Ka rukom pyniaid</string>
+    <string name="settings_theme_light">Jingshai</string>
+    <string name="settings_theme_dark">Dum</string>
+    <string name="settings_dynamic_color_title">Ki rong ba kyllain</string>
+    <string name="settings_dynamic_color_summary">Pyndonkam ia ki rong wallpaper ha ka Android 12 bad kham thymmai .</string>
+    <string name="settings_language">Jait ktien</string>
+    <string name="settings_language_system">Ka ktien system</string>
+    <string name="language_search_empty">Ym shym la shem ia ki ktien na ka bynta “%1$s” .</string>
+    <string name="settings_section_notifications">Ki jingpynbna</string>
+    <string name="settings_notifications_title">Ki jingpynbna khubor ba wan</string>
+    <string name="settings_notifications_summary">Pyni ia ki jingpynbna bad jubab kloi ia ki SMS ba thymmai</string>
+    <string name="settings_notification_channel">Ki jingpynbeit ia ka jingpynbna system</string>
+    <string name="settings_notification_channel_summary">Ka sur, ka jingkhih bad Wat pynthut .</string>
+    <string name="settings_section_default_sim">Ka SIM ba la buh lypa</string>
+    <string name="settings_default_sim_system">Ka jingpynkylla ia ka system</string>
+    <string name="settings_section_widgets">Ka skrin ba shakhmat</string>
+    <string name="settings_add_widget_title">Pyndap ia ki tiar</string>
+    <string name="settings_add_widget_summary">Ki jingiakren ba dang shen ha ka screen ba sdang</string>
+    <string name="settings_section_about">Shaphang</string>
+    <string name="settings_version">Ka dur %1$s</string>
+    <string name="settings_about_privacy">Ia ki khubor la pule bad buh tang ha kane ka tiar. Ka app kam phah ei ei sha ka network.</string>
+
+    <string name="notification_action_reply">Jingjubab</string>
+    <string name="notification_action_mark_read">Mark kum ba la pule</string>
+    <string name="notification_reply_label">Khubor</string>
+    <string name="notification_you">Phi</string>
+
+    <string name="widget_title">Ki khubor</string>
+    <string name="widget_empty">Ym pat don khubor</string>
+    <string name="widget_no_permission">Ym lah ban ioh ia ki khubor .</string>
+    <string name="widget_no_permission_hint">Plie ia ka app bad ailad ban rung .</string>
+    <string name="widget_description">Ki jingiakren ba dang shen ha ka screen ba sdang</string>
+    <string name="shortcut_new_message">Ka khubor bathymmai</string>
+    <string name="shortcut_archive">Dulir barim</string>
+    <string name="shortcut_chat_long">Ka jingiakren bad ka %1$s</string>
+</resources>

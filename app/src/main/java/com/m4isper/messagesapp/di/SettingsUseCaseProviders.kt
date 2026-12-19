@@ -2,6 +2,7 @@ package com.m4isper.messagesapp.di
 
 import com.m4isper.messagesapp.domain.repository.SettingsStore
 import com.m4isper.messagesapp.domain.usecase.ObserveSettingsUseCase
+import com.m4isper.messagesapp.domain.usecase.SetAppLanguageUseCase
 import com.m4isper.messagesapp.domain.usecase.SetDefaultSimIdUseCase
 import com.m4isper.messagesapp.domain.usecase.SetDynamicColorUseCase
 import com.m4isper.messagesapp.domain.usecase.SetNotificationsEnabledUseCase
@@ -26,4 +27,7 @@ interface SettingsUseCaseProviders {
 
     @Provides
     fun provideSetDefaultSimIdUseCase(store: SettingsStore): SetDefaultSimIdUseCase = SetDefaultSimIdUseCase(store)
+
+    @Provides
+    fun provideSetAppLanguageUseCase(store: SettingsStore): SetAppLanguageUseCase = SetAppLanguageUseCase(store)
 }

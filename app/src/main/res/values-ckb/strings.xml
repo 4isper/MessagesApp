@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">پەیامەکان</string>
+
+    <string name="search_label">گەڕان</string>
+    <string name="action_clear_search">گەڕان ڕوون بکەرەوە</string>
+    <string name="action_close_search">گەڕان دابخە</string>
+    <string name="action_more">کرداری زیاتر</string>
+    <string name="a11y_expanded">فراوانتر کراوە</string>
+    <string name="a11y_collapsed">داڕما</string>
+    <string name="a11y_loading_messages">بارکردنی نامەکان</string>
+    <string name="conversations_empty_title">هێشتا هیچ نامەیەک نییە</string>
+    <string name="conversations_empty_subtitle">لێرەدا کورتەنامەی هاتوو دەردەکەوێت</string>
+    <string name="conversations_search_empty">هیچ شتێک بۆ “%1$s” نەدۆزرایەوە</string>
+    <string name="conversations_load_error">نەتوانرا نامەکان باربکرێت</string>
+    <string name="conversation_unknown">ژمارەیەکی نادیار</string>
+    <string name="conversation_unread_a11y">نەخوێنراوەتەوە: %1$d</string>
+    <string name="conversation_select_prompt">گفتوگۆیەک هەڵبژێرە</string>
+    <string name="retry">دووبارە هەوڵبدەرەوە</string>
+
+    <string name="permission_rationale">بۆ خوێندنەوە و ناردنی نامە، ڕێگە بدە بە دەستگەیشتن بە کورتەنامە، پەیوەندی، تەلەفۆن و ئاگادارکردنەوە</string>
+    <string name="permission_allow">ڕێپێدان</string>
+    <string name="permission_open_settings">ڕێکخستنەکان بکەرەوە</string>
+
+    <string name="default_sms_banner_title">نەک ئەپی SMS ی پێشوەختە</string>
+    <string name="default_sms_banner_action">وەکو پێشوەختە ڕێکبخە</string>
+
+    <string name="chat_back">گەڕانەوە</string>
+    <string name="chat_empty">هێشتا هیچ نامەیەک نییە</string>
+    <string name="chat_new_hint">یەکەم پەیام بنووسە</string>
+    <string name="chat_input_placeholder">پەیام</string>
+    <string name="chat_send">ناردن</string>
+    <string name="chat_mms_placeholder">پەیامی میدیایی (MMS)</string>
+    <string name="chat_status_sending">ناردن</string>
+    <string name="chat_status_sent">ناردی</string>
+    <string name="chat_status_delivered">گەیاندی</string>
+    <string name="chat_status_not_delivered">ناگەیەنرێت</string>
+    <string name="chat_status_failed">نەنێردراوە</string>
+    <string name="chat_sim_choose_title">لە...</string>
+    <string name="chat_sim_default">سیمیۆمی پێشوەختە</string>
+    <string name="chat_sim_default_with">سیمیۆمی پێشوەختە (%1$s)</string>
+    <string name="chat_sim_fallback">سیم %1$d</string>
+    <string name="chat_send_failed_not_default">Messages بکە بە ئەپی SMS ی پێشوەختە بۆ ناردن</string>
+    <string name="chat_send_failed_permission">ڕێگە بە دەستگەیشتن بە کورتەنامە بدە بۆ ناردنی نامە</string>
+    <string name="chat_send_failed_generic">نەیتوانی نامەکە بنێرێت</string>
+    <string name="chat_load_error">نەتوانرا نامەکان باربکرێت</string>
+
+    <string name="new_message_title">پەیامی نوێ</string>
+    <string name="new_message_phone_label">ژمارەی تەلەفۆن</string>
+    <string name="new_message_start">نووسین</string>
+    <string name="cancel">ڕەتکردنەوە</string>
+
+    <string name="notification_channel_messages">پەیامەکان</string>
+    <string name="notification_channel_description">کورتەنامەی هاتوو</string>
+
+    <string name="date_today">ئەمڕۆ</string>
+    <string name="date_yesterday">دوێنێ</string>
+
+    <string name="delete">سڕینەوە</string>
+    <string name="chat_message_menu_copy">کۆپی بکە</string>
+    <string name="chat_message_menu_delete">سڕینەوە</string>
+    <string name="chat_delete_message_title">نامە سڕینەوە؟</string>
+    <string name="chat_delete_message_text">نامەکە بۆ هەمیشە دەسڕدرێتەوە.</string>
+    <string name="chat_delete_failed">نەتوانرا نامەکە بسڕێتەوە</string>
+    <string name="chat_copied">کۆپی کراوە</string>
+    <string name="chat_retry_action">دووبارە هەوڵبدەرەوە بۆ ناردن</string>
+    <string name="chat_action_call">پەیوەندی</string>
+    <string name="chat_action_contact">پەیوەندی بکەرەوە</string>
+    <string name="chat_action_add_contact">زیادکردن بۆ پەیوەندییەکان</string>
+
+    <string name="conversations_menu_delete">گفتوگۆ بسڕەوە</string>
+    <string name="conversations_delete_title">سڕینەوەی گفتوگۆ؟</string>
+    <string name="conversations_delete_text">هەموو ئەو نامانەی کە %1$s یان هەیە بۆ هەمیشە دەسڕدرێنەوە.</string>
+    <string name="conversations_deleted">گفتوگۆ سڕاوەتەوە</string>
+    <string name="conversations_delete_failed">نەتوانرا گفتوگۆکە بسڕێتەوە</string>
+    <string name="conversations_action_settings">ڕێکخستنەکان</string>
+    <string name="conversations_menu_archive">ئەرشیف</string>
+    <string name="conversations_menu_unarchive">ئەنارشیف</string>
+    <string name="conversations_menu_block">ژمارەی بلۆک</string>
+    <string name="conversations_block_title">ژمارەی بلۆک؟</string>
+    <string name="conversations_block_text">پەیامەکانی %1$s دەشاردرێنەوە و ئاگادارکردنەوەت دەست ناکەوێت.</string>
+    <string name="conversations_block_confirm">بلۆک</string>
+    <string name="conversations_archived">گفتوگۆکە ئەرشیف کراوە</string>
+    <string name="conversations_blocked">ژمارە بلۆک کراوە</string>
+
+    <string name="archive_title">ئەرشیف</string>
+    <string name="archive_empty_title">ئەرشیف بەتاڵە</string>
+    <string name="archive_empty_subtitle">ئەو گفتوگۆیانەی کە ئەرشیفیان دەکەیت لێرەدا دەردەکەون</string>
+    <string name="archive_load_error">نەتوانرا ئەرشیفەکە باربکات</string>
+
+    <string name="blocked_title">ژمارە بلۆککراوەکان</string>
+    <string name="blocked_empty_title">ژمارەی بلۆککراو نییە</string>
+    <string name="blocked_empty_subtitle">پەیامەکانی ژمارە بلۆککراوەکان شاراوەن و ئاگادارتان ناکەنەوە</string>
+    <string name="blocked_unblock">بلۆک بکەرەوە</string>
+    <string name="blocked_load_error">نەتوانرا ژمارە بلۆککراوەکان باربکات</string>
+
+    <string name="settings_title">ڕێکخستنەکان</string>
+    <string name="settings_section_appearance">ڕووخسار</string>
+    <string name="settings_theme_title">مەبەستی سەرەکی</string>
+    <string name="settings_theme_system">سیستەم</string>
+    <string name="settings_theme_light">ڕووناکی</string>
+    <string name="settings_theme_dark">تاریک</string>
+    <string name="settings_dynamic_color_title">ڕەنگی داینامیکی</string>
+    <string name="settings_dynamic_color_summary">ڕەنگەکانی کاغەزی دیوار لە ئەندرۆید ١٢ و نوێتر بەکاربهێنە</string>
+    <string name="settings_language">زمان</string>
+    <string name="settings_language_system">زمانی سیستەم</string>
+    <string name="language_search_empty">هیچ زمانێک بۆ “%1$s” نەدۆزرایەوە</string>
+    <string name="settings_section_notifications">ئاگادارکردنەوەکان</string>
+    <string name="settings_notifications_title">ئاگادارکردنەوەی پەیامی هاتوو</string>
+    <string name="settings_notifications_summary">ئاگادارکردنەوەکان پیشان بدە و وەڵامی خێرا بدە بۆ کورتەنامە نوێیەکان</string>
+    <string name="settings_notification_channel">ڕێکخستنەکانی ئاگادارکردنەوەی سیستەم</string>
+    <string name="settings_notification_channel_summary">دەنگ و لەرزین و تێک مەکە</string>
+    <string name="settings_section_default_sim">سیمیۆمی پێشوەختە</string>
+    <string name="settings_default_sim_system">سیستەمی پێشوەختە</string>
+    <string name="settings_section_widgets">شاشەی سەرەکی</string>
+    <string name="settings_add_widget_title">ویجت زیاد بکە</string>
+    <string name="settings_add_widget_summary">گفتوگۆکانی ئەم دواییە لەسەر شاشەی سەرەکی</string>
+    <string name="settings_section_about">دەربارەی</string>
+    <string name="settings_version">وەشانی %1$s</string>
+    <string name="settings_about_privacy">پەیامەکان تەنها لەسەر ئەم ئامێرە دەخوێندرێنەوە و هەڵدەگیرێن. ئەپەکە هیچ شتێک بۆ تۆڕەکە نانێرێت.</string>
+
+    <string name="notification_action_reply">وەڵامدانەوە</string>
+    <string name="notification_action_mark_read">وەک خوێندراو نیشانە بکە</string>
+    <string name="notification_reply_label">پەیام</string>
+    <string name="notification_you">تۆ</string>
+
+    <string name="widget_title">پەیامەکان</string>
+    <string name="widget_empty">هێشتا هیچ نامەیەک نییە</string>
+    <string name="widget_no_permission">دەستڕاگەیشتن بە نامەکان</string>
+    <string name="widget_no_permission_hint">ئەپەکە بکەرەوە و ڕێگە بدە بە دەستگەیشتن</string>
+    <string name="widget_description">گفتوگۆکانی ئەم دواییە لەسەر شاشەی سەرەکی</string>
+    <string name="shortcut_new_message">پەیامی نوێ</string>
+    <string name="shortcut_archive">ئەرشیف</string>
+    <string name="shortcut_chat_long">لەگەڵ %1$s چات بکە</string>
+</resources>

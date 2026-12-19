@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Feau</string>
+
+    <string name="search_label">Saili</string>
+    <string name="action_clear_search">Fa\'amama su\'esu\'ega</string>
+    <string name="action_close_search">Tapuni su\'esu\'ega</string>
+    <string name="action_more">Tele gaioiga</string>
+    <string name="a11y_expanded">Fa\'alautele</string>
+    <string name="a11y_collapsed">Pa\'u</string>
+    <string name="a11y_loading_messages">La\'uina savali</string>
+    <string name="conversations_empty_title">E le\'i iai ni fe\'au</string>
+    <string name="conversations_empty_subtitle">O le a fa\'aalia ii le SMS ulufale</string>
+    <string name="conversations_search_empty">Leai se mea na maua mo “%1$s”</string>
+    <string name="conversations_load_error">Ua le mafai ona utaina fe\'au</string>
+    <string name="conversation_unknown">Numera le iloa</string>
+    <string name="conversation_unread_a11y">Le faitaulia: %1$d</string>
+    <string name="conversation_select_prompt">Filifili se talanoaga</string>
+    <string name="retry">Toe taumafai</string>
+
+    <string name="permission_rationale">Ina ia faitau ma auina atu feʻau, faʻatagaina avanoa i SMS, fesoʻotaʻiga, telefoni ma faʻamatalaga</string>
+    <string name="permission_allow">Fa\'ataga</string>
+    <string name="permission_open_settings">Tatala tulaga</string>
+
+    <string name="default_sms_banner_title">E le o le SMS fa\'aletonu app</string>
+    <string name="default_sms_banner_action">Seti e le mafai</string>
+
+    <string name="chat_back">Tua</string>
+    <string name="chat_empty">E le\'i iai ni fe\'au</string>
+    <string name="chat_new_hint">Tusi le savali muamua</string>
+    <string name="chat_input_placeholder">Savali</string>
+    <string name="chat_send">Auina atu</string>
+    <string name="chat_mms_placeholder">Fe\'au fa\'asalalau (MMS)</string>
+    <string name="chat_status_sending">Auina atu</string>
+    <string name="chat_status_sent">Auina atu</string>
+    <string name="chat_status_delivered">Tuuina atu</string>
+    <string name="chat_status_not_delivered">E le\'i tu\'uina atu</string>
+    <string name="chat_status_failed">E le\'i auina atu</string>
+    <string name="chat_sim_choose_title">Auina mai</string>
+    <string name="chat_sim_default">SIM masani</string>
+    <string name="chat_sim_default_with">SIM masani (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Fai Feau o le SMS le aoga e lafo</string>
+    <string name="chat_send_failed_permission">Fa\'ataga le avanoa SMS e lafo ai fe\'au</string>
+    <string name="chat_send_failed_generic">Le mafai ona lafo le fe\'au</string>
+    <string name="chat_load_error">Ua le mafai ona utaina fe\'au</string>
+
+    <string name="new_message_title">Fe\'au fou</string>
+    <string name="new_message_phone_label">Numera telefoni</string>
+    <string name="new_message_start">Tusi</string>
+    <string name="cancel">Fa\'aleaogaina</string>
+
+    <string name="notification_channel_messages">Feau</string>
+    <string name="notification_channel_description">SMS ulufale mai</string>
+
+    <string name="date_today">I aso nei</string>
+    <string name="date_yesterday">O ananafi</string>
+
+    <string name="delete">Aveese</string>
+    <string name="chat_message_menu_copy">Kopi</string>
+    <string name="chat_message_menu_delete">Aveese</string>
+    <string name="chat_delete_message_title">Ave\'ese le fe\'au?</string>
+    <string name="chat_delete_message_text">O le a tapeina tumau le savali.</string>
+    <string name="chat_delete_failed">Le mafai ona tape le savali</string>
+    <string name="chat_copied">Kopi</string>
+    <string name="chat_retry_action">Toe taumafai e lafo</string>
+    <string name="chat_action_call">Valaau</string>
+    <string name="chat_action_contact">Tatala feso\'ota\'iga</string>
+    <string name="chat_action_add_contact">Fa\'aopoopo i feso\'ota\'iga</string>
+
+    <string name="conversations_menu_delete">Aveese talanoaga</string>
+    <string name="conversations_delete_title">Ave\'ese talanoaga?</string>
+    <string name="conversations_delete_text">O fe\'au uma e iai le %1$s o le a tapeina tumau.</string>
+    <string name="conversations_deleted">Ua tape le talanoaga</string>
+    <string name="conversations_delete_failed">Ua le mafai ona tape le talanoaga</string>
+    <string name="conversations_action_settings">Fa\'atonu</string>
+    <string name="conversations_menu_archive">Fa\'amaumauga</string>
+    <string name="conversations_menu_unarchive">Ave\'esea fa\'amaumauga</string>
+    <string name="conversations_menu_block">Numera poloka</string>
+    <string name="conversations_block_title">Numera poloka?</string>
+    <string name="conversations_block_text">O fe\'au mai %1$s o le a natia ma e te le maua ni fa\'amatalaga.</string>
+    <string name="conversations_block_confirm">poloka</string>
+    <string name="conversations_archived">Fa\'amaumauga o talanoaga</string>
+    <string name="conversations_blocked">Numera poloka</string>
+
+    <string name="archive_title">Fa\'amaumauga</string>
+    <string name="archive_empty_title">O lo\'o avanoa le fa\'amaumauga</string>
+    <string name="archive_empty_subtitle">O talanoaga e te teuina o le a fa\'aalia iinei</string>
+    <string name="archive_load_error">Le mafai ona la\'uina le fa\'amaumauga</string>
+
+    <string name="blocked_title">Numera poloka</string>
+    <string name="blocked_empty_title">Leai ni numera poloka</string>
+    <string name="blocked_empty_subtitle">O fe\'au mai numera poloka e natia ma e le logoina oe</string>
+    <string name="blocked_unblock">Tatala</string>
+    <string name="blocked_load_error">Le mafai ona utaina numera poloka</string>
+
+    <string name="settings_title">Fa\'atonu</string>
+    <string name="settings_section_appearance">Fa\'aaliga</string>
+    <string name="settings_theme_title">Autu</string>
+    <string name="settings_theme_system">Faiga</string>
+    <string name="settings_theme_light">Malamalama</string>
+    <string name="settings_theme_dark">Pogisa</string>
+    <string name="settings_dynamic_color_title">Lanu malosi</string>
+    <string name="settings_dynamic_color_summary">Fa\'aoga lanu pepa puipui ile Android 12 ma le fou</string>
+    <string name="settings_language">Gagana</string>
+    <string name="settings_language_system">Gagana faiga</string>
+    <string name="language_search_empty">Leai gagana na maua mo “%1$s”</string>
+    <string name="settings_section_notifications">Fa\'asilasilaga</string>
+    <string name="settings_notifications_title">Fa\'aaliga fe\'au o\'o mai</string>
+    <string name="settings_notifications_summary">Fa\'aali fa\'amatalaga ma tali vave mo SMS fou</string>
+    <string name="settings_notification_channel">Fa\'atonuga o fa\'amatalaga fa\'aoga</string>
+    <string name="settings_notification_channel_summary">Leo, vibration ma Aua le Fa\'alavelave</string>
+    <string name="settings_section_default_sim">SIM masani</string>
+    <string name="settings_default_sim_system">Faiga faaletonu</string>
+    <string name="settings_section_widgets">Mata o le fale</string>
+    <string name="settings_add_widget_title">Fa\'aopoopo le widget</string>
+    <string name="settings_add_widget_summary">Talanoaga talu ai nei i luga o lau fale</string>
+    <string name="settings_section_about">E uiga i</string>
+    <string name="settings_version">Fa\'aliliuga %1$s</string>
+    <string name="settings_about_privacy">E faitau ma teu fe\'au na\'o luga ole masini lea. E leai se mea e lafo e le app i le upega tafailagi.</string>
+
+    <string name="notification_action_reply">Tali</string>
+    <string name="notification_action_mark_read">Faailoga ua faitau</string>
+    <string name="notification_reply_label">Savali</string>
+    <string name="notification_you">O oe</string>
+
+    <string name="widget_title">Feau</string>
+    <string name="widget_empty">E le\'i iai ni fe\'au</string>
+    <string name="widget_no_permission">Leai se avanoa i fe\'au</string>
+    <string name="widget_no_permission_hint">Tatala le app ma faataga le avanoa</string>
+    <string name="widget_description">Talanoaga talu ai nei i luga o lau fale</string>
+    <string name="shortcut_new_message">Fe\'au fou</string>
+    <string name="shortcut_archive">Fa\'amaumauga</string>
+    <string name="shortcut_chat_long">Talanoa ma %1$s</string>
+</resources>

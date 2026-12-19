@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Ol toksave</string>
+
+    <string name="search_label">Painim</string>
+    <string name="action_clear_search">Kliarim wok painim</string>
+    <string name="action_close_search">Pasim painim</string>
+    <string name="action_more">Moa eksen</string>
+    <string name="a11y_expanded">I go bikpela</string>
+    <string name="a11y_collapsed">I pundaun</string>
+    <string name="a11y_loading_messages">Lodim ol mesej</string>
+    <string name="conversations_empty_title">Nogat toksave yet</string>
+    <string name="conversations_empty_subtitle">Ol SMS bai kamap long hia</string>
+    <string name="conversations_search_empty">Nogat wanpela samting i stap long \"%1$s\"</string>
+    <string name="conversations_load_error">No inap long putim ol toksave</string>
+    <string name="conversation_unknown">Namba yumi no save long en</string>
+    <string name="conversation_unread_a11y">No bin ritim: %1$d</string>
+    <string name="conversation_select_prompt">Makim wanpela toktok</string>
+    <string name="retry">Traim gen</string>
+
+    <string name="permission_rationale">Long ritim na salim ol mesej, larim yu long kisim SMS, ol kontek, fon na ol toksave</string>
+    <string name="permission_allow">Larim</string>
+    <string name="permission_open_settings">Opim ol seting</string>
+
+    <string name="default_sms_banner_title">Em i no dispela SMS ap</string>
+    <string name="default_sms_banner_action">Setim olsem difolt</string>
+
+    <string name="chat_back">Baksait</string>
+    <string name="chat_empty">Nogat toksave yet</string>
+    <string name="chat_new_hint">Raitim namba wan toksave</string>
+    <string name="chat_input_placeholder">Mesej</string>
+    <string name="chat_send">Salim</string>
+    <string name="chat_mms_placeholder">Midia toksave (MMS)</string>
+    <string name="chat_status_sending">Salim</string>
+    <string name="chat_status_sent">Salim</string>
+    <string name="chat_status_delivered">Bin deliverim</string>
+    <string name="chat_status_not_delivered">Ol i no kisim</string>
+    <string name="chat_status_failed">No salim</string>
+    <string name="chat_sim_choose_title">Salim long</string>
+    <string name="chat_sim_default">Difolt SIM</string>
+    <string name="chat_sim_default_with">Difolt SIM (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Mekim ol toksave i kamap olsem SMS ap bilong salim</string>
+    <string name="chat_send_failed_permission">Larim SMS i go long salim ol mesej</string>
+    <string name="chat_send_failed_generic">No inap salim dispela toksave</string>
+    <string name="chat_load_error">No inap long putim ol toksave</string>
+
+    <string name="new_message_title">Nupela toksave</string>
+    <string name="new_message_phone_label">Namba bilong fon</string>
+    <string name="new_message_start">Rait</string>
+    <string name="cancel">kensel</string>
+
+    <string name="notification_channel_messages">Ol toksave</string>
+    <string name="notification_channel_description">SMS i kam</string>
+
+    <string name="date_today">Tude</string>
+    <string name="date_yesterday">Aste</string>
+
+    <string name="delete">Dilitim</string>
+    <string name="chat_message_menu_copy">Kopi</string>
+    <string name="chat_message_menu_delete">Dilitim</string>
+    <string name="chat_delete_message_title">Rausim toksave?</string>
+    <string name="chat_delete_message_text">Dispela toksave bai pinis olgeta.</string>
+    <string name="chat_delete_failed">No inap long rausim dispela toksave</string>
+    <string name="chat_copied">Ol i kopim</string>
+    <string name="chat_retry_action">Traim salim gen</string>
+    <string name="chat_action_call">Singaut</string>
+    <string name="chat_action_contact">Opim kontek</string>
+    <string name="chat_action_add_contact">Putim long ol kontek</string>
+
+    <string name="conversations_menu_delete">Rausim toktok</string>
+    <string name="conversations_delete_title">Rausim toktok?</string>
+    <string name="conversations_delete_text">Olgeta toksave wantaim %1$s bai pinis olgeta.</string>
+    <string name="conversations_deleted">Toktok i pinis</string>
+    <string name="conversations_delete_failed">Mi no inap long rausim dispela toktok</string>
+    <string name="conversations_action_settings">Ol seting</string>
+    <string name="conversations_menu_archive">I putim i stap</string>
+    <string name="conversations_menu_unarchive">Rausim arkiv</string>
+    <string name="conversations_menu_block">Blok namba</string>
+    <string name="conversations_block_title">Namba bilong blok?</string>
+    <string name="conversations_block_text">Ol toksave bilong %1$s bai stap hait na yu no inap kisim toksave.</string>
+    <string name="conversations_block_confirm">Blok</string>
+    <string name="conversations_archived">Toktok i stap long arkiv</string>
+    <string name="conversations_blocked">Namba i pas</string>
+
+    <string name="archive_title">I putim i stap</string>
+    <string name="archive_empty_title">Arkiv i stap nating</string>
+    <string name="archive_empty_subtitle">Ol toktok yu putim long arkiv bai kamap long hia</string>
+    <string name="archive_load_error">No inap long putim arkiv</string>
+
+    <string name="blocked_title">Ol namba we ol i pasim</string>
+    <string name="blocked_empty_title">Nogat ol namba i pas</string>
+    <string name="blocked_empty_subtitle">Ol toksave i kam long ol namba we ol i pasim i stap hait na i no save toksave long yu</string>
+    <string name="blocked_unblock">Opim blok</string>
+    <string name="blocked_load_error">No inap long putim ol namba we ol i bin pasim</string>
+
+    <string name="settings_title">Ol seting</string>
+    <string name="settings_section_appearance">Lukluk</string>
+    <string name="settings_theme_title">Het tok</string>
+    <string name="settings_theme_system">Sistem</string>
+    <string name="settings_theme_light">Lait</string>
+    <string name="settings_theme_dark">Tudak</string>
+    <string name="settings_dynamic_color_title">Ol kala we i senis senis</string>
+    <string name="settings_dynamic_color_summary">Yusim ol kala bilong wolpepa long Android 12 na nupela</string>
+    <string name="settings_language">Tok ples</string>
+    <string name="settings_language_system">Tok ples bilong sistem</string>
+    <string name="language_search_empty">Nogat tokples i stap long \"%1$s\"</string>
+    <string name="settings_section_notifications">Ol toksave</string>
+    <string name="settings_notifications_title">Ol toksave i kam insait</string>
+    <string name="settings_notifications_summary">Soim ol toksave na kwik bekim bilong nupela SMS</string>
+    <string name="settings_notification_channel">Ol seting bilong sistem notifikesen</string>
+    <string name="settings_notification_channel_summary">Nois, guria na Noken Bagarapim</string>
+    <string name="settings_section_default_sim">Difolt SIM</string>
+    <string name="settings_default_sim_system">Sistem difolt</string>
+    <string name="settings_section_widgets">Skrin bilong haus</string>
+    <string name="settings_add_widget_title">Putim widget</string>
+    <string name="settings_add_widget_summary">Ol toktok i no long taim i go pinis long \'home screen\'</string>
+    <string name="settings_section_about">Long</string>
+    <string name="settings_version">Vesen %1$s</string>
+    <string name="settings_about_privacy">Ol i save ritim na putim ol toksave long dispela divais tasol. Dispela ap i no salim wanpela samting i go long netwok.</string>
+
+    <string name="notification_action_reply">Bekim</string>
+    <string name="notification_action_mark_read">Makim olsem ritim</string>
+    <string name="notification_reply_label">Mesej</string>
+    <string name="notification_you">Yu</string>
+
+    <string name="widget_title">Ol toksave</string>
+    <string name="widget_empty">Nogat toksave yet</string>
+    <string name="widget_no_permission">Nogat rot long kisim ol toksave</string>
+    <string name="widget_no_permission_hint">Opim ap na larim yu go insait</string>
+    <string name="widget_description">Ol toktok i no long taim i go pinis long \'home screen\'</string>
+    <string name="shortcut_new_message">Nupela toksave</string>
+    <string name="shortcut_archive">I putim i stap</string>
+    <string name="shortcut_chat_long">Toktok wantaim %1$s</string>
+</resources>

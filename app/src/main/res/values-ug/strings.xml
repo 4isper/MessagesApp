@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">ئۇچۇرلار</string>
+
+    <string name="search_label">ئىزدەش</string>
+    <string name="action_clear_search">ئىزدەشنى تازىلاش</string>
+    <string name="action_close_search">ئىزدەشنى تاقاش</string>
+    <string name="action_more">تېخىمۇ كۆپ ھەرىكەت</string>
+    <string name="a11y_expanded">كېڭەيتىلدى</string>
+    <string name="a11y_collapsed">يىقىلدى</string>
+    <string name="a11y_loading_messages">ئۇچۇرلارنى يۈكلەۋاتىدۇ</string>
+    <string name="conversations_empty_title">ھازىرچە ھېچقانداق ئۇچۇر يوق</string>
+    <string name="conversations_empty_subtitle">كەلگەن SMS بۇ يەردە كۆرۈنىدۇ</string>
+    <string name="conversations_search_empty">«%1$s» ئۈچۈن ھېچقانداق نەرسە تېپىلمىدى</string>
+    <string name="conversations_load_error">ئۇچۇرلارنى يۈكلىيەلمىدى</string>
+    <string name="conversation_unknown">نامەلۇم نومۇر</string>
+    <string name="conversation_unread_a11y">ئوقۇمىغان:%1$d</string>
+    <string name="conversation_select_prompt">سۆھبەتنى تاللاڭ</string>
+    <string name="retry">قايتا سىناڭ</string>
+
+    <string name="permission_rationale">ئۇچۇر ئوقۇش ۋە ئەۋەتىش ئۈچۈن قىسقا ئۇچۇر ، ئالاقىلىشىش ، تېلېفون ۋە ئۇقتۇرۇشلارنى زىيارەت قىلىشقا يول قويۇڭ</string>
+    <string name="permission_allow">رۇخسەت قىلىڭ</string>
+    <string name="permission_open_settings">تەڭشەكلەرنى ئېچىڭ</string>
+
+    <string name="default_sms_banner_title">سۈكۈتتىكى قىسقا ئۇچۇر ئەپى ئەمەس</string>
+    <string name="default_sms_banner_action">سۈكۈتتىكى قىلىپ تەڭشەڭ</string>
+
+    <string name="chat_back">قايتىش</string>
+    <string name="chat_empty">ھازىرچە ھېچقانداق ئۇچۇر يوق</string>
+    <string name="chat_new_hint">بىرىنچى ئۇچۇرنى يېزىڭ</string>
+    <string name="chat_input_placeholder">ئۇچۇر</string>
+    <string name="chat_send">ئەۋەتىڭ</string>
+    <string name="chat_mms_placeholder">مېدىيا ئۇچۇرى (MMS)</string>
+    <string name="chat_status_sending">ئەۋەتىش</string>
+    <string name="chat_status_sent">ئەۋەتىلدى</string>
+    <string name="chat_status_delivered">يەتكۈزۈلدى</string>
+    <string name="chat_status_not_delivered">يەتكۈزۈلمىدى</string>
+    <string name="chat_status_failed">ئەۋەتىلمىدى</string>
+    <string name="chat_sim_choose_title">ئەۋەتىڭ</string>
+    <string name="chat_sim_default">كۆڭۈلدىكى SIM</string>
+    <string name="chat_sim_default_with">كۆڭۈلدىكى SIM (%1$s)</string>
+    <string name="chat_sim_fallback">SIM%1$d</string>
+    <string name="chat_send_failed_not_default">ئۇچۇر ئەۋەتىدىغان سۈكۈتتىكى قىسقا ئۇچۇرنى قىلىڭ</string>
+    <string name="chat_send_failed_permission">قىسقا ئۇچۇر ئارقىلىق ئۇچۇر يوللاشقا يول قويۇڭ</string>
+    <string name="chat_send_failed_generic">ئۇچۇر ئەۋەتەلمىدى</string>
+    <string name="chat_load_error">ئۇچۇرلارنى يۈكلىيەلمىدى</string>
+
+    <string name="new_message_title">يېڭى ئۇچۇر</string>
+    <string name="new_message_phone_label">تېلېفون نومۇرى</string>
+    <string name="new_message_start">يېزىڭ</string>
+    <string name="cancel">بىكار قىلىش</string>
+
+    <string name="notification_channel_messages">ئۇچۇرلار</string>
+    <string name="notification_channel_description">كەلگەن قىسقا ئۇچۇر</string>
+
+    <string name="date_today">بۈگۈن</string>
+    <string name="date_yesterday">تۈنۈگۈن</string>
+
+    <string name="delete">ئۆچۈرۈش</string>
+    <string name="chat_message_menu_copy">كۆچۈرۈڭ</string>
+    <string name="chat_message_menu_delete">ئۆچۈرۈش</string>
+    <string name="chat_delete_message_title">ئۇچۇرنى ئۆچۈرەمسىز؟</string>
+    <string name="chat_delete_message_text">بۇ ئۇچۇر مەڭگۈلۈك ئۆچۈرۈلىدۇ.</string>
+    <string name="chat_delete_failed">ئۇچۇرنى ئۆچۈرەلمىدى</string>
+    <string name="chat_copied">كۆچۈرۈلگەن</string>
+    <string name="chat_retry_action">ئەۋەتىشنى قايتا سىناڭ</string>
+    <string name="chat_action_call">تېلېفون قىلىڭ</string>
+    <string name="chat_action_contact">ئالاقىنى ئېچىڭ</string>
+    <string name="chat_action_add_contact">ئالاقىداشلارغا قوشۇڭ</string>
+
+    <string name="conversations_menu_delete">سۆھبەتنى ئۆچۈرۈڭ</string>
+    <string name="conversations_delete_title">سۆھبەتنى ئۆچۈرەمسىز؟</string>
+    <string name="conversations_delete_text">%1$s بولغان بارلىق ئۇچۇرلار مەڭگۈلۈك ئۆچۈرۈلىدۇ.</string>
+    <string name="conversations_deleted">سۆھبەت ئۆچۈرۈلدى</string>
+    <string name="conversations_delete_failed">سۆھبەتنى ئۆچۈرەلمىدى</string>
+    <string name="conversations_action_settings">تەڭشەك</string>
+    <string name="conversations_menu_archive">ئارخىپ</string>
+    <string name="conversations_menu_unarchive">Unarchive</string>
+    <string name="conversations_menu_block">توسۇش نومۇرى</string>
+    <string name="conversations_block_title">توسۇش نومۇرى؟</string>
+    <string name="conversations_block_text">%1$s دىن كەلگەن ئۇچۇرلار يوشۇرۇن بولىدۇ ، ئۇقتۇرۇشقا ئېرىشەلمەيسىز.</string>
+    <string name="conversations_block_confirm">توسۇش</string>
+    <string name="conversations_archived">سۆھبەت ئارخىپلاشتۇرۇلدى</string>
+    <string name="conversations_blocked">نومۇر چەكلەنگەن</string>
+
+    <string name="archive_title">ئارخىپ</string>
+    <string name="archive_empty_title">ئارخىپ قۇرۇق</string>
+    <string name="archive_empty_subtitle">سىز ئارخىپلاشتۇرغان سۆھبەت بۇ يەردە كۆرۈنىدۇ</string>
+    <string name="archive_load_error">ئارخىپنى يۈكلىيەلمىدى</string>
+
+    <string name="blocked_title">چەكلەنگەن نومۇرلار</string>
+    <string name="blocked_empty_title">چەكلەنگەن سان يوق</string>
+    <string name="blocked_empty_subtitle">چەكلەنگەن نومۇرلارنىڭ ئۇچۇرلىرى يوشۇرۇن بولۇپ ، سىزگە خەۋەر قىلمايدۇ</string>
+    <string name="blocked_unblock">چەكلەش</string>
+    <string name="blocked_load_error">چەكلەنگەن نومۇرلارنى يۈكلىيەلمىدى</string>
+
+    <string name="settings_title">تەڭشەك</string>
+    <string name="settings_section_appearance">كۆرۈنۈش</string>
+    <string name="settings_theme_title">باشتېما</string>
+    <string name="settings_theme_system">سىستېما</string>
+    <string name="settings_theme_light">نۇر</string>
+    <string name="settings_theme_dark">قاراڭغۇ</string>
+    <string name="settings_dynamic_color_title">ھەرىكەتچان رەڭلەر</string>
+    <string name="settings_dynamic_color_summary">ئاندىرويىد 12 ۋە يېڭى نەشرىدىكى تام رەسىملىرىنى ئىشلىتىڭ</string>
+    <string name="settings_language">تىل</string>
+    <string name="settings_language_system">سىستېما تىلى</string>
+    <string name="language_search_empty">«%1$s» ئۈچۈن ھېچقانداق تىل تېپىلمىدى</string>
+    <string name="settings_section_notifications">ئۇقتۇرۇش</string>
+    <string name="settings_notifications_title">كەلگەن ئۇچۇر ئۇقتۇرۇشى</string>
+    <string name="settings_notifications_summary">يېڭى قىسقا ئۇچۇر ئۈچۈن ئۇقتۇرۇش ۋە تېز جاۋاب قايتۇرۇڭ</string>
+    <string name="settings_notification_channel">سىستېما ئۇقتۇرۇشى</string>
+    <string name="settings_notification_channel_summary">ئاۋاز ، تەۋرىنىش ۋە قالايمىقانچىلىق قىلماڭ</string>
+    <string name="settings_section_default_sim">كۆڭۈلدىكى SIM</string>
+    <string name="settings_default_sim_system">سىستېما سۈكۈتتىكى</string>
+    <string name="settings_section_widgets">باش ئېكران</string>
+    <string name="settings_add_widget_title">كىچىك قورال قوشۇڭ</string>
+    <string name="settings_add_widget_summary">ئائىلە ئېكرانىدىكى يېقىنقى پاراڭلار</string>
+    <string name="settings_section_about">ھەققىدە</string>
+    <string name="settings_version">نەشرى%1$s</string>
+    <string name="settings_about_privacy">ئۇچۇرلار پەقەت بۇ ئۈسكۈنىدە ئوقۇلىدۇ ۋە ساقلىنىدۇ. بۇ دېتال تورغا ھېچ نەرسە ئەۋەتمەيدۇ.</string>
+
+    <string name="notification_action_reply">جاۋاب</string>
+    <string name="notification_action_mark_read">ئوقۇغاندەك بەلگە قويۇڭ</string>
+    <string name="notification_reply_label">ئۇچۇر</string>
+    <string name="notification_you">سەن</string>
+
+    <string name="widget_title">ئۇچۇرلار</string>
+    <string name="widget_empty">ھازىرچە ھېچقانداق ئۇچۇر يوق</string>
+    <string name="widget_no_permission">ئۇچۇرغا ئېرىشكىلى بولمايدۇ</string>
+    <string name="widget_no_permission_hint">ئەپنى ئېچىپ زىيارەت قىلىشقا رۇخسەت قىلىڭ</string>
+    <string name="widget_description">ئائىلە ئېكرانىدىكى يېقىنقى پاراڭلار</string>
+    <string name="shortcut_new_message">يېڭى ئۇچۇر</string>
+    <string name="shortcut_archive">ئارخىپ</string>
+    <string name="shortcut_chat_long">%1$s بىلەن پاراڭلىشىڭ</string>
+</resources>

@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Mikenji</string>
+
+    <string name="search_label">Tshikebelu</string>
+    <string name="action_clear_search">Kumbusha tshikebelu</string>
+    <string name="action_close_search">Kanga tshikebelu</string>
+    <string name="action_more">Bienzedi bikuabu</string>
+    <string name="a11y_expanded">Kualabaja</string>
+    <string name="a11y_collapsed">Kukuluka</string>
+    <string name="a11y_loading_messages">Kubueja mesaje</string>
+    <string name="conversations_empty_title">Kakuena mesaje to</string>
+    <string name="conversations_empty_subtitle">SMS idi ibuela neyimueneke apa</string>
+    <string name="conversations_search_empty">Kakuena tshintu tshipeta bua \"%1$s\"</string>
+    <string name="conversations_load_error">Kakuvua mushindu wa kuela mesaje to</string>
+    <string name="conversation_unknown">Nomba kayi mumanyike</string>
+    <string name="conversation_unread_a11y">Kakuyi kubala: %1$d</string>
+    <string name="conversation_select_prompt">Sungula muyuki</string>
+    <string name="retry">Teta kabidi</string>
+
+    <string name="permission_rationale">Bua kubala ne kutuma mesaje, ikala ne bukenji bua kupeta SMS, bantu, telefone ne mamanyisha</string>
+    <string name="permission_allow">Dianyisha</string>
+    <string name="permission_open_settings">Kangula malu</string>
+
+    <string name="default_sms_banner_title">Ki app wa SMS wa pa tshibidilu to</string>
+    <string name="default_sms_banner_action">Teka bu tshibangidilu</string>
+
+    <string name="chat_back">Kunyima</string>
+    <string name="chat_empty">Kakuena mesaje to</string>
+    <string name="chat_new_hint">Funda mukenji wa kumpala</string>
+    <string name="chat_input_placeholder">Mukenji</string>
+    <string name="chat_send">Kutuma</string>
+    <string name="chat_mms_placeholder">Mukenji wa ngumu (MMS)</string>
+    <string name="chat_status_sending">Kutuma</string>
+    <string name="chat_status_sent">Kutuma</string>
+    <string name="chat_status_delivered">Kufikisha</string>
+    <string name="chat_status_not_delivered">Kabena bafila</string>
+    <string name="chat_status_failed">Kabena batuma to</string>
+    <string name="chat_sim_choose_title">Tuma kudi</string>
+    <string name="chat_sim_default">SIM wa kumpala</string>
+    <string name="chat_sim_default_with">SIM wa kumpala (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Enza bua mesaje ikale programe wa SMS wa kutuma</string>
+    <string name="chat_send_failed_permission">Itaba SMS bua kutuma mesaje</string>
+    <string name="chat_send_failed_generic">Katuena mua kutuma mukenji to</string>
+    <string name="chat_load_error">Kakuvua mushindu wa kuela mesaje to</string>
+
+    <string name="new_message_title">Mukenji mupiamupia</string>
+    <string name="new_message_phone_label">Nomba ya telefone</string>
+    <string name="new_message_start">Kufunda</string>
+    <string name="cancel">kumbusha</string>
+
+    <string name="notification_channel_messages">Mikenji</string>
+    <string name="notification_channel_description">SMS udi ulua</string>
+
+    <string name="date_today">Lelu</string>
+    <string name="date_yesterday">Malaba mushala</string>
+
+    <string name="delete">Kumbusha</string>
+    <string name="chat_message_menu_copy">Kopa</string>
+    <string name="chat_message_menu_delete">Kumbusha</string>
+    <string name="chat_delete_message_title">Kujimija mukenji anyi?</string>
+    <string name="chat_delete_message_text">Mukenji neujimijibue bua kashidi.</string>
+    <string name="chat_delete_failed">Katuena mua kujimija mukenji to</string>
+    <string name="chat_copied">Kukopa</string>
+    <string name="chat_retry_action">Teta kabidi kutuma</string>
+    <string name="chat_action_call">Kubikila</string>
+    <string name="chat_action_contact">Kangula muntu</string>
+    <string name="chat_action_add_contact">Weja ku bantu baudi uyukila nabu</string>
+
+    <string name="conversations_menu_delete">Supula muyuki</string>
+    <string name="conversations_delete_title">Kujimija muyuki anyi?</string>
+    <string name="conversations_delete_text">Malu onso adi ne %1$s neajimijibue bua kashidi.</string>
+    <string name="conversations_deleted">Muyuki mujimija</string>
+    <string name="conversations_delete_failed">Kakuena mushindu wa kumbusha muyuki to</string>
+    <string name="conversations_action_settings">Malongolola</string>
+    <string name="conversations_menu_archive">Mikanda ya kala</string>
+    <string name="conversations_menu_unarchive">Kumbusha bintu bia kale</string>
+    <string name="conversations_menu_block">Nomba wa tshitupa</string>
+    <string name="conversations_block_title">Nomba ya tshitupa?</string>
+    <string name="conversations_block_text">Mikenji ya %1$s neyikale misokoka ne kuakupeta mamanyisha to.</string>
+    <string name="conversations_block_confirm">Tshibambalu</string>
+    <string name="conversations_archived">Muyuki mu tshibutshilu</string>
+    <string name="conversations_blocked">Nomba mukanga</string>
+
+    <string name="archive_title">Mikanda ya kala</string>
+    <string name="archive_empty_title">Tshibutshilu tshidi munda mutupu</string>
+    <string name="archive_empty_subtitle">Miyuki iudi ulama neyimueneke apa</string>
+    <string name="archive_load_error">Kakuvua mushindu wa kubueja bintu bia kale to</string>
+
+    <string name="blocked_title">Nomba mikanga</string>
+    <string name="blocked_empty_title">Kakuena nomba mikanga to</string>
+    <string name="blocked_empty_subtitle">Mikenji ya ku nimero mikanga idi misokoka ne kayena ikumanyisha to</string>
+    <string name="blocked_unblock">Kangula</string>
+    <string name="blocked_load_error">Kakuena mushindu wa kubueja nomba mikanga to</string>
+
+    <string name="settings_title">Malongolola</string>
+    <string name="settings_section_appearance">Mpala</string>
+    <string name="settings_theme_title">Tshiena bualu</string>
+    <string name="settings_theme_system">Bulongolodi</string>
+    <string name="settings_theme_light">Bukenka</string>
+    <string name="settings_theme_dark">Mîdima</string>
+    <string name="settings_dynamic_color_title">Maakala adi ashintuluka</string>
+    <string name="settings_dynamic_color_summary">Wenza mudimu ne mekala a tshimfuanyi tshia Android 12 ne tshipiatshipia</string>
+    <string name="settings_language">Muakulu</string>
+    <string name="settings_language_system">Muakulu wa tshiamu</string>
+    <string name="language_search_empty">Kakuena miakulu mipeta bua \"%1$s\"</string>
+    <string name="settings_section_notifications">Mamanyisha</string>
+    <string name="settings_notifications_title">Mamanyisha a mesaje adi afika</string>
+    <string name="settings_notifications_summary">Leja mamanyisha ne diandamuna dia lukasa bua SMS mipiamipia</string>
+    <string name="settings_notification_channel">Malongolola a dimanyisha dia tshiamu</string>
+    <string name="settings_notification_channel_summary">Mutoyi, dikankamika ne Kututatshishi to</string>
+    <string name="settings_section_default_sim">SIM wa kumpala</string>
+    <string name="settings_default_sim_system">Tshia kumpala tshia système</string>
+    <string name="settings_section_widgets">Tshiamu tshia kumpala</string>
+    <string name="settings_add_widget_title">Weja tshiamu tshia mudimu</string>
+    <string name="settings_add_widget_summary">Miyuki ya lelu pa tshisanji tshia kumpala</string>
+    <string name="settings_section_about">Bua</string>
+    <string name="settings_version">Mushindu %1$s</string>
+    <string name="settings_about_privacy">Mikenji itu ibala ne ilama anu mu tshiamu etshi. App kena utuma tshintu nansha tshimue ku réseau to.</string>
+
+    <string name="notification_action_reply">Kwandamuna</string>
+    <string name="notification_action_mark_read">Tangila bu mudibu babala</string>
+    <string name="notification_reply_label">Mukenji</string>
+    <string name="notification_you">Wewa</string>
+
+    <string name="widget_title">Mikenji</string>
+    <string name="widget_empty">Kakuena mesaje to</string>
+    <string name="widget_no_permission">Kakuena mushindu wa kupeta mesaje to</string>
+    <string name="widget_no_permission_hint">Kangula programe ne witaba bua kubuelamu</string>
+    <string name="widget_description">Miyuki ya lelu pa tshisanji tshia kumpala</string>
+    <string name="shortcut_new_message">Mukenji mupiamupia</string>
+    <string name="shortcut_archive">Mikanda ya kala</string>
+    <string name="shortcut_chat_long">Yukila na %1$s</string>
+</resources>

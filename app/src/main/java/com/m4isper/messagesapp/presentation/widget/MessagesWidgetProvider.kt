@@ -20,6 +20,7 @@ import androidx.glance.appwidget.GlanceAppWidget
 import androidx.glance.appwidget.PreviewSizeMode
 import androidx.glance.appwidget.SizeMode
 import androidx.glance.appwidget.provideContent
+import com.m4isper.messagesapp.presentation.settings.withAppLanguage
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -87,11 +88,19 @@ class MessagesWidgetProvider : WidgetReceiver() {
          * на прежнем языке до следующего обновления данных. Сверяем язык при старте.
          */
         fun refreshIfLanguageChanged(context: Context) {
-            val locales = context.resources.configuration.locales
-            val language = locales[0].toLanguageTag()
+            val language =
+                context
+                    .withAppLanguage()
+                    .resources.configuration.locales[0]
+                    .toLanguageTag()
             val preferences = context.getSharedPreferences(LANGUAGE_PREFERENCES_NAME, Context.MODE_PRIVATE)
             if (preferences.getString(KEY_WIDGET_LANGUAGE, null) == language) return
             preferences.edit { putString(KEY_WIDGET_LANGUAGE, language) }
+            // В снимке лежат локализованные подписи: композиция подхватит новый язык сразу,
+            // не дожидаясь конца 45-секундной Glance-сессии.
+            WidgetConversations.snapshot.value?.let { snapshot ->
+                WidgetConversations.publish(context, snapshot.active)
+            }
             refresh(context)
         }
 
@@ -121,10 +130,11 @@ class MessagesGlanceWidget : GlanceAppWidget() {
             if (!hasReadSmsPermission(context)) {
                 MessagesWidgetState.NoPermission
             } else {
+                val localized = context.withAppLanguage()
                 widgetStateOf(
                     active = WidgetConversations.load(context),
-                    strings = widgetStrings(context),
-                    locale = context.resources.configuration.locales[0],
+                    strings = widgetStrings(localized),
+                    locale = localized.resources.configuration.locales[0],
                     zone = ZoneId.systemDefault(),
                 )
             }
@@ -148,28 +158,29 @@ class MessagesGlanceWidget : GlanceAppWidget() {
      * Сессия Glance живёт в фоне и перерисовывается по событиям `update()`, но сама
      * подписка на провайдер в фоне приходит с задержкой: система откладывает
      * уведомления ContentObserver для кэшированного процесса. Поэтому свежий список
-     * публикуют приёмники и интерфейс, а композиция лишь следит за снимком.
+     * и подписи публикуют приёмники и интерфейс, а композиция лишь следит за снимком.
      */
     private suspend fun provideLiveGlance(context: Context) {
         val packageName = context.packageName
-        val strings = widgetStrings(context)
         val openApp = openAppIntent(packageName)
-        val locale = context.resources.configuration.locales[0]
         val zone = ZoneId.systemDefault()
         // Начальные данные — до provideContent, как требует Glance.
         WidgetConversations.refresh(context)
         provideContent {
-            val active by WidgetConversations.conversations.collectAsState()
-            GlanceTheme {
-                // Канон: на низком виджете шапка отдаёт место списку.
-                val showTitleBar = LocalSize.current.height >= TITLE_BAR_MIN_HEIGHT
-                MessagesWidgetContent(
-                    state = widgetStateOf(active.orEmpty(), strings, locale, zone),
-                    strings = strings,
-                    packageName = packageName,
-                    openApp = openApp,
-                    showTitleBar = showTitleBar,
-                )
+            val snapshot by WidgetConversations.snapshot.collectAsState()
+            val current = snapshot
+            if (current != null) {
+                GlanceTheme {
+                    // Канон: на низком виджете шапка отдаёт место списку.
+                    val showTitleBar = LocalSize.current.height >= TITLE_BAR_MIN_HEIGHT
+                    MessagesWidgetContent(
+                        state = widgetStateOf(current.active, current.strings, current.locale, zone),
+                        strings = current.strings,
+                        packageName = packageName,
+                        openApp = openApp,
+                        showTitleBar = showTitleBar,
+                    )
+                }
             }
         }
     }
@@ -180,7 +191,8 @@ class MessagesGlanceWidget : GlanceAppWidget() {
         state: MessagesWidgetState,
     ) {
         val packageName = context.packageName
-        val strings = widgetStrings(context)
+        val localized = context.withAppLanguage()
+        val strings = widgetStrings(localized)
         val openApp = openAppIntent(packageName)
         provideContent {
             GlanceTheme {

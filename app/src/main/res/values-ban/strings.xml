@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Pabesen</string>
+
+    <string name="search_label">Ngalih</string>
+    <string name="action_clear_search">Icalang panyliksikan</string>
+    <string name="action_close_search">Tutup panyliksikan</string>
+    <string name="action_more">Parilaksana sané lianan</string>
+    <string name="a11y_expanded">Kalimbakang</string>
+    <string name="a11y_collapsed">Runtuh</string>
+    <string name="a11y_loading_messages">Muat pabesen</string>
+    <string name="conversations_empty_title">Durung wénten pabesen</string>
+    <string name="conversations_empty_subtitle">SMS sané ngranjing pacang medal iriki</string>
+    <string name="conversations_search_empty">Nénten wénten sané kapanggih anggén “%1$s”</string>
+    <string name="conversations_load_error">Nénten prasida ngunggahang pabesen</string>
+    <string name="conversation_unknown">Angka sané nénten kauningin</string>
+    <string name="conversation_unread_a11y">Nénten kawacén: %1$d</string>
+    <string name="conversation_select_prompt">Pilih pabligbagan</string>
+    <string name="retry">Indayang malih</string>
+
+    <string name="permission_rationale">Anggén ngwacén lan ngirim pabesen, icenin akses ka SMS, kontak, telpon, lan pabesen</string>
+    <string name="permission_allow">Ngijinang</string>
+    <string name="permission_open_settings">Bukak setélan</string>
+
+    <string name="default_sms_banner_title">Nénten aplikasi SMS default</string>
+    <string name="default_sms_banner_action">Atur pinaka default</string>
+
+    <string name="chat_back">Kembali</string>
+    <string name="chat_empty">Durung wénten pabesen</string>
+    <string name="chat_new_hint">Tulis pabesen sané kapertama</string>
+    <string name="chat_input_placeholder">Pesen</string>
+    <string name="chat_send">Ngirim</string>
+    <string name="chat_mms_placeholder">Pabesen media (MMS)</string>
+    <string name="chat_status_sending">Ngirim</string>
+    <string name="chat_status_sent">Makirim</string>
+    <string name="chat_status_delivered">Kaanter</string>
+    <string name="chat_status_not_delivered">Nénten kakirim</string>
+    <string name="chat_status_failed">Nénten kakirim</string>
+    <string name="chat_sim_choose_title">Kirim saking</string>
+    <string name="chat_sim_default">SIM default</string>
+    <string name="chat_sim_default_with">SIM default (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Ngaryanin Pabesen pinaka aplikasi SMS default sané pacang kakirim</string>
+    <string name="chat_send_failed_permission">Ngijinang aksés SMS anggén ngirim pabesen</string>
+    <string name="chat_send_failed_generic">Nénten prasida ngirim pabesen</string>
+    <string name="chat_load_error">Nénten prasida ngunggahang pabesen</string>
+
+    <string name="new_message_title">Pabesen anyar</string>
+    <string name="new_message_phone_label">Nomer telpon</string>
+    <string name="new_message_start">Nulis</string>
+    <string name="cancel">Batalang</string>
+
+    <string name="notification_channel_messages">Pabesen</string>
+    <string name="notification_channel_description">SMS sané ngranjing</string>
+
+    <string name="date_today">Dina jani</string>
+    <string name="date_yesterday">Ibi</string>
+
+    <string name="delete">Apus</string>
+    <string name="chat_message_menu_copy">Salin</string>
+    <string name="chat_message_menu_delete">Apus</string>
+    <string name="chat_delete_message_title">Icalang pabesen?</string>
+    <string name="chat_delete_message_text">Pabesen punika pacang kaicalang selami-laminipun.</string>
+    <string name="chat_delete_failed">Nénten prasida ngicalang pabesen</string>
+    <string name="chat_copied">Kasalin</string>
+    <string name="chat_retry_action">Indayang kirim malih</string>
+    <string name="chat_action_call">Manggil</string>
+    <string name="chat_action_contact">Bukak kontak</string>
+    <string name="chat_action_add_contact">Wewehin ring kontak</string>
+
+    <string name="conversations_menu_delete">Icalang pabligbagan</string>
+    <string name="conversations_delete_title">Icalang pabligbagan?</string>
+    <string name="conversations_delete_text">Makasami pabesen sané madaging %1$s pacang kaicalang selami-laminipun.</string>
+    <string name="conversations_deleted">Pabligbagan sampun kaicalang</string>
+    <string name="conversations_delete_failed">Nénten prasida ngicalang pabligbagan</string>
+    <string name="conversations_action_settings">Setélan</string>
+    <string name="conversations_menu_archive">Arsip</string>
+    <string name="conversations_menu_unarchive">Ngicalang arsip</string>
+    <string name="conversations_menu_block">Nomor blok</string>
+    <string name="conversations_block_title">Nomor blok?</string>
+    <string name="conversations_block_text">Pabesen saking %1$s pacang kaengkebang lan Sameton nénten pacang ngamolihang pabesen.</string>
+    <string name="conversations_block_confirm">Blokir</string>
+    <string name="conversations_archived">Pabligbagan kaarsip</string>
+    <string name="conversations_blocked">Angka sané kacengkal</string>
+
+    <string name="archive_title">Arsip</string>
+    <string name="archive_empty_title">Arsip puyung</string>
+    <string name="archive_empty_subtitle">Pabligbagan sané kaarsip pacang medal iriki</string>
+    <string name="archive_load_error">Nénten prasida ngunggahang arsip</string>
+
+    <string name="blocked_title">Angka sané kacengkal</string>
+    <string name="blocked_empty_title">Nénten wénten nomor sané kacengkal</string>
+    <string name="blocked_empty_subtitle">Pabesen saking nomer sané kacengkal kaengkebang lan nénten nguningayang ring Sameton</string>
+    <string name="blocked_unblock">Bukak blokir</string>
+    <string name="blocked_load_error">Nénten prasida ngunggahang nomer sané kacengkal</string>
+
+    <string name="settings_title">Setélan</string>
+    <string name="settings_section_appearance">Pangenah</string>
+    <string name="settings_theme_title">Tema</string>
+    <string name="settings_theme_system">Sistem</string>
+    <string name="settings_theme_light">Terang</string>
+    <string name="settings_theme_dark">Peteng</string>
+    <string name="settings_dynamic_color_title">Warna dinamis</string>
+    <string name="settings_dynamic_color_summary">Anggén warna wallpaper ring Android 12 miwah sané anyaran</string>
+    <string name="settings_language">Basa</string>
+    <string name="settings_language_system">Basa sistem</string>
+    <string name="language_search_empty">Nénten wénten basa sané kapanggih anggén “%1$s”</string>
+    <string name="settings_section_notifications">Pakéling</string>
+    <string name="settings_notifications_title">Pakéling pabesen sané ngranjing</string>
+    <string name="settings_notifications_summary">Tampilang pakéling lan balesan gelis anggén SMS anyar</string>
+    <string name="settings_notification_channel">Setélan pakéling sistem</string>
+    <string name="settings_notification_channel_summary">Suara, getar miwah Sampunang Ganggu</string>
+    <string name="settings_section_default_sim">SIM default</string>
+    <string name="settings_default_sim_system">Bawaan sistem</string>
+    <string name="settings_section_widgets">Layar utama</string>
+    <string name="settings_add_widget_title">Wewehin widget</string>
+    <string name="settings_add_widget_summary">Pabligbagan sané anyar ring layar utama</string>
+    <string name="settings_section_about">Indik</string>
+    <string name="settings_version">Vérsi %1$s</string>
+    <string name="settings_about_privacy">Pabesen wantah kawacén lan kasimpen ring piranti puniki. Aplikasi punika nénten ngirimang napi-napi ka jaringan.</string>
+
+    <string name="notification_action_reply">Males</string>
+    <string name="notification_action_mark_read">Cihnayang sampun kawacén</string>
+    <string name="notification_reply_label">Pesen</string>
+    <string name="notification_you">Ragane</string>
+
+    <string name="widget_title">Pabesen</string>
+    <string name="widget_empty">Durung wénten pabesen</string>
+    <string name="widget_no_permission">Nénten wénten aksés ka pabesen</string>
+    <string name="widget_no_permission_hint">Bukak apl lan icenin akses</string>
+    <string name="widget_description">Pabligbagan sané anyar ring layar utama</string>
+    <string name="shortcut_new_message">Pabesen anyar</string>
+    <string name="shortcut_archive">Arsip</string>
+    <string name="shortcut_chat_long">Ngobrol sareng %1$s</string>
+</resources>

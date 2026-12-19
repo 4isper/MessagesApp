@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Mesaji</string>
+
+    <string name="search_label">Sercar</string>
+    <string name="action_clear_search">Cava ła ricerca</string>
+    <string name="action_close_search">Chiudi ła ricerca</string>
+    <string name="action_more">Altre asion</string>
+    <string name="a11y_expanded">Amplià</string>
+    <string name="a11y_collapsed">Cołasà</string>
+    <string name="a11y_loading_messages">Caricando i messaggi</string>
+    <string name="conversations_empty_title">Nisun mesajo ancora</string>
+    <string name="conversations_empty_subtitle">I SMS in entrata i vegnarà fora qua</string>
+    <string name="conversations_search_empty">Niente trovato per “%1$s”</string>
+    <string name="conversations_load_error">No se pol caricare i mesaji</string>
+    <string name="conversation_unknown">Nùmaro sconosùo</string>
+    <string name="conversation_unread_a11y">No leto: %1$d</string>
+    <string name="conversation_select_prompt">Selesiona na conversasion</string>
+    <string name="retry">Prova da novo</string>
+
+    <string name="permission_rationale">Pa lèxare e mandar mesaji, permetarghe l’aceso a SMS, contati, tełefoni e notifeghe</string>
+    <string name="permission_allow">Parmétar</string>
+    <string name="permission_open_settings">Verxe łe inpostasion</string>
+
+    <string name="default_sms_banner_title">No l’app SMS predefinìa</string>
+    <string name="default_sms_banner_action">Impostà come predefinìo</string>
+
+    <string name="chat_back">Schena</string>
+    <string name="chat_empty">Nisun mesajo ancora</string>
+    <string name="chat_new_hint">Scrivi il primo messaggio</string>
+    <string name="chat_input_placeholder">Messajo</string>
+    <string name="chat_send">Inviar</string>
+    <string name="chat_mms_placeholder">Mesajo mediatico (MMS)</string>
+    <string name="chat_status_sending">Mandando</string>
+    <string name="chat_status_sent">Invià</string>
+    <string name="chat_status_delivered">Consegnà</string>
+    <string name="chat_status_not_delivered">No consegnà</string>
+    <string name="chat_status_failed">No invià</string>
+    <string name="chat_sim_choose_title">Manda da</string>
+    <string name="chat_sim_default">SIM predefinìa</string>
+    <string name="chat_sim_default_with">SIM predefinìa (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d .</string>
+    <string name="chat_send_failed_not_default">Far i mesaji l’app SMS da inviar</string>
+    <string name="chat_send_failed_permission">Permetar l’aceso SMS pa mandar mesaji</string>
+    <string name="chat_send_failed_generic">No se pol mandar el mesajo</string>
+    <string name="chat_load_error">No se pol caricare i mesaji</string>
+
+    <string name="new_message_title">Novo mesajo</string>
+    <string name="new_message_phone_label">Nùmaro de telefono</string>
+    <string name="new_message_start">Scrivar</string>
+    <string name="cancel">Anula</string>
+
+    <string name="notification_channel_messages">Mesaji</string>
+    <string name="notification_channel_description">SMS in entrata</string>
+
+    <string name="date_today">Ancuo</string>
+    <string name="date_yesterday">Jeri</string>
+
+    <string name="delete">Canselar</string>
+    <string name="chat_message_menu_copy">Copia</string>
+    <string name="chat_message_menu_delete">Canselar</string>
+    <string name="chat_delete_message_title">Canceła el mesajo?</string>
+    <string name="chat_delete_message_text">El mesajo el sarà cancełà par senpre.</string>
+    <string name="chat_delete_failed">No se pol cansełar el mesajo</string>
+    <string name="chat_copied">Copià</string>
+    <string name="chat_retry_action">Prova da novo a mandar</string>
+    <string name="chat_action_call">Ciamada</string>
+    <string name="chat_action_contact">Vèrxi el contato</string>
+    <string name="chat_action_add_contact">Xonta ai contati</string>
+
+    <string name="conversations_menu_delete">Canseła ła conversasion</string>
+    <string name="conversations_delete_title">Canceła ła conversasion?</string>
+    <string name="conversations_delete_text">Tuti i mesaji co %1$s i vegnarà cancełai par senpre.</string>
+    <string name="conversations_deleted">Conversasion cancełada</string>
+    <string name="conversations_delete_failed">No se pol cansełar ła conversasion</string>
+    <string name="conversations_action_settings">Inpostasion</string>
+    <string name="conversations_menu_archive">Archiviar</string>
+    <string name="conversations_menu_unarchive">Desarchiva</string>
+    <string name="conversations_menu_block">Nùmaro de bloco</string>
+    <string name="conversations_block_title">Nùmaro de bloco?</string>
+    <string name="conversations_block_text">I mesaji da %1$s i sarà sconti e no te gavarè notifeghe.</string>
+    <string name="conversations_block_confirm">Bloco</string>
+    <string name="conversations_archived">Conversasion archivià</string>
+    <string name="conversations_blocked">Nùmaro blocà</string>
+
+    <string name="archive_title">Archiviar</string>
+    <string name="archive_empty_title">L\'archivio el xe vodo</string>
+    <string name="archive_empty_subtitle">Łe conversasion che te archivià łe vegnarà fora qua</string>
+    <string name="archive_load_error">No se pol caricare l\'archivio</string>
+
+    <string name="blocked_title">Nùmari blocài</string>
+    <string name="blocked_empty_title">No numeri blocai</string>
+    <string name="blocked_empty_subtitle">I mesaji da numeri blocài i xe sconti e no i te avvisa</string>
+    <string name="blocked_unblock">Sbloca</string>
+    <string name="blocked_load_error">No se pol caricare i numeri blocài</string>
+
+    <string name="settings_title">Inpostasion</string>
+    <string name="settings_section_appearance">Speto</string>
+    <string name="settings_theme_title">Tema</string>
+    <string name="settings_theme_system">Sistema</string>
+    <string name="settings_theme_light">Luse</string>
+    <string name="settings_theme_dark">Scuro</string>
+    <string name="settings_dynamic_color_title">Cołori dinamici</string>
+    <string name="settings_dynamic_color_summary">Dopara i cołori deła carta da parati su Android 12 e pì novi</string>
+    <string name="settings_language">Léngua</string>
+    <string name="settings_language_system">Lingua del sistema</string>
+    <string name="language_search_empty">No ghe xe stà catà łengua pa “%1$s”</string>
+    <string name="settings_section_notifications">Notifeghe</string>
+    <string name="settings_notifications_title">Notifeghe dei mesaji in entrata</string>
+    <string name="settings_notifications_summary">Mostra łe notifeghe e ła risposta vełoce pa i novi SMS</string>
+    <string name="settings_notification_channel">Inpostasion de notifeghe del sistema</string>
+    <string name="settings_notification_channel_summary">Sono, vibrasion e No disturbar</string>
+    <string name="settings_section_default_sim">SIM predefinìa</string>
+    <string name="settings_default_sim_system">El sistema predefinìo</string>
+    <string name="settings_section_widgets">Schermo inisio</string>
+    <string name="settings_add_widget_title">Xonta el widget</string>
+    <string name="settings_add_widget_summary">Conversasion recenti suła schermata inisiałe</string>
+    <string name="settings_section_about">Calche</string>
+    <string name="settings_version">Version %1$s</string>
+    <string name="settings_about_privacy">I messaggi vengono letti e memorizzati solo su questo dispositivo. L’app no ​​ła manda gnente ała rete.</string>
+
+    <string name="notification_action_reply">Risposta</string>
+    <string name="notification_action_mark_read">Segna come leto</string>
+    <string name="notification_reply_label">Messajo</string>
+    <string name="notification_you">Ti</string>
+
+    <string name="widget_title">Mesaji</string>
+    <string name="widget_empty">Nisun mesajo ancora</string>
+    <string name="widget_no_permission">No ghe xe aceso ai mesaji</string>
+    <string name="widget_no_permission_hint">Verxe l’app e permete l’aceso</string>
+    <string name="widget_description">Conversasion recenti suła schermata inisiałe</string>
+    <string name="shortcut_new_message">Novo mesajo</string>
+    <string name="shortcut_archive">Archiviar</string>
+    <string name="shortcut_chat_long">Chat co %1$s</string>
+</resources>

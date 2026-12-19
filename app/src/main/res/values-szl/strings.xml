@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Wiadōmości</string>
+
+    <string name="search_label">Szukej</string>
+    <string name="action_clear_search">Wyczyś wyszukowanie</string>
+    <string name="action_close_search">Zamknij wyszukowanie</string>
+    <string name="action_more">Wiyncyj akcyjōw</string>
+    <string name="a11y_expanded">Rozszyrzōne</string>
+    <string name="a11y_collapsed">Zapadło</string>
+    <string name="a11y_loading_messages">Władowanie kōmunikatōw</string>
+    <string name="conversations_empty_title">Jeszcze brak wiadōmości</string>
+    <string name="conversations_empty_subtitle">Przichodzōnce SMS pokożōm sie tutaj</string>
+    <string name="conversations_search_empty">Nic niy znojdziōno dlo “%1$s”</string>
+    <string name="conversations_load_error">Niy mōg sie załadować kōmunikatōw</string>
+    <string name="conversation_unknown">Niyznōmy numer</string>
+    <string name="conversation_unread_a11y">Niyprzeczytane: %1$d</string>
+    <string name="conversation_select_prompt">Wybierz godka</string>
+    <string name="retry">Prōbuj powtōrz</string>
+
+    <string name="permission_rationale">Coby czytać i wysyłać kōmunikaty, przizwlaj dostymp do SMS, kōntaktōw, telefōnu i notyfikacyji</string>
+    <string name="permission_allow">Przizwolać</string>
+    <string name="permission_open_settings">Ôtwōrz ustawiynia</string>
+
+    <string name="default_sms_banner_title">Niy domyślno aplikacyjo SMS</string>
+    <string name="default_sms_banner_action">Ustaw za domyślne</string>
+
+    <string name="chat_back">Zadek</string>
+    <string name="chat_empty">Jeszcze brak wiadōmości</string>
+    <string name="chat_new_hint">Napisz piyrszo wiadōmość</string>
+    <string name="chat_input_placeholder">Wiadōmość</string>
+    <string name="chat_send">Wysyłać</string>
+    <string name="chat_mms_placeholder">Wiadōmość medialno (MMS)</string>
+    <string name="chat_status_sending">Wysyłanie</string>
+    <string name="chat_status_sent">Posłany</string>
+    <string name="chat_status_delivered">Dolifrowany</string>
+    <string name="chat_status_not_delivered">Niy dostarczōne</string>
+    <string name="chat_status_failed">Niy wysłane</string>
+    <string name="chat_sim_choose_title">Wysyłaj ôd</string>
+    <string name="chat_sim_default">Domyślno karta SIM</string>
+    <string name="chat_sim_default_with">Domyślno karta SIM (%1$s)</string>
+    <string name="chat_sim_fallback">Karta SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Uczyń Wiadōmości domyślnōm aplikacyjōm SMS do wysyłanio</string>
+    <string name="chat_send_failed_permission">Przizwolaj na dostymp SMS do wysyłanio kōmunikatōw</string>
+    <string name="chat_send_failed_generic">Niy mōg wysłać wiadōmości</string>
+    <string name="chat_load_error">Niy mōg sie załadować kōmunikatōw</string>
+
+    <string name="new_message_title">Nowo wiadōmość</string>
+    <string name="new_message_phone_label">Numer telefōnu</string>
+    <string name="new_message_start">Pisać</string>
+    <string name="cancel">Pociepnōńć</string>
+
+    <string name="notification_channel_messages">Wiadōmości</string>
+    <string name="notification_channel_description">Przichodzōnce SMS</string>
+
+    <string name="date_today">Dzisiej</string>
+    <string name="date_yesterday">Wczora</string>
+
+    <string name="delete">Wychrōniać</string>
+    <string name="chat_message_menu_copy">Kopiuj</string>
+    <string name="chat_message_menu_delete">Wychrōniać</string>
+    <string name="chat_delete_message_title">Usuń wiadōmość?</string>
+    <string name="chat_delete_message_text">Wiadōmość bydzie usuniynto na stałe.</string>
+    <string name="chat_delete_failed">Niy mōg usuniynć wiadōmości</string>
+    <string name="chat_copied">Skopiowane</string>
+    <string name="chat_retry_action">Prōbuj ponownie wysłać</string>
+    <string name="chat_action_call">Zwōnić</string>
+    <string name="chat_action_contact">Ôtwōrz kōntakt</string>
+    <string name="chat_action_add_contact">Przidej do kōntaktōw</string>
+
+    <string name="conversations_menu_delete">Usuń godka</string>
+    <string name="conversations_delete_title">Usuń godka?</string>
+    <string name="conversations_delete_text">wszyske kōmunikaty z %1$s bydōm usuniynte na stałe.</string>
+    <string name="conversations_deleted">Rozmowa usuniynto</string>
+    <string name="conversations_delete_failed">Niy mōg ususić godki</string>
+    <string name="conversations_action_settings">Ustawiynia</string>
+    <string name="conversations_menu_archive">Archiwum</string>
+    <string name="conversations_menu_unarchive">Ôdarchiwizowanie</string>
+    <string name="conversations_menu_block">Numer bloku</string>
+    <string name="conversations_block_title">Numer bloku?</string>
+    <string name="conversations_block_text">Wiadōmości ôd %1$s bydōm skryte i niy dostaniesz powiadōmień.</string>
+    <string name="conversations_block_confirm">Blok</string>
+    <string name="conversations_archived">Rozmowa zaarchiwizowano</string>
+    <string name="conversations_blocked">Numer zablokowany</string>
+
+    <string name="archive_title">Archiwum</string>
+    <string name="archive_empty_title">Archiwum je prōzne</string>
+    <string name="archive_empty_subtitle">Rozmowy, kere zaarchiwizujesz, pokożōm sie tukej</string>
+    <string name="archive_load_error">Niy mōg sie załadować archiwum</string>
+
+    <string name="blocked_title">Zablokowane liczby</string>
+    <string name="blocked_empty_title">Brak zablokowanych numerōw</string>
+    <string name="blocked_empty_subtitle">Wiadōmości z zablokowanych numerōw sōm skryte i niy powiadomiajōm ci</string>
+    <string name="blocked_unblock">Ôdblokowanie</string>
+    <string name="blocked_load_error">Niy mōg załadować zablokowanych numerōw</string>
+
+    <string name="settings_title">Ustawiynia</string>
+    <string name="settings_section_appearance">Wyglōnd</string>
+    <string name="settings_theme_title">Tymat</string>
+    <string name="settings_theme_system">Systym</string>
+    <string name="settings_theme_light">Światło</string>
+    <string name="settings_theme_dark">Ćmawy</string>
+    <string name="settings_dynamic_color_title">Dynamiczne farby</string>
+    <string name="settings_dynamic_color_summary">Użyj farbōw tapetōw w Androidie 12 i nowszych</string>
+    <string name="settings_language">Jynzyk</string>
+    <string name="settings_language_system">Jynzyk systymowy</string>
+    <string name="language_search_empty">Niy znojdziōno jynzykōw dlo “%1$s”</string>
+    <string name="settings_section_notifications">Notyfikacyje</string>
+    <string name="settings_notifications_title">Notyfikacyje przichodzōncych wiadōmości</string>
+    <string name="settings_notifications_summary">Pokaż notyfikacyje i gibko ôdpowiydź na nowe SMS</string>
+    <string name="settings_notification_channel">Ustawiynia notyfikacyje systymu</string>
+    <string name="settings_notification_channel_summary">Klang, dyrgania i Niy zakłōcaj</string>
+    <string name="settings_section_default_sim">Domyślno karta SIM</string>
+    <string name="settings_default_sim_system">Domyślny systym</string>
+    <string name="settings_section_widgets">Ekran głōwny</string>
+    <string name="settings_add_widget_title">Przidej widget</string>
+    <string name="settings_add_widget_summary">Ôstatnie rozmowy na ekranie głōwnym</string>
+    <string name="settings_section_about">Ô</string>
+    <string name="settings_version">Wersja %1$s</string>
+    <string name="settings_about_privacy">Komunikaty sōm czytane i przechowowane ino na tym urzōndzyniu. Aplikacyjo nic niy wysyło do necu.</string>
+
+    <string name="notification_action_reply">Ôdpowiydź</string>
+    <string name="notification_action_mark_read">Ôznacz za przeczytane</string>
+    <string name="notification_reply_label">Wiadōmość</string>
+    <string name="notification_you">Ty</string>
+
+    <string name="widget_title">Wiadōmości</string>
+    <string name="widget_empty">Jeszcze brak wiadōmości</string>
+    <string name="widget_no_permission">Brak dostympu do kōmunikatōw</string>
+    <string name="widget_no_permission_hint">Ôtworz aplikacyjo i przizwōl na dostymp</string>
+    <string name="widget_description">Ôstatnie rozmowy na ekranie głōwnym</string>
+    <string name="shortcut_new_message">Nowo wiadōmość</string>
+    <string name="shortcut_archive">Archiwum</string>
+    <string name="shortcut_chat_long">Czat z %1$s</string>
+</resources>

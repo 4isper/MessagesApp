@@ -13,7 +13,9 @@ import androidx.core.app.RemoteInput
 import com.m4isper.messagesapp.MainActivity
 import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.domain.model.Message
+import com.m4isper.messagesapp.presentation.common.format.displayLabel
 import com.m4isper.messagesapp.presentation.common.permissions.hasPermission
+import com.m4isper.messagesapp.presentation.settings.withAppLanguage
 
 /**
  * Уведомления о входящих SMS: MessagingStyle с историей переписки, быстрый ответ
@@ -28,16 +30,18 @@ object IncomingSmsNotifier {
     const val KEY_REPLY_TEXT = "com.m4isper.messagesapp.extra.REPLY_TEXT"
 
     fun ensureChannel(context: Context) {
-        val manager = context.getSystemService(NotificationManager::class.java) ?: return
-        if (manager.getNotificationChannel(CHANNEL_ID) != null) return
+        val ui = context.withAppLanguage()
+        val manager = ui.getSystemService(NotificationManager::class.java) ?: return
         val channel =
             NotificationChannel(
                 CHANNEL_ID,
-                context.getString(R.string.notification_channel_messages),
+                ui.getString(R.string.notification_channel_messages),
                 NotificationManager.IMPORTANCE_HIGH,
             ).apply {
-                description = context.getString(R.string.notification_channel_description)
+                description = ui.getString(R.string.notification_channel_description)
             }
+        // Повторный вызов с тем же id обновляет название и описание канала: они
+        // следуют за выбранным языком приложения, не дожидаясь переустановки.
         manager.createNotificationChannel(channel)
     }
 
@@ -54,8 +58,35 @@ object IncomingSmsNotifier {
         ) {
             return
         }
-        val manager = context.getSystemService(NotificationManager::class.java) ?: return
-        ensureChannel(context)
+        val ui = context.withAppLanguage()
+        val manager = ui.getSystemService(NotificationManager::class.java) ?: return
+        ensureChannel(ui)
+        val contentIntent = contentIntent(ui, threadId, address, title, contactId)
+        val previewText = history.lastOrNull { !it.isOutgoing }?.let { previewOf(ui, it) }.orEmpty()
+        val notification =
+            NotificationCompat
+                .Builder(ui, CHANNEL_ID)
+                .setSmallIcon(R.drawable.ic_stat_message)
+                .setContentTitle(title.displayLabel())
+                .setContentText(previewText)
+                .setStyle(messagingStyle(ui, title, address, history))
+                .setContentIntent(contentIntent)
+                .setAutoCancel(true)
+                .setCategory(NotificationCompat.CATEGORY_MESSAGE)
+                .setPriority(NotificationCompat.PRIORITY_HIGH)
+                .addAction(replyAction(ui, threadId, address))
+                .addAction(markReadAction(ui, threadId))
+                .build()
+        manager.notify(threadId.toInt(), notification)
+    }
+
+    private fun contentIntent(
+        context: Context,
+        threadId: Long,
+        address: String,
+        title: String,
+        contactId: Long?,
+    ): PendingIntent {
         val tapIntent =
             Intent(context, MainActivity::class.java).apply {
                 flags = Intent.FLAG_ACTIVITY_CLEAR_TOP or Intent.FLAG_ACTIVITY_SINGLE_TOP
@@ -64,29 +95,12 @@ object IncomingSmsNotifier {
                 putExtra(EXTRA_TITLE, title)
                 if (contactId != null) putExtra(EXTRA_CONTACT_ID, contactId)
             }
-        val contentIntent =
-            PendingIntent.getActivity(
-                context,
-                threadId.toInt(),
-                tapIntent,
-                PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE,
-            )
-        val previewText = history.lastOrNull { !it.isOutgoing }?.let { previewOf(context, it) }.orEmpty()
-        val notification =
-            NotificationCompat
-                .Builder(context, CHANNEL_ID)
-                .setSmallIcon(R.drawable.ic_stat_message)
-                .setContentTitle(title)
-                .setContentText(previewText)
-                .setStyle(messagingStyle(context, title, address, history))
-                .setContentIntent(contentIntent)
-                .setAutoCancel(true)
-                .setCategory(NotificationCompat.CATEGORY_MESSAGE)
-                .setPriority(NotificationCompat.PRIORITY_HIGH)
-                .addAction(replyAction(context, threadId, address))
-                .addAction(markReadAction(context, threadId))
-                .build()
-        manager.notify(threadId.toInt(), notification)
+        return PendingIntent.getActivity(
+            context,
+            threadId.toInt(),
+            tapIntent,
+            PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE,
+        )
     }
 
     fun cancel(
@@ -117,7 +131,7 @@ object IncomingSmsNotifier {
         val sender =
             Person
                 .Builder()
-                .setName(title)
+                .setName(title.displayLabel())
                 .setKey(address)
                 .setImportant(true)
                 .build()

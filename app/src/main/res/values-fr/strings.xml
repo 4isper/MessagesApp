@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Messages</string>
+
+    <string name="search_label">Recherche</string>
+    <string name="action_clear_search">Effacer la recherche</string>
+    <string name="action_close_search">Fermer la recherche</string>
+    <string name="action_more">Plus de propositions</string>
+    <string name="a11y_expanded">Étendu</string>
+    <string name="a11y_collapsed">Effondré</string>
+    <string name="a11y_loading_messages">Chargement des messages</string>
+    <string name="conversations_empty_title">Pas encore de messages</string>
+    <string name="conversations_empty_subtitle">Les SMS entrants apparaîtront ici</string>
+    <string name="conversations_search_empty">Rien trouvé pour « %1$s »</string>
+    <string name="conversations_load_error">Impossible de charger les messages</string>
+    <string name="conversation_unknown">Numéro inconnu</string>
+    <string name="conversation_unread_a11y">Non lu : %1$d</string>
+    <string name="conversation_select_prompt">Sélectionnez une conversation</string>
+    <string name="retry">Réessayer</string>
+
+    <string name="permission_rationale">Pour lire et envoyer des messages, autorisez l\'accès aux SMS, aux contacts, au téléphone et aux notifications</string>
+    <string name="permission_allow">Permettre</string>
+    <string name="permission_open_settings">Ouvrir les paramètres</string>
+
+    <string name="default_sms_banner_title">Ce n\'est pas l\'application SMS par défaut</string>
+    <string name="default_sms_banner_action">Définir par défaut</string>
+
+    <string name="chat_back">Dos</string>
+    <string name="chat_empty">Pas encore de messages</string>
+    <string name="chat_new_hint">Écrivez le premier message</string>
+    <string name="chat_input_placeholder">Message</string>
+    <string name="chat_send">Envoyer</string>
+    <string name="chat_mms_placeholder">Message multimédia (MMS)</string>
+    <string name="chat_status_sending">Envoi</string>
+    <string name="chat_status_sent">Envoyé</string>
+    <string name="chat_status_delivered">Livré</string>
+    <string name="chat_status_not_delivered">Non livré</string>
+    <string name="chat_status_failed">Non envoyé</string>
+    <string name="chat_sim_choose_title">Envoyer depuis</string>
+    <string name="chat_sim_default">Carte SIM par défaut</string>
+    <string name="chat_sim_default_with">Carte SIM par défaut (%1$s)</string>
+    <string name="chat_sim_fallback">Carte SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Faire de Messages l\'application SMS par défaut à envoyer</string>
+    <string name="chat_send_failed_permission">Autoriser l\'accès aux SMS pour envoyer des messages</string>
+    <string name="chat_send_failed_generic">Impossible d\'envoyer le message</string>
+    <string name="chat_load_error">Impossible de charger les messages</string>
+
+    <string name="new_message_title">Nouveau message</string>
+    <string name="new_message_phone_label">Numéro de téléphone</string>
+    <string name="new_message_start">Écrire</string>
+    <string name="cancel">Annuler</string>
+
+    <string name="notification_channel_messages">Messages</string>
+    <string name="notification_channel_description">SMS entrants</string>
+
+    <string name="date_today">Aujourd\'hui</string>
+    <string name="date_yesterday">Hier</string>
+
+    <string name="delete">Supprimer</string>
+    <string name="chat_message_menu_copy">Copie</string>
+    <string name="chat_message_menu_delete">Supprimer</string>
+    <string name="chat_delete_message_title">Supprimer le message ?</string>
+    <string name="chat_delete_message_text">Le message sera supprimé définitivement.</string>
+    <string name="chat_delete_failed">Impossible de supprimer le message</string>
+    <string name="chat_copied">Copié</string>
+    <string name="chat_retry_action">Réessayez d\'envoyer</string>
+    <string name="chat_action_call">Appel</string>
+    <string name="chat_action_contact">Contact ouvert</string>
+    <string name="chat_action_add_contact">Ajouter aux contacts</string>
+
+    <string name="conversations_menu_delete">Supprimer la conversation</string>
+    <string name="conversations_delete_title">Supprimer la conversation ?</string>
+    <string name="conversations_delete_text">Tous les messages avec %1$s seront supprimés définitivement.</string>
+    <string name="conversations_deleted">Conversation supprimée</string>
+    <string name="conversations_delete_failed">Impossible de supprimer la conversation</string>
+    <string name="conversations_action_settings">Paramètres</string>
+    <string name="conversations_menu_archive">Archive</string>
+    <string name="conversations_menu_unarchive">Désarchiver</string>
+    <string name="conversations_menu_block">Numéro de bloc</string>
+    <string name="conversations_block_title">Numéro de bloc ?</string>
+    <string name="conversations_block_text">Les messages de %1$s seront masqués et vous ne recevrez aucune notification.</string>
+    <string name="conversations_block_confirm">Bloc</string>
+    <string name="conversations_archived">Conversation archivée</string>
+    <string name="conversations_blocked">Numéro bloqué</string>
+
+    <string name="archive_title">Archive</string>
+    <string name="archive_empty_title">L\'archive est vide</string>
+    <string name="archive_empty_subtitle">Les conversations que vous archivez apparaîtront ici</string>
+    <string name="archive_load_error">Impossible de charger l\'archive</string>
+
+    <string name="blocked_title">Numéros bloqués</string>
+    <string name="blocked_empty_title">Aucun numéro bloqué</string>
+    <string name="blocked_empty_subtitle">Les messages des numéros bloqués sont masqués et ne vous avertissent pas</string>
+    <string name="blocked_unblock">Débloquer</string>
+    <string name="blocked_load_error">Impossible de charger les numéros bloqués</string>
+
+    <string name="settings_title">Paramètres</string>
+    <string name="settings_section_appearance">Apparence</string>
+    <string name="settings_theme_title">Thème</string>
+    <string name="settings_theme_system">Système</string>
+    <string name="settings_theme_light">Lumière</string>
+    <string name="settings_theme_dark">Sombre</string>
+    <string name="settings_dynamic_color_title">Couleurs dynamiques</string>
+    <string name="settings_dynamic_color_summary">Utilisez les couleurs du fond d\'écran sur Android 12 et versions ultérieures</string>
+    <string name="settings_language">Langue</string>
+    <string name="settings_language_system">Langue du système</string>
+    <string name="language_search_empty">Aucune langue trouvée pour « %1$s »</string>
+    <string name="settings_section_notifications">Notifications</string>
+    <string name="settings_notifications_title">Notifications de messages entrants</string>
+    <string name="settings_notifications_summary">Afficher les notifications et une réponse rapide pour les nouveaux SMS</string>
+    <string name="settings_notification_channel">Paramètres de notification du système</string>
+    <string name="settings_notification_channel_summary">Son, vibration et Ne pas déranger</string>
+    <string name="settings_section_default_sim">Carte SIM par défaut</string>
+    <string name="settings_default_sim_system">Valeur par défaut du système</string>
+    <string name="settings_section_widgets">Écran d\'accueil</string>
+    <string name="settings_add_widget_title">Ajouter un widget</string>
+    <string name="settings_add_widget_summary">Conversations récentes sur l\'écran d\'accueil</string>
+    <string name="settings_section_about">À propos</string>
+    <string name="settings_version">Version %1$s</string>
+    <string name="settings_about_privacy">Les messages sont lus et stockés uniquement sur cet appareil. L\'application n\'envoie rien au réseau.</string>
+
+    <string name="notification_action_reply">Répondre</string>
+    <string name="notification_action_mark_read">Marquer comme lu</string>
+    <string name="notification_reply_label">Message</string>
+    <string name="notification_you">Toi</string>
+
+    <string name="widget_title">Messages</string>
+    <string name="widget_empty">Pas encore de messages</string>
+    <string name="widget_no_permission">Pas d\'accès aux messages</string>
+    <string name="widget_no_permission_hint">Ouvrez l\'application et autorisez l\'accès</string>
+    <string name="widget_description">Conversations récentes sur l\'écran d\'accueil</string>
+    <string name="shortcut_new_message">Nouveau message</string>
+    <string name="shortcut_archive">Archive</string>
+    <string name="shortcut_chat_long">Discutez avec %1$s</string>
+</resources>

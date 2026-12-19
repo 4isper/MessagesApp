@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Ujumbe</string>
+
+    <string name="search_label">Tafuta</string>
+    <string name="action_clear_search">Futa utafutaji</string>
+    <string name="action_close_search">Funga utafutaji</string>
+    <string name="action_more">Vitendo zaidi</string>
+    <string name="a11y_expanded">Imepanuliwa</string>
+    <string name="a11y_collapsed">Imekunjwa</string>
+    <string name="a11y_loading_messages">Inapakia ujumbe</string>
+    <string name="conversations_empty_title">Bado hakuna ujumbe</string>
+    <string name="conversations_empty_subtitle">SMS zinazoingia zitaonekana hapa</string>
+    <string name="conversations_search_empty">Hakuna kilichopatikana cha \"%1$s\"</string>
+    <string name="conversations_load_error">Haikuweza kupakia ujumbe</string>
+    <string name="conversation_unknown">Nambari isiyojulikana</string>
+    <string name="conversation_unread_a11y">Haijasomwa: %1$d</string>
+    <string name="conversation_select_prompt">Chagua mazungumzo</string>
+    <string name="retry">Jaribu tena</string>
+
+    <string name="permission_rationale">Ili kusoma na kutuma ujumbe, ruhusu ufikiaji wa SMS, anwani, simu na arifa</string>
+    <string name="permission_allow">Ruhusu</string>
+    <string name="permission_open_settings">Fungua mipangilio</string>
+
+    <string name="default_sms_banner_title">Sio programu chaguomsingi ya SMS</string>
+    <string name="default_sms_banner_action">Weka kama chaguomsingi</string>
+
+    <string name="chat_back">Nyuma</string>
+    <string name="chat_empty">Bado hakuna ujumbe</string>
+    <string name="chat_new_hint">Andika ujumbe wa kwanza</string>
+    <string name="chat_input_placeholder">Ujumbe</string>
+    <string name="chat_send">Tuma</string>
+    <string name="chat_mms_placeholder">Ujumbe wa media (MMS)</string>
+    <string name="chat_status_sending">Inatuma</string>
+    <string name="chat_status_sent">Imetumwa</string>
+    <string name="chat_status_delivered">Imewasilishwa</string>
+    <string name="chat_status_not_delivered">Haijawasilishwa</string>
+    <string name="chat_status_failed">Haijatumwa</string>
+    <string name="chat_sim_choose_title">Tuma kutoka</string>
+    <string name="chat_sim_default">SIM chaguo-msingi</string>
+    <string name="chat_sim_default_with">SIM chaguo-msingi (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Fanya Messages iwe programu chaguomsingi ya SMS ya kutuma</string>
+    <string name="chat_send_failed_permission">Ruhusu ufikiaji wa SMS ili kutuma ujumbe</string>
+    <string name="chat_send_failed_generic">Haikuweza kutuma ujumbe</string>
+    <string name="chat_load_error">Haikuweza kupakia ujumbe</string>
+
+    <string name="new_message_title">Ujumbe mpya</string>
+    <string name="new_message_phone_label">Nambari ya simu</string>
+    <string name="new_message_start">Andika</string>
+    <string name="cancel">Ghairi</string>
+
+    <string name="notification_channel_messages">Ujumbe</string>
+    <string name="notification_channel_description">SMS inayoingia</string>
+
+    <string name="date_today">Leo</string>
+    <string name="date_yesterday">Jana</string>
+
+    <string name="delete">Futa</string>
+    <string name="chat_message_menu_copy">Nakili</string>
+    <string name="chat_message_menu_delete">Futa</string>
+    <string name="chat_delete_message_title">Ungependa kufuta ujumbe?</string>
+    <string name="chat_delete_message_text">Ujumbe utafutwa kabisa.</string>
+    <string name="chat_delete_failed">Haikuweza kufuta ujumbe</string>
+    <string name="chat_copied">Imenakiliwa</string>
+    <string name="chat_retry_action">Jaribu kutuma tena</string>
+    <string name="chat_action_call">Piga simu</string>
+    <string name="chat_action_contact">Fungua anwani</string>
+    <string name="chat_action_add_contact">Ongeza kwa anwani</string>
+
+    <string name="conversations_menu_delete">Futa mazungumzo</string>
+    <string name="conversations_delete_title">Ungependa kufuta mazungumzo?</string>
+    <string name="conversations_delete_text">Barua pepe zote zilizo na %1$s zitafutwa kabisa.</string>
+    <string name="conversations_deleted">Mazungumzo yamefutwa</string>
+    <string name="conversations_delete_failed">Haikuweza kufuta mazungumzo</string>
+    <string name="conversations_action_settings">Mipangilio</string>
+    <string name="conversations_menu_archive">Hifadhi</string>
+    <string name="conversations_menu_unarchive">Ondoa kwenye kumbukumbu</string>
+    <string name="conversations_menu_block">Nambari ya kuzuia</string>
+    <string name="conversations_block_title">Ungependa kuzuia nambari?</string>
+    <string name="conversations_block_text">Ujumbe kutoka kwa %1$s utafichwa na hutapokea arifa.</string>
+    <string name="conversations_block_confirm">Zuia</string>
+    <string name="conversations_archived">Mazungumzo yamewekwa kwenye kumbukumbu</string>
+    <string name="conversations_blocked">Nambari imezuiwa</string>
+
+    <string name="archive_title">Hifadhi</string>
+    <string name="archive_empty_title">Kumbukumbu ni tupu</string>
+    <string name="archive_empty_subtitle">Mazungumzo unayoweka kwenye kumbukumbu yataonekana hapa</string>
+    <string name="archive_load_error">Haikuweza kupakia kumbukumbu</string>
+
+    <string name="blocked_title">Nambari zilizozuiwa</string>
+    <string name="blocked_empty_title">Hakuna nambari zilizozuiwa</string>
+    <string name="blocked_empty_subtitle">Ujumbe kutoka kwa nambari zilizozuiwa hufichwa na hukuarifu</string>
+    <string name="blocked_unblock">Ondoa kizuizi</string>
+    <string name="blocked_load_error">Haikuweza kupakia nambari zilizozuiwa</string>
+
+    <string name="settings_title">Mipangilio</string>
+    <string name="settings_section_appearance">Muonekano</string>
+    <string name="settings_theme_title">Mandhari</string>
+    <string name="settings_theme_system">Mfumo</string>
+    <string name="settings_theme_light">Mwanga</string>
+    <string name="settings_theme_dark">Giza</string>
+    <string name="settings_dynamic_color_title">Rangi zenye nguvu</string>
+    <string name="settings_dynamic_color_summary">Tumia rangi za mandhari kwenye Android 12 na mpya zaidi</string>
+    <string name="settings_language">Lugha</string>
+    <string name="settings_language_system">Lugha ya mfumo</string>
+    <string name="language_search_empty">Hakuna lugha zilizopatikana za \"%1$s\"</string>
+    <string name="settings_section_notifications">Arifa</string>
+    <string name="settings_notifications_title">Arifa za ujumbe unaoingia</string>
+    <string name="settings_notifications_summary">Onyesha arifa na jibu la haraka kwa SMS mpya</string>
+    <string name="settings_notification_channel">Mipangilio ya arifa za mfumo</string>
+    <string name="settings_notification_channel_summary">Sauti, mtetemo na Usinisumbue</string>
+    <string name="settings_section_default_sim">SIM chaguo-msingi</string>
+    <string name="settings_default_sim_system">Chaguomsingi ya mfumo</string>
+    <string name="settings_section_widgets">Skrini ya nyumbani</string>
+    <string name="settings_add_widget_title">Ongeza wijeti</string>
+    <string name="settings_add_widget_summary">Mazungumzo ya hivi majuzi kwenye skrini ya kwanza</string>
+    <string name="settings_section_about">Kuhusu</string>
+    <string name="settings_version">Toleo la %1$s</string>
+    <string name="settings_about_privacy">Ujumbe husomwa na kuhifadhiwa kwenye kifaa hiki pekee. Programu haitumi chochote kwa mtandao.</string>
+
+    <string name="notification_action_reply">Jibu</string>
+    <string name="notification_action_mark_read">Weka alama kama imesomwa</string>
+    <string name="notification_reply_label">Ujumbe</string>
+    <string name="notification_you">Wewe</string>
+
+    <string name="widget_title">Ujumbe</string>
+    <string name="widget_empty">Bado hakuna ujumbe</string>
+    <string name="widget_no_permission">Hakuna ufikiaji wa ujumbe</string>
+    <string name="widget_no_permission_hint">Fungua programu na uruhusu ufikiaji</string>
+    <string name="widget_description">Mazungumzo ya hivi majuzi kwenye skrini ya kwanza</string>
+    <string name="shortcut_new_message">Ujumbe mpya</string>
+    <string name="shortcut_archive">Hifadhi</string>
+    <string name="shortcut_chat_long">Piga gumzo na %1$s</string>
+</resources>

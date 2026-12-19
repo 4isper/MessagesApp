@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Pesan</string>
+
+    <string name="search_label">Ngiga</string>
+    <string name="action_clear_search">Terangka pengawa ngiga</string>
+    <string name="action_close_search">Tutup pengawa ngiga</string>
+    <string name="action_more">Mayuh agi pengawa</string>
+    <string name="a11y_expanded">Dikerembaika</string>
+    <string name="a11y_collapsed">Runtuh</string>
+    <string name="a11y_loading_messages">Muat pesan</string>
+    <string name="conversations_empty_title">Bedau bisi pesan .</string>
+    <string name="conversations_empty_subtitle">SMS ti datai deka ayan ditu .</string>
+    <string name="conversations_search_empty">Nadai utai ditemu ungkup “%1$s”</string>
+    <string name="conversations_load_error">Enda ulih muat pesan</string>
+    <string name="conversation_unknown">Lumur ti enda ditemu</string>
+    <string name="conversation_unread_a11y">Bedau dibacha: %1$d</string>
+    <string name="conversation_select_prompt">Pilih randau .</string>
+    <string name="retry">Nguji baru</string>
+
+    <string name="permission_rationale">Dikena macha sereta nganjung pesan, ngemendarka akses ngagai SMS, kontak, telefon enggau notifikasyen</string>
+    <string name="permission_allow">Awak</string>
+    <string name="permission_open_settings">Buka atur</string>
+
+    <string name="default_sms_banner_title">Ukai app SMS ti udah ditetapka .</string>
+    <string name="default_sms_banner_action">Tetapka nyadi lalai</string>
+
+    <string name="chat_back">Belakang</string>
+    <string name="chat_empty">Bedau bisi pesan .</string>
+    <string name="chat_new_hint">Nulis pesan ti keterubah .</string>
+    <string name="chat_input_placeholder">Surat</string>
+    <string name="chat_send">Ngirum</string>
+    <string name="chat_mms_placeholder">Pesan media (MMS)</string>
+    <string name="chat_status_sending">Nganjung</string>
+    <string name="chat_status_sent">Anjung</string>
+    <string name="chat_status_delivered">Di anjung</string>
+    <string name="chat_status_not_delivered">Enda dianjung</string>
+    <string name="chat_status_failed">Enda dikirum</string>
+    <string name="chat_sim_choose_title">Kirum ari</string>
+    <string name="chat_sim_default">SIM lalai</string>
+    <string name="chat_sim_default_with">SIM lalai (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Ngaga Pesan nyadi app SMS default ti deka dikirum .</string>
+    <string name="chat_send_failed_permission">Ngemendarka akses SMS dikena nganjung pesan .</string>
+    <string name="chat_send_failed_generic">Enda ulih nganjung pesan nya .</string>
+    <string name="chat_load_error">Enda ulih muat pesan</string>
+
+    <string name="new_message_title">Pesan baru</string>
+    <string name="new_message_phone_label">Lumur telefon</string>
+    <string name="new_message_start">Tulis</string>
+    <string name="cancel">enda jadi</string>
+
+    <string name="notification_channel_messages">Pesan</string>
+    <string name="notification_channel_description">SMS ti datai</string>
+
+    <string name="date_today">Saritu</string>
+    <string name="date_yesterday">Kemari</string>
+
+    <string name="delete">Padam</string>
+    <string name="chat_message_menu_copy">Salin</string>
+    <string name="chat_message_menu_delete">Padam</string>
+    <string name="chat_delete_message_title">Padamka pesan?</string>
+    <string name="chat_delete_message_text">Pesan nya deka dipadamka belama.</string>
+    <string name="chat_delete_failed">Enda ulih madamka pesan nya</string>
+    <string name="chat_copied">Disalin</string>
+    <string name="chat_retry_action">Uji nganjung baru</string>
+    <string name="chat_action_call">Ngangau</string>
+    <string name="chat_action_contact">Buka kontak</string>
+    <string name="chat_action_add_contact">Nambahka ngagai kontak</string>
+
+    <string name="conversations_menu_delete">Padamka randau</string>
+    <string name="conversations_delete_title">Padamka randau?</string>
+    <string name="conversations_delete_text">Semua pesan ti bisi %1$s deka dipadamka belama.</string>
+    <string name="conversations_deleted">Randau udah dipadam</string>
+    <string name="conversations_delete_failed">Enda ulih madamka randau nya</string>
+    <string name="conversations_action_settings">Atur</string>
+    <string name="conversations_menu_archive">Arkib</string>
+    <string name="conversations_menu_unarchive">Enda ngarkib</string>
+    <string name="conversations_menu_block">Lumur blok</string>
+    <string name="conversations_block_title">Lumur blok?</string>
+    <string name="conversations_block_text">Pesan ari %1$s deka dilalaika lalu nuan enda bulih notifikasyen.</string>
+    <string name="conversations_block_confirm">Alit</string>
+    <string name="conversations_archived">Randau udah diarkib</string>
+    <string name="conversations_blocked">Lumur disekat</string>
+
+    <string name="archive_title">Arkib</string>
+    <string name="archive_empty_title">Arkib nya puang</string>
+    <string name="archive_empty_subtitle">Randau ti diarkib nuan deka ayan ditu .</string>
+    <string name="archive_load_error">Enda ulih muat arkib</string>
+
+    <string name="blocked_title">Lumur ti disekat</string>
+    <string name="blocked_empty_title">Nadai lumur disekat</string>
+    <string name="blocked_empty_subtitle">Pesan ari lumur ti disekat dilalaika lalu enda madah ngagai nuan .</string>
+    <string name="blocked_unblock">Buka sekat</string>
+    <string name="blocked_load_error">Enda ulih muat lumur ti disekat</string>
+
+    <string name="settings_title">Atur</string>
+    <string name="settings_section_appearance">Gamal</string>
+    <string name="settings_theme_title">Tima</string>
+    <string name="settings_theme_system">Sistem</string>
+    <string name="settings_theme_light">Lempung</string>
+    <string name="settings_theme_dark">Petang</string>
+    <string name="settings_dynamic_color_title">Warna ti dinamik</string>
+    <string name="settings_dynamic_color_summary">Kena chura kertas dinding ba Android 12 enggau ke baru agi .</string>
+    <string name="settings_language">Bansa jaku</string>
+    <string name="settings_language_system">Jaku sistem</string>
+    <string name="language_search_empty">Nadai jaku ditemu ungkup “%1$s”</string>
+    <string name="settings_section_notifications">Pemadah</string>
+    <string name="settings_notifications_title">Pemadah pesan ti datai</string>
+    <string name="settings_notifications_summary">Tunjukka notifikasyen enggau balas jampat ungkup SMS baru</string>
+    <string name="settings_notification_channel">Atur pemadah sistem</string>
+    <string name="settings_notification_channel_summary">Bunyi, getar enggau Anang Ngachau</string>
+    <string name="settings_section_default_sim">SIM lalai</string>
+    <string name="settings_default_sim_system">Sistem lalai</string>
+    <string name="settings_section_widgets">Skrin rumah</string>
+    <string name="settings_add_widget_title">Nambahka widget</string>
+    <string name="settings_add_widget_summary">Randau ke baru nyadi ba skrin rumah .</string>
+    <string name="settings_section_about">Pasal</string>
+    <string name="settings_version">Versi %1$s</string>
+    <string name="settings_about_privacy">Pesan dibacha sereta disimpan semina ba perengka tu aja. App tu nadai nganjung utai ngagai jaringan.</string>
+
+    <string name="notification_action_reply">Nyaut</string>
+    <string name="notification_action_mark_read">Tanda baka ti udah dibacha</string>
+    <string name="notification_reply_label">Surat</string>
+    <string name="notification_you">Dik</string>
+
+    <string name="widget_title">Pesan</string>
+    <string name="widget_empty">Bedau bisi pesan .</string>
+    <string name="widget_no_permission">Nadai akses ngagai pesan .</string>
+    <string name="widget_no_permission_hint">Buka app nya lalu awakka akses .</string>
+    <string name="widget_description">Randau ke baru nyadi ba skrin rumah .</string>
+    <string name="shortcut_new_message">Pesan baru</string>
+    <string name="shortcut_archive">Arkib</string>
+    <string name="shortcut_chat_long">Berandau enggau %1$s</string>
+</resources>

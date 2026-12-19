@@ -25,4 +25,6 @@ data class AppSettings(
     val dynamicColor: Boolean = true,
     val notificationsEnabled: Boolean = true,
     val defaultSimId: Int? = null,
+    /** BCP-47 тег выбранного языка или пусто, когда язык берётся из системы. */
+    val appLanguage: String = "",
 )

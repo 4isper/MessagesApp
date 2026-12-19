@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Хаберлер .</string>
+
+    <string name="search_label">Къыдырмакъ</string>
+    <string name="action_clear_search">Къыдырувны темизленъиз .</string>
+    <string name="action_close_search">Къыдырувны къапатынъыз</string>
+    <string name="action_more">Даа чокъ арекетлер .</string>
+    <string name="a11y_expanded">Кенълештирильген</string>
+    <string name="a11y_collapsed">Йыкъылды</string>
+    <string name="a11y_loading_messages">Хаберлерни юклемек .</string>
+    <string name="conversations_empty_title">Аля даа хаберлер ёкъ .</string>
+    <string name="conversations_empty_subtitle">Келген СМС мында пейда оладжакъ .</string>
+    <string name="conversations_search_empty">«%1$s» ичюн бир шей тапылмады.</string>
+    <string name="conversations_load_error">Хаберлерни юклеп оламады</string>
+    <string name="conversation_unknown">Белли олмагъан сайысы .</string>
+    <string name="conversation_unread_a11y">Окъулмагъан: %1$d</string>
+    <string name="conversation_select_prompt">Субетни сечип алынъыз .</string>
+    <string name="retry">Янъыдан тырыш</string>
+
+    <string name="permission_rationale">Хаберлерни окъумакъ ве ёлламакъ ичюн, СМС, контактлар, телефон ве хабердарлыкъларгъа кирмеге рухсет беринъиз</string>
+    <string name="permission_allow">Ёл бермек</string>
+    <string name="permission_open_settings">Параметрлерни ачынъыз .</string>
+
+    <string name="default_sms_banner_title">Стандарт СМС къулланмасы дегиль .</string>
+    <string name="default_sms_banner_action">Стандарт оларакъ къоймакъ .</string>
+
+    <string name="chat_back">Кери</string>
+    <string name="chat_empty">Аля даа хаберлер ёкъ .</string>
+    <string name="chat_new_hint">Биринджи хаберни язынъыз .</string>
+    <string name="chat_input_placeholder">Беянат</string>
+    <string name="chat_send">Йибермек</string>
+    <string name="chat_mms_placeholder">Медиа хабери (МХХ) .</string>
+    <string name="chat_status_sending">Ёлламакъ</string>
+    <string name="chat_status_sent">Йиберильди</string>
+    <string name="chat_status_delivered">Теслим этильген</string>
+    <string name="chat_status_not_delivered">Теслим этильмеди .</string>
+    <string name="chat_status_failed">Ёлланмады .</string>
+    <string name="chat_sim_choose_title">2019 сенесинден ёлла.</string>
+    <string name="chat_sim_default">Стандарт сим-карта</string>
+    <string name="chat_sim_default_with">Стандарт сим-карта (%1$s)</string>
+    <string name="chat_sim_fallback">СИМ-карта %1$d</string>
+    <string name="chat_send_failed_not_default">Хаберлерни ёлламакъ ичюн стандарт СМС къулланмасы япынъыз .</string>
+    <string name="chat_send_failed_permission">Хаберлерни ёлламакъ ичюн СМС киришине рухсет бермек .</string>
+    <string name="chat_send_failed_generic">Хаберни ёллап оламады .</string>
+    <string name="chat_load_error">Хаберлерни юклеп оламады</string>
+
+    <string name="new_message_title">Янъы хабер .</string>
+    <string name="new_message_phone_label">Телефон ракъамы .</string>
+    <string name="new_message_start">Язмакъ</string>
+    <string name="cancel">Лягъу</string>
+
+    <string name="notification_channel_messages">Хаберлер .</string>
+    <string name="notification_channel_description">Келген СМС .</string>
+
+    <string name="date_today">Бугунь</string>
+    <string name="date_yesterday">Тюневин</string>
+
+    <string name="delete">Сильмек</string>
+    <string name="chat_message_menu_copy">Кочюрмек .</string>
+    <string name="chat_message_menu_delete">Сильмек</string>
+    <string name="chat_delete_message_title">Хаберни ёкъ этмек?</string>
+    <string name="chat_delete_message_text">Хабер даима ёкъ этиледжек.</string>
+    <string name="chat_delete_failed">Хаберни ёкъ этип оламады .</string>
+    <string name="chat_copied">Кочюрильди .</string>
+    <string name="chat_retry_action">Янъыдан ёллап бакъынъыз .</string>
+    <string name="chat_action_call">Чагъырув</string>
+    <string name="chat_action_contact">Ачыкъ контакт .</string>
+    <string name="chat_action_add_contact">Контактларгъа къошмакъ .</string>
+
+    <string name="conversations_menu_delete">Субетни ёкъ этмек .</string>
+    <string name="conversations_delete_title">Субетни ёкъ этмек?</string>
+    <string name="conversations_delete_text">%1$s олгъан бутюн хаберлер даима ёкъ этиледжек.</string>
+    <string name="conversations_deleted">Субет ёкъ этильди</string>
+    <string name="conversations_delete_failed">Субетни ёкъ этип оламады</string>
+    <string name="conversations_action_settings">Параметрлер</string>
+    <string name="conversations_menu_archive">Архив</string>
+    <string name="conversations_menu_unarchive">Архивден чыкъармакъ</string>
+    <string name="conversations_menu_block">Блокнынъ ракъамлы 1 .</string>
+    <string name="conversations_block_title">Блокнынъ ракъамыны?</string>
+    <string name="conversations_block_text">%1$s хаберлери гизленеджек ве сизге хабердарлыкъ кельмейджек.</string>
+    <string name="conversations_block_confirm">Блок</string>
+    <string name="conversations_archived">Субет архивге къоюлды</string>
+    <string name="conversations_blocked">Ракъам тыкъылды .</string>
+
+    <string name="archive_title">Архив</string>
+    <string name="archive_empty_title">Архив бош .</string>
+    <string name="archive_empty_subtitle">Сиз архивлеген субетлер мында пейда оладжакъ .</string>
+    <string name="archive_load_error">Архивни юклеп оламады .</string>
+
+    <string name="blocked_title">Блоклангъан ракъамлар .</string>
+    <string name="blocked_empty_title">Блоклангъан ракъамлар ёкъ .</string>
+    <string name="blocked_empty_subtitle">Блоклангъан ракъамлардан кельген хаберлер гизли ве сизге хабер этмейлер .</string>
+    <string name="blocked_unblock">Блоканы ачмакъ .</string>
+    <string name="blocked_load_error">Блоклангъан ракъамларны юклеп оламады</string>
+
+    <string name="settings_title">Параметрлер</string>
+    <string name="settings_section_appearance">Пейда олув</string>
+    <string name="settings_theme_title">Фен</string>
+    <string name="settings_theme_system">Тертибат</string>
+    <string name="settings_theme_light">Ярыкъ</string>
+    <string name="settings_theme_dark">Къаранлыкъ</string>
+    <string name="settings_dynamic_color_title">Динамик ренклер .</string>
+    <string name="settings_dynamic_color_summary">Android 12 ве даа янъы версияларында дивар къагъытларынынъ ренклерини къулланынъыз .</string>
+    <string name="settings_language">Лисан</string>
+    <string name="settings_language_system">Система тили .</string>
+    <string name="language_search_empty">«%1$s» ичюн тиллер тапылмады</string>
+    <string name="settings_section_notifications">Хабердарлыкълар</string>
+    <string name="settings_notifications_title">Келген хаберлер акъкъында хабердарлыкълар .</string>
+    <string name="settings_notifications_summary">Янъы СМС ичюн хабердарлыкъларны косьтер ве тез джевап бер</string>
+    <string name="settings_notification_channel">Система хабердарлыкъ параметрлери .</string>
+    <string name="settings_notification_channel_summary">Сес, титрев ве «Разыма» .</string>
+    <string name="settings_section_default_sim">Стандарт сим-карта</string>
+    <string name="settings_default_sim_system">Системанынъ стандарты</string>
+    <string name="settings_section_widgets">Баш экран .</string>
+    <string name="settings_add_widget_title">Виджет къошмакъ .</string>
+    <string name="settings_add_widget_summary">Баш экранда сонъки субетлер .</string>
+    <string name="settings_section_about">Акъкъында</string>
+    <string name="settings_version">%1$s версиясы</string>
+    <string name="settings_about_privacy">Хаберлер тек бу махсулатта окъула ве сакълана. Къошма агъгъа бир шей ёлламай.</string>
+
+    <string name="notification_action_reply">Джевап бермек</string>
+    <string name="notification_action_mark_read">Окъулгъан киби бельгиленъиз .</string>
+    <string name="notification_reply_label">Беянат</string>
+    <string name="notification_you">Сен</string>
+
+    <string name="widget_title">Хаберлер .</string>
+    <string name="widget_empty">Аля даа хаберлер ёкъ .</string>
+    <string name="widget_no_permission">Хаберлерге кириш ёкъ .</string>
+    <string name="widget_no_permission_hint">Къошманы ачынъыз ве кирмеге рухсет этинъиз .</string>
+    <string name="widget_description">Баш экранда сонъки субетлер .</string>
+    <string name="shortcut_new_message">Янъы хабер .</string>
+    <string name="shortcut_archive">Архив</string>
+    <string name="shortcut_chat_long">%1$s иле лакъырды этинъиз</string>
+</resources>

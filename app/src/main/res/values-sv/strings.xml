@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Meddelanden</string>
+
+    <string name="search_label">Söka</string>
+    <string name="action_clear_search">Rensa sökning</string>
+    <string name="action_close_search">Stäng sökning</string>
+    <string name="action_more">Fler åtgärder</string>
+    <string name="a11y_expanded">Utökad</string>
+    <string name="a11y_collapsed">Kollapsade</string>
+    <string name="a11y_loading_messages">Laddar meddelanden</string>
+    <string name="conversations_empty_title">Inga meddelanden än</string>
+    <string name="conversations_empty_subtitle">Inkommande SMS kommer att visas här</string>
+    <string name="conversations_search_empty">Inget hittades för \"%1$s\"</string>
+    <string name="conversations_load_error">Det gick inte att läsa in meddelanden</string>
+    <string name="conversation_unknown">Okänt nummer</string>
+    <string name="conversation_unread_a11y">Oläst: %1$d</string>
+    <string name="conversation_select_prompt">Välj en konversation</string>
+    <string name="retry">Försöka igen</string>
+
+    <string name="permission_rationale">För att läsa och skicka meddelanden, tillåt åtkomst till SMS, kontakter, telefon och aviseringar</string>
+    <string name="permission_allow">Tillåta</string>
+    <string name="permission_open_settings">Öppna inställningar</string>
+
+    <string name="default_sms_banner_title">Inte standard-SMS-appen</string>
+    <string name="default_sms_banner_action">Ställ in som standard</string>
+
+    <string name="chat_back">Tillbaka</string>
+    <string name="chat_empty">Inga meddelanden än</string>
+    <string name="chat_new_hint">Skriv det första meddelandet</string>
+    <string name="chat_input_placeholder">Meddelande</string>
+    <string name="chat_send">Skicka</string>
+    <string name="chat_mms_placeholder">Mediameddelande (MMS)</string>
+    <string name="chat_status_sending">Sändning</string>
+    <string name="chat_status_sent">Skickat</string>
+    <string name="chat_status_delivered">Levereras</string>
+    <string name="chat_status_not_delivered">Ej levererad</string>
+    <string name="chat_status_failed">Ej skickat</string>
+    <string name="chat_sim_choose_title">Skicka från</string>
+    <string name="chat_sim_default">Standard SIM</string>
+    <string name="chat_sim_default_with">Standard-SIM (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Gör meddelanden till standard sms-app att skicka</string>
+    <string name="chat_send_failed_permission">Tillåt SMS-åtkomst för att skicka meddelanden</string>
+    <string name="chat_send_failed_generic">Det gick inte att skicka meddelandet</string>
+    <string name="chat_load_error">Det gick inte att läsa in meddelanden</string>
+
+    <string name="new_message_title">Nytt meddelande</string>
+    <string name="new_message_phone_label">Telefonnummer</string>
+    <string name="new_message_start">Skriva</string>
+    <string name="cancel">Avboka</string>
+
+    <string name="notification_channel_messages">Meddelanden</string>
+    <string name="notification_channel_description">Inkommande SMS</string>
+
+    <string name="date_today">I dag</string>
+    <string name="date_yesterday">I går</string>
+
+    <string name="delete">Radera</string>
+    <string name="chat_message_menu_copy">Kopiera</string>
+    <string name="chat_message_menu_delete">Radera</string>
+    <string name="chat_delete_message_title">Ta bort meddelande?</string>
+    <string name="chat_delete_message_text">Meddelandet kommer att raderas permanent.</string>
+    <string name="chat_delete_failed">Det gick inte att radera meddelandet</string>
+    <string name="chat_copied">Kopierade</string>
+    <string name="chat_retry_action">Försök att skicka igen</string>
+    <string name="chat_action_call">Samtal</string>
+    <string name="chat_action_contact">Öppna kontakt</string>
+    <string name="chat_action_add_contact">Lägg till i kontakter</string>
+
+    <string name="conversations_menu_delete">Ta bort konversation</string>
+    <string name="conversations_delete_title">Ta bort konversation?</string>
+    <string name="conversations_delete_text">Alla meddelanden med %1$s kommer att raderas permanent.</string>
+    <string name="conversations_deleted">Konversationen raderades</string>
+    <string name="conversations_delete_failed">Det gick inte att ta bort konversationen</string>
+    <string name="conversations_action_settings">Inställningar</string>
+    <string name="conversations_menu_archive">Arkiv</string>
+    <string name="conversations_menu_unarchive">Avarkivera</string>
+    <string name="conversations_menu_block">Blocknummer</string>
+    <string name="conversations_block_title">Blocknummer?</string>
+    <string name="conversations_block_text">Meddelanden från %1$s kommer att döljas och du får inga aviseringar.</string>
+    <string name="conversations_block_confirm">Blockera</string>
+    <string name="conversations_archived">Konversation arkiverad</string>
+    <string name="conversations_blocked">Nummer blockerat</string>
+
+    <string name="archive_title">Arkiv</string>
+    <string name="archive_empty_title">Arkivet är tomt</string>
+    <string name="archive_empty_subtitle">Konversationer som du arkiverar visas här</string>
+    <string name="archive_load_error">Det gick inte att ladda arkivet</string>
+
+    <string name="blocked_title">Spärrade nummer</string>
+    <string name="blocked_empty_title">Inga spärrade nummer</string>
+    <string name="blocked_empty_subtitle">Meddelanden från blockerade nummer är dolda och meddelar dig inte</string>
+    <string name="blocked_unblock">Avblockera</string>
+    <string name="blocked_load_error">Det gick inte att läsa in blockerade nummer</string>
+
+    <string name="settings_title">Inställningar</string>
+    <string name="settings_section_appearance">Utseende</string>
+    <string name="settings_theme_title">Tema</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Ljus</string>
+    <string name="settings_theme_dark">Mörk</string>
+    <string name="settings_dynamic_color_title">Dynamiska färger</string>
+    <string name="settings_dynamic_color_summary">Använd tapetfärgerna på Android 12 och senare</string>
+    <string name="settings_language">Språk</string>
+    <string name="settings_language_system">Systemspråk</string>
+    <string name="language_search_empty">Inga språk hittades för \"%1$s\"</string>
+    <string name="settings_section_notifications">Aviseringar</string>
+    <string name="settings_notifications_title">Aviseringar om inkommande meddelanden</string>
+    <string name="settings_notifications_summary">Visa aviseringar och snabbt svar för nya SMS</string>
+    <string name="settings_notification_channel">Systemaviseringsinställningar</string>
+    <string name="settings_notification_channel_summary">Ljud, vibrationer och Stör ej</string>
+    <string name="settings_section_default_sim">Standard SIM</string>
+    <string name="settings_default_sim_system">Systemstandard</string>
+    <string name="settings_section_widgets">Hemskärmen</string>
+    <string name="settings_add_widget_title">Lägg till widget</string>
+    <string name="settings_add_widget_summary">Senaste konversationer på startskärmen</string>
+    <string name="settings_section_about">Om</string>
+    <string name="settings_version">Version %1$s</string>
+    <string name="settings_about_privacy">Meddelanden läses och lagras endast på den här enheten. Appen skickar ingenting till nätverket.</string>
+
+    <string name="notification_action_reply">Svar</string>
+    <string name="notification_action_mark_read">Markera som läst</string>
+    <string name="notification_reply_label">Meddelande</string>
+    <string name="notification_you">Du</string>
+
+    <string name="widget_title">Meddelanden</string>
+    <string name="widget_empty">Inga meddelanden än</string>
+    <string name="widget_no_permission">Ingen tillgång till meddelanden</string>
+    <string name="widget_no_permission_hint">Öppna appen och tillåt åtkomst</string>
+    <string name="widget_description">Senaste konversationer på startskärmen</string>
+    <string name="shortcut_new_message">Nytt meddelande</string>
+    <string name="shortcut_archive">Arkiv</string>
+    <string name="shortcut_chat_long">Chatta med %1$s</string>
+</resources>

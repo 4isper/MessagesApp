@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Пораки</string>
+
+    <string name="search_label">Пребарување</string>
+    <string name="action_clear_search">Исчистете го пребарувањето</string>
+    <string name="action_close_search">Затворете го пребарувањето</string>
+    <string name="action_more">Повеќе акции</string>
+    <string name="a11y_expanded">Проширен</string>
+    <string name="a11y_collapsed">Пропадна</string>
+    <string name="a11y_loading_messages">Се вчитуваат пораки</string>
+    <string name="conversations_empty_title">Сè уште нема пораки</string>
+    <string name="conversations_empty_subtitle">Дојдовните SMS ќе се појават овде</string>
+    <string name="conversations_search_empty">Ништо не е пронајдено за „%1$s“</string>
+    <string name="conversations_load_error">Не може да се вчитаат пораките</string>
+    <string name="conversation_unknown">Непознат број</string>
+    <string name="conversation_unread_a11y">Непрочитано: %1$d</string>
+    <string name="conversation_select_prompt">Изберете разговор</string>
+    <string name="retry">Обидете се повторно</string>
+
+    <string name="permission_rationale">За да читате и испраќате пораки, дозволете пристап до СМС, контакти, телефон и известувања</string>
+    <string name="permission_allow">Дозволи</string>
+    <string name="permission_open_settings">Отворете ги поставките</string>
+
+    <string name="default_sms_banner_title">Не е стандардната апликација за СМС</string>
+    <string name="default_sms_banner_action">Поставете како стандардно</string>
+
+    <string name="chat_back">Назад</string>
+    <string name="chat_empty">Сè уште нема пораки</string>
+    <string name="chat_new_hint">Напишете ја првата порака</string>
+    <string name="chat_input_placeholder">Порака</string>
+    <string name="chat_send">Испрати</string>
+    <string name="chat_mms_placeholder">Медиумска порака (MMS)</string>
+    <string name="chat_status_sending">Испраќање</string>
+    <string name="chat_status_sent">Испратено</string>
+    <string name="chat_status_delivered">Доставено</string>
+    <string name="chat_status_not_delivered">Не е испорачано</string>
+    <string name="chat_status_failed">Не е испратено</string>
+    <string name="chat_sim_choose_title">Испрати од</string>
+    <string name="chat_sim_default">Стандардна SIM</string>
+    <string name="chat_sim_default_with">Стандардна SIM (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Направете Messages стандардна апликација за SMS за испраќање</string>
+    <string name="chat_send_failed_permission">Дозволете СМС пристап за испраќање пораки</string>
+    <string name="chat_send_failed_generic">Не може да се испрати пораката</string>
+    <string name="chat_load_error">Не може да се вчитаат пораките</string>
+
+    <string name="new_message_title">Нова порака</string>
+    <string name="new_message_phone_label">Телефонски број</string>
+    <string name="new_message_start">Напиши</string>
+    <string name="cancel">Откажи</string>
+
+    <string name="notification_channel_messages">Пораки</string>
+    <string name="notification_channel_description">Дојдовни СМС</string>
+
+    <string name="date_today">Денес</string>
+    <string name="date_yesterday">Вчера</string>
+
+    <string name="delete">Избриши</string>
+    <string name="chat_message_menu_copy">Копирај</string>
+    <string name="chat_message_menu_delete">Избриши</string>
+    <string name="chat_delete_message_title">Да се ​​избрише пораката?</string>
+    <string name="chat_delete_message_text">Пораката ќе биде трајно избришана.</string>
+    <string name="chat_delete_failed">Не може да се избрише пораката</string>
+    <string name="chat_copied">Копирано</string>
+    <string name="chat_retry_action">Обидете се повторно да испратите</string>
+    <string name="chat_action_call">Јавете се</string>
+    <string name="chat_action_contact">Отворете контакт</string>
+    <string name="chat_action_add_contact">Додај во контакти</string>
+
+    <string name="conversations_menu_delete">Избриши разговор</string>
+    <string name="conversations_delete_title">Да се ​​избрише разговорот?</string>
+    <string name="conversations_delete_text">Сите пораки со %1$s ќе бидат трајно избришани.</string>
+    <string name="conversations_deleted">Разговорот е избришан</string>
+    <string name="conversations_delete_failed">Не може да се избрише разговорот</string>
+    <string name="conversations_action_settings">Поставки</string>
+    <string name="conversations_menu_archive">Архива</string>
+    <string name="conversations_menu_unarchive">Отстранете ја архивата</string>
+    <string name="conversations_menu_block">Блок број</string>
+    <string name="conversations_block_title">Блокирај број?</string>
+    <string name="conversations_block_text">Пораките од %1$s ќе бидат скриени и нема да добивате известувања.</string>
+    <string name="conversations_block_confirm">Блокирај</string>
+    <string name="conversations_archived">Разговорот е архивиран</string>
+    <string name="conversations_blocked">Бројот е блокиран</string>
+
+    <string name="archive_title">Архива</string>
+    <string name="archive_empty_title">Архивата е празна</string>
+    <string name="archive_empty_subtitle">Разговорите што ги архивирате ќе се појават овде</string>
+    <string name="archive_load_error">Не може да се вчита архивата</string>
+
+    <string name="blocked_title">Блокирани броеви</string>
+    <string name="blocked_empty_title">Нема блокирани броеви</string>
+    <string name="blocked_empty_subtitle">Пораките од блокираните броеви се скриени и не ве известуваат</string>
+    <string name="blocked_unblock">Деблокирајте</string>
+    <string name="blocked_load_error">Не може да се вчитаат блокираните броеви</string>
+
+    <string name="settings_title">Поставки</string>
+    <string name="settings_section_appearance">Изглед</string>
+    <string name="settings_theme_title">Тема</string>
+    <string name="settings_theme_system">Систем</string>
+    <string name="settings_theme_light">Светлина</string>
+    <string name="settings_theme_dark">Темно</string>
+    <string name="settings_dynamic_color_title">Динамични бои</string>
+    <string name="settings_dynamic_color_summary">Користете ги боите на тапетите на Android 12 и понови</string>
+    <string name="settings_language">Јазик</string>
+    <string name="settings_language_system">Системски јазик</string>
+    <string name="language_search_empty">Не се најдени јазици за „%1$s“</string>
+    <string name="settings_section_notifications">Известувања</string>
+    <string name="settings_notifications_title">Известувања за дојдовни пораки</string>
+    <string name="settings_notifications_summary">Прикажи известувања и брз одговор за нова СМС</string>
+    <string name="settings_notification_channel">Поставки за известување на системот</string>
+    <string name="settings_notification_channel_summary">Звук, вибрации и Не вознемирувај</string>
+    <string name="settings_section_default_sim">Стандардна SIM</string>
+    <string name="settings_default_sim_system">Стандардно на системот</string>
+    <string name="settings_section_widgets">Почетен екран</string>
+    <string name="settings_add_widget_title">Додадете графичка контрола</string>
+    <string name="settings_add_widget_summary">Неодамнешни разговори на почетниот екран</string>
+    <string name="settings_section_about">За</string>
+    <string name="settings_version">Верзија %1$s</string>
+    <string name="settings_about_privacy">Пораките се читаат и складираат само на овој уред. Апликацијата не испраќа ништо до мрежата.</string>
+
+    <string name="notification_action_reply">Одговори</string>
+    <string name="notification_action_mark_read">Означи како прочитано</string>
+    <string name="notification_reply_label">Порака</string>
+    <string name="notification_you">Вие</string>
+
+    <string name="widget_title">Пораки</string>
+    <string name="widget_empty">Сè уште нема пораки</string>
+    <string name="widget_no_permission">Нема пристап до пораки</string>
+    <string name="widget_no_permission_hint">Отворете ја апликацијата и дозволете пристап</string>
+    <string name="widget_description">Неодамнешни разговори на почетниот екран</string>
+    <string name="shortcut_new_message">Нова порака</string>
+    <string name="shortcut_archive">Архива</string>
+    <string name="shortcut_chat_long">Разговарајте со %1$s</string>
+</resources>

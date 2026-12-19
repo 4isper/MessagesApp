@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Obubaka</string>
+
+    <string name="search_label">Okunoonya</string>
+    <string name="action_clear_search">Okunoonya okutangaavu</string>
+    <string name="action_close_search">Ggalawo okunoonya</string>
+    <string name="action_more">Ebikolwa ebirala</string>
+    <string name="a11y_expanded">Egaziyiziddwa</string>
+    <string name="a11y_collapsed">Yagudde</string>
+    <string name="a11y_loading_messages">Okutikka obubaka</string>
+    <string name="conversations_empty_title">Tewali bubaka buweereddwa n\'okutuusa kati</string>
+    <string name="conversations_empty_subtitle">SMS eziyingira zijja kulabika wano</string>
+    <string name="conversations_search_empty">Tewali kizuuliddwa ku “%1$s”</string>
+    <string name="conversations_load_error">Teyasobodde kutikka bubaka</string>
+    <string name="conversation_unknown">Ennamba etamanyiddwa</string>
+    <string name="conversation_unread_a11y">Tekisomeddwa: %1$d</string>
+    <string name="conversation_select_prompt">Londa emboozi gy’ogenda okwogerako</string>
+    <string name="retry">Ddamu gezaako</string>
+
+    <string name="permission_rationale">Okusoma n’okuweereza obubaka, kiriza okuyingira ku SMS, abantu b’okwatagana nabo, essimu n’okumanyisibwa</string>
+    <string name="permission_allow">Okukkiriza</string>
+    <string name="permission_open_settings">Ggulawo ensengeka</string>
+
+    <string name="default_sms_banner_title">Si app ya SMS esookerwako</string>
+    <string name="default_sms_banner_action">Teeka nga bwe kisookerwako</string>
+
+    <string name="chat_back">Mabega</string>
+    <string name="chat_empty">Tewali bubaka buweereddwa n\'okutuusa kati</string>
+    <string name="chat_new_hint">Wandiika obubaka obusooka</string>
+    <string name="chat_input_placeholder">Obubaka</string>
+    <string name="chat_send">Okutuma</string>
+    <string name="chat_mms_placeholder">Obubaka bw’emikutu gy’amawulire (MMS)</string>
+    <string name="chat_status_sending">Okusindika</string>
+    <string name="chat_status_sent">Yatumwa</string>
+    <string name="chat_status_delivered">Okutuusa</string>
+    <string name="chat_status_not_delivered">Tetutuusibwa</string>
+    <string name="chat_status_failed">Tebasindikiddwa</string>
+    <string name="chat_sim_choose_title">Weereza okuva</string>
+    <string name="chat_sim_default">SIM eya bulijjo</string>
+    <string name="chat_sim_default_with">SIM esookerwako (%1$s) .</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Fuula Messages app ya SMS esookerwako okuweereza</string>
+    <string name="chat_send_failed_permission">Kiriza SMS okuweereza obubaka</string>
+    <string name="chat_send_failed_generic">Teyasobodde kuweereza bubaka</string>
+    <string name="chat_load_error">Teyasobodde kutikka bubaka</string>
+
+    <string name="new_message_title">Obubaka obupya</string>
+    <string name="new_message_phone_label">Ennamba y’essimu</string>
+    <string name="new_message_start">Wandiika</string>
+    <string name="cancel">okusazaamu</string>
+
+    <string name="notification_channel_messages">Obubaka</string>
+    <string name="notification_channel_description">SMS eziyingira</string>
+
+    <string name="date_today">Leero</string>
+    <string name="date_yesterday">Jjo</string>
+
+    <string name="delete">Okusiimuula</string>
+    <string name="chat_message_menu_copy">Koppa</string>
+    <string name="chat_message_menu_delete">Okusiimuula</string>
+    <string name="chat_delete_message_title">Okusazaamu obubaka?</string>
+    <string name="chat_delete_message_text">Obubaka bujja kusazibwamu enkalakkalira.</string>
+    <string name="chat_delete_failed">Teyasobodde kusazaamu bubaka</string>
+    <string name="chat_copied">Ekoppoloddwa</string>
+    <string name="chat_retry_action">Ddamu gezaako okusindika</string>
+    <string name="chat_action_call">Okuyita</string>
+    <string name="chat_action_contact">Okukwatagana okuggulawo</string>
+    <string name="chat_action_add_contact">Yongera ku bantu b’okwatagana nabo</string>
+
+    <string name="conversations_menu_delete">Ssaako emboozi</string>
+    <string name="conversations_delete_title">Okusazaamu emboozi?</string>
+    <string name="conversations_delete_text">Obubaka bwonna obulina %1$s bujja kusazibwamu enkalakkalira.</string>
+    <string name="conversations_deleted">Emboozi esaziddwamu</string>
+    <string name="conversations_delete_failed">Teyasobodde kusazaamu mboozi</string>
+    <string name="conversations_action_settings">Enteekateeka</string>
+    <string name="conversations_menu_archive">Okutereka</string>
+    <string name="conversations_menu_unarchive">Unarchive mu tterekero</string>
+    <string name="conversations_menu_block">Ennamba ya bulooka</string>
+    <string name="conversations_block_title">Ennamba ya bbulooka?</string>
+    <string name="conversations_block_text">Obubaka okuva mu %1$s bujja kukwekebwa era tojja kufuna kumanyisibwa.</string>
+    <string name="conversations_block_confirm">Bulooka</string>
+    <string name="conversations_archived">Emboozi etereddwa mu tterekero</string>
+    <string name="conversations_blocked">Ennamba ezibiddwa</string>
+
+    <string name="archive_title">Okutereka</string>
+    <string name="archive_empty_title">Archive eri bwereere</string>
+    <string name="archive_empty_subtitle">Emboozi z’otereka zijja kulabika wano</string>
+    <string name="archive_load_error">Teyasobodde kutikka archive</string>
+
+    <string name="blocked_title">Ennamba ezizibiddwa</string>
+    <string name="blocked_empty_title">Tewali nnamba zizibiddwa</string>
+    <string name="blocked_empty_subtitle">Obubaka obuva ku nnamba ezizibiddwa bukwese era tebukutegeeza</string>
+    <string name="blocked_unblock">Okusumulula</string>
+    <string name="blocked_load_error">Teyasobodde kutikka nnamba ezizibiddwa</string>
+
+    <string name="settings_title">Enteekateeka</string>
+    <string name="settings_section_appearance">Endabika</string>
+    <string name="settings_theme_title">Omulamwa</string>
+    <string name="settings_theme_system">Ebikozesebwa ewamu</string>
+    <string name="settings_theme_light">Koleeza</string>
+    <string name="settings_theme_dark">Ekizikiza</string>
+    <string name="settings_dynamic_color_title">Langi ezikyukakyuka</string>
+    <string name="settings_dynamic_color_summary">Kozesa langi za wallpaper ku Android 12 n’empya</string>
+    <string name="settings_language">Olulimi</string>
+    <string name="settings_language_system">Olulimi lw’enkola</string>
+    <string name="language_search_empty">Tewali nnimi zizuuliddwa ku “%1$s”</string>
+    <string name="settings_section_notifications">Ebimanyisibwa</string>
+    <string name="settings_notifications_title">Okumanyisibwa obubaka obuyingira</string>
+    <string name="settings_notifications_summary">Laga okumanyisibwa n\'okuddamu amangu ku SMS empya</string>
+    <string name="settings_notification_channel">Enteekateeka z’okumanyisa enkola</string>
+    <string name="settings_notification_channel_summary">Amaloboozi, okukankana ne Totaataaganya</string>
+    <string name="settings_section_default_sim">SIM eya bulijjo</string>
+    <string name="settings_default_sim_system">Enkola esookera ddala</string>
+    <string name="settings_section_widgets">Olubalaza lw’awaka</string>
+    <string name="settings_add_widget_title">Yongera ku widget</string>
+    <string name="settings_add_widget_summary">Emboozi ezisembyeyo ku screen y’awaka</string>
+    <string name="settings_section_about">Ku</string>
+    <string name="settings_version">Enkyusa %1$s</string>
+    <string name="settings_about_privacy">Obubaka busomebwa era ne buterekebwa ku kyuma kino kyokka. App eno tesindika kintu kyonna ku network.</string>
+
+    <string name="notification_action_reply">Okuddamu</string>
+    <string name="notification_action_mark_read">Mark nga bwe kisomeddwa</string>
+    <string name="notification_reply_label">Obubaka</string>
+    <string name="notification_you">Ggwe</string>
+
+    <string name="widget_title">Obubaka</string>
+    <string name="widget_empty">Tewali bubaka buweereddwa n\'okutuusa kati</string>
+    <string name="widget_no_permission">Tewali kutuuka ku bubaka</string>
+    <string name="widget_no_permission_hint">Ggulawo app era okkirize okuyingira</string>
+    <string name="widget_description">Emboozi ezisembyeyo ku screen y’awaka</string>
+    <string name="shortcut_new_message">Obubaka obupya</string>
+    <string name="shortcut_archive">Okutereka</string>
+    <string name="shortcut_chat_long">Chat ne %1$s</string>
+</resources>

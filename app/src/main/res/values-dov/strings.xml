@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Milumbe</string>
+
+    <string name="search_label">Yanduula</string>
+    <string name="action_clear_search">Kusalazya kuyandaula</string>
+    <string name="action_close_search">Jala kuyandaula</string>
+    <string name="action_more">Michito myiingi</string>
+    <string name="a11y_expanded">Yakayungizyigwa</string>
+    <string name="a11y_collapsed">Yakawida ansi</string>
+    <string name="a11y_loading_messages">Kubikka milumbe</string>
+    <string name="conversations_empty_title">Kunyina milumbe lino</string>
+    <string name="conversations_empty_subtitle">SMS iiboola iyooboneka aawa</string>
+    <string name="conversations_search_empty">Kunyina chakajanika kuli \"%1$s\"</string>
+    <string name="conversations_load_error">Teezyakali kukonzya kunjizya milumbe</string>
+    <string name="conversation_unknown">Namba iitazyibidwe</string>
+    <string name="conversation_unread_a11y">Tazinabalilwa: %1$d</string>
+    <string name="conversation_select_prompt">Sala mubandi</string>
+    <string name="retry">Kosola alimwi</string>
+
+    <string name="permission_rationale">Kubala akutuma milumbe, zumizya kunjila mu SMS, bantu mbomuzyibene limwi, fooni azizibisyo</string>
+    <string name="permission_allow">Zumizya</string>
+    <string name="permission_open_settings">Jula mabambe</string>
+
+    <string name="default_sms_banner_title">teensi pulogilamu ya SMS iibelesyegwa lyoonse</string>
+    <string name="default_sms_banner_action">Bikka mbuli mbozibede</string>
+
+    <string name="chat_back">Kusule</string>
+    <string name="chat_empty">Kunyina milumbe lino</string>
+    <string name="chat_new_hint">Lemba mulumbe wakusaanguna</string>
+    <string name="chat_input_placeholder">Mulumbe</string>
+    <string name="chat_send">Tumizya</string>
+    <string name="chat_mms_placeholder">Mulumbe wakumwaya makani (MMS)</string>
+    <string name="chat_status_sending">Kutuma</string>
+    <string name="chat_status_sent">Chakatumizigwa</string>
+    <string name="chat_status_delivered">Chakatulwa</string>
+    <string name="chat_status_not_delivered">tiikwatumwa</string>
+    <string name="chat_status_failed">tiikwakatumwa</string>
+    <string name="chat_sim_choose_title">Tuma kuzwa</string>
+    <string name="chat_sim_default">SIM yachiindi</string>
+    <string name="chat_sim_default_with">SIM (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Chita kuti milumbe ibe nzila ya SMS yakutumina</string>
+    <string name="chat_send_failed_permission">Kozumizya SMS kuti utume milumbe</string>
+    <string name="chat_send_failed_generic">Teewakakonzya kutumina mulumbe</string>
+    <string name="chat_load_error">Teezyakali kukonzya kunjizya milumbe</string>
+
+    <string name="new_message_title">Mulumbe mupya</string>
+    <string name="new_message_phone_label">Namba yafooni</string>
+    <string name="new_message_start">Lemba</string>
+    <string name="cancel">kwiimika</string>
+
+    <string name="notification_channel_messages">Milumbe</string>
+    <string name="notification_channel_description">SMS iiboola</string>
+
+    <string name="date_today">Sunu</string>
+    <string name="date_yesterday">Ijilo</string>
+
+    <string name="delete">Zima</string>
+    <string name="chat_message_menu_copy">Kopa</string>
+    <string name="chat_message_menu_delete">Zima</string>
+    <string name="chat_delete_message_title">Kuzima mulumbe?</string>
+    <string name="chat_delete_message_text">Mulumbe ulagwisigwa kukabe kutamani.</string>
+    <string name="chat_delete_failed">Teewakakonzya kuzima mulumbe</string>
+    <string name="chat_copied">Zyakakopololwa</string>
+    <string name="chat_retry_action">Amusole alimwi kutumina</string>
+    <string name="chat_action_call">Ita</string>
+    <string name="chat_action_contact">Jula luwaile</string>
+    <string name="chat_action_add_contact">Koyungizya kubantu mbomuzyibene limwi</string>
+
+    <string name="conversations_menu_delete">Zima mubandi</string>
+    <string name="conversations_delete_title">Kuzima mubandi?</string>
+    <string name="conversations_delete_text">Milumbe yoonse iijisi %1$s iyoozimwa kukabe kutamani.</string>
+    <string name="conversations_deleted">Mubandi wakagwisigwa</string>
+    <string name="conversations_delete_failed">Teewakakonzya kuzima mubandi</string>
+    <string name="conversations_action_settings">Zibikkidwe</string>
+    <string name="conversations_menu_archive">Kubambilwa</string>
+    <string name="conversations_menu_unarchive">Kugwisya</string>
+    <string name="conversations_menu_block">Namba yabbuloki</string>
+    <string name="conversations_block_title">Namba yabbuloki?</string>
+    <string name="conversations_block_text">Milumbe iizwa ku %1$s iyoosiswa mpawo tokonzyi kutambula zizibisyo.</string>
+    <string name="conversations_block_confirm">Jalila</string>
+    <string name="conversations_archived">Mubandi wakayobolwa</string>
+    <string name="conversations_blocked">Namba yakasinkilidwe</string>
+
+    <string name="archive_title">Kubambilwa</string>
+    <string name="archive_empty_title">Busena bwakuyobweda zintu tabukwe chintu</string>
+    <string name="archive_empty_subtitle">Mibandi njoobamba iyooboneka aawa</string>
+    <string name="archive_load_error">Teezyakali kukonzya kuyobola zintu zyakabambwa</string>
+
+    <string name="blocked_title">Inamba zyakasinkilidwe</string>
+    <string name="blocked_empty_title">Taakwe namba zyakasinkilidwe</string>
+    <string name="blocked_empty_subtitle">Milumbe iizwa kunamba zyakasinkilidwe ilasisidwe mpawo taikuzyibyi pe</string>
+    <string name="blocked_unblock">Jula</string>
+    <string name="blocked_load_error">Teezyakali kukonzya kunjizya namba zyakasinkilidwe</string>
+
+    <string name="settings_title">Zibikkidwe</string>
+    <string name="settings_section_appearance">Mbuchiboneka</string>
+    <string name="settings_theme_title">Musongosongo</string>
+    <string name="settings_theme_system">Nzila yakuchita zintu</string>
+    <string name="settings_theme_light">Mumuni</string>
+    <string name="settings_theme_dark">Kusiya</string>
+    <string name="settings_dynamic_color_title">Mibala iicinca-cinca</string>
+    <string name="settings_dynamic_color_summary">Belesya mibala yamapepa aabwaanda aa Android 12 azipya</string>
+    <string name="settings_language">Mulaka</string>
+    <string name="settings_language_system">mwaambo wa system</string>
+    <string name="language_search_empty">Taakwe myaambo yakajanwa ya \"%1$s\"</string>
+    <string name="settings_section_notifications">Zizibisyo</string>
+    <string name="settings_notifications_title">Zizibisyo zyamulumbe uuboola</string>
+    <string name="settings_notifications_summary">Tondezya zizibisyo akuvwiila chakufwambaana ku SMS mpya</string>
+    <string name="settings_notification_channel">Zibeela zyakuzibisya zya system</string>
+    <string name="settings_notification_channel_summary">Ijwi, kuzungaana a Utanyonganyi</string>
+    <string name="settings_section_default_sim">SIM yachiindi</string>
+    <string name="settings_default_sim_system">Chiimo cheenzu</string>
+    <string name="settings_section_widgets">Chitondeezyo chakusaanguna</string>
+    <string name="settings_add_widget_title">Koyungizya chintu</string>
+    <string name="settings_add_widget_summary">Mibandi yakachitika ino-ino aachipekupeku</string>
+    <string name="settings_section_about">Aatala</string>
+    <string name="settings_version">Musyobo %1$s</string>
+    <string name="settings_about_privacy">Milumbe ilabalwa akuyobolwa biyo aachibelesyo eechi. App taitumi chintu kunetiweki.</string>
+
+    <string name="notification_action_reply">Sandula</string>
+    <string name="notification_action_mark_read">Bikka mbuli mbokubalwa</string>
+    <string name="notification_reply_label">Mulumbe</string>
+    <string name="notification_you">Iwe</string>
+
+    <string name="widget_title">Milumbe</string>
+    <string name="widget_empty">Kunyina milumbe lino</string>
+    <string name="widget_no_permission">Taakwe nzila yakujana milumbe</string>
+    <string name="widget_no_permission_hint">Jula pulogilamu mpawo uzumizye kunjila</string>
+    <string name="widget_description">Mibandi yakachitika ino-ino aachipekupeku</string>
+    <string name="shortcut_new_message">Mulumbe mupya</string>
+    <string name="shortcut_archive">Kubambilwa</string>
+    <string name="shortcut_chat_long">Amubandike a %1$s</string>
+</resources>

@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Obutumwa</string>
+
+    <string name="search_label">Kuronda</string>
+    <string name="action_clear_search">Yihaho okusherura</string>
+    <string name="action_close_search">Kwinga okusherura</string>
+    <string name="action_more">Ebikorwa ebindi</string>
+    <string name="a11y_expanded">Eyongyeirweho</string>
+    <string name="a11y_collapsed">Okugwa</string>
+    <string name="a11y_loading_messages">Okutaho obutumwa</string>
+    <string name="conversations_empty_title">Tihariho obutumwa obwahati</string>
+    <string name="conversations_empty_subtitle">SMS erikwija neija kureebeka aha</string>
+    <string name="conversations_search_empty">Tihariho ekyashangirwe ahari “%1$s”</string>
+    <string name="conversations_load_error">Tikirabaasa kutaho obutumwa</string>
+    <string name="conversation_unknown">Enamba etarikumanywa</string>
+    <string name="conversation_unread_a11y">Tikishomirwe: %1$d</string>
+    <string name="conversation_select_prompt">Toorana okugaaniira</string>
+    <string name="retry">Garuka ogyezeho</string>
+
+    <string name="permission_rationale">Okushoma n\'okusindika obutumwa, ikiriza okutunga obutumwa bwa SMS, abantu abu orikukora nabo, esimu n\'ebimanyiso</string>
+    <string name="permission_allow">Kwikiriza</string>
+    <string name="permission_open_settings">Iguraho ebitebeekanisiibwe</string>
+
+    <string name="default_sms_banner_title">Ti app ya SMS eya buriijo</string>
+    <string name="default_sms_banner_action">Teekaho nk\'eky\'okubanza</string>
+
+    <string name="chat_back">Enyima</string>
+    <string name="chat_empty">Tihariho obutumwa obwahati</string>
+    <string name="chat_new_hint">Handika obutumwa bwokubanza</string>
+    <string name="chat_input_placeholder">Amakuru</string>
+    <string name="chat_send">Okwohereza</string>
+    <string name="chat_mms_placeholder">Obutumwa bw\'amakuru (MMS)</string>
+    <string name="chat_status_sending">Okwohereza</string>
+    <string name="chat_status_sent">Kwohereza</string>
+    <string name="chat_status_delivered">Okuhisya obutumwa</string>
+    <string name="chat_status_not_delivered">Tikihikiriziibwe</string>
+    <string name="chat_status_failed">Tikyohereziibwe</string>
+    <string name="chat_sim_choose_title">Yohereza kuruga</string>
+    <string name="chat_sim_default">SIM eya buriijo</string>
+    <string name="chat_sim_default_with">SIM y\'okubanza (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Kora obutumwa bube app ya SMS ey\'okusindika</string>
+    <string name="chat_send_failed_permission">Ikiriza SMS okutunga obutumwa</string>
+    <string name="chat_send_failed_generic">Tibarabasize kwohereza obutumwa</string>
+    <string name="chat_load_error">Tikirabaasa kutaho obutumwa</string>
+
+    <string name="new_message_title">Obutumwa busya</string>
+    <string name="new_message_phone_label">Enamba y\'esimu</string>
+    <string name="new_message_start">Handika</string>
+    <string name="cancel">okushazamu</string>
+
+    <string name="notification_channel_messages">Obutumwa</string>
+    <string name="notification_channel_description">SMS erikwija</string>
+
+    <string name="date_today">Eirizoba</string>
+    <string name="date_yesterday">Nyomwebazo</string>
+
+    <string name="delete">Okusangura</string>
+    <string name="chat_message_menu_copy">Kopa</string>
+    <string name="chat_message_menu_delete">Okusangura</string>
+    <string name="chat_delete_message_title">Ihazaho obutumwa?</string>
+    <string name="chat_delete_message_text">Obutumwa nibwija kusazibwamu buzima.</string>
+    <string name="chat_delete_failed">Tikirikubaasa kwihaho obutumwa</string>
+    <string name="chat_copied">Kikopiirwe</string>
+    <string name="chat_retry_action">Garuka ogyezeho kwohereza</string>
+    <string name="chat_action_call">Kweta</string>
+    <string name="chat_action_contact">Iguraho okukwatanisa</string>
+    <string name="chat_action_add_contact">Yongyera aha bantu abu orikukora nabo</string>
+
+    <string name="conversations_menu_delete">Yihaho okugaaniira</string>
+    <string name="conversations_delete_title">Ihaho okugaaniira?</string>
+    <string name="conversations_delete_text">Obutumwa bwona oburimu %1$s nibwija kusazibwamu buzima.</string>
+    <string name="conversations_deleted">Okugaaniira kwasazibwamu</string>
+    <string name="conversations_delete_failed">Tikirikubaasa kwihaho ekiganiiro</string>
+    <string name="conversations_action_settings">Okutebekanisa</string>
+    <string name="conversations_menu_archive">Kuhangura</string>
+    <string name="conversations_menu_unarchive">Okubiika</string>
+    <string name="conversations_menu_block">Enamba y\'okuzibira</string>
+    <string name="conversations_block_title">Enamba ya bbulooka?</string>
+    <string name="conversations_block_text">Obutumwa kuruga omu %1$s nibwija kusherekwa kandi torikutunga okumanyisibwa.</string>
+    <string name="conversations_block_confirm">Eitafari</string>
+    <string name="conversations_archived">Okugaaniira kwabiikwa</string>
+    <string name="conversations_blocked">Enamba ezibiirwe</string>
+
+    <string name="archive_title">Kuhangura</string>
+    <string name="archive_empty_title">Eibiikiro riri busha</string>
+    <string name="archive_empty_subtitle">Ebigambo ebi orikubiika nibiija kureebeka aha</string>
+    <string name="archive_load_error">Tikirikubaasa kutaho eby\'okubiika</string>
+
+    <string name="blocked_title">Enamba ezizibiirwe</string>
+    <string name="blocked_empty_title">Tihariho enamba ezizibiirwe</string>
+    <string name="blocked_empty_subtitle">Obutumwa kuruga aha namba ezizibiirwe busherekirwe kandi tiburikukumanyisa</string>
+    <string name="blocked_unblock">Iguraho</string>
+    <string name="blocked_load_error">Tikirikubaasa kutaho enamba ezizibiirwe</string>
+
+    <string name="settings_title">Okutebekanisa</string>
+    <string name="settings_section_appearance">Enshushana</string>
+    <string name="settings_theme_title">Omuramwa</string>
+    <string name="settings_theme_system">Enkora</string>
+    <string name="settings_theme_light">Ekyererezi</string>
+    <string name="settings_theme_dark">Omwirima</string>
+    <string name="settings_dynamic_color_title">Erangi ezirikuhinduka</string>
+    <string name="settings_dynamic_color_summary">Kozesa erangi z\'aha rubaju aha Android 12 n\'ensya</string>
+    <string name="settings_language">Orurimi</string>
+    <string name="settings_language_system">Orurimi rw\'enkora</string>
+    <string name="language_search_empty">Tihariho ndimi ezishangirwe ahabwa “%1$s”</string>
+    <string name="settings_section_notifications">Ebimanyiso</string>
+    <string name="settings_notifications_title">Obutumwa oburikwija</string>
+    <string name="settings_notifications_summary">Yoreka ebimanyiso kandi ogarukyemu juba SMS ensya</string>
+    <string name="settings_notification_channel">Entebekanisa y\'okumanyisa enkora</string>
+    <string name="settings_notification_channel_summary">Amakuru, okutengeeta n’okutateganisa</string>
+    <string name="settings_section_default_sim">SIM eya buriijo</string>
+    <string name="settings_default_sim_system">Enkora y\'okubanza</string>
+    <string name="settings_section_widgets">Skrini y\'omuka</string>
+    <string name="settings_add_widget_title">Yongyeraho ekikwato</string>
+    <string name="settings_add_widget_summary">Ebigambo ebihererukireyo aha skriini y\'omu ka</string>
+    <string name="settings_section_about">Ahari</string>
+    <string name="settings_version">Omuringo %1$s</string>
+    <string name="settings_about_privacy">Obutumwa nibushomwa kandi bubiikwa aha kikwato eki kyonka. App egi teine ​​eki erikwohereza aha mukutu.</string>
+
+    <string name="notification_action_reply">Kugarukamu</string>
+    <string name="notification_action_mark_read">Taho akamanyiso nk\'oku kyashomwa</string>
+    <string name="notification_reply_label">Amakuru</string>
+    <string name="notification_you">Iwe</string>
+
+    <string name="widget_title">Obutumwa</string>
+    <string name="widget_empty">Tihariho obutumwa obwahati</string>
+    <string name="widget_no_permission">Tihariho kutunga obutumwa</string>
+    <string name="widget_no_permission_hint">Iguraho app kandi oyikirize okugitunga</string>
+    <string name="widget_description">Ebigambo ebihererukireyo aha skriini y\'omu ka</string>
+    <string name="shortcut_new_message">Obutumwa busya</string>
+    <string name="shortcut_archive">Kuhangura</string>
+    <string name="shortcut_chat_long">Gaaniira na %1$s</string>
+</resources>

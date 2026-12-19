@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Хыпарсем</string>
+
+    <string name="search_label">Шырав</string>
+    <string name="action_clear_search">Таса шырав</string>
+    <string name="action_close_search">Шырав хупӑр</string>
+    <string name="action_more">Ытти ӗҫсем</string>
+    <string name="a11y_expanded">Анлӑлатнӑ</string>
+    <string name="a11y_collapsed">Арканнӑ</string>
+    <string name="a11y_loading_messages">Ҫырусене ҫӗклет</string>
+    <string name="conversations_empty_title">Хальлӗхе хыпарсем ҫук-ха</string>
+    <string name="conversations_empty_subtitle">Кунта килекен СМС-сем курӑнӗҫ</string>
+    <string name="conversations_search_empty">«%1$s» валли нимӗн те тупӑнман</string>
+    <string name="conversations_load_error">Хыпарсене ҫӗклеймерӗм</string>
+    <string name="conversation_unknown">Паллӑ мар номер</string>
+    <string name="conversation_unread_a11y">Вуламан: %1$d</string>
+    <string name="conversation_select_prompt">Калаҫӑва суйласа илӗр</string>
+    <string name="retry">Тепӗр хут тытӑнса пӑхӑр</string>
+
+    <string name="permission_rationale">Ҫырусене вулама тата ярса пама SMS, контактсем, телефон тата пӗлтерӳсем патне кӗме ирӗк парӑр</string>
+    <string name="permission_allow">Ирӗк пар</string>
+    <string name="permission_open_settings">Настройкӑсене уҫӑр</string>
+
+    <string name="default_sms_banner_title">Стандартлӑ SMS-приложени мар</string>
+    <string name="default_sms_banner_action">Стандартлӑ лартмалла</string>
+
+    <string name="chat_back">Хыçал</string>
+    <string name="chat_empty">Хальлӗхе хыпарсем ҫук-ха</string>
+    <string name="chat_new_hint">Пӗрремӗш хыпар ҫырӑр</string>
+    <string name="chat_input_placeholder">Çыру</string>
+    <string name="chat_send">Яр</string>
+    <string name="chat_mms_placeholder">Медиа хыпар (MMS)</string>
+    <string name="chat_status_sending">Яратӑп</string>
+    <string name="chat_status_sent">Яни</string>
+    <string name="chat_status_delivered">Илсе килнӗ</string>
+    <string name="chat_status_not_delivered">Ҫитермен</string>
+    <string name="chat_status_failed">Ярман</string>
+    <string name="chat_sim_choose_title">Яр</string>
+    <string name="chat_sim_default">Стандартлӑ SIM-карта</string>
+    <string name="chat_sim_default_with">Стандартлӑ SIM-карта (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Ҫырусене ярса памалли стандартлӑ SMS-приложени туса хурӑр</string>
+    <string name="chat_send_failed_permission">Хыпарсем ярса пама SMS ирӗк парӑр</string>
+    <string name="chat_send_failed_generic">Ҫыру яма май килмерӗ</string>
+    <string name="chat_load_error">Хыпарсене ҫӗклеймерӗм</string>
+
+    <string name="new_message_title">Çӗнӗ хыпар</string>
+    <string name="new_message_phone_label">Телефон номерӗ</string>
+    <string name="new_message_start">Çыр</string>
+    <string name="cancel">Пӑрахӑç ту</string>
+
+    <string name="notification_channel_messages">Хыпарсем</string>
+    <string name="notification_channel_description">Кирекен СМС</string>
+
+    <string name="date_today">Паян</string>
+    <string name="date_yesterday">Ӗнер</string>
+
+    <string name="delete">Хурат</string>
+    <string name="chat_message_menu_copy">Копи</string>
+    <string name="chat_message_menu_delete">Хурат</string>
+    <string name="chat_delete_message_title">Ҫырӑва пӗтермелле-и?</string>
+    <string name="chat_delete_message_text">Ҫырӑва яланлӑхах пӗтерӗҫ.</string>
+    <string name="chat_delete_failed">Ҫырӑва пӗтереймерӗм</string>
+    <string name="chat_copied">Копиленӗ</string>
+    <string name="chat_retry_action">Тепӗр хут ярса пӑхӑр</string>
+    <string name="chat_action_call">Чӗнни</string>
+    <string name="chat_action_contact">Контакт уҫӑр</string>
+    <string name="chat_action_add_contact">Контактсене хушӑр</string>
+
+    <string name="conversations_menu_delete">Калаҫӑва пӗтерӗр</string>
+    <string name="conversations_delete_title">Калаҫӑва пӗтермелле-и?</string>
+    <string name="conversations_delete_text">%1$s ҫырусене пурне те яланлӑхах пӗтерӗҫ.</string>
+    <string name="conversations_deleted">Калаҫӑва пӗтернӗ</string>
+    <string name="conversations_delete_failed">Калаҫӑва пӗтереймерӗм</string>
+    <string name="conversations_action_settings">Настройкӑсем</string>
+    <string name="conversations_menu_archive">Çит</string>
+    <string name="conversations_menu_unarchive">Архивран кӑлар</string>
+    <string name="conversations_menu_block">Блок номерӗ</string>
+    <string name="conversations_block_title">Блок номерӗ?</string>
+    <string name="conversations_block_text">%1$s ҫырӑвӗсем пытанӗҫ те сире пӗлтерӳсем килмӗҫ.</string>
+    <string name="conversations_block_confirm">Хупса хур</string>
+    <string name="conversations_archived">Калаҫӑва архивланӑ</string>
+    <string name="conversations_blocked">Номер пӳлнӗ</string>
+
+    <string name="archive_title">Çит</string>
+    <string name="archive_empty_title">Архив пушӑ</string>
+    <string name="archive_empty_subtitle">Эсир архивланӑ калаҫусем кунта курӑнӗҫ</string>
+    <string name="archive_load_error">Архива уҫма май килмерӗ</string>
+
+    <string name="blocked_title">Пӳлнӗ номерсем</string>
+    <string name="blocked_empty_title">Пӳлнӗ номерсем ҫук</string>
+    <string name="blocked_empty_subtitle">Пӳлнӗ номерсенчен килекен хыпарсем пытанса тӑраҫҫӗ, вӗсем сире пӗлтермеҫҫӗ</string>
+    <string name="blocked_unblock">Блокран кӑлар</string>
+    <string name="blocked_load_error">Пӳлнӗ номерсене ҫӗклеймерӗм</string>
+
+    <string name="settings_title">Настройкӑсем</string>
+    <string name="settings_section_appearance">Тухни</string>
+    <string name="settings_theme_title">Тема</string>
+    <string name="settings_theme_system">Система</string>
+    <string name="settings_theme_light">Ҫутӑ</string>
+    <string name="settings_theme_dark">Тӗттӗм</string>
+    <string name="settings_dynamic_color_title">Динамикӑллӑ тӗссем</string>
+    <string name="settings_dynamic_color_summary">Android 12 тата ҫӗнӗреххисенче шпалер тӗсӗсемпе усӑ курӑр</string>
+    <string name="settings_language">Чӗлхе</string>
+    <string name="settings_language_system">Система чӗлхи</string>
+    <string name="language_search_empty">«%1$s» валли чӗлхесем тупӑнман</string>
+    <string name="settings_section_notifications">Пӗлтерӳсем</string>
+    <string name="settings_notifications_title">Кирекен хыпарсем ҫинчен пӗлтерекен пӗлтерӳсем</string>
+    <string name="settings_notifications_summary">Ҫӗнӗ СМС-сем валли пӗлтерӳсем тата хӑвӑрт хуравсем кӑтартӑр</string>
+    <string name="settings_notification_channel">Система пӗлтерӗвӗн настройкисем</string>
+    <string name="settings_notification_channel_summary">Сасӑ, вибраци тата «Ан чӑрмантар»</string>
+    <string name="settings_section_default_sim">Стандартлӑ SIM-карта</string>
+    <string name="settings_default_sim_system">Система умолчанийӗ</string>
+    <string name="settings_section_widgets">Тӗп экран</string>
+    <string name="settings_add_widget_title">Виджет хушӑр</string>
+    <string name="settings_add_widget_summary">Тӗп экран ҫинчи юлашки калаҫусем</string>
+    <string name="settings_section_about">Çинчен</string>
+    <string name="settings_version">%1$s верси</string>
+    <string name="settings_about_privacy">Хыпарсене ҫак хатӗр ҫинче ҫеҫ вулаҫҫӗ тата упраҫҫӗ. Приложени сеть ҫине нимӗн те ямасть.</string>
+
+    <string name="notification_action_reply">Хурав</string>
+    <string name="notification_action_mark_read">Вуланӑ тесе паллӑ тӑвӑр</string>
+    <string name="notification_reply_label">Çыру</string>
+    <string name="notification_you">Эсир</string>
+
+    <string name="widget_title">Хыпарсем</string>
+    <string name="widget_empty">Хальлӗхе хыпарсем ҫук-ха</string>
+    <string name="widget_no_permission">Ҫырусене кӗме май ҫук</string>
+    <string name="widget_no_permission_hint">Приложение уҫӑр та унта кӗме ирӗк парӑр</string>
+    <string name="widget_description">Тӗп экран ҫинчи юлашки калаҫусем</string>
+    <string name="shortcut_new_message">Çӗнӗ хыпар</string>
+    <string name="shortcut_archive">Çит</string>
+    <string name="shortcut_chat_long">%1$s-па калаҫ</string>
+</resources>

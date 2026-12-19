@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Mesaz</string>
+
+    <string name="search_label">Rode</string>
+    <string name="action_clear_search">efas resers</string>
+    <string name="action_close_search">ferm resers</string>
+    <string name="action_more">plis aksyon</string>
+    <string name="a11y_expanded">agrandi</string>
+    <string name="a11y_collapsed">in tonbe</string>
+    <string name="a11y_loading_messages">pe load bann mesaz</string>
+    <string name="conversations_empty_title">napa mesaz ankor</string>
+    <string name="conversations_empty_subtitle">SMS ki pe antre pou aparet isi</string>
+    <string name="conversations_search_empty">Napa nanryen ki\'n ganny trouve pour “%1$s”</string>
+    <string name="conversations_load_error">pa ti kapab load bann mesaz</string>
+    <string name="conversation_unknown">nimero enkoni</string>
+    <string name="conversation_unread_a11y">pankor lir: %1$d</string>
+    <string name="conversation_select_prompt">selekte en konversasyon</string>
+    <string name="retry">Reesey</string>
+
+    <string name="permission_rationale">pou lir e anvoy bann mesaz, les akse avek SMS, kontak, telefonn ek notifikasyon</string>
+    <string name="permission_allow">Les</string>
+    <string name="permission_open_settings">ouver bann laranzman</string>
+
+    <string name="default_sms_banner_title">pa sa app SMS par defo</string>
+    <string name="default_sms_banner_action">met koman defo</string>
+
+    <string name="chat_back">Deryer</string>
+    <string name="chat_empty">napa mesaz ankor</string>
+    <string name="chat_new_hint">ekrir premye mesaz</string>
+    <string name="chat_input_placeholder">Mesaz</string>
+    <string name="chat_send">Anvoy</string>
+    <string name="chat_mms_placeholder">Mesaz medya (MMS)</string>
+    <string name="chat_status_sending">pe anvoye</string>
+    <string name="chat_status_sent">Anvoye</string>
+    <string name="chat_status_delivered">Delivre</string>
+    <string name="chat_status_not_delivered">pa\'n ganny delivre</string>
+    <string name="chat_status_failed">pa\'n ganny anvoye</string>
+    <string name="chat_sim_choose_title">Anvoy sorti kot</string>
+    <string name="chat_sim_default">SIM par defo</string>
+    <string name="chat_sim_default_with">SIM par defo (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">fer mesaz vin SMS app par defo pou anvoye</string>
+    <string name="chat_send_failed_permission">les akse avek SMS pou anvoy bann mesaz</string>
+    <string name="chat_send_failed_generic">pa\'n kapab anvoy sa mesaz</string>
+    <string name="chat_load_error">pa ti kapab load bann mesaz</string>
+
+    <string name="new_message_title">Nouvo mesaz</string>
+    <string name="new_message_phone_label">nimero telefonn</string>
+    <string name="new_message_start">Ekrir</string>
+    <string name="cancel">kennsel</string>
+
+    <string name="notification_channel_messages">Mesaz</string>
+    <string name="notification_channel_description">SMS ki pe antre</string>
+
+    <string name="date_today">Ozordi</string>
+    <string name="date_yesterday">Yer</string>
+
+    <string name="delete">Efase</string>
+    <string name="chat_message_menu_copy">Kopi</string>
+    <string name="chat_message_menu_delete">Efase</string>
+    <string name="chat_delete_message_title">efas mesaz?</string>
+    <string name="chat_delete_message_text">Sa mesaz pou ganny efase permanan.</string>
+    <string name="chat_delete_failed">pa\'n kapab retir sa mesaz</string>
+    <string name="chat_copied">Kopye</string>
+    <string name="chat_retry_action">Reesey anvoye</string>
+    <string name="chat_action_call">Telefonnen</string>
+    <string name="chat_action_contact">ouver kontak</string>
+    <string name="chat_action_add_contact">azout avek bann kontak</string>
+
+    <string name="conversations_menu_delete">efas konversasyon</string>
+    <string name="conversations_delete_title">efas konversasyon?</string>
+    <string name="conversations_delete_text">Tou mesaz avek %1$s pou ganny efase pour touzour.</string>
+    <string name="conversations_deleted">konversasyon in ganny efase</string>
+    <string name="conversations_delete_failed">pa\'n kapab retir sa konversasyon</string>
+    <string name="conversations_action_settings">Laranzman</string>
+    <string name="conversations_menu_archive">Larsiv</string>
+    <string name="conversations_menu_unarchive">retir arsiv</string>
+    <string name="conversations_menu_block">nimero blok</string>
+    <string name="conversations_block_title">nimero blok?</string>
+    <string name="conversations_block_text">bann mesaz sorti kot %1$s pou ganny kasyet e ou pa pou ganny notifikasyon.</string>
+    <string name="conversations_block_confirm">Bloke</string>
+    <string name="conversations_archived">konversasyon in ganny arsiv</string>
+    <string name="conversations_blocked">nimero bloke</string>
+
+    <string name="archive_title">Larsiv</string>
+    <string name="archive_empty_title">arsiv i vid</string>
+    <string name="archive_empty_subtitle">bann konversasyon ki ou arsiv pou aparet isi</string>
+    <string name="archive_load_error">pa ti kapab load arsiv</string>
+
+    <string name="blocked_title">bann nimero bloke</string>
+    <string name="blocked_empty_title">napa nimero bloke</string>
+    <string name="blocked_empty_subtitle">bann mesaz sorti kot bann nimero bloke i ganny kasyet e pa notifye ou</string>
+    <string name="blocked_unblock">deblok</string>
+    <string name="blocked_load_error">pa ti kapab load bann nimero bloke</string>
+
+    <string name="settings_title">Laranzman</string>
+    <string name="settings_section_appearance">Laparans</string>
+    <string name="settings_theme_title">Tenm</string>
+    <string name="settings_theme_system">Sistenm</string>
+    <string name="settings_theme_light">Lalimyer</string>
+    <string name="settings_theme_dark">Fernwanr</string>
+    <string name="settings_dynamic_color_title">bann kouler dinamik</string>
+    <string name="settings_dynamic_color_summary">servi kouler papye miray lo android 12 e pli resan</string>
+    <string name="settings_language">Langaz</string>
+    <string name="settings_language_system">langaz sistenm</string>
+    <string name="language_search_empty">napa langaz ki\'n ganny trouve pour “%1$s”</string>
+    <string name="settings_section_notifications">Notifikasyon</string>
+    <string name="settings_notifications_title">notifikasyon mesaz ki pe antre</string>
+    <string name="settings_notifications_summary">montre notifikasyon e larepons rapid pou nouvo SMS</string>
+    <string name="settings_notification_channel">laranzman notifikasyon sistenm</string>
+    <string name="settings_notification_channel_summary">son, vibrasyon e pa deranze</string>
+    <string name="settings_section_default_sim">SIM par defo</string>
+    <string name="settings_default_sim_system">Sistenm par defo</string>
+    <string name="settings_section_widgets">lekran lakey</string>
+    <string name="settings_add_widget_title">azout widget</string>
+    <string name="settings_add_widget_summary">bann konversasyon resan lo lekran lakey</string>
+    <string name="settings_section_about">Lo</string>
+    <string name="settings_version">Versyon %1$s</string>
+    <string name="settings_about_privacy">bann mesaz i ganny lir e stoke selman lo sa laparey. sa app pa anvoy nanryen lo sa rezo.</string>
+
+    <string name="notification_action_reply">Larepons</string>
+    <string name="notification_action_mark_read">Mark koman lir</string>
+    <string name="notification_reply_label">Mesaz</string>
+    <string name="notification_you">Ou</string>
+
+    <string name="widget_title">Mesaz</string>
+    <string name="widget_empty">napa mesaz ankor</string>
+    <string name="widget_no_permission">napa akse avek mesaz</string>
+    <string name="widget_no_permission_hint">ouver sa app e les akse</string>
+    <string name="widget_description">bann konversasyon resan lo lekran lakey</string>
+    <string name="shortcut_new_message">Nouvo mesaz</string>
+    <string name="shortcut_archive">Larsiv</string>
+    <string name="shortcut_chat_long">koz avek %1$s</string>
+</resources>

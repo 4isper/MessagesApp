@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Imilayezo</string>
+
+    <string name="search_label">Rhubhulula</string>
+    <string name="action_clear_search">Sula ukusesha</string>
+    <string name="action_close_search">Vala ukusesha</string>
+    <string name="action_more">Izenzo ezinengi</string>
+    <string name="a11y_expanded">Inwetshiwe</string>
+    <string name="a11y_collapsed">Ibhidlikile</string>
+    <string name="a11y_loading_messages">Ukulayisha imilayezo</string>
+    <string name="conversations_empty_title">Akukho milayezo okwanje</string>
+    <string name="conversations_empty_subtitle">I-SMS engenako izokuvela lapha</string>
+    <string name="conversations_search_empty">Akukho okutholakeleko “%1$s”</string>
+    <string name="conversations_load_error">Bekungakghoni ukulayisha imilayezo</string>
+    <string name="conversation_unknown">Inomboro engaziwako</string>
+    <string name="conversation_unread_a11y">Akukafundwa: %1$d</string>
+    <string name="conversation_select_prompt">Khetha ingcoco</string>
+    <string name="retry">Linga godu</string>
+
+    <string name="permission_rationale">Ukufunda nokuthumela imilayezo, vumela ukufikelela ku-SMS, oxhumana nabo, ifoni kanye nezaziso</string>
+    <string name="permission_allow">Vumela</string>
+    <string name="permission_open_settings">Vula amasethingi</string>
+
+    <string name="default_sms_banner_title">Akusilo uhlelo lokusebenza lwe-SMS</string>
+    <string name="default_sms_banner_action">Setha njengokuzenzakalelayo</string>
+
+    <string name="chat_back">Emuva</string>
+    <string name="chat_empty">Akukho milayezo okwanje</string>
+    <string name="chat_new_hint">Tlola umlayezo wokuthoma</string>
+    <string name="chat_input_placeholder">Umlayezo</string>
+    <string name="chat_send">Thumela</string>
+    <string name="chat_mms_placeholder">Umlayezo weendaba (MMS)</string>
+    <string name="chat_status_sending">Ukuthumela</string>
+    <string name="chat_status_sent">Thumele</string>
+    <string name="chat_status_delivered">Ilethiwe</string>
+    <string name="chat_status_not_delivered">Akuthunyelwa</string>
+    <string name="chat_status_failed">Akukathunyelwa</string>
+    <string name="chat_sim_choose_title">Thumela ukusuka</string>
+    <string name="chat_sim_default">I-SIM ejwayelekileko</string>
+    <string name="chat_sim_default_with">I-SIM ejwayelekileko (%1$s)</string>
+    <string name="chat_sim_fallback">I-SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Yenza imilayezo ibe yi-app ye-SMS yokuthunyelwa</string>
+    <string name="chat_send_failed_permission">Vumela ukufikelela kwe-SMS ukuthumela imilayezo</string>
+    <string name="chat_send_failed_generic">Bengeze kwakghona ukuthumela umlayezo</string>
+    <string name="chat_load_error">Bekungakghoni ukulayisha imilayezo</string>
+
+    <string name="new_message_title">Umlayezo omutjha</string>
+    <string name="new_message_phone_label">Inomboro yomtato</string>
+    <string name="new_message_start">Tlola</string>
+    <string name="cancel">Sula</string>
+
+    <string name="notification_channel_messages">Imilayezo</string>
+    <string name="notification_channel_description">I-SMS engenako</string>
+
+    <string name="date_today">Namhlanjesi</string>
+    <string name="date_yesterday">Izolo</string>
+
+    <string name="delete">Sula</string>
+    <string name="chat_message_menu_copy">Kopisha</string>
+    <string name="chat_message_menu_delete">Sula</string>
+    <string name="chat_delete_message_title">Susa umlayezo?</string>
+    <string name="chat_delete_message_text">Umlayezo uzakususwa unomphela.</string>
+    <string name="chat_delete_failed">Angeze kwakghona ukususa umlayezo</string>
+    <string name="chat_copied">Ikopishwe</string>
+    <string name="chat_retry_action">Linga ukuthumela godu</string>
+    <string name="chat_action_call">Ukubiza</string>
+    <string name="chat_action_contact">Vula ukuthintana</string>
+    <string name="chat_action_add_contact">Faka ebantwini</string>
+
+    <string name="conversations_menu_delete">Susa ingcoco</string>
+    <string name="conversations_delete_title">Susa ingcoco?</string>
+    <string name="conversations_delete_text">Yonke imilayezo ene-%1$s izokususwa unomphela.</string>
+    <string name="conversations_deleted">Ingcoco isusiwe</string>
+    <string name="conversations_delete_failed">Angeze kwakghona ukususa ingcoco</string>
+    <string name="conversations_action_settings">Amasethingi</string>
+    <string name="conversations_menu_archive">Ibulungelomlando</string>
+    <string name="conversations_menu_unarchive">Khupha i-archive</string>
+    <string name="conversations_menu_block">Inomboro yebhlogo</string>
+    <string name="conversations_block_title">Inomboro yebhlogo?</string>
+    <string name="conversations_block_text">Imilayezo evela ku-%1$s izokufihla begodu angeze wathola izaziso.</string>
+    <string name="conversations_block_confirm">Ibhlogo</string>
+    <string name="conversations_archived">Ingcoco ifakwe ebulungelweni</string>
+    <string name="conversations_blocked">Inomboro ivinjiwe</string>
+
+    <string name="archive_title">Ibulungelomlando</string>
+    <string name="archive_empty_title">I-archive ayinalutho</string>
+    <string name="archive_empty_subtitle">Iingcoco ozigcinileko zizokuvela lapha</string>
+    <string name="archive_load_error">Bekungakghoni ukulayisha i-archive</string>
+
+    <string name="blocked_title">Inomboro ezivinjelweko</string>
+    <string name="blocked_empty_title">Azikho iinomboro ezivinjiweko</string>
+    <string name="blocked_empty_subtitle">Imilayezo evela eennombolweni ezivinjiweko ifihlekile begodu ayikwazisi</string>
+    <string name="blocked_unblock">Vula ibhlogo</string>
+    <string name="blocked_load_error">Bekungakghoni ukulayisha iinomboro ezivinjelweko</string>
+
+    <string name="settings_title">Amasethingi</string>
+    <string name="settings_section_appearance">Ukuvela</string>
+    <string name="settings_theme_title">Ummongo</string>
+    <string name="settings_theme_system">Ihlelo</string>
+    <string name="settings_theme_light">Ukukhanya</string>
+    <string name="settings_theme_dark">Mnyama</string>
+    <string name="settings_dynamic_color_title">Imibala enamandla</string>
+    <string name="settings_dynamic_color_summary">Sebenzisa imibala yephepha lodonga ku-Android 12 nangaphezulu</string>
+    <string name="settings_language">Ilimi</string>
+    <string name="settings_language_system">Ilimi lesistimu</string>
+    <string name="language_search_empty">Akukho limi elitholakeleko le-“%1$s”</string>
+    <string name="settings_section_notifications">Izaziso</string>
+    <string name="settings_notifications_title">Izaziso zemilayezo engenako</string>
+    <string name="settings_notifications_summary">Tjengisa izaziso kanye nokuphendula okurhabako kwe-SMS etja</string>
+    <string name="settings_notification_channel">Amasethingi wesaziso sesistimu</string>
+    <string name="settings_notification_channel_summary">Itjhada, ukudlidliza kanye nokuthi Ungaphazamisi</string>
+    <string name="settings_section_default_sim">I-SIM ejwayelekileko</string>
+    <string name="settings_default_sim_system">Okuzenzakalelayo kwesistimu</string>
+    <string name="settings_section_widgets">Isikrini sasekhaya</string>
+    <string name="settings_add_widget_title">Faka iwijethi</string>
+    <string name="settings_add_widget_summary">Iingcoco zamva nje esikrinini sekhaya</string>
+    <string name="settings_section_about">Mayelana</string>
+    <string name="settings_version">Inguqulo %1$s</string>
+    <string name="settings_about_privacy">Imilayezo ifundwa begodu ibulungwe kwaphela kuledivayisi. I-app ayithumeli litho kunethiwekhi.</string>
+
+    <string name="notification_action_reply">Ipendulo</string>
+    <string name="notification_action_mark_read">Maka njengokufundwako</string>
+    <string name="notification_reply_label">Umlayezo</string>
+    <string name="notification_you">Wena</string>
+
+    <string name="widget_title">Imilayezo</string>
+    <string name="widget_empty">Akukho milayezo okwanje</string>
+    <string name="widget_no_permission">Akukho ukufinyelela emilayezweni</string>
+    <string name="widget_no_permission_hint">Vula i-app bese uvumela ukufikelela</string>
+    <string name="widget_description">Iingcoco zamva nje esikrinini sekhaya</string>
+    <string name="shortcut_new_message">Umlayezo omutjha</string>
+    <string name="shortcut_archive">Ibulungelomlando</string>
+    <string name="shortcut_chat_long">Xoxa no-%1$s</string>
+</resources>

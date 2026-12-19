@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">پیغامونه</string>
+
+    <string name="search_label">لټون</string>
+    <string name="action_clear_search">پاک لټون</string>
+    <string name="action_close_search">لټون بند کړئ</string>
+    <string name="action_more">نور عملونه</string>
+    <string name="a11y_expanded">پراخ شوی</string>
+    <string name="a11y_collapsed">سقوط وکړ</string>
+    <string name="a11y_loading_messages">پیغامونه پورته کول</string>
+    <string name="conversations_empty_title">تر اوسه کوم پیغام نشته</string>
+    <string name="conversations_empty_subtitle">راتلونکی SMS به دلته ښکاره شي</string>
+    <string name="conversations_search_empty">د \"%1$s\" لپاره هیڅ ونه موندل شو</string>
+    <string name="conversations_load_error">پیغامونه نشي پورته کولی</string>
+    <string name="conversation_unknown">نامعلوم شمیره</string>
+    <string name="conversation_unread_a11y">نه لوستل شوی: %1$d</string>
+    <string name="conversation_select_prompt">خبرې اترې غوره کړئ</string>
+    <string name="retry">بیا هڅه وکړئ</string>
+
+    <string name="permission_rationale">د پیغامونو لوستلو او لیږلو لپاره، SMS، اړیکو، تلیفون او خبرتیاو ته د لاسرسي اجازه ورکړئ</string>
+    <string name="permission_allow">اجازه راکړئ</string>
+    <string name="permission_open_settings">ترتیبات خلاص کړئ</string>
+
+    <string name="default_sms_banner_title">د ډیفالټ SMS ایپ نه دی</string>
+    <string name="default_sms_banner_action">د ډیفالټ په توګه تنظیم کړئ</string>
+
+    <string name="chat_back">شاته</string>
+    <string name="chat_empty">تر اوسه کوم پیغام نشته</string>
+    <string name="chat_new_hint">لومړی پیغام ولیکئ</string>
+    <string name="chat_input_placeholder">پیغام</string>
+    <string name="chat_send">لیږل</string>
+    <string name="chat_mms_placeholder">د رسنیو پیغام (MMS)</string>
+    <string name="chat_status_sending">لیږل</string>
+    <string name="chat_status_sent">لیږل شوی</string>
+    <string name="chat_status_delivered">سپارل شوی</string>
+    <string name="chat_status_not_delivered">سپارل شوی نه دی</string>
+    <string name="chat_status_failed">نه لیږل شوی</string>
+    <string name="chat_sim_choose_title">څخه لیږل</string>
+    <string name="chat_sim_default">ډیفالټ سیم</string>
+    <string name="chat_sim_default_with">ډیفالټ سیم (%1$s)</string>
+    <string name="chat_sim_fallback">سیم %1$d</string>
+    <string name="chat_send_failed_not_default">پیغامونه د لیږلو لپاره ډیفالټ SMS ایپ جوړ کړئ</string>
+    <string name="chat_send_failed_permission">د پیغامونو لیږلو لپاره د SMS لاسرسي ته اجازه ورکړئ</string>
+    <string name="chat_send_failed_generic">پیغام نشي لیږلی</string>
+    <string name="chat_load_error">پیغامونه نشي پورته کولی</string>
+
+    <string name="new_message_title">نوی پیغام</string>
+    <string name="new_message_phone_label">د تلیفون شمیره</string>
+    <string name="new_message_start">ولیکئ</string>
+    <string name="cancel">لغوه کړئ</string>
+
+    <string name="notification_channel_messages">پیغامونه</string>
+    <string name="notification_channel_description">راتلونکی ایس ایم ایس</string>
+
+    <string name="date_today">نن</string>
+    <string name="date_yesterday">پرون</string>
+
+    <string name="delete">ړنګول</string>
+    <string name="chat_message_menu_copy">کاپي</string>
+    <string name="chat_message_menu_delete">ړنګول</string>
+    <string name="chat_delete_message_title">پیغام ړنګ کړئ؟</string>
+    <string name="chat_delete_message_text">پیغام به د تل لپاره حذف شي.</string>
+    <string name="chat_delete_failed">پیغام ړنګ نه شو</string>
+    <string name="chat_copied">کاپي</string>
+    <string name="chat_retry_action">د لیږلو بیا هڅه وکړئ</string>
+    <string name="chat_action_call">زنګ ووهئ</string>
+    <string name="chat_action_contact">اړیکه پرانیزئ</string>
+    <string name="chat_action_add_contact">په اړیکو کې اضافه کړئ</string>
+
+    <string name="conversations_menu_delete">خبرې اترې حذف کړئ</string>
+    <string name="conversations_delete_title">خبرې اترې حذف کړئ؟</string>
+    <string name="conversations_delete_text">د %1$s سره ټول پیغامونه به د تل لپاره حذف شي.</string>
+    <string name="conversations_deleted">خبرې اترې حذف شوې</string>
+    <string name="conversations_delete_failed">خبرې اترې ړنګې نشوې</string>
+    <string name="conversations_action_settings">ترتیبات</string>
+    <string name="conversations_menu_archive">آرشیف</string>
+    <string name="conversations_menu_unarchive">بې آرشیف</string>
+    <string name="conversations_menu_block">د بلاک شمیره</string>
+    <string name="conversations_block_title">د بلاک شمیره؟</string>
+    <string name="conversations_block_text">د %1$s پیغامونه به پټ وي او تاسو به خبرتیاوې ترلاسه نکړئ.</string>
+    <string name="conversations_block_confirm">بلاک</string>
+    <string name="conversations_archived">خبرې اترې آرشیف شوې</string>
+    <string name="conversations_blocked">شمیره بنده شوه</string>
+
+    <string name="archive_title">آرشیف</string>
+    <string name="archive_empty_title">آرشیف خالي دی</string>
+    <string name="archive_empty_subtitle">هغه خبرې چې تاسو یې آرشیف کوئ دلته به ښکاره شي</string>
+    <string name="archive_load_error">آرشیف نشي پورته کولی</string>
+
+    <string name="blocked_title">بلاک شوي شمیرې</string>
+    <string name="blocked_empty_title">هیڅ بلاک شوي شمیرې نشته</string>
+    <string name="blocked_empty_subtitle">د بلاک شوي شمیرو پیغامونه پټ دي او تاسو ته خبر نه ورکوي</string>
+    <string name="blocked_unblock">خلاصول</string>
+    <string name="blocked_load_error">بلاک شوي شمیرې نشي پورته کولی</string>
+
+    <string name="settings_title">ترتیبات</string>
+    <string name="settings_section_appearance">بڼه</string>
+    <string name="settings_theme_title">موضوع</string>
+    <string name="settings_theme_system">سیسټم</string>
+    <string name="settings_theme_light">رڼا</string>
+    <string name="settings_theme_dark">تیاره</string>
+    <string name="settings_dynamic_color_title">متحرک رنګونه</string>
+    <string name="settings_dynamic_color_summary">په Android 12 او نوي کې د وال پیپر رنګونه وکاروئ</string>
+    <string name="settings_language">ژبه</string>
+    <string name="settings_language_system">د سیسټم ژبه</string>
+    <string name="language_search_empty">د \"%1$s\" لپاره کومه ژبه ونه موندل شوه</string>
+    <string name="settings_section_notifications">خبرتیاوې</string>
+    <string name="settings_notifications_title">د راتلوونکي پیغام خبرتیاوې</string>
+    <string name="settings_notifications_summary">د نوي SMS لپاره خبرتیاوې او چټک ځواب وښایاست</string>
+    <string name="settings_notification_channel">د سیسټم خبرتیا تنظیمات</string>
+    <string name="settings_notification_channel_summary">غږ، کمپن او ګډوډ مه کوئ</string>
+    <string name="settings_section_default_sim">ډیفالټ سیم</string>
+    <string name="settings_default_sim_system">د سیسټم ډیفالټ</string>
+    <string name="settings_section_widgets">کور سکرین</string>
+    <string name="settings_add_widget_title">ویجټ اضافه کړئ</string>
+    <string name="settings_add_widget_summary">په کور سکرین کې وروستي خبرې</string>
+    <string name="settings_section_about">په اړه</string>
+    <string name="settings_version">نسخه %1$s</string>
+    <string name="settings_about_privacy">پیغامونه یوازې په دې وسیله لوستل کیږي او ساتل کیږي. ایپ شبکې ته هیڅ نه لیږي.</string>
+
+    <string name="notification_action_reply">ځواب ورکړئ</string>
+    <string name="notification_action_mark_read">د لوستلو په توګه نښه کړئ</string>
+    <string name="notification_reply_label">پیغام</string>
+    <string name="notification_you">تاسو</string>
+
+    <string name="widget_title">پیغامونه</string>
+    <string name="widget_empty">تر اوسه کوم پیغام نشته</string>
+    <string name="widget_no_permission">پیغامونو ته لاسرسی نشته</string>
+    <string name="widget_no_permission_hint">اپلیکیشن خلاص کړئ او د لاسرسي اجازه ورکړئ</string>
+    <string name="widget_description">په کور سکرین کې وروستي خبرې</string>
+    <string name="shortcut_new_message">نوی پیغام</string>
+    <string name="shortcut_archive">آرشیف</string>
+    <string name="shortcut_chat_long">له %1$s سره خبرې وکړئ</string>
+</resources>

@@ -61,6 +61,15 @@ class SharedPrefsSettingsStoreTest {
         }
 
     @Test
+    fun `app language survives a new store instance`() =
+        runBlocking {
+            SharedPrefsSettingsStore(context).setAppLanguage("de")
+            assertEquals("de", SharedPrefsSettingsStore(context).observeSettings().first().appLanguage)
+            SharedPrefsSettingsStore(context).setAppLanguage("")
+            assertEquals("", SharedPrefsSettingsStore(context).observeSettings().first().appLanguage)
+        }
+
+    @Test
     fun `unknown stored theme falls back to system`() =
         runBlocking {
             context

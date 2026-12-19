@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">བརྡ་འཕྲིན།</string>
+
+    <string name="search_label">བཤེར་འཚོལ</string>
+    <string name="action_clear_search">འཚོལ་བཤེར་གསལ་བ།</string>
+    <string name="action_close_search">འཚོལ་བཤེར་ཁ་རྒྱག་པ།</string>
+    <string name="action_more">བྱ་སྤྱོད་མང་བ།</string>
+    <string name="a11y_expanded">རྒྱ་བསྐྱེད་པ།</string>
+    <string name="a11y_collapsed">རྡིབ་སོང་།</string>
+    <string name="a11y_loading_messages">འཕྲིན་ཡིག་མངོན་འགྱུར་བྱེད་བཞིན་པ།</string>
+    <string name="conversations_empty_title">ད་དུང་བརྡ་འཕྲིན་གང་ཡང་མེད།</string>
+    <string name="conversations_empty_subtitle">འབྱོར་བའི་འཕྲིན་ཐུང་འདི་ནས་མངོན་ཐུབ།</string>
+    <string name="conversations_search_empty">“%1$s” ལ་གང་ཡང་རྙེད་མ་སོང་།</string>
+    <string name="conversations_load_error">འཕྲིན་ཡིག་ནང་འཇུག་བྱེད་མ་ཐུབ།</string>
+    <string name="conversation_unknown">མ་ཤེས་པའི་ཨང་གྲངས།</string>
+    <string name="conversation_unread_a11y">མ་བཀླགས་པ་: %1$d</string>
+    <string name="conversation_select_prompt">གླེང་མོལ་འདེམས།</string>
+    <string name="retry">ཡང་བསྐྱར་ཚོད་ལྟ་བྱེད་པ།</string>
+
+    <string name="permission_rationale">འཕྲིན་ཡིག་ཀློག་པ་དང་བསྐུར་བ། འཕྲིན་ཐུང་དང་འབྲེལ་གཏུགས་ཁ་པར་དང་བརྡ་ཁྱབ་ལ་འཛུལ་ཞུགས་བྱེད་ཆོག</string>
+    <string name="permission_allow">ཆོག</string>
+    <string name="permission_open_settings">སྒྲིག་སྟངས་ཁ་ཕྱེ།</string>
+
+    <string name="default_sms_banner_title">སྔོན་སྒྲིག་འཕྲིན་ཐུང་མཉེན་ཆས་མིན།</string>
+    <string name="default_sms_banner_action">སྔོན་སྒྲིག་ལྟར་སྒྲིག་དགོས།</string>
+
+    <string name="chat_back">རྒྱབ་ངོས</string>
+    <string name="chat_empty">ད་དུང་བརྡ་འཕྲིན་གང་ཡང་མེད།</string>
+    <string name="chat_new_hint">འཕྲིན་ཡིག་དང་པོ་བྲིས།</string>
+    <string name="chat_input_placeholder">འཕྲིན</string>
+    <string name="chat_send">སྐུར་བ</string>
+    <string name="chat_mms_placeholder">བརྡ་འཕྲིན་འཕྲིན་ཡིག (MMS)</string>
+    <string name="chat_status_sending">བཏང་བ།</string>
+    <string name="chat_status_sent">བསྐུར་ཟིན</string>
+    <string name="chat_status_delivered">སྐྱེལ་བ</string>
+    <string name="chat_status_not_delivered">མ་འབྱོར་བ།</string>
+    <string name="chat_status_failed">བཏང་མེད།</string>
+    <string name="chat_sim_choose_title">ནས་བསྐུར།</string>
+    <string name="chat_sim_default">སྔོན་སྒྲིག་སིམ།</string>
+    <string name="chat_sim_default_with">སྔོན་སྒྲིག་སིམ་ (%1$s)</string>
+    <string name="chat_sim_fallback">སིམ་ %1$d</string>
+    <string name="chat_send_failed_not_default">བརྡ་འཕྲིན་གཏོང་རྒྱུའི་སྔོན་སྒྲིག་མཉེན་ཆས་སུ་བཟོས།</string>
+    <string name="chat_send_failed_permission">འཕྲིན་ཡིག་བསྐུར་བའི་འཕྲིན་ཡིག་བསྐུར་ཆོག་པ།</string>
+    <string name="chat_send_failed_generic">འཕྲིན་ཡིག་བསྐུར་ཐུབ་མ་སོང་།</string>
+    <string name="chat_load_error">འཕྲིན་ཡིག་ནང་འཇུག་བྱེད་མ་ཐུབ།</string>
+
+    <string name="new_message_title">འཕྲིན་གསར་པ།</string>
+    <string name="new_message_phone_label">ཁ་པར་ཨང་གྲངས།</string>
+    <string name="new_message_start">འབྲི</string>
+    <string name="cancel">འདོར་བ</string>
+
+    <string name="notification_channel_messages">བརྡ་འཕྲིན།</string>
+    <string name="notification_channel_description">འཕྲིན་ཐུང་འབྱོར་བ།</string>
+
+    <string name="date_today">དེ་རིང</string>
+    <string name="date_yesterday">ཁ་སང</string>
+
+    <string name="delete">སུབ་པ</string>
+    <string name="chat_message_menu_copy">འདྲ་བཤུས།</string>
+    <string name="chat_message_menu_delete">སུབ་པ</string>
+    <string name="chat_delete_message_title">འཕྲིན་ཡིག་སུབ་དགོས་སམ།</string>
+    <string name="chat_delete_message_text">འཕྲིན་ཡིག་དེ་གཏན་ནས་སུབ་རྒྱུ་རེད།</string>
+    <string name="chat_delete_failed">འཕྲིན་ཡིག་སུབ་མ་ཐུབ།</string>
+    <string name="chat_copied">འདྲ་བཤུས་བྱས།</string>
+    <string name="chat_retry_action">ཡང་བསྐྱར་གཏོང་ཐབས་བྱས།</string>
+    <string name="chat_action_call">རེ་ཞུ</string>
+    <string name="chat_action_contact">འབྲེལ་གཏུག་ཁ་ཕྱེ་བ།</string>
+    <string name="chat_action_add_contact">འབྲེལ་གཏུག་ཁ་སྣོན།</string>
+
+    <string name="conversations_menu_delete">ཁ་བརྡ་བསུབ་པ།</string>
+    <string name="conversations_delete_title">ཁ་བརྡ་བསུབས་སོང་ངམ།</string>
+    <string name="conversations_delete_text">%1$sཡོད་པའི་འཕྲིན་ཡིག་ཡོད་ཚད་གཏན་དུ་སུབ་རྒྱུ་རེད།</string>
+    <string name="conversations_deleted">ཁ་བརྡ་བསུབ་སོང་།</string>
+    <string name="conversations_delete_failed">ཁ་བརྡ་བསུབ་མ་ཐུབ།</string>
+    <string name="conversations_action_settings">སྒྲིག་སྟངས།</string>
+    <string name="conversations_menu_archive">ཡིག་མཛོད</string>
+    <string name="conversations_menu_unarchive">ཡིག་ཚགས་མེད་པར་བཟོ་བ།</string>
+    <string name="conversations_menu_block">བཀག་སྡོམ་ཨང་གྲངས།</string>
+    <string name="conversations_block_title">བཀག་སྡོམ་ཨང་གྲངས།</string>
+    <string name="conversations_block_text">%1$s ཡི་འཕྲིན་ཡིག་སྦས་ནས་ཁྱེད་ལ་བརྡ་ཐོ་མི་འབྱོར།</string>
+    <string name="conversations_block_confirm">དུམ་བུ</string>
+    <string name="conversations_archived">གླེང་མོལ་ཡིག་ཚགས་བྱས།</string>
+    <string name="conversations_blocked">ཨང་གྲངས་བཀག་པ།</string>
+
+    <string name="archive_title">ཡིག་མཛོད</string>
+    <string name="archive_empty_title">ཡིག་ཚགས་སྟོང་པ།</string>
+    <string name="archive_empty_subtitle">ཁྱེད་ཀྱིས་ཡིག་ཚགས་སུ་བཀོད་པའི་ཁ་བརྡ་འདིར་མངོན་ཐུབ།</string>
+    <string name="archive_load_error">ཡིག་ཚགས་ནང་འཇུག་བྱེད་མ་ཐུབ།</string>
+
+    <string name="blocked_title">འགོག་པའི་ཨང་གྲངས།</string>
+    <string name="blocked_empty_title">འགོག་པའི་ཨང་གྲངས་མེད།</string>
+    <string name="blocked_empty_subtitle">བཀག་སྡོམ་བྱས་པའི་ཨང་གྲངས་ཀྱི་འཕྲིན་ཡིག་སྦས་སྐུང་བྱས་ནས་ཁྱེད་ལ་བརྡ་ཐོ་གཏོང་གི་མེད།</string>
+    <string name="blocked_unblock">བཀག་འགོག་མེད་པར་བཟོས།</string>
+    <string name="blocked_load_error">བཀག་པའི་ཨང་གྲངས་མངོན་འཇུག་བྱེད་མ་ཐུབ།</string>
+
+    <string name="settings_title">སྒྲིག་སྟངས།</string>
+    <string name="settings_section_appearance">ཕྱི་ཚུལ</string>
+    <string name="settings_theme_title">བརྗོད་གཞི</string>
+    <string name="settings_theme_system">མ་ལག</string>
+    <string name="settings_theme_light">འོད</string>
+    <string name="settings_theme_dark">མུན་ནག</string>
+    <string name="settings_dynamic_color_title">སྒུལ་ཤུགས་ལྡན་པའི་ཚོན་མདོག</string>
+    <string name="settings_dynamic_color_summary">ཨན་ཌོ་12དང་དེ་ལས་གསར་བའི་ནང་དུ་གྱང་ཤོག་གི་ཚོས་གཞི་བེད་སྤྱོད་བྱེད།</string>
+    <string name="settings_language">སྐད་རིགས</string>
+    <string name="settings_language_system">མ་ལག་སྐད་ཡིག།</string>
+    <string name="language_search_empty">“%1$s” ལ་སྐད་ཡིག་གཅིག་ཀྱང་མ་རྙེད།</string>
+    <string name="settings_section_notifications">བརྡ་ཐོ།</string>
+    <string name="settings_notifications_title">འཕྲིན་ཡིག་འབྱོར་བའི་བརྡ་ཐོ།</string>
+    <string name="settings_notifications_summary">འཕྲིན་ཐུང་གསར་པར་བརྡ་ཐོ་དང་མྱུར་ལན་སྟོན།</string>
+    <string name="settings_notification_channel">མ་ལག་བརྡ་ཁྱབ་སྒྲིག་བཀོད།</string>
+    <string name="settings_notification_channel_summary">སྒྲ་དང་འགུལ་སྐྱོད་དང་བར་ཆད་མི་གཏོང་།</string>
+    <string name="settings_section_default_sim">སྔོན་སྒྲིག་སིམ།</string>
+    <string name="settings_default_sim_system">མ་ལག་སྔོན་སྒྲིག</string>
+    <string name="settings_section_widgets">གཙོ་གཟུགས་འཆར་ཤེལ།</string>
+    <string name="settings_add_widget_title">ཡོ་ཆས་ཁ་སྣོན།</string>
+    <string name="settings_add_widget_summary">གཙོ་ངོས་ཀྱི་ཉེ་ཆར་གྱི་གླེང་མོལ།</string>
+    <string name="settings_section_about">ཉེ་སྐོར་དུ</string>
+    <string name="settings_version">ཐོན་རིམ་ %1$s .</string>
+    <string name="settings_about_privacy">འཕྲིན་ཡིག་རྣམས་འཕྲུལ་ཆས་འདིའི་སྟེང་ཁོ་ནར་ཀློག་པ་དང་གསོག་འཇོག་བྱེད་ཐུབ། མཉེན་ཆས་དེས་དྲ་རྒྱར་གང་ཡང་བཏང་མེད།</string>
+
+    <string name="notification_action_reply">ཡ་ལན</string>
+    <string name="notification_action_mark_read">ཀློག་ཟིན་པར་རྟགས་བཀོད།</string>
+    <string name="notification_reply_label">འཕྲིན</string>
+    <string name="notification_you">ཁྱོད</string>
+
+    <string name="widget_title">བརྡ་འཕྲིན།</string>
+    <string name="widget_empty">ད་དུང་བརྡ་འཕྲིན་གང་ཡང་མེད།</string>
+    <string name="widget_no_permission">འཕྲིན་ཡིག་ལ་འཛུལ་ཞུགས་བྱེད་མི་ཐུབ།</string>
+    <string name="widget_no_permission_hint">མཉེན་ཆས་ཁ་ཕྱེ་ནས་འཛུལ་ཆོག་པ།</string>
+    <string name="widget_description">གཙོ་ངོས་ཀྱི་ཉེ་ཆར་གྱི་གླེང་མོལ།</string>
+    <string name="shortcut_new_message">འཕྲིན་གསར་པ།</string>
+    <string name="shortcut_archive">ཡིག་མཛོད</string>
+    <string name="shortcut_chat_long">%1$s དང་མཉམ་དུ་ཁ་བརྡ།</string>
+</resources>

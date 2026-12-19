@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Negeseuon</string>
+
+    <string name="search_label">Chwiliwch</string>
+    <string name="action_clear_search">Chwiliad clir</string>
+    <string name="action_close_search">Chwiliad agos</string>
+    <string name="action_more">Mwy o gamau gweithredu</string>
+    <string name="a11y_expanded">Ehangwyd</string>
+    <string name="a11y_collapsed">Wedi cwympo</string>
+    <string name="a11y_loading_messages">Wrthi\'n llwytho negeseuon</string>
+    <string name="conversations_empty_title">Dim negeseuon eto</string>
+    <string name="conversations_empty_subtitle">Bydd SMS sy\'n dod i mewn yn ymddangos yma</string>
+    <string name="conversations_search_empty">Heb ganfod dim ar gyfer \"%1$s\"</string>
+    <string name="conversations_load_error">Methu llwytho negeseuon</string>
+    <string name="conversation_unknown">Rhif anhysbys</string>
+    <string name="conversation_unread_a11y">Heb ei ddarllen: %1$d</string>
+    <string name="conversation_select_prompt">Dewiswch sgwrs</string>
+    <string name="retry">Ceisiwch eto</string>
+
+    <string name="permission_rationale">I ddarllen ac anfon negeseuon, caniatewch fynediad i SMS, cysylltiadau, ffôn a hysbysiadau</string>
+    <string name="permission_allow">Caniatáu</string>
+    <string name="permission_open_settings">Agor gosodiadau</string>
+
+    <string name="default_sms_banner_title">Nid yr app SMS diofyn</string>
+    <string name="default_sms_banner_action">Gosod fel rhagosodedig</string>
+
+    <string name="chat_back">Yn ol</string>
+    <string name="chat_empty">Dim negeseuon eto</string>
+    <string name="chat_new_hint">Ysgrifennwch y neges gyntaf</string>
+    <string name="chat_input_placeholder">Neges</string>
+    <string name="chat_send">Anfon</string>
+    <string name="chat_mms_placeholder">Neges cyfryngau (MMS)</string>
+    <string name="chat_status_sending">Anfon</string>
+    <string name="chat_status_sent">Anfonwyd</string>
+    <string name="chat_status_delivered">Wedi\'i gyflwyno</string>
+    <string name="chat_status_not_delivered">Heb ei ddanfon</string>
+    <string name="chat_status_failed">Heb ei anfon</string>
+    <string name="chat_sim_choose_title">Anfon o</string>
+    <string name="chat_sim_default">SIM diofyn</string>
+    <string name="chat_sim_default_with">SIM diofyn (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Gwnewch Negeseuon yr ap SMS rhagosodedig i\'w hanfon</string>
+    <string name="chat_send_failed_permission">Caniatáu mynediad SMS i anfon negeseuon</string>
+    <string name="chat_send_failed_generic">Methu anfon y neges</string>
+    <string name="chat_load_error">Methu llwytho negeseuon</string>
+
+    <string name="new_message_title">Neges newydd</string>
+    <string name="new_message_phone_label">Rhif ffôn</string>
+    <string name="new_message_start">Ysgrifena</string>
+    <string name="cancel">Canslo</string>
+
+    <string name="notification_channel_messages">Negeseuon</string>
+    <string name="notification_channel_description">SMS sy\'n dod i mewn</string>
+
+    <string name="date_today">Heddiw</string>
+    <string name="date_yesterday">Ddoe</string>
+
+    <string name="delete">Dileu</string>
+    <string name="chat_message_menu_copy">Copi</string>
+    <string name="chat_message_menu_delete">Dileu</string>
+    <string name="chat_delete_message_title">Dileu neges?</string>
+    <string name="chat_delete_message_text">Bydd y neges yn cael ei dileu yn barhaol.</string>
+    <string name="chat_delete_failed">Methu dileu\'r neges</string>
+    <string name="chat_copied">Wedi\'i gopïo</string>
+    <string name="chat_retry_action">Ceisiwch anfon eto</string>
+    <string name="chat_action_call">Galwch</string>
+    <string name="chat_action_contact">Agor cyswllt</string>
+    <string name="chat_action_add_contact">Ychwanegu at gysylltiadau</string>
+
+    <string name="conversations_menu_delete">Dileu sgwrs</string>
+    <string name="conversations_delete_title">Dileu sgwrs?</string>
+    <string name="conversations_delete_text">Bydd pob neges gyda %1$s yn cael ei dileu yn barhaol.</string>
+    <string name="conversations_deleted">Sgwrs wedi\'i dileu</string>
+    <string name="conversations_delete_failed">Ni fu modd dileu\'r sgwrs</string>
+    <string name="conversations_action_settings">Gosodiadau</string>
+    <string name="conversations_menu_archive">Archif</string>
+    <string name="conversations_menu_unarchive">Dadarchif</string>
+    <string name="conversations_menu_block">Rhif bloc</string>
+    <string name="conversations_block_title">Rhwystro rhif?</string>
+    <string name="conversations_block_text">Bydd negeseuon o %1$s yn cael eu cuddio ac ni chewch hysbysiadau.</string>
+    <string name="conversations_block_confirm">Bloc</string>
+    <string name="conversations_archived">Sgwrs wedi\'i harchifo</string>
+    <string name="conversations_blocked">Nifer wedi\'i rwystro</string>
+
+    <string name="archive_title">Archif</string>
+    <string name="archive_empty_title">Mae\'r archif yn wag</string>
+    <string name="archive_empty_subtitle">Bydd sgyrsiau rydych chi\'n eu harchifo yn ymddangos yma</string>
+    <string name="archive_load_error">Methu llwytho\'r archif</string>
+
+    <string name="blocked_title">Rhifau wedi\'u rhwystro</string>
+    <string name="blocked_empty_title">Dim rhifau wedi\'u rhwystro</string>
+    <string name="blocked_empty_subtitle">Mae negeseuon o rifau sydd wedi\'u blocio wedi\'u cuddio ac nid ydynt yn rhoi gwybod i chi</string>
+    <string name="blocked_unblock">Dadrwystro</string>
+    <string name="blocked_load_error">Methu â llwytho rhifau sydd wedi\'u rhwystro</string>
+
+    <string name="settings_title">Gosodiadau</string>
+    <string name="settings_section_appearance">Ymddangosiad</string>
+    <string name="settings_theme_title">Thema</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Ysgafn</string>
+    <string name="settings_theme_dark">Tywyll</string>
+    <string name="settings_dynamic_color_title">Lliwiau deinamig</string>
+    <string name="settings_dynamic_color_summary">Defnyddiwch y lliwiau papur wal ar Android 12 a mwy newydd</string>
+    <string name="settings_language">Iaith</string>
+    <string name="settings_language_system">Iaith system</string>
+    <string name="language_search_empty">Heb ganfod ieithoedd ar gyfer \"%1$s\"</string>
+    <string name="settings_section_notifications">Hysbysiadau</string>
+    <string name="settings_notifications_title">Hysbysiadau neges sy\'n dod i mewn</string>
+    <string name="settings_notifications_summary">Dangos hysbysiadau ac ateb cyflym ar gyfer SMS newydd</string>
+    <string name="settings_notification_channel">Gosodiadau hysbysu system</string>
+    <string name="settings_notification_channel_summary">Sain, dirgryniad a Peidiwch ag Aflonyddu</string>
+    <string name="settings_section_default_sim">SIM diofyn</string>
+    <string name="settings_default_sim_system">System diofyn</string>
+    <string name="settings_section_widgets">Sgrin gartref</string>
+    <string name="settings_add_widget_title">Ychwanegu teclyn</string>
+    <string name="settings_add_widget_summary">Sgyrsiau diweddar ar y sgrin gartref</string>
+    <string name="settings_section_about">Ynghylch</string>
+    <string name="settings_version">Fersiwn %1$s</string>
+    <string name="settings_about_privacy">Mae negeseuon yn cael eu darllen a\'u storio ar y ddyfais hon yn unig. Nid yw\'r app yn anfon unrhyw beth i\'r rhwydwaith.</string>
+
+    <string name="notification_action_reply">Ateb</string>
+    <string name="notification_action_mark_read">Marciwch fel y darllenwyd</string>
+    <string name="notification_reply_label">Neges</string>
+    <string name="notification_you">Ti</string>
+
+    <string name="widget_title">Negeseuon</string>
+    <string name="widget_empty">Dim negeseuon eto</string>
+    <string name="widget_no_permission">Dim mynediad i negeseuon</string>
+    <string name="widget_no_permission_hint">Agorwch yr app a chaniatáu mynediad</string>
+    <string name="widget_description">Sgyrsiau diweddar ar y sgrin gartref</string>
+    <string name="shortcut_new_message">Neges newydd</string>
+    <string name="shortcut_archive">Archif</string>
+    <string name="shortcut_chat_long">Sgwrsio gyda %1$s</string>
+</resources>

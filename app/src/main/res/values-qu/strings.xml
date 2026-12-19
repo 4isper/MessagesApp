@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Willakuykuna</string>
+
+    <string name="search_label">Maskay</string>
+    <string name="action_clear_search">Chuya maskay</string>
+    <string name="action_close_search">Wichqay maskay</string>
+    <string name="action_more">Aswan ruwaykuna</string>
+    <string name="a11y_expanded">Mast’arisqa</string>
+    <string name="a11y_collapsed">Tuñisqa</string>
+    <string name="a11y_loading_messages">Willakuykunata kargaspa</string>
+    <string name="conversations_empty_title">Manaraqmi willakuykuna kanchu</string>
+    <string name="conversations_empty_subtitle">Kaypi SMS yaykuqmi rikurimunqa</string>
+    <string name="conversations_search_empty">Mana imapas tarisqachu “%1$s” nisqapaq.</string>
+    <string name="conversations_load_error">Mana willakuykunata kargayta atirqanchu</string>
+    <string name="conversation_unknown">Mana riqsisqa yupay</string>
+    <string name="conversation_unread_a11y">Mana ñawirisqa: %1$d</string>
+    <string name="conversation_select_prompt">Huk rimayta akllay</string>
+    <string name="retry">Wakmanta kallpachakuy</string>
+
+    <string name="permission_rationale">Willakuykunata ñawirinapaq chaymanta apachinapaq, SMS, tinkiykuna, telefono chaymanta willakuykunata yaykuyta saqiy</string>
+    <string name="permission_allow">Uyakuy</string>
+    <string name="permission_open_settings">Kichay churaykunata</string>
+
+    <string name="default_sms_banner_title">Mana SMS app ñawpaqmanta ruwasqachu</string>
+    <string name="default_sms_banner_action">Ñawpaqmanta churasqa hina churay</string>
+
+    <string name="chat_back">Qipaman</string>
+    <string name="chat_empty">Manaraqmi willakuykuna kanchu</string>
+    <string name="chat_new_hint">Ñawpaq kaq willakuyta qillqay</string>
+    <string name="chat_input_placeholder">Willakuy</string>
+    <string name="chat_send">Apachiy</string>
+    <string name="chat_mms_placeholder">Willaykamay willay (MMS) .</string>
+    <string name="chat_status_sending">Kachay</string>
+    <string name="chat_status_sent">Apachiy</string>
+    <string name="chat_status_delivered">Qusqa</string>
+    <string name="chat_status_not_delivered">Mana apachisqachu</string>
+    <string name="chat_status_failed">Mana kachasqachu</string>
+    <string name="chat_sim_choose_title">Kachaymanta</string>
+    <string name="chat_sim_default">SIM ñawpaqmanta churasqa</string>
+    <string name="chat_sim_default_with">SIM ñawpaqmanta churasqa (%1$s) .</string>
+    <string name="chat_sim_fallback">SIM %1$d nisqa</string>
+    <string name="chat_send_failed_not_default">Willayta ruway SMS ruwana ñawpaqmanta ruwasqa kaqta apachinapaq</string>
+    <string name="chat_send_failed_permission">SMS yaykuyta saqiy willakuykunata apachinapaq</string>
+    <string name="chat_send_failed_generic">Mana willayta apachiyta atirqanchu</string>
+    <string name="chat_load_error">Mana willakuykunata kargayta atirqanchu</string>
+
+    <string name="new_message_title">Musuq willakuy</string>
+    <string name="new_message_phone_label">Teléfono yupay</string>
+    <string name="new_message_start">Qillqay</string>
+    <string name="cancel">Sayachiy</string>
+
+    <string name="notification_channel_messages">Willakuykuna</string>
+    <string name="notification_channel_description">SMS yaykuq</string>
+
+    <string name="date_today">Kunan</string>
+    <string name="date_yesterday">Qayna punchaw</string>
+
+    <string name="delete">Chinkachiy</string>
+    <string name="chat_message_menu_copy">Copia</string>
+    <string name="chat_message_menu_delete">Chinkachiy</string>
+    <string name="chat_delete_message_title">¿Willayta chinkachiychu?</string>
+    <string name="chat_delete_message_text">Willakuyqa wiñaypaqmi qullusqa kanqa.</string>
+    <string name="chat_delete_failed">Willayta qulluyta manam atirqanchu</string>
+    <string name="chat_copied">Copiasqa</string>
+    <string name="chat_retry_action">Wakmanta kachayta kallpachakuy</string>
+    <string name="chat_action_call">Qayay</string>
+    <string name="chat_action_contact">Kichasqa rimanakuy</string>
+    <string name="chat_action_add_contact">Contactos nisqaman yapay</string>
+
+    <string name="conversations_menu_delete">Rimanakuyta chinkachiy</string>
+    <string name="conversations_delete_title">¿Rimayta chinkachiy?</string>
+    <string name="conversations_delete_text">%1$s nisqayuq llapa willakuykunaqa wiñaypaq qullusqa kanqa.</string>
+    <string name="conversations_deleted">Rimanakuy qullusqa</string>
+    <string name="conversations_delete_failed">Mana rimanakuyta qulluyta atirqanchu</string>
+    <string name="conversations_action_settings">Ajustes nisqa</string>
+    <string name="conversations_menu_archive">Kipu</string>
+    <string name="conversations_menu_unarchive">Mana waqaychasqa</string>
+    <string name="conversations_menu_block">Bloque yupay</string>
+    <string name="conversations_block_title">¿Bloque yupay?</string>
+    <string name="conversations_block_text">%1$s nisqamanta willakuykunaqa pakasqa kanqa, manataqmi willakuykunata chaskinkichu.</string>
+    <string name="conversations_block_confirm">Harkay</string>
+    <string name="conversations_archived">Rimanakuy waqaychasqa</string>
+    <string name="conversations_blocked">Yupay harkasqa</string>
+
+    <string name="archive_title">Kipu</string>
+    <string name="archive_empty_title">Archivoqa ch\'usaqmi</string>
+    <string name="archive_empty_subtitle">Waqaychasqa rimanakuykuna kaypi rikurimunqa</string>
+    <string name="archive_load_error">Mana waqaychasqata kargayta atirqanchu</string>
+
+    <string name="blocked_title">Harkasqa yupaykuna</string>
+    <string name="blocked_empty_title">Mana harkasqa yupaykuna</string>
+    <string name="blocked_empty_subtitle">Hark\'asqa yupaykunamanta willakuykunaqa pakasqam kachkan, manataqmi willasunkichu</string>
+    <string name="blocked_unblock">Desbloquear</string>
+    <string name="blocked_load_error">Mana hark\'asqa yupaykunata kargayta atirqanchu</string>
+
+    <string name="settings_title">Ajustes nisqa</string>
+    <string name="settings_section_appearance">Rikchaynin</string>
+    <string name="settings_theme_title">Rimay</string>
+    <string name="settings_theme_system">Sistema</string>
+    <string name="settings_theme_light">Kanchi</string>
+    <string name="settings_theme_dark">Tutayasqa</string>
+    <string name="settings_dynamic_color_title">Dinámico llimp’ikuna</string>
+    <string name="settings_dynamic_color_summary">Android 12 kaqpi chaymanta musuq kaqpi wallpaper llimp\'ikunata llamk\'achiy</string>
+    <string name="settings_language">Simi</string>
+    <string name="settings_language_system">Sistema simi</string>
+    <string name="language_search_empty">“%1$s” nisqapaqqa manam simikuna tarikunchu.</string>
+    <string name="settings_section_notifications">Willakuykuna</string>
+    <string name="settings_notifications_title">Yaykumuq willakuy willakuykuna</string>
+    <string name="settings_notifications_summary">Willakuykunata rikuchiy chaymanta musuq SMS kaqpaq utqaylla kutichiy</string>
+    <string name="settings_notification_channel">Llamkana willaypaq churanakuna</string>
+    <string name="settings_notification_channel_summary">Sonido, vibración y Ama Disturbio</string>
+    <string name="settings_section_default_sim">SIM ñawpaqmanta churasqa</string>
+    <string name="settings_default_sim_system">Llamkana ñawpaqmanta churasqa</string>
+    <string name="settings_section_widgets">Pantalla qallariypi</string>
+    <string name="settings_add_widget_title">Widget nisqa yapay</string>
+    <string name="settings_add_widget_summary">Pantalla qallariypi chayllaraq rimanakuykuna</string>
+    <string name="settings_section_about">Sobre</string>
+    <string name="settings_version">Versión %1$s nisqa</string>
+    <string name="settings_about_privacy">Willakuykuna kay dispositivollapi ñawirisqa chaymanta waqaychasqa kanku. Chay appqa manam imatapas llikaman apachinchu.</string>
+
+    <string name="notification_action_reply">Kutichiy</string>
+    <string name="notification_action_mark_read">Ñawinchasqa hina marcay</string>
+    <string name="notification_reply_label">Willakuy</string>
+    <string name="notification_you">Qam</string>
+
+    <string name="widget_title">Willakuykuna</string>
+    <string name="widget_empty">Manaraqmi willakuykuna kanchu</string>
+    <string name="widget_no_permission">Mana willakuykunaman yaykuy</string>
+    <string name="widget_no_permission_hint">Appta kichay hinaspa yaykuyta saqiy</string>
+    <string name="widget_description">Pantalla qallariypi chayllaraq rimanakuykuna</string>
+    <string name="shortcut_new_message">Musuq willakuy</string>
+    <string name="shortcut_archive">Kipu</string>
+    <string name="shortcut_chat_long">%1$s nisqawan rimanakuy</string>
+</resources>

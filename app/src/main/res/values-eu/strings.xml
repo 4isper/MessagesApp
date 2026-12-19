@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Mezuak</string>
+
+    <string name="search_label">Bilatu</string>
+    <string name="action_clear_search">Garbitu bilaketa</string>
+    <string name="action_close_search">Itxi bilaketa</string>
+    <string name="action_more">Ekintza gehiago</string>
+    <string name="a11y_expanded">Zabaldua</string>
+    <string name="a11y_collapsed">Tolestuta</string>
+    <string name="a11y_loading_messages">Mezuak kargatzen</string>
+    <string name="conversations_empty_title">Oraindik ez dago mezurik</string>
+    <string name="conversations_empty_subtitle">Sarrerako SMSak hemen agertuko dira</string>
+    <string name="conversations_search_empty">Ez da ezer aurkitu \"%1$s\"-rentzat</string>
+    <string name="conversations_load_error">Ezin izan dira mezuak kargatu</string>
+    <string name="conversation_unknown">Zenbaki ezezaguna</string>
+    <string name="conversation_unread_a11y">Irakurri gabe: %1$d</string>
+    <string name="conversation_select_prompt">Hautatu elkarrizketa bat</string>
+    <string name="retry">Saiatu berriro</string>
+
+    <string name="permission_rationale">Mezuak irakurtzeko eta bidaltzeko, baimendu SMS, kontaktu, telefono eta jakinarazpenetarako sarbidea</string>
+    <string name="permission_allow">Baimendu</string>
+    <string name="permission_open_settings">Ireki ezarpenak</string>
+
+    <string name="default_sms_banner_title">Ez da SMS aplikazio lehenetsia</string>
+    <string name="default_sms_banner_action">Ezarri lehenetsi gisa</string>
+
+    <string name="chat_back">Itzuli</string>
+    <string name="chat_empty">Oraindik ez dago mezurik</string>
+    <string name="chat_new_hint">Idatzi lehen mezua</string>
+    <string name="chat_input_placeholder">Mezua</string>
+    <string name="chat_send">Bidali</string>
+    <string name="chat_mms_placeholder">Multimedia-mezua (MMS)</string>
+    <string name="chat_status_sending">Bidaltzen</string>
+    <string name="chat_status_sent">Bidali</string>
+    <string name="chat_status_delivered">Entregatua</string>
+    <string name="chat_status_not_delivered">Ez da entregatu</string>
+    <string name="chat_status_failed">Ez da bidali</string>
+    <string name="chat_sim_choose_title">Bidali hemendik</string>
+    <string name="chat_sim_default">SIM lehenetsia</string>
+    <string name="chat_sim_default_with">SIM lehenetsia (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Egin Mezuak bidaltzeko SMS aplikazio lehenetsi gisa</string>
+    <string name="chat_send_failed_permission">Baimendu SMS sarbidea mezuak bidaltzeko</string>
+    <string name="chat_send_failed_generic">Ezin izan da mezua bidali</string>
+    <string name="chat_load_error">Ezin izan dira mezuak kargatu</string>
+
+    <string name="new_message_title">Mezu berria</string>
+    <string name="new_message_phone_label">Telefono zenbakia</string>
+    <string name="new_message_start">Idatzi</string>
+    <string name="cancel">Utzi</string>
+
+    <string name="notification_channel_messages">Mezuak</string>
+    <string name="notification_channel_description">Sarrerako SMSak</string>
+
+    <string name="date_today">Gaur</string>
+    <string name="date_yesterday">Atzo</string>
+
+    <string name="delete">Ezabatu</string>
+    <string name="chat_message_menu_copy">Kopiatu</string>
+    <string name="chat_message_menu_delete">Ezabatu</string>
+    <string name="chat_delete_message_title">Mezua ezabatu?</string>
+    <string name="chat_delete_message_text">Mezua betiko ezabatuko da.</string>
+    <string name="chat_delete_failed">Ezin izan da mezua ezabatu</string>
+    <string name="chat_copied">Kopiatua</string>
+    <string name="chat_retry_action">Saiatu berriro bidaltzen</string>
+    <string name="chat_action_call">Deitu</string>
+    <string name="chat_action_contact">Ireki kontaktua</string>
+    <string name="chat_action_add_contact">Gehitu kontaktuetara</string>
+
+    <string name="conversations_menu_delete">Ezabatu elkarrizketa</string>
+    <string name="conversations_delete_title">Elkarrizketa ezabatu nahi duzu?</string>
+    <string name="conversations_delete_text">%1$s duten mezu guztiak betiko ezabatuko dira.</string>
+    <string name="conversations_deleted">Ezabatu da elkarrizketa</string>
+    <string name="conversations_delete_failed">Ezin izan da ezabatu elkarrizketa</string>
+    <string name="conversations_action_settings">Ezarpenak</string>
+    <string name="conversations_menu_archive">Artxiboa</string>
+    <string name="conversations_menu_unarchive">Desartxiboa</string>
+    <string name="conversations_menu_block">Bloke-zenbakia</string>
+    <string name="conversations_block_title">Blokearen zenbakia?</string>
+    <string name="conversations_block_text">%1$s-en mezuak ezkutatu egingo dira eta ez duzu jakinarazpenik jasoko.</string>
+    <string name="conversations_block_confirm">Blokea</string>
+    <string name="conversations_archived">Elkarrizketa artxibatu da</string>
+    <string name="conversations_blocked">Blokeatu da zenbakia</string>
+
+    <string name="archive_title">Artxiboa</string>
+    <string name="archive_empty_title">Artxiboa hutsik dago</string>
+    <string name="archive_empty_subtitle">Artxibatzen dituzun elkarrizketak hemen agertuko dira</string>
+    <string name="archive_load_error">Ezin izan da artxiboa kargatu</string>
+
+    <string name="blocked_title">Blokeatutako zenbakiak</string>
+    <string name="blocked_empty_title">Ez dago blokeatutako zenbakirik</string>
+    <string name="blocked_empty_subtitle">Blokeatutako zenbakien mezuak ezkutatuta daude eta ez dizute jakinarazi</string>
+    <string name="blocked_unblock">Desblokeatu</string>
+    <string name="blocked_load_error">Ezin izan dira kargatu blokeatutako zenbakiak</string>
+
+    <string name="settings_title">Ezarpenak</string>
+    <string name="settings_section_appearance">Itxura</string>
+    <string name="settings_theme_title">Gaia</string>
+    <string name="settings_theme_system">Sistema</string>
+    <string name="settings_theme_light">Argia</string>
+    <string name="settings_theme_dark">Iluna</string>
+    <string name="settings_dynamic_color_title">Kolore dinamikoak</string>
+    <string name="settings_dynamic_color_summary">Erabili horma-paperen koloreak Android 12-n eta berriagoa</string>
+    <string name="settings_language">Hizkuntza</string>
+    <string name="settings_language_system">Sistemaren hizkuntza</string>
+    <string name="language_search_empty">Ez da \"%1$s\" hizkuntzarik aurkitu</string>
+    <string name="settings_section_notifications">Jakinarazpenak</string>
+    <string name="settings_notifications_title">Sarrerako mezuen jakinarazpenak</string>
+    <string name="settings_notifications_summary">Erakutsi jakinarazpenak eta erantzun azkarra SMS berrietarako</string>
+    <string name="settings_notification_channel">Sistemaren jakinarazpenen ezarpenak</string>
+    <string name="settings_notification_channel_summary">Soinua, bibrazioa eta Ez molestatu</string>
+    <string name="settings_section_default_sim">SIM lehenetsia</string>
+    <string name="settings_default_sim_system">Sistema lehenetsia</string>
+    <string name="settings_section_widgets">Hasierako pantaila</string>
+    <string name="settings_add_widget_title">Gehitu widget-a</string>
+    <string name="settings_add_widget_summary">Hasierako pantailako azken elkarrizketak</string>
+    <string name="settings_section_about">Buruz</string>
+    <string name="settings_version">%1$s bertsioa</string>
+    <string name="settings_about_privacy">Mezuak gailu honetan soilik irakurtzen eta gordetzen dira. Aplikazioak ez du ezer bidaltzen sarera.</string>
+
+    <string name="notification_action_reply">Erantzun</string>
+    <string name="notification_action_mark_read">Markatu irakurritako gisa</string>
+    <string name="notification_reply_label">Mezua</string>
+    <string name="notification_you">Zuk</string>
+
+    <string name="widget_title">Mezuak</string>
+    <string name="widget_empty">Oraindik ez dago mezurik</string>
+    <string name="widget_no_permission">Ez dago mezuetarako sarbiderik</string>
+    <string name="widget_no_permission_hint">Ireki aplikazioa eta baimendu sarbidea</string>
+    <string name="widget_description">Hasierako pantailako azken elkarrizketak</string>
+    <string name="shortcut_new_message">Mezu berria</string>
+    <string name="shortcut_archive">Artxiboa</string>
+    <string name="shortcut_chat_long">Txateatu %1$s-rekin</string>
+</resources>

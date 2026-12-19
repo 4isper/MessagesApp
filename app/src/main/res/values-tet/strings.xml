@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Mensajen sira</string>
+
+    <string name="search_label">Ba buka</string>
+    <string name="action_clear_search">Hamoos peskiza</string>
+    <string name="action_close_search">Taka peskiza</string>
+    <string name="action_more">Asaun barak liután</string>
+    <string name="a11y_expanded">Habelar</string>
+    <string name="a11y_collapsed">Monu</string>
+    <string name="a11y_loading_messages">Karregamentu mensajen sira</string>
+    <string name="conversations_empty_title">Seidauk iha mensajen</string>
+    <string name="conversations_empty_subtitle">SMS ne\'ebé tama sei mosu iha ne\'e</string>
+    <string name="conversations_search_empty">La hetan buat ida ba “%1$s”</string>
+    <string name="conversations_load_error">Labele hatama mensajen sira</string>
+    <string name="conversation_unknown">Númeru deskoñesidu</string>
+    <string name="conversation_unread_a11y">La lee: %1$d</string>
+    <string name="conversation_select_prompt">Hili konversa ida</string>
+    <string name="retry">Koko filafali</string>
+
+    <string name="permission_rationale">Atu lee no haruka mensajen sira, permite asesu ba SMS, kontaktu sira, telefone no notifikasaun sira</string>
+    <string name="permission_allow">Permite</string>
+    <string name="permission_open_settings">Loke konfigurasaun sira</string>
+
+    <string name="default_sms_banner_title">La\'ós aplikasaun SMS padraun</string>
+    <string name="default_sms_banner_action">Hatur hanesan padraun</string>
+
+    <string name="chat_back">Kotuk</string>
+    <string name="chat_empty">Seidauk iha mensajen</string>
+    <string name="chat_new_hint">Hakerek mensajen dahuluk</string>
+    <string name="chat_input_placeholder">Mensajen</string>
+    <string name="chat_send">Enviadu</string>
+    <string name="chat_mms_placeholder">Mensajen mídia (MMS)</string>
+    <string name="chat_status_sending">Haruka</string>
+    <string name="chat_status_sent">Manda ona</string>
+    <string name="chat_status_delivered">Enteregada</string>
+    <string name="chat_status_not_delivered">La entrega</string>
+    <string name="chat_status_failed">La haruka</string>
+    <string name="chat_sim_choose_title">Haruka husi</string>
+    <string name="chat_sim_default">SIM padraun</string>
+    <string name="chat_sim_default_with">SIM padraun (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Halo Mensajen sira sai hanesan aplikasaun SMS padraun atu haruka</string>
+    <string name="chat_send_failed_permission">Permite asesu SMS hodi haruka mensajen sira</string>
+    <string name="chat_send_failed_generic">La konsege haruka mensajen</string>
+    <string name="chat_load_error">Labele hatama mensajen sira</string>
+
+    <string name="new_message_title">Mensajen foun</string>
+    <string name="new_message_phone_label">Númeru telefone</string>
+    <string name="new_message_start">Hakerek</string>
+    <string name="cancel">Kansela</string>
+
+    <string name="notification_channel_messages">Mensajen sira</string>
+    <string name="notification_channel_description">SMS ne\'ebé tama</string>
+
+    <string name="date_today">Ohin loron</string>
+    <string name="date_yesterday">Horiseik</string>
+
+    <string name="delete">Apaga</string>
+    <string name="chat_message_menu_copy">Kopia</string>
+    <string name="chat_message_menu_delete">Apaga</string>
+    <string name="chat_delete_message_title">Apaga mensajen?</string>
+    <string name="chat_delete_message_text">Mensajen sei hamoos permanentemente.</string>
+    <string name="chat_delete_failed">Labele hamoos mensajen</string>
+    <string name="chat_copied">Kopia</string>
+    <string name="chat_retry_action">Koko fali haruka</string>
+    <string name="chat_action_call">Konvite</string>
+    <string name="chat_action_contact">Loke kontaktu</string>
+    <string name="chat_action_add_contact">Hatama ba kontaktu sira</string>
+
+    <string name="conversations_menu_delete">Apaga konversa</string>
+    <string name="conversations_delete_title">Apaga konversa?</string>
+    <string name="conversations_delete_text">Mensajen hotu-hotu ho %1$s sei hamoos permanentemente.</string>
+    <string name="conversations_deleted">Konversa ne\'ebé eliminadu</string>
+    <string name="conversations_delete_failed">Labele hamoos konversa</string>
+    <string name="conversations_action_settings">Konfigurasaun sira</string>
+    <string name="conversations_menu_archive">Arkivu</string>
+    <string name="conversations_menu_unarchive">Hasai arkivu</string>
+    <string name="conversations_menu_block">Númeru bloku</string>
+    <string name="conversations_block_title">Númeru bloku?</string>
+    <string name="conversations_block_text">Mensajen husi %1$s sei subar no ita sei la hetan notifikasaun.</string>
+    <string name="conversations_block_confirm">Bloku</string>
+    <string name="conversations_archived">Konversa arkivadu</string>
+    <string name="conversations_blocked">Númeru ne\'ebé blokeadu</string>
+
+    <string name="archive_title">Arkivu</string>
+    <string name="archive_empty_title">Arkivu mamuk</string>
+    <string name="archive_empty_subtitle">Konversa sira ne\'ebé ita-boot arkiva sei mosu iha ne\'e</string>
+    <string name="archive_load_error">Labele hatama arkivu</string>
+
+    <string name="blocked_title">Númeru sira ne\'ebé blokeadu</string>
+    <string name="blocked_empty_title">Laiha númeru sira ne\'ebé blokeadu</string>
+    <string name="blocked_empty_subtitle">Mensajen sira husi númeru sira ne\'ebé blokeadu subar no la fó hatene ba ita-boot</string>
+    <string name="blocked_unblock">Desblokeia</string>
+    <string name="blocked_load_error">Labele karrega númeru sira ne\'ebé blokeadu</string>
+
+    <string name="settings_title">Konfigurasaun sira</string>
+    <string name="settings_section_appearance">Aparese</string>
+    <string name="settings_theme_title">Tema</string>
+    <string name="settings_theme_system">Sistema</string>
+    <string name="settings_theme_light">Ahi</string>
+    <string name="settings_theme_dark">Nakukun</string>
+    <string name="settings_dynamic_color_title">Kór dinámiku sira</string>
+    <string name="settings_dynamic_color_summary">Uza kór sira hosi wallpaper iha Android 12 no foun liu</string>
+    <string name="settings_language">Lingua</string>
+    <string name="settings_language_system">Linguajen sistema nian</string>
+    <string name="language_search_empty">La hetan lian ba “%1$s”</string>
+    <string name="settings_section_notifications">Notifikasaun sira</string>
+    <string name="settings_notifications_title">Notifikasaun mensajen sira ne\'ebé tama</string>
+    <string name="settings_notifications_summary">Hatudu notifikasaun no resposta lalais ba SMS foun</string>
+    <string name="settings_notification_channel">Konfigurasaun notifikasaun sistema nian</string>
+    <string name="settings_notification_channel_summary">Son, vibrasaun no Labele Perturba</string>
+    <string name="settings_section_default_sim">SIM padraun</string>
+    <string name="settings_default_sim_system">Sistema padraun</string>
+    <string name="settings_section_widgets">Ekran inisiál</string>
+    <string name="settings_add_widget_title">Hatama widget</string>
+    <string name="settings_add_widget_summary">Konversa sira foin lalais ne\'e iha ekran inisiál</string>
+    <string name="settings_section_about">Kona-ba</string>
+    <string name="settings_version">Versaun %1$s</string>
+    <string name="settings_about_privacy">Mensajen sira lee no rai de\'it iha dispozitivu ida-ne\'e. Aplikasaun ne\'e la haruka buat ida ba rede.</string>
+
+    <string name="notification_action_reply">Resposta</string>
+    <string name="notification_action_mark_read">Marka hanesan lee</string>
+    <string name="notification_reply_label">Mensajen</string>
+    <string name="notification_you">Ita-boot</string>
+
+    <string name="widget_title">Mensajen sira</string>
+    <string name="widget_empty">Seidauk iha mensajen</string>
+    <string name="widget_no_permission">Laiha asesu ba mensajen sira</string>
+    <string name="widget_no_permission_hint">Loke aplikasaun no permite asesu</string>
+    <string name="widget_description">Konversa sira foin lalais ne\'e iha ekran inisiál</string>
+    <string name="shortcut_new_message">Mensajen foun</string>
+    <string name="shortcut_archive">Arkivu</string>
+    <string name="shortcut_chat_long">Chat ho %1$s</string>
+</resources>

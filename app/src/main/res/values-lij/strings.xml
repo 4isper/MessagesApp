@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Messaggi</string>
+
+    <string name="search_label">Çercâ</string>
+    <string name="action_clear_search">Cancellâ a reçerca</string>
+    <string name="action_close_search">Serrâ a reçerca</string>
+    <string name="action_more">Altre açioin</string>
+    <string name="a11y_expanded">Allargou</string>
+    <string name="a11y_collapsed">Collassou</string>
+    <string name="a11y_loading_messages">Carregamento di messaggi</string>
+    <string name="conversations_empty_title">Ancon nisciun messaggio</string>
+    <string name="conversations_empty_subtitle">I SMS che arrivan comparian chì .</string>
+    <string name="conversations_search_empty">No gh\'é ninte attrovou pe “%1$s”</string>
+    <string name="conversations_load_error">No l\'é stæto poscibile carregâ i messaggi</string>
+    <string name="conversation_unknown">Numero desconosciuo</string>
+    <string name="conversation_unread_a11y">No lezzuo: %1$d</string>
+    <string name="conversation_select_prompt">Seleçionâ unna conversaçion</string>
+    <string name="retry">Provâ torna</string>
+
+    <string name="permission_rationale">Pe leze e mandâ di messaggi, permette l\'accesso à SMS, contatti, telefòno e notificaçioin</string>
+    <string name="permission_allow">Permette</string>
+    <string name="permission_open_settings">Apreuve e impostaçioin</string>
+
+    <string name="default_sms_banner_title">No l\'app SMS predefinia</string>
+    <string name="default_sms_banner_action">Imposta comme predefinio</string>
+
+    <string name="chat_back">Scheña</string>
+    <string name="chat_empty">Ancon nisciun messaggio</string>
+    <string name="chat_new_hint">Scrive o primmo messaggio .</string>
+    <string name="chat_input_placeholder">Messaggio</string>
+    <string name="chat_send">Inviâ</string>
+    <string name="chat_mms_placeholder">Messaggio mediatico (MMS)</string>
+    <string name="chat_status_sending">Invio</string>
+    <string name="chat_status_sent">Inviou</string>
+    <string name="chat_status_delivered">Consegnou</string>
+    <string name="chat_status_not_delivered">No consegnou</string>
+    <string name="chat_status_failed">No spedio</string>
+    <string name="chat_sim_choose_title">Inviâ da</string>
+    <string name="chat_sim_default">SIM predefinio</string>
+    <string name="chat_sim_default_with">SIM predefinio (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Rende i Messaggi l\'app SMS predefinia pe inviâ</string>
+    <string name="chat_send_failed_permission">Permette l\'accesso à SMS pe mandâ di messaggi</string>
+    <string name="chat_send_failed_generic">No l\'é stæto poscibile mandâ o messaggio</string>
+    <string name="chat_load_error">No l\'é stæto poscibile carregâ i messaggi</string>
+
+    <string name="new_message_title">Neuvo messaggio</string>
+    <string name="new_message_phone_label">Numero de telefòno</string>
+    <string name="new_message_start">Scrive</string>
+    <string name="cancel">Scassa</string>
+
+    <string name="notification_channel_messages">Messaggi</string>
+    <string name="notification_channel_description">SMS in arrivo</string>
+
+    <string name="date_today">Ancheu</string>
+    <string name="date_yesterday">Vëi</string>
+
+    <string name="delete">Scassâ</string>
+    <string name="chat_message_menu_copy">Copia</string>
+    <string name="chat_message_menu_delete">Scassâ</string>
+    <string name="chat_delete_message_title">Cancellâ o messaggio?</string>
+    <string name="chat_delete_message_text">O messaggio o saià cancellou pe delongo.</string>
+    <string name="chat_delete_failed">No l\'é stæto poscibile cancellâ o messaggio</string>
+    <string name="chat_copied">Copiou</string>
+    <string name="chat_retry_action">Provâ torna à mandâ</string>
+    <string name="chat_action_call">Ciammâ</string>
+    <string name="chat_action_contact">Contatto averto</string>
+    <string name="chat_action_add_contact">Azzonta a-i contatti</string>
+
+    <string name="conversations_menu_delete">Cancellâ a conversaçion</string>
+    <string name="conversations_delete_title">Cancellâ a conversaçion?</string>
+    <string name="conversations_delete_text">Tutti i messaggi con %1$s saian cancellæ de mainea permanente.</string>
+    <string name="conversations_deleted">Conversaçion cancellâ</string>
+    <string name="conversations_delete_failed">No l\'é stæto poscibile cancellâ a conversaçion</string>
+    <string name="conversations_action_settings">Impostaçioin</string>
+    <string name="conversations_menu_archive">Archiviâ</string>
+    <string name="conversations_menu_unarchive">Desarchiviâ</string>
+    <string name="conversations_menu_block">Numero de blocco</string>
+    <string name="conversations_block_title">Numero de blocco?</string>
+    <string name="conversations_block_text">I messaggi da %1$s saian ascoxi e no reçeiviæ de notificaçioin.</string>
+    <string name="conversations_block_confirm">Blòcco</string>
+    <string name="conversations_archived">A conversaçion archiviâ</string>
+    <string name="conversations_blocked">Numero bloccou</string>
+
+    <string name="archive_title">Archiviâ</string>
+    <string name="archive_empty_title">L\'archivio o l\'é veuo</string>
+    <string name="archive_empty_subtitle">E conversaçioin che archiviæ comparian chì</string>
+    <string name="archive_load_error">No l\'é stæto poscibile carregâ l\'archivio</string>
+
+    <string name="blocked_title">Numeri bloccæ</string>
+    <string name="blocked_empty_title">Nisciun numero bloccou</string>
+    <string name="blocked_empty_subtitle">I messaggi di numeri bloccæ son ascoxi e no ve avvisan</string>
+    <string name="blocked_unblock">Sblocco</string>
+    <string name="blocked_load_error">No l\'é stæto poscibile carregâ i numeri bloccæ</string>
+
+    <string name="settings_title">Impostaçioin</string>
+    <string name="settings_section_appearance">Aspeto</string>
+    <string name="settings_theme_title">Tema</string>
+    <string name="settings_theme_system">Scistemaçion</string>
+    <string name="settings_theme_light">Luxe</string>
+    <string name="settings_theme_dark">Scuo</string>
+    <string name="settings_dynamic_color_title">Coî dinamichi</string>
+    <string name="settings_dynamic_color_summary">Utilizzâ i coî do sfondo in sce Android 12 e ciù neuvi</string>
+    <string name="settings_language">Lengua</string>
+    <string name="settings_language_system">Lenguaggio do scistema</string>
+    <string name="language_search_empty">Nisciuña lengua a l’é stæta attrovâ pe “%1$s”</string>
+    <string name="settings_section_notifications">Notificaçioin</string>
+    <string name="settings_notifications_title">Notificaçioin de messaggi in arrivo</string>
+    <string name="settings_notifications_summary">Mostra e notificaçioin e responde a-a spedia pe-i neuvi SMS</string>
+    <string name="settings_notification_channel">Impostaçioin de notificaçioin do scistema</string>
+    <string name="settings_notification_channel_summary">Son, vibraçion e No desturbâ</string>
+    <string name="settings_section_default_sim">SIM predefinio</string>
+    <string name="settings_default_sim_system">Predefinio do scistema</string>
+    <string name="settings_section_widgets">Schermo prinçipâ</string>
+    <string name="settings_add_widget_title">Azzonta widget</string>
+    <string name="settings_add_widget_summary">Conversaçioin ciù reçente in sciô schermo prinçipâ</string>
+    <string name="settings_section_about">Pöcassæ</string>
+    <string name="settings_version">Verscion %1$s</string>
+    <string name="settings_about_privacy">I messaggi son lezzui e conservæ sôo che in sce sto dispoxitivo. L\'app a no manda ninte a-a ræ.</string>
+
+    <string name="notification_action_reply">Respòsta</string>
+    <string name="notification_action_mark_read">Marca comme lezzuo</string>
+    <string name="notification_reply_label">Messaggio</string>
+    <string name="notification_you">Ti</string>
+
+    <string name="widget_title">Messaggi</string>
+    <string name="widget_empty">Ancon nisciun messaggio</string>
+    <string name="widget_no_permission">Nisciun accesso a-i messaggi</string>
+    <string name="widget_no_permission_hint">Apre l\'app e permette l\'accesso .</string>
+    <string name="widget_description">Conversaçioin ciù reçente in sciô schermo prinçipâ</string>
+    <string name="shortcut_new_message">Neuvo messaggio</string>
+    <string name="shortcut_archive">Archiviâ</string>
+    <string name="shortcut_chat_long">Chattâ co-o %1$s</string>
+</resources>

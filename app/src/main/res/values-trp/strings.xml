@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">koktwma</string>
+
+    <string name="search_label">Naitukdi</string>
+    <string name="action_clear_search">Kwthar naimani</string>
+    <string name="action_close_search">Search khaidi</string>
+    <string name="action_more">Kwbangma samungrok</string>
+    <string name="a11y_expanded">Kwplaisa</string>
+    <string name="a11y_collapsed">Kwmajak</string>
+    <string name="a11y_loading_messages">koktwma load wngwi tongo</string>
+    <string name="conversations_empty_title">Tabuk jorao message kwrwi</string>
+    <string name="conversations_empty_subtitle">SMS phaimani aro nukjaknai</string>
+    <string name="conversations_search_empty">“%1$s” ni bagwi mungsa phano manliya</string>
+    <string name="conversations_load_error">Khorang load khaiwi manliya</string>
+    <string name="conversation_unknown">Sinijakya number</string>
+    <string name="conversation_unread_a11y">Porijakya: %1$d</string>
+    <string name="conversation_select_prompt">kok salainani chongdi</string>
+    <string name="retry">Teisa try khaidi</string>
+
+    <string name="permission_rationale">Khorang porina bagwi tei rohorna bagwi, SMS, kok salaina, phone tei koktwma manna bagwi rw di</string>
+    <string name="permission_allow">Gosimung rwmani</string>
+    <string name="permission_open_settings">Setting khulokdi</string>
+
+    <string name="default_sms_banner_title">SMS app swkangni simi ya</string>
+    <string name="default_sms_banner_action">swkangni hai khe set khai di</string>
+
+    <string name="chat_back">Unklog</string>
+    <string name="chat_empty">Tabuk jorao message kwrwi</string>
+    <string name="chat_new_hint">Puila koktwma swidi</string>
+    <string name="chat_input_placeholder">Koktun</string>
+    <string name="chat_send">Rohordi</string>
+    <string name="chat_mms_placeholder">Khorangni koktwma (MMS)</string>
+    <string name="chat_status_sending">Rohorwi tongo</string>
+    <string name="chat_status_sent">Rohorkha</string>
+    <string name="chat_status_delivered">Yapharjak</string>
+    <string name="chat_status_not_delivered">Tuhorjakya</string>
+    <string name="chat_status_failed">Rohorjakya</string>
+    <string name="chat_sim_choose_title">rohor di</string>
+    <string name="chat_sim_default">swkangni SIM</string>
+    <string name="chat_sim_default_with">swkangni sim (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Khorang rohorna bagwi swkangni SMS app swnamdi</string>
+    <string name="chat_send_failed_permission">SMS rohorna bagwi rwdi</string>
+    <string name="chat_send_failed_generic">Message rohorwi manliya</string>
+    <string name="chat_load_error">Khorang load khaiwi manliya</string>
+
+    <string name="new_message_title">Kwtal koktwma</string>
+    <string name="new_message_phone_label">Phone number</string>
+    <string name="new_message_start">Swidi</string>
+    <string name="cancel">rosai namani</string>
+
+    <string name="notification_channel_messages">koktwma</string>
+    <string name="notification_channel_description">SMS phaimani</string>
+
+    <string name="date_today">Tini</string>
+    <string name="date_yesterday">Miao</string>
+
+    <string name="delete">Hui rwmani</string>
+    <string name="chat_message_menu_copy">Kop khaidi</string>
+    <string name="chat_message_menu_delete">Hui rwmani</string>
+    <string name="chat_delete_message_title">Kokno swkakdi?</string>
+    <string name="chat_delete_message_text">Message no permanently delete khaiwi thangnai.</string>
+    <string name="chat_delete_failed">Message delete khwlaiwi manliya</string>
+    <string name="chat_copied">Copy khaijak</string>
+    <string name="chat_retry_action">Rohorna bagwi try khaidi</string>
+    <string name="chat_action_call">Ringmani</string>
+    <string name="chat_action_contact">Kwthar kwrwng</string>
+    <string name="chat_action_add_contact">Kwthalainairok bai chapdi</string>
+
+    <string name="conversations_menu_delete">kok salaimani delete</string>
+    <string name="conversations_delete_title">Kwthar kok salaimani?</string>
+    <string name="conversations_delete_text">%1$s tongnai joto message no rwjaknai.</string>
+    <string name="conversations_deleted">kok salaimani delete wngkha</string>
+    <string name="conversations_delete_failed">kok salaimani delete khwlaiwi manliya</string>
+    <string name="conversations_action_settings">Setting</string>
+    <string name="conversations_menu_archive">Archive</string>
+    <string name="conversations_menu_unarchive">Archive khwlai ya</string>
+    <string name="conversations_menu_block">Block ni nombor</string>
+    <string name="conversations_block_title">Block ni nombor?</string>
+    <string name="conversations_block_text">%1$s ni message hidden khaijak nai tei Notification man glak.</string>
+    <string name="conversations_block_confirm">Kasumani</string>
+    <string name="conversations_archived">kok salaimani archive wngkha</string>
+    <string name="conversations_blocked">Nomber block khaijak</string>
+
+    <string name="archive_title">Archive</string>
+    <string name="archive_empty_title">Archive kwrwi</string>
+    <string name="archive_empty_subtitle">Nwng archive khaimani kok salaimungrok aro nukjaknai</string>
+    <string name="archive_load_error">Archive load khaiwi manliya</string>
+
+    <string name="blocked_title">Block khaijak nombor</string>
+    <string name="blocked_empty_title">Block khaijak number kwrwi</string>
+    <string name="blocked_empty_subtitle">Block khaijak number ni message hidden khaijak tei nono kok sanani nangya</string>
+    <string name="blocked_unblock">Blok khai di</string>
+    <string name="blocked_load_error">Block khaijak nombor load khaiwi manliya</string>
+
+    <string name="settings_title">Setting</string>
+    <string name="settings_section_appearance">Nukjakmani</string>
+    <string name="settings_theme_title">Theme</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Pohor</string>
+    <string name="settings_theme_dark">Andar</string>
+    <string name="settings_dynamic_color_title">Kwplaisa rang</string>
+    <string name="settings_dynamic_color_summary">Android 12 tei kwtal ni rang no swnamdi</string>
+    <string name="settings_language">Kok</string>
+    <string name="settings_language_system">Sistem ni kok</string>
+    <string name="language_search_empty">“%1$s” ni bagwi kokthai kwrwi</string>
+    <string name="settings_section_notifications">Koktwmarok</string>
+    <string name="settings_notifications_title">Phaimani koktwma koktwma</string>
+    <string name="settings_notifications_summary">SMS kwtalni bagwi koktwma phunukdi tei dakti answer rwdi</string>
+    <string name="settings_notification_channel">Sistim koktwma swnammani</string>
+    <string name="settings_notification_channel_summary">Khorang, chirikhogwi tongmani tei Ta khamdi</string>
+    <string name="settings_section_default_sim">swkangni SIM</string>
+    <string name="settings_default_sim_system">Sistim swkangni simi</string>
+    <string name="settings_section_widgets">Nogo skrin</string>
+    <string name="settings_add_widget_title">Widget tubudi</string>
+    <string name="settings_add_widget_summary">Nokni screen o kwtal kok salaimung</string>
+    <string name="settings_section_about">No twiwi</string>
+    <string name="settings_version">Kwtal %1$s</string>
+    <string name="settings_about_privacy">Message rok no poriwi tei rwwi mano o device o simi. App ni network o mungsa phano rohorjakya.</string>
+
+    <string name="notification_action_reply">Kok kiphilmung</string>
+    <string name="notification_action_mark_read">Porijakma hai khe mark</string>
+    <string name="notification_reply_label">Koktun</string>
+    <string name="notification_you">Nwng</string>
+
+    <string name="widget_title">koktwma</string>
+    <string name="widget_empty">Tabuk jorao message kwrwi</string>
+    <string name="widget_no_permission">Message manna bagwi wngya</string>
+    <string name="widget_no_permission_hint">App no ​​khulokdi tei thwngna bagwi rwdi</string>
+    <string name="widget_description">Nokni screen o kwtal kok salaimung</string>
+    <string name="shortcut_new_message">Kwtal koktwma</string>
+    <string name="shortcut_archive">Archive</string>
+    <string name="shortcut_chat_long">%1$s bai kok salaidi</string>
+</resources>

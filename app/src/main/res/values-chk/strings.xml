@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Ekkewe porous</string>
+
+    <string name="search_label">Kutta</string>
+    <string name="action_clear_search">Kopwe affata ewe kutta</string>
+    <string name="action_close_search">Kopwe kutta</string>
+    <string name="action_more">Pwal ekkoch foffor</string>
+    <string name="a11y_expanded">A watteta</string>
+    <string name="a11y_collapsed">Kolap</string>
+    <string name="a11y_loading_messages">Load ekkewe porous</string>
+    <string name="conversations_empty_title">Ese wor poraus iei</string>
+    <string name="conversations_empty_subtitle">Ekkewe SMS mi feito repwe pwa ikei .</string>
+    <string name="conversations_search_empty">Ese wor met a kuna ren “%1$s”</string>
+    <string name="conversations_load_error">Ese tongeni load ekkewe porous</string>
+    <string name="conversation_unknown">Nampa ese fat .</string>
+    <string name="conversation_unread_a11y">Ese anneani: %1$d</string>
+    <string name="conversation_select_prompt">Fili eú pwóróusfengen .</string>
+    <string name="retry">Sotun sefan</string>
+
+    <string name="permission_rationale">Ren om kopwe anneani me tinato porous, mut ngeni an epwe tongeni angei SMS, chon kokori, fon me esinesin .</string>
+    <string name="permission_allow">Mwut ngeni</string>
+    <string name="permission_open_settings">Kopwe suki ekkewe setin</string>
+
+    <string name="default_sms_banner_title">Esap ewe appin SMS mi fis .</string>
+    <string name="default_sms_banner_action">Seti usun chok .</string>
+
+    <string name="chat_back">Mwirin</string>
+    <string name="chat_empty">Ese wor poraus iei</string>
+    <string name="chat_new_hint">Makkei ewe aewin porous .</string>
+    <string name="chat_input_placeholder">Emwirimwir</string>
+    <string name="chat_send">Tiini</string>
+    <string name="chat_mms_placeholder">Pworaus seni minen älillis (MMS)</string>
+    <string name="chat_status_sending">A tinato</string>
+    <string name="chat_status_sent">Tiini</string>
+    <string name="chat_status_delivered">Atoura</string>
+    <string name="chat_status_not_delivered">Ese kawor</string>
+    <string name="chat_status_failed">Ese titito</string>
+    <string name="chat_sim_choose_title">Tinato seni</string>
+    <string name="chat_sim_default">SIM mi nomw</string>
+    <string name="chat_sim_default_with">SIM mi akkomw (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Kopwe fori pwe ekkewe poraus repwe ewe appin SMS mi akkomw kopwe tinalo .</string>
+    <string name="chat_send_failed_permission">Mut ngeni SMS an epwe tongeni tinato porous .</string>
+    <string name="chat_send_failed_generic">Ese tongeni tinato ewe porous .</string>
+    <string name="chat_load_error">Ese tongeni load ekkewe porous</string>
+
+    <string name="new_message_title">Pworaus mi fö</string>
+    <string name="new_message_phone_label">Nampaan fon</string>
+    <string name="new_message_start">Makkei</string>
+    <string name="cancel">Eukano</string>
+
+    <string name="notification_channel_messages">Ekkewe porous</string>
+    <string name="notification_channel_description">SMS mi tonong</string>
+
+    <string name="date_today">Ikenai</string>
+    <string name="date_yesterday">Naneu</string>
+
+    <string name="delete">Tonu</string>
+    <string name="chat_message_menu_copy">Kopwe</string>
+    <string name="chat_message_menu_delete">Tonu</string>
+    <string name="chat_delete_message_title">Kopwe angei ewe poraus?</string>
+    <string name="chat_delete_message_text">Ewe poraus epwe fis tori feilfeilo chok.</string>
+    <string name="chat_delete_failed">Ese tongeni amoielo ewe poraus .</string>
+    <string name="chat_copied">Kopwe kopwe</string>
+    <string name="chat_retry_action">Sotun tinato sefani</string>
+    <string name="chat_action_call">Koori</string>
+    <string name="chat_action_contact">Kopwe kon ngeni .</string>
+    <string name="chat_action_add_contact">Apacha ngeni ekkewe kontak .</string>
+
+    <string name="conversations_menu_delete">Kopwe amoielo porausfengen</string>
+    <string name="conversations_delete_title">Kopwe fori ewe porausfengen?</string>
+    <string name="conversations_delete_text">Meinisin ekkewe porous mei wor %1$s repwene katonong feinfeino chok.</string>
+    <string name="conversations_deleted">Pworausfengen a fen katowu</string>
+    <string name="conversations_delete_failed">Ese tongeni amoielo ewe porausfengen .</string>
+    <string name="conversations_action_settings">Setin</string>
+    <string name="conversations_menu_archive">Nenien isois</string>
+    <string name="conversations_menu_unarchive">Esapw amasoua</string>
+    <string name="conversations_menu_block">Nampaan blok</string>
+    <string name="conversations_block_title">Blok nampa?</string>
+    <string name="conversations_block_text">Ekkewe porous seni %1$s repwe monota me kosapw angei esinesin.</string>
+    <string name="conversations_block_confirm">Eppet</string>
+    <string name="conversations_archived">Pworausfengen a fen archive</string>
+    <string name="conversations_blocked">Nampa a blok</string>
+
+    <string name="archive_title">Nenien isois</string>
+    <string name="archive_empty_title">Archive ese wor pisekin .</string>
+    <string name="archive_empty_subtitle">Ekkewe poraus ka archive repwe pwa ikei .</string>
+    <string name="archive_load_error">Ese tongeni load ewe archive</string>
+
+    <string name="blocked_title">Ekkewe nampa mi blok</string>
+    <string name="blocked_empty_title">Ese wor nampa mi blok .</string>
+    <string name="blocked_empty_subtitle">Ekkewe porous seni ekkewe nampa mi block ra monota me rese esinesin ngonuk .</string>
+    <string name="blocked_unblock">Kopwe suki</string>
+    <string name="blocked_load_error">Ese tongeni load ekkewe nampa mi block .</string>
+
+    <string name="settings_title">Setin</string>
+    <string name="settings_section_appearance">Foutan</string>
+    <string name="settings_theme_title">Itenapan</string>
+    <string name="settings_theme_system">Urenapan angang</string>
+    <string name="settings_theme_light">Saram</string>
+    <string name="settings_theme_dark">Kiroch</string>
+    <string name="settings_dynamic_color_title">Ekkewe köl mi manaman</string>
+    <string name="settings_dynamic_color_summary">Kopwe aea ekkewe minen alillis won Android 12 me minefo .</string>
+    <string name="settings_language">Fosun ekis</string>
+    <string name="settings_language_system">Fosun system</string>
+    <string name="language_search_empty">Ese wor fos ra kuna ren “%1$s” .</string>
+    <string name="settings_section_notifications">Ekkewe esinesin</string>
+    <string name="settings_notifications_title">Ekkewe esinesin usun porous mi feito</string>
+    <string name="settings_notifications_summary">Pwarata ekkewe esinesin me mwitir ponuweni ekkewe minefoon SMS .</string>
+    <string name="settings_notification_channel">Ekkewe kokkotun esinesin non ewe system</string>
+    <string name="settings_notification_channel_summary">Sousou, ngingi me Kosapw Aosukosuka .</string>
+    <string name="settings_section_default_sim">SIM mi nomw</string>
+    <string name="settings_default_sim_system">Sistem a fis</string>
+    <string name="settings_section_widgets">Skrin imw</string>
+    <string name="settings_add_widget_title">Apacha ngeni ewe widget</string>
+    <string name="settings_add_widget_summary">Ekkewe poraus mi keran fis won ewe leenien afalafal .</string>
+    <string name="settings_section_about">Porousan</string>
+    <string name="settings_version">Ewe kinikin %1$s</string>
+    <string name="settings_about_privacy">Ekkewe poraus ra anneani me isoni chok won ei pisek. Ewe app ese tinalo och mettoch ngeni ewe netip.</string>
+
+    <string name="notification_action_reply">Ásini</string>
+    <string name="notification_action_mark_read">Mark pwe a fen alleani .</string>
+    <string name="notification_reply_label">Emwirimwir</string>
+    <string name="notification_you">En</string>
+
+    <string name="widget_title">Ekkewe porous</string>
+    <string name="widget_empty">Ese wor poraus iei</string>
+    <string name="widget_no_permission">Ese wor tufichin angei ekkewe poraus .</string>
+    <string name="widget_no_permission_hint">Kopwe suuki ewe app me mut ngeni an epwe tonong .</string>
+    <string name="widget_description">Ekkewe poraus mi keran fis won ewe leenien afalafal .</string>
+    <string name="shortcut_new_message">Pworaus mi fö</string>
+    <string name="shortcut_archive">Nenien isois</string>
+    <string name="shortcut_chat_long">Chat ren %1$s .</string>
+</resources>

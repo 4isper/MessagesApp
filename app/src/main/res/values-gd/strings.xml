@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Teachdaireachdan</string>
+
+    <string name="search_label">Rannsaich</string>
+    <string name="action_clear_search">Glan lorg</string>
+    <string name="action_close_search">Dùin an lorg</string>
+    <string name="action_more">Tuilleadh ghnìomhan</string>
+    <string name="a11y_expanded">Leudaichte</string>
+    <string name="a11y_collapsed">Thuit</string>
+    <string name="a11y_loading_messages">A \'luchdachadh teachdaireachdan</string>
+    <string name="conversations_empty_title">Chan eil teachdaireachdan ann fhathast</string>
+    <string name="conversations_empty_subtitle">Nochdaidh SMS a tha a’ tighinn a-steach an seo</string>
+    <string name="conversations_search_empty">Cha deach dad a lorg airson \"%1$s\"</string>
+    <string name="conversations_load_error">Cha b\' urrainn dhuinn teachdaireachdan a luchdachadh</string>
+    <string name="conversation_unknown">Àireamh neo-aithnichte</string>
+    <string name="conversation_unread_a11y">Gun leughadh: %1$d</string>
+    <string name="conversation_select_prompt">Tagh còmhradh</string>
+    <string name="retry">Feuch a-rithist</string>
+
+    <string name="permission_rationale">Gus teachdaireachdan a leughadh agus a chuir, thoir cothrom air SMS, fiosan, fòn agus fiosan</string>
+    <string name="permission_allow">Leig</string>
+    <string name="permission_open_settings">Fosgail roghainnean</string>
+
+    <string name="default_sms_banner_title">Chan e an aplacaid SMS àbhaisteach</string>
+    <string name="default_sms_banner_action">Suidhich mar bhunait</string>
+
+    <string name="chat_back">Air ais</string>
+    <string name="chat_empty">Chan eil teachdaireachdan ann fhathast</string>
+    <string name="chat_new_hint">Sgrìobh a’ chiad teachdaireachd</string>
+    <string name="chat_input_placeholder">Teachdaireachd</string>
+    <string name="chat_send">Seol</string>
+    <string name="chat_mms_placeholder">Teachdaireachd mheadhanan (MMS)</string>
+    <string name="chat_status_sending">A\' cur</string>
+    <string name="chat_status_sent">Chuireadh</string>
+    <string name="chat_status_delivered">Air a lìbhrigeadh</string>
+    <string name="chat_status_not_delivered">Gun lìbhrigeadh</string>
+    <string name="chat_status_failed">Gun a chuir</string>
+    <string name="chat_sim_choose_title">Seol bho</string>
+    <string name="chat_sim_default">SIM bunaiteach</string>
+    <string name="chat_sim_default_with">SIM bunaiteach (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Dèan Teachdaireachdan mar an aplacaid SMS bunaiteach airson a chuir</string>
+    <string name="chat_send_failed_permission">Leig le inntrigeadh SMS teachdaireachdan a chuir</string>
+    <string name="chat_send_failed_generic">Cha b\' urrainn dhuinn am brath a chur</string>
+    <string name="chat_load_error">Cha b\' urrainn dhuinn teachdaireachdan a luchdachadh</string>
+
+    <string name="new_message_title">Teachdaireachd ùr</string>
+    <string name="new_message_phone_label">Àireamh fòn</string>
+    <string name="new_message_start">Sgrìobh</string>
+    <string name="cancel">Sguir dheth</string>
+
+    <string name="notification_channel_messages">Teachdaireachdan</string>
+    <string name="notification_channel_description">SMS a’ tighinn a-steach</string>
+
+    <string name="date_today">An-diugh</string>
+    <string name="date_yesterday">An-dè</string>
+
+    <string name="delete">Sguab às</string>
+    <string name="chat_message_menu_copy">Dèan lethbhreac</string>
+    <string name="chat_message_menu_delete">Sguab às</string>
+    <string name="chat_delete_message_title">Sguab às an teachdaireachd?</string>
+    <string name="chat_delete_message_text">Thèid an teachdaireachd a sguabadh às gu buan.</string>
+    <string name="chat_delete_failed">Cha b\' urrainn dhuinn an teachdaireachd a sguabadh às</string>
+    <string name="chat_copied">Rinn lethbhreac</string>
+    <string name="chat_retry_action">Feuch ri cur a-rithist</string>
+    <string name="chat_action_call">Call</string>
+    <string name="chat_action_contact">Cuir fios gu fosgailte</string>
+    <string name="chat_action_add_contact">Cuir ri caraidean</string>
+
+    <string name="conversations_menu_delete">Sguab às an còmhradh</string>
+    <string name="conversations_delete_title">Sguab às an còmhradh?</string>
+    <string name="conversations_delete_text">Thèid a h-uile brath le %1$s a sguabadh às gu buan.</string>
+    <string name="conversations_deleted">Còmhradh air a sguabadh às</string>
+    <string name="conversations_delete_failed">Cha b\' urrainn dhuinn an còmhradh a sguabadh às</string>
+    <string name="conversations_action_settings">Suidhichidhean</string>
+    <string name="conversations_menu_archive">Tasglann</string>
+    <string name="conversations_menu_unarchive">Unarchive</string>
+    <string name="conversations_menu_block">Block àireamh</string>
+    <string name="conversations_block_title">Cuir bacadh air àireamh?</string>
+    <string name="conversations_block_text">Bidh brathan o %1$s am falach is chan fhaigh thu brathan.</string>
+    <string name="conversations_block_confirm">Bloc</string>
+    <string name="conversations_archived">Còmhradh air a thasgadh</string>
+    <string name="conversations_blocked">Àireamh air a bhacadh</string>
+
+    <string name="archive_title">Tasglann</string>
+    <string name="archive_empty_title">Tha an tasglann falamh</string>
+    <string name="archive_empty_subtitle">Nochdaidh còmhraidhean a tha thu a’ tasgadh an seo</string>
+    <string name="archive_load_error">Cha b\' urrainn dhuinn an tasglann a luchdadh</string>
+
+    <string name="blocked_title">Àireamhan air am bacadh</string>
+    <string name="blocked_empty_title">Gun àireamhan dùinte</string>
+    <string name="blocked_empty_subtitle">Tha teachdaireachdan bho àireamhan dùinte falaichte agus cha chuir iad fios thugad</string>
+    <string name="blocked_unblock">Neo-bhacadh</string>
+    <string name="blocked_load_error">Cha b\' urrainn dhuinn àireamhan dùinte a luchdachadh</string>
+
+    <string name="settings_title">Suidhichidhean</string>
+    <string name="settings_section_appearance">Coltas</string>
+    <string name="settings_theme_title">Cuspair</string>
+    <string name="settings_theme_system">Siostam</string>
+    <string name="settings_theme_light">Solas</string>
+    <string name="settings_theme_dark">Dorch</string>
+    <string name="settings_dynamic_color_title">Dathan fiùghantach</string>
+    <string name="settings_dynamic_color_summary">Cleachd na dathan pàipear-balla air Android 12 agus nas ùire</string>
+    <string name="settings_language">Cànain</string>
+    <string name="settings_language_system">Cànan siostam</string>
+    <string name="language_search_empty">Cha deach cànan a lorg airson \"%1$s\"</string>
+    <string name="settings_section_notifications">Brathan</string>
+    <string name="settings_notifications_title">Brathan teachdaireachd a’ tighinn a-steach</string>
+    <string name="settings_notifications_summary">Seall fiosan agus freagairt sgiobalta airson SMS ùr</string>
+    <string name="settings_notification_channel">Roghainnean fios siostam</string>
+    <string name="settings_notification_channel_summary">Fuaim, crith agus Na cuir dragh air</string>
+    <string name="settings_section_default_sim">SIM bunaiteach</string>
+    <string name="settings_default_sim_system">Ro-shealladh siostam</string>
+    <string name="settings_section_widgets">Sgrion dachaigh</string>
+    <string name="settings_add_widget_title">Cuir widget ris</string>
+    <string name="settings_add_widget_summary">Còmhraidhean o chionn ghoirid air an sgrìn dachaigh</string>
+    <string name="settings_section_about">Mu dheidhinn</string>
+    <string name="settings_version">Tionndadh %1$s</string>
+    <string name="settings_about_privacy">Tha teachdaireachdan air an leughadh agus air an stòradh air an inneal seo a-mhàin. Cha bhith an aplacaid a’ cur dad chun lìonra.</string>
+
+    <string name="notification_action_reply">Freagairt</string>
+    <string name="notification_action_mark_read">Comharraich mar a chaidh a leughadh</string>
+    <string name="notification_reply_label">Teachdaireachd</string>
+    <string name="notification_you">Tha thu</string>
+
+    <string name="widget_title">Teachdaireachdan</string>
+    <string name="widget_empty">Chan eil teachdaireachdan ann fhathast</string>
+    <string name="widget_no_permission">Chan eil cothrom air teachdaireachdan</string>
+    <string name="widget_no_permission_hint">Fosgail an aplacaid agus leig le ruigsinneachd</string>
+    <string name="widget_description">Còmhraidhean o chionn ghoirid air an sgrìn dachaigh</string>
+    <string name="shortcut_new_message">Teachdaireachd ùr</string>
+    <string name="shortcut_archive">Tasglann</string>
+    <string name="shortcut_chat_long">Bruidhinn ri %1$s</string>
+</resources>

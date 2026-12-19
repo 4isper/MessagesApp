@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Mahungu</string>
+
+    <string name="search_label">Secha</string>
+    <string name="action_clear_search">Ku lavisisa loku nga erivaleni</string>
+    <string name="action_close_search">Pfala ku lavisisa</string>
+    <string name="action_more">Swiendlo swo tala</string>
+    <string name="a11y_expanded">Ku andlariwile</string>
+    <string name="a11y_collapsed">Ku wile</string>
+    <string name="a11y_loading_messages">Ku layicha marungula</string>
+    <string name="conversations_empty_title">Ku hava marungula ku fikela sweswi</string>
+    <string name="conversations_empty_subtitle">SMS leyi nghenaka yi ta humelela laha</string>
+    <string name="conversations_search_empty">A ku kumeki nchumu eka “%1$s” .</string>
+    <string name="conversations_load_error">A swi swi kotanga ku layicha marungula</string>
+    <string name="conversation_unknown">Nomboro leyi nga tiviwiki</string>
+    <string name="conversation_unread_a11y">A swi hlayiwanga: %1$d</string>
+    <string name="conversation_select_prompt">Hlawula bulo</string>
+    <string name="retry">Ringeta nakambe</string>
+
+    <string name="permission_rationale">Ku hlaya na ku rhumela marungula, pfumelela ku nghena eka SMS, vuhlanganisi, riqingho na switiviso</string>
+    <string name="permission_allow">Pfumelela</string>
+    <string name="permission_open_settings">Pfula swiyimiso</string>
+
+    <string name="default_sms_banner_title">A hi app ya SMS ya ntolovelo</string>
+    <string name="default_sms_banner_action">Seta tanihi default</string>
+
+    <string name="chat_back">Tlhelela</string>
+    <string name="chat_empty">Ku hava marungula ku fikela sweswi</string>
+    <string name="chat_new_hint">Tsala rungula ro sungula</string>
+    <string name="chat_input_placeholder">Hungu</string>
+    <string name="chat_send">Rhumela</string>
+    <string name="chat_mms_placeholder">Rungula ra vuhangalasi bya mahungu (MMS) .</string>
+    <string name="chat_status_sending">Ku rhumela</string>
+    <string name="chat_status_sent">Rhumerile</string>
+    <string name="chat_status_delivered">Yisiwile</string>
+    <string name="chat_status_not_delivered">A swi rhumeriwanga</string>
+    <string name="chat_status_failed">A swi rhumeriwi</string>
+    <string name="chat_sim_choose_title">Rhumela ku suka eka</string>
+    <string name="chat_sim_default">SIM ya ntolovelo</string>
+    <string name="chat_sim_default_with">SIM ya ntolovelo (%1$s) .</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Endla leswaku Mahungu yi va app ya SMS ya ntolovelo yo rhumela</string>
+    <string name="chat_send_failed_permission">Pfumelela ku nghena ka SMS ku rhumela marungula</string>
+    <string name="chat_send_failed_generic">A nga swi kotanga ku rhumela rungula</string>
+    <string name="chat_load_error">A swi swi kotanga ku layicha marungula</string>
+
+    <string name="new_message_title">Rungula lerintshwa</string>
+    <string name="new_message_phone_label">Nomboro ya riqingho</string>
+    <string name="new_message_start">Tsala</string>
+    <string name="cancel">Khansela</string>
+
+    <string name="notification_channel_messages">Mahungu</string>
+    <string name="notification_channel_description">SMS leyi nghenaka</string>
+
+    <string name="date_today">Namuntlha</string>
+    <string name="date_yesterday">Tolo</string>
+
+    <string name="delete">Sula</string>
+    <string name="chat_message_menu_copy">Kopa</string>
+    <string name="chat_message_menu_delete">Sula</string>
+    <string name="chat_delete_message_title">Ku susa rungula?</string>
+    <string name="chat_delete_message_text">Rungula ri ta susiwa hi laha ku nga heriki.</string>
+    <string name="chat_delete_failed">A swi swi kotanga ku susa rungula</string>
+    <string name="chat_copied">Ku kopiwile</string>
+    <string name="chat_retry_action">Ringeta nakambe ku rhumela</string>
+    <string name="chat_action_call">Vitana</string>
+    <string name="chat_action_contact">Vulavula na vuxaka</string>
+    <string name="chat_action_add_contact">Engetelani eka swihlanganisi</string>
+
+    <string name="conversations_menu_delete">Susa bulo</string>
+    <string name="conversations_delete_title">Ku susa bulo?</string>
+    <string name="conversations_delete_text">Mahungu hinkwawo lama nga na %1$s ya ta susiwa hi laha ku nga heriki.</string>
+    <string name="conversations_deleted">Bulo ri susiwile</string>
+    <string name="conversations_delete_failed">A swi swi kotanga ku susa bulo</string>
+    <string name="conversations_action_settings">Switirhisiwa</string>
+    <string name="conversations_menu_archive">Hlayisa</string>
+    <string name="conversations_menu_unarchive">Unarchive</string>
+    <string name="conversations_menu_block">Nomboro ya xibokisana</string>
+    <string name="conversations_block_title">Nomboro ya xibokisana?</string>
+    <string name="conversations_block_text">Mahungu lama humaka eka %1$s ma ta fihliwa naswona a wu nge kumi switiviso.</string>
+    <string name="conversations_block_confirm">Siva</string>
+    <string name="conversations_archived">Bulo ri hlayisiwile</string>
+    <string name="conversations_blocked">Nomboro yi pfaleriwile</string>
+
+    <string name="archive_title">Hlayisa</string>
+    <string name="archive_empty_title">Archive a yi na nchumu</string>
+    <string name="archive_empty_subtitle">Mabulo lawa u ma hlayisaka ma ta humelela laha</string>
+    <string name="archive_load_error">A swi swi kotanga ku layicha archive</string>
+
+    <string name="blocked_title">Tinhlayo leti pfaleriweke</string>
+    <string name="blocked_empty_title">Ku hava tinomboro leti pfaleriweke</string>
+    <string name="blocked_empty_subtitle">Mahungu lama humaka eka tinomboro leti pfaleriweke ma fihliwile naswona a ma ku tivisi</string>
+    <string name="blocked_unblock">Ku pfula xisirhelelo</string>
+    <string name="blocked_load_error">A swi swi kotanga ku layicha tinomboro leti pfaleriweke</string>
+
+    <string name="settings_title">Switirhisiwa</string>
+    <string name="settings_section_appearance">Xivumbeko</string>
+    <string name="settings_theme_title">Mombo</string>
+    <string name="settings_theme_system">Sisitimi</string>
+    <string name="settings_theme_light">Rivoni</string>
+    <string name="settings_theme_dark">Xinyama</string>
+    <string name="settings_dynamic_color_title">Mihlovo leyi cinca-cincaka</string>
+    <string name="settings_dynamic_color_summary">Tirhisa mihlovo ya wallpaper eka Android 12 na leyintshwa</string>
+    <string name="settings_language">Ririmi</string>
+    <string name="settings_language_system">Ririmi ra sisiteme</string>
+    <string name="language_search_empty">Ku hava tindzimi leti kumiweke ta “%1$s” .</string>
+    <string name="settings_section_notifications">Switiviso</string>
+    <string name="settings_notifications_title">Switiviso swa marungula lama nghenaka</string>
+    <string name="settings_notifications_summary">Kombisa switiviso na nhlamulo ya xihatla ya SMS leyintshwa</string>
+    <string name="settings_notification_channel">Switirhisiwa swa xitiviso xa sisiteme</string>
+    <string name="settings_notification_channel_summary">Mpfumawulo, ku rhurhumela na U nga kavanyeti</string>
+    <string name="settings_section_default_sim">SIM ya ntolovelo</string>
+    <string name="settings_default_sim_system">Xiyimiso xa sisiteme</string>
+    <string name="settings_section_widgets">Xikirini xa le kaya</string>
+    <string name="settings_add_widget_title">Engetelani xitirhisiwa xo tirhisa</string>
+    <string name="settings_add_widget_summary">Mabulo ya sweswinyana eka xikirini xa le kaya</string>
+    <string name="settings_section_about">Hi</string>
+    <string name="settings_version">Vuhundzuluxeri bya %1$s</string>
+    <string name="settings_about_privacy">Mahungu ya hlayiwa ni ku hlayisiwa ntsena eka xitirhisiwa lexi. App leyi a yi rhumeli nchumu eka network.</string>
+
+    <string name="notification_action_reply">Hlamula</string>
+    <string name="notification_action_mark_read">Maka tani hi leswi hlayiweke</string>
+    <string name="notification_reply_label">Hungu</string>
+    <string name="notification_you">Wena</string>
+
+    <string name="widget_title">Mahungu</string>
+    <string name="widget_empty">Ku hava marungula ku fikela sweswi</string>
+    <string name="widget_no_permission">Ku hava mfikelelo eka marungula</string>
+    <string name="widget_no_permission_hint">Pfula app ivi u pfumelela ku nghena</string>
+    <string name="widget_description">Mabulo ya sweswinyana eka xikirini xa le kaya</string>
+    <string name="shortcut_new_message">Rungula lerintshwa</string>
+    <string name="shortcut_archive">Hlayisa</string>
+    <string name="shortcut_chat_long">Ku burisana na %1$s</string>
+</resources>

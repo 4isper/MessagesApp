@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Izen</string>
+
+    <string name="search_label">Anadi</string>
+    <string name="action_clear_search">Sfeḍ anadi</string>
+    <string name="action_close_search">Ɣelq anadi</string>
+    <string name="action_more">Ugar n tigawin</string>
+    <string name="a11y_expanded">Yettwasnerna</string>
+    <string name="a11y_collapsed">Yeɣli</string>
+    <string name="a11y_loading_messages">Asekcem n yizen</string>
+    <string name="conversations_empty_title">Mazal ulac izen</string>
+    <string name="conversations_empty_subtitle">SMS ara d-ikecmen ad d-yeffeɣ dagi</string>
+    <string name="conversations_search_empty">Ulac acemma i d-yettwafkan i “%1$s”</string>
+    <string name="conversations_load_error">Ur yezmir ara ad icarreg iznan</string>
+    <string name="conversation_unknown">Uṭun ur yettwassen ara</string>
+    <string name="conversation_unread_a11y">Ur yettwaɣri ara: %1$d</string>
+    <string name="conversation_select_prompt">Fren amsawal</string>
+    <string name="retry">Ɛreḍ tikkelt nniḍen</string>
+
+    <string name="permission_rationale">Iwakken ad teɣreḍ u ad tessiwḍeḍ izen, ǧǧ anekcum ɣer SMS, imeslayen, tilifun d yisalan</string>
+    <string name="permission_allow">Ǧǧet</string>
+    <string name="permission_open_settings">Ldi islugnan</string>
+
+    <string name="default_sms_banner_title">Mačči d asnas n SMS amenzu</string>
+    <string name="default_sms_banner_action">Segzi-d d amsawal</string>
+
+    <string name="chat_back">Ɣer deffir</string>
+    <string name="chat_empty">Mazal ulac izen</string>
+    <string name="chat_new_hint">Aru izen amezwaru .</string>
+    <string name="chat_input_placeholder">Awal</string>
+    <string name="chat_send">Ceggeɛ</string>
+    <string name="chat_mms_placeholder">Izen n usmel (MMS)</string>
+    <string name="chat_status_sending">Aceggeɛ</string>
+    <string name="chat_status_sent">Ceggeε</string>
+    <string name="chat_status_delivered">Yezuzer</string>
+    <string name="chat_status_not_delivered">Ur yettwaselkem ara</string>
+    <string name="chat_status_failed">Ur yettwazen ara</string>
+    <string name="chat_sim_choose_title">Azen seg</string>
+    <string name="chat_sim_default">SIM amenzu</string>
+    <string name="chat_sim_default_with">SIM amsawal (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Err izen d asnas n SMS n usiweḍ</string>
+    <string name="chat_send_failed_permission">Eǧǧ anekcum n SMS i uceggeɛ n yizen</string>
+    <string name="chat_send_failed_generic">Ur yezmir ara ad yazen izen</string>
+    <string name="chat_load_error">Ur yezmir ara ad icarreg iznan</string>
+
+    <string name="new_message_title">Izen amaynut</string>
+    <string name="new_message_phone_label">Uṭun n tilifun</string>
+    <string name="new_message_start">Aru</string>
+    <string name="cancel">yekkes</string>
+
+    <string name="notification_channel_messages">Izen</string>
+    <string name="notification_channel_description">SMS i d-ikeččmen</string>
+
+    <string name="date_today">Assa</string>
+    <string name="date_yesterday">Iḍelli</string>
+
+    <string name="delete">Ssukkes</string>
+    <string name="chat_message_menu_copy">Snulfu</string>
+    <string name="chat_message_menu_delete">Ssukkes</string>
+    <string name="chat_delete_message_title">Kkes izen?</string>
+    <string name="chat_delete_message_text">Izen-nni ad yettwakkes i lebda.</string>
+    <string name="chat_delete_failed">Ur yezmir ara ad yekkes izen</string>
+    <string name="chat_copied">Yettwasekles</string>
+    <string name="chat_retry_action">Ɛreḍ aɛiwed n uceggeɛ</string>
+    <string name="chat_action_call">Tiɣri</string>
+    <string name="chat_action_contact">Ldi assaɣ</string>
+    <string name="chat_action_add_contact">Rnu ɣer ineḍruyen</string>
+
+    <string name="conversations_menu_delete">Kkes ameslay</string>
+    <string name="conversations_delete_title">Kkes ameslay?</string>
+    <string name="conversations_delete_text">Akk iznan s %1$s ad ttwakksen i lebda.</string>
+    <string name="conversations_deleted">Ameslay yettwakkes</string>
+    <string name="conversations_delete_failed">Ur yezmir ara ad yekkes ameslay</string>
+    <string name="conversations_action_settings">Islugnan</string>
+    <string name="conversations_menu_archive">Amyag</string>
+    <string name="conversations_menu_unarchive">Archif</string>
+    <string name="conversations_menu_block">Uṭun n uḥbas</string>
+    <string name="conversations_block_title">Uṭun n uḥbas?</string>
+    <string name="conversations_block_text">Iznan n %1$s ad ffren yerna ur ak-d-ttawin ara isebɣuren.</string>
+    <string name="conversations_block_confirm">Yergel</string>
+    <string name="conversations_archived">Tameslayt tettwaḥrez</string>
+    <string name="conversations_blocked">Uṭun yettwaḥbes</string>
+
+    <string name="archive_title">Amyag</string>
+    <string name="archive_empty_title">Archive d ilem</string>
+    <string name="archive_empty_subtitle">Timliliyin ara tessekneḍ ad d-banent dagi</string>
+    <string name="archive_load_error">Ur yezmir ara ad icarreg tasekkirt</string>
+
+    <string name="blocked_title">Iḍuman yettwaḥebsen</string>
+    <string name="blocked_empty_title">Ulac iḍuman yettwaḥebsen</string>
+    <string name="blocked_empty_subtitle">Izen n wuṭṭunen yettwaḥebsen ffren yerna ur k-d-ttbecciren ara</string>
+    <string name="blocked_unblock">Ssers aḥbas</string>
+    <string name="blocked_load_error">Ur yezmir ara ad yessiweḍ iḍuman yettwaḥebsen</string>
+
+    <string name="settings_title">Islugnan</string>
+    <string name="settings_section_appearance">Udem</string>
+    <string name="settings_theme_title">Asentel</string>
+    <string name="settings_theme_system">Anagraw</string>
+    <string name="settings_theme_light">Tafat</string>
+    <string name="settings_theme_dark">Aberkan</string>
+    <string name="settings_dynamic_color_title">Inilen idinamikyen</string>
+    <string name="settings_dynamic_color_summary">Seqdec initen n tfelwit deg Android 12 d win imaynuten</string>
+    <string name="settings_language">Tutlayt</string>
+    <string name="settings_language_system">Tutlayt n unagraw</string>
+    <string name="language_search_empty">Ulac tutlayin i “%1$s” .</string>
+    <string name="settings_section_notifications">Iberdan</string>
+    <string name="settings_notifications_title">Iberdan n yizen i d-ikeččmen</string>
+    <string name="settings_notifications_summary">Sken-d iberdan d tririt s lemɣawla i SMS amaynut</string>
+    <string name="settings_notification_channel">Iseɣnanen n ulɣu n unagraw</string>
+    <string name="settings_notification_channel_summary">Ṣṣut, aḥezzeb d Ur ttḥezzib ara</string>
+    <string name="settings_section_default_sim">SIM amenzu</string>
+    <string name="settings_default_sim_system">Amsawal n unagraw</string>
+    <string name="settings_section_widgets">Asekkil n uxxam</string>
+    <string name="settings_add_widget_title">Rnu widget</string>
+    <string name="settings_add_widget_summary">Timliliyin tineggura deg usekkil n ugemmaḍ</string>
+    <string name="settings_section_about">Azal n</string>
+    <string name="settings_version">Alqem %1$s</string>
+    <string name="settings_about_privacy">Izen ttwaɣran yerna ttwaḥerzen kan deg tmeẓdit-a. App-nni ur yettazen ara kra i uẓeḍḍa.</string>
+
+    <string name="notification_action_reply">Tuɣalit</string>
+    <string name="notification_action_mark_read">Ssekn-d akken yeɣra</string>
+    <string name="notification_reply_label">Awal</string>
+    <string name="notification_you">Kečč</string>
+
+    <string name="widget_title">Izen</string>
+    <string name="widget_empty">Mazal ulac izen</string>
+    <string name="widget_no_permission">Ulac anekcum ɣer yizen</string>
+    <string name="widget_no_permission_hint">Ldi asnas u ǧǧ anekcum</string>
+    <string name="widget_description">Timliliyin tineggura deg usekkil n ugemmaḍ</string>
+    <string name="shortcut_new_message">Izen amaynut</string>
+    <string name="shortcut_archive">Amyag</string>
+    <string name="shortcut_chat_long">Ameslay s %1$s</string>
+</resources>

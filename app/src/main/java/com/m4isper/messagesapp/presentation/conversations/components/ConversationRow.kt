@@ -39,6 +39,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.domain.model.ConversationSummary
+import com.m4isper.messagesapp.presentation.common.format.displayLabel
 import com.m4isper.messagesapp.presentation.common.format.formatConversationTime
 import com.m4isper.messagesapp.ui.components.AppMenu
 import com.m4isper.messagesapp.ui.components.AppMenuDivider
@@ -78,7 +79,7 @@ fun ConversationRow(
             todayLabel = stringResource(R.string.date_today),
             yesterdayLabel = stringResource(R.string.date_yesterday),
         )
-    val title = conversation.title.ifBlank { stringResource(R.string.conversation_unknown) }
+    val title = conversation.title.ifBlank { stringResource(R.string.conversation_unknown) }.displayLabel()
     val snippet =
         conversation.snippet.ifBlank {
             if (conversation.messageCount > 0) stringResource(R.string.chat_mms_placeholder) else ""

@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Ndɛ\'m</string>
+
+    <string name="search_label">Kun\'dɛ</string>
+    <string name="action_clear_search">Suan like kunndɛlɛ’n i bo</string>
+    <string name="action_close_search">Kaci like kunndɛlɛ’n</string>
+    <string name="action_more">Sa uflɛ wie mun ekun</string>
+    <string name="a11y_expanded">Be trɛli i nun</string>
+    <string name="a11y_collapsed">Ɔ tɔli</string>
+    <string name="a11y_loading_messages">Ndɛ\'m be su falɛ</string>
+    <string name="conversations_empty_title">Be nin a klɛman ndɛ fi</string>
+    <string name="conversations_empty_subtitle">SMS nga be ba’n, bé fíte wa .</string>
+    <string name="conversations_search_empty">Be wunman like fi “%1$s” su.</string>
+    <string name="conversations_load_error">Ɔ kwlá faman ndɛ’m be wlaman nun</string>
+    <string name="conversation_unknown">Be simɛn i nuan</string>
+    <string name="conversation_unread_a11y">Be kannganman nun: %1$d</string>
+    <string name="conversation_select_prompt">Fa yalɛ kokolɛ kun .</string>
+    <string name="retry">Miɛn i ekun</string>
+
+    <string name="permission_rationale">Sɛ a kunndɛ kɛ á kánngan ndɛ’m be nun naan á fá kɔ́’n, man atin kɛ be ɲan SMS, nin sran nga be flɛ be’n, nin telefɔnu, ɔ nin ndɛ nga be kan’n</string>
+    <string name="permission_allow">Min i ati\'n</string>
+    <string name="permission_open_settings">Tike paramɛtri’m be su</string>
+
+    <string name="default_sms_banner_title">Nán SMS appli ng’ɔ o lɛ’n niɔn .</string>
+    <string name="default_sms_banner_action">Fa kɛ i bo bolɛ nun sa</string>
+
+    <string name="chat_back">Si\'n</string>
+    <string name="chat_empty">Be nin a klɛman ndɛ fi</string>
+    <string name="chat_new_hint">Klɛ ndɛ klikli’n .</string>
+    <string name="chat_input_placeholder">Suman</string>
+    <string name="chat_send">Fa kɔ</string>
+    <string name="chat_mms_placeholder">Ndɛ nga be kan’n (MMS)</string>
+    <string name="chat_status_sending">Be su sunman</string>
+    <string name="chat_status_sent">Fawɔli</string>
+    <string name="chat_status_delivered">Fa man li</string>
+    <string name="chat_status_not_delivered">Be faman be manman</string>
+    <string name="chat_status_failed">Be sunmanman</string>
+    <string name="chat_sim_choose_title">Fa ko man .</string>
+    <string name="chat_sim_default">SIM ng’ɔ o lɛ’n</string>
+    <string name="chat_sim_default_with">SIM ng’ɔ o lɛ’n (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Maan Messages yo SMS appli nga be fa ko man sran mun’n .</string>
+    <string name="chat_send_failed_permission">Man SMS atin naan w’a fa ndɛ w’a ko man sran mun</string>
+    <string name="chat_send_failed_generic">E kwlá faman ndɛ’n ko manman</string>
+    <string name="chat_load_error">Ɔ kwlá faman ndɛ’m be wlaman nun</string>
+
+    <string name="new_message_title">Ndɛ uflɛ</string>
+    <string name="new_message_phone_label">Telefɔnu nimero</string>
+    <string name="new_message_start">Klɛ</string>
+    <string name="cancel">yilɛ</string>
+
+    <string name="notification_channel_messages">Ndɛ\'m</string>
+    <string name="notification_channel_description">SMS n\'ga ba</string>
+
+    <string name="date_today">Andɛ</string>
+    <string name="date_yesterday">Annun\'man</string>
+
+    <string name="delete">Nu nu</string>
+    <string name="chat_message_menu_copy">Copie</string>
+    <string name="chat_message_menu_delete">Nu nu</string>
+    <string name="chat_delete_message_title">Supprimer message?</string>
+    <string name="chat_delete_message_text">Be su nunnunman ndɛ sɔ’n mlɔnmlɔn.</string>
+    <string name="chat_delete_failed">E kwlá nunnunman ndɛ’n</string>
+    <string name="chat_copied">Be fali</string>
+    <string name="chat_retry_action">Maan amun fa ko man ekun</string>
+    <string name="chat_action_call">Flɛ i</string>
+    <string name="chat_action_contact">Tike sran’n i wun</string>
+    <string name="chat_action_add_contact">Fa wla sran nga be flɛ be’n be nun</string>
+
+    <string name="conversations_menu_delete">Supprimer conversation</string>
+    <string name="conversations_delete_title">\?Sunnzun yalɛ kokolɛ’n?</string>
+    <string name="conversations_delete_text">Ndɛ kwlaa nga be le %1$s, bé núnnún be mlɔnmlɔn.</string>
+    <string name="conversations_deleted">Be yili yalɛ kokolɛ’n</string>
+    <string name="conversations_delete_failed">E kwlá nunnunman yalɛ kokolɛ’n</string>
+    <string name="conversations_action_settings">Paramɛtri</string>
+    <string name="conversations_menu_archive">Fluwa n\'ga be sieli be lã</string>
+    <string name="conversations_menu_unarchive">De archive</string>
+    <string name="conversations_menu_block">Blɔki nimero</string>
+    <string name="conversations_block_title">\?Blɔki nimero?</string>
+    <string name="conversations_block_text">Ndɛ nga be fin %1$s nun\'n, bé fía yɛ a su ɲanman ndɛ.</string>
+    <string name="conversations_block_confirm">I wun muan</string>
+    <string name="conversations_archived">Be sieli yalɛ kokolɛ’n i lika kun</string>
+    <string name="conversations_blocked">Nimero nga be tanninnin i ɲrun’n</string>
+
+    <string name="archive_title">Fluwa n\'ga be sieli be lã</string>
+    <string name="archive_empty_title">Archive ti ngbɛn</string>
+    <string name="archive_empty_subtitle">Yalɛ nga a fa sie i lika kun’n, ɔ́ fíte wa .</string>
+    <string name="archive_load_error">E kwlá faman like nga be sieli’n</string>
+
+    <string name="blocked_title">Nimero nga be tanninnin be’n</string>
+    <string name="blocked_empty_title">Nimero nga be tanninnin be’n, be nunman lɛ</string>
+    <string name="blocked_empty_subtitle">Ndɛ nga be fin nimero nga be tanninnin be’n be su’n, be fiali yɛ be boman su kleman wɔ</string>
+    <string name="blocked_unblock">Tike</string>
+    <string name="blocked_load_error">E kwlá faman nimero nga be tanninnin be’n</string>
+
+    <string name="settings_title">Paramɛtri</string>
+    <string name="settings_section_appearance">Iwafa n\'ga eti</string>
+    <string name="settings_theme_title">N\'dɛ</string>
+    <string name="settings_theme_system">Iyowlɛnu</string>
+    <string name="settings_theme_light">Sɛssɛ</string>
+    <string name="settings_theme_dark">Ble nu</string>
+    <string name="settings_dynamic_color_title">Couleurs dynamiques</string>
+    <string name="settings_dynamic_color_summary">Fa Android 12 nin i uflɛuflɛ’m be su nglo lɔ ninnge’m be su .</string>
+    <string name="settings_language">Anien</string>
+    <string name="settings_language_system">aniɛn nga be fa di junman’n</string>
+    <string name="language_search_empty">Be wunman aniɛn fi “%1$s” nun.</string>
+    <string name="settings_section_notifications">N\'dɛ\'m</string>
+    <string name="settings_notifications_title">Ndɛ nga be ba’n be su ndɛ’n</string>
+    <string name="settings_notifications_summary">Kle ndɛ nga be kan kle wɔ’n, ɔ nin SMS uflɛuflɛ’m be su tɛlɛ ndɛndɛ’n</string>
+    <string name="settings_notification_channel">Système i nzɔliɛ like\'m</string>
+    <string name="settings_notification_channel_summary">Son, vibration et Nán amun kle sran yalɛ .</string>
+    <string name="settings_section_default_sim">SIM ng’ɔ o lɛ’n</string>
+    <string name="settings_default_sim_system">Système i bo bolɛ nun</string>
+    <string name="settings_section_widgets">Écran d\'accueil</string>
+    <string name="settings_add_widget_title">Fa widget wla su</string>
+    <string name="settings_add_widget_summary">Yalɛ nga e kokoli be koko nun wa’n, be o écran de départ su .</string>
+    <string name="settings_section_about">Like n\'ga su</string>
+    <string name="settings_version">I wafa %1$s</string>
+    <string name="settings_about_privacy">Appareil sɔ’n i su ngunmin yɛ be kanngan ndɛ’m be nun ɔn, kpɛkun be sie be ɔ. Appli sɔ’n faman like fi kɔman réseau’n su.</string>
+
+    <string name="notification_action_reply">Tɛ su</string>
+    <string name="notification_action_mark_read">Marki kɛ nga be fa kanngannin nun’n sa .</string>
+    <string name="notification_reply_label">Suman</string>
+    <string name="notification_you">Wɔ</string>
+
+    <string name="widget_title">Ndɛ\'m</string>
+    <string name="widget_empty">Be nin a klɛman ndɛ fi</string>
+    <string name="widget_no_permission">Be kwla ɲanman ndɛ’m be su</string>
+    <string name="widget_no_permission_hint">Tike appli’n su naan man atin kɛ be wlu lɔ .</string>
+    <string name="widget_description">Yalɛ nga e kokoli be koko nun wa’n, be o écran de départ su .</string>
+    <string name="shortcut_new_message">Ndɛ uflɛ</string>
+    <string name="shortcut_archive">Fluwa n\'ga be sieli be lã</string>
+    <string name="shortcut_chat_long">Ijɔ nin %1$s</string>
+</resources>

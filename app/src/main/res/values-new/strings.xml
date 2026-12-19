@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">हसना</string>
+
+    <string name="search_label">मालेउ</string>
+    <string name="action_clear_search">मालेगु ज्या हु ।</string>
+    <string name="action_close_search">मालेगु बन्द या</string>
+    <string name="action_more">मेगु ज्याखँत</string>
+    <string name="a11y_expanded">विस्तारित</string>
+    <string name="a11y_collapsed">कुतुं वन</string>
+    <string name="a11y_loading_messages">हसना लोड जुयाच्वन ।</string>
+    <string name="conversations_empty_title">आःतक छुं नं हसना मदुनि ।</string>
+    <string name="conversations_empty_subtitle">दुहां वःगु एसएमएस थन खनेदइ ।</string>
+    <string name="conversations_search_empty">\"%1$s\" या निंतिं छुं नं मलू</string>
+    <string name="conversations_load_error">हसना लोड याये मफुत ।</string>
+    <string name="conversation_unknown">मस्यूगु ल्याः</string>
+    <string name="conversation_unread_a11y">मब्वंगु : %1$d</string>
+    <string name="conversation_select_prompt">छगू खँल्हाबल्हा ल्य ।</string>
+    <string name="retry">हानं कुतः या</string>
+
+    <string name="permission_rationale">हसना ब्वनेत व छ्वयेत, एसएमएस, स्वापू, फोन व सुचं कायेत अनुमति ब्यु ।</string>
+    <string name="permission_allow">यागु</string>
+    <string name="permission_open_settings">सेटिङ्ग चायेकि ।</string>
+
+    <string name="default_sms_banner_title">डिफल्ट एसएमएस एप मखु</string>
+    <string name="default_sms_banner_action">डिफल्टकथं सेट या</string>
+
+    <string name="chat_back">लिने</string>
+    <string name="chat_empty">आःतक छुं नं हसना मदुनि ।</string>
+    <string name="chat_new_hint">न्हापांगु हसना च्व ।</string>
+    <string name="chat_input_placeholder">खँ</string>
+    <string name="chat_send">छ्वएगु</string>
+    <string name="chat_mms_placeholder">मिडिया हसना (एमएमएस)</string>
+    <string name="chat_status_sending">छ्वयाच्वना</string>
+    <string name="chat_status_sent">छ्वल</string>
+    <string name="chat_status_delivered">वितरण</string>
+    <string name="chat_status_not_delivered">थ्यंके मफुनि ।</string>
+    <string name="chat_status_failed">छ्वयाहःगु मदु ।</string>
+    <string name="chat_sim_choose_title">पाखें छ्वयादिसँ</string>
+    <string name="chat_sim_default">डिफल्ट सिम</string>
+    <string name="chat_sim_default_with">पूर्वनिर्धारित सिम (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">हसना छ्वयेगु डिफल्ट एसएमएस एप दयेकि ।</string>
+    <string name="chat_send_failed_permission">हसना छ्वयेत एसएमएस दुहां वनेत अनुमति ब्यु ।</string>
+    <string name="chat_send_failed_generic">हसना छ्वये मफुत ।</string>
+    <string name="chat_load_error">हसना लोड याये मफुत ।</string>
+
+    <string name="new_message_title">न्हुगु हसना</string>
+    <string name="new_message_phone_label">फोन नं.</string>
+    <string name="new_message_start">च्वेगु</string>
+    <string name="cancel">रोक्का</string>
+
+    <string name="notification_channel_messages">हसना</string>
+    <string name="notification_channel_description">दुहां वयाच्वंगु एसएमएस</string>
+
+    <string name="date_today">थौं</string>
+    <string name="date_yesterday">म्हिग</string>
+
+    <string name="delete">मेटाउन</string>
+    <string name="chat_message_menu_copy">प्रतिलिपि</string>
+    <string name="chat_message_menu_delete">मेटाउन</string>
+    <string name="chat_delete_message_title">हसना हुयाछ्व ?</string>
+    <string name="chat_delete_message_text">हसना स्थायी रुपं हुयाछ्वइ ।</string>
+    <string name="chat_delete_failed">हसना हुइ मफुत ।</string>
+    <string name="chat_copied">नक्कल यात</string>
+    <string name="chat_retry_action">हानं छ्वयेगु कुतः या</string>
+    <string name="chat_action_call">सतिउ</string>
+    <string name="chat_action_contact">स्वापू चायेकि</string>
+    <string name="chat_action_add_contact">स्वापू तनादिसँ</string>
+
+    <string name="conversations_menu_delete">खँल्हाबल्हा हुयाछ्व ।</string>
+    <string name="conversations_delete_title">खँल्हाबल्हा हुयाछ्व ?</string>
+    <string name="conversations_delete_text">%1$s दुगु दक्वं हसना स्थायी रुपं हुयाछ्वइ ।</string>
+    <string name="conversations_deleted">खँल्हाबल्हा हुयाछ्वल ।</string>
+    <string name="conversations_delete_failed">खँल्हाबल्हा हुइ मफुत ।</string>
+    <string name="conversations_action_settings">सेटिङ्ग</string>
+    <string name="conversations_menu_archive">लेखागार</string>
+    <string name="conversations_menu_unarchive">अनआर्काइभ</string>
+    <string name="conversations_menu_block">ब्लक ल्याः</string>
+    <string name="conversations_block_title">ब्लक ल्याः ?</string>
+    <string name="conversations_block_text">%1$s या हसना सुचुका तइ अले छन्त सुचं वइ मखु ।</string>
+    <string name="conversations_block_confirm">तोपियु</string>
+    <string name="conversations_archived">खँल्हाबल्हा संग्रहित</string>
+    <string name="conversations_blocked">ल्याः पनेधुंकल</string>
+
+    <string name="archive_title">लेखागार</string>
+    <string name="archive_empty_title">अभिलेख प्वंगु दु</string>
+    <string name="archive_empty_subtitle">छिं आर्काइभ यानादीगु खँल्हाबल्हा थन खनेदइ ।</string>
+    <string name="archive_load_error">आर्काइभ लोड याये मफुत ।</string>
+
+    <string name="blocked_title">ब्लक यानातःगु ल्याःत</string>
+    <string name="blocked_empty_title">ब्लक यानातःगु ल्याः मदु</string>
+    <string name="blocked_empty_subtitle">ब्लक यानातःगु ल्याःया हसना सुचुका तल अले छन्त सुचं बी मखु ।</string>
+    <string name="blocked_unblock">अनब्लक</string>
+    <string name="blocked_load_error">ब्लक यानातःगु ल्याः लोड याये मफुत ।</string>
+
+    <string name="settings_title">सेटिङ्ग</string>
+    <string name="settings_section_appearance">स्वरूप</string>
+    <string name="settings_theme_title">विषयवस्तु</string>
+    <string name="settings_theme_system">प्रणाली</string>
+    <string name="settings_theme_light">च्याकेगु</string>
+    <string name="settings_theme_dark">ख्युउ</string>
+    <string name="settings_dynamic_color_title">गतिशील उं</string>
+    <string name="settings_dynamic_color_summary">एन्ड्रोइड १२ व व स्वयां न्हूगु संस्करणय् वालपेपरया उं छ्य ।</string>
+    <string name="settings_language">भ्या</string>
+    <string name="settings_language_system">सिस्टम भाय्</string>
+    <string name="language_search_empty">\"%1$s\" या निंतिं छुं नं भाय् मलू</string>
+    <string name="settings_section_notifications">सुचं</string>
+    <string name="settings_notifications_title">दुहां वयाच्वंगु हसना सुचं</string>
+    <string name="settings_notifications_summary">न्हूगु एसएमएसया निंतिं सुचं क्यँ अले याकनं लिसः ब्यु ।</string>
+    <string name="settings_notification_channel">सिस्टम सुचं सेटिङ्ग</string>
+    <string name="settings_notification_channel_summary">सः, कम्पन व पंगः थने मते</string>
+    <string name="settings_section_default_sim">डिफल्ट सिम</string>
+    <string name="settings_default_sim_system">सिस्टम डिफल्ट</string>
+    <string name="settings_section_widgets">होम स्क्रिन</string>
+    <string name="settings_add_widget_title">विजेट तनादिसँ</string>
+    <string name="settings_add_widget_summary">होम स्क्रीनय् लिपांगु खँल्हाबल्हा</string>
+    <string name="settings_section_about">पेखेलं</string>
+    <string name="settings_version">Version %1$s</string>
+    <string name="settings_about_privacy">थुगु डिभाइसय् जक हसना ब्वनेगु व मुंकेगु याइ । थ्व आय् पं नेटवर्कय् छुं नं छ्वइ मखु ।</string>
+
+    <string name="notification_action_reply">लिस</string>
+    <string name="notification_action_mark_read">ब्वंगु कथं चिं तया</string>
+    <string name="notification_reply_label">खँ</string>
+    <string name="notification_you">छित</string>
+
+    <string name="widget_title">हसना</string>
+    <string name="widget_empty">आःतक छुं नं हसना मदुनि ।</string>
+    <string name="widget_no_permission">हसनाय् पहुँच मदु</string>
+    <string name="widget_no_permission_hint">एप चायेकि अले दुहां वनेत अनुमति ब्यु ।</string>
+    <string name="widget_description">होम स्क्रीनय् लिपांगु खँल्हाबल्हा</string>
+    <string name="shortcut_new_message">न्हुगु हसना</string>
+    <string name="shortcut_archive">लेखागार</string>
+    <string name="shortcut_chat_long">%1$s नाप खँ ल्हा ।</string>
+</resources>

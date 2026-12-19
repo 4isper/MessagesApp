@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Mashoko</string>
+
+    <string name="search_label">Kutsvska</string>
+    <string name="action_clear_search">Jekesa tsvakurudzo</string>
+    <string name="action_close_search">Vhara tsvakurudzo</string>
+    <string name="action_more">Zvimwe zviito</string>
+    <string name="a11y_expanded">Yakawedzerwa</string>
+    <string name="a11y_collapsed">Yakadonha</string>
+    <string name="a11y_loading_messages">Kuisa mashoko .</string>
+    <string name="conversations_empty_title">Hapana mashoko asati</string>
+    <string name="conversations_empty_subtitle">SMS inopinda inozooneka pano .</string>
+    <string name="conversations_search_empty">Hapana chakawanikwa che \"%1$s\"</string>
+    <string name="conversations_load_error">Hazvina kukwanisa kurodha mameseji</string>
+    <string name="conversation_unknown">Nhamba isingazivikanwi .</string>
+    <string name="conversation_unread_a11y">Asizi kuerengwa: %1$d</string>
+    <string name="conversation_select_prompt">Sarudza hurukuro .</string>
+    <string name="retry">Edza zvakare</string>
+
+    <string name="permission_rationale">Kuti uverenge uye kutumira mashoko, bvumidza kuwana kune SMS, shamwari, runhare uye zviziviso .</string>
+    <string name="permission_allow">Kuyitisa</string>
+    <string name="permission_open_settings">Vhura zvirongwa</string>
+
+    <string name="default_sms_banner_title">Haisi iyo yakajairika SMS app .</string>
+    <string name="default_sms_banner_action">Seta seyakajairika</string>
+
+    <string name="chat_back">Hwirira</string>
+    <string name="chat_empty">Hapana mashoko asati</string>
+    <string name="chat_new_hint">Nyora mashoko ekutanga .</string>
+    <string name="chat_input_placeholder">Sambha</string>
+    <string name="chat_send">Tumira</string>
+    <string name="chat_mms_placeholder">Mashoko emidhiya (MMS)</string>
+    <string name="chat_status_sending">Kutuma .</string>
+    <string name="chat_status_sent">Tumihwa</string>
+    <string name="chat_status_delivered">Kuphekeja</string>
+    <string name="chat_status_not_delivered">Hazvina kuendeswa</string>
+    <string name="chat_status_failed">Hazvina kutumirwa .</string>
+    <string name="chat_sim_choose_title">Tumira kubva</string>
+    <string name="chat_sim_default">SIM yakajairika</string>
+    <string name="chat_sim_default_with">SIM yakajairika (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Ita kuti Mashoko ave SMS app yakajairika yekutumira .</string>
+    <string name="chat_send_failed_permission">Bvumidza SMS kupinda kutumira mashoko</string>
+    <string name="chat_send_failed_generic">Ndakatadza kutumira meseji</string>
+    <string name="chat_load_error">Hazvina kukwanisa kurodha mameseji</string>
+
+    <string name="new_message_title">Mashoko matsva</string>
+    <string name="new_message_phone_label">Nhamba yefoni .</string>
+    <string name="new_message_start">Nyora</string>
+    <string name="cancel">kugura bote</string>
+
+    <string name="notification_channel_messages">Mashoko</string>
+    <string name="notification_channel_description">SMS inopinda</string>
+
+    <string name="date_today">Nyamashi</string>
+    <string name="date_yesterday">Zuro</string>
+
+    <string name="delete">Nyungurusa</string>
+    <string name="chat_message_menu_copy">Kopa .</string>
+    <string name="chat_message_menu_delete">Nyungurusa</string>
+    <string name="chat_delete_message_title">Dzima mashoko?</string>
+    <string name="chat_delete_message_text">Mashoko aya anozodzimwa zvachose.</string>
+    <string name="chat_delete_failed">Haana kukwanisa kudzima meseji</string>
+    <string name="chat_copied">Yakakopwa</string>
+    <string name="chat_retry_action">Edza zvakare kutumira .</string>
+    <string name="chat_action_call">Dana</string>
+    <string name="chat_action_contact">Vhura kubata</string>
+    <string name="chat_action_add_contact">Wedzera kune vanobatana</string>
+
+    <string name="conversations_menu_delete">Dzima hurukuro</string>
+    <string name="conversations_delete_title">Dzima hurukuro?</string>
+    <string name="conversations_delete_text">Mameseji ese ane%1$s anozodzimwa zvachose.</string>
+    <string name="conversations_deleted">Kubhuya kwakadzimwa</string>
+    <string name="conversations_delete_failed">Haana kukwanisa kudzima hurukuro</string>
+    <string name="conversations_action_settings">Zvirongwa</string>
+    <string name="conversations_menu_archive">Munovigwa zvithupha</string>
+    <string name="conversations_menu_unarchive">Kusachengeta</string>
+    <string name="conversations_menu_block">Nhamba yebhokisi</string>
+    <string name="conversations_block_title">Nhamba yebhokisi?</string>
+    <string name="conversations_block_text">Mashoko anobva ku%1$s achavigwa uye hauzowani zviziviso.</string>
+    <string name="conversations_block_confirm">Kuvharira</string>
+    <string name="conversations_archived">Kubhuya kwakachengetwa</string>
+    <string name="conversations_blocked">Nhamba yakavharwa</string>
+
+    <string name="archive_title">Munovigwa zvithupha</string>
+    <string name="archive_empty_title">Archive haina kana chinhu</string>
+    <string name="archive_empty_subtitle">Kubhuya kwaunochengeta kunozooneka pano .</string>
+    <string name="archive_load_error">Hazvina kukwanisa kuisa zvinyorwa zvekare</string>
+
+    <string name="blocked_title">Nhamba dzakavharwa .</string>
+    <string name="blocked_empty_title">Hapana nhamba dzakavharwa .</string>
+    <string name="blocked_empty_subtitle">Mameseji kubva kunhamba dzakavharwa akavanzika uye haasi kukuzivise</string>
+    <string name="blocked_unblock">Kuvhura</string>
+    <string name="blocked_load_error">Hazvina kukwanisa kurodha nhamba dzakavharwa</string>
+
+    <string name="settings_title">Zvirongwa</string>
+    <string name="settings_section_appearance">Kuyezana</string>
+    <string name="settings_theme_title">Musoro we ndaa</string>
+    <string name="settings_theme_system">Sishitema</string>
+    <string name="settings_theme_light">Ruvheneko</string>
+    <string name="settings_theme_dark">Svina</string>
+    <string name="settings_dynamic_color_title">Mavara ane simba</string>
+    <string name="settings_dynamic_color_summary">Shandisa mavara echidziro paAndroid 12 uye itsva .</string>
+    <string name="settings_language">Ndimi</string>
+    <string name="settings_language_system">Mutauro wehurongwa</string>
+    <string name="language_search_empty">Hapana mitauro yakawanikwa ye \"%1$s\" .</string>
+    <string name="settings_section_notifications">Zviziviso</string>
+    <string name="settings_notifications_title">Zviziviso zvemashoko anopinda</string>
+    <string name="settings_notifications_summary">Kombidze zviziviso uye nekukurumidza kupindura SMS itsva</string>
+    <string name="settings_notification_channel">Sisitimu yekuzivisa marongero</string>
+    <string name="settings_notification_channel_summary">Ruzha, kudengenyeka uye Usavhiringidze .</string>
+    <string name="settings_section_default_sim">SIM yakajairika</string>
+    <string name="settings_default_sim_system">Sisitimu yakagara iripo</string>
+    <string name="settings_section_widgets">Chidzitiro chepamba</string>
+    <string name="settings_add_widget_title">Wedzera chirongwa</string>
+    <string name="settings_add_widget_summary">Kubhuya kwazvino uno pa skrini ye pamusha .</string>
+    <string name="settings_section_about">Njiyo yo</string>
+    <string name="settings_version">Shanduro%1$s</string>
+    <string name="settings_about_privacy">Mashoko anoverengwa uye anochengetwa chete pamudziyo uyu. Iyo app haitumi chiro kune network.</string>
+
+    <string name="notification_action_reply">Pingura</string>
+    <string name="notification_action_mark_read">Maka sezvakaverengwa .</string>
+    <string name="notification_reply_label">Sambha</string>
+    <string name="notification_you">Iwewe</string>
+
+    <string name="widget_title">Mashoko</string>
+    <string name="widget_empty">Hapana mashoko asati</string>
+    <string name="widget_no_permission">Hapana kuwana kune mameseji .</string>
+    <string name="widget_no_permission_hint">Vhura iyo app uye ubvumidze kupinda .</string>
+    <string name="widget_description">Kubhuya kwazvino uno pa skrini ye pamusha .</string>
+    <string name="shortcut_new_message">Mashoko matsva</string>
+    <string name="shortcut_archive">Munovigwa zvithupha</string>
+    <string name="shortcut_chat_long">Kubhuya nge%1$s</string>
+</resources>

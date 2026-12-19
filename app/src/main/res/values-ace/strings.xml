@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Peusan</string>
+
+    <string name="search_label">Mita</string>
+    <string name="action_clear_search">Jeulaih mita</string>
+    <string name="action_close_search">Tutop mita</string>
+    <string name="action_more">Leubeh le tindakan</string>
+    <string name="a11y_expanded">Dipeuluwah</string>
+    <string name="a11y_collapsed">Runtoh</string>
+    <string name="a11y_loading_messages">Meu-muat peusan</string>
+    <string name="conversations_empty_title">Hana peusan lom .</string>
+    <string name="conversations_empty_subtitle">SMS nyang tamong akan deuh disinoë .</string>
+    <string name="conversations_search_empty">Hana meuteumé sapeuë keu “%1$s”</string>
+    <string name="conversations_load_error">Hana jeuet ta muat peusan</string>
+    <string name="conversation_unknown">Nomor hana teupeu</string>
+    <string name="conversation_unread_a11y">Hana geubaca: %1$d</string>
+    <string name="conversation_select_prompt">Pileh saboh percakapan</string>
+    <string name="retry">Coba lom</string>
+
+    <string name="permission_rationale">Keu baca ngon kirem peusan, peu izin akses keu SMS, kontak, telepon ngon pemberitahuan .</string>
+    <string name="permission_allow">Idin</string>
+    <string name="permission_open_settings">Buka setting</string>
+
+    <string name="default_sms_banner_title">Bukon aplikasi SMS default .</string>
+    <string name="default_sms_banner_action">Teutapkan seubagoe default</string>
+
+    <string name="chat_back">Balek</string>
+    <string name="chat_empty">Hana peusan lom .</string>
+    <string name="chat_new_hint">Tuleh peusan phon .</string>
+    <string name="chat_input_placeholder">Peusan</string>
+    <string name="chat_send">Kirem</string>
+    <string name="chat_mms_placeholder">Peusan media (MMS)</string>
+    <string name="chat_status_sending">Meukirém</string>
+    <string name="chat_status_sent">Kirem</string>
+    <string name="chat_status_delivered">Tekirem</string>
+    <string name="chat_status_not_delivered">Hana dipeusampoe</string>
+    <string name="chat_status_failed">Hana dikirem</string>
+    <string name="chat_sim_choose_title">Kirem dari</string>
+    <string name="chat_sim_default">SIM lalai</string>
+    <string name="chat_sim_default_with">SIM lalai (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Peugot Peusan keu aplikasi SMS default keu neukirém .</string>
+    <string name="chat_send_failed_permission">Neubi akses SMS keu neukirém peusan .</string>
+    <string name="chat_send_failed_generic">Hanjeut neukirém peusan</string>
+    <string name="chat_load_error">Hana jeuet ta muat peusan</string>
+
+    <string name="new_message_title">Peusan baro</string>
+    <string name="new_message_phone_label">Nomor telepon</string>
+    <string name="new_message_start">Tumuleh</string>
+    <string name="cancel">batai</string>
+
+    <string name="notification_channel_messages">Peusan</string>
+    <string name="notification_channel_description">SMS nyang tamong</string>
+
+    <string name="date_today">Uronyo</string>
+    <string name="date_yesterday">Baroe</string>
+
+    <string name="delete">Peugadeuh</string>
+    <string name="chat_message_menu_copy">Salin</string>
+    <string name="chat_message_menu_delete">Peugadeuh</string>
+    <string name="chat_delete_message_title">Hapus pesan nyan?</string>
+    <string name="chat_delete_message_text">Peusan nyan akan geusampôh keu siumu masa.</string>
+    <string name="chat_delete_failed">Hana jeut neusampôh peusan nyan</string>
+    <string name="chat_copied">Geusalen</string>
+    <string name="chat_retry_action">Coba kirem lom</string>
+    <string name="chat_action_call">Hei</string>
+    <string name="chat_action_contact">Buka kontak .</string>
+    <string name="chat_action_add_contact">Tambah bak kontak</string>
+
+    <string name="conversations_menu_delete">Hapus haba</string>
+    <string name="conversations_delete_title">Hapus percakapan?</string>
+    <string name="conversations_delete_text">Mandum peusan nyang na %1$s akan geusampôh keu siumu masa.</string>
+    <string name="conversations_deleted">Percakapan ka geusampôh</string>
+    <string name="conversations_delete_failed">Hana jeuet tapeusampoh haba</string>
+    <string name="conversations_action_settings">Peuatoe</string>
+    <string name="conversations_menu_archive">Areusip</string>
+    <string name="conversations_menu_unarchive">Hana arsip</string>
+    <string name="conversations_menu_block">Nomor blok 1 .</string>
+    <string name="conversations_block_title">Nomor blok nyan?</string>
+    <string name="conversations_block_text">Peusan dari %1$s akan jisom dan droeneuh hana neuteumeung pemberitahuan.</string>
+    <string name="conversations_block_confirm">Blok</string>
+    <string name="conversations_archived">Peugah haba ka geuarsip</string>
+    <string name="conversations_blocked">Angka nyang ka geublokir</string>
+
+    <string name="archive_title">Areusip</string>
+    <string name="archive_empty_title">Arsip kosong</string>
+    <string name="archive_empty_subtitle">Percakapan nyang droeneuh arsipkan akan deuh di sinoe .</string>
+    <string name="archive_load_error">Hana jeuet neu-muat arsip</string>
+
+    <string name="blocked_title">Angka nyang ka geublokir</string>
+    <string name="blocked_empty_title">Hana angka nyang diblokir</string>
+    <string name="blocked_empty_subtitle">Peusan dari nomor nyang ka diblokir ka teusöm dan hana neubri peurintah keu droeneuh</string>
+    <string name="blocked_unblock">Buka blok</string>
+    <string name="blocked_load_error">Hana jeuet neu-load nomor nyang ka neublokir</string>
+
+    <string name="settings_title">Peuatoe</string>
+    <string name="settings_section_appearance">Hie</string>
+    <string name="settings_theme_title">Tema</string>
+    <string name="settings_theme_system">Sistem</string>
+    <string name="settings_theme_light">Ble</string>
+    <string name="settings_theme_dark">Seupoet</string>
+    <string name="settings_dynamic_color_title">Warna nyang dinamis</string>
+    <string name="settings_dynamic_color_summary">Pakèk warna wallpaper bak Android 12 ngon nyang leubeh barô .</string>
+    <string name="settings_language">Basa</string>
+    <string name="settings_language_system">Bahasa sistem</string>
+    <string name="language_search_empty">Hana bahsa nyang meuteumeung keu “%1$s”</string>
+    <string name="settings_section_notifications">Peunyata</string>
+    <string name="settings_notifications_title">Peunyata peusan nyang tamong</string>
+    <string name="settings_notifications_summary">Peuleumah pemberitahuan dan balasan bagah keu SMS baro .</string>
+    <string name="settings_notification_channel">Peuatoe pemberitahuan sistem</string>
+    <string name="settings_notification_channel_summary">Su, getaran dan Bek Ganggu .</string>
+    <string name="settings_section_default_sim">SIM lalai</string>
+    <string name="settings_default_sim_system">Sistem lalai</string>
+    <string name="settings_section_widgets">Layeue utama</string>
+    <string name="settings_add_widget_title">Tambah widget</string>
+    <string name="settings_add_widget_summary">Percakapan baroe-baroe nyoe bak layeue utama .</string>
+    <string name="settings_section_about">Teuntang</string>
+    <string name="settings_version">Versi %1$s</string>
+    <string name="settings_about_privacy">Peusan-peusan nyang geubaca ngon geukeubah mantong bak alat nyoe. App nyan hana ji kirem sapeu keu jaringan.</string>
+
+    <string name="notification_action_reply">Balah</string>
+    <string name="notification_action_mark_read">Tanda lagee nyang ka teubaca</string>
+    <string name="notification_reply_label">Peusan</string>
+    <string name="notification_you">Gata</string>
+
+    <string name="widget_title">Peusan</string>
+    <string name="widget_empty">Hana peusan lom .</string>
+    <string name="widget_no_permission">Hana akses keu peusan .</string>
+    <string name="widget_no_permission_hint">Buka app nyan dan peu izin akses .</string>
+    <string name="widget_description">Percakapan baroe-baroe nyoe bak layeue utama .</string>
+    <string name="shortcut_new_message">Peusan baro</string>
+    <string name="shortcut_archive">Areusip</string>
+    <string name="shortcut_chat_long">Chat ngon %1$s</string>
+</resources>

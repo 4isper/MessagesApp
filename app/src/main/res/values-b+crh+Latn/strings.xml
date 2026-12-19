@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Haberler</string>
+
+    <string name="search_label">Qıdırmaq</string>
+    <string name="action_clear_search">Qıdıruvnı temizleñiz</string>
+    <string name="action_close_search">Yaqın qıdıruv</string>
+    <string name="action_more">Daa çoq areketler</string>
+    <string name="a11y_expanded">Keñleştirildi</string>
+    <string name="a11y_collapsed">Yıqıldı</string>
+    <string name="a11y_loading_messages">Haberlerni yüklemek</string>
+    <string name="conversations_empty_title">Alâ daa haberler yoq</string>
+    <string name="conversations_empty_subtitle">Kelgen SMS mında peyda olacaq</string>
+    <string name="conversations_search_empty">«%1$s» içün bir şey tapılmadı</string>
+    <string name="conversations_load_error">Haberlerni yüklep olamadı</string>
+    <string name="conversation_unknown">Belli olmağan sayı</string>
+    <string name="conversation_unread_a11y">Oqulmağan: %1$d</string>
+    <string name="conversation_select_prompt">Subetni seçip alıñız</string>
+    <string name="retry">Yañıdan tırışıñız</string>
+
+    <string name="permission_rationale">Haberlerni oqumaq ve yollamaq içün SMS, kontaktlar, telefon ve haberdarlıqlarğa kirmege ruhset beriñiz</string>
+    <string name="permission_allow">Yol bermek</string>
+    <string name="permission_open_settings">Parametrlerni açıñız</string>
+
+    <string name="default_sms_banner_title">Standart SMS qullanması degil</string>
+    <string name="default_sms_banner_action">Standart olaraq qoy</string>
+
+    <string name="chat_back">Keri</string>
+    <string name="chat_empty">Alâ daa haberler yoq</string>
+    <string name="chat_new_hint">Birinci haberni yazıñız</string>
+    <string name="chat_input_placeholder">Beyanat</string>
+    <string name="chat_send">Yibermek</string>
+    <string name="chat_mms_placeholder">Media haberi (MMS) .</string>
+    <string name="chat_status_sending">Yollamaq</string>
+    <string name="chat_status_sent">Yiberildi</string>
+    <string name="chat_status_delivered">Teslim etilgen</string>
+    <string name="chat_status_not_delivered">Yetkizildi</string>
+    <string name="chat_status_failed">Yollanmadı</string>
+    <string name="chat_sim_choose_title">dan yollamaq</string>
+    <string name="chat_sim_default">Standart SIM-karta</string>
+    <string name="chat_sim_default_with">Standart SİM-karta (%1$s)</string>
+    <string name="chat_sim_fallback">SİM-karta %1$d</string>
+    <string name="chat_send_failed_not_default">Haberlerni yollamaq içün standart SMS qullanması yapıñız</string>
+    <string name="chat_send_failed_permission">Haberler yollamaq içün SMS kirişine ruhset bermek</string>
+    <string name="chat_send_failed_generic">Haberni yollap olamadı</string>
+    <string name="chat_load_error">Haberlerni yüklep olamadı</string>
+
+    <string name="new_message_title">Yañı haber</string>
+    <string name="new_message_phone_label">Telefon raqamı</string>
+    <string name="new_message_start">Yazmaq</string>
+    <string name="cancel">Lâğu</string>
+
+    <string name="notification_channel_messages">Haberler</string>
+    <string name="notification_channel_description">Kelgen SMS</string>
+
+    <string name="date_today">Bugün</string>
+    <string name="date_yesterday">Tünevin</string>
+
+    <string name="delete">Silmek</string>
+    <string name="chat_message_menu_copy">Köçürip yazıñız</string>
+    <string name="chat_message_menu_delete">Silmek</string>
+    <string name="chat_delete_message_title">Haberni yoq etmek?</string>
+    <string name="chat_delete_message_text">Haber ebediy olaraq yoq etilecek.</string>
+    <string name="chat_delete_failed">Haberni yoq etmek mümkün olmadı</string>
+    <string name="chat_copied">Köçürildi</string>
+    <string name="chat_retry_action">Yañıdan yollap baqıñız</string>
+    <string name="chat_action_call">Çağıruv</string>
+    <string name="chat_action_contact">Açıq kontakt</string>
+    <string name="chat_action_add_contact">Kontaktlarğa qoşmaq</string>
+
+    <string name="conversations_menu_delete">Subetni yoq etmek</string>
+    <string name="conversations_delete_title">Subetni yoq etmek?</string>
+    <string name="conversations_delete_text">%1$s olğan bütün haberler daima yoq etilecek.</string>
+    <string name="conversations_deleted">Subet yoq etildi</string>
+    <string name="conversations_delete_failed">Subetni yoq etip olamadı</string>
+    <string name="conversations_action_settings">Parametrler</string>
+    <string name="conversations_menu_archive">Arhiv</string>
+    <string name="conversations_menu_unarchive">Arhivden çıqarmaq</string>
+    <string name="conversations_menu_block">Bloknıñ nomerası</string>
+    <string name="conversations_block_title">Bloknıñ raqamı?</string>
+    <string name="conversations_block_text">%1$s dan kelgen haberler gizli olacaq ve sizge haberdarlıqlar kelmeycek.</string>
+    <string name="conversations_block_confirm">Blok</string>
+    <string name="conversations_archived">Subet arhivlendi</string>
+    <string name="conversations_blocked">Raqam tıqıldı</string>
+
+    <string name="archive_title">Arhiv</string>
+    <string name="archive_empty_title">Arhiv boş</string>
+    <string name="archive_empty_subtitle">Siz arhivlegen subetler mında peyda olacaq</string>
+    <string name="archive_load_error">Arhivni yüklep olamadılar</string>
+
+    <string name="blocked_title">Bloklanğan raqamlar</string>
+    <string name="blocked_empty_title">Bloklanğan raqamlar yoq</string>
+    <string name="blocked_empty_subtitle">Qapatılğan raqamlardan kelgen haberler gizli ve sizge haber etmeyler</string>
+    <string name="blocked_unblock">Blokirovkanı açmaq</string>
+    <string name="blocked_load_error">Qapatılğan raqamlarnı yüklep olamadı</string>
+
+    <string name="settings_title">Parametrler</string>
+    <string name="settings_section_appearance">Peyda oluv</string>
+    <string name="settings_theme_title">Fen</string>
+    <string name="settings_theme_system">Tertibat</string>
+    <string name="settings_theme_light">Yarıq</string>
+    <string name="settings_theme_dark">Qaranlıq</string>
+    <string name="settings_dynamic_color_title">Dinamik renkler</string>
+    <string name="settings_dynamic_color_summary">Android 12 ve daa yañı versiyalarında divar qağıtlarınıñ renklerini qullanıñız</string>
+    <string name="settings_language">Lisan</string>
+    <string name="settings_language_system">Sistema tili</string>
+    <string name="language_search_empty">«%1$s» içün tiller tapılmadı</string>
+    <string name="settings_section_notifications">Haberdarlıqlar</string>
+    <string name="settings_notifications_title">Kelgen haberler aqqında haberdarlıqlar</string>
+    <string name="settings_notifications_summary">Yañı SMS içün haberdarlıqlarnı köster ve tez cevap ber</string>
+    <string name="settings_notification_channel">Sistema haberdarlığınıñ parametrleri</string>
+    <string name="settings_notification_channel_summary">Ses, titrev ve «Bozma»</string>
+    <string name="settings_section_default_sim">Standart SIM-karta</string>
+    <string name="settings_default_sim_system">Sistemanıñ standart</string>
+    <string name="settings_section_widgets">Baş ekran</string>
+    <string name="settings_add_widget_title">Vicet qoşmaq</string>
+    <string name="settings_add_widget_summary">Baş ekranda soñki subetler</string>
+    <string name="settings_section_about">Aqqında</string>
+    <string name="settings_version">Versiya %1$s</string>
+    <string name="settings_about_privacy">Haberler tek bu mahsulatta oqula ve saqlana. Qoşma ağğa bir şey yollamay.</string>
+
+    <string name="notification_action_reply">Cevap bermek</string>
+    <string name="notification_action_mark_read">Oqulğan kibi belgileñiz</string>
+    <string name="notification_reply_label">Beyanat</string>
+    <string name="notification_you">Sen</string>
+
+    <string name="widget_title">Haberler</string>
+    <string name="widget_empty">Alâ daa haberler yoq</string>
+    <string name="widget_no_permission">Haberlerge kiriş yoq</string>
+    <string name="widget_no_permission_hint">Qoşmanı açıñız ve kirişke ruhset etiñiz</string>
+    <string name="widget_description">Baş ekranda soñki subetler</string>
+    <string name="shortcut_new_message">Yañı haber</string>
+    <string name="shortcut_archive">Arhiv</string>
+    <string name="shortcut_chat_long">%1$s ile qonuşıñız</string>
+</resources>

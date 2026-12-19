@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Berichte</string>
+
+    <string name="search_label">Zeuke</string>
+    <string name="action_clear_search">Zeuk wies</string>
+    <string name="action_close_search">Zeuk toe</string>
+    <string name="action_more">Meer acties</string>
+    <string name="a11y_expanded">Oetgebreid</string>
+    <string name="a11y_collapsed">Ingestorte</string>
+    <string name="a11y_loading_messages">Boodsjappe lade</string>
+    <string name="conversations_empty_title">Nog gein boodsjappe</string>
+    <string name="conversations_empty_subtitle">Inkomende SMS versjiene hei</string>
+    <string name="conversations_search_empty">Niks gevoonde veur “%1$s”</string>
+    <string name="conversations_load_error">Kon gein boodsjappe lade</string>
+    <string name="conversation_unknown">Onbekende getal</string>
+    <string name="conversation_unread_a11y">Ongeleze: %1$d</string>
+    <string name="conversation_select_prompt">Kies un gesprek</string>
+    <string name="retry">Probeer nog ummer</string>
+
+    <string name="permission_rationale">Um boodsjappe te leze en te sjikke, geef toegang toegang tot SMS, contacte, telefoon en meldingen</string>
+    <string name="permission_allow">Toesjtoon</string>
+    <string name="permission_open_settings">Insjtellinge ope</string>
+
+    <string name="default_sms_banner_title">Neet de standaard SMS-app</string>
+    <string name="default_sms_banner_action">Insjtèlle es standaard</string>
+
+    <string name="chat_back">Teruuk</string>
+    <string name="chat_empty">Nog gein boodsjappe</string>
+    <string name="chat_new_hint">Sjrijf de ierste boodsjap</string>
+    <string name="chat_input_placeholder">Berich</string>
+    <string name="chat_send">Sjture</string>
+    <string name="chat_mms_placeholder">Mediabericht (MMS)</string>
+    <string name="chat_status_sending">Stuur</string>
+    <string name="chat_status_sent">Gesjtuurd</string>
+    <string name="chat_status_delivered">Geleverd</string>
+    <string name="chat_status_not_delivered">Neet geleverd</string>
+    <string name="chat_status_failed">Neet verstuurd</string>
+    <string name="chat_sim_choose_title">Stuur vaan</string>
+    <string name="chat_sim_default">Standaard SIM</string>
+    <string name="chat_sim_default_with">Standaard SIM (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Maak vaan Berichte de standaard SMS-app um te sjikke</string>
+    <string name="chat_send_failed_permission">SMS-toegang toestèlle um boodsjappe te sjikke</string>
+    <string name="chat_send_failed_generic">Kon ut boodsjap neet sjikke</string>
+    <string name="chat_load_error">Kon gein boodsjappe lade</string>
+
+    <string name="new_message_title">Nuuj boodsjap</string>
+    <string name="new_message_phone_label">Telefoonnummer</string>
+    <string name="new_message_start">Sjrieve</string>
+    <string name="cancel">Annulere</string>
+
+    <string name="notification_channel_messages">Berichte</string>
+    <string name="notification_channel_description">Inkomende SMS</string>
+
+    <string name="date_today">Vandaag</string>
+    <string name="date_yesterday">Gistere</string>
+
+    <string name="delete">Verwijdere</string>
+    <string name="chat_message_menu_copy">Kopie</string>
+    <string name="chat_message_menu_delete">Verwijdere</string>
+    <string name="chat_delete_message_title">Bericht verwijdere?</string>
+    <string name="chat_delete_message_text">‘t Bericht zal permanent weure verwijderd.</string>
+    <string name="chat_delete_failed">Kon ut boodsjap neet verwijdere</string>
+    <string name="chat_copied">Gekopieerd</string>
+    <string name="chat_retry_action">Probeer weer te sjikke</string>
+    <string name="chat_action_call">Belle</string>
+    <string name="chat_action_contact">Open kontak</string>
+    <string name="chat_action_add_contact">Voeg toe aon contacte</string>
+
+    <string name="conversations_menu_delete">Gesprek wisse</string>
+    <string name="conversations_delete_title">Gesprek wisse?</string>
+    <string name="conversations_delete_text">Alle boodsjappe mit %1$s were permanent gewies.</string>
+    <string name="conversations_deleted">Gesprek gewies</string>
+    <string name="conversations_delete_failed">Kon ut gesprek neet verwijdere</string>
+    <string name="conversations_action_settings">Instellinge</string>
+    <string name="conversations_menu_archive">Archief</string>
+    <string name="conversations_menu_unarchive">Oontarchive</string>
+    <string name="conversations_menu_block">Bloknummer</string>
+    <string name="conversations_block_title">Bloknummer?</string>
+    <string name="conversations_block_text">Berichte vaan %1$s weure verborge en geer krieg gein meldingen.</string>
+    <string name="conversations_block_confirm">Blok</string>
+    <string name="conversations_archived">Gesprekke gearchiveerd</string>
+    <string name="conversations_blocked">Nummer geblokkeerd</string>
+
+    <string name="archive_title">Archief</string>
+    <string name="archive_empty_title">Archief is leeg</string>
+    <string name="archive_empty_subtitle">Gesprekke die geer archivert, versjiene hei</string>
+    <string name="archive_load_error">Kon ut archief neet lade</string>
+
+    <string name="blocked_title">Geblokkeerde nummers</string>
+    <string name="blocked_empty_title">Gein geblokkeerde nummers</string>
+    <string name="blocked_empty_subtitle">Berichte vaan geblokkeerde nummers zien verborge en bringe uch neet op de hoogte</string>
+    <string name="blocked_unblock">Deblokkere</string>
+    <string name="blocked_load_error">Kon geblokkeerde nummers lade</string>
+
+    <string name="settings_title">Instellinge</string>
+    <string name="settings_section_appearance">Versjiening</string>
+    <string name="settings_theme_title">Teema</string>
+    <string name="settings_theme_system">Siesteem</string>
+    <string name="settings_theme_light">Lich</string>
+    <string name="settings_theme_dark">Donker</string>
+    <string name="settings_dynamic_color_title">Dynamische kleure</string>
+    <string name="settings_dynamic_color_summary">Gebruik de kleure vaan de behang op Android 12 en nuujer</string>
+    <string name="settings_language">Taal</string>
+    <string name="settings_language_system">Systeemtaol</string>
+    <string name="language_search_empty">Gein taole gevoonde veur “%1$s”</string>
+    <string name="settings_section_notifications">Kennisgevinge</string>
+    <string name="settings_notifications_title">Inkomende beriechtemeldinge</string>
+    <string name="settings_notifications_summary">Meldinge toene en snel antwoorde veur nuie SMS</string>
+    <string name="settings_notification_channel">Systeemmeldingsinstellinge</string>
+    <string name="settings_notification_channel_summary">Geluid, vibratie en Niet verstore</string>
+    <string name="settings_section_default_sim">Standaard SIM</string>
+    <string name="settings_default_sim_system">Systeem standaard</string>
+    <string name="settings_section_widgets">Beginscherm</string>
+    <string name="settings_add_widget_title">Widget toevoege</string>
+    <string name="settings_add_widget_summary">Recente gesprekke op ut beginscherm</string>
+    <string name="settings_section_about">Euver</string>
+    <string name="settings_version">Versie %1$s</string>
+    <string name="settings_about_privacy">Berichte weure allein op dit apparaat geleze en opgeslage. De app sjik niks nao ut netwerk.</string>
+
+    <string name="notification_action_reply">Beantwoorde</string>
+    <string name="notification_action_mark_read">Markeer es geleze</string>
+    <string name="notification_reply_label">Berich</string>
+    <string name="notification_you">Doe</string>
+
+    <string name="widget_title">Berichte</string>
+    <string name="widget_empty">Nog gein boodsjappe</string>
+    <string name="widget_no_permission">Geen toegang tot boodsjappe</string>
+    <string name="widget_no_permission_hint">Open de app en geef toegang toe</string>
+    <string name="widget_description">Recente gesprekke op ut beginscherm</string>
+    <string name="shortcut_new_message">Nuuj boodsjap</string>
+    <string name="shortcut_archive">Archief</string>
+    <string name="shortcut_chat_long">Chat mit %1$s</string>
+</resources>

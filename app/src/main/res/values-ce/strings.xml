@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Хаамаш</string>
+
+    <string name="search_label">Лахар</string>
+    <string name="action_clear_search">ЦӀена лехамаш</string>
+    <string name="action_close_search">ДӀакъовла лехар</string>
+    <string name="action_more">Кхин а акцеш</string>
+    <string name="a11y_expanded">Шордина</string>
+    <string name="a11y_collapsed">Доьхна</string>
+    <string name="a11y_loading_messages">Хаамаш чубохуш</string>
+    <string name="conversations_empty_title">Цкъачунна цхьа а хаам бац</string>
+    <string name="conversations_empty_subtitle">ЧуйогӀу СМС кхузахь гучуер ю .</string>
+    <string name="conversations_search_empty">«%1$s» -на хӀумма а ца карийна</string>
+    <string name="conversations_load_error">Хаамаш чубаха аьтто ца баьлла</string>
+    <string name="conversation_unknown">Хууш доцу терахь .</string>
+    <string name="conversation_unread_a11y">Ца ешна: %1$d</string>
+    <string name="conversation_select_prompt">Къамел схьахаржа .</string>
+    <string name="retry">Юха хьажа</string>
+
+    <string name="permission_rationale">Хаамаш деша а, дӀасакхачо а, бакъо ло СМС-на, контакташна, телефонна а, хаамашна а тӀекхача</string>
+    <string name="permission_allow">Пурба дала</string>
+    <string name="permission_open_settings">Схьаелла настройкаш</string>
+
+    <string name="default_sms_banner_title">СМС-ан стандартан Ӏалашо яц .</string>
+    <string name="default_sms_banner_action">Стандарт санна хӀоттаде .</string>
+
+    <string name="chat_back">Юха</string>
+    <string name="chat_empty">Цкъачунна цхьа а хаам бац</string>
+    <string name="chat_new_hint">Хьалхара хаам язбар .</string>
+    <string name="chat_input_placeholder">Хаам</string>
+    <string name="chat_send">Дахийта</string>
+    <string name="chat_mms_placeholder">Медиа-хаам (ММС)</string>
+    <string name="chat_status_sending">ДӀахьажош</string>
+    <string name="chat_status_sent">ДӀадахьийтар</string>
+    <string name="chat_status_delivered">ДӀакхаьчна</string>
+    <string name="chat_status_not_delivered">ДӀа ца кхачийна .</string>
+    <string name="chat_status_failed">Ца хьажийна .</string>
+    <string name="chat_sim_choose_title">ДӀахьажийта .</string>
+    <string name="chat_sim_default">СИМ-карта стандартан</string>
+    <string name="chat_sim_default_with">СИМ-карта стандартан (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Хаамаш дӀасабаржо стандартан SMS-программа е .</string>
+    <string name="chat_send_failed_permission">СМС-ца хаамаш дӀасакхачо бакъо ло</string>
+    <string name="chat_send_failed_generic">Хаам дӀакхачо аьтто ца баьлла</string>
+    <string name="chat_load_error">Хаамаш чубаха аьтто ца баьлла</string>
+
+    <string name="new_message_title">Керла хаам</string>
+    <string name="new_message_phone_label">Телефонан номер</string>
+    <string name="new_message_start">Яздан</string>
+    <string name="cancel">дӀадакха</string>
+
+    <string name="notification_channel_messages">Хаамаш</string>
+    <string name="notification_channel_description">ЧуйогӀу СМС</string>
+
+    <string name="date_today">Тахана</string>
+    <string name="date_yesterday">Селхана</string>
+
+    <string name="delete">ДӀадаккха</string>
+    <string name="chat_message_menu_copy">Копировать дан .</string>
+    <string name="chat_message_menu_delete">ДӀадаккха</string>
+    <string name="chat_delete_message_title">ДӀадаккха хаам?</string>
+    <string name="chat_delete_message_text">Хаам гуттаренна а дӀабаьккхина хир бу.</string>
+    <string name="chat_delete_failed">Хаам дӀабаккха аьтто ца баьлла</string>
+    <string name="chat_copied">Коп йина</string>
+    <string name="chat_retry_action">Юха дӀахьажо хьажа</string>
+    <string name="chat_action_call">Кхайкхар</string>
+    <string name="chat_action_contact">Схьайиллина контакт</string>
+    <string name="chat_action_add_contact">Контакташна тӀетоха .</string>
+
+    <string name="conversations_menu_delete">Къамел дӀадаккха</string>
+    <string name="conversations_delete_title">Къамел дӀадаккха?</string>
+    <string name="conversations_delete_text">%1$s долу массо хаамаш гуттаренна а дӀабохур бу.</string>
+    <string name="conversations_deleted">Къамел дӀадаьккхина</string>
+    <string name="conversations_delete_failed">Къамел дӀадаккха аьтто ца баьлла</string>
+    <string name="conversations_action_settings">Настройкаш</string>
+    <string name="conversations_menu_archive">Архив</string>
+    <string name="conversations_menu_unarchive">Архив дӀаяккха</string>
+    <string name="conversations_menu_block">Блокан номер 1 .</string>
+    <string name="conversations_block_title">Блок номер юй?</string>
+    <string name="conversations_block_text">%1$s чуьра хаамаш къайлабаьхна хир бу, хьуна хаамаш хир бац.</string>
+    <string name="conversations_block_confirm">Блок</string>
+    <string name="conversations_archived">Къамел архивехь ду</string>
+    <string name="conversations_blocked">Лоьмар дӀакъевлина</string>
+
+    <string name="archive_title">Архив</string>
+    <string name="archive_empty_title">Архив яьсса ю .</string>
+    <string name="archive_empty_subtitle">Ахь архивехь латтош долу къамелаш кхузахь гучудер ду .</string>
+    <string name="archive_load_error">Архив чуяккха аьтто ца баьлла</string>
+
+    <string name="blocked_title">ДӀакъевлина терахьаш .</string>
+    <string name="blocked_empty_title">Блокированни номерш яц</string>
+    <string name="blocked_empty_subtitle">Блокированни номерш тӀера хаамаш къайлабаьхна бу, шуна хаам ца бо</string>
+    <string name="blocked_unblock">Блокировка дӀаяккха</string>
+    <string name="blocked_load_error">ДӀакъевлина терахьаш чудаха аьтто ца баьлла</string>
+
+    <string name="settings_title">Настройкаш</string>
+    <string name="settings_section_appearance">Куц</string>
+    <string name="settings_theme_title">Тема</string>
+    <string name="settings_theme_system">Система</string>
+    <string name="settings_theme_light">Серло</string>
+    <string name="settings_theme_dark">Бодане</string>
+    <string name="settings_dynamic_color_title">Динамикан басарш .</string>
+    <string name="settings_dynamic_color_summary">Android 12 а, цул тӀаьхьа керлачу а версишкахь обойн басарш леладе .</string>
+    <string name="settings_language">Мотт</string>
+    <string name="settings_language_system">Системан мотт .</string>
+    <string name="language_search_empty">«%1$s» меттанаш ца карийна.</string>
+    <string name="settings_section_notifications">Хаамбарш</string>
+    <string name="settings_notifications_title">ЧудогӀучу хаамех лаьцна хаамаш</string>
+    <string name="settings_notifications_summary">Керлачу СМС-на хаамаш а, сиха жоп а гайта</string>
+    <string name="settings_notification_channel">Системан хаамийн параметраш</string>
+    <string name="settings_notification_channel_summary">Звук, вибраци а, новкъарло ма е</string>
+    <string name="settings_section_default_sim">СИМ-карта стандартан</string>
+    <string name="settings_default_sim_system">Системан стандарт</string>
+    <string name="settings_section_widgets">ЦӀера экран</string>
+    <string name="settings_add_widget_title">ТӀетоха виджет</string>
+    <string name="settings_add_widget_summary">ТӀаьхьарчу хенахь коьртачу экран тӀехь дина къамелаш</string>
+    <string name="settings_section_about">Лаьцна</string>
+    <string name="settings_version">Верси %1$s ю</string>
+    <string name="settings_about_privacy">Хаамаш боьшуш а, латтош а бу оцу гӀирсехь бен. Аппликацино хӀумма а ца дохьуьйту сете.</string>
+
+    <string name="notification_action_reply">Жопдалар</string>
+    <string name="notification_action_mark_read">Дешар санна билгалдаккха</string>
+    <string name="notification_reply_label">Хаам</string>
+    <string name="notification_you">Хьо</string>
+
+    <string name="widget_title">Хаамаш</string>
+    <string name="widget_empty">Цкъачунна цхьа а хаам бац</string>
+    <string name="widget_no_permission">Хаамашна тӀекхача аьтто бац .</string>
+    <string name="widget_no_permission_hint">Апп схьаелла, цу тӀе кхача бакъо ло .</string>
+    <string name="widget_description">ТӀаьхьарчу хенахь коьртачу экран тӀехь дина къамелаш</string>
+    <string name="shortcut_new_message">Керла хаам</string>
+    <string name="shortcut_archive">Архив</string>
+    <string name="shortcut_chat_long">Чат %1$s -ца</string>
+</resources>

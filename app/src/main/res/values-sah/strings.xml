@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Суруктар</string>
+
+    <string name="search_label">Көрдөө</string>
+    <string name="action_clear_search">Ыраас көрдөөһүн</string>
+    <string name="action_close_search">Көрдөөһүнү саб</string>
+    <string name="action_more">Өссө элбэх дьайыылар</string>
+    <string name="a11y_expanded">Кэҥэтиллибит</string>
+    <string name="a11y_collapsed">Сууллубут</string>
+    <string name="a11y_loading_messages">Суруктары тиэйии</string>
+    <string name="conversations_empty_title">Билиҥҥитэ сурук суох</string>
+    <string name="conversations_empty_subtitle">Киирэр СМС манна көстүөҕэ</string>
+    <string name="conversations_search_empty">“%1$s” туох да булуллубатах</string>
+    <string name="conversations_load_error">Суруктары киллэрэр кыах суох</string>
+    <string name="conversation_unknown">Биллибэт нүөмэр</string>
+    <string name="conversation_unread_a11y">Аахыллыбатах: %1$d</string>
+    <string name="conversation_select_prompt">Кэпсэтиини талыҥ</string>
+    <string name="retry">Хата сатаа</string>
+
+    <string name="permission_rationale">Суруктары ааҕар уонна ыытар туһугар, СМС-ка, контактарга, төлөпүөҥҥэ уонна биллэриилэргэ киириини көҥүллүүр</string>
+    <string name="permission_allow">Көҥүллээ</string>
+    <string name="permission_open_settings">Настройкалары арый</string>
+
+    <string name="default_sms_banner_title">Үгэс буолбут СМС-бырагыраама буолбатах</string>
+    <string name="default_sms_banner_action">По умолчанию туруор</string>
+
+    <string name="chat_back">Кэтэх</string>
+    <string name="chat_empty">Билиҥҥитэ сурук суох</string>
+    <string name="chat_new_hint">Бастакы сурук суруй</string>
+    <string name="chat_input_placeholder">Биллэрии</string>
+    <string name="chat_send">Ыыт</string>
+    <string name="chat_mms_placeholder">Медиа-сурук (MMS)</string>
+    <string name="chat_status_sending">Ыытыы</string>
+    <string name="chat_status_sent">Ыытта</string>
+    <string name="chat_status_delivered">Туттарыллыбыт</string>
+    <string name="chat_status_not_delivered">Тиэрдиллибэтэх</string>
+    <string name="chat_status_failed">Ыытыллыбатах</string>
+    <string name="chat_sim_choose_title">Мантан ыыт</string>
+    <string name="chat_sim_default">СИМ-карта</string>
+    <string name="chat_sim_default_with">SIM-карта (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Суруктары ыытар SMS-приложение оҥор</string>
+    <string name="chat_send_failed_permission">Суруктары ыытарга SMS киириини көҥүллээ</string>
+    <string name="chat_send_failed_generic">Сурук кыайан ыытыллыбата</string>
+    <string name="chat_load_error">Суруктары киллэрэр кыах суох</string>
+
+    <string name="new_message_title">Саҥа сурук</string>
+    <string name="new_message_phone_label">Телефон нүөмэрэ</string>
+    <string name="new_message_start">Суруй</string>
+    <string name="cancel">Соттор</string>
+
+    <string name="notification_channel_messages">Суруктар</string>
+    <string name="notification_channel_description">Киирэр СМС</string>
+
+    <string name="date_today">Бүгүн</string>
+    <string name="date_yesterday">Бэҕэһээ</string>
+
+    <string name="delete">Соттор</string>
+    <string name="chat_message_menu_copy">Копия</string>
+    <string name="chat_message_menu_delete">Соттор</string>
+    <string name="chat_delete_message_title">Сурук соттор дуо?</string>
+    <string name="chat_delete_message_text">Сообщение навсегда будет удалено.</string>
+    <string name="chat_delete_failed">Суругу кыайан сотторбото</string>
+    <string name="chat_copied">Копированнай</string>
+    <string name="chat_retry_action">Ыытан көр</string>
+    <string name="chat_action_call">Ыҥырыы</string>
+    <string name="chat_action_contact">Контакт арый</string>
+    <string name="chat_action_add_contact">Контакттарга эбии</string>
+
+    <string name="conversations_menu_delete">Кэпсэтиини соттор</string>
+    <string name="conversations_delete_title">Кэпсэтиини соттор?</string>
+    <string name="conversations_delete_text">%1$s-таах суруктар бары быстах кэмҥэ сотуллуохтара.</string>
+    <string name="conversations_deleted">Кэпсэтии сотулунна</string>
+    <string name="conversations_delete_failed">Кэпсэтиини кыайан суох оҥорбото</string>
+    <string name="conversations_action_settings">Настройкалар</string>
+    <string name="conversations_menu_archive">Архыып</string>
+    <string name="conversations_menu_unarchive">Архыыптан таһаар</string>
+    <string name="conversations_menu_block">Блок нүөмэрэ</string>
+    <string name="conversations_block_title">Блок нүөмэрэ?</string>
+    <string name="conversations_block_text">%1$s суруктара кистэлэниэхтэрэ уонна биллэриилэри ылыаххыт суоҕа.</string>
+    <string name="conversations_block_confirm">Блоктаа</string>
+    <string name="conversations_archived">Кэпсэтии архыыптаммыт</string>
+    <string name="conversations_blocked">Нүөмэр блокировкаламмыт</string>
+
+    <string name="archive_title">Архыып</string>
+    <string name="archive_empty_title">Архыып кураанах</string>
+    <string name="archive_empty_subtitle">Архыыптаабыт кэпсэтиилэргит манна көстүөхтэрэ</string>
+    <string name="archive_load_error">Архыыбы кыайан тиэйбэтэ</string>
+
+    <string name="blocked_title">Блокированнай нүөмэрдэр</string>
+    <string name="blocked_empty_title">Блокированнай нүөмэрдэр суохтар</string>
+    <string name="blocked_empty_subtitle">Блокированнай нүөмэрдэртэн суруктар кистэлэҥнэр уонна эйиэхэ биллэрбэттэр</string>
+    <string name="blocked_unblock">Блокировканы арый</string>
+    <string name="blocked_load_error">Блокированнай нүөмэрдэри кыайан киллэрбэтэ</string>
+
+    <string name="settings_title">Настройкалар</string>
+    <string name="settings_section_appearance">Тас көрүҥ</string>
+    <string name="settings_theme_title">Тема</string>
+    <string name="settings_theme_system">Система</string>
+    <string name="settings_theme_light">Сырдык</string>
+    <string name="settings_theme_dark">Хараҥа</string>
+    <string name="settings_dynamic_color_title">Динамическай өҥнөр</string>
+    <string name="settings_dynamic_color_summary">Android 12 уонна саҥа версияларга обойдар өҥнөрүн туттуҥ</string>
+    <string name="settings_language">Тыл</string>
+    <string name="settings_language_system">Систиэмэ тыла</string>
+    <string name="language_search_empty">“%1$s” тыллара булуллубатах</string>
+    <string name="settings_section_notifications">Биллэриилэр</string>
+    <string name="settings_notifications_title">Киирэр сурук биллэриилэрэ</string>
+    <string name="settings_notifications_summary">Саҥа СМС-ка биллэриилэри уонна түргэн хоруйу көрдөр</string>
+    <string name="settings_notification_channel">Систиэмэ биллэриитин настройкалара</string>
+    <string name="settings_notification_channel_summary">Тыас, вибрация уонна Мэһэйдээмэ</string>
+    <string name="settings_section_default_sim">СИМ-карта</string>
+    <string name="settings_default_sim_system">Систиэмэ умолчаниета</string>
+    <string name="settings_section_widgets">Главнай экран</string>
+    <string name="settings_add_widget_title">Виджет эбэн биэр</string>
+    <string name="settings_add_widget_summary">Кэлиҥҥи кэпсэтиилэр дьиэ экраныгар</string>
+    <string name="settings_section_about">Туһунан</string>
+    <string name="settings_version">%1$s версия</string>
+    <string name="settings_about_privacy">Суруктары бу тэрилгэ эрэ ааҕаллар уонна харайаллар. Приложение ситимҥэ тугу да ыыппат.</string>
+
+    <string name="notification_action_reply">Хоруй</string>
+    <string name="notification_action_mark_read">Аахпыт курдук бэлиэтээ</string>
+    <string name="notification_reply_label">Биллэрии</string>
+    <string name="notification_you">Эн</string>
+
+    <string name="widget_title">Суруктар</string>
+    <string name="widget_empty">Билиҥҥитэ сурук суох</string>
+    <string name="widget_no_permission">Сообщенияларга киирии суох</string>
+    <string name="widget_no_permission_hint">Приложениены арый уонна киириини көҥүллээ</string>
+    <string name="widget_description">Кэлиҥҥи кэпсэтиилэр дьиэ экраныгар</string>
+    <string name="shortcut_new_message">Саҥа сурук</string>
+    <string name="shortcut_archive">Архыып</string>
+    <string name="shortcut_chat_long">%1$s кытта кэпсэт</string>
+</resources>

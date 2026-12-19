@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">መልዕክቶች</string>
+
+    <string name="search_label">ፈልግ</string>
+    <string name="action_clear_search">ፍለጋን አጽዳ</string>
+    <string name="action_close_search">ፍለጋን ዝጋ</string>
+    <string name="action_more">ተጨማሪ ድርጊቶች</string>
+    <string name="a11y_expanded">ተስፋፋ</string>
+    <string name="a11y_collapsed">ወድቋል</string>
+    <string name="a11y_loading_messages">መልዕክቶችን በመጫን ላይ</string>
+    <string name="conversations_empty_title">እስካሁን ምንም መልዕክቶች የሉም</string>
+    <string name="conversations_empty_subtitle">ገቢ ኤስኤምኤስ እዚህ ይታያል</string>
+    <string name="conversations_search_empty">ለ\"%1$s\" ምንም አልተገኘም</string>
+    <string name="conversations_load_error">መልዕክቶችን መጫን አልተቻለም</string>
+    <string name="conversation_unknown">ያልታወቀ ቁጥር</string>
+    <string name="conversation_unread_a11y">ያልተነበበ፡ %1$d</string>
+    <string name="conversation_select_prompt">ውይይት ይምረጡ</string>
+    <string name="retry">እንደገና ይሞክሩ</string>
+
+    <string name="permission_rationale">መልዕክቶችን ለማንበብ እና ለመላክ፣ ወደ ኤስኤምኤስ፣ አድራሻዎች፣ ስልክ እና ማሳወቂያዎች መዳረሻ ይፍቀዱ</string>
+    <string name="permission_allow">ፍቀድ</string>
+    <string name="permission_open_settings">ቅንብሮችን ይክፈቱ</string>
+
+    <string name="default_sms_banner_title">ነባሪ የኤስኤምኤስ መተግበሪያ አይደለም።</string>
+    <string name="default_sms_banner_action">እንደ ነባሪ አዘጋጅ</string>
+
+    <string name="chat_back">ተመለስ</string>
+    <string name="chat_empty">እስካሁን ምንም መልዕክቶች የሉም</string>
+    <string name="chat_new_hint">የመጀመሪያውን መልእክት ጻፍ</string>
+    <string name="chat_input_placeholder">መልእክት</string>
+    <string name="chat_send">ላክ</string>
+    <string name="chat_mms_placeholder">የሚዲያ መልእክት (ኤምኤምኤስ)</string>
+    <string name="chat_status_sending">በመላክ ላይ</string>
+    <string name="chat_status_sent">ተልኳል።</string>
+    <string name="chat_status_delivered">ደረሰ</string>
+    <string name="chat_status_not_delivered">አልደረሰም።</string>
+    <string name="chat_status_failed">አልተላከም።</string>
+    <string name="chat_sim_choose_title">ከ ላክ</string>
+    <string name="chat_sim_default">ነባሪ ሲም</string>
+    <string name="chat_sim_default_with">ነባሪ ሲም (%1$s)</string>
+    <string name="chat_sim_fallback">ሲም %1$d</string>
+    <string name="chat_send_failed_not_default">መልዕክቶችን ለመላክ ነባሪ የኤስኤምኤስ መተግበሪያ አድርግ</string>
+    <string name="chat_send_failed_permission">መልዕክቶችን ለመላክ የኤስኤምኤስ መዳረሻ ፍቀድ</string>
+    <string name="chat_send_failed_generic">መልዕክቱን መላክ አልተቻለም</string>
+    <string name="chat_load_error">መልዕክቶችን መጫን አልተቻለም</string>
+
+    <string name="new_message_title">አዲስ መልእክት</string>
+    <string name="new_message_phone_label">ስልክ ቁጥር</string>
+    <string name="new_message_start">ጻፍ</string>
+    <string name="cancel">ሰርዝ</string>
+
+    <string name="notification_channel_messages">መልዕክቶች</string>
+    <string name="notification_channel_description">ገቢ ኤስኤምኤስ</string>
+
+    <string name="date_today">ዛሬ</string>
+    <string name="date_yesterday">ትናንት</string>
+
+    <string name="delete">ሰርዝ</string>
+    <string name="chat_message_menu_copy">ቅዳ</string>
+    <string name="chat_message_menu_delete">ሰርዝ</string>
+    <string name="chat_delete_message_title">መልእክት ይሰረዝ?</string>
+    <string name="chat_delete_message_text">መልእክቱ እስከመጨረሻው ይሰረዛል።</string>
+    <string name="chat_delete_failed">መልእክቱን መሰረዝ አልተቻለም</string>
+    <string name="chat_copied">ተገልብጧል</string>
+    <string name="chat_retry_action">ለመላክ እንደገና ይሞክሩ</string>
+    <string name="chat_action_call">ይደውሉ</string>
+    <string name="chat_action_contact">እውቂያን ይክፈቱ</string>
+    <string name="chat_action_add_contact">ወደ እውቂያዎች ያክሉ</string>
+
+    <string name="conversations_menu_delete">ውይይት ሰርዝ</string>
+    <string name="conversations_delete_title">ውይይት ይሰረዝ?</string>
+    <string name="conversations_delete_text">%1$s ያላቸው ሁሉም መልዕክቶች እስከመጨረሻው ይሰረዛሉ።</string>
+    <string name="conversations_deleted">ውይይት ተሰርዟል።</string>
+    <string name="conversations_delete_failed">ውይይቱን መሰረዝ አልተቻለም</string>
+    <string name="conversations_action_settings">ቅንብሮች</string>
+    <string name="conversations_menu_archive">ማህደር</string>
+    <string name="conversations_menu_unarchive">ከማህደር አውጣ</string>
+    <string name="conversations_menu_block">አግድ ቁጥር</string>
+    <string name="conversations_block_title">ቁጥር ታግዷል?</string>
+    <string name="conversations_block_text">ከ%1$s የሚመጡ መልዕክቶች ይደበቃሉ እና ማሳወቂያዎችን አያገኙም።</string>
+    <string name="conversations_block_confirm">አግድ</string>
+    <string name="conversations_archived">ውይይት በማህደር ተቀምጧል</string>
+    <string name="conversations_blocked">ቁጥር ታግዷል</string>
+
+    <string name="archive_title">ማህደር</string>
+    <string name="archive_empty_title">ማህደር ባዶ ነው።</string>
+    <string name="archive_empty_subtitle">በማህደር ያስቀመጥካቸው ንግግሮች እዚህ ይታያሉ</string>
+    <string name="archive_load_error">ማህደሩን መጫን አልተቻለም</string>
+
+    <string name="blocked_title">የታገዱ ቁጥሮች</string>
+    <string name="blocked_empty_title">ምንም የታገዱ ቁጥሮች የሉም</string>
+    <string name="blocked_empty_subtitle">ከታገዱ ቁጥሮች የሚመጡ መልዕክቶች ተደብቀዋል እና አያሳውቁዎትም።</string>
+    <string name="blocked_unblock">እገዳ አንሳ</string>
+    <string name="blocked_load_error">የታገዱ ቁጥሮችን መጫን አልተቻለም</string>
+
+    <string name="settings_title">ቅንብሮች</string>
+    <string name="settings_section_appearance">መልክ</string>
+    <string name="settings_theme_title">ጭብጥ</string>
+    <string name="settings_theme_system">ስርዓት</string>
+    <string name="settings_theme_light">ብርሃን</string>
+    <string name="settings_theme_dark">ጨለማ</string>
+    <string name="settings_dynamic_color_title">ተለዋዋጭ ቀለሞች</string>
+    <string name="settings_dynamic_color_summary">በአንድሮይድ 12 እና ከዚያ በላይ ላይ የግድግዳ ወረቀት ቀለሞችን ተጠቀም</string>
+    <string name="settings_language">ቋንቋ</string>
+    <string name="settings_language_system">የስርዓት ቋንቋ</string>
+    <string name="language_search_empty">ለ\"%1$s\" ምንም ቋንቋዎች አልተገኙም</string>
+    <string name="settings_section_notifications">ማሳወቂያዎች</string>
+    <string name="settings_notifications_title">የገቢ መልእክት ማሳወቂያዎች</string>
+    <string name="settings_notifications_summary">ለአዲስ ኤስኤምኤስ ማሳወቂያዎችን አሳይ እና ፈጣን ምላሽ</string>
+    <string name="settings_notification_channel">የስርዓት ማሳወቂያ ቅንብሮች</string>
+    <string name="settings_notification_channel_summary">ድምፅ፣ ንዝረት እና አትረብሽ</string>
+    <string name="settings_section_default_sim">ነባሪ ሲም</string>
+    <string name="settings_default_sim_system">የስርዓት ነባሪ</string>
+    <string name="settings_section_widgets">የመነሻ ማያ ገጽ</string>
+    <string name="settings_add_widget_title">መግብር አክል</string>
+    <string name="settings_add_widget_summary">በመነሻ ማያ ገጽ ላይ የቅርብ ጊዜ ንግግሮች</string>
+    <string name="settings_section_about">ስለ</string>
+    <string name="settings_version">ስሪት %1$s</string>
+    <string name="settings_about_privacy">መልዕክቶች የሚነበቡ እና የሚቀመጡት በዚህ መሳሪያ ላይ ብቻ ነው። መተግበሪያው ወደ አውታረ መረቡ ምንም አይልክም።</string>
+
+    <string name="notification_action_reply">መልስ</string>
+    <string name="notification_action_mark_read">እንደተነበበ ምልክት አድርግበት</string>
+    <string name="notification_reply_label">መልእክት</string>
+    <string name="notification_you">አንተ</string>
+
+    <string name="widget_title">መልዕክቶች</string>
+    <string name="widget_empty">እስካሁን ምንም መልዕክቶች የሉም</string>
+    <string name="widget_no_permission">የመልእክት መዳረሻ የለም።</string>
+    <string name="widget_no_permission_hint">መተግበሪያውን ይክፈቱ እና መዳረሻ ይፍቀዱ</string>
+    <string name="widget_description">በመነሻ ማያ ገጽ ላይ የቅርብ ጊዜ ንግግሮች</string>
+    <string name="shortcut_new_message">አዲስ መልእክት</string>
+    <string name="shortcut_archive">ማህደር</string>
+    <string name="shortcut_chat_long">ከ%1$s ጋር ተወያይ</string>
+</resources>

@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Pesan</string>
+
+    <string name="search_label">Terdaram</string>
+    <string name="action_clear_search">Jelasken pencarian</string>
+    <string name="action_close_search">Tutup pencarian</string>
+    <string name="action_more">Lebih melala tindaken .</string>
+    <string name="a11y_expanded">Iperbesar</string>
+    <string name="a11y_collapsed">Runtuh</string>
+    <string name="a11y_loading_messages">Muat pesan</string>
+    <string name="conversations_empty_title">La lit pesanna .</string>
+    <string name="conversations_empty_subtitle">SMS si masuk kari muncul i jenda .</string>
+    <string name="conversations_search_empty">La lit si idatken guna “%1$s” .</string>
+    <string name="conversations_load_error">La banci muat pesan</string>
+    <string name="conversation_unknown">Nomor si la iteh .</string>
+    <string name="conversation_unread_a11y">Labo terbaca: %1$d</string>
+    <string name="conversation_select_prompt">Pilih sada percakapen .</string>
+    <string name="retry">Cubaken mulihi</string>
+
+    <string name="permission_rationale">Guna ngoge ras ngirim pesan, bereken akses ku SMS, kontak, telepon ras pemberitahuan .</string>
+    <string name="permission_allow">Pediat</string>
+    <string name="permission_open_settings">Buka pengaturen</string>
+
+    <string name="default_sms_banner_title">Labo aplikasi SMS si bawaan .</string>
+    <string name="default_sms_banner_action">Aturken bagi si enggo ibahan .</string>
+
+    <string name="chat_back">Ulih</string>
+    <string name="chat_empty">La lit pesanna .</string>
+    <string name="chat_new_hint">Tulisken berita si pemena .</string>
+    <string name="chat_input_placeholder">Pesan</string>
+    <string name="chat_send">Kirim</string>
+    <string name="chat_mms_placeholder">Pesan media (MMS) .</string>
+    <string name="chat_status_sending">Ngirim</string>
+    <string name="chat_status_sent">Isuruh</string>
+    <string name="chat_status_delivered">Taruhken</string>
+    <string name="chat_status_not_delivered">Labo isampatina .</string>
+    <string name="chat_status_failed">Labo ikirimken</string>
+    <string name="chat_sim_choose_title">Kirimken i bas .</string>
+    <string name="chat_sim_default">SIM si enggo ibahan</string>
+    <string name="chat_sim_default_with">SIM si enggo ibahan (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Erbahan Pesan jadi aplikasi SMS si default guna ikirimken .</string>
+    <string name="chat_send_failed_permission">Ibereken akses SMS guna ngirim pesan .</string>
+    <string name="chat_send_failed_generic">Labo banci ikirimken pesan e .</string>
+    <string name="chat_load_error">La banci muat pesan</string>
+
+    <string name="new_message_title">Pesan si mbaru</string>
+    <string name="new_message_phone_label">Nomor telepon .</string>
+    <string name="new_message_start">Suratken</string>
+    <string name="cancel">la surung</string>
+
+    <string name="notification_channel_messages">Pesan</string>
+    <string name="notification_channel_description">SMS si masuk .</string>
+
+    <string name="date_today">Wari enda</string>
+    <string name="date_yesterday">Nderbih</string>
+
+    <string name="delete">Hapus</string>
+    <string name="chat_message_menu_copy">Salin .</string>
+    <string name="chat_message_menu_delete">Hapus</string>
+    <string name="chat_delete_message_title">Hapus nge pesan e?</string>
+    <string name="chat_delete_message_text">Pesan e ihapus seh rasa lalap.</string>
+    <string name="chat_delete_failed">La banci ihapusndu pesan e .</string>
+    <string name="chat_copied">Isalin</string>
+    <string name="chat_retry_action">Cuba kirimken mulihi .</string>
+    <string name="chat_action_call">Dilo</string>
+    <string name="chat_action_contact">Buka kontak .</string>
+    <string name="chat_action_add_contact">Tambahken ku kontak .</string>
+
+    <string name="conversations_menu_delete">Hapus percakapen</string>
+    <string name="conversations_delete_title">Hapus percakapen?</string>
+    <string name="conversations_delete_text">Kerina pesan si lit %1$s ihapus secara permanen.</string>
+    <string name="conversations_deleted">Percakapen enggo ihapus</string>
+    <string name="conversations_delete_failed">La banci ihapus percakapen e .</string>
+    <string name="conversations_action_settings">Pengaturan</string>
+    <string name="conversations_menu_archive">Arsip</string>
+    <string name="conversations_menu_unarchive">La arsipken</string>
+    <string name="conversations_menu_block">Nomor blok 1 .</string>
+    <string name="conversations_block_title">Nomor blok si lit?</string>
+    <string name="conversations_block_text">Pesan-pesan i bas %1$s nari ibuniken janah la idatndu pemberitahuan.</string>
+    <string name="conversations_block_confirm">Tutup</string>
+    <string name="conversations_archived">Percakapen enggo iarsipken .</string>
+    <string name="conversations_blocked">Nomor si iblokir</string>
+
+    <string name="archive_title">Arsip</string>
+    <string name="archive_empty_title">Arsip enggo kosong .</string>
+    <string name="archive_empty_subtitle">Percakapen si iarsipkenndu kari muncul i jenda .</string>
+    <string name="archive_load_error">La banci muat arsip e .</string>
+
+    <string name="blocked_title">Angka si iblokir</string>
+    <string name="blocked_empty_title">La lit nomor si iblokir .</string>
+    <string name="blocked_empty_subtitle">Pesan i bas nomor si iblokir nari ibuniken janah la ipebetehken man bandu .</string>
+    <string name="blocked_unblock">Buka blokir</string>
+    <string name="blocked_load_error">La banci muat nomor si iblokir .</string>
+
+    <string name="settings_title">Pengaturan</string>
+    <string name="settings_section_appearance">Idahna</string>
+    <string name="settings_theme_title">Tema</string>
+    <string name="settings_theme_system">Sistem</string>
+    <string name="settings_theme_light">Terang</string>
+    <string name="settings_theme_dark">Gelap</string>
+    <string name="settings_dynamic_color_title">Warna si dinamis .</string>
+    <string name="settings_dynamic_color_summary">Gunaken warna wallpaper si lit bas Android 12 ras si mbaru .</string>
+    <string name="settings_language">Bahasa</string>
+    <string name="settings_language_system">Bahasa sistem .</string>
+    <string name="language_search_empty">La lit bahasa si idatken guna “%1$s”</string>
+    <string name="settings_section_notifications">Pemberitahuan</string>
+    <string name="settings_notifications_title">Pemberitahuan pesan si masuk .</string>
+    <string name="settings_notifications_summary">Cidahken pemberitahuan ras balasen si pedas man SMS si mbaru .</string>
+    <string name="settings_notification_channel">Pengaturan pemberitahuan sistem .</string>
+    <string name="settings_notification_channel_summary">Sora, getaren ras Ula Ganggu .</string>
+    <string name="settings_section_default_sim">SIM si enggo ibahan</string>
+    <string name="settings_default_sim_system">Sistem si enggo ibahan</string>
+    <string name="settings_section_widgets">Layar utama .</string>
+    <string name="settings_add_widget_title">Tambahken widget</string>
+    <string name="settings_add_widget_summary">Percakapen si mbaru-mbaru enda lit bas layar utama .</string>
+    <string name="settings_section_about">Kerna</string>
+    <string name="settings_version">Versi %1$s</string>
+    <string name="settings_about_privacy">Pesan si ibaca ras isimpan i bas perangkat enda ngenca. Aplikasi e la ngirim kai pe ku jaringan.</string>
+
+    <string name="notification_action_reply">Balasen</string>
+    <string name="notification_action_mark_read">Tandaken bagi si nggo ibaca .</string>
+    <string name="notification_reply_label">Pesan</string>
+    <string name="notification_you">Kam</string>
+
+    <string name="widget_title">Pesan</string>
+    <string name="widget_empty">La lit pesanna .</string>
+    <string name="widget_no_permission">La lit akses ku pesan .</string>
+    <string name="widget_no_permission_hint">Bukalah aplikasi e janah bereken akses .</string>
+    <string name="widget_description">Percakapen si mbaru-mbaru enda lit bas layar utama .</string>
+    <string name="shortcut_new_message">Pesan si mbaru</string>
+    <string name="shortcut_archive">Arsip</string>
+    <string name="shortcut_chat_long">Ercakap-cakap ras %1$s .</string>
+</resources>

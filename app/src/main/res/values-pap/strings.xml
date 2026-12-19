@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Mensahenan</string>
+
+    <string name="search_label">Buska</string>
+    <string name="action_clear_search">Klara búskeda</string>
+    <string name="action_close_search">Sera búskeda</string>
+    <string name="action_more">Mas akshon</string>
+    <string name="a11y_expanded">Ampliá</string>
+    <string name="a11y_collapsed">A basha abou</string>
+    <string name="a11y_loading_messages">Kargando mensahenan</string>
+    <string name="conversations_empty_title">No tin mensahe ainda</string>
+    <string name="conversations_empty_subtitle">SMS entrante lo aparesé aki</string>
+    <string name="conversations_search_empty">No a haña nada pa “%1$s”</string>
+    <string name="conversations_load_error">No por a karga mensahenan</string>
+    <string name="conversation_unknown">Number deskonosí</string>
+    <string name="conversation_unread_a11y">No lesá: %1$d</string>
+    <string name="conversation_select_prompt">Selektá un kombersashon</string>
+    <string name="retry">Purba di nobo</string>
+
+    <string name="permission_rationale">Pa lesa i manda mensahenan, permití akseso na SMS, kontaktonan, telefon i notifikashonnan</string>
+    <string name="permission_allow">Permití</string>
+    <string name="permission_open_settings">Habri settingnan</string>
+
+    <string name="default_sms_banner_title">No ta e app di SMS predeterminá</string>
+    <string name="default_sms_banner_action">Pone komo predeterminá</string>
+
+    <string name="chat_back">Patras</string>
+    <string name="chat_empty">No tin mensahe ainda</string>
+    <string name="chat_new_hint">Skirbi e promé mensahe</string>
+    <string name="chat_input_placeholder">Mensahe</string>
+    <string name="chat_send">Manda</string>
+    <string name="chat_mms_placeholder">Mensahe di media (MMS)</string>
+    <string name="chat_status_sending">Mandando</string>
+    <string name="chat_status_sent">A manda</string>
+    <string name="chat_status_delivered">A entregá</string>
+    <string name="chat_status_not_delivered">No a entregá</string>
+    <string name="chat_status_failed">No a manda</string>
+    <string name="chat_sim_choose_title">Manda for di</string>
+    <string name="chat_sim_default">SIM predeterminá</string>
+    <string name="chat_sim_default_with">SIM predeterminá (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Hasi Mensahenan e app di SMS predeterminá pa manda</string>
+    <string name="chat_send_failed_permission">Permití akseso na SMS pa manda mensahenan</string>
+    <string name="chat_send_failed_generic">No por a manda e mensahe</string>
+    <string name="chat_load_error">No por a karga mensahenan</string>
+
+    <string name="new_message_title">Mensahe nobo</string>
+    <string name="new_message_phone_label">Number di telefon</string>
+    <string name="new_message_start">Skirbi</string>
+    <string name="cancel">Kanselá</string>
+
+    <string name="notification_channel_messages">Mensahenan</string>
+    <string name="notification_channel_description">SMS entrante</string>
+
+    <string name="date_today">Awe</string>
+    <string name="date_yesterday">Ayera</string>
+
+    <string name="delete">Eliminá</string>
+    <string name="chat_message_menu_copy">Kopia</string>
+    <string name="chat_message_menu_delete">Eliminá</string>
+    <string name="chat_delete_message_title">Elimina mensahe?</string>
+    <string name="chat_delete_message_text">E mensahe lo wòrdu eliminá permanentemente.</string>
+    <string name="chat_delete_failed">No por a eliminá e mensahe</string>
+    <string name="chat_copied">Kopia</string>
+    <string name="chat_retry_action">Purba manda di nobo</string>
+    <string name="chat_action_call">Bèl</string>
+    <string name="chat_action_contact">Habri kontakto</string>
+    <string name="chat_action_add_contact">Agregá na kontaktonan</string>
+
+    <string name="conversations_menu_delete">Elimina kombersashon</string>
+    <string name="conversations_delete_title">Elimina kombersashon?</string>
+    <string name="conversations_delete_text">Tur mensahe ku %1$s lo wòrdu eliminá permanentemente.</string>
+    <string name="conversations_deleted">Kombersashon eliminá</string>
+    <string name="conversations_delete_failed">No por a eliminá e kombersashon</string>
+    <string name="conversations_action_settings">Ahustonan</string>
+    <string name="conversations_menu_archive">Archivo</string>
+    <string name="conversations_menu_unarchive">Desarchivá</string>
+    <string name="conversations_menu_block">Number di blòki</string>
+    <string name="conversations_block_title">Number di blòki?</string>
+    <string name="conversations_block_text">Mensahenan di %1$s lo ta skondí i lo bo no haña notifikashon.</string>
+    <string name="conversations_block_confirm">Blòki</string>
+    <string name="conversations_archived">Kombersashon archivá</string>
+    <string name="conversations_blocked">Number blòkiá</string>
+
+    <string name="archive_title">Archivo</string>
+    <string name="archive_empty_title">Archivo ta bashi</string>
+    <string name="archive_empty_subtitle">Kombersashonnan ku bo ta archivá lo aparesé aki</string>
+    <string name="archive_load_error">No por a karga e archivo</string>
+
+    <string name="blocked_title">Numbernan blòkiá</string>
+    <string name="blocked_empty_title">No tin number blòkiá</string>
+    <string name="blocked_empty_subtitle">Mensahenan di numbernan blòkiá ta skondí i no ta notifiká bo</string>
+    <string name="blocked_unblock">Desblokia</string>
+    <string name="blocked_load_error">No por a karga numbernan blòkiá</string>
+
+    <string name="settings_title">Ahustonan</string>
+    <string name="settings_section_appearance">Apariensia</string>
+    <string name="settings_theme_title">Tema</string>
+    <string name="settings_theme_system">Sistema</string>
+    <string name="settings_theme_light">Lus</string>
+    <string name="settings_theme_dark">Sukú</string>
+    <string name="settings_dynamic_color_title">Koló dinámiko</string>
+    <string name="settings_dynamic_color_summary">Usa e koló di e papel di muraya riba Android 12 i mas nobo</string>
+    <string name="settings_language">Idioma</string>
+    <string name="settings_language_system">Idioma di sistema</string>
+    <string name="language_search_empty">No a haña idioma pa “%1$s”</string>
+    <string name="settings_section_notifications">Notifikashonnan</string>
+    <string name="settings_notifications_title">Notifikashonnan di mensahe entrante</string>
+    <string name="settings_notifications_summary">Mustra notifikashonnan i kontesta rápido pa SMS nobo</string>
+    <string name="settings_notification_channel">Konfigurashon di notifikashon di sistema</string>
+    <string name="settings_notification_channel_summary">Zonido, vibrashon i No Molestia</string>
+    <string name="settings_section_default_sim">SIM predeterminá</string>
+    <string name="settings_default_sim_system">Sistema predeterminá</string>
+    <string name="settings_section_widgets">Pantaya di inisio</string>
+    <string name="settings_add_widget_title">Agregá widget</string>
+    <string name="settings_add_widget_summary">Kombersashonnan resien riba e pantaya di inisio</string>
+    <string name="settings_section_about">Tokante</string>
+    <string name="settings_version">Vershon %1$s</string>
+    <string name="settings_about_privacy">Mensahenan ta wòrdu lesá i wardá solamente riba e aparato aki. E app no ​​ta manda nada pa e ret.</string>
+
+    <string name="notification_action_reply">Respondé</string>
+    <string name="notification_action_mark_read">Marka komo lesá</string>
+    <string name="notification_reply_label">Mensahe</string>
+    <string name="notification_you">Abo</string>
+
+    <string name="widget_title">Mensahenan</string>
+    <string name="widget_empty">No tin mensahe ainda</string>
+    <string name="widget_no_permission">No tin akseso na mensahenan</string>
+    <string name="widget_no_permission_hint">Habri e app i permití akseso</string>
+    <string name="widget_description">Kombersashonnan resien riba e pantaya di inisio</string>
+    <string name="shortcut_new_message">Mensahe nobo</string>
+    <string name="shortcut_archive">Archivo</string>
+    <string name="shortcut_chat_long">Chat ku %1$s</string>
+</resources>

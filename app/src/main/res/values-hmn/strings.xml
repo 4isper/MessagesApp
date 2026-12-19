@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Cov lus</string>
+
+    <string name="search_label">Nrhiav</string>
+    <string name="action_clear_search">Tshawb nrhiav kom meej</string>
+    <string name="action_close_search">Kaw kev tshawb nrhiav</string>
+    <string name="action_more">Ntau yam kev ua</string>
+    <string name="a11y_expanded">Nthuav</string>
+    <string name="a11y_collapsed">Poob lawm</string>
+    <string name="a11y_loading_messages">Loading lus</string>
+    <string name="conversations_empty_title">Tseem tsis tau muaj lus</string>
+    <string name="conversations_empty_subtitle">SMS xa tuaj yuav tshwm ntawm no</string>
+    <string name="conversations_search_empty">Tsis pom dab tsi rau \"%1$s\"</string>
+    <string name="conversations_load_error">Tsis tuaj yeem thauj cov lus</string>
+    <string name="conversation_unknown">Tsis paub tus lej</string>
+    <string name="conversation_unread_a11y">Tsis tau nyeem: %1$d</string>
+    <string name="conversation_select_prompt">Xaiv ib qho kev sib tham</string>
+    <string name="retry">Rov sim dua</string>
+
+    <string name="permission_rationale">Txhawm rau nyeem thiab xa cov lus, tso cai nkag mus rau SMS, hu, xov tooj thiab ceeb toom</string>
+    <string name="permission_allow">Tso cai</string>
+    <string name="permission_open_settings">Qhib chaw</string>
+
+    <string name="default_sms_banner_title">Tsis yog lub hauv paus SMS app</string>
+    <string name="default_sms_banner_action">Teem raws li default</string>
+
+    <string name="chat_back">Rov qab</string>
+    <string name="chat_empty">Tseem tsis tau muaj lus</string>
+    <string name="chat_new_hint">Sau thawj zaj lus</string>
+    <string name="chat_input_placeholder">Xov xwm</string>
+    <string name="chat_send">Xa</string>
+    <string name="chat_mms_placeholder">Media lus (MMS)</string>
+    <string name="chat_status_sending">Xa</string>
+    <string name="chat_status_sent">Xa</string>
+    <string name="chat_status_delivered">Muab xa tuaj</string>
+    <string name="chat_status_not_delivered">Tsis xa</string>
+    <string name="chat_status_failed">Tsis xa</string>
+    <string name="chat_sim_choose_title">Xa los ntawm</string>
+    <string name="chat_sim_default">Default SIM</string>
+    <string name="chat_sim_default_with">Default SIM (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Ua Messages lub neej ntawd SMS app xa</string>
+    <string name="chat_send_failed_permission">Tso cai rau SMS nkag mus xa lus</string>
+    <string name="chat_send_failed_generic">Xa lus tsis tau</string>
+    <string name="chat_load_error">Tsis tuaj yeem thauj cov lus</string>
+
+    <string name="new_message_title">Xov xwm tshiab</string>
+    <string name="new_message_phone_label">Xov tooj</string>
+    <string name="new_message_start">Sau</string>
+    <string name="cancel">Tso tseg</string>
+
+    <string name="notification_channel_messages">Cov lus</string>
+    <string name="notification_channel_description">SMS nkag</string>
+
+    <string name="date_today">Hnub no</string>
+    <string name="date_yesterday">Nag hmo</string>
+
+    <string name="delete">Rho tawm</string>
+    <string name="chat_message_menu_copy">Luam</string>
+    <string name="chat_message_menu_delete">Rho tawm</string>
+    <string name="chat_delete_message_title">Rho tawm cov lus?</string>
+    <string name="chat_delete_message_text">Cov lus yuav raug rho tawm mus tas li.</string>
+    <string name="chat_delete_failed">Hloov tsis tau cov lus</string>
+    <string name="chat_copied">Luam tawm</string>
+    <string name="chat_retry_action">Sim xa rov qab</string>
+    <string name="chat_action_call">Hu</string>
+    <string name="chat_action_contact">Qhib hu</string>
+    <string name="chat_action_add_contact">Ntxiv rau kev sib cuag</string>
+
+    <string name="conversations_menu_delete">Rho tawm kev sib tham</string>
+    <string name="conversations_delete_title">Rho tawm kev sib tham?</string>
+    <string name="conversations_delete_text">Tag nrho cov lus nrog %1$s yuav raug muab tshem tawm mus tas li.</string>
+    <string name="conversations_deleted">Kev sib tham deleted</string>
+    <string name="conversations_delete_failed">Hloov tsis tau qhov kev sib tham</string>
+    <string name="conversations_action_settings">Chaw</string>
+    <string name="conversations_menu_archive">Cov ntaub ntawv</string>
+    <string name="conversations_menu_unarchive">Unarchive</string>
+    <string name="conversations_menu_block">Thaiv tus lej</string>
+    <string name="conversations_block_title">Thaiv tus lej?</string>
+    <string name="conversations_block_text">Cov lus los ntawm %1$s yuav raug muab zais thiab koj yuav tsis tau txais kev ceeb toom.</string>
+    <string name="conversations_block_confirm">Thaiv</string>
+    <string name="conversations_archived">Kev sib tham tau khaws tseg</string>
+    <string name="conversations_blocked">Tus naj npawb thaiv</string>
+
+    <string name="archive_title">Cov ntaub ntawv</string>
+    <string name="archive_empty_title">Archive yog khoob</string>
+    <string name="archive_empty_subtitle">Cov kev sib tham uas koj khaws cia yuav tshwm sim ntawm no</string>
+    <string name="archive_load_error">Tsis tuaj yeem thauj khoom archive</string>
+
+    <string name="blocked_title">Thaiv tus lej</string>
+    <string name="blocked_empty_title">Tsis muaj tus lej thaiv</string>
+    <string name="blocked_empty_subtitle">Cov lus los ntawm cov lej raug muab zais thiab tsis ceeb toom koj</string>
+    <string name="blocked_unblock">Tshem tawm</string>
+    <string name="blocked_load_error">Tsis tuaj yeem thauj cov lej thaiv</string>
+
+    <string name="settings_title">Chaw</string>
+    <string name="settings_section_appearance">Qhov tshwm sim</string>
+    <string name="settings_theme_title">Ntsiab lus</string>
+    <string name="settings_theme_system">Qhov system</string>
+    <string name="settings_theme_light">Teeb</string>
+    <string name="settings_theme_dark">Tsaus</string>
+    <string name="settings_dynamic_color_title">Dynamic xim</string>
+    <string name="settings_dynamic_color_summary">Siv cov xim wallpaper ntawm Android 12 thiab tshiab dua</string>
+    <string name="settings_language">Lus</string>
+    <string name="settings_language_system">System lus</string>
+    <string name="language_search_empty">Tsis pom hom lus rau “%1$s”</string>
+    <string name="settings_section_notifications">Kev ceeb toom</string>
+    <string name="settings_notifications_title">Cov lus ceeb toom tuaj</string>
+    <string name="settings_notifications_summary">Qhia cov ntawv ceeb toom thiab teb sai rau SMS tshiab</string>
+    <string name="settings_notification_channel">Kev ceeb toom kev teeb tsa</string>
+    <string name="settings_notification_channel_summary">Suab, vibration thiab Do Not Disturb</string>
+    <string name="settings_section_default_sim">Default SIM</string>
+    <string name="settings_default_sim_system">System default</string>
+    <string name="settings_section_widgets">Tsev tshuaj ntsuam</string>
+    <string name="settings_add_widget_title">Ntxiv widget</string>
+    <string name="settings_add_widget_summary">Kev sib tham tsis ntev los no ntawm lub vijtsam hauv tsev</string>
+    <string name="settings_section_about">Txog</string>
+    <string name="settings_version">Version %1$s</string>
+    <string name="settings_about_privacy">Cov lus tau nyeem thiab khaws cia hauv lub cuab yeej no nkaus xwb. Lub app xa dab tsi rau lub network.</string>
+
+    <string name="notification_action_reply">Teb</string>
+    <string name="notification_action_mark_read">Kos raws li nyeem</string>
+    <string name="notification_reply_label">Xov xwm</string>
+    <string name="notification_you">Koj</string>
+
+    <string name="widget_title">Cov lus</string>
+    <string name="widget_empty">Tseem tsis tau muaj lus</string>
+    <string name="widget_no_permission">Tsis nkag mus rau cov lus</string>
+    <string name="widget_no_permission_hint">Qhib lub app thiab tso cai nkag mus</string>
+    <string name="widget_description">Kev sib tham tsis ntev los no ntawm lub vijtsam hauv tsev</string>
+    <string name="shortcut_new_message">Xov xwm tshiab</string>
+    <string name="shortcut_archive">Cov ntaub ntawv</string>
+    <string name="shortcut_chat_long">Tham nrog %1$s</string>
+</resources>

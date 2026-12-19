@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Habarlar</string>
+
+    <string name="search_label">Gözlemek</string>
+    <string name="action_clear_search">Gözleg arassala</string>
+    <string name="action_close_search">Gözlegi ýapyň</string>
+    <string name="action_more">Has köp hereket</string>
+    <string name="a11y_expanded">Giňeldildi</string>
+    <string name="a11y_collapsed">Apsykyldy</string>
+    <string name="a11y_loading_messages">Habarlary ýüklemek</string>
+    <string name="conversations_empty_title">Entek habar ýok</string>
+    <string name="conversations_empty_subtitle">Gelýän SMS şu ýerde peýda bolar</string>
+    <string name="conversations_search_empty">\"%1$s\" üçin hiç zat tapylmady</string>
+    <string name="conversations_load_error">Habarlary ýükläp bolmady</string>
+    <string name="conversation_unknown">Näbelli belgisi</string>
+    <string name="conversation_unread_a11y">Okalmadyk:%1$d</string>
+    <string name="conversation_select_prompt">Söhbet saýlaň</string>
+    <string name="retry">Gaýtadan synanyşyň</string>
+
+    <string name="permission_rationale">Habarlary okamak we ibermek üçin SMS, aragatnaşyk, telefon we habarnamalara girmäge rugsat beriň</string>
+    <string name="permission_allow">Rugsat beriň</string>
+    <string name="permission_open_settings">Sazlamalary açyň</string>
+
+    <string name="default_sms_banner_title">Adaty SMS programmasy däl</string>
+    <string name="default_sms_banner_action">Dymmaklyk hökmünde düzüň</string>
+
+    <string name="chat_back">Yzyna</string>
+    <string name="chat_empty">Entek habar ýok</string>
+    <string name="chat_new_hint">Ilkinji habary ýazyň</string>
+    <string name="chat_input_placeholder">Habar</string>
+    <string name="chat_send">Iber</string>
+    <string name="chat_mms_placeholder">Mediýa habary (MMS)</string>
+    <string name="chat_status_sending">Ibermek</string>
+    <string name="chat_status_sent">Iberildi</string>
+    <string name="chat_status_delivered">Gowşuryldy</string>
+    <string name="chat_status_not_delivered">Getirilmedi</string>
+    <string name="chat_status_failed">Iberilmedi</string>
+    <string name="chat_sim_choose_title">Iber</string>
+    <string name="chat_sim_default">Bellenen SIM</string>
+    <string name="chat_sim_default_with">Bellenen SIM (%1$s)</string>
+    <string name="chat_sim_fallback">SIM%1$d</string>
+    <string name="chat_send_failed_not_default">Habarlary ibermek üçin adaty SMS programmasy ediň</string>
+    <string name="chat_send_failed_permission">Habar ibermek üçin SMS-e girmäge rugsat beriň</string>
+    <string name="chat_send_failed_generic">Habar iberip bolmady</string>
+    <string name="chat_load_error">Habarlary ýükläp bolmady</string>
+
+    <string name="new_message_title">Täze habar</string>
+    <string name="new_message_phone_label">Telefon belgisi</string>
+    <string name="new_message_start">Writeaz</string>
+    <string name="cancel">Elatyr</string>
+
+    <string name="notification_channel_messages">Habarlar</string>
+    <string name="notification_channel_description">Gelýän SMS</string>
+
+    <string name="date_today">Bu gün</string>
+    <string name="date_yesterday">Düýn</string>
+
+    <string name="delete">Öçür</string>
+    <string name="chat_message_menu_copy">Göçüriň</string>
+    <string name="chat_message_menu_delete">Öçür</string>
+    <string name="chat_delete_message_title">Habary pozuň?</string>
+    <string name="chat_delete_message_text">Habar hemişelik ýok ediler.</string>
+    <string name="chat_delete_failed">Habary pozup bolmady</string>
+    <string name="chat_copied">Göçürildi</string>
+    <string name="chat_retry_action">Ibermäge synanyşyň</string>
+    <string name="chat_action_call">Jaň ediň</string>
+    <string name="chat_action_contact">Aragatnaşyk</string>
+    <string name="chat_action_add_contact">Aragatnaşyklara goşuň</string>
+
+    <string name="conversations_menu_delete">Gepleşigi pozuň</string>
+    <string name="conversations_delete_title">Gepleşigi pozuň?</string>
+    <string name="conversations_delete_text">%1$s bolan ähli habarlar hemişelik ýok ediler.</string>
+    <string name="conversations_deleted">Söhbet öçürildi</string>
+    <string name="conversations_delete_failed">Gepleşigi pozup bilmedim</string>
+    <string name="conversations_action_settings">Sazlamalar</string>
+    <string name="conversations_menu_archive">Arhiw</string>
+    <string name="conversations_menu_unarchive">Unarchive</string>
+    <string name="conversations_menu_block">Blok belgisi</string>
+    <string name="conversations_block_title">Blok belgisi?</string>
+    <string name="conversations_block_text">%1$s-den gelen habarlar gizlener we size habar berilmez.</string>
+    <string name="conversations_block_confirm">Blok</string>
+    <string name="conversations_archived">Söhbet arhiwleşdirildi</string>
+    <string name="conversations_blocked">San bloklandy</string>
+
+    <string name="archive_title">Arhiw</string>
+    <string name="archive_empty_title">Arhiw boş</string>
+    <string name="archive_empty_subtitle">Arhiw eden gepleşikleriňiz şu ýerde peýda bolar</string>
+    <string name="archive_load_error">Arhiwi ýükläp bolmady</string>
+
+    <string name="blocked_title">Blokirlenen sanlar</string>
+    <string name="blocked_empty_title">Bloklanan sanlar ýok</string>
+    <string name="blocked_empty_subtitle">Bloklanan belgilerden gelen habarlar gizlenýär we size habar bermeýär</string>
+    <string name="blocked_unblock">Blokdan çykar</string>
+    <string name="blocked_load_error">Bloklanan sanlary ýükläp bolmady</string>
+
+    <string name="settings_title">Sazlamalar</string>
+    <string name="settings_section_appearance">Daş görnüşi</string>
+    <string name="settings_theme_title">Mowzuk</string>
+    <string name="settings_theme_system">Ulgam</string>
+    <string name="settings_theme_light">Lightagtylyk</string>
+    <string name="settings_theme_dark">Garaňky</string>
+    <string name="settings_dynamic_color_title">Dinamiki reňkler</string>
+    <string name="settings_dynamic_color_summary">Diwar kagyzlarynyň reňklerini Android 12 we has täze ulanyň</string>
+    <string name="settings_language">Dil</string>
+    <string name="settings_language_system">Ulgam dili</string>
+    <string name="language_search_empty">“%1$s” üçin dil tapylmady</string>
+    <string name="settings_section_notifications">Duýduryşlar</string>
+    <string name="settings_notifications_title">Gelýän habar habarnamalary</string>
+    <string name="settings_notifications_summary">Täze SMS üçin bildirişleri we çalt jogap görkeziň</string>
+    <string name="settings_notification_channel">Ulgam habarnamalary</string>
+    <string name="settings_notification_channel_summary">Ses, yrgyldy we biynjalyk etmäň</string>
+    <string name="settings_section_default_sim">Bellenen SIM</string>
+    <string name="settings_default_sim_system">Ulgam deslapky</string>
+    <string name="settings_section_widgets">Baş ekran</string>
+    <string name="settings_add_widget_title">Widjet goşuň</string>
+    <string name="settings_add_widget_summary">Baş ekranda soňky söhbetdeşlikler</string>
+    <string name="settings_section_about">Takmynan</string>
+    <string name="settings_version">Wersiýa%1$s</string>
+    <string name="settings_about_privacy">Habarlar diňe şu enjamda okalýar we saklanýar. Programma tora hiç zat iberenok.</string>
+
+    <string name="notification_action_reply">Jogap ber</string>
+    <string name="notification_action_mark_read">Okalan ýaly belläň</string>
+    <string name="notification_reply_label">Habar</string>
+    <string name="notification_you">Sen</string>
+
+    <string name="widget_title">Habarlar</string>
+    <string name="widget_empty">Entek habar ýok</string>
+    <string name="widget_no_permission">Habarlara giriş ýok</string>
+    <string name="widget_no_permission_hint">Programmany açyň we girmäge rugsat beriň</string>
+    <string name="widget_description">Baş ekranda soňky söhbetdeşlikler</string>
+    <string name="shortcut_new_message">Täze habar</string>
+    <string name="shortcut_archive">Arhiw</string>
+    <string name="shortcut_chat_long">%1$s bilen söhbetdeşlik</string>
+</resources>

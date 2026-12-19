@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Tusagaksat</string>
+
+    <string name="search_label">Qinirniq</string>
+    <string name="action_clear_search">Piijarlugu qinirniq</string>
+    <string name="action_close_search">Matulugu qinirniq</string>
+    <string name="action_more">Qanuiliurutiksakkanniit</string>
+    <string name="a11y_expanded">Angilligiaqtaujuq</string>
+    <string name="a11y_collapsed">Kataksimajuq</string>
+    <string name="a11y_loading_messages">Qaritaujakkut titiraqtaujut</string>
+    <string name="conversations_empty_title">Tusagaksaqtaqanngittuq suli</string>
+    <string name="conversations_empty_subtitle">Tikippalliajut titiqqat saqqinniaqput uvani</string>
+    <string name="conversations_search_empty">Nanijausimajuqanngittuq “%1$s”</string>
+    <string name="conversations_load_error">Titiqqait qaritaujarmuurunnalaunngilat</string>
+    <string name="conversation_unknown">Qaujimajaunngittuq naasautinga</string>
+    <string name="conversation_unread_a11y">Uqalimaaqtausimanngittuq: %1$d</string>
+    <string name="conversation_select_prompt">Niruarlugu uqaqatigiingniq</string>
+    <string name="retry">Uuktukkannirit</string>
+
+    <string name="permission_rationale">Uqalimaarnirmut ammalu aullaqtittinirmut titiqqanik, piviqaqtittilutit tikiutijunnarnirmut SMS-nut, qaujigiarviksanut, uqaalautimut ammalu qaujikkaijjutinut</string>
+    <string name="permission_allow">Piviqaqtinniq</string>
+    <string name="permission_open_settings">Matuingajut aaqqiksimaningit</string>
+
+    <string name="default_sms_banner_title">Qarasaujakkut titiraqattautijjutiunngittuq</string>
+    <string name="default_sms_banner_action">Aaqqiktauluni aaqqiksimanirijauniarluni</string>
+
+    <string name="chat_back">Tunu</string>
+    <string name="chat_empty">Tusagaksaqtaqanngittuq suli</string>
+    <string name="chat_new_hint">Titirarlugu sivulliqpaaq tusagaksaq</string>
+    <string name="chat_input_placeholder">Tusaqtaujuksaq</string>
+    <string name="chat_send">Naksiutiniq</string>
+    <string name="chat_mms_placeholder">Tusagaksalirijikkut tusagaksangat (MMS)</string>
+    <string name="chat_status_sending">Aullaqtittiniq</string>
+    <string name="chat_status_sent">Naksiujjaq</string>
+    <string name="chat_status_delivered">Kajusititaujuq</string>
+    <string name="chat_status_not_delivered">Tunijausimanngittuq</string>
+    <string name="chat_status_failed">Naksiujjausimanngittuq</string>
+    <string name="chat_sim_choose_title">Aullaqtitauluni uvanngat</string>
+    <string name="chat_sim_default">Aaqqiksimanirijanga SIM</string>
+    <string name="chat_sim_default_with">Aaqqiksimanirijanga SIM (%1$s)</string>
+    <string name="chat_sim_fallback">Sim %1$d</string>
+    <string name="chat_send_failed_not_default">Titiqqait aaqqiksimanirijaulutik titiqqanut tujuijjutaulutik</string>
+    <string name="chat_send_failed_permission">Piviqaqtittiluni titiqqanik tujuijjutinik tujuinirmut</string>
+    <string name="chat_send_failed_generic">Naksiujjijunnalaunngilanga tusagaksamik</string>
+    <string name="chat_load_error">Titiqqait qaritaujarmuurunnalaunngilat</string>
+
+    <string name="new_message_title">Nutaaq tusagaksaq</string>
+    <string name="new_message_phone_label">Uqaalautiup naasautinga</string>
+    <string name="new_message_start">Titirarniq</string>
+    <string name="cancel">Qujanaarniq</string>
+
+    <string name="notification_channel_messages">Tusagaksat</string>
+    <string name="notification_channel_description">Tikippalliajut titiqqat</string>
+
+    <string name="date_today">Ullumi</string>
+    <string name="date_yesterday">Ippaksaq</string>
+
+    <string name="delete">Piijaqtaujuq</string>
+    <string name="chat_message_menu_copy">Ajjinga</string>
+    <string name="chat_message_menu_delete">Piijaqtaujuq</string>
+    <string name="chat_delete_message_title">Piiqsilutit tusagaksamik?</string>
+    <string name="chat_delete_message_text">Tusagaksaq piiqtauniaqtuq taimainginnarniaqtuq.</string>
+    <string name="chat_delete_failed">Piirunnanngilara tusagaksaq</string>
+    <string name="chat_copied">Ajjiliuqtaujuq</string>
+    <string name="chat_retry_action">Aullaqtittinasukkannirit</string>
+    <string name="chat_action_call">Uqaalaniq</string>
+    <string name="chat_action_contact">Matuingajuq qaujigiarviksaq</string>
+    <string name="chat_action_add_contact">Ilaliutilugu qaujigiarviksanut</string>
+
+    <string name="conversations_menu_delete">Piirlugu uqaqatigiingniq</string>
+    <string name="conversations_delete_title">Piiqsilutit uqaqatigiingniujumik?</string>
+    <string name="conversations_delete_text">Tamarmik titiqqait %1$s-qaqtut piiqtauniaqput taimanngalimaaq.</string>
+    <string name="conversations_deleted">Uqaqatigiingniq piiqtaujuq</string>
+    <string name="conversations_delete_failed">Piirunnanngilara uqaqatigiingniq</string>
+    <string name="conversations_action_settings">Aaqqiksimaningit</string>
+    <string name="conversations_menu_archive">Tuqquqtausimajut</string>
+    <string name="conversations_menu_unarchive">Tuqquqtausimajunik piijainiq</string>
+    <string name="conversations_menu_block">Iluikkaup naasautinga</string>
+    <string name="conversations_block_title">Naasautinga?</string>
+    <string name="conversations_block_text">Titiqqait %1$s-kunnit ijiqsimaniaqput qaujikkaijjutinik pijjaanngilatit.</string>
+    <string name="conversations_block_confirm">Isurunga</string>
+    <string name="conversations_archived">Uqaqatigiingniq tuqquqtausimajuq</string>
+    <string name="conversations_blocked">Naasautinga nuqqaqtitaujuq</string>
+
+    <string name="archive_title">Tuqquqtausimajut</string>
+    <string name="archive_empty_title">Tuqquqtausimajut inuqanngilat</string>
+    <string name="archive_empty_subtitle">Uqaqatigiigutigisimajatit tuqquqsimajatit uvani saqqinniaqput</string>
+    <string name="archive_load_error">Tigujaujunnalaunngilaq tuqquqtausimajut</string>
+
+    <string name="blocked_title">Nuqqaqtitausimajut naasautit</string>
+    <string name="blocked_empty_title">Nuqqaqtitausimajut naasautit</string>
+    <string name="blocked_empty_subtitle">Titiqqait nuqqaqtitausimajunik naasautinik ijiqsimajut ammalu qaujikkainngilat ilingnik</string>
+    <string name="blocked_unblock">Matuiqsiniq</string>
+    <string name="blocked_load_error">Nuqqaqtitausimajut naasautit qaritaujarmuurunnalaunngilat</string>
+
+    <string name="settings_title">Aaqqiksimaningit</string>
+    <string name="settings_section_appearance">Takunnarninga</string>
+    <string name="settings_theme_title">Pijjutaujuq</string>
+    <string name="settings_theme_system">Pilirijjusiq</string>
+    <string name="settings_theme_light">Uqittuq</string>
+    <string name="settings_theme_dark">Taaqtuq</string>
+    <string name="settings_dynamic_color_title">Asijjiqtaqtut amiangit</string>
+    <string name="settings_dynamic_color_summary">Aturlugu avalumiutaq amiangit Android 12-mi nutaanguniqsanilu</string>
+    <string name="settings_language">Uqausiqtaq</string>
+    <string name="settings_language_system">Qaritaujakkut uqausiq</string>
+    <string name="language_search_empty">Uqausirnik nanisijuqanngittuq “%1$s”-mut</string>
+    <string name="settings_section_notifications">Qaujikkaijjutit</string>
+    <string name="settings_notifications_title">Tikippalliajut tusagaksat qaujikkaijjutit</string>
+    <string name="settings_notifications_summary">Takuksautittilutit qaujikkaijjutinik ammalu kiukautigilutit nutaanut titiqqanut</string>
+    <string name="settings_notification_channel">Qaritaujakkut qaujikkaijjutit aaqqiksimaningit</string>
+    <string name="settings_notification_channel_summary">Nipi, quaqsaarnarniq amma pavvisattailimaniq</string>
+    <string name="settings_section_default_sim">Aaqqiksimanirijanga SIM</string>
+    <string name="settings_default_sim_system">Qaritaujakkut aaqqiksimanirijaujuq</string>
+    <string name="settings_section_widgets">Angirrami takuksaujuq</string>
+    <string name="settings_add_widget_title">Ilaliutilugu qaritaujaralaaq</string>
+    <string name="settings_add_widget_summary">Maannaruluulauqtuq uqaqatigiigutaulauqtut angirrami takuksaujumi</string>
+    <string name="settings_section_about">Miksaanut</string>
+    <string name="settings_version">Aaqqiksimaninga %1$s</string>
+    <string name="settings_about_privacy">Tusagaksait uqalimaaqtauvaktut ammalu tuqquqtauvaktut kisiani tavvani qaritaujakkut. Taanna qarasaujakkut tujuiqattangimmat qarasaujakkut.</string>
+
+    <string name="notification_action_reply">Kiuniq</string>
+    <string name="notification_action_mark_read">Nalunairlugu uqalimaaqtauninga</string>
+    <string name="notification_reply_label">Tusaqtaujuksaq</string>
+    <string name="notification_you">Ivvit</string>
+
+    <string name="widget_title">Tusagaksat</string>
+    <string name="widget_empty">Tusagaksaqtaqanngittuq suli</string>
+    <string name="widget_no_permission">Titiqqanik tigusijunnarniq</string>
+    <string name="widget_no_permission_hint">Matuirlugu qaritaujakkut tuksirauti ammalu pijunnaqtillugu</string>
+    <string name="widget_description">Maannaruluulauqtuq uqaqatigiigutaulauqtut angirrami takuksaujumi</string>
+    <string name="shortcut_new_message">Nutaaq tusagaksaq</string>
+    <string name="shortcut_archive">Tuqquqtausimajut</string>
+    <string name="shortcut_chat_long">Uqaqatigilugu %1$s</string>
+</resources>

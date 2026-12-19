@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Ote</string>
+
+    <string name="search_label">Manyo</string>
+    <string name="action_clear_search">Ruong manyo</string>
+    <string name="action_close_search">Lor manyo</string>
+    <string name="action_more">Timbe mathoth</string>
+    <string name="a11y_expanded">Omedore</string>
+    <string name="a11y_collapsed">Ne okethore</string>
+    <string name="a11y_loading_messages">Keto ote</string>
+    <string name="conversations_empty_title">Onge ote ma oseoro</string>
+    <string name="conversations_empty_subtitle">SMS mabiro biro nenore kae</string>
+    <string name="conversations_search_empty">Onge gima oyudre mar \"%1$s\"</string>
+    <string name="conversations_load_error">Ok nyal keto ote</string>
+    <string name="conversation_unknown">Namba ma ok ong\'ere</string>
+    <string name="conversation_unread_a11y">Ok osom: %1$d</string>
+    <string name="conversation_select_prompt">Yier mbaka ma ibiro wuoyogo</string>
+    <string name="retry">Tem kendo</string>
+
+    <string name="permission_rationale">Mondo isom kendo ior ote, yie mondo iyud SMS, tudruok, simu kod lendo</string>
+    <string name="permission_allow">Yie</string>
+    <string name="permission_open_settings">Yar chenro</string>
+
+    <string name="default_sms_banner_title">Ok en program mar SMS mapile</string>
+    <string name="default_sms_banner_action">Ket kaka gik ma pile</string>
+
+    <string name="chat_back">Chien</string>
+    <string name="chat_empty">Onge ote ma oseoro</string>
+    <string name="chat_new_hint">Ndik ote mokwongo</string>
+    <string name="chat_input_placeholder">Ote</string>
+    <string name="chat_send">Oro</string>
+    <string name="chat_mms_placeholder">Oda mar mbui (MMS)</string>
+    <string name="chat_status_sending">Ooro</string>
+    <string name="chat_status_sent">Oro</string>
+    <string name="chat_status_delivered">Ne oore mochopo</string>
+    <string name="chat_status_not_delivered">Ok oter</string>
+    <string name="chat_status_failed">Ok ooro</string>
+    <string name="chat_sim_choose_title">Oor kowuok</string>
+    <string name="chat_sim_default">SIM mapile</string>
+    <string name="chat_sim_default_with">SIM mopilo (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Los Oboke obed program mar SMS ma ioro</string>
+    <string name="chat_send_failed_permission">Yiene SMS mondo oor ote</string>
+    <string name="chat_send_failed_generic">Ok nyal oro ote</string>
+    <string name="chat_load_error">Ok nyal keto ote</string>
+
+    <string name="new_message_title">Oda manyien</string>
+    <string name="new_message_phone_label">Namba mar simu</string>
+    <string name="new_message_start">Ndiko</string>
+    <string name="cancel">ketho</string>
+
+    <string name="notification_channel_messages">Ote</string>
+    <string name="notification_channel_description">SMS mabiro</string>
+
+    <string name="date_today">Kawuono</string>
+    <string name="date_yesterday">Nyoro</string>
+
+    <string name="delete">Rucho</string>
+    <string name="chat_message_menu_copy">Kopi</string>
+    <string name="chat_message_menu_delete">Rucho</string>
+    <string name="chat_delete_message_title">Iruch ote?</string>
+    <string name="chat_delete_message_text">Oboke no ibiro ruchi nyaka chieng’.</string>
+    <string name="chat_delete_failed">Ok nyal rucho ote</string>
+    <string name="chat_copied">Kopi</string>
+    <string name="chat_retry_action">Tem oro kendo</string>
+    <string name="chat_action_call">Luongo</string>
+    <string name="chat_action_contact">Yawo tudruok</string>
+    <string name="chat_action_add_contact">Med tudruok ne</string>
+
+    <string name="conversations_menu_delete">Ruch mbaka</string>
+    <string name="conversations_delete_title">Be ibiro rucho mbaka?</string>
+    <string name="conversations_delete_text">Oboke duto ma nigi %1$s ibiro ruchi nyaka chieng’.</string>
+    <string name="conversations_deleted">Mbaka oruchi</string>
+    <string name="conversations_delete_failed">Ok nyal rucho mbaka</string>
+    <string name="conversations_action_settings">Chenro</string>
+    <string name="conversations_menu_archive">Kano</string>
+    <string name="conversations_menu_unarchive">Goyo kar keno</string>
+    <string name="conversations_menu_block">Namba mar blok</string>
+    <string name="conversations_block_title">Namba mar blok?</string>
+    <string name="conversations_block_text">Oboke ma wuok kuom %1$s biro bedo ma opondo kendo ok ibi yudo lendo.</string>
+    <string name="conversations_block_confirm">Din</string>
+    <string name="conversations_archived">Oket mbaka</string>
+    <string name="conversations_blocked">Namba ma ogeng\'</string>
+
+    <string name="archive_title">Kano</string>
+    <string name="archive_empty_title">Kar keno ni nono</string>
+    <string name="archive_empty_subtitle">Mbaka ma iketo biro nenore kae</string>
+    <string name="archive_load_error">Ok nyal keto gik machon</string>
+
+    <string name="blocked_title">Namba ma ogeng\'</string>
+    <string name="blocked_empty_title">Onge namba ma ogeng\'</string>
+    <string name="blocked_empty_subtitle">Oboke mowuok kuom namba ma ogeng\' opondo kendo ok onyisi</string>
+    <string name="blocked_unblock">Yar ohinga</string>
+    <string name="blocked_load_error">Ok nyal keto namba ma ogeng\'</string>
+
+    <string name="settings_title">Chenro</string>
+    <string name="settings_section_appearance">Chal mar gimoro</string>
+    <string name="settings_theme_title">Kido mar rangi mari gimoro</string>
+    <string name="settings_theme_system">Chenro</string>
+    <string name="settings_theme_light">Ler</string>
+    <string name="settings_theme_dark">Mudho</string>
+    <string name="settings_dynamic_color_title">Rangi malokore</string>
+    <string name="settings_dynamic_color_summary">Ti kod rangi mag ohinga e simu mar Android 12 kod manyien</string>
+    <string name="settings_language">Dhok</string>
+    <string name="settings_language_system">Dhok mar sistem</string>
+    <string name="language_search_empty">Onge dhok ma yudore mar “%1$s”</string>
+    <string name="settings_section_notifications">Ong\'eyo</string>
+    <string name="settings_notifications_title">Oboke mag ote mabiro</string>
+    <string name="settings_notifications_summary">Nyis lendo kod duoko mapiyo mar SMS manyien</string>
+    <string name="settings_notification_channel">Chenro mag lendo mag sistem</string>
+    <string name="settings_notification_channel_summary">Duol, yiengniruok kod Kik Iketh</string>
+    <string name="settings_section_default_sim">SIM mapile</string>
+    <string name="settings_default_sim_system">Sistem machon</string>
+    <string name="settings_section_widgets">Skrin mar ot</string>
+    <string name="settings_add_widget_title">Med gino ma itiyogo</string>
+    <string name="settings_add_widget_summary">Mbaka ma osetimore machiegni e skrin mokwongo</string>
+    <string name="settings_section_about">Kuom</string>
+    <string name="settings_version">Weche %1$s</string>
+    <string name="settings_about_privacy">Oboke isomo kendo iketo mana e masin ma kamano. Appno ok ooro gimoro amora e mbui.</string>
+
+    <string name="notification_action_reply">Duoko</string>
+    <string name="notification_action_mark_read">Mak kaka osomo</string>
+    <string name="notification_reply_label">Ote</string>
+    <string name="notification_you">In</string>
+
+    <string name="widget_title">Ote</string>
+    <string name="widget_empty">Onge ote ma oseoro</string>
+    <string name="widget_no_permission">Onge thuolo mar yudo ote</string>
+    <string name="widget_no_permission_hint">Yar programno kendo iyiene donjo</string>
+    <string name="widget_description">Mbaka ma osetimore machiegni e skrin mokwongo</string>
+    <string name="shortcut_new_message">Oda manyien</string>
+    <string name="shortcut_archive">Kano</string>
+    <string name="shortcut_chat_long">Goro mbaka gi %1$s</string>
+</resources>

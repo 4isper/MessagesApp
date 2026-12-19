@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Mensahi</string>
+
+    <string name="search_label">Patntunan</string>
+    <string name="action_clear_search">Malino ing pamanintun</string>
+    <string name="action_close_search">isara me ing pamanintun</string>
+    <string name="action_more">Dakal pang aksyon</string>
+    <string name="a11y_expanded">Mepalapad</string>
+    <string name="a11y_collapsed">mebagsak ya</string>
+    <string name="a11y_loading_messages">Magload kareng mensahi</string>
+    <string name="conversations_empty_title">Ala pang mensahi</string>
+    <string name="conversations_empty_subtitle">Lulwal la reng lulub a SMS keni</string>
+    <string name="conversations_search_empty">Ala yang ikit para keng “%1$s”</string>
+    <string name="conversations_load_error">E malyaring i-load ing mensahi</string>
+    <string name="conversation_unknown">E balu ing bilang</string>
+    <string name="conversation_unread_a11y">E pa mebasa: %1$d</string>
+    <string name="conversation_select_prompt">Mamili kang pisasabyan</string>
+    <string name="retry">Subukan meng pasibayu</string>
+
+    <string name="permission_rationale">Para makabasa ampo makapadala mensahi, paintulutan ing access kareng SMS, contacts, teleponu ampo notifications</string>
+    <string name="permission_allow">Buri</string>
+    <string name="permission_open_settings">buklat la reng settings</string>
+
+    <string name="default_sms_banner_title">ali ya ing default a SMS app</string>
+    <string name="default_sms_banner_action">I-set ya bilang default</string>
+
+    <string name="chat_back">Gulut</string>
+    <string name="chat_empty">Ala pang mensahi</string>
+    <string name="chat_new_hint">Isulat me ing mumunang mensahi</string>
+    <string name="chat_input_placeholder">Mensahi</string>
+    <string name="chat_send">Ipadala</string>
+    <string name="chat_mms_placeholder">Media message (MMS)</string>
+    <string name="chat_status_sending">Padala</string>
+    <string name="chat_status_sent">Binye</string>
+    <string name="chat_status_delivered">Etad</string>
+    <string name="chat_status_not_delivered">E ya mipadala</string>
+    <string name="chat_status_failed">E ya peparala</string>
+    <string name="chat_sim_choose_title">Padala ibat</string>
+    <string name="chat_sim_default">Default SIM</string>
+    <string name="chat_sim_default_with">Default SIM (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Gawan meng default a SMS app ing mensahi para ipadala</string>
+    <string name="chat_send_failed_permission">paburen me ing SMS para makapadala kang mensahi</string>
+    <string name="chat_send_failed_generic">Eku apadala ing mensahi</string>
+    <string name="chat_load_error">E malyaring i-load ing mensahi</string>
+
+    <string name="new_message_title">Bayung mensahi</string>
+    <string name="new_message_phone_label">Numeru ning teleponu</string>
+    <string name="new_message_start">Susulat</string>
+    <string name="cancel">ala</string>
+
+    <string name="notification_channel_messages">Mensahi</string>
+    <string name="notification_channel_description">Lulub a SMS</string>
+
+    <string name="date_today">Ngeni</string>
+    <string name="date_yesterday">Napun</string>
+
+    <string name="delete">Lako</string>
+    <string name="chat_message_menu_copy">kopya</string>
+    <string name="chat_message_menu_delete">Lako</string>
+    <string name="chat_delete_message_title">buraran me ing mensahi?</string>
+    <string name="chat_delete_message_text">Ing mensahi mabura ya parati.</string>
+    <string name="chat_delete_failed">Eku agyung buraran ing mensahi</string>
+    <string name="chat_copied">Mekopya</string>
+    <string name="chat_retry_action">Subukan meng pasibayung padala</string>
+    <string name="chat_action_call">Awsan</string>
+    <string name="chat_action_contact">buklat me ing contact</string>
+    <string name="chat_action_add_contact">Dagdagan kareng contacts</string>
+
+    <string name="conversations_menu_delete">buraran ing pamisabi-sabi</string>
+    <string name="conversations_delete_title">Bura ing pamisabi-sabi?</string>
+    <string name="conversations_delete_text">Deng eganaganang mensahi a maki %1$s mabura lang parati.</string>
+    <string name="conversations_deleted">mebura ing pamisabi-sabi</string>
+    <string name="conversations_delete_failed">Eku agyung buraran ing pamisabi-sabi</string>
+    <string name="conversations_action_settings">Settings</string>
+    <string name="conversations_menu_archive">Salaysay</string>
+    <string name="conversations_menu_unarchive">I-unarchive</string>
+    <string name="conversations_menu_block">Numero ning bloke</string>
+    <string name="conversations_block_title">Numeru ning bloke?</string>
+    <string name="conversations_block_text">Misalikut la reng mensahi ibat king %1$s at e ka tanggap pabalu.</string>
+    <string name="conversations_block_confirm">Takpan</string>
+    <string name="conversations_archived">Ing pamisabi-sabi mi-archive ya</string>
+    <string name="conversations_blocked">Numeru me block</string>
+
+    <string name="archive_title">Salaysay</string>
+    <string name="archive_empty_title">alang laman ing archive</string>
+    <string name="archive_empty_subtitle">Deng pamisabi-sabi a kekang i-archive lumwal la keni</string>
+    <string name="archive_load_error">E malyaring i-load ing archive</string>
+
+    <string name="blocked_title">Meblocked numbers</string>
+    <string name="blocked_empty_title">alang makablock a bilang</string>
+    <string name="blocked_empty_subtitle">Deng mensahi ibat kareng me-block a bilang makasalikut la at e da ka pabalu</string>
+    <string name="blocked_unblock">I-unblock</string>
+    <string name="blocked_load_error">E la malyaring i-load deng me-block a bilang</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_appearance">It sira</string>
+    <string name="settings_theme_title">Asilum</string>
+    <string name="settings_theme_system">Sistema</string>
+    <string name="settings_theme_light">Sulu</string>
+    <string name="settings_theme_dark">Madalumdum</string>
+    <string name="settings_dynamic_color_title">Dinamikung kule</string>
+    <string name="settings_dynamic_color_summary">Gamitan la reng kule ning wallpaper keng Android 12 ampo bayu pa</string>
+    <string name="settings_language">Lenggwahi</string>
+    <string name="settings_language_system">Amanung sistema</string>
+    <string name="language_search_empty">Ala yang ikit a amanu para keng “%1$s”</string>
+    <string name="settings_section_notifications">Pabalu</string>
+    <string name="settings_notifications_title">Pabalu kareng lulub a mensahi</string>
+    <string name="settings_notifications_summary">Ikit la reng abisu at mabilis a pakibat para kareng bayung SMS</string>
+    <string name="settings_notification_channel">Settings ning pabalu ning sistema</string>
+    <string name="settings_notification_channel_summary">tigtigan, pamangag at e ka makagulu</string>
+    <string name="settings_section_default_sim">Default SIM</string>
+    <string name="settings_default_sim_system">System default</string>
+    <string name="settings_section_widgets">Home screen</string>
+    <string name="settings_add_widget_title">Dagdagan ing widget</string>
+    <string name="settings_add_widget_summary">Deng bayung pamisabi-sabi keng home screen</string>
+    <string name="settings_section_about">Tungkul</string>
+    <string name="settings_version">Bersion %1$s</string>
+    <string name="settings_about_privacy">Deng mensahi mababasa la ampo makalage la keng device ayni. Ing app ala yang padala keng network.</string>
+
+    <string name="notification_action_reply">Sagut</string>
+    <string name="notification_action_mark_read">Markan me ing mebasa</string>
+    <string name="notification_reply_label">Mensahi</string>
+    <string name="notification_you">Ika</string>
+
+    <string name="widget_title">Mensahi</string>
+    <string name="widget_empty">Ala pang mensahi</string>
+    <string name="widget_no_permission">Ala kung access kareng mensahi</string>
+    <string name="widget_no_permission_hint">buklat me ing app at paintulutan meng lungub</string>
+    <string name="widget_description">Deng bayung pamisabi-sabi keng home screen</string>
+    <string name="shortcut_new_message">Bayung mensahi</string>
+    <string name="shortcut_archive">Salaysay</string>
+    <string name="shortcut_chat_long">Makipagsalita kareng %1$s</string>
+</resources>

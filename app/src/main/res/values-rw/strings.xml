@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Ubutumwa</string>
+
+    <string name="search_label">Shakisha</string>
+    <string name="action_clear_search">Gushakisha neza</string>
+    <string name="action_close_search">Shakisha hafi</string>
+    <string name="action_more">Ibikorwa byinshi</string>
+    <string name="a11y_expanded">Yaguwe</string>
+    <string name="a11y_collapsed">Yaguye</string>
+    <string name="a11y_loading_messages">Gutanga ubutumwa</string>
+    <string name="conversations_empty_title">Nta butumwa kugeza ubu</string>
+    <string name="conversations_empty_subtitle">SMS yinjira izagaragara hano</string>
+    <string name="conversations_search_empty">Ntakintu cyabonetse kuri \"%1$s\"</string>
+    <string name="conversations_load_error">Ntushobora gupakira ubutumwa</string>
+    <string name="conversation_unknown">Umubare utazwi</string>
+    <string name="conversation_unread_a11y">Ntibisomwe:%1$d</string>
+    <string name="conversation_select_prompt">Hitamo ikiganiro</string>
+    <string name="retry">Ongera ugerageze</string>
+
+    <string name="permission_rationale">Gusoma no kohereza ubutumwa, emera kugera kuri SMS, imibonano, terefone no kumenyesha</string>
+    <string name="permission_allow">Emera</string>
+    <string name="permission_open_settings">Fungura igenamiterere</string>
+
+    <string name="default_sms_banner_title">Ntabwo ari porogaramu isanzwe ya SMS</string>
+    <string name="default_sms_banner_action">Shiraho nkibisanzwe</string>
+
+    <string name="chat_back">Inyuma</string>
+    <string name="chat_empty">Nta butumwa kugeza ubu</string>
+    <string name="chat_new_hint">Andika ubutumwa bwa mbere</string>
+    <string name="chat_input_placeholder">Ubutumwa</string>
+    <string name="chat_send">Ohereza</string>
+    <string name="chat_mms_placeholder">Ubutumwa bw\'itangazamakuru (MMS)</string>
+    <string name="chat_status_sending">Kohereza</string>
+    <string name="chat_status_sent">Yoherejwe</string>
+    <string name="chat_status_delivered">Yatanzwe</string>
+    <string name="chat_status_not_delivered">Ntabwo yatanzwe</string>
+    <string name="chat_status_failed">Ntabwo yoherejwe</string>
+    <string name="chat_sim_choose_title">Ohereza</string>
+    <string name="chat_sim_default">SIM isanzwe</string>
+    <string name="chat_sim_default_with">SIM isanzwe (%1$s)</string>
+    <string name="chat_sim_fallback">SIM%1$d</string>
+    <string name="chat_send_failed_not_default">Kora Ubutumwa porogaramu isanzwe yohereza</string>
+    <string name="chat_send_failed_permission">Emerera SMS kubona ubutumwa</string>
+    <string name="chat_send_failed_generic">Ntushobora kohereza ubutumwa</string>
+    <string name="chat_load_error">Ntushobora gupakira ubutumwa</string>
+
+    <string name="new_message_title">Ubutumwa bushya</string>
+    <string name="new_message_phone_label">Numero ya terefone</string>
+    <string name="new_message_start">Andika</string>
+    <string name="cancel">Kureka</string>
+
+    <string name="notification_channel_messages">Ubutumwa</string>
+    <string name="notification_channel_description">SMS yinjira</string>
+
+    <string name="date_today">Uyu munsi</string>
+    <string name="date_yesterday">Ejo</string>
+
+    <string name="delete">Siba</string>
+    <string name="chat_message_menu_copy">Gukoporora</string>
+    <string name="chat_message_menu_delete">Siba</string>
+    <string name="chat_delete_message_title">Gusiba ubutumwa?</string>
+    <string name="chat_delete_message_text">Ubutumwa buzasibwa burundu.</string>
+    <string name="chat_delete_failed">Ntushobora gusiba ubutumwa</string>
+    <string name="chat_copied">Yandukuwe</string>
+    <string name="chat_retry_action">Ongera wohereze</string>
+    <string name="chat_action_call">Hamagara</string>
+    <string name="chat_action_contact">Fungura umubonano</string>
+    <string name="chat_action_add_contact">Ongeraho kubitumanaho</string>
+
+    <string name="conversations_menu_delete">Siba ikiganiro</string>
+    <string name="conversations_delete_title">Gusiba ikiganiro?</string>
+    <string name="conversations_delete_text">Ubutumwa bwose hamwe na%1$s buzasibwa burundu.</string>
+    <string name="conversations_deleted">Ikiganiro cyasibwe</string>
+    <string name="conversations_delete_failed">Ntushobora gusiba ikiganiro</string>
+    <string name="conversations_action_settings">Igenamiterere</string>
+    <string name="conversations_menu_archive">Ububiko</string>
+    <string name="conversations_menu_unarchive">Ntibisanzwe</string>
+    <string name="conversations_menu_block">Hagarika nimero</string>
+    <string name="conversations_block_title">Guhagarika nimero?</string>
+    <string name="conversations_block_text">Ubutumwa kuva%1$s buzahishwa kandi ntuzabona integuza.</string>
+    <string name="conversations_block_confirm">Hagarika</string>
+    <string name="conversations_archived">Ikiganiro kibitswe</string>
+    <string name="conversations_blocked">Umubare wahagaritswe</string>
+
+    <string name="archive_title">Ububiko</string>
+    <string name="archive_empty_title">Ububiko burimo ubusa</string>
+    <string name="archive_empty_subtitle">Ibiganiro ubika bizagaragara hano</string>
+    <string name="archive_load_error">Ntushobora gupakira ububiko</string>
+
+    <string name="blocked_title">Inomero zahagaritswe</string>
+    <string name="blocked_empty_title">Nta mibare ifunze</string>
+    <string name="blocked_empty_subtitle">Ubutumwa buva kumibare yahagaritswe burahishe kandi ntibikumenyeshe</string>
+    <string name="blocked_unblock">Kuramo</string>
+    <string name="blocked_load_error">Ntushobora gupakira imibare yahagaritswe</string>
+
+    <string name="settings_title">Igenamiterere</string>
+    <string name="settings_section_appearance">Kugaragara</string>
+    <string name="settings_theme_title">Insanganyamatsiko</string>
+    <string name="settings_theme_system">Sisitemu</string>
+    <string name="settings_theme_light">Umucyo</string>
+    <string name="settings_theme_dark">Umwijima</string>
+    <string name="settings_dynamic_color_title">Amabara meza</string>
+    <string name="settings_dynamic_color_summary">Koresha amabara ya wallpaper kuri Android 12 nibindi bishya</string>
+    <string name="settings_language">Ururimi</string>
+    <string name="settings_language_system">Ururimi rwa sisitemu</string>
+    <string name="language_search_empty">Nta ndimi ziboneka kuri \"%1$s\"</string>
+    <string name="settings_section_notifications">Kumenyesha</string>
+    <string name="settings_notifications_title">Kumenyesha ubutumwa bwinjira</string>
+    <string name="settings_notifications_summary">Erekana imenyesha nigisubizo cyihuse kuri SMS nshya</string>
+    <string name="settings_notification_channel">Igenamiterere rya sisitemu</string>
+    <string name="settings_notification_channel_summary">Ijwi, kunyeganyega kandi Ntugahungabanye</string>
+    <string name="settings_section_default_sim">SIM isanzwe</string>
+    <string name="settings_default_sim_system">Sisitemu isanzwe</string>
+    <string name="settings_section_widgets">Mugaragaza murugo</string>
+    <string name="settings_add_widget_title">Ongeraho widget</string>
+    <string name="settings_add_widget_summary">Ibiganiro biheruka kurugo murugo</string>
+    <string name="settings_section_about">Ibyerekeye</string>
+    <string name="settings_version">Inyandiko%1$s</string>
+    <string name="settings_about_privacy">Ubutumwa busomwa kandi bubikwa gusa kuri iki gikoresho. Porogaramu ntacyo yohereza kumurongo.</string>
+
+    <string name="notification_action_reply">Subiza</string>
+    <string name="notification_action_mark_read">Shyira akamenyetso nkuko wasomwe</string>
+    <string name="notification_reply_label">Ubutumwa</string>
+    <string name="notification_you">Wowe</string>
+
+    <string name="widget_title">Ubutumwa</string>
+    <string name="widget_empty">Nta butumwa kugeza ubu</string>
+    <string name="widget_no_permission">Nta kugera kubutumwa</string>
+    <string name="widget_no_permission_hint">Fungura porogaramu hanyuma wemerere kwinjira</string>
+    <string name="widget_description">Ibiganiro biheruka kurugo murugo</string>
+    <string name="shortcut_new_message">Ubutumwa bushya</string>
+    <string name="shortcut_archive">Ububiko</string>
+    <string name="shortcut_chat_long">Ganira na%1$s</string>
+</resources>

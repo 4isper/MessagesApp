@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Mesej</string>
+
+    <string name="search_label">Cari</string>
+    <string name="action_clear_search">Kosongkan carian</string>
+    <string name="action_close_search">Tutup carian</string>
+    <string name="action_more">Lebih banyak tindakan</string>
+    <string name="a11y_expanded">Dikembangkan</string>
+    <string name="a11y_collapsed">Runtuh</string>
+    <string name="a11y_loading_messages">Memuatkan mesej</string>
+    <string name="conversations_empty_title">Tiada mesej lagi</string>
+    <string name="conversations_empty_subtitle">SMS masuk akan dipaparkan di sini</string>
+    <string name="conversations_search_empty">Tiada apa-apa ditemui untuk \"%1$s\"</string>
+    <string name="conversations_load_error">Tidak dapat memuatkan mesej</string>
+    <string name="conversation_unknown">Nombor tidak diketahui</string>
+    <string name="conversation_unread_a11y">Belum dibaca: %1$d</string>
+    <string name="conversation_select_prompt">Pilih perbualan</string>
+    <string name="retry">Cuba semula</string>
+
+    <string name="permission_rationale">Untuk membaca dan menghantar mesej, benarkan akses kepada SMS, kenalan, telefon dan pemberitahuan</string>
+    <string name="permission_allow">benarkan</string>
+    <string name="permission_open_settings">Buka tetapan</string>
+
+    <string name="default_sms_banner_title">Bukan apl SMS lalai</string>
+    <string name="default_sms_banner_action">Tetapkan sebagai lalai</string>
+
+    <string name="chat_back">belakang</string>
+    <string name="chat_empty">Tiada mesej lagi</string>
+    <string name="chat_new_hint">Tulis mesej pertama</string>
+    <string name="chat_input_placeholder">Mesej</string>
+    <string name="chat_send">Hantar</string>
+    <string name="chat_mms_placeholder">Mesej media (MMS)</string>
+    <string name="chat_status_sending">Menghantar</string>
+    <string name="chat_status_sent">Dihantar</string>
+    <string name="chat_status_delivered">Dihantar</string>
+    <string name="chat_status_not_delivered">Tidak dihantar</string>
+    <string name="chat_status_failed">Tidak dihantar</string>
+    <string name="chat_sim_choose_title">Hantar daripada</string>
+    <string name="chat_sim_default">SIM lalai</string>
+    <string name="chat_sim_default_with">SIM lalai (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Jadikan Messages sebagai apl SMS lalai untuk dihantar</string>
+    <string name="chat_send_failed_permission">Benarkan akses SMS untuk menghantar mesej</string>
+    <string name="chat_send_failed_generic">Tidak dapat menghantar mesej</string>
+    <string name="chat_load_error">Tidak dapat memuatkan mesej</string>
+
+    <string name="new_message_title">Mesej baharu</string>
+    <string name="new_message_phone_label">Nombor telefon</string>
+    <string name="new_message_start">tulis</string>
+    <string name="cancel">Batal</string>
+
+    <string name="notification_channel_messages">Mesej</string>
+    <string name="notification_channel_description">SMS masuk</string>
+
+    <string name="date_today">Hari ini</string>
+    <string name="date_yesterday">Semalam</string>
+
+    <string name="delete">Padam</string>
+    <string name="chat_message_menu_copy">salin</string>
+    <string name="chat_message_menu_delete">Padam</string>
+    <string name="chat_delete_message_title">Padamkan mesej?</string>
+    <string name="chat_delete_message_text">Mesej akan dipadamkan secara kekal.</string>
+    <string name="chat_delete_failed">Tidak dapat memadamkan mesej</string>
+    <string name="chat_copied">disalin</string>
+    <string name="chat_retry_action">Cuba hantar semula</string>
+    <string name="chat_action_call">Panggil</string>
+    <string name="chat_action_contact">Buka kenalan</string>
+    <string name="chat_action_add_contact">Tambahkan pada kenalan</string>
+
+    <string name="conversations_menu_delete">Padamkan perbualan</string>
+    <string name="conversations_delete_title">Padamkan perbualan?</string>
+    <string name="conversations_delete_text">Semua mesej dengan %1$s akan dipadamkan secara kekal.</string>
+    <string name="conversations_deleted">Perbualan dipadamkan</string>
+    <string name="conversations_delete_failed">Tidak dapat memadamkan perbualan</string>
+    <string name="conversations_action_settings">tetapan</string>
+    <string name="conversations_menu_archive">Arkib</string>
+    <string name="conversations_menu_unarchive">Nyahrkib</string>
+    <string name="conversations_menu_block">Nombor blok</string>
+    <string name="conversations_block_title">Nombor blok?</string>
+    <string name="conversations_block_text">Mesej daripada %1$s akan disembunyikan dan anda tidak akan mendapat pemberitahuan.</string>
+    <string name="conversations_block_confirm">Sekat</string>
+    <string name="conversations_archived">Perbualan diarkibkan</string>
+    <string name="conversations_blocked">Nombor disekat</string>
+
+    <string name="archive_title">Arkib</string>
+    <string name="archive_empty_title">Arkib kosong</string>
+    <string name="archive_empty_subtitle">Perbualan yang anda arkibkan akan dipaparkan di sini</string>
+    <string name="archive_load_error">Tidak dapat memuatkan arkib</string>
+
+    <string name="blocked_title">Nombor disekat</string>
+    <string name="blocked_empty_title">Tiada nombor yang disekat</string>
+    <string name="blocked_empty_subtitle">Mesej daripada nombor yang disekat disembunyikan dan tidak memberitahu anda</string>
+    <string name="blocked_unblock">Nyahsekat</string>
+    <string name="blocked_load_error">Tidak dapat memuatkan nombor yang disekat</string>
+
+    <string name="settings_title">tetapan</string>
+    <string name="settings_section_appearance">Penampilan</string>
+    <string name="settings_theme_title">Tema</string>
+    <string name="settings_theme_system">Sistem</string>
+    <string name="settings_theme_light">Cahaya</string>
+    <string name="settings_theme_dark">Gelap</string>
+    <string name="settings_dynamic_color_title">Warna dinamik</string>
+    <string name="settings_dynamic_color_summary">Gunakan warna kertas dinding pada Android 12 dan lebih baharu</string>
+    <string name="settings_language">Bahasa</string>
+    <string name="settings_language_system">Bahasa sistem</string>
+    <string name="language_search_empty">Tiada bahasa ditemui untuk \"%1$s\"</string>
+    <string name="settings_section_notifications">Pemberitahuan</string>
+    <string name="settings_notifications_title">Pemberitahuan mesej masuk</string>
+    <string name="settings_notifications_summary">Tunjukkan pemberitahuan dan balasan pantas untuk SMS baharu</string>
+    <string name="settings_notification_channel">Tetapan pemberitahuan sistem</string>
+    <string name="settings_notification_channel_summary">Bunyi, getaran dan Jangan Ganggu</string>
+    <string name="settings_section_default_sim">SIM lalai</string>
+    <string name="settings_default_sim_system">Sistem lalai</string>
+    <string name="settings_section_widgets">Skrin utama</string>
+    <string name="settings_add_widget_title">Tambah widget</string>
+    <string name="settings_add_widget_summary">Perbualan terbaharu pada skrin utama</string>
+    <string name="settings_section_about">Tentang</string>
+    <string name="settings_version">Versi %1$s</string>
+    <string name="settings_about_privacy">Mesej dibaca dan disimpan hanya pada peranti ini. Apl tidak menghantar apa-apa ke rangkaian.</string>
+
+    <string name="notification_action_reply">Balas</string>
+    <string name="notification_action_mark_read">Tandakan sebagai dibaca</string>
+    <string name="notification_reply_label">Mesej</string>
+    <string name="notification_you">awak</string>
+
+    <string name="widget_title">Mesej</string>
+    <string name="widget_empty">Tiada mesej lagi</string>
+    <string name="widget_no_permission">Tiada akses kepada mesej</string>
+    <string name="widget_no_permission_hint">Buka apl dan benarkan akses</string>
+    <string name="widget_description">Perbualan terbaharu pada skrin utama</string>
+    <string name="shortcut_new_message">Mesej baharu</string>
+    <string name="shortcut_archive">Arkib</string>
+    <string name="shortcut_chat_long">Sembang dengan %1$s</string>
+</resources>

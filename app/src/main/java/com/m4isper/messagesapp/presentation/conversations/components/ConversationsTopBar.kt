@@ -20,6 +20,7 @@ import androidx.compose.ui.unit.dp
 import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.ui.components.AppMenu
 import com.m4isper.messagesapp.ui.components.AppMenuItem
+import com.m4isper.messagesapp.ui.components.AppSearchField
 import com.m4isper.messagesapp.ui.components.menuAnchorSemantics
 import com.m4isper.messagesapp.ui.components.rememberAppMenuState
 import com.m4isper.messagesapp.ui.theme.BrandIcon
@@ -52,7 +53,7 @@ internal fun ConversationsTopBar(
                 .statusBarsPadding()
                 .fillMaxWidth(),
     ) {
-        ConversationsSearchField(
+        AppSearchField(
             query = searchQuery,
             expanded = isSearchMode,
             onQueryChange = onSearchQueryChange,

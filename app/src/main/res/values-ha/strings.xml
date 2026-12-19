@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Saƙonni</string>
+
+    <string name="search_label">Bincika</string>
+    <string name="action_clear_search">Share bincike</string>
+    <string name="action_close_search">Rufe bincike</string>
+    <string name="action_more">Ƙarin ayyuka</string>
+    <string name="a11y_expanded">Fadada</string>
+    <string name="a11y_collapsed">Ya ruguje</string>
+    <string name="a11y_loading_messages">Ana loda saƙonni</string>
+    <string name="conversations_empty_title">Babu saƙonni tukuna</string>
+    <string name="conversations_empty_subtitle">SMS mai shigowa zai bayyana anan</string>
+    <string name="conversations_search_empty">Babu wani abu da aka samo don \"%1$s\"</string>
+    <string name="conversations_load_error">An kasa loda saƙonni</string>
+    <string name="conversation_unknown">Lambar da ba a sani ba</string>
+    <string name="conversation_unread_a11y">Ba a karanta ba: %1$d</string>
+    <string name="conversation_select_prompt">Zaɓi tattaunawa</string>
+    <string name="retry">Sake gwadawa</string>
+
+    <string name="permission_rationale">Don karantawa da aika saƙonni, ba da damar shiga SMS, lambobin sadarwa, waya da sanarwa</string>
+    <string name="permission_allow">Izinin</string>
+    <string name="permission_open_settings">Bude saituna</string>
+
+    <string name="default_sms_banner_title">Ba tsohowar aikace-aikacen SMS ba</string>
+    <string name="default_sms_banner_action">Saita azaman tsoho</string>
+
+    <string name="chat_back">Baya</string>
+    <string name="chat_empty">Babu saƙonni tukuna</string>
+    <string name="chat_new_hint">Rubuta saƙon farko</string>
+    <string name="chat_input_placeholder">Sako</string>
+    <string name="chat_send">Aika</string>
+    <string name="chat_mms_placeholder">Saƙon mai jarida (MMS)</string>
+    <string name="chat_status_sending">Aika</string>
+    <string name="chat_status_sent">An aika</string>
+    <string name="chat_status_delivered">Isar da</string>
+    <string name="chat_status_not_delivered">Ba a kai ba</string>
+    <string name="chat_status_failed">Ba a aika ba</string>
+    <string name="chat_sim_choose_title">Aika daga</string>
+    <string name="chat_sim_default">Tsoffin SIM</string>
+    <string name="chat_sim_default_with">Tsoffin SIM (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Sanya Saƙonni su zama tsoffin aikace-aikacen SMS don aikawa</string>
+    <string name="chat_send_failed_permission">Bada damar SMS don aika saƙonni</string>
+    <string name="chat_send_failed_generic">An kasa aika saƙon</string>
+    <string name="chat_load_error">An kasa loda saƙonni</string>
+
+    <string name="new_message_title">Sabon sako</string>
+    <string name="new_message_phone_label">Lambar tarho</string>
+    <string name="new_message_start">Rubuta</string>
+    <string name="cancel">Soke</string>
+
+    <string name="notification_channel_messages">Saƙonni</string>
+    <string name="notification_channel_description">SMS mai shigowa</string>
+
+    <string name="date_today">Yau</string>
+    <string name="date_yesterday">Jiya</string>
+
+    <string name="delete">Share</string>
+    <string name="chat_message_menu_copy">Kwafi</string>
+    <string name="chat_message_menu_delete">Share</string>
+    <string name="chat_delete_message_title">Share sako?</string>
+    <string name="chat_delete_message_text">Za a share saƙon har abada.</string>
+    <string name="chat_delete_failed">An kasa share saƙon</string>
+    <string name="chat_copied">Kwafi</string>
+    <string name="chat_retry_action">Sake gwada aikawa</string>
+    <string name="chat_action_call">Kira</string>
+    <string name="chat_action_contact">Buɗe lamba</string>
+    <string name="chat_action_add_contact">Ƙara zuwa lambobin sadarwa</string>
+
+    <string name="conversations_menu_delete">Share tattaunawa</string>
+    <string name="conversations_delete_title">Share tattaunawa?</string>
+    <string name="conversations_delete_text">Duk saƙonnin da %1$s za a share su har abada.</string>
+    <string name="conversations_deleted">An share tattaunawa</string>
+    <string name="conversations_delete_failed">An kasa share tattaunawar</string>
+    <string name="conversations_action_settings">Saituna</string>
+    <string name="conversations_menu_archive">Taskoki</string>
+    <string name="conversations_menu_unarchive">Cire ajiya</string>
+    <string name="conversations_menu_block">Toshe lambar</string>
+    <string name="conversations_block_title">Toshe lambar?</string>
+    <string name="conversations_block_text">Saƙonni daga %1$s za a ɓoye kuma ba za ku sami sanarwa ba.</string>
+    <string name="conversations_block_confirm">Toshe</string>
+    <string name="conversations_archived">An adana taɗi</string>
+    <string name="conversations_blocked">An katange lamba</string>
+
+    <string name="archive_title">Taskoki</string>
+    <string name="archive_empty_title">Rumbun ajiya babu komai</string>
+    <string name="archive_empty_subtitle">Tattaunawar da kuke ajiyewa zata bayyana anan</string>
+    <string name="archive_load_error">An kasa loda ma\'ajiyar</string>
+
+    <string name="blocked_title">Lambobin da aka katange</string>
+    <string name="blocked_empty_title">Babu lambobin da aka katange</string>
+    <string name="blocked_empty_subtitle">Saƙonni daga lambobin da aka katange suna ɓoye kuma ba sa sanar da kai</string>
+    <string name="blocked_unblock">Cire katanga</string>
+    <string name="blocked_load_error">An kasa loda katangar lambobi</string>
+
+    <string name="settings_title">Saituna</string>
+    <string name="settings_section_appearance">Bayyanar</string>
+    <string name="settings_theme_title">Jigo</string>
+    <string name="settings_theme_system">Tsari</string>
+    <string name="settings_theme_light">Haske</string>
+    <string name="settings_theme_dark">Duhu</string>
+    <string name="settings_dynamic_color_title">Launuka masu ƙarfi</string>
+    <string name="settings_dynamic_color_summary">Yi amfani da launukan fuskar bangon waya akan Android 12 da sababbi</string>
+    <string name="settings_language">Harshe</string>
+    <string name="settings_language_system">Harshen tsarin</string>
+    <string name="language_search_empty">Babu yaruka da aka samo don \"%1$s\"</string>
+    <string name="settings_section_notifications">Sanarwa</string>
+    <string name="settings_notifications_title">Sanarwa na saƙo mai shigowa</string>
+    <string name="settings_notifications_summary">Nuna sanarwa da amsa cikin sauri don sabon SMS</string>
+    <string name="settings_notification_channel">Saitunan sanarwar tsarin</string>
+    <string name="settings_notification_channel_summary">Sauti, jijjiga kuma kar a dame</string>
+    <string name="settings_section_default_sim">Tsoffin SIM</string>
+    <string name="settings_default_sim_system">Tsohuwar tsarin</string>
+    <string name="settings_section_widgets">Fuskar allo</string>
+    <string name="settings_add_widget_title">Ƙara widget</string>
+    <string name="settings_add_widget_summary">Tattaunawar kwanan nan akan allon gida</string>
+    <string name="settings_section_about">Game da</string>
+    <string name="settings_version">Sigar %1$s</string>
+    <string name="settings_about_privacy">Ana karanta saƙonni kuma ana adana su akan wannan na\'urar kawai. Ka\'idar ba ta aika komai zuwa hanyar sadarwar.</string>
+
+    <string name="notification_action_reply">Amsa</string>
+    <string name="notification_action_mark_read">Yi alama kamar yadda ake karantawa</string>
+    <string name="notification_reply_label">Sako</string>
+    <string name="notification_you">Kai</string>
+
+    <string name="widget_title">Saƙonni</string>
+    <string name="widget_empty">Babu saƙonni tukuna</string>
+    <string name="widget_no_permission">Babu damar shiga saƙonni</string>
+    <string name="widget_no_permission_hint">Bude ƙa\'idar kuma ba da izinin shiga</string>
+    <string name="widget_description">Tattaunawar kwanan nan akan allon gida</string>
+    <string name="shortcut_new_message">Sabon sako</string>
+    <string name="shortcut_archive">Taskoki</string>
+    <string name="shortcut_chat_long">Yi taɗi da %1$s</string>
+</resources>

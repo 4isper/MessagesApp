@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">رسائل</string>
+
+    <string name="search_label">يبحث</string>
+    <string name="action_clear_search">مسح البحث</string>
+    <string name="action_close_search">إغلاق البحث</string>
+    <string name="action_more">المزيد من الإجراءات</string>
+    <string name="a11y_expanded">موسعة</string>
+    <string name="a11y_collapsed">انهار</string>
+    <string name="a11y_loading_messages">جارٍ تحميل الرسائل</string>
+    <string name="conversations_empty_title">لا توجد رسائل حتى الآن</string>
+    <string name="conversations_empty_subtitle">ستظهر الرسائل القصيرة الواردة هنا</string>
+    <string name="conversations_search_empty">لم يتم العثور على أي شيء لـ \"%1$s\"</string>
+    <string name="conversations_load_error">تعذر تحميل الرسائل</string>
+    <string name="conversation_unknown">رقم غير معروف</string>
+    <string name="conversation_unread_a11y">غير مقروءة: %1$d</string>
+    <string name="conversation_select_prompt">حدد محادثة</string>
+    <string name="retry">أعد المحاولة</string>
+
+    <string name="permission_rationale">لقراءة الرسائل وإرسالها، اسمح بالوصول إلى الرسائل القصيرة وجهات الاتصال والهاتف والإشعارات</string>
+    <string name="permission_allow">يسمح</string>
+    <string name="permission_open_settings">افتح الإعدادات</string>
+
+    <string name="default_sms_banner_title">ليس تطبيق الرسائل القصيرة الافتراضي</string>
+    <string name="default_sms_banner_action">تعيين كافتراضي</string>
+
+    <string name="chat_back">خلف</string>
+    <string name="chat_empty">لا توجد رسائل حتى الآن</string>
+    <string name="chat_new_hint">اكتب الرسالة الأولى</string>
+    <string name="chat_input_placeholder">رسالة</string>
+    <string name="chat_send">يرسل</string>
+    <string name="chat_mms_placeholder">رسالة إعلامية (MMS)</string>
+    <string name="chat_status_sending">إرسال</string>
+    <string name="chat_status_sent">مرسل</string>
+    <string name="chat_status_delivered">تم التوصيل</string>
+    <string name="chat_status_not_delivered">لم يتم تسليمها</string>
+    <string name="chat_status_failed">لم يتم إرسالها</string>
+    <string name="chat_sim_choose_title">أرسل من</string>
+    <string name="chat_sim_default">بطاقة SIM الافتراضية</string>
+    <string name="chat_sim_default_with">بطاقة SIM الافتراضية (%1$s)</string>
+    <string name="chat_sim_fallback">شريحة الاتصال %1$d</string>
+    <string name="chat_send_failed_not_default">اجعل الرسائل هي تطبيق الرسائل القصيرة الافتراضي للإرسال</string>
+    <string name="chat_send_failed_permission">السماح بالوصول إلى الرسائل القصيرة لإرسال الرسائل</string>
+    <string name="chat_send_failed_generic">تعذر إرسال الرسالة</string>
+    <string name="chat_load_error">تعذر تحميل الرسائل</string>
+
+    <string name="new_message_title">رسالة جديدة</string>
+    <string name="new_message_phone_label">رقم التليفون</string>
+    <string name="new_message_start">يكتب</string>
+    <string name="cancel">يلغي</string>
+
+    <string name="notification_channel_messages">رسائل</string>
+    <string name="notification_channel_description">الرسائل القصيرة الواردة</string>
+
+    <string name="date_today">اليوم</string>
+    <string name="date_yesterday">أمس</string>
+
+    <string name="delete">يمسح</string>
+    <string name="chat_message_menu_copy">ينسخ</string>
+    <string name="chat_message_menu_delete">يمسح</string>
+    <string name="chat_delete_message_title">هل تريد حذف الرسالة؟</string>
+    <string name="chat_delete_message_text">سيتم حذف الرسالة نهائيا.</string>
+    <string name="chat_delete_failed">تعذر حذف الرسالة</string>
+    <string name="chat_copied">منقول</string>
+    <string name="chat_retry_action">أعد محاولة الإرسال</string>
+    <string name="chat_action_call">يتصل</string>
+    <string name="chat_action_contact">فتح الاتصال</string>
+    <string name="chat_action_add_contact">إضافة إلى جهات الاتصال</string>
+
+    <string name="conversations_menu_delete">حذف المحادثة</string>
+    <string name="conversations_delete_title">هل تريد حذف المحادثة؟</string>
+    <string name="conversations_delete_text">سيتم حذف كافة الرسائل التي تحتوي على %1$s نهائيًا.</string>
+    <string name="conversations_deleted">تم حذف المحادثة</string>
+    <string name="conversations_delete_failed">تعذر حذف المحادثة</string>
+    <string name="conversations_action_settings">إعدادات</string>
+    <string name="conversations_menu_archive">أرشيف</string>
+    <string name="conversations_menu_unarchive">إلغاء الأرشفة</string>
+    <string name="conversations_menu_block">رقم الكتلة</string>
+    <string name="conversations_block_title">رقم الكتلة؟</string>
+    <string name="conversations_block_text">سيتم إخفاء الرسائل الواردة من %1$s ولن تتلقى إشعارات.</string>
+    <string name="conversations_block_confirm">حاجز</string>
+    <string name="conversations_archived">تمت أرشفة المحادثة</string>
+    <string name="conversations_blocked">تم حظر الرقم</string>
+
+    <string name="archive_title">أرشيف</string>
+    <string name="archive_empty_title">الأرشيف فارغ</string>
+    <string name="archive_empty_subtitle">ستظهر هنا المحادثات التي قمت بأرشفتها</string>
+    <string name="archive_load_error">تعذر تحميل الأرشيف</string>
+
+    <string name="blocked_title">الأرقام المحظورة</string>
+    <string name="blocked_empty_title">لا توجد أرقام محظورة</string>
+    <string name="blocked_empty_subtitle">يتم إخفاء الرسائل الواردة من الأرقام المحظورة ولا يتم إعلامك بها</string>
+    <string name="blocked_unblock">إلغاء الحظر</string>
+    <string name="blocked_load_error">تعذر تحميل الأرقام المحظورة</string>
+
+    <string name="settings_title">إعدادات</string>
+    <string name="settings_section_appearance">مظهر</string>
+    <string name="settings_theme_title">سمة</string>
+    <string name="settings_theme_system">نظام</string>
+    <string name="settings_theme_light">ضوء</string>
+    <string name="settings_theme_dark">مظلم</string>
+    <string name="settings_dynamic_color_title">الألوان الديناميكية</string>
+    <string name="settings_dynamic_color_summary">استخدم ألوان ورق الحائط على نظام التشغيل Android 12 والإصدارات الأحدث</string>
+    <string name="settings_language">لغة</string>
+    <string name="settings_language_system">لغة النظام</string>
+    <string name="language_search_empty">لم يتم العثور على لغات لـ \"%1$s\"</string>
+    <string name="settings_section_notifications">إشعارات</string>
+    <string name="settings_notifications_title">إشعارات الرسائل الواردة</string>
+    <string name="settings_notifications_summary">عرض الإخطارات والرد السريع على الرسائل القصيرة الجديدة</string>
+    <string name="settings_notification_channel">إعدادات إشعارات النظام</string>
+    <string name="settings_notification_channel_summary">الصوت والاهتزاز وعدم الإزعاج</string>
+    <string name="settings_section_default_sim">بطاقة SIM الافتراضية</string>
+    <string name="settings_default_sim_system">الافتراضي للنظام</string>
+    <string name="settings_section_widgets">الشاشة الرئيسية</string>
+    <string name="settings_add_widget_title">إضافة القطعة</string>
+    <string name="settings_add_widget_summary">المحادثات الأخيرة على الشاشة الرئيسية</string>
+    <string name="settings_section_about">عن</string>
+    <string name="settings_version">الإصدار %1$s</string>
+    <string name="settings_about_privacy">تتم قراءة الرسائل وتخزينها على هذا الجهاز فقط. التطبيق لا يرسل شيئا إلى الشبكة.</string>
+
+    <string name="notification_action_reply">رد</string>
+    <string name="notification_action_mark_read">وضع علامة كمقروءة</string>
+    <string name="notification_reply_label">رسالة</string>
+    <string name="notification_you">أنت</string>
+
+    <string name="widget_title">رسائل</string>
+    <string name="widget_empty">لا توجد رسائل حتى الآن</string>
+    <string name="widget_no_permission">لا يمكن الوصول إلى الرسائل</string>
+    <string name="widget_no_permission_hint">افتح التطبيق واسمح بالوصول</string>
+    <string name="widget_description">المحادثات الأخيرة على الشاشة الرئيسية</string>
+    <string name="shortcut_new_message">رسالة جديدة</string>
+    <string name="shortcut_archive">أرشيف</string>
+    <string name="shortcut_chat_long">الدردشة مع %1$s</string>
+</resources>

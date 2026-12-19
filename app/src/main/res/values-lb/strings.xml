@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Messagen</string>
+
+    <string name="search_label">Sichen</string>
+    <string name="action_clear_search">Kloer Sich</string>
+    <string name="action_close_search">Zoumaachen Sich</string>
+    <string name="action_more">Méi Aktiounen</string>
+    <string name="a11y_expanded">Erweidert</string>
+    <string name="a11y_collapsed">Zesummebroch</string>
+    <string name="a11y_loading_messages">Luede Messagen</string>
+    <string name="conversations_empty_title">Nee Messagen nach</string>
+    <string name="conversations_empty_subtitle">Erakomm SMS erschéngt hei</string>
+    <string name="conversations_search_empty">Näischt fonnt fir \"%1$s\"</string>
+    <string name="conversations_load_error">Konnt d\'Messagen net lueden</string>
+    <string name="conversation_unknown">Onbekannt Zuel</string>
+    <string name="conversation_unread_a11y">Ongelies: %1$d</string>
+    <string name="conversation_select_prompt">Wielt e Gespréich</string>
+    <string name="retry">Nach eng Kéier probéieren</string>
+
+    <string name="permission_rationale">Fir Messagen ze liesen an ze schécken, erlaabt Zougang zu SMS, Kontakter, Telefon an Notifikatiounen</string>
+    <string name="permission_allow">Erlaabt</string>
+    <string name="permission_open_settings">Open Astellungen</string>
+
+    <string name="default_sms_banner_title">Net d\'Standard SMS App</string>
+    <string name="default_sms_banner_action">Set als Standard</string>
+
+    <string name="chat_back">Zréck</string>
+    <string name="chat_empty">Nee Messagen nach</string>
+    <string name="chat_new_hint">Schreift den éischte Message</string>
+    <string name="chat_input_placeholder">Message</string>
+    <string name="chat_send">Schécken</string>
+    <string name="chat_mms_placeholder">Media Message (MMS)</string>
+    <string name="chat_status_sending">Schécken</string>
+    <string name="chat_status_sent">Geschéckt</string>
+    <string name="chat_status_delivered">Geliwwert</string>
+    <string name="chat_status_not_delivered">Net geliwwert</string>
+    <string name="chat_status_failed">Net geschéckt</string>
+    <string name="chat_sim_choose_title">Schécken vun</string>
+    <string name="chat_sim_default">Standard SIM</string>
+    <string name="chat_sim_default_with">Standard SIM (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Maacht Messagen als Standard SMS App fir ze schécken</string>
+    <string name="chat_send_failed_permission">Erlaabt SMS Zougang fir Messagen ze schécken</string>
+    <string name="chat_send_failed_generic">Konnt de Message net schécken</string>
+    <string name="chat_load_error">Konnt d\'Messagen net lueden</string>
+
+    <string name="new_message_title">Neie Message</string>
+    <string name="new_message_phone_label">Telefonsnummer</string>
+    <string name="new_message_start">Schreiwen</string>
+    <string name="cancel">Ofbriechen</string>
+
+    <string name="notification_channel_messages">Messagen</string>
+    <string name="notification_channel_description">Entréeën SMS</string>
+
+    <string name="date_today">Haut</string>
+    <string name="date_yesterday">Gëschter</string>
+
+    <string name="delete">Läschen</string>
+    <string name="chat_message_menu_copy">Kopie</string>
+    <string name="chat_message_menu_delete">Läschen</string>
+    <string name="chat_delete_message_title">Message läschen?</string>
+    <string name="chat_delete_message_text">De Message gëtt permanent geläscht.</string>
+    <string name="chat_delete_failed">Konnt de Message net läschen</string>
+    <string name="chat_copied">Kopéiert</string>
+    <string name="chat_retry_action">Probéiert erëm ze schécken</string>
+    <string name="chat_action_call">Call</string>
+    <string name="chat_action_contact">Open Kontakt</string>
+    <string name="chat_action_add_contact">Add to Kontakter</string>
+
+    <string name="conversations_menu_delete">Läschen Gespréich</string>
+    <string name="conversations_delete_title">Gespréich läschen?</string>
+    <string name="conversations_delete_text">All Messagen mat %1$s ginn permanent geläscht.</string>
+    <string name="conversations_deleted">Gespréich geläscht</string>
+    <string name="conversations_delete_failed">Konnt d\'Gespréich net läschen</string>
+    <string name="conversations_action_settings">Astellungen</string>
+    <string name="conversations_menu_archive">Archiv</string>
+    <string name="conversations_menu_unarchive">Unarchivéieren</string>
+    <string name="conversations_menu_block">Blocknummer</string>
+    <string name="conversations_block_title">Blocknummer?</string>
+    <string name="conversations_block_text">Messagen vun %1$s gi verstoppt an Dir kritt keng Notifikatiounen.</string>
+    <string name="conversations_block_confirm">Block</string>
+    <string name="conversations_archived">Gespréich archivéiert</string>
+    <string name="conversations_blocked">Zuel blockéiert</string>
+
+    <string name="archive_title">Archiv</string>
+    <string name="archive_empty_title">Archiv ass eidel</string>
+    <string name="archive_empty_subtitle">Gespréicher déi Dir archivéiert erschéngen hei</string>
+    <string name="archive_load_error">Konnt den Archiv net lueden</string>
+
+    <string name="blocked_title">Blockéiert Zuelen</string>
+    <string name="blocked_empty_title">Keng gespaart Zuelen</string>
+    <string name="blocked_empty_subtitle">Messagen aus gespaarten Zuelen si verstoppt an informéieren Iech net</string>
+    <string name="blocked_unblock">Spär opmaachen</string>
+    <string name="blocked_load_error">Konnt blockéiert Zuelen net lueden</string>
+
+    <string name="settings_title">Astellungen</string>
+    <string name="settings_section_appearance">Ausgesinn</string>
+    <string name="settings_theme_title">Thema</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Liicht</string>
+    <string name="settings_theme_dark">Däischter</string>
+    <string name="settings_dynamic_color_title">Dynamesch Faarwen</string>
+    <string name="settings_dynamic_color_summary">Benotzt d\'Tapetfarben op Android 12 a méi nei</string>
+    <string name="settings_language">Sprooch</string>
+    <string name="settings_language_system">System Sprooch</string>
+    <string name="language_search_empty">Keng Sprooche fonnt fir \"%1$s\"</string>
+    <string name="settings_section_notifications">Notifikatiounen</string>
+    <string name="settings_notifications_title">Entréeën Message Notifikatiounen</string>
+    <string name="settings_notifications_summary">Show Notifikatiounen a séier Äntwert fir nei SMS</string>
+    <string name="settings_notification_channel">System Notifikatioun Astellunge</string>
+    <string name="settings_notification_channel_summary">Toun, Schwéngung a Stéiert net</string>
+    <string name="settings_section_default_sim">Standard SIM</string>
+    <string name="settings_default_sim_system">System Standard</string>
+    <string name="settings_section_widgets">Home Écran</string>
+    <string name="settings_add_widget_title">Dobäizemaachen Widget</string>
+    <string name="settings_add_widget_summary">Rezent Gespréicher um Heembildschierm</string>
+    <string name="settings_section_about">Iwwer</string>
+    <string name="settings_version">Versioun %1$s</string>
+    <string name="settings_about_privacy">Messagen ginn nëmmen op dësem Apparat gelies a gespäichert. D\'App schéckt näischt un d\'Netz.</string>
+
+    <string name="notification_action_reply">Äntwert</string>
+    <string name="notification_action_mark_read">Markéiert als gelies</string>
+    <string name="notification_reply_label">Message</string>
+    <string name="notification_you">Dir</string>
+
+    <string name="widget_title">Messagen</string>
+    <string name="widget_empty">Nee Messagen nach</string>
+    <string name="widget_no_permission">Keen Zougang zu Messagen</string>
+    <string name="widget_no_permission_hint">Öffnen d\'App an erlaabt Zougang</string>
+    <string name="widget_description">Rezent Gespréicher um Heembildschierm</string>
+    <string name="shortcut_new_message">Neie Message</string>
+    <string name="shortcut_archive">Archiv</string>
+    <string name="shortcut_chat_long">Chat mat %1$s</string>
+</resources>

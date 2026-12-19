@@ -57,6 +57,7 @@ import com.m4isper.messagesapp.presentation.common.Loadable
 import com.m4isper.messagesapp.presentation.common.contacts.addContact
 import com.m4isper.messagesapp.presentation.common.contacts.dialNumber
 import com.m4isper.messagesapp.presentation.common.contacts.openContact
+import com.m4isper.messagesapp.presentation.common.format.displayLabel
 import com.m4isper.messagesapp.presentation.common.format.formatChatDayHeader
 import com.m4isper.messagesapp.presentation.incoming.IncomingSmsNotifier
 import com.m4isper.messagesapp.presentation.incoming.VisibleChat
@@ -248,7 +249,7 @@ private fun ChatTopBar(
     TopAppBar(
         title = {
             Text(
-                text = title.ifBlank { stringResource(R.string.conversation_unknown) },
+                text = title.ifBlank { stringResource(R.string.conversation_unknown) }.displayLabel(),
                 maxLines = 1,
                 overflow = TextOverflow.Ellipsis,
             )

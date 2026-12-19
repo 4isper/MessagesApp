@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Meldinger</string>
+
+    <string name="search_label">Søk</string>
+    <string name="action_clear_search">Tøm søk</string>
+    <string name="action_close_search">Lukk søk</string>
+    <string name="action_more">Flere handlinger</string>
+    <string name="a11y_expanded">Utvidet</string>
+    <string name="a11y_collapsed">Kollapset</string>
+    <string name="a11y_loading_messages">Laster inn meldinger</string>
+    <string name="conversations_empty_title">Ingen meldinger ennå</string>
+    <string name="conversations_empty_subtitle">Innkommende SMS vil vises her</string>
+    <string name="conversations_search_empty">Ingenting funnet for «%1$s»</string>
+    <string name="conversations_load_error">Kunne ikke laste inn meldinger</string>
+    <string name="conversation_unknown">Ukjent nummer</string>
+    <string name="conversation_unread_a11y">Ulest: %1$d</string>
+    <string name="conversation_select_prompt">Velg en samtale</string>
+    <string name="retry">Prøv på nytt</string>
+
+    <string name="permission_rationale">For å lese og sende meldinger, gi tilgang til SMS, kontakter, telefon og varsler</string>
+    <string name="permission_allow">Tillate</string>
+    <string name="permission_open_settings">Åpne innstillinger</string>
+
+    <string name="default_sms_banner_title">Ikke standard SMS-app</string>
+    <string name="default_sms_banner_action">Sett som standard</string>
+
+    <string name="chat_back">Tilbake</string>
+    <string name="chat_empty">Ingen meldinger ennå</string>
+    <string name="chat_new_hint">Skriv den første meldingen</string>
+    <string name="chat_input_placeholder">Beskjed</string>
+    <string name="chat_send">Sende</string>
+    <string name="chat_mms_placeholder">Mediemelding (MMS)</string>
+    <string name="chat_status_sending">Sender</string>
+    <string name="chat_status_sent">Sendt</string>
+    <string name="chat_status_delivered">Levert</string>
+    <string name="chat_status_not_delivered">Ikke levert</string>
+    <string name="chat_status_failed">Ikke sendt</string>
+    <string name="chat_sim_choose_title">Send fra</string>
+    <string name="chat_sim_default">Standard SIM</string>
+    <string name="chat_sim_default_with">Standard SIM (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Gjør meldinger til standard SMS-app å sende</string>
+    <string name="chat_send_failed_permission">Tillat SMS-tilgang for å sende meldinger</string>
+    <string name="chat_send_failed_generic">Kunne ikke sende meldingen</string>
+    <string name="chat_load_error">Kunne ikke laste inn meldinger</string>
+
+    <string name="new_message_title">Ny melding</string>
+    <string name="new_message_phone_label">Telefonnummer</string>
+    <string name="new_message_start">Skrive</string>
+    <string name="cancel">Kansellere</string>
+
+    <string name="notification_channel_messages">Meldinger</string>
+    <string name="notification_channel_description">Innkommende SMS</string>
+
+    <string name="date_today">I dag</string>
+    <string name="date_yesterday">I går</string>
+
+    <string name="delete">Slett</string>
+    <string name="chat_message_menu_copy">Kopiere</string>
+    <string name="chat_message_menu_delete">Slett</string>
+    <string name="chat_delete_message_title">Vil du slette melding?</string>
+    <string name="chat_delete_message_text">Meldingen vil bli slettet permanent.</string>
+    <string name="chat_delete_failed">Kunne ikke slette meldingen</string>
+    <string name="chat_copied">Kopiert</string>
+    <string name="chat_retry_action">Prøv å sende på nytt</string>
+    <string name="chat_action_call">Ringe</string>
+    <string name="chat_action_contact">Åpne kontakt</string>
+    <string name="chat_action_add_contact">Legg til i kontakter</string>
+
+    <string name="conversations_menu_delete">Slett samtalen</string>
+    <string name="conversations_delete_title">Vil du slette samtalen?</string>
+    <string name="conversations_delete_text">Alle meldinger med %1$s vil bli slettet permanent.</string>
+    <string name="conversations_deleted">Samtalen er slettet</string>
+    <string name="conversations_delete_failed">Kunne ikke slette samtalen</string>
+    <string name="conversations_action_settings">Innstillinger</string>
+    <string name="conversations_menu_archive">Arkiv</string>
+    <string name="conversations_menu_unarchive">Avarkiver</string>
+    <string name="conversations_menu_block">Blokknummer</string>
+    <string name="conversations_block_title">Blokkere nummer?</string>
+    <string name="conversations_block_text">Meldinger fra %1$s vil bli skjult, og du vil ikke motta varsler.</string>
+    <string name="conversations_block_confirm">Blokkere</string>
+    <string name="conversations_archived">Samtalen er arkivert</string>
+    <string name="conversations_blocked">Nummer blokkert</string>
+
+    <string name="archive_title">Arkiv</string>
+    <string name="archive_empty_title">Arkivet er tomt</string>
+    <string name="archive_empty_subtitle">Samtaler du arkiverer vises her</string>
+    <string name="archive_load_error">Kunne ikke laste arkivet</string>
+
+    <string name="blocked_title">Blokkerte numre</string>
+    <string name="blocked_empty_title">Ingen blokkerte nummer</string>
+    <string name="blocked_empty_subtitle">Meldinger fra blokkerte numre er skjult og varsler deg ikke</string>
+    <string name="blocked_unblock">Fjern blokkering</string>
+    <string name="blocked_load_error">Kunne ikke laste inn blokkerte numre</string>
+
+    <string name="settings_title">Innstillinger</string>
+    <string name="settings_section_appearance">Utseende</string>
+    <string name="settings_theme_title">Tema</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Lys</string>
+    <string name="settings_theme_dark">Mørk</string>
+    <string name="settings_dynamic_color_title">Dynamiske farger</string>
+    <string name="settings_dynamic_color_summary">Bruk bakgrunnsfargene på Android 12 og nyere</string>
+    <string name="settings_language">Språk</string>
+    <string name="settings_language_system">Systemspråk</string>
+    <string name="language_search_empty">Ingen språk funnet for «%1$s»</string>
+    <string name="settings_section_notifications">Varsler</string>
+    <string name="settings_notifications_title">Varsler om innkommende meldinger</string>
+    <string name="settings_notifications_summary">Vis varsler og raskt svar for ny SMS</string>
+    <string name="settings_notification_channel">Systemvarslingsinnstillinger</string>
+    <string name="settings_notification_channel_summary">Lyd, vibrasjon og Ikke forstyrr</string>
+    <string name="settings_section_default_sim">Standard SIM</string>
+    <string name="settings_default_sim_system">Systemstandard</string>
+    <string name="settings_section_widgets">Startskjerm</string>
+    <string name="settings_add_widget_title">Legg til widget</string>
+    <string name="settings_add_widget_summary">Nylige samtaler på startskjermen</string>
+    <string name="settings_section_about">Om</string>
+    <string name="settings_version">Versjon %1$s</string>
+    <string name="settings_about_privacy">Meldinger leses og lagres kun på denne enheten. Appen sender ingenting til nettverket.</string>
+
+    <string name="notification_action_reply">Svar</string>
+    <string name="notification_action_mark_read">Merk som lest</string>
+    <string name="notification_reply_label">Beskjed</string>
+    <string name="notification_you">Du</string>
+
+    <string name="widget_title">Meldinger</string>
+    <string name="widget_empty">Ingen meldinger ennå</string>
+    <string name="widget_no_permission">Ingen tilgang til meldinger</string>
+    <string name="widget_no_permission_hint">Åpne appen og gi tilgang</string>
+    <string name="widget_description">Nylige samtaler på startskjermen</string>
+    <string name="shortcut_new_message">Ny melding</string>
+    <string name="shortcut_archive">Arkiv</string>
+    <string name="shortcut_chat_long">Chat med %1$s</string>
+</resources>

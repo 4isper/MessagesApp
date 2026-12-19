@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Mesaźură</string>
+
+    <string name="search_label">Rodel</string>
+    <string name="action_clear_search">Keren rodipe</string>
+    <string name="action_close_search">Phandav o rodipen</string>
+    <string name="action_more">Maj but akcie</string>
+    <string name="a11y_expanded">Barjardo</string>
+    <string name="a11y_collapsed">Perdo</string>
+    <string name="a11y_loading_messages">Te ćhivel pes e mesaźură</string>
+    <string name="conversations_empty_title">Akana naj mesaźură</string>
+    <string name="conversations_empty_subtitle">SMS-ura save aven ka sikaven pes kate</string>
+    <string name="conversations_search_empty">Khanchi na arakhlja pes vaś “%1$s”</string>
+    <string name="conversations_load_error">Nashti te lav e mesaźură</string>
+    <string name="conversation_unknown">Na pinʒardo gin</string>
+    <string name="conversation_unread_a11y">Na ginavdo: %1$d</string>
+    <string name="conversation_select_prompt">Alosar jekh vorbipe</string>
+    <string name="retry">Zumav pale</string>
+
+    <string name="permission_rationale">Te śaj te ginaves thaj te bićhales mesaźură, mukh te avel tut akceso k-o SMS, kontaktură, telefono thaj notifikàcie</string>
+    <string name="permission_allow">Mukhel</string>
+    <string name="permission_open_settings">Putar e paramètrură</string>
+
+    <string name="default_sms_banner_title">Na si o SMS app savo si standardo</string>
+    <string name="default_sms_banner_action">Thov sar standardo</string>
+
+    <string name="chat_back">Palal</string>
+    <string name="chat_empty">Akana naj mesaźură</string>
+    <string name="chat_new_hint">Xramosar o angluno mesažo</string>
+    <string name="chat_input_placeholder">Mesàźo</string>
+    <string name="chat_send">Bićhalel</string>
+    <string name="chat_mms_placeholder">Medijako mesažo (MMS)</string>
+    <string name="chat_status_sending">Bićhaldipen</string>
+    <string name="chat_status_sent">Bićhaldo</string>
+    <string name="chat_status_delivered">Tradino</string>
+    <string name="chat_status_not_delivered">Na sas dino</string>
+    <string name="chat_status_failed">Na bičhaldo</string>
+    <string name="chat_sim_choose_title">Bićhal katar</string>
+    <string name="chat_sim_default">SIM standardo</string>
+    <string name="chat_sim_default_with">SIM (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Keren e Mesaźură te aven o SMS-esqo app te bićhalen</string>
+    <string name="chat_send_failed_permission">Mukh SMS akceso te bičhales mesažura</string>
+    <string name="chat_send_failed_generic">Nashti te bičhalav o mesažo</string>
+    <string name="chat_load_error">Nashti te lav e mesaźură</string>
+
+    <string name="new_message_title">Nevo mesažo</string>
+    <string name="new_message_phone_label">Telefonosqo gin</string>
+    <string name="new_message_start">Xramosarel</string>
+    <string name="cancel">Anulisarel</string>
+
+    <string name="notification_channel_messages">Mesaźură</string>
+    <string name="notification_channel_description">SMS so avel</string>
+
+    <string name="date_today">Avdĭves</string>
+    <string name="date_yesterday">Iз</string>
+
+    <string name="delete">Ćhinel</string>
+    <string name="chat_message_menu_copy">Kopia</string>
+    <string name="chat_message_menu_delete">Ćhinel</string>
+    <string name="chat_delete_message_title">Te xasarel pes o mesažo?</string>
+    <string name="chat_delete_message_text">O mesažo ka ovel xasardo sajekh.</string>
+    <string name="chat_delete_failed">Nashti te xasarav o mesažo</string>
+    <string name="chat_copied">Kopirime</string>
+    <string name="chat_retry_action">Zumav pale te bićhales</string>
+    <string name="chat_action_call">Del muj</string>
+    <string name="chat_action_contact">Puter o kontakto</string>
+    <string name="chat_action_add_contact">Thov ko kontaktura</string>
+
+    <string name="conversations_menu_delete">Xasaren i konversàcia</string>
+    <string name="conversations_delete_title">Te xasarel pes i konversàcia?</string>
+    <string name="conversations_delete_text">Sa le mesaźură save si len %1$s si te aven xasarde sajekh.</string>
+    <string name="conversations_deleted">O vorbipe sas xasardo</string>
+    <string name="conversations_delete_failed">Nashti te xasarav o vorbipe</string>
+    <string name="conversations_action_settings">Paramètrură</string>
+    <string name="conversations_menu_archive">Arhìva</string>
+    <string name="conversations_menu_unarchive">Te na arxivisares</string>
+    <string name="conversations_menu_block">Bloko numero</string>
+    <string name="conversations_block_title">O numero e blokosqo?</string>
+    <string name="conversations_block_text">Le mesaźură katar %1$s si te aven garavde thaj tume na ka len notifikàcie.</string>
+    <string name="conversations_block_confirm">Blòkos</string>
+    <string name="conversations_archived">O vorbipe arxivirime</string>
+    <string name="conversations_blocked">O gin blokirime</string>
+
+    <string name="archive_title">Arhìva</string>
+    <string name="archive_empty_title">O arxivo si putardo</string>
+    <string name="archive_empty_subtitle">E vorbimata save arxivisaren ka sikaven pes kate</string>
+    <string name="archive_load_error">Nashti te lav o arxivo</string>
+
+    <string name="blocked_title">Blokirade gindura</string>
+    <string name="blocked_empty_title">Naj blokirime gindura</string>
+    <string name="blocked_empty_subtitle">E mesaźură katar e blokirime gindura si garavde thaj na den tumenqe informàcia</string>
+    <string name="blocked_unblock">Putar o bloko</string>
+    <string name="blocked_load_error">Nashti te lav e blokirime numerora</string>
+
+    <string name="settings_title">Paramètrură</string>
+    <string name="settings_section_appearance">Inklipen</string>
+    <string name="settings_theme_title">Tèma</string>
+    <string name="settings_theme_system">Sistèmo</string>
+    <string name="settings_theme_light">Lokho</string>
+    <string name="settings_theme_dark">Tamlo</string>
+    <string name="settings_dynamic_color_title">Dinamikane kolorura</string>
+    <string name="settings_dynamic_color_summary">Ker buti e kolorencar e tapetosqe pe Android 12 thaj maj neve</string>
+    <string name="settings_language">Ćhib</string>
+    <string name="settings_language_system">Sistemosqi ćhib</string>
+    <string name="language_search_empty">Na arakhline chib vash “%1$s”</string>
+    <string name="settings_section_notifications">Notifikàcie</string>
+    <string name="settings_notifications_title">Notifikàcie pal-e mesaźură save aven</string>
+    <string name="settings_notifications_summary">Sikaven notifikacie thaj sigo atùnćipen vaś neve SMS</string>
+    <string name="settings_notification_channel">Paramètrură pal-i notifikàcia e sistemosqi</string>
+    <string name="settings_notification_channel_summary">Zvuko, vibracia thaj Na ćhiven</string>
+    <string name="settings_section_default_sim">SIM standardo</string>
+    <string name="settings_default_sim_system">Sistemo standardo</string>
+    <string name="settings_section_widgets">O angluno ekran</string>
+    <string name="settings_add_widget_title">Thov o widget</string>
+    <string name="settings_add_widget_summary">Palune vorbimata pe angluno ekrano</string>
+    <string name="settings_section_about">Palal</string>
+    <string name="settings_version">Verzia %1$s</string>
+    <string name="settings_about_privacy">Le mesaźură si xramosarde thaj garavde numaj pe kadava aparato. I app na bičhalel khanci ki mreža.</string>
+
+    <string name="notification_action_reply">Del anglal</string>
+    <string name="notification_action_mark_read">Markisaren sar ginavdo</string>
+    <string name="notification_reply_label">Mesàźo</string>
+    <string name="notification_you">Tu</string>
+
+    <string name="widget_title">Mesaźură</string>
+    <string name="widget_empty">Akana naj mesaźură</string>
+    <string name="widget_no_permission">Naj akceso k-e mesaźură</string>
+    <string name="widget_no_permission_hint">Puter i app thaj mukh o akceso</string>
+    <string name="widget_description">Palune vorbimata pe angluno ekrano</string>
+    <string name="shortcut_new_message">Nevo mesažo</string>
+    <string name="shortcut_archive">Arhìva</string>
+    <string name="shortcut_chat_long">Vorbin e %1$s</string>
+</resources>

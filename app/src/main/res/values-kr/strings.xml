@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Kawuliwa</string>
+
+    <string name="search_label">Bara</string>
+    <string name="action_clear_search">Kulashi cinne</string>
+    <string name="action_close_search">Kulashi zagǝne</string>
+    <string name="action_more">Kundowa gade</string>
+    <string name="a11y_expanded">Faraktǝgǝna</string>
+    <string name="a11y_collapsed">Wurzǝna</string>
+    <string name="a11y_loading_messages">Kawuliwa yiko</string>
+    <string name="conversations_empty_title">Kuwamiyayi kawuliwa ba</string>
+    <string name="conversations_empty_subtitle">SMS isayinmadə nankadəro fəlejin</string>
+    <string name="conversations_search_empty">Affima təbandənyi “%1$s”</string>
+    <string name="conversations_load_error">Raksǝ kawuliwa gǝrjinba</string>
+    <string name="conversation_unknown">Lamba notənyi</string>
+    <string name="conversation_unread_a11y">Kǝratǝnyi: %1$d</string>
+    <string name="conversation_select_prompt">Zande karne</string>
+    <string name="retry">Waltǝm jarabne</string>
+
+    <string name="permission_rationale">Kawuliwa kəratə-a zutə-aro, SMS-a, notə-a, waya-a, notə-a fando kolzə</string>
+    <string name="permission_allow">Kasattə</string>
+    <string name="permission_open_settings">Settings katə</string>
+
+    <string name="default_sms_banner_title">Shi SMS appdǝ gǝnyi</string>
+    <string name="default_sms_banner_action">Default ro kalaktə</string>
+
+    <string name="chat_back">Ngawo</string>
+    <string name="chat_empty">Kuwamiyayi kawuliwa ba</string>
+    <string name="chat_new_hint">Kawuli buro salakbedə ruwotə</string>
+    <string name="chat_input_placeholder">Kawuli</string>
+    <string name="chat_send">Zuwatə</string>
+    <string name="chat_mms_placeholder">Kawuli hawarbe (MMS)</string>
+    <string name="chat_status_sending">Zutə</string>
+    <string name="chat_status_sent">Zuwatəna</string>
+    <string name="chat_status_delivered">Taadəna</string>
+    <string name="chat_status_not_delivered">Tuwudinba</string>
+    <string name="chat_status_failed">Zutǝnyi</string>
+    <string name="chat_sim_choose_title">Suro zuwa</string>
+    <string name="chat_sim_default">SIM buro salakbe</string>
+    <string name="chat_sim_default_with">SIM ngalau (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Kawuliwadə app SMSbe gənatəgəro diwo</string>
+    <string name="chat_send_failed_permission">SMS lan faidatə kawuliwa zutəro</string>
+    <string name="chat_send_failed_generic">Raksǝ kawulidǝga zuzǝnyi</string>
+    <string name="chat_load_error">Raksǝ kawuliwa gǝrjinba</string>
+
+    <string name="new_message_title">Kawuli bǝlin</string>
+    <string name="new_message_phone_label">Lamba wayabe</string>
+    <string name="new_message_start">Ruwone</string>
+    <string name="cancel">Dawartə</string>
+
+    <string name="notification_channel_messages">Kawuliwa</string>
+    <string name="notification_channel_description">SMS isayin</string>
+
+    <string name="date_today">Ku</string>
+    <string name="date_yesterday">Biska</string>
+
+    <string name="delete">Cintə</string>
+    <string name="chat_message_menu_copy">Ruwo</string>
+    <string name="chat_message_menu_delete">Cintə</string>
+    <string name="chat_delete_message_title">Kawuli cinne?</string>
+    <string name="chat_delete_message_text">Kawulidə abadanro cintəyin.</string>
+    <string name="chat_delete_failed">Raksǝ kawulidǝ cinba</string>
+    <string name="chat_copied">Sapkata</string>
+    <string name="chat_retry_action">Waltǝm zutǝ jarabne</string>
+    <string name="chat_action_call">Bowotə</string>
+    <string name="chat_action_contact">Kǝla kǝlta</string>
+    <string name="chat_action_add_contact">Nǝmkam kǝltǝgǝ</string>
+
+    <string name="conversations_menu_delete">Zande cinne</string>
+    <string name="conversations_delete_title">Zande-a cinne?</string>
+    <string name="conversations_delete_text">Kawuliwa samma %1$s lan mbeji dəga təmmaro cintəyin.</string>
+    <string name="conversations_deleted">Zandedə cintəna</string>
+    <string name="conversations_delete_failed">Zandedə cintənyi</string>
+    <string name="conversations_action_settings">Setin</string>
+    <string name="conversations_menu_archive">Gənanoram</string>
+    <string name="conversations_menu_unarchive">Gargam gǝnatǝnyi</string>
+    <string name="conversations_menu_block">Lamba blockbe</string>
+    <string name="conversations_block_title">Lamba blockbe?</string>
+    <string name="conversations_block_text">Kawuliwa %1$s lan gənatənadə gəratəna kuru notəgəramma səbandin ba.</string>
+    <string name="conversations_block_confirm">Bulok</string>
+    <string name="conversations_archived">Zandedə gənatəna</string>
+    <string name="conversations_blocked">Lamba dapkata</string>
+
+    <string name="archive_title">Gənanoram</string>
+    <string name="archive_empty_title">Archivedǝ de</string>
+    <string name="archive_empty_subtitle">Zandewa nyiye gənatənadə na allan fəlejin</string>
+    <string name="archive_load_error">Raksǝ archive dǝga gǝrjin ba</string>
+
+    <string name="blocked_title">Lambawa dafkata</string>
+    <string name="blocked_empty_title">Lambawa koltəna ba</string>
+    <string name="blocked_empty_subtitle">Kawuliwa lambawa koltənadə gəraata kuru nyiro nozayinba</string>
+    <string name="blocked_unblock">Daptə</string>
+    <string name="blocked_load_error">Lambawa dafkatadǝ raksǝ gǝrjinba</string>
+
+    <string name="settings_title">Setin</string>
+    <string name="settings_section_appearance">Kururam</string>
+    <string name="settings_theme_title">Mauduyi</string>
+    <string name="settings_theme_system">Nizam</string>
+    <string name="settings_theme_light">Konnu</string>
+    <string name="settings_theme_dark">Sələm</string>
+    <string name="settings_dynamic_color_title">Launuwa fafaltinma</string>
+    <string name="settings_dynamic_color_summary">Launuwa garuye Android 12-a bəlin-a lan faidatə</string>
+    <string name="settings_language">Təlam</string>
+    <string name="settings_language_system">Təlam fasalbe</string>
+    <string name="language_search_empty">Təlamma “%1$s” nankaro təbandənyi.</string>
+    <string name="settings_section_notifications">Wartǝgǝma</string>
+    <string name="settings_notifications_title">Kawuli isayinma</string>
+    <string name="settings_notifications_summary">Warmatəgə-a duwaro SMS bəlinro jaaptə-a fəlezə</string>
+    <string name="settings_notification_channel">Nizam notǝgǝram</string>
+    <string name="settings_notification_channel_summary">Kowo-a, vibration-a kuru Wande Hangalzanyi</string>
+    <string name="settings_section_default_sim">SIM buro salakbe</string>
+    <string name="settings_default_sim_system">Nizam defaultbe</string>
+    <string name="settings_section_widgets">Skrin fatobe</string>
+    <string name="settings_add_widget_title">Widget yira</string>
+    <string name="settings_add_widget_summary">Zandewa karəngəbe kəla screen fatobedən</string>
+    <string name="settings_section_about">Kəla</string>
+    <string name="settings_version">Jili %1$s</string>
+    <string name="settings_about_privacy">Kawuliwa kəratin kuru gənatin kəla naura adəyen bas. App də affima network ro zuzəyin ba.</string>
+
+    <string name="notification_action_reply">Jaawu</string>
+    <string name="notification_action_mark_read">Kǝratǝnaro mark</string>
+    <string name="notification_reply_label">Kawuli</string>
+    <string name="notification_you">Nyi</string>
+
+    <string name="widget_title">Kawuliwa</string>
+    <string name="widget_empty">Kuwamiyayi kawuliwa ba</string>
+    <string name="widget_no_permission">Kawuliwa fando ba</string>
+    <string name="widget_no_permission_hint">App dəga kazə kuru kolzə gayin</string>
+    <string name="widget_description">Zandewa karəngəbe kəla screen fatobedən</string>
+    <string name="shortcut_new_message">Kawuli bǝlin</string>
+    <string name="shortcut_archive">Gənanoram</string>
+    <string name="shortcut_chat_long">Zande %1$s lan</string>
+</resources>

@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">సందేశాలు</string>
+
+    <string name="search_label">శోధించండి</string>
+    <string name="action_clear_search">శోధనను క్లియర్ చేయండి</string>
+    <string name="action_close_search">శోధనను మూసివేయండి</string>
+    <string name="action_more">మరిన్ని చర్యలు</string>
+    <string name="a11y_expanded">విస్తరించింది</string>
+    <string name="a11y_collapsed">కుప్పకూలింది</string>
+    <string name="a11y_loading_messages">సందేశాలను లోడ్ చేస్తోంది</string>
+    <string name="conversations_empty_title">ఇంకా సందేశాలు లేవు</string>
+    <string name="conversations_empty_subtitle">ఇన్‌కమింగ్ SMS ఇక్కడ కనిపిస్తుంది</string>
+    <string name="conversations_search_empty">“%1$s” కోసం ఏదీ కనుగొనబడలేదు</string>
+    <string name="conversations_load_error">సందేశాలను లోడ్ చేయడం సాధ్యపడలేదు</string>
+    <string name="conversation_unknown">తెలియని నంబర్</string>
+    <string name="conversation_unread_a11y">చదవనివి: %1$d</string>
+    <string name="conversation_select_prompt">సంభాషణను ఎంచుకోండి</string>
+    <string name="retry">మళ్లీ ప్రయత్నించండి</string>
+
+    <string name="permission_rationale">సందేశాలను చదవడానికి మరియు పంపడానికి, SMS, పరిచయాలు, ఫోన్ మరియు నోటిఫికేషన్‌లకు ప్రాప్యతను అనుమతించండి</string>
+    <string name="permission_allow">అనుమతించు</string>
+    <string name="permission_open_settings">సెట్టింగ్‌లను తెరవండి</string>
+
+    <string name="default_sms_banner_title">డిఫాల్ట్ SMS యాప్ కాదు</string>
+    <string name="default_sms_banner_action">డిఫాల్ట్‌గా సెట్ చేయండి</string>
+
+    <string name="chat_back">వెనుకకు</string>
+    <string name="chat_empty">ఇంకా సందేశాలు లేవు</string>
+    <string name="chat_new_hint">మొదటి సందేశాన్ని వ్రాయండి</string>
+    <string name="chat_input_placeholder">సందేశం</string>
+    <string name="chat_send">పంపండి</string>
+    <string name="chat_mms_placeholder">మీడియా సందేశం (MMS)</string>
+    <string name="chat_status_sending">పంపుతోంది</string>
+    <string name="chat_status_sent">పంపబడింది</string>
+    <string name="chat_status_delivered">పంపిణీ చేయబడింది</string>
+    <string name="chat_status_not_delivered">బట్వాడా చేయలేదు</string>
+    <string name="chat_status_failed">పంపలేదు</string>
+    <string name="chat_sim_choose_title">నుండి పంపండి</string>
+    <string name="chat_sim_default">డిఫాల్ట్ SIM</string>
+    <string name="chat_sim_default_with">డిఫాల్ట్ SIM (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">పంపడానికి సందేశాలను డిఫాల్ట్ SMS యాప్‌గా చేయండి</string>
+    <string name="chat_send_failed_permission">సందేశాలను పంపడానికి SMS యాక్సెస్‌ను అనుమతించండి</string>
+    <string name="chat_send_failed_generic">సందేశాన్ని పంపడం సాధ్యపడలేదు</string>
+    <string name="chat_load_error">సందేశాలను లోడ్ చేయడం సాధ్యపడలేదు</string>
+
+    <string name="new_message_title">కొత్త సందేశం</string>
+    <string name="new_message_phone_label">ఫోన్ నంబర్</string>
+    <string name="new_message_start">వ్రాయండి</string>
+    <string name="cancel">రద్దు చేయి</string>
+
+    <string name="notification_channel_messages">సందేశాలు</string>
+    <string name="notification_channel_description">ఇన్‌కమింగ్ SMS</string>
+
+    <string name="date_today">ఈరోజు</string>
+    <string name="date_yesterday">నిన్న</string>
+
+    <string name="delete">తొలగించు</string>
+    <string name="chat_message_menu_copy">కాపీ చేయండి</string>
+    <string name="chat_message_menu_delete">తొలగించు</string>
+    <string name="chat_delete_message_title">సందేశాన్ని తొలగించాలా?</string>
+    <string name="chat_delete_message_text">సందేశం శాశ్వతంగా తొలగించబడుతుంది.</string>
+    <string name="chat_delete_failed">సందేశాన్ని తొలగించడం సాధ్యపడలేదు</string>
+    <string name="chat_copied">కాపీ చేయబడింది</string>
+    <string name="chat_retry_action">పంపడానికి మళ్లీ ప్రయత్నించండి</string>
+    <string name="chat_action_call">కాల్ చేయండి</string>
+    <string name="chat_action_contact">పరిచయాన్ని తెరవండి</string>
+    <string name="chat_action_add_contact">పరిచయాలకు జోడించండి</string>
+
+    <string name="conversations_menu_delete">సంభాషణను తొలగించండి</string>
+    <string name="conversations_delete_title">సంభాషణను తొలగించాలా?</string>
+    <string name="conversations_delete_text">%1$sతో ఉన్న అన్ని సందేశాలు శాశ్వతంగా తొలగించబడతాయి.</string>
+    <string name="conversations_deleted">సంభాషణ తొలగించబడింది</string>
+    <string name="conversations_delete_failed">సంభాషణను తొలగించడం సాధ్యపడలేదు</string>
+    <string name="conversations_action_settings">సెట్టింగ్‌లు</string>
+    <string name="conversations_menu_archive">ఆర్కైవ్</string>
+    <string name="conversations_menu_unarchive">ఆర్కైవ్ చేయి</string>
+    <string name="conversations_menu_block">బ్లాక్ నంబర్</string>
+    <string name="conversations_block_title">బ్లాక్ నంబర్?</string>
+    <string name="conversations_block_text">%1$s నుండి సందేశాలు దాచబడతాయి మరియు మీరు నోటిఫికేషన్‌లను పొందలేరు.</string>
+    <string name="conversations_block_confirm">నిరోధించు</string>
+    <string name="conversations_archived">సంభాషణ ఆర్కైవ్ చేయబడింది</string>
+    <string name="conversations_blocked">నంబర్ బ్లాక్ చేయబడింది</string>
+
+    <string name="archive_title">ఆర్కైవ్</string>
+    <string name="archive_empty_title">ఆర్కైవ్ ఖాళీగా ఉంది</string>
+    <string name="archive_empty_subtitle">మీరు ఆర్కైవ్ చేసిన సంభాషణలు ఇక్కడ కనిపిస్తాయి</string>
+    <string name="archive_load_error">ఆర్కైవ్‌ను లోడ్ చేయడం సాధ్యపడలేదు</string>
+
+    <string name="blocked_title">బ్లాక్ చేయబడిన సంఖ్యలు</string>
+    <string name="blocked_empty_title">బ్లాక్ చేయబడిన సంఖ్యలు లేవు</string>
+    <string name="blocked_empty_subtitle">బ్లాక్ చేయబడిన నంబర్‌ల నుండి సందేశాలు దాచబడ్డాయి మరియు మీకు తెలియజేయవద్దు</string>
+    <string name="blocked_unblock">అన్‌బ్లాక్ చేయండి</string>
+    <string name="blocked_load_error">బ్లాక్ చేయబడిన నంబర్‌లను లోడ్ చేయడం సాధ్యపడలేదు</string>
+
+    <string name="settings_title">సెట్టింగ్‌లు</string>
+    <string name="settings_section_appearance">స్వరూపం</string>
+    <string name="settings_theme_title">థీమ్</string>
+    <string name="settings_theme_system">వ్యవస్థ</string>
+    <string name="settings_theme_light">కాంతి</string>
+    <string name="settings_theme_dark">చీకటి</string>
+    <string name="settings_dynamic_color_title">డైనమిక్ రంగులు</string>
+    <string name="settings_dynamic_color_summary">Android 12 మరియు కొత్త వాటిల్లో వాల్‌పేపర్ రంగులను ఉపయోగించండి</string>
+    <string name="settings_language">భాష</string>
+    <string name="settings_language_system">సిస్టమ్ భాష</string>
+    <string name="language_search_empty">“%1$s” కోసం భాషలు ఏవీ కనుగొనబడలేదు</string>
+    <string name="settings_section_notifications">నోటిఫికేషన్‌లు</string>
+    <string name="settings_notifications_title">ఇన్‌కమింగ్ సందేశ నోటిఫికేషన్‌లు</string>
+    <string name="settings_notifications_summary">కొత్త SMS కోసం నోటిఫికేషన్‌లను మరియు శీఘ్ర ప్రత్యుత్తరాన్ని చూపండి</string>
+    <string name="settings_notification_channel">సిస్టమ్ నోటిఫికేషన్ సెట్టింగ్‌లు</string>
+    <string name="settings_notification_channel_summary">సౌండ్, వైబ్రేషన్ మరియు డిస్టర్బ్ చేయవద్దు</string>
+    <string name="settings_section_default_sim">డిఫాల్ట్ SIM</string>
+    <string name="settings_default_sim_system">సిస్టమ్ డిఫాల్ట్</string>
+    <string name="settings_section_widgets">హోమ్ స్క్రీన్</string>
+    <string name="settings_add_widget_title">విడ్జెట్ జోడించండి</string>
+    <string name="settings_add_widget_summary">హోమ్ స్క్రీన్‌లో ఇటీవలి సంభాషణలు</string>
+    <string name="settings_section_about">గురించి</string>
+    <string name="settings_version">వెర్షన్ %1$s</string>
+    <string name="settings_about_privacy">సందేశాలు ఈ పరికరంలో మాత్రమే చదవబడతాయి మరియు నిల్వ చేయబడతాయి. యాప్ నెట్‌వర్క్‌కి ఏమీ పంపదు.</string>
+
+    <string name="notification_action_reply">ప్రత్యుత్తరం ఇవ్వండి</string>
+    <string name="notification_action_mark_read">చదివినట్లు గుర్తు పెట్టండి</string>
+    <string name="notification_reply_label">సందేశం</string>
+    <string name="notification_you">మీరు</string>
+
+    <string name="widget_title">సందేశాలు</string>
+    <string name="widget_empty">ఇంకా సందేశాలు లేవు</string>
+    <string name="widget_no_permission">సందేశాలకు యాక్సెస్ లేదు</string>
+    <string name="widget_no_permission_hint">యాప్‌ని తెరిచి, యాక్సెస్‌ని అనుమతించండి</string>
+    <string name="widget_description">హోమ్ స్క్రీన్‌లో ఇటీవలి సంభాషణలు</string>
+    <string name="shortcut_new_message">కొత్త సందేశం</string>
+    <string name="shortcut_archive">ఆర్కైవ్</string>
+    <string name="shortcut_chat_long">%1$sతో చాట్ చేయండి</string>
+</resources>

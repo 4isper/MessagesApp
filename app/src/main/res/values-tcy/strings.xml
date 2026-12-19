@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">ಸಂದೇಶೊಲು</string>
+
+    <string name="search_label">ನಾಡುನು</string>
+    <string name="action_clear_search">ಸರ್ಚ್ ನ್ ತೆರಿಪಾಲೆ</string>
+    <string name="action_close_search">ಸರ್ಚ್ ನ್ ಮುಚ್ಚುಲೆ</string>
+    <string name="action_more">ಜಾಸ್ತಿ ಕ್ರಮೊಕುಲು</string>
+    <string name="a11y_expanded">ವಿಸ್ತಾರ ಮಲ್ತೆರ್</string>
+    <string name="a11y_collapsed">ಕುಸಿತ್ಂಡ್</string>
+    <string name="a11y_loading_messages">ಸಂದೇಶೊಲೆನ್ ಲೋಡ್ ಮಲ್ಪುನಗ</string>
+    <string name="conversations_empty_title">ಇತ್ತೆ ಒವ್ವೆ ಸಂದೇಶೊಲು ಇಜ್ಜಿ</string>
+    <string name="conversations_empty_subtitle">ಬರ್ಪಿನ ಎಸ್ ಎಂಎಸ್ ಮುಲ್ಪ ತೋಜುಂಡು</string>
+    <string name="conversations_search_empty">“%1$s” ಗ್ ದಾಲ ತೋಜಿಜಿ</string>
+    <string name="conversations_load_error">ಸಂದೇಶೊಲೆನ್ ಲೋಡ್ ಮಲ್ಪೆರೆ ಸಾಧ್ಯ ಆಯಿಜಿ</string>
+    <string name="conversation_unknown">ಗೊತ್ತಿಜ್ಜಿನ ಸಂಖ್ಯೆ</string>
+    <string name="conversation_unread_a11y">ಓದುಜಿ: %1$d</string>
+    <string name="conversation_select_prompt">ಒಂಜಿ ಸಂಭಾಷಣೆನ್ ಆಯ್ಕೆ ಮಲ್ಪುಲೆ</string>
+    <string name="retry">ಪುನರ್ ಪ್ರಯತ್ನ ಮಲ್ಪುಲೆ</string>
+
+    <string name="permission_rationale">ಸಂದೇಶೊಲೆನ್ ಓದುನ ಬೊಕ್ಕ ಕಡಪುಡುನಗ, ಎಸ್ ಎಂಎಸ್, ಸಂಪರ್ಕೊಲು, ಫೋನ್ ಬೊಕ್ಕ ಅಧಿಸೂಚನೆಲೆಗ್ ಪ್ರವೇಶೊನು ಅನುಮತಿಸಲೆ</string>
+    <string name="permission_allow">ಬುಡು</string>
+    <string name="permission_open_settings">ಸೆಟ್ಟಿಂಗ್ ಲೆನ್ ತೆರೆಲೆ</string>
+
+    <string name="default_sms_banner_title">ಡೀಫಾಲ್ಟ್ ಎಸ್ ಎಂ ಎಸ್ ಅಪ್ಲಿಕೇಶನ್ ಅತ್ತ್</string>
+    <string name="default_sms_banner_action">ಡಿಫಾಲ್ಟ್ ಆದ್ ಸೆಟ್ ಮಲ್ಪುಲೆ</string>
+
+    <string name="chat_back">ಪಿರ</string>
+    <string name="chat_empty">ಇತ್ತೆ ಒವ್ವೆ ಸಂದೇಶೊಲು ಇಜ್ಜಿ</string>
+    <string name="chat_new_hint">ಸುರುತ ಸಂದೇಶ ಬರೆಲೆ</string>
+    <string name="chat_input_placeholder">ಸಂದೇಶ</string>
+    <string name="chat_send">ಕಡಪುಡು</string>
+    <string name="chat_mms_placeholder">ಮಾಧ್ಯಮ ಸಂದೇಶ (ಎಂಎಂಎಸ್)</string>
+    <string name="chat_status_sending">ಕಡಪುಡುನ</string>
+    <string name="chat_status_sent">ಕಡಪುಡಿಯ</string>
+    <string name="chat_status_delivered">ಮುಟ್ಟುಂಡು</string>
+    <string name="chat_status_not_delivered">ಡೆಲಿವರಿ ಆಯಿಜಿ</string>
+    <string name="chat_status_failed">ಕಡಪುಡುಜಿ</string>
+    <string name="chat_sim_choose_title">ಡ್ದ್ ಕಡಪುಡುಲೆ</string>
+    <string name="chat_sim_default">ಡಿಫಾಲ್ಟ್ ಸಿಮ್</string>
+    <string name="chat_sim_default_with">ಡಿಫಾಲ್ಟ್ ಸಿಮ್ (%1$s)</string>
+    <string name="chat_sim_fallback">ಸಿಮ್ %1$d</string>
+    <string name="chat_send_failed_not_default">ಸಂದೇಶೊಲೆನ್ ಕಡಪುಡುನ ಡೀಫಾಲ್ಟ್ ಎಸ್ ಎಂಎಸ್ ಅಪ್ಲಿಕೇಶನ್ ಮಲ್ಪುಲೆ</string>
+    <string name="chat_send_failed_permission">ಸಂದೇಶೊಲೆನ್ ಕಡಪುಡುನಗ ಎಸ್ ಎಂಎಸ್ ಪ್ರವೇಶೊನು ಅನುಮತಿಸಲೆ</string>
+    <string name="chat_send_failed_generic">ಸಂದೇಶೊನು ಕಡಪುಡೆರೆ ಸಾಧ್ಯ ಆಯಿಜಿ</string>
+    <string name="chat_load_error">ಸಂದೇಶೊಲೆನ್ ಲೋಡ್ ಮಲ್ಪೆರೆ ಸಾಧ್ಯ ಆಯಿಜಿ</string>
+
+    <string name="new_message_title">ಪೊಸ ಸಂದೇಶ</string>
+    <string name="new_message_phone_label">ಫೋನ್ ನಂಬರ್</string>
+    <string name="new_message_start">ಬರೆಲೆ</string>
+    <string name="cancel">ರದ್ದ್</string>
+
+    <string name="notification_channel_messages">ಸಂದೇಶೊಲು</string>
+    <string name="notification_channel_description">ಬರ್ಪಿನ ಎಸ್.ಎಂ.ಎಸ್.</string>
+
+    <string name="date_today">ಇನಿ</string>
+    <string name="date_yesterday">ಕೋಡೆ</string>
+
+    <string name="delete">ಒರೆಸುನು</string>
+    <string name="chat_message_menu_copy">ಪ್ರತಿ</string>
+    <string name="chat_message_menu_delete">ಒರೆಸುನು</string>
+    <string name="chat_delete_message_title">ಸಂದೇಶೊನು ದೆತ್ತ್ ಪಾಡ್ಲೆ?</string>
+    <string name="chat_delete_message_text">ಸಂದೇಶ ಶಾಶ್ವತವಾದ್ ಅಳಿಸಲ್ಪಡುಂಡು.</string>
+    <string name="chat_delete_failed">ಸಂದೇಶೊನು ದೆತ್ತ್ ಪಾಡೆರೆ ಸಾಧ್ಯ ಆಯಿಜಿ</string>
+    <string name="chat_copied">ನಕಲು ಮಲ್ತೆರ್</string>
+    <string name="chat_retry_action">ಕಡಪುಡುನ ಪ್ರಯತ್ನ ಮಲ್ಪುಲೆ</string>
+    <string name="chat_action_call">ಲೆಪ್ಪು</string>
+    <string name="chat_action_contact">ಸಂಪರ್ಕೊನು ತೆರೆಲೆ</string>
+    <string name="chat_action_add_contact">ಸಂಪರ್ಕೊಲೆಗ್ ಸೇರಾವೊಡು</string>
+
+    <string name="conversations_menu_delete">ಸಂಭಾಷಣೆನ್ ಅಳಿಸೊಡು</string>
+    <string name="conversations_delete_title">ಸಂಭಾಷಣೆನ್ ಅಳಿಸೊಡು?</string>
+    <string name="conversations_delete_text">%1$s ಇಪ್ಪುನ ಮಾತ ಸಂದೇಶೊಲು ಶಾಶ್ವತವಾದ್ ದೆತ್ತ್ ಪಾಡುಂಡು.</string>
+    <string name="conversations_deleted">ಸಂಭಾಷಣೆನ್ ದೆತ್ತ್ ಪಾಡ್ದೆರ್</string>
+    <string name="conversations_delete_failed">ಸಂಭಾಷಣೆನ್ ದೆತ್ತ್ ಪಾಡೆರೆ ಸಾಧ್ಯ ಆಯಿಜಿ</string>
+    <string name="conversations_action_settings">ಸೆಟ್ಟಿಂಗ್ ಲು</string>
+    <string name="conversations_menu_archive">ಸಂಗ್ರಹ</string>
+    <string name="conversations_menu_unarchive">ಅನ್ ಆರ್ಕೈವ್ ಮಲ್ಪುಲೆ</string>
+    <string name="conversations_menu_block">ಬ್ಲಾಕ್ ನಂಬರ್</string>
+    <string name="conversations_block_title">ಬ್ಲಾಕ್ ನಂಬರ್?</string>
+    <string name="conversations_block_text">%1$s ಡ್ದ್ ಬತ್ತಿನ ಸಂದೇಶೊಲು ಮುಚ್ಚಿದ್ ಉಪ್ಪುಂಡು ಬೊಕ್ಕ ನಿಕ್ಲೆಗ್ ಅಧಿಸೂಚನೆಲು ಬರ್ಪುಜಿ.</string>
+    <string name="conversations_block_confirm">ಉಂತಾವುನು</string>
+    <string name="conversations_archived">ಸಂಭಾಷಣೆನ್ ಆರ್ಕೈವ್ ಮಲ್ತೆರ್</string>
+    <string name="conversations_blocked">ಸಂಖ್ಯೆ ಬ್ಲಾಕ್ ಆತ್ಂಡ್</string>
+
+    <string name="archive_title">ಸಂಗ್ರಹ</string>
+    <string name="archive_empty_title">ಆರ್ಕೈವ್ ಖಾಲಿ ಉಂಡು</string>
+    <string name="archive_empty_subtitle">ಈರ್ ಆರ್ಕೈವ್ ಮಲ್ತಿನ ಸಂಭಾಷಣೆಲು ಮುಲ್ಪ ತೋಜುಂಡು</string>
+    <string name="archive_load_error">ಆರ್ಕೈವ್ ನ್ ಲೋಡ್ ಮಲ್ಪೆರೆ ಸಾಧ್ಯ ಆಯಿಜಿ</string>
+
+    <string name="blocked_title">ತಡೆಯಿನ ಸಂಖ್ಯೆಲು</string>
+    <string name="blocked_empty_title">ಬ್ಲಾಕ್ ಮಲ್ತಿನ ಸಂಖ್ಯೆಲು ಇಜ್ಜಿ</string>
+    <string name="blocked_empty_subtitle">ಬ್ಲಾಕ್ ಮಲ್ತಿನ ಸಂಖ್ಯೆಲೆಡ್ದ್ ಬರ್ಪಿನ ಸಂದೇಶೊಲು ಮುಚ್ಚಿದ್ ಉಪ್ಪುಂಡು ಬೊಕ್ಕ ನಿಕುಲೆಗ್ ತೆರಿಪಾವುಜಿ</string>
+    <string name="blocked_unblock">ಅನ್ಬ್ಲಾಕ್ ಮಲ್ಪುಲೆ</string>
+    <string name="blocked_load_error">ತಡೆಯಿನ ಸಂಖ್ಯೆಲೆನ್ ಲೋಡ್ ಮಲ್ಪೆರೆ ಸಾಧ್ಯ ಆಯಿಜಿ</string>
+
+    <string name="settings_title">ಸೆಟ್ಟಿಂಗ್ ಲು</string>
+    <string name="settings_section_appearance">ತೋಜುನು</string>
+    <string name="settings_theme_title">ವಿಷಯ</string>
+    <string name="settings_theme_system">ವ್ಯವಸ್ಥೆ</string>
+    <string name="settings_theme_light">ಬೊಲ್ಪು</string>
+    <string name="settings_theme_dark">ಕಡು</string>
+    <string name="settings_dynamic_color_title">ಡೈನಾಮಿಕ್ ಬಣ್ಣೊಲು</string>
+    <string name="settings_dynamic_color_summary">ಆಂಡ್ರಾಯ್ಡ್ ೧೨ ಬೊಕ್ಕ ಪೊಸ ವಾಲ್ಪೇಪರ್ ಬಣ್ಣೊಲೆನ್ ಬಳಕೆ ಮಲ್ಪುಲೆ</string>
+    <string name="settings_language">ಭಾಷೆ</string>
+    <string name="settings_language_system">ಸಿಸ್ಟಮ್ ಭಾಷೆ</string>
+    <string name="language_search_empty">“%1$s” ಗ್ ದಾಲ ಬಾಸೆಲು ಇಜ್ಜಿ</string>
+    <string name="settings_section_notifications">ಅಧಿಸೂಚನೆಲು</string>
+    <string name="settings_notifications_title">ಬರ್ಪಿನ ಸಂದೇಶದ ಅಧಿಸೂಚನೆಲು</string>
+    <string name="settings_notifications_summary">ಪೊಸ ಎಸ್ ಎಂಎಸ್ ಗ್ ಅಧಿಸೂಚನೆಲೆನ್ ಬೊಕ್ಕ ತ್ವರಿತ ಉತ್ತರೊನು ತೋಜಾಲೆ</string>
+    <string name="settings_notification_channel">ಸಿಸ್ಟಮ್ ಅಧಿಸೂಚನೆ ಸೆಟ್ಟಿಂಗ್ ಲು</string>
+    <string name="settings_notification_channel_summary">ಶಬ್ದ, ಕಂಪನ ಬೊಕ್ಕ ತೊಂದರೆ ಮಲ್ಪುಜೆರ್</string>
+    <string name="settings_section_default_sim">ಡಿಫಾಲ್ಟ್ ಸಿಮ್</string>
+    <string name="settings_default_sim_system">ಸಿಸ್ಟಮ್ ಡಿಫಾಲ್ಟ್</string>
+    <string name="settings_section_widgets">ಮುಖ್ಯ ಪರದೆ</string>
+    <string name="settings_add_widget_title">ವಿಜೆಟ್ ನ್ ಸೇರಾಲೆ</string>
+    <string name="settings_add_widget_summary">ಮುಖ್ಯ ಪರದೆಡ್ ಇತ್ತೆದ ಸಂಭಾಷಣೆಲು</string>
+    <string name="settings_section_about">ಬಗ್ಗೆ</string>
+    <string name="settings_version">ಆವೃತ್ತಿ %1$s</string>
+    <string name="settings_about_privacy">ಸಂದೇಶೊಲೆನ್ ಈ ಸಾಧನೊಡು ಮಾತ್ರ ಓದುದು ಸಂಗ್ರಹ ಮಲ್ಪುವೆರ್. ಆ್ಯಪ್ ನೆಟ್ ವರ್ಕ್ ಗ್ ದಾಲ ಕಡಪುಡುಜಿ.</string>
+
+    <string name="notification_action_reply">ಜವಾಬು</string>
+    <string name="notification_action_mark_read">ಓದುನಲೆಕ ಗುರುತು ಮಲ್ಪುಲೆ</string>
+    <string name="notification_reply_label">ಸಂದೇಶ</string>
+    <string name="notification_you">ಈರ್</string>
+
+    <string name="widget_title">ಸಂದೇಶೊಲು</string>
+    <string name="widget_empty">ಇತ್ತೆ ಒವ್ವೆ ಸಂದೇಶೊಲು ಇಜ್ಜಿ</string>
+    <string name="widget_no_permission">ಸಂದೇಶೊಲೆಗ್ ಪ್ರವೇಶ ಇಜ್ಜಿ</string>
+    <string name="widget_no_permission_hint">ಆ್ಯಪ್ ನ್ ತೆರೆಲೆ ಬೊಕ್ಕ ಪ್ರವೇಶೊಗು ಅವಕಾಶ ಕೊರ್ಲೆ</string>
+    <string name="widget_description">ಮುಖ್ಯ ಪರದೆಡ್ ಇತ್ತೆದ ಸಂಭಾಷಣೆಲು</string>
+    <string name="shortcut_new_message">ಪೊಸ ಸಂದೇಶ</string>
+    <string name="shortcut_archive">ಸಂಗ್ರಹ</string>
+    <string name="shortcut_chat_long">%1$s ನೊಟ್ಟುಗು ಚಾಟ್ ಮಲ್ಪುಲೆ</string>
+</resources>

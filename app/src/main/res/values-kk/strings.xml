@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Хабарламалар</string>
+
+    <string name="search_label">Іздеу</string>
+    <string name="action_clear_search">Іздеуді тазалау</string>
+    <string name="action_close_search">Іздеуді жабу</string>
+    <string name="action_more">Қосымша әрекеттер</string>
+    <string name="a11y_expanded">Кеңейтілген</string>
+    <string name="a11y_collapsed">Жығылған</string>
+    <string name="a11y_loading_messages">Хабарлар жүктелуде</string>
+    <string name="conversations_empty_title">Әлі хабарлар жоқ</string>
+    <string name="conversations_empty_subtitle">Кіріс SMS осы жерде пайда болады</string>
+    <string name="conversations_search_empty">“%1$s” үшін ештеңе табылмады</string>
+    <string name="conversations_load_error">Хабарларды жүктеу мүмкін болмады</string>
+    <string name="conversation_unknown">Белгісіз нөмір</string>
+    <string name="conversation_unread_a11y">Оқылмаған: %1$d</string>
+    <string name="conversation_select_prompt">Сөйлесуді таңдаңыз</string>
+    <string name="retry">Қайталап көріңіз</string>
+
+    <string name="permission_rationale">Хабарламаларды оқу және жіберу үшін SMS, контактілер, телефон және хабарландыруларға кіруге рұқсат беріңіз</string>
+    <string name="permission_allow">Рұқсат етіңіз</string>
+    <string name="permission_open_settings">Параметрлерді ашыңыз</string>
+
+    <string name="default_sms_banner_title">Әдепкі SMS қолданбасы емес</string>
+    <string name="default_sms_banner_action">Әдепкі ретінде орнату</string>
+
+    <string name="chat_back">Артқа</string>
+    <string name="chat_empty">Әлі хабарлар жоқ</string>
+    <string name="chat_new_hint">Бірінші хабарламаны жазыңыз</string>
+    <string name="chat_input_placeholder">Хабарлама</string>
+    <string name="chat_send">Жіберу</string>
+    <string name="chat_mms_placeholder">Медиа хабарлама (MMS)</string>
+    <string name="chat_status_sending">Жіберу</string>
+    <string name="chat_status_sent">Жіберілді</string>
+    <string name="chat_status_delivered">жеткізілді</string>
+    <string name="chat_status_not_delivered">Жеткізілмеді</string>
+    <string name="chat_status_failed">Жіберілмеген</string>
+    <string name="chat_sim_choose_title">Жіберу</string>
+    <string name="chat_sim_default">Әдепкі SIM</string>
+    <string name="chat_sim_default_with">Әдепкі SIM (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Хабарларды жіберу үшін әдепкі SMS қолданбасын жасаңыз</string>
+    <string name="chat_send_failed_permission">Хабарламаларды жіберу үшін SMS рұқсатын беріңіз</string>
+    <string name="chat_send_failed_generic">Хабарды жіберу мүмкін болмады</string>
+    <string name="chat_load_error">Хабарларды жүктеу мүмкін болмады</string>
+
+    <string name="new_message_title">Жаңа хабар</string>
+    <string name="new_message_phone_label">Телефон нөмірі</string>
+    <string name="new_message_start">Жазыңыз</string>
+    <string name="cancel">Болдырмау</string>
+
+    <string name="notification_channel_messages">Хабарламалар</string>
+    <string name="notification_channel_description">Кіріс SMS</string>
+
+    <string name="date_today">Бүгін</string>
+    <string name="date_yesterday">Кеше</string>
+
+    <string name="delete">Жою</string>
+    <string name="chat_message_menu_copy">Көшіру</string>
+    <string name="chat_message_menu_delete">Жою</string>
+    <string name="chat_delete_message_title">Хабарды жою керек пе?</string>
+    <string name="chat_delete_message_text">Хабар біржола жойылады.</string>
+    <string name="chat_delete_failed">Хабарды жою мүмкін болмады</string>
+    <string name="chat_copied">Көшірілген</string>
+    <string name="chat_retry_action">Жіберіп көріңіз</string>
+    <string name="chat_action_call">Қоңырау</string>
+    <string name="chat_action_contact">Контактіні ашу</string>
+    <string name="chat_action_add_contact">Контактілерге қосыңыз</string>
+
+    <string name="conversations_menu_delete">Әңгімені жою</string>
+    <string name="conversations_delete_title">Әңгімені жою керек пе?</string>
+    <string name="conversations_delete_text">%1$s бар барлық хабарлар біржола жойылады.</string>
+    <string name="conversations_deleted">Әңгімелесу жойылды</string>
+    <string name="conversations_delete_failed">Әңгімені жою мүмкін болмады</string>
+    <string name="conversations_action_settings">Параметрлер</string>
+    <string name="conversations_menu_archive">Мұрағат</string>
+    <string name="conversations_menu_unarchive">Мұрағаттан шығару</string>
+    <string name="conversations_menu_block">Блок нөмірі</string>
+    <string name="conversations_block_title">Блок нөмірі?</string>
+    <string name="conversations_block_text">%1$s хабарлары жасырылады және сіз хабарландыруларды алмайсыз.</string>
+    <string name="conversations_block_confirm">Блоктау</string>
+    <string name="conversations_archived">Әңгіме мұрағатталды</string>
+    <string name="conversations_blocked">Нөмір блокталған</string>
+
+    <string name="archive_title">Мұрағат</string>
+    <string name="archive_empty_title">Мұрағат бос</string>
+    <string name="archive_empty_subtitle">Мұрағатталған сөйлесулер осы жерде пайда болады</string>
+    <string name="archive_load_error">Мұрағатты жүктеу мүмкін болмады</string>
+
+    <string name="blocked_title">Блокталған нөмірлер</string>
+    <string name="blocked_empty_title">Блокталған нөмірлер жоқ</string>
+    <string name="blocked_empty_subtitle">Блокталған нөмірлерден келген хабарлар жасырылады және сізге хабар бермейді</string>
+    <string name="blocked_unblock">Блоктан шығару</string>
+    <string name="blocked_load_error">Блокталған нөмірлер жүктелмеді</string>
+
+    <string name="settings_title">Параметрлер</string>
+    <string name="settings_section_appearance">Сыртқы түрі</string>
+    <string name="settings_theme_title">Тақырып</string>
+    <string name="settings_theme_system">Жүйе</string>
+    <string name="settings_theme_light">Жарық</string>
+    <string name="settings_theme_dark">Қараңғы</string>
+    <string name="settings_dynamic_color_title">Динамикалық түстер</string>
+    <string name="settings_dynamic_color_summary">Android 12 және одан кейінгі нұсқаларында тұсқағаз түстерін пайдаланыңыз</string>
+    <string name="settings_language">Тіл</string>
+    <string name="settings_language_system">Жүйе тілі</string>
+    <string name="language_search_empty">“%1$s” үшін ешбір тіл табылмады</string>
+    <string name="settings_section_notifications">Хабарландырулар</string>
+    <string name="settings_notifications_title">Кіріс хабарлама хабарландырулары</string>
+    <string name="settings_notifications_summary">Жаңа SMS үшін хабарландыруларды көрсету және жылдам жауап беру</string>
+    <string name="settings_notification_channel">Жүйелік хабарландыру параметрлері</string>
+    <string name="settings_notification_channel_summary">Дыбыс, діріл және Мазаламау режимі</string>
+    <string name="settings_section_default_sim">Әдепкі SIM</string>
+    <string name="settings_default_sim_system">Жүйе әдепкі</string>
+    <string name="settings_section_widgets">Негізгі экран</string>
+    <string name="settings_add_widget_title">Виджет қосыңыз</string>
+    <string name="settings_add_widget_summary">Негізгі экрандағы соңғы сөйлесулер</string>
+    <string name="settings_section_about">туралы</string>
+    <string name="settings_version">%1$s нұсқасы</string>
+    <string name="settings_about_privacy">Хабарлар тек осы құрылғыда оқылады және сақталады. Қолданба желіге ештеңе жібермейді.</string>
+
+    <string name="notification_action_reply">Жауап беру</string>
+    <string name="notification_action_mark_read">Оқылған деп белгілеңіз</string>
+    <string name="notification_reply_label">Хабарлама</string>
+    <string name="notification_you">Сіз</string>
+
+    <string name="widget_title">Хабарламалар</string>
+    <string name="widget_empty">Әлі хабарлар жоқ</string>
+    <string name="widget_no_permission">Хабарларға рұқсат жоқ</string>
+    <string name="widget_no_permission_hint">Қолданбаны ашып, кіруге рұқсат беріңіз</string>
+    <string name="widget_description">Негізгі экрандағы соңғы сөйлесулер</string>
+    <string name="shortcut_new_message">Жаңа хабар</string>
+    <string name="shortcut_archive">Мұрағат</string>
+    <string name="shortcut_chat_long">%1$s-пен чаттасу</string>
+</resources>

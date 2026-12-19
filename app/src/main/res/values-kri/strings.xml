@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Mɛsej dɛn</string>
+
+    <string name="search_label">Luk fɔ</string>
+    <string name="action_clear_search">Klia sɔch</string>
+    <string name="action_close_search">Klos di sɔch</string>
+    <string name="action_more">Mɔ akshɔn dɛn</string>
+    <string name="a11y_expanded">Dɛn dɔn mek am big</string>
+    <string name="a11y_collapsed">I dɔn fɔdɔm</string>
+    <string name="a11y_loading_messages">We yu de lod mɛsej dɛn</string>
+    <string name="conversations_empty_title">No mɛsej nɔ de yet</string>
+    <string name="conversations_empty_subtitle">SMS we de kam go apia ya</string>
+    <string name="conversations_search_empty">Natin nɔ de fɔ “%1$s”</string>
+    <string name="conversations_load_error">I nɔ bin ebul fɔ lod mɛsej dɛn</string>
+    <string name="conversation_unknown">Nɔmba we wi nɔ no</string>
+    <string name="conversation_unread_a11y">Nɔ rid: %1$d</string>
+    <string name="conversation_select_prompt">Pik wan tɔk we yu go tɔk to</string>
+    <string name="retry">Tray bak</string>
+
+    <string name="permission_rationale">Fɔ rid ɛn sɛn mɛsej, alaw fɔ yuz SMS, kɔntakt, fon ɛn notis</string>
+    <string name="permission_allow">Gri</string>
+    <string name="permission_open_settings">Opin di sɛtin dɛn</string>
+
+    <string name="default_sms_banner_title">Nɔto di difɔlt SMS ap</string>
+    <string name="default_sms_banner_action">Set as difɔlt</string>
+
+    <string name="chat_back">Bak</string>
+    <string name="chat_empty">No mɛsej nɔ de yet</string>
+    <string name="chat_new_hint">Rayt di fɔs mɛsej</string>
+    <string name="chat_input_placeholder">Mesɛj</string>
+    <string name="chat_send">Sɛn</string>
+    <string name="chat_mms_placeholder">Midia mɛsej (MMS) .</string>
+    <string name="chat_status_sending">Fɔ sɛn</string>
+    <string name="chat_status_sent">Bin sɛn</string>
+    <string name="chat_status_delivered">Dɔn lɛf</string>
+    <string name="chat_status_not_delivered">Nɔto we dɛn de delivr</string>
+    <string name="chat_status_failed">Nɔto fɔ sɛn am</string>
+    <string name="chat_sim_choose_title">Send frɔm</string>
+    <string name="chat_sim_default">Difɔlt SIM we dɛn kin yuz</string>
+    <string name="chat_sim_default_with">Difɔlt SIM (%1$s) .</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Mek Mɛsej dɛn bi di difɔlt SMS ap fɔ sɛn</string>
+    <string name="chat_send_failed_permission">Alaw SMS akses fɔ sɛn mɛsej</string>
+    <string name="chat_send_failed_generic">I nɔ bin ebul fɔ sɛn di mɛsej</string>
+    <string name="chat_load_error">I nɔ bin ebul fɔ lod mɛsej dɛn</string>
+
+    <string name="new_message_title">Nyu mɛsej</string>
+    <string name="new_message_phone_label">Fɔn nɔmba</string>
+    <string name="new_message_start">Rayt</string>
+    <string name="cancel">nɔ</string>
+
+    <string name="notification_channel_messages">Mɛsej dɛn</string>
+    <string name="notification_channel_description">SMS we de kam</string>
+
+    <string name="date_today">Tide</string>
+    <string name="date_yesterday">Yɛstide</string>
+
+    <string name="delete">Dilit</string>
+    <string name="chat_message_menu_copy">Kɔpi</string>
+    <string name="chat_message_menu_delete">Dilit</string>
+    <string name="chat_delete_message_title">Dilit mɛsej?</string>
+    <string name="chat_delete_message_text">Di mɛsej go dilit fɔ ɔltɛm.</string>
+    <string name="chat_delete_failed">I nɔ bin ebul fɔ dilit di mɛsej</string>
+    <string name="chat_copied">Dɛn bin kɔpi am</string>
+    <string name="chat_retry_action">Tray bak fɔ sɛn</string>
+    <string name="chat_action_call">Kɔl</string>
+    <string name="chat_action_contact">Opin kɔntakt</string>
+    <string name="chat_action_add_contact">Ad to kɔntakt dɛn</string>
+
+    <string name="conversations_menu_delete">Dilit di tɔk we yu de tɔk to</string>
+    <string name="conversations_delete_title">Dilit tɔk-tɔk?</string>
+    <string name="conversations_delete_text">Ɔl di mɛsej dɛn we gɛt %1$s go dilit fɔ ɔltɛm.</string>
+    <string name="conversations_deleted">Di tɔk we dɛn bin de tɔk dɔn dilit</string>
+    <string name="conversations_delete_failed">I nɔ bin ebul fɔ dilit di tɔk</string>
+    <string name="conversations_action_settings">Sɛtin dɛn we dɛn dɔn mek</string>
+    <string name="conversations_menu_archive">Kip fayl</string>
+    <string name="conversations_menu_unarchive">Unarchive</string>
+    <string name="conversations_menu_block">Blɔk nɔmba</string>
+    <string name="conversations_block_title">Blɔk nɔmba?</string>
+    <string name="conversations_block_text">Mesej frɔm %1$s go ayd ɛn yu nɔ go gɛt notis.</string>
+    <string name="conversations_block_confirm">Blɔk</string>
+    <string name="conversations_archived">Di tɔk we dɛn bin dɔn arkiv</string>
+    <string name="conversations_blocked">Nɔmba we dɛn dɔn blok</string>
+
+    <string name="archive_title">Kip fayl</string>
+    <string name="archive_empty_title">Archive na ɛmti</string>
+    <string name="archive_empty_subtitle">Di tɔk dɛn we yu de arkiv go apia ya</string>
+    <string name="archive_load_error">I nɔ bin ebul fɔ lod di arkiv</string>
+
+    <string name="blocked_title">Nɔmba dɛn we dɛn dɔn blok</string>
+    <string name="blocked_empty_title">No nɔmba dɛn we dɛn dɔn blok nɔ de</string>
+    <string name="blocked_empty_subtitle">Mɛsej dɛn frɔm nɔmba dɛn we dɛn dɔn blok, dɛn kin ayd ɛn dɛn nɔ kin notis yu</string>
+    <string name="blocked_unblock">Unblock</string>
+    <string name="blocked_load_error">Nɔ bin ebul fɔ lod nɔmba dɛn we dɛn dɔn blok</string>
+
+    <string name="settings_title">Sɛtin dɛn we dɛn dɔn mek</string>
+    <string name="settings_section_appearance">Aw a luk</string>
+    <string name="settings_theme_title">Tim</string>
+    <string name="settings_theme_system">Sistɛm</string>
+    <string name="settings_theme_light">Layt</string>
+    <string name="settings_theme_dark">Dak</string>
+    <string name="settings_dynamic_color_title">Dinamik kɔlɔ dɛn</string>
+    <string name="settings_dynamic_color_summary">Yuz di wallpaper kala dɛn na Andrɔyd 12 ɛn nyu wan</string>
+    <string name="settings_language">Langwej</string>
+    <string name="settings_language_system">Sistem langwej</string>
+    <string name="language_search_empty">No langwej nɔ de fɔ “%1$s”</string>
+    <string name="settings_section_notifications">Notis dɛn we dɛn kin gi</string>
+    <string name="settings_notifications_title">Mesej notis dɛn we de kam</string>
+    <string name="settings_notifications_summary">Sho notis ɛn kwik riply fɔ nyu SMS</string>
+    <string name="settings_notification_channel">Sistem notis sɛtin dɛn</string>
+    <string name="settings_notification_channel_summary">Saund, vibration ɛn Nɔ Distɔb</string>
+    <string name="settings_section_default_sim">Difɔlt SIM we dɛn kin yuz</string>
+    <string name="settings_default_sim_system">Sistem difɔlt</string>
+    <string name="settings_section_widgets">Hom skrin na di os</string>
+    <string name="settings_add_widget_title">Add widget fɔ yu</string>
+    <string name="settings_add_widget_summary">Di tɔk dɛn we dɛn jɔs dɔn tɔk na di hom skrin</string>
+    <string name="settings_section_about">Bɔt</string>
+    <string name="settings_version">Vɛshɔn %1$s</string>
+    <string name="settings_about_privacy">Na dis divays nɔmɔ dɛn kin rid ɛn kip mɛsej dɛn. Di ap nɔ de sɛn natin to di nɛtwɔk.</string>
+
+    <string name="notification_action_reply">Ansa</string>
+    <string name="notification_action_mark_read">Mak as dɛn rid am</string>
+    <string name="notification_reply_label">Mesɛj</string>
+    <string name="notification_you">Yu</string>
+
+    <string name="widget_title">Mɛsej dɛn</string>
+    <string name="widget_empty">No mɛsej nɔ de yet</string>
+    <string name="widget_no_permission">Nɔ akses to mɛsej dɛn</string>
+    <string name="widget_no_permission_hint">Opin di ap ɛn alaw fɔ yuz am</string>
+    <string name="widget_description">Di tɔk dɛn we dɛn jɔs dɔn tɔk na di hom skrin</string>
+    <string name="shortcut_new_message">Nyu mɛsej</string>
+    <string name="shortcut_archive">Kip fayl</string>
+    <string name="shortcut_chat_long">Chat wit %1$s</string>
+</resources>

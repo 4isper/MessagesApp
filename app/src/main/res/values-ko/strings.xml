@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">메시지</string>
+
+    <string name="search_label">찾다</string>
+    <string name="action_clear_search">검색 지우기</string>
+    <string name="action_close_search">검색 닫기</string>
+    <string name="action_more">추가 작업</string>
+    <string name="a11y_expanded">퍼지는</string>
+    <string name="a11y_collapsed">축소됨</string>
+    <string name="a11y_loading_messages">메시지 로드 중</string>
+    <string name="conversations_empty_title">아직 메시지가 없습니다</string>
+    <string name="conversations_empty_subtitle">수신 SMS가 여기에 표시됩니다.</string>
+    <string name="conversations_search_empty">“%1$s”에 대한 항목을 찾을 수 없습니다.</string>
+    <string name="conversations_load_error">메시지를 로드할 수 없습니다.</string>
+    <string name="conversation_unknown">알 수 없는 번호</string>
+    <string name="conversation_unread_a11y">읽지 않음: %1$d</string>
+    <string name="conversation_select_prompt">대화를 선택하세요</string>
+    <string name="retry">다시 해 보다</string>
+
+    <string name="permission_rationale">메시지를 읽고 보내려면 SMS, 연락처, 전화, 알림에 대한 액세스를 허용하세요.</string>
+    <string name="permission_allow">허용하다</string>
+    <string name="permission_open_settings">설정 열기</string>
+
+    <string name="default_sms_banner_title">기본 SMS 앱이 아닙니다.</string>
+    <string name="default_sms_banner_action">기본값으로 설정</string>
+
+    <string name="chat_back">뒤쪽에</string>
+    <string name="chat_empty">아직 메시지가 없습니다</string>
+    <string name="chat_new_hint">첫 번째 메시지를 작성하세요</string>
+    <string name="chat_input_placeholder">메시지</string>
+    <string name="chat_send">보내다</string>
+    <string name="chat_mms_placeholder">미디어 메시지(MMS)</string>
+    <string name="chat_status_sending">배상</string>
+    <string name="chat_status_sent">전송된</string>
+    <string name="chat_status_delivered">배달됨</string>
+    <string name="chat_status_not_delivered">배송되지 않음</string>
+    <string name="chat_status_failed">전송되지 않음</string>
+    <string name="chat_sim_choose_title">다음에서 보내기</string>
+    <string name="chat_sim_default">기본 SIM</string>
+    <string name="chat_sim_default_with">기본 SIM(%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">메시지를 보낼 기본 SMS 앱으로 설정</string>
+    <string name="chat_send_failed_permission">메시지를 보내려면 SMS 액세스를 허용하세요.</string>
+    <string name="chat_send_failed_generic">메시지를 보낼 수 없습니다.</string>
+    <string name="chat_load_error">메시지를 로드할 수 없습니다.</string>
+
+    <string name="new_message_title">새 메시지</string>
+    <string name="new_message_phone_label">전화 번호</string>
+    <string name="new_message_start">쓰다</string>
+    <string name="cancel">취소</string>
+
+    <string name="notification_channel_messages">메시지</string>
+    <string name="notification_channel_description">수신 SMS</string>
+
+    <string name="date_today">오늘</string>
+    <string name="date_yesterday">어제</string>
+
+    <string name="delete">삭제</string>
+    <string name="chat_message_menu_copy">복사</string>
+    <string name="chat_message_menu_delete">삭제</string>
+    <string name="chat_delete_message_title">메시지를 삭제하시겠습니까?</string>
+    <string name="chat_delete_message_text">메시지가 영구적으로 삭제됩니다.</string>
+    <string name="chat_delete_failed">메시지를 삭제할 수 없습니다.</string>
+    <string name="chat_copied">복사됨</string>
+    <string name="chat_retry_action">전송을 다시 시도하세요</string>
+    <string name="chat_action_call">부르다</string>
+    <string name="chat_action_contact">연락처 열기</string>
+    <string name="chat_action_add_contact">연락처에 추가</string>
+
+    <string name="conversations_menu_delete">대화 삭제</string>
+    <string name="conversations_delete_title">대화를 삭제하시겠습니까?</string>
+    <string name="conversations_delete_text">%1$s이(가) 포함된 모든 메시지가 영구적으로 삭제됩니다.</string>
+    <string name="conversations_deleted">대화가 삭제되었습니다.</string>
+    <string name="conversations_delete_failed">대화를 삭제할 수 없습니다.</string>
+    <string name="conversations_action_settings">설정</string>
+    <string name="conversations_menu_archive">보관소</string>
+    <string name="conversations_menu_unarchive">보관 취소</string>
+    <string name="conversations_menu_block">블록 번호</string>
+    <string name="conversations_block_title">블록 번호?</string>
+    <string name="conversations_block_text">%1$s에서 보낸 메시지가 숨겨지고 알림을 받지 않게 됩니다.</string>
+    <string name="conversations_block_confirm">차단하다</string>
+    <string name="conversations_archived">대화가 보관되었습니다.</string>
+    <string name="conversations_blocked">차단된 번호</string>
+
+    <string name="archive_title">보관소</string>
+    <string name="archive_empty_title">아카이브가 비어 있습니다.</string>
+    <string name="archive_empty_subtitle">보관처리한 대화가 여기에 표시됩니다.</string>
+    <string name="archive_load_error">보관 파일을 로드할 수 없습니다.</string>
+
+    <string name="blocked_title">차단된 번호</string>
+    <string name="blocked_empty_title">차단된 번호 없음</string>
+    <string name="blocked_empty_subtitle">차단된 번호에서 보낸 메시지는 숨겨져 있으며 사용자에게 알리지 않습니다.</string>
+    <string name="blocked_unblock">차단 해제</string>
+    <string name="blocked_load_error">차단된 번호를 로드할 수 없습니다.</string>
+
+    <string name="settings_title">설정</string>
+    <string name="settings_section_appearance">모습</string>
+    <string name="settings_theme_title">주제</string>
+    <string name="settings_theme_system">체계</string>
+    <string name="settings_theme_light">빛</string>
+    <string name="settings_theme_dark">어두운</string>
+    <string name="settings_dynamic_color_title">동적 색상</string>
+    <string name="settings_dynamic_color_summary">Android 12 이상에서 배경화면 색상 사용</string>
+    <string name="settings_language">언어</string>
+    <string name="settings_language_system">시스템 언어</string>
+    <string name="language_search_empty">“%1$s”에 대한 언어를 찾을 수 없습니다.</string>
+    <string name="settings_section_notifications">알림</string>
+    <string name="settings_notifications_title">수신 메시지 알림</string>
+    <string name="settings_notifications_summary">새 SMS에 대한 알림 및 빠른 답장 표시</string>
+    <string name="settings_notification_channel">시스템 알림 설정</string>
+    <string name="settings_notification_channel_summary">소리, 진동 및 방해금지 모드</string>
+    <string name="settings_section_default_sim">기본 SIM</string>
+    <string name="settings_default_sim_system">시스템 기본값</string>
+    <string name="settings_section_widgets">홈 화면</string>
+    <string name="settings_add_widget_title">위젯 추가</string>
+    <string name="settings_add_widget_summary">홈 화면의 최근 대화</string>
+    <string name="settings_section_about">에 대한</string>
+    <string name="settings_version">버전 %1$s</string>
+    <string name="settings_about_privacy">메시지는 이 기기에서만 읽고 저장됩니다. 앱은 네트워크에 아무 것도 보내지 않습니다.</string>
+
+    <string name="notification_action_reply">회신하다</string>
+    <string name="notification_action_mark_read">읽음으로 표시</string>
+    <string name="notification_reply_label">메시지</string>
+    <string name="notification_you">너</string>
+
+    <string name="widget_title">메시지</string>
+    <string name="widget_empty">아직 메시지가 없습니다</string>
+    <string name="widget_no_permission">메시지에 액세스할 수 없습니다.</string>
+    <string name="widget_no_permission_hint">앱을 열고 액세스를 허용하세요.</string>
+    <string name="widget_description">홈 화면의 최근 대화</string>
+    <string name="shortcut_new_message">새 메시지</string>
+    <string name="shortcut_archive">보관소</string>
+    <string name="shortcut_chat_long">%1$s님과 채팅</string>
+</resources>

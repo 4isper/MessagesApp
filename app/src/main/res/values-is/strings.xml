@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Skilaboð</string>
+
+    <string name="search_label">Leita</string>
+    <string name="action_clear_search">Hreinsa leit</string>
+    <string name="action_close_search">Lokaðu leit</string>
+    <string name="action_more">Fleiri aðgerðir</string>
+    <string name="a11y_expanded">Stækkað</string>
+    <string name="a11y_collapsed">Hrunið saman</string>
+    <string name="a11y_loading_messages">Hleður skilaboðum</string>
+    <string name="conversations_empty_title">Engin skilaboð ennþá</string>
+    <string name="conversations_empty_subtitle">Móttekið SMS mun birtast hér</string>
+    <string name="conversations_search_empty">Ekkert fannst fyrir „%1$s“</string>
+    <string name="conversations_load_error">Ekki tókst að hlaða skilaboðum</string>
+    <string name="conversation_unknown">Óþekkt númer</string>
+    <string name="conversation_unread_a11y">Ólesið: %1$d</string>
+    <string name="conversation_select_prompt">Veldu samtal</string>
+    <string name="retry">Reyndu aftur</string>
+
+    <string name="permission_rationale">Til að lesa og senda skilaboð, leyfðu aðgang að SMS, tengiliðum, síma og tilkynningum</string>
+    <string name="permission_allow">Leyfa</string>
+    <string name="permission_open_settings">Opnaðu stillingar</string>
+
+    <string name="default_sms_banner_title">Ekki sjálfgefið SMS app</string>
+    <string name="default_sms_banner_action">Stillt sem sjálfgefið</string>
+
+    <string name="chat_back">Til baka</string>
+    <string name="chat_empty">Engin skilaboð ennþá</string>
+    <string name="chat_new_hint">Skrifaðu fyrstu skilaboðin</string>
+    <string name="chat_input_placeholder">Skilaboð</string>
+    <string name="chat_send">Senda</string>
+    <string name="chat_mms_placeholder">Fjölmiðlaskilaboð (MMS)</string>
+    <string name="chat_status_sending">Sendir</string>
+    <string name="chat_status_sent">Sent</string>
+    <string name="chat_status_delivered">Afhent</string>
+    <string name="chat_status_not_delivered">Ekki afhent</string>
+    <string name="chat_status_failed">Ekki sent</string>
+    <string name="chat_sim_choose_title">Senda frá</string>
+    <string name="chat_sim_default">Sjálfgefið SIM</string>
+    <string name="chat_sim_default_with">Sjálfgefið SIM-kort (%1$s)</string>
+    <string name="chat_sim_fallback">SIM-kort %1$d</string>
+    <string name="chat_send_failed_not_default">Gerðu skilaboð að sjálfgefnu SMS-forriti til að senda</string>
+    <string name="chat_send_failed_permission">Leyfa SMS aðgang til að senda skilaboð</string>
+    <string name="chat_send_failed_generic">Gat ekki sent skilaboðin</string>
+    <string name="chat_load_error">Ekki tókst að hlaða skilaboðum</string>
+
+    <string name="new_message_title">Ný skilaboð</string>
+    <string name="new_message_phone_label">Símanúmer</string>
+    <string name="new_message_start">Skrifaðu</string>
+    <string name="cancel">Hætta við</string>
+
+    <string name="notification_channel_messages">Skilaboð</string>
+    <string name="notification_channel_description">SMS sem berast</string>
+
+    <string name="date_today">Í dag</string>
+    <string name="date_yesterday">Í gær</string>
+
+    <string name="delete">Eyða</string>
+    <string name="chat_message_menu_copy">Afrita</string>
+    <string name="chat_message_menu_delete">Eyða</string>
+    <string name="chat_delete_message_title">Eyða skilaboðum?</string>
+    <string name="chat_delete_message_text">Skilaboðunum verður eytt varanlega.</string>
+    <string name="chat_delete_failed">Ekki tókst að eyða skilaboðunum</string>
+    <string name="chat_copied">Afritað</string>
+    <string name="chat_retry_action">Reyndu að senda aftur</string>
+    <string name="chat_action_call">Hringdu</string>
+    <string name="chat_action_contact">Opna tengilið</string>
+    <string name="chat_action_add_contact">Bæta við tengiliði</string>
+
+    <string name="conversations_menu_delete">Eyða samtali</string>
+    <string name="conversations_delete_title">Eyða samtali?</string>
+    <string name="conversations_delete_text">Öllum skilaboðum með %1$s verður eytt varanlega.</string>
+    <string name="conversations_deleted">Samtali eytt</string>
+    <string name="conversations_delete_failed">Ekki tókst að eyða samtalinu</string>
+    <string name="conversations_action_settings">Stillingar</string>
+    <string name="conversations_menu_archive">Skjalasafn</string>
+    <string name="conversations_menu_unarchive">Taka úr geymslu</string>
+    <string name="conversations_menu_block">Blokknúmer</string>
+    <string name="conversations_block_title">Lokanúmer?</string>
+    <string name="conversations_block_text">Skilaboð frá %1$s verða falin og þú færð engar tilkynningar.</string>
+    <string name="conversations_block_confirm">Block</string>
+    <string name="conversations_archived">Samtal sett í geymslu</string>
+    <string name="conversations_blocked">Númer læst</string>
+
+    <string name="archive_title">Skjalasafn</string>
+    <string name="archive_empty_title">Skjalasafn er tómt</string>
+    <string name="archive_empty_subtitle">Samtöl sem þú setur í geymslu birtast hér</string>
+    <string name="archive_load_error">Ekki tókst að hlaða skjalasafninu</string>
+
+    <string name="blocked_title">Lokað númer</string>
+    <string name="blocked_empty_title">Engin læst númer</string>
+    <string name="blocked_empty_subtitle">Skilaboð frá læstum númerum eru falin og láta þig ekki vita</string>
+    <string name="blocked_unblock">Opna fyrir bann</string>
+    <string name="blocked_load_error">Ekki tókst að hlaða læst númer</string>
+
+    <string name="settings_title">Stillingar</string>
+    <string name="settings_section_appearance">Útlit</string>
+    <string name="settings_theme_title">Þema</string>
+    <string name="settings_theme_system">Kerfi</string>
+    <string name="settings_theme_light">Ljós</string>
+    <string name="settings_theme_dark">Myrkur</string>
+    <string name="settings_dynamic_color_title">Dýnamískir litir</string>
+    <string name="settings_dynamic_color_summary">Notaðu veggfóðurslitina á Android 12 og nýrri</string>
+    <string name="settings_language">Tungumál</string>
+    <string name="settings_language_system">Kerfismál</string>
+    <string name="language_search_empty">Engin tungumál fundust fyrir „%1$s“</string>
+    <string name="settings_section_notifications">Tilkynningar</string>
+    <string name="settings_notifications_title">Tilkynningar um mótteknar skilaboð</string>
+    <string name="settings_notifications_summary">Sýna tilkynningar og skjót svör fyrir ný SMS</string>
+    <string name="settings_notification_channel">Stillingar kerfistilkynninga</string>
+    <string name="settings_notification_channel_summary">Hljóð, titringur og Ekki trufla</string>
+    <string name="settings_section_default_sim">Sjálfgefið SIM</string>
+    <string name="settings_default_sim_system">Sjálfgefið kerfi</string>
+    <string name="settings_section_widgets">Heimaskjár</string>
+    <string name="settings_add_widget_title">Bæta við græju</string>
+    <string name="settings_add_widget_summary">Nýleg samtöl á heimaskjánum</string>
+    <string name="settings_section_about">Um</string>
+    <string name="settings_version">Útgáfa %1$s</string>
+    <string name="settings_about_privacy">Skilaboð eru aðeins lesin og geymd á þessu tæki. Forritið sendir ekkert á netið.</string>
+
+    <string name="notification_action_reply">Svaraðu</string>
+    <string name="notification_action_mark_read">Merktu sem lesið</string>
+    <string name="notification_reply_label">Skilaboð</string>
+    <string name="notification_you">Þú</string>
+
+    <string name="widget_title">Skilaboð</string>
+    <string name="widget_empty">Engin skilaboð ennþá</string>
+    <string name="widget_no_permission">Enginn aðgangur að skilaboðum</string>
+    <string name="widget_no_permission_hint">Opnaðu forritið og leyfðu aðgang</string>
+    <string name="widget_description">Nýleg samtöl á heimaskjánum</string>
+    <string name="shortcut_new_message">Ný skilaboð</string>
+    <string name="shortcut_archive">Skjalasafn</string>
+    <string name="shortcut_chat_long">Spjallaðu við %1$s</string>
+</resources>

@@ -3,6 +3,7 @@ package com.m4isper.messagesapp.presentation.widget
 import android.content.Context
 import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.domain.model.ConversationSummary
+import com.m4isper.messagesapp.presentation.common.format.displayLabel
 import com.m4isper.messagesapp.presentation.common.format.formatConversationTime
 import com.m4isper.messagesapp.ui.components.avatarInitial
 import java.time.ZoneId
@@ -42,7 +43,7 @@ private fun ConversationSummary.toWidgetRow(
     zone: ZoneId,
     nowMillis: Long,
 ): WidgetConversation {
-    val displayTitle = title.ifBlank { strings.unknown }
+    val displayTitle = title.ifBlank { strings.unknown }.displayLabel()
     val displaySnippet =
         snippet.ifBlank {
             if (messageCount > 0) strings.mmsPlaceholder else ""

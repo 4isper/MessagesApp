@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Mauthenga</string>
+
+    <string name="search_label">Sakani</string>
+    <string name="action_clear_search">Chotsani kufufuza</string>
+    <string name="action_close_search">Tsekani kufufuza</string>
+    <string name="action_more">Zochita zambiri</string>
+    <string name="a11y_expanded">Zokulitsidwa</string>
+    <string name="a11y_collapsed">Zagwa</string>
+    <string name="a11y_loading_messages">Kutsegula mauthenga</string>
+    <string name="conversations_empty_title">Palibe mauthenga pano</string>
+    <string name="conversations_empty_subtitle">Ma SMS omwe akubwera awoneka apa</string>
+    <string name="conversations_search_empty">Palibe chomwe chapezeka cha \"%1$s\"</string>
+    <string name="conversations_load_error">Sitinathe kutsegula mauthenga</string>
+    <string name="conversation_unknown">Nambala yosadziwika</string>
+    <string name="conversation_unread_a11y">Zosawerengedwa: %1$d</string>
+    <string name="conversation_select_prompt">Sankhani zokambirana</string>
+    <string name="retry">Yesaninso</string>
+
+    <string name="permission_rationale">Kuti muwerenge ndi kutumiza mauthenga, lolani kuti mupeze ma SMS, olumikizana nawo, foni ndi zidziwitso</string>
+    <string name="permission_allow">Lolani</string>
+    <string name="permission_open_settings">Tsegulani zokonda</string>
+
+    <string name="default_sms_banner_title">Osati pulogalamu yokhazikika ya SMS</string>
+    <string name="default_sms_banner_action">Khazikitsani ngati zosasintha</string>
+
+    <string name="chat_back">Kubwerera</string>
+    <string name="chat_empty">Palibe mauthenga pano</string>
+    <string name="chat_new_hint">Lembani uthenga woyamba</string>
+    <string name="chat_input_placeholder">Uthenga</string>
+    <string name="chat_send">Tumizani</string>
+    <string name="chat_mms_placeholder">Media message (MMS)</string>
+    <string name="chat_status_sending">Kutumiza</string>
+    <string name="chat_status_sent">Watumizidwa</string>
+    <string name="chat_status_delivered">Zaperekedwa</string>
+    <string name="chat_status_not_delivered">Sanaperekedwe</string>
+    <string name="chat_status_failed">Osatumizidwa</string>
+    <string name="chat_sim_choose_title">Tumizani kuchokera</string>
+    <string name="chat_sim_default">SIM yofikira</string>
+    <string name="chat_sim_default_with">SIM yofikira (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Pangani Mauthenga kukhala pulogalamu yokhazikika ya SMS yomwe mungatumize</string>
+    <string name="chat_send_failed_permission">Lolani mwayi wa SMS kuti mutumize mauthenga</string>
+    <string name="chat_send_failed_generic">Sizinathe kutumiza uthenga</string>
+    <string name="chat_load_error">Sitinathe kutsegula mauthenga</string>
+
+    <string name="new_message_title">Uthenga watsopano</string>
+    <string name="new_message_phone_label">Nambala yafoni</string>
+    <string name="new_message_start">Lembani</string>
+    <string name="cancel">Letsani</string>
+
+    <string name="notification_channel_messages">Mauthenga</string>
+    <string name="notification_channel_description">SMS yobwera</string>
+
+    <string name="date_today">Lero</string>
+    <string name="date_yesterday">Dzulo</string>
+
+    <string name="delete">Chotsani</string>
+    <string name="chat_message_menu_copy">Koperani</string>
+    <string name="chat_message_menu_delete">Chotsani</string>
+    <string name="chat_delete_message_title">Chotsani uthenga?</string>
+    <string name="chat_delete_message_text">Uthengawu udzachotsedwa mpaka kalekale.</string>
+    <string name="chat_delete_failed">Sitinathe kuchotsa uthengawu</string>
+    <string name="chat_copied">Zokopedwa</string>
+    <string name="chat_retry_action">Yesaninso kutumiza</string>
+    <string name="chat_action_call">Imbani</string>
+    <string name="chat_action_contact">Tsegulani kukhudzana</string>
+    <string name="chat_action_add_contact">Onjezani kwa anzanu</string>
+
+    <string name="conversations_menu_delete">Chotsani zokambirana</string>
+    <string name="conversations_delete_title">Chotsani zokambirana?</string>
+    <string name="conversations_delete_text">Mauthenga onse okhala ndi %1$s achotsedwa kwathunthu.</string>
+    <string name="conversations_deleted">Nkhani yachotsedwa</string>
+    <string name="conversations_delete_failed">Sitinathe kuchotsa zokambiranazo</string>
+    <string name="conversations_action_settings">Zokonda</string>
+    <string name="conversations_menu_archive">Sungani</string>
+    <string name="conversations_menu_unarchive">Osasunga zakale</string>
+    <string name="conversations_menu_block">Nambala ya block</string>
+    <string name="conversations_block_title">Letsani nambala?</string>
+    <string name="conversations_block_text">Mauthenga ochokera ku %1$s adzabisika ndipo simudzalandira zidziwitso.</string>
+    <string name="conversations_block_confirm">Block</string>
+    <string name="conversations_archived">Zokambirana zasungidwa</string>
+    <string name="conversations_blocked">Nambala yaletsedwa</string>
+
+    <string name="archive_title">Sungani</string>
+    <string name="archive_empty_title">Zosunga zakale zilibe kanthu</string>
+    <string name="archive_empty_subtitle">Zokambirana zomwe mwasungira ziwoneka apa</string>
+    <string name="archive_load_error">Sitinathe kutsegula zosungidwa</string>
+
+    <string name="blocked_title">Manambala oletsedwa</string>
+    <string name="blocked_empty_title">Palibe manambala oletsedwa</string>
+    <string name="blocked_empty_subtitle">Mauthenga ochokera ku manambala oletsedwa amabisika ndipo samakudziwitsani</string>
+    <string name="blocked_unblock">Tsegulani</string>
+    <string name="blocked_load_error">Sitinathe kutsitsa manambala oletsedwa</string>
+
+    <string name="settings_title">Zokonda</string>
+    <string name="settings_section_appearance">Maonekedwe</string>
+    <string name="settings_theme_title">Mutu</string>
+    <string name="settings_theme_system">Dongosolo</string>
+    <string name="settings_theme_light">Kuwala</string>
+    <string name="settings_theme_dark">Chakuda</string>
+    <string name="settings_dynamic_color_title">Mitundu yamphamvu</string>
+    <string name="settings_dynamic_color_summary">Gwiritsani ntchito utoto wazithunzi pa Android 12 ndi zatsopano</string>
+    <string name="settings_language">Chiyankhulo</string>
+    <string name="settings_language_system">Chilankhulo chadongosolo</string>
+    <string name="language_search_empty">Palibe zilankhulo zomwe zapezeka za \"%1$s\"</string>
+    <string name="settings_section_notifications">Zidziwitso</string>
+    <string name="settings_notifications_title">Mauthenga obwera</string>
+    <string name="settings_notifications_summary">Onetsani zidziwitso ndikuyankha mwachangu ma SMS atsopano</string>
+    <string name="settings_notification_channel">Zokonda pazidziwitso zadongosolo</string>
+    <string name="settings_notification_channel_summary">Phokoso, kugwedezeka ndi Musasokoneze</string>
+    <string name="settings_section_default_sim">SIM yofikira</string>
+    <string name="settings_default_sim_system">Kusakhazikika kwadongosolo</string>
+    <string name="settings_section_widgets">Sikirini yakunyumba</string>
+    <string name="settings_add_widget_title">Onjezani widget</string>
+    <string name="settings_add_widget_summary">Zokambirana zaposachedwa patsamba lofikira</string>
+    <string name="settings_section_about">Za</string>
+    <string name="settings_version">Mtundu %1$s</string>
+    <string name="settings_about_privacy">Mauthenga amawerengedwa ndikusungidwa pa chipangizochi chokha. Pulogalamuyi situmiza chilichonse ku netiweki.</string>
+
+    <string name="notification_action_reply">Yankhani</string>
+    <string name="notification_action_mark_read">Chongani ngati mwawerenga</string>
+    <string name="notification_reply_label">Uthenga</string>
+    <string name="notification_you">Inu</string>
+
+    <string name="widget_title">Mauthenga</string>
+    <string name="widget_empty">Palibe mauthenga pano</string>
+    <string name="widget_no_permission">Palibe mwayi wopeza mauthenga</string>
+    <string name="widget_no_permission_hint">Tsegulani pulogalamuyi ndi kulola kulowa</string>
+    <string name="widget_description">Zokambirana zaposachedwa patsamba lofikira</string>
+    <string name="shortcut_new_message">Uthenga watsopano</string>
+    <string name="shortcut_archive">Sungani</string>
+    <string name="shortcut_chat_long">Chezani ndi %1$s</string>
+</resources>

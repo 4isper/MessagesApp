@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Медээлер</string>
+
+    <string name="search_label">Дилээр</string>
+    <string name="action_clear_search">Дилээшкинни арыглаар</string>
+    <string name="action_close_search">Дилээшкинни хааптыңар</string>
+    <string name="action_more">Оон-даа хөй ажылдар</string>
+    <string name="a11y_expanded">Делгереңгей</string>
+    <string name="a11y_collapsed">Буурап калган</string>
+    <string name="a11y_loading_messages">Медээлерни чүдүрүп турар</string>
+    <string name="conversations_empty_title">Амдыызында медээлер чок</string>
+    <string name="conversations_empty_subtitle">Кирип турар СМС-тер мында көстүп кээр</string>
+    <string name="conversations_search_empty">“%1$s”-ке чүү-даа тывылбаан</string>
+    <string name="conversations_load_error">Медээлерни үндүрүп шыдаваан</string>
+    <string name="conversation_unknown">Билдинмес дугаар</string>
+    <string name="conversation_unread_a11y">Номчуттунмаан: %1$d</string>
+    <string name="conversation_select_prompt">Чугааны шилип алыңар</string>
+    <string name="retry">Катап шенеп көрүңер</string>
+
+    <string name="permission_rationale">Медээлерни номчуур болгаш чорудар дизе, СМС, контактылар, телефон болгаш дыңнадыгларже кирерин чөпшээрээр</string>
+    <string name="permission_allow">Чөшпээрээр</string>
+    <string name="permission_open_settings">Настройкаларны ажыдып алыңар</string>
+
+    <string name="default_sms_banner_title">SMS приложениези эвес</string>
+    <string name="default_sms_banner_action">Баштайгы кылдыр тургузар</string>
+
+    <string name="chat_back">Дээдир</string>
+    <string name="chat_empty">Амдыызында медээлер чок</string>
+    <string name="chat_new_hint">Бир дугаар медээни бижиир</string>
+    <string name="chat_input_placeholder">Дыңнадыг</string>
+    <string name="chat_send">Чоргузар</string>
+    <string name="chat_mms_placeholder">Медиа медээ (MMS)</string>
+    <string name="chat_status_sending">Чорудуп турар</string>
+    <string name="chat_status_sent">Чоргускан</string>
+    <string name="chat_status_delivered">Чедирген</string>
+    <string name="chat_status_not_delivered">чедирбээн</string>
+    <string name="chat_status_failed">Чорудулбаан</string>
+    <string name="chat_sim_choose_title">Ында чоргузар</string>
+    <string name="chat_sim_default">SIM-карта</string>
+    <string name="chat_sim_default_with">SIM-карта (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Медээлерни чорударының эге SMS приложениези кылдыр кылып алыңар</string>
+    <string name="chat_send_failed_permission">Медээлер чорударынга SMS-че кирерин чөпшээрээр</string>
+    <string name="chat_send_failed_generic">Медээни чорудуп шыдаваан</string>
+    <string name="chat_load_error">Медээлерни үндүрүп шыдаваан</string>
+
+    <string name="new_message_title">Чаа медээ</string>
+    <string name="new_message_phone_label">Телефон дугаары</string>
+    <string name="new_message_start">Бижиир</string>
+    <string name="cancel">Узуткаар</string>
+
+    <string name="notification_channel_messages">Медээлер</string>
+    <string name="notification_channel_description">Кирип турар смс</string>
+
+    <string name="date_today">Бо хүн</string>
+    <string name="date_yesterday">Дүүн</string>
+
+    <string name="delete">Аштаар</string>
+    <string name="chat_message_menu_copy">Копия</string>
+    <string name="chat_message_menu_delete">Аштаар</string>
+    <string name="chat_delete_message_title">Медээни өжүрүп кааптар бе?</string>
+    <string name="chat_delete_message_text">Медээни кезээ мөңгеде өжүрүп каар.</string>
+    <string name="chat_delete_failed">Медээни өжүрүп шыдаваан</string>
+    <string name="chat_copied">Копиялаан</string>
+    <string name="chat_retry_action">катап чоргузуп көрүңер</string>
+    <string name="chat_action_call">Кыйгырар</string>
+    <string name="chat_action_contact">Харылзааны ажыдып алыңар</string>
+    <string name="chat_action_add_contact">Харылзааларга немээр</string>
+
+    <string name="conversations_menu_delete">Чугааны өжүрүп кааптыңар</string>
+    <string name="conversations_delete_title">Чугааны өжүрүп кааптар бе?</string>
+    <string name="conversations_delete_text">%1$s-тиг шупту медээлер доктаамал өжүртүнүп каар.</string>
+    <string name="conversations_deleted">Чугаа өскерилген</string>
+    <string name="conversations_delete_failed">Чугааны өжүрүп шыдаваан</string>
+    <string name="conversations_action_settings">Настройкалар</string>
+    <string name="conversations_menu_archive">Архив</string>
+    <string name="conversations_menu_unarchive">Архивтен үндүрер</string>
+    <string name="conversations_menu_block">Блок дугаары</string>
+    <string name="conversations_block_title">Блок дугаары бе?</string>
+    <string name="conversations_block_text">%1$s-тен чагаалар чажыртынып каар болгаш дыңнадыглар албас силер.</string>
+    <string name="conversations_block_confirm">Бүзээлээр</string>
+    <string name="conversations_archived">Чугаа архивтелген</string>
+    <string name="conversations_blocked">Дугаарны хаап каан</string>
+
+    <string name="archive_title">Архив</string>
+    <string name="archive_empty_title">Архив куруг</string>
+    <string name="archive_empty_subtitle">Силерниң архивтеп каан чугааларыңар мында көстүп кээр</string>
+    <string name="archive_load_error">Архивти чүдүрүп шыдаваан</string>
+
+    <string name="blocked_title">Блокировкалаан дугаарлар</string>
+    <string name="blocked_empty_title">Блокировкалаан дугаарлар чок</string>
+    <string name="blocked_empty_subtitle">Блокировкалаан дугаарлардан медээлер чажырып каан болгаш силерге дыңнатпас</string>
+    <string name="blocked_unblock">Блокировканы ажыт</string>
+    <string name="blocked_load_error">Блокировкалаан дугаарларны үндүрүп шыдаваан</string>
+
+    <string name="settings_title">Настройкалар</string>
+    <string name="settings_section_appearance">Даштыкы хевири</string>
+    <string name="settings_theme_title">Тема</string>
+    <string name="settings_theme_system">Система</string>
+    <string name="settings_theme_light">Чырык</string>
+    <string name="settings_theme_dark">Караңгы</string>
+    <string name="settings_dynamic_color_title">Динамиктиг өңнер</string>
+    <string name="settings_dynamic_color_summary">Android 12 болгаш оон-даа чаа телефоннарда обойларның өңнерин ажыглаар</string>
+    <string name="settings_language">Дыл</string>
+    <string name="settings_language_system">Система дылы</string>
+    <string name="language_search_empty">“%1$s”-ке дылдар тывылбаан</string>
+    <string name="settings_section_notifications">Уведомлениелер</string>
+    <string name="settings_notifications_title">Кирген медээлер дугайында дыңнадыглар</string>
+    <string name="settings_notifications_summary">Чаа СМС-ке дыңнадыгларны болгаш дүрген харыыны көргүзер</string>
+    <string name="settings_notification_channel">Системаның дыңнадыгларының настройкалары</string>
+    <string name="settings_notification_channel_summary">Үн, шимчээшкин болгаш дүвүретпес</string>
+    <string name="settings_section_default_sim">SIM-карта</string>
+    <string name="settings_default_sim_system">Системаның эгези</string>
+    <string name="settings_section_widgets">Башкы экран</string>
+    <string name="settings_add_widget_title">Виджетти немээр</string>
+    <string name="settings_add_widget_summary">Башкы экранда сөөлгү чугаалар</string>
+    <string name="settings_section_about">Ол дугайында</string>
+    <string name="settings_version">%1$s деп хевир</string>
+    <string name="settings_about_privacy">Медээлерни чүгле бо херекселге номчуп, кадагалап турар. Приложение четкиже чүнү-даа чорутпас.</string>
+
+    <string name="notification_action_reply">Харыылаар</string>
+    <string name="notification_action_mark_read">Номчаан деп демдеглээр</string>
+    <string name="notification_reply_label">Дыңнадыг</string>
+    <string name="notification_you">Сен</string>
+
+    <string name="widget_title">Медээлер</string>
+    <string name="widget_empty">Амдыызында медээлер чок</string>
+    <string name="widget_no_permission">Медээлерже кирери чок</string>
+    <string name="widget_no_permission_hint">Приложениени ажыдып алгаш, кирерин чөпшээреп көрүңер</string>
+    <string name="widget_description">Башкы экранда сөөлгү чугаалар</string>
+    <string name="shortcut_new_message">Чаа медээ</string>
+    <string name="shortcut_archive">Архив</string>
+    <string name="shortcut_chat_long">%1$s-биле чугаалажыр</string>
+</resources>

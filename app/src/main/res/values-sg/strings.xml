@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Asango</string>
+
+    <string name="search_label">Gingo ti ba</string>
+    <string name="action_clear_search">Zia gingo ye</string>
+    <string name="action_close_search">Kanga gingo ye</string>
+    <string name="action_more">Asalango ye mingi</string>
+    <string name="a11y_expanded">A kono</string>
+    <string name="a11y_collapsed">A tï</string>
+    <string name="a11y_loading_messages">Ti zia asango</string>
+    <string name="conversations_empty_title">A tokua a-message pëpe</string>
+    <string name="conversations_empty_subtitle">A-SMS so ayeke lï ayeke sigigi ande ge .</string>
+    <string name="conversations_search_empty">A wara ye oko pëpe teti “%1$s”</string>
+    <string name="conversations_load_error">A lingbi ti zia asango pëpe</string>
+    <string name="conversation_unknown">A hinga wungo ni pëpe</string>
+    <string name="conversation_unread_a11y">A diko ni pëpe: %1$d</string>
+    <string name="conversation_select_prompt">Soro mbeni lisoro .</string>
+    <string name="retry">Kiri mo tara</string>
+
+    <string name="permission_rationale">Ti diko na ti tokua asango, zia lege na azo ti wara a-SMS, a-adresse, a-téléphone nga na a-avis .</string>
+    <string name="permission_allow">Mu lege</string>
+    <string name="permission_open_settings">Zia a-paramètre .</string>
+
+    <string name="default_sms_banner_title">A yeke pëpe application ti SMS so ayeke na lege ni .</string>
+    <string name="default_sms_banner_action">Zia ni tongana defaut .</string>
+
+    <string name="chat_back">Kiri na peko</string>
+    <string name="chat_empty">A tokua a-message pëpe</string>
+    <string name="chat_new_hint">Sû kozo tokua ni .</string>
+    <string name="chat_input_placeholder">Mbeti</string>
+    <string name="chat_send">Toka</string>
+    <string name="chat_mms_placeholder">Asango ti fango tënë (MMS)</string>
+    <string name="chat_status_sending">Ti tokua</string>
+    <string name="chat_status_sent">Atoka ni</string>
+    <string name="chat_status_delivered">Mu aye</string>
+    <string name="chat_status_not_delivered">A mû ni pëpe</string>
+    <string name="chat_status_failed">A tokua ni pëpe</string>
+    <string name="chat_sim_choose_title">Tokua ni na</string>
+    <string name="chat_sim_default">SIM ti defaut</string>
+    <string name="chat_sim_default_with">SIM ti kozoni (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Sara si Messages aga application ti SMS so mo yeke tokua ni .</string>
+    <string name="chat_send_failed_permission">Zia lege na SMS ti tokua asango .</string>
+    <string name="chat_send_failed_generic">A lingbi ti tokua tokua ni pëpe</string>
+    <string name="chat_load_error">A lingbi ti zia asango pëpe</string>
+
+    <string name="new_message_title">Fini tokua</string>
+    <string name="new_message_phone_label">Numéro ti téléphone</string>
+    <string name="new_message_start">Su</string>
+    <string name="cancel">zi ni</string>
+
+    <string name="notification_channel_messages">Asango</string>
+    <string name="notification_channel_description">SMS so ayeke lï</string>
+
+    <string name="date_today">Laso</string>
+    <string name="date_yesterday">Kekereke</string>
+
+    <string name="delete">Zi ni</string>
+    <string name="chat_message_menu_copy">Copié</string>
+    <string name="chat_message_menu_delete">Zi ni</string>
+    <string name="chat_delete_message_title">Effacé message ni?</string>
+    <string name="chat_delete_message_text">A yeke zi ande asango ni biani biani.</string>
+    <string name="chat_delete_failed">A lingbi ti supprimé message ni pëpe</string>
+    <string name="chat_copied">A sara copie ni</string>
+    <string name="chat_retry_action">Kiri mo tara ti tokua ni .</string>
+    <string name="chat_action_call">Iri</string>
+    <string name="chat_action_contact">Zia contact</string>
+    <string name="chat_action_add_contact">Zia na ndo ti acontact .</string>
+
+    <string name="conversations_menu_delete">Effacé lisoro ni</string>
+    <string name="conversations_delete_title">Effacé lisoro ni?</string>
+    <string name="conversations_delete_text">A yeke zi ande asango kue so ayeke na %1$s biani biani.</string>
+    <string name="conversations_deleted">A supprimé lisoro ni</string>
+    <string name="conversations_delete_failed">A lingbi ti supprimé lisoro ni pëpe</string>
+    <string name="conversations_action_settings">Paramètres</string>
+    <string name="conversations_menu_archive">Batango mbeti</string>
+    <string name="conversations_menu_unarchive">Zi archive</string>
+    <string name="conversations_menu_block">Numéro ti bloc</string>
+    <string name="conversations_block_title">Numéro ti bloc ni?</string>
+    <string name="conversations_block_text">Asango so alondo na %1$s ayeke honde ande na mo yeke wara pëpe asango.</string>
+    <string name="conversations_block_confirm">Kanga ye</string>
+    <string name="conversations_archived">A bata lisoro ni</string>
+    <string name="conversations_blocked">Numéro so a kanga lege na ni</string>
+
+    <string name="archive_title">Batango mbeti</string>
+    <string name="archive_empty_title">Archive ni ayeke senge</string>
+    <string name="archive_empty_subtitle">Alisoro so mo bata na yâ ti archive ayeke sigigi ge .</string>
+    <string name="archive_load_error">A lingbi ti zia na yâ ti archive ni pëpe</string>
+
+    <string name="blocked_title">A-numéro so a kanga lege na ni</string>
+    <string name="blocked_empty_title">A-numéro so a kanga lege na ni pëpe</string>
+    <string name="blocked_empty_subtitle">A yeke honde asango so alondo na a-numéro so a kanga lege na ni na a yeke fa na mo pëpe .</string>
+    <string name="blocked_unblock">Débloquer</string>
+    <string name="blocked_load_error">A lingbi ti zia anuméro so a kanga lege na ni pëpe</string>
+
+    <string name="settings_title">Paramètres</string>
+    <string name="settings_section_appearance">Lo kpa ye</string>
+    <string name="settings_theme_title">Mama tene</string>
+    <string name="settings_theme_system">Kode ti fango tene</string>
+    <string name="settings_theme_light">La</string>
+    <string name="settings_theme_dark">Voko ndo</string>
+    <string name="settings_dynamic_color_title">Acolore so ayeke na ngangu</string>
+    <string name="settings_dynamic_color_summary">Lo yeke na couleur ti fond d’écran na ndö ti Android 12 nga na afini ni .</string>
+    <string name="settings_language">Yanga</string>
+    <string name="settings_language_system">Ayanga ti kodoro ti système</string>
+    <string name="language_search_empty">A wara ayanga ti kodoro oko pëpe teti “%1$s” .</string>
+    <string name="settings_section_notifications">Asango</string>
+    <string name="settings_notifications_title">Asango so ayeke lï</string>
+    <string name="settings_notifications_summary">Fa asango nga na kiringo tënë hio na afini SMS .</string>
+    <string name="settings_notification_channel">Paramètre ti système ti fango tënë</string>
+    <string name="settings_notification_channel_summary">Son, vibration na Derange pas .</string>
+    <string name="settings_section_default_sim">SIM ti defaut</string>
+    <string name="settings_default_sim_system">Système ti defaut</string>
+    <string name="settings_section_widgets">Écran ti da</string>
+    <string name="settings_add_widget_title">A yeke widget</string>
+    <string name="settings_add_widget_summary">Afini lisoro so e sara na ndö ti écran ti da ni .</string>
+    <string name="settings_section_about">Na ndo ni</string>
+    <string name="settings_version">Version %1$s</string>
+    <string name="settings_about_privacy">A yeke diko asango nga a yeke bata ni gi na ndö ti appareil so. App ni ayeke tokua ye oko pëpe na réseau ni.</string>
+
+    <string name="notification_action_reply">Kiri tene</string>
+    <string name="notification_action_mark_read">Marque tongana diko .</string>
+    <string name="notification_reply_label">Mbeti</string>
+    <string name="notification_you">Mo</string>
+
+    <string name="widget_title">Asango</string>
+    <string name="widget_empty">A tokua a-message pëpe</string>
+    <string name="widget_no_permission">A yeke wara lege ti wara asango pëpe .</string>
+    <string name="widget_no_permission_hint">Zia application ni na zia lege na azo ti lï dä .</string>
+    <string name="widget_description">Afini lisoro so e sara na ndö ti écran ti da ni .</string>
+    <string name="shortcut_new_message">Fini tokua</string>
+    <string name="shortcut_archive">Batango mbeti</string>
+    <string name="shortcut_chat_long">Sara lisoro na %1$s</string>
+</resources>

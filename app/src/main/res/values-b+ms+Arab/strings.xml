@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">ميسيج</string>
+
+    <string name="search_label">چارين</string>
+    <string name="action_clear_search">جلسكن ڤنچارين</string>
+    <string name="action_close_search">توتوڤ ڤنچارين</string>
+    <string name="action_more">لبيه باڽق تيندقن</string>
+    <string name="a11y_expanded">دڤرلواس</string>
+    <string name="a11y_collapsed">رونتوه</string>
+    <string name="a11y_loading_messages">ممواتكن ميسيج</string>
+    <string name="conversations_empty_title">تياد ميسيج لاڬي</string>
+    <string name="conversations_empty_subtitle">SMS يڠ ماسوق اكن مونچول د سيني</string>
+    <string name="conversations_search_empty">تياد اڤ يڠ دجومڤأي اونتوق “%1$s”</string>
+    <string name="conversations_load_error">تيدق داڤت ممواتكن ميسيج</string>
+    <string name="conversation_unknown">نومبور يڠ تيدق دكتاهوي</string>
+    <string name="conversation_unread_a11y">بلوم دباچ: %1$d</string>
+    <string name="conversation_select_prompt">ڤيليه ڤربوالن</string>
+    <string name="retry">چوبا سمولا</string>
+
+    <string name="permission_rationale">اونتوق ممباچ دان مڠهانتر ميسيج، ممبنركن اكسس كڤد SMS، هوبوڠن، تيليفون دان ڤمبريتاهوان</string>
+    <string name="permission_allow">بنركن</string>
+    <string name="permission_open_settings">بوك سيتيڠ</string>
+
+    <string name="default_sms_banner_title">بوكن اڤليكسي SMS لالاي</string>
+    <string name="default_sms_banner_action">سيت سباڬاي لالاي</string>
+
+    <string name="chat_back">كمبالي سمولا</string>
+    <string name="chat_empty">تياد ميسيج لاڬي</string>
+    <string name="chat_new_hint">توليس ميسيج ڤرتام</string>
+    <string name="chat_input_placeholder">ميسيج</string>
+    <string name="chat_send">هانتر</string>
+    <string name="chat_mms_placeholder">ميسيج ميديا ​​(MMS)</string>
+    <string name="chat_status_sending">مڠهانتر</string>
+    <string name="chat_status_sent">تله هانتر</string>
+    <string name="chat_status_delivered">دهانتر</string>
+    <string name="chat_status_not_delivered">تيدق دهانتر</string>
+    <string name="chat_status_failed">تيدق دهانتر</string>
+    <string name="chat_sim_choose_title">هانتر دري</string>
+    <string name="chat_sim_default">سيم لالاي</string>
+    <string name="chat_sim_default_with">سيم لالاي (%1$s)</string>
+    <string name="chat_sim_fallback">سيم %1$d</string>
+    <string name="chat_send_failed_not_default">جاديكن ميسيج سباڬاي اڤليكسي SMS لالاي اونتوق دهانتر</string>
+    <string name="chat_send_failed_permission">ممبنركن اكسس SMS اونتوق مڠهانتر ميسيج</string>
+    <string name="chat_send_failed_generic">تيدق داڤت مڠهانتر ميسيج</string>
+    <string name="chat_load_error">تيدق داڤت ممواتكن ميسيج</string>
+
+    <string name="new_message_title">ميسيج بارو</string>
+    <string name="new_message_phone_label">نومبور تيليفون</string>
+    <string name="new_message_start">توليس</string>
+    <string name="cancel">بطل</string>
+
+    <string name="notification_channel_messages">ميسيج</string>
+    <string name="notification_channel_description">سمس ماسوق</string>
+
+    <string name="date_today">هاري اين</string>
+    <string name="date_yesterday">سمالم</string>
+
+    <string name="delete">ڤدم</string>
+    <string name="chat_message_menu_copy">سالينن</string>
+    <string name="chat_message_menu_delete">ڤدم</string>
+    <string name="chat_delete_message_title">ڤادمكن ميسيج؟</string>
+    <string name="chat_delete_message_text">ميسيج اكن دڤادمكن سچارا ككال.</string>
+    <string name="chat_delete_failed">تيدق داڤت مڠهاڤوسكن ميسيج</string>
+    <string name="chat_copied">دسالين</string>
+    <string name="chat_retry_action">چوبا هانتر سمولا</string>
+    <string name="chat_action_call">ڤڠڬيل</string>
+    <string name="chat_action_contact">بوك هوبوڠن</string>
+    <string name="chat_action_add_contact">تمبه كڤد هوبوڠن</string>
+
+    <string name="conversations_menu_delete">ڤادمكن ڤربوالن</string>
+    <string name="conversations_delete_title">ڤادمكن ڤربوالن؟</string>
+    <string name="conversations_delete_text">سموا ميسيج دڠن %1$s اكن دڤادمكن سچارا ككال.</string>
+    <string name="conversations_deleted">ڤربوالن دڤادمكن</string>
+    <string name="conversations_delete_failed">تيدق داڤت مڠهاڤوس ڤربوالن</string>
+    <string name="conversations_action_settings">سيتيڠ</string>
+    <string name="conversations_menu_archive">اركيب</string>
+    <string name="conversations_menu_unarchive">تيدق اركيبكن</string>
+    <string name="conversations_menu_block">نومبور بلوك</string>
+    <string name="conversations_block_title">نومبور بلوك؟</string>
+    <string name="conversations_block_text">ميسيج دري %1$s اكن ترسمبوڽي دان اندا تيدق اكن منداڤت ڤمبريتاهوان.</string>
+    <string name="conversations_block_confirm">هالڠ</string>
+    <string name="conversations_archived">ڤربوالن دأركيبكن</string>
+    <string name="conversations_blocked">نومبور يڠ دسكت</string>
+
+    <string name="archive_title">اركيب</string>
+    <string name="archive_empty_title">اركيب كوسوڠ</string>
+    <string name="archive_empty_subtitle">ڤربوالن يڠ اندا اركيبكن اكن مونچول د سيني</string>
+    <string name="archive_load_error">تيدق داڤت ممواتكن اركيب</string>
+
+    <string name="blocked_title">نومبور يڠ دسكت</string>
+    <string name="blocked_empty_title">تياد نومبور يڠ دسكت</string>
+    <string name="blocked_empty_subtitle">ميسيج دري نومبور يڠ دبلوك ترسمبوڽي دان تيدق ممبريتاهو اندا</string>
+    <string name="blocked_unblock">بوك بلوك</string>
+    <string name="blocked_load_error">تيدق داڤت ممواتكن نومبور يڠ دسكت</string>
+
+    <string name="settings_title">سيتيڠ</string>
+    <string name="settings_section_appearance">ڤنمڤيلن</string>
+    <string name="settings_theme_title">تيما</string>
+    <string name="settings_theme_system">سيستم</string>
+    <string name="settings_theme_light">چهاي ريڠن</string>
+    <string name="settings_theme_dark">ڬلڤ</string>
+    <string name="settings_dynamic_color_title">ورنا يڠ ديناميك</string>
+    <string name="settings_dynamic_color_summary">ڬوناكن ورنا كرتس دينديڠ ڤد اندرويد 12 دان لبيه بارو</string>
+    <string name="settings_language">بهاس</string>
+    <string name="settings_language_system">بهاس سيستم</string>
+    <string name="language_search_empty">تياد بهاس يڠ دجومڤأي اونتوق “%1$s”</string>
+    <string name="settings_section_notifications">ڤمبريتاهوان</string>
+    <string name="settings_notifications_title">ڤمبريتاهوان ميسيج ماسوق</string>
+    <string name="settings_notifications_summary">تونجوقكن ڤمبريتاهوان دان ريسڤون ڤانتس اونتوق SMS بارو</string>
+    <string name="settings_notification_channel">سيتيڠ ڤمبريتاهوان سيستم</string>
+    <string name="settings_notification_channel_summary">بوڽي، ڬترن دان جاڠن ڬڠڬو</string>
+    <string name="settings_section_default_sim">سيم لالاي</string>
+    <string name="settings_default_sim_system">سيستم لالاي</string>
+    <string name="settings_section_widgets">سكرين اوتام</string>
+    <string name="settings_add_widget_title">تمبه ڤيڠڬن</string>
+    <string name="settings_add_widget_summary">ڤربوالن تربارو د سكرين اوتام</string>
+    <string name="settings_section_about">تنتڠ</string>
+    <string name="settings_version">ۏرسي %1$s</string>
+    <string name="settings_about_privacy">ميسيج دباچ دان دسيمڤن هاڽ ڤد ڤرانتي اين. اڤليكسي ايت تيدق مڠهانتر اڤ٢ ك رڠكاين.</string>
+
+    <string name="notification_action_reply">بالس</string>
+    <string name="notification_action_mark_read">تنداكن سباڬاي دباچ</string>
+    <string name="notification_reply_label">ميسيج</string>
+    <string name="notification_you">اوق</string>
+
+    <string name="widget_title">ميسيج</string>
+    <string name="widget_empty">تياد ميسيج لاڬي</string>
+    <string name="widget_no_permission">تياد اكسس كڤد ميسيج</string>
+    <string name="widget_no_permission_hint">بوك اڤليكسي دان بياركن اكسس</string>
+    <string name="widget_description">ڤربوالن تربارو د سكرين اوتام</string>
+    <string name="shortcut_new_message">ميسيج بارو</string>
+    <string name="shortcut_archive">اركيب</string>
+    <string name="shortcut_chat_long">بربوال دڠن %1$s</string>
+</resources>

@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Sandes ko</string>
+
+    <string name="search_label">Pante</string>
+    <string name="action_clear_search">Safa sendra</string>
+    <string name="action_close_search">Sendra bond me̱</string>
+    <string name="action_more">Arhõ kạmi</string>
+    <string name="a11y_expanded">Pasnao akana</string>
+    <string name="a11y_collapsed">Ạḍi ńur akana</string>
+    <string name="a11y_loading_messages">Sandes load huyu kana</string>
+    <string name="conversations_empty_title">Nit hạbić cet́ hõ sombad baṅ ńam akana</string>
+    <string name="conversations_empty_subtitle">Hijuk̕kan SMS do̠ no̠ṇde̠ ńelok̕a</string>
+    <string name="conversations_search_empty">“%1$s” lạgit́ cet́ hõ baṅ ńamlena</string>
+    <string name="conversations_load_error">Sandes load baṅ hoe daṛeak̕ kana</string>
+    <string name="conversation_unknown">Baḍae baṅkan nombor</string>
+    <string name="conversation_unread_a11y">Baṅ paṛhao akana: %1$d</string>
+    <string name="conversation_select_prompt">Mit̕ṭen galmarao bachao me</string>
+    <string name="retry">Arhõ kurumuṭu me̱</string>
+
+    <string name="permission_rationale">Message paṛhao ar kol lạgit́ SMS, jogajog, phone ar no̠tifikaṭion reaḱ ạidạri em</string>
+    <string name="permission_allow">Aṇgo̱c</string>
+    <string name="permission_open_settings">Seṭing jhić me̱</string>
+
+    <string name="default_sms_banner_title">SMS app do̠ baṅ</string>
+    <string name="default_sms_banner_action">Diphọlṭ lekate̱ seṭ me̱</string>
+
+    <string name="chat_back">Ruạṛ</string>
+    <string name="chat_empty">Nit hạbić cet́ hõ sombad baṅ ńam akana</string>
+    <string name="chat_new_hint">Pạhil sombad ol me</string>
+    <string name="chat_input_placeholder">Sandes</string>
+    <string name="chat_send">Ko̱l</string>
+    <string name="chat_mms_placeholder">Miḍia kho̱bo̱r (MMS)</string>
+    <string name="chat_status_sending">Kol et’ kana</string>
+    <string name="chat_status_sent">Kolna</string>
+    <string name="chat_status_delivered">Emao akadia</string>
+    <string name="chat_status_not_delivered">Baṅ ạgu akana</string>
+    <string name="chat_status_failed">Baṅ kol akana</string>
+    <string name="chat_sim_choose_title">Khọn bhed me̱</string>
+    <string name="chat_sim_default">Diphọlṭ sim</string>
+    <string name="chat_sim_default_with">Diphọlṭ sim (%1$s)</string>
+    <string name="chat_sim_fallback">sim %1$d</string>
+    <string name="chat_send_failed_not_default">Message ko do̠ ạḍi jạruṛ SMS app benao me</string>
+    <string name="chat_send_failed_permission">SMS khon sombad ko kol lagid</string>
+    <string name="chat_send_failed_generic">Message bang kol dareyag aa</string>
+    <string name="chat_load_error">Sandes load baṅ hoe daṛeak̕ kana</string>
+
+    <string name="new_message_title">Nawa sombad</string>
+    <string name="new_message_phone_label">Phone nạmbor</string>
+    <string name="new_message_start">O̱l</string>
+    <string name="cancel">bạtil</string>
+
+    <string name="notification_channel_messages">Sandes ko</string>
+    <string name="notification_channel_description">Hijuk̕kan SMS</string>
+
+    <string name="date_today">Te̱he̱ń</string>
+    <string name="date_yesterday">Ho̱la</string>
+
+    <string name="delete">Meṭao</string>
+    <string name="chat_message_menu_copy">Nukli me̱</string>
+    <string name="chat_message_menu_delete">Meṭao</string>
+    <string name="chat_delete_message_title">Sandes mit’et’ me̱?</string>
+    <string name="chat_delete_message_text">Message do̠ sạri ge̠ ạḍi jạruṛ gea.</string>
+    <string name="chat_delete_failed">Message delete bang huy akana</string>
+    <string name="chat_copied">Nukali akana</string>
+    <string name="chat_retry_action">Arhõ kol reaḱ kurumuṭu me</string>
+    <string name="chat_action_call">Kol</string>
+    <string name="chat_action_contact">Jogajog khula</string>
+    <string name="chat_action_add_contact">Jogajog re jorao me</string>
+
+    <string name="conversations_menu_delete">Gapalmarao delete me̱</string>
+    <string name="conversations_delete_title">Gapalmarao delete me?</string>
+    <string name="conversations_delete_text">%1$s reaḱ jo̠to̠ message do̠ sạri ge ạḍi jạruṛ gea.</string>
+    <string name="conversations_deleted">Gapalmarao delete akana</string>
+    <string name="conversations_delete_failed">Gapalmarao baṅ delete daṛeaḱa</string>
+    <string name="conversations_action_settings">Seṭing</string>
+    <string name="conversations_menu_archive">Duk̕ o̱ṛak̕</string>
+    <string name="conversations_menu_unarchive">Unarkaiv</string>
+    <string name="conversations_menu_block">Blọk nọmbọr</string>
+    <string name="conversations_block_title">Blọk nọmbọr?</string>
+    <string name="conversations_block_text">%1$s khon sombad do̠ ạḍi jạruṛ gea ar no̠tice do̠ baṅ ńamo̠ḱa.</string>
+    <string name="conversations_block_confirm">Kho̱nḍ</string>
+    <string name="conversations_archived">Gapalmarao archive akana</string>
+    <string name="conversations_blocked">No̠mbo̠r blọk akana</string>
+
+    <string name="archive_title">Duk̕ o̱ṛak̕</string>
+    <string name="archive_empty_title">Arkaiv khali gea</string>
+    <string name="archive_empty_subtitle">Apeak̕ archive re oka galmarao hoyok̕a ona do̠ no̠ṇde̠ ńelok̕a</string>
+    <string name="archive_load_error">Archive load baṅ hoe daṛeak̕ kana</string>
+
+    <string name="blocked_title">Block akan nombor ko</string>
+    <string name="blocked_empty_title">Block akan no̠mbo̠r do̠ baṅ</string>
+    <string name="blocked_empty_subtitle">Block akan nombor khon message do ạḍi jạruṛ gea ar baṅ baḍaeok̕ kana</string>
+    <string name="blocked_unblock">Unblok me̱</string>
+    <string name="blocked_load_error">Block akan nombor ko bang load dareyag aa</string>
+
+    <string name="settings_title">Seṭing</string>
+    <string name="settings_section_appearance">Udugo̱k̕</string>
+    <string name="settings_theme_title">Thim</string>
+    <string name="settings_theme_system">Sisṭem</string>
+    <string name="settings_theme_light">Marsal</string>
+    <string name="settings_theme_dark">He̱nde̱</string>
+    <string name="settings_dynamic_color_title">Dinamik rang ko</string>
+    <string name="settings_dynamic_color_summary">Endroid 12 ar ona khọn nawa re̱ walpepar reak’ rọṅkọ bebọhar me̱</string>
+    <string name="settings_language">Pạrsi</string>
+    <string name="settings_language_system">Sisṭem pạrsi</string>
+    <string name="language_search_empty">“%1$s” lạgit jahan pạrsi baṅ ńamlena</string>
+    <string name="settings_section_notifications">Noṭiphikeśana</string>
+    <string name="settings_notifications_title">Hijuk̕kan sombad reak̕ no̠tifikaṭion</string>
+    <string name="settings_notifications_summary">Nawa SMS lạgit̕ no̠tice ar usạra tela em</string>
+    <string name="settings_notification_channel">Sisṭēma nōṭiphikēśana sēṭiṁ</string>
+    <string name="settings_notification_channel_summary">Saḍe, ḍaṅra ar Alo̠m Disturb</string>
+    <string name="settings_section_default_sim">Diphọlṭ sim</string>
+    <string name="settings_default_sim_system">Sisṭēma ḍiphōlṭa</string>
+    <string name="settings_section_widgets">O̠ṛaḱ skrin</string>
+    <string name="settings_add_widget_title">Widget jọṛao me̱</string>
+    <string name="settings_add_widget_summary">Ho̠m screen re̠ ạḍi jạsti galmarao</string>
+    <string name="settings_section_about">Bisạete</string>
+    <string name="settings_version">%1$s reak’ sudhrạo</string>
+    <string name="settings_about_privacy">Message do eken noa device re paṛhao ar doho hoyoḱ kana. App do̠ network re cet̕ hõ̠ bae kol daṛeak̕a.</string>
+
+    <string name="notification_action_reply">Te̱la</string>
+    <string name="notification_action_mark_read">Paṛhao akan leka mark me</string>
+    <string name="notification_reply_label">Sandes</string>
+    <string name="notification_you">Am</string>
+
+    <string name="widget_title">Sandes ko</string>
+    <string name="widget_empty">Nit hạbić cet́ hõ sombad baṅ ńam akana</string>
+    <string name="widget_no_permission">Message ko reyak\' cet\' ho banuk\'a</string>
+    <string name="widget_no_permission_hint">App kho̠jo̠k̕ kate̠t̕ ạḍi jạruṛa</string>
+    <string name="widget_description">Ho̠m screen re̠ ạḍi jạsti galmarao</string>
+    <string name="shortcut_new_message">Nawa sombad</string>
+    <string name="shortcut_archive">Duk̕ o̱ṛak̕</string>
+    <string name="shortcut_chat_long">%1$s sãote galmarao me</string>
+</resources>

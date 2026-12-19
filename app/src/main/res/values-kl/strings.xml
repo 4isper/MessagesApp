@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Paasissutissat</string>
+
+    <string name="search_label">Ujaasineq</string>
+    <string name="action_clear_search">Ujaasineq erseqqissoq</string>
+    <string name="action_close_search">Ujaasineq matuuk</string>
+    <string name="action_more">Suliniutit amerlanerusut</string>
+    <string name="a11y_expanded">Annertusarneqarpoq</string>
+    <string name="a11y_collapsed">Kollapsiuvoq</string>
+    <string name="a11y_loading_messages">Allakkanik ikkussineq</string>
+    <string name="conversations_empty_title">Suli nalunaartoqanngilaq</string>
+    <string name="conversations_empty_subtitle">SMS-it isertitat uani takussaapput</string>
+    <string name="conversations_search_empty">“%1$s”-imut nassaartoqanngilaq.</string>
+    <string name="conversations_load_error">Allakkat ikkussinnaanngilai</string>
+    <string name="conversation_unknown">Ilisimaneqanngitsoq amerlassusaa</string>
+    <string name="conversation_unread_a11y">Atuarneqanngilaq: %1$d</string>
+    <string name="conversation_select_prompt">Oqaloqatigiinnermik toqqaagit</string>
+    <string name="retry">Misilittariaqarpat</string>
+
+    <string name="permission_rationale">Allakkanik atuarnissamut nassiussinissamullu SMS-inut, attaveqarfinnut, telefonimut aamma nalunaarutinut isersinnaatitsineq</string>
+    <string name="permission_allow">Pitippaa</string>
+    <string name="permission_open_settings">Avammut inissititernerit</string>
+
+    <string name="default_sms_banner_title">SMS-app-imik atuineq ajortoq</string>
+    <string name="default_sms_banner_action">Standarditut inissiguk</string>
+
+    <string name="chat_back">Kingumut</string>
+    <string name="chat_empty">Suli nalunaartoqanngilaq</string>
+    <string name="chat_new_hint">Allaaserisaq siulleq allaguk</string>
+    <string name="chat_input_placeholder">Nalunaarut</string>
+    <string name="chat_send">Nassiuppoq</string>
+    <string name="chat_mms_placeholder">Tusagassiuutinut nalunaaruteqarneq (MMS)</string>
+    <string name="chat_status_sending">Nassiussineq</string>
+    <string name="chat_status_sent">Kingusissoq</string>
+    <string name="chat_status_delivered">Tunniunneqarpoq</string>
+    <string name="chat_status_not_delivered">Nioqqutigineqanngilaq</string>
+    <string name="chat_status_failed">Nassiunneqanngilaq</string>
+    <string name="chat_sim_choose_title">Nassiussaq tassanngaanniit</string>
+    <string name="chat_sim_default">SIM-imik atortoq</string>
+    <string name="chat_sim_default_with">SIM-imik atortoq (%1$s)</string>
+    <string name="chat_sim_fallback">SIM-imik %1$d</string>
+    <string name="chat_send_failed_not_default">Messages SMS-app-imik nassiussinissamut atorneqartussanngortiguk</string>
+    <string name="chat_send_failed_permission">SMS-imik atuineq akueriuk allakkanik nassiussinissamut</string>
+    <string name="chat_send_failed_generic">Paasissutissaq nassiussinnaanngilara</string>
+    <string name="chat_load_error">Allakkat ikkussinnaanngilai</string>
+
+    <string name="new_message_title">Paasissutissaq nutaaq</string>
+    <string name="new_message_phone_label">Oqarasuaatip normua</string>
+    <string name="new_message_start">Allappoq</string>
+    <string name="cancel">taamaatippaa</string>
+
+    <string name="notification_channel_messages">Paasissutissat</string>
+    <string name="notification_channel_description">SMS-it isertitat</string>
+
+    <string name="date_today">Ullumi</string>
+    <string name="date_yesterday">Ippassaq</string>
+
+    <string name="delete">Nunguterpaa</string>
+    <string name="chat_message_menu_copy">Kopi</string>
+    <string name="chat_message_menu_delete">Nunguterpaa</string>
+    <string name="chat_delete_message_title">Paasissutissaq piiaruk?</string>
+    <string name="chat_delete_message_text">Paasissutissaq piujuartumik piiarneqassaaq.</string>
+    <string name="chat_delete_failed">Paasissutissaq piiarsinnaanngilara</string>
+    <string name="chat_copied">Kopierneqarpoq</string>
+    <string name="chat_retry_action">Nassiussineq misilikkit</string>
+    <string name="chat_action_call">Sianerpoq</string>
+    <string name="chat_action_contact">Avammut attaveqarneq</string>
+    <string name="chat_action_add_contact">Attaveqarfinnut ilanngukkit</string>
+
+    <string name="conversations_menu_delete">Oqaloqatigiinneq piiaruk</string>
+    <string name="conversations_delete_title">Oqaloqatigiinneq piiaruk?</string>
+    <string name="conversations_delete_text">Allakkat tamarmik %1$s-inik imallit piujuartumik piiarneqassapput.</string>
+    <string name="conversations_deleted">Oqaloqatigiinneq piiarneqarpoq</string>
+    <string name="conversations_delete_failed">Oqaloqatigiinneq piiarsinnaanngilara</string>
+    <string name="conversations_action_settings">Inniminniinerit</string>
+    <string name="conversations_menu_archive">Toqqorsivik</string>
+    <string name="conversations_menu_unarchive">Arkiverneq</string>
+    <string name="conversations_menu_block">Blokkip normua</string>
+    <string name="conversations_block_title">Blokkip normua?</string>
+    <string name="conversations_block_text">%1$s-imiit allakkat toqqorsimassapput nalunaarutiginninnermillu pissarsisanngilatit.</string>
+    <string name="conversations_block_confirm">Blokki</string>
+    <string name="conversations_archived">Oqaloqatigiinneq arkiverneqarpoq</string>
+    <string name="conversations_blocked">Nummer blokkerneqarpoq</string>
+
+    <string name="archive_title">Toqqorsivik</string>
+    <string name="archive_empty_title">Arkiv imaqanngilaq</string>
+    <string name="archive_empty_subtitle">Oqaloqatigiinnerit arkivertartakkatit uani takussaapput</string>
+    <string name="archive_load_error">Arkivi ikkussinnaanngilaq</string>
+
+    <string name="blocked_title">Nummerit blokkerneqartut</string>
+    <string name="blocked_empty_title">Nummerit blokkerneqarsimasut peqanngillat</string>
+    <string name="blocked_empty_subtitle">Nummerinit blokkerneqarsimasunit allakkat toqqorsimapput aammalu ilisimatinneqanngillat</string>
+    <string name="blocked_unblock">Blokkeri</string>
+    <string name="blocked_load_error">Nummerit blokkerneqartut ikkussinnaanngilai</string>
+
+    <string name="settings_title">Inniminniinerit</string>
+    <string name="settings_section_appearance">Isikkoq</string>
+    <string name="settings_theme_title">Qulequtaq</string>
+    <string name="settings_theme_system">Ingerlatseriaaseq</string>
+    <string name="settings_theme_light">Qaamasoq</string>
+    <string name="settings_theme_dark">Taartoq</string>
+    <string name="settings_dynamic_color_title">Dynamiske farver</string>
+    <string name="settings_dynamic_color_summary">Android 12-imi nutaanerusumilu tapetip qalipaatai ​​atorlugit</string>
+    <string name="settings_language">Oqaatsit</string>
+    <string name="settings_language_system">Systemimi oqaatsit</string>
+    <string name="language_search_empty">“%1$s”-imut oqaatsit nassaarineqanngillat.</string>
+    <string name="settings_section_notifications">Nalunaaruteqarneq</string>
+    <string name="settings_notifications_title">Nalunaarutiginninnerit isertitat</string>
+    <string name="settings_notifications_summary">SMS-it nutaat pillugit nalunaarutit takutikkit aamma sukkasuumik akissuteqarit</string>
+    <string name="settings_notification_channel">Systemimi nalunaarutiginninnermut inissititerneq</string>
+    <string name="settings_notification_channel_summary">Nipit, vibration aamma Ajornartorsiuteqanngitsumik</string>
+    <string name="settings_section_default_sim">SIM-imik atortoq</string>
+    <string name="settings_default_sim_system">Systemip atorneqarnera</string>
+    <string name="settings_section_widgets">Angerlarsimaffimmi skærmi</string>
+    <string name="settings_add_widget_title">Widget ilanngukkit</string>
+    <string name="settings_add_widget_summary">Oqaloqatigiinnerit kingulliit hjemmeskærmimi</string>
+    <string name="settings_section_about">Tunngassuteqarpoq</string>
+    <string name="settings_version">Saqqummersitsineq %1$s</string>
+    <string name="settings_about_privacy">Paasissutissat atortumi tassani kisimik atuarneqartarput toqqorneqartarlutillu. App-ip netværkimut sumik nassiussisarpallaanngilaq.</string>
+
+    <string name="notification_action_reply">Akissut</string>
+    <string name="notification_action_mark_read">Atuarneqarsimasutut nalunaaruk</string>
+    <string name="notification_reply_label">Nalunaarut</string>
+    <string name="notification_you">Illit</string>
+
+    <string name="widget_title">Paasissutissat</string>
+    <string name="widget_empty">Suli nalunaartoqanngilaq</string>
+    <string name="widget_no_permission">Paasissutissat pissarsiarineqarsinnaanngillat</string>
+    <string name="widget_no_permission_hint">App-i ammaruk aammalu iseqqusaallutit</string>
+    <string name="widget_description">Oqaloqatigiinnerit kingulliit hjemmeskærmimi</string>
+    <string name="shortcut_new_message">Paasissutissaq nutaaq</string>
+    <string name="shortcut_archive">Toqqorsivik</string>
+    <string name="shortcut_chat_long">%1$s-imik oqaloqatigiit</string>
+</resources>

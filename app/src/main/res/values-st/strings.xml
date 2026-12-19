@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Melaetsa</string>
+
+    <string name="search_label">Batla</string>
+    <string name="action_clear_search">Hlakola patlo</string>
+    <string name="action_close_search">Kwala patlo</string>
+    <string name="action_more">Liketso tse ling</string>
+    <string name="a11y_expanded">E atolositsoe</string>
+    <string name="a11y_collapsed">E putlahile</string>
+    <string name="a11y_loading_messages">E kenya melaetsa</string>
+    <string name="conversations_empty_title">Ha ho na melaetsa</string>
+    <string name="conversations_empty_subtitle">SMS e kenang e tla hlaha mona</string>
+    <string name="conversations_search_empty">Ha ho letho le fumanoeng bakeng sa \"%1$s\"</string>
+    <string name="conversations_load_error">E hlolehile ho bula melaetsa</string>
+    <string name="conversation_unknown">Nomoro e sa tsejoeng</string>
+    <string name="conversation_unread_a11y">Ha ea baloa: %1$d</string>
+    <string name="conversation_select_prompt">Khetha moqoqo</string>
+    <string name="retry">Leka hape</string>
+
+    <string name="permission_rationale">Ho bala le ho romella melaetsa, lumella ho fihlella li-SMS, mabitso, mohala le litsebiso</string>
+    <string name="permission_allow">Lumella</string>
+    <string name="permission_open_settings">Bula litlhophiso</string>
+
+    <string name="default_sms_banner_title">Ha se sesebelisoa sa kamehla sa SMS</string>
+    <string name="default_sms_banner_action">Beha e le ea kamehla</string>
+
+    <string name="chat_back">Morao</string>
+    <string name="chat_empty">Ha ho na melaetsa</string>
+    <string name="chat_new_hint">Ngola molaetsa oa pele</string>
+    <string name="chat_input_placeholder">Molaetsa</string>
+    <string name="chat_send">Romela</string>
+    <string name="chat_mms_placeholder">Molaetsa oa litaba (MMS)</string>
+    <string name="chat_status_sending">Ho romela</string>
+    <string name="chat_status_sent">E rometsoe</string>
+    <string name="chat_status_delivered">E filwe</string>
+    <string name="chat_status_not_delivered">Ha ea tlisoa</string>
+    <string name="chat_status_failed">Ha e rometsoe</string>
+    <string name="chat_sim_choose_title">Romela ho tloha</string>
+    <string name="chat_sim_default">SIM ea kamehla</string>
+    <string name="chat_sim_default_with">SIM ea kamehla (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Etsa hore Melaetsa e be sesebelisoa sa kamehla sa SMS seo u ka se romellang</string>
+    <string name="chat_send_failed_permission">Dumella ho fihlella SMS ho romela melaetsa</string>
+    <string name="chat_send_failed_generic">Ha e khone ho romela molaetsa</string>
+    <string name="chat_load_error">E hlolehile ho bula melaetsa</string>
+
+    <string name="new_message_title">Molaetsa o mocha</string>
+    <string name="new_message_phone_label">Nomoro ea mohala</string>
+    <string name="new_message_start">Ngola</string>
+    <string name="cancel">Hlakola</string>
+
+    <string name="notification_channel_messages">Melaetsa</string>
+    <string name="notification_channel_description">SMS e kenang</string>
+
+    <string name="date_today">Kajeno</string>
+    <string name="date_yesterday">Maobane</string>
+
+    <string name="delete">Hlakola</string>
+    <string name="chat_message_menu_copy">Kopitsa</string>
+    <string name="chat_message_menu_delete">Hlakola</string>
+    <string name="chat_delete_message_title">Hlakola molaetsa?</string>
+    <string name="chat_delete_message_text">Molaetsa o tla hlakolwa ruri.</string>
+    <string name="chat_delete_failed">E hlolehile ho hlakola molaetsa</string>
+    <string name="chat_copied">E qopisitsoe</string>
+    <string name="chat_retry_action">Leka ho romella hape</string>
+    <string name="chat_action_call">Letsa</string>
+    <string name="chat_action_contact">Bula lebitso</string>
+    <string name="chat_action_add_contact">Eketsa ho mabitso</string>
+
+    <string name="conversations_menu_delete">Hlakola moqoqo</string>
+    <string name="conversations_delete_title">Hlakola puisano?</string>
+    <string name="conversations_delete_text">Melaetsa eohle e nang le %1$s e tla hlakoloa ruri.</string>
+    <string name="conversations_deleted">Moqoqo o hlakotsoe</string>
+    <string name="conversations_delete_failed">E hlolehile ho hlakola puisano</string>
+    <string name="conversations_action_settings">Litlhophiso</string>
+    <string name="conversations_menu_archive">Boloka</string>
+    <string name="conversations_menu_unarchive">Tlosa</string>
+    <string name="conversations_menu_block">Nomoro ea thibela</string>
+    <string name="conversations_block_title">Thibela nomoro?</string>
+    <string name="conversations_block_text">Melaetsa e tsoang ho %1$s e tla patoa \'me u ke ke ua fumana litsebiso.</string>
+    <string name="conversations_block_confirm">Thibela</string>
+    <string name="conversations_archived">Moqoqo o bolokoa</string>
+    <string name="conversations_blocked">Nomoro e thibetsoe</string>
+
+    <string name="archive_title">Boloka</string>
+    <string name="archive_empty_title">Archive ha e na letho</string>
+    <string name="archive_empty_subtitle">Lipuisano tseo u li bolokileng li tla hlaha mona</string>
+    <string name="archive_load_error">E hlolehile ho bula polokelo ea litaba</string>
+
+    <string name="blocked_title">Linomoro tse koetsoeng</string>
+    <string name="blocked_empty_title">Ha ho linomoro tse koetsoeng</string>
+    <string name="blocked_empty_subtitle">Melaetsa e tsoang ho linomoro tse koetsoeng e patiloe, \'me ha e u tsebise</string>
+    <string name="blocked_unblock">Tlosa</string>
+    <string name="blocked_load_error">E hlolehile ho bula linomoro tse thibetsoeng</string>
+
+    <string name="settings_title">Litlhophiso</string>
+    <string name="settings_section_appearance">Ponahalo</string>
+    <string name="settings_theme_title">Sehlooho</string>
+    <string name="settings_theme_system">Tsamaiso</string>
+    <string name="settings_theme_light">Leseli</string>
+    <string name="settings_theme_dark">Lefifi</string>
+    <string name="settings_dynamic_color_title">Mebala e matla</string>
+    <string name="settings_dynamic_color_summary">Sebelisa mebala ea Wallpaper ho Android 12 le ho feta</string>
+    <string name="settings_language">Puo</string>
+    <string name="settings_language_system">Puo ea tsamaiso</string>
+    <string name="language_search_empty">Ha ho lipuo tse fumanoeng tsa \"%1$s\"</string>
+    <string name="settings_section_notifications">Litsebiso</string>
+    <string name="settings_notifications_title">Litsebiso tsa molaetsa o kenang</string>
+    <string name="settings_notifications_summary">Hlahisa litsebiso le karabo e potlakileng bakeng sa SMS e ncha</string>
+    <string name="settings_notification_channel">Litlhophiso tsa tsebiso ea sistimi</string>
+    <string name="settings_notification_channel_summary">Modumo, vibrate le Seke wa Tshwantsha</string>
+    <string name="settings_section_default_sim">SIM ea kamehla</string>
+    <string name="settings_default_sim_system">Kakaretso ea sistimi</string>
+    <string name="settings_section_widgets">Skrine sa lapeng</string>
+    <string name="settings_add_widget_title">Kenya widget</string>
+    <string name="settings_add_widget_summary">Lipuisano tsa morao-rao skrineng sa lapeng</string>
+    <string name="settings_section_about">About</string>
+    <string name="settings_version">Mofuta oa %1$s</string>
+    <string name="settings_about_privacy">Melaetsa e baloa le ho bolokoa sesebelisoa sena feela. Sesebelisoa ha se romelle letho marang-rang.</string>
+
+    <string name="notification_action_reply">Araba</string>
+    <string name="notification_action_mark_read">Tšoaea ha u ntse u bala</string>
+    <string name="notification_reply_label">Molaetsa</string>
+    <string name="notification_you">Wena</string>
+
+    <string name="widget_title">Melaetsa</string>
+    <string name="widget_empty">Ha ho na melaetsa</string>
+    <string name="widget_no_permission">Ha ho monyetla oa ho fumana melaetsa</string>
+    <string name="widget_no_permission_hint">Bula sesebelisoa \'me u lumelle ho kena</string>
+    <string name="widget_description">Lipuisano tsa morao-rao skrineng sa lapeng</string>
+    <string name="shortcut_new_message">Molaetsa o mocha</string>
+    <string name="shortcut_archive">Boloka</string>
+    <string name="shortcut_chat_long">Buisana le %1$s</string>
+</resources>

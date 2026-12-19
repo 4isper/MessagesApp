@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Messages</string>
+
+    <string name="search_label">Gerr</string>
+    <string name="action_clear_search">Lêgerînê paqij bike</string>
+    <string name="action_close_search">Lêgerînê bigire</string>
+    <string name="action_more">Çalakiyên bêtir</string>
+    <string name="a11y_expanded">Berfireh kirin</string>
+    <string name="a11y_collapsed">Hilweşiya</string>
+    <string name="a11y_loading_messages">Barkirina peyaman</string>
+    <string name="conversations_empty_title">Hîn peyam tune</string>
+    <string name="conversations_empty_subtitle">SMSên hatin dê li vir xuya bibin</string>
+    <string name="conversations_search_empty">Ji bo \"%1$s\" tiştek nehat dîtin</string>
+    <string name="conversations_load_error">Mesaj nehat barkirin</string>
+    <string name="conversation_unknown">Hejmara nenas</string>
+    <string name="conversation_unread_a11y">Nexwendî: %1$d</string>
+    <string name="conversation_select_prompt">Axaftinek hilbijêrin</string>
+    <string name="retry">Ji nû ve biceribîne</string>
+
+    <string name="permission_rationale">Ji bo xwendin û şandina peyaman, destûr bidin gihîştina SMS, têkilî, têlefon û agahdariyan</string>
+    <string name="permission_allow">Destûrdan</string>
+    <string name="permission_open_settings">Mîhengan vekin</string>
+
+    <string name="default_sms_banner_title">Ne sepana SMS-ya xwerû ye</string>
+    <string name="default_sms_banner_action">Set wek default</string>
+
+    <string name="chat_back">Paş</string>
+    <string name="chat_empty">Hîn peyam tune</string>
+    <string name="chat_new_hint">Peyama yekem binivîse</string>
+    <string name="chat_input_placeholder">Agah</string>
+    <string name="chat_send">Şandin</string>
+    <string name="chat_mms_placeholder">Peyama medyayê (MMS)</string>
+    <string name="chat_status_sending">Dişîne</string>
+    <string name="chat_status_sent">şandin</string>
+    <string name="chat_status_delivered">Radest kirin</string>
+    <string name="chat_status_not_delivered">Ne teslîm kirin</string>
+    <string name="chat_status_failed">Ne şandin</string>
+    <string name="chat_sim_choose_title">Ji bişînin</string>
+    <string name="chat_sim_default">SIM-ya standard</string>
+    <string name="chat_sim_default_with">SIM-ya xwerû (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Messages bikin sepana SMS-ya xwerû ya ku bişînin</string>
+    <string name="chat_send_failed_permission">Destûrê bide gihîştina SMS-ê ku peyaman bişîne</string>
+    <string name="chat_send_failed_generic">Nekarî peyam bişîne</string>
+    <string name="chat_load_error">Mesaj nehat barkirin</string>
+
+    <string name="new_message_title">Peyama nû</string>
+    <string name="new_message_phone_label">Jimare telefon</string>
+    <string name="new_message_start">Nivîsîn</string>
+    <string name="cancel">Bişûndekirin</string>
+
+    <string name="notification_channel_messages">Messages</string>
+    <string name="notification_channel_description">SMS hatin</string>
+
+    <string name="date_today">Îro</string>
+    <string name="date_yesterday">Do</string>
+
+    <string name="delete">Jêbirin</string>
+    <string name="chat_message_menu_copy">Kopî</string>
+    <string name="chat_message_menu_delete">Jêbirin</string>
+    <string name="chat_delete_message_title">Peyama jêbirin?</string>
+    <string name="chat_delete_message_text">Peyam dê bi domdarî were jêbirin.</string>
+    <string name="chat_delete_failed">Peyam nehat jêbirin</string>
+    <string name="chat_copied">Kopî kirin</string>
+    <string name="chat_retry_action">Ji nû ve şandinê biceribîne</string>
+    <string name="chat_action_call">Bang</string>
+    <string name="chat_action_contact">Têkilî vekin</string>
+    <string name="chat_action_add_contact">Têkilî zêde bike</string>
+
+    <string name="conversations_menu_delete">Axaftinê jêbirin</string>
+    <string name="conversations_delete_title">Axaftina jêbirin?</string>
+    <string name="conversations_delete_text">Hemî peyamên bi %1$s re dê bi domdarî werin jêbirin.</string>
+    <string name="conversations_deleted">Axaftin hat jêbirin</string>
+    <string name="conversations_delete_failed">Axaftin nehat jêbirin</string>
+    <string name="conversations_action_settings">Settings</string>
+    <string name="conversations_menu_archive">Arşîv</string>
+    <string name="conversations_menu_unarchive">Unarchive</string>
+    <string name="conversations_menu_block">Hejmara blokê</string>
+    <string name="conversations_block_title">Hejmara asteng bike?</string>
+    <string name="conversations_block_text">Dê peyamên %1$s veşêrin û hûn ê agahiyê negirin.</string>
+    <string name="conversations_block_confirm">Deste</string>
+    <string name="conversations_archived">Axaftin hat arşîvkirin</string>
+    <string name="conversations_blocked">Hejmar hate asteng kirin</string>
+
+    <string name="archive_title">Arşîv</string>
+    <string name="archive_empty_title">Arşîv vala ye</string>
+    <string name="archive_empty_subtitle">Axaftinên ku hûn arşîv dikin dê li vir xuya bibin</string>
+    <string name="archive_load_error">Arşîv nehat barkirin</string>
+
+    <string name="blocked_title">Hejmarên astengkirî</string>
+    <string name="blocked_empty_title">No hejmarên astengkirî</string>
+    <string name="blocked_empty_subtitle">Peyamên ji hejmarên astengkirî veşartî ne û we agahdar nakin</string>
+    <string name="blocked_unblock">Rakirin</string>
+    <string name="blocked_load_error">Hejmarên astengkirî nehat barkirin</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_appearance">Xuyabûnî</string>
+    <string name="settings_theme_title">Mijad</string>
+    <string name="settings_theme_system">Sîstem</string>
+    <string name="settings_theme_light">Sivik</string>
+    <string name="settings_theme_dark">Tarî</string>
+    <string name="settings_dynamic_color_title">Rengên dînamîk</string>
+    <string name="settings_dynamic_color_summary">Rengên dîwarê li ser Android 12 û nûtir bikar bînin</string>
+    <string name="settings_language">Ziman</string>
+    <string name="settings_language_system">Zimanê pergalê</string>
+    <string name="language_search_empty">Ji bo \"%1$s\" tu ziman nehat dîtin</string>
+    <string name="settings_section_notifications">Notifications</string>
+    <string name="settings_notifications_title">Agahiyên peyamên hatin</string>
+    <string name="settings_notifications_summary">Ji bo SMS-ya nû agahdarî û bersivek bilez nîşan bidin</string>
+    <string name="settings_notification_channel">Mîhengên ragihandina pergalê</string>
+    <string name="settings_notification_channel_summary">Deng, lerzîn û Nerehet nebin</string>
+    <string name="settings_section_default_sim">SIM-ya standard</string>
+    <string name="settings_default_sim_system">System default</string>
+    <string name="settings_section_widgets">Ekrana malê</string>
+    <string name="settings_add_widget_title">Widgetê zêde bikin</string>
+    <string name="settings_add_widget_summary">Axaftinên dawî yên li ser ekrana malê</string>
+    <string name="settings_section_about">Ji dor</string>
+    <string name="settings_version">Guhertoya %1$s</string>
+    <string name="settings_about_privacy">Mesaj tenê li ser vê cîhazê têne xwendin û hilanîn. Serlêdan tiştek ji torê re naşîne.</string>
+
+    <string name="notification_action_reply">Bersiv</string>
+    <string name="notification_action_mark_read">Wek xwendin nîşan bide</string>
+    <string name="notification_reply_label">Agah</string>
+    <string name="notification_you">Hûn</string>
+
+    <string name="widget_title">Messages</string>
+    <string name="widget_empty">Hîn peyam tune</string>
+    <string name="widget_no_permission">Gihîştina peyaman tune</string>
+    <string name="widget_no_permission_hint">Serlêdanê vekin û destûr bidin gihîştinê</string>
+    <string name="widget_description">Axaftinên dawî yên li ser ekrana malê</string>
+    <string name="shortcut_new_message">Peyama nû</string>
+    <string name="shortcut_archive">Arşîv</string>
+    <string name="shortcut_chat_long">Bi %1$s re sohbet bikin</string>
+</resources>

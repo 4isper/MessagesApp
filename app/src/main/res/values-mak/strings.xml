@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Pesan</string>
+
+    <string name="search_label">Abboya</string>
+    <string name="action_clear_search">Pa\'le\'ba\'i pa\'boya</string>
+    <string name="action_close_search">Tutui pa\'boya</string>
+    <string name="action_more">loheang panggaukang</string>
+    <string name="a11y_expanded">Nipa\'la\'bangi</string>
+    <string name="a11y_collapsed">Runtuh</string>
+    <string name="a11y_loading_messages">Muat pesan</string>
+    <string name="conversations_empty_title">Tena ija pesan</string>
+    <string name="conversations_empty_subtitle">SMS antama lania anrinni</string>
+    <string name="conversations_search_empty">Tena apa-apa ni gappa untuk “%1$s”</string>
+    <string name="conversations_load_error">Tena nakkulle antama pesan</string>
+    <string name="conversation_unknown">nomoro tena ni isse\'</string>
+    <string name="conversation_unread_a11y">Tena nibaca: %1$d</string>
+    <string name="conversation_select_prompt">Pilei pa\'bicaraang</string>
+    <string name="retry">Cobai pole</string>
+
+    <string name="permission_rationale">Untu ambaca siagang akkiring pesan, akkullei akses mange ri SMS, kontak, telepon siagang notifikasi</string>
+    <string name="permission_allow">Nipabbiang</string>
+    <string name="permission_open_settings">Bukai pangaturanna</string>
+
+    <string name="default_sms_banner_title">Teai aplikasi SMS bawaan</string>
+    <string name="default_sms_banner_action">Atoroki salaku default</string>
+
+    <string name="chat_back">Motere</string>
+    <string name="chat_empty">Tena ija pesan</string>
+    <string name="chat_new_hint">Tulisi pesan maka se\'re</string>
+    <string name="chat_input_placeholder">Pappipasang</string>
+    <string name="chat_send">Angngiring</string>
+    <string name="chat_mms_placeholder">Pesan media (MMS)</string>
+    <string name="chat_status_sending">Akkiring</string>
+    <string name="chat_status_sent">Ta\'kirim</string>
+    <string name="chat_status_delivered">Terkirim</string>
+    <string name="chat_status_not_delivered">Tena na ni kirim</string>
+    <string name="chat_status_failed">Tena nikiring</string>
+    <string name="chat_sim_choose_title">Kirim battu ri</string>
+    <string name="chat_sim_default">SIM bawaan</string>
+    <string name="chat_sim_default_with">SIM bawaan (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Pa\'jari Pesan aplikasi SMS bawaan untuk nikirim</string>
+    <string name="chat_send_failed_permission">Pa\'biammi akses SMS untu\' akkiring pesan</string>
+    <string name="chat_send_failed_generic">Tena nakkulle akkiring pesan</string>
+    <string name="chat_load_error">Tena nakkulle antama pesan</string>
+
+    <string name="new_message_title">Pappasanna beru</string>
+    <string name="new_message_phone_label">Nomoro telepon</string>
+    <string name="new_message_start">Annulisi</string>
+    <string name="cancel">Cmbatalkan</string>
+
+    <string name="notification_channel_messages">Pesan</string>
+    <string name="notification_channel_description">SMS antama</string>
+
+    <string name="date_today">Anne alloa</string>
+    <string name="date_yesterday">Subangngi</string>
+
+    <string name="delete">Angngapusu</string>
+    <string name="chat_message_menu_copy">Salin</string>
+    <string name="chat_message_menu_delete">Angngapusu</string>
+    <string name="chat_delete_message_title">Hapus pesan?</string>
+    <string name="chat_delete_message_text">Anjo pappasanga lani hapus satunggu-tungguna.</string>
+    <string name="chat_delete_failed">Tena nakkulle ni hapus anjo pesanga</string>
+    <string name="chat_copied">Ni salin</string>
+    <string name="chat_retry_action">Cobai pole kirim</string>
+    <string name="chat_action_call">Kioki</string>
+    <string name="chat_action_contact">Bukai kontak</string>
+    <string name="chat_action_add_contact">tambai mange ri kontak</string>
+
+    <string name="conversations_menu_delete">Hapus pa\'bicaraang</string>
+    <string name="conversations_delete_title">Hapus pa\'bicaraang?</string>
+    <string name="conversations_delete_text">Sikontu pappasang siagang %1$s lani hapus sa\'genna satunggu-tungguna.</string>
+    <string name="conversations_deleted">Pa\'bicaraang ni hapus</string>
+    <string name="conversations_delete_failed">Tena nakkulle ni hapus anjo pa\'bicaraanga</string>
+    <string name="conversations_action_settings">Pangngatoro</string>
+    <string name="conversations_menu_archive">Arsip</string>
+    <string name="conversations_menu_unarchive">Unarsipkan</string>
+    <string name="conversations_menu_block">Nomoro blok</string>
+    <string name="conversations_block_title">Nomoro blok?</string>
+    <string name="conversations_block_text">Pa\'pau battu ri %1$s lanipa\'se\'rei siagang tena nu\'kulle anggappa pa\'pau.</string>
+    <string name="conversations_block_confirm">Amblokir</string>
+    <string name="conversations_archived">Pa\'bicaraang ni arsipkan</string>
+    <string name="conversations_blocked">nomoro niblokir</string>
+
+    <string name="archive_title">Arsip</string>
+    <string name="archive_empty_title">Arsip kosong</string>
+    <string name="archive_empty_subtitle">Pa\'bicaraang nu arsipkangi la\'pa\'piitteang anrinni</string>
+    <string name="archive_load_error">Tena nakkulle antama arsipna</string>
+
+    <string name="blocked_title">nomoro niblokir</string>
+    <string name="blocked_empty_title">Tena nomoro niblokir</string>
+    <string name="blocked_empty_subtitle">Pesan battu ri nomor yang diblokir tersembunyi dan tidak memberitahu Anda</string>
+    <string name="blocked_unblock">Buka blokir</string>
+    <string name="blocked_load_error">Tena nakkulle antama nomoro niblokir</string>
+
+    <string name="settings_title">Pangngatoro</string>
+    <string name="settings_section_appearance">Penampilan</string>
+    <string name="settings_theme_title">Tema</string>
+    <string name="settings_theme_system">Sistem</string>
+    <string name="settings_theme_light">Singara</string>
+    <string name="settings_theme_dark">Sassang</string>
+    <string name="settings_dynamic_color_title">Warna dinamis</string>
+    <string name="settings_dynamic_color_summary">Pakei warna wallpaper ri android 12 siagang beru</string>
+    <string name="settings_language">Bahasa</string>
+    <string name="settings_language_system">Bahasa sistem</string>
+    <string name="language_search_empty">Tena basa ni gappa untuk “%1$s”</string>
+    <string name="settings_section_notifications">Notifikasi</string>
+    <string name="settings_notifications_title">Pemberitahuan pesan antama</string>
+    <string name="settings_notifications_summary">Pappicinikangi pa\'pau siagang pa\'balasa\' linta\' untuk SMS beru</string>
+    <string name="settings_notification_channel">Pangngatoroang pa\'pau sistem</string>
+    <string name="settings_notification_channel_summary">Sa\'ra, getaran siagang teako ganggu</string>
+    <string name="settings_section_default_sim">SIM bawaan</string>
+    <string name="settings_default_sim_system">Sistem default</string>
+    <string name="settings_section_widgets">Layar utama</string>
+    <string name="settings_add_widget_title">tambai widget</string>
+    <string name="settings_add_widget_summary">Pa\'bicaraang beru ri layar poko\'</string>
+    <string name="settings_section_about">Ri sesena</string>
+    <string name="settings_version">Versi %1$s</string>
+    <string name="settings_about_privacy">Pesan ni baca siagang ni simpan bawang ri anne perangkat. App anre\' nakiring apa-apa mange ri jaringan.</string>
+
+    <string name="notification_action_reply">Balasan</string>
+    <string name="notification_action_mark_read">Tanrai sangkamma ni baca</string>
+    <string name="notification_reply_label">Pappipasang</string>
+    <string name="notification_you">Katte</string>
+
+    <string name="widget_title">Pesan</string>
+    <string name="widget_empty">Tena ija pesan</string>
+    <string name="widget_no_permission">Tena akses mange ri pesan</string>
+    <string name="widget_no_permission_hint">Sungkei aplikasia siagang pa\'biangi akses</string>
+    <string name="widget_description">Pa\'bicaraang beru ri layar poko\'</string>
+    <string name="shortcut_new_message">Pappasanna beru</string>
+    <string name="shortcut_archive">Arsip</string>
+    <string name="shortcut_chat_long">A\'bicara siagang %1$s</string>
+</resources>

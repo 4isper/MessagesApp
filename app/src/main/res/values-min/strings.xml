@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Pasan</string>
+
+    <string name="search_label">Manari</string>
+    <string name="action_clear_search">Jalehkan pancarian</string>
+    <string name="action_close_search">Tutuik pancarian</string>
+    <string name="action_more">Labiah banyak tindakan</string>
+    <string name="a11y_expanded">Diluaskan</string>
+    <string name="a11y_collapsed">Runtuah</string>
+    <string name="a11y_loading_messages">Mamuek pasan</string>
+    <string name="conversations_empty_title">Alun ado pasan lai</string>
+    <string name="conversations_empty_subtitle">SMS nan masuak akan muncua di siko .</string>
+    <string name="conversations_search_empty">Indak ado nan ditamukan untuak “%1$s”</string>
+    <string name="conversations_load_error">Indak dapek mamuek pasan</string>
+    <string name="conversation_unknown">Nomor indak dikatahui</string>
+    <string name="conversation_unread_a11y">Alun dibaco: %1$d</string>
+    <string name="conversation_select_prompt">Piliah pambicaroan</string>
+    <string name="retry">Cubo baliak</string>
+
+    <string name="permission_rationale">Untuak mambaco jo mangirim pasan, izinkan akses ka SMS, kontak, talepon jo pamberitahuan</string>
+    <string name="permission_allow">Maizinan</string>
+    <string name="permission_open_settings">Bukak pangaturan</string>
+
+    <string name="default_sms_banner_title">Bukan aplikasi SMS bawaan .</string>
+    <string name="default_sms_banner_action">Atur sabagai lalai</string>
+
+    <string name="chat_back">Baliak</string>
+    <string name="chat_empty">Alun ado pasan lai</string>
+    <string name="chat_new_hint">Tulis pasan partamo</string>
+    <string name="chat_input_placeholder">Pasan</string>
+    <string name="chat_send">Kirim</string>
+    <string name="chat_mms_placeholder">Pasan media (MMS)</string>
+    <string name="chat_status_sending">Mangirim</string>
+    <string name="chat_status_sent">Dikirim</string>
+    <string name="chat_status_delivered">Dikirim</string>
+    <string name="chat_status_not_delivered">Indak dianta</string>
+    <string name="chat_status_failed">Indak dikirim</string>
+    <string name="chat_sim_choose_title">Kirim dari</string>
+    <string name="chat_sim_default">SIM lalai</string>
+    <string name="chat_sim_default_with">SIM lalai (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Jadikan Pasan sabagai aplikasi SMS bawaan untuak dikirim</string>
+    <string name="chat_send_failed_permission">Izinkan akses SMS untuak mangirim pasan</string>
+    <string name="chat_send_failed_generic">Indak dapek mangirim pasan</string>
+    <string name="chat_load_error">Indak dapek mamuek pasan</string>
+
+    <string name="new_message_title">Pasan baru</string>
+    <string name="new_message_phone_label">Nomor talipon</string>
+    <string name="new_message_start">Tulih</string>
+    <string name="cancel">Bata</string>
+
+    <string name="notification_channel_messages">Pasan</string>
+    <string name="notification_channel_description">SMS nan masuak</string>
+
+    <string name="date_today">Hari iko</string>
+    <string name="date_yesterday">Patang</string>
+
+    <string name="delete">Maapuih</string>
+    <string name="chat_message_menu_copy">Salin</string>
+    <string name="chat_message_menu_delete">Maapuih</string>
+    <string name="chat_delete_message_title">Hapuih pasan?</string>
+    <string name="chat_delete_message_text">Pasan tu akan diapuih sacaro permanen.</string>
+    <string name="chat_delete_failed">Indak dapek maapuih pasan</string>
+    <string name="chat_copied">Disalin</string>
+    <string name="chat_retry_action">Cubo mangirim baliak</string>
+    <string name="chat_action_call">Imbau</string>
+    <string name="chat_action_contact">Buka kontak</string>
+    <string name="chat_action_add_contact">Tambah ka kontak</string>
+
+    <string name="conversations_menu_delete">Hapuih pambicaroan</string>
+    <string name="conversations_delete_title">Hapuih ota?</string>
+    <string name="conversations_delete_text">Sagalo pasan jo %1$s akan diapuih sacaro permanen.</string>
+    <string name="conversations_deleted">Pambicaroan diapuih</string>
+    <string name="conversations_delete_failed">Indak dapek maapuih pambicaroan</string>
+    <string name="conversations_action_settings">Pangaturan</string>
+    <string name="conversations_menu_archive">Arsip</string>
+    <string name="conversations_menu_unarchive">Buka arsip</string>
+    <string name="conversations_menu_block">Nomor blok</string>
+    <string name="conversations_block_title">Nomor blok?</string>
+    <string name="conversations_block_text">Pasan dari %1$s akan tasambunyi dan Sanak indak akan mandapek pamberitahuan.</string>
+    <string name="conversations_block_confirm">Blokir</string>
+    <string name="conversations_archived">Pambicaroan diarsipkan</string>
+    <string name="conversations_blocked">Angka nan diblokir</string>
+
+    <string name="archive_title">Arsip</string>
+    <string name="archive_empty_title">Arsip kosong</string>
+    <string name="archive_empty_subtitle">Pambicaroan nan Sanak arsipkan akan muncua di siko</string>
+    <string name="archive_load_error">Indak dapek mamuek arsip</string>
+
+    <string name="blocked_title">Angka nan diblokir</string>
+    <string name="blocked_empty_title">Indak ado nomor nan diblokir</string>
+    <string name="blocked_empty_subtitle">Pasan dari nomor nan diblokir disuruakkan dan indak diagiah tahu Sanak</string>
+    <string name="blocked_unblock">Bukak blokir</string>
+    <string name="blocked_load_error">Indak dapek mamuek nomor nan diblokir</string>
+
+    <string name="settings_title">Pangaturan</string>
+    <string name="settings_section_appearance">Panampilan</string>
+    <string name="settings_theme_title">Tema</string>
+    <string name="settings_theme_system">Sistem</string>
+    <string name="settings_theme_light">Cahayo</string>
+    <string name="settings_theme_dark">Kalam</string>
+    <string name="settings_dynamic_color_title">Warna nan dinamis</string>
+    <string name="settings_dynamic_color_summary">Gunoan warna-warna dinding pado Android 12 jo nan labiah baru</string>
+    <string name="settings_language">Bahaso</string>
+    <string name="settings_language_system">Bahaso sistem</string>
+    <string name="language_search_empty">Indak ado bahaso nan ditamukan untuak “%1$s”</string>
+    <string name="settings_section_notifications">Pamberitahuan</string>
+    <string name="settings_notifications_title">Pamberitahuan pasan masuak</string>
+    <string name="settings_notifications_summary">Tunjuakkan pamberitahuan jo balasan capek untuak SMS baru</string>
+    <string name="settings_notification_channel">Pangaturan pamberitahuan sistem</string>
+    <string name="settings_notification_channel_summary">Suaro, getaran dan Jan Ganggu</string>
+    <string name="settings_section_default_sim">SIM lalai</string>
+    <string name="settings_default_sim_system">Sistem lalai</string>
+    <string name="settings_section_widgets">Layar awal</string>
+    <string name="settings_add_widget_title">Tambah wijet</string>
+    <string name="settings_add_widget_summary">Pambicaroan nan baru-baru ko di layar awal</string>
+    <string name="settings_section_about">Tantang</string>
+    <string name="settings_version">Versi %1$s</string>
+    <string name="settings_about_privacy">Pasan dibaco jo disimpan hanyo pado parangkat ko. Aplikasi tu indak mangirim apo-apo ka jaringan.</string>
+
+    <string name="notification_action_reply">Jawek</string>
+    <string name="notification_action_mark_read">Tandai sabagai nan dibaco</string>
+    <string name="notification_reply_label">Pasan</string>
+    <string name="notification_you">Angku</string>
+
+    <string name="widget_title">Pasan</string>
+    <string name="widget_empty">Alun ado pasan lai</string>
+    <string name="widget_no_permission">Indak ado akses ka pasan</string>
+    <string name="widget_no_permission_hint">Bukak aplikasi dan izinkan akses</string>
+    <string name="widget_description">Pambicaroan nan baru-baru ko di layar awal</string>
+    <string name="shortcut_new_message">Pasan baru</string>
+    <string name="shortcut_archive">Arsip</string>
+    <string name="shortcut_chat_long">Mangobrol jo %1$s</string>
+</resources>

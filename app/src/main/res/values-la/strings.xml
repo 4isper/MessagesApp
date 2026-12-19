@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Mandata</string>
+
+    <string name="search_label">Investigatio</string>
+    <string name="action_clear_search">Patet quaerere</string>
+    <string name="action_close_search">Proxima quaerere</string>
+    <string name="action_more">Plures actiones</string>
+    <string name="a11y_expanded">Expanded</string>
+    <string name="a11y_collapsed">Concidit</string>
+    <string name="a11y_loading_messages">Loading mandata</string>
+    <string name="conversations_empty_title">Nullae epistulae adhuc</string>
+    <string name="conversations_empty_subtitle">Ineuntes hic apparebit SMS</string>
+    <string name="conversations_search_empty">Nihil inveniri \"%1$s\"</string>
+    <string name="conversations_load_error">Non load nuntiis</string>
+    <string name="conversation_unknown">Ignotus numerus</string>
+    <string name="conversation_unread_a11y">Illecta: %1$d</string>
+    <string name="conversation_select_prompt">Colloquium eligere</string>
+    <string name="retry">Retry</string>
+
+    <string name="permission_rationale">Legere et mittere nuntios, aditum ad SMS, contactus, telephonum ac notificationes</string>
+    <string name="permission_allow">Patitur \"</string>
+    <string name="permission_open_settings">Open occasus</string>
+
+    <string name="default_sms_banner_title">Non default SMS app</string>
+    <string name="default_sms_banner_action">Set quod default</string>
+
+    <string name="chat_back">Retro</string>
+    <string name="chat_empty">Nullae epistulae adhuc</string>
+    <string name="chat_new_hint">Scribere primum nuntium</string>
+    <string name="chat_input_placeholder">Nuntius</string>
+    <string name="chat_send">Mitte</string>
+    <string name="chat_mms_placeholder">Media relatum (MMS)</string>
+    <string name="chat_status_sending">mittens</string>
+    <string name="chat_status_sent">Sent</string>
+    <string name="chat_status_delivered">delivered</string>
+    <string name="chat_status_not_delivered">Non delivered</string>
+    <string name="chat_status_failed">Non misit</string>
+    <string name="chat_sim_choose_title">Ex mittere</string>
+    <string name="chat_sim_default">Default SIM</string>
+    <string name="chat_sim_default_with">Sim default (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Fac nuntios defectu SMS app mittere</string>
+    <string name="chat_send_failed_permission">Patitur SMS aditum mittere</string>
+    <string name="chat_send_failed_generic">Non misit nuntium</string>
+    <string name="chat_load_error">Non load nuntiis</string>
+
+    <string name="new_message_title">Novus nuntius</string>
+    <string name="new_message_phone_label">Numerus telephonicus</string>
+    <string name="new_message_start">Scribere</string>
+    <string name="cancel">Cancel</string>
+
+    <string name="notification_channel_messages">Mandata</string>
+    <string name="notification_channel_description">SMS advenientis</string>
+
+    <string name="date_today">hodie</string>
+    <string name="date_yesterday">heri</string>
+
+    <string name="delete">Delere</string>
+    <string name="chat_message_menu_copy">Copy</string>
+    <string name="chat_message_menu_delete">Delere</string>
+    <string name="chat_delete_message_title">Delere nuntium?</string>
+    <string name="chat_delete_message_text">Nuntius perpetuo delebitur.</string>
+    <string name="chat_delete_failed">Non potuit delere nuntium</string>
+    <string name="chat_copied">Copied</string>
+    <string name="chat_retry_action">Retry mittens</string>
+    <string name="chat_action_call">Vocatio</string>
+    <string name="chat_action_contact">Apertum contactum</string>
+    <string name="chat_action_add_contact">Add to contacts</string>
+
+    <string name="conversations_menu_delete">Delere conversationem</string>
+    <string name="conversations_delete_title">Colloquium delere?</string>
+    <string name="conversations_delete_text">Omnes epistulae cum %1$s perpetuo delebuntur.</string>
+    <string name="conversations_deleted">Colloquium deletum</string>
+    <string name="conversations_delete_failed">Non potuit delere conversationem</string>
+    <string name="conversations_action_settings">Occasus</string>
+    <string name="conversations_menu_archive">Archive</string>
+    <string name="conversations_menu_unarchive">Unarchive</string>
+    <string name="conversations_menu_block">Obstructionum numerus</string>
+    <string name="conversations_block_title">Obstructionum numerum?</string>
+    <string name="conversations_block_text">Mandata e %1$s occultabuntur et notificationes non habebis.</string>
+    <string name="conversations_block_confirm">Obstructionum</string>
+    <string name="conversations_archived">Colloquium scrinium</string>
+    <string name="conversations_blocked">Numerus clausus</string>
+
+    <string name="archive_title">Archive</string>
+    <string name="archive_empty_title">Archive vacua</string>
+    <string name="archive_empty_subtitle">Colloquia quae in archivo apparebit</string>
+    <string name="archive_load_error">Non load archivo</string>
+
+    <string name="blocked_title">Clausus numeris</string>
+    <string name="blocked_empty_title">Non obsessis numeris</string>
+    <string name="blocked_empty_subtitle">Epistulae ex numeris obstructis latent et not certiorem faciunt</string>
+    <string name="blocked_unblock">Unblock</string>
+    <string name="blocked_load_error">Non onerare clausus numeris</string>
+
+    <string name="settings_title">Occasus</string>
+    <string name="settings_section_appearance">Aspectus</string>
+    <string name="settings_theme_title">Theme</string>
+    <string name="settings_theme_system">Systema</string>
+    <string name="settings_theme_light">lux</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_dynamic_color_title">Dynamic colore</string>
+    <string name="settings_dynamic_color_summary">Utere wallpaper colorum in Android XII et recentiora</string>
+    <string name="settings_language">Linguae</string>
+    <string name="settings_language_system">Systema linguae</string>
+    <string name="language_search_empty">Linguae nullae repertae \"%1$s\"</string>
+    <string name="settings_section_notifications">Acta Vicimediorum</string>
+    <string name="settings_notifications_title">Ineuntes nuntius notificationes</string>
+    <string name="settings_notifications_summary">Ostende notificationes et velox responsum ad novum SMS</string>
+    <string name="settings_notification_channel">Ratio notitia occasus</string>
+    <string name="settings_notification_channel_summary">Sonus, vibratio et Non Disturb</string>
+    <string name="settings_section_default_sim">Default SIM</string>
+    <string name="settings_default_sim_system">Ratio default</string>
+    <string name="settings_section_widgets">Domus screen</string>
+    <string name="settings_add_widget_title">Add image</string>
+    <string name="settings_add_widget_summary">Recentes sermones in screen domestica</string>
+    <string name="settings_section_about">De</string>
+    <string name="settings_version">Versione %1$s</string>
+    <string name="settings_about_privacy">Epistulae tantum in hac arte leguntur et reponuntur. App nihil mittit ad ornatum.</string>
+
+    <string name="notification_action_reply">Respondere</string>
+    <string name="notification_action_mark_read">Mark ut legitur</string>
+    <string name="notification_reply_label">Nuntius</string>
+    <string name="notification_you">Tu</string>
+
+    <string name="widget_title">Mandata</string>
+    <string name="widget_empty">Nullae epistulae adhuc</string>
+    <string name="widget_no_permission">Nullus aditus ad nuntiis</string>
+    <string name="widget_no_permission_hint">Aperi app ac permittere accessum</string>
+    <string name="widget_description">Recentes sermones in screen domestica</string>
+    <string name="shortcut_new_message">Novus nuntius</string>
+    <string name="shortcut_archive">Archive</string>
+    <string name="shortcut_chat_long">Chat cum%1$s *</string>
+</resources>

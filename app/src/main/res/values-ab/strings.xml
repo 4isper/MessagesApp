@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Аацҳарақәа</string>
+
+    <string name="search_label">Аԥшаара</string>
+    <string name="action_clear_search">Ирыцқьа аԥшаара</string>
+    <string name="action_close_search">Аԥшаара арктәуп</string>
+    <string name="action_more">Еиҳаны аусқәа</string>
+    <string name="a11y_expanded">Инарҭбаау</string>
+    <string name="a11y_collapsed">Еилаҳаит</string>
+    <string name="a11y_loading_messages">Ацҳарақәа рҭагалара</string>
+    <string name="conversations_empty_title">Макьана адырраҭарақәа ыҟаӡам</string>
+    <string name="conversations_empty_subtitle">Иаауа СМС абра иааԥшуеит</string>
+    <string name="conversations_search_empty">“%1$s” азы акгьы ҳԥыхьамшәеит</string>
+    <string name="conversations_load_error">Ацҳарақәа рҭагалара ауам</string>
+    <string name="conversation_unknown">Идырым аномер</string>
+    <string name="conversation_unread_a11y">Иаԥхьам: %1$d</string>
+    <string name="conversation_select_prompt">Иалышәх аицәажәара</string>
+    <string name="retry">Аиҭаԥышәара</string>
+
+    <string name="permission_rationale">Аацҳарақәа рыԥхьареи рышьҭреи рзы, СМС, аконтактқәа, аҭел, ардыррақәа рахь анеира азин аҭатәуп</string>
+    <string name="permission_allow">Алшара аҭара</string>
+    <string name="permission_open_settings">Аиқәыршәарақәа аарттәуп</string>
+
+    <string name="default_sms_banner_title">СМС-программа стандарттәым</string>
+    <string name="default_sms_banner_action">Ишьақәыргылатәуп ишыҟоу еиԥш</string>
+
+    <string name="chat_back">Шьҭахьҟа аара</string>
+    <string name="chat_empty">Макьана адырраҭарақәа ыҟаӡам</string>
+    <string name="chat_new_hint">Раԥхьатәи адырраҭара анҵатәуп</string>
+    <string name="chat_input_placeholder">Ацҳамҭа</string>
+    <string name="chat_send">Ашьҭра</string>
+    <string name="chat_mms_placeholder">Амедиадырраҭара (ММС)</string>
+    <string name="chat_status_sending">Ашьҭра</string>
+    <string name="chat_status_sent">Инасышьҭит</string>
+    <string name="chat_status_delivered">Инагоу</string>
+    <string name="chat_status_not_delivered">Инагаӡам</string>
+    <string name="chat_status_failed">Идәықәҵам</string>
+    <string name="chat_sim_choose_title">Аҟынтәи ашьҭра</string>
+    <string name="chat_sim_default">Асим-карта ишыҟоу</string>
+    <string name="chat_sim_default_with">СИМ-карта стандарт (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Аацҳарақәа рышьҭразы иҟоу СМС-программаны иҟашәҵа</string>
+    <string name="chat_send_failed_permission">Аацҳарақәа рышьҭразы SMS анеирҭа азин аҭара</string>
+    <string name="chat_send_failed_generic">Ацҳара ашьҭра ауам</string>
+    <string name="chat_load_error">Ацҳарақәа рҭагалара ауам</string>
+
+    <string name="new_message_title">Адырраҭара ҿыц</string>
+    <string name="new_message_phone_label">Аҭел аномер</string>
+    <string name="new_message_start">Аҩра</string>
+    <string name="cancel">Аԥыхра</string>
+
+    <string name="notification_channel_messages">Аацҳарақәа</string>
+    <string name="notification_channel_description">Иаауа СМС</string>
+
+    <string name="date_today">Иахьа</string>
+    <string name="date_yesterday">Иацы</string>
+
+    <string name="delete">Аныхра</string>
+    <string name="chat_message_menu_copy">Ақәҭыхра</string>
+    <string name="chat_message_menu_delete">Аныхра</string>
+    <string name="chat_delete_message_title">Ацҳара аԥыхтәума?</string>
+    <string name="chat_delete_message_text">Ацҳара зынӡа иԥыххоит.</string>
+    <string name="chat_delete_failed">Ацҳара аԥыхра ауам</string>
+    <string name="chat_copied">Иқәҭыхуп</string>
+    <string name="chat_retry_action">Даҽазнык ашьҭра шәҽазышәшәа</string>
+    <string name="chat_action_call">Аҿыҭра</string>
+    <string name="chat_action_contact">Аконтакт аарттәуп</string>
+    <string name="chat_action_add_contact">Аконтактқәа рахь иацҵатәуп</string>
+
+    <string name="conversations_menu_delete">Аиҿцәажәара аԥыхтәуп</string>
+    <string name="conversations_delete_title">Аиҿцәажәара аԥыхтәума?</string>
+    <string name="conversations_delete_text">%1$s змоу адырраҭарақәа зегьы наӡаӡа иԥыххоит.</string>
+    <string name="conversations_deleted">Аиҿцәажәара аныхуп</string>
+    <string name="conversations_delete_failed">Аиҿцәажәара аԥыхра ауам</string>
+    <string name="conversations_action_settings">Архиарақәа</string>
+    <string name="conversations_menu_archive">Архив</string>
+    <string name="conversations_menu_unarchive">Аархив амхра</string>
+    <string name="conversations_menu_block">Аблок аномер</string>
+    <string name="conversations_block_title">Аблок аномер?</string>
+    <string name="conversations_block_text">%1$s аҟынтәи адырраҭарақәа ҵәаххоит, насгьы ардыррақәа шәоуӡом.</string>
+    <string name="conversations_block_confirm">Аблок</string>
+    <string name="conversations_archived">Аиҿцәажәара архивтәуп</string>
+    <string name="conversations_blocked">Аномер аанкылоуп</string>
+
+    <string name="archive_title">Архив</string>
+    <string name="archive_empty_title">Архив ҭацәуп</string>
+    <string name="archive_empty_subtitle">Архив ахь иҭоу аицәажәарақәа абра иааԥшуеит</string>
+    <string name="archive_load_error">Архив аҭагалара ауам</string>
+
+    <string name="blocked_title">Иаанкылоу аномерқәа</string>
+    <string name="blocked_empty_title">Иаанкылоу аномерқәа ыҟам</string>
+    <string name="blocked_empty_subtitle">Иаанкылоу аномерқәа рҟынтәи адырраҭарақәа ҵәахуп, убри аҟнытә адырра шәырҭом</string>
+    <string name="blocked_unblock">Аблокада аартра</string>
+    <string name="blocked_load_error">Иалкыз аномерқәа рҭагалара ауам</string>
+
+    <string name="settings_title">Архиарақәа</string>
+    <string name="settings_section_appearance">Аԥшра</string>
+    <string name="settings_theme_title">Атема</string>
+    <string name="settings_theme_system">Асистема</string>
+    <string name="settings_theme_light">Алашара</string>
+    <string name="settings_theme_dark">Аиқәаҵәа</string>
+    <string name="settings_dynamic_color_title">Адинамикатә ԥштәқәа</string>
+    <string name="settings_dynamic_color_summary">Аҭӡамц аԥштәқәа рхархәара Android 12 еиҳа ҿыцқәоу рҿы</string>
+    <string name="settings_language">Абызшәа</string>
+    <string name="settings_language_system">Асистематә бызшәа</string>
+    <string name="language_search_empty">“%1$s” азы бызшәақәа ыҟам</string>
+    <string name="settings_section_notifications">Ардыргақәа</string>
+    <string name="settings_notifications_title">Иаауа адырраҭарақәа рзы ардыррақәа</string>
+    <string name="settings_notifications_summary">Ардыргақәеи СМС ҿыцқәа рзы ирццаку аҭак аарԥшреи</string>
+    <string name="settings_notification_channel">Асистема ардырра архиарақәа</string>
+    <string name="settings_notification_channel_summary">Абжьы, адырдырра, насгьы Уԥырхагамхан</string>
+    <string name="settings_section_default_sim">Асим-карта ишыҟоу</string>
+    <string name="settings_default_sim_system">Асистема ишыҟоу еиԥш</string>
+    <string name="settings_section_widgets">Ахатә екран</string>
+    <string name="settings_add_widget_title">Авиджет ацҵатәуп</string>
+    <string name="settings_add_widget_summary">Ахатә екран аҟны аҵыхәтәантәи аицәажәарақәа</string>
+    <string name="settings_section_about">Иазкны</string>
+    <string name="settings_version">Аверсиа %1$s</string>
+    <string name="settings_about_privacy">Аацҳарақәа рыԥхьара, насгьы рыҵәахра абри аҳәагаҿы мацара ауп. Апрограмма аҳахь акгьы анашьҭӡом.</string>
+
+    <string name="notification_action_reply">Аҭак аҟаҵара</string>
+    <string name="notification_action_mark_read">Иаԥхьазшәа азгәаҭа</string>
+    <string name="notification_reply_label">Ацҳамҭа</string>
+    <string name="notification_you">Уара</string>
+
+    <string name="widget_title">Аацҳарақәа</string>
+    <string name="widget_empty">Макьана адырраҭарақәа ыҟаӡам</string>
+    <string name="widget_no_permission">Ацҳарақәа рахь анеира ыҟам</string>
+    <string name="widget_no_permission_hint">Апрограмма аартны анеирҭа азин аҭатәуп</string>
+    <string name="widget_description">Ахатә екран аҟны аҵыхәтәантәи аицәажәарақәа</string>
+    <string name="shortcut_new_message">Адырраҭара ҿыц</string>
+    <string name="shortcut_archive">Архив</string>
+    <string name="shortcut_chat_long">Ацәажәара %1$s</string>
+</resources>

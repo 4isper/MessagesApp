@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Wɛn lɛ</string>
+
+    <string name="search_label">Ba</string>
+    <string name="action_clear_search">Súnsún nǔ ba kpɔ́n</string>
+    <string name="action_close_search">Sú biba</string>
+    <string name="action_more">Nǔwiwa ɖevo lɛ</string>
+    <string name="a11y_expanded">È gbló ada na</string>
+    <string name="a11y_collapsed">É gbà</string>
+    <string name="a11y_loading_messages">Wɛn lɛ hɛn</string>
+    <string name="conversations_empty_title">Mɛssage ɖebu ko jɛ ǎ .</string>
+    <string name="conversations_empty_subtitle">SMS e nɔ wá lɛ é na tɔ́n ɖò fí .</string>
+    <string name="conversations_search_empty">È mɔ nǔɖe nú “%1$s” ǎ</string>
+    <string name="conversations_load_error">É sixú hɛn wɛn lɛ ǎ</string>
+    <string name="conversation_unknown">Numɛro e è ma tuùn ǎ é</string>
+    <string name="conversation_unread_a11y">Xà ă: %1$d</string>
+    <string name="conversation_select_prompt">Dɔn xóɖɔɖókpɔ́ ɖé .</string>
+    <string name="retry">Vɔ tɛnkpɔn</string>
+
+    <string name="permission_rationale">Bo na dó xà bo sɛ́ wɛn lɛ dó ɔ, na gbè bɔ è na mɔ SMS lɛ, mɛ e è tuùn lɛ é, alokan lɛ kpo nǔ e è nɔ sɛ́dó mɛ lɛ é kpo</string>
+    <string name="permission_allow">Yí gbè</string>
+    <string name="permission_open_settings">Hùn nǔjlajla lɛ</string>
+
+    <string name="default_sms_banner_title">É nyí SMS appli e è sɔ́ ɖ’ayǐ é ǎ .</string>
+    <string name="default_sms_banner_action">Sɔ́ dó ɖó xóxó</string>
+
+    <string name="chat_back">Lɛkɔ</string>
+    <string name="chat_empty">Mɛssage ɖebu ko jɛ ǎ .</string>
+    <string name="chat_new_hint">Wlan wɛn nukɔntɔn ɔ .</string>
+    <string name="chat_input_placeholder">Wɛn</string>
+    <string name="chat_send">Sɛ́ dó</string>
+    <string name="chat_mms_placeholder">Xójlawema (MMS)</string>
+    <string name="chat_status_sending">Sɔ́ sɛ́dó mɛ</string>
+    <string name="chat_status_sent">Sè</string>
+    <string name="chat_status_delivered">È sɔ́</string>
+    <string name="chat_status_not_delivered">È sɔ́ wá ǎ</string>
+    <string name="chat_status_failed">È sɛ́dó ǎ</string>
+    <string name="chat_sim_choose_title">Sɔ́ sɛ́dó sín</string>
+    <string name="chat_sim_default">SIM xóxó ɔ</string>
+    <string name="chat_sim_default_with">SIM xóxó (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Blǒ bonu Wɛn lɛ ni nyí SMS-app e è nɔ sɛ́dó mɛ é .</string>
+    <string name="chat_send_failed_permission">Mi na gbe SMS bo na do sɛ́ wɛn lɛ do</string>
+    <string name="chat_send_failed_generic">Mi sixú sɛ́ wɛn ɔ dó ǎ</string>
+    <string name="chat_load_error">É sixú hɛn wɛn lɛ ǎ</string>
+
+    <string name="new_message_title">Wɛn yɔyɔ</string>
+    <string name="new_message_phone_label">Numɛro alokan tɔn</string>
+    <string name="new_message_start">Wlan</string>
+    <string name="cancel">ÐáñáôçñÞóôå</string>
+
+    <string name="notification_channel_messages">Wɛn lɛ</string>
+    <string name="notification_channel_description">SMS e nɔ wá lɛ é</string>
+
+    <string name="date_today">Égbé</string>
+    <string name="date_yesterday">Sɔ́</string>
+
+    <string name="delete">Ɖè</string>
+    <string name="chat_message_menu_copy">Kpɔ́n</string>
+    <string name="chat_message_menu_delete">Ɖè</string>
+    <string name="chat_delete_message_title">Súnsún wɛn ɔ à?</string>
+    <string name="chat_delete_message_text">È na súnsún wɛn ɔ kaka sɔyi.</string>
+    <string name="chat_delete_failed">È sixu súnsún wɛn ɔ ǎ</string>
+    <string name="chat_copied">È kpɔ́n</string>
+    <string name="chat_retry_action">Vɔ tɛnkpɔn bo sɛ́ do</string>
+    <string name="chat_action_call">Ylɔ́</string>
+    <string name="chat_action_contact">Hùn xóɖɔɖókpɔ́</string>
+    <string name="chat_action_add_contact">Gɔ́ nú mɛ e è tuùn lɛ é</string>
+
+    <string name="conversations_menu_delete">Súnsún xóɖɔɖókpɔ́ ɔ</string>
+    <string name="conversations_delete_title">Súnsún xóɖɔɖókpɔ́ ɔ à?</string>
+    <string name="conversations_delete_text">Mɛsɛ́dó e ɖó %1$s lɛ é bǐ na súnsún tɛgbɛ.</string>
+    <string name="conversations_deleted">È súnsún xóɖɔɖókpɔ́ ɔ</string>
+    <string name="conversations_delete_failed">É sixu súnsún xóɖɔɖókpɔ́ ɔ ǎ</string>
+    <string name="conversations_action_settings">Nǔjlɛ́dónùwú</string>
+    <string name="conversations_menu_archive">Blo</string>
+    <string name="conversations_menu_unarchive">Sɔ́ nǔ e è hɛn ɖ’ayǐ lɛ é sín</string>
+    <string name="conversations_menu_block">Numɛro bloku tɔn</string>
+    <string name="conversations_block_title">Numɛro bloku tɔn à ?</string>
+    <string name="conversations_block_text">Mɛssage sin %1$s na hwla bɔ mi na mɔ nu jɛ mɛ ă.</string>
+    <string name="conversations_block_confirm">Ji go nù me</string>
+    <string name="conversations_archived">È hɛn xóɖɔɖókpɔ́ lɛ ɖó fí ɖé</string>
+    <string name="conversations_blocked">Numɛro e è sú é</string>
+
+    <string name="archive_title">Blo</string>
+    <string name="archive_empty_title">Nǔ e è hɛn ɖ’ayǐ lɛ é ɖò vɔ̌</string>
+    <string name="archive_empty_subtitle">Xóɖɔɖókpɔ́ ɖěɖee a hɛn ɖ’ayǐ lɛ é na tɔ́n ɖò fí .</string>
+    <string name="archive_load_error">É sixú hɛn nǔ e è hɛn ɖ\'ayǐ é ǎ</string>
+
+    <string name="blocked_title">Numɛro e è sú lɛ é</string>
+    <string name="blocked_empty_title">Numɛro e è sú lɛ é ɖě ɖò finɛ ǎ</string>
+    <string name="blocked_empty_subtitle">Wɛn e gosin numɛro e è sú lɛ é jí lɛ é ɖò hwlahwlá bo nɔ ɖɔ nú we ǎ .</string>
+    <string name="blocked_unblock">Hùn</string>
+    <string name="blocked_load_error">Numɛro e è sú lɛ é sixu hɛn ǎ</string>
+
+    <string name="settings_title">Nǔjlɛ́dónùwú</string>
+    <string name="settings_section_appearance">Xwè tɔ́n</string>
+    <string name="settings_theme_title">Xota</string>
+    <string name="settings_theme_system">Azɔwanú</string>
+    <string name="settings_theme_light">Kpɔn</string>
+    <string name="settings_theme_dark">Zàn</string>
+    <string name="settings_dynamic_color_title">Sinmɛ e nɔ ɖyɔ lɛ é</string>
+    <string name="settings_dynamic_color_summary">Zǎn sinmɛ e ɖò ɖiɖe ɔ jí lɛ é ɖò Android 12 kpo ee wá yì lɛ é kpo jí .</string>
+    <string name="settings_language">Gbè</string>
+    <string name="settings_language_system">Gbè e è nɔ dó ɖò tutoblonunu ɔ mɛ é</string>
+    <string name="language_search_empty">Gbè ɖě ɖò “%1$s” mɛ ǎ</string>
+    <string name="settings_section_notifications">Gbeɖiɖó lɛ</string>
+    <string name="settings_notifications_title">Wɛn e ɖò wìwá wɛ lɛ é sín gbeɖiɖó</string>
+    <string name="settings_notifications_summary">Mi xlɛ gbeɖiɖe lɛ kpodo gbeyiyi tlolo kpo nu SMS yɔyɔ lɛ</string>
+    <string name="settings_notification_channel">Nǔjlɛ́dónùwú tutoblonunu ɔ tɔn</string>
+    <string name="settings_notification_channel_summary">Gbeɖiɖó, xixo kpo Ma dó tagba nú mɛ ó .</string>
+    <string name="settings_section_default_sim">SIM xóxó ɔ</string>
+    <string name="settings_default_sim_system">Nǔ e ɖò tuto ɔ mɛ é</string>
+    <string name="settings_section_widgets">Écran d\'accueil</string>
+    <string name="settings_add_widget_title">Gɔ́ nǔ kpɛví kpɛví</string>
+    <string name="settings_add_widget_summary">Xóɖɔɖókpɔ́ yɔyɔ̌ lɛ ɖò ɖiɖe nukɔntɔn ɔ jí .</string>
+    <string name="settings_section_about">Nùɖé</string>
+    <string name="settings_version">Xójláwémá %1$s</string>
+    <string name="settings_about_privacy">Azɔwanú enɛ kɛɖɛ jí wɛ è nɔ xà wɛn lɛ ɖè bo nɔ lɛ́ hɛn. App ɔ nɔ sɛ́ nǔɖe dó réseau ɔ ǎ.</string>
+
+    <string name="notification_action_reply">Yí gbe</string>
+    <string name="notification_action_mark_read">Mi ɖó wuntun lee è xà gbɔn é .</string>
+    <string name="notification_reply_label">Wɛn</string>
+    <string name="notification_you">Hwi</string>
+
+    <string name="widget_title">Wɛn lɛ</string>
+    <string name="widget_empty">Mɛssage ɖebu ko jɛ ǎ .</string>
+    <string name="widget_no_permission">È sixu mɔ wɛn lɛ ǎ .</string>
+    <string name="widget_no_permission_hint">Hùn appli ɔ bo na gbè bɔ è na byɔ mɛ .</string>
+    <string name="widget_description">Xóɖɔɖókpɔ́ yɔyɔ̌ lɛ ɖò ɖiɖe nukɔntɔn ɔ jí .</string>
+    <string name="shortcut_new_message">Wɛn yɔyɔ</string>
+    <string name="shortcut_archive">Blo</string>
+    <string name="shortcut_chat_long">Xóɖɔɖókpɔ́ xá %1$s</string>
+</resources>

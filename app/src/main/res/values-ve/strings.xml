@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Milaedza</string>
+
+    <string name="search_label">Ṱoḓa</string>
+    <string name="action_clear_search">Kha vha bvise ṱhoḓisiso</string>
+    <string name="action_close_search">Vhalani u setsha</string>
+    <string name="action_more">Nyito nnzhi</string>
+    <string name="a11y_expanded">Zwo engedzwa</string>
+    <string name="a11y_collapsed">Yo wa</string>
+    <string name="a11y_loading_messages">U dzhia milaedza</string>
+    <string name="conversations_empty_title">Ahuna milaedza</string>
+    <string name="conversations_empty_subtitle">SMS dzine dza khou dzhena dzi do bvelela hafha .</string>
+    <string name="conversations_search_empty">A hu na tsho wanalaho tsha “%1$s”</string>
+    <string name="conversations_load_error">A thi koni u dzhia milaedza</string>
+    <string name="conversation_unknown">Nomboro isa divhei</string>
+    <string name="conversation_unread_a11y">A zwi athu vhaliwa: %1$d</string>
+    <string name="conversation_select_prompt">Khethani nyambedzano</string>
+    <string name="retry">Lingedzani hafhu</string>
+
+    <string name="permission_rationale">U vhala na u rumela milaedza, tendela tswikelelo kha SMS, vhukwamani, founu na nḓivhadzo .</string>
+    <string name="permission_allow">Tendela</string>
+    <string name="permission_open_settings">Vula zwishumiswa</string>
+
+    <string name="default_sms_banner_title">A si app ya SMS yo ḓoweleaho</string>
+    <string name="default_sms_banner_action">Setha sa mvelele</string>
+
+    <string name="chat_back">Murahu</string>
+    <string name="chat_empty">Ahuna milaedza</string>
+    <string name="chat_new_hint">Kha vha nwale mulaedza wa u thoma .</string>
+    <string name="chat_input_placeholder">Mulaedza</string>
+    <string name="chat_send">Rumela</string>
+    <string name="chat_mms_placeholder">Mulaedza wa nyanḓadzamafhungo (MMS)</string>
+    <string name="chat_status_sending">Ndi khou rumela</string>
+    <string name="chat_status_sent">Rumela</string>
+    <string name="chat_status_delivered">Rumelwa</string>
+    <string name="chat_status_not_delivered">A zwo ngo swikiswa</string>
+    <string name="chat_status_failed">A zwo ngo rumelwa</string>
+    <string name="chat_sim_choose_title">Rumelani u bva</string>
+    <string name="chat_sim_default">SIM ya mvelele</string>
+    <string name="chat_sim_default_with">SIM ya mvelele (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Itani uri Milaedza i vhe app ya SMS ya u rumela</string>
+    <string name="chat_send_failed_permission">Tendela tswikelelo ya SMS u rumela milaedza</string>
+    <string name="chat_send_failed_generic">A thi koni u rumela mulaedza</string>
+    <string name="chat_load_error">A thi koni u dzhia milaedza</string>
+
+    <string name="new_message_title">Mulaedza muswa</string>
+    <string name="new_message_phone_label">Nomboro ya luṱingo</string>
+    <string name="new_message_start">Ṅwala</string>
+    <string name="cancel">Thutha</string>
+
+    <string name="notification_channel_messages">Milaedza</string>
+    <string name="notification_channel_description">SMS ine ya khou dzhena</string>
+
+    <string name="date_today">Ṋamusi</string>
+    <string name="date_yesterday">Mulovha</string>
+
+    <string name="delete">Thutha</string>
+    <string name="chat_message_menu_copy">Kopa</string>
+    <string name="chat_message_menu_delete">Thutha</string>
+    <string name="chat_delete_message_title">Phumula mulaedza?</string>
+    <string name="chat_delete_message_text">Mulaedza u ḓo phumulwa lwa tshoṱhe.</string>
+    <string name="chat_delete_failed">A thi koni u phumula mulaedza</string>
+    <string name="chat_copied">Zwo kopiwa</string>
+    <string name="chat_retry_action">Lingedzani hafhu u rumela</string>
+    <string name="chat_action_call">Mbidzo</string>
+    <string name="chat_action_contact">Vula vhukwamani</string>
+    <string name="chat_action_add_contact">Engedza kha vhukwamani</string>
+
+    <string name="conversations_menu_delete">Phumula nyambedzano</string>
+    <string name="conversations_delete_title">Phumula nyambedzano?</string>
+    <string name="conversations_delete_text">Milaedza yothe ine ya vha na %1$s i do phumulwa lwa tshothe.</string>
+    <string name="conversations_deleted">Nyambedzano yo phumulwa</string>
+    <string name="conversations_delete_failed">A thi koni u phumula nyambedzano</string>
+    <string name="conversations_action_settings">Zwishumiswa</string>
+    <string name="conversations_menu_archive">Akhaivi</string>
+    <string name="conversations_menu_unarchive">U bvisa</string>
+    <string name="conversations_menu_block">Nomboro ya buḽoko</string>
+    <string name="conversations_block_title">Nomboro ya buḽoko?</string>
+    <string name="conversations_block_text">Milaedza i bvaho kha %1$s i ḓo dzumbiwa nahone a ni nga ḓo wana nḓivhadzo.</string>
+    <string name="conversations_block_confirm">Thivha</string>
+    <string name="conversations_archived">Nyambedzano yo vhulungwa</string>
+    <string name="conversations_blocked">Nomboro yo thivhelwa</string>
+
+    <string name="archive_title">Akhaivi</string>
+    <string name="archive_empty_title">Archive a i na tshithu</string>
+    <string name="archive_empty_subtitle">Nyambedzano dzine na dzi vhulunga dzi ḓo vhonala hafha .</string>
+    <string name="archive_load_error">A thi koni u ḓadza akhaivi</string>
+
+    <string name="blocked_title">Nomboro dzo thivhelwaho</string>
+    <string name="blocked_empty_title">Ahuna nomboro dzo thivhelwaho</string>
+    <string name="blocked_empty_subtitle">Milaedza ya nomboro dzo thivhelwaho yo dzumbiwa nahone a i ni ḓivhadzi</string>
+    <string name="blocked_unblock">Kha vha bvise thivhelo</string>
+    <string name="blocked_load_error">A thi koni u dzhia nomboro dzo thivhelwaho</string>
+
+    <string name="settings_title">Zwishumiswa</string>
+    <string name="settings_section_appearance">U ḓi vhonadza</string>
+    <string name="settings_theme_title">Thero</string>
+    <string name="settings_theme_system">Sisiṱeme</string>
+    <string name="settings_theme_light">Ḽivhone</string>
+    <string name="settings_theme_dark">Swiswi</string>
+    <string name="settings_dynamic_color_title">Mivhala i shandukaho</string>
+    <string name="settings_dynamic_color_summary">Shumisani mivhala ya tshifanyiso kha Android 12 na ntswa</string>
+    <string name="settings_language">Luambo</string>
+    <string name="settings_language_system">Luambo lwa sisiṱeme</string>
+    <string name="language_search_empty">Ahuna nyambo dzo wanalaho dza “%1$s”</string>
+    <string name="settings_section_notifications">Nḓivhadzo</string>
+    <string name="settings_notifications_title">Nḓivhadzo dza milaedza i dzhenaho</string>
+    <string name="settings_notifications_summary">Sumbedzani nḓivhadzo na phindulo nga u ṱavhanya ya SMS ntswa</string>
+    <string name="settings_notification_channel">Zwiṱirathedzhi zwa nḓivhadzo ya sisiṱeme</string>
+    <string name="settings_notification_channel_summary">Mubvumo, u dzinginyea na U sa Thithisa .</string>
+    <string name="settings_section_default_sim">SIM ya mvelele</string>
+    <string name="settings_default_sim_system">Mvelele ya sisiṱeme</string>
+    <string name="settings_section_widgets">Tshikirini tsha hayani</string>
+    <string name="settings_add_widget_title">Engedza tshishumiswa</string>
+    <string name="settings_add_widget_summary">Nyambedzano dza zwenezwino kha tshikirini tsha hayani</string>
+    <string name="settings_section_about">Nga ha</string>
+    <string name="settings_version">Vhesheni %1$s</string>
+    <string name="settings_about_privacy">Milaedza i vhaliwa na u vhulungwa kha tshishumiswa itshi fhedzi. App a i rumeli tshithu kha network.</string>
+
+    <string name="notification_action_reply">Phindulo</string>
+    <string name="notification_action_mark_read">Swayani sa zwo vhaliwaho</string>
+    <string name="notification_reply_label">Mulaedza</string>
+    <string name="notification_you">Inwi</string>
+
+    <string name="widget_title">Milaedza</string>
+    <string name="widget_empty">Ahuna milaedza</string>
+    <string name="widget_no_permission">Ahuna tswikelelo kha milaedza</string>
+    <string name="widget_no_permission_hint">Vulani app ni tendele u swikelela</string>
+    <string name="widget_description">Nyambedzano dza zwenezwino kha tshikirini tsha hayani</string>
+    <string name="shortcut_new_message">Mulaedza muswa</string>
+    <string name="shortcut_archive">Akhaivi</string>
+    <string name="shortcut_chat_long">Kha vha ambe na %1$s</string>
+</resources>

@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Ca mensaje</string>
+
+    <string name="search_label">Ruyubi</string>
+    <string name="action_clear_search">Bixheleʼ ni biyúbiluʼ</string>
+    <string name="action_close_search">Biseeguʼ búsqueda</string>
+    <string name="action_more">Más acción</string>
+    <string name="a11y_expanded">Bixheleʼ</string>
+    <string name="a11y_collapsed">Biaba</string>
+    <string name="a11y_loading_messages">Carga stiʼ ca mensaje</string>
+    <string name="conversations_empty_title">Cadi candaa diʼ para guiree mensaje</string>
+    <string name="conversations_empty_subtitle">SMS ni zeeda raríʼ zuuyaluʼ ni .</string>
+    <string name="conversations_search_empty">Cadi dxandíʼ diʼ «%1$s»</string>
+    <string name="conversations_load_error">Qué ñanda diʼ nucaaluʼ ca mensaje que</string>
+    <string name="conversation_unknown">Número ni qué runibiaʼnu</string>
+    <string name="conversation_unread_a11y">Cadi biindaʼ: %1$d</string>
+    <string name="conversation_select_prompt">Biyubi ti conversación .</string>
+    <string name="retry">Biʼniʼ sti biaje</string>
+
+    <string name="permission_rationale">Para gúʼndaluʼ ne guseendaluʼ mensaje, bidii lugar chuʼ SMS, contactu, teléfono ne notificación .</string>
+    <string name="permission_allow">Rudii lugar</string>
+    <string name="permission_open_settings">Bixheleʼ configuración</string>
+
+    <string name="default_sms_banner_title">Cadi aplicación SMS ni nuu ante .</string>
+    <string name="default_sms_banner_action">Biʼniʼ ni casi predeterminado .</string>
+
+    <string name="chat_back">Deche</string>
+    <string name="chat_empty">Cadi candaa diʼ para guiree mensaje</string>
+    <string name="chat_new_hint">Bicaa primé mensaje ca .</string>
+    <string name="chat_input_placeholder">Diidxa</string>
+    <string name="chat_send">Ruseenda</string>
+    <string name="chat_mms_placeholder">Mensaje de medios de comunicación (MMS)</string>
+    <string name="chat_status_sending">Biseendaʼ</string>
+    <string name="chat_status_sent">Ma biseenda</string>
+    <string name="chat_status_delivered">Beedasaana</string>
+    <string name="chat_status_not_delivered">Maʼ biʼniʼ entregarbe ni</string>
+    <string name="chat_status_failed">Maʼ biseendacabe ni</string>
+    <string name="chat_sim_choose_title">Biseendaʼ de</string>
+    <string name="chat_sim_default">SIM ni nuu ante</string>
+    <string name="chat_sim_default_with">SIM ni nuu ante (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Biʼniʼ Mensajes aplicación SMS predeterminada para guseendaluʼ .</string>
+    <string name="chat_send_failed_permission">Bidii lugar chuʼ SMS para guseendaluʼ mensaje .</string>
+    <string name="chat_send_failed_generic">Qué ñanda nuseendaʼ mensaje que</string>
+    <string name="chat_load_error">Qué ñanda diʼ nucaaluʼ ca mensaje que</string>
+
+    <string name="new_message_title">Mensaje nacubi</string>
+    <string name="new_message_phone_label">Número de teléfono</string>
+    <string name="new_message_start">Ricá</string>
+    <string name="cancel">runi cancelar</string>
+
+    <string name="notification_channel_messages">Ca mensaje</string>
+    <string name="notification_channel_description">SMS ni zeeda</string>
+
+    <string name="date_today">Yannadxí</string>
+    <string name="date_yesterday">Neegue</string>
+
+    <string name="delete">Rixá</string>
+    <string name="chat_message_menu_copy">Copia</string>
+    <string name="chat_message_menu_delete">Rixá</string>
+    <string name="chat_delete_message_title">Pa gucaaluʼ mensaje ca la?</string>
+    <string name="chat_delete_message_text">Mensaje ca zaree ni para siempre.</string>
+    <string name="chat_delete_failed">Qué ñanda diʼ nucaachiluʼ mensaje que</string>
+    <string name="chat_copied">Biʼniʼ copiarbe</string>
+    <string name="chat_retry_action">Biʼniʼ stipa pur guseendaluʼ</string>
+    <string name="chat_action_call">Ridxi</string>
+    <string name="chat_action_contact">Bixheleʼ contactu</string>
+    <string name="chat_action_add_contact">Bicaa ca contactu stiluʼ .</string>
+
+    <string name="conversations_menu_delete">Biʼniʼ borrar conversación</string>
+    <string name="conversations_delete_title">Pa guiree conversación ca la?</string>
+    <string name="conversations_delete_text">Guiráʼ ca diidxaʼ ni napa %1$s zaca eliminar cani para siempre.</string>
+    <string name="conversations_deleted">Biʼniʼ eliminarcabe conversación</string>
+    <string name="conversations_delete_failed">Qué ñanda diʼ nucueezacabe conversación que .</string>
+    <string name="conversations_action_settings">Configuración</string>
+    <string name="conversations_menu_archive">Runi archivar</string>
+    <string name="conversations_menu_unarchive">Desarchivar</string>
+    <string name="conversations_menu_block">Número stiʼ bloque</string>
+    <string name="conversations_block_title">Número stiʼ bloque ca la?</string>
+    <string name="conversations_block_text">Ca mensaje ni zeeda de %1$s zaca nagaʼchiʼ cani ne maʼ qué zaca notificarluʼ.</string>
+    <string name="conversations_block_confirm">Bloque</string>
+    <string name="conversations_archived">Archivadu ca diidxaʼ ni guníʼcabe</string>
+    <string name="conversations_blocked">Número ni maʼ guca bloquear</string>
+
+    <string name="archive_title">Runi archivar</string>
+    <string name="archive_empty_title">Archivu ca maʼ qué gapa ni</string>
+    <string name="archive_empty_subtitle">Ca conversación ni guca archivar ca zahuinni cani raríʼ .</string>
+    <string name="archive_load_error">Qué ñanda diʼ ñuni cargarbe archivu que</string>
+
+    <string name="blocked_title">Ca número ni maʼ guca bloquear</string>
+    <string name="blocked_empty_title">Ca número ni maʼ guca bloquear</string>
+    <string name="blocked_empty_subtitle">Ca mensaje ni zeeda de ca número ni maʼ guca bloquear ca raca nagaʼchiʼ cani ne qué rudiicabe noticia lii .</string>
+    <string name="blocked_unblock">Desbloquear</string>
+    <string name="blocked_load_error">Qué ñanda diʼ nucaaluʼ ca número ni maʼ guca bloquear</string>
+
+    <string name="settings_title">Configuración</string>
+    <string name="settings_section_appearance">Modo rihuini xiixa</string>
+    <string name="settings_theme_title">Tema</string>
+    <string name="settings_theme_system">Sistema</string>
+    <string name="settings_theme_light">Biaani</string>
+    <string name="settings_theme_dark">Nacahui</string>
+    <string name="settings_dynamic_color_title">Ca color dinámicu .</string>
+    <string name="settings_dynamic_color_summary">Biquiiñeʼ color stiʼ fondo ni nuu lu Android 12 ne ni jma nacubi .</string>
+    <string name="settings_language">Diidxa</string>
+    <string name="settings_language_system">Lenguaje stiʼ sistema</string>
+    <string name="language_search_empty">Cadi dxandíʼ diʼ «%1$s»</string>
+    <string name="settings_section_notifications">Ca notificación</string>
+    <string name="settings_notifications_title">Ca notificación ni zeeda lu mensaje</string>
+    <string name="settings_notifications_summary">Biluíʼ ca notificación ne bicabi nagueendaca para SMS nacubi .</string>
+    <string name="settings_notification_channel">Configuración de notificación stiʼ sistema</string>
+    <string name="settings_notification_channel_summary">Sonido, vibración ne Cadi guchiiñaluʼ .</string>
+    <string name="settings_section_default_sim">SIM ni nuu ante</string>
+    <string name="settings_default_sim_system">Sistema ni maʼ guca</string>
+    <string name="settings_section_widgets">Pantalla principal</string>
+    <string name="settings_add_widget_title">Bicaa widget</string>
+    <string name="settings_add_widget_summary">Ca diidxaʼ ni maʼ xadxí de caníʼneluʼ binni lu pantalla principal .</string>
+    <string name="settings_section_about">De</string>
+    <string name="settings_version">Versión %1$s</string>
+    <string name="settings_about_privacy">Lu dispositivo riʼ si nga ruundacabe ne rápacabe ca mensaje ca. Aplicación riʼ qué ruseendaʼ gastiʼ lu red.</string>
+
+    <string name="notification_action_reply">Guendaricabi</string>
+    <string name="notification_action_mark_read">Marca casi biindaʼ .</string>
+    <string name="notification_reply_label">Diidxa</string>
+    <string name="notification_you">Lii</string>
+
+    <string name="widget_title">Ca mensaje</string>
+    <string name="widget_empty">Cadi candaa diʼ para guiree mensaje</string>
+    <string name="widget_no_permission">Qué zanda diʼ guicaa binni mensaje .</string>
+    <string name="widget_no_permission_hint">Bixheleʼ aplicación ca ne bidii lugar chuʼ binni .</string>
+    <string name="widget_description">Ca diidxaʼ ni maʼ xadxí de caníʼneluʼ binni lu pantalla principal .</string>
+    <string name="shortcut_new_message">Mensaje nacubi</string>
+    <string name="shortcut_archive">Runi archivar</string>
+    <string name="shortcut_chat_long">Bizeeteʼ né %1$s</string>
+</resources>

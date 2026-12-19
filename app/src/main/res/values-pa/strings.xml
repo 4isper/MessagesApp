@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">ਸੁਨੇਹੇ</string>
+
+    <string name="search_label">ਖੋਜ</string>
+    <string name="action_clear_search">ਖੋਜ ਸਾਫ਼ ਕਰੋ</string>
+    <string name="action_close_search">ਖੋਜ ਬੰਦ ਕਰੋ</string>
+    <string name="action_more">ਹੋਰ ਕਾਰਵਾਈਆਂ</string>
+    <string name="a11y_expanded">ਵਿਸਤਾਰ ਕੀਤਾ</string>
+    <string name="a11y_collapsed">ਸਮੇਟਿਆ</string>
+    <string name="a11y_loading_messages">ਸੁਨੇਹੇ ਲੋਡ ਕੀਤੇ ਜਾ ਰਹੇ ਹਨ</string>
+    <string name="conversations_empty_title">ਹਾਲੇ ਕੋਈ ਸੁਨੇਹਾ ਨਹੀਂ</string>
+    <string name="conversations_empty_subtitle">ਆਉਣ ਵਾਲੇ SMS ਇੱਥੇ ਦਿਖਾਈ ਦੇਣਗੇ</string>
+    <string name="conversations_search_empty">“%1$s” ਲਈ ਕੁਝ ਨਹੀਂ ਮਿਲਿਆ</string>
+    <string name="conversations_load_error">ਸੁਨੇਹੇ ਲੋਡ ਨਹੀਂ ਕੀਤੇ ਜਾ ਸਕੇ</string>
+    <string name="conversation_unknown">ਅਗਿਆਤ ਨੰਬਰ</string>
+    <string name="conversation_unread_a11y">ਨਾ ਪੜ੍ਹਿਆ: %1$d</string>
+    <string name="conversation_select_prompt">ਇੱਕ ਗੱਲਬਾਤ ਚੁਣੋ</string>
+    <string name="retry">ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ</string>
+
+    <string name="permission_rationale">ਸੁਨੇਹੇ ਪੜ੍ਹਨ ਅਤੇ ਭੇਜਣ ਲਈ, SMS, ਸੰਪਰਕਾਂ, ਫ਼ੋਨ ਅਤੇ ਸੂਚਨਾਵਾਂ ਤੱਕ ਪਹੁੰਚ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ</string>
+    <string name="permission_allow">ਇਜਾਜ਼ਤ ਦਿਓ</string>
+    <string name="permission_open_settings">ਸੈਟਿੰਗਾਂ ਖੋਲ੍ਹੋ</string>
+
+    <string name="default_sms_banner_title">ਡਿਫੌਲਟ SMS ਐਪ ਨਹੀਂ ਹੈ</string>
+    <string name="default_sms_banner_action">ਪੂਰਵ-ਨਿਰਧਾਰਤ ਵਜੋਂ ਸੈੱਟ ਕਰੋ</string>
+
+    <string name="chat_back">ਪਿੱਛੇ</string>
+    <string name="chat_empty">ਹਾਲੇ ਕੋਈ ਸੁਨੇਹਾ ਨਹੀਂ</string>
+    <string name="chat_new_hint">ਪਹਿਲਾ ਸੁਨੇਹਾ ਲਿਖੋ</string>
+    <string name="chat_input_placeholder">ਸੁਨੇਹਾ</string>
+    <string name="chat_send">ਭੇਜੋ</string>
+    <string name="chat_mms_placeholder">ਮੀਡੀਆ ਸੁਨੇਹਾ (MMS)</string>
+    <string name="chat_status_sending">ਭੇਜ ਰਿਹਾ ਹੈ</string>
+    <string name="chat_status_sent">ਭੇਜਿਆ</string>
+    <string name="chat_status_delivered">ਡਿਲੀਵਰ ਕੀਤਾ ਗਿਆ</string>
+    <string name="chat_status_not_delivered">ਡਿਲੀਵਰ ਨਹੀਂ ਕੀਤਾ ਗਿਆ</string>
+    <string name="chat_status_failed">ਨਹੀਂ ਭੇਜਿਆ</string>
+    <string name="chat_sim_choose_title">ਤੋਂ ਭੇਜੋ</string>
+    <string name="chat_sim_default">ਪੂਰਵ-ਨਿਰਧਾਰਤ ਸਿਮ</string>
+    <string name="chat_sim_default_with">ਪੂਰਵ-ਨਿਰਧਾਰਤ ਸਿਮ (%1$s)</string>
+    <string name="chat_sim_fallback">ਸਿਮ %1$d</string>
+    <string name="chat_send_failed_not_default">ਭੇਜਣ ਲਈ Messages ਨੂੰ ਪੂਰਵ-ਨਿਰਧਾਰਤ SMS ਐਪ ਬਣਾਓ</string>
+    <string name="chat_send_failed_permission">ਸੁਨੇਹੇ ਭੇਜਣ ਲਈ SMS ਪਹੁੰਚ ਦੀ ਆਗਿਆ ਦਿਓ</string>
+    <string name="chat_send_failed_generic">ਸੁਨੇਹਾ ਨਹੀਂ ਭੇਜਿਆ ਜਾ ਸਕਿਆ</string>
+    <string name="chat_load_error">ਸੁਨੇਹੇ ਲੋਡ ਨਹੀਂ ਕੀਤੇ ਜਾ ਸਕੇ</string>
+
+    <string name="new_message_title">ਨਵਾਂ ਸੁਨੇਹਾ</string>
+    <string name="new_message_phone_label">ਫੋਨ ਨੰਬਰ</string>
+    <string name="new_message_start">ਲਿਖੋ</string>
+    <string name="cancel">ਰੱਦ ਕਰੋ</string>
+
+    <string name="notification_channel_messages">ਸੁਨੇਹੇ</string>
+    <string name="notification_channel_description">ਆਉਣ ਵਾਲੇ ਐਸ.ਐਮ.ਐਸ</string>
+
+    <string name="date_today">ਅੱਜ</string>
+    <string name="date_yesterday">ਕੱਲ੍ਹ</string>
+
+    <string name="delete">ਮਿਟਾਓ</string>
+    <string name="chat_message_menu_copy">ਕਾਪੀ ਕਰੋ</string>
+    <string name="chat_message_menu_delete">ਮਿਟਾਓ</string>
+    <string name="chat_delete_message_title">ਕੀ ਸੁਨੇਹਾ ਮਿਟਾਉਣਾ ਹੈ?</string>
+    <string name="chat_delete_message_text">ਸੁਨੇਹਾ ਪੱਕੇ ਤੌਰ \'ਤੇ ਮਿਟਾ ਦਿੱਤਾ ਜਾਵੇਗਾ।</string>
+    <string name="chat_delete_failed">ਸੁਨੇਹਾ ਮਿਟਾਇਆ ਨਹੀਂ ਜਾ ਸਕਿਆ</string>
+    <string name="chat_copied">ਕਾਪੀ ਕੀਤਾ</string>
+    <string name="chat_retry_action">ਭੇਜਣ ਦੀ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ</string>
+    <string name="chat_action_call">ਕਾਲ ਕਰੋ</string>
+    <string name="chat_action_contact">ਸੰਪਰਕ ਖੋਲ੍ਹੋ</string>
+    <string name="chat_action_add_contact">ਸੰਪਰਕਾਂ ਵਿੱਚ ਸ਼ਾਮਲ ਕਰੋ</string>
+
+    <string name="conversations_menu_delete">ਗੱਲਬਾਤ ਮਿਟਾਓ</string>
+    <string name="conversations_delete_title">ਕੀ ਗੱਲਬਾਤ ਨੂੰ ਮਿਟਾਉਣਾ ਹੈ?</string>
+    <string name="conversations_delete_text">%1$s ਵਾਲੇ ਸਾਰੇ ਸੁਨੇਹੇ ਪੱਕੇ ਤੌਰ \'ਤੇ ਮਿਟਾ ਦਿੱਤੇ ਜਾਣਗੇ।</string>
+    <string name="conversations_deleted">ਗੱਲਬਾਤ ਮਿਟਾਈ ਗਈ</string>
+    <string name="conversations_delete_failed">ਗੱਲਬਾਤ ਨੂੰ ਮਿਟਾਇਆ ਨਹੀਂ ਜਾ ਸਕਿਆ</string>
+    <string name="conversations_action_settings">ਸੈਟਿੰਗਾਂ</string>
+    <string name="conversations_menu_archive">ਪੁਰਾਲੇਖ</string>
+    <string name="conversations_menu_unarchive">ਅਣ-ਆਰਕਾਈਵ</string>
+    <string name="conversations_menu_block">ਬਲਾਕ ਨੰਬਰ</string>
+    <string name="conversations_block_title">ਬਲਾਕ ਨੰਬਰ?</string>
+    <string name="conversations_block_text">%1$s ਤੋਂ ਸੁਨੇਹੇ ਲੁਕਾਏ ਜਾਣਗੇ ਅਤੇ ਤੁਹਾਨੂੰ ਸੂਚਨਾਵਾਂ ਪ੍ਰਾਪਤ ਨਹੀਂ ਹੋਣਗੀਆਂ।</string>
+    <string name="conversations_block_confirm">ਬਲਾਕ</string>
+    <string name="conversations_archived">ਗੱਲਬਾਤ ਆਰਕਾਈਵ ਕੀਤੀ ਗਈ</string>
+    <string name="conversations_blocked">ਨੰਬਰ ਬਲੌਕ ਕੀਤਾ ਗਿਆ</string>
+
+    <string name="archive_title">ਪੁਰਾਲੇਖ</string>
+    <string name="archive_empty_title">ਪੁਰਾਲੇਖ ਖਾਲੀ ਹੈ</string>
+    <string name="archive_empty_subtitle">ਤੁਹਾਡੇ ਵੱਲੋਂ ਆਰਕਾਈਵ ਕੀਤੀਆਂ ਗੱਲਾਂਬਾਤਾਂ ਇੱਥੇ ਦਿਖਾਈ ਦੇਣਗੀਆਂ</string>
+    <string name="archive_load_error">ਆਰਕਾਈਵ ਨੂੰ ਲੋਡ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ</string>
+
+    <string name="blocked_title">ਬਲੌਕ ਕੀਤੇ ਨੰਬਰ</string>
+    <string name="blocked_empty_title">ਕੋਈ ਬਲੌਕ ਕੀਤੇ ਨੰਬਰ ਨਹੀਂ ਹਨ</string>
+    <string name="blocked_empty_subtitle">ਬਲੌਕ ਕੀਤੇ ਨੰਬਰਾਂ ਤੋਂ ਸੁਨੇਹੇ ਲੁਕੇ ਹੋਏ ਹਨ ਅਤੇ ਤੁਹਾਨੂੰ ਸੂਚਿਤ ਨਹੀਂ ਕਰਦੇ ਹਨ</string>
+    <string name="blocked_unblock">ਅਨਬਲੌਕ ਕਰੋ</string>
+    <string name="blocked_load_error">ਬਲੌਕ ਕੀਤੇ ਨੰਬਰਾਂ ਨੂੰ ਲੋਡ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ</string>
+
+    <string name="settings_title">ਸੈਟਿੰਗਾਂ</string>
+    <string name="settings_section_appearance">ਦਿੱਖ</string>
+    <string name="settings_theme_title">ਥੀਮ</string>
+    <string name="settings_theme_system">ਸਿਸਟਮ</string>
+    <string name="settings_theme_light">ਚਾਨਣ</string>
+    <string name="settings_theme_dark">ਹਨੇਰਾ</string>
+    <string name="settings_dynamic_color_title">ਗਤੀਸ਼ੀਲ ਰੰਗ</string>
+    <string name="settings_dynamic_color_summary">Android 12 ਅਤੇ ਨਵੇਂ \'ਤੇ ਵਾਲਪੇਪਰ ਰੰਗਾਂ ਦੀ ਵਰਤੋਂ ਕਰੋ</string>
+    <string name="settings_language">ਭਾਸ਼ਾ</string>
+    <string name="settings_language_system">ਸਿਸਟਮ ਭਾਸ਼ਾ</string>
+    <string name="language_search_empty">“%1$s” ਲਈ ਕੋਈ ਭਾਸ਼ਾ ਨਹੀਂ ਮਿਲੀ</string>
+    <string name="settings_section_notifications">ਸੂਚਨਾਵਾਂ</string>
+    <string name="settings_notifications_title">ਆਉਣ ਵਾਲੇ ਸੰਦੇਸ਼ ਸੂਚਨਾਵਾਂ</string>
+    <string name="settings_notifications_summary">ਨਵੇਂ SMS ਲਈ ਸੂਚਨਾਵਾਂ ਅਤੇ ਤੁਰੰਤ ਜਵਾਬ ਦਿਖਾਓ</string>
+    <string name="settings_notification_channel">ਸਿਸਟਮ ਸੂਚਨਾ ਸੈਟਿੰਗਾਂ</string>
+    <string name="settings_notification_channel_summary">ਧੁਨੀ, ਵਾਈਬ੍ਰੇਸ਼ਨ ਅਤੇ ਪਰੇਸ਼ਾਨ ਨਾ ਕਰੋ</string>
+    <string name="settings_section_default_sim">ਪੂਰਵ-ਨਿਰਧਾਰਤ ਸਿਮ</string>
+    <string name="settings_default_sim_system">ਸਿਸਟਮ ਪੂਰਵ-ਨਿਰਧਾਰਤ</string>
+    <string name="settings_section_widgets">ਹੋਮ ਸਕ੍ਰੀਨ</string>
+    <string name="settings_add_widget_title">ਵਿਜੇਟ ਸ਼ਾਮਲ ਕਰੋ</string>
+    <string name="settings_add_widget_summary">ਹੋਮ ਸਕ੍ਰੀਨ \'ਤੇ ਹਾਲੀਆ ਗੱਲਬਾਤ</string>
+    <string name="settings_section_about">ਬਾਰੇ</string>
+    <string name="settings_version">ਸੰਸਕਰਣ %1$s</string>
+    <string name="settings_about_privacy">ਸੁਨੇਹੇ ਸਿਰਫ਼ ਇਸ ਡੀਵਾਈਸ \'ਤੇ ਪੜ੍ਹੇ ਅਤੇ ਸਟੋਰ ਕੀਤੇ ਜਾਂਦੇ ਹਨ। ਐਪ ਨੈੱਟਵਰਕ ਨੂੰ ਕੁਝ ਨਹੀਂ ਭੇਜਦਾ।</string>
+
+    <string name="notification_action_reply">ਜਵਾਬ</string>
+    <string name="notification_action_mark_read">ਪੜ੍ਹੇ ਵਜੋਂ ਨਿਸ਼ਾਨਦੇਹੀ ਕਰੋ</string>
+    <string name="notification_reply_label">ਸੁਨੇਹਾ</string>
+    <string name="notification_you">ਤੁਹਾਨੂੰ</string>
+
+    <string name="widget_title">ਸੁਨੇਹੇ</string>
+    <string name="widget_empty">ਹਾਲੇ ਕੋਈ ਸੁਨੇਹਾ ਨਹੀਂ</string>
+    <string name="widget_no_permission">ਸੁਨੇਹਿਆਂ ਤੱਕ ਕੋਈ ਪਹੁੰਚ ਨਹੀਂ</string>
+    <string name="widget_no_permission_hint">ਐਪ ਖੋਲ੍ਹੋ ਅਤੇ ਪਹੁੰਚ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ</string>
+    <string name="widget_description">ਹੋਮ ਸਕ੍ਰੀਨ \'ਤੇ ਹਾਲੀਆ ਗੱਲਬਾਤ</string>
+    <string name="shortcut_new_message">ਨਵਾਂ ਸੁਨੇਹਾ</string>
+    <string name="shortcut_archive">ਪੁਰਾਲੇਖ</string>
+    <string name="shortcut_chat_long">%1$s ਨਾਲ ਚੈਟ ਕਰੋ</string>
+</resources>

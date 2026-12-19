@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Amashiwi</string>
+
+    <string name="search_label">Fwaya fwaya</string>
+    <string name="action_clear_search">Fumyapo ukufwaya</string>
+    <string name="action_close_search">Isaleni ukufwaya</string>
+    <string name="action_more">Ificitwa nafimbi</string>
+    <string name="a11y_expanded">Ukusansalikwa</string>
+    <string name="a11y_collapsed">Ukuwa</string>
+    <string name="a11y_loading_messages">Ukubika amashiwi</string>
+    <string name="conversations_empty_title">Tapali imbila</string>
+    <string name="conversations_empty_subtitle">SMS ileisa ikamoneka apa</string>
+    <string name="conversations_search_empty">Tapali icasangwa ica \"%1$s\"</string>
+    <string name="conversations_load_error">Teti twakwanishe ukubika amashiwi</string>
+    <string name="conversation_unknown">Inamba iyishiishibikwe</string>
+    <string name="conversation_unread_a11y">Tacibelenga: %1$d</string>
+    <string name="conversation_select_prompt">Saleni ukulanshanya</string>
+    <string name="retry">Esheni nakabili</string>
+
+    <string name="permission_rationale">Pa kubelenga no kutuma amashiwi, suminisheni ukufika ku SMS, amashiwi, foni ne fishibisho</string>
+    <string name="permission_allow">Ukusuminisha</string>
+    <string name="permission_open_settings">Isuleni imitantikile</string>
+
+    <string name="default_sms_banner_title">Te app iya SMS iyabako</string>
+    <string name="default_sms_banner_action">Bikeni ngefyo ciba</string>
+
+    <string name="chat_back">Kunuma</string>
+    <string name="chat_empty">Tapali imbila</string>
+    <string name="chat_new_hint">Lembeni imbila iya kubalilapo</string>
+    <string name="chat_input_placeholder">Imbila</string>
+    <string name="chat_send">Tuma</string>
+    <string name="chat_mms_placeholder">Imbila ya milabasa (MMS)</string>
+    <string name="chat_status_sending">Ukutuma</string>
+    <string name="chat_status_sent">Tuma</string>
+    <string name="chat_status_delivered">Ukutwala</string>
+    <string name="chat_status_not_delivered">Tacipeelwe</string>
+    <string name="chat_status_failed">Tacituminwe</string>
+    <string name="chat_sim_choose_title">Tuma ukufuma</string>
+    <string name="chat_sim_default">SIM iyabako</string>
+    <string name="chat_sim_default_with">SIM iyabako (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Panga Amashiwi ukuba app ya SMS iya kutuma</string>
+    <string name="chat_send_failed_permission">Suminisheni SMS ukutuma amashiwi</string>
+    <string name="chat_send_failed_generic">Teti tume imbila</string>
+    <string name="chat_load_error">Teti twakwanishe ukubika amashiwi</string>
+
+    <string name="new_message_title">Imbila iipya</string>
+    <string name="new_message_phone_label">Nambala ya lamya</string>
+    <string name="new_message_start">Leemba</string>
+    <string name="cancel">Ukuleesha</string>
+
+    <string name="notification_channel_messages">Amashiwi</string>
+    <string name="notification_channel_description">SMS ileisa</string>
+
+    <string name="date_today">Ilelo</string>
+    <string name="date_yesterday">Mailo</string>
+
+    <string name="delete">Ukufuta</string>
+    <string name="chat_message_menu_copy">Kopa</string>
+    <string name="chat_message_menu_delete">Ukufuta</string>
+    <string name="chat_delete_message_title">Fuuta imbila?</string>
+    <string name="chat_delete_message_text">Imbila ikafuutwa umuyayaya.</string>
+    <string name="chat_delete_failed">Teti cifuute imbila</string>
+    <string name="chat_copied">Icakopwa</string>
+    <string name="chat_retry_action">Esheni ukutuma nakabili</string>
+    <string name="chat_action_call">Tuma</string>
+    <string name="chat_action_contact">Isuleni ukulanshanya</string>
+    <string name="chat_action_add_contact">Lundako ku bakonshi</string>
+
+    <string name="conversations_menu_delete">Fuuta ukulanshanya</string>
+    <string name="conversations_delete_title">Bushe kuti mwafuuta ukulanshanya?</string>
+    <string name="conversations_delete_text">Amashiwi yonse ayakwata %1$s yakafuutwa umuyayaya.</string>
+    <string name="conversations_deleted">Ukulanshanya kwafuutwa</string>
+    <string name="conversations_delete_failed">Teti cifuute ukulanshanya</string>
+    <string name="conversations_action_settings">Imitantikile</string>
+    <string name="conversations_menu_archive">Umakusungila</string>
+    <string name="conversations_menu_unarchive">Ukufumya ifyakusungilamo</string>
+    <string name="conversations_menu_block">Namba ya buloko</string>
+    <string name="conversations_block_title">Nambala ya buloko?</string>
+    <string name="conversations_block_text">Amashiwi ukufuma kuli %1$s yakafiswa kabili tamwakapokele ifishibisho.</string>
+    <string name="conversations_block_confirm">Ukulesha</string>
+    <string name="conversations_archived">Ukulanshanya kwasungwa</string>
+    <string name="conversations_blocked">Inamba iyacingililwa</string>
+
+    <string name="archive_title">Umakusungila</string>
+    <string name="archive_empty_title">Ifibikilo fyakale tafilimo nangu cimo</string>
+    <string name="archive_empty_subtitle">Amalyashi ayo mwasunga yakamoneka apa</string>
+    <string name="archive_load_error">Teti cikonkepo ukubika ifyakusungilamo</string>
+
+    <string name="blocked_title">Amanamba ayashingulwikwa</string>
+    <string name="blocked_empty_title">Tapali amanambala ayashingulwikwa</string>
+    <string name="blocked_empty_subtitle">Amashiwi ukufuma ku manambala ayashingulwikwa yalifiswa elyo tayakwishibisha</string>
+    <string name="blocked_unblock">Ukufungulula</string>
+    <string name="blocked_load_error">Teti fibikwe amanamba ayashingulwikwe</string>
+
+    <string name="settings_title">Imitantikile</string>
+    <string name="settings_section_appearance">Imimonekele</string>
+    <string name="settings_theme_title">Umutwe</string>
+    <string name="settings_theme_system">Imibombele</string>
+    <string name="settings_theme_light">Ulubuuto</string>
+    <string name="settings_theme_dark">Icafita</string>
+    <string name="settings_dynamic_color_title">Amalangi ayapusana</string>
+    <string name="settings_dynamic_color_summary">Bomfyeni amalangi ya fikope pa Android 12 nafipya</string>
+    <string name="settings_language">Ululimi</string>
+    <string name="settings_language_system">Ululimi lwa mibombele</string>
+    <string name="language_search_empty">Tapali ifitundu ifyasangwa ifya “%1$s”</string>
+    <string name="settings_section_notifications">Ifishibisho</string>
+    <string name="settings_notifications_title">Ifishibisho fya mashiwi ayaleisa</string>
+    <string name="settings_notifications_summary">Langisheni ifishibisho no kwasuka bwangu kuli SMS iipya</string>
+    <string name="settings_notification_channel">Imitantikile ya fishibisho fya mibombele</string>
+    <string name="settings_notification_channel_summary">Iciunda, ukutenta no Mwisakamika</string>
+    <string name="settings_section_default_sim">SIM iyabako</string>
+    <string name="settings_default_sim_system">Imibombele iyabako</string>
+    <string name="settings_section_widgets">Icikope ca pa ng\'anda</string>
+    <string name="settings_add_widget_title">Lundako ifibombelo</string>
+    <string name="settings_add_widget_summary">Imilandile ya nombaline pa cintubwingi</string>
+    <string name="settings_section_about">Pali</string>
+    <string name="settings_version">Umusango %1$s</string>
+    <string name="settings_about_privacy">Amashiwi yabelengwa no kusungwa fye pali ici cipe. Ici citabo tacituma nangu cimo ku cifulo ca kulanshanyapo.</string>
+
+    <string name="notification_action_reply">Umubwekesha</string>
+    <string name="notification_action_mark_read">Shinikeni nga fintu mwabelenga</string>
+    <string name="notification_reply_label">Imbila</string>
+    <string name="notification_you">Iwe</string>
+
+    <string name="widget_title">Amashiwi</string>
+    <string name="widget_empty">Tapali imbila</string>
+    <string name="widget_no_permission">Tapali ukufika ku mashiwi</string>
+    <string name="widget_no_permission_hint">Isuleni app no ​​kuleka ukufikako</string>
+    <string name="widget_description">Imilandile ya nombaline pa cintubwingi</string>
+    <string name="shortcut_new_message">Imbila iipya</string>
+    <string name="shortcut_archive">Umakusungila</string>
+    <string name="shortcut_chat_long">Landa na %1$s</string>
+</resources>

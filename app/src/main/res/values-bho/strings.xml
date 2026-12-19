@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">संदेश दिहल जाला</string>
+
+    <string name="search_label">तलाशी</string>
+    <string name="action_clear_search">खोज के साफ कर दिहल जाव</string>
+    <string name="action_close_search">खोज बंद कर दीं</string>
+    <string name="action_more">अउरी कार्रवाई कइल जाव</string>
+    <string name="a11y_expanded">विस्तार कइल गइल</string>
+    <string name="a11y_collapsed">ढह गइल</string>
+    <string name="a11y_loading_messages">संदेश लोड हो रहल बा</string>
+    <string name="conversations_empty_title">अबहीं ले कवनो संदेश नइखे आइल</string>
+    <string name="conversations_empty_subtitle">इहाँ आवे वाला एसएमएस देखाई दिही</string>
+    <string name="conversations_search_empty">“%1$s” खातिर कुछ ना मिलल।</string>
+    <string name="conversations_load_error">संदेश लोड ना हो पावल</string>
+    <string name="conversation_unknown">अज्ञात नंबर के बा</string>
+    <string name="conversation_unread_a11y">बिना पढ़ल गइल: %1$d</string>
+    <string name="conversation_select_prompt">कवनो बातचीत के चयन करीं</string>
+    <string name="retry">दोबारा कोशिश करीं</string>
+
+    <string name="permission_rationale">संदेश पढ़े आ भेजे खातिर एसएमएस, संपर्क, फोन आ सूचना तक पहुँच के अनुमति दीं</string>
+    <string name="permission_allow">आग्या दिहीं</string>
+    <string name="permission_open_settings">सेटिंग खोलीं</string>
+
+    <string name="default_sms_banner_title">डिफ़ॉल्ट एसएमएस ऐप ना ह</string>
+    <string name="default_sms_banner_action">डिफ़ॉल्ट के रूप में सेट कइल गइल बा</string>
+
+    <string name="chat_back">पीछे</string>
+    <string name="chat_empty">अबहीं ले कवनो संदेश नइखे आइल</string>
+    <string name="chat_new_hint">पहिला संदेश लिखीं</string>
+    <string name="chat_input_placeholder">सनेस</string>
+    <string name="chat_send">भेजीं</string>
+    <string name="chat_mms_placeholder">मीडिया संदेश (एमएमएस) के बा।</string>
+    <string name="chat_status_sending">भेजत बानी</string>
+    <string name="chat_status_sent">भैजल गईल</string>
+    <string name="chat_status_delivered">पहुंची देहनी</string>
+    <string name="chat_status_not_delivered">डिलीवरी ना भइल</string>
+    <string name="chat_status_failed">ना भेजल गइल</string>
+    <string name="chat_sim_choose_title">से भेजल जाला</string>
+    <string name="chat_sim_default">डिफ़ॉल्ट सिम के बा</string>
+    <string name="chat_sim_default_with">डिफ़ॉल्ट सिम (%1$s) के बा।</string>
+    <string name="chat_sim_fallback">सिम %1$d के बा</string>
+    <string name="chat_send_failed_not_default">संदेश भेजे खातिर डिफ़ॉल्ट एसएमएस ऐप बनाईं</string>
+    <string name="chat_send_failed_permission">संदेश भेजे खातिर एसएमएस के पहुँच के अनुमति दीं</string>
+    <string name="chat_send_failed_generic">संदेश ना भेज पवनी</string>
+    <string name="chat_load_error">संदेश लोड ना हो पावल</string>
+
+    <string name="new_message_title">नया संदेश बा</string>
+    <string name="new_message_phone_label">फोन नंबर के बा</string>
+    <string name="new_message_start">लिखीं</string>
+    <string name="cancel">मना कइ दीं</string>
+
+    <string name="notification_channel_messages">संदेश दिहल जाला</string>
+    <string name="notification_channel_description">आवे वाला एसएमएस</string>
+
+    <string name="date_today">आजु</string>
+    <string name="date_yesterday">काल्हु के भइल</string>
+
+    <string name="delete">हटाईं</string>
+    <string name="chat_message_menu_copy">कॉपी कइल जा सकेला</string>
+    <string name="chat_message_menu_delete">हटाईं</string>
+    <string name="chat_delete_message_title">संदेश हटावे के बा?</string>
+    <string name="chat_delete_message_text">संदेश स्थायी रूप से हटा दिहल जाई।</string>
+    <string name="chat_delete_failed">संदेश के हटावल ना जा सकल</string>
+    <string name="chat_copied">नकल कइल गइल बा</string>
+    <string name="chat_retry_action">भेजला के दोबारा कोशिश करीं</string>
+    <string name="chat_action_call">पुकारल</string>
+    <string name="chat_action_contact">खुला संपर्क के बा</string>
+    <string name="chat_action_add_contact">संपर्क में जोड़ल जाव</string>
+
+    <string name="conversations_menu_delete">बातचीत के हटा दिहल जाव</string>
+    <string name="conversations_delete_title">बातचीत के हटा दिहल जाव?</string>
+    <string name="conversations_delete_text">%1$s वाला सभ संदेश हमेशा खातिर हटा दिहल जाई।</string>
+    <string name="conversations_deleted">बातचीत मेटा दिहल गइल</string>
+    <string name="conversations_delete_failed">बातचीत के हटावल ना जा सकल</string>
+    <string name="conversations_action_settings">सेटिंग्स के बारे में बतावल गइल बा</string>
+    <string name="conversations_menu_archive">संग्रह</string>
+    <string name="conversations_menu_unarchive">अनआर्काइव कइल जाला</string>
+    <string name="conversations_menu_block">ब्लॉक नंबर के बा</string>
+    <string name="conversations_block_title">ब्लॉक नंबर के बा?</string>
+    <string name="conversations_block_text">%1$s से संदेश छिपल रही आ रउआँ के सूचना ना मिली।</string>
+    <string name="conversations_block_confirm">खंड</string>
+    <string name="conversations_archived">बातचीत संग्रहीत कइल गइल</string>
+    <string name="conversations_blocked">नंबर ब्लॉक हो गइल</string>
+
+    <string name="archive_title">संग्रह</string>
+    <string name="archive_empty_title">आर्काइव खाली बा</string>
+    <string name="archive_empty_subtitle">रउरा संग्रहीत बातचीत एहिजा लउकी</string>
+    <string name="archive_load_error">संग्रह लोड ना हो पावल</string>
+
+    <string name="blocked_title">नंबर के ब्लॉक कर दिहल गइल</string>
+    <string name="blocked_empty_title">कवनो अवरुद्ध नंबर ना</string>
+    <string name="blocked_empty_subtitle">ब्लॉक नंबर से आवे वाला मैसेज छिपल रहेला अवुरी आपके सूचना ना देवेला</string>
+    <string name="blocked_unblock">अनब्लॉक कर दिहल जाव</string>
+    <string name="blocked_load_error">अवरुद्ध नंबर लोड ना हो सकल</string>
+
+    <string name="settings_title">सेटिंग्स के बारे में बतावल गइल बा</string>
+    <string name="settings_section_appearance">भेख</string>
+    <string name="settings_theme_title">विषय</string>
+    <string name="settings_theme_system">प्रणाली</string>
+    <string name="settings_theme_light">उजियार</string>
+    <string name="settings_theme_dark">अन्हरिया</string>
+    <string name="settings_dynamic_color_title">गतिशील रंग के बा</string>
+    <string name="settings_dynamic_color_summary">एंड्रॉयड 12 अवुरी ओकरा बाद के वॉलपेपर के रंग के इस्तेमाल करीं</string>
+    <string name="settings_language">भाखा</string>
+    <string name="settings_language_system">सिस्टम भाषा के बारे में बतावल गइल बा</string>
+    <string name="language_search_empty">“%1$s” खातिर कवनो भाषा ना मिलल।</string>
+    <string name="settings_section_notifications">सूचना दिहल गइल बा</string>
+    <string name="settings_notifications_title">आवे वाला संदेश के सूचना</string>
+    <string name="settings_notifications_summary">नया एसएमएस खातिर सूचना आ त्वरित जवाब देखाईं</string>
+    <string name="settings_notification_channel">सिस्टम के सूचना सेटिंग्स के बारे में बतावल गइल बा</string>
+    <string name="settings_notification_channel_summary">आवाज, कंपन आ परेशान मत करीं</string>
+    <string name="settings_section_default_sim">डिफ़ॉल्ट सिम के बा</string>
+    <string name="settings_default_sim_system">सिस्टम डिफ़ॉल्ट रूप से बा</string>
+    <string name="settings_section_widgets">होम स्क्रीन पर दिहल गइल बा</string>
+    <string name="settings_add_widget_title">विजेट जोड़ल जाला</string>
+    <string name="settings_add_widget_summary">होम स्क्रीन पर हाल के बातचीत</string>
+    <string name="settings_section_about">बारे में</string>
+    <string name="settings_version">संस्करण %1$s बा</string>
+    <string name="settings_about_privacy">संदेश खाली एह डिवाइस पर पढ़ल आ संग्रहीत कइल जाला। ए ऐप नेटवर्क में कुछूओ ना भेजेला।</string>
+
+    <string name="notification_action_reply">जबाब</string>
+    <string name="notification_action_mark_read">जइसन पढ़ल गइल बा ओइसने निशान लगाईं</string>
+    <string name="notification_reply_label">सनेस</string>
+    <string name="notification_you">रऊवाॅं</string>
+
+    <string name="widget_title">संदेश दिहल जाला</string>
+    <string name="widget_empty">अबहीं ले कवनो संदेश नइखे आइल</string>
+    <string name="widget_no_permission">संदेशन तक पहुँच ना होखे</string>
+    <string name="widget_no_permission_hint">ऐप खोलीं आ एक्सेस के अनुमति दीं</string>
+    <string name="widget_description">होम स्क्रीन पर हाल के बातचीत</string>
+    <string name="shortcut_new_message">नया संदेश बा</string>
+    <string name="shortcut_archive">संग्रह</string>
+    <string name="shortcut_chat_long">%1$s के साथ चैट करीं</string>
+</resources>

@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Ngaahi pōpoaki</string>
+
+    <string name="search_label">Kumi</string>
+    <string name="action_clear_search">Fakamaʻa ʻa e fekumi</string>
+    <string name="action_close_search">Tāpuni ʻa e fekumi</string>
+    <string name="action_more">Ngaahi ngaue lahi ange</string>
+    <string name="a11y_expanded">Fakalahi</string>
+    <string name="a11y_collapsed">Holo</string>
+    <string name="a11y_loading_messages">Uta \'o e ngaahi fekau</string>
+    <string name="conversations_empty_title">\'Oku te\'eki ke \'iai ha fekau</string>
+    <string name="conversations_empty_subtitle">\'E \'asi heni \'a e SMS \'oku hu mai .</string>
+    <string name="conversations_search_empty">\'Oku \'ikai ke ma\'u ha me\'a ki he “%1$s”</string>
+    <string name="conversations_load_error">Na\'e \'ikai lava ke uta \'a e ngaahi fekau</string>
+    <string name="conversation_unknown">Fika ta\'e\'iloa</string>
+    <string name="conversation_unread_a11y">Te\'eki ke lau: %1$d</string>
+    <string name="conversation_select_prompt">Fili ha fetalanoaʻaki .</string>
+    <string name="retry">Toe feinga</string>
+
+    <string name="permission_rationale">Ke lau mo \'ave \'a e ngaahi fekau, faka\'ata \'a e hū ki he SMS, fetu\'utaki, telefoni mo e ngaahi fakatokanga .</string>
+    <string name="permission_allow">Fakangofua</string>
+    <string name="permission_open_settings">Fakaava e ngaahi setingi</string>
+
+    <string name="default_sms_banner_title">\'Ikai ko e polokalama SMS \'oku \'osi \'i ai .</string>
+    <string name="default_sms_banner_action">Seti ko e tu\'unga</string>
+
+    <string name="chat_back">Tu\'a</string>
+    <string name="chat_empty">\'Oku te\'eki ke \'iai ha fekau</string>
+    <string name="chat_new_hint">Tohiʻi ʻa e ʻuluaki pōpoakí .</string>
+    <string name="chat_input_placeholder">Fekau</string>
+    <string name="chat_send">Lī</string>
+    <string name="chat_mms_placeholder">Fekau mītia (MMS)</string>
+    <string name="chat_status_sending">Ko hono fekau\'i atu</string>
+    <string name="chat_status_sent">ʻave</string>
+    <string name="chat_status_delivered">Osi \'ave</string>
+    <string name="chat_status_not_delivered">\'Oku te\'eki ke \'ave</string>
+    <string name="chat_status_failed">Te\'eki \'ave</string>
+    <string name="chat_sim_choose_title">Fakahoko atu mei he</string>
+    <string name="chat_sim_default">SIM tu\'uma\'u</string>
+    <string name="chat_sim_default_with">SIM tu\'uma\'u (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Ngaohi \'a e ngaahi fekau ko e default SMS app ke \'ave .</string>
+    <string name="chat_send_failed_permission">Faka\'ata \'a e SMS ke \'ave \'a e ngaahi fekau</string>
+    <string name="chat_send_failed_generic">Na\'e \'ikai lava ke \'ave \'a e fekau</string>
+    <string name="chat_load_error">Na\'e \'ikai lava ke uta \'a e ngaahi fekau</string>
+
+    <string name="new_message_title">Fekau fo\'ou</string>
+    <string name="new_message_phone_label">Fika telefoni</string>
+    <string name="new_message_start">Tohi</string>
+    <string name="cancel">Kaniseli</string>
+
+    <string name="notification_channel_messages">Ngaahi pōpoaki</string>
+    <string name="notification_channel_description">SMS \'oku hu mai</string>
+
+    <string name="date_today">Ahó ni</string>
+    <string name="date_yesterday">Aneafi</string>
+
+    <string name="delete">Tamate\'i</string>
+    <string name="chat_message_menu_copy">Kopi</string>
+    <string name="chat_message_menu_delete">Tamate\'i</string>
+    <string name="chat_delete_message_title">Tamateʻi ʻa e pōpoakí?</string>
+    <string name="chat_delete_message_text">ʻE tamateʻi tuʻuloa ʻa e pōpoakí.</string>
+    <string name="chat_delete_failed">Na\'e \'ikai lava ke tamate\'i \'a e fekau</string>
+    <string name="chat_copied">Kuo hiki tatau</string>
+    <string name="chat_retry_action">Toe feinga ke \'ave</string>
+    <string name="chat_action_call">Telefoni</string>
+    <string name="chat_action_contact">Fakaava fetu\'utaki</string>
+    <string name="chat_action_add_contact">Tānaki atu ki he ngaahi fetuʻutakí</string>
+
+    <string name="conversations_menu_delete">Tamateʻi ʻa e fetalanoaʻaki</string>
+    <string name="conversations_delete_title">Tamateʻi ʻa e fetalanoaʻakí?</string>
+    <string name="conversations_delete_text">Ko e ngaahi fekau kotoa pe \'oku \'i ai \'a e %1$s \'e tamate\'i tu\'uloa ia.</string>
+    <string name="conversations_deleted">Kuo tamateʻi ʻa e fetalanoaʻakí</string>
+    <string name="conversations_delete_failed">Na\'e \'ikai lava ke tamate\'i \'a e talanoa</string>
+    <string name="conversations_action_settings">Ngaahi fokotuʻutuʻu</string>
+    <string name="conversations_menu_archive">Feitu\'u tauhi lēkooti fakahisitolia</string>
+    <string name="conversations_menu_unarchive">Taʻefakaʻākeivi</string>
+    <string name="conversations_menu_block">Fika poloka 1.1.</string>
+    <string name="conversations_block_title">Fika poloka?</string>
+    <string name="conversations_block_text">\'E fufuu\'i \'a e ngaahi fekau mei he %1$s pea \'e \'ikai te ke ma\'u ha ngaahi fakatokanga.</string>
+    <string name="conversations_block_confirm">Poloka</string>
+    <string name="conversations_archived">Kuo tauhi ʻa e fetalanoaʻakí</string>
+    <string name="conversations_blocked">Fika kuo poloka</string>
+
+    <string name="archive_title">Feitu\'u tauhi lēkooti fakahisitolia</string>
+    <string name="archive_empty_title">\'Oku \'ikai ha me\'a \'i he \'Akaivi</string>
+    <string name="archive_empty_subtitle">Ko e ngaahi fetalanoa\'aki \'oku ke archive \'e \'asi heni .</string>
+    <string name="archive_load_error">\'Ikai lava ke uta \'a e archive</string>
+
+    <string name="blocked_title">Ngaahi fika kuo poloka</string>
+    <string name="blocked_empty_title">\'Ikai ha ngaahi fika kuo poloka</string>
+    <string name="blocked_empty_subtitle">Ko e ngaahi fekau mei he ngaahi fika kuo poloka \'oku fufuu\'i pea \'ikai ke fakatokanga\'i koe .</string>
+    <string name="blocked_unblock">Fakaava</string>
+    <string name="blocked_load_error">\'Ikai lava ke uta \'a e ngaahi fika kuo poloka</string>
+
+    <string name="settings_title">Ngaahi fokotuʻutuʻu</string>
+    <string name="settings_section_appearance">Fōtunga</string>
+    <string name="settings_theme_title">Lēsoni</string>
+    <string name="settings_theme_system">Fa\'unga</string>
+    <string name="settings_theme_light">Maama</string>
+    <string name="settings_theme_dark">Fakapo\'uli</string>
+    <string name="settings_dynamic_color_title">Ngaahi lanu malohi</string>
+    <string name="settings_dynamic_color_summary">Faka\'aonga\'i \'a e ngaahi lanu \'o e pepa faka\'ata \'i he Android 12 mo e fo\'ou ange .</string>
+    <string name="settings_language">Lea fakafonua</string>
+    <string name="settings_language_system">Lea fakasisitemi</string>
+    <string name="language_search_empty">\'Oku \'ikai ke ma\'u ha ngaahi lea ki he “%1$s”</string>
+    <string name="settings_section_notifications">Ngaahi Fakatokanga</string>
+    <string name="settings_notifications_title">Ngaahi fakatokanga fekau \'oku ha\'u</string>
+    <string name="settings_notifications_summary">Faka\'ali\'ali \'a e ngaahi fakatokanga mo e tali vave ki he SMS fo\'ou</string>
+    <string name="settings_notification_channel">Ngaahi fokotuʻutuʻu fakatokanga ʻo e sisitemí</string>
+    <string name="settings_notification_channel_summary">Le\'o, ngaueue mo e \'Oua \'e Fakahoha\'asi .</string>
+    <string name="settings_section_default_sim">SIM tu\'uma\'u</string>
+    <string name="settings_default_sim_system">Ko e tu\'unga fakalukufua \'o e sisitemi</string>
+    <string name="settings_section_widgets">Screen \'api</string>
+    <string name="settings_add_widget_title">Tānaki atu ʻa e widget</string>
+    <string name="settings_add_widget_summary">Ngaahi fetalanoaʻaki kimuí ni mai ʻi he screen ʻo e ʻapí .</string>
+    <string name="settings_section_about">Fekauʻaki</string>
+    <string name="settings_version">Fakakaukau %1$s</string>
+    <string name="settings_about_privacy">ʻOku lau mo tauhi ʻa e ngaahi pōpoakí ʻi he meʻangāue ko ʻení pē. \'Oku \'ikai ke \'ave \'e he app ha me\'a ki he netiueka.</string>
+
+    <string name="notification_action_reply">Tali</string>
+    <string name="notification_action_mark_read">Faka\'ilonga\'i ko e lau .</string>
+    <string name="notification_reply_label">Fekau</string>
+    <string name="notification_you">Ko koe</string>
+
+    <string name="widget_title">Ngaahi pōpoaki</string>
+    <string name="widget_empty">\'Oku te\'eki ke \'iai ha fekau</string>
+    <string name="widget_no_permission">\'Ikai ha \'alunga ki he ngaahi fekau</string>
+    <string name="widget_no_permission_hint">Fakaava \'a e app pea faka\'ata \'a e hū .</string>
+    <string name="widget_description">Ngaahi fetalanoaʻaki kimuí ni mai ʻi he screen ʻo e ʻapí .</string>
+    <string name="shortcut_new_message">Fekau fo\'ou</string>
+    <string name="shortcut_archive">Feitu\'u tauhi lēkooti fakahisitolia</string>
+    <string name="shortcut_chat_long">Talanoa mo e %1$s</string>
+</resources>

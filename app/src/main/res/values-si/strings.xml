@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">පණිවිඩ</string>
+
+    <string name="search_label">සොයන්න</string>
+    <string name="action_clear_search">සෙවීම පැහැදිලි කරන්න</string>
+    <string name="action_close_search">සෙවුම වසන්න</string>
+    <string name="action_more">තවත් ක්‍රියා</string>
+    <string name="a11y_expanded">පුළුල් කර ඇත</string>
+    <string name="a11y_collapsed">කඩා වැටුණා</string>
+    <string name="a11y_loading_messages">පණිවිඩ පූරණය කරමින්</string>
+    <string name="conversations_empty_title">තවම පණිවිඩ නැත</string>
+    <string name="conversations_empty_subtitle">එන SMS මෙහි දිස් වනු ඇත</string>
+    <string name="conversations_search_empty">\"%1$s\" සඳහා කිසිවක් හමු නොවීය</string>
+    <string name="conversations_load_error">පණිවිඩ පූරණය කළ නොහැකි විය</string>
+    <string name="conversation_unknown">නොදන්නා අංකය</string>
+    <string name="conversation_unread_a11y">නොකියවූ: %1$d</string>
+    <string name="conversation_select_prompt">සංවාදයක් තෝරන්න</string>
+    <string name="retry">නැවත උත්සාහ කරන්න</string>
+
+    <string name="permission_rationale">පණිවිඩ කියවීමට සහ යැවීමට, SMS, සම්බන්ධතා, දුරකථන සහ දැනුම්දීම් වෙත ප්‍රවේශ වීමට ඉඩ දෙන්න</string>
+    <string name="permission_allow">ඉඩ දෙන්න</string>
+    <string name="permission_open_settings">සැකසුම් විවෘත කරන්න</string>
+
+    <string name="default_sms_banner_title">පෙරනිමි SMS යෙදුම නොවේ</string>
+    <string name="default_sms_banner_action">පෙරනිමිය ලෙස සකසන්න</string>
+
+    <string name="chat_back">ආපසු</string>
+    <string name="chat_empty">තවම පණිවිඩ නැත</string>
+    <string name="chat_new_hint">පළමු පණිවිඩය ලියන්න</string>
+    <string name="chat_input_placeholder">පණිවිඩය</string>
+    <string name="chat_send">යවන්න</string>
+    <string name="chat_mms_placeholder">මාධ්‍ය පණිවිඩය (MMS)</string>
+    <string name="chat_status_sending">යවනවා</string>
+    <string name="chat_status_sent">යවා ඇත</string>
+    <string name="chat_status_delivered">භාර දුන්නා</string>
+    <string name="chat_status_not_delivered">භාර දී නැත</string>
+    <string name="chat_status_failed">යවා නැත</string>
+    <string name="chat_sim_choose_title">සිට යවන්න</string>
+    <string name="chat_sim_default">පෙරනිමි SIM</string>
+    <string name="chat_sim_default_with">පෙරනිමි SIM (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">පණිවිඩ යැවීමට පෙරනිමි SMS යෙදුම බවට පත් කරන්න</string>
+    <string name="chat_send_failed_permission">පණිවිඩ යැවීමට SMS ප්‍රවේශයට ඉඩ දෙන්න</string>
+    <string name="chat_send_failed_generic">පණිවිඩය යැවීමට නොහැකි විය</string>
+    <string name="chat_load_error">පණිවිඩ පූරණය කළ නොහැකි විය</string>
+
+    <string name="new_message_title">නව පණිවිඩයක්</string>
+    <string name="new_message_phone_label">දුරකථන අංකය</string>
+    <string name="new_message_start">ලියන්න</string>
+    <string name="cancel">අවලංගු කරන්න</string>
+
+    <string name="notification_channel_messages">පණිවිඩ</string>
+    <string name="notification_channel_description">එන SMS</string>
+
+    <string name="date_today">අද</string>
+    <string name="date_yesterday">ඊයේ</string>
+
+    <string name="delete">මකන්න</string>
+    <string name="chat_message_menu_copy">පිටපත් කරන්න</string>
+    <string name="chat_message_menu_delete">මකන්න</string>
+    <string name="chat_delete_message_title">පණිවිඩය මකන්නද?</string>
+    <string name="chat_delete_message_text">පණිවිඩය ස්ථිරවම මකා දැමෙනු ඇත.</string>
+    <string name="chat_delete_failed">පණිවිඩය මැකීමට නොහැකි විය</string>
+    <string name="chat_copied">පිටපත් කර ඇත</string>
+    <string name="chat_retry_action">යැවීමට නැවත උත්සාහ කරන්න</string>
+    <string name="chat_action_call">අමතන්න</string>
+    <string name="chat_action_contact">සම්බන්ධතාවය විවෘත කරන්න</string>
+    <string name="chat_action_add_contact">සම්බන්ධතා වෙත එක් කරන්න</string>
+
+    <string name="conversations_menu_delete">සංවාදය මකන්න</string>
+    <string name="conversations_delete_title">සංවාදය මකන්නද?</string>
+    <string name="conversations_delete_text">%1$s සහිත සියලුම පණිවිඩ ස්ථිරවම මකනු ඇත.</string>
+    <string name="conversations_deleted">සංවාදය මකා දමන ලදී</string>
+    <string name="conversations_delete_failed">සංවාදය මැකීමට නොහැකි විය</string>
+    <string name="conversations_action_settings">සැකසීම්</string>
+    <string name="conversations_menu_archive">සංරක්ෂිතය</string>
+    <string name="conversations_menu_unarchive">සංරක්ෂණය ඉවත් කරන්න</string>
+    <string name="conversations_menu_block">වාරණ අංකය</string>
+    <string name="conversations_block_title">අංකය අවහිර කරන්නද?</string>
+    <string name="conversations_block_text">%1$s වෙතින් පණිවිඩ සඟවනු ඇති අතර ඔබට දැනුම්දීම් නොලැබෙනු ඇත.</string>
+    <string name="conversations_block_confirm">අවහිර කරන්න</string>
+    <string name="conversations_archived">සංවාදය සංරක්ෂණය කරන ලදී</string>
+    <string name="conversations_blocked">අංකය අවහිර කර ඇත</string>
+
+    <string name="archive_title">සංරක්ෂිතය</string>
+    <string name="archive_empty_title">සංරක්ෂිතය හිස්ය</string>
+    <string name="archive_empty_subtitle">ඔබ සංරක්ෂණය කරන සංවාද මෙහි දිස් වනු ඇත</string>
+    <string name="archive_load_error">සංරක්ෂිතය පූරණය කළ නොහැකි විය</string>
+
+    <string name="blocked_title">අවහිර කළ අංක</string>
+    <string name="blocked_empty_title">අවහිර කළ අංක නැත</string>
+    <string name="blocked_empty_subtitle">අවහිර කළ අංකවලින් ලැබෙන පණිවිඩ සඟවා ඇති අතර ඔබට දැනුම් නොදෙන්න</string>
+    <string name="blocked_unblock">අවහිර කිරීම ඉවත් කරන්න</string>
+    <string name="blocked_load_error">අවහිර කළ අංක පූරණය කළ නොහැකි විය</string>
+
+    <string name="settings_title">සැකසීම්</string>
+    <string name="settings_section_appearance">පෙනුම</string>
+    <string name="settings_theme_title">තේමාව</string>
+    <string name="settings_theme_system">පද්ධතිය</string>
+    <string name="settings_theme_light">ආලෝකය</string>
+    <string name="settings_theme_dark">අඳුරු</string>
+    <string name="settings_dynamic_color_title">ගතික වර්ණ</string>
+    <string name="settings_dynamic_color_summary">Android 12 සහ නවතම මත බිතුපත් වර්ණ භාවිත කරන්න</string>
+    <string name="settings_language">භාෂාව</string>
+    <string name="settings_language_system">පද්ධති භාෂාව</string>
+    <string name="language_search_empty">\"%1$s\" සඳහා භාෂා කිසිවක් හමු නොවීය</string>
+    <string name="settings_section_notifications">දැනුම්දීම්</string>
+    <string name="settings_notifications_title">එන පණිවිඩ දැනුම්දීම්</string>
+    <string name="settings_notifications_summary">නව SMS සඳහා දැනුම්දීම් සහ ඉක්මන් පිළිතුරු පෙන්වන්න</string>
+    <string name="settings_notification_channel">පද්ධති දැනුම්දීම් සැකසුම්</string>
+    <string name="settings_notification_channel_summary">ශබ්දය, කම්පනය සහ බාධා නොකරන්න</string>
+    <string name="settings_section_default_sim">පෙරනිමි SIM</string>
+    <string name="settings_default_sim_system">පද්ධති පෙරනිමිය</string>
+    <string name="settings_section_widgets">මුල් තිරය</string>
+    <string name="settings_add_widget_title">විජට් එක් කරන්න</string>
+    <string name="settings_add_widget_summary">මුල් තිරයේ මෑත සංවාද</string>
+    <string name="settings_section_about">ගැන</string>
+    <string name="settings_version">අනුවාදය %1$s</string>
+    <string name="settings_about_privacy">පණිවිඩ කියවා ගබඩා කර ඇත්තේ මෙම උපාංගයේ පමණි. යෙදුම ජාලයට කිසිවක් යවන්නේ නැත.</string>
+
+    <string name="notification_action_reply">පිළිතුරු දෙන්න</string>
+    <string name="notification_action_mark_read">කියවූ ලෙස ලකුණු කරන්න</string>
+    <string name="notification_reply_label">පණිවිඩය</string>
+    <string name="notification_you">ඔබ</string>
+
+    <string name="widget_title">පණිවිඩ</string>
+    <string name="widget_empty">තවම පණිවිඩ නැත</string>
+    <string name="widget_no_permission">පණිවිඩ වෙත ප්‍රවේශය නැත</string>
+    <string name="widget_no_permission_hint">යෙදුම විවෘත කර ප්‍රවේශයට ඉඩ දෙන්න</string>
+    <string name="widget_description">මුල් තිරයේ මෑත සංවාද</string>
+    <string name="shortcut_new_message">නව පණිවිඩයක්</string>
+    <string name="shortcut_archive">සංරක්ෂිතය</string>
+    <string name="shortcut_chat_long">%1$s සමඟ කතාබස් කරන්න</string>
+</resources>

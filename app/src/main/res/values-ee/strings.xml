@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Gbedasɛwo</string>
+
+    <string name="search_label">Di</string>
+    <string name="action_clear_search">Didi si me kɔ nyuie</string>
+    <string name="action_close_search">Kpɔ didia ɖa</string>
+    <string name="action_more">Nuwɔna geɖe wu</string>
+    <string name="a11y_expanded">Wokekee ɖe enu</string>
+    <string name="a11y_collapsed">Womu anyi</string>
+    <string name="a11y_loading_messages">Gbedasiwo tsɔtsɔ de eme</string>
+    <string name="conversations_empty_title">Gbedasi aɖeke meli haɖe o</string>
+    <string name="conversations_empty_subtitle">SMS siwo gbɔna la adze le afisia</string>
+    <string name="conversations_search_empty">Womekpɔ naneke na “%1$s” o.</string>
+    <string name="conversations_load_error">Mete ŋu tsɔ gbedasiwo de eme o</string>
+    <string name="conversation_unknown">Xexlẽme si womenya o</string>
+    <string name="conversation_unread_a11y">Womexlẽe o: %1$d</string>
+    <string name="conversation_select_prompt">Tia dzeɖoɖo aɖe</string>
+    <string name="retry">Gadze agbagba ake</string>
+
+    <string name="permission_rationale">Be nàxlẽ gbedasiwo ahaɖo wo ɖa la, ɖe mɔ na wò be nàge ɖe SMS, ame siwo nàte ŋu aƒo ka na, telefon kple nyatakakawo</string>
+    <string name="permission_allow">Ɖe asi le eŋu</string>
+    <string name="permission_open_settings">Ʋu ɖoɖowo</string>
+
+    <string name="default_sms_banner_title">Menye SMS dɔwɔnu si woɖo ɖi lae o</string>
+    <string name="default_sms_banner_action">Ðoe abe nusi woɖo ɖi ene</string>
+
+    <string name="chat_back">Megbe</string>
+    <string name="chat_empty">Gbedasi aɖeke meli haɖe o</string>
+    <string name="chat_new_hint">Ŋlɔ gbedasi gbãtɔ</string>
+    <string name="chat_input_placeholder">Gbedeasi</string>
+    <string name="chat_send">Dᴐ</string>
+    <string name="chat_mms_placeholder">Nyadzɔdzɔgblɔmɔnuwo ƒe gbedasi (MMS) .</string>
+    <string name="chat_status_sending">Dɔdɔ ɖa</string>
+    <string name="chat_status_sent">Dɔ</string>
+    <string name="chat_status_delivered">Woɖee</string>
+    <string name="chat_status_not_delivered">Wometsɔe yi na amewo o</string>
+    <string name="chat_status_failed">Womeɖoe ɖa o</string>
+    <string name="chat_sim_choose_title">Ðoe ɖa tso</string>
+    <string name="chat_sim_default">SIM si woɖo ɖi</string>
+    <string name="chat_sim_default_with">SIM si woɖo ɖi (%1$s) .</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Na Gbedasiwo nanye SMS dɔwɔnu gbãtɔ si woaɖo ɖa</string>
+    <string name="chat_send_failed_permission">Ðe mɔ na SMS zazã be wòaɖo gbedasiwo ɖa</string>
+    <string name="chat_send_failed_generic">Mete ŋu ɖo gbedasi la ɖa o</string>
+    <string name="chat_load_error">Mete ŋu tsɔ gbedasiwo de eme o</string>
+
+    <string name="new_message_title">Gbedasi yeye</string>
+    <string name="new_message_phone_label">Telefon xexlẽdzesi</string>
+    <string name="new_message_start">Ŋlᴐ</string>
+    <string name="cancel">Te fli ɖe eme</string>
+
+    <string name="notification_channel_messages">Gbedasɛwo</string>
+    <string name="notification_channel_description">SMS siwo vaa amewo gbɔ</string>
+
+    <string name="date_today">Egbe</string>
+    <string name="date_yesterday">Tsᴐ si va yi</string>
+
+    <string name="delete">Ɖe ɖa</string>
+    <string name="chat_message_menu_copy">Kpɔe ɖa</string>
+    <string name="chat_message_menu_delete">Ɖe ɖa</string>
+    <string name="chat_delete_message_title">Tsɔ gbedasi tutu ɖaa?</string>
+    <string name="chat_delete_message_text">Woatutu gbedasi la ɖa tegbee.</string>
+    <string name="chat_delete_failed">Mete ŋu tutu gbedasi la o</string>
+    <string name="chat_copied">Wowɔ eƒe kɔpi</string>
+    <string name="chat_retry_action">Gate eɖoɖo ɖa kpɔ ake</string>
+    <string name="chat_action_call">Yᴐ</string>
+    <string name="chat_action_contact">Ʋu kadodo kple amewo</string>
+    <string name="chat_action_add_contact">Tsɔe kpe ɖe kadodowo ŋu</string>
+
+    <string name="conversations_menu_delete">Tsɔ dzeɖoɖoa tutu ɖa</string>
+    <string name="conversations_delete_title">tutu dzeɖoɖoa ɖaa?</string>
+    <string name="conversations_delete_text">Woatutu gbedasi siwo katã si %1$s le la ɖa tegbee.</string>
+    <string name="conversations_deleted">Wotutu dzeɖoɖoa ɖa</string>
+    <string name="conversations_delete_failed">Mete ŋu tutu dzeɖoɖoa ɖa o</string>
+    <string name="conversations_action_settings">Ðoɖowo</string>
+    <string name="conversations_menu_archive">Nudzraɖoƒe</string>
+    <string name="conversations_menu_unarchive">Nudzraɖoƒe ɖeɖeɖa</string>
+    <string name="conversations_menu_block">Block xexlẽdzesi</string>
+    <string name="conversations_block_title">Block xexlẽdzesi?</string>
+    <string name="conversations_block_text">Woaɣla gbedasi siwo tso %1$s gbɔ eye màxɔ nyatakakawo o.</string>
+    <string name="conversations_block_confirm">Xe mɔ</string>
+    <string name="conversations_archived">Dzeɖoɖo si wodzra ɖo ɖe nudzraɖoƒe</string>
+    <string name="conversations_blocked">Xexlẽdzesi si woxe mɔ na</string>
+
+    <string name="archive_title">Nudzraɖoƒe</string>
+    <string name="archive_empty_title">Nudzraɖoƒea le ƒuƒlu</string>
+    <string name="archive_empty_subtitle">Dzeɖoɖo siwo nèdzra ɖo ɖe nudzraɖoƒe la adze le afisia</string>
+    <string name="archive_load_error">Mete ŋu tsɔ nudzraɖoƒea ƒe agba o</string>
+
+    <string name="blocked_title">Xexlẽdzesi siwo woxe mɔ na</string>
+    <string name="blocked_empty_title">Xexlẽdzesi siwo woxe mɔ na aɖeke meli o</string>
+    <string name="blocked_empty_subtitle">Woɣlaa gbedasi siwo tso xexlẽdzesi siwo woxe mɔ na gbɔ eye womena nànya o</string>
+    <string name="blocked_unblock">Ðe mɔxenu la ɖa</string>
+    <string name="blocked_load_error">Mete ŋu tsɔ xexlẽdzesi siwo woxe mɔ na o</string>
+
+    <string name="settings_title">Ðoɖowo</string>
+    <string name="settings_section_appearance">Dzedzeme</string>
+    <string name="settings_theme_title">Nyati</string>
+    <string name="settings_theme_system">Mɔnu</string>
+    <string name="settings_theme_light">Kekeli</string>
+    <string name="settings_theme_dark">Nyrɔ</string>
+    <string name="settings_dynamic_color_title">Amadede siwo me ŋusẽ le</string>
+    <string name="settings_dynamic_color_summary">Zã wallpaper ƒe amadede siwo le Android 12 kple yeyewo dzi</string>
+    <string name="settings_language">Gbegbᴐgblᴐ</string>
+    <string name="settings_language_system">System gbegbɔgblɔ</string>
+    <string name="language_search_empty">Womekpɔ gbegbɔgblɔ aɖeke na “%1$s” o.</string>
+    <string name="settings_section_notifications">Nyatakakawo</string>
+    <string name="settings_notifications_title">Gbedasɛwo ƒe nyatakaka siwo va</string>
+    <string name="settings_notifications_summary">Fia nyatakakawo eye nàɖo eŋu kaba na SMS yeyewo</string>
+    <string name="settings_notification_channel">System ƒe nyatakaka nana ƒe ɖoɖowo</string>
+    <string name="settings_notification_channel_summary">Gbeɖiɖi, ʋuʋudedi kple Mègaɖe fu o</string>
+    <string name="settings_section_default_sim">SIM si woɖo ɖi</string>
+    <string name="settings_default_sim_system">System ƒe gɔmedzedze</string>
+    <string name="settings_section_widgets">Aƒeme screen</string>
+    <string name="settings_add_widget_title">Tsɔ widget kpe ɖe eŋu</string>
+    <string name="settings_add_widget_summary">Dzeɖoɖo siwo wowɔ nyitsɔ laa le home screen dzi</string>
+    <string name="settings_section_about">Ku ɖe</string>
+    <string name="settings_version">Eƒe tɔtrɔ %1$s</string>
+    <string name="settings_about_privacy">Mɔ̃ sia dzi koe woxlẽa gbedasiwo hedzrana ɖo. Dɔdamɔnua meɖoa naneke ɖe network la o.</string>
+
+    <string name="notification_action_reply">Ɖo eŋu</string>
+    <string name="notification_action_mark_read">De dzesii abe alesi woxlẽe ene</string>
+    <string name="notification_reply_label">Gbedeasi</string>
+    <string name="notification_you">Wò</string>
+
+    <string name="widget_title">Gbedasɛwo</string>
+    <string name="widget_empty">Gbedasi aɖeke meli haɖe o</string>
+    <string name="widget_no_permission">Gbedasiwo xɔxɔ ƒe mɔnukpɔkpɔ aɖeke meli o</string>
+    <string name="widget_no_permission_hint">Ʋu dɔwɔnua eye nàɖe mɔ na wò be nàge ɖe eme</string>
+    <string name="widget_description">Dzeɖoɖo siwo wowɔ nyitsɔ laa le home screen dzi</string>
+    <string name="shortcut_new_message">Gbedasi yeye</string>
+    <string name="shortcut_archive">Nudzraɖoƒe</string>
+    <string name="shortcut_chat_long">Dzeɖoɖo kple %1$s</string>
+</resources>

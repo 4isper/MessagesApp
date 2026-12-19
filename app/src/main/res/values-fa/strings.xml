@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">پیام ها</string>
+
+    <string name="search_label">جستجو کنید</string>
+    <string name="action_clear_search">جستجو را پاک کنید</string>
+    <string name="action_close_search">جستجو را ببندید</string>
+    <string name="action_more">اقدامات بیشتر</string>
+    <string name="a11y_expanded">گسترش یافته است</string>
+    <string name="a11y_collapsed">فرو ریخت</string>
+    <string name="a11y_loading_messages">در حال بارگیری پیام ها</string>
+    <string name="conversations_empty_title">هنوز پیامی وجود ندارد</string>
+    <string name="conversations_empty_subtitle">پیامک های دریافتی در اینجا ظاهر می شوند</string>
+    <string name="conversations_search_empty">چیزی برای «%1$s» یافت نشد</string>
+    <string name="conversations_load_error">پیام ها بارگیری نشد</string>
+    <string name="conversation_unknown">شماره نامعلوم</string>
+    <string name="conversation_unread_a11y">خوانده نشده: %1$d</string>
+    <string name="conversation_select_prompt">یک مکالمه را انتخاب کنید</string>
+    <string name="retry">دوباره امتحان کنید</string>
+
+    <string name="permission_rationale">برای خواندن و ارسال پیام‌ها، اجازه دسترسی به پیامک، مخاطبین، تلفن و اعلان‌ها را بدهید</string>
+    <string name="permission_allow">اجازه دهید</string>
+    <string name="permission_open_settings">تنظیمات را باز کنید</string>
+
+    <string name="default_sms_banner_title">برنامه پیش‌فرض پیامک نیست</string>
+    <string name="default_sms_banner_action">به عنوان پیش فرض تنظیم کنید</string>
+
+    <string name="chat_back">برگشت</string>
+    <string name="chat_empty">هنوز پیامی وجود ندارد</string>
+    <string name="chat_new_hint">اولین پیام را بنویسید</string>
+    <string name="chat_input_placeholder">پیام</string>
+    <string name="chat_send">ارسال کنید</string>
+    <string name="chat_mms_placeholder">پیام رسانه ای (MMS)</string>
+    <string name="chat_status_sending">ارسال می شود</string>
+    <string name="chat_status_sent">ارسال شد</string>
+    <string name="chat_status_delivered">تحویل داده شد</string>
+    <string name="chat_status_not_delivered">تحویل داده نشد</string>
+    <string name="chat_status_failed">ارسال نشده است</string>
+    <string name="chat_sim_choose_title">ارسال از</string>
+    <string name="chat_sim_default">سیم کارت پیش فرض</string>
+    <string name="chat_sim_default_with">سیم‌کارت پیش‌فرض (%1$s)</string>
+    <string name="chat_sim_fallback">سیم کارت %1$d</string>
+    <string name="chat_send_failed_not_default">پیام‌ها را به برنامه پیش‌فرض پیامک برای ارسال تبدیل کنید</string>
+    <string name="chat_send_failed_permission">اجازه دسترسی به پیامک برای ارسال پیام</string>
+    <string name="chat_send_failed_generic">پیام ارسال نشد</string>
+    <string name="chat_load_error">پیام ها بارگیری نشد</string>
+
+    <string name="new_message_title">پیام جدید</string>
+    <string name="new_message_phone_label">شماره تلفن</string>
+    <string name="new_message_start">بنویسید</string>
+    <string name="cancel">لغو کنید</string>
+
+    <string name="notification_channel_messages">پیام ها</string>
+    <string name="notification_channel_description">اس ام اس های دریافتی</string>
+
+    <string name="date_today">امروز</string>
+    <string name="date_yesterday">دیروز</string>
+
+    <string name="delete">حذف کنید</string>
+    <string name="chat_message_menu_copy">کپی کنید</string>
+    <string name="chat_message_menu_delete">حذف کنید</string>
+    <string name="chat_delete_message_title">پیام حذف شود؟</string>
+    <string name="chat_delete_message_text">پیام برای همیشه حذف خواهد شد.</string>
+    <string name="chat_delete_failed">پیام حذف نشد</string>
+    <string name="chat_copied">کپی شده است</string>
+    <string name="chat_retry_action">برای ارسال مجدد تلاش کنید</string>
+    <string name="chat_action_call">تماس بگیرید</string>
+    <string name="chat_action_contact">مخاطب را باز کنید</string>
+    <string name="chat_action_add_contact">به مخاطبین اضافه کنید</string>
+
+    <string name="conversations_menu_delete">مکالمه را حذف کنید</string>
+    <string name="conversations_delete_title">گفتگو حذف شود؟</string>
+    <string name="conversations_delete_text">همه پیام‌های دارای %1$s برای همیشه حذف خواهند شد.</string>
+    <string name="conversations_deleted">مکالمه حذف شد</string>
+    <string name="conversations_delete_failed">مکالمه حذف نشد</string>
+    <string name="conversations_action_settings">تنظیمات</string>
+    <string name="conversations_menu_archive">آرشیو</string>
+    <string name="conversations_menu_unarchive">لغو بایگانی</string>
+    <string name="conversations_menu_block">شماره بلوک</string>
+    <string name="conversations_block_title">شماره بلوک؟</string>
+    <string name="conversations_block_text">پیام‌های %1$s پنهان می‌شوند و اعلان دریافت نمی‌کنید.</string>
+    <string name="conversations_block_confirm">مسدود کردن</string>
+    <string name="conversations_archived">مکالمه بایگانی شد</string>
+    <string name="conversations_blocked">شماره مسدود شد</string>
+
+    <string name="archive_title">آرشیو</string>
+    <string name="archive_empty_title">آرشیو خالی است</string>
+    <string name="archive_empty_subtitle">مکالماتی که بایگانی می کنید در اینجا ظاهر می شوند</string>
+    <string name="archive_load_error">بایگانی بارگیری نشد</string>
+
+    <string name="blocked_title">شماره های مسدود شده</string>
+    <string name="blocked_empty_title">بدون شماره های مسدود شده</string>
+    <string name="blocked_empty_subtitle">پیام های شماره های مسدود شده پنهان هستند و به شما اطلاع نمی دهند</string>
+    <string name="blocked_unblock">رفع انسداد</string>
+    <string name="blocked_load_error">شماره های مسدود شده بارگیری نشد</string>
+
+    <string name="settings_title">تنظیمات</string>
+    <string name="settings_section_appearance">ظاهر</string>
+    <string name="settings_theme_title">موضوع</string>
+    <string name="settings_theme_system">سیستم</string>
+    <string name="settings_theme_light">نور</string>
+    <string name="settings_theme_dark">تاریک</string>
+    <string name="settings_dynamic_color_title">رنگ های پویا</string>
+    <string name="settings_dynamic_color_summary">از رنگ های کاغذ دیواری در اندروید ۱۲ و جدیدتر استفاده کنید</string>
+    <string name="settings_language">زبان</string>
+    <string name="settings_language_system">زبان سیستم</string>
+    <string name="language_search_empty">هیچ زبانی برای «%1$s» یافت نشد</string>
+    <string name="settings_section_notifications">اطلاعیه ها</string>
+    <string name="settings_notifications_title">اعلان پیام های دریافتی</string>
+    <string name="settings_notifications_summary">نمایش اعلان ها و پاسخ سریع برای پیامک های جدید</string>
+    <string name="settings_notification_channel">تنظیمات اعلان سیستم</string>
+    <string name="settings_notification_channel_summary">صدا، لرزش و مزاحم نشوید</string>
+    <string name="settings_section_default_sim">سیم کارت پیش فرض</string>
+    <string name="settings_default_sim_system">پیش فرض سیستم</string>
+    <string name="settings_section_widgets">صفحه اصلی</string>
+    <string name="settings_add_widget_title">افزودن ویجت</string>
+    <string name="settings_add_widget_summary">مکالمات اخیر در صفحه اصلی</string>
+    <string name="settings_section_about">درباره</string>
+    <string name="settings_version">نسخه %1$s</string>
+    <string name="settings_about_privacy">پیام ها فقط در این دستگاه خوانده و ذخیره می شوند. این برنامه چیزی به شبکه ارسال نمی کند.</string>
+
+    <string name="notification_action_reply">پاسخ دهید</string>
+    <string name="notification_action_mark_read">علامت گذاری به عنوان خوانده شده</string>
+    <string name="notification_reply_label">پیام</string>
+    <string name="notification_you">شما</string>
+
+    <string name="widget_title">پیام ها</string>
+    <string name="widget_empty">هنوز پیامی وجود ندارد</string>
+    <string name="widget_no_permission">دسترسی به پیام ها وجود ندارد</string>
+    <string name="widget_no_permission_hint">برنامه را باز کنید و اجازه دسترسی را بدهید</string>
+    <string name="widget_description">مکالمات اخیر در صفحه اصلی</string>
+    <string name="shortcut_new_message">پیام جدید</string>
+    <string name="shortcut_archive">آرشیو</string>
+    <string name="shortcut_chat_long">با %1$s گپ بزنید</string>
+</resources>

@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Dieđut</string>
+
+    <string name="search_label">Ohcat</string>
+    <string name="action_clear_search">Buhtte ohcama</string>
+    <string name="action_close_search">Loahpa ohcama</string>
+    <string name="action_more">Eanet doaimmat</string>
+    <string name="a11y_expanded">Viiddiduvvon</string>
+    <string name="a11y_collapsed">Gahččan</string>
+    <string name="a11y_loading_messages">Dieđuid bidjan</string>
+    <string name="conversations_empty_title">Ii leat vuos diehtu</string>
+    <string name="conversations_empty_subtitle">Boahttevaš SMS:at bohtet dáppe</string>
+    <string name="conversations_search_empty">“%1$s” ii gávdnon mihkkege</string>
+    <string name="conversations_load_error">Ii sáhttán bidjat dieđuid</string>
+    <string name="conversation_unknown">Dovddakeahtes nummir</string>
+    <string name="conversation_unread_a11y">Logakeahtes: %1$d</string>
+    <string name="conversation_select_prompt">Vállje ságastallama</string>
+    <string name="retry">Geahččal ođđasit</string>
+
+    <string name="permission_rationale">Go galggat lohkat ja sáddet dieđuid, de sáhtát beassat SMS:ii, oktavuođaide, telefovdnii ja dieđiheapmái</string>
+    <string name="permission_allow">Diktit</string>
+    <string name="permission_open_settings">Rahpat njuolggadusaid</string>
+
+    <string name="default_sms_banner_title">Ii leat standárda SMS-áppa</string>
+    <string name="default_sms_banner_action">Ásahit standárdan</string>
+
+    <string name="chat_back">Ruovttoluotta</string>
+    <string name="chat_empty">Ii leat vuos diehtu</string>
+    <string name="chat_new_hint">Čále vuosttaš dieđu</string>
+    <string name="chat_input_placeholder">Diehtu</string>
+    <string name="chat_send">Sáddet</string>
+    <string name="chat_mms_placeholder">Mediadiehtu (MMS)</string>
+    <string name="chat_status_sending">Sádden</string>
+    <string name="chat_status_sent">Sáddii</string>
+    <string name="chat_status_delivered">Dolvon</string>
+    <string name="chat_status_not_delivered">Ii sáddejuvvon</string>
+    <string name="chat_status_failed">Ii sáddejuvvon</string>
+    <string name="chat_sim_choose_title">Sádde</string>
+    <string name="chat_sim_default">Dábálaš SIM-koarta</string>
+    <string name="chat_sim_default_with">SIM-koarta (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Daga Messages standárda SMS-applikašuvdnan maid sáddet</string>
+    <string name="chat_send_failed_permission">Dohkkehit SMS:a sáddet dieđuid</string>
+    <string name="chat_send_failed_generic">Ii sáhttán sáddet dieđu</string>
+    <string name="chat_load_error">Ii sáhttán bidjat dieđuid</string>
+
+    <string name="new_message_title">Ođđa diehtu</string>
+    <string name="new_message_phone_label">Telefovdnanummir</string>
+    <string name="new_message_start">Čállit</string>
+    <string name="cancel">Bisset</string>
+
+    <string name="notification_channel_messages">Dieđut</string>
+    <string name="notification_channel_description">Boahtán SMS</string>
+
+    <string name="date_today">Otne</string>
+    <string name="date_yesterday">Ikte</string>
+
+    <string name="delete">Duššadit</string>
+    <string name="chat_message_menu_copy">Kopiere</string>
+    <string name="chat_message_menu_delete">Duššadit</string>
+    <string name="chat_delete_message_title">Slette dieđu?</string>
+    <string name="chat_delete_message_text">Diehtu sihkkojuvvo bissovaččat.</string>
+    <string name="chat_delete_failed">Ii sáhttán sihkkut dieđu</string>
+    <string name="chat_copied">Kopieren</string>
+    <string name="chat_retry_action">Geahččal fas sáddet</string>
+    <string name="chat_action_call">Telefonhállan</string>
+    <string name="chat_action_contact">Raba oktavuođa</string>
+    <string name="chat_action_add_contact">Lasit oktavuođaide</string>
+
+    <string name="conversations_menu_delete">Deaddilat ságastallama</string>
+    <string name="conversations_delete_title">Sáddet ságastallama?</string>
+    <string name="conversations_delete_text">Buot dieđut main leat %1$s sihkkojuvvojit bissovaččat.</string>
+    <string name="conversations_deleted">Ságastallan sihkkojuvvui</string>
+    <string name="conversations_delete_failed">Ii sáhttán sihkkut ságastallama</string>
+    <string name="conversations_action_settings">Ásahusat</string>
+    <string name="conversations_menu_archive">Arkiiva</string>
+    <string name="conversations_menu_unarchive">Váldde eret arkiivva</string>
+    <string name="conversations_menu_block">Lohkonummir</string>
+    <string name="conversations_block_title">Lohkonummir?</string>
+    <string name="conversations_block_text">Boasttat %1$s:s čihkkojuvvojit ja it oaččo dieđiheami.</string>
+    <string name="conversations_block_confirm">Hehttehus</string>
+    <string name="conversations_archived">Ságastallan arkiverejuvvon</string>
+    <string name="conversations_blocked">Nummir giddejuvvon</string>
+
+    <string name="archive_title">Arkiiva</string>
+    <string name="archive_empty_title">Arkiiva lea guoros</string>
+    <string name="archive_empty_subtitle">Ságastallamat maid arkiveret bohtet ovdan dáppe</string>
+    <string name="archive_load_error">Ii sáhttán bidjat sisa arkiivva</string>
+
+    <string name="blocked_title">Giddejuvvon nummirat</string>
+    <string name="blocked_empty_title">Ii leat giddejuvvon nummir</string>
+    <string name="blocked_empty_subtitle">Dieđut mat bohtet giddejuvvon nummiriin leat čihkkojuvvon ja eai dieđit dutnje</string>
+    <string name="blocked_unblock">Rahpat</string>
+    <string name="blocked_load_error">Ii sáhttán bidjat sisa giddejuvvon nummiriid</string>
+
+    <string name="settings_title">Ásahusat</string>
+    <string name="settings_section_appearance">Bajiloaidnu</string>
+    <string name="settings_theme_title">Tema</string>
+    <string name="settings_theme_system">Systema</string>
+    <string name="settings_theme_light">Čuovga</string>
+    <string name="settings_theme_dark">Seavdnjat</string>
+    <string name="settings_dynamic_color_title">Dynámalaš ivdni</string>
+    <string name="settings_dynamic_color_summary">Geavat tapehta ivnniid Android 12:s ja ođđaseabbos</string>
+    <string name="settings_language">Giella</string>
+    <string name="settings_language_system">Systemagiella</string>
+    <string name="language_search_empty">Ii gávdnon giella “%1$s” várás</string>
+    <string name="settings_section_notifications">Dieđiheamit</string>
+    <string name="settings_notifications_title">Boahttevaš dieđuid dieđiheamit</string>
+    <string name="settings_notifications_summary">Čájet dieđiheami ja jođánit vástidit ođđa SMS:ii</string>
+    <string name="settings_notification_channel">Systema dieđihanheiveheamit</string>
+    <string name="settings_notification_channel_summary">Jietna, vibrašuvdna ja Ale hehtte</string>
+    <string name="settings_section_default_sim">Dábálaš SIM-koarta</string>
+    <string name="settings_default_sim_system">Systema standárda</string>
+    <string name="settings_section_widgets">Ruovttučájáhus</string>
+    <string name="settings_add_widget_title">Lasit widget</string>
+    <string name="settings_add_widget_summary">Maŋimuš ságastallamat ruovttučájáhusas</string>
+    <string name="settings_section_about">Birra</string>
+    <string name="settings_version">Veršuvdna %1$s</string>
+    <string name="settings_about_privacy">Dieđut lohkkojuvvojit ja vurkejuvvojit dušše dán rusttegis. Áppa ii sádde maidege neahttafierpmádahkii.</string>
+
+    <string name="notification_action_reply">Vástádus</string>
+    <string name="notification_action_mark_read">Merke lohkan</string>
+    <string name="notification_reply_label">Diehtu</string>
+    <string name="notification_you">Don</string>
+
+    <string name="widget_title">Dieđut</string>
+    <string name="widget_empty">Ii leat vuos diehtu</string>
+    <string name="widget_no_permission">Ii leat beassanlohpi dieđuide</string>
+    <string name="widget_no_permission_hint">Raba áppa ja atte sisabeassama</string>
+    <string name="widget_description">Maŋimuš ságastallamat ruovttučájáhusas</string>
+    <string name="shortcut_new_message">Ođđa diehtu</string>
+    <string name="shortcut_archive">Arkiiva</string>
+    <string name="shortcut_chat_long">Ságastallat %1$s:in</string>
+</resources>

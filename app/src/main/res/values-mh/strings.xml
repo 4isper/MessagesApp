@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Ennaan ko</string>
+
+    <string name="search_label">Kabōk</string>
+    <string name="action_clear_search">Kōjepel pukōt</string>
+    <string name="action_close_search">Kōjemlok pukōt</string>
+    <string name="action_more">Elōñlok jerbal ko</string>
+    <string name="a11y_expanded">Eṃōj kaḷapḷọk</string>
+    <string name="a11y_collapsed">Ear wōtlo̧k</string>
+    <string name="a11y_loading_messages">Ej bōktok ennaan ko</string>
+    <string name="conversations_empty_title">Ejelok ennaan kiiō</string>
+    <string name="conversations_empty_subtitle">SMS ko rej itok renaj walok ijin</string>
+    <string name="conversations_search_empty">Ejelok men kar loe ñan “%1$s”</string>
+    <string name="conversations_load_error">Ejjab maroñ in bōktok ennaan ko</string>
+    <string name="conversation_unknown">Nōmba eo ejelok jella kake</string>
+    <string name="conversation_unread_a11y">Jab riiti: %1$d</string>
+    <string name="conversation_select_prompt">Kālet juon bwebwenato</string>
+    <string name="retry">Bar kajeoñ</string>
+
+    <string name="permission_rationale">Ñan riit im jilkinlok ennaan ko, kōtlok bwe en maroñ in deloñ ilo SMS, armij ro, talboon im melele ko</string>
+    <string name="permission_allow">Kōtlok</string>
+    <string name="permission_open_settings">Kōpellok setting ko</string>
+
+    <string name="default_sms_banner_title">Ejjab SMS app eo ekkā</string>
+    <string name="default_sms_banner_action">Kōmmane einwot default</string>
+
+    <string name="chat_back">Liklok</string>
+    <string name="chat_empty">Ejelok ennaan kiiō</string>
+    <string name="chat_new_hint">Je ennaan eo moktata</string>
+    <string name="chat_input_placeholder">Majej</string>
+    <string name="chat_send">Jilkinlok</string>
+    <string name="chat_mms_placeholder">Ennaan in media (MMS)</string>
+    <string name="chat_status_sending">Jilkintok</string>
+    <string name="chat_status_sent">Jilkinlok</string>
+    <string name="chat_status_delivered">Emōj boklok</string>
+    <string name="chat_status_not_delivered">Ejjab jilkintok</string>
+    <string name="chat_status_failed">Ejjab jilkintok</string>
+    <string name="chat_sim_choose_title">Jilkintok jen</string>
+    <string name="chat_sim_default">SIM eo emōj an jerbal</string>
+    <string name="chat_sim_default_with">Default SIM (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Kōmman bwe Ennan ko ren SMS app eo ñan jilkinlok</string>
+    <string name="chat_send_failed_permission">Kōtlok SMS ñan jilkinlok ennaan ko</string>
+    <string name="chat_send_failed_generic">Ejelok maroñ in jilkinlok ennan eo</string>
+    <string name="chat_load_error">Ejjab maroñ in bōktok ennaan ko</string>
+
+    <string name="new_message_title">Ennaan eo ekãl</string>
+    <string name="new_message_phone_label">Nōmba in talboon</string>
+    <string name="new_message_start">Jeje</string>
+    <string name="cancel">Jolok</string>
+
+    <string name="notification_channel_messages">Ennaan ko</string>
+    <string name="notification_channel_description">SMS ko rej itok</string>
+
+    <string name="date_today">Rainnin</string>
+    <string name="date_yesterday">Inne</string>
+
+    <string name="delete">Jeere</string>
+    <string name="chat_message_menu_copy">Kopi</string>
+    <string name="chat_message_menu_delete">Jeere</string>
+    <string name="chat_delete_message_title">Jolok ennan eo?</string>
+    <string name="chat_delete_message_text">Ennaan eo enaj jako ñan indio.</string>
+    <string name="chat_delete_failed">Ejjab maroñ in jolok ennan eo</string>
+    <string name="chat_copied">kar copy</string>
+    <string name="chat_retry_action">Bar kajeoñ jilkintok</string>
+    <string name="chat_action_call">Kūr</string>
+    <string name="chat_action_contact">Kōpeļļo̧k kōtaan eo</string>
+    <string name="chat_action_add_contact">Kobaik ñan armij ro</string>
+
+    <string name="conversations_menu_delete">Jolok bwebwenato eo</string>
+    <string name="conversations_delete_title">Jolok bwebwenato eo?</string>
+    <string name="conversations_delete_text">Aolep ennaan ko ippāñ %1$s renaj jako ñan indio.</string>
+    <string name="conversations_deleted">Eṃōj joḷọk bwebwenato eo</string>
+    <string name="conversations_delete_failed">Ejjab maroñ in jolok bwebwenato eo</string>
+    <string name="conversations_action_settings">Jekjek ko</string>
+    <string name="conversations_menu_archive">Kakwōn</string>
+    <string name="conversations_menu_unarchive">Jab dāpij</string>
+    <string name="conversations_menu_block">Block number</string>
+    <string name="conversations_block_title">Block number?</string>
+    <string name="conversations_block_text">Ennaan ko jen %1$s renaj tilekek im kwoban bōk melele ko.</string>
+    <string name="conversations_block_confirm">Kōbenjak</string>
+    <string name="conversations_archived">Kōnono eo emōj an dāpij</string>
+    <string name="conversations_blocked">Nōmba eo emoj bōbrae</string>
+
+    <string name="archive_title">Kakwōn</string>
+    <string name="archive_empty_title">Ejjelok men ie</string>
+    <string name="archive_empty_subtitle">Bwebwenato ko kwoj archive renaj walok ijin</string>
+    <string name="archive_load_error">Ear jab maroñ in bōktok archive eo</string>
+
+    <string name="blocked_title">Nōmba ko kar bōbrae</string>
+    <string name="blocked_empty_title">Ejelok nōmba ko kar bōbrae</string>
+    <string name="blocked_empty_subtitle">Ennaan ko jen nomba ko kar bōbrae rej tilekek im rejjab kōjjelaik eok</string>
+    <string name="blocked_unblock">Kōjepel</string>
+    <string name="blocked_load_error">Ejjab maroñ in bōktok nōm̧ba ko kar bōbrae</string>
+
+    <string name="settings_title">Jekjek ko</string>
+    <string name="settings_section_appearance">Rokjen</string>
+    <string name="settings_theme_title">Melele</string>
+    <string name="settings_theme_system">Kein jerbal</string>
+    <string name="settings_theme_light">Teiñki</string>
+    <string name="settings_theme_dark">Marōk</string>
+    <string name="settings_dynamic_color_title">Kōļar ko reoktak</string>
+    <string name="settings_dynamic_color_summary">Kōjerbal color in wallpaper ko ilo Android 12 im ko rekāāllok</string>
+    <string name="settings_language">Kajin</string>
+    <string name="settings_language_system">Kajin in system</string>
+    <string name="language_search_empty">Ejelok kajin ko rar walok ñan “%1$s”</string>
+    <string name="settings_section_notifications">Kōjjeḷā ko</string>
+    <string name="settings_notifications_title">Melele ko rej itok</string>
+    <string name="settings_notifications_summary">Kwalok melele ko im uwaak ko mõkaj ñan SMS ko rekãl</string>
+    <string name="settings_notification_channel">Kōllaajrak in kōjjelā ko an system eo</string>
+    <string name="settings_notification_channel_summary">Ainikien, mōkaj im jab kōmman jorrāān</string>
+    <string name="settings_section_default_sim">SIM eo emōj an jerbal</string>
+    <string name="settings_default_sim_system">System default</string>
+    <string name="settings_section_widgets">Home screen</string>
+    <string name="settings_add_widget_title">Kobaik widget</string>
+    <string name="settings_add_widget_summary">Bwebwenato ko rej kab walok ilo home screen eo</string>
+    <string name="settings_section_about">Kin</string>
+    <string name="settings_version">Version %1$s</string>
+    <string name="settings_about_privacy">Ennaan ko rej riiti im kejbãrok wōt ilo device in. App eo ejjab jilkintok jabdrewot ñan network eo.</string>
+
+    <string name="notification_action_reply">Uwaak</string>
+    <string name="notification_action_mark_read">Mark einwot riit</string>
+    <string name="notification_reply_label">Majej</string>
+    <string name="notification_you">Kwe</string>
+
+    <string name="widget_title">Ennaan ko</string>
+    <string name="widget_empty">Ejelok ennaan kiiō</string>
+    <string name="widget_no_permission">Ejelok maroñ ñan melele ko</string>
+    <string name="widget_no_permission_hint">Kōpellok app eo im kōtlok bwe en deloñ</string>
+    <string name="widget_description">Bwebwenato ko rej kab walok ilo home screen eo</string>
+    <string name="shortcut_new_message">Ennaan eo ekãl</string>
+    <string name="shortcut_archive">Kakwōn</string>
+    <string name="shortcut_chat_long">Kōnono ibben %1$s</string>
+</resources>

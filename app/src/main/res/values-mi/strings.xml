@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Nga Karere</string>
+
+    <string name="search_label">Rapu</string>
+    <string name="action_clear_search">Maama te rapu</string>
+    <string name="action_close_search">Katia te rapu</string>
+    <string name="action_more">He maha atu nga mahi</string>
+    <string name="a11y_expanded">Kua whakawhānuihia</string>
+    <string name="a11y_collapsed">Kua hinga</string>
+    <string name="a11y_loading_messages">Uta ana i nga karere</string>
+    <string name="conversations_empty_title">Kare ano he karere</string>
+    <string name="conversations_empty_subtitle">Ka puta mai te SMS taumai ki konei</string>
+    <string name="conversations_search_empty">Kaore he mea i kitea mo \"%1$s\"</string>
+    <string name="conversations_load_error">Kāore i taea te uta i ngā karere</string>
+    <string name="conversation_unknown">Tau tē mōhiotia</string>
+    <string name="conversation_unread_a11y">Kaore ano kia panuitia: %1$d</string>
+    <string name="conversation_select_prompt">Tīpakohia he korerorero</string>
+    <string name="retry">Ngana ano</string>
+
+    <string name="permission_rationale">Hei panui me te tuku karere, tukua te uru ki te SMS, nga hoapaki, te waea me nga whakamohiotanga</string>
+    <string name="permission_allow">Whakaae</string>
+    <string name="permission_open_settings">Whakatuwherahia nga tautuhinga</string>
+
+    <string name="default_sms_banner_title">Ehara i te taupānga SMS taunoa</string>
+    <string name="default_sms_banner_action">Tautuhi hei taunoa</string>
+
+    <string name="chat_back">Whakamuri</string>
+    <string name="chat_empty">Kare ano he karere</string>
+    <string name="chat_new_hint">Tuhia te karere tuatahi</string>
+    <string name="chat_input_placeholder">Karere</string>
+    <string name="chat_send">Tukua</string>
+    <string name="chat_mms_placeholder">Karere pāpāho (MMS)</string>
+    <string name="chat_status_sending">Te tuku</string>
+    <string name="chat_status_sent">Tukuna</string>
+    <string name="chat_status_delivered">Kua tukuna</string>
+    <string name="chat_status_not_delivered">Kaore i tukuna</string>
+    <string name="chat_status_failed">Kaore i tukuna</string>
+    <string name="chat_sim_choose_title">Tukuna mai</string>
+    <string name="chat_sim_default">Sim taunoa</string>
+    <string name="chat_sim_default_with">SIM Taunoa (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Hanga Karere te taupānga SMS taunoa hei tuku</string>
+    <string name="chat_send_failed_permission">Tukua te uru SMS ki te tuku karere</string>
+    <string name="chat_send_failed_generic">Kāore i taea te tuku karere</string>
+    <string name="chat_load_error">Kāore i taea te uta i ngā karere</string>
+
+    <string name="new_message_title">Karere hou</string>
+    <string name="new_message_phone_label">Tau waea</string>
+    <string name="new_message_start">Tuhia</string>
+    <string name="cancel">Whakakore</string>
+
+    <string name="notification_channel_messages">Nga Karere</string>
+    <string name="notification_channel_description">SMS taumai</string>
+
+    <string name="date_today">I tenei ra</string>
+    <string name="date_yesterday">Inanahi</string>
+
+    <string name="delete">Mukua</string>
+    <string name="chat_message_menu_copy">Tārua</string>
+    <string name="chat_message_menu_delete">Mukua</string>
+    <string name="chat_delete_message_title">Mukua te karere?</string>
+    <string name="chat_delete_message_text">Ka mukua tonutia te karere.</string>
+    <string name="chat_delete_failed">Kāore i taea te muku te karere</string>
+    <string name="chat_copied">Kua kapea</string>
+    <string name="chat_retry_action">Ngana ano ki te tuku</string>
+    <string name="chat_action_call">Karanga</string>
+    <string name="chat_action_contact">Whakatuwherahia te whakapiri</string>
+    <string name="chat_action_add_contact">Tāpirihia ki ngā hoapā</string>
+
+    <string name="conversations_menu_delete">Mukua te korerorero</string>
+    <string name="conversations_delete_title">Mukua te korerorero?</string>
+    <string name="conversations_delete_text">Ka mukua nga karere katoa me %1$s.</string>
+    <string name="conversations_deleted">Kua mukua te korerorero</string>
+    <string name="conversations_delete_failed">Kaore i taea te muku i te korerorero</string>
+    <string name="conversations_action_settings">Tautuhinga</string>
+    <string name="conversations_menu_archive">Pūranga</string>
+    <string name="conversations_menu_unarchive">Wetekina</string>
+    <string name="conversations_menu_block">Tau poraka</string>
+    <string name="conversations_block_title">Tau paraka?</string>
+    <string name="conversations_block_text">Ka huna nga karere mai i %1$s, karekau koe e whiwhi whakamohiotanga.</string>
+    <string name="conversations_block_confirm">Poraka</string>
+    <string name="conversations_archived">Whakapurangatia nga korero</string>
+    <string name="conversations_blocked">Kua aukatihia te nama</string>
+
+    <string name="archive_title">Pūranga</string>
+    <string name="archive_empty_title">Kei te putunga te purongo</string>
+    <string name="archive_empty_subtitle">Ka puta mai nga korerorero ka purangahia e koe ki konei</string>
+    <string name="archive_load_error">Kāore i taea te uta te pūranga</string>
+
+    <string name="blocked_title">Ko nga tau kua parea</string>
+    <string name="blocked_empty_title">Karekau he nama kua araia</string>
+    <string name="blocked_empty_subtitle">Ko nga karere mai i nga tau kua araia ka hunahia, kaore e whakamohio atu ki a koe</string>
+    <string name="blocked_unblock">Wewete</string>
+    <string name="blocked_load_error">Kaore i taea te uta nga tau kua araia</string>
+
+    <string name="settings_title">Tautuhinga</string>
+    <string name="settings_section_appearance">Te ahua</string>
+    <string name="settings_theme_title">Kaupapa</string>
+    <string name="settings_theme_system">Pūnaha</string>
+    <string name="settings_theme_light">Maama</string>
+    <string name="settings_theme_dark">pouri</string>
+    <string name="settings_dynamic_color_title">Nga tae hihiko</string>
+    <string name="settings_dynamic_color_summary">Whakamahia nga tae pepapātū i runga i te Android 12 me te mea hou ake</string>
+    <string name="settings_language">Reo</string>
+    <string name="settings_language_system">Te reo o te punaha</string>
+    <string name="language_search_empty">Karekau he reo i kitea mo \"%1$s\"</string>
+    <string name="settings_section_notifications">Whakamōhiotanga</string>
+    <string name="settings_notifications_title">Nga whakamohiotanga karere taumai</string>
+    <string name="settings_notifications_summary">Whakaatuhia nga panui me te whakautu tere mo te SMS hou</string>
+    <string name="settings_notification_channel">Tautuhinga whakamohiotanga punaha</string>
+    <string name="settings_notification_channel_summary">Oro, wiri me Kaua e Rararo</string>
+    <string name="settings_section_default_sim">Sim taunoa</string>
+    <string name="settings_default_sim_system">Pūnaha taunoa</string>
+    <string name="settings_section_widgets">Mata Kainga</string>
+    <string name="settings_add_widget_title">Tāpiri widget</string>
+    <string name="settings_add_widget_summary">Nga korero o tata nei i runga i te mata o te kainga</string>
+    <string name="settings_section_about">Mō</string>
+    <string name="settings_version">Putanga %1$s</string>
+    <string name="settings_about_privacy">Ka panuihia nga karere ka penapenahia ki tenei taputapu anake. Kaore te taupānga e tuku ki te whatunga.</string>
+
+    <string name="notification_action_reply">Whakautu</string>
+    <string name="notification_action_mark_read">Tohua kua panuitia</string>
+    <string name="notification_reply_label">Karere</string>
+    <string name="notification_you">Ko koe</string>
+
+    <string name="widget_title">Nga Karere</string>
+    <string name="widget_empty">Kare ano he karere</string>
+    <string name="widget_no_permission">Karekau he uru ki nga karere</string>
+    <string name="widget_no_permission_hint">Whakatuwheratia te taupānga me te tuku uru</string>
+    <string name="widget_description">Nga korero o tata nei i runga i te mata o te kainga</string>
+    <string name="shortcut_new_message">Karere hou</string>
+    <string name="shortcut_archive">Pūranga</string>
+    <string name="shortcut_chat_long">Kōrerorero me %1$s</string>
+</resources>

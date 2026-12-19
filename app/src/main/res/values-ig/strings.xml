@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Ozi</string>
+
+    <string name="search_label">Chọọ</string>
+    <string name="action_clear_search">Kpochapụ ọchụchọ</string>
+    <string name="action_close_search">Mechie ọchụchọ</string>
+    <string name="action_more">Omume ndị ọzọ</string>
+    <string name="a11y_expanded">Gbasaa</string>
+    <string name="a11y_collapsed">dara</string>
+    <string name="a11y_loading_messages">Na-ebu ozi</string>
+    <string name="conversations_empty_title">Enweghị ozi ma</string>
+    <string name="conversations_empty_subtitle">SMS na-abata ga-apụta ebe a</string>
+    <string name="conversations_search_empty">Ọ nweghị ihe ahụrụ maka \"%1$s\"</string>
+    <string name="conversations_load_error">Enweghị ike ibunye ozi</string>
+    <string name="conversation_unknown">Nọmba amaghị</string>
+    <string name="conversation_unread_a11y">Agụghị: %1$d</string>
+    <string name="conversation_select_prompt">Họrọ mkparịta ụka</string>
+    <string name="retry">Gbalịa ọzọ</string>
+
+    <string name="permission_rationale">Iji gụọ na zipu ozi, nye ohere ịnweta SMS, kọntaktị, ekwentị na ọkwa</string>
+    <string name="permission_allow">kwe</string>
+    <string name="permission_open_settings">Mepee ntọala</string>
+
+    <string name="default_sms_banner_title">Ọ bụghị ngwa SMS ndabara</string>
+    <string name="default_sms_banner_action">Tọọ ka ndabara</string>
+
+    <string name="chat_back">Azu</string>
+    <string name="chat_empty">Enweghị ozi ma</string>
+    <string name="chat_new_hint">Dee ozi mbụ</string>
+    <string name="chat_input_placeholder">Ozi</string>
+    <string name="chat_send">Ziga</string>
+    <string name="chat_mms_placeholder">Ozi mgbasa ozi (MMS)</string>
+    <string name="chat_status_sending">Na-eziga</string>
+    <string name="chat_status_sent">E zigara ya</string>
+    <string name="chat_status_delivered">Enyere ya</string>
+    <string name="chat_status_not_delivered">Ebunyeghị ya</string>
+    <string name="chat_status_failed">E zitereghị ya</string>
+    <string name="chat_sim_choose_title">Ziga si</string>
+    <string name="chat_sim_default">SIM mbụ</string>
+    <string name="chat_sim_default_with">SIM mbụ (%1$s)</string>
+    <string name="chat_sim_fallback">SIM%1$d</string>
+    <string name="chat_send_failed_not_default">Mee ozi ka ọ bụrụ ngwa SMS ndabara izipu</string>
+    <string name="chat_send_failed_permission">Nye ohere SMS izipu ozi</string>
+    <string name="chat_send_failed_generic">Enweghị ike izipu ozi ahụ</string>
+    <string name="chat_load_error">Enweghị ike ibunye ozi</string>
+
+    <string name="new_message_title">Ozi ọhụrụ</string>
+    <string name="new_message_phone_label">Nọmba ekwentị</string>
+    <string name="new_message_start">Dee</string>
+    <string name="cancel">Kagbuo</string>
+
+    <string name="notification_channel_messages">Ozi</string>
+    <string name="notification_channel_description">SMS na-abata</string>
+
+    <string name="date_today">Taa</string>
+    <string name="date_yesterday">Ụnyahụ</string>
+
+    <string name="delete">Hichapụ</string>
+    <string name="chat_message_menu_copy">Detuo</string>
+    <string name="chat_message_menu_delete">Hichapụ</string>
+    <string name="chat_delete_message_title">Hichapụ ozi?</string>
+    <string name="chat_delete_message_text">A ga-ehichapụ ozi ahụ kpamkpam.</string>
+    <string name="chat_delete_failed">Enweghị ike ihichapụ ozi ahụ</string>
+    <string name="chat_copied">Eṅomiri</string>
+    <string name="chat_retry_action">Gbalịa izipu</string>
+    <string name="chat_action_call">Kpọọ</string>
+    <string name="chat_action_contact">Mepee kọntaktị</string>
+    <string name="chat_action_add_contact">Tinye na kọntaktị</string>
+
+    <string name="conversations_menu_delete">Hichapụ mkparịta ụka</string>
+    <string name="conversations_delete_title">Hichapụ mkparịta ụka?</string>
+    <string name="conversations_delete_text">A ga-ehichapụ ozi niile nwere %1$s kpamkpam.</string>
+    <string name="conversations_deleted">ehichapụrụ mkparịta ụka</string>
+    <string name="conversations_delete_failed">Enweghị ike ihichapụ mkparịta ụka ahụ</string>
+    <string name="conversations_action_settings">Ntọala</string>
+    <string name="conversations_menu_archive">Ebe nchekwa</string>
+    <string name="conversations_menu_unarchive">Ewepụ ihe ndekọ</string>
+    <string name="conversations_menu_block">Nọmba ngọngọ</string>
+    <string name="conversations_block_title">Nọmba ngọngọ?</string>
+    <string name="conversations_block_text">A ga-ezobe ozi sitere na %1$s ma ị gaghị enweta ọkwa.</string>
+    <string name="conversations_block_confirm">Gbochie</string>
+    <string name="conversations_archived">Edebere mkparịta ụka</string>
+    <string name="conversations_blocked">Akpọchiela nọmba</string>
+
+    <string name="archive_title">Ebe nchekwa</string>
+    <string name="archive_empty_title">Ebe nchekwa ihe efu</string>
+    <string name="archive_empty_subtitle">Mkparịta ụka ị na-edobere ga-apụta ebe a</string>
+    <string name="archive_load_error">Enweghị ike ibunye ebe nchekwa ahụ</string>
+
+    <string name="blocked_title">Nọmba akpọchiri</string>
+    <string name="blocked_empty_title">Enweghị ọnụọgụ egbochiri</string>
+    <string name="blocked_empty_subtitle">Ozi sitere na nọmba akpọchiri ezoro ezo, anaghị agwa gị</string>
+    <string name="blocked_unblock">Kpọghe</string>
+    <string name="blocked_load_error">Enweghị ike ibunye ọnụọgụ egbochiri</string>
+
+    <string name="settings_title">Ntọala</string>
+    <string name="settings_section_appearance">Ọdịdị</string>
+    <string name="settings_theme_title">Isiokwu</string>
+    <string name="settings_theme_system">Sistemu</string>
+    <string name="settings_theme_light">Ìhè</string>
+    <string name="settings_theme_dark">Ọchịchịrị</string>
+    <string name="settings_dynamic_color_title">Agba na-agbanwe agbanwe</string>
+    <string name="settings_dynamic_color_summary">Jiri agba akwụkwọ ahụaja na gam akporo 12 na nke ọhụrụ</string>
+    <string name="settings_language">Asụsụ</string>
+    <string name="settings_language_system">Asụsụ sistemu</string>
+    <string name="language_search_empty">Enweghị asụsụ ahụrụ maka \"%1$s\"</string>
+    <string name="settings_section_notifications">Amamọkwa</string>
+    <string name="settings_notifications_title">Ozi na-abata</string>
+    <string name="settings_notifications_summary">Gosi ọkwa na nzaghachi ngwa ngwa maka SMS ọhụrụ</string>
+    <string name="settings_notification_channel">Ntọala ngosi sistemụ</string>
+    <string name="settings_notification_channel_summary">Ụda, ịma jijiji na emela nsogbu</string>
+    <string name="settings_section_default_sim">SIM mbụ</string>
+    <string name="settings_default_sim_system">Sistemụ ndabara</string>
+    <string name="settings_section_widgets">Ihuenyo mbu</string>
+    <string name="settings_add_widget_title">Tinye wijetị</string>
+    <string name="settings_add_widget_summary">Mkparịta ụka na nso nso a na ihuenyo ụlọ</string>
+    <string name="settings_section_about">Ihe gbasara</string>
+    <string name="settings_version">Ụdị %1$s</string>
+    <string name="settings_about_privacy">A na-agụ ma chekwaa ozi naanị na ngwaọrụ a. Ngwa ahụ anaghị eziga ihe ọ bụla na netwọkụ.</string>
+
+    <string name="notification_action_reply">Zaghachi</string>
+    <string name="notification_action_mark_read">Kaa akara ka ọ na-agụ</string>
+    <string name="notification_reply_label">Ozi</string>
+    <string name="notification_you">Ị</string>
+
+    <string name="widget_title">Ozi</string>
+    <string name="widget_empty">Enweghị ozi ma</string>
+    <string name="widget_no_permission">Enweghị ohere ịnweta ozi</string>
+    <string name="widget_no_permission_hint">Mepee ngwa ma hapụ ohere</string>
+    <string name="widget_description">Mkparịta ụka na nso nso a na ihuenyo ụlọ</string>
+    <string name="shortcut_new_message">Ozi ọhụrụ</string>
+    <string name="shortcut_archive">Ebe nchekwa</string>
+    <string name="shortcut_chat_long">Jiri %1$s kparịta ụka</string>
+</resources>

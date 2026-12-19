@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Ngā poroi</string>
+
+    <string name="search_label">Tūtaki</string>
+    <string name="action_clear_search">A tatara i te imiraa</string>
+    <string name="action_close_search">A opani i te imiraa</string>
+    <string name="action_more">Te tahi atu mau ohipa</string>
+    <string name="a11y_expanded">Ua faarahihia</string>
+    <string name="a11y_collapsed">Ua topa</string>
+    <string name="a11y_loading_messages">Te mau poro\'i</string>
+    <string name="conversations_empty_title">Aita â e poroi</string>
+    <string name="conversations_empty_subtitle">E itehia te mau SMS i ô nei</string>
+    <string name="conversations_search_empty">Aita e mea i itehia no te “%1$s”</string>
+    <string name="conversations_load_error">Aita e ti\'a ia faauta i te mau poro\'i</string>
+    <string name="conversation_unknown">Numera aita i itehia</string>
+    <string name="conversation_unread_a11y">Aita i tai\'ohia: %1$d</string>
+    <string name="conversation_select_prompt">Ma\'iti i te hoê aparauraa</string>
+    <string name="retry">A tamata faahou</string>
+
+    <string name="permission_rationale">No te tai\'o e no te hapono i te mau poro\'i, a farii i te mau SMS, te mau hoa, te niuniu paraparau, e te mau faaararaa</string>
+    <string name="permission_allow">Fa\'ahouriu</string>
+    <string name="permission_open_settings">A tatara i te mau faanahoraa</string>
+
+    <string name="default_sms_banner_title">E ere te faanahoraa SMS noa</string>
+    <string name="default_sms_banner_action">Faautu\'a ei mea noa</string>
+
+    <string name="chat_back">I muri</string>
+    <string name="chat_empty">Aita â e poroi</string>
+    <string name="chat_new_hint">A papa\'i i te poro\'i matamua</string>
+    <string name="chat_input_placeholder">Tā\'uru</string>
+    <string name="chat_send">Tuku</string>
+    <string name="chat_mms_placeholder">Poro\'a rave\'a haaparareraa (MMS)</string>
+    <string name="chat_status_sending">Te tonoraa</string>
+    <string name="chat_status_sent">Tātō</string>
+    <string name="chat_status_delivered">Fa\'a\'ōpu</string>
+    <string name="chat_status_not_delivered">Aita i horo\'ahia mai</string>
+    <string name="chat_status_failed">Aita i tonohia</string>
+    <string name="chat_sim_choose_title">Hapono mai</string>
+    <string name="chat_sim_default">SIM tau\'a</string>
+    <string name="chat_sim_default_with">SIM taunoa (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">A faariro i te mau poro\'i ei faanahoraa SMS no te tono</string>
+    <string name="chat_send_failed_permission">A vaiiho i te mau SMS ia hapono i te mau poro\'i</string>
+    <string name="chat_send_failed_generic">Aita i ti\'a ia tono i te poro\'i</string>
+    <string name="chat_load_error">Aita e ti\'a ia faauta i te mau poro\'i</string>
+
+    <string name="new_message_title">Poro\'i apî</string>
+    <string name="new_message_phone_label">Te numera niuniu</string>
+    <string name="new_message_start">Tuhia</string>
+    <string name="cancel">Tautea</string>
+
+    <string name="notification_channel_messages">Ngā poroi</string>
+    <string name="notification_channel_description">SMS i roto mai</string>
+
+    <string name="date_today">I teie nei</string>
+    <string name="date_yesterday">ʻApaʻau</string>
+
+    <string name="delete">Fa\'a\'ore</string>
+    <string name="chat_message_menu_copy">Copy</string>
+    <string name="chat_message_menu_delete">Fa\'a\'ore</string>
+    <string name="chat_delete_message_title">Tamau i te poroi?</string>
+    <string name="chat_delete_message_text">E tumâ - roa - hia te poroi.</string>
+    <string name="chat_delete_failed">Aita e ti\'a ia tumâ i te poro\'i</string>
+    <string name="chat_copied">Ua patahia</string>
+    <string name="chat_retry_action">A tamata faahou i te tono</string>
+    <string name="chat_action_call">Tāhiti</string>
+    <string name="chat_action_contact">A tatara i te farereiraa</string>
+    <string name="chat_action_add_contact">Tāpiri ki nga hoa</string>
+
+    <string name="conversations_menu_delete">A tumâ i te aparauraa</string>
+    <string name="conversations_delete_title">Tumâ i te aparauraa?</string>
+    <string name="conversations_delete_text">E tumâ-mua-hia te mau poro\'i atoa e %1$s.</string>
+    <string name="conversations_deleted">Ua tumâhia te aparauraa</string>
+    <string name="conversations_delete_failed">Aita i ti\'a ia tumâ i te aparauraa</string>
+    <string name="conversations_action_settings">Te mau faanahoraa</string>
+    <string name="conversations_menu_archive">Fa\'ahorohoro</string>
+    <string name="conversations_menu_unarchive">Tapa\'oraa</string>
+    <string name="conversations_menu_block">Numera block</string>
+    <string name="conversations_block_title">Numera block?</string>
+    <string name="conversations_block_text">E hunahia te mau poro\'i no roto mai i te %1$s e eita outou e farii i te mau faaararaa.</string>
+    <string name="conversations_block_confirm">Pape</string>
+    <string name="conversations_archived">Ua tape\'ahia te aparauraa</string>
+    <string name="conversations_blocked">Ua opanihia te numera</string>
+
+    <string name="archive_title">Fa\'ahorohoro</string>
+    <string name="archive_empty_title">Aita e tao\'a i roto i te archive</string>
+    <string name="archive_empty_subtitle">E itehia te mau aparauraa ta outou i haapue i ô nei</string>
+    <string name="archive_load_error">Aita i ti\'a ia faauta i te mau haaputuputuraa</string>
+
+    <string name="blocked_title">Te mau numera opanihia</string>
+    <string name="blocked_empty_title">Aita e numera i opanihia</string>
+    <string name="blocked_empty_subtitle">E hunahia te mau poroi no roto mai i te mau numera opanihia e aita e faaara ia outou</string>
+    <string name="blocked_unblock">A tatara</string>
+    <string name="blocked_load_error">Aita e ti\'a ia faauta i te mau numera opanihia</string>
+
+    <string name="settings_title">Te mau faanahoraa</string>
+    <string name="settings_section_appearance">Tuhaʻa</string>
+    <string name="settings_theme_title">Pū</string>
+    <string name="settings_theme_system">Pūnaha</string>
+    <string name="settings_theme_light">Mōrī</string>
+    <string name="settings_theme_dark">Fa\'ahiahia</string>
+    <string name="settings_dynamic_color_title">Te mau tae hi\'opo\'a</string>
+    <string name="settings_dynamic_color_summary">A faaohipa i te mau hoho\'a i ni\'a i te Android 12 e apî a\'e</string>
+    <string name="settings_language">Reo</string>
+    <string name="settings_language_system">Reo faanahoraa</string>
+    <string name="language_search_empty">Aita e reo i itehia no te “%1$s”</string>
+    <string name="settings_section_notifications">Te mau faaararaa</string>
+    <string name="settings_notifications_title">Te mau faaararaa poro\'i tomo mai</string>
+    <string name="settings_notifications_summary">A faaite i te mau faaararaa e te mau pahonoraa vitiviti no te mau SMS apî</string>
+    <string name="settings_notification_channel">Te mau faanahoraa faaararaa o te rave\'a</string>
+    <string name="settings_notification_channel_summary">Eiaha e faahuehue i te reo, te aueueraa fenua, e te</string>
+    <string name="settings_section_default_sim">SIM tau\'a</string>
+    <string name="settings_default_sim_system">Te faanahoraa</string>
+    <string name="settings_section_widgets">Matapihi fare</string>
+    <string name="settings_add_widget_title">Tāpiri i te widget</string>
+    <string name="settings_add_widget_summary">Te mau aparauraa apî i ni\'a i te mata o te fare</string>
+    <string name="settings_section_about">I</string>
+    <string name="settings_version">Hu\'ahu\'a %1$s</string>
+    <string name="settings_about_privacy">I nia i teie ana\'e ravea, e taiohia e e tapeahia te mau poroi. Aita te faanahoraa e hapono ra i te hoê mea i nia i te faanahoraa.</string>
+
+    <string name="notification_action_reply">Vāhi</string>
+    <string name="notification_action_mark_read">Mark mai te tai\'oraa</string>
+    <string name="notification_reply_label">Tā\'uru</string>
+    <string name="notification_you">Oe</string>
+
+    <string name="widget_title">Ngā poroi</string>
+    <string name="widget_empty">Aita â e poroi</string>
+    <string name="widget_no_permission">Aita e rave\'a no te farii i te mau poro\'i</string>
+    <string name="widget_no_permission_hint">A tatara i te faanahoraa e a vaiiho ia tomo</string>
+    <string name="widget_description">Te mau aparauraa apî i ni\'a i te mata o te fare</string>
+    <string name="shortcut_new_message">Poro\'i apî</string>
+    <string name="shortcut_archive">Fa\'ahorohoro</string>
+    <string name="shortcut_chat_long">A paraparau e te %1$s</string>
+</resources>

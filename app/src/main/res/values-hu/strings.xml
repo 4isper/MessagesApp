@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Üzenetek</string>
+
+    <string name="search_label">Keresés</string>
+    <string name="action_clear_search">Keresés törlése</string>
+    <string name="action_close_search">Keresés bezárása</string>
+    <string name="action_more">További műveletek</string>
+    <string name="a11y_expanded">Kiterjesztett</string>
+    <string name="a11y_collapsed">Összeomlott</string>
+    <string name="a11y_loading_messages">Üzenetek betöltése</string>
+    <string name="conversations_empty_title">Még nincsenek üzenetek</string>
+    <string name="conversations_empty_subtitle">Itt jelennek meg a bejövő SMS-ek</string>
+    <string name="conversations_search_empty">Semmi sem található a következőhöz: „%1$s”</string>
+    <string name="conversations_load_error">Nem sikerült betölteni az üzeneteket</string>
+    <string name="conversation_unknown">Ismeretlen szám</string>
+    <string name="conversation_unread_a11y">Olvasatlan: %1$d</string>
+    <string name="conversation_select_prompt">Válasszon egy beszélgetést</string>
+    <string name="retry">Próbálja újra</string>
+
+    <string name="permission_rationale">Üzenetek olvasásához és küldéséhez engedélyezze az SMS-ekhez, névjegyekhez, telefonhoz és értesítésekhez való hozzáférést</string>
+    <string name="permission_allow">Engedélyezze</string>
+    <string name="permission_open_settings">Nyissa meg a beállításokat</string>
+
+    <string name="default_sms_banner_title">Nem az alapértelmezett SMS-alkalmazás</string>
+    <string name="default_sms_banner_action">Beállítás alapértelmezettként</string>
+
+    <string name="chat_back">Vissza</string>
+    <string name="chat_empty">Még nincsenek üzenetek</string>
+    <string name="chat_new_hint">Írd meg az első üzenetet</string>
+    <string name="chat_input_placeholder">Üzenet</string>
+    <string name="chat_send">Elküld</string>
+    <string name="chat_mms_placeholder">Médiaüzenet (MMS)</string>
+    <string name="chat_status_sending">Küldés</string>
+    <string name="chat_status_sent">Küldött</string>
+    <string name="chat_status_delivered">Szállítva</string>
+    <string name="chat_status_not_delivered">Nincs kézbesítve</string>
+    <string name="chat_status_failed">Nem küldték el</string>
+    <string name="chat_sim_choose_title">Küldés innen</string>
+    <string name="chat_sim_default">Alapértelmezett SIM</string>
+    <string name="chat_sim_default_with">Alapértelmezett SIM (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Legyen az Üzenetek az alapértelmezett küldendő SMS-alkalmazás</string>
+    <string name="chat_send_failed_permission">SMS-hozzáférés engedélyezése üzenetek küldéséhez</string>
+    <string name="chat_send_failed_generic">Nem sikerült elküldeni az üzenetet</string>
+    <string name="chat_load_error">Nem sikerült betölteni az üzeneteket</string>
+
+    <string name="new_message_title">Új üzenet</string>
+    <string name="new_message_phone_label">Telefonszám</string>
+    <string name="new_message_start">Írj</string>
+    <string name="cancel">Mégsem</string>
+
+    <string name="notification_channel_messages">Üzenetek</string>
+    <string name="notification_channel_description">Bejövő SMS</string>
+
+    <string name="date_today">Ma</string>
+    <string name="date_yesterday">Tegnap</string>
+
+    <string name="delete">Töröl</string>
+    <string name="chat_message_menu_copy">Másolat</string>
+    <string name="chat_message_menu_delete">Töröl</string>
+    <string name="chat_delete_message_title">Törli az üzenetet?</string>
+    <string name="chat_delete_message_text">Az üzenet véglegesen törlődik.</string>
+    <string name="chat_delete_failed">Nem sikerült törölni az üzenetet</string>
+    <string name="chat_copied">Másolva</string>
+    <string name="chat_retry_action">Próbálja újra a küldést</string>
+    <string name="chat_action_call">Hívás</string>
+    <string name="chat_action_contact">Nyissa meg a kapcsolatot</string>
+    <string name="chat_action_add_contact">Hozzáadás a névjegyekhez</string>
+
+    <string name="conversations_menu_delete">Beszélgetés törlése</string>
+    <string name="conversations_delete_title">Törli a beszélgetést?</string>
+    <string name="conversations_delete_text">A(z) %1$s összes üzenete véglegesen törlődik.</string>
+    <string name="conversations_deleted">Beszélgetés törölve</string>
+    <string name="conversations_delete_failed">Nem sikerült törölni a beszélgetést</string>
+    <string name="conversations_action_settings">Beállítások elemre</string>
+    <string name="conversations_menu_archive">Archívum</string>
+    <string name="conversations_menu_unarchive">Archiválás megszüntetése</string>
+    <string name="conversations_menu_block">Blokkszám</string>
+    <string name="conversations_block_title">Szám letiltása?</string>
+    <string name="conversations_block_text">A(z) %1$s üzenetei el lesznek rejtve, és Ön nem kap értesítést.</string>
+    <string name="conversations_block_confirm">Tömb</string>
+    <string name="conversations_archived">A beszélgetés archiválva</string>
+    <string name="conversations_blocked">A szám blokkolva</string>
+
+    <string name="archive_title">Archívum</string>
+    <string name="archive_empty_title">Az archívum üres</string>
+    <string name="archive_empty_subtitle">Itt jelennek meg az archivált beszélgetések</string>
+    <string name="archive_load_error">Nem sikerült betölteni az archívumot</string>
+
+    <string name="blocked_title">Blokkolt számok</string>
+    <string name="blocked_empty_title">Nincsenek letiltott számok</string>
+    <string name="blocked_empty_subtitle">A blokkolt számokról érkező üzenetek rejtettek, és nem értesítenek</string>
+    <string name="blocked_unblock">Blokkolás feloldása</string>
+    <string name="blocked_load_error">Nem sikerült betölteni a blokkolt számokat</string>
+
+    <string name="settings_title">Beállítások elemre</string>
+    <string name="settings_section_appearance">Megjelenés</string>
+    <string name="settings_theme_title">Téma</string>
+    <string name="settings_theme_system">Rendszer</string>
+    <string name="settings_theme_light">Fény</string>
+    <string name="settings_theme_dark">Sötét</string>
+    <string name="settings_dynamic_color_title">Dinamikus színek</string>
+    <string name="settings_dynamic_color_summary">Használja a háttérkép színeit Android 12 és újabb rendszeren</string>
+    <string name="settings_language">Nyelv</string>
+    <string name="settings_language_system">Rendszer nyelve</string>
+    <string name="language_search_empty">Nem található nyelv a következőhöz: „%1$s”</string>
+    <string name="settings_section_notifications">Értesítések</string>
+    <string name="settings_notifications_title">Bejövő üzenetek értesítései</string>
+    <string name="settings_notifications_summary">Értesítések megjelenítése és gyors válasz az új SMS-ekre</string>
+    <string name="settings_notification_channel">A rendszer értesítési beállításai</string>
+    <string name="settings_notification_channel_summary">Hang, rezgés és Ne zavarjanak</string>
+    <string name="settings_section_default_sim">Alapértelmezett SIM</string>
+    <string name="settings_default_sim_system">Rendszer alapértelmezett</string>
+    <string name="settings_section_widgets">Kezdőképernyő</string>
+    <string name="settings_add_widget_title">Widget hozzáadása</string>
+    <string name="settings_add_widget_summary">Legutóbbi beszélgetések a kezdőképernyőn</string>
+    <string name="settings_section_about">Körülbelül</string>
+    <string name="settings_version">%1$s verzió</string>
+    <string name="settings_about_privacy">Az üzeneteket a rendszer csak ezen az eszközön olvassa és tárolja. Az alkalmazás semmit nem küld a hálózatnak.</string>
+
+    <string name="notification_action_reply">Válasz</string>
+    <string name="notification_action_mark_read">Megjelölés olvasottként</string>
+    <string name="notification_reply_label">Üzenet</string>
+    <string name="notification_you">Te</string>
+
+    <string name="widget_title">Üzenetek</string>
+    <string name="widget_empty">Még nincsenek üzenetek</string>
+    <string name="widget_no_permission">Nincs hozzáférés az üzenetekhez</string>
+    <string name="widget_no_permission_hint">Nyissa meg az alkalmazást, és engedélyezze a hozzáférést</string>
+    <string name="widget_description">Legutóbbi beszélgetések a kezdőképernyőn</string>
+    <string name="shortcut_new_message">Új üzenet</string>
+    <string name="shortcut_archive">Archívum</string>
+    <string name="shortcut_chat_long">Csevegés: %1$s</string>
+</resources>

@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Správy</string>
+
+    <string name="search_label">Hľadať</string>
+    <string name="action_clear_search">Vymazať vyhľadávanie</string>
+    <string name="action_close_search">Zavrieť vyhľadávanie</string>
+    <string name="action_more">Viac akcií</string>
+    <string name="a11y_expanded">Rozšírené</string>
+    <string name="a11y_collapsed">Zrútené</string>
+    <string name="a11y_loading_messages">Načítavajú sa správy</string>
+    <string name="conversations_empty_title">Zatiaľ žiadne správy</string>
+    <string name="conversations_empty_subtitle">Tu sa zobrazia prichádzajúce SMS</string>
+    <string name="conversations_search_empty">Nenašlo sa nič pre „%1$s“</string>
+    <string name="conversations_load_error">Správy sa nepodarilo načítať</string>
+    <string name="conversation_unknown">Neznáme číslo</string>
+    <string name="conversation_unread_a11y">Neprečítané: %1$d</string>
+    <string name="conversation_select_prompt">Vyberte konverzáciu</string>
+    <string name="retry">Skúste to znova</string>
+
+    <string name="permission_rationale">Ak chcete čítať a odosielať správy, povoľte prístup k SMS, kontaktom, telefónu a upozorneniam</string>
+    <string name="permission_allow">Povoliť</string>
+    <string name="permission_open_settings">Otvorte nastavenia</string>
+
+    <string name="default_sms_banner_title">Nie je to predvolená aplikácia pre SMS</string>
+    <string name="default_sms_banner_action">Nastaviť ako predvolené</string>
+
+    <string name="chat_back">Späť</string>
+    <string name="chat_empty">Zatiaľ žiadne správy</string>
+    <string name="chat_new_hint">Napíšte prvú správu</string>
+    <string name="chat_input_placeholder">Správa</string>
+    <string name="chat_send">Odoslať</string>
+    <string name="chat_mms_placeholder">Mediálna správa (MMS)</string>
+    <string name="chat_status_sending">Odosielanie</string>
+    <string name="chat_status_sent">Odoslané</string>
+    <string name="chat_status_delivered">Doručené</string>
+    <string name="chat_status_not_delivered">Nedoručené</string>
+    <string name="chat_status_failed">Neposlané</string>
+    <string name="chat_sim_choose_title">Odoslať z</string>
+    <string name="chat_sim_default">Predvolená SIM karta</string>
+    <string name="chat_sim_default_with">Predvolená SIM karta (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Nastavte Správy ako predvolenú aplikáciu na odosielanie SMS</string>
+    <string name="chat_send_failed_permission">Povoliť prístup k SMS na odosielanie správ</string>
+    <string name="chat_send_failed_generic">Správu sa nepodarilo odoslať</string>
+    <string name="chat_load_error">Správy sa nepodarilo načítať</string>
+
+    <string name="new_message_title">Nová správa</string>
+    <string name="new_message_phone_label">Telefónne číslo</string>
+    <string name="new_message_start">Napíšte</string>
+    <string name="cancel">Zrušiť</string>
+
+    <string name="notification_channel_messages">Správy</string>
+    <string name="notification_channel_description">Prichádzajúce SMS</string>
+
+    <string name="date_today">Dnes</string>
+    <string name="date_yesterday">včera</string>
+
+    <string name="delete">Odstrániť</string>
+    <string name="chat_message_menu_copy">Kopírovať</string>
+    <string name="chat_message_menu_delete">Odstrániť</string>
+    <string name="chat_delete_message_title">Odstrániť správu?</string>
+    <string name="chat_delete_message_text">Správa bude natrvalo odstránená.</string>
+    <string name="chat_delete_failed">Správu sa nepodarilo odstrániť</string>
+    <string name="chat_copied">Skopírované</string>
+    <string name="chat_retry_action">Skúste odoslať znova</string>
+    <string name="chat_action_call">Zavolajte</string>
+    <string name="chat_action_contact">Otvorte kontakt</string>
+    <string name="chat_action_add_contact">Pridať do kontaktov</string>
+
+    <string name="conversations_menu_delete">Odstrániť konverzáciu</string>
+    <string name="conversations_delete_title">Chcete odstrániť konverzáciu?</string>
+    <string name="conversations_delete_text">Všetky správy s %1$s budú natrvalo odstránené.</string>
+    <string name="conversations_deleted">Konverzácia bola odstránená</string>
+    <string name="conversations_delete_failed">Konverzáciu sa nepodarilo odstrániť</string>
+    <string name="conversations_action_settings">Nastavenia</string>
+    <string name="conversations_menu_archive">Archív</string>
+    <string name="conversations_menu_unarchive">Zrušiť archiváciu</string>
+    <string name="conversations_menu_block">Číslo bloku</string>
+    <string name="conversations_block_title">Číslo bloku?</string>
+    <string name="conversations_block_text">Správy od používateľa %1$s budú skryté a nebudete dostávať upozornenia.</string>
+    <string name="conversations_block_confirm">Blokovať</string>
+    <string name="conversations_archived">Konverzácia bola archivovaná</string>
+    <string name="conversations_blocked">Číslo je zablokované</string>
+
+    <string name="archive_title">Archív</string>
+    <string name="archive_empty_title">Archív je prázdny</string>
+    <string name="archive_empty_subtitle">Tu sa zobrazia konverzácie, ktoré archivujete</string>
+    <string name="archive_load_error">Archív sa nepodarilo načítať</string>
+
+    <string name="blocked_title">Blokované čísla</string>
+    <string name="blocked_empty_title">Žiadne blokované čísla</string>
+    <string name="blocked_empty_subtitle">Správy z blokovaných čísel sú skryté a neupozorňujú vás</string>
+    <string name="blocked_unblock">Odblokovať</string>
+    <string name="blocked_load_error">Nepodarilo sa načítať blokované čísla</string>
+
+    <string name="settings_title">Nastavenia</string>
+    <string name="settings_section_appearance">Vzhľad</string>
+    <string name="settings_theme_title">Téma</string>
+    <string name="settings_theme_system">systém</string>
+    <string name="settings_theme_light">Svetlo</string>
+    <string name="settings_theme_dark">Tmavý</string>
+    <string name="settings_dynamic_color_title">Dynamické farby</string>
+    <string name="settings_dynamic_color_summary">Použite farby tapety v systéme Android 12 a novšom</string>
+    <string name="settings_language">Jazyk</string>
+    <string name="settings_language_system">Systémový jazyk</string>
+    <string name="language_search_empty">Pre dopyt „%1$s“ sa nenašli žiadne jazyky</string>
+    <string name="settings_section_notifications">Upozornenia</string>
+    <string name="settings_notifications_title">Upozornenia na prichádzajúce správy</string>
+    <string name="settings_notifications_summary">Zobrazovať upozornenia a rýchlo odpovedať na nové SMS</string>
+    <string name="settings_notification_channel">Nastavenia upozornení systému</string>
+    <string name="settings_notification_channel_summary">Zvuk, vibrácie a režim Nerušiť</string>
+    <string name="settings_section_default_sim">Predvolená SIM karta</string>
+    <string name="settings_default_sim_system">Predvolené nastavenie systému</string>
+    <string name="settings_section_widgets">Domovská obrazovka</string>
+    <string name="settings_add_widget_title">Pridať miniaplikáciu</string>
+    <string name="settings_add_widget_summary">Nedávne konverzácie na domovskej obrazovke</string>
+    <string name="settings_section_about">O</string>
+    <string name="settings_version">Verzia %1$s</string>
+    <string name="settings_about_privacy">Správy sa čítajú a ukladajú iba na tomto zariadení. Aplikácia neposiela nič do siete.</string>
+
+    <string name="notification_action_reply">Odpovedzte</string>
+    <string name="notification_action_mark_read">Označiť ako prečítané</string>
+    <string name="notification_reply_label">Správa</string>
+    <string name="notification_you">vy</string>
+
+    <string name="widget_title">Správy</string>
+    <string name="widget_empty">Zatiaľ žiadne správy</string>
+    <string name="widget_no_permission">Žiadny prístup k správam</string>
+    <string name="widget_no_permission_hint">Otvorte aplikáciu a povoľte prístup</string>
+    <string name="widget_description">Nedávne konverzácie na domovskej obrazovke</string>
+    <string name="shortcut_new_message">Nová správa</string>
+    <string name="shortcut_archive">Archív</string>
+    <string name="shortcut_chat_long">Rozhovor s používateľom %1$s</string>
+</resources>

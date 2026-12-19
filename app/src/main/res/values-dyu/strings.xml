@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Cikanw</string>
+
+    <string name="search_label">Ɲini</string>
+    <string name="action_clear_search">ɲinini jɔɔsi</string>
+    <string name="action_close_search">ɲinini datugu</string>
+    <string name="action_more">Kɛwale wɛrɛw</string>
+    <string name="a11y_expanded">A bonyana</string>
+    <string name="a11y_collapsed">A benna</string>
+    <string name="a11y_loading_messages">Ka cikanw don</string>
+    <string name="conversations_empty_title">Cikan si ma sɔrɔ fɔlɔ</string>
+    <string name="conversations_empty_subtitle">SMS minw be na, u bena bɔ yan .</string>
+    <string name="conversations_search_empty">Foyi ma sɔrɔ “%1$s” kama.</string>
+    <string name="conversations_load_error">Ti se ka cikanw don</string>
+    <string name="conversation_unknown">Jateden min ma lɔn</string>
+    <string name="conversation_unread_a11y">A ma kalan: %1$d</string>
+    <string name="conversation_select_prompt">Barokɛcogo dɔ sugandi .</string>
+    <string name="retry">A lajɛ tugun</string>
+
+    <string name="permission_rationale">Ka cikanw kalan ani k’u ci, a to mɔgɔw ka se ka SMS, mɔgɔw, telefɔni ani kunnafoniw sɔrɔ .</string>
+    <string name="permission_allow">Dabɔ</string>
+    <string name="permission_open_settings">Paramɛtiriw dayɛlɛ</string>
+
+    <string name="default_sms_banner_title">SMS porogramu kɔrɔman tɛ .</string>
+    <string name="default_sms_banner_action">A bila i n’a fɔ a ka kan ka kɛ cogo min na</string>
+
+    <string name="chat_back">Kɔfɛ</string>
+    <string name="chat_empty">Cikan si ma sɔrɔ fɔlɔ</string>
+    <string name="chat_new_hint">Cikan fɔlɔ sɛbɛ .</string>
+    <string name="chat_input_placeholder">Ci</string>
+    <string name="chat_send">Ci</string>
+    <string name="chat_mms_placeholder">Kunnafonidi cikan (MMS)</string>
+    <string name="chat_status_sending">Ka ci</string>
+    <string name="chat_status_sent">A ci la</string>
+    <string name="chat_status_delivered">Jiginnin</string>
+    <string name="chat_status_not_delivered">A ma di</string>
+    <string name="chat_status_failed">A ma ci</string>
+    <string name="chat_sim_choose_title">Ci ka bɔ</string>
+    <string name="chat_sim_default">SIM fɔlɔ</string>
+    <string name="chat_sim_default_with">SIM kɔrɔman (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">A’ ye Messages kɛ SMS porogramu ye min be se ka ci .</string>
+    <string name="chat_send_failed_permission">A to SMS ka se ka cikanw ci</string>
+    <string name="chat_send_failed_generic">Ti se ka cikan ci</string>
+    <string name="chat_load_error">Ti se ka cikanw don</string>
+
+    <string name="new_message_title">Cikan kura</string>
+    <string name="new_message_phone_label">Telefɔni nimɔrɔ</string>
+    <string name="new_message_start">Sɛbɛn</string>
+    <string name="cancel">weleku</string>
+
+    <string name="notification_channel_messages">Cikanw</string>
+    <string name="notification_channel_description">SMS min be donna</string>
+
+    <string name="date_today">Bi</string>
+    <string name="date_yesterday">Kunu</string>
+
+    <string name="delete">Ka jɔsi</string>
+    <string name="chat_message_menu_copy">Kopi</string>
+    <string name="chat_message_menu_delete">Ka jɔsi</string>
+    <string name="chat_delete_message_title">Ka cikan jɔsi wa?</string>
+    <string name="chat_delete_message_text">O cikan bena tunu pewu.</string>
+    <string name="chat_delete_failed">A ma se ka cikan nin jɔsi</string>
+    <string name="chat_copied">A kopi kɛra</string>
+    <string name="chat_retry_action">A ɲini ka ci tugun</string>
+    <string name="chat_action_call">Weele</string>
+    <string name="chat_action_contact">Aw ka ɲɔgɔnye dayɛlɛ</string>
+    <string name="chat_action_add_contact">A fara mɔgɔw kan</string>
+
+    <string name="conversations_menu_delete">Baro jɔsi</string>
+    <string name="conversations_delete_title">Yala i be baro jɔsi wa?</string>
+    <string name="conversations_delete_text">Cikan minw bɛɛ be ni %1$s ye, u bena tunu pewu.</string>
+    <string name="conversations_deleted">Baro jɔsira</string>
+    <string name="conversations_delete_failed">A ma se ka baro nin jɔsi</string>
+    <string name="conversations_action_settings">Paramɛtiriw</string>
+    <string name="conversations_menu_archive">Sɛbɛmarayɔrɔ</string>
+    <string name="conversations_menu_unarchive">Fɛɛn marayɔrɔ bɔ</string>
+    <string name="conversations_menu_block">Blɔki nimɔrɔ</string>
+    <string name="conversations_block_title">Blɔki nimɔrɔ wa?</string>
+    <string name="conversations_block_text">Cikan minw bɔra %1$s la, u bena dogo ani i tina kunnafoniw sɔrɔ.</string>
+    <string name="conversations_block_confirm">Latɔn</string>
+    <string name="conversations_archived">Baro minw kɛra, u marala</string>
+    <string name="conversations_blocked">Nimero balila</string>
+
+    <string name="archive_title">Sɛbɛmarayɔrɔ</string>
+    <string name="archive_empty_title">Fɛɛn marayɔrɔ lakolon lo</string>
+    <string name="archive_empty_subtitle">I be baro minw mara, u bena bɔ yan .</string>
+    <string name="archive_load_error">Ti se ka sɛbɛnmarayɔrɔ ladon</string>
+
+    <string name="blocked_title">Jateden minw balila</string>
+    <string name="blocked_empty_title">Nimero minw datugunin tɛ</string>
+    <string name="blocked_empty_subtitle">Nimero balininw ka cikanw dogonin lo ani u t’i lalɔnniya</string>
+    <string name="blocked_unblock">A dayɛlɛ</string>
+    <string name="blocked_load_error">Jateden balininw ma se ka don</string>
+
+    <string name="settings_title">Paramɛtiriw</string>
+    <string name="settings_section_appearance">Yecogo</string>
+    <string name="settings_theme_title">Dakun</string>
+    <string name="settings_theme_system">Sisitɛmu</string>
+    <string name="settings_theme_light">Fɛgɛman</string>
+    <string name="settings_theme_dark">Dibi</string>
+    <string name="settings_dynamic_color_title">Kulɛri minw be yɛlɛmayɛlɛma</string>
+    <string name="settings_dynamic_color_summary">Baara kɛ ni yɔrɔ kulɛriw ye minw be sɔrɔ Android 12 ani kuraw kan .</string>
+    <string name="settings_language">Kan</string>
+    <string name="settings_language_system">Sisitɛmu kan</string>
+    <string name="language_search_empty">Kaan si ma sɔrɔ “%1$s” kama.</string>
+    <string name="settings_section_notifications">Ladilikanw</string>
+    <string name="settings_notifications_title">Laseli cikan minw be na</string>
+    <string name="settings_notifications_summary">Ladilikanw yira ani SMS kuraw jaabi joona</string>
+    <string name="settings_notification_channel">Sisitɛmu kunnafoni paramɛtiriw</string>
+    <string name="settings_notification_channel_summary">Mankan, yɛrɛyɛrɛ ani Kana mɔgɔ tɔɔrɔ</string>
+    <string name="settings_section_default_sim">SIM fɔlɔ</string>
+    <string name="settings_default_sim_system">Sisitɛmu kɔrɔman</string>
+    <string name="settings_section_widgets">Ekran min be boon kɔnɔ</string>
+    <string name="settings_add_widget_title">Widget fara a kan</string>
+    <string name="settings_add_widget_summary">Baro minw kɛra kɔsa la, u be sɔrɔ ekran fɔlɔ kan .</string>
+    <string name="settings_section_about">Kan</string>
+    <string name="settings_version">%1$s yɛlɛmani</string>
+    <string name="settings_about_privacy">O minan dɔrɔn lo be cikanw kalan ani k’u mara. O porogramu tɛ foyi ci réseau ma.</string>
+
+    <string name="notification_action_reply">Jaabili</string>
+    <string name="notification_action_mark_read">Mark i n’a fɔ a kalanna</string>
+    <string name="notification_reply_label">Ci</string>
+    <string name="notification_you">I</string>
+
+    <string name="widget_title">Cikanw</string>
+    <string name="widget_empty">Cikan si ma sɔrɔ fɔlɔ</string>
+    <string name="widget_no_permission">Cikanw sɔrɔli tɛ yen</string>
+    <string name="widget_no_permission_hint">App dayɛlɛ ani a to a ka don .</string>
+    <string name="widget_description">Baro minw kɛra kɔsa la, u be sɔrɔ ekran fɔlɔ kan .</string>
+    <string name="shortcut_new_message">Cikan kura</string>
+    <string name="shortcut_archive">Sɛbɛmarayɔrɔ</string>
+    <string name="shortcut_chat_long">Kumaɲɔgɔnya kɛ ni %1$s ye</string>
+</resources>

@@ -1,7 +1,9 @@
 package com.m4isper.messagesapp
 
+import android.content.Context
 import android.content.Intent
 import android.graphics.Color
+import android.os.Build
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.SystemBarStyle
@@ -17,6 +19,9 @@ import com.m4isper.messagesapp.domain.model.AppSettings
 import com.m4isper.messagesapp.presentation.intent.StartRequest
 import com.m4isper.messagesapp.presentation.intent.startActionOf
 import com.m4isper.messagesapp.presentation.navigation.MessagesNavHost
+import com.m4isper.messagesapp.presentation.settings.LocaleManagerSystemAppLanguage
+import com.m4isper.messagesapp.presentation.settings.SharedPrefsAppLanguageStore
+import com.m4isper.messagesapp.presentation.settings.withAppLanguage
 import com.m4isper.messagesapp.presentation.shortcuts.ConversationShortcuts
 import com.m4isper.messagesapp.presentation.widget.MessagesWidgetProvider
 import com.m4isper.messagesapp.presentation.widget.WidgetConversations
@@ -25,16 +30,33 @@ import com.m4isper.messagesapp.ui.theme.MessagesAppTheme
 import dev.zacsweers.metrox.viewmodel.LocalMetroViewModelFactory
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
 
 class MainActivity : ComponentActivity() {
     private var requestCounter = 0L
     private val startRequests = MutableStateFlow<StartRequest?>(null)
 
+    override fun attachBaseContext(newBase: Context) {
+        // Язык может меняться и с системной страницы «Язык приложения» (Android 13+):
+        // хранилище синхронизируем до выбора локали, иначе fallback возьмёт устаревшее.
+        syncStoredAppLanguage(newBase)
+        super.attachBaseContext(newBase.withAppLanguage())
+    }
+
+    /** Держит хранилище языка равным системному выбору, чтобы fallback после «языка системы» не воскресил старый. */
+    private fun syncStoredAppLanguage(context: Context) {
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU) return
+        val store = SharedPrefsAppLanguageStore(context)
+        val system = LocaleManagerSystemAppLanguage(context).current()
+        if (system != store.language) store.language = system
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         if (savedInstanceState == null) publishStartAction(intent)
         syncWidgetsAndShortcuts()
+        syncLanguageSetting()
         // Превью виджета для списка виджетов: не чаще раза в час, вне критического пути.
         WidgetPreviews.publishIfStale(this)
         MessagesWidgetProvider.refreshIfLanguageChanged(this)
@@ -58,7 +80,10 @@ class MainActivity : ComponentActivity() {
                     darkTheme = darkTheme,
                     dynamicColor = settings.dynamicColor,
                 ) {
-                    MessagesNavHost(startRequest = startRequest)
+                    MessagesNavHost(
+                        startRequest = startRequest,
+                        onRestartRequired = { recreate() },
+                    )
                 }
             }
         }
@@ -78,10 +103,21 @@ class MainActivity : ComponentActivity() {
                 .observeConversationList()
                 .distinctUntilChanged()
                 .collect { list ->
-                    if (!WidgetConversations.publish(list.active)) return@collect
+                    WidgetConversations.publish(applicationContext, list.active)
                     ConversationShortcuts.update(applicationContext, list.active)
                     MessagesWidgetProvider.refresh(applicationContext)
                 }
+        }
+    }
+
+    /** Настройки показывают выбранный язык: после смены с системной страницы актуализируем настройку. */
+    private fun syncLanguageSetting() {
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU) return
+        val graph = (applicationContext as? MessagesApplication)?.appGraph ?: return
+        lifecycleScope.launch {
+            val system = LocaleManagerSystemAppLanguage(applicationContext).current()
+            val settings = graph.observeSettings().first()
+            if (settings.appLanguage != system) graph.setAppLanguage(system)
         }
     }
 

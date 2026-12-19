@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Sõnumid</string>
+
+    <string name="search_label">Otsi</string>
+    <string name="action_clear_search">Tühjenda otsing</string>
+    <string name="action_close_search">Sule otsing</string>
+    <string name="action_more">Rohkem toiminguid</string>
+    <string name="a11y_expanded">Laiendatud</string>
+    <string name="a11y_collapsed">Varises kokku</string>
+    <string name="a11y_loading_messages">Sõnumite laadimine</string>
+    <string name="conversations_empty_title">Sõnumeid pole veel</string>
+    <string name="conversations_empty_subtitle">Sissetulevad SMS-id kuvatakse siin</string>
+    <string name="conversations_search_empty">Päringule „%1$s” ei leitud midagi</string>
+    <string name="conversations_load_error">Sõnumeid ei saanud laadida</string>
+    <string name="conversation_unknown">Tundmatu number</string>
+    <string name="conversation_unread_a11y">Lugemata: %1$d</string>
+    <string name="conversation_select_prompt">Valige vestlus</string>
+    <string name="retry">Proovi uuesti</string>
+
+    <string name="permission_rationale">Sõnumite lugemiseks ja saatmiseks lubage juurdepääs SMS-idele, kontaktidele, telefonile ja märguannetele</string>
+    <string name="permission_allow">Luba</string>
+    <string name="permission_open_settings">Ava seaded</string>
+
+    <string name="default_sms_banner_title">Pole SMS-i vaikerakendus</string>
+    <string name="default_sms_banner_action">Määra vaikeväärtuseks</string>
+
+    <string name="chat_back">Tagasi</string>
+    <string name="chat_empty">Sõnumeid pole veel</string>
+    <string name="chat_new_hint">Kirjutage esimene sõnum</string>
+    <string name="chat_input_placeholder">Sõnum</string>
+    <string name="chat_send">Saada</string>
+    <string name="chat_mms_placeholder">Meediasõnum (MMS)</string>
+    <string name="chat_status_sending">Saatmine</string>
+    <string name="chat_status_sent">Saadetud</string>
+    <string name="chat_status_delivered">Tarnitud</string>
+    <string name="chat_status_not_delivered">Ei tarnitud</string>
+    <string name="chat_status_failed">Ei saadetud</string>
+    <string name="chat_sim_choose_title">Saada aadressilt</string>
+    <string name="chat_sim_default">Vaike-SIM</string>
+    <string name="chat_sim_default_with">Vaike-SIM (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Muutke Messages saatmiseks SMS-ide vaikerakenduseks</string>
+    <string name="chat_send_failed_permission">Lubage sõnumite saatmiseks juurdepääs SMS-idele</string>
+    <string name="chat_send_failed_generic">Sõnumit ei saanud saata</string>
+    <string name="chat_load_error">Sõnumeid ei saanud laadida</string>
+
+    <string name="new_message_title">Uus sõnum</string>
+    <string name="new_message_phone_label">Telefoninumber</string>
+    <string name="new_message_start">Kirjutage</string>
+    <string name="cancel">Tühista</string>
+
+    <string name="notification_channel_messages">Sõnumid</string>
+    <string name="notification_channel_description">Sissetulevad SMS-id</string>
+
+    <string name="date_today">Täna</string>
+    <string name="date_yesterday">eile</string>
+
+    <string name="delete">Kustuta</string>
+    <string name="chat_message_menu_copy">Kopeeri</string>
+    <string name="chat_message_menu_delete">Kustuta</string>
+    <string name="chat_delete_message_title">Kas kustutada sõnum?</string>
+    <string name="chat_delete_message_text">Sõnum kustutatakse jäädavalt.</string>
+    <string name="chat_delete_failed">Sõnumit ei saanud kustutada</string>
+    <string name="chat_copied">Kopeeritud</string>
+    <string name="chat_retry_action">Proovige uuesti saata</string>
+    <string name="chat_action_call">Helista</string>
+    <string name="chat_action_contact">Ava kontakt</string>
+    <string name="chat_action_add_contact">Lisa kontaktidesse</string>
+
+    <string name="conversations_menu_delete">Kustuta vestlus</string>
+    <string name="conversations_delete_title">Kas kustutada vestlus?</string>
+    <string name="conversations_delete_text">Kõik kirjad %1$s-iga kustutatakse jäädavalt.</string>
+    <string name="conversations_deleted">Vestlus on kustutatud</string>
+    <string name="conversations_delete_failed">Vestlust ei saanud kustutada</string>
+    <string name="conversations_action_settings">Seaded</string>
+    <string name="conversations_menu_archive">Arhiiv</string>
+    <string name="conversations_menu_unarchive">Tühista arhiveerimine</string>
+    <string name="conversations_menu_block">Blokeeri number</string>
+    <string name="conversations_block_title">Kas blokeerida number?</string>
+    <string name="conversations_block_text">Sõnumid kasutajalt %1$s peidetakse ja te ei saa märguandeid.</string>
+    <string name="conversations_block_confirm">Blokeeri</string>
+    <string name="conversations_archived">Vestlus arhiiviti</string>
+    <string name="conversations_blocked">Number blokeeritud</string>
+
+    <string name="archive_title">Arhiiv</string>
+    <string name="archive_empty_title">Arhiiv on tühi</string>
+    <string name="archive_empty_subtitle">Arhiivitud vestlused kuvatakse siin</string>
+    <string name="archive_load_error">Arhiivi ei saanud laadida</string>
+
+    <string name="blocked_title">Blokeeritud numbrid</string>
+    <string name="blocked_empty_title">Blokeeritud numbreid pole</string>
+    <string name="blocked_empty_subtitle">Blokeeritud numbrite sõnumid on peidetud ja ei teavita teid</string>
+    <string name="blocked_unblock">Deblokeerige</string>
+    <string name="blocked_load_error">Blokeeritud numbreid ei saanud laadida</string>
+
+    <string name="settings_title">Seaded</string>
+    <string name="settings_section_appearance">Välimus</string>
+    <string name="settings_theme_title">Teema</string>
+    <string name="settings_theme_system">Süsteem</string>
+    <string name="settings_theme_light">Valgus</string>
+    <string name="settings_theme_dark">Tume</string>
+    <string name="settings_dynamic_color_title">Dünaamilised värvid</string>
+    <string name="settings_dynamic_color_summary">Kasutage Android 12 ja uuemate versioonide taustapildi värve</string>
+    <string name="settings_language">Keel</string>
+    <string name="settings_language_system">Süsteemi keel</string>
+    <string name="language_search_empty">„%1$s” jaoks ei leitud ühtegi keelt</string>
+    <string name="settings_section_notifications">Märguanded</string>
+    <string name="settings_notifications_title">Sissetulevate sõnumite märguanded</string>
+    <string name="settings_notifications_summary">Kuva teated ja kiire vastus uutele SMS-idele</string>
+    <string name="settings_notification_channel">Süsteemi teavitusseaded</string>
+    <string name="settings_notification_channel_summary">Heli, vibratsioon ja režiim Mitte segada</string>
+    <string name="settings_section_default_sim">Vaike-SIM</string>
+    <string name="settings_default_sim_system">Süsteemi vaikeseade</string>
+    <string name="settings_section_widgets">Avakuva</string>
+    <string name="settings_add_widget_title">Lisa vidin</string>
+    <string name="settings_add_widget_summary">Viimased vestlused avakuval</string>
+    <string name="settings_section_about">Umbes</string>
+    <string name="settings_version">Versioon %1$s</string>
+    <string name="settings_about_privacy">Sõnumeid loetakse ja salvestatakse ainult selles seadmes. Rakendus ei saada võrku midagi.</string>
+
+    <string name="notification_action_reply">Vasta</string>
+    <string name="notification_action_mark_read">Märgi loetuks</string>
+    <string name="notification_reply_label">Sõnum</string>
+    <string name="notification_you">Sina</string>
+
+    <string name="widget_title">Sõnumid</string>
+    <string name="widget_empty">Sõnumeid pole veel</string>
+    <string name="widget_no_permission">Sõnumitele pole juurdepääsu</string>
+    <string name="widget_no_permission_hint">Avage rakendus ja lubage juurdepääs</string>
+    <string name="widget_description">Viimased vestlused avakuval</string>
+    <string name="shortcut_new_message">Uus sõnum</string>
+    <string name="shortcut_archive">Arhiiv</string>
+    <string name="shortcut_chat_long">Vestelge kasutajaga %1$s</string>
+</resources>

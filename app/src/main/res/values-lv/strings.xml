@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Ziņojumi</string>
+
+    <string name="search_label">Meklēt</string>
+    <string name="action_clear_search">Notīrīt meklēšanu</string>
+    <string name="action_close_search">Aizvērt meklēšanu</string>
+    <string name="action_more">Vairāk darbību</string>
+    <string name="a11y_expanded">Izvērsts</string>
+    <string name="a11y_collapsed">Sabruka</string>
+    <string name="a11y_loading_messages">Notiek ziņojumu ielāde</string>
+    <string name="conversations_empty_title">Vēl nav ziņojumu</string>
+    <string name="conversations_empty_subtitle">Šeit tiks parādītas ienākošās SMS</string>
+    <string name="conversations_search_empty">Vaicājumam “%1$s” nekas netika atrasts</string>
+    <string name="conversations_load_error">Nevarēja ielādēt ziņojumus</string>
+    <string name="conversation_unknown">Nezināms numurs</string>
+    <string name="conversation_unread_a11y">Nelasīti: %1$d</string>
+    <string name="conversation_select_prompt">Izvēlieties sarunu</string>
+    <string name="retry">Mēģiniet vēlreiz</string>
+
+    <string name="permission_rationale">Lai lasītu un nosūtītu ziņas, atļaujiet piekļuvi īsziņām, kontaktpersonām, tālrunim un paziņojumiem</string>
+    <string name="permission_allow">Atļaut</string>
+    <string name="permission_open_settings">Atveriet iestatījumus</string>
+
+    <string name="default_sms_banner_title">Nav noklusējuma SMS lietotne</string>
+    <string name="default_sms_banner_action">Iestatīt kā noklusējumu</string>
+
+    <string name="chat_back">Atpakaļ</string>
+    <string name="chat_empty">Vēl nav ziņojumu</string>
+    <string name="chat_new_hint">Uzrakstiet pirmo ziņu</string>
+    <string name="chat_input_placeholder">Ziņa</string>
+    <string name="chat_send">Sūtīt</string>
+    <string name="chat_mms_placeholder">Multivides ziņa (MMS)</string>
+    <string name="chat_status_sending">Nosūtīšana</string>
+    <string name="chat_status_sent">Nosūtīts</string>
+    <string name="chat_status_delivered">Piegādāts</string>
+    <string name="chat_status_not_delivered">Nav piegādāts</string>
+    <string name="chat_status_failed">Nav nosūtīts</string>
+    <string name="chat_sim_choose_title">Sūtīt no</string>
+    <string name="chat_sim_default">Noklusējuma SIM</string>
+    <string name="chat_sim_default_with">Noklusējuma SIM karte (%1$s)</string>
+    <string name="chat_sim_fallback">SIM karte %1$d</string>
+    <string name="chat_send_failed_not_default">Iestatiet lietotni Ziņojumi par noklusējuma īsziņu lietotni</string>
+    <string name="chat_send_failed_permission">Atļaut piekļuvi SMS, lai nosūtītu ziņas</string>
+    <string name="chat_send_failed_generic">Nevarēja nosūtīt ziņojumu</string>
+    <string name="chat_load_error">Nevarēja ielādēt ziņojumus</string>
+
+    <string name="new_message_title">Jauna ziņa</string>
+    <string name="new_message_phone_label">Tālruņa numurs</string>
+    <string name="new_message_start">Rakstiet</string>
+    <string name="cancel">Atcelt</string>
+
+    <string name="notification_channel_messages">Ziņojumi</string>
+    <string name="notification_channel_description">Ienākošās SMS</string>
+
+    <string name="date_today">Šodien</string>
+    <string name="date_yesterday">vakar</string>
+
+    <string name="delete">Dzēst</string>
+    <string name="chat_message_menu_copy">Kopēt</string>
+    <string name="chat_message_menu_delete">Dzēst</string>
+    <string name="chat_delete_message_title">Vai dzēst ziņojumu?</string>
+    <string name="chat_delete_message_text">Ziņa tiks neatgriezeniski izdzēsta.</string>
+    <string name="chat_delete_failed">Nevarēja izdzēst ziņojumu</string>
+    <string name="chat_copied">Kopēts</string>
+    <string name="chat_retry_action">Mēģiniet sūtīt vēlreiz</string>
+    <string name="chat_action_call">Zvaniet</string>
+    <string name="chat_action_contact">Atvērt kontaktpersonu</string>
+    <string name="chat_action_add_contact">Pievienot kontaktiem</string>
+
+    <string name="conversations_menu_delete">Dzēst sarunu</string>
+    <string name="conversations_delete_title">Vai dzēst sarunu?</string>
+    <string name="conversations_delete_text">Visi ziņojumi ar %1$s tiks neatgriezeniski izdzēsti.</string>
+    <string name="conversations_deleted">Saruna dzēsta</string>
+    <string name="conversations_delete_failed">Nevarēja izdzēst sarunu</string>
+    <string name="conversations_action_settings">Iestatījumi</string>
+    <string name="conversations_menu_archive">Arhīvs</string>
+    <string name="conversations_menu_unarchive">Atarhivēt</string>
+    <string name="conversations_menu_block">Bloķēt numuru</string>
+    <string name="conversations_block_title">Bloķēt numuru?</string>
+    <string name="conversations_block_text">Ziņojumi no %1$s tiks paslēpti, un jūs nesaņemsit paziņojumus.</string>
+    <string name="conversations_block_confirm">Bloķēt</string>
+    <string name="conversations_archived">Saruna ir arhivēta</string>
+    <string name="conversations_blocked">Numurs bloķēts</string>
+
+    <string name="archive_title">Arhīvs</string>
+    <string name="archive_empty_title">Arhīvs ir tukšs</string>
+    <string name="archive_empty_subtitle">Šeit tiks parādītas jūsu arhivētās sarunas</string>
+    <string name="archive_load_error">Nevarēja ielādēt arhīvu</string>
+
+    <string name="blocked_title">Bloķēti numuri</string>
+    <string name="blocked_empty_title">Nav bloķētu numuru</string>
+    <string name="blocked_empty_subtitle">Ziņojumi no bloķētiem numuriem ir paslēpti un jums par to netiek paziņots</string>
+    <string name="blocked_unblock">Atbloķēt</string>
+    <string name="blocked_load_error">Nevarēja ielādēt bloķētos numurus</string>
+
+    <string name="settings_title">Iestatījumi</string>
+    <string name="settings_section_appearance">Izskats</string>
+    <string name="settings_theme_title">Tēma</string>
+    <string name="settings_theme_system">Sistēma</string>
+    <string name="settings_theme_light">Gaisma</string>
+    <string name="settings_theme_dark">Tumšs</string>
+    <string name="settings_dynamic_color_title">Dinamiskas krāsas</string>
+    <string name="settings_dynamic_color_summary">Izmantojiet fona tapetes krāsas operētājsistēmā Android 12 un jaunākās versijās</string>
+    <string name="settings_language">Valoda</string>
+    <string name="settings_language_system">Sistēmas valoda</string>
+    <string name="language_search_empty">Vaicājumam “%1$s” nav atrasta neviena valoda</string>
+    <string name="settings_section_notifications">Paziņojumi</string>
+    <string name="settings_notifications_title">Ienākošo ziņojumu paziņojumi</string>
+    <string name="settings_notifications_summary">Rādīt paziņojumus un ātru atbildi uz jaunām īsziņām</string>
+    <string name="settings_notification_channel">Sistēmas paziņojumu iestatījumi</string>
+    <string name="settings_notification_channel_summary">Skaņa, vibrācija un režīms Netraucēt</string>
+    <string name="settings_section_default_sim">Noklusējuma SIM</string>
+    <string name="settings_default_sim_system">Sistēmas noklusējums</string>
+    <string name="settings_section_widgets">Sākuma ekrāns</string>
+    <string name="settings_add_widget_title">Pievienojiet logrīku</string>
+    <string name="settings_add_widget_summary">Pēdējās sarunas sākuma ekrānā</string>
+    <string name="settings_section_about">Par</string>
+    <string name="settings_version">Versija %1$s</string>
+    <string name="settings_about_privacy">Ziņojumi tiek lasīti un saglabāti tikai šajā ierīcē. Programma neko nesūta tīklam.</string>
+
+    <string name="notification_action_reply">Atbildēt</string>
+    <string name="notification_action_mark_read">Atzīmēt kā izlasītu</string>
+    <string name="notification_reply_label">Ziņa</string>
+    <string name="notification_you">Tu</string>
+
+    <string name="widget_title">Ziņojumi</string>
+    <string name="widget_empty">Vēl nav ziņojumu</string>
+    <string name="widget_no_permission">Nav piekļuves ziņojumiem</string>
+    <string name="widget_no_permission_hint">Atveriet lietotni un atļaujiet piekļuvi</string>
+    <string name="widget_description">Pēdējās sarunas sākuma ekrānā</string>
+    <string name="shortcut_new_message">Jauna ziņa</string>
+    <string name="shortcut_archive">Arhīvs</string>
+    <string name="shortcut_chat_long">Tērzējiet ar %1$s</string>
+</resources>

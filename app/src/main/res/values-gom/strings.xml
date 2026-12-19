@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">संदेश</string>
+
+    <string name="search_label">सोद</string>
+    <string name="action_clear_search">सोद स्पश्ट करचो</string>
+    <string name="action_close_search">सोद बंद करात</string>
+    <string name="action_more">चड कृती</string>
+    <string name="a11y_expanded">विस्तारीत केला</string>
+    <string name="a11y_collapsed">कोसळ्ळें</string>
+    <string name="a11y_loading_messages">संदेश लोड करप</string>
+    <string name="conversations_empty_title">अजून मेसेज नात</string>
+    <string name="conversations_empty_subtitle">येवपी एसएमएस हांगा दिसतले</string>
+    <string name="conversations_search_empty">“%1$s” खातीर कांयच मेळूंक ना.</string>
+    <string name="conversations_load_error">संदेश लोड करूंक शकले नात</string>
+    <string name="conversation_unknown">अज्ञात क्रमांक</string>
+    <string name="conversation_unread_a11y">वाचूंक ना: %1$d</string>
+    <string name="conversation_select_prompt">संवाद निवडात</string>
+    <string name="retry">परतून यत्न करात</string>
+
+    <string name="permission_rationale">संदेश वाचपाक आनी धाडपाक, एसएमएस, संपर्क, फोन आनी अधिसुचोवण्यो ऍक्सॅस करपाक परवानगी दिवची</string>
+    <string name="permission_allow">मान्यताय</string>
+    <string name="permission_open_settings">सेटिंग्ज उगडात</string>
+
+    <string name="default_sms_banner_title">डिफॉल्ट एसएमएस अॅप न्हय</string>
+    <string name="default_sms_banner_action">मुलभूत म्हणून सेट करात</string>
+
+    <string name="chat_back">फाटीं</string>
+    <string name="chat_empty">अजून मेसेज नात</string>
+    <string name="chat_new_hint">पयलो संदेश बरोवचो</string>
+    <string name="chat_input_placeholder">संदेश</string>
+    <string name="chat_send">धाडप</string>
+    <string name="chat_mms_placeholder">मिडिया संदेश (एमएमएस) 1.1.</string>
+    <string name="chat_status_sending">धाडप</string>
+    <string name="chat_status_sent">धाडलें</string>
+    <string name="chat_status_delivered">धाडलें</string>
+    <string name="chat_status_not_delivered">पावोवंक ना</string>
+    <string name="chat_status_failed">धाडलो ना</string>
+    <string name="chat_sim_choose_title">पासून धाडचें</string>
+    <string name="chat_sim_default">डिफॉल्ट सिम</string>
+    <string name="chat_sim_default_with">मुलभूत सिम (%1$s) 1.1.</string>
+    <string name="chat_sim_fallback">सिम %1$d</string>
+    <string name="chat_send_failed_not_default">संदेश धाडपाचो मुलभूत एसएमएस ऍप्लिकेशन करात</string>
+    <string name="chat_send_failed_permission">संदेश धाडपाक एसएमएस प्रवेशाक परवानगी दिवची</string>
+    <string name="chat_send_failed_generic">संदेश धाडूंक शकलो ना</string>
+    <string name="chat_load_error">संदेश लोड करूंक शकले नात</string>
+
+    <string name="new_message_title">नवो संदेश</string>
+    <string name="new_message_phone_label">फोन नंबर</string>
+    <string name="new_message_start">बरोवप</string>
+    <string name="cancel">रद्द</string>
+
+    <string name="notification_channel_messages">संदेश</string>
+    <string name="notification_channel_description">येवपी एसएमएस</string>
+
+    <string name="date_today">आयज</string>
+    <string name="date_yesterday">काल</string>
+
+    <string name="delete">वगळावचें</string>
+    <string name="chat_message_menu_copy">प्रत करप</string>
+    <string name="chat_message_menu_delete">वगळावचें</string>
+    <string name="chat_delete_message_title">संदेश काडून उडोवप?</string>
+    <string name="chat_delete_message_text">संदेश कायमचे काडून उडयतले.</string>
+    <string name="chat_delete_failed">संदेश काडून उडोवंक शकलो ना</string>
+    <string name="chat_copied">प्रत केल्लें</string>
+    <string name="chat_retry_action">धाडपाचो परतून यत्न करात</string>
+    <string name="chat_action_call">कॉल</string>
+    <string name="chat_action_contact">उक्तो संपर्क</string>
+    <string name="chat_action_add_contact">संपर्कांत जोडप</string>
+
+    <string name="conversations_menu_delete">संवाद काडून उडोवप</string>
+    <string name="conversations_delete_title">संवाद काडून उडोवप?</string>
+    <string name="conversations_delete_text">%1$s आशिल्ले सगळे संदेश कायमचे काडून उडयतले.</string>
+    <string name="conversations_deleted">संवाद काडून उडयलो</string>
+    <string name="conversations_delete_failed">संवाद काडून उडोवंक शकलो ना</string>
+    <string name="conversations_action_settings">सेटिंग्ज</string>
+    <string name="conversations_menu_archive">संग्रह</string>
+    <string name="conversations_menu_unarchive">संग्रहीत ना करप</string>
+    <string name="conversations_menu_block">ब्लॉक क्रमांक</string>
+    <string name="conversations_block_title">ब्लॉक क्रमांक?</string>
+    <string name="conversations_block_text">%1$s कडल्यान संदेश लिपयतले आनी तुमकां अधिसुचोवण्यो मेळच्यो नात.</string>
+    <string name="conversations_block_confirm">आडावचें</string>
+    <string name="conversations_archived">संवाद संग्रहीत केला</string>
+    <string name="conversations_blocked">क्रमांक आडायला</string>
+
+    <string name="archive_title">संग्रह</string>
+    <string name="archive_empty_title">संग्रह रितें आसा</string>
+    <string name="archive_empty_subtitle">तुमी संग्रहीत केल्लीं संवादां हांगा दिसतलीं</string>
+    <string name="archive_load_error">संग्रह लोड करूंक शकलो ना</string>
+
+    <string name="blocked_title">आडायल्ले क्रमांक</string>
+    <string name="blocked_empty_title">ब्लॉक केल्ले क्रमांक ना</string>
+    <string name="blocked_empty_subtitle">आडायल्ल्या क्रमांकांतल्यान येवपी संदेश लिपल्यात आनी तुमकां कळयना</string>
+    <string name="blocked_unblock">अनब्लॉक करचें</string>
+    <string name="blocked_load_error">आडायल्ले क्रमांक लोड करूंक शकले नात</string>
+
+    <string name="settings_title">सेटिंग्ज</string>
+    <string name="settings_section_appearance">दिसप</string>
+    <string name="settings_theme_title">माथाळो</string>
+    <string name="settings_theme_system">प्रणाली</string>
+    <string name="settings_theme_light">उजवाड</string>
+    <string name="settings_theme_dark">काळोख</string>
+    <string name="settings_dynamic_color_title">गतिशील रंग</string>
+    <string name="settings_dynamic_color_summary">एंड्रॉयड 12 आनी नव्याचेर वॉलपेपर रंग वापरात</string>
+    <string name="settings_language">भास</string>
+    <string name="settings_language_system">प्रणाली भास</string>
+    <string name="language_search_empty">“%1$s” खातीर भासो मेळूंक ना.</string>
+    <string name="settings_section_notifications">अधिसुचोवण्यो</string>
+    <string name="settings_notifications_title">येवपी संदेश अधिसुचोवण्यो</string>
+    <string name="settings_notifications_summary">नव्या एसएमएस खातीर अधिसुचोवण्यो दाखोवच्यो आनी बेगीन जाप दिवची</string>
+    <string name="settings_notification_channel">प्रणाली अधिसुचोवणी मांडावळी</string>
+    <string name="settings_notification_channel_summary">आवाज, कंपन आनी डू नॉट डिस्टर्ब</string>
+    <string name="settings_section_default_sim">डिफॉल्ट सिम</string>
+    <string name="settings_default_sim_system">प्रणाली मुलभूत</string>
+    <string name="settings_section_widgets">होम स्क्रीन</string>
+    <string name="settings_add_widget_title">विजेट जोडचें</string>
+    <string name="settings_add_widget_summary">होम स्क्रीनाचेर हालींच्या काळांतलीं संवादां</string>
+    <string name="settings_section_about">संबंदीं</string>
+    <string name="settings_version">आवृत्ती %1$s</string>
+    <string name="settings_about_privacy">संदेश फकत ह्या डिव्हायसाचेर वाचतात आनी सांठयतात. अॅप नेटवर्काक कांयच धाडना.</string>
+
+    <string name="notification_action_reply">जाप दिवप</string>
+    <string name="notification_action_mark_read">वाचले तशें चिन्न करात</string>
+    <string name="notification_reply_label">संदेश</string>
+    <string name="notification_you">तूं</string>
+
+    <string name="widget_title">संदेश</string>
+    <string name="widget_empty">अजून मेसेज नात</string>
+    <string name="widget_no_permission">संदेशांचो प्रवेश ना</string>
+    <string name="widget_no_permission_hint">ऍप्लिकेशन उगडात आनी प्रवेशाक परवानगी दिवची</string>
+    <string name="widget_description">होम स्क्रीनाचेर हालींच्या काळांतलीं संवादां</string>
+    <string name="shortcut_new_message">नवो संदेश</string>
+    <string name="shortcut_archive">संग्रह</string>
+    <string name="shortcut_chat_long">%1$s कडेन गप्पा मारात</string>
+</resources>

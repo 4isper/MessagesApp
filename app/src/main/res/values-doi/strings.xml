@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">संदेश दे</string>
+
+    <string name="search_label">तपाश</string>
+    <string name="action_clear_search">खोज साफ करो</string>
+    <string name="action_close_search">खोज बंद करो</string>
+    <string name="action_more">होर एक्शन करो</string>
+    <string name="a11y_expanded">विस्तारित कीता</string>
+    <string name="a11y_collapsed">ढह गया</string>
+    <string name="a11y_loading_messages">संदेश लोड हो रहे हैं</string>
+    <string name="conversations_empty_title">अजे तक कोई मैसेज नहीं</string>
+    <string name="conversations_empty_subtitle">आने आले एसएमएस इत्थें दिक्खे जाङन</string>
+    <string name="conversations_search_empty">“%1$s” लेई किश बी नेईं लब्भा।</string>
+    <string name="conversations_load_error">संदेश लोड नेईं करी सकेआ</string>
+    <string name="conversation_unknown">अनजान नंबर</string>
+    <string name="conversation_unread_a11y">Unread: %1$d</string>
+    <string name="conversation_select_prompt">इक गल्लबात चुनो</string>
+    <string name="retry">दोबारा कोशिश करो</string>
+
+    <string name="permission_rationale">संदेश पढ़ने ते भेजने लेई एसएमएस, संपर्क, फोन ते सूचनाएं तगर पुज्जने दी अनुमति देओ</string>
+    <string name="permission_allow">करन देओ</string>
+    <string name="permission_open_settings">सेटिंग्स खोलो</string>
+
+    <string name="default_sms_banner_title">डिफ़ॉल्ट एसएमएस ऐप नेईं</string>
+    <string name="default_sms_banner_action">डिफ़ॉल्ट दे रूप च सेट करो</string>
+
+    <string name="chat_back">पिच्छै</string>
+    <string name="chat_empty">अजे तक कोई मैसेज नहीं</string>
+    <string name="chat_new_hint">पैहला मैसेज लिखो</string>
+    <string name="chat_input_placeholder">सनेहा</string>
+    <string name="chat_send">भेजो</string>
+    <string name="chat_mms_placeholder">मीडिया संदेश (एमएमएस) ऐ।</string>
+    <string name="chat_status_sending">भेजते हुए</string>
+    <string name="chat_status_sent">भेजेआ गेदा</string>
+    <string name="chat_status_delivered">सपुर्द कीता गेआ</string>
+    <string name="chat_status_not_delivered">डिलीवर नहीं हुआ</string>
+    <string name="chat_status_failed">ना भेजा</string>
+    <string name="chat_sim_choose_title">से भेजें</string>
+    <string name="chat_sim_default">डिफ़ॉल्ट सिम</string>
+    <string name="chat_sim_default_with">डिफ़ॉल्ट सिम (%1$s) ऐ।</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">संदेश भेजने लेई डिफ़ॉल्ट एसएमएस ऐप बनाओ</string>
+    <string name="chat_send_failed_permission">संदेश भेजने लेई एसएमएस एक्सेस दी अनुमति देओ</string>
+    <string name="chat_send_failed_generic">मैसेज नहीं भेज सके</string>
+    <string name="chat_load_error">संदेश लोड नेईं करी सकेआ</string>
+
+    <string name="new_message_title">नया संदेश</string>
+    <string name="new_message_phone_label">फोन नंबर</string>
+    <string name="new_message_start">लिखो</string>
+    <string name="cancel">रद्द</string>
+
+    <string name="notification_channel_messages">संदेश दे</string>
+    <string name="notification_channel_description">आने आले एसएमएस</string>
+
+    <string name="date_today">अज्ज</string>
+    <string name="date_yesterday">पिछले रोज</string>
+
+    <string name="delete">म्हेसना</string>
+    <string name="chat_message_menu_copy">नकल करो</string>
+    <string name="chat_message_menu_delete">म्हेसना</string>
+    <string name="chat_delete_message_title">संदेश हटाओ ?</string>
+    <string name="chat_delete_message_text">संदेश स्थाई तौर उप्पर डिलीट होई जाग।</string>
+    <string name="chat_delete_failed">संदेश गी डिलीट नेईं करी सकेआ</string>
+    <string name="chat_copied">नकल की गई</string>
+    <string name="chat_retry_action">भेजने दी दुबारा कोशश करो</string>
+    <string name="chat_action_call">सद्दो</string>
+    <string name="chat_action_contact">खुला संपर्क</string>
+    <string name="chat_action_add_contact">संपर्कें च जोड़ो</string>
+
+    <string name="conversations_menu_delete">गल्लबात डिलीट करो</string>
+    <string name="conversations_delete_title">गल्लबात डिलीट करो ?</string>
+    <string name="conversations_delete_text">%1$s आह् ले सारे संदेश स्थाई रूप कन्नै हटाए जाङन.</string>
+    <string name="conversations_deleted">गल्लबात डिलीट हो गई</string>
+    <string name="conversations_delete_failed">गल्लबात गी डिलीट नेईं करी सकेआ</string>
+    <string name="conversations_action_settings">सेटिंग्स</string>
+    <string name="conversations_menu_archive">पुरालेख</string>
+    <string name="conversations_menu_unarchive">अनआर्काइव करना</string>
+    <string name="conversations_menu_block">ब्लॉक नंबर</string>
+    <string name="conversations_block_title">ब्लॉक नंबर दा ?</string>
+    <string name="conversations_block_text">%1$s थमां संदेश छिपे दे होङन ते तुसेंगी सूचनां नेईं मिलङन.</string>
+    <string name="conversations_block_confirm">ब्लाक</string>
+    <string name="conversations_archived">गल्लबात संग्रहीत कीती गेई</string>
+    <string name="conversations_blocked">नंबर ब्लॉक कर दित्ता</string>
+
+    <string name="archive_title">पुरालेख</string>
+    <string name="archive_empty_title">आर्काइव खाली ऐ</string>
+    <string name="archive_empty_subtitle">जेह् ड़ी गल्लबात तुस संग्रहीत करदे ओ ओह् इत्थै दिक्खी जाङन</string>
+    <string name="archive_load_error">संग्रह लोड नेईं होई सकेआ</string>
+
+    <string name="blocked_title">अवरुद्ध नंबर</string>
+    <string name="blocked_empty_title">कोई ब्लॉक नंबर नहीं</string>
+    <string name="blocked_empty_subtitle">ब्लॉक कीते गेदे नंबरें थमां संदेश छिपे दे न ते तुसेंगी सूचित नेईं करदे न</string>
+    <string name="blocked_unblock">अनब्लॉक कर दे</string>
+    <string name="blocked_load_error">ब्लॉक कीते गेदे नंबर लोड नेईं होई सके</string>
+
+    <string name="settings_title">सेटिंग्स</string>
+    <string name="settings_section_appearance">नुहार</string>
+    <string name="settings_theme_title">थीम</string>
+    <string name="settings_theme_system">करीना</string>
+    <string name="settings_theme_light">लो</string>
+    <string name="settings_theme_dark">न्हेरा</string>
+    <string name="settings_dynamic_color_title">गतिशील रंग</string>
+    <string name="settings_dynamic_color_summary">एंड्रॉयड 12 ते नमें पर वॉलपेपर रंगें दा इस्तेमाल करो</string>
+    <string name="settings_language">भाशा</string>
+    <string name="settings_language_system">सिस्टम लैंग्वेज</string>
+    <string name="language_search_empty">“%1$s” लेई कोई भाशा नेईं मिली।</string>
+    <string name="settings_section_notifications">सूचनाएं दी</string>
+    <string name="settings_notifications_title">आने आले संदेश सूचनाएं</string>
+    <string name="settings_notifications_summary">नमें एसएमएस लेई सूचनाएं ते त्वरित जवाब दस्सो</string>
+    <string name="settings_notification_channel">सिस्टम सूचना सेटिंग्स</string>
+    <string name="settings_notification_channel_summary">ध्वनि, कंपन ते परेशान नेईं करो</string>
+    <string name="settings_section_default_sim">डिफ़ॉल्ट सिम</string>
+    <string name="settings_default_sim_system">सिस्टम डिफ़ॉल्ट रूप कन्नै</string>
+    <string name="settings_section_widgets">होम स्क्रीन</string>
+    <string name="settings_add_widget_title">विजेट जोड़ो</string>
+    <string name="settings_add_widget_summary">होम स्क्रीन पर हाल दी गल्लबात</string>
+    <string name="settings_section_about">तकरीबन</string>
+    <string name="settings_version">संस्करण %1$s ऐ</string>
+    <string name="settings_about_privacy">संदेश सिर्फ इस डिवाइस पर गै पढ़े जंदे न ते संग्रहीत कीते जंदे न। ऐप नेटवर्क च किश बी नेईं भेजदा।</string>
+
+    <string name="notification_action_reply">परता</string>
+    <string name="notification_action_mark_read">पढ़े दे समान निशान लगाओ</string>
+    <string name="notification_reply_label">सनेहा</string>
+    <string name="notification_you">तूं</string>
+
+    <string name="widget_title">संदेश दे</string>
+    <string name="widget_empty">अजे तक कोई मैसेज नहीं</string>
+    <string name="widget_no_permission">संदेशें तगर पुज्ज नेईं</string>
+    <string name="widget_no_permission_hint">ऐप खोलो ते एक्सेस दी अनुमति देओ</string>
+    <string name="widget_description">होम स्क्रीन पर हाल दी गल्लबात</string>
+    <string name="shortcut_new_message">नया संदेश</string>
+    <string name="shortcut_archive">पुरालेख</string>
+    <string name="shortcut_chat_long">%1$s कन्नै गल्लबात करो</string>
+</resources>

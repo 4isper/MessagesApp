@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Thuchah te</string>
+
+    <string name="search_label">Zawng</string>
+    <string name="action_clear_search">Clear search rawh</string>
+    <string name="action_close_search">Close search rawh</string>
+    <string name="action_more">Thiltih tam zawk</string>
+    <string name="a11y_expanded">A zau zawk</string>
+    <string name="a11y_collapsed">A tlakbuak ta</string>
+    <string name="a11y_loading_messages">Message load mek a ni</string>
+    <string name="conversations_empty_title">Message a la awm lo</string>
+    <string name="conversations_empty_subtitle">Hetah hian incoming SMS a rawn lang ang</string>
+    <string name="conversations_search_empty">“%1$s” tan engmah hmuh tur a awm lo.</string>
+    <string name="conversations_load_error">Message a load thei lo</string>
+    <string name="conversation_unknown">Number hriat loh</string>
+    <string name="conversation_unread_a11y">Chhiar loh: %1$d</string>
+    <string name="conversation_select_prompt">Inbiakna tur thlang rawh</string>
+    <string name="retry">Ti leh rawh</string>
+
+    <string name="permission_rationale">Message chhiar leh thawn tur chuan SMS, contact, phone leh notification te hman phalsak tur a ni</string>
+    <string name="permission_allow">Phalsak</string>
+    <string name="permission_open_settings">Settings hawng rawh</string>
+
+    <string name="default_sms_banner_title">SMS app default a ni lo</string>
+    <string name="default_sms_banner_action">Default angin set rawh</string>
+
+    <string name="chat_back">Hnung</string>
+    <string name="chat_empty">Message a la awm lo</string>
+    <string name="chat_new_hint">Thuchah hmasa ber ziak rawh</string>
+    <string name="chat_input_placeholder">Thuthawn</string>
+    <string name="chat_send">Thawn</string>
+    <string name="chat_mms_placeholder">Media hmanga thuchah (MMS) .</string>
+    <string name="chat_status_sending">Sending a ni</string>
+    <string name="chat_status_sent">Thawn</string>
+    <string name="chat_status_delivered">Bungrua hlan</string>
+    <string name="chat_status_not_delivered">Delivery a ni lo</string>
+    <string name="chat_status_failed">A thawn lo</string>
+    <string name="chat_sim_choose_title">atang hian thawn rawh</string>
+    <string name="chat_sim_default">SIM hmasa ber a ni</string>
+    <string name="chat_sim_default_with">SIM hman dan tur (%1$s) .</string>
+    <string name="chat_sim_fallback">SIM %1$d a ni</string>
+    <string name="chat_send_failed_not_default">Messages hi SMS app thawn tur default-ah siam rawh</string>
+    <string name="chat_send_failed_permission">SMS hmanga message thawn theihna phalsak</string>
+    <string name="chat_send_failed_generic">Message a thawn thei lo</string>
+    <string name="chat_load_error">Message a load thei lo</string>
+
+    <string name="new_message_title">Thuchah thar</string>
+    <string name="new_message_phone_label">Phone number a ni</string>
+    <string name="new_message_start">Ziak</string>
+    <string name="cancel">Titawp</string>
+
+    <string name="notification_channel_messages">Thuchah te</string>
+    <string name="notification_channel_description">SMS lo lut te</string>
+
+    <string name="date_today">Vawiin</string>
+    <string name="date_yesterday">Nimin</string>
+
+    <string name="delete">Ti reh</string>
+    <string name="chat_message_menu_copy">Copy rawh</string>
+    <string name="chat_message_menu_delete">Ti reh</string>
+    <string name="chat_delete_message_title">Message delete tur em ni?</string>
+    <string name="chat_delete_message_text">Message chu a delete vek ang.</string>
+    <string name="chat_delete_failed">Message chu a delete thei lo</string>
+    <string name="chat_copied">Copy a ni tawh</string>
+    <string name="chat_retry_action">Sending hi han tum leh rawh</string>
+    <string name="chat_action_call">Ko</string>
+    <string name="chat_action_contact">Contact hawng rawh</string>
+    <string name="chat_action_add_contact">Contact-ah te dah belh rawh</string>
+
+    <string name="conversations_menu_delete">Inbiakna chu delete rawh</string>
+    <string name="conversations_delete_title">Inbiakna delete rawh?</string>
+    <string name="conversations_delete_text">%1$s nei message zawng zawng chu delete vek a ni ang.</string>
+    <string name="conversations_deleted">Inbiakna chu delete a ni</string>
+    <string name="conversations_delete_failed">Inbiakna chu a delete thei lo</string>
+    <string name="conversations_action_settings">Settings te pawh a awm</string>
+    <string name="conversations_menu_archive">Dahthatna</string>
+    <string name="conversations_menu_unarchive">Unarchive tih loh tur</string>
+    <string name="conversations_menu_block">Block number a ni</string>
+    <string name="conversations_block_title">Block number a awm em?</string>
+    <string name="conversations_block_text">%1$s atanga message lo lut chu a thup ang a, notification i dawng lo ang.</string>
+    <string name="conversations_block_confirm">Dang</string>
+    <string name="conversations_archived">Inbiakna archive a ni</string>
+    <string name="conversations_blocked">Number block a ni</string>
+
+    <string name="archive_title">Dahthatna</string>
+    <string name="archive_empty_title">Archive chu a khar vek tawh</string>
+    <string name="archive_empty_subtitle">I archive-a inbiakna te chu hetah hian a lang ang</string>
+    <string name="archive_load_error">Archive a load thei lo</string>
+
+    <string name="blocked_title">Number block a ni</string>
+    <string name="blocked_empty_title">Number block a awm lo</string>
+    <string name="blocked_empty_subtitle">Number block atanga message lo lutte chu a thup a, a hriattir lo che</string>
+    <string name="blocked_unblock">Unblock rawh</string>
+    <string name="blocked_load_error">Blocked number a load thei lo</string>
+
+    <string name="settings_title">Settings te pawh a awm</string>
+    <string name="settings_section_appearance">Landan</string>
+    <string name="settings_theme_title">Thupui</string>
+    <string name="settings_theme_system">Tihdan</string>
+    <string name="settings_theme_light">Eng</string>
+    <string name="settings_theme_dark">Thim</string>
+    <string name="settings_dynamic_color_title">Dynamic rawng hrang hrang</string>
+    <string name="settings_dynamic_color_summary">Android 12 leh a thar zawkah wallpaper rawng hmang rawh</string>
+    <string name="settings_language">Tawng</string>
+    <string name="settings_language_system">System tawng hman dan</string>
+    <string name="language_search_empty">“%1$s” tih tawngkam hmuh tur a awm lo.</string>
+    <string name="settings_section_notifications">Hriattirna te</string>
+    <string name="settings_notifications_title">Message lo lut tur hriattirna</string>
+    <string name="settings_notifications_summary">SMS thar dawng tur chuan notification leh quick reply entir rawh</string>
+    <string name="settings_notification_channel">System hriattirna settings a awm bawk</string>
+    <string name="settings_notification_channel_summary">Sound, vibration leh Tibuai suh</string>
+    <string name="settings_section_default_sim">SIM hmasa ber a ni</string>
+    <string name="settings_default_sim_system">System default a ni</string>
+    <string name="settings_section_widgets">Home screen ah a awm</string>
+    <string name="settings_add_widget_title">Widget a dah tel bawk</string>
+    <string name="settings_add_widget_summary">Tun hnaia home screen-a inbiakna te</string>
+    <string name="settings_section_about">Lam</string>
+    <string name="settings_version">Version %1$s a ni</string>
+    <string name="settings_about_privacy">Message hi he device-ah chauh hian chhiar leh dah a ni. App hian network ah engmah a thawn lo.</string>
+
+    <string name="notification_action_reply">Chhang</string>
+    <string name="notification_action_mark_read">Chhiar angin chhinchhiah rawh</string>
+    <string name="notification_reply_label">Thuthawn</string>
+    <string name="notification_you">Nangmah</string>
+
+    <string name="widget_title">Thuchah te</string>
+    <string name="widget_empty">Message a la awm lo</string>
+    <string name="widget_no_permission">Message hmuh theihna a awm lo</string>
+    <string name="widget_no_permission_hint">App hawng la, access phalsak rawh</string>
+    <string name="widget_description">Tun hnaia home screen-a inbiakna te</string>
+    <string name="shortcut_new_message">Thuchah thar</string>
+    <string name="shortcut_archive">Dahthatna</string>
+    <string name="shortcut_chat_long">%1$s nen inbiakna neihpui rawh</string>
+</resources>

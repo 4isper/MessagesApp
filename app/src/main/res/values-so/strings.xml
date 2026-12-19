@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Fariimaha</string>
+
+    <string name="search_label">Raadi</string>
+    <string name="action_clear_search">Nadiifi raadinta</string>
+    <string name="action_close_search">Xir raadinta</string>
+    <string name="action_more">Falalka badan</string>
+    <string name="a11y_expanded">Balaaray</string>
+    <string name="a11y_collapsed">dumay</string>
+    <string name="a11y_loading_messages">Soodejinaya fariimaha</string>
+    <string name="conversations_empty_title">Weli fariimo ma jiraan</string>
+    <string name="conversations_empty_subtitle">SMS soo socda ayaa ka muuqan doona halkan</string>
+    <string name="conversations_search_empty">Waxba looma helin \"%1$s\"</string>
+    <string name="conversations_load_error">Waa la rari waayay fariimaha</string>
+    <string name="conversation_unknown">Tirada aan la garanayn</string>
+    <string name="conversation_unread_a11y">Aan la akhriyin: %1$d</string>
+    <string name="conversation_select_prompt">Dooro wada hadal</string>
+    <string name="retry">Isku day</string>
+
+    <string name="permission_rationale">Si aad u akhrido oo aad u dirto fariimaha, oggolow gelitaanka SMS, xiriirada, telefoonka iyo ogeysiisyada</string>
+    <string name="permission_allow">Allow</string>
+    <string name="permission_open_settings">Dejinta fur</string>
+
+    <string name="default_sms_banner_title">Ma aha app SMS-ka caadiga ah</string>
+    <string name="default_sms_banner_action">U deji sidii hore</string>
+
+    <string name="chat_back">Dib u noqo</string>
+    <string name="chat_empty">Weli fariimo ma jiraan</string>
+    <string name="chat_new_hint">Qor fariinta ugu horeysa</string>
+    <string name="chat_input_placeholder">Fariinta</string>
+    <string name="chat_send">Dir</string>
+    <string name="chat_mms_placeholder">Fariinta warbaahinta (MMS)</string>
+    <string name="chat_status_sending">Diraya</string>
+    <string name="chat_status_sent">La diray</string>
+    <string name="chat_status_delivered">la keenay</string>
+    <string name="chat_status_not_delivered">Lama gaarsiin</string>
+    <string name="chat_status_failed">Lama dirin</string>
+    <string name="chat_sim_choose_title">Ka soo dir</string>
+    <string name="chat_sim_default">SIM-ka caadiga ah</string>
+    <string name="chat_sim_default_with">SIM-ka caadiga ah (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Fariimaha ka dhig abka SMS ee caadiga ah ee la diro</string>
+    <string name="chat_send_failed_permission">Oggolow geli SMS si loo diro fariimaha</string>
+    <string name="chat_send_failed_generic">Ma diri karin fariinta</string>
+    <string name="chat_load_error">Waa la rari waayay fariimaha</string>
+
+    <string name="new_message_title">Farriin cusub</string>
+    <string name="new_message_phone_label">Lambarka taleefanka</string>
+    <string name="new_message_start">Qor</string>
+    <string name="cancel">Jooji</string>
+
+    <string name="notification_channel_messages">Fariimaha</string>
+    <string name="notification_channel_description">SMS soo socda</string>
+
+    <string name="date_today">Maanta</string>
+    <string name="date_yesterday">Shalay</string>
+
+    <string name="delete">Tirtir</string>
+    <string name="chat_message_menu_copy">Nuqul</string>
+    <string name="chat_message_menu_delete">Tirtir</string>
+    <string name="chat_delete_message_title">Ma tirtirtaa fariinta?</string>
+    <string name="chat_delete_message_text">Fariinta waa la tirtiri doonaa si joogto ah.</string>
+    <string name="chat_delete_failed">Waa la tirtiri waayay fariinta</string>
+    <string name="chat_copied">la guuriyay</string>
+    <string name="chat_retry_action">Isku day inaad dirto</string>
+    <string name="chat_action_call">Wac</string>
+    <string name="chat_action_contact">Xiriir furan</string>
+    <string name="chat_action_add_contact">Ku dar xiriirada</string>
+
+    <string name="conversations_menu_delete">Tirtir wada hadalka</string>
+    <string name="conversations_delete_title">Ma tirtirtaa wada hadalka?</string>
+    <string name="conversations_delete_text">Dhammaan fariimaha wata %1$s waa la tirtiri doonaa si joogto ah.</string>
+    <string name="conversations_deleted">Sheekadii waa la tirtiray</string>
+    <string name="conversations_delete_failed">Waa la tirtiri waayay wada hadalka</string>
+    <string name="conversations_action_settings">Dejinta</string>
+    <string name="conversations_menu_archive">Kaydka</string>
+    <string name="conversations_menu_unarchive">Ka saar kaydka</string>
+    <string name="conversations_menu_block">Nambarka xannibaadda</string>
+    <string name="conversations_block_title">Nambarka xannibaadda?</string>
+    <string name="conversations_block_text">Farimaha %1$s waa la qarin doonaa mana heli doontid ogeysiisyo</string>
+    <string name="conversations_block_confirm">Block</string>
+    <string name="conversations_archived">Wada sheekaysiga waa la kaydiyay</string>
+    <string name="conversations_blocked">Lambarka waa la xiray</string>
+
+    <string name="archive_title">Kaydka</string>
+    <string name="archive_empty_title">Kaydka ayaa madhan</string>
+    <string name="archive_empty_subtitle">Wadahadalada aad kaydisay ayaa halkan kasoo muuqan doona</string>
+    <string name="archive_load_error">Ma rari karo kaydka</string>
+
+    <string name="blocked_title">Tirooyinka la xiray</string>
+    <string name="blocked_empty_title">Ma jiraan tiro xiran</string>
+    <string name="blocked_empty_subtitle">Farriimaha ka imanaya lambarrada la xannibay way qarsoon yihiin oo kuma wargeliyaan</string>
+    <string name="blocked_unblock">Furid</string>
+    <string name="blocked_load_error">Ma rari karo tirooyinka xiran</string>
+
+    <string name="settings_title">Dejinta</string>
+    <string name="settings_section_appearance">Muuqashada</string>
+    <string name="settings_theme_title">Dulucda</string>
+    <string name="settings_theme_system">Nidaamka</string>
+    <string name="settings_theme_light">Iftiin</string>
+    <string name="settings_theme_dark">Madow</string>
+    <string name="settings_dynamic_color_title">Midabada firfircoon</string>
+    <string name="settings_dynamic_color_summary">Isticmaal midabada gidaarka Android 12 iyo kuwa cusub</string>
+    <string name="settings_language">Luuqad</string>
+    <string name="settings_language_system">Luuqada nidaamka</string>
+    <string name="language_search_empty">Looma helin luqado \"%1$s\"</string>
+    <string name="settings_section_notifications">Ogeysiisyada</string>
+    <string name="settings_notifications_title">Ogeysiinta fariinta soo socota</string>
+    <string name="settings_notifications_summary">Muuji ogeysiisyo iyo jawaab degdeg ah SMS cusub</string>
+    <string name="settings_notification_channel">Dejinta ogeysiinta nidaamka</string>
+    <string name="settings_notification_channel_summary">Cod, gariir oo ha qasin</string>
+    <string name="settings_section_default_sim">SIM-ka caadiga ah</string>
+    <string name="settings_default_sim_system">Nadaamka habaysan</string>
+    <string name="settings_section_widgets">Shaashada guriga</string>
+    <string name="settings_add_widget_title">Ku dar widget</string>
+    <string name="settings_add_widget_summary">Sheekooyinkii u dambeeyay ee shaashadda guriga</string>
+    <string name="settings_section_about">Ku saabsan</string>
+    <string name="settings_version">Nooca %1$s</string>
+    <string name="settings_about_privacy">Farimaha waxaa lagu akhriyaa oo lagu kaydiyaa kaliya qalabkan. Appku waxba uma soo diro shabakada</string>
+
+    <string name="notification_action_reply">Ka jawaab</string>
+    <string name="notification_action_mark_read">U calaamadee sida loo akhriyay</string>
+    <string name="notification_reply_label">Fariinta</string>
+    <string name="notification_you">Adiga</string>
+
+    <string name="widget_title">Fariimaha</string>
+    <string name="widget_empty">Weli fariimo ma jiraan</string>
+    <string name="widget_no_permission">Ma gelayso fariimaha</string>
+    <string name="widget_no_permission_hint">Fur abka oo oggolow gelida</string>
+    <string name="widget_description">Sheekooyinkii u dambeeyay ee shaashadda guriga</string>
+    <string name="shortcut_new_message">Farriin cusub</string>
+    <string name="shortcut_archive">Kaydka</string>
+    <string name="shortcut_chat_long">La hadal %1$s</string>
+</resources>

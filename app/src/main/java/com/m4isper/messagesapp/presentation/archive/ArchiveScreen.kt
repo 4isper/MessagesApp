@@ -28,6 +28,7 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.presentation.common.Loadable
+import com.m4isper.messagesapp.presentation.common.format.displayLabel
 import com.m4isper.messagesapp.presentation.conversations.components.ConversationList
 import com.m4isper.messagesapp.presentation.incoming.IncomingSmsNotifier
 import com.m4isper.messagesapp.ui.components.ConfirmDialog
@@ -141,7 +142,7 @@ fun ArchiveScreen(
             text =
                 stringResource(
                     R.string.conversations_delete_text,
-                    conversation.title.ifBlank { stringResource(R.string.conversation_unknown) },
+                    conversation.title.ifBlank { stringResource(R.string.conversation_unknown) }.displayLabel(),
                 ),
             confirmLabel = stringResource(R.string.delete),
             onConfirm = {

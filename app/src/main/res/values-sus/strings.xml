@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Masenyi</string>
+
+    <string name="search_label">Fenfé</string>
+    <string name="action_clear_search">Fe fenfe raxara</string>
+    <string name="action_close_search">Fe fenfe balan</string>
+    <string name="action_more">Wali gbEtE</string>
+    <string name="a11y_expanded">A xun masa</string>
+    <string name="a11y_collapsed">A bara kana</string>
+    <string name="a11y_loading_messages">Masenyie rafefe</string>
+    <string name="conversations_empty_title">Masenyi yo mu na sinden</string>
+    <string name="conversations_empty_subtitle">SMS naxan fama minide be</string>
+    <string name="conversations_search_empty">Sese mu toxi “%1$s”</string>
+    <string name="conversations_load_error">Wo mu nOma masen gni raso de</string>
+    <string name="conversation_unknown">Yi buki xasabi kolon xi</string>
+    <string name="conversation_unread_a11y">Unread: %1$d</string>
+    <string name="conversation_select_prompt">Wo wOyEn sugandi</string>
+    <string name="retry">Wo man xa kata</string>
+
+    <string name="permission_rationale">Xa i wama masen gni xaran fe a nun i xa a rasanba, i lan ma i xa SMS, mixi kolon gni, telefone a nun masen gni sOtO</string>
+    <string name="permission_allow">Sagoé</string>
+    <string name="permission_open_settings">Settings rabi</string>
+
+    <string name="default_sms_banner_title">SMS appli mu a ra</string>
+    <string name="default_sms_banner_action">Wo xa a sa a singe ra</string>
+
+    <string name="chat_back">Ifari</string>
+    <string name="chat_empty">Masenyi yo mu na sinden</string>
+    <string name="chat_new_hint">Wo masen gni singe sEbE</string>
+    <string name="chat_input_placeholder">Gnounkhoui</string>
+    <string name="chat_send">Akhaninfé</string>
+    <string name="chat_mms_placeholder">Media message (MMS)</string>
+    <string name="chat_status_sending">A rasanfe</string>
+    <string name="chat_status_sent">Rasamba</string>
+    <string name="chat_status_delivered">Khakhili tidé mou na khèmbè</string>
+    <string name="chat_status_not_delivered">A mu soxi</string>
+    <string name="chat_status_failed">A mu xEnE</string>
+    <string name="chat_sim_choose_title">Wo rasanba kelife</string>
+    <string name="chat_sim_default">SIM singe</string>
+    <string name="chat_sim_default_with">SIM singe (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Wo xa masen gni findi SMS appli ra naxan xErE ma</string>
+    <string name="chat_send_failed_permission">SMS tinfe ala ko wo xa masen gni rasanba</string>
+    <string name="chat_send_failed_generic">A mu nOma masen gni rasan de</string>
+    <string name="chat_load_error">Wo mu nOma masen gni raso de</string>
+
+    <string name="new_message_title">Masenyi nEnE</string>
+    <string name="new_message_phone_label">Telefoni kOde</string>
+    <string name="new_message_start">Sebèlitifé</string>
+    <string name="cancel">abama</string>
+
+    <string name="notification_channel_messages">Masenyi</string>
+    <string name="notification_channel_description">SMS naxan fafe</string>
+
+    <string name="date_today">Too</string>
+    <string name="date_yesterday">Khoro</string>
+
+    <string name="delete">Éfacé</string>
+    <string name="chat_message_menu_copy">kopi</string>
+    <string name="chat_message_menu_delete">Éfacé</string>
+    <string name="chat_delete_message_title">Wo xa masen gni kana?</string>
+    <string name="chat_delete_message_text">Na masenyi bama nɛ abadan.</string>
+    <string name="chat_delete_failed">Wo mu nOma na masen gni kana de</string>
+    <string name="chat_copied">Kopi</string>
+    <string name="chat_retry_action">Wo kata wo xa a rasanba</string>
+    <string name="chat_action_call">Khili</string>
+    <string name="chat_action_contact">Kontakti rabi</string>
+    <string name="chat_action_add_contact">Wo xa wo boree sa</string>
+
+    <string name="conversations_menu_delete">Wo xa wOyEn yi kana</string>
+    <string name="conversations_delete_title">Wo xa wOyEn ba?</string>
+    <string name="conversations_delete_text">Masenyi birin naxee na %1$s e fama nE bade abadan.</string>
+    <string name="conversations_deleted">wOyEn gni bara kana</string>
+    <string name="conversations_delete_failed">Wo mu nOma wOyEn yi kana de</string>
+    <string name="conversations_action_settings">ParamEtrE</string>
+    <string name="conversations_menu_archive">Cé fori ragatakhi</string>
+    <string name="conversations_menu_unarchive">Archive rabolofe</string>
+    <string name="conversations_menu_block">Blok kEdi</string>
+    <string name="conversations_block_title">Block numéro?</string>
+    <string name="conversations_block_text">Masenyi kelife %1$s ma a nOxun ma nE a nun i mu fama masen gni sOtOde.</string>
+    <string name="conversations_block_confirm">Mikhi fouri rabodé</string>
+    <string name="conversations_archived">WoyEn gni ragataxi</string>
+    <string name="conversations_blocked">Numero bara kana</string>
+
+    <string name="archive_title">Cé fori ragatakhi</string>
+    <string name="archive_empty_title">Archive mu sese ra</string>
+    <string name="archive_empty_subtitle">Wo xa wOyEn yi buki kui a fama minide be</string>
+    <string name="archive_load_error">A mu nOma na buki ragatade</string>
+
+    <string name="blocked_title">Numéro bloqué</string>
+    <string name="blocked_empty_title">Numéro bloqué yo mu na</string>
+    <string name="blocked_empty_subtitle">Masenɲie naxee kelixi yi buki kui e nɔxunxi e mu wo rakolonma</string>
+    <string name="blocked_unblock">rabi</string>
+    <string name="blocked_load_error">A mu nOma kOde ra naxan nu bara kana</string>
+
+    <string name="settings_title">ParamEtrE</string>
+    <string name="settings_section_appearance">Tokima</string>
+    <string name="settings_theme_title">A khoungni na nakhan na</string>
+    <string name="settings_theme_system">Arabaki</string>
+    <string name="settings_theme_light">Tèdèkhè</string>
+    <string name="settings_theme_dark">Ayi forèkhi</string>
+    <string name="settings_dynamic_color_title">gningi sEmbE</string>
+    <string name="settings_dynamic_color_summary">Wo xa wallpaper gningi usi android 12 ma a nun a nEnE</string>
+    <string name="settings_language">Nènyi</string>
+    <string name="settings_language_system">SisitEmu xui</string>
+    <string name="language_search_empty">Xui yo mu toxi “%1$s” bE</string>
+    <string name="settings_section_notifications">Notifee</string>
+    <string name="settings_notifications_title">Masenyi naxan fafe</string>
+    <string name="settings_notifications_summary">Wo xa masen gni masen a nun wo xa yaabi mafuren SMS nEnE ma</string>
+    <string name="settings_notification_channel">SisitEm masen gni paramEtrE</string>
+    <string name="settings_notification_channel_summary">Xui, sEmbE kanafen a nun wo naxa mixi tOrO</string>
+    <string name="settings_section_default_sim">SIM singe</string>
+    <string name="settings_default_sim_system">SisitEm singe</string>
+    <string name="settings_section_widgets">Ekran singe</string>
+    <string name="settings_add_widget_title">Widget sa a fari</string>
+    <string name="settings_add_widget_summary">Yi wOyEn gni nEnE naxan nabaxi ecran singe ma</string>
+    <string name="settings_section_about">Micé afé</string>
+    <string name="settings_version">Version %1$s</string>
+    <string name="settings_about_privacy">Masenyi xaranma a man ragatama yi masini nan gbansan ma. Na appli mu sese rasanbama reso ma.</string>
+
+    <string name="notification_action_reply">Yabifé</string>
+    <string name="notification_action_mark_read">Wo xa a xaran</string>
+    <string name="notification_reply_label">Gnounkhoui</string>
+    <string name="notification_you">Wotan</string>
+
+    <string name="widget_title">Masenyi</string>
+    <string name="widget_empty">Masenyi yo mu na sinden</string>
+    <string name="widget_no_permission">Wo mu nOma masen gni sOtOde</string>
+    <string name="widget_no_permission_hint">Wo yi appli rabi a nun wo tin a sode</string>
+    <string name="widget_description">Yi wOyEn gni nEnE naxan nabaxi ecran singe ma</string>
+    <string name="shortcut_new_message">Masenyi nEnE</string>
+    <string name="shortcut_archive">Cé fori ragatakhi</string>
+    <string name="shortcut_chat_long">Wo nun %1$s wOyEn</string>
+</resources>

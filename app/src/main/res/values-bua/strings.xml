@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Мэдээсэлнүүд</string>
+
+    <string name="search_label">Бэдэрэлгэ</string>
+    <string name="action_clear_search">Бэдэрэлгэ сэбэрлэхэ</string>
+    <string name="action_close_search">Бэдэрэлгэ хааха</string>
+    <string name="action_more">Үшөө олон үйлэ хэрэгүүд</string>
+    <string name="a11y_expanded">Үргэдхэгдэһэн</string>
+    <string name="a11y_collapsed">Нурһан</string>
+    <string name="a11y_loading_messages">Мэдээсэлнүүдые ашаглажа байна</string>
+    <string name="conversations_empty_title">Мүнөө болотор мэдээсэл үгы</string>
+    <string name="conversations_empty_subtitle">Оролсоһон SMS эндэ харагдаха</string>
+    <string name="conversations_search_empty">“%1$s”-дэ юушье олдоогүй</string>
+    <string name="conversations_load_error">Мэдээсэлнүүдые ашаглажа шадаагүй</string>
+    <string name="conversation_unknown">Мэдэгдээгүй тоо</string>
+    <string name="conversation_unread_a11y">Уншагдаагүй: %1$d</string>
+    <string name="conversation_select_prompt">Хөөрэлдөөн шэлэхэ</string>
+    <string name="retry">Дахин туршагты</string>
+
+    <string name="permission_rationale">Захидалнуудые уншаха ба эльгээхэ гэбэл, SMS, харилсаанууд, утаһан болон мэдээсэлнүүдтэ орохо эрхэ олгохо</string>
+    <string name="permission_allow">Зүбшөөхэ</string>
+    <string name="permission_open_settings">Тохиргоонуудые нээхэ</string>
+
+    <string name="default_sms_banner_title">Үндэһэн SMS апп бэшэ</string>
+    <string name="default_sms_banner_action">Үндэһэн болгон табигты</string>
+
+    <string name="chat_back">Хойшоо</string>
+    <string name="chat_empty">Мүнөө болотор мэдээсэл үгы</string>
+    <string name="chat_new_hint">Түрүүшын мэдээсэл бэшэгты</string>
+    <string name="chat_input_placeholder">Бэшэг</string>
+    <string name="chat_send">Эльгээхэ</string>
+    <string name="chat_mms_placeholder">Хэблэлэй мэдээсэл (MMS)</string>
+    <string name="chat_status_sending">Эльгээхэ</string>
+    <string name="chat_status_sent">Эльгээхэ</string>
+    <string name="chat_status_delivered">Хүргэгдэһэн</string>
+    <string name="chat_status_not_delivered">Хүргэгдээгүй</string>
+    <string name="chat_status_failed">Эльгээгдээгүй</string>
+    <string name="chat_sim_choose_title">эндэһээ эльгээхэ</string>
+    <string name="chat_sim_default">Үндэһэн SIM</string>
+    <string name="chat_sim_default_with">Үндэһэн SIM (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Мэдээсэлнүүдые эльгээхэ үндэһэн SMS апп болгохо</string>
+    <string name="chat_send_failed_permission">Мэдээсэл эльгээхэдээ SMS нэбтэрэлгэ зүбшөөрхэ</string>
+    <string name="chat_send_failed_generic">Захяа эльгээжэ шадаагүй</string>
+    <string name="chat_load_error">Мэдээсэлнүүдые ашаглажа шадаагүй</string>
+
+    <string name="new_message_title">Шэнэ мэдээсэл</string>
+    <string name="new_message_phone_label">Утаһанай дугаар</string>
+    <string name="new_message_start">Бэшэхэ</string>
+    <string name="cancel">Болюулга</string>
+
+    <string name="notification_channel_messages">Мэдээсэлнүүд</string>
+    <string name="notification_channel_description">Оролсожо байһан SMS</string>
+
+    <string name="date_today">Мүнөөдэр</string>
+    <string name="date_yesterday">Үсэгэлдэр</string>
+
+    <string name="delete">Зайлуулха</string>
+    <string name="chat_message_menu_copy">Хуулбари</string>
+    <string name="chat_message_menu_delete">Зайлуулха</string>
+    <string name="chat_delete_message_title">Захидал усадхаха гү?</string>
+    <string name="chat_delete_message_text">Энэ мэдээсэл хэтын хэтэдэ усадхагдаха.</string>
+    <string name="chat_delete_failed">Мэдүүлгэ усадхажа шадаагүй</string>
+    <string name="chat_copied">Хуулбарилагдаһан</string>
+    <string name="chat_retry_action">Дахин эльгээжэ туршагты</string>
+    <string name="chat_action_call">Залгаха</string>
+    <string name="chat_action_contact">Харилсаа холбоо нээхэ</string>
+    <string name="chat_action_add_contact">Харилсаа холбоонуудта нэмэхэ</string>
+
+    <string name="conversations_menu_delete">Хөөрэлдөөе усадхаха</string>
+    <string name="conversations_delete_title">Хөөрэлдөө усадхаха гү?</string>
+    <string name="conversations_delete_text">All messages with %1$s will be deleted permanently.</string>
+    <string name="conversations_deleted">Хөөрэлдөөн усадхагдаһан</string>
+    <string name="conversations_delete_failed">Хөөрэлдөөе усадхажа шадаагүй</string>
+    <string name="conversations_action_settings">Тохиргоонууд</string>
+    <string name="conversations_menu_archive">Архив</string>
+    <string name="conversations_menu_unarchive">Архивые усадхаха</string>
+    <string name="conversations_menu_block">Блок дугаар</string>
+    <string name="conversations_block_title">Блок дугаар?</string>
+    <string name="conversations_block_text">%1$s-һээ бэшэгүүд нюугдаха ба та мэдээсэл абахагүйт.</string>
+    <string name="conversations_block_confirm">Хааха</string>
+    <string name="conversations_archived">Хөөрэлдөөн архивта</string>
+    <string name="conversations_blocked">Дугаар хаагдаһан</string>
+
+    <string name="archive_title">Архив</string>
+    <string name="archive_empty_title">Архив хооһон байна</string>
+    <string name="archive_empty_subtitle">Танай хадагалһан хөөрэлдөөнүүд эндэ харагдаха</string>
+    <string name="archive_load_error">Архив ашаглажа шадаагүй</string>
+
+    <string name="blocked_title">Хаагдаһан дугаарнууд</string>
+    <string name="blocked_empty_title">Хаагдаһан дугаарнууд үгы</string>
+    <string name="blocked_empty_subtitle">Хаагдаһан дугаарнуудһаа ерэһэн мэдээсэлнүүд нюугдажа, таанадта мэдээсэнэгүй</string>
+    <string name="blocked_unblock">Хаалга тайлаха</string>
+    <string name="blocked_load_error">Хаагдаһан тоонуудые ашаглажа шадаагүй</string>
+
+    <string name="settings_title">Тохиргоонууд</string>
+    <string name="settings_section_appearance">Бии бололго</string>
+    <string name="settings_theme_title">Темэ</string>
+    <string name="settings_theme_system">Системэ</string>
+    <string name="settings_theme_light">Хүнгэн</string>
+    <string name="settings_theme_dark">Харанхы</string>
+    <string name="settings_dynamic_color_title">Динамическа үнгэнүүд</string>
+    <string name="settings_dynamic_color_summary">Андроид 12 болон тэрээнһээ шэнэ утаһануудта ханын үнгэнүүдые хэрэглэхэ</string>
+    <string name="settings_language">Хэлэн</string>
+    <string name="settings_language_system">Системнэ хэлэн</string>
+    <string name="language_search_empty">“%1$s”-дэ хэлэнүүд олдоогүй</string>
+    <string name="settings_section_notifications">Мэдэгдэлнүүд</string>
+    <string name="settings_notifications_title">Оролсоһон мэдээсэлэй мэдээсэлнүүд</string>
+    <string name="settings_notifications_summary">Шэнэ SMS-үүдтэ мэдээсэл ба түргэн харюу харуулха</string>
+    <string name="settings_notification_channel">Системын мэдээсэлэй тохиргоонууд</string>
+    <string name="settings_notification_channel_summary">Абяан, чичиргээ ба бү һанаагаа зобо</string>
+    <string name="settings_section_default_sim">Үндэһэн SIM</string>
+    <string name="settings_default_sim_system">Системын стандарт</string>
+    <string name="settings_section_widgets">Гол дэлгэс</string>
+    <string name="settings_add_widget_title">Виджет нэмэхэ</string>
+    <string name="settings_add_widget_summary">Гол дэлгэс дээрэхи һаяын хөөрэлдөөнүүд</string>
+    <string name="settings_section_about">Тухай</string>
+    <string name="settings_version">%1$s хубилалта</string>
+    <string name="settings_about_privacy">Мэдээсэлнүүд гансал энэ түхеэрэлгэ дээрэ уншагдадаг ба хадагалагдадаг. Апп сүлжээндэ юушье эльгээнэгүй.</string>
+
+    <string name="notification_action_reply">Харюулха</string>
+    <string name="notification_action_mark_read">Уншаһан гэжэ тэмдэглэхэ</string>
+    <string name="notification_reply_label">Бэшэг</string>
+    <string name="notification_you">Ши</string>
+
+    <string name="widget_title">Мэдээсэлнүүд</string>
+    <string name="widget_empty">Мүнөө болотор мэдээсэл үгы</string>
+    <string name="widget_no_permission">Мэдээсэлнүүдтэ орохо аргагүй</string>
+    <string name="widget_no_permission_hint">Апп нээжэ, нэбтэрхые зүбшөөгты</string>
+    <string name="widget_description">Гол дэлгэс дээрэхи һаяын хөөрэлдөөнүүд</string>
+    <string name="shortcut_new_message">Шэнэ мэдээсэл</string>
+    <string name="shortcut_archive">Архив</string>
+    <string name="shortcut_chat_long">%1$s-тай хөөрэлдэхэ</string>
+</resources>

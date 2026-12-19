@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Marandukuéra</string>
+
+    <string name="search_label">Jeheka</string>
+    <string name="action_clear_search">Ojeporeka hesakã porãva</string>
+    <string name="action_close_search">Oñemboty jeheka</string>
+    <string name="action_more">Hetave tembiapo</string>
+    <string name="a11y_expanded">Oñembotuichave</string>
+    <string name="a11y_collapsed">Ho’apaite</string>
+    <string name="a11y_loading_messages">Ojekargávo marandu</string>
+    <string name="conversations_empty_title">Ndaipóri gueteri marandu</string>
+    <string name="conversations_empty_subtitle">Ko’ápe ojehechaukáta SMS oúva</string>
+    <string name="conversations_search_empty">Ndojejuhúi mba’eve “%1$s”-pe g̃uarã.</string>
+    <string name="conversations_load_error">Ndaikatúi ojekarga marandu</string>
+    <string name="conversation_unknown">Papapy ndojekuaáiva</string>
+    <string name="conversation_unread_a11y">Noñemoñe’ẽiva: %1$d</string>
+    <string name="conversation_select_prompt">Eiporavo peteĩ ñemongeta</string>
+    <string name="retry">Eñeha’ã jey</string>
+
+    <string name="permission_rationale">Omoñe’ẽ ha omondo hag̃ua marandu, eheja ojeike SMS, contacto, teléfono ha momarandukuérape</string>
+    <string name="permission_allow">Heja</string>
+    <string name="permission_open_settings">Eipe’a umi ñemboheko</string>
+
+    <string name="default_sms_banner_title">Ndaha’éi pe SMS app por defecto</string>
+    <string name="default_sms_banner_action">Oñemohenda por defecto ramo</string>
+
+    <string name="chat_back">Kupe</string>
+    <string name="chat_empty">Ndaipóri gueteri marandu</string>
+    <string name="chat_new_hint">Ehai marandu peteĩha</string>
+    <string name="chat_input_placeholder">Marandu</string>
+    <string name="chat_send">Rahauka</string>
+    <string name="chat_mms_placeholder">Marandu medios de comunicación rehegua (MMS) .</string>
+    <string name="chat_status_sending">Omondovo</string>
+    <string name="chat_status_sent">Guerahauka</string>
+    <string name="chat_status_delivered">Ñeme\'ẽmbyre</string>
+    <string name="chat_status_not_delivered">Noñeme’ẽi</string>
+    <string name="chat_status_failed">Noñemondói</string>
+    <string name="chat_sim_choose_title">Omondo guive</string>
+    <string name="chat_sim_default">SIM por defecto rehegua</string>
+    <string name="chat_sim_default_with">SIM ñepyrũrã (%1$s) .</string>
+    <string name="chat_sim_fallback">SIM %1$d rehegua</string>
+    <string name="chat_send_failed_not_default">Ejapo Marandukuéragui SMS purupyrã tenondegua oñemondo hag̃ua</string>
+    <string name="chat_send_failed_permission">Eheja SMS jeike omondo hag̃ua marandu</string>
+    <string name="chat_send_failed_generic">Ndaikatúi omondo pe marandu</string>
+    <string name="chat_load_error">Ndaikatúi ojekarga marandu</string>
+
+    <string name="new_message_title">Marandu pyahu</string>
+    <string name="new_message_phone_label">Teléfono número</string>
+    <string name="new_message_start">Hai</string>
+    <string name="cancel">Heja</string>
+
+    <string name="notification_channel_messages">Marandukuéra</string>
+    <string name="notification_channel_description">SMS oúva</string>
+
+    <string name="date_today">Ko árape</string>
+    <string name="date_yesterday">Kuehe</string>
+
+    <string name="delete">Mboje\'oha</string>
+    <string name="chat_message_menu_copy">Kopia rehegua</string>
+    <string name="chat_message_menu_delete">Mboje\'oha</string>
+    <string name="chat_delete_message_title">¿Ombogue marandu?</string>
+    <string name="chat_delete_message_text">Pe marandu oñemboguepáta tapiaite g̃uarã.</string>
+    <string name="chat_delete_failed">Ndaikatúi ombogue marandu</string>
+    <string name="chat_copied">Ojekopia</string>
+    <string name="chat_retry_action">Eñeha’ã jey emondo</string>
+    <string name="chat_action_call">Henói</string>
+    <string name="chat_action_contact">Contacto abierto</string>
+    <string name="chat_action_add_contact">Oñemoĩve umi contacto-kuérape</string>
+
+    <string name="conversations_menu_delete">Embogue ñemongeta</string>
+    <string name="conversations_delete_title">¿Embogue ñemongeta?</string>
+    <string name="conversations_delete_text">Opaite marandu oguerekóva %1$s oñemboguepáta tapiaite g̃uarã.</string>
+    <string name="conversations_deleted">Ñemongeta oñembogue</string>
+    <string name="conversations_delete_failed">Ndaikatúi ombogue pe ñomongeta</string>
+    <string name="conversations_action_settings">Ñemboheko</string>
+    <string name="conversations_menu_archive">Ñongatuha</string>
+    <string name="conversations_menu_unarchive">Unarchivo rehegua</string>
+    <string name="conversations_menu_block">Bloque número</string>
+    <string name="conversations_block_title">¿Bloque número?</string>
+    <string name="conversations_block_text">Marandu %1$s-gui oñeñomi ha nerehupytymo’ãi momarandu.</string>
+    <string name="conversations_block_confirm">Tape</string>
+    <string name="conversations_archived">Ñemongeta ojearchiva</string>
+    <string name="conversations_blocked">Papapy ojejokóva</string>
+
+    <string name="archive_title">Ñongatuha</string>
+    <string name="archive_empty_title">Archivo oĩ nandi</string>
+    <string name="archive_empty_subtitle">Ko’ápe ojehechaukáta umi ñomongeta reñongatuva’ekue</string>
+    <string name="archive_load_error">Ndaikatúi ojekarga pe archivo</string>
+
+    <string name="blocked_title">Papapy ojejokóva</string>
+    <string name="blocked_empty_title">Ndaipóri número ojejokóva</string>
+    <string name="blocked_empty_subtitle">Marandu oúva papapy ojejokóvagui oñeñomi ha nomomarandui ndéve</string>
+    <string name="blocked_unblock">Ojepe’a haguã</string>
+    <string name="blocked_load_error">Ndaikatúi okargá papapy ojejokóva</string>
+
+    <string name="settings_title">Ñemboheko</string>
+    <string name="settings_section_appearance">Ojehechaháicha</string>
+    <string name="settings_theme_title">Ñe\'ẽrã</string>
+    <string name="settings_theme_system">Mohendapyrã</string>
+    <string name="settings_theme_light">Tesakã</string>
+    <string name="settings_theme_dark">Pytũ</string>
+    <string name="settings_dynamic_color_title">Umi sa’y dinámico</string>
+    <string name="settings_dynamic_color_summary">Eipuru umi ta’ãngamýi sa’y Android 12 ha ipyahuvévape</string>
+    <string name="settings_language">Ñe\'ẽ</string>
+    <string name="settings_language_system">Sistema ñe’ẽ</string>
+    <string name="language_search_empty">Ndojejuhúi ñe’ẽ “%1$s”-pe g̃uarã.</string>
+    <string name="settings_section_notifications">Marandukuéra</string>
+    <string name="settings_notifications_title">Marandu oúva marandu</string>
+    <string name="settings_notifications_summary">Ehechauka momarandu ha embohovái pya’e SMS pyahúpe g̃uarã</string>
+    <string name="settings_notification_channel">Sistema marandu ñemboheko</string>
+    <string name="settings_notification_channel_summary">Sonido, vibración ha Ani Reperturba</string>
+    <string name="settings_section_default_sim">SIM por defecto rehegua</string>
+    <string name="settings_default_sim_system">Sistema ñepyrũrã</string>
+    <string name="settings_section_widgets">Pantalla ñepyrũrã</string>
+    <string name="settings_add_widget_title">Oñemoĩve widget</string>
+    <string name="settings_add_widget_summary">Umi ñemongeta nda’aréi ojejapóva pantalla de inicio-pe</string>
+    <string name="settings_section_about">Upéva rehegua</string>
+    <string name="settings_version">Versión %1$s rehegua</string>
+    <string name="settings_about_privacy">Marandu oñemoñe’ẽ ha oñeñongatu ko tembipuru’ípe añoite. Ko app nomondói mba\'eve red-pe.</string>
+
+    <string name="notification_action_reply">Mbohovái</string>
+    <string name="notification_action_mark_read">Marca ojeleeháicha</string>
+    <string name="notification_reply_label">Marandu</string>
+    <string name="notification_you">Nde</string>
+
+    <string name="widget_title">Marandukuéra</string>
+    <string name="widget_empty">Ndaipóri gueteri marandu</string>
+    <string name="widget_no_permission">Ndaipóri jeike marandukuérape</string>
+    <string name="widget_no_permission_hint">Eipe’a pe app ha eheja ojeike</string>
+    <string name="widget_description">Umi ñemongeta nda’aréi ojejapóva pantalla de inicio-pe</string>
+    <string name="shortcut_new_message">Marandu pyahu</string>
+    <string name="shortcut_archive">Ñongatuha</string>
+    <string name="shortcut_chat_long">Ñe’ẽñemi %1$s ndive</string>
+</resources>

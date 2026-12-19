@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Сообщениос</string>
+
+    <string name="search_label">Утчан</string>
+    <string name="action_clear_search">Чылкыт утчан</string>
+    <string name="action_close_search">Утчанэз пытсано</string>
+    <string name="action_more">Тросгес ужрадъёс</string>
+    <string name="a11y_expanded">Паськытатэмын</string>
+    <string name="a11y_collapsed">Куашкам</string>
+    <string name="a11y_loading_messages">Сообщениосты загрузка</string>
+    <string name="conversations_empty_title">Сообщениос ӧвӧл на</string>
+    <string name="conversations_empty_subtitle">Татын вуись SMS потоз</string>
+    <string name="conversations_search_empty">«%1$s» понна номыр ӧз шедьтэ</string>
+    <string name="conversations_load_error">Сообщениосты лэзьыны ӧз быгаты</string>
+    <string name="conversation_unknown">Тодмотэм номер</string>
+    <string name="conversation_unread_a11y">Лыдӟымтэ: %1$d</string>
+    <string name="conversation_select_prompt">Вераськонэз быръе</string>
+    <string name="retry">Выльысь тырше</string>
+
+    <string name="permission_rationale">Сообщение лыдӟыны но келяны, лэзё доступ смс, контактын, телефон но ивортонъёс</string>
+    <string name="permission_allow">Разрешить</string>
+    <string name="permission_open_settings">Усьтэ настройкаосты</string>
+
+    <string name="default_sms_banner_title">Ӧвӧл умолчание SMS-приложение</string>
+    <string name="default_sms_banner_action">Умолчаниея пуктыны</string>
+
+    <string name="chat_back">Берлань</string>
+    <string name="chat_empty">Сообщениос ӧвӧл на</string>
+    <string name="chat_new_hint">Нырысетӥ ивортон гожтыны</string>
+    <string name="chat_input_placeholder">Сообщение</string>
+    <string name="chat_send">Келяны</string>
+    <string name="chat_mms_placeholder">Медиа-сообщение (MMS)</string>
+    <string name="chat_status_sending">Ыстон</string>
+    <string name="chat_status_sent">Келям</string>
+    <string name="chat_status_delivered">Ваем</string>
+    <string name="chat_status_not_delivered">Ӧз вутты</string>
+    <string name="chat_status_failed">Ӧз келялэ</string>
+    <string name="chat_sim_choose_title">Отправить от</string>
+    <string name="chat_sim_default">SIM-карта умолчание</string>
+    <string name="chat_sim_default_with">SIM-карта умолчание (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Сообщение лэсьтыны умолчание SMS приложение келяны</string>
+    <string name="chat_send_failed_permission">СМС-доступ лэзьыны, сообщениос келяны</string>
+    <string name="chat_send_failed_generic">Сообщение келяны ӧз быгаты</string>
+    <string name="chat_load_error">Сообщениосты лэзьыны ӧз быгаты</string>
+
+    <string name="new_message_title">Выль ивортон</string>
+    <string name="new_message_phone_label">Телефон номер</string>
+    <string name="new_message_start">Гожъяны</string>
+    <string name="cancel">берланьтыны</string>
+
+    <string name="notification_channel_messages">Сообщениос</string>
+    <string name="notification_channel_description">Вуись SMS</string>
+
+    <string name="date_today">Туннэ</string>
+    <string name="date_yesterday">Толло доры</string>
+
+    <string name="delete">Ӵушылон</string>
+    <string name="chat_message_menu_copy">Копировать карыны</string>
+    <string name="chat_message_menu_delete">Ӵушылон</string>
+    <string name="chat_delete_message_title">Удалтон ивортон?</string>
+    <string name="chat_delete_message_text">Сообщение ялан утялтэмын луоз.</string>
+    <string name="chat_delete_failed">Сообщениез утялтыны ӧз быгаты</string>
+    <string name="chat_copied">Копировать каремын</string>
+    <string name="chat_retry_action">Выльысь келяны тырше</string>
+    <string name="chat_action_call">Жингыртӥз</string>
+    <string name="chat_action_contact">Усьтэ контакт</string>
+    <string name="chat_action_add_contact">Контактын ватсано</string>
+
+    <string name="conversations_menu_delete">Вераськонэз утялтыны</string>
+    <string name="conversations_delete_title">Вераськонэз утялтыны?</string>
+    <string name="conversations_delete_text">Вань гожтэтъёс, кудъёсызлэн %1$s, пыраклы пытсамын луозы.</string>
+    <string name="conversations_deleted">Вераськон утялтэмын</string>
+    <string name="conversations_delete_failed">Вераськонэз быдтыны ӧз быгаты</string>
+    <string name="conversations_action_settings">Настройкаос</string>
+    <string name="conversations_menu_archive">Архивировать</string>
+    <string name="conversations_menu_unarchive">Архивез палэнтыны</string>
+    <string name="conversations_menu_block">Блоклэн номерез</string>
+    <string name="conversations_block_title">Блоклэн номерез?</string>
+    <string name="conversations_block_text">%1$s-ысь гожтэтъёс ватэмын луозы но тӥледлы ивортонъёс уз басьтэ.</string>
+    <string name="conversations_block_confirm">Блок</string>
+    <string name="conversations_archived">Вераськон архивировать каремын</string>
+    <string name="conversations_blocked">Номер блокировать каремын</string>
+
+    <string name="archive_title">Архивировать</string>
+    <string name="archive_empty_title">Архив буш</string>
+    <string name="archive_empty_subtitle">Архивировать карем вераськонъёс татын адӟиськозы</string>
+    <string name="archive_load_error">Архивез усьтыны ӧз быгаты</string>
+
+    <string name="blocked_title">Блокировать карем номеръёс</string>
+    <string name="blocked_empty_title">Блокировать карем номеръёс ӧвӧл</string>
+    <string name="blocked_empty_subtitle">Блокировать карем номеръёсысь ивортонъёс лушкамын но тӥледлы уг иворто</string>
+    <string name="blocked_unblock">Разблокировать</string>
+    <string name="blocked_load_error">Ӧз быгаты загрузка блокировать карем лыдпусъёсты</string>
+
+    <string name="settings_title">Настройкаос</string>
+    <string name="settings_section_appearance">Педпал</string>
+    <string name="settings_theme_title">Тема</string>
+    <string name="settings_theme_system">Система</string>
+    <string name="settings_theme_light">Югыт</string>
+    <string name="settings_theme_dark">Пеймыт</string>
+    <string name="settings_dynamic_color_title">Динамической буёлъёс</string>
+    <string name="settings_dynamic_color_summary">Android 12 но выльёсыз вылын обоез буёлъёсты уже кутыны</string>
+    <string name="settings_language">Кыл</string>
+    <string name="settings_language_system">Система кыл</string>
+    <string name="language_search_empty">«%1$s» понна кылъёс шедьтэмын ӧвӧл</string>
+    <string name="settings_section_notifications">Ивортонъёс</string>
+    <string name="settings_notifications_title">Вуись ивортонъёс сярысь ивортонъёс</string>
+    <string name="settings_notifications_summary">Возьматэ ивортонъёсты но ӝог ответ понна выль SMS</string>
+    <string name="settings_notification_channel">Системалэн ивортонэзлэн настройкаосыз</string>
+    <string name="settings_notification_channel_summary">Куара, вибраци но эн люкеты</string>
+    <string name="settings_section_default_sim">SIM-карта умолчание</string>
+    <string name="settings_default_sim_system">Система умолчание</string>
+    <string name="settings_section_widgets">Валтӥсь экран</string>
+    <string name="settings_add_widget_title">Виджет ватсаны</string>
+    <string name="settings_add_widget_summary">Берло дыре вераськонъёс валтӥсь экран вылын</string>
+    <string name="settings_section_about">Котыр</string>
+    <string name="settings_version">Версия %1$s</string>
+    <string name="settings_about_privacy">Сообщениос лыдӟисько но утисько та устройствоын гинэ. Приложение сӧзнэтлы номыр уг келя.</string>
+
+    <string name="notification_action_reply">Ответ</string>
+    <string name="notification_action_mark_read">Лыдӟемын шуыса пусъе</string>
+    <string name="notification_reply_label">Сообщение</string>
+    <string name="notification_you">Тӥледыз</string>
+
+    <string name="widget_title">Сообщениос</string>
+    <string name="widget_empty">Сообщениос ӧвӧл на</string>
+    <string name="widget_no_permission">Сообщениос доры пырон ӧвӧл</string>
+    <string name="widget_no_permission_hint">Приложениез усьтэ но пырон лэзе</string>
+    <string name="widget_description">Берло дыре вераськонъёс валтӥсь экран вылын</string>
+    <string name="shortcut_new_message">Выль ивортон</string>
+    <string name="shortcut_archive">Архивировать</string>
+    <string name="shortcut_chat_long">%1$s-эн чат</string>
+</resources>

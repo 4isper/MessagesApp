@@ -43,6 +43,10 @@ class SharedPrefsSettingsStore(
         update { it.copy(defaultSimId = subscriptionId) }
     }
 
+    override suspend fun setAppLanguage(language: String) {
+        update { it.copy(appLanguage = language) }
+    }
+
     private fun update(transform: (AppSettings) -> AppSettings) {
         val current = state.value
         val next = transform(current)
@@ -58,6 +62,7 @@ class SharedPrefsSettingsStore(
                 .putString(KEY_THEME_MODE, settings.themeMode.name)
                 .putBoolean(KEY_DYNAMIC_COLOR, settings.dynamicColor)
                 .putBoolean(KEY_NOTIFICATIONS, settings.notificationsEnabled)
+                .putString(KEY_APP_LANGUAGE, settings.appLanguage)
         val simId = settings.defaultSimId
         if (simId == null) editor.remove(KEY_DEFAULT_SIM) else editor.putInt(KEY_DEFAULT_SIM, simId)
         editor.apply()
@@ -69,6 +74,7 @@ class SharedPrefsSettingsStore(
             dynamicColor = prefs.getBoolean(KEY_DYNAMIC_COLOR, true),
             notificationsEnabled = prefs.getBoolean(KEY_NOTIFICATIONS, true),
             defaultSimId = prefs.getInt(KEY_DEFAULT_SIM, NO_SIM).takeIf { it >= 0 },
+            appLanguage = prefs.getString(KEY_APP_LANGUAGE, "").orEmpty(),
         )
 
     private fun readThemeMode(): ThemeMode {
@@ -82,6 +88,7 @@ class SharedPrefsSettingsStore(
         const val KEY_DYNAMIC_COLOR = "dynamic_color"
         const val KEY_NOTIFICATIONS = "notifications_enabled"
         const val KEY_DEFAULT_SIM = "default_sim_id"
+        const val KEY_APP_LANGUAGE = "app_language"
         const val NO_SIM = -1
     }
 }

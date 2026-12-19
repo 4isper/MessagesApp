@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Mesajlar</string>
+
+    <string name="search_label">Axtar</string>
+    <string name="action_clear_search">Axtarışı təmizləyin</string>
+    <string name="action_close_search">Axtarışı bağlayın</string>
+    <string name="action_more">Daha çox hərəkət</string>
+    <string name="a11y_expanded">Genişləndirilmiş</string>
+    <string name="a11y_collapsed">Yıxıldı</string>
+    <string name="a11y_loading_messages">Mesajlar yüklənir</string>
+    <string name="conversations_empty_title">Hələ mesaj yoxdur</string>
+    <string name="conversations_empty_subtitle">Gələn SMS burada görünəcək</string>
+    <string name="conversations_search_empty">“%1$s” üçün heç nə tapılmadı</string>
+    <string name="conversations_load_error">Mesajları yükləmək mümkün olmadı</string>
+    <string name="conversation_unknown">Naməlum nömrə</string>
+    <string name="conversation_unread_a11y">Oxunmamış: %1$d</string>
+    <string name="conversation_select_prompt">Söhbət seçin</string>
+    <string name="retry">Yenidən cəhd edin</string>
+
+    <string name="permission_rationale">Mesajları oxumaq və göndərmək üçün SMS, kontaktlar, telefon və bildirişlərə girişə icazə verin</string>
+    <string name="permission_allow">İcazə verin</string>
+    <string name="permission_open_settings">Parametrləri açın</string>
+
+    <string name="default_sms_banner_title">Defolt SMS proqramı deyil</string>
+    <string name="default_sms_banner_action">Defolt olaraq təyin edin</string>
+
+    <string name="chat_back">Geri</string>
+    <string name="chat_empty">Hələ mesaj yoxdur</string>
+    <string name="chat_new_hint">İlk mesajı yazın</string>
+    <string name="chat_input_placeholder">Mesaj</string>
+    <string name="chat_send">Göndər</string>
+    <string name="chat_mms_placeholder">Media mesajı (MMS)</string>
+    <string name="chat_status_sending">Göndərilir</string>
+    <string name="chat_status_sent">Göndərildi</string>
+    <string name="chat_status_delivered">Çatdırıldı</string>
+    <string name="chat_status_not_delivered">Çatdırılmadı</string>
+    <string name="chat_status_failed">Göndərilməyib</string>
+    <string name="chat_sim_choose_title">Göndər</string>
+    <string name="chat_sim_default">Defolt SIM</string>
+    <string name="chat_sim_default_with">Defolt SIM (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Mesajları göndərmək üçün defolt SMS proqramı edin</string>
+    <string name="chat_send_failed_permission">Mesaj göndərmək üçün SMS girişinə icazə verin</string>
+    <string name="chat_send_failed_generic">Mesajı göndərmək mümkün olmadı</string>
+    <string name="chat_load_error">Mesajları yükləmək mümkün olmadı</string>
+
+    <string name="new_message_title">Yeni mesaj</string>
+    <string name="new_message_phone_label">Telefon nömrəsi</string>
+    <string name="new_message_start">yaz</string>
+    <string name="cancel">Ləğv et</string>
+
+    <string name="notification_channel_messages">Mesajlar</string>
+    <string name="notification_channel_description">Gələn SMS</string>
+
+    <string name="date_today">Bu gün</string>
+    <string name="date_yesterday">Dünən</string>
+
+    <string name="delete">Sil</string>
+    <string name="chat_message_menu_copy">Kopyalayın</string>
+    <string name="chat_message_menu_delete">Sil</string>
+    <string name="chat_delete_message_title">Mesaj silinsin?</string>
+    <string name="chat_delete_message_text">Mesaj həmişəlik silinəcək.</string>
+    <string name="chat_delete_failed">Mesajı silmək mümkün olmadı</string>
+    <string name="chat_copied">Kopyalandı</string>
+    <string name="chat_retry_action">Göndərməyə yenidən cəhd edin</string>
+    <string name="chat_action_call">Zəng edin</string>
+    <string name="chat_action_contact">Kontaktı açın</string>
+    <string name="chat_action_add_contact">Kontaktlara əlavə edin</string>
+
+    <string name="conversations_menu_delete">Söhbəti silin</string>
+    <string name="conversations_delete_title">Söhbət silinsin?</string>
+    <string name="conversations_delete_text">%1$s olan bütün mesajlar həmişəlik silinəcək.</string>
+    <string name="conversations_deleted">Söhbət silindi</string>
+    <string name="conversations_delete_failed">Söhbəti silmək mümkün olmadı</string>
+    <string name="conversations_action_settings">Parametrlər</string>
+    <string name="conversations_menu_archive">Arxiv</string>
+    <string name="conversations_menu_unarchive">Arxivdən çıxarın</string>
+    <string name="conversations_menu_block">Blok nömrəsi</string>
+    <string name="conversations_block_title">Blok nömrəsi?</string>
+    <string name="conversations_block_text">%1$s-dan gələn mesajlar gizlədiləcək və siz bildirişlər əldə etməyəcəksiniz.</string>
+    <string name="conversations_block_confirm">Blok</string>
+    <string name="conversations_archived">Söhbət arxivləşdirildi</string>
+    <string name="conversations_blocked">Nömrə bloklanıb</string>
+
+    <string name="archive_title">Arxiv</string>
+    <string name="archive_empty_title">Arxiv boşdur</string>
+    <string name="archive_empty_subtitle">Arxivlədiyiniz söhbətlər burada görünəcək</string>
+    <string name="archive_load_error">Arxivi yükləmək mümkün olmadı</string>
+
+    <string name="blocked_title">Bloklanmış nömrələr</string>
+    <string name="blocked_empty_title">Bloklanmış nömrə yoxdur</string>
+    <string name="blocked_empty_subtitle">Bloklanmış nömrələrdən gələn mesajlar gizlədilir və sizi xəbərdar etmir</string>
+    <string name="blocked_unblock">Blokdan çıxarın</string>
+    <string name="blocked_load_error">Bloklanmış nömrələri yükləmək mümkün olmadı</string>
+
+    <string name="settings_title">Parametrlər</string>
+    <string name="settings_section_appearance">Görünüş</string>
+    <string name="settings_theme_title">Mövzu</string>
+    <string name="settings_theme_system">Sistem</string>
+    <string name="settings_theme_light">İşıq</string>
+    <string name="settings_theme_dark">Qaranlıq</string>
+    <string name="settings_dynamic_color_title">Dinamik rənglər</string>
+    <string name="settings_dynamic_color_summary">Android 12 və daha yeni versiyalarda divar kağızı rənglərindən istifadə edin</string>
+    <string name="settings_language">Dil</string>
+    <string name="settings_language_system">Sistem dili</string>
+    <string name="language_search_empty">“%1$s” üçün dil tapılmadı</string>
+    <string name="settings_section_notifications">Bildirişlər</string>
+    <string name="settings_notifications_title">Gələn mesaj bildirişləri</string>
+    <string name="settings_notifications_summary">Bildirişləri göstərin və yeni SMS üçün tez cavab verin</string>
+    <string name="settings_notification_channel">Sistem bildiriş parametrləri</string>
+    <string name="settings_notification_channel_summary">Səs, vibrasiya və Narahat Etməyin</string>
+    <string name="settings_section_default_sim">Defolt SIM</string>
+    <string name="settings_default_sim_system">Sistem standartı</string>
+    <string name="settings_section_widgets">Əsas ekran</string>
+    <string name="settings_add_widget_title">Vidcet əlavə edin</string>
+    <string name="settings_add_widget_summary">Əsas ekranda son söhbətlər</string>
+    <string name="settings_section_about">Haqqında</string>
+    <string name="settings_version">Versiya %1$s</string>
+    <string name="settings_about_privacy">Mesajlar yalnız bu cihazda oxunur və saxlanılır. Proqram şəbəkəyə heç nə göndərmir.</string>
+
+    <string name="notification_action_reply">Cavab verin</string>
+    <string name="notification_action_mark_read">Oxunmuş kimi qeyd edin</string>
+    <string name="notification_reply_label">Mesaj</string>
+    <string name="notification_you">sən</string>
+
+    <string name="widget_title">Mesajlar</string>
+    <string name="widget_empty">Hələ mesaj yoxdur</string>
+    <string name="widget_no_permission">Mesajlara giriş yoxdur</string>
+    <string name="widget_no_permission_hint">Proqramı açın və girişə icazə verin</string>
+    <string name="widget_description">Əsas ekranda son söhbətlər</string>
+    <string name="shortcut_new_message">Yeni mesaj</string>
+    <string name="shortcut_archive">Arxiv</string>
+    <string name="shortcut_chat_long">%1$s ilə söhbət edin</string>
+</resources>

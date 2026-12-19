@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Հաղորդագրություններ</string>
+
+    <string name="search_label">Որոնում</string>
+    <string name="action_clear_search">Մաքրել որոնումը</string>
+    <string name="action_close_search">Փակել որոնումը</string>
+    <string name="action_more">Ավելի շատ գործողություններ</string>
+    <string name="a11y_expanded">Ընդլայնված</string>
+    <string name="a11y_collapsed">Փլուզվել է</string>
+    <string name="a11y_loading_messages">Հաղորդագրությունների բեռնում</string>
+    <string name="conversations_empty_title">Դեռևս հաղորդագրություններ չկան</string>
+    <string name="conversations_empty_subtitle">Մուտքային SMS-ները կհայտնվեն այստեղ</string>
+    <string name="conversations_search_empty">«%1$s»-ի համար ոչինչ չի գտնվել</string>
+    <string name="conversations_load_error">Չհաջողվեց բեռնել հաղորդագրությունները</string>
+    <string name="conversation_unknown">Անհայտ համար</string>
+    <string name="conversation_unread_a11y">Չընթերցված՝ %1$d</string>
+    <string name="conversation_select_prompt">Ընտրեք խոսակցություն</string>
+    <string name="retry">Կրկին փորձեք</string>
+
+    <string name="permission_rationale">Հաղորդագրություններ կարդալու և ուղարկելու համար թույլ տվեք մուտք գործել SMS, կոնտակտներ, հեռախոս և ծանուցումներ</string>
+    <string name="permission_allow">Թույլատրել</string>
+    <string name="permission_open_settings">Բացեք կարգավորումները</string>
+
+    <string name="default_sms_banner_title">SMS-ի կանխադրված հավելվածը չէ</string>
+    <string name="default_sms_banner_action">Սահմանել որպես լռելյայն</string>
+
+    <string name="chat_back">Ետ</string>
+    <string name="chat_empty">Դեռևս հաղորդագրություններ չկան</string>
+    <string name="chat_new_hint">Գրեք առաջին հաղորդագրությունը</string>
+    <string name="chat_input_placeholder">Հաղորդագրություն</string>
+    <string name="chat_send">Ուղարկել</string>
+    <string name="chat_mms_placeholder">Մեդիա հաղորդագրություն (MMS)</string>
+    <string name="chat_status_sending">Ուղարկում</string>
+    <string name="chat_status_sent">Ուղարկված</string>
+    <string name="chat_status_delivered">Հանձնվել է</string>
+    <string name="chat_status_not_delivered">Չի առաքվել</string>
+    <string name="chat_status_failed">Չի ուղարկվել</string>
+    <string name="chat_sim_choose_title">Ուղարկել ից</string>
+    <string name="chat_sim_default">Կանխադրված SIM</string>
+    <string name="chat_sim_default_with">Կանխադրված SIM (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Դարձրեք Messages-ը SMS-ների ուղարկման կանխադրված հավելված</string>
+    <string name="chat_send_failed_permission">Թույլատրել SMS մուտքը հաղորդագրություններ ուղարկելու համար</string>
+    <string name="chat_send_failed_generic">Չհաջողվեց ուղարկել հաղորդագրությունը</string>
+    <string name="chat_load_error">Չհաջողվեց բեռնել հաղորդագրությունները</string>
+
+    <string name="new_message_title">Նոր հաղորդագրություն</string>
+    <string name="new_message_phone_label">Հեռախոսահամար</string>
+    <string name="new_message_start">Գրել</string>
+    <string name="cancel">Չեղարկել</string>
+
+    <string name="notification_channel_messages">Հաղորդագրություններ</string>
+    <string name="notification_channel_description">Մուտքային SMS</string>
+
+    <string name="date_today">Այսօր</string>
+    <string name="date_yesterday">Երեկ</string>
+
+    <string name="delete">Ջնջել</string>
+    <string name="chat_message_menu_copy">Պատճենել</string>
+    <string name="chat_message_menu_delete">Ջնջել</string>
+    <string name="chat_delete_message_title">Ջնջե՞լ հաղորդագրությունը</string>
+    <string name="chat_delete_message_text">Հաղորդագրությունն ընդմիշտ կջնջվի:</string>
+    <string name="chat_delete_failed">Չհաջողվեց ջնջել հաղորդագրությունը</string>
+    <string name="chat_copied">Պատճենվել է</string>
+    <string name="chat_retry_action">Կրկին փորձեք ուղարկել</string>
+    <string name="chat_action_call">Զանգահարեք</string>
+    <string name="chat_action_contact">Բացեք կոնտակտը</string>
+    <string name="chat_action_add_contact">Ավելացնել կոնտակտներին</string>
+
+    <string name="conversations_menu_delete">Ջնջել խոսակցությունը</string>
+    <string name="conversations_delete_title">Ջնջե՞լ խոսակցությունը</string>
+    <string name="conversations_delete_text">%1$s-ով բոլոր հաղորդագրություններն ընդմիշտ կջնջվեն:</string>
+    <string name="conversations_deleted">Զրույցը ջնջված է</string>
+    <string name="conversations_delete_failed">Չհաջողվեց ջնջել խոսակցությունը</string>
+    <string name="conversations_action_settings">Կարգավորումներ</string>
+    <string name="conversations_menu_archive">Արխիվ</string>
+    <string name="conversations_menu_unarchive">Ապաարխիվացնել</string>
+    <string name="conversations_menu_block">Արգելափակման համարը</string>
+    <string name="conversations_block_title">Արգելափակե՞լ համարը:</string>
+    <string name="conversations_block_text">%1$s-ի հաղորդագրությունները կթաքցվեն, և դուք ծանուցումներ չեք ստանա:</string>
+    <string name="conversations_block_confirm">Արգելափակել</string>
+    <string name="conversations_archived">Զրույցը արխիվացված է</string>
+    <string name="conversations_blocked">Համարն արգելափակված է</string>
+
+    <string name="archive_title">Արխիվ</string>
+    <string name="archive_empty_title">Արխիվը դատարկ է</string>
+    <string name="archive_empty_subtitle">Ձեր արխիվացված խոսակցությունները կհայտնվեն այստեղ</string>
+    <string name="archive_load_error">Չհաջողվեց բեռնել արխիվը</string>
+
+    <string name="blocked_title">Արգելափակված համարներ</string>
+    <string name="blocked_empty_title">Արգելափակված համարներ չկան</string>
+    <string name="blocked_empty_subtitle">Արգելափակված համարներից ստացված հաղորդագրությունները թաքցված են և ձեզ չեն ծանուցում</string>
+    <string name="blocked_unblock">Ապաշրջափակել</string>
+    <string name="blocked_load_error">Չհաջողվեց բեռնել արգելափակված համարները</string>
+
+    <string name="settings_title">Կարգավորումներ</string>
+    <string name="settings_section_appearance">Արտաքին տեսք</string>
+    <string name="settings_theme_title">Թեմա</string>
+    <string name="settings_theme_system">Համակարգ</string>
+    <string name="settings_theme_light">Լույս</string>
+    <string name="settings_theme_dark">Մութ</string>
+    <string name="settings_dynamic_color_title">Դինամիկ գույներ</string>
+    <string name="settings_dynamic_color_summary">Օգտագործեք պաստառների գույները Android 12 և ավելի նոր տարբերակներում</string>
+    <string name="settings_language">Լեզու</string>
+    <string name="settings_language_system">Համակարգի լեզու</string>
+    <string name="language_search_empty">«%1$s»-ի համար լեզու չի գտնվել</string>
+    <string name="settings_section_notifications">Ծանուցումներ</string>
+    <string name="settings_notifications_title">Մուտքային հաղորդագրությունների ծանուցումներ</string>
+    <string name="settings_notifications_summary">Ցույց տալ ծանուցումները և արագ պատասխանել նոր SMS-ի համար</string>
+    <string name="settings_notification_channel">Համակարգի ծանուցման կարգավորումներ</string>
+    <string name="settings_notification_channel_summary">Ձայն, թրթռում և «Չանհանգստացնել»:</string>
+    <string name="settings_section_default_sim">Կանխադրված SIM</string>
+    <string name="settings_default_sim_system">Համակարգի լռելյայն</string>
+    <string name="settings_section_widgets">Հիմնական էկրան</string>
+    <string name="settings_add_widget_title">Ավելացնել վիդջեթ</string>
+    <string name="settings_add_widget_summary">Վերջին խոսակցությունները հիմնական էկրանին</string>
+    <string name="settings_section_about">Մոտ</string>
+    <string name="settings_version">Տարբերակ %1$s</string>
+    <string name="settings_about_privacy">Հաղորդագրությունները կարդացվում և պահվում են միայն այս սարքում: Հավելվածը ոչինչ չի ուղարկում ցանցին:</string>
+
+    <string name="notification_action_reply">Պատասխանել</string>
+    <string name="notification_action_mark_read">Նշել որպես կարդացված</string>
+    <string name="notification_reply_label">Հաղորդագրություն</string>
+    <string name="notification_you">Դուք</string>
+
+    <string name="widget_title">Հաղորդագրություններ</string>
+    <string name="widget_empty">Դեռևս հաղորդագրություններ չկան</string>
+    <string name="widget_no_permission">Հաղորդագրությունների հասանելիություն չկա</string>
+    <string name="widget_no_permission_hint">Բացեք հավելվածը և թույլ տվեք մուտք գործել</string>
+    <string name="widget_description">Վերջին խոսակցությունները հիմնական էկրանին</string>
+    <string name="shortcut_new_message">Նոր հաղորդագրություն</string>
+    <string name="shortcut_archive">Արխիվ</string>
+    <string name="shortcut_chat_long">Զրուցեք %1$s-ի հետ</string>
+</resources>

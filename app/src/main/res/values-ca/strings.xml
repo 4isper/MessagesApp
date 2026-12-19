@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Missatges</string>
+
+    <string name="search_label">Cerca</string>
+    <string name="action_clear_search">Esborra la cerca</string>
+    <string name="action_close_search">Tanca la cerca</string>
+    <string name="action_more">Més accions</string>
+    <string name="a11y_expanded">Ampliat</string>
+    <string name="a11y_collapsed">Col·lapsat</string>
+    <string name="a11y_loading_messages">S\'estan carregant missatges</string>
+    <string name="conversations_empty_title">Encara no hi ha missatges</string>
+    <string name="conversations_empty_subtitle">Els SMS entrants apareixeran aquí</string>
+    <string name="conversations_search_empty">No s\'ha trobat res per a “%1$s”</string>
+    <string name="conversations_load_error">No s\'han pogut carregar els missatges</string>
+    <string name="conversation_unknown">Número desconegut</string>
+    <string name="conversation_unread_a11y">No llegit: %1$d</string>
+    <string name="conversation_select_prompt">Seleccioneu una conversa</string>
+    <string name="retry">Torna-ho a provar</string>
+
+    <string name="permission_rationale">Per llegir i enviar missatges, permet l\'accés a SMS, contactes, telèfon i notificacions</string>
+    <string name="permission_allow">Permetre</string>
+    <string name="permission_open_settings">Obre la configuració</string>
+
+    <string name="default_sms_banner_title">No és l\'aplicació d\'SMS predeterminada</string>
+    <string name="default_sms_banner_action">Estableix com a predeterminat</string>
+
+    <string name="chat_back">Enrere</string>
+    <string name="chat_empty">Encara no hi ha missatges</string>
+    <string name="chat_new_hint">Escriu el primer missatge</string>
+    <string name="chat_input_placeholder">Missatge</string>
+    <string name="chat_send">Enviar</string>
+    <string name="chat_mms_placeholder">Missatge multimèdia (MMS)</string>
+    <string name="chat_status_sending">Enviament</string>
+    <string name="chat_status_sent">Enviat</string>
+    <string name="chat_status_delivered">Lliurat</string>
+    <string name="chat_status_not_delivered">No lliurat</string>
+    <string name="chat_status_failed">No enviat</string>
+    <string name="chat_sim_choose_title">Enviar des de</string>
+    <string name="chat_sim_default">SIM per defecte</string>
+    <string name="chat_sim_default_with">SIM predeterminada (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Fes que Missatges sigui l\'aplicació d\'SMS predeterminada per enviar</string>
+    <string name="chat_send_failed_permission">Permet l\'accés per SMS per enviar missatges</string>
+    <string name="chat_send_failed_generic">No s\'ha pogut enviar el missatge</string>
+    <string name="chat_load_error">No s\'han pogut carregar els missatges</string>
+
+    <string name="new_message_title">Nou missatge</string>
+    <string name="new_message_phone_label">Número de telèfon</string>
+    <string name="new_message_start">Escriu</string>
+    <string name="cancel">Cancel·la</string>
+
+    <string name="notification_channel_messages">Missatges</string>
+    <string name="notification_channel_description">SMS entrant</string>
+
+    <string name="date_today">Avui</string>
+    <string name="date_yesterday">Ahir</string>
+
+    <string name="delete">Suprimeix</string>
+    <string name="chat_message_menu_copy">Còpia</string>
+    <string name="chat_message_menu_delete">Suprimeix</string>
+    <string name="chat_delete_message_title">Vols suprimir el missatge?</string>
+    <string name="chat_delete_message_text">El missatge s\'eliminarà permanentment.</string>
+    <string name="chat_delete_failed">No s\'ha pogut suprimir el missatge</string>
+    <string name="chat_copied">Copiat</string>
+    <string name="chat_retry_action">Torna a provar d\'enviar</string>
+    <string name="chat_action_call">Truca</string>
+    <string name="chat_action_contact">Contacte obert</string>
+    <string name="chat_action_add_contact">Afegeix als contactes</string>
+
+    <string name="conversations_menu_delete">Suprimeix la conversa</string>
+    <string name="conversations_delete_title">Vols suprimir la conversa?</string>
+    <string name="conversations_delete_text">Tots els missatges amb %1$s se suprimiran permanentment.</string>
+    <string name="conversations_deleted">S\'ha suprimit la conversa</string>
+    <string name="conversations_delete_failed">No s\'ha pogut suprimir la conversa</string>
+    <string name="conversations_action_settings">Configuració</string>
+    <string name="conversations_menu_archive">Arxiu</string>
+    <string name="conversations_menu_unarchive">Desarxivar</string>
+    <string name="conversations_menu_block">Número de bloc</string>
+    <string name="conversations_block_title">Número de bloc?</string>
+    <string name="conversations_block_text">Els missatges de %1$s s\'amagaran i no rebràs notificacions.</string>
+    <string name="conversations_block_confirm">Bloc</string>
+    <string name="conversations_archived">Conversa arxivada</string>
+    <string name="conversations_blocked">Número bloquejat</string>
+
+    <string name="archive_title">Arxiu</string>
+    <string name="archive_empty_title">L\'arxiu està buit</string>
+    <string name="archive_empty_subtitle">Les converses que arxiveu apareixeran aquí</string>
+    <string name="archive_load_error">No s\'ha pogut carregar l\'arxiu</string>
+
+    <string name="blocked_title">Números bloquejats</string>
+    <string name="blocked_empty_title">No hi ha números bloquejats</string>
+    <string name="blocked_empty_subtitle">Els missatges dels números bloquejats s\'amaguen i no us avisen</string>
+    <string name="blocked_unblock">Desbloqueja</string>
+    <string name="blocked_load_error">No s\'han pogut carregar els números bloquejats</string>
+
+    <string name="settings_title">Configuració</string>
+    <string name="settings_section_appearance">Aparença</string>
+    <string name="settings_theme_title">Tema</string>
+    <string name="settings_theme_system">Sistema</string>
+    <string name="settings_theme_light">Llum</string>
+    <string name="settings_theme_dark">Fosc</string>
+    <string name="settings_dynamic_color_title">Colors dinàmics</string>
+    <string name="settings_dynamic_color_summary">Utilitzeu els colors del fons de pantalla a Android 12 i posteriors</string>
+    <string name="settings_language">Llengua</string>
+    <string name="settings_language_system">Llenguatge del sistema</string>
+    <string name="language_search_empty">No s\'han trobat idiomes per a “%1$s”</string>
+    <string name="settings_section_notifications">Notificacions</string>
+    <string name="settings_notifications_title">Notificacions de missatges entrants</string>
+    <string name="settings_notifications_summary">Mostra les notificacions i la resposta ràpida per a SMS nous</string>
+    <string name="settings_notification_channel">Configuració de notificacions del sistema</string>
+    <string name="settings_notification_channel_summary">So, vibració i No Molestis</string>
+    <string name="settings_section_default_sim">SIM per defecte</string>
+    <string name="settings_default_sim_system">Sistema predeterminat</string>
+    <string name="settings_section_widgets">Pantalla d\'inici</string>
+    <string name="settings_add_widget_title">Afegeix un giny</string>
+    <string name="settings_add_widget_summary">Converses recents a la pantalla d\'inici</string>
+    <string name="settings_section_about">Sobre</string>
+    <string name="settings_version">Versió %1$s</string>
+    <string name="settings_about_privacy">Els missatges es llegeixen i s\'emmagatzemen només en aquest dispositiu. L\'aplicació no envia res a la xarxa.</string>
+
+    <string name="notification_action_reply">Respon</string>
+    <string name="notification_action_mark_read">Marca com a llegit</string>
+    <string name="notification_reply_label">Missatge</string>
+    <string name="notification_you">tu</string>
+
+    <string name="widget_title">Missatges</string>
+    <string name="widget_empty">Encara no hi ha missatges</string>
+    <string name="widget_no_permission">No hi ha accés als missatges</string>
+    <string name="widget_no_permission_hint">Obriu l\'aplicació i permeteu l\'accés</string>
+    <string name="widget_description">Converses recents a la pantalla d\'inici</string>
+    <string name="shortcut_new_message">Nou missatge</string>
+    <string name="shortcut_archive">Arxiu</string>
+    <string name="shortcut_chat_long">Xateja amb %1$s</string>
+</resources>

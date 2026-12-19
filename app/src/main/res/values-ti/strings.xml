@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">መልእኽትታት</string>
+
+    <string name="search_label">ምድላይ</string>
+    <string name="action_clear_search">ንጹር ምድላይ</string>
+    <string name="action_close_search">ምድላይ ዕጸዎ።</string>
+    <string name="action_more">ተወሳኺ ተግባራት</string>
+    <string name="a11y_expanded">ተሰፊሑ</string>
+    <string name="a11y_collapsed">ፈሪሱ</string>
+    <string name="a11y_loading_messages">መልእኽትታት ምጽዓን።</string>
+    <string name="conversations_empty_title">ገና መልእኽቲ የለን</string>
+    <string name="conversations_empty_subtitle">ዝኣቱ ኤስኤምኤስ ኣብዚ ክቐርብ እዩ።</string>
+    <string name="conversations_search_empty">ን“%1$s” ዝኾነ ነገር ኣይተረኽበን።</string>
+    <string name="conversations_load_error">መልእኽቲ ክጽዕን ኣይከኣለን</string>
+    <string name="conversation_unknown">ቁጽሪ ዘይፍለጥ</string>
+    <string name="conversation_unread_a11y">ዘይተነበበ: %1$d</string>
+    <string name="conversation_select_prompt">ዕላል ምረጽ</string>
+    <string name="retry">ዳግማይ ፈትን።</string>
+
+    <string name="permission_rationale">መልእኽቲ ንምንባብን ንምልኣኽን፡ ኤስኤምኤስ፡ ርክባት፡ ቴለፎንን መፍለጢታትን ክትበጽሕ ፍቐድ</string>
+    <string name="permission_allow">ፍቀድ</string>
+    <string name="permission_open_settings">ቅጥዕታት ክፈት</string>
+
+    <string name="default_sms_banner_title">እቲ ነባሪ ናይ ኤስኤምኤስ ኣፕ ኣይኮነን።</string>
+    <string name="default_sms_banner_action">ከም ነባሪ ኣቐምጦ</string>
+
+    <string name="chat_back">ዝባን</string>
+    <string name="chat_empty">ገና መልእኽቲ የለን</string>
+    <string name="chat_new_hint">ቀዳማይ መልእኽቲ ጽሓፉ</string>
+    <string name="chat_input_placeholder">መልእኽቲ</string>
+    <string name="chat_send">ስደድ</string>
+    <string name="chat_mms_placeholder">መልእኽቲ ሚድያ (MMS)</string>
+    <string name="chat_status_sending">ምልኣኽ</string>
+    <string name="chat_status_sent">ተላኢኹ</string>
+    <string name="chat_status_delivered">ኣብፀሐ</string>
+    <string name="chat_status_not_delivered">ኣይተበጽሐን።</string>
+    <string name="chat_status_failed">ኣይተላእከን።</string>
+    <string name="chat_sim_choose_title">ካብ ስደዱ</string>
+    <string name="chat_sim_default">ነባሪ ሲም</string>
+    <string name="chat_sim_default_with">ነባሪ ሲም (%1$s)</string>
+    <string name="chat_sim_fallback">ሲም %1$d</string>
+    <string name="chat_send_failed_not_default">መልእኽትታት እቲ ነባሪ ናይ ኤስኤምኤስ ኣፕ ክትሰዶ ግበሮ</string>
+    <string name="chat_send_failed_permission">መልእኽቲ ንምልኣኽ ኤስኤምኤስ ምእታው ምፍቃድ</string>
+    <string name="chat_send_failed_generic">መልእኽቲ ክሰድድ ኣይከኣለን</string>
+    <string name="chat_load_error">መልእኽቲ ክጽዕን ኣይከኣለን</string>
+
+    <string name="new_message_title">ሓድሽ መልእኽቲ</string>
+    <string name="new_message_phone_label">ቁጽሪ ተሌፎን።</string>
+    <string name="new_message_start">ፀሓፍ</string>
+    <string name="cancel">ሰርዝ</string>
+
+    <string name="notification_channel_messages">መልእኽትታት</string>
+    <string name="notification_channel_description">ዝኣቱ ኤስ.ኤም.ኤስ</string>
+
+    <string name="date_today">ሎምዓንቲ</string>
+    <string name="date_yesterday">ትማሊ</string>
+
+    <string name="delete">ምድምሳስ</string>
+    <string name="chat_message_menu_copy">ቅዳሕ</string>
+    <string name="chat_message_menu_delete">ምድምሳስ</string>
+    <string name="chat_delete_message_title">መልእኽቲ ምድምሳስ?</string>
+    <string name="chat_delete_message_text">እቲ መልእኽቲ ንሓዋሩ ክስረዝ እዩ።</string>
+    <string name="chat_delete_failed">ነቲ መልእኽቲ ክድምስሶ ኣይከኣለን</string>
+    <string name="chat_copied">ተቐዲሑ</string>
+    <string name="chat_retry_action">ዳግማይ ክትሰድድ ፈትን።</string>
+    <string name="chat_action_call">ደውል</string>
+    <string name="chat_action_contact">ክፉት ርክብ</string>
+    <string name="chat_action_add_contact">ኣብ ርክባት ምውሳኽ</string>
+
+    <string name="conversations_menu_delete">ዕላል ምድምሳስ</string>
+    <string name="conversations_delete_title">ዕላል ምድምሳስ?</string>
+    <string name="conversations_delete_text">ኩሎም %1$s ዘለዎም መልእኽትታት ንሓዋሩ ክስረዙ እዮም።</string>
+    <string name="conversations_deleted">ዕላል ተደምሲሱ</string>
+    <string name="conversations_delete_failed">ነቲ ዕላል ክድምስሶ ኣይከኣለን</string>
+    <string name="conversations_action_settings">ቅጥዕታት</string>
+    <string name="conversations_menu_archive">መዝገበ</string>
+    <string name="conversations_menu_unarchive">Unarchive ምግባር</string>
+    <string name="conversations_menu_block">ቁጽሪ ብሎክ</string>
+    <string name="conversations_block_title">ቁጽሪ ብሎክ?</string>
+    <string name="conversations_block_text">ካብ %1$s ዝመጽእ መልእኽትታት ክሕባእ እዩ መፍለጢታት ድማ ኣይክትረክብን ኢኻ።</string>
+    <string name="conversations_block_confirm">ህንጻ</string>
+    <string name="conversations_archived">ዕላል ኣብ ማህደር ተቐሚጡ</string>
+    <string name="conversations_blocked">ቁጽሪ ተዓጽዩ።</string>
+
+    <string name="archive_title">መዝገበ</string>
+    <string name="archive_empty_title">ማህደር ባዶ እዩ።</string>
+    <string name="archive_empty_subtitle">ኣብ ማህደር እትእክቦም ዕላላት ኣብዚ ክቐርቡ እዮም።</string>
+    <string name="archive_load_error">ነቲ ማህደር ክጽዕን ኣይከኣለን</string>
+
+    <string name="blocked_title">ዝተዓጽዉ ቁጽርታት</string>
+    <string name="blocked_empty_title">ዝተዓጽወ ቁጽሪ የለን</string>
+    <string name="blocked_empty_subtitle">ካብ ዝተዓጽዉ ቁጽርታት ዝመጽእ መልእኽቲ ተሓቢኡ ስለዘሎ ኣየፍልጠካን እዩ።</string>
+    <string name="blocked_unblock">Unblock ምግባር</string>
+    <string name="blocked_load_error">ዝተዓጽዉ ቁጽርታት ክጽዕን ኣይከኣለን</string>
+
+    <string name="settings_title">ቅጥዕታት</string>
+    <string name="settings_section_appearance">ቁመና</string>
+    <string name="settings_theme_title">ጭብጢ</string>
+    <string name="settings_theme_system">ስርዓት</string>
+    <string name="settings_theme_light">ብርሃን</string>
+    <string name="settings_theme_dark">ፀልማት</string>
+    <string name="settings_dynamic_color_title">ዳይናሚክ ሕብርታት</string>
+    <string name="settings_dynamic_color_summary">ኣብ ኣንድሮይድ 12ን ካብኡ ንላዕሊን ዘሎ ሕብርታት ልጣፍ ተጠቐም</string>
+    <string name="settings_language">ቋንቋ</string>
+    <string name="settings_language_system">ቋንቋ ስርዓት</string>
+    <string name="language_search_empty">ን “%1$s” ዝኸውን ቋንቋታት ኣይተረኽበን</string>
+    <string name="settings_section_notifications">መፍለጢታት</string>
+    <string name="settings_notifications_title">ዝኣቱ መልእኽቲ መፍለጢ</string>
+    <string name="settings_notifications_summary">ንሓድሽ ኤስኤምኤስ መተሓሳሰቢታትን ቅልጡፍ መልስን ኣርእዩ</string>
+    <string name="settings_notification_channel">ናይ ስርዓት መፍለጢ ቅጥዕታት</string>
+    <string name="settings_notification_channel_summary">ድምጺ፡ ምንቅጥቃጥ ከምኡ’ውን ኣይትረበሽ</string>
+    <string name="settings_section_default_sim">ነባሪ ሲም</string>
+    <string name="settings_default_sim_system">ስርዓት ነባሪ</string>
+    <string name="settings_section_widgets">ናይ መጀመርታ ስክሪን</string>
+    <string name="settings_add_widget_title">ዊጀት ምውሳኽ</string>
+    <string name="settings_add_widget_summary">ኣብ ቀረባ እዋን ኣብ መጀመርታ ስክሪን ዝተገብረ ዕላላት</string>
+    <string name="settings_section_about">ብዝዕባ</string>
+    <string name="settings_version">ስሪት %1$s</string>
+    <string name="settings_about_privacy">መልእኽትታት ኣብዚ መሳርሒ ጥራይ እዮም ይንበቡን ይኽዘኑን። እቲ ኣፕ ናብቲ መርበብ ዝልእኽ ነገር የለን።</string>
+
+    <string name="notification_action_reply">መልሲ ምሃብ</string>
+    <string name="notification_action_mark_read">ከምቲ ዝተነበበ ማርቆስ</string>
+    <string name="notification_reply_label">መልእኽቲ</string>
+    <string name="notification_you">ንስኻ</string>
+
+    <string name="widget_title">መልእኽትታት</string>
+    <string name="widget_empty">ገና መልእኽቲ የለን</string>
+    <string name="widget_no_permission">መልእኽቲ ምርካብ የለን</string>
+    <string name="widget_no_permission_hint">ነቲ ኣፕ ከፊትካ ምእታው ፍቐድ</string>
+    <string name="widget_description">ኣብ ቀረባ እዋን ኣብ መጀመርታ ስክሪን ዝተገብረ ዕላላት</string>
+    <string name="shortcut_new_message">ሓድሽ መልእኽቲ</string>
+    <string name="shortcut_archive">መዝገበ</string>
+    <string name="shortcut_chat_long">ምስ %1$s ዕላል ግበር</string>
+</resources>

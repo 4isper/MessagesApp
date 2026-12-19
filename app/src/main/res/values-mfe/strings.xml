@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Bann mesaz</string>
+
+    <string name="search_label">Resers</string>
+    <string name="action_clear_search">Efface resers</string>
+    <string name="action_close_search">Ferm resers</string>
+    <string name="action_more">Plis aksion</string>
+    <string name="a11y_expanded">Finn elarzi</string>
+    <string name="a11y_collapsed">Finn tonbe</string>
+    <string name="a11y_loading_messages">Pe load bann mesaz</string>
+    <string name="conversations_empty_title">Pena mesaz ankor</string>
+    <string name="conversations_empty_subtitle">Bann SMS ki pe rantre pou aparet isi</string>
+    <string name="conversations_search_empty">Pa finn trouv nanie pou “%1$s”</string>
+    <string name="conversations_load_error">Pa finn kapav load bann mesaz</string>
+    <string name="conversation_unknown">Nimero inkoni</string>
+    <string name="conversation_unread_a11y">Pa finn lir: %1$d</string>
+    <string name="conversation_select_prompt">Swazir enn konversasion</string>
+    <string name="retry">Re-esey</string>
+
+    <string name="permission_rationale">Pou lir ek avoy bann mesaz, permet akse a SMS, kontak, telefonn ek notifikasyon</string>
+    <string name="permission_allow">Otorize</string>
+    <string name="permission_open_settings">Ouver bann konfigirasion</string>
+
+    <string name="default_sms_banner_title">Pa aplikasion SMS par defo</string>
+    <string name="default_sms_banner_action">Met kouma par defo</string>
+
+    <string name="chat_back">Deryer</string>
+    <string name="chat_empty">Pena mesaz ankor</string>
+    <string name="chat_new_hint">Ekrir premie mesaz-la</string>
+    <string name="chat_input_placeholder">Mesaz</string>
+    <string name="chat_send">Anvwaye</string>
+    <string name="chat_mms_placeholder">Mesaz media (MMS)</string>
+    <string name="chat_status_sending">Pe avoy</string>
+    <string name="chat_status_sent">Avoye</string>
+    <string name="chat_status_delivered">Delivre</string>
+    <string name="chat_status_not_delivered">Pa finn livre</string>
+    <string name="chat_status_failed">Pa finn avoye</string>
+    <string name="chat_sim_choose_title">Avoy depi</string>
+    <string name="chat_sim_default">SIM par defo</string>
+    <string name="chat_sim_default_with">SIM par defo (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Fer bann mesaz vinn aplikasion SMS par defo pou avoye</string>
+    <string name="chat_send_failed_permission">Permet akse SMS pou avoy bann mesaz</string>
+    <string name="chat_send_failed_generic">Pa finn kapav avoy mesaz-la</string>
+    <string name="chat_load_error">Pa finn kapav load bann mesaz</string>
+
+    <string name="new_message_title">Nouvo mesaz</string>
+    <string name="new_message_phone_label">Nimero telefonn</string>
+    <string name="new_message_start">Ekrir</string>
+    <string name="cancel">Kennsel</string>
+
+    <string name="notification_channel_messages">Bann mesaz</string>
+    <string name="notification_channel_description">SMS ki pe rantre</string>
+
+    <string name="date_today">Zordi</string>
+    <string name="date_yesterday">Yer</string>
+
+    <string name="delete">Efase</string>
+    <string name="chat_message_menu_copy">Kopie</string>
+    <string name="chat_message_menu_delete">Efase</string>
+    <string name="chat_delete_message_title">Efas mesaz?</string>
+    <string name="chat_delete_message_text">Mesaz-la pou efase pou touletan.</string>
+    <string name="chat_delete_failed">Pa finn kapav efas mesaz-la</string>
+    <string name="chat_copied">Finn kopie</string>
+    <string name="chat_retry_action">Resey avoy</string>
+    <string name="chat_action_call">Lapel</string>
+    <string name="chat_action_contact">Ouver kontak</string>
+    <string name="chat_action_add_contact">Azout a bann kontak</string>
+
+    <string name="conversations_menu_delete">Efas konversasion-la</string>
+    <string name="conversations_delete_title">Efas konversasion?</string>
+    <string name="conversations_delete_text">Tou bann mesaz avek %1$s pou efase pou touletan.</string>
+    <string name="conversations_deleted">Konversasion finn efase</string>
+    <string name="conversations_delete_failed">Pa finn kapav efas konversasion-la</string>
+    <string name="conversations_action_settings">Paramet</string>
+    <string name="conversations_menu_archive">Arsiv</string>
+    <string name="conversations_menu_unarchive">De-arsiv</string>
+    <string name="conversations_menu_block">Nimero blok</string>
+    <string name="conversations_block_title">Nimero blok?</string>
+    <string name="conversations_block_text">Bann mesaz depi %1$s pou kasiet e ou pa pou gagn okenn notifikasyon.</string>
+    <string name="conversations_block_confirm">Bloke</string>
+    <string name="conversations_archived">Konversasion finn arsiv</string>
+    <string name="conversations_blocked">Nimero finn bloke</string>
+
+    <string name="archive_title">Arsiv</string>
+    <string name="archive_empty_title">Arsiv-la vid</string>
+    <string name="archive_empty_subtitle">Bann konversasion ki ou finn arsiv pou aparet isi</string>
+    <string name="archive_load_error">Pa finn kapav charge arsiv-la</string>
+
+    <string name="blocked_title">Bann nimero ki finn bloke</string>
+    <string name="blocked_empty_title">Pena nimero bloke</string>
+    <string name="blocked_empty_subtitle">Bann mesaz depi bann nimero bloke kasiet e pa notifie ou</string>
+    <string name="blocked_unblock">Debloke</string>
+    <string name="blocked_load_error">Pa finn kapav charge bann nimero ki finn bloke</string>
+
+    <string name="settings_title">Paramet</string>
+    <string name="settings_section_appearance">Laparans</string>
+    <string name="settings_theme_title">Tem</string>
+    <string name="settings_theme_system">Sistem</string>
+    <string name="settings_theme_light">Lalimier</string>
+    <string name="settings_theme_dark">Nwar</string>
+    <string name="settings_dynamic_color_title">Bann kouler dinamik</string>
+    <string name="settings_dynamic_color_summary">Servi bann kouler papier peint lor Android 12 ek pli resan</string>
+    <string name="settings_language">Langaz</string>
+    <string name="settings_language_system">Langaz sistem</string>
+    <string name="language_search_empty">Pa finn trouv okenn langaz pou “%1$s”</string>
+    <string name="settings_section_notifications">Bann notifikasyon</string>
+    <string name="settings_notifications_title">Bann notifikasyon mesaz ki pe rantre</string>
+    <string name="settings_notifications_summary">Montre bann notifikasyon ek repons rapid pou bann nouvo SMS</string>
+    <string name="settings_notification_channel">Paramet notifikasyon sistem</string>
+    <string name="settings_notification_channel_summary">Son, vibrasion ek Pa deranze</string>
+    <string name="settings_section_default_sim">SIM par defo</string>
+    <string name="settings_default_sim_system">Sistem par defo</string>
+    <string name="settings_section_widgets">Lekran lakey</string>
+    <string name="settings_add_widget_title">Azout widget</string>
+    <string name="settings_add_widget_summary">Bann konversasion resan lor lekran lakey</string>
+    <string name="settings_section_about">Lor</string>
+    <string name="settings_version">Version %1$s</string>
+    <string name="settings_about_privacy">Bann mesaz lir ek stoke zis lor sa laparey-la. App-la pa avoy nanie lor rezo-la.</string>
+
+    <string name="notification_action_reply">Repons</string>
+    <string name="notification_action_mark_read">Mark kouma finn lir</string>
+    <string name="notification_reply_label">Mesaz</string>
+    <string name="notification_you">Twa</string>
+
+    <string name="widget_title">Bann mesaz</string>
+    <string name="widget_empty">Pena mesaz ankor</string>
+    <string name="widget_no_permission">Pena akse a bann mesaz</string>
+    <string name="widget_no_permission_hint">Ouver app-la ek permet akse</string>
+    <string name="widget_description">Bann konversasion resan lor lekran lakey</string>
+    <string name="shortcut_new_message">Nouvo mesaz</string>
+    <string name="shortcut_archive">Arsiv</string>
+    <string name="shortcut_chat_long">Chat avek %1$s</string>
+</resources>

@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Tin nhắn</string>
+
+    <string name="search_label">Tìm kiếm</string>
+    <string name="action_clear_search">Xóa tìm kiếm</string>
+    <string name="action_close_search">Đóng tìm kiếm</string>
+    <string name="action_more">Thêm hành động</string>
+    <string name="a11y_expanded">Đã mở rộng</string>
+    <string name="a11y_collapsed">Đã thu gọn</string>
+    <string name="a11y_loading_messages">Đang tải tin nhắn</string>
+    <string name="conversations_empty_title">Chưa có tin nhắn nào</string>
+    <string name="conversations_empty_subtitle">SMS đến sẽ xuất hiện ở đây</string>
+    <string name="conversations_search_empty">Không tìm thấy gì cho “%1$s”</string>
+    <string name="conversations_load_error">Không thể tải tin nhắn</string>
+    <string name="conversation_unknown">Số không xác định</string>
+    <string name="conversation_unread_a11y">Chưa đọc: %1$d</string>
+    <string name="conversation_select_prompt">Chọn một cuộc trò chuyện</string>
+    <string name="retry">Thử lại</string>
+
+    <string name="permission_rationale">Để đọc và gửi tin nhắn, hãy cho phép truy cập vào SMS, danh bạ, điện thoại và thông báo</string>
+    <string name="permission_allow">Cho phép</string>
+    <string name="permission_open_settings">Mở cài đặt</string>
+
+    <string name="default_sms_banner_title">Không phải ứng dụng SMS mặc định</string>
+    <string name="default_sms_banner_action">Đặt làm mặc định</string>
+
+    <string name="chat_back">Mặt sau</string>
+    <string name="chat_empty">Chưa có tin nhắn nào</string>
+    <string name="chat_new_hint">Viết tin nhắn đầu tiên</string>
+    <string name="chat_input_placeholder">Tin nhắn</string>
+    <string name="chat_send">Gửi</string>
+    <string name="chat_mms_placeholder">Tin nhắn đa phương tiện (MMS)</string>
+    <string name="chat_status_sending">Đang gửi</string>
+    <string name="chat_status_sent">Đã gửi</string>
+    <string name="chat_status_delivered">Đã giao hàng</string>
+    <string name="chat_status_not_delivered">Chưa giao</string>
+    <string name="chat_status_failed">Chưa gửi</string>
+    <string name="chat_sim_choose_title">Gửi từ</string>
+    <string name="chat_sim_default">SIM mặc định</string>
+    <string name="chat_sim_default_with">SIM mặc định (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Đặt Tin nhắn làm ứng dụng SMS mặc định để gửi</string>
+    <string name="chat_send_failed_permission">Cho phép truy cập SMS để gửi tin nhắn</string>
+    <string name="chat_send_failed_generic">Không thể gửi tin nhắn</string>
+    <string name="chat_load_error">Không thể tải tin nhắn</string>
+
+    <string name="new_message_title">Tin nhắn mới</string>
+    <string name="new_message_phone_label">Số điện thoại</string>
+    <string name="new_message_start">Viết</string>
+    <string name="cancel">Hủy bỏ</string>
+
+    <string name="notification_channel_messages">Tin nhắn</string>
+    <string name="notification_channel_description">SMS đến</string>
+
+    <string name="date_today">Hôm nay</string>
+    <string name="date_yesterday">Hôm qua</string>
+
+    <string name="delete">Xóa bỏ</string>
+    <string name="chat_message_menu_copy">Sao chép</string>
+    <string name="chat_message_menu_delete">Xóa bỏ</string>
+    <string name="chat_delete_message_title">Xóa tin nhắn?</string>
+    <string name="chat_delete_message_text">Tin nhắn sẽ bị xóa vĩnh viễn.</string>
+    <string name="chat_delete_failed">Không thể xóa tin nhắn</string>
+    <string name="chat_copied">Đã sao chép</string>
+    <string name="chat_retry_action">Thử gửi lại</string>
+    <string name="chat_action_call">Gọi</string>
+    <string name="chat_action_contact">Mở liên hệ</string>
+    <string name="chat_action_add_contact">Thêm vào danh bạ</string>
+
+    <string name="conversations_menu_delete">Xóa cuộc trò chuyện</string>
+    <string name="conversations_delete_title">Xóa cuộc trò chuyện?</string>
+    <string name="conversations_delete_text">Tất cả tin nhắn có %1$s sẽ bị xóa vĩnh viễn.</string>
+    <string name="conversations_deleted">Đã xóa cuộc trò chuyện</string>
+    <string name="conversations_delete_failed">Không thể xóa cuộc trò chuyện</string>
+    <string name="conversations_action_settings">Cài đặt</string>
+    <string name="conversations_menu_archive">Lưu trữ</string>
+    <string name="conversations_menu_unarchive">Hủy lưu trữ</string>
+    <string name="conversations_menu_block">Số khối</string>
+    <string name="conversations_block_title">Chặn số?</string>
+    <string name="conversations_block_text">Tin nhắn từ %1$s sẽ bị ẩn và bạn sẽ không nhận được thông báo.</string>
+    <string name="conversations_block_confirm">Khối</string>
+    <string name="conversations_archived">Đã lưu trữ cuộc trò chuyện</string>
+    <string name="conversations_blocked">Số bị chặn</string>
+
+    <string name="archive_title">Lưu trữ</string>
+    <string name="archive_empty_title">Kho lưu trữ trống</string>
+    <string name="archive_empty_subtitle">Cuộc trò chuyện bạn lưu trữ sẽ xuất hiện ở đây</string>
+    <string name="archive_load_error">Không thể tải kho lưu trữ</string>
+
+    <string name="blocked_title">Số bị chặn</string>
+    <string name="blocked_empty_title">Không có số bị chặn</string>
+    <string name="blocked_empty_subtitle">Tin nhắn từ số bị chặn sẽ bị ẩn và không thông báo cho bạn</string>
+    <string name="blocked_unblock">Bỏ chặn</string>
+    <string name="blocked_load_error">Không thể tải số bị chặn</string>
+
+    <string name="settings_title">Cài đặt</string>
+    <string name="settings_section_appearance">Vẻ bề ngoài</string>
+    <string name="settings_theme_title">chủ đề</string>
+    <string name="settings_theme_system">Hệ thống</string>
+    <string name="settings_theme_light">Ánh sáng</string>
+    <string name="settings_theme_dark">Tối tăm</string>
+    <string name="settings_dynamic_color_title">Màu sắc năng động</string>
+    <string name="settings_dynamic_color_summary">Sử dụng màu hình nền trên Android 12 trở lên</string>
+    <string name="settings_language">Ngôn ngữ</string>
+    <string name="settings_language_system">Ngôn ngữ hệ thống</string>
+    <string name="language_search_empty">Không tìm thấy ngôn ngữ nào cho “%1$s”</string>
+    <string name="settings_section_notifications">Thông báo</string>
+    <string name="settings_notifications_title">Thông báo tin nhắn đến</string>
+    <string name="settings_notifications_summary">Hiển thị thông báo và trả lời nhanh cho SMS mới</string>
+    <string name="settings_notification_channel">Cài đặt thông báo hệ thống</string>
+    <string name="settings_notification_channel_summary">Âm thanh, độ rung và Không làm phiền</string>
+    <string name="settings_section_default_sim">SIM mặc định</string>
+    <string name="settings_default_sim_system">Mặc định hệ thống</string>
+    <string name="settings_section_widgets">Màn hình chính</string>
+    <string name="settings_add_widget_title">Thêm tiện ích</string>
+    <string name="settings_add_widget_summary">Cuộc trò chuyện gần đây trên màn hình chính</string>
+    <string name="settings_section_about">Về</string>
+    <string name="settings_version">Phiên bản %1$s</string>
+    <string name="settings_about_privacy">Tin nhắn chỉ được đọc và lưu trữ trên thiết bị này. Ứng dụng không gửi gì tới mạng.</string>
+
+    <string name="notification_action_reply">Hồi đáp</string>
+    <string name="notification_action_mark_read">Đánh dấu là đã đọc</string>
+    <string name="notification_reply_label">Tin nhắn</string>
+    <string name="notification_you">Bạn</string>
+
+    <string name="widget_title">Tin nhắn</string>
+    <string name="widget_empty">Chưa có tin nhắn nào</string>
+    <string name="widget_no_permission">Không có quyền truy cập vào tin nhắn</string>
+    <string name="widget_no_permission_hint">Mở ứng dụng và cho phép truy cập</string>
+    <string name="widget_description">Cuộc trò chuyện gần đây trên màn hình chính</string>
+    <string name="shortcut_new_message">Tin nhắn mới</string>
+    <string name="shortcut_archive">Lưu trữ</string>
+    <string name="shortcut_chat_long">Trò chuyện với %1$s</string>
+</resources>

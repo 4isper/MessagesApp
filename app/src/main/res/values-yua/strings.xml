@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Mensajes</string>
+
+    <string name="search_label">Kaxan</string>
+    <string name="action_clear_search">Tselik u kaxant</string>
+    <string name="action_close_search">Muts\'ik u kaxant</string>
+    <string name="action_more">Asab meyajo\'ob</string>
+    <string name="a11y_expanded">Ampliado</string>
+    <string name="a11y_collapsed">lúub</string>
+    <string name="a11y_loading_messages">Táan u kuuch mensajes</string>
+    <string name="conversations_empty_title">Mina\'an mix jump\'éel t\'aan láayli\'</string>
+    <string name="conversations_empty_subtitle">Le SMS ku taalo\' yaan u chíikpajal waye\'</string>
+    <string name="conversations_search_empty">Mixba\'al kaxta\'ab uti\'al \"%1$s\"</string>
+    <string name="conversations_load_error">Ma\' páajchaj u kuuch mensajes</string>
+    <string name="conversation_unknown">meyaj ku ma\' k\'ajóolta\'an</string>
+    <string name="conversation_unread_a11y">Ma\' xook: %1$d</string>
+    <string name="conversation_select_prompt">yéey jump\'éel tsikbal</string>
+    <string name="retry">Ka\'a k\'aax</string>
+
+    <string name="permission_rationale">Utia\'al u xook yéetel túuxtik mensajes, permitir muuk\' ti\' SMS, contactos, nu\'ukul t\'aan yéetel notificaciones</string>
+    <string name="permission_allow">Cha</string>
+    <string name="permission_open_settings">Je\'e configuración</string>
+
+    <string name="default_sms_banner_title">Ma\' le ka\'anatako\'ob SMS tumen defecto</string>
+    <string name="default_sms_banner_action">Ts\'áa bey predeterminado</string>
+
+    <string name="chat_back">Pachil</string>
+    <string name="chat_empty">Mina\'an mix jump\'éel t\'aan láayli\'</string>
+    <string name="chat_new_hint">Ts\'íibt le yáax t\'aano\'</string>
+    <string name="chat_input_placeholder">K\'ubent\'aan</string>
+    <string name="chat_send">Túuxt</string>
+    <string name="chat_mms_placeholder">K\'ubent\'aan ti\' le medios comunicación (MMS)</string>
+    <string name="chat_status_sending">Túuxtik</string>
+    <string name="chat_status_sent">Tuxk\'aja\'an</string>
+    <string name="chat_status_delivered">K\'uba\'an</string>
+    <string name="chat_status_not_delivered">Ma\' k\'u\'ubul</string>
+    <string name="chat_status_failed">Ma\' túuxta\'an</string>
+    <string name="chat_sim_choose_title">Túuxtik tak</string>
+    <string name="chat_sim_default">SIM tumen defecto</string>
+    <string name="chat_sim_default_with">SIM tumen defecto (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Beet u mensajes le ka\'anatako\'ob SMS tumen defecto utia\'al u túuxtik</string>
+    <string name="chat_send_failed_permission">Cha\' u muuk\' SMS uti\'al u túuxtik mensajes</string>
+    <string name="chat_send_failed_generic">Ma\' páajchaj in túuxtik le k\'uuben t\'aano\'</string>
+    <string name="chat_load_error">Ma\' páajchaj u kuuch mensajes</string>
+
+    <string name="new_message_title">Túumben k\'ubent\'aan</string>
+    <string name="new_message_phone_label">Meyaj ku nu\'ukul t\'aan</string>
+    <string name="new_message_start">Ts\'íib</string>
+    <string name="cancel">káanselar</string>
+
+    <string name="notification_channel_messages">Mensajes</string>
+    <string name="notification_channel_description">SMS ku taal</string>
+
+    <string name="date_today">Be\'elajake</string>
+    <string name="date_yesterday">Jo\'oljeak</string>
+
+    <string name="delete">Tuup</string>
+    <string name="chat_message_menu_copy">Copiar</string>
+    <string name="chat_message_menu_delete">Tuup</string>
+    <string name="chat_delete_message_title">¿Ts\'o\'oksik le k\'uuben t\'aano\'?</string>
+    <string name="chat_delete_message_text">Le k\'uuben t\'aano\' yaan u tselik uti\'al mantats\'.</string>
+    <string name="chat_delete_failed">Ma\' páajchaj u tselik le k\'uuben t\'aano\'</string>
+    <string name="chat_copied">Copiado</string>
+    <string name="chat_retry_action">Ka\'a k\'aax u túuxtik</string>
+    <string name="chat_action_call">T\'aanil</string>
+    <string name="chat_action_contact">Je\'e máax ku</string>
+    <string name="chat_action_add_contact">Ts\'áa ti\' contactos</string>
+
+    <string name="conversations_menu_delete">tselik le tsikbalo\'</string>
+    <string name="conversations_delete_title">¿Ts\'o\'oksik le tsikbalo\'?</string>
+    <string name="conversations_delete_text">Tuláakal le t\'aano\'ob yaan ti\'ob %1$s yaan u tselik mina\'an u xuul.</string>
+    <string name="conversations_deleted">Ts\'o\'ok u tselik le tsikbalo\'</string>
+    <string name="conversations_delete_failed">Ma\' páajchaj u tselik le tsikbalo\'</string>
+    <string name="conversations_action_settings">Configuración</string>
+    <string name="conversations_menu_archive">Áarchibo</string>
+    <string name="conversations_menu_unarchive">Unarchive</string>
+    <string name="conversations_menu_block">Meyaj ku bloque</string>
+    <string name="conversations_block_title">¿Número de bloque?</string>
+    <string name="conversations_block_text">Le t\'aano\'ob ku taal ti\' %1$s yaan u ta\'akikuba\'ob yéetel ma\' ken a k\'amik notificaciones.</string>
+    <string name="conversations_block_confirm">Blokear</string>
+    <string name="conversations_archived">le tsikbalo\' ts\'o\'ok u archivarta\'al</string>
+    <string name="conversations_blocked">Meyaj ku bloqueado</string>
+
+    <string name="archive_title">Áarchibo</string>
+    <string name="archive_empty_title">Mix ba\'al yaan ti\' archivo</string>
+    <string name="archive_empty_subtitle">Le tsikbalo\'ob ka ta\'akbesik yaan u chíikpajal waye\'</string>
+    <string name="archive_load_error">Ma\' páajchaj u kuuch le archivoo\'</string>
+
+    <string name="blocked_title">Números bloqueados</string>
+    <string name="blocked_empty_title">Mina\'an números bloqueados</string>
+    <string name="blocked_empty_subtitle">Le mensajes ku taal ti\' le números bloqueados táan ta\'akmaj yéetel ma\' ti\' notifican</string>
+    <string name="blocked_unblock">Desbloquear</string>
+    <string name="blocked_load_error">Ma\' páajchaj u kuuch le números bloqueados</string>
+
+    <string name="settings_title">Configuración</string>
+    <string name="settings_section_appearance">Áapariensya</string>
+    <string name="settings_theme_title">Chichil</string>
+    <string name="settings_theme_system">Sisteema</string>
+    <string name="settings_theme_light">Sáasil</string>
+    <string name="settings_theme_dark">Éek\'joch\'e\'en</string>
+    <string name="settings_dynamic_color_title">Boonilo\'ob dinámicos</string>
+    <string name="settings_dynamic_color_summary">Meyaj u boonil le ju\'un pintado ti\' Android 12 yéetel asab túumben</string>
+    <string name="settings_language">T\'aan</string>
+    <string name="settings_language_system">T\'aan t.u.m</string>
+    <string name="language_search_empty">Mix jump\'éel t\'aan kaxta\'ab uti\'al \"%1$s\"</string>
+    <string name="settings_section_notifications">Notificaciones</string>
+    <string name="settings_notifications_title">Notificaciones u k\'ubent\'aano\'ob ku taalo\'ob</string>
+    <string name="settings_notifications_summary">We\'esik notificaciones yéetel núukik séeba\'an uti\'al túumben SMS</string>
+    <string name="settings_notification_channel">Configuración u notificación le yaan</string>
+    <string name="settings_notification_channel_summary">juum, vibración yéetel ma\' molestar</string>
+    <string name="settings_section_default_sim">SIM tumen defecto</string>
+    <string name="settings_default_sim_system">T.u.m tumen defecto</string>
+    <string name="settings_section_widgets">Pantalla Chúunul</string>
+    <string name="settings_add_widget_title">Ts\'áa widget</string>
+    <string name="settings_add_widget_summary">T\'aano\'ob ts\'oonak ti\' le pantalla Chúunul</string>
+    <string name="settings_section_about">Yo\'osal</string>
+    <string name="settings_version">Versión %1$s</string>
+    <string name="settings_about_privacy">Le mensaje\'obo\' ku xo\'okol yéetel ku ta\'akikubáa chéen ti\' le dispositivoa\'. Le app ma\' tu túuxtik mixba\'al ti\' le páawo\'obo\'.</string>
+
+    <string name="notification_action_reply">Núukil</string>
+    <string name="notification_action_mark_read">Marcar bey xook</string>
+    <string name="notification_reply_label">K\'ubent\'aan</string>
+    <string name="notification_you">Teech</string>
+
+    <string name="widget_title">Mensajes</string>
+    <string name="widget_empty">Mina\'an mix jump\'éel t\'aan láayli\'</string>
+    <string name="widget_no_permission">Mina\'an muuk\' ti\' mensajes</string>
+    <string name="widget_no_permission_hint">Je\'e le ka\'anatako\'ob ka cha\'ik u yokol</string>
+    <string name="widget_description">T\'aano\'ob ts\'oonak ti\' le pantalla Chúunul</string>
+    <string name="shortcut_new_message">Túumben k\'ubent\'aan</string>
+    <string name="shortcut_archive">Áarchibo</string>
+    <string name="shortcut_chat_long">T\'aan yéetel %1$s</string>
+</resources>

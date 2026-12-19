@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Loho</string>
+
+    <string name="search_label">Keren</string>
+    <string name="action_clear_search">Wanger kwagh u u lu keren la</string>
+    <string name="action_close_search">Cir kwagh u keren la</string>
+    <string name="action_more">Ieren igen</string>
+    <string name="a11y_expanded">I seer</string>
+    <string name="a11y_collapsed">I gba</string>
+    <string name="a11y_loading_messages">U ngeren loho</string>
+    <string name="conversations_empty_title">Loho ngu ga</string>
+    <string name="conversations_empty_subtitle">SMS u a lu van la una due heen .</string>
+    <string name="conversations_search_empty">Kwagh môm u i zua a mi sha ci u “%1$s” ngu ga.</string>
+    <string name="conversations_load_error">M kera fatyo u eren tom a loho ga.</string>
+    <string name="conversation_unknown">Namba u i fe un ga yô</string>
+    <string name="conversation_unread_a11y">I ôr ga: %1$d</string>
+    <string name="conversation_select_prompt">Tsua kwagh u u soo u lamen a mi yô .</string>
+    <string name="retry">Hide nôngo</string>
+
+    <string name="permission_rationale">U ôron shi tindin a loho yô, na ian i zuan a SMS, mba u yer ve la, telefon man akaa a i we u la .</string>
+    <string name="permission_allow">Na ian</string>
+    <string name="permission_open_settings">Bugh akaa a eren</string>
+
+    <string name="default_sms_banner_title">Ka app u SMS u i ver la ga .</string>
+    <string name="default_sms_banner_action">Set er ka kwagh u hiihii nahan</string>
+
+    <string name="chat_back">Ijime</string>
+    <string name="chat_empty">Loho ngu ga</string>
+    <string name="chat_new_hint">Nger loho u hiihii la .</string>
+    <string name="chat_input_placeholder">Loho</string>
+    <string name="chat_send">Tindi</string>
+    <string name="chat_mms_placeholder">Loho u sha ahumbe (MMS)</string>
+    <string name="chat_status_sending">U tindin</string>
+    <string name="chat_status_sent">Tindi</string>
+    <string name="chat_status_delivered">Yima</string>
+    <string name="chat_status_not_delivered">I va a mi ga</string>
+    <string name="chat_status_failed">I tindi ga</string>
+    <string name="chat_sim_choose_title">Tindi hen</string>
+    <string name="chat_sim_default">SIM u i ver la</string>
+    <string name="chat_sim_default_with">SIM u i ver la (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Er Messages a lu app u SMS u tindin a mi la .</string>
+    <string name="chat_send_failed_permission">Na ian i SMS u tindi a loho .</string>
+    <string name="chat_send_failed_generic">M kera fatyo u tindin loho la ga.</string>
+    <string name="chat_load_error">M kera fatyo u eren tom a loho ga.</string>
+
+    <string name="new_message_title">Loho u he</string>
+    <string name="new_message_phone_label">Nomba u telefon</string>
+    <string name="new_message_start">Nger</string>
+    <string name="cancel">bunde</string>
+
+    <string name="notification_channel_messages">Loho</string>
+    <string name="notification_channel_description">SMS u van</string>
+
+    <string name="date_today">Nyian</string>
+    <string name="date_yesterday">Nyen</string>
+
+    <string name="delete">Kough</string>
+    <string name="chat_message_menu_copy">Kopi .</string>
+    <string name="chat_message_menu_delete">Kough</string>
+    <string name="chat_delete_message_title">Delete loho la kpa?</string>
+    <string name="chat_delete_message_text">Loho la ua bee kera gbem sha won.</string>
+    <string name="chat_delete_failed">M kera fatyo u wuan loho la ga.</string>
+    <string name="chat_copied">I kôpi</string>
+    <string name="chat_retry_action">Hide nôngo tindi</string>
+    <string name="chat_action_call">Yila</string>
+    <string name="chat_action_contact">Bugh u zuan a or</string>
+    <string name="chat_action_add_contact">Seer sha mba u fe ve la</string>
+
+    <string name="conversations_menu_delete">Delete iliam</string>
+    <string name="conversations_delete_title">U delete iliam kpa?</string>
+    <string name="conversations_delete_text">Mbamlumun mba ve lu a %1$s cii vea vihi ve gbem sha won.</string>
+    <string name="conversations_deleted">I delete iliam</string>
+    <string name="conversations_delete_failed">M kera fatyo u delete iliam la ga</string>
+    <string name="conversations_action_settings">Akaa a veren akaa</string>
+    <string name="conversations_menu_archive">Ijiir akaatse</string>
+    <string name="conversations_menu_unarchive">U dughun akaa a mbayiase kera</string>
+    <string name="conversations_menu_block">Namba u block</string>
+    <string name="conversations_block_title">Namba u block?</string>
+    <string name="conversations_block_text">Mbamlumun mba ve dugh hen %1$s la vea lu ken myer nahan u kera zua a abaver ga.</string>
+    <string name="conversations_block_confirm">Akam</string>
+    <string name="conversations_archived">I ver iliam i sha ave</string>
+    <string name="conversations_blocked">Namba u i yange yô</string>
+
+    <string name="archive_title">Ijiir akaatse</string>
+    <string name="archive_empty_title">Archive ngu gbilin</string>
+    <string name="archive_empty_subtitle">Iliam i u koso la ia due heen .</string>
+    <string name="archive_load_error">M kera fatyo u wan akaa a koson akaa la ga.</string>
+
+    <string name="blocked_title">Nombor u i yange la</string>
+    <string name="blocked_empty_title">Nombor u i yange la ngu ga</string>
+    <string name="blocked_empty_subtitle">Mbamlumun mba ve dugh hen nombor u i yange la mba ken myer, mba pasen we ga .</string>
+    <string name="blocked_unblock">Bugh ikyav</string>
+    <string name="blocked_load_error">U fatyo u eren tom a namba u i yange la ga.</string>
+
+    <string name="settings_title">Akaa a veren akaa</string>
+    <string name="settings_section_appearance">Mluashe</string>
+    <string name="settings_theme_title">Itinekwagh</string>
+    <string name="settings_theme_system">Shighr</string>
+    <string name="settings_theme_light">Iwanger</string>
+    <string name="settings_theme_dark">Ile</string>
+    <string name="settings_dynamic_color_title">Kala mba lun a tahav</string>
+    <string name="settings_dynamic_color_summary">U er tom a ikyav mbi eren tom a mi la sha Android 12 man mba ve hembe lun hegh la .</string>
+    <string name="settings_language">Zwa</string>
+    <string name="settings_language_system">Zwa u eren tom</string>
+    <string name="language_search_empty">I zua a zwa ugen sha ci u “%1$s” ga.</string>
+    <string name="settings_section_notifications">Akaa a pasen kwagh</string>
+    <string name="settings_notifications_title">Mbamhen mba loho u van</string>
+    <string name="settings_notifications_summary">Tese akaa a i we u la shi na mlumun fese sha ci u SMS u he</string>
+    <string name="settings_notification_channel">Akaa a tesen kwagh u a lu ken mzough la</string>
+    <string name="settings_notification_channel_summary">Imo i ungwan, mzeyol man De Vihin Ior Ga .</string>
+    <string name="settings_section_default_sim">SIM u i ver la</string>
+    <string name="settings_default_sim_system">Mlu u mzough</string>
+    <string name="settings_section_widgets">Ikyav i tesen</string>
+    <string name="settings_add_widget_title">Seer kwagh u widget</string>
+    <string name="settings_add_widget_summary">Iliam i sember lamen sha mi sha jingi i hiihii la .</string>
+    <string name="settings_section_about">Sha kwagh u</string>
+    <string name="settings_version">Mlu u %1$s</string>
+    <string name="settings_about_privacy">Ka sha ikyagh kin tseegh i ôron loho shi i koso u ye. App la ka a tindi kwagh môm hen mzough la ga.</string>
+
+    <string name="notification_action_reply">Na ikyaa</string>
+    <string name="notification_action_mark_read">Mark er ôr nahan .</string>
+    <string name="notification_reply_label">Loho</string>
+    <string name="notification_you">We</string>
+
+    <string name="widget_title">Loho</string>
+    <string name="widget_empty">Loho ngu ga</string>
+    <string name="widget_no_permission">U zuan a loho ga .</string>
+    <string name="widget_no_permission_hint">Bugh app la shi na ian i nyôron ker .</string>
+    <string name="widget_description">Iliam i sember lamen sha mi sha jingi i hiihii la .</string>
+    <string name="shortcut_new_message">Loho u he</string>
+    <string name="shortcut_archive">Ijiir akaatse</string>
+    <string name="shortcut_chat_long">Lam a %1$s</string>
+</resources>

@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">メッセージ</string>
+
+    <string name="search_label">検索</string>
+    <string name="action_clear_search">検索をクリア</string>
+    <string name="action_close_search">検索を閉じる</string>
+    <string name="action_more">さらなるアクション</string>
+    <string name="a11y_expanded">拡張された</string>
+    <string name="a11y_collapsed">崩壊した</string>
+    <string name="a11y_loading_messages">メッセージをロードしています</string>
+    <string name="conversations_empty_title">まだメッセージはありません</string>
+    <string name="conversations_empty_subtitle">受信したSMSがここに表示されます</string>
+    <string name="conversations_search_empty">「%1$s」には何も見つかりませんでした</string>
+    <string name="conversations_load_error">メッセージを読み込めませんでした</string>
+    <string name="conversation_unknown">不明な番号</string>
+    <string name="conversation_unread_a11y">未読: %1$d</string>
+    <string name="conversation_select_prompt">会話を選択してください</string>
+    <string name="retry">リトライ</string>
+
+    <string name="permission_rationale">メッセージを読んで送信するには、SMS、連絡先、電話、通知へのアクセスを許可します</string>
+    <string name="permission_allow">許可する</string>
+    <string name="permission_open_settings">設定を開く</string>
+
+    <string name="default_sms_banner_title">デフォルトのSMSアプリではありません</string>
+    <string name="default_sms_banner_action">デフォルトとして設定</string>
+
+    <string name="chat_back">戻る</string>
+    <string name="chat_empty">まだメッセージはありません</string>
+    <string name="chat_new_hint">最初のメッセージを書く</string>
+    <string name="chat_input_placeholder">メッセージ</string>
+    <string name="chat_send">送信</string>
+    <string name="chat_mms_placeholder">メディアメッセージ (MMS)</string>
+    <string name="chat_status_sending">送信中</string>
+    <string name="chat_status_sent">送信済み</string>
+    <string name="chat_status_delivered">納品済み</string>
+    <string name="chat_status_not_delivered">配達されませんでした</string>
+    <string name="chat_status_failed">送信されませんでした</string>
+    <string name="chat_sim_choose_title">送信元</string>
+    <string name="chat_sim_default">デフォルトSIM</string>
+    <string name="chat_sim_default_with">デフォルト SIM (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">メッセージを送信するデフォルトの SMS アプリにする</string>
+    <string name="chat_send_failed_permission">メッセージを送信するための SMS アクセスを許可する</string>
+    <string name="chat_send_failed_generic">メッセージを送信できませんでした</string>
+    <string name="chat_load_error">メッセージを読み込めませんでした</string>
+
+    <string name="new_message_title">新しいメッセージ</string>
+    <string name="new_message_phone_label">電話番号</string>
+    <string name="new_message_start">書く</string>
+    <string name="cancel">キャンセル</string>
+
+    <string name="notification_channel_messages">メッセージ</string>
+    <string name="notification_channel_description">SMSの受信</string>
+
+    <string name="date_today">今日</string>
+    <string name="date_yesterday">昨日</string>
+
+    <string name="delete">消去</string>
+    <string name="chat_message_menu_copy">コピー</string>
+    <string name="chat_message_menu_delete">消去</string>
+    <string name="chat_delete_message_title">メッセージを削除しますか?</string>
+    <string name="chat_delete_message_text">メッセージは完全に削除されます。</string>
+    <string name="chat_delete_failed">メッセージを削除できませんでした</string>
+    <string name="chat_copied">コピーされました</string>
+    <string name="chat_retry_action">送信を再試行します</string>
+    <string name="chat_action_call">電話</string>
+    <string name="chat_action_contact">オープンコンタクト</string>
+    <string name="chat_action_add_contact">連絡先に追加</string>
+
+    <string name="conversations_menu_delete">会話を削除する</string>
+    <string name="conversations_delete_title">会話を削除しますか?</string>
+    <string name="conversations_delete_text">%1$s を持つすべてのメッセージは完全に削除されます。</string>
+    <string name="conversations_deleted">会話が削除されました</string>
+    <string name="conversations_delete_failed">会話を削除できませんでした</string>
+    <string name="conversations_action_settings">設定</string>
+    <string name="conversations_menu_archive">アーカイブ</string>
+    <string name="conversations_menu_unarchive">アーカイブを解除する</string>
+    <string name="conversations_menu_block">ブロック番号</string>
+    <string name="conversations_block_title">ブロック番号?</string>
+    <string name="conversations_block_text">%1$s からのメッセージは非表示になり、通知は届きません。</string>
+    <string name="conversations_block_confirm">ブロック</string>
+    <string name="conversations_archived">会話がアーカイブされました</string>
+    <string name="conversations_blocked">ブロックされた番号</string>
+
+    <string name="archive_title">アーカイブ</string>
+    <string name="archive_empty_title">アーカイブは空です</string>
+    <string name="archive_empty_subtitle">アーカイブした会話はここに表示されます</string>
+    <string name="archive_load_error">アーカイブをロードできませんでした</string>
+
+    <string name="blocked_title">ブロックされた番号</string>
+    <string name="blocked_empty_title">ブロックされた番号はありません</string>
+    <string name="blocked_empty_subtitle">ブロックされた番号からのメッセージは非表示になり、通知されません</string>
+    <string name="blocked_unblock">ブロックを解除する</string>
+    <string name="blocked_load_error">ブロックされた番号を読み込めませんでした</string>
+
+    <string name="settings_title">設定</string>
+    <string name="settings_section_appearance">外観</string>
+    <string name="settings_theme_title">テーマ</string>
+    <string name="settings_theme_system">システム</string>
+    <string name="settings_theme_light">ライト</string>
+    <string name="settings_theme_dark">暗い</string>
+    <string name="settings_dynamic_color_title">ダイナミックなカラー</string>
+    <string name="settings_dynamic_color_summary">Android 12 以降で壁紙の色を使用する</string>
+    <string name="settings_language">言語</string>
+    <string name="settings_language_system">システム言語</string>
+    <string name="language_search_empty">「%1$s」に対応する言語が見つかりませんでした</string>
+    <string name="settings_section_notifications">通知</string>
+    <string name="settings_notifications_title">受信メッセージの通知</string>
+    <string name="settings_notifications_summary">新しい SMS に対する通知とクイック返信を表示する</string>
+    <string name="settings_notification_channel">システム通知設定</string>
+    <string name="settings_notification_channel_summary">音、振動、おやすみモード</string>
+    <string name="settings_section_default_sim">デフォルトSIM</string>
+    <string name="settings_default_sim_system">システムのデフォルト</string>
+    <string name="settings_section_widgets">ホーム画面</string>
+    <string name="settings_add_widget_title">ウィジェットを追加する</string>
+    <string name="settings_add_widget_summary">ホーム画面上の最近の会話</string>
+    <string name="settings_section_about">について</string>
+    <string name="settings_version">バージョン %1$s</string>
+    <string name="settings_about_privacy">メッセージはこのデバイスでのみ読み取られ、保存されます。アプリはネットワークに何も送信しません。</string>
+
+    <string name="notification_action_reply">返事</string>
+    <string name="notification_action_mark_read">既読としてマークする</string>
+    <string name="notification_reply_label">メッセージ</string>
+    <string name="notification_you">あなた</string>
+
+    <string name="widget_title">メッセージ</string>
+    <string name="widget_empty">まだメッセージはありません</string>
+    <string name="widget_no_permission">メッセージにアクセスできません</string>
+    <string name="widget_no_permission_hint">アプリを開いてアクセスを許可する</string>
+    <string name="widget_description">ホーム画面上の最近の会話</string>
+    <string name="shortcut_new_message">新しいメッセージ</string>
+    <string name="shortcut_archive">アーカイブ</string>
+    <string name="shortcut_chat_long">%1$s とチャットする</string>
+</resources>

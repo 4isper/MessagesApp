@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Mesaĝoj</string>
+
+    <string name="search_label">Serĉu</string>
+    <string name="action_clear_search">Klara serĉo</string>
+    <string name="action_close_search">Fermu serĉon</string>
+    <string name="action_more">Pli da agoj</string>
+    <string name="a11y_expanded">Vastigita</string>
+    <string name="a11y_collapsed">Kolapsis</string>
+    <string name="a11y_loading_messages">Ŝarĝante mesaĝojn</string>
+    <string name="conversations_empty_title">Ankoraŭ neniuj mesaĝoj</string>
+    <string name="conversations_empty_subtitle">Envenanta SMS aperos ĉi tie</string>
+    <string name="conversations_search_empty">Nenio trovita por “%1$s”</string>
+    <string name="conversations_load_error">Ne eblis ŝargi mesaĝojn</string>
+    <string name="conversation_unknown">Nekonata nombro</string>
+    <string name="conversation_unread_a11y">Nelegita: %1$d</string>
+    <string name="conversation_select_prompt">Elektu konversacion</string>
+    <string name="retry">Reprovi</string>
+
+    <string name="permission_rationale">Por legi kaj sendi mesaĝojn, permesu aliron al SMS, kontaktoj, telefono kaj sciigoj</string>
+    <string name="permission_allow">Permesu</string>
+    <string name="permission_open_settings">Malfermu agordojn</string>
+
+    <string name="default_sms_banner_title">Ne la defaŭlta SMS-aplikaĵo</string>
+    <string name="default_sms_banner_action">Agordu kiel defaŭltan</string>
+
+    <string name="chat_back">Reen</string>
+    <string name="chat_empty">Ankoraŭ neniuj mesaĝoj</string>
+    <string name="chat_new_hint">Skribu la unuan mesaĝon</string>
+    <string name="chat_input_placeholder">Mesaĝo</string>
+    <string name="chat_send">Sendu</string>
+    <string name="chat_mms_placeholder">Amaskomunikila mesaĝo (MMS)</string>
+    <string name="chat_status_sending">Sendante</string>
+    <string name="chat_status_sent">Sendita</string>
+    <string name="chat_status_delivered">Liverita</string>
+    <string name="chat_status_not_delivered">Ne liverita</string>
+    <string name="chat_status_failed">Ne sendita</string>
+    <string name="chat_sim_choose_title">Sendu de</string>
+    <string name="chat_sim_default">Defaŭlta SIM</string>
+    <string name="chat_sim_default_with">Defaŭlta SIM (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Faru Mesaĝojn la defaŭltan SMS-aplikaĵon por sendi</string>
+    <string name="chat_send_failed_permission">Permesu aliron al SMS por sendi mesaĝojn</string>
+    <string name="chat_send_failed_generic">Ne eblis sendi la mesaĝon</string>
+    <string name="chat_load_error">Ne eblis ŝargi mesaĝojn</string>
+
+    <string name="new_message_title">Nova mesaĝo</string>
+    <string name="new_message_phone_label">Telefonnumero</string>
+    <string name="new_message_start">Skribu</string>
+    <string name="cancel">Nuligi</string>
+
+    <string name="notification_channel_messages">Mesaĝoj</string>
+    <string name="notification_channel_description">Envenanta SMS</string>
+
+    <string name="date_today">Hodiaŭ</string>
+    <string name="date_yesterday">Hieraŭ</string>
+
+    <string name="delete">Forigi</string>
+    <string name="chat_message_menu_copy">Kopiu</string>
+    <string name="chat_message_menu_delete">Forigi</string>
+    <string name="chat_delete_message_title">Ĉu forigi mesaĝon?</string>
+    <string name="chat_delete_message_text">La mesaĝo estos forigita konstante.</string>
+    <string name="chat_delete_failed">Ne eblis forigi la mesaĝon</string>
+    <string name="chat_copied">Kopiita</string>
+    <string name="chat_retry_action">Reprovu sendi</string>
+    <string name="chat_action_call">Voku</string>
+    <string name="chat_action_contact">Malfermu kontakton</string>
+    <string name="chat_action_add_contact">Aldoni al kontaktoj</string>
+
+    <string name="conversations_menu_delete">Forigi konversacion</string>
+    <string name="conversations_delete_title">Ĉu forigi konversacion?</string>
+    <string name="conversations_delete_text">Ĉiuj mesaĝoj kun %1$s estos konstante forigitaj.</string>
+    <string name="conversations_deleted">Konversacio forigita</string>
+    <string name="conversations_delete_failed">Ne eblis forigi la konversacion</string>
+    <string name="conversations_action_settings">Agordoj</string>
+    <string name="conversations_menu_archive">Arkivo</string>
+    <string name="conversations_menu_unarchive">Malarkivigi</string>
+    <string name="conversations_menu_block">Bloko nombro</string>
+    <string name="conversations_block_title">Bloknumero?</string>
+    <string name="conversations_block_text">Mesaĝoj de %1$s estos kaŝitaj kaj vi ne ricevos sciigojn.</string>
+    <string name="conversations_block_confirm">Bloko</string>
+    <string name="conversations_archived">Konversacio arkivita</string>
+    <string name="conversations_blocked">Nombro blokita</string>
+
+    <string name="archive_title">Arkivo</string>
+    <string name="archive_empty_title">Arkivo estas malplena</string>
+    <string name="archive_empty_subtitle">Konversacioj, kiujn vi arkivas, aperos ĉi tie</string>
+    <string name="archive_load_error">Ne eblis ŝargi la arkivon</string>
+
+    <string name="blocked_title">Blokitaj nombroj</string>
+    <string name="blocked_empty_title">Neniuj blokitaj nombroj</string>
+    <string name="blocked_empty_subtitle">Mesaĝoj de blokitaj nombroj estas kaŝitaj kaj ne sciigas vin</string>
+    <string name="blocked_unblock">Malbloki</string>
+    <string name="blocked_load_error">Ne eblis ŝargi blokitajn nombrojn</string>
+
+    <string name="settings_title">Agordoj</string>
+    <string name="settings_section_appearance">Aspekto</string>
+    <string name="settings_theme_title">Temo</string>
+    <string name="settings_theme_system">Sistemo</string>
+    <string name="settings_theme_light">Lumo</string>
+    <string name="settings_theme_dark">Mallumo</string>
+    <string name="settings_dynamic_color_title">Dinamikaj koloroj</string>
+    <string name="settings_dynamic_color_summary">Uzu la tapetajn kolorojn en Android 12 kaj pli novaj</string>
+    <string name="settings_language">Lingvo</string>
+    <string name="settings_language_system">Sistemlingvo</string>
+    <string name="language_search_empty">Neniuj lingvoj trovitaj por “%1$s”</string>
+    <string name="settings_section_notifications">Sciigoj</string>
+    <string name="settings_notifications_title">Alvenantaj mesaĝaj sciigoj</string>
+    <string name="settings_notifications_summary">Montru sciigojn kaj rapidan respondon por novaj SMS</string>
+    <string name="settings_notification_channel">Sistemaj sciigaj agordoj</string>
+    <string name="settings_notification_channel_summary">Sono, vibro kaj Ne ĝenu</string>
+    <string name="settings_section_default_sim">Defaŭlta SIM</string>
+    <string name="settings_default_sim_system">Sistemo defaŭlta</string>
+    <string name="settings_section_widgets">Hejma ekrano</string>
+    <string name="settings_add_widget_title">Aldonu fenestraĵon</string>
+    <string name="settings_add_widget_summary">Lastatempaj konversacioj sur la hejma ekrano</string>
+    <string name="settings_section_about">Pri</string>
+    <string name="settings_version">Versio %1$s</string>
+    <string name="settings_about_privacy">Mesaĝoj estas legitaj kaj konservitaj nur ĉe ĉi tiu aparato. La programo sendas nenion al la reto.</string>
+
+    <string name="notification_action_reply">Respondu</string>
+    <string name="notification_action_mark_read">Marku kiel legita</string>
+    <string name="notification_reply_label">Mesaĝo</string>
+    <string name="notification_you">Vi</string>
+
+    <string name="widget_title">Mesaĝoj</string>
+    <string name="widget_empty">Ankoraŭ neniuj mesaĝoj</string>
+    <string name="widget_no_permission">Neniu aliro al mesaĝoj</string>
+    <string name="widget_no_permission_hint">Malfermu la apon kaj permesu aliron</string>
+    <string name="widget_description">Lastatempaj konversacioj sur la hejma ekrano</string>
+    <string name="shortcut_new_message">Nova mesaĝo</string>
+    <string name="shortcut_archive">Arkivo</string>
+    <string name="shortcut_chat_long">Babilu kun %1$s</string>
+</resources>

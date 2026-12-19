@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Mga mensahe</string>
+
+    <string name="search_label">Pamiling</string>
+    <string name="action_clear_search">Limpyohi an pagbiling</string>
+    <string name="action_close_search">Sarahi an pagbiling</string>
+    <string name="action_more">Dugang nga mga aksyon</string>
+    <string name="a11y_expanded">Ginpahaluag</string>
+    <string name="a11y_collapsed">Narumpag</string>
+    <string name="a11y_loading_messages">Pagkarga hin mga mensahe</string>
+    <string name="conversations_empty_title">Waray pa mensahe</string>
+    <string name="conversations_empty_subtitle">Makikita dinhi an mga nasulod nga SMS .</string>
+    <string name="conversations_search_empty">Waray nakit-an para han “%1$s”</string>
+    <string name="conversations_load_error">Waray makarga hin mga mensahe</string>
+    <string name="conversation_unknown">Waray kilala nga numero</string>
+    <string name="conversation_unread_a11y">Waray pa mabasa: %1$d</string>
+    <string name="conversation_select_prompt">Pagpili hin pakiistorya .</string>
+    <string name="retry">Sarihi utro</string>
+
+    <string name="permission_rationale">Para makabasa ngan makapadara hin mga mensahe, tuguti an pag-access ha SMS, mga kontak, telepono ngan mga pahibaro .</string>
+    <string name="permission_allow">Tugoti</string>
+    <string name="permission_open_settings">Abrihi an mga kahimtang .</string>
+
+    <string name="default_sms_banner_title">Diri an kasagaran nga SMS nga app .</string>
+    <string name="default_sms_banner_action">Ibutang komo kasagaran</string>
+
+    <string name="chat_back">Balik</string>
+    <string name="chat_empty">Waray pa mensahe</string>
+    <string name="chat_new_hint">Isurat an syahan nga mensahe .</string>
+    <string name="chat_input_placeholder">Mensahe</string>
+    <string name="chat_send">Pagpadara</string>
+    <string name="chat_mms_placeholder">Mensahe han midya (MMS)</string>
+    <string name="chat_status_sending">Pagpadara</string>
+    <string name="chat_status_sent">Ginpadara</string>
+    <string name="chat_status_delivered">Pagtalwas</string>
+    <string name="chat_status_not_delivered">Waray pa idul-ong</string>
+    <string name="chat_status_failed">Waray pa ipadara</string>
+    <string name="chat_sim_choose_title">Ipadara tikang ha</string>
+    <string name="chat_sim_default">Kasagaran nga SIM</string>
+    <string name="chat_sim_default_with">Default SIM (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Himoa an mga Mensahe nga an kasagaran nga SMS app nga ipapadara .</string>
+    <string name="chat_send_failed_permission">Tuguti an pag-access han SMS ha pagpadara hin mga mensahe .</string>
+    <string name="chat_send_failed_generic">Waray makapadara han mensahe</string>
+    <string name="chat_load_error">Waray makarga hin mga mensahe</string>
+
+    <string name="new_message_title">Bag-o nga mensahe</string>
+    <string name="new_message_phone_label">Numero han telepono</string>
+    <string name="new_message_start">Pagsurat</string>
+    <string name="cancel">Pagkansela</string>
+
+    <string name="notification_channel_messages">Mga mensahe</string>
+    <string name="notification_channel_description">Nasulod nga SMS</string>
+
+    <string name="date_today">Yana</string>
+    <string name="date_yesterday">Kakulop</string>
+
+    <string name="delete">Pagpara</string>
+    <string name="chat_message_menu_copy">Kopyaha</string>
+    <string name="chat_message_menu_delete">Pagpara</string>
+    <string name="chat_delete_message_title">Paraa an mensahe?</string>
+    <string name="chat_delete_message_text">Permanente nga papason an mensahe.</string>
+    <string name="chat_delete_failed">Waray mapapara an mensahe</string>
+    <string name="chat_copied">Ginkopya</string>
+    <string name="chat_retry_action">Sarihi utro an pagpadara</string>
+    <string name="chat_action_call">Tawag</string>
+    <string name="chat_action_contact">Abri nga pakigsumpayan</string>
+    <string name="chat_action_add_contact">Idugang ha mga kontak .</string>
+
+    <string name="conversations_menu_delete">Paraa an iristorya</string>
+    <string name="conversations_delete_title">Paraon an pag-istorya?</string>
+    <string name="conversations_delete_text">Tanan nga mga mensahe nga mayda %1$s papaparaon hin permanente.</string>
+    <string name="conversations_deleted">Ginpara an iristorya</string>
+    <string name="conversations_delete_failed">Waray mapapara an iristorya</string>
+    <string name="conversations_action_settings">Mga kahimtang</string>
+    <string name="conversations_menu_archive">Koleksyon</string>
+    <string name="conversations_menu_unarchive">Pag-archive</string>
+    <string name="conversations_menu_block">Numero han bloke</string>
+    <string name="conversations_block_title">Numero han bloke?</string>
+    <string name="conversations_block_text">An mga mensahe tikang ha %1$s in igtatago ngan diri ka makakakuha hin mga pahibaro.</string>
+    <string name="conversations_block_confirm">Bloke</string>
+    <string name="conversations_archived">Ginhipos an pag-istorya</string>
+    <string name="conversations_blocked">Numero nga ginbara</string>
+
+    <string name="archive_title">Koleksyon</string>
+    <string name="archive_empty_title">Waray sulod an archivo</string>
+    <string name="archive_empty_subtitle">An mga iristorya nga imo gin-archive makikita dinhi .</string>
+    <string name="archive_load_error">Waray makarga han archive</string>
+
+    <string name="blocked_title">Mga ginbara nga numero</string>
+    <string name="blocked_empty_title">Waray mga ginbara nga numero</string>
+    <string name="blocked_empty_subtitle">An mga mensahe tikang ha mga ginbara nga numero in gintatago ngan diri kamo ginpapahibaro .</string>
+    <string name="blocked_unblock">Abrihi an</string>
+    <string name="blocked_load_error">Waray makarga hin mga numero nga ginbara</string>
+
+    <string name="settings_title">Mga kahimtang</string>
+    <string name="settings_section_appearance">Hitsura</string>
+    <string name="settings_theme_title">Tema</string>
+    <string name="settings_theme_system">Sistema</string>
+    <string name="settings_theme_light">Lamrag</string>
+    <string name="settings_theme_dark">Masirom</string>
+    <string name="settings_dynamic_color_title">Dinamiko nga mga kolor .</string>
+    <string name="settings_dynamic_color_summary">Gamita an mga kolor han wallpaper ha Android 12 ngan mas bag-o pa .</string>
+    <string name="settings_language">Yinaknan</string>
+    <string name="settings_language_system">Sistema nga pinulongan</string>
+    <string name="language_search_empty">Waray mga pinulongan nga nabilngan para han “%1$s”</string>
+    <string name="settings_section_notifications">Mga pahibaro</string>
+    <string name="settings_notifications_title">Mga nasulod nga pahibaro han mensahe</string>
+    <string name="settings_notifications_summary">Ipakita an mga abiso ngan madagmit nga pagbaton para han bag-o nga SMS .</string>
+    <string name="settings_notification_channel">Mga kahimtang han pahibaro han sistema</string>
+    <string name="settings_notification_channel_summary">Tunog, pag-uyog ngan Ayaw Pag-istorbo .</string>
+    <string name="settings_section_default_sim">Kasagaran nga SIM</string>
+    <string name="settings_default_sim_system">Kasagaran nga sistema</string>
+    <string name="settings_section_widgets">Iskrin ha balay</string>
+    <string name="settings_add_widget_title">Idugang an widget</string>
+    <string name="settings_add_widget_summary">Mga bag-o nga pag-istorya ha balay nga iskrin .</string>
+    <string name="settings_section_about">Mga</string>
+    <string name="settings_version">Bersyon %1$s</string>
+    <string name="settings_about_privacy">An mga mensahe ginbabasa ngan gintitipigan hini la nga aparato. Waray iginpapadara an app ha network.</string>
+
+    <string name="notification_action_reply">Baton</string>
+    <string name="notification_action_mark_read">Markahi nga ginbasa .</string>
+    <string name="notification_reply_label">Mensahe</string>
+    <string name="notification_you">Ikaw</string>
+
+    <string name="widget_title">Mga mensahe</string>
+    <string name="widget_empty">Waray pa mensahe</string>
+    <string name="widget_no_permission">Waray pag-access ha mga mensahe .</string>
+    <string name="widget_no_permission_hint">Abrihi an app ngan tuguti nga makasulod .</string>
+    <string name="widget_description">Mga bag-o nga pag-istorya ha balay nga iskrin .</string>
+    <string name="shortcut_new_message">Bag-o nga mensahe</string>
+    <string name="shortcut_archive">Koleksyon</string>
+    <string name="shortcut_chat_long">Pag-istorya ha %1$s</string>
+</resources>

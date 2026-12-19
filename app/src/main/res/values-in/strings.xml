@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Pesan</string>
+
+    <string name="search_label">Mencari</string>
+    <string name="action_clear_search">Hapus pencarian</string>
+    <string name="action_close_search">Tutup pencarian</string>
+    <string name="action_more">Lebih banyak tindakan</string>
+    <string name="a11y_expanded">Diperluas</string>
+    <string name="a11y_collapsed">Runtuh</string>
+    <string name="a11y_loading_messages">Memuat pesan</string>
+    <string name="conversations_empty_title">Belum ada pesan</string>
+    <string name="conversations_empty_subtitle">SMS masuk akan muncul di sini</string>
+    <string name="conversations_search_empty">Tidak ditemukan apa pun untuk “%1$s”</string>
+    <string name="conversations_load_error">Tidak dapat memuat pesan</string>
+    <string name="conversation_unknown">Nomor tidak dikenal</string>
+    <string name="conversation_unread_a11y">Belum dibaca: %1$d</string>
+    <string name="conversation_select_prompt">Pilih percakapan</string>
+    <string name="retry">Mencoba kembali</string>
+
+    <string name="permission_rationale">Untuk membaca dan mengirim pesan, izinkan akses ke SMS, kontak, telepon, dan notifikasi</string>
+    <string name="permission_allow">Mengizinkan</string>
+    <string name="permission_open_settings">Buka pengaturan</string>
+
+    <string name="default_sms_banner_title">Bukan aplikasi SMS bawaan</string>
+    <string name="default_sms_banner_action">Tetapkan sebagai bawaan</string>
+
+    <string name="chat_back">Kembali</string>
+    <string name="chat_empty">Belum ada pesan</string>
+    <string name="chat_new_hint">Tulis pesan pertama</string>
+    <string name="chat_input_placeholder">Pesan</string>
+    <string name="chat_send">Mengirim</string>
+    <string name="chat_mms_placeholder">Pesan media (MMS)</string>
+    <string name="chat_status_sending">Mengirim</string>
+    <string name="chat_status_sent">Terkirim</string>
+    <string name="chat_status_delivered">Terkirim</string>
+    <string name="chat_status_not_delivered">Tidak terkirim</string>
+    <string name="chat_status_failed">Tidak terkirim</string>
+    <string name="chat_sim_choose_title">Kirim dari</string>
+    <string name="chat_sim_default">SIM bawaan</string>
+    <string name="chat_sim_default_with">SIM bawaan (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Jadikan Pesan sebagai aplikasi SMS default untuk dikirim</string>
+    <string name="chat_send_failed_permission">Izinkan akses SMS untuk mengirim pesan</string>
+    <string name="chat_send_failed_generic">Tidak dapat mengirim pesan</string>
+    <string name="chat_load_error">Tidak dapat memuat pesan</string>
+
+    <string name="new_message_title">Pesan baru</string>
+    <string name="new_message_phone_label">Nomor telepon</string>
+    <string name="new_message_start">Menulis</string>
+    <string name="cancel">Membatalkan</string>
+
+    <string name="notification_channel_messages">Pesan</string>
+    <string name="notification_channel_description">SMS masuk</string>
+
+    <string name="date_today">Hari ini</string>
+    <string name="date_yesterday">Kemarin</string>
+
+    <string name="delete">Menghapus</string>
+    <string name="chat_message_menu_copy">Menyalin</string>
+    <string name="chat_message_menu_delete">Menghapus</string>
+    <string name="chat_delete_message_title">Hapus pesan?</string>
+    <string name="chat_delete_message_text">Pesan tersebut akan dihapus secara permanen.</string>
+    <string name="chat_delete_failed">Tidak dapat menghapus pesan</string>
+    <string name="chat_copied">Disalin</string>
+    <string name="chat_retry_action">Coba kirim lagi</string>
+    <string name="chat_action_call">Panggilan</string>
+    <string name="chat_action_contact">Buka kontak</string>
+    <string name="chat_action_add_contact">Tambahkan ke kontak</string>
+
+    <string name="conversations_menu_delete">Hapus percakapan</string>
+    <string name="conversations_delete_title">Hapus percakapan?</string>
+    <string name="conversations_delete_text">Semua pesan dengan %1$s akan dihapus secara permanen.</string>
+    <string name="conversations_deleted">Percakapan dihapus</string>
+    <string name="conversations_delete_failed">Tidak dapat menghapus percakapan</string>
+    <string name="conversations_action_settings">Pengaturan</string>
+    <string name="conversations_menu_archive">Arsip</string>
+    <string name="conversations_menu_unarchive">Batalkan pengarsipan</string>
+    <string name="conversations_menu_block">Nomor blok</string>
+    <string name="conversations_block_title">Blokir nomor?</string>
+    <string name="conversations_block_text">Pesan dari %1$s akan disembunyikan dan Anda tidak akan mendapat notifikasi.</string>
+    <string name="conversations_block_confirm">Memblokir</string>
+    <string name="conversations_archived">Percakapan diarsipkan</string>
+    <string name="conversations_blocked">Nomor diblokir</string>
+
+    <string name="archive_title">Arsip</string>
+    <string name="archive_empty_title">Arsip kosong</string>
+    <string name="archive_empty_subtitle">Percakapan yang Anda arsipkan akan muncul di sini</string>
+    <string name="archive_load_error">Tidak dapat memuat arsip</string>
+
+    <string name="blocked_title">Nomor yang diblokir</string>
+    <string name="blocked_empty_title">Tidak ada nomor yang diblokir</string>
+    <string name="blocked_empty_subtitle">Pesan dari nomor yang diblokir disembunyikan dan tidak memberi tahu Anda</string>
+    <string name="blocked_unblock">Buka blokir</string>
+    <string name="blocked_load_error">Tidak dapat memuat nomor yang diblokir</string>
+
+    <string name="settings_title">Pengaturan</string>
+    <string name="settings_section_appearance">Penampilan</string>
+    <string name="settings_theme_title">Tema</string>
+    <string name="settings_theme_system">Sistem</string>
+    <string name="settings_theme_light">Lampu</string>
+    <string name="settings_theme_dark">Gelap</string>
+    <string name="settings_dynamic_color_title">Warna dinamis</string>
+    <string name="settings_dynamic_color_summary">Gunakan warna wallpaper di Android 12 dan yang lebih baru</string>
+    <string name="settings_language">Bahasa</string>
+    <string name="settings_language_system">Bahasa sistem</string>
+    <string name="language_search_empty">Tidak ditemukan bahasa untuk “%1$s”</string>
+    <string name="settings_section_notifications">Pemberitahuan</string>
+    <string name="settings_notifications_title">Notifikasi pesan masuk</string>
+    <string name="settings_notifications_summary">Tampilkan notifikasi dan balasan cepat untuk SMS baru</string>
+    <string name="settings_notification_channel">Pengaturan notifikasi sistem</string>
+    <string name="settings_notification_channel_summary">Suara, getaran, dan Jangan Ganggu</string>
+    <string name="settings_section_default_sim">SIM bawaan</string>
+    <string name="settings_default_sim_system">Bawaan sistem</string>
+    <string name="settings_section_widgets">Layar beranda</string>
+    <string name="settings_add_widget_title">Tambahkan widget</string>
+    <string name="settings_add_widget_summary">Percakapan terkini di layar beranda</string>
+    <string name="settings_section_about">Tentang</string>
+    <string name="settings_version">Versi %1$s</string>
+    <string name="settings_about_privacy">Pesan hanya dibaca dan disimpan di perangkat ini. Aplikasi ini tidak mengirimkan apa pun ke jaringan.</string>
+
+    <string name="notification_action_reply">Membalas</string>
+    <string name="notification_action_mark_read">Tandai sebagai telah dibaca</string>
+    <string name="notification_reply_label">Pesan</string>
+    <string name="notification_you">Anda</string>
+
+    <string name="widget_title">Pesan</string>
+    <string name="widget_empty">Belum ada pesan</string>
+    <string name="widget_no_permission">Tidak ada akses ke pesan</string>
+    <string name="widget_no_permission_hint">Buka aplikasi dan izinkan akses</string>
+    <string name="widget_description">Percakapan terkini di layar beranda</string>
+    <string name="shortcut_new_message">Pesan baru</string>
+    <string name="shortcut_archive">Arsip</string>
+    <string name="shortcut_chat_long">Ngobrol dengan %1$s</string>
+</resources>

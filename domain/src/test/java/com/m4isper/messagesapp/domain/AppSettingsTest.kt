@@ -28,5 +28,6 @@ class AppSettingsTest {
         assertTrue(settings.dynamicColor)
         assertTrue(settings.notificationsEnabled)
         assertNull(settings.defaultSimId)
+        assertEquals("", settings.appLanguage)
     }
 }

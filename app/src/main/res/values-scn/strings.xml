@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Messaggi</string>
+
+    <string name="search_label">Circari</string>
+    <string name="action_clear_search">Cancilla ricerca</string>
+    <string name="action_close_search">Chiudi la ricerca</string>
+    <string name="action_more">Altri azzioni</string>
+    <string name="a11y_expanded">Allargatu</string>
+    <string name="a11y_collapsed">Cullassatu</string>
+    <string name="a11y_loading_messages">Caricamentu dî messaggi</string>
+    <string name="conversations_empty_title">Nuddu missaggiu ancora</string>
+    <string name="conversations_empty_subtitle">Li SMS ca arrivanu cumparerannu ccà</string>
+    <string name="conversations_search_empty">Nun fu truvatu nenti pi \"%1$s\"</string>
+    <string name="conversations_load_error">Nun putìa carricari li messaggi</string>
+    <string name="conversation_unknown">Nùmmuru scanusciutu</string>
+    <string name="conversation_unread_a11y">Nun liggiutu: %1$d</string>
+    <string name="conversation_select_prompt">Scegghiri na cunversazzioni</string>
+    <string name="retry">Riprova</string>
+
+    <string name="permission_rationale">Pi lèggiri e mannari missaggi, pirmèttiri l\'accessu a SMS, cuntatti, tilèfunu e nutificazzioni</string>
+    <string name="permission_allow">Pirmèttiri</string>
+    <string name="permission_open_settings">Apri li paràmitri</string>
+
+    <string name="default_sms_banner_title">Nun è l\'app SMS di basi</string>
+    <string name="default_sms_banner_action">Mpustari comu di basi</string>
+
+    <string name="chat_back">Carina</string>
+    <string name="chat_empty">Nuddu missaggiu ancora</string>
+    <string name="chat_new_hint">Scrivi lu primu missaggiu</string>
+    <string name="chat_input_placeholder">Missaggiu</string>
+    <string name="chat_send">Mmiari</string>
+    <string name="chat_mms_placeholder">Missaggiu mediaticu (MMS)</string>
+    <string name="chat_status_sending">Mannari</string>
+    <string name="chat_status_sent">Mmiatu</string>
+    <string name="chat_status_delivered">Cunzignatu</string>
+    <string name="chat_status_not_delivered">Nun fu cunsignatu</string>
+    <string name="chat_status_failed">Nun mannatu</string>
+    <string name="chat_sim_choose_title">Mannari di</string>
+    <string name="chat_sim_default">SIM di basi</string>
+    <string name="chat_sim_default_with">SIM di basi (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Faciri dî Messaggi l\'app SMS di basi pi mannari</string>
+    <string name="chat_send_failed_permission">Pirmèttiri l\'accessu SMS pi mannari messaggi</string>
+    <string name="chat_send_failed_generic">Nun potti mannari lu missaggiu</string>
+    <string name="chat_load_error">Nun putìa carricari li messaggi</string>
+
+    <string name="new_message_title">Missaggiu novu</string>
+    <string name="new_message_phone_label">Nùmmuru di tilèfunu</string>
+    <string name="new_message_start">Scrìviri</string>
+    <string name="cancel">sfai</string>
+
+    <string name="notification_channel_messages">Messaggi</string>
+    <string name="notification_channel_description">SMS arrivanti</string>
+
+    <string name="date_today">Oji</string>
+    <string name="date_yesterday">Ajeri</string>
+
+    <string name="delete">Scanciḍḍari</string>
+    <string name="chat_message_menu_copy">Copia</string>
+    <string name="chat_message_menu_delete">Scanciḍḍari</string>
+    <string name="chat_delete_message_title">Cancillari lu messaggiu?</string>
+    <string name="chat_delete_message_text">Lu messaggiu veni cancillatu pi sempri.</string>
+    <string name="chat_delete_failed">Nun potti cancillari lu missaggiu</string>
+    <string name="chat_copied">Cupiatu</string>
+    <string name="chat_retry_action">Riprova a mannari</string>
+    <string name="chat_action_call">Chiamata</string>
+    <string name="chat_action_contact">Cuntattu apertu</string>
+    <string name="chat_action_add_contact">Aggiungi ê cuntatti</string>
+
+    <string name="conversations_menu_delete">Cancilla cunversazzioni</string>
+    <string name="conversations_delete_title">Cancillari la cunversazzioni?</string>
+    <string name="conversations_delete_text">Tutti li messaggi cu %1$s vènunu cancillati pirmanentimenti.</string>
+    <string name="conversations_deleted">Cunversazzioni cancillata</string>
+    <string name="conversations_delete_failed">Nun potti cancillari la cunversazzioni</string>
+    <string name="conversations_action_settings">Impostazzioni</string>
+    <string name="conversations_menu_archive">Arcivari</string>
+    <string name="conversations_menu_unarchive">S\'archiviu</string>
+    <string name="conversations_menu_block">Nùmmaru di bloccu</string>
+    <string name="conversations_block_title">Nùmmaru dû bloccu?</string>
+    <string name="conversations_block_text">Li messaggi di %1$s su\' ammucciati e nun ricivirai nutificazzioni.</string>
+    <string name="conversations_block_confirm">Bloccu</string>
+    <string name="conversations_archived">La cunversazzioni archiviata</string>
+    <string name="conversations_blocked">Nummaru bluccatu</string>
+
+    <string name="archive_title">Arcivari</string>
+    <string name="archive_empty_title">L\'archiviu è vacanti</string>
+    <string name="archive_empty_subtitle">Li cunversazzioni ca archivi cumpàrinu ccà</string>
+    <string name="archive_load_error">Nun potti carricari l\'archiviu</string>
+
+    <string name="blocked_title">Nùmmari bluccati</string>
+    <string name="blocked_empty_title">Nuddu nùmmaru bluccatu</string>
+    <string name="blocked_empty_subtitle">Li missaggi dî nùmmari bluccati sunnu ammucciati e nun ti vìdinu</string>
+    <string name="blocked_unblock">Sblocca</string>
+    <string name="blocked_load_error">Nun putìa carricari li nùmmari bluccati</string>
+
+    <string name="settings_title">Impostazzioni</string>
+    <string name="settings_section_appearance">Mpigna</string>
+    <string name="settings_theme_title">Tema</string>
+    <string name="settings_theme_system">Sistema</string>
+    <string name="settings_theme_light">Luci</string>
+    <string name="settings_theme_dark">Scuru</string>
+    <string name="settings_dynamic_color_title">Culura dinàmici</string>
+    <string name="settings_dynamic_color_summary">Usa li culura dâ sfonda supra Android 12 e cchiù novi</string>
+    <string name="settings_language">Lingua</string>
+    <string name="settings_language_system">Linguaggiu dû sistema</string>
+    <string name="language_search_empty">Nun s\'attruvaru lingui pi \"%1$s\"</string>
+    <string name="settings_section_notifications">Nutificazzioni</string>
+    <string name="settings_notifications_title">Nutificazzioni di messaggi \'n arrivu</string>
+    <string name="settings_notifications_summary">Mustra li nutificazzioni e rispunni lestu ê novi SMS</string>
+    <string name="settings_notification_channel">Paràmitri di nutificazzioni dû sistema</string>
+    <string name="settings_notification_channel_summary">Sonu, vibrazzioni e Nun disturbari</string>
+    <string name="settings_section_default_sim">SIM di basi</string>
+    <string name="settings_default_sim_system">Di basi dû sistema</string>
+    <string name="settings_section_widgets">Schermu principali</string>
+    <string name="settings_add_widget_title">Aggiungi widget</string>
+    <string name="settings_add_widget_summary">Cunversazzioni ricenti ntâ schermata principali</string>
+    <string name="settings_section_about">Circa</string>
+    <string name="settings_version">Virsioni %1$s</string>
+    <string name="settings_about_privacy">Li messaggi sunu liggiuti e sarbati sulu supra chistu dispusitivu. L\'app nun manna nenti â riti.</string>
+
+    <string name="notification_action_reply">Risposta</string>
+    <string name="notification_action_mark_read">Marca comu liggiutu</string>
+    <string name="notification_reply_label">Missaggiu</string>
+    <string name="notification_you">Tu</string>
+
+    <string name="widget_title">Messaggi</string>
+    <string name="widget_empty">Nuddu missaggiu ancora</string>
+    <string name="widget_no_permission">Nuddu accessu ê messaggi</string>
+    <string name="widget_no_permission_hint">Apri l\'app e cunsenti l\'accessu</string>
+    <string name="widget_description">Cunversazzioni ricenti ntâ schermata principali</string>
+    <string name="shortcut_new_message">Missaggiu novu</string>
+    <string name="shortcut_archive">Arcivari</string>
+    <string name="shortcut_chat_long">Chiacchiari cu %1$s</string>
+</resources>

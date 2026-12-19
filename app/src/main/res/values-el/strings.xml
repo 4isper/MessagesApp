@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Μηνύματα</string>
+
+    <string name="search_label">Ερευνα</string>
+    <string name="action_clear_search">Εκκαθάριση αναζήτησης</string>
+    <string name="action_close_search">Κλείσιμο αναζήτησης</string>
+    <string name="action_more">Περισσότερες ενέργειες</string>
+    <string name="a11y_expanded">Αναπτυγμένος</string>
+    <string name="a11y_collapsed">Κατέρρευσε</string>
+    <string name="a11y_loading_messages">Φόρτωση μηνυμάτων</string>
+    <string name="conversations_empty_title">Δεν υπάρχουν ακόμα μηνύματα</string>
+    <string name="conversations_empty_subtitle">Τα εισερχόμενα SMS θα εμφανιστούν εδώ</string>
+    <string name="conversations_search_empty">Δεν βρέθηκε τίποτα για το \"%1$s\"</string>
+    <string name="conversations_load_error">Δεν ήταν δυνατή η φόρτωση των μηνυμάτων</string>
+    <string name="conversation_unknown">Άγνωστος αριθμός</string>
+    <string name="conversation_unread_a11y">Μη αναγνωσμένο: %1$d</string>
+    <string name="conversation_select_prompt">Επιλέξτε μια συνομιλία</string>
+    <string name="retry">Δοκιμάζω πάλι</string>
+
+    <string name="permission_rationale">Για να διαβάσετε και να στείλετε μηνύματα, επιτρέψτε την πρόσβαση σε SMS, επαφές, τηλέφωνο και ειδοποιήσεις</string>
+    <string name="permission_allow">Επιτρέπω</string>
+    <string name="permission_open_settings">Ανοίξτε τις ρυθμίσεις</string>
+
+    <string name="default_sms_banner_title">Δεν είναι η προεπιλεγμένη εφαρμογή SMS</string>
+    <string name="default_sms_banner_action">Ορισμός ως προεπιλογή</string>
+
+    <string name="chat_back">Πίσω</string>
+    <string name="chat_empty">Δεν υπάρχουν ακόμα μηνύματα</string>
+    <string name="chat_new_hint">Γράψε το πρώτο μήνυμα</string>
+    <string name="chat_input_placeholder">Μήνυμα</string>
+    <string name="chat_send">Στέλνω</string>
+    <string name="chat_mms_placeholder">Μήνυμα πολυμέσων (MMS)</string>
+    <string name="chat_status_sending">Αποστολή</string>
+    <string name="chat_status_sent">Στάλθηκε</string>
+    <string name="chat_status_delivered">Παραδόθηκε</string>
+    <string name="chat_status_not_delivered">Δεν παραδόθηκε</string>
+    <string name="chat_status_failed">Δεν εστάλη</string>
+    <string name="chat_sim_choose_title">Αποστολή από</string>
+    <string name="chat_sim_default">Προεπιλεγμένη SIM</string>
+    <string name="chat_sim_default_with">Προεπιλεγμένη SIM (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Κάντε το Messages την προεπιλεγμένη εφαρμογή SMS για αποστολή</string>
+    <string name="chat_send_failed_permission">Επιτρέψτε την πρόσβαση SMS για αποστολή μηνυμάτων</string>
+    <string name="chat_send_failed_generic">Δεν ήταν δυνατή η αποστολή του μηνύματος</string>
+    <string name="chat_load_error">Δεν ήταν δυνατή η φόρτωση των μηνυμάτων</string>
+
+    <string name="new_message_title">Νέο μήνυμα</string>
+    <string name="new_message_phone_label">Αριθμός τηλεφώνου</string>
+    <string name="new_message_start">Γράφω</string>
+    <string name="cancel">Ματαίωση</string>
+
+    <string name="notification_channel_messages">Μηνύματα</string>
+    <string name="notification_channel_description">Εισερχόμενα SMS</string>
+
+    <string name="date_today">Σήμερα</string>
+    <string name="date_yesterday">Εχθές</string>
+
+    <string name="delete">Διαγράφω</string>
+    <string name="chat_message_menu_copy">Αντίγραφο</string>
+    <string name="chat_message_menu_delete">Διαγράφω</string>
+    <string name="chat_delete_message_title">Διαγραφή μηνύματος;</string>
+    <string name="chat_delete_message_text">Το μήνυμα θα διαγραφεί οριστικά.</string>
+    <string name="chat_delete_failed">Δεν ήταν δυνατή η διαγραφή του μηνύματος</string>
+    <string name="chat_copied">Αντιγράφηκε</string>
+    <string name="chat_retry_action">Δοκιμάστε ξανά την αποστολή</string>
+    <string name="chat_action_call">Κλήση</string>
+    <string name="chat_action_contact">Ανοίξτε την επαφή</string>
+    <string name="chat_action_add_contact">Προσθήκη στις επαφές</string>
+
+    <string name="conversations_menu_delete">Διαγραφή συνομιλίας</string>
+    <string name="conversations_delete_title">Διαγραφή συνομιλίας;</string>
+    <string name="conversations_delete_text">Όλα τα μηνύματα με %1$s θα διαγραφούν οριστικά.</string>
+    <string name="conversations_deleted">Η συνομιλία διαγράφηκε</string>
+    <string name="conversations_delete_failed">Δεν ήταν δυνατή η διαγραφή της συνομιλίας</string>
+    <string name="conversations_action_settings">Ρυθμίσεις</string>
+    <string name="conversations_menu_archive">Αρχείο</string>
+    <string name="conversations_menu_unarchive">Κατάργηση αρχειοθέτησης</string>
+    <string name="conversations_menu_block">Αριθμός μπλοκ</string>
+    <string name="conversations_block_title">Αριθμός αποκλεισμού;</string>
+    <string name="conversations_block_text">Τα μηνύματα από το %1$s θα είναι κρυφά και δεν θα λαμβάνετε ειδοποιήσεις.</string>
+    <string name="conversations_block_confirm">Φραγμός</string>
+    <string name="conversations_archived">Η συνομιλία αρχειοθετήθηκε</string>
+    <string name="conversations_blocked">Ο αριθμός μπλοκαρίστηκε</string>
+
+    <string name="archive_title">Αρχείο</string>
+    <string name="archive_empty_title">Το αρχείο είναι κενό</string>
+    <string name="archive_empty_subtitle">Οι συνομιλίες που αρχειοθετείτε θα εμφανίζονται εδώ</string>
+    <string name="archive_load_error">Δεν ήταν δυνατή η φόρτωση του αρχείου</string>
+
+    <string name="blocked_title">Μπλοκαρισμένοι αριθμοί</string>
+    <string name="blocked_empty_title">Δεν υπάρχουν αποκλεισμένοι αριθμοί</string>
+    <string name="blocked_empty_subtitle">Τα μηνύματα από αποκλεισμένους αριθμούς είναι κρυμμένα και δεν σας ειδοποιούν</string>
+    <string name="blocked_unblock">Ξεβουλώνω</string>
+    <string name="blocked_load_error">Δεν ήταν δυνατή η φόρτωση αποκλεισμένων αριθμών</string>
+
+    <string name="settings_title">Ρυθμίσεις</string>
+    <string name="settings_section_appearance">Εμφάνιση</string>
+    <string name="settings_theme_title">Θέμα</string>
+    <string name="settings_theme_system">Σύστημα</string>
+    <string name="settings_theme_light">Φως</string>
+    <string name="settings_theme_dark">Σκοτάδι</string>
+    <string name="settings_dynamic_color_title">Δυναμικά χρώματα</string>
+    <string name="settings_dynamic_color_summary">Χρησιμοποιήστε τα χρώματα ταπετσαρίας σε Android 12 και νεότερες εκδόσεις</string>
+    <string name="settings_language">Γλώσσα</string>
+    <string name="settings_language_system">Γλώσσα συστήματος</string>
+    <string name="language_search_empty">Δεν βρέθηκαν γλώσσες για το \"%1$s\"</string>
+    <string name="settings_section_notifications">Ειδοποιήσεις</string>
+    <string name="settings_notifications_title">Ειδοποιήσεις εισερχόμενων μηνυμάτων</string>
+    <string name="settings_notifications_summary">Εμφάνιση ειδοποιήσεων και γρήγορη απάντηση για νέα SMS</string>
+    <string name="settings_notification_channel">Ρυθμίσεις ειδοποιήσεων συστήματος</string>
+    <string name="settings_notification_channel_summary">Ήχος, δόνηση και Μην ενοχλείτε</string>
+    <string name="settings_section_default_sim">Προεπιλεγμένη SIM</string>
+    <string name="settings_default_sim_system">Προεπιλογή συστήματος</string>
+    <string name="settings_section_widgets">Αρχική οθόνη</string>
+    <string name="settings_add_widget_title">Προσθήκη widget</string>
+    <string name="settings_add_widget_summary">Πρόσφατες συνομιλίες στην αρχική οθόνη</string>
+    <string name="settings_section_about">Για</string>
+    <string name="settings_version">Έκδοση %1$s</string>
+    <string name="settings_about_privacy">Τα μηνύματα διαβάζονται και αποθηκεύονται μόνο σε αυτήν τη συσκευή. Η εφαρμογή δεν στέλνει τίποτα στο δίκτυο.</string>
+
+    <string name="notification_action_reply">Απάντηση</string>
+    <string name="notification_action_mark_read">Επισήμανση ως αναγνωσμένου</string>
+    <string name="notification_reply_label">Μήνυμα</string>
+    <string name="notification_you">Εσείς</string>
+
+    <string name="widget_title">Μηνύματα</string>
+    <string name="widget_empty">Δεν υπάρχουν ακόμα μηνύματα</string>
+    <string name="widget_no_permission">Δεν υπάρχει πρόσβαση στα μηνύματα</string>
+    <string name="widget_no_permission_hint">Ανοίξτε την εφαρμογή και επιτρέψτε την πρόσβαση</string>
+    <string name="widget_description">Πρόσφατες συνομιλίες στην αρχική οθόνη</string>
+    <string name="shortcut_new_message">Νέο μήνυμα</string>
+    <string name="shortcut_archive">Αρχείο</string>
+    <string name="shortcut_chat_long">Συζήτηση με %1$s</string>
+</resources>

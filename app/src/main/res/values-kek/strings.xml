@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Eb\' li esil</string>
+
+    <string name="search_label">Sikok</string>
+    <string name="action_clear_search">Ch’aj li sik’ok</string>
+    <string name="action_close_search">Tz’ap li sik’ok</string>
+    <string name="action_more">Naab’al chik li b’aanuhom</string>
+    <string name="a11y_expanded">Xnimob’resiik</string>
+    <string name="a11y_collapsed">Xt’ane’</string>
+    <string name="a11y_loading_messages">Xk’eeb’al li esil</string>
+    <string name="conversations_empty_title">Maak\'a\' li esil toj anaqwan</string>
+    <string name="conversations_empty_subtitle">Li SMS li na’ok taak’utunq arin .</string>
+    <string name="conversations_search_empty">Maak’a’ natawman choq’ re “%1$s” .</string>
+    <string name="conversations_load_error">Ink\'a\' naru xkub\'sinkil li esil</string>
+    <string name="conversation_unknown">Ink’a’ nawb’il ajl</string>
+    <string name="conversation_unread_a11y">Ink’a’ x’ilman: %1$d</string>
+    <string name="conversation_select_prompt">Sikʼ ru junaq li aatinak .</string>
+    <string name="retry">Yal wi’chik</string>
+
+    <string name="permission_rationale">Re rilb’al ut xtaqlankil li esil, kanab’ chi ok sa’ li SMS, li contactos, li teléfono ut li esil .</string>
+    <string name="permission_allow">Banunkil</string>
+    <string name="permission_open_settings">Tee li k’uub’anb’il na’leb’</string>
+
+    <string name="default_sms_banner_title">Maawa’ li aplicación SMS li k’eeb’il xb’een wa .</string>
+    <string name="default_sms_banner_action">K’e jo’ li xb’eenil .</string>
+
+    <string name="chat_back">Chirix</string>
+    <string name="chat_empty">Maak\'a\' li esil toj anaqwan</string>
+    <string name="chat_new_hint">Tz’iib’a li xb’een esil .</string>
+    <string name="chat_input_placeholder">Tziib</string>
+    <string name="chat_send">Taqlankil</string>
+    <string name="chat_mms_placeholder">Li esilal re li puktesink (MMS)</string>
+    <string name="chat_status_sending">Xtaqlankil</string>
+    <string name="chat_status_sent">Taqlanbil</string>
+    <string name="chat_status_delivered">Q\'ajsinb\'il</string>
+    <string name="chat_status_not_delivered">Ink\'a\' xk\'eemank</string>
+    <string name="chat_status_failed">Ink\'a\' xtaqlaak</string>
+    <string name="chat_sim_choose_title">Taqla chalen chaq</string>
+    <string name="chat_sim_default">Li SIM li ak wank chaq</string>
+    <string name="chat_sim_default_with">Li SIM li ak wank (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">B’aanu naq li esil a’anaq li aplicación SMS li k’eeb’il xb’een wa re xtaqlankil .</string>
+    <string name="chat_send_failed_permission">Kanab’ chi ok li SMS re xtaqlankil li esil .</string>
+    <string name="chat_send_failed_generic">Ink\'a\' kiru xtaqlankil li esil</string>
+    <string name="chat_load_error">Ink\'a\' naru xkub\'sinkil li esil</string>
+
+    <string name="new_message_title">Ak’ esil</string>
+    <string name="new_message_phone_label">Numero re li teléfono</string>
+    <string name="new_message_start">Tzibak</string>
+    <string name="cancel">Inka chik</string>
+
+    <string name="notification_channel_messages">Eb\' li esil</string>
+    <string name="notification_channel_description">Li SMS li na’ok</string>
+
+    <string name="date_today">Anaqwan</string>
+    <string name="date_yesterday">Ewer</string>
+
+    <string name="delete">Risinkil</string>
+    <string name="chat_message_menu_copy">Xk\'eeb\'al</string>
+    <string name="chat_message_menu_delete">Risinkil</string>
+    <string name="chat_delete_message_title">Xsachb’al li esil?</string>
+    <string name="chat_delete_message_text">Li esil taa’isimanq chi junajwa.</string>
+    <string name="chat_delete_failed">Ink\'a\' kiru xsachb\'al li esil</string>
+    <string name="chat_copied">Xk’eemank xjalam-uuch</string>
+    <string name="chat_retry_action">Yal xtaqlankil wi’chik .</string>
+    <string name="chat_action_call">Boqok</string>
+    <string name="chat_action_contact">Tee li k’anjel</string>
+    <string name="chat_action_add_contact">Xk’eeb’al sa’eb’ li contacto .</string>
+
+    <string name="conversations_menu_delete">Xsachb’al li aatinak</string>
+    <string name="conversations_delete_title">Xsachb’al li aatinak?</string>
+    <string name="conversations_delete_text">Chixjunil li esil rik’in %1$s taa’isimanq chi junajwa.</string>
+    <string name="conversations_deleted">Xsachman li aatinak</string>
+    <string name="conversations_delete_failed">Ink\'a\' kiru xsachb\'al li aatinak</string>
+    <string name="conversations_action_settings">Xk’uub’ankil</string>
+    <string name="conversations_menu_archive">Huhil</string>
+    <string name="conversations_menu_unarchive">Xmaak\'a\'il li archivo</string>
+    <string name="conversations_menu_block">Li ajl re li bloque</string>
+    <string name="conversations_block_title">Li ajl re li bloque?</string>
+    <string name="conversations_block_text">Eb’ li esil chalen chaq %1$s te’muqmanq ut ink’a’ taak’ul li esilal.</string>
+    <string name="conversations_block_confirm">Xteram</string>
+    <string name="conversations_archived">K’uulanb’il li aatinak</string>
+    <string name="conversations_blocked">Xrammank li ajl</string>
+
+    <string name="archive_title">Huhil</string>
+    <string name="archive_empty_title">Maak’a’ xsa’ li k’uuleb’aal hu</string>
+    <string name="archive_empty_subtitle">Ebʼ li aatinak li nakaakʼuula saʼ archivo teʼkʼutunq arin .</string>
+    <string name="archive_load_error">Ink\'a\' kiru xkub\'sinkil li k\'uuleb\'aal hu</string>
+
+    <string name="blocked_title">Eb’ li ajl li tz’aptz’ookeb’</string>
+    <string name="blocked_empty_title">Maak’a’eb’ li ajl b’ak’b’ookeb’ .</string>
+    <string name="blocked_empty_subtitle">Eb’ li esil chalen chaq sa’eb’ li ajl li tz’aptz’ookeb’ muqmu ut ink’a’ neke’xk’e aawe resil .</string>
+    <string name="blocked_unblock">Xch’e’b’al</string>
+    <string name="blocked_load_error">Ink\'a\' kiru xk\'eeb\'al li ajl li tz\'aptz\'o</string>
+
+    <string name="settings_title">Xk’uub’ankil</string>
+    <string name="settings_section_appearance">Xrilbal</string>
+    <string name="settings_theme_title">Xkabahil</string>
+    <string name="settings_theme_system">Rulul kaxmu</string>
+    <string name="settings_theme_light">Seeb</string>
+    <string name="settings_theme_dark">Qeq</string>
+    <string name="settings_dynamic_color_title">Eb’ li b’on li neke’k’anjelak</string>
+    <string name="settings_dynamic_color_summary">Oksiheb’ li b’on re li b’onleb’aal sa’ Android 12 ut li ak’il .</string>
+    <string name="settings_language">Atinobal</string>
+    <string name="settings_language_system">Li aatinob\'aal re li k\'uub\'anb\'il na\'leb\'</string>
+    <string name="language_search_empty">Maajun li aatinob’aal natawman choq’ re “%1$s” .</string>
+    <string name="settings_section_notifications">Eb’ li esil</string>
+    <string name="settings_notifications_title">Xk’eeb’al resil li esil li yoo chi ok</string>
+    <string name="settings_notifications_summary">K’ut li esil ut li sumenk sa’ junpaat choq’ reheb’ li ak’ SMS .</string>
+    <string name="settings_notification_channel">Xk’uub’ankil li esil re li k’uub’anb’il na’leb’</string>
+    <string name="settings_notification_channel_summary">Sonido, vibración ut Maak’e chi ch’a’ajko’k .</string>
+    <string name="settings_section_default_sim">Li SIM li ak wank chaq</string>
+    <string name="settings_default_sim_system">Li k’uub’anb’il na’leb’</string>
+    <string name="settings_section_widgets">Pantalla re li ochoch</string>
+    <string name="settings_add_widget_title">Xk’eeb’al li k’anjeleb’aal</string>
+    <string name="settings_add_widget_summary">Ebʼ li aatinak li tojaʼ xeʼxbʼaanu saʼ li xbʼeenil pantalla .</string>
+    <string name="settings_section_about">Sa\' xb\'een</string>
+    <string name="settings_version">Xk’uub’lal %1$s</string>
+    <string name="settings_about_privacy">Ka’ajwi’ sa’ li k’anjeleb’aal a’in neke’ile’ ut neke’k’uulanman li esil. Li app maak’a’ naxtaqla sa’ li redes.</string>
+
+    <string name="notification_action_reply">Sumenkil</string>
+    <string name="notification_action_mark_read">Marka jo’ xyaab’asinkil .</string>
+    <string name="notification_reply_label">Tziib</string>
+    <string name="notification_you">Laa\'at</string>
+
+    <string name="widget_title">Eb\' li esil</string>
+    <string name="widget_empty">Maak\'a\' li esil toj anaqwan</string>
+    <string name="widget_no_permission">Maak’a’ li okenk sa’eb’ li esil .</string>
+    <string name="widget_no_permission_hint">Tehomaq li aplicación ut kanab’omaq chi ok .</string>
+    <string name="widget_description">Ebʼ li aatinak li tojaʼ xeʼxbʼaanu saʼ li xbʼeenil pantalla .</string>
+    <string name="shortcut_new_message">Ak’ esil</string>
+    <string name="shortcut_archive">Huhil</string>
+    <string name="shortcut_chat_long">Aatinan rik’in %1$s .</string>
+</resources>

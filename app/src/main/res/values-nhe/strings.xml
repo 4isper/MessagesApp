@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Tlajtoli</string>
+
+    <string name="search_label">Temoli</string>
+    <string name="action_clear_search">Xikixpolo tlatemolistli</string>
+    <string name="action_close_search">Xitlami tlatemolistli</string>
+    <string name="action_more">Más tlamantli</string>
+    <string name="a11y_expanded">Kiueyichijtok</string>
+    <string name="a11y_collapsed">Uetsik</string>
+    <string name="a11y_loading_messages">Tijtlalis tlajtoli</string>
+    <string name="conversations_empty_title">Ax onka tlajtoli</string>
+    <string name="conversations_empty_subtitle">Nopa SMS tlen ualas monextis nikan</string>
+    <string name="conversations_search_empty">Ax tleno moajsi para “%1$s”</string>
+    <string name="conversations_load_error">Ax uelki kitlalik tlajtoli</string>
+    <string name="conversation_unknown">Amo moixmati número</string>
+    <string name="conversation_unread_a11y">Axmopojtok: %1$d</string>
+    <string name="conversation_select_prompt">Xijtlapejpeni se tlajtoli</string>
+    <string name="retry">Xijyejyeko</string>
+
+    <string name="permission_rationale">Para tijpouas uan tijtitlanis tlajtoli, xijkaua ma kalaki SMS, contactos, teléfono uan notificaciones</string>
+    <string name="permission_allow">Nijkauas</string>
+    <string name="permission_open_settings">Xijtlapo tlasenkaualistli</string>
+
+    <string name="default_sms_banner_title">Ax nopa SMS app tlen achtoui</string>
+    <string name="default_sms_banner_action">Xijtlali kej achtoui</string>
+
+    <string name="chat_back">Ijka</string>
+    <string name="chat_empty">Ax onka tlajtoli</string>
+    <string name="chat_new_hint">Xikijkuilo nopa achtoui tlajtoli</string>
+    <string name="chat_input_placeholder">Amatlakuiloli</string>
+    <string name="chat_send">Makajki</string>
+    <string name="chat_mms_placeholder">Tlajtoli tlen tlajtoli (MMS)</string>
+    <string name="chat_status_sending">Nijtitlanis</string>
+    <string name="chat_status_sent">Makajki</string>
+    <string name="chat_status_delivered">Temakak</string>
+    <string name="chat_status_not_delivered">Ax kititlankej</string>
+    <string name="chat_status_failed">Ax tititlankej</string>
+    <string name="chat_sim_choose_title">Xititlani tlen</string>
+    <string name="chat_sim_default">SIM tlen achtoui</string>
+    <string name="chat_sim_default_with">SIM tlen achtoui (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Xijchiua tlajtoli ma eli nopa aplicación SMS tlen ika tijtitlanis</string>
+    <string name="chat_send_failed_permission">Xikauili ma kalaki SMS para tijtitlanis tlajtoli</string>
+    <string name="chat_send_failed_generic">Ax ueliyaya tijtitlanis nopa tlajtoli</string>
+    <string name="chat_load_error">Ax uelki kitlalik tlajtoli</string>
+
+    <string name="new_message_title">Yankuik tlajtoli</string>
+    <string name="new_message_phone_label">número de teléfono</string>
+    <string name="new_message_start">Tlakuiloli</string>
+    <string name="cancel">tlatiluauani</string>
+
+    <string name="notification_channel_messages">Tlajtoli</string>
+    <string name="notification_channel_description">SMS tlen kalaki</string>
+
+    <string name="date_today">Ama</string>
+    <string name="date_yesterday">Yaljuaya</string>
+
+    <string name="delete">Kotona</string>
+    <string name="chat_message_menu_copy">Xikixkopina</string>
+    <string name="chat_message_menu_delete">Kotona</string>
+    <string name="chat_delete_message_title">¿Tijpojpolos tlajtoli?</string>
+    <string name="chat_delete_message_text">Nopa tlajtoli ixpoliuisej para nochipa.</string>
+    <string name="chat_delete_failed">Ax ueliyaya tijpojpolos nopa tlajtoli</string>
+    <string name="chat_copied">Kiixkopina</string>
+    <string name="chat_retry_action">Xijyejyeko tijtitlanis</string>
+    <string name="chat_action_call">Tsanonotsalistli</string>
+    <string name="chat_action_contact">Xijtlapo nopa tlajtoli</string>
+    <string name="chat_action_add_contact">Xikin tlali ipan mo contactos</string>
+
+    <string name="conversations_menu_delete">Xikixti tlajtoli</string>
+    <string name="conversations_delete_title">¿Tijpojpolos tlajtoli?</string>
+    <string name="conversations_delete_text">Nochi tlajtoli tlen kipia %1$s tlamixpolos para nochipa.</string>
+    <string name="conversations_deleted">Tlajtoli tlen kikixtijkej</string>
+    <string name="conversations_delete_failed">Ax ueliyaya tijtsontekontlalis nopa tlajtoli</string>
+    <string name="conversations_action_settings">Tlasenkaualistli</string>
+    <string name="conversations_menu_archive">Amatltlapia</string>
+    <string name="conversations_menu_unarchive">Xikixpolo</string>
+    <string name="conversations_menu_block">Número de bloque</string>
+    <string name="conversations_block_title">¿Número de bloque?</string>
+    <string name="conversations_block_text">Tlayolmelahualiztli tlen %1$s motlatis huan ax tijselis tlayolmelahualiztli.</string>
+    <string name="conversations_block_confirm">Nopanoyiya</string>
+    <string name="conversations_archived">Tlajtoli tlen mosentlalijtok</string>
+    <string name="conversations_blocked">Número tlen tsaktok</string>
+
+    <string name="archive_title">Amatltlapia</string>
+    <string name="archive_empty_title">Archivo amo tleno kipia</string>
+    <string name="archive_empty_subtitle">Nopa tlajtolsenkaualistli tlen tijpixtok nesis nikan</string>
+    <string name="archive_load_error">Ax uelki kitlalik nopa archivo</string>
+
+    <string name="blocked_title">Números tlen tsaktokej</string>
+    <string name="blocked_empty_title">Ax onka números tlen tsaktokej</string>
+    <string name="blocked_empty_subtitle">Nopa tlajtoli tlen uala tlen números tlen tsaktokej eltok tlaatitok uan ax mitsyolmelauaj</string>
+    <string name="blocked_unblock">Xijtlapoli</string>
+    <string name="blocked_load_error">Ax uelki kitlalik nopa números tlen tsaktoya</string>
+
+    <string name="settings_title">Tlasenkaualistli</string>
+    <string name="settings_section_appearance">Ixpantia</string>
+    <string name="settings_theme_title">Temachtli</string>
+    <string name="settings_theme_system">Sistema</string>
+    <string name="settings_theme_light">Tlaauli</string>
+    <string name="settings_theme_dark">Yayauik</string>
+    <string name="settings_dynamic_color_title">colores tlen mopatla</string>
+    <string name="settings_dynamic_color_summary">Xi kitekiui nopa tlaixkopinkayomej tlen eltok ipan Android 12 uan tlen yankuik</string>
+    <string name="settings_language">Tlajtoli</string>
+    <string name="settings_language_system">Tlajtoli tlen sistema</string>
+    <string name="language_search_empty">Ax onka tlajtoli tlen ika “%1$s”</string>
+    <string name="settings_section_notifications">Tlayolmelahuali</string>
+    <string name="settings_notifications_title">Tlajtoli tlen kalaki</string>
+    <string name="settings_notifications_summary">Xikinnextili tlajtoli uan xitlanankili ika yankuik SMS</string>
+    <string name="settings_notification_channel">Tlayejyekoli tlen tlajtoli</string>
+    <string name="settings_notification_channel_summary">Tlatsotsonali, tlatsotsonali uan amo ximotekipacho</string>
+    <string name="settings_section_default_sim">SIM tlen achtoui</string>
+    <string name="settings_default_sim_system">Sistema tlen achtoui</string>
+    <string name="settings_section_widgets">Pantalla tlen achtoui</string>
+    <string name="settings_add_widget_title">Xijtlali widget</string>
+    <string name="settings_add_widget_summary">Tlajtoli tlen kemach panok ipan pantalla tlen achtoui</string>
+    <string name="settings_section_about">Tlen tlachke</string>
+    <string name="settings_version">Versión %1$s</string>
+    <string name="settings_about_privacy">Nopa tlajtoli san mopoua uan moajokuia ipan ni tepos. Nopa app ax tleno kititlani ipan nopa red.</string>
+
+    <string name="notification_action_reply">Tenankilistli</string>
+    <string name="notification_action_mark_read">Xikijkuilo kej tijpojtok</string>
+    <string name="notification_reply_label">Amatlakuiloli</string>
+    <string name="notification_you">Ta</string>
+
+    <string name="widget_title">Tlajtoli</string>
+    <string name="widget_empty">Ax onka tlajtoli</string>
+    <string name="widget_no_permission">Ax onka tlajtoli</string>
+    <string name="widget_no_permission_hint">Xijtlapo nopa aplicación uan xijkaua ma kalaki</string>
+    <string name="widget_description">Tlajtoli tlen kemach panok ipan pantalla tlen achtoui</string>
+    <string name="shortcut_new_message">Yankuik tlajtoli</string>
+    <string name="shortcut_archive">Amatltlapia</string>
+    <string name="shortcut_chat_long">Xi tlajto ika %1$s</string>
+</resources>

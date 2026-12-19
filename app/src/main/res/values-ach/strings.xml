@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Kwena</string>
+
+    <string name="search_label">Moyo</string>
+    <string name="action_clear_search">Kwanyo yenyo</string>
+    <string name="action_close_search">Ceng yenyo</string>
+    <string name="action_more">Tic mukene</string>
+    <string name="a11y_expanded">ki medo</string>
+    <string name="a11y_collapsed">Opoto piny</string>
+    <string name="a11y_loading_messages">Tye ka keto kwena</string>
+    <string name="conversations_empty_title">Pe tye kwena mo keken</string>
+    <string name="conversations_empty_subtitle">SMS ma tye ka bino obi nen kany</string>
+    <string name="conversations_search_empty">Pe ki nongo gin mo pi \"%1$s\"</string>
+    <string name="conversations_load_error">Pe twero keto kwena</string>
+    <string name="conversation_unknown">Namba ma pe ki ngeyo</string>
+    <string name="conversation_unread_a11y">Pe ki kwano: %1$d</string>
+    <string name="conversation_select_prompt">Yer lok ma ibi lok kwede</string>
+    <string name="retry">Tem doki</string>
+
+    <string name="permission_rationale">Me kwano ki cwalo kwena, miini twero me tic ki SMS, dano ma itwero lok kwed gi, cim ki ngec</string>
+    <string name="permission_allow">Yee</string>
+    <string name="permission_open_settings">Yab jami ma ki keto</string>
+
+    <string name="default_sms_banner_title">Pe obedo app me SMS ma ki keto con</string>
+    <string name="default_sms_banner_action">Ket ma calo gin ma ki keto</string>
+
+    <string name="chat_back">Cen</string>
+    <string name="chat_empty">Pe tye kwena mo keken</string>
+    <string name="chat_new_hint">Coo kwena mukwongo</string>
+    <string name="chat_input_placeholder">Kwena</string>
+    <string name="chat_send">Cwal</string>
+    <string name="chat_mms_placeholder">Lok ma ki cwalo bot dano (MMS)</string>
+    <string name="chat_status_sending">Cwalo</string>
+    <string name="chat_status_sent">Ki cwalo</string>
+    <string name="chat_status_delivered">Ki cwalo</string>
+    <string name="chat_status_not_delivered">Pe ki cwalo</string>
+    <string name="chat_status_failed">Pe ki cwalo</string>
+    <string name="chat_sim_choose_title">Cwal ki</string>
+    <string name="chat_sim_default">SIM macon</string>
+    <string name="chat_sim_default_with">SIM macon (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Wek kwena obed SMS ma ki tiyo kwede me cwalo</string>
+    <string name="chat_send_failed_permission">Ye ni ki cwalo kwena bot SMS</string>
+    <string name="chat_send_failed_generic">Pe atwero cwalo kwena ni</string>
+    <string name="chat_load_error">Pe twero keto kwena</string>
+
+    <string name="new_message_title">kwena manyen</string>
+    <string name="new_message_phone_label">Namba cim</string>
+    <string name="new_message_start">Co</string>
+    <string name="cancel">Ngolo</string>
+
+    <string name="notification_channel_messages">Kwena</string>
+    <string name="notification_channel_description">SMS ma tye ka bino</string>
+
+    <string name="date_today">Tin</string>
+    <string name="date_yesterday">La woro</string>
+
+    <string name="delete">Weyo</string>
+    <string name="chat_message_menu_copy">Kwany</string>
+    <string name="chat_message_menu_delete">Weyo</string>
+    <string name="chat_delete_message_title">Kwanyo kwena ni?</string>
+    <string name="chat_delete_message_text">Kwena ni ki bi kwanyo woko matwal.</string>
+    <string name="chat_delete_failed">Pe kitwero kwanyo kwena ni</string>
+    <string name="chat_copied">Ki kwanyo</string>
+    <string name="chat_retry_action">Tem cwalo odoco</string>
+    <string name="chat_action_call">Koko me kony</string>
+    <string name="chat_action_contact">Yab lok</string>
+    <string name="chat_action_add_contact">Med i kom dano ma i ngeyo</string>
+
+    <string name="conversations_menu_delete">Kwany lok</string>
+    <string name="conversations_delete_title">Kwany lok ma iloko?</string>
+    <string name="conversations_delete_text">Kwena weng ma tye ki %1$s ki bi rwenyo matwal.</string>
+    <string name="conversations_deleted">Lok ma ki loko ni ki kwanyo woko</string>
+    <string name="conversations_delete_failed">Pe kitwero kwanyo lok ni</string>
+    <string name="conversations_action_settings">Kit ma ki keto kwede</string>
+    <string name="conversations_menu_archive">Gwoko jemi</string>
+    <string name="conversations_menu_unarchive">Kwanyo gin ma ki gwoko</string>
+    <string name="conversations_menu_block">Namba me dul</string>
+    <string name="conversations_block_title">Namba me dul?</string>
+    <string name="conversations_block_text">Kwena ma aa ki bot %1$s ki bi kano ki in pe ibi nongo ngec mo.</string>
+    <string name="conversations_block_confirm">Gengo</string>
+    <string name="conversations_archived">Lok ma ki waco ni ki gwoko</string>
+    <string name="conversations_blocked">Namba ma ki gengo</string>
+
+    <string name="archive_title">Gwoko jemi</string>
+    <string name="archive_empty_title">Ka gwoko jami ni tye nono</string>
+    <string name="archive_empty_subtitle">Lok ma i gwoko obi nen kany</string>
+    <string name="archive_load_error">Pi twero keto jami ma ki gwoko ni</string>
+
+    <string name="blocked_title">Namba ma ki gengo</string>
+    <string name="blocked_empty_title">Pe tye namba ma ki gengo</string>
+    <string name="blocked_empty_subtitle">Lok ma aa ki i namba ma ki gengo ki kano ki pe miini ngec</string>
+    <string name="blocked_unblock">Yab gin ma ki gengo</string>
+    <string name="blocked_load_error">Pi twero keto namba ma ki gengo</string>
+
+    <string name="settings_title">Kit ma ki keto kwede</string>
+    <string name="settings_section_appearance">Kit ma nen kwede</string>
+    <string name="settings_theme_title">Wiye malo</string>
+    <string name="settings_theme_system">Cictim</string>
+    <string name="settings_theme_light">Lero</string>
+    <string name="settings_theme_dark">Col</string>
+    <string name="settings_dynamic_color_title">kala ma loko loko</string>
+    <string name="settings_dynamic_color_summary">Tii ki kala pa cal ma ki keto i Android 12 ki manyen</string>
+    <string name="settings_language">Leb</string>
+    <string name="settings_language_system">leb me yub</string>
+    <string name="language_search_empty">Pe ki nongo leb mo pi \"%1$s\"</string>
+    <string name="settings_section_notifications">Ngec</string>
+    <string name="settings_notifications_title">Ngec ma tye ka bino</string>
+    <string name="settings_notifications_summary">Nyut ngec ki lagam oyoto pi SMS manyen</string>
+    <string name="settings_notification_channel">Kit me miyo ngec bot jami ma ki tiyo kwede</string>
+    <string name="settings_notification_channel_summary">Dwon, yeng yeng ki Pe I yello</string>
+    <string name="settings_section_default_sim">SIM macon</string>
+    <string name="settings_default_sim_system">Gin ma ki keto i yub ni</string>
+    <string name="settings_section_widgets">Gin ma ki neno i gang</string>
+    <string name="settings_add_widget_title">Med jami ma ki tiyo kwede</string>
+    <string name="settings_add_widget_summary">Lok ma ki loko cok cok ni i wang cim</string>
+    <string name="settings_section_about">Ma kwako</string>
+    <string name="settings_version">Kit %1$s</string>
+    <string name="settings_about_privacy">Lok ma ki cwalo ki kwano ki gwoko i cim ni keken. App ni pe cwalo gin mo keken bot cim.</string>
+
+    <string name="notification_action_reply">La gam ma ki coyo keje ki waco awaca</string>
+    <string name="notification_action_mark_read">Ket kit ma ki kwano kwede</string>
+    <string name="notification_reply_label">Kwena</string>
+    <string name="notification_you">In</string>
+
+    <string name="widget_title">Kwena</string>
+    <string name="widget_empty">Pe tye kwena mo keken</string>
+    <string name="widget_no_permission">Pe tye twero me donyo i kwena</string>
+    <string name="widget_no_permission_hint">Yab app ni ki iyee me donyo iye</string>
+    <string name="widget_description">Lok ma ki loko cok cok ni i wang cim</string>
+    <string name="shortcut_new_message">kwena manyen</string>
+    <string name="shortcut_archive">Gwoko jemi</string>
+    <string name="shortcut_chat_long">Lok ki %1$s</string>
+</resources>

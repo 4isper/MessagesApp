@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">ବାର୍ତ୍ତାଗୁଡିକ</string>
+
+    <string name="search_label">ସନ୍ଧାନ କର |</string>
+    <string name="action_clear_search">ସନ୍ଧାନ ସଫା କରନ୍ତୁ |</string>
+    <string name="action_close_search">ସନ୍ଧାନ ବନ୍ଦ କରନ୍ତୁ |</string>
+    <string name="action_more">ଅଧିକ କ୍ରିୟା</string>
+    <string name="a11y_expanded">ବିସ୍ତାରିତ |</string>
+    <string name="a11y_collapsed">ଭୁଶୁଡି ପଡିଲା |</string>
+    <string name="a11y_loading_messages">ବାର୍ତ୍ତା ଲୋଡ୍ କରୁଛି |</string>
+    <string name="conversations_empty_title">ଏପର୍ଯ୍ୟନ୍ତ କ No ଣସି ସନ୍ଦେଶ ନାହିଁ |</string>
+    <string name="conversations_empty_subtitle">ଆସୁଥିବା SMS ଏଠାରେ ଦେଖାଯିବ |</string>
+    <string name="conversations_search_empty">“%1$s” ପାଇଁ କିଛି ମିଳିଲା ନାହିଁ</string>
+    <string name="conversations_load_error">ବାର୍ତ୍ତା ଲୋଡ୍ ହୋଇପାରିଲା ନାହିଁ |</string>
+    <string name="conversation_unknown">ଅଜ୍ଞାତ ସଂଖ୍ୟା</string>
+    <string name="conversation_unread_a11y">ପ read ା ନାହିଁ:%1$d</string>
+    <string name="conversation_select_prompt">ଏକ ବାର୍ତ୍ତାଳାପ ଚୟନ କରନ୍ତୁ |</string>
+    <string name="retry">ପୁନ ry ଚେଷ୍ଟା କରନ୍ତୁ |</string>
+
+    <string name="permission_rationale">ବାର୍ତ୍ତା ପ read ିବା ଏବଂ ପଠାଇବା ପାଇଁ, SMS, ଯୋଗାଯୋଗ, ଫୋନ୍ ଏବଂ ବିଜ୍ଞପ୍ତିକୁ ପ୍ରବେଶ କରିବାକୁ ଅନୁମତି ଦିଅ |</string>
+    <string name="permission_allow">ଅନୁମତି ଦିଅନ୍ତୁ |</string>
+    <string name="permission_open_settings">ସେଟିଂସମୂହ ଖୋଲନ୍ତୁ |</string>
+
+    <string name="default_sms_banner_title">ଡିଫଲ୍ଟ SMS ଆପ୍ ନୁହେଁ |</string>
+    <string name="default_sms_banner_action">ଡିଫଲ୍ଟ ଭାବରେ ସେଟ୍ କରନ୍ତୁ |</string>
+
+    <string name="chat_back">ପଛକୁ</string>
+    <string name="chat_empty">ଏପର୍ଯ୍ୟନ୍ତ କ No ଣସି ସନ୍ଦେଶ ନାହିଁ |</string>
+    <string name="chat_new_hint">ପ୍ରଥମ ବାର୍ତ୍ତା ଲେଖ |</string>
+    <string name="chat_input_placeholder">ବାର୍ତ୍ତା |</string>
+    <string name="chat_send">ପଠାନ୍ତୁ |</string>
+    <string name="chat_mms_placeholder">ମିଡିଆ ବାର୍ତ୍ତା (MMS)</string>
+    <string name="chat_status_sending">ପଠାଉଛି</string>
+    <string name="chat_status_sent">ପଠାଯାଇଛି</string>
+    <string name="chat_status_delivered">ବିତରଣ କରାଯାଇଛି</string>
+    <string name="chat_status_not_delivered">ବିତରଣ ହୋଇନାହିଁ |</string>
+    <string name="chat_status_failed">ପଠାଯାଇ ନାହିଁ |</string>
+    <string name="chat_sim_choose_title">ଠାରୁ ପଠାନ୍ତୁ |</string>
+    <string name="chat_sim_default">ଡିଫଲ୍ଟ ସିମ୍ |</string>
+    <string name="chat_sim_default_with">ଡିଫଲ୍ଟ ସିମ୍ (%1$s)</string>
+    <string name="chat_sim_fallback">ସିମ୍%1$d</string>
+    <string name="chat_send_failed_not_default">ବାର୍ତ୍ତା ପଠାଇବାକୁ ଡିଫଲ୍ଟ SMS ଆପ୍ ପ୍ରସ୍ତୁତ କରନ୍ତୁ |</string>
+    <string name="chat_send_failed_permission">ବାର୍ତ୍ତା ପଠାଇବାକୁ SMS ପ୍ରବେଶକୁ ଅନୁମତି ଦିଅନ୍ତୁ |</string>
+    <string name="chat_send_failed_generic">ବାର୍ତ୍ତା ପଠାଇ ପାରିଲା ନାହିଁ |</string>
+    <string name="chat_load_error">ବାର୍ତ୍ତା ଲୋଡ୍ ହୋଇପାରିଲା ନାହିଁ |</string>
+
+    <string name="new_message_title">ନୂତନ ବାର୍ତ୍ତା |</string>
+    <string name="new_message_phone_label">ଫୋନ୍ ନମ୍ବର |</string>
+    <string name="new_message_start">ଲେଖ |</string>
+    <string name="cancel">ବାତିଲ୍ କରନ୍ତୁ |</string>
+
+    <string name="notification_channel_messages">ବାର୍ତ୍ତାଗୁଡିକ</string>
+    <string name="notification_channel_description">ଆସୁଥିବା SMS</string>
+
+    <string name="date_today">ଆଜି |</string>
+    <string name="date_yesterday">ଗତକାଲି</string>
+
+    <string name="delete">ବିଲୋପ କରନ୍ତୁ |</string>
+    <string name="chat_message_menu_copy">କପି କରନ୍ତୁ |</string>
+    <string name="chat_message_menu_delete">ବିଲୋପ କରନ୍ତୁ |</string>
+    <string name="chat_delete_message_title">ବାର୍ତ୍ତା ବିଲୋପ କରିବେ କି?</string>
+    <string name="chat_delete_message_text">ବାର୍ତ୍ତା ସବୁଦିନ ପାଇଁ ଡିଲିଟ ହୋଇଯିବ |</string>
+    <string name="chat_delete_failed">ବାର୍ତ୍ତା ବିଲୋପ କରିପାରିଲା ନାହିଁ |</string>
+    <string name="chat_copied">କପି କରାଯାଇଛି |</string>
+    <string name="chat_retry_action">ପଠାଇବାକୁ ଚେଷ୍ଟା କରନ୍ତୁ |</string>
+    <string name="chat_action_call">କଲ୍ କରନ୍ତୁ |</string>
+    <string name="chat_action_contact">ଖୋଲା ସମ୍ପର୍କ |</string>
+    <string name="chat_action_add_contact">ଯୋଗାଯୋଗରେ ଯୋଡନ୍ତୁ |</string>
+
+    <string name="conversations_menu_delete">ବାର୍ତ୍ତାଳାପ ବିଲୋପ କରନ୍ତୁ |</string>
+    <string name="conversations_delete_title">ବାର୍ତ୍ତାଳାପ ବିଲୋପ କରିବେ କି?</string>
+    <string name="conversations_delete_text">%1$s ସହିତ ସମସ୍ତ ସନ୍ଦେଶ ସବୁଦିନ ପାଇଁ ବିଲୋପ ହୋଇଯିବ |</string>
+    <string name="conversations_deleted">ବାର୍ତ୍ତାଳାପ ବିଲୋପ ହେଲା |</string>
+    <string name="conversations_delete_failed">ବାର୍ତ୍ତାଳାପ ବିଲୋପ କରିପାରିଲା ନାହିଁ |</string>
+    <string name="conversations_action_settings">ସେଟିଂସମୂହ</string>
+    <string name="conversations_menu_archive">ଅଭିଲେଖାଗାର</string>
+    <string name="conversations_menu_unarchive">ଅରାଜକ |</string>
+    <string name="conversations_menu_block">ବ୍ଲକ ନମ୍ବର |</string>
+    <string name="conversations_block_title">ବ୍ଲକ ନମ୍ବର?</string>
+    <string name="conversations_block_text">%1$s ରୁ ସନ୍ଦେଶ ଲୁକ୍କାୟିତ ହେବ ଏବଂ ଆପଣ ବିଜ୍ଞପ୍ତି ପାଇବେ ନାହିଁ |</string>
+    <string name="conversations_block_confirm">ଅବରୋଧ କରନ୍ତୁ |</string>
+    <string name="conversations_archived">ବାର୍ତ୍ତାଳାପ ସଂଗୃହିତ |</string>
+    <string name="conversations_blocked">ସଂଖ୍ୟା ଅବରୋଧିତ |</string>
+
+    <string name="archive_title">ଅଭିଲେଖାଗାର</string>
+    <string name="archive_empty_title">ଅଭିଲେଖାଗାର ଖାଲି ଅଛି |</string>
+    <string name="archive_empty_subtitle">ଆପଣ ଅଭିଲେଖାଗାରର ବାର୍ତ୍ତାଳାପ ଏଠାରେ ଦେଖାଯିବ |</string>
+    <string name="archive_load_error">ଅଭିଲେଖାଗାର ଲୋଡ୍ ହୋଇପାରିଲା ନାହିଁ |</string>
+
+    <string name="blocked_title">ଅବରୋଧିତ ସଂଖ୍ୟାଗୁଡିକ |</string>
+    <string name="blocked_empty_title">କ blocked ଣସି ଅବରୋଧିତ ସଂଖ୍ୟା ନାହିଁ |</string>
+    <string name="blocked_empty_subtitle">ଅବରୋଧିତ ନମ୍ବରରୁ ସନ୍ଦେଶଗୁଡ଼ିକ ଲୁକ୍କାୟିତ ଏବଂ ଆପଣଙ୍କୁ ସୂଚିତ କରେ ନାହିଁ |</string>
+    <string name="blocked_unblock">ଅନାବରଣ କରନ୍ତୁ |</string>
+    <string name="blocked_load_error">ଅବରୋଧିତ ସଂଖ୍ୟାଗୁଡିକ ଲୋଡ୍ କରିପାରିଲା ନାହିଁ |</string>
+
+    <string name="settings_title">ସେଟିଂସମୂହ</string>
+    <string name="settings_section_appearance">ଦୃଶ୍ୟ</string>
+    <string name="settings_theme_title">ଥିମ୍</string>
+    <string name="settings_theme_system">ସିଷ୍ଟମ୍ |</string>
+    <string name="settings_theme_light">ଆଲୋକ</string>
+    <string name="settings_theme_dark">ଅନ୍ଧାର</string>
+    <string name="settings_dynamic_color_title">ଗତିଶୀଳ ରଙ୍ଗ |</string>
+    <string name="settings_dynamic_color_summary">ଆଣ୍ଡ୍ରଏଡ୍ 12 ଏବଂ ନୂତନରେ ୱାଲପେପର ରଙ୍ଗ ବ୍ୟବହାର କରନ୍ତୁ |</string>
+    <string name="settings_language">ଭାଷା</string>
+    <string name="settings_language_system">ସିଷ୍ଟମ୍ ଭାଷା |</string>
+    <string name="language_search_empty">“%1$s” ପାଇଁ କ languages ​​ଣସି ଭାଷା ମିଳିଲା ନାହିଁ |</string>
+    <string name="settings_section_notifications">ବିଜ୍ଞପ୍ତିଗୁଡିକ</string>
+    <string name="settings_notifications_title">ଆସୁଥିବା ବାର୍ତ୍ତା ବିଜ୍ଞପ୍ତିଗୁଡିକ |</string>
+    <string name="settings_notifications_summary">ନୂତନ SMS ପାଇଁ ବିଜ୍ଞପ୍ତି ଏବଂ ଶୀଘ୍ର ଉତ୍ତର ଦେଖାନ୍ତୁ |</string>
+    <string name="settings_notification_channel">ସିଷ୍ଟମ୍ ବିଜ୍ଞପ୍ତି ସେଟିଂସମୂହ |</string>
+    <string name="settings_notification_channel_summary">ଧ୍ୱନି, କମ୍ପନ ଏବଂ ବିଚଳିତ କର ନାହିଁ |</string>
+    <string name="settings_section_default_sim">ଡିଫଲ୍ଟ ସିମ୍ |</string>
+    <string name="settings_default_sim_system">ସିଷ୍ଟମ୍ ଡିଫଲ୍ଟ |</string>
+    <string name="settings_section_widgets">ମୂଳ ପରଦା |</string>
+    <string name="settings_add_widget_title">ୱିଜେଟ୍ ଯୋଡନ୍ତୁ |</string>
+    <string name="settings_add_widget_summary">ହୋମ ସ୍କ୍ରିନରେ ସାମ୍ପ୍ରତିକ ବାର୍ତ୍ତାଳାପ |</string>
+    <string name="settings_section_about">ବିଷୟରେ</string>
+    <string name="settings_version">ସଂସ୍କରଣ%1$s</string>
+    <string name="settings_about_privacy">ବାର୍ତ୍ତାଗୁଡ଼ିକ କେବଳ ଏହି ଡିଭାଇସରେ ପ read ାଯାଏ ଏବଂ ଗଚ୍ଛିତ ହୁଏ | ଆପ୍ ନେଟୱାର୍କକୁ କିଛି ପଠାଏ ନାହିଁ |</string>
+
+    <string name="notification_action_reply">ଉତ୍ତର ଦିଅ</string>
+    <string name="notification_action_mark_read">ପ read ଼ିବା ପରି ଚିହ୍ନିତ କର |</string>
+    <string name="notification_reply_label">ବାର୍ତ୍ତା |</string>
+    <string name="notification_you">ତୁମେ</string>
+
+    <string name="widget_title">ବାର୍ତ୍ତାଗୁଡିକ</string>
+    <string name="widget_empty">ଏପର୍ଯ୍ୟନ୍ତ କ No ଣସି ସନ୍ଦେଶ ନାହିଁ |</string>
+    <string name="widget_no_permission">ବାର୍ତ୍ତାଗୁଡିକ ପାଇଁ କ access ଣସି ପ୍ରବେଶ ନାହିଁ |</string>
+    <string name="widget_no_permission_hint">ଆପ୍ ଖୋଲନ୍ତୁ ଏବଂ ପ୍ରବେଶ ଅନୁମତି ଦିଅନ୍ତୁ |</string>
+    <string name="widget_description">ହୋମ ସ୍କ୍ରିନରେ ସାମ୍ପ୍ରତିକ ବାର୍ତ୍ତାଳାପ |</string>
+    <string name="shortcut_new_message">ନୂତନ ବାର୍ତ୍ତା |</string>
+    <string name="shortcut_archive">ଅଭିଲେଖାଗାର</string>
+    <string name="shortcut_chat_long">%1$s ସହିତ ଚାଟ୍ କରନ୍ତୁ |</string>
+</resources>

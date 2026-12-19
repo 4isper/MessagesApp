@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Viestit</string>
+
+    <string name="search_label">Haku</string>
+    <string name="action_clear_search">Tyhjennä haku</string>
+    <string name="action_close_search">Sulje haku</string>
+    <string name="action_more">Lisää toimintoja</string>
+    <string name="a11y_expanded">Laajennettu</string>
+    <string name="a11y_collapsed">romahtanut</string>
+    <string name="a11y_loading_messages">Ladataan viestejä</string>
+    <string name="conversations_empty_title">Ei viestejä vielä</string>
+    <string name="conversations_empty_subtitle">Saapuvat tekstiviestit näkyvät täällä</string>
+    <string name="conversations_search_empty">Mitään ei löytynyt haulle %1$s</string>
+    <string name="conversations_load_error">Viestejä ei voitu ladata</string>
+    <string name="conversation_unknown">Tuntematon numero</string>
+    <string name="conversation_unread_a11y">Lukematon: %1$d</string>
+    <string name="conversation_select_prompt">Valitse keskustelu</string>
+    <string name="retry">Yritä uudelleen</string>
+
+    <string name="permission_rationale">Voit lukea ja lähettää viestejä sallimalla pääsyn tekstiviesteihin, yhteystietoihin, puhelimeen ja ilmoituksiin</string>
+    <string name="permission_allow">Salli</string>
+    <string name="permission_open_settings">Avaa asetukset</string>
+
+    <string name="default_sms_banner_title">Ei oletustekstiviestisovellus</string>
+    <string name="default_sms_banner_action">Aseta oletukseksi</string>
+
+    <string name="chat_back">Takaisin</string>
+    <string name="chat_empty">Ei viestejä vielä</string>
+    <string name="chat_new_hint">Kirjoita ensimmäinen viesti</string>
+    <string name="chat_input_placeholder">Viesti</string>
+    <string name="chat_send">Lähetä</string>
+    <string name="chat_mms_placeholder">Mediaviesti (MMS)</string>
+    <string name="chat_status_sending">Lähetetään</string>
+    <string name="chat_status_sent">Lähetetty</string>
+    <string name="chat_status_delivered">Toimitettu</string>
+    <string name="chat_status_not_delivered">Ei toimitettu</string>
+    <string name="chat_status_failed">Ei lähetetty</string>
+    <string name="chat_sim_choose_title">Lähetä osoitteesta</string>
+    <string name="chat_sim_default">Oletus-SIM</string>
+    <string name="chat_sim_default_with">Oletus-SIM (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Aseta Viestit oletustekstiviestisovellukseksi lähetettäväksi</string>
+    <string name="chat_send_failed_permission">Salli tekstiviestien käyttöoikeus lähettääksesi viestejä</string>
+    <string name="chat_send_failed_generic">Viestiä ei voitu lähettää</string>
+    <string name="chat_load_error">Viestejä ei voitu ladata</string>
+
+    <string name="new_message_title">Uusi viesti</string>
+    <string name="new_message_phone_label">Puhelinnumero</string>
+    <string name="new_message_start">Kirjoittaa</string>
+    <string name="cancel">Peruuttaa</string>
+
+    <string name="notification_channel_messages">Viestit</string>
+    <string name="notification_channel_description">Saapuvat tekstiviestit</string>
+
+    <string name="date_today">Tänään</string>
+    <string name="date_yesterday">Eilen</string>
+
+    <string name="delete">Poistaa</string>
+    <string name="chat_message_menu_copy">Kopioida</string>
+    <string name="chat_message_menu_delete">Poistaa</string>
+    <string name="chat_delete_message_title">Poistetaanko viesti?</string>
+    <string name="chat_delete_message_text">Viesti poistetaan pysyvästi.</string>
+    <string name="chat_delete_failed">Viestiä ei voitu poistaa</string>
+    <string name="chat_copied">Kopioitu</string>
+    <string name="chat_retry_action">Yritä lähettää uudelleen</string>
+    <string name="chat_action_call">Soittaa</string>
+    <string name="chat_action_contact">Avaa yhteystieto</string>
+    <string name="chat_action_add_contact">Lisää yhteystietoihin</string>
+
+    <string name="conversations_menu_delete">Poista keskustelu</string>
+    <string name="conversations_delete_title">Poistetaanko keskustelu?</string>
+    <string name="conversations_delete_text">Kaikki viestit, joissa on %1$s, poistetaan pysyvästi.</string>
+    <string name="conversations_deleted">Keskustelu poistettu</string>
+    <string name="conversations_delete_failed">Keskustelua ei voitu poistaa</string>
+    <string name="conversations_action_settings">Asetukset</string>
+    <string name="conversations_menu_archive">Arkisto</string>
+    <string name="conversations_menu_unarchive">Poista arkistosta</string>
+    <string name="conversations_menu_block">Estä numero</string>
+    <string name="conversations_block_title">Estä numero?</string>
+    <string name="conversations_block_text">Viestit lähettäjältä %1$s piilotetaan, etkä saa ilmoituksia.</string>
+    <string name="conversations_block_confirm">Lohko</string>
+    <string name="conversations_archived">Keskustelu arkistoitu</string>
+    <string name="conversations_blocked">Numero estetty</string>
+
+    <string name="archive_title">Arkisto</string>
+    <string name="archive_empty_title">Arkisto on tyhjä</string>
+    <string name="archive_empty_subtitle">Arkistomasi keskustelut näkyvät täällä</string>
+    <string name="archive_load_error">Arkiston lataaminen epäonnistui</string>
+
+    <string name="blocked_title">Estetyt numerot</string>
+    <string name="blocked_empty_title">Ei estettyjä numeroita</string>
+    <string name="blocked_empty_subtitle">Viestit estetyistä numeroista ovat piilotettuja eivätkä ilmoita sinulle</string>
+    <string name="blocked_unblock">Kumoa esto</string>
+    <string name="blocked_load_error">Estettyjä numeroita ei voitu ladata</string>
+
+    <string name="settings_title">Asetukset</string>
+    <string name="settings_section_appearance">Ulkonäkö</string>
+    <string name="settings_theme_title">Teema</string>
+    <string name="settings_theme_system">Järjestelmä</string>
+    <string name="settings_theme_light">Kevyt</string>
+    <string name="settings_theme_dark">Tumma</string>
+    <string name="settings_dynamic_color_title">Dynaamiset värit</string>
+    <string name="settings_dynamic_color_summary">Käytä taustakuvan värejä Android 12:ssa ja uudemmissa</string>
+    <string name="settings_language">Kieli</string>
+    <string name="settings_language_system">Järjestelmän kieli</string>
+    <string name="language_search_empty">Ei kieliä haulle %1$s</string>
+    <string name="settings_section_notifications">Ilmoitukset</string>
+    <string name="settings_notifications_title">Saapuvien viestien ilmoitukset</string>
+    <string name="settings_notifications_summary">Näytä ilmoitukset ja nopea vastaus uusiin tekstiviesteihin</string>
+    <string name="settings_notification_channel">Järjestelmän ilmoitusasetukset</string>
+    <string name="settings_notification_channel_summary">Ääni, värinä ja Älä häiritse</string>
+    <string name="settings_section_default_sim">Oletus-SIM</string>
+    <string name="settings_default_sim_system">Järjestelmän oletus</string>
+    <string name="settings_section_widgets">Aloitusnäyttö</string>
+    <string name="settings_add_widget_title">Lisää widget</string>
+    <string name="settings_add_widget_summary">Viimeisimmät keskustelut aloitusnäytöllä</string>
+    <string name="settings_section_about">Noin</string>
+    <string name="settings_version">Versio %1$s</string>
+    <string name="settings_about_privacy">Viestit luetaan ja tallennetaan vain tälle laitteelle. Sovellus ei lähetä verkkoon mitään.</string>
+
+    <string name="notification_action_reply">Vastata</string>
+    <string name="notification_action_mark_read">Merkitse luetuksi</string>
+    <string name="notification_reply_label">Viesti</string>
+    <string name="notification_you">sinä</string>
+
+    <string name="widget_title">Viestit</string>
+    <string name="widget_empty">Ei viestejä vielä</string>
+    <string name="widget_no_permission">Ei pääsyä viesteihin</string>
+    <string name="widget_no_permission_hint">Avaa sovellus ja salli pääsy</string>
+    <string name="widget_description">Viimeisimmät keskustelut aloitusnäytöllä</string>
+    <string name="shortcut_new_message">Uusi viesti</string>
+    <string name="shortcut_archive">Arkisto</string>
+    <string name="shortcut_chat_long">Keskustele henkilön %1$s kanssa</string>
+</resources>

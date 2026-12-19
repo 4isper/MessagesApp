@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Ergaawwan</string>
+
+    <string name="search_label">Barbaaduu</string>
+    <string name="action_clear_search">Barbaacha qulqulleessi</string>
+    <string name="action_close_search">Barbaadi cufi</string>
+    <string name="action_more">Gochaalee dabalataa</string>
+    <string name="a11y_expanded">Babal\'ate</string>
+    <string name="a11y_collapsed">Kufe</string>
+    <string name="a11y_loading_messages">Ergaawwan fe\'uu</string>
+    <string name="conversations_empty_title">Ammatti ergaan hin jiru</string>
+    <string name="conversations_empty_subtitle">Ergaa gabaabaan dhufu asitti ni mul\'ata</string>
+    <string name="conversations_search_empty">“%1$s” tiif wanti hin argamne.</string>
+    <string name="conversations_load_error">Ergaawwan fe\'uu hin dandeenye</string>
+    <string name="conversation_unknown">Lakkoofsi hin beekamne</string>
+    <string name="conversation_unread_a11y">Hin dubbifamne: %1$d</string>
+    <string name="conversation_select_prompt">Haasaa filadhu</string>
+    <string name="retry">Irra deebi\'ii yaali</string>
+
+    <string name="permission_rationale">Ergaa dubbisuu fi erguuf ergaa gabaabaa, quunnamtii, bilbilaa fi beeksisa argachuu hayyamuu</string>
+    <string name="permission_allow">Hayyamuu</string>
+    <string name="permission_open_settings">Sajoo banaa</string>
+
+    <string name="default_sms_banner_title">Appii ergaa gabaabaa durtii miti</string>
+    <string name="default_sms_banner_action">Akka durtiitti saagi</string>
+
+    <string name="chat_back">Dugda</string>
+    <string name="chat_empty">Ammatti ergaan hin jiru</string>
+    <string name="chat_new_hint">Ergaa jalqabaa barreessi</string>
+    <string name="chat_input_placeholder">Ergaa</string>
+    <string name="chat_send">Erguu</string>
+    <string name="chat_mms_placeholder">Ergaa miidiyaa (MMS) .</string>
+    <string name="chat_status_sending">Ergaa</string>
+    <string name="chat_status_sent">Erge</string>
+    <string name="chat_status_delivered">Qaqqabsiise</string>
+    <string name="chat_status_not_delivered">Hin geessine</string>
+    <string name="chat_status_failed">Hin ergamne</string>
+    <string name="chat_sim_choose_title">Irraa ergaa</string>
+    <string name="chat_sim_default">SIM durtii</string>
+    <string name="chat_sim_default_with">SIM durtii (%1$s) .</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Ergaawwan appii ergaa gabaabaa durtii erguuf godhi</string>
+    <string name="chat_send_failed_permission">Ergaa erguuf ergaa gabaabaa (SMS) hayyamuu</string>
+    <string name="chat_send_failed_generic">Ergaa erguu hin dandeenye</string>
+    <string name="chat_load_error">Ergaawwan fe\'uu hin dandeenye</string>
+
+    <string name="new_message_title">Ergaa haaraa</string>
+    <string name="new_message_phone_label">Lakkoofsa bilbilaa</string>
+    <string name="new_message_start">Barreessuu</string>
+    <string name="cancel">Haquu</string>
+
+    <string name="notification_channel_messages">Ergaawwan</string>
+    <string name="notification_channel_description">Ergaa gabaabaa dhufu</string>
+
+    <string name="date_today">Har\'a</string>
+    <string name="date_yesterday">Kaleessa</string>
+
+    <string name="delete">Haquu</string>
+    <string name="chat_message_menu_copy">Koppii godhaa</string>
+    <string name="chat_message_menu_delete">Haquu</string>
+    <string name="chat_delete_message_title">Ergaa haquu?</string>
+    <string name="chat_delete_message_text">Ergaan sun dhaabbataadhaan ni haqama.</string>
+    <string name="chat_delete_failed">Ergaa sana haquu hin dandeenye</string>
+    <string name="chat_copied">Koppii godhame</string>
+    <string name="chat_retry_action">Irra deebi\'ii erguuf yaali</string>
+    <string name="chat_action_call">Waamuu</string>
+    <string name="chat_action_contact">Qunnamtii banaa</string>
+    <string name="chat_action_add_contact">Quunnamtii irratti dabali</string>
+
+    <string name="conversations_menu_delete">Haasaa haquu</string>
+    <string name="conversations_delete_title">Haasaa haquu?</string>
+    <string name="conversations_delete_text">All messages with %1$s will be deleted permanently.</string>
+    <string name="conversations_deleted">Haasaan haqame</string>
+    <string name="conversations_delete_failed">Haasaa sana haquu hin dandeenye</string>
+    <string name="conversations_action_settings">Sajoo</string>
+    <string name="conversations_menu_archive">Kuusaa</string>
+    <string name="conversations_menu_unarchive">Unarchive gochuu</string>
+    <string name="conversations_menu_block">Lakkoofsa bilookii</string>
+    <string name="conversations_block_title">Lakkoofsa bilookii?</string>
+    <string name="conversations_block_text">Ergaawwan %1$s irraa dhufan ni dhokfamu, beeksisa hin argattu.</string>
+    <string name="conversations_block_confirm">Dhowwuu</string>
+    <string name="conversations_archived">Haasaa kan kuufame</string>
+    <string name="conversations_blocked">Lakkoofsi uggurame</string>
+
+    <string name="archive_title">Kuusaa</string>
+    <string name="archive_empty_title">Archive duwwaa dha</string>
+    <string name="archive_empty_subtitle">Haasaan ati kuusaa gootu asitti ni mul\'ata</string>
+    <string name="archive_load_error">Kuusaa fe\'uu hin dandeenye</string>
+
+    <string name="blocked_title">Lakkoofsa uggurame</string>
+    <string name="blocked_empty_title">Lakkoofsi uggurame hin jiru</string>
+    <string name="blocked_empty_subtitle">Ergaan lakkoofsa uggurame irraa dhufu dhokatee waan jiruuf isin hin beeksisu</string>
+    <string name="blocked_unblock">Unblock gochuu</string>
+    <string name="blocked_load_error">Lakkoofsa uggurame fe\'uu hin dandeenye</string>
+
+    <string name="settings_title">Sajoo</string>
+    <string name="settings_section_appearance">Mul\'ina</string>
+    <string name="settings_theme_title">Dhimma haasaa</string>
+    <string name="settings_theme_system">Sirna</string>
+    <string name="settings_theme_light">Ifa</string>
+    <string name="settings_theme_dark">Duukkana</string>
+    <string name="settings_dynamic_color_title">Halluuwwan daayinamikii</string>
+    <string name="settings_dynamic_color_summary">Halluu wallpaper Android 12 fi isaa haaraa irratti fayyadamaa</string>
+    <string name="settings_language">Afaan</string>
+    <string name="settings_language_system">Afaan sirnaa</string>
+    <string name="language_search_empty">Afaanonni “%1$s” jedhanii hin argamne.</string>
+    <string name="settings_section_notifications">Beeksisa</string>
+    <string name="settings_notifications_title">Beeksisa ergaa dhufu</string>
+    <string name="settings_notifications_summary">Ergaa gabaabaa haaraadhaaf beeksisa agarsiisuu fi deebii ariifataa kennuu</string>
+    <string name="settings_notification_channel">Sajoo beeksisa sirnaa</string>
+    <string name="settings_notification_channel_summary">Sagalee, raafama fi Hin Jeeqin</string>
+    <string name="settings_section_default_sim">SIM durtii</string>
+    <string name="settings_default_sim_system">Durtii sirnaa</string>
+    <string name="settings_section_widgets">Iskiriinii jalqabaa</string>
+    <string name="settings_add_widget_title">Widget itti dabali</string>
+    <string name="settings_add_widget_summary">Haasaa dhiheenya kana iskiriinii jalqabaa irratti</string>
+    <string name="settings_section_about">Waa\'ee</string>
+    <string name="settings_version">Vershiniin %1$s</string>
+    <string name="settings_about_privacy">Ergaawwan dubbifamuu fi kuufamuu meeshaa kana qofa irratti. Appichi gara networkitti homaa hin ergu.</string>
+
+    <string name="notification_action_reply">Deebisuu</string>
+    <string name="notification_action_mark_read">Akka dubbifameetti mallatteessi</string>
+    <string name="notification_reply_label">Ergaa</string>
+    <string name="notification_you">Ati</string>
+
+    <string name="widget_title">Ergaawwan</string>
+    <string name="widget_empty">Ammatti ergaan hin jiru</string>
+    <string name="widget_no_permission">Ergaa argachuu hin danda\'u</string>
+    <string name="widget_no_permission_hint">Appicha banaatii akka seenan hayyamaa</string>
+    <string name="widget_description">Haasaa dhiheenya kana iskiriinii jalqabaa irratti</string>
+    <string name="shortcut_new_message">Ergaa haaraa</string>
+    <string name="shortcut_archive">Kuusaa</string>
+    <string name="shortcut_chat_long">%1$s waliin haasa\'aa</string>
+</resources>

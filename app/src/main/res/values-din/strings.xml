@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Wël</string>
+
+    <string name="search_label">Wïc</string>
+    <string name="action_clear_search">Cɔl kë kɔɔr</string>
+    <string name="action_close_search">Thiök kë wïc</string>
+    <string name="action_more">Kä juëc bï ke looi</string>
+    <string name="a11y_expanded">Acï juak</string>
+    <string name="a11y_collapsed">Acï löny</string>
+    <string name="a11y_loading_messages">Wël tääu thïn</string>
+    <string name="conversations_empty_title">Acïn wël ëmɛn</string>
+    <string name="conversations_empty_subtitle">SMS bɔ̈ thïn abï bɛ̈n ëtënë .</string>
+    <string name="conversations_search_empty">Acïn kë cï yök tënë “%1$s”</string>
+    <string name="conversations_load_error">Akëc wël lëu bïk tääu thïn</string>
+    <string name="conversation_unknown">Namba kuc</string>
+    <string name="conversation_unread_a11y">Kë këc kueen: %1$d</string>
+    <string name="conversation_select_prompt">Kuany jam</string>
+    <string name="retry">Them</string>
+
+    <string name="permission_rationale">Të wïc yïn ba wël kueen ku tuɔɔc, ke yïn puɔ̈l ba yök në SMS, yök, telepun ku wël ë lëk .</string>
+    <string name="permission_allow">Ba paar</string>
+    <string name="permission_open_settings">Liep ë tɛ̈ɛ̈u ë käŋ</string>
+
+    <string name="default_sms_banner_title">Acie app de SMS thɛɛr</string>
+    <string name="default_sms_banner_action">Tääu ë ke ye kë thɛɛr</string>
+
+    <string name="chat_back">Dhuk ciëën</string>
+    <string name="chat_empty">Acïn wël ëmɛn</string>
+    <string name="chat_new_hint">Gät wɛ̈t tueŋ</string>
+    <string name="chat_input_placeholder">Wɛ̈t</string>
+    <string name="chat_send">Tuɔ̈c</string>
+    <string name="chat_mms_placeholder">Wël ke jam (MMS)</string>
+    <string name="chat_status_sending">Tuɔɔc</string>
+    <string name="chat_status_sent">Cï tuɔ̈c</string>
+    <string name="chat_status_delivered">Cï bɛ̈ɛ̈i</string>
+    <string name="chat_status_not_delivered">Akëc bɛ̈n</string>
+    <string name="chat_status_failed">Acï tuɔɔc</string>
+    <string name="chat_sim_choose_title">Tuɔɔc tënë</string>
+    <string name="chat_sim_default">SIM thɛɛr</string>
+    <string name="chat_sim_default_with">SIM thɛɛr (%1$s)</string>
+    <string name="chat_sim_fallback">Sïm %1$d</string>
+    <string name="chat_send_failed_not_default">Loi Wël bïk ya SMS app thɛɛr bï kek ya tuɔɔc</string>
+    <string name="chat_send_failed_permission">Päl SMS bï wël tuɔɔc</string>
+    <string name="chat_send_failed_generic">Akëc wɛ̈t lëu ba tuɔɔc</string>
+    <string name="chat_load_error">Akëc wël lëu bïk tääu thïn</string>
+
+    <string name="new_message_title">Wɛ̈t yam</string>
+    <string name="new_message_phone_label">Namba de telepun</string>
+    <string name="new_message_start">Gäär</string>
+    <string name="cancel">riɔ̈k</string>
+
+    <string name="notification_channel_messages">Wël</string>
+    <string name="notification_channel_description">SMS ye bɛ̈n</string>
+
+    <string name="date_today">Akölë</string>
+    <string name="date_yesterday">Wäär</string>
+
+    <string name="delete">Cothden wei</string>
+    <string name="chat_message_menu_copy">Copy</string>
+    <string name="chat_message_menu_delete">Cothden wei</string>
+    <string name="chat_delete_message_title">Cuɔthë wël?</string>
+    <string name="chat_delete_message_text">Wël abï keek nyaai akölriëëc.</string>
+    <string name="chat_delete_failed">Akëc wɛ̈t lëu bï cuɔth wei</string>
+    <string name="chat_copied">Acï guɔ̈p</string>
+    <string name="chat_retry_action">Them ba tuɔɔc</string>
+    <string name="chat_action_call">Ba cuut</string>
+    <string name="chat_action_contact">Liep thok</string>
+    <string name="chat_action_add_contact">Tääu ë kä ye keek yup</string>
+
+    <string name="conversations_menu_delete">Cuɔth jam</string>
+    <string name="conversations_delete_title">Cuɔth jam wei?</string>
+    <string name="conversations_delete_text">Käk ë wël ëbɛ̈n nɔŋ %1$s abï keek nyaai ëbɛ̈n.</string>
+    <string name="conversations_deleted">Jam acï nyaai</string>
+    <string name="conversations_delete_failed">Acï jam lëu bï nyaai</string>
+    <string name="conversations_action_settings">Kä ye keek guiir</string>
+    <string name="conversations_menu_archive">Kä tɔ̈u thïn</string>
+    <string name="conversations_menu_unarchive">Tɔ̈ɔ̈u</string>
+    <string name="conversations_menu_block">Namba de gël</string>
+    <string name="conversations_block_title">Namba de blök?</string>
+    <string name="conversations_block_text">Wël ë lëk ë %1$s abï keek thiaan ku yïn acïï lëu ba yök ë lööŋ.</string>
+    <string name="conversations_block_confirm">Rɔ̈t</string>
+    <string name="conversations_archived">Jam acï tɔ̈ɔ̈u</string>
+    <string name="conversations_blocked">Namba cï thiöök</string>
+
+    <string name="archive_title">Kä tɔ̈u thïn</string>
+    <string name="archive_empty_title">Tɔ̈ɔ̈u acïn kë tɔ̈u thïn</string>
+    <string name="archive_empty_subtitle">Jam ca tɔ̈ɔ̈u abï bɛ̈n ëtënë .</string>
+    <string name="archive_load_error">Akëc tɔ̈ɔ̈u lëu bï tääu thïn</string>
+
+    <string name="blocked_title">Nambaai cïke thiɔ̈ɔ̈ŋ</string>
+    <string name="blocked_empty_title">Acïn nambaai cïke thiaan</string>
+    <string name="blocked_empty_subtitle">Wël ë yök tënë nambaai cï keek thiaan acï thiaan ku ka cïï yïn ye lɛ̈k .</string>
+    <string name="blocked_unblock">Liep thok</string>
+    <string name="blocked_load_error">Acïï nambaai cïke thiaan lëu bïke tääu thïn</string>
+
+    <string name="settings_title">Kä ye keek guiir</string>
+    <string name="settings_section_appearance">Tɛ̈n yen tiɛ̈m thïn</string>
+    <string name="settings_theme_title">Bɛ̈r</string>
+    <string name="settings_theme_system">Kë ye rot looi</string>
+    <string name="settings_theme_light">Mɛ̈rmɛ̈r</string>
+    <string name="settings_theme_dark">Cuöl</string>
+    <string name="settings_dynamic_color_title">Kïït ye röt waar</string>
+    <string name="settings_dynamic_color_summary">Luɔ̈ɔ̈i ë kïït ke pïŋ ë pïŋ ë Android 12 ku ë yam</string>
+    <string name="settings_language">Thoŋ</string>
+    <string name="settings_language_system">Thoŋ de ajuɛɛr</string>
+    <string name="language_search_empty">Acïn thook cï yök tënë “%1$s”</string>
+    <string name="settings_section_notifications">Kä ye kɔc lɛ̈k</string>
+    <string name="settings_notifications_title">Wël bɔ̈ thïn ye kɔc lɛ̈k</string>
+    <string name="settings_notifications_summary">Nyuɔɔthë kä ye kɔc lɛ̈k ku dhuk nhom de SMS yam</string>
+    <string name="settings_notification_channel">Ajuɛɛr de lëk de ajuɛɛr</string>
+    <string name="settings_notification_channel_summary">Röl, kä ye röt gɛɛi ku Duk ye riɔ̈ɔ̈c</string>
+    <string name="settings_section_default_sim">SIM thɛɛr</string>
+    <string name="settings_default_sim_system">Kë thɛɛr de ajuɛɛr</string>
+    <string name="settings_section_widgets">Kë yenë ɣöt tïŋ</string>
+    <string name="settings_add_widget_title">Tääu kë thiin koor thïn</string>
+    <string name="settings_add_widget_summary">Jam cï piac looi në thëm de ɣöt</string>
+    <string name="settings_section_about">Ɣɔ̈n</string>
+    <string name="settings_version">Kë cï gɔ̈t %1$s</string>
+    <string name="settings_about_privacy">Wël aye kueen ku tɔ̈ɔ̈u ë thäät yiic ë thäät yiic. App acïn kë ye tuɔɔc tënë thäät.</string>
+
+    <string name="notification_action_reply">Bɛ̈ɛ̈r</string>
+    <string name="notification_action_mark_read">Mark cï kueen</string>
+    <string name="notification_reply_label">Wɛ̈t</string>
+    <string name="notification_you">Yin</string>
+
+    <string name="widget_title">Wël</string>
+    <string name="widget_empty">Acïn wël ëmɛn</string>
+    <string name="widget_no_permission">Acïn yök de wël</string>
+    <string name="widget_no_permission_hint">Liep app ku päl yök .</string>
+    <string name="widget_description">Jam cï piac looi në thëm de ɣöt</string>
+    <string name="shortcut_new_message">Wɛ̈t yam</string>
+    <string name="shortcut_archive">Kä tɔ̈u thïn</string>
+    <string name="shortcut_chat_long">Jam kek %1$s</string>
+</resources>

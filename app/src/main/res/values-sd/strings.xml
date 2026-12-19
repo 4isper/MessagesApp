@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">نياپا</string>
+
+    <string name="search_label">ڳولا</string>
+    <string name="action_clear_search">صاف ڳولا</string>
+    <string name="action_close_search">ڳولها بند ڪريو</string>
+    <string name="action_more">وڌيڪ عمل</string>
+    <string name="a11y_expanded">وڌايو ويو</string>
+    <string name="a11y_collapsed">ٽٽل</string>
+    <string name="a11y_loading_messages">لوڊ ڪندي پيغام</string>
+    <string name="conversations_empty_title">اڃان تائين ڪوبه پيغام ناهي</string>
+    <string name="conversations_empty_subtitle">ايندڙ SMS هتي ظاهر ٿيندا</string>
+    <string name="conversations_search_empty">”%1$s“ لاءِ ڪجھ به نه مليو</string>
+    <string name="conversations_load_error">پيغام لوڊ نه ٿي سگھيا</string>
+    <string name="conversation_unknown">اڻڄاتل نمبر</string>
+    <string name="conversation_unread_a11y">اڻ پڙهيل: %1$d</string>
+    <string name="conversation_select_prompt">گفتگو چونڊيو</string>
+    <string name="retry">ٻيهر ڪوشش ڪريو</string>
+
+    <string name="permission_rationale">پيغام پڙهڻ ۽ موڪلڻ لاء، ايس ايم ايس، رابطا، فون ۽ اطلاعن تائين رسائي جي اجازت ڏيو</string>
+    <string name="permission_allow">اجازت ڏيو</string>
+    <string name="permission_open_settings">سيٽنگون کوليو</string>
+
+    <string name="default_sms_banner_title">ڊفالٽ ايس ايم ايس ايپ ناهي</string>
+    <string name="default_sms_banner_action">ڊفالٽ طور مقرر ڪريو</string>
+
+    <string name="chat_back">پوئتي</string>
+    <string name="chat_empty">اڃان تائين ڪوبه پيغام ناهي</string>
+    <string name="chat_new_hint">پهريون پيغام لکو</string>
+    <string name="chat_input_placeholder">نياپو</string>
+    <string name="chat_send">موڪليو</string>
+    <string name="chat_mms_placeholder">ميڊيا پيغام (MMS)</string>
+    <string name="chat_status_sending">موڪلڻ</string>
+    <string name="chat_status_sent">موڪليو ويو</string>
+    <string name="chat_status_delivered">پهچايو ويو</string>
+    <string name="chat_status_not_delivered">نه پهچايو ويو</string>
+    <string name="chat_status_failed">نه موڪليو ويو</string>
+    <string name="chat_sim_choose_title">کان موڪليو</string>
+    <string name="chat_sim_default">ڊفالٽ سم</string>
+    <string name="chat_sim_default_with">ڊفالٽ سم (%1$s)</string>
+    <string name="chat_sim_fallback">سم %1$d</string>
+    <string name="chat_send_failed_not_default">موڪلڻ لاءِ Messages کي ڊفالٽ ايس ايم ايس ايپ ٺاهيو</string>
+    <string name="chat_send_failed_permission">پيغام موڪلڻ لاء ايس ايم ايس رسائي جي اجازت ڏيو</string>
+    <string name="chat_send_failed_generic">پيغام موڪلي نه سگهيو</string>
+    <string name="chat_load_error">پيغام لوڊ نه ٿي سگھيا</string>
+
+    <string name="new_message_title">نئون پيغام</string>
+    <string name="new_message_phone_label">فون نمبر</string>
+    <string name="new_message_start">لکو</string>
+    <string name="cancel">منسوخ ڪريو</string>
+
+    <string name="notification_channel_messages">نياپا</string>
+    <string name="notification_channel_description">ايندڙ ايس ايم ايس</string>
+
+    <string name="date_today">اڄ</string>
+    <string name="date_yesterday">ڪالهه</string>
+
+    <string name="delete">حذف ڪريو</string>
+    <string name="chat_message_menu_copy">ڪاپي</string>
+    <string name="chat_message_menu_delete">حذف ڪريو</string>
+    <string name="chat_delete_message_title">پيغام کي حذف ڪريو؟</string>
+    <string name="chat_delete_message_text">پيغام مستقل طور تي ختم ڪيو ويندو.</string>
+    <string name="chat_delete_failed">پيغام ختم نه ٿي سگهيو</string>
+    <string name="chat_copied">نقل ٿيل</string>
+    <string name="chat_retry_action">ٻيهر موڪلڻ جي ڪوشش ڪريو</string>
+    <string name="chat_action_call">سڏ</string>
+    <string name="chat_action_contact">رابطو کوليو</string>
+    <string name="chat_action_add_contact">رابطن ۾ شامل ڪريو</string>
+
+    <string name="conversations_menu_delete">گفتگو کي ختم ڪريو</string>
+    <string name="conversations_delete_title">گفتگو کي حذف ڪريو؟</string>
+    <string name="conversations_delete_text">%1$s وارا سڀئي نياپا مستقل طور ڊهي ويندا.</string>
+    <string name="conversations_deleted">گفتگو ختم ڪئي وئي</string>
+    <string name="conversations_delete_failed">گفتگو ختم نه ٿي سگھي</string>
+    <string name="conversations_action_settings">سيٽنگون</string>
+    <string name="conversations_menu_archive">آرڪائيو</string>
+    <string name="conversations_menu_unarchive">Unarchive</string>
+    <string name="conversations_menu_block">بلاڪ نمبر</string>
+    <string name="conversations_block_title">بلاڪ نمبر؟</string>
+    <string name="conversations_block_text">%1$s جا نياپا لڪايا ويندا ۽ توهان کي اطلاع نه ملندي.</string>
+    <string name="conversations_block_confirm">بلاڪ</string>
+    <string name="conversations_archived">گفتگو محفوظ ڪئي وئي</string>
+    <string name="conversations_blocked">نمبر بند ٿيل</string>
+
+    <string name="archive_title">آرڪائيو</string>
+    <string name="archive_empty_title">آرڪائيو خالي آهي</string>
+    <string name="archive_empty_subtitle">گفتگوون جيڪي توهان محفوظ ڪيون ٿا هتي ظاهر ٿيندا</string>
+    <string name="archive_load_error">آرڪائيو لوڊ نه ٿي سگهيو</string>
+
+    <string name="blocked_title">بند ٿيل نمبر</string>
+    <string name="blocked_empty_title">ڪو به بند ٿيل نمبر</string>
+    <string name="blocked_empty_subtitle">بلاڪ ڪيل نمبرن جا پيغام لڪيل آهن ۽ توهان کي اطلاع نه ڏيندا آهن</string>
+    <string name="blocked_unblock">بلاڪ ڪريو</string>
+    <string name="blocked_load_error">بند ٿيل نمبر لوڊ نه ٿي سگھيا</string>
+
+    <string name="settings_title">سيٽنگون</string>
+    <string name="settings_section_appearance">ظاهر</string>
+    <string name="settings_theme_title">موضوع</string>
+    <string name="settings_theme_system">سسٽم</string>
+    <string name="settings_theme_light">روشني</string>
+    <string name="settings_theme_dark">اونداهو</string>
+    <string name="settings_dynamic_color_title">متحرڪ رنگ</string>
+    <string name="settings_dynamic_color_summary">Android 12 ۽ جديد تي وال پيپر جا رنگ استعمال ڪريو</string>
+    <string name="settings_language">ٻولي</string>
+    <string name="settings_language_system">سسٽم ٻولي</string>
+    <string name="language_search_empty">”%1$s“ لاءِ ڪابه ٻولي نه ملي</string>
+    <string name="settings_section_notifications">نوٽيفڪيشن</string>
+    <string name="settings_notifications_title">ايندڙ پيغام جون اطلاعون</string>
+    <string name="settings_notifications_summary">نوٽيفڪيشن ڏيکاريو ۽ نئين ايس ايم ايس لاء تڪڙو جواب</string>
+    <string name="settings_notification_channel">سسٽم نوٽيفڪيشن سيٽنگون</string>
+    <string name="settings_notification_channel_summary">آواز، وائبريشن ۽ ڊسٽرب نه ڪريو</string>
+    <string name="settings_section_default_sim">ڊفالٽ سم</string>
+    <string name="settings_default_sim_system">سسٽم ڊفالٽ</string>
+    <string name="settings_section_widgets">گھر جي اسڪرين</string>
+    <string name="settings_add_widget_title">widget شامل ڪريو</string>
+    <string name="settings_add_widget_summary">گهر اسڪرين تي تازيون ڳالهيون</string>
+    <string name="settings_section_about">بابت</string>
+    <string name="settings_version">نسخو %1$s</string>
+    <string name="settings_about_privacy">پيغام پڙهيا وڃن ٿا ۽ صرف هن ڊوائيس تي ذخيرو ٿيل آهن. ايپ نيٽ ورڪ ڏانهن ڪجھ به نه موڪليندو آهي.</string>
+
+    <string name="notification_action_reply">جواب ڏيو</string>
+    <string name="notification_action_mark_read">نشان لڳايو پڙهو</string>
+    <string name="notification_reply_label">نياپو</string>
+    <string name="notification_you">توهان</string>
+
+    <string name="widget_title">نياپا</string>
+    <string name="widget_empty">اڃان تائين ڪوبه پيغام ناهي</string>
+    <string name="widget_no_permission">پيغامن تائين رسائي ناهي</string>
+    <string name="widget_no_permission_hint">ايپ کوليو ۽ رسائي جي اجازت ڏيو</string>
+    <string name="widget_description">گهر اسڪرين تي تازيون ڳالهيون</string>
+    <string name="shortcut_new_message">نئون پيغام</string>
+    <string name="shortcut_archive">آرڪائيو</string>
+    <string name="shortcut_chat_long">%1$s سان چيٽ ڪريو</string>
+</resources>

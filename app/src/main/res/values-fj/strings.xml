@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">itukutuku</string>
+
+    <string name="search_label">Vakasaqaqara</string>
+    <string name="action_clear_search">Vakasavasavataka na vakasaqaqara</string>
+    <string name="action_close_search">Solia na vakasaqaqara</string>
+    <string name="action_more">E levu tale na cakacaka</string>
+    <string name="a11y_expanded">Vakarabailevutaki</string>
+    <string name="a11y_collapsed">Sa lutu</string>
+    <string name="a11y_loading_messages">Vakavodoki tiko na itukutuku</string>
+    <string name="conversations_empty_title">Se bera ni dua na itukutuku</string>
+    <string name="conversations_empty_subtitle">Na SMS e curu mai ena basika eke .</string>
+    <string name="conversations_search_empty">E sega ni kune e dua na ka me baleta na “%1$s”</string>
+    <string name="conversations_load_error">Sega ni rawa ni vakavodoki na itukutuku</string>
+    <string name="conversation_unknown">Na naba sega ni kilai</string>
+    <string name="conversation_unread_a11y">Sega ni wiliki: %1$d</string>
+    <string name="conversation_select_prompt">Digitaka e dua na veivosaki .</string>
+    <string name="retry">Tovolea tale</string>
+
+    <string name="permission_rationale">Me wiliki ka vakau na itukutuku, vakatara na curu ki na SMS, veitaratara, talevoni kei na veivakadeitaki .</string>
+    <string name="permission_allow">Vakatara</string>
+    <string name="permission_open_settings">Dolava na ituvatuva</string>
+
+    <string name="default_sms_banner_title">Sega ni app ni SMS taumada</string>
+    <string name="default_sms_banner_action">Seti me vaka na kena ivakarau</string>
+
+    <string name="chat_back">Lesu tale</string>
+    <string name="chat_empty">Se bera ni dua na itukutuku</string>
+    <string name="chat_new_hint">Vola na imatai ni itukutuku .</string>
+    <string name="chat_input_placeholder">Itukutuku</string>
+    <string name="chat_send">Vakauta</string>
+    <string name="chat_mms_placeholder">Itukutuku ni itukutuku (MMS)</string>
+    <string name="chat_status_sending">Vakauta</string>
+    <string name="chat_status_sent">Vakauta</string>
+    <string name="chat_status_delivered">Soli yani</string>
+    <string name="chat_status_not_delivered">Sega ni vakau</string>
+    <string name="chat_status_failed">Sega ni vakau</string>
+    <string name="chat_sim_choose_title">Vakauta mai</string>
+    <string name="chat_sim_default">SIM taumada</string>
+    <string name="chat_sim_default_with">SIM taumada (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Cakava na itukutuku na app ni SMS taumada me vakau</string>
+    <string name="chat_send_failed_permission">Vakatara na SMS me vakau na itukutuku</string>
+    <string name="chat_send_failed_generic">Sega ni rawa ni vakau na itukutuku</string>
+    <string name="chat_load_error">Sega ni rawa ni vakavodoki na itukutuku</string>
+
+    <string name="new_message_title">Tukutuku vou</string>
+    <string name="new_message_phone_label">Naba ni talevoni</string>
+    <string name="new_message_start">Volavola</string>
+    <string name="cancel">Biuta laivi</string>
+
+    <string name="notification_channel_messages">itukutuku</string>
+    <string name="notification_channel_description">SMS e curu mai</string>
+
+    <string name="date_today">Nikua</string>
+    <string name="date_yesterday">Na siga e liu</string>
+
+    <string name="delete">Bokoca</string>
+    <string name="chat_message_menu_copy">Kopi</string>
+    <string name="chat_message_menu_delete">Bokoca</string>
+    <string name="chat_delete_message_title">Bokoca na itukutuku?</string>
+    <string name="chat_delete_message_text">Ena bokoci vakadua na itukutuku.</string>
+    <string name="chat_delete_failed">E sega ni rawa ni bokoci na itukutuku</string>
+    <string name="chat_copied">Kopitaki</string>
+    <string name="chat_retry_action">Tovolea mo vakauta tale</string>
+    <string name="chat_action_call">Kaci</string>
+    <string name="chat_action_contact">Dolava na veitaratara</string>
+    <string name="chat_action_add_contact">Kuria ki na veitaratara</string>
+
+    <string name="conversations_menu_delete">Bokoca na veivosaki</string>
+    <string name="conversations_delete_title">Bokoca na veivosaki?</string>
+    <string name="conversations_delete_text">Na itukutuku kece e tiko kina na %1$s ena bokoci vakadua.</string>
+    <string name="conversations_deleted">Sa bokoci na veivosaki</string>
+    <string name="conversations_delete_failed">Sega ni rawa ni bokoci na veivosaki</string>
+    <string name="conversations_action_settings">Tuvatuva</string>
+    <string name="conversations_menu_archive">Veika maroroi</string>
+    <string name="conversations_menu_unarchive">Sega ni maroroi</string>
+    <string name="conversations_menu_block">Naba ni buloko</string>
+    <string name="conversations_block_title">Na naba ni buloko?</string>
+    <string name="conversations_block_text">Na itukutuku mai na %1$s ena vuni ka o na sega ni rawata na veivakadeitaki.</string>
+    <string name="conversations_block_confirm">IWalewale</string>
+    <string name="conversations_archived">Sa maroroi tu na veivosaki</string>
+    <string name="conversations_blocked">Sa tarovi na naba</string>
+
+    <string name="archive_title">Veika maroroi</string>
+    <string name="archive_empty_title">E lala tu na valenivolavola</string>
+    <string name="archive_empty_subtitle">Na veitalanoa o maroroya ena basika eke .</string>
+    <string name="archive_load_error">Sega ni rawa ni vakavodoki na itukutuku makawa</string>
+
+    <string name="blocked_title">Na naba e tarovi</string>
+    <string name="blocked_empty_title">Sega ni dua na naba e tarovi</string>
+    <string name="blocked_empty_subtitle">Na itukutuku mai na naba e vakatabui e vuni ka sega ni vakaraitaka vei iko</string>
+    <string name="blocked_unblock">Sega ni vakatabui</string>
+    <string name="blocked_load_error">Sega ni rawa ni vakavodoki na naba e tarovi</string>
+
+    <string name="settings_title">Tuvatuva</string>
+    <string name="settings_section_appearance">Irairai</string>
+    <string name="settings_theme_title">Ulutaga</string>
+    <string name="settings_theme_system">Ivakarau</string>
+    <string name="settings_theme_light">Rarama</string>
+    <string name="settings_theme_dark">Butobuto</string>
+    <string name="settings_dynamic_color_title">Roka veisau</string>
+    <string name="settings_dynamic_color_summary">Vakayagataka na roka ni pepa ni Android 12 kei na vou .</string>
+    <string name="settings_language">Vosa</string>
+    <string name="settings_language_system">Vosa ni ivakarau</string>
+    <string name="language_search_empty">E sega ni kune e dua na vosa me baleta na “%1$s”</string>
+    <string name="settings_section_notifications">Veivakatakila</string>
+    <string name="settings_notifications_title">Na itukutuku ni itukutuku e curu mai</string>
+    <string name="settings_notifications_summary">Vakaraitaka na veivakadeitaki kei na isau totolo me baleta na SMS vou</string>
+    <string name="settings_notification_channel">Na ituvatuva ni veivakadeitaki ni ivakarau</string>
+    <string name="settings_notification_channel_summary">Sonido, vibración y No molestar</string>
+    <string name="settings_section_default_sim">SIM taumada</string>
+    <string name="settings_default_sim_system">Na ivakarau ni ivakarau</string>
+    <string name="settings_section_widgets">Sikirini ni vale</string>
+    <string name="settings_add_widget_title">Kuria na widget</string>
+    <string name="settings_add_widget_summary">Veivosaki se qai oti toka ga ena sikirini ni vale .</string>
+    <string name="settings_section_about">Rauta ni</string>
+    <string name="settings_version">Vakadewa %1$s</string>
+    <string name="settings_about_privacy">Na itukutuku e wiliki ka maroroi ga ena misini oqo. Na app e sega ni vakauta e dua na ka ki na rede.</string>
+
+    <string name="notification_action_reply">Sauma</string>
+    <string name="notification_action_mark_read">Vakatakilakilataka me wiliki</string>
+    <string name="notification_reply_label">Itukutuku</string>
+    <string name="notification_you">O iko</string>
+
+    <string name="widget_title">itukutuku</string>
+    <string name="widget_empty">Se bera ni dua na itukutuku</string>
+    <string name="widget_no_permission">Sega ni rawa ni curu ki na itukutuku</string>
+    <string name="widget_no_permission_hint">Dolava na app ka vakatara na curu .</string>
+    <string name="widget_description">Veivosaki se qai oti toka ga ena sikirini ni vale .</string>
+    <string name="shortcut_new_message">Tukutuku vou</string>
+    <string name="shortcut_archive">Veika maroroi</string>
+    <string name="shortcut_chat_long">Veitalanoa kei na %1$s</string>
+</resources>

@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Missaghji</string>
+
+    <string name="search_label">Ricerca</string>
+    <string name="action_clear_search">Sguassà a ricerca</string>
+    <string name="action_close_search">Chiudi a ricerca</string>
+    <string name="action_more">Più azzioni</string>
+    <string name="a11y_expanded">Expanded</string>
+    <string name="a11y_collapsed">Collapsed</string>
+    <string name="a11y_loading_messages">Carica i missaghji</string>
+    <string name="conversations_empty_title">Nisun messagiu ancora</string>
+    <string name="conversations_empty_subtitle">I SMS entranti appariscenu quì</string>
+    <string name="conversations_search_empty">Nunda trovu per \"%1$s\"</string>
+    <string name="conversations_load_error">Impossibile caricare i missaghji</string>
+    <string name="conversation_unknown">Numeru scunnisciutu</string>
+    <string name="conversation_unread_a11y">Lettu: %1$d</string>
+    <string name="conversation_select_prompt">Sceglite una conversazione</string>
+    <string name="retry">Riprova</string>
+
+    <string name="permission_rationale">Per leghje è mandà missaghji, permettenu l\'accessu à SMS, cuntatti, telefunu è notificazioni</string>
+    <string name="permission_allow">Permette</string>
+    <string name="permission_open_settings">Aprite i paràmetri</string>
+
+    <string name="default_sms_banner_title">Ùn hè micca l\'app SMS predeterminata</string>
+    <string name="default_sms_banner_action">Stabilite cum\'è predefinitu</string>
+
+    <string name="chat_back">Torna</string>
+    <string name="chat_empty">Nisun messagiu ancora</string>
+    <string name="chat_new_hint">Scrivite u primu missaghju</string>
+    <string name="chat_input_placeholder">Missaghju</string>
+    <string name="chat_send">Mandate</string>
+    <string name="chat_mms_placeholder">Missaghju media (MMS)</string>
+    <string name="chat_status_sending">Mandatu</string>
+    <string name="chat_status_sent">Mandatu</string>
+    <string name="chat_status_delivered">Cunsegnatu</string>
+    <string name="chat_status_not_delivered">Ùn hè micca mandatu</string>
+    <string name="chat_status_failed">Ùn mandatu micca</string>
+    <string name="chat_sim_choose_title">Mandate da</string>
+    <string name="chat_sim_default">SIM predeterminata</string>
+    <string name="chat_sim_default_with">SIM predeterminata (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Fate Messages l\'app SMS predeterminata per mandà</string>
+    <string name="chat_send_failed_permission">Permette l\'accessu SMS per mandà missaghji</string>
+    <string name="chat_send_failed_generic">Ùn pudia mandà u missaghju</string>
+    <string name="chat_load_error">Impossibile caricare i missaghji</string>
+
+    <string name="new_message_title">Novu missaghju</string>
+    <string name="new_message_phone_label">Numeru di telefonu</string>
+    <string name="new_message_start">Scrivite</string>
+    <string name="cancel">Cancella</string>
+
+    <string name="notification_channel_messages">Missaghji</string>
+    <string name="notification_channel_description">SMS entranti</string>
+
+    <string name="date_today">Oghje</string>
+    <string name="date_yesterday">Ieri</string>
+
+    <string name="delete">Sguassà</string>
+    <string name="chat_message_menu_copy">Copia</string>
+    <string name="chat_message_menu_delete">Sguassà</string>
+    <string name="chat_delete_message_title">Sguassà u messagiu?</string>
+    <string name="chat_delete_message_text">U messagiu serà sguassatu permanentemente.</string>
+    <string name="chat_delete_failed">Ùn si pudia sguassà u messagiu</string>
+    <string name="chat_copied">Copiatu</string>
+    <string name="chat_retry_action">Riprova à mandà</string>
+    <string name="chat_action_call">Chjama</string>
+    <string name="chat_action_contact">Apertu u cuntattu</string>
+    <string name="chat_action_add_contact">Aghjunghjite à i cuntatti</string>
+
+    <string name="conversations_menu_delete">Sguassà a conversazione</string>
+    <string name="conversations_delete_title">Sguassà a cunversazione?</string>
+    <string name="conversations_delete_text">Tutti i missaghji cù %1$s seranu sguassati permanentemente.</string>
+    <string name="conversations_deleted">Conversazione eliminata</string>
+    <string name="conversations_delete_failed">Ùn pudia micca sguassà a cunversazione</string>
+    <string name="conversations_action_settings">Settings</string>
+    <string name="conversations_menu_archive">Archive</string>
+    <string name="conversations_menu_unarchive">Unarchive</string>
+    <string name="conversations_menu_block">U numeru di bloccu</string>
+    <string name="conversations_block_title">U numeru di bloccu ?</string>
+    <string name="conversations_block_text">I missaghji da %1$s seranu ammucciati è ùn riceverete micca notificazioni.</string>
+    <string name="conversations_block_confirm">Bloccu</string>
+    <string name="conversations_archived">Conversazione archiviata</string>
+    <string name="conversations_blocked">Numeru bluccatu</string>
+
+    <string name="archive_title">Archive</string>
+    <string name="archive_empty_title">L\'archiviu hè viotu</string>
+    <string name="archive_empty_subtitle">E cunversazioni chì archiviate appariscenu quì</string>
+    <string name="archive_load_error">Ùn pudia micca carica l\'archiviu</string>
+
+    <string name="blocked_title">Numeri bluccati</string>
+    <string name="blocked_empty_title">Nisun numeru bluccatu</string>
+    <string name="blocked_empty_subtitle">I missaghji da i numeri bluccati sò oculati è ùn vi avvisanu micca</string>
+    <string name="blocked_unblock">Sbloccate</string>
+    <string name="blocked_load_error">Impossibile caricare i numeri bluccati</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_appearance">Apparizione</string>
+    <string name="settings_theme_title">Tema</string>
+    <string name="settings_theme_system">Sistema</string>
+    <string name="settings_theme_light">Luce</string>
+    <string name="settings_theme_dark">Scuru</string>
+    <string name="settings_dynamic_color_title">Culori dinamichi</string>
+    <string name="settings_dynamic_color_summary">Aduprate i culori di u wallpaper in Android 12 è più recenti</string>
+    <string name="settings_language">Lingua</string>
+    <string name="settings_language_system">Lingua di u sistema</string>
+    <string name="language_search_empty">Nisuna lingua trovata per \"%1$s\"</string>
+    <string name="settings_section_notifications">Notificazioni</string>
+    <string name="settings_notifications_title">Notificazioni di messagi entranti</string>
+    <string name="settings_notifications_summary">Mostra notificazioni è risposta rapida per i novi SMS</string>
+    <string name="settings_notification_channel">Paràmetri di notificazione di u sistema</string>
+    <string name="settings_notification_channel_summary">Sonu, vibrazione è Ùn disturbe micca</string>
+    <string name="settings_section_default_sim">SIM predeterminata</string>
+    <string name="settings_default_sim_system">Sistema predeterminatu</string>
+    <string name="settings_section_widgets">Pantalla di casa</string>
+    <string name="settings_add_widget_title">Aggiungi widget</string>
+    <string name="settings_add_widget_summary">Conversazioni recenti nantu à u screnu in casa</string>
+    <string name="settings_section_about">À propositu</string>
+    <string name="settings_version">Versione %1$s</string>
+    <string name="settings_about_privacy">I missaghji sò letti è guardati solu nantu à stu dispusitivu. L\'app ùn manda nunda à a reta.</string>
+
+    <string name="notification_action_reply">Rispondimi</string>
+    <string name="notification_action_mark_read">Marca cum\'è leghje</string>
+    <string name="notification_reply_label">Missaghju</string>
+    <string name="notification_you">Tu</string>
+
+    <string name="widget_title">Missaghji</string>
+    <string name="widget_empty">Nisun messagiu ancora</string>
+    <string name="widget_no_permission">Nisun accessu à i missaghji</string>
+    <string name="widget_no_permission_hint">Aprite l\'app è permette l\'accessu</string>
+    <string name="widget_description">Conversazioni recenti nantu à u screnu in casa</string>
+    <string name="shortcut_new_message">Novu missaghju</string>
+    <string name="shortcut_archive">Archive</string>
+    <string name="shortcut_chat_long">Chat cù %1$s</string>
+</resources>

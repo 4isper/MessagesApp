@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Mga mensahe</string>
+
+    <string name="search_label">Maghanap</string>
+    <string name="action_clear_search">I-clear ang paghahanap</string>
+    <string name="action_close_search">Isara ang paghahanap</string>
+    <string name="action_more">Higit pang mga aksyon</string>
+    <string name="a11y_expanded">Pinalawak</string>
+    <string name="a11y_collapsed">Na-collapse</string>
+    <string name="a11y_loading_messages">Naglo-load ng mga mensahe</string>
+    <string name="conversations_empty_title">Wala pang mensahe</string>
+    <string name="conversations_empty_subtitle">Lalabas dito ang papasok na SMS</string>
+    <string name="conversations_search_empty">Walang nahanap para sa \"%1$s\"</string>
+    <string name="conversations_load_error">Hindi ma-load ang mga mensahe</string>
+    <string name="conversation_unknown">Hindi kilalang numero</string>
+    <string name="conversation_unread_a11y">Hindi pa nababasa: %1$d</string>
+    <string name="conversation_select_prompt">Pumili ng pag-uusap</string>
+    <string name="retry">Subukan muli</string>
+
+    <string name="permission_rationale">Para magbasa at magpadala ng mga mensahe, payagan ang access sa SMS, mga contact, telepono at mga notification</string>
+    <string name="permission_allow">Payagan</string>
+    <string name="permission_open_settings">Buksan ang mga setting</string>
+
+    <string name="default_sms_banner_title">Hindi ang default na SMS app</string>
+    <string name="default_sms_banner_action">Itakda bilang default</string>
+
+    <string name="chat_back">Bumalik</string>
+    <string name="chat_empty">Wala pang mensahe</string>
+    <string name="chat_new_hint">Isulat ang unang mensahe</string>
+    <string name="chat_input_placeholder">Mensahe</string>
+    <string name="chat_send">Ipadala</string>
+    <string name="chat_mms_placeholder">Mensahe ng media (MMS)</string>
+    <string name="chat_status_sending">Nagpapadala</string>
+    <string name="chat_status_sent">Ipinadala</string>
+    <string name="chat_status_delivered">Naihatid</string>
+    <string name="chat_status_not_delivered">Hindi naihatid</string>
+    <string name="chat_status_failed">Hindi naipadala</string>
+    <string name="chat_sim_choose_title">Ipadala mula sa</string>
+    <string name="chat_sim_default">Default na SIM</string>
+    <string name="chat_sim_default_with">Default na SIM (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Gawing default na SMS app ang Messages na ipapadala</string>
+    <string name="chat_send_failed_permission">Payagan ang pag-access sa SMS na magpadala ng mga mensahe</string>
+    <string name="chat_send_failed_generic">Hindi maipadala ang mensahe</string>
+    <string name="chat_load_error">Hindi ma-load ang mga mensahe</string>
+
+    <string name="new_message_title">Bagong mensahe</string>
+    <string name="new_message_phone_label">Numero ng telepono</string>
+    <string name="new_message_start">Sumulat</string>
+    <string name="cancel">Kanselahin</string>
+
+    <string name="notification_channel_messages">Mga mensahe</string>
+    <string name="notification_channel_description">Papasok na SMS</string>
+
+    <string name="date_today">Ngayong araw</string>
+    <string name="date_yesterday">Kahapon</string>
+
+    <string name="delete">Tanggalin</string>
+    <string name="chat_message_menu_copy">Kopyahin</string>
+    <string name="chat_message_menu_delete">Tanggalin</string>
+    <string name="chat_delete_message_title">Tanggalin ang mensahe?</string>
+    <string name="chat_delete_message_text">Ang mensahe ay permanenteng tatanggalin.</string>
+    <string name="chat_delete_failed">Hindi matanggal ang mensahe</string>
+    <string name="chat_copied">Kinopya</string>
+    <string name="chat_retry_action">Subukan muli ang pagpapadala</string>
+    <string name="chat_action_call">Tumawag</string>
+    <string name="chat_action_contact">Buksan ang contact</string>
+    <string name="chat_action_add_contact">Idagdag sa mga contact</string>
+
+    <string name="conversations_menu_delete">Tanggalin ang pag-uusap</string>
+    <string name="conversations_delete_title">Tanggalin ang pag-uusap?</string>
+    <string name="conversations_delete_text">Ang lahat ng mensaheng may %1$s ay permanenteng tatanggalin.</string>
+    <string name="conversations_deleted">Tinanggal ang pag-uusap</string>
+    <string name="conversations_delete_failed">Hindi ma-delete ang pag-uusap</string>
+    <string name="conversations_action_settings">Mga setting</string>
+    <string name="conversations_menu_archive">Archive</string>
+    <string name="conversations_menu_unarchive">Alisin sa archive</string>
+    <string name="conversations_menu_block">Block number</string>
+    <string name="conversations_block_title">Block number?</string>
+    <string name="conversations_block_text">Ang mga mensahe mula kay %1$s ay itatago at hindi ka makakatanggap ng mga notification.</string>
+    <string name="conversations_block_confirm">I-block</string>
+    <string name="conversations_archived">Na-archive ang pag-uusap</string>
+    <string name="conversations_blocked">Na-block ang numero</string>
+
+    <string name="archive_title">Archive</string>
+    <string name="archive_empty_title">Walang laman ang archive</string>
+    <string name="archive_empty_subtitle">Lalabas dito ang mga pag-uusap na iyong na-archive</string>
+    <string name="archive_load_error">Hindi ma-load ang archive</string>
+
+    <string name="blocked_title">Mga naka-block na numero</string>
+    <string name="blocked_empty_title">Walang mga naka-block na numero</string>
+    <string name="blocked_empty_subtitle">Ang mga mensahe mula sa mga naka-block na numero ay nakatago at hindi nag-aabiso sa iyo</string>
+    <string name="blocked_unblock">I-unblock</string>
+    <string name="blocked_load_error">Hindi ma-load ang mga naka-block na numero</string>
+
+    <string name="settings_title">Mga setting</string>
+    <string name="settings_section_appearance">Hitsura</string>
+    <string name="settings_theme_title">Tema</string>
+    <string name="settings_theme_system">Sistema</string>
+    <string name="settings_theme_light">Liwanag</string>
+    <string name="settings_theme_dark">Madilim</string>
+    <string name="settings_dynamic_color_title">Mga dinamikong kulay</string>
+    <string name="settings_dynamic_color_summary">Gamitin ang mga kulay ng wallpaper sa Android 12 at mas bago</string>
+    <string name="settings_language">Wika</string>
+    <string name="settings_language_system">Wika ng sistema</string>
+    <string name="language_search_empty">Walang nahanap na mga wika para sa \"%1$s\"</string>
+    <string name="settings_section_notifications">Mga abiso</string>
+    <string name="settings_notifications_title">Mga notification ng papasok na mensahe</string>
+    <string name="settings_notifications_summary">Ipakita ang mga notification at mabilis na tugon para sa bagong SMS</string>
+    <string name="settings_notification_channel">Mga setting ng notification ng system</string>
+    <string name="settings_notification_channel_summary">Tunog, vibration at Huwag Istorbohin</string>
+    <string name="settings_section_default_sim">Default na SIM</string>
+    <string name="settings_default_sim_system">Default ng system</string>
+    <string name="settings_section_widgets">Home screen</string>
+    <string name="settings_add_widget_title">Magdagdag ng widget</string>
+    <string name="settings_add_widget_summary">Mga kamakailang pag-uusap sa home screen</string>
+    <string name="settings_section_about">Tungkol sa</string>
+    <string name="settings_version">Bersyon %1$s</string>
+    <string name="settings_about_privacy">Ang mga mensahe ay binabasa at iniimbak lamang sa device na ito. Walang ipinapadala ang app sa network.</string>
+
+    <string name="notification_action_reply">Sumagot</string>
+    <string name="notification_action_mark_read">Markahan bilang nabasa</string>
+    <string name="notification_reply_label">Mensahe</string>
+    <string name="notification_you">Ikaw</string>
+
+    <string name="widget_title">Mga mensahe</string>
+    <string name="widget_empty">Wala pang mensahe</string>
+    <string name="widget_no_permission">Walang access sa mga mensahe</string>
+    <string name="widget_no_permission_hint">Buksan ang app at payagan ang pag-access</string>
+    <string name="widget_description">Mga kamakailang pag-uusap sa home screen</string>
+    <string name="shortcut_new_message">Bagong mensahe</string>
+    <string name="shortcut_archive">Archive</string>
+    <string name="shortcut_chat_long">Makipag-chat kay %1$s</string>
+</resources>

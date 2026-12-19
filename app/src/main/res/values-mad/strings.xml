@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Pessen</string>
+
+    <string name="search_label">Nyarè</string>
+    <string name="action_clear_search">Paberse\'è panèlusuran</string>
+    <string name="action_close_search">Notop panèlusuran</string>
+    <string name="action_more">Lebbi bânnya\' lalakon</string>
+    <string name="a11y_expanded">èpabhâjheng</string>
+    <string name="a11y_collapsed">robbhu</string>
+    <string name="a11y_loading_messages">èmoat pessen</string>
+    <string name="conversations_empty_title">ghi\' tadâ\' pessen</string>
+    <string name="conversations_empty_subtitle">SMS sè maso\' bhâkal muncul è dinna\'</string>
+    <string name="conversations_search_empty">Tadha\' sè ètemmoè ghâbây \"%1$s\"</string>
+    <string name="conversations_load_error">ta\' bisa èmoat pessen</string>
+    <string name="conversation_unknown">Nomer sè ta\' èkennal</string>
+    <string name="conversation_unread_a11y">ghi\' ta\' èbâca: %1$d</string>
+    <string name="conversation_select_prompt">Pèlè parcakapan</string>
+    <string name="retry">Coba polè</string>
+
+    <string name="permission_rationale">Kaangghuy maos bân ngirem pessen, èpabâli aksès ka SMS, kontak, telpon bân notifikasi</string>
+    <string name="permission_allow">Nga\'olleaghi</string>
+    <string name="permission_open_settings">Bukka\' pangaturan</string>
+
+    <string name="default_sms_banner_title">Bânnè aplikasi SMS sè èghunaaghi</string>
+    <string name="default_sms_banner_action">Ator mènangka bawaan</string>
+
+    <string name="chat_back">E budih</string>
+    <string name="chat_empty">ghi\' tadâ\' pessen</string>
+    <string name="chat_new_hint">Toles pessen se dha\'-adha\'</string>
+    <string name="chat_input_placeholder">Pessen</string>
+    <string name="chat_send">Ngirem</string>
+    <string name="chat_mms_placeholder">Pessen media (MMS)</string>
+    <string name="chat_status_sending">Ngirem</string>
+    <string name="chat_status_sent">Ekèrèm</string>
+    <string name="chat_status_delivered">Takerem</string>
+    <string name="chat_status_not_delivered">ta\' èpaènter</string>
+    <string name="chat_status_failed">ta\' èkerem</string>
+    <string name="chat_sim_choose_title">Kirim dâri</string>
+    <string name="chat_sim_default">SIM bawaan</string>
+    <string name="chat_sim_default_with">SIM bawaan (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Pèyara Pessen mènangka aplikasi SMS bawaan kaangghuy èkirim</string>
+    <string name="chat_send_failed_permission">èpabâli aksès SMS kaangghuy ngirem pessen</string>
+    <string name="chat_send_failed_generic">Ta\' bisa ngerem pessen</string>
+    <string name="chat_load_error">ta\' bisa èmoat pessen</string>
+
+    <string name="new_message_title">Pessen anyar</string>
+    <string name="new_message_phone_label">Nomer telpon</string>
+    <string name="new_message_start">Noles</string>
+    <string name="cancel">Batal</string>
+
+    <string name="notification_channel_messages">Pessen</string>
+    <string name="notification_channel_description">SMS sè maso\'</string>
+
+    <string name="date_today">Areh sateyah</string>
+    <string name="date_yesterday">Bheri</string>
+
+    <string name="delete">Èkosot</string>
+    <string name="chat_message_menu_copy">Salin</string>
+    <string name="chat_message_menu_delete">Èkosot</string>
+    <string name="chat_delete_message_title">Ngapus pessen?</string>
+    <string name="chat_delete_message_text">Pessenna bhâkal èpaèlang saterrossa.</string>
+    <string name="chat_delete_failed">ta\' bisa èpaèlang pessenna</string>
+    <string name="chat_copied">èsalin</string>
+    <string name="chat_retry_action">Coba\' kirim polè</string>
+    <string name="chat_action_call">Ngolok</string>
+    <string name="chat_action_contact">bukka\' kontak</string>
+    <string name="chat_action_add_contact">Tambahaghi ka kontak</string>
+
+    <string name="conversations_menu_delete">Hapus okara</string>
+    <string name="conversations_delete_title">Ngapus okara?</string>
+    <string name="conversations_delete_text">Kabbhi pessen sè bâdâ %1$s bhâkal èpamosna saterrossa.</string>
+    <string name="conversations_deleted">Oca\'an èpaèlang</string>
+    <string name="conversations_delete_failed">Ta\' bisa ngapus okara</string>
+    <string name="conversations_action_settings">Pangaturan</string>
+    <string name="conversations_menu_archive">Arsip</string>
+    <string name="conversations_menu_unarchive">Buang arsip</string>
+    <string name="conversations_menu_block">Nomer blok</string>
+    <string name="conversations_block_title">Nomer blok?</string>
+    <string name="conversations_block_text">Pessen dâri %1$s bhâkal èsèmpen bân Sampèyan ta\' bhâkal ollè pemberitahuan.</string>
+    <string name="conversations_block_confirm">Ngadhdhângi</string>
+    <string name="conversations_archived">Oca\'an èarsip</string>
+    <string name="conversations_blocked">Nomer sè èblokir</string>
+
+    <string name="archive_title">Arsip</string>
+    <string name="archive_empty_title">Arsip kosong</string>
+    <string name="archive_empty_subtitle">Oca\'an sè èarsip bhâkal ètampèaghi è dinna\'</string>
+    <string name="archive_load_error">ta\' bisa èmoat arsip</string>
+
+    <string name="blocked_title">Nomer sè èblokir</string>
+    <string name="blocked_empty_title">Tadha\' nomer sè èblokir</string>
+    <string name="blocked_empty_subtitle">Pessen dâri nomer sè èblokir èsèmpen bân ta\' èberri\' tao</string>
+    <string name="blocked_unblock">mokka\' blokir</string>
+    <string name="blocked_load_error">Ta\' bisa èmoat nomer sè èblokir</string>
+
+    <string name="settings_title">Pangaturan</string>
+    <string name="settings_section_appearance">Ropana</string>
+    <string name="settings_theme_title">Tema</string>
+    <string name="settings_theme_system">Cara</string>
+    <string name="settings_theme_light">Enteng</string>
+    <string name="settings_theme_dark">Petteng</string>
+    <string name="settings_dynamic_color_title">Warna sè dinamis</string>
+    <string name="settings_dynamic_color_summary">Angghuy warna wallpaper è Android 12 bân lebbi anyar</string>
+    <string name="settings_language">Besa</string>
+    <string name="settings_language_system">Bhâsa sistem</string>
+    <string name="language_search_empty">Tadha\' bhâsa sè ètemmoè ghâbây “%1$s”</string>
+    <string name="settings_section_notifications">Pemberitahuan</string>
+    <string name="settings_notifications_title">Pemberitahuan pessen sè maso\'</string>
+    <string name="settings_notifications_summary">Nojjhuaghi notifikasi bân jawaban ghâncang ghâbây SMS anyar</string>
+    <string name="settings_notification_channel">Pangaturan pemberitahuan sistem</string>
+    <string name="settings_notification_channel_summary">Monyena, getaran bân Jhâ\' Ganggu</string>
+    <string name="settings_section_default_sim">SIM bawaan</string>
+    <string name="settings_default_sim_system">Sistem bawaan</string>
+    <string name="settings_section_widgets">Layar awal</string>
+    <string name="settings_add_widget_title">Tambah widget</string>
+    <string name="settings_add_widget_summary">Oca\'an anyar è layar awal</string>
+    <string name="settings_section_about">Tentang</string>
+    <string name="settings_version">Versi %1$s</string>
+    <string name="settings_about_privacy">Pessen èbâca bân èsimpen namong è perangkat panèka. Aplikasi ta\' ngirem apa-ponapa ka jaringan.</string>
+
+    <string name="notification_action_reply">Belessan</string>
+    <string name="notification_action_mark_read">Tandha\'aghi akadhi sè èbâca</string>
+    <string name="notification_reply_label">Pessen</string>
+    <string name="notification_you">Bâ\'na</string>
+
+    <string name="widget_title">Pessen</string>
+    <string name="widget_empty">ghi\' tadâ\' pessen</string>
+    <string name="widget_no_permission">ta\' andi\' aksès ka pessen</string>
+    <string name="widget_no_permission_hint">Bukka\' aplikasina bân èpabâli aksès</string>
+    <string name="widget_description">Oca\'an anyar è layar awal</string>
+    <string name="shortcut_new_message">Pessen anyar</string>
+    <string name="shortcut_archive">Arsip</string>
+    <string name="shortcut_chat_long">Oca\' kalabân %1$s</string>
+</resources>

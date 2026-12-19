@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">הודעות</string>
+
+    <string name="search_label">לְחַפֵּשׂ</string>
+    <string name="action_clear_search">נקה חיפוש</string>
+    <string name="action_close_search">סגור חיפוש</string>
+    <string name="action_more">עוד פעולות</string>
+    <string name="a11y_expanded">מוּרחָב</string>
+    <string name="a11y_collapsed">התמוטט</string>
+    <string name="a11y_loading_messages">טוען הודעות</string>
+    <string name="conversations_empty_title">עדיין אין הודעות</string>
+    <string name="conversations_empty_subtitle">SMS נכנס יופיע כאן</string>
+    <string name="conversations_search_empty">לא נמצא דבר עבור \"%1$s\"</string>
+    <string name="conversations_load_error">לא ניתן לטעון הודעות</string>
+    <string name="conversation_unknown">מספר לא ידוע</string>
+    <string name="conversation_unread_a11y">לא נקרא: %1$d</string>
+    <string name="conversation_select_prompt">בחר שיחה</string>
+    <string name="retry">נסה שוב</string>
+
+    <string name="permission_rationale">כדי לקרוא ולשלוח הודעות, אפשר גישה ל-SMS, לאנשי קשר, לטלפון ולהתראות</string>
+    <string name="permission_allow">לְהַתִיר</string>
+    <string name="permission_open_settings">פתח את ההגדרות</string>
+
+    <string name="default_sms_banner_title">לא אפליקציית ברירת המחדל ל-SMS</string>
+    <string name="default_sms_banner_action">הגדר כברירת מחדל</string>
+
+    <string name="chat_back">בְּחֲזָרָה</string>
+    <string name="chat_empty">עדיין אין הודעות</string>
+    <string name="chat_new_hint">כתוב את ההודעה הראשונה</string>
+    <string name="chat_input_placeholder">הוֹדָעָה</string>
+    <string name="chat_send">לִשְׁלוֹחַ</string>
+    <string name="chat_mms_placeholder">הודעת מדיה (MMS)</string>
+    <string name="chat_status_sending">שְׁלִיחָה</string>
+    <string name="chat_status_sent">נשלח</string>
+    <string name="chat_status_delivered">נמסר</string>
+    <string name="chat_status_not_delivered">לא נמסר</string>
+    <string name="chat_status_failed">לא נשלח</string>
+    <string name="chat_sim_choose_title">שלח מ</string>
+    <string name="chat_sim_default">סים ברירת מחדל</string>
+    <string name="chat_sim_default_with">SIM ברירת מחדל (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">הפוך את הודעות לאפליקציית SMS המוגדרת כברירת מחדל לשליחה</string>
+    <string name="chat_send_failed_permission">אפשר גישה ל-SMS כדי לשלוח הודעות</string>
+    <string name="chat_send_failed_generic">לא ניתן לשלוח את ההודעה</string>
+    <string name="chat_load_error">לא ניתן לטעון הודעות</string>
+
+    <string name="new_message_title">הודעה חדשה</string>
+    <string name="new_message_phone_label">מספר טלפון</string>
+    <string name="new_message_start">לִכתוֹב</string>
+    <string name="cancel">לְבַטֵל</string>
+
+    <string name="notification_channel_messages">הודעות</string>
+    <string name="notification_channel_description">SMS נכנס</string>
+
+    <string name="date_today">הַיוֹם</string>
+    <string name="date_yesterday">אֶתמוֹל</string>
+
+    <string name="delete">לִמְחוֹק</string>
+    <string name="chat_message_menu_copy">לְהַעְתִיק</string>
+    <string name="chat_message_menu_delete">לִמְחוֹק</string>
+    <string name="chat_delete_message_title">למחוק הודעה?</string>
+    <string name="chat_delete_message_text">ההודעה תימחק לצמיתות.</string>
+    <string name="chat_delete_failed">לא ניתן היה למחוק את ההודעה</string>
+    <string name="chat_copied">מוּעֲתָק</string>
+    <string name="chat_retry_action">נסה שוב לשלוח</string>
+    <string name="chat_action_call">שִׂיחָה</string>
+    <string name="chat_action_contact">פתח איש קשר</string>
+    <string name="chat_action_add_contact">הוסף לאנשי קשר</string>
+
+    <string name="conversations_menu_delete">מחק את השיחה</string>
+    <string name="conversations_delete_title">למחוק את השיחה?</string>
+    <string name="conversations_delete_text">כל ההודעות עם %1$s יימחקו לצמיתות.</string>
+    <string name="conversations_deleted">השיחה נמחקה</string>
+    <string name="conversations_delete_failed">לא ניתן למחוק את השיחה</string>
+    <string name="conversations_action_settings">הגדרות</string>
+    <string name="conversations_menu_archive">ארכיון</string>
+    <string name="conversations_menu_unarchive">הוצא מהארכיון</string>
+    <string name="conversations_menu_block">מספר בלוק</string>
+    <string name="conversations_block_title">מספר חסום?</string>
+    <string name="conversations_block_text">הודעות מ-%1$s יוסתרו ולא תקבל התראות.</string>
+    <string name="conversations_block_confirm">לַחסוֹם</string>
+    <string name="conversations_archived">השיחה הועברה לארכיון</string>
+    <string name="conversations_blocked">המספר חסום</string>
+
+    <string name="archive_title">ארכיון</string>
+    <string name="archive_empty_title">הארכיון ריק</string>
+    <string name="archive_empty_subtitle">שיחות שתעביר לארכיון יופיעו כאן</string>
+    <string name="archive_load_error">לא ניתן היה לטעון את הארכיון</string>
+
+    <string name="blocked_title">מספרים חסומים</string>
+    <string name="blocked_empty_title">אין מספרים חסומים</string>
+    <string name="blocked_empty_subtitle">הודעות ממספרים חסומים מוסתרות ואינן מודיעות לך</string>
+    <string name="blocked_unblock">בטל את החסימה</string>
+    <string name="blocked_load_error">לא ניתן לטעון מספרים חסומים</string>
+
+    <string name="settings_title">הגדרות</string>
+    <string name="settings_section_appearance">הוֹפָעָה</string>
+    <string name="settings_theme_title">נוֹשֵׂא</string>
+    <string name="settings_theme_system">מַעֲרֶכֶת</string>
+    <string name="settings_theme_light">אוֹר</string>
+    <string name="settings_theme_dark">כֵּהֶה</string>
+    <string name="settings_dynamic_color_title">צבעים דינמיים</string>
+    <string name="settings_dynamic_color_summary">השתמש בצבעי הטפט באנדרואיד 12 ואילך</string>
+    <string name="settings_language">שָׂפָה</string>
+    <string name="settings_language_system">שפת מערכת</string>
+    <string name="language_search_empty">לא נמצאו שפות עבור \"%1$s\"</string>
+    <string name="settings_section_notifications">התראות</string>
+    <string name="settings_notifications_title">התראות על הודעות נכנסות</string>
+    <string name="settings_notifications_summary">הצג התראות ותשובה מהירה עבור SMS חדש</string>
+    <string name="settings_notification_channel">הגדרות התראות מערכת</string>
+    <string name="settings_notification_channel_summary">צליל, רטט ואל תפריע</string>
+    <string name="settings_section_default_sim">סים ברירת מחדל</string>
+    <string name="settings_default_sim_system">ברירת המחדל של המערכת</string>
+    <string name="settings_section_widgets">מסך הבית</string>
+    <string name="settings_add_widget_title">הוסף ווידג\'ט</string>
+    <string name="settings_add_widget_summary">שיחות אחרונות במסך הבית</string>
+    <string name="settings_section_about">אוֹדוֹת</string>
+    <string name="settings_version">גרסה %1$s</string>
+    <string name="settings_about_privacy">הודעות נקראות ומאוחסנות רק במכשיר זה. האפליקציה לא שולחת כלום לרשת.</string>
+
+    <string name="notification_action_reply">תְגוּבָה</string>
+    <string name="notification_action_mark_read">סמן כנקרא</string>
+    <string name="notification_reply_label">הוֹדָעָה</string>
+    <string name="notification_you">אַתָה</string>
+
+    <string name="widget_title">הודעות</string>
+    <string name="widget_empty">עדיין אין הודעות</string>
+    <string name="widget_no_permission">אין גישה להודעות</string>
+    <string name="widget_no_permission_hint">פתח את האפליקציה ואפשר גישה</string>
+    <string name="widget_description">שיחות אחרונות במסך הבית</string>
+    <string name="shortcut_new_message">הודעה חדשה</string>
+    <string name="shortcut_archive">ארכיון</string>
+    <string name="shortcut_chat_long">צ\'אט עם %1$s</string>
+</resources>

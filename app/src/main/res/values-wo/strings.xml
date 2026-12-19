@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">mesaas yi</string>
+
+    <string name="search_label">Wër</string>
+    <string name="action_clear_search">Futti seetug</string>
+    <string name="action_close_search">Tëj seetlu</string>
+    <string name="action_more">Yeneen jëf</string>
+    <string name="a11y_expanded">Yaatal</string>
+    <string name="a11y_collapsed">Dafa daanu</string>
+    <string name="a11y_loading_messages">Yobbu mesaas yi</string>
+    <string name="conversations_empty_title">Ba tay amagul mesaas</string>
+    <string name="conversations_empty_subtitle">SMS yiy dugg dina ñu feeñ fii</string>
+    <string name="conversations_search_empty">Gisu ñu dara ci \"%1$s\"</string>
+    <string name="conversations_load_error">Mënu ma yobbu mesaas yi</string>
+    <string name="conversation_unknown">Nimero buñu xamul</string>
+    <string name="conversation_unread_a11y">Liñu ko jàngul: %1$d</string>
+    <string name="conversation_select_prompt">Tannal ab waxtaan</string>
+    <string name="retry">Jéemaat</string>
+
+    <string name="permission_rationale">Ngir jàng ak yónnee mesaas, may jëfandikoo SMS, jokkookat, telefon ak yëgle</string>
+    <string name="permission_allow">Nangou</string>
+    <string name="permission_open_settings">Ubbi jekkal yi</string>
+
+    <string name="default_sms_banner_title">Du app SMS biñ jagleel</string>
+    <string name="default_sms_banner_action">Defal ko ni default</string>
+
+    <string name="chat_back">Ci gànnaaw</string>
+    <string name="chat_empty">Ba tay amagul mesaas</string>
+    <string name="chat_new_hint">Bindal mesaas bu njëkk bi</string>
+    <string name="chat_input_placeholder">Bataaxal</string>
+    <string name="chat_send">Yonni</string>
+    <string name="chat_mms_placeholder">mesaasu mejaa (MMS)</string>
+    <string name="chat_status_sending">Yonnee</string>
+    <string name="chat_status_sent">Yónniwoon</string>
+    <string name="chat_status_delivered">Yóbbu</string>
+    <string name="chat_status_not_delivered">Joxe wuñu ko</string>
+    <string name="chat_status_failed">Yonnee wuñu ko</string>
+    <string name="chat_sim_choose_title">Yonnee ci</string>
+    <string name="chat_sim_default">SIM biñ jagleel</string>
+    <string name="chat_sim_default_with">SIM biñ jagleel (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Defal mesaas yi aplikaasioŋu SMS bi nga wara yónnee</string>
+    <string name="chat_send_failed_permission">Nangu SMS ngir yónnee mesaas</string>
+    <string name="chat_send_failed_generic">Mënu ma yónnee mesaas bi</string>
+    <string name="chat_load_error">Mënu ma yobbu mesaas yi</string>
+
+    <string name="new_message_title">Mesaas bu bees</string>
+    <string name="new_message_phone_label">Nimero telefon</string>
+    <string name="new_message_start">Bind</string>
+    <string name="cancel">Bàyyi</string>
+
+    <string name="notification_channel_messages">mesaas yi</string>
+    <string name="notification_channel_description">SMS yuy dugg</string>
+
+    <string name="date_today">Tey</string>
+    <string name="date_yesterday">Démb</string>
+
+    <string name="delete">Dindi</string>
+    <string name="chat_message_menu_copy">Kopie</string>
+    <string name="chat_message_menu_delete">Dindi</string>
+    <string name="chat_delete_message_title">efaase mesaas bi?</string>
+    <string name="chat_delete_message_text">Dina ñu efaase mesaas bi ba fàww.</string>
+    <string name="chat_delete_failed">Mënu ma efaase mesaas bi</string>
+    <string name="chat_copied">Kopie</string>
+    <string name="chat_retry_action">Jéemaat yónnee</string>
+    <string name="chat_action_call">Woote</string>
+    <string name="chat_action_contact">Ubbi jokkool</string>
+    <string name="chat_action_add_contact">Yokk ci say xarit</string>
+
+    <string name="conversations_menu_delete">efaase waxtaan wi</string>
+    <string name="conversations_delete_title">efaase waxtaan wi?</string>
+    <string name="conversations_delete_text">Bépp bataaxal bu am %1$s dinañu ko far ba fàww.</string>
+    <string name="conversations_deleted">efaase nañu waxtaan wi</string>
+    <string name="conversations_delete_failed">Mënu ñu efaase waxtaan wi</string>
+    <string name="conversations_action_settings">Jekkal</string>
+    <string name="conversations_menu_archive">Tasaayi</string>
+    <string name="conversations_menu_unarchive">Dearchive</string>
+    <string name="conversations_menu_block">Nimero blok</string>
+    <string name="conversations_block_title">Nimero blok bi?</string>
+    <string name="conversations_block_text">Mesaas yiy bawoo ci %1$s dina ñu nëbbu te doo jot yëgle.</string>
+    <string name="conversations_block_confirm">Tabax</string>
+    <string name="conversations_archived">Waxtaan archive</string>
+    <string name="conversations_blocked">Nimero buñu tëj</string>
+
+    <string name="archive_title">Tasaayi</string>
+    <string name="archive_empty_title">Archive bi amul dara</string>
+    <string name="archive_empty_subtitle">Waxtaan yi nga archive dina ñu feeñ fii</string>
+    <string name="archive_load_error">Mënu ñu sarse archive bi</string>
+
+    <string name="blocked_title">Nimero yuñ bloke</string>
+    <string name="blocked_empty_title">Amul nimero yuñ bloke</string>
+    <string name="blocked_empty_subtitle">Mesaas yu bawoo ci nimero yiñ tëj dañu nëbbu te duñu la yëgal</string>
+    <string name="blocked_unblock">Debloquer</string>
+    <string name="blocked_load_error">Mënu ñu sarse nimero yiñ tëj</string>
+
+    <string name="settings_title">Jekkal</string>
+    <string name="settings_section_appearance">Melokaan</string>
+    <string name="settings_theme_title">Tomb</string>
+    <string name="settings_theme_system">Tëralin</string>
+    <string name="settings_theme_light">Leer</string>
+    <string name="settings_theme_dark">Lëmësu</string>
+    <string name="settings_dynamic_color_title">Kulòor yuy soppiku</string>
+    <string name="settings_dynamic_color_summary">Jëfandikool melo fond d\'écran yi ci Android 12 ak yu bees yi</string>
+    <string name="settings_language">Kalamaa</string>
+    <string name="settings_language_system">Làkku sistem</string>
+    <string name="language_search_empty">Amul benn làkk buñ gis ngir \"%1$s\"</string>
+    <string name="settings_section_notifications">yëgle yi</string>
+    <string name="settings_notifications_title">yëgle mesaas yiy dugg</string>
+    <string name="settings_notifications_summary">Waneel yëgle yi ak tontu ci saasi ngir SMS yu bees</string>
+    <string name="settings_notification_channel">jekkal yëgle sistem</string>
+    <string name="settings_notification_channel_summary">Son, yëngu ak bul yàq</string>
+    <string name="settings_section_default_sim">SIM biñ jagleel</string>
+    <string name="settings_default_sim_system">Sistem biñ jagleel</string>
+    <string name="settings_section_widgets">Ekraŋu dalal</string>
+    <string name="settings_add_widget_title">Yokk widget</string>
+    <string name="settings_add_widget_summary">Waxtaan yu mujj yi ci ekraŋu dalal bi</string>
+    <string name="settings_section_about">Lu jëm ci</string>
+    <string name="settings_version">Weersioŋ %1$s</string>
+    <string name="settings_about_privacy">Ci aparey bii kese lañuy lire ak denc mesaas yi. App bi du yónnee dara ci reso bi.</string>
+
+    <string name="notification_action_reply">Tontu</string>
+    <string name="notification_action_mark_read">Marke niñu ko jàngee</string>
+    <string name="notification_reply_label">Bataaxal</string>
+    <string name="notification_you">Yow</string>
+
+    <string name="widget_title">mesaas yi</string>
+    <string name="widget_empty">Ba tay amagul mesaas</string>
+    <string name="widget_no_permission">Amul xëcc ci mesaas yi</string>
+    <string name="widget_no_permission_hint">Ubbi aplikaasioŋ bi nga may ko mu dugg</string>
+    <string name="widget_description">Waxtaan yu mujj yi ci ekraŋu dalal bi</string>
+    <string name="shortcut_new_message">Mesaas bu bees</string>
+    <string name="shortcut_archive">Tasaayi</string>
+    <string name="shortcut_chat_long">Waxtaan ak %1$s</string>
+</resources>

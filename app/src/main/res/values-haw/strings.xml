@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Nā memo</string>
+
+    <string name="search_label">Huli</string>
+    <string name="action_clear_search">Holoi i ka huli</string>
+    <string name="action_close_search">Pani i ka huli</string>
+    <string name="action_more">Nā hana hou aku</string>
+    <string name="a11y_expanded">Hoʻonui ʻia</string>
+    <string name="a11y_collapsed">Ua hāʻule</string>
+    <string name="a11y_loading_messages">Ke hoʻouka nei i nā memo</string>
+    <string name="conversations_empty_title">ʻAʻohe memo i kēia manawa</string>
+    <string name="conversations_empty_subtitle">E hōʻike ʻia ka SMS komo mai ma aneʻi</string>
+    <string name="conversations_search_empty">ʻAʻohe mea i loaʻa no “%1$s”</string>
+    <string name="conversations_load_error">ʻAʻole hiki ke hoʻouka i nā memo</string>
+    <string name="conversation_unknown">Helu ʻike ʻole</string>
+    <string name="conversation_unread_a11y">ʻAʻole i heluhelu ʻia: %1$d</string>
+    <string name="conversation_select_prompt">E koho i kamaʻilio</string>
+    <string name="retry">E hoao hou</string>
+
+    <string name="permission_rationale">No ka heluhelu a hoʻouna ʻana i nā memo, e ʻae i ke komo ʻana i ka SMS, nā leka uila, kelepona a me nā leka hoʻomaopopo</string>
+    <string name="permission_allow">ʻAe</string>
+    <string name="permission_open_settings">E wehe i nā hoʻonohonoho</string>
+
+    <string name="default_sms_banner_title">ʻAʻole ka polokalamu SMS paʻamau</string>
+    <string name="default_sms_banner_action">E hoʻonoho ma ke ʻano he paʻamau</string>
+
+    <string name="chat_back">Ke kua</string>
+    <string name="chat_empty">ʻAʻohe memo i kēia manawa</string>
+    <string name="chat_new_hint">Kākau i ka memo mua</string>
+    <string name="chat_input_placeholder">ʻŌlelo</string>
+    <string name="chat_send">Hoʻouna</string>
+    <string name="chat_mms_placeholder">Memo Media (MMS)</string>
+    <string name="chat_status_sending">Hoʻouna ʻana</string>
+    <string name="chat_status_sent">Hoʻouna ʻia</string>
+    <string name="chat_status_delivered">Hāʻawi ʻia</string>
+    <string name="chat_status_not_delivered">ʻAʻole hāʻawi ʻia</string>
+    <string name="chat_status_failed">ʻAʻole i hoʻouna ʻia</string>
+    <string name="chat_sim_choose_title">Hoʻouna mai</string>
+    <string name="chat_sim_default">SIM paʻamau</string>
+    <string name="chat_sim_default_with">SIM paʻamau (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">E hoʻolilo i nā memo i ka polokalamu SMS paʻamau e hoʻouna ai</string>
+    <string name="chat_send_failed_permission">E ʻae iā SMS e hoʻouna i nā memo</string>
+    <string name="chat_send_failed_generic">ʻAʻole hiki ke hoʻouna i ka memo</string>
+    <string name="chat_load_error">ʻAʻole hiki ke hoʻouka i nā memo</string>
+
+    <string name="new_message_title">Memo hou</string>
+    <string name="new_message_phone_label">Helu kelepona</string>
+    <string name="new_message_start">Kākau</string>
+    <string name="cancel">Hoʻopau</string>
+
+    <string name="notification_channel_messages">Nā memo</string>
+    <string name="notification_channel_description">SMS komo mai</string>
+
+    <string name="date_today">I kēia lā</string>
+    <string name="date_yesterday">I nehinei</string>
+
+    <string name="delete">Holoi</string>
+    <string name="chat_message_menu_copy">kope</string>
+    <string name="chat_message_menu_delete">Holoi</string>
+    <string name="chat_delete_message_title">Holoi memo?</string>
+    <string name="chat_delete_message_text">E holoi mau ʻia ka memo.</string>
+    <string name="chat_delete_failed">ʻAʻole hiki ke holoi i ka memo</string>
+    <string name="chat_copied">Kope ʻia</string>
+    <string name="chat_retry_action">E ho\'āʻo hou e hoʻouna</string>
+    <string name="chat_action_call">Kāhea</string>
+    <string name="chat_action_contact">Wehe ka pilina</string>
+    <string name="chat_action_add_contact">Hoʻohui i nā hoapili</string>
+
+    <string name="conversations_menu_delete">Holoi kamaʻilio</string>
+    <string name="conversations_delete_title">Holoi kamaʻilio?</string>
+    <string name="conversations_delete_text">E holoi mau ʻia nā memo a pau me %1$s.</string>
+    <string name="conversations_deleted">Holoi ʻia ke kamaʻilio ʻana</string>
+    <string name="conversations_delete_failed">ʻAʻole hiki ke holoi i ke kamaʻilio ʻana</string>
+    <string name="conversations_action_settings">Nā hoʻonohonoho</string>
+    <string name="conversations_menu_archive">Waihona waihona</string>
+    <string name="conversations_menu_unarchive">Unarchive</string>
+    <string name="conversations_menu_block">Helu poloka</string>
+    <string name="conversations_block_title">Helu poloka?</string>
+    <string name="conversations_block_text">E hūnā ʻia nā memo mai %1$s a ʻaʻole e loaʻa iā ʻoe nā leka hoʻomaopopo.</string>
+    <string name="conversations_block_confirm">Palaka</string>
+    <string name="conversations_archived">Waiho ʻia ke kamaʻilio ʻana</string>
+    <string name="conversations_blocked">Ua ālai ʻia ka helu</string>
+
+    <string name="archive_title">Waihona waihona</string>
+    <string name="archive_empty_title">Ua nele ka waihona</string>
+    <string name="archive_empty_subtitle">E hōʻike ʻia nā kamaʻilio āu i waihona ai</string>
+    <string name="archive_load_error">ʻAʻole hiki ke hoʻouka i ka waihona</string>
+
+    <string name="blocked_title">Nā helu i ālai ʻia</string>
+    <string name="blocked_empty_title">ʻAʻohe helu i pāpā ʻia</string>
+    <string name="blocked_empty_subtitle">Huna ʻia nā memo mai nā helu i hoʻopaʻa ʻia a ʻaʻole hōʻike iā ʻoe</string>
+    <string name="blocked_unblock">Wehe</string>
+    <string name="blocked_load_error">ʻAʻole hiki ke hoʻouka i nā helu i ālai ʻia</string>
+
+    <string name="settings_title">Nā hoʻonohonoho</string>
+    <string name="settings_section_appearance">Ka nana aku</string>
+    <string name="settings_theme_title">Kumuhana</string>
+    <string name="settings_theme_system">Pūnaehana</string>
+    <string name="settings_theme_light">Māmā</string>
+    <string name="settings_theme_dark">Poʻeleʻele</string>
+    <string name="settings_dynamic_color_title">Nā waihoʻoluʻu ikaika</string>
+    <string name="settings_dynamic_color_summary">E hoʻohana i nā waihoʻoluʻu pepa ma ka Android 12 a ʻoi aku</string>
+    <string name="settings_language">ʻŌlelo</string>
+    <string name="settings_language_system">ʻŌlelo ʻōnaehana</string>
+    <string name="language_search_empty">ʻAʻohe ʻōlelo i loaʻa no \"%1$s\"</string>
+    <string name="settings_section_notifications">Hoolaha</string>
+    <string name="settings_notifications_title">Nā leka hoʻomaopopo e hiki mai ana</string>
+    <string name="settings_notifications_summary">Hōʻike i nā leka hoʻomaopopo a me ka pane wikiwiki no ka SMS hou</string>
+    <string name="settings_notification_channel">Nā hoʻonohonoho hoʻolaha pūnaewele</string>
+    <string name="settings_notification_channel_summary">Kani, haʻalulu a Mai Hoʻopilikia</string>
+    <string name="settings_section_default_sim">SIM paʻamau</string>
+    <string name="settings_default_sim_system">Pūnaehana paʻamau</string>
+    <string name="settings_section_widgets">Palena home</string>
+    <string name="settings_add_widget_title">Hoʻohui widget</string>
+    <string name="settings_add_widget_summary">Nā kamaʻilio hou ma ka pale home</string>
+    <string name="settings_section_about">E pili ana</string>
+    <string name="settings_version">Manaʻo %1$s</string>
+    <string name="settings_about_privacy">Heluhelu ʻia a mālama ʻia nā memo ma kēia hāmeʻa. ʻAʻohe mea e hoʻouna i ka polokalamu i ka pūnaewele.</string>
+
+    <string name="notification_action_reply">Pane</string>
+    <string name="notification_action_mark_read">E kaha i ka heluhelu</string>
+    <string name="notification_reply_label">ʻŌlelo</string>
+    <string name="notification_you">ʻO ʻoe</string>
+
+    <string name="widget_title">Nā memo</string>
+    <string name="widget_empty">ʻAʻohe memo i kēia manawa</string>
+    <string name="widget_no_permission">ʻAʻole komo i nā memo</string>
+    <string name="widget_no_permission_hint">E wehe i ka polokalamu a ʻae i ke komo</string>
+    <string name="widget_description">Nā kamaʻilio hou ma ka pale home</string>
+    <string name="shortcut_new_message">Memo hou</string>
+    <string name="shortcut_archive">Waihona waihona</string>
+    <string name="shortcut_chat_long">Kūkākūkā me %1$s</string>
+</resources>

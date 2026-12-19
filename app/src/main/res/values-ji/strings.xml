@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">אַרטיקלען</string>
+
+    <string name="search_label">זוכן</string>
+    <string name="action_clear_search">קלאָר זוכן</string>
+    <string name="action_close_search">נאָענט זוכן</string>
+    <string name="action_more">מער אַקשאַנז</string>
+    <string name="a11y_expanded">יקספּאַנדיד</string>
+    <string name="a11y_collapsed">קאַלאַפּסט</string>
+    <string name="a11y_loading_messages">לאָודינג אַרטיקלען</string>
+    <string name="conversations_empty_title">נאָך קיין אַרטיקלען</string>
+    <string name="conversations_empty_subtitle">ינקאַמינג SMS וועט דערשייַנען דאָ</string>
+    <string name="conversations_search_empty">גאָרנישט געפֿונען פֿאַר \"%1$s\"</string>
+    <string name="conversations_load_error">קען נישט לאָדן אַרטיקלען</string>
+    <string name="conversation_unknown">אומבאַקאַנט נומער</string>
+    <string name="conversation_unread_a11y">אומגעלייענט: %1$d</string>
+    <string name="conversation_select_prompt">אויסקלייַבן אַ שמועס</string>
+    <string name="retry">פרובירט ווידער</string>
+
+    <string name="permission_rationale">צו לייענען און שיקן אַרטיקלען, לאָזן אַקסעס צו SMS, קאָנטאַקטן, טעלעפאָן און נאָוטאַפאַקיישאַנז</string>
+    <string name="permission_allow">לאָזן</string>
+    <string name="permission_open_settings">עפֿענען סעטטינגס</string>
+
+    <string name="default_sms_banner_title">ניט די פעליקייַט SMS אַפּ</string>
+    <string name="default_sms_banner_action">שטעלן ווי פעליקייַט</string>
+
+    <string name="chat_back">צוריק</string>
+    <string name="chat_empty">נאָך קיין אַרטיקלען</string>
+    <string name="chat_new_hint">שרייב דער ערשטער אָנזאָג</string>
+    <string name="chat_input_placeholder">אָנזאָג</string>
+    <string name="chat_send">שיקן</string>
+    <string name="chat_mms_placeholder">מעדיע אָנזאָג (MMS)</string>
+    <string name="chat_status_sending">שיקט</string>
+    <string name="chat_status_sent">געשיקט</string>
+    <string name="chat_status_delivered">איבערגעגעבן</string>
+    <string name="chat_status_not_delivered">ניט איבערגעגעבן</string>
+    <string name="chat_status_failed">נישט געשיקט</string>
+    <string name="chat_sim_choose_title">שיקן פון</string>
+    <string name="chat_sim_default">פעליקייַט סים</string>
+    <string name="chat_sim_default_with">פעליקייַט סים (%1$s)</string>
+    <string name="chat_sim_fallback">סים %1$d</string>
+    <string name="chat_send_failed_not_default">מאַכן אַרטיקלען די פעליקייַט SMS אַפּ צו שיקן</string>
+    <string name="chat_send_failed_permission">לאָזן SMS אַקסעס צו שיקן אַרטיקלען</string>
+    <string name="chat_send_failed_generic">קען נישט שיקן דעם אָנזאָג</string>
+    <string name="chat_load_error">קען נישט לאָדן אַרטיקלען</string>
+
+    <string name="new_message_title">נייַ אָנזאָג</string>
+    <string name="new_message_phone_label">טעלעפאָן נומער</string>
+    <string name="new_message_start">שרייב</string>
+    <string name="cancel">באָטל מאַכן</string>
+
+    <string name="notification_channel_messages">אַרטיקלען</string>
+    <string name="notification_channel_description">ינקאַמינג SMS</string>
+
+    <string name="date_today">היינט</string>
+    <string name="date_yesterday">נעכטן</string>
+
+    <string name="delete">ויסמעקן</string>
+    <string name="chat_message_menu_copy">קאָפּי</string>
+    <string name="chat_message_menu_delete">ויסמעקן</string>
+    <string name="chat_delete_message_title">ויסמעקן אָנזאָג?</string>
+    <string name="chat_delete_message_text">דער אָנזאָג וועט זיין אויסגעמעקט פּערמאַנאַנטלי.</string>
+    <string name="chat_delete_failed">קען נישט אויסמעקן דעם אָנזאָג</string>
+    <string name="chat_copied">קאַפּיד</string>
+    <string name="chat_retry_action">פרובירט ווידער שיקן</string>
+    <string name="chat_action_call">רופן</string>
+    <string name="chat_action_contact">עפענען קאָנטאַקט</string>
+    <string name="chat_action_add_contact">לייג צו קאָנטאַקטן</string>
+
+    <string name="conversations_menu_delete">ויסמעקן שמועס</string>
+    <string name="conversations_delete_title">ויסמעקן שמועס?</string>
+    <string name="conversations_delete_text">אַלע אָנזאָגן מיט %1$s וועט ווערן אויסגעמעקט פּערמאַנאַנטלי.</string>
+    <string name="conversations_deleted">שמועס אויסגעמעקט</string>
+    <string name="conversations_delete_failed">קען נישט אויסמעקן דעם שמועס</string>
+    <string name="conversations_action_settings">סעטטינגס</string>
+    <string name="conversations_menu_archive">אַרטשיווע</string>
+    <string name="conversations_menu_unarchive">ונאַרטשיווע</string>
+    <string name="conversations_menu_block">בלאָק נומער</string>
+    <string name="conversations_block_title">בלאָק נומער?</string>
+    <string name="conversations_block_text">אַרטיקלען פון %1$s וועלן זיין פאַרבאָרגן און איר וועט נישט באַקומען נאָוטאַפאַקיישאַנז.</string>
+    <string name="conversations_block_confirm">פאַרשפּאַרן</string>
+    <string name="conversations_archived">שמועס אַרקייוו</string>
+    <string name="conversations_blocked">נומער אפגעשטעלט</string>
+
+    <string name="archive_title">אַרטשיווע</string>
+    <string name="archive_empty_title">ארכיוו איז ליידיק</string>
+    <string name="archive_empty_subtitle">שמועסן וואָס איר אַרקייוו וועט דערשייַנען דאָ</string>
+    <string name="archive_load_error">קען נישט לאָדן דעם אַרכיוו</string>
+
+    <string name="blocked_title">אפגעשטעלט נומערן</string>
+    <string name="blocked_empty_title">קיין אפגעשטעלט נומערן</string>
+    <string name="blocked_empty_subtitle">אַרטיקלען פון אפגעשטעלט נומערן זענען פאַרבאָרגן און טאָן ניט געבנ צו וויסן איר</string>
+    <string name="blocked_unblock">ופשליסן</string>
+    <string name="blocked_load_error">קען נישט לאָדן אפגעשטעלט נומערן</string>
+
+    <string name="settings_title">סעטטינגס</string>
+    <string name="settings_section_appearance">אויסזען</string>
+    <string name="settings_theme_title">טעמע</string>
+    <string name="settings_theme_system">סיסטעם</string>
+    <string name="settings_theme_light">ליכט</string>
+    <string name="settings_theme_dark">טונקל</string>
+    <string name="settings_dynamic_color_title">דינאַמיש פֿאַרבן</string>
+    <string name="settings_dynamic_color_summary">ניצן די טאַפּעטן פארבן אויף אַנדרויד 12 און נייַער</string>
+    <string name="settings_language">שפּראַך</string>
+    <string name="settings_language_system">סיסטעם שפּראַך</string>
+    <string name="language_search_empty">קיין שפראכן געפונען פאר \"%1$s\"</string>
+    <string name="settings_section_notifications">נאָוטאַפאַקיישאַנז</string>
+    <string name="settings_notifications_title">ינקאַמינג אָנזאָג נאָוטאַפאַקיישאַנז</string>
+    <string name="settings_notifications_summary">ווייַזן נאָוטאַפאַקיישאַנז און שנעל ענטפער פֿאַר נייַע SMS</string>
+    <string name="settings_notification_channel">סיסטעם אָנזאָג סעטטינגס</string>
+    <string name="settings_notification_channel_summary">געזונט, ווייבריישאַן און צי ניט שטערן</string>
+    <string name="settings_section_default_sim">פעליקייַט סים</string>
+    <string name="settings_default_sim_system">סיסטעם פעליקייַט</string>
+    <string name="settings_section_widgets">היים פאַרשטעלן</string>
+    <string name="settings_add_widget_title">לייג ווידזשיט</string>
+    <string name="settings_add_widget_summary">לעצטע שמועסן אויף די היים פאַרשטעלן</string>
+    <string name="settings_section_about">וועגן</string>
+    <string name="settings_version">ווערסיע %1$s</string>
+    <string name="settings_about_privacy">אַרטיקלען זענען לייענען און סטאָרד בלויז אויף דעם מיטל. די אַפּ סענדז גאָרנישט צו די נעץ.</string>
+
+    <string name="notification_action_reply">ענטפער</string>
+    <string name="notification_action_mark_read">מארק ווי לייענען</string>
+    <string name="notification_reply_label">אָנזאָג</string>
+    <string name="notification_you">איר</string>
+
+    <string name="widget_title">אַרטיקלען</string>
+    <string name="widget_empty">נאָך קיין אַרטיקלען</string>
+    <string name="widget_no_permission">קיין אַקסעס צו אַרטיקלען</string>
+    <string name="widget_no_permission_hint">עפֿענען די אַפּ און לאָזן אַקסעס</string>
+    <string name="widget_description">לעצטע שמועסן אויף די היים פאַרשטעלן</string>
+    <string name="shortcut_new_message">נייַ אָנזאָג</string>
+    <string name="shortcut_archive">אַרטשיווע</string>
+    <string name="shortcut_chat_long">שמועסן מיט %1$s</string>
+</resources>

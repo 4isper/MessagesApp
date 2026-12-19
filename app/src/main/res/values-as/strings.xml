@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">বাৰ্তাসমূহ</string>
+
+    <string name="search_label">সন্ধান</string>
+    <string name="action_clear_search">সন্ধান পৰিষ্কাৰ কৰক</string>
+    <string name="action_close_search">সন্ধান বন্ধ কৰক</string>
+    <string name="action_more">অধিক কাৰ্য্য</string>
+    <string name="a11y_expanded">সম্প্ৰসাৰিত</string>
+    <string name="a11y_collapsed">ভাঙি পৰিল</string>
+    <string name="a11y_loading_messages">বাৰ্তাসমূহ লোড কৰা হৈছে</string>
+    <string name="conversations_empty_title">এতিয়াও কোনো বাৰ্তা নাই</string>
+    <string name="conversations_empty_subtitle">ইয়াত অহা এছএমএছ ওলাব</string>
+    <string name="conversations_search_empty">“%1$s” ৰ বাবে একো পোৱা নগ’ল</string>
+    <string name="conversations_load_error">বাৰ্তা লোড কৰিব পৰা নগ\'ল</string>
+    <string name="conversation_unknown">অজ্ঞাত নম্বৰ</string>
+    <string name="conversation_unread_a11y">পঢ়া নাই: %1$d</string>
+    <string name="conversation_select_prompt">এটা কথোপকথন নিৰ্বাচন কৰক</string>
+    <string name="retry">পুনৰ চেষ্টা কৰক</string>
+
+    <string name="permission_rationale">বাৰ্তা পঢ়িবলৈ আৰু প্ৰেৰণ কৰিবলৈ এছএমএছ, যোগাযোগ, ফোন আৰু জাননীৰ প্ৰৱেশৰ অনুমতি দিয়ক</string>
+    <string name="permission_allow">অনুমতি দিয়া</string>
+    <string name="permission_open_settings">ছেটিংছ খোলক</string>
+
+    <string name="default_sms_banner_title">ডিফল্ট এছএমএছ এপ নহয়</string>
+    <string name="default_sms_banner_action">অবিকল্পিত হিচাপে নিৰ্ধাৰণ কৰক</string>
+
+    <string name="chat_back">পিছলৈ</string>
+    <string name="chat_empty">এতিয়াও কোনো বাৰ্তা নাই</string>
+    <string name="chat_new_hint">প্ৰথম বাৰ্তা লিখা</string>
+    <string name="chat_input_placeholder">বাৰ্তা</string>
+    <string name="chat_send">পঠোৱা</string>
+    <string name="chat_mms_placeholder">মিডিয়া বাৰ্তা (MMS)</string>
+    <string name="chat_status_sending">পঠিয়াইছে</string>
+    <string name="chat_status_sent">প্ৰেৰণ কৰা</string>
+    <string name="chat_status_delivered">বিলি কৰা হ’ল</string>
+    <string name="chat_status_not_delivered">ডেলিভাৰী কৰা হোৱা নাই</string>
+    <string name="chat_status_failed">পঠোৱা হোৱা নাই</string>
+    <string name="chat_sim_choose_title">পৰা পঠাওক</string>
+    <string name="chat_sim_default">অবিকল্পিত চিম</string>
+    <string name="chat_sim_default_with">অবিকল্পিত চিম (%1$s)</string>
+    <string name="chat_sim_fallback">চিম %1$d</string>
+    <string name="chat_send_failed_not_default">বাৰ্তাসমূহক প্ৰেৰণ কৰিবলৈ অবিকল্পিত এছএমএছ এপ কৰক</string>
+    <string name="chat_send_failed_permission">বাৰ্তা প্ৰেৰণ কৰিবলৈ এছএমএছ প্ৰৱেশৰ অনুমতি দিয়ক</string>
+    <string name="chat_send_failed_generic">বাৰ্তাটো পঠাব নোৱাৰিলে</string>
+    <string name="chat_load_error">বাৰ্তা লোড কৰিব পৰা নগ\'ল</string>
+
+    <string name="new_message_title">নতুন বাৰ্তা</string>
+    <string name="new_message_phone_label">ফোন নম্বৰ</string>
+    <string name="new_message_start">লিখা</string>
+    <string name="cancel">বাতিল কৰক</string>
+
+    <string name="notification_channel_messages">বাৰ্তাসমূহ</string>
+    <string name="notification_channel_description">অহা এছএমএছ</string>
+
+    <string name="date_today">আজি</string>
+    <string name="date_yesterday">কালি</string>
+
+    <string name="delete">বিলোপ</string>
+    <string name="chat_message_menu_copy">কপি কৰক</string>
+    <string name="chat_message_menu_delete">বিলোপ</string>
+    <string name="chat_delete_message_title">বাৰ্তা মচি পেলাওক?</string>
+    <string name="chat_delete_message_text">বাৰ্তাটো স্থায়ীভাৱে মচি পেলোৱা হ’ব।</string>
+    <string name="chat_delete_failed">বাৰ্তাটো মচি পেলাব পৰা নগ\'ল</string>
+    <string name="chat_copied">কপি কৰা হৈছে</string>
+    <string name="chat_retry_action">পঠিয়াবলৈ পুনৰ চেষ্টা কৰক</string>
+    <string name="chat_action_call">কল কৰা</string>
+    <string name="chat_action_contact">যোগাযোগ মুকলি কৰক</string>
+    <string name="chat_action_add_contact">যোগাযোগসমূহত যোগ কৰক</string>
+
+    <string name="conversations_menu_delete">কথোপকথন মচি পেলাওক</string>
+    <string name="conversations_delete_title">কথোপকথন মচি পেলাওক?</string>
+    <string name="conversations_delete_text">%1$s থকা সকলো বাৰ্তা স্থায়ীভাৱে মচি পেলোৱা হ\'ব ।</string>
+    <string name="conversations_deleted">কথা-বতৰা মচি পেলোৱা হ’ল</string>
+    <string name="conversations_delete_failed">কথা-বতৰা মচি পেলাব পৰা নগ\'ল</string>
+    <string name="conversations_action_settings">ছেটিংছ</string>
+    <string name="conversations_menu_archive">পুৰালেখ</string>
+    <string name="conversations_menu_unarchive">আনআৰ্কাইভ</string>
+    <string name="conversations_menu_block">ব্লক নম্বৰ</string>
+    <string name="conversations_block_title">ব্লক নম্বৰ?</string>
+    <string name="conversations_block_text">%1$s ৰ পৰা বাৰ্তাসমূহ লুকুৱাই ৰখা হ\'ব আৰু আপুনি জাননীসমূহ নাপাব।</string>
+    <string name="conversations_block_confirm">অৱৰুদ্ধ কৰা</string>
+    <string name="conversations_archived">কথোপকথন আৰ্কাইভ কৰা হৈছে</string>
+    <string name="conversations_blocked">নম্বৰ ব্লক কৰা হৈছে</string>
+
+    <string name="archive_title">পুৰালেখ</string>
+    <string name="archive_empty_title">আৰ্কাইভ খালী হৈ আছে</string>
+    <string name="archive_empty_subtitle">আপুনি আৰ্কাইভ কৰা কথোপকথনসমূহ ইয়াত দেখা যাব</string>
+    <string name="archive_load_error">আৰ্কাইভ লোড কৰিব পৰা নগ\'ল</string>
+
+    <string name="blocked_title">ব্লক কৰা নম্বৰ</string>
+    <string name="blocked_empty_title">কোনো ব্লক কৰা নম্বৰ নাই</string>
+    <string name="blocked_empty_subtitle">ব্লক কৰা নম্বৰৰ পৰা অহা বাৰ্তা লুকুৱাই ৰখা হয় আৰু আপোনাক অৱগত নকৰে</string>
+    <string name="blocked_unblock">আনব্লক কৰক</string>
+    <string name="blocked_load_error">ব্লক কৰা নম্বৰ লোড কৰিব পৰা নগ\'ল</string>
+
+    <string name="settings_title">ছেটিংছ</string>
+    <string name="settings_section_appearance">ৰূপ</string>
+    <string name="settings_theme_title">বিষয়বস্তু</string>
+    <string name="settings_theme_system">পদ্ধতি</string>
+    <string name="settings_theme_light">পাতল</string>
+    <string name="settings_theme_dark">অন্ধকাৰ</string>
+    <string name="settings_dynamic_color_title">গতিশীল ৰং</string>
+    <string name="settings_dynamic_color_summary">এণ্ড্ৰইড ১২ আৰু নতুনত ৱালপেপাৰৰ ৰং ব্যৱহাৰ কৰক</string>
+    <string name="settings_language">ভাষা</string>
+    <string name="settings_language_system">চিস্টেম ভাষা</string>
+    <string name="language_search_empty">“%1$s”ৰ বাবে কোনো ভাষা পোৱা নগ\'ল</string>
+    <string name="settings_section_notifications">জাননীসমূহ</string>
+    <string name="settings_notifications_title">অহা বাৰ্তাৰ জাননী</string>
+    <string name="settings_notifications_summary">নতুন এছএমএছৰ বাবে জাননী আৰু দ্ৰুত উত্তৰ দেখুৱাওক</string>
+    <string name="settings_notification_channel">চিস্টেম অধিসূচনা সংহতিসমূহ</string>
+    <string name="settings_notification_channel_summary">শব্দ, কম্পন আৰু বিঘ্নিত নকৰিব</string>
+    <string name="settings_section_default_sim">অবিকল্পিত চিম</string>
+    <string name="settings_default_sim_system">ব্যৱস্থাপ্ৰণালীৰ অবিকল্পিত</string>
+    <string name="settings_section_widgets">হোম স্ক্ৰীণ</string>
+    <string name="settings_add_widget_title">ৱিজেট যোগ কৰক</string>
+    <string name="settings_add_widget_summary">হোম স্ক্ৰীণত শেহতীয়া কথা-বতৰা</string>
+    <string name="settings_section_about">বিষয়ে</string>
+    <string name="settings_version">সংস্কৰণ %1$s</string>
+    <string name="settings_about_privacy">বাৰ্তাসমূহ কেৱল এই ডিভাইচত পঢ়া আৰু সংৰক্ষণ কৰা হয়। এপটোৱে নেটৱৰ্কলৈ একো প্ৰেৰণ নকৰে।</string>
+
+    <string name="notification_action_reply">প্ৰত্যুত্তৰ</string>
+    <string name="notification_action_mark_read">পঢ়াৰ দৰে মাৰ্ক কৰক</string>
+    <string name="notification_reply_label">বাৰ্তা</string>
+    <string name="notification_you">আপুনি</string>
+
+    <string name="widget_title">বাৰ্তাসমূহ</string>
+    <string name="widget_empty">এতিয়াও কোনো বাৰ্তা নাই</string>
+    <string name="widget_no_permission">বাৰ্তাসমূহৰ প্ৰৱেশ নাই</string>
+    <string name="widget_no_permission_hint">এপটো খোলক আৰু প্ৰৱেশৰ অনুমতি দিয়ক</string>
+    <string name="widget_description">হোম স্ক্ৰীণত শেহতীয়া কথা-বতৰা</string>
+    <string name="shortcut_new_message">নতুন বাৰ্তা</string>
+    <string name="shortcut_archive">পুৰালেখ</string>
+    <string name="shortcut_chat_long">%1$s ৰ সৈতে আড্ডা কৰক</string>
+</resources>

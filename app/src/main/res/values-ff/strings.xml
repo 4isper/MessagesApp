@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Mesaasuuji</string>
+
+    <string name="search_label">Teffol</string>
+    <string name="action_clear_search">Laɓɓin njiylawu</string>
+    <string name="action_close_search">Uddit njiylawu</string>
+    <string name="action_more">Golle goɗɗe</string>
+    <string name="a11y_expanded">Yaajnaama</string>
+    <string name="a11y_collapsed">Yanii</string>
+    <string name="a11y_loading_messages">Lowde mesasuuji</string>
+    <string name="conversations_empty_title">Alaa mesasuuji tawo</string>
+    <string name="conversations_empty_subtitle">SMS naatoowo maa feeñ ɗoo</string>
+    <string name="conversations_search_empty">Alaa ko tawaa e “%1$s”</string>
+    <string name="conversations_load_error">Waawaa loowde mesasuuji</string>
+    <string name="conversation_unknown">Limre nde anndaaka</string>
+    <string name="conversation_unread_a11y">Janngaaka: %1$d</string>
+    <string name="conversation_select_prompt">Suɓo yeewtere</string>
+    <string name="retry">Enndu kadi</string>
+
+    <string name="permission_rationale">Ngam janngude e neldude mesasuuji, accu heɓde SMS, jokkorɗe, telefoŋ e humpitooji</string>
+    <string name="permission_allow">Jarfugo</string>
+    <string name="permission_open_settings">Uddit dottaaɗe</string>
+
+    <string name="default_sms_banner_title">Wonaa app SMS mo njiɗ-ɗaa</string>
+    <string name="default_sms_banner_action">Set no mbaydi</string>
+
+    <string name="chat_back">Bawo</string>
+    <string name="chat_empty">Alaa mesasuuji tawo</string>
+    <string name="chat_new_hint">Winndu mesaas gadano oo</string>
+    <string name="chat_input_placeholder">Wolde</string>
+    <string name="chat_send">Neldugo</string>
+    <string name="chat_mms_placeholder">Mesaas jaaynde (MMS)</string>
+    <string name="chat_status_sending">Neldude</string>
+    <string name="chat_status_sent">Neldi</string>
+    <string name="chat_status_delivered">Neldini</string>
+    <string name="chat_status_not_delivered">Wottaaka</string>
+    <string name="chat_status_failed">Neldaaka</string>
+    <string name="chat_sim_choose_title">Neldu gila</string>
+    <string name="chat_sim_default">SIM mo njiɗɗaa</string>
+    <string name="chat_sim_default_with">SIM kuutorteeɗo (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Waɗde Messages ko app SMS kuutorteeɗo ngam neldude</string>
+    <string name="chat_send_failed_permission">Jaɓde SMS ngam neldude mesasuuji</string>
+    <string name="chat_send_failed_generic">Waawaa neldude mesaas oo</string>
+    <string name="chat_load_error">Waawaa loowde mesasuuji</string>
+
+    <string name="new_message_title">Mesaas keso</string>
+    <string name="new_message_phone_label">Limoore telefoŋ</string>
+    <string name="new_message_start">Windugo</string>
+    <string name="cancel">Willugo</string>
+
+    <string name="notification_channel_messages">Mesaasuuji</string>
+    <string name="notification_channel_description">SMS naatoowo</string>
+
+    <string name="date_today">Hande</string>
+    <string name="date_yesterday">Kenya</string>
+
+    <string name="delete">Wilugo</string>
+    <string name="chat_message_menu_copy">Koppir</string>
+    <string name="chat_message_menu_delete">Wilugo</string>
+    <string name="chat_delete_message_title">Mumtu mesaas?</string>
+    <string name="chat_delete_message_text">Mesaas oo maa momte haa abada.</string>
+    <string name="chat_delete_failed">Waawaa momtude mesaas oo</string>
+    <string name="chat_copied">Koppiraama</string>
+    <string name="chat_retry_action">Enndu neldude kadi</string>
+    <string name="chat_action_call">Ewnandu</string>
+    <string name="chat_action_contact">Uddit jokkondiral</string>
+    <string name="chat_action_add_contact">Ɓeydu e jokkorɗe</string>
+
+    <string name="conversations_menu_delete">Mumtu yeewtere ndee</string>
+    <string name="conversations_delete_title">Mumtu yeewtere?</string>
+    <string name="conversations_delete_text">Kala mesasuuji jogiiɗi %1$s maa momte haa abada.</string>
+    <string name="conversations_deleted">Yeewtere ndee momtaama</string>
+    <string name="conversations_delete_failed">Waawaa momtude yeewtere ndee</string>
+    <string name="conversations_action_settings">Dottaaɗe</string>
+    <string name="conversations_menu_archive">Sigorde ɗereji</string>
+    <string name="conversations_menu_unarchive">Arsiif</string>
+    <string name="conversations_menu_block">Limre bolol</string>
+    <string name="conversations_block_title">Limre bolol?</string>
+    <string name="conversations_block_text">Mesaasuuji ummoriiɗi e %1$s maa cuuɗe, a heɓataa humpitooji.</string>
+    <string name="conversations_block_confirm">Darnugo</string>
+    <string name="conversations_archived">Yeewtere arsiif</string>
+    <string name="conversations_blocked">Limre nde udditaama</string>
+
+    <string name="archive_title">Sigorde ɗereji</string>
+    <string name="archive_empty_title">Arsiif oo ina woodi</string>
+    <string name="archive_empty_subtitle">Jeewte ɗe njiyloto-ɗaa maa peeñ ɗoo</string>
+    <string name="archive_load_error">Waawaa loowde arsiif oo</string>
+
+    <string name="blocked_title">Limooje ndartinaaɗe</string>
+    <string name="blocked_empty_title">Alaa limooje ɗe ndarnaaka</string>
+    <string name="blocked_empty_subtitle">Mesaasuuji ummoriiɗi e limooje cokraaɗe ina cuuɗii, ɗe nganndinaaka ma</string>
+    <string name="blocked_unblock">Uddit</string>
+    <string name="blocked_load_error">Waawaa loowde limooje cokraaɗe</string>
+
+    <string name="settings_title">Dottaaɗe</string>
+    <string name="settings_section_appearance">Wonde</string>
+    <string name="settings_theme_title">Hoore</string>
+    <string name="settings_theme_system">Ordo</string>
+    <string name="settings_theme_light">Anoora</string>
+    <string name="settings_theme_dark">Balwi</string>
+    <string name="settings_dynamic_color_title">Nokkuuji diinaaji</string>
+    <string name="settings_dynamic_color_summary">Huutoro kalaaji wallpaper e Android 12 e ko ɓuri ɗum</string>
+    <string name="settings_language">Wolde</string>
+    <string name="settings_language_system">Ɗemngal system</string>
+    <string name="language_search_empty">Alaa ɗemɗe tawaaɗe wonande “%1$s”</string>
+    <string name="settings_section_notifications">Notifikaaji</string>
+    <string name="settings_notifications_title">Notifikaaji mesaas naatoowo</string>
+    <string name="settings_notifications_summary">Hollit humpitooji e jaabawol yaawngol ngam SMS keso</string>
+    <string name="settings_notification_channel">Cuɓe humpito system</string>
+    <string name="settings_notification_channel_summary">Sonngo, dimmbagol e Woto ƴakku</string>
+    <string name="settings_section_default_sim">SIM mo njiɗɗaa</string>
+    <string name="settings_default_sim_system">Siistem gonɗo e mbaydi</string>
+    <string name="settings_section_widgets">Ekran galle</string>
+    <string name="settings_add_widget_title">Ɓeydu wideyoo</string>
+    <string name="settings_add_widget_summary">Jeewte cakkitiiɗe e ekran galle</string>
+    <string name="settings_section_about">Do</string>
+    <string name="settings_version">Jaaynde %1$s</string>
+    <string name="settings_about_privacy">Mesaasuuji ina njanngee, ina ndesndee tan e ooɗoo kaɓirgal. App oo neldataa hay huunde e lowre ndee.</string>
+
+    <string name="notification_action_reply">Jabbuye</string>
+    <string name="notification_action_mark_read">Mark no janngaa</string>
+    <string name="notification_reply_label">Wolde</string>
+    <string name="notification_you">An</string>
+
+    <string name="widget_title">Mesaasuuji</string>
+    <string name="widget_empty">Alaa mesasuuji tawo</string>
+    <string name="widget_no_permission">Alaa ko heɓaa e mesasuuji</string>
+    <string name="widget_no_permission_hint">Uddit app oo, accu naatde</string>
+    <string name="widget_description">Jeewte cakkitiiɗe e ekran galle</string>
+    <string name="shortcut_new_message">Mesaas keso</string>
+    <string name="shortcut_archive">Sigorde ɗereji</string>
+    <string name="shortcut_chat_long">Yeewtidde e %1$s</string>
+</resources>

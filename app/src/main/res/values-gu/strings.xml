@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">સંદેશાઓ</string>
+
+    <string name="search_label">શોધો</string>
+    <string name="action_clear_search">શોધ સાફ કરો</string>
+    <string name="action_close_search">શોધ બંધ કરો</string>
+    <string name="action_more">વધુ ક્રિયાઓ</string>
+    <string name="a11y_expanded">વિસ્તૃત</string>
+    <string name="a11y_collapsed">સંકુચિત</string>
+    <string name="a11y_loading_messages">સંદેશાઓ લોડ કરી રહ્યાં છીએ</string>
+    <string name="conversations_empty_title">હજુ સુધી કોઈ સંદેશા નથી</string>
+    <string name="conversations_empty_subtitle">ઇનકમિંગ SMS અહીં દેખાશે</string>
+    <string name="conversations_search_empty">“%1$s” માટે કંઈ મળ્યું નથી</string>
+    <string name="conversations_load_error">સંદેશા લોડ કરી શકાયા નથી</string>
+    <string name="conversation_unknown">અજાણ્યો નંબર</string>
+    <string name="conversation_unread_a11y">વાંચ્યા વગરનું: %1$d</string>
+    <string name="conversation_select_prompt">વાતચીત પસંદ કરો</string>
+    <string name="retry">ફરી પ્રયાસ કરો</string>
+
+    <string name="permission_rationale">સંદેશા વાંચવા અને મોકલવા માટે, SMS, સંપર્કો, ફોન અને સૂચનાઓને ઍક્સેસ કરવાની મંજૂરી આપો</string>
+    <string name="permission_allow">પરવાનગી આપે છે</string>
+    <string name="permission_open_settings">સેટિંગ્સ ખોલો</string>
+
+    <string name="default_sms_banner_title">ડિફોલ્ટ SMS એપ્લિકેશન નથી</string>
+    <string name="default_sms_banner_action">ડિફૉલ્ટ તરીકે સેટ કરો</string>
+
+    <string name="chat_back">પાછળ</string>
+    <string name="chat_empty">હજુ સુધી કોઈ સંદેશા નથી</string>
+    <string name="chat_new_hint">પ્રથમ સંદેશ લખો</string>
+    <string name="chat_input_placeholder">સંદેશ</string>
+    <string name="chat_send">મોકલો</string>
+    <string name="chat_mms_placeholder">મીડિયા સંદેશ (MMS)</string>
+    <string name="chat_status_sending">મોકલી રહ્યું છે</string>
+    <string name="chat_status_sent">મોકલેલ</string>
+    <string name="chat_status_delivered">વિતરિત</string>
+    <string name="chat_status_not_delivered">વિતરિત નથી</string>
+    <string name="chat_status_failed">મોકલેલ નથી</string>
+    <string name="chat_sim_choose_title">થી મોકલો</string>
+    <string name="chat_sim_default">ડિફૉલ્ટ સિમ</string>
+    <string name="chat_sim_default_with">ડિફૉલ્ટ સિમ (%1$s)</string>
+    <string name="chat_sim_fallback">સિમ %1$d</string>
+    <string name="chat_send_failed_not_default">મોકલવા માટે Messages ને ડિફોલ્ટ SMS એપ્લિકેશન બનાવો</string>
+    <string name="chat_send_failed_permission">સંદેશા મોકલવા માટે SMS ઍક્સેસની મંજૂરી આપો</string>
+    <string name="chat_send_failed_generic">સંદેશ મોકલી શકાયો નથી</string>
+    <string name="chat_load_error">સંદેશા લોડ કરી શકાયા નથી</string>
+
+    <string name="new_message_title">નવો સંદેશ</string>
+    <string name="new_message_phone_label">ફોન નંબર</string>
+    <string name="new_message_start">લખો</string>
+    <string name="cancel">રદ કરો</string>
+
+    <string name="notification_channel_messages">સંદેશાઓ</string>
+    <string name="notification_channel_description">ઇનકમિંગ SMS</string>
+
+    <string name="date_today">આજે</string>
+    <string name="date_yesterday">ગઈકાલે</string>
+
+    <string name="delete">કાઢી નાખો</string>
+    <string name="chat_message_menu_copy">નકલ કરો</string>
+    <string name="chat_message_menu_delete">કાઢી નાખો</string>
+    <string name="chat_delete_message_title">સંદેશ કાઢી નાખીએ?</string>
+    <string name="chat_delete_message_text">સંદેશ કાયમ માટે કાઢી નાખવામાં આવશે.</string>
+    <string name="chat_delete_failed">સંદેશ કાઢી શકાયો નથી</string>
+    <string name="chat_copied">નકલ કરી</string>
+    <string name="chat_retry_action">મોકલવાનો ફરી પ્રયાસ કરો</string>
+    <string name="chat_action_call">કૉલ કરો</string>
+    <string name="chat_action_contact">સંપર્ક ખોલો</string>
+    <string name="chat_action_add_contact">સંપર્કોમાં ઉમેરો</string>
+
+    <string name="conversations_menu_delete">વાતચીત કાઢી નાખો</string>
+    <string name="conversations_delete_title">વાતચીત ડિલીટ કરીએ?</string>
+    <string name="conversations_delete_text">%1$s સાથેના બધા સંદેશા કાયમ માટે કાઢી નાખવામાં આવશે.</string>
+    <string name="conversations_deleted">વાતચીત કાઢી નાખી</string>
+    <string name="conversations_delete_failed">વાતચીત ડિલીટ કરી શકાઈ નથી</string>
+    <string name="conversations_action_settings">સેટિંગ્સ</string>
+    <string name="conversations_menu_archive">આર્કાઇવ</string>
+    <string name="conversations_menu_unarchive">અનઆર્કાઇવ કરો</string>
+    <string name="conversations_menu_block">બ્લોક નંબર</string>
+    <string name="conversations_block_title">બ્લોક નંબર?</string>
+    <string name="conversations_block_text">%1$s ના સંદેશા છુપાવવામાં આવશે અને તમને સૂચનાઓ મળશે નહીં.</string>
+    <string name="conversations_block_confirm">બ્લોક</string>
+    <string name="conversations_archived">વાતચીત આર્કાઇવ કરી</string>
+    <string name="conversations_blocked">નંબર અવરોધિત</string>
+
+    <string name="archive_title">આર્કાઇવ</string>
+    <string name="archive_empty_title">આર્કાઇવ ખાલી છે</string>
+    <string name="archive_empty_subtitle">તમે આર્કાઇવ કરો છો તે વાર્તાલાપ અહીં દેખાશે</string>
+    <string name="archive_load_error">આર્કાઇવ લોડ કરી શકાયું નથી</string>
+
+    <string name="blocked_title">અવરોધિત નંબરો</string>
+    <string name="blocked_empty_title">કોઈ અવરોધિત નંબરો નથી</string>
+    <string name="blocked_empty_subtitle">અવરોધિત નંબરોના સંદેશા છુપાયેલા છે અને તમને સૂચિત કરતા નથી</string>
+    <string name="blocked_unblock">અનાવરોધિત કરો</string>
+    <string name="blocked_load_error">અવરોધિત નંબરો લોડ કરી શકાયા નથી</string>
+
+    <string name="settings_title">સેટિંગ્સ</string>
+    <string name="settings_section_appearance">દેખાવ</string>
+    <string name="settings_theme_title">થીમ</string>
+    <string name="settings_theme_system">સિસ્ટમ</string>
+    <string name="settings_theme_light">પ્રકાશ</string>
+    <string name="settings_theme_dark">શ્યામ</string>
+    <string name="settings_dynamic_color_title">ગતિશીલ રંગો</string>
+    <string name="settings_dynamic_color_summary">Android 12 અને નવા વર્ઝન પર વૉલપેપરના રંગોનો ઉપયોગ કરો</string>
+    <string name="settings_language">ભાષા</string>
+    <string name="settings_language_system">સિસ્ટમ ભાષા</string>
+    <string name="language_search_empty">“%1$s” માટે કોઈ ભાષા મળી નથી</string>
+    <string name="settings_section_notifications">સૂચનાઓ</string>
+    <string name="settings_notifications_title">ઇનકમિંગ સંદેશ સૂચનાઓ</string>
+    <string name="settings_notifications_summary">નવા SMS માટે સૂચનાઓ અને ઝડપી જવાબ બતાવો</string>
+    <string name="settings_notification_channel">સિસ્ટમ સૂચના સેટિંગ્સ</string>
+    <string name="settings_notification_channel_summary">ધ્વનિ, કંપન અને ખલેલ પાડશો નહીં</string>
+    <string name="settings_section_default_sim">ડિફૉલ્ટ સિમ</string>
+    <string name="settings_default_sim_system">સિસ્ટમ ડિફોલ્ટ</string>
+    <string name="settings_section_widgets">હોમ સ્ક્રીન</string>
+    <string name="settings_add_widget_title">વિજેટ ઉમેરો</string>
+    <string name="settings_add_widget_summary">હોમ સ્ક્રીન પર તાજેતરની વાતચીતો</string>
+    <string name="settings_section_about">વિશે</string>
+    <string name="settings_version">સંસ્કરણ %1$s</string>
+    <string name="settings_about_privacy">સંદેશાઓ ફક્ત આ ઉપકરણ પર વાંચવામાં અને સંગ્રહિત થાય છે. એપ્લિકેશન નેટવર્ક પર કંઈપણ મોકલતી નથી.</string>
+
+    <string name="notification_action_reply">જવાબ આપો</string>
+    <string name="notification_action_mark_read">વાંચેલા તરીકે ચિહ્નિત કરો</string>
+    <string name="notification_reply_label">સંદેશ</string>
+    <string name="notification_you">તમે</string>
+
+    <string name="widget_title">સંદેશાઓ</string>
+    <string name="widget_empty">હજુ સુધી કોઈ સંદેશા નથી</string>
+    <string name="widget_no_permission">સંદેશાઓની ઍક્સેસ નથી</string>
+    <string name="widget_no_permission_hint">એપ્લિકેશન ખોલો અને ઍક્સેસની મંજૂરી આપો</string>
+    <string name="widget_description">હોમ સ્ક્રીન પર તાજેતરની વાતચીતો</string>
+    <string name="shortcut_new_message">નવો સંદેશ</string>
+    <string name="shortcut_archive">આર્કાઇવ</string>
+    <string name="shortcut_chat_long">%1$s સાથે ચેટ કરો</string>
+</resources>

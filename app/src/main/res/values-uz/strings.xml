@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Xabarlar</string>
+
+    <string name="search_label">Qidiruv</string>
+    <string name="action_clear_search">Qidiruvni tozalash</string>
+    <string name="action_close_search">Qidiruvni yopish</string>
+    <string name="action_more">Ko\'proq harakatlar</string>
+    <string name="a11y_expanded">Kengaytirilgan</string>
+    <string name="a11y_collapsed">Yiqildi</string>
+    <string name="a11y_loading_messages">Xabarlar yuklanmoqda</string>
+    <string name="conversations_empty_title">Hali hech qanday xabar yo\'q</string>
+    <string name="conversations_empty_subtitle">Kiruvchi SMS bu yerda paydo bo\'ladi</string>
+    <string name="conversations_search_empty">“%1$s” uchun hech narsa topilmadi</string>
+    <string name="conversations_load_error">Xabarlarni yuklab bo‘lmadi</string>
+    <string name="conversation_unknown">Noma\'lum raqam</string>
+    <string name="conversation_unread_a11y">Oʻqilmagan: %1$d</string>
+    <string name="conversation_select_prompt">Suhbatni tanlang</string>
+    <string name="retry">Qayta urinish</string>
+
+    <string name="permission_rationale">Xabarlarni o\'qish va yuborish uchun SMS, kontaktlar, telefon va bildirishnomalarga kirishga ruxsat bering</string>
+    <string name="permission_allow">Ruxsat bering</string>
+    <string name="permission_open_settings">Sozlamalarni oching</string>
+
+    <string name="default_sms_banner_title">Standart SMS ilovasi emas</string>
+    <string name="default_sms_banner_action">Standart sifatida o\'rnating</string>
+
+    <string name="chat_back">Orqaga</string>
+    <string name="chat_empty">Hali hech qanday xabar yo\'q</string>
+    <string name="chat_new_hint">Birinchi xabarni yozing</string>
+    <string name="chat_input_placeholder">Xabar</string>
+    <string name="chat_send">Yuborish</string>
+    <string name="chat_mms_placeholder">Media xabar (MMS)</string>
+    <string name="chat_status_sending">Yuborilmoqda</string>
+    <string name="chat_status_sent">Yuborildi</string>
+    <string name="chat_status_delivered">Yetkazib berildi</string>
+    <string name="chat_status_not_delivered">Yetkazib berilmagan</string>
+    <string name="chat_status_failed">Yuborilmagan</string>
+    <string name="chat_sim_choose_title">dan yuborish</string>
+    <string name="chat_sim_default">Standart SIM</string>
+    <string name="chat_sim_default_with">Birlamchi SIM karta (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Xabarlarni yuborish uchun standart SMS ilovasiga aylantiring</string>
+    <string name="chat_send_failed_permission">Xabarlarni yuborish uchun SMSga ruxsat bering</string>
+    <string name="chat_send_failed_generic">Xabar yuborilmadi</string>
+    <string name="chat_load_error">Xabarlarni yuklab bo‘lmadi</string>
+
+    <string name="new_message_title">Yangi xabar</string>
+    <string name="new_message_phone_label">Telefon raqami</string>
+    <string name="new_message_start">Yozing</string>
+    <string name="cancel">Bekor qilish</string>
+
+    <string name="notification_channel_messages">Xabarlar</string>
+    <string name="notification_channel_description">Kiruvchi SMS</string>
+
+    <string name="date_today">Bugun</string>
+    <string name="date_yesterday">Kecha</string>
+
+    <string name="delete">Oʻchirish</string>
+    <string name="chat_message_menu_copy">Nusxalash</string>
+    <string name="chat_message_menu_delete">Oʻchirish</string>
+    <string name="chat_delete_message_title">Xabar oʻchirilsinmi?</string>
+    <string name="chat_delete_message_text">Xabar butunlay o\'chiriladi.</string>
+    <string name="chat_delete_failed">Xabarni oʻchirib boʻlmadi</string>
+    <string name="chat_copied">Ko‘chirildi</string>
+    <string name="chat_retry_action">Qaytadan yuborishga urinib ko‘ring</string>
+    <string name="chat_action_call">Qo\'ng\'iroq qiling</string>
+    <string name="chat_action_contact">Kontaktni oching</string>
+    <string name="chat_action_add_contact">Kontaktlarga qo\'shish</string>
+
+    <string name="conversations_menu_delete">Suhbatni o\'chirish</string>
+    <string name="conversations_delete_title">Suhbat oʻchirilsinmi?</string>
+    <string name="conversations_delete_text">%1$s bilan barcha xabarlar butunlay oʻchirib tashlanadi.</string>
+    <string name="conversations_deleted">Suhbat oʻchirildi</string>
+    <string name="conversations_delete_failed">Suhbatni oʻchirib boʻlmadi</string>
+    <string name="conversations_action_settings">Sozlamalar</string>
+    <string name="conversations_menu_archive">Arxiv</string>
+    <string name="conversations_menu_unarchive">Arxivdan chiqarish</string>
+    <string name="conversations_menu_block">Blok raqami</string>
+    <string name="conversations_block_title">Blok raqamimi?</string>
+    <string name="conversations_block_text">%1$s yuborgan xabarlar berkitiladi va siz bildirishnomalarni olmaysiz.</string>
+    <string name="conversations_block_confirm">Bloklash</string>
+    <string name="conversations_archived">Suhbat arxivlandi</string>
+    <string name="conversations_blocked">Raqam bloklandi</string>
+
+    <string name="archive_title">Arxiv</string>
+    <string name="archive_empty_title">Arxiv boʻsh</string>
+    <string name="archive_empty_subtitle">Arxivlangan suhbatlaringiz shu yerda chiqadi</string>
+    <string name="archive_load_error">Arxivni yuklab bo‘lmadi</string>
+
+    <string name="blocked_title">Bloklangan raqamlar</string>
+    <string name="blocked_empty_title">Bloklangan raqamlar yo\'q</string>
+    <string name="blocked_empty_subtitle">Bloklangan raqamlardan kelgan xabarlar berkitiladi va sizni xabardor qilmaydi</string>
+    <string name="blocked_unblock">Blokdan chiqarish</string>
+    <string name="blocked_load_error">Bloklangan raqamlarni yuklab bo‘lmadi</string>
+
+    <string name="settings_title">Sozlamalar</string>
+    <string name="settings_section_appearance">Tashqi ko\'rinish</string>
+    <string name="settings_theme_title">Mavzu</string>
+    <string name="settings_theme_system">Tizim</string>
+    <string name="settings_theme_light">Nur</string>
+    <string name="settings_theme_dark">Qorong\'i</string>
+    <string name="settings_dynamic_color_title">Dinamik ranglar</string>
+    <string name="settings_dynamic_color_summary">Android 12 va undan keyingi versiyalarida fon rasmi ranglaridan foydalaning</string>
+    <string name="settings_language">Til</string>
+    <string name="settings_language_system">Tizim tili</string>
+    <string name="language_search_empty">“%1$s” uchun til topilmadi</string>
+    <string name="settings_section_notifications">Bildirishnomalar</string>
+    <string name="settings_notifications_title">Kiruvchi xabarlar haqida bildirishnomalar</string>
+    <string name="settings_notifications_summary">Yangi SMS uchun bildirishnomalarni ko\'rsatish va tezkor javob berish</string>
+    <string name="settings_notification_channel">Tizim bildirishnoma sozlamalari</string>
+    <string name="settings_notification_channel_summary">Ovoz, tebranish va Bezovta qilinmasin</string>
+    <string name="settings_section_default_sim">Standart SIM</string>
+    <string name="settings_default_sim_system">Tizim standarti</string>
+    <string name="settings_section_widgets">Bosh ekran</string>
+    <string name="settings_add_widget_title">Vidjet qo\'shing</string>
+    <string name="settings_add_widget_summary">Bosh ekrandagi so\'nggi suhbatlar</string>
+    <string name="settings_section_about">Haqida</string>
+    <string name="settings_version">Versiya %1$s</string>
+    <string name="settings_about_privacy">Xabarlar faqat ushbu qurilmada o\'qiladi va saqlanadi. Ilova tarmoqqa hech narsa yubormaydi.</string>
+
+    <string name="notification_action_reply">Javob bering</string>
+    <string name="notification_action_mark_read">O\'qilgan deb belgilang</string>
+    <string name="notification_reply_label">Xabar</string>
+    <string name="notification_you">Siz</string>
+
+    <string name="widget_title">Xabarlar</string>
+    <string name="widget_empty">Hali hech qanday xabar yo\'q</string>
+    <string name="widget_no_permission">Xabarlarga kirish imkoni yo\'q</string>
+    <string name="widget_no_permission_hint">Ilovani oching va kirishga ruxsat bering</string>
+    <string name="widget_description">Bosh ekrandagi so\'nggi suhbatlar</string>
+    <string name="shortcut_new_message">Yangi xabar</string>
+    <string name="shortcut_archive">Arxiv</string>
+    <string name="shortcut_chat_long">%1$s bilan suhbatlashing</string>
+</resources>

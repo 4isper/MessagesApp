@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Mga Mensahe</string>
+
+    <string name="search_label">Maghanap</string>
+    <string name="action_clear_search">Linigon an paghanap</string>
+    <string name="action_close_search">Isara an paghanap</string>
+    <string name="action_more">Dugang na mga aksyon</string>
+    <string name="a11y_expanded">Pinahiwas</string>
+    <string name="a11y_collapsed">Natumba</string>
+    <string name="a11y_loading_messages">Nagkarga nin mga mensahe</string>
+    <string name="conversations_empty_title">Mayo pang mga mensahe</string>
+    <string name="conversations_empty_subtitle">An mga naglalaog na SMS maluwas digdi</string>
+    <string name="conversations_search_empty">Mayo nin nakua para sa “%1$s”</string>
+    <string name="conversations_load_error">Dai nakakarga nin mga mensahe</string>
+    <string name="conversation_unknown">Dai aram na numero</string>
+    <string name="conversation_unread_a11y">Dai pa nababasa: %1$d</string>
+    <string name="conversation_select_prompt">Pumili nin orolay</string>
+    <string name="retry">Probaran giraray</string>
+
+    <string name="permission_rationale">Tanganing makabasa asin makapadara nin mga mensahe, tugutan an access sa SMS, mga kontak, telepono asin mga notipikasyon</string>
+    <string name="permission_allow">Tugot</string>
+    <string name="permission_open_settings">Buksan an mga setting</string>
+
+    <string name="default_sms_banner_title">Bako an default na SMS app</string>
+    <string name="default_sms_banner_action">Ibugtak bilang default</string>
+
+    <string name="chat_back">Likod</string>
+    <string name="chat_empty">Mayo pang mga mensahe</string>
+    <string name="chat_new_hint">Isurat an enot na mensahe</string>
+    <string name="chat_input_placeholder">Mensahe</string>
+    <string name="chat_send">Padara</string>
+    <string name="chat_mms_placeholder">Mensahe sa media (MMS)</string>
+    <string name="chat_status_sending">Nagpapadara</string>
+    <string name="chat_status_sent">Ipinadasa</string>
+    <string name="chat_status_delivered">Naipadara na</string>
+    <string name="chat_status_not_delivered">Dai naihatod</string>
+    <string name="chat_status_failed">Dai ipinadara</string>
+    <string name="chat_sim_choose_title">Magpadara hale sa</string>
+    <string name="chat_sim_default">Default na SIM</string>
+    <string name="chat_sim_default_with">Default na SIM (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Gibohon an mga Mensahe na default na SMS app na ipapadara</string>
+    <string name="chat_send_failed_permission">Tugutan an pag-access sa SMS tanganing magpadara nin mga mensahe</string>
+    <string name="chat_send_failed_generic">Dai maipadara an mensahe</string>
+    <string name="chat_load_error">Dai nakakarga nin mga mensahe</string>
+
+    <string name="new_message_title">Bagong mensahe</string>
+    <string name="new_message_phone_label">Numero nin telepono</string>
+    <string name="new_message_start">Surat</string>
+    <string name="cancel">ikansela</string>
+
+    <string name="notification_channel_messages">Mga Mensahe</string>
+    <string name="notification_channel_description">Naglalaog na SMS</string>
+
+    <string name="date_today">Ngonyan</string>
+    <string name="date_yesterday">Kasuhapon</string>
+
+    <string name="delete">Haleon</string>
+    <string name="chat_message_menu_copy">Kopyahon</string>
+    <string name="chat_message_menu_delete">Haleon</string>
+    <string name="chat_delete_message_title">Buraon an mensahe?</string>
+    <string name="chat_delete_message_text">Permanenteng paparaon an mensahe.</string>
+    <string name="chat_delete_failed">Dai napara an mensahe</string>
+    <string name="chat_copied">Kinopya</string>
+    <string name="chat_retry_action">Probaran giraray an pagpadara</string>
+    <string name="chat_action_call">Apod</string>
+    <string name="chat_action_contact">Buksan an kontak</string>
+    <string name="chat_action_add_contact">Idagdag sa mga kontak</string>
+
+    <string name="conversations_menu_delete">Buraon an orolay</string>
+    <string name="conversations_delete_title">Buraon an orolay?</string>
+    <string name="conversations_delete_text">Gabos na mga mensahe na may %1$s hahaleon nin permanente.\'</string>
+    <string name="conversations_deleted">Napara an orolay</string>
+    <string name="conversations_delete_failed">Dai napara an orolay</string>
+    <string name="conversations_action_settings">Mga Setting</string>
+    <string name="conversations_menu_archive">Arkayb</string>
+    <string name="conversations_menu_unarchive">I-unarchive</string>
+    <string name="conversations_menu_block">Numero kan bloke</string>
+    <string name="conversations_block_title">Numero kan bloke?</string>
+    <string name="conversations_block_text">An mga mensahe hale sa %1$s itatago asin dae ka makakaresibe nin mga notipikasyon.\'</string>
+    <string name="conversations_block_confirm">Harang</string>
+    <string name="conversations_archived">Na-archive an orolay</string>
+    <string name="conversations_blocked">Numero na nakabara</string>
+
+    <string name="archive_title">Arkayb</string>
+    <string name="archive_empty_title">Mayo nin laog an archive</string>
+    <string name="archive_empty_subtitle">An mga orolay na saimong pig-archive maluwas digdi</string>
+    <string name="archive_load_error">Dai nakarga an archive</string>
+
+    <string name="blocked_title">Mga numerong nakabara</string>
+    <string name="blocked_empty_title">Mayo nin mga nakabara na numero</string>
+    <string name="blocked_empty_subtitle">An mga mensahe hale sa mga nakabara na numero nakatago asin dai ka pinapaisi</string>
+    <string name="blocked_unblock">I-unblock</string>
+    <string name="blocked_load_error">Dai nakarga an mga nakabara na numero</string>
+
+    <string name="settings_title">Mga Setting</string>
+    <string name="settings_section_appearance">Itsura</string>
+    <string name="settings_theme_title">Tema</string>
+    <string name="settings_theme_system">Sistema</string>
+    <string name="settings_theme_light">Liwanag</string>
+    <string name="settings_theme_dark">Madiklom</string>
+    <string name="settings_dynamic_color_title">Dinamikong mga kolor</string>
+    <string name="settings_dynamic_color_summary">Gamiton an mga kolor kan wallpaper sa Android 12 asin mas bago pa</string>
+    <string name="settings_language">Lenggwahe</string>
+    <string name="settings_language_system">Tataramon kan sistema</string>
+    <string name="language_search_empty">Mayo nin mga tataramon na nakua para sa “%1$s”</string>
+    <string name="settings_section_notifications">Mga Abiso</string>
+    <string name="settings_notifications_title">Mga paisi nin nag-aabot na mensahe</string>
+    <string name="settings_notifications_summary">Ipahiling an mga notipikasyon asin marikas na simbag para sa bagong SMS</string>
+    <string name="settings_notification_channel">Mga setting nin abiso kan sistema</string>
+    <string name="settings_notification_channel_summary">Tanog, pagyugyog asin Dai Magdisturbo</string>
+    <string name="settings_section_default_sim">Default na SIM</string>
+    <string name="settings_default_sim_system">Default kan sistema</string>
+    <string name="settings_section_widgets">Home screen</string>
+    <string name="settings_add_widget_title">Magdagdag nin widget</string>
+    <string name="settings_add_widget_summary">Mga pinakabagong orolay sa home screen</string>
+    <string name="settings_section_about">Manungod</string>
+    <string name="settings_version">Bersyon %1$s</string>
+    <string name="settings_about_privacy">An mga mensahe binabasa asin itinatago sana sa aparatong ini. An app dai nagpapadara nin ano man sa network.</string>
+
+    <string name="notification_action_reply">Simbag</string>
+    <string name="notification_action_mark_read">Markahan bilang nabasa</string>
+    <string name="notification_reply_label">Mensahe</string>
+    <string name="notification_you">Ika</string>
+
+    <string name="widget_title">Mga Mensahe</string>
+    <string name="widget_empty">Mayo pang mga mensahe</string>
+    <string name="widget_no_permission">Mayo nin access sa mga mensahe</string>
+    <string name="widget_no_permission_hint">Buksan an app asin tawan nin access</string>
+    <string name="widget_description">Mga pinakabagong orolay sa home screen</string>
+    <string name="shortcut_new_message">Bagong mensahe</string>
+    <string name="shortcut_archive">Arkayb</string>
+    <string name="shortcut_chat_long">Makipag-olay sa %1$s</string>
+</resources>

@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Pesan</string>
+
+    <string name="search_label">Manorihi</string>
+    <string name="action_clear_search">Paborsihkon pencarian</string>
+    <string name="action_close_search">Tutup ma pencarian</string>
+    <string name="action_more">Lambin bahat horja</string>
+    <string name="a11y_expanded">Iperluas</string>
+    <string name="a11y_collapsed">Runtuh</string>
+    <string name="a11y_loading_messages">Mamuat pesan</string>
+    <string name="conversations_empty_title">Lang dong ope pesan</string>
+    <string name="conversations_empty_subtitle">SMS na masuk taridah ijon</string>
+    <string name="conversations_search_empty">Lang dong jumpah bani “%1$s”</string>
+    <string name="conversations_load_error">Lang boi mamuat pesan</string>
+    <string name="conversation_unknown">Nomor na lang binotoh</string>
+    <string name="conversation_unread_a11y">Lang ibasa: %1$d</string>
+    <string name="conversation_select_prompt">Pilih sada parbualan</string>
+    <string name="retry">Coba use</string>
+
+    <string name="permission_rationale">Laho mambasa pakon mangirim pesan, bere ma akses hubani SMS, kontak, telepon pakon pemberitahuan</string>
+    <string name="permission_allow">Paturut</string>
+    <string name="permission_open_settings">Buka pengaturan</string>
+
+    <string name="default_sms_banner_title">Lang aplikasi SMS na somal</string>
+    <string name="default_sms_banner_action">Atur songon bawaan</string>
+
+    <string name="chat_back">Pudi</string>
+    <string name="chat_empty">Lang dong ope pesan</string>
+    <string name="chat_new_hint">Suratkon ma pesan na parlobei</string>
+    <string name="chat_input_placeholder">Tonah</string>
+    <string name="chat_send">Mangirimhon</string>
+    <string name="chat_mms_placeholder">Pesan media (MMS)</string>
+    <string name="chat_status_sending">Mangirim</string>
+    <string name="chat_status_sent">Mangirim</string>
+    <string name="chat_status_delivered">Ipadas</string>
+    <string name="chat_status_not_delivered">Lang itongos</string>
+    <string name="chat_status_failed">Lang itongos</string>
+    <string name="chat_sim_choose_title">Kirim hun</string>
+    <string name="chat_sim_default">SIM bawaan</string>
+    <string name="chat_sim_default_with">SIM bawaan (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Bahen ma Pesan gabe aplikasi SMS bawaan laho mangirim</string>
+    <string name="chat_send_failed_permission">Palopas akses SMS laho mangirim pesan</string>
+    <string name="chat_send_failed_generic">Lang boi mangirim pesan ai</string>
+    <string name="chat_load_error">Lang boi mamuat pesan</string>
+
+    <string name="new_message_title">Pesan na baru</string>
+    <string name="new_message_phone_label">Nomor telepon</string>
+    <string name="new_message_start">Manurat</string>
+    <string name="cancel">Lang saud</string>
+
+    <string name="notification_channel_messages">Pesan</string>
+    <string name="notification_channel_description">SMS na masuk</string>
+
+    <string name="date_today">Sadarion</string>
+    <string name="date_yesterday">Nantuari</string>
+
+    <string name="delete">Ihapus</string>
+    <string name="chat_message_menu_copy">Salin</string>
+    <string name="chat_message_menu_delete">Ihapus</string>
+    <string name="chat_delete_message_title">Manghapus pesan?</string>
+    <string name="chat_delete_message_text">Pesan ai ihapus do sadokah ni dokahni.</string>
+    <string name="chat_delete_failed">Lang boi ihapus pesan ai</string>
+    <string name="chat_copied">Isalin</string>
+    <string name="chat_retry_action">Coba use mangirim</string>
+    <string name="chat_action_call">Mandilo</string>
+    <string name="chat_action_contact">Buka kontak</string>
+    <string name="chat_action_add_contact">Tambahkon hubani kontak</string>
+
+    <string name="conversations_menu_delete">Hapus parsahapan</string>
+    <string name="conversations_delete_title">Hapus parsahapan?</string>
+    <string name="conversations_delete_text">Ganup pesan na marisi %1$s maningon ihapus sadokah ni dokahni.</string>
+    <string name="conversations_deleted">Parsahapan ihapus</string>
+    <string name="conversations_delete_failed">Lang boi ihapus parsahapan ai</string>
+    <string name="conversations_action_settings">Pangaturan</string>
+    <string name="conversations_menu_archive">Berkas</string>
+    <string name="conversations_menu_unarchive">Lang arsipkon</string>
+    <string name="conversations_menu_block">Nomor blok</string>
+    <string name="conversations_block_title">Nomor blok?</string>
+    <string name="conversations_block_text">Pesan humbani %1$s iponopkon janah lang dapot nasiam pemberitahuan.</string>
+    <string name="conversations_block_confirm">Hangalan</string>
+    <string name="conversations_archived">Parsahapan iarsipkon</string>
+    <string name="conversations_blocked">Nomor na iblokir</string>
+
+    <string name="archive_title">Berkas</string>
+    <string name="archive_empty_title">Arsip kosong</string>
+    <string name="archive_empty_subtitle">Parsahapan na iarsipkon nasiam taridah ijon</string>
+    <string name="archive_load_error">Lang boi i muat arsip ai</string>
+
+    <string name="blocked_title">Nomor na iblokir</string>
+    <string name="blocked_empty_title">Lang dong nomor na iblokir</string>
+    <string name="blocked_empty_subtitle">Pesan humbani nomor na iblokir iponopkon janah lang pabotohkon bamu</string>
+    <string name="blocked_unblock">Buka blokir</string>
+    <string name="blocked_load_error">Lang boi mamuat nomor na dob iblokir</string>
+
+    <string name="settings_title">Pangaturan</string>
+    <string name="settings_section_appearance">Rupa</string>
+    <string name="settings_theme_title">Tema</string>
+    <string name="settings_theme_system">Sistem</string>
+    <string name="settings_theme_light">Siang</string>
+    <string name="settings_theme_dark">Golap</string>
+    <string name="settings_dynamic_color_title">Warna na dinamis</string>
+    <string name="settings_dynamic_color_summary">Manggunahon warna wallpaper bani Android 12 pakon na baru</string>
+    <string name="settings_language">Bahasa</string>
+    <string name="settings_language_system">Bahasa sistem</string>
+    <string name="language_search_empty">Lang dong bahasa na jumpah bani “%1$s”</string>
+    <string name="settings_section_notifications">Pemberitahuan</string>
+    <string name="settings_notifications_title">Pemberitahuan pesan na masuk</string>
+    <string name="settings_notifications_summary">Patuduhkon pemberitahuan pakon balos na podas bani SMS na baru</string>
+    <string name="settings_notification_channel">Pengaturan pemberitahuan sistem</string>
+    <string name="settings_notification_channel_summary">Sorani, getaran pakon Ulang Ganggu</string>
+    <string name="settings_section_default_sim">SIM bawaan</string>
+    <string name="settings_default_sim_system">Sistem bawaan</string>
+    <string name="settings_section_widgets">Layar utama</string>
+    <string name="settings_add_widget_title">Tambahkon widget</string>
+    <string name="settings_add_widget_summary">Parsahapan baru-baru on i layar utama</string>
+    <string name="settings_section_about">Soal</string>
+    <string name="settings_version">Versi %1$s</string>
+    <string name="settings_about_privacy">Pesan ibasa pakon isimpan pitah bani perangkat on. Aplikasi ai lang mangirim aha pe hu jaringan.</string>
+
+    <string name="notification_action_reply">Marbalos</string>
+    <string name="notification_action_mark_read">Tandai songon na dob ibasa</string>
+    <string name="notification_reply_label">Tonah</string>
+    <string name="notification_you">Ho</string>
+
+    <string name="widget_title">Pesan</string>
+    <string name="widget_empty">Lang dong ope pesan</string>
+    <string name="widget_no_permission">Lang dong akses hubani pesan</string>
+    <string name="widget_no_permission_hint">Buka ma aplikasi ai anjaha palopas ma masuk</string>
+    <string name="widget_description">Parsahapan baru-baru on i layar utama</string>
+    <string name="shortcut_new_message">Pesan na baru</string>
+    <string name="shortcut_archive">Berkas</string>
+    <string name="shortcut_chat_long">Marbuali pakon %1$s</string>
+</resources>

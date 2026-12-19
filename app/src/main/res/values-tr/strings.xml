@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Mesajlar</string>
+
+    <string name="search_label">Aramak</string>
+    <string name="action_clear_search">Aramayı temizle</string>
+    <string name="action_close_search">Aramayı kapat</string>
+    <string name="action_more">Daha fazla işlem</string>
+    <string name="a11y_expanded">Genişletilmiş</string>
+    <string name="a11y_collapsed">Daraltılmış</string>
+    <string name="a11y_loading_messages">Mesajlar yükleniyor</string>
+    <string name="conversations_empty_title">Henüz mesaj yok</string>
+    <string name="conversations_empty_subtitle">Gelen SMS burada görünecek</string>
+    <string name="conversations_search_empty">“%1$s” için hiçbir şey bulunamadı</string>
+    <string name="conversations_load_error">Mesajlar yüklenemedi</string>
+    <string name="conversation_unknown">Bilinmeyen numara</string>
+    <string name="conversation_unread_a11y">Okunmamış: %1$d</string>
+    <string name="conversation_select_prompt">Bir görüşme seçin</string>
+    <string name="retry">Yeniden dene</string>
+
+    <string name="permission_rationale">Mesaj okumak ve göndermek için SMS\'e, kişilere, telefona ve bildirimlere erişime izin verin</string>
+    <string name="permission_allow">İzin vermek</string>
+    <string name="permission_open_settings">Ayarları aç</string>
+
+    <string name="default_sms_banner_title">Varsayılan SMS uygulaması değil</string>
+    <string name="default_sms_banner_action">Varsayılan olarak ayarla</string>
+
+    <string name="chat_back">Geri</string>
+    <string name="chat_empty">Henüz mesaj yok</string>
+    <string name="chat_new_hint">İlk mesajı yaz</string>
+    <string name="chat_input_placeholder">Mesaj</string>
+    <string name="chat_send">Göndermek</string>
+    <string name="chat_mms_placeholder">Medya mesajı (MMS)</string>
+    <string name="chat_status_sending">Gönderiliyor</string>
+    <string name="chat_status_sent">Gönderilmiş</string>
+    <string name="chat_status_delivered">Teslim edilmiş</string>
+    <string name="chat_status_not_delivered">Teslim edilmedi</string>
+    <string name="chat_status_failed">Gönderilmedi</string>
+    <string name="chat_sim_choose_title">Gönderen:</string>
+    <string name="chat_sim_default">Varsayılan SIM</string>
+    <string name="chat_sim_default_with">Varsayılan SIM (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Mesajlar\'ı gönderilecek varsayılan SMS uygulaması yapın</string>
+    <string name="chat_send_failed_permission">Mesaj göndermek için SMS erişimine izin ver</string>
+    <string name="chat_send_failed_generic">Mesaj gönderilemedi</string>
+    <string name="chat_load_error">Mesajlar yüklenemedi</string>
+
+    <string name="new_message_title">Yeni mesaj</string>
+    <string name="new_message_phone_label">Telefon numarası</string>
+    <string name="new_message_start">Yazmak</string>
+    <string name="cancel">İptal etmek</string>
+
+    <string name="notification_channel_messages">Mesajlar</string>
+    <string name="notification_channel_description">Gelen SMS</string>
+
+    <string name="date_today">Bugün</string>
+    <string name="date_yesterday">Dün</string>
+
+    <string name="delete">Silmek</string>
+    <string name="chat_message_menu_copy">Kopyala</string>
+    <string name="chat_message_menu_delete">Silmek</string>
+    <string name="chat_delete_message_title">Mesaj silinsin mi?</string>
+    <string name="chat_delete_message_text">Mesaj kalıcı olarak silinecek.</string>
+    <string name="chat_delete_failed">Mesaj silinemedi</string>
+    <string name="chat_copied">Kopyalandı</string>
+    <string name="chat_retry_action">Göndermeyi yeniden dene</string>
+    <string name="chat_action_call">Arama</string>
+    <string name="chat_action_contact">Kişiyi aç</string>
+    <string name="chat_action_add_contact">Kişilere ekle</string>
+
+    <string name="conversations_menu_delete">Görüşmeyi sil</string>
+    <string name="conversations_delete_title">Görüşme silinsin mi?</string>
+    <string name="conversations_delete_text">%1$s içeren tüm mesajlar kalıcı olarak silinecek.</string>
+    <string name="conversations_deleted">Görüşme silindi</string>
+    <string name="conversations_delete_failed">Görüşme silinemedi</string>
+    <string name="conversations_action_settings">Ayarlar</string>
+    <string name="conversations_menu_archive">Arşiv</string>
+    <string name="conversations_menu_unarchive">Arşivden kaldır</string>
+    <string name="conversations_menu_block">Numarayı engelle</string>
+    <string name="conversations_block_title">Numarayı engelle?</string>
+    <string name="conversations_block_text">%1$s adlı kişiden gelen mesajlar gizlenecek ve bildirim almayacaksınız.</string>
+    <string name="conversations_block_confirm">Engellemek</string>
+    <string name="conversations_archived">Görüşme arşivlendi</string>
+    <string name="conversations_blocked">Numara engellendi</string>
+
+    <string name="archive_title">Arşiv</string>
+    <string name="archive_empty_title">Arşiv boş</string>
+    <string name="archive_empty_subtitle">Arşivlediğiniz görüşmeler burada görünecek</string>
+    <string name="archive_load_error">Arşiv yüklenemedi</string>
+
+    <string name="blocked_title">Engellenen numaralar</string>
+    <string name="blocked_empty_title">Engellenen numara yok</string>
+    <string name="blocked_empty_subtitle">Engellenen numaralardan gelen mesajlar gizlenir ve size bildirilmez</string>
+    <string name="blocked_unblock">Engellemeyi kaldır</string>
+    <string name="blocked_load_error">Engellenen numaralar yüklenemedi</string>
+
+    <string name="settings_title">Ayarlar</string>
+    <string name="settings_section_appearance">Dış görünüş</string>
+    <string name="settings_theme_title">Tema</string>
+    <string name="settings_theme_system">Sistem</string>
+    <string name="settings_theme_light">Işık</string>
+    <string name="settings_theme_dark">Karanlık</string>
+    <string name="settings_dynamic_color_title">Dinamik renkler</string>
+    <string name="settings_dynamic_color_summary">Android 12 ve sonraki sürümlerde duvar kağıdı renklerini kullanın</string>
+    <string name="settings_language">Dil</string>
+    <string name="settings_language_system">Sistem dili</string>
+    <string name="language_search_empty">“%1$s” için dil bulunamadı</string>
+    <string name="settings_section_notifications">Bildirimler</string>
+    <string name="settings_notifications_title">Gelen mesaj bildirimleri</string>
+    <string name="settings_notifications_summary">Yeni SMS için bildirimleri ve hızlı yanıtı göster</string>
+    <string name="settings_notification_channel">Sistem bildirim ayarları</string>
+    <string name="settings_notification_channel_summary">Ses, titreşim ve Rahatsız Etmeyin</string>
+    <string name="settings_section_default_sim">Varsayılan SIM</string>
+    <string name="settings_default_sim_system">Sistem varsayılanı</string>
+    <string name="settings_section_widgets">Ana ekran</string>
+    <string name="settings_add_widget_title">Widget ekle</string>
+    <string name="settings_add_widget_summary">Ana ekrandaki son konuşmalar</string>
+    <string name="settings_section_about">Hakkında</string>
+    <string name="settings_version">Sürüm %1$s</string>
+    <string name="settings_about_privacy">Mesajlar yalnızca bu cihazda okunur ve saklanır. Uygulama ağa hiçbir şey göndermiyor.</string>
+
+    <string name="notification_action_reply">Cevap vermek</string>
+    <string name="notification_action_mark_read">Okundu olarak işaretle</string>
+    <string name="notification_reply_label">Mesaj</string>
+    <string name="notification_you">Sen</string>
+
+    <string name="widget_title">Mesajlar</string>
+    <string name="widget_empty">Henüz mesaj yok</string>
+    <string name="widget_no_permission">Mesajlara erişim yok</string>
+    <string name="widget_no_permission_hint">Uygulamayı açın ve erişime izin verin</string>
+    <string name="widget_description">Ana ekrandaki son konuşmalar</string>
+    <string name="shortcut_new_message">Yeni mesaj</string>
+    <string name="shortcut_archive">Arşiv</string>
+    <string name="shortcut_chat_long">%1$s ile sohbet et</string>
+</resources>

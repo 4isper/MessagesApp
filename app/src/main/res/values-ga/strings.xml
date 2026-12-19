@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Teachtaireachtaí</string>
+
+    <string name="search_label">Cuardach</string>
+    <string name="action_clear_search">Glan cuardach</string>
+    <string name="action_close_search">Dún an cuardach</string>
+    <string name="action_more">Tuilleadh gníomhartha</string>
+    <string name="a11y_expanded">Leathnaithe</string>
+    <string name="a11y_collapsed">Laghdaigh</string>
+    <string name="a11y_loading_messages">Teachtaireachtaí á lódáil</string>
+    <string name="conversations_empty_title">Níl aon teachtaireachtaí fós</string>
+    <string name="conversations_empty_subtitle">Beidh SMS ag teacht isteach le feiceáil anseo</string>
+    <string name="conversations_search_empty">Níor aimsíodh aon rud le haghaidh \"%1$s\"</string>
+    <string name="conversations_load_error">Níorbh fhéidir teachtaireachtaí a lódáil</string>
+    <string name="conversation_unknown">Uimhir anaithnid</string>
+    <string name="conversation_unread_a11y">Gan léamh: %1$d</string>
+    <string name="conversation_select_prompt">Roghnaigh comhrá</string>
+    <string name="retry">Bain triail eile as</string>
+
+    <string name="permission_rationale">Chun teachtaireachtaí a léamh agus a sheoladh, ceadaigh rochtain ar SMS, teagmhálaithe, guthán agus fógraí</string>
+    <string name="permission_allow">Ceadaigh</string>
+    <string name="permission_open_settings">Oscail socruithe</string>
+
+    <string name="default_sms_banner_title">Ní hé an aip réamhshocraithe SMS</string>
+    <string name="default_sms_banner_action">Socraigh mar réamhshocrú</string>
+
+    <string name="chat_back">Ar ais</string>
+    <string name="chat_empty">Níl aon teachtaireachtaí fós</string>
+    <string name="chat_new_hint">Scríobh an chéad teachtaireacht</string>
+    <string name="chat_input_placeholder">Teachtaireacht</string>
+    <string name="chat_send">Seol</string>
+    <string name="chat_mms_placeholder">Teachtaireacht meán (MMS)</string>
+    <string name="chat_status_sending">Ag seoladh</string>
+    <string name="chat_status_sent">Seolta</string>
+    <string name="chat_status_delivered">Seachadadh</string>
+    <string name="chat_status_not_delivered">Gan seachadadh</string>
+    <string name="chat_status_failed">Gan sheoladh</string>
+    <string name="chat_sim_choose_title">Seol ó</string>
+    <string name="chat_sim_default">SIM réamhshocraithe</string>
+    <string name="chat_sim_default_with">SIM réamhshocraithe (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Déan Teachtaireachtaí an aip réamhshocraithe SMS le seoladh</string>
+    <string name="chat_send_failed_permission">Ceadaigh rochtain SMS chun teachtaireachtaí a sheoladh</string>
+    <string name="chat_send_failed_generic">Níorbh fhéidir an teachtaireacht a sheoladh</string>
+    <string name="chat_load_error">Níorbh fhéidir teachtaireachtaí a lódáil</string>
+
+    <string name="new_message_title">Teachtaireacht nua</string>
+    <string name="new_message_phone_label">Uimhir theileafóin</string>
+    <string name="new_message_start">Scríobh</string>
+    <string name="cancel">Cealaigh</string>
+
+    <string name="notification_channel_messages">Teachtaireachtaí</string>
+    <string name="notification_channel_description">SMS ag teacht isteach</string>
+
+    <string name="date_today">Inniu</string>
+    <string name="date_yesterday">Inné</string>
+
+    <string name="delete">Scrios</string>
+    <string name="chat_message_menu_copy">Cóip</string>
+    <string name="chat_message_menu_delete">Scrios</string>
+    <string name="chat_delete_message_title">An bhfuil fonn ort an teachtaireacht a scriosadh?</string>
+    <string name="chat_delete_message_text">Scriosfar an teachtaireacht go buan.</string>
+    <string name="chat_delete_failed">Níorbh fhéidir an teachtaireacht a scriosadh</string>
+    <string name="chat_copied">Cóipeáladh</string>
+    <string name="chat_retry_action">Bain triail eile as a sheoladh</string>
+    <string name="chat_action_call">Glaoigh</string>
+    <string name="chat_action_contact">Oscail teagmháil</string>
+    <string name="chat_action_add_contact">Cuir le teagmhálaithe</string>
+
+    <string name="conversations_menu_delete">Scrios an comhrá</string>
+    <string name="conversations_delete_title">An bhfuil fonn ort an comhrá a scriosadh?</string>
+    <string name="conversations_delete_text">Scriosfar gach teachtaireacht le %1$s go buan.</string>
+    <string name="conversations_deleted">Scriosadh an comhrá</string>
+    <string name="conversations_delete_failed">Níorbh fhéidir an comhrá a scriosadh</string>
+    <string name="conversations_action_settings">Socruithe</string>
+    <string name="conversations_menu_archive">Cartlann</string>
+    <string name="conversations_menu_unarchive">Unarchive</string>
+    <string name="conversations_menu_block">Uimhir bhloc</string>
+    <string name="conversations_block_title">Cuir bac ar uimhir?</string>
+    <string name="conversations_block_text">Beidh teachtaireachtaí ó %1$s i bhfolach agus ní bhfaighidh tú fógraí.</string>
+    <string name="conversations_block_confirm">Bloc</string>
+    <string name="conversations_archived">Comhrá curtha i gcartlann</string>
+    <string name="conversations_blocked">Uimhir blocáilte</string>
+
+    <string name="archive_title">Cartlann</string>
+    <string name="archive_empty_title">Tá an chartlann folamh</string>
+    <string name="archive_empty_subtitle">Beidh comhráite a chuireann tú i gcartlann le feiceáil anseo</string>
+    <string name="archive_load_error">Níorbh fhéidir an chartlann a lódáil</string>
+
+    <string name="blocked_title">Uimhreacha bactha</string>
+    <string name="blocked_empty_title">Níl aon uimhreacha bactha</string>
+    <string name="blocked_empty_subtitle">Tá teachtaireachtaí ó uimhreacha bactha i bhfolach agus ní thugann siad fógra duit</string>
+    <string name="blocked_unblock">Bain an bac de</string>
+    <string name="blocked_load_error">Níorbh fhéidir uimhreacha bactha a lódáil</string>
+
+    <string name="settings_title">Socruithe</string>
+    <string name="settings_section_appearance">Dealramh</string>
+    <string name="settings_theme_title">Téama</string>
+    <string name="settings_theme_system">Córas</string>
+    <string name="settings_theme_light">Solas</string>
+    <string name="settings_theme_dark">Dorcha</string>
+    <string name="settings_dynamic_color_title">Dathanna dinimiciúla</string>
+    <string name="settings_dynamic_color_summary">Bain úsáid as dathanna an pháipéir balla ar Android 12 agus níos nuaí</string>
+    <string name="settings_language">Teanga</string>
+    <string name="settings_language_system">Teanga chórais</string>
+    <string name="language_search_empty">Níor aimsíodh aon teanga le haghaidh “%1$s”</string>
+    <string name="settings_section_notifications">Fógraí</string>
+    <string name="settings_notifications_title">Fógraí teachtaireachta ag teacht isteach</string>
+    <string name="settings_notifications_summary">Taispeáin fógraí agus freagra tapa do SMS nua</string>
+    <string name="settings_notification_channel">Socruithe fógra córais</string>
+    <string name="settings_notification_channel_summary">Fuaim, creathadh agus Ná Cuir Isteach</string>
+    <string name="settings_section_default_sim">SIM réamhshocraithe</string>
+    <string name="settings_default_sim_system">Réamhshocrú córais</string>
+    <string name="settings_section_widgets">Scáileán baile</string>
+    <string name="settings_add_widget_title">Cuir giuirléid leis</string>
+    <string name="settings_add_widget_summary">Comhráite le déanaí ar an scáileán baile</string>
+    <string name="settings_section_about">Maidir</string>
+    <string name="settings_version">Leagan %1$s</string>
+    <string name="settings_about_privacy">Léitear agus stóráiltear teachtaireachtaí ar an ngléas seo amháin. Ní sheolann an app aon rud chuig an líonra.</string>
+
+    <string name="notification_action_reply">Freagra</string>
+    <string name="notification_action_mark_read">Marcáil mar léite</string>
+    <string name="notification_reply_label">Teachtaireacht</string>
+    <string name="notification_you">tu</string>
+
+    <string name="widget_title">Teachtaireachtaí</string>
+    <string name="widget_empty">Níl aon teachtaireachtaí fós</string>
+    <string name="widget_no_permission">Níl rochtain ar theachtaireachtaí</string>
+    <string name="widget_no_permission_hint">Oscail an app agus cead rochtana</string>
+    <string name="widget_description">Comhráite le déanaí ar an scáileán baile</string>
+    <string name="shortcut_new_message">Teachtaireacht nua</string>
+    <string name="shortcut_archive">Cartlann</string>
+    <string name="shortcut_chat_long">Déan comhrá le %1$s</string>
+</resources>

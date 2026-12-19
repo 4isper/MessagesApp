@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">செய்திகள்</string>
+
+    <string name="search_label">தேடு</string>
+    <string name="action_clear_search">தெளிவான தேடல்</string>
+    <string name="action_close_search">தேடலை மூடு</string>
+    <string name="action_more">மேலும் செயல்கள்</string>
+    <string name="a11y_expanded">விரிவாக்கப்பட்டது</string>
+    <string name="a11y_collapsed">சரிந்தது</string>
+    <string name="a11y_loading_messages">செய்திகளை ஏற்றுகிறது</string>
+    <string name="conversations_empty_title">இதுவரை செய்திகள் இல்லை</string>
+    <string name="conversations_empty_subtitle">உள்வரும் SMS இங்கே தோன்றும்</string>
+    <string name="conversations_search_empty">“%1$s”க்கு எதுவும் கிடைக்கவில்லை</string>
+    <string name="conversations_load_error">செய்திகளை ஏற்ற முடியவில்லை</string>
+    <string name="conversation_unknown">தெரியாத எண்</string>
+    <string name="conversation_unread_a11y">படிக்காதவை: %1$d</string>
+    <string name="conversation_select_prompt">உரையாடலைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="retry">மீண்டும் முயற்சிக்கவும்</string>
+
+    <string name="permission_rationale">செய்திகளைப் படிக்கவும் அனுப்பவும், SMS, தொடர்புகள், தொலைபேசி மற்றும் அறிவிப்புகளுக்கான அணுகலை அனுமதிக்கவும்</string>
+    <string name="permission_allow">அனுமதி</string>
+    <string name="permission_open_settings">அமைப்புகளைத் திறக்கவும்</string>
+
+    <string name="default_sms_banner_title">இயல்பு SMS பயன்பாடு அல்ல</string>
+    <string name="default_sms_banner_action">இயல்புநிலையாக அமைக்கவும்</string>
+
+    <string name="chat_back">மீண்டும்</string>
+    <string name="chat_empty">இதுவரை செய்திகள் இல்லை</string>
+    <string name="chat_new_hint">முதல் செய்தியை எழுதுங்கள்</string>
+    <string name="chat_input_placeholder">செய்தி</string>
+    <string name="chat_send">அனுப்பு</string>
+    <string name="chat_mms_placeholder">மீடியா செய்தி (MMS)</string>
+    <string name="chat_status_sending">அனுப்புகிறது</string>
+    <string name="chat_status_sent">அனுப்பப்பட்டது</string>
+    <string name="chat_status_delivered">வழங்கப்பட்டது</string>
+    <string name="chat_status_not_delivered">வழங்கப்படவில்லை</string>
+    <string name="chat_status_failed">அனுப்பப்படவில்லை</string>
+    <string name="chat_sim_choose_title">இருந்து அனுப்பு</string>
+    <string name="chat_sim_default">இயல்புநிலை சிம்</string>
+    <string name="chat_sim_default_with">இயல்பு சிம் (%1$s)</string>
+    <string name="chat_sim_fallback">சிம் %1$d</string>
+    <string name="chat_send_failed_not_default">செய்திகளை அனுப்புவதற்கு இயல்புநிலை SMS பயன்பாடாக மாற்றவும்</string>
+    <string name="chat_send_failed_permission">செய்திகளை அனுப்ப SMS அணுகலை அனுமதிக்கவும்</string>
+    <string name="chat_send_failed_generic">செய்தியை அனுப்ப முடியவில்லை</string>
+    <string name="chat_load_error">செய்திகளை ஏற்ற முடியவில்லை</string>
+
+    <string name="new_message_title">புதிய செய்தி</string>
+    <string name="new_message_phone_label">தொலைபேசி எண்</string>
+    <string name="new_message_start">எழுது</string>
+    <string name="cancel">ரத்து செய்</string>
+
+    <string name="notification_channel_messages">செய்திகள்</string>
+    <string name="notification_channel_description">உள்வரும் எஸ்எம்எஸ்</string>
+
+    <string name="date_today">இன்று</string>
+    <string name="date_yesterday">நேற்று</string>
+
+    <string name="delete">நீக்கு</string>
+    <string name="chat_message_menu_copy">நகலெடுக்கவும்</string>
+    <string name="chat_message_menu_delete">நீக்கு</string>
+    <string name="chat_delete_message_title">செய்தியை நீக்கவா?</string>
+    <string name="chat_delete_message_text">செய்தி நிரந்தரமாக நீக்கப்படும்.</string>
+    <string name="chat_delete_failed">செய்தியை நீக்க முடியவில்லை</string>
+    <string name="chat_copied">நகலெடுக்கப்பட்டது</string>
+    <string name="chat_retry_action">மீண்டும் அனுப்ப முயற்சிக்கவும்</string>
+    <string name="chat_action_call">அழைக்கவும்</string>
+    <string name="chat_action_contact">தொடர்பைத் திறக்கவும்</string>
+    <string name="chat_action_add_contact">தொடர்புகளில் சேர்க்கவும்</string>
+
+    <string name="conversations_menu_delete">உரையாடலை நீக்கு</string>
+    <string name="conversations_delete_title">உரையாடலை நீக்கவா?</string>
+    <string name="conversations_delete_text">%1$s உள்ள அனைத்து செய்திகளும் நிரந்தரமாக நீக்கப்படும்.</string>
+    <string name="conversations_deleted">உரையாடல் நீக்கப்பட்டது</string>
+    <string name="conversations_delete_failed">உரையாடலை நீக்க முடியவில்லை</string>
+    <string name="conversations_action_settings">அமைப்புகள்</string>
+    <string name="conversations_menu_archive">காப்பகம்</string>
+    <string name="conversations_menu_unarchive">காப்பகத்தை அகற்று</string>
+    <string name="conversations_menu_block">தொகுதி எண்</string>
+    <string name="conversations_block_title">பிளாக் எண்ணா?</string>
+    <string name="conversations_block_text">%1$s இடமிருந்து வரும் செய்திகள் மறைக்கப்படும், மேலும் நீங்கள் அறிவிப்புகளைப் பெறமாட்டீர்கள்.</string>
+    <string name="conversations_block_confirm">தடு</string>
+    <string name="conversations_archived">உரையாடல் காப்பகப்படுத்தப்பட்டது</string>
+    <string name="conversations_blocked">எண் தடுக்கப்பட்டது</string>
+
+    <string name="archive_title">காப்பகம்</string>
+    <string name="archive_empty_title">காப்பகம் காலியாக உள்ளது</string>
+    <string name="archive_empty_subtitle">நீங்கள் காப்பகப்படுத்திய உரையாடல்கள் இங்கே தோன்றும்</string>
+    <string name="archive_load_error">காப்பகத்தை ஏற்ற முடியவில்லை</string>
+
+    <string name="blocked_title">தடுக்கப்பட்ட எண்கள்</string>
+    <string name="blocked_empty_title">தடுக்கப்பட்ட எண்கள் இல்லை</string>
+    <string name="blocked_empty_subtitle">தடுக்கப்பட்ட எண்களில் இருந்து வரும் செய்திகள் மறைக்கப்பட்டு, உங்களுக்குத் தெரிவிக்க வேண்டாம்</string>
+    <string name="blocked_unblock">தடைநீக்கு</string>
+    <string name="blocked_load_error">தடுக்கப்பட்ட எண்களை ஏற்ற முடியவில்லை</string>
+
+    <string name="settings_title">அமைப்புகள்</string>
+    <string name="settings_section_appearance">தோற்றம்</string>
+    <string name="settings_theme_title">தீம்</string>
+    <string name="settings_theme_system">அமைப்பு</string>
+    <string name="settings_theme_light">ஒளி</string>
+    <string name="settings_theme_dark">இருள்</string>
+    <string name="settings_dynamic_color_title">டைனமிக் நிறங்கள்</string>
+    <string name="settings_dynamic_color_summary">Android 12 மற்றும் புதியவற்றில் வால்பேப்பர் வண்ணங்களைப் பயன்படுத்தவும்</string>
+    <string name="settings_language">மொழி</string>
+    <string name="settings_language_system">கணினி மொழி</string>
+    <string name="language_search_empty">“%1$s”க்கு மொழிகள் எதுவும் இல்லை</string>
+    <string name="settings_section_notifications">அறிவிப்புகள்</string>
+    <string name="settings_notifications_title">உள்வரும் செய்தி அறிவிப்புகள்</string>
+    <string name="settings_notifications_summary">புதிய SMS க்கு அறிவிப்புகள் மற்றும் விரைவான பதிலைக் காட்டு</string>
+    <string name="settings_notification_channel">கணினி அறிவிப்பு அமைப்புகள்</string>
+    <string name="settings_notification_channel_summary">ஒலி, அதிர்வு மற்றும் தொந்தரவு செய்யாதே</string>
+    <string name="settings_section_default_sim">இயல்புநிலை சிம்</string>
+    <string name="settings_default_sim_system">கணினி இயல்புநிலை</string>
+    <string name="settings_section_widgets">முகப்புத் திரை</string>
+    <string name="settings_add_widget_title">விட்ஜெட்டைச் சேர்க்கவும்</string>
+    <string name="settings_add_widget_summary">முகப்புத் திரையில் சமீபத்திய உரையாடல்கள்</string>
+    <string name="settings_section_about">பற்றி</string>
+    <string name="settings_version">பதிப்பு %1$s</string>
+    <string name="settings_about_privacy">இந்தச் சாதனத்தில் மட்டுமே செய்திகள் படிக்கப்பட்டு சேமிக்கப்படும். பயன்பாடு நெட்வொர்க்கிற்கு எதையும் அனுப்பாது.</string>
+
+    <string name="notification_action_reply">பதில்</string>
+    <string name="notification_action_mark_read">படித்ததாகக் குறி</string>
+    <string name="notification_reply_label">செய்தி</string>
+    <string name="notification_you">நீங்கள்</string>
+
+    <string name="widget_title">செய்திகள்</string>
+    <string name="widget_empty">இதுவரை செய்திகள் இல்லை</string>
+    <string name="widget_no_permission">செய்திகளுக்கான அணுகல் இல்லை</string>
+    <string name="widget_no_permission_hint">பயன்பாட்டைத் திறந்து அணுகலை அனுமதிக்கவும்</string>
+    <string name="widget_description">முகப்புத் திரையில் சமீபத்திய உரையாடல்கள்</string>
+    <string name="shortcut_new_message">புதிய செய்தி</string>
+    <string name="shortcut_archive">காப்பகம்</string>
+    <string name="shortcut_chat_long">%1$s உடன் அரட்டையடிக்கவும்</string>
+</resources>

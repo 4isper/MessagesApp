@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Ruacni̱</string>
+
+    <string name="search_label">Go̱̱r kä duɔ̱r</string>
+    <string name="action_clear_search">Gör mi̱ jɔc</string>
+    <string name="action_close_search">Gɔri jɛ piny</string>
+    <string name="action_more">Lät ti̱ ŋuan</string>
+    <string name="a11y_expanded">Cua rep</string>
+    <string name="a11y_collapsed">Cɛ pɛ̈ɛ̈n</string>
+    <string name="a11y_loading_messages">Käp ruaacni̱</string>
+    <string name="conversations_empty_title">/Thiɛlɛ ruaacni̱ ti̱ ŋot</string>
+    <string name="conversations_empty_subtitle">SMS in bëë raar bɛ cu jɔɔc ɛn wa̱nɛ</string>
+    <string name="conversations_search_empty">/Thiɛlɛ mi̱ ca jiek kɛ kui̱ “%1$s”</string>
+    <string name="conversations_load_error">/Ka̱n ruaacni̱ luäŋ kɛ loc</string>
+    <string name="conversation_unknown">Nämbär mi̱ kueckɛ</string>
+    <string name="conversation_unread_a11y">/Ka̱n kuɛn: %1$d</string>
+    <string name="conversation_select_prompt">Kuɛn ruac mi bi ruac kɛ naath</string>
+    <string name="retry">Ɣɔ̱nɛ nyɔk</string>
+
+    <string name="permission_rationale">Kɛ ɣöö bi ruac kuɛn kä jäkni jɛ, nhɔk ni ɣöö biɛ jek kä SMS, ruacni, phone kɛnɛ lär</string>
+    <string name="permission_allow">Nho̱̱k tuɔ̱k</string>
+    <string name="permission_open_settings">Kä lɛp thɛttiŋni̱</string>
+
+    <string name="default_sms_banner_title">/Ciɛ app SMS in caa la̱th thi̱n</string>
+    <string name="default_sms_banner_action">Set cie di̱puɔlt</string>
+
+    <string name="chat_back">Jɔk</string>
+    <string name="chat_empty">/Thiɛlɛ ruaacni̱ ti̱ ŋot</string>
+    <string name="chat_new_hint">Gɔ̱r ruac in nhiam .</string>
+    <string name="chat_input_placeholder">Rua̱c</string>
+    <string name="chat_send">Ja̱k</string>
+    <string name="chat_mms_placeholder">Ruac midia (MMS)</string>
+    <string name="chat_status_sending">Jäk kä</string>
+    <string name="chat_status_sent">Ja̱k</string>
+    <string name="chat_status_delivered">Tho̱̱p</string>
+    <string name="chat_status_not_delivered">/Ka̱n jɛ nööŋ</string>
+    <string name="chat_status_failed">/Ka̱n jɛ ja̱k</string>
+    <string name="chat_sim_choose_title">Jäk kä</string>
+    <string name="chat_sim_default">Depuɔlt SIM</string>
+    <string name="chat_sim_default_with">Default SIM (%1$s)</string>
+    <string name="chat_sim_fallback">Thi̱m %1$d</string>
+    <string name="chat_send_failed_not_default">La̱tdɛ Messages ɛ la app SMS min la jäkni̱ jɛ</string>
+    <string name="chat_send_failed_permission">Nhɔkɛ SMS kɛ ja̱k ruaacni̱</string>
+    <string name="chat_send_failed_generic">/Ka̱n ruac ɛmɔ luäŋ kɛ ja̱k</string>
+    <string name="chat_load_error">/Ka̱n ruaacni̱ luäŋ kɛ loc</string>
+
+    <string name="new_message_title">Ruac mi̱ pay ben</string>
+    <string name="new_message_phone_label">Nämbär tɛlɛpoonä</string>
+    <string name="new_message_start">Gɔr</string>
+    <string name="cancel">wuɔ̱c</string>
+
+    <string name="notification_channel_messages">Ruacni̱</string>
+    <string name="notification_channel_description">SMS tin bëë</string>
+
+    <string name="date_today">Ɛnwa̱lɛ</string>
+    <string name="date_yesterday">Pan</string>
+
+    <string name="delete">Cuɔ̱m</string>
+    <string name="chat_message_menu_copy">Kɔpi̱</string>
+    <string name="chat_message_menu_delete">Cuɔ̱m</string>
+    <string name="chat_delete_message_title">Delete ruac?</string>
+    <string name="chat_delete_message_text">Kä ruac ɛmɔ ba cu woc ni ciaŋ.</string>
+    <string name="chat_delete_failed">/Ka̱n ruac ɛmɔ luäŋ kɛ wuc</string>
+    <string name="chat_copied">Kɔpi̱</string>
+    <string name="chat_retry_action">Ɣɔ̱nɛ nyɔk kɛ jäkni</string>
+    <string name="chat_action_call">Cɔ̱l</string>
+    <string name="chat_action_contact">Käp kɔntak</string>
+    <string name="chat_action_add_contact">Matdɛ kä kɔntakni̱</string>
+
+    <string name="conversations_menu_delete">Delete ruac</string>
+    <string name="conversations_delete_title">Delete ruac?</string>
+    <string name="conversations_delete_text">Ruacni̱ diaal tin tekɛ %1$s ba kɛ woc ni̱ ciaaŋ.</string>
+    <string name="conversations_deleted">Ruac ca woc</string>
+    <string name="conversations_delete_failed">/Ka̱n ruac ɛmɔ luäŋ kɛ wuɔ̱c</string>
+    <string name="conversations_action_settings">Thɛttiŋni̱</string>
+    <string name="conversations_menu_archive">Ti ca tɔw</string>
+    <string name="conversations_menu_unarchive">Una̱rkaaib</string>
+    <string name="conversations_menu_block">Bɔlɔk nämbär</string>
+    <string name="conversations_block_title">Bɔlɔk nämbär?</string>
+    <string name="conversations_block_text">Ruacni̱ tin bä kä %1$s ba kɛ tɛ̱̈ɛ̱̈ kä /ci̱ ji̱ bi̱ lɛ la̱r lär.</string>
+    <string name="conversations_block_confirm">Gäk raar</string>
+    <string name="conversations_archived">Ruac ca tɔ̱w</string>
+    <string name="conversations_blocked">Nämbär mi̱ ca gaŋ</string>
+
+    <string name="archive_title">Ti ca tɔw</string>
+    <string name="archive_empty_title">Arkaaib ɛ mi̱ baŋ</string>
+    <string name="archive_empty_subtitle">Ruacni̱ tin ci̱ tɔ̱w bi̱ kɛ jɔɔc ɛn wa̱nɛ</string>
+    <string name="archive_load_error">/Cɛ rɔ luäŋ kɛ kuën kä arkaaib</string>
+
+    <string name="blocked_title">Nämbäri̱ tin ca gaŋ</string>
+    <string name="blocked_empty_title">/Thiɛlɛ nämbäri̱ ti̱ ca pën wä</string>
+    <string name="blocked_empty_subtitle">Ruacni̱ tin bä kä nämbäri̱ tin ca pën wä ca kɛ tɛ̱̈ɛ̱̈ kä /ca ji̱ la̱r lär</string>
+    <string name="blocked_unblock">Kämdɛ raar</string>
+    <string name="blocked_load_error">/Ka̱n nämbäri̱ tin ca gaŋ luäŋ kɛ kuën</string>
+
+    <string name="settings_title">Thɛttiŋni̱</string>
+    <string name="settings_section_appearance">Jɔa̱c</string>
+    <string name="settings_theme_title">Min rua̱c naath kɛ kui̱dɛ</string>
+    <string name="settings_theme_system">Min lät kɛ naath</string>
+    <string name="settings_theme_light">Bua̱y</string>
+    <string name="settings_theme_dark">Cuɔ̱l</string>
+    <string name="settings_dynamic_color_title">Dai̱namik biɛɛli̱</string>
+    <string name="settings_dynamic_color_summary">La̱tdɛ kɛɛ biɛɛl tin caa la̱th kä Android 12 kɛnɛ tin pay ben</string>
+    <string name="settings_language">Tho̱k in rua̱c kɛ naath</string>
+    <string name="settings_language_system">Thi̱thtɛm thuɔk</string>
+    <string name="language_search_empty">/Thiɛlɛ thuk ti̱ ca jiek kɛ kui̱ “%1$s”</string>
+    <string name="settings_section_notifications">Nöti̱pi̱këcini̱</string>
+    <string name="settings_notifications_title">Ruac in bëë rɛydɛ</string>
+    <string name="settings_notifications_summary">Nyuɔ̱thni läri kɛnɛ luɔ̱c SMS mi pay tuɔk kɛ pɛ̈th</string>
+    <string name="settings_notification_channel">Thi̱thtɛm nöti̱pi̱këcin thɛttiŋni̱</string>
+    <string name="settings_notification_channel_summary">Jɔw, pɛ̈th kɛnɛ /Cu jɛ ya̱r</string>
+    <string name="settings_section_default_sim">Depuɔlt SIM</string>
+    <string name="settings_default_sim_system">Thi̱thtɛm depuɔlt</string>
+    <string name="settings_section_widgets">Ɣo̱m i̱thkri̱i̱n</string>
+    <string name="settings_add_widget_title">Matdɛ widget</string>
+    <string name="settings_add_widget_summary">Ruacni̱ tin pay tuɔɔk kä i̱thkri̱i̱n in tä nhiam</string>
+    <string name="settings_section_about">Kɛ kui̱ kä</string>
+    <string name="settings_version">Version %1$s</string>
+    <string name="settings_about_privacy">Ruacni̱ la kuɛnkɛ kä la tɔ̱a̱wkɛ rɛy kuakni̱ ti̱ti̱ kärɔ̱. Kä app /cɛ duɔ̱ɔ̱r jäk kä netwɔk.</string>
+
+    <string name="notification_action_reply">Loc</string>
+    <string name="notification_action_mark_read">Mark ce̱tkɛ min ca kuɛn</string>
+    <string name="notification_reply_label">Rua̱c</string>
+    <string name="notification_you">Jin</string>
+
+    <string name="widget_title">Ruacni̱</string>
+    <string name="widget_empty">/Thiɛlɛ ruaacni̱ ti̱ ŋot</string>
+    <string name="widget_no_permission">/Thiɛlɛ gua̱a̱th mi̱ de̱e̱ naath ruac thi̱n</string>
+    <string name="widget_no_permission_hint">Käp app kä jakɛ kä wä</string>
+    <string name="widget_description">Ruacni̱ tin pay tuɔɔk kä i̱thkri̱i̱n in tä nhiam</string>
+    <string name="shortcut_new_message">Ruac mi̱ pay ben</string>
+    <string name="shortcut_archive">Ti ca tɔw</string>
+    <string name="shortcut_chat_long">Ruac kɛ %1$s</string>
+</resources>

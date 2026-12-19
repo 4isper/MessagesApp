@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Mesaje</string>
+
+    <string name="search_label">Căutare</string>
+    <string name="action_clear_search">Ștergeți căutarea</string>
+    <string name="action_close_search">Închide căutarea</string>
+    <string name="action_more">Mai multe acțiuni</string>
+    <string name="a11y_expanded">Extins</string>
+    <string name="a11y_collapsed">S-a prăbușit</string>
+    <string name="a11y_loading_messages">Se încarcă mesajele</string>
+    <string name="conversations_empty_title">Încă nu există mesaje</string>
+    <string name="conversations_empty_subtitle">SMS-urile primite vor apărea aici</string>
+    <string name="conversations_search_empty">Nu s-a găsit nimic pentru „%1$s”</string>
+    <string name="conversations_load_error">Nu s-au putut încărca mesajele</string>
+    <string name="conversation_unknown">Număr necunoscut</string>
+    <string name="conversation_unread_a11y">Necitit: %1$d</string>
+    <string name="conversation_select_prompt">Selectați o conversație</string>
+    <string name="retry">Reîncercați</string>
+
+    <string name="permission_rationale">Pentru a citi și a trimite mesaje, permiteți accesul la SMS-uri, contacte, telefon și notificări</string>
+    <string name="permission_allow">Permite</string>
+    <string name="permission_open_settings">Deschideți setările</string>
+
+    <string name="default_sms_banner_title">Nu este aplicația implicită de SMS</string>
+    <string name="default_sms_banner_action">Setați ca implicit</string>
+
+    <string name="chat_back">Spate</string>
+    <string name="chat_empty">Încă nu există mesaje</string>
+    <string name="chat_new_hint">Scrie primul mesaj</string>
+    <string name="chat_input_placeholder">Mesaj</string>
+    <string name="chat_send">Trimite</string>
+    <string name="chat_mms_placeholder">Mesaj media (MMS)</string>
+    <string name="chat_status_sending">Trimiterea</string>
+    <string name="chat_status_sent">Trimis</string>
+    <string name="chat_status_delivered">Livrat</string>
+    <string name="chat_status_not_delivered">Nu este livrat</string>
+    <string name="chat_status_failed">Nu trimis</string>
+    <string name="chat_sim_choose_title">Trimite de la</string>
+    <string name="chat_sim_default">SIM implicit</string>
+    <string name="chat_sim_default_with">SIM implicit (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Faceți din Messages aplicația prestabilită de SMS de trimis</string>
+    <string name="chat_send_failed_permission">Permite accesul prin SMS pentru a trimite mesaje</string>
+    <string name="chat_send_failed_generic">Nu s-a putut trimite mesajul</string>
+    <string name="chat_load_error">Nu s-au putut încărca mesajele</string>
+
+    <string name="new_message_title">Mesaj nou</string>
+    <string name="new_message_phone_label">Număr de telefon</string>
+    <string name="new_message_start">Scrie</string>
+    <string name="cancel">Anula</string>
+
+    <string name="notification_channel_messages">Mesaje</string>
+    <string name="notification_channel_description">SMS primit</string>
+
+    <string name="date_today">Astăzi</string>
+    <string name="date_yesterday">Ieri</string>
+
+    <string name="delete">Şterge</string>
+    <string name="chat_message_menu_copy">Copie</string>
+    <string name="chat_message_menu_delete">Şterge</string>
+    <string name="chat_delete_message_title">Ștergeți mesajul?</string>
+    <string name="chat_delete_message_text">Mesajul va fi șters definitiv.</string>
+    <string name="chat_delete_failed">Nu s-a putut șterge mesajul</string>
+    <string name="chat_copied">Copiat</string>
+    <string name="chat_retry_action">Reîncercați să trimiteți</string>
+    <string name="chat_action_call">Apel</string>
+    <string name="chat_action_contact">Deschideți contactul</string>
+    <string name="chat_action_add_contact">Adăugați la contacte</string>
+
+    <string name="conversations_menu_delete">Șterge conversația</string>
+    <string name="conversations_delete_title">Ștergeți conversația?</string>
+    <string name="conversations_delete_text">Toate mesajele cu %1$s vor fi șterse definitiv.</string>
+    <string name="conversations_deleted">Conversația a fost ștearsă</string>
+    <string name="conversations_delete_failed">Nu s-a putut șterge conversația</string>
+    <string name="conversations_action_settings">Setări</string>
+    <string name="conversations_menu_archive">Arhivă</string>
+    <string name="conversations_menu_unarchive">Dezarhivați</string>
+    <string name="conversations_menu_block">Numărul blocului</string>
+    <string name="conversations_block_title">Numărul blocului?</string>
+    <string name="conversations_block_text">Mesajele de la %1$s vor fi ascunse și nu veți primi notificări.</string>
+    <string name="conversations_block_confirm">Bloc</string>
+    <string name="conversations_archived">Conversația a fost arhivată</string>
+    <string name="conversations_blocked">Număr blocat</string>
+
+    <string name="archive_title">Arhivă</string>
+    <string name="archive_empty_title">Arhiva este goală</string>
+    <string name="archive_empty_subtitle">Conversațiile pe care le arhivați vor apărea aici</string>
+    <string name="archive_load_error">Arhiva nu a putut fi încărcată</string>
+
+    <string name="blocked_title">Numere blocate</string>
+    <string name="blocked_empty_title">Fără numere blocate</string>
+    <string name="blocked_empty_subtitle">Mesajele de la numerele blocate sunt ascunse și nu vă anunță</string>
+    <string name="blocked_unblock">Deblocați</string>
+    <string name="blocked_load_error">Nu s-au putut încărca numerele blocate</string>
+
+    <string name="settings_title">Setări</string>
+    <string name="settings_section_appearance">Aspect</string>
+    <string name="settings_theme_title">Temă</string>
+    <string name="settings_theme_system">Sistem</string>
+    <string name="settings_theme_light">Aprinde</string>
+    <string name="settings_theme_dark">Întuneric</string>
+    <string name="settings_dynamic_color_title">Culori dinamice</string>
+    <string name="settings_dynamic_color_summary">Utilizați culorile tapetului pe Android 12 și mai nou</string>
+    <string name="settings_language">Limbă</string>
+    <string name="settings_language_system">Limba sistemului</string>
+    <string name="language_search_empty">Nu s-au găsit limbi pentru „%1$s”</string>
+    <string name="settings_section_notifications">Notificări</string>
+    <string name="settings_notifications_title">Notificări de mesaje primite</string>
+    <string name="settings_notifications_summary">Afișează notificări și răspuns rapid pentru SMS-uri noi</string>
+    <string name="settings_notification_channel">Setări de notificare de sistem</string>
+    <string name="settings_notification_channel_summary">Sunete, vibrații și Nu deranjați</string>
+    <string name="settings_section_default_sim">SIM implicit</string>
+    <string name="settings_default_sim_system">Implicit de sistem</string>
+    <string name="settings_section_widgets">Ecranul de pornire</string>
+    <string name="settings_add_widget_title">Adăugați widget</string>
+    <string name="settings_add_widget_summary">Conversații recente pe ecranul de start</string>
+    <string name="settings_section_about">Despre</string>
+    <string name="settings_version">Versiunea %1$s</string>
+    <string name="settings_about_privacy">Mesajele sunt citite și stocate numai pe acest dispozitiv. Aplicația nu trimite nimic în rețea.</string>
+
+    <string name="notification_action_reply">Răspuns</string>
+    <string name="notification_action_mark_read">Marcați ca citit</string>
+    <string name="notification_reply_label">Mesaj</string>
+    <string name="notification_you">Tu</string>
+
+    <string name="widget_title">Mesaje</string>
+    <string name="widget_empty">Încă nu există mesaje</string>
+    <string name="widget_no_permission">Fără acces la mesaje</string>
+    <string name="widget_no_permission_hint">Deschideți aplicația și permiteți accesul</string>
+    <string name="widget_description">Conversații recente pe ecranul de start</string>
+    <string name="shortcut_new_message">Mesaj nou</string>
+    <string name="shortcut_archive">Arhivă</string>
+    <string name="shortcut_chat_long">Conversați cu %1$s</string>
+</resources>

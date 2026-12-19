@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Awọn ifiranṣẹ</string>
+
+    <string name="search_label">Wa</string>
+    <string name="action_clear_search">Ko wiwa kuro</string>
+    <string name="action_close_search">Pade wiwa</string>
+    <string name="action_more">Awọn iṣe diẹ sii</string>
+    <string name="a11y_expanded">Ti fẹ</string>
+    <string name="a11y_collapsed">Ti ṣubu</string>
+    <string name="a11y_loading_messages">Ikojọpọ awọn ifiranṣẹ</string>
+    <string name="conversations_empty_title">Ko si awọn ifiranṣẹ sibẹsibẹ</string>
+    <string name="conversations_empty_subtitle">SMS ti nwọle yoo han nibi</string>
+    <string name="conversations_search_empty">Ko si ohun ti a ri fun \"%1$s\"</string>
+    <string name="conversations_load_error">Ko le kojọpọ awọn ifiranṣẹ</string>
+    <string name="conversation_unknown">Nọmba ti a ko mọ</string>
+    <string name="conversation_unread_a11y">A ko ka: %1$d</string>
+    <string name="conversation_select_prompt">Yan ibaraẹnisọrọ kan</string>
+    <string name="retry">Tun gbiyanju</string>
+
+    <string name="permission_rationale">Lati ka ati firanṣẹ awọn ifiranṣẹ, gba iraye si SMS, awọn olubasọrọ, foonu ati awọn iwifunni</string>
+    <string name="permission_allow">Gba laaye</string>
+    <string name="permission_open_settings">Ṣii awọn eto</string>
+
+    <string name="default_sms_banner_title">Kii ṣe ohun elo SMS aiyipada</string>
+    <string name="default_sms_banner_action">Ṣeto bi aiyipada</string>
+
+    <string name="chat_back">Pada</string>
+    <string name="chat_empty">Ko si awọn ifiranṣẹ sibẹsibẹ</string>
+    <string name="chat_new_hint">Kọ ifiranṣẹ akọkọ</string>
+    <string name="chat_input_placeholder">Ifiranṣẹ</string>
+    <string name="chat_send">Firanṣẹ</string>
+    <string name="chat_mms_placeholder">Ifiranṣẹ Media (MMS)</string>
+    <string name="chat_status_sending">Fifiranṣẹ</string>
+    <string name="chat_status_sent">Ti firanṣẹ</string>
+    <string name="chat_status_delivered">Ti fi jiṣẹ</string>
+    <string name="chat_status_not_delivered">Ko jiṣẹ</string>
+    <string name="chat_status_failed">Ko firanṣẹ</string>
+    <string name="chat_sim_choose_title">Firanṣẹ lati</string>
+    <string name="chat_sim_default">SIM aiyipada</string>
+    <string name="chat_sim_default_with">SIM aiyipada (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Ṣe Awọn ifiranṣẹ ni ohun elo SMS aiyipada lati firanṣẹ</string>
+    <string name="chat_send_failed_permission">Gba SMS wọle lati fi awọn ifiranṣẹ ranṣẹ</string>
+    <string name="chat_send_failed_generic">Ko le fi ifiranṣẹ ranṣẹ</string>
+    <string name="chat_load_error">Ko le kojọpọ awọn ifiranṣẹ</string>
+
+    <string name="new_message_title">Ifiranṣẹ titun</string>
+    <string name="new_message_phone_label">Nomba fonu</string>
+    <string name="new_message_start">Kọ</string>
+    <string name="cancel">Fagilee</string>
+
+    <string name="notification_channel_messages">Awọn ifiranṣẹ</string>
+    <string name="notification_channel_description">SMS ti nwọle</string>
+
+    <string name="date_today">Loni</string>
+    <string name="date_yesterday">Lana</string>
+
+    <string name="delete">Paarẹ</string>
+    <string name="chat_message_menu_copy">Daakọ</string>
+    <string name="chat_message_menu_delete">Paarẹ</string>
+    <string name="chat_delete_message_title">Pa ifiranṣẹ rẹ bi?</string>
+    <string name="chat_delete_message_text">Ifiranṣẹ naa yoo paarẹ patapata.</string>
+    <string name="chat_delete_failed">Ko le pa ifiranṣẹ rẹ</string>
+    <string name="chat_copied">Ti daakọ</string>
+    <string name="chat_retry_action">Tun gbiyanju fifiranṣẹ</string>
+    <string name="chat_action_call">Pe</string>
+    <string name="chat_action_contact">Ṣii olubasọrọ</string>
+    <string name="chat_action_add_contact">Fi si awọn olubasọrọ</string>
+
+    <string name="conversations_menu_delete">Pa ibaraẹnisọrọ rẹ</string>
+    <string name="conversations_delete_title">Pa ibaraẹnisọrọ rẹ bi?</string>
+    <string name="conversations_delete_text">Gbogbo awọn ifiranṣẹ pẹlu %1$s yoo paarẹ patapata.</string>
+    <string name="conversations_deleted">Ibaraẹnisọrọ paarẹ</string>
+    <string name="conversations_delete_failed">Ko le pa ibaraẹnisọrọ naa</string>
+    <string name="conversations_action_settings">Eto</string>
+    <string name="conversations_menu_archive">Ifipamọ</string>
+    <string name="conversations_menu_unarchive">Unpamosi</string>
+    <string name="conversations_menu_block">Àkọsílẹ nọmba</string>
+    <string name="conversations_block_title">Nọmba dina?</string>
+    <string name="conversations_block_text">Awọn ifiranṣẹ lati %1$s yoo wa ni pamọ ati pe iwọ kii yoo gba awọn iwifunni.</string>
+    <string name="conversations_block_confirm">Dina</string>
+    <string name="conversations_archived">Ifọrọranṣẹ ti wa ni ipamọ</string>
+    <string name="conversations_blocked">Nọmba dina</string>
+
+    <string name="archive_title">Ifipamọ</string>
+    <string name="archive_empty_title">Ibi ipamọ ti ṣofo</string>
+    <string name="archive_empty_subtitle">Awọn ibaraẹnisọrọ ti o fipamọ yoo han nibi</string>
+    <string name="archive_load_error">Ko le kojọpọ ile-ipamọ naa</string>
+
+    <string name="blocked_title">Awọn nọmba dina</string>
+    <string name="blocked_empty_title">Ko si awọn nọmba dina</string>
+    <string name="blocked_empty_subtitle">Awọn ifiranṣẹ lati awọn nọmba dina mọ ti wa ni pamọ ati ki o ko leti o</string>
+    <string name="blocked_unblock">Ṣii silẹ</string>
+    <string name="blocked_load_error">Ko le gbe awọn nọmba dina mọ</string>
+
+    <string name="settings_title">Eto</string>
+    <string name="settings_section_appearance">Ifarahan</string>
+    <string name="settings_theme_title">Akori</string>
+    <string name="settings_theme_system">Eto</string>
+    <string name="settings_theme_light">Imọlẹ</string>
+    <string name="settings_theme_dark">Dudu</string>
+    <string name="settings_dynamic_color_title">Awọn awọ ti o ni agbara</string>
+    <string name="settings_dynamic_color_summary">Lo awọn awọ ogiri lori Android 12 ati tuntun</string>
+    <string name="settings_language">Ede</string>
+    <string name="settings_language_system">Ede eto</string>
+    <string name="language_search_empty">Ko si ede fun \"%1$s\"</string>
+    <string name="settings_section_notifications">Awọn iwifunni</string>
+    <string name="settings_notifications_title">Awọn iwifunni ifiranṣẹ ti nwọle</string>
+    <string name="settings_notifications_summary">Ṣe afihan awọn iwifunni ati idahun iyara fun SMS tuntun</string>
+    <string name="settings_notification_channel">Eto iwifunni eto</string>
+    <string name="settings_notification_channel_summary">Ohun, gbigbọn ati Maṣe daamu</string>
+    <string name="settings_section_default_sim">SIM aiyipada</string>
+    <string name="settings_default_sim_system">Aiyipada eto</string>
+    <string name="settings_section_widgets">Iboju ile</string>
+    <string name="settings_add_widget_title">Fi ẹrọ ailorukọ kun</string>
+    <string name="settings_add_widget_summary">Awọn ibaraẹnisọrọ aipẹ loju iboju ile</string>
+    <string name="settings_section_about">Nipa</string>
+    <string name="settings_version">Ẹya %1$s</string>
+    <string name="settings_about_privacy">Awọn ifiranṣẹ ti wa ni kika ati fipamọ sori ẹrọ nikan. Ohun elo naa ko firanṣẹ ohunkohun si nẹtiwọọki naa.</string>
+
+    <string name="notification_action_reply">Fesi</string>
+    <string name="notification_action_mark_read">Samisi bi o ti ka</string>
+    <string name="notification_reply_label">Ifiranṣẹ</string>
+    <string name="notification_you">Iwọ</string>
+
+    <string name="widget_title">Awọn ifiranṣẹ</string>
+    <string name="widget_empty">Ko si awọn ifiranṣẹ sibẹsibẹ</string>
+    <string name="widget_no_permission">Ko si wiwọle si awọn ifiranṣẹ</string>
+    <string name="widget_no_permission_hint">Ṣii app naa ki o gba iwọle si</string>
+    <string name="widget_description">Awọn ibaraẹnisọrọ aipẹ loju iboju ile</string>
+    <string name="shortcut_new_message">Ifiranṣẹ titun</string>
+    <string name="shortcut_archive">Ifipamọ</string>
+    <string name="shortcut_chat_long">Wiregbe pẹlu %1$s</string>
+</resources>

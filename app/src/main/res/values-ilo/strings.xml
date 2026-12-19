@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Dagiti Mensahe</string>
+
+    <string name="search_label">Agbirok</string>
+    <string name="action_clear_search">Nalawag ti panagbirok</string>
+    <string name="action_close_search">Serraan ti panagbirok</string>
+    <string name="action_more">Ad-adu pay nga aramid</string>
+    <string name="a11y_expanded">Napalawa</string>
+    <string name="a11y_collapsed">Narbek</string>
+    <string name="a11y_loading_messages">Panagkarga kadagiti mensahe</string>
+    <string name="conversations_empty_title">Awan pay ti mensahe</string>
+    <string name="conversations_empty_subtitle">Agparang ditoy dagiti sumsumrek nga SMS</string>
+    <string name="conversations_search_empty">Awan ti nasarakan para iti “%1$s” .</string>
+    <string name="conversations_load_error">Saan a makakarga kadagiti mensahe</string>
+    <string name="conversation_unknown">Di ammo ti numero</string>
+    <string name="conversation_unread_a11y">Saan a nabasa: %1$d</string>
+    <string name="conversation_select_prompt">Pilien ti saritaan</string>
+    <string name="retry">Padasem manen</string>
+
+    <string name="permission_rationale">Tapno agbasa ken mangipatulod kadagiti mensahe, palubosan ti access iti SMS, contacts, telepono ken pakaammo</string>
+    <string name="permission_allow">Palubusan</string>
+    <string name="permission_open_settings">Luktan dagiti setting</string>
+
+    <string name="default_sms_banner_title">Saan a ti default nga SMS app</string>
+    <string name="default_sms_banner_action">Itakderan kas default</string>
+
+    <string name="chat_back">Likud</string>
+    <string name="chat_empty">Awan pay ti mensahe</string>
+    <string name="chat_new_hint">Isurat ti umuna a mensahe</string>
+    <string name="chat_input_placeholder">Mensahe</string>
+    <string name="chat_send">Ipaw-it</string>
+    <string name="chat_mms_placeholder">Mensahe ti media (MMS) .</string>
+    <string name="chat_status_sending">Panagpatulod</string>
+    <string name="chat_status_sent">Naipatulod</string>
+    <string name="chat_status_delivered">Naipaw-it</string>
+    <string name="chat_status_not_delivered">Saan a naited</string>
+    <string name="chat_status_failed">Saan a naipatulod</string>
+    <string name="chat_sim_choose_title">Ipatulod manipud</string>
+    <string name="chat_sim_default">Default nga SIM</string>
+    <string name="chat_sim_default_with">Default nga SIM (%1$s) .</string>
+    <string name="chat_sim_fallback">SIM %1$d nga</string>
+    <string name="chat_send_failed_not_default">Pagbalinen ti Mensahe a default nga SMS app nga ipatulod</string>
+    <string name="chat_send_failed_permission">Palubosan ti SMS access tapno mangipatulod kadagiti mensahe</string>
+    <string name="chat_send_failed_generic">Saan a maipatulod ti mensahe</string>
+    <string name="chat_load_error">Saan a makakarga kadagiti mensahe</string>
+
+    <string name="new_message_title">Baro a mensahe</string>
+    <string name="new_message_phone_label">Numero ti telepono</string>
+    <string name="new_message_start">Isurat</string>
+    <string name="cancel">Ikansela</string>
+
+    <string name="notification_channel_messages">Dagiti Mensahe</string>
+    <string name="notification_channel_description">Sumarsaruno nga SMS</string>
+
+    <string name="date_today">Ita nga aldaw</string>
+    <string name="date_yesterday">Idi kalman</string>
+
+    <string name="delete">Ikkaten</string>
+    <string name="chat_message_menu_copy">Kopiaen</string>
+    <string name="chat_message_menu_delete">Ikkaten</string>
+    <string name="chat_delete_message_title">Buraken ti mensahe?</string>
+    <string name="chat_delete_message_text">Permanente a mapunas ti mensahe.</string>
+    <string name="chat_delete_failed">Saan a na-delete ti mensahe</string>
+    <string name="chat_copied">Nakopia</string>
+    <string name="chat_retry_action">Padasen manen ti mangipatulod</string>
+    <string name="chat_action_call">Awagan</string>
+    <string name="chat_action_contact">Luktan ti kontak</string>
+    <string name="chat_action_add_contact">Inayon kadagiti kontak</string>
+
+    <string name="conversations_menu_delete">I-delete ti saritaan</string>
+    <string name="conversations_delete_title">I-delete ti saritaan?</string>
+    <string name="conversations_delete_text">Amin a mensahe nga addaan iti %1$s ket permanente a maikkat.</string>
+    <string name="conversations_deleted">Nabura ti saritaan</string>
+    <string name="conversations_delete_failed">Saan a na-delete ti saritaan</string>
+    <string name="conversations_action_settings">Dagiti Setting</string>
+    <string name="conversations_menu_archive">Dokumento</string>
+    <string name="conversations_menu_unarchive">Saan nga arkibo</string>
+    <string name="conversations_menu_block">Numero ti bloke</string>
+    <string name="conversations_block_title">Numero ti bloke?</string>
+    <string name="conversations_block_text">Mailemmeng dagiti mensahe manipud iti %1$s ken saankanto a makagun-od kadagiti pakaammo.</string>
+    <string name="conversations_block_confirm">Lappedan</string>
+    <string name="conversations_archived">Na-archive ti saritaan</string>
+    <string name="conversations_blocked">Numero ti nabara</string>
+
+    <string name="archive_title">Dokumento</string>
+    <string name="archive_empty_title">Awan ti kargana ti archive</string>
+    <string name="archive_empty_subtitle">Agparang ditoy dagiti saritaan nga i-archive-mo</string>
+    <string name="archive_load_error">Saan a maikarga ti archive</string>
+
+    <string name="blocked_title">Na-block dagiti numero</string>
+    <string name="blocked_empty_title">Awan dagiti na-block a numero</string>
+    <string name="blocked_empty_subtitle">Nailemmeng dagiti mensahe manipud kadagiti naserraan a numero ken didaka ipakaammo</string>
+    <string name="blocked_unblock">Ilukat ti bloke</string>
+    <string name="blocked_load_error">Saan a makakarga kadagiti nabara a numero</string>
+
+    <string name="settings_title">Dagiti Setting</string>
+    <string name="settings_section_appearance">Langa</string>
+    <string name="settings_theme_title">Amad</string>
+    <string name="settings_theme_system">Sistema</string>
+    <string name="settings_theme_light">Silaw</string>
+    <string name="settings_theme_dark">Nasipnget</string>
+    <string name="settings_dynamic_color_title">Dinamiko a kolor</string>
+    <string name="settings_dynamic_color_summary">Usaren dagiti kolor ti wallpaper iti Android 12 ken baro pay</string>
+    <string name="settings_language">Lengguahe</string>
+    <string name="settings_language_system">Lenguahe ti sistema</string>
+    <string name="language_search_empty">Awan ti nasarakan a pagsasao para iti “%1$s” .</string>
+    <string name="settings_section_notifications">Dagiti Pakaammo</string>
+    <string name="settings_notifications_title">Dagiti sumsumrek a pakaammo ti mensahe</string>
+    <string name="settings_notifications_summary">Ipakita dagiti pakaammo ken napartak a sungbat para kadagiti baro nga SMS</string>
+    <string name="settings_notification_channel">Dagiti setting ti pakaammo ti sistema</string>
+    <string name="settings_notification_channel_summary">Uni, panagdayyeg ken Saan a Mangriribuk</string>
+    <string name="settings_section_default_sim">Default nga SIM</string>
+    <string name="settings_default_sim_system">Default ti sistema</string>
+    <string name="settings_section_widgets">Iskrin ti pagtaengan</string>
+    <string name="settings_add_widget_title">Inayon ti widget</string>
+    <string name="settings_add_widget_summary">Dagiti nabiit pay a saritaan iti home screen</string>
+    <string name="settings_section_about">Maipapan</string>
+    <string name="settings_version">Bersion %1$s</string>
+    <string name="settings_about_privacy">Mabasa ken maidulin laeng dagiti mensahe iti daytoy nga alikamen. Awan ti ipatulod ti app iti network.</string>
+
+    <string name="notification_action_reply">Sungbat</string>
+    <string name="notification_action_mark_read">Marka kas mabasa</string>
+    <string name="notification_reply_label">Mensahe</string>
+    <string name="notification_you">Sika</string>
+
+    <string name="widget_title">Dagiti Mensahe</string>
+    <string name="widget_empty">Awan pay ti mensahe</string>
+    <string name="widget_no_permission">Awan ti access kadagiti mensahe</string>
+    <string name="widget_no_permission_hint">Luktam ti app ken palubosam ti access</string>
+    <string name="widget_description">Dagiti nabiit pay a saritaan iti home screen</string>
+    <string name="shortcut_new_message">Baro a mensahe</string>
+    <string name="shortcut_archive">Dokumento</string>
+    <string name="shortcut_chat_long">Chat ti %1$s</string>
+</resources>

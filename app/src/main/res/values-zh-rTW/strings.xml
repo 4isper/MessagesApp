@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">留言</string>
+
+    <string name="search_label">搜尋</string>
+    <string name="action_clear_search">清除搜尋</string>
+    <string name="action_close_search">關閉搜尋</string>
+    <string name="action_more">更多行動</string>
+    <string name="a11y_expanded">擴充</string>
+    <string name="a11y_collapsed">倒塌</string>
+    <string name="a11y_loading_messages">正在載入訊息</string>
+    <string name="conversations_empty_title">還沒有消息</string>
+    <string name="conversations_empty_subtitle">收到的簡訊將顯示在此處</string>
+    <string name="conversations_search_empty">沒有找到“%1$s”</string>
+    <string name="conversations_load_error">無法載入訊息</string>
+    <string name="conversation_unknown">未知數</string>
+    <string name="conversation_unread_a11y">未讀：%1$d</string>
+    <string name="conversation_select_prompt">選擇一個對話</string>
+    <string name="retry">重試</string>
+
+    <string name="permission_rationale">若要閱讀和發送訊息，請允許存取簡訊、聯絡人、電話和通知</string>
+    <string name="permission_allow">允許</string>
+    <string name="permission_open_settings">開啟設定</string>
+
+    <string name="default_sms_banner_title">不是預設的簡訊應用程式</string>
+    <string name="default_sms_banner_action">設定為預設值</string>
+
+    <string name="chat_back">後退</string>
+    <string name="chat_empty">還沒有消息</string>
+    <string name="chat_new_hint">寫第一則訊息</string>
+    <string name="chat_input_placeholder">訊息</string>
+    <string name="chat_send">傳送</string>
+    <string name="chat_mms_placeholder">媒體訊息 (MMS)</string>
+    <string name="chat_status_sending">傳送</string>
+    <string name="chat_status_sent">傳送</string>
+    <string name="chat_status_delivered">發表</string>
+    <string name="chat_status_not_delivered">未交付</string>
+    <string name="chat_status_failed">未發送</string>
+    <string name="chat_sim_choose_title">發送自</string>
+    <string name="chat_sim_default">預設SIM卡</string>
+    <string name="chat_sim_default_with">預設 SIM 卡（%1$s）</string>
+    <string name="chat_sim_fallback">SIM 卡 %1$d</string>
+    <string name="chat_send_failed_not_default">將「訊息」設定為要傳送的預設簡訊應用</string>
+    <string name="chat_send_failed_permission">允許簡訊訪問發送訊息</string>
+    <string name="chat_send_failed_generic">無法發送訊息</string>
+    <string name="chat_load_error">無法載入訊息</string>
+
+    <string name="new_message_title">新訊息</string>
+    <string name="new_message_phone_label">電話號碼</string>
+    <string name="new_message_start">寫</string>
+    <string name="cancel">取消</string>
+
+    <string name="notification_channel_messages">留言</string>
+    <string name="notification_channel_description">收到簡訊</string>
+
+    <string name="date_today">今天</string>
+    <string name="date_yesterday">昨天</string>
+
+    <string name="delete">刪除</string>
+    <string name="chat_message_menu_copy">複製</string>
+    <string name="chat_message_menu_delete">刪除</string>
+    <string name="chat_delete_message_title">刪除訊息？</string>
+    <string name="chat_delete_message_text">該訊息將永久刪除。</string>
+    <string name="chat_delete_failed">無法刪除該訊息</string>
+    <string name="chat_copied">已複製</string>
+    <string name="chat_retry_action">重試發送</string>
+    <string name="chat_action_call">稱呼</string>
+    <string name="chat_action_contact">打開聯絡方式</string>
+    <string name="chat_action_add_contact">新增至聯絡人</string>
+
+    <string name="conversations_menu_delete">刪除對話</string>
+    <string name="conversations_delete_title">刪除對話？</string>
+    <string name="conversations_delete_text">所有帶有 %1$s 的郵件將永久刪除。</string>
+    <string name="conversations_deleted">對話已刪除</string>
+    <string name="conversations_delete_failed">無法刪除對話</string>
+    <string name="conversations_action_settings">設定</string>
+    <string name="conversations_menu_archive">檔案</string>
+    <string name="conversations_menu_unarchive">取消存檔</string>
+    <string name="conversations_menu_block">區塊編號</string>
+    <string name="conversations_block_title">區塊號？</string>
+    <string name="conversations_block_text">來自 %1$s 的訊息將被隱藏，您將不會收到通知。</string>
+    <string name="conversations_block_confirm">堵塞</string>
+    <string name="conversations_archived">對話已存檔</string>
+    <string name="conversations_blocked">號碼被封鎖</string>
+
+    <string name="archive_title">檔案</string>
+    <string name="archive_empty_title">存檔為空</string>
+    <string name="archive_empty_subtitle">您存檔的對話將顯示在此處</string>
+    <string name="archive_load_error">無法載入存檔</string>
+
+    <string name="blocked_title">封鎖的號碼</string>
+    <string name="blocked_empty_title">沒有被封鎖的號碼</string>
+    <string name="blocked_empty_subtitle">來自被封鎖號碼的訊息會被隱藏，不會通知您</string>
+    <string name="blocked_unblock">解鎖</string>
+    <string name="blocked_load_error">無法載入被封鎖的號碼</string>
+
+    <string name="settings_title">設定</string>
+    <string name="settings_section_appearance">外貌</string>
+    <string name="settings_theme_title">主題</string>
+    <string name="settings_theme_system">系統</string>
+    <string name="settings_theme_light">光</string>
+    <string name="settings_theme_dark">黑暗的</string>
+    <string name="settings_dynamic_color_title">動態色彩</string>
+    <string name="settings_dynamic_color_summary">在 Android 12 及更高版本上使用桌布顏色</string>
+    <string name="settings_language">語言</string>
+    <string name="settings_language_system">系統語言</string>
+    <string name="language_search_empty">找不到「%1$s」的語言</string>
+    <string name="settings_section_notifications">通知</string>
+    <string name="settings_notifications_title">傳入訊息通知</string>
+    <string name="settings_notifications_summary">顯示新簡訊的通知和快速回复</string>
+    <string name="settings_notification_channel">系統通知設定</string>
+    <string name="settings_notification_channel_summary">聲音、震動和請勿打擾</string>
+    <string name="settings_section_default_sim">預設SIM卡</string>
+    <string name="settings_default_sim_system">系統預設</string>
+    <string name="settings_section_widgets">主螢幕</string>
+    <string name="settings_add_widget_title">添加小部件</string>
+    <string name="settings_add_widget_summary">主螢幕上的近期對話</string>
+    <string name="settings_section_about">關於</string>
+    <string name="settings_version">版本%1$s</string>
+    <string name="settings_about_privacy">僅在此裝置上讀取和儲存訊息。該應用程式不會向網路發送任何內容。</string>
+
+    <string name="notification_action_reply">回覆</string>
+    <string name="notification_action_mark_read">標記為已讀</string>
+    <string name="notification_reply_label">訊息</string>
+    <string name="notification_you">你</string>
+
+    <string name="widget_title">留言</string>
+    <string name="widget_empty">還沒有消息</string>
+    <string name="widget_no_permission">無法存取訊息</string>
+    <string name="widget_no_permission_hint">打開應用程式並允許訪問</string>
+    <string name="widget_description">主螢幕上的近期對話</string>
+    <string name="shortcut_new_message">新訊息</string>
+    <string name="shortcut_archive">檔案</string>
+    <string name="shortcut_chat_long">與%1$s聊天</string>
+</resources>

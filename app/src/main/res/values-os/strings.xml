@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Фыстæгтæ</string>
+
+    <string name="search_label">Агурын</string>
+    <string name="action_clear_search">Сыгъдæг кæнут агурæн</string>
+    <string name="action_close_search">Сæхгæнут агурæн</string>
+    <string name="action_more">Ноджы фылдæр архайдтытæ</string>
+    <string name="a11y_expanded">Уæрæхгонд</string>
+    <string name="a11y_collapsed">Ныппырх ис</string>
+    <string name="a11y_loading_messages">Æрбакæнын хъусынгæнинæгтæ</string>
+    <string name="conversations_empty_title">Нырма хъусынгæнинæгтæ нæй</string>
+    <string name="conversations_empty_subtitle">Ам фæзындзæн æрбацæугæ SMS</string>
+    <string name="conversations_search_empty">«%1$s»-æн ницы ссардтой</string>
+    <string name="conversations_load_error">Нæ бантыст хъусынгæнинæгтæ æрбахæссын</string>
+    <string name="conversation_unknown">Æбæрæг нымæц</string>
+    <string name="conversation_unread_a11y">Æнæкæсгæ: %1$d</string>
+    <string name="conversation_select_prompt">Равзарут ныхас</string>
+    <string name="retry">Ногæй бафæлвар</string>
+
+    <string name="permission_rationale">Фыстæгтæ кæсын æмæ æрвитынæн бар ратт SMS-мæ, контакттæм, телефонмæ æмæ хъусынгæнинæгтæм</string>
+    <string name="permission_allow">Уадзын</string>
+    <string name="permission_open_settings">Байгом кæнут параметртæ</string>
+
+    <string name="default_sms_banner_title">Нæу æнæмæнгхъæуæг SMS-æфтуан</string>
+    <string name="default_sms_banner_action">Æвæрын æнæмæнгæй</string>
+
+    <string name="chat_back">Фæстæмæ</string>
+    <string name="chat_empty">Нырма хъусынгæнинæгтæ нæй</string>
+    <string name="chat_new_hint">Ныффыссут фыццаг хъусынгæнинаг</string>
+    <string name="chat_input_placeholder">Уац</string>
+    <string name="chat_send">Æрвитын</string>
+    <string name="chat_mms_placeholder">Медиа-хъусынгæнинаг (MMS)</string>
+    <string name="chat_status_sending">Æрвитын</string>
+    <string name="chat_status_sent">Æрвыстгонд</string>
+    <string name="chat_status_delivered">Æрхæццæгонд</string>
+    <string name="chat_status_not_delivered">Нæ æрвыст</string>
+    <string name="chat_status_failed">Нæ æрвыст</string>
+    <string name="chat_sim_choose_title">Арвит</string>
+    <string name="chat_sim_default">Æнæмæнгхъæуæг SIM</string>
+    <string name="chat_sim_default_with">Æнæмæнг SIM-карта (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Скæнут хъусынгæнинæгтæ æнæмæнгхъæуæг SMS-æфтуан æрвитынæн</string>
+    <string name="chat_send_failed_permission">Бар раттын SMS-æй хъусынгæнинæгтæ æрвитынæн</string>
+    <string name="chat_send_failed_generic">Нæ бантыст хъусынгæнинаг æрвитын</string>
+    <string name="chat_load_error">Нæ бантыст хъусынгæнинæгтæ æрбахæссын</string>
+
+    <string name="new_message_title">Ног хъусынгæнинаг</string>
+    <string name="new_message_phone_label">Телефоны номыр</string>
+    <string name="new_message_start">Фыссын</string>
+    <string name="cancel">аивын</string>
+
+    <string name="notification_channel_messages">Фыстæгтæ</string>
+    <string name="notification_channel_description">Æрбацæугæ SMS</string>
+
+    <string name="date_today">Абон</string>
+    <string name="date_yesterday">Знон</string>
+
+    <string name="delete">Ахафын</string>
+    <string name="chat_message_menu_copy">Копи</string>
+    <string name="chat_message_menu_delete">Ахафын</string>
+    <string name="chat_delete_message_title">Фыстæг фесафын?</string>
+    <string name="chat_delete_message_text">Фыстæг æнæмæнгæй фесæфдзæн.</string>
+    <string name="chat_delete_failed">Нæ бантыст хъусынгæнинаг фесафын</string>
+    <string name="chat_copied">Рафыст</string>
+    <string name="chat_retry_action">Ногæй бафæлвар æрвитын</string>
+    <string name="chat_action_call">Дзурын</string>
+    <string name="chat_action_contact">Байгом кæнут контакт</string>
+    <string name="chat_action_add_contact">Бафтауын контакттæм</string>
+
+    <string name="conversations_menu_delete">Ныхас фесафын</string>
+    <string name="conversations_delete_title">Ныхас фесафын?</string>
+    <string name="conversations_delete_text">All messages with %1$s will be deleted permanently.</string>
+    <string name="conversations_deleted">Ныхас фесæфт</string>
+    <string name="conversations_delete_failed">Нæ бантыст ныхас фесафын</string>
+    <string name="conversations_action_settings">Параметртæ</string>
+    <string name="conversations_menu_archive">Архив</string>
+    <string name="conversations_menu_unarchive">Архив ралыг кæнын</string>
+    <string name="conversations_menu_block">Блокы номыр</string>
+    <string name="conversations_block_title">Блокы номыр?</string>
+    <string name="conversations_block_text">%1$s-ы хъусынгæнинæгтæ уыдзысты æмбæхст æмæ хъусынгæнинæгтæ нæ райсдзыстут.</string>
+    <string name="conversations_block_confirm">Блок</string>
+    <string name="conversations_archived">Ныхас архивгонд</string>
+    <string name="conversations_blocked">Номыр æхгæд у</string>
+
+    <string name="archive_title">Архив</string>
+    <string name="archive_empty_title">Архив у дзæгъæл</string>
+    <string name="archive_empty_subtitle">Цы ныхæстæ архив кæнут, уыдон фæзындзысты ам</string>
+    <string name="archive_load_error">Нæ бантыст архив æрбакæнын</string>
+
+    <string name="blocked_title">Æхгæд номыртæ</string>
+    <string name="blocked_empty_title">Нæй æхгæд номыртæ</string>
+    <string name="blocked_empty_subtitle">Блокиргонд номырты хъусынгæнинæгтæ сты æмбæхст æмæ дын нæ хъусын кæнынц</string>
+    <string name="blocked_unblock">Раблокир кæнын</string>
+    <string name="blocked_load_error">Нæ бантыст æрбакæнын æхгæд нымæцтæ</string>
+
+    <string name="settings_title">Параметртæ</string>
+    <string name="settings_section_appearance">Фæзынд</string>
+    <string name="settings_theme_title">Темæ</string>
+    <string name="settings_theme_system">Системæ</string>
+    <string name="settings_theme_light">Рæуæг</string>
+    <string name="settings_theme_dark">Талынг</string>
+    <string name="settings_dynamic_color_title">Динамикæйы хуызтæ</string>
+    <string name="settings_dynamic_color_summary">Пайда кæнут обойты хуызтæй Android 12 æмæ ногдæр</string>
+    <string name="settings_language">Æвзаг</string>
+    <string name="settings_language_system">Системæйы æвзаг</string>
+    <string name="language_search_empty">«%1$s»-æн æвзæгтæ нæ ссардтой</string>
+    <string name="settings_section_notifications">Хъусынгæнинæгтæ</string>
+    <string name="settings_notifications_title">Æрбацæугæ хъусынгæнинæгты хъусынгæнинæгтæ</string>
+    <string name="settings_notifications_summary">Равдисут хъусынгæнинæгтæ æмæ тагъд дзуапп ног SMS-æн</string>
+    <string name="settings_notification_channel">Системæйы хъусынгæнинаджы параметртæ</string>
+    <string name="settings_notification_channel_summary">Хъæлæс, æнкъуыст æмæ ма хъыгдар</string>
+    <string name="settings_section_default_sim">Æнæмæнгхъæуæг SIM</string>
+    <string name="settings_default_sim_system">Системæйы æнæмæнгхъæуæгдзинад</string>
+    <string name="settings_section_widgets">Хæдзарон экран</string>
+    <string name="settings_add_widget_title">Бафтауын виджет</string>
+    <string name="settings_add_widget_summary">Фæстаг ныхæстæ хæдзарон экраныл</string>
+    <string name="settings_section_about">Тыххæй</string>
+    <string name="settings_version">Верси %1$s</string>
+    <string name="settings_about_privacy">Фыстæгтæ кæсынц æмæ æвæрынц æрмæстдæр ацы кусæнгарзы. Приложени ницы æрвиты хызæгмæ.</string>
+
+    <string name="notification_action_reply">Дзуапп</string>
+    <string name="notification_action_mark_read">Банысан кæн куыд бакаст</string>
+    <string name="notification_reply_label">Уац</string>
+    <string name="notification_you">Ды</string>
+
+    <string name="widget_title">Фыстæгтæ</string>
+    <string name="widget_empty">Нырма хъусынгæнинæгтæ нæй</string>
+    <string name="widget_no_permission">Фыстæгтæм бацæуæн нæй</string>
+    <string name="widget_no_permission_hint">Байгом кæнут æфтуан æмæ раттут бацæуæн</string>
+    <string name="widget_description">Фæстаг ныхæстæ хæдзарон экраныл</string>
+    <string name="shortcut_new_message">Ног хъусынгæнинаг</string>
+    <string name="shortcut_archive">Архив</string>
+    <string name="shortcut_chat_long">Ныхас кæнын %1$s-имæ</string>
+</resources>

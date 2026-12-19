@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">tqanil</string>
+
+    <string name="search_label">Joyb´aj</string>
+    <string name="action_clear_search">Q´onk t-xnaq´tzb´il</string>
+    <string name="action_close_search">tz´apin jyet</string>
+    <string name="action_more">Mas b´inchb´en</string>
+    <string name="a11y_expanded">Tzaj t-xnaq´tza´n</string>
+    <string name="a11y_collapsed">Tzaj tz´aq</string>
+    <string name="a11y_loading_messages">N-chi tzaj q´o´n tqanil</string>
+    <string name="conversations_empty_title">myia jun tqanil tzmax</string>
+    <string name="conversations_empty_subtitle">A SMS n-okx k-okil tzalu</string>
+    <string name="conversations_search_empty">myia jun tiy n-kanet te “%1$s”</string>
+    <string name="conversations_load_error">Mya b´ant t-xi q´et tqanil</string>
+    <string name="conversation_unknown">tajlal mya b´i´n</string>
+    <string name="conversation_unread_a11y">mya b´i´n: %1$d</string>
+    <string name="conversation_select_prompt">Jyonxa jun yolb´il</string>
+    <string name="retry">Tz´ok tilil tu´na juntl maj</string>
+
+    <string name="permission_rationale">tun t-xnaq´tzana ex tun t-xi tsama´na tqanil, q´onxa amb´il tun t-xi´ya toj SMS, kye xjal, toj t-telefona ex kye tqanil</string>
+    <string name="permission_allow">Kuyil</string>
+    <string name="permission_open_settings">Jaqet t-xim</string>
+
+    <string name="default_sms_banner_title">mya aju aplicación SMS te t-xe´chil</string>
+    <string name="default_sms_banner_action">Q´onk tza´n t-xilen</string>
+
+    <string name="chat_back">Tijxi</string>
+    <string name="chat_empty">myia jun tqanil tzmax</string>
+    <string name="chat_new_hint">Tz’ib’inkuya tnejil tqanil .</string>
+    <string name="chat_input_placeholder">Q-yol</string>
+    <string name="chat_send">Q´olte</string>
+    <string name="chat_mms_placeholder">tqanil te q´ol tqanil (MMS)</string>
+    <string name="chat_status_sending">N-sama´n</string>
+    <string name="chat_status_sent">Ma xtx´i</string>
+    <string name="chat_status_delivered">Q\'olte</string>
+    <string name="chat_status_not_delivered">mya tzaj q´o´n</string>
+    <string name="chat_status_failed">mya tzaj sama´n</string>
+    <string name="chat_sim_choose_title">Q´onxa toj</string>
+    <string name="chat_sim_default">SIM te tnejel</string>
+    <string name="chat_sim_default_with">SIM tnejel (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">B´inchama aye mensajes te SMS app tun t-xi tsama´na</string>
+    <string name="chat_send_failed_permission">Q´onxa amb´il te SMS tun t-xi tsama´na tqanil</string>
+    <string name="chat_send_failed_generic">Mya b´ant t-xi tsama´na tqanil</string>
+    <string name="chat_load_error">Mya b´ant t-xi q´et tqanil</string>
+
+    <string name="new_message_title">ak´aj tqanil</string>
+    <string name="new_message_phone_label">tajlal t-telefon</string>
+    <string name="new_message_start">Tzib´il</string>
+    <string name="cancel">okxju</string>
+
+    <string name="notification_channel_messages">tqanil</string>
+    <string name="notification_channel_description">SMS n-okx</string>
+
+    <string name="date_today">Jalin</string>
+    <string name="date_yesterday">Ewi</string>
+
+    <string name="delete">Siky\'il</string>
+    <string name="chat_message_menu_copy">Copia</string>
+    <string name="chat_message_menu_delete">Siky\'il</string>
+    <string name="chat_delete_message_title">¿N-el tpa´n tqanil?</string>
+    <string name="chat_delete_message_text">A tqanil n-chi el t-xo´n te jumajx.</string>
+    <string name="chat_delete_failed">Mya b´ant t-xiten tqanil</string>
+    <string name="chat_copied">tz´ib´en</string>
+    <string name="chat_retry_action">Tz´ok tilil tu´na tu´n t-xi tsama´na</string>
+    <string name="chat_action_call">Yolb´ilte</string>
+    <string name="chat_action_contact">Jaqet t-xim</string>
+    <string name="chat_action_add_contact">Q´onxa kye t-xjalil</string>
+
+    <string name="conversations_menu_delete">Q´onk t-xilen yolb´il</string>
+    <string name="conversations_delete_title">¿N-el tpa´na aju´ yolb´il?</string>
+    <string name="conversations_delete_text">Kykyaqil tqanil tuk´e %1$s ok k-elel tzqij te jun majx.</string>
+    <string name="conversations_deleted">Ma tz´el tpa´n aju yolb´il</string>
+    <string name="conversations_delete_failed">Mya b´ant t-xiten aju yolb´il</string>
+    <string name="conversations_action_settings">Tb´inchb´en</string>
+    <string name="conversations_menu_archive">Xk´u´b´il</string>
+    <string name="conversations_menu_unarchive">Q´onk t-xaq u´j</string>
+    <string name="conversations_menu_block">tajlal t-xaq</string>
+    <string name="conversations_block_title">¿A tajlal t-xaq?</string>
+    <string name="conversations_block_text">Aye tqanil te %1$s n-chi kub´ ewin extzen mya n-chi tzaj q´o´n tqanil teya.</string>
+    <string name="conversations_block_confirm">Jpul</string>
+    <string name="conversations_archived">A yolb´il t-xilen</string>
+    <string name="conversations_blocked">tajlal b´aj t-xmoxin</string>
+
+    <string name="archive_title">Xk´u´b´il</string>
+    <string name="archive_empty_title">A archivo mya at t-xilen</string>
+    <string name="archive_empty_subtitle">Aye yolb´il n-ku t-xq´uqina n-chi yek´un tzalu</string>
+    <string name="archive_load_error">Mya b´ant t-xi t-xo´n aju´ archivo</string>
+
+    <string name="blocked_title">Numeros bloqueados</string>
+    <string name="blocked_empty_title">Myia jun tajlal tz´okx t-xmoxin</string>
+    <string name="blocked_empty_subtitle">Aye tqanil n-chi tzaj kyi´j aye números b´aj t-xmoxin n-chi kub´ ewin extzen mya n-chi tzaj kyq´ama´n teya</string>
+    <string name="blocked_unblock">Jaqet t-xlekumal</string>
+    <string name="blocked_load_error">Mya b´ant tu´n t-xi q´et aye números bloqueados</string>
+
+    <string name="settings_title">Tb´inchb´en</string>
+    <string name="settings_section_appearance">T-kayb´ajtz</string>
+    <string name="settings_theme_title">Tema</string>
+    <string name="settings_theme_system">Nuk\'ul ttxolil</string>
+    <string name="settings_theme_light">Xtilin</string>
+    <string name="settings_theme_dark">Qlolaj</string>
+    <string name="settings_dynamic_color_title">ky-tx´otx´il ky-b´inchb´en</string>
+    <string name="settings_dynamic_color_summary">Bʼaʼn tuʼn tajbʼen qe t-xbʼalun uʼj toj Android 12 ex qeju akʼaj</string>
+    <string name="settings_language">Yol</string>
+    <string name="settings_language_system">yol te sistema</string>
+    <string name="language_search_empty">Myia jun yol n-kanet te “%1$s”</string>
+    <string name="settings_section_notifications">tqanil</string>
+    <string name="settings_notifications_title">tqanil n-okx toj tqanil</string>
+    <string name="settings_notifications_summary">Q´onk tqanil ex tzaq´web´il jun rat te ak´aj SMS</string>
+    <string name="settings_notification_channel">t-xilen tqanil te sistema</string>
+    <string name="settings_notification_channel_summary">tq´ajq´ajel, t-xob´il extzen mya tzaj t-xob´a</string>
+    <string name="settings_section_default_sim">SIM te tnejel</string>
+    <string name="settings_default_sim_system">t-xilen t-xim</string>
+    <string name="settings_section_widgets">Pantalla te tnejel</string>
+    <string name="settings_add_widget_title">Q´onxa widget</string>
+    <string name="settings_add_widget_summary">Aye yolb´il tzma t-xe t-xaq u´j</string>
+    <string name="settings_section_about">Naqaku tkitz</string>
+    <string name="settings_version">t-xilen %1$s</string>
+    <string name="settings_about_privacy">Aye tqanil noq n-chi u´jit ex n-chi kyaj q´et toj t-xmilal lu. A app mya n-xi t-sama´n jun ti´x toj ttxolil.</string>
+
+    <string name="notification_action_reply">Tz\'aq\' wel</string>
+    <string name="notification_action_mark_read">tz´ib´inxa tza´n t-xnaq´tzb´il</string>
+    <string name="notification_reply_label">Q-yol</string>
+    <string name="notification_you">Aya</string>
+
+    <string name="widget_title">tqanil</string>
+    <string name="widget_empty">myia jun tqanil tzmax</string>
+    <string name="widget_no_permission">Mya b´a´n tu´n tokx toj tqanil</string>
+    <string name="widget_no_permission_hint">Jaqet aju aplicación ex qʼonxa ambʼil tuʼn tokxa</string>
+    <string name="widget_description">Aye yolb´il tzma t-xe t-xaq u´j</string>
+    <string name="shortcut_new_message">ak´aj tqanil</string>
+    <string name="shortcut_archive">Xk´u´b´il</string>
+    <string name="shortcut_chat_long">Qyolin tuk´e %1$s</string>
+</resources>

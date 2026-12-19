@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">پیغامات</string>
+
+    <string name="search_label">تلاش کریں۔</string>
+    <string name="action_clear_search">تلاش صاف کریں۔</string>
+    <string name="action_close_search">تلاش بند کریں۔</string>
+    <string name="action_more">مزید کارروائیاں</string>
+    <string name="a11y_expanded">توسیع شدہ</string>
+    <string name="a11y_collapsed">سمٹ گیا۔</string>
+    <string name="a11y_loading_messages">پیغامات لوڈ ہو رہے ہیں۔</string>
+    <string name="conversations_empty_title">ابھی تک کوئی پیغامات نہیں ہیں۔</string>
+    <string name="conversations_empty_subtitle">آنے والا SMS یہاں ظاہر ہوگا۔</string>
+    <string name="conversations_search_empty">\"%1$s\" کے لیے کچھ نہیں ملا</string>
+    <string name="conversations_load_error">پیغامات لوڈ نہیں ہو سکے۔</string>
+    <string name="conversation_unknown">نامعلوم نمبر</string>
+    <string name="conversation_unread_a11y">بغیر پڑھا ہوا: %1$d</string>
+    <string name="conversation_select_prompt">ایک گفتگو کا انتخاب کریں۔</string>
+    <string name="retry">دوبارہ کوشش کریں۔</string>
+
+    <string name="permission_rationale">پیغامات پڑھنے اور بھیجنے کے لیے، SMS، رابطوں، فون اور اطلاعات تک رسائی کی اجازت دیں۔</string>
+    <string name="permission_allow">اجازت دیں۔</string>
+    <string name="permission_open_settings">ترتیبات کھولیں۔</string>
+
+    <string name="default_sms_banner_title">ڈیفالٹ SMS ایپ نہیں ہے۔</string>
+    <string name="default_sms_banner_action">بطور ڈیفالٹ سیٹ کریں۔</string>
+
+    <string name="chat_back">پیچھے</string>
+    <string name="chat_empty">ابھی تک کوئی پیغامات نہیں ہیں۔</string>
+    <string name="chat_new_hint">پہلا پیغام لکھیں۔</string>
+    <string name="chat_input_placeholder">پیغام</string>
+    <string name="chat_send">بھیجیں۔</string>
+    <string name="chat_mms_placeholder">میڈیا پیغام (MMS)</string>
+    <string name="chat_status_sending">بھیج رہا ہے۔</string>
+    <string name="chat_status_sent">بھیجا</string>
+    <string name="chat_status_delivered">پہنچایا</string>
+    <string name="chat_status_not_delivered">نہیں پہنچایا</string>
+    <string name="chat_status_failed">بھیجا نہیں۔</string>
+    <string name="chat_sim_choose_title">سے بھیجیں۔</string>
+    <string name="chat_sim_default">ڈیفالٹ سم</string>
+    <string name="chat_sim_default_with">ڈیفالٹ سم (%1$s)</string>
+    <string name="chat_sim_fallback">سم %1$d</string>
+    <string name="chat_send_failed_not_default">بھیجنے کے لیے پیغامات کو ڈیفالٹ SMS ایپ بنائیں</string>
+    <string name="chat_send_failed_permission">پیغامات بھیجنے کے لیے SMS تک رسائی کی اجازت دیں۔</string>
+    <string name="chat_send_failed_generic">پیغام نہیں بھیجا جا سکا</string>
+    <string name="chat_load_error">پیغامات لوڈ نہیں ہو سکے۔</string>
+
+    <string name="new_message_title">نیا پیغام</string>
+    <string name="new_message_phone_label">فون نمبر</string>
+    <string name="new_message_start">لکھیں۔</string>
+    <string name="cancel">منسوخ کریں۔</string>
+
+    <string name="notification_channel_messages">پیغامات</string>
+    <string name="notification_channel_description">آنے والا SMS</string>
+
+    <string name="date_today">آج</string>
+    <string name="date_yesterday">کل</string>
+
+    <string name="delete">حذف کریں۔</string>
+    <string name="chat_message_menu_copy">کاپی</string>
+    <string name="chat_message_menu_delete">حذف کریں۔</string>
+    <string name="chat_delete_message_title">پیغام حذف کریں؟</string>
+    <string name="chat_delete_message_text">پیغام مستقل طور پر حذف کر دیا جائے گا۔</string>
+    <string name="chat_delete_failed">پیغام کو حذف نہیں کیا جا سکا</string>
+    <string name="chat_copied">کاپی</string>
+    <string name="chat_retry_action">دوبارہ بھیجنے کی کوشش کریں۔</string>
+    <string name="chat_action_call">کال کریں۔</string>
+    <string name="chat_action_contact">رابطہ کھولیں۔</string>
+    <string name="chat_action_add_contact">رابطوں میں شامل کریں۔</string>
+
+    <string name="conversations_menu_delete">گفتگو کو حذف کریں۔</string>
+    <string name="conversations_delete_title">گفتگو کو حذف کریں؟</string>
+    <string name="conversations_delete_text">%1$s والے تمام پیغامات کو مستقل طور پر حذف کر دیا جائے گا۔</string>
+    <string name="conversations_deleted">گفتگو حذف کر دی گئی۔</string>
+    <string name="conversations_delete_failed">گفتگو کو حذف نہیں کیا جا سکا</string>
+    <string name="conversations_action_settings">ترتیبات</string>
+    <string name="conversations_menu_archive">محفوظ شدہ دستاویزات</string>
+    <string name="conversations_menu_unarchive">ان آرکائیو</string>
+    <string name="conversations_menu_block">بلاک نمبر</string>
+    <string name="conversations_block_title">بلاک نمبر؟</string>
+    <string name="conversations_block_text">%1$s کے پیغامات چھپ جائیں گے اور آپ کو اطلاعات نہیں ملیں گی۔</string>
+    <string name="conversations_block_confirm">بلاک</string>
+    <string name="conversations_archived">گفتگو کو محفوظ کر لیا گیا۔</string>
+    <string name="conversations_blocked">نمبر بلاک کر دیا گیا۔</string>
+
+    <string name="archive_title">محفوظ شدہ دستاویزات</string>
+    <string name="archive_empty_title">آرکائیو خالی ہے۔</string>
+    <string name="archive_empty_subtitle">آپ کی آرکائیو کی گئی گفتگو یہاں ظاہر ہوگی۔</string>
+    <string name="archive_load_error">آرکائیو کو لوڈ نہیں کیا جا سکا</string>
+
+    <string name="blocked_title">بلاک شدہ نمبرز</string>
+    <string name="blocked_empty_title">کوئی بلاک شدہ نمبر نہیں۔</string>
+    <string name="blocked_empty_subtitle">بلاک شدہ نمبروں کے پیغامات پوشیدہ ہیں اور آپ کو مطلع نہیں کرتے ہیں۔</string>
+    <string name="blocked_unblock">غیر مسدود کریں۔</string>
+    <string name="blocked_load_error">بلاک شدہ نمبرز لوڈ نہیں ہو سکے۔</string>
+
+    <string name="settings_title">ترتیبات</string>
+    <string name="settings_section_appearance">ظاہری شکل</string>
+    <string name="settings_theme_title">تھیم</string>
+    <string name="settings_theme_system">سسٹم</string>
+    <string name="settings_theme_light">روشنی</string>
+    <string name="settings_theme_dark">اندھیرا</string>
+    <string name="settings_dynamic_color_title">متحرک رنگ</string>
+    <string name="settings_dynamic_color_summary">Android 12 اور جدید تر پر وال پیپر کے رنگ استعمال کریں۔</string>
+    <string name="settings_language">زبان</string>
+    <string name="settings_language_system">سسٹم کی زبان</string>
+    <string name="language_search_empty">\"%1$s\" کے لیے کوئی زبان نہیں ملی</string>
+    <string name="settings_section_notifications">اطلاعات</string>
+    <string name="settings_notifications_title">آنے والے پیغامات کی اطلاعات</string>
+    <string name="settings_notifications_summary">نئے SMS کے لیے اطلاعات اور فوری جواب دکھائیں۔</string>
+    <string name="settings_notification_channel">سسٹم کی اطلاع کی ترتیبات</string>
+    <string name="settings_notification_channel_summary">آواز، وائبریشن اور ڈسٹرب نہ کریں۔</string>
+    <string name="settings_section_default_sim">ڈیفالٹ سم</string>
+    <string name="settings_default_sim_system">سسٹم ڈیفالٹ</string>
+    <string name="settings_section_widgets">ہوم اسکرین</string>
+    <string name="settings_add_widget_title">ویجیٹ شامل کریں۔</string>
+    <string name="settings_add_widget_summary">ہوم اسکرین پر حالیہ گفتگو</string>
+    <string name="settings_section_about">کے بارے میں</string>
+    <string name="settings_version">ورژن %1$s</string>
+    <string name="settings_about_privacy">پیغامات صرف اس ڈیوائس پر پڑھے اور اسٹور کیے جاتے ہیں۔ ایپ نیٹ ورک کو کچھ نہیں بھیجتی ہے۔</string>
+
+    <string name="notification_action_reply">جواب دیں۔</string>
+    <string name="notification_action_mark_read">پڑھا ہوا نشان زد کریں۔</string>
+    <string name="notification_reply_label">پیغام</string>
+    <string name="notification_you">آپ</string>
+
+    <string name="widget_title">پیغامات</string>
+    <string name="widget_empty">ابھی تک کوئی پیغامات نہیں ہیں۔</string>
+    <string name="widget_no_permission">پیغامات تک رسائی نہیں ہے۔</string>
+    <string name="widget_no_permission_hint">ایپ کھولیں اور رسائی کی اجازت دیں۔</string>
+    <string name="widget_description">ہوم اسکرین پر حالیہ گفتگو</string>
+    <string name="shortcut_new_message">نیا پیغام</string>
+    <string name="shortcut_archive">محفوظ شدہ دستاویزات</string>
+    <string name="shortcut_chat_long">%1$s کے ساتھ چیٹ کریں۔</string>
+</resources>

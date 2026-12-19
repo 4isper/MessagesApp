@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">ಸಂದೇಶಗಳು</string>
+
+    <string name="search_label">ಹುಡುಕು</string>
+    <string name="action_clear_search">ಹುಡುಕಾಟವನ್ನು ತೆರವುಗೊಳಿಸಿ</string>
+    <string name="action_close_search">ಹುಡುಕಾಟವನ್ನು ಮುಚ್ಚಿ</string>
+    <string name="action_more">ಇನ್ನಷ್ಟು ಕ್ರಮಗಳು</string>
+    <string name="a11y_expanded">ವಿಸ್ತರಿಸಲಾಗಿದೆ</string>
+    <string name="a11y_collapsed">ಕುಸಿದಿದೆ</string>
+    <string name="a11y_loading_messages">ಸಂದೇಶಗಳನ್ನು ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ</string>
+    <string name="conversations_empty_title">ಇನ್ನೂ ಯಾವುದೇ ಸಂದೇಶಗಳಿಲ್ಲ</string>
+    <string name="conversations_empty_subtitle">ಒಳಬರುವ SMS ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತದೆ</string>
+    <string name="conversations_search_empty">\"%1$s\" ಗಾಗಿ ಯಾವುದೂ ಕಂಡುಬಂದಿಲ್ಲ</string>
+    <string name="conversations_load_error">ಸಂದೇಶಗಳನ್ನು ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</string>
+    <string name="conversation_unknown">ಅಪರಿಚಿತ ಸಂಖ್ಯೆ</string>
+    <string name="conversation_unread_a11y">ಓದದಿರುವುದು: %1$d</string>
+    <string name="conversation_select_prompt">ಸಂವಾದವನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="retry">ಮರುಪ್ರಯತ್ನಿಸಿ</string>
+
+    <string name="permission_rationale">ಸಂದೇಶಗಳನ್ನು ಓದಲು ಮತ್ತು ಕಳುಹಿಸಲು, SMS, ಸಂಪರ್ಕಗಳು, ಫೋನ್ ಮತ್ತು ಅಧಿಸೂಚನೆಗಳಿಗೆ ಪ್ರವೇಶವನ್ನು ಅನುಮತಿಸಿ</string>
+    <string name="permission_allow">ಅನುಮತಿಸಿ</string>
+    <string name="permission_open_settings">ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ತೆರೆಯಿರಿ</string>
+
+    <string name="default_sms_banner_title">ಡೀಫಾಲ್ಟ್ SMS ಅಪ್ಲಿಕೇಶನ್ ಅಲ್ಲ</string>
+    <string name="default_sms_banner_action">ಡೀಫಾಲ್ಟ್ ಆಗಿ ಹೊಂದಿಸಿ</string>
+
+    <string name="chat_back">ಹಿಂದೆ</string>
+    <string name="chat_empty">ಇನ್ನೂ ಯಾವುದೇ ಸಂದೇಶಗಳಿಲ್ಲ</string>
+    <string name="chat_new_hint">ಮೊದಲ ಸಂದೇಶವನ್ನು ಬರೆಯಿರಿ</string>
+    <string name="chat_input_placeholder">ಸಂದೇಶ</string>
+    <string name="chat_send">ಕಳುಹಿಸು</string>
+    <string name="chat_mms_placeholder">ಮಾಧ್ಯಮ ಸಂದೇಶ (MMS)</string>
+    <string name="chat_status_sending">ಕಳುಹಿಸಲಾಗುತ್ತಿದೆ</string>
+    <string name="chat_status_sent">ಕಳುಹಿಸಲಾಗಿದೆ</string>
+    <string name="chat_status_delivered">ವಿತರಿಸಲಾಗಿದೆ</string>
+    <string name="chat_status_not_delivered">ವಿತರಿಸಲಾಗಿಲ್ಲ</string>
+    <string name="chat_status_failed">ಕಳುಹಿಸಲಾಗಿಲ್ಲ</string>
+    <string name="chat_sim_choose_title">ನಿಂದ ಕಳುಹಿಸಿ</string>
+    <string name="chat_sim_default">ಡೀಫಾಲ್ಟ್ ಸಿಮ್</string>
+    <string name="chat_sim_default_with">ಡಿಫಾಲ್ಟ್ ಸಿಮ್ (%1$s)</string>
+    <string name="chat_sim_fallback">ಸಿಮ್ %1$d</string>
+    <string name="chat_send_failed_not_default">ಸಂದೇಶಗಳನ್ನು ಕಳುಹಿಸಲು ಡೀಫಾಲ್ಟ್ SMS ಅಪ್ಲಿಕೇಶನ್ ಮಾಡಿ</string>
+    <string name="chat_send_failed_permission">ಸಂದೇಶಗಳನ್ನು ಕಳುಹಿಸಲು SMS ಪ್ರವೇಶವನ್ನು ಅನುಮತಿಸಿ</string>
+    <string name="chat_send_failed_generic">ಸಂದೇಶವನ್ನು ಕಳುಹಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</string>
+    <string name="chat_load_error">ಸಂದೇಶಗಳನ್ನು ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</string>
+
+    <string name="new_message_title">ಹೊಸ ಸಂದೇಶ</string>
+    <string name="new_message_phone_label">ದೂರವಾಣಿ ಸಂಖ್ಯೆ</string>
+    <string name="new_message_start">ಬರೆಯಿರಿ</string>
+    <string name="cancel">ರದ್ದುಮಾಡು</string>
+
+    <string name="notification_channel_messages">ಸಂದೇಶಗಳು</string>
+    <string name="notification_channel_description">ಒಳಬರುವ SMS</string>
+
+    <string name="date_today">ಇಂದು</string>
+    <string name="date_yesterday">ನಿನ್ನೆ</string>
+
+    <string name="delete">ಅಳಿಸಿ</string>
+    <string name="chat_message_menu_copy">ನಕಲು ಮಾಡಿ</string>
+    <string name="chat_message_menu_delete">ಅಳಿಸಿ</string>
+    <string name="chat_delete_message_title">ಸಂದೇಶವನ್ನು ಅಳಿಸುವುದೇ?</string>
+    <string name="chat_delete_message_text">ಸಂದೇಶವನ್ನು ಶಾಶ್ವತವಾಗಿ ಅಳಿಸಲಾಗುತ್ತದೆ.</string>
+    <string name="chat_delete_failed">ಸಂದೇಶವನ್ನು ಅಳಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</string>
+    <string name="chat_copied">ನಕಲು ಮಾಡಲಾಗಿದೆ</string>
+    <string name="chat_retry_action">ಕಳುಹಿಸಲು ಮರುಪ್ರಯತ್ನಿಸಿ</string>
+    <string name="chat_action_call">ಕರೆ ಮಾಡಿ</string>
+    <string name="chat_action_contact">ಸಂಪರ್ಕವನ್ನು ತೆರೆಯಿರಿ</string>
+    <string name="chat_action_add_contact">ಸಂಪರ್ಕಗಳಿಗೆ ಸೇರಿಸಿ</string>
+
+    <string name="conversations_menu_delete">ಸಂಭಾಷಣೆಯನ್ನು ಅಳಿಸಿ</string>
+    <string name="conversations_delete_title">ಸಂಭಾಷಣೆಯನ್ನು ಅಳಿಸುವುದೇ?</string>
+    <string name="conversations_delete_text">%1$s ರೊಂದಿಗಿನ ಎಲ್ಲಾ ಸಂದೇಶಗಳನ್ನು ಶಾಶ್ವತವಾಗಿ ಅಳಿಸಲಾಗುತ್ತದೆ.</string>
+    <string name="conversations_deleted">ಸಂಭಾಷಣೆಯನ್ನು ಅಳಿಸಲಾಗಿದೆ</string>
+    <string name="conversations_delete_failed">ಸಂಭಾಷಣೆಯನ್ನು ಅಳಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</string>
+    <string name="conversations_action_settings">ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string name="conversations_menu_archive">ಆರ್ಕೈವ್</string>
+    <string name="conversations_menu_unarchive">ಅನ್ ಆರ್ಕೈವ್ ಮಾಡಿ</string>
+    <string name="conversations_menu_block">ಬ್ಲಾಕ್ ಸಂಖ್ಯೆ</string>
+    <string name="conversations_block_title">ಬ್ಲಾಕ್ ಸಂಖ್ಯೆ?</string>
+    <string name="conversations_block_text">%1$s ನಿಂದ ಸಂದೇಶಗಳನ್ನು ಮರೆಮಾಡಲಾಗುತ್ತದೆ ಮತ್ತು ನೀವು ಅಧಿಸೂಚನೆಗಳನ್ನು ಪಡೆಯುವುದಿಲ್ಲ.</string>
+    <string name="conversations_block_confirm">ನಿರ್ಬಂಧಿಸಿ</string>
+    <string name="conversations_archived">ಸಂವಾದವನ್ನು ಆರ್ಕೈವ್ ಮಾಡಲಾಗಿದೆ</string>
+    <string name="conversations_blocked">ಸಂಖ್ಯೆಯನ್ನು ನಿರ್ಬಂಧಿಸಲಾಗಿದೆ</string>
+
+    <string name="archive_title">ಆರ್ಕೈವ್</string>
+    <string name="archive_empty_title">ಆರ್ಕೈವ್ ಖಾಲಿಯಾಗಿದೆ</string>
+    <string name="archive_empty_subtitle">ನೀವು ಆರ್ಕೈವ್ ಮಾಡಿದ ಸಂವಾದಗಳು ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತವೆ</string>
+    <string name="archive_load_error">ಆರ್ಕೈವ್ ಅನ್ನು ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</string>
+
+    <string name="blocked_title">ನಿರ್ಬಂಧಿಸಿದ ಸಂಖ್ಯೆಗಳು</string>
+    <string name="blocked_empty_title">ನಿರ್ಬಂಧಿಸಿದ ಸಂಖ್ಯೆಗಳಿಲ್ಲ</string>
+    <string name="blocked_empty_subtitle">ನಿರ್ಬಂಧಿಸಿದ ಸಂಖ್ಯೆಗಳಿಂದ ಸಂದೇಶಗಳನ್ನು ಮರೆಮಾಡಲಾಗಿದೆ ಮತ್ತು ನಿಮಗೆ ತಿಳಿಸಬೇಡಿ</string>
+    <string name="blocked_unblock">ಅನಿರ್ಬಂಧಿಸಿ</string>
+    <string name="blocked_load_error">ನಿರ್ಬಂಧಿಸಲಾದ ಸಂಖ್ಯೆಗಳನ್ನು ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</string>
+
+    <string name="settings_title">ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string name="settings_section_appearance">ಗೋಚರತೆ</string>
+    <string name="settings_theme_title">ಥೀಮ್</string>
+    <string name="settings_theme_system">ವ್ಯವಸ್ಥೆ</string>
+    <string name="settings_theme_light">ಬೆಳಕು</string>
+    <string name="settings_theme_dark">ಕತ್ತಲು</string>
+    <string name="settings_dynamic_color_title">ಡೈನಾಮಿಕ್ ಬಣ್ಣಗಳು</string>
+    <string name="settings_dynamic_color_summary">Android 12 ಮತ್ತು ಹೊಸದರಲ್ಲಿ ವಾಲ್‌ಪೇಪರ್ ಬಣ್ಣಗಳನ್ನು ಬಳಸಿ</string>
+    <string name="settings_language">ಭಾಷೆ</string>
+    <string name="settings_language_system">ಸಿಸ್ಟಮ್ ಭಾಷೆ</string>
+    <string name="language_search_empty">\"%1$s\" ಗೆ ಯಾವುದೇ ಭಾಷೆಗಳು ಕಂಡುಬಂದಿಲ್ಲ</string>
+    <string name="settings_section_notifications">ಅಧಿಸೂಚನೆಗಳು</string>
+    <string name="settings_notifications_title">ಒಳಬರುವ ಸಂದೇಶ ಅಧಿಸೂಚನೆಗಳು</string>
+    <string name="settings_notifications_summary">ಹೊಸ SMS ಗಾಗಿ ಅಧಿಸೂಚನೆಗಳು ಮತ್ತು ತ್ವರಿತ ಪ್ರತ್ಯುತ್ತರವನ್ನು ತೋರಿಸಿ</string>
+    <string name="settings_notification_channel">ಸಿಸ್ಟಂ ಅಧಿಸೂಚನೆ ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string name="settings_notification_channel_summary">ಧ್ವನಿ, ಕಂಪನ ಮತ್ತು ಅಡಚಣೆ ಮಾಡಬೇಡಿ</string>
+    <string name="settings_section_default_sim">ಡೀಫಾಲ್ಟ್ ಸಿಮ್</string>
+    <string name="settings_default_sim_system">ಸಿಸ್ಟಮ್ ಡೀಫಾಲ್ಟ್</string>
+    <string name="settings_section_widgets">ಮುಖಪುಟ ಪರದೆ</string>
+    <string name="settings_add_widget_title">ವಿಜೆಟ್ ಸೇರಿಸಿ</string>
+    <string name="settings_add_widget_summary">ಹೋಮ್ ಸ್ಕ್ರೀನ್‌ನಲ್ಲಿ ಇತ್ತೀಚಿನ ಸಂಭಾಷಣೆಗಳು</string>
+    <string name="settings_section_about">ಬಗ್ಗೆ</string>
+    <string name="settings_version">ಆವೃತ್ತಿ %1$s</string>
+    <string name="settings_about_privacy">ಈ ಸಾಧನದಲ್ಲಿ ಮಾತ್ರ ಸಂದೇಶಗಳನ್ನು ಓದಲಾಗುತ್ತದೆ ಮತ್ತು ಸಂಗ್ರಹಿಸಲಾಗುತ್ತದೆ. ಅಪ್ಲಿಕೇಶನ್ ನೆಟ್‌ವರ್ಕ್‌ಗೆ ಏನನ್ನೂ ಕಳುಹಿಸುವುದಿಲ್ಲ.</string>
+
+    <string name="notification_action_reply">ಉತ್ತರಿಸು</string>
+    <string name="notification_action_mark_read">ಓದಿದಂತೆ ಗುರುತಿಸಿ</string>
+    <string name="notification_reply_label">ಸಂದೇಶ</string>
+    <string name="notification_you">ನೀವು</string>
+
+    <string name="widget_title">ಸಂದೇಶಗಳು</string>
+    <string name="widget_empty">ಇನ್ನೂ ಯಾವುದೇ ಸಂದೇಶಗಳಿಲ್ಲ</string>
+    <string name="widget_no_permission">ಸಂದೇಶಗಳಿಗೆ ಪ್ರವೇಶವಿಲ್ಲ</string>
+    <string name="widget_no_permission_hint">ಅಪ್ಲಿಕೇಶನ್ ತೆರೆಯಿರಿ ಮತ್ತು ಪ್ರವೇಶವನ್ನು ಅನುಮತಿಸಿ</string>
+    <string name="widget_description">ಹೋಮ್ ಸ್ಕ್ರೀನ್‌ನಲ್ಲಿ ಇತ್ತೀಚಿನ ಸಂಭಾಷಣೆಗಳು</string>
+    <string name="shortcut_new_message">ಹೊಸ ಸಂದೇಶ</string>
+    <string name="shortcut_archive">ಆರ್ಕೈವ್</string>
+    <string name="shortcut_chat_long">%1$s ಜೊತೆಗೆ ಚಾಟ್ ಮಾಡಿ</string>
+</resources>

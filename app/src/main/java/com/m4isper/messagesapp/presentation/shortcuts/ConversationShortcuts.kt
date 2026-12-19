@@ -9,8 +9,10 @@ import com.m4isper.messagesapp.MainActivity
 import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.domain.conversations.selectShortcutConversations
 import com.m4isper.messagesapp.domain.model.ConversationSummary
+import com.m4isper.messagesapp.presentation.common.format.displayLabel
 import com.m4isper.messagesapp.presentation.incoming.IncomingSmsNotifier
 import com.m4isper.messagesapp.presentation.intent.ACTION_OPEN_CHAT
+import com.m4isper.messagesapp.presentation.settings.withAppLanguage
 
 /**
  * Ярлыки на долгом нажатии иконки: до трёх диалогов, сначала непрочитанные,
@@ -23,7 +25,7 @@ object ConversationShortcuts {
         context: Context,
         conversations: List<ConversationSummary>,
     ) {
-        val app = context.applicationContext
+        val app = context.applicationContext.withAppLanguage()
         val shortcuts =
             selectShortcutConversations(conversations, MAX_SHORTCUTS)
                 .map { conversation -> shortcutOf(app, conversation) }
@@ -34,7 +36,7 @@ object ConversationShortcuts {
         app: Context,
         conversation: ConversationSummary,
     ): ShortcutInfoCompat {
-        val title = conversation.title.ifBlank { app.getString(R.string.conversation_unknown) }
+        val title = conversation.title.ifBlank { app.getString(R.string.conversation_unknown) }.displayLabel()
         return ShortcutInfoCompat
             .Builder(app, "chat_${conversation.threadId}")
             .setShortLabel(title)

@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Kemennadennoù</string>
+
+    <string name="search_label">Klask</string>
+    <string name="action_clear_search">Diverkañ ar c\'hlask</string>
+    <string name="action_close_search">Serriñ ar c\'hlask</string>
+    <string name="action_more">Muioc\'h a oberoù</string>
+    <string name="a11y_expanded">Astennet</string>
+    <string name="a11y_collapsed">Kouezhet</string>
+    <string name="a11y_loading_messages">O kargañ kemennadennoù</string>
+    <string name="conversations_empty_title">Kemennadenn ebet c\'hoazh</string>
+    <string name="conversations_empty_subtitle">Diskouezet e vo amañ an SMSoù deuet</string>
+    <string name="conversations_search_empty">Netra bet kavet evit “%1$s”</string>
+    <string name="conversations_load_error">N\'haller ket kargañ ar c\'hemennadennoù</string>
+    <string name="conversation_unknown">Niverenn dianav</string>
+    <string name="conversation_unread_a11y">Dilennet : %1$d</string>
+    <string name="conversation_select_prompt">Dibabit ur gaozeadenn</string>
+    <string name="retry">Adklask</string>
+
+    <string name="permission_rationale">Evit lenn ha kas kemennadennoù, aotreit mont e darempred gant SMS, darempredoù, pellgomz ha kemennadennoù</string>
+    <string name="permission_allow">Aotren</string>
+    <string name="permission_open_settings">Digeriñ an arventennoù</string>
+
+    <string name="default_sms_banner_title">N\'eo ket an arload SMS dre ziouer</string>
+    <string name="default_sms_banner_action">Lakaat evel dre ziouer</string>
+
+    <string name="chat_back">Kein</string>
+    <string name="chat_empty">Kemennadenn ebet c\'hoazh</string>
+    <string name="chat_new_hint">Skrivit ar gemennadenn gentañ</string>
+    <string name="chat_input_placeholder">Kemennadenn</string>
+    <string name="chat_send">Kas</string>
+    <string name="chat_mms_placeholder">Kemennadenn media (MMS)</string>
+    <string name="chat_status_sending">Kas</string>
+    <string name="chat_status_sent">Kas</string>
+    <string name="chat_status_delivered">Degas</string>
+    <string name="chat_status_not_delivered">N\'eo ket bet degaset</string>
+    <string name="chat_status_failed">N\'eo ket bet kaset</string>
+    <string name="chat_sim_choose_title">Kas eus</string>
+    <string name="chat_sim_default">SIM dre ziouer</string>
+    <string name="chat_sim_default_with">SIM dre ziouer (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Lakaat ar c\'hemennadennoù da vezañ an arload SMS dre ziouer da gas</string>
+    <string name="chat_send_failed_permission">Aotren mont e darempred gant SMSoù evit kas kemennadennoù</string>
+    <string name="chat_send_failed_generic">N\'eus ket bet gallet kas ar gemennadenn</string>
+    <string name="chat_load_error">N\'haller ket kargañ ar c\'hemennadennoù</string>
+
+    <string name="new_message_title">Kemennadenn nevez</string>
+    <string name="new_message_phone_label">Niverenn bellgomz</string>
+    <string name="new_message_start">Skrivañ</string>
+    <string name="cancel">Nullañ</string>
+
+    <string name="notification_channel_messages">Kemennadennoù</string>
+    <string name="notification_channel_description">SMSoù o tont</string>
+
+    <string name="date_today">Hiziv</string>
+    <string name="date_yesterday">Dec\'h</string>
+
+    <string name="delete">Dilemel</string>
+    <string name="chat_message_menu_copy">Eilañ</string>
+    <string name="chat_message_menu_delete">Dilemel</string>
+    <string name="chat_delete_message_title">Dilemel ar gemennadenn ?</string>
+    <string name="chat_delete_message_text">Dilamet e vo ar gemennadenn da viken.</string>
+    <string name="chat_delete_failed">N\'eus ket bet gallet dilemel ar gemennadenn</string>
+    <string name="chat_copied">Eilet</string>
+    <string name="chat_retry_action">Klaskit kas en-dro</string>
+    <string name="chat_action_call">Gervel</string>
+    <string name="chat_action_contact">Digeriñ an darempred</string>
+    <string name="chat_action_add_contact">Ouzhpennañ d\'an darempredoù</string>
+
+    <string name="conversations_menu_delete">Dilemel ar gaozeadenn</string>
+    <string name="conversations_delete_title">Dilemel ar gaozeadenn ?</string>
+    <string name="conversations_delete_text">An holl gemennadennoù gant %1$s a vo diverket da viskoazh.</string>
+    <string name="conversations_deleted">Dilamet eo bet ar gaozeadenn</string>
+    <string name="conversations_delete_failed">N\'eus ket bet gallet dilemel ar gaozeadenn</string>
+    <string name="conversations_action_settings">Arventennoù</string>
+    <string name="conversations_menu_archive">Diell</string>
+    <string name="conversations_menu_unarchive">Diarc\'hwel</string>
+    <string name="conversations_menu_block">Niverenn bloc\'h</string>
+    <string name="conversations_block_title">Niverenn bloc\'h ?</string>
+    <string name="conversations_block_text">Kuzhet e vo ar c\'hemennadennoù eus %1$s ha ne vo ket resevet kemennadennoù ganeoc\'h.</string>
+    <string name="conversations_block_confirm">Stankañ</string>
+    <string name="conversations_archived">Diellaouet eo ar gaozeadenn</string>
+    <string name="conversations_blocked">Niverenn stanket</string>
+
+    <string name="archive_title">Diell</string>
+    <string name="archive_empty_title">Goullo eo an dielloù</string>
+    <string name="archive_empty_subtitle">Ar c\'haozeadennoù a vo enrollet ganeoc\'h a zeuio war wel amañ</string>
+    <string name="archive_load_error">N\'eus ket bet gallet kargañ an dielloù</string>
+
+    <string name="blocked_title">Niverennoù stanket</string>
+    <string name="blocked_empty_title">Niverenn stanket ebet</string>
+    <string name="blocked_empty_subtitle">Kuzhet eo ar c\'hemennadennoù a zeu eus an niverennoù stanket ha ne gemennont ket ac\'hanoc\'h</string>
+    <string name="blocked_unblock">Distankañ</string>
+    <string name="blocked_load_error">N\'haller ket kargañ an niverennoù stanket</string>
+
+    <string name="settings_title">Arventennoù</string>
+    <string name="settings_section_appearance">Tres</string>
+    <string name="settings_theme_title">Dodenn</string>
+    <string name="settings_theme_system">Reizhiad</string>
+    <string name="settings_theme_light">Skañv</string>
+    <string name="settings_theme_dark">Teñval</string>
+    <string name="settings_dynamic_color_title">Livioù dinamek</string>
+    <string name="settings_dynamic_color_summary">Implijit livioù ar paper-moger war Android 12 ha nevesoc\'h</string>
+    <string name="settings_language">Yezh</string>
+    <string name="settings_language_system">Yezh ar reizhiad</string>
+    <string name="language_search_empty">Yezh ebet bet kavet evit “%1$s”</string>
+    <string name="settings_section_notifications">Kemennadennoù</string>
+    <string name="settings_notifications_title">Kemennadennoù kemennadennoù o tont</string>
+    <string name="settings_notifications_summary">Diskouez ar c\'hemennadennoù hag ar respontoù buan evit SMSoù nevez</string>
+    <string name="settings_notification_channel">Arventennoù kemennadennoù ar reizhiad</string>
+    <string name="settings_notification_channel_summary">Son, krenadenn ha Arabat distreiñ</string>
+    <string name="settings_section_default_sim">SIM dre ziouer</string>
+    <string name="settings_default_sim_system">Dre ziouer ar reizhiad</string>
+    <string name="settings_section_widgets">Skramm degemer</string>
+    <string name="settings_add_widget_title">Ouzhpennañ widget</string>
+    <string name="settings_add_widget_summary">Kaozeadennoù diwezhañ war ar skramm pennañ</string>
+    <string name="settings_section_about">Diwar-benn</string>
+    <string name="settings_version">Stumm %1$s</string>
+    <string name="settings_about_privacy">Lennet ha miret e vez ar c\'hemennadennoù war an dafariad-mañ hepken. Ne gas an arload netra d\'ar rouedad.</string>
+
+    <string name="notification_action_reply">Respont</string>
+    <string name="notification_action_mark_read">Merkañ evel lennet</string>
+    <string name="notification_reply_label">Kemennadenn</string>
+    <string name="notification_you">C\'hwi</string>
+
+    <string name="widget_title">Kemennadennoù</string>
+    <string name="widget_empty">Kemennadenn ebet c\'hoazh</string>
+    <string name="widget_no_permission">N\'eus ket tu da vont d\'ar c\'hemennadennoù</string>
+    <string name="widget_no_permission_hint">Digeriñ an arload ha reiñ an aotre da vont e-barzh</string>
+    <string name="widget_description">Kaozeadennoù diwezhañ war ar skramm pennañ</string>
+    <string name="shortcut_new_message">Kemennadenn nevez</string>
+    <string name="shortcut_archive">Diell</string>
+    <string name="shortcut_chat_long">Flapañ gant %1$s</string>
+</resources>

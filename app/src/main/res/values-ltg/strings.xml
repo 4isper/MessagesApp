@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Ziņuojumi</string>
+
+    <string name="search_label">Meklēt</string>
+    <string name="action_clear_search">Nūteireit mekliešonu</string>
+    <string name="action_close_search">Slēgt mekliešonu</string>
+    <string name="action_more">Vairuok darbeibu .</string>
+    <string name="a11y_expanded">Paplašynuots</string>
+    <string name="a11y_collapsed">Sabrukuse</string>
+    <string name="a11y_loading_messages">Ziņu īluodeišona .</string>
+    <string name="conversations_empty_title">Vēļ nav ziņu .</string>
+    <string name="conversations_empty_subtitle">Īīmūšī SMS pasaruodeis ite .</string>
+    <string name="conversations_search_empty">Nikas nav atrosts par “%1$s”</string>
+    <string name="conversations_load_error">Navarēja īluodēt zinis .</string>
+    <string name="conversation_unknown">Nazynoms skaits .</string>
+    <string name="conversation_unread_a11y">Nalaseits: %1$d</string>
+    <string name="conversation_select_prompt">Izlaseit sarunu .</string>
+    <string name="retry">Atkuortuoti raudzeit</string>
+
+    <string name="permission_rationale">Kab skaiteitu i syuteitu zinis, atļaujiet pīkļuvi SMS, kontaktim, telefonam i paziņuojumim .</string>
+    <string name="permission_allow">Atļaut</string>
+    <string name="permission_open_settings">Atvērt īstatejumus .</string>
+
+    <string name="default_sms_banner_title">100 doc#1159 Nav nūklusātuo SMS līta .</string>
+    <string name="default_sms_banner_action">Īstateit kai nūklusātū</string>
+
+    <string name="chat_back">Mugura</string>
+    <string name="chat_empty">Vēļ nav ziņu .</string>
+    <string name="chat_new_hint">Uzroksti pyrmū ziņu .</string>
+    <string name="chat_input_placeholder">Ziņa</string>
+    <string name="chat_send">Syuteit</string>
+    <string name="chat_mms_placeholder">Medeju ziņuojums (MMS)</string>
+    <string name="chat_status_sending">Syuteišona .</string>
+    <string name="chat_status_sent">Nūsyuteits</string>
+    <string name="chat_status_delivered">Pīguoduots</string>
+    <string name="chat_status_not_delivered">Nav pīguoduots .</string>
+    <string name="chat_status_failed">Nav nūsyuteits .</string>
+    <string name="chat_sim_choose_title">Syuteit nu .</string>
+    <string name="chat_sim_default">Nuklusātuo SIM karte</string>
+    <string name="chat_sim_default_with">Nuklusātais SIM (%1$s)</string>
+    <string name="chat_sim_fallback">Karta %1$d</string>
+    <string name="chat_send_failed_not_default">100 doc#1159 Padareit Ziņus par nūklusātū SMS lītu , kū syuteit .</string>
+    <string name="chat_send_failed_permission">100 doc#1281 Atļaut SMS pīkļuvi ziņu nūsyuteišonai .</string>
+    <string name="chat_send_failed_generic">Navarēja nūsyuteit ziņu .</string>
+    <string name="chat_load_error">Navarēja īluodēt zinis .</string>
+
+    <string name="new_message_title">Jauns viestejums .</string>
+    <string name="new_message_phone_label">Telepona numurs .</string>
+    <string name="new_message_start">Raksteit</string>
+    <string name="cancel">atceļt</string>
+
+    <string name="notification_channel_messages">Ziņuojumi</string>
+    <string name="notification_channel_description">Īnuokūšais SMS .</string>
+
+    <string name="date_today">Šudiņ</string>
+    <string name="date_yesterday">Vakardīne</string>
+
+    <string name="delete">Izdzēst</string>
+    <string name="chat_message_menu_copy">Kopeja .</string>
+    <string name="chat_message_menu_delete">Izdzēst</string>
+    <string name="chat_delete_message_title">Dzēst ziņu?</string>
+    <string name="chat_delete_message_text">Ziņuojums tiks izdzāsts iz vysim laikim.</string>
+    <string name="chat_delete_failed">Navarēja izdzēst ziņu .</string>
+    <string name="chat_copied">Pīraksteits</string>
+    <string name="chat_retry_action">Atkuortuoti raudzeit nūsyuteit</string>
+    <string name="chat_action_call">Zvaneit</string>
+    <string name="chat_action_contact">Atvārts kontakts .</string>
+    <string name="chat_action_add_contact">Pīvīnuot kontaktim .</string>
+
+    <string name="conversations_menu_delete">Izdzēst sarunu</string>
+    <string name="conversations_delete_title">Izdzēst sarunu?</string>
+    <string name="conversations_delete_text">Vysi ziņuojumi ar %1$s tiks izdzāsti iz vysim laikim.</string>
+    <string name="conversations_deleted">Saruna izdzāsta .</string>
+    <string name="conversations_delete_failed">Navarēja izdzēst sarunu .</string>
+    <string name="conversations_action_settings">Īstatejumi</string>
+    <string name="conversations_menu_archive">Arhivs</string>
+    <string name="conversations_menu_unarchive">Atarhivēt</string>
+    <string name="conversations_menu_block">Bloka numurs .</string>
+    <string name="conversations_block_title">Bloka numurs?</string>
+    <string name="conversations_block_text">Ziņuojumi nu %1$s tiks nūslāpti i jius nasajimsit paziņuojumus.</string>
+    <string name="conversations_block_confirm">Blokēt</string>
+    <string name="conversations_archived">Saruna arhivāta .</string>
+    <string name="conversations_blocked">Numers blokāts .</string>
+
+    <string name="archive_title">Arhivs</string>
+    <string name="archive_empty_title">Arhivs ir tukšs .</string>
+    <string name="archive_empty_subtitle">100 doc#1159 Sarunys , kurys tu arhivēsi , pasaruodeis ite .</string>
+    <string name="archive_load_error">Navarēja īluodēt arhivu .</string>
+
+    <string name="blocked_title">Blokeiti numuri .</string>
+    <string name="blocked_empty_title">Nav blokātu numuru .</string>
+    <string name="blocked_empty_subtitle">100 doc#1159 Ziņuos nu blokātim numurim ir nūslāptys i napaziņoj jūs .</string>
+    <string name="blocked_unblock">Atblokuot</string>
+    <string name="blocked_load_error">Navarēja īluodēt blokātūs numurus .</string>
+
+    <string name="settings_title">Īstatejumi</string>
+    <string name="settings_section_appearance">Izskots</string>
+    <string name="settings_theme_title">Tema</string>
+    <string name="settings_theme_system">Sistema</string>
+    <string name="settings_theme_light">Vīgls</string>
+    <string name="settings_theme_dark">Tymss</string>
+    <string name="settings_dynamic_color_title">Dinamiskuos kruosys .</string>
+    <string name="settings_dynamic_color_summary">Izmontojit tapešu kruosys Android 12 i jaunuokūs .</string>
+    <string name="settings_language">Volūda</string>
+    <string name="settings_language_system">Sistemys volūda .</string>
+    <string name="language_search_empty">Nav atrostys volūdys “%1$s”</string>
+    <string name="settings_section_notifications">Paziņuojumi</string>
+    <string name="settings_notifications_title">Īnuokūšūs ziņu paziņuojumi .</string>
+    <string name="settings_notifications_summary">Rōdeit paziņōjumus un dreizu atbiļdi uz jaunim SMS .</string>
+    <string name="settings_notification_channel">Sistemys paziņuojumu īstatejumi .</string>
+    <string name="settings_notification_channel_summary">Skaņa, vibracejis i Natraucej .</string>
+    <string name="settings_section_default_sim">Nuklusātuo SIM karte</string>
+    <string name="settings_default_sim_system">Sistemys nūklusājums</string>
+    <string name="settings_section_widgets">Sātys ekrans .</string>
+    <string name="settings_add_widget_title">Pīvīnuot vīdžetu</string>
+    <string name="settings_add_widget_summary">Pādejuos sarunys sātys ekranā .</string>
+    <string name="settings_section_about">Par</string>
+    <string name="settings_version">Verseja %1$s</string>
+    <string name="settings_about_privacy">Ziņuojumi teik skaiteiti i globuoti tikai itamā īreicē. App nikuo nasyuta iz teiklu.</string>
+
+    <string name="notification_action_reply">Atbiļdēt</string>
+    <string name="notification_action_mark_read">Atzeimoj kai skaiteitu .</string>
+    <string name="notification_reply_label">Ziņa</string>
+    <string name="notification_you">Tu</string>
+
+    <string name="widget_title">Ziņuojumi</string>
+    <string name="widget_empty">Vēļ nav ziņu .</string>
+    <string name="widget_no_permission">100 doc#1159 Nav pīejis ziņuojumim .</string>
+    <string name="widget_no_permission_hint">100 doc#1163 atverit lītuotni i atļaut pīkļyut .</string>
+    <string name="widget_description">Pādejuos sarunys sātys ekranā .</string>
+    <string name="shortcut_new_message">Jauns viestejums .</string>
+    <string name="shortcut_archive">Arhivs</string>
+    <string name="shortcut_chat_long">Čats ar %1$s .</string>
+</resources>

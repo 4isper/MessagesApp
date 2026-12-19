@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Messatges</string>
+
+    <string name="search_label">Cercar</string>
+    <string name="action_clear_search">Suprimir la recèrca</string>
+    <string name="action_close_search">Barrar la recèrca</string>
+    <string name="action_more">Mai d\'accions</string>
+    <string name="a11y_expanded">Espandit</string>
+    <string name="a11y_collapsed">Esfondrat</string>
+    <string name="a11y_loading_messages">En cargament de messatges</string>
+    <string name="conversations_empty_title">Pas de messatge encara</string>
+    <string name="conversations_empty_subtitle">Los SMS entrants apareisseràn aicí</string>
+    <string name="conversations_search_empty">Pas res trobat per « %1$s »</string>
+    <string name="conversations_load_error">Impossible de cargar los messatges</string>
+    <string name="conversation_unknown">Nombre desconegut</string>
+    <string name="conversation_unread_a11y">Pas legit : %1$d</string>
+    <string name="conversation_select_prompt">Seleccionatz una convèrsa</string>
+    <string name="retry">Tornatz ensajar</string>
+
+    <string name="permission_rationale">Per legir e mandar de messatges, permetre l\'accès als SMS, als contactes, al telefòn e a las notificacions</string>
+    <string name="permission_allow">Permetre</string>
+    <string name="permission_open_settings">Dobrir los paramètres</string>
+
+    <string name="default_sms_banner_title">Pas l\'aplicacion SMS per defaut</string>
+    <string name="default_sms_banner_action">Definir per defaut</string>
+
+    <string name="chat_back">Arrièr</string>
+    <string name="chat_empty">Pas de messatge encara</string>
+    <string name="chat_new_hint">Escrivètz lo primièr messatge</string>
+    <string name="chat_input_placeholder">Messatge</string>
+    <string name="chat_send">Mandar</string>
+    <string name="chat_mms_placeholder">Messatge multimèdia (MMS)</string>
+    <string name="chat_status_sending">Enviant</string>
+    <string name="chat_status_sent">Enviat</string>
+    <string name="chat_status_delivered">Liurat</string>
+    <string name="chat_status_not_delivered">Pas liurat</string>
+    <string name="chat_status_failed">Pas mandat</string>
+    <string name="chat_sim_choose_title">Mandar dempuèi</string>
+    <string name="chat_sim_default">SIM per defaut</string>
+    <string name="chat_sim_default_with">SIM per defaut (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Fasètz dels messatges l\'aplicacion SMS per defaut per mandar</string>
+    <string name="chat_send_failed_permission">Autorizar l\'accès SMS per mandar de messatges</string>
+    <string name="chat_send_failed_generic">Poguèt pas mandar lo messatge</string>
+    <string name="chat_load_error">Impossible de cargar los messatges</string>
+
+    <string name="new_message_title">Messatge novèl</string>
+    <string name="new_message_phone_label">Numèro de telefòn</string>
+    <string name="new_message_start">Escriure</string>
+    <string name="cancel">Anullar</string>
+
+    <string name="notification_channel_messages">Messatges</string>
+    <string name="notification_channel_description">SMS entrant</string>
+
+    <string name="date_today">Uèi</string>
+    <string name="date_yesterday">Ièr</string>
+
+    <string name="delete">Escafar</string>
+    <string name="chat_message_menu_copy">Còpia</string>
+    <string name="chat_message_menu_delete">Escafar</string>
+    <string name="chat_delete_message_title">Suprimir lo messatge?</string>
+    <string name="chat_delete_message_text">Lo messatge serà suprimit definitivament.</string>
+    <string name="chat_delete_failed">Poguèt pas suprimir lo messatge</string>
+    <string name="chat_copied">Copiat</string>
+    <string name="chat_retry_action">Tornatz ensajar de mandar</string>
+    <string name="chat_action_call">Sonar</string>
+    <string name="chat_action_contact">Dobrir lo contacte</string>
+    <string name="chat_action_add_contact">Apondre als contactes</string>
+
+    <string name="conversations_menu_delete">Suprimir la convèrsa</string>
+    <string name="conversations_delete_title">Suprimir la convèrsa?</string>
+    <string name="conversations_delete_text">Totes los messatges amb %1$s seràn suprimits definitivament.</string>
+    <string name="conversations_deleted">Convèrsa suprimida</string>
+    <string name="conversations_delete_failed">Poguèt pas suprimir la convèrsa</string>
+    <string name="conversations_action_settings">Paramètres</string>
+    <string name="conversations_menu_archive">Archiu</string>
+    <string name="conversations_menu_unarchive">Desarchivatz</string>
+    <string name="conversations_menu_block">Numèro de blòc</string>
+    <string name="conversations_block_title">Numèro de blòc?</string>
+    <string name="conversations_block_text">Los messatges dempuèi %1$s seràn amagats e recebretz pas de notificacions.</string>
+    <string name="conversations_block_confirm">Blocar</string>
+    <string name="conversations_archived">Convèrsa archivada</string>
+    <string name="conversations_blocked">Numèro blocat</string>
+
+    <string name="archive_title">Archiu</string>
+    <string name="archive_empty_title">L\'archiu es vuèg</string>
+    <string name="archive_empty_subtitle">Las convèrsas qu\'archivatz apareisseràn aicí</string>
+    <string name="archive_load_error">Poguèt pas cargar l\'archiu</string>
+
+    <string name="blocked_title">Numèros blocats</string>
+    <string name="blocked_empty_title">Cap de numèro blocat</string>
+    <string name="blocked_empty_subtitle">Los messatges dels numèros blocats son amagats e vos avisan pas</string>
+    <string name="blocked_unblock">Desblocar</string>
+    <string name="blocked_load_error">Impossible de cargar los numèros blocats</string>
+
+    <string name="settings_title">Paramètres</string>
+    <string name="settings_section_appearance">Aparicion</string>
+    <string name="settings_theme_title">Tèma</string>
+    <string name="settings_theme_system">Sistèma</string>
+    <string name="settings_theme_light">Lum</string>
+    <string name="settings_theme_dark">Fosc</string>
+    <string name="settings_dynamic_color_title">Colors dinamicas</string>
+    <string name="settings_dynamic_color_summary">Utilizatz las colors del fons de pantalha sus Android 12 e mai novèl</string>
+    <string name="settings_language">Lenga</string>
+    <string name="settings_language_system">Lenga del sistèma</string>
+    <string name="language_search_empty">Cap de lenga pas trobada per « %1$s »</string>
+    <string name="settings_section_notifications">Notificacions</string>
+    <string name="settings_notifications_title">Notificacions de messatge entrant</string>
+    <string name="settings_notifications_summary">Afichar las notificacions e la responsa rapida pels SMS novèls</string>
+    <string name="settings_notification_channel">Paramètres de notificacion del sistèma</string>
+    <string name="settings_notification_channel_summary">Son, vibracion e Destorbar pas</string>
+    <string name="settings_section_default_sim">SIM per defaut</string>
+    <string name="settings_default_sim_system">Per defaut del sistèma</string>
+    <string name="settings_section_widgets">Ecran d\'acuèlh</string>
+    <string name="settings_add_widget_title">Apondre un widget</string>
+    <string name="settings_add_widget_summary">De convèrsas recentas sus l\'ecran d\'acuèlh</string>
+    <string name="settings_section_about">A prepaus</string>
+    <string name="settings_version">Version %1$s</string>
+    <string name="settings_about_privacy">Los messatges son legits e enregistrats sonque sus aqueste periferic. L\'aplicacion manda pas res a la ret.</string>
+
+    <string name="notification_action_reply">Respondre</string>
+    <string name="notification_action_mark_read">Marcar coma legit</string>
+    <string name="notification_reply_label">Messatge</string>
+    <string name="notification_you">Tu</string>
+
+    <string name="widget_title">Messatges</string>
+    <string name="widget_empty">Pas de messatge encara</string>
+    <string name="widget_no_permission">Pas d\'accès als messatges</string>
+    <string name="widget_no_permission_hint">Dobrissètz l\'aplicacion e permetètz l\'accès</string>
+    <string name="widget_description">De convèrsas recentas sus l\'ecran d\'acuèlh</string>
+    <string name="shortcut_new_message">Messatge novèl</string>
+    <string name="shortcut_archive">Archiu</string>
+    <string name="shortcut_chat_long">Charrar amb %1$s</string>
+</resources>

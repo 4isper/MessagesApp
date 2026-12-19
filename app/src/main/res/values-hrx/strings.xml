@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Messages</string>
+
+    <string name="search_label">Suuche</string>
+    <string name="action_clear_search">Klaar suuchung</string>
+    <string name="action_close_search">Ti suuchung xliise</string>
+    <string name="action_more">Mee aktsioone</string>
+    <string name="a11y_expanded">Ferkreest</string>
+    <string name="a11y_collapsed">Kolaps</string>
+    <string name="a11y_loading_messages">Ti notisye laate</string>
+    <string name="conversations_empty_title">Noch khee notisye</string>
+    <string name="conversations_empty_subtitle">Inkomënde SMS tuun hier xteen .</string>
+    <string name="conversations_search_empty">Niks kefun fer “%1$s”</string>
+    <string name="conversations_load_error">Konnt net ti notisye laate</string>
+    <string name="conversation_unknown">Unbekannt nummer</string>
+    <string name="conversation_unread_a11y">Unkelees: %1$d</string>
+    <string name="conversation_select_prompt">Tuu een kexpreech raus suuche .</string>
+    <string name="retry">Noch mool probeere</string>
+
+    <string name="permission_rationale">Fer ti notisye leese un se xike, erlaupe tas tuu SMS, kontakte, telefoon un notisye .</string>
+    <string name="permission_allow">Erlaupe</string>
+    <string name="permission_open_settings">Instellungen uf mache</string>
+
+    <string name="default_sms_banner_title">Niks ti standard SMS app .</string>
+    <string name="default_sms_banner_action">Sets als standard</string>
+
+    <string name="chat_back">Tsurik</string>
+    <string name="chat_empty">Noch khee notisye</string>
+    <string name="chat_new_hint">Xrayp ti eyerst pexeet .</string>
+    <string name="chat_input_placeholder">Pexeet</string>
+    <string name="chat_send">Xike</string>
+    <string name="chat_mms_placeholder">Mëdia Notisye (MMS)</string>
+    <string name="chat_status_sending">Sende</string>
+    <string name="chat_status_sent">Kexikt</string>
+    <string name="chat_status_delivered">Keliwert</string>
+    <string name="chat_status_not_delivered">Nicht geliefert</string>
+    <string name="chat_status_failed">Nicht kexikt</string>
+    <string name="chat_sim_choose_title">Send fon</string>
+    <string name="chat_sim_default">Standart SIM</string>
+    <string name="chat_sim_default_with">Standart SIM (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Mach ti Messages ti standard SMS-app fer se xike .</string>
+    <string name="chat_send_failed_permission">Erlaupe SMS-akses fer ti notisye se xike</string>
+    <string name="chat_send_failed_generic">Konnt ti pexeet nët xike</string>
+    <string name="chat_load_error">Konnt net ti notisye laate</string>
+
+    <string name="new_message_title">Neue notisye</string>
+    <string name="new_message_phone_label">Telefoon numer</string>
+    <string name="new_message_start">Xraype</string>
+    <string name="cancel">ap saan</string>
+
+    <string name="notification_channel_messages">Messages</string>
+    <string name="notification_channel_description">Inkommende SMS</string>
+
+    <string name="date_today">Hayt</string>
+    <string name="date_yesterday">Këste</string>
+
+    <string name="delete">Aus lose</string>
+    <string name="chat_message_menu_copy">Kopie</string>
+    <string name="chat_message_menu_delete">Aus lose</string>
+    <string name="chat_delete_message_title">Lëse ti notisye?</string>
+    <string name="chat_delete_message_text">Ti notisye wëre permanënt aus kexproch.</string>
+    <string name="chat_delete_failed">Konnt ti notisye nët aus lëye</string>
+    <string name="chat_copied">Kopiert</string>
+    <string name="chat_retry_action">Probeer noch mool se xike</string>
+    <string name="chat_action_call">Ruufe</string>
+    <string name="chat_action_contact">Kontakt uf mache</string>
+    <string name="chat_action_add_contact">Kontakte hiner lose</string>
+
+    <string name="conversations_menu_delete">Lëst ti kexpreech</string>
+    <string name="conversations_delete_title">Lëse ti kexpreech?</string>
+    <string name="conversations_delete_text">Al ti notisye mit %1$s wëre permanënt aus kexmis.</string>
+    <string name="conversations_deleted">Kexpreech is aus kexmis këp</string>
+    <string name="conversations_delete_failed">Konnt tas kexpreech nët aus lëye</string>
+    <string name="conversations_action_settings">Instellungen</string>
+    <string name="conversations_menu_archive">Arkiw</string>
+    <string name="conversations_menu_unarchive">Unarxiif</string>
+    <string name="conversations_menu_block">Blok nummer</string>
+    <string name="conversations_block_title">Blok nummer?</string>
+    <string name="conversations_block_text">Ti notisye fon %1$s wëre ferxtekelt un tuu kriist khee notisye.</string>
+    <string name="conversations_block_confirm">Halt piite</string>
+    <string name="conversations_archived">Ti kexpreech is arxiweyert kep</string>
+    <string name="conversations_blocked">Numer ferxtek</string>
+
+    <string name="archive_title">Arkiw</string>
+    <string name="archive_empty_title">Arkiif is leetich</string>
+    <string name="archive_empty_subtitle">Ti kexpreeche woos tuu arkiwiirst, tuun too xteen .</string>
+    <string name="archive_load_error">Konnt tas Arkiif nët laate</string>
+
+    <string name="blocked_title">Blokeerte nummer</string>
+    <string name="blocked_empty_title">Keen bloke nummer</string>
+    <string name="blocked_empty_subtitle">Ti notisye fon te ferxtekne numer sin ferxtekelt un tuun tich nët pekhant mache .</string>
+    <string name="blocked_unblock">Unblokeere</string>
+    <string name="blocked_load_error">Konnt net ti ferxtekne numer laate</string>
+
+    <string name="settings_title">Instellungen</string>
+    <string name="settings_section_appearance">Aus siin</string>
+    <string name="settings_theme_title">Theeme</string>
+    <string name="settings_theme_system">Sisteem</string>
+    <string name="settings_theme_light">Licht</string>
+    <string name="settings_theme_dark">Tunkel</string>
+    <string name="settings_dynamic_color_title">Dynamixe farwe</string>
+    <string name="settings_dynamic_color_summary">Tuu ti farwe fon te tapete fon Android 12 un nayere penutse .</string>
+    <string name="settings_language">Xprooch</string>
+    <string name="settings_language_system">Sisteem xprooch</string>
+    <string name="language_search_empty">Keen xprooche sin fer “%1$s” kefun kep.</string>
+    <string name="settings_section_notifications">Notifikatsioone</string>
+    <string name="settings_notifications_title">Inkomënde notisye fon te notisye</string>
+    <string name="settings_notifications_summary">Tsaych notisye un xnël antwort fer naye SMS .</string>
+    <string name="settings_notification_channel">Sisteem notifikatsioons instellunge</string>
+    <string name="settings_notification_channel_summary">Klang, vibratsioon un Nicht xpoote</string>
+    <string name="settings_section_default_sim">Standart SIM</string>
+    <string name="settings_default_sim_system">Systeem standard</string>
+    <string name="settings_section_widgets">Hauptskrëm</string>
+    <string name="settings_add_widget_title">Widget hinzufügen</string>
+    <string name="settings_add_widget_summary">Rexënt kexpreeche uf te haupt sayt .</string>
+    <string name="settings_section_about">Iwich</string>
+    <string name="settings_version">Wersioon %1$s</string>
+    <string name="settings_about_privacy">Ti notisye wëre ploos in tiise apteelung keleest un kexpaart. Ti app xikt niks fer tas network.</string>
+
+    <string name="notification_action_reply">Antworte</string>
+    <string name="notification_action_mark_read">Markiire wii keleest</string>
+    <string name="notification_reply_label">Pexeet</string>
+    <string name="notification_you">Tuu</string>
+
+    <string name="widget_title">Messages</string>
+    <string name="widget_empty">Noch khee notisye</string>
+    <string name="widget_no_permission">Keen akses tsu te notisye .</string>
+    <string name="widget_no_permission_hint">Tuu ti applicatsioon uf mache un erlaupe tas .</string>
+    <string name="widget_description">Rexënt kexpreeche uf te haupt sayt .</string>
+    <string name="shortcut_new_message">Neue notisye</string>
+    <string name="shortcut_archive">Arkiw</string>
+    <string name="shortcut_chat_long">Xprech mit %1$s</string>
+</resources>

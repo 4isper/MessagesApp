@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Shɛɛ Saji</string>
+
+    <string name="search_label">Taomɔ</string>
+    <string name="action_clear_search">Tsɔɔmɔ taomɔ</string>
+    <string name="action_close_search">Ŋmɛɛ taomɔ</string>
+    <string name="action_more">Nifeemɔi babaoo</string>
+    <string name="a11y_expanded">Alɛɛ mli</string>
+    <string name="a11y_collapsed">Egbee shi</string>
+    <string name="a11y_loading_messages">Shɛɛ saji ni akɛwoɔ mli</string>
+    <string name="conversations_empty_title">Shɛɛ sane ko bɛ lolo</string>
+    <string name="conversations_empty_subtitle">SMS ni baa lɛ baaje kpo yɛ biɛ</string>
+    <string name="conversations_search_empty">Anaaa nɔ ko kɛha “%1$s”</string>
+    <string name="conversations_load_error">Enyɛɛɛ ekɛ shɛɛ saji awo mli</string>
+    <string name="conversation_unknown">Yibɔ ni aleee</string>
+    <string name="conversation_unread_a11y">Akaneko: %1$d</string>
+    <string name="conversation_select_prompt">Halamɔ sanegbaa ko</string>
+    <string name="retry">Kaa ekoŋŋ</string>
+
+    <string name="permission_rationale">Kɛji ootao ni okane ni okɛ shɛɛ saji amaje lɛ, ha ni onine ashɛ SMS, mɛi ni okɛ amɛ wieɔ, tɛlifoŋ kɛ adafitswaa nɔ</string>
+    <string name="permission_allow">Ŋmɛɛ gbɛ</string>
+    <string name="permission_open_settings">Gbelemɔ gbɛjianɔtoo lɛ</string>
+
+    <string name="default_sms_banner_title">Jeee SMS app ni yɔɔ tsutsu lɛ</string>
+    <string name="default_sms_banner_action">Too akɛ shishijee</string>
+
+    <string name="chat_back">Sɛɛ</string>
+    <string name="chat_empty">Shɛɛ sane ko bɛ lolo</string>
+    <string name="chat_new_hint">Ŋmaa klɛŋklɛŋ sane lɛ</string>
+    <string name="chat_input_placeholder">Mɛsaji</string>
+    <string name="chat_send">Keya</string>
+    <string name="chat_mms_placeholder">Shɛɛ sane (MMS)</string>
+    <string name="chat_status_sending">Amajemɔ</string>
+    <string name="chat_status_sent">Kɛya</string>
+    <string name="chat_status_delivered">Jie</string>
+    <string name="chat_status_not_delivered">Akɛhãaa</string>
+    <string name="chat_status_failed">Akɛmajeee</string>
+    <string name="chat_sim_choose_title">Maje kɛjɛ</string>
+    <string name="chat_sim_default">SIM ni yɔɔ momo</string>
+    <string name="chat_sim_default_with">SIM ni yɔɔ momo (%1$s)</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Ha Shɛɛ Saji afee SMS app ni akɛmajeɔ</string>
+    <string name="chat_send_failed_permission">Ha SMS hegbɛ ni akɛ shɛɛ saji amaje</string>
+    <string name="chat_send_failed_generic">Enyɛɛɛ ekɛ sane lɛ amaje</string>
+    <string name="chat_load_error">Enyɛɛɛ ekɛ shɛɛ saji awo mli</string>
+
+    <string name="new_message_title">Shɛɛ sane hee</string>
+    <string name="new_message_phone_label">Tɛlifon nɔmba</string>
+    <string name="new_message_start">Ŋmaa</string>
+    <string name="cancel">foo mli</string>
+
+    <string name="notification_channel_messages">Shɛɛ Saji</string>
+    <string name="notification_channel_description">SMS ni baa</string>
+
+    <string name="date_today">Ŋmene</string>
+    <string name="date_yesterday">Nyɛ</string>
+
+    <string name="delete">Foomli</string>
+    <string name="chat_message_menu_copy">Kopi</string>
+    <string name="chat_message_menu_delete">Foomli</string>
+    <string name="chat_delete_message_title">Jiemɔ shɛɛ sane lɛ?</string>
+    <string name="chat_delete_message_text">Abaajie sane lɛ kɛjɛ mli kwraa.</string>
+    <string name="chat_delete_failed">Enyɛɛɛ ejie sane lɛ</string>
+    <string name="chat_copied">Afee kɔpi</string>
+    <string name="chat_retry_action">Kaa ni okɛmaje ekoŋŋ</string>
+    <string name="chat_action_call">Tswaa</string>
+    <string name="chat_action_contact">Gbelemɔ sanegbaa</string>
+    <string name="chat_action_add_contact">Kɛfata mɛi ni okɛ amɛ wieɔ lɛ ahe</string>
+
+    <string name="conversations_menu_delete">Gbalamɔ sanegbaa lɛ</string>
+    <string name="conversations_delete_title">Jiemɔ sanegbaa lɛ?</string>
+    <string name="conversations_delete_text">Abaajie shɛɛ saji fɛɛ ni %1$s yɔɔ mli lɛ kwraa.</string>
+    <string name="conversations_deleted">Ajie sanegbaa lɛ</string>
+    <string name="conversations_delete_failed">Enyɛɛɛ ejie sanegbaa lɛ</string>
+    <string name="conversations_action_settings">Hetooi</string>
+    <string name="conversations_menu_archive">Nitoohe</string>
+    <string name="conversations_menu_unarchive">Ajie nibii ni ato</string>
+    <string name="conversations_menu_block">Blɔki yibɔ</string>
+    <string name="conversations_block_title">Blɔki yibɔ?</string>
+    <string name="conversations_block_text">Shɛɛ saji ni jɛ %1$s lɛ baafee nɔ ni akɛtee ni onine shɛɛɛ adafitswaa nɔ.</string>
+    <string name="conversations_block_confirm">Tsi</string>
+    <string name="conversations_archived">Akɛ sanegbaa lɛ to</string>
+    <string name="conversations_blocked">Yibɔ ni atsĩ naa</string>
+
+    <string name="archive_title">Nitoohe</string>
+    <string name="archive_empty_title">Nɔ ko bɛ nitoohe lɛ</string>
+    <string name="archive_empty_subtitle">Sanegbaai ni okɛto lɛ baaje kpo yɛ biɛ</string>
+    <string name="archive_load_error">Enyɛɛɛ ekɛ nibii ni ato lɛ awo mli</string>
+
+    <string name="blocked_title">Yibɔi ni atsĩ naa</string>
+    <string name="blocked_empty_title">Yibɔi ni atsĩii bɛ</string>
+    <string name="blocked_empty_subtitle">Akɛ shɛɛ saji ni jɛ nɔmbai ni atsĩ naa lɛ amli lɛ etee ni amɛtswaaa ole</string>
+    <string name="blocked_unblock">Gbelemɔ</string>
+    <string name="blocked_load_error">Enyɛɛɛ ekɛ yibɔi ni atsĩ naa lɛ awo mli</string>
+
+    <string name="settings_title">Hetooi</string>
+    <string name="settings_section_appearance">Bɔni oyɔɔ</string>
+    <string name="settings_theme_title">Saneyitso</string>
+    <string name="settings_theme_system">Gbɛjianɔtoo</string>
+    <string name="settings_theme_light">Kane</string>
+    <string name="settings_theme_dark">Duŋ</string>
+    <string name="settings_dynamic_color_title">Sui ni tsakeɔ</string>
+    <string name="settings_dynamic_color_summary">Kɛ tsɔne lɛ he sui ni yɔɔ Android 12 kɛ nɔ ni fe nakai lɛ atsu nii</string>
+    <string name="settings_language">Wiemɔ</string>
+    <string name="settings_language_system">Gbɛjianɔtoo wiemɔ</string>
+    <string name="language_search_empty">Anaaa wiemɔ ko kɛha “%1$s”</string>
+    <string name="settings_section_notifications">Adafitswai</string>
+    <string name="settings_notifications_title">Shɛɛ sane ni miiba lɛ he adafitswaa</string>
+    <string name="settings_notifications_summary">Tsɔɔmɔ adafitswaa kɛ hetoo oya kɛha SMS hee</string>
+    <string name="settings_notification_channel">Gbɛjianɔtoo adafitswaa gbɛjianɔtoo</string>
+    <string name="settings_notification_channel_summary">Gbee, vibration kɛ Kaagbala Mɔ naa</string>
+    <string name="settings_section_default_sim">SIM ni yɔɔ momo</string>
+    <string name="settings_default_sim_system">Gbɛjianɔtoo lɛ shishijee</string>
+    <string name="settings_section_widgets">Shia skrin</string>
+    <string name="settings_add_widget_title">Kɛ nibii afata he</string>
+    <string name="settings_add_widget_summary">Sanegbaai ni eba nyɛsɛɛ nɛɛ yɛ shia skrin lɛ nɔ</string>
+    <string name="settings_section_about">Ehe</string>
+    <string name="settings_version">Henɔ %1$s</string>
+    <string name="settings_about_privacy">Akaneɔ shɛɛ saji ni akɛtoɔ tsɔne nɛɛ pɛ nɔ. App lɛ kɛ nɔ ko emajeee network lɛ.</string>
+
+    <string name="notification_action_reply">Hetoohamɔ</string>
+    <string name="notification_action_mark_read">Kadimɔ akɛ akane</string>
+    <string name="notification_reply_label">Mɛsaji</string>
+    <string name="notification_you">Bó</string>
+
+    <string name="widget_title">Shɛɛ Saji</string>
+    <string name="widget_empty">Shɛɛ sane ko bɛ lolo</string>
+    <string name="widget_no_permission">Shɛɛ saji ahe gbɛ bɛ</string>
+    <string name="widget_no_permission_hint">Gbelemɔ app lɛ ni oha mɔ ko abote mli</string>
+    <string name="widget_description">Sanegbaai ni eba nyɛsɛɛ nɛɛ yɛ shia skrin lɛ nɔ</string>
+    <string name="shortcut_new_message">Shɛɛ sane hee</string>
+    <string name="shortcut_archive">Nitoohe</string>
+    <string name="shortcut_chat_long">Wiemɔ kɛ %1$s</string>
+</resources>

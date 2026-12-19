@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Ba messages</string>
+
+    <string name="search_label">Koluka</string>
+    <string name="action_clear_search">Boluki ya polele</string>
+    <string name="action_close_search">Bokanga boluki</string>
+    <string name="action_more">Misala mingi</string>
+    <string name="a11y_expanded">Epanzani</string>
+    <string name="a11y_collapsed">Ekweaki</string>
+    <string name="a11y_loading_messages">Kokɔtisa ba messages</string>
+    <string name="conversations_empty_title">Messages moko te nanu</string>
+    <string name="conversations_empty_subtitle">SMS oyo ekoya ekobima awa</string>
+    <string name="conversations_search_empty">Eloko moko te ezwami mpo na “%1$s” .</string>
+    <string name="conversations_load_error">Ekokaki te ko charger ba messages</string>
+    <string name="conversation_unknown">Motango eyebani te</string>
+    <string name="conversation_unread_a11y">Etangami te: %1$d</string>
+    <string name="conversation_select_prompt">Poná lisolo moko</string>
+    <string name="retry">Meká lisusu</string>
+
+    <string name="permission_rationale">Mpo na kotanga mpe kotinda ba messages, tika accès na SMS, ba contacts, téléphone mpe ba notifications</string>
+    <string name="permission_allow">Kopesa nzela</string>
+    <string name="permission_open_settings">Fungola ba paramètres</string>
+
+    <string name="default_sms_banner_title">Te appli SMS ya default</string>
+    <string name="default_sms_banner_action">Set lokola default</string>
+
+    <string name="chat_back">Mukongo</string>
+    <string name="chat_empty">Messages moko te nanu</string>
+    <string name="chat_new_hint">Komá nsango ya liboso</string>
+    <string name="chat_input_placeholder">Nsango</string>
+    <string name="chat_send">Kotinda</string>
+    <string name="chat_mms_placeholder">Message ya media (MMS) .</string>
+    <string name="chat_status_sending">Kotinda</string>
+    <string name="chat_status_sent">Kotinda</string>
+    <string name="chat_status_delivered">Kopesa</string>
+    <string name="chat_status_not_delivered">Ezali kopesama te</string>
+    <string name="chat_status_failed">Batindami te</string>
+    <string name="chat_sim_choose_title">Tinda uta</string>
+    <string name="chat_sim_default">SIM ya liboso</string>
+    <string name="chat_sim_default_with">SIM ya liboso (%1$s) .</string>
+    <string name="chat_sim_fallback">SIM %1$d</string>
+    <string name="chat_send_failed_not_default">Salá ete Messages ezala appli SMS par défaut oyo osengeli kotinda</string>
+    <string name="chat_send_failed_permission">Tika accès ya SMS pona kotinda ba messages</string>
+    <string name="chat_send_failed_generic">Ekokaki kotinda message te</string>
+    <string name="chat_load_error">Ekokaki te ko charger ba messages</string>
+
+    <string name="new_message_title">Message ya sika</string>
+    <string name="new_message_phone_label">Nimero ya telefone</string>
+    <string name="new_message_start">Kokoma</string>
+    <string name="cancel">Kolongola</string>
+
+    <string name="notification_channel_messages">Ba messages</string>
+    <string name="notification_channel_description">SMS oyo ezali koya</string>
+
+    <string name="date_today">Lelo</string>
+    <string name="date_yesterday">Lobi eleki</string>
+
+    <string name="delete">Boma</string>
+    <string name="chat_message_menu_copy">Kopi na yango</string>
+    <string name="chat_message_menu_delete">Boma</string>
+    <string name="chat_delete_message_title">Kolongola message?</string>
+    <string name="chat_delete_message_text">Message ekolongolama mpo na libela.</string>
+    <string name="chat_delete_failed">Ekokaki te ko effacer message</string>
+    <string name="chat_copied">Esalemi kopi</string>
+    <string name="chat_retry_action">Meká lisusu kotinda</string>
+    <string name="chat_action_call">Kobenga</string>
+    <string name="chat_action_contact">Fungola contact</string>
+    <string name="chat_action_add_contact">Bakisa na ba contacts</string>
+
+    <string name="conversations_menu_delete">Bolongola lisolo</string>
+    <string name="conversations_delete_title">Kolongola masolo?</string>
+    <string name="conversations_delete_text">Ba messages nionso oyo ezali na %1$s ekolongolama libela.</string>
+    <string name="conversations_deleted">Masolo elongolami</string>
+    <string name="conversations_delete_failed">Ekokaki te ko effacer lisolo</string>
+    <string name="conversations_action_settings">Ba paramètres</string>
+    <string name="conversations_menu_archive">Biloko babomba</string>
+    <string name="conversations_menu_unarchive">Kolongolama na archive</string>
+    <string name="conversations_menu_block">Motango ya bloc</string>
+    <string name="conversations_block_title">Numéro ya bloc?</string>
+    <string name="conversations_block_text">Ba messages oyo ewutaka na %1$s ekobombama pe okozua ba notifications te.</string>
+    <string name="conversations_block_confirm">Kokanga</string>
+    <string name="conversations_archived">Masolo oyo ezwamaki na archive</string>
+    <string name="conversations_blocked">Motango ekangami</string>
+
+    <string name="archive_title">Biloko babomba</string>
+    <string name="archive_empty_title">Archive ezali vide</string>
+    <string name="archive_empty_subtitle">Masolo oyo oko archive ekobima awa</string>
+    <string name="archive_load_error">Ekokaki te ko charger archive</string>
+
+    <string name="blocked_title">Mituya oyo ekangami</string>
+    <string name="blocked_empty_title">Ba numéros bloqués te</string>
+    <string name="blocked_empty_subtitle">Ba messages oyo ewutaka na ba numéros bloqués ebombamaka pe eyebisa yo te</string>
+    <string name="blocked_unblock">Déblock ya ko bloquer</string>
+    <string name="blocked_load_error">Ekokaki te ko charger ba numéros bloqués</string>
+
+    <string name="settings_title">Ba paramètres</string>
+    <string name="settings_section_appearance">Komonana</string>
+    <string name="settings_theme_title">Moto ya likambo</string>
+    <string name="settings_theme_system">Ebongiseli</string>
+    <string name="settings_theme_light">Pole</string>
+    <string name="settings_theme_dark">Molili</string>
+    <string name="settings_dynamic_color_title">Ba couleurs dynamiques</string>
+    <string name="settings_dynamic_color_summary">Salelá balangi ya papye na Android 12 mpe ya sika</string>
+    <string name="settings_language">Lokota</string>
+    <string name="settings_language_system">Monɔkɔ ya système</string>
+    <string name="language_search_empty">Minɔkɔ moko te ezwami mpo na “%1$s” .</string>
+    <string name="settings_section_notifications">Mayebisi</string>
+    <string name="settings_notifications_title">Ba notifications ya message oyo ekoti</string>
+    <string name="settings_notifications_summary">Lakisa mayebisi mpe eyano ya mbangu mpo na SMS ya sika</string>
+    <string name="settings_notification_channel">Paramètres ya notification ya système</string>
+    <string name="settings_notification_channel_summary">Son, vibration na Kotungisa Te</string>
+    <string name="settings_section_default_sim">SIM ya liboso</string>
+    <string name="settings_default_sim_system">Système par défaut</string>
+    <string name="settings_section_widgets">Écran d\'accueil</string>
+    <string name="settings_add_widget_title">Bakisa widget</string>
+    <string name="settings_add_widget_summary">Masolo oyo euti kosalema kala mingi te na écran d’accueil</string>
+    <string name="settings_section_about">Pene</string>
+    <string name="settings_version">Version %1$s ezali</string>
+    <string name="settings_about_privacy">Ba messages etangamaka pe ebombamaka kaka na appareil oyo. Application yango etindi eloko moko te na réseau.</string>
+
+    <string name="notification_action_reply">Kopesa eyano</string>
+    <string name="notification_action_mark_read">Tyá elembo lokola batángi yango</string>
+    <string name="notification_reply_label">Nsango</string>
+    <string name="notification_you">Yo</string>
+
+    <string name="widget_title">Ba messages</string>
+    <string name="widget_empty">Messages moko te nanu</string>
+    <string name="widget_no_permission">Accès ya ba messages te</string>
+    <string name="widget_no_permission_hint">Fungola appli mpe pesa nzela ya kokɔta</string>
+    <string name="widget_description">Masolo oyo euti kosalema kala mingi te na écran d’accueil</string>
+    <string name="shortcut_new_message">Message ya sika</string>
+    <string name="shortcut_archive">Biloko babomba</string>
+    <string name="shortcut_chat_long">Chat na %1$s</string>
+</resources>

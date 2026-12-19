@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">सन्देशाः</string>
+
+    <string name="search_label">अन्वेषण</string>
+    <string name="action_clear_search">अन्वेषणं स्पष्टं कुरुत</string>
+    <string name="action_close_search">अन्वेषणं पिधाय</string>
+    <string name="action_more">अधिकानि कर्माणि</string>
+    <string name="a11y_expanded">विस्तारितः</string>
+    <string name="a11y_collapsed">पतितः</string>
+    <string name="a11y_loading_messages">सन्देशान् लोडयति</string>
+    <string name="conversations_empty_title">अद्यापि कोऽपि सन्देशः नास्ति</string>
+    <string name="conversations_empty_subtitle">अत्र आगच्छन्तः एस.एम.एस</string>
+    <string name="conversations_search_empty">“%1$s” कृते किमपि न लब्धम् ।</string>
+    <string name="conversations_load_error">सन्देशान् लोड् कर्तुं न शक्तवान्</string>
+    <string name="conversation_unknown">अज्ञात संख्या</string>
+    <string name="conversation_unread_a11y">अपठित: %1$d</string>
+    <string name="conversation_select_prompt">एकं संभाषणं चिनुत</string>
+    <string name="retry">पुनः प्रयासं कुर्वन्तु</string>
+
+    <string name="permission_rationale">सन्देशान् पठितुं प्रेषयितुं च एसएमएस, सम्पर्कः, दूरभाषः, सूचनाः च प्राप्तुं अनुमतिं ददातु</string>
+    <string name="permission_allow">अनुमन्यताम्‌</string>
+    <string name="permission_open_settings">सेटिंग्स् उद्घाटयन्तु</string>
+
+    <string name="default_sms_banner_title">न तु पूर्वनिर्धारितं SMS एप्</string>
+    <string name="default_sms_banner_action">पूर्वनिर्धारितरूपेण सेट् कुर्वन्तु</string>
+
+    <string name="chat_back">पृष्ठभागः</string>
+    <string name="chat_empty">अद्यापि कोऽपि सन्देशः नास्ति</string>
+    <string name="chat_new_hint">प्रथमं सन्देशं लिखत</string>
+    <string name="chat_input_placeholder">सन्देशः</string>
+    <string name="chat_send">प्रेषयतु</string>
+    <string name="chat_mms_placeholder">मीडिया सन्देशः (MMS) २.</string>
+    <string name="chat_status_sending">प्रेषयन्</string>
+    <string name="chat_status_sent">प्रेषित</string>
+    <string name="chat_status_delivered">समर्पित</string>
+    <string name="chat_status_not_delivered">न प्रदत्तम्</string>
+    <string name="chat_status_failed">न प्रेषितम्</string>
+    <string name="chat_sim_choose_title">तः प्रेषयतु</string>
+    <string name="chat_sim_default">पूर्वनिर्धारित सिम</string>
+    <string name="chat_sim_default_with">पूर्वनिर्धारितं सिम (%1$s) .</string>
+    <string name="chat_sim_fallback">सिम %1$d</string>
+    <string name="chat_send_failed_not_default">Messages इत्येतत् प्रेषयितुं पूर्वनिर्धारितं SMS एप्लिकेशनं कुर्वन्तु</string>
+    <string name="chat_send_failed_permission">सन्देशान् प्रेषयितुं एसएमएस-प्रवेशं अनुमन्यताम्</string>
+    <string name="chat_send_failed_generic">सन्देशं प्रेषयितुं न शक्तवान्</string>
+    <string name="chat_load_error">सन्देशान् लोड् कर्तुं न शक्तवान्</string>
+
+    <string name="new_message_title">नूतनः सन्देशः</string>
+    <string name="new_message_phone_label">दूरभाषसङ्ख्या</string>
+    <string name="new_message_start">लिखतु</string>
+    <string name="cancel">निरसयतु</string>
+
+    <string name="notification_channel_messages">सन्देशाः</string>
+    <string name="notification_channel_description">आगच्छन् एस एम एस</string>
+
+    <string name="date_today">अद्य</string>
+    <string name="date_yesterday">ह्यः</string>
+
+    <string name="delete">लुप्</string>
+    <string name="chat_message_menu_copy">प्रतिलिपि</string>
+    <string name="chat_message_menu_delete">लुप्</string>
+    <string name="chat_delete_message_title">सन्देशं विलोपयतु?</string>
+    <string name="chat_delete_message_text">सन्देशः स्थायिरूपेण विलोपितः भविष्यति।</string>
+    <string name="chat_delete_failed">सन्देशं विलोपयितुं न शक्तवान्</string>
+    <string name="chat_copied">प्रतिलिपिकृतम्</string>
+    <string name="chat_retry_action">पुनः प्रेषयितुं प्रयतस्व</string>
+    <string name="chat_action_call">आह्वानम्‌</string>
+    <string name="chat_action_contact">सम्पर्कं उद्घाटयतु</string>
+    <string name="chat_action_add_contact">सम्पर्कं योजयन्तु</string>
+
+    <string name="conversations_menu_delete">संभाषणं विलोपयतु</string>
+    <string name="conversations_delete_title">संभाषणं विलोपयतु ?</string>
+    <string name="conversations_delete_text">%1$s युक्ताः सर्वे सन्देशाः स्थायिरूपेण विलोपिताः भविष्यन्ति ।</string>
+    <string name="conversations_deleted">संभाषणं विलोपितम्</string>
+    <string name="conversations_delete_failed">संभाषणं विलोपयितुं न शक्तवान्</string>
+    <string name="conversations_action_settings">सेटिंग्स्</string>
+    <string name="conversations_menu_archive">लेखागार</string>
+    <string name="conversations_menu_unarchive">असंग्रहीत</string>
+    <string name="conversations_menu_block">खण्ड संख्या</string>
+    <string name="conversations_block_title">खण्डसङ्ख्या ?</string>
+    <string name="conversations_block_text">%1$s तः सन्देशाः गोपिताः भविष्यन्ति तथा च भवन्तः सूचनाः न प्राप्नुवन्ति ।</string>
+    <string name="conversations_block_confirm">मृदुवस्तु</string>
+    <string name="conversations_archived">संभाषणं संग्रहितम्</string>
+    <string name="conversations_blocked">संख्या अवरुद्धा</string>
+
+    <string name="archive_title">लेखागार</string>
+    <string name="archive_empty_title">अभिलेखागारः रिक्तः अस्ति</string>
+    <string name="archive_empty_subtitle">भवता संग्रहीताः वार्तालापाः अत्र दृश्यन्ते</string>
+    <string name="archive_load_error">संग्रहणं लोड् कर्तुं न शक्तवान्</string>
+
+    <string name="blocked_title">अवरुद्धाः सङ्ख्याः</string>
+    <string name="blocked_empty_title">अवरुद्धसङ्ख्याः नास्ति</string>
+    <string name="blocked_empty_subtitle">अवरुद्धसङ्ख्याभ्यः सन्देशाः गुप्ताः सन्ति, ते भवन्तं न सूचयन्ति</string>
+    <string name="blocked_unblock">अनब्लॉक</string>
+    <string name="blocked_load_error">अवरुद्धसङ्ख्याः लोड् कर्तुं न शक्तवान्</string>
+
+    <string name="settings_title">सेटिंग्स्</string>
+    <string name="settings_section_appearance">स्वरूपम्‌</string>
+    <string name="settings_theme_title">विषयवस्तु</string>
+    <string name="settings_theme_system">व्यवस्था</string>
+    <string name="settings_theme_light">प्रकाशः</string>
+    <string name="settings_theme_dark">तिमिर</string>
+    <string name="settings_dynamic_color_title">गतिशीलवर्णाः</string>
+    <string name="settings_dynamic_color_summary">एण्ड्रॉयड् १२ अपि च नवीनतरेषु वॉलपेपर-रङ्गानाम् उपयोगं कुर्वन्तु</string>
+    <string name="settings_language">भाषा</string>
+    <string name="settings_language_system">प्रणाली भाषा</string>
+    <string name="language_search_empty">“%1$s” इत्यस्य कृते कोऽपि भाषाः न प्राप्यन्ते ।</string>
+    <string name="settings_section_notifications">अधिसूचना</string>
+    <string name="settings_notifications_title">आगच्छन्तः सन्देशसूचनाः</string>
+    <string name="settings_notifications_summary">नूतन-एस.एम.एस.-कृते सूचनाः दर्शयन्तु, त्वरित-उत्तरं च ददातु</string>
+    <string name="settings_notification_channel">सिस्टम् सूचना सेटिंग्स्</string>
+    <string name="settings_notification_channel_summary">शब्दः, स्पन्दनं च मा बाधयतु च</string>
+    <string name="settings_section_default_sim">पूर्वनिर्धारित सिम</string>
+    <string name="settings_default_sim_system">प्रणाली पूर्वनिर्धारित</string>
+    <string name="settings_section_widgets">मुखपृष्ठम्</string>
+    <string name="settings_add_widget_title">विजेट् योजयन्तु</string>
+    <string name="settings_add_widget_summary">गृहपर्दे अद्यतनवार्तालापाः</string>
+    <string name="settings_section_about">विषये</string>
+    <string name="settings_version">संस्करणम् %1$s</string>
+    <string name="settings_about_privacy">सन्देशाः केवलं अस्मिन् यन्त्रे एव पठ्यन्ते, संगृह्यन्ते च । एप् जालपुटे किमपि न प्रेषयति।</string>
+
+    <string name="notification_action_reply">उत्तरं</string>
+    <string name="notification_action_mark_read">यथा पठितं चिह्नं कुर्वन्तु</string>
+    <string name="notification_reply_label">सन्देशः</string>
+    <string name="notification_you">त्वम्‌</string>
+
+    <string name="widget_title">सन्देशाः</string>
+    <string name="widget_empty">अद्यापि कोऽपि सन्देशः नास्ति</string>
+    <string name="widget_no_permission">सन्देशानां प्रवेशः नास्ति</string>
+    <string name="widget_no_permission_hint">एप् उद्घाट्य प्रवेशं अनुमन्यताम्</string>
+    <string name="widget_description">गृहपर्दे अद्यतनवार्तालापाः</string>
+    <string name="shortcut_new_message">नूतनः सन्देशः</string>
+    <string name="shortcut_archive">लेखागार</string>
+    <string name="shortcut_chat_long">%1$s इत्यनेन सह गपशपं कुर्वन्तु</string>
+</resources>

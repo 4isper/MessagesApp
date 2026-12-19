@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">Хабарал</string>
+
+    <string name="search_label">Ралагьизе</string>
+    <string name="action_clear_search">ЦӀех-рех бацӀцӀад гьабе</string>
+    <string name="action_close_search">ЦӀех-рех къазе</string>
+    <string name="action_more">Дагьалги ишал</string>
+    <string name="a11y_expanded">ГӀатӀид гьабураб</string>
+    <string name="a11y_collapsed">Биххун ана</string>
+    <string name="a11y_loading_messages">Хабарал рахъулел руго</string>
+    <string name="conversations_empty_title">Жеги лъазабиял гьечӀо</string>
+    <string name="conversations_empty_subtitle">БачӀунеб СМС гьаниб бихьизе бугин .</string>
+    <string name="conversations_search_empty">Ничего не найдено для «%1$s»</string>
+    <string name="conversations_load_error">Хабарал росизе кӀвечӀо</string>
+    <string name="conversation_unknown">Лъалареб номер .</string>
+    <string name="conversation_unread_a11y">ЦӀаличӀеб: %1$d</string>
+    <string name="conversation_select_prompt">ТӀаса бище гара-чӀвари .</string>
+    <string name="retry">ЦӀидасан хӀалбихье</string>
+
+    <string name="permission_rationale">Для чтения и отправки сообщений, позволить доступ к СМС, контактам, телефону и уведомлениям</string>
+    <string name="permission_allow">Изну кьезе</string>
+    <string name="permission_open_settings">Рагьизе настройкаби</string>
+
+    <string name="default_sms_banner_title">Не по умолчанию СМС-приложение</string>
+    <string name="default_sms_banner_action">Установить как по умолчанию</string>
+
+    <string name="chat_back">Нахъе</string>
+    <string name="chat_empty">Жеги лъазабиял гьечӀо</string>
+    <string name="chat_new_hint">ТӀоцебесеб хабар хъвай .</string>
+    <string name="chat_input_placeholder">Кагъат</string>
+    <string name="chat_send">БитӀизе</string>
+    <string name="chat_mms_placeholder">Медиа-хабар (ММС)</string>
+    <string name="chat_status_sending">БитӀулеб</string>
+    <string name="chat_status_sent">БитӀизе</string>
+    <string name="chat_status_delivered">Щвезабураб</string>
+    <string name="chat_status_not_delivered">Не доставлено</string>
+    <string name="chat_status_failed">БитӀун гьечӀо;</string>
+    <string name="chat_sim_choose_title">БитӀе .</string>
+    <string name="chat_sim_default">SIM-карта по умолчанию</string>
+    <string name="chat_sim_default_with">СИМ-карта по умолчанию (%1$s)</string>
+    <string name="chat_sim_fallback">СИМКА %1$d</string>
+    <string name="chat_send_failed_not_default">Сделайте Сообщения по умолчанию SMS-приложением для отправки</string>
+    <string name="chat_send_failed_permission">СМС-ал ритӀизе рес кьезе</string>
+    <string name="chat_send_failed_generic">Хабар битӀизе кӀвечӀо</string>
+    <string name="chat_load_error">Хабарал росизе кӀвечӀо</string>
+
+    <string name="new_message_title">ЦӀияб хабар</string>
+    <string name="new_message_phone_label">Телефоналъул номер</string>
+    <string name="new_message_start">Хъвазе</string>
+    <string name="cancel">къайзе</string>
+
+    <string name="notification_channel_messages">Хабарал</string>
+    <string name="notification_channel_description">БачӀунеб СМС</string>
+
+    <string name="date_today">Жакъа</string>
+    <string name="date_yesterday">Сон</string>
+
+    <string name="delete">РикӀкӀад гьабизе</string>
+    <string name="chat_message_menu_copy">Копия</string>
+    <string name="chat_message_menu_delete">РикӀкӀад гьабизе</string>
+    <string name="chat_delete_message_title">Удалить сообщение?</string>
+    <string name="chat_delete_message_text">Хабар даималъего тӀагӀинабизе бугин.</string>
+    <string name="chat_delete_failed">Хабар бацӀцӀине кӀвечӀо</string>
+    <string name="chat_copied">Копия гьабуна</string>
+    <string name="chat_retry_action">ЦӀидасан битӀизе хӀалбихье</string>
+    <string name="chat_action_call">АхӀизе</string>
+    <string name="chat_action_contact">Рагьараб контакт</string>
+    <string name="chat_action_add_contact">Контактазда гъорлъе жубазе</string>
+
+    <string name="conversations_menu_delete">КӀалъа-басаял тӀагӀинаризе</string>
+    <string name="conversations_delete_title">КӀалъа-басаял тӀагӀинаризе?</string>
+    <string name="conversations_delete_text">%1$s бугел киналго лъазабиял даималъего тӀагӀинаризе руго.</string>
+    <string name="conversations_deleted">КӀалъа-басаял тӀагӀинарун руго</string>
+    <string name="conversations_delete_failed">КӀалъа бацӀцӀине кӀвечӀо</string>
+    <string name="conversations_action_settings">Настройки</string>
+    <string name="conversations_menu_archive">Идара</string>
+    <string name="conversations_menu_unarchive">Архивалдаса бахъи</string>
+    <string name="conversations_menu_block">Блокалъул номер 1 .</string>
+    <string name="conversations_block_title">Блокалъул номер?</string>
+    <string name="conversations_block_text">%1$s -алдаса рачӀарал лъазабиял рахчизе руго ва нужее лъазабиял щвезе гьечӀо.</string>
+    <string name="conversations_block_confirm">Блок</string>
+    <string name="conversations_archived">Гап-шатӀи архивалда лъуна</string>
+    <string name="conversations_blocked">Номер къана</string>
+
+    <string name="archive_title">Идара</string>
+    <string name="archive_empty_title">Архив чӀобого буго .</string>
+    <string name="archive_empty_subtitle">Дуца архивалда ругел гара-чӀвариял гьанир рихьизе руго</string>
+    <string name="archive_load_error">Архив бахъизе кӀвечӀо</string>
+
+    <string name="blocked_title">Блокированные номера</string>
+    <string name="blocked_empty_title">Къарал номерал гьечӀо</string>
+    <string name="blocked_empty_subtitle">Заблокированные номера сообщения скрыты и не сообщают вам</string>
+    <string name="blocked_unblock">Разблокировать</string>
+    <string name="blocked_load_error">Заблокированные номера загрузить не удалось</string>
+
+    <string name="settings_title">Настройки</string>
+    <string name="settings_section_appearance">КъватӀисеб рахъ</string>
+    <string name="settings_theme_title">Тема</string>
+    <string name="settings_theme_system">Низам</string>
+    <string name="settings_theme_light">Канлъи</string>
+    <string name="settings_theme_dark">БецӀаб</string>
+    <string name="settings_dynamic_color_title">Динамикиял кьерал</string>
+    <string name="settings_dynamic_color_summary">Используйте цвета обоев на Android 12 и более новых</string>
+    <string name="settings_language">МацӀ</string>
+    <string name="settings_language_system">Системаялъул мацӀ</string>
+    <string name="language_search_empty">«%1$s» -алъе мацӀал ратичӀо</string>
+    <string name="settings_section_notifications">Уведомления</string>
+    <string name="settings_notifications_title">Жанире рачӀунел хабаразул лъазабиял</string>
+    <string name="settings_notifications_summary">Бихьизе лъазабиял ва хехаб жаваб цӀияб СМСалъе</string>
+    <string name="settings_notification_channel">Системаялъул лъазабиязул параметрал</string>
+    <string name="settings_notification_channel_summary">Звук, вибрация и Не беспокоить</string>
+    <string name="settings_section_default_sim">SIM-карта по умолчанию</string>
+    <string name="settings_default_sim_system">Системаялъул стандарт</string>
+    <string name="settings_section_widgets">Рокъобе экран</string>
+    <string name="settings_add_widget_title">Добавить виджет</string>
+    <string name="settings_add_widget_summary">Ахирал гара-чӀвариял бетӀераб экраналда</string>
+    <string name="settings_section_about">Долда тӀасан</string>
+    <string name="settings_version">Версия %1$s</string>
+    <string name="settings_about_privacy">Хабарал цӀалула ва цӀунула гӀицӀго гьеб аппараталда. Приложениялъ щибго битӀуларо сеталде.</string>
+
+    <string name="notification_action_reply">Жаваб кьезе</string>
+    <string name="notification_action_mark_read">ЦӀалараблъун лъазабе</string>
+    <string name="notification_reply_label">Кагъат</string>
+    <string name="notification_you">Мун</string>
+
+    <string name="widget_title">Хабарал</string>
+    <string name="widget_empty">Жеги лъазабиял гьечӀо</string>
+    <string name="widget_no_permission">Хабаразде нух гьечӀо</string>
+    <string name="widget_no_permission_hint">Рагьизе приложение ва рес кьезе .</string>
+    <string name="widget_description">Ахирал гара-чӀвариял бетӀераб экраналда</string>
+    <string name="shortcut_new_message">ЦӀияб хабар</string>
+    <string name="shortcut_archive">Идара</string>
+    <string name="shortcut_chat_long">%1$sгун гара-чӀвари гьабе</string>
+</resources>
