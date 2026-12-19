@@ -1,5 +1,7 @@
 package com.m4isper.messagesapp.presentation.settings
 
+import android.appwidget.AppWidgetManager
+import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
 import android.os.Build
@@ -18,6 +20,7 @@ import androidx.compose.material.icons.filled.Notifications
 import androidx.compose.material.icons.filled.Palette
 import androidx.compose.material.icons.filled.SimCard
 import androidx.compose.material.icons.filled.Tune
+import androidx.compose.material.icons.filled.Widgets
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -50,6 +53,7 @@ import com.m4isper.messagesapp.presentation.settings.components.SettingsChoiceSh
 import com.m4isper.messagesapp.presentation.settings.components.SettingsInfo
 import com.m4isper.messagesapp.presentation.settings.components.SettingsSection
 import com.m4isper.messagesapp.presentation.settings.components.SettingsSwitch
+import com.m4isper.messagesapp.presentation.widget.MessagesWidgetProvider
 import com.m4isper.messagesapp.ui.adaptive.ReadingColumn
 import com.m4isper.messagesapp.ui.theme.LocalSpacing
 import dev.zacsweers.metrox.viewmodel.metroViewModel
@@ -174,6 +178,17 @@ fun SettingsScreen(
                         )
                     }
                 }
+                if (AppWidgetManager.getInstance(context).isRequestPinAppWidgetSupported) {
+                    SettingsSection(title = stringResource(R.string.settings_section_widgets)) {
+                        SettingsActionRow(
+                            icon = Icons.Filled.Widgets,
+                            title = stringResource(R.string.settings_add_widget_title),
+                            subtitle = stringResource(R.string.settings_add_widget_summary),
+                            onClick = { requestPinnedWidget(context) },
+                            testTag = "settings_add_widget",
+                        )
+                    }
+                }
                 SettingsSection(title = stringResource(R.string.settings_section_about)) {
                     SettingsInfo(
                         label = stringResource(R.string.settings_version, BuildConfig.VERSION_NAME),
@@ -295,4 +310,11 @@ private fun openNotificationSettings(context: Context) {
         Intent(Settings.ACTION_APP_NOTIFICATION_SETTINGS)
             .putExtra(Settings.EXTRA_APP_PACKAGE, context.packageName)
     context.startActivity(intent)
+}
+
+/** Системный диалог «добавить виджет на главный экран»: поддерживается не всеми лончерами. */
+private fun requestPinnedWidget(context: Context) {
+    val manager = AppWidgetManager.getInstance(context)
+    if (!manager.isRequestPinAppWidgetSupported) return
+    manager.requestPinAppWidget(ComponentName(context, MessagesWidgetProvider::class.java), null, null)
 }

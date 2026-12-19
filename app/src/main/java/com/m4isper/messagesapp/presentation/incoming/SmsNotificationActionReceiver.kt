@@ -7,6 +7,7 @@ import android.util.Log
 import androidx.core.app.RemoteInput
 import com.m4isper.messagesapp.MessagesApplication
 import com.m4isper.messagesapp.domain.model.SendMessageResult
+import com.m4isper.messagesapp.presentation.widget.refreshWidgetsAndShortcuts
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -67,6 +68,7 @@ class SmsNotificationActionReceiver : BroadcastReceiver() {
                     when (val result = graph.sendMessage(threadId, address, replyText)) {
                         is SendMessageResult.Queued -> {
                             graph.markConversationRead(threadId)
+                            refreshWidgetsAndShortcuts(application)
                             // Закрываем broadcast сразу, чтобы SystemUI начал завершать
                             // спиннер быстрого ответа.
                             pendingResult.finish()
@@ -81,6 +83,7 @@ class SmsNotificationActionReceiver : BroadcastReceiver() {
                     }
                 } else {
                     graph.markConversationRead(threadId)
+                    refreshWidgetsAndShortcuts(application)
                     IncomingSmsNotifier.cancel(application, threadId)
                 }
             } catch (e: Exception) {

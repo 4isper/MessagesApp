@@ -16,6 +16,8 @@
     <uses-permission android:name="android.permission.READ_PHONE_STATE" />
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <uses-permission android:name="android.permission.VIBRATE" />
+    <!-- Перезапуск слежения за SMS-провайдером для виджета после перезагрузки. -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
 
     <application
         android:name=".MessagesApplication"
@@ -51,6 +53,11 @@
                 <data android:scheme="mms" />
                 <data android:scheme="mmsto" />
             </intent-filter>
+
+            <!-- Статические ярлыки на долгом нажатии иконки. -->
+            <meta-data
+                android:name="android.app.shortcuts"
+                android:resource="@xml/shortcuts" />
         </activity>
 
         <!-- Входящие SMS: приходит только SMS-приложению по умолчанию. -->
@@ -89,6 +96,35 @@
         <receiver
             android:name=".presentation.incoming.SmsNotificationActionReceiver"
             android:exported="false" />
+
+        <!-- Виджет на главном экране: последние диалоги. -->
+        <receiver
+            android:name=".presentation.widget.MessagesWidgetProvider"
+            android:exported="false"
+            android:label="@string/widget_title">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/messages_widget_info" />
+        </receiver>
+
+        <!-- Слежение за SMS-провайдером, пока виджет есть на экране. -->
+        <service
+            android:name=".presentation.widget.WidgetContentUpdateService"
+            android:exported="true"
+            android:permission="android.permission.BIND_JOB_SERVICE" />
+
+        <!-- Возвращает задачу слежения после перезагрузки. -->
+        <receiver
+            android:name=".presentation.widget.WidgetBootReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
 
         <!-- Быстрый ответ из уведомлений и гарнитур. Обязателен для роли SMS-приложения. -->
         <service

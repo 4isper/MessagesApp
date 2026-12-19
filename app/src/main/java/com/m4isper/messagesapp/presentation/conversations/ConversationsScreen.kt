@@ -73,6 +73,8 @@ fun ConversationsScreen(
     onOpenBlocked: () -> Unit,
     onOpenSettings: () -> Unit,
     modifier: Modifier = Modifier,
+    newMessageRequest: Long? = null,
+    onNewMessageRequestHandled: () -> Unit = {},
     viewModel: ConversationsViewModel = metroViewModel(),
 ) {
     val context = LocalContext.current
@@ -84,6 +86,14 @@ fun ConversationsScreen(
     var pendingDelete by remember { mutableStateOf<ConversationSummary?>(null) }
     var pendingBlock by remember { mutableStateOf<ConversationSummary?>(null) }
     var searchMode by rememberSaveable { mutableStateOf(false) }
+
+    // Ярлык «Новое сообщение»: открываем лист и сразу считаем запрос обработанным.
+    LaunchedEffect(newMessageRequest) {
+        if (newMessageRequest != null) {
+            showNewMessageDialog = true
+            onNewMessageRequestHandled()
+        }
+    }
 
     val permissionLauncher =
         rememberLauncherForActivityResult(

@@ -108,6 +108,9 @@
     <string name="settings_notification_channel_summary">Звук, вибрация и режим «Не беспокоить»</string>
     <string name="settings_section_default_sim">SIM по умолчанию</string>
     <string name="settings_default_sim_system">Системная SIM</string>
+    <string name="settings_section_widgets">Главный экран</string>
+    <string name="settings_add_widget_title">Добавить виджет</string>
+    <string name="settings_add_widget_summary">Последние диалоги на главном экране</string>
     <string name="settings_section_about">О программе</string>
     <string name="settings_version">Версия %1$s</string>
     <string name="settings_about_privacy">Сообщения читаются и хранятся только на этом устройстве. Приложение ничего не отправляет в сеть.</string>
@@ -116,4 +119,13 @@
     <string name="notification_action_mark_read">Прочитано</string>
     <string name="notification_reply_label">Сообщение</string>
     <string name="notification_you">Вы</string>
+
+    <string name="widget_title">Сообщения</string>
+    <string name="widget_empty">Сообщений пока нет</string>
+    <string name="widget_no_permission">Нет доступа к сообщениям</string>
+    <string name="widget_no_permission_hint">Откройте приложение и разрешите доступ</string>
+    <string name="widget_description">Последние диалоги на главном экране</string>
+    <string name="shortcut_new_message">Новое сообщение</string>
+    <string name="shortcut_archive">Архив</string>
+    <string name="shortcut_chat_long">Чат с %1$s</string>
 </resources>

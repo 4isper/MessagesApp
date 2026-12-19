@@ -11,6 +11,7 @@ import com.m4isper.messagesapp.domain.model.Message
 import com.m4isper.messagesapp.domain.model.MessageDirection
 import com.m4isper.messagesapp.domain.model.MessageStatus
 import com.m4isper.messagesapp.domain.model.SavedIncomingSms
+import com.m4isper.messagesapp.presentation.widget.refreshWidgetsAndShortcuts
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -67,6 +68,7 @@ class SmsDeliverReceiver : BroadcastReceiver() {
             try {
                 val saved = application.appGraph.incomingSmsHandler.save(parts)
                 saved.forEach { sms -> handleSaved(application, sms) }
+                if (saved.isNotEmpty()) refreshWidgetsAndShortcuts(application)
             } catch (e: Exception) {
                 Log.e(TAG, "Failed to store incoming SMS", e)
             } finally {

@@ -6,6 +6,7 @@ import com.m4isper.messagesapp.data.contacts.ContactsLookupDataSource
 import com.m4isper.messagesapp.data.sms.IncomingSmsHandler
 import com.m4isper.messagesapp.domain.usecase.IsAddressBlockedUseCase
 import com.m4isper.messagesapp.domain.usecase.MarkConversationReadUseCase
+import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveMessagesUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveSettingsUseCase
 import com.m4isper.messagesapp.domain.usecase.SendMessageUseCase
@@ -34,6 +35,9 @@ interface AppGraph :
 
     /** История переписки для MessagingStyle-уведомления. */
     val observeMessages: ObserveMessagesUseCase
+
+    /** Список диалогов читают виджет и динамические ярлыки без запуска экранов. */
+    val observeConversationList: ObserveConversationListUseCase
 
     /** Входящее с заблокированного номера не уведомляет, а новое сообщение возвращает диалог из архива. */
     val isAddressBlocked: IsAddressBlockedUseCase

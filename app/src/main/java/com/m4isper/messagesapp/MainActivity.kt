@@ -12,13 +12,20 @@ import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.lifecycle.lifecycleScope
 import com.m4isper.messagesapp.domain.model.AppSettings
 import com.m4isper.messagesapp.presentation.intent.StartRequest
 import com.m4isper.messagesapp.presentation.intent.startActionOf
 import com.m4isper.messagesapp.presentation.navigation.MessagesNavHost
+import com.m4isper.messagesapp.presentation.shortcuts.ConversationShortcuts
+import com.m4isper.messagesapp.presentation.widget.MessagesWidgetProvider
+import com.m4isper.messagesapp.presentation.widget.WidgetConversations
+import com.m4isper.messagesapp.presentation.widget.WidgetPreviews
 import com.m4isper.messagesapp.ui.theme.MessagesAppTheme
 import dev.zacsweers.metrox.viewmodel.LocalMetroViewModelFactory
 import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.launch
 
 class MainActivity : ComponentActivity() {
     private var requestCounter = 0L
@@ -27,6 +34,10 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         if (savedInstanceState == null) publishStartAction(intent)
+        syncWidgetsAndShortcuts()
+        // Превью виджета для списка виджетов: не чаще раза в час, вне критического пути.
+        WidgetPreviews.publishIfStale(this)
+        MessagesWidgetProvider.refreshIfLanguageChanged(this)
         val graph = (application as MessagesApplication).appGraph
         val vmFactory = graph.metroViewModelFactory
 
@@ -57,6 +68,21 @@ class MainActivity : ComponentActivity() {
         super.onNewIntent(intent)
         setIntent(intent)
         publishStartAction(intent)
+    }
+
+    /** Виджет и ярлыки следуют за списком диалогов: входящие, прочтение, архив, блокировка, удаление. */
+    private fun syncWidgetsAndShortcuts() {
+        val graph = (applicationContext as? MessagesApplication)?.appGraph ?: return
+        lifecycleScope.launch {
+            graph
+                .observeConversationList()
+                .distinctUntilChanged()
+                .collect { list ->
+                    if (!WidgetConversations.publish(list.active)) return@collect
+                    ConversationShortcuts.update(applicationContext, list.active)
+                    MessagesWidgetProvider.refresh(applicationContext)
+                }
+        }
     }
 
     /** Новое действие от системы: показываем его экрану даже если оно повторяет прежнее. */

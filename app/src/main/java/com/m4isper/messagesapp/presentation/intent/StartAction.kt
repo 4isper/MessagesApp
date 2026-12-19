@@ -13,6 +13,12 @@ data class StartRequest(
 sealed interface StartAction {
     data object List : StartAction
 
+    /** Ярлык «Новое сообщение»: открыть лист нового сообщения поверх списка. */
+    data object NewMessage : StartAction
+
+    /** Ярлык «Архив»: открыть экран архива. */
+    data object Archive : StartAction
+
     /** Открыть диалог: существующий по [threadId] или новый по [address]. */
     data class OpenChat(
         val threadId: Long? = null,
@@ -22,10 +28,18 @@ sealed interface StartAction {
     ) : StartAction
 }
 
+/** Действия сверх системных: ярлыки и виджет. */
+const val ACTION_OPEN_CHAT = "com.m4isper.messagesapp.action.OPEN_CHAT"
+
+const val ACTION_NEW_MESSAGE = "com.m4isper.messagesapp.action.NEW_MESSAGE"
+
+const val ACTION_SHOW_ARCHIVE = "com.m4isper.messagesapp.action.SHOW_ARCHIVE"
+
 private val SMS_SCHEMES = setOf("sms", "smsto", "mms", "mmsto")
 
 /**
- * Разбирает Intent запуска: тап по уведомлению (EXTRA_THREAD_ID) или
+ * Разбирает Intent запуска: тап по уведомлению (EXTRA_THREAD_ID), ярлык или
+ * виджет (EXTRA_THREAD_ID + ACTION_OPEN_CHAT), статический ярлык и
  * SENDTO `sms:`/`smsto:` из другого приложения (например, из «Контактов»).
  */
 fun startActionOf(intent: Intent?): StartAction {
@@ -39,6 +53,8 @@ fun startActionOf(intent: Intent?): StartAction {
                 title = intent.getStringExtra(IncomingSmsNotifier.EXTRA_TITLE).orEmpty(),
                 contactId = intent.getLongExtra(IncomingSmsNotifier.EXTRA_CONTACT_ID, -1L).takeIf { it > 0 },
             )
+        intent.action == ACTION_NEW_MESSAGE -> StartAction.NewMessage
+        intent.action == ACTION_SHOW_ARCHIVE -> StartAction.Archive
         intent.action == Intent.ACTION_SENDTO ->
             smsAddressOf(intent.data)?.let { address ->
                 StartAction.OpenChat(threadId = null, address = address, title = address)

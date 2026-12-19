@@ -108,6 +108,9 @@
     <string name="settings_notification_channel_summary">Sound, vibration and Do Not Disturb</string>
     <string name="settings_section_default_sim">Default SIM</string>
     <string name="settings_default_sim_system">System default</string>
+    <string name="settings_section_widgets">Home screen</string>
+    <string name="settings_add_widget_title">Add widget</string>
+    <string name="settings_add_widget_summary">Recent conversations on the home screen</string>
     <string name="settings_section_about">About</string>
     <string name="settings_version">Version %1$s</string>
     <string name="settings_about_privacy">Messages are read and stored only on this device. The app sends nothing to the network.</string>
@@ -116,4 +119,13 @@
     <string name="notification_action_mark_read">Mark as read</string>
     <string name="notification_reply_label">Message</string>
     <string name="notification_you">You</string>
+
+    <string name="widget_title">Messages</string>
+    <string name="widget_empty">No messages yet</string>
+    <string name="widget_no_permission">No access to messages</string>
+    <string name="widget_no_permission_hint">Open the app and allow access</string>
+    <string name="widget_description">Recent conversations on the home screen</string>
+    <string name="shortcut_new_message">New message</string>
+    <string name="shortcut_archive">Archive</string>
+    <string name="shortcut_chat_long">Chat with %1$s</string>
 </resources>

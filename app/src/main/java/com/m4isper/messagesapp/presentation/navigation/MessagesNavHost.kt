@@ -12,7 +12,10 @@ import androidx.compose.material3.adaptive.navigation3.ListDetailSceneStrategy
 import androidx.compose.material3.adaptive.navigation3.rememberListDetailSceneStrategy
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
@@ -72,6 +75,21 @@ internal fun openChat(
     }
 }
 
+/** Возвращает стек к списку диалогов, не плодя записи при повторных запусках из ярлыка. */
+private fun resetToConversations(backStack: MutableList<NavKey>) {
+    while (backStack.isNotEmpty() && backStack.last() != ConversationsKey) {
+        backStack.removeAt(backStack.lastIndex)
+    }
+    if (backStack.isEmpty()) backStack.add(ConversationsKey)
+}
+
+/** Ярлык «Архив»: открывает архив поверх списка диалогов. */
+private fun openArchive(backStack: MutableList<NavKey>) {
+    if (backStack.lastOrNull() == ArchiveKey) return
+    resetToConversations(backStack)
+    backStack.add(ArchiveKey)
+}
+
 @OptIn(ExperimentalMaterial3AdaptiveApi::class)
 @Composable
 fun MessagesNavHost(
@@ -79,6 +97,8 @@ fun MessagesNavHost(
     startRequest: StartRequest? = null,
 ) {
     val backStack = rememberNavBackStack(ConversationsKey)
+    // Ярлык «Новое сообщение»: запрос на открытие листа, который экран забирает сам.
+    var newMessageRequest by remember { mutableStateOf<Long?>(null) }
     val windowAdaptiveInfo = currentWindowAdaptiveInfoV2()
     val directive =
         remember(windowAdaptiveInfo) {
@@ -91,11 +111,20 @@ fun MessagesNavHost(
             WindowSizeClass.WIDTH_DP_MEDIUM_LOWER_BOUND,
         )
 
-    // Запуск из системы: тап по уведомлению или SENDTO из «Контактов».
+    // Запуск из системы: уведомление, ярлык, виджет или SENDTO из «Контактов».
     LaunchedEffect(startRequest?.id) {
-        when (val action = startRequest?.action) {
-            null, StartAction.List -> Unit
-            is StartAction.OpenChat ->
+        val request = startRequest ?: return@LaunchedEffect
+        when (val action = request.action) {
+            StartAction.List -> Unit
+            StartAction.NewMessage -> {
+                resetToConversations(backStack)
+                newMessageRequest = request.id
+            }
+            StartAction.Archive -> openArchive(backStack)
+            is StartAction.OpenChat -> {
+                // Запуск из виджета, ярлыка или уведомления: под чатом всегда список,
+                // а не экран, на котором приложение оставили в прошлый раз.
+                resetToConversations(backStack)
                 openChat(
                     backStack = backStack,
                     key =
@@ -106,6 +135,7 @@ fun MessagesNavHost(
                             contactId = action.contactId,
                         ),
                 )
+            }
         }
     }
 
@@ -153,6 +183,8 @@ fun MessagesNavHost(
                             onOpenArchive = { backStack.add(ArchiveKey) },
                             onOpenBlocked = { backStack.add(BlockedKey) },
                             onOpenSettings = { backStack.add(SettingsKey) },
+                            newMessageRequest = newMessageRequest,
+                            onNewMessageRequestHandled = { newMessageRequest = null },
                         )
                     }
                     entry<ArchiveKey>(
