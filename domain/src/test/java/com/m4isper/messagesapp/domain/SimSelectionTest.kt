@@ -2,6 +2,7 @@ package com.m4isper.messagesapp.domain
 
 import com.m4isper.messagesapp.domain.conversations.simKey
 import com.m4isper.messagesapp.domain.model.SimInfo
+import com.m4isper.messagesapp.domain.sim.resolveEffectiveSim
 import com.m4isper.messagesapp.domain.sim.resolveSimChoice
 import org.junit.jupiter.api.Assertions.assertEquals
 import org.junit.jupiter.api.Assertions.assertNull
@@ -33,6 +34,21 @@ class SimSelectionTest {
     fun `sim label falls back to carrier name`() {
         assertEquals("Личная", sims[0].label)
         assertEquals("Beeline", sims[1].label)
+    }
+
+    @Test
+    fun `effective sim prefers thread choice over app default`() {
+        assertEquals(1, resolveEffectiveSim(threadChoice = 1, appDefault = 2, sims = sims))
+    }
+
+    @Test
+    fun `effective sim falls back to app default when thread has no choice`() {
+        assertEquals(2, resolveEffectiveSim(threadChoice = null, appDefault = 2, sims = sims))
+    }
+
+    @Test
+    fun `effective sim falls back to system default when app default is gone`() {
+        assertNull(resolveEffectiveSim(threadChoice = 9, appDefault = 8, sims = sims))
     }
 
     @Test

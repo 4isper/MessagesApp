@@ -83,6 +83,14 @@ class SmsDeliverReceiver : BroadcastReceiver() {
         if (application.appGraph.isAddressBlocked(sms.address)) return
         // Новое входящее возвращает диалог из архива.
         application.appGraph.setConversationArchived(sms.threadId, archived = false)
+        // Уведомления можно выключить в настройках приложения.
+        if (!application.appGraph
+                .observeSettings()
+                .first()
+                .notificationsEnabled
+        ) {
+            return
+        }
         // Открытую переписку не уведомляем: она уже на экране и будет прочитана.
         if (VisibleChat.threadId != sms.threadId) {
             notifyAbout(application, sms)

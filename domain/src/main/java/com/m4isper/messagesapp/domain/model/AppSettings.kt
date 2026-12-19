@@ -1,0 +1,28 @@
+package com.m4isper.messagesapp.domain.model
+
+/** Выбор темы оформления: как в системе, всегда светлая или всегда тёмная. */
+enum class ThemeMode {
+    SYSTEM,
+    LIGHT,
+    DARK,
+    ;
+
+    /** Нужна ли тёмная палитра при текущей системной настройке. */
+    fun isDark(systemDark: Boolean): Boolean =
+        when (this) {
+            SYSTEM -> systemDark
+            LIGHT -> false
+            DARK -> true
+        }
+}
+
+/**
+ * Пользовательские настройки приложения. Хранятся только на устройстве;
+ * значения по умолчанию совпадают с поведением без настроек.
+ */
+data class AppSettings(
+    val themeMode: ThemeMode = ThemeMode.SYSTEM,
+    val dynamicColor: Boolean = true,
+    val notificationsEnabled: Boolean = true,
+    val defaultSimId: Int? = null,
+)

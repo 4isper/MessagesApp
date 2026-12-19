@@ -147,7 +147,8 @@ fun ChatScreen(
                 onSend = viewModel::send,
                 sending = uiState.isSending,
                 sims = uiState.sims,
-                selectedSimId = uiState.selectedSimId,
+                chosenSimId = uiState.chosenSimId,
+                defaultSimId = uiState.defaultSimId,
                 onSelectSim = viewModel::chooseSim,
             )
         },
@@ -210,7 +211,8 @@ private fun ChatBottomBar(
     onSend: () -> Unit,
     sending: Boolean,
     sims: List<SimInfo>,
-    selectedSimId: Int?,
+    chosenSimId: Int?,
+    defaultSimId: Int?,
     onSelectSim: (Int?) -> Unit,
 ) {
     Column {
@@ -218,7 +220,8 @@ private fun ChatBottomBar(
         if (sims.size > 1) {
             SimSelector(
                 sims = sims,
-                selectedSimId = selectedSimId,
+                chosenSimId = chosenSimId,
+                defaultSimId = defaultSimId,
                 onSelect = onSelectSim,
             )
         }

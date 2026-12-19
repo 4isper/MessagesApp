@@ -10,3 +10,13 @@ fun resolveSimChoice(
     chosenSubscriptionId: Int?,
     sims: List<SimInfo>,
 ): Int? = chosenSubscriptionId?.takeIf { id -> sims.any { it.subscriptionId == id } }
+
+/**
+ * Итоговая SIM для отправки: выбор диалога, иначе SIM по умолчанию из настроек,
+ * иначе системная SIM (`null`). Неактивные карты пропускаются на каждом шаге.
+ */
+fun resolveEffectiveSim(
+    threadChoice: Int?,
+    appDefault: Int?,
+    sims: List<SimInfo>,
+): Int? = resolveSimChoice(threadChoice, sims) ?: resolveSimChoice(appDefault, sims)

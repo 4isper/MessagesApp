@@ -34,6 +34,7 @@
     <string name="chat_status_failed">Не отправлено</string>
     <string name="chat_sim_choose_title">С какой SIM отправлять</string>
     <string name="chat_sim_default">SIM по умолчанию</string>
+    <string name="chat_sim_default_with">По умолчанию (%1$s)</string>
     <string name="chat_sim_fallback">SIM %1$d</string>
     <string name="chat_sim_done">Готово</string>
     <string name="chat_send_failed_not_default">Назначьте «Сообщения» SMS-приложением по умолчанию, чтобы отправлять</string>
@@ -71,6 +72,7 @@
     <string name="conversations_delete_failed">Не удалось удалить диалог</string>
     <string name="conversations_action_archive">Архив</string>
     <string name="conversations_action_blocked">Заблокированные номера</string>
+    <string name="conversations_action_settings">Настройки</string>
     <string name="conversations_menu_archive">В архив</string>
     <string name="conversations_menu_unarchive">Убрать из архива</string>
     <string name="conversations_menu_block">Заблокировать номер</string>
@@ -90,6 +92,26 @@
     <string name="blocked_empty_subtitle">Сообщения с заблокированных номеров скрыты и не присылают уведомлений</string>
     <string name="blocked_unblock">Разблокировать</string>
     <string name="blocked_load_error">Не удалось загрузить список блокировки</string>
+
+    <string name="settings_title">Настройки</string>
+    <string name="settings_section_appearance">Оформление</string>
+    <string name="settings_theme_title">Тема</string>
+    <string name="settings_theme_system">Системная</string>
+    <string name="settings_theme_light">Светлая</string>
+    <string name="settings_theme_dark">Тёмная</string>
+    <string name="settings_dynamic_color_title">Цвета обоев</string>
+    <string name="settings_dynamic_color_summary">Подстраивать палитру под обои (Android 12+)</string>
+    <string name="settings_section_notifications">Уведомления</string>
+    <string name="settings_notifications_title">Уведомления о входящих</string>
+    <string name="settings_notifications_summary">Показывать уведомления и быстрый ответ на новые SMS</string>
+    <string name="settings_notification_channel">Системные настройки уведомлений</string>
+    <string name="settings_notification_channel_summary">Звук, вибрация и режим «Не беспокоить»</string>
+    <string name="settings_section_default_sim">SIM по умолчанию</string>
+    <string name="settings_default_sim_system">Системная SIM</string>
+    <string name="settings_default_sim_system_summary">Использовать SIM, выбранную Android</string>
+    <string name="settings_section_about">О приложении</string>
+    <string name="settings_version_title">Версия</string>
+    <string name="settings_about_privacy">Сообщения остаются на телефоне: у приложения нет доступа в интернет.</string>
 
     <string name="notification_action_reply">Ответить</string>
     <string name="notification_action_mark_read">Прочитано</string>

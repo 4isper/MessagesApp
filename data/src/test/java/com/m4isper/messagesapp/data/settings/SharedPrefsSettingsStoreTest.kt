@@ -1,0 +1,73 @@
+package com.m4isper.messagesapp.data.settings
+
+import com.m4isper.messagesapp.domain.model.AppSettings
+import com.m4isper.messagesapp.domain.model.ThemeMode
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.runBlocking
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNull
+import org.junit.Test
+import org.junit.runner.RunWith
+import org.robolectric.RobolectricTestRunner
+import org.robolectric.RuntimeEnvironment
+
+@RunWith(RobolectricTestRunner::class)
+class SharedPrefsSettingsStoreTest {
+    private val context = RuntimeEnvironment.getApplication()
+
+    @Test
+    fun `defaults match the app without settings`() =
+        runBlocking {
+            assertEquals(AppSettings(), SharedPrefsSettingsStore(context).observeSettings().first())
+        }
+
+    @Test
+    fun `theme survives a new store instance`() =
+        runBlocking {
+            SharedPrefsSettingsStore(context).setThemeMode(ThemeMode.DARK)
+            assertEquals(ThemeMode.DARK, SharedPrefsSettingsStore(context).observeSettings().first().themeMode)
+        }
+
+    @Test
+    fun `toggles and default sim are persisted`() =
+        runBlocking {
+            SharedPrefsSettingsStore(context).apply {
+                setDynamicColor(false)
+                setNotificationsEnabled(false)
+                setDefaultSimId(2)
+            }
+            val restored = SharedPrefsSettingsStore(context).observeSettings().first()
+            assertFalse(restored.dynamicColor)
+            assertFalse(restored.notificationsEnabled)
+            assertEquals(2, restored.defaultSimId)
+        }
+
+    @Test
+    fun `observers see updates immediately`() =
+        runBlocking {
+            val store = SharedPrefsSettingsStore(context)
+            store.setNotificationsEnabled(false)
+            assertFalse(store.observeSettings().first().notificationsEnabled)
+        }
+
+    @Test
+    fun `null clears the default sim`() =
+        runBlocking {
+            val store = SharedPrefsSettingsStore(context)
+            store.setDefaultSimId(1)
+            store.setDefaultSimId(null)
+            assertNull(SharedPrefsSettingsStore(context).observeSettings().first().defaultSimId)
+        }
+
+    @Test
+    fun `unknown stored theme falls back to system`() =
+        runBlocking {
+            context
+                .getSharedPreferences("settings", 0)
+                .edit()
+                .putString("theme_mode", "SEPIA")
+                .commit()
+            assertEquals(ThemeMode.SYSTEM, SharedPrefsSettingsStore(context).observeSettings().first().themeMode)
+        }
+}

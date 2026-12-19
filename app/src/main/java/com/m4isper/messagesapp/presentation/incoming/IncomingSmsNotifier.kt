@@ -96,6 +96,11 @@ object IncomingSmsNotifier {
         context.getSystemService(NotificationManager::class.java)?.cancel(threadId.toInt())
     }
 
+    /** Уведомления выключены в настройках приложения: убираем уже показанные. */
+    fun cancelAll(context: Context) {
+        context.getSystemService(NotificationManager::class.java)?.cancelAll()
+    }
+
     private fun messagingStyle(
         context: Context,
         title: String,

@@ -13,6 +13,7 @@ import androidx.compose.material.icons.filled.Block
 import androidx.compose.material.icons.filled.Edit
 import androidx.compose.material.icons.filled.ErrorOutline
 import androidx.compose.material.icons.filled.SearchOff
+import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.FloatingActionButton
 import androidx.compose.material3.Icon
@@ -62,6 +63,7 @@ fun ConversationsScreen(
     onNewChat: (address: String) -> Unit,
     onOpenArchive: () -> Unit,
     onOpenBlocked: () -> Unit,
+    onOpenSettings: () -> Unit,
     modifier: Modifier = Modifier,
     viewModel: ConversationsViewModel = metroViewModel(),
 ) {
@@ -131,6 +133,7 @@ fun ConversationsScreen(
         onBlockRequest = { pendingBlock = it },
         onOpenArchive = onOpenArchive,
         onOpenBlocked = onOpenBlocked,
+        onOpenSettings = onOpenSettings,
         modifier = modifier,
     )
 
@@ -227,6 +230,7 @@ private fun ConversationsScaffold(
     onBlockRequest: (ConversationSummary) -> Unit,
     onOpenArchive: () -> Unit,
     onOpenBlocked: () -> Unit,
+    onOpenSettings: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
     val spacing = LocalSpacing.current
@@ -252,6 +256,15 @@ private fun ConversationsScaffold(
                         Icon(
                             imageVector = Icons.Filled.Block,
                             contentDescription = stringResource(R.string.conversations_action_blocked),
+                        )
+                    }
+                    IconButton(
+                        onClick = onOpenSettings,
+                        modifier = Modifier.testTag("open_settings"),
+                    ) {
+                        Icon(
+                            imageVector = Icons.Filled.Settings,
+                            contentDescription = stringResource(R.string.conversations_action_settings),
                         )
                     }
                 },

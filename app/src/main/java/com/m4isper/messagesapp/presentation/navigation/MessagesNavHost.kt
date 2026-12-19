@@ -30,6 +30,7 @@ import com.m4isper.messagesapp.presentation.chat.ChatScreen
 import com.m4isper.messagesapp.presentation.conversations.ConversationsScreen
 import com.m4isper.messagesapp.presentation.intent.StartAction
 import com.m4isper.messagesapp.presentation.intent.StartRequest
+import com.m4isper.messagesapp.presentation.settings.SettingsScreen
 import com.m4isper.messagesapp.ui.components.EmptyState
 import kotlinx.serialization.Serializable
 
@@ -41,6 +42,9 @@ data object ArchiveKey : NavKey
 
 @Serializable
 data object BlockedKey : NavKey
+
+@Serializable
+data object SettingsKey : NavKey
 
 /** Диалог: существующая ветка ([threadId]) или новый номер ([address]). */
 @Serializable
@@ -148,6 +152,7 @@ fun MessagesNavHost(
                             },
                             onOpenArchive = { backStack.add(ArchiveKey) },
                             onOpenBlocked = { backStack.add(BlockedKey) },
+                            onOpenSettings = { backStack.add(SettingsKey) },
                         )
                     }
                     entry<ArchiveKey>(
@@ -172,6 +177,14 @@ fun MessagesNavHost(
                         metadata = ListDetailSceneStrategy.detailPane(sceneKey = SCENE_CONVERSATIONS),
                     ) {
                         BlockedScreen(
+                            onBack = dropUnlessResumed { backStack.removeLastOrNull() },
+                            showBackButton = !isMediumOrWider,
+                        )
+                    }
+                    entry<SettingsKey>(
+                        metadata = ListDetailSceneStrategy.detailPane(sceneKey = SCENE_CONVERSATIONS),
+                    ) {
+                        SettingsScreen(
                             onBack = dropUnlessResumed { backStack.removeLastOrNull() },
                             showBackButton = !isMediumOrWider,
                         )

@@ -4,10 +4,12 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.m4isper.messagesapp.domain.conversations.draftKey
 import com.m4isper.messagesapp.domain.conversations.simKey
+import com.m4isper.messagesapp.domain.model.AppSettings
 import com.m4isper.messagesapp.domain.model.Message
 import com.m4isper.messagesapp.domain.model.SendFailureReason
 import com.m4isper.messagesapp.domain.model.SendMessageResult
 import com.m4isper.messagesapp.domain.model.SimInfo
+import com.m4isper.messagesapp.domain.sim.resolveEffectiveSim
 import com.m4isper.messagesapp.domain.sim.resolveSimChoice
 import com.m4isper.messagesapp.domain.usecase.ClearDraftUseCase
 import com.m4isper.messagesapp.domain.usecase.DeleteMessageUseCase
@@ -16,6 +18,7 @@ import com.m4isper.messagesapp.domain.usecase.LoadSimChoiceUseCase
 import com.m4isper.messagesapp.domain.usecase.LoadSimsUseCase
 import com.m4isper.messagesapp.domain.usecase.MarkConversationReadUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveMessagesUseCase
+import com.m4isper.messagesapp.domain.usecase.ObserveSettingsUseCase
 import com.m4isper.messagesapp.domain.usecase.RetryMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.SaveDraftUseCase
 import com.m4isper.messagesapp.domain.usecase.SaveSimChoiceUseCase
@@ -66,7 +69,12 @@ data class ChatUiState(
     val isSending: Boolean = false,
     val event: ChatEvent? = null,
     val sims: List<SimInfo> = emptyList(),
+    /** Итоговая SIM для отправки: выбор диалога → SIM из настроек → системная. */
     val selectedSimId: Int? = null,
+    /** Явный выбор SIM для этого диалога; `null` — следовать SIM по умолчанию. */
+    val chosenSimId: Int? = null,
+    /** SIM по умолчанию из настроек, если она активна. */
+    val defaultSimId: Int? = null,
 )
 
 @OptIn(ExperimentalCoroutinesApi::class)
@@ -85,6 +93,7 @@ class ChatViewModel(
     private val loadSims: LoadSimsUseCase,
     private val loadSimChoice: LoadSimChoiceUseCase,
     private val saveSimChoice: SaveSimChoiceUseCase,
+    observeSettings: ObserveSettingsUseCase,
 ) : ViewModel() {
     private val target = MutableStateFlow<ChatTarget?>(null)
     private val draft = MutableStateFlow("")
@@ -92,7 +101,13 @@ class ChatViewModel(
     private val event = MutableStateFlow<ChatEvent?>(null)
     private val refreshTrigger = MutableStateFlow(0)
     private val sims = MutableStateFlow<List<SimInfo>>(emptyList())
-    private val selectedSimId = MutableStateFlow<Int?>(null)
+    private val chosenSimId = MutableStateFlow<Int?>(null)
+    private val settings: StateFlow<AppSettings> =
+        observeSettings().stateIn(
+            scope = viewModelScope,
+            started = SharingStarted.Eagerly,
+            initialValue = AppSettings(),
+        )
 
     private val messages: Flow<Loadable<List<Message>>> =
         combine(target, refreshTrigger) { current, _ -> current?.threadId }
@@ -124,8 +139,13 @@ class ChatViewModel(
         }
 
     val uiState: StateFlow<ChatUiState> =
-        combine(conversationState, sims, selectedSimId) { state, availableSims, selected ->
-            state.copy(sims = availableSims, selectedSimId = selected)
+        combine(conversationState, sims, chosenSimId, settings) { state, availableSims, chosen, prefs ->
+            state.copy(
+                sims = availableSims,
+                selectedSimId = resolveEffectiveSim(chosen, prefs.defaultSimId, availableSims),
+                chosenSimId = resolveSimChoice(chosen, availableSims),
+                defaultSimId = resolveSimChoice(prefs.defaultSimId, availableSims),
+            )
         }.stateIn(
             scope = viewModelScope,
             started = SharingStarted.WhileSubscribed(STOP_TIMEOUT_MILLIS),
@@ -155,7 +175,7 @@ class ChatViewModel(
         target.value = next
         event.value = null
         draft.value = ""
-        selectedSimId.value = null
+        chosenSimId.value = null
         val key = draftKey(next.threadId, next.address)
         viewModelScope.launch {
             val stored = loadDraft(key)
@@ -164,10 +184,10 @@ class ChatViewModel(
         }
         viewModelScope.launch {
             val available = loadSims()
-            val chosen = resolveSimChoice(loadSimChoice(simKey(next.threadId, next.address)), available)
+            val stored = loadSimChoice(simKey(next.threadId, next.address))
             if (target.value == next) {
                 sims.value = available
-                selectedSimId.value = chosen
+                chosenSimId.value = stored
             }
         }
         next.threadId?.let(::markRead)
@@ -180,10 +200,10 @@ class ChatViewModel(
         viewModelScope.launch { saveDraft(key, value) }
     }
 
-    /** Выбор SIM для текущего диалога: `null` — SIM по умолчанию. */
+    /** Выбор SIM для текущего диалога: `null` — следовать SIM по умолчанию из настроек. */
     fun chooseSim(subscriptionId: Int?) {
         val current = target.value ?: return
-        selectedSimId.value = subscriptionId
+        chosenSimId.value = subscriptionId
         val key = simKey(current.threadId, current.address)
         viewModelScope.launch { saveSimChoice(key, subscriptionId) }
     }
@@ -196,14 +216,15 @@ class ChatViewModel(
                 viewModelScope.launch {
                     isSending.value = true
                     val key = draftKey(current.threadId, address)
-                    val chosenSim = selectedSimId.value
-                    when (val result = sendMessageUseCase(current.threadId, address, draft.value, chosenSim)) {
+                    val chosenSim = chosenSimId.value
+                    val effectiveSim = resolveEffectiveSim(chosenSim, settings.value.defaultSimId, sims.value)
+                    when (val result = sendMessageUseCase(current.threadId, address, draft.value, effectiveSim)) {
                         is SendMessageResult.Queued -> {
                             draft.value = ""
                             clearDraft(key)
                             if (target.value?.threadId == null) {
                                 target.value = current.copy(threadId = result.threadId)
-                                // Выбор SIM для нового диалога переносим на созданную ветку.
+                                // Явный выбор SIM для нового диалога переносим на созданную ветку.
                                 if (chosenSim != null) saveSimChoice(simKey(result.threadId, null), chosenSim)
                             }
                             markRead(result.threadId)
@@ -219,8 +240,9 @@ class ChatViewModel(
 
     /** Повторная отправка упавшего сообщения: строка провайдера возвращается в outbox. */
     fun retry(message: Message) {
+        val effectiveSim = resolveEffectiveSim(chosenSimId.value, settings.value.defaultSimId, sims.value)
         viewModelScope.launch {
-            when (val result = retryMessageUseCase(message, selectedSimId.value)) {
+            when (val result = retryMessageUseCase(message, effectiveSim)) {
                 is SendMessageResult.Queued -> Unit
                 is SendMessageResult.Rejected -> event.value = ChatEvent.SendFailed(result.reason)
             }

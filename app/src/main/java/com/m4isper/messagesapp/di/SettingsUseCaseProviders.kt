@@ -1,0 +1,29 @@
+package com.m4isper.messagesapp.di
+
+import com.m4isper.messagesapp.domain.repository.SettingsStore
+import com.m4isper.messagesapp.domain.usecase.ObserveSettingsUseCase
+import com.m4isper.messagesapp.domain.usecase.SetDefaultSimIdUseCase
+import com.m4isper.messagesapp.domain.usecase.SetDynamicColorUseCase
+import com.m4isper.messagesapp.domain.usecase.SetNotificationsEnabledUseCase
+import com.m4isper.messagesapp.domain.usecase.SetThemeModeUseCase
+import dev.zacsweers.metro.Provides
+
+// Use cases настроек: отдельный интерфейс, чтобы не превышать лимит функций
+// на интерфейс в detekt. Собираются так же — composition root'ом.
+interface SettingsUseCaseProviders {
+    @Provides
+    fun provideObserveSettingsUseCase(store: SettingsStore): ObserveSettingsUseCase = ObserveSettingsUseCase(store)
+
+    @Provides
+    fun provideSetThemeModeUseCase(store: SettingsStore): SetThemeModeUseCase = SetThemeModeUseCase(store)
+
+    @Provides
+    fun provideSetDynamicColorUseCase(store: SettingsStore): SetDynamicColorUseCase = SetDynamicColorUseCase(store)
+
+    @Provides
+    fun provideSetNotificationsEnabledUseCase(store: SettingsStore): SetNotificationsEnabledUseCase =
+        SetNotificationsEnabledUseCase(store)
+
+    @Provides
+    fun provideSetDefaultSimIdUseCase(store: SettingsStore): SetDefaultSimIdUseCase = SetDefaultSimIdUseCase(store)
+}

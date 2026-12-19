@@ -34,19 +34,22 @@ import com.m4isper.messagesapp.domain.model.SimInfo
 import com.m4isper.messagesapp.ui.theme.LocalSpacing
 
 /**
- * Выбор SIM над полем ввода: чип с текущей SIM (или «SIM по умолчанию»)
- * открывает диалог со списком активных карт. Показывается при нескольких SIM.
+ * Выбор SIM над полем ввода: чип с итоговой SIM (выбор диалога, иначе SIM
+ * из настроек, иначе «SIM по умолчанию») открывает диалог со списком карт.
+ * Показывается при нескольких SIM.
  */
 @Composable
 fun SimSelector(
     sims: List<SimInfo>,
-    selectedSimId: Int?,
+    chosenSimId: Int?,
+    defaultSimId: Int?,
     onSelect: (Int?) -> Unit,
     modifier: Modifier = Modifier,
 ) {
     var dialogOpen by remember { mutableStateOf(false) }
     val spacing = LocalSpacing.current
-    val selected = sims.firstOrNull { it.subscriptionId == selectedSimId }
+    val effectiveSimId = chosenSimId ?: defaultSimId
+    val selected = sims.firstOrNull { it.subscriptionId == effectiveSimId }
     val label = selected?.label?.takeIf { it.isNotBlank() } ?: stringResource(R.string.chat_sim_default)
     Surface(
         modifier = modifier.fillMaxWidth(),
@@ -73,7 +76,8 @@ fun SimSelector(
     if (dialogOpen) {
         SimPickerDialog(
             sims = sims,
-            selectedSimId = selectedSimId,
+            chosenSimId = chosenSimId,
+            defaultSimId = defaultSimId,
             onSelect = { subscriptionId ->
                 dialogOpen = false
                 onSelect(subscriptionId)
@@ -86,26 +90,34 @@ fun SimSelector(
 @Composable
 private fun SimPickerDialog(
     sims: List<SimInfo>,
-    selectedSimId: Int?,
+    chosenSimId: Int?,
+    defaultSimId: Int?,
     onSelect: (Int?) -> Unit,
     onDismiss: () -> Unit,
 ) {
+    val defaultSimLabel = sims.firstOrNull { it.subscriptionId == defaultSimId }?.label?.takeIf { it.isNotBlank() }
+    val defaultLabel =
+        if (defaultSimLabel == null) {
+            stringResource(R.string.chat_sim_default)
+        } else {
+            stringResource(R.string.chat_sim_default_with, defaultSimLabel)
+        }
     AlertDialog(
         onDismissRequest = onDismiss,
         title = { Text(stringResource(R.string.chat_sim_choose_title)) },
         text = {
             Column {
                 SimOptionRow(
-                    label = stringResource(R.string.chat_sim_default),
+                    label = defaultLabel,
                     secondary = null,
-                    selected = selectedSimId == null,
+                    selected = chosenSimId == null,
                     onClick = { onSelect(null) },
                 )
                 sims.forEachIndexed { index, sim ->
                     SimOptionRow(
                         label = sim.label.ifBlank { stringResource(R.string.chat_sim_fallback, index + 1) },
                         secondary = sim.carrierName.takeIf { it.isNotBlank() && it != sim.label },
-                        selected = selectedSimId == sim.subscriptionId,
+                        selected = chosenSimId == sim.subscriptionId,
                         onClick = { onSelect(sim.subscriptionId) },
                     )
                 }
