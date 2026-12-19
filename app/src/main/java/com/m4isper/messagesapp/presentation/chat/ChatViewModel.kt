@@ -1,0 +1,173 @@
+package com.m4isper.messagesapp.presentation.chat
+
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.viewModelScope
+import com.m4isper.messagesapp.domain.model.Message
+import com.m4isper.messagesapp.domain.model.SendFailureReason
+import com.m4isper.messagesapp.domain.model.SendMessageResult
+import com.m4isper.messagesapp.domain.usecase.MarkConversationReadUseCase
+import com.m4isper.messagesapp.domain.usecase.ObserveMessagesUseCase
+import com.m4isper.messagesapp.domain.usecase.SendMessageUseCase
+import com.m4isper.messagesapp.presentation.common.Loadable
+import dev.zacsweers.metro.AppScope
+import dev.zacsweers.metro.ContributesIntoMap
+import dev.zacsweers.metro.Inject
+import dev.zacsweers.metrox.viewmodel.ViewModelKey
+import kotlinx.coroutines.ExperimentalCoroutinesApi
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.SharingStarted
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.catch
+import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.flatMapLatest
+import kotlinx.coroutines.flow.flowOf
+import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.flow.onStart
+import kotlinx.coroutines.flow.stateIn
+import kotlinx.coroutines.launch
+
+/** Открытый диалог: существующая ветка или новый номер без ветки. */
+private data class ChatTarget(
+    val threadId: Long? = null,
+    val address: String? = null,
+    val title: String = "",
+)
+
+sealed interface ChatEvent {
+    data class SendFailed(
+        val reason: SendFailureReason,
+    ) : ChatEvent
+}
+
+data class ChatUiState(
+    val threadId: Long? = null,
+    val address: String = "",
+    val title: String = "",
+    val content: Loadable<List<Message>> = Loadable.Empty,
+    val draft: String = "",
+    val isSending: Boolean = false,
+    val event: ChatEvent? = null,
+)
+
+@OptIn(ExperimentalCoroutinesApi::class)
+@Inject
+@ViewModelKey
+@ContributesIntoMap(AppScope::class)
+class ChatViewModel(
+    private val observeMessages: ObserveMessagesUseCase,
+    private val sendMessage: SendMessageUseCase,
+    private val markConversationRead: MarkConversationReadUseCase,
+) : ViewModel() {
+    private val target = MutableStateFlow<ChatTarget?>(null)
+    private val draft = MutableStateFlow("")
+    private val isSending = MutableStateFlow(false)
+    private val event = MutableStateFlow<ChatEvent?>(null)
+    private val refreshTrigger = MutableStateFlow(0)
+
+    private val messages: Flow<Loadable<List<Message>>> =
+        combine(target, refreshTrigger) { current, _ -> current?.threadId }
+            .distinctUntilChanged()
+            .flatMapLatest { threadId ->
+                if (threadId == null) {
+                    flowOf(Loadable.Empty)
+                } else {
+                    observeMessages(threadId)
+                        .map<List<Message>, Loadable<List<Message>>> {
+                            if (it.isEmpty()) Loadable.Empty else Loadable.Content(it)
+                        }.onStart { emit(Loadable.Loading) }
+                        .catch { emit(Loadable.Error(it)) }
+                }
+            }
+
+    val uiState: StateFlow<ChatUiState> =
+        combine(target, messages, draft, isSending, event) { current, content, draftText, sending, pendingEvent ->
+            ChatUiState(
+                threadId = current?.threadId,
+                address = current?.address.orEmpty(),
+                title = current?.title.orEmpty(),
+                content = content,
+                draft = draftText,
+                isSending = sending,
+                event = pendingEvent,
+            )
+        }.stateIn(
+            scope = viewModelScope,
+            started = SharingStarted.WhileSubscribed(STOP_TIMEOUT_MILLIS),
+            initialValue = ChatUiState(),
+        )
+
+    /**
+     * Открывает диалог. Для нового номера [threadId] равен `null`: после первой
+     * отправки провайдер создаст ветку, и модель переключится на неё.
+     */
+    fun open(
+        threadId: Long?,
+        address: String?,
+        title: String,
+    ) {
+        val normalizedThreadId = threadId?.takeIf { it > 0 }
+        val next =
+            ChatTarget(
+                threadId = normalizedThreadId,
+                address = address?.takeIf { it.isNotBlank() },
+                title = title.takeIf { it.isNotBlank() } ?: address.orEmpty(),
+            )
+        val previous = target.value
+        if (previous == next) return
+        if (previous?.threadId != next.threadId) draft.value = ""
+        target.value = next
+        event.value = null
+        next.threadId?.let(::markRead)
+    }
+
+    fun onDraftChange(value: String) {
+        draft.value = value
+    }
+
+    fun send() {
+        val current = target.value
+        val address = current?.address
+        if (current != null && address != null && !isSending.value) {
+            if (draft.value.isNotBlank()) {
+                viewModelScope.launch {
+                    isSending.value = true
+                    when (val result = sendMessage(current.threadId, address, draft.value)) {
+                        is SendMessageResult.Queued -> {
+                            draft.value = ""
+                            if (target.value?.threadId == null) {
+                                target.value = current.copy(threadId = result.threadId)
+                            }
+                            markRead(result.threadId)
+                        }
+
+                        is SendMessageResult.Rejected -> event.value = ChatEvent.SendFailed(result.reason)
+                    }
+                    isSending.value = false
+                }
+            }
+        }
+    }
+
+    /** Отмечает ветку прочитанной; вызывается, когда переписка показана на экране. */
+    fun markRead() {
+        target.value?.threadId?.let(::markRead)
+    }
+
+    fun refresh() {
+        refreshTrigger.value += 1
+    }
+
+    fun onEventHandled() {
+        event.value = null
+    }
+
+    private fun markRead(threadId: Long) {
+        viewModelScope.launch { markConversationRead(threadId) }
+    }
+
+    private companion object {
+        const val STOP_TIMEOUT_MILLIS = 5_000L
+    }
+}

@@ -1,0 +1,92 @@
+package com.m4isper.messagesapp.presentation.incoming
+
+import android.content.BroadcastReceiver
+import android.content.Context
+import android.content.Intent
+import android.provider.Telephony
+import android.util.Log
+import com.m4isper.messagesapp.MessagesApplication
+import com.m4isper.messagesapp.domain.model.IncomingSmsPart
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.launch
+
+/**
+ * Приём входящих SMS. Система шлёт SMS_DELIVER только SMS-приложению
+ * по умолчанию; части multipart-сообщения склеиваются в IncomingSmsHandler.
+ */
+class SmsDeliverReceiver : BroadcastReceiver() {
+    override fun onReceive(
+        context: Context,
+        intent: Intent,
+    ) {
+        val application = context.applicationContext as? MessagesApplication
+        val parts = incomingParts(intent)
+        if (application != null && parts.isNotEmpty()) {
+            deliver(application, parts)
+        }
+    }
+
+    private fun incomingParts(intent: Intent): List<IncomingSmsPart> {
+        val messages =
+            if (intent.action == Telephony.Sms.Intents.SMS_DELIVER_ACTION) {
+                Telephony.Sms.Intents.getMessagesFromIntent(intent)
+            } else {
+                null
+            }
+        val subscriptionId = intent.getIntExtra(EXTRA_SUBSCRIPTION, -1).takeIf { it >= 0 }
+        return messages.orEmpty().mapNotNull { message ->
+            val address =
+                message.originatingAddress
+                    ?: message.displayOriginatingAddress
+                    ?: return@mapNotNull null
+            IncomingSmsPart(
+                address = address,
+                body = message.messageBody.orEmpty(),
+                timestampMillis = message.timestampMillis,
+                subscriptionId = subscriptionId,
+            )
+        }
+    }
+
+    // Приёмник не должен падать ни при каких ошибках провайдера: исключение
+    // логируется, а система получает finish() в finally.
+    @Suppress("TooGenericExceptionCaught")
+    private fun deliver(
+        application: MessagesApplication,
+        parts: List<IncomingSmsPart>,
+    ) {
+        val pendingResult = goAsync()
+        CoroutineScope(SupervisorJob() + Dispatchers.IO).launch {
+            try {
+                val saved = application.appGraph.incomingSmsHandler.save(parts)
+                saved.forEach { sms ->
+                    // Открытую переписку не уведомляем: она уже на экране и будет прочитана.
+                    if (VisibleChat.threadId != sms.threadId) {
+                        val title =
+                            application.appGraph.contactsLookup
+                                .lookup(sms.address)
+                                .label
+                        IncomingSmsNotifier.notifyIncoming(
+                            context = application,
+                            threadId = sms.threadId,
+                            address = sms.address,
+                            title = title,
+                            body = sms.body,
+                        )
+                    }
+                }
+            } catch (e: Exception) {
+                Log.e(TAG, "Failed to store incoming SMS", e)
+            } finally {
+                pendingResult.finish()
+            }
+        }
+    }
+
+    private companion object {
+        const val TAG = "SmsDeliverReceiver"
+        const val EXTRA_SUBSCRIPTION = "subscription"
+    }
+}

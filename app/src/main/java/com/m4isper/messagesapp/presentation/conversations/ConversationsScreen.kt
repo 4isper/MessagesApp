@@ -1,0 +1,288 @@
+package com.m4isper.messagesapp.presentation.conversations
+
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.itemsIndexed
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.Chat
+import androidx.compose.material.icons.filled.Edit
+import androidx.compose.material.icons.filled.ErrorOutline
+import androidx.compose.material.icons.filled.SearchOff
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.FloatingActionButton
+import androidx.compose.material3.HorizontalDivider
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Text
+import androidx.compose.material3.TopAppBar
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.unit.Dp
+import androidx.lifecycle.compose.LifecycleResumeEffect
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.m4isper.messagesapp.R
+import com.m4isper.messagesapp.domain.model.ConversationSummary
+import com.m4isper.messagesapp.presentation.common.Loadable
+import com.m4isper.messagesapp.presentation.common.permissions.hasCoreSmsPermissions
+import com.m4isper.messagesapp.presentation.common.permissions.openAppSettings
+import com.m4isper.messagesapp.presentation.common.permissions.smsPermissionsToRequest
+import com.m4isper.messagesapp.presentation.common.sms.defaultSmsRoleIntent
+import com.m4isper.messagesapp.presentation.common.sms.isDefaultSmsApp
+import com.m4isper.messagesapp.presentation.conversations.components.ConversationRow
+import com.m4isper.messagesapp.presentation.conversations.components.DefaultSmsBanner
+import com.m4isper.messagesapp.presentation.conversations.components.NewMessageDialog
+import com.m4isper.messagesapp.ui.components.EmptyState
+import com.m4isper.messagesapp.ui.components.ErrorState
+import com.m4isper.messagesapp.ui.components.LoadingState
+import com.m4isper.messagesapp.ui.components.SearchField
+import com.m4isper.messagesapp.ui.theme.LocalSpacing
+import com.m4isper.messagesapp.ui.theme.PillShape
+import dev.zacsweers.metrox.viewmodel.metroViewModel
+
+@Composable
+fun ConversationsScreen(
+    onOpenChat: (threadId: Long, address: String, title: String) -> Unit,
+    onNewChat: (address: String) -> Unit,
+    modifier: Modifier = Modifier,
+    viewModel: ConversationsViewModel = metroViewModel(),
+) {
+    val context = LocalContext.current
+    val uiState by viewModel.uiState.collectAsStateWithLifecycle()
+    var hasPermissions by remember { mutableStateOf(hasCoreSmsPermissions(context)) }
+    var isDefaultSms by remember { mutableStateOf(isDefaultSmsApp(context)) }
+    var showNewMessageDialog by remember { mutableStateOf(false) }
+
+    val permissionLauncher =
+        rememberLauncherForActivityResult(
+            contract = ActivityResultContracts.RequestMultiplePermissions(),
+        ) {
+            val granted = hasCoreSmsPermissions(context)
+            hasPermissions = granted
+            if (granted) viewModel.refresh()
+        }
+    val roleLauncher =
+        rememberLauncherForActivityResult(
+            contract = ActivityResultContracts.StartActivityForResult(),
+        ) {
+            isDefaultSms = isDefaultSmsApp(context)
+            viewModel.refresh()
+        }
+
+    // Возврат из настроек или системного диалога роли: перечитываем только при изменениях.
+    LifecycleResumeEffect(context) {
+        val granted = hasCoreSmsPermissions(context)
+        val defaultSms = isDefaultSmsApp(context)
+        val permissionsChanged = granted != hasPermissions
+        val roleChanged = defaultSms != isDefaultSms
+        hasPermissions = granted
+        isDefaultSms = defaultSms
+        if (granted && (permissionsChanged || roleChanged)) viewModel.refresh()
+        onPauseOrDispose { /* no-op */ }
+    }
+
+    if (!hasPermissions) {
+        PermissionGate(
+            modifier = modifier,
+            onAllow = { permissionLauncher.launch(smsPermissionsToRequest()) },
+            onOpenSettings = { context.openAppSettings() },
+        )
+        return
+    }
+
+    ConversationsScaffold(
+        uiState = uiState,
+        isDefaultSms = isDefaultSms,
+        onQueryChange = viewModel::onQueryChange,
+        onRetry = viewModel::refresh,
+        onOpenChat = onOpenChat,
+        onNewMessageClick = { showNewMessageDialog = true },
+        onSetDefault = { defaultSmsRoleIntent(context)?.let(roleLauncher::launch) },
+        modifier = modifier,
+    )
+
+    if (showNewMessageDialog) {
+        NewMessageDialog(
+            onDismiss = { showNewMessageDialog = false },
+            onStart = { address ->
+                showNewMessageDialog = false
+                onNewChat(address)
+            },
+        )
+    }
+}
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+private fun ConversationsScaffold(
+    uiState: ConversationsUiState,
+    isDefaultSms: Boolean,
+    onQueryChange: (String) -> Unit,
+    onRetry: () -> Unit,
+    onOpenChat: (threadId: Long, address: String, title: String) -> Unit,
+    onNewMessageClick: () -> Unit,
+    onSetDefault: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    val spacing = LocalSpacing.current
+    Scaffold(
+        modifier = modifier.fillMaxSize(),
+        topBar = {
+            TopAppBar(
+                title = { Text(stringResource(R.string.conversations_title)) },
+            )
+        },
+        floatingActionButton = {
+            FloatingActionButton(
+                onClick = onNewMessageClick,
+                shape = PillShape,
+                containerColor = MaterialTheme.colorScheme.primary,
+                contentColor = MaterialTheme.colorScheme.onPrimary,
+                modifier = Modifier.testTag("new_message_fab"),
+            ) {
+                Icon(
+                    imageVector = Icons.Filled.Edit,
+                    contentDescription = stringResource(R.string.new_message_title),
+                )
+            }
+        },
+    ) { innerPadding ->
+        Column(
+            modifier =
+                Modifier
+                    .fillMaxSize()
+                    .padding(top = innerPadding.calculateTopPadding()),
+        ) {
+            SearchField(
+                value = uiState.query,
+                onValueChange = onQueryChange,
+            )
+            if (!isDefaultSms) {
+                DefaultSmsBanner(
+                    onSetDefault = onSetDefault,
+                    modifier =
+                        Modifier
+                            .padding(horizontal = spacing.m)
+                            .padding(top = spacing.m),
+                )
+            }
+            Box(modifier = Modifier.fillMaxSize()) {
+                when (val content = uiState.content) {
+                    Loadable.Loading -> LoadingState()
+                    is Loadable.Error ->
+                        ErrorState(
+                            icon = Icons.Filled.ErrorOutline,
+                            title = stringResource(R.string.conversations_load_error),
+                            retryLabel = stringResource(R.string.retry),
+                            onRetry = onRetry,
+                        )
+                    Loadable.Empty ->
+                        ConversationsEmptyState(query = "")
+                    is Loadable.Content ->
+                        if (content.data.isEmpty()) {
+                            ConversationsEmptyState(query = uiState.query)
+                        } else {
+                            ConversationList(
+                                conversations = content.data,
+                                onOpenChat = onOpenChat,
+                                bottomPadding = innerPadding.calculateBottomPadding() + spacing.fabClearance,
+                            )
+                        }
+                }
+            }
+        }
+    }
+}
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+private fun PermissionGate(
+    onAllow: () -> Unit,
+    onOpenSettings: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    Scaffold(
+        modifier = modifier.fillMaxSize(),
+        topBar = {
+            TopAppBar(title = { Text(stringResource(R.string.conversations_title)) })
+        },
+    ) { innerPadding ->
+        EmptyState(
+            icon = Icons.AutoMirrored.Filled.Chat,
+            title = stringResource(R.string.permission_title),
+            description = stringResource(R.string.permission_rationale),
+            primaryLabel = stringResource(R.string.permission_allow),
+            onPrimaryClick = onAllow,
+            secondaryLabel = stringResource(R.string.permission_open_settings),
+            onSecondaryClick = onOpenSettings,
+            modifier = Modifier.padding(top = innerPadding.calculateTopPadding()),
+        )
+    }
+}
+
+@Composable
+private fun ConversationsEmptyState(query: String) {
+    if (query.isBlank()) {
+        EmptyState(
+            icon = Icons.AutoMirrored.Filled.Chat,
+            title = stringResource(R.string.conversations_empty_title),
+            description = stringResource(R.string.conversations_empty_subtitle),
+        )
+    } else {
+        EmptyState(
+            icon = Icons.Filled.SearchOff,
+            title = stringResource(R.string.conversations_search_empty, query.trim()),
+        )
+    }
+}
+
+@Composable
+private fun ConversationList(
+    conversations: List<ConversationSummary>,
+    onOpenChat: (threadId: Long, address: String, title: String) -> Unit,
+    bottomPadding: Dp,
+) {
+    val spacing = LocalSpacing.current
+    LazyColumn(
+        modifier = Modifier.fillMaxSize().testTag("conversation_list"),
+        contentPadding = PaddingValues(bottom = bottomPadding),
+    ) {
+        itemsIndexed(
+            items = conversations,
+            key = { _, conversation -> conversation.threadId },
+        ) { index, conversation ->
+            ConversationRow(
+                conversation = conversation,
+                onClick = {
+                    onOpenChat(
+                        conversation.threadId,
+                        conversation.primary?.address.orEmpty(),
+                        conversation.title,
+                    )
+                },
+            )
+            if (index < conversations.lastIndex) {
+                HorizontalDivider(
+                    modifier =
+                        Modifier.padding(
+                            start = spacing.l + spacing.avatarList + spacing.m,
+                        ),
+                    color = MaterialTheme.colorScheme.outlineVariant,
+                )
+            }
+        }
+    }
+}

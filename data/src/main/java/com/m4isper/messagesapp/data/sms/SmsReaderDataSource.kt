@@ -1,0 +1,255 @@
+package com.m4isper.messagesapp.data.sms
+
+import android.content.ContentResolver
+import android.content.Context
+import android.database.Cursor
+import android.net.Uri
+import com.m4isper.messagesapp.domain.model.Message
+import com.m4isper.messagesapp.domain.model.MessageDirection
+import com.m4isper.messagesapp.domain.model.MessageStatus
+import dev.zacsweers.metro.AppScope
+import dev.zacsweers.metro.Inject
+import dev.zacsweers.metro.SingleIn
+
+/** Сырая строка диалога из `content://mms-sms/conversations?simple=true`. */
+data class RawConversation(
+    val threadId: Long,
+    val dateMillis: Long,
+    val messageCount: Int,
+    val snippet: String,
+    val recipientIds: List<Long>,
+)
+
+/**
+ * Чтение SMS/MMS через системный провайдер. Все методы блокирующие:
+ * вызывающий сам отвечает за Dispatchers.IO.
+ */
+@Inject
+@SingleIn(AppScope::class)
+class SmsReaderDataSource(
+    private val context: Context,
+) {
+    private val resolver: ContentResolver
+        get() = context.contentResolver
+
+    fun loadConversationRows(): List<RawConversation> {
+        val uri =
+            SmsUris.CONVERSATIONS
+                .buildUpon()
+                .appendQueryParameter("simple", "true")
+                .build()
+        val projection =
+            arrayOf(
+                SmsColumns.ID,
+                SmsColumns.DATE,
+                SmsColumns.MESSAGE_COUNT,
+                SmsColumns.SNIPPET,
+                SmsColumns.RECIPIENT_IDS,
+            )
+        val rows = mutableListOf<RawConversation>()
+        resolver.query(uri, projection, null, null, "${SmsColumns.DATE} DESC")?.use { cursor ->
+            while (cursor.moveToNext()) {
+                rows +=
+                    RawConversation(
+                        threadId = cursor.longOf(SmsColumns.ID),
+                        dateMillis = cursor.longOrZero(SmsColumns.DATE),
+                        messageCount = cursor.intOrZero(SmsColumns.MESSAGE_COUNT),
+                        snippet = cursor.stringOrNull(SmsColumns.SNIPPET).orEmpty(),
+                        recipientIds = parseRecipientIds(cursor.stringOrNull(SmsColumns.RECIPIENT_IDS)),
+                    )
+            }
+        }
+        return rows
+    }
+
+    /** id канонических адресов → номера; возвращаются только запрошенные id. */
+    fun loadCanonicalAddresses(ids: Set<Long>): Map<Long, String> {
+        if (ids.isEmpty()) return emptyMap()
+        val result = mutableMapOf<Long, String>()
+        val projection = arrayOf(SmsColumns.CANONICAL_ID, SmsColumns.CANONICAL_ADDRESS)
+        resolver.query(SmsUris.CANONICAL_ADDRESSES, projection, null, null, null)?.use { cursor ->
+            while (cursor.moveToNext()) {
+                val id = cursor.longOf(SmsColumns.CANONICAL_ID)
+                if (id in ids) {
+                    result[id] = cursor.stringOrNull(SmsColumns.CANONICAL_ADDRESS).orEmpty()
+                }
+            }
+        }
+        return result
+    }
+
+    /** Число непрочитанных по веткам: SMS и MMS считаются вместе. */
+    fun loadUnreadCounts(): Map<Long, Int> {
+        val counts = mutableMapOf<Long, Int>()
+        countUnread(SmsUris.SMS, counts)
+        countUnread(SmsUris.MMS, counts)
+        return counts
+    }
+
+    fun loadMessages(threadId: Long): List<Message> {
+        val messages = loadSmsMessages(threadId) + loadMmsMessages(threadId)
+        return messages.sortedWith(compareBy<Message> { it.timestampMillis }.thenBy { it.stableKey })
+    }
+
+    private fun countUnread(
+        table: Uri,
+        into: MutableMap<Long, Int>,
+    ) {
+        val projection = arrayOf(SmsColumns.THREAD_ID)
+        runCatching {
+            resolver.query(table, projection, "${SmsColumns.READ} = 0", null, null)?.use { cursor ->
+                while (cursor.moveToNext()) {
+                    val threadId = cursor.longOrZero(SmsColumns.THREAD_ID)
+                    into[threadId] = (into[threadId] ?: 0) + 1
+                }
+            }
+        }
+    }
+
+    private fun loadSmsMessages(threadId: Long): List<Message> {
+        val projection =
+            arrayOf(
+                SmsColumns.ID,
+                SmsColumns.THREAD_ID,
+                SmsColumns.ADDRESS,
+                SmsColumns.BODY,
+                SmsColumns.DATE,
+                SmsColumns.TYPE,
+                SmsColumns.READ,
+                SmsColumns.STATUS,
+                SmsColumns.SUB_ID,
+            )
+        val messages = mutableListOf<Message>()
+        resolver
+            .query(
+                SmsUris.SMS,
+                projection,
+                "${SmsColumns.THREAD_ID} = ?",
+                arrayOf(threadId.toString()),
+                "${SmsColumns.DATE} ASC, ${SmsColumns.ID} ASC",
+            )?.use { cursor ->
+                while (cursor.moveToNext()) {
+                    smsMessageOf(cursor)?.let(messages::add)
+                }
+            }
+        return messages
+    }
+
+    private fun smsMessageOf(cursor: Cursor): Message? {
+        val type = cursor.intOrZero(SmsColumns.TYPE)
+        val status = cursor.intOrZero(SmsColumns.STATUS, SmsColumns.STATUS_NONE)
+        val mapped = smsState(type, status) ?: return null
+        return Message(
+            id = cursor.longOf(SmsColumns.ID),
+            threadId = cursor.longOrZero(SmsColumns.THREAD_ID),
+            address = cursor.stringOrNull(SmsColumns.ADDRESS).orEmpty(),
+            body = cursor.stringOrNull(SmsColumns.BODY).orEmpty(),
+            timestampMillis = cursor.longOrZero(SmsColumns.DATE),
+            direction = mapped.first,
+            status = mapped.second,
+            isRead = cursor.intOrZero(SmsColumns.READ) != 0,
+            isMms = false,
+            subscriptionId = cursor.intOrNull(SmsColumns.SUB_ID)?.takeIf { it >= 0 },
+        )
+    }
+
+    private fun loadMmsMessages(threadId: Long): List<Message> {
+        val projection =
+            arrayOf(
+                SmsColumns.ID,
+                SmsColumns.THREAD_ID,
+                SmsColumns.DATE,
+                SmsColumns.MMS_MESSAGE_BOX,
+                SmsColumns.READ,
+                SmsColumns.MMS_SUBJECT,
+            )
+        val messages = mutableListOf<Message>()
+        runCatching {
+            resolver
+                .query(
+                    SmsUris.MMS,
+                    projection,
+                    "${SmsColumns.THREAD_ID} = ?",
+                    arrayOf(threadId.toString()),
+                    "${SmsColumns.DATE} ASC",
+                )?.use { cursor ->
+                    while (cursor.moveToNext()) {
+                        mmsMessageOf(cursor)?.let(messages::add)
+                    }
+                }
+        }
+        return messages
+    }
+
+    private fun mmsMessageOf(cursor: Cursor): Message? {
+        val mapped = mmsState(cursor.intOrZero(SmsColumns.MMS_MESSAGE_BOX)) ?: return null
+        return Message(
+            id = cursor.longOf(SmsColumns.ID),
+            threadId = cursor.longOrZero(SmsColumns.THREAD_ID),
+            address = "",
+            body = cursor.stringOrNull(SmsColumns.MMS_SUBJECT).orEmpty(),
+            // Провайдер MMS хранит дату в секундах, SMS — в миллисекундах.
+            timestampMillis = cursor.longOrZero(SmsColumns.DATE) * MILLIS_PER_SECOND,
+            direction = mapped.first,
+            status = mapped.second,
+            isRead = cursor.intOrZero(SmsColumns.READ) != 0,
+            isMms = true,
+        )
+    }
+
+    private companion object {
+        const val MILLIS_PER_SECOND = 1000L
+    }
+}
+
+private fun parseRecipientIds(raw: String?): List<Long> = raw?.split(' ')?.mapNotNull { it.toLongOrNull() }.orEmpty()
+
+private fun smsState(
+    type: Int,
+    status: Int,
+): Pair<MessageDirection, MessageStatus>? =
+    when (type) {
+        SmsColumns.TYPE_INBOX -> MessageDirection.INCOMING to MessageStatus.RECEIVED
+        SmsColumns.TYPE_SENT ->
+            MessageDirection.OUTGOING to
+                if (status == SmsColumns.STATUS_FAILED) MessageStatus.FAILED else MessageStatus.SENT
+        SmsColumns.TYPE_DRAFT -> MessageDirection.OUTGOING to MessageStatus.DRAFT
+        SmsColumns.TYPE_OUTBOX, SmsColumns.TYPE_QUEUED -> MessageDirection.OUTGOING to MessageStatus.SENDING
+        SmsColumns.TYPE_FAILED -> MessageDirection.OUTGOING to MessageStatus.FAILED
+        else -> null
+    }
+
+private fun mmsState(box: Int): Pair<MessageDirection, MessageStatus>? =
+    when (box) {
+        SmsColumns.MMS_BOX_INBOX -> MessageDirection.INCOMING to MessageStatus.RECEIVED
+        SmsColumns.MMS_BOX_SENT -> MessageDirection.OUTGOING to MessageStatus.SENT
+        SmsColumns.MMS_BOX_DRAFTS -> MessageDirection.OUTGOING to MessageStatus.DRAFT
+        SmsColumns.MMS_BOX_OUTBOX -> MessageDirection.OUTGOING to MessageStatus.SENDING
+        SmsColumns.MMS_BOX_FAILED -> MessageDirection.OUTGOING to MessageStatus.FAILED
+        else -> null
+    }
+
+private fun Cursor.longOf(column: String): Long = getLong(getColumnIndexOrThrow(column))
+
+private fun Cursor.longOrZero(column: String): Long {
+    val index = getColumnIndex(column)
+    return if (index >= 0 && !isNull(index)) getLong(index) else 0L
+}
+
+private fun Cursor.intOrZero(
+    column: String,
+    default: Int = 0,
+): Int {
+    val index = getColumnIndex(column)
+    return if (index >= 0 && !isNull(index)) getInt(index) else default
+}
+
+private fun Cursor.intOrNull(column: String): Int? {
+    val index = getColumnIndex(column)
+    return if (index >= 0 && !isNull(index)) getInt(index) else null
+}
+
+private fun Cursor.stringOrNull(column: String): String? {
+    val index = getColumnIndex(column)
+    return if (index >= 0 && !isNull(index)) getString(index) else null
+}

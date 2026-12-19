@@ -1,0 +1,48 @@
+<resources>
+    <string name="app_name">Сообщения</string>
+
+    <string name="conversations_title">Сообщения</string>
+    <string name="search_label">Поиск</string>
+    <string name="action_clear_search">Очистить поиск</string>
+    <string name="conversations_empty_title">Сообщений пока нет</string>
+    <string name="conversations_empty_subtitle">Входящие SMS появятся здесь</string>
+    <string name="conversations_search_empty">Ничего не найдено по запросу «%1$s»</string>
+    <string name="conversations_load_error">Не удалось загрузить сообщения</string>
+    <string name="conversation_unknown">Неизвестный номер</string>
+    <string name="conversation_unread_a11y">Непрочитанных: %1$d</string>
+    <string name="conversation_select_prompt">Выберите диалог</string>
+    <string name="retry">Повторить</string>
+
+    <string name="permission_title">Нужен доступ к SMS</string>
+    <string name="permission_rationale">Чтобы читать и отправлять сообщения, разрешите доступ к SMS, контактам и уведомлениям</string>
+    <string name="permission_allow">Разрешить</string>
+    <string name="permission_open_settings">Открыть настройки</string>
+
+    <string name="default_sms_banner_title">Приложение не назначено SMS-приложением по умолчанию</string>
+    <string name="default_sms_banner_action">Назначить</string>
+
+    <string name="chat_back">Назад</string>
+    <string name="chat_empty">Сообщений пока нет</string>
+    <string name="chat_new_hint">Напишите первое сообщение</string>
+    <string name="chat_input_placeholder">Сообщение</string>
+    <string name="chat_send">Отправить</string>
+    <string name="chat_mms_placeholder">Медиа-сообщение (MMS)</string>
+    <string name="chat_status_sending">Отправляется</string>
+    <string name="chat_status_sent">Отправлено</string>
+    <string name="chat_status_failed">Не отправлено</string>
+    <string name="chat_send_failed_not_default">Назначьте «Сообщения» SMS-приложением по умолчанию, чтобы отправлять</string>
+    <string name="chat_send_failed_permission">Разрешите доступ к SMS, чтобы отправлять сообщения</string>
+    <string name="chat_send_failed_generic">Не удалось отправить сообщение</string>
+    <string name="chat_load_error">Не удалось загрузить сообщения</string>
+
+    <string name="new_message_title">Новое сообщение</string>
+    <string name="new_message_phone_label">Номер телефона</string>
+    <string name="new_message_start">Написать</string>
+    <string name="cancel">Отмена</string>
+
+    <string name="notification_channel_messages">Сообщения</string>
+    <string name="notification_channel_description">Входящие SMS</string>
+
+    <string name="date_today">Сегодня</string>
+    <string name="date_yesterday">Вчера</string>
+</resources>

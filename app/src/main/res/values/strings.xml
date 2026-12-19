@@ -1,3 +1,48 @@
 <resources>
-    <string name="app_name">MessagesApp</string>
+    <string name="app_name">Messages</string>
+
+    <string name="conversations_title">Messages</string>
+    <string name="search_label">Search</string>
+    <string name="action_clear_search">Clear search</string>
+    <string name="conversations_empty_title">No messages yet</string>
+    <string name="conversations_empty_subtitle">Incoming SMS will appear here</string>
+    <string name="conversations_search_empty">Nothing found for “%1$s”</string>
+    <string name="conversations_load_error">Couldn\'t load messages</string>
+    <string name="conversation_unknown">Unknown number</string>
+    <string name="conversation_unread_a11y">Unread: %1$d</string>
+    <string name="conversation_select_prompt">Select a conversation</string>
+    <string name="retry">Retry</string>
+
+    <string name="permission_title">SMS access required</string>
+    <string name="permission_rationale">To read and send messages, allow access to SMS, contacts and notifications</string>
+    <string name="permission_allow">Allow</string>
+    <string name="permission_open_settings">Open settings</string>
+
+    <string name="default_sms_banner_title">Not the default SMS app</string>
+    <string name="default_sms_banner_action">Set as default</string>
+
+    <string name="chat_back">Back</string>
+    <string name="chat_empty">No messages yet</string>
+    <string name="chat_new_hint">Write the first message</string>
+    <string name="chat_input_placeholder">Message</string>
+    <string name="chat_send">Send</string>
+    <string name="chat_mms_placeholder">Media message (MMS)</string>
+    <string name="chat_status_sending">Sending</string>
+    <string name="chat_status_sent">Sent</string>
+    <string name="chat_status_failed">Not sent</string>
+    <string name="chat_send_failed_not_default">Make Messages the default SMS app to send</string>
+    <string name="chat_send_failed_permission">Allow SMS access to send messages</string>
+    <string name="chat_send_failed_generic">Couldn\'t send the message</string>
+    <string name="chat_load_error">Couldn\'t load messages</string>
+
+    <string name="new_message_title">New message</string>
+    <string name="new_message_phone_label">Phone number</string>
+    <string name="new_message_start">Write</string>
+    <string name="cancel">Cancel</string>
+
+    <string name="notification_channel_messages">Messages</string>
+    <string name="notification_channel_description">Incoming SMS</string>
+
+    <string name="date_today">Today</string>
+    <string name="date_yesterday">Yesterday</string>
 </resources>
