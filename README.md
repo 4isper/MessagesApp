@@ -6,7 +6,7 @@ The app is a full default SMS handler: it receives `SMS_DELIVER`, writes incomin
 
 ## Status
 
-Current build (v0.1.0): conversation list, archive and blocking, chat with drafts and message actions, sending, receiving, rich notifications, default SMS role request, adaptive layout.
+Current build (v0.1.0): conversation list, archive and blocking, chat with drafts, message actions, SIM selection and delivery reports, sending, receiving, rich notifications, default SMS role request, adaptive layout.
 
 - **Conversation list** — threads from `content://mms-sms/conversations`, last message, time, unread badges, search across names, numbers and message text, avatars from contacts (photo or initials); long-press to archive, block the number or delete the thread with its messages.
 - **Archive** — archived conversations are hidden from the main list and shown on a separate screen; a new incoming SMS returns the conversation to the main list.
@@ -16,12 +16,14 @@ Current build (v0.1.0): conversation list, archive and blocking, chat with draft
 - **Message actions** — long-press a bubble to copy the text or delete the message; tap a failed message to resend it through the same provider row, so it is updated rather than duplicated.
 - **Header actions** — call the number in the dialer, open the contact card, or add an unknown number to contacts.
 - **Sending** — the message is written to the provider as `outbox` first (so it appears immediately as "sending"), then handed to `SmsManager`; `SmsSentReceiver` moves it to `sent` or `failed`.
+- **SIM selection** — with several active SIMs a chip above the composer picks the SIM for the conversation; the choice is remembered per conversation and new chats fall back to the system default SIM. Requires `READ_PHONE_STATE`: without it, messages go through the default SIM and the chip stays hidden.
+- **Delivery reports** — every SMS is sent with a delivery report request; a delivered message shows a double check, a failed report shows "Not delivered" in red. The Telephony provider doesn't store reports, so they live in app-private preferences; retrying a message clears its old report. Multipart failure wins over success of another part.
 - **Receiving** — `SmsDeliverReceiver` (default SMS app only) reassembles multipart SMS, stores them in `inbox` and posts a notification per thread; a chat that is open on screen is not notified and is marked read automatically; messages from blocked numbers are stored silently.
 - **Notifications** — `MessagingStyle` with the conversation history, inline **Reply** (sends the SMS without opening the app and refreshes the notification) and **Mark as read** actions; tapping opens the chat.
 - **New conversations** — from `SENDTO sms:`/`smsto:` intents, from the notification tap, or from the FAB dialog; the provider creates the thread on the first send.
 - **Permissions and role** — rationale screen for SMS / contacts / notifications, a banner with the system role dialog when the app is not the default SMS app, re-checks on resume.
 - **Adaptive layout** — list-detail panes from medium width (foldables, tablets), Material You dynamic color with the Contacts teal/amber brand as fallback, light and dark themes, English and Russian.
-- **Roadmap** — full MMS (PDU parsing, download over MMS network, attachments), per-SIM selection, delivery reports, widgets, shortcuts, settings, more locales. Full MMS needs network access, which would break the no-`INTERNET` guarantee and is therefore a product decision, not just a feature.
+- **Roadmap** — full MMS (PDU parsing, download over MMS network, attachments), widgets, shortcuts, settings, more locales. Full MMS needs network access, which would break the no-`INTERNET` guarantee and is therefore a product decision, not just a feature.
 
 ## Architecture
 
@@ -30,7 +32,7 @@ Multi-module Clean Architecture with a build-enforced dependency rule — `:doma
 ```
 MessagesApp/
 ├── domain/   # models, repository ports, use cases, conversation search (+ JVM tests)
-├── data/     # Telephony provider reader/writer, contacts lookup, SmsManager sender, drafts, archive/block stores, repositories
+├── data/     # Telephony provider reader/writer, contacts lookup, SmsManager sender, SIM list, drafts, archive/block, delivery reports, repositories
 └── app/      # presentation/, di/, ui/
     ├── presentation/   # conversations/, chat/, navigation/, incoming/, intent/, common/
     ├── di/             # Metro dependency graph (AppGraph, UseCaseProviders)
@@ -67,6 +69,7 @@ No `INTERNET`, no `ACCESS_NETWORK_STATE` — the app cannot open a socket at all
 | `RECEIVE_SMS` | receive `SMS_DELIVER` as the default SMS app |
 | `RECEIVE_MMS` | receive WAP push for MMS (handler is a stub for now) |
 | `READ_CONTACTS` | resolve names and photos for numbers; optional |
+| `READ_PHONE_STATE` | list active SIM cards for per-conversation SIM selection; optional |
 | `POST_NOTIFICATIONS` | incoming message notifications on Android 13+ |
 | `VIBRATE` | notification vibration |
 
@@ -89,7 +92,7 @@ Manual check on an emulator (default SMS app, permissions via adb):
 ```bash
 adb install -r -t app/build/outputs/apk/debug/MessagesApp-debug-*.apk
 adb shell cmd role add-role-holder android.app.role.SMS com.m4isper.messagesapp
-for p in READ_SMS SEND_SMS RECEIVE_SMS RECEIVE_MMS READ_CONTACTS POST_NOTIFICATIONS; do
+for p in READ_SMS SEND_SMS RECEIVE_SMS RECEIVE_MMS READ_CONTACTS READ_PHONE_STATE POST_NOTIFICATIONS; do
   adb shell pm grant com.m4isper.messagesapp android.permission.$p
 done
 adb emu sms send +79990001122 "Incoming SMS"    # incoming message -> provider + notification
