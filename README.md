@@ -1,0 +1,94 @@
+# MessagesApp
+
+An SMS app for Android built as the next app in the Contacts ecosystem: everything stays on the phone. The manifest has **no `INTERNET` permission** — messages travel only through the carrier's SMS channel, and conversations live in the system Telephony provider, not in an app-private database. Kotlin and Jetpack Compose, the same brand and design tokens as Contacts, one codebase for phones, foldables and tablets.
+
+The app is a full default SMS handler: it receives `SMS_DELIVER`, writes incoming and outgoing messages to the system provider, sends through `SmsManager`, shows notifications and answers `SENDTO` from other apps (for example, the "Message" action in Contacts).
+
+## Status
+
+First vertical slice (v0.1.0): conversation list, chat, sending, receiving, notifications, default SMS role request, adaptive layout.
+
+- **Conversation list** — threads from `content://mms-sms/conversations`, last message, time, unread badges, search across names, numbers and message text, avatars from contacts (photo or initials).
+- **Chat** — SMS and MMS messages of a thread, day headers, incoming/outgoing bubbles, delivery status (sending / sent / failed), MMS placeholder, message composer, auto-scroll, marks the thread read and cancels its notification.
+- **Sending** — the message is written to the provider as `outbox` first (so it appears immediately as "sending"), then handed to `SmsManager`; `SmsSentReceiver` moves it to `sent` or `failed`.
+- **Receiving** — `SmsDeliverReceiver` (default SMS app only) reassembles multipart SMS, stores them in `inbox` and posts a notification per thread; a chat that is open on screen is not notified and is marked read automatically.
+- **New conversations** — from `SENDTO sms:`/`smsto:` intents, from the notification tap, or from the FAB dialog; the provider creates the thread on the first send.
+- **Permissions and role** — rationale screen for SMS / contacts / notifications, a banner with the system role dialog when the app is not the default SMS app, re-checks on resume.
+- **Adaptive layout** — list-detail panes from medium width (foldables, tablets), Material You dynamic color with the Contacts teal/amber brand as fallback, light and dark themes, English and Russian.
+- **Roadmap** — full MMS (PDU parsing, download over MMS network, attachments), per-SIM selection, delivery reports, drafts, delete/archive, blocking, widgets, shortcuts, settings, more locales.
+
+## Architecture
+
+Multi-module Clean Architecture with a build-enforced dependency rule — `:domain` (pure Kotlin) ← `:data` (android-library) ← `:app`:
+
+```
+MessagesApp/
+├── domain/   # models, repository ports, use cases, conversation search (+ JVM tests)
+├── data/     # Telephony provider reader/writer, contacts lookup, SmsManager sender, repositories
+└── app/      # presentation/, di/, ui/
+    ├── presentation/   # conversations/, chat/, navigation/, incoming/, intent/, common/
+    ├── di/             # Metro dependency graph (AppGraph, UseCaseProviders)
+    └── ui/             # design system: theme tokens + components + adaptive helpers
+```
+
+- **DI — Metro** (compile-time, no KSP/KAPT), the same choice as Contacts.
+- **Navigation — Navigation 3** (`NavDisplay` + `NavBackStack`) with the Material adaptive `ListDetailSceneStrategy` and shared slide/fade transitions.
+- **State** — single `UiState` + sealed `Loadable<T>` per screen, `StateFlow` from ViewModels, `ContentObserver` flows in `:data` so the UI updates as soon as the provider changes.
+- **Data** — `content://mms-sms/conversations?simple=true` for threads, `content://sms` and `content://mms` for messages, `PhoneLookup` for contact names and photos (no contact copies). Sending and receiving write to the provider as the default SMS app.
+- **Static analysis** — Detekt + ktlint on every module (`detekt`, `ktlintCheck`), and `checkArchitecture` that fails the build on an import crossing a module boundary.
+
+## Stack
+
+Versions below are a snapshot; the source of truth is `gradle/libs.versions.toml`.
+
+| Library | Version |
+|---|---|
+| Kotlin / AGP / Gradle | 2.5.0 / 9.5.3 / 9.9.x |
+| Compose BOM / compileSdk / minSdk | 2026.12.00 / 37.1 / 29 |
+| Metro DI | 1.6.1 |
+| Navigation3 / Adaptive | 1.2.2 / 1.4.0-alpha03 |
+| Coil / kotlinx.serialization / coroutines | 3.7.0 / 1.13.0 / 1.11.0 |
+| Detekt / ktlint-gradle | 2.0.0-alpha.7 / 15.0.0 |
+
+## Permissions
+
+No `INTERNET`, no `ACCESS_NETWORK_STATE` — the app cannot open a socket at all.
+
+| Permission | Why |
+|---|---|
+| `READ_SMS` | read threads and messages from the Telephony provider |
+| `SEND_SMS` | send SMS through `SmsManager` |
+| `RECEIVE_SMS` | receive `SMS_DELIVER` as the default SMS app |
+| `RECEIVE_MMS` | receive WAP push for MMS (handler is a stub for now) |
+| `READ_CONTACTS` | resolve names and photos for numbers; optional |
+| `POST_NOTIFICATIONS` | incoming message notifications on Android 13+ |
+| `VIBRATE` | notification vibration |
+
+Telephony hardware is optional (`android.hardware.telephony`, `required=false`).
+
+## Build & verify
+
+Requires JDK 21 toolchain and the Android SDK for `compileSdk` 37.
+
+```bash
+./gradlew :app:assembleDebug                     # debug APK
+./gradlew test                                   # unit tests: domain + app
+./gradlew detekt ktlintCheck                     # static analysis, all modules
+./gradlew checkArchitecture                      # module boundaries, by imports
+./gradlew :app:lintDebug                         # Android lint (MissingTranslation is an error)
+```
+
+Manual check on an emulator (default SMS app, permissions via adb):
+
+```bash
+adb install -r -t app/build/outputs/apk/debug/MessagesApp-debug-*.apk
+adb shell cmd role add-role-holder android.app.role.SMS com.m4isper.messagesapp
+for p in READ_SMS SEND_SMS RECEIVE_SMS RECEIVE_MMS READ_CONTACTS POST_NOTIFICATIONS; do
+  adb shell pm grant com.m4isper.messagesapp android.permission.$p
+done
+adb emu sms send +79990001122 "Incoming SMS"    # incoming message -> provider + notification
+```
+
+## License
+
+Apache 2.0 — see [LICENSE](LICENSE) (to be added).
