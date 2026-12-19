@@ -4,6 +4,7 @@ import android.content.ContentResolver
 import android.content.Context
 import android.database.Cursor
 import android.net.Uri
+import android.util.Log
 import com.m4isper.messagesapp.domain.model.Message
 import com.m4isper.messagesapp.domain.model.MessageDirection
 import com.m4isper.messagesapp.domain.model.MessageStatus
@@ -96,13 +97,15 @@ class SmsReaderDataSource(
         into: MutableMap<Long, Int>,
     ) {
         val projection = arrayOf(SmsColumns.THREAD_ID)
-        runCatching {
+        try {
             resolver.query(table, projection, "${SmsColumns.READ} = 0", null, null)?.use { cursor ->
                 while (cursor.moveToNext()) {
                     val threadId = cursor.longOrZero(SmsColumns.THREAD_ID)
                     into[threadId] = (into[threadId] ?: 0) + 1
                 }
             }
+        } catch (e: SecurityException) {
+            Log.w(TAG, "Unread count is unavailable for $table", e)
         }
     }
 
@@ -164,7 +167,7 @@ class SmsReaderDataSource(
                 SmsColumns.MMS_SUBJECT,
             )
         val messages = mutableListOf<Message>()
-        runCatching {
+        try {
             resolver
                 .query(
                     SmsUris.MMS,
@@ -177,6 +180,10 @@ class SmsReaderDataSource(
                         mmsMessageOf(cursor)?.let(messages::add)
                     }
                 }
+        } catch (e: SecurityException) {
+            Log.w(TAG, "MMS messages are unavailable for thread $threadId", e)
+        } catch (e: IllegalArgumentException) {
+            Log.w(TAG, "MMS table is unavailable on this device", e)
         }
         return messages
     }
@@ -199,6 +206,7 @@ class SmsReaderDataSource(
 
     private companion object {
         const val MILLIS_PER_SECOND = 1000L
+        const val TAG = "SmsReaderDataSource"
     }
 }
 
