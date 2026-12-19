@@ -7,6 +7,7 @@ import android.content.Intent
 import android.net.Uri
 import android.telephony.SmsManager
 import android.util.Log
+import com.m4isper.messagesapp.domain.model.Message
 import com.m4isper.messagesapp.domain.model.MessageStatus
 import com.m4isper.messagesapp.domain.model.SendFailureReason
 import com.m4isper.messagesapp.domain.model.SendMessageResult
@@ -47,6 +48,25 @@ class SmsSenderDataSource(
                     return@withContext SendMessageResult.Rejected(SendFailureReason.FAILED)
                 }
             dispatch(outbox, address, body)
+        }
+
+    override suspend fun resend(message: Message): SendMessageResult =
+        withContext(Dispatchers.IO) {
+            val uri =
+                try {
+                    writer.markOutbox(message.id)
+                } catch (e: SecurityException) {
+                    Log.w(TAG, "Outbox reset is not allowed: not the default SMS app", e)
+                    return@withContext SendMessageResult.Rejected(SendFailureReason.NOT_DEFAULT_SMS_APP)
+                } catch (e: IllegalStateException) {
+                    Log.e(TAG, "Failed message ${message.id} is missing in the SMS provider", e)
+                    return@withContext SendMessageResult.Rejected(SendFailureReason.FAILED)
+                }
+            dispatch(
+                outbox = InsertedMessage(messageUri = uri, threadId = message.threadId),
+                address = message.address,
+                body = message.body,
+            )
         }
 
     private fun dispatch(

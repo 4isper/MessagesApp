@@ -45,4 +45,27 @@
 
     <string name="date_today">Today</string>
     <string name="date_yesterday">Yesterday</string>
+
+    <string name="delete">Delete</string>
+    <string name="chat_message_menu_copy">Copy</string>
+    <string name="chat_message_menu_delete">Delete</string>
+    <string name="chat_delete_message_title">Delete message?</string>
+    <string name="chat_delete_message_text">The message will be deleted permanently.</string>
+    <string name="chat_delete_failed">Couldn\'t delete the message</string>
+    <string name="chat_copied">Copied</string>
+    <string name="chat_retry_action">Retry sending</string>
+    <string name="chat_action_call">Call</string>
+    <string name="chat_action_contact">Open contact</string>
+    <string name="chat_action_add_contact">Add to contacts</string>
+
+    <string name="conversations_menu_delete">Delete conversation</string>
+    <string name="conversations_delete_title">Delete conversation?</string>
+    <string name="conversations_delete_text">All messages with %1$s will be deleted permanently.</string>
+    <string name="conversations_deleted">Conversation deleted</string>
+    <string name="conversations_delete_failed">Couldn\'t delete the conversation</string>
+
+    <string name="notification_action_reply">Reply</string>
+    <string name="notification_action_mark_read">Mark as read</string>
+    <string name="notification_reply_label">Message</string>
+    <string name="notification_you">You</string>
 </resources>

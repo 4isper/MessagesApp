@@ -1,5 +1,8 @@
 package com.m4isper.messagesapp.presentation.chat
 
+import android.content.ClipData
+import android.content.ClipboardManager
+import android.os.Build
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.fillMaxSize
@@ -11,7 +14,10 @@ import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.automirrored.filled.Chat
+import androidx.compose.material.icons.filled.Call
 import androidx.compose.material.icons.filled.ErrorOutline
+import androidx.compose.material.icons.filled.Person
+import androidx.compose.material.icons.filled.PersonAdd
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -27,6 +33,7 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -35,6 +42,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.Dp
 import androidx.lifecycle.compose.LifecycleResumeEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.m4isper.messagesapp.R
@@ -43,16 +51,21 @@ import com.m4isper.messagesapp.domain.model.SendFailureReason
 import com.m4isper.messagesapp.presentation.chat.components.MessageBubble
 import com.m4isper.messagesapp.presentation.chat.components.MessageComposer
 import com.m4isper.messagesapp.presentation.common.Loadable
+import com.m4isper.messagesapp.presentation.common.contacts.addContact
+import com.m4isper.messagesapp.presentation.common.contacts.dialNumber
+import com.m4isper.messagesapp.presentation.common.contacts.openContact
 import com.m4isper.messagesapp.presentation.common.format.formatChatDayHeader
 import com.m4isper.messagesapp.presentation.incoming.IncomingSmsNotifier
 import com.m4isper.messagesapp.presentation.incoming.VisibleChat
 import com.m4isper.messagesapp.ui.adaptive.ReadingColumn
+import com.m4isper.messagesapp.ui.components.ConfirmDialog
 import com.m4isper.messagesapp.ui.components.EmptyState
 import com.m4isper.messagesapp.ui.components.ErrorState
 import com.m4isper.messagesapp.ui.components.LoadingState
 import com.m4isper.messagesapp.ui.theme.LocalSpacing
 import com.m4isper.messagesapp.ui.theme.PillShape
 import dev.zacsweers.metrox.viewmodel.metroViewModel
+import kotlinx.coroutines.launch
 import java.time.LocalDate
 import java.time.ZoneId
 
@@ -62,6 +75,7 @@ fun ChatScreen(
     threadId: Long?,
     address: String?,
     title: String,
+    contactId: Long?,
     onBack: () -> Unit,
     showBackButton: Boolean,
     modifier: Modifier = Modifier,
@@ -71,58 +85,56 @@ fun ChatScreen(
     val spacing = LocalSpacing.current
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
     val snackbarHostState = remember { SnackbarHostState() }
+    val scope = rememberCoroutineScope()
+    var pendingDelete by remember { mutableStateOf<Message?>(null) }
 
-    LaunchedEffect(threadId, address, title) {
-        viewModel.open(threadId = threadId, address = address, title = title)
+    LaunchedEffect(threadId, address, title, contactId) {
+        viewModel.open(threadId = threadId, address = address, title = title, contactId = contactId)
     }
 
     val messages = (uiState.content as? Loadable.Content)?.data
     LifecycleResumeEffect(uiState.threadId) {
-        val threadId = uiState.threadId
-        if (threadId != null) VisibleChat.enter(threadId)
-        onPauseOrDispose { if (threadId != null) VisibleChat.leave(threadId) }
+        val visibleThreadId = uiState.threadId
+        if (visibleThreadId != null) VisibleChat.enter(visibleThreadId)
+        onPauseOrDispose { if (visibleThreadId != null) VisibleChat.leave(visibleThreadId) }
     }
     LaunchedEffect(uiState.threadId, messages?.size) {
-        val threadId = uiState.threadId
-        if (threadId != null && messages != null) {
+        val visibleThreadId = uiState.threadId
+        if (visibleThreadId != null && messages != null) {
             // Переписка на экране: уведомление по ней больше не нужно, а входящие прочитаны.
-            IncomingSmsNotifier.cancel(context, threadId)
+            IncomingSmsNotifier.cancel(context, visibleThreadId)
             viewModel.markRead()
         }
     }
     LaunchedEffect(uiState.threadId) {
         uiState.threadId?.let { IncomingSmsNotifier.cancel(context, it) }
     }
-    SendFailureEffect(
+    ChatEventEffect(
         event = uiState.event,
         snackbarHostState = snackbarHostState,
         onHandled = viewModel::onEventHandled,
     )
 
+    val copiedText = stringResource(R.string.chat_copied)
+    val onCopy: (Message) -> Unit = { message ->
+        context
+            .getSystemService(ClipboardManager::class.java)
+            ?.setPrimaryClip(ClipData.newPlainText(null, message.body))
+        // На Android 13+ система сама показывает подтверждение копирования.
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU) {
+            scope.launch { snackbarHostState.showSnackbar(copiedText) }
+        }
+    }
+
     Scaffold(
         modifier = modifier.fillMaxSize(),
         topBar = {
-            TopAppBar(
-                title = {
-                    Text(
-                        text = uiState.title.ifBlank { stringResource(R.string.conversation_unknown) },
-                        maxLines = 1,
-                        overflow = TextOverflow.Ellipsis,
-                    )
-                },
-                navigationIcon = {
-                    if (showBackButton) {
-                        IconButton(
-                            onClick = onBack,
-                            modifier = Modifier.testTag("chat_back"),
-                        ) {
-                            Icon(
-                                imageVector = Icons.AutoMirrored.Filled.ArrowBack,
-                                contentDescription = stringResource(R.string.chat_back),
-                            )
-                        }
-                    }
-                },
+            ChatTopBar(
+                title = uiState.title,
+                address = uiState.address,
+                contactId = uiState.contactId,
+                showBackButton = showBackButton,
+                onBack = onBack,
             )
         },
         bottomBar = {
@@ -162,15 +174,98 @@ fun ChatScreen(
                             messages = content.data,
                             threadId = uiState.threadId,
                             bottomPadding = innerPadding.calculateBottomPadding() + spacing.s,
+                            onRetry = viewModel::retry,
+                            onCopy = onCopy,
+                            onDelete = { pendingDelete = it },
                         )
                 }
             }
         }
     }
+
+    pendingDelete?.let { message ->
+        ConfirmDialog(
+            title = stringResource(R.string.chat_delete_message_title),
+            text = stringResource(R.string.chat_delete_message_text),
+            confirmLabel = stringResource(R.string.delete),
+            onConfirm = {
+                pendingDelete = null
+                viewModel.deleteMessage(message)
+            },
+            onDismiss = { pendingDelete = null },
+        )
+    }
+}
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+private fun ChatTopBar(
+    title: String,
+    address: String,
+    contactId: Long?,
+    showBackButton: Boolean,
+    onBack: () -> Unit,
+) {
+    val context = LocalContext.current
+    TopAppBar(
+        title = {
+            Text(
+                text = title.ifBlank { stringResource(R.string.conversation_unknown) },
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis,
+            )
+        },
+        navigationIcon = {
+            if (showBackButton) {
+                IconButton(
+                    onClick = onBack,
+                    modifier = Modifier.testTag("chat_back"),
+                ) {
+                    Icon(
+                        imageVector = Icons.AutoMirrored.Filled.ArrowBack,
+                        contentDescription = stringResource(R.string.chat_back),
+                    )
+                }
+            }
+        },
+        actions = {
+            if (address.isNotBlank()) {
+                IconButton(
+                    onClick = { dialNumber(context, address) },
+                    modifier = Modifier.testTag("chat_call"),
+                ) {
+                    Icon(
+                        imageVector = Icons.Filled.Call,
+                        contentDescription = stringResource(R.string.chat_action_call),
+                    )
+                }
+                IconButton(
+                    onClick = {
+                        if (contactId != null) openContact(context, contactId) else addContact(context, address)
+                    },
+                    modifier = Modifier.testTag("chat_contact"),
+                ) {
+                    Icon(
+                        imageVector = if (contactId != null) Icons.Filled.Person else Icons.Filled.PersonAdd,
+                        contentDescription =
+                            stringResource(
+                                if (contactId !=
+                                    null
+                                ) {
+                                    R.string.chat_action_contact
+                                } else {
+                                    R.string.chat_action_add_contact
+                                },
+                            ),
+                    )
+                }
+            }
+        },
+    )
 }
 
 @Composable
-private fun SendFailureEffect(
+private fun ChatEventEffect(
     event: ChatEvent?,
     snackbarHostState: SnackbarHostState,
     onHandled: () -> Unit,
@@ -178,13 +273,18 @@ private fun SendFailureEffect(
     val notDefaultText = stringResource(R.string.chat_send_failed_not_default)
     val permissionText = stringResource(R.string.chat_send_failed_permission)
     val genericFailureText = stringResource(R.string.chat_send_failed_generic)
+    val deleteFailedText = stringResource(R.string.chat_delete_failed)
     LaunchedEffect(event) {
-        val failure = event as? ChatEvent.SendFailed ?: return@LaunchedEffect
         val text =
-            when (failure.reason) {
-                SendFailureReason.NOT_DEFAULT_SMS_APP -> notDefaultText
-                SendFailureReason.PERMISSION_DENIED -> permissionText
-                else -> genericFailureText
+            when (event) {
+                is ChatEvent.SendFailed ->
+                    when (event.reason) {
+                        SendFailureReason.NOT_DEFAULT_SMS_APP -> notDefaultText
+                        SendFailureReason.PERMISSION_DENIED -> permissionText
+                        else -> genericFailureText
+                    }
+                ChatEvent.MessageNotDeleted -> deleteFailedText
+                null -> return@LaunchedEffect
             }
         snackbarHostState.showSnackbar(text)
         onHandled()
@@ -195,7 +295,10 @@ private fun SendFailureEffect(
 private fun ChatTimelineList(
     messages: List<Message>,
     threadId: Long?,
-    bottomPadding: androidx.compose.ui.unit.Dp,
+    bottomPadding: Dp,
+    onRetry: (Message) -> Unit,
+    onCopy: (Message) -> Unit,
+    onDelete: (Message) -> Unit,
 ) {
     val spacing = LocalSpacing.current
     val zone = remember { ZoneId.systemDefault() }
@@ -235,6 +338,9 @@ private fun ChatTimelineList(
                 is ChatTimelineItem.Bubble ->
                     MessageBubble(
                         message = item.message,
+                        onRetry = { onRetry(item.message) },
+                        onCopy = { onCopy(item.message) },
+                        onDelete = { onDelete(item.message) },
                         modifier = Modifier.padding(vertical = spacing.xs),
                     )
             }

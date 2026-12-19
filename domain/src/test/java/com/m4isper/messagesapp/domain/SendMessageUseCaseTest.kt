@@ -1,5 +1,6 @@
 package com.m4isper.messagesapp.domain
 
+import com.m4isper.messagesapp.domain.model.Message
 import com.m4isper.messagesapp.domain.model.SendFailureReason
 import com.m4isper.messagesapp.domain.model.SendMessageResult
 import com.m4isper.messagesapp.domain.repository.MessageSender
@@ -22,6 +23,8 @@ class SendMessageUseCaseTest {
             lastCall = Triple(threadId, address, body)
             return result
         }
+
+        override suspend fun resend(message: Message): SendMessageResult = result
     }
 
     @Test

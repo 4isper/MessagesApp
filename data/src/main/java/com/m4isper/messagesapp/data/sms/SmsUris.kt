@@ -47,6 +47,7 @@ internal object SmsColumns {
     const val TYPE_QUEUED = 6
 
     const val STATUS_NONE = -1
+    const val STATUS_PENDING = 32
     const val STATUS_FAILED = 64
 
     // Telephony.BaseMmsColumns.MESSAGE_BOX_*

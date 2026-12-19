@@ -2,11 +2,17 @@ package com.m4isper.messagesapp.presentation.chat
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.m4isper.messagesapp.domain.conversations.draftKey
 import com.m4isper.messagesapp.domain.model.Message
 import com.m4isper.messagesapp.domain.model.SendFailureReason
 import com.m4isper.messagesapp.domain.model.SendMessageResult
+import com.m4isper.messagesapp.domain.usecase.ClearDraftUseCase
+import com.m4isper.messagesapp.domain.usecase.DeleteMessageUseCase
+import com.m4isper.messagesapp.domain.usecase.LoadDraftUseCase
 import com.m4isper.messagesapp.domain.usecase.MarkConversationReadUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveMessagesUseCase
+import com.m4isper.messagesapp.domain.usecase.RetryMessageUseCase
+import com.m4isper.messagesapp.domain.usecase.SaveDraftUseCase
 import com.m4isper.messagesapp.domain.usecase.SendMessageUseCase
 import com.m4isper.messagesapp.presentation.common.Loadable
 import dev.zacsweers.metro.AppScope
@@ -33,18 +39,22 @@ private data class ChatTarget(
     val threadId: Long? = null,
     val address: String? = null,
     val title: String = "",
+    val contactId: Long? = null,
 )
 
 sealed interface ChatEvent {
     data class SendFailed(
         val reason: SendFailureReason,
     ) : ChatEvent
+
+    data object MessageNotDeleted : ChatEvent
 }
 
 data class ChatUiState(
     val threadId: Long? = null,
     val address: String = "",
     val title: String = "",
+    val contactId: Long? = null,
     val content: Loadable<List<Message>> = Loadable.Empty,
     val draft: String = "",
     val isSending: Boolean = false,
@@ -57,8 +67,13 @@ data class ChatUiState(
 @ContributesIntoMap(AppScope::class)
 class ChatViewModel(
     private val observeMessages: ObserveMessagesUseCase,
-    private val sendMessage: SendMessageUseCase,
+    private val sendMessageUseCase: SendMessageUseCase,
+    private val retryMessageUseCase: RetryMessageUseCase,
+    private val deleteMessageUseCase: DeleteMessageUseCase,
     private val markConversationRead: MarkConversationReadUseCase,
+    private val loadDraft: LoadDraftUseCase,
+    private val saveDraft: SaveDraftUseCase,
+    private val clearDraft: ClearDraftUseCase,
 ) : ViewModel() {
     private val target = MutableStateFlow<ChatTarget?>(null)
     private val draft = MutableStateFlow("")
@@ -87,6 +102,7 @@ class ChatViewModel(
                 threadId = current?.threadId,
                 address = current?.address.orEmpty(),
                 title = current?.title.orEmpty(),
+                contactId = current?.contactId,
                 content = content,
                 draft = draftText,
                 isSending = sending,
@@ -99,13 +115,15 @@ class ChatViewModel(
         )
 
     /**
-     * Открывает диалог. Для нового номера [threadId] равен `null`: после первой
-     * отправки провайдер создаст ветку, и модель переключится на неё.
+     * Открывает диалог и поднимает его черновик. Для нового номера [threadId]
+     * равен `null`: после первой отправки провайдер создаст ветку, и модель
+     * переключится на неё.
      */
     fun open(
         threadId: Long?,
         address: String?,
         title: String,
+        contactId: Long?,
     ) {
         val normalizedThreadId = threadId?.takeIf { it > 0 }
         val next =
@@ -113,17 +131,26 @@ class ChatViewModel(
                 threadId = normalizedThreadId,
                 address = address?.takeIf { it.isNotBlank() },
                 title = title.takeIf { it.isNotBlank() } ?: address.orEmpty(),
+                contactId = contactId,
             )
-        val previous = target.value
-        if (previous == next) return
-        if (previous?.threadId != next.threadId) draft.value = ""
+        if (target.value == next) return
         target.value = next
         event.value = null
+        draft.value = ""
+        val key = draftKey(next.threadId, next.address)
+        viewModelScope.launch {
+            val stored = loadDraft(key)
+            // Пока читали диск, пользователь мог уже начать печатать — не затираем.
+            if (target.value == next) draft.value = stored
+        }
         next.threadId?.let(::markRead)
     }
 
     fun onDraftChange(value: String) {
         draft.value = value
+        val current = target.value ?: return
+        val key = draftKey(current.threadId, current.address)
+        viewModelScope.launch { saveDraft(key, value) }
     }
 
     fun send() {
@@ -133,9 +160,11 @@ class ChatViewModel(
             if (draft.value.isNotBlank()) {
                 viewModelScope.launch {
                     isSending.value = true
-                    when (val result = sendMessage(current.threadId, address, draft.value)) {
+                    val key = draftKey(current.threadId, address)
+                    when (val result = sendMessageUseCase(current.threadId, address, draft.value)) {
                         is SendMessageResult.Queued -> {
                             draft.value = ""
+                            clearDraft(key)
                             if (target.value?.threadId == null) {
                                 target.value = current.copy(threadId = result.threadId)
                             }
@@ -147,6 +176,22 @@ class ChatViewModel(
                     isSending.value = false
                 }
             }
+        }
+    }
+
+    /** Повторная отправка упавшего сообщения: строка провайдера возвращается в outbox. */
+    fun retry(message: Message) {
+        viewModelScope.launch {
+            when (val result = retryMessageUseCase(message)) {
+                is SendMessageResult.Queued -> Unit
+                is SendMessageResult.Rejected -> event.value = ChatEvent.SendFailed(result.reason)
+            }
+        }
+    }
+
+    fun deleteMessage(message: Message) {
+        viewModelScope.launch {
+            if (!deleteMessageUseCase(message)) event.value = ChatEvent.MessageNotDeleted
         }
     }
 

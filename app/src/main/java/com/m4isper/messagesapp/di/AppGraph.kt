@@ -4,6 +4,9 @@ import android.app.Application
 import android.content.Context
 import com.m4isper.messagesapp.data.contacts.ContactsLookupDataSource
 import com.m4isper.messagesapp.data.sms.IncomingSmsHandler
+import com.m4isper.messagesapp.domain.usecase.MarkConversationReadUseCase
+import com.m4isper.messagesapp.domain.usecase.ObserveMessagesUseCase
+import com.m4isper.messagesapp.domain.usecase.SendMessageUseCase
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.DependencyGraph
 import dev.zacsweers.metro.Provides
@@ -18,6 +21,13 @@ interface AppGraph :
 
     /** Имя контакта для заголовка уведомления о входящем SMS. */
     val contactsLookup: ContactsLookupDataSource
+
+    /** Быстрый ответ из уведомления отправляет SMS и помечает диалог прочитанным. */
+    val sendMessage: SendMessageUseCase
+    val markConversationRead: MarkConversationReadUseCase
+
+    /** История переписки для MessagingStyle-уведомления. */
+    val observeMessages: ObserveMessagesUseCase
 
     @Provides
     fun provideContext(application: Application): Context = application.applicationContext

@@ -1,6 +1,7 @@
 package com.m4isper.messagesapp.data.sms
 
 import android.content.ContentResolver
+import android.content.ContentUris
 import android.content.ContentValues
 import android.content.Context
 import android.net.Uri
@@ -101,6 +102,62 @@ class SmsWriterDataSource(
                 }
             }
         resolver.update(messageUri, values, null, null)
+    }
+
+    /**
+     * Возвращает неотправленное сообщение в outbox для повторной попытки:
+     * та же строка провайдера, без дубля в переписке.
+     */
+    fun markOutbox(messageId: Long): Uri {
+        val uri = ContentUris.withAppendedId(SmsUris.SMS, messageId)
+        val values =
+            ContentValues().apply {
+                put(SmsColumns.TYPE, SmsColumns.TYPE_OUTBOX)
+                put(SmsColumns.STATUS, SmsColumns.STATUS_PENDING)
+            }
+        val updated = resolver.update(uri, values, null, null)
+        if (updated == 0) throw IllegalStateException("Message $messageId is not in the SMS provider")
+        return uri
+    }
+
+    /** Удаляет одно сообщение; false, если провайдер не позволил запись. */
+    fun deleteMessage(
+        messageId: Long,
+        isMms: Boolean,
+    ): Boolean =
+        try {
+            val table = if (isMms) SmsUris.MMS else SmsUris.SMS
+            resolver.delete(ContentUris.withAppendedId(table, messageId), null, null)
+            true
+        } catch (e: SecurityException) {
+            Log.w(TAG, "Delete message $messageId is not allowed", e)
+            false
+        }
+
+    /** Удаляет ветку вместе с сообщениями; false, если провайдер не позволил запись. */
+    fun deleteThread(threadId: Long): Boolean {
+        val args = arrayOf(threadId.toString())
+        return try {
+            // Провайдер удаляет ветку вместе с сообщениями; остатки чистим явно,
+            // чтобы не зависеть от реализации конкретного устройства.
+            resolver.delete(SmsUris.thread(threadId), null, null)
+            resolver.delete(SmsUris.SMS, "${SmsColumns.THREAD_ID} = ?", args)
+            deleteMmsInThread(args)
+            true
+        } catch (e: SecurityException) {
+            Log.w(TAG, "Delete thread $threadId is not allowed", e)
+            false
+        }
+    }
+
+    private fun deleteMmsInThread(args: Array<String>) {
+        try {
+            resolver.delete(SmsUris.MMS, "${SmsColumns.THREAD_ID} = ?", args)
+        } catch (e: SecurityException) {
+            Log.w(TAG, "MMS rows of the thread are not deleted", e)
+        } catch (e: IllegalArgumentException) {
+            Log.w(TAG, "MMS table is unavailable on this device", e)
+        }
     }
 
     /** Записывает входящее в inbox; возвращает id диалога или null при сбое. */

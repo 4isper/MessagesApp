@@ -4,6 +4,7 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.m4isper.messagesapp.domain.conversations.filterConversations
 import com.m4isper.messagesapp.domain.model.ConversationSummary
+import com.m4isper.messagesapp.domain.usecase.DeleteConversationUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationsUseCase
 import com.m4isper.messagesapp.presentation.common.Loadable
 import dev.zacsweers.metro.AppScope
@@ -21,10 +22,20 @@ import kotlinx.coroutines.flow.flatMapLatest
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.onStart
 import kotlinx.coroutines.flow.stateIn
+import kotlinx.coroutines.launch
+
+sealed interface ConversationsEvent {
+    data class Deleted(
+        val threadId: Long,
+    ) : ConversationsEvent
+
+    data object DeleteFailed : ConversationsEvent
+}
 
 data class ConversationsUiState(
     val query: String = "",
     val content: Loadable<List<ConversationSummary>> = Loadable.Loading,
+    val event: ConversationsEvent? = null,
 )
 
 @OptIn(ExperimentalCoroutinesApi::class)
@@ -33,9 +44,11 @@ data class ConversationsUiState(
 @ContributesIntoMap(AppScope::class)
 class ConversationsViewModel(
     private val observeConversations: ObserveConversationsUseCase,
+    private val deleteConversationUseCase: DeleteConversationUseCase,
 ) : ViewModel() {
     private val query = MutableStateFlow("")
     private val refreshTrigger = MutableStateFlow(0)
+    private val event = MutableStateFlow<ConversationsEvent?>(null)
 
     private val conversations: Flow<Loadable<List<ConversationSummary>>> =
         refreshTrigger.flatMapLatest {
@@ -46,14 +59,14 @@ class ConversationsViewModel(
         }
 
     val uiState: StateFlow<ConversationsUiState> =
-        combine(conversations, query) { content, currentQuery ->
+        combine(conversations, query, event) { content, currentQuery, pendingEvent ->
             val filtered =
                 when (content) {
                     is Loadable.Content ->
                         Loadable.Content(filterConversations(content.data, currentQuery))
                     else -> content
                 }
-            ConversationsUiState(query = currentQuery, content = filtered)
+            ConversationsUiState(query = currentQuery, content = filtered, event = pendingEvent)
         }.stateIn(
             scope = viewModelScope,
             started = SharingStarted.WhileSubscribed(STOP_TIMEOUT_MILLIS),
@@ -67,6 +80,21 @@ class ConversationsViewModel(
     /** Перечитывает список: после выдачи разрешений или возврата из настроек. */
     fun refresh() {
         refreshTrigger.value += 1
+    }
+
+    fun deleteConversation(threadId: Long) {
+        viewModelScope.launch {
+            event.value =
+                if (deleteConversationUseCase(threadId)) {
+                    ConversationsEvent.Deleted(threadId)
+                } else {
+                    ConversationsEvent.DeleteFailed
+                }
+        }
+    }
+
+    fun onEventHandled() {
+        event.value = null
     }
 
     private companion object {

@@ -20,9 +20,12 @@ import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
+import androidx.compose.material3.SnackbarHost
+import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -45,6 +48,8 @@ import com.m4isper.messagesapp.presentation.common.sms.isDefaultSmsApp
 import com.m4isper.messagesapp.presentation.conversations.components.ConversationRow
 import com.m4isper.messagesapp.presentation.conversations.components.DefaultSmsBanner
 import com.m4isper.messagesapp.presentation.conversations.components.NewMessageDialog
+import com.m4isper.messagesapp.presentation.incoming.IncomingSmsNotifier
+import com.m4isper.messagesapp.ui.components.ConfirmDialog
 import com.m4isper.messagesapp.ui.components.EmptyState
 import com.m4isper.messagesapp.ui.components.ErrorState
 import com.m4isper.messagesapp.ui.components.LoadingState
@@ -55,16 +60,18 @@ import dev.zacsweers.metrox.viewmodel.metroViewModel
 
 @Composable
 fun ConversationsScreen(
-    onOpenChat: (threadId: Long, address: String, title: String) -> Unit,
+    onOpenChat: (threadId: Long, address: String, title: String, contactId: Long?) -> Unit,
     onNewChat: (address: String) -> Unit,
     modifier: Modifier = Modifier,
     viewModel: ConversationsViewModel = metroViewModel(),
 ) {
     val context = LocalContext.current
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
+    val snackbarHostState = remember { SnackbarHostState() }
     var hasPermissions by remember { mutableStateOf(hasCoreSmsPermissions(context)) }
     var isDefaultSms by remember { mutableStateOf(isDefaultSmsApp(context)) }
     var showNewMessageDialog by remember { mutableStateOf(false) }
+    var pendingDelete by remember { mutableStateOf<ConversationSummary?>(null) }
 
     val permissionLauncher =
         rememberLauncherForActivityResult(
@@ -94,6 +101,23 @@ fun ConversationsScreen(
         onPauseOrDispose { /* no-op */ }
     }
 
+    val deletedText = stringResource(R.string.conversations_deleted)
+    val deleteFailedText = stringResource(R.string.conversations_delete_failed)
+    LaunchedEffect(uiState.event) {
+        when (val event = uiState.event) {
+            is ConversationsEvent.Deleted -> {
+                IncomingSmsNotifier.cancel(context, event.threadId)
+                snackbarHostState.showSnackbar(deletedText)
+                viewModel.onEventHandled()
+            }
+            ConversationsEvent.DeleteFailed -> {
+                snackbarHostState.showSnackbar(deleteFailedText)
+                viewModel.onEventHandled()
+            }
+            null -> Unit
+        }
+    }
+
     if (!hasPermissions) {
         PermissionGate(
             modifier = modifier,
@@ -106,11 +130,13 @@ fun ConversationsScreen(
     ConversationsScaffold(
         uiState = uiState,
         isDefaultSms = isDefaultSms,
+        snackbarHostState = snackbarHostState,
         onQueryChange = viewModel::onQueryChange,
         onRetry = viewModel::refresh,
         onOpenChat = onOpenChat,
         onNewMessageClick = { showNewMessageDialog = true },
         onSetDefault = { defaultSmsRoleIntent(context)?.let(roleLauncher::launch) },
+        onDeleteRequest = { pendingDelete = it },
         modifier = modifier,
     )
 
@@ -123,6 +149,23 @@ fun ConversationsScreen(
             },
         )
     }
+
+    pendingDelete?.let { conversation ->
+        ConfirmDialog(
+            title = stringResource(R.string.conversations_delete_title),
+            text =
+                stringResource(
+                    R.string.conversations_delete_text,
+                    conversation.title.ifBlank { stringResource(R.string.conversation_unknown) },
+                ),
+            confirmLabel = stringResource(R.string.delete),
+            onConfirm = {
+                pendingDelete = null
+                viewModel.deleteConversation(conversation.threadId)
+            },
+            onDismiss = { pendingDelete = null },
+        )
+    }
 }
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -130,11 +173,13 @@ fun ConversationsScreen(
 private fun ConversationsScaffold(
     uiState: ConversationsUiState,
     isDefaultSms: Boolean,
+    snackbarHostState: SnackbarHostState,
     onQueryChange: (String) -> Unit,
     onRetry: () -> Unit,
-    onOpenChat: (threadId: Long, address: String, title: String) -> Unit,
+    onOpenChat: (threadId: Long, address: String, title: String, contactId: Long?) -> Unit,
     onNewMessageClick: () -> Unit,
     onSetDefault: () -> Unit,
+    onDeleteRequest: (ConversationSummary) -> Unit,
     modifier: Modifier = Modifier,
 ) {
     val spacing = LocalSpacing.current
@@ -159,6 +204,7 @@ private fun ConversationsScaffold(
                 )
             }
         },
+        snackbarHost = { SnackbarHost(snackbarHostState) },
     ) { innerPadding ->
         Column(
             modifier =
@@ -198,6 +244,7 @@ private fun ConversationsScaffold(
                             ConversationList(
                                 conversations = content.data,
                                 onOpenChat = onOpenChat,
+                                onDeleteRequest = onDeleteRequest,
                                 bottomPadding = innerPadding.calculateBottomPadding() + spacing.fabClearance,
                             )
                         }
@@ -252,7 +299,8 @@ private fun ConversationsEmptyState(query: String) {
 @Composable
 private fun ConversationList(
     conversations: List<ConversationSummary>,
-    onOpenChat: (threadId: Long, address: String, title: String) -> Unit,
+    onOpenChat: (threadId: Long, address: String, title: String, contactId: Long?) -> Unit,
+    onDeleteRequest: (ConversationSummary) -> Unit,
     bottomPadding: Dp,
 ) {
     val spacing = LocalSpacing.current
@@ -271,8 +319,10 @@ private fun ConversationList(
                         conversation.threadId,
                         conversation.primary?.address.orEmpty(),
                         conversation.title,
+                        conversation.primary?.contactId,
                     )
                 },
+                onDelete = { onDeleteRequest(conversation) },
             )
             if (index < conversations.lastIndex) {
                 HorizontalDivider(

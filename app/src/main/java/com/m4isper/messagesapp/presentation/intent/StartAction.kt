@@ -18,6 +18,7 @@ sealed interface StartAction {
         val threadId: Long? = null,
         val address: String? = null,
         val title: String = "",
+        val contactId: Long? = null,
     ) : StartAction
 }
 
@@ -36,6 +37,7 @@ fun startActionOf(intent: Intent?): StartAction {
                 threadId = threadId,
                 address = intent.getStringExtra(IncomingSmsNotifier.EXTRA_ADDRESS),
                 title = intent.getStringExtra(IncomingSmsNotifier.EXTRA_TITLE).orEmpty(),
+                contactId = intent.getLongExtra(IncomingSmsNotifier.EXTRA_CONTACT_ID, -1L).takeIf { it > 0 },
             )
         intent.action == Intent.ACTION_SENDTO ->
             smsAddressOf(intent.data)?.let { address ->

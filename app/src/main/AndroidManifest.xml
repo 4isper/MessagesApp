@@ -79,6 +79,11 @@
             android:name="com.m4isper.messagesapp.data.sms.SmsSentReceiver"
             android:exported="false" />
 
+        <!-- Быстрый ответ и «Прочитано» из уведомления. -->
+        <receiver
+            android:name=".presentation.incoming.SmsNotificationActionReceiver"
+            android:exported="false" />
+
         <!-- Быстрый ответ из уведомлений и гарнитур. Обязателен для роли SMS-приложения. -->
         <service
             android:name=".presentation.incoming.HeadlessSmsSendService"

@@ -40,6 +40,7 @@ data class ChatKey(
     val threadId: Long? = null,
     val address: String? = null,
     val title: String = "",
+    val contactId: Long? = null,
 ) : NavKey
 
 private const val SCENE_CONVERSATIONS = "conversations"
@@ -85,7 +86,13 @@ fun MessagesNavHost(
             is StartAction.OpenChat ->
                 openChat(
                     backStack = backStack,
-                    key = ChatKey(threadId = action.threadId, address = action.address, title = action.title),
+                    key =
+                        ChatKey(
+                            threadId = action.threadId,
+                            address = action.address,
+                            title = action.title,
+                            contactId = action.contactId,
+                        ),
                 )
         }
     }
@@ -118,8 +125,15 @@ fun MessagesNavHost(
                             ),
                     ) {
                         ConversationsScreen(
-                            onOpenChat = { threadId, address, title ->
-                                backStack.add(ChatKey(threadId = threadId, address = address, title = title))
+                            onOpenChat = { threadId, address, title, contactId ->
+                                backStack.add(
+                                    ChatKey(
+                                        threadId = threadId,
+                                        address = address,
+                                        title = title,
+                                        contactId = contactId,
+                                    ),
+                                )
                             },
                             onNewChat = { address ->
                                 backStack.add(ChatKey(threadId = null, address = address, title = address))
@@ -133,6 +147,7 @@ fun MessagesNavHost(
                             threadId = key.threadId,
                             address = key.address,
                             title = key.title,
+                            contactId = key.contactId,
                             onBack = dropUnlessResumed { backStack.removeLastOrNull() },
                             showBackButton = !isMediumOrWider,
                         )

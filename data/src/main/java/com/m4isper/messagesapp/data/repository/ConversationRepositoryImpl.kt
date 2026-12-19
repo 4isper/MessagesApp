@@ -35,6 +35,9 @@ class ConversationRepositoryImpl(
 
     override suspend fun markRead(threadId: Long) = withContext(Dispatchers.IO) { writer.markThreadRead(threadId) }
 
+    override suspend fun deleteConversation(threadId: Long): Boolean =
+        withContext(Dispatchers.IO) { writer.deleteThread(threadId) }
+
     private fun loadConversations(): List<ConversationSummary> {
         // Пустые ветки (без единого сообщения) в списке не нужны.
         val rows = reader.loadConversationRows().filter { it.messageCount > 0 }

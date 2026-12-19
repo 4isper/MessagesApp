@@ -1,6 +1,8 @@
 package com.m4isper.messagesapp.presentation.chat.components
 
+import androidx.compose.foundation.combinedClickable
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -13,17 +15,25 @@ import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Check
+import androidx.compose.material.icons.filled.ContentCopy
+import androidx.compose.material.icons.filled.Delete
 import androidx.compose.material.icons.filled.ErrorOutline
 import androidx.compose.material.icons.filled.Image
 import androidx.compose.material.icons.outlined.Schedule
+import androidx.compose.material3.DropdownMenu
+import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.testTag
@@ -36,13 +46,19 @@ import com.m4isper.messagesapp.presentation.common.format.formatMessageTime
 import com.m4isper.messagesapp.ui.theme.LocalSpacing
 import java.time.ZoneId
 
-/** Пузырь сообщения: входящие слева, исходящие справа, с временем и статусом. */
+/**
+ * Пузырь сообщения: входящие слева, исходящие справа, с временем и статусом.
+ * Долгое нажатие открывает меню «Копировать / Удалить», тап по неотправленному —
+ * повторная отправка.
+ */
 @Composable
 fun MessageBubble(
     message: Message,
+    onRetry: () -> Unit,
+    onCopy: () -> Unit,
+    onDelete: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
-    val spacing = LocalSpacing.current
     val outgoing = message.isOutgoing
     val containerColor =
         if (outgoing) {
@@ -68,14 +84,50 @@ fun MessageBubble(
         horizontalArrangement = if (outgoing) Arrangement.End else Arrangement.Start,
     ) {
         if (outgoing) Spacer(modifier = Modifier.weight(BUBBLE_EDGE_WEIGHT))
+        Box(modifier = Modifier.weight(BUBBLE_WEIGHT, fill = false)) {
+            BubbleSurface(
+                message = message,
+                containerColor = containerColor,
+                contentColor = contentColor,
+                timeText = timeText,
+                onRetry = onRetry,
+                onCopy = onCopy,
+                onDelete = onDelete,
+            )
+        }
+        if (!outgoing) Spacer(modifier = Modifier.weight(BUBBLE_EDGE_WEIGHT))
+    }
+}
+
+@Composable
+private fun BubbleSurface(
+    message: Message,
+    containerColor: Color,
+    contentColor: Color,
+    timeText: String,
+    onRetry: () -> Unit,
+    onCopy: () -> Unit,
+    onDelete: () -> Unit,
+) {
+    val spacing = LocalSpacing.current
+    val outgoing = message.isOutgoing
+    val failed = message.status == MessageStatus.FAILED
+    val shape = bubbleShape(outgoing)
+    var menuOpen by remember { mutableStateOf(false) }
+    Box {
         Surface(
             color = containerColor,
             contentColor = contentColor,
-            shape = bubbleShape(outgoing),
+            shape = shape,
             modifier =
                 Modifier
-                    .weight(BUBBLE_WEIGHT, fill = false)
-                    .widthIn(max = MAX_BUBBLE_WIDTH),
+                    .widthIn(max = MAX_BUBBLE_WIDTH)
+                    .clip(shape)
+                    .combinedClickable(
+                        onClick = { if (failed) onRetry() },
+                        onLongClick = { menuOpen = true },
+                        onClickLabel = if (failed) stringResource(R.string.chat_retry_action) else null,
+                    ),
         ) {
             Column(
                 modifier =
@@ -95,7 +147,47 @@ fun MessageBubble(
                 )
             }
         }
-        if (!outgoing) Spacer(modifier = Modifier.weight(BUBBLE_EDGE_WEIGHT))
+        BubbleMenu(
+            expanded = menuOpen,
+            hasText = message.body.isNotBlank(),
+            onDismiss = { menuOpen = false },
+            onCopy = {
+                menuOpen = false
+                onCopy()
+            },
+            onDelete = {
+                menuOpen = false
+                onDelete()
+            },
+        )
+    }
+}
+
+@Composable
+private fun BubbleMenu(
+    expanded: Boolean,
+    hasText: Boolean,
+    onDismiss: () -> Unit,
+    onCopy: () -> Unit,
+    onDelete: () -> Unit,
+) {
+    DropdownMenu(expanded = expanded, onDismissRequest = onDismiss) {
+        if (hasText) {
+            DropdownMenuItem(
+                text = { Text(stringResource(R.string.chat_message_menu_copy)) },
+                leadingIcon = {
+                    Icon(imageVector = Icons.Filled.ContentCopy, contentDescription = null)
+                },
+                onClick = onCopy,
+            )
+        }
+        DropdownMenuItem(
+            text = { Text(stringResource(R.string.chat_message_menu_delete)) },
+            leadingIcon = {
+                Icon(imageVector = Icons.Filled.Delete, contentDescription = null)
+            },
+            onClick = onDelete,
+        )
     }
 }
 

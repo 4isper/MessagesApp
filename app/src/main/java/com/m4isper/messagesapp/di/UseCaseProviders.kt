@@ -1,11 +1,18 @@
 package com.m4isper.messagesapp.di
 
 import com.m4isper.messagesapp.domain.repository.ConversationRepository
+import com.m4isper.messagesapp.domain.repository.DraftStore
 import com.m4isper.messagesapp.domain.repository.MessageRepository
 import com.m4isper.messagesapp.domain.repository.MessageSender
+import com.m4isper.messagesapp.domain.usecase.ClearDraftUseCase
+import com.m4isper.messagesapp.domain.usecase.DeleteConversationUseCase
+import com.m4isper.messagesapp.domain.usecase.DeleteMessageUseCase
+import com.m4isper.messagesapp.domain.usecase.LoadDraftUseCase
 import com.m4isper.messagesapp.domain.usecase.MarkConversationReadUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationsUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveMessagesUseCase
+import com.m4isper.messagesapp.domain.usecase.RetryMessageUseCase
+import com.m4isper.messagesapp.domain.usecase.SaveDraftUseCase
 import com.m4isper.messagesapp.domain.usecase.SendMessageUseCase
 import dev.zacsweers.metro.Provides
 
@@ -24,6 +31,26 @@ interface UseCaseProviders {
     fun provideSendMessageUseCase(sender: MessageSender): SendMessageUseCase = SendMessageUseCase(sender)
 
     @Provides
+    fun provideRetryMessageUseCase(sender: MessageSender): RetryMessageUseCase = RetryMessageUseCase(sender)
+
+    @Provides
     fun provideMarkConversationReadUseCase(repository: ConversationRepository): MarkConversationReadUseCase =
         MarkConversationReadUseCase(repository)
+
+    @Provides
+    fun provideDeleteMessageUseCase(repository: MessageRepository): DeleteMessageUseCase =
+        DeleteMessageUseCase(repository)
+
+    @Provides
+    fun provideDeleteConversationUseCase(repository: ConversationRepository): DeleteConversationUseCase =
+        DeleteConversationUseCase(repository)
+
+    @Provides
+    fun provideLoadDraftUseCase(store: DraftStore): LoadDraftUseCase = LoadDraftUseCase(store)
+
+    @Provides
+    fun provideSaveDraftUseCase(store: DraftStore): SaveDraftUseCase = SaveDraftUseCase(store)
+
+    @Provides
+    fun provideClearDraftUseCase(store: DraftStore): ClearDraftUseCase = ClearDraftUseCase(store)
 }

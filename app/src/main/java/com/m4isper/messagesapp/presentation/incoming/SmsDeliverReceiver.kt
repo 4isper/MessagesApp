@@ -7,9 +7,14 @@ import android.provider.Telephony
 import android.util.Log
 import com.m4isper.messagesapp.MessagesApplication
 import com.m4isper.messagesapp.domain.model.IncomingSmsPart
+import com.m4isper.messagesapp.domain.model.Message
+import com.m4isper.messagesapp.domain.model.MessageDirection
+import com.m4isper.messagesapp.domain.model.MessageStatus
+import com.m4isper.messagesapp.domain.model.SavedIncomingSms
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
 
 /**
@@ -64,17 +69,7 @@ class SmsDeliverReceiver : BroadcastReceiver() {
                 saved.forEach { sms ->
                     // Открытую переписку не уведомляем: она уже на экране и будет прочитана.
                     if (VisibleChat.threadId != sms.threadId) {
-                        val title =
-                            application.appGraph.contactsLookup
-                                .lookup(sms.address)
-                                .label
-                        IncomingSmsNotifier.notifyIncoming(
-                            context = application,
-                            threadId = sms.threadId,
-                            address = sms.address,
-                            title = title,
-                            body = sms.body,
-                        )
+                        notifyAbout(application, sms)
                     }
                 }
             } catch (e: Exception) {
@@ -84,6 +79,42 @@ class SmsDeliverReceiver : BroadcastReceiver() {
             }
         }
     }
+
+    private suspend fun notifyAbout(
+        application: MessagesApplication,
+        sms: SavedIncomingSms,
+    ) {
+        val participant = application.appGraph.contactsLookup.lookup(sms.address)
+        IncomingSmsNotifier.notifyIncoming(
+            context = application,
+            threadId = sms.threadId,
+            address = sms.address,
+            contactId = participant.contactId,
+            title = participant.label,
+            history = historyOf(application, sms),
+        )
+    }
+
+    private suspend fun historyOf(
+        application: MessagesApplication,
+        sms: SavedIncomingSms,
+    ): List<Message> =
+        runCatching { application.appGraph.observeMessages(sms.threadId).first() }
+            .getOrElse { error ->
+                Log.w(TAG, "Falling back to a single-message notification", error)
+                listOf(
+                    Message(
+                        id = 0L,
+                        threadId = sms.threadId,
+                        address = sms.address,
+                        body = sms.body,
+                        timestampMillis = System.currentTimeMillis(),
+                        direction = MessageDirection.INCOMING,
+                        status = MessageStatus.RECEIVED,
+                        isRead = false,
+                    ),
+                )
+            }
 
     private companion object {
         const val TAG = "SmsDeliverReceiver"

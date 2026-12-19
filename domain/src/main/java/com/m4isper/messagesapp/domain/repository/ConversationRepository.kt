@@ -9,4 +9,7 @@ interface ConversationRepository {
 
     /** Помечает все сообщения диалога прочитанными. */
     suspend fun markRead(threadId: Long)
+
+    /** Удаляет диалог вместе со всеми сообщениями; false, если удалить не позволили права. */
+    suspend fun deleteConversation(threadId: Long): Boolean
 }
