@@ -8,7 +8,7 @@ The UI mirrors the current Contacts design system: conversation rows are cards o
 
 ## Status
 
-Current build (v0.1.0): conversation list, archive and blocking, chat with drafts, message actions, SIM selection and delivery reports, sending, receiving, rich notifications, settings, default SMS role request, adaptive layout.
+Current build (v0.1.0): conversation list, archive and blocking, chat with drafts, message actions, SIM selection and delivery reports, sending, receiving, rich notifications, settings, home screen widget, app shortcuts, default SMS role request, adaptive layout.
 
 - **Conversation list** — threads from `content://mms-sms/conversations` shown as cards, last message, time, unread badges, search across names, numbers and message text in the top-bar search field (expands with a back arrow), single-initial avatars from contacts (photo or initial). Each card has an overflow menu to archive, block the number or delete the thread; long-press opens the same menu. Archive and blocked numbers live in the top-bar overflow menu.
 - **Archive** — archived conversations are hidden from the main list and shown on a separate screen; a new incoming SMS returns the conversation to the main list.
@@ -24,9 +24,11 @@ Current build (v0.1.0): conversation list, archive and blocking, chat with draft
 - **Notifications** — `MessagingStyle` with the conversation history, inline **Reply** (sends the SMS without opening the app and refreshes the notification) and **Mark as read** actions; tapping opens the chat.
 - **Settings** — Contacts-style section cards: theme (system / light / dark) in a bottom sheet, dynamic wallpaper colors on or off (Android 12+), incoming notifications on or off (turning them off removes the shown notifications and incoming SMS are still stored silently), a link to the system notification settings, default SIM for conversations without their own choice (with several SIMs, picked in a bottom sheet), and the app version with the privacy note. Stored in app-private preferences; the theme is applied immediately, including the system bar icons.
 - **New conversations** — from `SENDTO sms:`/`smsto:` intents, from the notification tap, or from the FAB bottom sheet; the provider creates the thread on the first send.
+- **Home screen widget** — Jetpack Glance widget in the Contacts style: title bar (hidden on short widgets), rounded rows with an initial avatar, title, last message snippet, time and unread badge; tapping a row opens that chat. The widget follows the app theme (light/dark) and language, has generated previews on Android 15+, and is added from Settings → Add widget or from the system widget picker. It refreshes on incoming SMS, reading, archive, block, delete and sends, and a `JobScheduler` content trigger re-reads the provider when messages change outside the app. Empty state and a no-SMS-permission state are included.
+- **App shortcuts** — static launcher shortcuts **New message** (opens the new-message sheet) and **Archive**, plus up to three dynamic chat shortcuts (unread conversations first) that open the conversation directly; updated as the conversation list changes.
 - **Permissions and role** — rationale screen for SMS / contacts / notifications, a banner with the system role dialog when the app is not the default SMS app, re-checks on resume.
 - **Adaptive layout** — list-detail panes from medium width (foldables, tablets), Material You dynamic color with the Contacts teal/amber brand as fallback, light and dark themes, English and Russian.
-- **Roadmap** — full MMS (PDU parsing, download over MMS network, attachments), widgets, shortcuts, more locales. Full MMS needs network access, which would break the no-`INTERNET` guarantee and is therefore a product decision, not just a feature.
+- **Roadmap** — full MMS (PDU parsing, download over MMS network, attachments), more locales, release preparation (LICENSE, signing). Full MMS needs network access, which would break the no-`INTERNET` guarantee and is therefore a product decision, not just a feature.
 
 ## Architecture
 
@@ -37,7 +39,7 @@ MessagesApp/
 ├── domain/   # models, repository ports, use cases, conversation search (+ JVM tests)
 ├── data/     # Telephony provider reader/writer, contacts lookup, SmsManager sender, SIM list, drafts, archive/block, delivery reports, settings, repositories
 └── app/      # presentation/, di/, ui/
-    ├── presentation/   # conversations/, chat/, archive/, blocked/, settings/, navigation/, incoming/, intent/, common/
+    ├── presentation/   # conversations/, chat/, archive/, blocked/, settings/, navigation/, incoming/, intent/, shortcuts/, widget/, common/
     ├── di/             # Metro dependency graph (AppGraph, UseCaseProviders)
     └── ui/             # design system: theme tokens + components + adaptive helpers
 ```
@@ -59,6 +61,7 @@ Versions below are a snapshot; the source of truth is `gradle/libs.versions.toml
 | Compose BOM / compileSdk / minSdk | 2026.12.00 / 37.1 / 29 |
 | Metro DI | 1.6.1 |
 | Navigation3 / Adaptive | 1.2.2 / 1.4.0-alpha03 |
+| Glance (appwidget + material3) | 1.2.0 |
 | Coil / kotlinx.serialization / coroutines | 3.7.0 / 1.13.0 / 1.11.0 |
 | Detekt / ktlint-gradle | 2.0.0-alpha.8 / 15.0.1 |
 
@@ -76,6 +79,7 @@ No `INTERNET`, no `ACCESS_NETWORK_STATE` — the app cannot open a socket at all
 | `READ_PHONE_STATE` | list active SIM cards for per-conversation SIM selection; optional |
 | `POST_NOTIFICATIONS` | incoming message notifications on Android 13+ |
 | `VIBRATE` | notification vibration |
+| `RECEIVE_BOOT_COMPLETED` | re-schedule the widget content trigger after reboot (persisted jobs cannot watch content URIs) |
 
 Telephony hardware is optional (`android.hardware.telephony`, `required=false`).
 
