@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Izlaseit ziņuojumus .</string>
     <string name="chat_delete_many_title">Izdzēst %1$d zinis?</string>
     <string name="settings_export_title">Eksportēt sarunys .</string>
-    <string name="settings_export_summary">100 doc#1159 Vysus SMS saglobuot kai JSON failu itamā īreicē .</string>
+    <string name="settings_export_summary">100 doc#1159 Vysus SMS i MMS saglobuot kai JSON failu itamā īreicē .</string>
     <string name="export_success">Eksportāts</string>
     <string name="export_failed">Navarēja eksportēt .</string>
     <string name="settings_section_security">Drūseiba</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN juobyut 4 ciparim .</string>
     <string name="app_lock_enable">Īslēgt .</string>
     <string name="app_lock_disable">Izslēgt .</string>
+    <string name="app_lock_biometrics">100 doc#1159 Atbloķēt ar biometriju .</string>
+    <string name="app_lock_use_pin">Izmontuot PIN</string>
+    <string name="app_lock_change_pin">Mainiet PIN</string>
+    <string name="app_lock_current_hint">Pošreizejais PIN</string>
+    <string name="settings_app_lock_biometrics">Biometreja</string>
+    <string name="settings_app_lock_biometrics_summary">100 doc#1159 Atbloķēt ar pierstu nūspīdumim voi seju .</string>
+    <string name="notification_hidden_title">Jauns viestejums .</string>
+    <string name="notification_hidden_text">Saturs nūslāpts</string>
+    <string name="settings_reminder_title">Nanūlaseits atguodynuojums .</string>
+    <string name="settings_reminder_every">Kotru %1$d min .</string>
+    <string name="settings_reminder_off">Izslāgts</string>
+    <string name="chat_retry_all_failed">Atkuortuoti raudzeit naveiksmeigūs ziņuojumus .</string>
     <string name="settings_blocked_words">Bloķētī vōrdi .</string>
     <string name="settings_blocked_words_summary">Slēpt zinis , kurūs ir nūteikti vuordi .</string>
     <string name="blocked_words_title">Bloķētī vōrdi .</string>

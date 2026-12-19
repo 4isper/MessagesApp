@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Khethani milaedza</string>
     <string name="chat_delete_many_title">U phumula milaedza ya %1$d?</string>
     <string name="settings_export_title">Nyambedzano dza u rumela nnḓa</string>
-    <string name="settings_export_summary">Vhulungani SMS dzothe sa faela ya JSON kha tshishumiswa itshi</string>
+    <string name="settings_export_summary">Vhulungani SMS na MMS dzoṱhe sa faela ya JSON kha tshishumiswa itshi</string>
     <string name="export_success">Zwo rumelwa nnḓa</string>
     <string name="export_failed">A thi koni u rumela nnḓa</string>
     <string name="settings_section_security">Tsireledzo</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN i tea u vha 4 digits</string>
     <string name="app_lock_enable">Kha vha vule</string>
     <string name="app_lock_disable">Dzima</string>
+    <string name="app_lock_biometrics">Vula nga biometrics</string>
+    <string name="app_lock_use_pin">Shumisani PIN</string>
+    <string name="app_lock_change_pin">Shandukisani PIN</string>
+    <string name="app_lock_current_hint">PIN ya zwino</string>
+    <string name="settings_app_lock_biometrics">Biometriki</string>
+    <string name="settings_app_lock_biometrics_summary">U vula nga minwe kana tshifhaṱuwo</string>
+    <string name="notification_hidden_title">Mulaedza muswa</string>
+    <string name="notification_hidden_text">Zwi re ngomu zwo dzumbiwa</string>
+    <string name="settings_reminder_title">Humbudzo i songo vhaliwaho</string>
+    <string name="settings_reminder_every">Minwe na inwe %1$d min</string>
+    <string name="settings_reminder_off">Swara</string>
+    <string name="chat_retry_all_failed">Lingedzani hafhu milaedza yo kundelwaho</string>
     <string name="settings_blocked_words">Maipfi o thivhelwaho</string>
     <string name="settings_blocked_words_summary">U dzumba milaedza ine ya vha na maipfi o khetheaho</string>
     <string name="blocked_words_title">Maipfi o thivhelwaho</string>

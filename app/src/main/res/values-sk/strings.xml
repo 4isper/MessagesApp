@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Vyberte správy</string>
     <string name="chat_delete_many_title">Odstrániť %1$d správy?</string>
     <string name="settings_export_title">Exportujte konverzácie</string>
-    <string name="settings_export_summary">Uložte všetky SMS ako súbor JSON na tomto zariadení</string>
+    <string name="settings_export_summary">Uložte všetky SMS a MMS ako súbor JSON do tohto zariadenia</string>
     <string name="export_success">Exportované</string>
     <string name="export_failed">Nepodarilo sa exportovať</string>
     <string name="settings_section_security">Bezpečnosť</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN musí mať 4 číslice</string>
     <string name="app_lock_enable">Zapnite</string>
     <string name="app_lock_disable">Vypnite</string>
+    <string name="app_lock_biometrics">Odomknite pomocou biometrie</string>
+    <string name="app_lock_use_pin">Použite PIN</string>
+    <string name="app_lock_change_pin">Zmeniť PIN</string>
+    <string name="app_lock_current_hint">Aktuálny PIN</string>
+    <string name="settings_app_lock_biometrics">Biometria</string>
+    <string name="settings_app_lock_biometrics_summary">Odomknite pomocou odtlačku prsta alebo tváre</string>
+    <string name="notification_hidden_title">Nová správa</string>
+    <string name="notification_hidden_text">Obsah skrytý</string>
+    <string name="settings_reminder_title">Neprečítaná pripomienka</string>
+    <string name="settings_reminder_every">Každých %1$d min</string>
+    <string name="settings_reminder_off">Vypnuté</string>
+    <string name="chat_retry_all_failed">Opakovať neúspešné správy</string>
     <string name="settings_blocked_words">Blokované slová</string>
     <string name="settings_blocked_words_summary">Skryť správy, ktoré obsahujú určité slová</string>
     <string name="blocked_words_title">Blokované slová</string>

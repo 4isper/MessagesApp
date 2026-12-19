@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Wählen Sie Nachrichten aus</string>
     <string name="chat_delete_many_title">%1$d Nachrichten löschen?</string>
     <string name="settings_export_title">Gespräche exportieren</string>
-    <string name="settings_export_summary">Speichern Sie alle SMS als JSON-Datei auf diesem Gerät</string>
+    <string name="settings_export_summary">Speichern Sie alle SMS und MMS als JSON-Datei auf diesem Gerät</string>
     <string name="export_success">Exportiert</string>
     <string name="export_failed">Konnte nicht exportiert werden</string>
     <string name="settings_section_security">Sicherheit</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">Die PIN muss 4-stellig sein</string>
     <string name="app_lock_enable">Einschalten</string>
     <string name="app_lock_disable">Ausschalten</string>
+    <string name="app_lock_biometrics">Mit Biometrie entsperren</string>
+    <string name="app_lock_use_pin">PIN verwenden</string>
+    <string name="app_lock_change_pin">PIN ändern</string>
+    <string name="app_lock_current_hint">Aktuelle PIN</string>
+    <string name="settings_app_lock_biometrics">Biometrie</string>
+    <string name="settings_app_lock_biometrics_summary">Mit Fingerabdruck oder Gesicht entsperren</string>
+    <string name="notification_hidden_title">Neue Nachricht</string>
+    <string name="notification_hidden_text">Inhalt ausgeblendet</string>
+    <string name="settings_reminder_title">Ungelesene Erinnerung</string>
+    <string name="settings_reminder_every">Alle %1$d Min</string>
+    <string name="settings_reminder_off">Aus</string>
+    <string name="chat_retry_all_failed">Versuchen Sie es erneut mit fehlgeschlagenen Nachrichten</string>
     <string name="settings_blocked_words">Blockierte Wörter</string>
     <string name="settings_blocked_words_summary">Verstecken Sie Nachrichten, die bestimmte Wörter enthalten</string>
     <string name="blocked_words_title">Blockierte Wörter</string>

@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Valige sõnumid</string>
     <string name="chat_delete_many_title">Kas kustutada %1$d sõnumit?</string>
     <string name="settings_export_title">Ekspordi vestlused</string>
-    <string name="settings_export_summary">Salvestage kõik SMS-id sellesse seadmesse JSON-failina</string>
+    <string name="settings_export_summary">Salvestage kõik SMS-id ja MMS-id sellesse seadmesse JSON-failina</string>
     <string name="export_success">Eksporditud</string>
     <string name="export_failed">Ei saanud eksportida</string>
     <string name="settings_section_security">Turvalisus</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN-kood peab olema 4-kohaline</string>
     <string name="app_lock_enable">Lülitage sisse</string>
     <string name="app_lock_disable">Lülita välja</string>
+    <string name="app_lock_biometrics">Avage biomeetria abil</string>
+    <string name="app_lock_use_pin">Kasutage PIN-koodi</string>
+    <string name="app_lock_change_pin">Muuda PIN-koodi</string>
+    <string name="app_lock_current_hint">Praegune PIN-kood</string>
+    <string name="settings_app_lock_biometrics">Biomeetria</string>
+    <string name="settings_app_lock_biometrics_summary">Avage sõrmejälje või näo abil</string>
+    <string name="notification_hidden_title">Uus sõnum</string>
+    <string name="notification_hidden_text">Sisu on peidetud</string>
+    <string name="settings_reminder_title">Lugemata meeldetuletus</string>
+    <string name="settings_reminder_every">Iga %1$d min</string>
+    <string name="settings_reminder_off">Väljas</string>
+    <string name="chat_retry_all_failed">Proovige ebaõnnestunud sõnumeid uuesti</string>
     <string name="settings_blocked_words">Blokeeritud sõnad</string>
     <string name="settings_blocked_words_summary">Peida teatud sõnu sisaldavad sõnumid</string>
     <string name="blocked_words_title">Blokeeritud sõnad</string>

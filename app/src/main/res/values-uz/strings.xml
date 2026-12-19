@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Xabarlarni tanlang</string>
     <string name="chat_delete_many_title">%1$d ta xabar oʻchirilsinmi?</string>
     <string name="settings_export_title">Suhbatlarni eksport qilish</string>
-    <string name="settings_export_summary">Barcha SMSlarni ushbu qurilmada JSON fayli sifatida saqlang</string>
+    <string name="settings_export_summary">Barcha SMS va MMSlarni ushbu qurilmada JSON fayli sifatida saqlang</string>
     <string name="export_success">Eksport qilingan</string>
     <string name="export_failed">Eksport qilib bo‘lmadi</string>
     <string name="settings_section_security">Xavfsizlik</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN kod 4 ta raqamdan iborat bo‘lishi kerak</string>
     <string name="app_lock_enable">Yoqish; ishga tushirish</string>
     <string name="app_lock_disable">O\'chirib qo\'yish</string>
+    <string name="app_lock_biometrics">Biometrik bilan qulfni oching</string>
+    <string name="app_lock_use_pin">PIN koddan foydalaning</string>
+    <string name="app_lock_change_pin">PIN-kodni o\'zgartiring</string>
+    <string name="app_lock_current_hint">Joriy PIN-kod</string>
+    <string name="settings_app_lock_biometrics">Biometrik</string>
+    <string name="settings_app_lock_biometrics_summary">Barmoq izi yoki yuz bilan qulfni oching</string>
+    <string name="notification_hidden_title">Yangi xabar</string>
+    <string name="notification_hidden_text">Kontent yashirin</string>
+    <string name="settings_reminder_title">Oʻqilmagan eslatma</string>
+    <string name="settings_reminder_every">Har %1$d daqiqada</string>
+    <string name="settings_reminder_off">Oʻchirilgan</string>
+    <string name="chat_retry_all_failed">Muvaffaqiyatsiz xabarlarni qaytadan urinish</string>
     <string name="settings_blocked_words">Bloklangan so\'zlar</string>
     <string name="settings_blocked_words_summary">Muayyan so\'zlarni o\'z ichiga olgan xabarlarni yashirish</string>
     <string name="blocked_words_title">Bloklangan so\'zlar</string>

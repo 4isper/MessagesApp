@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Vállje dieđuid</string>
     <string name="chat_delete_many_title">Sihkkarastit %1$d dieđu?</string>
     <string name="settings_export_title">Viežžat ságastallamiid</string>
-    <string name="settings_export_summary">Várret buot SMS:aid JSON-fiilan dán rusttegis</string>
+    <string name="settings_export_summary">Váldde buot SMS ja MMS JSON-fiilan dán rusttegis</string>
     <string name="export_success">Viežžan</string>
     <string name="export_failed">Ii sáhttán viežžat</string>
     <string name="settings_section_security">Oadjebasvuohta</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN-koda galgá leat 4 siffara</string>
     <string name="app_lock_enable">Váldde johtui</string>
     <string name="app_lock_disable">Heaitte</string>
+    <string name="app_lock_biometrics">Rahpat biometriijain</string>
+    <string name="app_lock_use_pin">Geavat PIN-koda</string>
+    <string name="app_lock_change_pin">Rievdat PIN-koda</string>
+    <string name="app_lock_current_hint">Dálá PIN-koda</string>
+    <string name="settings_app_lock_biometrics">Biometriija</string>
+    <string name="settings_app_lock_biometrics_summary">Raba giehtačállosiin dahje čalmmiiguin</string>
+    <string name="notification_hidden_title">Ođđa diehtu</string>
+    <string name="notification_hidden_text">Sisdoallu čihkkojuvvon</string>
+    <string name="settings_reminder_title">Lohkakeahtes muittuhus</string>
+    <string name="settings_reminder_every">Juohke %1$d min</string>
+    <string name="settings_reminder_off">Eret</string>
+    <string name="chat_retry_all_failed">Geahččal fas lihkostuvvan dieđuid</string>
     <string name="settings_blocked_words">Giddejuvvon sánit</string>
     <string name="settings_blocked_words_summary">Čuohpat dieđuid main leat dihto sánit</string>
     <string name="blocked_words_title">Giddejuvvon sánit</string>

@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">މެސެޖުތައް ހޮވާށެވެ</string>
     <string name="chat_delete_many_title">%1$d މެސެޖުތައް ޑިލީޓް ކުރަންވީތަ؟</string>
     <string name="settings_export_title">އެކްސްޕޯޓް ވާހަކަތައް</string>
-    <string name="settings_export_summary">މި ޑިވައިސްގައި ހުރިހާ އެސްއެމްއެސްއެއް ޖޭއެސްއޯއެން ފައިލެއްގެ ގޮތުގައި ސޭވް ކުރާށެވެ</string>
+    <string name="settings_export_summary">މި ޑިވައިސްގައި ހުރިހާ އެސްއެމްއެސް އާއި އެމްއެމްއެސް ޖޭއެސްއޯއެން ފައިލެއްގެ ގޮތުގައި ސޭވް ކުރާށެވެ</string>
     <string name="export_success">އެކްސްޕޯޓްކޮށްފައި</string>
     <string name="export_failed">އެކްސްޕޯޓް ނުކުރެވުނެވެ</string>
     <string name="settings_section_security">ރައްކާތެރިކަން</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">ޕިން ވާންޖެހޭނީ 4 އަދަދުގައެވެ</string>
     <string name="app_lock_enable">އޮން ކޮށްލާށެވެ</string>
     <string name="app_lock_disable">ނިއްވާލާށެވެ</string>
+    <string name="app_lock_biometrics">ބަޔޮމެޓްރިކްސް އިން އަންލޮކް ކޮށްލާށެވެ</string>
+    <string name="app_lock_use_pin">ޕިން ބޭނުން ކުރާށެވެ</string>
+    <string name="app_lock_change_pin">ޕިން ބަދަލުކުރުން</string>
+    <string name="app_lock_current_hint">މިހާރުގެ ޕިން</string>
+    <string name="settings_app_lock_biometrics">ބަޔޮމެޓްރިކްސް އެވެ</string>
+    <string name="settings_app_lock_biometrics_summary">އިނގިލީގެ ނިޝާން ނުވަތަ މޫނުން ތަޅުދަނޑި ހުޅުވާލާށެވެ</string>
+    <string name="notification_hidden_title">އާ މެސެޖެއް</string>
+    <string name="notification_hidden_text">ކޮންޓެންޓް ފޮރުވިފައި</string>
+    <string name="settings_reminder_title">ނުކިޔާ ހަނދާންކޮށްދިނުން</string>
+    <string name="settings_reminder_every">ކޮންމެ %1$d އެއް މިން</string>
+    <string name="settings_reminder_off">އޮފް</string>
+    <string name="chat_retry_all_failed">ނާކާމިޔާބު މެސެޖުތައް އަލުން މަސައްކަތް ކުރާށެވެ</string>
     <string name="settings_blocked_words">ބްލޮކް ކުރެވިފައިވާ ބަސްތަކެވެ</string>
     <string name="settings_blocked_words_summary">ވަކި ބަސްތަކެއް ހިމެނޭ މެސެޖުތައް ފޮރުވާށެވެ</string>
     <string name="blocked_words_title">ބްލޮކް ކުރެވިފައިވާ ބަސްތަކެވެ</string>

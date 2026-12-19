@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Fa ndɛ’m be su</string>
     <string name="chat_delete_many_title">\?Amun suan %1$d ndɛ’m be bo?</string>
     <string name="settings_export_title">Fa yalɛ kokolɛ mun kɔ nvle uflɛ nun</string>
-    <string name="settings_export_summary">Fa SMS kwlaa sie i JSON nun mannzin sɔ’n su .</string>
+    <string name="settings_export_summary">Fa SMS nin MMS kwlaa sie i JSON nun mannzin sɔ’n su .</string>
     <string name="export_success">Be fa kɔ nvle uflɛ nun</string>
     <string name="export_failed">E kwlá faman be kɔman lika uflɛ</string>
     <string name="settings_section_security">N\'ga sã tɛ numan lɛ</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN ɔ fata kɛ ɔ yo nzɔliɛ nnan</string>
     <string name="app_lock_enable">Kaci</string>
     <string name="app_lock_disable">Nun</string>
+    <string name="app_lock_biometrics">Tike anuan’n nin biometrie</string>
+    <string name="app_lock_use_pin">Fa PIN</string>
+    <string name="app_lock_change_pin">Kaci PIN</string>
+    <string name="app_lock_current_hint">PIN dɔ nga su</string>
+    <string name="settings_app_lock_biometrics">Biometrie</string>
+    <string name="settings_app_lock_biometrics_summary">Tike anuan’n i sa mma’n annzɛ i ɲrun’n su</string>
+    <string name="notification_hidden_title">Ndɛ uflɛ</string>
+    <string name="notification_hidden_text">I nun ndɛ’n fiali</string>
+    <string name="settings_reminder_title">Ndɛ nga be nin a kannganman nun’n</string>
+    <string name="settings_reminder_every">Min %1$d kwlaa nun</string>
+    <string name="settings_reminder_off">Nuan wa</string>
+    <string name="chat_retry_all_failed">Maan amun nian ndɛ nga be w’a yoman ye’n be nun ekun</string>
     <string name="settings_blocked_words">Ndɛ mma nga be tanninnin be’n</string>
     <string name="settings_blocked_words_summary">Fiɛ ndɛ nga be nun ndɛ wie’m be o nun’n .</string>
     <string name="blocked_words_title">Ndɛ mma nga be tanninnin be’n</string>

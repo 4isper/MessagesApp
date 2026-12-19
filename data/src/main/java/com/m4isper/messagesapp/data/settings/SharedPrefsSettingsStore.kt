@@ -4,6 +4,7 @@ import android.content.Context
 import com.m4isper.messagesapp.domain.model.AppSettings
 import com.m4isper.messagesapp.domain.model.SwipeAction
 import com.m4isper.messagesapp.domain.model.ThemeMode
+import com.m4isper.messagesapp.domain.model.UnreadReminder
 import com.m4isper.messagesapp.domain.repository.SettingsStore
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.ContributesBinding
@@ -24,7 +25,7 @@ class SharedPrefsSettingsStore(
     context: Context,
 ) : SettingsStore {
     private val prefs = context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
-    private val state = MutableStateFlow(read())
+    private val state = MutableStateFlow(read(prefs))
 
     override fun observeSettings(): Flow<AppSettings> = state
 
@@ -56,6 +57,10 @@ class SharedPrefsSettingsStore(
         update { it.copy(swipeEndAction = action) }
     }
 
+    override suspend fun setUnreadReminderMinutes(minutes: Int) {
+        update { it.copy(unreadReminderMinutes = UnreadReminder.normalize(minutes)) }
+    }
+
     private fun update(transform: (AppSettings) -> AppSettings) {
         val current = state.value
         val next = transform(current)
@@ -69,41 +74,44 @@ class SharedPrefsSettingsStore(
                 .putString(KEY_APP_LANGUAGE, next.appLanguage)
                 .putString(KEY_SWIPE_START, next.swipeStartAction.name)
                 .putString(KEY_SWIPE_END, next.swipeEndAction.name)
+                .putInt(KEY_UNREAD_REMINDER_MINUTES, next.unreadReminderMinutes)
         val simId = next.defaultSimId
         if (simId == null) editor.remove(KEY_DEFAULT_SIM) else editor.putInt(KEY_DEFAULT_SIM, simId)
         editor.apply()
         state.value = next
     }
-
-    private fun read(): AppSettings =
-        AppSettings(
-            themeMode = readEnum(KEY_THEME_MODE, ThemeMode.SYSTEM),
-            dynamicColor = prefs.getBoolean(KEY_DYNAMIC_COLOR, true),
-            notificationsEnabled = prefs.getBoolean(KEY_NOTIFICATIONS, true),
-            defaultSimId = prefs.getInt(KEY_DEFAULT_SIM, NO_SIM).takeIf { it >= 0 },
-            appLanguage = prefs.getString(KEY_APP_LANGUAGE, "").orEmpty(),
-            swipeStartAction = readEnum(KEY_SWIPE_START, SwipeAction.DEFAULT_START),
-            swipeEndAction = readEnum(KEY_SWIPE_END, SwipeAction.DEFAULT_END),
-        )
-
-    /** Неизвестное значение (старая версия, правка вручную) откатывается к умолчанию. */
-    private inline fun <reified E : Enum<E>> readEnum(
-        key: String,
-        default: E,
-    ): E {
-        val stored = prefs.getString(key, null)
-        return enumValues<E>().firstOrNull { it.name == stored } ?: default
-    }
-
-    private companion object {
-        const val PREFS_NAME = "settings"
-        const val KEY_THEME_MODE = "theme_mode"
-        const val KEY_DYNAMIC_COLOR = "dynamic_color"
-        const val KEY_NOTIFICATIONS = "notifications_enabled"
-        const val KEY_DEFAULT_SIM = "default_sim_id"
-        const val KEY_APP_LANGUAGE = "app_language"
-        const val KEY_SWIPE_START = "swipe_start_action"
-        const val KEY_SWIPE_END = "swipe_end_action"
-        const val NO_SIM = -1
-    }
 }
+
+private fun read(prefs: android.content.SharedPreferences): AppSettings =
+    AppSettings(
+        themeMode = readEnum(prefs, KEY_THEME_MODE, ThemeMode.SYSTEM),
+        dynamicColor = prefs.getBoolean(KEY_DYNAMIC_COLOR, true),
+        notificationsEnabled = prefs.getBoolean(KEY_NOTIFICATIONS, true),
+        defaultSimId = prefs.getInt(KEY_DEFAULT_SIM, NO_SIM).takeIf { it >= 0 },
+        appLanguage = prefs.getString(KEY_APP_LANGUAGE, "").orEmpty(),
+        swipeStartAction = readEnum(prefs, KEY_SWIPE_START, SwipeAction.DEFAULT_START),
+        swipeEndAction = readEnum(prefs, KEY_SWIPE_END, SwipeAction.DEFAULT_END),
+        unreadReminderMinutes =
+            UnreadReminder.normalize(prefs.getInt(KEY_UNREAD_REMINDER_MINUTES, UnreadReminder.DEFAULT_MINUTES)),
+    )
+
+/** Неизвестное значение (старая версия, правка вручную) откатывается к умолчанию. */
+private inline fun <reified E : Enum<E>> readEnum(
+    prefs: android.content.SharedPreferences,
+    key: String,
+    default: E,
+): E {
+    val stored = prefs.getString(key, null)
+    return enumValues<E>().firstOrNull { it.name == stored } ?: default
+}
+
+private const val PREFS_NAME = "settings"
+private const val KEY_THEME_MODE = "theme_mode"
+private const val KEY_DYNAMIC_COLOR = "dynamic_color"
+private const val KEY_NOTIFICATIONS = "notifications_enabled"
+private const val KEY_DEFAULT_SIM = "default_sim_id"
+private const val KEY_APP_LANGUAGE = "app_language"
+private const val KEY_SWIPE_START = "swipe_start_action"
+private const val KEY_SWIPE_END = "swipe_end_action"
+private const val KEY_UNREAD_REMINDER_MINUTES = "unread_reminder_minutes"
+private const val NO_SIM = -1

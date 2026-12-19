@@ -22,6 +22,7 @@ import com.m4isper.messagesapp.presentation.settings.withAppLanguage
  * Уведомления о входящих SMS: MessagingStyle с историей переписки, быстрый ответ
  * и «Прочитано» прямо из шторки, тап — сразу в диалог.
  */
+@Suppress("TooManyFunctions") // Осознанно: уведомление, его содержимое, действия и каналы в одном месте.
 object IncomingSmsNotifier {
     const val CHANNEL_ID = "messages"
     const val CHANNEL_ID_MUTED = "messages_silent"
@@ -68,6 +69,8 @@ object IncomingSmsNotifier {
         title: String,
         history: List<Message>,
         muted: Boolean = false,
+        hideContent: Boolean = false,
+        reminderDelayMillis: Long = UnreadReminderScheduler.DEFAULT_DELAY_MS,
     ) {
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU &&
             !hasPermission(context, Manifest.permission.POST_NOTIFICATIONS)
@@ -77,29 +80,65 @@ object IncomingSmsNotifier {
         val ui = context.withAppLanguage()
         val manager = ui.getSystemService(NotificationManager::class.java) ?: return
         ensureChannel(ui)
-        val contentIntent = contentIntent(ui, threadId, address, title, contactId)
+        val notification =
+            buildNotification(ui, threadId, address, contactId, title, history, muted, hideContent)
+        manager.notify(threadId.toInt(), notification.build())
+        if (!muted && reminderDelayMillis > 0) {
+            UnreadReminderScheduler.schedule(ui, threadId, address, title, contactId, reminderDelayMillis)
+        } else {
+            UnreadReminderScheduler.cancel(ui, threadId)
+        }
+    }
+
+    private fun buildNotification(
+        context: Context,
+        threadId: Long,
+        address: String,
+        contactId: Long?,
+        title: String,
+        history: List<Message>,
+        muted: Boolean,
+        hideContent: Boolean,
+    ): NotificationCompat.Builder {
         val latestIncoming = history.lastOrNull { !it.isOutgoing }
-        val previewText = latestIncoming?.let { previewOf(ui, it) }.orEmpty()
-        val otpCode = latestIncoming?.let { extractOtpCode(it.body) }
+        val previewText = latestIncoming?.let { previewOf(context, it) }.orEmpty()
+        // При включённом FLAG_SECURE (secure window) шторка и локскрин не показывают текст.
+        val otpCode = if (hideContent) null else latestIncoming?.let { extractOtpCode(it.body) }
         val builder =
             NotificationCompat
-                .Builder(ui, if (muted) CHANNEL_ID_MUTED else CHANNEL_ID)
+                .Builder(context, if (muted) CHANNEL_ID_MUTED else CHANNEL_ID)
                 .setSmallIcon(R.drawable.ic_stat_message)
-                .setContentTitle(title.displayLabel())
-                .setContentText(previewText)
-                .setStyle(messagingStyle(ui, title, address, history))
-                .setContentIntent(contentIntent)
+                .setContentIntent(contentIntent(context, threadId, address, title, contactId))
                 .setAutoCancel(true)
                 .setCategory(NotificationCompat.CATEGORY_MESSAGE)
                 .setPriority(if (muted) NotificationCompat.PRIORITY_LOW else NotificationCompat.PRIORITY_HIGH)
-                .addAction(replyAction(ui, threadId, address))
-                .addAction(markReadAction(ui, threadId))
+                .addAction(replyAction(context, threadId, address))
+                .addAction(markReadAction(context, threadId))
+        applyContent(builder, context, title, address, history, hideContent, previewText)
         if (otpCode != null) {
-            builder.addAction(copyCodeAction(ui, threadId, otpCode))
+            builder.addAction(copyCodeAction(context, threadId, otpCode))
         }
-        manager.notify(threadId.toInt(), builder.build())
-        if (!muted) {
-            UnreadReminderScheduler.schedule(ui, threadId, address, title, contactId)
+        return builder
+    }
+
+    private fun applyContent(
+        builder: NotificationCompat.Builder,
+        context: Context,
+        title: String,
+        address: String,
+        history: List<Message>,
+        hideContent: Boolean,
+        previewText: String,
+    ) {
+        if (hideContent) {
+            builder
+                .setContentTitle(context.getString(R.string.notification_hidden_title))
+                .setContentText(context.getString(R.string.notification_hidden_text))
+        } else {
+            builder
+                .setContentTitle(title.displayLabel())
+                .setContentText(previewText)
+                .setStyle(messagingStyle(context, title, address, history))
         }
     }
 

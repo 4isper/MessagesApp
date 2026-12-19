@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Хабарал тӀаса рищизе .</string>
     <string name="chat_delete_many_title">Удалить %1$d сообщения?</string>
     <string name="settings_export_title">Экспорталъул гара-чӀвариял</string>
-    <string name="settings_export_summary">Хвасар гьабе киналго СМС-ал JSON-файл хӀисабалда гьаб аппараталда</string>
+    <string name="settings_export_summary">Хвасар гьабе киналго СМС-ал ва ММС-ал JSON-файл хӀисабалда гьаб аппараталда</string>
     <string name="export_success">Экспорт гьабуна</string>
     <string name="export_failed">Экспорт гьабизе кӀвечӀо</string>
     <string name="settings_section_security">Охрана</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN букӀине ккола 4 цифра</string>
     <string name="app_lock_enable">Включить</string>
     <string name="app_lock_disable">Свинабизе .</string>
+    <string name="app_lock_biometrics">Разблокировать с помощью биометрии</string>
+    <string name="app_lock_use_pin">ХӀалтӀизабе PIN</string>
+    <string name="app_lock_change_pin">ПИН хисизабизе</string>
+    <string name="app_lock_current_hint">ГьабсагӀаталда бугеб PIN-код</string>
+    <string name="settings_app_lock_biometrics">Биометрия</string>
+    <string name="settings_app_lock_biometrics_summary">Разблокировать с помощью отпечатка пальцев или лица</string>
+    <string name="notification_hidden_title">ЦӀияб хабар</string>
+    <string name="notification_hidden_text">Контент бахчун буго</string>
+    <string name="settings_reminder_title">ЦӀаличӀеб ракӀалде щвезабулеб</string>
+    <string name="settings_reminder_every">Every %1$d min</string>
+    <string name="settings_reminder_off">ЧӀезабизе</string>
+    <string name="chat_retry_all_failed">ЦӀидасан хӀалбихье битӀун ккечӀел лъазабиял</string>
     <string name="settings_blocked_words">Къарал рагӀаби .</string>
     <string name="settings_blocked_words_summary">Цо хасал рагӀаби гъорлъ ругел хабарал рахчизе .</string>
     <string name="blocked_words_title">Къарал рагӀаби .</string>

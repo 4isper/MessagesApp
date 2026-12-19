@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Tia gbedasiwo</string>
     <string name="chat_delete_many_title">Tsɔ %1$d gbedasiwo ɖa?</string>
     <string name="settings_export_title">Dzeɖoɖowo yi duta</string>
-    <string name="settings_export_summary">Dzra SMS katã ɖo abe JSON faɛl ene le mɔ̃ sia dzi</string>
+    <string name="settings_export_summary">Dzra SMS kple MMS katã ɖo abe JSON faɛl ene le mɔ̃ sia dzi</string>
     <string name="export_success">Wotsɔe yi duta</string>
     <string name="export_failed">Mete ŋu ɖoe ɖe duta o</string>
     <string name="settings_section_security">Dedienɔnɔ</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">Ele be PIN nanye xexlẽdzesi 4</string>
     <string name="app_lock_enable">Trɔ asi le eŋu</string>
     <string name="app_lock_disable">Tsie</string>
+    <string name="app_lock_biometrics">Ʋuʋu kple biometrics</string>
+    <string name="app_lock_use_pin">Zã PIN</string>
+    <string name="app_lock_change_pin">Trɔ PIN</string>
+    <string name="app_lock_current_hint">PIN si li fifia</string>
+    <string name="settings_app_lock_biometrics">Biometrics ƒe dɔwɔwɔ</string>
+    <string name="settings_app_lock_biometrics_summary">Ʋuʋu kple asibidɛ ƒe dzesi alo mo</string>
+    <string name="notification_hidden_title">Gbedasi yeye</string>
+    <string name="notification_hidden_text">Emenyawo ɣla</string>
+    <string name="settings_reminder_title">Ŋkuɖodzinya si womexlẽ o</string>
+    <string name="settings_reminder_every">%1$d ɖesiaɖe min</string>
+    <string name="settings_reminder_off">Tsi</string>
+    <string name="chat_retry_all_failed">Gbugbɔ te gbedasi siwo do kpo nu la kpɔ</string>
     <string name="settings_blocked_words">Nya siwo woxe mɔ na</string>
     <string name="settings_blocked_words_summary">Ɣla gbedasi siwo me nya aɖewo le</string>
     <string name="blocked_words_title">Nya siwo woxe mɔ na</string>

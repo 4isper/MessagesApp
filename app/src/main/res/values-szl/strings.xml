@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Wybierz kōmunikaty</string>
     <string name="chat_delete_many_title">Usuń %1$d kōmunikatōw?</string>
     <string name="settings_export_title">Eksportuj rozmowy</string>
-    <string name="settings_export_summary">Zapisuj wszyske SMS za plik JSON na tym urzōndzyniu</string>
+    <string name="settings_export_summary">Zapisuj wszyske SMS i MMS za plik JSON na tym urzōndzyniu</string>
     <string name="export_success">Eksportowane</string>
     <string name="export_failed">Niy mōg eksportować</string>
     <string name="settings_section_security">Bezpieczyństwo</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN musi być 4 cyfrowy</string>
     <string name="app_lock_enable">Włōncz</string>
     <string name="app_lock_disable">Wyłōnczyć</string>
+    <string name="app_lock_biometrics">Ôdblokować ze pōmocōm biōmetryje</string>
+    <string name="app_lock_use_pin">Użyj PIN</string>
+    <string name="app_lock_change_pin">Zmiyń PIN</string>
+    <string name="app_lock_current_hint">Teroźny PIN</string>
+    <string name="settings_app_lock_biometrics">Biōmetryjo</string>
+    <string name="settings_app_lock_biometrics_summary">Ôdblokować ze pōmocōm ôdcisku palca abo gyzichtu</string>
+    <string name="notification_hidden_title">Nowo wiadōmość</string>
+    <string name="notification_hidden_text">Treść ukryto</string>
+    <string name="settings_reminder_title">Niyprzeczytane przipōmniynie</string>
+    <string name="settings_reminder_every">Co %1$d min</string>
+    <string name="settings_reminder_off">Wyłōnczōny</string>
+    <string name="chat_retry_all_failed">Ponownie sprōbuj niypodarzōnych kōmunikatōw</string>
     <string name="settings_blocked_words">Zablokowane słowa</string>
     <string name="settings_blocked_words_summary">Ukryj kōmunikaty, co zawiyrajōm ôkryślōne słowa</string>
     <string name="blocked_words_title">Zablokowane słowa</string>

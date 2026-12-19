@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">පණිවිඩ තෝරන්න</string>
     <string name="chat_delete_many_title">පණිවිඩ %1$dක් මකන්නද?</string>
     <string name="settings_export_title">සංවාද අපනයනය කරන්න</string>
-    <string name="settings_export_summary">මෙම උපාංගයේ සියලුම SMS JSON ගොනුවක් ලෙස සුරකින්න</string>
+    <string name="settings_export_summary">මෙම උපාංගයේ සියලුම SMS සහ MMS JSON ගොනුවක් ලෙස සුරකින්න</string>
     <string name="export_success">අපනයනය කරන ලදී</string>
     <string name="export_failed">අපනයනය කළ නොහැකි විය</string>
     <string name="settings_section_security">ආරක්ෂාව</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN අංකය ඉලක්කම් 4ක් විය යුතුය</string>
     <string name="app_lock_enable">ක්රියාත්මක කරන්න</string>
     <string name="app_lock_disable">නිවා දමන්න</string>
+    <string name="app_lock_biometrics">ජෛවමිතික සමඟ අගුළු හරින්න</string>
+    <string name="app_lock_use_pin">PIN භාවිතා කරන්න</string>
+    <string name="app_lock_change_pin">PIN වෙනස් කරන්න</string>
+    <string name="app_lock_current_hint">වත්මන් PIN අංකය</string>
+    <string name="settings_app_lock_biometrics">ජෛවමිතික</string>
+    <string name="settings_app_lock_biometrics_summary">ඇඟිලි සලකුණ හෝ මුහුණ සමඟ අගුලු හරින්න</string>
+    <string name="notification_hidden_title">නව පණිවිඩයක්</string>
+    <string name="notification_hidden_text">අන්තර්ගතය සඟවා ඇත</string>
+    <string name="settings_reminder_title">නොකියවූ සිහිකැඳවීම</string>
+    <string name="settings_reminder_every">සෑම මිනිත්තු %1$dකට වරක්</string>
+    <string name="settings_reminder_off">අක්රියයි</string>
+    <string name="chat_retry_all_failed">අසාර්ථක පණිවිඩ නැවත උත්සාහ කරන්න</string>
     <string name="settings_blocked_words">අවහිර කළ වචන</string>
     <string name="settings_blocked_words_summary">ඇතැම් වචන අඩංගු පණිවිඩ සඟවන්න</string>
     <string name="blocked_words_title">අවහිර කළ වචන</string>

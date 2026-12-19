@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Mesajları seç</string>
     <string name="chat_delete_many_title">%1$d mesaj silinsin mi?</string>
     <string name="settings_export_title">Konuşmaları dışa aktar</string>
-    <string name="settings_export_summary">Tüm SMS\'leri bu cihaza JSON dosyası olarak kaydedin</string>
+    <string name="settings_export_summary">Tüm SMS ve MMS\'leri bu cihaza JSON dosyası olarak kaydedin</string>
     <string name="export_success">Dışa aktarıldı</string>
     <string name="export_failed">Dışa aktarılamadı</string>
     <string name="settings_section_security">Güvenlik</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN 4 haneli olmalıdır</string>
     <string name="app_lock_enable">Aç</string>
     <string name="app_lock_disable">Kapamak</string>
+    <string name="app_lock_biometrics">Biyometri ile kilidi açın</string>
+    <string name="app_lock_use_pin">PIN\'i kullan</string>
+    <string name="app_lock_change_pin">PIN\'i değiştir</string>
+    <string name="app_lock_current_hint">Mevcut PIN</string>
+    <string name="settings_app_lock_biometrics">Biyometri</string>
+    <string name="settings_app_lock_biometrics_summary">Parmak izi veya yüz ile kilidi açın</string>
+    <string name="notification_hidden_title">Yeni mesaj</string>
+    <string name="notification_hidden_text">İçerik gizlendi</string>
+    <string name="settings_reminder_title">Okunmamış hatırlatıcı</string>
+    <string name="settings_reminder_every">Her %1$d dakikada bir</string>
+    <string name="settings_reminder_off">Kapalı</string>
+    <string name="chat_retry_all_failed">Başarısız mesajları yeniden dene</string>
     <string name="settings_blocked_words">Engellenen kelimeler</string>
     <string name="settings_blocked_words_summary">Belirli kelimeleri içeren mesajları gizle</string>
     <string name="blocked_words_title">Engellenen kelimeler</string>

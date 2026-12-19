@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Хаберлерни сечип алынъыз .</string>
     <string name="chat_delete_many_title">%1$d хаберлерни ёкъ этмек керекми?</string>
     <string name="settings_export_title">Субетлерни экспорт этмек .</string>
-    <string name="settings_export_summary">Бутюн СМС-лерни бу махсулатта JSON файлы оларакъ сакъла .</string>
+    <string name="settings_export_summary">Бутюн СМС ве ММС-лерни бу махсулатта JSON файлы оларакъ сакъламакъ .</string>
     <string name="export_success">Ихрадж этильди</string>
     <string name="export_failed">Экспорт этип оламады</string>
     <string name="settings_section_security">Телюкесизлик</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">ПИН 4 ракъамлы олмакъ керек .</string>
     <string name="app_lock_enable">Якъынъыз .</string>
     <string name="app_lock_disable">Сёндюрмек .</string>
+    <string name="app_lock_biometrics">Биометрия ярдымынен къулфны ачынъыз .</string>
+    <string name="app_lock_use_pin">PIN-кодны къулланынъыз .</string>
+    <string name="app_lock_change_pin">PIN-кодны денъиштиринъиз</string>
+    <string name="app_lock_current_hint">Шимдики PIN-код</string>
+    <string name="settings_app_lock_biometrics">Биометрия</string>
+    <string name="settings_app_lock_biometrics_summary">Пармакъ излеринен я да бетнен килитни ачынъыз .</string>
+    <string name="notification_hidden_title">Янъы хабер .</string>
+    <string name="notification_hidden_text">Мундеридже гизли</string>
+    <string name="settings_reminder_title">Окъулмагъан хатырлатма .</string>
+    <string name="settings_reminder_every">Every %1$d min</string>
+    <string name="settings_reminder_off">Къапалы</string>
+    <string name="chat_retry_all_failed">Мувафакъиетсиз хаберлерни янъыдан сынап бакъынъыз .</string>
     <string name="settings_blocked_words">Къапалы сёзлер .</string>
     <string name="settings_blocked_words_summary">Белли бир сёзлер олгъан хаберлерни гизленъиз .</string>
     <string name="blocked_words_title">Къапалы сёзлер .</string>

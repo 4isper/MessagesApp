@@ -1,7 +1,9 @@
 package com.m4isper.messagesapp.di
 
 import com.m4isper.messagesapp.domain.repository.SecurityStore
+import com.m4isper.messagesapp.domain.usecase.ChangeAppLockPinUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveSecurityUseCase
+import com.m4isper.messagesapp.domain.usecase.SetAppLockBiometricsUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAppLockUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSecureWindowUseCase
 import dev.zacsweers.metro.Provides
@@ -15,4 +17,11 @@ interface SecurityUseCaseProviders {
 
     @Provides
     fun provideSetSecureWindowUseCase(store: SecurityStore): SetSecureWindowUseCase = SetSecureWindowUseCase(store)
+
+    @Provides
+    fun provideSetAppLockBiometricsUseCase(store: SecurityStore): SetAppLockBiometricsUseCase =
+        SetAppLockBiometricsUseCase(store)
+
+    @Provides
+    fun provideChangeAppLockPinUseCase(store: SecurityStore): ChangeAppLockPinUseCase = ChangeAppLockPinUseCase(store)
 }

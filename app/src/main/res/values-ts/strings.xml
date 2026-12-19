@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Hlawula marungula</string>
     <string name="chat_delete_many_title">Susa marungula ya %1$d?</string>
     <string name="settings_export_title">Ku rhumela ehandle mabulo</string>
-    <string name="settings_export_summary">Hlayisa ti-SMS hinkwato tanihi fayili ya JSON eka xitirhisiwa lexi</string>
+    <string name="settings_export_summary">Hlayisa ti-SMS hinkwato na MMS tanihi fayili ya JSON eka xitirhisiwa lexi</string>
     <string name="export_success">Ku rhumeriwa ehandle</string>
     <string name="export_failed">A swi swi kotanga ku rhumela ehandle</string>
     <string name="settings_section_security">Vuhlayiseki</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN yi fanele ku va 4 wa tidijithali</string>
     <string name="app_lock_enable">Vulavula hi ku pfula</string>
     <string name="app_lock_disable">Tima tima</string>
+    <string name="app_lock_biometrics">Pfula hi byometriki</string>
+    <string name="app_lock_use_pin">Tirhisa PIN</string>
+    <string name="app_lock_change_pin">Cinca PIN</string>
+    <string name="app_lock_current_hint">PIN ya sweswi</string>
+    <string name="settings_app_lock_biometrics">Bayometriki</string>
+    <string name="settings_app_lock_biometrics_summary">Pfula hi xikombiso xa tintiho kumbe xikandza</string>
+    <string name="notification_hidden_title">Rungula lerintshwa</string>
+    <string name="notification_hidden_text">Vuxokoxoko byi fihliwile</string>
+    <string name="settings_reminder_title">Xitsundzuxo lexi nga hlayekiki</string>
+    <string name="settings_reminder_every">%1$d yin\'wana na yin\'wana min</string>
+    <string name="settings_reminder_off">Timile</string>
+    <string name="chat_retry_all_failed">Ringeta nakambe marungula lama tsandzekeke</string>
     <string name="settings_blocked_words">Marito lama pfaleriweke</string>
     <string name="settings_blocked_words_summary">Fihla marungula lama nga ni marito yo karhi</string>
     <string name="blocked_words_title">Marito lama pfaleriweke</string>

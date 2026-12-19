@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">ਸੁਨੇਹੇ ਚੁਣੋ</string>
     <string name="chat_delete_many_title">ਕੀ %1$d ਸੁਨੇਹੇ ਮਿਟਾਉਣੇ ਹਨ?</string>
     <string name="settings_export_title">ਗੱਲਬਾਤ ਨਿਰਯਾਤ ਕਰੋ</string>
-    <string name="settings_export_summary">ਸਾਰੇ SMS ਨੂੰ ਇਸ ਡੀਵਾਈਸ \'ਤੇ JSON ਫ਼ਾਈਲ ਵਜੋਂ ਰੱਖਿਅਤ ਕਰੋ</string>
+    <string name="settings_export_summary">ਇਸ ਡੀਵਾਈਸ \'ਤੇ ਸਾਰੇ SMS ਅਤੇ MMS ਨੂੰ JSON ਫ਼ਾਈਲ ਵਜੋਂ ਰੱਖਿਅਤ ਕਰੋ</string>
     <string name="export_success">ਨਿਰਯਾਤ</string>
     <string name="export_failed">ਨਿਰਯਾਤ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ</string>
     <string name="settings_section_security">ਸੁਰੱਖਿਆ</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">ਪਿੰਨ 4 ਅੰਕਾਂ ਦਾ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ</string>
     <string name="app_lock_enable">ਚਾਲੂ ਕਰੋ</string>
     <string name="app_lock_disable">ਬੰਦ ਕਰ ਦਿਓ</string>
+    <string name="app_lock_biometrics">ਬਾਇਓਮੈਟ੍ਰਿਕਸ ਨਾਲ ਅਨਲੌਕ ਕਰੋ</string>
+    <string name="app_lock_use_pin">ਪਿੰਨ ਦੀ ਵਰਤੋਂ ਕਰੋ</string>
+    <string name="app_lock_change_pin">ਪਿੰਨ ਬਦਲੋ</string>
+    <string name="app_lock_current_hint">ਮੌਜੂਦਾ ਪਿੰਨ</string>
+    <string name="settings_app_lock_biometrics">ਬਾਇਓਮੈਟ੍ਰਿਕਸ</string>
+    <string name="settings_app_lock_biometrics_summary">ਫਿੰਗਰਪ੍ਰਿੰਟ ਜਾਂ ਚਿਹਰੇ ਨਾਲ ਅਨਲੌਕ ਕਰੋ</string>
+    <string name="notification_hidden_title">ਨਵਾਂ ਸੁਨੇਹਾ</string>
+    <string name="notification_hidden_text">ਸਮੱਗਰੀ ਲੁਕਾਈ ਗਈ</string>
+    <string name="settings_reminder_title">ਨਾ-ਪੜ੍ਹੀ ਰੀਮਾਈਂਡਰ</string>
+    <string name="settings_reminder_every">ਹਰ %1$d ਮਿੰਟ</string>
+    <string name="settings_reminder_off">ਬੰਦ</string>
+    <string name="chat_retry_all_failed">ਅਸਫਲ ਸੁਨੇਹਿਆਂ ਦੀ ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ</string>
     <string name="settings_blocked_words">ਬਲਾਕ ਕੀਤੇ ਸ਼ਬਦ</string>
     <string name="settings_blocked_words_summary">ਉਹਨਾਂ ਸੁਨੇਹਿਆਂ ਨੂੰ ਲੁਕਾਓ ਜਿਹਨਾਂ ਵਿੱਚ ਕੁਝ ਖਾਸ ਸ਼ਬਦ ਹਨ</string>
     <string name="blocked_words_title">ਬਲਾਕ ਕੀਤੇ ਸ਼ਬਦ</string>

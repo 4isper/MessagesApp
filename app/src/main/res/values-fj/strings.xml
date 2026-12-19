@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Digitaka na itukutuku</string>
     <string name="chat_delete_many_title">Bokoca na itukutuku ni %1$d?</string>
     <string name="settings_export_title">Veitalanoa ni vakau</string>
-    <string name="settings_export_summary">Maroroya na SMS kece me vaka e dua na faile ni JSON ena misini oqo .</string>
+    <string name="settings_export_summary">Maroroya na SMS kece kei na MMS me vaka e dua na faile ni JSON ena misini oqo .</string>
     <string name="export_success">Vakauta yani</string>
     <string name="export_failed">Sega ni rawa ni vakauta</string>
     <string name="settings_section_security">Veitaqomaki</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN e dodonu me 4 na digidigi</string>
     <string name="app_lock_enable">Vukica</string>
     <string name="app_lock_disable">Bokoca</string>
+    <string name="app_lock_biometrics">Dolava na veika bula</string>
+    <string name="app_lock_use_pin">Vakayagataka na PIN</string>
+    <string name="app_lock_change_pin">Veisautaka na PIN</string>
+    <string name="app_lock_current_hint">PIN ni gauna oqo</string>
+    <string name="settings_app_lock_biometrics">Biometriki</string>
+    <string name="settings_app_lock_biometrics_summary">Dolava na ivakatakilakila ni iqaqalo se mata</string>
+    <string name="notification_hidden_title">Tukutuku vou</string>
+    <string name="notification_hidden_text">Vuni tu na lewena</string>
+    <string name="settings_reminder_title">Vakananumi sega ni wiliki</string>
+    <string name="settings_reminder_every">Ena vei %1$d na miniti</string>
+    <string name="settings_reminder_off">Boko</string>
+    <string name="chat_retry_all_failed">Tovolea tale na itukutuku sega ni rawa</string>
     <string name="settings_blocked_words">Vosa vakatabui</string>
     <string name="settings_blocked_words_summary">Vunitaka na itukutuku e tiko kina eso na vosa .</string>
     <string name="blocked_words_title">Vosa vakatabui</string>

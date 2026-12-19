@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Pilien iray mensahe</string>
     <string name="chat_delete_many_title">Buraen so %1$d ya mensahe?</string>
     <string name="settings_export_title">I-export iray tongtongan</string>
-    <string name="settings_export_summary">I-save so amin ya SMS bilang JSON file ed sayan device</string>
+    <string name="settings_export_summary">I-save so amin ya SMS tan MMS bilang JSON file ed sayan device</string>
     <string name="export_success">In-export</string>
     <string name="export_failed">Ag nayarin i-export</string>
     <string name="settings_section_security">Seguridad</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">Say PIN et nepeg ya 4 a numero</string>
     <string name="app_lock_enable">I-on</string>
     <string name="app_lock_disable">I-off</string>
+    <string name="app_lock_biometrics">Ilukas panamegley na biometrics</string>
+    <string name="app_lock_use_pin">Usaren so PIN</string>
+    <string name="app_lock_change_pin">Umanen so PIN</string>
+    <string name="app_lock_current_hint">Kaplesan ya PIN</string>
+    <string name="settings_app_lock_biometrics">Biometrics</string>
+    <string name="settings_app_lock_biometrics_summary">Ilukas panamegley na fingerprint o lupa</string>
+    <string name="notification_hidden_title">Balon mensahe</string>
+    <string name="notification_hidden_text">Inyamot so karga</string>
+    <string name="settings_reminder_title">Ag-abasa ya panonot</string>
+    <string name="settings_reminder_every">Kada %1$d min</string>
+    <string name="settings_reminder_off">Akaerep</string>
+    <string name="chat_retry_all_failed">Salien lamet iray ag-asumpal a mensahe</string>
     <string name="settings_blocked_words">Saray ag-ontutundan salita</string>
     <string name="settings_blocked_words_summary">Itago iray mensahe ya walaan na pigaran salita</string>
     <string name="blocked_words_title">Saray ag-ontutundan salita</string>

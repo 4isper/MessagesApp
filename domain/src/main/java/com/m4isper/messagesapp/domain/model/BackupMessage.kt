@@ -7,4 +7,5 @@ data class BackupMessage(
     val timestampMillis: Long,
     val outgoing: Boolean,
     val read: Boolean,
+    val isMms: Boolean = false,
 )

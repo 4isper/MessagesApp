@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Válassza ki az üzeneteket</string>
     <string name="chat_delete_many_title">Törli %1$d üzenetet?</string>
     <string name="settings_export_title">Beszélgetések exportálása</string>
-    <string name="settings_export_summary">Mentse az összes SMS-t JSON-fájlként ezen az eszközön</string>
+    <string name="settings_export_summary">Mentse az összes SMS-t és MMS-t JSON-fájlként ezen az eszközön</string>
     <string name="export_success">Exportált</string>
     <string name="export_failed">Nem sikerült exportálni</string>
     <string name="settings_section_security">Biztonság</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">A PIN-kódnak 4 számjegyből kell állnia</string>
     <string name="app_lock_enable">Bekapcsol</string>
     <string name="app_lock_disable">Kapcsolja ki</string>
+    <string name="app_lock_biometrics">Feloldás biometrikus adatokkal</string>
+    <string name="app_lock_use_pin">Használja a PIN-kódot</string>
+    <string name="app_lock_change_pin">PIN módosítása</string>
+    <string name="app_lock_current_hint">Jelenlegi PIN-kód</string>
+    <string name="settings_app_lock_biometrics">Biometrikus adatok</string>
+    <string name="settings_app_lock_biometrics_summary">Feloldás ujjlenyomattal vagy arccal</string>
+    <string name="notification_hidden_title">Új üzenet</string>
+    <string name="notification_hidden_text">Tartalom elrejtve</string>
+    <string name="settings_reminder_title">Olvasatlan emlékeztető</string>
+    <string name="settings_reminder_every">%1$d percenként</string>
+    <string name="settings_reminder_off">Le</string>
+    <string name="chat_retry_all_failed">Próbálja újra a sikertelen üzeneteket</string>
     <string name="settings_blocked_words">Blokkolt szavak</string>
     <string name="settings_blocked_words_summary">Bizonyos szavakat tartalmazó üzenetek elrejtése</string>
     <string name="blocked_words_title">Blokkolt szavak</string>

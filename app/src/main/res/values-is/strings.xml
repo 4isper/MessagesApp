@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Veldu skilaboð</string>
     <string name="chat_delete_many_title">Eyða %1$d skilaboðum?</string>
     <string name="settings_export_title">Flytja út samtöl</string>
-    <string name="settings_export_summary">Vistaðu öll SMS sem JSON skrá á þessu tæki</string>
+    <string name="settings_export_summary">Vistaðu öll SMS og MMS sem JSON skrá á þessu tæki</string>
     <string name="export_success">Flutt út</string>
     <string name="export_failed">Ekki tókst að flytja út</string>
     <string name="settings_section_security">Öryggi</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN-númer verður að vera 4 tölustafir</string>
     <string name="app_lock_enable">Kveiktu á</string>
     <string name="app_lock_disable">Slökktu á</string>
+    <string name="app_lock_biometrics">Opnaðu með líffræðileg tölfræði</string>
+    <string name="app_lock_use_pin">Notaðu PIN</string>
+    <string name="app_lock_change_pin">Breyta PIN</string>
+    <string name="app_lock_current_hint">Núverandi PIN-númer</string>
+    <string name="settings_app_lock_biometrics">Líffræðileg tölfræði</string>
+    <string name="settings_app_lock_biometrics_summary">Opnaðu með fingrafari eða andliti</string>
+    <string name="notification_hidden_title">Ný skilaboð</string>
+    <string name="notification_hidden_text">Efni falið</string>
+    <string name="settings_reminder_title">Ólesin áminning</string>
+    <string name="settings_reminder_every">Á %1$d mín</string>
+    <string name="settings_reminder_off">Slökkt</string>
+    <string name="chat_retry_all_failed">Reyndu aftur mistókst skilaboð</string>
     <string name="settings_blocked_words">Útilokuð orð</string>
     <string name="settings_blocked_words_summary">Fela skilaboð sem innihalda ákveðin orð</string>
     <string name="blocked_words_title">Útilokuð orð</string>

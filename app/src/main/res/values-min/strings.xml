@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Piliah pasan</string>
     <string name="chat_delete_many_title">Hapuih %1$d pasan?</string>
     <string name="settings_export_title">Ekspor pambicaroan</string>
-    <string name="settings_export_summary">Simpan sado SMS sabagai file JSON pado parangkat ko</string>
+    <string name="settings_export_summary">Simpan sado SMS jo MMS sabagai file JSON pado parangkat ko .</string>
     <string name="export_success">Diekspor</string>
     <string name="export_failed">Indak dapek maekspor</string>
     <string name="settings_section_security">Kaamanan</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN harus 4 angka</string>
     <string name="app_lock_enable">Hiduik an</string>
     <string name="app_lock_disable">Matikan</string>
+    <string name="app_lock_biometrics">Bukak kunci jo biometrik</string>
+    <string name="app_lock_use_pin">Gunoan PIN</string>
+    <string name="app_lock_change_pin">Ganti PIN</string>
+    <string name="app_lock_current_hint">PIN kini</string>
+    <string name="settings_app_lock_biometrics">Biometrik</string>
+    <string name="settings_app_lock_biometrics_summary">Bukak kunci jo sidik jari atau muko</string>
+    <string name="notification_hidden_title">Pasan baru</string>
+    <string name="notification_hidden_text">Isi disuruakkan</string>
+    <string name="settings_reminder_title">Pangingek nan alun dibaco</string>
+    <string name="settings_reminder_every">Every %1$d min</string>
+    <string name="settings_reminder_off">Pudua</string>
+    <string name="chat_retry_all_failed">Cubo baliak pasan gagal</string>
     <string name="settings_blocked_words">Kato nan diblokir</string>
     <string name="settings_blocked_words_summary">Sambunyikan pasan nan manganduang kato-kato tatantu</string>
     <string name="blocked_words_title">Kato nan diblokir</string>

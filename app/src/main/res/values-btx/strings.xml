@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Pilihlah berita .</string>
     <string name="chat_delete_many_title">Hapus %1$d pesanndu?</string>
     <string name="settings_export_title">Ekspor percakapen .</string>
-    <string name="settings_export_summary">Simpan kerina SMS jadi file JSON i bas perangkat enda .</string>
+    <string name="settings_export_summary">Simpan kerina SMS ras MMS jadi file JSON i bas perangkat enda .</string>
     <string name="export_success">I ekspor</string>
     <string name="export_failed">La banci i ekspor</string>
     <string name="settings_section_security">Keamanen</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN arus lit 4 angka .</string>
     <string name="app_lock_enable">Ihidupken</string>
     <string name="app_lock_disable">Mateken .</string>
+    <string name="app_lock_biometrics">Buka kunci alu biometrik .</string>
+    <string name="app_lock_use_pin">Gunaken PIN</string>
+    <string name="app_lock_change_pin">Ubah PIN</string>
+    <string name="app_lock_current_hint">PIN si genduari</string>
+    <string name="settings_app_lock_biometrics">Biometrik</string>
+    <string name="settings_app_lock_biometrics_summary">Buka kunci alu sidik jari ntah pe ayo .</string>
+    <string name="notification_hidden_title">Pesan si mbaru</string>
+    <string name="notification_hidden_text">Isi si terbuni</string>
+    <string name="settings_reminder_title">Persinget si la terbaca</string>
+    <string name="settings_reminder_every">Tiap %1$d min .</string>
+    <string name="settings_reminder_off">Mate</string>
+    <string name="chat_retry_all_failed">Cobaken mulihi pesan si gagal .</string>
     <string name="settings_blocked_words">Kata si iblokir .</string>
     <string name="settings_blocked_words_summary">Buniken pesan si lit kata-kata tertentu .</string>
     <string name="blocked_words_title">Kata si iblokir .</string>

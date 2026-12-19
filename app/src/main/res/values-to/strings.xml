@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Fili ʻa e ngaahi pōpoakí</string>
     <string name="chat_delete_many_title">Tamate\'i \'a e ngaahi fekau %1$d?</string>
     <string name="settings_export_title">Ngaahi talanoa ki tu\'apule\'anga</string>
-    <string name="settings_export_summary">Tauhi \'a e SMS kotoa pe ko ha faile JSON \'i he device ko \'eni .</string>
+    <string name="settings_export_summary">Tauhi \'a e SMS mo e MMS kotoa pe ko ha faile JSON \'i he device ko \'eni .</string>
     <string name="export_success">Fakahū atu ki tuʻapuleʻanga</string>
     <string name="export_failed">Na\'e \'ikai lava ke \'ave ki tu\'apule\'anga</string>
     <string name="settings_section_security">Malu\'i</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">Kuo pau ke fika 4 \'a e PIN</string>
     <string name="app_lock_enable">Fakamoʻui</string>
     <string name="app_lock_disable">Tamateʻi</string>
+    <string name="app_lock_biometrics">Fakaava \'aki \'a e paiometrics</string>
+    <string name="app_lock_use_pin">Ngāueʻaki ʻa e PIN</string>
+    <string name="app_lock_change_pin">Liliu e PIN</string>
+    <string name="app_lock_current_hint">PIN lolotonga</string>
+    <string name="settings_app_lock_biometrics">Paiometriki</string>
+    <string name="settings_app_lock_biometrics_summary">Fakaava \'aki \'a e tuhutuhu pe fofonga .</string>
+    <string name="notification_hidden_title">Fekau fo\'ou</string>
+    <string name="notification_hidden_text">Kuo fufuuʻi ʻa e kakanó</string>
+    <string name="settings_reminder_title">Fakamanatu te\'eki lau</string>
+    <string name="settings_reminder_every">Ko e %1$d miniti kotoa pe</string>
+    <string name="settings_reminder_off">Oku mate</string>
+    <string name="chat_retry_all_failed">Toe feinga ki he ngaahi fekau na\'e \'ikai lava</string>
     <string name="settings_blocked_words">Ngaahi lea kuo poloka</string>
     <string name="settings_blocked_words_summary">Fufū ha ngaahi pōpoaki ʻoku ʻi ai ha ngaahi foʻi lea pau .</string>
     <string name="blocked_words_title">Ngaahi lea kuo poloka</string>

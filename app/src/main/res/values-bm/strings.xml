@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Cikanw sugandi</string>
     <string name="chat_delete_many_title">%1$d cikanw bɔ yen wa?</string>
     <string name="settings_export_title">Baro minnu bɛ kɛ ka taa jamana wɛrɛw la</string>
-    <string name="settings_export_summary">SMS bɛɛ mara i n’a fɔ JSON file nin minɛn in kan</string>
+    <string name="settings_export_summary">SMS ni MMS bɛɛ mara i n’a fɔ JSON file nin minɛn in kan</string>
     <string name="export_success">A bɛ taa ni a ye jamana wɛrɛw la</string>
     <string name="export_failed">A ma se ka taa ni a ye jamana wɛrɛw la</string>
     <string name="settings_section_security">Lakana</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN ka kan ka kɛ nimɔrɔ 4 ye</string>
     <string name="app_lock_enable">Aw bɛ a da wuli</string>
     <string name="app_lock_disable">Aw bɛ a faga</string>
+    <string name="app_lock_biometrics">Da wuli ni biometriki ye</string>
+    <string name="app_lock_use_pin">Baara kɛ ni PIN ye</string>
+    <string name="app_lock_change_pin">PIN Changer</string>
+    <string name="app_lock_current_hint">PIN min bɛ yen sisan</string>
+    <string name="settings_app_lock_biometrics">Biometriki (Biometrique) ye</string>
+    <string name="settings_app_lock_biometrics_summary">Aw bɛ a da wuli ni bolokɔni walima ɲɛda ye</string>
+    <string name="notification_hidden_title">Cikan kura</string>
+    <string name="notification_hidden_text">Kɔnɔkow dogolenw</string>
+    <string name="settings_reminder_title">Hakililajigin min ma kalan</string>
+    <string name="settings_reminder_every">%1$d bɛɛ min</string>
+    <string name="settings_reminder_off">K\'a bɔ a la</string>
+    <string name="chat_retry_all_failed">Cikan minnu ma ɲɛ, i k’olu lajɛ kokura</string>
     <string name="settings_blocked_words">Daɲɛ minnu bɛ bali</string>
     <string name="settings_blocked_words_summary">Cikan minnu dogo, daɲɛ dɔw bɛ minnu kɔnɔ</string>
     <string name="blocked_words_title">Daɲɛ minnu bɛ bali</string>

@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Habarlary saýlaň</string>
     <string name="chat_delete_many_title">Delete %1$d messages?</string>
     <string name="settings_export_title">Gepleşikleri eksport ediň</string>
-    <string name="settings_export_summary">SMShli SMS-i bu enjamda JSON faýly hökmünde ýazdyryň</string>
+    <string name="settings_export_summary">SMShli SMS we MMS-i bu enjamda JSON faýly hökmünde ýazdyryň</string>
     <string name="export_success">Eksport edildi</string>
     <string name="export_failed">Eksport edip bolmady</string>
     <string name="settings_section_security">Howpsuzlyk</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN 4 san bolmaly</string>
     <string name="app_lock_enable">Işlediň</string>
     <string name="app_lock_disable">Öçür</string>
+    <string name="app_lock_biometrics">Biometrika bilen açyň</string>
+    <string name="app_lock_use_pin">PIN ulanyň</string>
+    <string name="app_lock_change_pin">PIN üýtgediň</string>
+    <string name="app_lock_current_hint">Häzirki PIN</string>
+    <string name="settings_app_lock_biometrics">Biometrika</string>
+    <string name="settings_app_lock_biometrics_summary">Barmak yzy ýa-da ýüzi bilen açyň</string>
+    <string name="notification_hidden_title">Täze habar</string>
+    <string name="notification_hidden_text">Mazmuny gizlenendir</string>
+    <string name="settings_reminder_title">Okalmadyk ýatlatma</string>
+    <string name="settings_reminder_every">Every %1$d min</string>
+    <string name="settings_reminder_off">Öçürilen</string>
+    <string name="chat_retry_all_failed">Şowsuz habarlary gaýtadan synanyşyň</string>
     <string name="settings_blocked_words">Blokirlenen sözler</string>
     <string name="settings_blocked_words_summary">Käbir sözleri öz içine alýan habarlary gizläň</string>
     <string name="blocked_words_title">Blokirlenen sözler</string>

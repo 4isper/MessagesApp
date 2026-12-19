@@ -9,6 +9,7 @@ import com.m4isper.messagesapp.domain.usecase.SetNotificationsEnabledUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSwipeEndActionUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSwipeStartActionUseCase
 import com.m4isper.messagesapp.domain.usecase.SetThemeModeUseCase
+import com.m4isper.messagesapp.domain.usecase.SetUnreadReminderMinutesUseCase
 import dev.zacsweers.metro.Provides
 
 // Use cases настроек: отдельный интерфейс, чтобы не превышать лимит функций
@@ -40,4 +41,8 @@ interface SettingsUseCaseProviders {
     @Provides
     fun provideSetSwipeEndActionUseCase(store: SettingsStore): SetSwipeEndActionUseCase =
         SetSwipeEndActionUseCase(store)
+
+    @Provides
+    fun provideSetUnreadReminderMinutesUseCase(store: SettingsStore): SetUnreadReminderMinutesUseCase =
+        SetUnreadReminderMinutesUseCase(store)
 }

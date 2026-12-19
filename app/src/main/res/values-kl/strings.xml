@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Paasissutissat toqqarlugit</string>
     <string name="chat_delete_many_title">%1$d allakkat piiarpatit?</string>
     <string name="settings_export_title">Oqaloqatigiinnerit avammut</string>
-    <string name="settings_export_summary">SMS-it tamarmik JSON-fil-itut atortumi tassani allattukkit</string>
+    <string name="settings_export_summary">SMS-it aamma MMS-it tamarmik JSON-fil-itut atortumi tassani allattukkit</string>
     <string name="export_success">Avammut tunineqarpoq</string>
     <string name="export_failed">Tunisassiorsinnaanngilaq</string>
     <string name="settings_section_security">Isumannaallisaaneq</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN 4-nik siffissaqartariaqarpoq</string>
     <string name="app_lock_enable">Ikkukkit</string>
     <string name="app_lock_disable">Qamillugu</string>
+    <string name="app_lock_biometrics">Biometrimik atorlugu ammaassineq</string>
+    <string name="app_lock_use_pin">PIN atorlugu</string>
+    <string name="app_lock_change_pin">PIN allanngortiguk</string>
+    <string name="app_lock_current_hint">Ullumikkut PIN</string>
+    <string name="settings_app_lock_biometrics">Biometrimik suliaqarneq</string>
+    <string name="settings_app_lock_biometrics_summary">Fingerprint-imik imaluunniit ansig-imik ammassaaq</string>
+    <string name="notification_hidden_title">Paasissutissaq nutaaq</string>
+    <string name="notification_hidden_text">Imarisassat toqqorsimapput</string>
+    <string name="settings_reminder_title">Atuarneqanngitsumik eqqaasitsineq</string>
+    <string name="settings_reminder_every">%1$d-t tamaasa min</string>
+    <string name="settings_reminder_off">Qamippoq</string>
+    <string name="chat_retry_all_failed">Paasissutissat kukkuneqarsimasut misiliigit</string>
     <string name="settings_blocked_words">Oqaatsit blokkerneqartut</string>
     <string name="settings_blocked_words_summary">Oqaatsinik aalajangersimasunik imallit nalunaarutit toqqoqqassapput</string>
     <string name="blocked_words_title">Oqaatsit blokkerneqartut</string>

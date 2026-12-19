@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Pileh peusan</string>
     <string name="chat_delete_many_title">Peusampoh %1$d peusan?</string>
     <string name="settings_export_title">Ekspor percakapan</string>
-    <string name="settings_export_summary">Simpan mandum SMS seubagoe file JSON bak alat nyoe .</string>
+    <string name="settings_export_summary">Simpan mandum SMS ngon MMS seubagoe file JSON bak alat nyoe .</string>
     <string name="export_success">Diekspor</string>
     <string name="export_failed">Hana jeuet ta eksport</string>
     <string name="settings_section_security">Sikuriti</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN wajeb na 4 boh angka .</string>
     <string name="app_lock_enable">Peuhidup</string>
     <string name="app_lock_disable">Peumaté</string>
+    <string name="app_lock_biometrics">Buka kunci ngon biometrik</string>
+    <string name="app_lock_use_pin">Pakèk PIN</string>
+    <string name="app_lock_change_pin">Gantoe PIN</string>
+    <string name="app_lock_current_hint">PIN jinoe</string>
+    <string name="settings_app_lock_biometrics">Biometrik</string>
+    <string name="settings_app_lock_biometrics_summary">Buka kunci ngon sidik jari atawa muka .</string>
+    <string name="notification_hidden_title">Peusan baro</string>
+    <string name="notification_hidden_text">Asoe teusöm</string>
+    <string name="settings_reminder_title">Peuingat nyang gohlom teubaca</string>
+    <string name="settings_reminder_every">Tiëp %1$d mnt</string>
+    <string name="settings_reminder_off">Piyoh</string>
+    <string name="chat_retry_all_failed">Neucuba lom peusan nyang ka gagal</string>
     <string name="settings_blocked_words">Kata nyang ka geublokir</string>
     <string name="settings_blocked_words_summary">Peusöm peusan nyang meuasoë kata-kata nyang ka teuntée .</string>
     <string name="blocked_words_title">Kata nyang ka geublokir</string>

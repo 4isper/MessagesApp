@@ -20,6 +20,14 @@ class BackupJsonTest {
                             outgoing = true,
                             read = false,
                         ),
+                        BackupMessage(
+                            address = "+79990003344",
+                            body = "Фото",
+                            timestampMillis = 1_700_000_000_500L,
+                            outgoing = false,
+                            read = true,
+                            isMms = true,
+                        ),
                     ),
                 exportedAtMillis = 42L,
             )
@@ -27,7 +35,9 @@ class BackupJsonTest {
         assertEquals(
             "{\"version\":1,\"exportedAtMillis\":42,\"messages\":[" +
                 "{\"address\":\"+79990001122\",\"body\":\"Привет \\\"мир\\\"\\nстрока\\\\путь\"," +
-                "\"timestampMillis\":1700000000000,\"outgoing\":true,\"read\":false}]}",
+                "\"timestampMillis\":1700000000000,\"outgoing\":true,\"read\":false,\"mms\":false}," +
+                "{\"address\":\"+79990003344\",\"body\":\"Фото\",\"timestampMillis\":1700000000500," +
+                "\"outgoing\":false,\"read\":true,\"mms\":true}]}",
             json,
         )
         assertTrue(json.startsWith("{\"version\":1"))

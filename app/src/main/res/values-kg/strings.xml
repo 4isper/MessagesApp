@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Pona bansangu</string>
     <string name="chat_delete_many_title">Kufwa %1$d ya bansangu?</string>
     <string name="settings_export_title">Tinda masolo</string>
-    <string name="settings_export_summary">Lunda ba SMS yonso bonso fichier JSON na apareyi yai</string>
+    <string name="settings_export_summary">Lunda SMS mpi MMS yonso bonso fichier JSON na apareyi yai .</string>
     <string name="export_success">Bo me tinda yo na nganda</string>
     <string name="export_failed">Kulendaka ve kutinda</string>
     <string name="settings_section_security">Lutaninu</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN fwete vanda ti ntalu 4</string>
     <string name="app_lock_enable">Kangula</string>
     <string name="app_lock_disable">Katula</string>
+    <string name="app_lock_biometrics">Kangula ti biométrique</string>
+    <string name="app_lock_use_pin">Sadila PIN</string>
+    <string name="app_lock_change_pin">Soba PIN</string>
+    <string name="app_lock_current_hint">PIN ya sesepi</string>
+    <string name="settings_app_lock_biometrics">Biometrie</string>
+    <string name="settings_app_lock_biometrics_summary">Kangula ti bidimbu ya musapi to luse</string>
+    <string name="notification_hidden_title">Nsangu ya mpa</string>
+    <string name="notification_hidden_text">Mambu me bumbana</string>
+    <string name="settings_reminder_title">Ngibusa ya bo me tanga ve</string>
+    <string name="settings_reminder_every">Konso %1$d min</string>
+    <string name="settings_reminder_off">Kuvanda ve</string>
+    <string name="chat_retry_all_failed">Meka diaka bansangu yina me nunga ve</string>
     <string name="settings_blocked_words">Bangogo ya bo me kanga</string>
     <string name="settings_blocked_words_summary">Bumba bansangu yina kele ti bangogo ya nkaka</string>
     <string name="blocked_words_title">Bangogo ya bo me kanga</string>

@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Seleccionar los messatges</string>
     <string name="chat_delete_many_title">Suprimir %1$d messatges ?</string>
     <string name="settings_export_title">Exportar de convèrsas</string>
-    <string name="settings_export_summary">Enregistrar totes los SMS coma un fichièr JSON sus aqueste periferic</string>
+    <string name="settings_export_summary">Enregistrar totes los SMS e MMS coma un fichièr JSON sus aqueste periferic</string>
     <string name="export_success">Exportat</string>
     <string name="export_failed">Poguèt pas exportar</string>
     <string name="settings_section_security">Seguretat</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN deu aver 4 chifras</string>
     <string name="app_lock_enable">Accionar</string>
     <string name="app_lock_disable">Apagar</string>
+    <string name="app_lock_biometrics">Desblocar amb la biometria</string>
+    <string name="app_lock_use_pin">Utilizar lo PIN</string>
+    <string name="app_lock_change_pin">Cambiar PIN</string>
+    <string name="app_lock_current_hint">PIN actual</string>
+    <string name="settings_app_lock_biometrics">Biometria</string>
+    <string name="settings_app_lock_biometrics_summary">Desblocar amb l\'emprenta digitala o la cara</string>
+    <string name="notification_hidden_title">Messatge novèl</string>
+    <string name="notification_hidden_text">Contengut amagat</string>
+    <string name="settings_reminder_title">Rapèl non legit</string>
+    <string name="settings_reminder_every">Cada %1$d min</string>
+    <string name="settings_reminder_off">Desactivat</string>
+    <string name="chat_retry_all_failed">Tornatz ensajar los messatges fracassats</string>
     <string name="settings_blocked_words">Mots blocats</string>
     <string name="settings_blocked_words_summary">Amagar los messatges que contenon cèrts mots</string>
     <string name="blocked_words_title">Mots blocats</string>

@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">selekte bann mesaz</string>
     <string name="chat_delete_many_title">efas %1$d mesaz?</string>
     <string name="settings_export_title">bann konversasyon eksport</string>
-    <string name="settings_export_summary">prezerv tou SMS koman en dosye JSON lo sa laparey</string>
+    <string name="settings_export_summary">prezerv tou SMS ek MMS koman en dosye JSON lo sa laparey</string>
     <string name="export_success">eksporte</string>
     <string name="export_failed">pa ti kapab eksporte</string>
     <string name="settings_section_security">Sekirite</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN i bezwen 4 sif</string>
     <string name="app_lock_enable">alimen</string>
     <string name="app_lock_disable">tennyen</string>
+    <string name="app_lock_biometrics">deblok avek biometrik</string>
+    <string name="app_lock_use_pin">servi PIN</string>
+    <string name="app_lock_change_pin">sanz PIN</string>
+    <string name="app_lock_current_hint">PIN aktyel</string>
+    <string name="settings_app_lock_biometrics">Biometrics</string>
+    <string name="settings_app_lock_biometrics_summary">deblok avek lanprint ou figir</string>
+    <string name="notification_hidden_title">Nouvo mesaz</string>
+    <string name="notification_hidden_text">konteni kasyet</string>
+    <string name="settings_reminder_title">rapel ki pankor lir</string>
+    <string name="settings_reminder_every">sak %1$d min</string>
+    <string name="settings_reminder_off">Of</string>
+    <string name="chat_retry_all_failed">Reesey bann mesaz ki\'n fel</string>
     <string name="settings_blocked_words">bann mo bloke</string>
     <string name="settings_blocked_words_summary">kasyet bann mesaz ki annan serten mo</string>
     <string name="blocked_words_title">bann mo bloke</string>

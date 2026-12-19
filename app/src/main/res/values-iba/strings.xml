@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Pilih pesan</string>
     <string name="chat_delete_many_title">Padamka %1$d pesan?</string>
     <string name="settings_export_title">Eksport randau</string>
-    <string name="settings_export_summary">Simpan semua SMS nyadi fail JSON ba perengka tu .</string>
+    <string name="settings_export_summary">Simpan semua SMS enggau MMS nyadi fail JSON ba perengka tu .</string>
     <string name="export_success">Dieksport</string>
     <string name="export_failed">Enda ulih eksport</string>
     <string name="settings_section_security">Pemaik</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN mesti bisi 4 digit .</string>
     <string name="app_lock_enable">Ngidupka</string>
     <string name="app_lock_disable">Padamka</string>
+    <string name="app_lock_biometrics">Buka kunchi enggau biometrik</string>
+    <string name="app_lock_use_pin">Ngena PIN</string>
+    <string name="app_lock_change_pin">Tukar PIN</string>
+    <string name="app_lock_current_hint">PIN ke diatu</string>
+    <string name="settings_app_lock_biometrics">Biometrik</string>
+    <string name="settings_app_lock_biometrics_summary">Buka kunci ngena cap jari tauka mua .</string>
+    <string name="notification_hidden_title">Pesan baru</string>
+    <string name="notification_hidden_text">Isi ti dilalaika</string>
+    <string name="settings_reminder_title">Pengingat ti bedau dibacha</string>
+    <string name="settings_reminder_every">Tiap %1$d minit</string>
+    <string name="settings_reminder_off">Madamka</string>
+    <string name="chat_retry_all_failed">Uji baru pesan ti enda mujur</string>
     <string name="settings_blocked_words">Jaku ti disekat</string>
     <string name="settings_blocked_words_summary">Ngelalaika pesan ti ngundan sekeda leka jaku .</string>
     <string name="blocked_words_title">Jaku ti disekat</string>

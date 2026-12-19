@@ -14,38 +14,44 @@ import org.robolectric.RuntimeEnvironment
 @RunWith(RobolectricTestRunner::class)
 class SmsSearchDataSourceTest {
     private val context = RuntimeEnvironment.getApplication()
-    private val provider: FakeProvider = registerFakeProvider("sms")
+    private val provider: FakeProvider = registerFakeProvider("sms", "mms")
     private val source = SmsSearchDataSource(context)
 
     @Test
     fun `search returns hits newest first up to the limit and escapes like wildcards`() {
-        provider.onQuery = {
-            cursorOf(
-                mapOf(
-                    SmsColumns.ID to 7L,
-                    SmsColumns.THREAD_ID to 3L,
-                    SmsColumns.ADDRESS to "+79990001122",
-                    SmsColumns.BODY to "Ваш код 1234",
-                    SmsColumns.DATE to 200L,
-                    SmsColumns.TYPE to SmsColumns.TYPE_INBOX,
-                ),
-                mapOf(
-                    SmsColumns.ID to 8L,
-                    SmsColumns.THREAD_ID to 4L,
-                    SmsColumns.ADDRESS to "+79990003344",
-                    SmsColumns.BODY to "Ещё код 1234",
-                    SmsColumns.DATE to 100L,
-                    SmsColumns.TYPE to SmsColumns.TYPE_INBOX,
-                ),
-            )
+        provider.onQuery = { call ->
+            if (call.uri.toString() == "content://sms") {
+                cursorOf(
+                    mapOf(
+                        SmsColumns.ID to 7L,
+                        SmsColumns.THREAD_ID to 3L,
+                        SmsColumns.ADDRESS to "+79990001122",
+                        SmsColumns.BODY to "Ваш код 1234",
+                        SmsColumns.DATE to 200L,
+                        SmsColumns.TYPE to SmsColumns.TYPE_INBOX,
+                    ),
+                    mapOf(
+                        SmsColumns.ID to 8L,
+                        SmsColumns.THREAD_ID to 4L,
+                        SmsColumns.ADDRESS to "+79990003344",
+                        SmsColumns.BODY to "Ещё код 1234",
+                        SmsColumns.DATE to 100L,
+                        SmsColumns.TYPE to SmsColumns.TYPE_INBOX,
+                    ),
+                )
+            } else {
+                null
+            }
         }
 
         val hits = source.searchSms("100%_", limit = 1)
 
         assertEquals(1, hits.size)
-        val call = provider.queries.single()
+        val call = provider.queries.first { query -> query.uri.toString() == "content://sms" }
         assertTrue(call.selection.orEmpty().contains("LIKE"))
         assertEquals(listOf("%100\\%\\_%"), call.selectionArgs)
+        val mmsQuery = provider.queries.first { query -> query.uri.toString() == "content://mms" }
+        assertEquals(listOf("%100\\%\\_%"), mmsQuery.selectionArgs)
         assertEquals("sms-7", hits.single().messageKey)
         assertEquals(3L, hits.single().threadId)
         assertEquals("Ваш код 1234", hits.single().body)
@@ -54,23 +60,27 @@ class SmsSearchDataSourceTest {
     @Test
     fun `backup export maps sms rows with direction and read state`() =
         runBlocking {
-            provider.onQuery = {
-                cursorOf(
-                    mapOf(
-                        SmsColumns.ADDRESS to "+79990001122",
-                        SmsColumns.BODY to "Привет",
-                        SmsColumns.DATE to 10L,
-                        SmsColumns.TYPE to SmsColumns.TYPE_INBOX,
-                        SmsColumns.READ to 0,
-                    ),
-                    mapOf(
-                        SmsColumns.ADDRESS to "+79990001122",
-                        SmsColumns.BODY to "Ответ",
-                        SmsColumns.DATE to 20L,
-                        SmsColumns.TYPE to SmsColumns.TYPE_SENT,
-                        SmsColumns.READ to 1,
-                    ),
-                )
+            provider.onQuery = { call ->
+                if (call.uri.toString() == "content://sms") {
+                    cursorOf(
+                        mapOf(
+                            SmsColumns.ADDRESS to "+79990001122",
+                            SmsColumns.BODY to "Привет",
+                            SmsColumns.DATE to 10L,
+                            SmsColumns.TYPE to SmsColumns.TYPE_INBOX,
+                            SmsColumns.READ to 0,
+                        ),
+                        mapOf(
+                            SmsColumns.ADDRESS to "+79990001122",
+                            SmsColumns.BODY to "Ответ",
+                            SmsColumns.DATE to 20L,
+                            SmsColumns.TYPE to SmsColumns.TYPE_SENT,
+                            SmsColumns.READ to 1,
+                        ),
+                    )
+                } else {
+                    null
+                }
             }
 
             val backup = source.loadBackupMessages()
@@ -80,5 +90,131 @@ class SmsSearchDataSourceTest {
             assertEquals(false, backup[0].read)
             assertEquals(true, backup[1].outgoing)
             assertEquals("Ответ", backup[1].body)
+        }
+
+    @Test
+    fun `search finds mms by subject merges text part and resolves sender`() {
+        provider.onQuery = { call ->
+            when {
+                call.uri.toString() == "content://sms" -> null
+                call.uri.toString() == "content://mms" && call.selection.orEmpty().contains("sub LIKE") ->
+                    cursorOf(
+                        mapOf(
+                            SmsColumns.ID to 5L,
+                            SmsColumns.THREAD_ID to 9L,
+                            SmsColumns.DATE to 100L,
+                            SmsColumns.MMS_MESSAGE_BOX to SmsColumns.MMS_BOX_INBOX,
+                            SmsColumns.READ to 0,
+                            SmsColumns.MMS_SUBJECT to "Встреча в 15:00",
+                        ),
+                    )
+                call.uri.toString() == "content://mms/part" ->
+                    cursorOf(mapOf("text" to "Возьми документы"))
+                call.uri.toString() == "content://mms/5/addr" ->
+                    cursorOf(
+                        mapOf("address" to "+79990001122", "type" to 137),
+                        mapOf("address" to "+79990003344", "type" to 151),
+                    )
+                else -> null
+            }
+        }
+
+        val hits = source.searchSms("встреча", limit = 10)
+
+        val hit = hits.single()
+        assertEquals("mms-5", hit.messageKey)
+        assertTrue(hit.isMms)
+        assertEquals(9L, hit.threadId)
+        assertEquals("+79990001122", hit.address)
+        assertEquals("Встреча в 15:00\nВозьми документы", hit.body)
+        assertEquals(100_000L, hit.timestampMillis)
+    }
+
+    @Test
+    fun `search finds mms by text part and respects the shared limit`() {
+        provider.onQuery = { call ->
+            when {
+                call.uri.toString() == "content://sms" ->
+                    cursorOf(
+                        mapOf(
+                            SmsColumns.ID to 1L,
+                            SmsColumns.THREAD_ID to 2L,
+                            SmsColumns.ADDRESS to "+79990001122",
+                            SmsColumns.BODY to "код 1234",
+                            SmsColumns.DATE to 50L,
+                            SmsColumns.TYPE to SmsColumns.TYPE_INBOX,
+                        ),
+                    )
+                call.uri.toString() == "content://mms" && call.selection.orEmpty().contains("sub LIKE") -> null
+                call.uri.toString() == "content://mms/part" && call.selection.orEmpty().contains("text LIKE") ->
+                    cursorOf(mapOf("mid" to 6L, "text" to "Тоже код 1234"))
+                call.uri.toString() == "content://mms" && call.selection == "_id = ?" ->
+                    cursorOf(
+                        mapOf(
+                            SmsColumns.ID to 6L,
+                            SmsColumns.THREAD_ID to 9L,
+                            SmsColumns.DATE to 200L,
+                            SmsColumns.MMS_MESSAGE_BOX to SmsColumns.MMS_BOX_SENT,
+                            SmsColumns.MMS_SUBJECT to "",
+                        ),
+                    )
+                call.uri.toString() == "content://mms/6/addr" ->
+                    cursorOf(mapOf("address" to "+79990003344", "type" to 151))
+                else -> null
+            }
+        }
+
+        val hitsLimited = source.searchSms("1234", limit = 1)
+        assertEquals(listOf("mms-6"), hitsLimited.map { it.messageKey })
+        assertEquals("+79990003344", hitsLimited.single().address)
+        assertEquals("Тоже код 1234", hitsLimited.single().body)
+
+        val hitsAll = source.searchSms("1234", limit = 10)
+        assertEquals(listOf("mms-6", "sms-1"), hitsAll.map { it.messageKey })
+    }
+
+    @Test
+    fun `backup includes mms subject and text parts with direction and read state`() =
+        runBlocking {
+            provider.onQuery = { call ->
+                when (call.uri.toString()) {
+                    "content://sms" ->
+                        cursorOf(
+                            mapOf(
+                                SmsColumns.ADDRESS to "+79990001122",
+                                SmsColumns.BODY to "SMS",
+                                SmsColumns.DATE to 1_000L,
+                                SmsColumns.TYPE to SmsColumns.TYPE_INBOX,
+                                SmsColumns.READ to 1,
+                            ),
+                        )
+                    "content://mms" ->
+                        cursorOf(
+                            mapOf(
+                                SmsColumns.ID to 4L,
+                                SmsColumns.DATE to 2L,
+                                SmsColumns.MMS_MESSAGE_BOX to SmsColumns.MMS_BOX_INBOX,
+                                SmsColumns.READ to 0,
+                                SmsColumns.MMS_SUBJECT to "Тема",
+                            ),
+                        )
+                    "content://mms/part" ->
+                        cursorOf(mapOf("text" to "Текст"))
+                    "content://mms/4/addr" ->
+                        cursorOf(mapOf("address" to "+79990005566", "type" to 137))
+                    else -> null
+                }
+            }
+
+            val backup = source.loadBackupMessages()
+
+            assertEquals(2, backup.size)
+            val mms = backup[1]
+            assertTrue(mms.isMms)
+            assertEquals("+79990005566", mms.address)
+            assertEquals("Тема\nТекст", mms.body)
+            assertEquals(2_000L, mms.timestampMillis)
+            assertEquals(false, mms.outgoing)
+            assertEquals(false, mms.read)
         }
 }

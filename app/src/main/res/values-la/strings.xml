@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Lego epistulae</string>
     <string name="chat_delete_many_title">Delere %1$d epistulae?</string>
     <string name="settings_export_title">Colloquia exportare</string>
-    <string name="settings_export_summary">Serva omnia SMS sicut JSON lima in hac fabrica</string>
+    <string name="settings_export_summary">Serva omnia SMS et MMS sicut JSON lima in hac fabrica</string>
     <string name="export_success">emitur</string>
     <string name="export_failed">Non export</string>
     <string name="settings_section_security">Securitas</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">ACUS oportet IV numeri</string>
     <string name="app_lock_enable">Turn in</string>
     <string name="app_lock_disable">Illuminationes</string>
+    <string name="app_lock_biometrics">Basem cum biometrics</string>
+    <string name="app_lock_use_pin">Usus PIN</string>
+    <string name="app_lock_change_pin">Mutatio PIN</string>
+    <string name="app_lock_current_hint">Current PIN</string>
+    <string name="settings_app_lock_biometrics">Biometrics</string>
+    <string name="settings_app_lock_biometrics_summary">Recludam cum fingerprints aut facies</string>
+    <string name="notification_hidden_title">Novus nuntius</string>
+    <string name="notification_hidden_text">Contentus absconditus</string>
+    <string name="settings_reminder_title">Illectum commonitorium</string>
+    <string name="settings_reminder_every">Every %1$d min</string>
+    <string name="settings_reminder_off">Off</string>
+    <string name="chat_retry_all_failed">Retry defecit nuntiis</string>
     <string name="settings_blocked_words">Clausus verba</string>
     <string name="settings_blocked_words_summary">Celare epistulas quae quaedam verba continent</string>
     <string name="blocked_words_title">Clausus verba</string>

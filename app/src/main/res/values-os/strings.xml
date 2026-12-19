@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Равзарут хъусынгæнинæгтæ</string>
     <string name="chat_delete_many_title">%1$d хъусынгæнинæгтæ фесафын?</string>
     <string name="settings_export_title">Ныхæстæ экспорт кæнын</string>
-    <string name="settings_export_summary">Æппæт SMS-тæ дæр хъахъхъæнут JSON-файлæй ацы кусæнгарзы</string>
+    <string name="settings_export_summary">Æппæт SMS æмæ MMS хъахъхъæнут JSON файлы хуызы ацы кусæнгарзы</string>
     <string name="export_success">Экспортгонд</string>
     <string name="export_failed">Нæ бантыст экспорт кæнын</string>
     <string name="settings_section_security">Æдасад</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN хъуамæ уа 4 нымæцы</string>
     <string name="app_lock_enable">Скусын кæнын</string>
     <string name="app_lock_disable">Ахуыссын</string>
+    <string name="app_lock_biometrics">Байгом кæнын биометрийы фæрцы</string>
+    <string name="app_lock_use_pin">Пайда кæн PIN-æй</string>
+    <string name="app_lock_change_pin">PIN-код ивын</string>
+    <string name="app_lock_current_hint">Ныртæккæйы PIN</string>
+    <string name="settings_app_lock_biometrics">Биометри</string>
+    <string name="settings_app_lock_biometrics_summary">Байгом кæн æнгуылдзы фæдæй кæнæ цæсгомæй</string>
+    <string name="notification_hidden_title">Ног хъусынгæнинаг</string>
+    <string name="notification_hidden_text">Æмбæхст æрмæг</string>
+    <string name="settings_reminder_title">Æнæкæсгæ зæрдылдарæн</string>
+    <string name="settings_reminder_every">Every %1$d min</string>
+    <string name="settings_reminder_off">Хуыссыд</string>
+    <string name="chat_retry_all_failed">Æнæнтыст хъусынгæнинæгтæ ногæй бафæлварут</string>
     <string name="settings_blocked_words">Æхгæд дзырдтæ</string>
     <string name="settings_blocked_words_summary">Бæрæг дзырдтæ кæм ис, ахæм хъусынгæнинæгтæ æмбæхсын</string>
     <string name="blocked_words_title">Æхгæд дзырдтæ</string>

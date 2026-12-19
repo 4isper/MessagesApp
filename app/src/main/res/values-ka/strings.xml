@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">აირჩიეთ შეტყობინებები</string>
     <string name="chat_delete_many_title">წაშალოთ %1$d შეტყობინება?</string>
     <string name="settings_export_title">საუბრების ექსპორტი</string>
-    <string name="settings_export_summary">შეინახეთ ყველა SMS JSON ფაილის სახით ამ მოწყობილობაზე</string>
+    <string name="settings_export_summary">შეინახეთ ყველა SMS და MMS JSON ფაილის სახით ამ მოწყობილობაზე</string>
     <string name="export_success">ექსპორტირებული</string>
     <string name="export_failed">ექსპორტი ვერ მოხერხდა</string>
     <string name="settings_section_security">უსაფრთხოება</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN უნდა იყოს 4 ციფრი</string>
     <string name="app_lock_enable">ჩართეთ</string>
     <string name="app_lock_disable">გამორთეთ</string>
+    <string name="app_lock_biometrics">განბლოკვა ბიომეტრიით</string>
+    <string name="app_lock_use_pin">გამოიყენეთ PIN</string>
+    <string name="app_lock_change_pin">PIN-ის შეცვლა</string>
+    <string name="app_lock_current_hint">მიმდინარე PIN</string>
+    <string name="settings_app_lock_biometrics">ბიომეტრია</string>
+    <string name="settings_app_lock_biometrics_summary">განბლოკვა თითის ანაბეჭდით ან სახით</string>
+    <string name="notification_hidden_title">ახალი შეტყობინება</string>
+    <string name="notification_hidden_text">კონტენტი დამალულია</string>
+    <string name="settings_reminder_title">წაუკითხავი შეხსენება</string>
+    <string name="settings_reminder_every">ყოველ %1$d წუთში</string>
+    <string name="settings_reminder_off">გამორთულია</string>
+    <string name="chat_retry_all_failed">ხელახლა სცადეთ წარუმატებელი შეტყობინებები</string>
     <string name="settings_blocked_words">დაბლოკილი სიტყვები</string>
     <string name="settings_blocked_words_summary">დამალეთ შეტყობინებები, რომლებიც შეიცავს გარკვეულ სიტყვებს</string>
     <string name="blocked_words_title">დაბლოკილი სიტყვები</string>

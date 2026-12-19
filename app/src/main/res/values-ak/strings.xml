@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Paw nkrasɛm ahorow</string>
     <string name="chat_delete_many_title">Popa %1$d nkrasɛm no?</string>
     <string name="settings_export_title">Nkɔmmɔbɔ ahorow a wɔde kɔ amannɔne</string>
-    <string name="settings_export_summary">Fa SMS nyinaa sie sɛ JSON fael wɔ saa afiri yi so</string>
+    <string name="settings_export_summary">Fa SMS ne MMS nyinaa sie sɛ JSON fael wɔ saa afiri yi so</string>
     <string name="export_success">Wɔde kɔ amannɔne</string>
     <string name="export_failed">Entumi mfa nkɔ amannɔne</string>
     <string name="settings_section_security">Bammɔ</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">Ɛsɛ sɛ PIN yɛ digit 4</string>
     <string name="app_lock_enable">Dane wo ho</string>
     <string name="app_lock_disable">Dum</string>
+    <string name="app_lock_biometrics">Fa biometrics bue ano</string>
+    <string name="app_lock_use_pin">Fa PIN di dwuma</string>
+    <string name="app_lock_change_pin">Sesa PIN no</string>
+    <string name="app_lock_current_hint">Mprempren PIN a ɛwɔ hɔ</string>
+    <string name="settings_app_lock_biometrics">Biometrics a wɔde yɛ nneɛma</string>
+    <string name="settings_app_lock_biometrics_summary">Fa nsateaa anaa anim bue</string>
+    <string name="notification_hidden_title">Nkrasɛm foforo</string>
+    <string name="notification_hidden_text">Nsɛm a ɛwɔ mu a wɔde asie</string>
+    <string name="settings_reminder_title">Nkaebɔ a wɔankenkan</string>
+    <string name="settings_reminder_every">%1$d biara min</string>
+    <string name="settings_reminder_off">Adum</string>
+    <string name="chat_retry_all_failed">San sɔ nkrasɛm a adi nkogu no hwɛ</string>
     <string name="settings_blocked_words">Nsɛmfua a wɔasiw ano</string>
     <string name="settings_blocked_words_summary">Fa nkrasɛm a nsɛmfua bi wom sie</string>
     <string name="blocked_words_title">Nsɛmfua a wɔasiw ano</string>

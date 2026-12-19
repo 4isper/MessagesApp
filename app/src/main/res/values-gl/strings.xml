@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Selecciona mensaxes</string>
     <string name="chat_delete_many_title">Queres eliminar %1$d mensaxes?</string>
     <string name="settings_export_title">Exportar conversas</string>
-    <string name="settings_export_summary">Garda todas as SMS como ficheiro JSON neste dispositivo</string>
+    <string name="settings_export_summary">Garda todas as SMS e MMS como ficheiro JSON neste dispositivo</string>
     <string name="export_success">Exportouse</string>
     <string name="export_failed">Non se puido exportar</string>
     <string name="settings_section_security">Seguridade</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">O PIN debe ser de 4 díxitos</string>
     <string name="app_lock_enable">Acende</string>
     <string name="app_lock_disable">Apague</string>
+    <string name="app_lock_biometrics">Desbloquear con datos biométricos</string>
+    <string name="app_lock_use_pin">Usa o PIN</string>
+    <string name="app_lock_change_pin">Cambiar o PIN</string>
+    <string name="app_lock_current_hint">PIN actual</string>
+    <string name="settings_app_lock_biometrics">Biometría</string>
+    <string name="settings_app_lock_biometrics_summary">Desbloquear con pegada dixital ou cara</string>
+    <string name="notification_hidden_title">Nova mensaxe</string>
+    <string name="notification_hidden_text">Contido oculto</string>
+    <string name="settings_reminder_title">Recordatorio non lido</string>
+    <string name="settings_reminder_every">Cada %1$d min</string>
+    <string name="settings_reminder_off">Desactivado</string>
+    <string name="chat_retry_all_failed">Tentar de novo as mensaxes erradas</string>
     <string name="settings_blocked_words">Palabras bloqueadas</string>
     <string name="settings_blocked_words_summary">Ocultar mensaxes que conteñan determinadas palabras</string>
     <string name="blocked_words_title">Palabras bloqueadas</string>

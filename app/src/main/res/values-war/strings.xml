@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Pilia an mga mensahe .</string>
     <string name="chat_delete_many_title">Paraa an %1$d nga mga mensahe?</string>
     <string name="settings_export_title">I-export an mga iristorya</string>
-    <string name="settings_export_summary">Tipigi an ngatanan nga SMS sugad nga JSON nga file hini nga aparato .</string>
+    <string name="settings_export_summary">Tipigi an ngatanan nga SMS ngan MMS sugad nga JSON nga file hini nga aparato .</string>
     <string name="export_success">Gin-eksport</string>
     <string name="export_failed">Waray makag-eksport</string>
     <string name="settings_section_security">Seguridad</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">Kinahanglan 4 ka numero an PIN .</string>
     <string name="app_lock_enable">Paandara</string>
     <string name="app_lock_disable">Parongon</string>
+    <string name="app_lock_biometrics">Abrihi gamit an biometrik</string>
+    <string name="app_lock_use_pin">Gamita an PIN</string>
+    <string name="app_lock_change_pin">Bag-oha an PIN</string>
+    <string name="app_lock_current_hint">Yana nga PIN</string>
+    <string name="settings_app_lock_biometrics">Biometrik</string>
+    <string name="settings_app_lock_biometrics_summary">Abrihi gamit an marka han tudlo o nawong .</string>
+    <string name="notification_hidden_title">Bag-o nga mensahe</string>
+    <string name="notification_hidden_text">Natago an sulod</string>
+    <string name="settings_reminder_title">Waray pa mabasa nga pahinumdom</string>
+    <string name="settings_reminder_every">Every %1$d min</string>
+    <string name="settings_reminder_off">Ginpagawas</string>
+    <string name="chat_retry_all_failed">Sarihi utro an mga pakyas nga mensahe .</string>
     <string name="settings_blocked_words">Mga pulong nga ginbara .</string>
     <string name="settings_blocked_words_summary">Itago an mga mensahe nga may-ada pipira nga mga pulong .</string>
     <string name="blocked_words_title">Mga pulong nga ginbara .</string>

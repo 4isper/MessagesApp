@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Pilien dagiti mensahe</string>
     <string name="chat_delete_many_title">Buraken dagiti mensahe ti %1$d?</string>
     <string name="settings_export_title">I-export dagiti saritaan</string>
-    <string name="settings_export_summary">Idulin amin nga SMS kas JSON file iti daytoy nga alikamen</string>
+    <string name="settings_export_summary">Idulin amin nga SMS ken MMS kas JSON file iti daytoy nga alikamen</string>
     <string name="export_success">Nailako iti sabali a pagilian</string>
     <string name="export_failed">Saan a mabalin ti ag-export</string>
     <string name="settings_section_security">Seguridad</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">Masapul nga 4 a digit ti PIN</string>
     <string name="app_lock_enable">I-on ti</string>
     <string name="app_lock_disable">Iddepen</string>
+    <string name="app_lock_biometrics">Ilukat ti kandado babaen ti biometrics</string>
+    <string name="app_lock_use_pin">Usaren ti PIN</string>
+    <string name="app_lock_change_pin">Baliwan ti PIN</string>
+    <string name="app_lock_current_hint">Agdama a PIN</string>
+    <string name="settings_app_lock_biometrics">Biometriko ti</string>
+    <string name="settings_app_lock_biometrics_summary">Ilukat babaen ti fingerprint wenno rupa</string>
+    <string name="notification_hidden_title">Baro a mensahe</string>
+    <string name="notification_hidden_text">Linaon ti nailemmeng</string>
+    <string name="settings_reminder_title">Di nabasa a palagip</string>
+    <string name="settings_reminder_every">Tunggal %1$d min</string>
+    <string name="settings_reminder_off">Naisina</string>
+    <string name="chat_retry_all_failed">Padasen manen dagiti napaay a mensahe</string>
     <string name="settings_blocked_words">Nabara a sasao</string>
     <string name="settings_blocked_words_summary">Ilemmeng dagiti mensahe nga addaan iti sumagmamano a sasao</string>
     <string name="blocked_words_title">Nabara a sasao</string>

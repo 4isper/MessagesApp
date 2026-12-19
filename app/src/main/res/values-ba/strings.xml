@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Хәбәрҙәрҙе һайлау</string>
     <string name="chat_delete_many_title">%1$d хәбәрҙәрҙе юйырғамы?</string>
     <string name="settings_export_title">Һөйләшеүҙәрҙе экспортлау</string>
-    <string name="settings_export_summary">Был ҡоролмала бөтә СМС-тарҙы JSON файлы итеп һаҡлағыҙ</string>
+    <string name="settings_export_summary">Был ҡоролмала бөтә СМС һәм ММС-тарҙы JSON файлы итеп һаҡлағыҙ</string>
     <string name="export_success">Экспортҡа сығарылған</string>
     <string name="export_failed">Экспортлай алманы</string>
     <string name="settings_section_security">Хәүефһеҙлек</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN-код 4 һанлы булырға тейеш</string>
     <string name="app_lock_enable">Ҡабыҙырға</string>
     <string name="app_lock_disable">Һүндерергә</string>
+    <string name="app_lock_biometrics">Биометрия менән блокировканы асыу</string>
+    <string name="app_lock_use_pin">PIN-кодты ҡулланығыҙ</string>
+    <string name="app_lock_change_pin">PIN-кодты үҙгәртергә</string>
+    <string name="app_lock_current_hint">Ағымдағы PIN-код</string>
+    <string name="settings_app_lock_biometrics">Биометрия</string>
+    <string name="settings_app_lock_biometrics_summary">Бармаҡ эҙе йәки йөҙө менән блокировканы асыу</string>
+    <string name="notification_hidden_title">Яңы хәбәр</string>
+    <string name="notification_hidden_text">Йөкмәтке йәшерелгән</string>
+    <string name="settings_reminder_title">Уҡылмаған иҫкәртмә</string>
+    <string name="settings_reminder_every">Һәр %1$d мин</string>
+    <string name="settings_reminder_off">Һүндерелгән</string>
+    <string name="chat_retry_all_failed">Уңышһыҙ хәбәрҙәрҙе яңынан һынап ҡарағыҙ</string>
     <string name="settings_blocked_words">Блокланған һүҙҙәр .</string>
     <string name="settings_blocked_words_summary">Билдәле һүҙҙәр булған хәбәрҙәрҙе йәшереү .</string>
     <string name="blocked_words_title">Блокланған һүҙҙәр .</string>

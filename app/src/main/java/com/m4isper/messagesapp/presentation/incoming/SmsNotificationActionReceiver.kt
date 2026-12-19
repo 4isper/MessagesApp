@@ -134,6 +134,7 @@ class SmsNotificationActionReceiver : BroadcastReceiver() {
                 }
         if (history.isNotEmpty()) {
             val muted = graph.observeConversationFlags().first().isMuted(threadId)
+            val settings = graph.observeSettings().first()
             IncomingSmsNotifier.notifyIncoming(
                 context = application,
                 threadId = threadId,
@@ -142,6 +143,8 @@ class SmsNotificationActionReceiver : BroadcastReceiver() {
                 title = participant.label,
                 history = history,
                 muted = muted,
+                hideContent = graph.observeSecurity().first().secureWindow,
+                reminderDelayMillis = settings.unreadReminderMinutes.toLong() * MILLIS_PER_MINUTE,
             )
         }
     }
@@ -153,5 +156,6 @@ class SmsNotificationActionReceiver : BroadcastReceiver() {
         const val EXTRA_MESSAGE_ID = "com.m4isper.messagesapp.extra.MESSAGE_ID"
         private const val TAG = "SmsNotificationAction"
         private const val QUICK_REPLY_DISMISS_DELAY_MS = 1500L
+        private const val MILLIS_PER_MINUTE = 60_000L
     }
 }

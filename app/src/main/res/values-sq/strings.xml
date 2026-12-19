@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Zgjidhni mesazhet</string>
     <string name="chat_delete_many_title">Të fshihen %1$d mesazhe?</string>
     <string name="settings_export_title">Eksporto biseda</string>
-    <string name="settings_export_summary">Ruani të gjitha SMS-të si skedar JSON në këtë pajisje</string>
+    <string name="settings_export_summary">Ruani të gjitha SMS dhe MMS si skedar JSON në këtë pajisje</string>
     <string name="export_success">Eksportohet</string>
     <string name="export_failed">Nuk mund të eksportohej</string>
     <string name="settings_section_security">Siguria</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">Kodi PIN duhet të jetë 4 shifror</string>
     <string name="app_lock_enable">Ndize</string>
     <string name="app_lock_disable">Fike</string>
+    <string name="app_lock_biometrics">Zhbllokoni me biometrikë</string>
+    <string name="app_lock_use_pin">Përdorni PIN</string>
+    <string name="app_lock_change_pin">Ndrysho PIN-in</string>
+    <string name="app_lock_current_hint">PIN-i aktual</string>
+    <string name="settings_app_lock_biometrics">Biometrike</string>
+    <string name="settings_app_lock_biometrics_summary">Zhbllokoni me gjurmë gishtash ose fytyrë</string>
+    <string name="notification_hidden_title">Mesazh i ri</string>
+    <string name="notification_hidden_text">Përmbajtja e fshehur</string>
+    <string name="settings_reminder_title">Përkujtues i palexuar</string>
+    <string name="settings_reminder_every">Çdo %1$d min</string>
+    <string name="settings_reminder_off">Joaktiv</string>
+    <string name="chat_retry_all_failed">Provo sërish mesazhet e dështuara</string>
     <string name="settings_blocked_words">Fjalët e bllokuara</string>
     <string name="settings_blocked_words_summary">Fshih mesazhet që përmbajnë fjalë të caktuara</string>
     <string name="blocked_words_title">Fjalët e bllokuara</string>

@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">پيغام چونڊيو</string>
     <string name="chat_delete_many_title">%1$d نياپا حذف ڪريو؟</string>
     <string name="settings_export_title">گفتگو برآمد ڪريو</string>
-    <string name="settings_export_summary">سڀني ايس ايم ايس کي هن ڊوائيس تي JSON فائل طور محفوظ ڪريو</string>
+    <string name="settings_export_summary">سڀني ايس ايم ايس ۽ ايم ايم ايس کي هن ڊوائيس تي JSON فائل طور محفوظ ڪريو</string>
     <string name="export_success">برآمد ٿيل</string>
     <string name="export_failed">برآمد نه ٿي سگهيو</string>
     <string name="settings_section_security">سيڪيورٽي</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN 4 انگن جو هجڻ گهرجي</string>
     <string name="app_lock_enable">هلايو</string>
     <string name="app_lock_disable">بند ڪريو</string>
+    <string name="app_lock_biometrics">بايوميٽرڪس سان کوليو</string>
+    <string name="app_lock_use_pin">استعمال ڪريو PIN</string>
+    <string name="app_lock_change_pin">PIN تبديل ڪريو</string>
+    <string name="app_lock_current_hint">موجوده پن</string>
+    <string name="settings_app_lock_biometrics">بايوميٽرڪس</string>
+    <string name="settings_app_lock_biometrics_summary">فنگر پرنٽ يا منهن سان کوليو</string>
+    <string name="notification_hidden_title">نئون پيغام</string>
+    <string name="notification_hidden_text">مواد لڪايو ويو</string>
+    <string name="settings_reminder_title">اڻ پڙهيل ياد ڏياريندڙ</string>
+    <string name="settings_reminder_every">هر %1$d منٽ</string>
+    <string name="settings_reminder_off">بند</string>
+    <string name="chat_retry_all_failed">ناڪام پيغامن جي ٻيهر ڪوشش ڪريو</string>
     <string name="settings_blocked_words">بند ٿيل لفظ</string>
     <string name="settings_blocked_words_summary">لڪايو پيغام جيڪي ڪجهه خاص لفظن تي مشتمل آهن</string>
     <string name="blocked_words_title">بند ٿيل لفظ</string>

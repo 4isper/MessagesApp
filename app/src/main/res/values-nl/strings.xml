@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Selecteer berichten</string>
     <string name="chat_delete_many_title">%1$d berichten verwijderen?</string>
     <string name="settings_export_title">Gesprekken exporteren</string>
-    <string name="settings_export_summary">Sla alle sms-berichten op als JSON-bestand op dit apparaat</string>
+    <string name="settings_export_summary">Bewaar alle sms- en mms-berichten als JSON-bestand op dit apparaat</string>
     <string name="export_success">Geëxporteerd</string>
     <string name="export_failed">Kan niet exporteren</string>
     <string name="settings_section_security">Beveiliging</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">De pincode moet uit 4 cijfers bestaan</string>
     <string name="app_lock_enable">Schakel in</string>
     <string name="app_lock_disable">Schakel uit</string>
+    <string name="app_lock_biometrics">Ontgrendel met biometrie</string>
+    <string name="app_lock_use_pin">Gebruik pincode</string>
+    <string name="app_lock_change_pin">Wijzig pincode</string>
+    <string name="app_lock_current_hint">Huidige pincode</string>
+    <string name="settings_app_lock_biometrics">Biometrie</string>
+    <string name="settings_app_lock_biometrics_summary">Ontgrendel met vingerafdruk of gezicht</string>
+    <string name="notification_hidden_title">Nieuw bericht</string>
+    <string name="notification_hidden_text">Inhoud verborgen</string>
+    <string name="settings_reminder_title">Ongelezen herinnering</string>
+    <string name="settings_reminder_every">Elke %1$d min</string>
+    <string name="settings_reminder_off">Uit</string>
+    <string name="chat_retry_all_failed">Probeer mislukte berichten opnieuw</string>
     <string name="settings_blocked_words">Geblokkeerde woorden</string>
     <string name="settings_blocked_words_summary">Verberg berichten die bepaalde woorden bevatten</string>
     <string name="blocked_words_title">Geblokkeerde woorden</string>

@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">ເລືອກຂໍ້ຄວາມ</string>
     <string name="chat_delete_many_title">ລຶບ %1$d ຂໍ້ຄວາມບໍ?</string>
     <string name="settings_export_title">ສົ່ງອອກການສົນທະນາ</string>
-    <string name="settings_export_summary">ບັນທຶກ SMS ທັງໝົດເປັນໄຟລ໌ JSON ໃນອຸປະກອນນີ້</string>
+    <string name="settings_export_summary">ບັນທຶກ SMS ແລະ MMS ທັງໝົດເປັນໄຟລ໌ JSON ໃນອຸປະກອນນີ້</string>
     <string name="export_success">ສົ່ງອອກ</string>
     <string name="export_failed">ບໍ່ສາມາດສົ່ງອອກໄດ້</string>
     <string name="settings_section_security">ຄວາມປອດໄພ</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN ຕ້ອງມີ 4 ຕົວເລກ</string>
     <string name="app_lock_enable">ເປີດ</string>
     <string name="app_lock_disable">ປິດ</string>
+    <string name="app_lock_biometrics">ປົດລັອກດ້ວຍ biometrics</string>
+    <string name="app_lock_use_pin">ໃຊ້ PIN</string>
+    <string name="app_lock_change_pin">ປ່ຽນ PIN</string>
+    <string name="app_lock_current_hint">PIN ປັດຈຸບັນ</string>
+    <string name="settings_app_lock_biometrics">ຊີວະມິຕິ</string>
+    <string name="settings_app_lock_biometrics_summary">ປົດລັອກດ້ວຍລາຍນິ້ວມື ຫຼື ໃບໜ້າ</string>
+    <string name="notification_hidden_title">ຂໍ້ຄວາມໃໝ່</string>
+    <string name="notification_hidden_text">ເນື້ອຫາຖືກເຊື່ອງໄວ້</string>
+    <string name="settings_reminder_title">ການແຈ້ງເຕືອນທີ່ຍັງບໍ່ໄດ້ອ່ານ</string>
+    <string name="settings_reminder_every">ທຸກໆ %1$d ນທ</string>
+    <string name="settings_reminder_off">ປິດ</string>
+    <string name="chat_retry_all_failed">ລອງຂໍ້ຄວາມທີ່ລົ້ມເຫລວອີກຄັ້ງ</string>
     <string name="settings_blocked_words">ຄຳສັບທີ່ຖືກບລັອກ</string>
     <string name="settings_blocked_words_summary">ເຊື່ອງຂໍ້ຄວາມທີ່ມີບາງຄໍາ</string>
     <string name="blocked_words_title">ຄຳສັບທີ່ຖືກບລັອກ</string>

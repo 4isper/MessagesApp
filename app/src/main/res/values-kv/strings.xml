@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Бӧрйы юӧръяс .</string>
     <string name="chat_delete_many_title">Удалитны %1$d юӧръяс?</string>
     <string name="settings_export_title">Экспортируйтны сёрни .</string>
-    <string name="settings_export_summary">Став СМС-сӧ видзӧй JSON-файлӧн тайӧ устройство вылын .</string>
+    <string name="settings_export_summary">Став СМС да ММС видзӧй JSON файлӧн тайӧ устройство вылын .</string>
     <string name="export_success">Экспортируйтӧм</string>
     <string name="export_failed">Эз вермы экспортируйтны .</string>
     <string name="settings_section_security">Лёк суӧмысь видзӧм</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN-код колӧ лоны 4 цифраӧн .</string>
     <string name="app_lock_enable">Включитны</string>
     <string name="app_lock_disable">Кусӧдны .</string>
+    <string name="app_lock_biometrics">Разблокируйтны биометрияӧн .</string>
+    <string name="app_lock_use_pin">PIN-кодӧн вӧдитчӧм .</string>
+    <string name="app_lock_change_pin">Вежны PIN-код</string>
+    <string name="app_lock_current_hint">Ӧнія PIN-код</string>
+    <string name="settings_app_lock_biometrics">Биометрия</string>
+    <string name="settings_app_lock_biometrics_summary">Разблокируйтны пальчик мачӧн либӧ лицоӧн .</string>
+    <string name="notification_hidden_title">Выль юӧр .</string>
+    <string name="notification_hidden_text">Содержаниеыс дзебсьӧма .</string>
+    <string name="settings_reminder_title">Лыддьытӧм казьтылӧм .</string>
+    <string name="settings_reminder_every">Every %1$d min</string>
+    <string name="settings_reminder_off">Кусӧдӧм</string>
+    <string name="chat_retry_all_failed">Перепробуйте неудачные сообщения .</string>
     <string name="settings_blocked_words">Блокируйтӧм кывъяс .</string>
     <string name="settings_blocked_words_summary">Пыртны юӧръяс, кӧні эмӧсь кутшӧмкӧ кывъяс .</string>
     <string name="blocked_words_title">Блокируйтӧм кывъяс .</string>

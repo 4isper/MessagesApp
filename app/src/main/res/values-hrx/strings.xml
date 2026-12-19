@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Ti notisye raus suuche .</string>
     <string name="chat_delete_many_title">Lëst %1$d ti notisye?</string>
     <string name="settings_export_title">Exportiire kexpreeche</string>
-    <string name="settings_export_summary">Tuu ale SMS wii een JSON-file uf tiise apteelung xraype .</string>
+    <string name="settings_export_summary">Tuu ale SMS un MMS wii een JSON-file uf tiise apteelung xraype .</string>
     <string name="export_success">Exportiert</string>
     <string name="export_failed">Konnt net exportiire</string>
     <string name="settings_section_security">Sicherheet</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN mus 4 tsifre sin</string>
     <string name="app_lock_enable">Tuu aan</string>
     <string name="app_lock_disable">Aus mache</string>
+    <string name="app_lock_biometrics">Entfërnt mit biometrie</string>
+    <string name="app_lock_use_pin">PIN penutse</string>
+    <string name="app_lock_change_pin">PIN ënere</string>
+    <string name="app_lock_current_hint">Aktueel PIN</string>
+    <string name="settings_app_lock_biometrics">Biometrie</string>
+    <string name="settings_app_lock_biometrics_summary">Entfërnt mit fingerprint orer kesicht</string>
+    <string name="notification_hidden_title">Neue notisye</string>
+    <string name="notification_hidden_text">Inhalt ferxtekelt</string>
+    <string name="settings_reminder_title">Unkeleest erinere</string>
+    <string name="settings_reminder_every">Yeete %1$d min</string>
+    <string name="settings_reminder_off">Aus</string>
+    <string name="chat_retry_all_failed">Probeer noch mool ti ferloerne notisye</string>
     <string name="settings_blocked_words">Blokeerte wërter</string>
     <string name="settings_blocked_words_summary">Tuu ti notisye woo ëtliche wërter enthaale, ferxtekele .</string>
     <string name="blocked_words_title">Blokeerte wërter</string>

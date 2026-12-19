@@ -12,4 +12,7 @@ interface SecurityStore {
     )
 
     suspend fun setSecureWindow(enabled: Boolean)
+
+    /** Биометрия только снимает блокировку UI: PIN-хэш остаётся корнем доверия. */
+    suspend fun setBiometrics(enabled: Boolean)
 }

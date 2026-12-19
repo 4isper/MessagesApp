@@ -23,6 +23,7 @@ class SharedPrefsSecurityStore(
                 appLockEnabled = prefs.getBoolean(KEY_LOCK_ENABLED, false),
                 pinHash = prefs.getString(KEY_PIN_HASH, "").orEmpty(),
                 secureWindow = prefs.getBoolean(KEY_SECURE_WINDOW, false),
+                appLockBiometrics = prefs.getBoolean(KEY_BIOMETRICS, false),
             ),
         )
 
@@ -36,8 +37,14 @@ class SharedPrefsSecurityStore(
             .edit()
             .putBoolean(KEY_LOCK_ENABLED, enabled)
             .putString(KEY_PIN_HASH, pinHash)
+            .putBoolean(KEY_BIOMETRICS, if (enabled) state.value.appLockBiometrics else false)
             .apply()
-        state.value = state.value.copy(appLockEnabled = enabled, pinHash = pinHash)
+        state.value =
+            state.value.copy(
+                appLockEnabled = enabled,
+                pinHash = pinHash,
+                appLockBiometrics = if (enabled) state.value.appLockBiometrics else false,
+            )
     }
 
     override suspend fun setSecureWindow(enabled: Boolean) {
@@ -45,10 +52,17 @@ class SharedPrefsSecurityStore(
         state.value = state.value.copy(secureWindow = enabled)
     }
 
+    override suspend fun setBiometrics(enabled: Boolean) {
+        val allowed = enabled && state.value.appLockEnabled
+        prefs.edit().putBoolean(KEY_BIOMETRICS, allowed).apply()
+        state.value = state.value.copy(appLockBiometrics = allowed)
+    }
+
     private companion object {
         const val PREFS_NAME = "security"
         const val KEY_LOCK_ENABLED = "app_lock_enabled"
         const val KEY_PIN_HASH = "app_lock_pin_hash"
         const val KEY_SECURE_WINDOW = "secure_window"
+        const val KEY_BIOMETRICS = "app_lock_biometrics"
     }
 }

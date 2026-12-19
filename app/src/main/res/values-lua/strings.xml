@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Sungula mesaje</string>
     <string name="chat_delete_many_title">Kujimija mesaje %1$d anyi?</string>
     <string name="settings_export_title">Kutuma miyuki</string>
-    <string name="settings_export_summary">Lama SMS yonso bu mukanda wa JSON pa tshiamu etshi</string>
+    <string name="settings_export_summary">Lama SMS ne MMS yonso bu mukanda wa JSON pa tshiamu etshi</string>
     <string name="export_success">Kupatula</string>
     <string name="export_failed">Kakuvua mushindu wa kutuma to</string>
     <string name="settings_section_security">Bukubi</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN udi ne tshia kuikala ne nomba 4</string>
     <string name="app_lock_enable">Temesha</string>
     <string name="app_lock_disable">Jima</string>
+    <string name="app_lock_biometrics">Kukangula ne biometre</string>
+    <string name="app_lock_use_pin">Ingidija PIN</string>
+    <string name="app_lock_change_pin">Shintulula PIN</string>
+    <string name="app_lock_current_hint">PIN wa mpindieu</string>
+    <string name="settings_app_lock_biometrics">Biometrie</string>
+    <string name="settings_app_lock_biometrics_summary">Kangula ne tshimanyishilu tshia munu anyi mpala</string>
+    <string name="notification_hidden_title">Mukenji mupiamupia</string>
+    <string name="notification_hidden_text">Bintu bisokoka</string>
+    <string name="settings_reminder_title">Tshivulukilu tshidi katshiyi tshibala</string>
+    <string name="settings_reminder_every">%1$d min yonso</string>
+    <string name="settings_reminder_off">Kujima</string>
+    <string name="chat_retry_all_failed">Teta kabidi mesaje adi kaayi menzeke</string>
     <string name="settings_blocked_words">Miaku mikanga</string>
     <string name="settings_blocked_words_summary">Sokoka mesaje adi ne miaku kampanda</string>
     <string name="blocked_words_title">Miaku mikanga</string>

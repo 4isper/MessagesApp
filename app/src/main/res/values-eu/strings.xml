@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Hautatu mezuak</string>
     <string name="chat_delete_many_title">%1$d mezu ezabatu nahi dituzu?</string>
     <string name="settings_export_title">Esportatu elkarrizketak</string>
-    <string name="settings_export_summary">Gorde SMS guztiak JSON fitxategi gisa gailu honetan</string>
+    <string name="settings_export_summary">Gorde SMS eta MMS guztiak JSON fitxategi gisa gailu honetan</string>
     <string name="export_success">Esportatua</string>
     <string name="export_failed">Ezin izan da esportatu</string>
     <string name="settings_section_security">Segurtasuna</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PINak 4 digitu izan behar ditu</string>
     <string name="app_lock_enable">Piztu</string>
     <string name="app_lock_disable">Itzali</string>
+    <string name="app_lock_biometrics">Desblokeatu biometrikoarekin</string>
+    <string name="app_lock_use_pin">Erabili PINa</string>
+    <string name="app_lock_change_pin">Aldatu PINa</string>
+    <string name="app_lock_current_hint">Uneko PINa</string>
+    <string name="settings_app_lock_biometrics">Biometria</string>
+    <string name="settings_app_lock_biometrics_summary">Desblokeatu hatz-markarekin edo aurpegiarekin</string>
+    <string name="notification_hidden_title">Mezu berria</string>
+    <string name="notification_hidden_text">Edukia ezkutatuta</string>
+    <string name="settings_reminder_title">Irakurri gabeko abisua</string>
+    <string name="settings_reminder_every">%1$d min behin</string>
+    <string name="settings_reminder_off">Desaktibatuta</string>
+    <string name="chat_retry_all_failed">Saiatu berriro huts egindako mezuak</string>
     <string name="settings_blocked_words">Blokeatutako hitzak</string>
     <string name="settings_blocked_words_summary">Ezkutatu hitz batzuk dituzten mezuak</string>
     <string name="blocked_words_title">Blokeatutako hitzak</string>

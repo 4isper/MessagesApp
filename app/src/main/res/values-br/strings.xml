@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Dibab kemennadennoù</string>
     <string name="chat_delete_many_title">Dilemel %1$d kemennadenn ?</string>
     <string name="settings_export_title">Ezporzhiañ ar c\'haozeadennoù</string>
-    <string name="settings_export_summary">Enrollañ an holl SMSoù evel ur restr JSON war an dafariad-mañ</string>
+    <string name="settings_export_summary">Enrollañ an holl SMSoù ha MMSoù evel ur restr JSON war an dafariad-mañ</string>
     <string name="export_success">Ezporzhiet</string>
     <string name="export_failed">N\'haller ket ezporzhiañ</string>
     <string name="settings_section_security">Surentez</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">Ret eo d\'ar PIN bezañ 4 sifr</string>
     <string name="app_lock_enable">Lakaat war-sav</string>
     <string name="app_lock_disable">Lazhañ</string>
+    <string name="app_lock_biometrics">Dibrennañ gant ar biometriezh</string>
+    <string name="app_lock_use_pin">Implijout ar PIN</string>
+    <string name="app_lock_change_pin">Cheñch PIN</string>
+    <string name="app_lock_current_hint">PIN bremanel</string>
+    <string name="settings_app_lock_biometrics">Biometriezh</string>
+    <string name="settings_app_lock_biometrics_summary">Dibrennañ gant roudoù biz pe dremm</string>
+    <string name="notification_hidden_title">Kemennadenn nevez</string>
+    <string name="notification_hidden_text">Danvez kuzhet</string>
+    <string name="settings_reminder_title">Kemennadenn dilennet</string>
+    <string name="settings_reminder_every">Bep %1$d munutenn</string>
+    <string name="settings_reminder_off">Lazhet</string>
+    <string name="chat_retry_all_failed">Klaskit en-dro ar c\'hemennadennoù c\'hwitet</string>
     <string name="settings_blocked_words">Gerioù stanket</string>
     <string name="settings_blocked_words_summary">Kuzhat ar c\'hemennadennoù enno gerioù resis</string>
     <string name="blocked_words_title">Gerioù stanket</string>

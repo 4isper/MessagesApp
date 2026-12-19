@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">འཕྲིན་དོན་ཚུ་སེལ་འཐུ་འབད།</string>
     <string name="chat_delete_many_title">%1$d འཕྲིན་དོན་ཚུ་བཏོན་གཏང་ནི་ཨིན་ན?</string>
     <string name="settings_export_title">ཕྱིར་འདྲེན་ཁ་སླབ་ཚུ།</string>
-    <string name="settings_export_summary">ཐབས་འཕྲུལ་འདི་གུ་ ཨེསི་ཨེམ་ཨེསི་ཚུ་ཆ་མཉམ་ JSON ཡིག་སྣོད་སྦེ་སྲུངས།</string>
+    <string name="settings_export_summary">ཐབས་འཕྲུལ་འདི་གུ་ ཨེསི་ཨེམ་ཨེསི་དང་ ཨེམ་ཨེམ་ཨེསི་ཆ་མཉམ་ JSON ཡིག་སྣོད་སྦེ་སྲུངས།</string>
     <string name="export_success">ཕྱིར་འདྲེན་འབད་ཡོདཔ།</string>
     <string name="export_failed">ཕྱིར་འདྲེན་འབད་མ་ཚུགས།</string>
     <string name="settings_section_security">ཉེན་སྲུང</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN འདི་ ཨང་གྲངས་ ༤ འོང་དགོ།</string>
     <string name="app_lock_enable">ཁ་ཕྱེ།</string>
     <string name="app_lock_disable">ཁ་བསྡམས།</string>
+    <string name="app_lock_biometrics">སྐྱེ་ལྡན་ཚད་འཇལ་གྱི་ཐོག་ལས་ལྡེ་མིག་ཕྱེ།</string>
+    <string name="app_lock_use_pin">PIN ལག་ལེན་འཐབ།</string>
+    <string name="app_lock_change_pin">PIN བསྒྱུར་བཅོས་འབད།</string>
+    <string name="app_lock_current_hint">ད་ལྟོའི་ PIN ལུ།</string>
+    <string name="settings_app_lock_biometrics">སྐྱེ་ལྡན་ཚད་འཇལ་རིག་པ།</string>
+    <string name="settings_app_lock_biometrics_summary">མཛུབ་རྗེས་སམ་གདོང་གིས་ལྡེ་མིག་ཕྱེ།</string>
+    <string name="notification_hidden_title">འཕྲིན་དོན་གསརཔ།</string>
+    <string name="notification_hidden_text">ནང་དོན་སྦས་ཡོད།</string>
+    <string name="settings_reminder_title">མ་ལྷག་པའི་དྲན་སྐུལ།</string>
+    <string name="settings_reminder_every">སྐར་མ་ %1$d རེ་རེ།</string>
+    <string name="settings_reminder_off">ཡལ་བ</string>
+    <string name="chat_retry_all_failed">འཐུས་ཤོར་བྱུང་ཡོད་པའི་འཕྲིན་དོན་ཚུ་ ལོག་འབད་རྩོལ་བསྐྱེད།</string>
     <string name="settings_blocked_words">བཀག་ཡོད་པའི་ཚིག།</string>
     <string name="settings_blocked_words_summary">མིང་ཚིག་ངེས་ཏིག་ཡོད་མི་འཕྲིན་དོན་ཚུ་སྦ་བཞག།</string>
     <string name="blocked_words_title">བཀག་ཡོད་པའི་ཚིག།</string>

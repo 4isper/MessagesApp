@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Cikanw sugandi</string>
     <string name="chat_delete_many_title">%1$d ka cikanw jɔsi wa?</string>
     <string name="settings_export_title">Barow bɔ kɛnɛma</string>
-    <string name="settings_export_summary">SMS bɛɛ mara i n’a fɔ JSON file minan nin kan .</string>
+    <string name="settings_export_summary">SMS ni MMS bɛɛ mara i n’a fɔ JSON file min be sɔrɔ o minan kɔnɔ .</string>
     <string name="export_success">Labɔli</string>
     <string name="export_failed">A ma se ka bɔ kɛnɛma</string>
     <string name="settings_section_security">Lakana</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN ka kan ka kɛ jatiden 4 ye</string>
     <string name="app_lock_enable">A yɛlɛ</string>
     <string name="app_lock_disable">Faga</string>
+    <string name="app_lock_biometrics">Dayɛlɛ ni biyɔmetriki ye</string>
+    <string name="app_lock_use_pin">Baara kɛ ni PIN ye</string>
+    <string name="app_lock_change_pin">PIN yɛlɛma</string>
+    <string name="app_lock_current_hint">PIN min be yen sisan</string>
+    <string name="settings_app_lock_biometrics">Biyometriki</string>
+    <string name="settings_app_lock_biometrics_summary">A dayɛlɛ ni bolokunnaden wala ɲɛda ye</string>
+    <string name="notification_hidden_title">Cikan kura</string>
+    <string name="notification_hidden_text">Kɔnɔnakow dogonin lo</string>
+    <string name="settings_reminder_title">Hakilijigi min ma kalan</string>
+    <string name="settings_reminder_every">%1$d miniti kelen kelen bɛɛ</string>
+    <string name="settings_reminder_off">Te yen</string>
+    <string name="chat_retry_all_failed">Aw ye cikanw lajɛ tugun minw dɛsɛra</string>
     <string name="settings_blocked_words">Kumaden minw balila</string>
     <string name="settings_blocked_words_summary">Kumaden dɔw be cikan minw kɔnɔ, u dogo .</string>
     <string name="blocked_words_title">Kumaden minw balila</string>

@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">حدد الرسائل</string>
     <string name="chat_delete_many_title">هل تريد حذف %1$d من الرسائل؟</string>
     <string name="settings_export_title">تصدير المحادثات</string>
-    <string name="settings_export_summary">احفظ جميع الرسائل القصيرة كملف JSON على هذا الجهاز</string>
+    <string name="settings_export_summary">احفظ جميع رسائل SMS وMMS كملف JSON على هذا الجهاز</string>
     <string name="export_success">تصدير</string>
     <string name="export_failed">لا يمكن التصدير</string>
     <string name="settings_section_security">حماية</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">يجب أن يتكون رقم التعريف الشخصي من 4 أرقام</string>
     <string name="app_lock_enable">تشغيل</string>
     <string name="app_lock_disable">إيقاف</string>
+    <string name="app_lock_biometrics">فتح مع القياسات الحيوية</string>
+    <string name="app_lock_use_pin">استخدم رقم التعريف الشخصي</string>
+    <string name="app_lock_change_pin">تغيير رقم التعريف الشخصي</string>
+    <string name="app_lock_current_hint">رقم التعريف الشخصي الحالي</string>
+    <string name="settings_app_lock_biometrics">القياسات الحيوية</string>
+    <string name="settings_app_lock_biometrics_summary">فتح القفل ببصمة الإصبع أو الوجه</string>
+    <string name="notification_hidden_title">رسالة جديدة</string>
+    <string name="notification_hidden_text">المحتوى مخفي</string>
+    <string name="settings_reminder_title">تذكير غير مقروء</string>
+    <string name="settings_reminder_every">كل %1$d دقيقة</string>
+    <string name="settings_reminder_off">عن</string>
+    <string name="chat_retry_all_failed">أعد محاولة الرسائل الفاشلة</string>
     <string name="settings_blocked_words">الكلمات المحظورة</string>
     <string name="settings_blocked_words_summary">إخفاء الرسائل التي تحتوي على كلمات معينة</string>
     <string name="blocked_words_title">الكلمات المحظورة</string>

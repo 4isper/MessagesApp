@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Кабарларды тандаңыз</string>
     <string name="chat_delete_many_title">%1$d билдирүү жок кылынсынбы?</string>
     <string name="settings_export_title">Сүйлөшүүлөрдү экспорттоо</string>
-    <string name="settings_export_summary">Бул түзмөктө бардык SMS файлдарын JSON файлы катары сактаңыз</string>
+    <string name="settings_export_summary">Бул түзмөктө бардык SMS жана MMS файлдарын JSON файлы катары сактаңыз</string>
     <string name="export_success">Экспорттолду</string>
     <string name="export_failed">Экспорттолбой койду</string>
     <string name="settings_section_security">Коопсуздук</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN код 4 сандан турушу керек</string>
     <string name="app_lock_enable">Күйгүзүү</string>
     <string name="app_lock_disable">Өчүрүү</string>
+    <string name="app_lock_biometrics">Биометрика менен кулпусун ачыңыз</string>
+    <string name="app_lock_use_pin">PIN кодду колдонуңуз</string>
+    <string name="app_lock_change_pin">PIN кодун өзгөртүү</string>
+    <string name="app_lock_current_hint">Учурдагы PIN</string>
+    <string name="settings_app_lock_biometrics">Биометрика</string>
+    <string name="settings_app_lock_biometrics_summary">Кулпуну манжа изи же жүз менен ачыңыз</string>
+    <string name="notification_hidden_title">Жаңы билдирүү</string>
+    <string name="notification_hidden_text">Мазмун жашырылган</string>
+    <string name="settings_reminder_title">Окула элек эстеткич</string>
+    <string name="settings_reminder_every">Ар %1$d мүн</string>
+    <string name="settings_reminder_off">Өчүк</string>
+    <string name="chat_retry_all_failed">Ийгиликсиз билдирүүлөрдү кайталап көрүңүз</string>
     <string name="settings_blocked_words">Бөгөттөлгөн сөздөр</string>
     <string name="settings_blocked_words_summary">Белгилүү сөздөрдү камтыган билдирүүлөрдү жашыруу</string>
     <string name="blocked_words_title">Бөгөттөлгөн сөздөр</string>

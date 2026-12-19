@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Tagh teachdaireachdan</string>
     <string name="chat_delete_many_title">A bheil thu airson %1$d brathan a sguabadh às?</string>
     <string name="settings_export_title">Às-mhalairt còmhraidhean</string>
-    <string name="settings_export_summary">Sàbhail a h-uile SMS mar fhaidhle JSON air an inneal seo</string>
+    <string name="settings_export_summary">Sàbhail a h-uile SMS agus MMS mar fhaidhle JSON air an inneal seo</string>
     <string name="export_success">Às-mhalairt</string>
     <string name="export_failed">Cha b\' urrainn dhuinn às-mhalairt</string>
     <string name="settings_section_security">Tèarainteachd</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">Feumaidh PIN a bhith 4 figear</string>
     <string name="app_lock_enable">Tionndaidh air</string>
     <string name="app_lock_disable">Tionndaidh dheth</string>
+    <string name="app_lock_biometrics">Fuasgail le biometrics</string>
+    <string name="app_lock_use_pin">Cleachd PIN</string>
+    <string name="app_lock_change_pin">Atharraich PIN</string>
+    <string name="app_lock_current_hint">PIN gnàthach</string>
+    <string name="settings_app_lock_biometrics">Biometrics</string>
+    <string name="settings_app_lock_biometrics_summary">Fuasgail le lorgan-meòir no aghaidh</string>
+    <string name="notification_hidden_title">Teachdaireachd ùr</string>
+    <string name="notification_hidden_text">Susbaint falaichte</string>
+    <string name="settings_reminder_title">Cuimhneachan gun leughadh</string>
+    <string name="settings_reminder_every">Gach %1$d mionaid</string>
+    <string name="settings_reminder_off">dheth</string>
+    <string name="chat_retry_all_failed">Feuch ris na teachdaireachdan a dh\'fhàillig a-rithist</string>
     <string name="settings_blocked_words">Faclan air am bacadh</string>
     <string name="settings_blocked_words_summary">Falaich teachdaireachdan anns a bheil faclan sònraichte</string>
     <string name="blocked_words_title">Faclan air am bacadh</string>

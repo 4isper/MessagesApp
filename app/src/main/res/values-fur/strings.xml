@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Selezionâ messaçs</string>
     <string name="chat_delete_many_title">Elimina %1$d messaçs?</string>
     <string name="settings_export_title">Esportâ conversazions</string>
-    <string name="settings_export_summary">Salvâ ducj i SMS come file JSON su chest dispositîf</string>
+    <string name="settings_export_summary">Salvâ ducj i SMS e i MMS come file JSON su chest dispositîf</string>
     <string name="export_success">Esportât</string>
     <string name="export_failed">Nol è stât podût esportâ</string>
     <string name="settings_section_security">Sigurece</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">Il PIN al à di jessi di 4 cifris</string>
     <string name="app_lock_enable">Accendi</string>
     <string name="app_lock_disable">Spegne</string>
+    <string name="app_lock_biometrics">Sblocâ cun la biometrie</string>
+    <string name="app_lock_use_pin">Utilizâ il PIN</string>
+    <string name="app_lock_change_pin">Cambiâ il PIN</string>
+    <string name="app_lock_current_hint">PIN corint</string>
+    <string name="settings_app_lock_biometrics">Biometrie</string>
+    <string name="settings_app_lock_biometrics_summary">Sblocâ cun impront digitâl o muse</string>
+    <string name="notification_hidden_title">Gnûf messaç</string>
+    <string name="notification_hidden_text">Contignût scuindût</string>
+    <string name="settings_reminder_title">Ricordament no leât</string>
+    <string name="settings_reminder_every">Ogni %1$d min</string>
+    <string name="settings_reminder_off">Studât</string>
+    <string name="chat_retry_all_failed">Tornâ a provâ i messaçs falits</string>
     <string name="settings_blocked_words">Peraulis blocadis</string>
     <string name="settings_blocked_words_summary">Scuindi messaçs che a àn dentri ciertis peraulis</string>
     <string name="blocked_words_title">Peraulis blocadis</string>

@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Dooro fariimaha</string>
     <string name="chat_delete_many_title">Ma tirtirtaa %1$d fariimaha?</string>
     <string name="settings_export_title">Dhoofinta wada sheekaysiga</string>
-    <string name="settings_export_summary">Ku kaydi dhammaan SMS-ka sida faylka JSON ee qalabkan</string>
+    <string name="settings_export_summary">Ku kaydi dhammaan SMS iyo MMS sidii faylka JSON ee qalabkan</string>
     <string name="export_success">La dhoofiyo</string>
     <string name="export_failed">Waa la dhoofin kari waayay</string>
     <string name="settings_section_security">Amniga</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN waa inuu noqdaa 4 nambar</string>
     <string name="app_lock_enable">Daar</string>
     <string name="app_lock_disable">Demi</string>
+    <string name="app_lock_biometrics">Ku fur qalabka biometrics</string>
+    <string name="app_lock_use_pin">Isticmaal PIN</string>
+    <string name="app_lock_change_pin">Beddel PIN</string>
+    <string name="app_lock_current_hint">PIN hadda</string>
+    <string name="settings_app_lock_biometrics">Biometrics</string>
+    <string name="settings_app_lock_biometrics_summary">Ku fur faraha ama wejiga</string>
+    <string name="notification_hidden_title">Farriin cusub</string>
+    <string name="notification_hidden_text">Waxa qarsoon</string>
+    <string name="settings_reminder_title">Xusuusin aan la akhriyin</string>
+    <string name="settings_reminder_every">%1$d kasta</string>
+    <string name="settings_reminder_off">Demin</string>
+    <string name="chat_retry_all_failed">Dib u tijaabi fariimaha fashilmay</string>
     <string name="settings_blocked_words">Erayada la xiray</string>
     <string name="settings_blocked_words_summary">Qari fariimaha ay ku jiraan ereyo gaar ah</string>
     <string name="blocked_words_title">Erayada la xiray</string>

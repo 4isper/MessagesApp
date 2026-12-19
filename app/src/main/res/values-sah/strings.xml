@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Суруктары талыҥ</string>
     <string name="chat_delete_many_title">%1$d суруктары суох гынаҕын дуо?</string>
     <string name="settings_export_title">Кэпсэтиилэри таһаарыы</string>
-    <string name="settings_export_summary">Бу тэрилгэ бары СМС-тары JSON-файл быһыытынан харай</string>
+    <string name="settings_export_summary">Бу тэрилгэ бары СМС-тары уонна ММС-тары JSON-файл быһыытынан харай</string>
     <string name="export_success">Экспорттаммыт</string>
     <string name="export_failed">Экспорт кыайан тахсыбата</string>
     <string name="settings_section_security">Куттал суох буолуута</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN 4 сыыппаралаах буолуохтаах</string>
     <string name="app_lock_enable">Включай</string>
     <string name="app_lock_disable">Умуруор</string>
+    <string name="app_lock_biometrics">Биометриянан арый</string>
+    <string name="app_lock_use_pin">PIN туттуҥ</string>
+    <string name="app_lock_change_pin">PIN-коду уларыт</string>
+    <string name="app_lock_current_hint">Билиҥҥи PIN</string>
+    <string name="settings_app_lock_biometrics">Биометрия</string>
+    <string name="settings_app_lock_biometrics_summary">Тарбах бэлиэтинэн эбэтэр сирэйинэн арый</string>
+    <string name="notification_hidden_title">Саҥа сурук</string>
+    <string name="notification_hidden_text">Ис хоһооно кистэммит</string>
+    <string name="settings_reminder_title">Ааҕа илик өйдөтүү</string>
+    <string name="settings_reminder_every">Every %1$d min</string>
+    <string name="settings_reminder_off">Арахсыбыт</string>
+    <string name="chat_retry_all_failed">Табыллыбатах суруктары хаттаан көр</string>
     <string name="settings_blocked_words">Блокированнай тыллар</string>
     <string name="settings_blocked_words_summary">Туох эрэ тыллаах суруктары кистиир</string>
     <string name="blocked_words_title">Блокированнай тыллар</string>

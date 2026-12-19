@@ -116,6 +116,15 @@
         <receiver
             android:name=".presentation.chat.ScheduledSendReceiver"
             android:exported="false" />
+        <!-- Восстановление будильников отложенных SMS после перезагрузки и обновления. -->
+        <receiver
+            android:name=".presentation.chat.ScheduledSendBootReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+        </receiver>
         <!-- Повторная отправка упавшего сообщения из уведомления. -->
 
         <!-- Виджет на главном экране: последние диалоги. -->

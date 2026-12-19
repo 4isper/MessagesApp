@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Медээлерни шилип алыңар</string>
     <string name="chat_delete_many_title">%1$d медээлерни өжүрүп кааптар бе?</string>
     <string name="settings_export_title">Чугааларны үндүрер</string>
-    <string name="settings_export_summary">Бо херекселге шупту СМС-терни JSON файл кылдыр кадагалаңар</string>
+    <string name="settings_export_summary">Бо херекселге шупту СМС-терни болгаш ММС-терни JSON файл кылдыр кадагалап алыңар</string>
     <string name="export_success">Экспорттаан</string>
     <string name="export_failed">Экспорттап шыдаваан</string>
     <string name="settings_section_security">Айыыл чогу</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN 4 санныг болур ужурлуг</string>
     <string name="app_lock_enable">Кыпсыр</string>
     <string name="app_lock_disable">Өжүрүп кааптыңар</string>
+    <string name="app_lock_biometrics">Биометрия-биле ажыдып алыңар</string>
+    <string name="app_lock_use_pin">PIN-кодту ажыглаар</string>
+    <string name="app_lock_change_pin">PIN-кодту өскертир</string>
+    <string name="app_lock_current_hint">Амгы PIN</string>
+    <string name="settings_app_lock_biometrics">Биометрия</string>
+    <string name="settings_app_lock_biometrics_summary">Дакпиль азы арны-биле ажыт</string>
+    <string name="notification_hidden_title">Чаа медээ</string>
+    <string name="notification_hidden_text">Чажыт арын</string>
+    <string name="settings_reminder_title">Номчуттунмаан сагындырыг</string>
+    <string name="settings_reminder_every">%1$d мин санында</string>
+    <string name="settings_reminder_off">Өжүрген</string>
+    <string name="chat_retry_all_failed">Ажыл чок медээлерни катап шенеп көрүңер</string>
     <string name="settings_blocked_words">Блокировкалаан сөстер</string>
     <string name="settings_blocked_words_summary">Чамдык сөстерлиг медээлерни чажырар</string>
     <string name="blocked_words_title">Блокировкалаан сөстер</string>

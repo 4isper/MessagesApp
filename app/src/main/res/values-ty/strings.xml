@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Ma\'iti i te mau poro\'i</string>
     <string name="chat_delete_many_title">Tamau i te mau poroi %1$d?</string>
     <string name="settings_export_title">Te mau aparauraa</string>
-    <string name="settings_export_summary">Haapa\'o i te mau SMS atoa ei kōnae JSON i ni\'a i teie rave\'a</string>
+    <string name="settings_export_summary">Haapa\'o i te mau SMS e te mau MMS atoa ei kōnae JSON i ni\'a i teie rave\'a</string>
     <string name="export_success">Ua haponohia</string>
     <string name="export_failed">Aita e ti\'a ia hapono atu</string>
     <string name="settings_section_security">Ha\'amanuira\'a</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">E ti\'a i te PIN ia 4 mati</string>
     <string name="app_lock_enable">A faaueue</string>
     <string name="app_lock_disable">A tape\'a</string>
+    <string name="app_lock_biometrics">Tatara na roto i te mau biometrics</string>
+    <string name="app_lock_use_pin">A faaohipa i te PIN</string>
+    <string name="app_lock_change_pin">Taui i te PIN</string>
+    <string name="app_lock_current_hint">PIN i teie nei</string>
+    <string name="settings_app_lock_biometrics">Te mau hoho\'a</string>
+    <string name="settings_app_lock_biometrics_summary">Tatara na roto i te hoho\'a rima e aore râ, te mata</string>
+    <string name="notification_hidden_title">Poro\'i apî</string>
+    <string name="notification_hidden_text">Te mau mea i huna</string>
+    <string name="settings_reminder_title">Haamana\'oraa aita i tai\'ohia</string>
+    <string name="settings_reminder_every">Te mau %1$d minuti atoa</string>
+    <string name="settings_reminder_off">Tāʻitaʻi</string>
+    <string name="chat_retry_all_failed">A tamata faahou i te mau poroi aita i manuïa</string>
     <string name="settings_blocked_words">Te mau parau opanihia</string>
     <string name="settings_blocked_words_summary">Huna i te mau poroi o te vai ra te tahi mau parau</string>
     <string name="blocked_words_title">Te mau parau opanihia</string>

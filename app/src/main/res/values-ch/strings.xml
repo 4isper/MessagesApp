@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Na\'i mensåhi siha</string>
     <string name="chat_delete_many_title">Na\'suha %1$d na mensåhi siha?</string>
     <string name="settings_export_title">Na\'huyong i fino\' CHamoru</string>
-    <string name="settings_export_summary">Na\'setbe todu i SMS gi un JSON na file gi este na dipattamenton</string>
+    <string name="settings_export_summary">Na\'setbe todu i SMS yan MMS gi un JSON na file gi este na dipattamenton</string>
     <string name="export_success">Ma\'ekspåtta</string>
     <string name="export_failed">Ti siña ma na\'huyong</string>
     <string name="settings_section_security">Inasegura</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">debi di u guaha kuatro na numero i PIN</string>
     <string name="app_lock_enable">Na\'lå\'la\'</string>
     <string name="app_lock_disable">Na\'suha</string>
+    <string name="app_lock_biometrics">Na\'lå\'la\' i lina\'la\'-mu gi i biometrics</string>
+    <string name="app_lock_use_pin">Usa i PIN</string>
+    <string name="app_lock_change_pin">Na\'lå\'la\' i PIN</string>
+    <string name="app_lock_current_hint">PIN på\'go</string>
+    <string name="settings_app_lock_biometrics">Biometrics</string>
+    <string name="settings_app_lock_biometrics_summary">Na\'lå\'la\' i kannai-mu pat i fi\'on-mu</string>
+    <string name="notification_hidden_title">nuebu na mensåhi</string>
+    <string name="notification_hidden_text">Ma espiha i tinige\'</string>
+    <string name="settings_reminder_title">Rekueddon ti ma taitai</string>
+    <string name="settings_reminder_every">Kada %1$d min</string>
+    <string name="settings_reminder_off">Puno</string>
+    <string name="chat_retry_all_failed">Påtte i mensåhi siha ni\' ti ma cho\'gue</string>
     <string name="settings_blocked_words">Mababa i palabras</string>
     <string name="settings_blocked_words_summary">Na\'ma\'å\'ñao i mensåhi siha ni\' guaha palabras-ña</string>
     <string name="blocked_words_title">Mababa i palabras</string>

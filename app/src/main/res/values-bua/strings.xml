@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Мэдээсэлнүүдые шэлэхэ</string>
     <string name="chat_delete_many_title">%1$d мэдээсэл усадхаха гү?</string>
     <string name="settings_export_title">Хөөрэлдөөнүүдые экспортировалха</string>
-    <string name="settings_export_summary">Энэ түхеэрэлгэ дээрэ бүхы SMS-үүдые JSON файл болгон хадагалха</string>
+    <string name="settings_export_summary">Энэ түхеэрэлгэ дээрэ бүхы SMS ба MMS-үүдые JSON файл болгон хадагалха</string>
     <string name="export_success">Экспортировалагдаһан</string>
     <string name="export_failed">Экспортировалжа шадаагүй</string>
     <string name="settings_section_security">Хамгаалалга</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN 4 оронтой байха ёһотой</string>
     <string name="app_lock_enable">Асааха</string>
     <string name="app_lock_disable">Унтарааха</string>
+    <string name="app_lock_biometrics">Биометрээр түлхюур нээхэ</string>
+    <string name="app_lock_use_pin">PIN хэрэглэхэ</string>
+    <string name="app_lock_change_pin">PIN һэлгэхэ</string>
+    <string name="app_lock_current_hint">Мүнөөнэй PIN</string>
+    <string name="settings_app_lock_biometrics">Биометри</string>
+    <string name="settings_app_lock_biometrics_summary">Хуруунай мүрөөр гү, али нюураар түлхюур нээхэ</string>
+    <string name="notification_hidden_title">Шэнэ мэдээсэл</string>
+    <string name="notification_hidden_text">Агуулга нюугдаһан</string>
+    <string name="settings_reminder_title">Уншагдаагүй һануулга</string>
+    <string name="settings_reminder_every">%1$d мин бүхэндэ</string>
+    <string name="settings_reminder_off">Унтарһан</string>
+    <string name="chat_retry_all_failed">Бүтэлгүйтэһэн мэдээсэлнүүдые дахин туршагты</string>
     <string name="settings_blocked_words">Хаагдаһан үгэнүүд</string>
     <string name="settings_blocked_words_summary">Тодорхой үгэнүүдтэй мэдээсэлнүүдые нюуха</string>
     <string name="blocked_words_title">Хаагдаһан үгэнүүд</string>

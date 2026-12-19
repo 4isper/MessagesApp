@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Farmooma meexa</string>
     <string name="chat_delete_many_title">Baysi %1$d farmooma?</string>
     <string name="settings_export_title">Iroh ruuba walalitte</string>
-    <string name="settings_export_summary">tama yahaazal inkih tan farmooma JSON cibtal daagis</string>
+    <string name="settings_export_summary">inkih tan SMS kee MMS JSON faayil ta yahaazal daagis</string>
     <string name="export_success">Iroh ruuben</string>
     <string name="export_failed">iroh yawqem maduuda</string>
     <string name="settings_section_security">Dacayri</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN 4 ixxima takkem faxximta</string>
     <string name="app_lock_enable">Ursa</string>
     <string name="app_lock_disable">Bargus</string>
+    <string name="app_lock_biometrics">bayometrik alif</string>
+    <string name="app_lock_use_pin">PIN doqaysima</string>
+    <string name="app_lock_change_pin">PIN milaag</string>
+    <string name="app_lock_current_hint">Awayih PIN</string>
+    <string name="settings_app_lock_biometrics">Biyometrik</string>
+    <string name="settings_app_lock_biometrics_summary">Feera raata akkek foocat fakey</string>
+    <string name="notification_hidden_title">Qusba farmo</string>
+    <string name="notification_hidden_text">Addatino qeltut tan</string>
+    <string name="settings_reminder_title">Kawsime wayte kassiisi</string>
+    <string name="settings_reminder_every">Kulli %1$d minit</string>
+    <string name="settings_reminder_off">Baysu</string>
+    <string name="chat_retry_all_failed">radde farmooma qagitak gibbat</string>
     <string name="settings_blocked_words">Hoorimteh tan qangor</string>
     <string name="settings_blocked_words_summary">Yeexegen qangor addatle farmooma qellisa</string>
     <string name="blocked_words_title">Hoorimteh tan qangor</string>

@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Увер-влакым ойырен налза</string>
     <string name="chat_delete_many_title">%1$d серышым кораҥдаш?</string>
     <string name="settings_export_title">Мутланымаш-влакым экспортироватлаш</string>
-    <string name="settings_export_summary">Тиде ӱзгарыште чыла SMS-ым JSON-файл семын аралаш</string>
+    <string name="settings_export_summary">Тиде ӱзгарыште чыла SMS ден MMS-ым JSON-файл семын аралаш</string>
     <string name="export_success">Экспортироватлыме</string>
     <string name="export_failed">Экспортироватлаш ок лий</string>
     <string name="settings_section_security">Лӱдыкшыдымылык</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN 4 цифран лийшаш</string>
     <string name="app_lock_enable">Чӱктӧ</string>
     <string name="app_lock_disable">Йӱкташ</string>
+    <string name="app_lock_biometrics">Биометрий дене почаш</string>
+    <string name="app_lock_use_pin">PIN-кодым кучылт</string>
+    <string name="app_lock_change_pin">PIN-кодым вашталташ</string>
+    <string name="app_lock_current_hint">Кызытсе PIN</string>
+    <string name="settings_app_lock_biometrics">Биометрий</string>
+    <string name="settings_app_lock_biometrics_summary">Пӱй отпечаток дене але чурий дене почаш</string>
+    <string name="notification_hidden_title">У серыш</string>
+    <string name="notification_hidden_text">Контент тайнышт</string>
+    <string name="settings_reminder_title">Луддымо ушештарымаш</string>
+    <string name="settings_reminder_every">Кажне %1$d мин</string>
+    <string name="settings_reminder_off">ВЫКЛА</string>
+    <string name="chat_retry_all_failed">Сеҥалтдыме серыш-влакым угыч тергыза</string>
     <string name="settings_blocked_words">Петырыме мут-влак</string>
     <string name="settings_blocked_words_summary">Южо мутым налше серышым шылташ</string>
     <string name="blocked_words_title">Петырыме мут-влак</string>

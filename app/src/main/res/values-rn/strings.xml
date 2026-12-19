@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Hitamwo ubutumwa</string>
     <string name="chat_delete_many_title">Gukuraho ubutumwa %1$d?</string>
     <string name="settings_export_title">Gusohora ibiganiro hanze</string>
-    <string name="settings_export_summary">Bika ubutumwa bwose bwa SMS nka dosiye ya JSON kuri iki gikoresho</string>
+    <string name="settings_export_summary">Bika ubutumwa bwose bwa SMS na MMS nka dosiye ya JSON kuri iki gikoresho</string>
     <string name="export_success">Vyoherejwe hanze</string>
     <string name="export_failed">Ntibishobora kwohereza hanze</string>
     <string name="settings_section_security">Umutekano</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN igomba kuba imibare 4</string>
     <string name="app_lock_enable">Gufungura</string>
     <string name="app_lock_disable">Zima</string>
+    <string name="app_lock_biometrics">Gufungura n\'ibipimo vy\'ubuzima</string>
+    <string name="app_lock_use_pin">Koresha PIN</string>
+    <string name="app_lock_change_pin">Guhindura PIN</string>
+    <string name="app_lock_current_hint">PIN iriho ubu</string>
+    <string name="settings_app_lock_biometrics">Ivy\'ubuzima</string>
+    <string name="settings_app_lock_biometrics_summary">Gufungura n\'urutoke canke mu maso</string>
+    <string name="notification_hidden_title">Ubutumwa bushasha</string>
+    <string name="notification_hidden_text">Ibirimwo vyanyegejwe</string>
+    <string name="settings_reminder_title">Ivyibutsa bitasomwe</string>
+    <string name="settings_reminder_every">Buri %1$d min</string>
+    <string name="settings_reminder_off">Bivuye</string>
+    <string name="chat_retry_all_failed">Subira ugerageze ubutumwa bwananiwe</string>
     <string name="settings_blocked_words">Amajambo yabujijwe</string>
     <string name="settings_blocked_words_summary">Hisha ubutumwa burimwo amajambo amwamwe</string>
     <string name="blocked_words_title">Amajambo yabujijwe</string>

@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Message chongdi</string>
     <string name="chat_delete_many_title">%1$d ni koktwma no swkak nai?</string>
     <string name="settings_export_title">Export kok salaimani</string>
-    <string name="settings_export_summary">Joto SMS no JSON file wngwi o manwi o swnamdi</string>
+    <string name="settings_export_summary">Joto SMS tei MMS no JSON file wngwi o manwi o swnamdi</string>
     <string name="export_success">Phatar rohorjak</string>
     <string name="export_failed">Export rwwi manliya</string>
     <string name="settings_section_security">Sak katimung</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN 4 digit wngna nangnai</string>
     <string name="app_lock_enable">On khaidi</string>
     <string name="app_lock_disable">Bof khaidi</string>
+    <string name="app_lock_biometrics">Biometrics bai khulokdi</string>
+    <string name="app_lock_use_pin">PIN use khaidi</string>
+    <string name="app_lock_change_pin">PIN swlai di</string>
+    <string name="app_lock_current_hint">Tabuk ni PIN</string>
+    <string name="settings_app_lock_biometrics">Biometrik</string>
+    <string name="settings_app_lock_biometrics_summary">yakni mung eba mwkhang bai lock phiyok di</string>
+    <string name="notification_hidden_title">Kwtal koktwma</string>
+    <string name="notification_hidden_text">Kwmajak manwi nukjak</string>
+    <string name="settings_reminder_title">Porijakya muitu</string>
+    <string name="settings_reminder_every">Joto %1$d minit</string>
+    <string name="settings_reminder_off">Mwthakmani</string>
+    <string name="chat_retry_all_failed">Kwmajak koktwma no teisa try khai di</string>
     <string name="settings_blocked_words">Block wngjak kokthai</string>
     <string name="settings_blocked_words_summary">Kisa kokthai tongnai message no khumdi</string>
     <string name="blocked_words_title">Block wngjak kokthai</string>

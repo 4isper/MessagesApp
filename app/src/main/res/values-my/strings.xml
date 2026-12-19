@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">မက်ဆေ့ချ်များကို ရွေးချယ်ပါ။</string>
     <string name="chat_delete_many_title">%1$d စာများကို ဖျက်မလား။</string>
     <string name="settings_export_title">စကားဝိုင်းများကို ထုတ်ယူပါ။</string>
-    <string name="settings_export_summary">ဤစက်ပစ္စည်းပေါ်တွင် SMS အားလုံးကို JSON ဖိုင်အဖြစ် သိမ်းဆည်းပါ။</string>
+    <string name="settings_export_summary">ဤစက်ပစ္စည်းပေါ်တွင် SMS နှင့် MMS အားလုံးကို JSON ဖိုင်အဖြစ် သိမ်းဆည်းပါ။</string>
     <string name="export_success">တင်ပို့ခဲ့သည်။</string>
     <string name="export_failed">တင်ပို့၍မရပါ။</string>
     <string name="settings_section_security">လုံခြုံရေး</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">ပင်နံပါတ်သည် ဂဏန်း ၄ လုံးဖြစ်ရမည်။</string>
     <string name="app_lock_enable">ဖွင့်သည်</string>
     <string name="app_lock_disable">ပိတ်ပါ။</string>
+    <string name="app_lock_biometrics">biometrics ဖြင့် လော့ခ်ဖွင့်ပါ။</string>
+    <string name="app_lock_use_pin">PIN ကိုသုံးပါ။</string>
+    <string name="app_lock_change_pin">ပင်နံပါတ်ပြောင်းပါ။</string>
+    <string name="app_lock_current_hint">လက်ရှိ PIN</string>
+    <string name="settings_app_lock_biometrics">Biometrics</string>
+    <string name="settings_app_lock_biometrics_summary">လက်ဗွေ သို့မဟုတ် မျက်နှာဖြင့် လော့ခ်ဖွင့်ပါ။</string>
+    <string name="notification_hidden_title">မက်ဆေ့ခ်ျအသစ်</string>
+    <string name="notification_hidden_text">အကြောင်းအရာကို ဝှက်ထားသည်။</string>
+    <string name="settings_reminder_title">မဖတ်ရသေးသော သတိပေးချက်</string>
+    <string name="settings_reminder_every">%1$d မိနစ်တိုင်း</string>
+    <string name="settings_reminder_off">ပိတ်သည်။</string>
+    <string name="chat_retry_all_failed">မအောင်မြင်သော မက်ဆေ့ဂျ်များကို ထပ်စမ်းကြည့်ပါ။</string>
     <string name="settings_blocked_words">ပိတ်ဆို့ထားသော စကားလုံးများ</string>
     <string name="settings_blocked_words_summary">အချို့သောစကားလုံးများပါရှိသော မက်ဆေ့ချ်များကို ဝှက်ထားပါ။</string>
     <string name="blocked_words_title">ပိတ်ဆို့ထားသော စကားလုံးများ</string>

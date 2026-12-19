@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Chagua ujumbe</string>
     <string name="chat_delete_many_title">Ungependa kufuta ujumbe %1$d?</string>
     <string name="settings_export_title">Hamisha mazungumzo</string>
-    <string name="settings_export_summary">Hifadhi SMS zote kama faili ya JSON kwenye kifaa hiki</string>
+    <string name="settings_export_summary">Hifadhi SMS na MMS zote kama faili ya JSON kwenye kifaa hiki</string>
     <string name="export_success">Imesafirishwa</string>
     <string name="export_failed">Haikuweza kuhamisha</string>
     <string name="settings_section_security">Usalama</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN lazima iwe na tarakimu 4</string>
     <string name="app_lock_enable">Washa</string>
     <string name="app_lock_disable">Zima</string>
+    <string name="app_lock_biometrics">Fungua kwa kutumia bayometriki</string>
+    <string name="app_lock_use_pin">Tumia PIN</string>
+    <string name="app_lock_change_pin">Badilisha PIN</string>
+    <string name="app_lock_current_hint">PIN ya sasa</string>
+    <string name="settings_app_lock_biometrics">Biometriska</string>
+    <string name="settings_app_lock_biometrics_summary">Fungua kwa alama ya vidole au uso</string>
+    <string name="notification_hidden_title">Ujumbe mpya</string>
+    <string name="notification_hidden_text">Maudhui yamefichwa</string>
+    <string name="settings_reminder_title">Kikumbusho ambacho hakijasomwa</string>
+    <string name="settings_reminder_every">Kila baada ya dakika %1$d</string>
+    <string name="settings_reminder_off">Imezimwa</string>
+    <string name="chat_retry_all_failed">Jaribu tena ujumbe ambao haukufanikiwa</string>
     <string name="settings_blocked_words">Maneno yaliyozuiwa</string>
     <string name="settings_blocked_words_summary">Ficha ujumbe ambao una maneno fulani</string>
     <string name="blocked_words_title">Maneno yaliyozuiwa</string>

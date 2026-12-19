@@ -11,6 +11,7 @@ import com.m4isper.messagesapp.domain.usecase.MarkConversationReadUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationFlagsUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveMessagesUseCase
+import com.m4isper.messagesapp.domain.usecase.ObserveScheduledMessagesUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveSecurityUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveSettingsUseCase
 import com.m4isper.messagesapp.domain.usecase.RetryMessageUseCase
@@ -64,6 +65,9 @@ interface AppGraph :
 
     /** Будильник отложенного SMS снимает запись из локального хранилища после отправки. */
     val cancelScheduledMessage: CancelScheduledMessageUseCase
+
+    /** После перезагрузки будильники отложенных SMS восстанавливаются из хранилища. */
+    val observeScheduledMessages: ObserveScheduledMessagesUseCase
 
     /** Настройки читают активити (тема) и приёмник SMS (уведомления включены?). */
     val observeSettings: ObserveSettingsUseCase

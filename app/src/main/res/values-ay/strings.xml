@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Yatiyawinak ajlliñani</string>
     <string name="chat_delete_many_title">%1$d yatiyawinak chhaqtayaña?</string>
     <string name="settings_export_title">Exportar aruskipäwinaka</string>
-    <string name="settings_export_summary">Taqi SMS ukax mä JSON qillqatjam aka dispositivo ukan imañamawa</string>
+    <string name="settings_export_summary">Taqi SMS ukat MMS ukanak mä JSON archiwjamaw aka dispositivo ukan imañama</string>
     <string name="export_success">Ukax yaqha markanakar apayatawa</string>
     <string name="export_failed">Janiw exportación lurañjamäkänti</string>
     <string name="settings_section_security">Jark\'aqawi</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN ukax 4 chimpunïñapawa</string>
     <string name="app_lock_enable">Ukax mä juk’a pachanakanwa</string>
     <string name="app_lock_disable">Ukax mä juk’a pachanakanwa</string>
+    <string name="app_lock_biometrics">Biometría ukampi jist’araña</string>
+    <string name="app_lock_use_pin">PIN uka apnaqaña</string>
+    <string name="app_lock_change_pin">PIN mayjt’ayaña</string>
+    <string name="app_lock_current_hint">Jichha pacha PIN</string>
+    <string name="settings_app_lock_biometrics">Biométrica ukaxa mä juk’a pachanakwa lurasi</string>
+    <string name="settings_app_lock_biometrics_summary">Huella digital jan ukax ajanumpiw jist’arañama</string>
+    <string name="notification_hidden_title">Machaq yatiyawi</string>
+    <string name="notification_hidden_text">Contenido ukax imantatawa</string>
+    <string name="settings_reminder_title">Jan liyt’at amtawi</string>
+    <string name="settings_reminder_every">Sapa %1$d min</string>
+    <string name="settings_reminder_off">Jiwata</string>
+    <string name="chat_retry_all_failed">Jan walt’ayat yatiyawinak wasitat yant’aña</string>
     <string name="settings_blocked_words">Jark’at arunaka</string>
     <string name="settings_blocked_words_summary">Yaqhip arunakax utjki uka yatiyawinak imantaña</string>
     <string name="blocked_words_title">Jark’at arunaka</string>

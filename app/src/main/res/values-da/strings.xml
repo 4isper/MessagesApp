@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Vælg beskeder</string>
     <string name="chat_delete_many_title">Vil du slette %1$d beskeder?</string>
     <string name="settings_export_title">Eksporter samtaler</string>
-    <string name="settings_export_summary">Gem alle SMS som en JSON-fil på denne enhed</string>
+    <string name="settings_export_summary">Gem alle SMS og MMS som en JSON-fil på denne enhed</string>
     <string name="export_success">Eksporteret</string>
     <string name="export_failed">Kunne ikke eksportere</string>
     <string name="settings_section_security">Sikkerhed</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN-koden skal være på 4 cifre</string>
     <string name="app_lock_enable">Tænd</string>
     <string name="app_lock_disable">Sluk</string>
+    <string name="app_lock_biometrics">Lås op med biometri</string>
+    <string name="app_lock_use_pin">Brug PIN</string>
+    <string name="app_lock_change_pin">Skift pinkode</string>
+    <string name="app_lock_current_hint">Nuværende pinkode</string>
+    <string name="settings_app_lock_biometrics">Biometri</string>
+    <string name="settings_app_lock_biometrics_summary">Lås op med fingeraftryk eller ansigt</string>
+    <string name="notification_hidden_title">Ny besked</string>
+    <string name="notification_hidden_text">Indhold skjult</string>
+    <string name="settings_reminder_title">Ulæst påmindelse</string>
+    <string name="settings_reminder_every">Hvert %1$d min</string>
+    <string name="settings_reminder_off">Slukket</string>
+    <string name="chat_retry_all_failed">Prøv igen mislykkede beskeder</string>
     <string name="settings_blocked_words">Blokerede ord</string>
     <string name="settings_blocked_words_summary">Skjul beskeder, der indeholder bestemte ord</string>
     <string name="blocked_words_title">Blokerede ord</string>

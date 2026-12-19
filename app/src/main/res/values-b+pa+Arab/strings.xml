@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">سنیہے چنو</string>
     <string name="chat_delete_many_title">%1$d سنیہے مٹاؤ؟</string>
     <string name="settings_export_title">گل بات برآمد کرو</string>
-    <string name="settings_export_summary">اس آلے تے تمام ایس ایم ایس نو جے ایس او این فائل دے طور تے محفوظ کرو</string>
+    <string name="settings_export_summary">اس آلے تے تمام ایس ایم ایس تے ایم ایم ایس نو جے ایس او این فائل دے طور تے محفوظ کرو</string>
     <string name="export_success">برآمد کیتا گیا</string>
     <string name="export_failed">برآمد نئیں کیتا جا سکدا</string>
     <string name="settings_section_security">سیکورٹی</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">پن 4 ہندسے دا ہونا چائیدا اے</string>
     <string name="app_lock_enable">آن کرو</string>
     <string name="app_lock_disable">بند کرو</string>
+    <string name="app_lock_biometrics">بائیومیٹرک دے نال انلاک کرو</string>
+    <string name="app_lock_use_pin">پن ورتو</string>
+    <string name="app_lock_change_pin">پن بدلو</string>
+    <string name="app_lock_current_hint">موجودہ پن</string>
+    <string name="settings_app_lock_biometrics">بائیو میٹرکس</string>
+    <string name="settings_app_lock_biometrics_summary">فنگر پرنٹ یا چہرے نال انلاک کرو</string>
+    <string name="notification_hidden_title">نواں سنیہا</string>
+    <string name="notification_hidden_text">مواد لُکیا ہویا</string>
+    <string name="settings_reminder_title">ان پڑھ یاد دہانی</string>
+    <string name="settings_reminder_every">ہر %1$d منٹ</string>
+    <string name="settings_reminder_off">آف</string>
+    <string name="chat_retry_all_failed">ناکام سنیہے دوبارہ آزماؤ</string>
     <string name="settings_blocked_words">بلاک کیتے گئے لفظ</string>
     <string name="settings_blocked_words_summary">کجھ لفظاں تے مشتمل سنیہے لُکا دیو</string>
     <string name="blocked_words_title">بلاک کیتے گئے لفظ</string>

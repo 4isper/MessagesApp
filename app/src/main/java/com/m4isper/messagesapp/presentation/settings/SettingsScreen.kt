@@ -19,11 +19,14 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Block
 import androidx.compose.material.icons.filled.ColorLens
 import androidx.compose.material.icons.filled.FileDownload
+import androidx.compose.material.icons.filled.Fingerprint
+import androidx.compose.material.icons.filled.Key
 import androidx.compose.material.icons.filled.Language
 import androidx.compose.material.icons.filled.Lock
 import androidx.compose.material.icons.filled.Notifications
 import androidx.compose.material.icons.filled.Palette
 import androidx.compose.material.icons.filled.Quickreply
+import androidx.compose.material.icons.filled.Schedule
 import androidx.compose.material.icons.filled.SimCard
 import androidx.compose.material.icons.filled.SwapHoriz
 import androidx.compose.material.icons.filled.Tune
@@ -51,9 +54,12 @@ import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.domain.model.AppSettings
 import com.m4isper.messagesapp.domain.model.SimInfo
 import com.m4isper.messagesapp.domain.model.ThemeMode
+import com.m4isper.messagesapp.domain.model.UnreadReminder
 import com.m4isper.messagesapp.domain.sim.resolveSimChoice
 import com.m4isper.messagesapp.presentation.incoming.IncomingSmsNotifier
 import com.m4isper.messagesapp.presentation.security.AppLockDialog
+import com.m4isper.messagesapp.presentation.security.ChangePinDialog
+import com.m4isper.messagesapp.presentation.security.biometricsAvailable
 import com.m4isper.messagesapp.presentation.settings.components.SettingsActionRow
 import com.m4isper.messagesapp.presentation.settings.components.SettingsChoice
 import com.m4isper.messagesapp.presentation.settings.components.SettingsChoiceRow
@@ -77,6 +83,7 @@ import kotlinx.coroutines.withContext
 private enum class SettingsSheet {
     THEME,
     DEFAULT_SIM,
+    REMINDER,
 }
 
 /**
@@ -84,6 +91,7 @@ private enum class SettingsSheet {
  * открывают нижний лист, переключатели применяются сразу. Всё хранится только на устройстве.
  */
 @OptIn(ExperimentalMaterial3Api::class)
+@Suppress("CyclomaticComplexMethod") // Осознанно: экран собирает все секции настроек и листы в одном месте.
 @Composable
 fun SettingsScreen(
     onBack: () -> Unit,
@@ -99,6 +107,7 @@ fun SettingsScreen(
     val spacing = LocalSpacing.current
     val scope = rememberCoroutineScope()
     var showAppLockDialog by remember { mutableStateOf(false) }
+    var showChangePinDialog by remember { mutableStateOf(false) }
     val exportLauncher =
         rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("application/json")) { uri ->
             if (uri != null) {
@@ -213,6 +222,13 @@ fun SettingsScreen(
                         },
                         testTag = "notifications_switch",
                     )
+                    SettingsChoiceRow(
+                        icon = Icons.Filled.Schedule,
+                        title = stringResource(R.string.settings_reminder_title),
+                        value = reminderLabel(settings.unreadReminderMinutes),
+                        onClick = { openSheet = SettingsSheet.REMINDER },
+                        testTag = "settings_reminder",
+                    )
                     SettingsActionRow(
                         icon = Icons.Filled.Tune,
                         title = stringResource(R.string.settings_notification_channel),
@@ -247,6 +263,24 @@ fun SettingsScreen(
                         onClick = { showAppLockDialog = true },
                         testTag = "settings_app_lock",
                     )
+                    if (uiState.security.appLockEnabled) {
+                        SettingsActionRow(
+                            icon = Icons.Filled.Key,
+                            title = stringResource(R.string.app_lock_change_pin),
+                            onClick = { showChangePinDialog = true },
+                            testTag = "settings_change_pin",
+                        )
+                        if (biometricsAvailable(context)) {
+                            SettingsSwitch(
+                                icon = Icons.Filled.Fingerprint,
+                                label = stringResource(R.string.settings_app_lock_biometrics),
+                                description = stringResource(R.string.settings_app_lock_biometrics_summary),
+                                checked = uiState.security.appLockBiometrics,
+                                onCheckedChange = viewModel::setAppLockBiometrics,
+                                testTag = "app_lock_biometrics_switch",
+                            )
+                        }
+                    }
                     SettingsSwitch(
                         icon = Icons.Filled.VisibilityOff,
                         label = stringResource(R.string.settings_secure_window_title),
@@ -309,6 +343,13 @@ fun SettingsScreen(
             onDismiss = { showAppLockDialog = false },
         )
     }
+    if (showChangePinDialog) {
+        ChangePinDialog(
+            pinHash = uiState.security.pinHash,
+            onChange = viewModel::changeAppLockPin,
+            onDismiss = { showChangePinDialog = false },
+        )
+    }
 }
 
 /** Один лист выбора за раз: строка применения закрывает его тем же нажатием. */
@@ -347,8 +388,30 @@ private fun SettingsSheetHost(
                 },
                 onDismiss = onDismiss,
             )
+        SettingsSheet.REMINDER ->
+            SettingsChoiceSheet(
+                title = stringResource(R.string.settings_reminder_title),
+                options =
+                    UnreadReminder.OPTIONS.map { minutes ->
+                        SettingsChoice(minutes, reminderLabel(minutes), "reminder_$minutes")
+                    },
+                selected = settings.unreadReminderMinutes,
+                onSelect = {
+                    viewModel.setUnreadReminderMinutes(it)
+                    onDismiss()
+                },
+                onDismiss = onDismiss,
+            )
     }
 }
+
+@Composable
+private fun reminderLabel(minutes: Int): String =
+    if (minutes <= 0) {
+        stringResource(R.string.settings_reminder_off)
+    } else {
+        stringResource(R.string.settings_reminder_every, minutes)
+    }
 
 @Composable
 private fun defaultSimLabel(

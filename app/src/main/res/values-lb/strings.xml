@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Wielt Messagen</string>
     <string name="chat_delete_many_title">%1$d Messagen läschen?</string>
     <string name="settings_export_title">Export Gespréicher</string>
-    <string name="settings_export_summary">Späichert all SMS als JSON Datei op dësem Apparat</string>
+    <string name="settings_export_summary">Späichert all SMS an MMS als JSON Datei op dësem Apparat</string>
     <string name="export_success">Exportéiert</string>
     <string name="export_failed">Konnt net exportéieren</string>
     <string name="settings_section_security">Sécherheet</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN muss 4 Ziffere ginn</string>
     <string name="app_lock_enable">Maacht op</string>
     <string name="app_lock_disable">Ausschalten</string>
+    <string name="app_lock_biometrics">Spär mat Biometrie</string>
+    <string name="app_lock_use_pin">Benotzt PIN</string>
+    <string name="app_lock_change_pin">PIN änneren</string>
+    <string name="app_lock_current_hint">Aktuelle PIN</string>
+    <string name="settings_app_lock_biometrics">Biometrie</string>
+    <string name="settings_app_lock_biometrics_summary">Spär mat Fangerofdrock oder Gesiicht</string>
+    <string name="notification_hidden_title">Neie Message</string>
+    <string name="notification_hidden_text">Inhalt verstoppt</string>
+    <string name="settings_reminder_title">Ongelies Erënnerung</string>
+    <string name="settings_reminder_every">All %1$d min</string>
+    <string name="settings_reminder_off">Off</string>
+    <string name="chat_retry_all_failed">Probéiert nach eng Kéier gescheitert Messagen</string>
     <string name="settings_blocked_words">Blockéiert Wierder</string>
     <string name="settings_blocked_words_summary">Verstoppen Messagen déi bestëmmte Wierder enthalen</string>
     <string name="blocked_words_title">Blockéiert Wierder</string>

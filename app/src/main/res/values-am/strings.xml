@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">መልዕክቶችን ይምረጡ</string>
     <string name="chat_delete_many_title">%1$d መልዕክቶች ይሰረዙ?</string>
     <string name="settings_export_title">ንግግሮችን ወደ ውጪ ላክ</string>
-    <string name="settings_export_summary">በዚህ መሣሪያ ላይ ሁሉንም ኤስኤምኤስ እንደ JSON ፋይል ያስቀምጡ</string>
+    <string name="settings_export_summary">በዚህ መሳሪያ ላይ ሁሉንም ኤስኤምኤስ እና ኤምኤምኤስ እንደ JSON ፋይል ያስቀምጡ</string>
     <string name="export_success">ወደ ውጭ ተልኳል።</string>
     <string name="export_failed">ወደ ውጭ መላክ አልተቻለም</string>
     <string name="settings_section_security">ደህንነት</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">ፒን 4 አሃዞች መሆን አለበት።</string>
     <string name="app_lock_enable">ማዞር</string>
     <string name="app_lock_disable">አጥፋ</string>
+    <string name="app_lock_biometrics">በባዮሜትሪክስ ይክፈቱ</string>
+    <string name="app_lock_use_pin">ፒን ተጠቀም</string>
+    <string name="app_lock_change_pin">ፒን ቀይር</string>
+    <string name="app_lock_current_hint">የአሁኑ ፒን</string>
+    <string name="settings_app_lock_biometrics">ባዮሜትሪክስ</string>
+    <string name="settings_app_lock_biometrics_summary">በጣት አሻራ ወይም ፊት ይክፈቱ</string>
+    <string name="notification_hidden_title">አዲስ መልእክት</string>
+    <string name="notification_hidden_text">ይዘት ተደብቋል</string>
+    <string name="settings_reminder_title">ያልተነበበ አስታዋሽ</string>
+    <string name="settings_reminder_every">በየ%1$d ደቂቃ</string>
+    <string name="settings_reminder_off">ጠፍቷል</string>
+    <string name="chat_retry_all_failed">ያልተሳኩ መልዕክቶችን እንደገና ይሞክሩ</string>
     <string name="settings_blocked_words">የታገዱ ቃላት</string>
     <string name="settings_blocked_words_summary">የተወሰኑ ቃላትን የያዙ መልዕክቶችን ደብቅ</string>
     <string name="blocked_words_title">የታገዱ ቃላት</string>

@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">אויסקלייַבן אַרטיקלען</string>
     <string name="chat_delete_many_title">ויסמעקן %1$d אָנזאָגן?</string>
     <string name="settings_export_title">אַרויספירן שמועסן</string>
-    <string name="settings_export_summary">היט אַלע SMS ווי אַ JSON טעקע אויף דעם מיטל</string>
+    <string name="settings_export_summary">היט אַלע SMS און MMS ווי אַ JSON טעקע אויף דעם מיטל</string>
     <string name="export_success">עקספּאָרטירט</string>
     <string name="export_failed">קען נישט עקספּאָרטירן</string>
     <string name="settings_section_security">זיכערהייַט</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN מוזן זיין 4 דידזשאַץ</string>
     <string name="app_lock_enable">קער אויף</string>
     <string name="app_lock_disable">קער אַוועק</string>
+    <string name="app_lock_biometrics">ופשליסן מיט ביאָמעטריק</string>
+    <string name="app_lock_use_pin">ניצן PIN</string>
+    <string name="app_lock_change_pin">טוישן די PIN</string>
+    <string name="app_lock_current_hint">קראַנט PIN</string>
+    <string name="settings_app_lock_biometrics">ביאָמעטריקס</string>
+    <string name="settings_app_lock_biometrics_summary">ופשליסן מיט פינגערפּרינט אָדער פּנים</string>
+    <string name="notification_hidden_title">נייַ אָנזאָג</string>
+    <string name="notification_hidden_text">אינהאַלט פאַרבאָרגן</string>
+    <string name="settings_reminder_title">אומגעלייענט דערמאָנונג</string>
+    <string name="settings_reminder_every">Every %1$d min</string>
+    <string name="settings_reminder_off">אַוועק</string>
+    <string name="chat_retry_all_failed">פּרוּווט ניט אַנדערש אַרטיקלען</string>
     <string name="settings_blocked_words">אפגעשטעלט ווערטער</string>
     <string name="settings_blocked_words_summary">באַהאַלטן אַרטיקלען וואָס אַנטהאַלטן זיכער ווערטער</string>
     <string name="blocked_words_title">אפגעשטעלט ווערטער</string>

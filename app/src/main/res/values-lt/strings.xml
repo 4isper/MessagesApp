@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Pasirinkite pranešimus</string>
     <string name="chat_delete_many_title">Ištrinti %1$d pranešimų?</string>
     <string name="settings_export_title">Eksportuoti pokalbius</string>
-    <string name="settings_export_summary">Išsaugokite visas SMS kaip JSON failą šiame įrenginyje</string>
+    <string name="settings_export_summary">Išsaugokite visas SMS ir MMS kaip JSON failą šiame įrenginyje</string>
     <string name="export_success">Eksportuota</string>
     <string name="export_failed">Nepavyko eksportuoti</string>
     <string name="settings_section_security">Saugumas</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN kodas turi būti sudarytas iš 4 skaitmenų</string>
     <string name="app_lock_enable">Įjungti</string>
     <string name="app_lock_disable">Išjungti</string>
+    <string name="app_lock_biometrics">Atrakinkite naudodami biometrinius duomenis</string>
+    <string name="app_lock_use_pin">Naudokite PIN kodą</string>
+    <string name="app_lock_change_pin">Pakeiskite PIN kodą</string>
+    <string name="app_lock_current_hint">Dabartinis PIN kodas</string>
+    <string name="settings_app_lock_biometrics">Biometriniai duomenys</string>
+    <string name="settings_app_lock_biometrics_summary">Atrakinkite naudodami piršto atspaudą arba veidą</string>
+    <string name="notification_hidden_title">Nauja žinutė</string>
+    <string name="notification_hidden_text">Turinys paslėptas</string>
+    <string name="settings_reminder_title">Neskaitytas priminimas</string>
+    <string name="settings_reminder_every">Kas %1$d min</string>
+    <string name="settings_reminder_off">Išjungta</string>
+    <string name="chat_retry_all_failed">Bandykite dar kartą išsiųsti nesėkmingus pranešimus</string>
     <string name="settings_blocked_words">Užblokuoti žodžiai</string>
     <string name="settings_blocked_words_summary">Slėpti pranešimus, kuriuose yra tam tikrų žodžių</string>
     <string name="blocked_words_title">Užblokuoti žodžiai</string>

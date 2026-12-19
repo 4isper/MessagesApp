@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Pilih pabesen</string>
     <string name="chat_delete_many_title">Icalang pabesen %1$d?</string>
     <string name="settings_export_title">Ekspor pabligbagan</string>
-    <string name="settings_export_summary">Simpen SMS makasami pinaka berkas JSON ring piranti puniki</string>
+    <string name="settings_export_summary">Simpen SMS lan MMS makasami pinaka berkas JSON ring piranti puniki</string>
     <string name="export_success">Kaekspor</string>
     <string name="export_failed">Nénten prasida kaekspor</string>
     <string name="settings_section_security">Kaamanan</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN mangda 4 digit</string>
     <string name="app_lock_enable">Idupang</string>
     <string name="app_lock_disable">Matiang</string>
+    <string name="app_lock_biometrics">Bukak kunci nganggén biometrik</string>
+    <string name="app_lock_use_pin">Anggén PIN</string>
+    <string name="app_lock_change_pin">Uwah PIN</string>
+    <string name="app_lock_current_hint">PIN sané mangkin</string>
+    <string name="settings_app_lock_biometrics">Biometrik</string>
+    <string name="settings_app_lock_biometrics_summary">Bukak kunci nganggén sidik jari utawi prarain</string>
+    <string name="notification_hidden_title">Pabesen anyar</string>
+    <string name="notification_hidden_text">Daging kaengkebang</string>
+    <string name="settings_reminder_title">Panginget sané durung kawacén</string>
+    <string name="settings_reminder_every">Sabilang %1$d menit</string>
+    <string name="settings_reminder_off">Mati</string>
+    <string name="chat_retry_all_failed">Indayang malih pabesen sané gagal</string>
     <string name="settings_blocked_words">Kruna sané kacengkal</string>
     <string name="settings_blocked_words_summary">Ilidang pabesen sané madaging kruna-kruna sané sampun katentuang</string>
     <string name="blocked_words_title">Kruna sané kacengkal</string>

@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Pilih pesan</string>
     <string name="chat_delete_many_title">Hapus %1$d pesan?</string>
     <string name="settings_export_title">Ekspor parsahapan</string>
-    <string name="settings_export_summary">Simpan ma ganup SMS gabe file JSON bani perangkat on</string>
+    <string name="settings_export_summary">Simpan ma ganup SMS pakon MMS gabe file JSON bani perangkat on</string>
     <string name="export_success">Iekspor</string>
     <string name="export_failed">Lang boi i ekspor</string>
     <string name="settings_section_security">Kaho</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN maningon 4 digit</string>
     <string name="app_lock_enable">Hidupkon</string>
     <string name="app_lock_disable">Pamatei</string>
+    <string name="app_lock_biometrics">Buka kunci marhiteihon biometrik</string>
+    <string name="app_lock_use_pin">Manggunahon PIN</string>
+    <string name="app_lock_change_pin">Ubah PIN</string>
+    <string name="app_lock_current_hint">PIN sonari</string>
+    <string name="settings_app_lock_biometrics">Biometrik</string>
+    <string name="settings_app_lock_biometrics_summary">Buka kunci marhitei sidik jari atap bohi</string>
+    <string name="notification_hidden_title">Pesan na baru</string>
+    <string name="notification_hidden_text">Isi na ponop</string>
+    <string name="settings_reminder_title">Pardingatan na lape ibasa</string>
+    <string name="settings_reminder_every">Ganup %1$d min</string>
+    <string name="settings_reminder_off">Libur</string>
+    <string name="chat_retry_all_failed">Coba use pesan na gagal</string>
     <string name="settings_blocked_words">Hata na tarblokir</string>
     <string name="settings_blocked_words_summary">Bunihon ma pesan na marisi hata-hata tertentu</string>
     <string name="blocked_words_title">Hata na tarblokir</string>

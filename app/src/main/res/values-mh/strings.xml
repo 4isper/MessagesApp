@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Kālet ennaan ko</string>
     <string name="chat_delete_many_title">Jolok %1$d ennaan ko?</string>
     <string name="settings_export_title">Kōtlok bwebwenato ko</string>
-    <string name="settings_export_summary">Kōjparok aolep SMS ko einwot juon JSON file ilo device in</string>
+    <string name="settings_export_summary">Kōjparok ao SMS im MMS einwot juon JSON file ilo device in</string>
     <string name="export_success">Kar jilkintok</string>
     <string name="export_failed">Ejjab maroñ in jilkinlok</string>
     <string name="settings_section_security">Kejbarok</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN eo ej aikuj in 4 oran</string>
     <string name="app_lock_enable">Kōjerbal</string>
     <string name="app_lock_disable">Kōjemlok</string>
+    <string name="app_lock_biometrics">Kōpeļļo̧k kōn biometrics</string>
+    <string name="app_lock_use_pin">Kōjerbal PIN</string>
+    <string name="app_lock_change_pin">Ukōt PIN</string>
+    <string name="app_lock_current_hint">PIN eo kiō</string>
+    <string name="settings_app_lock_biometrics">Biometrics</string>
+    <string name="settings_app_lock_biometrics_summary">Kōpeļļo̧k kōn m̧ōttan pein ak mejān</string>
+    <string name="notification_hidden_title">Ennaan eo ekãl</string>
+    <string name="notification_hidden_text">Men ko rej tilekek</string>
+    <string name="settings_reminder_title">Kakememej eo ejjab riiti</string>
+    <string name="settings_reminder_every">Aolep %1$d min</string>
+    <string name="settings_reminder_off">Tumi</string>
+    <string name="chat_retry_all_failed">Bar kajeoñ ennan ko rekar jab jerbal</string>
     <string name="settings_blocked_words">Naan ko rekar bōbrae</string>
     <string name="settings_blocked_words_summary">Tile ennaan ko ewōr jet naan ko ie</string>
     <string name="blocked_words_title">Naan ko rekar bōbrae</string>

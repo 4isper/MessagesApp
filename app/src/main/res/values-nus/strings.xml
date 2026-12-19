@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Kuɛn ruaacni̱</string>
     <string name="chat_delete_many_title">Delete %1$d ruaacni̱?</string>
     <string name="settings_export_title">Ruacni̱ raar</string>
-    <string name="settings_export_summary">Gɔ̱ri SMS diaal ɛ la JSON pai̱l kä di̱bai̱ ɛmɛ</string>
+    <string name="settings_export_summary">Gɔ̱ri SMS kɛnɛ MMS diaal ɛ la JSON pai̱l kä di̱bai̱ ɛmɛ</string>
     <string name="export_success">Ɛkpörted</string>
     <string name="export_failed">/Ka̱n jɛ luäŋ kɛ jäkni</string>
     <string name="settings_section_security">Ga̱ŋ</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN bɛ yi̱k tekɛ di̱jitni̱ da̱ŋ ŋuaan</string>
     <string name="app_lock_enable">Turn on</string>
     <string name="app_lock_disable">Cuɔ̱ŋ</string>
+    <string name="app_lock_biometrics">Käpdɛ raar kɛ baömetrikni̱</string>
+    <string name="app_lock_use_pin">La̱tdɛ PIN</string>
+    <string name="app_lock_change_pin">Gɛri PIN</string>
+    <string name="app_lock_current_hint">PIN in thia̱k</string>
+    <string name="settings_app_lock_biometrics">Baömetrikni̱</string>
+    <string name="settings_app_lock_biometrics_summary">Kämni jɛ piny kɛ yiɛt kiɛ nhiam</string>
+    <string name="notification_hidden_title">Ruac mi̱ pay ben</string>
+    <string name="notification_hidden_text">Kä min ca tɛ̱̈ɛ̱̈</string>
+    <string name="settings_reminder_title">Tiem mi̱ /ka̱n kuɛn</string>
+    <string name="settings_reminder_every">Ɛni̱ %1$d minit</string>
+    <string name="settings_reminder_off">Gäk</string>
+    <string name="chat_retry_all_failed">Ɣɔ̱nɛ ruaacni̱ tin ci̱ pa̱k</string>
     <string name="settings_blocked_words">Rie̱e̱t tin ca gaŋ</string>
     <string name="settings_blocked_words_summary">Te̱m ruaacni̱ tin tekɛ tha̱a̱ŋ rieetni̱</string>
     <string name="blocked_words_title">Rie̱e̱t tin ca gaŋ</string>

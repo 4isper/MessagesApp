@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Elektu mesaĝojn</string>
     <string name="chat_delete_many_title">Ĉu forigi %1$d mesaĝojn?</string>
     <string name="settings_export_title">Eksporti konversaciojn</string>
-    <string name="settings_export_summary">Konservu ĉiujn SMS kiel JSON-dosieron sur ĉi tiu aparato</string>
+    <string name="settings_export_summary">Konservu ĉiujn SMS kaj MMS kiel JSON-dosieron sur ĉi tiu aparato</string>
     <string name="export_success">Eksportita</string>
     <string name="export_failed">Ne eblis eksporti</string>
     <string name="settings_section_security">Sekureco</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN devas esti 4 ciferoj</string>
     <string name="app_lock_enable">Ŝaltu</string>
     <string name="app_lock_disable">Malŝaltu</string>
+    <string name="app_lock_biometrics">Malŝlosu per biometriko</string>
+    <string name="app_lock_use_pin">Uzu PIN</string>
+    <string name="app_lock_change_pin">Ŝanĝu PIN</string>
+    <string name="app_lock_current_hint">Nuna PIN</string>
+    <string name="settings_app_lock_biometrics">Biometriko</string>
+    <string name="settings_app_lock_biometrics_summary">Malŝlosu per fingrospuro aŭ vizaĝo</string>
+    <string name="notification_hidden_title">Nova mesaĝo</string>
+    <string name="notification_hidden_text">Enhavo kaŝita</string>
+    <string name="settings_reminder_title">Nelegita memorigilo</string>
+    <string name="settings_reminder_every">Ĉiu %1$d min</string>
+    <string name="settings_reminder_off">Malŝaltita</string>
+    <string name="chat_retry_all_failed">Reprovi malsukcesajn mesaĝojn</string>
     <string name="settings_blocked_words">Forbaritaj vortoj</string>
     <string name="settings_blocked_words_summary">Kaŝi mesaĝojn kiuj enhavas certajn vortojn</string>
     <string name="blocked_words_title">Forbaritaj vortoj</string>

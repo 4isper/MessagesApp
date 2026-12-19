@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Halamɔ shɛɛ saji</string>
     <string name="chat_delete_many_title">Gbalamɔ %1$d shɛɛ saji?</string>
     <string name="settings_export_title">Tsɔɔmɔ sanegbaai</string>
-    <string name="settings_export_summary">Kɛ SMS fɛɛ ato akɛ JSON faili yɛ tsɔne nɛɛ nɔ</string>
+    <string name="settings_export_summary">Kɛ SMS kɛ MMS fɛɛ ato akɛ JSON faili yɛ tsɔne nɛɛ nɔ</string>
     <string name="export_success">Akɛtee maŋsɛɛ</string>
     <string name="export_failed">Anyɛɛɛ akɛmaje</string>
     <string name="settings_section_security">Henɔ kwɛmɔ</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">Esa akɛ PIN lɛ afee yibɔi ejwɛ</string>
     <string name="app_lock_enable">Suumɔ</string>
     <string name="app_lock_disable">Gbemɔ</string>
+    <string name="app_lock_biometrics">Gbelemɔ kɛ biometrik</string>
+    <string name="app_lock_use_pin">Kɛ PIN atsu nii</string>
+    <string name="app_lock_change_pin">Tsakemɔ PIN</string>
+    <string name="app_lock_current_hint">PIN ni yɔɔ amrɔ nɛɛ</string>
+    <string name="settings_app_lock_biometrics">Biɔmɛtriks</string>
+    <string name="settings_app_lock_biometrics_summary">Gbelemɔ kɛ nine okadi loo hiɛ</string>
+    <string name="notification_hidden_title">Shɛɛ sane hee</string>
+    <string name="notification_hidden_text">Akɛ nibii ni yɔɔ mli lɛ tee</string>
+    <string name="settings_reminder_title">Kaimɔ ni akaneee</string>
+    <string name="settings_reminder_every">Daa %1$d minitii</string>
+    <string name="settings_reminder_off">Gbeenaa</string>
+    <string name="chat_retry_all_failed">Kaa shɛɛ saji ni eyeee omanye lɛ okwɛ ekoŋŋ</string>
     <string name="settings_blocked_words">Wiemɔi ni atsĩ naa</string>
     <string name="settings_blocked_words_summary">Okɛ shɛɛ saji ni wiemɔi komɛi yɔɔ mli lɛ ato</string>
     <string name="blocked_words_title">Wiemɔi ni atsĩ naa</string>

@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Выберыце паведамленні</string>
     <string name="chat_delete_many_title">Выдаліць %1$d паведамленні?</string>
     <string name="settings_export_title">Экспартаваць размовы</string>
-    <string name="settings_export_summary">Захаваць усе SMS у выглядзе файла JSON на гэтай прыладзе</string>
+    <string name="settings_export_summary">Захаваць усе SMS і MMS у выглядзе файла JSON на гэтай прыладзе</string>
     <string name="export_success">Экспартаваны</string>
     <string name="export_failed">Не ўдалося экспартаваць</string>
     <string name="settings_section_security">Бяспека</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN-код павінен складацца з 4 лічбаў</string>
     <string name="app_lock_enable">Уключыце</string>
     <string name="app_lock_disable">Выключыць</string>
+    <string name="app_lock_biometrics">Разблакіроўка з дапамогай біяметрыі</string>
+    <string name="app_lock_use_pin">Выкарыстоўвайце PIN-код</string>
+    <string name="app_lock_change_pin">Змяніць PIN-код</string>
+    <string name="app_lock_current_hint">Бягучы PIN-код</string>
+    <string name="settings_app_lock_biometrics">Біяметрыя</string>
+    <string name="settings_app_lock_biometrics_summary">Разблакіроўка адбіткам пальца або тварам</string>
+    <string name="notification_hidden_title">Новае паведамленне</string>
+    <string name="notification_hidden_text">Змест схаваны</string>
+    <string name="settings_reminder_title">Непрачытаны напамін</string>
+    <string name="settings_reminder_every">Кожную %1$d хв</string>
+    <string name="settings_reminder_off">Выкл</string>
+    <string name="chat_retry_all_failed">Паўтарыць няўдалыя паведамленні</string>
     <string name="settings_blocked_words">Блакаваныя словы</string>
     <string name="settings_blocked_words_summary">Схаваць паведамленні, якія змяшчаюць пэўныя словы</string>
     <string name="blocked_words_title">Блакаваныя словы</string>

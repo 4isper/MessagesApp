@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Mifidiana hafatra</string>
     <string name="chat_delete_many_title">Hamafa hafatra %1$d?</string>
     <string name="settings_export_title">Manondrana resaka</string>
-    <string name="settings_export_summary">Tehirizo ny SMS rehetra ho rakitra JSON amin\'ity fitaovana ity</string>
+    <string name="settings_export_summary">Tehirizo ho rakitra JSON amin\'ity fitaovana ity ny SMS sy MMS rehetra</string>
     <string name="export_success">Naondrana</string>
     <string name="export_failed">Tsy afaka nanondrana</string>
     <string name="settings_section_security">ARO</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN dia tokony ho 4 isa</string>
     <string name="app_lock_enable">Alefaso</string>
     <string name="app_lock_disable">Vonoy</string>
+    <string name="app_lock_biometrics">Sokafy amin\'ny biometrika</string>
+    <string name="app_lock_use_pin">Mampiasà PIN</string>
+    <string name="app_lock_change_pin">Hanova PIN</string>
+    <string name="app_lock_current_hint">PIN ankehitriny</string>
+    <string name="settings_app_lock_biometrics">Biometrika</string>
+    <string name="settings_app_lock_biometrics_summary">Sokafy amin\'ny fanondro na tarehy</string>
+    <string name="notification_hidden_title">Hafatra vaovao</string>
+    <string name="notification_hidden_text">Nafenina ny atiny</string>
+    <string name="settings_reminder_title">Fampahatsiahivana tsy novakiana</string>
+    <string name="settings_reminder_every">Isaky ny %1$d min</string>
+    <string name="settings_reminder_off">NIALA</string>
+    <string name="chat_retry_all_failed">Andramo indray ireo hafatra tsy nahomby</string>
     <string name="settings_blocked_words">Teny voasakana</string>
     <string name="settings_blocked_words_summary">Afeno ny hafatra misy teny sasany</string>
     <string name="blocked_words_title">Teny voasakana</string>

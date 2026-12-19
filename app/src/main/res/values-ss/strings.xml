@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Khetsa imilayeto</string>
     <string name="chat_delete_many_title">Cisha %1$d imilayeto?</string>
     <string name="settings_export_title">Tfumela tingcoco</string>
-    <string name="settings_export_summary">Gcina onkhe ema-SMS njengefayela le-JSON kuledivayisi</string>
+    <string name="settings_export_summary">Gcina onkhe ema-SMS nema-MMS njengefayela le-JSON kuledivayisi</string>
     <string name="export_success">Kutfunyelwe ngaphandle</string>
     <string name="export_failed">Ayikhoni kutfumela ngaphandle</string>
     <string name="settings_section_security">Kuvikeleka</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">I-PIN kumele ibe ngemadijithi langu-4</string>
     <string name="app_lock_enable">Vula</string>
     <string name="app_lock_disable">Cisha</string>
+    <string name="app_lock_biometrics">Vula nge-biometrics</string>
+    <string name="app_lock_use_pin">Sebentisa i-PIN</string>
+    <string name="app_lock_change_pin">Shintsha i-PIN</string>
+    <string name="app_lock_current_hint">I-PIN yamanje</string>
+    <string name="settings_app_lock_biometrics">I-Biometrics</string>
+    <string name="settings_app_lock_biometrics_summary">Vula ngeminwe noma ngebuso</string>
+    <string name="notification_hidden_title">Umlayeto lomusha</string>
+    <string name="notification_hidden_text">Lokucuketfwe kufihlekile</string>
+    <string name="settings_reminder_title">Sikhumbuto lesingakafundvwa</string>
+    <string name="settings_reminder_every">Njalo nge %1$d umzuzu</string>
+    <string name="settings_reminder_off">Cimile</string>
+    <string name="chat_retry_all_failed">Phindza uzame imilayeto lehlulekile</string>
     <string name="settings_blocked_words">Emagama lavinjiwe</string>
     <string name="settings_blocked_words_summary">Fihla imilayeto lecuketse emagama latsite</string>
     <string name="blocked_words_title">Emagama lavinjiwe</string>

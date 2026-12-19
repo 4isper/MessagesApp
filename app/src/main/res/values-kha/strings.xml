@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Jied ia ki khubor</string>
     <string name="chat_delete_many_title">Pynduh %1$d ia ki khubor?</string>
     <string name="settings_export_title">Ki jingiakren shabar</string>
-    <string name="settings_export_summary">Save ia baroh ki SMS kum ka JSON file ha kane ka tiar .</string>
+    <string name="settings_export_summary">Save ia baroh ki SMS bad ki MMS kum ka JSON file ha kane ka tiar .</string>
     <string name="export_success">La shalan shabar</string>
     <string name="export_failed">Ym lah ban phah shabar</string>
     <string name="settings_section_security">Jinglongshngain</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">U PIN u dei ban long 4 dak .</string>
     <string name="app_lock_enable">Pynmeh</string>
     <string name="app_lock_disable">Pynlip</string>
+    <string name="app_lock_biometrics">Plie da ki jingkhein jingdiah</string>
+    <string name="app_lock_use_pin">Pyndonkam ia u PIN</string>
+    <string name="app_lock_change_pin">Pynkylla ia u PIN</string>
+    <string name="app_lock_current_hint">U PIN ba mynta</string>
+    <string name="settings_app_lock_biometrics">Ki jingkhein jingdiah</string>
+    <string name="settings_app_lock_biometrics_summary">Plie da ki dak kti ne ka khmat</string>
+    <string name="notification_hidden_title">Ka khubor bathymmai</string>
+    <string name="notification_hidden_text">La buhrieh ia ka jingdon</string>
+    <string name="settings_reminder_title">Ka jingpynkynmaw bym pat pule</string>
+    <string name="settings_reminder_every">Man la ka %1$d minit</string>
+    <string name="settings_reminder_off">Lip</string>
+    <string name="chat_retry_all_failed">Pyrshang biang ia ki khubor ba la bakla</string>
     <string name="settings_blocked_words">Ki kyntien ba la khang</string>
     <string name="settings_blocked_words_summary">Pynsah ia ki khubor kiba don katto katne ki kyntien .</string>
     <string name="blocked_words_title">Ki kyntien ba la khang</string>

@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">ବାର୍ତ୍ତା ଚୟନ କରନ୍ତୁ |</string>
     <string name="chat_delete_many_title">Delete %1$d messages?</string>
     <string name="settings_export_title">ବାର୍ତ୍ତାଳାପ ରପ୍ତାନି କରନ୍ତୁ |</string>
-    <string name="settings_export_summary">ଏହି ଡିଭାଇସରେ JSON ଫାଇଲ୍ ଭାବରେ ସମସ୍ତ SMS ସଂରକ୍ଷଣ କରନ୍ତୁ |</string>
+    <string name="settings_export_summary">ଏହି ଡିଭାଇସରେ JSON ଫାଇଲ୍ ଭାବରେ ସମସ୍ତ SMS ଏବଂ MMS କୁ ସେଭ୍ କରନ୍ତୁ |</string>
     <string name="export_success">ରପ୍ତାନି ହୋଇଛି |</string>
     <string name="export_failed">ରପ୍ତାନି ହୋଇପାରିଲା ନାହିଁ |</string>
     <string name="settings_section_security">ସୁରକ୍ଷା</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN ନିଶ୍ଚିତ ଭାବରେ 4 ଅଙ୍କ ବିଶିଷ୍ଟ |</string>
     <string name="app_lock_enable">ଟର୍ନ୍ ଅନ୍ କରନ୍ତୁ |</string>
     <string name="app_lock_disable">ବନ୍ଦ କର |</string>
+    <string name="app_lock_biometrics">ବାୟୋମେଟ୍ରିକ୍ସ ସହିତ ଅନଲକ୍ କରନ୍ତୁ |</string>
+    <string name="app_lock_use_pin">PIN ବ୍ୟବହାର କରନ୍ତୁ |</string>
+    <string name="app_lock_change_pin">PIN ପରିବର୍ତ୍ତନ କରନ୍ତୁ |</string>
+    <string name="app_lock_current_hint">ସାମ୍ପ୍ରତିକ PIN |</string>
+    <string name="settings_app_lock_biometrics">ବାୟୋମେଟ୍ରିକ୍ସ |</string>
+    <string name="settings_app_lock_biometrics_summary">ଫିଙ୍ଗର ପ୍ରିଣ୍ଟ କିମ୍ବା ଚେହେରା ସହିତ ଅନଲକ୍ କରନ୍ତୁ |</string>
+    <string name="notification_hidden_title">ନୂତନ ବାର୍ତ୍ତା |</string>
+    <string name="notification_hidden_text">ବିଷୟବସ୍ତୁ ଲୁକ୍କାୟିତ |</string>
+    <string name="settings_reminder_title">ପ read ାଯାଇଥିବା ସ୍ମାରକ</string>
+    <string name="settings_reminder_every">Every %1$d min</string>
+    <string name="settings_reminder_off">ବନ୍ଦ</string>
+    <string name="chat_retry_all_failed">ବିଫଳ ସନ୍ଦେଶଗୁଡ଼ିକୁ ପୁନ ry ଚେଷ୍ଟା କରନ୍ତୁ |</string>
     <string name="settings_blocked_words">ଅବରୋଧିତ ଶବ୍ଦଗୁଡିକ |</string>
     <string name="settings_blocked_words_summary">ନିର୍ଦ୍ଦିଷ୍ଟ ଶବ୍ଦ ଧାରଣ କରିଥିବା ସନ୍ଦେଶଗୁଡ଼ିକୁ ଲୁଚାନ୍ତୁ |</string>
     <string name="blocked_words_title">ଅବରୋଧିତ ଶବ୍ଦଗୁଡିକ |</string>

@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Xaiv cov lus</string>
     <string name="chat_delete_many_title">Rho tawm %1$d cov lus?</string>
     <string name="settings_export_title">Export kev sib tham</string>
-    <string name="settings_export_summary">Txuag tag nrho SMS ua JSON cov ntaub ntawv ntawm lub cuab yeej no</string>
+    <string name="settings_export_summary">Txuag tag nrho SMS thiab MMS ua JSON cov ntaub ntawv ntawm lub cuab yeej no</string>
     <string name="export_success">Exported</string>
     <string name="export_failed">Export tsis tau</string>
     <string name="settings_section_security">Kev ruaj ntseg</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN yuav tsum yog 4 tus lej</string>
     <string name="app_lock_enable">Qhib</string>
     <string name="app_lock_disable">Tua tawm</string>
+    <string name="app_lock_biometrics">Xauv nrog biometrics</string>
+    <string name="app_lock_use_pin">Siv tus PIN</string>
+    <string name="app_lock_change_pin">Hloov tus PIN</string>
+    <string name="app_lock_current_hint">Tus PIN tam sim no</string>
+    <string name="settings_app_lock_biometrics">Biometrics</string>
+    <string name="settings_app_lock_biometrics_summary">Xauv nrog ntiv tes lossis ntsej muag</string>
+    <string name="notification_hidden_title">Xov xwm tshiab</string>
+    <string name="notification_hidden_text">Cov ntsiab lus zais</string>
+    <string name="settings_reminder_title">Ceeb toom tsis tau nyeem</string>
+    <string name="settings_reminder_every">Txhua %1$d min</string>
+    <string name="settings_reminder_off">Tawm</string>
+    <string name="chat_retry_all_failed">Rov sim cov lus ua tsis tiav</string>
     <string name="settings_blocked_words">Thaiv cov lus</string>
     <string name="settings_blocked_words_summary">Nkaum cov lus uas muaj qee cov lus</string>
     <string name="blocked_words_title">Thaiv cov lus</string>

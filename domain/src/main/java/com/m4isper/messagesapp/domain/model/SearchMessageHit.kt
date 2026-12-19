@@ -8,4 +8,5 @@ data class SearchMessageHit(
     val body: String,
     val timestampMillis: Long,
     val senderLabel: String = "",
+    val isMms: Boolean = false,
 )

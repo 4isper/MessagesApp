@@ -11,10 +11,13 @@ import android.net.Uri
 internal object SmsUris {
     val SMS: Uri = Uri.parse("content://sms")
     val MMS: Uri = Uri.parse("content://mms")
+    val MMS_PART: Uri = Uri.parse("content://mms/part")
     val CONVERSATIONS: Uri = Uri.parse("content://mms-sms/conversations")
     val CANONICAL_ADDRESSES: Uri = Uri.parse("content://mms-sms/canonical-addresses")
 
     fun thread(threadId: Long): Uri = ContentUris.withAppendedId(CONVERSATIONS, threadId)
+
+    fun mmsAddr(mmsId: Long): Uri = Uri.parse("content://mms/$mmsId/addr")
 }
 
 internal object SmsColumns {

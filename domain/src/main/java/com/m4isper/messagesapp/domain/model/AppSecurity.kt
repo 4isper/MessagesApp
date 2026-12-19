@@ -5,4 +5,6 @@ data class AppSecurity(
     val appLockEnabled: Boolean = false,
     val pinHash: String = "",
     val secureWindow: Boolean = false,
+    /** Разрешить разблокировку отпечатком или лицом, когда она доступна на устройстве. */
+    val appLockBiometrics: Boolean = false,
 )

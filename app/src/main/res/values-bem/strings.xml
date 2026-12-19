@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Saleni amashiwi</string>
     <string name="chat_delete_many_title">Fuuta amashiwi %1$d?</string>
     <string name="settings_export_title">Ukutuma imilandile kunse</string>
-    <string name="settings_export_summary">Sungeni ama SMS yonse nga failo ya JSON pali ici cibombelo</string>
+    <string name="settings_export_summary">Sungeni amashiwi yonse aya SMS na MMS nga failo ya JSON pali ici cibombelo</string>
     <string name="export_success">Ukutuma kunse</string>
     <string name="export_failed">Teti cikonke ukutuma kunse</string>
     <string name="settings_section_security">Ubucingo</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN ilingile ukuba amanambala 4</string>
     <string name="app_lock_enable">Aseni</string>
     <string name="app_lock_disable">Ima</string>
+    <string name="app_lock_biometrics">Isuleni ukubomfya ifipimo fya bumi</string>
+    <string name="app_lock_use_pin">Bomfyeni PIN</string>
+    <string name="app_lock_change_pin">Cinjeni PIN</string>
+    <string name="app_lock_current_hint">PIN iya nomba</string>
+    <string name="settings_app_lock_biometrics">Imitantikile ya bumi</string>
+    <string name="settings_app_lock_biometrics_summary">Isuleni ukubomfya ifishibilo fya minwe nangula icinso</string>
+    <string name="notification_hidden_title">Imbila iipya</string>
+    <string name="notification_hidden_text">Ifilesangwamo fyafisama</string>
+    <string name="settings_reminder_title">Icibukisho icishibelengele</string>
+    <string name="settings_reminder_every">Cila %1$d mineti</string>
+    <string name="settings_reminder_off">Ukuleka</string>
+    <string name="chat_retry_all_failed">Esheni nakabili amashiwi ayafilwa</string>
     <string name="settings_blocked_words">Amashiwi ayashingulwikwa</string>
     <string name="settings_blocked_words_summary">Fiseni amashiwi ayakwata amashiwi yamo</string>
     <string name="blocked_words_title">Amashiwi ayashingulwikwa</string>

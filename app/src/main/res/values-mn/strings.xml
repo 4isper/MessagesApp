@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Зурвасуудыг сонгоно уу</string>
     <string name="chat_delete_many_title">%1$d мессежийг устгах уу?</string>
     <string name="settings_export_title">Харилцан яриаг экспортлох</string>
-    <string name="settings_export_summary">Энэ төхөөрөмж дээр бүх SMS-г JSON файл болгон хадгална уу</string>
+    <string name="settings_export_summary">Бүх SMS болон MMS-ийг энэ төхөөрөмж дээр JSON файл болгон хадгална уу</string>
     <string name="export_success">Экспортолсон</string>
     <string name="export_failed">Экспорт хийж чадсангүй</string>
     <string name="settings_section_security">Аюулгүй байдал</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">ПИН код 4 оронтой байх ёстой</string>
     <string name="app_lock_enable">Асаах</string>
     <string name="app_lock_disable">Унтраах</string>
+    <string name="app_lock_biometrics">Биометрийн тусламжтайгаар түгжээг тайл</string>
+    <string name="app_lock_use_pin">ПИН код ашиглана уу</string>
+    <string name="app_lock_change_pin">ПИН код солих</string>
+    <string name="app_lock_current_hint">Одоогийн ПИН</string>
+    <string name="settings_app_lock_biometrics">Биометр</string>
+    <string name="settings_app_lock_biometrics_summary">Хурууны хээ эсвэл царайгаар түгжээг тайл</string>
+    <string name="notification_hidden_title">Шинэ мессеж</string>
+    <string name="notification_hidden_text">Агуулгыг нуусан</string>
+    <string name="settings_reminder_title">Уншаагүй сануулагч</string>
+    <string name="settings_reminder_every">%1$d минут тутамд</string>
+    <string name="settings_reminder_off">Унтраах</string>
+    <string name="chat_retry_all_failed">Амжилтгүй мессежүүдийг дахин оролдоно уу</string>
     <string name="settings_blocked_words">Хаагдсан үгс</string>
     <string name="settings_blocked_words_summary">Тодорхой үг агуулсан мессежүүдийг нуу</string>
     <string name="blocked_words_title">Хаагдсан үгс</string>

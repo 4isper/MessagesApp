@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">বাৰ্তাসমূহ নিৰ্ব্বাচন কৰক</string>
     <string name="chat_delete_many_title">%1$d বাৰ্তাসমূহ মচি পেলাওক?</string>
     <string name="settings_export_title">কথোপকথন ৰপ্তানি কৰক</string>
-    <string name="settings_export_summary">এই ডিভাইচত সকলো SMS এটা JSON ফাইল হিচাপে সংৰক্ষণ কৰক</string>
+    <string name="settings_export_summary">এই ডিভাইচত সকলো SMS আৰু MMS এটা JSON ফাইল হিচাপে সংৰক্ষণ কৰক</string>
     <string name="export_success">ৰপ্তানি কৰা হৈছে</string>
     <string name="export_failed">ৰপ্তানি কৰিব পৰা নগ\'ল</string>
     <string name="settings_section_security">সুৰক্ষা</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">পিন ৪ সংখ্যা হ’ব লাগিব</string>
     <string name="app_lock_enable">অন ​​কৰক</string>
     <string name="app_lock_disable">বন্ধ কৰক</string>
+    <string name="app_lock_biometrics">বায়’মেট্ৰিক্সৰ সৈতে আনলক</string>
+    <string name="app_lock_use_pin">পিন ব্যৱহাৰ কৰক</string>
+    <string name="app_lock_change_pin">পিন সলনি কৰক</string>
+    <string name="app_lock_current_hint">বৰ্তমানৰ পিন</string>
+    <string name="settings_app_lock_biometrics">বায়’মেট্ৰিক্স</string>
+    <string name="settings_app_lock_biometrics_summary">আঙুলিৰ ছাপ বা মুখৰ সৈতে আনলক কৰক</string>
+    <string name="notification_hidden_title">নতুন বাৰ্তা</string>
+    <string name="notification_hidden_text">বিষয়বস্তু লুকুৱাই ৰখা হৈছে</string>
+    <string name="settings_reminder_title">অপঠন সোঁৱৰাই দিয়া</string>
+    <string name="settings_reminder_every">প্ৰতিটো %1$d মিনিট</string>
+    <string name="settings_reminder_off">বন্ধ কৰা</string>
+    <string name="chat_retry_all_failed">বিফল বাৰ্তাসমূহ পুনৰ চেষ্টা কৰক</string>
     <string name="settings_blocked_words">ব্লক কৰা শব্দ</string>
     <string name="settings_blocked_words_summary">কিছুমান বিশেষ শব্দ থকা বাৰ্তা লুকুৱাওক</string>
     <string name="blocked_words_title">ব্লক কৰা শব্দ</string>

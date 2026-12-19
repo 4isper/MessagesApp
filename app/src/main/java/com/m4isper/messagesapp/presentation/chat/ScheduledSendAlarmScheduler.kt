@@ -15,11 +15,19 @@ import dev.zacsweers.metro.SingleIn
 class ScheduledSendAlarmScheduler(
     private val context: Context,
 ) {
-    fun schedule(message: ScheduledMessage) {
+    fun schedule(message: ScheduledMessage) = scheduleAt(message, message.sendAtMillis)
+
+    /** Повтор после временного отказа (нет сети/SIM): сообщение остаётся в списке и ждёт. */
+    fun scheduleRetry(message: ScheduledMessage) = scheduleAt(message, System.currentTimeMillis() + RETRY_DELAY_MS)
+
+    fun scheduleAt(
+        message: ScheduledMessage,
+        triggerAtMillis: Long,
+    ) {
         val alarm = context.getSystemService(AlarmManager::class.java) ?: return
         alarm.setAndAllowWhileIdle(
             AlarmManager.RTC_WAKEUP,
-            message.sendAtMillis,
+            triggerAtMillis,
             pendingIntent(message, PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE),
         )
     }
@@ -51,9 +59,15 @@ class ScheduledSendAlarmScheduler(
                 putExtra(ScheduledSendReceiver.EXTRA_ID, message.id)
                 putExtra(ScheduledSendReceiver.EXTRA_ADDRESS, message.address)
                 putExtra(ScheduledSendReceiver.EXTRA_BODY, message.body)
+                putExtra(ScheduledSendReceiver.EXTRA_SEND_AT, message.sendAtMillis)
                 message.subscriptionId?.let { putExtra(ScheduledSendReceiver.EXTRA_SUBSCRIPTION_ID, it) }
                 message.threadId?.let { putExtra(ScheduledSendReceiver.EXTRA_THREAD_ID, it) }
             }
         return PendingIntent.getBroadcast(context, message.id.hashCode(), intent, flags)
+    }
+
+    companion object {
+        /** Пауза перед повтором отклонённой отправки. */
+        const val RETRY_DELAY_MS = 60_000L
     }
 }

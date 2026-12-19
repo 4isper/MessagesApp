@@ -1,0 +1,61 @@
+package com.m4isper.messagesapp.domain
+
+import com.m4isper.messagesapp.domain.model.AppSettings
+import com.m4isper.messagesapp.domain.model.UnreadReminder
+import com.m4isper.messagesapp.domain.repository.SettingsStore
+import com.m4isper.messagesapp.domain.usecase.SetUnreadReminderMinutesUseCase
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.test.runTest
+import org.junit.jupiter.api.Assertions.assertEquals
+import org.junit.jupiter.api.Test
+
+class UnreadReminderTest {
+    private class FakeSettingsStore : SettingsStore {
+        val state = MutableStateFlow(AppSettings())
+
+        override fun observeSettings(): Flow<AppSettings> = state
+
+        override suspend fun setThemeMode(mode: com.m4isper.messagesapp.domain.model.ThemeMode) = Unit
+
+        override suspend fun setDynamicColor(enabled: Boolean) = Unit
+
+        override suspend fun setNotificationsEnabled(enabled: Boolean) = Unit
+
+        override suspend fun setDefaultSimId(subscriptionId: Int?) = Unit
+
+        override suspend fun setAppLanguage(language: String) = Unit
+
+        override suspend fun setSwipeStartAction(action: com.m4isper.messagesapp.domain.model.SwipeAction) = Unit
+
+        override suspend fun setSwipeEndAction(action: com.m4isper.messagesapp.domain.model.SwipeAction) = Unit
+
+        override suspend fun setUnreadReminderMinutes(minutes: Int) {
+            state.value = state.value.copy(unreadReminderMinutes = minutes)
+        }
+    }
+
+    @Test
+    fun `default is five minutes and off is a valid option`() {
+        assertEquals(5, AppSettings().unreadReminderMinutes)
+        assertEquals(0, UnreadReminder.OFF)
+        assertEquals(5, UnreadReminder.normalize(999))
+    }
+
+    @Test
+    fun `use case saves supported intervals and ignores unknown ones`() =
+        runTest {
+            val store = FakeSettingsStore()
+            val setInterval = SetUnreadReminderMinutesUseCase(store)
+
+            setInterval(15)
+            assertEquals(15, store.observeSettings().first().unreadReminderMinutes)
+
+            setInterval(7)
+            assertEquals(15, store.observeSettings().first().unreadReminderMinutes)
+
+            setInterval(0)
+            assertEquals(0, store.observeSettings().first().unreadReminderMinutes)
+        }
+}

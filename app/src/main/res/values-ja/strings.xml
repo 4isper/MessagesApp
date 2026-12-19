@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">メッセージの選択</string>
     <string name="chat_delete_many_title">%1$d 件のメッセージを削除しますか?</string>
     <string name="settings_export_title">会話をエクスポートする</string>
-    <string name="settings_export_summary">すべての SMS を JSON ファイルとしてこのデバイスに保存します</string>
+    <string name="settings_export_summary">すべての SMS と MMS を JSON ファイルとしてこのデバイスに保存します</string>
     <string name="export_success">輸出済み</string>
     <string name="export_failed">エクスポートできませんでした</string>
     <string name="settings_section_security">安全</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN は 4 桁である必要があります</string>
     <string name="app_lock_enable">オンにする</string>
     <string name="app_lock_disable">消す</string>
+    <string name="app_lock_biometrics">生体認証でロックを解除する</string>
+    <string name="app_lock_use_pin">PINを使用する</string>
+    <string name="app_lock_change_pin">PINの変更</string>
+    <string name="app_lock_current_hint">現在のPIN</string>
+    <string name="settings_app_lock_biometrics">生体認証</string>
+    <string name="settings_app_lock_biometrics_summary">指紋または顔でロックを解除する</string>
+    <string name="notification_hidden_title">新しいメッセージ</string>
+    <string name="notification_hidden_text">非表示のコンテンツ</string>
+    <string name="settings_reminder_title">未読リマインダー</string>
+    <string name="settings_reminder_every">%1$d 分ごと</string>
+    <string name="settings_reminder_off">オフ</string>
+    <string name="chat_retry_all_failed">失敗したメッセージを再試行する</string>
     <string name="settings_blocked_words">ブロックされた単語</string>
     <string name="settings_blocked_words_summary">特定の単語を含むメッセージを非表示にする</string>
     <string name="blocked_words_title">ブロックされた単語</string>

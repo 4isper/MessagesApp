@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Selectați mesajele</string>
     <string name="chat_delete_many_title">Ștergeți %1$d mesaje?</string>
     <string name="settings_export_title">Exportați conversații</string>
-    <string name="settings_export_summary">Salvați toate SMS-urile ca fișier JSON pe acest dispozitiv</string>
+    <string name="settings_export_summary">Salvați toate SMS-urile și MMS-urile ca fișier JSON pe acest dispozitiv</string>
     <string name="export_success">Exportat</string>
     <string name="export_failed">Nu s-a putut exporta</string>
     <string name="settings_section_security">Securitate</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN-ul trebuie să aibă 4 cifre</string>
     <string name="app_lock_enable">Porniți</string>
     <string name="app_lock_disable">Opriți</string>
+    <string name="app_lock_biometrics">Deblocați cu biometrie</string>
+    <string name="app_lock_use_pin">Utilizați codul PIN</string>
+    <string name="app_lock_change_pin">Schimbați codul PIN</string>
+    <string name="app_lock_current_hint">PIN curent</string>
+    <string name="settings_app_lock_biometrics">Biometrie</string>
+    <string name="settings_app_lock_biometrics_summary">Deblocați cu amprenta sau cu fața</string>
+    <string name="notification_hidden_title">Mesaj nou</string>
+    <string name="notification_hidden_text">Conținut ascuns</string>
+    <string name="settings_reminder_title">Memento necitit</string>
+    <string name="settings_reminder_every">La fiecare %1$d min</string>
+    <string name="settings_reminder_off">Oprit</string>
+    <string name="chat_retry_all_failed">Reîncercați mesajele eșuate</string>
     <string name="settings_blocked_words">Cuvinte blocate</string>
     <string name="settings_blocked_words_summary">Ascundeți mesajele care conțin anumite cuvinte</string>
     <string name="blocked_words_title">Cuvinte blocate</string>

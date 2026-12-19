@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Soro asango .</string>
     <string name="chat_delete_many_title">Effacé %1$d ti asango?</string>
     <string name="settings_export_title">Exporté alisoro .</string>
-    <string name="settings_export_summary">Bata a-SMS kue tongana mbeni fichier JSON na ndo ti appareil so .</string>
+    <string name="settings_export_summary">Bata a-SMS na a-MMS kue tongana mbeni fichier JSON na ndo ti appareil so .</string>
     <string name="export_success">A tokua ni</string>
     <string name="export_failed">A lingbi ti tokua ni pëpe</string>
     <string name="settings_section_security">Batango ti aye</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">A lingbi PIN ni aduti na chiffre 4 .</string>
     <string name="app_lock_enable">Zia .</string>
     <string name="app_lock_disable">Zia .</string>
+    <string name="app_lock_biometrics">Zia na biométrie .</string>
+    <string name="app_lock_use_pin">Lo PIN .</string>
+    <string name="app_lock_change_pin">Changé PIN</string>
+    <string name="app_lock_current_hint">PIN ti fadeso</string>
+    <string name="settings_app_lock_biometrics">Biométrie</string>
+    <string name="settings_app_lock_biometrics_summary">Zia ni na empreinte ti maboko wala na lê ti zo .</string>
+    <string name="notification_hidden_title">Fini tokua</string>
+    <string name="notification_hidden_text">A honde atënë ti yâ ni</string>
+    <string name="settings_reminder_title">Dango bê so a diko ni pëpe</string>
+    <string name="settings_reminder_every">Na yâ ti %1$d oko oko</string>
+    <string name="settings_reminder_off">Zia lege ni</string>
+    <string name="chat_retry_all_failed">Kiri mo tara asango so ahon pëpe .</string>
     <string name="settings_blocked_words">Atënë so a kanga lege na ni .</string>
     <string name="settings_blocked_words_summary">Honde asango so ambeni tënë ayeke na yâ ni .</string>
     <string name="blocked_words_title">Atënë so a kanga lege na ni .</string>

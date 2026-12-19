@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Pilei pesan</string>
     <string name="chat_delete_many_title">Hapus %1$d pesan?</string>
     <string name="settings_export_title">Pa\'bicaraang ekspor</string>
-    <string name="settings_export_summary">Simpan ngasengi SMS salaku file JSON ri anne perangkat</string>
+    <string name="settings_export_summary">Simpan ngasengi SMS siagang MMS salaku file JSON ri anne perangkat</string>
     <string name="export_success">Niekspor</string>
     <string name="export_failed">takkulleai ni ekspor</string>
     <string name="settings_section_security">Keamanan</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN musti 4 digit</string>
     <string name="app_lock_enable">Nyala</string>
     <string name="app_lock_disable">matei</string>
+    <string name="app_lock_biometrics">Buka kunci siagang biometrik</string>
+    <string name="app_lock_use_pin">Pakei PIN</string>
+    <string name="app_lock_change_pin">Pinra PIN</string>
+    <string name="app_lock_current_hint">PIN kamma kammayya anne</string>
+    <string name="settings_app_lock_biometrics">Biometrik</string>
+    <string name="settings_app_lock_biometrics_summary">Buka kunci siagang sidik jari atau rupanna</string>
+    <string name="notification_hidden_title">Pappasanna beru</string>
+    <string name="notification_hidden_text">Kontenna taccokko</string>
+    <string name="settings_reminder_title">pappakainga tenayapa nibaca</string>
+    <string name="settings_reminder_every">massing-massing %1$d min</string>
+    <string name="settings_reminder_off">Mate</string>
+    <string name="chat_retry_all_failed">Cobai pole pesan gagal</string>
     <string name="settings_blocked_words">kana-kana niblokir</string>
     <string name="settings_blocked_words_summary">Ancokkoi pappasang niaka bonena kana-kana mattantua</string>
     <string name="blocked_words_title">kana-kana niblokir</string>

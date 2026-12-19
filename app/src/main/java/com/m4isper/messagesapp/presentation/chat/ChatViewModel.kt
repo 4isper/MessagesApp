@@ -240,20 +240,19 @@ class ChatViewModel(
         extraAddresses: List<String> = emptyList(),
     ) {
         val normalizedThreadId = threadId?.takeIf { it > 0 }
+        val normalizedAddress = address?.trim()?.takeIf { it.isNotBlank() }
+        val extras =
+            extraAddresses
+                .map { it.trim() }
+                .filter { it.isNotBlank() && it != normalizedAddress }
+                .distinct()
         val next =
             ChatTarget(
                 threadId = normalizedThreadId,
-                address = address?.takeIf { it.isNotBlank() },
+                address = normalizedAddress,
                 title = title.takeIf { it.isNotBlank() } ?: address.orEmpty(),
                 contactId = contactId,
-                extraAddresses =
-                    if (normalizedThreadId ==
-                        null
-                    ) {
-                        extraAddresses.filter { it.isNotBlank() }
-                    } else {
-                        emptyList()
-                    },
+                extraAddresses = extras,
             )
         if (target.value == next) {
             applyPrefill(next, prefill)
@@ -375,6 +374,27 @@ class ChatViewModel(
                 is SendMessageResult.Queued -> Unit
                 is SendMessageResult.Rejected -> event.value = ChatEvent.SendFailed(result.reason)
             }
+        }
+    }
+
+    /** Повторяет все неудачные исходящие сообщения открытого диалога. */
+    fun retryAllFailed() {
+        val failed =
+            (uiState.value.content as? Loadable.Content)
+                ?.data
+                .orEmpty()
+                .filter { message ->
+                    message.isOutgoing && !message.isMms && message.status == MessageStatus.FAILED
+                }
+        if (failed.isEmpty()) return
+        val effectiveSim = resolveEffectiveSim(chosenSimId.value, settings.value.defaultSimId, sims.value)
+        viewModelScope.launch {
+            var rejection: SendFailureReason? = null
+            for (message in failed) {
+                val result = retryMessageUseCase(message, effectiveSim)
+                if (result is SendMessageResult.Rejected && rejection == null) rejection = result.reason
+            }
+            rejection?.let { reason -> event.value = ChatEvent.SendFailed(reason) }
         }
     }
 

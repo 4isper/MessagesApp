@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Khetha melaetsa</string>
     <string name="chat_delete_many_title">Hlakola %1$d melaetsa?</string>
     <string name="settings_export_title">Romella lipuisano</string>
-    <string name="settings_export_summary">Boloka li-SMS kaofela joalo ka faele ea JSON sesebelisoa sena</string>
+    <string name="settings_export_summary">Boloka li-SMS le MMS kaofela joalo ka faele ea JSON sesebelisoa sena</string>
     <string name="export_success">E rometsoe</string>
     <string name="export_failed">Ha e khone ho romela kantle</string>
     <string name="settings_section_security">Tshireletso</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN e tlameha ho ba linomoro tse 4</string>
     <string name="app_lock_enable">Bulela</string>
     <string name="app_lock_disable">Koala</string>
+    <string name="app_lock_biometrics">Notlolla ka biometrics</string>
+    <string name="app_lock_use_pin">Sebelisa PIN</string>
+    <string name="app_lock_change_pin">Fetola PIN</string>
+    <string name="app_lock_current_hint">PIN ea hajoale</string>
+    <string name="settings_app_lock_biometrics">Biometrics</string>
+    <string name="settings_app_lock_biometrics_summary">Notlolla ka menoana kapa sefahleho</string>
+    <string name="notification_hidden_title">Molaetsa o mocha</string>
+    <string name="notification_hidden_text">Litaba li patiloe</string>
+    <string name="settings_reminder_title">Khopotso e sa baloang</string>
+    <string name="settings_reminder_every">Motsotso o mong le o mong o %1$d</string>
+    <string name="settings_reminder_off">E tima</string>
+    <string name="chat_retry_all_failed">Leka hape melaetsa e hlolehileng</string>
     <string name="settings_blocked_words">Mantsoe a koetsoeng</string>
     <string name="settings_blocked_words_summary">Pata melaetsa e nang le mantsoe a itseng</string>
     <string name="blocked_words_title">Mantsoe a koetsoeng</string>

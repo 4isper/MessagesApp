@@ -3,6 +3,7 @@ package com.m4isper.messagesapp.data.settings
 import com.m4isper.messagesapp.domain.model.AppSettings
 import com.m4isper.messagesapp.domain.model.SwipeAction
 import com.m4isper.messagesapp.domain.model.ThemeMode
+import com.m4isper.messagesapp.domain.model.UnreadReminder
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertEquals
@@ -105,5 +106,21 @@ class SharedPrefsSettingsStoreTest {
             val restored = SharedPrefsSettingsStore(context).observeSettings().first()
             assertEquals(SwipeAction.DEFAULT_START, restored.swipeStartAction)
             assertEquals(SwipeAction.DEFAULT_END, restored.swipeEndAction)
+        }
+
+    @Test
+    fun `unread reminder interval survives a new store instance and rejects unknown values`() =
+        runBlocking {
+            val store = SharedPrefsSettingsStore(context)
+            assertEquals(UnreadReminder.DEFAULT_MINUTES, store.observeSettings().first().unreadReminderMinutes)
+
+            store.setUnreadReminderMinutes(15)
+            assertEquals(15, SharedPrefsSettingsStore(context).observeSettings().first().unreadReminderMinutes)
+
+            store.setUnreadReminderMinutes(7)
+            assertEquals(UnreadReminder.DEFAULT_MINUTES, store.observeSettings().first().unreadReminderMinutes)
+
+            store.setUnreadReminderMinutes(0)
+            assertEquals(0, SharedPrefsSettingsStore(context).observeSettings().first().unreadReminderMinutes)
         }
 }

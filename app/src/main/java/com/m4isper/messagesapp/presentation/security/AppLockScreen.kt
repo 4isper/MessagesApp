@@ -1,6 +1,9 @@
 package com.m4isper.messagesapp.presentation.security
 
 import androidx.annotation.StringRes
+import androidx.biometric.AuthenticationRequest
+import androidx.biometric.AuthenticationRequest.Companion.biometricRequest
+import androidx.biometric.compose.rememberAuthenticationLauncher
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
@@ -14,6 +17,7 @@ import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
@@ -25,11 +29,13 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.unit.dp
+import androidx.lifecycle.compose.LifecycleResumeEffect
 import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.domain.security.PIN_LENGTH
 import com.m4isper.messagesapp.domain.security.hashPin
@@ -41,9 +47,35 @@ fun AppLockScreen(
     pinHash: String,
     onUnlocked: () -> Unit,
     modifier: Modifier = Modifier,
+    biometricsEnabled: Boolean = false,
 ) {
     var pin by remember { mutableStateOf("") }
     var wrong by remember { mutableStateOf(false) }
+    val context = LocalContext.current
+    val biometricActive = biometricsEnabled && remember(context) { biometricsAvailable(context) }
+    val promptTitle = stringResource(R.string.app_lock_title)
+    val usePinText = stringResource(R.string.app_lock_use_pin)
+    val request =
+        remember(promptTitle, usePinText) {
+            biometricRequest(
+                title = promptTitle,
+                AuthenticationRequest.Biometric.Fallback.CustomOption(text = usePinText),
+            ) {}
+        }
+    val biometricLauncher =
+        rememberAuthenticationLauncher { result ->
+            if (result.isSuccess()) onUnlocked()
+            // Отмена или «Ввести PIN» оставляют пользователя на поле PIN.
+        }
+    val showBiometricPrompt: () -> Unit = { biometricLauncher.launch(request) }
+    if (biometricActive) {
+        // При входе в блокировку и при возврате из фона системный промпт показывается сам;
+        // кнопка ниже повторяет его, если пользователь выбрал ввод PIN.
+        LifecycleResumeEffect(biometricActive) {
+            showBiometricPrompt()
+            onPauseOrDispose { }
+        }
+    }
     Surface(modifier = modifier.fillMaxSize(), color = MaterialTheme.colorScheme.surface) {
         Column(
             modifier = Modifier.fillMaxSize().padding(24.dp).testTag("app_lock_screen"),
@@ -95,6 +127,14 @@ fun AppLockScreen(
                 modifier = Modifier.padding(top = 16.dp).testTag("app_lock_unlock"),
             ) {
                 Text(stringResource(R.string.app_lock_unlock))
+            }
+            if (biometricActive) {
+                OutlinedButton(
+                    onClick = showBiometricPrompt,
+                    modifier = Modifier.padding(top = 8.dp).testTag("app_lock_biometrics"),
+                ) {
+                    Text(stringResource(R.string.app_lock_biometrics))
+                }
             }
         }
     }
@@ -185,6 +225,86 @@ fun AppLockDialog(
                 modifier = Modifier.testTag("app_lock_confirm"),
             ) {
                 Text(stringResource(if (enabled) R.string.app_lock_disable else R.string.app_lock_enable))
+            }
+        },
+        dismissButton = {
+            TextButton(onClick = onDismiss) { Text(stringResource(R.string.cancel)) }
+        },
+    )
+}
+
+/** Диалог смены PIN при включённой блокировке: текущий PIN и новый с подтверждением. */
+@Composable
+fun ChangePinDialog(
+    pinHash: String,
+    onChange: (currentPin: String, newPin: String) -> Unit,
+    onDismiss: () -> Unit,
+) {
+    var current by remember { mutableStateOf("") }
+    var pin by remember { mutableStateOf("") }
+    var confirm by remember { mutableStateOf("") }
+    var error by remember { mutableStateOf<Int?>(null) }
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        title = { Text(stringResource(R.string.app_lock_change_pin)) },
+        text = {
+            Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                PinField(
+                    value = current,
+                    onValueChange = {
+                        current = it
+                        error = null
+                    },
+                    label = stringResource(R.string.app_lock_current_hint),
+                    tag = "app_lock_current_pin",
+                )
+                PinField(
+                    value = pin,
+                    onValueChange = {
+                        pin = it
+                        error = null
+                    },
+                    label = stringResource(R.string.app_lock_set_hint),
+                    tag = "app_lock_new_pin",
+                )
+                PinField(
+                    value = confirm,
+                    onValueChange = {
+                        confirm = it
+                        error = null
+                    },
+                    label = stringResource(R.string.app_lock_confirm_hint),
+                    tag = "app_lock_confirm_pin",
+                )
+                error?.let { message ->
+                    Text(
+                        text = stringResource(message),
+                        color = MaterialTheme.colorScheme.error,
+                        style = MaterialTheme.typography.bodySmall,
+                    )
+                }
+            }
+        },
+        confirmButton = {
+            TextButton(
+                onClick = {
+                    val validation =
+                        if (hashPin(current) != pinHash) {
+                            R.string.app_lock_wrong_pin
+                        } else {
+                            validateNewPin(pin, confirm)
+                        }
+                    if (validation == null) {
+                        onChange(current, pin)
+                        onDismiss()
+                    } else {
+                        error = validation
+                    }
+                },
+                enabled = current.length == PIN_LENGTH && pin.length == PIN_LENGTH && confirm.length == PIN_LENGTH,
+                modifier = Modifier.testTag("app_lock_change_confirm"),
+            ) {
+                Text(stringResource(R.string.app_lock_change_pin))
             }
         },
         dismissButton = {

@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Tannal mesaas yi</string>
     <string name="chat_delete_many_title">efaase %1$d mesaas yi?</string>
     <string name="settings_export_title">Export waxtaan yi</string>
-    <string name="settings_export_summary">Sanc bépp SMS ci fichier JSON ci aparey bii</string>
+    <string name="settings_export_summary">Sanc bépp SMS ak MMS ci fichier JSON ci aparey bii</string>
     <string name="export_success">Exporté</string>
     <string name="export_failed">Mënu ñu yóbbu</string>
     <string name="settings_section_security">Kaarànge</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN warna am 4 araf</string>
     <string name="app_lock_enable">Taalal</string>
     <string name="app_lock_disable">Fatt</string>
+    <string name="app_lock_biometrics">Tijji ak biometrik</string>
+    <string name="app_lock_use_pin">Jëfandikool PIN</string>
+    <string name="app_lock_change_pin">Soppi PIN</string>
+    <string name="app_lock_current_hint">PIN bi fi nekk</string>
+    <string name="settings_app_lock_biometrics">Biometrik</string>
+    <string name="settings_app_lock_biometrics_summary">Tijji ak emprent baraam wala kanam</string>
+    <string name="notification_hidden_title">Mesaas bu bees</string>
+    <string name="notification_hidden_text">Ëmbiit li dafa nëbbu</string>
+    <string name="settings_reminder_title">fàttaliku buñu jàngul</string>
+    <string name="settings_reminder_every">%1$d simili bu nekk</string>
+    <string name="settings_reminder_off">Dinaa</string>
+    <string name="chat_retry_all_failed">Jéemaat mesaas yu lajj</string>
     <string name="settings_blocked_words">Baatu yiñ tëj</string>
     <string name="settings_blocked_words_summary">nëbb mesaas yi am yenn baat</string>
     <string name="blocked_words_title">Baatu yiñ tëj</string>

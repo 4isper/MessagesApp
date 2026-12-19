@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">സന്ദേശങ്ങൾ തിരഞ്ഞെടുക്കുക</string>
     <string name="chat_delete_many_title">%1$d സന്ദേശങ്ങൾ ഇല്ലാതാക്കണോ?</string>
     <string name="settings_export_title">സംഭാഷണങ്ങൾ കയറ്റുമതി ചെയ്യുക</string>
-    <string name="settings_export_summary">ഈ ഉപകരണത്തിൽ എല്ലാ SMS-ഉം JSON ഫയലായി സംരക്ഷിക്കുക</string>
+    <string name="settings_export_summary">ഈ ഉപകരണത്തിൽ എല്ലാ SMS-ഉം MMS-ഉം JSON ഫയലായി സംരക്ഷിക്കുക</string>
     <string name="export_success">കയറ്റുമതി ചെയ്തു</string>
     <string name="export_failed">കയറ്റുമതി ചെയ്യാനായില്ല</string>
     <string name="settings_section_security">സുരക്ഷ</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">പിൻ 4 അക്കങ്ങൾ ആയിരിക്കണം</string>
     <string name="app_lock_enable">ഓൺ ചെയ്യുക</string>
     <string name="app_lock_disable">ഓഫ് ചെയ്യുക</string>
+    <string name="app_lock_biometrics">ബയോമെട്രിക്സ് ഉപയോഗിച്ച് അൺലോക്ക് ചെയ്യുക</string>
+    <string name="app_lock_use_pin">പിൻ ഉപയോഗിക്കുക</string>
+    <string name="app_lock_change_pin">പിൻ മാറ്റുക</string>
+    <string name="app_lock_current_hint">നിലവിലെ പിൻ</string>
+    <string name="settings_app_lock_biometrics">ബയോമെട്രിക്സ്</string>
+    <string name="settings_app_lock_biometrics_summary">വിരലടയാളമോ മുഖമോ ഉപയോഗിച്ച് അൺലോക്ക് ചെയ്യുക</string>
+    <string name="notification_hidden_title">പുതിയ സന്ദേശം</string>
+    <string name="notification_hidden_text">ഉള്ളടക്കം മറച്ചു</string>
+    <string name="settings_reminder_title">വായിക്കാത്ത ഓർമ്മപ്പെടുത്തൽ</string>
+    <string name="settings_reminder_every">ഓരോ %1$d മിനിറ്റിലും</string>
+    <string name="settings_reminder_off">ഓഫ്</string>
+    <string name="chat_retry_all_failed">പരാജയപ്പെട്ട സന്ദേശങ്ങൾ വീണ്ടും പരീക്ഷിക്കുക</string>
     <string name="settings_blocked_words">തടഞ്ഞ വാക്കുകൾ</string>
     <string name="settings_blocked_words_summary">ചില വാക്കുകൾ അടങ്ങിയ സന്ദേശങ്ങൾ മറയ്ക്കുക</string>
     <string name="blocked_words_title">തടഞ്ഞ വാക്കുകൾ</string>

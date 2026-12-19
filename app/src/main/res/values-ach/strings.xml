@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Yer kwena</string>
     <string name="chat_delete_many_title">Kwanyo %1$d kwena?</string>
     <string name="settings_export_title">Cwalo lok i lobo mukene</string>
-    <string name="settings_export_summary">Gwok SMS weng ma calo JSON file i cim ni</string>
+    <string name="settings_export_summary">Gwok SMS ki MMS weny ma calo gin ma ki lwongo ni JSON i cim ni</string>
     <string name="export_success">ki cwalo woko</string>
     <string name="export_failed">Pe kitwero cwalo woko</string>
     <string name="settings_section_security">Gwoko kuc</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN myero obed namba 4</string>
     <string name="app_lock_enable">Yab</string>
     <string name="app_lock_disable">Neko</string>
+    <string name="app_lock_biometrics">Yab ki jami ma ki lwongo ni biometrics</string>
+    <string name="app_lock_use_pin">Tii ki PIN</string>
+    <string name="app_lock_change_pin">Lok PIN</string>
+    <string name="app_lock_current_hint">PIN me kare ni</string>
+    <string name="settings_app_lock_biometrics">Biometrics</string>
+    <string name="settings_app_lock_biometrics_summary">Yab ki lanyut cing onyo wang</string>
+    <string name="notification_hidden_title">kwena manyen</string>
+    <string name="notification_hidden_text">Gin ma ki kano</string>
+    <string name="settings_reminder_title">Poyo wic ma pe ki kwano</string>
+    <string name="settings_reminder_every">%1$d min acel acel</string>
+    <string name="settings_reminder_off">Pe tye</string>
+    <string name="chat_retry_all_failed">Tem dok kwena ma obale</string>
     <string name="settings_blocked_words">Lok ma ki gengo</string>
     <string name="settings_blocked_words_summary">Kano kwena ma tye ki lok mogo</string>
     <string name="blocked_words_title">Lok ma ki gengo</string>

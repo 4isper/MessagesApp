@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Họrọ ozi</string>
     <string name="chat_delete_many_title">Hichapụ %1$d ozi?</string>
     <string name="settings_export_title">Bupụ mkparịta ụka</string>
-    <string name="settings_export_summary">Chekwa SMS niile dị ka faịlụ JSON na ngwaọrụ a</string>
+    <string name="settings_export_summary">Chekwa SMS na MMS niile dị ka faịlụ JSON na ngwaọrụ a</string>
     <string name="export_success">Ebupụ</string>
     <string name="export_failed">Enweghị ike mbupụ</string>
     <string name="settings_section_security">Nchekwa</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN ga-abụrịrị nkeji 4</string>
     <string name="app_lock_enable">Gbanwuo</string>
     <string name="app_lock_disable">Gbanyụọ</string>
+    <string name="app_lock_biometrics">Jiri biometrics meghee</string>
+    <string name="app_lock_use_pin">Jiri PIN</string>
+    <string name="app_lock_change_pin">Gbanwee PIN</string>
+    <string name="app_lock_current_hint">PIN dị ugbu a</string>
+    <string name="settings_app_lock_biometrics">Biometrics</string>
+    <string name="settings_app_lock_biometrics_summary">Jiri akara mkpisiaka ma ọ bụ ihu meghee</string>
+    <string name="notification_hidden_title">Ozi ọhụrụ</string>
+    <string name="notification_hidden_text">ezoro ezo ọdịnaya</string>
+    <string name="settings_reminder_title">Ihe ncheta na-agụghị</string>
+    <string name="settings_reminder_every">Kwa %1$d nkeji</string>
+    <string name="settings_reminder_off">Gbanyụọ</string>
+    <string name="chat_retry_all_failed">Nwagharịa ozi ndị dara ada</string>
     <string name="settings_blocked_words">Okwu akpọchiri</string>
     <string name="settings_blocked_words_summary">Zoo ozi nwere okwu ụfọdụ</string>
     <string name="blocked_words_title">Okwu akpọchiri</string>

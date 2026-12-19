@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Sarudza mashoko</string>
     <string name="chat_delete_many_title">Delete %1$d messages?</string>
     <string name="settings_export_title">Kuendesa kunze kwenyika hurukuro</string>
-    <string name="settings_export_summary">Chengetedza SMS dzese seJSON faira pane iyi mudziyo .</string>
+    <string name="settings_export_summary">Chengetedza zveshe SMS ne MMS se JSON faira pane iyi mudziyo .</string>
     <string name="export_success">Zvakatengeswa</string>
     <string name="export_failed">Hazvina kukwanisa kuendesa kunze</string>
     <string name="settings_section_security">Kuchengetedzeka</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN inofanira kuva 4 manhamba</string>
     <string name="app_lock_enable">Tutsira</string>
     <string name="app_lock_disable">Dzima .</string>
+    <string name="app_lock_biometrics">Vhura nge biometrics .</string>
+    <string name="app_lock_use_pin">Shandisa PIN</string>
+    <string name="app_lock_change_pin">Shandura PIN</string>
+    <string name="app_lock_current_hint">PIN yemazuwa ano</string>
+    <string name="settings_app_lock_biometrics">Biometrics</string>
+    <string name="settings_app_lock_biometrics_summary">Vhura ngezvigunwe kana chiso .</string>
+    <string name="notification_hidden_title">Mashoko matsva</string>
+    <string name="notification_hidden_text">Zviri mukati zvakavigwa .</string>
+    <string name="settings_reminder_title">Kuyeuchidzwa kusina kuverengwa</string>
+    <string name="settings_reminder_every">Every %1$d min</string>
+    <string name="settings_reminder_off">Kudzima</string>
+    <string name="chat_retry_all_failed">Edza zvakare mashoko akakundikana</string>
     <string name="settings_blocked_words">Mashoko akavharwa .</string>
     <string name="settings_blocked_words_summary">Hide mashoko ane mamwe mazwi .</string>
     <string name="blocked_words_title">Mashoko akavharwa .</string>

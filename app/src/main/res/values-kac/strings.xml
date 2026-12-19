@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Message ni hpe lata la u</string>
     <string name="chat_delete_many_title">%1$d shiga ni hpe yeng seng kau na kun?</string>
     <string name="settings_export_title">Export ga shaga ai lam ni</string>
-    <string name="settings_export_summary">Ndai jak kaw SMS yawng hpe JSON file hku nna shinggyin da u .</string>
+    <string name="settings_export_summary">Ndai jak kaw SMS hte MMS yawng hpe JSON file hku nna shinggyin da u .</string>
     <string name="export_success">Maigan de dut shabra ai</string>
     <string name="export_failed">Export n lu galaw ai</string>
     <string name="settings_section_security">Shim lam</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN gaw nambat 4 rai ra ai</string>
     <string name="app_lock_enable">Hpaw dat u</string>
     <string name="app_lock_disable">pat kau u</string>
+    <string name="app_lock_biometrics">Biometrics hte hpaw dat u</string>
+    <string name="app_lock_use_pin">PIN hpe lang u</string>
+    <string name="app_lock_change_pin">PIN hpe galai kau u</string>
+    <string name="app_lock_current_hint">Ya na PIN</string>
+    <string name="settings_app_lock_biometrics">Biometrics</string>
+    <string name="settings_app_lock_biometrics_summary">Lata masat (sh) myi man hte hpaw u</string>
+    <string name="notification_hidden_title">Shiga nnan</string>
+    <string name="notification_hidden_text">Content hpe makoi da ai</string>
+    <string name="settings_reminder_title">N hti shi ai shadum ga</string>
+    <string name="settings_reminder_every">%1$d min shagu</string>
+    <string name="settings_reminder_off">Jahkring ai</string>
+    <string name="chat_retry_all_failed">N lu ai message ni hpe bai shakut yu u</string>
     <string name="settings_blocked_words">Block galaw da ai ga si ni</string>
     <string name="settings_blocked_words_summary">Ga si nkau mi lawm ai message ni hpe makoi da u</string>
     <string name="blocked_words_title">Block galaw da ai ga si ni</string>

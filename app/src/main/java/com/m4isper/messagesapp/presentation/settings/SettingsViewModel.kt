@@ -9,12 +9,14 @@ import com.m4isper.messagesapp.domain.model.SwipeAction
 import com.m4isper.messagesapp.domain.model.ThemeMode
 import com.m4isper.messagesapp.domain.usecase.AddTemplateUseCase
 import com.m4isper.messagesapp.domain.usecase.BuildBackupJsonUseCase
+import com.m4isper.messagesapp.domain.usecase.ChangeAppLockPinUseCase
 import com.m4isper.messagesapp.domain.usecase.LoadSimsUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveBlockedKeywordsUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveSecurityUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveSettingsUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveTemplatesUseCase
 import com.m4isper.messagesapp.domain.usecase.RemoveTemplateUseCase
+import com.m4isper.messagesapp.domain.usecase.SetAppLockBiometricsUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAppLockUseCase
 import com.m4isper.messagesapp.domain.usecase.SetBlockedKeywordsUseCase
 import com.m4isper.messagesapp.domain.usecase.SetDefaultSimIdUseCase
@@ -24,6 +26,7 @@ import com.m4isper.messagesapp.domain.usecase.SetSecureWindowUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSwipeEndActionUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSwipeStartActionUseCase
 import com.m4isper.messagesapp.domain.usecase.SetThemeModeUseCase
+import com.m4isper.messagesapp.domain.usecase.SetUnreadReminderMinutesUseCase
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.ContributesIntoMap
 import dev.zacsweers.metro.Inject
@@ -54,6 +57,9 @@ class SettingsViewModel(
     observeBlockedKeywords: ObserveBlockedKeywordsUseCase,
     private val setAppLockUseCase: SetAppLockUseCase,
     private val setSecureWindowUseCase: SetSecureWindowUseCase,
+    private val setAppLockBiometricsUseCase: SetAppLockBiometricsUseCase,
+    private val changeAppLockPinUseCase: ChangeAppLockPinUseCase,
+    private val setUnreadReminderMinutesUseCase: SetUnreadReminderMinutesUseCase,
     private val addTemplateUseCase: AddTemplateUseCase,
     private val removeTemplateUseCase: RemoveTemplateUseCase,
     private val setBlockedKeywordsUseCase: SetBlockedKeywordsUseCase,
@@ -129,6 +135,21 @@ class SettingsViewModel(
 
     fun setSecureWindow(enabled: Boolean) {
         viewModelScope.launch { setSecureWindowUseCase(enabled) }
+    }
+
+    fun setAppLockBiometrics(enabled: Boolean) {
+        viewModelScope.launch { setAppLockBiometricsUseCase(enabled) }
+    }
+
+    fun changeAppLockPin(
+        currentPin: String,
+        newPin: String,
+    ) {
+        viewModelScope.launch { changeAppLockPinUseCase(currentPin, newPin) }
+    }
+
+    fun setUnreadReminderMinutes(minutes: Int) {
+        viewModelScope.launch { setUnreadReminderMinutesUseCase(minutes) }
     }
 
     fun addTemplate(text: String) {

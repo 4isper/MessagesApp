@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Sala milumbe</string>
     <string name="chat_delete_many_title">Kuzima milumbe ya %1$d?</string>
     <string name="settings_export_title">Kutumizya mibandi kunze</string>
-    <string name="settings_export_summary">Bamba ma SMS woonse mbuli fayela lya JSON aachibelesyo eechi</string>
+    <string name="settings_export_summary">Bamba SMS a MMS zyoonse mbuli fayela lya JSON aachibelesyo eechi</string>
     <string name="export_success">Zyakatumwa kunze</string>
     <string name="export_failed">Tachikonzeka kutumina kunze</string>
     <string name="settings_section_security">Butabilizi</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN yeelede kuba anamba zyone</string>
     <string name="app_lock_enable">Jula</string>
     <string name="app_lock_disable">Zima</string>
+    <string name="app_lock_biometrics">Jula a biometrics</string>
+    <string name="app_lock_use_pin">Belesya PIN</string>
+    <string name="app_lock_change_pin">Sandula PIN</string>
+    <string name="app_lock_current_hint">PIN yamazubaano</string>
+    <string name="settings_app_lock_biometrics">Biometrics</string>
+    <string name="settings_app_lock_biometrics_summary">Jula amunwe naakuti busyu</string>
+    <string name="notification_hidden_title">Mulumbe mupya</string>
+    <string name="notification_hidden_text">Makani aasisidwe</string>
+    <string name="settings_reminder_title">Chiyeekezyo chitanabala</string>
+    <string name="settings_reminder_every">Kufwumbwa %1$d min</string>
+    <string name="settings_reminder_off">Kutabawo</string>
+    <string name="chat_retry_all_failed">Amusole alimwi milumbe yakaalilwa</string>
     <string name="settings_blocked_words">Mabala aakasinkilidwe</string>
     <string name="settings_blocked_words_summary">Sisa milumbe iijisi mabala amwi</string>
     <string name="blocked_words_title">Mabala aakasinkilidwe</string>

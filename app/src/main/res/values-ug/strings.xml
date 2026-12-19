@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">ئۇچۇرلارنى تاللاڭ</string>
     <string name="chat_delete_many_title">Delete %1$d messages?</string>
     <string name="settings_export_title">سۆھبەتنى چىقىرىش</string>
-    <string name="settings_export_summary">بارلىق SMS نى بۇ ئۈسكۈنىدە JSON ھۆججىتى قىلىپ ساقلاڭ</string>
+    <string name="settings_export_summary">بارلىق SMS ۋە MMS نى بۇ ئۈسكۈنىدە JSON ھۆججىتى قىلىپ ساقلاڭ</string>
     <string name="export_success">ئېكسپورت قىلىندى</string>
     <string name="export_failed">ئېكسپورت قىلالمىدى</string>
     <string name="settings_section_security">بىخەتەرلىك</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN چوقۇم 4 خانىلىق سان بولۇشى كېرەك</string>
     <string name="app_lock_enable">قوزغىتىڭ</string>
     <string name="app_lock_disable">تاقاش</string>
+    <string name="app_lock_biometrics">بىئولوگىيەلىك ئۆلچەم بىلەن ئېچىڭ</string>
+    <string name="app_lock_use_pin">PIN نى ئىشلىتىڭ</string>
+    <string name="app_lock_change_pin">PIN نى ئۆزگەرتىڭ</string>
+    <string name="app_lock_current_hint">نۆۋەتتىكى PIN</string>
+    <string name="settings_app_lock_biometrics">Biometrics</string>
+    <string name="settings_app_lock_biometrics_summary">بارماق ئىزى ياكى يۈز بىلەن ئېچىڭ</string>
+    <string name="notification_hidden_title">يېڭى ئۇچۇر</string>
+    <string name="notification_hidden_text">مەزمۇن يوشۇرۇن</string>
+    <string name="settings_reminder_title">ئوقۇلمىغان ئەسكەرتىش</string>
+    <string name="settings_reminder_every">Every %1$d min</string>
+    <string name="settings_reminder_off">Off</string>
+    <string name="chat_retry_all_failed">مەغلۇپ بولغان ئۇچۇرلارنى قايتا سىناڭ</string>
     <string name="settings_blocked_words">چەكلەنگەن سۆزلەر</string>
     <string name="settings_blocked_words_summary">بەزى سۆزلەرنى ئۆز ئىچىگە ئالغان ئۇچۇرلارنى يوشۇرۇش</string>
     <string name="blocked_words_title">چەكلەنگەن سۆزلەر</string>

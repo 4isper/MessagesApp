@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Yer lembe</string>
     <string name="chat_delete_many_title">Woth %1$d lembe?</string>
     <string name="settings_export_title">Cwal wec woko</string>
-    <string name="settings_export_summary">Gwok SMS zo calu JSON file iwi jam tic eni</string>
+    <string name="settings_export_summary">Gwok SMS man MMS zo calu JSON file iwi jam tic eni</string>
     <string name="export_success">Jucwalo woko</string>
     <string name="export_failed">Copu ngo cwalo woko</string>
     <string name="settings_section_security">Jakur</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN umaku obed namba angwen</string>
     <string name="app_lock_enable">Yab</string>
     <string name="app_lock_disable">Wek</string>
+    <string name="app_lock_biometrics">Yab ku biometrics</string>
+    <string name="app_lock_use_pin">Ti ku PIN</string>
+    <string name="app_lock_change_pin">Lok PIN</string>
+    <string name="app_lock_current_hint">PIN ma kawoni</string>
+    <string name="settings_app_lock_biometrics">Biometrics</string>
+    <string name="settings_app_lock_biometrics_summary">Yab ku lanyuth pa cing nyo wang</string>
+    <string name="notification_hidden_title">Lembe manyen</string>
+    <string name="notification_hidden_text">Lembe ma umu</string>
+    <string name="settings_reminder_title">Poyo wic ma jusomo ngo</string>
+    <string name="settings_reminder_every">Kubang %1$d min</string>
+    <string name="settings_reminder_off">Ocidho</string>
+    <string name="chat_retry_all_failed">Tem kendu lembe ma rwinyo</string>
     <string name="settings_blocked_words">Wec ma juketho</string>
     <string name="settings_blocked_words_summary">Kan lembe ma otie ku wec moko</string>
     <string name="blocked_words_title">Wec ma juketho</string>

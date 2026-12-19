@@ -4,6 +4,8 @@ import com.m4isper.messagesapp.domain.model.AppSecurity
 import com.m4isper.messagesapp.domain.repository.SecurityStore
 import com.m4isper.messagesapp.domain.security.hashPin
 import com.m4isper.messagesapp.domain.security.isValidPin
+import com.m4isper.messagesapp.domain.usecase.ChangeAppLockPinUseCase
+import com.m4isper.messagesapp.domain.usecase.SetAppLockBiometricsUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAppLockUseCase
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -30,6 +32,10 @@ class SecurityTest {
 
         override suspend fun setSecureWindow(enabled: Boolean) {
             state.value = state.value.copy(secureWindow = enabled)
+        }
+
+        override suspend fun setBiometrics(enabled: Boolean) {
+            state.value = state.value.copy(appLockBiometrics = enabled && state.value.appLockEnabled)
         }
     }
 
@@ -66,5 +72,36 @@ class SecurityTest {
             val disabled = store.observeSecurity().first()
             assertFalse(disabled.appLockEnabled)
             assertEquals("", disabled.pinHash)
+        }
+
+    @Test
+    fun `change pin requires the current pin and rejects malformed new pins`() =
+        runTest {
+            val store = FakeSecurityStore()
+            SetAppLockUseCase(store)(enabled = true, pin = "1234")
+            val changePin = ChangeAppLockPinUseCase(store)
+
+            assertFalse(changePin(currentPin = "0000", newPin = "5678"))
+            assertEquals(hashPin("1234"), store.observeSecurity().first().pinHash)
+
+            assertFalse(changePin(currentPin = "1234", newPin = "56"))
+            assertEquals(hashPin("1234"), store.observeSecurity().first().pinHash)
+
+            assertTrue(changePin(currentPin = "1234", newPin = "5678"))
+            assertEquals(hashPin("5678"), store.observeSecurity().first().pinHash)
+        }
+
+    @Test
+    fun `biometrics require an enabled lock`() =
+        runTest {
+            val store = FakeSecurityStore()
+            val setBiometrics = SetAppLockBiometricsUseCase(store)
+
+            setBiometrics(true)
+            assertFalse(store.observeSecurity().first().appLockBiometrics)
+
+            SetAppLockUseCase(store)(enabled = true, pin = "1234")
+            setBiometrics(true)
+            assertTrue(store.observeSecurity().first().appLockBiometrics)
         }
 }

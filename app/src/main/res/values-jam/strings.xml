@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Select messages</string>
     <string name="chat_delete_many_title">Delete %1$d messages?</string>
     <string name="settings_export_title">Export conversations</string>
-    <string name="settings_export_summary">Save all SMS as a JSON file pan dis device</string>
+    <string name="settings_export_summary">Save all SMS an MMS as a JSON file pan dis device</string>
     <string name="export_success">Exported</string>
     <string name="export_failed">kudn export</string>
     <string name="settings_section_security">Protecshan</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN haffi be 4 digits</string>
     <string name="app_lock_enable">Turn on</string>
     <string name="app_lock_disable">Turn off</string>
+    <string name="app_lock_biometrics">Unlock wid biometrics</string>
+    <string name="app_lock_use_pin">Yuz PIN</string>
+    <string name="app_lock_change_pin">Chienj PIN</string>
+    <string name="app_lock_current_hint">Current PIN</string>
+    <string name="settings_app_lock_biometrics">Biometrics</string>
+    <string name="settings_app_lock_biometrics_summary">Unlock wid fingerprint or face</string>
+    <string name="notification_hidden_title">New message</string>
+    <string name="notification_hidden_text">Content hidden</string>
+    <string name="settings_reminder_title">Unread reminder</string>
+    <string name="settings_reminder_every">Every %1$d min</string>
+    <string name="settings_reminder_off">Aaf</string>
+    <string name="chat_retry_all_failed">Retry failed messages</string>
     <string name="settings_blocked_words">Blocked words</string>
     <string name="settings_blocked_words_summary">Hide messages weh contain certain words</string>
     <string name="blocked_words_title">Blocked words</string>

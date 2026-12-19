@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">เลือกข้อความ</string>
     <string name="chat_delete_many_title">ลบ %1$d ข้อความใช่ไหม</string>
     <string name="settings_export_title">ส่งออกการสนทนา</string>
-    <string name="settings_export_summary">บันทึก SMS ทั้งหมดเป็นไฟล์ JSON บนอุปกรณ์นี้</string>
+    <string name="settings_export_summary">บันทึก SMS และ MMS ทั้งหมดเป็นไฟล์ JSON บนอุปกรณ์นี้</string>
     <string name="export_success">ส่งออกแล้ว</string>
     <string name="export_failed">ไม่สามารถส่งออกได้</string>
     <string name="settings_section_security">ความปลอดภัย</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN ต้องเป็นตัวเลข 4 หลัก</string>
     <string name="app_lock_enable">เปิดเครื่อง</string>
     <string name="app_lock_disable">ปิดเครื่อง</string>
+    <string name="app_lock_biometrics">ปลดล็อคด้วยไบโอเมตริกซ์</string>
+    <string name="app_lock_use_pin">ใช้รหัส PIN</string>
+    <string name="app_lock_change_pin">เปลี่ยนรหัส PIN</string>
+    <string name="app_lock_current_hint">รหัสประจำตัวปัจจุบัน</string>
+    <string name="settings_app_lock_biometrics">ไบโอเมตริกซ์</string>
+    <string name="settings_app_lock_biometrics_summary">ปลดล็อคด้วยลายนิ้วมือหรือใบหน้า</string>
+    <string name="notification_hidden_title">ข้อความใหม่</string>
+    <string name="notification_hidden_text">เนื้อหาถูกซ่อนอยู่</string>
+    <string name="settings_reminder_title">การแจ้งเตือนที่ยังไม่ได้อ่าน</string>
+    <string name="settings_reminder_every">ทุก %1$d นาที</string>
+    <string name="settings_reminder_off">ปิด</string>
+    <string name="chat_retry_all_failed">ลองข้อความที่ล้มเหลวอีกครั้ง</string>
     <string name="settings_blocked_words">คำที่ถูกบล็อก</string>
     <string name="settings_blocked_words_summary">ซ่อนข้อความที่มีคำบางคำ</string>
     <string name="blocked_words_title">คำที่ถูกบล็อก</string>

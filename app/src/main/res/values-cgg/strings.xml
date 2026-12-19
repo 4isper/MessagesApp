@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Toorana obutumwa</string>
     <string name="chat_delete_many_title">Okwihaho obutumwa %1$d?</string>
     <string name="settings_export_title">Okushohoza ebiganiiro</string>
-    <string name="settings_export_summary">Biika SMS zoona nka fairo ya JSON aha kikwato eki</string>
+    <string name="settings_export_summary">Biika SMS zoona na MMS nka fairo ya JSON aha kikwato eki</string>
     <string name="export_success">Okwohereza aheeru</string>
     <string name="export_failed">Tikirikubaasa kutwara aheeru</string>
     <string name="settings_section_security">Ebyokwerinda</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN eshemerire kuba eine digito 4</string>
     <string name="app_lock_enable">Taho</string>
     <string name="app_lock_disable">Zima</string>
+    <string name="app_lock_biometrics">Kwiguraho n\'eby\'amagara</string>
+    <string name="app_lock_use_pin">Kozesa PIN</string>
+    <string name="app_lock_change_pin">Hindura PIN</string>
+    <string name="app_lock_current_hint">PIN eriho hati</string>
+    <string name="settings_app_lock_biometrics">Ebipimo by\'amagara</string>
+    <string name="settings_app_lock_biometrics_summary">Kwiguraho n\'enkumu nari omu maisho</string>
+    <string name="notification_hidden_title">Obutumwa busya</string>
+    <string name="notification_hidden_text">Ebirimu bisherekirwe</string>
+    <string name="settings_reminder_title">Ekiijutsyo ekitashomirwe</string>
+    <string name="settings_reminder_every">Buri %1$d edakiika</string>
+    <string name="settings_reminder_off">Kuhumura</string>
+    <string name="chat_retry_all_failed">Garuka ogyezeho obutumwa oburemirwe</string>
     <string name="settings_blocked_words">Ebigambo ebizibiirwe</string>
     <string name="settings_blocked_words_summary">Shereka obutumwa oburimu ebigambo ebimwe</string>
     <string name="blocked_words_title">Ebigambo ebizibiirwe</string>

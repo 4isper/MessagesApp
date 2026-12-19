@@ -28,6 +28,7 @@ object SendFailedNotifier {
         address: String,
         title: String,
         body: String,
+        hideContent: Boolean = false,
     ) {
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU &&
             !hasPermission(context, Manifest.permission.POST_NOTIFICATIONS)
@@ -42,8 +43,13 @@ object SendFailedNotifier {
                 .Builder(ui, IncomingSmsNotifier.CHANNEL_ID)
                 .setSmallIcon(R.drawable.ic_stat_message)
                 .setContentTitle(ui.getString(R.string.notification_send_failed_title))
-                .setContentText(ui.getString(R.string.notification_send_failed_text, title.displayLabel(), body))
-                .setContentIntent(contentIntent(ui, threadId, address, title))
+                .setContentText(
+                    if (hideContent) {
+                        ui.getString(R.string.notification_hidden_text)
+                    } else {
+                        ui.getString(R.string.notification_send_failed_text, title.displayLabel(), body)
+                    },
+                ).setContentIntent(contentIntent(ui, threadId, address, title))
                 .setAutoCancel(true)
                 .setCategory(NotificationCompat.CATEGORY_ERROR)
                 .addAction(retryAction(ui, threadId, messageId, address))

@@ -1,0 +1,315 @@
+package com.m4isper.messagesapp.testing
+
+import com.m4isper.messagesapp.domain.model.AppSecurity
+import com.m4isper.messagesapp.domain.model.AppSettings
+import com.m4isper.messagesapp.domain.model.BackupMessage
+import com.m4isper.messagesapp.domain.model.ConversationFlags
+import com.m4isper.messagesapp.domain.model.ConversationSummary
+import com.m4isper.messagesapp.domain.model.Message
+import com.m4isper.messagesapp.domain.model.ScheduledMessage
+import com.m4isper.messagesapp.domain.model.SearchMessageHit
+import com.m4isper.messagesapp.domain.model.SendMessageResult
+import com.m4isper.messagesapp.domain.model.SimInfo
+import com.m4isper.messagesapp.domain.model.SwipeAction
+import com.m4isper.messagesapp.domain.model.ThemeMode
+import com.m4isper.messagesapp.domain.repository.ArchiveStore
+import com.m4isper.messagesapp.domain.repository.BlockStore
+import com.m4isper.messagesapp.domain.repository.ConversationFlagsStore
+import com.m4isper.messagesapp.domain.repository.ConversationRepository
+import com.m4isper.messagesapp.domain.repository.DraftStore
+import com.m4isper.messagesapp.domain.repository.MessageRepository
+import com.m4isper.messagesapp.domain.repository.MessageSender
+import com.m4isper.messagesapp.domain.repository.ScheduledMessageStore
+import com.m4isper.messagesapp.domain.repository.SecurityStore
+import com.m4isper.messagesapp.domain.repository.SettingsStore
+import com.m4isper.messagesapp.domain.repository.SimChoiceStore
+import com.m4isper.messagesapp.domain.repository.SimRepository
+import com.m4isper.messagesapp.domain.repository.TemplatesStore
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.MutableStateFlow
+
+data class SentCall(
+    val threadId: Long?,
+    val address: String,
+    val body: String,
+    val subscriptionId: Int?,
+)
+
+class FakeMessageSender : MessageSender {
+    val sent = mutableListOf<SentCall>()
+    val resent = mutableListOf<Message>()
+    var nextThreadId: Long = 100L
+    var sendResult: (address: String, body: String) -> SendMessageResult = { _, _ ->
+        SendMessageResult.Queued(nextThreadId)
+    }
+    var resendResult: (Message) -> SendMessageResult = { message -> SendMessageResult.Queued(message.threadId) }
+
+    override suspend fun send(
+        threadId: Long?,
+        address: String,
+        body: String,
+        subscriptionId: Int?,
+    ): SendMessageResult {
+        sent += SentCall(threadId, address, body, subscriptionId)
+        return sendResult(address, body)
+    }
+
+    override suspend fun resend(
+        message: Message,
+        subscriptionId: Int?,
+    ): SendMessageResult {
+        resent += message
+        return resendResult(message)
+    }
+}
+
+class FakeMessageRepository : MessageRepository {
+    private val flows = mutableMapOf<Long, MutableStateFlow<List<Message>>>()
+    var deleteResult: Boolean = true
+
+    fun setMessages(
+        threadId: Long,
+        messages: List<Message>,
+    ) {
+        stateOf(threadId).value = messages
+    }
+
+    private fun stateOf(threadId: Long): MutableStateFlow<List<Message>> =
+        flows.getOrPut(threadId) { MutableStateFlow(emptyList()) }
+
+    override fun observeMessages(threadId: Long): Flow<List<Message>> = stateOf(threadId)
+
+    override suspend fun deleteMessage(message: Message): Boolean {
+        if (deleteResult) {
+            val state = stateOf(message.threadId)
+            state.value = state.value.filterNot { it.stableKey == message.stableKey }
+        }
+        return deleteResult
+    }
+}
+
+class FakeConversationRepository : ConversationRepository {
+    val conversations = MutableStateFlow<List<ConversationSummary>>(emptyList())
+    val readCalls = mutableListOf<Long>()
+    val unreadCalls = mutableListOf<Long>()
+    var searchResult: List<SearchMessageHit> = emptyList()
+    var backupMessages: List<BackupMessage> = emptyList()
+
+    override fun observeConversations(): Flow<List<ConversationSummary>> = conversations
+
+    override suspend fun markRead(threadId: Long) {
+        readCalls += threadId
+    }
+
+    override suspend fun markUnread(threadId: Long) {
+        unreadCalls += threadId
+    }
+
+    override suspend fun searchMessages(
+        query: String,
+        limit: Int,
+    ): List<SearchMessageHit> = searchResult
+
+    override suspend fun loadMessagesForBackup(): List<BackupMessage> = backupMessages
+
+    override suspend fun deleteConversation(threadId: Long): Boolean = true
+}
+
+class FakeArchiveStore : ArchiveStore {
+    val archived = MutableStateFlow<Set<Long>>(emptySet())
+
+    override fun observeArchivedThreadIds(): Flow<Set<Long>> = archived
+
+    override suspend fun setArchived(
+        threadId: Long,
+        archived: Boolean,
+    ) {
+        this.archived.value =
+            if (archived) this.archived.value + threadId else this.archived.value - threadId
+    }
+}
+
+class FakeBlockStore : BlockStore {
+    val addresses = MutableStateFlow<Set<String>>(emptySet())
+    val keywords = MutableStateFlow<Set<String>>(emptySet())
+
+    override fun observeBlockedAddresses(): Flow<Set<String>> = addresses
+
+    override suspend fun block(address: String) {
+        addresses.value += address
+    }
+
+    override suspend fun unblock(address: String) {
+        addresses.value -= address
+    }
+
+    override suspend fun isBlocked(address: String): Boolean = address in addresses.value
+
+    override fun observeBlockedKeywords(): Flow<Set<String>> = keywords
+
+    override suspend fun setBlockedKeywords(keywords: Set<String>) {
+        this.keywords.value = keywords
+    }
+
+    override suspend fun isKeywordBlocked(body: String): Boolean =
+        keywords.value.any { keyword -> body.contains(keyword, ignoreCase = true) }
+}
+
+class FakeFlagsStore : ConversationFlagsStore {
+    val state = MutableStateFlow(ConversationFlags())
+
+    override fun observeFlags(): Flow<ConversationFlags> = state
+
+    override suspend fun setPinned(
+        threadId: Long,
+        pinned: Boolean,
+    ) {
+        state.value =
+            state.value.copy(
+                pinnedThreadIds =
+                    if (pinned) state.value.pinnedThreadIds + threadId else state.value.pinnedThreadIds - threadId,
+            )
+    }
+
+    override suspend fun setMuted(
+        threadId: Long,
+        muted: Boolean,
+    ) {
+        state.value =
+            state.value.copy(
+                mutedThreadIds =
+                    if (muted) state.value.mutedThreadIds + threadId else state.value.mutedThreadIds - threadId,
+            )
+    }
+}
+
+class FakeDraftStore : DraftStore {
+    val drafts = MutableStateFlow<Map<String, String>>(emptyMap())
+
+    override suspend fun load(key: String): String = drafts.value[key].orEmpty()
+
+    override suspend fun save(
+        key: String,
+        text: String,
+    ) {
+        drafts.value = drafts.value + (key to text)
+    }
+
+    override suspend fun clear(key: String) {
+        drafts.value = drafts.value - key
+    }
+
+    override fun observeDrafts(): Flow<Map<String, String>> = drafts
+}
+
+class FakeTemplatesStore : TemplatesStore {
+    val state = MutableStateFlow<List<String>>(emptyList())
+
+    override fun observeTemplates(): Flow<List<String>> = state
+
+    override suspend fun addTemplate(text: String) {
+        state.value = state.value + text
+    }
+
+    override suspend fun removeTemplate(text: String) {
+        state.value = state.value - text
+    }
+}
+
+class FakeScheduledStore : ScheduledMessageStore {
+    val state = MutableStateFlow<List<ScheduledMessage>>(emptyList())
+
+    override fun observeScheduledMessages(): Flow<List<ScheduledMessage>> = state
+
+    override suspend fun add(message: ScheduledMessage) {
+        state.value = (state.value.filterNot { it.id == message.id } + message).sortedBy { it.sendAtMillis }
+    }
+
+    override suspend fun remove(id: String) {
+        state.value = state.value.filterNot { it.id == id }
+    }
+}
+
+class FakeSimRepository : SimRepository {
+    var sims: List<SimInfo> = emptyList()
+
+    override suspend fun activeSims(): List<SimInfo> = sims
+}
+
+class FakeSimChoiceStore : SimChoiceStore {
+    val choices = mutableMapOf<String, Int?>()
+
+    override suspend fun chosenSim(key: String): Int? = choices[key]
+
+    override suspend fun setChosenSim(
+        key: String,
+        subscriptionId: Int?,
+    ) {
+        choices[key] = subscriptionId
+    }
+}
+
+class FakeSettingsStore : SettingsStore {
+    val state = MutableStateFlow(AppSettings())
+
+    override fun observeSettings(): Flow<AppSettings> = state
+
+    override suspend fun setThemeMode(mode: ThemeMode) {
+        state.value = state.value.copy(themeMode = mode)
+    }
+
+    override suspend fun setDynamicColor(enabled: Boolean) {
+        state.value = state.value.copy(dynamicColor = enabled)
+    }
+
+    override suspend fun setNotificationsEnabled(enabled: Boolean) {
+        state.value = state.value.copy(notificationsEnabled = enabled)
+    }
+
+    override suspend fun setDefaultSimId(subscriptionId: Int?) {
+        state.value = state.value.copy(defaultSimId = subscriptionId)
+    }
+
+    override suspend fun setAppLanguage(language: String) {
+        state.value = state.value.copy(appLanguage = language)
+    }
+
+    override suspend fun setSwipeStartAction(action: SwipeAction) {
+        state.value = state.value.copy(swipeStartAction = action)
+    }
+
+    override suspend fun setSwipeEndAction(action: SwipeAction) {
+        state.value = state.value.copy(swipeEndAction = action)
+    }
+
+    override suspend fun setUnreadReminderMinutes(minutes: Int) {
+        state.value = state.value.copy(unreadReminderMinutes = minutes)
+    }
+}
+
+class FakeSecurityStore : SecurityStore {
+    val state = MutableStateFlow(AppSecurity())
+
+    override fun observeSecurity(): Flow<AppSecurity> = state
+
+    override suspend fun setAppLock(
+        enabled: Boolean,
+        pinHash: String,
+    ) {
+        val biometrics = if (enabled) state.value.appLockBiometrics else false
+        state.value =
+            state.value.copy(
+                appLockEnabled = enabled,
+                pinHash = pinHash,
+                appLockBiometrics = biometrics,
+            )
+    }
+
+    override suspend fun setSecureWindow(enabled: Boolean) {
+        state.value = state.value.copy(secureWindow = enabled)
+    }
+
+    override suspend fun setBiometrics(enabled: Boolean) {
+        state.value = state.value.copy(appLockBiometrics = enabled && state.value.appLockEnabled)
+    }
+}

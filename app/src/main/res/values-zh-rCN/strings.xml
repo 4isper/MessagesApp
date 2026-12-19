@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">选择消息</string>
     <string name="chat_delete_many_title">删除 %1$d 条消息吗？</string>
     <string name="settings_export_title">导出对话</string>
-    <string name="settings_export_summary">在此设备上将所有短信保存为 JSON 文件</string>
+    <string name="settings_export_summary">在此设备上将所有短信和彩信另存为 JSON 文件</string>
     <string name="export_success">出口</string>
     <string name="export_failed">无法导出</string>
     <string name="settings_section_security">安全</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN 码必须为 4 位数字</string>
     <string name="app_lock_enable">打开</string>
     <string name="app_lock_disable">关</string>
+    <string name="app_lock_biometrics">使用生物识别技术解锁</string>
+    <string name="app_lock_use_pin">使用密码</string>
+    <string name="app_lock_change_pin">更改密码</string>
+    <string name="app_lock_current_hint">当前密码</string>
+    <string name="settings_app_lock_biometrics">生物识别技术</string>
+    <string name="settings_app_lock_biometrics_summary">通过指纹或人脸解锁</string>
+    <string name="notification_hidden_title">新消息</string>
+    <string name="notification_hidden_text">内容隐藏</string>
+    <string name="settings_reminder_title">未读提醒</string>
+    <string name="settings_reminder_every">每 %1$d 分钟</string>
+    <string name="settings_reminder_off">离开</string>
+    <string name="chat_retry_all_failed">重试失败的消息</string>
     <string name="settings_blocked_words">被屏蔽的词</string>
     <string name="settings_blocked_words_summary">隐藏包含某些单词的消息</string>
     <string name="blocked_words_title">被屏蔽的词</string>

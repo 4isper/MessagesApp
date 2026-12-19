@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">پەیامەکان هەڵبژێرە</string>
     <string name="chat_delete_many_title">سڕینەوەی نامەکانی %1$d؟</string>
     <string name="settings_export_title">هەناردەکردنی گفتوگۆکان</string>
-    <string name="settings_export_summary">هەموو کورتەنامەیەک وەک فایلێکی JSON لەسەر ئەم ئامێرە پاشەکەوت بکە</string>
+    <string name="settings_export_summary">هەموو کورتەنامە و MMS وەک فایلێکی JSON لەسەر ئەم ئامێرە پاشەکەوت بکە</string>
     <string name="export_success">هەناردە کراوە</string>
     <string name="export_failed">نەیتوانی هەناردە بکات</string>
     <string name="settings_section_security">ئاسایش</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN دەبێت 4 ژمارە بێت</string>
     <string name="app_lock_enable">داگیرسێنە</string>
     <string name="app_lock_disable">بیکوژێنەرەوە</string>
+    <string name="app_lock_biometrics">بە بایۆمەتری قفڵەکە بکەرەوە</string>
+    <string name="app_lock_use_pin">PIN بەکاربهێنە</string>
+    <string name="app_lock_change_pin">گۆڕینی PIN</string>
+    <string name="app_lock_current_hint">PIN ی ئێستا</string>
+    <string name="settings_app_lock_biometrics">بایۆمەتری</string>
+    <string name="settings_app_lock_biometrics_summary">بە پەنجەمۆر یان دەموچاو قفڵەکە بکەرەوە</string>
+    <string name="notification_hidden_title">پەیامی نوێ</string>
+    <string name="notification_hidden_text">ناوەڕۆک شاراوە</string>
+    <string name="settings_reminder_title">بیرخستنەوەی نەخوێندراو</string>
+    <string name="settings_reminder_every">هەر %1$d کەمترین</string>
+    <string name="settings_reminder_off">کوژاوە</string>
+    <string name="chat_retry_all_failed">دووبارە هەوڵبدە پەیامە شکستخواردووەکان</string>
     <string name="settings_blocked_words">وشەی بلۆککراو</string>
     <string name="settings_blocked_words_summary">ئەو پەیامانە بشارەوە کە هەندێک وشەیان تێدایە</string>
     <string name="blocked_words_title">وشەی بلۆککراو</string>

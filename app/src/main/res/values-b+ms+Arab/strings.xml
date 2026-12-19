@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">ڤيليه ميسيج</string>
     <string name="chat_delete_many_title">ڤادم %1$d ميسيج؟</string>
     <string name="settings_export_title">ڤربوالن ايكسڤورت</string>
-    <string name="settings_export_summary">سيمڤن سموا SMS سباڬاي فايل JSON ڤد ڤرانتي اين</string>
+    <string name="settings_export_summary">سيمڤن سموا SMS دان MMS سباڬاي فايل JSON ڤد ڤرانتي اين</string>
     <string name="export_success">دأيكسڤورت</string>
     <string name="export_failed">تيدق داڤت مڠيكسڤورت</string>
     <string name="settings_section_security">كسلامتن</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">ڤين هاروس 4 ديڬيت</string>
     <string name="app_lock_enable">هيدوڤكن</string>
     <string name="app_lock_disable">ماتيكن</string>
+    <string name="app_lock_biometrics">بوك كونچي دڠن بيوميتريك</string>
+    <string name="app_lock_use_pin">ڬوناكن ڤين</string>
+    <string name="app_lock_change_pin">توكر ڤين</string>
+    <string name="app_lock_current_hint">ڤي سكارڠ</string>
+    <string name="settings_app_lock_biometrics">بيوميتريك</string>
+    <string name="settings_app_lock_biometrics_summary">بوك كونچي دڠن چڤ جاري اتاو موك</string>
+    <string name="notification_hidden_title">ميسيج بارو</string>
+    <string name="notification_hidden_text">ايسي كندوڠن يڠ ترسمبوڽي</string>
+    <string name="settings_reminder_title">ڤريڠاتن يڠ بلوم دباچ</string>
+    <string name="settings_reminder_every">ستياڤ %1$d مينيت</string>
+    <string name="settings_reminder_off">توتوڤ</string>
+    <string name="chat_retry_all_failed">چوبا سمولا ميسيج يڠ ڬاڬل</string>
     <string name="settings_blocked_words">ڤركاتان يڠ دسكت</string>
     <string name="settings_blocked_words_summary">سمبوڽيكن ميسيج يڠ مڠاندوڠي ڤركاتان ترتنتو</string>
     <string name="blocked_words_title">ڤركاتان يڠ دسكت</string>

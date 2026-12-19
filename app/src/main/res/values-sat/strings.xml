@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">ᱠᱷᱚᱵᱚᱨ ᱠᱚ ᱵᱟᱪᱷᱟᱣ ᱢᱮ</string>
     <string name="chat_delete_many_title">%1$d ᱠᱷᱚᱵᱚᱨ ᱠᱚ ᱢᱮᱴᱟᱣ ᱢᱮ?</string>
     <string name="settings_export_title">ᱜᱟᱞᱢᱟᱨᱟᱣ ᱠᱚ ᱚᱰᱚᱠ ᱢᱮ</string>
-    <string name="settings_export_summary">ᱱᱚᱣᱟ ᱰᱤᱵᱷᱟᱭᱤᱥ ᱨᱮ ᱡᱚᱛᱚ SMS ᱠᱚ JSON ᱨᱮᱫ ᱞᱮᱠᱟᱛᱮ ᱥᱟᱧᱪᱟᱣ ᱢᱮ</string>
+    <string name="settings_export_summary">ᱱᱚᱣᱟ ᱰᱤᱵᱷᱟᱭᱤᱥ ᱨᱮ ᱡᱚᱛᱚ SMS ᱟᱨ MMS ᱠᱚ JSON ᱨᱮᱫ ᱞᱮᱠᱟᱛᱮ ᱥᱟᱧᱪᱟᱣ ᱢᱮ</string>
     <string name="export_success">ᱮᱠᱥᱯᱚᱨᱴ ᱦᱩᱭ ᱟᱠᱟᱱᱟ</string>
     <string name="export_failed">ᱮᱠᱥᱯᱚᱨᱴ ᱵᱟᱝ ᱦᱩᱭ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ</string>
     <string name="settings_section_security">ᱥᱮᱠᱤᱩᱨᱤᱴᱤ</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">ᱯᱤᱱ ᱔ ᱮᱞ ᱦᱩᱭᱩᱜ ᱞᱟᱹᱠᱛᱤᱭᱟ</string>
     <string name="app_lock_enable">ᱪᱟᱹᱞᱩᱭ ᱢᱮ</string>
     <string name="app_lock_disable">ᱵᱚᱱᱫᱚ ᱢᱮ</string>
+    <string name="app_lock_biometrics">ᱵᱟᱭᱚᱢᱮᱴᱨᱤᱠ ᱥᱟᱶ ᱠᱩᱞᱩᱯ ᱡᱷᱤᱡᱽ ᱢᱮ</string>
+    <string name="app_lock_use_pin">ᱯᱤᱱ ᱵᱮᱵᱷᱟᱨ ᱢᱮ</string>
+    <string name="app_lock_change_pin">ᱯᱤᱱ ᱵᱚᱫᱚᱞ ᱢᱮ</string>
+    <string name="app_lock_current_hint">ᱱᱤᱛᱚᱜ ᱯᱤᱱ</string>
+    <string name="settings_app_lock_biometrics">ᱵᱟᱭᱚᱢᱮᱴᱨᱤᱠ</string>
+    <string name="settings_app_lock_biometrics_summary">ᱠᱟᱹᱴᱩᱵ ᱨᱮᱭᱟᱜ ᱪᱤᱛᱟᱹᱨ ᱥᱮ ᱪᱮᱦᱨᱟ ᱛᱮ ᱡᱷᱤᱡᱽ ᱢᱮ</string>
+    <string name="notification_hidden_title">ᱱᱟᱶᱟ ᱠᱷᱚᱵᱚᱨ</string>
+    <string name="notification_hidden_text">ᱡᱤᱱᱤᱥ ᱩᱠᱩ ᱟᱠᱟᱱᱟ</string>
+    <string name="settings_reminder_title">ᱵᱟᱝ ᱯᱟᱲᱦᱟᱣ ᱫᱤᱱᱟᱹᱥᱟ</string>
+    <string name="settings_reminder_every">Every %1$d min</string>
+    <string name="settings_reminder_off">ᱵᱚᱱᱫᱚ</string>
+    <string name="chat_retry_all_failed">ᱵᱟᱝ ᱥᱟᱹᱛ ᱟᱠᱟᱱ ᱥᱟᱱᱫᱮᱥ ᱠᱚ ᱫᱚᱦᱲᱟ ᱪᱮᱥᱴᱟᱭ ᱢᱮ</string>
     <string name="settings_blocked_words">ᱵᱞᱚᱠ ᱟᱠᱟᱱ ᱟᱹᱲᱟᱹ ᱠᱚ</string>
     <string name="settings_blocked_words_summary">ᱚᱱᱟ ᱠᱷᱚᱵᱚᱨ ᱩᱠᱩᱭ ᱢᱮ ᱡᱟᱦᱟᱸ ᱨᱮ ᱠᱤᱪᱷᱩ ᱟᱹᱲᱟᱹ ᱠᱚ ᱛᱟᱦᱮᱱᱟ</string>
     <string name="blocked_words_title">ᱵᱞᱚᱠ ᱟᱠᱟᱱ ᱟᱹᱲᱟᱹ ᱠᱚ</string>

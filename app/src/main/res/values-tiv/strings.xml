@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Tsua loho .</string>
     <string name="chat_delete_many_title">Ka nyi i lu %1$d?</string>
     <string name="settings_export_title">U duen a iliam ken won</string>
-    <string name="settings_export_summary">Save SMS cii er ka faile u JSON nahan sha ikyagh kin .</string>
+    <string name="settings_export_summary">Save SMS man MMS cii ken faile u JSON sha ikyagh kin .</string>
     <string name="export_success">I tindi ken won</string>
     <string name="export_failed">U fatyo u tindin ken won ga</string>
     <string name="settings_section_security">Kura</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">Gba u PIN una lu a ajiir 4</string>
     <string name="app_lock_enable">Bugh sha</string>
     <string name="app_lock_disable">Cir</string>
+    <string name="app_lock_biometrics">Bugh sha u eren tom a biometrics</string>
+    <string name="app_lock_use_pin">U er tom a PIN .</string>
+    <string name="app_lock_change_pin">Gema PIN</string>
+    <string name="app_lock_current_hint">PIN u hegen ne</string>
+    <string name="settings_app_lock_biometrics">Akaa a ken iyol</string>
+    <string name="settings_app_lock_biometrics_summary">Bugh sha ikyav i uwegh shin ishigh .</string>
+    <string name="notification_hidden_title">Loho u he</string>
+    <string name="notification_hidden_text">I yer akaa a a lu ker la</string>
+    <string name="settings_reminder_title">Umbur kwagh u i ôr ga yô</string>
+    <string name="settings_reminder_every">Hanma %1$d miniti</string>
+    <string name="settings_reminder_off">Pir</string>
+    <string name="chat_retry_all_failed">Hide nôngo u tindin a loho u u er tom ga la.</string>
     <string name="settings_blocked_words">Mkaanem ma i yange la</string>
     <string name="settings_blocked_words_summary">Hide loho u u lu a asember agen ker la .</string>
     <string name="blocked_words_title">Mkaanem ma i yange la</string>

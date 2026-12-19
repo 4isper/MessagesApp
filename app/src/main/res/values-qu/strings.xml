@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Willakuykunata akllay</string>
     <string name="chat_delete_many_title">%1$d willakuykunata qulluy?</string>
     <string name="settings_export_title">Hawa llaqtakunaman apachiy rimanakuykunata</string>
-    <string name="settings_export_summary">Llapan SMS nisqakunata kay dispositivopi JSON willañiqi hina waqaychay</string>
+    <string name="settings_export_summary">Llapan SMS chaymanta MMS JSON willañiqi hina kay dispositivopi waqaychay</string>
     <string name="export_success">Hawa llaqtakunaman apachisqa</string>
     <string name="export_failed">Mana hawa llaqtakunaman apachiyta atirqanchu</string>
     <string name="settings_section_security">Harkay</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN 4 yupayniyuq kanan tiyan</string>
     <string name="app_lock_enable">Llank’achiy</string>
     <string name="app_lock_disable">Apagay</string>
+    <string name="app_lock_biometrics">Biometría nisqawan kichay</string>
+    <string name="app_lock_use_pin">PIN nisqawan yanapachikuy</string>
+    <string name="app_lock_change_pin">PIN nisqa tikray</string>
+    <string name="app_lock_current_hint">Kunan kaq PIN</string>
+    <string name="settings_app_lock_biometrics">Biométrica nisqa</string>
+    <string name="settings_app_lock_biometrics_summary">Dedo huellawan utaq uyawan kichay</string>
+    <string name="notification_hidden_title">Musuq willakuy</string>
+    <string name="notification_hidden_text">Contenido pakasqa</string>
+    <string name="settings_reminder_title">Mana ñawinchasqa yuyarichiy</string>
+    <string name="settings_reminder_every">Sapa %1$d min</string>
+    <string name="settings_reminder_off">Wañuchisqa</string>
+    <string name="chat_retry_all_failed">Mana atisqa willakuykunata wakmanta kallpachakuy</string>
     <string name="settings_blocked_words">Hark’asqa simikuna</string>
     <string name="settings_blocked_words_summary">Wakin simikunayuq willakuykunata pakay</string>
     <string name="blocked_words_title">Hark’asqa simikuna</string>

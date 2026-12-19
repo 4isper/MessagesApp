@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Pona ba messages</string>
     <string name="chat_delete_many_title">Bolongola ba messages ya %1$d?</string>
     <string name="settings_export_title">Masolo ya kotinda na mikili mosusu</string>
-    <string name="settings_export_summary">Bomba SMS nionso lokola fichier JSON na appareil oyo</string>
+    <string name="settings_export_summary">Bomba SMS na MMS nionso lokola fichier JSON na appareil oyo</string>
     <string name="export_success">Ezali kotindama na mikili mosusu</string>
     <string name="export_failed">Ekokaki kosala exportation te</string>
     <string name="settings_section_security">Libateli</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN esengeli kozala na 4 chiffres</string>
     <string name="app_lock_enable">Bofungola</string>
     <string name="app_lock_disable">Boma yango</string>
+    <string name="app_lock_biometrics">Débloquer na biométrie</string>
+    <string name="app_lock_use_pin">Salelá PIN</string>
+    <string name="app_lock_change_pin">Bobongola PIN</string>
+    <string name="app_lock_current_hint">PIN ya lelo</string>
+    <string name="settings_app_lock_biometrics">Biométrie ya makambo</string>
+    <string name="settings_app_lock_biometrics_summary">Débloquer na empreinte ya misapi to elongi</string>
+    <string name="notification_hidden_title">Message ya sika</string>
+    <string name="notification_hidden_text">Makambo oyo ezali na kati ebombami</string>
+    <string name="settings_reminder_title">Rappel oyo etangami te</string>
+    <string name="settings_reminder_every">%1$d nyonso min</string>
+    <string name="settings_reminder_off">Likolo ya</string>
+    <string name="chat_retry_all_failed">Meka lisusu ba messages oyo elongi te</string>
     <string name="settings_blocked_words">Maloba oyo ekangami</string>
     <string name="settings_blocked_words_summary">Bomba bansango oyo ezali na maloba mosusu</string>
     <string name="blocked_words_title">Maloba oyo ekangami</string>

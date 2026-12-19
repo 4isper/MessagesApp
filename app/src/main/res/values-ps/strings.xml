@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">پیغامونه غوره کړئ</string>
     <string name="chat_delete_many_title">%1$d پیغامونه حذف کړئ؟</string>
     <string name="settings_export_title">د خبرو اترو صادرول</string>
-    <string name="settings_export_summary">ټول SMS په دې وسیله د JSON فایل په توګه خوندي کړئ</string>
+    <string name="settings_export_summary">په دې وسیله ټول SMS او MMS د JSON فایل په توګه خوندي کړئ</string>
     <string name="export_success">صادر شوي</string>
     <string name="export_failed">صادر نه شو</string>
     <string name="settings_section_security">امنیت</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN باید 4 عددي وي</string>
     <string name="app_lock_enable">چالانول</string>
     <string name="app_lock_disable">بندول</string>
+    <string name="app_lock_biometrics">د بایومیټریک سره خلاص کړئ</string>
+    <string name="app_lock_use_pin">PIN وکاروئ</string>
+    <string name="app_lock_change_pin">PIN بدل کړئ</string>
+    <string name="app_lock_current_hint">اوسنی PIN</string>
+    <string name="settings_app_lock_biometrics">بایومتریک</string>
+    <string name="settings_app_lock_biometrics_summary">د ګوتو نښې یا مخ سره خلاص کړئ</string>
+    <string name="notification_hidden_title">نوی پیغام</string>
+    <string name="notification_hidden_text">منځپانګه پټه ده</string>
+    <string name="settings_reminder_title">نه لوستل شوی یادونه</string>
+    <string name="settings_reminder_every">هر %1$d دقیقې</string>
+    <string name="settings_reminder_off">بند</string>
+    <string name="chat_retry_all_failed">د ناکام پیغامونو بیا هڅه وکړئ</string>
     <string name="settings_blocked_words">بندې شوې کلمې</string>
     <string name="settings_blocked_words_summary">هغه پیغامونه پټ کړئ چې ځینې کلمې لري</string>
     <string name="blocked_words_title">بندې شوې کلمې</string>

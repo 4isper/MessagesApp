@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Agħżel messaġġi</string>
     <string name="chat_delete_many_title">Ħassar %1$d messaġġi?</string>
     <string name="settings_export_title">Esportazzjoni konversazzjonijiet</string>
-    <string name="settings_export_summary">Issejvja l-SMS kollha bħala fajl JSON fuq dan it-tagħmir</string>
+    <string name="settings_export_summary">Issejvja l-SMS u l-MMS kollha bħala fajl JSON fuq dan it-tagħmir</string>
     <string name="export_success">Esportati</string>
     <string name="export_failed">Ma setgħetx tesporta</string>
     <string name="settings_section_security">Sigurtà</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">Il-PIN għandu jkun ta\' 4 ċifri</string>
     <string name="app_lock_enable">Ixgħel</string>
     <string name="app_lock_disable">Itfi</string>
+    <string name="app_lock_biometrics">Nisfruttaw bil-bijometrika</string>
+    <string name="app_lock_use_pin">Uża PIN</string>
+    <string name="app_lock_change_pin">Ibdel il-PIN</string>
+    <string name="app_lock_current_hint">PIN kurrenti</string>
+    <string name="settings_app_lock_biometrics">Bijometrika</string>
+    <string name="settings_app_lock_biometrics_summary">Nisfruttaw bil-marki tas-swaba\' jew bil-wiċċ</string>
+    <string name="notification_hidden_title">Messaġġ ġdid</string>
+    <string name="notification_hidden_text">Kontenut moħbi</string>
+    <string name="settings_reminder_title">Tfakkira mhux moqrija</string>
+    <string name="settings_reminder_every">Kull %1$d min</string>
+    <string name="settings_reminder_off">Mitfi</string>
+    <string name="chat_retry_all_failed">Erġa\' pprova messaġġi falluti</string>
     <string name="settings_blocked_words">Kliem imblukkat</string>
     <string name="settings_blocked_words_summary">Aħbi messaġġi li fihom ċertu kliem</string>
     <string name="blocked_words_title">Kliem imblukkat</string>

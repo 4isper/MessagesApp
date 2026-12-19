@@ -24,7 +24,8 @@ fun buildBackupJson(
                 append("\"body\":\"").append(message.body.jsonEscaped()).append("\",")
                 append("\"timestampMillis\":").append(message.timestampMillis).append(",")
                 append("\"outgoing\":").append(message.outgoing).append(",")
-                append("\"read\":").append(message.read)
+                append("\"read\":").append(message.read).append(",")
+                append("\"mms\":").append(message.isMms)
                 append("}")
             }
         }

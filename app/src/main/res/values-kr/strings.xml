@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Kawuliwa karne</string>
     <string name="chat_delete_many_title">Kawuliwa %1$d dəga cin?</string>
     <string name="settings_export_title">Zandewa diyabero sutuluwu</string>
-    <string name="settings_export_summary">SMS sammaso JSON ro gənatə kəla naura adəben</string>
+    <string name="settings_export_summary">SMS-a MMS-a sammaso fail JSONbero gənatə kəla naura adəben</string>
     <string name="export_success">Lardǝro tǝluwo</string>
     <string name="export_failed">Raksǝ lardǝ diyabero sutuluyinba</string>
     <string name="settings_section_security">Nzəliwo</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN də mburo walzəna aruwuwa 4</string>
     <string name="app_lock_enable">Wane</string>
     <string name="app_lock_disable">Kǝrne</string>
+    <string name="app_lock_biometrics">Biometrics lan kazə</string>
+    <string name="app_lock_use_pin">PIN faidatǝne</string>
+    <string name="app_lock_change_pin">PIN faltə</string>
+    <string name="app_lock_current_hint">PIN kərmabe</string>
+    <string name="settings_app_lock_biometrics">Biometrics</string>
+    <string name="settings_app_lock_biometrics_summary">Ngulondolan au fuskalan kazə</string>
+    <string name="notification_hidden_title">Kawuli bǝlin</string>
+    <string name="notification_hidden_text">Awo suronzan dagənadə gəraata</string>
+    <string name="settings_reminder_title">taktə kəratənyi</string>
+    <string name="settings_reminder_every">%1$d min woson</string>
+    <string name="settings_reminder_off">Ba</string>
+    <string name="chat_retry_all_failed">Kawuliwa tegənyidə waltəm jarabne</string>
     <string name="settings_blocked_words">Kalimawa dafkata</string>
     <string name="settings_blocked_words_summary">Kawuliwa suronzan kalma laa mbejidə gərane</string>
     <string name="blocked_words_title">Kalimawa dafkata</string>

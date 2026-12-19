@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Biiyaʼ ca mensaje ca .</string>
     <string name="chat_delete_many_title">Pa guiree %1$d ca mensaje ca la?</string>
     <string name="settings_export_title">Exportar ca diidxaʼ riguixhená</string>
-    <string name="settings_export_summary">Guluu guiráʼ SMS casi ti archivu JSON lu dispositivo riʼ .</string>
+    <string name="settings_export_summary">Guluu guiráʼ SMS ne MMS casi ti archivu JSON lu dispositivo riʼ .</string>
     <string name="export_success">Biree ni</string>
     <string name="export_failed">Qué ñanda ñuni exportarbe</string>
     <string name="settings_section_security">Seguridad</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN ca naquiiñeʼ gapa ni 4 dígito .</string>
     <string name="app_lock_enable">Bicaa .</string>
     <string name="app_lock_disable">Bicueeza .</string>
+    <string name="app_lock_biometrics">Desbloquear né biometría .</string>
+    <string name="app_lock_use_pin">Biquiiñeʼ PIN</string>
+    <string name="app_lock_change_pin">Bichaa PIN</string>
+    <string name="app_lock_current_hint">PIN ni nuu yanna</string>
+    <string name="settings_app_lock_biometrics">Biometría</string>
+    <string name="settings_app_lock_biometrics_summary">Desbloquear con huella digital o cara .</string>
+    <string name="notification_hidden_title">Mensaje nacubi</string>
+    <string name="notification_hidden_text">Contenidu ni nagaʼchiʼ</string>
+    <string name="settings_reminder_title">Recuerdu ni maʼ biindaʼ</string>
+    <string name="settings_reminder_every">Cada %1$d min .</string>
+    <string name="settings_reminder_off">Bisui</string>
+    <string name="chat_retry_all_failed">Biʼniʼ reprobar ca mensaje ni maʼ bichee</string>
     <string name="settings_blocked_words">Ca diidxaʼ ni maʼ guca bloquear</string>
     <string name="settings_blocked_words_summary">Gucaachiʼ ca mensaje ni napa caadxi diidxaʼ .</string>
     <string name="blocked_words_title">Ca diidxaʼ ni maʼ guca bloquear</string>

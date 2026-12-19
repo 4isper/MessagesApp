@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Sankhani mauthenga</string>
     <string name="chat_delete_many_title">Chotsani %1$d mauthenga?</string>
     <string name="settings_export_title">Tumizani zokambirana</string>
-    <string name="settings_export_summary">Sungani ma SMS onse ngati fayilo ya JSON pachipangizochi</string>
+    <string name="settings_export_summary">Sungani ma SMS onse ndi MMS ngati fayilo ya JSON pachipangizochi</string>
     <string name="export_success">Zotumizidwa kunja</string>
     <string name="export_failed">Sizinathe kutumiza</string>
     <string name="settings_section_security">Chitetezo</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN ikuyenera kukhala manambala 4</string>
     <string name="app_lock_enable">Yatsani</string>
     <string name="app_lock_disable">Zimitsa</string>
+    <string name="app_lock_biometrics">Tsegulani ndi ma biometric</string>
+    <string name="app_lock_use_pin">Gwiritsani ntchito PIN</string>
+    <string name="app_lock_change_pin">Sinthani PIN</string>
+    <string name="app_lock_current_hint">PIN yapano</string>
+    <string name="settings_app_lock_biometrics">Biometrics</string>
+    <string name="settings_app_lock_biometrics_summary">Tsegulani ndi zala kapena nkhope</string>
+    <string name="notification_hidden_title">Uthenga watsopano</string>
+    <string name="notification_hidden_text">Zomwe zili zobisika</string>
+    <string name="settings_reminder_title">Chikumbutso chosawerengedwa</string>
+    <string name="settings_reminder_every">Mphindi %1$d zilizonse</string>
+    <string name="settings_reminder_off">Kuzimitsa</string>
+    <string name="chat_retry_all_failed">Yesaninso mauthenga olephera</string>
     <string name="settings_blocked_words">Mawu oletsedwa</string>
     <string name="settings_blocked_words_summary">Bisani mauthenga omwe ali ndi mawu ena</string>
     <string name="blocked_words_title">Mawu oletsedwa</string>

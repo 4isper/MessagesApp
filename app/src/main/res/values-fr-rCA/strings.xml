@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Sélectionnez les messages</string>
     <string name="chat_delete_many_title">Supprimer messages %1$d ?</string>
     <string name="settings_export_title">Exporter des conversations</string>
-    <string name="settings_export_summary">Enregistrez tous les SMS sous forme de fichier JSON sur cet appareil</string>
+    <string name="settings_export_summary">Enregistrez tous les SMS et MMS sous forme de fichier JSON sur cet appareil</string>
     <string name="export_success">Exporté</string>
     <string name="export_failed">Impossible d\'exporter</string>
     <string name="settings_section_security">Sécurité</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">Le NIP doit être composé de 4 chiffres</string>
     <string name="app_lock_enable">Allumer</string>
     <string name="app_lock_disable">Éteindre</string>
+    <string name="app_lock_biometrics">Déverrouillez avec la biométrie</string>
+    <string name="app_lock_use_pin">Utiliser le NIP</string>
+    <string name="app_lock_change_pin">Changer le NIP</string>
+    <string name="app_lock_current_hint">Code NIP actuel</string>
+    <string name="settings_app_lock_biometrics">Biométrie</string>
+    <string name="settings_app_lock_biometrics_summary">Déverrouiller avec l\'empreinte digitale ou le visage</string>
+    <string name="notification_hidden_title">Nouveau message</string>
+    <string name="notification_hidden_text">Contenu masqué</string>
+    <string name="settings_reminder_title">Rappel non lu</string>
+    <string name="settings_reminder_every">Toutes les %1$d minutes</string>
+    <string name="settings_reminder_off">À l\'arrêt</string>
+    <string name="chat_retry_all_failed">Réessayer les messages qui ont échoué</string>
     <string name="settings_blocked_words">Mots bloqués</string>
     <string name="settings_blocked_words_summary">Masquer les messages contenant certains mots</string>
     <string name="blocked_words_title">Mots bloqués</string>

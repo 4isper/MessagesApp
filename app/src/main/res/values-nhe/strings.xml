@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Xijtlapejpeni tlajtoli</string>
     <string name="chat_delete_many_title">¿Tikixtis %1$d tlajtoli?</string>
     <string name="settings_export_title">Xikixti tlajtoli</string>
-    <string name="settings_export_summary">Xijtlaati nochi SMS kej se archivo JSON ipan ni tepos</string>
+    <string name="settings_export_summary">Xikin tlaati nochi SMS uan MMS kej se archivo JSON ipan ni tepos</string>
     <string name="export_success">Kikixtijkej</string>
     <string name="export_failed">Ax ueliyaya tijtitlanis</string>
     <string name="settings_section_security">Tlakatokak</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN moneki kipias naui dígitos</string>
     <string name="app_lock_enable">Xijtlapoli</string>
     <string name="app_lock_disable">Xi tlami</string>
+    <string name="app_lock_biometrics">Xijtlapo ika biometría</string>
+    <string name="app_lock_use_pin">Xitekiui PIN</string>
+    <string name="app_lock_change_pin">Xijpatla PIN</string>
+    <string name="app_lock_current_hint">PIN tlen nama</string>
+    <string name="settings_app_lock_biometrics">Biometría</string>
+    <string name="settings_app_lock_biometrics_summary">Xijtlapo ika momajpil o ika moixko</string>
+    <string name="notification_hidden_title">Yankuik tlajtoli</string>
+    <string name="notification_hidden_text">Tlen eltok motlatijtok</string>
+    <string name="settings_reminder_title">Tlailnamikilistli tlen axmopojtok</string>
+    <string name="settings_reminder_every">Nochi %1$d min</string>
+    <string name="settings_reminder_off">Sejtok</string>
+    <string name="chat_retry_all_failed">Xijyejyeko nopa tlajtoli tlen amo kuali</string>
     <string name="settings_blocked_words">Tlajtoli tlen tsaktok</string>
     <string name="settings_blocked_words_summary">Xijtlaati tlajtoli tlen kipia se keski tlajtoli</string>
     <string name="blocked_words_title">Tlajtoli tlen tsaktok</string>

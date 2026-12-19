@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Roghnaigh teachtaireachtaí</string>
     <string name="chat_delete_many_title">An bhfuil fonn ort %1$d teachtaireacht a scriosadh?</string>
     <string name="settings_export_title">Easpórtáil comhráite</string>
-    <string name="settings_export_summary">Sábháil gach SMS mar chomhad JSON ar an ngléas seo</string>
+    <string name="settings_export_summary">Sábháil gach SMS agus MMS mar chomhad JSON ar an ngléas seo</string>
     <string name="export_success">Onnmhairithe</string>
     <string name="export_failed">Níorbh fhéidir easpórtáil</string>
     <string name="settings_section_security">Slándáil</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">Caithfidh 4 dhigit a bheith ar an PIN</string>
     <string name="app_lock_enable">Cas ar</string>
     <string name="app_lock_disable">Múch</string>
+    <string name="app_lock_biometrics">Díghlasáil le bithmhéadracht</string>
+    <string name="app_lock_use_pin">Úsáid PIN</string>
+    <string name="app_lock_change_pin">Athraigh UAP</string>
+    <string name="app_lock_current_hint">UAP reatha</string>
+    <string name="settings_app_lock_biometrics">Bithmhéadracht</string>
+    <string name="settings_app_lock_biometrics_summary">Díghlasáil le méarloirg nó aghaidh</string>
+    <string name="notification_hidden_title">Teachtaireacht nua</string>
+    <string name="notification_hidden_text">Ábhar i bhfolach</string>
+    <string name="settings_reminder_title">Meabhrúchán gan léamh</string>
+    <string name="settings_reminder_every">Gach %1$d nóim</string>
+    <string name="settings_reminder_off">as</string>
+    <string name="chat_retry_all_failed">Bain triail eile as teachtaireachtaí teipthe</string>
     <string name="settings_blocked_words">Focail bactha</string>
     <string name="settings_blocked_words_summary">Folaigh teachtaireachtaí a bhfuil focail áirithe iontu</string>
     <string name="blocked_words_title">Focail bactha</string>

@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Seleziona i messaj</string>
     <string name="chat_delete_many_title">Eliminar %1$d messaj?</string>
     <string name="settings_export_title">Esporta cunversaziun</string>
-    <string name="settings_export_summary">Salva tüt i SMS cuma un file JSON sü chestu dispusitif</string>
+    <string name="settings_export_summary">Salva tüt i SMS e i MMS cuma un file JSON sü chestu dispusitif</string>
     <string name="export_success">Esportà</string>
     <string name="export_failed">Pudeva minga esportar</string>
     <string name="settings_section_security">Segurtaa</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">El PIN g’ha de vèss 4 cifre</string>
     <string name="app_lock_enable">Accendi</string>
     <string name="app_lock_disable">Sciòppa</string>
+    <string name="app_lock_biometrics">Sblocca cun la biometria</string>
+    <string name="app_lock_use_pin">Dupera el PIN</string>
+    <string name="app_lock_change_pin">Cambia el PIN</string>
+    <string name="app_lock_current_hint">PIN atual</string>
+    <string name="settings_app_lock_biometrics">Biometria</string>
+    <string name="settings_app_lock_biometrics_summary">Sblocca cun l’impronta digital o la facia</string>
+    <string name="notification_hidden_title">Nœuf messaj</string>
+    <string name="notification_hidden_text">Contenù scondù</string>
+    <string name="settings_reminder_title">Ricord minga lètt</string>
+    <string name="settings_reminder_every">Ogni %1$d min</string>
+    <string name="settings_reminder_off">Smorz</string>
+    <string name="chat_retry_all_failed">Pruvar ancamò i messagg fallì</string>
     <string name="settings_blocked_words">Parolle blocade</string>
     <string name="settings_blocked_words_summary">Ascünd i messagg che g’han denter certi parolles</string>
     <string name="blocked_words_title">Parolle blocade</string>

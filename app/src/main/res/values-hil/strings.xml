@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Pilia ang mga mensahe</string>
     <string name="chat_delete_many_title">Panason ang %1$d nga mga mensahe?</string>
     <string name="settings_export_title">I-export ang mga paghambalanay</string>
-    <string name="settings_export_summary">I-save ang tanan nga SMS bilang isa ka JSON file sa sini nga device</string>
+    <string name="settings_export_summary">I-save ang tanan nga SMS kag MMS bilang isa ka JSON file sa sini nga device</string>
     <string name="export_success">Gin-eksport</string>
     <string name="export_failed">Indi maka-export</string>
     <string name="settings_section_security">Sekyuridad</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">Ang PIN dapat 4 ka numero</string>
     <string name="app_lock_enable">I-on</string>
     <string name="app_lock_disable">Patya</string>
+    <string name="app_lock_biometrics">I-unlock gamit ang biometrics</string>
+    <string name="app_lock_use_pin">Gamita ang PIN</string>
+    <string name="app_lock_change_pin">Ibaylo ang PIN</string>
+    <string name="app_lock_current_hint">Karon nga PIN</string>
+    <string name="settings_app_lock_biometrics">Biometrics</string>
+    <string name="settings_app_lock_biometrics_summary">I-unlock gamit ang fingerprint ukon guya</string>
+    <string name="notification_hidden_title">Bag-o nga mensahe</string>
+    <string name="notification_hidden_text">Natago ang kaundan</string>
+    <string name="settings_reminder_title">Wala mabasa nga pahanumdom</string>
+    <string name="settings_reminder_every">Kada %1$d min</string>
+    <string name="settings_reminder_off">Patya</string>
+    <string name="chat_retry_all_failed">Tilawi liwat ang mga napaslawan nga mensahe</string>
     <string name="settings_blocked_words">Mga tinaga nga ginbalabagan</string>
     <string name="settings_blocked_words_summary">Itago ang mga mensahe nga may pila ka mga tinaga</string>
     <string name="blocked_words_title">Mga tinaga nga ginbalabagan</string>

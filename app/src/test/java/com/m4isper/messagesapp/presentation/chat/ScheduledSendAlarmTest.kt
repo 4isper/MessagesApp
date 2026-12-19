@@ -1,0 +1,112 @@
+package com.m4isper.messagesapp.presentation.chat
+
+import android.app.AlarmManager
+import android.content.Intent
+import com.m4isper.messagesapp.data.scheduled.SharedPrefsScheduledStore
+import com.m4isper.messagesapp.domain.model.ScheduledMessage
+import com.m4isper.messagesapp.testing.receiveWithResult
+import kotlinx.coroutines.runBlocking
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
+import org.junit.Test
+import org.junit.runner.RunWith
+import org.robolectric.RobolectricTestRunner
+import org.robolectric.RuntimeEnvironment
+import org.robolectric.Shadows.shadowOf
+import org.robolectric.annotation.Config
+import org.robolectric.shadows.ShadowAlarmManager
+
+@RunWith(RobolectricTestRunner::class)
+@Config(sdk = [34])
+class ScheduledSendAlarmTest {
+    private val context = RuntimeEnvironment.getApplication()
+    private val alarmManager = context.getSystemService(AlarmManager::class.java)
+    private val scheduler = ScheduledSendAlarmScheduler(context)
+
+    private fun scheduledAlarms(): List<ShadowAlarmManager.ScheduledAlarm> = shadowOf(alarmManager).scheduledAlarms
+
+    @Test
+    fun `schedule places an allow-while-idle alarm with retry and send extras`() {
+        val sendAt = System.currentTimeMillis() + 120_000L
+        val message =
+            ScheduledMessage(
+                id = "scheduled-1",
+                address = "+79990001122",
+                body = "Текст",
+                sendAtMillis = sendAt,
+                subscriptionId = 2,
+                threadId = 7L,
+            )
+
+        scheduler.schedule(message)
+
+        val alarm = scheduledAlarms().single()
+        assertEquals(sendAt, alarm.triggerAtTime)
+        assertTrue(alarm.allowWhileIdle)
+        val intent = shadowOf(alarm.operation).savedIntent
+        assertEquals(ScheduledSendReceiver.ACTION_SEND_SCHEDULED, intent.action)
+        assertEquals("scheduled-1", intent.getStringExtra(ScheduledSendReceiver.EXTRA_ID))
+        assertEquals("+79990001122", intent.getStringExtra(ScheduledSendReceiver.EXTRA_ADDRESS))
+        assertEquals("Текст", intent.getStringExtra(ScheduledSendReceiver.EXTRA_BODY))
+        assertEquals(2, intent.getIntExtra(ScheduledSendReceiver.EXTRA_SUBSCRIPTION_ID, -1))
+        assertEquals(7L, intent.getLongExtra(ScheduledSendReceiver.EXTRA_THREAD_ID, -1L))
+        assertEquals(sendAt, intent.getLongExtra(ScheduledSendReceiver.EXTRA_SEND_AT, 0L))
+
+        scheduler.cancel(message.id)
+        assertTrue(scheduledAlarms().isEmpty())
+    }
+
+    @Test
+    fun `rejection retry replaces the alarm with a later one minute trigger`() {
+        val before = System.currentTimeMillis()
+        val message =
+            ScheduledMessage(
+                id = "scheduled-2",
+                address = "+79990001122",
+                body = "Текст",
+                sendAtMillis = before - 1_000L,
+            )
+
+        scheduler.scheduleRetry(message)
+
+        val alarm = scheduledAlarms().single()
+        assertTrue(alarm.triggerAtTime >= before + ScheduledSendAlarmScheduler.RETRY_DELAY_MS)
+    }
+
+    @Test
+    fun `boot receiver restores alarms for persisted scheduled messages`() {
+        val message =
+            ScheduledMessage(
+                id = "scheduled-boot",
+                address = "+79990001122",
+                body = "После перезагрузки",
+                sendAtMillis = System.currentTimeMillis() + 600_000L,
+            )
+        runBlocking { SharedPrefsScheduledStore(context).add(message) }
+
+        ScheduledSendBootReceiver().receiveWithResult {
+            onReceive(context, Intent(Intent.ACTION_BOOT_COMPLETED))
+        }
+        waitUntil { scheduledAlarms().isNotEmpty() }
+
+        val intent = shadowOf(scheduledAlarms().single().operation).savedIntent
+        assertEquals("scheduled-boot", intent.getStringExtra(ScheduledSendReceiver.EXTRA_ID))
+        assertEquals(message.sendAtMillis, scheduledAlarms().single().triggerAtTime)
+    }
+
+    @Test
+    fun `boot receiver ignores unrelated broadcasts`() {
+        ScheduledSendBootReceiver().receiveWithResult {
+            onReceive(context, Intent(Intent.ACTION_PACKAGE_ADDED))
+        }
+        assertTrue(scheduledAlarms().isEmpty())
+    }
+
+    private fun waitUntil(condition: () -> Boolean) {
+        val deadline = System.currentTimeMillis() + 5_000L
+        while (!condition() && System.currentTimeMillis() < deadline) {
+            Thread.sleep(20)
+        }
+        assertTrue("condition was not met in time", condition())
+    }
+}

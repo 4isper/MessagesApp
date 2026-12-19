@@ -43,6 +43,7 @@ class SmsSendFailedReceiver : BroadcastReceiver() {
                     VisibleChat.threadId != threadId && graph.observeSettings().first().notificationsEnabled
                 if (shouldNotify) {
                     val title = graph.contactsLookup.lookup(address).label
+                    val hideContent = graph.observeSecurity().first().secureWindow
                     SendFailedNotifier.notifyFailed(
                         context = application,
                         threadId = threadId,
@@ -50,6 +51,7 @@ class SmsSendFailedReceiver : BroadcastReceiver() {
                         address = address,
                         title = title,
                         body = body,
+                        hideContent = hideContent,
                     )
                 }
             } catch (e: Exception) {

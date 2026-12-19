@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Seleçionâ i messaggi</string>
     <string name="chat_delete_many_title">Cancellâ %1$d messaggi?</string>
     <string name="settings_export_title">Esportâ de conversaçioin</string>
-    <string name="settings_export_summary">Salvâ tutti i SMS comme un file JSON in sce sto dispoxitivo</string>
+    <string name="settings_export_summary">Salvâ tutti i SMS e i MMS comme un file JSON in sce sto dispoxitivo</string>
     <string name="export_success">Esportou</string>
     <string name="export_failed">No l\'é stæto poscibile esportâ</string>
     <string name="settings_section_security">Seguessa</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">O PIN o dev\'ëse 4 çiffre</string>
     <string name="app_lock_enable">Açende</string>
     <string name="app_lock_disable">Spegne</string>
+    <string name="app_lock_biometrics">Sbloccâ co-a biometria</string>
+    <string name="app_lock_use_pin">Utilizzâ o PIN</string>
+    <string name="app_lock_change_pin">Cangiâ o PIN</string>
+    <string name="app_lock_current_hint">PIN corrente</string>
+    <string name="settings_app_lock_biometrics">Biometria</string>
+    <string name="settings_app_lock_biometrics_summary">Sbloccâ con l\'impronta digitale ò a faccia</string>
+    <string name="notification_hidden_title">Neuvo messaggio</string>
+    <string name="notification_hidden_text">Contegnuo ascoso</string>
+    <string name="settings_reminder_title">Rapòrdo no lezzuo</string>
+    <string name="settings_reminder_every">Ògni %1$d min</string>
+    <string name="settings_reminder_off">Asmòrto</string>
+    <string name="chat_retry_all_failed">Provâ torna i messaggi fallii</string>
     <string name="settings_blocked_words">Paròlle bloccæ</string>
     <string name="settings_blocked_words_summary">Asconde i messaggi che contëgnan çerte poule</string>
     <string name="blocked_words_title">Paròlle bloccæ</string>

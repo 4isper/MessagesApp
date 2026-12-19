@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Pilih pesan</string>
     <string name="chat_delete_many_title">Hapus %1$d pesan?</string>
     <string name="settings_export_title">Ekspor percakapan</string>
-    <string name="settings_export_summary">Simpan semua SMS sebagai file JSON di perangkat ini</string>
+    <string name="settings_export_summary">Simpan semua SMS dan MMS sebagai file JSON di perangkat ini</string>
     <string name="export_success">Diekspor</string>
     <string name="export_failed">Tidak dapat mengekspor</string>
     <string name="settings_section_security">Keamanan</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN harus 4 digit</string>
     <string name="app_lock_enable">Menyalakan</string>
     <string name="app_lock_disable">Mematikan</string>
+    <string name="app_lock_biometrics">Buka kunci dengan biometrik</string>
+    <string name="app_lock_use_pin">Gunakan PIN</string>
+    <string name="app_lock_change_pin">Ganti PIN</string>
+    <string name="app_lock_current_hint">PIN saat ini</string>
+    <string name="settings_app_lock_biometrics">Biometrik</string>
+    <string name="settings_app_lock_biometrics_summary">Buka kunci dengan sidik jari atau wajah</string>
+    <string name="notification_hidden_title">Pesan baru</string>
+    <string name="notification_hidden_text">Konten disembunyikan</string>
+    <string name="settings_reminder_title">Pengingat yang belum dibaca</string>
+    <string name="settings_reminder_every">Setiap %1$d mnt</string>
+    <string name="settings_reminder_off">Mati</string>
+    <string name="chat_retry_all_failed">Coba lagi pesan yang gagal</string>
     <string name="settings_blocked_words">Kata-kata yang diblokir</string>
     <string name="settings_blocked_words_summary">Sembunyikan pesan yang mengandung kata-kata tertentu</string>
     <string name="blocked_words_title">Kata-kata yang diblokir</string>

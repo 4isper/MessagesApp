@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Хәбәрләрне сайлагыз</string>
     <string name="chat_delete_many_title">Delete %1$d messages?</string>
     <string name="settings_export_title">Экспорт сөйләшүләре</string>
-    <string name="settings_export_summary">Барлык SMSларны бу җайланмада JSON файлы итеп саклагыз</string>
+    <string name="settings_export_summary">Барлык SMS һәм MMSны бу җайланмада JSON файл итеп саклагыз</string>
     <string name="export_success">Экспорт</string>
     <string name="export_failed">Экспортлый алмыйм</string>
     <string name="settings_section_security">Куркынычсызлык</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN 4 сан булырга тиеш</string>
     <string name="app_lock_enable">Эшлә</string>
     <string name="app_lock_disable">Сүндер</string>
+    <string name="app_lock_biometrics">Биометрика белән ачу</string>
+    <string name="app_lock_use_pin">PIN кулланыгыз</string>
+    <string name="app_lock_change_pin">PIN үзгәртү</string>
+    <string name="app_lock_current_hint">Хәзерге PIN</string>
+    <string name="settings_app_lock_biometrics">Биометрика</string>
+    <string name="settings_app_lock_biometrics_summary">Бармак эзе яки бит белән ачу</string>
+    <string name="notification_hidden_title">Яңа хәбәр</string>
+    <string name="notification_hidden_text">Эчтәлек яшерелгән</string>
+    <string name="settings_reminder_title">Укылмаган искә төшерү</string>
+    <string name="settings_reminder_every">Every %1$d min</string>
+    <string name="settings_reminder_off">Сүндерелгән</string>
+    <string name="chat_retry_all_failed">Уңышсыз хәбәрләрне кабатлап карагыз</string>
     <string name="settings_blocked_words">Блокланган сүзләр</string>
     <string name="settings_blocked_words_summary">Кайбер сүзләрне үз эченә алган хәбәрләрне яшерегез</string>
     <string name="blocked_words_title">Блокланган сүзләр</string>

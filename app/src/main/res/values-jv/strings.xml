@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Pilih pesen</string>
     <string name="chat_delete_many_title">Busak %1$d pesen?</string>
     <string name="settings_export_title">Ekspor obrolan</string>
-    <string name="settings_export_summary">Simpen kabeh SMS minangka file JSON ing piranti iki</string>
+    <string name="settings_export_summary">Simpen kabeh SMS lan MMS minangka file JSON ing piranti iki</string>
     <string name="export_success">Diekspor</string>
     <string name="export_failed">Ora bisa ngekspor</string>
     <string name="settings_section_security">Keamanan</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN kudu 4 digit</string>
     <string name="app_lock_enable">Nguripake</string>
     <string name="app_lock_disable">Pateni</string>
+    <string name="app_lock_biometrics">Mbukak kunci kanthi biometrik</string>
+    <string name="app_lock_use_pin">Gunakake PIN</string>
+    <string name="app_lock_change_pin">Ganti PIN</string>
+    <string name="app_lock_current_hint">PIN saiki</string>
+    <string name="settings_app_lock_biometrics">Biometrik</string>
+    <string name="settings_app_lock_biometrics_summary">Mbukak kunci nganggo bekas driji utawa pasuryan</string>
+    <string name="notification_hidden_title">Pesen anyar</string>
+    <string name="notification_hidden_text">Isi didhelikake</string>
+    <string name="settings_reminder_title">Pangeling sing durung diwaca</string>
+    <string name="settings_reminder_every">Saben %1$d min</string>
+    <string name="settings_reminder_off">Mati</string>
+    <string name="chat_retry_all_failed">Coba maneh pesen sing gagal</string>
     <string name="settings_blocked_words">Tembung sing diblokir</string>
     <string name="settings_blocked_words_summary">Singidaken pesen sing ngemot tembung tartamtu</string>
     <string name="blocked_words_title">Tembung sing diblokir</string>

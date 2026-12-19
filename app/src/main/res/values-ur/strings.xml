@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">پیغامات منتخب کریں۔</string>
     <string name="chat_delete_many_title">%1$d پیغامات حذف کریں؟</string>
     <string name="settings_export_title">مکالمات برآمد کریں۔</string>
-    <string name="settings_export_summary">اس آلہ پر تمام SMS کو JSON فائل کے طور پر محفوظ کریں۔</string>
+    <string name="settings_export_summary">اس آلہ پر تمام SMS اور MMS کو JSON فائل کے طور پر محفوظ کریں۔</string>
     <string name="export_success">برآمد</string>
     <string name="export_failed">برآمد نہیں ہو سکا</string>
     <string name="settings_section_security">سیکورٹی</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN 4 ہندسوں کا ہونا چاہیے۔</string>
     <string name="app_lock_enable">آن کریں۔</string>
     <string name="app_lock_disable">بند کر دیں۔</string>
+    <string name="app_lock_biometrics">بائیو میٹرکس کے ساتھ غیر مقفل کریں۔</string>
+    <string name="app_lock_use_pin">PIN استعمال کریں۔</string>
+    <string name="app_lock_change_pin">پن تبدیل کریں۔</string>
+    <string name="app_lock_current_hint">موجودہ پن</string>
+    <string name="settings_app_lock_biometrics">بایومیٹرکس</string>
+    <string name="settings_app_lock_biometrics_summary">فنگر پرنٹ یا چہرے کے ساتھ غیر مقفل کریں۔</string>
+    <string name="notification_hidden_title">نیا پیغام</string>
+    <string name="notification_hidden_text">مواد چھپا ہوا ہے۔</string>
+    <string name="settings_reminder_title">بغیر پڑھی یاد دہانی</string>
+    <string name="settings_reminder_every">ہر %1$d منٹ پر</string>
+    <string name="settings_reminder_off">آف</string>
+    <string name="chat_retry_all_failed">ناکام پیغامات کی دوبارہ کوشش کریں۔</string>
     <string name="settings_blocked_words">مسدود الفاظ</string>
     <string name="settings_blocked_words_summary">ایسے پیغامات کو چھپائیں جن میں کچھ الفاظ ہوں۔</string>
     <string name="blocked_words_title">مسدود الفاظ</string>

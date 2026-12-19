@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">ជ្រើសរើសសារ</string>
     <string name="chat_delete_many_title">លុបសារ %1$d?</string>
     <string name="settings_export_title">នាំចេញការសន្ទនា</string>
-    <string name="settings_export_summary">រក្សាទុកសារ SMS ទាំងអស់ជាឯកសារ JSON នៅលើឧបករណ៍នេះ។</string>
+    <string name="settings_export_summary">រក្សាទុកសារ SMS និង MMS ទាំងអស់ជាឯកសារ JSON នៅលើឧបករណ៍នេះ។</string>
     <string name="export_success">បាននាំចេញ</string>
     <string name="export_failed">មិនអាចនាំចេញបានទេ។</string>
     <string name="settings_section_security">សន្តិសុខ</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">កូដ PIN ត្រូវតែមាន 4 ខ្ទង់</string>
     <string name="app_lock_enable">បើក</string>
     <string name="app_lock_disable">បិទ</string>
+    <string name="app_lock_biometrics">ដោះសោដោយប្រើជីវមាត្រ</string>
+    <string name="app_lock_use_pin">ប្រើលេខសម្ងាត់</string>
+    <string name="app_lock_change_pin">ផ្លាស់ប្តូរលេខសម្ងាត់</string>
+    <string name="app_lock_current_hint">លេខសម្ងាត់បច្ចុប្បន្ន</string>
+    <string name="settings_app_lock_biometrics">ជីវមាត្រ</string>
+    <string name="settings_app_lock_biometrics_summary">ដោះសោដោយប្រើស្នាមម្រាមដៃ ឬមុខ</string>
+    <string name="notification_hidden_title">សារថ្មី។</string>
+    <string name="notification_hidden_text">មាតិកាត្រូវបានលាក់</string>
+    <string name="settings_reminder_title">ការរំលឹកមិនទាន់អាន</string>
+    <string name="settings_reminder_every">រៀងរាល់ %1$d នាទី</string>
+    <string name="settings_reminder_off">បិទ</string>
+    <string name="chat_retry_all_failed">ព្យាយាមសារដែលបរាជ័យម្តងទៀត</string>
     <string name="settings_blocked_words">ពាក្យដែលរារាំង</string>
     <string name="settings_blocked_words_summary">លាក់សារដែលមានពាក្យជាក់លាក់</string>
     <string name="blocked_words_title">ពាក្យដែលរារាំង</string>

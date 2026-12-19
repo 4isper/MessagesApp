@@ -6,6 +6,7 @@ import android.content.Intent
 import android.provider.Telephony
 import android.util.Log
 import com.m4isper.messagesapp.MessagesApplication
+import com.m4isper.messagesapp.domain.model.AppSettings
 import com.m4isper.messagesapp.domain.model.IncomingSmsPart
 import com.m4isper.messagesapp.domain.model.Message
 import com.m4isper.messagesapp.domain.model.MessageDirection
@@ -86,29 +87,25 @@ class SmsDeliverReceiver : BroadcastReceiver() {
         // Новое входящее возвращает диалог из архива.
         application.appGraph.setConversationArchived(sms.threadId, archived = false)
         // Уведомления можно выключить в настройках приложения.
-        if (!application.appGraph
-                .observeSettings()
-                .first()
-                .notificationsEnabled
-        ) {
+        val settings = application.appGraph.observeSettings().first()
+        if (!settings.notificationsEnabled) {
             return
         }
         // Открытую переписку не уведомляем: она уже на экране и будет прочитана.
         if (VisibleChat.threadId != sms.threadId) {
-            notifyAbout(application, sms)
+            notifyAbout(application, sms, settings)
         }
     }
 
     private suspend fun notifyAbout(
         application: MessagesApplication,
         sms: SavedIncomingSms,
+        settings: AppSettings,
     ) {
-        val participant = application.appGraph.contactsLookup.lookup(sms.address)
-        val muted =
-            application.appGraph
-                .observeConversationFlags()
-                .first()
-                .isMuted(sms.threadId)
+        val graph = application.appGraph
+        val participant = graph.contactsLookup.lookup(sms.address)
+        val muted = graph.observeConversationFlags().first().isMuted(sms.threadId)
+        val hideContent = graph.observeSecurity().first().secureWindow
         IncomingSmsNotifier.notifyIncoming(
             context = application,
             threadId = sms.threadId,
@@ -117,6 +114,8 @@ class SmsDeliverReceiver : BroadcastReceiver() {
             title = participant.label,
             history = historyOf(application, sms),
             muted = muted,
+            hideContent = hideContent,
+            reminderDelayMillis = settings.unreadReminderMinutes.toLong() * MILLIS_PER_MINUTE,
         )
     }
 
@@ -144,5 +143,6 @@ class SmsDeliverReceiver : BroadcastReceiver() {
     private companion object {
         const val TAG = "SmsDeliverReceiver"
         const val EXTRA_SUBSCRIPTION = "subscription"
+        const val MILLIS_PER_MINUTE = 60_000L
     }
 }

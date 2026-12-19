@@ -31,4 +31,6 @@ data class AppSettings(
     val swipeStartAction: SwipeAction = SwipeAction.DEFAULT_START,
     /** Действие свайпа от конца строки (в LTR — влево). */
     val swipeEndAction: SwipeAction = SwipeAction.DEFAULT_END,
+    /** Через сколько минут напоминать о непрочитанном; 0 — не напоминать. */
+    val unreadReminderMinutes: Int = UnreadReminder.DEFAULT_MINUTES,
 )

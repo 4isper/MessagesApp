@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Изберете съобщения</string>
     <string name="chat_delete_many_title">Да се ​​изтрият ли %1$d съобщения?</string>
     <string name="settings_export_title">Експортиране на разговори</string>
-    <string name="settings_export_summary">Запазете всички SMS като JSON файл на това устройство</string>
+    <string name="settings_export_summary">Запазете всички SMS и MMS като JSON файл на това устройство</string>
     <string name="export_success">Изнесени</string>
     <string name="export_failed">Неуспешно експортиране</string>
     <string name="settings_section_security">сигурност</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN трябва да е 4 цифри</string>
     <string name="app_lock_enable">Включете</string>
     <string name="app_lock_disable">Изключете</string>
+    <string name="app_lock_biometrics">Отключване с биометрия</string>
+    <string name="app_lock_use_pin">Използвайте PIN</string>
+    <string name="app_lock_change_pin">Промяна на PIN</string>
+    <string name="app_lock_current_hint">Актуален ПИН</string>
+    <string name="settings_app_lock_biometrics">Биометрия</string>
+    <string name="settings_app_lock_biometrics_summary">Отключване с пръстов отпечатък или лице</string>
+    <string name="notification_hidden_title">Ново съобщение</string>
+    <string name="notification_hidden_text">Съдържанието е скрито</string>
+    <string name="settings_reminder_title">Непрочетено напомняне</string>
+    <string name="settings_reminder_every">На всеки %1$d мин</string>
+    <string name="settings_reminder_off">Изкл</string>
+    <string name="chat_retry_all_failed">Повторен опит за неуспешни съобщения</string>
     <string name="settings_blocked_words">Блокирани думи</string>
     <string name="settings_blocked_words_summary">Скриване на съобщения, които съдържат определени думи</string>
     <string name="blocked_words_title">Блокирани думи</string>

@@ -202,7 +202,7 @@
     <string name="chat_menu_select_messages">Выбрать сообщения</string>
     <string name="chat_delete_many_title">Удалить сообщения (%1$d)?</string>
     <string name="settings_export_title">Экспорт переписок</string>
-    <string name="settings_export_summary">Сохранить все SMS в JSON-файл на этом устройстве</string>
+    <string name="settings_export_summary">Сохранить все SMS и MMS в JSON-файл на этом устройстве</string>
     <string name="export_success">Экспортировано</string>
     <string name="export_failed">Не удалось экспортировать</string>
     <string name="settings_section_security">Защита</string>
@@ -222,6 +222,18 @@
     <string name="app_lock_pin_length">PIN должен состоять из 4 цифр</string>
     <string name="app_lock_enable">Включить</string>
     <string name="app_lock_disable">Отключить</string>
+    <string name="app_lock_biometrics">Разблокировать биометрией</string>
+    <string name="app_lock_use_pin">Ввести PIN</string>
+    <string name="app_lock_change_pin">Сменить PIN</string>
+    <string name="app_lock_current_hint">Текущий PIN</string>
+    <string name="settings_app_lock_biometrics">Биометрия</string>
+    <string name="settings_app_lock_biometrics_summary">Разблокировка отпечатком или лицом</string>
+    <string name="notification_hidden_title">Новое сообщение</string>
+    <string name="notification_hidden_text">Содержимое скрыто</string>
+    <string name="settings_reminder_title">Напоминание о непрочитанном</string>
+    <string name="settings_reminder_every">Каждые %1$d мин</string>
+    <string name="settings_reminder_off">Выключено</string>
+    <string name="chat_retry_all_failed">Повторить все неудачные</string>
     <string name="settings_blocked_words">Запрещённые слова</string>
     <string name="settings_blocked_words_summary">Скрывать сообщения с определёнными словами</string>
     <string name="blocked_words_title">Запрещённые слова</string>

@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Zaɓi saƙonni</string>
     <string name="chat_delete_many_title">Share %1$d saƙonni?</string>
     <string name="settings_export_title">Fitar da tattaunawa</string>
-    <string name="settings_export_summary">Ajiye duk SMS azaman fayil na JSON akan wannan na\'urar</string>
+    <string name="settings_export_summary">Ajiye duk SMS da MMS azaman fayil JSON akan wannan na\'urar</string>
     <string name="export_success">fitarwa</string>
     <string name="export_failed">An kasa fitarwa</string>
     <string name="settings_section_security">Tsaro</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN dole ne ya zama lambobi 4</string>
     <string name="app_lock_enable">Kunna</string>
     <string name="app_lock_disable">Kashe</string>
+    <string name="app_lock_biometrics">Buɗe tare da nazarin halittu</string>
+    <string name="app_lock_use_pin">Yi amfani da PIN</string>
+    <string name="app_lock_change_pin">Canza PIN</string>
+    <string name="app_lock_current_hint">PIN na yanzu</string>
+    <string name="settings_app_lock_biometrics">Kwayoyin halitta</string>
+    <string name="settings_app_lock_biometrics_summary">Buɗe da sawun yatsa ko fuska</string>
+    <string name="notification_hidden_title">Sabon sako</string>
+    <string name="notification_hidden_text">Boye abun ciki</string>
+    <string name="settings_reminder_title">Tunatarwa mara karantawa</string>
+    <string name="settings_reminder_every">Kowane %1$d min</string>
+    <string name="settings_reminder_off">Kashe</string>
+    <string name="chat_retry_all_failed">Sake gwada saƙonnin da ba a yi nasara ba</string>
     <string name="settings_blocked_words">Kalmomin da aka toshe</string>
     <string name="settings_blocked_words_summary">Boye saƙon da ke ɗauke da wasu kalmomi</string>
     <string name="blocked_words_title">Kalmomin da aka toshe</string>

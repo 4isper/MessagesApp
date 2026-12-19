@@ -320,6 +320,7 @@ fun MessagesNavHost(
                             isGroup = key.isGroup,
                             prefill = key.prefill,
                             focusMessageKey = key.focusMessageKey,
+                            extraAddresses = key.extraAddresses,
                             onForward = { target, body ->
                                 openChat(
                                     backStack = backStack,
@@ -331,6 +332,12 @@ fun MessagesNavHost(
                                             contactId = target.primary?.contactId,
                                             isGroup = target.isGroup,
                                             prefill = body,
+                                            // Групповой диалог: пересылка уходит всем участникам.
+                                            extraAddresses =
+                                                target.participants
+                                                    .drop(1)
+                                                    .map { participant -> participant.address }
+                                                    .filter { address -> address.isNotBlank() },
                                         ),
                                 )
                             },

@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Valitse viestit</string>
     <string name="chat_delete_many_title">Poistetaanko %1$d viestiä?</string>
     <string name="settings_export_title">Vie keskustelut</string>
-    <string name="settings_export_summary">Tallenna kaikki tekstiviestit JSON-tiedostona tälle laitteelle</string>
+    <string name="settings_export_summary">Tallenna kaikki teksti- ja multimediaviestit JSON-tiedostoina tälle laitteelle</string>
     <string name="export_success">Vietiin</string>
     <string name="export_failed">Ei voitu viedä</string>
     <string name="settings_section_security">Turvallisuus</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN-koodissa on oltava 4 numeroa</string>
     <string name="app_lock_enable">Kytke päälle</string>
     <string name="app_lock_disable">Sammuta</string>
+    <string name="app_lock_biometrics">Avaa lukitus biometrisilla tiedoilla</string>
+    <string name="app_lock_use_pin">Käytä PIN-koodia</string>
+    <string name="app_lock_change_pin">Vaihda PIN</string>
+    <string name="app_lock_current_hint">Nykyinen PIN-koodi</string>
+    <string name="settings_app_lock_biometrics">Biometriset tiedot</string>
+    <string name="settings_app_lock_biometrics_summary">Avaa lukitus sormenjäljellä tai kasvoilla</string>
+    <string name="notification_hidden_title">Uusi viesti</string>
+    <string name="notification_hidden_text">Sisältö piilotettu</string>
+    <string name="settings_reminder_title">Lukematon muistutus</string>
+    <string name="settings_reminder_every">%1$d minuutin välein</string>
+    <string name="settings_reminder_off">Pois</string>
+    <string name="chat_retry_all_failed">Yritä uudelleen epäonnistuneita viestejä</string>
     <string name="settings_blocked_words">Estetyt sanat</string>
     <string name="settings_blocked_words_summary">Piilota viestit, jotka sisältävät tiettyjä sanoja</string>
     <string name="blocked_words_title">Estetyt sanat</string>

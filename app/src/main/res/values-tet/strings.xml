@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Hili mensajen sira</string>
     <string name="chat_delete_many_title">Apaga mensajen %1$d?</string>
     <string name="settings_export_title">Esporta konversa sira</string>
-    <string name="settings_export_summary">Rai SMS hotu-hotu hanesan arkivu JSON iha dispozitivu ida-ne\'e</string>
+    <string name="settings_export_summary">Rai SMS no MMS hotu-hotu hanesan arkivu JSON iha dispozitivu ida-ne\'e</string>
     <string name="export_success">Esporta ona</string>
     <string name="export_failed">Labele esporta</string>
     <string name="settings_section_security">Seguransa</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN tenke iha díjitu 4</string>
     <string name="app_lock_enable">Loke</string>
     <string name="app_lock_disable">Mate</string>
+    <string name="app_lock_biometrics">Loke ho biometria</string>
+    <string name="app_lock_use_pin">Uza PIN</string>
+    <string name="app_lock_change_pin">Troka PIN</string>
+    <string name="app_lock_current_hint">PIN atuál</string>
+    <string name="settings_app_lock_biometrics">Biometria</string>
+    <string name="settings_app_lock_biometrics_summary">Loke ho imprime liman-fuan ka oin</string>
+    <string name="notification_hidden_title">Mensajen foun</string>
+    <string name="notification_hidden_text">Konteúdu subar</string>
+    <string name="settings_reminder_title">Lembransa ne\'ebé seidauk lee</string>
+    <string name="settings_reminder_every">Kada %1$d min</string>
+    <string name="settings_reminder_off">Sai</string>
+    <string name="chat_retry_all_failed">Koko fali mensajen sira ne\'ebé falla</string>
     <string name="settings_blocked_words">Liafuan sira ne\'ebé blokeadu</string>
     <string name="settings_blocked_words_summary">Subar mensajen sira ne\'ebé iha liafuan balu</string>
     <string name="blocked_words_title">Liafuan sira ne\'ebé blokeadu</string>

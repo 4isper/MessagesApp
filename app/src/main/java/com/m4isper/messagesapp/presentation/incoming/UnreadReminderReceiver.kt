@@ -30,7 +30,11 @@ class UnreadReminderReceiver : BroadcastReceiver() {
             try {
                 val graph = application.appGraph
                 if (VisibleChat.threadId == threadId) return@launch
-                if (!graph.observeSettings().first().notificationsEnabled) return@launch
+                val settings = graph.observeSettings().first()
+                if (!settings.notificationsEnabled) return@launch
+                // Напоминание могли выключить или изменить после планирования.
+                val reminderMinutes = settings.unreadReminderMinutes
+                if (reminderMinutes <= 0) return@launch
                 if (graph.observeConversationFlags().first().isMuted(threadId)) return@launch
                 val history = graph.observeMessages(threadId).first()
                 val hasUnread = history.any { message -> !message.isOutgoing && !message.isRead }
@@ -43,6 +47,8 @@ class UnreadReminderReceiver : BroadcastReceiver() {
                     contactId = participant.contactId,
                     title = participant.label,
                     history = history,
+                    hideContent = graph.observeSecurity().first().secureWindow,
+                    reminderDelayMillis = reminderMinutes.toLong() * MILLIS_PER_MINUTE,
                 )
             } catch (e: Exception) {
                 Log.e(TAG, "Unread reminder failed", e)
@@ -54,5 +60,6 @@ class UnreadReminderReceiver : BroadcastReceiver() {
 
     private companion object {
         const val TAG = "UnreadReminder"
+        const val MILLIS_PER_MINUTE = 60_000L
     }
 }

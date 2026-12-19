@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Паёмҳоро интихоб кунед</string>
     <string name="chat_delete_many_title">%1$d паём нест карда шавад?</string>
     <string name="settings_export_title">Содироти гуфтугӯҳо</string>
-    <string name="settings_export_summary">Ҳама SMS-ро ҳамчун файли JSON дар ин дастгоҳ захира кунед</string>
+    <string name="settings_export_summary">Ҳама SMS ва MMS-ро ҳамчун файли JSON дар ин дастгоҳ захира кунед</string>
     <string name="export_success">содирот</string>
     <string name="export_failed">содир карда натавонист</string>
     <string name="settings_section_security">Амният</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN бояд 4 рақам бошад</string>
     <string name="app_lock_enable">Даргирондан</string>
     <string name="app_lock_disable">Хомӯш кардан</string>
+    <string name="app_lock_biometrics">Қулфро бо биометрия кушоед</string>
+    <string name="app_lock_use_pin">PIN-ро истифода баред</string>
+    <string name="app_lock_change_pin">ПИН-ро иваз кунед</string>
+    <string name="app_lock_current_hint">PIN ҷорӣ</string>
+    <string name="settings_app_lock_biometrics">Биометрия</string>
+    <string name="settings_app_lock_biometrics_summary">Қулфро бо изи ангушт ё чеҳра кушоед</string>
+    <string name="notification_hidden_title">Паёми нав</string>
+    <string name="notification_hidden_text">Мазмуни пинҳон</string>
+    <string name="settings_reminder_title">Ёдраскунии нохонда</string>
+    <string name="settings_reminder_every">Ҳар %1$d дақиқа</string>
+    <string name="settings_reminder_off">Хомӯш</string>
+    <string name="chat_retry_all_failed">Паёмҳои нокомро такрор кунед</string>
     <string name="settings_blocked_words">Калимаҳои басташуда</string>
     <string name="settings_blocked_words_summary">Паёмҳоеро, ки калимаҳои муайян доранд, пинҳон кунед</string>
     <string name="blocked_words_title">Калимаҳои басташуда</string>

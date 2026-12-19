@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Londa obubaka</string>
     <string name="chat_delete_many_title">Ssazaamu obubaka bwa %1$d?</string>
     <string name="settings_export_title">Emboozi z’okutunda ebweru w’eggwanga</string>
-    <string name="settings_export_summary">SMS zonna zitereke nga fayiro ya JSON ku kyuma kino</string>
+    <string name="settings_export_summary">Teeka SMS ne MMS zonna nga fayiro ya JSON ku kyuma kino</string>
     <string name="export_success">Ebifulumizibwa ebweru w’eggwanga</string>
     <string name="export_failed">Teyasobodde kufulumya bweru</string>
     <string name="settings_section_security">Obukuumi</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN erina okuba nga ya digito 4</string>
     <string name="app_lock_enable">Ggyako ku nsonga eno</string>
     <string name="app_lock_disable">Ggyako</string>
+    <string name="app_lock_biometrics">Sumulula ne biometrics</string>
+    <string name="app_lock_use_pin">Kozesa PIN</string>
+    <string name="app_lock_change_pin">Kyusa PIN</string>
+    <string name="app_lock_current_hint">PIN eriwo kati</string>
+    <string name="settings_app_lock_biometrics">Ebipimo by’obulamu (biometrics).</string>
+    <string name="settings_app_lock_biometrics_summary">Sumulula n’engalo oba ffeesi</string>
+    <string name="notification_hidden_title">Obubaka obupya</string>
+    <string name="notification_hidden_text">Ebirimu bikwekeddwa</string>
+    <string name="settings_reminder_title">Okujjukiza okutasomeddwa</string>
+    <string name="settings_reminder_every">Buli %1$d min</string>
+    <string name="settings_reminder_off">Tekuli</string>
+    <string name="chat_retry_all_failed">Ddamu gezaako obubaka obulemye</string>
     <string name="settings_blocked_words">Ebigambo ebizibiddwa</string>
     <string name="settings_blocked_words_summary">Kweka obubaka obulimu ebigambo ebimu</string>
     <string name="blocked_words_title">Ebigambo ebizibiddwa</string>

@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Filifili savali</string>
     <string name="chat_delete_many_title">Tapē %1$d fe\'au?</string>
     <string name="settings_export_title">Fa\'asalalau talanoaga</string>
-    <string name="settings_export_summary">Faasaoina SMS uma o se faila JSON i luga o lenei masini</string>
+    <string name="settings_export_summary">Faasaoina uma SMS ma MMS o se faila JSON i luga o lenei masini</string>
     <string name="export_success">auina atu i fafo</string>
     <string name="export_failed">Le mafai ona auina atu i fafo</string>
     <string name="settings_section_security">Saogalemu</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN e tatau ona 4 numera</string>
     <string name="app_lock_enable">Ki</string>
     <string name="app_lock_disable">Tape</string>
+    <string name="app_lock_biometrics">Tatala i biometrics</string>
+    <string name="app_lock_use_pin">Fa\'aoga PIN</string>
+    <string name="app_lock_change_pin">Suia le PIN</string>
+    <string name="app_lock_current_hint">PIN nei</string>
+    <string name="settings_app_lock_biometrics">Biometrics</string>
+    <string name="settings_app_lock_biometrics_summary">Tatala i tamatamailima po o foliga</string>
+    <string name="notification_hidden_title">Fe\'au fou</string>
+    <string name="notification_hidden_text">O mea natia</string>
+    <string name="settings_reminder_title">Faamanatu e lei faitauina</string>
+    <string name="settings_reminder_every">Ta\'i %1$d min</string>
+    <string name="settings_reminder_off">Ta\'ese</string>
+    <string name="chat_retry_all_failed">Toe taumafai fe\'au le manuia</string>
     <string name="settings_blocked_words">Upu poloka</string>
     <string name="settings_blocked_words_summary">Natia savali e iai ni upu patino</string>
     <string name="blocked_words_title">Upu poloka</string>

@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Yan awọn ifiranṣẹ</string>
     <string name="chat_delete_many_title">Pa %1$d awọn ifiranṣẹ rẹ bi?</string>
     <string name="settings_export_title">Awọn ibaraẹnisọrọ okeere</string>
-    <string name="settings_export_summary">Fi gbogbo SMS pamọ bi faili JSON lori ẹrọ yii</string>
+    <string name="settings_export_summary">Fi gbogbo SMS ati MMS pamọ bi faili JSON sori ẹrọ yii</string>
     <string name="export_success">Si ilẹ okeere</string>
     <string name="export_failed">Ko le okeere</string>
     <string name="settings_section_security">Aabo</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN gbọdọ jẹ awọn nọmba 4</string>
     <string name="app_lock_enable">Tan-an</string>
     <string name="app_lock_disable">Paa</string>
+    <string name="app_lock_biometrics">Ṣii silẹ pẹlu biometrics</string>
+    <string name="app_lock_use_pin">Lo PIN</string>
+    <string name="app_lock_change_pin">Yi PIN pada</string>
+    <string name="app_lock_current_hint">PIN lọwọlọwọ</string>
+    <string name="settings_app_lock_biometrics">Biometrics</string>
+    <string name="settings_app_lock_biometrics_summary">Ṣii silẹ pẹlu itẹka tabi oju</string>
+    <string name="notification_hidden_title">Ifiranṣẹ titun</string>
+    <string name="notification_hidden_text">Akoonu farasin</string>
+    <string name="settings_reminder_title">Olurannileti ti a ko ka</string>
+    <string name="settings_reminder_every">Gbogbo %1$d min</string>
+    <string name="settings_reminder_off">Paa</string>
+    <string name="chat_retry_all_failed">Tun gbiyanju awọn ifiranṣẹ ti o kuna</string>
     <string name="settings_blocked_words">Awọn ọrọ dina</string>
     <string name="settings_blocked_words_summary">Tọju awọn ifiranṣẹ ti o ni awọn ọrọ kan ninu</string>
     <string name="blocked_words_title">Awọn ọrọ dina</string>

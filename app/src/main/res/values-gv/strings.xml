@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Roish teachtyn</string>
     <string name="chat_delete_many_title">Smooinee er %1$d teachtyn?</string>
     <string name="settings_export_title">Cur magh cowreydyn</string>
-    <string name="settings_export_summary">Saghey ooilley ny SMSyn myr coadan JSON er y ghraih shoh</string>
+    <string name="settings_export_summary">Saghey ooilley ny SMS as MMS myr coadan JSON er y ghraih shoh</string>
     <string name="export_success">Eisht magh</string>
     <string name="export_failed">Cha b\'oddym cur magh</string>
     <string name="settings_section_security">Lhiettal loghtyn</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">Feme dy bee PIN 4 figyr</string>
     <string name="app_lock_enable">Cur er</string>
     <string name="app_lock_disable">Cur magh</string>
+    <string name="app_lock_biometrics">Fosley lesh biometrics</string>
+    <string name="app_lock_use_pin">Cleays PIN</string>
+    <string name="app_lock_change_pin">Caghlaa PIN</string>
+    <string name="app_lock_current_hint">PIN ry-hoi</string>
+    <string name="settings_app_lock_biometrics">Biometryck</string>
+    <string name="settings_app_lock_biometrics_summary">Foshlit lesh lhoob ny veeal</string>
+    <string name="notification_hidden_title">Teaghlagh noa</string>
+    <string name="notification_hidden_text">Yn obbyr follit</string>
+    <string name="settings_reminder_title">Cur-my-ner nagh vel er ny lhaih</string>
+    <string name="settings_reminder_every">Gagh %1$d min</string>
+    <string name="settings_reminder_off">Jeh</string>
+    <string name="chat_retry_all_failed">Reayll teachtyn failleil</string>
     <string name="settings_blocked_words">Focklyn cadjin</string>
     <string name="settings_blocked_words_summary">Foddee teachtyn ta focklyn arryltagh ayn</string>
     <string name="blocked_words_title">Focklyn cadjin</string>

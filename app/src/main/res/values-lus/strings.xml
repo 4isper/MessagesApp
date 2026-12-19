@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Message te chu thlang rawh</string>
     <string name="chat_delete_many_title">%1$d message te chu delete em?</string>
     <string name="settings_export_title">Export inbiakna te</string>
-    <string name="settings_export_summary">SMS zawng zawng hi JSON file angin he device ah hian save vek rawh</string>
+    <string name="settings_export_summary">SMS leh MMS zawng zawng hi JSON file angin he device ah hian save vek rawh</string>
     <string name="export_success">Export a ni</string>
     <string name="export_failed">Export theih a ni lo</string>
     <string name="settings_section_security">Himna</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN hi digit 4 a ni tur a ni</string>
     <string name="app_lock_enable">On rawh</string>
     <string name="app_lock_disable">Off rawh</string>
+    <string name="app_lock_biometrics">Biometrics hmangin unlock rawh</string>
+    <string name="app_lock_use_pin">PIN hmang rawh</string>
+    <string name="app_lock_change_pin">PIN thlak rawh</string>
+    <string name="app_lock_current_hint">Tuna PIN awm mek</string>
+    <string name="settings_app_lock_biometrics">Biometrics hmanga thil tih a ni</string>
+    <string name="settings_app_lock_biometrics_summary">Fingerprint emaw hmai emaw hmangin unlock rawh</string>
+    <string name="notification_hidden_title">Thuchah thar</string>
+    <string name="notification_hidden_text">Content thup a ni</string>
+    <string name="settings_reminder_title">Chhiar loh hriattirna</string>
+    <string name="settings_reminder_every">%1$d tin min</string>
+    <string name="settings_reminder_off">Titawp</string>
+    <string name="chat_retry_all_failed">Message failed te chu retry leh rawh</string>
     <string name="settings_blocked_words">Thumal block a ni</string>
     <string name="settings_blocked_words_summary">Thumal thenkhat awmna message thup rawh</string>
     <string name="blocked_words_title">Thumal block a ni</string>

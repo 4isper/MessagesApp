@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Dewiswch negeseuon</string>
     <string name="chat_delete_many_title">Dileu %1$d neges?</string>
     <string name="settings_export_title">Allforio sgyrsiau</string>
-    <string name="settings_export_summary">Cadw pob SMS fel ffeil JSON ar y ddyfais hon</string>
+    <string name="settings_export_summary">Arbedwch yr holl SMS ac MMS fel ffeil JSON ar y ddyfais hon</string>
     <string name="export_success">Wedi\'i allforio</string>
     <string name="export_failed">Methu allforio</string>
     <string name="settings_section_security">Diogelwch</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">Rhaid i\'r PIN fod yn 4 digid</string>
     <string name="app_lock_enable">Trowch ymlaen</string>
     <string name="app_lock_disable">Trowch i ffwrdd</string>
+    <string name="app_lock_biometrics">Datgloi gyda biometreg</string>
+    <string name="app_lock_use_pin">Defnyddiwch PIN</string>
+    <string name="app_lock_change_pin">Newid PIN</string>
+    <string name="app_lock_current_hint">PIN cyfredol</string>
+    <string name="settings_app_lock_biometrics">Biometreg</string>
+    <string name="settings_app_lock_biometrics_summary">Datgloi gydag olion bysedd neu wyneb</string>
+    <string name="notification_hidden_title">Neges newydd</string>
+    <string name="notification_hidden_text">Cynnwys wedi\'i guddio</string>
+    <string name="settings_reminder_title">Nodyn atgoffa heb ei ddarllen</string>
+    <string name="settings_reminder_every">Bob %1$d munud</string>
+    <string name="settings_reminder_off">I ffwrdd</string>
+    <string name="chat_retry_all_failed">Rhowch gynnig arall ar negeseuon sydd wedi methu</string>
     <string name="settings_blocked_words">Geiriau wedi\'u blocio</string>
     <string name="settings_blocked_words_summary">Cuddio negeseuon sy\'n cynnwys rhai geiriau</string>
     <string name="blocked_words_title">Geiriau wedi\'u blocio</string>

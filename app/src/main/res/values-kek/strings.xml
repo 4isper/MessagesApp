@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Sik’eb’ ru li esil .</string>
     <string name="chat_delete_many_title">Xsachb’al li esil %1$d?</string>
     <string name="settings_export_title">Xk\'amb\'al chaq li aatinak</string>
-    <string name="settings_export_summary">K’uula chixjunil li SMS jo’ jun li archivo JSON sa’ li k’anjeleb’aal a’in .</string>
+    <string name="settings_export_summary">K’uula chixjunil li SMS ut li MMS jo’ jun li archivo JSON sa’ li k’anjeleb’aal a’in .</string>
     <string name="export_success">Xk\'eemank chaq sa\' jalan chik tenamit</string>
     <string name="export_failed">Ink\'a\' kiru xtaqlankil</string>
     <string name="settings_section_security">Ilbil</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">Li PIN tento naq wanq 4 chi ajl .</string>
     <string name="app_lock_enable">Xk’eeb’al chi k’anjelak</string>
     <string name="app_lock_disable">Xchupb\'al</string>
+    <string name="app_lock_biometrics">Xteeb’al rik’in li biometría .</string>
+    <string name="app_lock_use_pin">Oksi li PIN</string>
+    <string name="app_lock_change_pin">Jal li PIN</string>
+    <string name="app_lock_current_hint">Li PIN re li hoonal</string>
+    <string name="settings_app_lock_biometrics">Biometría</string>
+    <string name="settings_app_lock_biometrics_summary">Xteeb’al rik’in li xhuhil li ruq’ malaj li ru .</string>
+    <string name="notification_hidden_title">Ak’ esil</string>
+    <string name="notification_hidden_text">Muqmu li k’a’ru wan chi sa’</string>
+    <string name="settings_reminder_title">Jultikahom li ink’a’ ilb’il ru</string>
+    <string name="settings_reminder_every">Chixjunil li %1$d min .</string>
+    <string name="settings_reminder_off">Re</string>
+    <string name="chat_retry_all_failed">Yal wi’chik li esil li ink’a’ ki’el chi us .</string>
     <string name="settings_blocked_words">Eb’ li aatin tz’aptz’ookeb’</string>
     <string name="settings_blocked_words_summary">Muqmuheb’ li esil wankeb’ wi’ junjunq li aatin .</string>
     <string name="blocked_words_title">Eb’ li aatin tz’aptz’ookeb’</string>

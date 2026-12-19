@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">செய்திகளைத் தேர்ந்தெடுக்கவும்</string>
     <string name="chat_delete_many_title">%1$d செய்திகளை நீக்கவா?</string>
     <string name="settings_export_title">உரையாடல்களை ஏற்றுமதி செய்யவும்</string>
-    <string name="settings_export_summary">இந்தச் சாதனத்தில் எல்லா SMSகளையும் JSON கோப்பாகச் சேமிக்கவும்</string>
+    <string name="settings_export_summary">இந்தச் சாதனத்தில் அனைத்து SMS மற்றும் MMSகளையும் JSON கோப்பாகச் சேமிக்கவும்</string>
     <string name="export_success">ஏற்றுமதி செய்யப்பட்டது</string>
     <string name="export_failed">ஏற்றுமதி செய்ய முடியவில்லை</string>
     <string name="settings_section_security">பாதுகாப்பு</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">பின் 4 இலக்கங்களாக இருக்க வேண்டும்</string>
     <string name="app_lock_enable">இயக்கவும்</string>
     <string name="app_lock_disable">அணைக்க</string>
+    <string name="app_lock_biometrics">பயோமெட்ரிக்ஸ் மூலம் திறக்கவும்</string>
+    <string name="app_lock_use_pin">பின்னைப் பயன்படுத்தவும்</string>
+    <string name="app_lock_change_pin">பின்னை மாற்றவும்</string>
+    <string name="app_lock_current_hint">தற்போதைய பின்</string>
+    <string name="settings_app_lock_biometrics">பயோமெட்ரிக்ஸ்</string>
+    <string name="settings_app_lock_biometrics_summary">கைரேகை அல்லது முகம் மூலம் திறக்கவும்</string>
+    <string name="notification_hidden_title">புதிய செய்தி</string>
+    <string name="notification_hidden_text">உள்ளடக்கம் மறைக்கப்பட்டுள்ளது</string>
+    <string name="settings_reminder_title">படிக்காத நினைவூட்டல்</string>
+    <string name="settings_reminder_every">ஒவ்வொரு %1$d நிமிடமும்</string>
+    <string name="settings_reminder_off">ஆஃப்</string>
+    <string name="chat_retry_all_failed">தோல்வியுற்ற செய்திகளை மீண்டும் முயற்சிக்கவும்</string>
     <string name="settings_blocked_words">தடுக்கப்பட்ட வார்த்தைகள்</string>
     <string name="settings_blocked_words_summary">குறிப்பிட்ட சொற்களைக் கொண்ட செய்திகளை மறை</string>
     <string name="blocked_words_title">தடுக்கப்பட்ட வார்த்தைகள்</string>

@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Pik mɛsej dɛn</string>
     <string name="chat_delete_many_title">Dilit %1$d mɛsej dɛn?</string>
     <string name="settings_export_title">Ɛkspɔt tɔk-tɔk dɛn</string>
-    <string name="settings_export_summary">Sev ɔl di SMS dɛn as JSON fayl na dis divays</string>
+    <string name="settings_export_summary">Sev ɔl SMS ɛn MMS as JSON fayl na dis divays</string>
     <string name="export_success">Dɛn dɔn ɛkspɔt am</string>
     <string name="export_failed">I nɔ bin ebul fɔ ɛkspɔt</string>
     <string name="settings_section_security">Natin nɔ de fɔ fred</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN fɔ bi 4 dijit</string>
     <string name="app_lock_enable">Turn pan am</string>
     <string name="app_lock_disable">Ɔf am</string>
+    <string name="app_lock_biometrics">Unlock wit bayometrik</string>
+    <string name="app_lock_use_pin">Yuz PIN fɔ yuz</string>
+    <string name="app_lock_change_pin">Chenj PIN</string>
+    <string name="app_lock_current_hint">PIN we yu de yuz naw</string>
+    <string name="settings_app_lock_biometrics">Bayometrik fɔ yuz</string>
+    <string name="settings_app_lock_biometrics_summary">Unlock wit finga prɛnt ɔ fes</string>
+    <string name="notification_hidden_title">Nyu mɛsej</string>
+    <string name="notification_hidden_text">Di tin dɛn we de insay de we dɛn ayd</string>
+    <string name="settings_reminder_title">Mɛmba we nɔ rid</string>
+    <string name="settings_reminder_every">Evri %1$d min</string>
+    <string name="settings_reminder_off">Ɔf</string>
+    <string name="chat_retry_all_failed">Tray bak fɔ di mɛsej dɛn we nɔ wok</string>
     <string name="settings_blocked_words">Wɔd dɛn we dɛn dɔn blok</string>
     <string name="settings_blocked_words_summary">Ayd mɛsej dɛn we gɛt sɔm wɔd dɛn</string>
     <string name="blocked_words_title">Wɔd dɛn we dɛn dɔn blok</string>

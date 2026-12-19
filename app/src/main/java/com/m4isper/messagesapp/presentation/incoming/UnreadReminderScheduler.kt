@@ -9,8 +9,8 @@ import android.content.Intent
 object UnreadReminderScheduler {
     private const val REMINDER_REQUEST_OFFSET = 300_000
 
-    /** Насколько позже напомнить о непрочитанном, если диалог так и не открыли. */
-    const val DELAY_MS = 5 * 60 * 1000L
+    /** Насколько позже напомнить о непрочитанном по умолчанию. */
+    const val DEFAULT_DELAY_MS = 5 * 60 * 1000L
 
     fun schedule(
         context: Context,
@@ -18,7 +18,9 @@ object UnreadReminderScheduler {
         address: String,
         title: String,
         contactId: Long?,
+        delayMillis: Long = DEFAULT_DELAY_MS,
     ) {
+        if (delayMillis <= 0) return
         val alarm = context.getSystemService(AlarmManager::class.java) ?: return
         val intent =
             Intent(context, UnreadReminderReceiver::class.java).apply {
@@ -34,7 +36,7 @@ object UnreadReminderScheduler {
                 intent,
                 PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE,
             )
-        alarm.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, System.currentTimeMillis() + DELAY_MS, pendingIntent)
+        alarm.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, System.currentTimeMillis() + delayMillis, pendingIntent)
     }
 
     fun cancel(

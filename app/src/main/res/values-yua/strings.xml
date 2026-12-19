@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Yéey mensajes</string>
     <string name="chat_delete_many_title">¿Ts\'o\'oksik %1$d mensajes?</string>
     <string name="settings_export_title">Exportar tsikbalo\'ob</string>
-    <string name="settings_export_summary">ooks tuláakal le SMS bey jump\'éel archivo JSON ti\' le nu\'ukulil</string>
+    <string name="settings_export_summary">Ta\'akikubáa tuláakal le SMS yéetel MMS bey jump\'éel archivo JSON ti\' le nu\'ukulil</string>
     <string name="export_success">jóok\'sa\'an</string>
     <string name="export_failed">Ma\' páajchaj u jóok\'sa\'al</string>
     <string name="settings_section_security">Seguridad</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN k\'a\'ana\'an u yantal 4 dígitos</string>
     <string name="app_lock_enable">T\'abik</string>
     <string name="app_lock_disable">tu\'upul</string>
+    <string name="app_lock_biometrics">Je\'e yéetel biometría</string>
+    <string name="app_lock_use_pin">Meyaj PIN</string>
+    <string name="app_lock_change_pin">K\'ex PIN</string>
+    <string name="app_lock_current_hint">PIN bejla\'e\'</string>
+    <string name="settings_app_lock_biometrics">Biometría</string>
+    <string name="settings_app_lock_biometrics_summary">Je\'e yéetel huella dactilar wa yich</string>
+    <string name="notification_hidden_title">Túumben k\'ubent\'aan</string>
+    <string name="notification_hidden_text">Ta\'akmaj ba\'al</string>
+    <string name="settings_reminder_title">k\'a\'ajsajil ma\' xook</string>
+    <string name="settings_reminder_every">Amal %1$d min</string>
+    <string name="settings_reminder_off">Tuupul</string>
+    <string name="chat_retry_all_failed">Ka\'a k\'aax u mensajes fallados</string>
     <string name="settings_blocked_words">T\'aano\'ob bloqueadas</string>
     <string name="settings_blocked_words_summary">Ta\'akikubáa mensajes ku taasik ciertas t\'aano\'ob</string>
     <string name="blocked_words_title">T\'aano\'ob bloqueadas</string>

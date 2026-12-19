@@ -30,6 +30,7 @@ import androidx.lifecycle.lifecycleScope
 import com.m4isper.messagesapp.di.AppGraph
 import com.m4isper.messagesapp.domain.model.AppSecurity
 import com.m4isper.messagesapp.domain.model.AppSettings
+import com.m4isper.messagesapp.presentation.chat.ScheduledSendAlarmScheduler
 import com.m4isper.messagesapp.presentation.incoming.IncomingSmsNotifier
 import com.m4isper.messagesapp.presentation.intent.StartRequest
 import com.m4isper.messagesapp.presentation.intent.startActionOf
@@ -80,6 +81,7 @@ class MainActivity : ComponentActivity() {
         }
         syncWidgetsAndShortcuts()
         syncLanguageSetting()
+        restoreScheduledAlarms()
         // Превью виджета для списка виджетов: не чаще раза в час, вне критического пути.
         WidgetPreviews.publishIfStale(this)
         MessagesWidgetProvider.refreshIfLanguageChanged(this)
@@ -124,6 +126,7 @@ class MainActivity : ComponentActivity() {
                             AppLockScreen(
                                 pinHash = currentSecurity.pinHash,
                                 onUnlocked = { unlocked = true },
+                                biometricsEnabled = currentSecurity.appLockBiometrics,
                             )
                         } else {
                             MessagesNavHost(
@@ -183,6 +186,16 @@ class MainActivity : ComponentActivity() {
             val system = LocaleManagerSystemAppLanguage(applicationContext).current()
             val settings = graph.observeSettings().first()
             if (settings.appLanguage != system) graph.setAppLanguage(system)
+        }
+    }
+
+    /** Принудительная остановка снимает будильники: при запуске восстанавливаем их снова. */
+    private fun restoreScheduledAlarms() {
+        val graph = (applicationContext as? MessagesApplication)?.appGraph ?: return
+        lifecycleScope.launch {
+            val messages = runCatching { graph.observeScheduledMessages().first() }.getOrDefault(emptyList())
+            val scheduler = ScheduledSendAlarmScheduler(applicationContext)
+            messages.forEach(scheduler::schedule)
         }
     }
 

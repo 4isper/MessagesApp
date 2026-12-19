@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Chwazi mesaj yo</string>
     <string name="chat_delete_many_title">Efase %1$d mesaj?</string>
     <string name="settings_export_title">Ekspòtasyon konvèsasyon</string>
-    <string name="settings_export_summary">Sove tout SMS kòm yon dosye JSON sou aparèy sa a</string>
+    <string name="settings_export_summary">Sove tout SMS ak MMS kòm yon dosye JSON sou aparèy sa a</string>
     <string name="export_success">Ekspòte</string>
     <string name="export_failed">Pa t \'kapab ekspòte</string>
     <string name="settings_section_security">Sekirite</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN dwe gen 4 chif</string>
     <string name="app_lock_enable">Limen</string>
     <string name="app_lock_disable">Fèmen</string>
+    <string name="app_lock_biometrics">Debloke ak byometrik</string>
+    <string name="app_lock_use_pin">Sèvi ak PIN</string>
+    <string name="app_lock_change_pin">Chanje PIN</string>
+    <string name="app_lock_current_hint">PIN aktyèl la</string>
+    <string name="settings_app_lock_biometrics">Byometrik</string>
+    <string name="settings_app_lock_biometrics_summary">Debloke ak anprent oswa figi</string>
+    <string name="notification_hidden_title">Nouvo mesaj</string>
+    <string name="notification_hidden_text">Kontni kache</string>
+    <string name="settings_reminder_title">Rapèl pa li</string>
+    <string name="settings_reminder_every">Chak %1$d min</string>
+    <string name="settings_reminder_off">Off</string>
+    <string name="chat_retry_all_failed">Reesye mesaj ki echwe</string>
     <string name="settings_blocked_words">Mo bloke</string>
     <string name="settings_blocked_words_summary">Kache mesaj ki gen sèten mo</string>
     <string name="blocked_words_title">Mo bloke</string>

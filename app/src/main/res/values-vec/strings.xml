@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Selesiona i mesaji</string>
     <string name="chat_delete_many_title">Canceła %1$d mesaji?</string>
     <string name="settings_export_title">Esporta conversasion</string>
-    <string name="settings_export_summary">Salva tuti i SMS come file JSON su sto dispositivo</string>
+    <string name="settings_export_summary">Salva tuti i SMS e i MMS come file JSON su sto dispositivo</string>
     <string name="export_success">Esportà</string>
     <string name="export_failed">No se pol esportar</string>
     <string name="settings_section_security">Sicuressa</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">El PIN el ga da vér 4 sifre</string>
     <string name="app_lock_enable">Accendi</string>
     <string name="app_lock_disable">Spegnere</string>
+    <string name="app_lock_biometrics">Sbloca co ła biometria</string>
+    <string name="app_lock_use_pin">Dopara el PIN</string>
+    <string name="app_lock_change_pin">Canbia PIN</string>
+    <string name="app_lock_current_hint">PIN corente</string>
+    <string name="settings_app_lock_biometrics">Biometria</string>
+    <string name="settings_app_lock_biometrics_summary">Sblocca con l\'impronta digitale o la faccia</string>
+    <string name="notification_hidden_title">Novo mesajo</string>
+    <string name="notification_hidden_text">Contegnùo sconto</string>
+    <string name="settings_reminder_title">Acordo no leto</string>
+    <string name="settings_reminder_every">Ogni %1$d min</string>
+    <string name="settings_reminder_off">Stuà</string>
+    <string name="chat_retry_all_failed">Prova da novo i mesaji falìi</string>
     <string name="settings_blocked_words">Parole blocàe</string>
     <string name="settings_blocked_words_summary">Sconde i mesaji che contien serte parołe</string>
     <string name="blocked_words_title">Parole blocàe</string>

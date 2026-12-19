@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Cakuat thim</string>
     <string name="chat_delete_many_title">%1$d cakuat hna kha hloh?</string>
     <string name="settings_export_title">Biaruahnak chuah</string>
-    <string name="settings_export_summary">SMS vialte kha hi thilri ah JSON file in chiah</string>
+    <string name="settings_export_summary">SMS le MMS vialte kha hi thilri ah JSON file in chiah</string>
     <string name="export_success">Ramdang kuatmi</string>
     <string name="export_failed">Ramdang kuat khawh a si lo</string>
     <string name="settings_section_security">Humhimnak</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN cu nambar 4 a si lai</string>
     <string name="app_lock_enable">On</string>
     <string name="app_lock_disable">Hmit</string>
+    <string name="app_lock_biometrics">Biometrics in on</string>
+    <string name="app_lock_use_pin">PIN hmang</string>
+    <string name="app_lock_change_pin">PIN thlen</string>
+    <string name="app_lock_current_hint">Atu lio PIN</string>
+    <string name="settings_app_lock_biometrics">Biometrics</string>
+    <string name="settings_app_lock_biometrics_summary">Kutdong hmelchunhnak asiloah hmai in on</string>
+    <string name="notification_hidden_title">Cakuat thar</string>
+    <string name="notification_hidden_text">A chunglei thuhmi</string>
+    <string name="settings_reminder_title">rel rih lomi theihternak</string>
+    <string name="settings_reminder_every">Minute %1$d paoh ah</string>
+    <string name="settings_reminder_off">I dinh</string>
+    <string name="chat_retry_all_failed">A tlamtlin lomi cakuat pawl kha i zuam ṭhan</string>
     <string name="settings_blocked_words">Biafang khammi</string>
     <string name="settings_blocked_words_summary">Biafang cheukhat aa telmi thawngthanhnak kha thuh</string>
     <string name="blocked_words_title">Biafang khammi</string>

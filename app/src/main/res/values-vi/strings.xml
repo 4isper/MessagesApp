@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Chọn tin nhắn</string>
     <string name="chat_delete_many_title">Xóa tin nhắn %1$d?</string>
     <string name="settings_export_title">Xuất cuộc hội thoại</string>
-    <string name="settings_export_summary">Lưu tất cả SMS dưới dạng tệp JSON trên thiết bị này</string>
+    <string name="settings_export_summary">Lưu tất cả SMS và MMS dưới dạng tệp JSON trên thiết bị này</string>
     <string name="export_success">Đã xuất</string>
     <string name="export_failed">Không thể xuất</string>
     <string name="settings_section_security">Bảo vệ</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">Mã PIN phải có 4 chữ số</string>
     <string name="app_lock_enable">Bật</string>
     <string name="app_lock_disable">Tắt</string>
+    <string name="app_lock_biometrics">Mở khóa bằng sinh trắc học</string>
+    <string name="app_lock_use_pin">Sử dụng mã PIN</string>
+    <string name="app_lock_change_pin">Thay đổi mã PIN</string>
+    <string name="app_lock_current_hint">Mã PIN hiện tại</string>
+    <string name="settings_app_lock_biometrics">Sinh trắc học</string>
+    <string name="settings_app_lock_biometrics_summary">Mở khóa bằng vân tay hoặc khuôn mặt</string>
+    <string name="notification_hidden_title">Tin nhắn mới</string>
+    <string name="notification_hidden_text">Nội dung ẩn</string>
+    <string name="settings_reminder_title">Lời nhắc chưa đọc</string>
+    <string name="settings_reminder_every">Mỗi %1$d phút</string>
+    <string name="settings_reminder_off">Tắt</string>
+    <string name="chat_retry_all_failed">Thử lại tin nhắn không thành công</string>
     <string name="settings_blocked_words">Từ bị chặn</string>
     <string name="settings_blocked_words_summary">Ẩn tin nhắn có chứa một số từ nhất định</string>
     <string name="blocked_words_title">Từ bị chặn</string>

@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">संदेश निवडात</string>
     <string name="chat_delete_many_title">%1$d संदेश काडून उडोवप?</string>
     <string name="settings_export_title">संवाद निर्यात करप</string>
-    <string name="settings_export_summary">सगळे SMS ह्या डिव्हायसाचेर JSON फायल म्हणून जतनाय घेयात</string>
+    <string name="settings_export_summary">सगळे SMS आनी MMS ह्या डिव्हायसाचेर JSON फायल म्हणून जतनाय घेयात</string>
     <string name="export_success">निर्यात केल्लें</string>
     <string name="export_failed">निर्यात करूंक शकलें ना</string>
     <string name="settings_section_security">सुरक्षा</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">पिन 4 अंक आसपाक जाय</string>
     <string name="app_lock_enable">चालू करचें</string>
     <string name="app_lock_disable">बंद करचें</string>
+    <string name="app_lock_biometrics">बायोमेट्रीक वापरून अनलॉक करचें</string>
+    <string name="app_lock_use_pin">पिन वापरात</string>
+    <string name="app_lock_change_pin">पिन बदलात</string>
+    <string name="app_lock_current_hint">सद्याचो पिन</string>
+    <string name="settings_app_lock_biometrics">बायोमेट्रीक</string>
+    <string name="settings_app_lock_biometrics_summary">बोटांच्या छाप्यान वा तोंडान अनलॉक करचें</string>
+    <string name="notification_hidden_title">नवो संदेश</string>
+    <string name="notification_hidden_text">सामुग्री लिपल्या</string>
+    <string name="settings_reminder_title">अवाच्य याद करून दिवप</string>
+    <string name="settings_reminder_every">दर %1$d मि</string>
+    <string name="settings_reminder_off">बंद करचें</string>
+    <string name="chat_retry_all_failed">अपयशी संदेश परतून यत्न करात</string>
     <string name="settings_blocked_words">आडायल्लीं उतरां</string>
     <string name="settings_blocked_words_summary">कांय उतरां आशिल्ले संदेश लिपोवचे</string>
     <string name="blocked_words_title">आडायल्लीं उतरां</string>

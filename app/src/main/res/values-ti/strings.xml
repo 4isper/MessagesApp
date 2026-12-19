@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">መልእኽትታት ምረጽ</string>
     <string name="chat_delete_many_title">%1$d መልእኽትታት ምድምሳስ?</string>
     <string name="settings_export_title">ዕላላት ሰደድ</string>
-    <string name="settings_export_summary">ኩሉ ኤስኤምኤስ ከም JSON ፋይል ኣብዚ መሳርሒ ምዕቃብ</string>
+    <string name="settings_export_summary">ኩሉ SMSን MMSን ከም JSON ፋይል ኣብዚ መሳርሒ ኣቐምጦ</string>
     <string name="export_success">ናብ ወጻኢ ዝለኣኽ</string>
     <string name="export_failed">ሰደድ ክገብር ኣይከኣለን</string>
     <string name="settings_section_security">ድሕንነት</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">ፒን 4 ኣሃዝ ክኸውን ኣለዎ።</string>
     <string name="app_lock_enable">ወልዕ</string>
     <string name="app_lock_disable">ኣጥፍእዎ።</string>
+    <string name="app_lock_biometrics">ብባዮሜትሪክስ ምኽፋት።</string>
+    <string name="app_lock_use_pin">ፒን ተጠቐም</string>
+    <string name="app_lock_change_pin">ፒን ምቕያር</string>
+    <string name="app_lock_current_hint">ናይ ሕጂ ፒን</string>
+    <string name="settings_app_lock_biometrics">ባዮሜትሪክስ</string>
+    <string name="settings_app_lock_biometrics_summary">ብኣሰር ኣጻብዕቲ ወይ ገጽ ምኽፋት።</string>
+    <string name="notification_hidden_title">ሓድሽ መልእኽቲ</string>
+    <string name="notification_hidden_text">ትሕዝቶ ተሓቢኡ</string>
+    <string name="settings_reminder_title">ዘይተነበበ መዘኻኸሪ</string>
+    <string name="settings_reminder_every">ነፍሲ ወከፍ %1$d ደቒቕ</string>
+    <string name="settings_reminder_off">ምጥፋእ</string>
+    <string name="chat_retry_all_failed">ዝፈሸሉ መልእኽትታት ዳግማይ ፈትን።</string>
     <string name="settings_blocked_words">ዝተዓጽወ ቃላት</string>
     <string name="settings_blocked_words_summary">ዝተወሰኑ ቃላት ዝሓዙ መልእኽትታት ምሕባእ</string>
     <string name="blocked_words_title">ዝተዓጽወ ቃላት</string>

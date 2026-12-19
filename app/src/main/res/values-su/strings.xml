@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Pilih talatah</string>
     <string name="chat_delete_many_title">Pupus %1$d seratan?</string>
     <string name="settings_export_title">Ékspor paguneman</string>
-    <string name="settings_export_summary">Simpen sadaya SMS salaku file JSON dina alat ieu</string>
+    <string name="settings_export_summary">Simpen sadaya SMS sareng MMS salaku file JSON dina alat ieu</string>
     <string name="export_success">Diékspor</string>
     <string name="export_failed">Teu bisa ngekspor</string>
     <string name="settings_section_security">Kaamanan</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN kudu 4 digit</string>
     <string name="app_lock_enable">Hurungkeun</string>
     <string name="app_lock_disable">Pareuman</string>
+    <string name="app_lock_biometrics">Buka konci kalayan biometrik</string>
+    <string name="app_lock_use_pin">Paké PIN</string>
+    <string name="app_lock_change_pin">Robah PIN</string>
+    <string name="app_lock_current_hint">PIN ayeuna</string>
+    <string name="settings_app_lock_biometrics">Biometrik</string>
+    <string name="settings_app_lock_biometrics_summary">Buka konci ku sidik atanapi raray</string>
+    <string name="notification_hidden_title">Pesen anyar</string>
+    <string name="notification_hidden_text">Eusi disumputkeun</string>
+    <string name="settings_reminder_title">Panginget teu dibaca</string>
+    <string name="settings_reminder_every">Unggal %1$d mnt</string>
+    <string name="settings_reminder_off">Pareum</string>
+    <string name="chat_retry_all_failed">Coba deui pesen anu gagal</string>
     <string name="settings_blocked_words">Kecap diblokir</string>
     <string name="settings_blocked_words_summary">Sumputkeun talatah nu ngandung kecap nu tangtu</string>
     <string name="blocked_words_title">Kecap diblokir</string>

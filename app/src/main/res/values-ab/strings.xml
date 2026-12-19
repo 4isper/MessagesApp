@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Ацҳарақәа алхтәуп</string>
     <string name="chat_delete_many_title">Иԥыхтәума %1$d адырраҭарақәа?</string>
     <string name="settings_export_title">Аиҿцәажәарақәа рекспорт</string>
-    <string name="settings_export_summary">Еиқәырхатәуп SMS зегьы JSON фаилҵас абри аиқәыршәагаҿы</string>
+    <string name="settings_export_summary">Еиқәырхатәуп SMS-қәеи MMS-қәеи зегьы JSON фаилҵас абри аиқәыршәагаҿы</string>
     <string name="export_success">Аекспорт</string>
     <string name="export_failed">Аекспорт ауам</string>
     <string name="settings_section_security">Ахьчара</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN 4 цифра амазароуп</string>
     <string name="app_lock_enable">Иаҿактәуп</string>
     <string name="app_lock_disable">Ирцәатәуп</string>
+    <string name="app_lock_biometrics">Абиометрикала ашәхымс аартра</string>
+    <string name="app_lock_use_pin">PIN ахархәара</string>
+    <string name="app_lock_change_pin">АПИН ԥсахтәуп</string>
+    <string name="app_lock_current_hint">Уажәтәи АПИН</string>
+    <string name="settings_app_lock_biometrics">Абиометриа</string>
+    <string name="settings_app_lock_biometrics_summary">Анацәашьҭа ма аҿаԥшыра ала аартра</string>
+    <string name="notification_hidden_title">Адырраҭара ҿыц</string>
+    <string name="notification_hidden_text">Аҵанакы ҵәахуп</string>
+    <string name="settings_reminder_title">Иаԥхьам агәаларшәара</string>
+    <string name="settings_reminder_every">Есы%1$d мин</string>
+    <string name="settings_reminder_off">Ирцәоу</string>
+    <string name="chat_retry_all_failed">Илымшаз адырраҭарақәа ҿыц иԥышәатәуп</string>
     <string name="settings_blocked_words">Иаанкылоу ажәақәа</string>
     <string name="settings_blocked_words_summary">Иҵәахтәуп ажәақәак злоу адырраҭарақәа</string>
     <string name="blocked_words_title">Иаанкылоу ажәақәа</string>

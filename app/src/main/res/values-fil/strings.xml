@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Pumili ng mga mensahe</string>
     <string name="chat_delete_many_title">Tanggalin ang %1$d na mensahe?</string>
     <string name="settings_export_title">I-export ang mga pag-uusap</string>
-    <string name="settings_export_summary">I-save ang lahat ng SMS bilang JSON file sa device na ito</string>
+    <string name="settings_export_summary">I-save ang lahat ng SMS at MMS bilang JSON file sa device na ito</string>
     <string name="export_success">Na-export</string>
     <string name="export_failed">Hindi ma-export</string>
     <string name="settings_section_security">Seguridad</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">Ang PIN ay dapat na 4 na digit</string>
     <string name="app_lock_enable">I-on</string>
     <string name="app_lock_disable">Patayin</string>
+    <string name="app_lock_biometrics">I-unlock gamit ang biometrics</string>
+    <string name="app_lock_use_pin">Gumamit ng PIN</string>
+    <string name="app_lock_change_pin">Baguhin ang PIN</string>
+    <string name="app_lock_current_hint">Kasalukuyang PIN</string>
+    <string name="settings_app_lock_biometrics">Biometrics</string>
+    <string name="settings_app_lock_biometrics_summary">I-unlock gamit ang fingerprint o mukha</string>
+    <string name="notification_hidden_title">Bagong mensahe</string>
+    <string name="notification_hidden_text">Nakatago ang nilalaman</string>
+    <string name="settings_reminder_title">Hindi pa nababasang paalala</string>
+    <string name="settings_reminder_every">Bawat %1$d min</string>
+    <string name="settings_reminder_off">Naka-off</string>
+    <string name="chat_retry_all_failed">Subukang muli ang mga nabigong mensahe</string>
     <string name="settings_blocked_words">Mga naka-block na salita</string>
     <string name="settings_blocked_words_summary">Itago ang mga mensaheng naglalaman ng ilang partikular na salita</string>
     <string name="blocked_words_title">Mga naka-block na salita</string>

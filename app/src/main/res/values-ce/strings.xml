@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Хаамаш схьахаржа .</string>
     <string name="chat_delete_many_title">%1$d хаамаш дӀабаха?</string>
     <string name="settings_export_title">Экспортан къамелаш</string>
-    <string name="settings_export_summary">Дерриге а SMS ларде JSON файл санна оцу гӀирс тӀехь .</string>
+    <string name="settings_export_summary">Дерриге а SMS а, MMS а JSON файл санна ларде оцу гӀирс тӀехь .</string>
     <string name="export_success">Экспорт йина</string>
     <string name="export_failed">Экспорт ян аьтто ца баьлла</string>
     <string name="settings_section_security">Кхерамзалла</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN 4 терахь хила деза .</string>
     <string name="app_lock_enable">ДӀайилла</string>
     <string name="app_lock_disable">ДӀаяккха</string>
+    <string name="app_lock_biometrics">Биометрица дӀакъовла .</string>
+    <string name="app_lock_use_pin">PIN-код лелае</string>
+    <string name="app_lock_change_pin">Хийца PIN</string>
+    <string name="app_lock_current_hint">Карарчу хенахь PIN</string>
+    <string name="settings_app_lock_biometrics">Биометри</string>
+    <string name="settings_app_lock_biometrics_summary">ПӀелгийн ларца я юьхьца схьаделла</string>
+    <string name="notification_hidden_title">Керла хаам</string>
+    <string name="notification_hidden_text">Чулацам къайлабаьккхина</string>
+    <string name="settings_reminder_title">Дешаза дагадоуьйтуш</string>
+    <string name="settings_reminder_every">Every %1$d min</string>
+    <string name="settings_reminder_off">Юьстах</string>
+    <string name="chat_retry_all_failed">Юха а хьажа ца кхаьчна хаамаш .</string>
     <string name="settings_blocked_words">ДӀакъевлина дешнаш .</string>
     <string name="settings_blocked_words_summary">Цхьацца дешнаш юкъахь долу хаамаш къайлабаха .</string>
     <string name="blocked_words_title">ДӀакъевлина дешнаш .</string>

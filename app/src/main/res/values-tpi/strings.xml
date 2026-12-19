@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Makim ol toksave</string>
     <string name="chat_delete_many_title">Rausim %1$d mesej?</string>
     <string name="settings_export_title">Ol toktok i go aut</string>
-    <string name="settings_export_summary">Sevim olgeta SMS olsem wanpela JSON fail long dispela divais</string>
+    <string name="settings_export_summary">Sevim olgeta SMS na MMS olsem wanpela JSON fail long dispela divais</string>
     <string name="export_success">Ol i salim i go aut</string>
     <string name="export_failed">No inap long salim i go aut</string>
     <string name="settings_section_security">Sekuriti</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN i mas gat 4-pela namba</string>
     <string name="app_lock_enable">On</string>
     <string name="app_lock_disable">Ofaim</string>
+    <string name="app_lock_biometrics">Opim wantaim \'biometrics\'</string>
+    <string name="app_lock_use_pin">Yusim PIN</string>
+    <string name="app_lock_change_pin">Senisim PIN</string>
+    <string name="app_lock_current_hint">PIN bilong nau</string>
+    <string name="settings_app_lock_biometrics">Biometriks</string>
+    <string name="settings_app_lock_biometrics_summary">Opim lok wantaim mak bilong pinga o pes</string>
+    <string name="notification_hidden_title">Nupela toksave</string>
+    <string name="notification_hidden_text">Ol samting i hait</string>
+    <string name="settings_reminder_title">Rimainda we yu no bin ritim</string>
+    <string name="settings_reminder_every">Olgeta %1$d minit</string>
+    <string name="settings_reminder_off">I of</string>
+    <string name="chat_retry_all_failed">Traim gen ol mesej we i no wok gut</string>
     <string name="settings_blocked_words">Ol toktok we i pas</string>
     <string name="settings_blocked_words_summary">Haitim ol toksave we i gat sampela wod insait long en</string>
     <string name="blocked_words_title">Ol toktok we i pas</string>

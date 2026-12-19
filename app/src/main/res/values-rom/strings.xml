@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Alosar mesaźură</string>
     <string name="chat_delete_many_title">Xasaren %1$d mesaźură?</string>
     <string name="settings_export_title">Exportisar e vorbimata</string>
-    <string name="settings_export_summary">Garav sa e SMS sar JSON lil pe akava aparato</string>
+    <string name="settings_export_summary">Garav sa e SMS thaj MMS sar JSON lil pe akava aparato</string>
     <string name="export_success">Exportirime</string>
     <string name="export_failed">Nashti te exportirinel pes</string>
     <string name="settings_section_security">Sekuritèta</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN trubul te avel 4 cifre</string>
     <string name="app_lock_enable">Putar</string>
     <string name="app_lock_disable">Te phandel pes</string>
+    <string name="app_lock_biometrics">Putar e biometrikane</string>
+    <string name="app_lock_use_pin">Ker buti e PIN-esa</string>
+    <string name="app_lock_change_pin">Paruv o PIN</string>
+    <string name="app_lock_current_hint">Akanutno PIN</string>
+    <string name="settings_app_lock_biometrics">Biometria</string>
+    <string name="settings_app_lock_biometrics_summary">Putar o phanglipe e vastesa vaj e mujesa</string>
+    <string name="notification_hidden_title">Nevo mesažo</string>
+    <string name="notification_hidden_text">Sasto garavdo</string>
+    <string name="settings_reminder_title">Bi-xramosardo xatăripen</string>
+    <string name="settings_reminder_every">Sako %1$d min</string>
+    <string name="settings_reminder_off">Mesto</string>
+    <string name="chat_retry_all_failed">Zumiv pale e bi laćhe mesaźură</string>
     <string name="settings_blocked_words">Blokuime vorbe</string>
     <string name="settings_blocked_words_summary">Garav e mesaźură save si len varesave vorbe</string>
     <string name="blocked_words_title">Blokuime vorbe</string>

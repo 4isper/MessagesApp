@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Хыпарсене суйласа илӗр</string>
     <string name="chat_delete_many_title">%1$d хыпарсене пӗтермелле-и?</string>
     <string name="settings_export_title">Калаҫусене экспортла</string>
-    <string name="settings_export_summary">Ҫак хатӗр ҫинче пур SMS-а та JSON-файл пек упрӑр</string>
+    <string name="settings_export_summary">Ҫак хатӗр ҫинче пур SMS тата MMS JSON файл пек упрӑр</string>
     <string name="export_success">Экспортланӑ</string>
     <string name="export_failed">Экспорта кӑларма май килмерӗ</string>
     <string name="settings_section_security">Хӑрушсӑрлӑх</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN 4 цифрӑллӑ пулмалла</string>
     <string name="app_lock_enable">Включить</string>
     <string name="app_lock_disable">Сӳнтер</string>
+    <string name="app_lock_biometrics">Биометрипе уҫӑр</string>
+    <string name="app_lock_use_pin">PIN-кодпа усӑ курӑр</string>
+    <string name="app_lock_change_pin">PIN-кода улӑштарӑр</string>
+    <string name="app_lock_current_hint">Хальхи PIN</string>
+    <string name="settings_app_lock_biometrics">Биометри</string>
+    <string name="settings_app_lock_biometrics_summary">Пӳрне йӗрӗпе е питпе уҫӑр</string>
+    <string name="notification_hidden_title">Çӗнӗ хыпар</string>
+    <string name="notification_hidden_text">Контент пытарнӑ</string>
+    <string name="settings_reminder_title">Вуламан аса илтерӳ</string>
+    <string name="settings_reminder_every">Кашни %1$d мин</string>
+    <string name="settings_reminder_off">Чарӑннӑ</string>
+    <string name="chat_retry_all_failed">Ӗҫ тухман хыпарсене тепӗр хут тӗрӗслесе пӑхӑр</string>
     <string name="settings_blocked_words">Пӳлнӗ сӑмахсем</string>
     <string name="settings_blocked_words_summary">Хӑш-пӗр сӑмахсем пур хыпарсене пытарӑр</string>
     <string name="blocked_words_title">Пӳлнӗ сӑмахсем</string>

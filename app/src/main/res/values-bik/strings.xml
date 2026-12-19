@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Magpili nin mga mensahe</string>
     <string name="chat_delete_many_title">Buraon an %1$d na mga mensahe?</string>
     <string name="settings_export_title">Mag-eksport nin mga orolay</string>
-    <string name="settings_export_summary">I-save an gabos na SMS bilang sarong JSON file sa aparatong ini</string>
+    <string name="settings_export_summary">I-save an gabos na SMS asin MMS bilang sarong JSON file sa aparatong ini</string>
     <string name="export_success">Ipinaluwas</string>
     <string name="export_failed">Dai nakapagluwas</string>
     <string name="settings_section_security">Siguridad</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">An PIN dapat 4 na numero</string>
     <string name="app_lock_enable">I-on</string>
     <string name="app_lock_disable">Parongon</string>
+    <string name="app_lock_biometrics">I-unlock gamit an biometrics</string>
+    <string name="app_lock_use_pin">Gamiton an PIN</string>
+    <string name="app_lock_change_pin">Baguhon an PIN</string>
+    <string name="app_lock_current_hint">Kasalukuyang PIN</string>
+    <string name="settings_app_lock_biometrics">Biometrics</string>
+    <string name="settings_app_lock_biometrics_summary">I-unlock gamit an fingerprint o lalawgon</string>
+    <string name="notification_hidden_title">Bagong mensahe</string>
+    <string name="notification_hidden_text">Nakatago an laog</string>
+    <string name="settings_reminder_title">Dai pa nababasa na pagirumdom</string>
+    <string name="settings_reminder_every">Kada %1$d min</string>
+    <string name="settings_reminder_off">Punduhon</string>
+    <string name="chat_retry_all_failed">Probaran giraray an mga dai nagin mensahe</string>
     <string name="settings_blocked_words">Mga tataramon na nakabara</string>
     <string name="settings_blocked_words_summary">Itago an mga mensahe na igwa nin nagkapirang tataramon</string>
     <string name="blocked_words_title">Mga tataramon na nakabara</string>

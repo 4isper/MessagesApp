@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Mamili kang mensahi</string>
     <string name="chat_delete_many_title">Bura ing %1$d a mensahi?</string>
     <string name="settings_export_title">I-export ing pamisabi-sabi</string>
-    <string name="settings_export_summary">I-save la ngan deng SMS bilang JSON file keng device ayni</string>
+    <string name="settings_export_summary">I-save la ngan deng SMS ampo MMS bilang JSON file keng device ayni</string>
     <string name="export_success">Mipalual</string>
     <string name="export_failed">E malyaring i-export</string>
     <string name="settings_section_security">Seguridad</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">Ing PIN dapat 4 digit ya</string>
     <string name="app_lock_enable">I-on me</string>
     <string name="app_lock_disable">patdan</string>
+    <string name="app_lock_biometrics">Ibuklat me ing biometrics</string>
+    <string name="app_lock_use_pin">Gamitan me ing PIN</string>
+    <string name="app_lock_change_pin">Palitan ing PIN</string>
+    <string name="app_lock_current_hint">Kasalukuyan a PIN</string>
+    <string name="settings_app_lock_biometrics">Biometrics</string>
+    <string name="settings_app_lock_biometrics_summary">Ibuklat me ing fingerprint o lupa</string>
+    <string name="notification_hidden_title">Bayung mensahi</string>
+    <string name="notification_hidden_text">makasalikut ing laman</string>
+    <string name="settings_reminder_title">E pa mebasa ing paganaka</string>
+    <string name="settings_reminder_every">Balang %1$d min</string>
+    <string name="settings_reminder_off">Patdan</string>
+    <string name="chat_retry_all_failed">Subukan meng pasibayu ing mebigu a mensahi</string>
     <string name="settings_blocked_words">Ding amanung makasara</string>
     <string name="settings_blocked_words_summary">Itago la reng mensahi a maki mapilan a amanu</string>
     <string name="blocked_words_title">Ding amanung makasara</string>

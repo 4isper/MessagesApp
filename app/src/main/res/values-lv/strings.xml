@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Izvēlieties ziņas</string>
     <string name="chat_delete_many_title">Vai dzēst %1$d ziņojumu?</string>
     <string name="settings_export_title">Eksportēt sarunas</string>
-    <string name="settings_export_summary">Saglabājiet visas īsziņas kā JSON failu šajā ierīcē</string>
+    <string name="settings_export_summary">Saglabājiet visas SMS un MMS kā JSON failu šajā ierīcē</string>
     <string name="export_success">Eksportēts</string>
     <string name="export_failed">Nevarēja eksportēt</string>
     <string name="settings_section_security">Drošība</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN ir jābūt 4 cipariem</string>
     <string name="app_lock_enable">Ieslēdziet</string>
     <string name="app_lock_disable">Izslēdziet</string>
+    <string name="app_lock_biometrics">Atbloķējiet, izmantojot biometriskos datus</string>
+    <string name="app_lock_use_pin">Izmantojiet PIN</string>
+    <string name="app_lock_change_pin">Mainīt PIN</string>
+    <string name="app_lock_current_hint">Pašreizējais PIN</string>
+    <string name="settings_app_lock_biometrics">Biometrija</string>
+    <string name="settings_app_lock_biometrics_summary">Atbloķējiet ar pirksta nospiedumu vai seju</string>
+    <string name="notification_hidden_title">Jauna ziņa</string>
+    <string name="notification_hidden_text">Saturs ir paslēpts</string>
+    <string name="settings_reminder_title">Nelasīts atgādinājums</string>
+    <string name="settings_reminder_every">Ik pēc %1$d min</string>
+    <string name="settings_reminder_off">Izslēgts</string>
+    <string name="chat_retry_all_failed">Mēģiniet vēlreiz nosūtīt ziņojumus, kas neizdevās</string>
     <string name="settings_blocked_words">Bloķēti vārdi</string>
     <string name="settings_blocked_words_summary">Slēpt ziņojumus, kuros ir noteikti vārdi</string>
     <string name="blocked_words_title">Bloķēti vārdi</string>

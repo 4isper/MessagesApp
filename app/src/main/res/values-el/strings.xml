@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Επιλέξτε μηνύματα</string>
     <string name="chat_delete_many_title">Διαγραφή %1$d μηνυμάτων;</string>
     <string name="settings_export_title">Εξαγωγή συνομιλιών</string>
-    <string name="settings_export_summary">Αποθηκεύστε όλα τα SMS ως αρχείο JSON σε αυτήν τη συσκευή</string>
+    <string name="settings_export_summary">Αποθηκεύστε όλα τα SMS και MMS ως αρχείο JSON σε αυτήν τη συσκευή</string>
     <string name="export_success">Εξάγονται</string>
     <string name="export_failed">Δεν ήταν δυνατή η εξαγωγή</string>
     <string name="settings_section_security">Ασφάλεια</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">Το PIN πρέπει να είναι 4 ψηφία</string>
     <string name="app_lock_enable">Ανάβω</string>
     <string name="app_lock_disable">Κλείνω</string>
+    <string name="app_lock_biometrics">Ξεκλείδωμα με βιομετρικά στοιχεία</string>
+    <string name="app_lock_use_pin">Χρησιμοποιήστε το PIN</string>
+    <string name="app_lock_change_pin">Αλλαγή PIN</string>
+    <string name="app_lock_current_hint">Τρέχον PIN</string>
+    <string name="settings_app_lock_biometrics">Βιομετρική</string>
+    <string name="settings_app_lock_biometrics_summary">Ξεκλείδωμα με δακτυλικό αποτύπωμα ή πρόσωπο</string>
+    <string name="notification_hidden_title">Νέο μήνυμα</string>
+    <string name="notification_hidden_text">Το περιεχόμενο είναι κρυφό</string>
+    <string name="settings_reminder_title">Μη αναγνωσμένη υπενθύμιση</string>
+    <string name="settings_reminder_every">Κάθε %1$d λεπτό</string>
+    <string name="settings_reminder_off">Μακριά από</string>
+    <string name="chat_retry_all_failed">Δοκιμάστε ξανά τα αποτυχημένα μηνύματα</string>
     <string name="settings_blocked_words">Μπλοκαρισμένες λέξεις</string>
     <string name="settings_blocked_words_summary">Απόκρυψη μηνυμάτων που περιέχουν συγκεκριμένες λέξεις</string>
     <string name="blocked_words_title">Μπλοκαρισμένες λέξεις</string>

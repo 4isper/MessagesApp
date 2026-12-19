@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">বার্তা নির্বাচন করুন</string>
     <string name="chat_delete_many_title">%1$dটি বার্তা মুছবেন?</string>
     <string name="settings_export_title">কথোপকথন রপ্তানি করুন</string>
-    <string name="settings_export_summary">এই ডিভাইসে একটি JSON ফাইল হিসাবে সমস্ত SMS সংরক্ষণ করুন</string>
+    <string name="settings_export_summary">এই ডিভাইসে একটি JSON ফাইল হিসাবে সমস্ত SMS এবং MMS সংরক্ষণ করুন৷</string>
     <string name="export_success">রপ্তানি হয়েছে</string>
     <string name="export_failed">রপ্তানি করা যায়নি</string>
     <string name="settings_section_security">নিরাপত্তা</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">পিন অবশ্যই 4 সংখ্যার হতে হবে</string>
     <string name="app_lock_enable">চালু করুন</string>
     <string name="app_lock_disable">বন্ধ করুন</string>
+    <string name="app_lock_biometrics">বায়োমেট্রিক্স দিয়ে আনলক করুন</string>
+    <string name="app_lock_use_pin">পিন ব্যবহার করুন</string>
+    <string name="app_lock_change_pin">পিন পরিবর্তন করুন</string>
+    <string name="app_lock_current_hint">বর্তমান পিন</string>
+    <string name="settings_app_lock_biometrics">বায়োমেট্রিক্স</string>
+    <string name="settings_app_lock_biometrics_summary">আঙুলের ছাপ বা মুখ দিয়ে আনলক করুন</string>
+    <string name="notification_hidden_title">নতুন বার্তা</string>
+    <string name="notification_hidden_text">বিষয়বস্তু লুকানো</string>
+    <string name="settings_reminder_title">অপঠিত অনুস্মারক</string>
+    <string name="settings_reminder_every">প্রতি %1$d মিনিটে</string>
+    <string name="settings_reminder_off">বন্ধ</string>
+    <string name="chat_retry_all_failed">ব্যর্থ বার্তা পুনরায় চেষ্টা করুন</string>
     <string name="settings_blocked_words">অবরুদ্ধ শব্দ</string>
     <string name="settings_blocked_words_summary">নির্দিষ্ট শব্দ আছে এমন বার্তা লুকান</string>
     <string name="blocked_words_title">অবরুদ্ধ শব্দ</string>

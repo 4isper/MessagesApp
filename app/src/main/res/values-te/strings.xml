@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">సందేశాలను ఎంచుకోండి</string>
     <string name="chat_delete_many_title">%1$d సందేశాలను తొలగించాలా?</string>
     <string name="settings_export_title">సంభాషణలను ఎగుమతి చేయండి</string>
-    <string name="settings_export_summary">ఈ పరికరంలో అన్ని SMSలను JSON ఫైల్‌గా సేవ్ చేయండి</string>
+    <string name="settings_export_summary">ఈ పరికరంలో అన్ని SMS మరియు MMSలను JSON ఫైల్‌గా సేవ్ చేయండి</string>
     <string name="export_success">ఎగుమతి చేయబడింది</string>
     <string name="export_failed">ఎగుమతి చేయడం సాధ్యపడలేదు</string>
     <string name="settings_section_security">భద్రత</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">పిన్ తప్పనిసరిగా 4 అంకెలు ఉండాలి</string>
     <string name="app_lock_enable">ఆన్ చేయండి</string>
     <string name="app_lock_disable">ఆఫ్ చేయండి</string>
+    <string name="app_lock_biometrics">బయోమెట్రిక్స్‌తో అన్‌లాక్ చేయండి</string>
+    <string name="app_lock_use_pin">పిన్ ఉపయోగించండి</string>
+    <string name="app_lock_change_pin">పిన్ మార్చండి</string>
+    <string name="app_lock_current_hint">ప్రస్తుత పిన్</string>
+    <string name="settings_app_lock_biometrics">బయోమెట్రిక్స్</string>
+    <string name="settings_app_lock_biometrics_summary">వేలిముద్ర లేదా ముఖంతో అన్‌లాక్ చేయండి</string>
+    <string name="notification_hidden_title">కొత్త సందేశం</string>
+    <string name="notification_hidden_text">కంటెంట్ దాచబడింది</string>
+    <string name="settings_reminder_title">చదవని రిమైండర్</string>
+    <string name="settings_reminder_every">ప్రతి %1$d నిమి</string>
+    <string name="settings_reminder_off">ఆఫ్</string>
+    <string name="chat_retry_all_failed">విఫలమైన సందేశాలను మళ్లీ ప్రయత్నించండి</string>
     <string name="settings_blocked_words">నిరోధించబడిన పదాలు</string>
     <string name="settings_blocked_words_summary">నిర్దిష్ట పదాలను కలిగి ఉన్న సందేశాలను దాచండి</string>
     <string name="blocked_words_title">నిరోధించబడిన పదాలు</string>

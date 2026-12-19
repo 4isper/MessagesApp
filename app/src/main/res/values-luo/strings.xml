@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Yier ote</string>
     <string name="chat_delete_many_title">Be ibiro rucho %1$d ote?</string>
     <string name="settings_export_title">Oro mbaka oko</string>
-    <string name="settings_export_summary">Ket SMS duto kaka fail mar JSON e masinni</string>
+    <string name="settings_export_summary">Ket SMS kod MMS duto kaka fail mar JSON e masinni</string>
     <string name="export_success">Ooro oko</string>
     <string name="export_failed">Ok nyal oro oko</string>
     <string name="settings_section_security">Arita</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN nyaka bed gi namba 4</string>
     <string name="app_lock_enable">Yak</string>
     <string name="app_lock_disable">Otur</string>
+    <string name="app_lock_biometrics">Yar dhoot ka itiyo gi pimimetri</string>
+    <string name="app_lock_use_pin">Ti kod PIN</string>
+    <string name="app_lock_change_pin">Loki PIN</string>
+    <string name="app_lock_current_hint">PIN ma sani</string>
+    <string name="settings_app_lock_biometrics">Biometri</string>
+    <string name="settings_app_lock_biometrics_summary">Yar dhoot ka itiyo gi ranyisi mar lith lwedo kata wang\'</string>
+    <string name="notification_hidden_title">Oda manyien</string>
+    <string name="notification_hidden_text">Gik mopondo opondo</string>
+    <string name="settings_reminder_title">Paro ma pok osom</string>
+    <string name="settings_reminder_every">Dakika ka %1$d</string>
+    <string name="settings_reminder_off">Not translatable on its own</string>
+    <string name="chat_retry_all_failed">Tem kendo ote ma ok odhi maber</string>
     <string name="settings_blocked_words">Weche ma ogeng\'</string>
     <string name="settings_blocked_words_summary">Pando ote ma nigi weche moko</string>
     <string name="blocked_words_title">Weche ma ogeng\'</string>

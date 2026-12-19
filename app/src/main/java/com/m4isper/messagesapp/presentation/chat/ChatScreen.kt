@@ -45,6 +45,7 @@ import androidx.compose.material.icons.filled.MarkChatUnread
 import androidx.compose.material.icons.filled.MoreVert
 import androidx.compose.material.icons.filled.Person
 import androidx.compose.material.icons.filled.PersonAdd
+import androidx.compose.material.icons.filled.Refresh
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.outlined.Schedule
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -88,6 +89,7 @@ import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.domain.conversations.sameAddress
 import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.domain.model.Message
+import com.m4isper.messagesapp.domain.model.MessageStatus
 import com.m4isper.messagesapp.domain.model.ScheduledMessage
 import com.m4isper.messagesapp.domain.model.SendFailureReason
 import com.m4isper.messagesapp.domain.model.SimInfo
@@ -130,6 +132,7 @@ fun ChatScreen(
     isGroup: Boolean,
     prefill: String? = null,
     focusMessageKey: String? = null,
+    extraAddresses: List<String> = emptyList(),
     onForward: (ConversationSummary, String) -> Unit = { _, _ -> },
     onBack: () -> Unit,
     showBackButton: Boolean,
@@ -155,8 +158,15 @@ fun ChatScreen(
     var searchQuery by remember { mutableStateOf("") }
     var matchIndex by remember { mutableStateOf(0) }
 
-    LaunchedEffect(threadId, address, title, contactId, prefill) {
-        viewModel.open(threadId = threadId, address = address, title = title, contactId = contactId, prefill = prefill)
+    LaunchedEffect(threadId, address, title, contactId, prefill, extraAddresses) {
+        viewModel.open(
+            threadId = threadId,
+            address = address,
+            title = title,
+            contactId = contactId,
+            prefill = prefill,
+            extraAddresses = extraAddresses,
+        )
     }
 
     val messages = (uiState.content as? Loadable.Content)?.data
@@ -165,15 +175,19 @@ fun ChatScreen(
     val safeMatch = safeMatchIndex(matchIndex, matchKeys.size)
     val activeMatchKey = matchKeys.getOrNull(safeMatch)
     val chatScheduled =
-        remember(uiState.scheduled, uiState.address) {
+        remember(uiState.scheduled, uiState.address, uiState.threadId) {
             val address = uiState.address
-            if (address.isBlank()) {
-                emptyList()
-            } else {
-                uiState.scheduled.filter { item -> sameAddress(item.address, address) }
+            val threadId = uiState.threadId
+            uiState.scheduled.filter { item ->
+                (threadId != null && item.threadId == threadId) ||
+                    (address.isNotBlank() && sameAddress(item.address, address))
             }
         }
     val messageList = messages.orEmpty()
+    val hasFailedMessages =
+        messageList.any { message ->
+            message.isOutgoing && !message.isMms && message.status == MessageStatus.FAILED
+        }
     val selectedMessages = messageList.filter { message -> message.stableKey in selectedKeys }
     val clearBatchSelection = {
         selectionMode = false
@@ -274,6 +288,8 @@ fun ChatScreen(
                         selectionMode = true
                         selectedKeys = emptySet()
                     },
+                    canRetryAllFailed = hasFailedMessages,
+                    onRetryAllFailed = viewModel::retryAllFailed,
                 )
             }
         },
@@ -431,6 +447,8 @@ private fun ChatTopBarHost(
     onMarkUnread: (() -> Unit)?,
     canSelectMessages: Boolean,
     onSelectMessages: () -> Unit,
+    canRetryAllFailed: Boolean,
+    onRetryAllFailed: () -> Unit,
 ) {
     if (searchOpen) {
         ChatSearchTopBar(
@@ -455,6 +473,8 @@ private fun ChatTopBarHost(
             onMarkUnread = onMarkUnread,
             canSelectMessages = canSelectMessages,
             onSelectMessages = onSelectMessages,
+            canRetryAllFailed = canRetryAllFailed,
+            onRetryAllFailed = onRetryAllFailed,
         )
     }
 }
@@ -641,6 +661,8 @@ private fun ChatTopBar(
     onMarkUnread: (() -> Unit)?,
     canSelectMessages: Boolean,
     onSelectMessages: () -> Unit,
+    canRetryAllFailed: Boolean,
+    onRetryAllFailed: () -> Unit,
 ) {
     val context = LocalContext.current
     val spacing = LocalSpacing.current
@@ -761,6 +783,16 @@ private fun ChatTopBar(
                                             onMarkUnread()
                                         },
                                         icon = Icons.Filled.MarkChatUnread,
+                                    )
+                                }
+                                if (canRetryAllFailed) {
+                                    AppMenuItem(
+                                        text = stringResource(R.string.chat_retry_all_failed),
+                                        onClick = {
+                                            menuOpen = false
+                                            onRetryAllFailed()
+                                        },
+                                        icon = Icons.Filled.Refresh,
                                     )
                                 }
                                 if (canSelectMessages) {

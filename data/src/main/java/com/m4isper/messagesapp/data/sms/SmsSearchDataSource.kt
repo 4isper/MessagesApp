@@ -2,6 +2,7 @@ package com.m4isper.messagesapp.data.sms
 
 import android.content.ContentResolver
 import android.content.Context
+import android.database.Cursor
 import android.util.Log
 import com.m4isper.messagesapp.domain.model.BackupMessage
 import com.m4isper.messagesapp.domain.model.SearchMessageHit
@@ -9,7 +10,7 @@ import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.Inject
 import dev.zacsweers.metro.SingleIn
 
-/** Поиск по тексту SMS и выгрузка сообщений для локального JSON-бэкапа. */
+/** Поиск по тексту SMS/MMS и выгрузка сообщений для локального JSON-бэкапа. */
 @Inject
 @SingleIn(AppScope::class)
 class SmsSearchDataSource(
@@ -18,12 +19,35 @@ class SmsSearchDataSource(
     private val resolver: ContentResolver
         get() = context.contentResolver
 
-    /** Поиск по тексту SMS во всех ветках; новые сверху, не больше [limit] совпадений. */
+    /** Поиск по SMS и текстовым/тема-полям MMS во всех ветках; новые сверху, не больше [limit]. */
     fun searchSms(
         query: String,
         limit: Int,
     ): List<SearchMessageHit> {
+        if (limit <= 0) return emptyList()
         val pattern = "%${query.escapeSqlLike()}%"
+        val hits = mutableListOf<SearchMessageHit>()
+        searchSmsTable(pattern, limit, hits)
+        searchMmsSubjects(pattern, limit, hits)
+        searchMmsParts(pattern, limit, hits)
+        return hits
+            .sortedWith(compareByDescending<SearchMessageHit> { it.timestampMillis }.thenByDescending { it.messageKey })
+            .take(limit)
+    }
+
+    /** Все SMS и MMS (тема + текстовые части) для локального экспорта. */
+    fun loadBackupMessages(): List<BackupMessage> {
+        val messages = mutableListOf<BackupMessage>()
+        loadBackupSms(messages)
+        loadBackupMms(messages)
+        return messages.sortedBy { it.timestampMillis }
+    }
+
+    private fun searchSmsTable(
+        pattern: String,
+        limit: Int,
+        into: MutableList<SearchMessageHit>,
+    ) {
         val projection =
             arrayOf(
                 SmsColumns.ID,
@@ -33,37 +57,104 @@ class SmsSearchDataSource(
                 SmsColumns.DATE,
                 SmsColumns.TYPE,
             )
-        val hits = mutableListOf<SearchMessageHit>()
-        try {
-            resolver
-                .query(
-                    SmsUris.SMS,
-                    projection,
-                    "${SmsColumns.BODY} LIKE ? ESCAPE '\\'",
-                    arrayOf(pattern),
-                    "${SmsColumns.DATE} DESC, ${SmsColumns.ID} DESC",
-                )?.use { cursor ->
-                    while (cursor.moveToNext() && hits.size < limit) {
-                        hits +=
+        querySafely(
+            resolver = resolver,
+            uri = SmsUris.SMS,
+            projection = projection,
+            selection = "${SmsColumns.BODY} LIKE ? ESCAPE '\\'",
+            args = arrayOf(pattern),
+            sort = "${SmsColumns.DATE} DESC, ${SmsColumns.ID} DESC",
+            onCursor = { cursor ->
+                while (cursor.moveToNext() && into.size < limit) {
+                    into +=
+                        SearchMessageHit(
+                            threadId = cursor.longAt(SmsColumns.THREAD_ID),
+                            messageKey = "sms-${cursor.longAt(SmsColumns.ID)}",
+                            address = cursor.stringAt(SmsColumns.ADDRESS),
+                            body = cursor.stringAt(SmsColumns.BODY),
+                            timestampMillis = cursor.longAt(SmsColumns.DATE),
+                        )
+                }
+            },
+        )
+    }
+
+    private fun searchMmsSubjects(
+        pattern: String,
+        limit: Int,
+        into: MutableList<SearchMessageHit>,
+    ) {
+        if (into.count { it.isMms } >= limit) return
+        val projection =
+            arrayOf(
+                SmsColumns.ID,
+                SmsColumns.THREAD_ID,
+                SmsColumns.DATE,
+                SmsColumns.MMS_MESSAGE_BOX,
+                SmsColumns.MMS_SUBJECT,
+            )
+        querySafely(
+            resolver = resolver,
+            uri = SmsUris.MMS,
+            projection = projection,
+            selection = "${SmsColumns.MMS_SUBJECT} LIKE ? ESCAPE '\\'",
+            args = arrayOf(pattern),
+            sort = "${SmsColumns.DATE} DESC",
+            onCursor = { cursor ->
+                while (cursor.moveToNext() && into.count { it.isMms } < limit) {
+                    val id = cursor.longAt(SmsColumns.ID)
+                    val key = "mms-$id"
+                    if (into.any { hit -> hit.messageKey == key }) continue
+                    val subject = cursor.stringAt(SmsColumns.MMS_SUBJECT)
+                    into +=
+                        SearchMessageHit(
+                            threadId = cursor.longAt(SmsColumns.THREAD_ID),
+                            messageKey = key,
+                            address = mmsAddress(id, cursor.intAt(SmsColumns.MMS_MESSAGE_BOX)),
+                            body = mmsBody(id, subject),
+                            timestampMillis = cursor.longAt(SmsColumns.DATE) * MILLIS_PER_SECOND,
+                            isMms = true,
+                        )
+                }
+            },
+        )
+    }
+
+    private fun searchMmsParts(
+        pattern: String,
+        limit: Int,
+        into: MutableList<SearchMessageHit>,
+    ) {
+        if (into.count { it.isMms } >= limit) return
+        querySafely(
+            resolver = resolver,
+            uri = SmsUris.MMS_PART,
+            projection = arrayOf(PART_MID, PART_TEXT),
+            selection = "$PART_CT LIKE 'text/%' AND $PART_TEXT LIKE ? ESCAPE '\\'",
+            args = arrayOf(pattern),
+            sort = null,
+            onCursor = { cursor ->
+                while (cursor.moveToNext() && into.count { it.isMms } < limit) {
+                    val mid = cursor.longAt(PART_MID)
+                    val key = "mms-$mid"
+                    val meta = if (mid > 0 && into.none { hit -> hit.messageKey == key }) mmsMeta(mid) else null
+                    if (meta != null) {
+                        into +=
                             SearchMessageHit(
-                                threadId = cursor.getLong(THREAD_ID_COLUMN),
-                                messageKey = "sms-${cursor.getLong(ID_COLUMN)}",
-                                address = cursor.getString(ADDRESS_COLUMN).orEmpty(),
-                                body = cursor.getString(BODY_COLUMN).orEmpty(),
-                                timestampMillis = cursor.getLong(DATE_COLUMN),
+                                threadId = meta.threadId,
+                                messageKey = key,
+                                address = mmsAddress(mid, meta.box),
+                                body = mergeSubjectAndText(meta.subject, cursor.stringAt(PART_TEXT)),
+                                timestampMillis = meta.dateMillis,
+                                isMms = true,
                             )
                     }
                 }
-        } catch (e: SecurityException) {
-            Log.w(TAG, "Message search is not allowed", e)
-        } catch (e: IllegalArgumentException) {
-            Log.w(TAG, "Message search failed", e)
-        }
-        return hits
+            },
+        )
     }
 
-    /** Все SMS для локального экспорта: без MMS-вложений, только текстовые поля. */
-    fun loadBackupMessages(): List<BackupMessage> {
+    private fun loadBackupSms(into: MutableList<BackupMessage>) {
         val projection =
             arrayOf(
                 SmsColumns.ADDRESS,
@@ -72,54 +163,218 @@ class SmsSearchDataSource(
                 SmsColumns.TYPE,
                 SmsColumns.READ,
             )
-        val messages = mutableListOf<BackupMessage>()
-        try {
-            resolver
-                .query(
-                    SmsUris.SMS,
-                    projection,
-                    null,
-                    null,
-                    "${SmsColumns.DATE} ASC, ${SmsColumns.ID} ASC",
-                )?.use { cursor ->
-                    while (cursor.moveToNext()) {
-                        messages +=
+        querySafely(
+            resolver = resolver,
+            uri = SmsUris.SMS,
+            projection = projection,
+            selection = null,
+            args = null,
+            sort = "${SmsColumns.DATE} ASC, ${SmsColumns.ID} ASC",
+            onCursor = { cursor ->
+                while (cursor.moveToNext()) {
+                    into +=
+                        BackupMessage(
+                            address = cursor.stringAt(SmsColumns.ADDRESS),
+                            body = cursor.stringAt(SmsColumns.BODY),
+                            timestampMillis = cursor.longAt(SmsColumns.DATE),
+                            outgoing = cursor.intAt(SmsColumns.TYPE) != SmsColumns.TYPE_INBOX,
+                            read = cursor.intAt(SmsColumns.READ) != 0,
+                        )
+                }
+            },
+        )
+    }
+
+    private fun loadBackupMms(into: MutableList<BackupMessage>) {
+        val projection =
+            arrayOf(
+                SmsColumns.ID,
+                SmsColumns.DATE,
+                SmsColumns.MMS_MESSAGE_BOX,
+                SmsColumns.READ,
+                SmsColumns.MMS_SUBJECT,
+            )
+        querySafely(
+            resolver = resolver,
+            uri = SmsUris.MMS,
+            projection = projection,
+            selection = null,
+            args = null,
+            sort = "${SmsColumns.DATE} ASC",
+            onCursor = { cursor ->
+                val idIndex = cursor.getColumnIndex(SmsColumns.ID)
+                if (idIndex < 0) return@querySafely
+                while (cursor.moveToNext()) {
+                    val id = cursor.getLong(idIndex)
+                    if (id > 0) {
+                        val box = cursor.intAt(SmsColumns.MMS_MESSAGE_BOX)
+                        val subject = cursor.stringAt(SmsColumns.MMS_SUBJECT)
+                        into +=
                             BackupMessage(
-                                address = cursor.getString(BACKUP_ADDRESS_COLUMN).orEmpty(),
-                                body = cursor.getString(BACKUP_BODY_COLUMN).orEmpty(),
-                                timestampMillis = cursor.getLong(BACKUP_DATE_COLUMN),
-                                outgoing = cursor.getInt(BACKUP_TYPE_COLUMN) != SmsColumns.TYPE_INBOX,
-                                read = cursor.getInt(BACKUP_READ_COLUMN) != 0,
+                                address = mmsAddress(id, box),
+                                body = mmsBody(id, subject),
+                                timestampMillis = cursor.longAt(SmsColumns.DATE) * MILLIS_PER_SECOND,
+                                outgoing = box != SmsColumns.MMS_BOX_INBOX,
+                                read = cursor.intAt(SmsColumns.READ) != 0,
+                                isMms = true,
                             )
                     }
                 }
-        } catch (e: SecurityException) {
-            Log.w(TAG, "Backup export is not allowed", e)
-        }
-        return messages
+            },
+        )
     }
 
-    private fun String.escapeSqlLike(): String =
-        buildString {
-            for (ch in this@escapeSqlLike) {
-                when (ch) {
-                    '\\', '%', '_' -> append('\\').append(ch)
-                    else -> append(ch)
+    private fun mmsMeta(mmsId: Long): MmsMeta? {
+        var result: MmsMeta? = null
+        querySafely(
+            resolver = resolver,
+            uri = SmsUris.MMS,
+            projection =
+                arrayOf(
+                    SmsColumns.ID,
+                    SmsColumns.THREAD_ID,
+                    SmsColumns.DATE,
+                    SmsColumns.MMS_MESSAGE_BOX,
+                    SmsColumns.MMS_SUBJECT,
+                ),
+            selection = "${SmsColumns.ID} = ?",
+            args = arrayOf(mmsId.toString()),
+            sort = null,
+            onCursor = { cursor ->
+                if (cursor.moveToFirst()) {
+                    result =
+                        MmsMeta(
+                            threadId = cursor.longAt(SmsColumns.THREAD_ID),
+                            dateMillis = cursor.longAt(SmsColumns.DATE) * MILLIS_PER_SECOND,
+                            box = cursor.intAt(SmsColumns.MMS_MESSAGE_BOX),
+                            subject = cursor.stringAt(SmsColumns.MMS_SUBJECT),
+                        )
                 }
-            }
-        }
+            },
+        )
+        return result
+    }
+
+    private fun mmsBody(
+        mmsId: Long,
+        subject: String,
+    ): String = mergeSubjectAndText(subject, mmsText(mmsId))
+
+    private fun mmsText(mmsId: Long): String {
+        val parts = mutableListOf<String>()
+        querySafely(
+            resolver = resolver,
+            uri = SmsUris.MMS_PART,
+            projection = arrayOf(PART_TEXT),
+            selection = "$PART_MID = ? AND $PART_CT LIKE 'text/%'",
+            args = arrayOf(mmsId.toString()),
+            sort = null,
+            onCursor = { cursor ->
+                while (cursor.moveToNext()) {
+                    cursor
+                        .stringAt(PART_TEXT)
+                        .trim()
+                        .takeIf { it.isNotEmpty() }
+                        ?.let(parts::add)
+                }
+            },
+        )
+        return parts.joinToString(separator = "\n")
+    }
+
+    /** Адрес отправителя (входящее) или получателя (исходящее) из таблицы адресов MMS. */
+    private fun mmsAddress(
+        mmsId: Long,
+        box: Int,
+    ): String {
+        val preferredType = if (box == SmsColumns.MMS_BOX_INBOX) MMS_ADDR_FROM else MMS_ADDR_TO
+        val addresses = mutableListOf<Pair<Int, String>>()
+        querySafely(
+            resolver = resolver,
+            uri = SmsUris.mmsAddr(mmsId),
+            projection = arrayOf(MMS_ADDR_ADDRESS, MMS_ADDR_TYPE),
+            selection = null,
+            args = null,
+            sort = null,
+            onCursor = { cursor ->
+                while (cursor.moveToNext()) {
+                    val address = cursor.stringAt(MMS_ADDR_ADDRESS)
+                    if (address.isNotBlank()) addresses += cursor.intAt(MMS_ADDR_TYPE) to address
+                }
+            },
+        )
+        return addresses.firstOrNull { it.first == preferredType }?.second
+            ?: addresses.firstOrNull()?.second.orEmpty()
+    }
+
+    private data class MmsMeta(
+        val threadId: Long,
+        val dateMillis: Long,
+        val box: Int,
+        val subject: String,
+    )
 
     private companion object {
-        const val ID_COLUMN = 0
-        const val THREAD_ID_COLUMN = 1
-        const val ADDRESS_COLUMN = 2
-        const val BODY_COLUMN = 3
-        const val DATE_COLUMN = 4
-        const val BACKUP_ADDRESS_COLUMN = 0
-        const val BACKUP_BODY_COLUMN = 1
-        const val BACKUP_DATE_COLUMN = 2
-        const val BACKUP_TYPE_COLUMN = 3
-        const val BACKUP_READ_COLUMN = 4
-        const val TAG = "SmsSearchDataSource"
+        const val PART_MID = "mid"
+        const val PART_CT = "ct"
+        const val PART_TEXT = "text"
+        const val MMS_ADDR_ADDRESS = "address"
+        const val MMS_ADDR_TYPE = "type"
+        const val MMS_ADDR_FROM = 137
+        const val MMS_ADDR_TO = 151
+        const val MILLIS_PER_SECOND = 1000L
     }
 }
+
+private fun Cursor.stringAt(column: String): String {
+    val index = getColumnIndex(column)
+    return if (index >= 0 && !isNull(index)) getString(index).orEmpty() else ""
+}
+
+private fun Cursor.longAt(column: String): Long {
+    val index = getColumnIndex(column)
+    return if (index >= 0 && !isNull(index)) getLong(index) else 0L
+}
+
+private fun Cursor.intAt(column: String): Int {
+    val index = getColumnIndex(column)
+    return if (index >= 0 && !isNull(index)) getInt(index) else 0
+}
+
+private fun querySafely(
+    resolver: ContentResolver,
+    uri: android.net.Uri,
+    projection: Array<String>,
+    selection: String?,
+    args: Array<String>?,
+    sort: String?,
+    onCursor: (Cursor) -> Unit,
+) {
+    try {
+        resolver.query(uri, projection, selection, args, sort)?.use(onCursor)
+    } catch (e: SecurityException) {
+        Log.w(TAG, "Message table $uri is not allowed", e)
+    } catch (e: IllegalArgumentException) {
+        Log.w(TAG, "Message table $uri is unavailable", e)
+    }
+}
+
+private fun mergeSubjectAndText(
+    subject: String,
+    text: String,
+): String =
+    listOf(subject.trim(), text.trim())
+        .filter { it.isNotEmpty() }
+        .joinToString(separator = "\n")
+
+private fun String.escapeSqlLike(): String =
+    buildString {
+        for (ch in this@escapeSqlLike) {
+            when (ch) {
+                '\\', '%', '_' -> append('\\').append(ch)
+                else -> append(ch)
+            }
+        }
+    }
+
+private const val TAG = "SmsSearchDataSource"

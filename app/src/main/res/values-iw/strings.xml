@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">בחר הודעות</string>
     <string name="chat_delete_many_title">למחוק %1$d הודעות?</string>
     <string name="settings_export_title">ייצוא שיחות</string>
-    <string name="settings_export_summary">שמור את כל ה-SMS כקובץ JSON במכשיר זה</string>
+    <string name="settings_export_summary">שמור את כל ה-SMS וה-MMS כקובץ JSON במכשיר זה</string>
     <string name="export_success">מְיוּצָא</string>
     <string name="export_failed">לא ניתן היה לייצא</string>
     <string name="settings_section_security">בִּטָחוֹן</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN חייב להיות בן 4 ספרות</string>
     <string name="app_lock_enable">לְהַפְעִיל</string>
     <string name="app_lock_disable">לְכַבּוֹת</string>
+    <string name="app_lock_biometrics">פתח את הנעילה באמצעות ביומטריה</string>
+    <string name="app_lock_use_pin">השתמש ב-PIN</string>
+    <string name="app_lock_change_pin">שנה PIN</string>
+    <string name="app_lock_current_hint">PIN נוכחי</string>
+    <string name="settings_app_lock_biometrics">ביומטריה</string>
+    <string name="settings_app_lock_biometrics_summary">בטל את הנעילה באמצעות טביעת אצבע או פנים</string>
+    <string name="notification_hidden_title">הודעה חדשה</string>
+    <string name="notification_hidden_text">תוכן מוסתר</string>
+    <string name="settings_reminder_title">תזכורת שלא נקראה</string>
+    <string name="settings_reminder_every">כל %1$d דקות</string>
+    <string name="settings_reminder_off">כבוי</string>
+    <string name="chat_retry_all_failed">נסה שוב הודעות שנכשלו</string>
     <string name="settings_blocked_words">מילים חסומות</string>
     <string name="settings_blocked_words_summary">הסתר הודעות המכילות מילים מסוימות</string>
     <string name="blocked_words_title">מילים חסומות</string>

@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Быръе ивортонъёс</string>
     <string name="chat_delete_many_title">%1$d ивортонъёсты утялтыны?</string>
     <string name="settings_export_title">Экспортировать вераськонъёс</string>
-    <string name="settings_export_summary">Та устройствоын вань SMS-ъёсты JSON-файл сямен возе</string>
+    <string name="settings_export_summary">Та устройствоын вань SMS-ъёсты но MMS-ъёсты JSON-файл сямен возе</string>
     <string name="export_success">Экспортировать каремын</string>
     <string name="export_failed">Экспортировать карыны ӧз быгаты</string>
     <string name="settings_section_security">Кышка</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN 4 лыдпусо луыны кулэ</string>
     <string name="app_lock_enable">Включать</string>
     <string name="app_lock_disable">Выключать</string>
+    <string name="app_lock_biometrics">Биометрия амалэн усьтыны</string>
+    <string name="app_lock_use_pin">PIN-кодэз уже кутыны</string>
+    <string name="app_lock_change_pin">PIN-кодэз воштыны</string>
+    <string name="app_lock_current_hint">Туала PIN-код</string>
+    <string name="settings_app_lock_biometrics">Биометрия</string>
+    <string name="settings_app_lock_biometrics_summary">Пальтоен яке ымнырен усьтыны</string>
+    <string name="notification_hidden_title">Выль ивортон</string>
+    <string name="notification_hidden_text">Контент лушкем</string>
+    <string name="settings_reminder_title">Лыдӟымтэ тодэ ваён</string>
+    <string name="settings_reminder_every">Котькуд %1$d мин</string>
+    <string name="settings_reminder_off">Питыртӥз</string>
+    <string name="chat_retry_all_failed">Перепробовать вормымтэ ивортонъёс</string>
     <string name="settings_blocked_words">Блокировать карем кылъёс</string>
     <string name="settings_blocked_words_summary">Куд-ог кылъёсын ивортонъёсты лушканы</string>
     <string name="blocked_words_title">Блокировать карем кылъёс</string>

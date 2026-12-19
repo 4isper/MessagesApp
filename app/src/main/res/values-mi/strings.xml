@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Tīpakohia ngā karere</string>
     <string name="chat_delete_many_title">Mukua nga karere %1$d?</string>
     <string name="settings_export_title">Kaweake nga korerorero</string>
-    <string name="settings_export_summary">Tiakina nga SMS katoa hei konae JSON ki tenei taputapu</string>
+    <string name="settings_export_summary">Tiakina nga SMS me te MMS katoa hei konae JSON ki tenei taputapu</string>
     <string name="export_success">Kua kaweake</string>
     <string name="export_failed">Kāore i taea te kaweake</string>
     <string name="settings_section_security">Haumarutanga</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">Me 4 mati te PIN</string>
     <string name="app_lock_enable">Whakakā</string>
     <string name="app_lock_disable">Whakawetohia</string>
+    <string name="app_lock_biometrics">Wewete me te biometrics</string>
+    <string name="app_lock_use_pin">Whakamahia te PIN</string>
+    <string name="app_lock_change_pin">Huri PIN</string>
+    <string name="app_lock_current_hint">PIN o nāianei</string>
+    <string name="settings_app_lock_biometrics">Biometrics</string>
+    <string name="settings_app_lock_biometrics_summary">Wewete ki te matimati, kanohi ranei</string>
+    <string name="notification_hidden_title">Karere hou</string>
+    <string name="notification_hidden_text">Ihirangi huna</string>
+    <string name="settings_reminder_title">Whakamaumahara kaore ano kia panuitia</string>
+    <string name="settings_reminder_every">Ia %1$d min</string>
+    <string name="settings_reminder_off">Wehe</string>
+    <string name="chat_retry_all_failed">Ngana ano nga karere i rahua</string>
     <string name="settings_blocked_words">Kupu kua parea</string>
     <string name="settings_blocked_words_summary">Huna nga karere kei roto etahi kupu</string>
     <string name="blocked_words_title">Kupu kua parea</string>

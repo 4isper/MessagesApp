@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Pèlè pessen</string>
     <string name="chat_delete_many_title">Ngapus %1$d pessen?</string>
     <string name="settings_export_title">èkspor parcakapan</string>
-    <string name="settings_export_summary">Simpen kabbhi SMS mènangka file JSON è perangkat panèka</string>
+    <string name="settings_export_summary">Simpen kabbhi SMS bân MMS mènangka file JSON è perangkat panèka</string>
     <string name="export_success">èèkspor</string>
     <string name="export_failed">ta\' bisa èkspor</string>
     <string name="settings_section_security">Satpam</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN kodhu 4 angka</string>
     <string name="app_lock_enable">Nyalaaghi</string>
     <string name="app_lock_disable">mate\'è</string>
+    <string name="app_lock_biometrics">Bukka\' kalabân biometrik</string>
+    <string name="app_lock_use_pin">Angghuy PIN</string>
+    <string name="app_lock_change_pin">Obâ PIN</string>
+    <string name="app_lock_current_hint">PIN samangkèn</string>
+    <string name="settings_app_lock_biometrics">Biometrik</string>
+    <string name="settings_app_lock_biometrics_summary">Buka kunci kalabân sidik jari otabâ mowana</string>
+    <string name="notification_hidden_title">Pessen anyar</string>
+    <string name="notification_hidden_text">Konten sè èsèmpen</string>
+    <string name="settings_reminder_title">Pènget sè ghi\' ta\' èbâca</string>
+    <string name="settings_reminder_every">Sabbhân %1$d mennit</string>
+    <string name="settings_reminder_off">Mate</string>
+    <string name="chat_retry_all_failed">Coba polè pessen sè gagal</string>
     <string name="settings_blocked_words">Oca\' sè èblokir</string>
     <string name="settings_blocked_words_summary">Notop pessen se aesse oca’-oca’ tertentu</string>
     <string name="blocked_words_title">Oca\' sè èblokir</string>

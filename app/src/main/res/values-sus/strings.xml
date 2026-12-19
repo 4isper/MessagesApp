@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">masen gni sugandi</string>
     <string name="chat_delete_many_title">Wo xa %1$d masen gni kana?</string>
     <string name="settings_export_title">wOyEn gni ra minife</string>
-    <string name="settings_export_summary">Wo xa SMS birin sa JSON kui yi masini ma</string>
+    <string name="settings_export_summary">SMS nun MMS birin sa JSON kui yi masini ma</string>
     <string name="export_success">A ra minixi</string>
     <string name="export_failed">A mu nOma raminide</string>
     <string name="settings_section_security">Makantè</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN lan ma a xa findi 4 nan na</string>
     <string name="app_lock_enable">A rafelen</string>
     <string name="app_lock_disable">A faxa</string>
+    <string name="app_lock_biometrics">A rabi biometriki ra</string>
+    <string name="app_lock_use_pin">PIN usi</string>
+    <string name="app_lock_change_pin">PIN masara</string>
+    <string name="app_lock_current_hint">PIN yakOsi</string>
+    <string name="settings_app_lock_biometrics">Biometrie</string>
+    <string name="settings_app_lock_biometrics_summary">A rabi wo bElExE ra xa na mu wo yatagi ra</string>
+    <string name="notification_hidden_title">Masenyi nEnE</string>
+    <string name="notification_hidden_text">A kui se nOxunxi</string>
+    <string name="settings_reminder_title">Ratu naxan mu xaranxi</string>
+    <string name="settings_reminder_every">%1$d min birin</string>
+    <string name="settings_reminder_off">Dounougna</string>
+    <string name="chat_retry_all_failed">Wo gbilen masen gni ma naxan mu nOma</string>
     <string name="settings_blocked_words">WoyEn gni kanaxi</string>
     <string name="settings_blocked_words_summary">Wo masen gni nOxun naxan kui wOyEn nde na a kui</string>
     <string name="blocked_words_title">WoyEn gni kanaxi</string>

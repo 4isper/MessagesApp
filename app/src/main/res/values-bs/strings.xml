@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Odaberite poruke</string>
     <string name="chat_delete_many_title">Izbrisati %1$d poruka?</string>
     <string name="settings_export_title">Izvezi razgovore</string>
-    <string name="settings_export_summary">Sačuvajte sve SMS-ove kao JSON fajl na ovom uređaju</string>
+    <string name="settings_export_summary">Sačuvajte sve SMS i MMS kao JSON fajl na ovom uređaju</string>
     <string name="export_success">Izvezeno</string>
     <string name="export_failed">Nije moguće izvesti</string>
     <string name="settings_section_security">Sigurnost</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN mora imati 4 cifre</string>
     <string name="app_lock_enable">Uključi</string>
     <string name="app_lock_disable">Isključi</string>
+    <string name="app_lock_biometrics">Otključajte biometrijom</string>
+    <string name="app_lock_use_pin">Koristite PIN</string>
+    <string name="app_lock_change_pin">Promijenite PIN</string>
+    <string name="app_lock_current_hint">Trenutni PIN</string>
+    <string name="settings_app_lock_biometrics">Biometrija</string>
+    <string name="settings_app_lock_biometrics_summary">Otključajte otiskom prsta ili licem</string>
+    <string name="notification_hidden_title">Nova poruka</string>
+    <string name="notification_hidden_text">Sadržaj je skriven</string>
+    <string name="settings_reminder_title">Nepročitani podsjetnik</string>
+    <string name="settings_reminder_every">Svakih %1$d min</string>
+    <string name="settings_reminder_off">Isključeno</string>
+    <string name="chat_retry_all_failed">Ponovite neuspjele poruke</string>
     <string name="settings_blocked_words">Blokirane riječi</string>
     <string name="settings_blocked_words_summary">Sakrij poruke koje sadrže određene riječi</string>
     <string name="blocked_words_title">Blokirane riječi</string>

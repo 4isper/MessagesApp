@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Selektá mensahenan</string>
     <string name="chat_delete_many_title">Elimina %1$d mensahe?</string>
     <string name="settings_export_title">Kombersashonnan di eksportashon</string>
-    <string name="settings_export_summary">Warda tur SMS komo un archivo JSON riba e aparato aki</string>
+    <string name="settings_export_summary">Warda tur SMS i MMS komo un archivo JSON riba e aparato aki</string>
     <string name="export_success">Eksportá</string>
     <string name="export_failed">No por a eksportá</string>
     <string name="settings_section_security">Seguridat</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN mester ta 4 sifra</string>
     <string name="app_lock_enable">Sende</string>
     <string name="app_lock_disable">Apagá</string>
+    <string name="app_lock_biometrics">Habri ku biometria</string>
+    <string name="app_lock_use_pin">Usa PIN</string>
+    <string name="app_lock_change_pin">Kambia PIN</string>
+    <string name="app_lock_current_hint">PIN aktual</string>
+    <string name="settings_app_lock_biometrics">Biometria</string>
+    <string name="settings_app_lock_biometrics_summary">Desblokea ku marka di dede òf kara</string>
+    <string name="notification_hidden_title">Mensahe nobo</string>
+    <string name="notification_hidden_text">Kontenido skondí</string>
+    <string name="settings_reminder_title">Rekordatorio no lesá</string>
+    <string name="settings_reminder_every">Kada %1$d min</string>
+    <string name="settings_reminder_off">Pagá</string>
+    <string name="chat_retry_all_failed">Purba di nobo mensahenan ku a frakasá</string>
     <string name="settings_blocked_words">Palabranan blòkiá</string>
     <string name="settings_blocked_words_summary">Skonde mensahenan ku ta kontené sierto palabranan</string>
     <string name="blocked_words_title">Palabranan blòkiá</string>

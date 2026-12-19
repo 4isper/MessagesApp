@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">संदेश चुनू</string>
     <string name="chat_delete_many_title">%1$d संदेश मेटाउ?</string>
     <string name="settings_export_title">गप्प-सप्प निर्यात करू</string>
-    <string name="settings_export_summary">एहि डिवाइस पर सभ एसएमएस कें JSON फाइल कें रूप मे सेव करू</string>
+    <string name="settings_export_summary">एहि डिवाइस पर सभ एसएमएस आओर एमएमएस कें जेएसओएन फाइल कें रूप मे सेव करू</string>
     <string name="export_success">निर्यात कयल गेल</string>
     <string name="export_failed">निर्यात नहि क सकल</string>
     <string name="settings_section_security">सुरक्षा</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">पिन 4 अंकक होबाक चाही</string>
     <string name="app_lock_enable">चालू करू</string>
     <string name="app_lock_disable">बंद करू</string>
+    <string name="app_lock_biometrics">बायोमेट्रिक के साथ अनलॉक</string>
+    <string name="app_lock_use_pin">पिन के प्रयोग करू</string>
+    <string name="app_lock_change_pin">पिन बदलू</string>
+    <string name="app_lock_current_hint">वर्तमान पिन</string>
+    <string name="settings_app_lock_biometrics">बायोमेट्रिक्स</string>
+    <string name="settings_app_lock_biometrics_summary">फिंगरप्रिंट या चेहरा के साथ अनलॉक</string>
+    <string name="notification_hidden_title">नया संदेश</string>
+    <string name="notification_hidden_text">सामग्री नुकायल</string>
+    <string name="settings_reminder_title">अपठित स्मरण</string>
+    <string name="settings_reminder_every">हर %1$d मिनट</string>
+    <string name="settings_reminder_off">बंद</string>
+    <string name="chat_retry_all_failed">असफल संदेशक दोबारा प्रयास करू</string>
     <string name="settings_blocked_words">अवरुद्ध शब्द</string>
     <string name="settings_blocked_words_summary">एहन संदेश नुकाउ जाहि मे किछु खास शब्द हो</string>
     <string name="blocked_words_title">अवरुद्ध शब्द</string>

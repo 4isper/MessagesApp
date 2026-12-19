@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Selezziunà i missaghji</string>
     <string name="chat_delete_many_title">Eliminate %1$d messagi ?</string>
     <string name="settings_export_title">Esporta conversazioni</string>
-    <string name="settings_export_summary">Salvà tutti l\'SMS cum\'è un schedariu JSON nant\'à stu dispusitivu</string>
+    <string name="settings_export_summary">Salvà tutti i SMS è MMS cum\'è un schedariu JSON nant\'à stu dispusitivu</string>
     <string name="export_success">Esportatu</string>
     <string name="export_failed">Ùn si pudia micca esportà</string>
     <string name="settings_section_security">Sicurezza</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">U PIN deve esse 4 cifre</string>
     <string name="app_lock_enable">Accende</string>
     <string name="app_lock_disable">Chjode</string>
+    <string name="app_lock_biometrics">Sbloccare cù biometria</string>
+    <string name="app_lock_use_pin">Aduprà PIN</string>
+    <string name="app_lock_change_pin">Cambia PIN</string>
+    <string name="app_lock_current_hint">PIN attuale</string>
+    <string name="settings_app_lock_biometrics">Biometria</string>
+    <string name="settings_app_lock_biometrics_summary">Sbloccate cù impronte digitali o faccia</string>
+    <string name="notification_hidden_title">Novu missaghju</string>
+    <string name="notification_hidden_text">Cuntinutu oculatu</string>
+    <string name="settings_reminder_title">Ricordu micca lettu</string>
+    <string name="settings_reminder_every">Ogni %1$d min</string>
+    <string name="settings_reminder_off">Off</string>
+    <string name="chat_retry_all_failed">Riprova i missaghji falluti</string>
     <string name="settings_blocked_words">Parolle bluccate</string>
     <string name="settings_blocked_words_summary">Oculte i missaghji chì cuntenenu certe parolle</string>
     <string name="blocked_words_title">Parolle bluccate</string>

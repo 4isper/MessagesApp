@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">پیام ها را انتخاب کنید</string>
     <string name="chat_delete_many_title">پیام های %1$d را حذف کنید؟</string>
     <string name="settings_export_title">مکالمات صادرات</string>
-    <string name="settings_export_summary">تمام SMS ها را به عنوان یک فایل JSON در این دستگاه ذخیره کنید</string>
+    <string name="settings_export_summary">تمام SMS و MMS را به عنوان یک فایل JSON در این دستگاه ذخیره کنید</string>
     <string name="export_success">صادر شده</string>
     <string name="export_failed">صادر کرده نتوانست</string>
     <string name="settings_section_security">امنیت</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN باید 4 رقم باشد</string>
     <string name="app_lock_enable">روشن کنید</string>
     <string name="app_lock_disable">خاموش کنید</string>
+    <string name="app_lock_biometrics">با بایومتریک باز کنید</string>
+    <string name="app_lock_use_pin">از پین استفاده کنید</string>
+    <string name="app_lock_change_pin">تغییر پین</string>
+    <string name="app_lock_current_hint">پین فعلی</string>
+    <string name="settings_app_lock_biometrics">بایومتریک</string>
+    <string name="settings_app_lock_biometrics_summary">باز کردن با اثر انگشت یا چهره</string>
+    <string name="notification_hidden_title">پیام جدید</string>
+    <string name="notification_hidden_text">محتوا پنهان شده</string>
+    <string name="settings_reminder_title">یادآوری ناخوانده</string>
+    <string name="settings_reminder_every">هر %1$d دقیقه</string>
+    <string name="settings_reminder_off">خاموش</string>
+    <string name="chat_retry_all_failed">پیام های ناکام شده را دوباره امتحان کنید</string>
     <string name="settings_blocked_words">کلمات مسدود شده</string>
     <string name="settings_blocked_words_summary">پنهان کردن پیام های که حاوی کلمات خاص است</string>
     <string name="blocked_words_title">کلمات مسدود شده</string>

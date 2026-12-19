@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Khetha imiyalezo</string>
     <string name="chat_delete_many_title">Cima imiyalezo ye-%1$d?</string>
     <string name="settings_export_title">Thumela iincoko</string>
-    <string name="settings_export_summary">Gcina zonke ii-SMS njengefayile ye-JSON kwesi sixhobo</string>
+    <string name="settings_export_summary">Gcina zonke iiSMS kunye neMMS njengefayile yeJSON kwesi sixhobo</string>
     <string name="export_success">Ithunyelwe kumazwe angaphandle</string>
     <string name="export_failed">Ayikwazanga ukuthumela ngaphandle</string>
     <string name="settings_section_security">Ukhuseleko</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">I-PIN kufuneka ibe namanani ama-4</string>
     <string name="app_lock_enable">Layita</string>
     <string name="app_lock_disable">Cima</string>
+    <string name="app_lock_biometrics">Vula ngebhayometriki</string>
+    <string name="app_lock_use_pin">Sebenzisa i-PIN</string>
+    <string name="app_lock_change_pin">Guqula i-PIN</string>
+    <string name="app_lock_current_hint">I-PIN yangoku</string>
+    <string name="settings_app_lock_biometrics">Ibhayometriki</string>
+    <string name="settings_app_lock_biometrics_summary">Vula ngomnwe okanye ubuso</string>
+    <string name="notification_hidden_title">Umyalezo omtsha</string>
+    <string name="notification_hidden_text">Umxholo ufihliwe</string>
+    <string name="settings_reminder_title">Isikhumbuzo esingafundwanga</string>
+    <string name="settings_reminder_every">Rhoqo %1$d mzu</string>
+    <string name="settings_reminder_off">Cimile</string>
+    <string name="chat_retry_all_failed">Phinda uzame imiyalezo engaphumelelanga</string>
     <string name="settings_blocked_words">Amagama avaliwe</string>
     <string name="settings_blocked_words_summary">Fihla imiyalezo equlethe amagama athile</string>
     <string name="blocked_words_title">Amagama avaliwe</string>

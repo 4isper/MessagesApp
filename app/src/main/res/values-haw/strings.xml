@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">E koho i nā memo</string>
     <string name="chat_delete_many_title">Holoi i %1$d memo?</string>
     <string name="settings_export_title">Hoʻokuʻu aku i nā kamaʻilio</string>
-    <string name="settings_export_summary">E mālama i nā SMS āpau ma ke ʻano he faila JSON ma kēia hāmeʻa</string>
+    <string name="settings_export_summary">E mālama i nā SMS a me MMS ma ke ʻano he faila JSON ma kēia hāmeʻa</string>
     <string name="export_success">Hoʻokuʻu ʻia</string>
     <string name="export_failed">ʻAʻole hiki ke hoʻokuʻu aku</string>
     <string name="settings_section_security">Palekana</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">Pono ʻo PIN he 4 mau huahelu</string>
     <string name="app_lock_enable">Hōʻā</string>
     <string name="app_lock_disable">Hoʻopio</string>
+    <string name="app_lock_biometrics">Wehe me ka biometrics</string>
+    <string name="app_lock_use_pin">E hoʻohana i ka PIN</string>
+    <string name="app_lock_change_pin">Hoʻololi PIN</string>
+    <string name="app_lock_current_hint">PIN o kēia manawa</string>
+    <string name="settings_app_lock_biometrics">Biometrics</string>
+    <string name="settings_app_lock_biometrics_summary">Wehe me ka manamana lima a i ʻole ke alo</string>
+    <string name="notification_hidden_title">Memo hou</string>
+    <string name="notification_hidden_text">Huna ʻia ka ʻike</string>
+    <string name="settings_reminder_title">Hoʻomanaʻo heluhelu ʻole</string>
+    <string name="settings_reminder_every">I kēlā me kēia %1$d min</string>
+    <string name="settings_reminder_off">Paʻa</string>
+    <string name="chat_retry_all_failed">E ho\'āʻo hou i nā memo i hāʻule</string>
     <string name="settings_blocked_words">Nā huaʻōlelo i ālai ʻia</string>
     <string name="settings_blocked_words_summary">Hūnā memo i loaʻa kekahi mau huaʻōlelo</string>
     <string name="blocked_words_title">Nā huaʻōlelo i ālai ʻia</string>

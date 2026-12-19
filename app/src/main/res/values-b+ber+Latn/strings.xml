@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Fren iznan</string>
     <string name="chat_delete_many_title">Kkes %1$d iznan?</string>
     <string name="settings_export_title">Asuffeɣ n yimeslayen</string>
-    <string name="settings_export_summary">Ḥrez akk SMS am ufaylu JSON deg wallal-a</string>
+    <string name="settings_export_summary">Ḥrez akk SMS d MMS am ufaylu JSON deg wallal-a</string>
     <string name="export_success">Yettwasuffeɣ</string>
     <string name="export_failed">Ur yezmir ara ad yessufeɣ</string>
     <string name="settings_section_security">Laman</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN yessefk ad yili s 4 n wuṭṭunen</string>
     <string name="app_lock_enable">Cɛel</string>
     <string name="app_lock_disable">Ssexsi</string>
+    <string name="app_lock_biometrics">Rẓem s tbiyumitrit</string>
+    <string name="app_lock_use_pin">Seqdec PIN</string>
+    <string name="app_lock_change_pin">Beddel PIN</string>
+    <string name="app_lock_current_hint">PIN n tura</string>
+    <string name="settings_app_lock_biometrics">Tabiyumitrit</string>
+    <string name="settings_app_lock_biometrics_summary">Rẓem s uḍad neɣ s wudem</string>
+    <string name="notification_hidden_title">Izen amaynut</string>
+    <string name="notification_hidden_text">Agbur yeffer</string>
+    <string name="settings_reminder_title">Asmekti ur yettwaɣra ara</string>
+    <string name="settings_reminder_every">Yal %1$d n ddqiqa</string>
+    <string name="settings_reminder_off">Yeffeɣ</string>
+    <string name="chat_retry_all_failed">Ɛreḍ izen ur nezmir ara</string>
     <string name="settings_blocked_words">Awalen yettwaḥebsen</string>
     <string name="settings_blocked_words_summary">ffer iznan yesɛan kra n wawalen .</string>
     <string name="blocked_words_title">Awalen yettwaḥebsen</string>

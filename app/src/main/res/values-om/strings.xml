@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Ergaawwan filadhu</string>
     <string name="chat_delete_many_title">Ergaawwan %1$d haquu?</string>
     <string name="settings_export_title">Haasaa al-ergii</string>
-    <string name="settings_export_summary">Ergaa gabaabaa hunda akka faayilii JSON meeshaa kana irratti saagi</string>
+    <string name="settings_export_summary">SMS fi MMS hunda akka faayilii JSON meeshaa kana irratti saagi</string>
     <string name="export_success">Al-ergii kan godhame</string>
     <string name="export_failed">Al-ergii gochuu hin dandeenye</string>
     <string name="settings_section_security">Nageenya</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN dijiitii 4 ta\'uu qaba</string>
     <string name="app_lock_enable">Ifa godhaa</string>
     <string name="app_lock_disable">Dhaamsi</string>
+    <string name="app_lock_biometrics">Baayoomeetiriidhaan banaa</string>
+    <string name="app_lock_use_pin">PIN fayyadamuu</string>
+    <string name="app_lock_change_pin">PIN jijjiiri</string>
+    <string name="app_lock_current_hint">PIN ammaa</string>
+    <string name="settings_app_lock_biometrics">Baayoomeetirii</string>
+    <string name="settings_app_lock_biometrics_summary">Ashaaraa qubaa ykn fuulaan banaa</string>
+    <string name="notification_hidden_title">Ergaa haaraa</string>
+    <string name="notification_hidden_text">Qabiyyee dhokate</string>
+    <string name="settings_reminder_title">Yaadachiisa hin dubbifamne</string>
+    <string name="settings_reminder_every">%1$d hunda daqiiqaa</string>
+    <string name="settings_reminder_off">Dhaamsuu</string>
+    <string name="chat_retry_all_failed">Ergaawwan fashalaa\'an irra deebi\'ii yaali</string>
     <string name="settings_blocked_words">Jechoota ugguraman</string>
     <string name="settings_blocked_words_summary">Ergaawwan jechoota murtaa\'an of keessaa qaban dhoksi</string>
     <string name="blocked_words_title">Jechoota ugguraman</string>

@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Selecteer boodsjappe</string>
     <string name="chat_delete_many_title">Wisse %1$d beriechte?</string>
     <string name="settings_export_title">Gesprekke exportere</string>
-    <string name="settings_export_summary">Sla alle SMS’s op es ‘n JSON-bestand op dit apparaat</string>
+    <string name="settings_export_summary">Sla alle SMS en MMS op es un JSON-bestand op dit apparaat</string>
     <string name="export_success">Geëxporteerd</string>
     <string name="export_failed">Kon neet exportere</string>
     <string name="settings_section_security">Beveiliging</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN mot 4 ciefers höbbe</string>
     <string name="app_lock_enable">Slaag aan</string>
     <string name="app_lock_disable">Sjakel uit</string>
+    <string name="app_lock_biometrics">Ontgrendele mit biometrie</string>
+    <string name="app_lock_use_pin">Gebruuk PIN</string>
+    <string name="app_lock_change_pin">PIN wissele</string>
+    <string name="app_lock_current_hint">Huidige PIN</string>
+    <string name="settings_app_lock_biometrics">Biometrie</string>
+    <string name="settings_app_lock_biometrics_summary">Ontgrendele mit vingeraafdrök of gezich</string>
+    <string name="notification_hidden_title">Nuuj boodsjap</string>
+    <string name="notification_hidden_text">Inhoud verborge</string>
+    <string name="settings_reminder_title">Ongeleze herinnering</string>
+    <string name="settings_reminder_every">Elke %1$d min</string>
+    <string name="settings_reminder_off">Oet</string>
+    <string name="chat_retry_all_failed">Probeer mislökde boodsjappe opnuuj</string>
     <string name="settings_blocked_words">Geblokkeerde wäörd</string>
     <string name="settings_blocked_words_summary">Verberg boodsjappe die bepaolde wäörd bevatte</string>
     <string name="blocked_words_title">Geblokkeerde wäörd</string>

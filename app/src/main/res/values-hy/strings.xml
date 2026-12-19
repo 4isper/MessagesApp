@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Ընտրեք հաղորդագրություններ</string>
     <string name="chat_delete_many_title">Ջնջե՞լ %1$d հաղորդագրություն:</string>
     <string name="settings_export_title">Արտահանել խոսակցությունները</string>
-    <string name="settings_export_summary">Պահեք բոլոր SMS-ները որպես JSON ֆայլ այս սարքում</string>
+    <string name="settings_export_summary">Պահպանեք բոլոր SMS-ները և MMS-երը որպես JSON ֆայլ այս սարքում</string>
     <string name="export_success">Արտահանված</string>
     <string name="export_failed">Չհաջողվեց արտահանել</string>
     <string name="settings_section_security">Անվտանգություն</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN կոդը պետք է լինի 4 նիշ</string>
     <string name="app_lock_enable">Միացնել</string>
     <string name="app_lock_disable">Անջատեք</string>
+    <string name="app_lock_biometrics">Բացեք կենսաչափական տվյալների միջոցով</string>
+    <string name="app_lock_use_pin">Օգտագործեք PIN կոդը</string>
+    <string name="app_lock_change_pin">Փոխել PIN-ը</string>
+    <string name="app_lock_current_hint">Ընթացիկ PIN կոդը</string>
+    <string name="settings_app_lock_biometrics">Կենսաչափություն</string>
+    <string name="settings_app_lock_biometrics_summary">Ապակողպեք մատնահետքով կամ դեմքով</string>
+    <string name="notification_hidden_title">Նոր հաղորդագրություն</string>
+    <string name="notification_hidden_text">Բովանդակությունը թաքնված է</string>
+    <string name="settings_reminder_title">Չընթերցված հիշեցում</string>
+    <string name="settings_reminder_every">Յուրաքանչյուր %1$d րոպե</string>
+    <string name="settings_reminder_off">Անջատված</string>
+    <string name="chat_retry_all_failed">Կրկին փորձեք ձախողված հաղորդագրությունները</string>
     <string name="settings_blocked_words">Արգելափակված բառեր</string>
     <string name="settings_blocked_words_summary">Թաքցնել հաղորդագրությունները, որոնք պարունակում են որոշակի բառեր</string>
     <string name="blocked_words_title">Արգելափակված բառեր</string>

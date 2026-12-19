@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Vel boð</string>
     <string name="chat_delete_many_title">Strika %1$d boð?</string>
     <string name="settings_export_title">Útflyt samrøður</string>
-    <string name="settings_export_summary">Goym øll sms sum eina JSON fílu á hesi eindini</string>
+    <string name="settings_export_summary">Goym øll SMS og MMS sum eina JSON fílu á hesi eindini</string>
     <string name="export_success">Útflutt</string>
     <string name="export_failed">Kundi ikki útflyta</string>
     <string name="settings_section_security">Trygd</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN-kotið skal vera 4 siffur</string>
     <string name="app_lock_enable">Tendra</string>
     <string name="app_lock_disable">Sløkk</string>
+    <string name="app_lock_biometrics">Læs upp við biometri</string>
+    <string name="app_lock_use_pin">Brúka PIN</string>
+    <string name="app_lock_change_pin">Broyt PIN-kotuna</string>
+    <string name="app_lock_current_hint">Núverandi PIN-kotu</string>
+    <string name="settings_app_lock_biometrics">Biometri</string>
+    <string name="settings_app_lock_biometrics_summary">Læs upp við fingramerki ella andliti</string>
+    <string name="notification_hidden_title">Nýggj boð</string>
+    <string name="notification_hidden_text">Innihald fjalt</string>
+    <string name="settings_reminder_title">Ólisin áminning</string>
+    <string name="settings_reminder_every">Hvørt %1$d min</string>
+    <string name="settings_reminder_off">Fara</string>
+    <string name="chat_retry_all_failed">Royn miseydnað boð aftur</string>
     <string name="settings_blocked_words">Sperrað orð</string>
     <string name="settings_blocked_words_summary">Fjal boð, sum innihalda ávís orð</string>
     <string name="blocked_words_title">Sperrað orð</string>

@@ -27,4 +27,7 @@ interface SettingsStore {
     suspend fun setSwipeStartAction(action: SwipeAction)
 
     suspend fun setSwipeEndAction(action: SwipeAction)
+
+    /** Интервал напоминания о непрочитанном в минутах; 0 — выключено. */
+    suspend fun setUnreadReminderMinutes(minutes: Int)
 }

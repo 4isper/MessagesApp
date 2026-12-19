@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Selektearje berjochten</string>
     <string name="chat_delete_many_title">%1$d berjochten wiskje?</string>
     <string name="settings_export_title">Eksportearje petearen</string>
-    <string name="settings_export_summary">Bewarje alle SMS as in JSON-bestân op dit apparaat</string>
+    <string name="settings_export_summary">Bewarje alle SMS en MMS as in JSON-bestân op dit apparaat</string>
     <string name="export_success">Eksportearre</string>
     <string name="export_failed">Koe net eksportearje</string>
     <string name="settings_section_security">Feiligens</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN moat 4 sifers wêze</string>
     <string name="app_lock_enable">Oansette</string>
     <string name="app_lock_disable">Útsette</string>
+    <string name="app_lock_biometrics">Untskoattelje mei biometrics</string>
+    <string name="app_lock_use_pin">Brûk PIN</string>
+    <string name="app_lock_change_pin">Feroarje PIN</string>
+    <string name="app_lock_current_hint">Aktuele PIN</string>
+    <string name="settings_app_lock_biometrics">Biometrics</string>
+    <string name="settings_app_lock_biometrics_summary">Untskoattelje mei fingerprint of gesicht</string>
+    <string name="notification_hidden_title">Nij berjocht</string>
+    <string name="notification_hidden_text">Ynhâld ferburgen</string>
+    <string name="settings_reminder_title">Net-lêzen herinnering</string>
+    <string name="settings_reminder_every">Elke %1$d min</string>
+    <string name="settings_reminder_off">Út</string>
+    <string name="chat_retry_all_failed">Mislearre berjochten opnij besykje</string>
     <string name="settings_blocked_words">Blokkearre wurden</string>
     <string name="settings_blocked_words_summary">Berjochten ferbergje dy\'t bepaalde wurden befetsje</string>
     <string name="blocked_words_title">Blokkearre wurden</string>

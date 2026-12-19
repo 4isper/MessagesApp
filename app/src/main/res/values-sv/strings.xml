@@ -102,7 +102,7 @@
     <string name="chat_menu_select_messages">Välj meddelanden</string>
     <string name="chat_delete_many_title">Ta bort %1$d meddelanden?</string>
     <string name="settings_export_title">Exportera konversationer</string>
-    <string name="settings_export_summary">Spara alla SMS som en JSON-fil på den här enheten</string>
+    <string name="settings_export_summary">Spara alla SMS och MMS som en JSON-fil på den här enheten</string>
     <string name="export_success">Exporterad</string>
     <string name="export_failed">Det gick inte att exportera</string>
     <string name="settings_section_security">Säkerhet</string>
@@ -122,6 +122,18 @@
     <string name="app_lock_pin_length">PIN-koden måste vara fyrasiffrig</string>
     <string name="app_lock_enable">Sätta på</string>
     <string name="app_lock_disable">Stänga av</string>
+    <string name="app_lock_biometrics">Lås upp med biometri</string>
+    <string name="app_lock_use_pin">Använd PIN</string>
+    <string name="app_lock_change_pin">Ändra PIN-kod</string>
+    <string name="app_lock_current_hint">Aktuell PIN-kod</string>
+    <string name="settings_app_lock_biometrics">Biometri</string>
+    <string name="settings_app_lock_biometrics_summary">Lås upp med fingeravtryck eller ansikte</string>
+    <string name="notification_hidden_title">Nytt meddelande</string>
+    <string name="notification_hidden_text">Innehåll dolt</string>
+    <string name="settings_reminder_title">Oläst påminnelse</string>
+    <string name="settings_reminder_every">Varje %1$d min</string>
+    <string name="settings_reminder_off">Av</string>
+    <string name="chat_retry_all_failed">Försök igen misslyckade meddelanden</string>
     <string name="settings_blocked_words">Blockerade ord</string>
     <string name="settings_blocked_words_summary">Dölj meddelanden som innehåller vissa ord</string>
     <string name="blocked_words_title">Blockerade ord</string>
