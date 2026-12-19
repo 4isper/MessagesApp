@@ -177,11 +177,13 @@ fun ConversationsScreen(
         onNewMessageClick = { showNewMessageDialog = true },
         onSetDefault = { defaultSmsRoleIntent(context)?.let(roleLauncher::launch) },
         onDeleteRequest = { pendingDelete = it },
-        onArchiveRequest = { conversation ->
-            performHapticFeedback(context, HapticImpact.Light)
-            viewModel.archiveConversation(conversation.threadId)
-        },
+        onSwipeDeleteRequest = { conversation -> viewModel.deleteConversation(conversation.threadId) },
+        onArchiveRequest = { conversation -> viewModel.archiveConversation(conversation.threadId) },
         onBlockRequest = { pendingBlock = it },
+        onMarkReadRequest = { conversation ->
+            IncomingSmsNotifier.cancel(context, conversation.threadId)
+            viewModel.markConversationRead(conversation.threadId)
+        },
         onOpenArchive = onOpenArchive,
         onOpenBlocked = onOpenBlocked,
         onOpenSettings = onOpenSettings,
@@ -309,8 +311,10 @@ private fun ConversationsScaffold(
     onNewMessageClick: () -> Unit,
     onSetDefault: () -> Unit,
     onDeleteRequest: (ConversationSummary) -> Unit,
+    onSwipeDeleteRequest: (ConversationSummary) -> Unit,
     onArchiveRequest: (ConversationSummary) -> Unit,
     onBlockRequest: (ConversationSummary) -> Unit,
+    onMarkReadRequest: (ConversationSummary) -> Unit,
     onOpenArchive: () -> Unit,
     onOpenBlocked: () -> Unit,
     onOpenSettings: () -> Unit,
@@ -407,8 +411,10 @@ private fun ConversationsScaffold(
                                     )
                                 },
                                 onDeleteRequest = onDeleteRequest,
+                                onSwipeDeleteRequest = onSwipeDeleteRequest,
                                 onToggleArchive = onArchiveRequest,
                                 onBlockRequest = onBlockRequest,
+                                onMarkReadRequest = onMarkReadRequest,
                                 bottomPadding = innerPadding.calculateBottomPadding() + spacing.fabClearance,
                             )
                         }

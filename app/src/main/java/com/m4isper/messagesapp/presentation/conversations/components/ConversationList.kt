@@ -14,7 +14,7 @@ import com.m4isper.messagesapp.ui.theme.LocalSpacing
 
 /**
  * Список диалогов карточками. Общий для основного списка и архива:
- * набор действий в меню строки задаётся переданными колбэками.
+ * набор действий в меню строки и свайпе задаётся переданными колбэками.
  */
 @Composable
 fun ConversationList(
@@ -25,6 +25,8 @@ fun ConversationList(
     isArchived: Boolean = false,
     onToggleArchive: ((ConversationSummary) -> Unit)? = null,
     onBlockRequest: ((ConversationSummary) -> Unit)? = null,
+    onSwipeDeleteRequest: (ConversationSummary) -> Unit = onDeleteRequest,
+    onMarkReadRequest: ((ConversationSummary) -> Unit)? = null,
     bottomPadding: Dp = 0.dp,
     testTag: String = "conversation_list",
 ) {
@@ -41,6 +43,8 @@ fun ConversationList(
                 conversation = conversation,
                 onClick = { onOpenChat(conversation) },
                 onDelete = { onDeleteRequest(conversation) },
+                onDeleteSwipe = { onSwipeDeleteRequest(conversation) },
+                onMarkRead = onMarkReadRequest?.let { action -> { action(conversation) } },
                 isArchived = isArchived,
                 onToggleArchive = onToggleArchive?.let { action -> { action(conversation) } },
                 onBlock = onBlockRequest?.let { action -> { action(conversation) } },

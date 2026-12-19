@@ -18,6 +18,7 @@ import androidx.compose.material.icons.filled.Language
 import androidx.compose.material.icons.filled.Notifications
 import androidx.compose.material.icons.filled.Palette
 import androidx.compose.material.icons.filled.SimCard
+import androidx.compose.material.icons.filled.SwapHoriz
 import androidx.compose.material.icons.filled.Tune
 import androidx.compose.material.icons.filled.Widgets
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -31,8 +32,10 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.unit.LayoutDirection
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.m4isper.messagesapp.BuildConfig
 import com.m4isper.messagesapp.R
@@ -51,6 +54,9 @@ import com.m4isper.messagesapp.presentation.settings.components.SettingsSwitch
 import com.m4isper.messagesapp.presentation.widget.MessagesWidgetProvider
 import com.m4isper.messagesapp.ui.adaptive.ReadingColumn
 import com.m4isper.messagesapp.ui.components.ScreenTopBar
+import com.m4isper.messagesapp.ui.components.SwipeActions
+import com.m4isper.messagesapp.ui.components.labelRes
+import com.m4isper.messagesapp.ui.components.sides
 import com.m4isper.messagesapp.ui.theme.LocalSpacing
 import dev.zacsweers.metrox.viewmodel.metroViewModel
 
@@ -71,12 +77,18 @@ fun SettingsScreen(
     showBackButton: Boolean,
     modifier: Modifier = Modifier,
     onLanguageClicked: () -> Unit = {},
+    onSwipeActionsClicked: () -> Unit = {},
     viewModel: SettingsViewModel = metroViewModel(),
 ) {
     val context = LocalContext.current
     val spacing = LocalSpacing.current
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
     val settings = uiState.settings
+    val rtl = LocalLayoutDirection.current == LayoutDirection.Rtl
+    val swipeSides =
+        remember(settings.swipeStartAction, settings.swipeEndAction, rtl) {
+            SwipeActions(start = settings.swipeStartAction, end = settings.swipeEndAction).sides(rtl)
+        }
     var openSheet by remember { mutableStateOf<SettingsSheet?>(null) }
     Scaffold(
         modifier = modifier.fillMaxSize(),
@@ -127,6 +139,18 @@ fun SettingsScreen(
                             },
                         onClick = onLanguageClicked,
                         testTag = "settings_language",
+                    )
+                    SettingsChoiceRow(
+                        icon = Icons.Filled.SwapHoriz,
+                        title = stringResource(R.string.settings_swipe_actions),
+                        value =
+                            stringResource(
+                                R.string.settings_swipe_summary,
+                                stringResource(swipeSides.right.labelRes()),
+                                stringResource(swipeSides.left.labelRes()),
+                            ),
+                        onClick = onSwipeActionsClicked,
+                        testTag = "settings_swipe_actions",
                     )
                 }
                 SettingsSection(title = stringResource(R.string.settings_section_notifications)) {

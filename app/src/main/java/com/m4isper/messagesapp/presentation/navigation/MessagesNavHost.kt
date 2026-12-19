@@ -35,6 +35,7 @@ import com.m4isper.messagesapp.presentation.intent.StartAction
 import com.m4isper.messagesapp.presentation.intent.StartRequest
 import com.m4isper.messagesapp.presentation.settings.LanguageScreen
 import com.m4isper.messagesapp.presentation.settings.SettingsScreen
+import com.m4isper.messagesapp.presentation.settings.SwipeActionsScreen
 import com.m4isper.messagesapp.ui.components.EmptyState
 import kotlinx.serialization.Serializable
 
@@ -52,6 +53,9 @@ data object SettingsKey : NavKey
 
 @Serializable
 data object LanguageKey : NavKey
+
+@Serializable
+data object SwipeActionsKey : NavKey
 
 /** Диалог: существующая ветка ([threadId]) или новый номер ([address]). */
 @Serializable
@@ -225,6 +229,15 @@ fun MessagesNavHost(
                             onBack = dropUnlessResumed { backStack.removeLastOrNull() },
                             showBackButton = !isMediumOrWider,
                             onLanguageClicked = { backStack.add(LanguageKey) },
+                            onSwipeActionsClicked = { backStack.add(SwipeActionsKey) },
+                        )
+                    }
+                    entry<SwipeActionsKey>(
+                        metadata = ListDetailSceneStrategy.detailPane(sceneKey = SCENE_CONVERSATIONS),
+                    ) {
+                        SwipeActionsScreen(
+                            onBack = dropUnlessResumed { backStack.removeLastOrNull() },
+                            showBackButton = !isMediumOrWider,
                         )
                     }
                     entry<LanguageKey>(

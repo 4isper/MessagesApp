@@ -1,6 +1,7 @@
 package com.m4isper.messagesapp.data.settings
 
 import com.m4isper.messagesapp.domain.model.AppSettings
+import com.m4isper.messagesapp.domain.model.SwipeAction
 import com.m4isper.messagesapp.domain.model.ThemeMode
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.runBlocking
@@ -78,5 +79,31 @@ class SharedPrefsSettingsStoreTest {
                 .putString("theme_mode", "SEPIA")
                 .commit()
             assertEquals(ThemeMode.SYSTEM, SharedPrefsSettingsStore(context).observeSettings().first().themeMode)
+        }
+
+    @Test
+    fun `swipe actions survive a new store instance`() =
+        runBlocking {
+            SharedPrefsSettingsStore(context).apply {
+                setSwipeStartAction(SwipeAction.NONE)
+                setSwipeEndAction(SwipeAction.MARK_READ)
+            }
+            val restored = SharedPrefsSettingsStore(context).observeSettings().first()
+            assertEquals(SwipeAction.NONE, restored.swipeStartAction)
+            assertEquals(SwipeAction.MARK_READ, restored.swipeEndAction)
+        }
+
+    @Test
+    fun `unknown stored swipe action falls back to the default`() =
+        runBlocking {
+            context
+                .getSharedPreferences("settings", 0)
+                .edit()
+                .putString("swipe_start_action", "CALL")
+                .putString("swipe_end_action", "SMS")
+                .commit()
+            val restored = SharedPrefsSettingsStore(context).observeSettings().first()
+            assertEquals(SwipeAction.DEFAULT_START, restored.swipeStartAction)
+            assertEquals(SwipeAction.DEFAULT_END, restored.swipeEndAction)
         }
 }

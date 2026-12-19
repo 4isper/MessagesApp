@@ -1,6 +1,7 @@
 package com.m4isper.messagesapp.domain
 
 import com.m4isper.messagesapp.domain.model.AppSettings
+import com.m4isper.messagesapp.domain.model.SwipeAction
 import com.m4isper.messagesapp.domain.model.ThemeMode
 import org.junit.jupiter.api.Assertions.assertEquals
 import org.junit.jupiter.api.Assertions.assertFalse
@@ -29,5 +30,7 @@ class AppSettingsTest {
         assertTrue(settings.notificationsEnabled)
         assertNull(settings.defaultSimId)
         assertEquals("", settings.appLanguage)
+        assertEquals(SwipeAction.ARCHIVE, settings.swipeStartAction)
+        assertEquals(SwipeAction.DELETE, settings.swipeEndAction)
     }
 }

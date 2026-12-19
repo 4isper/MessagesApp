@@ -4,12 +4,15 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.m4isper.messagesapp.domain.model.AppSettings
 import com.m4isper.messagesapp.domain.model.SimInfo
+import com.m4isper.messagesapp.domain.model.SwipeAction
 import com.m4isper.messagesapp.domain.model.ThemeMode
 import com.m4isper.messagesapp.domain.usecase.LoadSimsUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveSettingsUseCase
 import com.m4isper.messagesapp.domain.usecase.SetDefaultSimIdUseCase
 import com.m4isper.messagesapp.domain.usecase.SetDynamicColorUseCase
 import com.m4isper.messagesapp.domain.usecase.SetNotificationsEnabledUseCase
+import com.m4isper.messagesapp.domain.usecase.SetSwipeEndActionUseCase
+import com.m4isper.messagesapp.domain.usecase.SetSwipeStartActionUseCase
 import com.m4isper.messagesapp.domain.usecase.SetThemeModeUseCase
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.ContributesIntoMap
@@ -37,6 +40,8 @@ class SettingsViewModel(
     private val setDynamicColorUseCase: SetDynamicColorUseCase,
     private val setNotificationsEnabledUseCase: SetNotificationsEnabledUseCase,
     private val setDefaultSimIdUseCase: SetDefaultSimIdUseCase,
+    private val setSwipeStartActionUseCase: SetSwipeStartActionUseCase,
+    private val setSwipeEndActionUseCase: SetSwipeEndActionUseCase,
 ) : ViewModel() {
     private val sims = MutableStateFlow<List<SimInfo>>(emptyList())
 
@@ -67,6 +72,16 @@ class SettingsViewModel(
 
     fun chooseDefaultSim(subscriptionId: Int?) {
         viewModelScope.launch { setDefaultSimIdUseCase(subscriptionId) }
+    }
+
+    /** Действие свайпа от начала строки: архив, удаление, блокировка, прочтение или «нет действия». */
+    fun onSwipeStartSelected(action: SwipeAction) {
+        viewModelScope.launch { setSwipeStartActionUseCase(action) }
+    }
+
+    /** Действие свайпа от конца строки. */
+    fun onSwipeEndSelected(action: SwipeAction) {
+        viewModelScope.launch { setSwipeEndActionUseCase(action) }
     }
 
     private companion object {

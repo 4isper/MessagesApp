@@ -26,6 +26,8 @@ import com.m4isper.messagesapp.presentation.shortcuts.ConversationShortcuts
 import com.m4isper.messagesapp.presentation.widget.MessagesWidgetProvider
 import com.m4isper.messagesapp.presentation.widget.WidgetConversations
 import com.m4isper.messagesapp.presentation.widget.WidgetPreviews
+import com.m4isper.messagesapp.ui.components.LocalSwipeActions
+import com.m4isper.messagesapp.ui.components.SwipeActions
 import com.m4isper.messagesapp.ui.theme.MessagesAppTheme
 import dev.zacsweers.metrox.viewmodel.LocalMetroViewModelFactory
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -70,23 +72,34 @@ class MainActivity : ComponentActivity() {
                 val settings by graph.observeSettings().collectAsStateWithLifecycle(initialValue = AppSettings())
                 val darkTheme = settings.themeMode.isDark(isSystemInDarkTheme())
                 // Иконки системных панелей следуют выбранной теме, а не только системной.
-                LaunchedEffect(darkTheme) {
-                    enableEdgeToEdge(
-                        statusBarStyle = SystemBarStyle.auto(Color.TRANSPARENT, Color.TRANSPARENT) { darkTheme },
-                        navigationBarStyle = SystemBarStyle.auto(Color.TRANSPARENT, Color.TRANSPARENT) { darkTheme },
-                    )
-                }
+                LaunchedEffect(darkTheme) { applySystemBarStyle(darkTheme) }
                 MessagesAppTheme(
                     darkTheme = darkTheme,
                     dynamicColor = settings.dynamicColor,
                 ) {
-                    MessagesNavHost(
-                        startRequest = startRequest,
-                        onRestartRequired = { recreate() },
-                    )
+                    CompositionLocalProvider(
+                        LocalSwipeActions provides
+                            SwipeActions(
+                                start = settings.swipeStartAction,
+                                end = settings.swipeEndAction,
+                            ),
+                    ) {
+                        MessagesNavHost(
+                            startRequest = startRequest,
+                            onRestartRequired = { recreate() },
+                        )
+                    }
                 }
             }
         }
+    }
+
+    /** Иконки статус-бара и навигации — светлые на тёмной теме и тёмные на светлой. */
+    private fun applySystemBarStyle(darkTheme: Boolean) {
+        enableEdgeToEdge(
+            statusBarStyle = SystemBarStyle.auto(Color.TRANSPARENT, Color.TRANSPARENT) { darkTheme },
+            navigationBarStyle = SystemBarStyle.auto(Color.TRANSPARENT, Color.TRANSPARENT) { darkTheme },
+        )
     }
 
     override fun onNewIntent(intent: Intent) {

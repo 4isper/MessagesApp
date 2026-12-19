@@ -136,6 +136,10 @@ fun ArchiveScreen(
                                 )
                             },
                             onDeleteRequest = { pendingDelete = it },
+                            onSwipeDeleteRequest = { conversation ->
+                                IncomingSmsNotifier.cancel(context, conversation.threadId)
+                                viewModel.deleteConversation(conversation.threadId)
+                            },
                             isArchived = true,
                             onToggleArchive = { conversation -> viewModel.unarchive(conversation.threadId) },
                             bottomPadding = innerPadding.calculateBottomPadding() + spacing.m,

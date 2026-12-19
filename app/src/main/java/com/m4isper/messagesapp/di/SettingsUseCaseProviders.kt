@@ -6,6 +6,8 @@ import com.m4isper.messagesapp.domain.usecase.SetAppLanguageUseCase
 import com.m4isper.messagesapp.domain.usecase.SetDefaultSimIdUseCase
 import com.m4isper.messagesapp.domain.usecase.SetDynamicColorUseCase
 import com.m4isper.messagesapp.domain.usecase.SetNotificationsEnabledUseCase
+import com.m4isper.messagesapp.domain.usecase.SetSwipeEndActionUseCase
+import com.m4isper.messagesapp.domain.usecase.SetSwipeStartActionUseCase
 import com.m4isper.messagesapp.domain.usecase.SetThemeModeUseCase
 import dev.zacsweers.metro.Provides
 
@@ -30,4 +32,12 @@ interface SettingsUseCaseProviders {
 
     @Provides
     fun provideSetAppLanguageUseCase(store: SettingsStore): SetAppLanguageUseCase = SetAppLanguageUseCase(store)
+
+    @Provides
+    fun provideSetSwipeStartActionUseCase(store: SettingsStore): SetSwipeStartActionUseCase =
+        SetSwipeStartActionUseCase(store)
+
+    @Provides
+    fun provideSetSwipeEndActionUseCase(store: SettingsStore): SetSwipeEndActionUseCase =
+        SetSwipeEndActionUseCase(store)
 }

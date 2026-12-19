@@ -2,6 +2,7 @@ package com.m4isper.messagesapp.data.settings
 
 import android.content.Context
 import com.m4isper.messagesapp.domain.model.AppSettings
+import com.m4isper.messagesapp.domain.model.SwipeAction
 import com.m4isper.messagesapp.domain.model.ThemeMode
 import com.m4isper.messagesapp.domain.repository.SettingsStore
 import dev.zacsweers.metro.AppScope
@@ -47,39 +48,51 @@ class SharedPrefsSettingsStore(
         update { it.copy(appLanguage = language) }
     }
 
+    override suspend fun setSwipeStartAction(action: SwipeAction) {
+        update { it.copy(swipeStartAction = action) }
+    }
+
+    override suspend fun setSwipeEndAction(action: SwipeAction) {
+        update { it.copy(swipeEndAction = action) }
+    }
+
     private fun update(transform: (AppSettings) -> AppSettings) {
         val current = state.value
         val next = transform(current)
         if (next == current) return
-        write(next)
-        state.value = next
-    }
-
-    private fun write(settings: AppSettings) {
         val editor =
             prefs
                 .edit()
-                .putString(KEY_THEME_MODE, settings.themeMode.name)
-                .putBoolean(KEY_DYNAMIC_COLOR, settings.dynamicColor)
-                .putBoolean(KEY_NOTIFICATIONS, settings.notificationsEnabled)
-                .putString(KEY_APP_LANGUAGE, settings.appLanguage)
-        val simId = settings.defaultSimId
+                .putString(KEY_THEME_MODE, next.themeMode.name)
+                .putBoolean(KEY_DYNAMIC_COLOR, next.dynamicColor)
+                .putBoolean(KEY_NOTIFICATIONS, next.notificationsEnabled)
+                .putString(KEY_APP_LANGUAGE, next.appLanguage)
+                .putString(KEY_SWIPE_START, next.swipeStartAction.name)
+                .putString(KEY_SWIPE_END, next.swipeEndAction.name)
+        val simId = next.defaultSimId
         if (simId == null) editor.remove(KEY_DEFAULT_SIM) else editor.putInt(KEY_DEFAULT_SIM, simId)
         editor.apply()
+        state.value = next
     }
 
     private fun read(): AppSettings =
         AppSettings(
-            themeMode = readThemeMode(),
+            themeMode = readEnum(KEY_THEME_MODE, ThemeMode.SYSTEM),
             dynamicColor = prefs.getBoolean(KEY_DYNAMIC_COLOR, true),
             notificationsEnabled = prefs.getBoolean(KEY_NOTIFICATIONS, true),
             defaultSimId = prefs.getInt(KEY_DEFAULT_SIM, NO_SIM).takeIf { it >= 0 },
             appLanguage = prefs.getString(KEY_APP_LANGUAGE, "").orEmpty(),
+            swipeStartAction = readEnum(KEY_SWIPE_START, SwipeAction.DEFAULT_START),
+            swipeEndAction = readEnum(KEY_SWIPE_END, SwipeAction.DEFAULT_END),
         )
 
-    private fun readThemeMode(): ThemeMode {
-        val stored = prefs.getString(KEY_THEME_MODE, null)
-        return ThemeMode.entries.firstOrNull { it.name == stored } ?: ThemeMode.SYSTEM
+    /** Неизвестное значение (старая версия, правка вручную) откатывается к умолчанию. */
+    private inline fun <reified E : Enum<E>> readEnum(
+        key: String,
+        default: E,
+    ): E {
+        val stored = prefs.getString(key, null)
+        return enumValues<E>().firstOrNull { it.name == stored } ?: default
     }
 
     private companion object {
@@ -89,6 +102,8 @@ class SharedPrefsSettingsStore(
         const val KEY_NOTIFICATIONS = "notifications_enabled"
         const val KEY_DEFAULT_SIM = "default_sim_id"
         const val KEY_APP_LANGUAGE = "app_language"
+        const val KEY_SWIPE_START = "swipe_start_action"
+        const val KEY_SWIPE_END = "swipe_end_action"
         const val NO_SIM = -1
     }
 }

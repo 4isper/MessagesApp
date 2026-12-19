@@ -27,4 +27,8 @@ data class AppSettings(
     val defaultSimId: Int? = null,
     /** BCP-47 тег выбранного языка или пусто, когда язык берётся из системы. */
     val appLanguage: String = "",
+    /** Действие свайпа от начала строки (в LTR — вправо). */
+    val swipeStartAction: SwipeAction = SwipeAction.DEFAULT_START,
+    /** Действие свайпа от конца строки (в LTR — влево). */
+    val swipeEndAction: SwipeAction = SwipeAction.DEFAULT_END,
 )

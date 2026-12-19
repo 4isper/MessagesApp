@@ -1,12 +1,14 @@
 package com.m4isper.messagesapp.domain.repository
 
 import com.m4isper.messagesapp.domain.model.AppSettings
+import com.m4isper.messagesapp.domain.model.SwipeAction
 import com.m4isper.messagesapp.domain.model.ThemeMode
 import kotlinx.coroutines.flow.Flow
 
 /**
  * Локальные настройки приложения: тема, цвета обоев, уведомления, SIM
- * по умолчанию и язык. Наблюдение отдаёт текущее состояние сразу при подписке.
+ * по умолчанию, язык и действия свайпа. Наблюдение отдаёт текущее состояние
+ * сразу при подписке.
  */
 interface SettingsStore {
     fun observeSettings(): Flow<AppSettings>
@@ -21,4 +23,8 @@ interface SettingsStore {
 
     /** Пустой тег — язык системы. */
     suspend fun setAppLanguage(language: String)
+
+    suspend fun setSwipeStartAction(action: SwipeAction)
+
+    suspend fun setSwipeEndAction(action: SwipeAction)
 }

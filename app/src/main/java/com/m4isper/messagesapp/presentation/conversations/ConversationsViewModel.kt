@@ -7,6 +7,7 @@ import com.m4isper.messagesapp.domain.model.ConversationList
 import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.domain.usecase.BlockConversationUseCase
 import com.m4isper.messagesapp.domain.usecase.DeleteConversationUseCase
+import com.m4isper.messagesapp.domain.usecase.MarkConversationReadUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationArchivedUseCase
 import com.m4isper.messagesapp.domain.usecase.UnblockAddressUseCase
@@ -64,6 +65,7 @@ class ConversationsViewModel(
     private val setConversationArchived: SetConversationArchivedUseCase,
     private val blockConversationUseCase: BlockConversationUseCase,
     private val unblockAddress: UnblockAddressUseCase,
+    private val markConversationReadUseCase: MarkConversationReadUseCase,
 ) : ViewModel() {
     private val query = MutableStateFlow("")
     private val refreshTrigger = MutableStateFlow(0)
@@ -168,6 +170,11 @@ class ConversationsViewModel(
         viewModelScope.launch {
             addresses.forEach { address -> unblockAddress(address) }
         }
+    }
+
+    /** Свайп «Прочитано»: снимает счётчик непрочитанных, уведомление гасит экран. */
+    fun markConversationRead(threadId: Long) {
+        viewModelScope.launch { markConversationReadUseCase(threadId) }
     }
 
     fun onEventHandled() {
