@@ -1,7 +1,6 @@
 package com.m4isper.messagesapp.presentation.chat.components
 
 import androidx.annotation.StringRes
-import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.combinedClickable
 import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.layout.Arrangement
@@ -220,15 +219,6 @@ private fun BubbleSurface(
             color = containerColor,
             contentColor = contentColor,
             shape = shape,
-            border =
-                if (outgoing) {
-                    null
-                } else {
-                    BorderStroke(
-                        INCOMING_BORDER_WIDTH,
-                        MaterialTheme.colorScheme.outlineVariant.copy(alpha = INCOMING_BORDER_ALPHA),
-                    )
-                },
             modifier =
                 Modifier
                     .widthIn(max = MAX_BUBBLE_WIDTH)
@@ -563,8 +553,6 @@ private val STATUS_ICON_SIZE = 14.dp
 private val SENDER_GAP = 2.dp
 private val ERROR_ICON_GAP = 2.dp
 private val ERROR_PILL_VERTICAL = 1.dp
-private val INCOMING_BORDER_WIDTH = 0.5.dp
-private const val INCOMING_BORDER_ALPHA = 0.7f
 private const val META_ALPHA = 0.9f
 private const val RETRY_SEPARATOR = " · "
 private const val BUBBLE_EDGE_WEIGHT = 0.14f
