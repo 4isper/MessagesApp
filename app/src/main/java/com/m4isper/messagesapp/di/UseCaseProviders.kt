@@ -7,6 +7,7 @@ import com.m4isper.messagesapp.domain.repository.ConversationRepository
 import com.m4isper.messagesapp.domain.repository.DraftStore
 import com.m4isper.messagesapp.domain.repository.MessageRepository
 import com.m4isper.messagesapp.domain.repository.MessageSender
+import com.m4isper.messagesapp.domain.repository.SpamStore
 import com.m4isper.messagesapp.domain.usecase.ClearDraftUseCase
 import com.m4isper.messagesapp.domain.usecase.DeleteConversationUseCase
 import com.m4isper.messagesapp.domain.usecase.DeleteMessageUseCase
@@ -29,12 +30,14 @@ interface UseCaseProviders {
         archiveStore: ArchiveStore,
         blockStore: BlockStore,
         flagsStore: ConversationFlagsStore,
+        spamStore: SpamStore,
     ): ObserveConversationListUseCase =
         ObserveConversationListUseCase(
             conversations = conversations,
             archiveStore = archiveStore,
             blockStore = blockStore,
             flagsStore = flagsStore,
+            spamStore = spamStore,
         )
 
     @Provides

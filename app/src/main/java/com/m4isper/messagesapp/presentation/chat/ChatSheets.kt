@@ -11,6 +11,10 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
@@ -54,13 +58,14 @@ fun TemplatesSheet(
     }
 }
 
-/** Лист выбора времени отложенной отправки. */
+/** Лист выбора времени отложенной отправки: быстрые варианты и произвольные дата/время. */
 @Composable
 fun ScheduleSheet(
-    onPick: (Long) -> Unit,
+    onPickAt: (Long) -> Unit,
     onDismiss: () -> Unit,
 ) {
     val spacing = LocalSpacing.current
+    var pickingDateTime by remember { mutableStateOf(false) }
     val options =
         listOf(
             stringResource(R.string.schedule_in_1h) to HOUR_MS,
@@ -77,18 +82,44 @@ fun ScheduleSheet(
         )
         Column(modifier = Modifier.padding(top = spacing.s)) {
             options.forEach { (label, delay) ->
-                Row(
-                    modifier =
-                        Modifier
-                            .fillMaxWidth()
-                            .clickable { onPick(delay) }
-                            .padding(vertical = spacing.m)
-                            .testTag("schedule_option"),
-                ) {
-                    Text(text = label, style = MaterialTheme.typography.bodyLarge)
-                }
+                ScheduleOption(
+                    label = label,
+                    testTag = "schedule_option",
+                ) { onPickAt(System.currentTimeMillis() + delay) }
             }
+            ScheduleOption(
+                label = stringResource(R.string.schedule_pick_datetime),
+                testTag = "schedule_custom",
+            ) { pickingDateTime = true }
         }
+    }
+    if (pickingDateTime) {
+        DateTimePickerDialog(
+            onPicked = { sendAtMillis ->
+                pickingDateTime = false
+                onPickAt(sendAtMillis)
+            },
+            onDismiss = { pickingDateTime = false },
+        )
+    }
+}
+
+@Composable
+private fun ScheduleOption(
+    label: String,
+    testTag: String,
+    onClick: () -> Unit,
+) {
+    val spacing = LocalSpacing.current
+    Row(
+        modifier =
+            Modifier
+                .fillMaxWidth()
+                .clickable(onClick = onClick)
+                .padding(vertical = spacing.m)
+                .testTag(testTag),
+    ) {
+        Text(text = label, style = MaterialTheme.typography.bodyLarge)
     }
 }
 

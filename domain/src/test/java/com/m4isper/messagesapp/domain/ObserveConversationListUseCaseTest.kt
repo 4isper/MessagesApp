@@ -3,12 +3,15 @@ package com.m4isper.messagesapp.domain
 import com.m4isper.messagesapp.domain.model.BackupMessage
 import com.m4isper.messagesapp.domain.model.ConversationFlags
 import com.m4isper.messagesapp.domain.model.ConversationSummary
+import com.m4isper.messagesapp.domain.model.ImportWriteResult
 import com.m4isper.messagesapp.domain.model.Participant
 import com.m4isper.messagesapp.domain.model.SearchMessageHit
+import com.m4isper.messagesapp.domain.model.SpamRules
 import com.m4isper.messagesapp.domain.repository.ArchiveStore
 import com.m4isper.messagesapp.domain.repository.BlockStore
 import com.m4isper.messagesapp.domain.repository.ConversationFlagsStore
 import com.m4isper.messagesapp.domain.repository.ConversationRepository
+import com.m4isper.messagesapp.domain.repository.SpamStore
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationArchivedUseCase
 import kotlinx.coroutines.flow.Flow
@@ -19,6 +22,28 @@ import org.junit.jupiter.api.Assertions.assertEquals
 import org.junit.jupiter.api.Test
 
 class ObserveConversationListUseCaseTest {
+    private class FakeSpamStore : SpamStore {
+        val rules = MutableStateFlow(SpamRules())
+        val spamAddresses = MutableStateFlow<Set<String>>(emptySet())
+
+        override fun observeSpamRules(): Flow<SpamRules> = rules
+
+        override fun observeSpamAddresses(): Flow<Set<String>> = spamAddresses
+
+        override suspend fun setSpamRules(rules: SpamRules) {
+            this.rules.value = rules
+        }
+
+        override suspend fun setSpam(
+            address: String,
+            spam: Boolean,
+        ) {
+            spamAddresses.value = if (spam) spamAddresses.value + address else spamAddresses.value - address
+        }
+
+        override suspend fun isSpam(address: String): Boolean = address in spamAddresses.value
+    }
+
     private class FakeConversationRepository(
         private val conversations: List<ConversationSummary>,
     ) : ConversationRepository {
@@ -34,6 +59,9 @@ class ObserveConversationListUseCaseTest {
         ): List<SearchMessageHit> = emptyList()
 
         override suspend fun loadMessagesForBackup(): List<BackupMessage> = emptyList()
+
+        override suspend fun importMessages(messages: List<BackupMessage>): ImportWriteResult =
+            ImportWriteResult(imported = messages.size, duplicates = 0, failed = 0)
 
         override suspend fun deleteConversation(threadId: Long): Boolean = true
     }
@@ -131,6 +159,7 @@ class ObserveConversationListUseCaseTest {
                     archiveStore = archiveStore,
                     blockStore = blockStore,
                     flagsStore = FakeFlagsStore(),
+                    spamStore = FakeSpamStore(),
                 )
 
             assertEquals(listOf(anna, unknown), useCase().first().active)
@@ -156,6 +185,7 @@ class ObserveConversationListUseCaseTest {
                     archiveStore = FakeArchiveStore(),
                     blockStore = FakeBlockStore(),
                     flagsStore = flagsStore,
+                    spamStore = FakeSpamStore(),
                 )
 
             flagsStore.setPinned(threadId = 2L, pinned = true)

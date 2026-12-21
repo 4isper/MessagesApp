@@ -18,9 +18,11 @@ import androidx.glance.GlanceId
 import androidx.glance.GlanceTheme
 import androidx.glance.LocalSize
 import androidx.glance.appwidget.GlanceAppWidget
+import androidx.glance.appwidget.GlanceAppWidgetManager
 import androidx.glance.appwidget.PreviewSizeMode
 import androidx.glance.appwidget.SizeMode
 import androidx.glance.appwidget.provideContent
+import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.presentation.common.format.timePatternFor
 import com.m4isper.messagesapp.presentation.settings.withAppLanguage
 import kotlinx.coroutines.CoroutineScope
@@ -37,6 +39,14 @@ import java.time.ZoneId
  */
 class MessagesWidgetProvider : WidgetReceiver() {
     override val glanceAppWidget = MessagesGlanceWidget()
+
+    override fun onDeleted(
+        context: Context,
+        appWidgetIds: IntArray,
+    ) {
+        super.onDeleted(context, appWidgetIds)
+        appWidgetIds.forEach { id -> WidgetConfig.setPinnedThreadId(context, id, threadId = null) }
+    }
 
     override fun onReceive(
         context: Context,
@@ -101,7 +111,7 @@ class MessagesWidgetProvider : WidgetReceiver() {
             // В снимке лежат локализованные подписи: композиция подхватит новый язык сразу,
             // не дожидаясь конца 45-секундной Glance-сессии.
             WidgetConversations.snapshot.value?.let { snapshot ->
-                WidgetConversations.publish(context, snapshot.active)
+                WidgetConversations.publish(context, snapshot.active, snapshot.locked)
             }
             refresh(context)
         }
@@ -140,6 +150,7 @@ class MessagesGlanceWidget : GlanceAppWidget() {
                     locale = locale,
                     zone = ZoneId.systemDefault(),
                     timePattern = timePatternFor(locale, DateFormat.is24HourFormat(context)),
+                    locked = WidgetConversations.isLocked(context),
                 )
             }
         renderStatic(context, state)
@@ -153,7 +164,7 @@ class MessagesGlanceWidget : GlanceAppWidget() {
             renderStatic(context, MessagesWidgetState.NoPermission)
             return
         }
-        provideLiveGlance(context)
+        provideLiveGlance(context, id)
     }
 
     /**
@@ -164,10 +175,15 @@ class MessagesGlanceWidget : GlanceAppWidget() {
      * уведомления ContentObserver для кэшированного процесса. Поэтому свежий список
      * и подписи публикуют приёмники и интерфейс, а композиция лишь следит за снимком.
      */
-    private suspend fun provideLiveGlance(context: Context) {
+    private suspend fun provideLiveGlance(
+        context: Context,
+        id: GlanceId,
+    ) {
         val packageName = context.packageName
         val openApp = openAppIntent(packageName)
         val zone = ZoneId.systemDefault()
+        val appWidgetId = GlanceAppWidgetManager(context).getAppWidgetId(id)
+        val pinnedThreadId = WidgetConfig.pinnedThreadId(context, appWidgetId)
         // Начальные данные — до provideContent, как требует Glance.
         WidgetConversations.refresh(context)
         provideContent {
@@ -180,7 +196,15 @@ class MessagesGlanceWidget : GlanceAppWidget() {
                     val timePattern =
                         timePatternFor(current.locale, DateFormat.is24HourFormat(context))
                     MessagesWidgetContent(
-                        state = widgetStateOf(current.active, current.strings, current.locale, zone, timePattern),
+                        state =
+                            widgetStateOf(
+                                active = visibleConversations(current, pinnedThreadId),
+                                strings = current.strings,
+                                locale = current.locale,
+                                zone = zone,
+                                timePattern = timePattern,
+                                locked = current.locked,
+                            ),
                         strings = current.strings,
                         packageName = packageName,
                         openApp = openApp,
@@ -190,6 +214,17 @@ class MessagesGlanceWidget : GlanceAppWidget() {
             }
         }
     }
+
+    /** Закреплённый диалог показывается один; при замке или без закрепления — обычный список. */
+    private fun visibleConversations(
+        snapshot: WidgetSnapshot,
+        pinnedThreadId: Long?,
+    ): List<ConversationSummary> =
+        if (!snapshot.locked && pinnedThreadId != null) {
+            snapshot.active.filter { conversation -> conversation.threadId == pinnedThreadId }
+        } else {
+            snapshot.active
+        }
 
     /** Отрисовка без наблюдения: превью в списке виджетов и состояния без данных. */
     private suspend fun renderStatic(
@@ -227,4 +262,7 @@ internal sealed interface MessagesWidgetState {
     data object Empty : MessagesWidgetState
 
     data object NoPermission : MessagesWidgetState
+
+    /** Включён замок приложения: вместо диалогов виджет просит открыть приложение. */
+    data object Locked : MessagesWidgetState
 }

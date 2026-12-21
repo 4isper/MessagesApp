@@ -6,6 +6,7 @@ import com.m4isper.messagesapp.domain.conversations.draftKey
 import com.m4isper.messagesapp.domain.conversations.mergeDraftPrefill
 import com.m4isper.messagesapp.domain.conversations.simKey
 import com.m4isper.messagesapp.domain.model.AppSettings
+import com.m4isper.messagesapp.domain.model.ChatTextSize
 import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.domain.model.Message
 import com.m4isper.messagesapp.domain.model.MessageStatus
@@ -103,6 +104,8 @@ data class ChatUiState(
     val templates: List<String> = emptyList(),
     /** Отложенные SMS (экран показывает относящиеся к открытому диалогу). */
     val scheduled: List<ScheduledMessage> = emptyList(),
+    /** Размер текста сообщений из настроек. */
+    val chatTextSize: ChatTextSize = ChatTextSize.NORMAL,
 )
 
 @OptIn(ExperimentalCoroutinesApi::class)
@@ -209,6 +212,7 @@ class ChatViewModel(
                     selectedSimId = resolveEffectiveSim(chosen, prefs.defaultSimId, availableSims),
                     chosenSimId = resolveSimChoice(chosen, availableSims),
                     defaultSimId = resolveSimChoice(prefs.defaultSimId, availableSims),
+                    chatTextSize = prefs.chatTextSize,
                 )
             },
             combine(forwardTargets, templates, scheduled) { targets, templateList, scheduledList ->
@@ -426,19 +430,24 @@ class ChatViewModel(
         event.value = null
     }
 
-    /** Откладывает текущий черновик: запись в хранилище + будильник на sendAtMillis. */
+    /** Откладывает текущий черновик на [delayMillis] от текущего момента. */
     fun scheduleDraft(delayMillis: Long) {
+        scheduleDraftAt(System.currentTimeMillis() + delayMillis)
+    }
+
+    /** Откладывает текущий черновик на конкретное время: запись в хранилище + будильник. */
+    fun scheduleDraftAt(sendAtMillis: Long) {
         val current = target.value
         val address = current?.address
         val text = draft.value.trim()
         if (current == null || address == null) return
-        if (text.isEmpty() || delayMillis <= 0) return
+        if (text.isEmpty() || sendAtMillis <= System.currentTimeMillis()) return
         val message =
             ScheduledMessage(
                 id = UUID.randomUUID().toString(),
                 address = address,
                 body = text,
-                sendAtMillis = System.currentTimeMillis() + delayMillis,
+                sendAtMillis = sendAtMillis,
                 subscriptionId = resolveEffectiveSim(chosenSimId.value, settings.value.defaultSimId, sims.value),
                 threadId = current.threadId,
             )

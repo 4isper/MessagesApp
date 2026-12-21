@@ -4,6 +4,7 @@ import android.Manifest
 import android.database.Cursor
 import com.m4isper.messagesapp.data.contacts.ContactsLookupDataSource
 import com.m4isper.messagesapp.data.sms.SmsColumns
+import com.m4isper.messagesapp.data.sms.SmsImportDataSource
 import com.m4isper.messagesapp.data.sms.SmsReaderDataSource
 import com.m4isper.messagesapp.data.sms.SmsSearchDataSource
 import com.m4isper.messagesapp.data.sms.SmsWriterDataSource
@@ -33,6 +34,7 @@ class ConversationRepositoryImplTest {
             reader = SmsReaderDataSource(application),
             search = SmsSearchDataSource(application),
             writer = SmsWriterDataSource(application),
+            importer = SmsImportDataSource(application),
             contacts = ContactsLookupDataSource(application),
         )
 

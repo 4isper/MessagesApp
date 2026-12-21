@@ -83,12 +83,13 @@ import kotlinx.coroutines.flow.filterNotNull
 fun ConversationsScreen(
     onOpenChat: (threadId: Long, address: String, title: String, contactId: Long?, isGroup: Boolean) -> Unit,
     onOpenSearchHit: (SearchMessageHit, ConversationSummary?) -> Unit = { _, _ -> },
-    onNewChat: (addresses: List<String>) -> Unit,
+    onNewChat: (addresses: List<String>, prefill: String?) -> Unit,
     onOpenArchive: () -> Unit,
     onOpenBlocked: () -> Unit,
     onOpenSettings: () -> Unit,
     modifier: Modifier = Modifier,
     newMessageRequest: Long? = null,
+    newMessagePrefill: String? = null,
     onNewMessageRequestHandled: () -> Unit = {},
     viewModel: ConversationsViewModel = metroViewModel(),
 ) {
@@ -98,13 +99,15 @@ fun ConversationsScreen(
     var hasPermissions by remember { mutableStateOf(hasCoreSmsPermissions(context)) }
     var isDefaultSms by remember { mutableStateOf(isDefaultSmsApp(context)) }
     var showNewMessageDialog by remember { mutableStateOf(false) }
+    var pendingNewMessagePrefill by remember { mutableStateOf<String?>(null) }
     var pendingDelete by remember { mutableStateOf<ConversationSummary?>(null) }
     var pendingBlock by remember { mutableStateOf<ConversationSummary?>(null) }
     var searchMode by rememberSaveable { mutableStateOf(false) }
 
-    // Ярлык «Новое сообщение»: открываем лист и сразу считаем запрос обработанным.
+    // Ярлык «Новое сообщение» или «Поделиться текстом»: открываем лист и сразу считаем запрос обработанным.
     LaunchedEffect(newMessageRequest) {
         if (newMessageRequest != null) {
+            pendingNewMessagePrefill = newMessagePrefill
             showNewMessageDialog = true
             onNewMessageRequestHandled()
         }
@@ -180,7 +183,10 @@ fun ConversationsScreen(
         onOpenChat = onOpenChat,
         onOpenSearchHit = onOpenSearchHit,
         searchHits = uiState.searchHits,
-        onNewMessageClick = { showNewMessageDialog = true },
+        onNewMessageClick = {
+            pendingNewMessagePrefill = null
+            showNewMessageDialog = true
+        },
         onSetDefault = { defaultSmsRoleIntent(context)?.let(roleLauncher::launch) },
         onDeleteRequest = { pendingDelete = it },
         onSwipeDeleteRequest = { conversation -> viewModel.deleteConversation(conversation.threadId) },
@@ -210,10 +216,16 @@ fun ConversationsScreen(
 
     if (showNewMessageDialog) {
         NewMessageDialog(
-            onDismiss = { showNewMessageDialog = false },
-            onStart = { addresses ->
+            prefill = pendingNewMessagePrefill,
+            onDismiss = {
                 showNewMessageDialog = false
-                onNewChat(addresses)
+                pendingNewMessagePrefill = null
+            },
+            onStart = { addresses ->
+                val prefill = pendingNewMessagePrefill
+                showNewMessageDialog = false
+                pendingNewMessagePrefill = null
+                onNewChat(addresses, prefill)
             },
         )
     }

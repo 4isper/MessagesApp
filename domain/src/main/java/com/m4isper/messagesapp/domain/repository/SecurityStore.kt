@@ -15,4 +15,10 @@ interface SecurityStore {
 
     /** Биометрия только снимает блокировку UI: PIN-хэш остаётся корнем доверия. */
     suspend fun setBiometrics(enabled: Boolean)
+
+    /** Таймаут автоблокировки в секундах; 0 — запирать сразу при уходе в фон. */
+    suspend fun setLockTimeout(seconds: Int)
+
+    /** Скрывать текст в уведомлениях о новых сообщениях. */
+    suspend fun setHideNotificationPreviews(enabled: Boolean)
 }

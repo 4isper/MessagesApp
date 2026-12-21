@@ -1,6 +1,7 @@
 package com.m4isper.messagesapp.domain.usecase
 
 import com.m4isper.messagesapp.domain.model.BackupMessage
+import com.m4isper.messagesapp.domain.model.MmsAttachment
 import com.m4isper.messagesapp.domain.repository.ConversationRepository
 
 /** Собирает локальный JSON-бэкап SMS; файл пользователь сохраняет сам через SAF. */
@@ -26,11 +27,24 @@ fun buildBackupJson(
                 append("\"outgoing\":").append(message.outgoing).append(",")
                 append("\"read\":").append(message.read).append(",")
                 append("\"mms\":").append(message.isMms)
+                if (message.attachments.isNotEmpty()) {
+                    append(",\"attachments\":[")
+                    append(
+                        message.attachments.joinToString(separator = ",") { attachment -> attachmentJson(attachment) },
+                    )
+                    append("]")
+                }
                 append("}")
             }
         }
     return "{\"version\":1,\"exportedAtMillis\":$exportedAtMillis,\"messages\":[$items]}"
 }
+
+private fun attachmentJson(attachment: MmsAttachment): String =
+    buildString {
+        append("{\"contentType\":\"").append(attachment.contentType.jsonEscaped()).append("\",")
+        append("\"name\":\"").append(attachment.fileName.jsonEscaped()).append("\"}")
+    }
 
 private fun String.jsonEscaped(): String =
     buildString {

@@ -6,6 +6,7 @@ import com.m4isper.messagesapp.data.testing.registerFakeProvider
 import com.m4isper.messagesapp.domain.model.Message
 import com.m4isper.messagesapp.domain.model.MessageDirection
 import com.m4isper.messagesapp.domain.model.MessageStatus
+import com.m4isper.messagesapp.domain.model.MmsAttachment
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull
@@ -263,6 +264,73 @@ class SmsReaderDataSourceTest {
         assertEquals(5_000L, sentMms.timestampMillis)
         assertEquals(MessageStatus.SENT, sentMms.status)
         assertNull(sentMms.subscriptionId)
+    }
+
+    @Test
+    fun `mms text parts join the body and media parts become attachments`() {
+        provider.onQuery = { call ->
+            when (call.uri.toString()) {
+                "content://sms" -> null
+                "content://mms" ->
+                    cursorOf(
+                        mmsRow(id = 5, box = SmsColumns.MMS_BOX_INBOX, dateSeconds = 10, subject = "Тема", read = 0),
+                    )
+                "content://mms/part" ->
+                    cursorOf(
+                        mapOf(
+                            "_id" to 51L,
+                            "mid" to 5L,
+                            "ct" to "text/plain",
+                            "text" to "Привет из MMS",
+                            "name" to null,
+                        ),
+                        mapOf("_id" to 52L, "mid" to 5L, "ct" to "image/jpeg", "text" to null, "name" to "photo.jpg"),
+                        mapOf(
+                            "_id" to 53L,
+                            "mid" to 5L,
+                            "ct" to "application/smil",
+                            "text" to "<smil/>",
+                            "name" to null,
+                        ),
+                        mapOf("_id" to 54L, "mid" to 5L, "ct" to "audio/amr", "text" to null, "name" to null),
+                    )
+                else -> null
+            }
+        }
+
+        val mms = reader.loadMessages(7L).single()
+
+        assertEquals("Тема\nПривет из MMS", mms.body)
+        assertEquals(
+            listOf(
+                MmsAttachment(partId = 52L, contentType = "image/jpeg", fileName = "photo.jpg"),
+                MmsAttachment(partId = 54L, contentType = "audio/amr"),
+            ),
+            mms.attachments,
+        )
+        val partsQuery = provider.queries.first { it.uri.toString() == "content://mms/part" }
+        assertEquals("mid = ?", partsQuery.selection)
+        assertEquals(listOf("5"), partsQuery.selectionArgs)
+    }
+
+    @Test
+    fun `mms parts query failure keeps subject as body`() {
+        provider.onQuery = { call ->
+            when (call.uri.toString()) {
+                "content://sms" -> null
+                "content://mms" ->
+                    cursorOf(
+                        mmsRow(id = 9, box = SmsColumns.MMS_BOX_INBOX, dateSeconds = 3, subject = "Тема", read = 0),
+                    )
+                "content://mms/part" -> throw SecurityException("denied")
+                else -> null
+            }
+        }
+
+        val mms = reader.loadMessages(7L).single()
+
+        assertEquals("Тема", mms.body)
+        assertTrue(mms.attachments.isEmpty())
     }
 
     @Test

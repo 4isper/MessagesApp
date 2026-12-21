@@ -2,6 +2,7 @@ package com.m4isper.messagesapp.di
 
 import com.m4isper.messagesapp.domain.repository.ArchiveStore
 import com.m4isper.messagesapp.domain.repository.BlockStore
+import com.m4isper.messagesapp.domain.usecase.BlockAddressUseCase
 import com.m4isper.messagesapp.domain.usecase.BlockConversationUseCase
 import com.m4isper.messagesapp.domain.usecase.IsAddressBlockedUseCase
 import com.m4isper.messagesapp.domain.usecase.IsMessageBlockedUseCase
@@ -21,6 +22,9 @@ interface ModerationUseCaseProviders {
 
     @Provides
     fun provideBlockConversationUseCase(store: BlockStore): BlockConversationUseCase = BlockConversationUseCase(store)
+
+    @Provides
+    fun provideBlockAddressUseCase(store: BlockStore): BlockAddressUseCase = BlockAddressUseCase(store)
 
     @Provides
     fun provideUnblockAddressUseCase(store: BlockStore): UnblockAddressUseCase = UnblockAddressUseCase(store)

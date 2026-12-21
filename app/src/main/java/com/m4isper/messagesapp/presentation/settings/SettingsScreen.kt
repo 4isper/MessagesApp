@@ -19,16 +19,22 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Block
 import androidx.compose.material.icons.filled.ColorLens
 import androidx.compose.material.icons.filled.FileDownload
+import androidx.compose.material.icons.filled.FileUpload
 import androidx.compose.material.icons.filled.Fingerprint
+import androidx.compose.material.icons.filled.FormatSize
 import androidx.compose.material.icons.filled.Key
 import androidx.compose.material.icons.filled.Language
 import androidx.compose.material.icons.filled.Lock
 import androidx.compose.material.icons.filled.Notifications
+import androidx.compose.material.icons.filled.NotificationsOff
 import androidx.compose.material.icons.filled.Palette
 import androidx.compose.material.icons.filled.Quickreply
+import androidx.compose.material.icons.filled.Report
 import androidx.compose.material.icons.filled.Schedule
+import androidx.compose.material.icons.filled.ScheduleSend
 import androidx.compose.material.icons.filled.SimCard
 import androidx.compose.material.icons.filled.SwapHoriz
+import androidx.compose.material.icons.filled.Timer
 import androidx.compose.material.icons.filled.Tune
 import androidx.compose.material.icons.filled.VisibilityOff
 import androidx.compose.material.icons.filled.Widgets
@@ -37,6 +43,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -51,7 +58,12 @@ import androidx.compose.ui.unit.LayoutDirection
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.m4isper.messagesapp.BuildConfig
 import com.m4isper.messagesapp.R
+import com.m4isper.messagesapp.domain.backup.encryptBackup
+import com.m4isper.messagesapp.domain.backup.isEncryptedBackup
+import com.m4isper.messagesapp.domain.model.AppSecurity
 import com.m4isper.messagesapp.domain.model.AppSettings
+import com.m4isper.messagesapp.domain.model.ChatTextSize
+import com.m4isper.messagesapp.domain.model.LockTimeout
 import com.m4isper.messagesapp.domain.model.SimInfo
 import com.m4isper.messagesapp.domain.model.ThemeMode
 import com.m4isper.messagesapp.domain.model.UnreadReminder
@@ -69,6 +81,7 @@ import com.m4isper.messagesapp.presentation.settings.components.SettingsSection
 import com.m4isper.messagesapp.presentation.settings.components.SettingsSwitch
 import com.m4isper.messagesapp.presentation.widget.MessagesWidgetProvider
 import com.m4isper.messagesapp.ui.adaptive.ReadingColumn
+import com.m4isper.messagesapp.ui.components.ConfirmDialog
 import com.m4isper.messagesapp.ui.components.ScreenTopBar
 import com.m4isper.messagesapp.ui.components.SwipeActions
 import com.m4isper.messagesapp.ui.components.labelRes
@@ -84,6 +97,8 @@ private enum class SettingsSheet {
     THEME,
     DEFAULT_SIM,
     REMINDER,
+    LOCK_TIMEOUT,
+    CHAT_TEXT_SIZE,
 }
 
 /**
@@ -101,6 +116,8 @@ fun SettingsScreen(
     onSwipeActionsClicked: () -> Unit = {},
     onTemplatesClicked: () -> Unit = {},
     onBlockedWordsClicked: () -> Unit = {},
+    onScheduledClicked: () -> Unit = {},
+    onSpamClicked: () -> Unit = {},
     viewModel: SettingsViewModel = metroViewModel(),
 ) {
     val context = LocalContext.current
@@ -108,16 +125,24 @@ fun SettingsScreen(
     val scope = rememberCoroutineScope()
     var showAppLockDialog by remember { mutableStateOf(false) }
     var showChangePinDialog by remember { mutableStateOf(false) }
+    var pendingImport by remember { mutableStateOf<String?>(null) }
+    var pendingEncryptedImport by remember { mutableStateOf<String?>(null) }
+    var importPasswordWrong by remember { mutableStateOf(false) }
+    var showExportPasswordDialog by remember { mutableStateOf(false) }
+    var pendingExportPassword by remember { mutableStateOf("") }
     val exportLauncher =
         rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("application/json")) { uri ->
             if (uri != null) {
                 scope.launch {
+                    val password = pendingExportPassword
+                    pendingExportPassword = ""
                     val written =
                         runCatching {
                             val json = viewModel.backupJson()
                             withContext(Dispatchers.IO) {
+                                val payload = if (password.isNotEmpty()) encryptBackup(json, password) else json
                                 context.contentResolver.openOutputStream(uri)?.use { stream ->
-                                    stream.write(json.toByteArray(Charsets.UTF_8))
+                                    stream.write(payload.toByteArray(Charsets.UTF_8))
                                     true
                                 } ?: false
                             }
@@ -131,8 +156,46 @@ fun SettingsScreen(
                 }
             }
         }
+    val importLauncher =
+        rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
+            if (uri != null) {
+                scope.launch {
+                    val text =
+                        withContext(Dispatchers.IO) {
+                            runCatching {
+                                context.contentResolver
+                                    .openInputStream(uri)
+                                    ?.bufferedReader(Charsets.UTF_8)
+                                    ?.use { it.readText() }
+                            }.getOrNull()
+                        }
+                    if (text == null) {
+                        Toast.makeText(context, R.string.import_read_failed, Toast.LENGTH_SHORT).show()
+                    } else if (isEncryptedBackup(text)) {
+                        importPasswordWrong = false
+                        pendingEncryptedImport = text
+                    } else {
+                        pendingImport = text
+                    }
+                }
+            }
+        }
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
+    val importResult by viewModel.importResult.collectAsStateWithLifecycle()
     val settings = uiState.settings
+    // Зашифрованный файл: неверный пароль оставляет диалог открытым с подсказкой,
+    // успешный импорт закрывает его и показывает итог.
+    LaunchedEffect(importResult) {
+        val result = importResult ?: return@LaunchedEffect
+        if (pendingEncryptedImport != null) {
+            if (result.wrongPassword) {
+                importPasswordWrong = true
+                viewModel.clearImportResult()
+            } else if (!result.passwordRequired) {
+                pendingEncryptedImport = null
+            }
+        }
+    }
     val rtl = LocalLayoutDirection.current == LayoutDirection.Rtl
     val swipeSides =
         remember(settings.swipeStartAction, settings.swipeEndAction, rtl) {
@@ -190,6 +253,13 @@ fun SettingsScreen(
                         testTag = "settings_language",
                     )
                     SettingsChoiceRow(
+                        icon = Icons.Filled.FormatSize,
+                        title = stringResource(R.string.settings_chat_text_size_title),
+                        value = stringResource(settings.chatTextSize.labelRes()),
+                        onClick = { openSheet = SettingsSheet.CHAT_TEXT_SIZE },
+                        testTag = "settings_chat_text_size",
+                    )
+                    SettingsChoiceRow(
                         icon = Icons.Filled.SwapHoriz,
                         title = stringResource(R.string.settings_swipe_actions),
                         value =
@@ -230,6 +300,13 @@ fun SettingsScreen(
                         testTag = "settings_reminder",
                     )
                     SettingsActionRow(
+                        icon = Icons.Filled.ScheduleSend,
+                        title = stringResource(R.string.settings_scheduled_title),
+                        subtitle = stringResource(R.string.settings_scheduled_summary),
+                        onClick = onScheduledClicked,
+                        testTag = "settings_scheduled",
+                    )
+                    SettingsActionRow(
                         icon = Icons.Filled.Tune,
                         title = stringResource(R.string.settings_notification_channel),
                         subtitle = stringResource(R.string.settings_notification_channel_summary),
@@ -242,6 +319,13 @@ fun SettingsScreen(
                         subtitle = stringResource(R.string.settings_blocked_words_summary),
                         onClick = onBlockedWordsClicked,
                         testTag = "settings_blocked_words",
+                    )
+                    SettingsActionRow(
+                        icon = Icons.Filled.Report,
+                        title = stringResource(R.string.settings_spam_title),
+                        subtitle = stringResource(R.string.settings_spam_summary),
+                        onClick = onSpamClicked,
+                        testTag = "settings_spam",
                     )
                 }
                 if (uiState.sims.size > 1) {
@@ -270,6 +354,13 @@ fun SettingsScreen(
                             onClick = { showChangePinDialog = true },
                             testTag = "settings_change_pin",
                         )
+                        SettingsChoiceRow(
+                            icon = Icons.Filled.Timer,
+                            title = stringResource(R.string.settings_lock_timeout_title),
+                            value = lockTimeoutLabel(uiState.security.lockTimeoutSeconds),
+                            onClick = { openSheet = SettingsSheet.LOCK_TIMEOUT },
+                            testTag = "settings_lock_timeout",
+                        )
                         if (biometricsAvailable(context)) {
                             SettingsSwitch(
                                 icon = Icons.Filled.Fingerprint,
@@ -289,6 +380,14 @@ fun SettingsScreen(
                         onCheckedChange = viewModel::setSecureWindow,
                         testTag = "secure_window_switch",
                     )
+                    SettingsSwitch(
+                        icon = Icons.Filled.NotificationsOff,
+                        label = stringResource(R.string.settings_hide_previews_title),
+                        description = stringResource(R.string.settings_hide_previews_summary),
+                        checked = uiState.security.hideNotificationPreviews,
+                        onCheckedChange = viewModel::setHideNotificationPreviews,
+                        testTag = "hide_previews_switch",
+                    )
                 }
                 if (AppWidgetManager.getInstance(context).isRequestPinAppWidgetSupported) {
                     SettingsSection(title = stringResource(R.string.settings_section_widgets)) {
@@ -303,10 +402,17 @@ fun SettingsScreen(
                 }
                 SettingsSection(title = stringResource(R.string.settings_section_about)) {
                     SettingsActionRow(
+                        icon = Icons.Filled.FileUpload,
+                        title = stringResource(R.string.settings_import_title),
+                        subtitle = stringResource(R.string.settings_import_summary),
+                        onClick = { importLauncher.launch(arrayOf("*/*")) },
+                        testTag = "settings_import",
+                    )
+                    SettingsActionRow(
                         icon = Icons.Filled.FileDownload,
                         title = stringResource(R.string.settings_export_title),
                         subtitle = stringResource(R.string.settings_export_summary),
-                        onClick = { exportLauncher.launch("messages-backup.json") },
+                        onClick = { showExportPasswordDialog = true },
                         testTag = "settings_export",
                     )
                     SettingsInfo(
@@ -330,6 +436,7 @@ fun SettingsScreen(
     SettingsSheetHost(
         sheet = openSheet,
         settings = settings,
+        security = uiState.security,
         sims = uiState.sims,
         onDismiss = { openSheet = null },
         viewModel = viewModel,
@@ -350,6 +457,45 @@ fun SettingsScreen(
             onDismiss = { showChangePinDialog = false },
         )
     }
+    pendingImport?.let { content ->
+        ConfirmDialog(
+            title = stringResource(R.string.import_confirm_title),
+            text = stringResource(R.string.import_confirm_text),
+            confirmLabel = stringResource(R.string.import_confirm_action),
+            onConfirm = {
+                pendingImport = null
+                viewModel.importBackup(content)
+            },
+            onDismiss = { pendingImport = null },
+            confirmTestTag = "import_confirm",
+            dismissTestTag = "import_cancel",
+        )
+    }
+    importResult?.let { result ->
+        if (!result.wrongPassword && !result.passwordRequired) {
+            ImportResultDialog(result = result, onDismiss = viewModel::clearImportResult)
+        }
+    }
+    pendingEncryptedImport?.let { content ->
+        ImportPasswordDialog(
+            wrongPassword = importPasswordWrong,
+            onUnlock = { password -> viewModel.importBackup(content, password) },
+            onDismiss = {
+                pendingEncryptedImport = null
+                importPasswordWrong = false
+            },
+        )
+    }
+    if (showExportPasswordDialog) {
+        ExportPasswordDialog(
+            onExport = { password ->
+                showExportPasswordDialog = false
+                pendingExportPassword = password
+                exportLauncher.launch("messages-backup.json")
+            },
+            onDismiss = { showExportPasswordDialog = false },
+        )
+    }
 }
 
 /** Один лист выбора за раз: строка применения закрывает его тем же нажатием. */
@@ -357,6 +503,7 @@ fun SettingsScreen(
 private fun SettingsSheetHost(
     sheet: SettingsSheet?,
     settings: AppSettings,
+    security: AppSecurity,
     sims: List<SimInfo>,
     onDismiss: () -> Unit,
     viewModel: SettingsViewModel,
@@ -402,8 +549,52 @@ private fun SettingsSheetHost(
                 },
                 onDismiss = onDismiss,
             )
+        SettingsSheet.LOCK_TIMEOUT ->
+            SettingsChoiceSheet(
+                title = stringResource(R.string.settings_lock_timeout_title),
+                options =
+                    LockTimeout.OPTIONS.map { seconds ->
+                        SettingsChoice(seconds, lockTimeoutLabel(seconds), "lock_timeout_$seconds")
+                    },
+                selected = security.lockTimeoutSeconds,
+                onSelect = {
+                    viewModel.setLockTimeout(it)
+                    onDismiss()
+                },
+                onDismiss = onDismiss,
+            )
+        SettingsSheet.CHAT_TEXT_SIZE ->
+            SettingsChoiceSheet(
+                title = stringResource(R.string.settings_chat_text_size_title),
+                options =
+                    ChatTextSize.entries.map { size ->
+                        SettingsChoice(size, stringResource(size.labelRes()), "chat_text_size_${size.name}")
+                    },
+                selected = settings.chatTextSize,
+                onSelect = {
+                    viewModel.setChatTextSize(it)
+                    onDismiss()
+                },
+                onDismiss = onDismiss,
+            )
     }
 }
+
+@StringRes
+private fun ChatTextSize.labelRes(): Int =
+    when (this) {
+        ChatTextSize.SMALL -> R.string.chat_text_size_small
+        ChatTextSize.NORMAL -> R.string.chat_text_size_normal
+        ChatTextSize.LARGE -> R.string.chat_text_size_large
+    }
+
+@Composable
+private fun lockTimeoutLabel(seconds: Int): String =
+    when (seconds) {
+        LockTimeout.AFTER_1_MIN -> stringResource(R.string.lock_timeout_1min)
+        LockTimeout.AFTER_5_MIN -> stringResource(R.string.lock_timeout_5min)
+        else -> stringResource(R.string.lock_timeout_immediately)
+    }
 
 @Composable
 private fun reminderLabel(minutes: Int): String =

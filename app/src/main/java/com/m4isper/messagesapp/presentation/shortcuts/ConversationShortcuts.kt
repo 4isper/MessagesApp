@@ -24,11 +24,17 @@ object ConversationShortcuts {
     suspend fun update(
         context: Context,
         conversations: List<ConversationSummary>,
+        enabled: Boolean = true,
     ) {
         val app = context.applicationContext.withAppLanguage()
         val shortcuts =
-            selectShortcutConversations(conversations, MAX_SHORTCUTS)
-                .map { conversation -> shortcutOf(app, conversation) }
+            if (enabled) {
+                selectShortcutConversations(conversations, MAX_SHORTCUTS)
+                    .map { conversation -> shortcutOf(app, conversation) }
+            } else {
+                // Замок включён: динамические ярлыки с именами и превью не светим.
+                emptyList()
+            }
         ShortcutManagerCompat.setDynamicShortcuts(app, shortcuts)
     }
 

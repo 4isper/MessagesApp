@@ -1,12 +1,15 @@
 package com.m4isper.messagesapp.domain
 
 import com.m4isper.messagesapp.domain.model.AppSecurity
+import com.m4isper.messagesapp.domain.model.LockTimeout
 import com.m4isper.messagesapp.domain.repository.SecurityStore
 import com.m4isper.messagesapp.domain.security.hashPin
 import com.m4isper.messagesapp.domain.security.isValidPin
 import com.m4isper.messagesapp.domain.usecase.ChangeAppLockPinUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAppLockBiometricsUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAppLockUseCase
+import com.m4isper.messagesapp.domain.usecase.SetHideNotificationPreviewsUseCase
+import com.m4isper.messagesapp.domain.usecase.SetLockTimeoutUseCase
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.first
@@ -36,6 +39,14 @@ class SecurityTest {
 
         override suspend fun setBiometrics(enabled: Boolean) {
             state.value = state.value.copy(appLockBiometrics = enabled && state.value.appLockEnabled)
+        }
+
+        override suspend fun setLockTimeout(seconds: Int) {
+            state.value = state.value.copy(lockTimeoutSeconds = seconds)
+        }
+
+        override suspend fun setHideNotificationPreviews(enabled: Boolean) {
+            state.value = state.value.copy(hideNotificationPreviews = enabled)
         }
     }
 
@@ -103,5 +114,24 @@ class SecurityTest {
             SetAppLockUseCase(store)(enabled = true, pin = "1234")
             setBiometrics(true)
             assertTrue(store.observeSecurity().first().appLockBiometrics)
+        }
+
+    @Test
+    fun `lock timeout accepts only supported options and previews toggle independently`() =
+        runTest {
+            val store = FakeSecurityStore()
+            val setLockTimeout = SetLockTimeoutUseCase(store)
+            val setHidePreviews = SetHideNotificationPreviewsUseCase(store)
+
+            setLockTimeout(LockTimeout.AFTER_5_MIN)
+            assertEquals(LockTimeout.AFTER_5_MIN, store.observeSecurity().first().lockTimeoutSeconds)
+
+            setLockTimeout(42)
+            assertEquals(LockTimeout.IMMEDIATELY, store.observeSecurity().first().lockTimeoutSeconds)
+
+            setHidePreviews(true)
+            val security = store.observeSecurity().first()
+            assertTrue(security.hideNotificationPreviews)
+            assertFalse(security.secureWindow)
         }
 }

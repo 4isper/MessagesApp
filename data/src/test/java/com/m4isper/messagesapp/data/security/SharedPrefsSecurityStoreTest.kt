@@ -22,6 +22,8 @@ class SharedPrefsSecurityStoreTest {
             store.setAppLock(enabled = true, pinHash = hashPin("1234"))
             store.setBiometrics(true)
             store.setSecureWindow(true)
+            store.setLockTimeout(300)
+            store.setHideNotificationPreviews(false)
 
             val restored = SharedPrefsSecurityStore(context).observeSecurity().first()
 
@@ -29,6 +31,39 @@ class SharedPrefsSecurityStoreTest {
             assertEquals(hashPin("1234"), restored.pinHash)
             assertTrue(restored.appLockBiometrics)
             assertTrue(restored.secureWindow)
+            assertEquals(300, restored.lockTimeoutSeconds)
+            assertFalse(restored.hideNotificationPreviews)
+        }
+
+    @Test
+    fun `lock timeout normalizes unknown values and previews hide independently`() =
+        runBlocking {
+            val store = SharedPrefsSecurityStore(context)
+            store.setLockTimeout(42)
+            assertEquals(0, store.observeSecurity().first().lockTimeoutSeconds)
+
+            store.setLockTimeout(60)
+            store.setHideNotificationPreviews(true)
+            val restored = SharedPrefsSecurityStore(context).observeSecurity().first()
+            assertEquals(60, restored.lockTimeoutSeconds)
+            assertTrue(restored.hideNotificationPreviews)
+            assertFalse(restored.secureWindow)
+        }
+
+    @Test
+    fun `legacy secure window hides previews until the separate switch is saved`() =
+        runBlocking {
+            context
+                .getSharedPreferences("security", android.content.Context.MODE_PRIVATE)
+                .edit()
+                .putBoolean("secure_window", true)
+                .apply()
+
+            val migrated = SharedPrefsSecurityStore(context)
+            assertTrue(migrated.observeSecurity().first().hideNotificationPreviews)
+
+            migrated.setHideNotificationPreviews(false)
+            assertFalse(SharedPrefsSecurityStore(context).observeSecurity().first().hideNotificationPreviews)
         }
 
     @Test

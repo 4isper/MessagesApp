@@ -15,6 +15,8 @@ internal data class WidgetSnapshot(
     val active: List<ConversationSummary>,
     val strings: WidgetStrings,
     val locale: Locale,
+    /** Включён замок приложения: содержимое диалогов в виджете не показывается. */
+    val locked: Boolean = false,
 )
 
 /**
@@ -36,6 +38,7 @@ internal object WidgetConversations {
     fun publish(
         context: Context,
         active: List<ConversationSummary>,
+        locked: Boolean = false,
     ): Boolean {
         val localized = context.withAppLanguage()
         val next =
@@ -43,6 +46,7 @@ internal object WidgetConversations {
                 active = active,
                 strings = widgetStrings(localized),
                 locale = localized.resources.configuration.locales[0],
+                locked = locked,
             )
         if (state.value == next) return false
         state.value = next
@@ -57,10 +61,16 @@ internal object WidgetConversations {
             .orEmpty()
     }
 
+    /** Включён ли замок приложения: виджету и ярлыкам нельзя светить переписку. */
+    suspend fun isLocked(context: Context): Boolean {
+        val graph = (context.applicationContext as? MessagesApplication)?.appGraph
+        return runCatching { graph?.observeSecurity()?.first()?.appLockEnabled }.getOrNull() ?: false
+    }
+
     /** Читает актуальный список и сразу публикует его виджету. */
     suspend fun refresh(context: Context): List<ConversationSummary> {
         val active = load(context)
-        publish(context, active)
+        publish(context, active, locked = isLocked(context))
         return active
     }
 }

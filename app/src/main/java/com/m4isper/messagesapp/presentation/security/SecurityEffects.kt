@@ -3,6 +3,7 @@ package com.m4isper.messagesapp.presentation.security
 import android.app.Activity
 import android.content.Context
 import android.content.ContextWrapper
+import android.os.SystemClock
 import android.view.WindowManager
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
@@ -28,23 +29,44 @@ internal fun SecureWindowEffect(enabled: Boolean) {
     }
 }
 
-/** Уход приложения в фон снова запирает его: при возврате спросим PIN. */
+/**
+ * Уход приложения в фон снова запирает его: сразу при [timeoutSeconds] = 0
+ * или по возвращении, если в фоне прошло не меньше таймаута.
+ */
 @Composable
 internal fun LockOnBackground(
     enabled: Boolean,
     onLock: () -> Unit,
+    timeoutSeconds: Int = 0,
 ) {
     val owner = LocalLifecycleOwner.current
     val currentOnLock by rememberUpdatedState(onLock)
+    val currentTimeout by rememberUpdatedState(timeoutSeconds)
     DisposableEffect(owner, enabled) {
+        var leftAtMillis = 0L
         val observer =
             LifecycleEventObserver { _, event ->
-                if (event == Lifecycle.Event.ON_STOP && enabled) currentOnLock()
+                when (event) {
+                    Lifecycle.Event.ON_STOP ->
+                        if (currentTimeout <= 0) {
+                            currentOnLock()
+                        } else {
+                            leftAtMillis = SystemClock.elapsedRealtime()
+                        }
+                    Lifecycle.Event.ON_START -> {
+                        val elapsed = SystemClock.elapsedRealtime() - leftAtMillis
+                        if (leftAtMillis != 0L && elapsed >= currentTimeout * MILLIS_PER_SECOND) currentOnLock()
+                        leftAtMillis = 0L
+                    }
+                    else -> Unit
+                }
             }
         owner.lifecycle.addObserver(observer)
         onDispose { owner.lifecycle.removeObserver(observer) }
     }
 }
+
+private const val MILLIS_PER_SECOND = 1_000L
 
 private tailrec fun Context.findActivity(): Activity? =
     when (this) {

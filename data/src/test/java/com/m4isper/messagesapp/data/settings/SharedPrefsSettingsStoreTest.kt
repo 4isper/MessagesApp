@@ -1,6 +1,7 @@
 package com.m4isper.messagesapp.data.settings
 
 import com.m4isper.messagesapp.domain.model.AppSettings
+import com.m4isper.messagesapp.domain.model.ChatTextSize
 import com.m4isper.messagesapp.domain.model.SwipeAction
 import com.m4isper.messagesapp.domain.model.ThemeMode
 import com.m4isper.messagesapp.domain.model.UnreadReminder
@@ -100,7 +101,7 @@ class SharedPrefsSettingsStoreTest {
             context
                 .getSharedPreferences("settings", 0)
                 .edit()
-                .putString("swipe_start_action", "CALL")
+                .putString("swipe_start_action", "SOMETHING_UNKNOWN")
                 .putString("swipe_end_action", "SMS")
                 .commit()
             val restored = SharedPrefsSettingsStore(context).observeSettings().first()
@@ -122,5 +123,22 @@ class SharedPrefsSettingsStoreTest {
 
             store.setUnreadReminderMinutes(0)
             assertEquals(0, SharedPrefsSettingsStore(context).observeSettings().first().unreadReminderMinutes)
+        }
+
+    @Test
+    fun `chat text size persists and unknown value falls back to normal`() =
+        runBlocking {
+            val store = SharedPrefsSettingsStore(context)
+            assertEquals(ChatTextSize.NORMAL, store.observeSettings().first().chatTextSize)
+
+            store.setChatTextSize(ChatTextSize.LARGE)
+            assertEquals(ChatTextSize.LARGE, SharedPrefsSettingsStore(context).observeSettings().first().chatTextSize)
+
+            context
+                .getSharedPreferences("settings", 0)
+                .edit()
+                .putString("chat_text_size", "HUGE")
+                .commit()
+            assertEquals(ChatTextSize.NORMAL, SharedPrefsSettingsStore(context).observeSettings().first().chatTextSize)
         }
 }

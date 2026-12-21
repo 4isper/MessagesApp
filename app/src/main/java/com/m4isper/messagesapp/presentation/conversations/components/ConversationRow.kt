@@ -58,6 +58,7 @@ import androidx.compose.ui.unit.dp
 import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.domain.model.SwipeAction
+import com.m4isper.messagesapp.presentation.common.contacts.dialNumber
 import com.m4isper.messagesapp.presentation.common.format.displayLabel
 import com.m4isper.messagesapp.presentation.common.format.formatConversationTime
 import com.m4isper.messagesapp.presentation.common.format.rememberTimePattern
@@ -120,6 +121,9 @@ fun ConversationRow(
             canBlock = onBlock != null,
             canMarkRead = onMarkRead != null && conversation.hasUnread,
             canMarkUnread = onMarkUnread != null && !conversation.hasUnread,
+            canCall = conversation.primary?.address?.isNotBlank() == true,
+            canPin = onTogglePin != null,
+            canMute = onToggleMute != null,
         )
     val startAction = swipe.start.availableWith(availability)
     val endAction = swipe.end.availableWith(availability)
@@ -150,6 +154,8 @@ fun ConversationRow(
         startAction = startAction,
         endAction = endAction,
         isArchived = isArchived,
+        pinned = conversation.pinned,
+        muted = conversation.muted,
         onSwipe = { action ->
             performSwipeAction(
                 context = context,
@@ -159,6 +165,13 @@ fun ConversationRow(
                 onBlock = onBlock,
                 onMarkRead = onMarkRead,
                 onMarkUnread = onMarkUnread,
+                onCall = {
+                    conversation.primary?.address?.takeIf { it.isNotBlank() }?.let { number ->
+                        dialNumber(context, number)
+                    }
+                },
+                onPin = onTogglePin,
+                onMute = onToggleMute,
             )
         },
         modifier = rowModifier,
@@ -192,6 +205,8 @@ private fun SwipeableConversationCard(
     startAction: SwipeAction,
     endAction: SwipeAction,
     isArchived: Boolean,
+    pinned: Boolean,
+    muted: Boolean,
     onSwipe: (SwipeAction) -> Unit,
     modifier: Modifier = Modifier,
     content: @Composable RowScope.() -> Unit,
@@ -222,6 +237,8 @@ private fun SwipeableConversationCard(
                         SwipeToDismissBoxValue.Settled -> SwipeAction.NONE
                     },
                 archived = isArchived,
+                pinned = pinned,
+                muted = muted,
                 alignEnd = swipeState.dismissDirection == SwipeToDismissBoxValue.EndToStart,
                 modifier = Modifier.fillMaxSize(),
             )
@@ -231,6 +248,7 @@ private fun SwipeableConversationCard(
 }
 
 /** Выполняет выбранное действие; блокировка и удаление откликаются средним тактильным импульсом. */
+@Suppress("LongParameterList") // Осознанно: свайп умеет выполнять каждое действие строки.
 private fun performSwipeAction(
     context: Context,
     action: SwipeAction,
@@ -239,6 +257,9 @@ private fun performSwipeAction(
     onBlock: (() -> Unit)?,
     onMarkRead: (() -> Unit)?,
     onMarkUnread: (() -> Unit)?,
+    onCall: (() -> Unit)?,
+    onPin: (() -> Unit)?,
+    onMute: (() -> Unit)?,
 ) {
     when (action) {
         SwipeAction.ARCHIVE -> {
@@ -261,6 +282,18 @@ private fun performSwipeAction(
             performHapticFeedback(context, HapticImpact.Light)
             onMarkUnread?.invoke()
         }
+        SwipeAction.CALL -> {
+            performHapticFeedback(context, HapticImpact.Light)
+            onCall?.invoke()
+        }
+        SwipeAction.PIN -> {
+            performHapticFeedback(context, HapticImpact.Light)
+            onPin?.invoke()
+        }
+        SwipeAction.MUTE -> {
+            performHapticFeedback(context, HapticImpact.Light)
+            onMute?.invoke()
+        }
         SwipeAction.NONE -> Unit
     }
 }
@@ -269,12 +302,14 @@ private fun performSwipeAction(
 private fun SwipeActionBackground(
     action: SwipeAction,
     archived: Boolean,
+    pinned: Boolean,
+    muted: Boolean,
     alignEnd: Boolean,
     modifier: Modifier = Modifier,
 ) {
     if (action == SwipeAction.NONE) return
     val spacing = LocalSpacing.current
-    val icon = action.icon(archived) ?: return
+    val icon = action.icon(archived = archived, pinned = pinned, muted = muted) ?: return
     val color = action.accentColor()
     Row(
         modifier =
@@ -287,7 +322,7 @@ private fun SwipeActionBackground(
     ) {
         BrandIcon(
             imageVector = icon,
-            contentDescription = stringResource(action.labelRes(archived)),
+            contentDescription = stringResource(action.labelRes(archived = archived, pinned = pinned, muted = muted)),
             color = color,
             modifier = Modifier.size(SWIPE_ICON_SIZE),
         )

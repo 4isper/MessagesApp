@@ -10,6 +10,9 @@ enum class SwipeAction {
     BLOCK,
     MARK_READ,
     MARK_UNREAD,
+    CALL,
+    PIN,
+    MUTE,
     NONE,
     ;
 

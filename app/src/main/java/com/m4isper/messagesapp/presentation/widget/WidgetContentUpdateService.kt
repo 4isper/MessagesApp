@@ -41,8 +41,9 @@ class WidgetContentUpdateService : JobService() {
     /** Провайдер меняли не через приложение: перечитываем список и обновляем, если он изменился. */
     private suspend fun publishAndUpdateIfChanged(context: Context) {
         val active = WidgetConversations.load(context)
-        if (!WidgetConversations.publish(context, active)) return
-        ConversationShortcuts.update(context, active)
+        val locked = WidgetConversations.isLocked(context)
+        if (!WidgetConversations.publish(context, active, locked)) return
+        ConversationShortcuts.update(context, active, enabled = !locked)
         updateAllWidgets(context)
     }
 

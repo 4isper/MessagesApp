@@ -35,6 +35,7 @@ import com.m4isper.messagesapp.testing.FakeSecurityStore
 import com.m4isper.messagesapp.testing.FakeSettingsStore
 import com.m4isper.messagesapp.testing.FakeSimChoiceStore
 import com.m4isper.messagesapp.testing.FakeSimRepository
+import com.m4isper.messagesapp.testing.FakeSpamStore
 import com.m4isper.messagesapp.testing.FakeTemplatesStore
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
@@ -91,7 +92,7 @@ class ChatViewModelTest {
             markConversationRead = MarkConversationReadUseCase(conversations),
             markConversationUnread = MarkConversationUnreadUseCase(conversations),
             observeConversationList =
-                ObserveConversationListUseCase(conversations, archive, block, flags),
+                ObserveConversationListUseCase(conversations, archive, block, flags, FakeSpamStore()),
             observeTemplates = ObserveTemplatesUseCase(templates),
             observeScheduled = ObserveScheduledMessagesUseCase(scheduled),
             addScheduledMessage = AddScheduledMessageUseCase(scheduled),
@@ -250,5 +251,29 @@ class ChatViewModelTest {
             assertEquals(7L, stored.threadId)
             assertEquals("", viewModel.uiState.value.draft)
             assertNull(drafts.drafts.value["thread:7"])
+        }
+
+    @Test
+    fun `scheduleDraftAt stores exact time and ignores the past`() =
+        runTest {
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            viewModel.open(threadId = 7L, address = "+79990001122", title = "Контакт", contactId = null)
+            advanceUntilIdle()
+            viewModel.onDraftChange("Позже")
+
+            viewModel.scheduleDraftAt(System.currentTimeMillis() - 1_000L)
+            advanceUntilIdle()
+            assertTrue(scheduled.state.value.isEmpty())
+            assertEquals("Позже", viewModel.uiState.value.draft)
+
+            val sendAt = System.currentTimeMillis() + 7_200_000L
+            viewModel.scheduleDraftAt(sendAt)
+            advanceUntilIdle()
+
+            val stored = scheduled.state.value.single()
+            assertEquals(sendAt, stored.sendAtMillis)
+            assertEquals("Позже", stored.body)
+            assertEquals("", viewModel.uiState.value.draft)
         }
 }

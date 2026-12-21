@@ -8,6 +8,7 @@ import android.util.Log
 import com.m4isper.messagesapp.domain.model.Message
 import com.m4isper.messagesapp.domain.model.MessageDirection
 import com.m4isper.messagesapp.domain.model.MessageStatus
+import com.m4isper.messagesapp.domain.model.MmsAttachment
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.Inject
 import dev.zacsweers.metro.SingleIn
@@ -190,23 +191,85 @@ class SmsReaderDataSource(
 
     private fun mmsMessageOf(cursor: Cursor): Message? {
         val mapped = mmsState(cursor.intOrZero(SmsColumns.MMS_MESSAGE_BOX)) ?: return null
+        val id = cursor.longOf(SmsColumns.ID)
+        val subject = cursor.stringOrNull(SmsColumns.MMS_SUBJECT).orEmpty().trim()
+        val parts = loadMmsParts(id)
+        val body = listOf(subject, parts.text).filter { it.isNotEmpty() }.joinToString(separator = "\n")
         return Message(
-            id = cursor.longOf(SmsColumns.ID),
+            id = id,
             threadId = cursor.longOrZero(SmsColumns.THREAD_ID),
             address = "",
-            body = cursor.stringOrNull(SmsColumns.MMS_SUBJECT).orEmpty(),
+            body = body,
             // Провайдер MMS хранит дату в секундах, SMS — в миллисекундах.
             timestampMillis = cursor.longOrZero(SmsColumns.DATE) * MILLIS_PER_SECOND,
             direction = mapped.first,
             status = mapped.second,
             isRead = cursor.intOrZero(SmsColumns.READ) != 0,
             isMms = true,
+            attachments = parts.attachments,
         )
     }
+
+    /** Текстовые части MMS идут в тело сообщения, остальные (кроме SMIL) — вложения. */
+    private fun loadMmsParts(mmsId: Long): MmsParts {
+        val texts = mutableListOf<String>()
+        val attachments = mutableListOf<MmsAttachment>()
+        try {
+            resolver
+                .query(
+                    SmsUris.MMS_PART,
+                    arrayOf(PART_ID, PART_MID, PART_CT, PART_TEXT, PART_NAME),
+                    "$PART_MID = ?",
+                    arrayOf(mmsId.toString()),
+                    null,
+                )?.use { cursor ->
+                    while (cursor.moveToNext()) {
+                        collectMmsPart(cursor, texts, attachments)
+                    }
+                }
+        } catch (e: SecurityException) {
+            Log.w(TAG, "MMS parts are unavailable for message $mmsId", e)
+        } catch (e: IllegalArgumentException) {
+            Log.w(TAG, "MMS part table is unavailable on this device", e)
+        }
+        return MmsParts(texts.joinToString(separator = "\n"), attachments)
+    }
+
+    private fun collectMmsPart(
+        cursor: Cursor,
+        texts: MutableList<String>,
+        attachments: MutableList<MmsAttachment>,
+    ) {
+        val partId = cursor.longOrZero(PART_ID)
+        val contentType =
+            cursor
+                .stringOrNull(PART_CT)
+                .orEmpty()
+                .trim()
+                .lowercase()
+        val text = cursor.stringOrNull(PART_TEXT).orEmpty().trim()
+        val name = cursor.stringOrNull(PART_NAME).orEmpty().trim()
+        when {
+            contentType.startsWith("text/") -> if (text.isNotEmpty()) texts += text
+            contentType.isNotEmpty() && contentType != SMIL_TYPE && partId > 0 ->
+                attachments += MmsAttachment(partId = partId, contentType = contentType, fileName = name)
+        }
+    }
+
+    private data class MmsParts(
+        val text: String,
+        val attachments: List<MmsAttachment>,
+    )
 
     private companion object {
         const val MILLIS_PER_SECOND = 1000L
         const val TAG = "SmsReaderDataSource"
+        const val PART_ID = "_id"
+        const val PART_MID = "mid"
+        const val PART_CT = "ct"
+        const val PART_TEXT = "text"
+        const val PART_NAME = "name"
+        const val SMIL_TYPE = "application/smil"
     }
 }
 

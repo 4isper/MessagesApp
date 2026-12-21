@@ -1,0 +1,114 @@
+package com.m4isper.messagesapp.presentation.chat.components
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.AttachFile
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import coil3.compose.AsyncImage
+import coil3.request.ImageRequest
+import coil3.request.crossfade
+import com.m4isper.messagesapp.R
+import com.m4isper.messagesapp.domain.model.MmsAttachment
+import com.m4isper.messagesapp.ui.theme.LocalSpacing
+
+/**
+ * Уже сохранённые в провайдере вложения MMS: картинки показываются превью
+ * (читаются с устройства, без сети), остальные — строкой с именем или типом.
+ */
+@Composable
+internal fun MmsAttachmentStrip(
+    attachments: List<MmsAttachment>,
+    contentColor: Color,
+    modifier: Modifier = Modifier,
+) {
+    val spacing = LocalSpacing.current
+    Column(
+        modifier = modifier,
+        verticalArrangement = Arrangement.spacedBy(spacing.xs),
+    ) {
+        attachments.forEachIndexed { index, attachment ->
+            if (attachment.isImage) {
+                MmsImageAttachment(attachment = attachment, index = index)
+            } else {
+                MmsFileAttachment(attachment = attachment, contentColor = contentColor)
+            }
+        }
+    }
+}
+
+@Composable
+private fun MmsImageAttachment(
+    attachment: MmsAttachment,
+    index: Int,
+) {
+    val context = LocalContext.current
+    val label = stringResource(R.string.chat_mms_image_a11y, index + 1)
+    AsyncImage(
+        model =
+            ImageRequest
+                .Builder(context)
+                .data(mmsPartUri(attachment.partId))
+                .crossfade(true)
+                .build(),
+        contentDescription = label,
+        contentScale = ContentScale.Crop,
+        modifier =
+            Modifier
+                .width(IMAGE_WIDTH)
+                .height(IMAGE_HEIGHT)
+                .clip(RoundedCornerShape(IMAGE_CORNER))
+                .testTag("mms_image_${attachment.partId}"),
+    )
+}
+
+@Composable
+private fun MmsFileAttachment(
+    attachment: MmsAttachment,
+    contentColor: Color,
+) {
+    val spacing = LocalSpacing.current
+    Row(verticalAlignment = Alignment.CenterVertically) {
+        Icon(
+            imageVector = Icons.Filled.AttachFile,
+            contentDescription = null,
+            tint = contentColor,
+            modifier = Modifier.width(ICON_SIZE).height(ICON_SIZE),
+        )
+        Spacer(modifier = Modifier.width(spacing.xs))
+        Text(
+            text = attachment.fileName.ifBlank { attachment.contentType },
+            style = MaterialTheme.typography.bodySmall,
+            color = contentColor,
+            maxLines = 1,
+            overflow = TextOverflow.Ellipsis,
+            modifier = Modifier.testTag("mms_attachment_${attachment.partId}"),
+        )
+    }
+}
+
+/** Часть MMS лежит в системном провайдере по этому адресу; Coil читает её через ContentResolver. */
+private fun mmsPartUri(partId: Long): String = "content://mms/part/$partId"
+
+private val IMAGE_WIDTH = 220.dp
+private val IMAGE_HEIGHT = 160.dp
+private val IMAGE_CORNER = 12.dp
+private val ICON_SIZE = 16.dp

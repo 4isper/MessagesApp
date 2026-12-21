@@ -8,4 +8,5 @@ data class BackupMessage(
     val outgoing: Boolean,
     val read: Boolean,
     val isMms: Boolean = false,
+    val attachments: List<MmsAttachment> = emptyList(),
 )

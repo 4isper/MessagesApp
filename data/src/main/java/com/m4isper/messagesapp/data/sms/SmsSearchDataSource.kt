@@ -5,6 +5,7 @@ import android.content.Context
 import android.database.Cursor
 import android.util.Log
 import com.m4isper.messagesapp.domain.model.BackupMessage
+import com.m4isper.messagesapp.domain.model.MmsAttachment
 import com.m4isper.messagesapp.domain.model.SearchMessageHit
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.Inject
@@ -217,6 +218,7 @@ class SmsSearchDataSource(
                                 outgoing = box != SmsColumns.MMS_BOX_INBOX,
                                 read = cursor.intAt(SmsColumns.READ) != 0,
                                 isMms = true,
+                                attachments = loadMmsAttachments(resolver, id),
                             )
                     }
                 }
@@ -378,3 +380,39 @@ private fun String.escapeSqlLike(): String =
     }
 
 private const val TAG = "SmsSearchDataSource"
+
+/** Нетекстовые части MMS (кроме SMIL): типы и имена файлов для экспорта. */
+private fun loadMmsAttachments(
+    resolver: ContentResolver,
+    mmsId: Long,
+): List<MmsAttachment> {
+    val attachments = mutableListOf<MmsAttachment>()
+    querySafely(
+        resolver = resolver,
+        uri = SmsUris.MMS_PART,
+        projection = arrayOf("_id", MMS_PART_CT, PART_NAME),
+        selection = "$MMS_PART_MID = ?",
+        args = arrayOf(mmsId.toString()),
+        sort = null,
+        onCursor = { cursor ->
+            while (cursor.moveToNext()) {
+                val partId = cursor.getLong(0)
+                val contentType =
+                    cursor
+                        .getString(1)
+                        .orEmpty()
+                        .trim()
+                        .lowercase()
+                val name = cursor.getString(2).orEmpty().trim()
+                val skip = contentType.isEmpty() || contentType.startsWith("text/") || contentType == SMIL_TYPE
+                if (!skip && partId > 0) attachments += MmsAttachment(partId, contentType, name)
+            }
+        },
+    )
+    return attachments
+}
+
+private const val PART_NAME = "name"
+private const val MMS_PART_CT = "ct"
+private const val MMS_PART_MID = "mid"
+private const val SMIL_TYPE = "application/smil"

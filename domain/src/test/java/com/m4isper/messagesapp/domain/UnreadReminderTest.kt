@@ -34,6 +34,8 @@ class UnreadReminderTest {
         override suspend fun setUnreadReminderMinutes(minutes: Int) {
             state.value = state.value.copy(unreadReminderMinutes = minutes)
         }
+
+        override suspend fun setChatTextSize(size: com.m4isper.messagesapp.domain.model.ChatTextSize) = Unit
     }
 
     @Test

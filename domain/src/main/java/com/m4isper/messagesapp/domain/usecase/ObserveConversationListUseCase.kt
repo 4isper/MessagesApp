@@ -6,6 +6,7 @@ import com.m4isper.messagesapp.domain.repository.ArchiveStore
 import com.m4isper.messagesapp.domain.repository.BlockStore
 import com.m4isper.messagesapp.domain.repository.ConversationFlagsStore
 import com.m4isper.messagesapp.domain.repository.ConversationRepository
+import com.m4isper.messagesapp.domain.repository.SpamStore
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.combine
 
@@ -18,6 +19,7 @@ class ObserveConversationListUseCase(
     private val archiveStore: ArchiveStore,
     private val blockStore: BlockStore,
     private val flagsStore: ConversationFlagsStore,
+    private val spamStore: SpamStore,
 ) {
     operator fun invoke(): Flow<ConversationList> =
         combine(
@@ -25,12 +27,14 @@ class ObserveConversationListUseCase(
             archiveStore.observeArchivedThreadIds(),
             blockStore.observeBlockedAddresses(),
             flagsStore.observeFlags(),
-        ) { all, archivedThreadIds, blockedAddresses, flags ->
+            spamStore.observeSpamAddresses(),
+        ) { all, archivedThreadIds, blockedAddresses, flags, spamAddresses ->
             groupConversations(
                 conversations = all,
                 archivedThreadIds = archivedThreadIds,
                 blockedAddresses = blockedAddresses,
                 flags = flags,
+                spamAddresses = spamAddresses,
             )
         }
 }

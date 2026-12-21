@@ -4,9 +4,11 @@ import android.app.Application
 import android.content.Context
 import com.m4isper.messagesapp.data.contacts.ContactsLookupDataSource
 import com.m4isper.messagesapp.data.sms.IncomingSmsHandler
+import com.m4isper.messagesapp.domain.usecase.BlockAddressUseCase
 import com.m4isper.messagesapp.domain.usecase.CancelScheduledMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.IsAddressBlockedUseCase
 import com.m4isper.messagesapp.domain.usecase.IsMessageBlockedUseCase
+import com.m4isper.messagesapp.domain.usecase.IsSpamMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.MarkConversationReadUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationFlagsUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
@@ -18,6 +20,7 @@ import com.m4isper.messagesapp.domain.usecase.RetryMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.SendMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAppLanguageUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationArchivedUseCase
+import com.m4isper.messagesapp.domain.usecase.SetSpamAddressUseCase
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.DependencyGraph
 import dev.zacsweers.metro.Provides
@@ -32,7 +35,8 @@ interface AppGraph :
     SettingsUseCaseProviders,
     ConversationToolsUseCaseProviders,
     SearchBackupUseCaseProviders,
-    SecurityUseCaseProviders {
+    SecurityUseCaseProviders,
+    SpamUseCaseProviders {
     /** Точки входа Android: приёмник входящих SMS сохраняет их в провайдер. */
     val incomingSmsHandler: IncomingSmsHandler
 
@@ -55,6 +59,13 @@ interface AppGraph :
 
     /** Заблокированные слова в тексте и закреплённые/беззвучные диалоги для уведомлений. */
     val isMessageBlocked: IsMessageBlockedUseCase
+
+    /** Блокировка номера прямо из уведомления о входящем. */
+    val blockAddress: BlockAddressUseCase
+
+    /** Входящее из папки «Спам»: правила и ручные пометки адресов. */
+    val isSpamMessage: IsSpamMessageUseCase
+    val setSpamAddress: SetSpamAddressUseCase
     val observeConversationFlags: ObserveConversationFlagsUseCase
 
     /** Повторная отправка упавшего сообщения из уведомления «не отправлено». */

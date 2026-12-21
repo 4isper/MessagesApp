@@ -6,10 +6,12 @@ import android.app.NotificationManager
 import android.app.PendingIntent
 import android.content.Context
 import android.content.Intent
+import android.net.Uri
 import android.os.Build
 import androidx.core.app.NotificationCompat
 import androidx.core.app.Person
 import androidx.core.app.RemoteInput
+import androidx.core.net.toUri
 import com.m4isper.messagesapp.MainActivity
 import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.domain.conversations.extractOtpCode
@@ -113,7 +115,9 @@ object IncomingSmsNotifier {
                 .setCategory(NotificationCompat.CATEGORY_MESSAGE)
                 .setPriority(if (muted) NotificationCompat.PRIORITY_LOW else NotificationCompat.PRIORITY_HIGH)
                 .addAction(replyAction(context, threadId, address))
+                .addAction(callAction(context, address))
                 .addAction(markReadAction(context, threadId))
+                .addAction(blockAction(context, threadId, address))
         applyContent(builder, context, title, address, history, hideContent, previewText)
         if (otpCode != null) {
             builder.addAction(copyCodeAction(context, threadId, otpCode))
@@ -278,6 +282,56 @@ object IncomingSmsNotifier {
             .build()
     }
 
+    /** Открывает системный диалёр с этим номером; звонок не совершается без пользователя. */
+    private fun callAction(
+        context: Context,
+        address: String,
+    ): NotificationCompat.Action {
+        val intent =
+            Intent(Intent.ACTION_DIAL).apply {
+                data = "tel:${Uri.encode(address)}".toUri()
+            }
+        val pendingIntent =
+            PendingIntent.getActivity(
+                context,
+                CALL_REQUEST_OFFSET,
+                intent,
+                PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE,
+            )
+        return NotificationCompat.Action
+            .Builder(
+                R.drawable.ic_call,
+                context.getString(R.string.notification_action_call),
+                pendingIntent,
+            ).build()
+    }
+
+    private fun blockAction(
+        context: Context,
+        threadId: Long,
+        address: String,
+    ): NotificationCompat.Action {
+        val intent =
+            Intent(context, SmsNotificationActionReceiver::class.java).apply {
+                action = SmsNotificationActionReceiver.ACTION_BLOCK
+                putExtra(EXTRA_THREAD_ID, threadId)
+                putExtra(EXTRA_ADDRESS, address)
+            }
+        val pendingIntent =
+            PendingIntent.getBroadcast(
+                context,
+                threadId.toInt() + BLOCK_REQUEST_OFFSET,
+                intent,
+                PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE,
+            )
+        return NotificationCompat.Action
+            .Builder(
+                R.drawable.ic_block,
+                context.getString(R.string.notification_action_block),
+                pendingIntent,
+            ).build()
+    }
+
     private fun markReadAction(
         context: Context,
         threadId: Long,
@@ -304,4 +358,6 @@ object IncomingSmsNotifier {
 
     private const val HISTORY_LIMIT = 6
     private const val MARK_READ_REQUEST_OFFSET = 100_000
+    private const val BLOCK_REQUEST_OFFSET = 150_000
+    private const val CALL_REQUEST_OFFSET = 160_000
 }

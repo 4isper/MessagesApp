@@ -25,6 +25,13 @@ sealed interface StartAction {
         val address: String? = null,
         val title: String = "",
         val contactId: Long? = null,
+        /** Текст из `sms_body`: подмешивается в черновик нового сообщения. */
+        val prefill: String? = null,
+    ) : StartAction
+
+    /** «Поделиться текстом» из другого приложения: лист нового сообщения с этим текстом. */
+    data class ShareText(
+        val text: String,
     ) : StartAction
 }
 
@@ -55,13 +62,35 @@ fun startActionOf(intent: Intent?): StartAction {
             )
         intent.action == ACTION_NEW_MESSAGE -> StartAction.NewMessage
         intent.action == ACTION_SHOW_ARCHIVE -> StartAction.Archive
+        intent.action == Intent.ACTION_SEND -> shareTextOf(intent)?.let(StartAction::ShareText) ?: StartAction.List
         intent.action == Intent.ACTION_SENDTO ->
             smsAddressOf(intent.data)?.let { address ->
-                StartAction.OpenChat(threadId = null, address = address, title = address)
+                StartAction.OpenChat(
+                    threadId = null,
+                    address = address,
+                    title = address,
+                    prefill = smsBodyOf(intent),
+                )
             } ?: StartAction.List
         else -> StartAction.List
     }
 }
+
+private fun shareTextOf(intent: Intent): String? {
+    val plainText = intent.type?.startsWith("text/plain") == true
+    return if (plainText) {
+        intent.getCharSequenceExtra(Intent.EXTRA_TEXT)?.toString()?.trim()?.takeIf {
+            it.isNotEmpty()
+        }
+    } else {
+        null
+    }
+}
+
+private fun smsBodyOf(intent: Intent): String? =
+    intent.getStringExtra(EXTRA_SMS_BODY)?.trim()?.takeIf { it.isNotEmpty() }
+
+private const val EXTRA_SMS_BODY = "sms_body"
 
 private fun smsAddressOf(data: Uri?): String? {
     val scheme = data?.scheme?.lowercase()

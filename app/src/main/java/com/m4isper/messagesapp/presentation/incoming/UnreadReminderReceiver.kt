@@ -47,7 +47,7 @@ class UnreadReminderReceiver : BroadcastReceiver() {
                     contactId = participant.contactId,
                     title = participant.label,
                     history = history,
-                    hideContent = graph.observeSecurity().first().secureWindow,
+                    hideContent = graph.observeSecurity().first().hideNotificationPreviews,
                     reminderDelayMillis = reminderMinutes.toLong() * MILLIS_PER_MINUTE,
                 )
             } catch (e: Exception) {

@@ -4,12 +4,15 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.m4isper.messagesapp.domain.model.AppSecurity
 import com.m4isper.messagesapp.domain.model.AppSettings
+import com.m4isper.messagesapp.domain.model.BackupImportResult
+import com.m4isper.messagesapp.domain.model.ChatTextSize
 import com.m4isper.messagesapp.domain.model.SimInfo
 import com.m4isper.messagesapp.domain.model.SwipeAction
 import com.m4isper.messagesapp.domain.model.ThemeMode
 import com.m4isper.messagesapp.domain.usecase.AddTemplateUseCase
 import com.m4isper.messagesapp.domain.usecase.BuildBackupJsonUseCase
 import com.m4isper.messagesapp.domain.usecase.ChangeAppLockPinUseCase
+import com.m4isper.messagesapp.domain.usecase.ImportBackupUseCase
 import com.m4isper.messagesapp.domain.usecase.LoadSimsUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveBlockedKeywordsUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveSecurityUseCase
@@ -19,8 +22,11 @@ import com.m4isper.messagesapp.domain.usecase.RemoveTemplateUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAppLockBiometricsUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAppLockUseCase
 import com.m4isper.messagesapp.domain.usecase.SetBlockedKeywordsUseCase
+import com.m4isper.messagesapp.domain.usecase.SetChatTextSizeUseCase
 import com.m4isper.messagesapp.domain.usecase.SetDefaultSimIdUseCase
 import com.m4isper.messagesapp.domain.usecase.SetDynamicColorUseCase
+import com.m4isper.messagesapp.domain.usecase.SetHideNotificationPreviewsUseCase
+import com.m4isper.messagesapp.domain.usecase.SetLockTimeoutUseCase
 import com.m4isper.messagesapp.domain.usecase.SetNotificationsEnabledUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSecureWindowUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSwipeEndActionUseCase
@@ -59,11 +65,14 @@ class SettingsViewModel(
     private val setSecureWindowUseCase: SetSecureWindowUseCase,
     private val setAppLockBiometricsUseCase: SetAppLockBiometricsUseCase,
     private val changeAppLockPinUseCase: ChangeAppLockPinUseCase,
+    private val setLockTimeoutUseCase: SetLockTimeoutUseCase,
+    private val setHideNotificationPreviewsUseCase: SetHideNotificationPreviewsUseCase,
     private val setUnreadReminderMinutesUseCase: SetUnreadReminderMinutesUseCase,
     private val addTemplateUseCase: AddTemplateUseCase,
     private val removeTemplateUseCase: RemoveTemplateUseCase,
     private val setBlockedKeywordsUseCase: SetBlockedKeywordsUseCase,
     private val buildBackupJsonUseCase: BuildBackupJsonUseCase,
+    private val importBackupUseCase: ImportBackupUseCase,
     loadSims: LoadSimsUseCase,
     private val setThemeModeUseCase: SetThemeModeUseCase,
     private val setDynamicColorUseCase: SetDynamicColorUseCase,
@@ -71,8 +80,13 @@ class SettingsViewModel(
     private val setDefaultSimIdUseCase: SetDefaultSimIdUseCase,
     private val setSwipeStartActionUseCase: SetSwipeStartActionUseCase,
     private val setSwipeEndActionUseCase: SetSwipeEndActionUseCase,
+    private val setChatTextSizeUseCase: SetChatTextSizeUseCase,
 ) : ViewModel() {
     private val sims = MutableStateFlow<List<SimInfo>>(emptyList())
+    private val importResultFlow = MutableStateFlow<BackupImportResult?>(null)
+
+    /** Итог последнего импорта: экран показывает диалог и сбрасывает его после закрытия. */
+    val importResult: StateFlow<BackupImportResult?> get() = importResultFlow
 
     val uiState: StateFlow<SettingsUiState> =
         combine(
@@ -141,6 +155,14 @@ class SettingsViewModel(
         viewModelScope.launch { setAppLockBiometricsUseCase(enabled) }
     }
 
+    fun setLockTimeout(seconds: Int) {
+        viewModelScope.launch { setLockTimeoutUseCase(seconds) }
+    }
+
+    fun setHideNotificationPreviews(enabled: Boolean) {
+        viewModelScope.launch { setHideNotificationPreviewsUseCase(enabled) }
+    }
+
     fun changeAppLockPin(
         currentPin: String,
         newPin: String,
@@ -150,6 +172,10 @@ class SettingsViewModel(
 
     fun setUnreadReminderMinutes(minutes: Int) {
         viewModelScope.launch { setUnreadReminderMinutesUseCase(minutes) }
+    }
+
+    fun setChatTextSize(size: ChatTextSize) {
+        viewModelScope.launch { setChatTextSizeUseCase(size) }
     }
 
     fun addTemplate(text: String) {
@@ -171,6 +197,17 @@ class SettingsViewModel(
     }
 
     suspend fun backupJson(): String = buildBackupJsonUseCase()
+
+    fun importBackup(
+        content: String,
+        password: String? = null,
+    ) {
+        viewModelScope.launch { importResultFlow.value = importBackupUseCase(content, password) }
+    }
+
+    fun clearImportResult() {
+        importResultFlow.value = null
+    }
 
     private companion object {
         const val STOP_TIMEOUT_MILLIS = 5_000L

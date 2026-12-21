@@ -20,6 +20,9 @@ internal fun widgetStrings(context: Context): WidgetStrings =
         mmsPlaceholder = context.getString(R.string.chat_mms_placeholder),
         today = context.getString(R.string.date_today),
         yesterday = context.getString(R.string.date_yesterday),
+        lockedTitle = context.getString(R.string.widget_locked_title),
+        lockedHint = context.getString(R.string.widget_locked_hint),
+        markRead = context.getString(R.string.notification_action_mark_read),
     )
 
 /** Состояние содержимого виджета по текущему списку диалогов. */
@@ -29,7 +32,9 @@ internal fun widgetStateOf(
     locale: Locale,
     zone: ZoneId,
     timePattern: String,
+    locked: Boolean = false,
 ): MessagesWidgetState {
+    if (locked) return MessagesWidgetState.Locked
     val nowMillis = System.currentTimeMillis()
     val rows =
         active

@@ -1,6 +1,7 @@
 package com.m4isper.messagesapp.domain.repository
 
 import com.m4isper.messagesapp.domain.model.AppSettings
+import com.m4isper.messagesapp.domain.model.ChatTextSize
 import com.m4isper.messagesapp.domain.model.SwipeAction
 import com.m4isper.messagesapp.domain.model.ThemeMode
 import kotlinx.coroutines.flow.Flow
@@ -30,4 +31,7 @@ interface SettingsStore {
 
     /** Интервал напоминания о непрочитанном в минутах; 0 — выключено. */
     suspend fun setUnreadReminderMinutes(minutes: Int)
+
+    /** Размер текста сообщений в переписке. */
+    suspend fun setChatTextSize(size: ChatTextSize)
 }

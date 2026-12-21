@@ -101,4 +101,32 @@ class SwipeActionsTest {
         assertEquals(R.string.settings_swipe_none, SwipeAction.NONE.labelRes())
         assertNull(SwipeAction.NONE.icon())
     }
+
+    @Test
+    fun `call pin and mute swipe actions need their availability`() {
+        val withNew = active.copy(canCall = true, canPin = true, canMute = true)
+
+        assertEquals(SwipeAction.CALL, SwipeAction.CALL.availableWith(withNew))
+        assertEquals(SwipeAction.PIN, SwipeAction.PIN.availableWith(withNew))
+        assertEquals(SwipeAction.MUTE, SwipeAction.MUTE.availableWith(withNew))
+        assertEquals(SwipeAction.NONE, SwipeAction.CALL.availableWith(active))
+        assertEquals(SwipeAction.NONE, SwipeAction.PIN.availableWith(active))
+        assertEquals(SwipeAction.NONE, SwipeAction.MUTE.availableWith(active))
+        // В архиве звонок остаётся доступным, закрепление и беззвучность — нет.
+        assertEquals(SwipeAction.CALL, SwipeAction.CALL.availableWith(withNew.copy(isArchived = true)))
+        assertEquals(SwipeAction.NONE, SwipeAction.PIN.availableWith(withNew.copy(isArchived = true)))
+        assertEquals(SwipeAction.NONE, SwipeAction.MUTE.availableWith(withNew.copy(isArchived = true)))
+    }
+
+    @Test
+    fun `labels and icons follow pinned and muted state`() {
+        assertEquals(R.string.notification_action_call, SwipeAction.CALL.labelRes())
+        assertEquals(R.string.conversations_menu_pin, SwipeAction.PIN.labelRes(pinned = false))
+        assertEquals(R.string.conversations_menu_unpin, SwipeAction.PIN.labelRes(pinned = true))
+        assertEquals(R.string.conversations_menu_mute, SwipeAction.MUTE.labelRes(muted = false))
+        assertEquals(R.string.conversations_menu_unmute, SwipeAction.MUTE.labelRes(muted = true))
+        assertTrue(SwipeAction.CALL.icon() != null)
+        assertTrue(SwipeAction.PIN.icon() != null)
+        assertTrue(SwipeAction.MUTE.icon(muted = false) != SwipeAction.MUTE.icon(muted = true))
+    }
 }

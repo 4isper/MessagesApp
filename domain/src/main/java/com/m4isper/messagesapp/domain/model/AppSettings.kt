@@ -33,4 +33,6 @@ data class AppSettings(
     val swipeEndAction: SwipeAction = SwipeAction.DEFAULT_END,
     /** Через сколько минут напоминать о непрочитанном; 0 — не напоминать. */
     val unreadReminderMinutes: Int = UnreadReminder.DEFAULT_MINUTES,
+    /** Размер текста сообщений в чате. */
+    val chatTextSize: ChatTextSize = ChatTextSize.NORMAL,
 )

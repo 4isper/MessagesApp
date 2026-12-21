@@ -39,7 +39,8 @@ class SmsNotificationActionReceiver : BroadcastReceiver() {
         if (application != null && threadId != null) {
             val isReply = action == ACTION_REPLY && replyText.isNotEmpty()
             val isRetry = action == ACTION_RETRY && messageId != null
-            if (action == ACTION_MARK_READ || isReply || isRetry) {
+            val handledWithoutText = action == ACTION_MARK_READ || action == ACTION_BLOCK
+            if (handledWithoutText || isReply || isRetry) {
                 startWork(
                     application = application,
                     threadId = threadId,
@@ -87,6 +88,10 @@ class SmsNotificationActionReceiver : BroadcastReceiver() {
                         }
                         is SendMessageResult.Rejected -> Log.w(TAG, "Quick reply rejected: ${result.reason}")
                     }
+                } else if (action == ACTION_BLOCK) {
+                    if (address.isNotBlank()) graph.blockAddress(address)
+                    refreshWidgetsAndShortcuts(application)
+                    IncomingSmsNotifier.cancel(application, threadId)
                 } else {
                     graph.markConversationRead(threadId)
                     refreshWidgetsAndShortcuts(application)
@@ -143,7 +148,7 @@ class SmsNotificationActionReceiver : BroadcastReceiver() {
                 title = participant.label,
                 history = history,
                 muted = muted,
-                hideContent = graph.observeSecurity().first().secureWindow,
+                hideContent = graph.observeSecurity().first().hideNotificationPreviews,
                 reminderDelayMillis = settings.unreadReminderMinutes.toLong() * MILLIS_PER_MINUTE,
             )
         }
@@ -152,6 +157,7 @@ class SmsNotificationActionReceiver : BroadcastReceiver() {
     companion object {
         const val ACTION_REPLY = "com.m4isper.messagesapp.action.REPLY"
         const val ACTION_MARK_READ = "com.m4isper.messagesapp.action.MARK_READ"
+        const val ACTION_BLOCK = "com.m4isper.messagesapp.action.BLOCK"
         const val ACTION_RETRY = "com.m4isper.messagesapp.action.RETRY_SEND_FAILED"
         const val EXTRA_MESSAGE_ID = "com.m4isper.messagesapp.extra.MESSAGE_ID"
         private const val TAG = "SmsNotificationAction"

@@ -33,11 +33,14 @@ import com.m4isper.messagesapp.presentation.chat.ChatScreen
 import com.m4isper.messagesapp.presentation.conversations.ConversationsScreen
 import com.m4isper.messagesapp.presentation.intent.StartAction
 import com.m4isper.messagesapp.presentation.intent.StartRequest
+import com.m4isper.messagesapp.presentation.scheduled.ScheduledScreen
 import com.m4isper.messagesapp.presentation.settings.BlockedWordsScreen
 import com.m4isper.messagesapp.presentation.settings.LanguageScreen
 import com.m4isper.messagesapp.presentation.settings.SettingsScreen
 import com.m4isper.messagesapp.presentation.settings.SwipeActionsScreen
 import com.m4isper.messagesapp.presentation.settings.TemplatesScreen
+import com.m4isper.messagesapp.presentation.spam.SpamRulesScreen
+import com.m4isper.messagesapp.presentation.spam.SpamScreen
 import com.m4isper.messagesapp.ui.components.EmptyState
 import kotlinx.serialization.Serializable
 
@@ -64,6 +67,15 @@ data object TemplatesKey : NavKey
 
 @Serializable
 data object BlockedWordsKey : NavKey
+
+@Serializable
+data object ScheduledKey : NavKey
+
+@Serializable
+data object SpamKey : NavKey
+
+@Serializable
+data object SpamRulesKey : NavKey
 
 /** Диалог: существующая ветка ([threadId]) или новый номер ([address]). */
 @Serializable
@@ -122,8 +134,9 @@ fun MessagesNavHost(
     onRestartRequired: () -> Unit = {},
 ) {
     val backStack = rememberNavBackStack(ConversationsKey)
-    // Ярлык «Новое сообщение»: запрос на открытие листа, который экран забирает сам.
+    // Ярлык «Новое сообщение» или «Поделиться текстом»: запрос на лист, который экран забирает сам.
     var newMessageRequest by remember { mutableStateOf<Long?>(null) }
+    var newMessagePrefill by remember { mutableStateOf<String?>(null) }
     val windowAdaptiveInfo = currentWindowAdaptiveInfoV2()
     val directive =
         remember(windowAdaptiveInfo) {
@@ -143,6 +156,12 @@ fun MessagesNavHost(
             StartAction.List -> Unit
             StartAction.NewMessage -> {
                 resetToConversations(backStack)
+                newMessagePrefill = null
+                newMessageRequest = request.id
+            }
+            is StartAction.ShareText -> {
+                resetToConversations(backStack)
+                newMessagePrefill = action.text
                 newMessageRequest = request.id
             }
             StartAction.Archive -> openArchive(backStack)
@@ -158,6 +177,7 @@ fun MessagesNavHost(
                             address = action.address,
                             title = action.title,
                             contactId = action.contactId,
+                            prefill = action.prefill,
                         ),
                 )
             }
@@ -219,7 +239,7 @@ fun MessagesNavHost(
                                     ),
                                 )
                             },
-                            onNewChat = { addresses ->
+                            onNewChat = { addresses, prefill ->
                                 val first = addresses.firstOrNull().orEmpty()
                                 backStack.add(
                                     ChatKey(
@@ -227,6 +247,7 @@ fun MessagesNavHost(
                                         address = first,
                                         title = addresses.joinToString(separator = ", "),
                                         extraAddresses = addresses.drop(1),
+                                        prefill = prefill,
                                     ),
                                 )
                             },
@@ -234,6 +255,7 @@ fun MessagesNavHost(
                             onOpenBlocked = { backStack.add(BlockedKey) },
                             onOpenSettings = { backStack.add(SettingsKey) },
                             newMessageRequest = newMessageRequest,
+                            newMessagePrefill = newMessagePrefill,
                             onNewMessageRequestHandled = { newMessageRequest = null },
                         )
                     }
@@ -274,6 +296,44 @@ fun MessagesNavHost(
                             onSwipeActionsClicked = { backStack.add(SwipeActionsKey) },
                             onTemplatesClicked = { backStack.add(TemplatesKey) },
                             onBlockedWordsClicked = { backStack.add(BlockedWordsKey) },
+                            onScheduledClicked = { backStack.add(ScheduledKey) },
+                            onSpamClicked = { backStack.add(SpamKey) },
+                        )
+                    }
+                    entry<SpamKey>(
+                        metadata = ListDetailSceneStrategy.detailPane(sceneKey = SCENE_CONVERSATIONS),
+                    ) {
+                        SpamScreen(
+                            onOpenChat = { threadId, address, title, contactId, isGroup ->
+                                backStack.add(
+                                    ChatKey(
+                                        threadId = threadId,
+                                        address = address,
+                                        title = title,
+                                        contactId = contactId,
+                                        isGroup = isGroup,
+                                    ),
+                                )
+                            },
+                            onRulesClick = { backStack.add(SpamRulesKey) },
+                            onBack = dropUnlessResumed { backStack.removeLastOrNull() },
+                            showBackButton = !isMediumOrWider,
+                        )
+                    }
+                    entry<SpamRulesKey>(
+                        metadata = ListDetailSceneStrategy.detailPane(sceneKey = SCENE_CONVERSATIONS),
+                    ) {
+                        SpamRulesScreen(
+                            onBack = dropUnlessResumed { backStack.removeLastOrNull() },
+                            showBackButton = !isMediumOrWider,
+                        )
+                    }
+                    entry<ScheduledKey>(
+                        metadata = ListDetailSceneStrategy.detailPane(sceneKey = SCENE_CONVERSATIONS),
+                    ) {
+                        ScheduledScreen(
+                            onBack = dropUnlessResumed { backStack.removeLastOrNull() },
+                            showBackButton = !isMediumOrWider,
                         )
                     }
                     entry<TemplatesKey>(

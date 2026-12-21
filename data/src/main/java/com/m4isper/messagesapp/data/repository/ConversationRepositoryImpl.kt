@@ -3,12 +3,14 @@ package com.m4isper.messagesapp.data.repository
 import android.content.Context
 import com.m4isper.messagesapp.data.common.observeUris
 import com.m4isper.messagesapp.data.contacts.ContactsLookupDataSource
+import com.m4isper.messagesapp.data.sms.SmsImportDataSource
 import com.m4isper.messagesapp.data.sms.SmsReaderDataSource
 import com.m4isper.messagesapp.data.sms.SmsSearchDataSource
 import com.m4isper.messagesapp.data.sms.SmsUris
 import com.m4isper.messagesapp.data.sms.SmsWriterDataSource
 import com.m4isper.messagesapp.domain.model.BackupMessage
 import com.m4isper.messagesapp.domain.model.ConversationSummary
+import com.m4isper.messagesapp.domain.model.ImportWriteResult
 import com.m4isper.messagesapp.domain.model.SearchMessageHit
 import com.m4isper.messagesapp.domain.repository.ConversationRepository
 import dev.zacsweers.metro.AppScope
@@ -29,6 +31,7 @@ class ConversationRepositoryImpl(
     private val reader: SmsReaderDataSource,
     private val search: SmsSearchDataSource,
     private val writer: SmsWriterDataSource,
+    private val importer: SmsImportDataSource,
     private val contacts: ContactsLookupDataSource,
 ) : ConversationRepository {
     override fun observeConversations(): Flow<List<ConversationSummary>> =
@@ -55,6 +58,9 @@ class ConversationRepositoryImpl(
 
     override suspend fun loadMessagesForBackup(): List<BackupMessage> =
         withContext(Dispatchers.IO) { search.loadBackupMessages() }
+
+    override suspend fun importMessages(messages: List<BackupMessage>): ImportWriteResult =
+        withContext(Dispatchers.IO) { importer.importMessages(messages) }
 
     private fun senderLabelOf(address: String): String = if (address.isBlank()) "" else contacts.lookup(address).label
 

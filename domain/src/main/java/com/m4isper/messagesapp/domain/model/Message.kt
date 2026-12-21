@@ -44,6 +44,8 @@ data class Message(
     val senderLabel: String = "",
     /** Известный отчёт о доставке; `null`, пока отчёт не пришёл или не запрашивался. */
     val delivery: DeliveryState? = null,
+    /** Вложения MMS, уже сохранённые в провайдере устройства. */
+    val attachments: List<MmsAttachment> = emptyList(),
 ) {
     /** Ключ для списка: id SMS и MMS живут в разных таблицах провайдера. */
     val stableKey: String

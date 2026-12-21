@@ -2,6 +2,7 @@ package com.m4isper.messagesapp.data.security
 
 import android.content.Context
 import com.m4isper.messagesapp.domain.model.AppSecurity
+import com.m4isper.messagesapp.domain.model.LockTimeout
 import com.m4isper.messagesapp.domain.repository.SecurityStore
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.ContributesBinding
@@ -24,6 +25,10 @@ class SharedPrefsSecurityStore(
                 pinHash = prefs.getString(KEY_PIN_HASH, "").orEmpty(),
                 secureWindow = prefs.getBoolean(KEY_SECURE_WINDOW, false),
                 appLockBiometrics = prefs.getBoolean(KEY_BIOMETRICS, false),
+                lockTimeoutSeconds = LockTimeout.normalize(prefs.getInt(KEY_LOCK_TIMEOUT, LockTimeout.IMMEDIATELY)),
+                // Перед появлением отдельного переключателя превью прятались вместе с FLAG_SECURE.
+                hideNotificationPreviews =
+                    prefs.getBoolean(KEY_HIDE_PREVIEWS, prefs.getBoolean(KEY_SECURE_WINDOW, false)),
             ),
         )
 
@@ -58,11 +63,24 @@ class SharedPrefsSecurityStore(
         state.value = state.value.copy(appLockBiometrics = allowed)
     }
 
+    override suspend fun setLockTimeout(seconds: Int) {
+        val normalized = LockTimeout.normalize(seconds)
+        prefs.edit().putInt(KEY_LOCK_TIMEOUT, normalized).apply()
+        state.value = state.value.copy(lockTimeoutSeconds = normalized)
+    }
+
+    override suspend fun setHideNotificationPreviews(enabled: Boolean) {
+        prefs.edit().putBoolean(KEY_HIDE_PREVIEWS, enabled).apply()
+        state.value = state.value.copy(hideNotificationPreviews = enabled)
+    }
+
     private companion object {
         const val PREFS_NAME = "security"
         const val KEY_LOCK_ENABLED = "app_lock_enabled"
         const val KEY_PIN_HASH = "app_lock_pin_hash"
         const val KEY_SECURE_WINDOW = "secure_window"
         const val KEY_BIOMETRICS = "app_lock_biometrics"
+        const val KEY_LOCK_TIMEOUT = "lock_timeout_seconds"
+        const val KEY_HIDE_PREVIEWS = "hide_notification_previews"
     }
 }

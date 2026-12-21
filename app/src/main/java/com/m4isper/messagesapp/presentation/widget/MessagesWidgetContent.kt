@@ -4,10 +4,14 @@ import android.content.Intent
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.glance.ColorFilter
 import androidx.glance.GlanceModifier
 import androidx.glance.GlanceTheme
+import androidx.glance.Image
 import androidx.glance.ImageProvider
+import androidx.glance.action.actionParametersOf
 import androidx.glance.action.clickable
+import androidx.glance.appwidget.action.actionRunCallback
 import androidx.glance.appwidget.action.actionStartActivity
 import androidx.glance.appwidget.components.Scaffold
 import androidx.glance.appwidget.components.TitleBar
@@ -69,8 +73,15 @@ internal fun MessagesWidgetContent(
                     action = actionStartActivity(openApp),
                 )
 
+            MessagesWidgetState.Locked ->
+                WidgetMessage(
+                    text = strings.lockedTitle,
+                    hint = strings.lockedHint,
+                    action = actionStartActivity(openApp),
+                )
+
             is MessagesWidgetState.Content ->
-                WidgetConversationList(state.conversations, packageName)
+                WidgetConversationList(state.conversations, packageName, strings.markRead)
         }
     }
 }
@@ -79,12 +90,13 @@ internal fun MessagesWidgetContent(
 private fun WidgetConversationList(
     conversations: List<WidgetConversation>,
     packageName: String,
+    markReadLabel: String,
 ) {
     // Канонический скроллящийся список: содержимое обрезается по скруглению контейнера.
     Box(modifier = GlanceModifier.fillMaxSize().cornerRadius(16.dp)) {
         LazyColumn(modifier = GlanceModifier.fillMaxSize()) {
             items(conversations) { conversation ->
-                WidgetConversationRow(conversation, packageName)
+                WidgetConversationRow(conversation, packageName, markReadLabel)
             }
         }
     }
@@ -100,6 +112,7 @@ private fun WidgetConversationList(
 private fun WidgetConversationRow(
     conversation: WidgetConversation,
     packageName: String,
+    markReadLabel: String,
 ) {
     val description =
         buildString {
@@ -119,72 +132,104 @@ private fun WidgetConversationRow(
                 GlanceModifier
                     .fillMaxWidth()
                     .cornerRadius(16.dp)
-                    .background(GlanceTheme.colors.secondaryContainer)
-                    .clickable(actionStartActivity(chatIntent(packageName, conversation)))
-                    .semantics { contentDescription = description }
-                    .padding(12.dp),
+                    .background(GlanceTheme.colors.secondaryContainer),
         ) {
             Row(
                 modifier = GlanceModifier.fillMaxWidth(),
                 verticalAlignment = Alignment.Vertical.CenterVertically,
             ) {
-                WidgetAvatar(conversation.initial)
-                Column(
+                // Основная часть строки открывает чат; галочка «Прочитано» — отдельная кнопка.
+                Row(
                     modifier =
                         GlanceModifier
                             .defaultWeight()
-                            .padding(start = 12.dp),
+                            .clickable(actionStartActivity(chatIntent(packageName, conversation)))
+                            .semantics { contentDescription = description }
+                            .padding(start = 12.dp, top = 12.dp, bottom = 12.dp, end = 4.dp),
+                    verticalAlignment = Alignment.Vertical.CenterVertically,
                 ) {
-                    Row(
-                        modifier = GlanceModifier.fillMaxWidth(),
-                        verticalAlignment = Alignment.Vertical.CenterVertically,
+                    WidgetAvatar(conversation.initial)
+                    Column(
+                        modifier =
+                            GlanceModifier
+                                .defaultWeight()
+                                .padding(start = 12.dp),
                     ) {
-                        Text(
-                            text = conversation.title,
-                            style =
-                                TextStyle(
-                                    fontWeight = FontWeight.Medium,
-                                    color = GlanceTheme.colors.onSurface,
-                                    fontSize = 14.sp,
-                                ),
-                            maxLines = 1,
-                            // Описание строки уже собрано выше: не читаем текст дважды.
-                            modifier =
-                                GlanceModifier
-                                    .defaultWeight()
-                                    .semantics { contentDescription = "" },
-                        )
-                        Text(
-                            text = conversation.timeText,
-                            style =
-                                TextStyle(
-                                    color =
-                                        if (conversation.hasUnread) {
-                                            GlanceTheme.colors.primary
-                                        } else {
-                                            GlanceTheme.colors.onSurfaceVariant
-                                        },
-                                    fontSize = 11.sp,
-                                ),
-                            maxLines = 1,
-                            modifier = GlanceModifier.semantics { contentDescription = "" },
-                        )
-                    }
-                    if (conversation.snippet.isNotBlank()) {
-                        Text(
-                            text = conversation.snippet,
-                            style =
-                                TextStyle(
-                                    color = GlanceTheme.colors.onSurfaceVariant,
-                                    fontSize = 12.sp,
-                                ),
-                            maxLines = 1,
-                            modifier = GlanceModifier.semantics { contentDescription = "" },
-                        )
+                        Row(
+                            modifier = GlanceModifier.fillMaxWidth(),
+                            verticalAlignment = Alignment.Vertical.CenterVertically,
+                        ) {
+                            Text(
+                                text = conversation.title,
+                                style =
+                                    TextStyle(
+                                        fontWeight = FontWeight.Medium,
+                                        color = GlanceTheme.colors.onSurface,
+                                        fontSize = 14.sp,
+                                    ),
+                                maxLines = 1,
+                                // Описание строки уже собрано выше: не читаем текст дважды.
+                                modifier =
+                                    GlanceModifier
+                                        .defaultWeight()
+                                        .semantics { contentDescription = "" },
+                            )
+                            Text(
+                                text = conversation.timeText,
+                                style =
+                                    TextStyle(
+                                        color =
+                                            if (conversation.hasUnread) {
+                                                GlanceTheme.colors.primary
+                                            } else {
+                                                GlanceTheme.colors.onSurfaceVariant
+                                            },
+                                        fontSize = 11.sp,
+                                    ),
+                                maxLines = 1,
+                                modifier = GlanceModifier.semantics { contentDescription = "" },
+                            )
+                        }
+                        if (conversation.snippet.isNotBlank()) {
+                            Text(
+                                text = conversation.snippet,
+                                style =
+                                    TextStyle(
+                                        color = GlanceTheme.colors.onSurfaceVariant,
+                                        fontSize = 12.sp,
+                                    ),
+                                maxLines = 1,
+                                modifier = GlanceModifier.semantics { contentDescription = "" },
+                            )
+                        }
                     }
                 }
                 if (conversation.hasUnread) {
-                    WidgetUnreadBadge(conversation.unreadCount)
+                    Row(
+                        modifier = GlanceModifier.padding(end = 8.dp),
+                        verticalAlignment = Alignment.Vertical.CenterVertically,
+                    ) {
+                        WidgetUnreadBadge(conversation.unreadCount)
+                        Box(
+                            modifier =
+                                GlanceModifier
+                                    .size(32.dp)
+                                    .cornerRadius(16.dp)
+                                    .clickable(
+                                        actionRunCallback<MarkReadActionCallback>(
+                                            actionParametersOf(MarkReadParams.threadId to conversation.threadId),
+                                        ),
+                                    ).semantics { contentDescription = markReadLabel },
+                            contentAlignment = Alignment.Center,
+                        ) {
+                            Image(
+                                provider = ImageProvider(R.drawable.ic_done_all),
+                                contentDescription = null,
+                                colorFilter = ColorFilter.tint(GlanceTheme.colors.primary),
+                                modifier = GlanceModifier.size(18.dp),
+                            )
+                        }
+                    }
                 }
             }
         }

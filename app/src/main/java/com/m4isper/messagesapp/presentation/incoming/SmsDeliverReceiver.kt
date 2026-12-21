@@ -82,17 +82,28 @@ class SmsDeliverReceiver : BroadcastReceiver() {
         application: MessagesApplication,
         sms: SavedIncomingSms,
     ) {
+        val graph = application.appGraph
         // Заблокированный номер или стоп-слово: сообщение остаётся в провайдере, но не всплывает.
-        if (application.appGraph.isMessageBlocked(sms.address, sms.body)) return
-        // Новое входящее возвращает диалог из архива.
-        application.appGraph.setConversationArchived(sms.threadId, archived = false)
-        // Уведомления можно выключить в настройках приложения.
-        val settings = application.appGraph.observeSettings().first()
-        if (!settings.notificationsEnabled) {
-            return
+        if (graph.isMessageBlocked(sms.address, sms.body)) return
+        // Спам-правила: тихо кладём отправителя в папку «Спам», без уведомления и архива.
+        val knownContact = graph.contactsLookup.lookup(sms.address).contactId != null
+        when {
+            graph.isSpamMessage(sms.address, sms.body, knownContact) ->
+                graph.setSpamAddress(sms.address, spam = true)
+            else -> showSavedConversation(application, sms)
         }
+    }
+
+    /** Обычное входящее: возвращает диалог из архива и уведомляет, если это уместно. */
+    private suspend fun showSavedConversation(
+        application: MessagesApplication,
+        sms: SavedIncomingSms,
+    ) {
+        val graph = application.appGraph
+        graph.setConversationArchived(sms.threadId, archived = false)
+        val settings = graph.observeSettings().first()
         // Открытую переписку не уведомляем: она уже на экране и будет прочитана.
-        if (VisibleChat.threadId != sms.threadId) {
+        if (settings.notificationsEnabled && VisibleChat.threadId != sms.threadId) {
             notifyAbout(application, sms, settings)
         }
     }
@@ -105,7 +116,7 @@ class SmsDeliverReceiver : BroadcastReceiver() {
         val graph = application.appGraph
         val participant = graph.contactsLookup.lookup(sms.address)
         val muted = graph.observeConversationFlags().first().isMuted(sms.threadId)
-        val hideContent = graph.observeSecurity().first().secureWindow
+        val hideContent = graph.observeSecurity().first().hideNotificationPreviews
         IncomingSmsNotifier.notifyIncoming(
             context = application,
             threadId = sms.threadId,

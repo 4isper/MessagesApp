@@ -63,6 +63,7 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -78,10 +79,12 @@ import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalSoftwareKeyboardController
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.Density
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -329,29 +332,40 @@ fun ChatScreen(
                     .padding(innerPadding),
         ) {
             ReadingColumn {
-                ChatContent(
-                    content = uiState.content,
-                    threadId = uiState.threadId,
-                    showGroupSenders = isGroup,
-                    bottomPadding = spacing.s,
-                    initialFocusKey = focusMessageKey,
-                    scrollToKey = if (searchOpen && searchQuery.isNotBlank()) activeMatchKey else null,
-                    highlightQuery = if (searchOpen) searchQuery.trim() else "",
-                    autoScrollPaused = searchOpen,
-                    batchSelectionMode = selectionMode,
-                    selectedKeys = selectedKeys,
-                    onToggleSelected = { key ->
-                        selectedKeys = if (key in selectedKeys) selectedKeys - key else selectedKeys + key
-                    },
-                    onRefresh = viewModel::refresh,
-                    onRetry = viewModel::retry,
-                    onCopy = onCopy,
-                    onCopyOtp = onCopyOtp,
-                    onShare = { message -> shareMessage(context, message.body) },
-                    onForward = { message -> forwardMessage = message },
-                    onDelete = { pendingDelete = it },
-                    onDetails = { detailMessage = it },
-                )
+                val baseDensity = LocalDensity.current
+                val scaledDensity =
+                    remember(baseDensity, uiState.chatTextSize) {
+                        Density(
+                            density = baseDensity.density,
+                            fontScale =
+                                baseDensity.fontScale * uiState.chatTextSize.scale,
+                        )
+                    }
+                CompositionLocalProvider(LocalDensity provides scaledDensity) {
+                    ChatContent(
+                        content = uiState.content,
+                        threadId = uiState.threadId,
+                        showGroupSenders = isGroup,
+                        bottomPadding = spacing.s,
+                        initialFocusKey = focusMessageKey,
+                        scrollToKey = if (searchOpen && searchQuery.isNotBlank()) activeMatchKey else null,
+                        highlightQuery = if (searchOpen) searchQuery.trim() else "",
+                        autoScrollPaused = searchOpen,
+                        batchSelectionMode = selectionMode,
+                        selectedKeys = selectedKeys,
+                        onToggleSelected = { key ->
+                            selectedKeys = if (key in selectedKeys) selectedKeys - key else selectedKeys + key
+                        },
+                        onRefresh = viewModel::refresh,
+                        onRetry = viewModel::retry,
+                        onCopy = onCopy,
+                        onCopyOtp = onCopyOtp,
+                        onShare = { message -> shareMessage(context, message.body) },
+                        onForward = { message -> forwardMessage = message },
+                        onDelete = { pendingDelete = it },
+                        onDetails = { detailMessage = it },
+                    )
+                }
             }
         }
     }
@@ -417,8 +431,8 @@ fun ChatScreen(
 
     if (scheduleOpen) {
         ScheduleSheet(
-            onPick = { delayMillis ->
-                viewModel.scheduleDraft(delayMillis)
+            onPickAt = { sendAtMillis ->
+                viewModel.scheduleDraftAt(sendAtMillis)
                 scheduleOpen = false
             },
             onDismiss = { scheduleOpen = false },

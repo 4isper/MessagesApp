@@ -1,10 +1,15 @@
 package com.m4isper.messagesapp.presentation.settings
 
+import com.m4isper.messagesapp.domain.backup.encryptBackup
+import com.m4isper.messagesapp.domain.model.BackupFormat
 import com.m4isper.messagesapp.domain.model.BackupMessage
+import com.m4isper.messagesapp.domain.model.ChatTextSize
+import com.m4isper.messagesapp.domain.model.ImportWriteResult
 import com.m4isper.messagesapp.domain.security.hashPin
 import com.m4isper.messagesapp.domain.usecase.AddTemplateUseCase
 import com.m4isper.messagesapp.domain.usecase.BuildBackupJsonUseCase
 import com.m4isper.messagesapp.domain.usecase.ChangeAppLockPinUseCase
+import com.m4isper.messagesapp.domain.usecase.ImportBackupUseCase
 import com.m4isper.messagesapp.domain.usecase.LoadSimsUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveBlockedKeywordsUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveSecurityUseCase
@@ -14,8 +19,11 @@ import com.m4isper.messagesapp.domain.usecase.RemoveTemplateUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAppLockBiometricsUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAppLockUseCase
 import com.m4isper.messagesapp.domain.usecase.SetBlockedKeywordsUseCase
+import com.m4isper.messagesapp.domain.usecase.SetChatTextSizeUseCase
 import com.m4isper.messagesapp.domain.usecase.SetDefaultSimIdUseCase
 import com.m4isper.messagesapp.domain.usecase.SetDynamicColorUseCase
+import com.m4isper.messagesapp.domain.usecase.SetHideNotificationPreviewsUseCase
+import com.m4isper.messagesapp.domain.usecase.SetLockTimeoutUseCase
 import com.m4isper.messagesapp.domain.usecase.SetNotificationsEnabledUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSecureWindowUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSwipeEndActionUseCase
@@ -40,6 +48,7 @@ import kotlinx.coroutines.test.setMain
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Before
 import org.junit.Test
@@ -72,11 +81,14 @@ class SettingsViewModelTest {
             setSecureWindowUseCase = SetSecureWindowUseCase(security),
             setAppLockBiometricsUseCase = SetAppLockBiometricsUseCase(security),
             changeAppLockPinUseCase = ChangeAppLockPinUseCase(security),
+            setLockTimeoutUseCase = SetLockTimeoutUseCase(security),
+            setHideNotificationPreviewsUseCase = SetHideNotificationPreviewsUseCase(security),
             setUnreadReminderMinutesUseCase = SetUnreadReminderMinutesUseCase(settings),
             addTemplateUseCase = AddTemplateUseCase(templates),
             removeTemplateUseCase = RemoveTemplateUseCase(templates),
             setBlockedKeywordsUseCase = SetBlockedKeywordsUseCase(block),
             buildBackupJsonUseCase = BuildBackupJsonUseCase(conversations),
+            importBackupUseCase = ImportBackupUseCase(conversations),
             loadSims = LoadSimsUseCase(FakeSimRepository()),
             setThemeModeUseCase = SetThemeModeUseCase(settings),
             setDynamicColorUseCase = SetDynamicColorUseCase(settings),
@@ -84,6 +96,7 @@ class SettingsViewModelTest {
             setDefaultSimIdUseCase = SetDefaultSimIdUseCase(settings),
             setSwipeStartActionUseCase = SetSwipeStartActionUseCase(settings),
             setSwipeEndActionUseCase = SetSwipeEndActionUseCase(settings),
+            setChatTextSizeUseCase = SetChatTextSizeUseCase(settings),
         )
 
     private fun TestScope.collectState(viewModel: SettingsViewModel) {
@@ -165,5 +178,110 @@ class SettingsViewModelTest {
             assertTrue(json.contains("\"mms\":true"))
             assertTrue(json.contains("Текст MMS"))
             assertTrue(json.contains("\"outgoing\":false"))
+        }
+
+    @Test
+    fun `import backup reports summary and clears`() =
+        runTest {
+            conversations.importResult = ImportWriteResult(imported = 1, duplicates = 1, failed = 0)
+            val viewModel = createViewModel()
+            val json =
+                """{"version":1,"messages":[
+                  {"address":"+79990001122","body":"a","timestampMillis":5,"outgoing":false,"read":true},
+                  {"address":"+79990001122","body":"b","timestampMillis":6,"outgoing":true,"read":true,"mms":true}
+                ]}"""
+
+            viewModel.importBackup(json)
+            advanceUntilIdle()
+
+            val result = requireNotNull(viewModel.importResult.value)
+            assertEquals(BackupFormat.JSON, result.format)
+            assertEquals(1, result.imported)
+            assertEquals(1, result.duplicates)
+            assertEquals(1, result.skipped)
+            assertEquals(1, conversations.importedMessages.size)
+
+            viewModel.clearImportResult()
+            assertNull(viewModel.importResult.value)
+        }
+
+    @Test
+    fun `unrecognized backup file reports unrecognized result`() =
+        runTest {
+            val viewModel = createViewModel()
+
+            viewModel.importBackup("definitely not a backup")
+            advanceUntilIdle()
+
+            val result = requireNotNull(viewModel.importResult.value)
+            assertFalse(result.recognized)
+            assertNull(result.format)
+            assertTrue(conversations.importedMessages.isEmpty())
+        }
+
+    @Test
+    fun `lock timeout and notification previews are stored through security store`() =
+        runTest {
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            advanceUntilIdle()
+
+            viewModel.setLockTimeout(300)
+            advanceUntilIdle()
+            assertEquals(300, viewModel.uiState.value.security.lockTimeoutSeconds)
+
+            viewModel.setLockTimeout(42)
+            advanceUntilIdle()
+            assertEquals(0, viewModel.uiState.value.security.lockTimeoutSeconds)
+
+            viewModel.setHideNotificationPreviews(true)
+            advanceUntilIdle()
+            assertTrue(viewModel.uiState.value.security.hideNotificationPreviews)
+            assertFalse(viewModel.uiState.value.security.secureWindow)
+
+            viewModel.setSecureWindow(false)
+            advanceUntilIdle()
+            assertTrue(viewModel.uiState.value.security.hideNotificationPreviews)
+        }
+
+    @Test
+    fun `chat text size choice is saved in settings`() =
+        runTest {
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            advanceUntilIdle()
+
+            viewModel.setChatTextSize(ChatTextSize.LARGE)
+            advanceUntilIdle()
+
+            assertEquals(ChatTextSize.LARGE, viewModel.uiState.value.settings.chatTextSize)
+        }
+
+    @Test
+    fun `encrypted backup asks for password and imports only with the right one`() =
+        runTest {
+            val viewModel = createViewModel()
+            val json =
+                """{"version":1,"messages":[{"address":"+79990001122","body":"Секрет","timestampMillis":5,"outgoing":false,"read":true}]}"""
+            val encrypted = encryptBackup(json, "1234")
+
+            viewModel.importBackup(encrypted)
+            advanceUntilIdle()
+            assertTrue(requireNotNull(viewModel.importResult.value).passwordRequired)
+            assertTrue(conversations.importedMessages.isEmpty())
+
+            viewModel.clearImportResult()
+            viewModel.importBackup(encrypted, password = "0000")
+            advanceUntilIdle()
+            assertTrue(requireNotNull(viewModel.importResult.value).wrongPassword)
+            assertTrue(conversations.importedMessages.isEmpty())
+
+            viewModel.clearImportResult()
+            viewModel.importBackup(encrypted, password = "1234")
+            advanceUntilIdle()
+            val result = requireNotNull(viewModel.importResult.value)
+            assertEquals(BackupFormat.JSON, result.format)
+            assertEquals(1, result.imported)
+            assertEquals("Секрет", conversations.importedMessages.single().body)
         }
 }

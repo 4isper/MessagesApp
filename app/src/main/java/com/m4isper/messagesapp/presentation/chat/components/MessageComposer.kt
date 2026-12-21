@@ -1,5 +1,7 @@
 package com.m4isper.messagesapp.presentation.chat.components
 
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.WindowInsets
@@ -27,15 +29,20 @@ import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.clearAndSetSemantics
+import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.text.input.KeyboardCapitalization
 import androidx.compose.ui.unit.dp
 import com.m4isper.messagesapp.R
+import com.m4isper.messagesapp.domain.sms.SmsEncoding
+import com.m4isper.messagesapp.domain.sms.smsSegmentsOf
 import com.m4isper.messagesapp.ui.theme.LocalSpacing
 
 /**
@@ -59,65 +66,130 @@ fun MessageComposer(
         modifier = modifier.fillMaxWidth(),
         color = MaterialTheme.colorScheme.surfaceContainer,
     ) {
-        Row(
+        Column(
             modifier =
-                Modifier
-                    .windowInsetsPadding(
-                        WindowInsets.ime.union(WindowInsets.navigationBars).only(WindowInsetsSides.Bottom),
-                    ).padding(horizontal = spacing.m, vertical = spacing.s),
-            verticalAlignment = Alignment.Bottom,
+                Modifier.windowInsetsPadding(
+                    WindowInsets.ime.union(WindowInsets.navigationBars).only(WindowInsetsSides.Bottom),
+                ),
         ) {
-            if (onTemplatesClick != null) {
-                IconButton(
-                    onClick = onTemplatesClick,
-                    modifier = Modifier.size(ACTION_BUTTON_SIZE).testTag("chat_templates"),
-                ) {
-                    Icon(
-                        imageVector = Icons.Filled.Quickreply,
-                        contentDescription = stringResource(R.string.chat_templates_a11y),
-                    )
-                }
-            }
-            OutlinedTextField(
-                value = draft,
-                onValueChange = onDraftChange,
-                placeholder = { Text(stringResource(R.string.chat_input_placeholder)) },
-                shape = MaterialTheme.shapes.large,
-                maxLines = MAX_INPUT_LINES,
-                keyboardOptions =
-                    KeyboardOptions(
-                        capitalization = KeyboardCapitalization.Sentences,
-                    ),
-                modifier =
-                    Modifier
-                        .weight(1f)
-                        .then(if (focusRequester != null) Modifier.focusRequester(focusRequester) else Modifier)
-                        .testTag("chat_input"),
+            ComposerRow(
+                draft = draft,
+                onDraftChange = onDraftChange,
+                onSend = onSend,
+                sending = sending,
+                focusRequester = focusRequester,
+                onTemplatesClick = onTemplatesClick,
+                onScheduleClick = onScheduleClick,
             )
-            if (onScheduleClick != null) {
-                IconButton(
-                    onClick = onScheduleClick,
-                    modifier = Modifier.size(ACTION_BUTTON_SIZE).testTag("chat_schedule"),
-                ) {
-                    Icon(
-                        imageVector = Icons.Filled.ScheduleSend,
-                        contentDescription = stringResource(R.string.chat_schedule_action),
-                    )
-                }
+            if (draft.isNotBlank()) {
+                SmsCounterLine(draft = draft)
             }
-            Spacer(modifier = Modifier.width(spacing.s))
-            FilledIconButton(
-                onClick = onSend,
-                enabled = draft.isNotBlank() && !sending,
-                shape = CircleShape,
-                modifier = Modifier.size(SEND_BUTTON_SIZE).testTag("chat_send"),
+        }
+    }
+}
+
+/** Строка поля ввода и кнопок; вынесена из-за лимита длины функции. */
+@Composable
+private fun ComposerRow(
+    draft: String,
+    onDraftChange: (String) -> Unit,
+    onSend: () -> Unit,
+    sending: Boolean,
+    focusRequester: FocusRequester?,
+    onTemplatesClick: (() -> Unit)?,
+    onScheduleClick: (() -> Unit)?,
+) {
+    val spacing = LocalSpacing.current
+    Row(
+        modifier =
+            Modifier
+                .fillMaxWidth()
+                .padding(horizontal = spacing.m, vertical = spacing.s),
+        verticalAlignment = Alignment.Bottom,
+    ) {
+        if (onTemplatesClick != null) {
+            IconButton(
+                onClick = onTemplatesClick,
+                modifier = Modifier.size(ACTION_BUTTON_SIZE).testTag("chat_templates"),
             ) {
                 Icon(
-                    imageVector = Icons.AutoMirrored.Filled.Send,
-                    contentDescription = stringResource(R.string.chat_send),
+                    imageVector = Icons.Filled.Quickreply,
+                    contentDescription = stringResource(R.string.chat_templates_a11y),
                 )
             }
         }
+        OutlinedTextField(
+            value = draft,
+            onValueChange = onDraftChange,
+            placeholder = { Text(stringResource(R.string.chat_input_placeholder)) },
+            shape = MaterialTheme.shapes.large,
+            maxLines = MAX_INPUT_LINES,
+            keyboardOptions =
+                KeyboardOptions(
+                    capitalization = KeyboardCapitalization.Sentences,
+                ),
+            modifier =
+                Modifier
+                    .weight(1f)
+                    .then(if (focusRequester != null) Modifier.focusRequester(focusRequester) else Modifier)
+                    .testTag("chat_input"),
+        )
+        if (onScheduleClick != null) {
+            IconButton(
+                onClick = onScheduleClick,
+                modifier = Modifier.size(ACTION_BUTTON_SIZE).testTag("chat_schedule"),
+            ) {
+                Icon(
+                    imageVector = Icons.Filled.ScheduleSend,
+                    contentDescription = stringResource(R.string.chat_schedule_action),
+                )
+            }
+        }
+        Spacer(modifier = Modifier.width(spacing.s))
+        FilledIconButton(
+            onClick = onSend,
+            enabled = draft.isNotBlank() && !sending,
+            shape = CircleShape,
+            modifier = Modifier.size(SEND_BUTTON_SIZE).testTag("chat_send"),
+        ) {
+            Icon(
+                imageVector = Icons.AutoMirrored.Filled.Send,
+                contentDescription = stringResource(R.string.chat_send),
+            )
+        }
+    }
+}
+
+/** Счётчик SMS под полем ввода: части и остаток символов в последней части. */
+@Composable
+private fun SmsCounterLine(draft: String) {
+    val spacing = LocalSpacing.current
+    val segments = remember(draft) { smsSegmentsOf(draft) }
+    val unicode = segments.encoding == SmsEncoding.UCS2
+    val text =
+        stringResource(
+            if (unicode) R.string.chat_sms_counter_unicode else R.string.chat_sms_counter,
+            segments.parts,
+            segments.remainingInLastPart,
+        )
+    val a11y = stringResource(R.string.chat_sms_counter_a11y, segments.parts, segments.remainingInLastPart)
+    Row(
+        modifier =
+            Modifier
+                .fillMaxWidth()
+                .padding(horizontal = spacing.m)
+                .padding(bottom = spacing.xs),
+        horizontalArrangement = Arrangement.End,
+    ) {
+        Text(
+            text = text,
+            style = MaterialTheme.typography.labelSmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+            modifier =
+                Modifier
+                    .testTag("chat_sms_counter")
+                    .clearAndSetSemantics { contentDescription = a11y },
+        )
     }
 }
 

@@ -3,6 +3,7 @@ package com.m4isper.messagesapp.di
 import com.m4isper.messagesapp.domain.repository.SettingsStore
 import com.m4isper.messagesapp.domain.usecase.ObserveSettingsUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAppLanguageUseCase
+import com.m4isper.messagesapp.domain.usecase.SetChatTextSizeUseCase
 import com.m4isper.messagesapp.domain.usecase.SetDefaultSimIdUseCase
 import com.m4isper.messagesapp.domain.usecase.SetDynamicColorUseCase
 import com.m4isper.messagesapp.domain.usecase.SetNotificationsEnabledUseCase
@@ -45,4 +46,7 @@ interface SettingsUseCaseProviders {
     @Provides
     fun provideSetUnreadReminderMinutesUseCase(store: SettingsStore): SetUnreadReminderMinutesUseCase =
         SetUnreadReminderMinutesUseCase(store)
+
+    @Provides
+    fun provideSetChatTextSizeUseCase(store: SettingsStore): SetChatTextSizeUseCase = SetChatTextSizeUseCase(store)
 }

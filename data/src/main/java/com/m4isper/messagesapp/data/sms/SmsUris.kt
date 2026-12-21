@@ -26,6 +26,7 @@ internal object SmsColumns {
     const val ADDRESS = "address"
     const val BODY = "body"
     const val DATE = "date"
+    const val DATE_SENT = "date_sent"
     const val TYPE = "type"
     const val READ = "read"
     const val SEEN = "seen"

@@ -21,6 +21,7 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.text.style.TextOverflow
 import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.ui.components.AppBottomSheet
 import com.m4isper.messagesapp.ui.theme.LocalSpacing
@@ -30,6 +31,7 @@ import com.m4isper.messagesapp.ui.theme.LocalSpacing
 fun NewMessageDialog(
     onDismiss: () -> Unit,
     onStart: (List<String>) -> Unit,
+    prefill: String? = null,
 ) {
     val spacing = LocalSpacing.current
     var phone by rememberSaveable { mutableStateOf("") }
@@ -42,6 +44,20 @@ fun NewMessageDialog(
             text = stringResource(R.string.new_message_title),
             style = MaterialTheme.typography.titleLarge,
         )
+        if (!prefill.isNullOrBlank()) {
+            Text(
+                text = prefill,
+                style = MaterialTheme.typography.bodyMedium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                maxLines = PREFILL_PREVIEW_LINES,
+                overflow = TextOverflow.Ellipsis,
+                modifier =
+                    Modifier
+                        .fillMaxWidth()
+                        .padding(top = spacing.s)
+                        .testTag("new_message_prefill"),
+            )
+        }
         OutlinedTextField(
             value = phone,
             onValueChange = { phone = it },
@@ -96,3 +112,4 @@ fun parseRecipients(input: String): List<String> =
 
 private val RECIPIENT_SEPARATOR = Regex("[,;\\n]+")
 private const val MULTI_RECIPIENT_LINES = 3
+private const val PREFILL_PREVIEW_LINES = 3

@@ -2,6 +2,7 @@ package com.m4isper.messagesapp.domain.repository
 
 import com.m4isper.messagesapp.domain.model.BackupMessage
 import com.m4isper.messagesapp.domain.model.ConversationSummary
+import com.m4isper.messagesapp.domain.model.ImportWriteResult
 import com.m4isper.messagesapp.domain.model.SearchMessageHit
 import kotlinx.coroutines.flow.Flow
 
@@ -23,6 +24,9 @@ interface ConversationRepository {
 
     /** Все SMS для локального экспорта в JSON. */
     suspend fun loadMessagesForBackup(): List<BackupMessage>
+
+    /** Записывает импортированные SMS в провайдер, пропуская уже существующие записи. */
+    suspend fun importMessages(messages: List<BackupMessage>): ImportWriteResult
 
     /** Удаляет диалог вместе со всеми сообщениями; false, если удалить не позволили права. */
     suspend fun deleteConversation(threadId: Long): Boolean

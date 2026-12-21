@@ -1,15 +1,19 @@
 package com.m4isper.messagesapp.testing
 
+import com.m4isper.messagesapp.domain.conversations.sameAddress
 import com.m4isper.messagesapp.domain.model.AppSecurity
 import com.m4isper.messagesapp.domain.model.AppSettings
 import com.m4isper.messagesapp.domain.model.BackupMessage
+import com.m4isper.messagesapp.domain.model.ChatTextSize
 import com.m4isper.messagesapp.domain.model.ConversationFlags
 import com.m4isper.messagesapp.domain.model.ConversationSummary
+import com.m4isper.messagesapp.domain.model.ImportWriteResult
 import com.m4isper.messagesapp.domain.model.Message
 import com.m4isper.messagesapp.domain.model.ScheduledMessage
 import com.m4isper.messagesapp.domain.model.SearchMessageHit
 import com.m4isper.messagesapp.domain.model.SendMessageResult
 import com.m4isper.messagesapp.domain.model.SimInfo
+import com.m4isper.messagesapp.domain.model.SpamRules
 import com.m4isper.messagesapp.domain.model.SwipeAction
 import com.m4isper.messagesapp.domain.model.ThemeMode
 import com.m4isper.messagesapp.domain.repository.ArchiveStore
@@ -24,6 +28,7 @@ import com.m4isper.messagesapp.domain.repository.SecurityStore
 import com.m4isper.messagesapp.domain.repository.SettingsStore
 import com.m4isper.messagesapp.domain.repository.SimChoiceStore
 import com.m4isper.messagesapp.domain.repository.SimRepository
+import com.m4isper.messagesapp.domain.repository.SpamStore
 import com.m4isper.messagesapp.domain.repository.TemplatesStore
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -112,6 +117,14 @@ class FakeConversationRepository : ConversationRepository {
 
     override suspend fun loadMessagesForBackup(): List<BackupMessage> = backupMessages
 
+    val importedMessages = mutableListOf<BackupMessage>()
+    var importResult: ImportWriteResult? = null
+
+    override suspend fun importMessages(messages: List<BackupMessage>): ImportWriteResult {
+        importedMessages += messages
+        return importResult ?: ImportWriteResult(imported = messages.size, duplicates = 0, failed = 0)
+    }
+
     override suspend fun deleteConversation(threadId: Long): Boolean = true
 }
 
@@ -153,6 +166,40 @@ class FakeBlockStore : BlockStore {
 
     override suspend fun isKeywordBlocked(body: String): Boolean =
         keywords.value.any { keyword -> body.contains(keyword, ignoreCase = true) }
+}
+
+class FakeSpamStore : SpamStore {
+    val rules = MutableStateFlow(SpamRules())
+    val addresses = MutableStateFlow<Set<String>>(emptySet())
+
+    override fun observeSpamRules(): Flow<SpamRules> = rules
+
+    override fun observeSpamAddresses(): Flow<Set<String>> = addresses
+
+    override suspend fun setSpamRules(rules: SpamRules) {
+        this.rules.value = rules
+    }
+
+    override suspend fun setSpam(
+        address: String,
+        spam: Boolean,
+    ) {
+        val next =
+            if (spam) {
+                addresses.value + address
+            } else {
+                addresses.value
+                    .filterNot {
+                        sameAddress(
+                            it,
+                            address,
+                        )
+                    }.toSet()
+            }
+        addresses.value = next
+    }
+
+    override suspend fun isSpam(address: String): Boolean = addresses.value.any { sameAddress(it, address) }
 }
 
 class FakeFlagsStore : ConversationFlagsStore {
@@ -285,6 +332,10 @@ class FakeSettingsStore : SettingsStore {
     override suspend fun setUnreadReminderMinutes(minutes: Int) {
         state.value = state.value.copy(unreadReminderMinutes = minutes)
     }
+
+    override suspend fun setChatTextSize(size: ChatTextSize) {
+        state.value = state.value.copy(chatTextSize = size)
+    }
 }
 
 class FakeSecurityStore : SecurityStore {
@@ -311,5 +362,13 @@ class FakeSecurityStore : SecurityStore {
 
     override suspend fun setBiometrics(enabled: Boolean) {
         state.value = state.value.copy(appLockBiometrics = enabled && state.value.appLockEnabled)
+    }
+
+    override suspend fun setLockTimeout(seconds: Int) {
+        state.value = state.value.copy(lockTimeoutSeconds = seconds)
+    }
+
+    override suspend fun setHideNotificationPreviews(enabled: Boolean) {
+        state.value = state.value.copy(hideNotificationPreviews = enabled)
     }
 }

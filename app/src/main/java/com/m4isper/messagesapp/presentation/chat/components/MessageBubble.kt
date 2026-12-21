@@ -416,7 +416,7 @@ private fun BubbleBody(
     onLongPress: () -> Unit,
 ) {
     val spacing = LocalSpacing.current
-    if (message.isMms && message.body.isBlank()) {
+    if (message.isMms && message.body.isBlank() && message.attachments.isEmpty()) {
         Row(verticalAlignment = Alignment.CenterVertically) {
             Icon(
                 imageVector = Icons.Filled.Image,
@@ -431,6 +431,14 @@ private fun BubbleBody(
             )
         }
         return
+    }
+    if (message.attachments.isNotEmpty()) {
+        MmsAttachmentStrip(
+            attachments = message.attachments,
+            contentColor = contentColor,
+            modifier = Modifier.testTag("mms_attachments_${message.stableKey}"),
+        )
+        if (message.body.isNotBlank()) Spacer(modifier = Modifier.height(spacing.xs))
     }
     val uriHandler = LocalUriHandler.current
     val highlightColor = MaterialTheme.colorScheme.primary.copy(alpha = SEARCH_HIGHLIGHT_ALPHA)

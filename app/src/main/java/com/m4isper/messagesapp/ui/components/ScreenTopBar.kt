@@ -1,6 +1,7 @@
 package com.m4isper.messagesapp.ui.components
 
 import androidx.compose.foundation.layout.BoxWithConstraints
+import androidx.compose.foundation.layout.RowScope
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
@@ -30,6 +31,7 @@ internal fun ScreenTopBar(
     onBack: () -> Unit,
     modifier: Modifier = Modifier,
     backTestTag: String? = null,
+    actions: @Composable RowScope.() -> Unit = {},
 ) {
     val spacing = LocalSpacing.current
     BoxWithConstraints {
@@ -62,6 +64,7 @@ internal fun ScreenTopBar(
                     }
                 }
             },
+            actions = actions,
             modifier = modifier,
         )
     }

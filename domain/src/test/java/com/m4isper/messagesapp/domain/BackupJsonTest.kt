@@ -1,6 +1,7 @@
 package com.m4isper.messagesapp.domain
 
 import com.m4isper.messagesapp.domain.model.BackupMessage
+import com.m4isper.messagesapp.domain.model.MmsAttachment
 import com.m4isper.messagesapp.domain.usecase.buildBackupJson
 import org.junit.jupiter.api.Assertions.assertEquals
 import org.junit.jupiter.api.Assertions.assertTrue
@@ -49,5 +50,27 @@ class BackupJsonTest {
             "{\"version\":1,\"exportedAtMillis\":7,\"messages\":[]}",
             buildBackupJson(emptyList(), exportedAtMillis = 7L),
         )
+    }
+
+    @Test
+    fun `mms attachments are exported with content type and file name`() {
+        val json =
+            buildBackupJson(
+                messages =
+                    listOf(
+                        BackupMessage(
+                            address = "+79990003344",
+                            body = "Фото",
+                            timestampMillis = 100L,
+                            outgoing = false,
+                            read = true,
+                            isMms = true,
+                            attachments = listOf(MmsAttachment(52L, "image/jpeg", "photo.jpg")),
+                        ),
+                    ),
+                exportedAtMillis = 7L,
+            )
+
+        assertTrue(json.contains("\"attachments\":[{\"contentType\":\"image/jpeg\",\"name\":\"photo.jpg\"}]"))
     }
 }

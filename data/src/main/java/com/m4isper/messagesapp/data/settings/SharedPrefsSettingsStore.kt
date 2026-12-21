@@ -2,6 +2,7 @@ package com.m4isper.messagesapp.data.settings
 
 import android.content.Context
 import com.m4isper.messagesapp.domain.model.AppSettings
+import com.m4isper.messagesapp.domain.model.ChatTextSize
 import com.m4isper.messagesapp.domain.model.SwipeAction
 import com.m4isper.messagesapp.domain.model.ThemeMode
 import com.m4isper.messagesapp.domain.model.UnreadReminder
@@ -61,6 +62,10 @@ class SharedPrefsSettingsStore(
         update { it.copy(unreadReminderMinutes = UnreadReminder.normalize(minutes)) }
     }
 
+    override suspend fun setChatTextSize(size: ChatTextSize) {
+        update { it.copy(chatTextSize = size) }
+    }
+
     private fun update(transform: (AppSettings) -> AppSettings) {
         val current = state.value
         val next = transform(current)
@@ -75,6 +80,7 @@ class SharedPrefsSettingsStore(
                 .putString(KEY_SWIPE_START, next.swipeStartAction.name)
                 .putString(KEY_SWIPE_END, next.swipeEndAction.name)
                 .putInt(KEY_UNREAD_REMINDER_MINUTES, next.unreadReminderMinutes)
+                .putString(KEY_CHAT_TEXT_SIZE, next.chatTextSize.name)
         val simId = next.defaultSimId
         if (simId == null) editor.remove(KEY_DEFAULT_SIM) else editor.putInt(KEY_DEFAULT_SIM, simId)
         editor.apply()
@@ -93,6 +99,7 @@ private fun read(prefs: android.content.SharedPreferences): AppSettings =
         swipeEndAction = readEnum(prefs, KEY_SWIPE_END, SwipeAction.DEFAULT_END),
         unreadReminderMinutes =
             UnreadReminder.normalize(prefs.getInt(KEY_UNREAD_REMINDER_MINUTES, UnreadReminder.DEFAULT_MINUTES)),
+        chatTextSize = readEnum(prefs, KEY_CHAT_TEXT_SIZE, ChatTextSize.NORMAL),
     )
 
 /** Неизвестное значение (старая версия, правка вручную) откатывается к умолчанию. */
@@ -114,4 +121,5 @@ private const val KEY_APP_LANGUAGE = "app_language"
 private const val KEY_SWIPE_START = "swipe_start_action"
 private const val KEY_SWIPE_END = "swipe_end_action"
 private const val KEY_UNREAD_REMINDER_MINUTES = "unread_reminder_minutes"
+private const val KEY_CHAT_TEXT_SIZE = "chat_text_size"
 private const val NO_SIM = -1

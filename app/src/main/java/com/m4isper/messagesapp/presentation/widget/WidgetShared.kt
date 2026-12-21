@@ -53,6 +53,9 @@ internal data class WidgetStrings(
     val mmsPlaceholder: String,
     val today: String,
     val yesterday: String,
+    val lockedTitle: String,
+    val lockedHint: String,
+    val markRead: String,
 )
 
 /** Пустое состояние и состояние без доступа: тап в любом месте открывает приложение. */

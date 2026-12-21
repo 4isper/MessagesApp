@@ -50,6 +50,7 @@ import com.m4isper.messagesapp.ui.components.SwipeActions
 import com.m4isper.messagesapp.ui.theme.MessagesAppTheme
 import dev.zacsweers.metrox.viewmodel.LocalMetroViewModelFactory
 import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
@@ -114,7 +115,11 @@ class MainActivity : ComponentActivity() {
                 } else {
                     SecureWindowEffect(currentSecurity.secureWindow)
                     var unlocked by remember { mutableStateOf(false) }
-                    LockOnBackground(enabled = currentSecurity.appLockEnabled) { unlocked = false }
+                    LockOnBackground(
+                        enabled = currentSecurity.appLockEnabled,
+                        timeoutSeconds = currentSecurity.lockTimeoutSeconds,
+                        onLock = { unlocked = false },
+                    )
                     CompositionLocalProvider(
                         LocalSwipeActions provides
                             SwipeActions(
@@ -167,12 +172,14 @@ class MainActivity : ComponentActivity() {
     private fun syncWidgetsAndShortcuts() {
         val graph = (applicationContext as? MessagesApplication)?.appGraph ?: return
         lifecycleScope.launch {
-            graph
-                .observeConversationList()
+            combine(
+                graph.observeConversationList(),
+                graph.observeSecurity(),
+            ) { list, security -> list.active to security.appLockEnabled }
                 .distinctUntilChanged()
-                .collect { list ->
-                    WidgetConversations.publish(applicationContext, list.active)
-                    ConversationShortcuts.update(applicationContext, list.active)
+                .collect { (active, locked) ->
+                    WidgetConversations.publish(applicationContext, active, locked)
+                    ConversationShortcuts.update(applicationContext, active, enabled = !locked)
                     MessagesWidgetProvider.refresh(applicationContext)
                 }
         }

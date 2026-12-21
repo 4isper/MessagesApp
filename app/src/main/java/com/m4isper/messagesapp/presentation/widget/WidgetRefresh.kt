@@ -19,7 +19,7 @@ internal val WIDGET_PROVIDERS: List<Class<out AppWidgetProvider>> =
  */
 internal suspend fun refreshWidgetsAndShortcuts(application: MessagesApplication) {
     val active = WidgetConversations.refresh(application)
-    ConversationShortcuts.update(application, active)
+    ConversationShortcuts.update(application, active, enabled = !WidgetConversations.isLocked(application))
     MessagesWidgetProvider.refresh(application)
 }
 
