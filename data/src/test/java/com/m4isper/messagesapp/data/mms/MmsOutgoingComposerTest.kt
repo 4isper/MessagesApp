@@ -42,7 +42,7 @@ class MmsOutgoingComposerTest {
             requireNotNull(
                 composer.compose(
                     OutgoingMms(
-                        address = MmsFixtures.RECIPIENT,
+                        addresses = listOf(MmsFixtures.RECIPIENT),
                         body = MmsFixtures.TEXT,
                         subject = MmsFixtures.SUBJECT,
                         attachments = listOf(imageAttachment()),
@@ -88,7 +88,7 @@ class MmsOutgoingComposerTest {
         val composed =
             requireNotNull(
                 composer.compose(
-                    OutgoingMms(address = MmsFixtures.RECIPIENT, attachments = listOf(pdf)),
+                    OutgoingMms(addresses = listOf(MmsFixtures.RECIPIENT), attachments = listOf(pdf)),
                     transactionId = "T-test-2",
                     dateSeconds = 10L,
                 ),
@@ -112,7 +112,7 @@ class MmsOutgoingComposerTest {
         val composed =
             requireNotNull(
                 composer.compose(
-                    OutgoingMms(address = MmsFixtures.RECIPIENT, attachments = listOf(legacy)),
+                    OutgoingMms(addresses = listOf(MmsFixtures.RECIPIENT), attachments = listOf(legacy)),
                     transactionId = "T-test-3",
                     dateSeconds = 20L,
                 ),
@@ -125,10 +125,63 @@ class MmsOutgoingComposerTest {
     }
 
     @Test
+    fun `group mms addresses every recipient in a single send request`() {
+        val second = "+79990008888"
+        val composed =
+            requireNotNull(
+                composer.compose(
+                    OutgoingMms(
+                        addresses = listOf(MmsFixtures.RECIPIENT, second, MmsFixtures.RECIPIENT),
+                        body = "Всем привет",
+                    ),
+                    transactionId = "T-group",
+                    dateSeconds = 40L,
+                ),
+            )
+
+        assertEquals(listOf(MmsFixtures.RECIPIENT, second), parse(composed.pdu).to?.map { it.string })
+    }
+
+    @Test
+    fun `subject only message composes a request without body parts`() {
+        val composed =
+            requireNotNull(
+                composer.compose(
+                    OutgoingMms(addresses = listOf(MmsFixtures.RECIPIENT), subject = MmsFixtures.SUBJECT),
+                    transactionId = "T-subject",
+                    dateSeconds = 50L,
+                ),
+            )
+
+        assertTrue(composed.parts.isEmpty())
+        val request = parse(composed.pdu)
+        assertEquals(MmsFixtures.SUBJECT, request.subject?.string)
+        assertEquals(0, request.body?.partsNum ?: 0)
+    }
+
+    @Test
+    fun `empty content or empty recipients are rejected`() {
+        assertNull(
+            composer.compose(
+                OutgoingMms(addresses = listOf(MmsFixtures.RECIPIENT)),
+                transactionId = "T-empty",
+                dateSeconds = 60L,
+            ),
+        )
+        assertNull(
+            composer.compose(
+                OutgoingMms(addresses = emptyList(), body = MmsFixtures.TEXT),
+                transactionId = "T-no-to",
+                dateSeconds = 60L,
+            ),
+        )
+    }
+
+    @Test
     fun `blank address prevents composing a send request`() {
         val composed =
             composer.compose(
-                OutgoingMms(address = " ", body = MmsFixtures.TEXT),
+                OutgoingMms(addresses = listOf(" "), body = MmsFixtures.TEXT),
                 transactionId = "T-test-4",
                 dateSeconds = 30L,
             )

@@ -5,14 +5,12 @@ import androidx.lifecycle.viewModelScope
 import com.m4isper.messagesapp.domain.conversations.draftKey
 import com.m4isper.messagesapp.domain.conversations.mergeDraftPrefill
 import com.m4isper.messagesapp.domain.conversations.simKey
-import com.m4isper.messagesapp.domain.mms.MmsLimits
 import com.m4isper.messagesapp.domain.model.AppSettings
 import com.m4isper.messagesapp.domain.model.ChatTextSize
 import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.domain.model.Message
 import com.m4isper.messagesapp.domain.model.MessageStatus
 import com.m4isper.messagesapp.domain.model.MmsAttachmentDraft
-import com.m4isper.messagesapp.domain.model.MmsAttachmentLoad
 import com.m4isper.messagesapp.domain.model.ScheduledMessage
 import com.m4isper.messagesapp.domain.model.SendFailureReason
 import com.m4isper.messagesapp.domain.model.SendMessageResult
@@ -78,6 +76,8 @@ private data class ComposerState(
     val draft: String = "",
     val attachments: List<MmsAttachmentDraft> = emptyList(),
     val isAttaching: Boolean = false,
+    val subject: String = "",
+    val subjectVisible: Boolean = false,
 )
 
 /** Почему выбранное вложение не попало в исходящую MMS. */
@@ -132,6 +132,10 @@ data class ChatUiState(
     val attachments: List<MmsAttachmentDraft> = emptyList(),
     /** Идёт чтение и сжатие выбранных файлов. */
     val isAttaching: Boolean = false,
+    /** Тема исходящей MMS (пусто — не задана). */
+    val subject: String = "",
+    /** Показывать поле темы, даже пока нет вложений. */
+    val subjectVisible: Boolean = false,
 )
 
 @OptIn(ExperimentalCoroutinesApi::class)
@@ -163,9 +167,7 @@ class ChatViewModel(
     observeSettings: ObserveSettingsUseCase,
 ) : ViewModel() {
     private val target = MutableStateFlow<ChatTarget?>(null)
-    private val draft = MutableStateFlow("")
-    private val attachments = MutableStateFlow<List<MmsAttachmentDraft>>(emptyList())
-    private val isAttaching = MutableStateFlow(false)
+    private val composerDraft = ChatComposerDraft(loadMmsAttachment)
     private val isSending = MutableStateFlow(false)
     private val event = MutableStateFlow<ChatEvent?>(null)
     private val refreshTrigger = MutableStateFlow(0)
@@ -221,8 +223,20 @@ class ChatViewModel(
     }
 
     private val composerState: Flow<ComposerState> =
-        combine(draft, attachments, isAttaching) { text, files, attaching ->
-            ComposerState(draft = text, attachments = files, isAttaching = attaching)
+        combine(
+            composerDraft.draft,
+            composerDraft.attachments,
+            composerDraft.isAttaching,
+            composerDraft.subject,
+            composerDraft.subjectVisible,
+        ) { text, files, attaching, title, showTitle ->
+            ComposerState(
+                draft = text,
+                attachments = files,
+                isAttaching = attaching,
+                subject = title,
+                subjectVisible = showTitle,
+            )
         }
 
     private val conversationState: Flow<ChatUiState> =
@@ -244,6 +258,8 @@ class ChatViewModel(
                 event = pendingEvent,
                 attachments = composer.attachments,
                 isAttaching = composer.isAttaching,
+                subject = composer.subject,
+                subjectVisible = composer.subjectVisible,
             )
         }
 
@@ -307,8 +323,7 @@ class ChatViewModel(
         }
         target.value = next
         event.value = null
-        draft.value = ""
-        attachments.value = emptyList()
+        composerDraft.clearAll()
         chosenSimId.value = null
         primeTarget(next, prefill)
         next.threadId?.let(::markRead)
@@ -325,7 +340,7 @@ class ChatViewModel(
             // Пока читали диск, пользователь мог уже начать печатать — не затираем.
             if (target.value == next) {
                 val merged = mergeDraftPrefill(stored, prefill)
-                draft.value = merged
+                composerDraft.setDraft(merged)
                 if (prefill != null && merged != stored) saveDraft(key, merged)
             }
         }
@@ -340,7 +355,7 @@ class ChatViewModel(
     }
 
     fun onDraftChange(value: String) {
-        draft.value = value
+        composerDraft.setDraft(value)
         val current = target.value ?: return
         val key = draftKey(current.threadId, current.address)
         viewModelScope.launch { saveDraft(key, value) }
@@ -348,52 +363,28 @@ class ChatViewModel(
 
     /** Читает выбранные файлы во вложения MMS, соблюдая лимиты count и payload. */
     fun addAttachments(uris: List<String>) {
-        if (uris.isEmpty() || isAttaching.value) return
+        if (uris.isEmpty() || composerDraft.isAttaching.value) return
         val opened = target.value
         viewModelScope.launch {
-            isAttaching.value = true
-            val loaded = attachments.value.toMutableList()
-            var rejected: AttachmentRejectReason? = null
-            for (uri in uris) {
-                rejected = addOneAttachment(uri, loaded, rejected)
-            }
-            if (target.value == opened) {
-                attachments.value = loaded
-                if (rejected != null) event.value = ChatEvent.AttachmentRejected(requireNotNull(rejected))
-            }
-            isAttaching.value = false
+            val rejected = composerDraft.loadAttachments(uris) { target.value == opened }
+            if (rejected != null) event.value = ChatEvent.AttachmentRejected(rejected)
         }
-    }
-
-    private suspend fun addOneAttachment(
-        uri: String,
-        loaded: MutableList<MmsAttachmentDraft>,
-        alreadyRejected: AttachmentRejectReason?,
-    ): AttachmentRejectReason? {
-        if (loaded.size >= MmsLimits.MAX_ATTACHMENTS) {
-            return alreadyRejected ?: AttachmentRejectReason.TOO_MANY
-        }
-        val failure =
-            when (val result = loadMmsAttachment(uri)) {
-                is MmsAttachmentLoad.Loaded -> addIfFits(result.attachment, loaded)
-                MmsAttachmentLoad.TooLarge -> AttachmentRejectReason.TOO_LARGE
-                MmsAttachmentLoad.Failed -> AttachmentRejectReason.FAILED
-            }
-        return alreadyRejected ?: failure
-    }
-
-    private fun addIfFits(
-        attachment: MmsAttachmentDraft,
-        loaded: MutableList<MmsAttachmentDraft>,
-    ): AttachmentRejectReason? {
-        val candidate = loaded + attachment
-        val fits = MmsLimits.fits(MmsLimits.payloadBytes(draft.value, candidate))
-        if (fits) loaded += attachment
-        return if (fits) null else AttachmentRejectReason.TOO_LARGE
     }
 
     fun removeAttachment(index: Int) {
-        attachments.value = attachments.value.filterIndexed { position, _ -> position != index }
+        composerDraft.removeAttachment(index)
+    }
+
+    fun onSubjectChange(value: String) {
+        composerDraft.setSubject(value)
+    }
+
+    fun showSubjectField() {
+        composerDraft.showSubject()
+    }
+
+    fun hideSubjectField() {
+        composerDraft.hideSubject()
     }
 
     /** Выбор SIM для текущего диалога: `null` — следовать SIM по умолчанию из настроек. */
@@ -408,15 +399,16 @@ class ChatViewModel(
         val current = target.value
         val address = current?.address
         if (current == null || address == null) return
-        val files = attachments.value
-        val hasContent = draft.value.isNotBlank() || files.isNotEmpty()
-        if (isSending.value || isAttaching.value || !hasContent) return
+        val files = composerDraft.attachments.value
+        val title = composerDraft.subject.value
+        val hasContent = composerDraft.draft.value.isNotBlank() || files.isNotEmpty() || title.isNotBlank()
+        if (isSending.value || composerDraft.isAttaching.value || !hasContent) return
         viewModelScope.launch {
             isSending.value = true
             val key = draftKey(current.threadId, address)
             val chosenSim = chosenSimId.value
             val effectiveSim = resolveEffectiveSim(chosenSim, settings.value.defaultSimId, sims.value)
-            val outcome = dispatchDraft(current, address, draft.value, files, effectiveSim)
+            val outcome = dispatchDraft(current, address, composerDraft.draft.value, files, title, effectiveSim)
             applySendOutcome(current, address, key, chosenSim, outcome.firstQueued)
             if (outcome.rejection != null) event.value = ChatEvent.SendFailed(outcome.rejection)
             isSending.value = false
@@ -428,19 +420,39 @@ class ChatViewModel(
         address: String,
         body: String,
         files: List<MmsAttachmentDraft>,
+        title: String,
+        effectiveSim: Int?,
+    ): SendOutcome =
+        if (files.isNotEmpty() || title.isNotBlank()) {
+            // MMS с несколькими адресатами уходит одной групповой MMS в общий диалог.
+            val result =
+                sendMmsUseCase(
+                    current.threadId,
+                    listOf(address) + current.extraAddresses,
+                    body,
+                    title,
+                    files,
+                    effectiveSim,
+                )
+            when (result) {
+                is SendMessageResult.Queued -> SendOutcome(firstQueued = result)
+                is SendMessageResult.Rejected -> SendOutcome(rejection = result.reason)
+            }
+        } else {
+            dispatchSms(current, address, body, effectiveSim)
+        }
+
+    private suspend fun dispatchSms(
+        current: ChatTarget,
+        address: String,
+        body: String,
         effectiveSim: Int?,
     ): SendOutcome {
         var firstQueued: SendMessageResult.Queued? = null
         var rejection: SendFailureReason? = null
         for (recipient in listOf(address) + current.extraAddresses) {
             val thread = if (recipient == address) current.threadId else null
-            val result =
-                if (files.isNotEmpty()) {
-                    sendMmsUseCase(thread, recipient, body, files, effectiveSim)
-                } else {
-                    sendMessageUseCase(thread, recipient, body, effectiveSim)
-                }
-            when (result) {
+            when (val result = sendMessageUseCase(thread, recipient, body, effectiveSim)) {
                 is SendMessageResult.Queued -> if (firstQueued == null) firstQueued = result
                 is SendMessageResult.Rejected -> if (rejection == null) rejection = result.reason
             }
@@ -456,8 +468,7 @@ class ChatViewModel(
         queued: SendMessageResult.Queued?,
     ) {
         if (queued == null) return
-        draft.value = ""
-        attachments.value = emptyList()
+        composerDraft.clearAll()
         clearDraft(key)
         if (target.value?.threadId == null) {
             target.value =
@@ -543,8 +554,10 @@ class ChatViewModel(
     fun scheduleDraftAt(sendAtMillis: Long) {
         val current = target.value
         val address = current?.address
-        val text = draft.value.trim()
-        if (current == null || address == null || attachments.value.isNotEmpty()) return
+        val text = composerDraft.draft.value.trim()
+        val hasMmsFields =
+            composerDraft.attachments.value.isNotEmpty() || composerDraft.subject.value.isNotBlank()
+        if (current == null || address == null || hasMmsFields) return
         if (text.isEmpty() || sendAtMillis <= System.currentTimeMillis()) return
         val message =
             ScheduledMessage(
@@ -555,7 +568,7 @@ class ChatViewModel(
                 subscriptionId = resolveEffectiveSim(chosenSimId.value, settings.value.defaultSimId, sims.value),
                 threadId = current.threadId,
             )
-        draft.value = ""
+        composerDraft.setDraft("")
         viewModelScope.launch {
             addScheduledMessage(message)
             alarmScheduler.schedule(message)
@@ -583,8 +596,8 @@ class ChatViewModel(
     ) {
         if (prefill.isNullOrBlank()) return
         val key = draftKey(next.threadId, next.address)
-        val merged = mergeDraftPrefill(draft.value, prefill)
-        draft.value = merged
+        val merged = mergeDraftPrefill(composerDraft.draft.value, prefill)
+        composerDraft.setDraft(merged)
         viewModelScope.launch { saveDraft(key, merged) }
     }
 

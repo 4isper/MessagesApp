@@ -44,19 +44,22 @@ class MmsSenderDataSource(
 
     override suspend fun send(
         threadId: Long?,
-        address: String,
+        addresses: List<String>,
         body: String,
+        subject: String,
         attachments: List<MmsAttachmentDraft>,
         subscriptionId: Int?,
     ): SendMessageResult =
         withContext(Dispatchers.IO) {
             val requestId = UUID.randomUUID().toString()
-            val draft = OutgoingMms(address = address, body = body, attachments = attachments)
+            val recipients = addresses.map { it.trim() }.filter { it.isNotEmpty() }.distinct()
+            val title = subject.trim()
+            val draft = OutgoingMms(addresses = recipients, body = body, subject = title, attachments = attachments)
             val composed = composer.compose(draft, transactionIdOf(requestId), currentEpochSeconds())
-            val resolvedThread = threadId?.takeIf { it > 0 } ?: store.threadIdFor(address)
+            val resolvedThread = threadId?.takeIf { it > 0 } ?: store.threadIdFor(recipients)
             when {
                 composed == null || resolvedThread == null -> SendMessageResult.Rejected(SendFailureReason.FAILED)
-                else -> startSend(composed, resolvedThread, requestId, address, subscriptionId)
+                else -> startSend(composed, resolvedThread, requestId, recipients, title, subscriptionId)
             }
         }
 
@@ -64,10 +67,12 @@ class MmsSenderDataSource(
         composed: ComposedMms,
         threadId: Long,
         requestId: String,
-        address: String,
+        addresses: List<String>,
+        subject: String,
         subscriptionId: Int?,
     ): SendMessageResult {
-        val inserted = runCatching { store.insertOutbox(composed, threadId, address, subscriptionId) }
+        val primary = addresses.firstOrNull().orEmpty()
+        val inserted = runCatching { store.insertOutbox(composed, threadId, addresses, subject, subscriptionId) }
         val mmsId = inserted.getOrNull()
         val file = mmsOutgoingFileFor(context, requestId)
         return when {
@@ -84,7 +89,7 @@ class MmsSenderDataSource(
                         filePath = file.absolutePath,
                         mmsRowId = mmsId,
                         threadId = threadId,
-                        address = address,
+                        address = primary,
                         subscriptionId = subscriptionId,
                         attempts = 1,
                     )

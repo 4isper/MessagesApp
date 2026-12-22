@@ -53,9 +53,9 @@ data class MmsAttachmentDraft(
         get() = contentType.startsWith("image/")
 }
 
-/** Исходящая MMS: один получатель, текст и вложения (тема в интерфейсе пока не задаётся). */
+/** Исходящая MMS: получатели (один или группа), тема, текст и вложения. */
 data class OutgoingMms(
-    val address: String,
+    val addresses: List<String>,
     val body: String = "",
     val subject: String = "",
     val attachments: List<MmsAttachmentDraft> = emptyList(),

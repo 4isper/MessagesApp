@@ -55,6 +55,7 @@ import kotlinx.coroutines.test.runTest
 import kotlinx.coroutines.test.setMain
 import org.junit.After
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Before
@@ -193,8 +194,9 @@ class ChatViewModelTest {
             assertTrue(sender.sent.isEmpty())
             val call = mmsSender.sent.single()
             assertEquals(7L, call.threadId)
-            assertEquals("+79990001122", call.address)
+            assertEquals(listOf("+79990001122"), call.addresses)
             assertEquals("Подпись", call.body)
+            assertEquals("", call.subject)
             assertEquals(listOf(attachment), call.attachments)
             assertNull(call.subscriptionId)
             assertEquals("", viewModel.uiState.value.draft)
@@ -339,10 +341,143 @@ class ChatViewModelTest {
         }
 
     @Test
+    fun `subject only send uses mms sender and clears subject and field`() =
+        runTest {
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            viewModel.open(threadId = 7L, address = "+79990001122", title = "Контакт", contactId = null)
+            advanceUntilIdle()
+            viewModel.showSubjectField()
+            advanceUntilIdle()
+            assertTrue(viewModel.uiState.value.subjectVisible)
+            viewModel.onSubjectChange("Тема")
+            advanceUntilIdle()
+
+            viewModel.send()
+            advanceUntilIdle()
+
+            assertTrue(sender.sent.isEmpty())
+            val call = mmsSender.sent.single()
+            assertEquals(listOf("+79990001122"), call.addresses)
+            assertEquals("", call.body)
+            assertEquals("Тема", call.subject)
+            assertTrue(call.attachments.isEmpty())
+            assertEquals("", viewModel.uiState.value.subject)
+            assertFalse(viewModel.uiState.value.subjectVisible)
+        }
+
+    @Test
+    fun `subject with text switches to mms and hide returns to sms`() =
+        runTest {
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            viewModel.open(threadId = 7L, address = "+79990001122", title = "Контакт", contactId = null)
+            advanceUntilIdle()
+            viewModel.onDraftChange("Текст")
+            viewModel.onSubjectChange("Тема")
+            advanceUntilIdle()
+
+            viewModel.send()
+            advanceUntilIdle()
+
+            assertTrue(sender.sent.isEmpty())
+            assertEquals("Тема", mmsSender.sent.single().subject)
+            assertEquals("Текст", mmsSender.sent.single().body)
+
+            viewModel.onDraftChange("Обычное")
+            viewModel.onSubjectChange("Убрать")
+            viewModel.hideSubjectField()
+            advanceUntilIdle()
+            assertEquals("", viewModel.uiState.value.subject)
+            assertFalse(viewModel.uiState.value.subjectVisible)
+            viewModel.send()
+            advanceUntilIdle()
+
+            assertEquals(1, mmsSender.sent.size)
+            assertEquals("Обычное", sender.sent.single().body)
+        }
+
+    @Test
+    fun `group mms with extra addresses is sent once to every recipient`() =
+        runTest {
+            attachmentLoader.results["content://pick/1"] = MmsAttachmentLoad.Loaded(smallAttachment())
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            viewModel.open(
+                threadId = 7L,
+                address = "+79990001122",
+                title = "Группа",
+                contactId = null,
+                extraAddresses = listOf("+79990003344"),
+            )
+            advanceUntilIdle()
+            viewModel.addAttachments(listOf("content://pick/1"))
+            advanceUntilIdle()
+
+            viewModel.send()
+            advanceUntilIdle()
+
+            assertTrue(sender.sent.isEmpty())
+            val call = mmsSender.sent.single()
+            assertEquals(7L, call.threadId)
+            assertEquals(listOf("+79990001122", "+79990003344"), call.addresses)
+            assertTrue(
+                viewModel.uiState.value.attachments
+                    .isEmpty(),
+            )
+        }
+
+    @Test
+    fun `new multi address mms switches to the created group thread`() =
+        runTest {
+            attachmentLoader.results["content://pick/1"] = MmsAttachmentLoad.Loaded(smallAttachment())
+            mmsSender.nextThreadId = 88L
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            viewModel.open(
+                threadId = null,
+                address = "+79990001122",
+                title = "+79990001122, +79990003344",
+                contactId = null,
+                extraAddresses = listOf("+79990003344"),
+            )
+            advanceUntilIdle()
+            viewModel.addAttachments(listOf("content://pick/1"))
+            advanceUntilIdle()
+
+            viewModel.send()
+            advanceUntilIdle()
+
+            val call = mmsSender.sent.single()
+            assertNull(call.threadId)
+            assertEquals(listOf("+79990001122", "+79990003344"), call.addresses)
+            assertEquals(88L, viewModel.uiState.value.threadId)
+        }
+
+    @Test
+    fun `scheduleDraft ignores drafts with subject`() =
+        runTest {
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            viewModel.open(threadId = 7L, address = "+79990001122", title = "Контакт", contactId = null)
+            advanceUntilIdle()
+            viewModel.onDraftChange("Позже")
+            viewModel.onSubjectChange("Тема")
+            advanceUntilIdle()
+
+            viewModel.scheduleDraft(3_600_000L)
+            advanceUntilIdle()
+
+            assertTrue(scheduled.state.value.isEmpty())
+            assertEquals("Позже", viewModel.uiState.value.draft)
+            assertEquals("Тема", viewModel.uiState.value.subject)
+        }
+
+    @Test
     fun `rejected mms send keeps draft and attachments for another attempt`() =
         runTest {
             attachmentLoader.results["content://pick/1"] = MmsAttachmentLoad.Loaded(smallAttachment())
-            mmsSender.sendResult = { _, _, _ -> SendMessageResult.Rejected(SendFailureReason.FAILED) }
+            mmsSender.sendResult = { _, _, _, _ -> SendMessageResult.Rejected(SendFailureReason.FAILED) }
             val viewModel = createViewModel()
             collectState(viewModel)
             viewModel.open(threadId = 7L, address = "+79990001122", title = "Контакт", contactId = null)

@@ -76,8 +76,9 @@ class FakeMessageSender : MessageSender {
 
 data class SentMmsCall(
     val threadId: Long?,
-    val address: String,
+    val addresses: List<String>,
     val body: String,
+    val subject: String,
     val attachments: List<MmsAttachmentDraft>,
     val subscriptionId: Int?,
 )
@@ -88,7 +89,7 @@ class FakeMmsSender : MmsSender {
     val dispatched = mutableListOf<MmsSendRequest>()
     val completed = mutableListOf<MmsSendRequest>()
     var nextThreadId: Long = 100L
-    var sendResult: (String, String, List<MmsAttachmentDraft>) -> SendMessageResult = { _, _, _ ->
+    var sendResult: (List<String>, String, String, List<MmsAttachmentDraft>) -> SendMessageResult = { _, _, _, _ ->
         SendMessageResult.Queued(nextThreadId)
     }
     var resendResult: (Message) -> SendMessageResult = { message -> SendMessageResult.Queued(message.threadId) }
@@ -97,13 +98,14 @@ class FakeMmsSender : MmsSender {
 
     override suspend fun send(
         threadId: Long?,
-        address: String,
+        addresses: List<String>,
         body: String,
+        subject: String,
         attachments: List<MmsAttachmentDraft>,
         subscriptionId: Int?,
     ): SendMessageResult {
-        sent += SentMmsCall(threadId, address, body, attachments, subscriptionId)
-        return sendResult(address, body, attachments)
+        sent += SentMmsCall(threadId, addresses, body, subject, attachments, subscriptionId)
+        return sendResult(addresses, body, subject, attachments)
     }
 
     override suspend fun resend(

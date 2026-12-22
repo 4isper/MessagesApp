@@ -10,13 +10,15 @@ import com.m4isper.messagesapp.domain.model.SendMessageResult
 interface MmsSender {
     /**
      * Кладёт исходящую MMS в outbox провайдера и просит системный MmsService
-     * отправить её. [threadId] равен `null` для нового диалога.
+     * отправить её. [threadId] равен `null` для нового диалога; несколько
+     * адресов уходят одной групповой MMS.
      */
     suspend fun send(
         threadId: Long?,
-        address: String,
+        addresses: List<String>,
         body: String,
-        attachments: List<MmsAttachmentDraft>,
+        subject: String = "",
+        attachments: List<MmsAttachmentDraft> = emptyList(),
         subscriptionId: Int? = null,
     ): SendMessageResult
 

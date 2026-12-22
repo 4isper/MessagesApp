@@ -48,8 +48,9 @@ class RetryMessageUseCaseTest {
 
         override suspend fun send(
             threadId: Long?,
-            address: String,
+            addresses: List<String>,
             body: String,
+            subject: String,
             attachments: List<MmsAttachmentDraft>,
             subscriptionId: Int?,
         ): SendMessageResult = result

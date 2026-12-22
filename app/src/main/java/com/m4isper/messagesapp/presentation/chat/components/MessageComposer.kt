@@ -20,6 +20,7 @@ import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.Send
 import androidx.compose.material.icons.filled.AttachFile
+import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.Quickreply
 import androidx.compose.material.icons.filled.ScheduleSend
 import androidx.compose.material3.FilledIconButton
@@ -66,6 +67,10 @@ fun MessageComposer(
     isAttaching: Boolean = false,
     onAttachClick: (() -> Unit)? = null,
     onRemoveAttachment: (Int) -> Unit = {},
+    subject: String = "",
+    subjectVisible: Boolean = false,
+    onSubjectChange: (String) -> Unit = {},
+    onHideSubject: (() -> Unit)? = null,
 ) {
     val spacing = LocalSpacing.current
     Surface(
@@ -81,6 +86,13 @@ fun MessageComposer(
             if (attachments.isNotEmpty()) {
                 DraftAttachmentStrip(attachments = attachments, onRemove = onRemoveAttachment)
             }
+            if (subjectVisible) {
+                SubjectField(
+                    subject = subject,
+                    onSubjectChange = onSubjectChange,
+                    onHideSubject = onHideSubject,
+                )
+            }
             ComposerRow(
                 draft = draft,
                 onDraftChange = onDraftChange,
@@ -90,10 +102,11 @@ fun MessageComposer(
                 onTemplatesClick = onTemplatesClick,
                 onScheduleClick = onScheduleClick,
                 hasAttachments = attachments.isNotEmpty(),
+                hasSubject = subject.isNotBlank(),
                 isAttaching = isAttaching,
                 onAttachClick = onAttachClick,
             )
-            if (attachments.isEmpty() && draft.isNotBlank()) {
+            if (attachments.isEmpty() && subject.isBlank() && draft.isNotBlank()) {
                 SmsCounterLine(draft = draft)
             }
         }
@@ -111,6 +124,7 @@ private fun ComposerRow(
     onTemplatesClick: (() -> Unit)?,
     onScheduleClick: (() -> Unit)?,
     hasAttachments: Boolean,
+    hasSubject: Boolean,
     isAttaching: Boolean,
     onAttachClick: (() -> Unit)?,
 ) {
@@ -174,7 +188,7 @@ private fun ComposerRow(
         Spacer(modifier = Modifier.width(spacing.s))
         FilledIconButton(
             onClick = onSend,
-            enabled = (draft.isNotBlank() || hasAttachments) && !sending && !isAttaching,
+            enabled = (draft.isNotBlank() || hasAttachments || hasSubject) && !sending && !isAttaching,
             shape = CircleShape,
             modifier = Modifier.size(SEND_BUTTON_SIZE).testTag("chat_send"),
         ) {
@@ -184,6 +198,44 @@ private fun ComposerRow(
             )
         }
     }
+}
+
+/** Необязательная тема MMS над полем ввода; крестик прячет и очищает её. */
+@Composable
+private fun SubjectField(
+    subject: String,
+    onSubjectChange: (String) -> Unit,
+    onHideSubject: (() -> Unit)?,
+) {
+    val spacing = LocalSpacing.current
+    OutlinedTextField(
+        value = subject,
+        onValueChange = onSubjectChange,
+        placeholder = { Text(stringResource(R.string.chat_mms_subject)) },
+        singleLine = true,
+        shape = MaterialTheme.shapes.large,
+        trailingIcon =
+            if (onHideSubject != null) {
+                {
+                    IconButton(
+                        onClick = onHideSubject,
+                        modifier = Modifier.size(ACTION_BUTTON_SIZE).testTag("chat_subject_close"),
+                    ) {
+                        Icon(
+                            imageVector = Icons.Filled.Close,
+                            contentDescription = stringResource(R.string.action_close),
+                        )
+                    }
+                }
+            } else {
+                null
+            },
+        modifier =
+            Modifier
+                .fillMaxWidth()
+                .padding(horizontal = spacing.m, vertical = spacing.xs)
+                .testTag("chat_subject"),
+    )
 }
 
 /** Счётчик SMS под полем ввода: части и остаток символов в последней части. */

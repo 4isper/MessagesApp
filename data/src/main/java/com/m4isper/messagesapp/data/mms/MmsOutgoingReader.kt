@@ -26,11 +26,11 @@ internal class MmsOutgoingReader(
         fallbackAddress: String,
     ): OutgoingMms? {
         val subject = readSubject(mmsId)
-        val address = readAddress(mmsId).ifBlank { fallbackAddress.trim() }
-        val parts = if (subject != null && address.isNotEmpty()) readParts(mmsId) else null
+        val addresses = readAddresses(mmsId).ifEmpty { listOf(fallbackAddress.trim()).filter { it.isNotEmpty() } }
+        val parts = if (subject != null && addresses.isNotEmpty()) readParts(mmsId) else null
         return if (subject != null && parts != null) {
             OutgoingMms(
-                address = address,
+                addresses = addresses,
                 body = parts.texts.joinToString(separator = "\n"),
                 subject = subject,
                 attachments = parts.attachments,
@@ -45,7 +45,7 @@ internal class MmsOutgoingReader(
             if (cursor.moveToFirst()) cursor.getString(0).orEmpty().trim() else null
         }
 
-    private fun readAddress(mmsId: Long): String {
+    private fun readAddresses(mmsId: Long): List<String> {
         val addresses = mutableListOf<Pair<Int, String>>()
         query(Uri.parse("content://mms/$mmsId/addr"), arrayOf(ADDRESS, TYPE)) { cursor ->
             while (cursor.moveToNext()) {
@@ -53,8 +53,8 @@ internal class MmsOutgoingReader(
                 if (value.isNotEmpty()) addresses += cursor.getInt(1) to value
             }
         }
-        return addresses.firstOrNull { (type, _) -> type == PduHeaders.TO }?.second
-            ?: addresses.firstOrNull()?.second.orEmpty()
+        val to = addresses.filter { (type, _) -> type == PduHeaders.TO }.map { (_, value) -> value }.distinct()
+        return to.ifEmpty { addresses.map { (_, value) -> value }.distinct() }
     }
 
     private fun readParts(mmsId: Long): Parts? {

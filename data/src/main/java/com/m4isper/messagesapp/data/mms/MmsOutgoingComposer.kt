@@ -37,9 +37,15 @@ class MmsOutgoingComposer(
         transactionId: String,
         dateSeconds: Long,
     ): ComposedMms? {
-        if (mms.address.isBlank() || (mms.body.isEmpty() && mms.attachments.isEmpty())) return null
+        val addresses =
+            mms.addresses
+                .map { it.trim() }
+                .filter { it.isNotEmpty() }
+                .distinct()
+        val hasContent = mms.body.isNotEmpty() || mms.subject.isNotBlank() || mms.attachments.isNotEmpty()
+        if (addresses.isEmpty() || !hasContent) return null
         val parts = partsOf(mms)
-        val pdu = runCatching { composePdu(mms, parts, transactionId, dateSeconds) }.getOrNull()
+        val pdu = runCatching { composePdu(mms, addresses, parts, transactionId, dateSeconds) }.getOrNull()
         val valid = pdu != null && pdu.size in 1..MAX_OUTGOING_PDU_BYTES
         return if (valid) {
             ComposedMms(
@@ -55,6 +61,7 @@ class MmsOutgoingComposer(
 
     private fun composePdu(
         mms: OutgoingMms,
+        addresses: List<String>,
         parts: List<MmsPartData>,
         transactionId: String,
         dateSeconds: Long,
@@ -64,7 +71,7 @@ class MmsOutgoingComposer(
                 setTransactionId(transactionId.toByteArray(Charsets.UTF_8))
                 setDate(dateSeconds)
                 setMessageClass(PduHeaders.MESSAGE_CLASS_PERSONAL_STR.toByteArray(Charsets.UTF_8))
-                addTo(EncodedStringValue(mms.address))
+                addresses.forEach { address -> addTo(EncodedStringValue(address)) }
                 if (mms.subject.isNotBlank()) setSubject(EncodedStringValue(mms.subject.trim()))
             }
         val body = PduBody()

@@ -332,7 +332,7 @@ fun ChatScreen(
                         null
                     },
                 onScheduleClick =
-                    if (uiState.draft.isNotBlank() && uiState.attachments.isEmpty()) {
+                    if (uiState.draft.isNotBlank() && uiState.attachments.isEmpty() && uiState.subject.isBlank()) {
                         { scheduleOpen = true }
                     } else {
                         null
@@ -341,6 +341,10 @@ fun ChatScreen(
                 isAttaching = uiState.isAttaching,
                 onAttachClick = { attachmentSheetOpen = true },
                 onRemoveAttachment = viewModel::removeAttachment,
+                subject = uiState.subject,
+                subjectVisible = uiState.subjectVisible,
+                onSubjectChange = viewModel::onSubjectChange,
+                onHideSubject = viewModel::hideSubjectField,
             )
         },
         snackbarHost = { SnackbarHost(snackbarHostState) },
@@ -468,6 +472,10 @@ fun ChatScreen(
             onFile = {
                 attachmentSheetOpen = false
                 filePicker.launch(arrayOf("*/*"))
+            },
+            onSubject = {
+                attachmentSheetOpen = false
+                viewModel.showSubjectField()
             },
             onDismiss = { attachmentSheetOpen = false },
         )
@@ -607,6 +615,10 @@ private fun ChatBottomBar(
     isAttaching: Boolean,
     onAttachClick: () -> Unit,
     onRemoveAttachment: (Int) -> Unit,
+    subject: String,
+    subjectVisible: Boolean,
+    onSubjectChange: (String) -> Unit,
+    onHideSubject: () -> Unit,
 ) {
     ReadingWidth {
         Column {
@@ -634,6 +646,10 @@ private fun ChatBottomBar(
                 isAttaching = isAttaching,
                 onAttachClick = onAttachClick,
                 onRemoveAttachment = onRemoveAttachment,
+                subject = subject,
+                subjectVisible = subjectVisible,
+                onSubjectChange = onSubjectChange,
+                onHideSubject = onHideSubject,
             )
         }
     }

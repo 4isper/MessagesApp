@@ -10,6 +10,7 @@ import com.m4isper.messagesapp.domain.repository.MmsSender
 import kotlinx.coroutines.test.runTest
 import org.junit.jupiter.api.Assertions.assertEquals
 import org.junit.jupiter.api.Assertions.assertNull
+import org.junit.jupiter.api.Assertions.assertTrue
 import org.junit.jupiter.api.Test
 
 class SendMmsUseCaseTest {
@@ -20,20 +21,22 @@ class SendMmsUseCaseTest {
 
         data class Call(
             val threadId: Long?,
-            val address: String,
+            val addresses: List<String>,
             val body: String,
+            val subject: String,
             val attachments: List<MmsAttachmentDraft>,
             val subscriptionId: Int?,
         )
 
         override suspend fun send(
             threadId: Long?,
-            address: String,
+            addresses: List<String>,
             body: String,
+            subject: String,
             attachments: List<MmsAttachmentDraft>,
             subscriptionId: Int?,
         ): SendMessageResult {
-            lastCall = Call(threadId, address, body, attachments, subscriptionId)
+            lastCall = Call(threadId, addresses, body, subject, attachments, subscriptionId)
             return result
         }
 
@@ -63,7 +66,7 @@ class SendMmsUseCaseTest {
             val result =
                 SendMmsUseCase(sender)(
                     threadId = 1L,
-                    address = "+79990001122",
+                    addresses = listOf("+79990001122"),
                     body = "  ",
                     attachments = emptyList(),
                 )
@@ -79,7 +82,7 @@ class SendMmsUseCaseTest {
             val result =
                 SendMmsUseCase(sender)(
                     threadId = 1L,
-                    address = "+79990001122",
+                    addresses = listOf("+79990001122"),
                     body = " ",
                     attachments = listOf(file),
                 )
@@ -95,7 +98,7 @@ class SendMmsUseCaseTest {
             val result =
                 SendMmsUseCase(sender)(
                     threadId = null,
-                    address = " ",
+                    addresses = listOf(" "),
                     body = "Привет",
                     attachments = emptyList(),
                 )
@@ -111,7 +114,7 @@ class SendMmsUseCaseTest {
             val result =
                 SendMmsUseCase(sender)(
                     threadId = 1L,
-                    address = "+79990001122",
+                    addresses = listOf("+79990001122"),
                     body = "Ещё байт",
                     attachments = listOf(huge),
                 )
@@ -126,15 +129,36 @@ class SendMmsUseCaseTest {
             val file = attachment()
             SendMmsUseCase(sender)(
                 threadId = 7L,
-                address = " +79990001122 ",
+                addresses = listOf(" +79990001122 ", "+79990002233", "", "+79990002233"),
                 body = "  Привет  ",
+                subject = "  Тема  ",
                 attachments = listOf(file),
                 subscriptionId = 5,
             )
             val call = requireNotNull(sender.lastCall)
             assertEquals(7L, call.threadId)
-            assertEquals("+79990001122", call.address)
+            assertEquals(listOf("+79990001122", "+79990002233"), call.addresses)
             assertEquals("Привет", call.body)
+            assertEquals("Тема", call.subject)
             assertEquals(5, call.subscriptionId)
+        }
+
+    @Test
+    fun `subject only mms is allowed and trimmed`() =
+        runTest {
+            val sender = RecordingMmsSender()
+            val result =
+                SendMmsUseCase(sender)(
+                    threadId = 7L,
+                    addresses = listOf("+79990001122"),
+                    body = "",
+                    subject = "  Тема  ",
+                    attachments = emptyList(),
+                )
+            assertEquals(SendMessageResult.Queued(7L), result)
+            val call = requireNotNull(sender.lastCall)
+            assertEquals("Тема", call.subject)
+            assertEquals("", call.body)
+            assertTrue(call.attachments.isEmpty())
         }
 }

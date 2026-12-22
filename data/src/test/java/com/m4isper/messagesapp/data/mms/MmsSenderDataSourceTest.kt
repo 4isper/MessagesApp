@@ -5,6 +5,7 @@ import android.content.ContentValues
 import android.net.Uri
 import android.provider.Telephony
 import android.telephony.SmsManager
+import com.m4isper.messagesapp.data.mmslib.pdu.CharacterSets
 import com.m4isper.messagesapp.data.mmslib.pdu.PduHeaders
 import com.m4isper.messagesapp.data.mmslib.pdu.PduParser
 import com.m4isper.messagesapp.data.mmslib.pdu.SendReq
@@ -196,8 +197,9 @@ class MmsSenderDataSourceTest {
             val result =
                 sender.send(
                     threadId = 42L,
-                    address = MmsFixtures.RECIPIENT,
+                    addresses = listOf(MmsFixtures.RECIPIENT),
                     body = MmsFixtures.TEXT,
+                    subject = MmsFixtures.SUBJECT,
                     attachments = listOf(imageAttachment()),
                     subscriptionId = 5,
                 )
@@ -207,6 +209,8 @@ class MmsSenderDataSourceTest {
             assertEquals(Telephony.Mms.MESSAGE_BOX_OUTBOX, main.getAsInteger(Telephony.Mms.MESSAGE_BOX))
             assertEquals(42L, main.getAsLong(Telephony.Mms.THREAD_ID))
             assertEquals("application/vnd.wap.multipart.related", main.getAsString(Telephony.Mms.CONTENT_TYPE))
+            assertEquals(MmsFixtures.SUBJECT, main.getAsString(Telephony.Mms.SUBJECT))
+            assertEquals(CharacterSets.UTF_8, main.getAsInteger(Telephony.Mms.SUBJECT_CHARSET))
             assertEquals(PduHeaders.MESSAGE_TYPE_SEND_REQ, main.getAsInteger(Telephony.Mms.MESSAGE_TYPE))
             assertEquals(0, main.getAsInteger(Telephony.Mms.TEXT_ONLY))
             assertEquals(1, main.getAsInteger(Telephony.Mms.READ))
@@ -247,8 +251,9 @@ class MmsSenderDataSourceTest {
             val result =
                 sender.send(
                     threadId = null,
-                    address = MmsFixtures.SENDER,
+                    addresses = listOf(MmsFixtures.SENDER),
                     body = "Привет",
+                    subject = "",
                     attachments = emptyList(),
                     subscriptionId = null,
                 )
@@ -271,7 +276,7 @@ class MmsSenderDataSourceTest {
             mainInsertDenied = true
 
             val result =
-                sender.send(42L, MmsFixtures.RECIPIENT, MmsFixtures.TEXT, listOf(imageAttachment()), null)
+                sender.send(42L, listOf(MmsFixtures.RECIPIENT), MmsFixtures.TEXT, "", listOf(imageAttachment()), null)
 
             assertEquals(SendMessageResult.Rejected(SendFailureReason.NOT_DEFAULT_SMS_APP), result)
             assertTrue(dispatcher.calls.isEmpty())
@@ -283,7 +288,7 @@ class MmsSenderDataSourceTest {
             dispatcher.result = false
 
             val result =
-                sender.send(42L, MmsFixtures.RECIPIENT, MmsFixtures.TEXT, listOf(imageAttachment()), null)
+                sender.send(42L, listOf(MmsFixtures.RECIPIENT), MmsFixtures.TEXT, "", listOf(imageAttachment()), null)
 
             assertEquals(SendMessageResult.Rejected(SendFailureReason.FAILED), result)
             assertTrue(deletedUris().contains("content://mms/501"))
@@ -301,11 +306,57 @@ class MmsSenderDataSourceTest {
             partInsertFails = true
 
             val result =
-                sender.send(42L, MmsFixtures.RECIPIENT, MmsFixtures.TEXT, listOf(imageAttachment()), null)
+                sender.send(42L, listOf(MmsFixtures.RECIPIENT), MmsFixtures.TEXT, "", listOf(imageAttachment()), null)
 
             assertEquals(SendMessageResult.Rejected(SendFailureReason.FAILED), result)
             assertTrue(deletedUris().contains("content://mms/501"))
             assertTrue(dispatcher.calls.isEmpty())
+        }
+
+    @Test
+    fun `group mms stores every recipient and dispatches one request to all`() =
+        runTest {
+            val second = "+79990008888"
+            val result =
+                sender.send(
+                    threadId = 42L,
+                    addresses = listOf(MmsFixtures.RECIPIENT, second, MmsFixtures.RECIPIENT),
+                    body = "Всем привет",
+                    subject = "Группа",
+                    attachments = listOf(imageAttachment()),
+                    subscriptionId = null,
+                )
+
+            assertEquals(SendMessageResult.Queued(42L), result)
+            assertEquals("Группа", mainRow().getAsString(Telephony.Mms.SUBJECT))
+            val addressRows = insertsEndingWith("/addr")
+            assertEquals(
+                listOf(MmsFixtures.RECIPIENT, second),
+                addressRows.map { row -> row.getAsString(Telephony.Mms.Addr.ADDRESS) },
+            )
+            assertEquals(
+                listOf(PduHeaders.TO, PduHeaders.TO),
+                addressRows.map { row -> row.getAsInteger(Telephony.Mms.Addr.TYPE) },
+            )
+            val call = dispatcher.calls.single()
+            assertEquals(MmsFixtures.RECIPIENT, call.request.address)
+            val pdu = PduParser(call.bytes, true).parse() as SendReq
+            assertEquals(listOf(MmsFixtures.RECIPIENT, second), pdu.to?.map { it.string })
+            assertEquals("Группа", pdu.subject?.string)
+        }
+
+    @Test
+    fun `failed group mms keeps every recipient on resend`() =
+        runTest {
+            storedMmsParts()
+            val second = "+79990008888"
+            addresses[502L] = listOf(MmsFixtures.RECIPIENT to PduHeaders.TO, second to PduHeaders.TO)
+
+            val result = sender.resend(failedMmsMessage(), subscriptionId = null)
+
+            assertEquals(SendMessageResult.Queued(42L), result)
+            val pdu = PduParser(dispatcher.calls.single().bytes, true).parse() as SendReq
+            assertEquals(listOf(MmsFixtures.RECIPIENT, second), pdu.to?.map { it.string })
         }
 
     @Test

@@ -9,6 +9,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.Subject
 import androidx.compose.material.icons.filled.AttachFile
 import androidx.compose.material.icons.filled.Image
 import androidx.compose.material3.Icon
@@ -34,6 +35,7 @@ import com.m4isper.messagesapp.ui.theme.LocalSpacing
 fun AttachmentSheet(
     onPhoto: () -> Unit,
     onFile: () -> Unit,
+    onSubject: () -> Unit,
     onDismiss: () -> Unit,
 ) {
     val spacing = LocalSpacing.current
@@ -57,6 +59,12 @@ fun AttachmentSheet(
                 icon = Icons.Filled.AttachFile,
                 testTag = "attach_file",
                 onClick = onFile,
+            )
+            AttachmentOption(
+                label = stringResource(R.string.chat_mms_subject),
+                icon = Icons.AutoMirrored.Filled.Subject,
+                testTag = "attach_subject",
+                onClick = onSubject,
             )
         }
     }
