@@ -5,6 +5,7 @@ plugins {
     alias(libs.plugins.metro)
     alias(libs.plugins.detekt)
     alias(libs.plugins.ktlint)
+    alias(libs.plugins.androidx.baselineprofile)
 }
 
 // Имя приложения в именах собранных файлов — константой: чтение rootProject.name
@@ -88,6 +89,7 @@ androidComponents {
 dependencies {
     implementation(project(":domain"))
     implementation(project(":data"))
+    baselineProfile(project(":baselineprofile"))
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.lifecycle.runtime.ktx)
     implementation(libs.androidx.lifecycle.runtime.compose)
