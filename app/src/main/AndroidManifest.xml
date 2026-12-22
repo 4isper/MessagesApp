@@ -150,6 +150,27 @@
                 android:resource="@xml/messages_widget_info" />
         </receiver>
 
+        <!-- Результат системной загрузки MMS (PendingIntent из MmsService) и повтор после MMS_ERROR_RETRY. -->
+        <receiver
+            android:name=".presentation.incoming.MmsDownloadReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.m4isper.messagesapp.action.MMS_DOWNLOAD_RESULT" />
+                <action android:name="com.m4isper.messagesapp.action.MMS_DOWNLOAD_RETRY" />
+            </intent-filter>
+        </receiver>
+
+        <!-- Временные PDU-файлы для обмена с телефонным процессом: только чтение/запись по grant. -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.mmsfiles"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/mms_file_paths" />
+        </provider>
+
         <!-- Настройка виджета: выбор закреплённого диалога или последних переписок. -->
         <activity
             android:name=".presentation.widget.WidgetConfigActivity"

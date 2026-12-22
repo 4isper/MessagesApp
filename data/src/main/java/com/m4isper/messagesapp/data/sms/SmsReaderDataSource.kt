@@ -195,10 +195,11 @@ class SmsReaderDataSource(
         val subject = cursor.stringOrNull(SmsColumns.MMS_SUBJECT).orEmpty().trim()
         val parts = loadMmsParts(id)
         val body = listOf(subject, parts.text).filter { it.isNotEmpty() }.joinToString(separator = "\n")
+        val box = cursor.intOrZero(SmsColumns.MMS_MESSAGE_BOX)
         return Message(
             id = id,
             threadId = cursor.longOrZero(SmsColumns.THREAD_ID),
-            address = "",
+            address = readMmsAddress(resolver, id, box),
             body = body,
             // Провайдер MMS хранит дату в секундах, SMS — в миллисекундах.
             timestampMillis = cursor.longOrZero(SmsColumns.DATE) * MILLIS_PER_SECOND,

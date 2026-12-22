@@ -334,6 +334,36 @@ class SmsReaderDataSourceTest {
     }
 
     @Test
+    fun `mms sender address is read from the addr table`() {
+        provider.onQuery = { call ->
+            when (call.uri.toString()) {
+                "content://sms" -> null
+                "content://mms" ->
+                    cursorOf(
+                        mmsRow(
+                            id = 5,
+                            box = SmsColumns.MMS_BOX_INBOX,
+                            dateSeconds = 10,
+                            subject = "Тема",
+                            read = 0,
+                        ),
+                    )
+                "content://mms/part" -> null
+                "content://mms/5/addr" ->
+                    cursorOf(
+                        mapOf("address" to ADDRESS, "type" to 137),
+                        mapOf("address" to "1010", "type" to 151),
+                    )
+                else -> null
+            }
+        }
+
+        val mms = reader.loadMessages(7L).single()
+
+        assertEquals(ADDRESS, mms.address)
+    }
+
+    @Test
     fun `mms message boxes map to directions and statuses`() {
         provider.onQuery = { call ->
             if (call.uri.toString() == "content://mms") {

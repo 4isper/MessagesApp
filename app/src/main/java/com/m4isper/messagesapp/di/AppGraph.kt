@@ -4,6 +4,7 @@ import android.app.Application
 import android.content.Context
 import com.m4isper.messagesapp.data.contacts.ContactsLookupDataSource
 import com.m4isper.messagesapp.data.sms.IncomingSmsHandler
+import com.m4isper.messagesapp.domain.repository.MmsRepository
 import com.m4isper.messagesapp.domain.usecase.BlockAddressUseCase
 import com.m4isper.messagesapp.domain.usecase.CancelScheduledMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.IsAddressBlockedUseCase
@@ -79,6 +80,9 @@ interface AppGraph :
 
     /** После перезагрузки будильники отложенных SMS восстанавливаются из хранилища. */
     val observeScheduledMessages: ObserveScheduledMessagesUseCase
+
+    /** Приём MMS: разбор WAP-push и загрузка через системный MmsService. */
+    val mmsRepository: MmsRepository
 
     /** Настройки читают активити (тема) и приёмник SMS (уведомления включены?). */
     val observeSettings: ObserveSettingsUseCase
