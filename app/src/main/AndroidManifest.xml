@@ -19,9 +19,12 @@
     <!-- Перезапуск слежения за SMS-провайдером для виджета после перезагрузки. -->
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
 
+    <!-- Бэкап и перенос данных отключены: в приватных prefs лежат черновики, шаблоны,
+         отложенные SMS, списки блокировки и PIN-верификатор. SMS/MMS хранятся в системном
+         Telephony-провайдере и бэкапятся системой отдельно. -->
     <application
         android:name=".MessagesApplication"
-        android:allowBackup="true"
+        android:allowBackup="false"
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:fullBackupContent="@xml/backup_rules"
         android:icon="@mipmap/ic_launcher"

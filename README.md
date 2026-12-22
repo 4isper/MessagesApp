@@ -82,6 +82,8 @@ Versions below are a snapshot; the source of truth is `gradle/libs.versions.toml
 
 No `INTERNET`, no `ACCESS_NETWORK_STATE` — the app cannot open a socket at all.
 
+App-private data never leaves the device either: `android:allowBackup="false"`, and both `data_extraction_rules.xml` (cloud backup and device-to-device transfer on Android 12+) and `backup_rules.xml` (Android 11 and lower) explicitly exclude every backup domain. That covers drafts, templates, scheduled SMS, blocked numbers and words, spam rules, delivery and report state, and the PIN verifier; messages themselves live in the Telephony provider and are backed up (or not) by the system independently of this app.
+
 | Permission | Why |
 |---|---|
 | `READ_SMS` | read threads and messages from the Telephony provider |
