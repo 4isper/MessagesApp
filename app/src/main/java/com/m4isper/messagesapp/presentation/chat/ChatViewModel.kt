@@ -31,12 +31,14 @@ import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveMessagesUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveScheduledMessagesUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveSettingsUseCase
+import com.m4isper.messagesapp.domain.usecase.ObserveStarredKeysUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveTemplatesUseCase
 import com.m4isper.messagesapp.domain.usecase.RetryMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.SaveDraftUseCase
 import com.m4isper.messagesapp.domain.usecase.SaveSimChoiceUseCase
 import com.m4isper.messagesapp.domain.usecase.SendMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.SendMmsUseCase
+import com.m4isper.messagesapp.domain.usecase.SetMessageStarredUseCase
 import com.m4isper.messagesapp.presentation.common.Loadable
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.ContributesIntoMap
@@ -56,7 +58,6 @@ import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.onStart
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
-import java.util.UUID
 
 /** Открытый диалог: существующая ветка или новый номер без ветки. */
 private data class SendOutcome(
@@ -136,6 +137,8 @@ data class ChatUiState(
     val subject: String = "",
     /** Показывать поле темы, даже пока нет вложений. */
     val subjectVisible: Boolean = false,
+    /** Ключи сообщений, помеченных звёздочкой (`sms-<id>` / `mms-<id>`). */
+    val starredKeys: Set<String> = emptySet(),
 )
 
 @OptIn(ExperimentalCoroutinesApi::class)
@@ -165,6 +168,8 @@ class ChatViewModel(
     private val loadSimChoice: LoadSimChoiceUseCase,
     private val saveSimChoice: SaveSimChoiceUseCase,
     observeSettings: ObserveSettingsUseCase,
+    observeStarredKeys: ObserveStarredKeysUseCase,
+    private val setMessageStarred: SetMessageStarredUseCase,
 ) : ViewModel() {
     private val target = MutableStateFlow<ChatTarget?>(null)
     private val composerDraft = ChatComposerDraft(loadMmsAttachment)
@@ -176,6 +181,16 @@ class ChatViewModel(
     private val forwardTargets = MutableStateFlow<List<ConversationSummary>>(emptyList())
     private val templates = MutableStateFlow<List<String>>(emptyList())
     private val scheduled = MutableStateFlow<List<ScheduledMessage>>(emptyList())
+    private val starred = ChatStarredState(viewModelScope, observeStarredKeys, setMessageStarred)
+    private val scheduledDrafts =
+        ChatScheduledDraft(
+            scope = viewModelScope,
+            alarmScheduler = alarmScheduler,
+            addScheduledMessage = addScheduledMessage,
+            cancelScheduledMessage = cancelScheduledMessage,
+            clearDraft = clearDraft,
+        )
+
     private val settings: StateFlow<AppSettings> =
         observeSettings().stateIn(
             scope = viewModelScope,
@@ -198,11 +213,15 @@ class ChatViewModel(
                 }
             }
 
-    private val seenStatuses = mutableMapOf<String, MessageStatus>()
+    private val failureTracker = ChatFailureTracker()
 
     init {
         viewModelScope.launch {
-            messages.collect { content -> if (content is Loadable.Content) trackFailures(content.data) }
+            messages.collect { content ->
+                if (content is Loadable.Content) {
+                    failureTracker.track(content.data) { message -> event.value = ChatEvent.Failed(message) }
+                }
+            }
         }
         viewModelScope.launch {
             observeConversationList()
@@ -265,13 +284,20 @@ class ChatViewModel(
 
     val uiState: StateFlow<ChatUiState> =
         combine(
-            combine(conversationState, sims, chosenSimId, settings) { state, availableSims, chosen, prefs ->
+            combine(
+                conversationState,
+                sims,
+                chosenSimId,
+                settings,
+                starred.keys,
+            ) { state, availableSims, chosen, prefs, starred ->
                 state.copy(
                     sims = availableSims,
                     selectedSimId = resolveEffectiveSim(chosen, prefs.defaultSimId, availableSims),
                     chosenSimId = resolveSimChoice(chosen, availableSims),
                     defaultSimId = resolveSimChoice(prefs.defaultSimId, availableSims),
                     chatTextSize = prefs.chatTextSize,
+                    starredKeys = starred,
                 )
             },
             combine(forwardTargets, templates, scheduled) { targets, templateList, scheduledList ->
@@ -517,9 +543,18 @@ class ChatViewModel(
         }
     }
 
+    /** Ставит или снимает звёздочку избранного у сообщения. */
+    fun toggleStarred(message: Message) {
+        starred.toggle(message)
+    }
+
     fun deleteMessage(message: Message) {
         viewModelScope.launch {
-            if (!deleteMessageUseCase(message)) event.value = ChatEvent.MessageNotDeleted
+            if (deleteMessageUseCase(message)) {
+                starred.clear(message.stableKey)
+            } else {
+                event.value = ChatEvent.MessageNotDeleted
+            }
         }
     }
 
@@ -527,8 +562,11 @@ class ChatViewModel(
     fun deleteMessages(messages: List<Message>) {
         if (messages.isEmpty()) return
         viewModelScope.launch {
-            val allDeleted = messages.map { message -> deleteMessageUseCase(message) }.all { it }
-            if (!allDeleted) event.value = ChatEvent.MessageNotDeleted
+            val results = messages.map { message -> deleteMessageUseCase(message) to message }
+            results.filter { (deleted, _) -> deleted }.forEach { (_, message) ->
+                starred.clear(message.stableKey)
+            }
+            if (results.any { (deleted, _) -> !deleted }) event.value = ChatEvent.MessageNotDeleted
         }
     }
 
@@ -559,26 +597,19 @@ class ChatViewModel(
             composerDraft.attachments.value.isNotEmpty() || composerDraft.subject.value.isNotBlank()
         if (current == null || address == null || hasMmsFields) return
         if (text.isEmpty() || sendAtMillis <= System.currentTimeMillis()) return
-        val message =
-            ScheduledMessage(
-                id = UUID.randomUUID().toString(),
-                address = address,
-                body = text,
-                sendAtMillis = sendAtMillis,
-                subscriptionId = resolveEffectiveSim(chosenSimId.value, settings.value.defaultSimId, sims.value),
-                threadId = current.threadId,
-            )
         composerDraft.setDraft("")
-        viewModelScope.launch {
-            addScheduledMessage(message)
-            alarmScheduler.schedule(message)
-            clearDraft(draftKey(current.threadId, address))
-        }
+        scheduledDrafts.schedule(
+            threadId = current.threadId,
+            address = address,
+            text = text,
+            sendAtMillis = sendAtMillis,
+            subscriptionId = resolveEffectiveSim(chosenSimId.value, settings.value.defaultSimId, sims.value),
+            draftKey = draftKey(current.threadId, address),
+        )
     }
 
     fun cancelScheduled(id: String) {
-        alarmScheduler.cancel(id)
-        viewModelScope.launch { cancelScheduledMessage(id) }
+        scheduledDrafts.cancel(id)
     }
 
     /** «Отметить непрочитанным» из меню чата: возвращает ветку непрочитанной и уводит в список. */
@@ -599,26 +630,6 @@ class ChatViewModel(
         val merged = mergeDraftPrefill(composerDraft.draft.value, prefill)
         composerDraft.setDraft(merged)
         viewModelScope.launch { saveDraft(key, merged) }
-    }
-
-    /**
-     * Ловит асинхронный провал отправки: строка из «Отправляется» стала «Не отправлено».
-     * Синхронный отказ SmsManager сюда не попадает: строку провайдера убирает
-     * SmsSenderDataSource, а пользователю приходит ChatEvent.SendFailed.
-     */
-    private fun trackFailures(list: List<Message>) {
-        val alive = list.mapTo(mutableSetOf()) { it.stableKey }
-        seenStatuses.keys.retainAll(alive)
-        for (message in list) {
-            if (!message.isOutgoing) {
-                seenStatuses[message.stableKey] = message.status
-                continue
-            }
-            val previous = seenStatuses.put(message.stableKey, message.status)
-            if (message.status == MessageStatus.FAILED && previous == MessageStatus.SENDING) {
-                event.value = ChatEvent.Failed(message)
-            }
-        }
     }
 
     private fun markRead(threadId: Long) {

@@ -41,6 +41,7 @@ import com.m4isper.messagesapp.presentation.settings.SwipeActionsScreen
 import com.m4isper.messagesapp.presentation.settings.TemplatesScreen
 import com.m4isper.messagesapp.presentation.spam.SpamRulesScreen
 import com.m4isper.messagesapp.presentation.spam.SpamScreen
+import com.m4isper.messagesapp.presentation.starred.StarredScreen
 import com.m4isper.messagesapp.ui.components.EmptyState
 import kotlinx.serialization.Serializable
 
@@ -52,6 +53,9 @@ data object ArchiveKey : NavKey
 
 @Serializable
 data object BlockedKey : NavKey
+
+@Serializable
+data object StarredKey : NavKey
 
 @Serializable
 data object SettingsKey : NavKey
@@ -253,6 +257,7 @@ fun MessagesNavHost(
                             },
                             onOpenArchive = { backStack.add(ArchiveKey) },
                             onOpenBlocked = { backStack.add(BlockedKey) },
+                            onOpenStarred = { backStack.add(StarredKey) },
                             onOpenSettings = { backStack.add(SettingsKey) },
                             newMessageRequest = newMessageRequest,
                             newMessagePrefill = newMessagePrefill,
@@ -282,6 +287,24 @@ fun MessagesNavHost(
                         metadata = ListDetailSceneStrategy.detailPane(sceneKey = SCENE_CONVERSATIONS),
                     ) {
                         BlockedScreen(
+                            onBack = dropUnlessResumed { backStack.removeLastOrNull() },
+                            showBackButton = !isMediumOrWider,
+                        )
+                    }
+                    entry<StarredKey>(
+                        metadata = ListDetailSceneStrategy.detailPane(sceneKey = SCENE_CONVERSATIONS),
+                    ) {
+                        StarredScreen(
+                            onOpenChat = { hit ->
+                                backStack.add(
+                                    ChatKey(
+                                        threadId = hit.threadId,
+                                        address = hit.address,
+                                        title = hit.senderLabel.ifBlank { hit.address },
+                                        focusMessageKey = hit.messageKey,
+                                    ),
+                                )
+                            },
                             onBack = dropUnlessResumed { backStack.removeLastOrNull() },
                             showBackButton = !isMediumOrWider,
                         )

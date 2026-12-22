@@ -37,6 +37,8 @@ class BackupImportTest {
             limit: Int,
         ): List<SearchMessageHit> = emptyList()
 
+        override suspend fun loadMessagesByKeys(keys: Set<String>): List<SearchMessageHit> = emptyList()
+
         override suspend fun loadMessagesForBackup(): List<BackupMessage> = emptyList()
 
         override suspend fun importMessages(messages: List<BackupMessage>): ImportWriteResult {

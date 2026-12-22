@@ -22,12 +22,14 @@ import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveMessagesUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveScheduledMessagesUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveSettingsUseCase
+import com.m4isper.messagesapp.domain.usecase.ObserveStarredKeysUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveTemplatesUseCase
 import com.m4isper.messagesapp.domain.usecase.RetryMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.SaveDraftUseCase
 import com.m4isper.messagesapp.domain.usecase.SaveSimChoiceUseCase
 import com.m4isper.messagesapp.domain.usecase.SendMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.SendMmsUseCase
+import com.m4isper.messagesapp.domain.usecase.SetMessageStarredUseCase
 import com.m4isper.messagesapp.testing.FakeArchiveStore
 import com.m4isper.messagesapp.testing.FakeBlockStore
 import com.m4isper.messagesapp.testing.FakeConversationRepository
@@ -43,6 +45,7 @@ import com.m4isper.messagesapp.testing.FakeSettingsStore
 import com.m4isper.messagesapp.testing.FakeSimChoiceStore
 import com.m4isper.messagesapp.testing.FakeSimRepository
 import com.m4isper.messagesapp.testing.FakeSpamStore
+import com.m4isper.messagesapp.testing.FakeStarredStore
 import com.m4isper.messagesapp.testing.FakeTemplatesStore
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
@@ -82,6 +85,7 @@ class ChatViewModelTest {
     private val simChoice = FakeSimChoiceStore()
     private val settings = FakeSettingsStore()
     private val security = FakeSecurityStore()
+    private val starred = FakeStarredStore()
 
     @Before
     fun setUp() {
@@ -117,6 +121,8 @@ class ChatViewModelTest {
             loadSimChoice = LoadSimChoiceUseCase(simChoice),
             saveSimChoice = SaveSimChoiceUseCase(simChoice),
             observeSettings = ObserveSettingsUseCase(settings),
+            observeStarredKeys = ObserveStarredKeysUseCase(starred),
+            setMessageStarred = SetMessageStarredUseCase(starred),
         )
 
     private fun TestScope.collectState(viewModel: ChatViewModel) {
@@ -142,6 +148,47 @@ class ChatViewModelTest {
             isRead = true,
             isMms = isMms,
         )
+
+    @Test
+    fun `toggleStarred adds and removes the message key and reflects it in state`() =
+        runTest {
+            val target = message(1, MessageStatus.SENT)
+            messages.setMessages(7L, listOf(target))
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            viewModel.open(threadId = 7L, address = "+79990001122", title = "Контакт", contactId = null)
+            advanceUntilIdle()
+
+            viewModel.toggleStarred(target)
+            advanceUntilIdle()
+            assertEquals(setOf("sms-1"), starred.keys.value)
+            assertEquals(setOf("sms-1"), viewModel.uiState.value.starredKeys)
+
+            viewModel.toggleStarred(target)
+            advanceUntilIdle()
+            assertTrue(starred.keys.value.isEmpty())
+            assertTrue(
+                viewModel.uiState.value.starredKeys
+                    .isEmpty(),
+            )
+        }
+
+    @Test
+    fun `deleting a starred message removes its key`() =
+        runTest {
+            val target = message(1, MessageStatus.SENT)
+            messages.setMessages(7L, listOf(target))
+            starred.keys.value = setOf("sms-1")
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            viewModel.open(threadId = 7L, address = "+79990001122", title = "Контакт", contactId = null)
+            advanceUntilIdle()
+
+            viewModel.deleteMessage(target)
+            advanceUntilIdle()
+
+            assertTrue(starred.keys.value.isEmpty())
+        }
 
     @Test
     fun `retryAllFailed resends failed sms and mms but ignores sent and incoming`() =

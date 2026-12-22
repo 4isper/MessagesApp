@@ -4,6 +4,7 @@ import android.content.Context
 import com.m4isper.messagesapp.data.common.observeUris
 import com.m4isper.messagesapp.data.contacts.ContactsLookupDataSource
 import com.m4isper.messagesapp.data.sms.SmsImportDataSource
+import com.m4isper.messagesapp.data.sms.SmsKeyLookupDataSource
 import com.m4isper.messagesapp.data.sms.SmsReaderDataSource
 import com.m4isper.messagesapp.data.sms.SmsSearchDataSource
 import com.m4isper.messagesapp.data.sms.SmsUris
@@ -30,6 +31,7 @@ class ConversationRepositoryImpl(
     private val context: Context,
     private val reader: SmsReaderDataSource,
     private val search: SmsSearchDataSource,
+    private val keyLookup: SmsKeyLookupDataSource,
     private val writer: SmsWriterDataSource,
     private val importer: SmsImportDataSource,
     private val contacts: ContactsLookupDataSource,
@@ -53,6 +55,13 @@ class ConversationRepositoryImpl(
         withContext(Dispatchers.IO) {
             search
                 .searchSms(query, limit)
+                .map { hit -> hit.copy(senderLabel = senderLabelOf(hit.address)) }
+        }
+
+    override suspend fun loadMessagesByKeys(keys: Set<String>): List<SearchMessageHit> =
+        withContext(Dispatchers.IO) {
+            keyLookup
+                .loadByKeys(keys)
                 .map { hit -> hit.copy(senderLabel = senderLabelOf(hit.address)) }
         }
 

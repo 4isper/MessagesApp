@@ -86,6 +86,7 @@ fun ConversationsScreen(
     onNewChat: (addresses: List<String>, prefill: String?) -> Unit,
     onOpenArchive: () -> Unit,
     onOpenBlocked: () -> Unit,
+    onOpenStarred: () -> Unit,
     onOpenSettings: () -> Unit,
     modifier: Modifier = Modifier,
     newMessageRequest: Long? = null,
@@ -210,6 +211,7 @@ fun ConversationsScreen(
         },
         onOpenArchive = onOpenArchive,
         onOpenBlocked = onOpenBlocked,
+        onOpenStarred = onOpenStarred,
         onOpenSettings = onOpenSettings,
         modifier = modifier,
     )
@@ -356,6 +358,7 @@ private fun ConversationsScaffold(
     onMarkReadSelected: (Set<Long>) -> Unit,
     onOpenArchive: () -> Unit,
     onOpenBlocked: () -> Unit,
+    onOpenStarred: () -> Unit,
     onOpenSettings: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
@@ -407,6 +410,7 @@ private fun ConversationsScaffold(
                     onSettingsClick = onOpenSettings,
                     onArchiveClick = onOpenArchive,
                     onBlockedClick = onOpenBlocked,
+                    onStarredClick = onOpenStarred,
                     onSelectChats = {
                         selectionMode = true
                         selectedIds = emptySet()

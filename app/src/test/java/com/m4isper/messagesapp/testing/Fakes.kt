@@ -35,6 +35,7 @@ import com.m4isper.messagesapp.domain.repository.SettingsStore
 import com.m4isper.messagesapp.domain.repository.SimChoiceStore
 import com.m4isper.messagesapp.domain.repository.SimRepository
 import com.m4isper.messagesapp.domain.repository.SpamStore
+import com.m4isper.messagesapp.domain.repository.StarredStore
 import com.m4isper.messagesapp.domain.repository.TemplatesStore
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -189,6 +190,14 @@ class FakeConversationRepository : ConversationRepository {
         limit: Int,
     ): List<SearchMessageHit> = searchResult
 
+    var messagesByKeys: Map<String, SearchMessageHit> = emptyMap()
+    var loadError: Exception? = null
+
+    override suspend fun loadMessagesByKeys(keys: Set<String>): List<SearchMessageHit> {
+        loadError?.let { throw it }
+        return keys.mapNotNull(messagesByKeys::get).sortedByDescending { it.timestampMillis }
+    }
+
     override suspend fun loadMessagesForBackup(): List<BackupMessage> = backupMessages
 
     val importedMessages = mutableListOf<BackupMessage>()
@@ -200,6 +209,19 @@ class FakeConversationRepository : ConversationRepository {
     }
 
     override suspend fun deleteConversation(threadId: Long): Boolean = true
+}
+
+class FakeStarredStore : StarredStore {
+    val keys = MutableStateFlow<Set<String>>(emptySet())
+
+    override fun observeStarredKeys(): Flow<Set<String>> = keys
+
+    override suspend fun setStarred(
+        key: String,
+        starred: Boolean,
+    ) {
+        keys.value = if (starred) keys.value + key else keys.value - key
+    }
 }
 
 class FakeArchiveStore : ArchiveStore {

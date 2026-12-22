@@ -28,7 +28,9 @@ import androidx.compose.material.icons.filled.Info
 import androidx.compose.material.icons.filled.Refresh
 import androidx.compose.material.icons.filled.SelectAll
 import androidx.compose.material.icons.filled.Share
+import androidx.compose.material.icons.filled.Star
 import androidx.compose.material.icons.outlined.Schedule
+import androidx.compose.material.icons.outlined.StarBorder
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
@@ -96,6 +98,8 @@ fun MessageBubble(
     onForward: () -> Unit = {},
     onDetails: () -> Unit = {},
     onCopyOtp: (String) -> Unit = {},
+    starred: Boolean = false,
+    onToggleStar: () -> Unit = {},
     highlightQuery: String = "",
     batchSelectionMode: Boolean = false,
     batchSelected: Boolean = false,
@@ -159,6 +163,8 @@ fun MessageBubble(
                     onDelete = onDelete,
                     onSelect = onSelect,
                     onExitSelection = onExitSelection,
+                    starred = starred,
+                    onToggleStar = onToggleStar,
                 )
             }
         }
@@ -209,6 +215,8 @@ private fun BubbleSurface(
     onDelete: () -> Unit,
     onSelect: () -> Unit,
     onExitSelection: () -> Unit,
+    starred: Boolean,
+    onToggleStar: () -> Unit,
 ) {
     val spacing = LocalSpacing.current
     val context = LocalContext.current
@@ -288,6 +296,7 @@ private fun BubbleSurface(
                     message = message,
                     timeText = timeText,
                     metaColor = contentColor.copy(alpha = META_ALPHA),
+                    starred = starred,
                     modifier = Modifier.align(Alignment.End),
                 )
             }
@@ -296,6 +305,7 @@ private fun BubbleSurface(
             expanded = menuOpen,
             message = message,
             failed = failed,
+            starred = starred,
             onDismiss = { menuOpen = false },
             onRetry = {
                 menuOpen = false
@@ -321,6 +331,10 @@ private fun BubbleSurface(
                 menuOpen = false
                 onDetails()
             },
+            onToggleStar = {
+                menuOpen = false
+                onToggleStar()
+            },
             onDelete = {
                 menuOpen = false
                 onDelete()
@@ -334,6 +348,7 @@ private fun BubbleMenu(
     expanded: Boolean,
     message: Message,
     failed: Boolean,
+    starred: Boolean,
     onDismiss: () -> Unit,
     onRetry: () -> Unit,
     onCopy: () -> Unit,
@@ -341,6 +356,7 @@ private fun BubbleMenu(
     onForward: () -> Unit,
     onSelect: () -> Unit,
     onDetails: () -> Unit,
+    onToggleStar: () -> Unit,
     onDelete: () -> Unit,
 ) {
     val hasText = message.body.isNotBlank()
@@ -374,6 +390,15 @@ private fun BubbleMenu(
                 icon = Icons.Filled.SelectAll,
             )
         }
+        AppMenuItem(
+            text =
+                stringResource(
+                    if (starred) R.string.chat_message_menu_unstar else R.string.chat_message_menu_star,
+                ),
+            onClick = onToggleStar,
+            icon = if (starred) Icons.Filled.Star else Icons.Outlined.StarBorder,
+            modifier = Modifier.testTag("message_star_action"),
+        )
         AppMenuItem(
             text = stringResource(R.string.chat_message_menu_details),
             onClick = onDetails,
@@ -525,6 +550,7 @@ private fun BubbleMeta(
     message: Message,
     timeText: String,
     metaColor: Color,
+    starred: Boolean,
     modifier: Modifier = Modifier,
 ) {
     val spacing = LocalSpacing.current
@@ -532,6 +558,15 @@ private fun BubbleMeta(
     val notDelivered =
         message.isOutgoing && message.status == MessageStatus.SENT && message.delivery == DeliveryState.FAILED
     Row(modifier = modifier, verticalAlignment = Alignment.CenterVertically) {
+        if (starred) {
+            Icon(
+                imageVector = Icons.Filled.Star,
+                contentDescription = stringResource(R.string.chat_message_starred_a11y),
+                tint = metaColor,
+                modifier = Modifier.size(STAR_ICON_SIZE),
+            )
+            Spacer(modifier = Modifier.width(STAR_ICON_GAP))
+        }
         Text(
             text = timeText,
             style = MaterialTheme.typography.labelSmall,
@@ -654,6 +689,8 @@ private val SENDER_GAP = 2.dp
 private val ERROR_ICON_GAP = 2.dp
 private val ERROR_PILL_VERTICAL = 1.dp
 private val OTP_ICON_SIZE = 14.dp
+private val STAR_ICON_SIZE = 12.dp
+private val STAR_ICON_GAP = 3.dp
 private val BATCH_MARK_SIZE = 24.dp
 private const val SEARCH_HIGHLIGHT_ALPHA = 0.24f
 private const val META_ALPHA = 0.9f

@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Не удалось прикрепить файл</string>
     <string name="chat_attach_too_large">Файл слишком большой для MMS</string>
     <string name="chat_attach_too_many">Слишком много вложений</string>
+    <string name="chat_drop_attachments">Отпустите файлы здесь, чтобы прикрепить</string>
     <string name="chat_mms_placeholder">Медиа-сообщение (MMS)</string>
     <string name="chat_status_sending">Отправляется</string>
     <string name="chat_status_sent">Отправлено</string>
@@ -92,6 +93,9 @@
     <string name="chat_message_outgoing_a11y">Исходящее сообщение</string>
     <string name="chat_message_menu_select">Выделить текст</string>
     <string name="chat_message_menu_details">Детали</string>
+    <string name="chat_message_menu_star">В избранное</string>
+    <string name="chat_message_menu_unstar">Убрать из избранного</string>
+    <string name="chat_message_starred_a11y">В избранном</string>
     <string name="chat_message_details_title">Детали сообщения</string>
     <string name="chat_detail_from">От кого</string>
     <string name="chat_detail_to">Кому</string>
@@ -126,6 +130,10 @@
     <string name="blocked_empty_subtitle">Сообщения с заблокированных номеров скрыты и не присылают уведомлений</string>
     <string name="blocked_unblock">Разблокировать</string>
     <string name="blocked_load_error">Не удалось загрузить список блокировки</string>
+    <string name="starred_title">Избранное</string>
+    <string name="starred_empty_title">Нет избранных сообщений</string>
+    <string name="starred_empty_subtitle">Отмечайте важные сообщения звёздочкой, чтобы быстро находить их здесь</string>
+    <string name="starred_load_error">Не удалось загрузить избранные сообщения</string>
 
     <string name="settings_title">Настройки</string>
     <string name="settings_section_appearance">Оформление</string>

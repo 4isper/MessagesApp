@@ -158,6 +158,11 @@ fun ChatScreen(
     var templatesOpen by remember { mutableStateOf(false) }
     var scheduleOpen by remember { mutableStateOf(false) }
     var attachmentSheetOpen by remember { mutableStateOf(false) }
+    // Перетаскивание файлов из других приложений в область чата добавляет их в черновик MMS.
+    val dropTarget =
+        remember(viewModel) {
+            AttachmentDropTargetState { uris -> viewModel.addAttachments(uris) }
+        }
     var selectionMode by remember { mutableStateOf(false) }
     var selectedKeys by remember { mutableStateOf<Set<String>>(emptySet()) }
     var pendingBatchDelete by remember { mutableStateOf<List<Message>?>(null) }
@@ -247,7 +252,7 @@ fun ChatScreen(
     }
 
     Scaffold(
-        modifier = modifier.fillMaxSize(),
+        modifier = modifier.fillMaxSize().chatDropTarget(dropTarget),
         topBar = {
             if (selectionMode) {
                 ChatSelectionTopBar(
@@ -388,8 +393,13 @@ fun ChatScreen(
                         onForward = { message -> forwardMessage = message },
                         onDelete = { pendingDelete = it },
                         onDetails = { detailMessage = it },
+                        starredKeys = uiState.starredKeys,
+                        onToggleStar = viewModel::toggleStarred,
                     )
                 }
+            }
+            if (dropTarget.isActive) {
+                ChatDropOverlay(modifier = Modifier.matchParentSize())
             }
         }
     }
@@ -556,6 +566,8 @@ private fun ChatContent(
     onForward: (Message) -> Unit,
     onDelete: (Message) -> Unit,
     onDetails: (Message) -> Unit,
+    starredKeys: Set<String>,
+    onToggleStar: (Message) -> Unit,
 ) {
     when (content) {
         Loadable.Loading -> ChatBubblesSkeleton()
@@ -592,6 +604,8 @@ private fun ChatContent(
                 onForward = onForward,
                 onDelete = onDelete,
                 onDetails = onDetails,
+                starredKeys = starredKeys,
+                onToggleStar = onToggleStar,
             )
     }
 }
@@ -1028,6 +1042,8 @@ private fun ChatTimelineList(
     onForward: (Message) -> Unit,
     onDelete: (Message) -> Unit,
     onDetails: (Message) -> Unit,
+    starredKeys: Set<String>,
+    onToggleStar: (Message) -> Unit,
 ) {
     val spacing = LocalSpacing.current
     val zone = remember { ZoneId.systemDefault() }
@@ -1181,6 +1197,8 @@ private fun ChatTimelineList(
                             onDetails = { onDetails(message) },
                             onCopyOtp = onCopyOtp,
                             onDelete = { onDelete(message) },
+                            starred = key in starredKeys,
+                            onToggleStar = { onToggleStar(message) },
                             highlightQuery = highlightQuery,
                             batchSelectionMode = batchSelectionMode,
                             batchSelected = key in selectedKeys,

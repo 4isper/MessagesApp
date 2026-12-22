@@ -37,6 +37,7 @@ interface AppGraph :
     SettingsUseCaseProviders,
     ConversationToolsUseCaseProviders,
     SearchBackupUseCaseProviders,
+    StarredUseCaseProviders,
     SecurityUseCaseProviders,
     SpamUseCaseProviders,
     MmsUseCaseProviders {

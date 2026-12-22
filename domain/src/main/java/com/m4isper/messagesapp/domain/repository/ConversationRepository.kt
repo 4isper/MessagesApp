@@ -22,6 +22,9 @@ interface ConversationRepository {
         limit: Int = DEFAULT_SEARCH_LIMIT,
     ): List<SearchMessageHit>
 
+    /** Загружает сообщения по ключам `sms-<id>` / `mms-<id>` (избранное), новые сверху. */
+    suspend fun loadMessagesByKeys(keys: Set<String>): List<SearchMessageHit>
+
     /** Все SMS для локального экспорта в JSON. */
     suspend fun loadMessagesForBackup(): List<BackupMessage>
 

@@ -94,6 +94,9 @@ class BackupCryptoTest {
             limit: Int,
         ) = emptyList<com.m4isper.messagesapp.domain.model.SearchMessageHit>()
 
+        override suspend fun loadMessagesByKeys(keys: Set<String>) =
+            emptyList<com.m4isper.messagesapp.domain.model.SearchMessageHit>()
+
         override suspend fun loadMessagesForBackup(): List<BackupMessage> = emptyList()
 
         override suspend fun importMessages(

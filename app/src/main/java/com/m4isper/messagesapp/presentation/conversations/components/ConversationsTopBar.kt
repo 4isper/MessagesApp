@@ -9,6 +9,7 @@ import androidx.compose.material.icons.filled.Archive
 import androidx.compose.material.icons.filled.Block
 import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.MoreVert
+import androidx.compose.material.icons.filled.Star
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -44,6 +45,7 @@ internal fun ConversationsTopBar(
     onSettingsClick: () -> Unit,
     onArchiveClick: () -> Unit,
     onBlockedClick: () -> Unit,
+    onStarredClick: () -> Unit,
     onSelectChats: () -> Unit = {},
     collapse: HeaderCollapseState,
     modifier: Modifier = Modifier,
@@ -122,6 +124,15 @@ internal fun ConversationsTopBar(
                             },
                             icon = Icons.Filled.Block,
                             modifier = Modifier.testTag("blocked_menu_item"),
+                        )
+                        AppMenuItem(
+                            text = stringResource(R.string.starred_title),
+                            onClick = {
+                                menu.close()
+                                onStarredClick()
+                            },
+                            icon = Icons.Filled.Star,
+                            modifier = Modifier.testTag("starred_menu_item"),
                         )
                     }
                 }
