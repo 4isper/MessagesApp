@@ -5,7 +5,9 @@ import android.telephony.SmsManager
 import com.m4isper.messagesapp.data.testing.FakeProvider
 import com.m4isper.messagesapp.data.testing.cursorOf
 import com.m4isper.messagesapp.data.testing.registerFakeProvider
+import com.m4isper.messagesapp.domain.model.DeliveryState
 import com.m4isper.messagesapp.domain.model.MmsNotification
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.test.runTest
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
@@ -50,7 +52,9 @@ class MmsRepositoryImplTest {
     private val context = RuntimeEnvironment.getApplication()
     private val provider: FakeProvider = registerFakeProvider("sms", "mms", "mms-sms")
     private val store = SharedPrefsMmsRequestStore(context)
+    private val reports = SharedPrefsMmsReportStore(context)
     private val downloader = FakeDownloader()
+    private var reportRowId: Long? = 501L
     private val repository =
         MmsRepositoryImpl(
             context = context,
@@ -58,12 +62,18 @@ class MmsRepositoryImplTest {
             requests = store,
             persistence = MmsPersistenceDataSource(context),
             downloader = downloader,
+            reports = reports,
         )
 
     @Before
     fun setUp() {
         provider.onQuery = { call ->
-            if (call.uri.toString().startsWith("content://mms-sms/threadID")) cursorOf(mapOf("_id" to 77L)) else null
+            when {
+                call.uri.toString().startsWith("content://mms-sms/threadID") -> cursorOf(mapOf("_id" to 77L))
+                call.uri.toString() == "content://mms" && call.selection.orEmpty().contains("m_id") ->
+                    reportRowId?.let { id -> cursorOf(mapOf("_id" to id)) }
+                else -> null
+            }
         }
         provider.onInsert = { uri, _ ->
             when (uri.toString()) {
@@ -91,6 +101,33 @@ class MmsRepositoryImplTest {
             expiresAtMillis = expiresAtMillis,
             subscriptionId = 5,
         )
+
+    @Test
+    fun `delivery and read reports update the matching sent mms`() =
+        runTest {
+            val delivery = repository.handleReport(MmsFixtures.deliveryReportPdu(context, messageId = "MSG-7"))
+            assertEquals(true, delivery)
+            assertEquals(mapOf(501L to DeliveryState.DELIVERED), reports.states.first())
+
+            val read = repository.handleReport(MmsFixtures.readReportPdu(context, messageId = "MSG-7"))
+            assertEquals(true, read)
+            assertEquals(mapOf(501L to DeliveryState.READ), reports.states.first())
+
+            val reportQuery = provider.queries.last { it.uri.toString() == "content://mms" }
+            assertTrue(reportQuery.selection.orEmpty().contains("m_id = ?"))
+            assertTrue(reportQuery.selectionArgs.contains("MSG-7"))
+        }
+
+    @Test
+    fun `report for unknown message and non report pdu are ignored`() =
+        runTest {
+            reportRowId = null
+
+            assertFalse(repository.handleReport(MmsFixtures.deliveryReportPdu(context)))
+            assertFalse(repository.handleReport(MmsFixtures.notificationPdu(context)))
+            assertFalse(repository.handleReport(byteArrayOf(1, 2, 3)))
+            assertTrue(reports.states.first().isEmpty())
+        }
 
     @Test
     fun `start download queues request and asks system service for the mms`() =

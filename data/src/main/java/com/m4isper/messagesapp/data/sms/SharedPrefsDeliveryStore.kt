@@ -43,10 +43,7 @@ class SharedPrefsDeliveryStore(
         messageId: Long,
         delivery: DeliveryState,
     ) {
-        val current = state.value[messageId]
-        if (current == delivery) return
-        // Для multipart ошибка доставки хотя бы одной части важнее успеха другой.
-        if (current == DeliveryState.FAILED && delivery == DeliveryState.DELIVERED) return
+        if (!shouldRecordDelivery(state.value[messageId], delivery)) return
         state.value = state.value + (messageId to delivery)
         prefs.edit().putString(messageId.toString(), delivery.name).apply()
     }
@@ -90,9 +87,25 @@ internal fun writeDeliveryReport(
 ) {
     val prefs = context.applicationContext.getSharedPreferences("delivery", Context.MODE_PRIVATE)
     val key = messageId.toString()
-    val current = prefs.getString(key, null)
-    if (current == delivery.name) return
-    // Для multipart ошибка доставки хотя бы одной части важнее успеха другой.
-    if (current == DeliveryState.FAILED.name && delivery == DeliveryState.DELIVERED) return
+    val current =
+        prefs
+            .getString(key, null)
+            ?.let { name -> DeliveryState.entries.firstOrNull { state -> state.name == name } }
+    if (!shouldRecordDelivery(current, delivery)) return
     prefs.edit().putString(key, delivery.name).apply()
 }
+
+/**
+ * Новый отчёт заменяет старый, кроме понижения статуса: ошибка доставки
+ * (в том числе multipart) важнее успеха, а прочтение важнее доставки.
+ */
+private fun shouldRecordDelivery(
+    current: DeliveryState?,
+    next: DeliveryState,
+): Boolean =
+    when {
+        current == next -> false
+        current == DeliveryState.FAILED && next != DeliveryState.FAILED -> false
+        current == DeliveryState.READ && next == DeliveryState.DELIVERED -> false
+        else -> true
+    }

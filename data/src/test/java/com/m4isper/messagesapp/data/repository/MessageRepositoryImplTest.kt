@@ -1,6 +1,7 @@
 package com.m4isper.messagesapp.data.repository
 
 import com.m4isper.messagesapp.data.contacts.ContactsLookupDataSource
+import com.m4isper.messagesapp.data.mms.SharedPrefsMmsReportStore
 import com.m4isper.messagesapp.data.sms.SharedPrefsDeliveryStore
 import com.m4isper.messagesapp.data.sms.SmsColumns
 import com.m4isper.messagesapp.data.sms.SmsReaderDataSource
@@ -27,12 +28,14 @@ class MessageRepositoryImplTest {
     private val context = RuntimeEnvironment.getApplication()
     private val provider: FakeProvider = registerFakeProvider("sms", "mms", "mms-sms")
     private val deliveryStore = SharedPrefsDeliveryStore(context)
+    private val mmsReports = SharedPrefsMmsReportStore(context)
     private val repository =
         MessageRepositoryImpl(
             context = context,
             reader = SmsReaderDataSource(context),
             writer = SmsWriterDataSource(context),
             deliveryStore = deliveryStore,
+            mmsReports = mmsReports,
             contacts = ContactsLookupDataSource(context),
         )
 
@@ -82,6 +85,7 @@ class MessageRepositoryImplTest {
             provider.onDelete = { 1 }
             deliveryStore.record(1L, DeliveryState.DELIVERED)
             deliveryStore.record(6L, DeliveryState.DELIVERED)
+            mmsReports.record(6L, DeliveryState.READ)
 
             val sms = failedOutgoing(id = 1L)
             val mms = failedOutgoing(id = 6L).copy(isMms = true)
@@ -91,6 +95,7 @@ class MessageRepositoryImplTest {
 
             assertEquals(listOf("content://sms/1", "content://mms/6"), provider.deletes.map { it.uri.toString() })
             assertEquals(mapOf(6L to DeliveryState.DELIVERED), deliveryStore.states.first())
+            assertTrue(mmsReports.states.first().isEmpty())
         }
 
     @Test
@@ -148,6 +153,33 @@ class MessageRepositoryImplTest {
             status = MessageStatus.FAILED,
             isRead = true,
         )
+
+    @Test
+    fun `mms delivery and read reports overlay only outgoing mms`() =
+        runBlocking {
+            provider.onQuery = { call ->
+                when (call.uri.toString()) {
+                    "content://sms" -> null
+                    "content://mms" ->
+                        cursorOf(
+                            mmsRow(id = 6, box = SmsColumns.MMS_BOX_SENT, dateSeconds = 5),
+                            mmsRow(id = 7, box = SmsColumns.MMS_BOX_SENT, dateSeconds = 6),
+                            mmsRow(id = 8, box = SmsColumns.MMS_BOX_INBOX, dateSeconds = 7),
+                        )
+                    else -> null
+                }
+            }
+            mmsReports.record(6L, DeliveryState.DELIVERED)
+            mmsReports.record(7L, DeliveryState.READ)
+            mmsReports.record(8L, DeliveryState.DELIVERED)
+
+            val messages = repository.observeMessages(5L).first()
+
+            assertEquals(
+                listOf(DeliveryState.DELIVERED, DeliveryState.READ, null),
+                messages.map { it.delivery },
+            )
+        }
 
     @Test
     fun `incoming messages get the sender label from contacts lookup`() =

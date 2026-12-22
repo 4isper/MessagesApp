@@ -99,6 +99,8 @@ private fun messageStatusText(message: Message): String =
     when {
         message.status == MessageStatus.FAILED -> stringResource(R.string.chat_status_failed)
         message.status == MessageStatus.SENDING -> stringResource(R.string.chat_status_sending)
+        message.status == MessageStatus.SENT && message.delivery == DeliveryState.READ ->
+            stringResource(R.string.chat_status_read)
         message.status == MessageStatus.SENT && message.delivery == DeliveryState.DELIVERED ->
             stringResource(R.string.chat_status_delivered)
         message.status == MessageStatus.SENT && message.delivery == DeliveryState.FAILED ->

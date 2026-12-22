@@ -632,6 +632,8 @@ private fun statusIconOf(
     when {
         status == MessageStatus.SENDING ->
             StatusIcon(Icons.Outlined.Schedule, R.string.chat_status_sending)
+        status == MessageStatus.SENT && delivery == DeliveryState.READ ->
+            StatusIcon(Icons.Filled.DoneAll, R.string.chat_status_read)
         status == MessageStatus.SENT && delivery == DeliveryState.DELIVERED ->
             StatusIcon(Icons.Filled.DoneAll, R.string.chat_status_delivered)
         status == MessageStatus.SENT && delivery == DeliveryState.FAILED ->

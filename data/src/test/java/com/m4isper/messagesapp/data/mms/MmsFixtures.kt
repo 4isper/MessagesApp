@@ -1,12 +1,14 @@
 package com.m4isper.messagesapp.data.mms
 
 import android.content.Context
+import com.m4isper.messagesapp.data.mmslib.pdu.DeliveryInd
 import com.m4isper.messagesapp.data.mmslib.pdu.EncodedStringValue
 import com.m4isper.messagesapp.data.mmslib.pdu.NotificationInd
 import com.m4isper.messagesapp.data.mmslib.pdu.PduBody
 import com.m4isper.messagesapp.data.mmslib.pdu.PduComposer
 import com.m4isper.messagesapp.data.mmslib.pdu.PduHeaders
 import com.m4isper.messagesapp.data.mmslib.pdu.PduPart
+import com.m4isper.messagesapp.data.mmslib.pdu.ReadOrigInd
 import com.m4isper.messagesapp.data.mmslib.pdu.SendReq
 
 /** Тестовые MMS PDU, собранные вендоренным AOSP-композером. */
@@ -65,6 +67,40 @@ internal object MmsFixtures {
         check(pdu.size > 1 && (pdu[1].toInt() and BYTE_MASK) == PduHeaders.MESSAGE_TYPE_SEND_REQ)
         pdu[1] = PduHeaders.MESSAGE_TYPE_RETRIEVE_CONF.toByte()
         return pdu
+    }
+
+    /** M-Delivery.ind: отчёт о доставке отправленной MMS (по умолчанию — retrieved). */
+    fun deliveryReportPdu(
+        context: Context,
+        messageId: String = "MSG-1",
+        to: String = RECIPIENT,
+        status: Int = PduHeaders.STATUS_RETRIEVED,
+        dateSeconds: Long = DATE_SECONDS,
+    ): ByteArray {
+        val ind = DeliveryInd()
+        ind.setMessageId(messageId.toByteArray())
+        ind.setDate(dateSeconds)
+        ind.setStatus(status)
+        ind.setTo(arrayOf(EncodedStringValue(to)))
+        return requireNotNull(PduComposer(context, ind).make())
+    }
+
+    /** M-Read-Orig.ind: отчёт о прочтении отправленной MMS (по умолчанию — read). */
+    fun readReportPdu(
+        context: Context,
+        messageId: String = "MSG-1",
+        from: String = SENDER,
+        to: String = RECIPIENT,
+        readStatus: Int = PduHeaders.READ_STATUS_READ,
+        dateSeconds: Long = DATE_SECONDS,
+    ): ByteArray {
+        val ind = ReadOrigInd()
+        ind.setMessageId(messageId.toByteArray())
+        ind.setFrom(EncodedStringValue(from))
+        ind.setTo(arrayOf(EncodedStringValue(to)))
+        ind.setDate(dateSeconds)
+        ind.setReadStatus(readStatus)
+        return requireNotNull(PduComposer(context, ind).make())
     }
 
     private const val BYTE_MASK = 0xFF

@@ -3,9 +3,11 @@ package com.m4isper.messagesapp.data.mms
 import android.content.Context
 import android.telephony.SmsManager
 import android.util.Log
+import com.m4isper.messagesapp.domain.model.DeliveryState
 import com.m4isper.messagesapp.domain.model.DownloadedMms
 import com.m4isper.messagesapp.domain.model.MmsDownloadContract
 import com.m4isper.messagesapp.domain.model.MmsNotification
+import com.m4isper.messagesapp.domain.model.MmsReportKind
 import com.m4isper.messagesapp.domain.repository.MmsRepository
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.ContributesBinding
@@ -30,7 +32,10 @@ class MmsRepositoryImpl(
     private val requests: SharedPrefsMmsRequestStore,
     private val persistence: MmsPersistenceDataSource,
     private val downloader: MmsDownloader,
+    private val reports: SharedPrefsMmsReportStore,
 ) : MmsRepository {
+    private val reportResolver = MmsReportResolver(context)
+
     override fun parseNotification(pdu: ByteArray): MmsNotification? = codec.parseNotification(pdu)
 
     override suspend fun startDownload(notification: MmsNotification): String? =
@@ -112,6 +117,18 @@ class MmsRepositoryImpl(
             retryable
         }
 
+    override suspend fun handleReport(pdu: ByteArray): Boolean =
+        withContext(Dispatchers.IO) {
+            val report = codec.parseReport(pdu)
+            val mmsId = report?.let { value -> reportResolver.findMmsId(value.messageId) }
+            if (report != null && mmsId != null) {
+                reports.record(mmsId, report.kind.toDeliveryState())
+                true
+            } else {
+                false
+            }
+        }
+
     /** Кладёт запрос в очередь, готовит пустой файл и просит системный MmsService о загрузке. */
     private fun queueAndDispatch(request: PendingMmsRequest): Boolean {
         val outcome =
@@ -138,3 +155,6 @@ class MmsRepositoryImpl(
         const val TAG = "MmsRepository"
     }
 }
+
+private fun MmsReportKind.toDeliveryState(): DeliveryState =
+    if (this == MmsReportKind.READ) DeliveryState.READ else DeliveryState.DELIVERED

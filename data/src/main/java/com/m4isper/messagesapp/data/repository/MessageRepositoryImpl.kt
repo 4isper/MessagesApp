@@ -3,6 +3,7 @@ package com.m4isper.messagesapp.data.repository
 import android.content.Context
 import com.m4isper.messagesapp.data.common.observeUris
 import com.m4isper.messagesapp.data.contacts.ContactsLookupDataSource
+import com.m4isper.messagesapp.data.mms.SharedPrefsMmsReportStore
 import com.m4isper.messagesapp.data.sms.SharedPrefsDeliveryStore
 import com.m4isper.messagesapp.data.sms.SmsReaderDataSource
 import com.m4isper.messagesapp.data.sms.SmsUris
@@ -28,16 +29,18 @@ class MessageRepositoryImpl(
     private val reader: SmsReaderDataSource,
     private val writer: SmsWriterDataSource,
     private val deliveryStore: SharedPrefsDeliveryStore,
+    private val mmsReports: SharedPrefsMmsReportStore,
     private val contacts: ContactsLookupDataSource,
 ) : MessageRepository {
     override fun observeMessages(threadId: Long): Flow<List<Message>> =
         combine(
             context.contentResolver.observeUris(SmsUris.SMS, SmsUris.MMS),
             deliveryStore.states,
-        ) { _, deliveries ->
+            mmsReports.states,
+        ) { _, deliveries, mmsDeliveries ->
             reader
                 .loadMessages(threadId)
-                .map { message -> message.withDelivery(deliveries).withSenderLabel() }
+                .map { message -> message.withDelivery(deliveries, mmsDeliveries).withSenderLabel() }
         }.flowOn(Dispatchers.IO)
 
     /** Имя отправителя для групповых веток: контакт из записной книжки, иначе номер. */
@@ -47,11 +50,20 @@ class MessageRepositoryImpl(
     override suspend fun deleteMessage(message: Message): Boolean =
         withContext(Dispatchers.IO) {
             val deleted = writer.deleteMessage(message.id, message.isMms)
-            if (deleted && !message.isMms) deliveryStore.clear(message.id)
+            if (deleted) {
+                if (message.isMms) mmsReports.clear(message.id) else deliveryStore.clear(message.id)
+            }
             deleted
         }
 }
 
-/** Подмешивает локальный отчёт о доставке к исходящим SMS из провайдера. */
-private fun Message.withDelivery(deliveries: Map<Long, DeliveryState>): Message =
-    if (isOutgoing && !isMms && delivery == null) copy(delivery = deliveries[id]) else this
+/** Подмешивает локальный отчёт о доставке/прочтении к исходящим сообщениям из провайдера. */
+private fun Message.withDelivery(
+    deliveries: Map<Long, DeliveryState>,
+    mmsDeliveries: Map<Long, DeliveryState>,
+): Message =
+    when {
+        !isOutgoing || delivery != null -> this
+        isMms -> copy(delivery = mmsDeliveries[id])
+        else -> copy(delivery = deliveries[id])
+    }

@@ -1,14 +1,18 @@
 package com.m4isper.messagesapp.data.mms
 
+import com.m4isper.messagesapp.data.mmslib.pdu.DeliveryInd
 import com.m4isper.messagesapp.data.mmslib.pdu.EncodedStringValue
 import com.m4isper.messagesapp.data.mmslib.pdu.GenericPdu
 import com.m4isper.messagesapp.data.mmslib.pdu.NotificationInd
 import com.m4isper.messagesapp.data.mmslib.pdu.PduBody
 import com.m4isper.messagesapp.data.mmslib.pdu.PduHeaders
 import com.m4isper.messagesapp.data.mmslib.pdu.PduParser
+import com.m4isper.messagesapp.data.mmslib.pdu.ReadOrigInd
 import com.m4isper.messagesapp.data.mmslib.pdu.RetrieveConf
 import com.m4isper.messagesapp.domain.model.MmsNotification
 import com.m4isper.messagesapp.domain.model.MmsPartData
+import com.m4isper.messagesapp.domain.model.MmsReport
+import com.m4isper.messagesapp.domain.model.MmsReportKind
 import com.m4isper.messagesapp.domain.model.RetrievedMms
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.Inject
@@ -41,6 +45,60 @@ class MmsPduCodec {
             }
         val valid = parsed != null && parsed.retrieveStatus == PduHeaders.RETRIEVE_STATUS_OK
         return if (valid) retrievedOf(requireNotNull(parsed)) else null
+    }
+
+    /** M-Delivery.ind (доставлено) или M-Read-Orig.ind (прочитано); прочие статусы игнорируются. */
+    fun parseReport(pdu: ByteArray): MmsReport? {
+        val parsed =
+            if (pdu.isNotEmpty() && pdu.size <= MAX_NOTIFICATION_BYTES) {
+                parsePdu(pdu)
+            } else {
+                null
+            }
+        return when (parsed) {
+            is DeliveryInd -> deliveryReportOf(parsed)
+            is ReadOrigInd -> readReportOf(parsed)
+            else -> null
+        }
+    }
+
+    private fun deliveryReportOf(ind: DeliveryInd): MmsReport? {
+        val messageId =
+            ind.messageId
+                ?.let(::mmsAscii)
+                .orEmpty()
+                .trim()
+        if (messageId.isEmpty() || ind.status != PduHeaders.STATUS_RETRIEVED) return null
+        return MmsReport(
+            kind = MmsReportKind.DELIVERY,
+            messageId = messageId,
+            address =
+                ind.to
+                    ?.firstOrNull()
+                    ?.string
+                    ?.trim()
+                    .orEmpty(),
+            dateSeconds = ind.date.takeIf { it > 0 } ?: 0,
+        )
+    }
+
+    private fun readReportOf(ind: ReadOrigInd): MmsReport? {
+        val messageId =
+            ind.messageId
+                ?.let(::mmsAscii)
+                .orEmpty()
+                .trim()
+        if (messageId.isEmpty() || ind.readStatus != PduHeaders.READ_STATUS_READ) return null
+        return MmsReport(
+            kind = MmsReportKind.READ,
+            messageId = messageId,
+            address =
+                ind.from
+                    ?.string
+                    ?.trim()
+                    .orEmpty(),
+            dateSeconds = ind.date.takeIf { it > 0 } ?: 0,
+        )
     }
 
     private fun notificationOf(ind: NotificationInd): MmsNotification? {

@@ -1,6 +1,8 @@
 package com.m4isper.messagesapp.data.mms
 
+import com.m4isper.messagesapp.data.mmslib.pdu.PduHeaders
 import com.m4isper.messagesapp.domain.model.MmsPartData
+import com.m4isper.messagesapp.domain.model.MmsReportKind
 import org.junit.Assert.assertArrayEquals
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
@@ -64,6 +66,44 @@ class MmsPduCodecTest {
 
         assertEquals(listOf("application/smil", "text/plain"), mms.parts.map(MmsPartData::contentType))
         assertTrue(mms.parts.all { it.data == null })
+    }
+
+    @Test
+    fun `delivery report is parsed with message id address and date`() {
+        val report = requireNotNull(codec.parseReport(MmsFixtures.deliveryReportPdu(context)))
+
+        assertEquals(MmsReportKind.DELIVERY, report.kind)
+        assertEquals("MSG-1", report.messageId)
+        assertEquals(MmsFixtures.RECIPIENT, report.address)
+        assertEquals(MmsFixtures.DATE_SECONDS, report.dateSeconds)
+    }
+
+    @Test
+    fun `read report is parsed and non final statuses are ignored`() {
+        val report = requireNotNull(codec.parseReport(MmsFixtures.readReportPdu(context)))
+
+        assertEquals(MmsReportKind.READ, report.kind)
+        assertEquals("MSG-1", report.messageId)
+        assertEquals(MmsFixtures.SENDER, report.address)
+        assertEquals(MmsFixtures.DATE_SECONDS, report.dateSeconds)
+        assertNull(
+            codec.parseReport(
+                MmsFixtures.readReportPdu(context, readStatus = PduHeaders.READ_STATUS__DELETED_WITHOUT_BEING_READ),
+            ),
+        )
+        assertNull(
+            codec.parseReport(
+                MmsFixtures.deliveryReportPdu(context, status = PduHeaders.STATUS_INDETERMINATE),
+            ),
+        )
+    }
+
+    @Test
+    fun `report parser rejects notifications retrieves and garbage`() {
+        assertNull(codec.parseReport(ByteArray(0)))
+        assertNull(codec.parseReport(byteArrayOf(1, 2, 3, 4, 5)))
+        assertNull(codec.parseReport(MmsFixtures.notificationPdu(context)))
+        assertNull(codec.parseReport(MmsFixtures.retrievedPdu(context)))
     }
 
     @Test

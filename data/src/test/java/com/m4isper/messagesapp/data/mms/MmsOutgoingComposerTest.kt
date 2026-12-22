@@ -64,6 +64,8 @@ class MmsOutgoingComposerTest {
         assertEquals("personal", String(requireNotNull(request.messageClass)))
         assertEquals(MmsFixtures.SUBJECT, request.subject?.string)
         assertEquals(listOf(MmsFixtures.RECIPIENT), request.to?.map { it.string })
+        assertEquals(PduHeaders.VALUE_YES, request.getDeliveryReport())
+        assertEquals(PduHeaders.VALUE_YES, request.getReadReport())
         assertEquals("smil.xml", composed.parts[0].contentLocation)
 
         val body = requireNotNull(request.body)

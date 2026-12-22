@@ -73,6 +73,8 @@ class MmsOutgoingComposer(
                 setMessageClass(PduHeaders.MESSAGE_CLASS_PERSONAL_STR.toByteArray(Charsets.UTF_8))
                 addresses.forEach { address -> addTo(EncodedStringValue(address)) }
                 if (mms.subject.isNotBlank()) setSubject(EncodedStringValue(mms.subject.trim()))
+                setDeliveryReport(PduHeaders.VALUE_YES)
+                setReadReport(PduHeaders.VALUE_YES)
             }
         val body = PduBody()
         parts.forEach { part -> body.addPart(pduPartOf(part)) }

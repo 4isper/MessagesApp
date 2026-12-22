@@ -54,15 +54,20 @@ class MmsReceiver : BroadcastReceiver() {
         subscriptionId: Int?,
     ) {
         val graph = application.appGraph
-        val parsed = graph.mmsRepository.parseNotification(pdu) ?: return
-        if (isExpired(parsed)) {
-            Log.i(TAG, "MMS notification is expired")
-            return
-        }
-        val notification = parsed.copy(subscriptionId = subscriptionId ?: parsed.subscriptionId)
-        if (!graph.isMessageBlocked(notification.from, notification.subject)) {
-            markSpamIfNeeded(application, notification)
-            graph.mmsRepository.startDownload(notification)
+        val parsed = graph.mmsRepository.parseNotification(pdu)
+        when {
+            parsed == null -> {
+                val handled = graph.mmsRepository.handleReport(pdu)
+                if (handled) Log.i(TAG, "MMS report stored") else Log.w(TAG, "Unrecognized MMS push")
+            }
+            isExpired(parsed) -> Log.i(TAG, "MMS notification is expired")
+            else -> {
+                val notification = parsed.copy(subscriptionId = subscriptionId ?: parsed.subscriptionId)
+                if (!graph.isMessageBlocked(notification.from, notification.subject)) {
+                    markSpamIfNeeded(application, notification)
+                    graph.mmsRepository.startDownload(notification)
+                }
+            }
         }
     }
 

@@ -28,4 +28,10 @@ interface MmsRepository {
         requestId: String,
         errorCode: Int,
     ): Boolean
+
+    /**
+     * WAP-push с отчётом о доставке/прочтении отправленной MMS: находит строку по
+     * Message-ID и сохраняет состояние. false — не отчёт или строка не найдена.
+     */
+    suspend fun handleReport(pdu: ByteArray): Boolean
 }

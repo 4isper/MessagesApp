@@ -88,6 +88,20 @@ data class MmsSendRequest(
     val attempts: Int,
 )
 
+enum class MmsReportKind {
+    DELIVERY,
+    READ,
+}
+
+/** Отчёт о доставке или прочтении отправленной MMS из WAP-push (M-Delivery.ind / M-Read-Orig.ind). */
+data class MmsReport(
+    val kind: MmsReportKind,
+    /** Message-ID отправленной MMS (колонка `m_id` строки провайдера). */
+    val messageId: String,
+    val address: String = "",
+    val dateSeconds: Long = 0,
+)
+
 enum class MmsSendOutcome {
     SENT,
     RETRY,
