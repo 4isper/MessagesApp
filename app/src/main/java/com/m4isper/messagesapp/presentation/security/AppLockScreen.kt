@@ -32,6 +32,10 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.LiveRegionMode
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.liveRegion
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.unit.dp
@@ -76,6 +80,7 @@ fun AppLockScreen(
             onPauseOrDispose { }
         }
     }
+    val pinDescription = stringResource(R.string.app_lock_subtitle)
     Surface(modifier = modifier.fillMaxSize(), color = MaterialTheme.colorScheme.surface) {
         Column(
             modifier = Modifier.fillMaxSize().padding(24.dp).testTag("app_lock_screen"),
@@ -109,14 +114,21 @@ fun AppLockScreen(
                 visualTransformation = PasswordVisualTransformation(),
                 keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.NumberPassword),
                 shape = MaterialTheme.shapes.medium,
-                modifier = Modifier.fillMaxWidth().padding(top = 24.dp).testTag("app_lock_pin"),
+                modifier =
+                    Modifier
+                        .fillMaxWidth()
+                        .padding(top = 24.dp)
+                        // Поле без подписи: TalkBack должен знать, что это ввод PIN.
+                        .semantics { contentDescription = pinDescription }
+                        .testTag("app_lock_pin"),
             )
             if (wrong) {
                 Text(
                     text = stringResource(R.string.app_lock_wrong_pin),
                     color = MaterialTheme.colorScheme.error,
                     style = MaterialTheme.typography.bodySmall,
-                    modifier = Modifier.padding(top = 8.dp),
+                    // Ошибка появляется после ввода: TalkBack объявляет её сам.
+                    modifier = Modifier.padding(top = 8.dp).semantics { liveRegion = LiveRegionMode.Polite },
                 )
             }
             Button(

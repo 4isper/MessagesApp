@@ -51,6 +51,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.text.style.TextOverflow
@@ -378,6 +379,8 @@ private fun ConversationCardSurface(
         } else {
             null
         }
+    // Отдельное имя: внутри semantics{} свойство selected перекрывает параметр.
+    val selectedForA11y = selected
     val menu = rememberAppMenuState()
     Card(
         colors =
@@ -407,6 +410,8 @@ private fun ConversationCardSurface(
                     },
                 ).semantics {
                     if (unreadDescription != null) stateDescription = unreadDescription
+                    // В пакетном выборе TalkBack должен объявлять, выбран ли диалог.
+                    if (selectionMode) this.selected = selectedForA11y
                 },
     ) {
         Row(

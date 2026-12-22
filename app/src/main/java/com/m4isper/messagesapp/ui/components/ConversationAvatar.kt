@@ -17,6 +17,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.Dp
 import coil3.compose.AsyncImage
@@ -42,7 +43,10 @@ fun ConversationAvatar(
             modifier
                 .size(size)
                 .clip(CircleShape)
-                .background(MaterialTheme.colorScheme.primaryContainer),
+                .background(MaterialTheme.colorScheme.primaryContainer)
+                // Инициал/фото — украшение: TalkBack не должен читать последнюю цифру
+                // номера перед самим номером в строке диалога.
+                .clearAndSetSemantics {},
         contentAlignment = Alignment.Center,
     ) {
         when {

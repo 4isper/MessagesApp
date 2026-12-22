@@ -52,6 +52,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.text.TextLayoutResult
@@ -153,6 +154,7 @@ fun MessageBubble(
                     hasSelection = hasSelection,
                     highlightQuery = highlightQuery,
                     batchSelectionMode = batchSelectionMode,
+                    batchSelected = batchSelected,
                     onToggleBatchSelect = onToggleBatchSelect,
                     onRetry = onRetry,
                     onCopy = onCopy,
@@ -205,6 +207,7 @@ private fun BubbleSurface(
     hasSelection: Boolean,
     highlightQuery: String,
     batchSelectionMode: Boolean,
+    batchSelected: Boolean,
     onToggleBatchSelect: (() -> Unit)?,
     onRetry: () -> Unit,
     onCopy: () -> Unit,
@@ -264,7 +267,11 @@ private fun BubbleSurface(
                     .widthIn(max = MAX_BUBBLE_WIDTH)
                     .clip(shape)
                     .then(clickModifier)
-                    .semantics { stateDescription = directionLabel },
+                    .semantics {
+                        stateDescription = directionLabel
+                        // В пакетном выборе TalkBack должен объявлять, выбрано ли сообщение.
+                        if (batchSelectionMode) selected = batchSelected
+                    },
         ) {
             Column(
                 modifier =
