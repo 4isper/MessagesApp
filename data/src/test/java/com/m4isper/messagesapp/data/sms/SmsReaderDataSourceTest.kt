@@ -119,6 +119,20 @@ class SmsReaderDataSourceTest {
     }
 
     @Test
+    fun `conversation rows are empty when provider denies access`() {
+        provider.onQuery = { throw SecurityException("denied") }
+
+        assertEquals(emptyList<RawConversation>(), reader.loadConversationRows())
+    }
+
+    @Test
+    fun `canonical addresses are empty when provider denies access`() {
+        provider.onQuery = { throw SecurityException("denied") }
+
+        assertEquals(emptyMap<Long, String>(), reader.loadCanonicalAddresses(setOf(5L)))
+    }
+
+    @Test
     fun `sms messages map every provider type and status`() {
         provider.onQuery = { call ->
             if (call.uri.toString() == "content://sms") {

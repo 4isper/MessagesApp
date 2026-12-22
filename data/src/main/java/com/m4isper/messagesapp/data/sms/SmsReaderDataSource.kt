@@ -52,17 +52,22 @@ class SmsReaderDataSource(
                 SmsColumns.RECIPIENT_IDS,
             )
         val rows = mutableListOf<RawConversation>()
-        resolver.query(uri, projection, null, null, "${SmsColumns.DATE} DESC")?.use { cursor ->
-            while (cursor.moveToNext()) {
-                rows +=
-                    RawConversation(
-                        threadId = cursor.longOf(SmsColumns.ID),
-                        dateMillis = cursor.longOrZero(SmsColumns.DATE),
-                        messageCount = cursor.intOrZero(SmsColumns.MESSAGE_COUNT),
-                        snippet = cursor.stringOrNull(SmsColumns.SNIPPET).orEmpty(),
-                        recipientIds = parseRecipientIds(cursor.stringOrNull(SmsColumns.RECIPIENT_IDS)),
-                    )
+        try {
+            resolver.query(uri, projection, null, null, "${SmsColumns.DATE} DESC")?.use { cursor ->
+                while (cursor.moveToNext()) {
+                    rows +=
+                        RawConversation(
+                            threadId = cursor.longOf(SmsColumns.ID),
+                            dateMillis = cursor.longOrZero(SmsColumns.DATE),
+                            messageCount = cursor.intOrZero(SmsColumns.MESSAGE_COUNT),
+                            snippet = cursor.stringOrNull(SmsColumns.SNIPPET).orEmpty(),
+                            recipientIds = parseRecipientIds(cursor.stringOrNull(SmsColumns.RECIPIENT_IDS)),
+                        )
+                }
             }
+        } catch (e: SecurityException) {
+            // Нет READ_SMS (первый запуск до выдачи разрешения): список пуст, а не падаем.
+            Log.w(TAG, "Conversations are unavailable", e)
         }
         return rows
     }
@@ -72,11 +77,18 @@ class SmsReaderDataSource(
         if (ids.isEmpty()) return emptyMap()
         val result = mutableMapOf<Long, String>()
         val projection = arrayOf(SmsColumns.CANONICAL_ID, SmsColumns.CANONICAL_ADDRESS)
-        resolver.query(SmsUris.CANONICAL_ADDRESSES, projection, null, null, null)?.use { cursor ->
-            while (cursor.moveToNext()) {
-                val id = cursor.longOf(SmsColumns.CANONICAL_ID)
+        val cursor =
+            try {
+                resolver.query(SmsUris.CANONICAL_ADDRESSES, projection, null, null, null)
+            } catch (e: SecurityException) {
+                Log.w(TAG, "Canonical addresses are unavailable", e)
+                null
+            }
+        cursor?.use { rows ->
+            while (rows.moveToNext()) {
+                val id = rows.longOf(SmsColumns.CANONICAL_ID)
                 if (id in ids) {
-                    result[id] = cursor.stringOrNull(SmsColumns.CANONICAL_ADDRESS).orEmpty()
+                    result[id] = rows.stringOrNull(SmsColumns.CANONICAL_ADDRESS).orEmpty()
                 }
             }
         }
