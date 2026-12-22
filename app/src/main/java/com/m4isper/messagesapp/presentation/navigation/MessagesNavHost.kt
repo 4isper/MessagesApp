@@ -8,6 +8,7 @@ import androidx.compose.material3.Surface
 import androidx.compose.material3.adaptive.ExperimentalMaterial3AdaptiveApi
 import androidx.compose.material3.adaptive.currentWindowAdaptiveInfoV2
 import androidx.compose.material3.adaptive.layout.calculatePaneScaffoldDirective
+import androidx.compose.material3.adaptive.navigation.BackNavigationBehavior
 import androidx.compose.material3.adaptive.navigation3.ListDetailSceneStrategy
 import androidx.compose.material3.adaptive.navigation3.rememberListDetailSceneStrategy
 import androidx.compose.runtime.Composable
@@ -147,7 +148,14 @@ fun MessagesNavHost(
             calculatePaneScaffoldDirective(windowAdaptiveInfo)
                 .copy(horizontalPartitionSpacerSize = 0.dp)
         }
-    val listDetailStrategy = rememberListDetailSceneStrategy<NavKey>(directive = directive)
+    // На широком экране back из детали должен вернуть заглушку «Выберите диалог»,
+    // даже если в стеке только список и одна деталь: сцена тогда не меняет раскладку,
+    // и поведение по умолчанию (PopUntilScaffoldValueChange) отдало бы back системе.
+    val listDetailStrategy =
+        rememberListDetailSceneStrategy<NavKey>(
+            backNavigationBehavior = BackNavigationBehavior.PopLatest,
+            directive = directive,
+        )
     val isMediumOrWider =
         windowAdaptiveInfo.windowSizeClass.isWidthAtLeastBreakpoint(
             WindowSizeClass.WIDTH_DP_MEDIUM_LOWER_BOUND,
