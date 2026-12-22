@@ -869,11 +869,20 @@ public class PduParser {
         }
 
         int count = parseUnsignedInt(pduDataStream); // get the number of parts
+        if (count < 0) {
+            return null;
+        }
         PduBody body = new PduBody();
 
         for (int i = 0; i < count; i++) {
             int headerLength = parseUnsignedInt(pduDataStream);
             int dataLength = parseUnsignedInt(pduDataStream);
+            if (headerLength < 0 || dataLength < 0
+                    || headerLength > pduDataStream.available()
+                    || dataLength > pduDataStream.available()) {
+                // Длины из uintvar могут быть отрицательными (переполнение) или больше остатка PDU.
+                return null;
+            }
             PduPart part = new PduPart();
             int startPos = pduDataStream.available();
             if (startPos <= 0) {
@@ -1354,13 +1363,11 @@ public class PduParser {
      */
     protected static int skipWapValue(ByteArrayInputStream pduDataStream, int length) {
         assert (null != pduDataStream);
-        byte[] area = new byte[length];
-        int readLen = pduDataStream.read(area, 0, length);
-        if (readLen < length) { //The actually read length is lower than the length
+        // Длина приходит из недоверенного PDU: не выделяем буфер под неё и не читаем за концом потока.
+        if (length < 0 || length > pduDataStream.available()) {
             return -1;
-        } else {
-            return readLen;
         }
+        return pduDataStream.skip(length) == length ? length : -1;
     }
 
     /**
@@ -1392,14 +1399,19 @@ public class PduParser {
          * Untyped-value = Integer-value | Text-value
          */
         assert (null != pduDataStream);
-        assert (length > 0);
+        if (length <= 0 || length > pduDataStream.available()) {
+            Log.e(LOG_TAG, "Corrupt Content-Type");
+            return;
+        }
 
         int startPos = pduDataStream.available();
         int tempPos = 0;
         int lastLen = length;
         while (0 < lastLen) {
             int param = pduDataStream.read();
-            assert (-1 != param);
+            if (-1 == param) {
+                return;
+            }
             lastLen--;
 
             switch (param) {
@@ -1610,8 +1622,12 @@ public class PduParser {
         } else if (cur <= TEXT_MAX) {
             contentType = parseWapString(pduDataStream, TYPE_TEXT_STRING);
         } else {
-            contentType =
-                    (PduContentTypes.contentTypes[parseShortInteger(pduDataStream)]).getBytes();
+            int index = parseShortInteger(pduDataStream);
+            if (index >= 0 && index < PduContentTypes.contentTypes.length) {
+                contentType = (PduContentTypes.contentTypes[index]).getBytes();
+            } else {
+                contentType = (PduContentTypes.contentTypes[0]).getBytes(); //"*/*"
+            }
         }
 
         return contentType;
@@ -1629,7 +1645,10 @@ public class PduParser {
             PduPart part, int length) {
         assert (null != pduDataStream);
         assert (null != part);
-        assert (length > 0);
+        if (length <= 0 || length > pduDataStream.available()) {
+            Log.e(LOG_TAG, "Corrupt Part headers");
+            return false;
+        }
 
         /**
          * From oma-ts-mms-conf-v1_3.pdf, chapter 10.2.
@@ -1652,7 +1671,9 @@ public class PduParser {
         int lastLen = length;
         while (0 < lastLen) {
             int header = pduDataStream.read();
-            assert (-1 != header);
+            if (-1 == header) {
+                return false;
+            }
             lastLen--;
 
             if (header > TEXT_MAX) {
@@ -1730,8 +1751,10 @@ public class PduParser {
                                 thisEndPos = pduDataStream.available();
                                 if (thisStartPos - thisEndPos < len) {
                                     int last = len - (thisStartPos - thisEndPos);
-                                    byte[] temp = new byte[last];
-                                    pduDataStream.read(temp, 0, last);
+                                    if (skipWapValue(pduDataStream, last) == -1) {
+                                        Log.e(LOG_TAG, "Corrupt Part headers");
+                                        return false;
+                                    }
                                 }
                             }
 

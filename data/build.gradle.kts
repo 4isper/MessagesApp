@@ -39,4 +39,9 @@ dependencies {
 
 tasks.withType<Test> {
     useJUnitPlatform()
+    // Позволяет прогнать фаззер MMS дольше: ./gradlew :data:testDebugUnitTest -Dmms.fuzz.iterations=50000
+    systemProperty(
+        "mms.fuzz.iterations",
+        providers.systemProperty("mms.fuzz.iterations").getOrElse("2000"),
+    )
 }
