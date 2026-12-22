@@ -14,6 +14,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalConfiguration
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
@@ -65,21 +66,9 @@ internal fun MessageDetailsDialog(
                 modifier = Modifier.verticalScroll(rememberScrollState()),
                 verticalArrangement = Arrangement.spacedBy(spacing.s),
             ) {
+                val stacked = LocalDensity.current.fontScale >= LARGE_FONT_SCALE
                 rows.forEach { (labelRes, value) ->
-                    Row(modifier = Modifier.fillMaxWidth()) {
-                        Text(
-                            text = stringResource(labelRes),
-                            style = MaterialTheme.typography.bodyMedium,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant,
-                            modifier = Modifier.weight(DETAILS_LABEL_WEIGHT),
-                        )
-                        Text(
-                            text = value,
-                            style = MaterialTheme.typography.bodyMedium,
-                            textAlign = TextAlign.End,
-                            modifier = Modifier.weight(DETAILS_VALUE_WEIGHT),
-                        )
-                    }
+                    DetailRow(label = stringResource(labelRes), value = value, stacked = stacked)
                 }
             }
         },
@@ -92,6 +81,46 @@ internal fun MessageDetailsDialog(
             }
         },
     )
+}
+
+/**
+ * Строка «подпись — значение»: обычно в две колонки, а при крупном шрифте значение
+ * встаёт под подписью во всю ширину, чтобы номера и даты не рвались посреди слова.
+ */
+@Composable
+private fun DetailRow(
+    label: String,
+    value: String,
+    stacked: Boolean,
+) {
+    if (stacked) {
+        Column(modifier = Modifier.fillMaxWidth()) {
+            Text(
+                text = label,
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+            Text(
+                text = value,
+                style = MaterialTheme.typography.bodyMedium,
+            )
+        }
+        return
+    }
+    Row(modifier = Modifier.fillMaxWidth()) {
+        Text(
+            text = label,
+            style = MaterialTheme.typography.bodyMedium,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+            modifier = Modifier.weight(DETAILS_LABEL_WEIGHT),
+        )
+        Text(
+            text = value,
+            style = MaterialTheme.typography.bodyMedium,
+            textAlign = TextAlign.End,
+            modifier = Modifier.weight(DETAILS_VALUE_WEIGHT),
+        )
+    }
 }
 
 @Composable
@@ -111,3 +140,4 @@ private fun messageStatusText(message: Message): String =
 
 private const val DETAILS_LABEL_WEIGHT = 1f
 private const val DETAILS_VALUE_WEIGHT = 1.6f
+private const val LARGE_FONT_SCALE = 1.5f

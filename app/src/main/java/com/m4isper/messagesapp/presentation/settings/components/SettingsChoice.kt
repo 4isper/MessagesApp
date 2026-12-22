@@ -30,6 +30,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.style.TextOverflow
@@ -110,7 +111,8 @@ fun SettingsChoiceRow(
                 text = value,
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
-                maxLines = 1,
+                // При крупном шрифте значению даём две строки: однострочный обрывок нечитаем.
+                maxLines = if (LocalDensity.current.fontScale >= LARGE_FONT_SCALE) 2 else 1,
                 overflow = TextOverflow.Ellipsis,
                 modifier = Modifier.testTag("${testTag}_value"),
             )
@@ -160,7 +162,7 @@ fun SettingsActionRow(
                     text = subtitle,
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    maxLines = 1,
+                    maxLines = if (LocalDensity.current.fontScale >= LARGE_FONT_SCALE) 2 else 1,
                     overflow = TextOverflow.Ellipsis,
                     modifier = Modifier.testTag("${testTag}_subtitle"),
                 )
@@ -324,3 +326,6 @@ fun SettingsLeadingIcon(
         )
     }
 }
+
+/** Порог крупного шрифта: подписи строк настроек получают вторую строку. */
+private const val LARGE_FONT_SCALE = 1.5f

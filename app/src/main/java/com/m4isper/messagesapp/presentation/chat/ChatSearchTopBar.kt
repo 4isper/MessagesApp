@@ -22,6 +22,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.style.TextOverflow
 import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.ui.theme.LocalSpacing
 
@@ -64,6 +65,10 @@ internal fun ChatSearchTopBar(
                                 text = stringResource(R.string.chat_search_placeholder),
                                 style = MaterialTheme.typography.bodyLarge,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                // Панель поиска фиксированной высоты: при крупном шрифте
+                                // подсказка не переносится, иначе вылезает за пределы панели.
+                                maxLines = 1,
+                                overflow = TextOverflow.Ellipsis,
                             )
                         }
                         innerTextField()
