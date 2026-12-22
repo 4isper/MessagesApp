@@ -82,6 +82,7 @@ class SmsSentReceiver : BroadcastReceiver() {
         const val EXTRA_MESSAGE_ID = "com.m4isper.messagesapp.extra.MESSAGE_ID"
         const val EXTRA_ADDRESS = "com.m4isper.messagesapp.extra.ADDRESS"
         const val EXTRA_BODY = "com.m4isper.messagesapp.extra.BODY"
+        const val EXTRA_IS_MMS = "com.m4isper.messagesapp.extra.IS_MMS"
         const val TAG = "SmsSentReceiver"
         private const val ID_COLUMN = 0
         private const val THREAD_ID_COLUMN = 1

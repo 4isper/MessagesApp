@@ -1,16 +1,13 @@
 package com.m4isper.messagesapp.data.mms
 
-import android.content.ContentUris
 import android.content.ContentValues
 import android.content.Context
-import android.net.Uri
 import android.provider.Telephony
 import android.util.Log
 import com.m4isper.messagesapp.data.mmslib.ContentType
 import com.m4isper.messagesapp.data.mmslib.pdu.CharacterSets
 import com.m4isper.messagesapp.data.mmslib.pdu.PduHeaders
 import com.m4isper.messagesapp.domain.model.DownloadedMms
-import com.m4isper.messagesapp.domain.model.MmsPartData
 import com.m4isper.messagesapp.domain.model.RetrievedMms
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.Inject
@@ -27,7 +24,7 @@ import dev.zacsweers.metro.SingleIn
 class MmsPersistenceDataSource(
     private val context: Context,
 ) {
-    private val resolver get() = context.contentResolver
+    private val writer = MmsProviderWriter(context)
 
     fun persist(
         mms: RetrievedMms,
@@ -53,7 +50,7 @@ class MmsPersistenceDataSource(
         val outcome =
             runCatching {
                 insertAddresses(mmsId, sender, mms)
-                insertParts(mmsId, mms.parts)
+                mms.parts.forEach { part -> writer.insertPart(mmsId, part) }
                 DownloadedMms(
                     mmsId = mmsId,
                     threadId = threadId,
@@ -65,7 +62,7 @@ class MmsPersistenceDataSource(
             }
         outcome.onFailure { error ->
             Log.w(TAG, "Failed to persist MMS $mmsId", error)
-            runCatching { resolver.delete(ContentUris.withAppendedId(Telephony.Mms.CONTENT_URI, mmsId), null, null) }
+            writer.deleteMessage(mmsId)
         }
         return outcome.getOrNull()
     }
@@ -108,8 +105,7 @@ class MmsPersistenceDataSource(
                     put(Telephony.Mms.SUBSCRIPTION_ID, subscriptionId)
                 }
             }
-        val uri = resolver.insert(Telephony.Mms.CONTENT_URI, values) ?: return null
-        return ContentUris.parseId(uri)
+        return writer.insertMainRow(values)
     }
 
     private fun insertAddresses(
@@ -117,58 +113,9 @@ class MmsPersistenceDataSource(
         sender: String,
         mms: RetrievedMms,
     ) {
-        val base = Uri.parse("content://mms/$mmsId/addr")
-        insertAddress(base, sender, PduHeaders.FROM)
-        mms.to.forEach { address -> insertAddress(base, address, PduHeaders.TO) }
-        mms.cc.forEach { address -> insertAddress(base, address, PduHeaders.CC) }
-    }
-
-    private fun insertAddress(
-        base: Uri,
-        address: String,
-        type: Int,
-    ) {
-        val trimmed = address.trim()
-        if (trimmed.isEmpty()) return
-        val values =
-            ContentValues().apply {
-                put(Telephony.Mms.Addr.ADDRESS, trimmed)
-                put(Telephony.Mms.Addr.TYPE, type)
-                put(Telephony.Mms.Addr.CHARSET, CharacterSets.UTF_8)
-            }
-        if (resolver.insert(base, values) == null) throw IllegalStateException("MMS address insert failed")
-    }
-
-    private fun insertParts(
-        mmsId: Long,
-        parts: List<MmsPartData>,
-    ) {
-        val base = Uri.parse("content://mms/$mmsId/part")
-        for (part in parts) insertPart(base, part)
-    }
-
-    private fun insertPart(
-        base: Uri,
-        part: MmsPartData,
-    ) {
-        val contentType = normalizeMmsContentType(part.contentType)
-        val values =
-            ContentValues().apply {
-                put(Telephony.Mms.Part.CONTENT_TYPE, contentType)
-                if (part.fileName.isNotBlank()) put(Telephony.Mms.Part.NAME, part.fileName)
-                if (part.contentLocation.isNotBlank()) {
-                    put(Telephony.Mms.Part.CONTENT_LOCATION, part.contentLocation)
-                }
-                if (part.contentId.isNotBlank()) put(Telephony.Mms.Part.CONTENT_ID, part.contentId)
-                if (part.text != null) put(Telephony.Mms.Part.TEXT, part.text)
-                if (contentType == MMS_SMIL_TYPE) put(Telephony.Mms.Part.SEQ, -1)
-            }
-        val partUri =
-            resolver.insert(base, values) ?: throw IllegalStateException("MMS part insert failed: $contentType")
-        val data = part.data ?: return
-        val stream =
-            resolver.openOutputStream(partUri) ?: throw IllegalStateException("MMS part stream failed: $contentType")
-        stream.use { output -> output.write(data) }
+        writer.insertAddress(mmsId, sender, PduHeaders.FROM)
+        mms.to.forEach { address -> writer.insertAddress(mmsId, address, PduHeaders.TO) }
+        mms.cc.forEach { address -> writer.insertAddress(mmsId, address, PduHeaders.CC) }
     }
 
     private companion object {

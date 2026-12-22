@@ -29,6 +29,7 @@ class SmsNotificationActionReceiver : BroadcastReceiver() {
         val threadId = intent.getLongExtra(IncomingSmsNotifier.EXTRA_THREAD_ID, -1L).takeIf { it > 0 }
         val action = intent.action
         val messageId = intent.getLongExtra(EXTRA_MESSAGE_ID, -1L).takeIf { it > 0 }
+        val isMms = intent.getBooleanExtra(EXTRA_IS_MMS, false)
         val replyText =
             RemoteInput
                 .getResultsFromIntent(intent)
@@ -48,6 +49,7 @@ class SmsNotificationActionReceiver : BroadcastReceiver() {
                     address = intent.getStringExtra(IncomingSmsNotifier.EXTRA_ADDRESS).orEmpty(),
                     replyText = replyText,
                     messageId = messageId,
+                    isMms = isMms,
                 )
             }
         }
@@ -63,6 +65,7 @@ class SmsNotificationActionReceiver : BroadcastReceiver() {
         address: String,
         replyText: String,
         messageId: Long?,
+        isMms: Boolean,
     ) {
         val pendingResult = goAsync()
         CoroutineScope(SupervisorJob() + Dispatchers.IO).launch {
@@ -70,7 +73,7 @@ class SmsNotificationActionReceiver : BroadcastReceiver() {
             try {
                 val graph = application.appGraph
                 if (action == ACTION_RETRY) {
-                    retryFailed(application, threadId, messageId)
+                    retryFailed(application, threadId, messageId, isMms)
                 } else if (action == ACTION_REPLY) {
                     when (val result = graph.sendMessage(threadId, address, replyText)) {
                         is SendMessageResult.Queued -> {
@@ -109,6 +112,7 @@ class SmsNotificationActionReceiver : BroadcastReceiver() {
         application: MessagesApplication,
         threadId: Long,
         messageId: Long?,
+        isMms: Boolean,
     ) {
         val graph = application.appGraph
         val failed =
@@ -116,7 +120,9 @@ class SmsNotificationActionReceiver : BroadcastReceiver() {
                 graph
                     .observeMessages(threadId)
                     .first()
-                    .firstOrNull { message -> message.id == id && !message.isMms && message.isOutgoing }
+                    .firstOrNull { message ->
+                        message.id == id && message.isOutgoing && message.isMms == isMms
+                    }
             } ?: return
         when (val result = graph.retryMessage(failed)) {
             is SendMessageResult.Queued -> SendFailedNotifier.cancel(application, threadId)
@@ -160,6 +166,7 @@ class SmsNotificationActionReceiver : BroadcastReceiver() {
         const val ACTION_BLOCK = "com.m4isper.messagesapp.action.BLOCK"
         const val ACTION_RETRY = "com.m4isper.messagesapp.action.RETRY_SEND_FAILED"
         const val EXTRA_MESSAGE_ID = "com.m4isper.messagesapp.extra.MESSAGE_ID"
+        const val EXTRA_IS_MMS = "com.m4isper.messagesapp.extra.IS_MMS"
         private const val TAG = "SmsNotificationAction"
         private const val QUICK_REPLY_DISMISS_DELAY_MS = 1500L
         private const val MILLIS_PER_MINUTE = 60_000L

@@ -5,6 +5,7 @@ import android.content.Context
 import com.m4isper.messagesapp.data.contacts.ContactsLookupDataSource
 import com.m4isper.messagesapp.data.sms.IncomingSmsHandler
 import com.m4isper.messagesapp.domain.repository.MmsRepository
+import com.m4isper.messagesapp.domain.repository.MmsSender
 import com.m4isper.messagesapp.domain.usecase.BlockAddressUseCase
 import com.m4isper.messagesapp.domain.usecase.CancelScheduledMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.IsAddressBlockedUseCase
@@ -37,7 +38,8 @@ interface AppGraph :
     ConversationToolsUseCaseProviders,
     SearchBackupUseCaseProviders,
     SecurityUseCaseProviders,
-    SpamUseCaseProviders {
+    SpamUseCaseProviders,
+    MmsUseCaseProviders {
     /** Точки входа Android: приёмник входящих SMS сохраняет их в провайдер. */
     val incomingSmsHandler: IncomingSmsHandler
 
@@ -83,6 +85,9 @@ interface AppGraph :
 
     /** Приём MMS: разбор WAP-push и загрузка через системный MmsService. */
     val mmsRepository: MmsRepository
+
+    /** Отправка MMS: результат из системного MmsService и повтор по будильнику. */
+    val mmsSender: MmsSender
 
     /** Настройки читают активити (тема) и приёмник SMS (уведомления включены?). */
     val observeSettings: ObserveSettingsUseCase

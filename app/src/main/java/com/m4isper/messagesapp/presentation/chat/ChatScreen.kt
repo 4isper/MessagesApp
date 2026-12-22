@@ -4,6 +4,9 @@ import android.content.ClipData
 import android.content.ClipboardManager
 import android.os.Build
 import androidx.activity.compose.BackHandler
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.PickVisualMediaRequest
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.RepeatMode
 import androidx.compose.animation.core.animateFloat
@@ -90,9 +93,11 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.domain.conversations.sameAddress
+import com.m4isper.messagesapp.domain.mms.MmsLimits
 import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.domain.model.Message
 import com.m4isper.messagesapp.domain.model.MessageStatus
+import com.m4isper.messagesapp.domain.model.MmsAttachmentDraft
 import com.m4isper.messagesapp.domain.model.ScheduledMessage
 import com.m4isper.messagesapp.domain.model.SendFailureReason
 import com.m4isper.messagesapp.domain.model.SimInfo
@@ -152,6 +157,7 @@ fun ChatScreen(
     var forwardMessage by remember { mutableStateOf<Message?>(null) }
     var templatesOpen by remember { mutableStateOf(false) }
     var scheduleOpen by remember { mutableStateOf(false) }
+    var attachmentSheetOpen by remember { mutableStateOf(false) }
     var selectionMode by remember { mutableStateOf(false) }
     var selectedKeys by remember { mutableStateOf<Set<String>>(emptySet()) }
     var pendingBatchDelete by remember { mutableStateOf<List<Message>?>(null) }
@@ -160,6 +166,16 @@ fun ChatScreen(
     var searchOpen by remember { mutableStateOf(false) }
     var searchQuery by remember { mutableStateOf("") }
     var matchIndex by remember { mutableStateOf(0) }
+    val photoPicker =
+        rememberLauncherForActivityResult(
+            ActivityResultContracts.PickMultipleVisualMedia(MmsLimits.MAX_ATTACHMENTS),
+        ) { uris ->
+            viewModel.addAttachments(uris.map { uri -> uri.toString() })
+        }
+    val filePicker =
+        rememberLauncherForActivityResult(ActivityResultContracts.OpenMultipleDocuments()) { uris ->
+            viewModel.addAttachments(uris.map { uri -> uri.toString() })
+        }
 
     LaunchedEffect(threadId, address, title, contactId, prefill, extraAddresses) {
         viewModel.open(
@@ -189,7 +205,7 @@ fun ChatScreen(
     val messageList = messages.orEmpty()
     val hasFailedMessages =
         messageList.any { message ->
-            message.isOutgoing && !message.isMms && message.status == MessageStatus.FAILED
+            message.isOutgoing && message.status == MessageStatus.FAILED
         }
     val selectedMessages = messageList.filter { message -> message.stableKey in selectedKeys }
     val clearBatchSelection = {
@@ -316,11 +332,15 @@ fun ChatScreen(
                         null
                     },
                 onScheduleClick =
-                    if (uiState.draft.isNotBlank()) {
+                    if (uiState.draft.isNotBlank() && uiState.attachments.isEmpty()) {
                         { scheduleOpen = true }
                     } else {
                         null
                     },
+                attachments = uiState.attachments,
+                isAttaching = uiState.isAttaching,
+                onAttachClick = { attachmentSheetOpen = true },
+                onRemoveAttachment = viewModel::removeAttachment,
             )
         },
         snackbarHost = { SnackbarHost(snackbarHostState) },
@@ -436,6 +456,20 @@ fun ChatScreen(
                 scheduleOpen = false
             },
             onDismiss = { scheduleOpen = false },
+        )
+    }
+
+    if (attachmentSheetOpen) {
+        AttachmentSheet(
+            onPhoto = {
+                attachmentSheetOpen = false
+                photoPicker.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly))
+            },
+            onFile = {
+                attachmentSheetOpen = false
+                filePicker.launch(arrayOf("*/*"))
+            },
+            onDismiss = { attachmentSheetOpen = false },
         )
     }
 }
@@ -569,6 +603,10 @@ private fun ChatBottomBar(
     onCancelScheduled: (String) -> Unit,
     onTemplatesClick: (() -> Unit)?,
     onScheduleClick: (() -> Unit)?,
+    attachments: List<MmsAttachmentDraft>,
+    isAttaching: Boolean,
+    onAttachClick: () -> Unit,
+    onRemoveAttachment: (Int) -> Unit,
 ) {
     ReadingWidth {
         Column {
@@ -592,6 +630,10 @@ private fun ChatBottomBar(
                 focusRequester = focusRequester,
                 onTemplatesClick = onTemplatesClick,
                 onScheduleClick = onScheduleClick,
+                attachments = attachments,
+                isAttaching = isAttaching,
+                onAttachClick = onAttachClick,
+                onRemoveAttachment = onRemoveAttachment,
             )
         }
     }
@@ -828,6 +870,39 @@ private fun ChatTopBar(
     }
 }
 
+private data class ChatEventTexts(
+    val notDefault: String,
+    val permission: String,
+    val generic: String,
+    val deleteFailed: String,
+    val failed: String,
+    val attachFailed: String,
+    val attachTooLarge: String,
+    val attachTooMany: String,
+)
+
+private fun chatEventMessage(
+    event: ChatEvent,
+    texts: ChatEventTexts,
+): String =
+    when (event) {
+        is ChatEvent.SendFailed ->
+            when (event.reason) {
+                SendFailureReason.NOT_DEFAULT_SMS_APP -> texts.notDefault
+                SendFailureReason.PERMISSION_DENIED -> texts.permission
+                SendFailureReason.TOO_LARGE -> texts.attachTooLarge
+                else -> texts.generic
+            }
+        is ChatEvent.AttachmentRejected ->
+            when (event.reason) {
+                AttachmentRejectReason.TOO_LARGE -> texts.attachTooLarge
+                AttachmentRejectReason.TOO_MANY -> texts.attachTooMany
+                AttachmentRejectReason.FAILED -> texts.attachFailed
+            }
+        is ChatEvent.Failed -> texts.failed
+        ChatEvent.MessageNotDeleted -> texts.deleteFailed
+    }
+
 @Composable
 private fun ChatEventEffect(
     event: ChatEvent?,
@@ -836,11 +911,17 @@ private fun ChatEventEffect(
     onRetry: (Message) -> Unit,
 ) {
     val context = LocalContext.current
-    val notDefaultText = stringResource(R.string.chat_send_failed_not_default)
-    val permissionText = stringResource(R.string.chat_send_failed_permission)
-    val genericFailureText = stringResource(R.string.chat_send_failed_generic)
-    val deleteFailedText = stringResource(R.string.chat_delete_failed)
-    val failedText = stringResource(R.string.chat_status_failed)
+    val texts =
+        ChatEventTexts(
+            notDefault = stringResource(R.string.chat_send_failed_not_default),
+            permission = stringResource(R.string.chat_send_failed_permission),
+            generic = stringResource(R.string.chat_send_failed_generic),
+            deleteFailed = stringResource(R.string.chat_delete_failed),
+            failed = stringResource(R.string.chat_status_failed),
+            attachFailed = stringResource(R.string.chat_attach_failed),
+            attachTooLarge = stringResource(R.string.chat_attach_too_large),
+            attachTooMany = stringResource(R.string.chat_attach_too_many),
+        )
     val retryText = stringResource(R.string.retry)
     val currentEvent by rememberUpdatedState(event)
     val currentOnHandled by rememberUpdatedState(onHandled)
@@ -851,17 +932,7 @@ private fun ChatEventEffect(
         snapshotFlow { currentEvent }
             .filterNotNull()
             .collect { pending ->
-                val text =
-                    when (pending) {
-                        is ChatEvent.SendFailed ->
-                            when (pending.reason) {
-                                SendFailureReason.NOT_DEFAULT_SMS_APP -> notDefaultText
-                                SendFailureReason.PERMISSION_DENIED -> permissionText
-                                else -> genericFailureText
-                            }
-                        is ChatEvent.Failed -> failedText
-                        ChatEvent.MessageNotDeleted -> deleteFailedText
-                    }
+                val text = chatEventMessage(pending, texts)
                 // Событие считаем обработанным до показа снекбара: если экран уйдёт из
                 // композиции раньше, чем снекбар закроется, событие не всплывёт повторно.
                 currentOnHandled()

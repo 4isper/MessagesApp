@@ -1,5 +1,6 @@
 package com.m4isper.messagesapp.data.sms
 
+import android.net.Uri
 import com.m4isper.messagesapp.data.testing.FakeProvider
 import com.m4isper.messagesapp.data.testing.cursorOf
 import com.m4isper.messagesapp.data.testing.registerFakeProvider
@@ -15,6 +16,8 @@ import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.RuntimeEnvironment
+import org.robolectric.Shadows.shadowOf
+import java.io.ByteArrayInputStream
 
 @RunWith(RobolectricTestRunner::class)
 class SmsReaderDataSourceTest {
@@ -311,6 +314,41 @@ class SmsReaderDataSourceTest {
         val partsQuery = provider.queries.first { it.uri.toString() == "content://mms/part" }
         assertEquals("mid = ?", partsQuery.selection)
         assertEquals(listOf("5"), partsQuery.selectionArgs)
+    }
+
+    @Test
+    fun `mms text part stored as a file is decoded from the part stream`() {
+        provider.onQuery = { call ->
+            when (call.uri.toString()) {
+                "content://sms" -> null
+                "content://mms" ->
+                    cursorOf(
+                        mmsRow(id = 6, box = SmsColumns.MMS_BOX_SENT, dateSeconds = 12, subject = "Тема", read = 1),
+                    )
+                "content://mms/part" ->
+                    cursorOf(
+                        mapOf(
+                            "_id" to 61L,
+                            "mid" to 6L,
+                            "ct" to "text/plain",
+                            "text" to null,
+                            "name" to null,
+                            "chset" to 106,
+                        ),
+                    )
+                else -> null
+            }
+        }
+        shadowOf(context.contentResolver)
+            .registerInputStream(
+                Uri.parse("content://mms/part/61"),
+                ByteArrayInputStream("Привет из потока".toByteArray()),
+            )
+
+        val mms = reader.loadMessages(7L).single()
+
+        assertEquals("Тема\nПривет из потока", mms.body)
+        assertTrue(mms.attachments.isEmpty())
     }
 
     @Test

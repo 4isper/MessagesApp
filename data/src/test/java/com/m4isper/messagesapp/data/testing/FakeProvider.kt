@@ -34,6 +34,7 @@ class FakeProvider : ContentProvider() {
     var onInsert: (Uri, ContentValues?) -> Uri? = { _, _ -> null }
     var onUpdate: (WriteCall) -> Int = { 0 }
     var onDelete: (WriteCall) -> Int = { 0 }
+    var onGetType: (Uri) -> String? = { null }
 
     val queries = mutableListOf<QueryCall>()
     val inserts = mutableListOf<WriteCall>()
@@ -93,7 +94,7 @@ class FakeProvider : ContentProvider() {
         return result
     }
 
-    override fun getType(uri: Uri): String? = null
+    override fun getType(uri: Uri): String? = onGetType(uri)
 }
 
 /** Регистрирует фейковый провайдер на authority системного URI (sms, mms, mms-sms, …). */

@@ -6,6 +6,7 @@ enum class SendFailureReason {
     NO_RECIPIENT,
     NOT_DEFAULT_SMS_APP,
     PERMISSION_DENIED,
+    TOO_LARGE,
     FAILED,
 }
 

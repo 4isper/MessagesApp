@@ -19,6 +19,7 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.Send
+import androidx.compose.material.icons.filled.AttachFile
 import androidx.compose.material.icons.filled.Quickreply
 import androidx.compose.material.icons.filled.ScheduleSend
 import androidx.compose.material3.FilledIconButton
@@ -41,6 +42,7 @@ import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.text.input.KeyboardCapitalization
 import androidx.compose.ui.unit.dp
 import com.m4isper.messagesapp.R
+import com.m4isper.messagesapp.domain.model.MmsAttachmentDraft
 import com.m4isper.messagesapp.domain.sms.SmsEncoding
 import com.m4isper.messagesapp.domain.sms.smsSegmentsOf
 import com.m4isper.messagesapp.ui.theme.LocalSpacing
@@ -60,6 +62,10 @@ fun MessageComposer(
     focusRequester: FocusRequester? = null,
     onTemplatesClick: (() -> Unit)? = null,
     onScheduleClick: (() -> Unit)? = null,
+    attachments: List<MmsAttachmentDraft> = emptyList(),
+    isAttaching: Boolean = false,
+    onAttachClick: (() -> Unit)? = null,
+    onRemoveAttachment: (Int) -> Unit = {},
 ) {
     val spacing = LocalSpacing.current
     Surface(
@@ -72,6 +78,9 @@ fun MessageComposer(
                     WindowInsets.ime.union(WindowInsets.navigationBars).only(WindowInsetsSides.Bottom),
                 ),
         ) {
+            if (attachments.isNotEmpty()) {
+                DraftAttachmentStrip(attachments = attachments, onRemove = onRemoveAttachment)
+            }
             ComposerRow(
                 draft = draft,
                 onDraftChange = onDraftChange,
@@ -80,8 +89,11 @@ fun MessageComposer(
                 focusRequester = focusRequester,
                 onTemplatesClick = onTemplatesClick,
                 onScheduleClick = onScheduleClick,
+                hasAttachments = attachments.isNotEmpty(),
+                isAttaching = isAttaching,
+                onAttachClick = onAttachClick,
             )
-            if (draft.isNotBlank()) {
+            if (attachments.isEmpty() && draft.isNotBlank()) {
                 SmsCounterLine(draft = draft)
             }
         }
@@ -98,6 +110,9 @@ private fun ComposerRow(
     focusRequester: FocusRequester?,
     onTemplatesClick: (() -> Unit)?,
     onScheduleClick: (() -> Unit)?,
+    hasAttachments: Boolean,
+    isAttaching: Boolean,
+    onAttachClick: (() -> Unit)?,
 ) {
     val spacing = LocalSpacing.current
     Row(
@@ -134,6 +149,17 @@ private fun ComposerRow(
                     .then(if (focusRequester != null) Modifier.focusRequester(focusRequester) else Modifier)
                     .testTag("chat_input"),
         )
+        if (onAttachClick != null) {
+            IconButton(
+                onClick = onAttachClick,
+                modifier = Modifier.size(ACTION_BUTTON_SIZE).testTag("chat_attach"),
+            ) {
+                Icon(
+                    imageVector = Icons.Filled.AttachFile,
+                    contentDescription = stringResource(R.string.chat_attach_action),
+                )
+            }
+        }
         if (onScheduleClick != null) {
             IconButton(
                 onClick = onScheduleClick,
@@ -148,7 +174,7 @@ private fun ComposerRow(
         Spacer(modifier = Modifier.width(spacing.s))
         FilledIconButton(
             onClick = onSend,
-            enabled = draft.isNotBlank() && !sending,
+            enabled = (draft.isNotBlank() || hasAttachments) && !sending && !isAttaching,
             shape = CircleShape,
             modifier = Modifier.size(SEND_BUTTON_SIZE).testTag("chat_send"),
         ) {

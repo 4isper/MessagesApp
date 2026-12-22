@@ -43,6 +43,76 @@ data class RetrievedMms(
     val parts: List<MmsPartData> = emptyList(),
 )
 
+/** Вложение, подготовленное пользователем к отправке в исходящей MMS. */
+data class MmsAttachmentDraft(
+    val contentType: String,
+    val fileName: String,
+    val data: ByteArray,
+) {
+    val isImage: Boolean
+        get() = contentType.startsWith("image/")
+}
+
+/** Исходящая MMS: один получатель, текст и вложения (тема в интерфейсе пока не задаётся). */
+data class OutgoingMms(
+    val address: String,
+    val body: String = "",
+    val subject: String = "",
+    val attachments: List<MmsAttachmentDraft> = emptyList(),
+)
+
+/** Итог загрузки выбранного пользователем файла во вложение MMS. */
+sealed interface MmsAttachmentLoad {
+    data class Loaded(
+        val attachment: MmsAttachmentDraft,
+    ) : MmsAttachmentLoad
+
+    data object TooLarge : MmsAttachmentLoad
+
+    data object Failed : MmsAttachmentLoad
+}
+
+/**
+ * Отправка MMS, переживающая передачу через PendingIntent результата и будильник
+ * повтора: запрос целиком лежит в extras, а PDU — во временном файле.
+ */
+data class MmsSendRequest(
+    val requestId: String,
+    val filePath: String,
+    /** Строка `content://mms` в outbox, которую ведёт приложение до итога отправки. */
+    val mmsRowId: Long,
+    val threadId: Long,
+    val address: String,
+    val subscriptionId: Int?,
+    /** Номер текущей попытки, начиная с 1. */
+    val attempts: Int,
+)
+
+enum class MmsSendOutcome {
+    SENT,
+    RETRY,
+    FAILED,
+}
+
+/** Константы обмена между data-слоем отправки MMS и приёмниками в app. */
+object MmsSendContract {
+    const val ACTION_RESULT = "com.m4isper.messagesapp.action.MMS_SEND_RESULT"
+    const val ACTION_RETRY = "com.m4isper.messagesapp.action.MMS_SEND_RETRY"
+    const val EXTRA_REQUEST_ID = "com.m4isper.messagesapp.extra.MMS_SEND_REQUEST_ID"
+    const val EXTRA_FILE_PATH = "com.m4isper.messagesapp.extra.MMS_SEND_FILE"
+    const val EXTRA_MMS_ROW_ID = "com.m4isper.messagesapp.extra.MMS_SEND_ROW_ID"
+    const val EXTRA_THREAD_ID = "com.m4isper.messagesapp.extra.MMS_SEND_THREAD_ID"
+    const val EXTRA_ADDRESS = "com.m4isper.messagesapp.extra.MMS_SEND_ADDRESS"
+    const val EXTRA_SUBSCRIPTION_ID = "com.m4isper.messagesapp.extra.MMS_SEND_SUBSCRIPTION_ID"
+    const val EXTRA_ATTEMPTS = "com.m4isper.messagesapp.extra.MMS_SEND_ATTEMPTS"
+
+    /** Ключ, под которым системный MmsService кладёт uri сохранённой строки в fillIn. */
+    const val EXTRA_SYSTEM_ROW_URI = "uri"
+
+    /** Сколько раз всего пробуем отправить MMS при ответе MMS_ERROR_RETRY. */
+    const val MAX_SEND_ATTEMPTS = 3
+}
+
 /** Результат сохранения входящей MMS в системный Telephony-провайдер. */
 data class DownloadedMms(
     val mmsId: Long,

@@ -160,6 +160,16 @@
             </intent-filter>
         </receiver>
 
+        <!-- Результат системной отправки MMS и повтор после MMS_ERROR_RETRY. -->
+        <receiver
+            android:name=".presentation.incoming.MmsSentReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.m4isper.messagesapp.action.MMS_SEND_RESULT" />
+                <action android:name="com.m4isper.messagesapp.action.MMS_SEND_RETRY" />
+            </intent-filter>
+        </receiver>
+
         <!-- Временные PDU-файлы для обмена с телефонным процессом: только чтение/запись по grant. -->
         <provider
             android:name="androidx.core.content.FileProvider"

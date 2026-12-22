@@ -9,6 +9,10 @@ import com.m4isper.messagesapp.domain.model.ConversationFlags
 import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.domain.model.ImportWriteResult
 import com.m4isper.messagesapp.domain.model.Message
+import com.m4isper.messagesapp.domain.model.MmsAttachmentDraft
+import com.m4isper.messagesapp.domain.model.MmsAttachmentLoad
+import com.m4isper.messagesapp.domain.model.MmsSendOutcome
+import com.m4isper.messagesapp.domain.model.MmsSendRequest
 import com.m4isper.messagesapp.domain.model.ScheduledMessage
 import com.m4isper.messagesapp.domain.model.SearchMessageHit
 import com.m4isper.messagesapp.domain.model.SendMessageResult
@@ -23,6 +27,8 @@ import com.m4isper.messagesapp.domain.repository.ConversationRepository
 import com.m4isper.messagesapp.domain.repository.DraftStore
 import com.m4isper.messagesapp.domain.repository.MessageRepository
 import com.m4isper.messagesapp.domain.repository.MessageSender
+import com.m4isper.messagesapp.domain.repository.MmsAttachmentLoader
+import com.m4isper.messagesapp.domain.repository.MmsSender
 import com.m4isper.messagesapp.domain.repository.ScheduledMessageStore
 import com.m4isper.messagesapp.domain.repository.SecurityStore
 import com.m4isper.messagesapp.domain.repository.SettingsStore
@@ -65,6 +71,72 @@ class FakeMessageSender : MessageSender {
     ): SendMessageResult {
         resent += message
         return resendResult(message)
+    }
+}
+
+data class SentMmsCall(
+    val threadId: Long?,
+    val address: String,
+    val body: String,
+    val attachments: List<MmsAttachmentDraft>,
+    val subscriptionId: Int?,
+)
+
+class FakeMmsSender : MmsSender {
+    val sent = mutableListOf<SentMmsCall>()
+    val resent = mutableListOf<Message>()
+    val dispatched = mutableListOf<MmsSendRequest>()
+    val completed = mutableListOf<MmsSendRequest>()
+    var nextThreadId: Long = 100L
+    var sendResult: (String, String, List<MmsAttachmentDraft>) -> SendMessageResult = { _, _, _ ->
+        SendMessageResult.Queued(nextThreadId)
+    }
+    var resendResult: (Message) -> SendMessageResult = { message -> SendMessageResult.Queued(message.threadId) }
+    var dispatchResult: Boolean = true
+    var completeOutcome: MmsSendOutcome = MmsSendOutcome.SENT
+
+    override suspend fun send(
+        threadId: Long?,
+        address: String,
+        body: String,
+        attachments: List<MmsAttachmentDraft>,
+        subscriptionId: Int?,
+    ): SendMessageResult {
+        sent += SentMmsCall(threadId, address, body, attachments, subscriptionId)
+        return sendResult(address, body, attachments)
+    }
+
+    override suspend fun resend(
+        message: Message,
+        subscriptionId: Int?,
+    ): SendMessageResult {
+        resent += message
+        return resendResult(message)
+    }
+
+    override suspend fun dispatch(request: MmsSendRequest): Boolean {
+        dispatched += request
+        return dispatchResult
+    }
+
+    override suspend fun completeSend(
+        request: MmsSendRequest,
+        resultCode: Int,
+        systemRowUri: String?,
+    ): MmsSendOutcome {
+        completed += request
+        return completeOutcome
+    }
+}
+
+class FakeMmsAttachmentLoader : MmsAttachmentLoader {
+    val results = mutableMapOf<String, MmsAttachmentLoad>()
+    var defaultResult: MmsAttachmentLoad = MmsAttachmentLoad.Failed
+    val loadedUris = mutableListOf<String>()
+
+    override suspend fun load(uri: String): MmsAttachmentLoad {
+        loadedUris += uri
+        return results[uri] ?: defaultResult
     }
 }
 

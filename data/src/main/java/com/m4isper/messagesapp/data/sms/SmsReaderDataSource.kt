@@ -5,6 +5,7 @@ import android.content.Context
 import android.database.Cursor
 import android.net.Uri
 import android.util.Log
+import com.m4isper.messagesapp.data.mms.decodeMmsText
 import com.m4isper.messagesapp.domain.model.Message
 import com.m4isper.messagesapp.domain.model.MessageDirection
 import com.m4isper.messagesapp.domain.model.MessageStatus
@@ -12,6 +13,8 @@ import com.m4isper.messagesapp.domain.model.MmsAttachment
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.Inject
 import dev.zacsweers.metro.SingleIn
+import java.io.ByteArrayOutputStream
+import java.io.InputStream
 
 /** Сырая строка диалога из `content://mms-sms/conversations?simple=true`. */
 data class RawConversation(
@@ -219,7 +222,7 @@ class SmsReaderDataSource(
             resolver
                 .query(
                     SmsUris.MMS_PART,
-                    arrayOf(PART_ID, PART_MID, PART_CT, PART_TEXT, PART_NAME),
+                    arrayOf(PART_ID, PART_MID, PART_CT, PART_TEXT, PART_NAME, PART_CHARSET),
                     "$PART_MID = ?",
                     arrayOf(mmsId.toString()),
                     null,
@@ -248,10 +251,13 @@ class SmsReaderDataSource(
                 .orEmpty()
                 .trim()
                 .lowercase()
-        val text = cursor.stringOrNull(PART_TEXT).orEmpty().trim()
+        val inlineText = cursor.stringOrNull(PART_TEXT).orEmpty().trim()
         val name = cursor.stringOrNull(PART_NAME).orEmpty().trim()
         when {
-            contentType.startsWith("text/") -> if (text.isNotEmpty()) texts += text
+            contentType.startsWith("text/") -> {
+                val text = inlineText.ifEmpty { readMmsPartText(resolver, partId, cursor.intOrZero(PART_CHARSET)) }
+                if (text.isNotEmpty()) texts += text
+            }
             contentType.isNotEmpty() && contentType != SMIL_TYPE && partId > 0 ->
                 attachments += MmsAttachment(partId = partId, contentType = contentType, fileName = name)
         }
@@ -270,9 +276,49 @@ class SmsReaderDataSource(
         const val PART_CT = "ct"
         const val PART_TEXT = "text"
         const val PART_NAME = "name"
+        const val PART_CHARSET = "chset"
         const val SMIL_TYPE = "application/smil"
     }
 }
+
+/** Системный PduPersister может хранить текст части файлом, а не в колонке text. */
+private fun readMmsPartText(
+    resolver: ContentResolver,
+    partId: Long,
+    charset: Int,
+): String {
+    if (partId <= 0) return ""
+    val outcome =
+        runCatching {
+            resolver
+                .openInputStream(Uri.parse("$MMS_PART_URI_PREFIX/$partId"))
+                ?.use { input ->
+                    val bytes = input.readAtMost(MAX_TEXT_PART_BYTES) ?: return@use ""
+                    decodeMmsText(charset, bytes).trim()
+                }.orEmpty()
+        }
+    outcome.onFailure { error -> Log.w(READER_TAG, "MMS text part $partId is unreadable", error) }
+    return outcome.getOrDefault("")
+}
+
+private fun InputStream.readAtMost(limit: Int): ByteArray? {
+    val output = ByteArrayOutputStream()
+    val buffer = ByteArray(READ_BUFFER)
+    var total = 0
+    var read = read(buffer)
+    while (read >= 0) {
+        total += read
+        if (total > limit) return null
+        output.write(buffer, 0, read)
+        read = read(buffer)
+    }
+    return output.toByteArray()
+}
+
+private const val READ_BUFFER = 8 * 1024
+private const val READER_TAG = "SmsReaderDataSource"
+private const val MMS_PART_URI_PREFIX = "content://mms/part"
+private const val MAX_TEXT_PART_BYTES = 64 * 1024
 
 private fun parseRecipientIds(raw: String?): List<Long> = raw?.split(' ')?.mapNotNull { it.toLongOrNull() }.orEmpty()
 

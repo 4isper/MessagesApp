@@ -4,11 +4,31 @@ import android.content.Context
 import java.io.File
 import java.io.IOException
 
+/** Authority FileProvider для обмена PDU-файлами с телефонным процессом. */
+internal const val MMS_FILE_PROVIDER_SUFFIX = "mmsfiles"
+
 /** Временный файл под скачиваемый PDU: лежит в files/mms и отдаётся телефонному процессу через FileProvider. */
 internal fun mmsFileFor(
     context: Context,
     id: String,
 ): File = File(File(context.filesDir, MMS_DIR), "incoming_$id.pdu")
+
+/** Файл с собранным M-Retrieve/SendReq PDU для отправки через системный MmsService. */
+internal fun mmsOutgoingFileFor(
+    context: Context,
+    id: String,
+): File = File(File(context.filesDir, MMS_DIR), "outgoing_$id.pdu")
+
+internal fun deleteMmsFile(path: String): Boolean = runCatching { File(path).delete() }.getOrDefault(false)
+
+internal fun writeMmsPduFile(
+    file: File,
+    pdu: ByteArray,
+): Boolean =
+    runCatching {
+        file.parentFile?.mkdirs()
+        file.writeBytes(pdu)
+    }.isSuccess
 
 internal fun prepareMmsFile(file: File) {
     file.parentFile?.mkdirs()

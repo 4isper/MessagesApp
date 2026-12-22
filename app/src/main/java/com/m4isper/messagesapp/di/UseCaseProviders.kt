@@ -7,6 +7,7 @@ import com.m4isper.messagesapp.domain.repository.ConversationRepository
 import com.m4isper.messagesapp.domain.repository.DraftStore
 import com.m4isper.messagesapp.domain.repository.MessageRepository
 import com.m4isper.messagesapp.domain.repository.MessageSender
+import com.m4isper.messagesapp.domain.repository.MmsSender
 import com.m4isper.messagesapp.domain.repository.SpamStore
 import com.m4isper.messagesapp.domain.usecase.ClearDraftUseCase
 import com.m4isper.messagesapp.domain.usecase.DeleteConversationUseCase
@@ -48,7 +49,10 @@ interface UseCaseProviders {
     fun provideSendMessageUseCase(sender: MessageSender): SendMessageUseCase = SendMessageUseCase(sender)
 
     @Provides
-    fun provideRetryMessageUseCase(sender: MessageSender): RetryMessageUseCase = RetryMessageUseCase(sender)
+    fun provideRetryMessageUseCase(
+        sender: MessageSender,
+        mmsSender: MmsSender,
+    ): RetryMessageUseCase = RetryMessageUseCase(sender, mmsSender)
 
     @Provides
     fun provideMarkConversationReadUseCase(repository: ConversationRepository): MarkConversationReadUseCase =

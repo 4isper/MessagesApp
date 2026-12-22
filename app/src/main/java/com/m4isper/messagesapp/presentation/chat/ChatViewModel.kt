@@ -5,11 +5,14 @@ import androidx.lifecycle.viewModelScope
 import com.m4isper.messagesapp.domain.conversations.draftKey
 import com.m4isper.messagesapp.domain.conversations.mergeDraftPrefill
 import com.m4isper.messagesapp.domain.conversations.simKey
+import com.m4isper.messagesapp.domain.mms.MmsLimits
 import com.m4isper.messagesapp.domain.model.AppSettings
 import com.m4isper.messagesapp.domain.model.ChatTextSize
 import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.domain.model.Message
 import com.m4isper.messagesapp.domain.model.MessageStatus
+import com.m4isper.messagesapp.domain.model.MmsAttachmentDraft
+import com.m4isper.messagesapp.domain.model.MmsAttachmentLoad
 import com.m4isper.messagesapp.domain.model.ScheduledMessage
 import com.m4isper.messagesapp.domain.model.SendFailureReason
 import com.m4isper.messagesapp.domain.model.SendMessageResult
@@ -21,6 +24,7 @@ import com.m4isper.messagesapp.domain.usecase.CancelScheduledMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.ClearDraftUseCase
 import com.m4isper.messagesapp.domain.usecase.DeleteMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.LoadDraftUseCase
+import com.m4isper.messagesapp.domain.usecase.LoadMmsAttachmentUseCase
 import com.m4isper.messagesapp.domain.usecase.LoadSimChoiceUseCase
 import com.m4isper.messagesapp.domain.usecase.LoadSimsUseCase
 import com.m4isper.messagesapp.domain.usecase.MarkConversationReadUseCase
@@ -34,6 +38,7 @@ import com.m4isper.messagesapp.domain.usecase.RetryMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.SaveDraftUseCase
 import com.m4isper.messagesapp.domain.usecase.SaveSimChoiceUseCase
 import com.m4isper.messagesapp.domain.usecase.SendMessageUseCase
+import com.m4isper.messagesapp.domain.usecase.SendMmsUseCase
 import com.m4isper.messagesapp.presentation.common.Loadable
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.ContributesIntoMap
@@ -69,6 +74,19 @@ private data class ChatTarget(
     val extraAddresses: List<String> = emptyList(),
 )
 
+private data class ComposerState(
+    val draft: String = "",
+    val attachments: List<MmsAttachmentDraft> = emptyList(),
+    val isAttaching: Boolean = false,
+)
+
+/** Почему выбранное вложение не попало в исходящую MMS. */
+enum class AttachmentRejectReason {
+    TOO_LARGE,
+    TOO_MANY,
+    FAILED,
+}
+
 sealed interface ChatEvent {
     data class SendFailed(
         val reason: SendFailureReason,
@@ -77,6 +95,10 @@ sealed interface ChatEvent {
     /** Асинхронный провал: строка из «Отправляется» перешла в «Не отправлено». */
     data class Failed(
         val message: Message,
+    ) : ChatEvent
+
+    data class AttachmentRejected(
+        val reason: AttachmentRejectReason,
     ) : ChatEvent
 
     data object MessageNotDeleted : ChatEvent
@@ -106,6 +128,10 @@ data class ChatUiState(
     val scheduled: List<ScheduledMessage> = emptyList(),
     /** Размер текста сообщений из настроек. */
     val chatTextSize: ChatTextSize = ChatTextSize.NORMAL,
+    /** Вложения, подготовленные к отправке в исходящей MMS. */
+    val attachments: List<MmsAttachmentDraft> = emptyList(),
+    /** Идёт чтение и сжатие выбранных файлов. */
+    val isAttaching: Boolean = false,
 )
 
 @OptIn(ExperimentalCoroutinesApi::class)
@@ -116,6 +142,8 @@ data class ChatUiState(
 class ChatViewModel(
     private val observeMessages: ObserveMessagesUseCase,
     private val sendMessageUseCase: SendMessageUseCase,
+    private val sendMmsUseCase: SendMmsUseCase,
+    private val loadMmsAttachment: LoadMmsAttachmentUseCase,
     private val retryMessageUseCase: RetryMessageUseCase,
     private val deleteMessageUseCase: DeleteMessageUseCase,
     private val markConversationRead: MarkConversationReadUseCase,
@@ -136,6 +164,8 @@ class ChatViewModel(
 ) : ViewModel() {
     private val target = MutableStateFlow<ChatTarget?>(null)
     private val draft = MutableStateFlow("")
+    private val attachments = MutableStateFlow<List<MmsAttachmentDraft>>(emptyList())
+    private val isAttaching = MutableStateFlow(false)
     private val isSending = MutableStateFlow(false)
     private val event = MutableStateFlow<ChatEvent?>(null)
     private val refreshTrigger = MutableStateFlow(0)
@@ -190,17 +220,30 @@ class ChatViewModel(
         }
     }
 
+    private val composerState: Flow<ComposerState> =
+        combine(draft, attachments, isAttaching) { text, files, attaching ->
+            ComposerState(draft = text, attachments = files, isAttaching = attaching)
+        }
+
     private val conversationState: Flow<ChatUiState> =
-        combine(target, messages, draft, isSending, event) { current, content, draftText, sending, pendingEvent ->
+        combine(
+            target,
+            messages,
+            composerState,
+            isSending,
+            event,
+        ) { current, content, composer, sending, pendingEvent ->
             ChatUiState(
                 threadId = current?.threadId,
                 address = current?.address.orEmpty(),
                 title = current?.title.orEmpty(),
                 contactId = current?.contactId,
                 content = content,
-                draft = draftText,
+                draft = composer.draft,
                 isSending = sending,
                 event = pendingEvent,
+                attachments = composer.attachments,
+                isAttaching = composer.isAttaching,
             )
         }
 
@@ -265,6 +308,7 @@ class ChatViewModel(
         target.value = next
         event.value = null
         draft.value = ""
+        attachments.value = emptyList()
         chosenSimId.value = null
         primeTarget(next, prefill)
         next.threadId?.let(::markRead)
@@ -302,6 +346,56 @@ class ChatViewModel(
         viewModelScope.launch { saveDraft(key, value) }
     }
 
+    /** Читает выбранные файлы во вложения MMS, соблюдая лимиты count и payload. */
+    fun addAttachments(uris: List<String>) {
+        if (uris.isEmpty() || isAttaching.value) return
+        val opened = target.value
+        viewModelScope.launch {
+            isAttaching.value = true
+            val loaded = attachments.value.toMutableList()
+            var rejected: AttachmentRejectReason? = null
+            for (uri in uris) {
+                rejected = addOneAttachment(uri, loaded, rejected)
+            }
+            if (target.value == opened) {
+                attachments.value = loaded
+                if (rejected != null) event.value = ChatEvent.AttachmentRejected(requireNotNull(rejected))
+            }
+            isAttaching.value = false
+        }
+    }
+
+    private suspend fun addOneAttachment(
+        uri: String,
+        loaded: MutableList<MmsAttachmentDraft>,
+        alreadyRejected: AttachmentRejectReason?,
+    ): AttachmentRejectReason? {
+        if (loaded.size >= MmsLimits.MAX_ATTACHMENTS) {
+            return alreadyRejected ?: AttachmentRejectReason.TOO_MANY
+        }
+        val failure =
+            when (val result = loadMmsAttachment(uri)) {
+                is MmsAttachmentLoad.Loaded -> addIfFits(result.attachment, loaded)
+                MmsAttachmentLoad.TooLarge -> AttachmentRejectReason.TOO_LARGE
+                MmsAttachmentLoad.Failed -> AttachmentRejectReason.FAILED
+            }
+        return alreadyRejected ?: failure
+    }
+
+    private fun addIfFits(
+        attachment: MmsAttachmentDraft,
+        loaded: MutableList<MmsAttachmentDraft>,
+    ): AttachmentRejectReason? {
+        val candidate = loaded + attachment
+        val fits = MmsLimits.fits(MmsLimits.payloadBytes(draft.value, candidate))
+        if (fits) loaded += attachment
+        return if (fits) null else AttachmentRejectReason.TOO_LARGE
+    }
+
+    fun removeAttachment(index: Int) {
+        attachments.value = attachments.value.filterIndexed { position, _ -> position != index }
+    }
+
     /** Выбор SIM для текущего диалога: `null` — следовать SIM по умолчанию из настроек. */
     fun chooseSim(subscriptionId: Int?) {
         val current = target.value ?: return
@@ -314,13 +408,15 @@ class ChatViewModel(
         val current = target.value
         val address = current?.address
         if (current == null || address == null) return
-        if (isSending.value || draft.value.isBlank()) return
+        val files = attachments.value
+        val hasContent = draft.value.isNotBlank() || files.isNotEmpty()
+        if (isSending.value || isAttaching.value || !hasContent) return
         viewModelScope.launch {
             isSending.value = true
             val key = draftKey(current.threadId, address)
             val chosenSim = chosenSimId.value
             val effectiveSim = resolveEffectiveSim(chosenSim, settings.value.defaultSimId, sims.value)
-            val outcome = dispatchDraft(current, address, draft.value, effectiveSim)
+            val outcome = dispatchDraft(current, address, draft.value, files, effectiveSim)
             applySendOutcome(current, address, key, chosenSim, outcome.firstQueued)
             if (outcome.rejection != null) event.value = ChatEvent.SendFailed(outcome.rejection)
             isSending.value = false
@@ -331,13 +427,20 @@ class ChatViewModel(
         current: ChatTarget,
         address: String,
         body: String,
+        files: List<MmsAttachmentDraft>,
         effectiveSim: Int?,
     ): SendOutcome {
         var firstQueued: SendMessageResult.Queued? = null
         var rejection: SendFailureReason? = null
         for (recipient in listOf(address) + current.extraAddresses) {
             val thread = if (recipient == address) current.threadId else null
-            when (val result = sendMessageUseCase(thread, recipient, body, effectiveSim)) {
+            val result =
+                if (files.isNotEmpty()) {
+                    sendMmsUseCase(thread, recipient, body, files, effectiveSim)
+                } else {
+                    sendMessageUseCase(thread, recipient, body, effectiveSim)
+                }
+            when (result) {
                 is SendMessageResult.Queued -> if (firstQueued == null) firstQueued = result
                 is SendMessageResult.Rejected -> if (rejection == null) rejection = result.reason
             }
@@ -354,6 +457,7 @@ class ChatViewModel(
     ) {
         if (queued == null) return
         draft.value = ""
+        attachments.value = emptyList()
         clearDraft(key)
         if (target.value?.threadId == null) {
             target.value =
@@ -388,7 +492,7 @@ class ChatViewModel(
                 ?.data
                 .orEmpty()
                 .filter { message ->
-                    message.isOutgoing && !message.isMms && message.status == MessageStatus.FAILED
+                    message.isOutgoing && message.status == MessageStatus.FAILED
                 }
         if (failed.isEmpty()) return
         val effectiveSim = resolveEffectiveSim(chosenSimId.value, settings.value.defaultSimId, sims.value)
@@ -440,7 +544,7 @@ class ChatViewModel(
         val current = target.value
         val address = current?.address
         val text = draft.value.trim()
-        if (current == null || address == null) return
+        if (current == null || address == null || attachments.value.isNotEmpty()) return
         if (text.isEmpty() || sendAtMillis <= System.currentTimeMillis()) return
         val message =
             ScheduledMessage(

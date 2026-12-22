@@ -8,6 +8,10 @@ import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.AttachFile
+import androidx.compose.material.icons.filled.Image
+import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -15,13 +19,75 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.ui.components.AppBottomSheet
 import com.m4isper.messagesapp.ui.theme.LocalSpacing
+
+/** Лист вложения MMS: выбрать картинку из галереи или любой файл. */
+@Composable
+fun AttachmentSheet(
+    onPhoto: () -> Unit,
+    onFile: () -> Unit,
+    onDismiss: () -> Unit,
+) {
+    val spacing = LocalSpacing.current
+    AppBottomSheet(
+        onDismissRequest = onDismiss,
+        modifier = Modifier.testTag("attachment_sheet"),
+    ) {
+        Text(
+            text = stringResource(R.string.chat_attach_action),
+            style = MaterialTheme.typography.titleLarge,
+        )
+        Column(modifier = Modifier.padding(top = spacing.s)) {
+            AttachmentOption(
+                label = stringResource(R.string.chat_attach_photo),
+                icon = Icons.Filled.Image,
+                testTag = "attach_photo",
+                onClick = onPhoto,
+            )
+            AttachmentOption(
+                label = stringResource(R.string.chat_attach_file),
+                icon = Icons.Filled.AttachFile,
+                testTag = "attach_file",
+                onClick = onFile,
+            )
+        }
+    }
+}
+
+@Composable
+private fun AttachmentOption(
+    label: String,
+    icon: ImageVector,
+    testTag: String,
+    onClick: () -> Unit,
+) {
+    val spacing = LocalSpacing.current
+    Row(
+        modifier =
+            Modifier
+                .fillMaxWidth()
+                .clickable(onClick = onClick)
+                .padding(vertical = spacing.m)
+                .testTag(testTag),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Icon(
+            imageVector = icon,
+            contentDescription = null,
+            tint = MaterialTheme.colorScheme.onSurfaceVariant,
+            modifier = Modifier.padding(end = spacing.s),
+        )
+        Text(text = label, style = MaterialTheme.typography.bodyLarge)
+    }
+}
 
 /** Лист быстрых ответов: тап вставляет фразу в черновик. */
 @Composable

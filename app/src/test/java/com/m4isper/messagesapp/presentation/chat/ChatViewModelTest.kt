@@ -1,8 +1,11 @@
 package com.m4isper.messagesapp.presentation.chat
 
+import com.m4isper.messagesapp.domain.mms.MmsLimits
 import com.m4isper.messagesapp.domain.model.Message
 import com.m4isper.messagesapp.domain.model.MessageDirection
 import com.m4isper.messagesapp.domain.model.MessageStatus
+import com.m4isper.messagesapp.domain.model.MmsAttachmentDraft
+import com.m4isper.messagesapp.domain.model.MmsAttachmentLoad
 import com.m4isper.messagesapp.domain.model.SendFailureReason
 import com.m4isper.messagesapp.domain.model.SendMessageResult
 import com.m4isper.messagesapp.domain.usecase.AddScheduledMessageUseCase
@@ -10,6 +13,7 @@ import com.m4isper.messagesapp.domain.usecase.CancelScheduledMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.ClearDraftUseCase
 import com.m4isper.messagesapp.domain.usecase.DeleteMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.LoadDraftUseCase
+import com.m4isper.messagesapp.domain.usecase.LoadMmsAttachmentUseCase
 import com.m4isper.messagesapp.domain.usecase.LoadSimChoiceUseCase
 import com.m4isper.messagesapp.domain.usecase.LoadSimsUseCase
 import com.m4isper.messagesapp.domain.usecase.MarkConversationReadUseCase
@@ -23,6 +27,7 @@ import com.m4isper.messagesapp.domain.usecase.RetryMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.SaveDraftUseCase
 import com.m4isper.messagesapp.domain.usecase.SaveSimChoiceUseCase
 import com.m4isper.messagesapp.domain.usecase.SendMessageUseCase
+import com.m4isper.messagesapp.domain.usecase.SendMmsUseCase
 import com.m4isper.messagesapp.testing.FakeArchiveStore
 import com.m4isper.messagesapp.testing.FakeBlockStore
 import com.m4isper.messagesapp.testing.FakeConversationRepository
@@ -30,6 +35,8 @@ import com.m4isper.messagesapp.testing.FakeDraftStore
 import com.m4isper.messagesapp.testing.FakeFlagsStore
 import com.m4isper.messagesapp.testing.FakeMessageRepository
 import com.m4isper.messagesapp.testing.FakeMessageSender
+import com.m4isper.messagesapp.testing.FakeMmsAttachmentLoader
+import com.m4isper.messagesapp.testing.FakeMmsSender
 import com.m4isper.messagesapp.testing.FakeScheduledStore
 import com.m4isper.messagesapp.testing.FakeSecurityStore
 import com.m4isper.messagesapp.testing.FakeSettingsStore
@@ -61,6 +68,8 @@ import org.robolectric.RuntimeEnvironment
 class ChatViewModelTest {
     private val messages = FakeMessageRepository()
     private val sender = FakeMessageSender()
+    private val mmsSender = FakeMmsSender()
+    private val attachmentLoader = FakeMmsAttachmentLoader()
     private val conversations = FakeConversationRepository()
     private val archive = FakeArchiveStore()
     private val block = FakeBlockStore()
@@ -87,7 +96,9 @@ class ChatViewModelTest {
         ChatViewModel(
             observeMessages = ObserveMessagesUseCase(messages),
             sendMessageUseCase = SendMessageUseCase(sender),
-            retryMessageUseCase = RetryMessageUseCase(sender),
+            sendMmsUseCase = SendMmsUseCase(mmsSender),
+            loadMmsAttachment = LoadMmsAttachmentUseCase(attachmentLoader),
+            retryMessageUseCase = RetryMessageUseCase(sender, mmsSender),
             deleteMessageUseCase = DeleteMessageUseCase(messages),
             markConversationRead = MarkConversationReadUseCase(conversations),
             markConversationUnread = MarkConversationUnreadUseCase(conversations),
@@ -132,7 +143,7 @@ class ChatViewModelTest {
         )
 
     @Test
-    fun `retryAllFailed resends every failed sms and ignores mms sent and incoming`() =
+    fun `retryAllFailed resends failed sms and mms but ignores sent and incoming`() =
         runTest {
             messages.setMessages(
                 7L,
@@ -153,7 +164,200 @@ class ChatViewModelTest {
             advanceUntilIdle()
 
             assertEquals(listOf(1L, 2L), sender.resent.map { it.id })
+            assertEquals(listOf(3L), mmsSender.resent.map { it.id })
             assertNull(viewModel.uiState.value.event)
+        }
+
+    private fun smallAttachment(
+        name: String = "photo.jpg",
+        bytes: ByteArray = byteArrayOf(1, 2, 3),
+    ): MmsAttachmentDraft = MmsAttachmentDraft("image/jpeg", name, bytes)
+
+    @Test
+    fun `send with attachments uses mms sender and clears draft and attachments`() =
+        runTest {
+            val attachment = smallAttachment()
+            attachmentLoader.results["content://pick/1"] = MmsAttachmentLoad.Loaded(attachment)
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            viewModel.open(threadId = 7L, address = "+79990001122", title = "Контакт", contactId = null)
+            advanceUntilIdle()
+            viewModel.onDraftChange("Подпись")
+            viewModel.addAttachments(listOf("content://pick/1"))
+            advanceUntilIdle()
+            assertEquals(listOf(attachment), viewModel.uiState.value.attachments)
+
+            viewModel.send()
+            advanceUntilIdle()
+
+            assertTrue(sender.sent.isEmpty())
+            val call = mmsSender.sent.single()
+            assertEquals(7L, call.threadId)
+            assertEquals("+79990001122", call.address)
+            assertEquals("Подпись", call.body)
+            assertEquals(listOf(attachment), call.attachments)
+            assertNull(call.subscriptionId)
+            assertEquals("", viewModel.uiState.value.draft)
+            assertTrue(
+                viewModel.uiState.value.attachments
+                    .isEmpty(),
+            )
+            assertNull(drafts.drafts.value["thread:7"])
+        }
+
+    @Test
+    fun `send with attachment only sends blank body and new chat switches thread`() =
+        runTest {
+            attachmentLoader.results["content://pick/1"] = MmsAttachmentLoad.Loaded(smallAttachment())
+            mmsSender.nextThreadId = 55L
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            viewModel.open(threadId = null, address = "+79990001122", title = "+79990001122", contactId = null)
+            advanceUntilIdle()
+
+            viewModel.send()
+            advanceUntilIdle()
+            assertTrue(mmsSender.sent.isEmpty())
+
+            viewModel.addAttachments(listOf("content://pick/1"))
+            advanceUntilIdle()
+            viewModel.send()
+            advanceUntilIdle()
+
+            val call = mmsSender.sent.single()
+            assertNull(call.threadId)
+            assertEquals("", call.body)
+            assertEquals(55L, viewModel.uiState.value.threadId)
+            assertTrue(
+                viewModel.uiState.value.attachments
+                    .isEmpty(),
+            )
+        }
+
+    @Test
+    fun `addAttachments keeps valid files and reports first rejection`() =
+        runTest {
+            attachmentLoader.results["content://pick/ok"] = MmsAttachmentLoad.Loaded(smallAttachment())
+            attachmentLoader.results["content://pick/big"] = MmsAttachmentLoad.TooLarge
+            attachmentLoader.results["content://pick/bad"] = MmsAttachmentLoad.Failed
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            viewModel.open(threadId = 7L, address = "+79990001122", title = "Контакт", contactId = null)
+            advanceUntilIdle()
+
+            viewModel.addAttachments(listOf("content://pick/ok", "content://pick/big", "content://pick/bad"))
+            advanceUntilIdle()
+
+            assertEquals(1, viewModel.uiState.value.attachments.size)
+            assertEquals(ChatEvent.AttachmentRejected(AttachmentRejectReason.TOO_LARGE), viewModel.uiState.value.event)
+
+            viewModel.onEventHandled()
+            viewModel.addAttachments(listOf("content://pick/bad"))
+            advanceUntilIdle()
+            assertEquals(ChatEvent.AttachmentRejected(AttachmentRejectReason.FAILED), viewModel.uiState.value.event)
+        }
+
+    @Test
+    fun `addAttachments enforces payload limit and attachment count`() =
+        runTest {
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            viewModel.open(threadId = 7L, address = "+79990001122", title = "Контакт", contactId = null)
+            advanceUntilIdle()
+            viewModel.onDraftChange("12345")
+            attachmentLoader.results["content://pick/huge"] =
+                MmsAttachmentLoad.Loaded(smallAttachment(bytes = ByteArray(MmsLimits.MAX_PAYLOAD_BYTES)))
+            viewModel.addAttachments(listOf("content://pick/huge"))
+            advanceUntilIdle()
+            assertEquals(0, viewModel.uiState.value.attachments.size)
+            assertEquals(ChatEvent.AttachmentRejected(AttachmentRejectReason.TOO_LARGE), viewModel.uiState.value.event)
+
+            viewModel.onDraftChange("")
+            viewModel.onEventHandled()
+            val many =
+                (1..MmsLimits.MAX_ATTACHMENTS).map { index ->
+                    MmsAttachmentLoad.Loaded(smallAttachment(name = "photo$index.jpg", bytes = byteArrayOf(1)))
+                }
+            val uris = (1..MmsLimits.MAX_ATTACHMENTS + 1).map { index -> "content://pick/$index" }
+            uris.forEachIndexed { index, uri ->
+                if (index < many.size) attachmentLoader.results[uri] = many[index]
+            }
+            attachmentLoader.results[uris.last()] = MmsAttachmentLoad.Loaded(smallAttachment(bytes = byteArrayOf(1)))
+            viewModel.addAttachments(uris)
+            advanceUntilIdle()
+            assertEquals(MmsLimits.MAX_ATTACHMENTS, viewModel.uiState.value.attachments.size)
+            assertEquals(ChatEvent.AttachmentRejected(AttachmentRejectReason.TOO_MANY), viewModel.uiState.value.event)
+        }
+
+    @Test
+    fun `removeAttachment removes the chosen item and open clears attachments`() =
+        runTest {
+            attachmentLoader.results["content://pick/1"] = MmsAttachmentLoad.Loaded(smallAttachment("first.jpg"))
+            attachmentLoader.results["content://pick/2"] = MmsAttachmentLoad.Loaded(smallAttachment("second.jpg"))
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            viewModel.open(threadId = 7L, address = "+79990001122", title = "Контакт", contactId = null)
+            advanceUntilIdle()
+            viewModel.addAttachments(listOf("content://pick/1", "content://pick/2"))
+            advanceUntilIdle()
+            assertEquals(2, viewModel.uiState.value.attachments.size)
+
+            viewModel.removeAttachment(0)
+            advanceUntilIdle()
+            assertEquals(
+                listOf("second.jpg"),
+                viewModel.uiState.value.attachments
+                    .map { it.fileName },
+            )
+
+            viewModel.open(threadId = 8L, address = "+79990002233", title = "Другой", contactId = null)
+            advanceUntilIdle()
+            assertTrue(
+                viewModel.uiState.value.attachments
+                    .isEmpty(),
+            )
+        }
+
+    @Test
+    fun `scheduleDraft ignores drafts with attachments`() =
+        runTest {
+            attachmentLoader.results["content://pick/1"] = MmsAttachmentLoad.Loaded(smallAttachment())
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            viewModel.open(threadId = 7L, address = "+79990001122", title = "Контакт", contactId = null)
+            advanceUntilIdle()
+            viewModel.onDraftChange("Позже")
+            viewModel.addAttachments(listOf("content://pick/1"))
+            advanceUntilIdle()
+
+            viewModel.scheduleDraft(3_600_000L)
+            advanceUntilIdle()
+
+            assertTrue(scheduled.state.value.isEmpty())
+            assertEquals("Позже", viewModel.uiState.value.draft)
+            assertEquals(1, viewModel.uiState.value.attachments.size)
+        }
+
+    @Test
+    fun `rejected mms send keeps draft and attachments for another attempt`() =
+        runTest {
+            attachmentLoader.results["content://pick/1"] = MmsAttachmentLoad.Loaded(smallAttachment())
+            mmsSender.sendResult = { _, _, _ -> SendMessageResult.Rejected(SendFailureReason.FAILED) }
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            viewModel.open(threadId = 7L, address = "+79990001122", title = "Контакт", contactId = null)
+            advanceUntilIdle()
+            viewModel.onDraftChange("Текст")
+            viewModel.addAttachments(listOf("content://pick/1"))
+            advanceUntilIdle()
+
+            viewModel.send()
+            advanceUntilIdle()
+
+            assertEquals(ChatEvent.SendFailed(SendFailureReason.FAILED), viewModel.uiState.value.event)
+            assertEquals("Текст", viewModel.uiState.value.draft)
+            assertEquals(1, viewModel.uiState.value.attachments.size)
+            assertEquals(1, mmsSender.sent.size)
         }
 
     @Test

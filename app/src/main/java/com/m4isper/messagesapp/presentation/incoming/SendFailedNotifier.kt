@@ -29,6 +29,7 @@ object SendFailedNotifier {
         title: String,
         body: String,
         hideContent: Boolean = false,
+        isMms: Boolean = false,
     ) {
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU &&
             !hasPermission(context, Manifest.permission.POST_NOTIFICATIONS)
@@ -52,7 +53,7 @@ object SendFailedNotifier {
                 ).setContentIntent(contentIntent(ui, threadId, address, title))
                 .setAutoCancel(true)
                 .setCategory(NotificationCompat.CATEGORY_ERROR)
-                .addAction(retryAction(ui, threadId, messageId, address))
+                .addAction(retryAction(ui, threadId, messageId, address, isMms))
                 .build()
         manager.notify(threadId.toInt() + NOTIFICATION_OFFSET, notification)
     }
@@ -80,6 +81,7 @@ object SendFailedNotifier {
         threadId: Long,
         messageId: Long,
         address: String,
+        isMms: Boolean,
     ): NotificationCompat.Action {
         val intent =
             Intent(context, SmsNotificationActionReceiver::class.java).apply {
@@ -87,6 +89,7 @@ object SendFailedNotifier {
                 putExtra(IncomingSmsNotifier.EXTRA_THREAD_ID, threadId)
                 putExtra(SmsNotificationActionReceiver.EXTRA_MESSAGE_ID, messageId)
                 putExtra(IncomingSmsNotifier.EXTRA_ADDRESS, address)
+                putExtra(SmsNotificationActionReceiver.EXTRA_IS_MMS, isMms)
             }
         val pendingIntent =
             PendingIntent.getBroadcast(
