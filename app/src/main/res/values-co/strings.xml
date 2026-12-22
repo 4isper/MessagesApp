@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Ùn si pudia aghjunghje u schedariu</string>
     <string name="chat_attach_too_large">U schedariu hè troppu grande per MMS</string>
     <string name="chat_attach_too_many">Troppu allegati</string>
+    <string name="chat_drop_attachments">Drop files quì per aghjunghje</string>
     <string name="chat_mms_placeholder">Missaghju media (MMS)</string>
     <string name="chat_status_sending">Mandatu</string>
     <string name="chat_status_sent">Mandatu</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Missaghju in uscita</string>
     <string name="chat_message_menu_select">Sceglie u testu</string>
     <string name="chat_message_menu_details">Dettagli</string>
+    <string name="chat_message_menu_star">stella</string>
+    <string name="chat_message_menu_unstar">Eliminate da stella</string>
+    <string name="chat_message_starred_a11y">Stared</string>
     <string name="chat_message_details_title">Detaglii di u messagiu</string>
     <string name="chat_detail_from">Da</string>
     <string name="chat_detail_to">À</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">I missaghji da i numeri bluccati sò oculati è ùn vi avvisanu micca</string>
     <string name="blocked_unblock">Sbloccate</string>
     <string name="blocked_load_error">Impossibile caricare i numeri bluccati</string>
+    <string name="starred_title">Stared</string>
+    <string name="starred_empty_title">Nisun messagiu stella</string>
+    <string name="starred_empty_subtitle">Stelle missaghji impurtanti per truvà quì rapidamente</string>
+    <string name="starred_load_error">Impossibile caricare i missaghji stellati</string>
 
     <string name="settings_title">Settings</string>
     <string name="settings_section_appearance">Apparizione</string>
@@ -329,13 +337,4 @@ Saltatu (MMS o micca validu): %3$d
     <string name="import_password_hint">Inserite a password utilizata quandu esportate stu schedariu.</string>
     <string name="import_password_action">Sbloccare</string>
     <string name="import_wrong_password">Una password sbagliata o un schedariu dannatu</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

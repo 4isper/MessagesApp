@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">קען נישט צוטשעפּען די טעקע</string>
     <string name="chat_attach_too_large">די טעקע איז צו גרויס פֿאַר MMS</string>
     <string name="chat_attach_too_many">צו פילע אַטאַטשמאַנץ</string>
+    <string name="chat_drop_attachments">פאַלן טעקעס דאָ צו צוטשעפּען</string>
     <string name="chat_mms_placeholder">מעדיע אָנזאָג (MMS)</string>
     <string name="chat_status_sending">שיקט</string>
     <string name="chat_status_sent">געשיקט</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">אַוטגאָוינג אָנזאָג</string>
     <string name="chat_message_menu_select">אויסקלייַבן טעקסט</string>
     <string name="chat_message_menu_details">דעטאַילס</string>
+    <string name="chat_message_menu_star">שטערן</string>
+    <string name="chat_message_menu_unstar">אַראָפּנעמען פון שטערנקלאר</string>
+    <string name="chat_message_starred_a11y">שטערנקלאר</string>
     <string name="chat_message_details_title">אָנזאָג פרטים</string>
     <string name="chat_detail_from">פון</string>
     <string name="chat_detail_to">צו</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">אַרטיקלען פון אפגעשטעלט נומערן זענען פאַרבאָרגן און טאָן ניט געבנ צו וויסן איר</string>
     <string name="blocked_unblock">ופשליסן</string>
     <string name="blocked_load_error">קען נישט לאָדן אפגעשטעלט נומערן</string>
+    <string name="starred_title">שטערנקלאר</string>
+    <string name="starred_empty_title">קיין שטערנקלאר אַרטיקלען</string>
+    <string name="starred_empty_subtitle">שטערן וויכטיק אַרטיקלען צו געפֿינען זיי דאָ געשווינד</string>
+    <string name="starred_load_error">קען נישט לאָדן שטערנקלאר אַרטיקלען</string>
 
     <string name="settings_title">סעטטינגס</string>
     <string name="settings_section_appearance">אויסזען</string>
@@ -329,13 +337,4 @@
     <string name="import_password_hint">אַרייַן די פּאַראָל געניצט ווען עקספּאָרטינג דעם טעקע.</string>
     <string name="import_password_action">ופשליסן</string>
     <string name="import_wrong_password">פאַלש פּאַראָל אָדער דאַמידזשד טעקע</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

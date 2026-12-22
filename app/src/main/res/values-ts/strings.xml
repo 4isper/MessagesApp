@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">A swi swi kotanga ku namarheta fayili</string>
     <string name="chat_attach_too_large">Fayili yikulu ngopfu eka MMS</string>
     <string name="chat_attach_too_many">Swiengetelo swo tala ngopfu</string>
+    <string name="chat_drop_attachments">Lahlela tifayela laha ku namarheta</string>
     <string name="chat_mms_placeholder">Rungula ra vuhangalasi bya mahungu (MMS) .</string>
     <string name="chat_status_sending">Ku rhumela</string>
     <string name="chat_status_sent">Rhumerile</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Rungula leri humaka</string>
     <string name="chat_message_menu_select">Hlawula tsalwa</string>
     <string name="chat_message_menu_details">Vuxokoxoko</string>
+    <string name="chat_message_menu_star">Nyeleti</string>
+    <string name="chat_message_menu_unstar">Susa eka tinyeleti</string>
+    <string name="chat_message_starred_a11y">Ku ni tinyeleti</string>
     <string name="chat_message_details_title">Vuxokoxoko bya marungula</string>
     <string name="chat_detail_from">Ku suka</string>
     <string name="chat_detail_to">Eka</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Mahungu lama humaka eka tinomboro leti pfaleriweke ma fihliwile naswona a ma ku tivisi</string>
     <string name="blocked_unblock">Ku pfula xisirhelelo</string>
     <string name="blocked_load_error">A swi swi kotanga ku layicha tinomboro leti pfaleriweke</string>
+    <string name="starred_title">Ku ni tinyeleti</string>
+    <string name="starred_empty_title">Ku hava marungula lama nga ni tinyeleti</string>
+    <string name="starred_empty_subtitle">Star marungula ya nkoka ku ma kuma laha hi ku hatlisa</string>
+    <string name="starred_load_error">A swi swi kotanga ku layicha marungula lama nga ni tinyeleti</string>
 
     <string name="settings_title">Switirhisiwa</string>
     <string name="settings_section_appearance">Xivumbeko</string>
@@ -329,13 +337,4 @@ A swi tsariwanga: %4$d</string>
     <string name="import_password_hint">Nghenisa phaswedi leyi tirhisiweke loko u rhumela fayili leyi ehandle.</string>
     <string name="import_password_action">Pfula swilo</string>
     <string name="import_wrong_password">Phasiwedi leyi hoxeke kumbe fayili leyi onhakeke</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

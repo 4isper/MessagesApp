@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Tsy afaka nampiditra ilay rakitra</string>
     <string name="chat_attach_too_large">Lehibe loatra ny rakitra ho an\'ny MMS</string>
     <string name="chat_attach_too_many">Be loatra ny mifamatotra</string>
+    <string name="chat_drop_attachments">Alefaso eto ny rakitra hametahana azy</string>
     <string name="chat_mms_placeholder">Hafatra media (MMS)</string>
     <string name="chat_status_sending">fandefasana</string>
     <string name="chat_status_sent">Nalefa</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Hafatra mivoaka</string>
     <string name="chat_message_menu_select">Mifidiana lahatsoratra</string>
     <string name="chat_message_menu_details">tsipiriany</string>
+    <string name="chat_message_menu_star">Star</string>
+    <string name="chat_message_menu_unstar">Esory amin\'ny kintana</string>
+    <string name="chat_message_starred_a11y">nasianao kintana</string>
     <string name="chat_message_details_title">Ny antsipirian\'ny hafatra</string>
     <string name="chat_detail_from">From</string>
     <string name="chat_detail_to">ny</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Ny hafatra avy amin\'ny laharana voasakana dia miafina ary tsy mampandre anao</string>
     <string name="blocked_unblock">Mamaha</string>
     <string name="blocked_load_error">Tsy afaka mampiditra isa voasakana</string>
+    <string name="starred_title">nasianao kintana</string>
+    <string name="starred_empty_title">Tsy misy hafatra nasiana kintana</string>
+    <string name="starred_empty_subtitle">Kintana hafatra manan-danja hahitana azy ireo haingana eto</string>
+    <string name="starred_load_error">Tsy afaka nampiditra hafatra nasiana kintana</string>
 
     <string name="settings_title">Fikirana</string>
     <string name="settings_section_appearance">Bika Aman \'endrika</string>
@@ -329,13 +337,4 @@ Tsy voasoratra: %4$d</string>
     <string name="import_password_hint">Ampidiro ny tenimiafina ampiasaina amin\'ny fanondranana ity rakitra ity.</string>
     <string name="import_password_action">hamaha</string>
     <string name="import_wrong_password">Diso tenimiafina na rakitra simba</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

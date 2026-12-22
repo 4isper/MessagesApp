@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Ga e kgone go mametlelela faele</string>
     <string name="chat_attach_too_large">Faele e kgolo thata go ka dirisa MMS</string>
     <string name="chat_attach_too_many">Dimametlelelo di le dintsi thata</string>
+    <string name="chat_drop_attachments">Latlhela difaele fano go di mametlelela</string>
     <string name="chat_mms_placeholder">Molaetsa wa bobegakgang (MMS)</string>
     <string name="chat_status_sending">Go romela</string>
     <string name="chat_status_sent">Rometse</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Molaetsa o o tswang</string>
     <string name="chat_message_menu_select">Tlhopha mafoko</string>
     <string name="chat_message_menu_details">Dintlha</string>
+    <string name="chat_message_menu_star">Naledi</string>
+    <string name="chat_message_menu_unstar">Tlosa mo go tse di nang le dinaledi</string>
+    <string name="chat_message_starred_a11y">Naledi</string>
     <string name="chat_message_details_title">Dintlha tsa molaetsa</string>
     <string name="chat_detail_from">Go tswa mo</string>
     <string name="chat_detail_to">Go</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Melaetsa ya dinomoro tse di thibetsweng e fitlhilwe mme ga e go itsise</string>
     <string name="blocked_unblock">Thibolola</string>
     <string name="blocked_load_error">Ga e kgone go laisa dinomoro tse di thibetsweng</string>
+    <string name="starred_title">Naledi</string>
+    <string name="starred_empty_title">Ga go na melaetsa e e nang le dinaledi</string>
+    <string name="starred_empty_subtitle">Tshwaya melaetsa e e botlhokwa go e bona fano ka bonako</string>
+    <string name="starred_load_error">Ga e kgone go laisa melaetsa e e nang le dinaledi</string>
 
     <string name="settings_title">Diseting</string>
     <string name="settings_section_appearance">Tebego</string>
@@ -329,13 +337,4 @@ Ga e a kwalwa: %4$d</string>
     <string name="import_password_hint">Tsenya nomoro ya sephiri e e dirisitsweng fa o romela faele eno kwa ntle.</string>
     <string name="import_password_action">Lotlolola</string>
     <string name="import_wrong_password">Nomoro ya sephiri e e fosagetseng kgotsa faele e e senyegileng</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

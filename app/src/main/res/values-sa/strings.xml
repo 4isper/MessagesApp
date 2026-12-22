@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">सञ्चिकां संलग्नं कर्तुं न शक्तवान्</string>
     <string name="chat_attach_too_large">सञ्चिका MMS कृते अतीव विशाला अस्ति</string>
     <string name="chat_attach_too_many">अतिशयेन आसक्तिः</string>
+    <string name="chat_drop_attachments">संलग्नं कर्तुं अत्र सञ्चिकाः पातयन्तु</string>
     <string name="chat_mms_placeholder">मीडिया सन्देशः (MMS) २.</string>
     <string name="chat_status_sending">प्रेषयन्</string>
     <string name="chat_status_sent">प्रेषित</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">बहिर्गच्छन् सन्देशः</string>
     <string name="chat_message_menu_select">पाठं चिनोतु</string>
     <string name="chat_message_menu_details">वर्णन</string>
+    <string name="chat_message_menu_star">नक्षत्र</string>
+    <string name="chat_message_menu_unstar">तारायुक्तात् निष्कासयतु</string>
+    <string name="chat_message_starred_a11y">तारकितम्</string>
     <string name="chat_message_details_title">सन्देशविवरणम्</string>
     <string name="chat_detail_from">इत्यस्मात्‌</string>
     <string name="chat_detail_to">इत्यस्मै</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">अवरुद्धसङ्ख्याभ्यः सन्देशाः गुप्ताः सन्ति, ते भवन्तं न सूचयन्ति</string>
     <string name="blocked_unblock">अनब्लॉक</string>
     <string name="blocked_load_error">अवरुद्धसङ्ख्याः लोड् कर्तुं न शक्तवान्</string>
+    <string name="starred_title">तारकितम्</string>
+    <string name="starred_empty_title">तारायुक्ताः सन्देशाः नास्ति</string>
+    <string name="starred_empty_subtitle">अत्र शीघ्रं अन्वेष्टुं महत्त्वपूर्णसन्देशान् तारयन्तु</string>
+    <string name="starred_load_error">तारायुक्तसन्देशान् लोड् कर्तुं न शक्तवान्</string>
 
     <string name="settings_title">सेटिंग्स्</string>
     <string name="settings_section_appearance">स्वरूपम्‌</string>
@@ -329,13 +337,4 @@
     <string name="import_password_hint">एतस्याः सञ्चिकायाः ​​निर्यातकाले प्रयुक्तं गुप्तशब्दं प्रविशन्तु ।</string>
     <string name="import_password_action">अनलॉक</string>
     <string name="import_wrong_password">गलतगुप्तशब्दः अथवा क्षतिग्रस्तसञ्चिका</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

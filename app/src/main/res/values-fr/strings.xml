@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Impossible de joindre le fichier</string>
     <string name="chat_attach_too_large">Le fichier est trop volumineux pour le MMS</string>
     <string name="chat_attach_too_many">Trop de pièces jointes</string>
+    <string name="chat_drop_attachments">Déposez les fichiers ici pour les joindre</string>
     <string name="chat_mms_placeholder">Message multimédia (MMS)</string>
     <string name="chat_status_sending">Envoi</string>
     <string name="chat_status_sent">Envoyé</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Message sortant</string>
     <string name="chat_message_menu_select">Sélectionnez le texte</string>
     <string name="chat_message_menu_details">Détails</string>
+    <string name="chat_message_menu_star">Étoile</string>
+    <string name="chat_message_menu_unstar">Supprimer des favoris</string>
+    <string name="chat_message_starred_a11y">Favoris</string>
     <string name="chat_message_details_title">Détails du message</string>
     <string name="chat_detail_from">Depuis</string>
     <string name="chat_detail_to">À</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Les messages des numéros bloqués sont masqués et ne vous avertissent pas</string>
     <string name="blocked_unblock">Débloquer</string>
     <string name="blocked_load_error">Impossible de charger les numéros bloqués</string>
+    <string name="starred_title">Favoris</string>
+    <string name="starred_empty_title">Aucun message favori</string>
+    <string name="starred_empty_subtitle">Marquez les messages importants pour les retrouver rapidement ici</string>
+    <string name="starred_load_error">Impossible de charger les messages favoris</string>
 
     <string name="settings_title">Paramètres</string>
     <string name="settings_section_appearance">Apparence</string>
@@ -329,13 +337,4 @@ Non écrit : %4$d</string>
     <string name="import_password_hint">Saisissez le mot de passe utilisé lors de l\'exportation de ce fichier.</string>
     <string name="import_password_action">Ouvrir</string>
     <string name="import_wrong_password">Mot de passe erroné ou fichier endommagé</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

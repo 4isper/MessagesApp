@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Faayil xakabtam maduudumta</string>
     <string name="chat_attach_too_large">alhum kaxxam naba MMS</string>
     <string name="chat_attach_too_many">kaxxam mango xakabitte</string>
+    <string name="chat_drop_attachments">xakabuh sibaabi akkel qida</string>
     <string name="chat_mms_placeholder">ratteemah farmo (MMS)</string>
     <string name="chat_status_sending">Ruubiyyi</string>
     <string name="chat_status_sent">Ruubumeh</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Tawqeh tan farmo</string>
     <string name="chat_message_menu_select">kutbe meexa</string>
     <string name="chat_message_menu_details">Addz fakootitte</string>
+    <string name="chat_message_menu_star">Cutukta</string>
+    <string name="chat_message_menu_unstar">cutuukak kala</string>
+    <string name="chat_message_starred_a11y">cutukta le</string>
     <string name="chat_message_details_title">Farmo addatinoona</string>
     <string name="chat_detail_from">Akak</string>
     <string name="chat_detail_to">Wohuh</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">alfime casrittek temeete farmooma qellitteeh koo maysixxiga</string>
     <string name="blocked_unblock">alif</string>
     <string name="blocked_load_error">alfime casritte quukam maduuda</string>
+    <string name="starred_title">cutukta le</string>
+    <string name="starred_empty_title">cutuuka le farmooma matan</string>
+    <string name="starred_empty_subtitle">cutukti tuxxiq le farmooma ken gorrissuh akkel sissikuk</string>
+    <string name="starred_load_error">cutuuka le farmooma quukam maduuda</string>
 
     <string name="settings_title">guddaaqa</string>
     <string name="settings_section_appearance">Weelo</string>
@@ -329,13 +337,4 @@ ma fiirinna: %4$d</string>
     <string name="import_password_hint">Ta oli iroh yawqen wak edde xoqoysiman sirri loowo culus.</string>
     <string name="import_password_action">Fakey</string>
     <string name="import_wrong_password">Hoxat tan sirri loowo akkek yoome siba</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

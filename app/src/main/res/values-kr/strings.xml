@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Fayildǝ raktǝ ngǝptǝgǝnyi</string>
     <string name="chat_attach_too_large">Fayildə MMSro zauro kura</string>
     <string name="chat_attach_too_many">Attachment kada</string>
+    <string name="chat_drop_attachments">Fayilwa na allan kolləmin</string>
     <string name="chat_mms_placeholder">Kawuli hawarbe (MMS)</string>
     <string name="chat_status_sending">Zutə</string>
     <string name="chat_status_sent">Zuwatəna</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Kawuli luwumin</string>
     <string name="chat_message_menu_select">Ruwo karne</string>
     <string name="chat_message_menu_details">Bayenwa</string>
+    <string name="chat_message_menu_star">Shillewu</string>
+    <string name="chat_message_menu_unstar">Shillewuwa lan tutuluwuna</string>
+    <string name="chat_message_starred_a11y">Shillewuwa</string>
     <string name="chat_message_details_title">Bayanna watiyabe</string>
     <string name="chat_detail_from">Lan</string>
     <string name="chat_detail_to">Ro</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Kawuliwa lambawa koltənadə gəraata kuru nyiro nozayinba</string>
     <string name="blocked_unblock">Daptə</string>
     <string name="blocked_load_error">Lambawa dafkatadǝ raksǝ gǝrjinba</string>
+    <string name="starred_title">Shillewuwa</string>
+    <string name="starred_empty_title">Kawuliwa shillewuwa ba</string>
+    <string name="starred_empty_subtitle">Kawuliwa faidaa shillewuwa sandiga na allan duwaro tuwondin</string>
+    <string name="starred_load_error">Raksǝ kawuliwa shillewu-a sǝkǝnyi</string>
 
     <string name="settings_title">Setin</string>
     <string name="settings_section_appearance">Kururam</string>
@@ -329,13 +337,4 @@ Ruwotənyi: %4$d</string>
     <string name="import_password_hint">Password do faidatin ma loktu file adəga sutuluyin ma dəga yike.</string>
     <string name="import_password_action">Kazǝ</string>
     <string name="import_wrong_password">Password kalkalgǝnyi au fayil bannatǝna</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

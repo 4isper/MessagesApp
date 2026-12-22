@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Չհաջողվեց կցել ֆայլը</string>
     <string name="chat_attach_too_large">Ֆայլը չափազանց մեծ է MMS-ի համար</string>
     <string name="chat_attach_too_many">Չափից շատ կցորդներ</string>
+    <string name="chat_drop_attachments">Ֆայլերը թողեք այստեղ՝ կցելու համար</string>
     <string name="chat_mms_placeholder">Մեդիա հաղորդագրություն (MMS)</string>
     <string name="chat_status_sending">Ուղարկում</string>
     <string name="chat_status_sent">Ուղարկված</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Ելքային հաղորդագրություն</string>
     <string name="chat_message_menu_select">Ընտրեք տեքստը</string>
     <string name="chat_message_menu_details">Մանրամասներ</string>
+    <string name="chat_message_menu_star">Աստղ</string>
+    <string name="chat_message_menu_unstar">Հեռացնել աստղանշվածից</string>
+    <string name="chat_message_starred_a11y">Աստղանշված</string>
     <string name="chat_message_details_title">Հաղորդագրության մանրամասները</string>
     <string name="chat_detail_from">Սկսած</string>
     <string name="chat_detail_to">Դեպի</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Արգելափակված համարներից ստացված հաղորդագրությունները թաքցված են և ձեզ չեն ծանուցում</string>
     <string name="blocked_unblock">Ապաշրջափակել</string>
     <string name="blocked_load_error">Չհաջողվեց բեռնել արգելափակված համարները</string>
+    <string name="starred_title">Աստղանշված</string>
+    <string name="starred_empty_title">Աստղանշված հաղորդագրություններ չկան</string>
+    <string name="starred_empty_subtitle">Աստղանշեք կարևոր հաղորդագրությունները՝ դրանք այստեղ արագ գտնելու համար</string>
+    <string name="starred_load_error">Չհաջողվեց բեռնել աստղանշված հաղորդագրությունները</string>
 
     <string name="settings_title">Կարգավորումներ</string>
     <string name="settings_section_appearance">Արտաքին տեսք</string>
@@ -329,13 +337,4 @@
     <string name="import_password_hint">Մուտքագրեք այս ֆայլը արտահանելիս օգտագործված գաղտնաբառը:</string>
     <string name="import_password_action">Ապակողպել</string>
     <string name="import_wrong_password">Սխալ գաղտնաբառ կամ վնասված ֆայլ</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

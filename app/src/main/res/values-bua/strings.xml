@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Файл хабсаруулжа шадаагүй</string>
     <string name="chat_attach_too_large">Файл MMS-дэ тон ехэ</string>
     <string name="chat_attach_too_many">Хэтэрмэ олон хабсаргалтанууд</string>
+    <string name="chat_drop_attachments">Файлнуудые эндэ хабсарха</string>
     <string name="chat_mms_placeholder">Хэблэлэй мэдээсэл (MMS)</string>
     <string name="chat_status_sending">Эльгээхэ</string>
     <string name="chat_status_sent">Эльгээхэ</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Гаража байһан мэдээсэл</string>
     <string name="chat_message_menu_select">Текст шэлэхэ</string>
     <string name="chat_message_menu_details">Тодорхой зүйл</string>
+    <string name="chat_message_menu_star">Мүшэн</string>
+    <string name="chat_message_menu_unstar">Одоной тэмдэгһээ усадхаха</string>
+    <string name="chat_message_starred_a11y">Одото</string>
     <string name="chat_message_details_title">Мэдээсэлэй дэлгэрэнгы мэдээсэл</string>
     <string name="chat_detail_from">Ханаһаа</string>
     <string name="chat_detail_to">Хүрэтэр</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Хаагдаһан дугаарнуудһаа ерэһэн мэдээсэлнүүд нюугдажа, таанадта мэдээсэнэгүй</string>
     <string name="blocked_unblock">Хаалга тайлаха</string>
     <string name="blocked_load_error">Хаагдаһан тоонуудые ашаглажа шадаагүй</string>
+    <string name="starred_title">Одото</string>
+    <string name="starred_empty_title">Одото бэшэгүүд үгы</string>
+    <string name="starred_empty_subtitle">Шухала мэдээсэлнүүдые эндэ түргэн олохын тула одо</string>
+    <string name="starred_load_error">Одоной мэдээсэлнүүдые ашаглажа шадаагүй</string>
 
     <string name="settings_title">Тохиргоонууд</string>
     <string name="settings_section_appearance">Бии бололго</string>
@@ -329,13 +337,4 @@
     <string name="import_password_hint">Энэ файлые экспортировалхадаа хэрэглэһэн нууц үгэ оруулха.</string>
     <string name="import_password_action">Түлхюур нээхэ</string>
     <string name="import_wrong_password">Буруу нууц үгэ гү, али гэмтэһэн файл</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

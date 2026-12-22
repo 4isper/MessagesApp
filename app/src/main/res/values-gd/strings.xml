@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Cha b\' urrainn dhuinn am faidhle a cheangal</string>
     <string name="chat_attach_too_large">Tha am faidhle ro mhòr airson MMS</string>
     <string name="chat_attach_too_many">Cus ceanglachan</string>
+    <string name="chat_drop_attachments">Slaod na faidhlichean an seo gus an ceangal</string>
     <string name="chat_mms_placeholder">Teachdaireachd mheadhanan (MMS)</string>
     <string name="chat_status_sending">A\' cur</string>
     <string name="chat_status_sent">Chuireadh</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Teachdaireachd a-mach</string>
     <string name="chat_message_menu_select">Tagh teacsa</string>
     <string name="chat_message_menu_details">Mion-fhiosrachadh</string>
+    <string name="chat_message_menu_star">Rionnag</string>
+    <string name="chat_message_menu_unstar">Thoir air falbh bhon rionnag</string>
+    <string name="chat_message_starred_a11y">Rionnag</string>
     <string name="chat_message_details_title">Mion-fhiosrachadh teachdaireachd</string>
     <string name="chat_detail_from">Bho</string>
     <string name="chat_detail_to">Gu</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Tha teachdaireachdan bho àireamhan dùinte falaichte agus cha chuir iad fios thugad</string>
     <string name="blocked_unblock">Neo-bhacadh</string>
     <string name="blocked_load_error">Cha b\' urrainn dhuinn àireamhan dùinte a luchdachadh</string>
+    <string name="starred_title">Rionnag</string>
+    <string name="starred_empty_title">Gun teachdaireachdan le rionnagan</string>
+    <string name="starred_empty_subtitle">Rionnag teachdaireachdan cudromach gus an lorg an seo gu sgiobalta</string>
+    <string name="starred_load_error">Cha b\' urrainn dhuinn teachdaireachdan le rionnagan a luchdadh</string>
 
     <string name="settings_title">Suidhichidhean</string>
     <string name="settings_section_appearance">Coltas</string>
@@ -329,13 +337,4 @@ Gun a bhith sgrìobhte: %4$d</string>
     <string name="import_password_hint">Cuir a-steach am facal-faire a chaidh a chleachdadh nuair a chaidh am faidhle seo às-mhalairt.</string>
     <string name="import_password_action">Fuasgail</string>
     <string name="import_wrong_password">Facal-faire ceàrr no faidhle millte</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

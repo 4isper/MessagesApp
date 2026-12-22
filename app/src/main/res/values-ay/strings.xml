@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Janiw uka arsuwix uñt’ayañjamäkiti</string>
     <string name="chat_attach_too_large">Archivox MMS ukatakix wali jach’awa</string>
     <string name="chat_attach_too_many">Sinti walja attachamientos ukanakaw utji</string>
+    <string name="chat_drop_attachments">Aka chiqanx archivonakax apkatatawa</string>
     <string name="chat_mms_placeholder">Medios de comunicación ukan yatiyawipa (MMS) .</string>
     <string name="chat_status_sending">Khitaña</string>
     <string name="chat_status_sent">Apayata</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Mistxaña yatiyawi</string>
     <string name="chat_message_menu_select">Qillqata ajlliñani</string>
     <string name="chat_message_menu_details">Qhananchanaka</string>
+    <string name="chat_message_menu_star">Wara wara</string>
+    <string name="chat_message_menu_unstar">Warawaranakat apsuñamawa</string>
+    <string name="chat_message_starred_a11y">Warawaranakampi uñt’atawa</string>
     <string name="chat_message_details_title">Yatiyawinak uñt’ayañataki</string>
     <string name="chat_detail_from">Ukhata</string>
     <string name="chat_detail_to">A</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Jark’at jakhunakat yatiyawinakax imantatawa ukatx janiw yatiyatäkiti</string>
     <string name="blocked_unblock">Jan jark’aqasiña</string>
     <string name="blocked_load_error">Janiw jark’at jakhunak apkatañjamäkänti</string>
+    <string name="starred_title">Warawaranakampi uñt’atawa</string>
+    <string name="starred_empty_title">Janiw warawaran yatiyawinakapax utjkiti</string>
+    <string name="starred_empty_subtitle">Wali wakiskir yatiyawinak warawarar uñtat jank’ak akan jikxatañataki</string>
+    <string name="starred_load_error">Janiw warawaran yatiyawinakap apkatañjamäkiti</string>
 
     <string name="settings_title">Ukax mä juk’a pachanakanwa</string>
     <string name="settings_section_appearance">Aparinsya</string>
@@ -329,13 +337,4 @@ Janiw qillqt’atäkiti: %4$d</string>
     <string name="import_password_hint">Aka qillqat apsuñatakix kuna contraseñas apnaqasi uk qillqt’aña.</string>
     <string name="import_password_action">Jisk’a t’aqa</string>
     <string name="import_wrong_password">Jan wali contraseña jan ukax jan walt’ayat archivo</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

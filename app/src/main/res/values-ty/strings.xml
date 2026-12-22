@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Aita e ti\'a ia faapipii i te kōnae</string>
     <string name="chat_attach_too_large">E mea rahi roa te buka no te MMS</string>
     <string name="chat_attach_too_many">E rave rahi roa te mau mea hono</string>
+    <string name="chat_drop_attachments">A tuu i te mau hoho\'a i ô nei no te apiti</string>
     <string name="chat_mms_placeholder">Poro\'a rave\'a haaparareraa (MMS)</string>
     <string name="chat_status_sending">Te tonoraa</string>
     <string name="chat_status_sent">Tātō</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Poro\'i i rapae</string>
     <string name="chat_message_menu_select">Ma\'iti i te irava</string>
     <string name="chat_message_menu_details">Nō teie</string>
+    <string name="chat_message_menu_star">Fatia</string>
+    <string name="chat_message_menu_unstar">Tangohia mai i te fetia</string>
+    <string name="chat_message_starred_a11y">Fetia</string>
     <string name="chat_message_details_title">Te mau haamaramaramaraa no ni\'a i te poro\'i</string>
     <string name="chat_detail_from">Nō</string>
     <string name="chat_detail_to">A</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">E hunahia te mau poroi no roto mai i te mau numera opanihia e aita e faaara ia outou</string>
     <string name="blocked_unblock">A tatara</string>
     <string name="blocked_load_error">Aita e ti\'a ia faauta i te mau numera opanihia</string>
+    <string name="starred_title">Fetia</string>
+    <string name="starred_empty_title">Aita e poroi fetia</string>
+    <string name="starred_empty_subtitle">A hi\'opo\'a i te mau poroi faufaa no te ite oioi i te reira i ô nei</string>
+    <string name="starred_load_error">Aita e ti\'a ia hopoi i te mau poro\'i fetia</string>
 
     <string name="settings_title">Te mau faanahoraa</string>
     <string name="settings_section_appearance">Tuhaʻa</string>
@@ -329,13 +337,4 @@ Aita i papa\'ihia: %4$d</string>
     <string name="import_password_hint">A tomo i te parau huna e faaohipahia i roto i te haponoraa i teie kōnae.</string>
     <string name="import_password_action">Tatara</string>
     <string name="import_wrong_password">Te parau hu\'a hape e aore râ, te hoê kōnae ino</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

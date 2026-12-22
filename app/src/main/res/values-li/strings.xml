@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Kon ut bestand neet hechte</string>
     <string name="chat_attach_too_large">‘t Bestand is te groet veur MMS</string>
     <string name="chat_attach_too_many">Te väöl bijlaoge</string>
+    <string name="chat_drop_attachments">Drop bestande hei um ze te hechte</string>
     <string name="chat_mms_placeholder">Mediabericht (MMS)</string>
     <string name="chat_status_sending">Stuur</string>
     <string name="chat_status_sent">Gesjtuurd</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Oetgaonde bericht</string>
     <string name="chat_message_menu_select">Teks kies</string>
     <string name="chat_message_menu_details">Detaïs</string>
+    <string name="chat_message_menu_star">Sjtèr</string>
+    <string name="chat_message_menu_unstar">Verwijder vaan gesterre</string>
+    <string name="chat_message_starred_a11y">Gesterre</string>
     <string name="chat_message_details_title">Details vaan de bericht</string>
     <string name="chat_detail_from">Van</string>
     <string name="chat_detail_to">Noa</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Berichte vaan geblokkeerde nummers zien verborge en bringe uch neet op de hoogte</string>
     <string name="blocked_unblock">Deblokkere</string>
     <string name="blocked_load_error">Kon geblokkeerde nummers lade</string>
+    <string name="starred_title">Gesterre</string>
+    <string name="starred_empty_title">Geen met sterre beriechte</string>
+    <string name="starred_empty_subtitle">Star belangrieke boodsjappe um ze hei snel te vinde</string>
+    <string name="starred_load_error">Kon gein sterrenboodsjappe lade</string>
 
     <string name="settings_title">Instellinge</string>
     <string name="settings_section_appearance">Versjiening</string>
@@ -329,13 +337,4 @@ Neet gesjreve: %4$d</string>
     <string name="import_password_hint">Voer ‘t wachtwoord in dat gebruuk is bij ‘t exportere vaan dit bestand.</string>
     <string name="import_password_action">Ontgrendele</string>
     <string name="import_wrong_password">Verkeerd wachtwoord of beschadig bestand</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

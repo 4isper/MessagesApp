@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Indak dapek malakekkan file</string>
     <string name="chat_attach_too_large">Berkasnyo talalu gadang untuak MMS</string>
     <string name="chat_attach_too_many">Talampau banyak lampiran</string>
+    <string name="chat_drop_attachments">Jatuahkan file di siko untuak dilampirkan</string>
     <string name="chat_mms_placeholder">Pasan media (MMS)</string>
     <string name="chat_status_sending">Mangirim</string>
     <string name="chat_status_sent">Dikirim</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Pasan kalua</string>
     <string name="chat_message_menu_select">Piliah teks</string>
     <string name="chat_message_menu_details">Detail</string>
+    <string name="chat_message_menu_star">Bintang</string>
+    <string name="chat_message_menu_unstar">Hapuih dari nan dibintangi</string>
+    <string name="chat_message_starred_a11y">Dibintangi</string>
     <string name="chat_message_details_title">Rincian pasan</string>
     <string name="chat_detail_from">Dari</string>
     <string name="chat_detail_to">Ka</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Pasan dari nomor nan diblokir disuruakkan dan indak diagiah tahu Sanak</string>
     <string name="blocked_unblock">Bukak blokir</string>
     <string name="blocked_load_error">Indak dapek mamuek nomor nan diblokir</string>
+    <string name="starred_title">Dibintangi</string>
+    <string name="starred_empty_title">Indak ado pasan nan dibintangi</string>
+    <string name="starred_empty_subtitle">Bintang pasan penting untuak mancarinyo di siko copek .</string>
+    <string name="starred_load_error">Indak dapek mamuek pasan babintang</string>
 
     <string name="settings_title">Pangaturan</string>
     <string name="settings_section_appearance">Panampilan</string>
@@ -329,13 +337,4 @@ Indak ditulih: %4$d</string>
     <string name="import_password_hint">Masuakkan kato sandi nan digunoan katiko maekspor berkas ko.</string>
     <string name="import_password_action">Bukak kunci</string>
     <string name="import_wrong_password">Salah kato sandi atau berkas nan rusak</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

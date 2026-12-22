@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">A lingbi ti zia fichier ni na ndo ni pëpe</string>
     <string name="chat_attach_too_large">Fichier ni ayeke kota mingi ndali ti MMS .</string>
     <string name="chat_attach_too_many">A-attachement mingi .</string>
+    <string name="chat_drop_attachments">Zia afichier ge ti zia na ndo ni .</string>
     <string name="chat_mms_placeholder">Asango ti fango tënë (MMS)</string>
     <string name="chat_status_sending">Ti tokua</string>
     <string name="chat_status_sent">Atoka ni</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Message so ayeke sigigi</string>
     <string name="chat_message_menu_select">Soro atënë .</string>
     <string name="chat_message_menu_details">Akete tene</string>
+    <string name="chat_message_menu_star">Tongoro</string>
+    <string name="chat_message_menu_unstar">Zia na yâ ti atongoro .</string>
+    <string name="chat_message_starred_a11y">A zia atongoro na ndo ni</string>
     <string name="chat_message_details_title">Anzene nzene tënë ti tokua ni</string>
     <string name="chat_detail_from">Alondo na</string>
     <string name="chat_detail_to">Na</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">A yeke honde asango so alondo na a-numéro so a kanga lege na ni na a yeke fa na mo pëpe .</string>
     <string name="blocked_unblock">Débloquer</string>
     <string name="blocked_load_error">A lingbi ti zia anuméro so a kanga lege na ni pëpe</string>
+    <string name="starred_title">A zia atongoro na ndo ni</string>
+    <string name="starred_empty_title">A-message so a zia atongoro na ndo ni ayeke dä pëpe</string>
+    <string name="starred_empty_subtitle">Star akota message ti wara ala ge hio .</string>
+    <string name="starred_load_error">A lingbi ti zia pëpe asango so ayeke na atongoro</string>
 
     <string name="settings_title">Paramètres</string>
     <string name="settings_section_appearance">Lo kpa ye</string>
@@ -329,13 +337,4 @@ A sû ni pëpe: %4$d</string>
     <string name="import_password_hint">Zia mot de passe so mo yeke sara kua na ni na ngoi so mo yeke tokua na fichier so.</string>
     <string name="import_password_action">Zi yanga ti</string>
     <string name="import_wrong_password">Mot de passe so ayeke na lege ni pëpe wala fichier so abuba .</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

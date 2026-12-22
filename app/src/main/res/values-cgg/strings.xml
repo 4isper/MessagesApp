@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Tikirikubaasa kutaho fairo</string>
     <string name="chat_attach_too_large">Fayiro ni mpango munonga ahabwa MMS</string>
     <string name="chat_attach_too_many">Ebikwatsirweho bingi munonga</string>
+    <string name="chat_drop_attachments">Reka fairo aha kuzitaho</string>
     <string name="chat_mms_placeholder">Obutumwa bw\'amakuru (MMS)</string>
     <string name="chat_status_sending">Okwohereza</string>
     <string name="chat_status_sent">Kwohereza</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Obutumwa oburikurugayo</string>
     <string name="chat_message_menu_select">Toorana ekihandiiko</string>
     <string name="chat_message_menu_details">Obwijwiire</string>
+    <string name="chat_message_menu_star">Enyonyoozi</string>
+    <string name="chat_message_menu_unstar">Yihaho kuruga omu nyonyoozi</string>
+    <string name="chat_message_starred_a11y">Enyonyoozi</string>
     <string name="chat_message_details_title">Ebirikukwata aha butumwa</string>
     <string name="chat_detail_from">Kuruga</string>
     <string name="chat_detail_to">Ahari</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Obutumwa kuruga aha namba ezizibiirwe busherekirwe kandi tiburikukumanyisa</string>
     <string name="blocked_unblock">Iguraho</string>
     <string name="blocked_load_error">Tikirikubaasa kutaho enamba ezizibiirwe</string>
+    <string name="starred_title">Enyonyoozi</string>
+    <string name="starred_empty_title">Tihariho obutumwa oburimu enyonyoozi</string>
+    <string name="starred_empty_subtitle">Enyonyoozi obutumwa obukuru kubutunga aha juba</string>
+    <string name="starred_load_error">Tikirabaasa kutaho obutumwa oburimu enyonyoozi</string>
 
     <string name="settings_title">Okutebekanisa</string>
     <string name="settings_section_appearance">Enshushana</string>
@@ -329,13 +337,4 @@ Tikihandiikirwe: %4$d</string>
     <string name="import_password_hint">Tamu password erikukoresibwa waaba nooshohoza fairo egi.</string>
     <string name="import_password_action">Kwigura</string>
     <string name="import_wrong_password">Password etahikire narishi fairo esisikeire</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

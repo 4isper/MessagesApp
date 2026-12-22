@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Не вдалося прикріпити файл</string>
     <string name="chat_attach_too_large">Файл завеликий для MMS</string>
     <string name="chat_attach_too_many">Забагато вкладень</string>
+    <string name="chat_drop_attachments">Перетягніть файли сюди, щоб прикріпити</string>
     <string name="chat_mms_placeholder">Медіаповідомлення (MMS)</string>
     <string name="chat_status_sending">Відправка</string>
     <string name="chat_status_sent">Надіслано</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Вихідне повідомлення</string>
     <string name="chat_message_menu_select">Виберіть текст</string>
     <string name="chat_message_menu_details">Подробиці</string>
+    <string name="chat_message_menu_star">зірка</string>
+    <string name="chat_message_menu_unstar">Видалити із зірочки</string>
+    <string name="chat_message_starred_a11y">Позначено зірочкою</string>
     <string name="chat_message_details_title">Деталі повідомлення</string>
     <string name="chat_detail_from">Від</string>
     <string name="chat_detail_to">до</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Повідомлення із заблокованих номерів приховані та не сповіщають вас</string>
     <string name="blocked_unblock">Розблокувати</string>
     <string name="blocked_load_error">Не вдалося завантажити заблоковані номери</string>
+    <string name="starred_title">Позначено зірочкою</string>
+    <string name="starred_empty_title">Немає повідомлень із зірочкою</string>
+    <string name="starred_empty_subtitle">Позначайте важливі повідомлення зірочкою, щоб швидко знаходити їх тут</string>
+    <string name="starred_load_error">Не вдалося завантажити повідомлення із зірочкою</string>
 
     <string name="settings_title">Налаштування</string>
     <string name="settings_section_appearance">Зовнішній вигляд</string>
@@ -329,13 +337,4 @@
     <string name="import_password_hint">Введіть пароль, використаний під час експорту цього файлу.</string>
     <string name="import_password_action">Розблокувати</string>
     <string name="import_wrong_password">Неправильний пароль або пошкоджений файл</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

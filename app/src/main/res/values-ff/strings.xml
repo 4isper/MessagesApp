@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Waawaa jokkondirde e fiilde ndee</string>
     <string name="chat_attach_too_large">Fiilde ndee ina mawni no feewi ngam MMS</string>
     <string name="chat_attach_too_many">Jokkondire keewɗe ina keewi</string>
+    <string name="chat_drop_attachments">Jippin ɗoo fiiluuji ngam jokkondirde</string>
     <string name="chat_mms_placeholder">Mesaas jaaynde (MMS)</string>
     <string name="chat_status_sending">Neldude</string>
     <string name="chat_status_sent">Neldi</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Mesaas yaltuɗo</string>
     <string name="chat_message_menu_select">Suɓo binndol</string>
     <string name="chat_message_menu_details">Matinolji</string>
+    <string name="chat_message_menu_star">Kode</string>
+    <string name="chat_message_menu_unstar">Ittu e koode</string>
+    <string name="chat_message_starred_a11y">Hoodere</string>
     <string name="chat_message_details_title">Detaayuuji mesaas</string>
     <string name="chat_detail_from">Diga</string>
     <string name="chat_detail_to">Ha</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Mesaasuuji ummoriiɗi e limooje cokraaɗe ina cuuɗii, ɗe nganndinaaka ma</string>
     <string name="blocked_unblock">Uddit</string>
     <string name="blocked_load_error">Waawaa loowde limooje cokraaɗe</string>
+    <string name="starred_title">Hoodere</string>
+    <string name="starred_empty_title">Alaa mesasuuji koode</string>
+    <string name="starred_empty_subtitle">Hoodere mesasuuji teeŋtuɗi ngam yiytude ɗi ɗoo e yaawre</string>
+    <string name="starred_load_error">Waawaa loowde mesasuuji koode</string>
 
     <string name="settings_title">Dottaaɗe</string>
     <string name="settings_section_appearance">Wonde</string>
@@ -329,13 +337,4 @@ Winndaaka: %4$d</string>
     <string name="import_password_hint">Naatnu konngol kuutorteengol nde njaltintaa ndee fiilde.</string>
     <string name="import_password_action">Uddit</string>
     <string name="import_wrong_password">Password mo moƴƴaani walla fiilde bonnde</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

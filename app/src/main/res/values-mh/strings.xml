@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Ejjab maroñ in kobaik file eo</string>
     <string name="chat_attach_too_large">Eḷap an ḷap file eo ñan MMS .</string>
     <string name="chat_attach_too_many">Elōñ attachment ko</string>
+    <string name="chat_drop_attachments">Likūt file ko ijin ñan kobaiki</string>
     <string name="chat_mms_placeholder">Ennaan in media (MMS)</string>
     <string name="chat_status_sending">Jilkintok</string>
     <string name="chat_status_sent">Jilkinlok</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Ennaan eo ej diwōjtok</string>
     <string name="chat_message_menu_select">Kālet jeje</string>
     <string name="chat_message_menu_details">Tibdikin kōmelele ko</string>
+    <string name="chat_message_menu_star">Iju</string>
+    <string name="chat_message_menu_unstar">Jolok jen iju ko</string>
+    <string name="chat_message_starred_a11y">Starred</string>
     <string name="chat_message_details_title">Meļeļe ko an ennaan eo</string>
     <string name="chat_detail_from">Jān</string>
     <string name="chat_detail_to">Ñan</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Ennaan ko jen nomba ko kar bōbrae rej tilekek im rejjab kōjjelaik eok</string>
     <string name="blocked_unblock">Kōjepel</string>
     <string name="blocked_load_error">Ejjab maroñ in bōktok nōm̧ba ko kar bōbrae</string>
+    <string name="starred_title">Starred</string>
+    <string name="starred_empty_title">Ejelok ennaan ko ewōr iju ko ie</string>
+    <string name="starred_empty_subtitle">Star ennaan ko raorōk bwe kwon loe ijin ilo mōkaj</string>
+    <string name="starred_load_error">Ejjab maroñ in bōktok ennaan ko ewōr iju ko ie</string>
 
     <string name="settings_title">Jekjek ko</string>
     <string name="settings_section_appearance">Rokjen</string>
@@ -329,13 +337,4 @@ Ejjab jeje: %4$d</string>
     <string name="import_password_hint">Kōlla password eo kar kōjerbale ke kar export file in.</string>
     <string name="import_password_action">Kōpeḷḷọk</string>
     <string name="import_wrong_password">Password eo ebōd ak file eo ebōd</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

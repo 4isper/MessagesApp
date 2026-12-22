@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Acopo ketho ngo fail ne</string>
     <string name="chat_attach_too_large">Karatasi ne dit akeca pi MMS</string>
     <string name="chat_attach_too_many">Jam piny madwong akeca</string>
+    <string name="chat_drop_attachments">Keth waraga kaneni mi medu</string>
     <string name="chat_mms_placeholder">Lembe mi rweyo lembanyong\'a (MMS)</string>
     <string name="chat_status_sending">Cwalo</string>
     <string name="chat_status_sent">Cwalo</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Lembe ma wok woko</string>
     <string name="chat_message_menu_select">Yer kyeu</string>
     <string name="chat_message_menu_details">Kum lok</string>
+    <string name="chat_message_menu_star">Cero</string>
+    <string name="chat_message_menu_unstar">Woth kud i lanyuth</string>
+    <string name="chat_message_starred_a11y">Lanyuth</string>
     <string name="chat_message_details_title">Lembe mi kwenda</string>
     <string name="chat_detail_from">Kud i</string>
     <string name="chat_detail_to">I</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Lembe ma jukyewo kud i namba ma jujuko ubedo ling man ungiyu ngo iri</string>
     <string name="blocked_unblock">Yab</string>
     <string name="blocked_load_error">Copu ketho namba ma jujuko ngo</string>
+    <string name="starred_title">Lanyuth</string>
+    <string name="starred_empty_title">Lembe ma jukiewo ku lakala epe</string>
+    <string name="starred_empty_subtitle">Keth lembe ma pire tek kara inwang gi kany pio pio</string>
+    <string name="starred_load_error">Ecopu ngo ni ketho lembe ma jukiewo ku lakala</string>
 
     <string name="settings_title">Kabedo</string>
     <string name="settings_section_appearance">Lanyuth</string>
@@ -329,13 +337,4 @@ Jukyewo ngo: %4$d</string>
     <string name="import_password_hint">Keth nying dhugola ma itiyo kudu pi cwalo waraga eni woko.</string>
     <string name="import_password_action">Yab</string>
     <string name="import_wrong_password">Lanyuth marac nyo fail ma unyothere</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

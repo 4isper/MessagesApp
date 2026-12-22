@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">File attach khwlaiwi manliya</string>
     <string name="chat_attach_too_large">MMS ni bagwi file belai kotor</string>
     <string name="chat_attach_too_many">Kwbangma chapjakma</string>
+    <string name="chat_drop_attachments">Attach wngna bagwi file rok no aro drop khai di</string>
     <string name="chat_mms_placeholder">Khorangni koktwma (MMS)</string>
     <string name="chat_status_sending">Rohorwi tongo</string>
     <string name="chat_status_sent">Rohorkha</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Phatarni koktwma</string>
     <string name="chat_message_menu_select">Text no chongdi</string>
     <string name="chat_message_menu_details">Details</string>
+    <string name="chat_message_menu_star">Athukiri</string>
+    <string name="chat_message_menu_unstar">Star rwjakmani yakni swkakdi</string>
+    <string name="chat_message_starred_a11y">Star rwjak</string>
     <string name="chat_message_details_title">Koktwma koktwma</string>
     <string name="chat_detail_from">Ni thani</string>
     <string name="chat_detail_to">No</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Block khaijak number ni message hidden khaijak tei nono kok sanani nangya</string>
     <string name="blocked_unblock">Blok khai di</string>
     <string name="blocked_load_error">Block khaijak nombor load khaiwi manliya</string>
+    <string name="starred_title">Star rwjak</string>
+    <string name="starred_empty_title">Star swijak koktwma kwrwi</string>
+    <string name="starred_empty_subtitle">Star nangkukmani koktwmarokno aro dakti manna bagwi</string>
+    <string name="starred_load_error">Star bai swijak koktwma load wngwi manliya</string>
 
     <string name="settings_title">Setting</string>
     <string name="settings_section_appearance">Nukjakmani</string>
@@ -329,13 +337,4 @@ Swnamjakya: %4$d</string>
     <string name="import_password_hint">O file no export khai phuru use khaimani password no rwdi.</string>
     <string name="import_password_action">Lock khulokdi</string>
     <string name="import_wrong_password">Password chaya eba kwmajak file</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

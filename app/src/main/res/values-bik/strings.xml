@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Dai naibugtak an sagunson</string>
     <string name="chat_attach_too_large">An sagunson dakulaon para sa MMS</string>
     <string name="chat_attach_too_many">Kadakol na mga attachment</string>
+    <string name="chat_drop_attachments">Ibugtak an mga file digdi tanganing ibugtak</string>
     <string name="chat_mms_placeholder">Mensahe sa media (MMS)</string>
     <string name="chat_status_sending">Nagpapadara</string>
     <string name="chat_status_sent">Ipinadasa</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Paluwas na mensahe</string>
     <string name="chat_message_menu_select">Pilion an teksto</string>
     <string name="chat_message_menu_details">Mga detalye</string>
+    <string name="chat_message_menu_star">Bituon</string>
+    <string name="chat_message_menu_unstar">Haleon sa may bitoon</string>
+    <string name="chat_message_starred_a11y">Bitoon</string>
     <string name="chat_message_details_title">Mga detalye kan mensahe</string>
     <string name="chat_detail_from">Hale sa</string>
     <string name="chat_detail_to">Pasiring</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">An mga mensahe hale sa mga nakabara na numero nakatago asin dai ka pinapaisi</string>
     <string name="blocked_unblock">I-unblock</string>
     <string name="blocked_load_error">Dai nakarga an mga nakabara na numero</string>
+    <string name="starred_title">Bitoon</string>
+    <string name="starred_empty_title">Mayo nin mga mensaheng may bitoon</string>
+    <string name="starred_empty_subtitle">I-star an mga importanteng mensahe tanganing mahanap sinda digdi nin marikas</string>
+    <string name="starred_load_error">Dai nakakarga nin mga mensaheng may bitoon</string>
 
     <string name="settings_title">Mga Setting</string>
     <string name="settings_section_appearance">Itsura</string>
@@ -329,13 +337,4 @@ Dai nakasurat: %4$d</string>
     <string name="import_password_hint">Ilaag an sekretong panlaog na ginamit sa pag-eksport kaining sagunson.\'</string>
     <string name="import_password_action">I-unlock</string>
     <string name="import_wrong_password">Salang sekretong panlaog o naraot na file</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

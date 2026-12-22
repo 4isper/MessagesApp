@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Haikuweza kuambatisha faili</string>
     <string name="chat_attach_too_large">Faili ni kubwa mno kwa MMS</string>
     <string name="chat_attach_too_many">Viambatisho vingi sana</string>
+    <string name="chat_drop_attachments">Dondosha faili hapa ili kuambatisha</string>
     <string name="chat_mms_placeholder">Ujumbe wa media (MMS)</string>
     <string name="chat_status_sending">Inatuma</string>
     <string name="chat_status_sent">Imetumwa</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Ujumbe unaotoka</string>
     <string name="chat_message_menu_select">Chagua maandishi</string>
     <string name="chat_message_menu_details">Maelezo</string>
+    <string name="chat_message_menu_star">Nyota</string>
+    <string name="chat_message_menu_unstar">Ondoa kwenye yenye nyota</string>
+    <string name="chat_message_starred_a11y">Yenye nyota</string>
     <string name="chat_message_details_title">Maelezo ya ujumbe</string>
     <string name="chat_detail_from">Kutoka</string>
     <string name="chat_detail_to">Kwa</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Ujumbe kutoka kwa nambari zilizozuiwa hufichwa na hukuarifu</string>
     <string name="blocked_unblock">Ondoa kizuizi</string>
     <string name="blocked_load_error">Haikuweza kupakia nambari zilizozuiwa</string>
+    <string name="starred_title">Yenye nyota</string>
+    <string name="starred_empty_title">Hakuna ujumbe wenye nyota</string>
+    <string name="starred_empty_subtitle">Weka nyota kwenye jumbe muhimu ili uzipate hapa haraka</string>
+    <string name="starred_load_error">Haikuweza kupakia jumbe zenye nyota</string>
 
     <string name="settings_title">Mipangilio</string>
     <string name="settings_section_appearance">Muonekano</string>
@@ -329,13 +337,4 @@ Haijaandikwa: %4$d</string>
     <string name="import_password_hint">Ingiza nenosiri lililotumiwa wakati wa kuhamisha faili hii.</string>
     <string name="import_password_action">Fungua</string>
     <string name="import_wrong_password">Nenosiri mbaya au faili iliyoharibika</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">/Ka̱n pai̱l mat thi̱n</string>
     <string name="chat_attach_too_large">Kä pai̱l ɛ mi̱ di̱i̱t ɛlɔ̱ŋ kɛ kui̱ MMS</string>
     <string name="chat_attach_too_many">Attachmɛni̱ ti̱ ŋuan ɛlɔ̱ŋ</string>
+    <string name="chat_drop_attachments">Drop faili̱ ɛn wa̱nɛ kɛ ɣöö ba kɛ mat thi̱n</string>
     <string name="chat_mms_placeholder">Ruac midia (MMS)</string>
     <string name="chat_status_sending">Jäk kä</string>
     <string name="chat_status_sent">Ja̱k</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Ruac in wä raar</string>
     <string name="chat_message_menu_select">Kuɛn riet</string>
     <string name="chat_message_menu_details">Lɛyni</string>
+    <string name="chat_message_menu_star">Kuɛl</string>
+    <string name="chat_message_menu_unstar">Kämni jɛ raar kä kuɛli̱</string>
+    <string name="chat_message_starred_a11y">Started</string>
     <string name="chat_message_details_title">Ruac kɛɛliw</string>
     <string name="chat_detail_from">Nikä</string>
     <string name="chat_detail_to">Kɛ</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Ruacni̱ tin bä kä nämbäri̱ tin ca pën wä ca kɛ tɛ̱̈ɛ̱̈ kä /ca ji̱ la̱r lär</string>
     <string name="blocked_unblock">Kämdɛ raar</string>
     <string name="blocked_load_error">/Ka̱n nämbäri̱ tin ca gaŋ luäŋ kɛ kuën</string>
+    <string name="starred_title">Started</string>
+    <string name="starred_empty_title">/Thiɛlɛ ruaacni̱ ti̱ ca kuɛli̱</string>
+    <string name="starred_empty_subtitle">Star ruaacni̱ tin gɔw kɛ ɣöö ba kɛ jek ɛn wa̱nɛ kɛ pɛ̈th</string>
+    <string name="starred_load_error">/Ka̱n ruaacni̱ tin ca kuɛli̱ la̱th thi̱n</string>
 
     <string name="settings_title">Thɛttiŋni̱</string>
     <string name="settings_section_appearance">Jɔa̱c</string>
@@ -329,13 +337,4 @@ Ca woc (MMS kiɛ /cɛ lät): %3$d
     <string name="import_password_hint">Gɔ̱ri password min lät kɛ gua̱a̱th in lätdi file ɛmɛ raar.</string>
     <string name="import_password_action">Lep thokdɛ</string>
     <string name="import_wrong_password">Password mi̱ jiääk kiɛ pai̱l mi̱ ci̱ ji̱ääk</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

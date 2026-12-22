@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Teyasobodde kugattako fayiro</string>
     <string name="chat_attach_too_large">Fayiro nnene nnyo ku MMS</string>
     <string name="chat_attach_too_many">Ebigattibwako bingi nnyo</string>
+    <string name="chat_drop_attachments">Suula fayiro wano okugattibwako</string>
     <string name="chat_mms_placeholder">Obubaka bw’emikutu gy’amawulire (MMS)</string>
     <string name="chat_status_sending">Okusindika</string>
     <string name="chat_status_sent">Yatumwa</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Obubaka obufuluma</string>
     <string name="chat_message_menu_select">Londa ebiwandiiko</string>
     <string name="chat_message_menu_details">Ebisingawo</string>
+    <string name="chat_message_menu_star">Emmunyeenye</string>
+    <string name="chat_message_menu_unstar">Ggyawo okuva ku starred</string>
+    <string name="chat_message_starred_a11y">Emmunyeenye</string>
     <string name="chat_message_details_title">Ebikwata ku bubaka</string>
     <string name="chat_detail_from">Okuva</string>
     <string name="chat_detail_to">Ku</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Obubaka obuva ku nnamba ezizibiddwa bukwese era tebukutegeeza</string>
     <string name="blocked_unblock">Okusumulula</string>
     <string name="blocked_load_error">Teyasobodde kutikka nnamba ezizibiddwa</string>
+    <string name="starred_title">Emmunyeenye</string>
+    <string name="starred_empty_title">Tewali bubaka bwa mmunyeenye</string>
+    <string name="starred_empty_subtitle">Star obubaka obukulu okubusanga wano mu bwangu</string>
+    <string name="starred_load_error">Teyasobodde kutikka bubaka obulina emmunyeenye</string>
 
     <string name="settings_title">Enteekateeka</string>
     <string name="settings_section_appearance">Endabika</string>
@@ -329,13 +337,4 @@ Tekiwandiikiddwa: %4$d</string>
     <string name="import_password_hint">Yingiza password ekozesebwa nga ofulumya fayiro eno.</string>
     <string name="import_password_action">Sumulula kkufulu</string>
     <string name="import_wrong_password">Password enkyamu oba fayiro eyonoonese</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

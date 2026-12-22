@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Pudeva minga tacà el file</string>
     <string name="chat_attach_too_large">El file l’è trop grand per MMS</string>
     <string name="chat_attach_too_many">Tropp allegà</string>
+    <string name="chat_drop_attachments">Lassà i file chi per tacà</string>
     <string name="chat_mms_placeholder">Messaj multimedial (MMS)</string>
     <string name="chat_status_sending">Invio</string>
     <string name="chat_status_sent">Spedid</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Messaj in uscita</string>
     <string name="chat_message_menu_select">Seleziuna el test</string>
     <string name="chat_message_menu_details">Detali</string>
+    <string name="chat_message_menu_star">Stella</string>
+    <string name="chat_message_menu_unstar">Cavar via stellad</string>
+    <string name="chat_message_starred_a11y">Stellad</string>
     <string name="chat_message_details_title">Detai del messaj</string>
     <string name="chat_detail_from">De</string>
     <string name="chat_detail_to">A</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">I messagg di numer blocà sun ascüs e te notifican no</string>
     <string name="blocked_unblock">Sblocca</string>
     <string name="blocked_load_error">Pudeva minga cargà i numer blocà</string>
+    <string name="starred_title">Stellad</string>
+    <string name="starred_empty_title">Nissun messagg stelà</string>
+    <string name="starred_empty_subtitle">Stella messagg impurtant per truvàl chi in fretta</string>
+    <string name="starred_load_error">Pudeva minga cargà i messagg stelà</string>
 
     <string name="settings_title">Impostaziun</string>
     <string name="settings_section_appearance">Aspet</string>
@@ -329,13 +337,4 @@ Minga scrivuu: %4$d</string>
     <string name="import_password_hint">Digita la password duperada quand che se esporta chestu file.</string>
     <string name="import_password_action">Sblocca</string>
     <string name="import_wrong_password">Password sbagliada o file dannegià</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

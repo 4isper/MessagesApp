@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Nekarî pelê pêvebike</string>
     <string name="chat_attach_too_large">Pelê ji bo MMS-ê pir mezin e</string>
     <string name="chat_attach_too_many">Pir zêde pêvedan</string>
+    <string name="chat_drop_attachments">Ji bo pêvekirinê pelan davêjin vir</string>
     <string name="chat_mms_placeholder">Peyama medyayê (MMS)</string>
     <string name="chat_status_sending">Dişîne</string>
     <string name="chat_status_sent">şandin</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Peyama derketinê</string>
     <string name="chat_message_menu_select">Nivîsar hilbijêre</string>
     <string name="chat_message_menu_details">Details</string>
+    <string name="chat_message_menu_star">Stêrk</string>
+    <string name="chat_message_menu_unstar">Jê ji stêrk were derxistin</string>
+    <string name="chat_message_starred_a11y">Stêrk kirin</string>
     <string name="chat_message_details_title">Agahiyên peyamê</string>
     <string name="chat_detail_from">Ji</string>
     <string name="chat_detail_to">Ber</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Peyamên ji hejmarên astengkirî veşartî ne û we agahdar nakin</string>
     <string name="blocked_unblock">Rakirin</string>
     <string name="blocked_load_error">Hejmarên astengkirî nehat barkirin</string>
+    <string name="starred_title">Stêrk kirin</string>
+    <string name="starred_empty_title">Mesajên stêrkirî tune</string>
+    <string name="starred_empty_subtitle">Peyamên girîng stêrk bikin da ku wan zû li vir bibînin</string>
+    <string name="starred_load_error">Peyamên stêrk nehat barkirin</string>
 
     <string name="settings_title">Settings</string>
     <string name="settings_section_appearance">Xuyabûnî</string>
@@ -329,13 +337,4 @@ Nenivîsandiye: %4$d</string>
     <string name="import_password_hint">Şîfreya ku dema îxrackirina vê pelê tê bikar anîn binivîse.</string>
     <string name="import_password_action">Vekirin</string>
     <string name="import_wrong_password">Şîfreya çewt an pelê zirarê</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

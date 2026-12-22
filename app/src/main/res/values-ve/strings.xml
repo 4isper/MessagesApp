@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">A thi koni u nambatedza faila</string>
     <string name="chat_attach_too_large">Faela ndi khulwane vhukuma kha MMS</string>
     <string name="chat_attach_too_many">Zwo nambatedzwaho zwinzhi</string>
+    <string name="chat_drop_attachments">Dropa faila hafha u itela u dzi nambatedza</string>
     <string name="chat_mms_placeholder">Mulaedza wa nyanḓadzamafhungo (MMS)</string>
     <string name="chat_status_sending">Ndi khou rumela</string>
     <string name="chat_status_sent">Rumela</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Mulaedza une wa khou bva</string>
     <string name="chat_message_menu_select">Khethani maṅwalo</string>
     <string name="chat_message_menu_details">Zwidodombedzwa</string>
+    <string name="chat_message_menu_star">Ṋaledzi</string>
+    <string name="chat_message_menu_unstar">Bvisani kha ṋaledzi</string>
+    <string name="chat_message_starred_a11y">Ṋaledzi</string>
     <string name="chat_message_details_title">Zwidodombedzwa zwa mulaedza</string>
     <string name="chat_detail_from">U bva</string>
     <string name="chat_detail_to">Kha</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Milaedza ya nomboro dzo thivhelwaho yo dzumbiwa nahone a i ni ḓivhadzi</string>
     <string name="blocked_unblock">Kha vha bvise thivhelo</string>
     <string name="blocked_load_error">A thi koni u dzhia nomboro dzo thivhelwaho</string>
+    <string name="starred_title">Ṋaledzi</string>
+    <string name="starred_empty_title">Ahuna milaedza yo ṱariwaho ṋaledzi</string>
+    <string name="starred_empty_subtitle">Star milaedza ya ndeme uri i wane hafha nga u tavhanya</string>
+    <string name="starred_load_error">A thi koni u dzhia milaedza yo ṋaledziwaho</string>
 
     <string name="settings_title">Zwishumiswa</string>
     <string name="settings_section_appearance">U ḓi vhonadza</string>
@@ -329,13 +337,4 @@ A zwo ngo ṅwaliwa: %4$d</string>
     <string name="import_password_hint">Ṅwalani password yo shumiswaho musi ni tshi rumela faila iyi nnḓa.</string>
     <string name="import_password_action">Vulani</string>
     <string name="import_wrong_password">Phasiwedi yo khakheaho kana faila yo tshinyalaho</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

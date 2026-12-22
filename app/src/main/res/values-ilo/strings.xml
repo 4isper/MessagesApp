@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Saan a naikapet ti file</string>
     <string name="chat_attach_too_large">Dakkel unay ti file para iti MMS</string>
     <string name="chat_attach_too_many">Adu unay ti attachment</string>
+    <string name="chat_drop_attachments">I-drop dagiti file ditoy tapno mai-attach</string>
     <string name="chat_mms_placeholder">Mensahe ti media (MMS) .</string>
     <string name="chat_status_sending">Panagpatulod</string>
     <string name="chat_status_sent">Naipatulod</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Rummuar a mensahe</string>
     <string name="chat_message_menu_select">Pilien ti teksto</string>
     <string name="chat_message_menu_details">Dagiti detalye</string>
+    <string name="chat_message_menu_star">Bituen</string>
+    <string name="chat_message_menu_unstar">Ikkaten manipud iti bituen</string>
+    <string name="chat_message_starred_a11y">Nagbituen</string>
     <string name="chat_message_details_title">Detalye ti mensahe</string>
     <string name="chat_detail_from">Manipud</string>
     <string name="chat_detail_to">Tapno</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Nailemmeng dagiti mensahe manipud kadagiti naserraan a numero ken didaka ipakaammo</string>
     <string name="blocked_unblock">Ilukat ti bloke</string>
     <string name="blocked_load_error">Saan a makakarga kadagiti nabara a numero</string>
+    <string name="starred_title">Nagbituen</string>
+    <string name="starred_empty_title">Awan dagiti nabituen a mensahe</string>
+    <string name="starred_empty_subtitle">Star dagiti napateg a mensahe tapno napartak a masarakan dagitoy ditoy</string>
+    <string name="starred_load_error">Saan a makakarga kadagiti nabituen a mensahe</string>
 
     <string name="settings_title">Dagiti Setting</string>
     <string name="settings_section_appearance">Langa</string>
@@ -329,13 +337,4 @@ Saan a naisurat: %4$d</string>
     <string name="import_password_hint">Isurat ti password a nausar no i-export daytoy a file.</string>
     <string name="import_password_action">Ilukat ti kandado</string>
     <string name="import_wrong_password">Di umiso a password wenno nadadael a file</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

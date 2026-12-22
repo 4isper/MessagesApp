@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Ym lah ban pyndait ia ka file</string>
     <string name="chat_attach_too_large">Ka file ka long kaba heh palat na ka bynta ka MMS .</string>
     <string name="chat_attach_too_many">Bun palat ki jingpyndait</string>
+    <string name="chat_drop_attachments">Drop ia ki file hangne ​​ban pyndait .</string>
     <string name="chat_mms_placeholder">Ka khubor jong ki lad pathai khubor (MMS)</string>
     <string name="chat_status_sending">Ka jingphah</string>
     <string name="chat_status_sent">La phah</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Ka khubor ba mih</string>
     <string name="chat_message_menu_select">Jied ia ka jingthoh</string>
     <string name="chat_message_menu_details">Ki jingtip ba bniah</string>
+    <string name="chat_message_menu_star">Khlur</string>
+    <string name="chat_message_menu_unstar">Pynduh noh na ki khlur</string>
+    <string name="chat_message_starred_a11y">La pyni khlur</string>
     <string name="chat_message_details_title">Ki jingtip ba bniah jong ka khubor</string>
     <string name="chat_detail_from">Naduh</string>
     <string name="chat_detail_to">Sha</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Ki khubor na ki nombar ba la khang ki buhrieh bad kim pyntip ia phi .</string>
     <string name="blocked_unblock">Plie ia ka jingkhang</string>
     <string name="blocked_load_error">Ym lah ban load ia ki nombar ba la khang</string>
+    <string name="starred_title">La pyni khlur</string>
+    <string name="starred_empty_title">Ki khubor ba la buh khlur</string>
+    <string name="starred_empty_subtitle">Star ia ki khubor kiba kongsan ban shem ia ki hangne ​​kloi .</string>
+    <string name="starred_load_error">Ym lah ban load ia ki khubor ba la buh khlur</string>
 
     <string name="settings_title">Ki jingpynbeit</string>
     <string name="settings_section_appearance">Ka jingwan paw</string>
@@ -329,13 +337,4 @@ Ba la thoh: %4$d .</string>
     <string name="import_password_hint">Pynrung ia ka password ba la pyndonkam haba export ia kane ka file.</string>
     <string name="import_password_action">Plie ia ka jingkhang</string>
     <string name="import_wrong_password">Ka password kaba bakla lane ka file kaba la sniew</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

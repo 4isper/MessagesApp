@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Ilaliutijunnanngilara paippaaq</string>
     <string name="chat_attach_too_large">Titiqqaq angiluarmat MMS-mut</string>
     <string name="chat_attach_too_many">Amisuuluaqtut uigusimajut</string>
+    <string name="chat_drop_attachments">Titiqqait uvunga ililugit ilaliutilugit</string>
     <string name="chat_mms_placeholder">Tusagaksalirijikkut tusagaksangat (MMS)</string>
     <string name="chat_status_sending">Aullaqtittiniq</string>
     <string name="chat_status_sent">Naksiujjaq</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Aullaqtitaujuq tusagaksaq</string>
     <string name="chat_message_menu_select">Niruarlugu titiraqsimajuq</string>
     <string name="chat_message_menu_details">Ilulingit</string>
+    <string name="chat_message_menu_star">Ulluriaq</string>
+    <string name="chat_message_menu_unstar">Piiqtauluni nalunaikkutalingmit</string>
+    <string name="chat_message_starred_a11y">Siqinngujalik</string>
     <string name="chat_message_details_title">Tusagaksaup nalunaijaqsimaninga</string>
     <string name="chat_detail_from">Nakinngaarninga</string>
     <string name="chat_detail_to">Ikunga</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Titiqqait nuqqaqtitausimajunik naasautinik ijiqsimajut ammalu qaujikkainngilat ilingnik</string>
     <string name="blocked_unblock">Matuiqsiniq</string>
     <string name="blocked_load_error">Nuqqaqtitausimajut naasautit qaritaujarmuurunnalaunngilat</string>
+    <string name="starred_title">Siqinngujalik</string>
+    <string name="starred_empty_title">Nalunaikkutaqanngittut tusagaksat</string>
+    <string name="starred_empty_subtitle">Siqinngujaq pimmariujut tusagaksat nanijaukautigijunnaqullugit uvani</string>
+    <string name="starred_load_error">Tigusijunnalaunngilat siqinngujalingnik titiqqanik</string>
 
     <string name="settings_title">Aaqqiksimaningit</string>
     <string name="settings_section_appearance">Takunnarninga</string>
@@ -329,13 +337,4 @@ Titiraqsimanngittuq: %4$d</string>
     <string name="import_password_hint">Titirarlugu naqittagaq atuqtaujuq tujuitillutit taassuminga titiqqamik.</string>
     <string name="import_password_action">Matuiqsiluni</string>
     <string name="import_wrong_password">Tammaqsimajuq naqittagaq uvvaluunniit suraksimajuq paippaaq</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

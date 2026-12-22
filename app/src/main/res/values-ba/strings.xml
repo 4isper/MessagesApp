@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Файлды беркетеп булманы</string>
     <string name="chat_attach_too_large">Файл ММС өсөн бик ҙур</string>
     <string name="chat_attach_too_many">Артыҡ күп ҡушымталар</string>
+    <string name="chat_drop_attachments">Файлдарҙы бында беркетергә ташлағыҙ</string>
     <string name="chat_mms_placeholder">Медиа-хәбәр (ММС)</string>
     <string name="chat_status_sending">Ебәреү</string>
     <string name="chat_status_sent">Ебәрелгән</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Сығышлы хәбәр</string>
     <string name="chat_message_menu_select">Текст һайлау</string>
     <string name="chat_message_menu_details">Тулыраҡ мәғлүмәт</string>
+    <string name="chat_message_menu_star">Йондоҙ</string>
+    <string name="chat_message_menu_unstar">Йондоҙло урындан алып ташлау</string>
+    <string name="chat_message_starred_a11y">Йондоҙло</string>
     <string name="chat_message_details_title">Хәбәр тураһында мәғлүмәт</string>
     <string name="chat_detail_from">2012 йылдан.</string>
     <string name="chat_detail_to">К.</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Блокировкаланған номерҙарҙан килгән хәбәрҙәр йәшерен һәм һеҙгә хәбәр итмәйҙәр</string>
     <string name="blocked_unblock">Блокировканы асыу</string>
     <string name="blocked_load_error">Блокланған һандарҙы тейәп булманы</string>
+    <string name="starred_title">Йондоҙло</string>
+    <string name="starred_empty_title">Йондоҙло хәбәрҙәр юҡ</string>
+    <string name="starred_empty_subtitle">Йондоҙ мөһим хәбәрҙәр табырға, уларҙы бында тиҙ .</string>
+    <string name="starred_load_error">Йондоҙло хәбәрҙәрҙе тейәп булманы</string>
 
     <string name="settings_title">Көйләүҙәр</string>
     <string name="settings_section_appearance">Килеү</string>
@@ -329,13 +337,4 @@
     <string name="import_password_hint">Был файлды экспортлағанда ҡулланылған паролде индерегеҙ.</string>
     <string name="import_password_action">Блокировканы асыу</string>
     <string name="import_wrong_password">Яңылыш пароль йәки файл боҙолған</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

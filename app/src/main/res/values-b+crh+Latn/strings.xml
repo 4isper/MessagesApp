@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Faylnı qoşıp olamadı</string>
     <string name="chat_attach_too_large">Fayl MMS içün pek büyük</string>
     <string name="chat_attach_too_many">Pek çoq qoşmalar</string>
+    <string name="chat_drop_attachments">Fayllarnı qoşmaq içün mında taşla</string>
     <string name="chat_mms_placeholder">Media haberi (MMS) .</string>
     <string name="chat_status_sending">Yollamaq</string>
     <string name="chat_status_sent">Yiberildi</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Çıqış haberi</string>
     <string name="chat_message_menu_select">Metinni seçip alıñız</string>
     <string name="chat_message_menu_details">Tafsilâtlar</string>
+    <string name="chat_message_menu_star">Yıldız</string>
+    <string name="chat_message_menu_unstar">Yıldızlı yerden çıqarıñız</string>
+    <string name="chat_message_starred_a11y">Yıldızlı</string>
     <string name="chat_message_details_title">Haberniñ tafsilâtları</string>
     <string name="chat_detail_from">Itibaren</string>
     <string name="chat_detail_to">Qara</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Qapatılğan raqamlardan kelgen haberler gizli ve sizge haber etmeyler</string>
     <string name="blocked_unblock">Blokirovkanı açmaq</string>
     <string name="blocked_load_error">Qapatılğan raqamlarnı yüklep olamadı</string>
+    <string name="starred_title">Yıldızlı</string>
+    <string name="starred_empty_title">Yıldızlı haberler yoq</string>
+    <string name="starred_empty_subtitle">Müim haberlerni yıldızlap, olarnı mında tez tapmaq içün</string>
+    <string name="starred_load_error">Yıldızlı haberlerni yüklep olamadı</string>
 
     <string name="settings_title">Parametrler</string>
     <string name="settings_section_appearance">Peyda oluv</string>
@@ -329,13 +337,4 @@ Yazılmağan: %4$d</string>
     <string name="import_password_hint">Bu faylnı eksport etmek içün qullanılğan parolni kirsetiñiz.</string>
     <string name="import_password_action">Qulfnı aç</string>
     <string name="import_wrong_password">Yañlış parol ya da zararlanğan fayl</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Súbor sa nepodarilo pripojiť</string>
     <string name="chat_attach_too_large">Súbor je príliš veľký pre MMS</string>
     <string name="chat_attach_too_many">Príliš veľa príloh</string>
+    <string name="chat_drop_attachments">Sem presuňte súbory, ktoré chcete priložiť</string>
     <string name="chat_mms_placeholder">Mediálna správa (MMS)</string>
     <string name="chat_status_sending">Odosielanie</string>
     <string name="chat_status_sent">Odoslané</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Odchádzajúca správa</string>
     <string name="chat_message_menu_select">Vyberte text</string>
     <string name="chat_message_menu_details">Podrobnosti</string>
+    <string name="chat_message_menu_star">Star</string>
+    <string name="chat_message_menu_unstar">Odstrániť z označenia hviezdičkou</string>
+    <string name="chat_message_starred_a11y">Označené hviezdičkou</string>
     <string name="chat_message_details_title">Podrobnosti správy</string>
     <string name="chat_detail_from">Od</string>
     <string name="chat_detail_to">Komu</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Správy z blokovaných čísel sú skryté a neupozorňujú vás</string>
     <string name="blocked_unblock">Odblokovať</string>
     <string name="blocked_load_error">Nepodarilo sa načítať blokované čísla</string>
+    <string name="starred_title">Označené hviezdičkou</string>
+    <string name="starred_empty_title">Žiadne správy označené hviezdičkou</string>
+    <string name="starred_empty_subtitle">Označte si dôležité správy hviezdičkou, aby ste ich tu rýchlo našli</string>
+    <string name="starred_load_error">Správy označené hviezdičkou sa nepodarilo načítať</string>
 
     <string name="settings_title">Nastavenia</string>
     <string name="settings_section_appearance">Vzhľad</string>
@@ -329,13 +337,4 @@ Nezapísané: %4$d</string>
     <string name="import_password_hint">Zadajte heslo použité pri exporte tohto súboru.</string>
     <string name="import_password_action">Odomknúť</string>
     <string name="import_wrong_password">Nesprávne heslo alebo poškodený súbor</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

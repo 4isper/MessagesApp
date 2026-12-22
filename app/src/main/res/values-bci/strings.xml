@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Be kwlá faman file’n be sieman su</string>
     <string name="chat_attach_too_large">Fichier sɔ’n ti dan kpa naan w’a kwla fa MMS .</string>
     <string name="chat_attach_too_many">Like nga be fa wlɛ i nun’n, be sɔnnin kpa</string>
+    <string name="chat_drop_attachments">Fa fichier mun sie i wa naan w’a fa wlɛ i nun .</string>
     <string name="chat_mms_placeholder">Ndɛ nga be kan’n (MMS)</string>
     <string name="chat_status_sending">Be su sunman</string>
     <string name="chat_status_sent">Fawɔli</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Ndɛ ng’ɔ su kɔ’n</string>
     <string name="chat_message_menu_select">Fa ndɛ mma</string>
     <string name="chat_message_menu_details">I n\'ma</string>
+    <string name="chat_message_menu_star">N\'zrama</string>
+    <string name="chat_message_menu_unstar">Yrɛ nzraama’m be su</string>
+    <string name="chat_message_starred_a11y">Be fali nzraama mun</string>
     <string name="chat_message_details_title">Ndɛ’n i nun ndɛ’m be nun</string>
     <string name="chat_detail_from">Efafi\'n</string>
     <string name="chat_detail_to">I</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Ndɛ nga be fin nimero nga be tanninnin be’n be su’n, be fiali yɛ be boman su kleman wɔ</string>
     <string name="blocked_unblock">Tike</string>
     <string name="blocked_load_error">E kwlá faman nimero nga be tanninnin be’n</string>
+    <string name="starred_title">Be fali nzraama mun</string>
+    <string name="starred_empty_title">Ndɛ nga be klɛli be su’n, be nunman lɛ</string>
+    <string name="starred_empty_subtitle">Nzɔliɛ ndɛ cinnjin’m be su naan w’a wun be ndɛndɛ wa .</string>
+    <string name="starred_load_error">Ɔ kwlá faman ndɛ nga be klɛ be su’n</string>
 
     <string name="settings_title">Paramɛtri</string>
     <string name="settings_section_appearance">Iwafa n\'ga eti</string>
@@ -329,13 +337,4 @@ Be klɛmɛn i: %4$d .</string>
     <string name="import_password_hint">Kɛ á fá file sɔ’n kɔ́ lika’n, klɛ ndɛ nga be fa di junman’n.</string>
     <string name="import_password_action">Tike anuan’n</string>
     <string name="import_wrong_password">Mot de passe ng\'ɔ timan kpa\'n annzɛ file ng\'ɔ sacili\'n</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

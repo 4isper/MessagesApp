@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">File do̠ baṅ lagao̠ daṛe̠aḱa</string>
     <string name="chat_attach_too_large">MMS lạgit̕ file do̠ ạḍi maraṅ gea</string>
     <string name="chat_attach_too_many">Adi gan attachment</string>
+    <string name="chat_drop_attachments">File ko nonde lagao lagid</string>
     <string name="chat_mms_placeholder">Miḍia kho̱bo̱r (MMS)</string>
     <string name="chat_status_sending">Kol et’ kana</string>
     <string name="chat_status_sent">Kolna</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Bahre̱ senọk’ sombad</string>
     <string name="chat_message_menu_select">O̠l bachao me̠</string>
     <string name="chat_message_menu_details">Bibo̱ro̱n</string>
+    <string name="chat_message_menu_star">Ipil</string>
+    <string name="chat_message_menu_unstar">Stared khon hatao</string>
+    <string name="chat_message_starred_a11y">Sitara lagao</string>
     <string name="chat_message_details_title">Sandes reak’ beora</string>
     <string name="chat_detail_from">Khon</string>
     <string name="chat_detail_to">Te</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Block akan nombor khon message do ạḍi jạruṛ gea ar baṅ baḍaeok̕ kana</string>
     <string name="blocked_unblock">Unblok me̱</string>
     <string name="blocked_load_error">Block akan nombor ko bang load dareyag aa</string>
+    <string name="starred_title">Sitara lagao</string>
+    <string name="starred_empty_title">Stared sandes bang</string>
+    <string name="starred_empty_subtitle">Star jạruṛanak̕ sandes ko no̠ṇde̠ usạrate ńam lạgit̕</string>
+    <string name="starred_load_error">Star akan sandes bang load dareyag aa</string>
 
     <string name="settings_title">Seṭing</string>
     <string name="settings_section_appearance">Udugo̱k̕</string>
@@ -329,13 +337,4 @@ Baṅ ol akana: %4$d</string>
     <string name="import_password_hint">Noa file ạkhriń okte beohar akan password ol me.</string>
     <string name="import_password_action">Talk jhić me̱</string>
     <string name="import_wrong_password">Bạṛic̕ password se̠ hạṭiń akan file</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

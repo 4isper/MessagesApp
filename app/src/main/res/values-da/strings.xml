@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Kunne ikke vedhæfte filen</string>
     <string name="chat_attach_too_large">Filen er for stor til MMS</string>
     <string name="chat_attach_too_many">For mange vedhæftede filer</string>
+    <string name="chat_drop_attachments">Slip filer her for at vedhæfte</string>
     <string name="chat_mms_placeholder">Mediebesked (MMS)</string>
     <string name="chat_status_sending">Sender</string>
     <string name="chat_status_sent">Sendt</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Udgående besked</string>
     <string name="chat_message_menu_select">Vælg tekst</string>
     <string name="chat_message_menu_details">Detaljer</string>
+    <string name="chat_message_menu_star">Stjerne</string>
+    <string name="chat_message_menu_unstar">Fjern fra stjernemarkeret</string>
+    <string name="chat_message_starred_a11y">Stjernemarkeret</string>
     <string name="chat_message_details_title">Besked detaljer</string>
     <string name="chat_detail_from">Fra</string>
     <string name="chat_detail_to">Til</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Beskeder fra blokerede numre er skjult og giver dig ikke besked</string>
     <string name="blocked_unblock">Fjern blokering</string>
     <string name="blocked_load_error">Blokerede numre kunne ikke indlæses</string>
+    <string name="starred_title">Stjernemarkeret</string>
+    <string name="starred_empty_title">Ingen stjernemarkerede beskeder</string>
+    <string name="starred_empty_subtitle">Stjernemarkér vigtige beskeder for hurtigt at finde dem her</string>
+    <string name="starred_load_error">Kunne ikke indlæse stjernemarkerede beskeder</string>
 
     <string name="settings_title">Indstillinger</string>
     <string name="settings_section_appearance">Udseende</string>
@@ -329,13 +337,4 @@ Ikke skrevet: %4$d</string>
     <string name="import_password_hint">Indtast adgangskoden, der blev brugt ved eksport af denne fil.</string>
     <string name="import_password_action">Lås op</string>
     <string name="import_wrong_password">Forkert adgangskode eller beskadiget fil</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

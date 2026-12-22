@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Hatina kukwanisa kubairira faira</string>
     <string name="chat_attach_too_large">Iro faira rakakurisa ku MMS</string>
     <string name="chat_attach_too_many">Zvakanamirwa zvakawandisa</string>
+    <string name="chat_drop_attachments">Donhedza mafaera pano kuti ubatanidze</string>
     <string name="chat_mms_placeholder">Media meseji (MMS)</string>
     <string name="chat_status_sending">Sending</string>
     <string name="chat_status_sent">Sent</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Inobuda meseji</string>
     <string name="chat_message_menu_select">Sarudza mavara</string>
     <string name="chat_message_menu_details">Details</string>
+    <string name="chat_message_menu_star">Star</string>
+    <string name="chat_message_menu_unstar">Bvisa pane zvine nyenyedzi</string>
+    <string name="chat_message_starred_a11y">Ane nyeredzi</string>
     <string name="chat_message_details_title">Mashoko emharidzo</string>
     <string name="chat_detail_from">Kubva</string>
     <string name="chat_detail_to">To</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Mameseji kubva kunhamba dzakavharwa akavigwa uye haakuzivise</string>
     <string name="blocked_unblock">Vhura</string>
     <string name="blocked_load_error">Hatina kukwanisa kuburitsa nhamba dzakavharwa</string>
+    <string name="starred_title">Ane nyeredzi</string>
+    <string name="starred_empty_title">Hapana mameseji ane nyenyedzi</string>
+    <string name="starred_empty_subtitle">Nyora meseji dzakakosha kuti uvawane pano nekukurumidza</string>
+    <string name="starred_load_error">Hatina kukwanisa kuisa mameseji ane nyenyedzi</string>
 
     <string name="settings_title">Settings</string>
     <string name="settings_section_appearance">Chitarisiko</string>
@@ -329,13 +337,4 @@ Hazvina kunyorwa: %4$d</string>
     <string name="import_password_hint">Isa password inoshandiswa paunenge uchitumira kunze faira iri.</string>
     <string name="import_password_action">Kiinura</string>
     <string name="import_wrong_password">Pasiwedhi isiriyo kana faira rakakuvadzwa</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

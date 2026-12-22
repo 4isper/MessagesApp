@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">ഫയൽ അറ്റാച്ചുചെയ്യാനായില്ല</string>
     <string name="chat_attach_too_large">ഫയൽ MMS-ന് വളരെ വലുതാണ്</string>
     <string name="chat_attach_too_many">വളരെയധികം അറ്റാച്ച്‌മെൻ്റുകൾ</string>
+    <string name="chat_drop_attachments">അറ്റാച്ചുചെയ്യാൻ ഫയലുകൾ ഇവിടെ ഡ്രോപ്പ് ചെയ്യുക</string>
     <string name="chat_mms_placeholder">മീഡിയ സന്ദേശം (MMS)</string>
     <string name="chat_status_sending">അയയ്ക്കുന്നു</string>
     <string name="chat_status_sent">അയച്ചു</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">ഔട്ട്ഗോയിംഗ് സന്ദേശം</string>
     <string name="chat_message_menu_select">ടെക്സ്റ്റ് തിരഞ്ഞെടുക്കുക</string>
     <string name="chat_message_menu_details">വിശദാംശങ്ങൾ</string>
+    <string name="chat_message_menu_star">നക്ഷത്രം</string>
+    <string name="chat_message_menu_unstar">നക്ഷത്രചിഹ്നത്തിൽ നിന്ന് നീക്കം ചെയ്യുക</string>
+    <string name="chat_message_starred_a11y">നക്ഷത്രമിട്ടു</string>
     <string name="chat_message_details_title">സന്ദേശ വിശദാംശങ്ങൾ</string>
     <string name="chat_detail_from">നിന്ന്</string>
     <string name="chat_detail_to">ലേക്ക്</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">ബ്ലോക്ക് ചെയ്‌ത നമ്പറുകളിൽ നിന്നുള്ള സന്ദേശങ്ങൾ മറച്ചിരിക്കുന്നു, നിങ്ങളെ അറിയിക്കരുത്</string>
     <string name="blocked_unblock">തടഞ്ഞത് മാറ്റുക</string>
     <string name="blocked_load_error">ബ്ലോക്ക് ചെയ്‌ത നമ്പറുകൾ ലോഡ് ചെയ്യാനായില്ല</string>
+    <string name="starred_title">നക്ഷത്രമിട്ടു</string>
+    <string name="starred_empty_title">നക്ഷത്രചിഹ്നമിട്ട സന്ദേശങ്ങളൊന്നുമില്ല</string>
+    <string name="starred_empty_subtitle">പ്രധാനപ്പെട്ട സന്ദേശങ്ങൾ ഇവിടെ വേഗത്തിൽ കണ്ടെത്തുന്നതിന് നക്ഷത്ര ചിഹ്നമിടുക</string>
+    <string name="starred_load_error">നക്ഷത്രചിഹ്നമിട്ട സന്ദേശങ്ങൾ ലോഡ് ചെയ്യാനായില്ല</string>
 
     <string name="settings_title">ക്രമീകരണങ്ങൾ</string>
     <string name="settings_section_appearance">രൂപഭാവം</string>
@@ -329,13 +337,4 @@
     <string name="import_password_hint">ഈ ഫയൽ എക്‌സ്‌പോർട്ട് ചെയ്യുമ്പോൾ ഉപയോഗിക്കുന്ന പാസ്‌വേഡ് നൽകുക.</string>
     <string name="import_password_action">അൺലോക്ക് ചെയ്യുക</string>
     <string name="import_wrong_password">തെറ്റായ പാസ്‌വേഡ് അല്ലെങ്കിൽ കേടായ ഫയൽ</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

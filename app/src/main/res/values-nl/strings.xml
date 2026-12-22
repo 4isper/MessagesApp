@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Kan het bestand niet bijvoegen</string>
     <string name="chat_attach_too_large">Het bestand is te groot voor MMS</string>
     <string name="chat_attach_too_many">Te veel bijlagen</string>
+    <string name="chat_drop_attachments">Zet hier bestanden neer om bij te voegen</string>
     <string name="chat_mms_placeholder">Mediabericht (MMS)</string>
     <string name="chat_status_sending">Verzenden</string>
     <string name="chat_status_sent">Verstuurd</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Uitgaand bericht</string>
     <string name="chat_message_menu_select">Selecteer tekst</string>
     <string name="chat_message_menu_details">Details</string>
+    <string name="chat_message_menu_star">Ster</string>
+    <string name="chat_message_menu_unstar">Verwijderen uit met ster</string>
+    <string name="chat_message_starred_a11y">Met ster</string>
     <string name="chat_message_details_title">Berichtdetails</string>
     <string name="chat_detail_from">Van</string>
     <string name="chat_detail_to">Naar</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Berichten van geblokkeerde nummers zijn verborgen en brengen u niet op de hoogte</string>
     <string name="blocked_unblock">Deblokkeren</string>
     <string name="blocked_load_error">Kan geblokkeerde nummers niet laden</string>
+    <string name="starred_title">Met ster</string>
+    <string name="starred_empty_title">Geen berichten met ster</string>
+    <string name="starred_empty_subtitle">Geef belangrijke berichten een ster om ze hier snel terug te vinden</string>
+    <string name="starred_load_error">Kan berichten met ster niet laden</string>
 
     <string name="settings_title">Instellingen</string>
     <string name="settings_section_appearance">Verschijning</string>
@@ -329,13 +337,4 @@ Niet geschreven: %4$d</string>
     <string name="import_password_hint">Voer het wachtwoord in dat is gebruikt bij het exporteren van dit bestand.</string>
     <string name="import_password_action">Ontgrendelen</string>
     <string name="import_wrong_password">Verkeerd wachtwoord of beschadigd bestand</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

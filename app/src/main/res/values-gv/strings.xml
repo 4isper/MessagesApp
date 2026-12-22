@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Cha dod y coadan y chur stiagh</string>
     <string name="chat_attach_too_large">Ta\'n coadan ro mhor son MMS</string>
     <string name="chat_attach_too_many">Ro mooar dy lioaryn</string>
+    <string name="chat_drop_attachments">Drop coadanyn shoh dy chur rish</string>
     <string name="chat_mms_placeholder">Teaghlagh y mhean (MMS)</string>
     <string name="chat_status_sending">Cur</string>
     <string name="chat_status_sent">Currit</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Teaghlagh goll magh</string>
     <string name="chat_message_menu_select">Rogh text</string>
     <string name="chat_message_menu_details">Bun</string>
+    <string name="chat_message_menu_star">Cowraghey lesh rollageyn</string>
+    <string name="chat_message_menu_unstar">Cur magh ass steat</string>
+    <string name="chat_message_starred_a11y">Steyrt</string>
     <string name="chat_message_details_title">Mion-ghooishyn teacht</string>
     <string name="chat_detail_from">Jeh</string>
     <string name="chat_detail_to">Stand</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Ta teachtyn veih uimhreyn taitnyssagh follit as cha nel ad cur fys dhyt</string>
     <string name="blocked_unblock">Fosley</string>
     <string name="blocked_load_error">Cha b\'aashagh lhoobanyn blockit y lhoobey</string>
+    <string name="starred_title">Steyrt</string>
+    <string name="starred_empty_title">Cha nel teachtyn steyrt</string>
+    <string name="starred_empty_subtitle">Star teachtyn pointit dy gheddyn ad shoh dy hrooid</string>
+    <string name="starred_load_error">Cha b\'aashagh teachtyn steyr y lhoobey</string>
 
     <string name="settings_title">Roishtyn</string>
     <string name="settings_section_appearance">Caslys</string>
@@ -329,13 +337,4 @@ Cha nel eh scruit: %4$d</string>
     <string name="import_password_hint">Cur stiagh y fockle-faarkey t\'er ny h-ussaghey tra t\'ou uss export y file shoh.</string>
     <string name="import_password_action">Fosley</string>
     <string name="import_wrong_password">Fockle-faarkey neu-ghooghyssagh ny coadan doaltattym</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

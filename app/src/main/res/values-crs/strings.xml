@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">pa ti kapab atas sa dosye</string>
     <string name="chat_attach_too_large">The file is too large for MMS</string>
     <string name="chat_attach_too_many">tro bokou latasman</string>
+    <string name="chat_drop_attachments">met bann dosye isi pou atase</string>
     <string name="chat_mms_placeholder">Mesaz medya (MMS)</string>
     <string name="chat_status_sending">pe anvoye</string>
     <string name="chat_status_sent">Anvoye</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Mesaz sorti</string>
     <string name="chat_message_menu_select">selekte teks</string>
     <string name="chat_message_menu_details">Detay</string>
+    <string name="chat_message_menu_star">Zetwal</string>
+    <string name="chat_message_menu_unstar">retir dan zetwal</string>
+    <string name="chat_message_starred_a11y">avek zetwal</string>
     <string name="chat_message_details_title">detay mesaz</string>
     <string name="chat_detail_from">Sorti kot</string>
     <string name="chat_detail_to">Kot</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">bann mesaz sorti kot bann nimero bloke i ganny kasyet e pa notifye ou</string>
     <string name="blocked_unblock">deblok</string>
     <string name="blocked_load_error">pa ti kapab load bann nimero bloke</string>
+    <string name="starred_title">avek zetwal</string>
+    <string name="starred_empty_title">napa mesaz avek zetwal</string>
+    <string name="starred_empty_subtitle">Star bann mesaz enportan pou trouv zot isi vitman</string>
+    <string name="starred_load_error">pa ti kapab load bann mesaz avek zetwal</string>
 
     <string name="settings_title">Laranzman</string>
     <string name="settings_section_appearance">Laparans</string>
@@ -329,13 +337,4 @@ pa\'n ganny ekrir: %4$d</string>
     <string name="import_password_hint">Fer antre sa mo pas ki\'n ganny servi ler ou pe eksport sa dosye.</string>
     <string name="import_password_action">deblok</string>
     <string name="import_wrong_password">move mo pas oubyen dosye andomaze</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

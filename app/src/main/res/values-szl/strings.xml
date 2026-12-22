@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Niy mōg prziłōnczyć pliku</string>
     <string name="chat_attach_too_large">Plik je za srogi do MMS</string>
     <string name="chat_attach_too_many">Za moc prziłōnczyń</string>
+    <string name="chat_drop_attachments">Ôdciepnij tutaj pliki, coby prziłōnczyć</string>
     <string name="chat_mms_placeholder">Wiadōmość medialno (MMS)</string>
     <string name="chat_status_sending">Wysyłanie</string>
     <string name="chat_status_sent">Posłany</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Wychodzōnco wiadōmość</string>
     <string name="chat_message_menu_select">Wybierz tekst</string>
     <string name="chat_message_menu_details">Detale</string>
+    <string name="chat_message_menu_star">Gwiozda</string>
+    <string name="chat_message_menu_unstar">Usuń z gwiozdōw</string>
+    <string name="chat_message_starred_a11y">Gwiozdōm</string>
     <string name="chat_message_details_title">Ôsobliwości wiadōmości</string>
     <string name="chat_detail_from">Z</string>
     <string name="chat_detail_to">Do</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Wiadōmości z zablokowanych numerōw sōm skryte i niy powiadomiajōm ci</string>
     <string name="blocked_unblock">Ôdblokowanie</string>
     <string name="blocked_load_error">Niy mōg załadować zablokowanych numerōw</string>
+    <string name="starred_title">Gwiozdōm</string>
+    <string name="starred_empty_title">Brak wiadōmości z gwiozdōm</string>
+    <string name="starred_empty_subtitle">Gwiozda ważne kōmunikaty, coby je wartko znojś tutaj</string>
+    <string name="starred_load_error">Niy mōg załadować kōmunikatōw z gwiozdōm</string>
 
     <string name="settings_title">Ustawiynia</string>
     <string name="settings_section_appearance">Wyglōnd</string>
@@ -329,13 +337,4 @@ Niy zapisane: %4$d</string>
     <string name="import_password_hint">Wkludź hasło użyte przi eksportowaniu tego pliku.</string>
     <string name="import_password_action">Ôdblokowanie</string>
     <string name="import_wrong_password">Niywłaściwe hasło abo zniszczōny plik</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

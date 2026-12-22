@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">I nɔ bin ebul fɔ ataya di fayl</string>
     <string name="chat_attach_too_large">Di fayl tu big fɔ MMS</string>
     <string name="chat_attach_too_many">Tumɔs atakshɔn dɛn</string>
+    <string name="chat_drop_attachments">Drɔp fayl dɛn ya fɔ ataya</string>
     <string name="chat_mms_placeholder">Midia mɛsej (MMS) .</string>
     <string name="chat_status_sending">Fɔ sɛn</string>
     <string name="chat_status_sent">Bin sɛn</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Mesej we de kɔmɔt na do</string>
     <string name="chat_message_menu_select">Pik di tɛks</string>
     <string name="chat_message_menu_details">Tin dɛn</string>
+    <string name="chat_message_menu_star">Sta</string>
+    <string name="chat_message_menu_unstar">Rimov frɔm we gɛt sta dɛn</string>
+    <string name="chat_message_starred_a11y">Na sta dɛn gɛt di sta dɛn</string>
     <string name="chat_message_details_title">Di ditel dɛn bɔt di mɛsej</string>
     <string name="chat_detail_from">Frɔm</string>
     <string name="chat_detail_to">To</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Mɛsej dɛn frɔm nɔmba dɛn we dɛn dɔn blok, dɛn kin ayd ɛn dɛn nɔ kin notis yu</string>
     <string name="blocked_unblock">Unblock</string>
     <string name="blocked_load_error">Nɔ bin ebul fɔ lod nɔmba dɛn we dɛn dɔn blok</string>
+    <string name="starred_title">Na sta dɛn gɛt di sta dɛn</string>
+    <string name="starred_empty_title">Nɔ mɛsej dɛn we gɛt sta dɛn</string>
+    <string name="starred_empty_subtitle">Star impɔtant mɛsej dɛn fɔ fɛn dɛn ya kwik kwik wan</string>
+    <string name="starred_load_error">I nɔ bin ebul fɔ lod mɛsej dɛn we gɛt sta</string>
 
     <string name="settings_title">Sɛtin dɛn we dɛn dɔn mek</string>
     <string name="settings_section_appearance">Aw a luk</string>
@@ -329,13 +337,4 @@ Nɔ rayt: %4$d</string>
     <string name="import_password_hint">Ɛntay di paswɔd we yu yuz we yu de ɛkspɔtɔt dis fayl.</string>
     <string name="import_password_action">Unlock</string>
     <string name="import_wrong_password">Rɔng paswɔd ɔ fayl we dɔn pwɛl</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

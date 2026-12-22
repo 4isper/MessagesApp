@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Tingakwaniska yayi kuŵika fayilo</string>
     <string name="chat_attach_too_large">Fayilo iyi njikuru chomene kuti yiŵe ya MMS</string>
     <string name="chat_attach_too_many">Vinthu vinandi vyakuŵikika pamoza</string>
+    <string name="chat_drop_attachments">Lekani mafayilo apa kuti muŵikepo</string>
     <string name="chat_mms_placeholder">Uthenga wakupharazga (MMS)</string>
     <string name="chat_status_sending">Kutuma</string>
     <string name="chat_status_sent">Tuma</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Uthenga wakufumira</string>
     <string name="chat_message_menu_select">Sankhani mazgu</string>
     <string name="chat_message_menu_details">Dongosolo</string>
+    <string name="chat_message_menu_star">Nyenyezi</string>
+    <string name="chat_message_menu_unstar">Fumiskanipo pa nyenyezi</string>
+    <string name="chat_message_starred_a11y">Nyenyezi</string>
     <string name="chat_message_details_title">Uthenga</string>
     <string name="chat_detail_from">Kufuma</string>
     <string name="chat_detail_to">Ku</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Mauthenga ghakufuma ku manambara agho ghakanizgika ghakubisika ndipo ghakumumanyiskani yayi</string>
     <string name="blocked_unblock">Julani</string>
     <string name="blocked_load_error">Kutondeka kuŵika manambala agho ghakanizgika</string>
+    <string name="starred_title">Nyenyezi</string>
+    <string name="starred_empty_title">Palije mauthenga gha nyenyezi</string>
+    <string name="starred_empty_subtitle">Nyenyezi mauthenga ghakuzirwa kuti muŵasange pano mwaluŵiro</string>
+    <string name="starred_load_error">Kutondeka kuŵika mauthenga gha nyenyezi</string>
 
     <string name="settings_title">Vyakunozga</string>
     <string name="settings_section_appearance">Kaonekelo</string>
@@ -329,13 +337,4 @@ Kulembeka yayi: %4$d</string>
     <string name="import_password_hint">Lembani pasiwedi iyo mukugwiliskira ntchito para mukutumizga fayilo iyi.</string>
     <string name="import_password_action">Julani</string>
     <string name="import_wrong_password">Password yakubudika panji fayilo yakunangika</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

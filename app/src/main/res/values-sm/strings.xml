@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Le mafai ona fa\'apipi\'i le faila</string>
     <string name="chat_attach_too_large">E telē tele le faila mo MMS</string>
     <string name="chat_attach_too_many">Tele naua mea fa\'apipi\'i</string>
+    <string name="chat_drop_attachments">Tu\'u faila iinei e fa\'apipi\'i</string>
     <string name="chat_mms_placeholder">Fe\'au fa\'asalalau (MMS)</string>
     <string name="chat_status_sending">Auina atu</string>
     <string name="chat_status_sent">Auina atu</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Feau alu atu</string>
     <string name="chat_message_menu_select">Filifili tusitusiga</string>
     <string name="chat_message_menu_details">Fa\'amatalaga</string>
+    <string name="chat_message_menu_star">Fetu</string>
+    <string name="chat_message_menu_unstar">Aveese mai le fa\'ailoga fetu</string>
+    <string name="chat_message_starred_a11y">Fetu</string>
     <string name="chat_message_details_title">Fa\'amatalaga fe\'au</string>
     <string name="chat_detail_from">Mai</string>
     <string name="chat_detail_to">I</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">O fe\'au mai numera poloka e natia ma e le logoina oe</string>
     <string name="blocked_unblock">Tatala</string>
     <string name="blocked_load_error">Le mafai ona utaina numera poloka</string>
+    <string name="starred_title">Fetu</string>
+    <string name="starred_empty_title">Leai ni fe\'au fa\'ailoga fetu</string>
+    <string name="starred_empty_subtitle">Fetu fe\'au taua e maua vave ai iinei</string>
+    <string name="starred_load_error">Le mafai ona uta fe\'au fa\'afetu</string>
 
     <string name="settings_title">Fa\'atonu</string>
     <string name="settings_section_appearance">Fa\'aaliga</string>
@@ -329,13 +337,4 @@ E le\'i tusia: %4$d</string>
     <string name="import_password_hint">Ulufale le upu fa\'aoga na fa\'aaoga pe a la\'uina atu le faila lea.</string>
     <string name="import_password_action">Tatala</string>
     <string name="import_wrong_password">Sese upu faataga po o se faila ua faaleagaina</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Ekki tókst að hengja skrána við</string>
     <string name="chat_attach_too_large">Skráin er of stór fyrir MMS</string>
     <string name="chat_attach_too_many">Of mörg viðhengi</string>
+    <string name="chat_drop_attachments">Slepptu skrám hér til að hengja við</string>
     <string name="chat_mms_placeholder">Fjölmiðlaskilaboð (MMS)</string>
     <string name="chat_status_sending">Sendir</string>
     <string name="chat_status_sent">Sent</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Sendandi skilaboð</string>
     <string name="chat_message_menu_select">Veldu texta</string>
     <string name="chat_message_menu_details">Upplýsingar</string>
+    <string name="chat_message_menu_star">Stjarna</string>
+    <string name="chat_message_menu_unstar">Fjarlægja úr stjörnumerkt</string>
+    <string name="chat_message_starred_a11y">Stjörnumerkt</string>
     <string name="chat_message_details_title">Upplýsingar um skilaboð</string>
     <string name="chat_detail_from">Frá</string>
     <string name="chat_detail_to">Til</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Skilaboð frá læstum númerum eru falin og láta þig ekki vita</string>
     <string name="blocked_unblock">Opna fyrir bann</string>
     <string name="blocked_load_error">Ekki tókst að hlaða læst númer</string>
+    <string name="starred_title">Stjörnumerkt</string>
+    <string name="starred_empty_title">Engin stjörnumerkt skilaboð</string>
+    <string name="starred_empty_subtitle">Stjörnumerki mikilvæg skilaboð til að finna þau hér fljótt</string>
+    <string name="starred_load_error">Ekki tókst að hlaða stjörnumerktum skilaboðum</string>
 
     <string name="settings_title">Stillingar</string>
     <string name="settings_section_appearance">Útlit</string>
@@ -329,13 +337,4 @@ Ekki skrifað: %4$d</string>
     <string name="import_password_hint">Sláðu inn lykilorðið sem notað er við útflutning á þessari skrá.</string>
     <string name="import_password_action">Opnaðu</string>
     <string name="import_wrong_password">Rangt lykilorð eða skemmd skrá</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Teu tiasa ngagantelkeun file</string>
     <string name="chat_attach_too_large">Berkasna ageung teuing kanggo MMS</string>
     <string name="chat_attach_too_many">Loba teuing kantétan</string>
+    <string name="chat_drop_attachments">Leupaskeun file di dieu pikeun ngagantelkeun</string>
     <string name="chat_mms_placeholder">Pesen média (MMS)</string>
     <string name="chat_status_sending">Ngirimkeun</string>
     <string name="chat_status_sent">Dikirim</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Talatah kaluar</string>
     <string name="chat_message_menu_select">Pilih téks</string>
     <string name="chat_message_menu_details">Rincian</string>
+    <string name="chat_message_menu_star">Béntang</string>
+    <string name="chat_message_menu_unstar">Cabut tina dibéntangan</string>
+    <string name="chat_message_starred_a11y">Dibéntangan</string>
     <string name="chat_message_details_title">Rincian pesen</string>
     <string name="chat_detail_from">Ti</string>
     <string name="chat_detail_to">Ka</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Pesen ti nomer anu diblokir disumputkeun sareng henteu ngabéjaan anjeun</string>
     <string name="blocked_unblock">Buka blokir</string>
     <string name="blocked_load_error">Teu tiasa ngamuat nomer anu diblokir</string>
+    <string name="starred_title">Dibéntangan</string>
+    <string name="starred_empty_title">Taya seratan dibéntangan</string>
+    <string name="starred_empty_subtitle">Béntang pesen penting pikeun mendakanana di dieu gancang</string>
+    <string name="starred_load_error">Teu tiasa ngamuat pesen anu dibéntangan</string>
 
     <string name="settings_title">Setélan</string>
     <string name="settings_section_appearance">Penampilan</string>
@@ -329,13 +337,4 @@ Teu ditulis: %4$d</string>
     <string name="import_password_hint">Lebetkeun kecap akses anu dianggo nalika ngékspor file ieu.</string>
     <string name="import_password_action">Muka konci</string>
     <string name="import_wrong_password">Sandi salah atanapi file ruksak</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

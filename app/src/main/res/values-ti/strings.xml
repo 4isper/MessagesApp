@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">ነቲ ፋይል ከተሓሕዞ ኣይከኣለን</string>
     <string name="chat_attach_too_large">እቲ ፋይል ንኤምኤምኤስ ኣዝዩ ዓቢ እዩ።</string>
     <string name="chat_attach_too_many">ብዙሕ ምትእስሳር</string>
+    <string name="chat_drop_attachments">ንኽትተሓሓዝ ፋይላት ኣብዚ ኣውድቕ</string>
     <string name="chat_mms_placeholder">መልእኽቲ ሚድያ (MMS)</string>
     <string name="chat_status_sending">ምልኣኽ</string>
     <string name="chat_status_sent">ተላኢኹ</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">ዝወጽእ መልእኽቲ</string>
     <string name="chat_message_menu_select">ጽሑፍ ምረጽ</string>
     <string name="chat_message_menu_details">ዝርዝራት</string>
+    <string name="chat_message_menu_star">ኮኾብ</string>
+    <string name="chat_message_menu_unstar">ካብ ኮኾብ ዘለዎ ኣውጽእዎ።</string>
+    <string name="chat_message_starred_a11y">ኮኾብ ዘለዎ</string>
     <string name="chat_message_details_title">ዝርዝር መልእኽቲ</string>
     <string name="chat_detail_from">ካብ</string>
     <string name="chat_detail_to">ናብ</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">ካብ ዝተዓጽዉ ቁጽርታት ዝመጽእ መልእኽቲ ተሓቢኡ ስለዘሎ ኣየፍልጠካን እዩ።</string>
     <string name="blocked_unblock">Unblock ምግባር</string>
     <string name="blocked_load_error">ዝተዓጽዉ ቁጽርታት ክጽዕን ኣይከኣለን</string>
+    <string name="starred_title">ኮኾብ ዘለዎ</string>
+    <string name="starred_empty_title">ኮኾብ ዘለዎ መልእኽቲ የለን</string>
+    <string name="starred_empty_subtitle">ኣብዚ ብቕልጡፍ ንምርካብ ኣገደስቲ መልእኽትታት ኮኾብ</string>
+    <string name="starred_load_error">ኮኾብ ዘለዎም መልእኽትታት ክጽዕን ኣይከኣለን</string>
 
     <string name="settings_title">ቅጥዕታት</string>
     <string name="settings_section_appearance">ቁመና</string>
@@ -329,13 +337,4 @@
     <string name="import_password_hint">ነዚ ፋይል ናብ ወጻኢ ክትሰድድ ከለኻ እትጥቀመሉ ፓስዎርድ ኣእቱ።</string>
     <string name="import_password_action">ምኽፋት።</string>
     <string name="import_wrong_password">ጌጋ ፓስዎርድ ወይ ዝተበላሸወ ፋይል</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

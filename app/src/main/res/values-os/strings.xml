@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Файл баиу кæнын нæ бантыст</string>
     <string name="chat_attach_too_large">Файл у æгæр стыр MMS-æн</string>
     <string name="chat_attach_too_many">Æгæр бирæ æфтауцтæ</string>
+    <string name="chat_drop_attachments">Æрæвæрут файлтæ ам, цæмæй сæ бафидар кæнат</string>
     <string name="chat_mms_placeholder">Медиа-хъусынгæнинаг (MMS)</string>
     <string name="chat_status_sending">Æрвитын</string>
     <string name="chat_status_sent">Æрвыстгонд</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Цæугæ хъусынгæнинаг</string>
     <string name="chat_message_menu_select">Текст равзарын</string>
     <string name="chat_message_menu_details">Лыстæг хабæрттæ</string>
+    <string name="chat_message_menu_star">Стъалы</string>
+    <string name="chat_message_menu_unstar">Стъалытæй аиуварс кæнын</string>
+    <string name="chat_message_starred_a11y">Стъалытæ</string>
     <string name="chat_message_details_title">Фыстæджы лыстæгдзинæдтæ</string>
     <string name="chat_detail_from">Уæдæ</string>
     <string name="chat_detail_to">Цæмæй</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Блокиргонд номырты хъусынгæнинæгтæ сты æмбæхст æмæ дын нæ хъусын кæнынц</string>
     <string name="blocked_unblock">Раблокир кæнын</string>
     <string name="blocked_load_error">Нæ бантыст æрбакæнын æхгæд нымæцтæ</string>
+    <string name="starred_title">Стъалытæ</string>
+    <string name="starred_empty_title">Нæй стъалыджын хъусынгæнинæгтæ</string>
+    <string name="starred_empty_subtitle">Ахсджиаг хъусынгæнинæгтæ нысан кæнут, цæмæй сæ ам тагъд ссарат</string>
+    <string name="starred_load_error">Стъалытæй нысангонд хъусынгæнинæгтæ æрбахæссын нæ бантыст</string>
 
     <string name="settings_title">Параметртæ</string>
     <string name="settings_section_appearance">Фæзынд</string>
@@ -329,13 +337,4 @@
     <string name="import_password_hint">Бафыссут пароль, кæцыйæ спайда кодтат ацы файл экспорт кæнгæйæ.</string>
     <string name="import_password_action">Рагом кæнын</string>
     <string name="import_wrong_password">Рæдыд пароль кæнæ хъыгдард файл</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

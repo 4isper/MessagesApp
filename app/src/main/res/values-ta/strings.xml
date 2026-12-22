@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">கோப்பை இணைக்க முடியவில்லை</string>
     <string name="chat_attach_too_large">கோப்பு MMSக்கு மிகவும் பெரிதாக உள்ளது</string>
     <string name="chat_attach_too_many">பல இணைப்புகள்</string>
+    <string name="chat_drop_attachments">இணைக்க கோப்புகளை இங்கே விடவும்</string>
     <string name="chat_mms_placeholder">மீடியா செய்தி (MMS)</string>
     <string name="chat_status_sending">அனுப்புகிறது</string>
     <string name="chat_status_sent">அனுப்பப்பட்டது</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">வெளிச்செல்லும் செய்தி</string>
     <string name="chat_message_menu_select">உரையைத் தேர்ந்தெடுக்கவும்</string>
     <string name="chat_message_menu_details">விவரங்கள்</string>
+    <string name="chat_message_menu_star">நட்சத்திரம்</string>
+    <string name="chat_message_menu_unstar">நட்சத்திரமிட்டதிலிருந்து அகற்று</string>
+    <string name="chat_message_starred_a11y">நட்சத்திரமிட்டது</string>
     <string name="chat_message_details_title">செய்தி விவரங்கள்</string>
     <string name="chat_detail_from">இருந்து</string>
     <string name="chat_detail_to">செய்ய</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">தடுக்கப்பட்ட எண்களில் இருந்து வரும் செய்திகள் மறைக்கப்பட்டு, உங்களுக்குத் தெரிவிக்க வேண்டாம்</string>
     <string name="blocked_unblock">தடைநீக்கு</string>
     <string name="blocked_load_error">தடுக்கப்பட்ட எண்களை ஏற்ற முடியவில்லை</string>
+    <string name="starred_title">நட்சத்திரமிட்டது</string>
+    <string name="starred_empty_title">நட்சத்திரமிட்ட செய்திகள் இல்லை</string>
+    <string name="starred_empty_subtitle">முக்கியமான செய்திகளை இங்கு விரைவாகக் கண்டறிய நட்சத்திரமிடுங்கள்</string>
+    <string name="starred_load_error">நட்சத்திரமிட்ட செய்திகளை ஏற்ற முடியவில்லை</string>
 
     <string name="settings_title">அமைப்புகள்</string>
     <string name="settings_section_appearance">தோற்றம்</string>
@@ -329,13 +337,4 @@
     <string name="import_password_hint">இந்தக் கோப்பை ஏற்றுமதி செய்யும் போது பயன்படுத்திய கடவுச்சொல்லை உள்ளிடவும்.</string>
     <string name="import_password_action">திறக்கவும்</string>
     <string name="import_wrong_password">தவறான கடவுச்சொல் அல்லது சேதமடைந்த கோப்பு</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

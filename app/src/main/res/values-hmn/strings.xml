@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Txuas tsis tau cov ntaub ntawv</string>
     <string name="chat_attach_too_large">Cov ntaub ntawv loj dhau rau MMS</string>
     <string name="chat_attach_too_many">Muaj ntau daim ntawv txuas</string>
+    <string name="chat_drop_attachments">Tso cov ntaub ntawv ntawm no los txuas</string>
     <string name="chat_mms_placeholder">Media lus (MMS)</string>
     <string name="chat_status_sending">Xa</string>
     <string name="chat_status_sent">Xa</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Cov lus tawm</string>
     <string name="chat_message_menu_select">Xaiv cov ntawv</string>
     <string name="chat_message_menu_details">Paub meej</string>
+    <string name="chat_message_menu_star">Lub hnub qub</string>
+    <string name="chat_message_menu_unstar">Tshem tawm ntawm lub hnub qub</string>
+    <string name="chat_message_starred_a11y">Starred</string>
     <string name="chat_message_details_title">Lus qhia</string>
     <string name="chat_detail_from">Los ntawm</string>
     <string name="chat_detail_to">Rau</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Cov lus los ntawm cov lej raug muab zais thiab tsis ceeb toom koj</string>
     <string name="blocked_unblock">Tshem tawm</string>
     <string name="blocked_load_error">Tsis tuaj yeem thauj cov lej thaiv</string>
+    <string name="starred_title">Starred</string>
+    <string name="starred_empty_title">Tsis muaj hnub qub lus</string>
+    <string name="starred_empty_subtitle">Hnub qub cov lus tseem ceeb kom pom lawv nyob ntawm no sai sai</string>
+    <string name="starred_load_error">Tsis tuaj yeem thauj cov lus uas muaj hnub qub</string>
 
     <string name="settings_title">Chaw</string>
     <string name="settings_section_appearance">Qhov tshwm sim</string>
@@ -329,13 +337,4 @@ Tsis sau: %4$d</string>
     <string name="import_password_hint">Sau tus password siv thaum xa tawm cov ntaub ntawv no.</string>
     <string name="import_password_action">Xauv</string>
     <string name="import_wrong_password">Lo lus zais tsis raug lossis cov ntaub ntawv puas</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

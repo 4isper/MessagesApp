@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">ගොනුව ඇමිණිය නොහැකි විය</string>
     <string name="chat_attach_too_large">ගොනුව MMS සඳහා විශාල වැඩිය</string>
     <string name="chat_attach_too_many">ඇමුණුම් වැඩියි</string>
+    <string name="chat_drop_attachments">ඇමිණීමට ගොනු මෙහි දමන්න</string>
     <string name="chat_mms_placeholder">මාධ්‍ය පණිවිඩය (MMS)</string>
     <string name="chat_status_sending">යවනවා</string>
     <string name="chat_status_sent">යවා ඇත</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">පිටතට යන පණිවිඩය</string>
     <string name="chat_message_menu_select">පෙළ තෝරන්න</string>
     <string name="chat_message_menu_details">විස්තර</string>
+    <string name="chat_message_menu_star">තරුව</string>
+    <string name="chat_message_menu_unstar">තරු සලකුණු වලින් ඉවත් කරන්න</string>
+    <string name="chat_message_starred_a11y">තරු ලකුණු කර ඇත</string>
     <string name="chat_message_details_title">පණිවිඩ විස්තර</string>
     <string name="chat_detail_from">සිට</string>
     <string name="chat_detail_to">වෙත</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">අවහිර කළ අංකවලින් ලැබෙන පණිවිඩ සඟවා ඇති අතර ඔබට දැනුම් නොදෙන්න</string>
     <string name="blocked_unblock">අවහිර කිරීම ඉවත් කරන්න</string>
     <string name="blocked_load_error">අවහිර කළ අංක පූරණය කළ නොහැකි විය</string>
+    <string name="starred_title">තරු ලකුණු කර ඇත</string>
+    <string name="starred_empty_title">තරු ලකුණු කළ පණිවිඩ නැත</string>
+    <string name="starred_empty_subtitle">මෙහි ඉක්මනින් සොයා ගැනීමට වැදගත් පණිවිඩ තරු ලකුණු කරන්න</string>
+    <string name="starred_load_error">තරු ලකුණු කළ පණිවිඩ පූරණය කළ නොහැකි විය</string>
 
     <string name="settings_title">සැකසීම්</string>
     <string name="settings_section_appearance">පෙනුම</string>
@@ -329,13 +337,4 @@
     <string name="import_password_hint">මෙම ගොනුව අපනයනය කිරීමේදී භාවිතා කරන මුරපදය ඇතුළත් කරන්න.</string>
     <string name="import_password_action">අගුළු හරින්න</string>
     <string name="import_wrong_password">වැරදි මුරපදයක් හෝ හානියට පත් ගොනුවක්</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

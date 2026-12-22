@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Dosya eklenemedi</string>
     <string name="chat_attach_too_large">Dosya MMS için çok büyük</string>
     <string name="chat_attach_too_many">Çok fazla eklenti</string>
+    <string name="chat_drop_attachments">Eklemek için dosyaları buraya bırakın</string>
     <string name="chat_mms_placeholder">Medya mesajı (MMS)</string>
     <string name="chat_status_sending">Gönderiliyor</string>
     <string name="chat_status_sent">Gönderilmiş</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Giden mesaj</string>
     <string name="chat_message_menu_select">Metni seçin</string>
     <string name="chat_message_menu_details">Detaylar</string>
+    <string name="chat_message_menu_star">Yıldız</string>
+    <string name="chat_message_menu_unstar">Yıldızlılardan kaldır</string>
+    <string name="chat_message_starred_a11y">Yıldızlı</string>
     <string name="chat_message_details_title">Mesaj ayrıntıları</string>
     <string name="chat_detail_from">İtibaren</string>
     <string name="chat_detail_to">İle</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Engellenen numaralardan gelen mesajlar gizlenir ve size bildirilmez</string>
     <string name="blocked_unblock">Engellemeyi kaldır</string>
     <string name="blocked_load_error">Engellenen numaralar yüklenemedi</string>
+    <string name="starred_title">Yıldızlı</string>
+    <string name="starred_empty_title">Yıldızlı mesaj yok</string>
+    <string name="starred_empty_subtitle">Burada hızlı bir şekilde bulmak için önemli iletilere yıldız ekleyin</string>
+    <string name="starred_load_error">Yıldızlı mesajlar yüklenemedi</string>
 
     <string name="settings_title">Ayarlar</string>
     <string name="settings_section_appearance">Dış görünüş</string>
@@ -329,13 +337,4 @@ Yazılı değil: %4$d</string>
     <string name="import_password_hint">Bu dosyayı dışa aktarırken kullanılan şifreyi girin.</string>
     <string name="import_password_action">Kilidi aç</string>
     <string name="import_wrong_password">Yanlış şifre veya hasarlı dosya</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

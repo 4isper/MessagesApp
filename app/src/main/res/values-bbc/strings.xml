@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Dang boi dilampirkan berkas i</string>
     <string name="chat_attach_too_large">Berkas na mansai balga tu MMS .</string>
     <string name="chat_attach_too_many">Godang do lampiran .</string>
+    <string name="chat_drop_attachments">Jatuhon ma file dison asa dilampirkan .</string>
     <string name="chat_mms_placeholder">Pesan media (MMS)</string>
     <string name="chat_status_sending">Mangkirim</string>
     <string name="chat_status_sent">Hirim</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Pesan na laho kaluar</string>
     <string name="chat_message_menu_select">Pillit ma teks .</string>
     <string name="chat_message_menu_details">Manat</string>
+    <string name="chat_message_menu_star">Bintang</string>
+    <string name="chat_message_menu_unstar">Hapus sian bintang .</string>
+    <string name="chat_message_starred_a11y">Dibintangi</string>
     <string name="chat_message_details_title">Rincian ni pesan</string>
     <string name="chat_detail_from">Sian</string>
     <string name="chat_detail_to">Tu</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Pesan sian nomor na diblokir ditabunihon jala ndang dipabotohon tu hamu .</string>
     <string name="blocked_unblock">Buka blokir</string>
     <string name="blocked_load_error">Dang boi dimuat angka na diblokir</string>
+    <string name="starred_title">Dibintangi</string>
+    <string name="starred_empty_title">Dang adong pesan na marbintang .</string>
+    <string name="starred_empty_subtitle">Bintang pesan penting asa hatop didapot nasida dison .</string>
+    <string name="starred_load_error">Dang boi dimuat pesan na marbintang</string>
 
     <string name="settings_title">Pengaturan</string>
     <string name="settings_section_appearance">Tompa</string>
@@ -329,13 +337,4 @@ Ndang tarsurat: %4$d .</string>
     <string name="import_password_hint">Masukkon ma sandi na dipangke tingki mangekspor file on.</string>
     <string name="import_password_action">Buka kunci</string>
     <string name="import_wrong_password">Salah sandi manang file na sega .</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

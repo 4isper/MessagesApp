@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">មិនអាចភ្ជាប់ឯកសារបានទេ។</string>
     <string name="chat_attach_too_large">ឯកសារមានទំហំធំពេកសម្រាប់ MMS</string>
     <string name="chat_attach_too_many">ឯកសារភ្ជាប់ច្រើនពេក</string>
+    <string name="chat_drop_attachments">ទម្លាក់ឯកសារនៅទីនេះដើម្បីភ្ជាប់</string>
     <string name="chat_mms_placeholder">សារប្រព័ន្ធផ្សព្វផ្សាយ (MMS)</string>
     <string name="chat_status_sending">កំពុងផ្ញើ</string>
     <string name="chat_status_sent">បានផ្ញើ</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">សារ​ចេញ</string>
     <string name="chat_message_menu_select">ជ្រើសរើសអត្ថបទ</string>
     <string name="chat_message_menu_details">ព័ត៌មានលម្អិត</string>
+    <string name="chat_message_menu_star">តារា</string>
+    <string name="chat_message_menu_unstar">យកចេញពីការដាក់ផ្កាយ</string>
+    <string name="chat_message_starred_a11y">បានដាក់ផ្កាយ</string>
     <string name="chat_message_details_title">ព័ត៌មានលម្អិតអំពីសារ</string>
     <string name="chat_detail_from">ពី</string>
     <string name="chat_detail_to">ទៅ</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">សារពីលេខដែលបានទប់ស្កាត់ត្រូវបានលាក់ ហើយមិនជូនដំណឹងដល់អ្នកទេ។</string>
     <string name="blocked_unblock">ឈប់ទប់ស្កាត់</string>
     <string name="blocked_load_error">មិនអាចផ្ទុកលេខដែលបានទប់ស្កាត់បានទេ។</string>
+    <string name="starred_title">បានដាក់ផ្កាយ</string>
+    <string name="starred_empty_title">គ្មានសារដែលបានដាក់ផ្កាយទេ។</string>
+    <string name="starred_empty_subtitle">ដាក់ផ្កាយសារសំខាន់ៗ ដើម្បីស្វែងរកពួកវានៅទីនេះយ៉ាងឆាប់រហ័ស</string>
+    <string name="starred_load_error">មិន​អាច​ផ្ទុក​សារ​ដែល​បាន​ដាក់​ផ្កាយ</string>
 
     <string name="settings_title">ការកំណត់</string>
     <string name="settings_section_appearance">រូបរាង</string>
@@ -329,13 +337,4 @@
     <string name="import_password_hint">បញ្ចូលពាក្យសម្ងាត់ដែលបានប្រើនៅពេលនាំចេញឯកសារនេះ។</string>
     <string name="import_password_action">ដោះសោ</string>
     <string name="import_wrong_password">ពាក្យសម្ងាត់ខុស ឬឯកសារខូច</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

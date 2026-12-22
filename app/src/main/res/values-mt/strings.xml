@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Ma setgħetx tehmeż il-fajl</string>
     <string name="chat_attach_too_large">Il-fajl huwa kbir wisq għall-MMS</string>
     <string name="chat_attach_too_many">Wisq annessi</string>
+    <string name="chat_drop_attachments">Waqqa \'fajls hawn biex tehmeż</string>
     <string name="chat_mms_placeholder">Messaġġ tal-midja (MMS)</string>
     <string name="chat_status_sending">Tibgħat</string>
     <string name="chat_status_sent">Mibgħuta</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Messaġġ ħierġa</string>
     <string name="chat_message_menu_select">Agħżel it-test</string>
     <string name="chat_message_menu_details">Dettalji</string>
+    <string name="chat_message_menu_star">Star</string>
+    <string name="chat_message_menu_unstar">Neħħi mill-istilla</string>
+    <string name="chat_message_starred_a11y">Starred</string>
     <string name="chat_message_details_title">Dettalji tal-messaġġ</string>
     <string name="chat_detail_from">Minn</string>
     <string name="chat_detail_to">Biex</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Messaġġi minn numri mblukkati huma moħbija u ma jinnotifikawkx</string>
     <string name="blocked_unblock">Sblokka</string>
     <string name="blocked_load_error">Ma setgħetx tagħbija numri imblukkati</string>
+    <string name="starred_title">Starred</string>
+    <string name="starred_empty_title">Ebda messaġġi bi stilla</string>
+    <string name="starred_empty_subtitle">Star messaġġi importanti biex issibhom hawn malajr</string>
+    <string name="starred_load_error">Ma setgħetx tagħbija messaġġi bi stilla</string>
 
     <string name="settings_title">Settings</string>
     <string name="settings_section_appearance">Dehra</string>
@@ -329,13 +337,4 @@ Mhux miktub: %4$d</string>
     <string name="import_password_hint">Daħħal il-password użata meta tesporta dan il-fajl.</string>
     <string name="import_password_action">Nisfruttaw</string>
     <string name="import_wrong_password">Password ħażina jew fajl bil-ħsara</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

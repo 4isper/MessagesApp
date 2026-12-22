@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">A mu nOma na file sa de</string>
     <string name="chat_attach_too_large">Na buki xungbe nan a ra MMS bE</string>
     <string name="chat_attach_too_many">Attachment gbegbe</string>
+    <string name="chat_drop_attachments">Wo yi bukie sa be ala ko wo xa a sa</string>
     <string name="chat_mms_placeholder">Media message (MMS)</string>
     <string name="chat_status_sending">A rasanfe</string>
     <string name="chat_status_sent">Rasamba</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Masenyi naxan minixi</string>
     <string name="chat_message_menu_select">Wo xa sEbEli sugandi</string>
     <string name="chat_message_menu_details">Détayei</string>
+    <string name="chat_message_menu_star">Tounbouï</string>
+    <string name="chat_message_menu_unstar">Wo xa a ba tunbui kui</string>
+    <string name="chat_message_starred_a11y">Starred</string>
     <string name="chat_message_details_title">Masenyi xa fe ra</string>
     <string name="chat_detail_from">Kabi</string>
     <string name="chat_detail_to">Minden</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Masenɲie naxee kelixi yi buki kui e nɔxunxi e mu wo rakolonma</string>
     <string name="blocked_unblock">rabi</string>
     <string name="blocked_load_error">A mu nOma kOde ra naxan nu bara kana</string>
+    <string name="starred_title">Starred</string>
+    <string name="starred_empty_title">masen gni yo mu na</string>
+    <string name="starred_empty_subtitle">Wo masen gni tide na xan ma ala ko wo xa e to be mafuren</string>
+    <string name="starred_load_error">A mu nOma masen gni rafelen de</string>
 
     <string name="settings_title">ParamEtrE</string>
     <string name="settings_section_appearance">Tokima</string>
@@ -329,13 +337,4 @@ A mu sEbExi: %4$d</string>
     <string name="import_password_hint">Wo password sEbE wo yi file ra mini tEmui.</string>
     <string name="import_password_action">A rabi</string>
     <string name="import_wrong_password">Password kobi xa na mu file kanaxi</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

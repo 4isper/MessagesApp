@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Bo lenda kanga ve fichier</string>
     <string name="chat_attach_too_large">Fichier kele nene mingi sambu na MMS .</string>
     <string name="chat_attach_too_many">Bima mingi ya kukangama</string>
+    <string name="chat_drop_attachments">Tula bafishe awa sambu na kukanga</string>
     <string name="chat_mms_placeholder">Nsangu ya bansangu (MMS)</string>
     <string name="chat_status_sending">Kutinda</string>
     <string name="chat_status_sent">Tindaka</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Nsangu ya ke basika</string>
     <string name="chat_message_menu_select">Pona masonama</string>
     <string name="chat_message_menu_details">Mambu ya fioti-fioti</string>
+    <string name="chat_message_menu_star">Mbwetete</string>
+    <string name="chat_message_menu_unstar">Katula na bambwetete</string>
+    <string name="chat_message_starred_a11y">Bambwetete</string>
     <string name="chat_message_details_title">Bansangu ya fioti-fioti</string>
     <string name="chat_detail_from">Me katuka na</string>
     <string name="chat_detail_to">Na</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Bamesaje ya me katuka na banimero yina bo me kanga me bumbana mpi yo ke zabisa nge ve</string>
     <string name="blocked_unblock">Kukangula</string>
     <string name="blocked_load_error">Lendaka ve kutula banimero yina bo me kanga</string>
+    <string name="starred_title">Bambwetete</string>
+    <string name="starred_empty_title">Ata nsangu mosi ve ya kele ti bambwetete</string>
+    <string name="starred_empty_subtitle">Mbwetete bansangu ya mfunu sambu na kuzwa yo awa nswalu .</string>
+    <string name="starred_load_error">Kukonda kutula bansangu ya bambwetete</string>
 
     <string name="settings_title">Baparametre</string>
     <string name="settings_section_appearance">Kumonana</string>
@@ -329,13 +337,4 @@ Bo me sonikaka yo ve: %4$d .</string>
     <string name="import_password_hint">Sonika mot de passe yina nge ke sadila ntangu nge ke basisa fichier yai.</string>
     <string name="import_password_action">Kangula</string>
     <string name="import_wrong_password">Mot de passe ya mbi to fichier ya kubeba</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

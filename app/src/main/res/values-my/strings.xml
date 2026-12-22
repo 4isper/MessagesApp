@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">ဖိုင်ကို ပူးတွဲ၍မရပါ။</string>
     <string name="chat_attach_too_large">ဖိုင်သည် MMS အတွက် ကြီးလွန်းသည်။</string>
     <string name="chat_attach_too_many">ပူးတွဲပါဖိုင်များ အလွန်များသည်။</string>
+    <string name="chat_drop_attachments">ပူးတွဲရန် ဖိုင်များကို ဤနေရာတွင် ချလိုက်ပါ။</string>
     <string name="chat_mms_placeholder">မီဒီယာမက်ဆေ့ခ်ျ (MMS)</string>
     <string name="chat_status_sending">ပေးပို့ခြင်း။</string>
     <string name="chat_status_sent">ပို့လိုက်ပါတယ်။</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">အထွက်စာ</string>
     <string name="chat_message_menu_select">စာသားကို ရွေးပါ။</string>
     <string name="chat_message_menu_details">အသေးစိတ်</string>
+    <string name="chat_message_menu_star">ကြယ်ပွင့်</string>
+    <string name="chat_message_menu_unstar">ကြယ်ပွင့်များမှ ဖယ်ရှားပါ။</string>
+    <string name="chat_message_starred_a11y">စတား</string>
     <string name="chat_message_details_title">မက်ဆေ့ခ်ျအသေးစိတ်</string>
     <string name="chat_detail_from">ထံမှ</string>
     <string name="chat_detail_to">ရန်</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">ပိတ်ဆို့ထားသော နံပါတ်များမှ မက်ဆေ့ဂျ်များကို ဝှက်ထားပြီး သင့်ကို အကြောင်းကြားခြင်း မရှိပါ။</string>
     <string name="blocked_unblock">ပြန်ဖွင့်ပါ။</string>
     <string name="blocked_load_error">ပိတ်ဆို့ထားသောနံပါတ်များကို တင်၍မရပါ။</string>
+    <string name="starred_title">စတား</string>
+    <string name="starred_empty_title">ကြယ်ပွင့် မက်ဆေ့ချ်များ မရှိပါ။</string>
+    <string name="starred_empty_subtitle">၎င်းတို့ကို ဤနေရာတွင် အမြန်ရှာဖွေရန် အရေးကြီးသောစာများကို ကြယ်ပွင့်ပြပါ။</string>
+    <string name="starred_load_error">ကြယ်ပွင့်ပြထားသော မက်ဆေ့ဂျ်များကို တင်၍မရပါ။</string>
 
     <string name="settings_title">ဆက်တင်များ</string>
     <string name="settings_section_appearance">အသွင်အပြင်</string>
@@ -329,13 +337,4 @@
     <string name="import_password_hint">ဤဖိုင်ကို ထုတ်ယူရာတွင် အသုံးပြုသည့် စကားဝှက်ကို ထည့်သွင်းပါ။</string>
     <string name="import_password_action">သော့ဖွင့်ပါ။</string>
     <string name="import_wrong_password">စကားဝှက်မှား သို့မဟုတ် ပျက်စီးနေသော ဖိုင်</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

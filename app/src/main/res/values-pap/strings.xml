@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">No por a adhunto e archivo</string>
     <string name="chat_attach_too_large">E archivo ta muchu grandi pa MMS</string>
     <string name="chat_attach_too_many">Demasiado atachment</string>
+    <string name="chat_drop_attachments">Laga e archivonan aki pa atachá</string>
     <string name="chat_mms_placeholder">Mensahe di media (MMS)</string>
     <string name="chat_status_sending">Mandando</string>
     <string name="chat_status_sent">A manda</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Mensahe saliente</string>
     <string name="chat_message_menu_select">Selektá teksto</string>
     <string name="chat_message_menu_details">Detayenan</string>
+    <string name="chat_message_menu_star">Strea</string>
+    <string name="chat_message_menu_unstar">Kita for di strea</string>
+    <string name="chat_message_starred_a11y">Estrella</string>
     <string name="chat_message_details_title">Detayenan di mensahe</string>
     <string name="chat_detail_from">Di</string>
     <string name="chat_detail_to">Pa</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Mensahenan di numbernan blòkiá ta skondí i no ta notifiká bo</string>
     <string name="blocked_unblock">Desblokia</string>
     <string name="blocked_load_error">No por a karga numbernan blòkiá</string>
+    <string name="starred_title">Estrella</string>
+    <string name="starred_empty_title">No tin mensahe ku strea</string>
+    <string name="starred_empty_subtitle">Strea mensahenan importante pa bo haña nan aki lihé</string>
+    <string name="starred_load_error">No por a karga mensahenan ku strea</string>
 
     <string name="settings_title">Ahustonan</string>
     <string name="settings_section_appearance">Apariensia</string>
@@ -329,13 +337,4 @@ No ta skirbí: %4$d</string>
     <string name="import_password_hint">Introdusí e kontraseña ku a usa ora di eksportá e archivo aki.</string>
     <string name="import_password_action">Desblokea</string>
     <string name="import_wrong_password">Password robes òf archivo daña</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

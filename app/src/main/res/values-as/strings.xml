@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">ফাইলটো সংলগ্ন কৰিব পৰা নগ\'ল</string>
     <string name="chat_attach_too_large">ফাইলটো MMS ৰ বাবে বহুত ডাঙৰ</string>
     <string name="chat_attach_too_many">অত্যধিক সংলগ্নতা</string>
+    <string name="chat_drop_attachments">সংলগ্ন কৰিবলৈ ইয়াত ফাইলসমূহ ড্ৰপ কৰক</string>
     <string name="chat_mms_placeholder">মিডিয়া বাৰ্তা (MMS)</string>
     <string name="chat_status_sending">পঠিয়াইছে</string>
     <string name="chat_status_sent">প্ৰেৰণ কৰা</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">আউটগোয়িং বাৰ্তা</string>
     <string name="chat_message_menu_select">লিখনী নিৰ্ব্বাচন কৰক</string>
     <string name="chat_message_menu_details">সবিশেষ</string>
+    <string name="chat_message_menu_star">তৰা</string>
+    <string name="chat_message_menu_unstar">তাৰকাযুক্তৰ পৰা আঁতৰাই পেলাওক</string>
+    <string name="chat_message_starred_a11y">তাৰকাযুক্ত</string>
     <string name="chat_message_details_title">বাৰ্তাৰ বিৱৰণ</string>
     <string name="chat_detail_from">পৰা</string>
     <string name="chat_detail_to">লৈ</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">ব্লক কৰা নম্বৰৰ পৰা অহা বাৰ্তা লুকুৱাই ৰখা হয় আৰু আপোনাক অৱগত নকৰে</string>
     <string name="blocked_unblock">আনব্লক কৰক</string>
     <string name="blocked_load_error">ব্লক কৰা নম্বৰ লোড কৰিব পৰা নগ\'ল</string>
+    <string name="starred_title">তাৰকাযুক্ত</string>
+    <string name="starred_empty_title">কোনো তাৰকাযুক্ত বাৰ্তা</string>
+    <string name="starred_empty_subtitle">ইয়াত দ্ৰুতভাৱে বিচাৰিবলৈ গুৰুত্বপূৰ্ণ বাৰ্তাসমূহ ষ্টাৰ কৰক</string>
+    <string name="starred_load_error">তাৰকাযুক্ত বাৰ্তা লোড কৰিব পৰা নগ\'ল</string>
 
     <string name="settings_title">ছেটিংছ</string>
     <string name="settings_section_appearance">ৰূপ</string>
@@ -329,13 +337,4 @@
     <string name="import_password_hint">এই নথিপত্ৰ ৰপ্তানি কৰাৰ সময়ত ব্যৱহৃত গুপ্তশব্দ দিয়ক ।</string>
     <string name="import_password_action">আনলক</string>
     <string name="import_wrong_password">ভুল পাছৱৰ্ড বা ক্ষতিগ্ৰস্ত ফাইল</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

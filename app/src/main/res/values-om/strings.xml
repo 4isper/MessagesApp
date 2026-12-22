@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Faayilii walitti qabsiisuu hin dandeenye</string>
     <string name="chat_attach_too_large">Faayilli MMS\'f baay\'ee guddaadha</string>
     <string name="chat_attach_too_many">Attachment baay\'ee</string>
+    <string name="chat_drop_attachments">Faayilota asitti gadi dhiisii ​​itti dabali</string>
     <string name="chat_mms_placeholder">Ergaa miidiyaa (MMS) .</string>
     <string name="chat_status_sending">Ergaa</string>
     <string name="chat_status_sent">Erge</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Ergaa ba\'aa</string>
     <string name="chat_message_menu_select">Barruu filadhu</string>
     <string name="chat_message_menu_details">Gadifageenyaan</string>
+    <string name="chat_message_menu_star">Urjii</string>
+    <string name="chat_message_menu_unstar">Urjii irraa kaasi</string>
+    <string name="chat_message_starred_a11y">Urjii kan qabu</string>
     <string name="chat_message_details_title">Bal\'ina ergaa</string>
     <string name="chat_detail_from">Irraa</string>
     <string name="chat_detail_to">Gara</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Ergaan lakkoofsa uggurame irraa dhufu dhokatee waan jiruuf isin hin beeksisu</string>
     <string name="blocked_unblock">Unblock gochuu</string>
     <string name="blocked_load_error">Lakkoofsa uggurame fe\'uu hin dandeenye</string>
+    <string name="starred_title">Urjii kan qabu</string>
+    <string name="starred_empty_title">Ergaa urjii qabu hin jiru</string>
+    <string name="starred_empty_subtitle">Ergaawwan barbaachisoo ta\'an daftee asitti argachuuf urjii</string>
+    <string name="starred_load_error">Ergaawwan urjii qaban fe\'uu hin dandeenye</string>
 
     <string name="settings_title">Sajoo</string>
     <string name="settings_section_appearance">Mul\'ina</string>
@@ -329,13 +337,4 @@ Hin barreeffamne: %4$d</string>
     <string name="import_password_hint">Jecha icciitii yeroo faayilii kana ergitu fayyadamte galchi.</string>
     <string name="import_password_action">Qulfii banaa</string>
     <string name="import_wrong_password">Jecha icciitii dogoggoraa ykn faayilii miidhame</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

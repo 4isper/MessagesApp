@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Није могуће приложити датотеку</string>
     <string name="chat_attach_too_large">Датотека је превелика за ММС</string>
     <string name="chat_attach_too_many">Превише прилога</string>
+    <string name="chat_drop_attachments">Отпустите датотеке овде да их приложите</string>
     <string name="chat_mms_placeholder">Медијска порука (ММС)</string>
     <string name="chat_status_sending">Слање</string>
     <string name="chat_status_sent">Послано</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Одлазна порука</string>
     <string name="chat_message_menu_select">Изаберите текст</string>
     <string name="chat_message_menu_details">Детаљи</string>
+    <string name="chat_message_menu_star">Звезда</string>
+    <string name="chat_message_menu_unstar">Уклони са звездице</string>
+    <string name="chat_message_starred_a11y">Са звездицом</string>
     <string name="chat_message_details_title">Детаљи поруке</string>
     <string name="chat_detail_from">Од</string>
     <string name="chat_detail_to">То</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Поруке са блокираних бројева су скривене и не обавештавају вас</string>
     <string name="blocked_unblock">Деблокирај</string>
     <string name="blocked_load_error">Учитавање блокираних бројева није успело</string>
+    <string name="starred_title">Са звездицом</string>
+    <string name="starred_empty_title">Нема порука са звездицом</string>
+    <string name="starred_empty_subtitle">Важне поруке звездицом да бисте их брзо пронашли овде</string>
+    <string name="starred_load_error">Није могуће учитати поруке са звездицом</string>
 
     <string name="settings_title">Подешавања</string>
     <string name="settings_section_appearance">Изглед</string>
@@ -329,13 +337,4 @@
     <string name="import_password_hint">Унесите лозинку која се користи приликом извоза ове датотеке.</string>
     <string name="import_password_action">Откључај</string>
     <string name="import_wrong_password">Погрешна лозинка или оштећена датотека</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

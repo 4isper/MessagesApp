@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">نەتوانرا فایلەکە هاوپێچ بکرێت</string>
     <string name="chat_attach_too_large">فایلەکە زۆر گەورەیە بۆ MMS</string>
     <string name="chat_attach_too_many">زۆر هاوپێچ</string>
+    <string name="chat_drop_attachments">فایلەکان لێرە دابەزێنە بۆ هاوپێچکردن</string>
     <string name="chat_mms_placeholder">پەیامی میدیایی (MMS)</string>
     <string name="chat_status_sending">ناردن</string>
     <string name="chat_status_sent">ناردی</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">پەیامی دەرچوو</string>
     <string name="chat_message_menu_select">دەق هەڵبژێرە</string>
     <string name="chat_message_menu_details">ووردەکاریەکان</string>
+    <string name="chat_message_menu_star">ئەستێرە</string>
+    <string name="chat_message_menu_unstar">لە ئەستێرەدارەوە دەربهێنە</string>
+    <string name="chat_message_starred_a11y">بە ئەستێرە</string>
     <string name="chat_message_details_title">وردەکاری پەیامەکان</string>
     <string name="chat_detail_from">لە</string>
     <string name="chat_detail_to">بۆ</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">پەیامەکانی ژمارە بلۆککراوەکان شاراوەن و ئاگادارتان ناکەنەوە</string>
     <string name="blocked_unblock">بلۆک بکەرەوە</string>
     <string name="blocked_load_error">نەتوانرا ژمارە بلۆککراوەکان باربکات</string>
+    <string name="starred_title">بە ئەستێرە</string>
+    <string name="starred_empty_title">هیچ نامەیەکی ئەستێرەیی نییە</string>
+    <string name="starred_empty_subtitle">پەیامە گرنگەکان ئەستێرە بکە بۆ ئەوەی لێرە بە خێرایی بیاندۆزیتەوە</string>
+    <string name="starred_load_error">نەتوانرا نامەی ئەستێرەدار باربکرێت</string>
 
     <string name="settings_title">ڕێکخستنەکان</string>
     <string name="settings_section_appearance">ڕووخسار</string>
@@ -329,13 +337,4 @@
     <string name="import_password_hint">ئەو وشەی نهێنیەی کە لە کاتی هەناردەکردنی ئەم پەڕگەیەدا بەکارهاتووە داخڵ بکە.</string>
     <string name="import_password_action">قفڵەکە بکەرەوە</string>
     <string name="import_wrong_password">وشەی نهێنی هەڵە یان فایلێکی تێکچوو</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

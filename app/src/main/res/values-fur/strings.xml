@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Nol è stât rivât a tacâ il file</string>
     <string name="chat_attach_too_large">Il file al è masse grant par MMS</string>
     <string name="chat_attach_too_many">Masse alegazions</string>
+    <string name="chat_drop_attachments">Lassâ i file culì par tacâju</string>
     <string name="chat_mms_placeholder">Messaçs media (MMS)</string>
     <string name="chat_status_sending">Inviâ</string>
     <string name="chat_status_sent">Spedît</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Messaç in jesside</string>
     <string name="chat_message_menu_select">Seleziona il test</string>
     <string name="chat_message_menu_details">Detais</string>
+    <string name="chat_message_menu_star">Stele</string>
+    <string name="chat_message_menu_unstar">Rimovi di stelât</string>
+    <string name="chat_message_starred_a11y">Protagonât</string>
     <string name="chat_message_details_title">Detais dal messaç</string>
     <string name="chat_detail_from">Da</string>
     <string name="chat_detail_to">A</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">I messaçs dai numars blocâts a son scuindûts e no ti comunichin</string>
     <string name="blocked_unblock">Sblocâ</string>
     <string name="blocked_load_error">Nol è stât rivât a cjargjâ i numars blocâts</string>
+    <string name="starred_title">Protagonât</string>
+    <string name="starred_empty_title">Nissun messaç stelât</string>
+    <string name="starred_empty_subtitle">Stelâ messaçs impuartants par cjatâju culì a la svelte</string>
+    <string name="starred_load_error">Nol è stât rivât a cjargjâ messaçs steiâts</string>
 
     <string name="settings_title">Impostazions</string>
     <string name="settings_section_appearance">Aspiet</string>
@@ -329,13 +337,4 @@ No scrit: %4$d</string>
     <string name="import_password_hint">Inserî la peraule di cjase doprade cuant che si esporte chest file.</string>
     <string name="import_password_action">Sblocâ</string>
     <string name="import_wrong_password">Cjave sbaliade o file danât</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

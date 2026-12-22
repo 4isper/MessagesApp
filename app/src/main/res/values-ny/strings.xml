@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Sitinathe kulumikiza fayilo</string>
     <string name="chat_attach_too_large">Fayiloyi ndi yayikulu kwambiri kuti isagwirizane ndi MMS</string>
     <string name="chat_attach_too_many">Zowonjezera zambiri</string>
+    <string name="chat_drop_attachments">Ponyani mafayilo apa kuti muwaphatikize</string>
     <string name="chat_mms_placeholder">Media message (MMS)</string>
     <string name="chat_status_sending">Kutumiza</string>
     <string name="chat_status_sent">Watumizidwa</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Uthenga wotuluka</string>
     <string name="chat_message_menu_select">Sankhani mawu</string>
     <string name="chat_message_menu_details">Tsatanetsatane</string>
+    <string name="chat_message_menu_star">Nyenyezi</string>
+    <string name="chat_message_menu_unstar">Chotsani za nyenyezi</string>
+    <string name="chat_message_starred_a11y">Wokhala ndi nyenyezi</string>
     <string name="chat_message_details_title">Tsatanetsatane wa uthenga</string>
     <string name="chat_detail_from">Kuchokera</string>
     <string name="chat_detail_to">Ku</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Mauthenga ochokera ku manambala oletsedwa amabisika ndipo samakudziwitsani</string>
     <string name="blocked_unblock">Tsegulani</string>
     <string name="blocked_load_error">Sitinathe kutsitsa manambala oletsedwa</string>
+    <string name="starred_title">Wokhala ndi nyenyezi</string>
+    <string name="starred_empty_title">Palibe mauthenga a nyenyezi</string>
+    <string name="starred_empty_subtitle">Ikani nyenyezi pa mauthenga ofunikira kuti muwapeze pano mwachangu</string>
+    <string name="starred_load_error">Sitinathe kutsegula mauthenga a nyenyezi</string>
 
     <string name="settings_title">Zokonda</string>
     <string name="settings_section_appearance">Maonekedwe</string>
@@ -329,13 +337,4 @@ Sanalembedwe: %4$d</string>
     <string name="import_password_hint">Lowetsani mawu achinsinsi omwe amagwiritsidwa ntchito potumiza fayiloyi.</string>
     <string name="import_password_action">Tsegulani</string>
     <string name="import_wrong_password">Mawu achinsinsi olakwika kapena fayilo yowonongeka</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

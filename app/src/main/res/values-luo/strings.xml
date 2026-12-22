@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Ok nyal keto failno</string>
     <string name="chat_attach_too_large">Failno duong\' ahinya mar MMS</string>
     <string name="chat_attach_too_many">Gik mathoth ma oriw</string>
+    <string name="chat_drop_attachments">Dwok fainde kae mondo iket</string>
     <string name="chat_mms_placeholder">Oda mar mbui (MMS)</string>
     <string name="chat_status_sending">Ooro</string>
     <string name="chat_status_sent">Oro</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Oda madhi oko</string>
     <string name="chat_message_menu_select">Yier weche</string>
     <string name="chat_message_menu_details">Weche ewi gimoro</string>
+    <string name="chat_message_menu_star">Sulwe</string>
+    <string name="chat_message_menu_unstar">Gol oko mar sulwe</string>
+    <string name="chat_message_starred_a11y">Oketo sulwe</string>
     <string name="chat_message_details_title">Weche matut mag ote</string>
     <string name="chat_detail_from">Kuom</string>
     <string name="chat_detail_to">Mondo</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Oboke mowuok kuom namba ma ogeng\' opondo kendo ok onyisi</string>
     <string name="blocked_unblock">Yar ohinga</string>
     <string name="blocked_load_error">Ok nyal keto namba ma ogeng\'</string>
+    <string name="starred_title">Oketo sulwe</string>
+    <string name="starred_empty_title">Onge ote moting\'o sulwe</string>
+    <string name="starred_empty_subtitle">Star ote madongo mondo iyudgi kae mapiyo</string>
+    <string name="starred_load_error">Ok nyal keto ote moting\'o sulwe</string>
 
     <string name="settings_title">Chenro</string>
     <string name="settings_section_appearance">Chal mar gimoro</string>
@@ -329,13 +337,4 @@ Ok ondiki: %4$d</string>
     <string name="import_password_hint">Inyalo keto namba ma itiyogo sama ioro failni oko.</string>
     <string name="import_password_action">Yaw dhoot</string>
     <string name="import_wrong_password">Paswad marach kata fail mokethore</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

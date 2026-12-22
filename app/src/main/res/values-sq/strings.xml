@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Skedari nuk mund të bashkëngjitej</string>
     <string name="chat_attach_too_large">Skedari është shumë i madh për MMS</string>
     <string name="chat_attach_too_many">Shumë bashkëngjitje</string>
+    <string name="chat_drop_attachments">Hidhini skedarët këtu për t\'i bashkëngjitur</string>
     <string name="chat_mms_placeholder">Mesazh mediatik (MMS)</string>
     <string name="chat_status_sending">Dërgimi</string>
     <string name="chat_status_sent">Dërguar</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Mesazh në dalje</string>
     <string name="chat_message_menu_select">Zgjidhni tekstin</string>
     <string name="chat_message_menu_details">Detajet</string>
+    <string name="chat_message_menu_star">Yll</string>
+    <string name="chat_message_menu_unstar">Hiq nga me yll</string>
+    <string name="chat_message_starred_a11y">Me yll</string>
     <string name="chat_message_details_title">Detajet e mesazhit</string>
     <string name="chat_detail_from">Nga</string>
     <string name="chat_detail_to">te</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Mesazhet nga numrat e bllokuar janë të fshehura dhe nuk ju njoftojnë</string>
     <string name="blocked_unblock">Zhblloko</string>
     <string name="blocked_load_error">Numrat e bllokuar nuk mund të ngarkoheshin</string>
+    <string name="starred_title">Me yll</string>
+    <string name="starred_empty_title">Nuk ka mesazhe me yll</string>
+    <string name="starred_empty_subtitle">Ylloni mesazhet e rëndësishme për t\'i gjetur ato këtu shpejt</string>
+    <string name="starred_load_error">Mesazhet me yll nuk mund të ngarkoheshin</string>
 
     <string name="settings_title">Cilësimet</string>
     <string name="settings_section_appearance">Pamja e jashtme</string>
@@ -329,13 +337,4 @@ Nuk është shkruar: %4$d</string>
     <string name="import_password_hint">Futni fjalëkalimin e përdorur gjatë eksportimit të këtij skedari.</string>
     <string name="import_password_action">Zhblloko</string>
     <string name="import_wrong_password">Fjalëkalim i gabuar ose skedar i dëmtuar</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

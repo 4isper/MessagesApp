@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Hana jeuet tapeulampir file nyan</string>
     <string name="chat_attach_too_large">File nyan that rayeuk keu MMS .</string>
     <string name="chat_attach_too_many">Le that lampiran</string>
+    <string name="chat_drop_attachments">Drop file keunoe keu neulampirkan .</string>
     <string name="chat_mms_placeholder">Peusan media (MMS)</string>
     <string name="chat_status_sending">Meukirém</string>
     <string name="chat_status_sent">Kirem</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Peusan teubiet</string>
     <string name="chat_message_menu_select">Pileh teks</string>
     <string name="chat_message_menu_details">Detil</string>
+    <string name="chat_message_menu_star">Bintang</string>
+    <string name="chat_message_menu_unstar">Peuhah nibak bintang .</string>
+    <string name="chat_message_starred_a11y">Dibintangkan</string>
     <string name="chat_message_details_title">Rincian peusan</string>
     <string name="chat_detail_from">Dari</string>
     <string name="chat_detail_to">Ho</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Peusan dari nomor nyang ka diblokir ka teusöm dan hana neubri peurintah keu droeneuh</string>
     <string name="blocked_unblock">Buka blok</string>
     <string name="blocked_load_error">Hana jeuet neu-load nomor nyang ka neublokir</string>
+    <string name="starred_title">Dibintangkan</string>
+    <string name="starred_empty_title">Hana peusan nyang meubintang</string>
+    <string name="starred_empty_subtitle">Bintang peusan peunteng untuk mita awak nyan disino bagah .</string>
+    <string name="starred_load_error">Hana jeuet neumuat peusan nyang ka meubintang</string>
 
     <string name="settings_title">Peuatoe</string>
     <string name="settings_section_appearance">Hie</string>
@@ -329,13 +337,4 @@ Hana geutuléh: %4$d .</string>
     <string name="import_password_hint">Tapeutamong kata sandi nyang geungui watèe neu-ekspor beureukaih nyoe.</string>
     <string name="import_password_action">Buka kunci</string>
     <string name="import_wrong_password">Salah kata sandi atawa file nyang ka rusak .</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

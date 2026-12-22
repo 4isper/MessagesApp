@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Nun potti alligari lu file</string>
     <string name="chat_attach_too_large">Lu file è troppu granni pi MMS</string>
     <string name="chat_attach_too_many">Troppi allegati</string>
+    <string name="chat_drop_attachments">Lassa li file ccà pi alligàrili</string>
     <string name="chat_mms_placeholder">Missaggiu mediaticu (MMS)</string>
     <string name="chat_status_sending">Mannari</string>
     <string name="chat_status_sent">Mmiatu</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Missaggiu \'n uscita</string>
     <string name="chat_message_menu_select">Scegghiri lu testu</string>
     <string name="chat_message_menu_details">Dittagghi</string>
+    <string name="chat_message_menu_star">Stiḍḍa</string>
+    <string name="chat_message_menu_unstar">Rimuovi dâ stiḍḍa</string>
+    <string name="chat_message_starred_a11y">Stiddatu</string>
     <string name="chat_message_details_title">Dittagghi dû missaggiu</string>
     <string name="chat_detail_from">Di</string>
     <string name="chat_detail_to">A</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Li missaggi dî nùmmari bluccati sunnu ammucciati e nun ti vìdinu</string>
     <string name="blocked_unblock">Sblocca</string>
     <string name="blocked_load_error">Nun putìa carricari li nùmmari bluccati</string>
+    <string name="starred_title">Stiddatu</string>
+    <string name="starred_empty_title">Nuddu missaggiu stiddatu</string>
+    <string name="starred_empty_subtitle">Stidda li messaggi mpurtanti pi truvàrili ccà subbitu</string>
+    <string name="starred_load_error">Nun si putìa carricari li messaggi stiddati</string>
 
     <string name="settings_title">Impostazzioni</string>
     <string name="settings_section_appearance">Mpigna</string>
@@ -329,13 +337,4 @@ Nun scrittu: %4$d</string>
     <string name="import_password_hint">Diggìri la password usata quannu esporta stu file.</string>
     <string name="import_password_action">Sblocca</string>
     <string name="import_wrong_password">Password sbagghiata o nu file danneggiatu</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

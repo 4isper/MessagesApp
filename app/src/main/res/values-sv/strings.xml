@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Det gick inte att bifoga filen</string>
     <string name="chat_attach_too_large">Filen är för stor för MMS</string>
     <string name="chat_attach_too_many">För många bilagor</string>
+    <string name="chat_drop_attachments">Släpp filer här för att bifoga</string>
     <string name="chat_mms_placeholder">Mediameddelande (MMS)</string>
     <string name="chat_status_sending">Sändning</string>
     <string name="chat_status_sent">Skickat</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Utgående meddelande</string>
     <string name="chat_message_menu_select">Välj text</string>
     <string name="chat_message_menu_details">Detaljer</string>
+    <string name="chat_message_menu_star">Stjärna</string>
+    <string name="chat_message_menu_unstar">Ta bort från stjärnmärkt</string>
+    <string name="chat_message_starred_a11y">Stjärnmärkt</string>
     <string name="chat_message_details_title">Meddelandedetaljer</string>
     <string name="chat_detail_from">Från</string>
     <string name="chat_detail_to">Till</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Meddelanden från blockerade nummer är dolda och meddelar dig inte</string>
     <string name="blocked_unblock">Avblockera</string>
     <string name="blocked_load_error">Det gick inte att läsa in blockerade nummer</string>
+    <string name="starred_title">Stjärnmärkt</string>
+    <string name="starred_empty_title">Inga stjärnmärkta meddelanden</string>
+    <string name="starred_empty_subtitle">Stjärnmärk viktiga meddelanden för att snabbt hitta dem här</string>
+    <string name="starred_load_error">Det gick inte att läsa in stjärnmärkta meddelanden</string>
 
     <string name="settings_title">Inställningar</string>
     <string name="settings_section_appearance">Utseende</string>
@@ -329,13 +337,4 @@ Ej skrivet: %4$d</string>
     <string name="import_password_hint">Ange lösenordet som används när du exporterar den här filen.</string>
     <string name="import_password_action">Låsa upp</string>
     <string name="import_wrong_password">Fel lösenord eller skadad fil</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

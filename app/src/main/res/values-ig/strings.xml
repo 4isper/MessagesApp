@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Enweghị ike itinye faịlụ ahụ</string>
     <string name="chat_attach_too_large">Faịlụ buru oke ibu maka MMS</string>
     <string name="chat_attach_too_many">Ọtụtụ mgbakwunye</string>
+    <string name="chat_drop_attachments">Dobe faịlụ ebe a iji tinye</string>
     <string name="chat_mms_placeholder">Ozi mgbasa ozi (MMS)</string>
     <string name="chat_status_sending">Na-eziga</string>
     <string name="chat_status_sent">E zigara ya</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Ozi na-apụ apụ</string>
     <string name="chat_message_menu_select">Họrọ ederede</string>
     <string name="chat_message_menu_details">Nkọwa</string>
+    <string name="chat_message_menu_star">Kpakpando</string>
+    <string name="chat_message_menu_unstar">Wepu na kpakpando</string>
+    <string name="chat_message_starred_a11y">Kpara ya</string>
     <string name="chat_message_details_title">Nkọwa ozi</string>
     <string name="chat_detail_from">Site na</string>
     <string name="chat_detail_to">Iji</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Ozi sitere na nọmba akpọchiri ezoro ezo, anaghị agwa gị</string>
     <string name="blocked_unblock">Kpọghe</string>
     <string name="blocked_load_error">Enweghị ike ibunye ọnụọgụ egbochiri</string>
+    <string name="starred_title">Kpara ya</string>
+    <string name="starred_empty_title">Enweghị ozi nwere kpakpando</string>
+    <string name="starred_empty_subtitle">Kpakpando ozi dị mkpa iji chọta ha ebe a ngwa ngwa</string>
+    <string name="starred_load_error">Enweghị ike ibunye ozi nwere kpakpando</string>
 
     <string name="settings_title">Ntọala</string>
     <string name="settings_section_appearance">Ọdịdị</string>
@@ -329,13 +337,4 @@ Edeghị: %4$d</string>
     <string name="import_password_hint">Tinye paswọọdụ eji mgbe ị na-ebupụ faịlụ a.</string>
     <string name="import_password_action">Mepee</string>
     <string name="import_wrong_password">Okwuntughe na-ezighi ezi ma ọ bụ faịlụ mebiri emebi</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

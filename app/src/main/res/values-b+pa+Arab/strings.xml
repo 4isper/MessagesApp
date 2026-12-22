@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">فائل نوں منسلک نئیں کیتا جا سکیا</string>
     <string name="chat_attach_too_large">فائل ایم ایم ایس لئی بہت وڈی اے</string>
     <string name="chat_attach_too_many">بہت سارے منسلکات</string>
+    <string name="chat_drop_attachments">فائلاں نوں منسلک کرن لئی ایتھے چھڈ دیو</string>
     <string name="chat_mms_placeholder">میڈیا سنیہا (ایم ایم ایس)</string>
     <string name="chat_status_sending">بھیج رہیا اے</string>
     <string name="chat_status_sent">گھلیا</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">باہر جان آلا سنیہا</string>
     <string name="chat_message_menu_select">متن چنو</string>
     <string name="chat_message_menu_details">تفصیلاں</string>
+    <string name="chat_message_menu_star">ستارہ</string>
+    <string name="chat_message_menu_unstar">ستارے توں ہٹا دیو</string>
+    <string name="chat_message_starred_a11y">ستارہ کیتا گیا</string>
     <string name="chat_message_details_title">پیغام دی تفصیلات</string>
     <string name="chat_detail_from">توں</string>
     <string name="chat_detail_to">نوں</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">بلاک کیتے گئے نمبراں دے سنیہے لُکے ہوئے نیں تے تہانوں مطلع نئیں کردے</string>
     <string name="blocked_unblock">ان بلاک</string>
     <string name="blocked_load_error">بلاک کیتے گئے نمبر لوڈ نئیں ہو سکے</string>
+    <string name="starred_title">ستارہ کیتا گیا</string>
+    <string name="starred_empty_title">کوئی ستارے آلے سنیہے نئیں</string>
+    <string name="starred_empty_subtitle">ایتھے چھیتی لبھن لئی اہم پیغامات نو سٹار کرو</string>
+    <string name="starred_load_error">ستارے آلے سنیہے لوڈ نئیں ہو سکے</string>
 
     <string name="settings_title">ترتیبات</string>
     <string name="settings_section_appearance">دسنا</string>
@@ -329,13 +337,4 @@
     <string name="import_password_hint">اس فائل نو ایکسپورٹ کردے ویلے استعمال ہون آلا کنجی درج کرو۔</string>
     <string name="import_password_action">انلاک کرو</string>
     <string name="import_wrong_password">غلط پاس ورڈ یا خراب فائل</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

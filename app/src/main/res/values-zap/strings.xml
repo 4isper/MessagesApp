@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Qué ñanda diʼ nucaachiluʼ archivu que</string>
     <string name="chat_attach_too_large">Nabé naroʼbaʼ archivu ca para MMS .</string>
     <string name="chat_attach_too_many">Nabé stale adjunto .</string>
+    <string name="chat_drop_attachments">Bicaa ca archivu ca raríʼ para gucaaluʼ cani .</string>
     <string name="chat_mms_placeholder">Mensaje de medios de comunicación (MMS)</string>
     <string name="chat_status_sending">Biseendaʼ</string>
     <string name="chat_status_sent">Ma biseenda</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Mensaje ni chiguseendacabe</string>
     <string name="chat_message_menu_select">Biyubi texto .</string>
     <string name="chat_message_menu_details">Detalle stini</string>
+    <string name="chat_message_menu_star">Bele guí</string>
+    <string name="chat_message_menu_unstar">Biree de lu estrella .</string>
+    <string name="chat_message_starred_a11y">Bicaacabe estrella</string>
     <string name="chat_message_details_title">Detalle stiʼ mensaje</string>
     <string name="chat_detail_from">De</string>
     <string name="chat_detail_to">Para</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Ca mensaje ni zeeda de ca número ni maʼ guca bloquear ca raca nagaʼchiʼ cani ne qué rudiicabe noticia lii .</string>
     <string name="blocked_unblock">Desbloquear</string>
     <string name="blocked_load_error">Qué ñanda diʼ nucaaluʼ ca número ni maʼ guca bloquear</string>
+    <string name="starred_title">Bicaacabe estrella</string>
+    <string name="starred_empty_title">Cadi mensaje ni napa estrella</string>
+    <string name="starred_empty_subtitle">Estrella ca mensaje risaca para guidxeʼluʼ cani raríʼ nagueendaca .</string>
+    <string name="starred_load_error">Qué ñanda diʼ nucaaluʼ ca mensaje ni napa estrella</string>
 
     <string name="settings_title">Configuración</string>
     <string name="settings_section_appearance">Modo rihuini xiixa</string>
@@ -329,13 +337,4 @@ Cadi dxandíʼ diʼ: %4$d</string>
     <string name="import_password_hint">Bicaa contraseña ni biquiiñeluʼ ora biʼniʼ exportarluʼ archivu riʼ.</string>
     <string name="import_password_action">Desbloquear</string>
     <string name="import_wrong_password">Cadi jneza contraseña o archivu ni maʼ bininá</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

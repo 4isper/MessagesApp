@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">ଫାଇଲ୍ ସଂଲଗ୍ନ କରିପାରିଲା ନାହିଁ |</string>
     <string name="chat_attach_too_large">ଫାଇଲ୍ MMS ପାଇଁ ବହୁତ ବଡ ଅଟେ |</string>
     <string name="chat_attach_too_many">ଅତ୍ୟଧିକ ସଂଲଗ୍ନକ |</string>
+    <string name="chat_drop_attachments">ସଂଲଗ୍ନ କରିବାକୁ ଏଠାରେ ଫାଇଲଗୁଡିକ ଡ୍ରପ୍ କରନ୍ତୁ |</string>
     <string name="chat_mms_placeholder">ମିଡିଆ ବାର୍ତ୍ତା (MMS)</string>
     <string name="chat_status_sending">ପଠାଉଛି</string>
     <string name="chat_status_sent">ପଠାଯାଇଛି</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">ଯାଉଥିବା ବାର୍ତ୍ତା |</string>
     <string name="chat_message_menu_select">ପାଠ ଚୟନ କରନ୍ତୁ |</string>
     <string name="chat_message_menu_details">ବିବରଣୀ</string>
+    <string name="chat_message_menu_star">ତାରା</string>
+    <string name="chat_message_menu_unstar">ତାରକା ଠାରୁ ଅପସାରଣ କରନ୍ତୁ |</string>
+    <string name="chat_message_starred_a11y">ତାରକା</string>
     <string name="chat_message_details_title">ବାର୍ତ୍ତା ବିବରଣୀ</string>
     <string name="chat_detail_from">ଠାରୁ</string>
     <string name="chat_detail_to">କୁ</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">ଅବରୋଧିତ ନମ୍ବରରୁ ସନ୍ଦେଶଗୁଡ଼ିକ ଲୁକ୍କାୟିତ ଏବଂ ଆପଣଙ୍କୁ ସୂଚିତ କରେ ନାହିଁ |</string>
     <string name="blocked_unblock">ଅନାବରଣ କରନ୍ତୁ |</string>
     <string name="blocked_load_error">ଅବରୋଧିତ ସଂଖ୍ୟାଗୁଡିକ ଲୋଡ୍ କରିପାରିଲା ନାହିଁ |</string>
+    <string name="starred_title">ତାରକା</string>
+    <string name="starred_empty_title">କ star ଣସି ତାରକା ବାର୍ତ୍ତା ନାହିଁ |</string>
+    <string name="starred_empty_subtitle">ସେମାନଙ୍କୁ ଶୀଘ୍ର ଏଠାରେ ଖୋଜିବା ପାଇଁ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ବାର୍ତ୍ତାଗୁଡିକ ତାରା କରନ୍ତୁ |</string>
+    <string name="starred_load_error">ତାରକା ବାର୍ତ୍ତା ଲୋଡ୍ ହୋଇପାରିଲା ନାହିଁ |</string>
 
     <string name="settings_title">ସେଟିଂସମୂହ</string>
     <string name="settings_section_appearance">ଦୃଶ୍ୟ</string>
@@ -329,13 +337,4 @@
     <string name="import_password_hint">ଏହି ଫାଇଲ୍ ରପ୍ତାନି କରିବା ସମୟରେ ବ୍ୟବହୃତ ପାସୱାର୍ଡ ପ୍ରବେଶ କରନ୍ତୁ |</string>
     <string name="import_password_action">ଅନଲକ୍ କରନ୍ତୁ |</string>
     <string name="import_wrong_password">ଭୁଲ ପାସୱାର୍ଡ କିମ୍ବା ନଷ୍ଟ ହୋଇଥିବା ଫାଇଲ |</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

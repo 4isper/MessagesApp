@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Ezin izan da fitxategia erantsi</string>
     <string name="chat_attach_too_large">Fitxategia handiegia da MMSrako</string>
     <string name="chat_attach_too_many">Eranskin gehiegi</string>
+    <string name="chat_drop_attachments">Jaregin hemen fitxategiak eransteko</string>
     <string name="chat_mms_placeholder">Multimedia-mezua (MMS)</string>
     <string name="chat_status_sending">Bidaltzen</string>
     <string name="chat_status_sent">Bidali</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Irteerako mezua</string>
     <string name="chat_message_menu_select">Hautatu testua</string>
     <string name="chat_message_menu_details">Xehetasunak</string>
+    <string name="chat_message_menu_star">Izarra</string>
+    <string name="chat_message_menu_unstar">Kendu izardunetik</string>
+    <string name="chat_message_starred_a11y">Izarrak</string>
     <string name="chat_message_details_title">Mezuaren xehetasunak</string>
     <string name="chat_detail_from">Bertatik</string>
     <string name="chat_detail_to">To</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Blokeatutako zenbakien mezuak ezkutatuta daude eta ez dizute jakinarazi</string>
     <string name="blocked_unblock">Desblokeatu</string>
     <string name="blocked_load_error">Ezin izan dira kargatu blokeatutako zenbakiak</string>
+    <string name="starred_title">Izarrak</string>
+    <string name="starred_empty_title">Ez dago izardun mezurik</string>
+    <string name="starred_empty_subtitle">Izartu mezu garrantzitsuak hemen azkar aurkitzeko</string>
+    <string name="starred_load_error">Ezin izan dira kargatu izardun mezuak</string>
 
     <string name="settings_title">Ezarpenak</string>
     <string name="settings_section_appearance">Itxura</string>
@@ -329,13 +337,4 @@ Ez dago idatzita: %4$d</string>
     <string name="import_password_hint">Sartu fitxategi hau esportatzeko erabilitako pasahitza.</string>
     <string name="import_password_action">Desblokeatu</string>
     <string name="import_wrong_password">Pasahitz okerra edo fitxategi hondatua</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

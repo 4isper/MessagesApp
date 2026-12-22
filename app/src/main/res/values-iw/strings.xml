@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">לא ניתן לצרף את הקובץ</string>
     <string name="chat_attach_too_large">הקובץ גדול מדי עבור MMS</string>
     <string name="chat_attach_too_many">יותר מדי קבצים מצורפים</string>
+    <string name="chat_drop_attachments">שחרר כאן קבצים כדי לצרף</string>
     <string name="chat_mms_placeholder">הודעת מדיה (MMS)</string>
     <string name="chat_status_sending">שְׁלִיחָה</string>
     <string name="chat_status_sent">נשלח</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">הודעה יוצאת</string>
     <string name="chat_message_menu_select">בחר טקסט</string>
     <string name="chat_message_menu_details">פרטים</string>
+    <string name="chat_message_menu_star">כּוֹכָב</string>
+    <string name="chat_message_menu_unstar">הסר מסימון בכוכב</string>
+    <string name="chat_message_starred_a11y">מסומן בכוכב</string>
     <string name="chat_message_details_title">פרטי הודעה</string>
     <string name="chat_detail_from">מִן</string>
     <string name="chat_detail_to">אֶל</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">הודעות ממספרים חסומים מוסתרות ואינן מודיעות לך</string>
     <string name="blocked_unblock">בטל את החסימה</string>
     <string name="blocked_load_error">לא ניתן לטעון מספרים חסומים</string>
+    <string name="starred_title">מסומן בכוכב</string>
+    <string name="starred_empty_title">אין הודעות מסומנות בכוכב</string>
+    <string name="starred_empty_subtitle">סמן הודעות חשובות בכוכב כדי למצוא אותן כאן במהירות</string>
+    <string name="starred_load_error">לא ניתן היה לטעון הודעות מסומנות בכוכב</string>
 
     <string name="settings_title">הגדרות</string>
     <string name="settings_section_appearance">הוֹפָעָה</string>
@@ -329,13 +337,4 @@
     <string name="import_password_hint">הזן את הסיסמה המשמשת בעת ייצוא קובץ זה.</string>
     <string name="import_password_action">לִפְתוֹחַ</string>
     <string name="import_wrong_password">סיסמה שגויה או קובץ פגום</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

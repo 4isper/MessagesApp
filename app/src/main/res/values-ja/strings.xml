@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">ファイルを添付できませんでした</string>
     <string name="chat_attach_too_large">ファイルが MMS には大きすぎます</string>
     <string name="chat_attach_too_many">添付ファイルが多すぎます</string>
+    <string name="chat_drop_attachments">ここにファイルをドロップして添付します</string>
     <string name="chat_mms_placeholder">メディアメッセージ (MMS)</string>
     <string name="chat_status_sending">送信中</string>
     <string name="chat_status_sent">送信済み</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">送信メッセージ</string>
     <string name="chat_message_menu_select">テキストを選択</string>
     <string name="chat_message_menu_details">詳細</string>
+    <string name="chat_message_menu_star">星</string>
+    <string name="chat_message_menu_unstar">スター付きから削除</string>
+    <string name="chat_message_starred_a11y">スター付き</string>
     <string name="chat_message_details_title">メッセージの詳細</string>
     <string name="chat_detail_from">から</string>
     <string name="chat_detail_to">に</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">ブロックされた番号からのメッセージは非表示になり、通知されません</string>
     <string name="blocked_unblock">ブロックを解除する</string>
     <string name="blocked_load_error">ブロックされた番号を読み込めませんでした</string>
+    <string name="starred_title">スター付き</string>
+    <string name="starred_empty_title">スター付きメッセージはありません</string>
+    <string name="starred_empty_subtitle">重要なメッセージにスターを付けると、ここですぐに見つけられます</string>
+    <string name="starred_load_error">スター付きメッセージを読み込めませんでした</string>
 
     <string name="settings_title">設定</string>
     <string name="settings_section_appearance">外観</string>
@@ -329,13 +337,4 @@
     <string name="import_password_hint">このファイルをエクスポートするときに使用するパスワードを入力します。</string>
     <string name="import_password_action">ロックを解除する</string>
     <string name="import_wrong_password">間違ったパスワードまたは破損したファイル</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Ti siña ma addåpta i file</string>
     <string name="chat_attach_too_large">I file dangkolo para MMS</string>
     <string name="chat_attach_too_many">Meggai na attachment</string>
+    <string name="chat_drop_attachments">Na\'halom i file siha guini para un attach</string>
     <string name="chat_mms_placeholder">Mensåhi gi i media (MMS)</string>
     <string name="chat_status_sending">Manma\'pos</string>
     <string name="chat_status_sent">Ha nahanao</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Mensåhi ni\' para u huyong</string>
     <string name="chat_message_menu_select">Pulan tinige\'</string>
     <string name="chat_message_menu_details">Mas infotmasion</string>
+    <string name="chat_message_menu_star">Puti\'on</string>
+    <string name="chat_message_menu_unstar">Na\'suha ginen i estreyas</string>
+    <string name="chat_message_starred_a11y">Ma\'estreyas</string>
     <string name="chat_message_details_title">I detalle put i mensåhi</string>
     <string name="chat_detail_from">Ginen</string>
     <string name="chat_detail_to">Para</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">I mensåhi siha ginen i numeron ni\' mababa ma espiha ya ti ma na\'tungo\' hao</string>
     <string name="blocked_unblock">Na\'fanhuyong</string>
     <string name="blocked_load_error">Ti siña ma\'a\'atan i numeron-ñiha ni\' mababa</string>
+    <string name="starred_title">Ma\'estreyas</string>
+    <string name="starred_empty_title">Taya\' estreyas na mensåhi siha</string>
+    <string name="starred_empty_subtitle">Estreyas i mensåhi siha ni\' impottånte para un sodda\' siha guini ensegidas</string>
+    <string name="starred_load_error">Ti siña ma\'a\'atan i mensåhi siha ni\' ma\'estreyas</string>
 
     <string name="settings_title">Setbisio siha</string>
     <string name="settings_section_appearance">Kakko</string>
@@ -329,13 +337,4 @@ Ti ma tuge\': %4$d</string>
     <string name="import_password_hint">Na\'halom i password ni\' un usa yanggen un na\'huyong este na file.</string>
     <string name="import_password_action">Na\'lå\'la\'</string>
     <string name="import_wrong_password">Ti maolek i password pat ma\'utot na file</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

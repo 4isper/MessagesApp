@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">ਫ਼ਾਈਲ ਨੱਥੀ ਨਹੀਂ ਕੀਤੀ ਜਾ ਸਕੀ</string>
     <string name="chat_attach_too_large">MMS ਲਈ ਫ਼ਾਈਲ ਬਹੁਤ ਵੱਡੀ ਹੈ</string>
     <string name="chat_attach_too_many">ਬਹੁਤ ਸਾਰੀਆਂ ਅਟੈਚਮੈਂਟਾਂ</string>
+    <string name="chat_drop_attachments">ਨੱਥੀ ਕਰਨ ਲਈ ਫਾਈਲਾਂ ਨੂੰ ਇੱਥੇ ਸੁੱਟੋ</string>
     <string name="chat_mms_placeholder">ਮੀਡੀਆ ਸੁਨੇਹਾ (MMS)</string>
     <string name="chat_status_sending">ਭੇਜ ਰਿਹਾ ਹੈ</string>
     <string name="chat_status_sent">ਭੇਜਿਆ</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">ਆਊਟਗੋਇੰਗ ਸੁਨੇਹਾ</string>
     <string name="chat_message_menu_select">ਟੈਕਸਟ ਚੁਣੋ</string>
     <string name="chat_message_menu_details">ਵੇਰਵੇ</string>
+    <string name="chat_message_menu_star">ਤਾਰਾ</string>
+    <string name="chat_message_menu_unstar">ਤਾਰਾਬੱਧ ਵਿੱਚੋਂ ਹਟਾਓ</string>
+    <string name="chat_message_starred_a11y">ਸਟਾਰ ਕੀਤਾ ਗਿਆ</string>
     <string name="chat_message_details_title">ਸੁਨੇਹਾ ਵੇਰਵੇ</string>
     <string name="chat_detail_from">ਤੋਂ</string>
     <string name="chat_detail_to">ਨੂੰ</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">ਬਲੌਕ ਕੀਤੇ ਨੰਬਰਾਂ ਤੋਂ ਸੁਨੇਹੇ ਲੁਕੇ ਹੋਏ ਹਨ ਅਤੇ ਤੁਹਾਨੂੰ ਸੂਚਿਤ ਨਹੀਂ ਕਰਦੇ ਹਨ</string>
     <string name="blocked_unblock">ਅਨਬਲੌਕ ਕਰੋ</string>
     <string name="blocked_load_error">ਬਲੌਕ ਕੀਤੇ ਨੰਬਰਾਂ ਨੂੰ ਲੋਡ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ</string>
+    <string name="starred_title">ਸਟਾਰ ਕੀਤਾ ਗਿਆ</string>
+    <string name="starred_empty_title">ਕੋਈ ਤਾਰਾਬੱਧ ਸੁਨੇਹੇ ਨਹੀਂ ਹਨ</string>
+    <string name="starred_empty_subtitle">ਮਹੱਤਵਪੂਰਨ ਸੁਨੇਹਿਆਂ ਨੂੰ ਇੱਥੇ ਤੇਜ਼ੀ ਨਾਲ ਲੱਭਣ ਲਈ ਉਹਨਾਂ ਨੂੰ ਸਟਾਰ ਕਰੋ</string>
+    <string name="starred_load_error">ਤਾਰਾਬੱਧ ਸੁਨੇਹੇ ਲੋਡ ਨਹੀਂ ਕੀਤੇ ਜਾ ਸਕੇ</string>
 
     <string name="settings_title">ਸੈਟਿੰਗਾਂ</string>
     <string name="settings_section_appearance">ਦਿੱਖ</string>
@@ -329,13 +337,4 @@
     <string name="import_password_hint">ਇਸ ਫ਼ਾਈਲ ਨੂੰ ਨਿਰਯਾਤ ਕਰਨ ਵੇਲੇ ਵਰਤਿਆ ਗਿਆ ਪਾਸਵਰਡ ਦਰਜ ਕਰੋ।</string>
     <string name="import_password_action">ਅਨਲੌਕ ਕਰੋ</string>
     <string name="import_wrong_password">ਗਲਤ ਪਾਸਵਰਡ ਜਾਂ ਖਰਾਬ ਹੋਈ ਫਾਈਲ</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

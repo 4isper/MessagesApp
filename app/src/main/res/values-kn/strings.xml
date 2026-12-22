@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">ಫೈಲ್ ಅನ್ನು ಲಗತ್ತಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</string>
     <string name="chat_attach_too_large">MMS ಗೆ ಫೈಲ್ ತುಂಬಾ ದೊಡ್ಡದಾಗಿದೆ</string>
     <string name="chat_attach_too_many">ಹಲವಾರು ಲಗತ್ತುಗಳು</string>
+    <string name="chat_drop_attachments">ಲಗತ್ತಿಸಲು ಫೈಲ್‌ಗಳನ್ನು ಇಲ್ಲಿ ಬಿಡಿ</string>
     <string name="chat_mms_placeholder">ಮಾಧ್ಯಮ ಸಂದೇಶ (MMS)</string>
     <string name="chat_status_sending">ಕಳುಹಿಸಲಾಗುತ್ತಿದೆ</string>
     <string name="chat_status_sent">ಕಳುಹಿಸಲಾಗಿದೆ</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">ಹೊರಹೋಗುವ ಸಂದೇಶ</string>
     <string name="chat_message_menu_select">ಪಠ್ಯವನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
     <string name="chat_message_menu_details">ವಿವರಗಳು</string>
+    <string name="chat_message_menu_star">ನಕ್ಷತ್ರ</string>
+    <string name="chat_message_menu_unstar">ನಕ್ಷತ್ರ ಹಾಕಿದ್ದರಿಂದ ತೆಗೆದುಹಾಕಿ</string>
+    <string name="chat_message_starred_a11y">ನಕ್ಷತ್ರ ಹಾಕಲಾಗಿದೆ</string>
     <string name="chat_message_details_title">ಸಂದೇಶದ ವಿವರಗಳು</string>
     <string name="chat_detail_from">ಇಂದ</string>
     <string name="chat_detail_to">ಗೆ</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">ನಿರ್ಬಂಧಿಸಿದ ಸಂಖ್ಯೆಗಳಿಂದ ಸಂದೇಶಗಳನ್ನು ಮರೆಮಾಡಲಾಗಿದೆ ಮತ್ತು ನಿಮಗೆ ತಿಳಿಸಬೇಡಿ</string>
     <string name="blocked_unblock">ಅನಿರ್ಬಂಧಿಸಿ</string>
     <string name="blocked_load_error">ನಿರ್ಬಂಧಿಸಲಾದ ಸಂಖ್ಯೆಗಳನ್ನು ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</string>
+    <string name="starred_title">ನಕ್ಷತ್ರ ಹಾಕಲಾಗಿದೆ</string>
+    <string name="starred_empty_title">ನಕ್ಷತ್ರ ಹಾಕಿದ ಸಂದೇಶಗಳಿಲ್ಲ</string>
+    <string name="starred_empty_subtitle">ಇಲ್ಲಿ ತ್ವರಿತವಾಗಿ ಹುಡುಕಲು ಪ್ರಮುಖ ಸಂದೇಶಗಳಿಗೆ ನಕ್ಷತ್ರ ಹಾಕಿ</string>
+    <string name="starred_load_error">ನಕ್ಷತ್ರ ಹಾಕಿದ ಸಂದೇಶಗಳನ್ನು ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</string>
 
     <string name="settings_title">ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
     <string name="settings_section_appearance">ಗೋಚರತೆ</string>
@@ -329,13 +337,4 @@
     <string name="import_password_hint">ಈ ಫೈಲ್ ಅನ್ನು ರಫ್ತು ಮಾಡುವಾಗ ಬಳಸಿದ ಪಾಸ್‌ವರ್ಡ್ ಅನ್ನು ನಮೂದಿಸಿ.</string>
     <string name="import_password_action">ಅನ್ಲಾಕ್ ಮಾಡಿ</string>
     <string name="import_wrong_password">ತಪ್ಪಾದ ಪಾಸ್ವರ್ಡ್ ಅಥವಾ ಹಾನಿಗೊಳಗಾದ ಫೈಲ್</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

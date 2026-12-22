@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">تيدق داڤت ملمڤيركن فايل</string>
     <string name="chat_attach_too_large">فايل اين ترلالو بسر اونتوق MMS</string>
     <string name="chat_attach_too_many">ترلالو باڽق لاڤيسن</string>
+    <string name="chat_drop_attachments">جاتوهكن فايل د سيني اونتوق دلتقكن</string>
     <string name="chat_mms_placeholder">ميسيج ميديا ​​(MMS)</string>
     <string name="chat_status_sending">مڠهانتر</string>
     <string name="chat_status_sent">تله هانتر</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">ميسيج كلوار</string>
     <string name="chat_message_menu_select">ڤيليه تيك س</string>
     <string name="chat_message_menu_details">بوتيرن</string>
+    <string name="chat_message_menu_star">بينتڠ</string>
+    <string name="chat_message_menu_unstar">كلواركن دري بربينتڠ</string>
+    <string name="chat_message_starred_a11y">دبينتڠي</string>
     <string name="chat_message_details_title">ڤرينچين ميسيج</string>
     <string name="chat_detail_from">دري</string>
     <string name="chat_detail_to">اونتوق</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">ميسيج دري نومبور يڠ دبلوك ترسمبوڽي دان تيدق ممبريتاهو اندا</string>
     <string name="blocked_unblock">بوك بلوك</string>
     <string name="blocked_load_error">تيدق داڤت ممواتكن نومبور يڠ دسكت</string>
+    <string name="starred_title">دبينتڠي</string>
+    <string name="starred_empty_title">تياد ميسيج بربينتڠ</string>
+    <string name="starred_empty_subtitle">بينتڠ ميسيج ڤنتيڠ اونتوق منموكنڽ د سيني دڠن چڤت</string>
+    <string name="starred_load_error">تيدق داڤت ممواتكن ميسيج بربينتڠ</string>
 
     <string name="settings_title">سيتيڠ</string>
     <string name="settings_section_appearance">ڤنمڤيلن</string>
@@ -329,13 +337,4 @@
     <string name="import_password_hint">ماسوقكن كات كونچي يڠ دڬوناكن اڤابيلا مڠيكسڤورت فايل اين.</string>
     <string name="import_password_action">بوك كونچي</string>
     <string name="import_wrong_password">كات كونچي يڠ ساله اتاو فايل يڠ روسق</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

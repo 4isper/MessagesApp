@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Афаил ацҵара ауам</string>
     <string name="chat_attach_too_large">Афаил дуцәоуп ММС азы</string>
     <string name="chat_attach_too_many">Ацҵақәа рацәоуп</string>
+    <string name="chat_drop_attachments">Афаилқәа ацҵаразы абра иҭажәгал</string>
     <string name="chat_mms_placeholder">Амедиадырраҭара (ММС)</string>
     <string name="chat_status_sending">Ашьҭра</string>
     <string name="chat_status_sent">Инасышьҭит</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Адәықәҵаратә дырраҭара</string>
     <string name="chat_message_menu_select">Атекст алхтәуп</string>
     <string name="chat_message_menu_details">Ахәҭаҷқәа</string>
+    <string name="chat_message_menu_star">Аиаҵәа</string>
+    <string name="chat_message_menu_unstar">Ианыхтәуп еҵәала иарбоу аҟынтә</string>
+    <string name="chat_message_starred_a11y">Еҵәала иарбоу</string>
     <string name="chat_message_details_title">Ацҳара ахәҭаҷқәа</string>
     <string name="chat_detail_from">Уахьынтә</string>
     <string name="chat_detail_to">Аҟынӡа</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Иаанкылоу аномерқәа рҟынтәи адырраҭарақәа ҵәахуп, убри аҟнытә адырра шәырҭом</string>
     <string name="blocked_unblock">Аблокада аартра</string>
     <string name="blocked_load_error">Иалкыз аномерқәа рҭагалара ауам</string>
+    <string name="starred_title">Еҵәала иарбоу</string>
+    <string name="starred_empty_title">Еҵәала иарбоу адырраҭарақәа ыҟам</string>
+    <string name="starred_empty_subtitle">Ирласны абра рыԥшааразы акрызҵазкуа адырраҭарақәа аеҵәа</string>
+    <string name="starred_load_error">Еҵәала иарбоу адырраҭарақәа рҭагалара ауам</string>
 
     <string name="settings_title">Архиарақәа</string>
     <string name="settings_section_appearance">Аԥшра</string>
@@ -329,13 +337,4 @@
     <string name="import_password_hint">Иҭажәгал ари афаил аекспорт аан шәхы иашәырхәо аԥсыӡажәа.</string>
     <string name="import_password_action">Ашәхымс аартра</string>
     <string name="import_wrong_password">Ииашам ажәамаӡа ма иԥхасҭоу афаил</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Nashti te astarav o lil</string>
     <string name="chat_attach_too_large">O lil si but baro vash MMS</string>
     <string name="chat_attach_too_many">But ataśamentură</string>
+    <string name="chat_drop_attachments">Thov e lilǎ kathe te astaren len</string>
     <string name="chat_mms_placeholder">Medijako mesažo (MMS)</string>
     <string name="chat_status_sending">Bićhaldipen</string>
     <string name="chat_status_sent">Bićhaldo</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Mesažo savo źal avri</string>
     <string name="chat_message_menu_select">Alosar o tèksto</string>
     <string name="chat_message_menu_details">Detaja</string>
+    <string name="chat_message_menu_star">Ćerxaj</string>
+    <string name="chat_message_menu_unstar">Te lel pes katar o stele</string>
+    <string name="chat_message_starred_a11y">Stared</string>
     <string name="chat_message_details_title">Detalura pal-o mesaźo</string>
     <string name="chat_detail_from">Katar</string>
     <string name="chat_detail_to">Te</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">E mesaźură katar e blokirime gindura si garavde thaj na den tumenqe informàcia</string>
     <string name="blocked_unblock">Putar o bloko</string>
     <string name="blocked_load_error">Nashti te lav e blokirime numerora</string>
+    <string name="starred_title">Stared</string>
+    <string name="starred_empty_title">Naj stjerne mesaźură</string>
+    <string name="starred_empty_subtitle">Star importantne mesaźură te arakhes len kathe sigo</string>
+    <string name="starred_load_error">Nashti te putarel pes e mesažura e stelencar</string>
 
     <string name="settings_title">Paramètrură</string>
     <string name="settings_section_appearance">Inklipen</string>
@@ -329,13 +337,4 @@ Na si xramosardo: %4$d</string>
     <string name="import_password_hint">Thov o lav savo si kerdo kana exportis kadava lil.</string>
     <string name="import_password_action">Putar</string>
     <string name="import_wrong_password">Nasul lav vaj phagerdo lil</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

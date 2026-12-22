@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">ફાઇલ જોડી શકાઈ નથી</string>
     <string name="chat_attach_too_large">ફાઇલ MMS માટે ખૂબ મોટી છે</string>
     <string name="chat_attach_too_many">ઘણા બધા જોડાણો</string>
+    <string name="chat_drop_attachments">જોડવા માટે ફાઇલો અહીં મૂકો</string>
     <string name="chat_mms_placeholder">મીડિયા સંદેશ (MMS)</string>
     <string name="chat_status_sending">મોકલી રહ્યું છે</string>
     <string name="chat_status_sent">મોકલેલ</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">આઉટગોઇંગ સંદેશ</string>
     <string name="chat_message_menu_select">ટેક્સ્ટ પસંદ કરો</string>
     <string name="chat_message_menu_details">વિગતો</string>
+    <string name="chat_message_menu_star">તારો</string>
+    <string name="chat_message_menu_unstar">તારાંકિતમાંથી દૂર કરો</string>
+    <string name="chat_message_starred_a11y">તારાંકિત</string>
     <string name="chat_message_details_title">સંદેશ વિગતો</string>
     <string name="chat_detail_from">થી</string>
     <string name="chat_detail_to">થી</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">અવરોધિત નંબરોના સંદેશા છુપાયેલા છે અને તમને સૂચિત કરતા નથી</string>
     <string name="blocked_unblock">અનાવરોધિત કરો</string>
     <string name="blocked_load_error">અવરોધિત નંબરો લોડ કરી શકાયા નથી</string>
+    <string name="starred_title">તારાંકિત</string>
+    <string name="starred_empty_title">કોઈ તારાંકિત સંદેશા નથી</string>
+    <string name="starred_empty_subtitle">મહત્વપૂર્ણ સંદેશાઓને અહીં ઝડપથી શોધવા માટે તેમને સ્ટાર કરો</string>
+    <string name="starred_load_error">તારાંકિત સંદેશાઓ લોડ કરી શકાયા નથી</string>
 
     <string name="settings_title">સેટિંગ્સ</string>
     <string name="settings_section_appearance">દેખાવ</string>
@@ -329,13 +337,4 @@
     <string name="import_password_hint">આ ફાઇલની નિકાસ કરતી વખતે વપરાયેલ પાસવર્ડ દાખલ કરો.</string>
     <string name="import_password_action">અનલોક કરો</string>
     <string name="import_wrong_password">ખોટો પાસવર્ડ અથવા ક્ષતિગ્રસ્ત ફાઇલ</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

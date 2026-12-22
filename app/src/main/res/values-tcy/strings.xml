@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">ಫೈಲ್ ನ್ ಲಗತ್ತಿಸೆರೆ ಸಾಧ್ಯ ಆಯಿಜಿ</string>
     <string name="chat_attach_too_large">ಎಂಎಂಎಸ್ ಗ್ ಫೈಲ್ ಮಸ್ತ್ ಮಲ್ಲ ಉಂಡು</string>
     <string name="chat_attach_too_many">ಮಸ್ತ್ ಲಗತ್ತುಲು</string>
+    <string name="chat_drop_attachments">ಲಗತ್ತಿಸರೆ ಫೈಲ್ ಲೆನ್ ಮುಲ್ಪ ಬುಡ್ಲೆ</string>
     <string name="chat_mms_placeholder">ಮಾಧ್ಯಮ ಸಂದೇಶ (ಎಂಎಂಎಸ್)</string>
     <string name="chat_status_sending">ಕಡಪುಡುನ</string>
     <string name="chat_status_sent">ಕಡಪುಡಿಯ</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">ಪಿದಯಿ ಪೋಪಿನ ಸಂದೇಶ</string>
     <string name="chat_message_menu_select">ಪಠ್ಯೊನು ಆಯ್ಕೆ ಮಲ್ಪುಲೆ</string>
     <string name="chat_message_menu_details">ವಿವರ</string>
+    <string name="chat_message_menu_star">ತಾರಗೆ</string>
+    <string name="chat_message_menu_unstar">ನಕ್ಷತ್ರೊಡು ಉಪ್ಪುನವುಡ್ದ್ ದೆತ್ತ್ ಪಾಡ್ಲೆ</string>
+    <string name="chat_message_starred_a11y">ನಟನೆ ಮಲ್ತೆರ್</string>
     <string name="chat_message_details_title">ಸಂದೇಶದ ವಿವರೊಲು</string>
     <string name="chat_detail_from">ಮುಲ್ತುರ್ದ್</string>
     <string name="chat_detail_to">ಗ್</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">ಬ್ಲಾಕ್ ಮಲ್ತಿನ ಸಂಖ್ಯೆಲೆಡ್ದ್ ಬರ್ಪಿನ ಸಂದೇಶೊಲು ಮುಚ್ಚಿದ್ ಉಪ್ಪುಂಡು ಬೊಕ್ಕ ನಿಕುಲೆಗ್ ತೆರಿಪಾವುಜಿ</string>
     <string name="blocked_unblock">ಅನ್ಬ್ಲಾಕ್ ಮಲ್ಪುಲೆ</string>
     <string name="blocked_load_error">ತಡೆಯಿನ ಸಂಖ್ಯೆಲೆನ್ ಲೋಡ್ ಮಲ್ಪೆರೆ ಸಾಧ್ಯ ಆಯಿಜಿ</string>
+    <string name="starred_title">ನಟನೆ ಮಲ್ತೆರ್</string>
+    <string name="starred_empty_title">ನಕ್ಷತ್ರೊಡು ಉಪ್ಪುನ ಸಂದೇಶೊಲು ಇಜ್ಜಿ</string>
+    <string name="starred_empty_subtitle">ಮುಖ್ಯ ಸಂದೇಶೊಲೆನ್ ತ್ವರಿತವಾದ್ ಕಂಡುಕೊನೆರೆ ಸ್ಟಾರ್ ಮಲ್ಪುಲೆ</string>
+    <string name="starred_load_error">ನಕ್ಷತ್ರೊಡು ಉಪ್ಪುನ ಸಂದೇಶೊಲೆನ್ ಲೋಡ್ ಮಲ್ಪೆರೆ ಸಾಧ್ಯ ಆಯಿಜಿ</string>
 
     <string name="settings_title">ಸೆಟ್ಟಿಂಗ್ ಲು</string>
     <string name="settings_section_appearance">ತೋಜುನು</string>
@@ -329,13 +337,4 @@
     <string name="import_password_hint">ಈ ಫೈಲ್ ನ್ ರಫ್ತು ಮಲ್ಪುನಗ ಬಳಕೆ ಆಯಿನ ಗುಪ್ತಪದೊನು ನಮೂದಿಸಲೆ.</string>
     <string name="import_password_action">ಅನ್ಲಾಕ್ ಮಲ್ಪುಲೆ</string>
     <string name="import_wrong_password">ತಪ್ಪು ಗುಪ್ತಪದ ಅತ್ತ್ಂಡ ಹಾಳಾತಿನ ಫೈಲ್</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

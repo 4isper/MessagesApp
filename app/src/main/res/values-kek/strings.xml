@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Ink\'a\' kiru xk\'eeb\'al li archivo</string>
     <string name="chat_attach_too_large">Li archivo jwal nim choq’ re li MMS .</string>
     <string name="chat_attach_too_many">Naab\'al li k\'a\'aq re ru</string>
+    <string name="chat_drop_attachments">K’eheb’ li archivo arin re xk’eeb’al chi k’anjelak .</string>
     <string name="chat_mms_placeholder">Li esilal re li puktesink (MMS)</string>
     <string name="chat_status_sending">Xtaqlankil</string>
     <string name="chat_status_sent">Taqlanbil</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Li esilal yoo chi elk</string>
     <string name="chat_message_menu_select">Sik’ ru li tz’iib’anb’il esil .</string>
     <string name="chat_message_menu_details">Siink</string>
+    <string name="chat_message_menu_star">Chahim</string>
+    <string name="chat_message_menu_unstar">Risinkileb’ sa’ li chahim .</string>
+    <string name="chat_message_starred_a11y">Chahim</string>
     <string name="chat_message_details_title">Xch’olob’ankil li esil</string>
     <string name="chat_detail_from">Re</string>
     <string name="chat_detail_to">Re</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Eb’ li esil chalen chaq sa’eb’ li ajl li tz’aptz’ookeb’ muqmu ut ink’a’ neke’xk’e aawe resil .</string>
     <string name="blocked_unblock">Xch’e’b’al</string>
     <string name="blocked_load_error">Ink\'a\' kiru xk\'eeb\'al li ajl li tz\'aptz\'o</string>
+    <string name="starred_title">Chahim</string>
+    <string name="starred_empty_title">Maak’a’ li esil wan chahim .</string>
+    <string name="starred_empty_subtitle">Chahim li esil aajel ru re xtawb’aleb’ arin sa’ junpaat .</string>
+    <string name="starred_load_error">Ink\'a\' kiru xk\'eeb\'al li esil chahim</string>
 
     <string name="settings_title">Xk’uub’ankil</string>
     <string name="settings_section_appearance">Xrilbal</string>
@@ -329,13 +337,4 @@ Ink’a’ tz’iib’anb’il: %4$d .</string>
     <string name="import_password_hint">K’e li k’a’ru na’oksiman naq na’el chaq li archivo a’in.</string>
     <string name="import_password_action">Xteeb’al</string>
     <string name="import_wrong_password">Ink’a’ us li k’ab’a’ej malaj li archivo sachenaq .</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

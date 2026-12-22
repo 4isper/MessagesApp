@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Không thể đính kèm tập tin</string>
     <string name="chat_attach_too_large">Tệp quá lớn đối với MMS</string>
     <string name="chat_attach_too_many">Quá nhiều tệp đính kèm</string>
+    <string name="chat_drop_attachments">Thả tập tin vào đây để đính kèm</string>
     <string name="chat_mms_placeholder">Tin nhắn đa phương tiện (MMS)</string>
     <string name="chat_status_sending">Đang gửi</string>
     <string name="chat_status_sent">Đã gửi</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Tin nhắn đi</string>
     <string name="chat_message_menu_select">Chọn văn bản</string>
     <string name="chat_message_menu_details">Chi tiết</string>
+    <string name="chat_message_menu_star">Ngôi sao</string>
+    <string name="chat_message_menu_unstar">Xóa khỏi được gắn dấu sao</string>
+    <string name="chat_message_starred_a11y">Được gắn dấu sao</string>
     <string name="chat_message_details_title">Chi tiết tin nhắn</string>
     <string name="chat_detail_from">Từ</string>
     <string name="chat_detail_to">ĐẾN</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Tin nhắn từ số bị chặn sẽ bị ẩn và không thông báo cho bạn</string>
     <string name="blocked_unblock">Bỏ chặn</string>
     <string name="blocked_load_error">Không thể tải số bị chặn</string>
+    <string name="starred_title">Được gắn dấu sao</string>
+    <string name="starred_empty_title">Không có tin nhắn được gắn dấu sao</string>
+    <string name="starred_empty_subtitle">Gắn dấu sao cho các thư quan trọng để tìm thấy chúng ở đây một cách nhanh chóng</string>
+    <string name="starred_load_error">Không thể tải tin nhắn được gắn dấu sao</string>
 
     <string name="settings_title">Cài đặt</string>
     <string name="settings_section_appearance">Vẻ bề ngoài</string>
@@ -329,13 +337,4 @@ Chưa được viết: %4$d</string>
     <string name="import_password_hint">Nhập mật khẩu được sử dụng khi xuất tập tin này.</string>
     <string name="import_password_action">Mở khóa</string>
     <string name="import_wrong_password">Sai mật khẩu hoặc tập tin bị hỏng</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

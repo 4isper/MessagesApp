@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Anyɛɛɛ akɛ faili lɛ afata he</string>
     <string name="chat_attach_too_large">Faili lɛ da tsɔ kɛha MMS</string>
     <string name="chat_attach_too_many">Nibii ni akɛfataa he babaoo tsɔ</string>
+    <string name="chat_drop_attachments">Shĩ faili lɛ yɛ biɛ ni okɛfata he</string>
     <string name="chat_mms_placeholder">Shɛɛ sane (MMS)</string>
     <string name="chat_status_sending">Amajemɔ</string>
     <string name="chat_status_sent">Kɛya</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Shɛɛ sane ni miiya</string>
     <string name="chat_message_menu_select">Halamɔ niŋmaa</string>
     <string name="chat_message_menu_details">Ka shi faŋŋ</string>
+    <string name="chat_message_menu_star">Ŋulamii</string>
+    <string name="chat_message_menu_unstar">Jiemɔ kɛjɛ ŋulamii amli</string>
+    <string name="chat_message_starred_a11y">Akɛ ŋulamii ewo mli</string>
     <string name="chat_message_details_title">Shɛɛ sane lɛ mli fitsofitso</string>
     <string name="chat_detail_from">Kɛjɛ</string>
     <string name="chat_detail_to">Kɛŋya</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Akɛ shɛɛ saji ni jɛ nɔmbai ni atsĩ naa lɛ amli lɛ etee ni amɛtswaaa ole</string>
     <string name="blocked_unblock">Gbelemɔ</string>
     <string name="blocked_load_error">Enyɛɛɛ ekɛ yibɔi ni atsĩ naa lɛ awo mli</string>
+    <string name="starred_title">Akɛ ŋulamii ewo mli</string>
+    <string name="starred_empty_title">Shɛɛ saji ni akɛ ŋulamii ewo mli bɛ</string>
+    <string name="starred_empty_subtitle">Star shɛɛ saji ni he hiaa koni ona amɛ yɛ biɛ oya</string>
+    <string name="starred_load_error">Enyɛɛɛ ekɛ shɛɛ saji ni akɛ ŋulamii ewo mli lɛ awo mli</string>
 
     <string name="settings_title">Hetooi</string>
     <string name="settings_section_appearance">Bɔni oyɔɔ</string>
@@ -329,13 +337,4 @@ Aŋmaaa: %4$d</string>
     <string name="import_password_hint">Ŋmaa paswɛd ni akɛtsuɔ nii beni okɛ faili nɛɛ majeɔ lɛ.</string>
     <string name="import_password_action">Gbelemɔ</string>
     <string name="import_wrong_password">Password ni ejaaa loo faili ni efite</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

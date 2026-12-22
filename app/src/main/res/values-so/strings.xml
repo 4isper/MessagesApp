@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Waa ku lifaaqi kari waayay faylka</string>
     <string name="chat_attach_too_large">Faylku aad buu ugu weyn yahay MMS</string>
     <string name="chat_attach_too_many">lifaaqyo aad u badan</string>
+    <string name="chat_drop_attachments">Ku rid faylasha halkan si aad ugu lifaaqdo</string>
     <string name="chat_mms_placeholder">Fariinta warbaahinta (MMS)</string>
     <string name="chat_status_sending">Diraya</string>
     <string name="chat_status_sent">La diray</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">fariinta baxaysa</string>
     <string name="chat_message_menu_select">Dooro qoraalka</string>
     <string name="chat_message_menu_details">Faahfaahin</string>
+    <string name="chat_message_menu_star">Xiddig</string>
+    <string name="chat_message_menu_unstar">Ka saar xiddigta leh</string>
+    <string name="chat_message_starred_a11y">Xiddigeeyay</string>
     <string name="chat_message_details_title">Faahfaahinta fariinta</string>
     <string name="chat_detail_from">Ka</string>
     <string name="chat_detail_to">Ku</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Farriimaha ka imanaya lambarrada la xannibay way qarsoon yihiin oo kuma wargeliyaan</string>
     <string name="blocked_unblock">Furid</string>
     <string name="blocked_load_error">Ma rari karo tirooyinka xiran</string>
+    <string name="starred_title">Xiddigeeyay</string>
+    <string name="starred_empty_title">Fariimo xidig leh ma jiraan</string>
+    <string name="starred_empty_subtitle">Xidig fariimaha muhiimka ah si aad si dhakhso leh halkan ugu hesho</string>
+    <string name="starred_load_error">Ma rari karo fariimaha xidigta leh</string>
 
     <string name="settings_title">Dejinta</string>
     <string name="settings_section_appearance">Muuqashada</string>
@@ -329,13 +337,4 @@ Ma qoran: %4$d</string>
     <string name="import_password_hint">Geli erayga sirta ah ee la isticmaalo marka la dhoofinayo faylkan.</string>
     <string name="import_password_action">Fur</string>
     <string name="import_wrong_password">Furaha sirta ah ee khaldan ama faylka dhaawacmay</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

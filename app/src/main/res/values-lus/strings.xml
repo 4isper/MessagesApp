@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">File chu attach thei lo</string>
     <string name="chat_attach_too_large">File hi MMS tan chuan a lian lutuk</string>
     <string name="chat_attach_too_many">Attachment tam lutuk</string>
+    <string name="chat_drop_attachments">Hetah hian files drop la, attach rawh</string>
     <string name="chat_mms_placeholder">Media hmanga thuchah (MMS) .</string>
     <string name="chat_status_sending">Sending a ni</string>
     <string name="chat_status_sent">Thawn</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Thuchah chhuak chhuak</string>
     <string name="chat_message_menu_select">Text thlang rawh</string>
     <string name="chat_message_menu_details">Kimchang</string>
+    <string name="chat_message_menu_star">Arsi</string>
+    <string name="chat_message_menu_unstar">Starred atang hian paih rawh</string>
+    <string name="chat_message_starred_a11y">Starred a ni</string>
     <string name="chat_message_details_title">Message chungchang chipchiar takin</string>
     <string name="chat_detail_from">Atangin</string>
     <string name="chat_detail_to">Ah</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Number block atanga message lo lutte chu a thup a, a hriattir lo che</string>
     <string name="blocked_unblock">Unblock rawh</string>
     <string name="blocked_load_error">Blocked number a load thei lo</string>
+    <string name="starred_title">Starred a ni</string>
+    <string name="starred_empty_title">Starred message a awm lo</string>
+    <string name="starred_empty_subtitle">Hetah hian rang taka hmuh theih nan message pawimawh star rawh</string>
+    <string name="starred_load_error">Starred message a load thei lo</string>
 
     <string name="settings_title">Settings te pawh a awm</string>
     <string name="settings_section_appearance">Landan</string>
@@ -329,13 +337,4 @@ Thuziak a ni lo: %4$d</string>
     <string name="import_password_hint">He file hi export-na atana hman tur password kha ziak lut rawh.</string>
     <string name="import_password_action">Unlock rawh</string>
     <string name="import_wrong_password">Password dik lo emaw file chhia emaw</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Ax ueliyaya tijtlalis nopa amatl</string>
     <string name="chat_attach_too_large">Nopa amatl tlauel ueyi para MMS</string>
     <string name="chat_attach_too_many">Miak tlamantli tlen mosaloua</string>
+    <string name="chat_drop_attachments">Xikintlali archivos nikan para tijtlalis</string>
     <string name="chat_mms_placeholder">Tlajtoli tlen tlajtoli (MMS)</string>
     <string name="chat_status_sending">Nijtitlanis</string>
     <string name="chat_status_sent">Makajki</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Tlajtoli tlen kisa</string>
     <string name="chat_message_menu_select">Xijtlapejpeni tlajtoli</string>
     <string name="chat_message_menu_details">Kenijatsa</string>
+    <string name="chat_message_menu_star">Sitlali</string>
+    <string name="chat_message_menu_unstar">Xikixti tlen kipia sitlalimej</string>
+    <string name="chat_message_starred_a11y">Estrellados</string>
     <string name="chat_message_details_title">Tlayolmelahuali tlen tlajtoli</string>
     <string name="chat_detail_from">In</string>
     <string name="chat_detail_to">A</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Nopa tlajtoli tlen uala tlen números tlen tsaktokej eltok tlaatitok uan ax mitsyolmelauaj</string>
     <string name="blocked_unblock">Xijtlapoli</string>
     <string name="blocked_load_error">Ax uelki kitlalik nopa números tlen tsaktoya</string>
+    <string name="starred_title">Estrellados</string>
+    <string name="starred_empty_title">Ax onka tlajtoli tlen kipia sitlalimej</string>
+    <string name="starred_empty_subtitle">Xijtlali tlajtoli tlen tlauel ipati uan nimantsi tijpantis nikan</string>
+    <string name="starred_load_error">Ax ueliyaya tijtlalis tlajtoli tlen kipia sitlalimej</string>
 
     <string name="settings_title">Tlasenkaualistli</string>
     <string name="settings_section_appearance">Ixpantia</string>
@@ -329,13 +337,4 @@ Ax ijkuilijtok: %4$d</string>
     <string name="import_password_hint">Xikijkuilo nopa tlajtoli tlen tijtekiuis kemaj tijkixtis ni amatl.</string>
     <string name="import_password_action">Xijtlapo</string>
     <string name="import_wrong_password">Amo kuali tlajtoli o se amatl tlen amo kuali</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

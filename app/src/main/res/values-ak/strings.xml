@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Entumi mfa fael no nka ho</string>
     <string name="chat_attach_too_large">Fael no sõ dodo ma MMS</string>
     <string name="chat_attach_too_many">Nneɛma a wɔde bata ho pii dodo</string>
+    <string name="chat_drop_attachments">Fa fael ahorow gu ha na fa bata ho</string>
     <string name="chat_mms_placeholder">Nsɛm ho amanneɛbɔfo nkrasɛm (MMS) .</string>
     <string name="chat_status_sending">Nneɛma a wɔde mena</string>
     <string name="chat_status_sent">De kɔ</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Nkrasɛm a ɛkɔ akyiri</string>
     <string name="chat_message_menu_select">Paw nsɛm a wɔakyerɛw</string>
     <string name="chat_message_menu_details">Nkyerɛmu</string>
+    <string name="chat_message_menu_star">Nsoroma</string>
+    <string name="chat_message_menu_unstar">Yi fi nsoromma mu hwɛ</string>
+    <string name="chat_message_starred_a11y">Nsoromma a wɔde ahyɛ mu</string>
     <string name="chat_message_details_title">Nkrasɛm no ho nsɛm a ɛkɔ akyiri</string>
     <string name="chat_detail_from">Firi</string>
     <string name="chat_detail_to">Kɔ</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Wɔde nkrasɛm a efi nɔma a wɔasiw ano no asie na ɛmmɔ wo amanneɛ</string>
     <string name="blocked_unblock">Unblock no fi mu</string>
     <string name="blocked_load_error">Entumi mfa nɔma a wɔasiw ano no nhyɛ mu</string>
+    <string name="starred_title">Nsoromma a wɔde ahyɛ mu</string>
+    <string name="starred_empty_title">Nkrasɛm a nsoromma ahyɛ mu ma biara nni hɔ</string>
+    <string name="starred_empty_subtitle">Star nkrasɛm a ɛho hia na woahu wɔn wɔ ha ntɛm</string>
+    <string name="starred_load_error">Entumi nhyɛ nkrasɛm a nsoromma ahyɛ mu ma</string>
 
     <string name="settings_title">Nsiesiei a Wɔde Yɛ Adwuma</string>
     <string name="settings_section_appearance">Mmaeɛ</string>
@@ -329,13 +337,4 @@ Wɔnkyerɛwee: %4$d</string>
     <string name="import_password_hint">Hyehyɛ password a wode dii dwuma bere a wode fael yi rekɔ amannɔne no.</string>
     <string name="import_password_action">Bue afiri no mu</string>
     <string name="import_wrong_password">Password a ɛnteɛ anaasɛ fael a asɛe</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

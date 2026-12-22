@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">फाइल संलग्न ना हो पावल</string>
     <string name="chat_attach_too_large">फाइल एमएमएस खातिर बहुत बड़ बा</string>
     <string name="chat_attach_too_many">बहुते लगाव हो गइल</string>
+    <string name="chat_drop_attachments">संलग्न करे खातिर फाइल इहाँ छोड़ दीं</string>
     <string name="chat_mms_placeholder">मीडिया संदेश (एमएमएस) के बा।</string>
     <string name="chat_status_sending">भेजत बानी</string>
     <string name="chat_status_sent">भैजल गईल</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">आउटगोइंग संदेश बा</string>
     <string name="chat_message_menu_select">पाठ के चयन करीं</string>
     <string name="chat_message_menu_details">विवरण</string>
+    <string name="chat_message_menu_star">तारा</string>
+    <string name="chat_message_menu_unstar">स्टार से हटा दिहल जाव</string>
+    <string name="chat_message_starred_a11y">अभिनय कइले बाड़न</string>
     <string name="chat_message_details_title">संदेश के विवरण दिहल गइल बा</string>
     <string name="chat_detail_from">से</string>
     <string name="chat_detail_to">खातिर</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">ब्लॉक नंबर से आवे वाला मैसेज छिपल रहेला अवुरी आपके सूचना ना देवेला</string>
     <string name="blocked_unblock">अनब्लॉक कर दिहल जाव</string>
     <string name="blocked_load_error">अवरुद्ध नंबर लोड ना हो सकल</string>
+    <string name="starred_title">अभिनय कइले बाड़न</string>
+    <string name="starred_empty_title">कवनो स्टार वाला संदेश ना</string>
+    <string name="starred_empty_subtitle">इहाँ जल्दी से खोजे खातिर महत्वपूर्ण संदेश के स्टार करीं</string>
+    <string name="starred_load_error">स्टार वाला संदेश लोड ना हो सकल</string>
 
     <string name="settings_title">सेटिंग्स के बारे में बतावल गइल बा</string>
     <string name="settings_section_appearance">भेख</string>
@@ -329,13 +337,4 @@
     <string name="import_password_hint">एह फाइल के निर्यात करत घरी इस्तेमाल कइल पासवर्ड दर्ज करीं.</string>
     <string name="import_password_action">अनलॉक करीं</string>
     <string name="import_wrong_password">गलत पासवर्ड भा खराब फाइल बा</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

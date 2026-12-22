@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">ဢမ်ႇၸၢင်ႈၸပ်းၾၢႆႇ</string>
     <string name="chat_attach_too_large">ၾၢႆႇမၼ်းယႂ်ႇၼႃႇ တႃႇ MMS</string>
     <string name="chat_attach_too_many">ၶေႃႈၸပ်းၼမ်ၼႃႇ</string>
+    <string name="chat_drop_attachments">ဢဝ်ၾၢႆႇမႃးသႂ်ႇတီႈၼႆႈ တႃႇတေသႂ်ႇ</string>
     <string name="chat_mms_placeholder">ၶေႃႈၵႂၢမ်းသိုဝ်ႇၶၢဝ်ႇ (MMS)</string>
     <string name="chat_status_sending">သူင်ႇ</string>
     <string name="chat_status_sent">သူင်ႇ</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">ၶေႃႈၵႂၢမ်းဢွၵ်ႇ</string>
     <string name="chat_message_menu_select">လိူၵ်ႈလိၵ်ႈ</string>
     <string name="chat_message_menu_details">ႁူဝ်ယွၺ်ႊ</string>
+    <string name="chat_message_menu_star">လၢဝ်</string>
+    <string name="chat_message_menu_unstar">ဢဝ်ဢွၵ်ႇတီႈဢၼ်မီးလၢဝ်</string>
+    <string name="chat_message_starred_a11y">လဵၼ်ႈလၢဝ်</string>
     <string name="chat_message_details_title">ၶေႃႈမုၼ်းၶေႃႈၵႂၢမ်း</string>
     <string name="chat_detail_from">မႃးတီႈ</string>
     <string name="chat_detail_to">ထိုင်</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">ၶေႃႈၵႂၢမ်း ဢၼ်လုၵ်ႉတီႈမၢႆၾူၼ်းဢၼ်ႁႄႉဝႆႉၼၼ်ႉ လပ်ႉဝႆႉလႄႈ ဢမ်ႇပွင်ႇၶၢဝ်ႇပၼ်ၸဝ်ႈၵဝ်ႇ</string>
     <string name="blocked_unblock">ပိုတ်ႇႁႄႉ</string>
     <string name="blocked_load_error">ဢမ်ႇၸၢင်ႈဢဝ်မၢႆဢၼ်ႁႄႉဝႆႉ</string>
+    <string name="starred_title">လဵၼ်ႈလၢဝ်</string>
+    <string name="starred_empty_title">ဢမ်ႇမီးလိၵ်ႈလၢဝ်</string>
+    <string name="starred_empty_subtitle">လၢဝ်ၶေႃႈၵႂၢမ်းလမ်ႇလွင်ႈ တႃႇႁႃၶဝ်တီႈၼႆႈဝႆးဝႆး</string>
+    <string name="starred_load_error">ဢမ်ႇၸၢင်ႈဢဝ်လိၵ်ႈဢၼ်မီးလၢဝ်သႂ်ႇလႆႈ</string>
 
     <string name="settings_title">လွင်ႈတမ်းဝၢင်း</string>
     <string name="settings_section_appearance">ပေႃႇဢွၵ်ႇမႃး</string>
@@ -329,13 +337,4 @@
     <string name="import_password_hint">သႂ်ႇပၼ် မၢႆလပ်ႉ ဢၼ်ၸႂ်ႉတိုဝ်း မိူဝ်ႈသူင်ႇဢွၵ်ႇ ၾၢႆႇၼႆႉ။</string>
     <string name="import_password_action">ပိုတ်ႇၽုၺ်ႇ</string>
     <string name="import_wrong_password">မၢႆလပ်ႉၽိတ်း ဢမ်ႇၼၼ် ၾၢႆႇလူႉလႅဝ်</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

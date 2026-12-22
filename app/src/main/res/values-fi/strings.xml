@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Tiedostoa ei voitu liittää</string>
     <string name="chat_attach_too_large">Tiedosto on liian suuri multimediaviestille</string>
     <string name="chat_attach_too_many">Liikaa liitteitä</string>
+    <string name="chat_drop_attachments">Liitä tiedostot pudottamalla tähän</string>
     <string name="chat_mms_placeholder">Mediaviesti (MMS)</string>
     <string name="chat_status_sending">Lähetetään</string>
     <string name="chat_status_sent">Lähetetty</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Lähtevä viesti</string>
     <string name="chat_message_menu_select">Valitse teksti</string>
     <string name="chat_message_menu_details">Yksityiskohdat</string>
+    <string name="chat_message_menu_star">Tähti</string>
+    <string name="chat_message_menu_unstar">Poista tähdellä merkityistä</string>
+    <string name="chat_message_starred_a11y">tähdellä merkitty</string>
     <string name="chat_message_details_title">Viestin tiedot</string>
     <string name="chat_detail_from">From</string>
     <string name="chat_detail_to">Vastaanottaja</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Viestit estetyistä numeroista ovat piilotettuja eivätkä ilmoita sinulle</string>
     <string name="blocked_unblock">Kumoa esto</string>
     <string name="blocked_load_error">Estettyjä numeroita ei voitu ladata</string>
+    <string name="starred_title">tähdellä merkitty</string>
+    <string name="starred_empty_title">Ei tähdellä merkittyjä viestejä</string>
+    <string name="starred_empty_subtitle">Merkitse tärkeät viestit tähdellä löytääksesi ne täältä nopeasti</string>
+    <string name="starred_load_error">Tähdellä merkittyjä viestejä ei voitu ladata</string>
 
     <string name="settings_title">Asetukset</string>
     <string name="settings_section_appearance">Ulkonäkö</string>
@@ -329,13 +337,4 @@ Not written: %4$d</string>
     <string name="import_password_hint">Anna salasana, jota käytettiin vietäessä tämä tiedosto.</string>
     <string name="import_password_action">Avata</string>
     <string name="import_wrong_password">Väärä salasana tai vioittunut tiedosto</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

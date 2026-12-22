@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">No s\'ha pogut adjuntar el fitxer</string>
     <string name="chat_attach_too_large">El fitxer és massa gran per a MMS</string>
     <string name="chat_attach_too_many">Massa fitxers adjunts</string>
+    <string name="chat_drop_attachments">Deixeu fitxers aquí per adjuntar-los</string>
     <string name="chat_mms_placeholder">Missatge multimèdia (MMS)</string>
     <string name="chat_status_sending">Enviament</string>
     <string name="chat_status_sent">Enviat</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Missatge de sortida</string>
     <string name="chat_message_menu_select">Seleccioneu text</string>
     <string name="chat_message_menu_details">Detalls</string>
+    <string name="chat_message_menu_star">Estrella</string>
+    <string name="chat_message_menu_unstar">Elimina dels destacats</string>
+    <string name="chat_message_starred_a11y">Destacat</string>
     <string name="chat_message_details_title">Detalls del missatge</string>
     <string name="chat_detail_from">Des de</string>
     <string name="chat_detail_to">A</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Els missatges dels números bloquejats s\'amaguen i no us avisen</string>
     <string name="blocked_unblock">Desbloqueja</string>
     <string name="blocked_load_error">No s\'han pogut carregar els números bloquejats</string>
+    <string name="starred_title">Destacat</string>
+    <string name="starred_empty_title">No hi ha missatges destacats</string>
+    <string name="starred_empty_subtitle">Destaqueu missatges importants per trobar-los aquí ràpidament</string>
+    <string name="starred_load_error">No s\'han pogut carregar els missatges destacats</string>
 
     <string name="settings_title">Configuració</string>
     <string name="settings_section_appearance">Aparença</string>
@@ -329,13 +337,4 @@ No escrit: %4$d</string>
     <string name="import_password_hint">Introduïu la contrasenya utilitzada en exportar aquest fitxer.</string>
     <string name="import_password_action">Desbloqueja</string>
     <string name="import_wrong_password">Contrasenya incorrecta o fitxer danyat</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

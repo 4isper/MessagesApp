@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">No se pol tacar el file</string>
     <string name="chat_attach_too_large">El file el xe masa grando pa MMS</string>
     <string name="chat_attach_too_many">Massa allegati</string>
+    <string name="chat_drop_attachments">Buta i file qua pa tacarli</string>
     <string name="chat_mms_placeholder">Mesajo mediatico (MMS)</string>
     <string name="chat_status_sending">Mandando</string>
     <string name="chat_status_sent">Invià</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Mesajo in uscita</string>
     <string name="chat_message_menu_select">Selesiona el testo</string>
     <string name="chat_message_menu_details">Detaji</string>
+    <string name="chat_message_menu_star">Stela</string>
+    <string name="chat_message_menu_unstar">Cava da steła</string>
+    <string name="chat_message_starred_a11y">Stełà</string>
     <string name="chat_message_details_title">Detagli del mesajo</string>
     <string name="chat_detail_from">Da</string>
     <string name="chat_detail_to">A</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">I mesaji da numeri blocài i xe sconti e no i te avvisa</string>
     <string name="blocked_unblock">Sbloca</string>
     <string name="blocked_load_error">No se pol caricare i numeri blocài</string>
+    <string name="starred_title">Stełà</string>
+    <string name="starred_empty_title">Nisun mesajo co stełe</string>
+    <string name="starred_empty_subtitle">Steła i mesaji inportanti pa catarli qua in pressia</string>
+    <string name="starred_load_error">No se pol caricare i mesaji stełai</string>
 
     <string name="settings_title">Inpostasion</string>
     <string name="settings_section_appearance">Speto</string>
@@ -329,13 +337,4 @@ No scritto: %4$d</string>
     <string name="import_password_hint">Inserìr ła password doparà pa l’esportasion de sto file.</string>
     <string name="import_password_action">Sbloca</string>
     <string name="import_wrong_password">Password sbalià o file rovinà</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

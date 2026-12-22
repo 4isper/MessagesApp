@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Enda ulih ngelekatka fail nya</string>
     <string name="chat_attach_too_large">Fail nya kelalu besai ungkup MMS .</string>
     <string name="chat_attach_too_many">Kelalu mayuh lampiran</string>
+    <string name="chat_drop_attachments">Drop fail ditu kena ngelekatka .</string>
     <string name="chat_mms_placeholder">Pesan media (MMS)</string>
     <string name="chat_status_sending">Nganjung</string>
     <string name="chat_status_sent">Anjung</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Pesan ti deka pansut</string>
     <string name="chat_message_menu_select">Pilih teks</string>
     <string name="chat_message_menu_details">Penerang</string>
+    <string name="chat_message_menu_star">Bintang</string>
+    <string name="chat_message_menu_unstar">Buai ari ti dibintang .</string>
+    <string name="chat_message_starred_a11y">Dibintang</string>
     <string name="chat_message_details_title">Penerang pasal pesan</string>
     <string name="chat_detail_from">Ari</string>
     <string name="chat_detail_to">Ngagai</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Pesan ari lumur ti disekat dilalaika lalu enda madah ngagai nuan .</string>
     <string name="blocked_unblock">Buka sekat</string>
     <string name="blocked_load_error">Enda ulih muat lumur ti disekat</string>
+    <string name="starred_title">Dibintang</string>
+    <string name="starred_empty_title">Nadai pesan ti dibintang</string>
+    <string name="starred_empty_subtitle">Bintang pesan penting kena ngiga sida ditu enggau jampat .</string>
+    <string name="starred_load_error">Enda ulih muat pesan ti bebintang</string>
 
     <string name="settings_title">Atur</string>
     <string name="settings_section_appearance">Gamal</string>
@@ -329,13 +337,4 @@ Enda ditulis: %4$d</string>
     <string name="import_password_hint">Masukka password ti dikena lebuh ngeluarka fail tu.</string>
     <string name="import_password_action">Buka kunchi</string>
     <string name="import_wrong_password">Salah password tauka fail ti rusak</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

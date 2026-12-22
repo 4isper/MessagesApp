@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">File cu peh khawh a si lo</string>
     <string name="chat_attach_too_large">File cu MMS caah a ngan tuk</string>
     <string name="chat_attach_too_many">Pehtlaihnak tampi</string>
+    <string name="chat_drop_attachments">Pehtlaihnak caah file pawl kha hika ah chiah</string>
     <string name="chat_mms_placeholder">Media thawngthanhnak (MMS)</string>
     <string name="chat_status_sending">Kuat</string>
     <string name="chat_status_sent">Kuat</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">A chuakmi thawngthanhnak</string>
     <string name="chat_message_menu_select">Cafang thim</string>
     <string name="chat_message_menu_details">A dikthlir</string>
+    <string name="chat_message_menu_star">Arfi</string>
+    <string name="chat_message_menu_unstar">Arfi aa telmi chungin hloh</string>
+    <string name="chat_message_starred_a11y">Arfi a ngeimi</string>
     <string name="chat_message_details_title">Cakuat konglam</string>
     <string name="chat_detail_from">Mah in hin</string>
     <string name="chat_detail_to">Sin ah</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Block tuahmi nambar hna in cakuat pawl cu an thuh i an in theihter lo</string>
     <string name="blocked_unblock">Onblock</string>
     <string name="blocked_load_error">A khammi nambar pawl kha a luhter kho hna lo</string>
+    <string name="starred_title">Arfi a ngeimi</string>
+    <string name="starred_empty_title">Arfi aa telmi cakuat a um lo</string>
+    <string name="starred_empty_subtitle">Hika ah rang tein hmuh khawhnak ding caah a biapimi thawngthanhnak hna kha arfi</string>
+    <string name="starred_load_error">Arfi aa telmi cakuat pawl kha a luhter kho lo</string>
 
     <string name="settings_title">Settings</string>
     <string name="settings_section_appearance">Muisam umtuning</string>
@@ -329,13 +337,4 @@ ttial lo: %4$d</string>
     <string name="import_password_hint">Hi file chuah tikah hmanmi password kha khumh.</string>
     <string name="import_password_action">On</string>
     <string name="import_wrong_password">A palhmi password asiloah a rawkmi file</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

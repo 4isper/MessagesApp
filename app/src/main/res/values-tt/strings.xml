@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Файлны бәйләп булмады</string>
     <string name="chat_attach_too_large">Файл MMS өчен бик зур</string>
     <string name="chat_attach_too_many">Бик күп кушымталар</string>
+    <string name="chat_drop_attachments">Беркетү өчен монда файлларны ташлагыз</string>
     <string name="chat_mms_placeholder">Медиа хәбәр (MMS)</string>
     <string name="chat_status_sending">Ибәрү</string>
     <string name="chat_status_sent">Sentибәрелгән</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Чыгып баручы хәбәр</string>
     <string name="chat_message_menu_select">Текстны сайлагыз</string>
     <string name="chat_message_menu_details">Детальләр</string>
+    <string name="chat_message_menu_star">Йолдыз</string>
+    <string name="chat_message_menu_unstar">Йолдызлы булыгыз</string>
+    <string name="chat_message_starred_a11y">Йолдызлы</string>
     <string name="chat_message_details_title">Хәбәрнең детальләре</string>
     <string name="chat_detail_from">Кемнән</string>
     <string name="chat_detail_to">Toәр сүзнең</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Блокланган саннардан хәбәрләр яшерелгән һәм сезгә хәбәр итмиләр</string>
     <string name="blocked_unblock">Блокны ачу</string>
     <string name="blocked_load_error">Блокланган номерларны йөкләп булмады</string>
+    <string name="starred_title">Йолдызлы</string>
+    <string name="starred_empty_title">Йолдызлы хәбәрләр юк</string>
+    <string name="starred_empty_subtitle">Аларны тиз табу өчен мөһим хәбәрләрне йолдызлагыз</string>
+    <string name="starred_load_error">Йолдызлы хәбәрләрне йөкләп булмады</string>
 
     <string name="settings_title">Көйләүләр</string>
     <string name="settings_section_appearance">Күренеш</string>
@@ -329,13 +337,4 @@
     <string name="import_password_hint">Бу файлны экспортлаганда кулланылган серсүзне кертегез.</string>
     <string name="import_password_action">Блокны ачу</string>
     <string name="import_wrong_password">Ялгыш серсүз яки бозылган файл</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

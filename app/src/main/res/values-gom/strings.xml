@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">फायल जोडूंक शकली ना</string>
     <string name="chat_attach_too_large">फायल एमएमएस खातीर चड व्हड आसा</string>
     <string name="chat_attach_too_many">चड आसक्ति</string>
+    <string name="chat_drop_attachments">संलग्न करपाक हांगा फायली सोडचीं</string>
     <string name="chat_mms_placeholder">मिडिया संदेश (एमएमएस) 1.1.</string>
     <string name="chat_status_sending">धाडप</string>
     <string name="chat_status_sent">धाडलें</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">भायर सरपी संदेश</string>
     <string name="chat_message_menu_select">मजकूर निवडात</string>
     <string name="chat_message_menu_details">तपशील</string>
+    <string name="chat_message_menu_star">नखेत्र</string>
+    <string name="chat_message_menu_unstar">तारे आशिल्ल्या पासून काडून उडोवप</string>
+    <string name="chat_message_starred_a11y">तारांकित</string>
     <string name="chat_message_details_title">संदेशाचो तपशील</string>
     <string name="chat_detail_from">कडल्यान</string>
     <string name="chat_detail_to">प्रती</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">आडायल्ल्या क्रमांकांतल्यान येवपी संदेश लिपल्यात आनी तुमकां कळयना</string>
     <string name="blocked_unblock">अनब्लॉक करचें</string>
     <string name="blocked_load_error">आडायल्ले क्रमांक लोड करूंक शकले नात</string>
+    <string name="starred_title">तारांकित</string>
+    <string name="starred_empty_title">तारे आशिल्ले संदेश ना</string>
+    <string name="starred_empty_subtitle">हांगा बेगीन सोदपा खातीर म्हत्वाचे संदेश स्टार</string>
+    <string name="starred_load_error">तारे आशिल्ले संदेश लोड करूंक शकले नात</string>
 
     <string name="settings_title">सेटिंग्ज</string>
     <string name="settings_section_appearance">दिसप</string>
@@ -329,13 +337,4 @@
     <string name="import_password_hint">ही फायल निर्यात करतना वापरिल्लो पासवर्ड दाखयात.</string>
     <string name="import_password_action">अनलॉक करचें</string>
     <string name="import_wrong_password">चुकीचो पासवर्ड वा फायल इबाडिल्ली</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

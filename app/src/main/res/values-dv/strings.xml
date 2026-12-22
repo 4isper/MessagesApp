@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">ފައިލް އެޓޭޗް ނުކުރެވުނެވެ</string>
     <string name="chat_attach_too_large">އެމްއެމްއެސް އަށް ފައިލް މާ ބޮޑު</string>
     <string name="chat_attach_too_many">މާ ގިނަ އެޓޭޗްމަންޓްތަކެވެ</string>
+    <string name="chat_drop_attachments">އެޓޭޗް ކުރުމަށް މިތަނަށް ފައިލްތައް ވައްޓާލާށެވެ</string>
     <string name="chat_mms_placeholder">މީޑިއާ މެސެޖް (އެމްއެމްއެސް)</string>
     <string name="chat_status_sending">ފޮނުވަނީ</string>
     <string name="chat_status_sent">ފޮނުވައިފި</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">އައުޓްގޯއިން މެސެޖް</string>
     <string name="chat_message_menu_select">ޓެކްސްޓް ހޮވާށެވެ</string>
     <string name="chat_message_menu_details">ތަފްޞީލު</string>
+    <string name="chat_message_menu_star">ތަރި</string>
+    <string name="chat_message_menu_unstar">ސްޓާރޑް އިން ނަގާށެވެ</string>
+    <string name="chat_message_starred_a11y">ސްޓާރޑް</string>
     <string name="chat_message_details_title">މެސެޖުގެ ތަފްސީލެވެ</string>
     <string name="chat_detail_from">ފަރާތުން</string>
     <string name="chat_detail_to">އަށް</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">ބްލޮކް ކުރެވިފައިވާ ނަންބަރުތަކުން ފޮނުވާ މެސެޖުތައް ފޮރުވިފައި ހުރުމުން އެކަން އަންގާފައެއް ނުވެއެވެ</string>
     <string name="blocked_unblock">އަންބްލޮކް ކޮށްލާށެވެ</string>
     <string name="blocked_load_error">ބްލޮކް ކުރެވިފައިވާ ނަންބަރުތައް ލޯޑް ނުކުރެވުނެވެ</string>
+    <string name="starred_title">ސްޓާރޑް</string>
+    <string name="starred_empty_title">ތަރި ޖަހާފައިވާ މެސެޖެއް ނެތެވެ</string>
+    <string name="starred_empty_subtitle">މިތަނުން އަވަހަށް ހޯދުމަށް މުހިންމު މެސެޖުތައް ސްޓާރ ކުރާށެވެ</string>
+    <string name="starred_load_error">ސްޓާ ޖަހާފައިވާ މެސެޖުތައް ލޯޑް ނުކުރެވުނެވެ</string>
 
     <string name="settings_title">ސެޓިންގސް</string>
     <string name="settings_section_appearance">މަލަމަތި</string>
@@ -329,13 +337,4 @@
     <string name="import_password_hint">މި ފައިލް އެކްސްޕޯޓް ކުރާއިރު ބޭނުންކުރާ ޕާސްވޯޑް ލިޔެލާށެވެ.</string>
     <string name="import_password_action">އަންލޮކް</string>
     <string name="import_wrong_password">ގޯސް ޕާސްވޯޑެއް ނުވަތަ ހަލާކުވެފައިވާ ފައިލް</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

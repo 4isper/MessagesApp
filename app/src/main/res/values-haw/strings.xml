@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">ʻAʻole hiki ke hoʻopili i ka faila</string>
     <string name="chat_attach_too_large">Nui loa ka waihona no MMS</string>
     <string name="chat_attach_too_many">Nui loa nā mea hoʻopili</string>
+    <string name="chat_drop_attachments">E hoʻokuʻu i nā faila ma ʻaneʻi e hoʻopili</string>
     <string name="chat_mms_placeholder">Memo Media (MMS)</string>
     <string name="chat_status_sending">Hoʻouna ʻana</string>
     <string name="chat_status_sent">Hoʻouna ʻia</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Memo puka</string>
     <string name="chat_message_menu_select">E koho i ka kikokikona</string>
     <string name="chat_message_menu_details">Nā kikoʻī</string>
+    <string name="chat_message_menu_star">Hoku</string>
+    <string name="chat_message_menu_unstar">Wehe ʻia mai ka hōkū</string>
+    <string name="chat_message_starred_a11y">Hōkū ʻia</string>
     <string name="chat_message_details_title">Nā kikoʻī memo</string>
     <string name="chat_detail_from">Mai</string>
     <string name="chat_detail_to">I ka</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Huna ʻia nā memo mai nā helu i hoʻopaʻa ʻia a ʻaʻole hōʻike iā ʻoe</string>
     <string name="blocked_unblock">Wehe</string>
     <string name="blocked_load_error">ʻAʻole hiki ke hoʻouka i nā helu i ālai ʻia</string>
+    <string name="starred_title">Hōkū ʻia</string>
+    <string name="starred_empty_title">ʻAʻohe memo i hōkū ʻia</string>
+    <string name="starred_empty_subtitle">Hōkū i nā memo koʻikoʻi e loaʻa koke iā lākou ma ʻaneʻi</string>
+    <string name="starred_load_error">ʻAʻole hiki ke hoʻouka i nā memo i kau ʻia ma ka hōkū</string>
 
     <string name="settings_title">Nā hoʻonohonoho</string>
     <string name="settings_section_appearance">Ka nana aku</string>
@@ -329,13 +337,4 @@ Kāpae ʻia (MMS a i ʻole kūpono ʻole): %3$d
     <string name="import_password_hint">E hoʻokomo i ka ʻōlelo huna i hoʻohana ʻia i ka lawe ʻana i kēia faila.</string>
     <string name="import_password_action">Wehe</string>
     <string name="import_wrong_password">Ua hewa ka ʻōlelo huna a i ʻole ka faila i ʻino</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

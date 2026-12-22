@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Hindi ma-attach ang file</string>
     <string name="chat_attach_too_large">Masyadong malaki ang file para sa MMS</string>
     <string name="chat_attach_too_many">Masyadong maraming attachment</string>
+    <string name="chat_drop_attachments">Mag-drop ng mga file dito para i-attach</string>
     <string name="chat_mms_placeholder">Mensahe ng media (MMS)</string>
     <string name="chat_status_sending">Nagpapadala</string>
     <string name="chat_status_sent">Ipinadala</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Papalabas na mensahe</string>
     <string name="chat_message_menu_select">Pumili ng text</string>
     <string name="chat_message_menu_details">Mga Detalye</string>
+    <string name="chat_message_menu_star">Bituin</string>
+    <string name="chat_message_menu_unstar">Alisin sa naka-star</string>
+    <string name="chat_message_starred_a11y">Naka-star</string>
     <string name="chat_message_details_title">Mga detalye ng mensahe</string>
     <string name="chat_detail_from">Mula sa</string>
     <string name="chat_detail_to">Upang</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Ang mga mensahe mula sa mga naka-block na numero ay nakatago at hindi nag-aabiso sa iyo</string>
     <string name="blocked_unblock">I-unblock</string>
     <string name="blocked_load_error">Hindi ma-load ang mga naka-block na numero</string>
+    <string name="starred_title">Naka-star</string>
+    <string name="starred_empty_title">Walang naka-star na mensahe</string>
+    <string name="starred_empty_subtitle">Lagyan ng star ang mahahalagang mensahe para mahanap sila dito nang mabilis</string>
+    <string name="starred_load_error">Hindi ma-load ang mga naka-star na mensahe</string>
 
     <string name="settings_title">Mga setting</string>
     <string name="settings_section_appearance">Hitsura</string>
@@ -329,13 +337,4 @@ Hindi nakasulat: %4$d</string>
     <string name="import_password_hint">Ilagay ang password na ginamit kapag ini-export ang file na ito.</string>
     <string name="import_password_action">I-unlock</string>
     <string name="import_wrong_password">Maling password o nasirang file</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

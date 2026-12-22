@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">نتوانست فایل را ضمیمه کند</string>
     <string name="chat_attach_too_large">فایل برای MMS خیلی بزرگ است</string>
     <string name="chat_attach_too_many">ضمیمه های زیاد</string>
+    <string name="chat_drop_attachments">فایل ها را برای ضمیمه کردن اینجا بگذارید</string>
     <string name="chat_mms_placeholder">پیام رسانه‌ای (MMS)</string>
     <string name="chat_status_sending">ارسال</string>
     <string name="chat_status_sent">ارسال شد</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">پیام خروجی</string>
     <string name="chat_message_menu_select">متن را انتخاب کنید</string>
     <string name="chat_message_menu_details">جزئیات</string>
+    <string name="chat_message_menu_star">ستاره</string>
+    <string name="chat_message_menu_unstar">حذف از ستاره دار</string>
+    <string name="chat_message_starred_a11y">ستاره شده</string>
     <string name="chat_message_details_title">جزئیات پیام</string>
     <string name="chat_detail_from">از</string>
     <string name="chat_detail_to">تا</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">پیام های شماره های مسدود شده پنهان است و شما را اطلاع نمیدهد</string>
     <string name="blocked_unblock">باز کردن بلاک</string>
     <string name="blocked_load_error">شماره های مسدود شده بارگذاری نشد</string>
+    <string name="starred_title">ستاره شده</string>
+    <string name="starred_empty_title">بدون پیام های ستاره دار</string>
+    <string name="starred_empty_subtitle">پیام های مهم را ستاره کنید تا اینجا زود پیدا کنید</string>
+    <string name="starred_load_error">پیام های ستاره دار را بارگذاری کرده نمیتوانست</string>
 
     <string name="settings_title">تنظیمات</string>
     <string name="settings_section_appearance">ظاهر</string>
@@ -329,13 +337,4 @@
     <string name="import_password_hint">رمز عبور استفاده شده در زمان صادر کردن این فایل را داخل کنید.</string>
     <string name="import_password_action">باز کنید</string>
     <string name="import_wrong_password">رمز اشتباه یا فایل آسیب دیده</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

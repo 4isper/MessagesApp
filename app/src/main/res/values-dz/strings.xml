@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">ཡིག་སྣོད་མཉམ་སྦྲགས་འབད་མ་ཚུགས།</string>
     <string name="chat_attach_too_large">ཨེམ་ཨེམ་ཨེསི་གི་དོན་ལུ་ཡིག་སྣོད་འདི་སྦོམ་དྲགས་པས།</string>
     <string name="chat_attach_too_many">མཉམ་སྦྲགས་མང་དྲགས།</string>
+    <string name="chat_drop_attachments">མཉམ་སྦྲགས་འབད་ནིའི་དོན་ལུ་ ཡིག་སྣོད་ཚུ་ནཱ་ལུ་བཀོག་བཞག།</string>
     <string name="chat_mms_placeholder">བརྡ་བརྒྱུད་བརྡ་འཕྲིན་ (MMS)</string>
     <string name="chat_status_sending">གཏང་དོ།</string>
     <string name="chat_status_sent">བཏང་བ</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">ཕྱིར་གཏང་འཕྲིན་དོན།</string>
     <string name="chat_message_menu_select">ཚིག་ཡིག་སེལ་འཐུ་འབད།</string>
     <string name="chat_message_menu_details">ཁ༌གསལ</string>
+    <string name="chat_message_menu_star">སྐར༌མ</string>
+    <string name="chat_message_menu_unstar">སྐར་མ་ཅན་ལས་རྩ་བསྐྲད་གཏང་།</string>
+    <string name="chat_message_starred_a11y">སྐར་མ་ཅན།</string>
     <string name="chat_message_details_title">འཕྲིན་དོན་གྱི་ཁ་གསལ།</string>
     <string name="chat_detail_from">ལས</string>
     <string name="chat_detail_to">ལུ</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">བཀག་བཞག་ཡོད་པའི་ཨང་གྲངས་ཚུ་ལས་ འཕྲིན་དོན་ཚུ་ སྦ་བཞག་ཡོདཔ་ལས་ ཁྱོད་ལུ་བརྡ་བསྐུལ་མི་འབད།</string>
     <string name="blocked_unblock">བཀག་ཆ་བཤོལ།</string>
     <string name="blocked_load_error">བཀག་ཡོད་པའི་ཨང་གྲངས་ཚུ་མངོན་གསལ་འབད་མ་ཚུགས།</string>
+    <string name="starred_title">སྐར་མ་ཅན།</string>
+    <string name="starred_empty_title">སྐར་རྟགས་ཅན་གྱི་འཕྲིན་དོན་མེད།</string>
+    <string name="starred_empty_subtitle">སྐར་མའི་ཁག་ཆེ་བའི་བརྡ་འཕྲིན་ཚུ་ ནཱ་ལུ་མགྱོགས་པ་རང་འཚོལ་ཚུགས།</string>
+    <string name="starred_load_error">སྐར་རྟགས་ཅན་གྱི་འཕྲིན་དོན་ཚུ་མངོན་གསལ་འབད་མ་ཚུགས།</string>
 
     <string name="settings_title">སྒྲིག་སྟངས་ཚུ།</string>
     <string name="settings_section_appearance">བཟོ་དབྱིབས</string>
@@ -329,13 +337,4 @@
     <string name="import_password_hint">ཡིག་སྣོད་འདི་ཕྱིར་འདྲེན་འབད་བའི་སྐབས་ལག་ལེན་འཐབ་ཡོད་པའི་ཆོག་ཡིག་བཙུགས།</string>
     <string name="import_password_action">ལྡེ་མིག་ཕྱེ།</string>
     <string name="import_wrong_password">ཆོག་ཡིག་འཛོལ་བ་ ཡང་ན་ ཡིག་སྣོད་མེདཔ་ཐལ་ཡོདཔ།</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

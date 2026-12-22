@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">An kasa haɗa fayil ɗin</string>
     <string name="chat_attach_too_large">Fayil ɗin ya yi girma ga MMS</string>
     <string name="chat_attach_too_many">Abubuwan da aka makala da yawa</string>
+    <string name="chat_drop_attachments">Ajiye fayiloli anan don haɗawa</string>
     <string name="chat_mms_placeholder">Saƙon mai jarida (MMS)</string>
     <string name="chat_status_sending">Aika</string>
     <string name="chat_status_sent">An aika</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Saƙo mai fita</string>
     <string name="chat_message_menu_select">Zaɓi rubutu</string>
     <string name="chat_message_menu_details">Cikakkun bayanai</string>
+    <string name="chat_message_menu_star">Tauraro</string>
+    <string name="chat_message_menu_unstar">Cire daga alamar tauraro</string>
+    <string name="chat_message_starred_a11y">Tauraro</string>
     <string name="chat_message_details_title">Cikakken bayani</string>
     <string name="chat_detail_from">Daga</string>
     <string name="chat_detail_to">Zuwa</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Saƙonni daga lambobin da aka katange suna ɓoye kuma ba sa sanar da kai</string>
     <string name="blocked_unblock">Cire katanga</string>
     <string name="blocked_load_error">An kasa loda katangar lambobi</string>
+    <string name="starred_title">Tauraro</string>
+    <string name="starred_empty_title">Babu saƙonnin tauraro</string>
+    <string name="starred_empty_subtitle">Tauraro muhimman saƙonni don samun su nan da sauri</string>
+    <string name="starred_load_error">An kasa loda saƙonni masu tauraro</string>
 
     <string name="settings_title">Saituna</string>
     <string name="settings_section_appearance">Bayyanar</string>
@@ -329,13 +337,4 @@ Ba a rubuta: %4$d</string>
     <string name="import_password_hint">Shigar da kalmar wucewa da ake amfani da ita lokacin fitar da wannan fayil ɗin.</string>
     <string name="import_password_action">Buɗe</string>
     <string name="import_wrong_password">Kalmar sirri mara daidai ko lalace fayil</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

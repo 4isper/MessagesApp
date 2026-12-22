@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Hazvina kukwanisa kubatanidza faira</string>
     <string name="chat_attach_too_large">Faira iri rakakura kwazvo kune MMS .</string>
     <string name="chat_attach_too_many">Zvibatanidzwa zvakawanda</string>
+    <string name="chat_drop_attachments">Drop mafaira pano kuti ubatanidze .</string>
     <string name="chat_mms_placeholder">Mashoko emidhiya (MMS)</string>
     <string name="chat_status_sending">Kutuma .</string>
     <string name="chat_status_sent">Tumihwa</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Mashoko anobuda</string>
     <string name="chat_message_menu_select">Sarudza zvinyorwa</string>
     <string name="chat_message_menu_details">Kupha gwanja</string>
+    <string name="chat_message_menu_star">Ndhondo</string>
+    <string name="chat_message_menu_unstar">Dusa kubva kune nyeredzi .</string>
+    <string name="chat_message_starred_a11y">Yakaiswa nyeredzi</string>
     <string name="chat_message_details_title">Mashoko akadzama</string>
     <string name="chat_detail_from">Okwapi</string>
     <string name="chat_detail_to">Ku</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Mameseji kubva kunhamba dzakavharwa akavanzika uye haasi kukuzivise</string>
     <string name="blocked_unblock">Kuvhura</string>
     <string name="blocked_load_error">Hazvina kukwanisa kurodha nhamba dzakavharwa</string>
+    <string name="starred_title">Yakaiswa nyeredzi</string>
+    <string name="starred_empty_title">Hapana mashoko ane nyeredzi</string>
+    <string name="starred_empty_subtitle">Star mashoko akakosha kuti uwane pano nokukurumidza .</string>
+    <string name="starred_load_error">Hazvina kukwanisa kurodha mameseji ane nyeredzi</string>
 
     <string name="settings_title">Zvirongwa</string>
     <string name="settings_section_appearance">Kuyezana</string>
@@ -329,13 +337,4 @@ Hazvina kunyorwa: %4$d .</string>
     <string name="import_password_hint">Nyora pasiwedhi inoshandiswa kana uchiendesa faira iri.</string>
     <string name="import_password_action">Vhura .</string>
     <string name="import_wrong_password">Pasiwedhi yakashata kana faira rakashata .</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

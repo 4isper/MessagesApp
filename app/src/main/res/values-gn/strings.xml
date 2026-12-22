@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Ndaikatúi oñembojoaju pe vore</string>
     <string name="chat_attach_too_large">Pe vore tuichaiterei MMS-pe g̃uarã</string>
     <string name="chat_attach_too_many">Hetaiterei umi apego</string>
+    <string name="chat_drop_attachments">Emboguejy ko’ápe archivo embojoaju hag̃ua</string>
     <string name="chat_mms_placeholder">Marandu medios de comunicación rehegua (MMS) .</string>
     <string name="chat_status_sending">Omondovo</string>
     <string name="chat_status_sent">Guerahauka</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Marandu osêva</string>
     <string name="chat_message_menu_select">Eiporavo jehaipyre</string>
     <string name="chat_message_menu_details">Sa\'ỹijo peteĩteĩ</string>
+    <string name="chat_message_menu_star">Mbyja</string>
+    <string name="chat_message_menu_unstar">Ojepe’a mbyjakuéragui</string>
+    <string name="chat_message_starred_a11y">Ombohasáva mbyjajere</string>
     <string name="chat_message_details_title">Marandu detalle rehegua</string>
     <string name="chat_detail_from">Gua</string>
     <string name="chat_detail_to">G̃uarã-hag̃ua</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Marandu oúva papapy ojejokóvagui oñeñomi ha nomomarandui ndéve</string>
     <string name="blocked_unblock">Ojepe’a haguã</string>
     <string name="blocked_load_error">Ndaikatúi okargá papapy ojejokóva</string>
+    <string name="starred_title">Ombohasáva mbyjajere</string>
+    <string name="starred_empty_title">Ndaipóri marandu mbyja rehegua</string>
+    <string name="starred_empty_subtitle">Estrella marandu iñimportánteva jajuhu hag̃ua pya’e ko’ápe</string>
+    <string name="starred_load_error">Ndaikatúi ojekarga marandu mbyja rehegua</string>
 
     <string name="settings_title">Ñemboheko</string>
     <string name="settings_section_appearance">Ojehechaháicha</string>
@@ -329,13 +337,4 @@ Ndojehaíri: %4$d</string>
     <string name="import_password_hint">Emoinge ñe’ẽñemi ojeporúva emondo jave ko vore.</string>
     <string name="import_password_action">Desbloqueo</string>
     <string name="import_wrong_password">Ñe’ẽñemi vai térã archivo oñembyaíva</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

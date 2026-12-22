@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Ga se ya kgona go kgomaretša faele</string>
     <string name="chat_attach_too_large">Faele e kgolo kudu bakeng sa MMS</string>
     <string name="chat_attach_too_many">Dikgomaretši tše dintši kudu</string>
+    <string name="chat_drop_attachments">Lahlela difaele mona ho khomarela</string>
     <string name="chat_mms_placeholder">Molaetša wa boraditaba (MMS) .</string>
     <string name="chat_status_sending">Go romela</string>
     <string name="chat_status_sent">Rometše</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Molaetša wo o tšwago</string>
     <string name="chat_message_menu_select">Kgetha sengwalwa</string>
     <string name="chat_message_menu_details">Dintlha</string>
+    <string name="chat_message_menu_star">Naledi</string>
+    <string name="chat_message_menu_unstar">Tlosa go tšwa go dinaledi</string>
+    <string name="chat_message_starred_a11y">E na le dinaledi</string>
     <string name="chat_message_details_title">Dintlha tša molaetša</string>
     <string name="chat_detail_from">Go tšwa go</string>
     <string name="chat_detail_to">Go</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Melaetša go tšwa go dinomoro tše di thibetšwego e utilwe gomme ga e go tsebiše</string>
     <string name="blocked_unblock">Unblock</string>
     <string name="blocked_load_error">Ga se ya kgona go laetša dinomoro tše di thibetšwego</string>
+    <string name="starred_title">E na le dinaledi</string>
+    <string name="starred_empty_title">Ga go na melaetša yeo e nago le dinaledi</string>
+    <string name="starred_empty_subtitle">Star melaetša ya bohlokwa go e hwetša mo ka pela</string>
+    <string name="starred_load_error">Ga se ya kgona go laetša melaetša yeo e nago le dinaledi</string>
 
     <string name="settings_title">Dipeakanyo</string>
     <string name="settings_section_appearance">Ponagalo</string>
@@ -329,13 +337,4 @@ Ga se ya ngwalwa: %4$d</string>
     <string name="import_password_hint">Kenya phasewete ye e šomišitšwego ge o romela ntle faele ye.</string>
     <string name="import_password_action">Notlolla</string>
     <string name="import_wrong_password">Phasewete e fosahetseng kapa faele e senyehileng</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

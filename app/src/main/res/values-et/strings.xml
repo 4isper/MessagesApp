@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Faili ei saanud manustada</string>
     <string name="chat_attach_too_large">Fail on MMS-i jaoks liiga suur</string>
     <string name="chat_attach_too_many">Liiga palju manuseid</string>
+    <string name="chat_drop_attachments">Manustamiseks pukseerige failid siia</string>
     <string name="chat_mms_placeholder">Meediasõnum (MMS)</string>
     <string name="chat_status_sending">Saatmine</string>
     <string name="chat_status_sent">Saadetud</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Väljuv sõnum</string>
     <string name="chat_message_menu_select">Valige tekst</string>
     <string name="chat_message_menu_details">Üksikasjad</string>
+    <string name="chat_message_menu_star">Täht</string>
+    <string name="chat_message_menu_unstar">Eemalda tärniga tähistatud hulgast</string>
+    <string name="chat_message_starred_a11y">Tärniga tähistatud</string>
     <string name="chat_message_details_title">Sõnumi üksikasjad</string>
     <string name="chat_detail_from">Alates</string>
     <string name="chat_detail_to">To</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Blokeeritud numbrite sõnumid on peidetud ja ei teavita teid</string>
     <string name="blocked_unblock">Deblokeerige</string>
     <string name="blocked_load_error">Blokeeritud numbreid ei saanud laadida</string>
+    <string name="starred_title">Tärniga tähistatud</string>
+    <string name="starred_empty_title">Tärniga tähistatud sõnumeid pole</string>
+    <string name="starred_empty_subtitle">Tähista olulised sõnumid, et need siit kiiresti leida</string>
+    <string name="starred_load_error">Tärniga tähistatud sõnumeid ei saanud laadida</string>
 
     <string name="settings_title">Seaded</string>
     <string name="settings_section_appearance">Välimus</string>
@@ -329,13 +337,4 @@ Pole kirjutatud: %4$d</string>
     <string name="import_password_hint">Sisestage selle faili eksportimisel kasutatud parool.</string>
     <string name="import_password_action">Avage lukustus</string>
     <string name="import_wrong_password">Vale parool või kahjustatud fail</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">A ma se ka dosiye in nɔrɔ a la</string>
     <string name="chat_attach_too_large">Filen in ka bon kojugu MMS ma</string>
     <string name="chat_attach_too_many">Attachement caman ka ca kojugu</string>
+    <string name="chat_drop_attachments">Filenw bila yan walasa ka u nɔrɔ ɲɔgɔn na</string>
     <string name="chat_mms_placeholder">Media cikan (MMS) .</string>
     <string name="chat_status_sending">Cikan ci</string>
     <string name="chat_status_sent">A ci la</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Cikan min bɛ bɔ kɛnɛ kan</string>
     <string name="chat_message_menu_select">Sɛbɛnniw sugandi</string>
     <string name="chat_message_menu_details">Ɲɛfɔli</string>
+    <string name="chat_message_menu_star">Dolo</string>
+    <string name="chat_message_menu_unstar">Aw bɛ bɔ dolow la</string>
+    <string name="chat_message_starred_a11y">Dolow bɛ a la</string>
     <string name="chat_message_details_title">Cikanw ɲɛfɔcogo</string>
     <string name="chat_detail_from">Ka bɔ</string>
     <string name="chat_detail_to">Fɛ</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Cikan minnu bɛ bɔ nimɔrɔw la minnu balilen don, olu dogolen don, wa u tɛ i ladɔnniya</string>
     <string name="blocked_unblock">Unblock (Bɔli) dabɔ</string>
     <string name="blocked_load_error">A ma se ka nimɔrɔ balilenw doni</string>
+    <string name="starred_title">Dolow bɛ a la</string>
+    <string name="starred_empty_title">Cikan dolow tɛ yen</string>
+    <string name="starred_empty_subtitle">Cikan nafamaw daminɛ walasa k’u sɔrɔ yan joona</string>
+    <string name="starred_load_error">A ma se ka cikan dolow doni</string>
 
     <string name="settings_title">Segin-ka-bɔnyew</string>
     <string name="settings_section_appearance">Yecogo</string>
@@ -329,13 +337,4 @@ A ma sɛbɛn: %4$d</string>
     <string name="import_password_hint">I bɛ baara kɛ ni tɔgɔlasɛbɛn min ye ni i bɛ nin dosiye in bila ka taa jamana wɛrɛw la, o sɛbɛn.</string>
     <string name="import_password_action">Da wuli</string>
     <string name="import_wrong_password">Password jugu walima file tiɲɛnen</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

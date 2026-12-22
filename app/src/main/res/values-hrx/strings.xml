@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Konnt ti file nët aan heere</string>
     <string name="chat_attach_too_large">Ti file sin tsu kroos fer MMS .</string>
     <string name="chat_attach_too_many">Too fiil aanhang</string>
+    <string name="chat_drop_attachments">Tuu ti fiile hier aan heere</string>
     <string name="chat_mms_placeholder">Mëdia Notisye (MMS)</string>
     <string name="chat_status_sending">Sende</string>
     <string name="chat_status_sent">Kexikt</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Ausgangsmessage</string>
     <string name="chat_message_menu_select">Tekst raus suuche</string>
     <string name="chat_message_menu_details">Kleenichkheete</string>
+    <string name="chat_message_menu_star">Xtern</string>
+    <string name="chat_message_menu_unstar">Entfernen fon xteen .</string>
+    <string name="chat_message_starred_a11y">Stern</string>
     <string name="chat_message_details_title">Details fon te notisye</string>
     <string name="chat_detail_from">Fon</string>
     <string name="chat_detail_to">Tsu</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Ti notisye fon te ferxtekne numer sin ferxtekelt un tuun tich nët pekhant mache .</string>
     <string name="blocked_unblock">Unblokeere</string>
     <string name="blocked_load_error">Konnt net ti ferxtekne numer laate</string>
+    <string name="starred_title">Stern</string>
+    <string name="starred_empty_title">Keen xteen notisye</string>
+    <string name="starred_empty_subtitle">Sterne wichtich pekhantmachunge fer se fine hier xnël .</string>
+    <string name="starred_load_error">Konnt net ti xterne pekhantmachunge laate</string>
 
     <string name="settings_title">Instellungen</string>
     <string name="settings_section_appearance">Aus siin</string>
@@ -329,13 +337,4 @@ Niks kexrip: %4$d</string>
     <string name="import_password_hint">Tuu tas pasëyert woos tuu penutst wëns tuu tiise file exportiirt host, in xraype.</string>
     <string name="import_password_action">Entfluuch</string>
     <string name="import_wrong_password">Falxe pasëyert orer ferxtorpene file</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

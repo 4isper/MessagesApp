@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Ntushobora kwomeka dosiye</string>
     <string name="chat_attach_too_large">Idosiye nini cyane kuri MMS</string>
     <string name="chat_attach_too_many">Imigereka myinshi</string>
+    <string name="chat_drop_attachments">Kureka dosiye hano kugirango ugereke</string>
     <string name="chat_mms_placeholder">Ubutumwa bw\'itangazamakuru (MMS)</string>
     <string name="chat_status_sending">Kohereza</string>
     <string name="chat_status_sent">Yoherejwe</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Ubutumwa busohoka</string>
     <string name="chat_message_menu_select">Hitamo inyandiko</string>
     <string name="chat_message_menu_details">Ibisobanuro</string>
+    <string name="chat_message_menu_star">Inyenyeri</string>
+    <string name="chat_message_menu_unstar">Kuraho inyenyeri</string>
+    <string name="chat_message_starred_a11y">Inyenyeri</string>
     <string name="chat_message_details_title">Ibisobanuro birambuye</string>
     <string name="chat_detail_from">Kuva</string>
     <string name="chat_detail_to">Kuri</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Ubutumwa buva kumibare yahagaritswe burahishe kandi ntibikumenyeshe</string>
     <string name="blocked_unblock">Kuramo</string>
     <string name="blocked_load_error">Ntushobora gupakira imibare yahagaritswe</string>
+    <string name="starred_title">Inyenyeri</string>
+    <string name="starred_empty_title">Nta butumwa bufite inyenyeri</string>
+    <string name="starred_empty_subtitle">Inyenyeri ubutumwa bwingenzi kububona hano byihuse</string>
+    <string name="starred_load_error">Ntushobora gupakira ubutumwa bwinyenyeri</string>
 
     <string name="settings_title">Igenamiterere</string>
     <string name="settings_section_appearance">Kugaragara</string>
@@ -329,13 +337,4 @@ Ntabwo yanditse:%4$d</string>
     <string name="import_password_hint">Injira ijambo ryibanga ryakoreshejwe mugihe wohereza hanze iyi dosiye.</string>
     <string name="import_password_action">Fungura</string>
     <string name="import_wrong_password">Ijambo ryibanga cyangwa dosiye yangiritse</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

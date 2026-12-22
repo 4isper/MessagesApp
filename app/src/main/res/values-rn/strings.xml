@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Ntibishobora gufatanya dosiye</string>
     <string name="chat_attach_too_large">Dosiye ni nini cane kuri MMS</string>
     <string name="chat_attach_too_many">Ibifatanye vyinshi cane</string>
+    <string name="chat_drop_attachments">Gushira amadosiye hano kugira ngo uyashireko</string>
     <string name="chat_mms_placeholder">Ubutumwa bw\'itangazamakuru (MMS)</string>
     <string name="chat_status_sending">Kurungika</string>
     <string name="chat_status_sent">Yarungitswe</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Ubutumwa busohoka</string>
     <string name="chat_message_menu_select">Hitamwo umwandiko</string>
     <string name="chat_message_menu_details">Amakuru</string>
+    <string name="chat_message_menu_star">Inyenyeri</string>
+    <string name="chat_message_menu_unstar">Kura mu nyenyeri</string>
+    <string name="chat_message_starred_a11y">Inyenyeri</string>
     <string name="chat_message_details_title">Ibisobanuro vy\'ubutumwa</string>
     <string name="chat_detail_from">Kuva</string>
     <string name="chat_detail_to">Ku</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Ubutumwa buva ku nimero zabujijwe buranyegejwe kandi ntibukumenyesha</string>
     <string name="blocked_unblock">Gufungura</string>
     <string name="blocked_load_error">Ntibishobora gushiramwo imibare yabujijwe</string>
+    <string name="starred_title">Inyenyeri</string>
+    <string name="starred_empty_title">Nta butumwa bufise inyenyeri</string>
+    <string name="starred_empty_subtitle">Inyenyeri ubutumwa buhambaye kugira uburonke hano vuba</string>
+    <string name="starred_load_error">Ntibishobora gushiramwo ubutumwa bufise inyenyeri</string>
 
     <string name="settings_title">Amagenamiterere</string>
     <string name="settings_section_appearance">Isura</string>
@@ -329,13 +337,4 @@ Ntivyanditswe: %4$d</string>
     <string name="import_password_hint">Injira ijambobanga ryakoreshejwe igihe wohereje hanze iyi dosiye.</string>
     <string name="import_password_action">Gufungura</string>
     <string name="import_wrong_password">Ijambobanga ry\'ibinyoma canke dosiye yononekaye</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

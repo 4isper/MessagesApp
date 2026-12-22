@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Tidak dapat melampirkan file</string>
     <string name="chat_attach_too_large">Berkasnya terlalu besar untuk MMS</string>
     <string name="chat_attach_too_many">Terlalu banyak keterikatan</string>
+    <string name="chat_drop_attachments">Letakkan file di sini untuk dilampirkan</string>
     <string name="chat_mms_placeholder">Pesan media (MMS)</string>
     <string name="chat_status_sending">Mengirim</string>
     <string name="chat_status_sent">Terkirim</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Pesan keluar</string>
     <string name="chat_message_menu_select">Pilih teks</string>
     <string name="chat_message_menu_details">Detail</string>
+    <string name="chat_message_menu_star">Bintang</string>
+    <string name="chat_message_menu_unstar">Hapus dari yang berbintang</string>
+    <string name="chat_message_starred_a11y">Berbintang</string>
     <string name="chat_message_details_title">Detail pesan</string>
     <string name="chat_detail_from">Dari</string>
     <string name="chat_detail_to">Ke</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Pesan dari nomor yang diblokir disembunyikan dan tidak memberi tahu Anda</string>
     <string name="blocked_unblock">Buka blokir</string>
     <string name="blocked_load_error">Tidak dapat memuat nomor yang diblokir</string>
+    <string name="starred_title">Berbintang</string>
+    <string name="starred_empty_title">Tidak ada pesan berbintang</string>
+    <string name="starred_empty_subtitle">Beri bintang pada pesan penting untuk menemukannya di sini dengan cepat</string>
+    <string name="starred_load_error">Tidak dapat memuat pesan yang berkilau bintangnya</string>
 
     <string name="settings_title">Pengaturan</string>
     <string name="settings_section_appearance">Penampilan</string>
@@ -329,13 +337,4 @@ Tidak tertulis: %4$d</string>
     <string name="import_password_hint">Masukkan kata sandi yang digunakan saat mengekspor file ini.</string>
     <string name="import_password_action">Membuka kunci</string>
     <string name="import_wrong_password">Kata sandi salah atau file rusak</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

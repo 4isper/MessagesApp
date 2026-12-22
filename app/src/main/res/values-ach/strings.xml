@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Pe kitwero medo karatac ni</string>
     <string name="chat_attach_too_large">Karatac ni dit tutwal pi MMS</string>
     <string name="chat_attach_too_many">Jami mapol ma ki keto iye</string>
+    <string name="chat_drop_attachments">Ket karatac kany me medo</string>
     <string name="chat_mms_placeholder">Lok ma ki cwalo bot dano (MMS)</string>
     <string name="chat_status_sending">Cwalo</string>
     <string name="chat_status_sent">Ki cwalo</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Lok ma tye ka kato woko</string>
     <string name="chat_message_menu_select">Yer coc</string>
     <string name="chat_message_menu_details">Ma tut</string>
+    <string name="chat_message_menu_star">Acer</string>
+    <string name="chat_message_menu_unstar">Kwanyo ki i kom lakalatwe</string>
+    <string name="chat_message_starred_a11y">Lakalatwe</string>
     <string name="chat_message_details_title">Lok ma mako kwena</string>
     <string name="chat_detail_from">Ki</string>
     <string name="chat_detail_to">Bot</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Lok ma aa ki i namba ma ki gengo ki kano ki pe miini ngec</string>
     <string name="blocked_unblock">Yab gin ma ki gengo</string>
     <string name="blocked_load_error">Pi twero keto namba ma ki gengo</string>
+    <string name="starred_title">Lakalatwe</string>
+    <string name="starred_empty_title">Pe tye kwena ma ki keto iye lakalatwe</string>
+    <string name="starred_empty_subtitle">Ket kwena ma pire tek wek inong gi kany oyotoyot</string>
+    <string name="starred_load_error">Pi twero keto kwena ma ki keto iye lakalatwe</string>
 
     <string name="settings_title">Kit ma ki keto kwede</string>
     <string name="settings_section_appearance">Kit ma nen kwede</string>
@@ -329,13 +337,4 @@ Pe ki coyo: %4$d</string>
     <string name="import_password_hint">Ket lok ma ki tiyo kwede me cwalo karatac ni woko.</string>
     <string name="import_password_action">Yab</string>
     <string name="import_wrong_password">Lok me donyo ma pi opore onyo karatac ma obale</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

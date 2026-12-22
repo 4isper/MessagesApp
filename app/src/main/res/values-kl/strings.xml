@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Fileq ilanngunneqarsinnaanngilaq</string>
     <string name="chat_attach_too_large">Fileq MMS-imut annertoorujussuuvoq</string>
     <string name="chat_attach_too_many">Attaveqaatit amerlasoorpassuit</string>
+    <string name="chat_drop_attachments">Ilanngussallugit filit uani ikkukkit</string>
     <string name="chat_mms_placeholder">Tusagassiuutinut nalunaaruteqarneq (MMS)</string>
     <string name="chat_status_sending">Nassiussineq</string>
     <string name="chat_status_sent">Kingusissoq</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Nalunaarutigineqartoq</string>
     <string name="chat_message_menu_select">Allaaserisaq toqqarlugu</string>
     <string name="chat_message_menu_details">Annikitsortaanik paasissutissat</string>
+    <string name="chat_message_menu_star">Ulloriaq</string>
+    <string name="chat_message_menu_unstar">Stjerne-mit peerlugu</string>
+    <string name="chat_message_starred_a11y">Stjerneqartoq</string>
     <string name="chat_message_details_title">Paasissutissat kisitsisit</string>
     <string name="chat_detail_from">Uannga</string>
     <string name="chat_detail_to">Uunga</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Nummerinit blokkerneqarsimasunit allakkat toqqorsimapput aammalu ilisimatinneqanngillat</string>
     <string name="blocked_unblock">Blokkeri</string>
     <string name="blocked_load_error">Nummerit blokkerneqartut ikkussinnaanngilai</string>
+    <string name="starred_title">Stjerneqartoq</string>
+    <string name="starred_empty_title">Stjerne-mik allagartaqanngilaq</string>
+    <string name="starred_empty_subtitle">Stjerne pingaarutillit nalunaarutit uani sukkasuumik nassaariniarlugit</string>
+    <string name="starred_load_error">Allakkat stjerne-qarsimasut ikkussinnaanngilai</string>
 
     <string name="settings_title">Inniminniinerit</string>
     <string name="settings_section_appearance">Isikkoq</string>
@@ -329,13 +337,4 @@ Allanneqanngilaq: %4$d</string>
     <string name="import_password_hint">Fileq una exporterneqarnerani isissummik atorneqartoq allaguk.</string>
     <string name="import_password_action">Ammaasoq</string>
     <string name="import_wrong_password">Isissummik eqqunngitsumik imaluunniit filimik ajoqusersimasumik</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

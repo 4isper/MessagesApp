@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">ཡིག་ཆ་མཉམ་སྦྲེལ་བྱེད་མ་ཐུབ།</string>
     <string name="chat_attach_too_large">ཡིག་ཆ་དེ་MMSལ་ཆེ་དྲགས་འདུག</string>
     <string name="chat_attach_too_many">ཟུར་སྣོན་མང་དྲགས་པ།</string>
+    <string name="chat_drop_attachments">འདིར་ཡིག་ཆ་འཇོག་ནས་མཉམ་སྦྲེལ་བྱེད་དགོས།</string>
     <string name="chat_mms_placeholder">བརྡ་འཕྲིན་འཕྲིན་ཡིག (MMS)</string>
     <string name="chat_status_sending">བཏང་བ།</string>
     <string name="chat_status_sent">བསྐུར་ཟིན</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">ཕྱིར་གཏོང་བརྡ་འཕྲིན།</string>
     <string name="chat_message_menu_select">ཡི་གེ་འདེམས།</string>
     <string name="chat_message_menu_details">ཞིབ་ཆ</string>
+    <string name="chat_message_menu_star">སྐར་མ</string>
+    <string name="chat_message_menu_unstar">སྐར་རྟགས་ཅན་གྱི་ནང་ནས་ཕྱིར་འཐེན།</string>
+    <string name="chat_message_starred_a11y">སྐར་མ་བརྒྱབ།</string>
     <string name="chat_message_details_title">འཕྲིན་ཡིག་ཞིབ་ཕྲ།</string>
     <string name="chat_detail_from">ནས</string>
     <string name="chat_detail_to">ལ་དོན་གྱི་ཚིག་ཕྲད</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">བཀག་སྡོམ་བྱས་པའི་ཨང་གྲངས་ཀྱི་འཕྲིན་ཡིག་སྦས་སྐུང་བྱས་ནས་ཁྱེད་ལ་བརྡ་ཐོ་གཏོང་གི་མེད།</string>
     <string name="blocked_unblock">བཀག་འགོག་མེད་པར་བཟོས།</string>
     <string name="blocked_load_error">བཀག་པའི་ཨང་གྲངས་མངོན་འཇུག་བྱེད་མ་ཐུབ།</string>
+    <string name="starred_title">སྐར་མ་བརྒྱབ།</string>
+    <string name="starred_empty_title">སྐར་རྟགས་ཅན་གྱི་འཕྲིན་ཡིག་མེད།</string>
+    <string name="starred_empty_subtitle">སྐར་མ་གལ་ཆེའི་བརྡ་འཕྲིན་དེ་ཚོ་འདིར་མྱུར་དུ་འཚོལ་ཐུབ།</string>
+    <string name="starred_load_error">སྐར་རྟགས་ཅན་གྱི་འཕྲིན་ཡིག་ནང་འཇུག་བྱེད་མ་ཐུབ།</string>
 
     <string name="settings_title">སྒྲིག་སྟངས།</string>
     <string name="settings_section_appearance">ཕྱི་ཚུལ</string>
@@ -329,13 +337,4 @@
     <string name="import_password_hint">ཡིག་ཆ་འདི་ཕྱིར་འདྲེན་བྱེད་སྐབས་སྤྱོད་པའི་གསང་གྲངས་བླུགས།</string>
     <string name="import_password_action">ལྡེ་མིག་ཕྱེ་བ།</string>
     <string name="import_wrong_password">གསང་གྲངས་ནོར་བའམ་ཡིག་ཆ་སྐྱོན་ཤོར་བ།</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

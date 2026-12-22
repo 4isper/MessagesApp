@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Файлы холбуур кыах суох</string>
     <string name="chat_attach_too_large">Файл MMS-ка аһара улахан</string>
     <string name="chat_attach_too_many">Элбэх сыһыарыылар</string>
+    <string name="chat_drop_attachments">Манна билэлэри хаалларан кэбиһиҥ</string>
     <string name="chat_mms_placeholder">Медиа-сурук (MMS)</string>
     <string name="chat_status_sending">Ыытыы</string>
     <string name="chat_status_sent">Ыытта</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Барар сурук</string>
     <string name="chat_message_menu_select">Тиэкис талыҥ</string>
     <string name="chat_message_menu_details">Сиһилии</string>
+    <string name="chat_message_menu_star">Сулус</string>
+    <string name="chat_message_menu_unstar">Сулустаахтан ылан кэбиһиҥ</string>
+    <string name="chat_message_starred_a11y">Сулустаах</string>
     <string name="chat_message_details_title">Сурук сиһилии</string>
     <string name="chat_detail_from">От</string>
     <string name="chat_detail_to">К</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Блокированнай нүөмэрдэртэн суруктар кистэлэҥнэр уонна эйиэхэ биллэрбэттэр</string>
     <string name="blocked_unblock">Блокировканы арый</string>
     <string name="blocked_load_error">Блокированнай нүөмэрдэри кыайан киллэрбэтэ</string>
+    <string name="starred_title">Сулустаах</string>
+    <string name="starred_empty_title">Сулустаах сурук суох</string>
+    <string name="starred_empty_subtitle">Суолталаах суруктары манна түргэнник буларга сулустаах</string>
+    <string name="starred_load_error">Сулустаах суруктары кыайан киллэрбэтэ</string>
 
     <string name="settings_title">Настройкалар</string>
     <string name="settings_section_appearance">Тас көрүҥ</string>
@@ -329,13 +337,4 @@
     <string name="import_password_hint">Бу билэни таһаарарга туттуллубут паролу киллэриҥ.</string>
     <string name="import_password_action">Блокировканы арый</string>
     <string name="import_wrong_password">Сыыһа пароль эбэтэр алдьаммыт билэ</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

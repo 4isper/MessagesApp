@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Ur yezmir ara ad yeqqen afaylu</string>
     <string name="chat_attach_too_large">Afaylu meqqer aṭas i MMS</string>
     <string name="chat_attach_too_many">Aṭas n wassaɣen</string>
+    <string name="chat_drop_attachments">Ssers ifuyla dagi iwakken ad ten-teqqneḍ</string>
     <string name="chat_mms_placeholder">Izen n usmel (MMS)</string>
     <string name="chat_status_sending">Aceggeɛ</string>
     <string name="chat_status_sent">Ceggeε</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Izen i d-iteffɣen</string>
     <string name="chat_message_menu_select">Fren aḍris</string>
     <string name="chat_message_menu_details">Ttfaṣil</string>
+    <string name="chat_message_menu_star">Itri</string>
+    <string name="chat_message_menu_unstar">Kkes seg itran</string>
+    <string name="chat_message_starred_a11y">Itran</string>
     <string name="chat_message_details_title">Ttfaṣil n yizen</string>
     <string name="chat_detail_from">Si</string>
     <string name="chat_detail_to">I</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Izen n wuṭṭunen yettwaḥebsen ffren yerna ur k-d-ttbecciren ara</string>
     <string name="blocked_unblock">Ssers aḥbas</string>
     <string name="blocked_load_error">Ur yezmir ara ad yessiweḍ iḍuman yettwaḥebsen</string>
+    <string name="starred_title">Itran</string>
+    <string name="starred_empty_title">Ulac iznan yetran</string>
+    <string name="starred_empty_subtitle">Itri n yizen yesɛan azal akken ad ten-tafeḍ dagi s lemɣawla</string>
+    <string name="starred_load_error">Ur yezmir ara ad icarreg iznan yetran</string>
 
     <string name="settings_title">Islugnan</string>
     <string name="settings_section_appearance">Udem</string>
@@ -329,13 +337,4 @@ Ur yettwaru ara: %4$d</string>
     <string name="import_password_hint">Ssekcem awal uffir yettwasqedcen mi ara tessufɣeḍ afaylu-a.</string>
     <string name="import_password_action">Rẓem</string>
     <string name="import_wrong_password">Awal uffir ixuṣṣen neɣ afaylu ixeṣren</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

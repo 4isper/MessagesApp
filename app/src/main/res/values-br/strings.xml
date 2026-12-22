@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">N\'haller ket stagañ ar restr</string>
     <string name="chat_attach_too_large">Re vras ​​eo ar restr evit MMS</string>
     <string name="chat_attach_too_many">Re a stagadennoù</string>
+    <string name="chat_drop_attachments">Lakait restroù amañ da stagañ</string>
     <string name="chat_mms_placeholder">Kemennadenn media (MMS)</string>
     <string name="chat_status_sending">Kas</string>
     <string name="chat_status_sent">Kas</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Kemennadenn o vont kuit</string>
     <string name="chat_message_menu_select">Dibab testenn</string>
     <string name="chat_message_menu_details">Munudoù</string>
+    <string name="chat_message_menu_star">Steredenn</string>
+    <string name="chat_message_menu_unstar">Dilemel diwar steredennet</string>
+    <string name="chat_message_starred_a11y">Steredennet</string>
     <string name="chat_message_details_title">Titouroù ar gemennadenn</string>
     <string name="chat_detail_from">Eus</string>
     <string name="chat_detail_to">Da</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Kuzhet eo ar c\'hemennadennoù a zeu eus an niverennoù stanket ha ne gemennont ket ac\'hanoc\'h</string>
     <string name="blocked_unblock">Distankañ</string>
     <string name="blocked_load_error">N\'haller ket kargañ an niverennoù stanket</string>
+    <string name="starred_title">Steredennet</string>
+    <string name="starred_empty_title">Kemennadenn steredennet ebet</string>
+    <string name="starred_empty_subtitle">Merkañ kemennadennoù pouezus evit o c\'havout amañ buan</string>
+    <string name="starred_load_error">N\'haller ket kargañ kemennadennoù steredennet</string>
 
     <string name="settings_title">Arventennoù</string>
     <string name="settings_section_appearance">Tres</string>
@@ -329,13 +337,4 @@ N\'eo ket bet skrivet : %4$d</string>
     <string name="import_password_hint">Enankit ar ger-tremen implijet pa vez ezporzhiet ar restr-mañ.</string>
     <string name="import_password_action">Dibrennañ</string>
     <string name="import_wrong_password">Ger-tremen fazius pe restr gwallet</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

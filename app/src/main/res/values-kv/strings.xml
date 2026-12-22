@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Эз вермы йитны файлсӧ .</string>
     <string name="chat_attach_too_large">Файлыс зэв ыджыд ММС вылӧ .</string>
     <string name="chat_attach_too_many">Ёна уна вложение .</string>
+    <string name="chat_drop_attachments">Лэдзӧй татчӧ файлӧвӧй тэчасъяс, медым йитны .</string>
     <string name="chat_mms_placeholder">СМИ юӧр (ММС) .</string>
     <string name="chat_status_sending">Ыстöм</string>
     <string name="chat_status_sent">Ыстіс</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Петöм юöр</string>
     <string name="chat_message_menu_select">Бӧрйы текст .</string>
     <string name="chat_message_menu_details">Посниторъяс</string>
+    <string name="chat_message_menu_star">Кодзув</string>
+    <string name="chat_message_menu_unstar">Звездочкаясысь лэдзны .</string>
+    <string name="chat_message_starred_a11y">Звездаясӧн</string>
     <string name="chat_message_details_title">Юӧр йылысь юӧр .</string>
     <string name="chat_detail_from">2019 восянь.</string>
     <string name="chat_detail_to">Да .</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Блокируйтӧм номеръясысь юӧръяс дзебсьӧмаӧсь да оз юӧртны тіянлы .</string>
     <string name="blocked_unblock">Разблокируйтны .</string>
     <string name="blocked_load_error">Эз вермы лэдзны блокируйтӧм номеръяс .</string>
+    <string name="starred_title">Звездаясӧн</string>
+    <string name="starred_empty_title">Звездаясӧн пасйӧм юӧръяс абуӧсь .</string>
+    <string name="starred_empty_subtitle">Звезда важ юӧръяс, медым аддзыны найӧс татчӧ ӧдйӧ .</string>
+    <string name="starred_load_error">Эз вермы лэдзны звездочкаясӧн пасйӧм юӧръяс .</string>
 
     <string name="settings_title">Настройкаяс</string>
     <string name="settings_section_appearance">Мыгӧр</string>
@@ -329,13 +337,4 @@
     <string name="import_password_hint">Пыртӧй пароль, кутшӧмӧн вӧдитчӧны тайӧ файлсӧ экспортируйтігӧн.</string>
     <string name="import_password_action">Разблокируйтны</string>
     <string name="import_wrong_password">Ӧшыбкаа пароль либӧ жугалӧм файл .</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

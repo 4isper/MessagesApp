@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Ese tongeni apacha ngeni ewe file .</string>
     <string name="chat_attach_too_large">Ewe file a kon watte ren MMS .</string>
     <string name="chat_attach_too_many">A kon chommong ekkewe apachapachen .</string>
+    <string name="chat_drop_attachments">Kopwe isoni ekkewe file ikei pwe kopwe apacha ngeni .</string>
     <string name="chat_mms_placeholder">Pworaus seni minen älillis (MMS)</string>
     <string name="chat_status_sending">A tinato</string>
     <string name="chat_status_sent">Tiini</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Pworaus mi towu</string>
     <string name="chat_message_menu_select">Fili ewe text .</string>
     <string name="chat_message_menu_details">Tichikkin porous</string>
+    <string name="chat_message_menu_star">Fuu</string>
+    <string name="chat_message_menu_unstar">Kopwe angei seni ewe star .</string>
+    <string name="chat_message_starred_a11y">A wor star</string>
     <string name="chat_message_details_title">Ekkewe porausen poraus</string>
     <string name="chat_detail_from">Seni</string>
     <string name="chat_detail_to">Ngeni</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Ekkewe porous seni ekkewe nampa mi block ra monota me rese esinesin ngonuk .</string>
     <string name="blocked_unblock">Kopwe suki</string>
     <string name="blocked_load_error">Ese tongeni load ekkewe nampa mi block .</string>
+    <string name="starred_title">A wor star</string>
+    <string name="starred_empty_title">Ese wor poraus mi makketiw .</string>
+    <string name="starred_empty_subtitle">Star ekkewe porous mi auchea pwe kopwe kuna ir ikei mwitir .</string>
+    <string name="starred_load_error">Ese tongeni load ekkewe porous mi makketiw</string>
 
     <string name="settings_title">Setin</string>
     <string name="settings_section_appearance">Foutan</string>
@@ -329,13 +337,4 @@ Ese mak: %4$d .</string>
     <string name="import_password_hint">Kopwe makkei ewe kapas ka aea nupwen ka angei ei file.</string>
     <string name="import_password_action">Kopwe suki</string>
     <string name="import_wrong_password">Password mi mwaal are ewe file mi ngaw .</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

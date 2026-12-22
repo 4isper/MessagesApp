@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Ekokaki te ko attache fichier</string>
     <string name="chat_attach_too_large">Fichier ezali monene mingi mpo na MMS</string>
     <string name="chat_attach_too_many">Ba attachement ebele trop</string>
+    <string name="chat_drop_attachments">Bwaka ba fichiers awa pona ko attache</string>
     <string name="chat_mms_placeholder">Message ya media (MMS) .</string>
     <string name="chat_status_sending">Kotinda</string>
     <string name="chat_status_sent">Kotinda</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Message oyo ezali kobima</string>
     <string name="chat_message_menu_select">Pona makomi</string>
     <string name="chat_message_menu_details">Makambo ya mike</string>
+    <string name="chat_message_menu_star">Monzoto</string>
+    <string name="chat_message_menu_unstar">Longola na starred</string>
+    <string name="chat_message_starred_a11y">Ezali na minzoto</string>
     <string name="chat_message_details_title">Makambo ya mikemike ya nsango</string>
     <string name="chat_detail_from">Euti na</string>
     <string name="chat_detail_to">Na</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Ba messages oyo ewutaka na ba numéros bloqués ebombamaka pe eyebisa yo te</string>
     <string name="blocked_unblock">Déblock ya ko bloquer</string>
     <string name="blocked_load_error">Ekokaki te ko charger ba numéros bloqués</string>
+    <string name="starred_title">Ezali na minzoto</string>
+    <string name="starred_empty_title">Ba messages oyo ezali na ba étoiles te</string>
+    <string name="starred_empty_subtitle">Star messages importants po ozwa yango awa noki</string>
+    <string name="starred_load_error">Ekokaki te ko charger ba messages oyo ezali na étoile</string>
 
     <string name="settings_title">Ba paramètres</string>
     <string name="settings_section_appearance">Komonana</string>
@@ -329,13 +337,4 @@ Ekomami te: %4$d</string>
     <string name="import_password_hint">Tyá motó ya likambo oyo osaleli ntango ozali kobimisa fisyé oyo.</string>
     <string name="import_password_action">Déverrouiller</string>
     <string name="import_wrong_password">Mot de passe ya mabe to fichier ebebi</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

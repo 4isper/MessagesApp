@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">ఫైల్‌ని అటాచ్ చేయడం సాధ్యపడలేదు</string>
     <string name="chat_attach_too_large">MMS కోసం ఫైల్ చాలా పెద్దది</string>
     <string name="chat_attach_too_many">చాలా జోడింపులు</string>
+    <string name="chat_drop_attachments">అటాచ్ చేయడానికి ఫైల్‌లను ఇక్కడ వదలండి</string>
     <string name="chat_mms_placeholder">మీడియా సందేశం (MMS)</string>
     <string name="chat_status_sending">పంపుతోంది</string>
     <string name="chat_status_sent">పంపబడింది</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">అవుట్‌గోయింగ్ సందేశం</string>
     <string name="chat_message_menu_select">వచనాన్ని ఎంచుకోండి</string>
     <string name="chat_message_menu_details">వివరాలు</string>
+    <string name="chat_message_menu_star">నక్షత్రం</string>
+    <string name="chat_message_menu_unstar">నక్షత్రం గుర్తు నుండి తీసివేయండి</string>
+    <string name="chat_message_starred_a11y">నక్షత్రం ఉంచబడింది</string>
     <string name="chat_message_details_title">సందేశం వివరాలు</string>
     <string name="chat_detail_from">నుండి</string>
     <string name="chat_detail_to">కు</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">బ్లాక్ చేయబడిన నంబర్‌ల నుండి సందేశాలు దాచబడ్డాయి మరియు మీకు తెలియజేయవద్దు</string>
     <string name="blocked_unblock">అన్‌బ్లాక్ చేయండి</string>
     <string name="blocked_load_error">బ్లాక్ చేయబడిన నంబర్‌లను లోడ్ చేయడం సాధ్యపడలేదు</string>
+    <string name="starred_title">నక్షత్రం ఉంచబడింది</string>
+    <string name="starred_empty_title">నక్షత్రం గుర్తు ఉన్న సందేశాలు లేవు</string>
+    <string name="starred_empty_subtitle">ముఖ్యమైన సందేశాలను ఇక్కడ త్వరగా కనుగొనడానికి వాటికి నక్షత్రం వేయండి</string>
+    <string name="starred_load_error">నక్షత్రం గుర్తు ఉన్న సందేశాలను లోడ్ చేయడం సాధ్యపడలేదు</string>
 
     <string name="settings_title">సెట్టింగ్‌లు</string>
     <string name="settings_section_appearance">స్వరూపం</string>
@@ -329,13 +337,4 @@
     <string name="import_password_hint">ఈ ఫైల్‌ను ఎగుమతి చేసేటప్పుడు ఉపయోగించిన పాస్‌వర్డ్‌ను నమోదు చేయండి.</string>
     <string name="import_password_action">అన్‌లాక్ చేయండి</string>
     <string name="import_wrong_password">తప్పు పాస్‌వర్డ్ లేదా దెబ్బతిన్న ఫైల్</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">File hpe n mai bang ai</string>
     <string name="chat_attach_too_large">MMS a matu file grai kaba ai</string>
     <string name="chat_attach_too_many">Attachment grai law ai</string>
+    <string name="chat_drop_attachments">Attach galaw na matu ndai kaw file ni hpe bang dat u</string>
     <string name="chat_mms_placeholder">Shiga shapoi ai shiga (MMS)</string>
     <string name="chat_status_sending">Shagun dat ai</string>
     <string name="chat_status_sent">Shagun dat ai</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Shapraw na shiga</string>
     <string name="chat_message_menu_select">Laika hpe lata la u</string>
     <string name="chat_message_menu_details">Akri akrai</string>
+    <string name="chat_message_menu_star">Shagan</string>
+    <string name="chat_message_menu_unstar">Shagan lawm ai kaw na shaw kau u</string>
+    <string name="chat_message_starred_a11y">Shagan lawm ai</string>
     <string name="chat_message_details_title">Message a lam</string>
     <string name="chat_detail_from">Kaw nna</string>
     <string name="chat_detail_to">De</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Block galaw da ai nambat ni kaw na message ni hpe makoi da nna nang hpe n shana ya ai</string>
     <string name="blocked_unblock">Hkap hpaw u</string>
     <string name="blocked_load_error">Block galaw da ai nambat ni hpe n mai bang ai</string>
+    <string name="starred_title">Shagan lawm ai</string>
+    <string name="starred_empty_title">Shagan lawm ai shiga n nga ai</string>
+    <string name="starred_empty_subtitle">Ndai kaw lawan ai hku tam na matu ahkyak ai shiga ni hpe shaga u</string>
+    <string name="starred_load_error">Shagan lawm ai shiga ni hpe n mai bang ai</string>
 
     <string name="settings_title">Setting ni</string>
     <string name="settings_section_appearance">Nsam</string>
@@ -329,13 +337,4 @@ N ka da ai: %4$d</string>
     <string name="import_password_hint">Ndai file hpe export galaw ai shaloi lang ai password hpe bang dat u.</string>
     <string name="import_password_action">Hpaw u</string>
     <string name="import_wrong_password">Password shut ai (sh) file hten mat ai</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

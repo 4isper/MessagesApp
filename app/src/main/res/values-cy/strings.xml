@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Methu atodi\'r ffeil</string>
     <string name="chat_attach_too_large">Mae\'r ffeil yn rhy fawr ar gyfer MMS</string>
     <string name="chat_attach_too_many">Gormod o atodiadau</string>
+    <string name="chat_drop_attachments">Gollwng ffeiliau yma i\'w hatodi</string>
     <string name="chat_mms_placeholder">Neges cyfryngau (MMS)</string>
     <string name="chat_status_sending">Anfon</string>
     <string name="chat_status_sent">Anfonwyd</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Neges sy\'n mynd allan</string>
     <string name="chat_message_menu_select">Dewiswch destun</string>
     <string name="chat_message_menu_details">Manylion</string>
+    <string name="chat_message_menu_star">Seren</string>
+    <string name="chat_message_menu_unstar">Tynnwch o\'r seren</string>
+    <string name="chat_message_starred_a11y">Serennog</string>
     <string name="chat_message_details_title">Manylion y neges</string>
     <string name="chat_detail_from">Oddiwrth</string>
     <string name="chat_detail_to">I</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Mae negeseuon o rifau sydd wedi\'u blocio wedi\'u cuddio ac nid ydynt yn rhoi gwybod i chi</string>
     <string name="blocked_unblock">Dadrwystro</string>
     <string name="blocked_load_error">Methu â llwytho rhifau sydd wedi\'u rhwystro</string>
+    <string name="starred_title">Serennog</string>
+    <string name="starred_empty_title">Dim negeseuon serennog</string>
+    <string name="starred_empty_subtitle">Seren negeseuon pwysig i ddod o hyd iddynt yma yn gyflym</string>
+    <string name="starred_load_error">Methu â llwytho negeseuon â seren</string>
 
     <string name="settings_title">Gosodiadau</string>
     <string name="settings_section_appearance">Ymddangosiad</string>
@@ -329,13 +337,4 @@ Heb ei ysgrifennu: %4$d</string>
     <string name="import_password_hint">Rhowch y cyfrinair a ddefnyddiwyd wrth allforio\'r ffeil hon.</string>
     <string name="import_password_action">Datgloi</string>
     <string name="import_wrong_password">Cyfrinair anghywir neu ffeil wedi\'i difrodi</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

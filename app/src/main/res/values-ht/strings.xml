@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Pa t \'kapab tache dosye a</string>
     <string name="chat_attach_too_large">Fichye a twò gwo pou MMS</string>
     <string name="chat_attach_too_many">Twòp atachman</string>
+    <string name="chat_drop_attachments">Lage dosye isit la pou tache</string>
     <string name="chat_mms_placeholder">Mesaj medya (MMS)</string>
     <string name="chat_status_sending">Voye</string>
     <string name="chat_status_sent">Voye</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Mesaj sortan</string>
     <string name="chat_message_menu_select">Chwazi tèks</string>
     <string name="chat_message_menu_details">Detay yo</string>
+    <string name="chat_message_menu_star">Star</string>
+    <string name="chat_message_menu_unstar">Retire nan star</string>
+    <string name="chat_message_starred_a11y">Star</string>
     <string name="chat_message_details_title">Detay mesaj</string>
     <string name="chat_detail_from">Soti nan</string>
     <string name="chat_detail_to">Pou</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Mesaj ki soti nan nimewo bloke yo kache epi yo pa fè w konnen</string>
     <string name="blocked_unblock">Debloke</string>
     <string name="blocked_load_error">Pa t \'kapab chaje nimewo bloke yo</string>
+    <string name="starred_title">Star</string>
+    <string name="starred_empty_title">Pa gen mesaj ak zetwal</string>
+    <string name="starred_empty_subtitle">Star mesaj enpòtan yo jwenn yo isit la byen vit</string>
+    <string name="starred_load_error">Yo pa t \'kapab chaje mesaj ak zetwal yo</string>
 
     <string name="settings_title">Anviwònman</string>
     <string name="settings_section_appearance">Aparans</string>
@@ -329,13 +337,4 @@ Pa ekri: %4$d</string>
     <string name="import_password_hint">Antre modpas yo itilize lè w ap ekspòte fichye sa a.</string>
     <string name="import_password_action">Debloke</string>
     <string name="import_wrong_password">Move modpas oswa dosye domaje</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

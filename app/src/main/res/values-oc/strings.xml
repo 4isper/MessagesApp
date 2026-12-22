@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Poguèt pas jónher lo fichièr</string>
     <string name="chat_attach_too_large">Lo fichièr es tròp grand per MMS</string>
     <string name="chat_attach_too_many">Tròp de pèças juntas</string>
+    <string name="chat_drop_attachments">Daissatz los fichièrs aicí per los jonher</string>
     <string name="chat_mms_placeholder">Messatge multimèdia (MMS)</string>
     <string name="chat_status_sending">Enviant</string>
     <string name="chat_status_sent">Enviat</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Messatge sortent</string>
     <string name="chat_message_menu_select">Seleccionar lo tèxte</string>
     <string name="chat_message_menu_details">Detalhs</string>
+    <string name="chat_message_menu_star">Estela</string>
+    <string name="chat_message_menu_unstar">Suprimir de estelat</string>
+    <string name="chat_message_starred_a11y">Estelat</string>
     <string name="chat_message_details_title">Detalhs del messatge</string>
     <string name="chat_detail_from">De</string>
     <string name="chat_detail_to">A</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Los messatges dels numèros blocats son amagats e vos avisan pas</string>
     <string name="blocked_unblock">Desblocar</string>
     <string name="blocked_load_error">Impossible de cargar los numèros blocats</string>
+    <string name="starred_title">Estelat</string>
+    <string name="starred_empty_title">Cap de messatge estelat</string>
+    <string name="starred_empty_subtitle">Estrela los messatges importants per los trobar aicí rapidament</string>
+    <string name="starred_load_error">Impossible de cargar los messatges estelats</string>
 
     <string name="settings_title">Paramètres</string>
     <string name="settings_section_appearance">Aparicion</string>
@@ -329,13 +337,4 @@ Pas escrich : %4$d</string>
     <string name="import_password_hint">Picatz lo senhal utilizat al moment de l\'exportacion d\'aqueste fichièr.</string>
     <string name="import_password_action">Desblocar</string>
     <string name="import_wrong_password">Senhal incorrècte o fichièr damatjat</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

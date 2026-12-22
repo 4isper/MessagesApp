@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">फाइल संलग्न करू शकलो नाही</string>
     <string name="chat_attach_too_large">MMS साठी फाइल खूप मोठी आहे</string>
     <string name="chat_attach_too_many">बरेच संलग्नक</string>
+    <string name="chat_drop_attachments">संलग्न करण्यासाठी फाइल्स येथे ड्रॉप करा</string>
     <string name="chat_mms_placeholder">मीडिया संदेश (MMS)</string>
     <string name="chat_status_sending">पाठवत आहे</string>
     <string name="chat_status_sent">पाठवले</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">आउटगोइंग संदेश</string>
     <string name="chat_message_menu_select">मजकूर निवडा</string>
     <string name="chat_message_menu_details">तपशील</string>
+    <string name="chat_message_menu_star">तारा</string>
+    <string name="chat_message_menu_unstar">तारांकित मधून काढा</string>
+    <string name="chat_message_starred_a11y">तारांकित</string>
     <string name="chat_message_details_title">संदेश तपशील</string>
     <string name="chat_detail_from">पासून</string>
     <string name="chat_detail_to">ला</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">ब्लॉक केलेल्या नंबरवरून आलेले मेसेज लपलेले आहेत आणि ते तुम्हाला सूचित करत नाहीत</string>
     <string name="blocked_unblock">अनब्लॉक करा</string>
     <string name="blocked_load_error">ब्लॉक केलेले नंबर लोड करू शकलो नाही</string>
+    <string name="starred_title">तारांकित</string>
+    <string name="starred_empty_title">कोणतेही तारांकित संदेश नाहीत</string>
+    <string name="starred_empty_subtitle">महत्त्वाचे संदेश येथे पटकन शोधण्यासाठी तारांकित करा</string>
+    <string name="starred_load_error">तारांकित संदेश लोड करू शकलो नाही</string>
 
     <string name="settings_title">सेटिंग्ज</string>
     <string name="settings_section_appearance">देखावा</string>
@@ -329,13 +337,4 @@
     <string name="import_password_hint">ही फाईल एक्सपोर्ट करताना वापरलेला पासवर्ड टाका.</string>
     <string name="import_password_action">अनलॉक करा</string>
     <string name="import_wrong_password">चुकीचा पासवर्ड किंवा खराब झालेली फाइल</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

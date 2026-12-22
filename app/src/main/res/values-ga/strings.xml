@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Níorbh fhéidir an comhad a cheangal</string>
     <string name="chat_attach_too_large">Tá an comhad rómhór do MMS</string>
     <string name="chat_attach_too_many">An iomarca ceangaltán</string>
+    <string name="chat_drop_attachments">Buail comhaid anseo lena gceangal</string>
     <string name="chat_mms_placeholder">Teachtaireacht meán (MMS)</string>
     <string name="chat_status_sending">Ag seoladh</string>
     <string name="chat_status_sent">Seolta</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Teachtaireacht amach</string>
     <string name="chat_message_menu_select">Roghnaigh téacs</string>
     <string name="chat_message_menu_details">Sonraí</string>
+    <string name="chat_message_menu_star">Réalt</string>
+    <string name="chat_message_menu_unstar">Bain as na réalta</string>
+    <string name="chat_message_starred_a11y">Réiltín</string>
     <string name="chat_message_details_title">Sonraí na teachtaireachta</string>
     <string name="chat_detail_from">Ó</string>
     <string name="chat_detail_to">Chuig</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Tá teachtaireachtaí ó uimhreacha bactha i bhfolach agus ní thugann siad fógra duit</string>
     <string name="blocked_unblock">Bain an bac de</string>
     <string name="blocked_load_error">Níorbh fhéidir uimhreacha bactha a lódáil</string>
+    <string name="starred_title">Réiltín</string>
+    <string name="starred_empty_title">Gan aon teachtaireachtaí le réiltín</string>
+    <string name="starred_empty_subtitle">Cuir réalta ar theachtaireachtaí tábhachtacha chun iad a fháil anseo go tapa</string>
+    <string name="starred_load_error">Níorbh fhéidir teachtaireachtaí le réiltín a lódáil</string>
 
     <string name="settings_title">Socruithe</string>
     <string name="settings_section_appearance">Dealramh</string>
@@ -329,13 +337,4 @@ Gan scríofa: %4$d</string>
     <string name="import_password_hint">Cuir isteach an pasfhocal a úsáideadh agus an comhad seo á easpórtáil.</string>
     <string name="import_password_action">Díghlasáil</string>
     <string name="import_wrong_password">Pasfhocal mícheart nó comhad damáiste</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

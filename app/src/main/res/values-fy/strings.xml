@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Koe it bestân net taheakje</string>
     <string name="chat_attach_too_large">De triem is te grut foar MMS</string>
     <string name="chat_attach_too_many">Tefolle taheaksels</string>
+    <string name="chat_drop_attachments">Drop bestannen hjir om te heakjen</string>
     <string name="chat_mms_placeholder">Mediaberjocht (MMS)</string>
     <string name="chat_status_sending">Ferstjoere</string>
     <string name="chat_status_sent">Ferstjoerd</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Utgeande berjocht</string>
     <string name="chat_message_menu_select">Selektearje tekst</string>
     <string name="chat_message_menu_details">Details</string>
+    <string name="chat_message_menu_star">Stjer</string>
+    <string name="chat_message_menu_unstar">Fuortsmite fan starred</string>
+    <string name="chat_message_starred_a11y">Starred</string>
     <string name="chat_message_details_title">Berjocht details</string>
     <string name="chat_detail_from">Fan</string>
     <string name="chat_detail_to">Nei</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Berjochten fan blokkearre nûmers binne ferburgen en jouwe jo gjin notifikaasje</string>
     <string name="blocked_unblock">Deblokkearje</string>
     <string name="blocked_load_error">Koe blokkearre nûmers net laden</string>
+    <string name="starred_title">Starred</string>
+    <string name="starred_empty_title">Gjin stjer berjochten</string>
+    <string name="starred_empty_subtitle">Star wichtige berjochten om se hjir fluch te finen</string>
+    <string name="starred_load_error">Koe berjochten mei stjer net lade</string>
 
     <string name="settings_title">Ynstellings</string>
     <string name="settings_section_appearance">Ferskining</string>
@@ -329,13 +337,4 @@ Net skreaun: %4$d</string>
     <string name="import_password_hint">Fier it wachtwurd yn dat brûkt wurdt by it eksportearjen fan dit bestân.</string>
     <string name="import_password_action">Untskoattelje</string>
     <string name="import_wrong_password">Ferkeard wachtwurd of skansearre triem</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

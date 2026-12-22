@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">फाइल घाके मफुत ।</string>
     <string name="chat_attach_too_large">एमएमएसया निंतिं फाइल तसकं तग्वः ।</string>
     <string name="chat_attach_too_many">यक्वं घाकातःगु</string>
+    <string name="chat_drop_attachments">घाकेत थन फाइलत ति</string>
     <string name="chat_mms_placeholder">मिडिया हसना (एमएमएस)</string>
     <string name="chat_status_sending">छ्वयाच्वना</string>
     <string name="chat_status_sent">छ्वल</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">पिहां वनीगु हसना</string>
     <string name="chat_message_menu_select">टेक्स्ट ल्य ।</string>
     <string name="chat_message_menu_details">विवरण</string>
+    <string name="chat_message_menu_star">तारा</string>
+    <string name="chat_message_menu_unstar">तारा तयातःगु थासं लिका ।</string>
+    <string name="chat_message_starred_a11y">स्टार यानातःगु</string>
     <string name="chat_message_details_title">हसना विवरण</string>
     <string name="chat_detail_from">नं</string>
     <string name="chat_detail_to">त</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">ब्लक यानातःगु ल्याःया हसना सुचुका तल अले छन्त सुचं बी मखु ।</string>
     <string name="blocked_unblock">अनब्लक</string>
     <string name="blocked_load_error">ब्लक यानातःगु ल्याः लोड याये मफुत ।</string>
+    <string name="starred_title">स्टार यानातःगु</string>
+    <string name="starred_empty_title">तारा तयातःगु हसना मदु ।</string>
+    <string name="starred_empty_subtitle">इमित थन याकनं लुइकेत महत्वपूर्ण हसनायात स्टार ति ।</string>
+    <string name="starred_load_error">स्टार दुगु हसना लोड याये मफुत ।</string>
 
     <string name="settings_title">सेटिङ्ग</string>
     <string name="settings_section_appearance">स्वरूप</string>
@@ -329,13 +337,4 @@ Not written: %4$d</string>
     <string name="import_password_hint">थुगु फाइल एक्सपोर्ट यायेबलय् छ्यःगु पासवर्ड दुथ्याकि ।</string>
     <string name="import_password_action">अनलक</string>
     <string name="import_wrong_password">गलत पासवर्ड बाय् फाइल स्यंगु</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

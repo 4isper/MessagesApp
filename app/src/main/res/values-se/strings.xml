@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Ii sáhttán čatnat fiilla</string>
     <string name="chat_attach_too_large">Fiila lea menddo stuoris MMS:ii</string>
     <string name="chat_attach_too_many">Ollu čatnasat</string>
+    <string name="chat_drop_attachments">Bija fiillaid dása vai sáhtát čatnat</string>
     <string name="chat_mms_placeholder">Mediadiehtu (MMS)</string>
     <string name="chat_status_sending">Sádden</string>
     <string name="chat_status_sent">Sáddii</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Olggosboahtti diehtu</string>
     <string name="chat_message_menu_select">Vállje teavstta</string>
     <string name="chat_message_menu_details">Detáljat</string>
+    <string name="chat_message_menu_star">Násti</string>
+    <string name="chat_message_menu_unstar">Váldde eret čuovggas</string>
+    <string name="chat_message_starred_a11y">Čuovggat</string>
     <string name="chat_message_details_title">Dieđu dieđut</string>
     <string name="chat_detail_from">rájes</string>
     <string name="chat_detail_to">Go</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Dieđut mat bohtet giddejuvvon nummiriin leat čihkkojuvvon ja eai dieđit dutnje</string>
     <string name="blocked_unblock">Rahpat</string>
     <string name="blocked_load_error">Ii sáhttán bidjat sisa giddejuvvon nummiriid</string>
+    <string name="starred_title">Čuovggat</string>
+    <string name="starred_empty_title">Ii leat čuovgagovva</string>
+    <string name="starred_empty_subtitle">Bija dehálaš dieđuid vai gávnnat daid dáppe jođánit</string>
+    <string name="starred_load_error">Ii sáhttán bidjat čuovgagovaid</string>
 
     <string name="settings_title">Ásahusat</string>
     <string name="settings_section_appearance">Bajiloaidnu</string>
@@ -329,13 +337,4 @@ Eai čállojuvvon: %4$d</string>
     <string name="import_password_hint">Čále beassansáni maid geavahat go viežžat dán fiilla.</string>
     <string name="import_password_action">Rabas</string>
     <string name="import_wrong_password">Boastut beassansáni dahje billašuvvan fiila</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

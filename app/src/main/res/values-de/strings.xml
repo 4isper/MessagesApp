@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Die Datei konnte nicht angehängt werden</string>
     <string name="chat_attach_too_large">Die Datei ist zu groß für MMS</string>
     <string name="chat_attach_too_many">Zu viele Anhänge</string>
+    <string name="chat_drop_attachments">Legen Sie Dateien zum Anhängen hier ab</string>
     <string name="chat_mms_placeholder">Mediennachricht (MMS)</string>
     <string name="chat_status_sending">Senden</string>
     <string name="chat_status_sent">Gesendet</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Ausgehende Nachricht</string>
     <string name="chat_message_menu_select">Text auswählen</string>
     <string name="chat_message_menu_details">Details</string>
+    <string name="chat_message_menu_star">Stern</string>
+    <string name="chat_message_menu_unstar">Aus der Markierung entfernen</string>
+    <string name="chat_message_starred_a11y">Mit einem Stern versehen</string>
     <string name="chat_message_details_title">Nachrichtendetails</string>
     <string name="chat_detail_from">Aus</string>
     <string name="chat_detail_to">Zu</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Nachrichten von gesperrten Nummern werden ausgeblendet und benachrichtigen Sie nicht</string>
     <string name="blocked_unblock">Entsperren</string>
     <string name="blocked_load_error">Gesperrte Nummern konnten nicht geladen werden</string>
+    <string name="starred_title">Mit einem Stern versehen</string>
+    <string name="starred_empty_title">Keine markierten Nachrichten</string>
+    <string name="starred_empty_subtitle">Markieren Sie wichtige Nachrichten, um sie hier schnell zu finden</string>
+    <string name="starred_load_error">Markierte Nachrichten konnten nicht geladen werden</string>
 
     <string name="settings_title">Einstellungen</string>
     <string name="settings_section_appearance">Aussehen</string>
@@ -329,13 +337,4 @@ Nicht geschrieben: %4$d</string>
     <string name="import_password_hint">Geben Sie das Passwort ein, das beim Exportieren dieser Datei verwendet wurde.</string>
     <string name="import_password_action">Entsperren</string>
     <string name="import_wrong_password">Falsches Passwort oder beschädigte Datei</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

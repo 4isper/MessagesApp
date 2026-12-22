@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Ayikwazanga ukunamathisela ifayela</string>
     <string name="chat_attach_too_large">Ifayela likhulu kakhulu ku-MMS</string>
     <string name="chat_attach_too_many">Izinanyathiselwa eziningi kakhulu</string>
+    <string name="chat_drop_attachments">Dedela amafayela lapha ukuze uwanamathisele</string>
     <string name="chat_mms_placeholder">Umlayezo wemidiya (MMS)</string>
     <string name="chat_status_sending">Iyathumela</string>
     <string name="chat_status_sent">Ithunyelwe</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Umlayezo ophumayo</string>
     <string name="chat_message_menu_select">Khetha umbhalo</string>
     <string name="chat_message_menu_details">Imininingwane</string>
+    <string name="chat_message_menu_star">Inkanyezi</string>
+    <string name="chat_message_menu_unstar">Susa kokunenkanyezi</string>
+    <string name="chat_message_starred_a11y">Okunenkanyezi</string>
     <string name="chat_message_details_title">Imininingwane yomlayezo</string>
     <string name="chat_detail_from">Kusuka</string>
     <string name="chat_detail_to">Kuya</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Imilayezo esuka ezinombolweni ezivinjiwe ifihliwe futhi ayikwazisi</string>
     <string name="blocked_unblock">Vulela</string>
     <string name="blocked_load_error">Ayikwazanga ukulayisha izinombolo ezivinjiwe</string>
+    <string name="starred_title">Okunenkanyezi</string>
+    <string name="starred_empty_title">Ayikho imilayezo enenkanyezi</string>
+    <string name="starred_empty_subtitle">Faka inkanyezi kumilayezo ebalulekile ukuze uyithole lapha ngokushesha</string>
+    <string name="starred_load_error">Ayikwazanga ukulayisha imilayezo enenkanyezi</string>
 
     <string name="settings_title">Izilungiselelo</string>
     <string name="settings_section_appearance">Ukubukeka</string>
@@ -329,13 +337,4 @@ Akubhaliwe: %4$d</string>
     <string name="import_password_hint">Faka igama-mfihlo elisetshenziswe lapho ukhipha leli fayela.</string>
     <string name="import_password_action">Vula</string>
     <string name="import_wrong_password">Iphasiwedi engalungile noma ifayela elimele</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>

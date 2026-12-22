@@ -37,6 +37,7 @@
     <string name="chat_attach_failed">Mënu ma boole fichier bi</string>
     <string name="chat_attach_too_large">Fichier bi yaatu na lool ngir MMS</string>
     <string name="chat_attach_too_many">Ay mbind yu bari</string>
+    <string name="chat_drop_attachments">Bàyyil fichier yi ngir boole ci</string>
     <string name="chat_mms_placeholder">mesaasu mejaa (MMS)</string>
     <string name="chat_status_sending">Yonnee</string>
     <string name="chat_status_sent">Yónniwoon</string>
@@ -157,6 +158,9 @@
     <string name="chat_message_outgoing_a11y">Mesaas buy dem</string>
     <string name="chat_message_menu_select">Tannal mbind</string>
     <string name="chat_message_menu_details">Yu sew</string>
+    <string name="chat_message_menu_star">Biddéew</string>
+    <string name="chat_message_menu_unstar">Dindi ci biddiiw yi</string>
+    <string name="chat_message_starred_a11y">am biddiiw</string>
     <string name="chat_message_details_title">Ay leeral ci mesaas bi</string>
     <string name="chat_detail_from">Joge ci</string>
     <string name="chat_detail_to">Ngir</string>
@@ -191,6 +195,10 @@
     <string name="blocked_empty_subtitle">Mesaas yu bawoo ci nimero yiñ tëj dañu nëbbu te duñu la yëgal</string>
     <string name="blocked_unblock">Debloquer</string>
     <string name="blocked_load_error">Mënu ñu sarse nimero yiñ tëj</string>
+    <string name="starred_title">am biddiiw</string>
+    <string name="starred_empty_title">Amul mesaas yu am biddiiw</string>
+    <string name="starred_empty_subtitle">Star mesaas yu am solo ngir gaaw leen gis fii</string>
+    <string name="starred_load_error">Mënuñu sarse mesaas yu am biddiiw</string>
 
     <string name="settings_title">Jekkal</string>
     <string name="settings_section_appearance">Melokaan</string>
@@ -329,13 +337,4 @@ Bindul: %4$d</string>
     <string name="import_password_hint">Bindal baatu-jàll bi nga jëfandikoo ngir génne fichier bii.</string>
     <string name="import_password_action">Tijji</string>
     <string name="import_wrong_password">Baatu-jàll bu jaarul yoon wala fichier bu yàqu</string>
-
-    <string name="chat_drop_attachments">Drop files here to attach</string>
-    <string name="chat_message_menu_star">Star</string>
-    <string name="chat_message_menu_unstar">Remove from starred</string>
-    <string name="chat_message_starred_a11y">Starred</string>
-    <string name="starred_title">Starred</string>
-    <string name="starred_empty_title">No starred messages</string>
-    <string name="starred_empty_subtitle">Star important messages to find them here quickly</string>
-    <string name="starred_load_error">Couldn\'t load starred messages</string>
 </resources>
