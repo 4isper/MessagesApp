@@ -20,6 +20,7 @@ import com.m4isper.messagesapp.domain.usecase.ObserveScheduledMessagesUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveSecurityUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveSettingsUseCase
 import com.m4isper.messagesapp.domain.usecase.RetryMessageUseCase
+import com.m4isper.messagesapp.domain.usecase.RunAutoBackupUseCase
 import com.m4isper.messagesapp.domain.usecase.SendMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAppLanguageUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationArchivedUseCase
@@ -44,6 +45,7 @@ interface AppGraph :
     StarredUseCaseProviders,
     SecurityUseCaseProviders,
     SpamUseCaseProviders,
+    AutoBackupUseCaseProviders,
     MmsUseCaseProviders {
     /** Точки входа Android: приёмник входящих SMS сохраняет их в провайдер. */
     val incomingSmsHandler: IncomingSmsHandler
@@ -96,6 +98,9 @@ interface AppGraph :
 
     /** Очистка сообщений по сроку хранения и старых кодов подтверждения. */
     val retentionCleaner: RetentionCleaner
+
+    /** Автобэкап по будильнику: JSON в выбранную пользователем папку SAF. */
+    val runAutoBackup: RunAutoBackupUseCase
 
     /** Отправка MMS: результат из системного MmsService и повтор по будильнику. */
     val mmsSender: MmsSender

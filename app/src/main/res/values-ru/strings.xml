@@ -377,4 +377,17 @@
     <string name="locked_load_error">Не удалось загрузить закрытые чаты</string>
     <string name="chat_menu_lock">Запереть чат</string>
     <string name="chat_menu_unlock">Снять замок</string>
+    <string name="settings_auto_backup_title">Автокопия</string>
+    <string name="settings_auto_backup_off">Выключено</string>
+    <string name="settings_auto_backup_daily">Каждый день</string>
+    <string name="settings_auto_backup_weekly">Раз в неделю</string>
+    <string name="settings_auto_backup_monthly">Раз в месяц</string>
+    <string name="settings_auto_backup_folder_title">Папка для копий</string>
+    <string name="settings_auto_backup_folder_none">Не выбрана</string>
+    <string name="settings_auto_backup_now_title">Сохранить копию сейчас</string>
+    <string name="settings_auto_backup_now_summary">Сохранить JSON-копию в выбранную папку</string>
+    <string name="auto_backup_saved">Копия сохранена: %1$s</string>
+    <string name="auto_backup_failed">Не удалось сохранить копию</string>
+    <string name="auto_backup_no_folder">Сначала выберите папку</string>
+    <string name="auto_backup_not_due">Срок копии ещё не подошёл</string>
 </resources>

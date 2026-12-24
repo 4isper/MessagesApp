@@ -377,4 +377,17 @@
     <string name="locked_load_error">Couldn\'t load locked chats</string>
     <string name="chat_menu_lock">Lock chat</string>
     <string name="chat_menu_unlock">Remove lock</string>
+    <string name="settings_auto_backup_title">Automatic backup</string>
+    <string name="settings_auto_backup_off">Off</string>
+    <string name="settings_auto_backup_daily">Daily</string>
+    <string name="settings_auto_backup_weekly">Weekly</string>
+    <string name="settings_auto_backup_monthly">Monthly</string>
+    <string name="settings_auto_backup_folder_title">Backup folder</string>
+    <string name="settings_auto_backup_folder_none">Not selected</string>
+    <string name="settings_auto_backup_now_title">Back up now</string>
+    <string name="settings_auto_backup_now_summary">Save a JSON copy to the selected folder</string>
+    <string name="auto_backup_saved">Backup saved: %1$s</string>
+    <string name="auto_backup_failed">Couldn\'t save the backup</string>
+    <string name="auto_backup_no_folder">Choose a folder first</string>
+    <string name="auto_backup_not_due">Backup isn\'t due yet</string>
 </resources>

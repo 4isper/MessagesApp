@@ -40,6 +40,12 @@ class UnreadReminderTest {
         override suspend fun setRetentionDays(days: Int) = Unit
 
         override suspend fun setAutoDeleteOtp(enabled: Boolean) = Unit
+
+        override suspend fun setAutoBackupIntervalDays(days: Int) = Unit
+
+        override suspend fun setAutoBackupFolderUri(uri: String) = Unit
+
+        override suspend fun setAutoBackupLastAtMillis(millis: Long) = Unit
     }
 
     @Test

@@ -1,6 +1,7 @@
 package com.m4isper.messagesapp.presentation.settings
 
 import com.m4isper.messagesapp.domain.backup.encryptBackup
+import com.m4isper.messagesapp.domain.model.AutoBackupOutcome
 import com.m4isper.messagesapp.domain.model.BackupFormat
 import com.m4isper.messagesapp.domain.model.BackupMessage
 import com.m4isper.messagesapp.domain.model.ChatTextSize
@@ -16,8 +17,11 @@ import com.m4isper.messagesapp.domain.usecase.ObserveSecurityUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveSettingsUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveTemplatesUseCase
 import com.m4isper.messagesapp.domain.usecase.RemoveTemplateUseCase
+import com.m4isper.messagesapp.domain.usecase.RunAutoBackupUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAppLockBiometricsUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAppLockUseCase
+import com.m4isper.messagesapp.domain.usecase.SetAutoBackupFolderUseCase
+import com.m4isper.messagesapp.domain.usecase.SetAutoBackupIntervalUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAutoDeleteOtpUseCase
 import com.m4isper.messagesapp.domain.usecase.SetBlockedKeywordsUseCase
 import com.m4isper.messagesapp.domain.usecase.SetChatTextSizeUseCase
@@ -32,6 +36,7 @@ import com.m4isper.messagesapp.domain.usecase.SetSwipeEndActionUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSwipeStartActionUseCase
 import com.m4isper.messagesapp.domain.usecase.SetThemeModeUseCase
 import com.m4isper.messagesapp.domain.usecase.SetUnreadReminderMinutesUseCase
+import com.m4isper.messagesapp.testing.FakeAutoBackupStorage
 import com.m4isper.messagesapp.testing.FakeBlockStore
 import com.m4isper.messagesapp.testing.FakeConversationRepository
 import com.m4isper.messagesapp.testing.FakeFlagsStore
@@ -64,6 +69,7 @@ class SettingsViewModelTest {
     private val templates = FakeTemplatesStore()
     private val block = FakeBlockStore()
     private val conversations = FakeConversationRepository()
+    private val autoBackupStorage = FakeAutoBackupStorage()
 
     @Before
     fun setUp() {
@@ -103,6 +109,9 @@ class SettingsViewModelTest {
             setChatTextSizeUseCase = SetChatTextSizeUseCase(settings),
             setRetentionDaysUseCase = SetRetentionDaysUseCase(settings),
             setAutoDeleteOtpUseCase = SetAutoDeleteOtpUseCase(settings),
+            setAutoBackupIntervalUseCase = SetAutoBackupIntervalUseCase(settings),
+            setAutoBackupFolderUseCase = SetAutoBackupFolderUseCase(settings),
+            runAutoBackupUseCase = RunAutoBackupUseCase(settings, conversations, autoBackupStorage),
         )
 
     private fun TestScope.collectState(viewModel: SettingsViewModel) {
@@ -309,5 +318,27 @@ class SettingsViewModelTest {
             viewModel.setRetentionDays(15)
             advanceUntilIdle()
             assertEquals(90, viewModel.uiState.value.settings.retentionDays)
+        }
+
+    @Test
+    fun `auto backup interval and folder are saved and manual run writes json`() =
+        runTest {
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            advanceUntilIdle()
+
+            viewModel.setAutoBackupInterval(7)
+            viewModel.setAutoBackupFolder(" content://docs/tree/primary%3ADownload ")
+            advanceUntilIdle()
+            assertEquals(7, viewModel.uiState.value.settings.autoBackupIntervalDays)
+            assertEquals("content://docs/tree/primary%3ADownload", viewModel.uiState.value.settings.autoBackupFolderUri)
+
+            val outcome = viewModel.runAutoBackupNow()
+            assertTrue(outcome is AutoBackupOutcome.Saved)
+            assertEquals("content://docs/tree/primary%3ADownload", autoBackupStorage.saves.single().first)
+            assertTrue(viewModel.uiState.value.settings.autoBackupLastAtMillis > 0L)
+
+            autoBackupStorage.result = false
+            assertEquals(AutoBackupOutcome.Failed, viewModel.runAutoBackupNow())
         }
 }

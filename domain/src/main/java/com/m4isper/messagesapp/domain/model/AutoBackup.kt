@@ -1,0 +1,33 @@
+package com.m4isper.messagesapp.domain.model
+
+/** Настройки автоматической резервной копии в выбранную через SAF папку. */
+object AutoBackup {
+    const val OFF = 0
+    const val DAILY = 1
+    const val WEEKLY = 7
+    const val MONTHLY = 30
+
+    /** Допустимые интервалы автобэкапа в днях; 0 — выключен. */
+    val INTERVAL_OPTIONS: List<Int> = listOf(OFF, DAILY, WEEKLY, MONTHLY)
+
+    /** Сколько последних копий оставлять в папке: более старые удаляются при записи. */
+    const val KEEP_FILES = 5
+
+    const val FILE_PREFIX = "messages-auto-backup-"
+    const val FILE_SUFFIX = ".json"
+
+    fun normalizeInterval(days: Int): Int = days.takeIf { it in INTERVAL_OPTIONS } ?: OFF
+}
+
+/** Итог запуска автобэкапа: сохранили, ещё не время, выключен или не удалось записать. */
+sealed interface AutoBackupOutcome {
+    data object Disabled : AutoBackupOutcome
+
+    data object NotDue : AutoBackupOutcome
+
+    data object Failed : AutoBackupOutcome
+
+    data class Saved(
+        val fileName: String,
+    ) : AutoBackupOutcome
+}

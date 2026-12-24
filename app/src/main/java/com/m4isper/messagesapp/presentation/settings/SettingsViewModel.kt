@@ -4,6 +4,7 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.m4isper.messagesapp.domain.model.AppSecurity
 import com.m4isper.messagesapp.domain.model.AppSettings
+import com.m4isper.messagesapp.domain.model.AutoBackupOutcome
 import com.m4isper.messagesapp.domain.model.BackupImportResult
 import com.m4isper.messagesapp.domain.model.ChatTextSize
 import com.m4isper.messagesapp.domain.model.SimInfo
@@ -19,8 +20,11 @@ import com.m4isper.messagesapp.domain.usecase.ObserveSecurityUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveSettingsUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveTemplatesUseCase
 import com.m4isper.messagesapp.domain.usecase.RemoveTemplateUseCase
+import com.m4isper.messagesapp.domain.usecase.RunAutoBackupUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAppLockBiometricsUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAppLockUseCase
+import com.m4isper.messagesapp.domain.usecase.SetAutoBackupFolderUseCase
+import com.m4isper.messagesapp.domain.usecase.SetAutoBackupIntervalUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAutoDeleteOtpUseCase
 import com.m4isper.messagesapp.domain.usecase.SetBlockedKeywordsUseCase
 import com.m4isper.messagesapp.domain.usecase.SetChatTextSizeUseCase
@@ -85,6 +89,9 @@ class SettingsViewModel(
     private val setChatTextSizeUseCase: SetChatTextSizeUseCase,
     private val setRetentionDaysUseCase: SetRetentionDaysUseCase,
     private val setAutoDeleteOtpUseCase: SetAutoDeleteOtpUseCase,
+    private val setAutoBackupIntervalUseCase: SetAutoBackupIntervalUseCase,
+    private val setAutoBackupFolderUseCase: SetAutoBackupFolderUseCase,
+    private val runAutoBackupUseCase: RunAutoBackupUseCase,
 ) : ViewModel() {
     private val sims = MutableStateFlow<List<SimInfo>>(emptyList())
     private val importResultFlow = MutableStateFlow<BackupImportResult?>(null)
@@ -189,6 +196,17 @@ class SettingsViewModel(
     fun setAutoDeleteOtp(enabled: Boolean) {
         viewModelScope.launch { setAutoDeleteOtpUseCase(enabled) }
     }
+
+    fun setAutoBackupInterval(days: Int) {
+        viewModelScope.launch { setAutoBackupIntervalUseCase(days) }
+    }
+
+    fun setAutoBackupFolder(uri: String) {
+        viewModelScope.launch { setAutoBackupFolderUseCase(uri) }
+    }
+
+    /** Ручная копия сейчас, даже если срок ещё не подошёл; экран показывает итог тостом. */
+    suspend fun runAutoBackupNow(): AutoBackupOutcome = runAutoBackupUseCase(force = true)
 
     fun addTemplate(text: String) {
         viewModelScope.launch { addTemplateUseCase(text) }

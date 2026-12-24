@@ -21,6 +21,7 @@ import com.m4isper.messagesapp.domain.model.SpamRules
 import com.m4isper.messagesapp.domain.model.SwipeAction
 import com.m4isper.messagesapp.domain.model.ThemeMode
 import com.m4isper.messagesapp.domain.repository.ArchiveStore
+import com.m4isper.messagesapp.domain.repository.AutoBackupStorage
 import com.m4isper.messagesapp.domain.repository.BlockStore
 import com.m4isper.messagesapp.domain.repository.ConversationFlagsStore
 import com.m4isper.messagesapp.domain.repository.ConversationRepository
@@ -484,6 +485,33 @@ class FakeSettingsStore : SettingsStore {
 
     override suspend fun setAutoDeleteOtp(enabled: Boolean) {
         state.value = state.value.copy(autoDeleteOtp = enabled)
+    }
+
+    override suspend fun setAutoBackupIntervalDays(days: Int) {
+        state.value = state.value.copy(autoBackupIntervalDays = days)
+    }
+
+    override suspend fun setAutoBackupFolderUri(uri: String) {
+        state.value = state.value.copy(autoBackupFolderUri = uri)
+    }
+
+    override suspend fun setAutoBackupLastAtMillis(millis: Long) {
+        state.value = state.value.copy(autoBackupLastAtMillis = millis)
+    }
+}
+
+/** Хранилище автокопий в памяти: запоминает вызовы записи и умеет имитировать отказ. */
+class FakeAutoBackupStorage : AutoBackupStorage {
+    val saves = mutableListOf<Triple<String, String, String>>()
+    var result = true
+
+    override suspend fun save(
+        folderUri: String,
+        fileName: String,
+        content: String,
+    ): Boolean {
+        if (result) saves += Triple(folderUri, fileName, content)
+        return result
     }
 }
 

@@ -1,0 +1,28 @@
+package com.m4isper.messagesapp.di
+
+import com.m4isper.messagesapp.domain.repository.AutoBackupStorage
+import com.m4isper.messagesapp.domain.repository.ConversationRepository
+import com.m4isper.messagesapp.domain.repository.SettingsStore
+import com.m4isper.messagesapp.domain.usecase.RunAutoBackupUseCase
+import com.m4isper.messagesapp.domain.usecase.SetAutoBackupFolderUseCase
+import com.m4isper.messagesapp.domain.usecase.SetAutoBackupIntervalUseCase
+import dev.zacsweers.metro.Provides
+
+// Автобэкап по расписанию: отдельная группа, чтобы не превышать лимит функций
+// на интерфейс провайдеров.
+interface AutoBackupUseCaseProviders {
+    @Provides
+    fun provideRunAutoBackupUseCase(
+        settingsStore: SettingsStore,
+        repository: ConversationRepository,
+        storage: AutoBackupStorage,
+    ): RunAutoBackupUseCase = RunAutoBackupUseCase(settingsStore, repository, storage)
+
+    @Provides
+    fun provideSetAutoBackupIntervalUseCase(store: SettingsStore): SetAutoBackupIntervalUseCase =
+        SetAutoBackupIntervalUseCase(store)
+
+    @Provides
+    fun provideSetAutoBackupFolderUseCase(store: SettingsStore): SetAutoBackupFolderUseCase =
+        SetAutoBackupFolderUseCase(store)
+}

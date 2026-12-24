@@ -235,6 +235,11 @@
             <receiver
             android:name=".presentation.retention.RetentionReceiver"
             android:exported="false" />
+
+        <!-- Будильник автобэкапа: JSON в выбранную папку SAF. -->
+        <receiver
+            android:name=".presentation.backup.AutoBackupReceiver"
+            android:exported="false" />
     </application>
 
 </manifest>

@@ -2,6 +2,7 @@ package com.m4isper.messagesapp.data.settings
 
 import android.content.Context
 import com.m4isper.messagesapp.domain.model.AppSettings
+import com.m4isper.messagesapp.domain.model.AutoBackup
 import com.m4isper.messagesapp.domain.model.ChatTextSize
 import com.m4isper.messagesapp.domain.model.Retention
 import com.m4isper.messagesapp.domain.model.SwipeAction
@@ -76,6 +77,18 @@ class SharedPrefsSettingsStore(
         update { it.copy(autoDeleteOtp = enabled) }
     }
 
+    override suspend fun setAutoBackupIntervalDays(days: Int) {
+        update { it.copy(autoBackupIntervalDays = AutoBackup.normalizeInterval(days)) }
+    }
+
+    override suspend fun setAutoBackupFolderUri(uri: String) {
+        update { it.copy(autoBackupFolderUri = uri) }
+    }
+
+    override suspend fun setAutoBackupLastAtMillis(millis: Long) {
+        update { it.copy(autoBackupLastAtMillis = millis) }
+    }
+
     private fun update(transform: (AppSettings) -> AppSettings) {
         val current = state.value
         val next = transform(current)
@@ -93,6 +106,9 @@ class SharedPrefsSettingsStore(
                 .putString(KEY_CHAT_TEXT_SIZE, next.chatTextSize.name)
                 .putInt(KEY_RETENTION_DAYS, next.retentionDays)
                 .putBoolean(KEY_AUTO_DELETE_OTP, next.autoDeleteOtp)
+                .putInt(KEY_AUTO_BACKUP_INTERVAL_DAYS, next.autoBackupIntervalDays)
+                .putString(KEY_AUTO_BACKUP_FOLDER, next.autoBackupFolderUri)
+                .putLong(KEY_AUTO_BACKUP_LAST_AT, next.autoBackupLastAtMillis)
         val simId = next.defaultSimId
         if (simId == null) editor.remove(KEY_DEFAULT_SIM) else editor.putInt(KEY_DEFAULT_SIM, simId)
         editor.apply()
@@ -114,6 +130,10 @@ private fun read(prefs: android.content.SharedPreferences): AppSettings =
         chatTextSize = readEnum(prefs, KEY_CHAT_TEXT_SIZE, ChatTextSize.NORMAL),
         retentionDays = Retention.normalizeDays(prefs.getInt(KEY_RETENTION_DAYS, Retention.OFF)),
         autoDeleteOtp = prefs.getBoolean(KEY_AUTO_DELETE_OTP, false),
+        autoBackupIntervalDays =
+            AutoBackup.normalizeInterval(prefs.getInt(KEY_AUTO_BACKUP_INTERVAL_DAYS, AutoBackup.OFF)),
+        autoBackupFolderUri = prefs.getString(KEY_AUTO_BACKUP_FOLDER, "").orEmpty(),
+        autoBackupLastAtMillis = prefs.getLong(KEY_AUTO_BACKUP_LAST_AT, 0L),
     )
 
 /** Неизвестное значение (старая версия, правка вручную) откатывается к умолчанию. */
@@ -138,4 +158,7 @@ private const val KEY_UNREAD_REMINDER_MINUTES = "unread_reminder_minutes"
 private const val KEY_CHAT_TEXT_SIZE = "chat_text_size"
 private const val KEY_RETENTION_DAYS = "retention_days"
 private const val KEY_AUTO_DELETE_OTP = "auto_delete_otp"
+private const val KEY_AUTO_BACKUP_INTERVAL_DAYS = "auto_backup_interval_days"
+private const val KEY_AUTO_BACKUP_FOLDER = "auto_backup_folder_uri"
+private const val KEY_AUTO_BACKUP_LAST_AT = "auto_backup_last_at_millis"
 private const val NO_SIM = -1

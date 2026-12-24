@@ -39,4 +39,10 @@ data class AppSettings(
     val retentionDays: Int = Retention.OFF,
     /** Автоматически удалять входящие SMS с кодами подтверждения старше суток. */
     val autoDeleteOtp: Boolean = false,
+    /** Интервал автобэкапа в днях из [AutoBackup.INTERVAL_OPTIONS]; 0 — выключен. */
+    val autoBackupIntervalDays: Int = AutoBackup.OFF,
+    /** Папка SAF для автокопий; пусто — папка ещё не выбрана. */
+    val autoBackupFolderUri: String = "",
+    /** Когда последний раз удалось сохранить автокопию; 0 — копий ещё не было. */
+    val autoBackupLastAtMillis: Long = 0L,
 )

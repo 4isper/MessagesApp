@@ -30,6 +30,7 @@ import androidx.lifecycle.lifecycleScope
 import com.m4isper.messagesapp.di.AppGraph
 import com.m4isper.messagesapp.domain.model.AppSecurity
 import com.m4isper.messagesapp.domain.model.AppSettings
+import com.m4isper.messagesapp.presentation.backup.AutoBackupAlarmScheduler
 import com.m4isper.messagesapp.presentation.chat.ScheduledSendAlarmScheduler
 import com.m4isper.messagesapp.presentation.incoming.IncomingSmsNotifier
 import com.m4isper.messagesapp.presentation.intent.StartRequest
@@ -85,6 +86,17 @@ class MainActivity : ComponentActivity() {
         syncWidgetsAndShortcuts()
         syncLanguageSetting()
         restoreScheduledAlarms()
+        lifecycleScope.launch {
+            val interval =
+                runCatching {
+                    (application as MessagesApplication)
+                        .appGraph
+                        .observeSettings()
+                        .first()
+                        .autoBackupIntervalDays
+                }.getOrDefault(0)
+            AutoBackupAlarmScheduler.schedule(applicationContext, interval)
+        }
         RetentionAlarmScheduler.schedule(this)
         lifecycleScope.launch(Dispatchers.IO) {
             runCatching { (application as MessagesApplication).appGraph.retentionCleaner.clean() }

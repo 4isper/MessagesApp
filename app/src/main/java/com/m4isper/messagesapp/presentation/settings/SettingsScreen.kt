@@ -17,11 +17,13 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.AutoDelete
+import androidx.compose.material.icons.filled.Backup
 import androidx.compose.material.icons.filled.Block
 import androidx.compose.material.icons.filled.ColorLens
 import androidx.compose.material.icons.filled.FileDownload
 import androidx.compose.material.icons.filled.FileUpload
 import androidx.compose.material.icons.filled.Fingerprint
+import androidx.compose.material.icons.filled.Folder
 import androidx.compose.material.icons.filled.FormatSize
 import androidx.compose.material.icons.filled.Key
 import androidx.compose.material.icons.filled.Language
@@ -32,6 +34,7 @@ import androidx.compose.material.icons.filled.Palette
 import androidx.compose.material.icons.filled.Password
 import androidx.compose.material.icons.filled.Quickreply
 import androidx.compose.material.icons.filled.Report
+import androidx.compose.material.icons.filled.Save
 import androidx.compose.material.icons.filled.Schedule
 import androidx.compose.material.icons.filled.ScheduleSend
 import androidx.compose.material.icons.filled.SimCard
@@ -64,6 +67,7 @@ import com.m4isper.messagesapp.domain.backup.encryptBackup
 import com.m4isper.messagesapp.domain.backup.isEncryptedBackup
 import com.m4isper.messagesapp.domain.model.AppSecurity
 import com.m4isper.messagesapp.domain.model.AppSettings
+import com.m4isper.messagesapp.domain.model.AutoBackup
 import com.m4isper.messagesapp.domain.model.ChatTextSize
 import com.m4isper.messagesapp.domain.model.LockTimeout
 import com.m4isper.messagesapp.domain.model.Retention
@@ -71,6 +75,7 @@ import com.m4isper.messagesapp.domain.model.SimInfo
 import com.m4isper.messagesapp.domain.model.ThemeMode
 import com.m4isper.messagesapp.domain.model.UnreadReminder
 import com.m4isper.messagesapp.domain.sim.resolveSimChoice
+import com.m4isper.messagesapp.presentation.backup.AutoBackupAlarmScheduler
 import com.m4isper.messagesapp.presentation.incoming.IncomingSmsNotifier
 import com.m4isper.messagesapp.presentation.retention.RetentionReceiver
 import com.m4isper.messagesapp.presentation.security.AppLockDialog
@@ -104,6 +109,7 @@ private enum class SettingsSheet {
     LOCK_TIMEOUT,
     CHAT_TEXT_SIZE,
     RETENTION,
+    AUTO_BACKUP,
 }
 
 /**
@@ -183,6 +189,19 @@ fun SettingsScreen(
                         pendingImport = text
                     }
                 }
+            }
+        }
+    val folderPicker =
+        rememberLauncherForActivityResult(ActivityResultContracts.OpenDocumentTree()) { uri ->
+            if (uri != null) {
+                // Доступ к папке переживает перезапуск: без него фоновый будильник не запишет копию.
+                runCatching {
+                    context.contentResolver.takePersistableUriPermission(
+                        uri,
+                        Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_GRANT_WRITE_URI_PERMISSION,
+                    )
+                }
+                viewModel.setAutoBackupFolder(uri.toString())
             }
         }
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
@@ -354,6 +373,31 @@ fun SettingsScreen(
                         onCheckedChange = viewModel::setAutoDeleteOtp,
                         testTag = "settings_auto_delete_otp",
                     )
+                    SettingsChoiceRow(
+                        icon = Icons.Filled.Backup,
+                        title = stringResource(R.string.settings_auto_backup_title),
+                        value = autoBackupLabel(settings.autoBackupIntervalDays),
+                        onClick = { openSheet = SettingsSheet.AUTO_BACKUP },
+                        testTag = "settings_auto_backup",
+                    )
+                    SettingsActionRow(
+                        icon = Icons.Filled.Folder,
+                        title = stringResource(R.string.settings_auto_backup_folder_title),
+                        subtitle = autoBackupFolderLabel(settings.autoBackupFolderUri),
+                        onClick = { folderPicker.launch(null) },
+                        testTag = "settings_auto_backup_folder",
+                    )
+                    if (settings.autoBackupFolderUri.isNotBlank()) {
+                        SettingsActionRow(
+                            icon = Icons.Filled.Save,
+                            title = stringResource(R.string.settings_auto_backup_now_title),
+                            subtitle = stringResource(R.string.settings_auto_backup_now_summary),
+                            onClick = {
+                                scope.launch { showAutoBackupResult(context, viewModel.runAutoBackupNow()) }
+                            },
+                            testTag = "settings_auto_backup_now",
+                        )
+                    }
                 }
                 if (uiState.sims.size > 1) {
                     SettingsSection(title = stringResource(R.string.settings_section_default_sim)) {
@@ -610,6 +654,21 @@ private fun SettingsSheetHost(
                 onSelect = {
                     viewModel.setRetentionDays(it)
                     RetentionReceiver.cleanNow(context)
+                    onDismiss()
+                },
+                onDismiss = onDismiss,
+            )
+        SettingsSheet.AUTO_BACKUP ->
+            SettingsChoiceSheet(
+                title = stringResource(R.string.settings_auto_backup_title),
+                options =
+                    AutoBackup.INTERVAL_OPTIONS.map { days ->
+                        SettingsChoice(days, autoBackupLabel(days), "auto_backup_$days")
+                    },
+                selected = settings.autoBackupIntervalDays,
+                onSelect = {
+                    viewModel.setAutoBackupInterval(it)
+                    AutoBackupAlarmScheduler.schedule(context, it)
                     onDismiss()
                 },
                 onDismiss = onDismiss,

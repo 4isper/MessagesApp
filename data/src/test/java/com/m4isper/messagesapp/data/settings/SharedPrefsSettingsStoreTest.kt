@@ -141,4 +141,25 @@ class SharedPrefsSettingsStoreTest {
                 .commit()
             assertEquals(ChatTextSize.NORMAL, SharedPrefsSettingsStore(context).observeSettings().first().chatTextSize)
         }
+
+    @Test
+    fun `auto backup settings persist and unknown interval falls back to off`() =
+        runBlocking {
+            val store = SharedPrefsSettingsStore(context)
+            val defaults = store.observeSettings().first()
+            assertEquals(0, defaults.autoBackupIntervalDays)
+            assertEquals("", defaults.autoBackupFolderUri)
+            assertEquals(0L, defaults.autoBackupLastAtMillis)
+
+            store.setAutoBackupIntervalDays(7)
+            store.setAutoBackupFolderUri("content://docs/tree/primary%3ADownload")
+            store.setAutoBackupLastAtMillis(1_700_000_000_000L)
+            val restored = SharedPrefsSettingsStore(context).observeSettings().first()
+            assertEquals(7, restored.autoBackupIntervalDays)
+            assertEquals("content://docs/tree/primary%3ADownload", restored.autoBackupFolderUri)
+            assertEquals(1_700_000_000_000L, restored.autoBackupLastAtMillis)
+
+            store.setAutoBackupIntervalDays(3)
+            assertEquals(0, SharedPrefsSettingsStore(context).observeSettings().first().autoBackupIntervalDays)
+        }
 }

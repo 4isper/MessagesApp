@@ -41,4 +41,13 @@ interface SettingsStore {
 
     /** Автоудаление входящих SMS с кодами подтверждения старше суток. */
     suspend fun setAutoDeleteOtp(enabled: Boolean)
+
+    /** Интервал автобэкапа в днях; 0 — выключен. */
+    suspend fun setAutoBackupIntervalDays(days: Int)
+
+    /** Папка SAF для автокопий; пустая строка — папка не выбрана. */
+    suspend fun setAutoBackupFolderUri(uri: String)
+
+    /** Время последней удачной автокопии; 0 — копий ещё не было. */
+    suspend fun setAutoBackupLastAtMillis(millis: Long)
 }
