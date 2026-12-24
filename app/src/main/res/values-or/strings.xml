@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">ସଫା</string>
     <string name="search_save_filter">ଫିଲ୍ଟର୍ ସେଭ୍ କରନ୍ତୁ |</string>
     <string name="search_remove_filter">ସଞ୍ଚିତ ଫିଲ୍ଟର୍ ଅପସାରଣ କରନ୍ତୁ |</string>
-    <string name="search_operators_hint">ଅପରେଟର୍ସ: ଠାରୁ :, ଅଛି: ସଂଲଗ୍ନ, ହେଉଛି: ପ read ା ନାହିଁ, ପରେ: YYYY-MM-DD, ପୂର୍ବରୁ: YYYY-MM-DD</string>
+    <string name="search_operators_hint">ଅପରେଟର୍ସ: ରୁ :, ଫୋଲ୍ଡର :, ଅଛି: ସଂଲଗ୍ନ, ଅଛି: ଫଟୋ, ହେଉଛି: ପ read ା ନାହିଁ, ହେଉଛି: ତାରକା, ପରେ: YYYY-MM-DD, ପୂର୍ବରୁ: YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">ଅଭିଲେଖାଗାର ନିୟମ |</string>
     <string name="settings_archive_rules_summary">ସଂଖ୍ୟା କିମ୍ବା ପ୍ରତୀକ ସହିତ ଅକ୍ଷର ମଧ୍ଯ ବ୍ୟବହାର କରି</string>
     <string name="archive_rules_title">ଅଭିଲେଖାଗାର ନିୟମ |</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">ପୁରୁଣା MMS ଫଟୋ ସଙ୍କୋଚନ କରନ୍ତୁ |</string>
     <string name="settings_auto_compress_summary">ଦିନରେ ଥରେ, ଛୋଟ JPEG ପରି 30 ଦିନରୁ ଅଧିକ ପୁରୁଣା MMS ରେ ଫଟୋଗୁଡ଼ିକୁ ପୁନ - ଏନକୋଡ୍ କରନ୍ତୁ |</string>
     <string name="storage_chat_photos">ଫଟୋ:%1$d ·%2$s (ସଙ୍କୋଚନ କରାଯାଇପାରେ)</string>
+    <string name="archive_search_hint">ଅଭିଲେଖାଗାର ଖୋଜ |</string>
+    <string name="archive_search_empty">ଅଭିଲେଖାଗାରରେ କିଛି ମିଳିଲା ନାହିଁ |</string>
+    <string name="trash_clear_all">ଖାଲି ଆବର୍ଜନା |</string>
+    <string name="trash_clear_confirm_title">ଖାଲି ଆବର୍ଜନା?</string>
+    <string name="trash_clear_confirm_text">ସମସ୍ତ ଡିଲିଟ୍ ହୋଇଥିବା ଚାଟ୍ ସବୁଦିନ ପାଇଁ ଅପସାରିତ ହେବ | ସେଗୁଡିକ ପୁନରୁଦ୍ଧାର ହୋଇପାରିବ ନାହିଁ |</string>
+    <string name="trash_clear_confirm">ଖାଲି</string>
+    <string name="trash_cleared">ଆବର୍ଜନା ସଫା ହୋଇଛି |</string>
+    <string name="media_save_selected">ଗ୍ୟାଲେରୀକୁ ସେଭ୍ କରନ୍ତୁ |</string>
+    <string name="media_saved_count">ସଞ୍ଚିତ ଫଟୋ:%1$d</string>
+    <string name="media_save_failed">ଫଟୋ ସଞ୍ଚୟ କରିପାରିଲା ନାହିଁ |</string>
+    <string name="notification_channel_backup">ବ୍ୟାକଅପ୍ ସ୍ମାରକପତ୍ର |</string>
+    <string name="notification_backup_title">ବ୍ୟାକଅପ୍ ପୁରୁଣା ଅଟେ |</string>
+    <string name="notification_backup_overdue_text">%1$d ଦିନ ପାଇଁ କ new ଣସି ନୂତନ ବ୍ୟାକଅପ୍ ନାହିଁ | ଫୋଲ୍ଡର ଏବଂ ବ୍ୟାକଅପ୍ ସେଟିଂସମୂହ ଯାଞ୍ଚ କରନ୍ତୁ |</string>
+    <string name="notification_backup_failed_text">ଶେଷ ବ୍ୟାକଅପ୍ ପ୍ରୟାସ ବିଫଳ ହେଲା | ଫୋଲ୍ଡର ଏବଂ ଖାଲି ସ୍ଥାନ ଯାଞ୍ଚ କରନ୍ତୁ |</string>
+    <string name="repeat_weekdays">ସାପ୍ତାହିକ ଦିନ |</string>
 </resources>

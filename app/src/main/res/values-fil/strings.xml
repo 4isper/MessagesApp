@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Maaliwalas</string>
     <string name="search_save_filter">I-save ang filter</string>
     <string name="search_remove_filter">Alisin ang naka-save na filter</string>
-    <string name="search_operators_hint">Mga operator: mula sa:, may:attachment, ay:hindi pa nababasa, pagkatapos:YYYY-MM-DD, bago:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Mga operator: mula sa:, folder:, may:attachment, may:larawan, ay:hindi pa nababasa, ay:naka-star, pagkatapos:YYYY-MM-DD, bago:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Mga panuntunan sa archive</string>
     <string name="settings_archive_rules_summary">I-archive ang mga papasok na mensahe sa pamamagitan ng number mask o keyword</string>
     <string name="archive_rules_title">Mga panuntunan sa archive</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">I-compress ang mga lumang MMS na larawan</string>
     <string name="settings_auto_compress_summary">Isang beses sa isang araw, muling i-encode ang mga larawan sa MMS na mas matanda sa 30 araw bilang mas maliliit na JPEG</string>
     <string name="storage_chat_photos">Mga Larawan: %1$d · %2$s (maaaring i-compress)</string>
+    <string name="archive_search_hint">Search archive</string>
+    <string name="archive_search_empty">Walang nakita sa archive</string>
+    <string name="trash_clear_all">Walang laman na basura</string>
+    <string name="trash_clear_confirm_title">Walang laman ang basura?</string>
+    <string name="trash_clear_confirm_text">Ang lahat ng tinanggal na chat ay permanenteng aalisin. Hindi na sila maibabalik.</string>
+    <string name="trash_clear_confirm">Walang laman</string>
+    <string name="trash_cleared">Nalinis ang basura</string>
+    <string name="media_save_selected">I-save sa gallery</string>
+    <string name="media_saved_count">Naka-save na mga larawan: %1$d</string>
+    <string name="media_save_failed">Hindi ma-save ang mga larawan</string>
+    <string name="notification_channel_backup">Mga backup na paalala</string>
+    <string name="notification_backup_title">Luma na ang backup</string>
+    <string name="notification_backup_overdue_text">Walang bagong backup para sa %1$d araw. Suriin ang folder at mga setting ng backup.</string>
+    <string name="notification_backup_failed_text">Nabigo ang huling pagtatangka sa pag-backup. Suriin ang folder at libreng espasyo.</string>
+    <string name="repeat_weekdays">Weekdays</string>
 </resources>

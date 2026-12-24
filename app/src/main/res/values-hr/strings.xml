@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Jasan</string>
     <string name="search_save_filter">Spremi filter</string>
     <string name="search_remove_filter">Ukloni spremljeni filtar</string>
-    <string name="search_operators_hint">Operatori: from:, has:attachment, is:unread, after:GGGG-MM-DD, prije:GGGG-MM-DD</string>
+    <string name="search_operators_hint">Operatori: from:, folder:, has:attachment, has:photo, is:unread, is:starred, after:GGGG-MM-DD, prije:GGGG-MM-DD</string>
     <string name="settings_archive_rules_title">Arhivska pravila</string>
     <string name="settings_archive_rules_summary">Arhivirajte dolazne poruke prema maski broja ili ključnoj riječi</string>
     <string name="archive_rules_title">Arhivska pravila</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Komprimirajte stare MMS fotografije</string>
     <string name="settings_auto_compress_summary">Jednom dnevno ponovno kodirajte fotografije u MMS-u starije od 30 dana kao manje JPEG datoteke</string>
     <string name="storage_chat_photos">Fotografije: %1$d · %2$s (mogu se komprimirati)</string>
+    <string name="archive_search_hint">Pretraživanje arhive</string>
+    <string name="archive_search_empty">U arhivi ništa nije pronađeno</string>
+    <string name="trash_clear_all">Isprazni smeće</string>
+    <string name="trash_clear_confirm_title">Isprazniti smeće?</string>
+    <string name="trash_clear_confirm_text">Svi izbrisani razgovori bit će trajno uklonjeni. Ne mogu se obnoviti.</string>
+    <string name="trash_clear_confirm">Prazan</string>
+    <string name="trash_cleared">Otpad očišćen</string>
+    <string name="media_save_selected">Spremi u galeriju</string>
+    <string name="media_saved_count">Spremljene fotografije: %1$d</string>
+    <string name="media_save_failed">Nije moguće spremiti fotografije</string>
+    <string name="notification_channel_backup">Sigurnosni podsjetnici</string>
+    <string name="notification_backup_title">Sigurnosna kopija je zastarjela</string>
+    <string name="notification_backup_overdue_text">Nema nove sigurnosne kopije %1$d dana. Provjerite postavke mape i sigurnosne kopije.</string>
+    <string name="notification_backup_failed_text">Posljednji pokušaj sigurnosne kopije nije uspio. Provjerite mapu i slobodni prostor.</string>
+    <string name="repeat_weekdays">Radnim danima</string>
 </resources>

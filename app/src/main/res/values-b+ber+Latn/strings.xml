@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Zedig</string>
     <string name="search_save_filter">Ḥrez tafilt</string>
     <string name="search_remove_filter">Kkes afilter yettwaḥerzen</string>
-    <string name="search_operators_hint">Imseḍruyen: seg:, yesɛa:asenqed, d:ur yettwaɣra ara, deffir:ASS-MM-DD, uqbel:AS-MM-DD</string>
+    <string name="search_operators_hint">Imseḍruyen: seg:, aḍris:, yesɛa:asenqed, yesɛa:tugna, ur yettwaɣra ara, yesɛa:itran, deffir:YYYY-MM-DD, uqbel:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Ilugan n Archive</string>
     <string name="settings_archive_rules_summary">Archive izen i d-ikeččmen s tmaska ​​n uṭun neɣ s wawal agejdan</string>
     <string name="archive_rules_title">Ilugan n Archive</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Smers tugniwin n MMS tiqburin</string>
     <string name="settings_auto_compress_summary">Yiwet n tikkelt deg wass, ɛiwed sqedceḍ tisura deg MMS aqbur n 30 n wussan am JPEGs timeẓyanin</string>
     <string name="storage_chat_photos">Tugniwin: %1$d · %2$s (yezmer ad yettwasfeḍ)</string>
+    <string name="archive_search_hint">Anadi deg usekkil</string>
+    <string name="archive_search_empty">Ulac kra i d-yettwafkan deg temkarḍt</string>
+    <string name="trash_clear_all">Taqbuct d ilem</string>
+    <string name="trash_clear_confirm_title">Iḍebsiyen d ilem?</string>
+    <string name="trash_clear_confirm_text">Akk timliliyin yettwasfeḍen ad ttwakksent i lebda. Ur zmiren ara ad ttwarren.</string>
+    <string name="trash_clear_confirm">Ilem</string>
+    <string name="trash_cleared">Yettwasizdeg uɣbel</string>
+    <string name="media_save_selected">Ḥrez deg tmezgunt</string>
+    <string name="media_saved_count">Tugniwin yettwaḥerzen: %1$d</string>
+    <string name="media_save_failed">Ur yezmir ara ad yeḥrez tugniwin</string>
+    <string name="notification_channel_backup">Asmekti n uḥezzeb</string>
+    <string name="notification_backup_title">Aseɣzef ur yezmir ara</string>
+    <string name="notification_backup_overdue_text">Ulac asenqed amaynut i %1$d n wussan. Sefqed aḍris d tɣawsiwin n usmel.</string>
+    <string name="notification_backup_failed_text">Aɛraḍ aneggaru n uɛiwed ur yezmir ara. Segzi-d aḍris d umḍiq ilelli.</string>
+    <string name="repeat_weekdays">Ussan n ddurt</string>
 </resources>

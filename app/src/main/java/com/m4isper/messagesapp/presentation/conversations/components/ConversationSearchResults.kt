@@ -133,7 +133,7 @@ private fun LazyListScope.conversationRows(
 }
 
 @Composable
-private fun SearchSectionTitle(text: String) {
+internal fun SearchSectionTitle(text: String) {
     val spacing = LocalSpacing.current
     Text(
         text = text,
@@ -144,7 +144,7 @@ private fun SearchSectionTitle(text: String) {
 }
 
 @Composable
-private fun SearchHitRow(
+internal fun SearchHitRow(
     hit: SearchMessageHit,
     query: String,
     conversation: ConversationSummary?,

@@ -52,6 +52,13 @@ class TrashViewModelTest {
             entries.value = entries.value.filterNot { it.id == id }
         }
 
+        var cleared = 0
+
+        override suspend fun removeAll() {
+            cleared++
+            entries.value = emptyList()
+        }
+
         override suspend fun prune(nowMillis: Long) {
             pruned += nowMillis
         }
@@ -106,5 +113,12 @@ class TrashViewModelTest {
             viewModel.remove("a")
             assertTrue(trash.entries.value.isEmpty())
             assertEquals(listOf("a"), trash.removed)
+
+            trash.entries.value = listOf(entry)
+            customizations.setCustomization(3L, ConversationCustomization(title = "Удалённый"))
+            viewModel.clearAll()
+            assertEquals(1, trash.cleared)
+            assertTrue(trash.entries.value.isEmpty())
+            assertTrue("clear should prune orphan chat data", customizations.state.value.isEmpty())
         }
 }

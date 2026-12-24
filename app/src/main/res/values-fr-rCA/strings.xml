@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Clair</string>
     <string name="search_save_filter">Enregistrer le filtre</string>
     <string name="search_remove_filter">Supprimer le filtre enregistré</string>
-    <string name="search_operators_hint">Opérateurs : de :, has :attachment, is :non lu, après :AAAA-MM-JJ, avant :AAAA-MM-JJ</string>
+    <string name="search_operators_hint">Opérateurs : depuis :, dossier :, a : pièce jointe, a : photo, est : non lu, est : suivi, après : AAAA-MM-JJ, avant : AAAA-MM-JJ</string>
     <string name="settings_archive_rules_title">Règles d\'archivage</string>
     <string name="settings_archive_rules_summary">Archiver les messages entrants par masque numérique ou mot-clé</string>
     <string name="archive_rules_title">Règles d\'archivage</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Compresser de vieilles photos MMS</string>
     <string name="settings_auto_compress_summary">Une fois par jour, réencodez les photos dans MMS datant de plus de 30 jours sous forme de fichiers JPEG plus petits.</string>
     <string name="storage_chat_photos">Photos : %1$d · %2$s (peuvent être compressées)</string>
+    <string name="archive_search_hint">Rechercher dans les archives</string>
+    <string name="archive_search_empty">Rien trouvé dans les archives</string>
+    <string name="trash_clear_all">Vider la poubelle</string>
+    <string name="trash_clear_confirm_title">Vider la poubelle ?</string>
+    <string name="trash_clear_confirm_text">Toutes les discussions supprimées seront définitivement supprimées. Ils ne peuvent pas être restaurés.</string>
+    <string name="trash_clear_confirm">Vide</string>
+    <string name="trash_cleared">Corbeille effacée</string>
+    <string name="media_save_selected">Enregistrer dans la galerie</string>
+    <string name="media_saved_count">Photos enregistrées : %1$d</string>
+    <string name="media_save_failed">Impossible d\'enregistrer les photos</string>
+    <string name="notification_channel_backup">Rappels de sauvegarde</string>
+    <string name="notification_backup_title">La sauvegarde est désuète</string>
+    <string name="notification_backup_overdue_text">Aucune nouvelle sauvegarde pendant %1$d jours. Vérifiez le dossier et les paramètres de sauvegarde.</string>
+    <string name="notification_backup_failed_text">La dernière tentative de sauvegarde a échoué. Vérifiez le dossier et l\'espace libre.</string>
+    <string name="repeat_weekdays">Jours de la semaine</string>
 </resources>

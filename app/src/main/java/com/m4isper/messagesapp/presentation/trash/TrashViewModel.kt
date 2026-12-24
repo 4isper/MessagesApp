@@ -46,6 +46,12 @@ class TrashViewModel(
         runCatching { pruneOrphans() }
     }
 
+    /** Безвозвратно очищает всю корзину и подчищает осиротевшие локальные данные чатов. */
+    suspend fun clearAll() {
+        trash.removeAll()
+        runCatching { pruneOrphans() }
+    }
+
     private companion object {
         const val STOP_TIMEOUT_MILLIS = 5_000L
     }

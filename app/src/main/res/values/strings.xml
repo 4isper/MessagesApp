@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Clear</string>
     <string name="search_save_filter">Save filter</string>
     <string name="search_remove_filter">Remove saved filter</string>
-    <string name="search_operators_hint">Operators: from:, has:attachment, is:unread, after:YYYY-MM-DD, before:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Operators: from:, folder:, has:attachment, has:photo, is:unread, is:starred, after:YYYY-MM-DD, before:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Archive rules</string>
     <string name="settings_archive_rules_summary">Archive incoming messages by number mask or keyword</string>
     <string name="archive_rules_title">Archive rules</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Compress old MMS photos</string>
     <string name="settings_auto_compress_summary">Once a day, re-encode photos in MMS older than 30 days as smaller JPEGs</string>
     <string name="storage_chat_photos">Photos: %1$d · %2$s (can be compressed)</string>
+    <string name="archive_search_hint">Search archive</string>
+    <string name="archive_search_empty">Nothing found in the archive</string>
+    <string name="trash_clear_all">Empty trash</string>
+    <string name="trash_clear_confirm_title">Empty trash?</string>
+    <string name="trash_clear_confirm_text">All deleted chats will be removed permanently. They can\'t be restored.</string>
+    <string name="trash_clear_confirm">Empty</string>
+    <string name="trash_cleared">Trash cleared</string>
+    <string name="media_save_selected">Save to gallery</string>
+    <string name="media_saved_count">Saved photos: %1$d</string>
+    <string name="media_save_failed">Couldn\'t save photos</string>
+    <string name="notification_channel_backup">Backup reminders</string>
+    <string name="notification_backup_title">Backup is out of date</string>
+    <string name="notification_backup_overdue_text">No new backup for %1$d days. Check the folder and backup settings.</string>
+    <string name="notification_backup_failed_text">The last backup attempt failed. Check the folder and free space.</string>
+    <string name="repeat_weekdays">Weekdays</string>
 </resources>

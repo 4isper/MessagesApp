@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Kucace</string>
     <string name="search_save_filter">Londoloza isihlungi</string>
     <string name="search_remove_filter">Susa isihlungi esilondoloziwe</string>
-    <string name="search_operators_hint">Izisebenzisi: zisuka ku:, zine:okunamathiselwe, sithi:akufundiwe, ngemva kokuthi:YYYY-MM-DD, ngaphambi:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Ama-opharetha: asuka ku:, ifolda:, ine:okunamathiselwe, ine:isithombe, ayifundiwe, ithi:inenkanyezi, ngemva:YYYY-MM-DD, ngaphambi:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Imithetho yokufaka kungobo yomlando</string>
     <string name="settings_archive_rules_summary">Faka kungobo yomlando imilayezo engenayo ngemaski yenombolo noma ngegama elingukhiye</string>
     <string name="archive_rules_title">Imithetho yokufaka kungobo yomlando</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Cindezela izithombe ezindala ze-MMS</string>
     <string name="settings_auto_compress_summary">Kanye ngosuku, bhala kabusha izithombe nge-MMS ezindala kunezinsuku ezingu-30 njengama-JPEG amancane</string>
     <string name="storage_chat_photos">Izithombe: %1$d · %2$s (zingacindezelwa)</string>
+    <string name="archive_search_hint">Sesha ingobo yomlando</string>
+    <string name="archive_search_empty">Akukho okutholakele kungobo yomlando</string>
+    <string name="trash_clear_all">Sula konke kudoti</string>
+    <string name="trash_clear_confirm_title">Sula konke kudoti?</string>
+    <string name="trash_clear_confirm_text">Zonke izingxoxo ezisusiwe zizosuswa unomphela. Azikwazi ukubuyiselwa.</string>
+    <string name="trash_clear_confirm">Akunalutho</string>
+    <string name="trash_cleared">Udoti usuliwe</string>
+    <string name="media_save_selected">Londoloza kugalari</string>
+    <string name="media_saved_count">Izithombe ezilondoloziwe: %1$d</string>
+    <string name="media_save_failed">Ayikwazanga ukulondoloza izithombe</string>
+    <string name="notification_channel_backup">Izikhumbuzi eziyisipele</string>
+    <string name="notification_backup_title">Ukwenza ikhophi yasenqolobaneni kuphelelwe isikhathi</string>
+    <string name="notification_backup_overdue_text">Asikho isipele esisha sezinsuku ezingu-%1$d. Hlola ifolda nezilungiselelo zokulondoloza.</string>
+    <string name="notification_backup_failed_text">Umzamo wokugcina wokugcina wehlulekile. Hlola ifolda nesikhala samahhala.</string>
+    <string name="repeat_weekdays">Izinsuku zeviki</string>
 </resources>

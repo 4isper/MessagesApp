@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Klar</string>
     <string name="search_save_filter">Filter speichern</string>
     <string name="search_remove_filter">Gespeicherten Filter entfernen</string>
-    <string name="search_operators_hint">Operatoren: from:, has:attachment, is:unread, after:YYYY-MM-DD, before:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Operatoren: from:, Ordner:, has:attachment, has:photo, is:unread, is:starred, after:YYYY-MM-DD, before:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Archivregeln</string>
     <string name="settings_archive_rules_summary">Archivieren Sie eingehende Nachrichten nach Nummernmaske oder Schlüsselwort</string>
     <string name="archive_rules_title">Archivregeln</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Komprimieren Sie alte MMS-Fotos</string>
     <string name="settings_auto_compress_summary">Kodieren Sie Fotos in MMS, die älter als 30 Tage sind, einmal täglich als kleinere JPEGs neu</string>
     <string name="storage_chat_photos">Fotos: %1$d · %2$s (kann komprimiert werden)</string>
+    <string name="archive_search_hint">Archiv durchsuchen</string>
+    <string name="archive_search_empty">Im Archiv wurde nichts gefunden</string>
+    <string name="trash_clear_all">Leeren Sie den Müll</string>
+    <string name="trash_clear_confirm_title">Müll leeren?</string>
+    <string name="trash_clear_confirm_text">Alle gelöschten Chats werden dauerhaft entfernt. Sie können nicht wiederhergestellt werden.</string>
+    <string name="trash_clear_confirm">Leer</string>
+    <string name="trash_cleared">Müll gelöscht</string>
+    <string name="media_save_selected">In der Galerie speichern</string>
+    <string name="media_saved_count">Gespeicherte Fotos: %1$d</string>
+    <string name="media_save_failed">Fotos konnten nicht gespeichert werden</string>
+    <string name="notification_channel_backup">Backup-Erinnerungen</string>
+    <string name="notification_backup_title">Das Backup ist veraltet</string>
+    <string name="notification_backup_overdue_text">Seit %1$d Tagen kein neues Backup. Überprüfen Sie die Ordner- und Sicherungseinstellungen.</string>
+    <string name="notification_backup_failed_text">Der letzte Sicherungsversuch ist fehlgeschlagen. Überprüfen Sie den Ordner und den freien Speicherplatz.</string>
+    <string name="repeat_weekdays">Wochentags</string>
 </resources>

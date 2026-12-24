@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Kler</string>
     <string name="search_save_filter">Anrezistre filtre</string>
     <string name="search_remove_filter">Retir filtre ki finn anrezistre</string>
-    <string name="search_operators_hint">Operater: depi:, ena:latasman, se:unread, apre:AAAA-MM-DD, avan:AAAA-MM-DD</string>
+    <string name="search_operators_hint">Operater: depi:, dosye:, ena:latasman, ena:foto, li:unread, li:starred, apre:AAAA-MM-DD, avan:AAAA-MM-DD</string>
     <string name="settings_archive_rules_title">Bann reg pou arsiv</string>
     <string name="settings_archive_rules_summary">Arsiv bann mesaz rantran par mask nimero ou mo-kle</string>
     <string name="archive_rules_title">Bann reg pou arsiv</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Konpres bann vie foto MMS</string>
     <string name="settings_auto_compress_summary">Enn fwa par zour, re-ankod bann foto dan MMS ki ena plis ki 30 zour kouma bann pli tipti JPEG</string>
     <string name="storage_chat_photos">Bann foto: %1$d · %2$s (kapav konprime)</string>
+    <string name="archive_search_hint">Rod arsiv</string>
+    <string name="archive_search_empty">Pa finn trouv nanie dan arsiv-la</string>
+    <string name="trash_clear_all">Poubel vid</string>
+    <string name="trash_clear_confirm_title">Poubel vid?</string>
+    <string name="trash_clear_confirm_text">Tou bann chat ki finn efase pou retire pou touletan. Pa kapav restor zot.</string>
+    <string name="trash_clear_confirm">Vid</string>
+    <string name="trash_cleared">Poubel finn netwaye</string>
+    <string name="media_save_selected">Anrezistre dan galri</string>
+    <string name="media_saved_count">Bann foto ki finn anrezistre: %1$d</string>
+    <string name="media_save_failed">Pa finn kapav anrezistre bann foto</string>
+    <string name="notification_channel_backup">Bann rapel pou backup</string>
+    <string name="notification_backup_title">Sauvegarde-la demode</string>
+    <string name="notification_backup_overdue_text">Pena nouvo backup pou %1$d zour. Verifie dosye-la ek bann konfigirasion backup.</string>
+    <string name="notification_backup_failed_text">Dernie tantativ backup finn fel. Verifie dosye-la ek lespas lib.</string>
+    <string name="repeat_weekdays">Bann zour lasemenn</string>
 </resources>

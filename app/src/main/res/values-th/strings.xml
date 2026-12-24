@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">ชัดเจน</string>
     <string name="search_save_filter">บันทึกตัวกรอง</string>
     <string name="search_remove_filter">ลบตัวกรองที่บันทึกไว้</string>
-    <string name="search_operators_hint">ตัวดำเนินการ: จาก:, มี:ไฟล์แนบ, คือ:ยังไม่ได้อ่าน, หลัง:YYYY-MM-DD, ก่อน:YYYY-MM-DD</string>
+    <string name="search_operators_hint">ตัวดำเนินการ: จาก:, โฟลเดอร์:, มี:ไฟล์แนบ, มี:รูปภาพ, คือ:ยังไม่ได้อ่าน, คือ:ติดดาว, after:YYYY-MM-DD, before:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">กฎการเก็บถาวร</string>
     <string name="settings_archive_rules_summary">เก็บข้อความขาเข้าด้วยมาสก์ตัวเลขหรือคำสำคัญ</string>
     <string name="archive_rules_title">กฎการเก็บถาวร</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">บีบอัดรูปภาพ MMS เก่า</string>
     <string name="settings_auto_compress_summary">เข้ารหัสรูปภาพใน MMS ที่เก่ากว่า 30 วันเป็น JPEG ที่มีขนาดเล็กลงวันละครั้ง</string>
     <string name="storage_chat_photos">รูปภาพ: %1$d · %2$s (สามารถบีบอัดได้)</string>
+    <string name="archive_search_hint">ค้นหาที่เก็บถาวร</string>
+    <string name="archive_search_empty">ไม่พบสิ่งใดในที่เก็บถาวร</string>
+    <string name="trash_clear_all">ถังขยะเปล่า</string>
+    <string name="trash_clear_confirm_title">ทิ้งขยะเหรอ?</string>
+    <string name="trash_clear_confirm_text">แชทที่ถูกลบทั้งหมดจะถูกลบออกอย่างถาวร ไม่สามารถกู้คืนได้</string>
+    <string name="trash_clear_confirm">ว่างเปล่า</string>
+    <string name="trash_cleared">ล้างถังขยะแล้ว</string>
+    <string name="media_save_selected">บันทึกลงในแกลเลอรี่</string>
+    <string name="media_saved_count">รูปภาพที่บันทึกไว้: %1$d</string>
+    <string name="media_save_failed">ไม่สามารถบันทึกรูปภาพ</string>
+    <string name="notification_channel_backup">การแจ้งเตือนการสำรองข้อมูล</string>
+    <string name="notification_backup_title">การสำรองข้อมูลล้าสมัย</string>
+    <string name="notification_backup_overdue_text">ไม่มีข้อมูลสำรองใหม่สำหรับ %1$d วัน ตรวจสอบโฟลเดอร์และการตั้งค่าการสำรองข้อมูล</string>
+    <string name="notification_backup_failed_text">ความพยายามในการสำรองข้อมูลครั้งล่าสุดล้มเหลว ตรวจสอบโฟลเดอร์และพื้นที่ว่าง</string>
+    <string name="repeat_weekdays">วันธรรมดา</string>
 </resources>

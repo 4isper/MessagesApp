@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Ifaa</string>
     <string name="search_save_filter">Filtara qusachuu</string>
     <string name="search_remove_filter">Filtara qusatame haqi</string>
-    <string name="search_operators_hint">Opereetotni: irraa:, qaba:dabalata, qaba:hin dubbifamne, booda:YYYY-MM-DD, dura:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Opereetota: irraa:, galmee:, qaba:dabalata, qaba:suuraa, hin dubbifamne, urjii qaba, booda:YYYY-MM-DD, dura:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Seera kuusaa</string>
     <string name="settings_archive_rules_summary">Ergaawwan dhufan haguuggii lakkoofsaatiin ykn jecha furtuutiin kuusaa</string>
     <string name="archive_rules_title">Seera kuusaa</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Suuraalee MMS durii dhiibbaa</string>
     <string name="settings_auto_compress_summary">Guyyaatti al tokko suuraawwan MMS guyyoota 30 ol ta\'an keessatti akka JPEG xixiqqootti irra deebi\'ii koodii godhi</string>
     <string name="storage_chat_photos">Suuraalee: %1$d · %2$s (dhiibuu ni danda\'ama)</string>
+    <string name="archive_search_hint">Kuusaa barbaadi</string>
+    <string name="archive_search_empty">Kuusaa keessatti wanti argame hin jiru</string>
+    <string name="trash_clear_all">Kosii duwwaa</string>
+    <string name="trash_clear_confirm_title">Kosii duwwaa?</string>
+    <string name="trash_clear_confirm_text">Chaatiiwwan haqaman hundi dhaabbataadhaan ni haqamu. Deebi\'anii deebi\'uu hin danda\'an.</string>
+    <string name="trash_clear_confirm">Duwwaa</string>
+    <string name="trash_cleared">Kosii qulqullaa\'e</string>
+    <string name="media_save_selected">Gara gallery tti save godhaa</string>
+    <string name="media_saved_count">Suuraalee kuufaman: %1$d</string>
+    <string name="media_save_failed">Suuraa qusachuu hin dandeenye</string>
+    <string name="notification_channel_backup">Yaadachiisa duwwaa</string>
+    <string name="notification_backup_title">Backup yeroon isaa darbe</string>
+    <string name="notification_backup_overdue_text">Guyyoota %1$d\'f duwwaan haaraan hin jiru. Galmee fi qindaa\'inoota duwwaa ilaali.</string>
+    <string name="notification_backup_failed_text">Yaaliin duwwaa isa dhumaa hin milkoofne. Galmee fi bakka bilisaa ilaali.</string>
+    <string name="repeat_weekdays">Guyyoota torbanii</string>
 </resources>

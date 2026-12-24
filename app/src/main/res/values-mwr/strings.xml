@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">साफ</string>
     <string name="search_save_filter">फिल्टर बचाओ</string>
     <string name="search_remove_filter">बचायोड़ो फिल्टर हटाओ</string>
-    <string name="search_operators_hint">संचालक: सूं:, है:अटैचमेंट, है:अणपढ़, पछै:YYYY-MM-DD, पैली:YYYY-MM-DD</string>
+    <string name="search_operators_hint">संचालक: सूं:, फोल्डर:, है:अटैचमेंट, है:फोटो, है:अनरीड, है:तारांकित, बाद:YYYY-MM-DD, पैली:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">संग्रह रा नियम</string>
     <string name="settings_archive_rules_summary">आबाळा संदेशां नै नंबर मास्क या कीवर्ड रै आधार माथै संग्रहीत करो</string>
     <string name="archive_rules_title">संग्रह रा नियम</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">पुराणी एमएमएस फोटूवां नै संकुचित करो</string>
     <string name="settings_auto_compress_summary">दिन मांय एक बार, 30 दिनां सूं पुराणी एमएमएस मांय फोटूवां नै छोटा जेपीईजी रै रूप मांय फेरूं एन्कोड करो</string>
     <string name="storage_chat_photos">फोटू: %1$d · %2$s (संकुचित करियो जा सकै है)</string>
+    <string name="archive_search_hint">संग्रह री खोज करो</string>
+    <string name="archive_search_empty">संग्रह रै मांय कीं भी कोनी मिल्यो</string>
+    <string name="trash_clear_all">खाली कचरो</string>
+    <string name="trash_clear_confirm_title">खाली कचरो?</string>
+    <string name="trash_clear_confirm_text">सगळी हटाई गई चैट नै स्थाई रूप सूं हटा दी जावेला। बांनै बहाल कोनी कर्यो जा सकै।</string>
+    <string name="trash_clear_confirm">रितेड़ो</string>
+    <string name="trash_cleared">कचरो साफ कर दियो गयो</string>
+    <string name="media_save_selected">गैलरी मांय बचाओ</string>
+    <string name="media_saved_count">सहेजी गई तस्वीरां: %1$d</string>
+    <string name="media_save_failed">फोटू बचा नीं सक्या</string>
+    <string name="notification_channel_backup">बैकअप याद दिलावण आळा</string>
+    <string name="notification_backup_title">बैकअप पुराणो है</string>
+    <string name="notification_backup_overdue_text">%1$d दिनां तांई कोई नयो बैकअप कोनी। फोल्डर अर बैकअप सेटिंग्स री जांच करो।</string>
+    <string name="notification_backup_failed_text">लारली बैकअप री कोशिश विफल रैयी। फोल्डर अर खाली जगां री जांच करो।</string>
+    <string name="repeat_weekdays">सप्ताह रा दिन</string>
 </resources>

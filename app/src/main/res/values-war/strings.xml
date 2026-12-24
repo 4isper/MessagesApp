@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Malinaw</string>
     <string name="search_save_filter">Tipigi an pagsala</string>
     <string name="search_remove_filter">Kuhaa an gintipigan nga pagsala .</string>
-    <string name="search_operators_hint">Operators: gikan:, may:attachment, is:waray mabasa, kahuman:YYYY-MM-DD, antes:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Mga operator: gikan sa:, folder:, may:attachment, may:litrato, wala pa mabasa, may:bitoon, pagkatapos:YYYY-MM-DD, antes:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Mga patakaran han archivo</string>
     <string name="settings_archive_rules_summary">Archive an mga nasulod nga mensahe pinaagi hin numero nga maskara o yawi nga pulong</string>
     <string name="archive_rules_title">Mga patakaran han archivo</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Ig-ipit an daan nga MMS nga mga litrato</string>
     <string name="settings_auto_compress_summary">Makausa ha usa ka adlaw, ig-encode utro an mga retrato ha MMS nga mas daan hin 30 ka adlaw sugad nga mas gudtiay nga mga JPEG .</string>
     <string name="storage_chat_photos">Photos: %1$d · %2$s (can be compressed)</string>
+    <string name="archive_search_hint">Pagbiling hin arkibo</string>
+    <string name="archive_search_empty">Waray nabilngan ha archive .</string>
+    <string name="trash_clear_all">Waray sulod nga basurahan</string>
+    <string name="trash_clear_confirm_title">Waray sulod nga basura?</string>
+    <string name="trash_clear_confirm_text">An ngatanan nga ginpara nga chat tatanggalon hin permanente. Diri hira maibabalik.</string>
+    <string name="trash_clear_confirm">Waray sulod</string>
+    <string name="trash_cleared">Ginlimpyohan an mga basura</string>
+    <string name="media_save_selected">Tipigi ha galeriya</string>
+    <string name="media_saved_count">Gintipigan nga mga litrato: %1$d</string>
+    <string name="media_save_failed">Waray makatipig hin mga retrato</string>
+    <string name="notification_channel_backup">Mga pahinumdom ha pag-backup</string>
+    <string name="notification_backup_title">Nadaan na an backup .</string>
+    <string name="notification_backup_overdue_text">Waray bag-o nga backup ha sulod hin %1$d ka adlaw. Susiha an folder ngan mga kahimtang han pag-backup.</string>
+    <string name="notification_backup_failed_text">Waray maglampos an urhi nga pagsari ha pag-backup. Susiha an folder ngan libre nga espasyo.</string>
+    <string name="repeat_weekdays">Mga adlaw han semana</string>
 </resources>

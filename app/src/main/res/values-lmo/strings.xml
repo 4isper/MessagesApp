@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Ciar</string>
     <string name="search_save_filter">Salva filter</string>
     <string name="search_remove_filter">Cavar via el filter salvà</string>
-    <string name="search_operators_hint">Uperatur: de:, g’ha:allegato, l’è:minga lètt, dopu:AAAA-MM-DD, prima:AAAA-MM-DD</string>
+    <string name="search_operators_hint">Operatur: da:, cartella:, g’ha:allegato, g’ha:foto, l’è:minga lètt, l’è:stelà, dopu:AAAA-MM-DD, prima:AAAA-MM-DD</string>
     <string name="settings_archive_rules_title">Regole de archivi</string>
     <string name="settings_archive_rules_summary">Archiviar i messagg che rivan cun maschera numerich o parolla chiave</string>
     <string name="archive_rules_title">Regole de archivi</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Cumprimi i vècc foto MMS</string>
     <string name="settings_auto_compress_summary">Una volta al dì, ricodifica i foto en MMS püsee vecc de 30 dì cuma JPEG püsee piscinin</string>
     <string name="storage_chat_photos">Foto: %1$d · %2$s (pœden vèss cumpress)</string>
+    <string name="archive_search_hint">Archivi de ricerca</string>
+    <string name="archive_search_empty">Negott truvà in del archivi</string>
+    <string name="trash_clear_all">Vuda el cestino</string>
+    <string name="trash_clear_confirm_title">Cestino vœui?</string>
+    <string name="trash_clear_confirm_text">Tüt i chat eliminà saran eliminà en mod permanent. Pœden minga vèss restaurà.</string>
+    <string name="trash_clear_confirm">Vœid</string>
+    <string name="trash_cleared">Cancellà el cestino</string>
+    <string name="media_save_selected">Salva in de la galeria</string>
+    <string name="media_saved_count">Foto salvà: %1$d</string>
+    <string name="media_save_failed">Pudeva minga salvà i foto</string>
+    <string name="notification_channel_backup">Ricordi de backup</string>
+    <string name="notification_backup_title">El backup l’è vecc</string>
+    <string name="notification_backup_overdue_text">Nissun nœuf backup per %1$d dì. Cuntrula i impostaziun de la cartella e del backup.</string>
+    <string name="notification_backup_failed_text">L’ültem tentatif de backup l’è fallì. Cuntrula la cartella e el spazi liber.</string>
+    <string name="repeat_weekdays">I dì de la semana</string>
 </resources>

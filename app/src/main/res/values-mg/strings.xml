@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Mazava</string>
     <string name="search_save_filter">Tehirizo ny sivana</string>
     <string name="search_remove_filter">Esory ny sivana voatahiry</string>
-    <string name="search_operators_hint">Mpampiasa: avy amin\'ny:, manana:famatotra, dia:tsy voavaky, aorian\'ny:YYYY-MM-DD, taloha:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Mpampiasa: avy amin\'ny:, lahatahiry:, manana:famatotra, manana:sary, dia:tsy novakiana, dia:kintana, aorian\'ny:YYYY-MM-DD, taloha:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Fitsipika arsiva</string>
     <string name="settings_archive_rules_summary">Alefaso ny hafatra miditra amin\'ny alàlan\'ny saron-tava na teny fototra</string>
     <string name="archive_rules_title">Fitsipika arsiva</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Compress sary MMS taloha</string>
     <string name="settings_auto_compress_summary">Indray mandeha isan\'andro, kaody indray ny sary ao amin\'ny MMS mihoatra ny 30 andro ho JPEG kely kokoa</string>
     <string name="storage_chat_photos">Sary: %1$d · %2$s (azo voatsindry)</string>
+    <string name="archive_search_hint">Fikarohana arsiva</string>
+    <string name="archive_search_empty">Tsy misy hita ao amin\'ny arisiva</string>
+    <string name="trash_clear_all">Fako foana</string>
+    <string name="trash_clear_confirm_title">Fako foana?</string>
+    <string name="trash_clear_confirm_text">Esorina mandrakizay ny chat voafafa rehetra. Tsy azo averina izy ireo.</string>
+    <string name="trash_clear_confirm">foana</string>
+    <string name="trash_cleared">Voafafa ny fako</string>
+    <string name="media_save_selected">Tehirizo ao amin\'ny galeria</string>
+    <string name="media_saved_count">Sary voatahiry: %1$d</string>
+    <string name="media_save_failed">Tsy afaka mitahiry sary</string>
+    <string name="notification_channel_backup">Fampahatsiahivana backup</string>
+    <string name="notification_backup_title">Lany daty ny backup</string>
+    <string name="notification_backup_overdue_text">Tsy misy backup vaovao mandritra ny %1$d andro. Hamarino ny fampirimana sy ny backup.</string>
+    <string name="notification_backup_failed_text">Tsy nahomby ny andrana backup farany. Jereo ny lahatahiry sy toerana malalaka.</string>
+    <string name="repeat_weekdays">andavanandro</string>
 </resources>

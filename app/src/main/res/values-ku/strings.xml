@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Zelal</string>
     <string name="search_save_filter">Parzûna tomar bike</string>
     <string name="search_remove_filter">Parzûna hilanîn rakin</string>
-    <string name="search_operators_hint">Operator: ji:, heye: pêvek, ye: nexwendî, piştî: YYYY-MM-DD, berî:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Operator: ji:, peldank:, heye: pêvek, heye: wêne, ye: nexwendî ye, ye: stêrk e, piştî: YYYY-MM-DD, berî:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">qaîdeyên arşîv</string>
     <string name="settings_archive_rules_summary">Peyamên hatinê bi maskeya hejmarê an bi peyva key arşîv bikin</string>
     <string name="archive_rules_title">qaîdeyên arşîv</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Wêneyên MMS-ê yên kevn bişkînin</string>
     <string name="settings_auto_compress_summary">Rojê carekê, wêneyên di MMS-ê de ji 30 rojan kevntir wekî JPEG-ên piçûk ji nû ve kod bikin</string>
     <string name="storage_chat_photos">Wêne: %1$d · %2$s (dikare were pêçandin)</string>
+    <string name="archive_search_hint">Li arşîvê bigerin</string>
+    <string name="archive_search_empty">Di arşîvê de tiştek nehat dîtin</string>
+    <string name="trash_clear_all">Çop vala bikin</string>
+    <string name="trash_clear_confirm_title">Çop vala bike?</string>
+    <string name="trash_clear_confirm_text">Hemî sohbetên jêbirin dê bi domdarî werin rakirin. Ew nikarin werin vegerandin.</string>
+    <string name="trash_clear_confirm">Vala</string>
+    <string name="trash_cleared">Çop hat paqijkirin</string>
+    <string name="media_save_selected">Li galeriyê hilînin</string>
+    <string name="media_saved_count">Wêneyên tomarkirî: %1$d</string>
+    <string name="media_save_failed">Nekarî wêneyan tomar bike</string>
+    <string name="notification_channel_backup">Bîranînên Backup</string>
+    <string name="notification_backup_title">Backup ji mêj ve ye</string>
+    <string name="notification_backup_overdue_text">Ji bo %1$d rojan paşgirek nû tune. Mîhengên peldank û hilanînê kontrol bikin.</string>
+    <string name="notification_backup_failed_text">Hewldana paşvekişandinê ya dawî têk çû. Peldanka û cîhê belaş kontrol bikin.</string>
+    <string name="repeat_weekdays">Weekdays</string>
 </resources>

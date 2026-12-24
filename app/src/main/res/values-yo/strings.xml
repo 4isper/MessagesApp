@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Ko o</string>
     <string name="search_save_filter">Fi àlẹmọ pamọ</string>
     <string name="search_remove_filter">Yọ àlẹmọ ti a fipamọ kuro</string>
-    <string name="search_operators_hint">Awọn oniṣẹ: lati:, ni: asomọ, jẹ: a ko ka, lẹhin: YYY-MM-DD, ṣaaju: YYYY-MM-DD</string>
+    <string name="search_operators_hint">Awọn oniṣẹ: lati:, folda:, ni: asomọ, ni: Fọto, jẹ: ti a ko ka, jẹ: ti ṣe irawọ, lẹhin: YYYY-MM-DD, ṣaaju: YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Archive ofin</string>
     <string name="settings_archive_rules_summary">Ṣe ifipamọ awọn ifiranṣẹ ti nwọle nipasẹ iboju nọmba tabi ọrọ-ọrọ</string>
     <string name="archive_rules_title">Archive ofin</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Kọ awọn fọto MMS atijọ</string>
     <string name="settings_auto_compress_summary">Lẹẹkan lojumọ, tun-fi koodu pamọ awọn fọto ni MMS ti o dagba ju 30 ọjọ bi awọn JPEG ti o kere ju</string>
     <string name="storage_chat_photos">Awọn fọto: %1$d · %2$s (le jẹ funmorawon)</string>
+    <string name="archive_search_hint">Wa ibi ipamọ</string>
+    <string name="archive_search_empty">Ko si ohun ti a ri ninu ile ifipamo</string>
+    <string name="trash_clear_all">Idọti sofo</string>
+    <string name="trash_clear_confirm_title">Idọti sofo?</string>
+    <string name="trash_clear_confirm_text">Gbogbo awọn iwiregbe ti o paarẹ yoo yọkuro patapata. Wọn ko le ṣe atunṣe.</string>
+    <string name="trash_clear_confirm">Sofo</string>
+    <string name="trash_cleared">Idọti kuro</string>
+    <string name="media_save_selected">Fipamọ si gallery</string>
+    <string name="media_saved_count">Awọn fọto ti a fipamọ: %1$d</string>
+    <string name="media_save_failed">Ko le fi awọn fọto pamọ</string>
+    <string name="notification_channel_backup">Awọn olurannileti afẹyinti</string>
+    <string name="notification_backup_title">Afẹyinti jẹ ti ọjọ</string>
+    <string name="notification_backup_overdue_text">Ko si afẹyinti titun fun %1$d ọjọ. Ṣayẹwo folda ati awọn eto afẹyinti.</string>
+    <string name="notification_backup_failed_text">Igbiyanju afẹyinti kẹhin kuna. Ṣayẹwo folda ati aaye ọfẹ.</string>
+    <string name="repeat_weekdays">Awọn ọjọ ọsẹ</string>
 </resources>

@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">ንፁር</string>
     <string name="search_save_filter">ፍልተር ምዕቃብ</string>
     <string name="search_remove_filter">ዝተዓቀበ ፍልተር ኣወግድ</string>
-    <string name="search_operators_hint">ኦፕሬተራት: ካብ:፣ ኣለዎ:ተተሓሒዙ፣ ዘይተነበበ እዩ፣ ድሕሪ:YYYY-MM-DD፣ ቅድሚ:YYYY-MM-DD</string>
+    <string name="search_operators_hint">ኦፕሬተራት: ካብ:, ፎልደር:, ኣለዎ:ተተሓሒዙ, ኣለዎ:ስእሊ, እዩ:ዘይነበበ, እዩ:ኮኾብ, ድሕሪ:YYYY-MM-DD, ቅድሚ:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">ሕግታት ማህደር</string>
     <string name="settings_archive_rules_summary">ዝኣትዉ መልእኽትታት ብቁጽሪ ማስክ ወይ ቁልፊ ቃል ምዕቃብ</string>
     <string name="archive_rules_title">ሕግታት ማህደር</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">ናይ ቀደም ናይ ኤምኤምኤስ ስእልታት ምጽቃጥ</string>
     <string name="settings_auto_compress_summary">ኣብ መዓልቲ ሓደ ግዜ ኣብ MMS ልዕሊ 30 መዓልታት ዝጸንሑ ስእልታት ከም ንኣሽቱ JPEGs ዳግማይ ኢንኮድ ግበር</string>
     <string name="storage_chat_photos">ስእልታት፡ %1$d · %2$s (ክጽቀጥ ይኽእል እዩ)</string>
+    <string name="archive_search_hint">ማህደር ምድላይ</string>
+    <string name="archive_search_empty">ኣብቲ ማህደር ዝተረኽበ ነገር የለን</string>
+    <string name="trash_clear_all">ባዶ ጓሓፍ</string>
+    <string name="trash_clear_confirm_title">ባዶ ጓሓፍ?</string>
+    <string name="trash_clear_confirm_text">ኩሎም ዝተደምሰሱ ቻት ንሓዋሩ ክእለዩ እዮም። ክምለሱ ኣይክእሉን እዮም።</string>
+    <string name="trash_clear_confirm">ባዶ</string>
+    <string name="trash_cleared">ጓሓፍ ተጸሪጉ</string>
+    <string name="media_save_selected">ኣብ ጋለሪ ኣቐምጦ</string>
+    <string name="media_saved_count">ዝተቐመጡ ስእልታት፡ %1$d</string>
+    <string name="media_save_failed">ስእልታት ክዕቅብ ኣይከኣለን</string>
+    <string name="notification_channel_backup">ናይ ምትሕብባር መዘኻኸሪታት</string>
+    <string name="notification_backup_title">ባክኣፕ ግዜኡ ዝሓለፎ እዩ።</string>
+    <string name="notification_backup_overdue_text">ን%1$d መዓልታት ሓድሽ ምትሕብባር የለን። ነቲ ፎልደርን ናይ መጠባበቒ ቅጥዕታትን መርምሩ።</string>
+    <string name="notification_backup_failed_text">እቲ ናይ መወዳእታ ናይ ምትሕብባር ፈተነ ኣይተዓወተን። ነቲ ማህደርን ነጻ ቦታን መርምሮ።</string>
+    <string name="repeat_weekdays">ናይ ሰሙን መዓልታት</string>
 </resources>

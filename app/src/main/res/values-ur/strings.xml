@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">صاف</string>
     <string name="search_save_filter">فلٹر محفوظ کریں۔</string>
     <string name="search_remove_filter">محفوظ شدہ فلٹر کو ہٹا دیں۔</string>
-    <string name="search_operators_hint">آپریٹرز: منجانب:، ہے: منسلکہ، ہے: بغیر پڑھا ہوا، بعد میں:YYYY-MM-DD، پہلے:YYYY-MM-DD</string>
+    <string name="search_operators_hint">آپریٹرز: منجانب:، فولڈر:، ہے: منسلکہ، ہے: تصویر، ہے: بغیر پڑھی ہوئی، ہے: ستارہ کا نشان، بعد: YYYY-MM-DD، پہلے:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">آرکائیو کے قواعد</string>
     <string name="settings_archive_rules_summary">نمبر ماسک یا مطلوبہ الفاظ کے ذریعہ آنے والے پیغامات کو آرکائیو کریں۔</string>
     <string name="archive_rules_title">آرکائیو کے قواعد</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">پرانی MMS تصاویر کو کمپریس کریں۔</string>
     <string name="settings_auto_compress_summary">دن میں ایک بار، MMS میں 30 دن سے زیادہ پرانی تصاویر کو چھوٹے JPEGs کے طور پر دوبارہ انکوڈ کریں۔</string>
     <string name="storage_chat_photos">تصاویر: %1$d · %2$s (کمپریس کیا جا سکتا ہے)</string>
+    <string name="archive_search_hint">آرکائیو تلاش کریں۔</string>
+    <string name="archive_search_empty">آرکائیو میں کچھ نہیں ملا</string>
+    <string name="trash_clear_all">کوڑے دان کو خالی کریں۔</string>
+    <string name="trash_clear_confirm_title">کوڑے دان کو خالی کریں؟</string>
+    <string name="trash_clear_confirm_text">تمام حذف شدہ چیٹس کو مستقل طور پر ہٹا دیا جائے گا۔ انہیں بحال نہیں کیا جا سکتا۔</string>
+    <string name="trash_clear_confirm">خالی</string>
+    <string name="trash_cleared">ردی کی ٹوکری صاف کر دی گئی۔</string>
+    <string name="media_save_selected">گیلری میں محفوظ کریں۔</string>
+    <string name="media_saved_count">محفوظ کردہ تصاویر: %1$d</string>
+    <string name="media_save_failed">تصاویر محفوظ نہیں ہو سکیں</string>
+    <string name="notification_channel_backup">بیک اپ یاد دہانیاں</string>
+    <string name="notification_backup_title">بیک اپ پرانا ہے۔</string>
+    <string name="notification_backup_overdue_text">%1$d دنوں کے لیے کوئی نیا بیک اپ نہیں ہے۔ فولڈر اور بیک اپ کی ترتیبات کو چیک کریں۔</string>
+    <string name="notification_backup_failed_text">بیک اپ کی آخری کوشش ناکام ہوگئی۔ فولڈر اور خالی جگہ چیک کریں۔</string>
+    <string name="repeat_weekdays">ہفتے کے دن</string>
 </resources>

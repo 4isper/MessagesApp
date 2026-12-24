@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">ڕوون</string>
     <string name="search_save_filter">فلتەری پاشەکەوت بکە</string>
     <string name="search_remove_filter">فلتەری پاشەکەوتکراو لابەرە</string>
-    <string name="search_operators_hint">ئۆپەراتۆرەکان: لە:، هەیە:هاوپێچ، is:نەخوێنراوەتەوە، دوای:YYYY-MM-DD، پێش:YYYY-MM-DD</string>
+    <string name="search_operators_hint">ئۆپەراتۆرەکان: لە:، فۆڵدەر:، هەیە:هاوپێچ، هەیە:وێنە، is:نەخوێنراوەتەوە، is:starred، دوای:YYYY-MM-DD، پێش:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">یاساکانی ئەرشیف</string>
     <string name="settings_archive_rules_summary">نامە هاتووەکان بە ماسکی ژمارە یان وشەی سەرەکی ئەرشیف بکە</string>
     <string name="archive_rules_title">یاساکانی ئەرشیف</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">وێنە کۆنەکانی MMS پاڵپێوەنان بکە</string>
     <string name="settings_auto_compress_summary">ڕۆژانە جارێک وێنەکان لە MMS کۆنتر لە ٣٠ ڕۆژ وەک JPEG بچووکتر کۆد بکەرەوە</string>
     <string name="storage_chat_photos">وێنەکان: %1$d · %2$s (دەتوانرێت پاڵپێوەنانی بۆ بکرێت)</string>
+    <string name="archive_search_hint">گەڕان بەدوای ئەرشیفدا</string>
+    <string name="archive_search_empty">هیچ شتێک لە ئەرشیفەکەدا نەدۆزراوەتەوە</string>
+    <string name="trash_clear_all">زبڵی بەتاڵ</string>
+    <string name="trash_clear_confirm_title">زبڵی بەتاڵ؟</string>
+    <string name="trash_clear_confirm_text">هەموو چاتەکانی سڕاوەتەوە بۆ هەمیشە لا دەبرێن. ناتوانرێت بگەڕێنرێنەوە.</string>
+    <string name="trash_clear_confirm">بەتاڵ</string>
+    <string name="trash_cleared">زبڵ و خاشاک پاککرایەوە</string>
+    <string name="media_save_selected">سەیڤ بکە بۆ گەلەری</string>
+    <string name="media_saved_count">وێنە هەڵگیراوەکان: %1$d</string>
+    <string name="media_save_failed">نەتوانرا وێنەکان سەیڤ بکات</string>
+    <string name="notification_channel_backup">بیرخستنەوەی پاشەکەوتکردن</string>
+    <string name="notification_backup_title">پاشەکەوتکردن بەسەرچووە</string>
+    <string name="notification_backup_overdue_text">هیچ پاشەکەوتێکی نوێ نییە بۆ ڕۆژانی %1$d. ڕێکخستنەکانی فۆڵدەر و پاشەکەوتەکە بپشکنە.</string>
+    <string name="notification_backup_failed_text">دوا هەوڵی پاشەکەوتکردن شکستی هێنا. فۆڵدەرەکە و شوێنی ئازاد بپشکنە.</string>
+    <string name="repeat_weekdays">ڕۆژانی هەفتە</string>
 </resources>

@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Terang</string>
     <string name="search_save_filter">Simpen saringan</string>
     <string name="search_remove_filter">Icalang saringan sané sampun kasimpen</string>
-    <string name="search_operators_hint">Operator: saking:, madue:lampiran, inggih punika:nenten kawacen, sesampun:TAA-MM-DD, sadurung:TAA-MM-DD</string>
+    <string name="search_operators_hint">Operator: saking:, folder:, madué:lampiran, madué:foto, durung:kawacén, durung:kabintangin, sesampun:TAA-MM-DD, sadurung:TAA-MM-DD</string>
     <string name="settings_archive_rules_title">Uger-uger arsip</string>
     <string name="settings_archive_rules_summary">Arsip pabesen sané ngranjing nganggén topeng angka utawi kruna kunci</string>
     <string name="archive_rules_title">Uger-uger arsip</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Kompres foto MMS sané sampun sue</string>
     <string name="settings_auto_compress_summary">Sedina apisan, kode malih foto ring MMS sané sampun sue saking 30 rahina pinaka JPEG sané alitan</string>
     <string name="storage_chat_photos">Foto: %1$d · %2$s (dados kakompresi)</string>
+    <string name="archive_search_hint">Sliksik arsip</string>
+    <string name="archive_search_empty">Nénten wénten sané kapanggih ring arsip</string>
+    <string name="trash_clear_all">Kosongin sampah</string>
+    <string name="trash_clear_confirm_title">Sampah suwung?</string>
+    <string name="trash_clear_confirm_text">Makasami obrolan sané sampun kaicalang pacang kaicalang selami-laminipun. Ipun nenten prasida kawaliang.</string>
+    <string name="trash_clear_confirm">Kosong</string>
+    <string name="trash_cleared">Sampah sampun kabersihin</string>
+    <string name="media_save_selected">Simpen ring galeri</string>
+    <string name="media_saved_count">Foto sané kasimpen: %1$d</string>
+    <string name="media_save_failed">Nénten prasida nyimpen foto</string>
+    <string name="notification_channel_backup">Panginget cadangan</string>
+    <string name="notification_backup_title">Cadangan sampun katinggalan jaman</string>
+    <string name="notification_backup_overdue_text">Nénten wénten cadangan anyar selami %1$d rahina. Priksa setélan folder lan cadangan.</string>
+    <string name="notification_backup_failed_text">Upaya cadangan sané kaping untat nénten prasida. Priksa folder lan genah sané kosong.</string>
+    <string name="repeat_weekdays">Rahina minggu</string>
 </resources>

@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Zvakajeka</string>
     <string name="search_save_filter">Sevha sefa</string>
     <string name="search_remove_filter">Bvisa sefa yakachengetwa</string>
-    <string name="search_operators_hint">Mashandisi: kubva ku:, ane:chinamatidzwa, is:haana kuverenga, mushure:YYYY-MM-DD, asati:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Mashandisi: kubva ku:, forodha:, ane:chinamatidzwa, chine:mufananidzo, hauverengeki, uri:une nyeredzi, mushure:YYYY-MM-DD, usati:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Archive mitemo</string>
     <string name="settings_archive_rules_summary">Chengetedza mameseji anouya nenhamba mask kana keyword</string>
     <string name="archive_rules_title">Archive mitemo</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Dzvanya mapikicha ekare eMMS</string>
     <string name="settings_auto_compress_summary">Kamwe chete pazuva, re-encode mafoto muMMS anopfuura mazuva makumi matatu semaJPEG madiki</string>
     <string name="storage_chat_photos">Mifananidzo: %1$d · %2$s (inogona kudzvanywa)</string>
+    <string name="archive_search_hint">Tsvaga mudura</string>
+    <string name="archive_search_empty">Hapana chakawanikwa mudura</string>
+    <string name="trash_clear_all">Bvisa marara</string>
+    <string name="trash_clear_confirm_title">Bvisa marara?</string>
+    <string name="trash_clear_confirm_text">Chats dzese dzakadzimwa dzichabviswa zvachose. Havagoni kudzorerwa.</string>
+    <string name="trash_clear_confirm">Empty</string>
+    <string name="trash_cleared">Marara abviswa</string>
+    <string name="media_save_selected">Sevha kune gallery</string>
+    <string name="media_saved_count">Mifananidzo yakachengetwa: %1$d</string>
+    <string name="media_save_failed">Hatina kukwanisa kuchengetedza mifananidzo</string>
+    <string name="notification_channel_backup">Backup zviyeuchidzo</string>
+    <string name="notification_backup_title">Backup ndeyekare</string>
+    <string name="notification_backup_overdue_text">Hapana chitsva chekuchengetedza kwemazuva %1$d. Tarisa folda uye zvigadziriso zvekuchengetedza.</string>
+    <string name="notification_backup_failed_text">Kuedza kwekupedzisira kwekuchengetedza kwakakundikana. Tarisa folda uye nzvimbo yemahara.</string>
+    <string name="repeat_weekdays">Mazuva evhiki</string>
 </resources>

@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">روښانه</string>
     <string name="search_save_filter">فلټر خوندي کړئ</string>
     <string name="search_remove_filter">خوندي شوي فلټر لرې کړئ</string>
-    <string name="search_operators_hint">چلونکي: له: څخه:، لري: ضمیمه، ده: نه لوستل شوي، وروسته: YYYY-MM-DD، مخکې: YYYY-MM-DD</string>
+    <string name="search_operators_hint">چلونکي: له:، فولډر:، لري: ضمیمه، لري: انځور، دی: نه لوستل شوی، دی: ستوری شوی، وروسته: YYYY-MM-DD، مخکې: YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">د آرشیف قواعد</string>
     <string name="settings_archive_rules_summary">د شمیر ماسک یا کلیدي کلمې په واسطه راتلونکي پیغامونه آرشیف کړئ</string>
     <string name="archive_rules_title">د آرشیف قواعد</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">زاړه MMS عکسونه کمپریس کړئ</string>
     <string name="settings_auto_compress_summary">په ورځ کې یو ځل، په MMS کې د 30 ورځو څخه زاړه عکسونه د کوچني JPEGs په توګه بیا کوډ کړئ</string>
     <string name="storage_chat_photos">عکسونه: %1$d · %2$s (کمپریس کیدی شي)</string>
+    <string name="archive_search_hint">آرشیف لټون</string>
+    <string name="archive_search_empty">په آرشیف کې هیڅ شی ونه موندل شو</string>
+    <string name="trash_clear_all">کثافات خالي کړئ</string>
+    <string name="trash_clear_confirm_title">خالي کثافات؟</string>
+    <string name="trash_clear_confirm_text">ټولې حذف شوي چیټونه به د تل لپاره لرې شي. دوی نشي بحال کیدی.</string>
+    <string name="trash_clear_confirm">خالي</string>
+    <string name="trash_cleared">کثافات پاک کړل</string>
+    <string name="media_save_selected">په ګالري کې خوندي کړئ</string>
+    <string name="media_saved_count">خوندي شوي عکسونه: %1$d</string>
+    <string name="media_save_failed">عکسونه نشي خوندي کولی</string>
+    <string name="notification_channel_backup">بیک اپ یادداشتونه</string>
+    <string name="notification_backup_title">بیک اپ د نیټې څخه دی</string>
+    <string name="notification_backup_overdue_text">د %1$d ورځو لپاره هیڅ نوی بیک اپ نشته. فولډر او بیک اپ تنظیمات چیک کړئ.</string>
+    <string name="notification_backup_failed_text">د بیک اپ وروستۍ هڅه ناکامه شوه. فولډر او خالي ځای چیک کړئ.</string>
+    <string name="repeat_weekdays">د اونۍ ورځې</string>
 </resources>

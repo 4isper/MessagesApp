@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Lɛ̱ylɛ̱y</string>
     <string name="search_save_filter">Gɔ̱ri pi̱li̱tɛr</string>
     <string name="search_remove_filter">Woc pi̱li̱tɛr min ca tɔ̱w</string>
-    <string name="search_operators_hint">Öperɛtɔri̱: ɛ jiɛn kä:, tëkɛ:attachment, ɛ:ka̱nɛ kuɛn, kɛ kɔr:YYYY-MM-DD, ɛ ŋot:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Operɛtɔri̱: kä:, pöldɛr:, tekɛ:attachmɛn, tekɛ:pötö, ɛ:mi̱ /ka̱n kuɛn, ɛ:kuɛli̱, kɛ kɔr:YYYY-MM-DD, ɛ ŋot:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Ruac Arkaaib</string>
     <string name="settings_archive_rules_summary">Arkaaib ruaacni̱ tin bëë kɛ nämbär ma̱thki̱ kiɛ keyword</string>
     <string name="archive_rules_title">Ruac Arkaaib</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Kɔmprɛth thurɛni̱ MMS tëë wal</string>
     <string name="settings_auto_compress_summary">Kɛ cäŋ kɛl, nyɔk thurɛni̱ kä MMS tin ci̱ dɔŋ kɛ ni̱n ti̱ 30 ɛ la JPEGni̱ tin tɔatni̱</string>
     <string name="storage_chat_photos">Thurɛni̱: %1$d · %2$s (dëë kɛ ti̱ caa mat kɛɛl)</string>
+    <string name="archive_search_hint">Gör arkaaib</string>
+    <string name="archive_search_empty">/Thiɛlɛ mi̱ ca jiek rɛy arkaaibä</string>
+    <string name="trash_clear_all">Trash mi̱ baŋ</string>
+    <string name="trash_clear_confirm_title">Trash mi̱ baŋ?</string>
+    <string name="trash_clear_confirm_text">Kä chatni̱ diaal tin ca woc ba kɛ woc ni ciaŋ. Kä /ca kɛ dee luɔ̱c jɔk.</string>
+    <string name="trash_clear_confirm">Tëë ba̱ŋ</string>
+    <string name="trash_cleared">Ca tin jiäk woc</string>
+    <string name="media_save_selected">Käpdɛ kä galleri̱</string>
+    <string name="media_saved_count">Thurɛni̱ tin ca tɔ̱w: %1$d</string>
+    <string name="media_save_failed">/Ka̱n thurɛni̱ luäŋ kɛ tɔ̱w</string>
+    <string name="notification_channel_backup">Backup ri̱mindɛri̱</string>
+    <string name="notification_backup_title">Backup cɛ thuɔ̱k</string>
+    <string name="notification_backup_overdue_text">/Thiɛlɛ backup mi̱ pay ben kɛ ni̱n %1$d. Check folder kɛnɛ backup tin ca la̱th thi̱n.</string>
+    <string name="notification_backup_failed_text">Kä ɣɔ̱n backup min jɔak cuɛ pa̱k. Check folder kɛnɛ gua̱a̱th in lɔr.</string>
+    <string name="repeat_weekdays">Ni̱n juɔkni</string>
 </resources>

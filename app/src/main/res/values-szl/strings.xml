@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Klarowny</string>
     <string name="search_save_filter">Filtr zapisuj</string>
     <string name="search_remove_filter">Usuń zapisany filtr</string>
-    <string name="search_operators_hint">Ôperatory: ôd:, mo:prziłōnczynie, je:niyprzeczytany, po:GGG-MM-DD, przed:GGG-MM-DD</string>
+    <string name="search_operators_hint">Ôperatory: z:, katalogu:, mo:prziłōnczynie, mo:fotografijo, je:niyprzeczytany, je:zaznaczōny, po:GGG-MM-DD, przed:GGG-MM-DD</string>
     <string name="settings_archive_rules_title">Prawidła archiwumu</string>
     <string name="settings_archive_rules_summary">Archiwizuj przichodzōnce kōmunikaty bez maska ​​numerowo abo słowo kluczowe</string>
     <string name="archive_rules_title">Prawidła archiwumu</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Skompresuj stare fotografije MMS</string>
     <string name="settings_auto_compress_summary">Raz dziynnie zakoduj fotografije w MMS starszych ôd 30 dni jako myńsze JPEG</string>
     <string name="storage_chat_photos">Fotografije: %1$d · %2$s (może być skompresowane)</string>
+    <string name="archive_search_hint">Wyszukowanie archiwum</string>
+    <string name="archive_search_empty">Nic niy znojdziōno w archiwum</string>
+    <string name="trash_clear_all">Prōżne śmiyci</string>
+    <string name="trash_clear_confirm_title">Prōżny śmieci?</string>
+    <string name="trash_clear_confirm_text">wszyske usuniynte czaty bydōm usuniynte na stałe. Niy mogōm być ôdtworzōne.</string>
+    <string name="trash_clear_confirm">Prōzny</string>
+    <string name="trash_cleared">Śmieci wyczyszczōne</string>
+    <string name="media_save_selected">Zapisz w galeryji</string>
+    <string name="media_saved_count">Zapisane fotografije: %1$d</string>
+    <string name="media_save_failed">Niy mōg zapisać fotografije</string>
+    <string name="notification_channel_backup">Rezerwowe przipomniynia</string>
+    <string name="notification_backup_title">Kopijo zapasowo je przestarzało</string>
+    <string name="notification_backup_overdue_text">Brak nowyj kopije zapasowyj bez %1$d dni. Sprawdź ustawiynia folderu i kopije zapasowyj.</string>
+    <string name="notification_backup_failed_text">Ôstatnio prōba tworzynio kopije zapasowyj niy zadziałała. Sprawdź folder i wolne miyjsce.</string>
+    <string name="repeat_weekdays">Dni robocze</string>
 </resources>

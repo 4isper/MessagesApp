@@ -11,6 +11,7 @@ import com.m4isper.messagesapp.domain.repository.ForwardRulesStore
 import com.m4isper.messagesapp.domain.repository.SavedSearchStore
 import com.m4isper.messagesapp.domain.repository.SettingsStore
 import com.m4isper.messagesapp.domain.repository.SpamStore
+import com.m4isper.messagesapp.domain.repository.StarredStore
 import com.m4isper.messagesapp.domain.repository.TemplatesStore
 import com.m4isper.messagesapp.domain.usecase.ApplyBackupPreferencesUseCase
 import com.m4isper.messagesapp.domain.usecase.BuildBackupJsonUseCase
@@ -29,8 +30,10 @@ import dev.zacsweers.metro.Provides
 // интерфейс провайдеров.
 interface SearchBackupUseCaseProviders {
     @Provides
-    fun provideSearchMessagesUseCase(repository: ConversationRepository): SearchMessagesUseCase =
-        SearchMessagesUseCase(repository)
+    fun provideSearchMessagesUseCase(
+        repository: ConversationRepository,
+        starredStore: StarredStore,
+    ): SearchMessagesUseCase = SearchMessagesUseCase(repository, starredStore)
 
     @Provides
     fun provideCollectBackupPreferencesUseCase(

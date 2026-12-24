@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">साफ</string>
     <string name="search_save_filter">फिल्टर बचाओ</string>
     <string name="search_remove_filter">सेव कीता गेदा फ़िल्टर हटाओ</string>
-    <string name="search_operators_hint">ऑपरेटर: थमां:, ऐ:अटैचमेंट, ऐ:अनपढ़, बाद:वाईवाईवाई-एमएम-डीडी, पैह्ले:वाईवाईवाई-एमएम-डीडी</string>
+    <string name="search_operators_hint">ऑपरेटर: थमां:, फोल्डर:, ऐ: अटैचमेंट, ऐ:फोटो, ऐ:अनपढ़, ऐ:स्टार, बाद: वाईवाईवाई-एमएम-डीडी, पैह्ले:वाईवाईवाई-एमएम-डीडी</string>
     <string name="settings_archive_rules_title">संग्रह नियम</string>
     <string name="settings_archive_rules_summary">आने आह् ले संदेशें गी नंबर मास्क जां कीवर्ड कन्नै संग्रहीत करो</string>
     <string name="archive_rules_title">संग्रह नियम</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">पुरानी एमएमएस फोटो संकुचित करो</string>
     <string name="settings_auto_compress_summary">दिन च इक बारी 30 दिनें शा मते पुराने एमएमएस च फोटो गी छोटे जेपीईजी दे रूप च दुबारा एन्कोड करो</string>
     <string name="storage_chat_photos">फोटो: %1$d · %2$s (संकुचित कीता जाई सकदा ऐ)</string>
+    <string name="archive_search_hint">आर्काइव दी खोज करो</string>
+    <string name="archive_search_empty">आर्काइव च कुसै बी चीजै दा नेईं लब्भा</string>
+    <string name="trash_clear_all">खाली कचरा</string>
+    <string name="trash_clear_confirm_title">खाली कचरा ?</string>
+    <string name="trash_clear_confirm_text">सारे डिलीट कीते गेदे चैट गी स्थाई तौर उप्पर हटाई दित्ता जाग। उनेंगी बहाल नेईं कीता जाई सकदा।</string>
+    <string name="trash_clear_confirm">खा\'ल्ली</string>
+    <string name="trash_cleared">कचरा साफ हो गया</string>
+    <string name="media_save_selected">गैलरी च सेव करो</string>
+    <string name="media_saved_count">सेव की गई तस्वीरें: %1$d</string>
+    <string name="media_save_failed">फोटो सेव नेईं करी सकेआ</string>
+    <string name="notification_channel_backup">बैकअप याद दिलांदे न</string>
+    <string name="notification_backup_title">बैकअप पुराना होई गेदा ऐ</string>
+    <string name="notification_backup_overdue_text">%1$d दिनें लेई कोई नमां बैकअप नेईं. फोल्डर ते बैकअप सेटिंग्स दी जांच करो।</string>
+    <string name="notification_backup_failed_text">पिछले बैकअप दी कोशश असफल होई गेई। फोल्डर ते खाली जगह दी जांच करो।</string>
+    <string name="repeat_weekdays">हफ्ते दे दिन</string>
 </resources>

@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Klia</string>
     <string name="search_save_filter">Sevim filta</string>
     <string name="search_remove_filter">Rausim sevim filta</string>
-    <string name="search_operators_hint">Ol opereta: long:, i gat:pasin, em:i no ritim, bihain long:YYYY-MM-DD, pastaim long:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Ol opereta: long:, folda:, i gat:attachment, i gat:poto, i:unread, i:sta, bihain:YYYY-MM-DD, bipo:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Ol rul bilong arkiv</string>
     <string name="settings_archive_rules_summary">Putim ol toksave i kam insait long namba mask o ki wod</string>
     <string name="archive_rules_title">Ol rul bilong arkiv</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Kompresim olpela MMS poto</string>
     <string name="settings_auto_compress_summary">Wanpela taim long wanpela de, putim gen ol poto insait long MMS we i winim 30 de olsem ol liklik JPEG</string>
     <string name="storage_chat_photos">Ol poto: %1$d · %2$s (ol i ken daunim)</string>
+    <string name="archive_search_hint">Painim arkiv</string>
+    <string name="archive_search_empty">Nogat wanpela samting i stap long arkiv</string>
+    <string name="trash_clear_all">Emti pipia</string>
+    <string name="trash_clear_confirm_title">Emti pipia?</string>
+    <string name="trash_clear_confirm_text">Olgeta toktok we yu bin rausim bai ol i rausim olgeta. Ol i no inap long stretim bek.</string>
+    <string name="trash_clear_confirm">Emti</string>
+    <string name="trash_cleared">Ol i rausim ol pipia</string>
+    <string name="media_save_selected">Sevim long galari</string>
+    <string name="media_saved_count">Ol poto we ol i bin sevim: %1$d</string>
+    <string name="media_save_failed">No inap long sevim ol poto</string>
+    <string name="notification_channel_backup">Ol bek-ap rimainda</string>
+    <string name="notification_backup_title">Bekap i no gat deit</string>
+    <string name="notification_backup_overdue_text">Nogat nupela bekap long %1$d de. Sekim folda na ol seting bilong bekap.</string>
+    <string name="notification_backup_failed_text">Laspela traim bilong bek-ap i no bin kamap. Sekim folda na spes i stap fri.</string>
+    <string name="repeat_weekdays">Ol wikde</string>
 </resources>

@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Ffat</string>
     <string name="search_save_filter">Filter mi amanaua</string>
     <string name="search_remove_filter">Kopwe angei ewe filter mi fen amanaua .</string>
-    <string name="search_operators_hint">Ekkewe chon angang: seni:, a wor:apacha, ese:anneani, mwirin:IERI-MM-DD, me mwen:IERI-MM-DD</string>
+    <string name="search_operators_hint">Ekkewe chon angang: seni:, folder:, a wor:pachenong, a wor:sasing, ese:anneani, a:makketiw, mwirin:YYYY-MM-DD, me mwen:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Ekkewe annukun archive</string>
     <string name="settings_archive_rules_summary">Kopwe isoni ekkewe porous mi tonong ren nampa mask ika kapas mi auchea .</string>
     <string name="archive_rules_title">Ekkewe annukun archive</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Kopwe apasa ekkewe sasingin MMS mi nom .</string>
     <string name="settings_auto_compress_summary">Fan eu non ew ran, kopwe niwinsefaniti ekkewe sasing non MMS mi nap seni 30 ran pwe repwe kukkun JPEG .</string>
     <string name="storage_chat_photos">Ekkewe sasing: %1$d · %2$s (a tongeni fis)</string>
+    <string name="archive_search_hint">Kutta pisekin uruwo</string>
+    <string name="archive_search_empty">Ese wor och mettoch a nom lon ewe puken uruwo .</string>
+    <string name="trash_clear_all">Ewe trash mi esor pisekin</string>
+    <string name="trash_clear_confirm_title">Ewe trash mi esor?</string>
+    <string name="trash_clear_confirm_text">Meinisin ekkewe chat mi katowu repwe katowu feilfeilo chok. Rese tongeni niwinsefanito.</string>
+    <string name="trash_clear_confirm">Péén</string>
+    <string name="trash_cleared">Ewe trash a fen amoielo</string>
+    <string name="media_save_selected">Kopwe isoni ngeni ewe galeri</string>
+    <string name="media_saved_count">Ekkewe sasing mi nomw: %1$d</string>
+    <string name="media_save_failed">Ese tongeni isoni ekkewe sasing</string>
+    <string name="notification_channel_backup">Ekkewe achechem</string>
+    <string name="notification_backup_title">Backup a fen tori ewe fansoun .</string>
+    <string name="notification_backup_overdue_text">Ese wor minefoon pisek ren %1$d ran. Cheki ewe foun pwei me ekkewe minen alillis.</string>
+    <string name="notification_backup_failed_text">Ewe amuchunon sossotun backup ese fis. Cheki ewe foun pwei me ewe neni mi ngaw.</string>
+    <string name="repeat_weekdays">Ranin wiik</string>
 </resources>

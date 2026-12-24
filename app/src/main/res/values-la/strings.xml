@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Patet</string>
     <string name="search_save_filter">Servare filter</string>
     <string name="search_remove_filter">Remove filter salvus erit</string>
-    <string name="search_operators_hint">Operators: ab:, has: adscriptione, is: illectum, post: YYYY-MM-DD, ante:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Operators: ab:, folder :, has: adscriptione, has: photo, is: illecta, is: stellata, post: YYYY-MM-DD ante:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Archive praecepta</string>
     <string name="settings_archive_rules_summary">Archive advenientis nuntiis ex numero persona vel keyword</string>
     <string name="archive_rules_title">Archive praecepta</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Comprimere vetus MMS photos</string>
     <string name="settings_auto_compress_summary">Semel in die, imagines re-encode in MMS maioribus quam 30 diebus sicut minor JPEGs</string>
     <string name="storage_chat_photos">Imagines: %1$d · %2$s (comprimere possunt)</string>
+    <string name="archive_search_hint">Quaerere archivum</string>
+    <string name="archive_search_empty">Nihil inveni in archivo</string>
+    <string name="trash_clear_all">inanis quisquilias</string>
+    <string name="trash_clear_confirm_title">Inanis nugas?</string>
+    <string name="trash_clear_confirm_text">Omnia colloquia deleta perpetuo amovebuntur. Restitui nequeunt.</string>
+    <string name="trash_clear_confirm">inanis</string>
+    <string name="trash_cleared">Quisquiliae purgata</string>
+    <string name="media_save_selected">Salvum facere gallery</string>
+    <string name="media_saved_count">Servatae imagines: %1$d</string>
+    <string name="media_save_failed">Non nisi photos</string>
+    <string name="notification_channel_backup">Tergum iteratis</string>
+    <string name="notification_backup_title">Tergum est extra diem</string>
+    <string name="notification_backup_overdue_text">Nihil novi tergum pro %1$d diebus. Reprehendo folder ac tergum occasus.</string>
+    <string name="notification_backup_failed_text">Defecit conatus tergum ultimus. Reprehendo folder ac liberum spatium.</string>
+    <string name="repeat_weekdays">Feriae</string>
 </resources>

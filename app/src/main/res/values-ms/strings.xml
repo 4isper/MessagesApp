@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Jelas</string>
     <string name="search_save_filter">Simpan penapis</string>
     <string name="search_remove_filter">Alih keluar penapis yang disimpan</string>
-    <string name="search_operators_hint">Operator: dari:, mempunyai:lampiran, adalah:belum dibaca, selepas:TTTT-MM-DD, sebelum:TTTT-MM-DD</string>
+    <string name="search_operators_hint">Operator: dari:, folder:, mempunyai:lampiran, mempunyai:foto, sedang:belum dibaca, adalah:dibintangkan, selepas:TTTT-MM-DD, sebelum:TTTT-MM-DD</string>
     <string name="settings_archive_rules_title">Peraturan arkib</string>
     <string name="settings_archive_rules_summary">Arkibkan mesej masuk mengikut topeng nombor atau kata kunci</string>
     <string name="archive_rules_title">Peraturan arkib</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Mampatkan foto MMS lama</string>
     <string name="settings_auto_compress_summary">Sekali sehari, kod semula foto dalam MMS yang lebih lama daripada 30 hari sebagai JPEG yang lebih kecil</string>
     <string name="storage_chat_photos">Foto: %1$d · %2$s (boleh dimampatkan)</string>
+    <string name="archive_search_hint">Cari arkib</string>
+    <string name="archive_search_empty">Tiada apa-apa ditemui dalam arkib</string>
+    <string name="trash_clear_all">Sampah kosong</string>
+    <string name="trash_clear_confirm_title">Sampah kosong?</string>
+    <string name="trash_clear_confirm_text">Semua sembang yang dipadamkan akan dialih keluar secara kekal. Mereka tidak boleh dipulihkan.</string>
+    <string name="trash_clear_confirm">kosong</string>
+    <string name="trash_cleared">Sampah dibersihkan</string>
+    <string name="media_save_selected">Simpan ke galeri</string>
+    <string name="media_saved_count">Foto yang disimpan: %1$d</string>
+    <string name="media_save_failed">Tidak dapat menyimpan foto</string>
+    <string name="notification_channel_backup">Peringatan sandaran</string>
+    <string name="notification_backup_title">Sandaran sudah lapuk</string>
+    <string name="notification_backup_overdue_text">Tiada sandaran baharu selama %1$d hari. Semak tetapan folder dan sandaran.</string>
+    <string name="notification_backup_failed_text">Percubaan sandaran terakhir gagal. Semak folder dan ruang kosong.</string>
+    <string name="repeat_weekdays">hari minggu</string>
 </resources>

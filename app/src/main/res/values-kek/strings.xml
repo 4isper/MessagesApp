@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Cholcho</string>
     <string name="search_save_filter">K’uula li filtro</string>
     <string name="search_remove_filter">Isi li filtro kolb’il .</string>
-    <string name="search_operators_hint">Eb’ laj k’anjel: chalen chaq:, wan:xk’amb’al, wan:ink’a’ ilb’il ru, chirix:AAAA-MM-DD, rub’elaj:AAAA-MM-DD</string>
+    <string name="search_operators_hint">Operadores: chalen chaq:, carpeta:, wan:xk’amb’al, wan:jalam-uuch, wan:ink’a’ ilb’il, wan:chahim, chirix:AAAA-MM-DD, rub’elaj:AAAA-MM-DD</string>
     <string name="settings_archive_rules_title">Xchaq\'rab\'il li k\'uuleb\'aal hu</string>
     <string name="settings_archive_rules_summary">K’uula li esil li neke’ok rik’in li mascara re ajl malaj li aatin aajel ru .</string>
     <string name="archive_rules_title">Xchaq\'rab\'il li k\'uuleb\'aal hu</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Xch’utub’ankileb’ li najteril jalam-uuch re li MMS .</string>
     <string name="settings_auto_compress_summary">Jun sut chiru li kutan, k’e wi’chik li jalam-uuch sa’ MMS li ak numenaq 30 kutan jo’ li JPEG li ka’ch’in chik ru .</string>
     <string name="storage_chat_photos">Eb’ li jalam-uuch: %1$d · %2$s (naru xramb’al)</string>
+    <string name="archive_search_hint">Xsik’b’al li k’uuleb’aal hu</string>
+    <string name="archive_search_empty">Maak’a’ natawman sa’ li k’uuleb’aal hu .</string>
+    <string name="trash_clear_all">Maak\'a\' xsa\'</string>
+    <string name="trash_clear_confirm_title">Li tz’ajnil chi maak’a’ xsa’?</string>
+    <string name="trash_clear_confirm_text">Chixjunileb’ li chat li xe’sache’ te’isiiq chi junajwa. Ink’a’ naru neke’k’ojob’aak wi’chik.</string>
+    <string name="trash_clear_confirm">Maka</string>
+    <string name="trash_cleared">Xsachmank li tzʼiʼ</string>
+    <string name="media_save_selected">K’uula sa’ li galería</string>
+    <string name="media_saved_count">Eb’ li jalam-uuch k’uulanb’ileb’: %1$d</string>
+    <string name="media_save_failed">Ink\'a\' kiru xk\'uulankil li jalam-uuch</string>
+    <string name="notification_channel_backup">Xjultikankil li xkolb’al rix</string>
+    <string name="notification_backup_title">Li backup ak xnumeʼk xkutankil .</string>
+    <string name="notification_backup_overdue_text">Maak’a’ li ak’il k’uub’anb’il na’leb’ chiru %1$d kutan. Cheril li k’uub’anb’il na’leb’ re li carpeta ut li backup.</string>
+    <string name="notification_backup_failed_text">Li roso’jik xyalb’al xq’e re xkolb’al rix ink’a’ ki’el chi us. Cheril li carpeta ut li na’ajej chi maak’a’.</string>
+    <string name="repeat_weekdays">Xkutankil li xamaan</string>
 </resources>

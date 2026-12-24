@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">ясно</string>
     <string name="search_save_filter">Зберегти фільтр</string>
     <string name="search_remove_filter">Видалити збережений фільтр</string>
-    <string name="search_operators_hint">Оператори: from:, has:attachment, is:unread, after:YYYY-MM-DD, before:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Оператори: from:, folder:, has:attachment, has:photo, is:unread, is:starred, after:YYYY-MM-DD, before:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Правила архіву</string>
     <string name="settings_archive_rules_summary">Архівуйте вхідні повідомлення за маскою номера або ключовим словом</string>
     <string name="archive_rules_title">Правила архіву</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Стисніть старі фотографії MMS</string>
     <string name="settings_auto_compress_summary">Раз на день перекодуйте фотографії в MMS, старіші за 30 днів, як менші файли JPEG</string>
     <string name="storage_chat_photos">Фотографії: %1$d · %2$s (можна стиснути)</string>
+    <string name="archive_search_hint">Пошук в архіві</string>
+    <string name="archive_search_empty">В архіві нічого не знайдено</string>
+    <string name="trash_clear_all">Очистити кошик</string>
+    <string name="trash_clear_confirm_title">Очистити смітник?</string>
+    <string name="trash_clear_confirm_text">Усі видалені чати буде видалено назавжди. Їх не можна відновити.</string>
+    <string name="trash_clear_confirm">Порожній</string>
+    <string name="trash_cleared">Сміття очищено</string>
+    <string name="media_save_selected">Зберегти в галерею</string>
+    <string name="media_saved_count">Збережено фото: %1$d</string>
+    <string name="media_save_failed">Не вдалося зберегти фотографії</string>
+    <string name="notification_channel_backup">Резервні нагадування</string>
+    <string name="notification_backup_title">Резервна копія застаріла</string>
+    <string name="notification_backup_overdue_text">Немає нової резервної копії протягом %1$d днів. Перевірте параметри папки та резервного копіювання.</string>
+    <string name="notification_backup_failed_text">Остання спроба резервного копіювання не вдалася. Перевірте папку та вільне місце.</string>
+    <string name="repeat_weekdays">будні</string>
 </resources>

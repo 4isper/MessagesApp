@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Chiaru</string>
     <string name="search_save_filter">Sarba lu filtru</string>
     <string name="search_remove_filter">Rimuovi lu filtru sarbatu</string>
-    <string name="search_operators_hint">Upiratura: di:, havi:alligatu, è:nun liggiutu, doppu:AAAA-MM-DD, prima:AAAA-MM-DD</string>
+    <string name="search_operators_hint">Upiratura: di:, cartella:, havi:allegatu, havi:fotu, è:nun liggiutu, è:stiddatu, doppu:AAAA-MM-DD, prima:AAAA-MM-DD</string>
     <string name="settings_archive_rules_title">Règuli di l\'archiviu</string>
     <string name="settings_archive_rules_summary">Archiviari li messaggi \'n arrivu pi màscara nùmmari o palora chiavi</string>
     <string name="archive_rules_title">Règuli di l\'archiviu</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Cumprìmi li vecchi fotu MMS</string>
     <string name="settings_auto_compress_summary">Na vota ô jornu, ricudifica li fotu nta MMS cchiù vecchi di 30 jorna comu JPEG cchiù nichi</string>
     <string name="storage_chat_photos">Fotu: %1$d · %2$s (pò èssiri cumpressu)</string>
+    <string name="archive_search_hint">Archiviu di ricerca</string>
+    <string name="archive_search_empty">Nenti nun s\'attruvava nta l\'archiviu</string>
+    <string name="trash_clear_all">Svuota lu cestinu</string>
+    <string name="trash_clear_confirm_title">Spazzatura vacanti?</string>
+    <string name="trash_clear_confirm_text">Tutti li chat cancillati verrannu livati ​​pi sempri. Nun ponnu èssiri ristaurati.</string>
+    <string name="trash_clear_confirm">Vacanti</string>
+    <string name="trash_cleared">Spazzatura cancillata</string>
+    <string name="media_save_selected">Sarba ntâ gallerìa</string>
+    <string name="media_saved_count">Fotu sarbati: %1$d</string>
+    <string name="media_save_failed">Nun putìa sarbari li fotu</string>
+    <string name="notification_channel_backup">Ricurdativi di backup</string>
+    <string name="notification_backup_title">Lu backup è vecchiu</string>
+    <string name="notification_backup_overdue_text">Nuḍḍu novu backup pi %1$d jorna. Cuntrolla li mpistazzioni dâ cartella e dû backup.</string>
+    <string name="notification_backup_failed_text">L\'ùrtimu tintativu di backup fallìu. Cuntrolla la cartella e lu spazziu lìbbiru.</string>
+    <string name="repeat_weekdays">Li jorna dâ simana</string>
 </resources>

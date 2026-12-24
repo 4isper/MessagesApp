@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Kloer</string>
     <string name="search_save_filter">Filter späicheren</string>
     <string name="search_remove_filter">Ewechzehuelen gespäichert Filter</string>
-    <string name="search_operators_hint">Bedreiwer: vun:, huet:Attachment, ass:net gelies, no:JJJJ-MM-DD, virun:JJJJ-MM-DD</string>
+    <string name="search_operators_hint">Bedreiwer: aus:, Dossier:, huet: Attachement, huet: Foto, ass: net gelies, ass: Stären, no: JJJJ-MM-DD, virun: JJJJ-MM-DD</string>
     <string name="settings_archive_rules_title">Archiv Regelen</string>
     <string name="settings_archive_rules_summary">Archivéiert erakommen Messagen no Nummer Mask oder Schlësselwuert</string>
     <string name="archive_rules_title">Archiv Regelen</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Kompriméieren al MMS Fotoen</string>
     <string name="settings_auto_compress_summary">Eemol am Dag, codéiert Fotoen an MMS méi al wéi 30 Deeg als méi kleng JPEGs</string>
     <string name="storage_chat_photos">Fotoen: %1$d · %2$s (kënne kompriméiert ginn)</string>
+    <string name="archive_search_hint">Sich Archiv</string>
+    <string name="archive_search_empty">Näischt am Archiv fonnt</string>
+    <string name="trash_clear_all">Eidel Dreck</string>
+    <string name="trash_clear_confirm_title">Eidel Dreck?</string>
+    <string name="trash_clear_confirm_text">All geläscht Chat gëtt permanent geläscht. Si kënnen net restauréiert ginn.</string>
+    <string name="trash_clear_confirm">Eidel</string>
+    <string name="trash_cleared">Dreck geläscht</string>
+    <string name="media_save_selected">Späichert an d\'Galerie</string>
+    <string name="media_saved_count">Gespäichert Fotoen: %1$d</string>
+    <string name="media_save_failed">Konnt d\'Fotoen net späicheren</string>
+    <string name="notification_channel_backup">Backup Erënnerungen</string>
+    <string name="notification_backup_title">De Backup ass net aktuell</string>
+    <string name="notification_backup_overdue_text">Keen neie Backup fir %1$d Deeg. Check den Dossier an Backupsatellit Astellunge.</string>
+    <string name="notification_backup_failed_text">De leschte Backupversuch ass gescheitert. Check den Dossier a fräi Plaz.</string>
+    <string name="repeat_weekdays">Wochendeeg</string>
 </resources>

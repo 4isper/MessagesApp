@@ -111,4 +111,9 @@ class StartActionTest {
 
         assertEquals(StartAction.Starred, startActionOf(intent))
     }
+
+    @Test
+    fun `backup reminder opens storage settings`() {
+        assertEquals(StartAction.Storage, startActionOf(Intent(ACTION_SHOW_STORAGE)))
+    }
 }

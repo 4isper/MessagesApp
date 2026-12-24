@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Jelas</string>
     <string name="search_save_filter">Simpen filter</string>
     <string name="search_remove_filter">èpaèlang filter sè èsimpen</string>
-    <string name="search_operators_hint">Operator: from:, has:attachment, is:unread, after:YYYY-MM-DD, before:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Operator: from:, folder:, has:attachment, has:photo, is:unread, is:starred, after:YYYY-MM-DD, before:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">atoran arsip</string>
     <string name="settings_archive_rules_summary">Arsipaghi pessen sè maso\' kalabân topeng nomer otabâ kata kunci</string>
     <string name="archive_rules_title">atoran arsip</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Kompres foto MMS kona</string>
     <string name="settings_auto_compress_summary">Saare sakalèyan, kode polè foto è MMS sè la towa dâri 30 arè mènangka JPEG sè lebbi kenik</string>
     <string name="storage_chat_photos">Foto: %1$d · %2$s (bisa èkomprès)</string>
+    <string name="archive_search_hint">Nyarè arsip</string>
+    <string name="archive_search_empty">Tadha\' sè ètemmoè è arsip</string>
+    <string name="trash_clear_all">sampah kosong</string>
+    <string name="trash_clear_confirm_title">Sampah kosong?</string>
+    <string name="trash_clear_confirm_text">Kabbhi chat sè èhapus bhâkal èpaèlang salanjangnga. Bâ\'na ta\' bisa èpabâli.</string>
+    <string name="trash_clear_confirm">Kosong</string>
+    <string name="trash_cleared">Sampah èberse\'è</string>
+    <string name="media_save_selected">Simpen ka galeri</string>
+    <string name="media_saved_count">Foto sè èsimpen: %1$d</string>
+    <string name="media_save_failed">ta\' bisa nyimpen foto</string>
+    <string name="notification_channel_backup">Pènget cadangan</string>
+    <string name="notification_backup_title">Cadangan la èlang</string>
+    <string name="notification_backup_overdue_text">Tadâ\' cadangan anyar ghâbây %1$d arè. Parèksa folder bân pangaturan cadangan.</string>
+    <string name="notification_backup_failed_text">Usaha cadangan sè terakhir gagal. Parèksa folder bân kennengngan kosong.</string>
+    <string name="repeat_weekdays">arè minggu</string>
 </resources>

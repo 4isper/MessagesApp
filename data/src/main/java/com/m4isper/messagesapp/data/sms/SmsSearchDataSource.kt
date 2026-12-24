@@ -117,15 +117,13 @@ class SmsSearchDataSource(
                     if (into.any { hit -> hit.messageKey == key }) continue
                     val subject = cursor.stringAt(SmsColumns.MMS_SUBJECT)
                     into +=
-                        SearchMessageHit(
+                        mmsHit(
+                            id = id,
                             threadId = cursor.longAt(SmsColumns.THREAD_ID),
-                            messageKey = key,
-                            address = mmsAddress(id, cursor.intAt(SmsColumns.MMS_MESSAGE_BOX)),
+                            box = cursor.intAt(SmsColumns.MMS_MESSAGE_BOX),
                             body = mmsBody(id, subject),
                             timestampMillis = cursor.longAt(SmsColumns.DATE) * MILLIS_PER_SECOND,
-                            isMms = true,
                             isRead = cursor.intAt(SmsColumns.READ) != 0,
-                            hasAttachment = mmsHasAttachment(id),
                         )
                 }
             },
@@ -152,19 +150,39 @@ class SmsSearchDataSource(
                     val meta = if (mid > 0 && into.none { hit -> hit.messageKey == key }) mmsMeta(mid) else null
                     if (meta != null) {
                         into +=
-                            SearchMessageHit(
+                            mmsHit(
+                                id = mid,
                                 threadId = meta.threadId,
-                                messageKey = key,
-                                address = mmsAddress(mid, meta.box),
+                                box = meta.box,
                                 body = mergeSubjectAndText(meta.subject, cursor.stringAt(PART_TEXT)),
                                 timestampMillis = meta.dateMillis,
-                                isMms = true,
                                 isRead = meta.read,
-                                hasAttachment = mmsHasAttachment(mid),
                             )
                     }
                 }
             },
+        )
+    }
+
+    private fun mmsHit(
+        id: Long,
+        threadId: Long,
+        box: Int,
+        body: String,
+        timestampMillis: Long,
+        isRead: Boolean,
+    ): SearchMessageHit {
+        val flags = loadMmsAttachmentFlags(resolver, id)
+        return SearchMessageHit(
+            threadId = threadId,
+            messageKey = "mms-$id",
+            address = mmsAddress(id, box),
+            body = body,
+            timestampMillis = timestampMillis,
+            isMms = true,
+            isRead = isRead,
+            hasAttachment = flags.hasAttachment,
+            hasPhoto = flags.hasPhoto,
         )
     }
 
@@ -351,26 +369,6 @@ class SmsSearchDataSource(
         val read: Boolean,
     )
 
-    /** Есть ли у MMS нетекстовая часть (кроме SMIL): фото, аудио или файл. */
-    private fun mmsHasAttachment(mmsId: Long): Boolean {
-        var found = false
-        querySafely(
-            resolver = resolver,
-            uri = SmsUris.MMS_PART,
-            projection = arrayOf(PART_CT),
-            selection = "$PART_MID = ?",
-            args = arrayOf(mmsId.toString()),
-            sort = null,
-            onCursor = { cursor ->
-                while (cursor.moveToNext() && !found) {
-                    val ct = cursor.stringAt(PART_CT).trim().lowercase()
-                    found = ct.isNotEmpty() && !ct.startsWith("text/") && ct != "application/smil"
-                }
-            },
-        )
-        return found
-    }
-
     private companion object {
         const val PART_MID = "mid"
         const val PART_CT = "ct"
@@ -435,6 +433,39 @@ private fun String.escapeSqlLike(): String =
     }
 
 private const val TAG = "SmsSearchDataSource"
+
+/** Признаки вложений MMS: есть нетекстовая часть и есть ли среди них фото. */
+internal data class MmsAttachmentFlags(
+    val hasAttachment: Boolean,
+    val hasPhoto: Boolean,
+)
+
+/** Сканирует части MMS: нетекстовая (кроме SMIL) — вложение, тип `image/…` — фото. */
+internal fun loadMmsAttachmentFlags(
+    resolver: ContentResolver,
+    mmsId: Long,
+): MmsAttachmentFlags {
+    var hasAttachment = false
+    var hasPhoto = false
+    querySafely(
+        resolver = resolver,
+        uri = SmsUris.MMS_PART,
+        projection = arrayOf(MMS_PART_CT),
+        selection = "$MMS_PART_MID = ?",
+        args = arrayOf(mmsId.toString()),
+        sort = null,
+        onCursor = { cursor ->
+            while (cursor.moveToNext() && !hasPhoto) {
+                val contentType = cursor.stringAt(MMS_PART_CT).trim().lowercase()
+                if (contentType.isNotEmpty() && !contentType.startsWith("text/") && contentType != SMIL_TYPE) {
+                    hasAttachment = true
+                }
+                if (contentType.startsWith("image/")) hasPhoto = true
+            }
+        },
+    )
+    return MmsAttachmentFlags(hasAttachment = hasAttachment || hasPhoto, hasPhoto = hasPhoto)
+}
 
 /** Нетекстовые части MMS (кроме SMIL): типы, имена файлов и содержимое в base64 для экспорта. */
 private fun loadMmsAttachments(

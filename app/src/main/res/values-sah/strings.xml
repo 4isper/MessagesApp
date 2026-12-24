@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Ыраас</string>
     <string name="search_save_filter">Фильтры харыстаан</string>
     <string name="search_remove_filter">Хараллан хаалбыт фильтры суох оҥор</string>
-    <string name="search_operators_hint">Оператордар: от:, имеет:вложение, есть:нечитано, после:ГГГГ-ММ-ДД, до:ГГГГ-ММ-ДД</string>
+    <string name="search_operators_hint">Оператордар::, папкаттан:, баар:холобур, хаартыскаҕа:аахыллыбатах, сулустаах, кэнниттэн:ГГГГ-ММ-ДД, иннинэ:ГГГГ-ММ-ДД</string>
     <string name="settings_archive_rules_title">Архыып быраабылалара</string>
     <string name="settings_archive_rules_summary">Киирэр суруктары нүөмэр маасканан эбэтэр тылынан архыыпта</string>
     <string name="archive_rules_title">Архыып быраабылалара</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Урукку MMS хаартыскалары кыччатыы</string>
     <string name="settings_auto_compress_summary">Күҥҥэ биирдэ, 30 күнтэн аҕа MMS-ка баар хаартыскалары кыра JPEG-ка хаттаан кодировкалаа</string>
     <string name="storage_chat_photos">Хаартыскалар: %1$d · %2$s (кыччатыахха сөп)</string>
+    <string name="archive_search_hint">Архыыбы көрдөөһүн</string>
+    <string name="archive_search_empty">Архыыптан туох да булуллубата</string>
+    <string name="trash_clear_all">Кураанах бөх</string>
+    <string name="trash_clear_confirm_title">Кураанах бөх дуо?</string>
+    <string name="trash_clear_confirm_text">Сотуллубут чаттар бары үйэлэргэ сотуллуохтара. Кинилэри төнүннэрэр кыах суох.</string>
+    <string name="trash_clear_confirm">Ичитэх</string>
+    <string name="trash_cleared">Бөх ыраастанна</string>
+    <string name="media_save_selected">Галереяҕа харай</string>
+    <string name="media_saved_count">Харыстаммыт хаартыскалар: %1$d</string>
+    <string name="media_save_failed">Хаартыскалары харыстыыр ​​кыах суох</string>
+    <string name="notification_channel_backup">Резервнай копия өйдөтүүлэрэ</string>
+    <string name="notification_backup_title">Резервнай копия эргэрбит</string>
+    <string name="notification_backup_overdue_text">%1$d күн устата саҥа копия суох. Папканы уонна резервнай копия настройкаларын бэрэбиэркэлээ.</string>
+    <string name="notification_backup_failed_text">Бүтэһик резервнай копия оҥоро сатааһын табыллыбатаҕа. Папканы уонна босхо миэстэни бэрэбиэркэлээ.</string>
+    <string name="repeat_weekdays">Үлэ күннэрэ</string>
 </resources>

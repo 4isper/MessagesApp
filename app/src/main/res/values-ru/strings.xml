@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Очистить</string>
     <string name="search_save_filter">Сохранить фильтр</string>
     <string name="search_remove_filter">Удалить сохранённый фильтр</string>
-    <string name="search_operators_hint">Операторы: от:, есть:вложение, непрочитанные, после:ГГГГ-ММ-ДД, до:ГГГГ-ММ-ДД</string>
+    <string name="search_operators_hint">Операторы: от:, папка:, есть:вложение, есть:фото, непрочитанные, избранные, после:ГГГГ-ММ-ДД, до:ГГГГ-ММ-ДД</string>
     <string name="settings_archive_rules_title">Правила архивации</string>
     <string name="settings_archive_rules_summary">Архивировать входящие по маске номера или слову</string>
     <string name="archive_rules_title">Правила архивации</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Сжимать старые фото MMS</string>
     <string name="settings_auto_compress_summary">Раз в сутки пережимать фото в MMS старше 30 дней в JPEG поменьше</string>
     <string name="storage_chat_photos">Фото: %1$d · %2$s (можно сжать)</string>
+    <string name="archive_search_hint">Поиск по архиву</string>
+    <string name="archive_search_empty">В архиве ничего не найдено</string>
+    <string name="trash_clear_all">Очистить корзину</string>
+    <string name="trash_clear_confirm_title">Очистить корзину?</string>
+    <string name="trash_clear_confirm_text">Все удалённые чаты будут удалены навсегда. Восстановить их будет нельзя.</string>
+    <string name="trash_clear_confirm">Очистить</string>
+    <string name="trash_cleared">Корзина очищена</string>
+    <string name="media_save_selected">Сохранить в галерею</string>
+    <string name="media_saved_count">Сохранено фото: %1$d</string>
+    <string name="media_save_failed">Не удалось сохранить фото</string>
+    <string name="notification_channel_backup">Напоминания о резервной копии</string>
+    <string name="notification_backup_title">Резервная копия не обновляется</string>
+    <string name="notification_backup_overdue_text">Резервная копия не обновлялась %1$d дн. Проверьте папку и настройки резервного копирования.</string>
+    <string name="notification_backup_failed_text">Последняя попытка сохранить копию не удалась. Проверьте папку и свободное место.</string>
+    <string name="repeat_weekdays">По будням</string>
 </resources>

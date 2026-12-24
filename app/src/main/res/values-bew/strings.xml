@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Danta</string>
     <string name="search_save_filter">Simpan filter</string>
     <string name="search_remove_filter">Hapus filter yang udah disimpan</string>
-    <string name="search_operators_hint">Operator: dari:, punya:lampiran, adalah:belum dibaca, setelah:YYYY-MM-DD, sebelum:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Operator: dari:, folder:, has:attachment, has:photo, is:unread, is:starred, after:YYYY-MM-DD, sebelum:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Aturan arsip</string>
     <string name="settings_archive_rules_summary">Arsipkan pesan yang masuk dengan masker nomor atau kata kunci</string>
     <string name="archive_rules_title">Aturan arsip</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Kompres foto MMS lama</string>
     <string name="settings_auto_compress_summary">Sehari sekali, kode ulang foto di MMS yang lebih tua dari 30 hari jadi JPEG yang lebih kecil</string>
     <string name="storage_chat_photos">Foto: %1$d · %2$s (bisa dikompresi)</string>
+    <string name="archive_search_hint">Cari arsip</string>
+    <string name="archive_search_empty">Kagak ada yang ditemuin di arsip</string>
+    <string name="trash_clear_all">Kosong tempat sampah</string>
+    <string name="trash_clear_confirm_title">Sampah kosong?</string>
+    <string name="trash_clear_confirm_text">Semua obrolan yang dihapus bakal dihapus selamanya. Mereka kagak bisa dipulihin.</string>
+    <string name="trash_clear_confirm">Kosong</string>
+    <string name="trash_cleared">Sampah dibersihin</string>
+    <string name="media_save_selected">Simpan ke galeri</string>
+    <string name="media_saved_count">Foto yang disimpan: %1$d</string>
+    <string name="media_save_failed">Gak bisa nyimpen foto</string>
+    <string name="notification_channel_backup">Pengingat cadangan</string>
+    <string name="notification_backup_title">Cadangan udah ketinggalan jaman</string>
+    <string name="notification_backup_overdue_text">Gak ada cadangan baru selama %1$d hari. Cek folder dan pengaturan cadangan.</string>
+    <string name="notification_backup_failed_text">Percobaan cadangan terakhir gagal. Cek map dan ruang kosong.</string>
+    <string name="repeat_weekdays">Hari kerja</string>
 </resources>

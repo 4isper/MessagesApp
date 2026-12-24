@@ -84,6 +84,7 @@ class SmsKeyLookupDataSource(
                 if (id <= 0) continue
                 val box = cursor.number(SmsColumns.MMS_MESSAGE_BOX).toInt()
                 val subject = cursor.text(SmsColumns.MMS_SUBJECT)
+                val flags = loadMmsAttachmentFlags(resolver, id)
                 into +=
                     SearchMessageHit(
                         threadId = cursor.number(SmsColumns.THREAD_ID),
@@ -92,6 +93,8 @@ class SmsKeyLookupDataSource(
                         body = mergeSubjectAndText(subject, mmsText(id)),
                         timestampMillis = cursor.number(SmsColumns.DATE) * MILLIS_PER_SECOND,
                         isMms = true,
+                        hasAttachment = flags.hasAttachment,
+                        hasPhoto = flags.hasPhoto,
                     )
             }
         }

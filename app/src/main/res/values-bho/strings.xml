@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">साफ</string>
     <string name="search_save_filter">फिल्टर के सेव करीं</string>
     <string name="search_remove_filter">सहेजल फिल्टर के हटा लीं</string>
-    <string name="search_operators_hint">ऑपरेटर: से:, बा:संलग्नक, बा:अनपढ़, बाद:YYYY-MM-DD, पहिले:YYYY-MM-DD</string>
+    <string name="search_operators_hint">ऑपरेटर: से:, फोल्डर:, बा:अटैचमेंट, बा:फोटो, बा:अनपढ़ बा, बा:स्टार कइल गइल बा, बाद:YYYY-MM-DD, पहिले:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">अभिलेखागार के नियम बा</string>
     <string name="settings_archive_rules_summary">आवे वाला संदेश के नंबर मास्क भा कीवर्ड से संग्रहीत करीं</string>
     <string name="archive_rules_title">अभिलेखागार के नियम बा</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">पुरान एमएमएस फोटो के संकुचित करीं</string>
     <string name="settings_auto_compress_summary">दिन में एक बेर 30 दिन से पुरान एमएमएस में फोटो के छोट जेपीईजी के रूप में फिर से एन्कोड करीं</string>
     <string name="storage_chat_photos">फोटो: %1$d · %2$s (संकुचित कइल जा सके ला)</string>
+    <string name="archive_search_hint">खोज संग्रह में बा</string>
+    <string name="archive_search_empty">अभिलेखागार में कुछ ना मिलल</string>
+    <string name="trash_clear_all">खाली कचरा के बा</string>
+    <string name="trash_clear_confirm_title">खाली कचरा बा?</string>
+    <string name="trash_clear_confirm_text">हटावल सगरी चैट हमेशा खातिर हटा दिहल जाई. ओह लोग के बहाल ना कइल जा सके.</string>
+    <string name="trash_clear_confirm">खाली</string>
+    <string name="trash_cleared">कचरा साफ हो गइल</string>
+    <string name="media_save_selected">गैलरी में सेव करीं</string>
+    <string name="media_saved_count">सहेजल गइल फोटो: %1$d</string>
+    <string name="media_save_failed">फोटो सेव ना हो पावल</string>
+    <string name="notification_channel_backup">बैकअप के याद दिआवल जाला</string>
+    <string name="notification_backup_title">बैकअप पुरान हो गइल बा</string>
+    <string name="notification_backup_overdue_text">%1$d दिन खातिर कवनो नया बैकअप ना। फोल्डर आ बैकअप सेटिंग के जांच करीं।</string>
+    <string name="notification_backup_failed_text">आखिरी बैकअप के कोशिश असफल हो गइल. फोल्डर आ खाली जगह के जांच करीं।</string>
+    <string name="repeat_weekdays">हफ्ता के दिन में</string>
 </resources>

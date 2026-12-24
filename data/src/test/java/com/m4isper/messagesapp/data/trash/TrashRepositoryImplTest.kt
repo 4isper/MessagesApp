@@ -190,4 +190,19 @@ class TrashRepositoryImplTest {
             )
             assertFalse(customizationStore.observeCustomizations().first().containsKey(source))
         }
+
+    @Test
+    fun `removeAll deletes every trashed chat at once`() =
+        runTest {
+            val first = repo.save("Анна", messages(), now, sourceThreadId = null)
+            val second = repo.save("Борис", messages(), now + 1_000L, sourceThreadId = null)
+            assertNotNull(first)
+            assertNotNull(second)
+
+            repo.removeAll()
+
+            assertTrue(repo.observeEntries().first().isEmpty())
+            val dir = java.io.File(context.filesDir, "trash")
+            assertTrue(dir.listFiles().orEmpty().none { file -> file.name.endsWith(".json") })
+        }
 }

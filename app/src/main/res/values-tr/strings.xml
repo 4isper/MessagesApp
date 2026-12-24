@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Temizlemek</string>
     <string name="search_save_filter">Filtreyi kaydet</string>
     <string name="search_remove_filter">Kaydedilen filtreyi kaldır</string>
-    <string name="search_operators_hint">Operatörler: from:, has:attachment, is:okunmamış, sonra:YYYY-AA-GG, önce:YYYY-AA-GG</string>
+    <string name="search_operators_hint">Operatörler: kimden:, klasör:, has:ek, has:fotoğraf, is:okunmamış, is:yıldızlı, sonra:YYYY-AA-GG, önce:YYYY-AA-GG</string>
     <string name="settings_archive_rules_title">Arşiv kuralları</string>
     <string name="settings_archive_rules_summary">Gelen mesajları numara maskesine veya anahtar kelimeye göre arşivleyin</string>
     <string name="archive_rules_title">Arşiv kuralları</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Eski MMS fotoğraflarını sıkıştır</string>
     <string name="settings_auto_compress_summary">Günde bir kez, MMS\'deki 30 günden eski fotoğrafları daha küçük JPEG\'ler olarak yeniden kodlayın</string>
     <string name="storage_chat_photos">Fotoğraflar: %1$d · %2$s (sıkıştırılabilir)</string>
+    <string name="archive_search_hint">Arşivde ara</string>
+    <string name="archive_search_empty">Arşivde hiçbir şey bulunamadı</string>
+    <string name="trash_clear_all">Çöp kutusunu boşalt</string>
+    <string name="trash_clear_confirm_title">Çöpü boşaltmak mı?</string>
+    <string name="trash_clear_confirm_text">Silinen tüm sohbetler kalıcı olarak kaldırılacaktır. Geri yüklenemezler.</string>
+    <string name="trash_clear_confirm">Boş</string>
+    <string name="trash_cleared">Çöp kutusu temizlendi</string>
+    <string name="media_save_selected">Galeriye kaydet</string>
+    <string name="media_saved_count">Kaydedilen fotoğraflar: %1$d</string>
+    <string name="media_save_failed">Fotoğraflar kaydedilemedi</string>
+    <string name="notification_channel_backup">Yedekleme hatırlatıcıları</string>
+    <string name="notification_backup_title">Yedekleme güncel değil</string>
+    <string name="notification_backup_overdue_text">%1$d gün boyunca yeni yedekleme yok. Klasörü ve yedekleme ayarlarını kontrol edin.</string>
+    <string name="notification_backup_failed_text">Son yedekleme denemesi başarısız oldu. Klasörü ve boş alanı kontrol edin.</string>
+    <string name="repeat_weekdays">Hafta içi</string>
 </resources>

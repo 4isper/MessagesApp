@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Clar</string>
     <string name="search_save_filter">Desa el filtre</string>
     <string name="search_remove_filter">Elimina el filtre desat</string>
-    <string name="search_operators_hint">Operadors: from:, has:attachment, is:no readed, after:AAAA-MM-DD, abans:AAAA-MM-DD</string>
+    <string name="search_operators_hint">Operadors: from:, folder:, has:attachment, has:photo, is:unread, is:started, after:YYYY-MM-DD, before:AAAA-MM-DD</string>
     <string name="settings_archive_rules_title">Normes d\'arxiu</string>
     <string name="settings_archive_rules_summary">Arxiva els missatges entrants per màscara numèrica o paraula clau</string>
     <string name="archive_rules_title">Normes d\'arxiu</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Comprimiu fotos MMS antigues</string>
     <string name="settings_auto_compress_summary">Un cop al dia, torna a codificar les fotos en MMS de més de 30 dies com a JPEG més petits</string>
     <string name="storage_chat_photos">Fotos: %1$d · %2$s (es pot comprimir)</string>
+    <string name="archive_search_hint">Cerca a l\'arxiu</string>
+    <string name="archive_search_empty">No s\'ha trobat res a l\'arxiu</string>
+    <string name="trash_clear_all">Buida les escombraries</string>
+    <string name="trash_clear_confirm_title">Paperera buida?</string>
+    <string name="trash_clear_confirm_text">Tots els xats suprimits s\'eliminaran permanentment. No es poden restaurar.</string>
+    <string name="trash_clear_confirm">Buit</string>
+    <string name="trash_cleared">S\'ha netejat la paperera</string>
+    <string name="media_save_selected">Desa a la galeria</string>
+    <string name="media_saved_count">Fotos desades: %1$d</string>
+    <string name="media_save_failed">No s\'han pogut desar les fotos</string>
+    <string name="notification_channel_backup">Recordatoris de còpia de seguretat</string>
+    <string name="notification_backup_title">La còpia de seguretat està obsoleta</string>
+    <string name="notification_backup_overdue_text">No hi ha còpia de seguretat nova durant %1$d dies. Comproveu la configuració de la carpeta i la còpia de seguretat.</string>
+    <string name="notification_backup_failed_text">L\'últim intent de còpia de seguretat ha fallat. Comproveu la carpeta i l\'espai lliure.</string>
+    <string name="repeat_weekdays">Dies laborables</string>
 </resources>

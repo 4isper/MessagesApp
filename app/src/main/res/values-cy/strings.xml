@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Clir</string>
     <string name="search_save_filter">Arbed hidlydd</string>
     <string name="search_remove_filter">Dileu\'r hidlydd sydd wedi\'i gadw</string>
-    <string name="search_operators_hint">Gweithredwyr: o:, wedi: ymlyniad, yw: heb ei ddarllen, ar ôl: BBBB-MM-DD, cyn: BBBB-MM-DD</string>
+    <string name="search_operators_hint">Gweithredwyr: o :, ffolder :, wedi: atodiad, wedi: llun, yw: heb ei ddarllen, yw: seren, ar ôl: BBBB-MM-DD, cyn: BBBB-MM-DD</string>
     <string name="settings_archive_rules_title">Rheolau archif</string>
     <string name="settings_archive_rules_summary">Archifo negeseuon sy\'n dod i mewn yn ôl mwgwd rhif neu allweddair</string>
     <string name="archive_rules_title">Rheolau archif</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Cywasgu hen luniau MMS</string>
     <string name="settings_auto_compress_summary">Unwaith y dydd, ail-amgodio lluniau mewn MMS sy\'n hŷn na 30 diwrnod fel JPEGs llai</string>
     <string name="storage_chat_photos">Lluniau: %1$d · %2$s (gellir eu cywasgu)</string>
+    <string name="archive_search_hint">Chwilio archif</string>
+    <string name="archive_search_empty">Dim wedi\'i ddarganfod yn yr archif</string>
+    <string name="trash_clear_all">Sbwriel gwag</string>
+    <string name="trash_clear_confirm_title">Sbwriel gwag?</string>
+    <string name="trash_clear_confirm_text">Bydd pob sgwrs sydd wedi\'i dileu yn cael ei dileu\'n barhaol. Ni ellir eu hadfer.</string>
+    <string name="trash_clear_confirm">Gwag</string>
+    <string name="trash_cleared">Clirio sbwriel</string>
+    <string name="media_save_selected">Cadw i oriel</string>
+    <string name="media_saved_count">Lluniau wedi\'u cadw: %1$d</string>
+    <string name="media_save_failed">Methu â chadw lluniau</string>
+    <string name="notification_channel_backup">Nodiadau atgoffa wrth gefn</string>
+    <string name="notification_backup_title">Mae copi wrth gefn wedi dyddio</string>
+    <string name="notification_backup_overdue_text">Dim copi wrth gefn newydd am %1$d diwrnod. Gwiriwch y ffolder a gosodiadau wrth gefn.</string>
+    <string name="notification_backup_failed_text">Methodd yr ymgais olaf wrth gefn. Gwiriwch y ffolder a gofod rhydd.</string>
+    <string name="repeat_weekdays">Dyddiau\'r wythnos</string>
 </resources>

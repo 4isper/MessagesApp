@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Rensa</string>
     <string name="search_save_filter">Spara filter</string>
     <string name="search_remove_filter">Ta bort sparat filter</string>
-    <string name="search_operators_hint">Operatörer: från:, har:bilaga, är:oläst, efter:ÅÅÅÅ-MM-DD, före:ÅÅÅÅ-MM-DD</string>
+    <string name="search_operators_hint">Operatörer: från:, mapp:, har:bilaga, har:foto, är:oläst, är:stjärnmärkt, efter:ÅÅÅÅ-MM-DD, före:ÅÅÅÅ-MM-DD</string>
     <string name="settings_archive_rules_title">Arkivregler</string>
     <string name="settings_archive_rules_summary">Arkivera inkommande meddelanden med nummermask eller nyckelord</string>
     <string name="archive_rules_title">Arkivregler</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Komprimera gamla MMS-bilder</string>
     <string name="settings_auto_compress_summary">En gång om dagen, koda om foton i MMS äldre än 30 dagar som mindre JPEG</string>
     <string name="storage_chat_photos">Foton: %1$d · %2$s (kan komprimeras)</string>
+    <string name="archive_search_hint">Sök i arkivet</string>
+    <string name="archive_search_empty">Inget hittat i arkivet</string>
+    <string name="trash_clear_all">Töm papperskorgen</string>
+    <string name="trash_clear_confirm_title">Töm papperskorgen?</string>
+    <string name="trash_clear_confirm_text">Alla raderade chattar kommer att tas bort permanent. De kan inte återställas.</string>
+    <string name="trash_clear_confirm">Tömma</string>
+    <string name="trash_cleared">Papperskorgen rensades</string>
+    <string name="media_save_selected">Spara i galleriet</string>
+    <string name="media_saved_count">Sparade foton: %1$d</string>
+    <string name="media_save_failed">Det gick inte att spara foton</string>
+    <string name="notification_channel_backup">Säkerhetskopiering påminnelser</string>
+    <string name="notification_backup_title">Säkerhetskopieringen är inaktuell</string>
+    <string name="notification_backup_overdue_text">Ingen ny säkerhetskopia på %1$d dagar. Kontrollera mapp- och säkerhetskopieringsinställningarna.</string>
+    <string name="notification_backup_failed_text">Det senaste säkerhetskopieringsförsöket misslyckades. Kontrollera mappen och ledigt utrymme.</string>
+    <string name="repeat_weekdays">Vardagar</string>
 </resources>

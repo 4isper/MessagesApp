@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">পরিষ্কার</string>
     <string name="search_save_filter">ফিল্টার সংরক্ষণ করুন</string>
     <string name="search_remove_filter">সংরক্ষিত ফিল্টার সরান</string>
-    <string name="search_operators_hint">অপারেটর: থেকে:, আছে:সংযুক্তি, হল:অপঠিত, পরে:YYYY-MM-DD, আগে:YYYY-MM-DD</string>
+    <string name="search_operators_hint">অপারেটর: থেকে:, ফোল্ডার:, আছে:সংযুক্তি, আছে:ফটো, হল:অপঠিত, হল:তারাঙ্কিত, পরে:YYYY-MM-DD, আগে:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">সংরক্ষণাগার নিয়ম</string>
     <string name="settings_archive_rules_summary">নম্বর মাস্ক বা কীওয়ার্ড দ্বারা ইনকামিং বার্তা সংরক্ষণাগার</string>
     <string name="archive_rules_title">সংরক্ষণাগার নিয়ম</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">পুরানো MMS ফটো কম্প্রেস করুন</string>
     <string name="settings_auto_compress_summary">দিনে একবার, ছোট JPEG হিসাবে 30 দিনের বেশি পুরানো MMS-এ ফটোগুলি পুনরায় এনকোড করুন৷</string>
     <string name="storage_chat_photos">ফটো: %1$d · %2$s (সংকুচিত করা যেতে পারে)</string>
+    <string name="archive_search_hint">সংরক্ষণাগার অনুসন্ধান করুন</string>
+    <string name="archive_search_empty">আর্কাইভে কিছুই পাওয়া যায়নি</string>
+    <string name="trash_clear_all">খালি আবর্জনা</string>
+    <string name="trash_clear_confirm_title">খালি ট্র্যাশ?</string>
+    <string name="trash_clear_confirm_text">সব মুছে ফেলা চ্যাট স্থায়ীভাবে মুছে ফেলা হবে. তারা পুনরুদ্ধার করা যাবে না.</string>
+    <string name="trash_clear_confirm">খালি</string>
+    <string name="trash_cleared">ট্র্যাশ সাফ করা হয়েছে</string>
+    <string name="media_save_selected">গ্যালারিতে সংরক্ষণ করুন</string>
+    <string name="media_saved_count">সংরক্ষিত ফটো: %1$d</string>
+    <string name="media_save_failed">ফটো সংরক্ষণ করা যায়নি</string>
+    <string name="notification_channel_backup">ব্যাকআপ অনুস্মারক</string>
+    <string name="notification_backup_title">ব্যাকআপ পুরানো</string>
+    <string name="notification_backup_overdue_text">%1$d দিনের জন্য কোনো নতুন ব্যাকআপ নেই৷ ফোল্ডার এবং ব্যাকআপ সেটিংস চেক করুন।</string>
+    <string name="notification_backup_failed_text">শেষ ব্যাকআপ প্রচেষ্টা ব্যর্থ হয়েছে. ফোল্ডার এবং ফাঁকা স্থান পরীক্ষা করুন।</string>
+    <string name="repeat_weekdays">সপ্তাহের দিন</string>
 </resources>

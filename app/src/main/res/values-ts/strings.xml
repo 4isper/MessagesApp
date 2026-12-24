@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Rivaleni</string>
     <string name="search_save_filter">Hlayisa xisefo</string>
     <string name="search_remove_filter">Susa xisefo lexi hlayisiweke</string>
-    <string name="search_operators_hint">Vafambisi: ku suka eka:, u na:xiengetelo, i:a nga hlayiwi, endzhaku ka:YYYY-MM-DD, emahlweni:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Vafambisi: ku suka eka:, folda:, yi na:xiengetelo, yi na:xifaniso, yi:nga hlayiwi, yi:ri:tinyeleti, endzhaku:YYYY-MM-DD, emahlweni:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Milawu ya vuhlayiselo bya swilo</string>
     <string name="settings_archive_rules_summary">Hlayisa marungula lama nghenaka hi xisirhelelo xa tinomboro kumbe rito ra nkoka</string>
     <string name="archive_rules_title">Milawu ya vuhlayiselo bya swilo</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Compress swifaniso swa khale swa MMS</string>
     <string name="settings_auto_compress_summary">Kan’we hi siku, khoda nakambe swifaniso eka MMS ya khale ku tlula 30 wa masiku tanihi ti-JPEG letitsongo</string>
     <string name="storage_chat_photos">Swifaniso: %1$d · %2$s (swi nga tshikileriwa)</string>
+    <string name="archive_search_hint">Ku lavisisa archive</string>
+    <string name="archive_search_empty">Ku hava nchumu lowu kumiweke eka archive</string>
+    <string name="trash_clear_all">Thyaka leri nga riki na nchumu</string>
+    <string name="trash_clear_confirm_title">Thyaka leri nga riki na nchumu?</string>
+    <string name="trash_clear_confirm_text">Ti chat hinkwato leti susiweke ti ta susiwa hi laha ku nga heriki. A va nge vuyiseriwi.</string>
+    <string name="trash_clear_confirm">Halata</string>
+    <string name="trash_cleared">Thyaka ri basisiwile</string>
+    <string name="media_save_selected">Hlayisa eka gallery</string>
+    <string name="media_saved_count">Swifaniso leswi hlayisiweke: %1$d</string>
+    <string name="media_save_failed">A swi swi kotanga ku hlayisa swifaniso</string>
+    <string name="notification_channel_backup">Switsundzuxo swa vuhlayiselo</string>
+    <string name="notification_backup_title">Backup yi hundzeriwile hi nkarhi</string>
+    <string name="notification_backup_overdue_text">Ku hava vuhlayiselo byintshwa bya masiku ya %1$d. Languta swiyimiso swa folda na backup.</string>
+    <string name="notification_backup_failed_text">Ku ringeta ko hetelela ka backup ku tsandzekile. Languta folda na ndhawu leyi ntshunxekeke.</string>
+    <string name="repeat_weekdays">Masiku ya vhiki</string>
 </resources>

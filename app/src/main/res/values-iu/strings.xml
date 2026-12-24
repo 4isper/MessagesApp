@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">ᑐᑭᓯᓇᑦᑎᐊᖅᑐᖅ</string>
     <string name="search_save_filter">ᓴᓂᕐᕙᒃᑕᐅᓗᓂ ᓴᓗᒻᒪᖅᓴᐃᔾᔪᑎ</string>
     <string name="search_remove_filter">ᐲᕐᓗᒍ ᓴᓂᕐᕙᒃᑕᐅᓯᒪᔪᖅ ᓴᓗᒻᒪᖅᓴᐃᔾᔪᑎ</string>
-    <string name="search_operators_hint">ᐊᐅᓚᑦᑎᔩᑦ: ᑕᕝᕙᙵᑦ:, ᐱᓯᒪᕗᖅ:ᐊᑕᔪᖅ, ᐃᒪᓐᓇᐅᕗᖅ:ᐅᖃᓕᒫᖅᑕᐅᓯᒪᙱᑦᑐᖅ, ᑭᖑᓂᐊᓂ:ᐊᕐᕌᒍᐊᕐᔪᒃ-MM-DD, ᓯᕗᓂᐊᓂ:ᐊᕐᕌᒍᐊᕐᔪᒃ-MM-DD</string>
+    <string name="search_operators_hint">ᐊᐅᓚᑦᑎᔩᑦ: ᑕᕝᕙᙵᑦ:, ᐸᐃᑉᐹᖁᑎ:, ᐱᑕᖃᖅᑐᖅ:ᐊᑕᔪᖅ, ᐱᑕᖃᖅᑐᖅ:ᐊᔾᔨᙳᐊᖅ, ᐅᖃᓕᒫᖅᑕᐅᓯᒪᙱᑦᑐᖅ, ᓇᓗᓇᐃᒃᑯᑕᓕᒃ, ᑭᖑᓂᐊᓂ:ᐊᕐᕌᒍᐊᓗᒃ-MM-DD, ᓯᕗᓂᐊᓂ:ᐊᕐᕌᒍᐊᓗᒃ-MM-DD</string>
     <string name="settings_archive_rules_title">ᑐᖅᑯᖅᑕᐅᓯᒪᔪᑦ ᒪᓕᒐᖏᑦ</string>
     <string name="settings_archive_rules_summary">ᑐᖅᑯᐃᓗᑎᑦ ᑎᑭᑉᐸᓪᓕᐊᔪᓂᒃ ᑎᑎᖅᑲᓂᒃ ᓈᓴᐅᑎᑎᒍᑦ ᐅᕝᕙᓘᓐᓃᑦ ᐅᖃᐅᓯᓪᓗᐊᑕᒃᑯᑦ</string>
     <string name="archive_rules_title">ᑐᖅᑯᖅᑕᐅᓯᒪᔪᑦ ᒪᓕᒐᖏᑦ</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">ᓇᕿᑦᑕᕐᓗᒋᑦ ᐱᑐᖃᐃᑦ MMS ᐊᔾᔨᙳᐊᑦ</string>
     <string name="settings_auto_compress_summary">ᐅᓪᓗᖅ ᐊᑕᐅᓯᐊᕐᓗᒍ, ᐋᖅᑭᒃᓱᐃᒃᑲᓐᓂᕐᓗᑎᑦ ᐊᔾᔨᙳᐊᓂᒃ MMS-ᒥ ᐅᓪᓗᐃᑦ 30 ᐅᖓᑖᓂ ᒥᑭᓐᓂᖅᓴᐅᓗᑎᒃ JPEG-ᖑᓗᑎᒃ</string>
     <string name="storage_chat_photos">ᐊᔾᔨᓕᐅᖅᑕᐅᓯᒪᔪᑦ: %1$d · %2$s (ᐊᑐᖅᑕᐅᔪᓐᓇᖅᑐᑦ)</string>
+    <string name="archive_search_hint">ᕿᓂᕐᓗᑎᑦ ᑐᖅᑯᖅᑕᐅᓯᒪᔪᓂᒃ</string>
+    <string name="archive_search_empty">ᓇᓂᓯᔪᖃᙱᓚᖅ ᑐᖅᑯᖅᑕᐅᓯᒪᔪᓂᒃ</string>
+    <string name="trash_clear_all">ᐃᒪᖃᙱᑦᑐᖅ ᐊᒃᑕᕐᕕᒃ</string>
+    <string name="trash_clear_confirm_title">ᐃᒪᖃᙱᑦᑐᖅ ᐊᑦᑕᕐᕕᒃ?</string>
+    <string name="trash_clear_confirm_text">ᑕᒪᕐᒥᒃ ᐲᖅᑕᐅᓯᒪᔪᑦ ᐅᖃᖃᑎᒌᒍᑏᑦ ᐲᖅᑕᐅᓂᐊᖅᐳᑦ ᑕᐃᒪᐃᖏᓐᓇᕐᓂᐊᕐᓗᑎᒃ. ᐅᑎᖅᑎᑕᐅᔪᓐᓇᙱᓚᑦ.</string>
+    <string name="trash_clear_confirm">ᐃᓗᓕᖃᖏᑦᑐᖅ</string>
+    <string name="trash_cleared">ᐊᑦᑕᑯᐃᑦ ᓴᓗᒻᒪᓴᖅᑕᐅᔪᑦ</string>
+    <string name="media_save_selected">ᓴᓂᕐᕙᒃᑕᐅᓗᓂ ᑕᑯᔭᒐᖃᕐᕕᖕᒧᑦ</string>
+    <string name="media_saved_count">ᓴᓂᕐᕙᒃᑕᐅᓯᒪᔪᑦ ᐊᔾᔨᙳᐊᑦ: %1$d</string>
+    <string name="media_save_failed">ᓴᓂᕐᕙᐃᔪᓐᓇᙱᓚᖓ ᐊᔾᔨᙳᐊᓂᒃ</string>
+    <string name="notification_channel_backup">ᓇᓪᓕᐅᒃᑯᒫᑦ ᐃᖅᑲᐃᑎᑦᑎᔾᔪᑏᑦ</string>
+    <string name="notification_backup_title">ᓇᓪᓕᐅᒃᑯᒫᖅ ᓄᖑᓯᒪᓕᖅᑐᖅ</string>
+    <string name="notification_backup_overdue_text">ᓄᑖᒥᒃ ᓇᓪᓕᐅᒃᑯᒫᖅᑕᖃᙱᓚᖅ %1$d ᐅᓪᓗᓄᑦ. ᖃᐅᔨᒋᐊᕐᓗᒍ ᐸᐃᑉᐹᖁᑎᖓ ᐊᒻᒪᓗ ᓇᓪᓕᐅᒃᑯᒫᖃᕐᕕᒃ ᐋᖅᑭᒃᓯᒪᓂᖏᑦ.</string>
+    <string name="notification_backup_failed_text">ᑭᖑᓪᓕᖅᐹᒥ ᑭᖑᕝᕕᐅᑎᓇᓱᐊᕐᓂᐅᔪᖅ ᑲᔪᓯᑦᑎᐊᓚᐅᙱᓚᖅ. ᖃᐅᔨᒋᐊᕐᓗᒍ ᐸᐃᑉᐹᖁᑎᖓ ᐊᒻᒪᓗ ᐃᓂᒃᓴᖃᙱᓪᓗᓂ.</string>
+    <string name="repeat_weekdays">ᐱᓇᓱᐊᕈᓯᐅᑉ ᐅᓪᓗᖏᓐᓂ</string>
 </resources>

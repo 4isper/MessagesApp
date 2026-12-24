@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Ċara</string>
     <string name="search_save_filter">Ħlief filtru</string>
     <string name="search_remove_filter">Neħħi l-filtru salvat</string>
-    <string name="search_operators_hint">Operaturi: minn:, għandu:sekwestru, huwa:mhux moqri, wara:SSSS-XX-JJ, qabel:SSSS-XX-JJ</string>
+    <string name="search_operators_hint">Operaturi: minn:, folder:, għandu:attachment, għandu:ritratt, huwa:mhux moqri, huwa:starred, wara:SSSS-XX-JJ, qabel:SSSS-XX-JJ</string>
     <string name="settings_archive_rules_title">Regoli tal-arkivju</string>
     <string name="settings_archive_rules_summary">Arkivja l-messaġġi li deħlin permezz tal-maskra tan-numru jew kelma prinċipali</string>
     <string name="archive_rules_title">Regoli tal-arkivju</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Ikkompressa ritratti MMS qodma</string>
     <string name="settings_auto_compress_summary">Darba kuljum, ikkodifika mill-ġdid ritratti f\'MMS ta\' aktar minn 30 jum bħala JPEG iżgħar</string>
     <string name="storage_chat_photos">Ritratti: %1$d · %2$s (jistgħu jiġu kkompressati)</string>
+    <string name="archive_search_hint">Fittex arkivju</string>
+    <string name="archive_search_empty">Xejn misjub fl-arkivju</string>
+    <string name="trash_clear_all">Trash vojt</string>
+    <string name="trash_clear_confirm_title">Trash vojt?</string>
+    <string name="trash_clear_confirm_text">Iċ-chats kollha mħassra se jitneħħew b\'mod permanenti. Ma jistgħux jiġu restawrati.</string>
+    <string name="trash_clear_confirm">Vojta</string>
+    <string name="trash_cleared">Trash imnaddaf</string>
+    <string name="media_save_selected">Ħlief fil-gallerija</string>
+    <string name="media_saved_count">Ritratti salvati: %1$d</string>
+    <string name="media_save_failed">Ma setgħetx tissejvja r-ritratti</string>
+    <string name="notification_channel_backup">Tfakkiriet tal-backup</string>
+    <string name="notification_backup_title">Il-backup huwa skadut</string>
+    <string name="notification_backup_overdue_text">Ebda backup ġdid għal %1$d jum. Iċċekkja l-folder u l-issettjar tal-backup.</string>
+    <string name="notification_backup_failed_text">L-aħħar tentattiv ta\' backup falla. Iċċekkja l-folder u l-ispazju ħieles.</string>
+    <string name="repeat_weekdays">Ġranet tal-ġimgħa</string>
 </resources>

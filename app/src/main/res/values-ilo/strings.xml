@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Nalawag</string>
     <string name="search_save_filter">Idulin ti pagsala</string>
     <string name="search_remove_filter">Ikkaten ti naidulin a pagsala</string>
-    <string name="search_operators_hint">Dagiti operador: manipud:, addaan:naikapet, ket:saan a nabasa, kalpasan:YYYY-MM-DD, sakbay:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Operators: manipud:, folder:, addaan:naikapet, addaan:retrato, ket:saan a nabasa, ket:nabituen, kalpasan:YYYY-MM-DD, sakbay:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Dagiti pagannurotan ti arkibo</string>
     <string name="settings_archive_rules_summary">I-archive dagiti sumsumrek a mensahe babaen ti number mask wenno keyword</string>
     <string name="archive_rules_title">Dagiti pagannurotan ti arkibo</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">I-compress dagiti daan a retrato ti MMS</string>
     <string name="settings_auto_compress_summary">Maminsan iti inaldaw, i-encode manen dagiti retrato iti MMS a natataengan ngem 30 nga aldaw kas babbabassit a JPEG</string>
     <string name="storage_chat_photos">Dagiti ladawan: %1$d · %2$s (mabalin a maikompresion)</string>
+    <string name="archive_search_hint">Agbirok iti arkibo</string>
+    <string name="archive_search_empty">Awan ti nasarakan iti archive</string>
+    <string name="trash_clear_all">Empty basura</string>
+    <string name="trash_clear_confirm_title">Empty ti basura?</string>
+    <string name="trash_clear_confirm_text">Amin a nabura a chat ket maikkat a permanente. Saanda a maisubli.</string>
+    <string name="trash_clear_confirm">Ubbaw</string>
+    <string name="trash_cleared">Naikkat ti basura</string>
+    <string name="media_save_selected">I-save iti galeria</string>
+    <string name="media_saved_count">Naidulin a ladawan: %1$d</string>
+    <string name="media_save_failed">Saan a maka-save kadagiti retrato</string>
+    <string name="notification_channel_backup">Dagiti palagip ti backup</string>
+    <string name="notification_backup_title">Nabayagen ti backup</string>
+    <string name="notification_backup_overdue_text">Awan ti baro a backup para iti %1$d nga aldaw. Kitaen ti folder ken dagiti setting ti backup.</string>
+    <string name="notification_backup_failed_text">Napaay ti naudi a panangpadas iti backup. Kitaen ti folder ken nawaya nga espasio.</string>
+    <string name="repeat_weekdays">Aldaw ti lawas</string>
 </resources>

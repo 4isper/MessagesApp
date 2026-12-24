@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Maliw</string>
     <string name="search_save_filter">Ket filta</string>
     <string name="search_remove_filter">Gol oko filta ma oserit</string>
-    <string name="search_operators_hint">Jotich: kowuok e:, nigi:gik ma oriw, ok osomo, bang\':Higa-MM-DD, kapok:Higa-MM-DD</string>
+    <string name="search_operators_hint">Jotich: kowuok:, folda:, nigi:gik ma oriw, nigi:picha, pok osomo, nigi sulwe, bang’:higa-mm-DD, kapok:Higa-MM-DD</string>
     <string name="settings_archive_rules_title">Chike mag kano gik machon</string>
     <string name="settings_archive_rules_summary">Ket ote mabiro ka itiyo gi namba mar mask kata wach maduong’</string>
     <string name="archive_rules_title">Chike mag kano gik machon</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Dik piche machon mag MMS</string>
     <string name="settings_auto_compress_summary">Dichiel e odiechieng’, ket kendo piche ma ni e MMS mosekalo ndalo 30 kaka JPEG matindo</string>
     <string name="storage_chat_photos">Pichni: %1$d · %2$s (inyalo keto matin)</string>
+    <string name="archive_search_hint">Many kar keno</string>
+    <string name="archive_search_empty">Onge gima oyudre e kar keno</string>
+    <string name="trash_clear_all">Yugi ma nono</string>
+    <string name="trash_clear_confirm_title">Yugi ma nono?</string>
+    <string name="trash_clear_confirm_text">Chat duto ma oseruchi ibiro gol nyaka chieng’. Ok ginyal dwokogi kendo.</string>
+    <string name="trash_clear_confirm">Ni nono</string>
+    <string name="trash_cleared">Ogolo yugi</string>
+    <string name="media_save_selected">Ket e galeri</string>
+    <string name="media_saved_count">Pichni morit: %1$d</string>
+    <string name="media_save_failed">Ok nyal kano pichni</string>
+    <string name="notification_channel_backup">Paro mag rito</string>
+    <string name="notification_backup_title">Bekap osekalo mar kinde</string>
+    <string name="notification_backup_overdue_text">Onge rito manyien kuom ndalo %1$d. Rang’ folda kod kaka iketo bekap.</string>
+    <string name="notification_backup_failed_text">Tem mogik mar rito gik moko ne ok odhi maber. Rang folda kod thuolo ma onge gimoro.</string>
+    <string name="repeat_weekdays">Odiechienge mag juma</string>
 </resources>

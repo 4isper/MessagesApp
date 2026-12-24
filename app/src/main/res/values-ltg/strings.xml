@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Skaidrs</string>
     <string name="search_save_filter">Saglobuot filtru</string>
     <string name="search_remove_filter">Izjimt saglobuotū filtru .</string>
-    <string name="search_operators_hint">Operatori: nu:, ir:pīlykums, ir:nalaseits, piec:GGG-MM-DD, pyrma:GGG-MM-DD</string>
+    <string name="search_operators_hint">Operatori: nu:, mape:, ir:pīlykums, ir:foto, ir:naskaiteits, ir:zvaigznis, piec:GGG-MM-DD, pyrma:GGG-MM-DD</string>
     <string name="settings_archive_rules_title">Arhiva nūsacejumi .</string>
     <string name="settings_archive_rules_summary">Īnuokūšūs ziņuojumus arhivēt piec skaitļu maskys voi atslāgys vuorda .</string>
     <string name="archive_rules_title">Arhiva nūsacejumi .</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Saspīst vacuos MMS fotografejis .</string>
     <string name="settings_auto_compress_summary">Reizi dīnā puorkodej fotografejis MMS, kas ir vacuokys par 30 dīnom, kai mozuokus JPEG .</string>
     <string name="storage_chat_photos">Foto: %1$d · %2$s (var saspīst)</string>
+    <string name="archive_search_hint">Meklēt arhivā .</string>
+    <string name="archive_search_empty">Arhivā nikuo naatroda .</string>
+    <string name="trash_clear_all">Tukšys atkrytumu dūbis .</string>
+    <string name="trash_clear_confirm_title">Tukšys atkrytumu dūbis?</string>
+    <string name="trash_clear_confirm_text">Vysys izdzāstuos čatys tiks izjimtys iz vysim laikim. Tūs navar atjaunuot.</string>
+    <string name="trash_clear_confirm">Tukšs</string>
+    <string name="trash_cleared">Atkrytumi nūteireiti</string>
+    <string name="media_save_selected">Saglobuot galerejā .</string>
+    <string name="media_saved_count">Saglobuotys fotografejis: %1$d</string>
+    <string name="media_save_failed">Navarēja saglobuot fotografejis .</string>
+    <string name="notification_channel_backup">Dubļuošonys atguodynuojumi</string>
+    <string name="notification_backup_title">100 doc#1159 Dubliejums ir nūvacuojs .</string>
+    <string name="notification_backup_overdue_text">Nav jauna dubliejuma %1$d dīnom. Pārbaudi mapes un dubliejuma īstatejumus.</string>
+    <string name="notification_backup_failed_text">Pādejais rezervis mieginuojums naizadeve. Pārbaudi mapeiti un breivu vītu.</string>
+    <string name="repeat_weekdays">Dorba dīnys</string>
 </resources>

@@ -19,6 +19,7 @@ object AutoBackupAlarmScheduler {
         val pending = pendingIntent(context)
         if (intervalDays <= 0) {
             alarm.cancel(pending)
+            AutoBackupNotifier.cancel(context)
             return
         }
         alarm.setAndAllowWhileIdle(

@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Duidelik</string>
     <string name="search_save_filter">Stoor filter</string>
     <string name="search_remove_filter">Verwyder gestoorde filter</string>
-    <string name="search_operators_hint">Operateurs: van:, het:aanhangsel, is:ongelees, na:JJJJ-MM-DD, voor:JJJJ-MM-DD</string>
+    <string name="search_operators_hint">Operateurs: van:, lêergids:, het:aanhangsel, het:foto, is:ongelees, is:ster, na:JJJJ-MM-DD, voor:JJJJ-MM-DD</string>
     <string name="settings_archive_rules_title">Argiefreëls</string>
     <string name="settings_archive_rules_summary">Argiveer inkomende boodskappe volgens nommermasker of sleutelwoord</string>
     <string name="archive_rules_title">Argiefreëls</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Druk ou MMS-foto\'s saam</string>
     <string name="settings_auto_compress_summary">Herkodeer foto\'s een keer per dag in MMS ouer as 30 dae as kleiner JPEG\'s</string>
     <string name="storage_chat_photos">Foto\'s: %1$d · %2$s (kan saamgepers word)</string>
+    <string name="archive_search_hint">Soek argief</string>
+    <string name="archive_search_empty">Niks in die argief gevind nie</string>
+    <string name="trash_clear_all">Leë asblik</string>
+    <string name="trash_clear_confirm_title">Leë asblik?</string>
+    <string name="trash_clear_confirm_text">Alle geskrap kletse sal permanent verwyder word. Hulle kan nie herstel word nie.</string>
+    <string name="trash_clear_confirm">Leeg</string>
+    <string name="trash_cleared">Asblik skoongemaak</string>
+    <string name="media_save_selected">Stoor na gallery</string>
+    <string name="media_saved_count">Gestoorde foto\'s: %1$d</string>
+    <string name="media_save_failed">Kon nie foto\'s stoor nie</string>
+    <string name="notification_channel_backup">Rugsteun-herinneringe</string>
+    <string name="notification_backup_title">Rugsteun is verouderd</string>
+    <string name="notification_backup_overdue_text">Geen nuwe rugsteun vir %1$d dae nie. Gaan die gids- en rugsteuninstellings na.</string>
+    <string name="notification_backup_failed_text">Die laaste rugsteunpoging het misluk. Gaan die gids na en vrye spasie.</string>
+    <string name="repeat_weekdays">Weeksdae</string>
 </resources>

@@ -49,6 +49,8 @@ class TrashTest {
             removed += id
         }
 
+        override suspend fun removeAll() = Unit
+
         override suspend fun prune(nowMillis: Long) {
             pruned += nowMillis
         }

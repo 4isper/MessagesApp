@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">წმინდა</string>
     <string name="search_save_filter">ფილტრის შენახვა</string>
     <string name="search_remove_filter">ამოიღეთ შენახული ფილტრი</string>
-    <string name="search_operators_hint">ოპერატორები: from:, აქვს:დანართი, არის:წაკითხული, შემდეგ:YYYY-MM-DD, ადრე:YYYY-MM-DD</string>
+    <string name="search_operators_hint">ოპერატორები: from:, საქაღალდე:, აქვს:დანართი, აქვს:ფოტო, არის: წაუკითხავი, არის:ვარსკვლავიანი, შემდეგ: წწწწ-თმ-დდ, ადრე: წწწწ-თმ-დდ</string>
     <string name="settings_archive_rules_title">არქივის წესები</string>
     <string name="settings_archive_rules_summary">დაარქივეთ შემომავალი შეტყობინებები ნომრის ნიღბის ან საკვანძო სიტყვის მიხედვით</string>
     <string name="archive_rules_title">არქივის წესები</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">შეკუმშოს ძველი MMS ფოტოები</string>
     <string name="settings_auto_compress_summary">დღეში ერთხელ, ხელახლა დაშიფრეთ ფოტოები MMS-ში 30 დღეზე მეტი ხნის განმავლობაში, როგორც პატარა JPEG</string>
     <string name="storage_chat_photos">ფოტოები: %1$d · %2$s (შეიძლება შეკუმშვა)</string>
+    <string name="archive_search_hint">არქივის ძიება</string>
+    <string name="archive_search_empty">არქივში არაფერია ნაპოვნი</string>
+    <string name="trash_clear_all">დაცარიელეთ ნაგავი</string>
+    <string name="trash_clear_confirm_title">დაცარიელდეს ნაგავი?</string>
+    <string name="trash_clear_confirm_text">ყველა წაშლილი ჩატი სამუდამოდ წაიშლება. მათი აღდგენა შეუძლებელია.</string>
+    <string name="trash_clear_confirm">ცარიელი</string>
+    <string name="trash_cleared">ნაგავი გასუფთავდა</string>
+    <string name="media_save_selected">შენახვა გალერეაში</string>
+    <string name="media_saved_count">შენახული ფოტოები: %1$d</string>
+    <string name="media_save_failed">ფოტოების შენახვა ვერ მოხერხდა</string>
+    <string name="notification_channel_backup">სარეზერვო შეხსენებები</string>
+    <string name="notification_backup_title">სარეზერვო ასლი მოძველებულია</string>
+    <string name="notification_backup_overdue_text">ახალი სარეზერვო ასლი არ არის %1$d დღის განმავლობაში. შეამოწმეთ საქაღალდე და სარეზერვო პარამეტრები.</string>
+    <string name="notification_backup_failed_text">ბოლო სარეზერვო მცდელობა ვერ მოხერხდა. შეამოწმეთ საქაღალდე და თავისუფალი ადგილი.</string>
+    <string name="repeat_weekdays">სამუშაო დღეები</string>
 </resources>

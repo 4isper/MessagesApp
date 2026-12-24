@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Təmiz</string>
     <string name="search_save_filter">Filtri saxla</string>
     <string name="search_remove_filter">Saxlanmış filtri silin</string>
-    <string name="search_operators_hint">Operatorlar: from:, var:qoşma, is:oxunmamış, sonra:YYYY-MM-GG, əvvəl:YYYY-AA-GG</string>
+    <string name="search_operators_hint">Operatorlar: from:, qovluq:, var:qoşma, var:foto, is:oxunmamış, is:ulduzlu, sonra:YYYY-AA-GG, əvvəl:YYYY-AA-GG</string>
     <string name="settings_archive_rules_title">Arxiv qaydaları</string>
     <string name="settings_archive_rules_summary">Nömrə maskası və ya açar sözlə daxil olan mesajları arxivləşdirin</string>
     <string name="archive_rules_title">Arxiv qaydaları</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Köhnə MMS şəkillərini sıxın</string>
     <string name="settings_auto_compress_summary">Gündə bir dəfə MMS-də 30 gündən köhnə fotoşəkilləri daha kiçik JPEG formatında yenidən kodlayın</string>
     <string name="storage_chat_photos">Fotolar: %1$d · %2$s (sıxılmış ola bilər)</string>
+    <string name="archive_search_hint">Axtarış arxivi</string>
+    <string name="archive_search_empty">Arxivdə heç nə tapılmadı</string>
+    <string name="trash_clear_all">Zibil qutusunu boşaltın</string>
+    <string name="trash_clear_confirm_title">Zibil qutusu boşalsın?</string>
+    <string name="trash_clear_confirm_text">Bütün silinmiş söhbətlər həmişəlik silinəcək. Onları bərpa etmək mümkün deyil.</string>
+    <string name="trash_clear_confirm">Boş</string>
+    <string name="trash_cleared">Zibil qutusu təmizləndi</string>
+    <string name="media_save_selected">Qalereyada yadda saxlayın</string>
+    <string name="media_saved_count">Yadda saxlanmış fotolar: %1$d</string>
+    <string name="media_save_failed">Fotoları saxlamaq mümkün olmadı</string>
+    <string name="notification_channel_backup">Yedək xatırlatmaları</string>
+    <string name="notification_backup_title">Yedəkləmə vaxtı keçmişdir</string>
+    <string name="notification_backup_overdue_text">%1$d gün ərzində yeni yedəkləmə yoxdur. Qovluq və ehtiyat nüsxə parametrlərini yoxlayın.</string>
+    <string name="notification_backup_failed_text">Son yedəkləmə cəhdi uğursuz oldu. Qovluğu və boş yeri yoxlayın.</string>
+    <string name="repeat_weekdays">Həftə içi</string>
 </resources>

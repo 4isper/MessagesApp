@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">ਸਾਫ਼</string>
     <string name="search_save_filter">ਫਿਲਟਰ ਸੁਰੱਖਿਅਤ ਕਰੋ</string>
     <string name="search_remove_filter">ਸੁਰੱਖਿਅਤ ਕੀਤੇ ਫਿਲਟਰ ਨੂੰ ਹਟਾਓ</string>
-    <string name="search_operators_hint">ਓਪਰੇਟਰ: ਤੋਂ:, ਹੈ:ਅਟੈਚਮੈਂਟ, ਹੈ:ਅਨਪੜ੍ਹ, ਬਾਅਦ:YYYY-MM-DD, ਪਹਿਲਾਂ:YYYY-MM-DD</string>
+    <string name="search_operators_hint">ਓਪਰੇਟਰ: ਤੋਂ:, ਫੋਲਡਰ:, ਕੋਲ:ਅਟੈਚਮੈਂਟ, ਹੈ:ਫੋਟੋ, ਹੈ:ਅਨਪੜ੍ਹ, ਹੈ:ਤਾਰਾਬੱਧ, ਬਾਅਦ:YYYY-MM-DD, ਪਹਿਲਾਂ:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">ਪੁਰਾਲੇਖ ਨਿਯਮ</string>
     <string name="settings_archive_rules_summary">ਨੰਬਰ ਮਾਸਕ ਜਾਂ ਕੀਵਰਡ ਦੁਆਰਾ ਆਉਣ ਵਾਲੇ ਸੁਨੇਹਿਆਂ ਨੂੰ ਆਰਕਾਈਵ ਕਰੋ</string>
     <string name="archive_rules_title">ਪੁਰਾਲੇਖ ਨਿਯਮ</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">ਪੁਰਾਣੀਆਂ MMS ਫੋਟੋਆਂ ਨੂੰ ਸੰਕੁਚਿਤ ਕਰੋ</string>
     <string name="settings_auto_compress_summary">ਦਿਨ ਵਿੱਚ ਇੱਕ ਵਾਰ, ਛੋਟੇ JPEGs ਦੇ ਰੂਪ ਵਿੱਚ 30 ਦਿਨਾਂ ਤੋਂ ਪੁਰਾਣੇ MMS ਵਿੱਚ ਫੋਟੋਆਂ ਨੂੰ ਮੁੜ-ਏਨਕੋਡ ਕਰੋ</string>
     <string name="storage_chat_photos">ਫ਼ੋਟੋਆਂ: %1$d · %2$s (ਸੰਕੁਚਿਤ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ)</string>
+    <string name="archive_search_hint">ਪੁਰਾਲੇਖ ਖੋਜੋ</string>
+    <string name="archive_search_empty">ਆਰਕਾਈਵ ਵਿੱਚ ਕੁਝ ਨਹੀਂ ਮਿਲਿਆ</string>
+    <string name="trash_clear_all">ਰੱਦੀ ਖਾਲੀ ਕਰੋ</string>
+    <string name="trash_clear_confirm_title">ਰੱਦੀ ਨੂੰ ਖਾਲੀ ਕਰਨਾ ਹੈ?</string>
+    <string name="trash_clear_confirm_text">ਸਾਰੀਆਂ ਮਿਟਾਈਆਂ ਗਈਆਂ ਚੈਟਾਂ ਨੂੰ ਪੱਕੇ ਤੌਰ \'ਤੇ ਹਟਾ ਦਿੱਤਾ ਜਾਵੇਗਾ। ਉਹਨਾਂ ਨੂੰ ਬਹਾਲ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ।</string>
+    <string name="trash_clear_confirm">ਖਾਲੀ</string>
+    <string name="trash_cleared">ਰੱਦੀ ਸਾਫ਼ ਕੀਤੀ ਗਈ</string>
+    <string name="media_save_selected">ਗੈਲਰੀ ਵਿੱਚ ਸੁਰੱਖਿਅਤ ਕਰੋ</string>
+    <string name="media_saved_count">ਸੁਰੱਖਿਅਤ ਕੀਤੀਆਂ ਫੋਟੋਆਂ: %1$d</string>
+    <string name="media_save_failed">ਫ਼ੋਟੋਆਂ ਨੂੰ ਰੱਖਿਅਤ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ</string>
+    <string name="notification_channel_backup">ਬੈਕਅੱਪ ਰੀਮਾਈਂਡਰ</string>
+    <string name="notification_backup_title">ਬੈਕਅੱਪ ਪੁਰਾਣਾ ਹੈ</string>
+    <string name="notification_backup_overdue_text">%1$d ਦਿਨਾਂ ਲਈ ਕੋਈ ਨਵਾਂ ਬੈਕਅੱਪ ਨਹੀਂ। ਫੋਲਡਰ ਅਤੇ ਬੈਕਅੱਪ ਸੈਟਿੰਗਜ਼ ਦੀ ਜਾਂਚ ਕਰੋ।</string>
+    <string name="notification_backup_failed_text">ਆਖਰੀ ਬੈਕਅੱਪ ਕੋਸ਼ਿਸ਼ ਅਸਫਲ ਰਹੀ। ਫੋਲਡਰ ਅਤੇ ਖਾਲੀ ਥਾਂ ਦੀ ਜਾਂਚ ਕਰੋ।</string>
+    <string name="repeat_weekdays">ਹਫ਼ਤੇ ਦੇ ਦਿਨ</string>
 </resources>

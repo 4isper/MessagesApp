@@ -6,6 +6,7 @@ import android.content.Intent
 import android.util.Log
 import com.m4isper.messagesapp.MessagesApplication
 import com.m4isper.messagesapp.presentation.backup.AutoBackupAlarmScheduler
+import com.m4isper.messagesapp.presentation.backup.AutoBackupNotifier
 import com.m4isper.messagesapp.presentation.retention.RetentionAlarmScheduler
 import com.m4isper.messagesapp.presentation.snooze.SnoozeAlarmScheduler
 import kotlinx.coroutines.CoroutineScope
@@ -42,6 +43,7 @@ class ScheduledSendBootReceiver : BroadcastReceiver() {
                 RetentionAlarmScheduler.schedule(application)
                 val settings = application.appGraph.observeSettings().first()
                 AutoBackupAlarmScheduler.schedule(application, settings.autoBackupIntervalDays)
+                AutoBackupNotifier.sync(application, settings)
             } catch (e: Exception) {
                 Log.e(TAG, "Couldn't restore scheduled messages", e)
             } finally {

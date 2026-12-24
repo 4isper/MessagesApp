@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Biunvuika</string>
     <string name="search_save_filter">Lama tshikebelu</string>
     <string name="search_remove_filter">Umbusha tshintu tshilama</string>
-    <string name="search_operators_hint">Bena mudimu: ku:, udi ne:tshilaminu, udi:kayi mubala, panyima pa:YYYY-MM-DD, kumpala kua:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Bena mudimu: kumbukila ku:, tshilaminu:, tshidi ne:tshilaminu, tshidi ne:tshimfuanyi, tshidi:tshiyi tshibala, tshidi:tshia mitoto, panyima pa:YYYY-MM-DD, kumpala kua:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Mikenji ya malu a kale</string>
     <string name="settings_archive_rules_summary">Lama mesaje adi afika bilondeshile nomba anyi muaku wa pa muanda</string>
     <string name="archive_rules_title">Mikenji ya malu a kale</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Fina binjinjimbi bia kale bia MMS</string>
     <string name="settings_auto_compress_summary">Musangu umua ku dituku, funda kabidi foto idi mu MMS idi ne matuku mapite pa 30 bu JPEG mikese</string>
     <string name="storage_chat_photos">Mafoto: %1$d · %2$s (udi mua kuikala mufina)</string>
+    <string name="archive_search_hint">Keba bintu bia kale</string>
+    <string name="archive_search_empty">Kakuena tshintu tshipeta mu tshilaminu tshia bintu to</string>
+    <string name="trash_clear_all">Bukoya butupu</string>
+    <string name="trash_clear_confirm_title">Bukoya bua tshianana anyi?</string>
+    <string name="trash_clear_confirm_text">Malu onso adibu bafute neajimijibue bua kashidi. Kabena mua kupingajibua to.</string>
+    <string name="trash_clear_confirm">Mutupu</string>
+    <string name="trash_cleared">Bukoya bumbushibue</string>
+    <string name="media_save_selected">Lama mu tshilaminu tshia bintu</string>
+    <string name="media_saved_count">Bimfuanyi bilama: %1$d</string>
+    <string name="media_save_failed">Katuena mua kulama foto to</string>
+    <string name="notification_channel_backup">Bivulukilu bia kulama</string>
+    <string name="notification_backup_title">Tshilaminu tshia bintu tshikadi tshipita matuku</string>
+    <string name="notification_backup_overdue_text">Kakuena tshilaminu tshipiatshipia tshia matuku %1$d to. Tangila kazubu ne mishindu ya dilama.</string>
+    <string name="notification_backup_failed_text">Diteta dia ndekelu dia kulama diakapanga. Tangila kazubu ne muaba udi kauyi ne tshintu.</string>
+    <string name="repeat_weekdays">Matuku a lumingu</string>
 </resources>

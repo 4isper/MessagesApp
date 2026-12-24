@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Savasava</string>
     <string name="search_save_filter">Maroroya na filita</string>
     <string name="search_remove_filter">Kauta laivi na filita maroroi</string>
-    <string name="search_operators_hint">Operadores: desde:, tiene:adjunto, es:no leído, después de:AAA-MM-DD, antes:AAA-MM-DD</string>
+    <string name="search_operators_hint">Operadores: desde:, carpeta:, tiene: adjunto, tiene: foto, está: no leído, está: marcado, después de: AAA-MM-DD, antes: AAA-MM-DD</string>
     <string name="settings_archive_rules_title">Lawa ni maroroi</string>
     <string name="settings_archive_rules_summary">Maroroya na itukutuku e curu mai ena naba ni matavulo se vosa bibi</string>
     <string name="archive_rules_title">Lawa ni maroroi</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Vakabira na itaba makawa ni MMS</string>
     <string name="settings_auto_compress_summary">Vakadua ena dua na siga, vakacuruma tale na itaba ena MMS makawa cake mai na 30 na siga me vaka na JPEGs lailai .</string>
     <string name="storage_chat_photos">Na itaba: %1$d · %2$s (e rawa ni vakamalumalumutaki)</string>
+    <string name="archive_search_hint">Vakasaqara na itukutuku makawa</string>
+    <string name="archive_search_empty">E sega ni kune e dua na ka ena maroroi</string>
+    <string name="trash_clear_all">Lala na benu</string>
+    <string name="trash_clear_confirm_title">Benu lala?</string>
+    <string name="trash_clear_confirm_text">Na veitalanoa kece e bokoci ena kau tani vakadua. Era sega ni rawa ni vakalesui mai.</string>
+    <string name="trash_clear_confirm">Lala</string>
+    <string name="trash_cleared">Sa vakasavasavataki na benu</string>
+    <string name="media_save_selected">Maroroya ki na galeri</string>
+    <string name="media_saved_count">Na itaba maroroi: %1$d</string>
+    <string name="media_save_failed">Sega ni rawa ni maroroi na itaba</string>
+    <string name="notification_channel_backup">Veivakananumi ni vakalesui mai</string>
+    <string name="notification_backup_title">Sa oti na gauna ni vakalesui mai</string>
+    <string name="notification_backup_overdue_text">Sega ni dua na itukutuku vou me baleta na %1$d siga. Raica na folda kei na ituvatuva ni vakasukasuka.</string>
+    <string name="notification_backup_failed_text">Na iotioti ni sasaga ni veivakabulabulataki e sega ni rawa. Raica na folder kei na vanua galala.</string>
+    <string name="repeat_weekdays">Siga ni macawa</string>
 </resources>

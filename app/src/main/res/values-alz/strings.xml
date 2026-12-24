@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Maleng</string>
     <string name="search_save_filter">Gwok filter</string>
     <string name="search_remove_filter">Woth filter ma jugwoko</string>
-    <string name="search_operators_hint">Jutic: kud i:, utiye ku:lembe, utiye:jukwanu ngo, ingey:YYYY-MM-DD, mapodi:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Jutic: kud i:, folder:, utiye:piny, utiye:cal, utiye:unread, utiye:starred, ingey:YYYY-MM-DD, mapodi:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Cik mi gwoko piny macon</string>
     <string name="settings_archive_rules_summary">Gwok lembe ma bino ku namba mask nyo keyword</string>
     <string name="archive_rules_title">Cik mi gwoko piny macon</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Dii cal pa MMS macon</string>
     <string name="settings_auto_compress_summary">Wang acel kubang ceng, dwoko cal i MMS ma kadho nindu 30 calu JPEGs ma nok</string>
     <string name="storage_chat_photos">Cal: %1$d · %2$s (copo bedu ma nyai)</string>
+    <string name="archive_search_hint">Sayu ka gwoko piny macon</string>
+    <string name="archive_search_empty">Piny moko epe ma junwango i kagwoko piny macon</string>
+    <string name="trash_clear_all">Otur ma utu</string>
+    <string name="trash_clear_confirm_title">Otur ma utu?</string>
+    <string name="trash_clear_confirm_text">Wec ceke maju jwigo jubi jwigo woko rondo ku rondo. Gicopo dwoko ngo.</string>
+    <string name="trash_clear_confirm">Upe</string>
+    <string name="trash_cleared">Juyiko yugi</string>
+    <string name="media_save_selected">Gwok i gallery</string>
+    <string name="media_saved_count">Cal ma jugwoko: %1$d</string>
+    <string name="media_save_failed">Acopo gwoko ngo cal</string>
+    <string name="notification_channel_backup">Poyo wic mi gwoko piny</string>
+    <string name="notification_backup_title">Backup uthum kare pare</string>
+    <string name="notification_backup_overdue_text">Backup manyen epe pi %1$d nindu. Nen folda man kabedo mi gwoko piny.</string>
+    <string name="notification_backup_failed_text">Tembe mi gwoko piny ma tok cen upodhu. Nen folda man kabedo ma oling.</string>
+    <string name="repeat_weekdays">Nindu mi yenga</string>
 </resources>

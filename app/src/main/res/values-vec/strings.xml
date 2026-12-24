@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Ciaro</string>
     <string name="search_save_filter">Salva el filtro</string>
     <string name="search_remove_filter">Cava el filtro salvà</string>
-    <string name="search_operators_hint">Operatori: da:, ha:anlegato, è:unread, dopo:AAAA-MM-DD, prima:AAAA-MM-DD</string>
+    <string name="search_operators_hint">Operatori: da:, cartella:, has:attachment, ha:foto, è:unread, è:starred, dopo:AAAA-MM-DD, prima:AAAA-MM-DD</string>
     <string name="settings_archive_rules_title">Regołe de archivio</string>
     <string name="settings_archive_rules_summary">Archivià i mesaji in entrata par màscara o paroła ciave</string>
     <string name="archive_rules_title">Regołe de archivio</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Conprime łe vecie foto MMS</string>
     <string name="settings_auto_compress_summary">Na volta al dì, codifica da novo łe foto in MMS pì vecie de 30 dì come JPEG pì picołi</string>
     <string name="storage_chat_photos">Foto: %1$d · %2$s (se pol esar conpreso)</string>
+    <string name="archive_search_hint">Serca archivio</string>
+    <string name="archive_search_empty">No ghe xe gnente catà inte l’archivio</string>
+    <string name="trash_clear_all">Svoda ła spazatura</string>
+    <string name="trash_clear_confirm_title">Łe spazature vodo?</string>
+    <string name="trash_clear_confirm_text">Tute łe ciacołe cancełae łe sarà rimosse par senpre. No i pol esar restaurai.</string>
+    <string name="trash_clear_confirm">Vodo</string>
+    <string name="trash_cleared">Netà ła spazatura</string>
+    <string name="media_save_selected">Salva in gałeria</string>
+    <string name="media_saved_count">Foto salvàe: %1$d</string>
+    <string name="media_save_failed">No se pol salvar foto</string>
+    <string name="notification_channel_backup">Promoria de backup</string>
+    <string name="notification_backup_title">El backup xe vecio</string>
+    <string name="notification_backup_overdue_text">Nisun novo backup par %1$d dì. Controla ła cartèła e łe inpostasion del backup.</string>
+    <string name="notification_backup_failed_text">L\'ultimo tentativo de backup xe falìo. Verifica la cartella e spazio libero.</string>
+    <string name="repeat_weekdays">Giorni de ła setimana</string>
 </resources>

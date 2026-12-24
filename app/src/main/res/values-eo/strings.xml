@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Klara</string>
     <string name="search_save_filter">Konservu filtrilon</string>
     <string name="search_remove_filter">Forigu konservitan filtrilon</string>
-    <string name="search_operators_hint">Operaciantoj: de:, havas:aldonaĵo, estas:nelegita, post:JJAA-MM-JJ, antaŭ:JJAA-MM-JJ</string>
+    <string name="search_operators_hint">Operaciantoj: de:, dosierujo:, havas:aldonaĵo, havas:foton, estas:nelegita, estas:stelita, post:JJAA-MM-JJ, antaŭ:JJAA-MM-JJ</string>
     <string name="settings_archive_rules_title">Arkivaj reguloj</string>
     <string name="settings_archive_rules_summary">Arkivu envenantajn mesaĝojn per numero-masko aŭ ŝlosilvorto</string>
     <string name="archive_rules_title">Arkivaj reguloj</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Kunpremu malnovajn MMS-fotojn</string>
     <string name="settings_auto_compress_summary">Unufoje tage, rekodu fotojn en MMS pli aĝaj ol 30 tagoj kiel pli malgrandaj JPEG-oj</string>
     <string name="storage_chat_photos">Fotoj: %1$d · %2$s (povas esti kunpremitaj)</string>
+    <string name="archive_search_hint">Serĉu arkivon</string>
+    <string name="archive_search_empty">Nenio trovita en la arkivo</string>
+    <string name="trash_clear_all">Malplena rubujo</string>
+    <string name="trash_clear_confirm_title">Malplena rubujo?</string>
+    <string name="trash_clear_confirm_text">Ĉiuj forigitaj babilejoj estos forigitaj konstante. Ili ne povas esti restarigitaj.</string>
+    <string name="trash_clear_confirm">Malplena</string>
+    <string name="trash_cleared">Rubujo forigita</string>
+    <string name="media_save_selected">Konservu al galerio</string>
+    <string name="media_saved_count">Konservitaj fotoj: %1$d</string>
+    <string name="media_save_failed">Ne eblis konservi fotojn</string>
+    <string name="notification_channel_backup">Rezervaj memorigiloj</string>
+    <string name="notification_backup_title">Rezervo estas malaktuala</string>
+    <string name="notification_backup_overdue_text">Neniu nova sekurkopio dum %1$d tagoj. Kontrolu la dosierujon kaj rezervajn agordojn.</string>
+    <string name="notification_backup_failed_text">La lasta rezerva provo malsukcesis. Kontrolu la dosierujon kaj liberan spacon.</string>
+    <string name="repeat_weekdays">Labortagoj</string>
 </resources>

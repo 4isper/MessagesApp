@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">လၢင်ႉ</string>
     <string name="search_save_filter">သိမ်းဝႆႉ ၶိူင်ႈထတ်း</string>
     <string name="search_remove_filter">ဢဝ်ဢွၵ်ႇပႅတ်ႈ ၶိူင်ႈထတ်းဢၼ်သိမ်းဝႆႉ</string>
-    <string name="search_operators_hint">ၽူႈႁဵတ်းၵၢၼ်: လုၵ်ႉတီႈ:, မီး:တၢင်ႇဝႆႉ, ပဵၼ်:ဢမ်ႇလႆႈလူ, ဝၢႆး:ပီႊပီႊ-MM-DD, ဢွၼ်တၢင်း:ပီႊပီႊ-MM-DD</string>
+    <string name="search_operators_hint">ၽူႈႁဵတ်းၵၢၼ်: လုၵ်ႉတီႈ:, ၽူဝ်ႇတႃႇ:, မီး:ဢၼ်ၸပ်းဝႆႉ, မီး:ၶႅပ်းႁၢင်ႈ, ဢမ်ႇ:ပႆႇလူ, မီး:လၢဝ်, ဝၢႆး:YYYY-MM-DD, ဢွၼ်တၢင်း:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">ပၵ်းပိူင်ႁူင်းသိမ်းလိၵ်ႈ</string>
     <string name="settings_archive_rules_summary">သိမ်းဝႆႉ ၶေႃႈၵႂၢမ်း ဢၼ်ၶဝ်ႈမႃး လူၺ်ႈ တူဝ်ၼပ်ႉ ဢမ်ႇၼၼ် ၶေႃႈၵႂၢမ်း ဢၼ်လမ်ႇလွင်ႈ</string>
     <string name="archive_rules_title">ပၵ်းပိူင်ႁူင်းသိမ်းလိၵ်ႈ</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">ၶွတ်ႇၽွတ်ႈၶႅပ်းႁၢင်ႈ MMSၵဝ်ႇ</string>
     <string name="settings_auto_compress_summary">ၼိုင်ႈဝၼ်းၼိုင်ႈပွၵ်ႈ ၶိုၼ်းဢဝ်ၶႅပ်းႁၢင်ႈ ဢၼ်မီးၼႂ်း MMS ဢၼ်ၵဝ်ႇလိူဝ် 30 ဝၼ်းၼၼ်ႉ ႁဵတ်းပဵၼ် JPEG ဢၼ်လဵၵ်ႉလဵၵ်ႉ</string>
     <string name="storage_chat_photos">ၶႅပ်းႁၢင်ႈ: %1$d · %2$s (ၸၢင်ႈၶွတ်ႇၽွတ်ႈလႆႈ)</string>
+    <string name="archive_search_hint">သွၵ်ႈႁႃ ႁူင်းလိၵ်ႈ</string>
+    <string name="archive_search_empty">ဢမ်ႇႁၼ်သင်ၼႂ်းႁူင်းသိမ်းလိၵ်ႈ</string>
+    <string name="trash_clear_all">ယုၵ်းယၢၵ်းပဝ်ႇ</string>
+    <string name="trash_clear_confirm_title">ယုၵ်းယၢၵ်းပဝ်ႇႁႃႉ?</string>
+    <string name="trash_clear_confirm_text">ၶေႃႈၵႂၢမ်းဢၼ်မွတ်ႇပႅတ်ႈတင်းမူတ်းၼၼ်ႉ တေဢဝ်ဢွၵ်ႇပႅတ်ႈတႃႇသေႇ။ ဢမ်ႇၸၢင်ႈၶိုၼ်းမႄးလႆႈ။</string>
+    <string name="trash_clear_confirm">ပဝ်ႇ</string>
+    <string name="trash_cleared">ၽဵဝ်ႈပႅတ်ႈယုၵ်းယၢၵ်း</string>
+    <string name="media_save_selected">သိမ်းဝႆႉၼႂ်းႁွင်ႈၼႄ</string>
+    <string name="media_saved_count">ၶႅပ်းႁၢင်ႈဢၼ်သိမ်းဝႆႉ: %1$d</string>
+    <string name="media_save_failed">သိမ်းၶႅပ်းႁၢင်ႈဢမ်ႇလႆႈ</string>
+    <string name="notification_channel_backup">ၶေႃႈၾၢင်ႉ ဢၼ်ၵမ်ႉထႅမ်</string>
+    <string name="notification_backup_title">Backup ဢမ်ႇၶိုတ်းၵၢပ်ႈယဝ်ႉ</string>
+    <string name="notification_backup_overdue_text">ဢမ်ႇမီး Backup မႂ်ႇ တႃႇ %1$d ဝၼ်း။ တူၺ်းတီႈ Folder လႄႈ လွင်ႈႁဵတ်း Backup မၼ်း။</string>
+    <string name="notification_backup_failed_text">လွင်ႈၶတ်းၸႂ်ႁဵတ်း backup ၵမ်းလိုၼ်းသုတ်း ဢမ်ႇပဵၼ်ၵၢၼ်။ တူၺ်းတီႈ Folder လႄႈ တီႈလွတ်ႈလႅဝ်း။</string>
+    <string name="repeat_weekdays">ဝၼ်းဝူင်ႈ</string>
 </resources>

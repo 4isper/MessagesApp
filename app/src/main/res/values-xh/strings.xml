@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Cacileyo</string>
     <string name="search_save_filter">Gcina isihluzo</string>
     <string name="search_remove_filter">Susa isihluzo esigciniweyo</string>
-    <string name="search_operators_hint">AbaSebenzi: ukusuka:, ine:isiqhoboshelo, si:ayifundwanga, emva kwe:YYYY-MM-DD, phambi:YYYY-MM-DD</string>
+    <string name="search_operators_hint">AbaSebenzi: ukusuka:, incwadi eneenkcukacha:, ine:isiqhoboshelo, sine:ifoto, ayifundwanga, yile:ineenkwenkwezi, emva kwe:YYYY-MM-DD, phambi:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Imithetho yokugcina</string>
     <string name="settings_archive_rules_summary">Gcina imiyalezo engenayo ngenombolo yesigqubuthelo okanye igama elingundoqo</string>
     <string name="archive_rules_title">Imithetho yokugcina</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Cinezela iifoto zeMMS ezindala</string>
     <string name="settings_auto_compress_summary">Kanye ngemini, faka kwakhona iifoto kwi-MMS ezindala kuneentsuku ezingama-30 njengeeJPEG ezincinci</string>
     <string name="storage_chat_photos">Iifoto: %1$d · %2$s (zinokucinezelwa)</string>
+    <string name="archive_search_hint">Phendla indawo yokugcina</string>
+    <string name="archive_search_empty">Akukho nto ifunyenwe kwindawo yokugcina</string>
+    <string name="trash_clear_all">Lahla inkunkuma</string>
+    <string name="trash_clear_confirm_title">Khulula inkunkuma?</string>
+    <string name="trash_clear_confirm_text">Zonke iingxoxo ezicinyiweyo ziya kususwa ngokusisigxina. Azinakubuyiselwa.</string>
+    <string name="trash_clear_confirm">Akunanto</string>
+    <string name="trash_cleared">Inkunkuma isusiwe</string>
+    <string name="media_save_selected">Gcina kwigalari</string>
+    <string name="media_saved_count">Iifoto ezigciniweyo: %1$d</string>
+    <string name="media_save_failed">Ayikwazanga ukugcina iifoto</string>
+    <string name="notification_channel_backup">Gcina izikhumbuzo</string>
+    <string name="notification_backup_title">Ugcino luphelelwe lixesha</string>
+    <string name="notification_backup_overdue_text">Alukho ugcino olutsha lweentsuku ze-%1$d. Jonga isiqulathi seefayili kunye nezicwangciso zogcino.</string>
+    <string name="notification_backup_failed_text">Umzamo wokugqibela wogcino awuphumelelanga. Jonga isiqulathi seefayili kunye nendawo ekhululekileyo.</string>
+    <string name="repeat_weekdays">Ngeentsuku zeveki</string>
 </resources>

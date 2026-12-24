@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Niango yot</string>
     <string name="search_save_filter">Gwok gin ma ki lwongo ni filter</string>
     <string name="search_remove_filter">Kwanyo gin ma ki gwoko ni</string>
-    <string name="search_operators_hint">Lutic: ki:, tye ki:gin ma ki keto, tye:pe ki kwano, ingee:YYYY-MM-DD, ma peya:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Lutic: ki:, folda:, tye:gin ma ki keto, tye:cal, tye:pe ki kwano, tye:lakalatwe, inge:YYYY-MM-DD, ma peya:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Cik me gwoko jami macon</string>
     <string name="settings_archive_rules_summary">Gwok kwena ma bino ki namba ma ki umo kwede onyo lok ma pire tek</string>
     <string name="archive_rules_title">Cik me gwoko jami macon</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Diyo cal macon me MMS</string>
     <string name="settings_auto_compress_summary">I nino acel acel, dwoko cal ma i MMS ma okato nino 30 calo JPEG ma tiino</string>
     <string name="storage_chat_photos">Cal: %1$d · %2$s (ki twero diyo)</string>
+    <string name="archive_search_hint">Yeny ka gwoko jami macon</string>
+    <string name="archive_search_empty">Pe ki nongo gin mo kiken i ka gwoko jami macon</string>
+    <string name="trash_clear_all">Yub ma odong nono</string>
+    <string name="trash_clear_confirm_title">Yugi ma odong nono?</string>
+    <string name="trash_clear_confirm_text">Lok weny ma ki kwanyo ki bi kwanyo woko matwal. Pe kitwero dwoko gi cen.</string>
+    <string name="trash_clear_confirm">Iye nono</string>
+    <string name="trash_cleared">Yugi ki kwanyo woko</string>
+    <string name="media_save_selected">Gwok i ot ma ki nyutu iye cal</string>
+    <string name="media_saved_count">cal ma ki gwoko: %1$d</string>
+    <string name="media_save_failed">Pi twero gwoko cal</string>
+    <string name="notification_channel_backup">Gwoko poyo wic</string>
+    <string name="notification_backup_title">Gin ma ki gwoko ni okato kare ne</string>
+    <string name="notification_backup_overdue_text">Pe tye gin manyen ma ki gwoko pi nino %1$d. Nen ka gwoko jami ki jami ma ki gwoko.</string>
+    <string name="notification_backup_failed_text">Temo me gwoko jami me agiki ni obale. Nen folda ki kabedo ma odong.</string>
+    <string name="repeat_weekdays">Nino me cabit</string>
 </resources>

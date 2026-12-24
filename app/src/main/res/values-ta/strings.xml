@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">தெளிவு</string>
     <string name="search_save_filter">வடிகட்டி சேமிக்கவும்</string>
     <string name="search_remove_filter">சேமித்த வடிகட்டியை அகற்று</string>
-    <string name="search_operators_hint">ஆபரேட்டர்கள்: இருந்து:, உள்ளது: இணைப்பு, படிக்காதது, பின்:YYYY-MM-DD, முன்:YYYY-MM-DD</string>
+    <string name="search_operators_hint">ஆபரேட்டர்கள்: from:, folder:, has:attachment, has:photo, is:unread, is:starred, after:YYYY-MM-DD, முன்:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">காப்பக விதிகள்</string>
     <string name="settings_archive_rules_summary">எண் முகமூடி அல்லது முக்கிய வார்த்தை மூலம் உள்வரும் செய்திகளை காப்பகப்படுத்தவும்</string>
     <string name="archive_rules_title">காப்பக விதிகள்</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">பழைய MMS புகைப்படங்களை சுருக்கவும்</string>
     <string name="settings_auto_compress_summary">ஒரு நாளைக்கு ஒருமுறை, 30 நாட்களுக்கும் மேலான MMSல் உள்ள புகைப்படங்களை சிறிய JPEGகளாக மீண்டும் குறியாக்கம் செய்யுங்கள்</string>
     <string name="storage_chat_photos">புகைப்படங்கள்: %1$d · %2$s (சுருக்கப்படலாம்)</string>
+    <string name="archive_search_hint">காப்பகத்தைத் தேடுங்கள்</string>
+    <string name="archive_search_empty">காப்பகத்தில் எதுவும் கிடைக்கவில்லை</string>
+    <string name="trash_clear_all">காலி குப்பை</string>
+    <string name="trash_clear_confirm_title">குப்பையை காலியா?</string>
+    <string name="trash_clear_confirm_text">நீக்கப்பட்ட அரட்டைகள் அனைத்தும் நிரந்தரமாக அகற்றப்படும். அவற்றை மீட்டெடுக்க முடியாது.</string>
+    <string name="trash_clear_confirm">காலி</string>
+    <string name="trash_cleared">குப்பை அகற்றப்பட்டது</string>
+    <string name="media_save_selected">கேலரியில் சேமிக்கவும்</string>
+    <string name="media_saved_count">சேமிக்கப்பட்ட படங்கள்: %1$d</string>
+    <string name="media_save_failed">படங்களைச் சேமிக்க முடியவில்லை</string>
+    <string name="notification_channel_backup">காப்புப்பிரதி நினைவூட்டல்கள்</string>
+    <string name="notification_backup_title">காப்புப்பிரதி காலாவதியானது</string>
+    <string name="notification_backup_overdue_text">%1$d நாட்களுக்கு புதிய காப்புப்பிரதி இல்லை. கோப்புறை மற்றும் காப்பு அமைப்புகளைச் சரிபார்க்கவும்.</string>
+    <string name="notification_backup_failed_text">கடைசி காப்புப்பிரதி முயற்சி தோல்வியடைந்தது. கோப்புறை மற்றும் இலவச இடத்தை சரிபார்க்கவும்.</string>
+    <string name="repeat_weekdays">வார நாட்கள்</string>
 </resources>

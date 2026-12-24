@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Аилкаара</string>
     <string name="search_save_filter">Араӡага еиқәырхатәуп</string>
     <string name="search_remove_filter">Ианыхтәуп еиқәырхоу араӡага</string>
-    <string name="search_operators_hint">Аоператорқәа: аҟынтә:, иамоуп:ацҵа, иҟоуп:иаԥхьам, ашьҭахь:ШЫШ-ММ-ДД, аԥхьа:ШЫШ-ММ-ДД</string>
+    <string name="search_operators_hint">Аоператорқәа: аҟынтә:, апапка:, иамоуп:ацҵа, иамоуп:афото, иҟоуп:иаԥхьам, иамоуп:еҵәала, ашьҭахь:ИИИ-ММ-ДД, аԥхьа:ИИИИ-ММ-ДД</string>
     <string name="settings_archive_rules_title">Архив аԥҟарақәа</string>
     <string name="settings_archive_rules_summary">Иаауа адырраҭарақәа ахыԥхьаӡаратә маскала ма ихадоу ажәала архив азура</string>
     <string name="archive_rules_title">Архив аԥҟарақәа</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Ажәытә ММС-фотосахьақәа рырӷәӷәара</string>
     <string name="settings_auto_compress_summary">Ҽнак знык, 30 мшы иреиҳау ММС-аҿы афотосахьақәа еиҵоу JPEG-қәаны даҽазнык акод ҟашәҵа</string>
     <string name="storage_chat_photos">Апатреҭқәа: %1$d · %2$s (иҵацалатәуп)</string>
+    <string name="archive_search_hint">Архив аԥшаара</string>
+    <string name="archive_search_empty">Архив аҿы акгьы ҳԥыхьамшәеит</string>
+    <string name="trash_clear_all">Иҭацәу агәамсам</string>
+    <string name="trash_clear_confirm_title">Агәамсам ҭацәума?</string>
+    <string name="trash_clear_confirm_text">Иԥыххааса иҟоу аицәажәарақәа зегьы наӡаӡа иаԥыххоит. Урҭ еиҭашьақәыргылашьа рымаӡам.</string>
+    <string name="trash_clear_confirm">Иҭацәу</string>
+    <string name="trash_cleared">Агәамсам рыцқьоуп</string>
+    <string name="media_save_selected">Агалереиаҿы еиқәырхатәуп</string>
+    <string name="media_saved_count">Еиқәырхоу афотосахьақәа: %1$d</string>
+    <string name="media_save_failed">Апатреҭқәа реиқәырхара ауам</string>
+    <string name="notification_channel_backup">Аиқәырхаратә гәаларшәарақәа</string>
+    <string name="notification_backup_title">Аҵәахра аамҭа цеит</string>
+    <string name="notification_backup_overdue_text">%1$d мшы рзы аҵәахра ҿыц ыҟам. Апапкаи аҵәахратә еиқәыршәарақәеи гәашәҭ.</string>
+    <string name="notification_backup_failed_text">Аҵыхәтәантәи аҵәахра аҽазышәара алымшеит. Аҭаӡҩыреи аҭыԥ ҭацәи гәашәҭ.</string>
+    <string name="repeat_weekdays">Амчыбжь мшқәа</string>
 </resources>

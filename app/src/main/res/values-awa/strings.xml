@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">सफा</string>
     <string name="search_save_filter">फिल्टर सहेजें</string>
     <string name="search_remove_filter">सहेजे गए फिल्टर का हटावा जाय</string>
-    <string name="search_operators_hint">ऑपरेटर: से:, है:अटैचमेंट, है:अनरीड, बाद:YYYY-MM-DD, पहिले:YYYY-MM-DD</string>
+    <string name="search_operators_hint">ऑपरेटर: से:, फ़ोल्डर:, है:अटैचमेंट, है:फोटो, है:अनरीड, है:तारांकित, बाद:YYYY-MM-DD, पहिले:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">संग्रह नियम</string>
     <string name="settings_archive_rules_summary">नंबर मास्क या कीवर्ड द्वारा आवै वाले संदेशन का संग्रहीत करा</string>
     <string name="archive_rules_title">संग्रह नियम</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">पुरान एमएमएस फोटो संकुचित करा</string>
     <string name="settings_auto_compress_summary">दिन मा एक बार, 30 दिन से पुरान एमएमएस मा फोटो का छोट जेपीईजी के रूप मा फिर से एन्कोड करा</string>
     <string name="storage_chat_photos">फोटो: %1$d · %2$s (संकुचित कीन जा सकत है)</string>
+    <string name="archive_search_hint">संग्रह खोज</string>
+    <string name="archive_search_empty">संग्रह मा कुछौ नाहीं मिला</string>
+    <string name="trash_clear_all">खाली कचरा</string>
+    <string name="trash_clear_confirm_title">खाली कचरा?</string>
+    <string name="trash_clear_confirm_text">सब हटावा गा चैट स्थायी रूप से हटा दीन जइहैं। ओनका बहाल नाहीं कीन जा सकत है।</string>
+    <string name="trash_clear_confirm">खाली</string>
+    <string name="trash_cleared">कचरा साफ कीन गा</string>
+    <string name="media_save_selected">गैलरी मा सहेजौ</string>
+    <string name="media_saved_count">सहेजे गए फोटो: %1$d</string>
+    <string name="media_save_failed">फोटो सहेज नाहीं पावा</string>
+    <string name="notification_channel_backup">बैकअप अनुस्मारक</string>
+    <string name="notification_backup_title">बैकअप पुरान होइ गवा है</string>
+    <string name="notification_backup_overdue_text">%1$d दिनन तक कौनो नया बैकअप नाहीं। फ़ोल्डर अऊर बैकअप सेटिंग्स का जाँच करा।</string>
+    <string name="notification_backup_failed_text">पिछला बैकअप प्रयास विफल रहा। फ़ोल्डर अऊर खाली जगह का जाँच करा।</string>
+    <string name="repeat_weekdays">सप्ताह के दिन</string>
 </resources>

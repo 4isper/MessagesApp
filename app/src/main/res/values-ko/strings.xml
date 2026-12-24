@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">분명한</string>
     <string name="search_save_filter">필터 저장</string>
     <string name="search_remove_filter">저장된 필터 삭제</string>
-    <string name="search_operators_hint">연산자: from:, has:attachment, is:unread, after:YYYY-MM-DD, before:YYYY-MM-DD</string>
+    <string name="search_operators_hint">연산자: from:, 폴더:, has:attachment, has:photo, is:unread, is:starred, after:YYYY-MM-DD, before:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">보관 규칙</string>
     <string name="settings_archive_rules_summary">숫자 마스크 또는 키워드로 수신 메시지 보관</string>
     <string name="archive_rules_title">보관 규칙</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">오래된 MMS 사진 압축</string>
     <string name="settings_auto_compress_summary">하루에 한 번 30일이 지난 MMS의 사진을 더 작은 JPEG로 다시 인코딩합니다.</string>
     <string name="storage_chat_photos">사진: %1$d · %2$s(압축 가능)</string>
+    <string name="archive_search_hint">아카이브 검색</string>
+    <string name="archive_search_empty">아카이브에서 아무것도 발견되지 않았습니다</string>
+    <string name="trash_clear_all">휴지통 비우기</string>
+    <string name="trash_clear_confirm_title">휴지통을 비우시겠어요?</string>
+    <string name="trash_clear_confirm_text">삭제된 모든 채팅은 영구적으로 제거됩니다. 복원할 수 없습니다.</string>
+    <string name="trash_clear_confirm">비어 있는</string>
+    <string name="trash_cleared">휴지통이 삭제되었습니다</string>
+    <string name="media_save_selected">갤러리에 저장</string>
+    <string name="media_saved_count">저장된 사진: %1$d</string>
+    <string name="media_save_failed">사진을 저장할 수 없습니다.</string>
+    <string name="notification_channel_backup">백업 알림</string>
+    <string name="notification_backup_title">백업이 오래되었습니다.</string>
+    <string name="notification_backup_overdue_text">%1$d일 동안 새 백업이 없습니다. 폴더 및 백업 설정을 확인하세요.</string>
+    <string name="notification_backup_failed_text">마지막 백업 시도가 실패했습니다. 폴더와 여유 공간을 확인하세요.</string>
+    <string name="repeat_weekdays">평일</string>
 </resources>

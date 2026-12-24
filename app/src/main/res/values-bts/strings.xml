@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Jelas</string>
     <string name="search_save_filter">Simpan filter</string>
     <string name="search_remove_filter">Padaoh filter na dob isimpan</string>
-    <string name="search_operators_hint">Operator: humbani:, dong:lampiran, lang:ibasa, dob:YYYY-MM-DD, paima:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Operator: humbani:, folder:, dong:lampiran, dong:foto, lang:ibasa, domma:marbintang, dob:YYYY-MM-DD, paima:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Aturan arsip</string>
     <string name="settings_archive_rules_summary">Arsipkon ma pesan na masuk mangihutkon topeng nomor atap kata kunci</string>
     <string name="archive_rules_title">Aturan arsip</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Kompres ma poto MMS na lama</string>
     <string name="settings_auto_compress_summary">Sahali sadari, kodehon use poto-poto i MMS na dob matua lobih humbani 30 ari gabe JPEG na etek</string>
     <string name="storage_chat_photos">Poto: %1$d · %2$s (boi ikompres)</string>
+    <string name="archive_search_hint">Pindahi arsip</string>
+    <string name="archive_search_empty">Lang dong jumpah bani arsip</string>
+    <string name="trash_clear_all">Sampah na kosong</string>
+    <string name="trash_clear_confirm_title">Sampah na kosong?</string>
+    <string name="trash_clear_confirm_text">Haganup obrolan na dob ihapus ipadaoh do sadokah ni dokahni. Lang boi be sidea paulakhon.</string>
+    <string name="trash_clear_confirm">Kosong</string>
+    <string name="trash_cleared">Sampah domma ibersihkon</string>
+    <string name="media_save_selected">Simpan hu galeri</string>
+    <string name="media_saved_count">Poto na dob isimpan: %1$d</string>
+    <string name="media_save_failed">Lang boi mansimpan poto</string>
+    <string name="notification_channel_backup">Pardingatan cadangan</string>
+    <string name="notification_backup_title">Cadangan domma ketinggalan jaman</string>
+    <string name="notification_backup_overdue_text">Lang dong cadangan na baru sadokah %1$d ari. Pareksa ma folder pakon pengaturan cadangan.</string>
+    <string name="notification_backup_failed_text">Gagal do upaya cadangan na parpudi. Pareksa ma map pakon ruang kosong.</string>
+    <string name="repeat_weekdays">Ari minggu</string>
 </resources>

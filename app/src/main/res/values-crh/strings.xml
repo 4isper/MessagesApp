@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Шеффаф</string>
     <string name="search_save_filter">Фильтрни сакъламакъ .</string>
     <string name="search_remove_filter">Сакълангъан фильтрни чыкъарынъыз .</string>
-    <string name="search_operators_hint">Операторлар: дан:, бар:къошма, бар:окъулмагъан, сонъ:ГГГ-ММ-ДД, эвель:ГГГГ-ММ-ДД</string>
+    <string name="search_operators_hint">Операторлар: дан:, папка:, бар:къошма, бар:фото, бар:окъулмагъан, бар:йылдызлы, сонъ:ГГГ-ММ-ДД, эвель:ГГГ-ММ-ДД</string>
     <string name="settings_archive_rules_title">Архив къаиделери .</string>
     <string name="settings_archive_rules_summary">Келген хаберлерни ракъам маскасы я да анахтар сёзю боюнджа архивленъиз .</string>
     <string name="archive_rules_title">Архив къаиделери .</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Эски ММС фоторесимлерини сыкъыштырынъыз .</string>
     <string name="settings_auto_compress_summary">Куньде бир кере 30 куньден эски ММС-теки фоторесимлерни даа кичик JPEG шеклинде янъыдан кодламакъ керек .</string>
     <string name="storage_chat_photos">Фотолар: %1$d · %2$s (сыкъыштырмакъ мумкюн)</string>
+    <string name="archive_search_hint">Архивни къыдырынъыз .</string>
+    <string name="archive_search_empty">Архивде бир шей тапылмады .</string>
+    <string name="trash_clear_all">Бош чёплюк .</string>
+    <string name="trash_clear_confirm_title">Бош чёплюк?</string>
+    <string name="trash_clear_confirm_text">Бутюн ёкъ этильген чатлар даима ёкъ этиледжек. Оларны тиклемек мумкюн дегиль.</string>
+    <string name="trash_clear_confirm">Бош</string>
+    <string name="trash_cleared">Чёплюк темизленди</string>
+    <string name="media_save_selected">Галереягъа сакъламакъ .</string>
+    <string name="media_saved_count">Сакълангъан фоторесимлер: %1$d</string>
+    <string name="media_save_failed">Фоторесимлерни сакълап оламады</string>
+    <string name="notification_channel_backup">Запас хатырлатмалар .</string>
+    <string name="notification_backup_title">Запас копиясы эскирди .</string>
+    <string name="notification_backup_overdue_text">%1$d кунь девамында янъы запас ёкъ. Папка ве архив параметрлерини тешкеринъиз.</string>
+    <string name="notification_backup_failed_text">Сонъки запас тырышув мувафакъиетсиз олды. Папканы ве бош ерни тешкеринъиз.</string>
+    <string name="repeat_weekdays">Афта куньлери .</string>
 </resources>

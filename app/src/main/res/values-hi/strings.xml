@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">स्पष्ट</string>
     <string name="search_save_filter">फ़िल्टर सहेजें</string>
     <string name="search_remove_filter">सहेजे गए फ़िल्टर को हटाएँ</string>
-    <string name="search_operators_hint">ऑपरेटर: से:, है:अटैचमेंट, है:अपठित, बाद में:YYYY-MM-DD, पहले:YYYY-MM-DD</string>
+    <string name="search_operators_hint">ऑपरेटर: से:, फ़ोल्डर:, है:अटैचमेंट, है:फ़ोटो, है:अपठित, है:तारांकित, बाद:YYYY-MM-DD, पहले:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">पुरालेख नियम</string>
     <string name="settings_archive_rules_summary">आने वाले संदेशों को नंबर मास्क या कीवर्ड द्वारा संग्रहीत करें</string>
     <string name="archive_rules_title">पुरालेख नियम</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">पुरानी एमएमएस तस्वीरें संपीड़ित करें</string>
     <string name="settings_auto_compress_summary">दिन में एक बार, 30 दिन से अधिक पुराने एमएमएस फ़ोटो को छोटे जेपीईजी के रूप में पुनः एन्कोड करें</string>
     <string name="storage_chat_photos">तस्वीरें: %1$d · %2$s (संपीड़ित किया जा सकता है)</string>
+    <string name="archive_search_hint">पुरालेख खोजें</string>
+    <string name="archive_search_empty">पुरालेख में कुछ भी नहीं मिला</string>
+    <string name="trash_clear_all">खाली कचरा</string>
+    <string name="trash_clear_confirm_title">खाली कचरा?</string>
+    <string name="trash_clear_confirm_text">हटाई गई सभी चैट स्थायी रूप से हटा दी जाएंगी. उन्हें पुनर्स्थापित नहीं किया जा सकता.</string>
+    <string name="trash_clear_confirm">खाली</string>
+    <string name="trash_cleared">कचरा साफ़ किया गया</string>
+    <string name="media_save_selected">गैलरी में सहेजें</string>
+    <string name="media_saved_count">सहेजे गए फ़ोटो: %1$d</string>
+    <string name="media_save_failed">फ़ोटो सहेजे नहीं जा सके</string>
+    <string name="notification_channel_backup">बैकअप अनुस्मारक</string>
+    <string name="notification_backup_title">बैकअप पुराना हो गया है</string>
+    <string name="notification_backup_overdue_text">%1$d दिनों तक कोई नया बैकअप नहीं। फ़ोल्डर और बैकअप सेटिंग्स की जाँच करें.</string>
+    <string name="notification_backup_failed_text">अंतिम बैकअप प्रयास विफल रहा. फ़ोल्डर और खाली स्थान की जाँच करें.</string>
+    <string name="repeat_weekdays">काम करने के दिन</string>
 </resources>

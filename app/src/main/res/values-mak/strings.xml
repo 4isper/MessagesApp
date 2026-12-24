@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Tangkasa</string>
     <string name="search_save_filter">Simpan filter</string>
     <string name="search_remove_filter">Pa\'letteki filter ni simpan</string>
-    <string name="search_operators_hint">Operator: battu ri:, nia:lampiran, iamintu:unread, after:YYYY-MM-DD, riolo:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Operator: battu ri:, folder:, nia:lampiran, nia:foto, iamintu:unread, iamintu:bintang, ribokoangna:YYYY-MM-DD, riolo:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">atorang arsip</string>
     <string name="settings_archive_rules_summary">Arsipkangi pesan antama ri nomor topeng atau kata kunci</string>
     <string name="archive_rules_title">atorang arsip</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Kompresi foto MMS toa</string>
     <string name="settings_auto_compress_summary">Sikali allo, encode poleang foto ri MMS labbi toa 30 allo salaku JPEG ca\'di</string>
     <string name="storage_chat_photos">Foto: %1$d · %2$s (akkullei ni kompres)</string>
+    <string name="archive_search_hint">Pa\'boyai arsip</string>
+    <string name="archive_search_empty">Tena apa-apa ni gappa ri arsip</string>
+    <string name="trash_clear_all">Sampah kosong</string>
+    <string name="trash_clear_confirm_title">Sampah kosong?</string>
+    <string name="trash_clear_confirm_text">Sikontu chat ni hapus lani hapus satunggu-tungguna. Anjo ke\'nanga takkulleai nipa\'jari ammotere\'.</string>
+    <string name="trash_clear_confirm">Kosong</string>
+    <string name="trash_cleared">Sampah nikanre</string>
+    <string name="media_save_selected">Simpan ri galeri</string>
+    <string name="media_saved_count">Foto ni simpan: %1$d</string>
+    <string name="media_save_failed">Tena nakkulle anjagai foto</string>
+    <string name="notification_channel_backup">Pappiu\'rangi cadangan</string>
+    <string name="notification_backup_title">Cadangan anre\'mo na\'kulle nipake</string>
+    <string name="notification_backup_overdue_text">Tena cadangan beru untuk %1$d allo. Paressai folder siagang pangaturanna cadanganna.</string>
+    <string name="notification_backup_failed_text">Usaha cadangan terakhir gagal. Paressai folder siagang tampa kosong.</string>
+    <string name="repeat_weekdays">Allo minggu</string>
 </resources>

@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Nikwe</string>
     <string name="search_save_filter">Biika ekicencura</string>
     <string name="search_remove_filter">Yihaho ekicweka ekibiikire</string>
-    <string name="search_operators_hint">Abarikukora: kuruga:, aine:okutaho, ni:atakashomirwe, bwanyima ya:YYYY-MM-DD, etakabaireho:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Abarikukora: kuruga:, folda:, aine:okutaho, aine:ekishushani, ti:kishomirwe, kiine:enyonyoozi, bwanyima ya:YYYY-MM-DD, etakabaireho:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Ebiragiro by\'okubiika</string>
     <string name="settings_archive_rules_summary">Biika obutumwa oburikwija orikukoresa enamba nari ekigambo ekikuru</string>
     <string name="archive_rules_title">Ebiragiro by\'okubiika</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Nyiga ebishushani bya MMS ebya ira</string>
     <string name="settings_auto_compress_summary">Omurundi gumwe buri izooba, garukamu ote ebishushani omu MMS ebikuzire ebiro 30 nk\'ebishushani bikye bya JPEG .</string>
     <string name="storage_chat_photos">Ebishushani: %1$d · %2$s (nibibaasa kunyigirizibwa)</string>
+    <string name="archive_search_hint">Ronda omu ibiikiro</string>
+    <string name="archive_search_empty">Tihariho ekyashangirwe omu ibiikiro</string>
+    <string name="trash_clear_all">Kasasiro erimu busha</string>
+    <string name="trash_clear_confirm_title">Kasasiro eri busha?</string>
+    <string name="trash_clear_confirm_text">Ebigambo byona ebisaasirwe nibiija kwihwaho buzima. Tibarikubaasa kugarurwaho.</string>
+    <string name="trash_clear_confirm">Busha</string>
+    <string name="trash_cleared">Kasasiro eshemeziibwe</string>
+    <string name="media_save_selected">Biika omu kishengye</string>
+    <string name="media_saved_count">Ebishushani ebibiikire: %1$d</string>
+    <string name="media_save_failed">Titukabaasa kubiika ebishushani</string>
+    <string name="notification_channel_backup">Ebiijutsyo by\'okugaruzaho</string>
+    <string name="notification_backup_title">Okugaruzaho kwahwaho</string>
+    <string name="notification_backup_overdue_text">Tihariho backup ensya kumara ebiro %1$d. Reeba folda n’ebintu ebitebeekanisiibwe.</string>
+    <string name="notification_backup_failed_text">Okugyezaho okugaruzaho okwahererukireyo kukaremwa. Reeba folda n’omwanya oguriho.</string>
+    <string name="repeat_weekdays">Ebiro bya wiiki</string>
 </resources>

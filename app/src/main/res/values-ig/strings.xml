@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Kpochapụ</string>
     <string name="search_save_filter">Chekwa nzacha</string>
     <string name="search_remove_filter">Wepu nzacha echekwara</string>
-    <string name="search_operators_hint">Ndị na-arụ ọrụ: site na:, nwere: ihe mgbakwunye, bụ:agụghị, mgbe:YYYY-MM-DD, tupu:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Ndị na-arụ ọrụ: site na: folda:, nwere: ihe mgbakwunye, nwere: foto, bụ: anaghị agụ, bụ: akara akara, mgbe: YYYY-MM-DD, tupu: YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Iwu nchekwa</string>
     <string name="settings_archive_rules_summary">Chekwaa ozi mbata site na nkpuchi nọmba ma ọ bụ isiokwu</string>
     <string name="archive_rules_title">Iwu nchekwa</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Tinye foto MMS ochie</string>
     <string name="settings_auto_compress_summary">Otu ugboro n\'ụbọchị, degharịa foto na MMS ndị toro ogologo ụbọchị 30 dị ka obere JPEG</string>
     <string name="storage_chat_photos">Foto: %1$d · %2$s (enwere ike ịgbakọ)</string>
+    <string name="archive_search_hint">Chọọ ebe nchekwa</string>
+    <string name="archive_search_empty">Ọnweghị ihe ahụrụ na ebe nchekwa</string>
+    <string name="trash_clear_all">Ihe mkpofu efu</string>
+    <string name="trash_clear_confirm_title">Ihe mkpofu efu?</string>
+    <string name="trash_clear_confirm_text">A ga-ewepụ nkata niile ehichapụrụ kpamkpam. Enweghị ike iweghachi ha.</string>
+    <string name="trash_clear_confirm">Ihe efu</string>
+    <string name="trash_cleared">A kpochapụrụ ahịhịa</string>
+    <string name="media_save_selected">Chekwa na gallery</string>
+    <string name="media_saved_count">Foto ndị echekwara: %1$d</string>
+    <string name="media_save_failed">Enweghị ike ichekwa foto</string>
+    <string name="notification_channel_backup">Nchekwata ndabere</string>
+    <string name="notification_backup_title">Ndabere agwụla</string>
+    <string name="notification_backup_overdue_text">Enweghị nkwado ọhụrụ maka %1$d ụbọchị. Lelee nchekwa na ntọala ndabere.</string>
+    <string name="notification_backup_failed_text">Nnwale nkwado ndabere na mpaghara ikpeazụ dara. Lelee folda na oghere efu.</string>
+    <string name="repeat_weekdays">Ụbọchị izu ụka</string>
 </resources>

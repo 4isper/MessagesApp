@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Qhana</string>
     <string name="search_save_filter">Ukaxa filtro satawa</string>
     <string name="search_remove_filter">Ukaxa qhispiyata filtro satawa</string>
-    <string name="search_operators_hint">Operadores: ukata:, ukaxa:adjunto, ukaxa:janiwa uñakipt’atäkiti, qhiparu:YYYY-MM-DD, nayraqata:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Operadores: de:, carpeta:, ukaxa:adjunto, ukaxa:foto, ukaxa:janiwa uñakipt’atäkiti, ukaxa:warawaranakampi, qhiparu:YYYY-MM-DD, nayraqata:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Archivo kamachinaka</string>
     <string name="settings_archive_rules_summary">Jakhuwi mascara jan ukax palabra clave ukamp mantanir yatiyawinak archivaña</string>
     <string name="archive_rules_title">Archivo kamachinaka</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Nayra MMS fotonak comprimir</string>
     <string name="settings_auto_compress_summary">Mä kuti urux, MMS ukan 30 urunak nayra fotonak wasitat codificañamawa, jisk’a JPEGs ukham</string>
     <string name="storage_chat_photos">Fotonaka: %1$d · %2$s (janiw ch’amanchatäkaspati)</string>
+    <string name="archive_search_hint">Archivo ukan thaqhaña</string>
+    <string name="archive_search_empty">Janiw kunas archivon jikxataskänti</string>
+    <string name="trash_clear_all">Ch’usa q’añunaka</string>
+    <string name="trash_clear_confirm_title">¿Chʼusa qʼañunaka?</string>
+    <string name="trash_clear_confirm_text">Taqi chhaqtayat aruskipäwinakax wiñayatakiw apsutäni. Jupanakax janiw wasitat utt\'ayatäkaspati.</string>
+    <string name="trash_clear_confirm">Ch\'usa</string>
+    <string name="trash_cleared">Basura q’umachata</string>
+    <string name="media_save_selected">Galería ukar imañamawa</string>
+    <string name="media_saved_count">Uka jamuqanakax akhamawa: %1$d</string>
+    <string name="media_save_failed">Janiw fotonak imañ puedkänti</string>
+    <string name="notification_channel_backup">Mä copia de seguridad amtawinaka</string>
+    <string name="notification_backup_title">Backup ukax nayra pachankiwa</string>
+    <string name="notification_backup_overdue_text">%1$d urunakatakix janiw machaq jark’aqasiñax utjkiti. Uñakipt’aña carpeta ukatxa copia de seguridad ukanaka.</string>
+    <string name="notification_backup_failed_text">Qhipa copia de seguridad yant’awix janiw phuqhaskänti. Uñakipt’aña carpeta ukatxa libre espacio.</string>
+    <string name="repeat_weekdays">Semana urunakanxa</string>
 </resources>

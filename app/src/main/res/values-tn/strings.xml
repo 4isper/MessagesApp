@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Phepa</string>
     <string name="search_save_filter">Boloka setlhotlhi</string>
     <string name="search_remove_filter">Tlosa setlhotlhi se se bolokilweng</string>
-    <string name="search_operators_hint">Badirisi: go tswa mo:, e na le:mametlelelo, ga e a buisiwa, morago ga:YYYY-MM-DD, pele ga:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Badirisi: go tswa go:, foltara:, e na le:mametlelelo, e na le:senepe, ga e a:balwa, e:naledi, morago ga:YYYY-MM-DD, pele ga:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Melao ya akhaefe</string>
     <string name="settings_archive_rules_summary">Boloka melaetsa e e tsenang ka nomoro kgotsa lefoko la botlhokwa</string>
     <string name="archive_rules_title">Melao ya akhaefe</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Gatelela dinepe tsa kgale tsa MMS</string>
     <string name="settings_auto_compress_summary">Gangwe ka letsatsi, tsenya gape dinepe mo MMS ya malatsi a a fetang 30 jaaka di-JPEG tse dinnye</string>
     <string name="storage_chat_photos">Dinepe: %1$d · %2$s (di ka gatelelwa)</string>
+    <string name="archive_search_hint">Akhaefe ya patlo</string>
+    <string name="archive_search_empty">Ga go na sepe se se bonweng mo akhaefeng</string>
+    <string name="trash_clear_all">Tlosa matlakala</string>
+    <string name="trash_clear_confirm_title">Matlakala a a lolea?</string>
+    <string name="trash_clear_confirm_text">Dipuisano tsotlhe tse di phimotsweng di tla tlosediwa ruri. Ga di kgone go busediwa.</string>
+    <string name="trash_clear_confirm">Lolea</string>
+    <string name="trash_cleared">Matlakala a phimotswe</string>
+    <string name="media_save_selected">Boloka mo lefelong la pontsho</string>
+    <string name="media_saved_count">Dinepe tse di bolokilweng: %1$d</string>
+    <string name="media_save_failed">Ga ke kgone go boloka dinepe</string>
+    <string name="notification_channel_backup">Dikgopotso tsa bekapo</string>
+    <string name="notification_backup_title">Bekapo e siilwe ke nako</string>
+    <string name="notification_backup_overdue_text">Ga go na bekapo e ntšhwa ya malatsi a le %1$d. Hlahloba foldara le bekapo dipeakanyo.</string>
+    <string name="notification_backup_failed_text">Maiteko a bofelo a bekapo a paletswe. Hlahloba foldara le sebaka se lokolohileng.</string>
+    <string name="repeat_weekdays">Malatsi a beke</string>
 </resources>

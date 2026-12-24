@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Tlaauilo</string>
     <string name="search_save_filter">Xij tlaati nopa filtro</string>
     <string name="search_remove_filter">Xikixti nopa filtro tlen tijpixtok</string>
-    <string name="search_operators_hint">Operadores: tlen:, kipia:tlapaleuilistli, eli:axmopojtok, teipa:YYYY-MM-DD, achtoui:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Operadores: de:, carpeta:, tiene:adjunto, tiene:foto, es:unread, is:starred, after:YYYY-MM-DD, before:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Tlanauatili tlen archivo</string>
     <string name="settings_archive_rules_summary">Xij tlaati tlajtoli tlen ti uala ika número o ika tlajtoli tlen tlauel ipati</string>
     <string name="archive_rules_title">Tlanauatili tlen archivo</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Xikin tsotsona nopa MMS tlaixkopinkayomej tlen uejkajkia</string>
     <string name="settings_auto_compress_summary">Se uelta ipan se tonali, xikijkuilo tlaixkopinkayomej ipan MMS tlen ya kipiaj 30 tonali kej JPEGs tlen achi pilsiltsitsij</string>
     <string name="storage_chat_photos">Tlaixkopinkayomej: %1$d · %2$s (uelis mosentlalis)</string>
+    <string name="archive_search_hint">Xijtemo archivo</string>
+    <string name="archive_search_empty">Axtleno onka ipan nopa archivo</string>
+    <string name="trash_clear_all">Tlasoli tlen axtleno</string>
+    <string name="trash_clear_confirm_title">¿Tlauel tlasoli?</string>
+    <string name="trash_clear_confirm_text">Nochi tlajtoli tlen kiixpolojtokej kikixtisej para nochipa. Ax hueli mocuepase.</string>
+    <string name="trash_clear_confirm">Kakjtok</string>
+    <string name="trash_cleared">Tlasoli tlapajpaktik</string>
+    <string name="media_save_selected">Xij tlaati ipan galería</string>
+    <string name="media_saved_count">Tlaixkopinkayomej tlen tlaatitok: %1$d</string>
+    <string name="media_save_failed">Ax ueliyaya tijtlatis tlaixkopinkayomej</string>
+    <string name="notification_channel_backup">Tlayejyekoli tlen tlamokuitlauilistli</string>
+    <string name="notification_backup_title">Nopa tlamokuitlauilistli ya tlami</string>
+    <string name="notification_backup_overdue_text">Ax onka yankuik tlamokuitlauilistli tlen %1$d tonali. Xikita nopa carpeta uan nopa tlapaleuilistli tlen ika timomanauis.</string>
+    <string name="notification_backup_failed_text">Nopa tlami tlapaleuilistli amo uelki. Xikita nopa carpeta uan nopa tlali tlen amo onka.</string>
+    <string name="repeat_weekdays">tonali tlen semana</string>
 </resources>

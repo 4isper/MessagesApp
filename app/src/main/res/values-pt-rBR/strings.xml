@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Claro</string>
     <string name="search_save_filter">Salvar filtro</string>
     <string name="search_remove_filter">Remover filtro salvo</string>
-    <string name="search_operators_hint">Operadores: from:, has:attachment, is:unread, after:YYYY-MM-DD, before:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Operadores: from:, folder:, has:attachment, has:photo, is:unread, is:starred, after:YYYY-MM-DD, before:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Regras de arquivamento</string>
     <string name="settings_archive_rules_summary">Arquive mensagens recebidas por máscara numérica ou palavra-chave</string>
     <string name="archive_rules_title">Regras de arquivamento</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Compactar fotos MMS antigas</string>
     <string name="settings_auto_compress_summary">Uma vez por dia, recodificar fotos em MMS com mais de 30 dias como JPEGs menores</string>
     <string name="storage_chat_photos">Fotos: %1$d · %2$s (podem ser compactadas)</string>
+    <string name="archive_search_hint">Arquivo de pesquisa</string>
+    <string name="archive_search_empty">Nada encontrado no arquivo</string>
+    <string name="trash_clear_all">Esvaziar lixo</string>
+    <string name="trash_clear_confirm_title">Lixo vazio?</string>
+    <string name="trash_clear_confirm_text">Todos os bate-papos excluídos serão removidos permanentemente. Eles não podem ser restaurados.</string>
+    <string name="trash_clear_confirm">Vazio</string>
+    <string name="trash_cleared">Lixeira limpa</string>
+    <string name="media_save_selected">Salvar na galeria</string>
+    <string name="media_saved_count">Fotos salvas: %1$d</string>
+    <string name="media_save_failed">Não foi possível salvar as fotos</string>
+    <string name="notification_channel_backup">Lembretes de backup</string>
+    <string name="notification_backup_title">O backup está desatualizado</string>
+    <string name="notification_backup_overdue_text">Nenhum novo backup por %1$d dias. Verifique as configurações de pasta e backup.</string>
+    <string name="notification_backup_failed_text">A última tentativa de backup falhou. Verifique a pasta e o espaço livre.</string>
+    <string name="repeat_weekdays">Dias da semana</string>
 </resources>

@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Beresi</string>
     <string name="search_save_filter">Simpan penapis</string>
     <string name="search_remove_filter">Buai penapis ti disimpan</string>
-    <string name="search_operators_hint">Operator: ari:, bisi:lampiran, iya nya:enda dibacha, pengudah:TAUN-MM-DD, sebedau:TAUN-MM-DD</string>
+    <string name="search_operators_hint">Operator: ari:, folder:, bisi:lampiran, bisi:gambar, bedau dibacha, bisi:dibintang, pengudah:TAUN-MM-DD, sebedau:TAUN-MM-DD</string>
     <string name="settings_archive_rules_title">Atur arkib</string>
     <string name="settings_archive_rules_summary">Arkib pesan ti datai ngena topeng lumur tauka leka jaku kunchi</string>
     <string name="archive_rules_title">Atur arkib</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Kompres gambar MMS lama</string>
     <string name="settings_auto_compress_summary">Sekali sehari, enkod baru gambar dalam MMS ti tuai agi ari 30 hari nyadi JPEG ti mit agi .</string>
     <string name="storage_chat_photos">Gambar: %1$d · %2$s (ulih dikompres)</string>
+    <string name="archive_search_hint">Ngiga arkib</string>
+    <string name="archive_search_empty">Nadai utai ditemu ba arkib .</string>
+    <string name="trash_clear_all">Sampah puang</string>
+    <string name="trash_clear_confirm_title">Sampah puang?</string>
+    <string name="trash_clear_confirm_text">Semua chat ti udah dipadam deka dibuai belama. Sida enda ulih dipulaika baru.</string>
+    <string name="trash_clear_confirm">Puang</string>
+    <string name="trash_cleared">Sampah udah dibuai</string>
+    <string name="media_save_selected">Simpan ngagai galeri</string>
+    <string name="media_saved_count">Gambar ti disimpan: %1$d</string>
+    <string name="media_save_failed">Enda ulih nyimpan gambar</string>
+    <string name="notification_channel_backup">Pengingat sandaran</string>
+    <string name="notification_backup_title">Backup udah abis jam</string>
+    <string name="notification_backup_overdue_text">Nadai backup baru ungkup %1$d hari. Peratika folder enggau atur sandaran.</string>
+    <string name="notification_backup_failed_text">Penguji backup kepenudi enda mujur. Peratika folder enggau ruang ti puang.</string>
+    <string name="repeat_weekdays">Hari gawa</string>
 </resources>

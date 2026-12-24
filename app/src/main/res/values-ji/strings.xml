@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">קלאָר</string>
     <string name="search_save_filter">היט פילטער</string>
     <string name="search_remove_filter">אַראָפּנעמען געראטעוועט פילטער</string>
-    <string name="search_operators_hint">אָפּערייטערז: פֿון:, האט: אַטאַטשמאַנט, איז: אַנריד, נאָך: YYYY-MM-DD, איידער: YYYY-MM-DD</string>
+    <string name="search_operators_hint">אָפּערייטערז: פֿון:, טעקע:, האט: אַטאַטשמאַנט, האט: פאָטאָ, איז: אַנריד, איז: שטערנקלאר, נאָך: YYYY-MM-DD, איידער: YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">ארכיוו כּללים</string>
     <string name="settings_archive_rules_summary">אַרקייוו ינקאַמינג אַרטיקלען דורך נומער מאַסקע אָדער קיווערד</string>
     <string name="archive_rules_title">ארכיוו כּללים</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">קאָמפּרעס אַלט MMS פאָטאָס</string>
     <string name="settings_auto_compress_summary">אַמאָל אַ טאָג, שייַעך-ענקאָוד פאָטאָס אין MMS עלטער ווי 30 טעג ווי קלענערער JPEGs</string>
     <string name="storage_chat_photos">פאָטאָס: %1$d · %2$s (קענען זיין קאַמפּרעסט)</string>
+    <string name="archive_search_hint">זוכן אַרקייוו</string>
+    <string name="archive_search_empty">גאָרנישט געפונען אין דעם אַרקייוו</string>
+    <string name="trash_clear_all">ליידיק אָפּפאַל</string>
+    <string name="trash_clear_confirm_title">ליידיק אָפּפאַל?</string>
+    <string name="trash_clear_confirm_text">אַלע אויסגעמעקט טשאַץ וועט זיין אַוועקגענומען פּערמאַנאַנטלי. זיי קענען ניט זיין געזונט.</string>
+    <string name="trash_clear_confirm">ליידיק</string>
+    <string name="trash_cleared">אָפּפאַל קלירד</string>
+    <string name="media_save_selected">היט צו גאַלעריע</string>
+    <string name="media_saved_count">געראטעוועט פאָטאָס: %1$d</string>
+    <string name="media_save_failed">קען נישט ראַטעווען פאָטאָס</string>
+    <string name="notification_channel_backup">באַקקופּ רימיינדערז</string>
+    <string name="notification_backup_title">באַקקופּ איז פאַרעלטערט</string>
+    <string name="notification_backup_overdue_text">קיין נייַע באַקאַפּ פֿאַר %1$d טעג. קוק די טעקע און באַקאַפּ סעטטינגס.</string>
+    <string name="notification_backup_failed_text">די לעצטע באַקאַפּ פּרווון איז ניט אַנדערש. קוק די טעקע און פריי פּלאַץ.</string>
+    <string name="repeat_weekdays">וויקדייז</string>
 </resources>

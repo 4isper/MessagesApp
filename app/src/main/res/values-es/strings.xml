@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Claro</string>
     <string name="search_save_filter">Guardar filtro</string>
     <string name="search_remove_filter">Eliminar filtro guardado</string>
-    <string name="search_operators_hint">Operadores: de:, tiene: archivo adjunto, es: no leído, después: AAAA-MM-DD, antes: AAAA-MM-DD</string>
+    <string name="search_operators_hint">Operadores: de:, carpeta:, tiene: archivo adjunto, tiene: foto, está: no leído, está: destacado, después: AAAA-MM-DD, antes: AAAA-MM-DD</string>
     <string name="settings_archive_rules_title">Reglas de archivo</string>
     <string name="settings_archive_rules_summary">Archivar mensajes entrantes por máscara numérica o palabra clave</string>
     <string name="archive_rules_title">Reglas de archivo</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Comprimir fotos MMS antiguas</string>
     <string name="settings_auto_compress_summary">Una vez al día, vuelva a codificar fotografías en MMS de más de 30 días como archivos JPEG más pequeños</string>
     <string name="storage_chat_photos">Fotos: %1$d · %2$s (se pueden comprimir)</string>
+    <string name="archive_search_hint">Buscar archivo</string>
+    <string name="archive_search_empty">No se encontró nada en el archivo.</string>
+    <string name="trash_clear_all">Vaciar la basura</string>
+    <string name="trash_clear_confirm_title">¿Basura vacía?</string>
+    <string name="trash_clear_confirm_text">Todos los chats eliminados se eliminarán permanentemente. No se pueden restaurar.</string>
+    <string name="trash_clear_confirm">Vacío</string>
+    <string name="trash_cleared">Basura limpiada</string>
+    <string name="media_save_selected">Guardar en la galería</string>
+    <string name="media_saved_count">Fotos guardadas: %1$d</string>
+    <string name="media_save_failed">No se pudieron guardar las fotos</string>
+    <string name="notification_channel_backup">Recordatorios de respaldo</string>
+    <string name="notification_backup_title">La copia de seguridad está desactualizada</string>
+    <string name="notification_backup_overdue_text">No hay ninguna copia de seguridad nueva durante %1$d días. Verifique la carpeta y la configuración de la copia de seguridad.</string>
+    <string name="notification_backup_failed_text">El último intento de copia de seguridad falló. Revisa la carpeta y libera espacio.</string>
+    <string name="repeat_weekdays">Días laborables</string>
 </resources>

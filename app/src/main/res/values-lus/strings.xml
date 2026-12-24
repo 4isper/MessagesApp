@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Fiah</string>
     <string name="search_save_filter">Filter chu save rawh</string>
     <string name="search_remove_filter">Filter saved chu paih chhuak rawh</string>
-    <string name="search_operators_hint">Operators: from:, has:attachment, chu:chhiar loh, a hnuah:YYYY-MM-DD, hma:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Operators: from:, folder:, has:attachment, nei:photo, a ni: chhiar loh, a:starred, a hnu:YYYY-MM-DD, a hma:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Archive dan tur</string>
     <string name="settings_archive_rules_summary">Message lo lutte chu number mask emaw keyword emaw hmangin archive rawh</string>
     <string name="archive_rules_title">Archive dan tur</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">MMS thlalak hlui kha compress rawh</string>
     <string name="settings_auto_compress_summary">Ni khatah vawi khat chu ni 30 aia upa MMS-a thlalak te chu JPEG tenau zawk angin encode leh thin ang che</string>
     <string name="storage_chat_photos">Thlalak: %1$d · %2$s (compress theih a ni)</string>
+    <string name="archive_search_hint">Archive ah zawng rawh</string>
+    <string name="archive_search_empty">Archive-ah engmah hmuh tur a awm lo</string>
+    <string name="trash_clear_all">Bawlhhlawh hrui hring</string>
+    <string name="trash_clear_confirm_title">Bawlhhlawh hrui hring?</string>
+    <string name="trash_clear_confirm_text">Chat delete zawng zawng chu a bo vek ang. An siam ṭhat leh thei tawh lo.</string>
+    <string name="trash_clear_confirm">Ruak</string>
+    <string name="trash_cleared">Bawlhhlawh a tifai</string>
+    <string name="media_save_selected">Gallery ah save rawh</string>
+    <string name="media_saved_count">Thlalak saved: %1$d</string>
+    <string name="media_save_failed">Thlalak a save thei lo</string>
+    <string name="notification_channel_backup">Backup tih hriattirna</string>
+    <string name="notification_backup_title">Backup pawh a hun tawh lo</string>
+    <string name="notification_backup_overdue_text">%1$d ni chhung chu backup thar a awm lo. Folder leh backup settings te kha check la.</string>
+    <string name="notification_backup_failed_text">Backup tum hnuhnung ber chu a hlawhchham. Folder leh free space kha check la.</string>
+    <string name="repeat_weekdays">Kar khat chhungin</string>
 </resources>

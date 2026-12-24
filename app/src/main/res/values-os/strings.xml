@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Сыгъдæг</string>
     <string name="search_save_filter">Фильтр хъахъхъæнын</string>
     <string name="search_remove_filter">Хъахъхъæд фильтр аиуварс кæнын</string>
-    <string name="search_operators_hint">Оператортæ: у:, ис:æфтауц, у:æнæкæсгæ, фæстæ:ГГГГ-ММ-ДД, раздæр:ГГГГ-ММ-ДД</string>
+    <string name="search_operators_hint">Оператортæ::, папкæйæ:, ис:æфтауц, ис:фото, у:æнæкæсгæ, ис:стъалытæ, фæстæ:ГГГГ-ММ-ДД, раздæр:ГГГГ-ММ-ДД</string>
     <string name="settings_archive_rules_title">Архивы фæтк</string>
     <string name="settings_archive_rules_summary">Æрбацæугæ хъусынгæнинæгтæ архив кæнын нымæцон маскæмæ гæсгæ кæнæ ахсджиаг дзырдмæ гæсгæ</string>
     <string name="archive_rules_title">Архивы фæтк</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Зæронд MMS къамтæ æрæмбырд кæнын</string>
     <string name="settings_auto_compress_summary">Бон иу хатт, 30 бонæй рагондæр MMS-ы къамтæ ногæй код кæнут чысылдæр JPEG-ты хуызы</string>
     <string name="storage_chat_photos">Къамтæ: %1$d · %2$s (сæмбырд кæнæн ис)</string>
+    <string name="archive_search_hint">Агур архив</string>
+    <string name="archive_search_empty">Архивы ницы ссардтой</string>
+    <string name="trash_clear_all">Уæгъд бырон</string>
+    <string name="trash_clear_confirm_title">Уæгъд бырон?</string>
+    <string name="trash_clear_confirm_text">Æппæт фесæфт чаттæ æнæмæнгæй фесæфдзысты. Сног кæнæн сæ нæй.</string>
+    <string name="trash_clear_confirm">Афтид</string>
+    <string name="trash_cleared">Бырæттæ ссыгъдæг кодтой</string>
+    <string name="media_save_selected">Хъахъхъæн галерейы</string>
+    <string name="media_saved_count">Хъахъхъæд къамтæ: %1$d</string>
+    <string name="media_save_failed">Къамтæ бахъахъхъæнын нæ бантыст</string>
+    <string name="notification_channel_backup">Резервон копийы зæрдылдарæнтæ</string>
+    <string name="notification_backup_title">Резервон копи базæронд</string>
+    <string name="notification_backup_overdue_text">Нæй ног резервон копи %1$d боны дæргъы. Сбæрæг кæнут папкæ æмæ резервон копийы параметртæ.</string>
+    <string name="notification_backup_failed_text">Фæстаг резервон копийы бафæлвæрд нæ рауад. Сбæрæг кæнут папкæ æмæ уæгъд бынат.</string>
+    <string name="repeat_weekdays">Кусгæ бонтæ</string>
 </resources>

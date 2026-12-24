@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">manino</string>
     <string name="search_save_filter">Faasaoina faamama</string>
     <string name="search_remove_filter">Aveese le faamama fa\'asaoina</string>
-    <string name="search_operators_hint">Fa\'atonu: mai:, iai:fa\'apipi\'i, e le\'i faitau, pe a uma: YYYY-MM-DD, muamua:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Tagata fa\'atino: mai:, faila:, iai:fa\'apipi\'i, iai:ata, e le\'i faitauina, ua:fa\'afetu, pe a uma:YYYY-MM-DD, muamua:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Tulafono fa\'amaumauga</string>
     <string name="settings_archive_rules_summary">Fa\'amaumauga fe\'au o lo\'o o\'o mai e ala ile numera mask po\'o upu autu</string>
     <string name="archive_rules_title">Tulafono fa\'amaumauga</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Oomi ata tuai MMS</string>
     <string name="settings_auto_compress_summary">Fa\'atasi i le aso, toe fa\'ailoga ata i MMS e sili atu i le 30 aso o ni JPEG laiti</string>
     <string name="storage_chat_photos">Ata: %1$d · %2$s (e mafai ona oomi)</string>
+    <string name="archive_search_hint">Su\'e fa\'amaumauga</string>
+    <string name="archive_search_empty">E leai se mea na maua i le fa\'amaumauga</string>
+    <string name="trash_clear_all">Gaogao lapisi</string>
+    <string name="trash_clear_confirm_title">E leai ni lapisi?</string>
+    <string name="trash_clear_confirm_text">O talanoaga uma ua tapeina o le a aveesea tumau. E le mafai ona toe fa\'afo\'isia.</string>
+    <string name="trash_clear_confirm">Gaogao</string>
+    <string name="trash_cleared">Ua kilia lapisi</string>
+    <string name="media_save_selected">Fa\'asaoina i le fa\'ailoga</string>
+    <string name="media_saved_count">Ata fa\'asaoina: %1$d</string>
+    <string name="media_save_failed">Le mafai ona sefe ata</string>
+    <string name="notification_channel_backup">Faamanatu faaleoleo</string>
+    <string name="notification_backup_title">Ua tuai le faaleoleo</string>
+    <string name="notification_backup_overdue_text">Leai se fa\'amaumauga fou mo %1$d aso. Siaki le faila ma le fa\'asologa o fa\'amaumauga.</string>
+    <string name="notification_backup_failed_text">Ua le manuia le taumafaiga faaleoleo mulimuli. Siaki le faila ma avanoa avanoa.</string>
+    <string name="repeat_weekdays">Aso vaiaso</string>
 </resources>

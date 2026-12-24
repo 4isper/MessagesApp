@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Klir</string>
     <string name="search_save_filter">Simpan filter</string>
     <string name="search_remove_filter">Peuhah filter nyang ka teusimpan</string>
-    <string name="search_operators_hint">Operator: dari:, na:lampiran, na:hana dibaca, lheuh:THN-MM-DD, seugolom:THN-MM-DD</string>
+    <string name="search_operators_hint">Operator: dari:, folder:, na:lampiran, na:foto, hana:dibaca, na:dibintangi, lheuh:THN-MM-DD, seugolom:THN-MM-DD</string>
     <string name="settings_archive_rules_title">Aturan arsip</string>
     <string name="settings_archive_rules_summary">Arsip peusan nyang tamong meunurot topeng angka atawa kata kunci .</string>
     <string name="archive_rules_title">Aturan arsip</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Kompres foto MMS jameun .</string>
     <string name="settings_auto_compress_summary">Sigo lam siuroe, neu-encode lom foto lam MMS nyang ka tuha dari 30 uroe seubagoe JPEG nyang leubeh ubeut .</string>
     <string name="storage_chat_photos">Foto: %1$d · %2$s (jeuet tapeukompres)</string>
+    <string name="archive_search_hint">Mita arsip</string>
+    <string name="archive_search_empty">Hana nyang meuteumeung lam arsip .</string>
+    <string name="trash_clear_all">Sampah kosong</string>
+    <string name="trash_clear_confirm_title">Sampah kosong?</string>
+    <string name="trash_clear_confirm_text">Mandum chat nyang ka geusampôh akan geusampôh keu siumu masa. Awaknyan hana hase jipeupuléh.</string>
+    <string name="trash_clear_confirm">Soh</string>
+    <string name="trash_cleared">Sampah ka geu peugleh</string>
+    <string name="media_save_selected">Simpan bak galeri</string>
+    <string name="media_saved_count">Poto nyang ka geusimpan: %1$d</string>
+    <string name="media_save_failed">Hana jeut ta simpan foto</string>
+    <string name="notification_channel_backup">Peuingat cadangan</string>
+    <string name="notification_backup_title">Backup ka keunong masa</string>
+    <string name="notification_backup_overdue_text">Hana backup baroe keu %1$d uroe. Cek folder ngon pengaturan cadangan.</string>
+    <string name="notification_backup_failed_text">Upaya backup nyang akhé hana meuhasé. Cek folder dan teumpat kosong.</string>
+    <string name="repeat_weekdays">Uroe minggu</string>
 </resources>

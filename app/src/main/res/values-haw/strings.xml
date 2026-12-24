@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Akaka</string>
     <string name="search_save_filter">E mālama i kānana</string>
     <string name="search_remove_filter">Wehe i ke kānana i mālama ʻia</string>
-    <string name="search_operators_hint">Nā mea hana: mai:, loaʻa: hoʻopili, ʻaʻole i heluhelu ʻia, ma hope: YYYY-MM-DD, ma mua: YYYY-MM-DD</string>
+    <string name="search_operators_hint">Nā mea hana: mai:, waihona:, loaʻa: hoʻopili, loaʻa: kiʻi, ʻaʻole i heluhelu ʻia, ʻo ia: hōkū ʻia, ma hope: YYYY-MM-DD, ma mua: YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Nā lula waihona</string>
     <string name="settings_archive_rules_summary">E hoʻopaʻa i nā memo e hiki mai ana ma ka pale helu a i ʻole ka huaʻōlelo</string>
     <string name="archive_rules_title">Nā lula waihona</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">E kaomi i nā kiʻi MMS kahiko</string>
     <string name="settings_auto_compress_summary">Hoʻokahi manawa i ka lā, hoʻopili hou i nā kiʻi ma MMS ma mua o 30 mau lā ma ke ʻano he JPEG liʻiliʻi</string>
     <string name="storage_chat_photos">Nā kiʻi: %1$d · %2$s (hiki ke ʻomi ʻia)</string>
+    <string name="archive_search_hint">Huli waihona</string>
+    <string name="archive_search_empty">ʻAʻohe mea i loaʻa ma ka waihona</string>
+    <string name="trash_clear_all">ʻōpala ʻōpala</string>
+    <string name="trash_clear_confirm_title">ʻōpala ʻōpala?</string>
+    <string name="trash_clear_confirm_text">E wehe mau ʻia nā kamaʻilio i holoi ʻia. ʻAʻole hiki ke hoʻihoʻi ʻia.</string>
+    <string name="trash_clear_confirm">Haʻahaʻa</string>
+    <string name="trash_cleared">Holoi ʻia ka ʻōpala</string>
+    <string name="media_save_selected">E mālama i ka hale kiʻi</string>
+    <string name="media_saved_count">Nā kiʻi i mālama ʻia: %1$d</string>
+    <string name="media_save_failed">ʻAʻole hiki ke mālama i nā kiʻi</string>
+    <string name="notification_channel_backup">Hoʻomanaʻo hoʻomanaʻo</string>
+    <string name="notification_backup_title">Ua pau ka waihona</string>
+    <string name="notification_backup_overdue_text">ʻAʻohe waihona hou no %1$d lā. E nānā i ka waihona a me nā hoʻonohonoho hoʻihoʻi.</string>
+    <string name="notification_backup_failed_text">Ua hāʻule ka hoʻāʻo hoʻihoʻi hope. E nānā i ka waihona a me ka hakahaka.</string>
+    <string name="repeat_weekdays">Nā lā pule</string>
 </resources>

@@ -1,5 +1,6 @@
 package com.m4isper.messagesapp.presentation.media
 
+import android.widget.Toast
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
@@ -32,9 +33,11 @@ import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -44,6 +47,7 @@ import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -54,7 +58,9 @@ import com.m4isper.messagesapp.domain.model.MmsAttachment
 import com.m4isper.messagesapp.presentation.chat.components.AudioAttachmentPlayer
 import com.m4isper.messagesapp.presentation.chat.components.ImageAttachmentViewer
 import com.m4isper.messagesapp.presentation.chat.components.mmsPartUri
+import com.m4isper.messagesapp.presentation.chat.components.saveMmsAttachmentsToGallery
 import com.m4isper.messagesapp.presentation.chat.components.shareMmsAttachment
+import com.m4isper.messagesapp.presentation.chat.components.shareMmsAttachments
 import com.m4isper.messagesapp.presentation.common.format.displayLabel
 import com.m4isper.messagesapp.presentation.common.format.formatMessageDateTime
 import com.m4isper.messagesapp.presentation.common.format.rememberTimePattern
@@ -64,6 +70,7 @@ import com.m4isper.messagesapp.ui.components.ListSkeleton
 import com.m4isper.messagesapp.ui.components.ScreenTopBar
 import com.m4isper.messagesapp.ui.theme.LocalSpacing
 import dev.zacsweers.metrox.viewmodel.metroViewModel
+import kotlinx.coroutines.launch
 import java.time.ZoneId
 
 /**
@@ -80,11 +87,16 @@ fun MediaScreen(
 ) {
     val spacing = LocalSpacing.current
     val context = LocalContext.current
+    val scope = rememberCoroutineScope()
     val locale = LocalConfiguration.current.locales[0]
     val zone = remember { ZoneId.systemDefault() }
     val timePattern = rememberTimePattern()
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
     var viewerPartId by remember { mutableStateOf<Long?>(null) }
+    var selectedIds by remember { mutableStateOf<Set<Long>>(emptySet()) }
+    LaunchedEffect(uiState.filter, uiState.period, uiState.query) { selectedIds = emptySet() }
+    val saveFailedText = stringResource(R.string.media_save_failed)
+    val savedTextTemplate = stringResource(R.string.media_saved_count)
     val visible =
         remember(uiState.items, uiState.filter, uiState.period, uiState.query) {
             filterMedia(
@@ -103,12 +115,32 @@ fun MediaScreen(
     Scaffold(
         modifier = modifier.fillMaxSize().testTag("media_screen"),
         topBar = {
-            ScreenTopBar(
-                title = stringResource(R.string.media_title),
-                showBackButton = showBackButton,
-                onBack = onBack,
-                backTestTag = "media_back",
-            )
+            if (selectedIds.isNotEmpty()) {
+                MediaSelectionTopBar(
+                    selectedCount = selectedIds.size,
+                    onClose = { selectedIds = emptySet() },
+                    onShare = {
+                        shareMmsAttachments(context, selectedAttachments(visible, selectedIds))
+                        selectedIds = emptySet()
+                    },
+                    onSave = {
+                        val chosen = selectedAttachments(visible, selectedIds)
+                        selectedIds = emptySet()
+                        scope.launch {
+                            val saved = saveMmsAttachmentsToGallery(context, chosen)
+                            val message = if (saved > 0) savedTextTemplate.format(saved) else saveFailedText
+                            Toast.makeText(context, message, Toast.LENGTH_SHORT).show()
+                        }
+                    },
+                )
+            } else {
+                ScreenTopBar(
+                    title = stringResource(R.string.media_title),
+                    showBackButton = showBackButton,
+                    onBack = onBack,
+                    backTestTag = "media_back",
+                )
+            }
         },
     ) { innerPadding ->
         ReadingColumn(modifier = Modifier.padding(top = innerPadding.calculateTopPadding())) {
@@ -137,6 +169,18 @@ fun MediaScreen(
                                 viewModel.setFilter(MediaFilter.ALL)
                                 viewModel.setPeriod(MediaPeriod.ALL)
                                 viewModel.setQuery("")
+                            },
+                        )
+                    uiState.filter == MediaFilter.IMAGES ->
+                        MediaPhotoGrid(
+                            entries = visible,
+                            selectedIds = selectedIds,
+                            selectionMode = selectedIds.isNotEmpty(),
+                            bottomPadding = innerPadding.calculateBottomPadding() + spacing.xl,
+                            onOpenImage = { partId -> viewerPartId = partId },
+                            onToggleSelect = { partId ->
+                                selectedIds =
+                                    if (partId in selectedIds) selectedIds - partId else selectedIds + partId
                             },
                         )
                     else ->

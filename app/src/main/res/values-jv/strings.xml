@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Cetha</string>
     <string name="search_save_filter">Simpen saringan</string>
     <string name="search_remove_filter">Mbusak saringan sing disimpen</string>
-    <string name="search_operators_hint">Operator: saka:, wis: lampiran, wis: durung diwaca, sawise: YYYY-MM-DD, sadurunge: YYYY-MM-DD</string>
+    <string name="search_operators_hint">Operator: saka:, folder:, wis: lampiran, wis: foto, wis: durung diwaca, wis: lintang, sawise: YYYY-MM-DD, sadurunge: YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Aturan arsip</string>
     <string name="settings_archive_rules_summary">Arsip pesen sing mlebu kanthi topeng nomer utawa tembung kunci</string>
     <string name="archive_rules_title">Aturan arsip</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Kompres foto MMS lawas</string>
     <string name="settings_auto_compress_summary">Sapisan dina, encode maneh foto ing MMS sing luwih lawas saka 30 dina minangka JPEG sing luwih cilik</string>
     <string name="storage_chat_photos">Foto: %1$d · %2$s (bisa dikompres)</string>
+    <string name="archive_search_hint">Telusuri arsip</string>
+    <string name="archive_search_empty">Ora ana sing ditemokake ing arsip</string>
+    <string name="trash_clear_all">Sampah kosong</string>
+    <string name="trash_clear_confirm_title">Sampah kosong?</string>
+    <string name="trash_clear_confirm_text">Kabeh obrolan sing wis dibusak bakal dibusak kanthi permanen. Padha ora bisa dibalèkaké.</string>
+    <string name="trash_clear_confirm">kosong</string>
+    <string name="trash_cleared">Sampah diresiki</string>
+    <string name="media_save_selected">Simpen menyang galeri</string>
+    <string name="media_saved_count">Foto sing disimpen: %1$d</string>
+    <string name="media_save_failed">Ora bisa nyimpen foto</string>
+    <string name="notification_channel_backup">Pangeling serep</string>
+    <string name="notification_backup_title">Gawe serep kedaluwarsa</string>
+    <string name="notification_backup_overdue_text">Ora ana serep anyar kanggo %1$d dina. Priksa folder lan setelan serep.</string>
+    <string name="notification_backup_failed_text">Upaya serep pungkasan gagal. Priksa folder lan ruang kosong.</string>
+    <string name="repeat_weekdays">dina minggu</string>
 </resources>

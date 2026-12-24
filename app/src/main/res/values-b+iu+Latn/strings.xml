@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Tukisinattiaqtuq</string>
     <string name="search_save_filter">Sanirvainiq salummaqsaijjutimik</string>
     <string name="search_remove_filter">Piijarlugu sanirvaktausimajuq salummaqsaijjuti</string>
-    <string name="search_operators_hint">Aulattijiit: tavvanngat:, pisimavuq:ilaliutisimajuq, uqalimaaqtausimanngittuq, kinguniani:arraagu-MM-DD, sivuniani:arraagu-MM-DD</string>
+    <string name="search_operators_hint">Aulattijiit: tavvanngat:, paippaaquti:, pitaqaqtuq:atajuq, pitaqaqtuq:ajjinnguaq, uqalimaaqtausimanngittuq, nalunaikkutalik, kinguniani:YYYY-MM-DD, sivuniani:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Tuqquqtausimajunut maligait</string>
     <string name="settings_archive_rules_summary">Tuqquilutit tikippalliajunik titiqqanik naasautitigut uvvaluunniit uqausilluatatigut</string>
     <string name="archive_rules_title">Tuqquqtausimajunut maligait</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Mikilligiarlugit pituqait MMS ajjinnguat</string>
     <string name="settings_auto_compress_summary">Ulluq atausiarlugu, aaqqiksuikkannirlutit ajjinnguanik MMS-mi ulluit 30 ungataani mikinniqsaulutik JPEG-ngulutik</string>
     <string name="storage_chat_photos">Ajjinnguat: %1$d · %2$s (angilligiaqtaujunnaqtut)</string>
+    <string name="archive_search_hint">Qinirlutit tuqquqtausimajunik</string>
+    <string name="archive_search_empty">Nanisijuqanngilaq titiqqatuqarni</string>
+    <string name="trash_clear_all">Imaittuqanngittuq attarvik</string>
+    <string name="trash_clear_confirm_title">Imaittuqanngittuq attaku?</string>
+    <string name="trash_clear_confirm_text">Tamarmik piiqtausimajut uqaqatigiigutiit piiqtauniaqput taimanngalimaaq. Utiqtitaujunnanngilat.</string>
+    <string name="trash_clear_confirm">Iluliqangittuq</string>
+    <string name="trash_cleared">Attakuit piijaqtaujut</string>
+    <string name="media_save_selected">Sanirvaktauluni takujagaqarvingmut</string>
+    <string name="media_saved_count">Sanirvaktausimajut ajjinnguat: %1$d</string>
+    <string name="media_save_failed">Sanirvaijunnalaunngilat ajjinnguanik</string>
+    <string name="notification_channel_backup">Nalliukkumaat iqqaitittijjutit</string>
+    <string name="notification_backup_title">Nalliukkumaaq nutaunngilualiqtuq</string>
+    <string name="notification_backup_overdue_text">Nutaamik nalliukkumaaqtaqanngilaq %1$d ullunut. Qaujigiarlugu paippaaqutinga ammalu naqittagaq aaqqiksimaningit.</string>
+    <string name="notification_backup_failed_text">Kingulliqpaami kinguvviutinasuarniujuq kajusilaunngilaq. Qaujigiarlugu paippaaqutinga ammalu iniksaqanngilluni.</string>
+    <string name="repeat_weekdays">Pinasuarusiup ullunginni</string>
 </resources>

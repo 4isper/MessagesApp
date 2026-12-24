@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Bunkete</string>
     <string name="search_save_filter">Bumba filtre</string>
     <string name="search_remove_filter">Katula filtre yina bo me bumba</string>
-    <string name="search_operators_hint">Bantu ya ke salaka: katuka na:, kele ti:kima ya bo me kanga, kele:ya bo me tanga ve, na nima ya:ANN-MM-DD, na ntwala ya:ANN-MM-DD</string>
+    <string name="search_operators_hint">Bantu ya ke salaka: katuka na:, dossier:, kele ti:kima ya bo me kanga, kele ti:foto, kele:ya bo me tanga ve, kele ti bambwetete, na nima ya:AAA-MM-DD, na ntwala ya:AAA-MM-DD</string>
     <string name="settings_archive_rules_title">Misiku ya bima ya ntama</string>
     <string name="settings_archive_rules_summary">Bumba bansangu ya ke kota na nzila ya maske ya nimero to ngogo ya mfunu</string>
     <string name="archive_rules_title">Misiku ya bima ya ntama</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Kukanga bafoto ya MMS ya ntama</string>
     <string name="settings_auto_compress_summary">Mbala mosi na kilumbu, tula diaka bafoto na MMS ya ntama kuluta bilumbu 30 bonso ba JPEG ya fioti .</string>
     <string name="storage_chat_photos">Bafoto: %1$d · %2$s (bo lenda kanga yo)</string>
+    <string name="archive_search_hint">Sosa bima ya ntama</string>
+    <string name="archive_search_empty">Ata kima mosi ve me monana na bima ya ntama</string>
+    <string name="trash_clear_all">Poubelle ya mpamba</string>
+    <string name="trash_clear_confirm_title">Poubelle ya mpamba?</string>
+    <string name="trash_clear_confirm_text">Ba chat yonso ya bo me katula ta katuka kimakulu. Bo lenda vutudila yo ve.</string>
+    <string name="trash_clear_confirm">Mpamba</string>
+    <string name="trash_cleared">Bo me katula bamvindu</string>
+    <string name="media_save_selected">Bumba na galerie</string>
+    <string name="media_saved_count">Bafoto ya bo me bumba: %1$d</string>
+    <string name="media_save_failed">Nge lenda bumba ve bafoto</string>
+    <string name="notification_channel_backup">Bangibusa ya nsuka</string>
+    <string name="notification_backup_title">Sauvegarde me mana ngala</string>
+    <string name="notification_backup_overdue_text">Ata nsangu ya mpa ve sambu na bilumbu %1$d. Tala baparametre ya dossier mpi ya sauvegarde.</string>
+    <string name="notification_backup_failed_text">Kumeka ya nsuka ya kusala backup nungaka ve. Tala dossier mpi kisika ya mpamba.</string>
+    <string name="repeat_weekdays">Bilumbu ya mposo</string>
 </resources>

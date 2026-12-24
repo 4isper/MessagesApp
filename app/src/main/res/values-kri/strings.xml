@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Klia</string>
     <string name="search_save_filter">Sev filta</string>
     <string name="search_remove_filter">Rimov di filta we yu dɔn sev</string>
-    <string name="search_operators_hint">Opareshɔn dɛn: frɔm:, gɛt:atɛshɔn, na:nɔ rid, afta:YYYY-MM-DD, bifo:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Opareshɔn dɛn: frɔm:, fɔlda:, gɛt:atachmɛnt, gɛt:fɔto, na:nɔ rid, na:sta, afta:YYYY-MM-DD, bifo:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Di lɔ dɛn we de fɔ arkiv</string>
     <string name="settings_archive_rules_summary">Arkiv mɛsej dɛn we de kam bay nɔmba mask ɔ ki wɔd</string>
     <string name="archive_rules_title">Di lɔ dɛn we de fɔ arkiv</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Kɔmprɛs ol MMS foto dɛn</string>
     <string name="settings_auto_compress_summary">Wan tɛm insay di de, ri-ɛnkɔd foto dɛn na MMS we dɔn ol pas 30 dez as smɔl JPEG dɛn</string>
     <string name="storage_chat_photos">Foto: %1$d · %2$s (dɛn kin kɔmprɛs)</string>
+    <string name="archive_search_hint">Sɔch arkiv</string>
+    <string name="archive_search_empty">Natin nɔ bin de we dɛn bin fɛn na di arkiv</string>
+    <string name="trash_clear_all">Ɛmpti dɔti</string>
+    <string name="trash_clear_confirm_title">Ɛmpti dɔti?</string>
+    <string name="trash_clear_confirm_text">Ɔl di chat dɛn we dɛn dɔn dilit go kɔmɔt fɔ ɔltɛm. Dɛn nɔ go ebul fɔ mek dɛn kam bak.</string>
+    <string name="trash_clear_confirm">Ɛmti</string>
+    <string name="trash_cleared">Trash bin klia</string>
+    <string name="media_save_selected">Sev am na di galari</string>
+    <string name="media_saved_count">Fɔto dɛn we dɛn dɔn sev: %1$d</string>
+    <string name="media_save_failed">I nɔ bin ebul fɔ sev foto dɛn</string>
+    <string name="notification_channel_backup">Bak-ap mɛmba dɛn</string>
+    <string name="notification_backup_title">Backup nɔ de igen</string>
+    <string name="notification_backup_overdue_text">No nyu bak-ap fɔ %1$d dez. Chek di fɔlda ɛn di bak-ap sɛtin dɛn.</string>
+    <string name="notification_backup_failed_text">Di las bak-ap tray nɔ bin wok. Chek di fɔlda ɛn fri ples.</string>
+    <string name="repeat_weekdays">Di wikde dɛn</string>
 </resources>

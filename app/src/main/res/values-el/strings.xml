@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Σαφής</string>
     <string name="search_save_filter">Αποθήκευση φίλτρου</string>
     <string name="search_remove_filter">Αφαιρέστε το αποθηκευμένο φίλτρο</string>
-    <string name="search_operators_hint">Χειριστές: από:, έχει: συνημμένο, είναι: μη αναγνωσμένο, μετά: ΕΕΕΕ-ΜΜ-ΗΗ, πριν από: ΕΕΕΕ-ΜΜ-ΗΗ</string>
+    <string name="search_operators_hint">Χειριστές: from:, folder:, has:attachment, has:photo, is:unread, is:starred, after:YYYY-MM-DD, before:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Κανόνες αρχειοθέτησης</string>
     <string name="settings_archive_rules_summary">Αρχειοθετήστε τα εισερχόμενα μηνύματα κατά μάσκα αριθμού ή λέξη-κλειδί</string>
     <string name="archive_rules_title">Κανόνες αρχειοθέτησης</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Συμπιέστε παλιές φωτογραφίες MMS</string>
     <string name="settings_auto_compress_summary">Μία φορά την ημέρα, κωδικοποιήστε ξανά φωτογραφίες σε MMS παλαιότερες των 30 ημερών ως μικρότερα JPEG</string>
     <string name="storage_chat_photos">Φωτογραφίες: %1$d · %2$s (μπορεί να συμπιεστεί)</string>
+    <string name="archive_search_hint">Αναζήτηση αρχείου</string>
+    <string name="archive_search_empty">Δεν βρέθηκε τίποτα στο αρχείο</string>
+    <string name="trash_clear_all">Αδειάστε τα σκουπίδια</string>
+    <string name="trash_clear_confirm_title">Αδειάστε τα σκουπίδια;</string>
+    <string name="trash_clear_confirm_text">Όλες οι διαγραμμένες συνομιλίες θα καταργηθούν οριστικά. Δεν μπορούν να αποκατασταθούν.</string>
+    <string name="trash_clear_confirm">Αδειάζω</string>
+    <string name="trash_cleared">Τα σκουπίδια εκκαθαρίστηκαν</string>
+    <string name="media_save_selected">Αποθήκευση στη συλλογή</string>
+    <string name="media_saved_count">Αποθηκευμένες φωτογραφίες: %1$d</string>
+    <string name="media_save_failed">Δεν ήταν δυνατή η αποθήκευση φωτογραφιών</string>
+    <string name="notification_channel_backup">Εφεδρικές υπενθυμίσεις</string>
+    <string name="notification_backup_title">Η δημιουργία αντιγράφων ασφαλείας δεν είναι ενημερωμένη</string>
+    <string name="notification_backup_overdue_text">Δεν υπάρχει νέο αντίγραφο ασφαλείας για %1$d ημέρες. Ελέγξτε τις ρυθμίσεις φακέλου και αντιγράφων ασφαλείας.</string>
+    <string name="notification_backup_failed_text">Η τελευταία προσπάθεια δημιουργίας αντιγράφων ασφαλείας απέτυχε. Ελέγξτε το φάκελο και τον ελεύθερο χώρο.</string>
+    <string name="repeat_weekdays">Εργάσιμες</string>
 </resources>

@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Garbi</string>
     <string name="search_save_filter">Gorde iragazkia</string>
     <string name="search_remove_filter">Kendu gordetako iragazkia</string>
-    <string name="search_operators_hint">Eragileak: honetatik:, dauka: eranskina, da: irakurri gabea, ondoren:AAAA-MM-DD, aurretik:AAAA-MM-DD</string>
+    <string name="search_operators_hint">Eragileak: hona:, karpeta:, dauka:eranskina, dauka:argazkia, da: irakurri gabea, da: izarduna, ondoren:AAAA-MM-DD, aurretik:AAAA-MM-DD</string>
     <string name="settings_archive_rules_title">Artxibo-arauak</string>
     <string name="settings_archive_rules_summary">Artxibatu sarrerako mezuak zenbaki-maskara edo gako-hitz bidez</string>
     <string name="archive_rules_title">Artxibo-arauak</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Konprimitu MMS argazki zaharrak</string>
     <string name="settings_auto_compress_summary">Egunean behin, berriro kodetu argazkiak 30 egun baino zaharragoak diren MMS batean JPEG txikiago gisa</string>
     <string name="storage_chat_photos">Argazkiak: %1$d · %2$s (konprimitu daitezke)</string>
+    <string name="archive_search_hint">Bilatu artxiboa</string>
+    <string name="archive_search_empty">Ez da ezer aurkitu artxiboan</string>
+    <string name="trash_clear_all">Zaborrontzi hutsa</string>
+    <string name="trash_clear_confirm_title">Zaborrontzi hutsik?</string>
+    <string name="trash_clear_confirm_text">Ezabatutako txat guztiak betiko kenduko dira. Ezin dira berreskuratu.</string>
+    <string name="trash_clear_confirm">Hutsik</string>
+    <string name="trash_cleared">Zaborrontzia garbitu da</string>
+    <string name="media_save_selected">Gorde galerian</string>
+    <string name="media_saved_count">Gordetako argazkiak: %1$d</string>
+    <string name="media_save_failed">Ezin izan dira argazkiak gorde</string>
+    <string name="notification_channel_backup">Babeskopia abisuak</string>
+    <string name="notification_backup_title">Babeskopia zaharkituta dago</string>
+    <string name="notification_backup_overdue_text">Ez dago babeskopia berririk %1$d egunetan. Egiaztatu karpeta eta babeskopien ezarpenak.</string>
+    <string name="notification_backup_failed_text">Azken babeskopia saiakerak huts egin du. Begiratu karpeta eta espazio librea.</string>
+    <string name="repeat_weekdays">Astegunetan</string>
 </resources>

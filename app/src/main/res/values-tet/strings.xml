@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Klaru</string>
     <string name="search_save_filter">Salva filtru</string>
     <string name="search_remove_filter">Hasai filtru ne\'ebé rai ona</string>
-    <string name="search_operators_hint">Operadór sira: husi:, iha:aneksu, maka:la lee, hafoin:AAA-MM-DD, antes:AAA-MM-DD</string>
+    <string name="search_operators_hint">Operadór sira: husi:, pasta:, iha:aneksu, iha:foto, maka:la lee, maka:fitun, hafoin:AAA-MM-DD, antes:AAA-MM-DD</string>
     <string name="settings_archive_rules_title">Regra sira arkivu nian</string>
     <string name="settings_archive_rules_summary">Arkiva mensajen sira ne\'ebé tama tuir númeru máskara ka liafuan-xave</string>
     <string name="archive_rules_title">Regra sira arkivu nian</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Komprime foto MMS tuan sira</string>
     <string name="settings_auto_compress_summary">Loron ida dala ida, kode filafali foto sira iha MMS ne\'ebé tuan liu loron 30 hanesan JPEG ki\'ik liu</string>
     <string name="storage_chat_photos">Foto sira: %1$d · %2$s (bele komprimi)</string>
+    <string name="archive_search_hint">Buka arkivu</string>
+    <string name="archive_search_empty">La hetan buat ida iha arkivu</string>
+    <string name="trash_clear_all">Lixu mamuk</string>
+    <string name="trash_clear_confirm_title">Lixu mamuk?</string>
+    <string name="trash_clear_confirm_text">Chat hotu-hotu ne\'ebé maka elimina sei hasai permanentemente. Sira labele restaura.</string>
+    <string name="trash_clear_confirm">Mamuk</string>
+    <string name="trash_cleared">Lixu hamoos ona</string>
+    <string name="media_save_selected">Rai iha galeria</string>
+    <string name="media_saved_count">Foto sira ne\'ebé rai ona: %1$d</string>
+    <string name="media_save_failed">Labele rai foto sira</string>
+    <string name="notification_channel_backup">Lembransa sira ba backup</string>
+    <string name="notification_backup_title">Backup ne\'e antigu ona</string>
+    <string name="notification_backup_overdue_text">Laiha backup foun ba loron %1$d. Verifika pasta no konfigurasaun backup nian.</string>
+    <string name="notification_backup_failed_text">Tentativa backup ikus la konsege. Verifika pasta no espasu mamuk.</string>
+    <string name="repeat_weekdays">Loron-semana sira</string>
 </resources>

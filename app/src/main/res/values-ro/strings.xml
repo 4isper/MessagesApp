@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Clar</string>
     <string name="search_save_filter">Salvați filtrul</string>
     <string name="search_remove_filter">Eliminați filtrul salvat</string>
-    <string name="search_operators_hint">Operatori: din:, are:atașament, este:necitit, după:AAAA-LL-ZZ, înainte de:AAAA-LL-ZZ</string>
+    <string name="search_operators_hint">Operatori: din:, folder:, are:atașament, are:fotografie, este:necitit, este:marcat cu stea, după:AAAA-LL-ZZ, înainte de:AAAA-LL-ZZ</string>
     <string name="settings_archive_rules_title">Reguli de arhivare</string>
     <string name="settings_archive_rules_summary">Arhivați mesajele primite după masca numerică sau cuvânt cheie</string>
     <string name="archive_rules_title">Reguli de arhivare</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Comprimați fotografii MMS vechi</string>
     <string name="settings_auto_compress_summary">O dată pe zi, re-codificați fotografiile în MMS mai vechi de 30 de zile ca JPEG mai mici</string>
     <string name="storage_chat_photos">Fotografii: %1$d · %2$s (poate fi comprimate)</string>
+    <string name="archive_search_hint">Cauta in arhiva</string>
+    <string name="archive_search_empty">Nu s-a găsit nimic în arhivă</string>
+    <string name="trash_clear_all">Goliți gunoiul</string>
+    <string name="trash_clear_confirm_title">Coșul de gunoi gol?</string>
+    <string name="trash_clear_confirm_text">Toate conversațiile șterse vor fi eliminate definitiv. Ele nu pot fi restaurate.</string>
+    <string name="trash_clear_confirm">Gol</string>
+    <string name="trash_cleared">Coșul de gunoi a fost curățat</string>
+    <string name="media_save_selected">Salvați în galerie</string>
+    <string name="media_saved_count">Fotografii salvate: %1$d</string>
+    <string name="media_save_failed">Fotografiile nu au putut fi salvate</string>
+    <string name="notification_channel_backup">Mementouri de rezervă</string>
+    <string name="notification_backup_title">Backup-ul este depășit</string>
+    <string name="notification_backup_overdue_text">Nicio copie de rezervă nouă timp de %1$d zile. Verificați folderul și setările de backup.</string>
+    <string name="notification_backup_failed_text">Ultima încercare de rezervă a eșuat. Verificați folderul și spațiul liber.</string>
+    <string name="repeat_weekdays">În zilele lucrătoare</string>
 </resources>

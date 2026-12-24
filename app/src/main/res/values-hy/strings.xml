@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Պարզ</string>
     <string name="search_save_filter">Պահպանել զտիչը</string>
     <string name="search_remove_filter">Հեռացրեք պահպանված զտիչը</string>
-    <string name="search_operators_hint">Օպերատորներ. from:, has:attachment, is:չընթերցված, հետո:YYYY-MM-DD, առաջ:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Օպերատորներ՝ from:, folder:, has:attachment, has:photo, is:չընթերցված է, աստղանշված է, հետո:YYYY-MM-DD, առաջ:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Արխիվային կանոններ</string>
     <string name="settings_archive_rules_summary">Արխիվացրեք մուտքային հաղորդագրությունները համարի դիմակով կամ հիմնաբառով</string>
     <string name="archive_rules_title">Արխիվային կանոններ</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Սեղմեք հին MMS լուսանկարները</string>
     <string name="settings_auto_compress_summary">Օրը մեկ անգամ վերակոդավորեք 30 օրից ավելի հին MMS լուսանկարները որպես փոքր JPEG</string>
     <string name="storage_chat_photos">Լուսանկարներ՝ %1$d · %2$s (կարելի է սեղմել)</string>
+    <string name="archive_search_hint">Որոնել արխիվ</string>
+    <string name="archive_search_empty">Արխիվում ոչինչ չի գտնվել</string>
+    <string name="trash_clear_all">Դատարկեք աղբը</string>
+    <string name="trash_clear_confirm_title">Դատարկե՞լ աղբը:</string>
+    <string name="trash_clear_confirm_text">Բոլոր ջնջված զրույցները ընդմիշտ կհեռացվեն: Դրանք չեն կարող վերականգնվել։</string>
+    <string name="trash_clear_confirm">Դատարկ</string>
+    <string name="trash_cleared">Աղբարկղը մաքրվեց</string>
+    <string name="media_save_selected">Պահել պատկերասրահում</string>
+    <string name="media_saved_count">Պահված լուսանկարներ՝ %1$d</string>
+    <string name="media_save_failed">Չհաջողվեց պահել լուսանկարները</string>
+    <string name="notification_channel_backup">Պահուստային հիշեցումներ</string>
+    <string name="notification_backup_title">Պահուստավորումը հնացել է</string>
+    <string name="notification_backup_overdue_text">%1$d օրվա նոր պահուստավորում չկա: Ստուգեք թղթապանակը և կրկնօրինակի կարգավորումները:</string>
+    <string name="notification_backup_failed_text">Պահուստավորման վերջին փորձը ձախողվեց: Ստուգեք թղթապանակը և ազատ տարածությունը:</string>
+    <string name="repeat_weekdays">Շաբաթվա օրերը</string>
 </resources>

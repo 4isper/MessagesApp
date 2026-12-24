@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">পৰিষ্কাৰ</string>
     <string name="search_save_filter">ফিল্টাৰ সংৰক্ষণ কৰক</string>
     <string name="search_remove_filter">সংৰক্ষিত ফিল্টাৰ আঁতৰাওক</string>
-    <string name="search_operators_hint">অপাৰেটৰসমূহ: পৰা:, আছে:সংলগ্ন, হৈছে:অপঢ়া, পিছত:YYYY-MM-DD, আগতে:YYYY-MM-DD</string>
+    <string name="search_operators_hint">অপাৰেটৰ: পৰা:, ফোল্ডাৰ:, আছে:সংলগ্ন, আছে:ফটো, হৈছে:অপঢ়া, হৈছে:তাৰকা, পিছত:YYYY-MM-DD, আগতে:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">আৰ্কাইভৰ নিয়ম</string>
     <string name="settings_archive_rules_summary">অহা বাৰ্তাসমূহ নম্বৰ মাস্ক বা কীৱৰ্ডৰ দ্বাৰা আৰ্কাইভ কৰক</string>
     <string name="archive_rules_title">আৰ্কাইভৰ নিয়ম</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">পুৰণি এমএমএছ ফটো কম্প্ৰেছ কৰক</string>
     <string name="settings_auto_compress_summary">দিনটোত এবাৰ ৩০ দিনতকৈ পুৰণি এমএমএছত ফটোবোৰ সৰু জেপিইজি হিচাপে পুনৰ এনকোড কৰক</string>
     <string name="storage_chat_photos">ফটো: %1$d · %2$s (সংকোচিত কৰিব পাৰি)</string>
+    <string name="archive_search_hint">আৰ্কাইভ সন্ধান কৰক</string>
+    <string name="archive_search_empty">আৰ্কাইভত একো পোৱা নগ’ল</string>
+    <string name="trash_clear_all">খালী আৱৰ্জনা</string>
+    <string name="trash_clear_confirm_title">খালী আৱৰ্জনা?</string>
+    <string name="trash_clear_confirm_text">ডিলিট কৰা সকলো আড্ডা স্থায়ীভাৱে আঁতৰোৱা হ’ব। সেইবোৰ পুনৰুদ্ধাৰ কৰিব নোৱাৰি।</string>
+    <string name="trash_clear_confirm">খালী</string>
+    <string name="trash_cleared">আৱৰ্জনা পৰিষ্কাৰ হ’ল</string>
+    <string name="media_save_selected">গেলেৰীত সংৰক্ষণ কৰক</string>
+    <string name="media_saved_count">সংৰক্ষিত ফটো: %1$d</string>
+    <string name="media_save_failed">ফটো সংৰক্ষণ কৰিব পৰা নগ\'ল</string>
+    <string name="notification_channel_backup">বেকআপ সোঁৱৰাই দিয়া</string>
+    <string name="notification_backup_title">বেকআপ পুৰণি হৈ গৈছে</string>
+    <string name="notification_backup_overdue_text">%1$d দিনৰ বাবে কোনো নতুন বেকআপ নাই । ফোল্ডাৰ আৰু বেকআপ সংহতিসমূহ পৰীক্ষা কৰক।</string>
+    <string name="notification_backup_failed_text">শেষৰ বেকআপ প্ৰচেষ্টা বিফল হ\'ল। ফোল্ডাৰ আৰু মুক্ত স্থান পৰীক্ষা কৰক।</string>
+    <string name="repeat_weekdays">সপ্তাহৰ দিনত</string>
 </resources>

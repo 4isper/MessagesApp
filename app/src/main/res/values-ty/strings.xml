@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Pūai</string>
     <string name="search_save_filter">Haapa\'o i te tātari</string>
     <string name="search_remove_filter">Tangohia te tātari i tape\'ahia</string>
-    <string name="search_operators_hint">Te mau rave\'a: mai te:, te vai ra: te: aita i tai\'ohia, i muri mai i te: YYYY-MM-DD, na mua\'tu: YYYY-MM-DD</string>
+    <string name="search_operators_hint">Te mau rave\'a: mai te:, tauihaa:, te:faapiriraa, te:hoho\'a, aita i tai\'ohia, te:fetia, i muri mai:YYYY-MM-DD, na mua\'tu:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Te mau ture no te mau haapueraa</string>
     <string name="settings_archive_rules_summary">Haapa\'o i te mau poro\'i i roto mai na roto i te hoê tapo\'i mata e aore râ, te hoê parau fifi</string>
     <string name="archive_rules_title">Te mau ture no te mau haapueraa</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">A tata\'i i te mau hoho\'a MMS tahito</string>
     <string name="settings_auto_compress_summary">A faaohipa faahou i te mau hoho\'a i roto i te MMS hau atu i te 30 mahana ei mau JPEG na\'ina\'i a\'e hoê taime i te mahana</string>
     <string name="storage_chat_photos">Te mau hoho\'a: %1$d · %2$s (e nehenehe e tata\'i)</string>
+    <string name="archive_search_hint">Mimi i te mau haapueraa</string>
+    <string name="archive_search_empty">Aita e mea i itehia i roto i te mau haaputuraa</string>
+    <string name="trash_clear_all">Te mau hu\'ahu\'a</string>
+    <string name="trash_clear_confirm_title">Te mau hu\'ahu\'a?</string>
+    <string name="trash_clear_confirm_text">E iriti-ê-hia te mau aparauraa atoa i tumâhia. Eita te reira e nehenehe e faaho\'i-faahou-hia mai.</string>
+    <string name="trash_clear_confirm">Puai</string>
+    <string name="trash_cleared">Ua tata\'ihia te mau hu\'ahu\'a</string>
+    <string name="media_save_selected">Haapa\'o i te vahi tahua</string>
+    <string name="media_saved_count">Te mau hoho\'a tei tape\'ahia: %1$d</string>
+    <string name="media_save_failed">Aita e ti\'a ia faaherehere i te mau hoho\'a</string>
+    <string name="notification_channel_backup">Te mau haamana\'oraa</string>
+    <string name="notification_backup_title">Ua tahito roa te faaho\'i-faahou-raa</string>
+    <string name="notification_backup_overdue_text">Aita e faaho\'iraa apî no te %1$d mahana. Hi\'opo\'a i te tauihaa e te mau faanahoraa faaho\'i-faahou-raa.</string>
+    <string name="notification_backup_failed_text">Aita te tamataraa hopea i manuïa. Hi\'opo\'a i te tauihaa e te vahi taata ore.</string>
+    <string name="repeat_weekdays">Te mau mahana hepetoma</string>
 </resources>

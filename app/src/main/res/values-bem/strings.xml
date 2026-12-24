@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Ukubuuta</string>
     <string name="search_save_filter">Sunga icakusefa</string>
     <string name="search_remove_filter">Fumyeni icakusalapo icasungwa</string>
-    <string name="search_operators_hint">Ababomfya: ukufuma:, kuli:icabikwako, ni:icabula ukubelenga, panuma ya:Umwaka-Umwaka-MM-DD, ilyo:Umwaka-Umwaka-MM-DD</string>
+    <string name="search_operators_hint">Ababomfya: ukufuma:, icikope:, cili:icabikwako, cili:icikope, ci:tacibelenga, cili:intanda, panuma ya:Umwaka-Umwaka-MM-DD, pa ntanshi:Umwaka-Umwaka-MM-DD</string>
     <string name="settings_archive_rules_title">Amafunde ya kusungilamo</string>
     <string name="settings_archive_rules_summary">Sunga amashiwi ayaleisa ukubomfya inambala nangu ishiwi ilikalamba</string>
     <string name="archive_rules_title">Amafunde ya kusungilamo</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Shininkisheni ifikope ifya kale ifya MMS</string>
     <string name="settings_auto_compress_summary">Inshita imo pa bushiku, bwekeshapo ukubika ifikope mu MMS ifyapita inshiku 30 nga ifikope ifinono ifya JPEG</string>
     <string name="storage_chat_photos">Ifikope: %1$d · %2$s (kuti fyakosa)</string>
+    <string name="archive_search_hint">Fwayeni ifyakusungilamo</string>
+    <string name="archive_search_empty">Tapali icasangilwe mu fibikilo</string>
+    <string name="trash_clear_all">Ifisoso ifyabulamo nangu cimo</string>
+    <string name="trash_clear_confirm_title">Bushe ifisoso fyabulamo nangu cimo?</string>
+    <string name="trash_clear_confirm_text">Amalyashi yonse ayafumiishiwapo yakafumiishiwapo umuyayaya. Te kuti fibweshiwe.</string>
+    <string name="trash_clear_confirm">Icabulwamo</string>
+    <string name="trash_cleared">Ifisoso fyafumiishiwapo</string>
+    <string name="media_save_selected">Sungeni ku fikope</string>
+    <string name="media_saved_count">Ifikope ifyasungilwa: %1$d</string>
+    <string name="media_save_failed">Teti nsungile ifikope</string>
+    <string name="notification_channel_backup">Ifibukisho fyakusungilamo</string>
+    <string name="notification_backup_title">Ukusunga kwapwa inshita</string>
+    <string name="notification_backup_overdue_text">Tapali ukusunga ukupya ukwa nshiku %1$d. Moneni folda ne fipekanyo fya kusunga.</string>
+    <string name="notification_backup_failed_text">Ukwesha kwa kulekelesha ukwa kusunga kwafilwa. Moneni folda ne ncende iyabulamo.</string>
+    <string name="repeat_weekdays">Inshiku sha mulungu</string>
 </resources>

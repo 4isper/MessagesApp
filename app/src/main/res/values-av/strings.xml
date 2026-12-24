@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">БацӀцӀадаб</string>
     <string name="search_save_filter">Хвасар гьабе фильтр</string>
     <string name="search_remove_filter">Хвасар гьабураб фильтр бахъе</string>
-    <string name="search_operators_hint">Операторы: из:, имеет:приложение, есть:непрочитанный, после:ГГГГ-ММ-ДД, до:ГГГГ-ММ-ДД</string>
+    <string name="search_operators_hint">Операторы: из:, папка:, имеет:вложение, имеет:фото, есть:непрочитанный, есть:звезда, после:ГГГГ-ММ-ДД, до:ГГГГ-ММ-ДД</string>
     <string name="settings_archive_rules_title">Архивалъул къагӀидаби .</string>
     <string name="settings_archive_rules_summary">Архивировать входящие сообщения по номерной маске или ключевому слову</string>
     <string name="archive_rules_title">Архивалъул къагӀидаби .</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Басрияб ММСалъул суратал къвакӀизаре</string>
     <string name="settings_auto_compress_summary">Къойил цо нухалъ 30 къоялдаса некӀсиял ММСазда ругел суратал цӀидасан кодировка гьабе гьитӀинал JPEG-ал хӀисабалда</string>
     <string name="storage_chat_photos">Суратазда: %1$d · %2$s (къвакӀизабизе бегьула)</string>
+    <string name="archive_search_hint">Архивалъул цӀех-рех</string>
+    <string name="archive_search_empty">Архивалда щибго батичӀо</string>
+    <string name="trash_clear_all">ЧӀобогояб рищни-къул</string>
+    <string name="trash_clear_confirm_title">ЧӀобогояб кьишни-къул?</string>
+    <string name="trash_clear_confirm_text">Киналго тӀагӀинарурал чатал даималъего нахъе рахъизе руго. Гьел цӀи гьаризе кӀоларо.</string>
+    <string name="trash_clear_confirm">ЧӀобогояб</string>
+    <string name="trash_cleared">Мусор бацӀцӀад гьабуна</string>
+    <string name="media_save_selected">Галереялда хвасар гьабе</string>
+    <string name="media_saved_count">Хвасар гьарурал суратал: %1$d</string>
+    <string name="media_save_failed">Сурат цӀунизе кӀвечӀо</string>
+    <string name="notification_channel_backup">Резервалъулал ракӀалде щвеял</string>
+    <string name="notification_backup_title">Резервалъулаб копия басралъана</string>
+    <string name="notification_backup_overdue_text">%1$d къоялъ цӀияб резервалъулаб копия гьечӀо. Папкаялъул ва резервалъул настройкабазул хал гьабе.</string>
+    <string name="notification_backup_failed_text">Ахирисеб резервалъулаб хӀалбихиялъул хӀасил ккечӀо. Папкаялъул ва эркенаб бакӀалъул хал гьабе.</string>
+    <string name="repeat_weekdays">Анкьил къоял</string>
 </resources>

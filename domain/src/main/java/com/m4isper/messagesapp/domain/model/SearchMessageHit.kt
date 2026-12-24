@@ -12,4 +12,6 @@ data class SearchMessageHit(
     val isRead: Boolean = true,
     /** У MMS есть нетекстовое вложение (фото, аудио, файл). */
     val hasAttachment: Boolean = false,
+    /** У MMS есть фото (часть с типом `image/…`). */
+    val hasPhoto: Boolean = false,
 )

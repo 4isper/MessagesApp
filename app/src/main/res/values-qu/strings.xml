@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Pichay</string>
     <string name="search_save_filter">Filtrota waqaychay</string>
     <string name="search_remove_filter">Waqaychasqa filtrota hurquy</string>
-    <string name="search_operators_hint">Operadores:manta:, kan:k\'askasqa, kan:mana ñawirisqa, qhipaman:YYYY-MM-DD, ñawpaq:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Operadores:manta:, carpeta:, kan:k\'askasqa, kan:foto, kan:mana ñawirisqa, kan:quyllurchasqa, qhipaman:YYYY-MM-DD, ñawpaq:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Waqaychasqa kamachiykuna</string>
     <string name="settings_archive_rules_summary">Yaykusqa willakuykunata yupay maskaywan utaq llalliq simiwan waqaychay</string>
     <string name="archive_rules_title">Waqaychasqa kamachiykuna</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Ñawpa MMS fotokunata ñit’iy</string>
     <string name="settings_auto_compress_summary">Huk kuti p\'unchawpi, MMS kaqpi fotokunata musuqmanta codificay aswan ñawpaq 30 p\'unchawmanta aswan huch\'uy JPEGkuna hina</string>
     <string name="storage_chat_photos">Fotokuna: %1$d · %2$s (t\'inkisqa kanman)</string>
+    <string name="archive_search_hint">Maskay waqaychasqa</string>
+    <string name="archive_search_empty">Mana imapas waqaychasqapi tarisqachu</string>
+    <string name="trash_clear_all">Ch’usaq q’upa</string>
+    <string name="trash_clear_confirm_title">¿Ch’usaq basura?</string>
+    <string name="trash_clear_confirm_text">Llapan qullusqa rimanakuykunam wiñaypaq hurqusqa kanqa. Manataqmi kutichiyta atikunmanchu.</string>
+    <string name="trash_clear_confirm">Mana imayuq</string>
+    <string name="trash_cleared">Basurakuna chuyanchasqa</string>
+    <string name="media_save_selected">Galería nisqapi waqaychay</string>
+    <string name="media_saved_count">Waqaychasqa fotokuna: %1$d</string>
+    <string name="media_save_failed">Mana fotokunata waqaychayta atirqanchu</string>
+    <string name="notification_channel_backup">Waqaychasqa yuyarichiykuna</string>
+    <string name="notification_backup_title">Copia de seguridad manaña tiempoyuqñam</string>
+    <string name="notification_backup_overdue_text">%1$d p\'unchawkunapaq mana musuq waqaychasqachu. Carpeta chaymanta copia de seguridad churanakuna qhaway.</string>
+    <string name="notification_backup_failed_text">Qhipa kaq waqaychasqa kallpachakuyqa manam atirqanchu. Carpetapi hinaspa libre espaciota qaway.</string>
+    <string name="repeat_weekdays">Simana punchawkunapi</string>
 </resources>

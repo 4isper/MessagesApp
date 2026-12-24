@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Zomveka</string>
     <string name="search_save_filter">Sungani fyuluta</string>
     <string name="search_remove_filter">Chotsani fyuluta yosungidwa</string>
-    <string name="search_operators_hint">Othandizira: kuchokera ku:, ali: chophatikizira, ndi:chosawerengedwa, pambuyo pa:YYYY-MM-DD, asanakhale:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Othandizira: kuchokera ku:, foda:, ali:chochomelera, ali:chithunzi, sichinawerengedwe, ndi:chokhala ndi nyenyezi, pambuyo pa:YYYY-MM-DD, asanakhale:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Malamulo a Archive</string>
     <string name="settings_archive_rules_summary">Sungani mauthenga obwera ndi chigoba cha nambala kapena mawu ofunika</string>
     <string name="archive_rules_title">Malamulo a Archive</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Tsitsani zithunzi zakale za MMS</string>
     <string name="settings_auto_compress_summary">Kamodzi patsiku, sunganinso zithunzi mu MMS zakale kuposa masiku 30 ngati ma JPEG ang\'onoang\'ono</string>
     <string name="storage_chat_photos">Zithunzi: %1$d · %2$s (akhoza kupsinjidwa)</string>
+    <string name="archive_search_hint">Sakani zakale</string>
+    <string name="archive_search_empty">Palibe chomwe chapezeka munkhokwe</string>
+    <string name="trash_clear_all">Chotsani zinyalala</string>
+    <string name="trash_clear_confirm_title">Chotsani zinyalala?</string>
+    <string name="trash_clear_confirm_text">Macheza onse ochotsedwa adzachotsedwa mpaka kalekale. Iwo sangakhoze kubwezeretsedwa.</string>
+    <string name="trash_clear_confirm">Chopanda kanthu</string>
+    <string name="trash_cleared">Zinyalala zachotsedwa</string>
+    <string name="media_save_selected">Sungani ku gallery</string>
+    <string name="media_saved_count">Zithunzi zosungidwa: %1$d</string>
+    <string name="media_save_failed">Sizinathe kusunga zithunzi</string>
+    <string name="notification_channel_backup">zikumbutso zosunga zobwezeretsera</string>
+    <string name="notification_backup_title">Zosunga zobwezeretsera zachikale</string>
+    <string name="notification_backup_overdue_text">Palibe zosunga zobwezeretsera zatsopano kwa masiku %1$d. Chongani chikwatu ndi zosunga zobwezeretsera.</string>
+    <string name="notification_backup_failed_text">Kusunga komaliza kunalephera. Yang\'anani chikwatu ndi malo aulere.</string>
+    <string name="repeat_weekdays">Masiku a sabata</string>
 </resources>

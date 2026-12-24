@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Klè</string>
     <string name="search_save_filter">Sove filtre</string>
     <string name="search_remove_filter">Retire filtre sove</string>
-    <string name="search_operators_hint">Operatè: soti nan:, gen:atachman, se:pa li, apre:AAAA-MM-JJ, anvan:AAAA-MM-JJ</string>
+    <string name="search_operators_hint">Operatè: soti nan:, folder:, gen:atachman, gen:foto, se:pa li, se:star, apre:AAAA-MM-JJ, anvan:AAAA-MM-JJ</string>
     <string name="settings_archive_rules_title">Règ achiv yo</string>
     <string name="settings_archive_rules_summary">Achive mesaj k ap fèk ap rantre yo pa mask nimewo oswa mo kle</string>
     <string name="archive_rules_title">Règ achiv yo</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Konprese ansyen foto MMS yo</string>
     <string name="settings_auto_compress_summary">Yon fwa pa jou, re-kode foto nan MMS ki gen plis pase 30 jou kòm pi piti JPEG</string>
     <string name="storage_chat_photos">Foto: %1$d · %2$s (kapab konprese)</string>
+    <string name="archive_search_hint">Chèche achiv</string>
+    <string name="archive_search_empty">Pa gen anyen yo jwenn nan achiv la</string>
+    <string name="trash_clear_all">Vide fatra</string>
+    <string name="trash_clear_confirm_title">Vide fatra?</string>
+    <string name="trash_clear_confirm_text">Tout chat efase yo pral retire pou tout tan. Yo pa ka retabli.</string>
+    <string name="trash_clear_confirm">Vide</string>
+    <string name="trash_cleared">Fatra netwaye</string>
+    <string name="media_save_selected">Sove nan galri</string>
+    <string name="media_saved_count">Foto yo te sove: %1$d</string>
+    <string name="media_save_failed">Pa t \'kapab sove foto yo</string>
+    <string name="notification_channel_backup">Sovgad rapèl</string>
+    <string name="notification_backup_title">Sovgad se demode</string>
+    <string name="notification_backup_overdue_text">Pa gen nouvo backup pou %1$d jou. Tcheke katab la ak anviwònman backup.</string>
+    <string name="notification_backup_failed_text">Dènye tantativ backup la echwe. Tcheke katab la ak espas gratis.</string>
+    <string name="repeat_weekdays">Jou lasemèn yo</string>
 </resources>

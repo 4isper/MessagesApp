@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Аяҙ</string>
     <string name="search_save_filter">Һаҡлау фильтр</string>
     <string name="search_remove_filter">Һаҡланған фильтрҙы юйырға</string>
-    <string name="search_operators_hint">Операторҙар: дан:, бар:ҡушымта, бар:уҡылмаған, һуң:ЙЙЙ-ММ-ДД, алдынан:ЙЙЙ-ММ-ДД</string>
+    <string name="search_operators_hint">Операторҙар::, папка:, бар:ҡушымта, бар:фото, уҡылмаған, йондоҙло, йондоҙло, һуң:ЙГЙ-ММ-ДД, алдынан:ЙГЙ-ММ-ДД</string>
     <string name="settings_archive_rules_title">Архив ҡағиҙәләре</string>
     <string name="settings_archive_rules_summary">Килгән хәбәрҙәрҙе һанлы битлек йәки төп һүҙ буйынса архивлау</string>
     <string name="archive_rules_title">Архив ҡағиҙәләре</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Иҫке ММС фотоһүрәттәрен ҡыҫыу</string>
     <string name="settings_auto_compress_summary">Көнөнә бер тапҡыр, яңынан кодлау фотоһүрәттәр ММС иҫке 30 көндән бәләкәйерәк JPEGs</string>
     <string name="storage_chat_photos">Фотолар: %1$d · %2$s (ҡыҫтырырға мөмкин)</string>
+    <string name="archive_search_hint">Архив эҙләү</string>
+    <string name="archive_search_empty">Архивта бер нәмә лә табылмаған .</string>
+    <string name="trash_clear_all">Буш сүплек</string>
+    <string name="trash_clear_confirm_title">Буш сүп-сар?</string>
+    <string name="trash_clear_confirm_text">Бөтә юйылған чаттар ҙа мәңгелеккә юйыласаҡ. Уларҙы тергеҙеп булмай.</string>
+    <string name="trash_clear_confirm">Буш</string>
+    <string name="trash_cleared">Сүп-сар таҙартылды</string>
+    <string name="media_save_selected">Галереяға һаҡлау</string>
+    <string name="media_saved_count">Һаҡланған фотолар: %1$d</string>
+    <string name="media_save_failed">Фотоларҙы һаҡлай алманыҡ</string>
+    <string name="notification_channel_backup">Резерв иҫкәртмәләр</string>
+    <string name="notification_backup_title">Резерв күсермәһе иҫкергән</string>
+    <string name="notification_backup_overdue_text">%1$d көн өсөн яңы резерв копияһы юҡ. Папка һәм резерв копияһы параметрҙарын тикшерергә.</string>
+    <string name="notification_backup_failed_text">Һуңғы резерв копиялау тырышлығы уңышһыҙлыҡҡа осраны. Папканы һәм буш урынды тикшерергә.</string>
+    <string name="repeat_weekdays">Эш көндәре</string>
 </resources>

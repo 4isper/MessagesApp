@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">B´a´n</string>
     <string name="search_save_filter">Q´onk t-xaq u´j</string>
     <string name="search_remove_filter">Q´i´n aju´ filtro t-xq´uqin</string>
-    <string name="search_operators_hint">Operadores: desde:, tiene:adjunto, es:unread, después de:AAA-MM-DD, antes de:AAA-MM-DD</string>
+    <string name="search_operators_hint">Operadores: desde:, carpeta:, tiene:adjunto, tiene:foto, es:unread, es:estrellado, después de:AAA-MM-DD, antes de:AAA-MM-DD</string>
     <string name="settings_archive_rules_title">kawb´il te archivo</string>
     <string name="settings_archive_rules_summary">Q´onk t-xaq u´j n-tzaj t-xnaq´tza´n kyi´j tajlal mask moqa yol t-xilen</string>
     <string name="archive_rules_title">kawb´il te archivo</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Q´onk t-xaq u´j ojtxi tilb´ilal MMS</string>
     <string name="settings_auto_compress_summary">Jun maj toj q´ij, tz´okx t-xaqpin juntl majl qe tilb´ilal toj MMS ma tzik´ 30 q´ij t-xe´l t-xilen JPEGs</string>
     <string name="storage_chat_photos">tilb´ilal: %1$d · %2$s (b´a´n t-xi t-xupin)</string>
+    <string name="archive_search_hint">Jyon archivo</string>
+    <string name="archive_search_empty">myia jun tiy n-kanet toj t-xaq u´j</string>
+    <string name="trash_clear_all">tz´is tz´il</string>
+    <string name="trash_clear_confirm_title">¿Tze´n t-xaq?</string>
+    <string name="trash_clear_confirm_text">Kykyaqil aye chats n-el kyi´n n-el kyi´n te jumajx. Mlay bʼant tuʼn kymeltzʼaj juntl maj.</string>
+    <string name="trash_clear_confirm">Miti toj</string>
+    <string name="trash_cleared">tz´is n-chi b´aj t-saqin</string>
+    <string name="media_save_selected">Q´onk toj galería</string>
+    <string name="media_saved_count">Qe tilb´ilal n-ok t-xq´uqin: %1$d</string>
+    <string name="media_save_failed">Mya b´ant t-xq´uqin qe tilb´ilal</string>
+    <string name="notification_channel_backup">Nab´il te kolb´il</string>
+    <string name="notification_backup_title">Aju t-xq´uqb´il t-xilen mya b´aj t-xilen</string>
+    <string name="notification_backup_overdue_text">Myia jun ak´aj t-xilen te %1$d q´ij. Qʼonka twitza tiʼj carpeta ex tiʼj aju tten t-xqʼuqbʼil.</string>
+    <string name="notification_backup_failed_text">A b´ajsb´il t-xilen t-xq´uqb´il mya b´ant. Qʼonka twitza tiʼj carpeta ex tiʼj lugar tzaqpiʼn.</string>
+    <string name="repeat_weekdays">q´ij te aq´untl</string>
 </resources>

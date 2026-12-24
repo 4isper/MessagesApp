@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">ꯑꯁꯦꯡꯕ</string>
     <string name="search_save_filter">ꯐꯤꯜꯇꯔ ꯁꯦꯚ ꯇꯧꯕꯥ꯫</string>
     <string name="search_remove_filter">ꯁꯦꯚ ꯇꯧꯔꯕꯥ ꯐꯤꯜꯇꯔ ꯑꯗꯨ ꯂꯧꯊꯣꯀꯎ꯫</string>
-    <string name="search_operators_hint">ꯑꯣꯄꯔꯦꯇꯔꯁꯤꯡ:ꯗꯒꯤ:, ꯂꯩ:ꯑꯦꯇꯦꯆꯃꯦꯟꯇ, ꯑꯁꯤ:ꯄꯥꯗꯕꯥ, ꯃꯇꯨꯡꯗꯥ:YYYY-MM-DD, ꯃꯃꯥꯡꯗꯥ:YYYY-MM-DD</string>
+    <string name="search_operators_hint">ꯑꯣꯄꯔꯦꯇꯔꯁꯤꯡ:ꯗꯒꯤ:, ꯐꯣꯜꯗꯔ:, ꯂꯩ:ꯑꯦꯇꯦꯆꯃꯦꯟꯇ, ꯂꯩ:ꯐꯣꯇꯣ, ꯑꯁꯤ:ꯄꯥꯗꯕꯥ, ꯑꯁꯤ:ꯁ꯭ꯇꯥꯔ ꯇꯧꯕꯥ, ꯃꯇꯨꯡꯗꯥ:YYYY-MM-DD, ꯃꯃꯥꯡꯗꯥ:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">ꯑꯥꯔꯀꯤꯑꯣꯂꯣꯖꯤꯒꯤ ꯅꯤꯌꯃꯁꯤꯡ꯫</string>
     <string name="settings_archive_rules_summary">ꯂꯥꯀꯄꯥ ꯃꯦꯁꯦꯖꯁꯤꯡ ꯑꯗꯨ ꯅꯝꯕꯔ ꯃꯥꯁ꯭ꯛ ꯅꯠꯠꯔꯒꯥ ꯀꯤ-ꯋꯥꯔꯗꯀꯤ ꯈꯨꯠꯊꯥꯡꯗꯥ ꯑꯥꯔꯀꯤꯕ ꯇꯧꯕꯥ꯫</string>
     <string name="archive_rules_title">ꯑꯥꯔꯀꯤꯑꯣꯂꯣꯖꯤꯒꯤ ꯅꯤꯌꯃꯁꯤꯡ꯫</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">ꯑꯔꯤꯕꯥ ꯑꯦꯝ.ꯑꯦꯝ.ꯑꯦꯁ.ꯀꯤ ꯐꯣꯇꯣꯁꯤꯡ ꯀꯝꯞꯔꯦꯁꯟ ꯇꯧꯕꯥ꯫</string>
     <string name="settings_auto_compress_summary">ꯅꯣꯡꯃꯗꯥ ꯑꯃꯨꯛ ꯍꯟꯅꯥ, ꯅꯨꯃꯤꯠ 30ꯗꯒꯤ ꯍꯦꯟꯅꯥ ꯑꯔꯤꯕꯥ MMSꯇꯥ ꯐꯣꯇꯣꯁꯤꯡ ꯑꯗꯨ ꯑꯄꯤꯀꯄꯥ JPEGꯁꯤꯡ ꯑꯣꯏꯅꯥ ꯑꯃꯨꯛ ꯍꯟꯅꯥ ꯑꯦꯅꯀꯣꯗ ꯇꯧ꯫</string>
     <string name="storage_chat_photos">ꯐꯣꯇꯣꯁꯤꯡ: %1$d · %2$s (ꯀꯝꯞꯔꯦꯁ ꯇꯧꯕꯥ ꯌꯥꯏ)</string>
+    <string name="archive_search_hint">ꯁꯥꯔꯆ ꯑꯥꯔꯀꯤꯑꯣꯂꯣꯖꯤ꯫</string>
+    <string name="archive_search_empty">ꯑꯥꯔꯀꯤꯑꯣꯂꯣꯖꯤꯗꯥ ꯀꯔꯤꯒꯨꯝꯕꯥ ꯑꯃꯠꯇꯥ ꯐꯪꯈꯤꯗꯦ꯫</string>
+    <string name="trash_clear_all">ꯑꯍꯥꯡꯕꯥ ꯇ꯭ꯔꯥꯁ꯫</string>
+    <string name="trash_clear_confirm_title">ꯏꯝꯄꯣꯔꯠ ꯇ꯭ꯔꯥꯁ?</string>
+    <string name="trash_clear_confirm_text">ꯃꯨꯠꯊꯠꯂꯕꯥ ꯆꯦꯠ ꯄꯨꯝꯅꯃꯛ ꯃꯇꯝ ꯆꯨꯞꯄꯒꯤ ꯑꯣꯏꯅꯥ ꯂꯧꯊꯣꯛꯀꯅꯤ꯫ ꯃꯈꯣꯌꯁꯤꯡ ꯑꯁꯤ ꯑꯃꯨꯛ ꯍꯟꯅꯥ ꯁꯦꯃꯒꯠꯄꯥ ꯉꯃꯗꯦ꯫</string>
+    <string name="trash_clear_confirm">ꯑꯍꯥꯡꯕ</string>
+    <string name="trash_cleared">ꯇ꯭ꯔꯥꯁ ꯀ꯭ꯂꯤꯌꯥꯔ ꯇꯧꯈꯤ꯫</string>
+    <string name="media_save_selected">ꯒꯦꯜꯂꯔꯤꯗꯥ ꯁꯦꯚ ꯇꯧ꯫</string>
+    <string name="media_saved_count">ꯁꯦꯚ ꯇꯧꯔꯕꯥ ꯐꯣꯇꯣꯁꯤꯡ: %1$d</string>
+    <string name="media_save_failed">ꯐꯣꯇꯣꯁꯤꯡ ꯁꯦꯚ ꯇꯧꯕꯥ ꯉꯃꯈꯤꯗꯦ꯫</string>
+    <string name="notification_channel_backup">ꯕꯦꯀꯑꯞ ꯔꯤꯃꯥꯏꯟꯗꯔꯁꯤꯡ꯫</string>
+    <string name="notification_backup_title">ꯕꯦꯀꯑꯞ ꯑꯁꯤ ꯃꯇꯝ ꯂꯣꯏꯔꯦ꯫</string>
+    <string name="notification_backup_overdue_text">%1$d ꯅꯨꯃꯤꯠꯁꯤꯡꯒꯤꯗꯃꯛ ꯑꯅꯧꯕꯥ ꯕꯦꯀꯑꯞ ꯑꯃꯠꯇꯥ ꯂꯩꯇꯦ꯫ ꯐꯣꯜꯗꯔ ꯑꯃꯁꯨꯡ ꯕꯦꯀꯑꯞ ꯁꯦꯇꯤꯡꯁꯤꯡ ꯑꯗꯨ ꯆꯦꯛ ꯇꯧ꯫</string>
+    <string name="notification_backup_failed_text">ꯑꯔꯣꯏꯕꯥ ꯕꯦꯀꯑꯞ ꯍꯣꯠꯅꯕꯥ ꯑꯗꯨ ꯃꯥꯌ ꯄꯥꯀꯈꯤꯗꯦ꯫ ꯐꯣꯜꯗꯔ ꯑꯃꯁꯨꯡ ꯐ꯭ꯔꯤ ꯁ꯭ꯄꯦꯁ ꯑꯗꯨ ꯆꯦꯛ ꯇꯧ꯫</string>
+    <string name="repeat_weekdays">ꯅꯨꯃꯤꯠ ꯈꯨꯗꯤꯡꯒꯤ꯫</string>
 </resources>

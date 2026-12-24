@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Soilleir</string>
     <string name="search_save_filter">Sàbhail sìoltachan</string>
     <string name="search_remove_filter">Thoir air falbh an criathrag a chaidh a shàbhaladh</string>
-    <string name="search_operators_hint">Luchd-obrachaidh: bho:, tha: ceangal, tha: gun leughadh, às deidh: BBBB-MM-DD, ro: BBBB-MM-DD</string>
+    <string name="search_operators_hint">Luchd-obrachaidh: bho :, pasgan :, tha: ceangal, tha: dealbh, tha: gun leughadh, tha: le rionnag, às deidh: BBBB-MM-DD, ro: BBBB-MM-DD</string>
     <string name="settings_archive_rules_title">Riaghailtean tasglann</string>
     <string name="settings_archive_rules_summary">Tasglann teachdaireachdan a tha a’ tighinn a-steach le masg àireamh no prìomh fhacal</string>
     <string name="archive_rules_title">Riaghailtean tasglann</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Luchdaich a-nuas seann dealbhan MMS</string>
     <string name="settings_auto_compress_summary">Aon uair san latha, ath-chòdaich dealbhan ann am MMS nas sine na 30 latha mar JPEGn nas lugha</string>
     <string name="storage_chat_photos">Dealbhan: %1$d · %2$s (faodar an teannachadh)</string>
+    <string name="archive_search_hint">Rannsaich tasglann</string>
+    <string name="archive_search_empty">Chan eil dad ri lorg san tasglann</string>
+    <string name="trash_clear_all">Sgudal falamh</string>
+    <string name="trash_clear_confirm_title">An sgudal falamh?</string>
+    <string name="trash_clear_confirm_text">Thèid a h-uile còmhradh a chaidh a dhubhadh às a thoirt air falbh gu buan. Chan urrainn dhaibh a bhith air an toirt air ais.</string>
+    <string name="trash_clear_confirm">Falamh</string>
+    <string name="trash_cleared">Sgudal air a ghlanadh</string>
+    <string name="media_save_selected">Sàbhail gu gailearaidh</string>
+    <string name="media_saved_count">Dealbhan air an sàbhaladh: %1$d</string>
+    <string name="media_save_failed">Cha b\' urrainn dhuinn dealbhan a shàbhaladh</string>
+    <string name="notification_channel_backup">Cuimhneachain cùl-taic</string>
+    <string name="notification_backup_title">Tha cùl-taic seann-fhasanta</string>
+    <string name="notification_backup_overdue_text">Chan eil lethbhreac-glèidhidh ùr ann airson %1$d latha. Thoir sùil air a’ phasgan agus na roghainnean cùl-taic.</string>
+    <string name="notification_backup_failed_text">Dh\'fhàillig an oidhirp lethbhreac-glèidhidh mu dheireadh. Thoir sùil air a \'phasgan agus àite an-asgaidh.</string>
+    <string name="repeat_weekdays">Làithean na seachdain</string>
 </resources>

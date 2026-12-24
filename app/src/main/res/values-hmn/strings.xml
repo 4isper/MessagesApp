@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Ntshiab</string>
     <string name="search_save_filter">Txuag lim</string>
     <string name="search_remove_filter">Tshem cov lim uas tau khaws tseg</string>
-    <string name="search_operators_hint">Operators: from:, has:attachment, is: unread, after:YYYY-MM-DD, ua ntej:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Operators: from:, folder:, has:attachment, has:photo, is:unread, is:starred, after:YYYY-MM-DD, before:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Cov cai khaws cia</string>
     <string name="settings_archive_rules_summary">Khaws cov lus xa tuaj los ntawm tus lej npog lossis lo lus tseem ceeb</string>
     <string name="archive_rules_title">Cov cai khaws cia</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Nthuav cov duab MMS qub</string>
     <string name="settings_auto_compress_summary">Ib hnub ib zaug, rov encode cov duab hauv MMS laus dua 30 hnub ua JPEGs me</string>
     <string name="storage_chat_photos">Cov duab: %1$d · %2$s (yuav tau compressed)</string>
+    <string name="archive_search_hint">Nrhiav archive</string>
+    <string name="archive_search_empty">Tsis muaj dab tsi pom nyob rau hauv archive</string>
+    <string name="trash_clear_all">Cov thoob khib nyiab</string>
+    <string name="trash_clear_confirm_title">Lub thoob khib nyiab?</string>
+    <string name="trash_clear_confirm_text">Tag nrho cov deleted chats yuav raug tshem tawm mus tas li. Lawv kho tsis tau.</string>
+    <string name="trash_clear_confirm">Npua</string>
+    <string name="trash_cleared">Cov thoob khib nyiab tshem tawm</string>
+    <string name="media_save_selected">Txuag mus rau lub gallery</string>
+    <string name="media_saved_count">Cov duab khaws tseg: %1$d</string>
+    <string name="media_save_failed">Khaws tsis tau duab</string>
+    <string name="notification_channel_backup">Backup ceeb toom</string>
+    <string name="notification_backup_title">Kev thaub qab tsis dhau hnub</string>
+    <string name="notification_backup_overdue_text">Tsis muaj thaub qab tshiab rau %1$d hnub. Txheeb xyuas cov ntawv tais ceev tseg thiab thaub qab.</string>
+    <string name="notification_backup_failed_text">Qhov kawg thaub qab sim ua tsis tau. Xyuas cov ntawv tais ceev tseg thiab qhov chaw dawb.</string>
+    <string name="repeat_weekdays">Hnub ua haujlwm</string>
 </resources>

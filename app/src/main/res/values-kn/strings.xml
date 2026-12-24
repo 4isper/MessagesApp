@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">ತೆರವುಗೊಳಿಸಿ</string>
     <string name="search_save_filter">ಫಿಲ್ಟರ್ ಉಳಿಸಿ</string>
     <string name="search_remove_filter">ಉಳಿಸಿದ ಫಿಲ್ಟರ್ ತೆಗೆದುಹಾಕಿ</string>
-    <string name="search_operators_hint">ನಿರ್ವಾಹಕರು: ಇಂದ:, ಹೊಂದಿದೆ: ಲಗತ್ತು, ಇದು:ಓದಿಲ್ಲ, ನಂತರ:YYYY-MM-DD, ಮೊದಲು:YYYY-MM-DD</string>
+    <string name="search_operators_hint">ನಿರ್ವಾಹಕರು: ಇಂದ:, ಫೋಲ್ಡರ್:, ಹೊಂದಿದೆ: ಲಗತ್ತು, ಹೊಂದಿದೆ:ಫೋಟೋ, ಇದು:ಓದಿಲ್ಲ, ಇದು:ಸ್ಟಾರ್ಡ್, ನಂತರ:YYYY-MM-DD, ಮೊದಲು:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">ಆರ್ಕೈವ್ ನಿಯಮಗಳು</string>
     <string name="settings_archive_rules_summary">ಸಂಖ್ಯೆಯ ಮುಖವಾಡ ಅಥವಾ ಕೀವರ್ಡ್ ಮೂಲಕ ಒಳಬರುವ ಸಂದೇಶಗಳನ್ನು ಆರ್ಕೈವ್ ಮಾಡಿ</string>
     <string name="archive_rules_title">ಆರ್ಕೈವ್ ನಿಯಮಗಳು</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">ಹಳೆಯ MMS ಫೋಟೋಗಳನ್ನು ಕುಗ್ಗಿಸಿ</string>
     <string name="settings_auto_compress_summary">ದಿನಕ್ಕೆ ಒಮ್ಮೆ, MMS ನಲ್ಲಿ 30 ದಿನಗಳಿಗಿಂತ ಹಳೆಯದಾದ ಫೋಟೋಗಳನ್ನು ಚಿಕ್ಕ JPEG ಗಳಾಗಿ ಮರು-ಎನ್ಕೋಡ್ ಮಾಡಿ</string>
     <string name="storage_chat_photos">ಫೋಟೋಗಳು: %1$d · %2$s (ಸಂಕುಚಿತಗೊಳಿಸಬಹುದು)</string>
+    <string name="archive_search_hint">ಆರ್ಕೈವ್ ಅನ್ನು ಹುಡುಕಿ</string>
+    <string name="archive_search_empty">ಆರ್ಕೈವ್‌ನಲ್ಲಿ ಏನೂ ಕಂಡುಬಂದಿಲ್ಲ</string>
+    <string name="trash_clear_all">ಖಾಲಿ ಕಸ</string>
+    <string name="trash_clear_confirm_title">ಕಸವನ್ನು ಖಾಲಿ ಮಾಡುವುದೇ?</string>
+    <string name="trash_clear_confirm_text">ಅಳಿಸಲಾದ ಎಲ್ಲಾ ಚಾಟ್‌ಗಳನ್ನು ಶಾಶ್ವತವಾಗಿ ತೆಗೆದುಹಾಕಲಾಗುತ್ತದೆ. ಅವುಗಳನ್ನು ಪುನಃಸ್ಥಾಪಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ.</string>
+    <string name="trash_clear_confirm">ಖಾಲಿ</string>
+    <string name="trash_cleared">ಕಸವನ್ನು ತೆರವುಗೊಳಿಸಲಾಗಿದೆ</string>
+    <string name="media_save_selected">ಗ್ಯಾಲರಿಗೆ ಉಳಿಸಿ</string>
+    <string name="media_saved_count">ಉಳಿಸಿದ ಫೋಟೋಗಳು: %1$d</string>
+    <string name="media_save_failed">ಫೋಟೋಗಳನ್ನು ಉಳಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</string>
+    <string name="notification_channel_backup">ಬ್ಯಾಕಪ್ ಜ್ಞಾಪನೆಗಳು</string>
+    <string name="notification_backup_title">ಬ್ಯಾಕಪ್ ಅವಧಿ ಮೀರಿದೆ</string>
+    <string name="notification_backup_overdue_text">%1$d ದಿನಗಳವರೆಗೆ ಯಾವುದೇ ಹೊಸ ಬ್ಯಾಕಪ್ ಇಲ್ಲ. ಫೋಲ್ಡರ್ ಮತ್ತು ಬ್ಯಾಕಪ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಪರಿಶೀಲಿಸಿ.</string>
+    <string name="notification_backup_failed_text">ಕೊನೆಯ ಬ್ಯಾಕಪ್ ಪ್ರಯತ್ನ ವಿಫಲವಾಗಿದೆ. ಫೋಲ್ಡರ್ ಮತ್ತು ಮುಕ್ತ ಜಾಗವನ್ನು ಪರಿಶೀಲಿಸಿ.</string>
+    <string name="repeat_weekdays">ವಾರದ ದಿನಗಳು</string>
 </resources>

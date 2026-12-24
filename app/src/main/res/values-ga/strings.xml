@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Glan</string>
     <string name="search_save_filter">Sábháil an scagaire</string>
     <string name="search_remove_filter">Bain an scagaire sábháilte</string>
-    <string name="search_operators_hint">Oibreoirí: ó:, tá: ceangaltán, tá: neamhléite, tar éis: BBBB-MM-DD, roimh: BBBB-MM-DD</string>
+    <string name="search_operators_hint">Oibreoirí: ó:, fillteán:, tá: ceangaltán, tá:grianghraf, tá:neamhléite, tá: le réalta, i ndiaidh: BBBB-MM-DD, roimh:BBBB-MM-DD</string>
     <string name="settings_archive_rules_title">Rialacha cartlainne</string>
     <string name="settings_archive_rules_summary">Cuir teachtaireachtaí isteach i gcartlann de réir masc uimhreach nó eochairfhocail</string>
     <string name="archive_rules_title">Rialacha cartlainne</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Comhbhrúigh seanghrianghraif MMS</string>
     <string name="settings_auto_compress_summary">Uair sa lá, athchódaigh grianghraif in MMS atá níos sine ná 30 lá mar JPEGanna níos lú</string>
     <string name="storage_chat_photos">Grianghraif: %1$d · %2$s (is féidir iad a chomhbhrú)</string>
+    <string name="archive_search_hint">Cartlann cuardaigh</string>
+    <string name="archive_search_empty">Ní bhfuarthas faic sa chartlann</string>
+    <string name="trash_clear_all">Bruscar folamh</string>
+    <string name="trash_clear_confirm_title">Bruscar folamh?</string>
+    <string name="trash_clear_confirm_text">Bainfear gach comhrá scriosta go buan. Ní féidir iad a athchóiriú.</string>
+    <string name="trash_clear_confirm">Folamh</string>
+    <string name="trash_cleared">Glanadh an bruscar</string>
+    <string name="media_save_selected">Sábháil go gailearaí</string>
+    <string name="media_saved_count">Grianghraif sábháilte: %1$d</string>
+    <string name="media_save_failed">Níorbh fhéidir na grianghraif a shábháil</string>
+    <string name="notification_channel_backup">Meabhrúcháin cúltaca</string>
+    <string name="notification_backup_title">Tá an cúltaca as dáta</string>
+    <string name="notification_backup_overdue_text">Níl cúltaca nua ar bith le haghaidh %1$d lá. Seiceáil an fillteán agus socruithe cúltaca.</string>
+    <string name="notification_backup_failed_text">Theip ar an iarracht chúltaca deiridh. Seiceáil an fillteán agus spás saor in aisce.</string>
+    <string name="repeat_weekdays">Laethanta na seachtaine</string>
 </resources>

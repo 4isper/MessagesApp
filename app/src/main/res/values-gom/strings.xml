@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">नितळ</string>
     <string name="search_save_filter">फिल्टर जतनाय घेयात</string>
     <string name="search_remove_filter">जतनाय केल्लें फिल्टर काडून उडोवचें</string>
-    <string name="search_operators_hint">ऑपरेटर्स: पासून:, आसा:संलग्नक, आसा:वाचूंक ना, उपरांत:YYYY-MM-DD, आदीं:YYYY-MM-DD</string>
+    <string name="search_operators_hint">ऑपरेटर: पासून:, फोल्डर:, आसा:संलग्नक, आसा:फोटो, आसा:वाचूंक ना, आसा:तारांकीत आसा, उपरांत:YYYY-MM-DD, आदीं:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">संग्रहाचे नेम</string>
     <string name="settings_archive_rules_summary">येवपी संदेश क्रमांक मास्क वा कीवर्ड वरवीं संग्रहीत करात</string>
     <string name="archive_rules_title">संग्रहाचे नेम</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">पोरने एमएमएस फोटो संकुचीत करात</string>
     <string name="settings_auto_compress_summary">दिसाक एक फावट, 30 दिसां परस पोरन्या एमएमएसांतले फोटो ल्हान जेपीईजी म्हणून परतून एन्कोड करात</string>
     <string name="storage_chat_photos">फोटो: %1$d · %2$s (संकुचीत करूं येता)</string>
+    <string name="archive_search_hint">संग्रह सोदचें</string>
+    <string name="archive_search_empty">संग्रहालयांत कांयच मेळूंक ना</string>
+    <string name="trash_clear_all">रितो कचरो</string>
+    <string name="trash_clear_confirm_title">रितो कचरो?</string>
+    <string name="trash_clear_confirm_text">काडून उडयल्लीं सगळीं गप्पा कायमचे काडून उडयतले. तांकां परतून मेळोवंक मेळना.</string>
+    <string name="trash_clear_confirm">रिकामें</string>
+    <string name="trash_cleared">कचरो निवळ जालो</string>
+    <string name="media_save_selected">गॅलरींत जतनाय घेयात</string>
+    <string name="media_saved_count">जतनाय केल्ले फोटो: %1$d</string>
+    <string name="media_save_failed">फोटो जतनाय घेवंक शकले नात</string>
+    <string name="notification_channel_backup">बॅकअप स्मरणिका</string>
+    <string name="notification_backup_title">बॅकअप कालबाह्य जाला</string>
+    <string name="notification_backup_overdue_text">%1$d दिसांखातीर नवो बॅकअप ना. फोल्डर आनी बॅकअप मांडावळी तपासात.</string>
+    <string name="notification_backup_failed_text">निमाणो बॅकअप यत्न अपेशी थारलो. फोल्डर आनी मुक्त जागो तपासात.</string>
+    <string name="repeat_weekdays">सप्तकाचे दीस</string>
 </resources>

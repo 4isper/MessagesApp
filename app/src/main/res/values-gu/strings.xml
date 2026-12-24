@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">સાફ કરો</string>
     <string name="search_save_filter">ફિલ્ટર સાચવો</string>
     <string name="search_remove_filter">સાચવેલ ફિલ્ટર દૂર કરો</string>
-    <string name="search_operators_hint">ઑપરેટર્સ: તરફથી:, ધરાવે છે:જોડાણ, છે:વાંચ્યા વગરનું, પછી:YYYY-MM-DD, પહેલાં:YYYY-MM-DD</string>
+    <string name="search_operators_hint">ઑપરેટર્સ: માંથી:, ફોલ્ડર:, પાસે: જોડાણ, છે: ફોટો, છે: ન વાંચેલ, છે: તારાંકિત, પછી:YYYY-MM-DD, પહેલાં:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">આર્કાઇવ નિયમો</string>
     <string name="settings_archive_rules_summary">નંબર માસ્ક અથવા કીવર્ડ દ્વારા આવનારા સંદેશાઓને આર્કાઇવ કરો</string>
     <string name="archive_rules_title">આર્કાઇવ નિયમો</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">જૂના MMS ફોટાને સંકુચિત કરો</string>
     <string name="settings_auto_compress_summary">દિવસમાં એકવાર, નાના JPEG તરીકે 30 દિવસ કરતાં જૂના MMSમાં ફોટાને ફરીથી એન્કોડ કરો</string>
     <string name="storage_chat_photos">ફોટા: %1$d · %2$s (સંકુચિત કરી શકાય છે)</string>
+    <string name="archive_search_hint">આર્કાઇવ શોધો</string>
+    <string name="archive_search_empty">આર્કાઇવમાં કંઈ મળ્યું નથી</string>
+    <string name="trash_clear_all">ખાલી કચરો</string>
+    <string name="trash_clear_confirm_title">ખાલી કચરો?</string>
+    <string name="trash_clear_confirm_text">કાઢી નાખેલી બધી ચેટ્સ કાયમી ધોરણે દૂર કરવામાં આવશે. તેઓ પુનઃસ્થાપિત કરી શકાતા નથી.</string>
+    <string name="trash_clear_confirm">ખાલી</string>
+    <string name="trash_cleared">કચરો સાફ કર્યો</string>
+    <string name="media_save_selected">ગેલેરીમાં સાચવો</string>
+    <string name="media_saved_count">સાચવેલા ફોટા: %1$d</string>
+    <string name="media_save_failed">ફોટા સાચવી શકાયા નથી</string>
+    <string name="notification_channel_backup">બેકઅપ રીમાઇન્ડર્સ</string>
+    <string name="notification_backup_title">બેકઅપ જૂનું છે</string>
+    <string name="notification_backup_overdue_text">%1$d દિવસ માટે કોઈ નવું બેકઅપ નથી. ફોલ્ડર અને બેકઅપ સેટિંગ્સ તપાસો.</string>
+    <string name="notification_backup_failed_text">છેલ્લો બેકઅપ પ્રયાસ નિષ્ફળ ગયો. ફોલ્ડર અને ખાલી જગ્યા તપાસો.</string>
+    <string name="repeat_weekdays">અઠવાડિયાના દિવસો</string>
 </resources>

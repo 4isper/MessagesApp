@@ -2,14 +2,22 @@ package com.m4isper.messagesapp.presentation.archive
 
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Archive
+import androidx.compose.material.icons.filled.Close
+import androidx.compose.material.icons.filled.Search
+import androidx.compose.material.icons.filled.SearchOff
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.SnackbarDuration
 import androidx.compose.material3.SnackbarHost
 import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.SnackbarResult
+import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -27,6 +35,7 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.domain.conversations.ConversationFilter
 import com.m4isper.messagesapp.domain.model.ConversationSummary
+import com.m4isper.messagesapp.domain.model.SearchMessageHit
 import com.m4isper.messagesapp.presentation.common.Loadable
 import com.m4isper.messagesapp.presentation.common.format.displayLabel
 import com.m4isper.messagesapp.presentation.conversations.components.ConversationFilterRow
@@ -46,7 +55,8 @@ import kotlinx.coroutines.flow.filterNotNull
 
 /**
  * Архив диалогов: строки ведут себя как в основном списке, но в меню
- * предлагают вернуть диалог из архива или удалить его.
+ * предлагают вернуть диалог из архива или удалить его. Поиск ищет по
+ * названиям, номерам и сообщениям только среди архивных чатов.
  */
 @Composable
 fun ArchiveScreen(
@@ -118,8 +128,18 @@ fun ArchiveScreen(
         val actions =
             ArchiveActions(
                 onOpenChat = onOpenChat,
+                onOpenHit = { hit ->
+                    onOpenChat(
+                        hit.threadId,
+                        hit.address,
+                        hit.senderLabel.ifBlank { hit.address },
+                        null,
+                        false,
+                    )
+                },
+                onQueryChange = viewModel::setQuery,
                 onSelectFolder = viewModel::setFolderFilter,
-                onResetFilter = { viewModel.setFolderFilter(null) },
+                onClearFilters = viewModel::clearFilters,
                 onDeleteRequest = { pendingDelete = it },
                 onSwipeDelete = { conversation ->
                     IncomingSmsNotifier.cancel(context, conversation.threadId)
@@ -157,8 +177,10 @@ fun ArchiveScreen(
 
 private data class ArchiveActions(
     val onOpenChat: (threadId: Long, address: String, title: String, contactId: Long?, isGroup: Boolean) -> Unit,
+    val onOpenHit: (SearchMessageHit) -> Unit,
+    val onQueryChange: (String) -> Unit,
     val onSelectFolder: (String?) -> Unit,
-    val onResetFilter: () -> Unit,
+    val onClearFilters: () -> Unit,
     val onDeleteRequest: (ConversationSummary) -> Unit,
     val onSwipeDelete: (ConversationSummary) -> Unit,
     val onUnarchive: (ConversationSummary) -> Unit,
@@ -174,6 +196,7 @@ private fun ArchiveBody(
     val spacing = LocalSpacing.current
     ReadingColumn(modifier = Modifier.padding(top = topPadding)) {
         Column(modifier = Modifier.fillMaxSize()) {
+            ArchiveSearchField(query = uiState.query, onQueryChange = actions.onQueryChange)
             if (uiState.selectedFolderId != null || uiState.chatFolders.folders.isNotEmpty()) {
                 ConversationFilterRow(
                     selected = ConversationFilter.ALL,
@@ -187,6 +210,8 @@ private fun ArchiveBody(
             }
             ArchiveContent(
                 content = uiState.content,
+                query = uiState.query,
+                hits = uiState.searchHits,
                 filteredByFolder = uiState.selectedFolderId != null,
                 actions = actions,
                 bottomPadding = bottomPadding + spacing.m,
@@ -196,8 +221,43 @@ private fun ArchiveBody(
 }
 
 @Composable
+private fun ArchiveSearchField(
+    query: String,
+    onQueryChange: (String) -> Unit,
+) {
+    val spacing = LocalSpacing.current
+    OutlinedTextField(
+        value = query,
+        onValueChange = onQueryChange,
+        placeholder = { Text(stringResource(R.string.archive_search_hint)) },
+        leadingIcon = { Icon(imageVector = Icons.Filled.Search, contentDescription = null) },
+        trailingIcon = {
+            if (query.isNotEmpty()) {
+                IconButton(
+                    onClick = { onQueryChange("") },
+                    modifier = Modifier.testTag("archive_search_clear"),
+                ) {
+                    Icon(
+                        imageVector = Icons.Filled.Close,
+                        contentDescription = stringResource(R.string.action_close),
+                    )
+                }
+            }
+        },
+        singleLine = true,
+        modifier =
+            Modifier
+                .fillMaxWidth()
+                .padding(horizontal = spacing.m, vertical = spacing.xs)
+                .testTag("archive_search"),
+    )
+}
+
+@Composable
 private fun ArchiveContent(
     content: Loadable<List<ConversationSummary>>,
+    query: String,
+    hits: List<SearchMessageHit>,
     filteredByFolder: Boolean,
     actions: ArchiveActions,
     bottomPadding: Dp,
@@ -213,6 +273,8 @@ private fun ArchiveContent(
         is Loadable.Content ->
             ArchiveListOrEmpty(
                 conversations = content.data,
+                query = query,
+                hits = hits,
                 filteredByFolder = filteredByFolder,
                 actions = actions,
                 bottomPadding = bottomPadding,
@@ -223,19 +285,29 @@ private fun ArchiveContent(
 @Composable
 private fun ArchiveListOrEmpty(
     conversations: List<ConversationSummary>,
+    query: String,
+    hits: List<SearchMessageHit>,
     filteredByFolder: Boolean,
     actions: ArchiveActions,
     bottomPadding: Dp,
 ) {
+    val searching = query.isNotBlank()
     when {
-        conversations.isEmpty() && filteredByFolder ->
+        conversations.isEmpty() && hits.isEmpty() && searching ->
+            EmptyState(
+                icon = Icons.Filled.SearchOff,
+                title = stringResource(R.string.archive_search_empty),
+                primaryLabel = stringResource(R.string.conversations_filter_reset),
+                onPrimaryClick = actions.onClearFilters,
+            )
+        conversations.isEmpty() && hits.isEmpty() && filteredByFolder ->
             EmptyState(
                 icon = Icons.Filled.Archive,
                 title = stringResource(R.string.conversations_filter_empty),
                 primaryLabel = stringResource(R.string.conversations_filter_reset),
-                onPrimaryClick = actions.onResetFilter,
+                onPrimaryClick = actions.onClearFilters,
             )
-        conversations.isEmpty() -> ArchiveEmptyState()
+        conversations.isEmpty() && hits.isEmpty() -> ArchiveEmptyState()
         else ->
             ConversationList(
                 conversations = conversations,
@@ -254,6 +326,9 @@ private fun ArchiveListOrEmpty(
                 onToggleArchive = actions.onUnarchive,
                 bottomPadding = bottomPadding,
                 testTag = "archive_list",
+                hits = hits,
+                hitsQuery = query,
+                onOpenHit = actions.onOpenHit,
             )
     }
 }

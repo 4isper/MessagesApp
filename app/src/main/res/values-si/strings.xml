@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">පැහැදිලියි</string>
     <string name="search_save_filter">පෙරහන සුරකින්න</string>
     <string name="search_remove_filter">සුරකින ලද පෙරහන ඉවත් කරන්න</string>
-    <string name="search_operators_hint">ක්‍රියාකරුවන්: වෙතින්:, ඇත:ඇමුණුම, යනු:කියවා නැත, පසු:YYYY-MM-DD, පෙර:YYYY-MM-DD</string>
+    <string name="search_operators_hint">ක්‍රියාකරුවන්: වෙතින්:, ෆෝල්ඩරය:, ඇත:ඇමිණීම, ඇත:ඡායාරූපය, යනු:කියවා නැත, යනු:ස්ටාර්ඩ්, පසු:YYYY-MM-DD, පෙර:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">සංරක්ෂිත නීති</string>
     <string name="settings_archive_rules_summary">එන පණිවිඩ අංක මාස්ක් හෝ මූල පදය මගින් සංරක්ෂණය කරන්න</string>
     <string name="archive_rules_title">සංරක්ෂිත නීති</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">පැරණි MMS ඡායාරූප සම්පීඩනය කරන්න</string>
     <string name="settings_auto_compress_summary">දිනකට වරක්, දින 30කට වඩා පැරණි MMS හි ඡායාරූප කුඩා JPEG ලෙස නැවත සංකේතනය කරන්න</string>
     <string name="storage_chat_photos">ඡායාරූප: %1$d · %2$s (සම්පීඩනය කළ හැක)</string>
+    <string name="archive_search_hint">ලේඛනාගාරය සොයන්න</string>
+    <string name="archive_search_empty">ලේඛනාගාරයේ කිසිවක් හමු නොවීය</string>
+    <string name="trash_clear_all">කුණු කූඩය හිස් කරන්න</string>
+    <string name="trash_clear_confirm_title">කුණු කූඩය හිස් කරන්නද?</string>
+    <string name="trash_clear_confirm_text">මකා දැමූ සියලු කතාබස් ස්ථිරවම ඉවත් කරනු ලැබේ. ඒවා යථා තත්ත්වයට පත් කළ නොහැක.</string>
+    <string name="trash_clear_confirm">හිස්</string>
+    <string name="trash_cleared">කුණු කූඩය ඉවත් කරන ලදී</string>
+    <string name="media_save_selected">ගැලරිය වෙත සුරකින්න</string>
+    <string name="media_saved_count">සුරැකි ඡායාරූප: %1$d</string>
+    <string name="media_save_failed">ඡායාරූප සුරැකීමට නොහැකි විය</string>
+    <string name="notification_channel_backup">උපස්ථ මතක් කිරීම්</string>
+    <string name="notification_backup_title">උපස්ථය කල් ඉකුත් වී ඇත</string>
+    <string name="notification_backup_overdue_text">දින %1$d සඳහා නව උපස්ථයක් නොමැත. ෆෝල්ඩරය සහ උපස්ථ සැකසුම් පරීක්ෂා කරන්න.</string>
+    <string name="notification_backup_failed_text">අවසාන උපස්ථ උත්සාහය අසාර්ථක විය. ෆෝල්ඩරය සහ නිදහස් ඉඩ පරීක්ෂා කරන්න.</string>
+    <string name="repeat_weekdays">සතියේ දිනවල</string>
 </resources>

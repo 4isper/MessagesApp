@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Wann</string>
     <string name="search_save_filter">Fa filter sie</string>
     <string name="search_remove_filter">Yi filter a wɔakora so no fi hɔ</string>
-    <string name="search_operators_hint">Operators: efi:, wɔ:attachment, yɛ:wɔnkenkan, akyi:YYYY-MM-DD, ansa na:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Operators: fi:, folda:, wɔ:attachment, wɔ:mfonini, yɛ:wɔnkenkan, ɛyɛ:nsoromma, akyi:YYYY-MM-DD, ansa na:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Mmara a ɛfa nneɛma a wɔkora so ho</string>
     <string name="settings_archive_rules_summary">Fa nkrasɛm a ɛba no sie denam nɔma akataso anaa asɛmfua titiriw so</string>
     <string name="archive_rules_title">Mmara a ɛfa nneɛma a wɔkora so ho</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Mia MMS mfonini dedaw no so</string>
     <string name="settings_auto_compress_summary">Pɛnkoro da biara, san kyerɛw mfonini ahorow a akyɛ sen nnafua 30 wɔ MMS mu sɛ JPEG nketewa</string>
     <string name="storage_chat_photos">Mfonini ahorow: %1$d · %2$s (wobetumi amia)</string>
+    <string name="archive_search_hint">Hwehwɛ archive mu</string>
+    <string name="archive_search_empty">Biribiara nni hɔ a wohuu wɔ nneɛma a wɔkora so no mu</string>
+    <string name="trash_clear_all">Nwura a hwee nni mu</string>
+    <string name="trash_clear_confirm_title">Nwura a hwee nni mu?</string>
+    <string name="trash_clear_confirm_text">Wɔbɛyi nkɔmmɔbɔ a wɔapopa nyinaa afiri hɔ daa. Wontumi nsan mfa wɔn mma bio.</string>
+    <string name="trash_clear_confirm">Hunu</string>
+    <string name="trash_cleared">Nwura a wɔayi afi hɔ</string>
+    <string name="media_save_selected">Fa sie wɔ gallery mu</string>
+    <string name="media_saved_count">Mfonini ahorow a wɔakora so: %1$d</string>
+    <string name="media_save_failed">Entumi nkora mfonini ahorow so</string>
+    <string name="notification_channel_backup">Backup nkaebɔ ahorow</string>
+    <string name="notification_backup_title">Backup no ne bere atwam</string>
+    <string name="notification_backup_overdue_text">Backup foforo biara nni hɔ ma %1$d nna. Hwɛ folda no ne backup nhyehyɛe no.</string>
+    <string name="notification_backup_failed_text">Mmɔden a etwa to a wɔbɔe sɛ wɔbɛkora so no ankosi hwee. Hwɛ folda no ne baabi a ɛnyɛ hwee.</string>
+    <string name="repeat_weekdays">Nnawɔtwe nna</string>
 </resources>

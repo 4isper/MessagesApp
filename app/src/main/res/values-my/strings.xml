@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">ရှင်းပါတယ်။</string>
     <string name="search_save_filter">စစ်ထုတ်မှုကို သိမ်းဆည်းပါ။</string>
     <string name="search_remove_filter">သိမ်းဆည်းထားသော စစ်ထုတ်မှုကို ဖယ်ရှားပါ။</string>
-    <string name="search_operators_hint">အော်ပရေတာများ- from:, has:attachment, is:unread, after:YYYY-MM-DD, before:YYYY-MM-DD</string>
+    <string name="search_operators_hint">အော်ပရေတာများ- from:, folder:, has:attachment, has:photo, is:unread, is:starred, after:YYYY-MM-DD, before:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">မော်ကွန်းစည်းကမ်း</string>
     <string name="settings_archive_rules_summary">နံပါတ်မျက်နှာဖုံး သို့မဟုတ် သော့ချက်စကားလုံးဖြင့် ဝင်လာသောမက်ဆေ့ဂျ်များကို သိမ်းဆည်းပါ။</string>
     <string name="archive_rules_title">မော်ကွန်းစည်းကမ်း</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">MMS ဓာတ်ပုံဟောင်းများကို ချုံ့ပါ။</string>
     <string name="settings_auto_compress_summary">တစ်ရက်လျှင် တစ်ကြိမ်၊ သေးငယ်သော JPEG များအဖြစ် ရက် 30 ထက်ကြီးသော MMS တွင် ဓာတ်ပုံများကို ပြန်လည်ကုဒ်လုပ်ပါ။</string>
     <string name="storage_chat_photos">ဓာတ်ပုံများ- %1$d · %2$s (ချုံ့နိုင်သည်)</string>
+    <string name="archive_search_hint">archive ကိုရှာပါ။</string>
+    <string name="archive_search_empty">မှတ်တမ်းတွင် ဘာမျှမတွေ့ပါ။</string>
+    <string name="trash_clear_all">အမှိုက်သွန်</string>
+    <string name="trash_clear_confirm_title">အမှိုက်သွန်မလား။</string>
+    <string name="trash_clear_confirm_text">ဖျက်လိုက်သော ချတ်များအားလုံးကို အပြီးတိုင် ဖယ်ရှားပါမည်။ ပြန်မရနိုင်ပါ။</string>
+    <string name="trash_clear_confirm">ဗလာ</string>
+    <string name="trash_cleared">အမှိုက်ရှင်းပြီးပြီ။</string>
+    <string name="media_save_selected">ပြခန်းသို့ သိမ်းဆည်းပါ။</string>
+    <string name="media_saved_count">သိမ်းဆည်းထားသော ဓာတ်ပုံများ- %1$d</string>
+    <string name="media_save_failed">ဓာတ်ပုံများကို သိမ်းဆည်း၍မရပါ။</string>
+    <string name="notification_channel_backup">အရန်သတိပေးချက်များ</string>
+    <string name="notification_backup_title">မိတ္တူကူးခြင်းသည် ခေတ်နောက်ကျနေပါသည်။</string>
+    <string name="notification_backup_overdue_text">%1$d ရက်အတွက် အရန်အသစ်မရှိပါ။ ဖိုင်တွဲနှင့် အရန်ဆက်တင်များကို စစ်ဆေးပါ။</string>
+    <string name="notification_backup_failed_text">နောက်ဆုံး အရန်သိမ်းရန် ကြိုးစားမှု မအောင်မြင်ပါ။ ဖိုင်တွဲနှင့် နေရာလွတ်ကို စစ်ဆေးပါ။</string>
+    <string name="repeat_weekdays">ရက်သတ္တပတ်များ</string>
 </resources>

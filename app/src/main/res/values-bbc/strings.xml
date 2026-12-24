@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Sirlak</string>
     <string name="search_save_filter">Simpan saringan</string>
     <string name="search_remove_filter">Hapus ma saring-saring na disimpan .</string>
-    <string name="search_operators_hint">Operator: sian:, adong:lampiran, ndang:dibaca, dung:TAON-MM-DD, sebelum:TAON-MM-DD</string>
+    <string name="search_operators_hint">Operator: dari:, map:, memiliki:lampiran, memiliki:foto, tidak:dibaca, dibintangi, setelah:TA-TA-MM-DD, sebelum:TA-TA-MM-DD</string>
     <string name="settings_archive_rules_title">Aturan arsip .</string>
     <string name="settings_archive_rules_summary">Arsiphon ma pesan na masuk marhite topeng nomor manang hata kunci .</string>
     <string name="archive_rules_title">Aturan arsip .</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Kompet ma foto MMS na leleng .</string>
     <string name="settings_auto_compress_summary">Sahali sadari, kodehon ma muse foto di MMS na umtua sian 30 ari gabe JPEG na ummetmet .</string>
     <string name="storage_chat_photos">Foto: %1$d · %2$s (boi dikompres)</string>
+    <string name="archive_search_hint">Lului ma arsip</string>
+    <string name="archive_search_empty">Ndang adong dapot di arsip .</string>
+    <string name="trash_clear_all">Kosong sampah</string>
+    <string name="trash_clear_confirm_title">Sampah na kosong?</string>
+    <string name="trash_clear_confirm_text">Sude chat na dihapus, dihapus ma salelengna. Ndang boi be nasida dipaulak.</string>
+    <string name="trash_clear_confirm">Rumar</string>
+    <string name="trash_cleared">Sampah dibersihkan</string>
+    <string name="media_save_selected">Simpan tu galeri .</string>
+    <string name="media_saved_count">Foto na disimpan: %1$d</string>
+    <string name="media_save_failed">Dang boi disimpan foto</string>
+    <string name="notification_channel_backup">Sipaingot cadangan .</string>
+    <string name="notification_backup_title">Cadangan nunga ketinggalan jaman .</string>
+    <string name="notification_backup_overdue_text">Ndang adong cadangan na baru saleleng %1$d ari. Parrohahon ma pengaturan ni map dohot cadangan.</string>
+    <string name="notification_backup_failed_text">Gagal do usaha cadangan na parpudi. Parrohahon ma map dohot inganan na kosong.</string>
+    <string name="repeat_weekdays">Ari minggu</string>
 </resources>

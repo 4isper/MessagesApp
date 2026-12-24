@@ -5,11 +5,16 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import com.m4isper.messagesapp.R
+import com.m4isper.messagesapp.domain.conversations.parseSearchQuery
 import com.m4isper.messagesapp.domain.model.ConversationSummary
+import com.m4isper.messagesapp.domain.model.SearchMessageHit
 import com.m4isper.messagesapp.ui.theme.LocalSpacing
 
 /**
@@ -37,12 +42,29 @@ fun ConversationList(
     onToggleSelected: ((ConversationSummary) -> Unit)? = null,
     bottomPadding: Dp = 0.dp,
     testTag: String = "conversation_list",
+    hits: List<SearchMessageHit> = emptyList(),
+    hitsQuery: String = "",
+    onOpenHit: ((SearchMessageHit) -> Unit)? = null,
 ) {
     val spacing = LocalSpacing.current
+    val highlightQuery = remember(hitsQuery) { parseSearchQuery(hitsQuery).text }
     LazyColumn(
         modifier = modifier.fillMaxSize().testTag(testTag),
         contentPadding = PaddingValues(top = spacing.xs, bottom = bottomPadding),
     ) {
+        if (hits.isNotEmpty()) {
+            item(key = "search-hits-title") {
+                SearchSectionTitle(text = stringResource(R.string.search_section_messages))
+            }
+            items(items = hits, key = { hit -> "search-hit-${hit.messageKey}" }) { hit ->
+                SearchHitRow(
+                    hit = hit,
+                    query = highlightQuery,
+                    conversation = null,
+                    onClick = { onOpenHit?.invoke(hit) },
+                )
+            }
+        }
         items(
             items = conversations,
             key = { conversation -> conversation.threadId },

@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Kler</string>
     <string name="search_save_filter">prezerv filter</string>
     <string name="search_remove_filter">retir filter ki\'n ganny prezerve</string>
-    <string name="search_operators_hint">Operater: from:, has:attachment, is:unread, after:YYYY-MM-DD, before:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Operater: from:, folder:, has:attachment, has:photo, is:unread, is:starred, after:YYYY-MM-DD, before:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">bann lareg arsiv</string>
     <string name="settings_archive_rules_summary">arsiv bann mesaz antre par mask nimero ou mo kle</string>
     <string name="archive_rules_title">bann lareg arsiv</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">konpres bann vye portre MMS</string>
     <string name="settings_auto_compress_summary">en fwa par zour, re-ankod bann portre dan MMS pli vye ki 30 zour koman bann pli pti JPEG</string>
     <string name="storage_chat_photos">Portre: %1$d · %2$s (kapab ganny konprese)</string>
+    <string name="archive_search_hint">resers dan arsiv</string>
+    <string name="archive_search_empty">Napa nanryen ki\'n ganny trouve dan arsiv</string>
+    <string name="trash_clear_all">salte vid</string>
+    <string name="trash_clear_confirm_title">salte vid?</string>
+    <string name="trash_clear_confirm_text">tou bann konversasyon ki\'n ganny efase pou ganny retire permanan. zot pa kapab ganny repare.</string>
+    <string name="trash_clear_confirm">Vid</string>
+    <string name="trash_cleared">Salte in ganny netwaye</string>
+    <string name="media_save_selected">prezerv dan galeri</string>
+    <string name="media_saved_count">bann portre ki\'n ganny prezerve: %1$d</string>
+    <string name="media_save_failed">pa ti kapab prezerv bann portre</string>
+    <string name="notification_channel_backup">bann rapel backup</string>
+    <string name="notification_backup_title">backup i depas dat</string>
+    <string name="notification_backup_overdue_text">napa nouvo backup pou %1$d zour. Tyek sa dosye ek bann seting backup.</string>
+    <string name="notification_backup_failed_text">Dernyen lesey backup in fel. tyek sa dosye ek lespas lib.</string>
+    <string name="repeat_weekdays">bann zour lasemenn</string>
 </resources>

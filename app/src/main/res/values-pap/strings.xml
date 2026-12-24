@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Transparente</string>
     <string name="search_save_filter">Warda filter</string>
     <string name="search_remove_filter">Kita e filter wardá</string>
-    <string name="search_operators_hint">Operadónan: for di:, tin:adhunto, no ta lesá, despues:AAA-MM-DD, promé ku:AAA-MM-DD</string>
+    <string name="search_operators_hint">Operadónan: for di:, map:, tin:adhunto, tin:potrèt, ta:no lesá, ta:strea, despues:AAA-MM-DD, promé:AAA-MM-DD</string>
     <string name="settings_archive_rules_title">Reglanan di archivo</string>
     <string name="settings_archive_rules_summary">Archivá mensahenan entrante pa maskarada di number òf palabra klave</string>
     <string name="archive_rules_title">Reglanan di archivo</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Komprimí potrètnan di MMS bieu</string>
     <string name="settings_auto_compress_summary">Un biaha pa dia, re-kodifiká potrètnan den MMS mas bieu ku 30 dia komo JPEGnan mas chikitu</string>
     <string name="storage_chat_photos">Potrètnan: %1$d · %2$s (por wòrdu komprimí)</string>
+    <string name="archive_search_hint">Buska archivo</string>
+    <string name="archive_search_empty">No a haña nada den e archivo</string>
+    <string name="trash_clear_all">Sushi bashi</string>
+    <string name="trash_clear_confirm_title">Sushi bashi?</string>
+    <string name="trash_clear_confirm_text">Tur kòmbersashon eliminá lo wòrdu kita permanentemente. Nan no por wòrdu restourá.</string>
+    <string name="trash_clear_confirm">Bashí</string>
+    <string name="trash_cleared">Sushi ta limpia</string>
+    <string name="media_save_selected">Warda den galeria</string>
+    <string name="media_saved_count">Potrètnan wardá: %1$d</string>
+    <string name="media_save_failed">No por a warda potrètnan</string>
+    <string name="notification_channel_backup">Rekordatorionan di backup</string>
+    <string name="notification_backup_title">Backup ta antikuá</string>
+    <string name="notification_backup_overdue_text">No tin backup nobo pa %1$d dia. Kontrolá e map i e settingnan di backup.</string>
+    <string name="notification_backup_failed_text">E último intento di backup a frakasá. Kontrolá e map i espasio liber.</string>
+    <string name="repeat_weekdays">Dianan di siman</string>
 </resources>

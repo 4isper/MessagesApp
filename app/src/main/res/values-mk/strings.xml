@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Јасно</string>
     <string name="search_save_filter">Зачувај филтер</string>
     <string name="search_remove_filter">Отстранете го зачуваниот филтер</string>
-    <string name="search_operators_hint">Оператори: од:, има:прилог, е:непрочитано, после:ГГГГ-ММ-ДД, пред:ГГГГ-ММ-ДД</string>
+    <string name="search_operators_hint">Оператори: од:, папка:, има: прилог, има: фотографија, е: непрочитано, е: означено со ѕвезда, по: ГГГГ-ММ-ДД, пред: ГГГГ-ММ-ДД</string>
     <string name="settings_archive_rules_title">Правила за архивирање</string>
     <string name="settings_archive_rules_summary">Архивирајте ги дојдовните пораки по маска со броеви или клучен збор</string>
     <string name="archive_rules_title">Правила за архивирање</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Компресирајте стари MMS фотографии</string>
     <string name="settings_auto_compress_summary">Еднаш дневно, повторно кодирајте фотографии во MMS постари од 30 дена како помали JPEG</string>
     <string name="storage_chat_photos">Фотографии: %1$d · %2$s (може да се компресира)</string>
+    <string name="archive_search_hint">Пребарајте архива</string>
+    <string name="archive_search_empty">Ништо не е пронајдено во архивата</string>
+    <string name="trash_clear_all">Испразнете го ѓубрето</string>
+    <string name="trash_clear_confirm_title">Да се ​​испразни ѓубрето?</string>
+    <string name="trash_clear_confirm_text">Сите избришани разговори ќе бидат трајно отстранети. Тие не можат да се обноват.</string>
+    <string name="trash_clear_confirm">Празен</string>
+    <string name="trash_cleared">Ѓубрето е исчистено</string>
+    <string name="media_save_selected">Зачувај во галеријата</string>
+    <string name="media_saved_count">Зачувани фотографии: %1$d</string>
+    <string name="media_save_failed">Не може да се зачуваат фотографиите</string>
+    <string name="notification_channel_backup">Бекап потсетници</string>
+    <string name="notification_backup_title">Резервната копија е застарена</string>
+    <string name="notification_backup_overdue_text">Нема нова резервна копија %1$d дена. Проверете ги поставките за папката и резервната копија.</string>
+    <string name="notification_backup_failed_text">Последниот обид за резервна копија не успеа. Проверете ја папката и слободниот простор.</string>
+    <string name="repeat_weekdays">Работнички денови</string>
 </resources>

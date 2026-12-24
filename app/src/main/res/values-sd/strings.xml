@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">پڌرو</string>
     <string name="search_save_filter">فلٽر محفوظ ڪريو</string>
     <string name="search_remove_filter">محفوظ ٿيل فلٽر کي هٽايو</string>
-    <string name="search_operators_hint">آپريٽر: کان:، آهي: منسلڪ، آهي: اڻ پڙهيل، بعد ۾:YYYY-MM-DD، اڳ:YYYY-MM-DD</string>
+    <string name="search_operators_hint">آپريٽر: کان:، فولڊر:، آهي: منسلڪ، آهي: ڦوٽو، آهي: اڻ پڙهيل، آهي: ستارو، بعد: YYYY-MM-DD، اڳ: YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">آرڪائيو ضابطا</string>
     <string name="settings_archive_rules_summary">آرڪائيو ايندڙ پيغامن کي نمبر ماسڪ يا لفظ ذريعي</string>
     <string name="archive_rules_title">آرڪائيو ضابطا</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">پراڻي ايم ايم ايس فوٽوز کي دٻايو</string>
     <string name="settings_auto_compress_summary">ڏينهن ۾ هڪ ڀيرو، 30 ڏينهن کان پراڻي ايم ايم ايس ۾ فوٽو ٻيهر انڪوڊ ڪريو جيئن ننڍا JPEGs</string>
     <string name="storage_chat_photos">تصويرون: %1$d · %2$s (ڪمپريس ڪري سگھجي ٿو)</string>
+    <string name="archive_search_hint">ڳولا آرڪائيو</string>
+    <string name="archive_search_empty">آرڪائيو ۾ ڪجھ به نه مليو</string>
+    <string name="trash_clear_all">خالي ڪچرو</string>
+    <string name="trash_clear_confirm_title">خالي ڪچرو؟</string>
+    <string name="trash_clear_confirm_text">سڀ ختم ٿيل چيٽ مستقل طور ختم ڪيا ويندا. انهن کي بحال نه ٿو ڪري سگهجي.</string>
+    <string name="trash_clear_confirm">خالي</string>
+    <string name="trash_cleared">ڪچرو صاف ڪيو ويو</string>
+    <string name="media_save_selected">گيلري ۾ محفوظ ڪريو</string>
+    <string name="media_saved_count">محفوظ ڪيل تصويرون: %1$d</string>
+    <string name="media_save_failed">فوٽو محفوظ نه ٿي سگهيو</string>
+    <string name="notification_channel_backup">بيڪ اپ ياد ڏياريندڙ</string>
+    <string name="notification_backup_title">بيڪ اپ پراڻي آهي</string>
+    <string name="notification_backup_overdue_text">%1$d ڏينهن لاءِ ڪو نئون بيڪ اپ ناهي. فولڊر ۽ بيڪ اپ سيٽنگون چيڪ ڪريو.</string>
+    <string name="notification_backup_failed_text">آخري بيڪ اپ ڪوشش ناڪام ٿي. فولڊر ۽ خالي جاء چيڪ ڪريو.</string>
+    <string name="repeat_weekdays">هفتيوار ڏينهن</string>
 </resources>

@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Ясна</string>
     <string name="search_save_filter">Захаваць фільтр</string>
     <string name="search_remove_filter">Выдаліць захаваны фільтр</string>
-    <string name="search_operators_hint">Аператары: from:, has:attachment, is:unread, after:YYYY-MM-DD, before:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Аператары: from:, folder:, has:attachment, has:photo, is:unread, is:starred, after:YYYY-MM-DD, before:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Правілы архіва</string>
     <string name="settings_archive_rules_summary">Архівуйце ўваходныя паведамленні па масцы нумара або ключавым слове</string>
     <string name="archive_rules_title">Правілы архіва</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Сціснуць старыя фатаграфіі MMS</string>
     <string name="settings_auto_compress_summary">Раз у дзень перакадзіруйце фатаграфіі ў MMS, старэйшыя за 30 дзён, у меншыя файлы JPEG</string>
     <string name="storage_chat_photos">Фота: %1$d · %2$s (можна сціснуць)</string>
+    <string name="archive_search_hint">Пошук у архіве</string>
+    <string name="archive_search_empty">У архіве нічога не знойдзена</string>
+    <string name="trash_clear_all">Ачысціце смецце</string>
+    <string name="trash_clear_confirm_title">Ачысціць смецце?</string>
+    <string name="trash_clear_confirm_text">Усе выдаленыя чаты будуць выдалены назаўсёды. Яны не падлягаюць аднаўленню.</string>
+    <string name="trash_clear_confirm">Пусты</string>
+    <string name="trash_cleared">Смецце ачышчана</string>
+    <string name="media_save_selected">Захаваць у галерэю</string>
+    <string name="media_saved_count">Захаваныя фатаграфіі: %1$d</string>
+    <string name="media_save_failed">Не ўдалося захаваць фота</string>
+    <string name="notification_channel_backup">Рэзервовыя напаміны</string>
+    <string name="notification_backup_title">Рэзервовае капіраванне састарэла</string>
+    <string name="notification_backup_overdue_text">Няма новай рэзервовай копіі на працягу %1$d дзён. Праверце налады тэчкі і рэзервовага капіявання.</string>
+    <string name="notification_backup_failed_text">Апошняя спроба рэзервовага капіравання няўдалая. Праверце тэчку і вольнае месца.</string>
+    <string name="repeat_weekdays">будні</string>
 </resources>

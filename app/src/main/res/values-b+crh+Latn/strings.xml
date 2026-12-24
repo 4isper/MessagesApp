@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Şeffaf</string>
     <string name="search_save_filter">Saqlamaq filtr</string>
     <string name="search_remove_filter">Saqlanğan filtrni çıqarıñız</string>
-    <string name="search_operators_hint">Operatorlar: dan:, bar:qoşma, bar:oqulmağan, soñ:YGGG-MM-DD, evel:YGGG-MM-DD</string>
+    <string name="search_operators_hint">Operatorlar: dan:, papka:, bar:qoşma, bar:foto, bar:oqulmağan, bar:yıldızlı, soñ:YGG-MM-DD, evel:YGG-MM-DD</string>
     <string name="settings_archive_rules_title">Arhiv qaideleri</string>
     <string name="settings_archive_rules_summary">Kelgen haberlerni raqam maskası ya da anahtar sözü boyunca arhivleñiz</string>
     <string name="archive_rules_title">Arhiv qaideleri</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Eski MMS fotoresimlerini sıqıştırıñız</string>
     <string name="settings_auto_compress_summary">Künde bir kere 30 künden eski MMS-lerdeki fotoresimlerni daa kiçik JPEG-ler olaraq yañıdan kodlamaq kerek</string>
     <string name="storage_chat_photos">Fotolar: %1$d · %2$s (sıqıştırmaq mümkün)</string>
+    <string name="archive_search_hint">Arhivni qıdırıñız</string>
+    <string name="archive_search_empty">Arhivde bir şey tapılmadı</string>
+    <string name="trash_clear_all">Boş çöplük</string>
+    <string name="trash_clear_confirm_title">Boş çöplük?</string>
+    <string name="trash_clear_confirm_text">Bütün yoq etilgen çatlar daima yoq etilecek. Olarnı tiklemek mümkün degil.</string>
+    <string name="trash_clear_confirm">Boş</string>
+    <string name="trash_cleared">Çöplük temizlendi</string>
+    <string name="media_save_selected">Galereyağa saqla</string>
+    <string name="media_saved_count">Saqlanğan fotoresimler: %1$d</string>
+    <string name="media_save_failed">Fotoresimlerni saqlap olamadı</string>
+    <string name="notification_channel_backup">Zapas hatırlatmalar</string>
+    <string name="notification_backup_title">Zapas kopiyası eskirgen</string>
+    <string name="notification_backup_overdue_text">%1$d kün devamında yañı zapas yoq. Papka ve arhiv parametrlerini teşkeriñiz.</string>
+    <string name="notification_backup_failed_text">Soñki zapas tırışması muvafaqiyetsiz oldı. Papkanı ve boş yerni teşkeriñiz.</string>
+    <string name="repeat_weekdays">İş künleri</string>
 </resources>

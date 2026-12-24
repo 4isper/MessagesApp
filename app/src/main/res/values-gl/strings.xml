@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Limpar</string>
     <string name="search_save_filter">Gardar filtro</string>
     <string name="search_remove_filter">Eliminar o filtro gardado</string>
-    <string name="search_operators_hint">Operadores: from:, has:attachment, is:unread, after:AAAA-MM-DD, antes:AAAA-MM-DD</string>
+    <string name="search_operators_hint">Operadores: de:, cartafol:, ten:anexo, ten:foto, é:non lido, é:marcado con estrela, despois de:AAAA-MM-DD, antes de:AAAA-MM-DD</string>
     <string name="settings_archive_rules_title">Regras de arquivo</string>
     <string name="settings_archive_rules_summary">Arquiva as mensaxes entrantes por máscara de número ou palabra clave</string>
     <string name="archive_rules_title">Regras de arquivo</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Comprimir fotos antigas de MMS</string>
     <string name="settings_auto_compress_summary">Unha vez ao día, volve codificar as fotos en MMS de máis de 30 días como JPEG máis pequenos</string>
     <string name="storage_chat_photos">Fotos: %1$d · %2$s (pódese comprimir)</string>
+    <string name="archive_search_hint">Busca no arquivo</string>
+    <string name="archive_search_empty">Non se atopou nada no arquivo</string>
+    <string name="trash_clear_all">Lixo baleiro</string>
+    <string name="trash_clear_confirm_title">Lixo baleiro?</string>
+    <string name="trash_clear_confirm_text">Todos os chats eliminados eliminaranse permanentemente. Non se poden restaurar.</string>
+    <string name="trash_clear_confirm">Baleiro</string>
+    <string name="trash_cleared">Limpou o lixo</string>
+    <string name="media_save_selected">Gardar na galería</string>
+    <string name="media_saved_count">Fotos gardadas: %1$d</string>
+    <string name="media_save_failed">Non se puideron gardar as fotos</string>
+    <string name="notification_channel_backup">Recordatorios de copia de seguranza</string>
+    <string name="notification_backup_title">A copia de seguranza non está actualizada</string>
+    <string name="notification_backup_overdue_text">Non hai ningunha copia de seguranza nova durante %1$d días. Comprobe a configuración do cartafol e da copia de seguranza.</string>
+    <string name="notification_backup_failed_text">O último intento de copia de seguranza fallou. Comprobe o cartafol e o espazo libre.</string>
+    <string name="repeat_weekdays">Días laborables</string>
 </resources>

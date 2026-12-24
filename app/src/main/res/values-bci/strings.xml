@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Wun\'kpa</string>
     <string name="search_save_filter">Filtre sie</string>
     <string name="search_remove_filter">Yi filtɛri nga be sieli’n</string>
-    <string name="search_operators_hint">Be nga be di junman’n: ɔ fin:, ɔ le:attachement, ɔ ti:be kannganman nun, i sin:AYYY-MM-DD, ka naan:AYYY-MM-DD</string>
+    <string name="search_operators_hint">Be nga be di junman’n: ɔ fin:, dossier:, ɔ le:attache, ɔ le:foto, ɔ:kanman nun, ɔ le:nzraama, i sin:YYYY-MM-DD, ka naan:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Archive i su mmla</string>
     <string name="settings_archive_rules_summary">Fa ndɛ nga be ba’n be sie i nzɔliɛ like kun su annzɛ ndɛ mma cinnjin kun su</string>
     <string name="archive_rules_title">Archive i su mmla</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Kplɛ MMS foto laa’m be su</string>
     <string name="settings_auto_compress_summary">Cɛn kun nun’n, fa foto nga be o MMS nun mɔ be dili cɛn ba 30 tra su’n, fa sie i JPEG kanngan’m be su ekun .</string>
     <string name="storage_chat_photos">Foto mun: %1$d · %2$s (be kwla fa be jran)</string>
+    <string name="archive_search_hint">Kunndɛ ninnge nga be sieli be laa’n</string>
+    <string name="archive_search_empty">Be wunman like fi fluwa siewlɛ lɔ .</string>
+    <string name="trash_clear_all">Kpolɛ ngbɛn</string>
+    <string name="trash_clear_confirm_title">\?Kpolɛ ngbɛn?</string>
+    <string name="trash_clear_confirm_text">Chat kwlaa nga be yili be’n, bé yí be mlɔnmlɔn. Be kwlá yoman be ye ekun.</string>
+    <string name="trash_clear_confirm">Like numan nu</string>
+    <string name="trash_cleared">Be yili nɲa’n</string>
+    <string name="media_save_selected">Fa sie galeri nun</string>
+    <string name="media_saved_count">Foto nga be sieli be’n: %1$d</string>
+    <string name="media_save_failed">Ɔ kwlá sieman foto mun</string>
+    <string name="notification_channel_backup">Be wla kpɛnlɛ like mun</string>
+    <string name="notification_backup_title">Backup w\'a sin</string>
+    <string name="notification_backup_overdue_text">Backup uflɛ nunman lɛ %1$d cɛn. Nian dossier nin backup’n be nun.</string>
+    <string name="notification_backup_failed_text">I sin like nga be yoli’n, w’a yoman ye. Nian dossier’n nin lika ng’ɔ ka lɛ’n be nun.</string>
+    <string name="repeat_weekdays">Tʃin ba n\'so</string>
 </resources>

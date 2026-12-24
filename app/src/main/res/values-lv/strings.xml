@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Skaidrs</string>
     <string name="search_save_filter">Saglabāt filtru</string>
     <string name="search_remove_filter">Noņemiet saglabāto filtru</string>
-    <string name="search_operators_hint">Operatori: no:, ir:pielikums, ir:nelasīts, pēc:GGGG-MM-DD, pirms:GGGG-MM-DD</string>
+    <string name="search_operators_hint">Operatori: no:, mape:, ir:pielikums, ir:foto, ir:nelasīts, ir:ar zvaigznīti, pēc:GGGG-MM-DD, pirms:GGGG-MM-DD</string>
     <string name="settings_archive_rules_title">Arhīva noteikumi</string>
     <string name="settings_archive_rules_summary">Arhivējiet ienākošās ziņas pēc numura maskas vai atslēgvārda</string>
     <string name="archive_rules_title">Arhīva noteikumi</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Saspiest vecos MMS fotoattēlus</string>
     <string name="settings_auto_compress_summary">Reizi dienā atkārtoti kodējiet fotoattēlus MMS, kas vecāki par 30 dienām, kā mazākus JPEG</string>
     <string name="storage_chat_photos">Fotoattēli: %1$d · %2$s (var saspiest)</string>
+    <string name="archive_search_hint">Meklēt arhīvā</string>
+    <string name="archive_search_empty">Arhīvā nekas nav atrasts</string>
+    <string name="trash_clear_all">Iztukšot miskasti</string>
+    <string name="trash_clear_confirm_title">Iztukšot miskasti?</string>
+    <string name="trash_clear_confirm_text">Visas izdzēstās tērzēšanas sarunas tiks neatgriezeniski noņemtas. Tos nevar atjaunot.</string>
+    <string name="trash_clear_confirm">Tukšs</string>
+    <string name="trash_cleared">Miskaste ir iztīrīta</string>
+    <string name="media_save_selected">Saglabāt galerijā</string>
+    <string name="media_saved_count">Saglabātie fotoattēli: %1$d</string>
+    <string name="media_save_failed">Nevarēja saglabāt fotoattēlus</string>
+    <string name="notification_channel_backup">Dublējuma atgādinājumi</string>
+    <string name="notification_backup_title">Dublējums ir novecojis</string>
+    <string name="notification_backup_overdue_text">%1$d dienas nav jauna dublējuma. Pārbaudiet mapes un dublējuma iestatījumus.</string>
+    <string name="notification_backup_failed_text">Pēdējais dublēšanas mēģinājums neizdevās. Pārbaudiet mapi un brīvo vietu.</string>
+    <string name="repeat_weekdays">Darba dienas</string>
 </resources>

@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Selge</string>
     <string name="search_save_filter">Salvesta filter</string>
     <string name="search_remove_filter">Eemalda salvestatud filter</string>
-    <string name="search_operators_hint">Operaatorid: alates:, sisaldab:manust, on:lugemata, pärast:AAAA-KK-PP, enne:AAAA-KK-PP</string>
+    <string name="search_operators_hint">Operaatorid: alates:, kaust:, sisaldab:manust, sisaldab:fotot, on:lugemata, on:tärniga tähistatud, pärast:AAAA-KK-PP, enne:AAAA-KK-PP</string>
     <string name="settings_archive_rules_title">Arhiivi reeglid</string>
     <string name="settings_archive_rules_summary">Arhiivige sissetulevad sõnumid numbrimaski või märksõna järgi</string>
     <string name="archive_rules_title">Arhiivi reeglid</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Pakkige vanad MMS-fotod kokku</string>
     <string name="settings_auto_compress_summary">Kord päevas kodeerige MMS-is olevad fotod, mis on vanemad kui 30 päeva, uuesti väiksemate JPEG-vormingutena</string>
     <string name="storage_chat_photos">Fotod: %1$d · %2$s (saab tihendada)</string>
+    <string name="archive_search_hint">Otsi arhiivist</string>
+    <string name="archive_search_empty">Arhiivist ei leitud midagi</string>
+    <string name="trash_clear_all">Tühjenda prügikast</string>
+    <string name="trash_clear_confirm_title">Tühjendad prügikasti?</string>
+    <string name="trash_clear_confirm_text">Kõik kustutatud vestlused eemaldatakse jäädavalt. Neid ei saa taastada.</string>
+    <string name="trash_clear_confirm">Tühi</string>
+    <string name="trash_cleared">Prügikast tühjendati</string>
+    <string name="media_save_selected">Salvesta galeriisse</string>
+    <string name="media_saved_count">Salvestatud fotod: %1$d</string>
+    <string name="media_save_failed">Fotosid ei saanud salvestada</string>
+    <string name="notification_channel_backup">Varukoopia meeldetuletused</string>
+    <string name="notification_backup_title">Varundamine on aegunud</string>
+    <string name="notification_backup_overdue_text">%1$d päeva jooksul pole uut varukoopiat. Kontrollige kausta ja varundamise sätteid.</string>
+    <string name="notification_backup_failed_text">Viimane varunduskatse ebaõnnestus. Kontrollige kausta ja vaba ruumi.</string>
+    <string name="repeat_weekdays">Argipäevad</string>
 </resources>

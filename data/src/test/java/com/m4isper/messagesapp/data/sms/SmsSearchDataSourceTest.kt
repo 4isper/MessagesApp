@@ -7,6 +7,7 @@ import com.m4isper.messagesapp.data.testing.registerFakeProvider
 import com.m4isper.messagesapp.domain.model.BackupAttachment
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -136,6 +137,43 @@ class SmsSearchDataSourceTest {
         assertEquals("+79990001122", hit.address)
         assertEquals("Встреча в 15:00\nВозьми документы", hit.body)
         assertEquals(100_000L, hit.timestampMillis)
+        assertFalse(hit.hasAttachment)
+        assertFalse(hit.hasPhoto)
+    }
+
+    @Test
+    fun `search marks mms hits with attachment and photo flags`() {
+        provider.onQuery = { call ->
+            when {
+                call.uri.toString() == "content://sms" -> null
+                call.uri.toString() == "content://mms" && call.selection.orEmpty().contains("sub LIKE") ->
+                    cursorOf(
+                        mapOf(
+                            SmsColumns.ID to 5L,
+                            SmsColumns.THREAD_ID to 9L,
+                            SmsColumns.DATE to 100L,
+                            SmsColumns.MMS_MESSAGE_BOX to SmsColumns.MMS_BOX_INBOX,
+                            SmsColumns.READ to 1,
+                            SmsColumns.MMS_SUBJECT to "Фото",
+                        ),
+                    )
+                call.uri.toString() == "content://mms/part" && call.selection == "mid = ?" ->
+                    cursorOf(
+                        listOf("ct"),
+                        mapOf("ct" to "image/jpeg"),
+                        mapOf("ct" to "application/smil"),
+                    )
+                call.uri.toString() == "content://mms/part" -> cursorOf(listOf("text"), mapOf("text" to "Смотри"))
+                call.uri.toString() == "content://mms/5/addr" ->
+                    cursorOf(mapOf("address" to "+79990001122", "type" to 137))
+                else -> null
+            }
+        }
+
+        val hit = source.searchSms("фото", limit = 10).single()
+
+        assertTrue(hit.hasAttachment)
+        assertTrue(hit.hasPhoto)
     }
 
     @Test

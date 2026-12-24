@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Kirashe</string>
     <string name="search_save_filter">Bika akayunguruzo</string>
     <string name="search_remove_filter">Kuraho akayunguruzo kabitswe</string>
-    <string name="search_operators_hint">Abakoresha: kuva:, bafise:ibifatanijwe, ni:bitasomwe, inyuma ya:UYYYY-MM-DD, imbere:YYYYY-MM-DD</string>
+    <string name="search_operators_hint">Abakoresha: kuva:, dosiye:, ifise:umugereka, ifise:ifoto, ntiyasomwe, ifise:inyenyeri, inyuma:YYYY-MM-DD, imbere:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Amategeko y\'ububiko</string>
     <string name="settings_archive_rules_summary">Ububiko bw\'ubutumwa bwinjira hakoreshejwe umubare canke ijambo ry\'ingenzi</string>
     <string name="archive_rules_title">Amategeko y\'ububiko</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Gufatanya amafoto ya kera ya MMS</string>
     <string name="settings_auto_compress_summary">Rimwe ku musi, subira gushiramwo amafoto muri MMS arenga imisi 30 nk\'amafoto mato mato ya JPEG</string>
     <string name="storage_chat_photos">Amafoto: %1$d · %2$s (ashobora gufatwa)</string>
+    <string name="archive_search_hint">Gushakisha ububiko</string>
+    <string name="archive_search_empty">Nta kintu na kimwe cabonetse mu bubiko</string>
+    <string name="trash_clear_all">Umwanda w\'ubusa</string>
+    <string name="trash_clear_confirm_title">Imyanda y\'ubusa?</string>
+    <string name="trash_clear_confirm_text">Ivyiyumviro vyose vyasubiwemwo bizokurwaho burundu. Ntibishobora gusubirwamwo.</string>
+    <string name="trash_clear_confirm">Ubusa</string>
+    <string name="trash_cleared">Imyanda irakurwaho</string>
+    <string name="media_save_selected">Bika mu nzu y\'ibishushanyo</string>
+    <string name="media_saved_count">Amafoto yabitswe: %1$d</string>
+    <string name="media_save_failed">Ntibishobora kubika amafoto</string>
+    <string name="notification_channel_backup">Ivyibutsa vy\'inyuma</string>
+    <string name="notification_backup_title">Gusubiza inyuma vyashize igihe</string>
+    <string name="notification_backup_overdue_text">Nta n\'ububiko bushasha bw\'imisi %1$d. Suzuma dosiye n’imiterere y’ububiko.</string>
+    <string name="notification_backup_failed_text">Igerageza rya nyuma ryo gusubiza inyuma ryarananiwe. Suzuma dosiye n’ahantu h’ubusa.</string>
+    <string name="repeat_weekdays">Iminsi y\'indwi</string>
 </resources>

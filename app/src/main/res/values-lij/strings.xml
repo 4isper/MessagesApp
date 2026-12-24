@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Ciæo</string>
     <string name="search_save_filter">Filtro de salvâ</string>
     <string name="search_remove_filter">Remove o filtro sarvou</string>
-    <string name="search_operators_hint">Operatoî: da:, o l\'à:allegato, o l\'é:no lezzuo, dòppo:AAAA-MM-DD, avanti:AAAA-MM-DD</string>
+    <string name="search_operators_hint">Operatoî: da:, cartella:, o l\'à:allegato, o l\'à:fòto, o l\'é:no lezzuo, o l\'é:stellou, dòppo:AAAA-MM-DD, avanti:AAAA-MM-DD</string>
     <string name="settings_archive_rules_title">Regole d\'archivio</string>
     <string name="settings_archive_rules_summary">Archiviâ i messaggi che arrivan pe maschera numerica ò paròlla ciave</string>
     <string name="archive_rules_title">Regole d\'archivio</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Comprimme e vegie fòto MMS</string>
     <string name="settings_auto_compress_summary">Unna vòtta pe giorno, codificâ torna e fòto inte di MMS ciù vegi de 30 giorni comme di JPEG ciù piccin</string>
     <string name="storage_chat_photos">Fòto: %1$d · %2$s (se peu comprimme)</string>
+    <string name="archive_search_hint">Archivio de çerchia</string>
+    <string name="archive_search_empty">Nisciun o l\'é stæto attrovou inte l\'archivio</string>
+    <string name="trash_clear_all">Veuo o cestino</string>
+    <string name="trash_clear_confirm_title">Cestino veuo?</string>
+    <string name="trash_clear_confirm_text">Tutte e chat cancellæ saian remposse de mainea definitiva. No peuan ëse restöræ.</string>
+    <string name="trash_clear_confirm">Veua</string>
+    <string name="trash_cleared">Cancellâ l\'immondizia</string>
+    <string name="media_save_selected">Salvâ inta gallaria</string>
+    <string name="media_saved_count">Fòto sarvæ: %1$d</string>
+    <string name="media_save_failed">No l\'é stæto poscibile sarvâ e fòto</string>
+    <string name="notification_channel_backup">Promemoria de backup</string>
+    <string name="notification_backup_title">O backup o l\'é datou</string>
+    <string name="notification_backup_overdue_text">Nisciun neuvo backup pe %1$d giorni. Controllâ e impostaçioin da cartella e do backup.</string>
+    <string name="notification_backup_failed_text">L\'urtimo tentativo de backup o l\'é fallio. Controllâ a cartella e o spaçio libero.</string>
+    <string name="repeat_weekdays">Giorni da settemaña</string>
 </resources>

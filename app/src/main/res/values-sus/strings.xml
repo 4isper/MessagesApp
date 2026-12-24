@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Afikhè</string>
     <string name="search_save_filter">Filtre ragata</string>
     <string name="search_remove_filter">Filtre ragataxi ba</string>
-    <string name="search_operators_hint">Operators: from:, has:attachment, is:unread, after:YYYY-MM-DD, before:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Operators: from:, folder:, has:attachment, has:photo, is:unread, is:starred, after:YYYY-MM-DD, before:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Archive sariyE</string>
     <string name="settings_archive_rules_summary">Wo xa masen gni naxan fafe wo xa a ragata kEdi mask ra xa na mu wOyEn xungbe ra</string>
     <string name="archive_rules_title">Archive sariyE</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">MMS foto forie rafelen</string>
     <string name="settings_auto_compress_summary">LOn keren lOxE keren, wo xa fotoe sa MMS kui naxee dangi lOxE tongo saxan na alo JPEG lanma</string>
     <string name="storage_chat_photos">Fotoe: %1$d · %2$s (a nOma rafelen de)</string>
+    <string name="archive_search_hint">Archive fenfe</string>
+    <string name="archive_search_empty">Sese mu toxi buki ragatade kui</string>
+    <string name="trash_clear_all">xunxure fufafu</string>
+    <string name="trash_clear_confirm_title">Donse fufafu?</string>
+    <string name="trash_clear_confirm_text">Chat naxan birin baxi e fama nE bade abadan. E mu nɔma ragbilen de.</string>
+    <string name="trash_clear_confirm">Cemakoui</string>
+    <string name="trash_cleared">fe kobie bara kana</string>
+    <string name="media_save_selected">Wo a ragata galeri kui</string>
+    <string name="media_saved_count">Foto ragataxi: %1$d</string>
+    <string name="media_save_failed">Fotoe mu nOma ragatade</string>
+    <string name="notification_channel_backup">Backup ratude</string>
+    <string name="notification_backup_title">Backup bara dangi</string>
+    <string name="notification_backup_overdue_text">Backup nEnE yo mu na %1$d lOxE. Wo yi buki mato a nun wo xa a ragata.</string>
+    <string name="notification_backup_failed_text">Na backup dOnxE mu nOxun. Wo yi buki mato a nun yire naxan na.</string>
+    <string name="repeat_weekdays">lOxun lOxE</string>
 </resources>

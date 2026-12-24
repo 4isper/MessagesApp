@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">साफ</string>
     <string name="search_save_filter">फिल्टर जतन करा</string>
     <string name="search_remove_filter">जतन केलेले फिल्टर काढा</string>
-    <string name="search_operators_hint">ऑपरेटर: पासून:, आहे:संलग्नक, आहे:न वाचलेले, नंतर:YYYY-MM-DD, आधी:YYYY-MM-DD</string>
+    <string name="search_operators_hint">ऑपरेटर: कडून:, फोल्डर:, आहे:संलग्नक, आहे:फोटो, आहे:न वाचलेले, आहे:तारांकित, नंतर:YYYY-MM-DD, आधी:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">संग्रहण नियम</string>
     <string name="settings_archive_rules_summary">नंबर मास्क किंवा कीवर्डद्वारे येणारे संदेश संग्रहित करा</string>
     <string name="archive_rules_title">संग्रहण नियम</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">जुने MMS फोटो संकुचित करा</string>
     <string name="settings_auto_compress_summary">दिवसातून एकदा, लहान JPEG म्हणून 30 दिवसांपेक्षा जुने MMS मध्ये फोटो पुन्हा एन्कोड करा</string>
     <string name="storage_chat_photos">फोटो: %1$d · %2$s (संकुचित केले जाऊ शकते)</string>
+    <string name="archive_search_hint">संग्रहण शोधा</string>
+    <string name="archive_search_empty">संग्रहात काहीही आढळले नाही</string>
+    <string name="trash_clear_all">रिकामा कचरा</string>
+    <string name="trash_clear_confirm_title">कचरा रिकामा?</string>
+    <string name="trash_clear_confirm_text">हटवलेल्या सर्व चॅट कायमच्या काढून टाकल्या जातील. ते पुनर्संचयित केले जाऊ शकत नाहीत.</string>
+    <string name="trash_clear_confirm">रिकामे</string>
+    <string name="trash_cleared">कचरा साफ केला</string>
+    <string name="media_save_selected">गॅलरीत जतन करा</string>
+    <string name="media_saved_count">सेव्ह केलेले फोटो: %1$d</string>
+    <string name="media_save_failed">फोटो सेव्ह करू शकलो नाही</string>
+    <string name="notification_channel_backup">बॅकअप स्मरणपत्रे</string>
+    <string name="notification_backup_title">बॅकअप कालबाह्य झाला आहे</string>
+    <string name="notification_backup_overdue_text">%1$d दिवसांसाठी कोणताही नवीन बॅकअप नाही. फोल्डर आणि बॅकअप सेटिंग्ज तपासा.</string>
+    <string name="notification_backup_failed_text">शेवटचा बॅकअप प्रयत्न अयशस्वी झाला. फोल्डर आणि मोकळी जागा तपासा.</string>
+    <string name="repeat_weekdays">आठवड्याचे दिवस</string>
 </resources>

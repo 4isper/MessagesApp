@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Chjara</string>
     <string name="search_save_filter">Salvà u filtru</string>
     <string name="search_remove_filter">Eliminate u filtru salvatu</string>
-    <string name="search_operators_hint">Operatori: from:, has:attachment, is:unread, after:YYYY-MM-DD, before:AAAA-MM-DD</string>
+    <string name="search_operators_hint">Operatori: from:, folder:, has:attachment, has:photo, is:unread, is:starred, after:YYYY-MM-DD, before:AAAA-MM-DD</string>
     <string name="settings_archive_rules_title">Reguli di archiviu</string>
     <string name="settings_archive_rules_summary">Archiviate i missaghji entranti per maschera numerica o chjave</string>
     <string name="archive_rules_title">Reguli di archiviu</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Cumpressà vechji foto MMS</string>
     <string name="settings_auto_compress_summary">Una volta à ghjornu, ricudificà e foto in MMS più vechji di 30 ghjorni cum\'è JPEG più chjuchi</string>
     <string name="storage_chat_photos">Foto: %1$d · %2$s (pò esse cumpressu)</string>
+    <string name="archive_search_hint">Ricerca archiviu</string>
+    <string name="archive_search_empty">Nunda truvata in l\'archiviu</string>
+    <string name="trash_clear_all">Spazzatura viota</string>
+    <string name="trash_clear_confirm_title">Spazzatura viota ?</string>
+    <string name="trash_clear_confirm_text">Tutti i chats eliminati seranu sguassati permanentemente. Ùn ponu esse restaurati.</string>
+    <string name="trash_clear_confirm">Viotu</string>
+    <string name="trash_cleared">Trash sguassatu</string>
+    <string name="media_save_selected">Salvà in a galeria</string>
+    <string name="media_saved_count">Foto salvate: %1$d</string>
+    <string name="media_save_failed">Impossibile salvà e foto</string>
+    <string name="notification_channel_backup">Ricordi di salvezza</string>
+    <string name="notification_backup_title">A copia di salvezza hè obsoleta</string>
+    <string name="notification_backup_overdue_text">Nisuna copia di salvezza nova per %1$d ghjorni. Verificate u cartulare è i paràmetri di salvezza.</string>
+    <string name="notification_backup_failed_text">L\'ultimu tentativu di salvezza hà fiascatu. Verificate u cartulare è u spaziu liberu.</string>
+    <string name="repeat_weekdays">I ghjorni di settimana</string>
 </resources>

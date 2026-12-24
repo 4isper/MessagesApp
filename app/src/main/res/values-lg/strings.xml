@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Okumalawo</string>
     <string name="search_save_filter">Teeka omusengejja</string>
     <string name="search_remove_filter">Ggyawo omusengejja oguterekeddwa</string>
-    <string name="search_operators_hint">Abaddukanya: okuva:, alina:okugattibwako, kiri:tekisomeddwa, oluvannyuma:YYYY-MM-DD, nga:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Abaddukanya: okuva mu:, folda:, erina:okugattibwako, erina:ekifaananyi, ye:tasomeddwa, eri:emmunyeenye, oluvannyuma:YYYY-MM-DD, nga:YYYY-MM-DD tennabaawo</string>
     <string name="settings_archive_rules_title">Amateeka g’okutereka ebyafaayo</string>
     <string name="settings_archive_rules_summary">Teeka obubaka obuyingira nga okozesa number mask oba keyword</string>
     <string name="archive_rules_title">Amateeka g’okutereka ebyafaayo</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Compress ebifaananyi bya MMS eby\'edda</string>
     <string name="settings_auto_compress_summary">Omulundi gumu olunaku, ddamu okode ebifaananyi mu MMS ezisukka mu nnaku 30 nga JPEG entonotono</string>
     <string name="storage_chat_photos">Ebifaananyi: %1$d · %2$s (bisobola okunyigirizibwa)</string>
+    <string name="archive_search_hint">Noonya archive</string>
+    <string name="archive_search_empty">Tewali kintu kyonna kyasangibwa mu archive</string>
+    <string name="trash_clear_all">Kasasiro njereere</string>
+    <string name="trash_clear_confirm_title">Kasasiro njereere?</string>
+    <string name="trash_clear_confirm_text">Chats zonna ezisaziddwamu zijja kuggyibwawo enkalakkalira. Teziyinza kuzzibwawo.</string>
+    <string name="trash_clear_confirm">Obukalu</string>
+    <string name="trash_cleared">Kasasiro alongooseddwa</string>
+    <string name="media_save_selected">Teeka mu gallery</string>
+    <string name="media_saved_count">Ebifaananyi ebiterekeddwa: %1$d</string>
+    <string name="media_save_failed">Teyasobodde kutereka bifaananyi</string>
+    <string name="notification_channel_backup">Okujjukiza okutereka</string>
+    <string name="notification_backup_title">Backup evudde ku mulembe</string>
+    <string name="notification_backup_overdue_text">Tewali backup mpya ku nnaku %1$d. Kebera ensengeka za folda ne backup.</string>
+    <string name="notification_backup_failed_text">Okugezaako okusembayo okwa backup kwalemererwa. Kebera mu folda n\'ekifo eky\'obwereere.</string>
+    <string name="repeat_weekdays">Ennaku za wiiki</string>
 </resources>

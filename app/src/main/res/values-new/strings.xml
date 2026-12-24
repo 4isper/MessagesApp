@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">यचु</string>
     <string name="search_save_filter">फिल्टरयात बचे या</string>
     <string name="search_remove_filter">सुरक्षित यानातःगु फिल्टर लिका ।</string>
-    <string name="search_operators_hint">अपरेटरत : निसें :, दु : घाकातःगु, दु : मब्वनागु, लिपा : दँदँय्-एमएम-डिडि, न्ह्यः : दँदँय्-एमएम-डिडि</string>
+    <string name="search_operators_hint">अपरेटरत : पाखें :, फोल्डर :, दु : घाकातःगु, दु : किपा, दु : मब्वनागु दु, दु : तारा तयातःगु दु, लिपा : दँवाईवाई-एमएम-डीडी, न्हापा : दँवाईवाई-एमएम-डीडी</string>
     <string name="settings_archive_rules_title">अभिलेख नियम</string>
     <string name="settings_archive_rules_summary">नम्बर मास्क बाय् कीवर्डकथं दुहां वइगु हसनायात आर्काइभ या ।</string>
     <string name="archive_rules_title">अभिलेख नियम</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">पुलांगु एमएमएस किपायात कम्प्रेस या ।</string>
     <string name="settings_auto_compress_summary">न्हिं छक्वः, ३० न्हु स्वयां पुलांगु एमएमएसय् चीधंगु जेपिइजिकथं हानं इन्कोड या ।</string>
     <string name="storage_chat_photos">किपात : %1$d · %2$s (कम्प्रेस यायेफै)</string>
+    <string name="archive_search_hint">आर्काइभ मालादिसँ</string>
+    <string name="archive_search_empty">Nothing found in the archive</string>
+    <string name="trash_clear_all">फोहर खाली या</string>
+    <string name="trash_clear_confirm_title">फोहर खाली ?</string>
+    <string name="trash_clear_confirm_text">All deleted chats will be removed permanently. इमित हानं दयेके फै मखु ।</string>
+    <string name="trash_clear_confirm">खाली</string>
+    <string name="trash_cleared">फोहर चिइकल</string>
+    <string name="media_save_selected">ग्यालरीइ सेभ या</string>
+    <string name="media_saved_count">सुरक्षित किपात : %1$d</string>
+    <string name="media_save_failed">किपात सेभ याये मफुत ।</string>
+    <string name="notification_channel_backup">ब्याकअप रिमाइन्डर</string>
+    <string name="notification_backup_title">ब्याकअप पुलां जुइधुंकल ।</string>
+    <string name="notification_backup_overdue_text">%1$d न्हि तक न्हूगु बाय् कअप मदु । फोल्डर व बाय् कअप सेटिङ्ग जाँच या ।</string>
+    <string name="notification_backup_failed_text">लिपांगु बाय् कअप यायेगु कुतः असफल जुल । फोल्डर व खाली थाय् जाँच या ।</string>
+    <string name="repeat_weekdays">वाःया न्हि</string>
 </resources>

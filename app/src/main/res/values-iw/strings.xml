@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">בָּרוּר</string>
     <string name="search_save_filter">שמור מסנן</string>
     <string name="search_remove_filter">הסר מסנן שמור</string>
-    <string name="search_operators_hint">מפעילים: מ:, יש:קובץ מצורף, הוא:לא נקרא, אחרי:YYYY-MM-DD, לפני:YYYY-MM-DD</string>
+    <string name="search_operators_hint">מפעילים: מ:, תיקיה:, יש:קובץ מצורף, יש:תמונה, הוא:לא נקרא, הוא:מסומן בכוכב, אחרי:YYYY-MM-DD, לפני:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">כללי ארכיון</string>
     <string name="settings_archive_rules_summary">ארכיון הודעות נכנסות לפי מסיכת מספר או מילת מפתח</string>
     <string name="archive_rules_title">כללי ארכיון</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">דחוס תמונות MMS ישנות</string>
     <string name="settings_auto_compress_summary">פעם ביום, קודד מחדש תמונות ב-MMS מעל 30 יום כקובצי JPEG קטנים יותר</string>
     <string name="storage_chat_photos">תמונות: %1$d · %2$s (ניתן לדחוס)</string>
+    <string name="archive_search_hint">חפש בארכיון</string>
+    <string name="archive_search_empty">לא נמצא שום דבר בארכיון</string>
+    <string name="trash_clear_all">רוקנו את האשפה</string>
+    <string name="trash_clear_confirm_title">לרוקן את האשפה?</string>
+    <string name="trash_clear_confirm_text">כל הצ\'אטים שנמחקו יוסרו לצמיתות. אי אפשר לשחזר אותם.</string>
+    <string name="trash_clear_confirm">רֵיק</string>
+    <string name="trash_cleared">האשפה פונתה</string>
+    <string name="media_save_selected">שמור בגלריה</string>
+    <string name="media_saved_count">תמונות שמורות: %1$d</string>
+    <string name="media_save_failed">לא ניתן לשמור תמונות</string>
+    <string name="notification_channel_backup">תזכורות לגיבוי</string>
+    <string name="notification_backup_title">הגיבוי לא מעודכן</string>
+    <string name="notification_backup_overdue_text">אין גיבוי חדש במשך %1$d ימים. בדוק את הגדרות התיקיה והגיבוי.</string>
+    <string name="notification_backup_failed_text">ניסיון הגיבוי האחרון נכשל. בדוק את התיקיה ושטח פנוי.</string>
+    <string name="repeat_weekdays">ימי חול</string>
 </resources>

@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">清晰</string>
     <string name="search_save_filter">儲存篩選器</string>
     <string name="search_remove_filter">移除儲存咗嘅篩選器</string>
-    <string name="search_operators_hint">運算符：由：，有：附件，係：未讀，之後： YYYY-MM-DD ，之前： YYYY-MM-DD</string>
+    <string name="search_operators_hint">運算符：來自：，資料夾：，有：附件，有：相片，係：未讀，係：加星號，之後： YYYY-MM-DD ，之前： YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">封存規則</string>
     <string name="settings_archive_rules_summary">按數字掩碼或者關鍵字封存入嚟嘅訊息</string>
     <string name="archive_rules_title">封存規則</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">壓縮舊彩信相片</string>
     <string name="settings_auto_compress_summary">每日一次，將30日以上嘅 MMS 相片重新編碼成較小嘅 JPEG</string>
     <string name="storage_chat_photos">相片： %1$d · %2$s （可以壓縮）</string>
+    <string name="archive_search_hint">搜尋封存檔案</string>
+    <string name="archive_search_empty">喺封存檔案入面搵唔到任何嘢</string>
+    <string name="trash_clear_all">清空嘅垃圾</string>
+    <string name="trash_clear_confirm_title">空垃圾？</string>
+    <string name="trash_clear_confirm_text">所有刪除咗嘅即時通訊都會永久移除。佢哋恢復唔到。</string>
+    <string name="trash_clear_confirm">空嘅</string>
+    <string name="trash_cleared">垃圾清理咗</string>
+    <string name="media_save_selected">儲存去圖庫</string>
+    <string name="media_saved_count">Saved photos: %1$d</string>
+    <string name="media_save_failed">儲存唔到相片</string>
+    <string name="notification_channel_backup">備份提醒</string>
+    <string name="notification_backup_title">備份已經過時</string>
+    <string name="notification_backup_overdue_text">No new backup for %1$d days. Check the folder and backup settings.</string>
+    <string name="notification_backup_failed_text">上次備份嘗試失敗。檢查資料夾同可用空間。</string>
+    <string name="repeat_weekdays">平日</string>
 </resources>

@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">San ai</string>
     <string name="search_save_filter">Filter hpe hkye la na</string>
     <string name="search_remove_filter">Save galaw da ai filter hpe shaw kau u</string>
-    <string name="search_operators_hint">Hpaji jaw ai ni:: kaw nna, nga ai:hkap la ai, n hti shi ai, hpang:YYYY-MM-DD, shawng:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Operator ni: kaw nna:, folder:, nga ai:hkap la ai, nga ai:sumla, n:hti shi ai, nga ai:shagan, hpang:YYYY-MM-DD, shawng:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Archive tara ni</string>
     <string name="settings_archive_rules_summary">Shang wa ai shiga ni hpe nambat mask (sh) keyword hku nna archive galaw u</string>
     <string name="archive_rules_title">Archive tara ni</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">MMS sumla dingsa ni hpe shinggrup da u</string>
     <string name="settings_auto_compress_summary">Lani mi hta kalang, nhtoi 30 ya jan sai MMS kaw na sumla ni hpe kaji ai JPEG hku nna bai encode galaw u .</string>
     <string name="storage_chat_photos">Sumla ni: %1$d · %2$s (hkap la mai ai)</string>
+    <string name="archive_search_hint">Archive hpe tam u</string>
+    <string name="archive_search_empty">Archive kaw hpa mung n mu lu ai</string>
+    <string name="trash_clear_all">Katsi katsang</string>
+    <string name="trash_clear_confirm_title">Katsi katsang re ai?</string>
+    <string name="trash_clear_confirm_text">Delete galaw da ai chat yawng hpe prat tup yeng seng kau na re. Shanhte hpe bai n mai gram lajang ai.</string>
+    <string name="trash_clear_confirm">Kaman</string>
+    <string name="trash_cleared">Trash hpe yeng seng kau sai</string>
+    <string name="media_save_selected">Galeri kaw bang da u</string>
+    <string name="media_saved_count">Hkye la da ai sumla ni: %1$d</string>
+    <string name="media_save_failed">Sumla ni hpe n lu mahkawng da ai</string>
+    <string name="notification_channel_backup">Backup shadum ai lam ni</string>
+    <string name="notification_backup_title">Backup galaw ai gaw aten lai mat sai</string>
+    <string name="notification_backup_overdue_text">%1$d ya tup backup nnan n galaw ai. Folder hte backup galaw da ai hpe yu u.</string>
+    <string name="notification_backup_failed_text">Hpang jahtum backup galaw ai shaloi n mai byin ai. Folder hte shara law law hpe yu yu ga.</string>
+    <string name="repeat_weekdays">Bat mi hta</string>
 </resources>

@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Bashai</string>
     <string name="search_save_filter">Pynsah ia ka jingpynkhuid</string>
     <string name="search_remove_filter">Pynduh noh ia ka filter ba la buh</string>
-    <string name="search_operators_hint">Ki nongpyntreikam: naduh:, don:jingpyniasoh, ka long:bym pat pule, hadien:Ssnem-MM-DD, shwa:Ssnem-MM-DD</string>
+    <string name="search_operators_hint">Ki nongpyntreikam: na:, folder:, don:jingpyniasoh, don:dur, ym pat pule, don:ba la pyndap, hadien:Snem-Snem-MM-DD, shwa:Snem-Snem-MM-DD</string>
     <string name="settings_archive_rules_title">Ki kyndon buh jingthoh</string>
     <string name="settings_archive_rules_summary">Pynsah ia ki khubor ba wan da u nombar mask lane ka kyntien ba kongsan</string>
     <string name="archive_rules_title">Ki kyndon buh jingthoh</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Pynrit ia ki dur MMS barim</string>
     <string name="settings_auto_compress_summary">Shisien shisngi, pynkylla biang ia ki dur ha ka MMS kaba la rim ban ia ka 30 sngi kum ki JPEG kiba kham rit .</string>
     <string name="storage_chat_photos">Ki dur: %1$d · %2$s (lah ban pynrit)</string>
+    <string name="archive_search_hint">Ka jingwad ia ka jaka buh jingthoh</string>
+    <string name="archive_search_empty">Ym shym la lap ei ei ha ka jaka buh jingthoh</string>
+    <string name="trash_clear_all">Ka jaboh kaba thylli</string>
+    <string name="trash_clear_confirm_title">Ka jaboh kaba thylli?</string>
+    <string name="trash_clear_confirm_text">Baroh ki chat ba la delete kin shah weng noh shi syndon. Ba lah ban pynphai biang.</string>
+    <string name="trash_clear_confirm">Thylli</string>
+    <string name="trash_cleared">La pynkhuid ia ki jaboh</string>
+    <string name="media_save_selected">Pynsah ha ka gallery</string>
+    <string name="media_saved_count">Ki dur ba la buh: %1$d</string>
+    <string name="media_save_failed">Ym lah ban save ia ki dur</string>
+    <string name="notification_channel_backup">Ki jingpynkynmaw ba la buh kyrpang</string>
+    <string name="notification_backup_title">Ka backup ka la jah rngai</string>
+    <string name="notification_backup_overdue_text">Ka jingpynkylla thymmai na ka bynta %1$d sngi. Peit ia ka folder bad ka jingpynbeit ia ka backup.</string>
+    <string name="notification_backup_failed_text">Ka jingpyrshang ba khatduh ban backup ka la pulom. Peit ia ka folder bad ka jaka ba lait.</string>
+    <string name="repeat_weekdays">Ki sngi trei</string>
 </resources>

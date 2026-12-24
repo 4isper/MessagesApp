@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Таза</string>
     <string name="search_save_filter">Чыпканы сактоо</string>
     <string name="search_remove_filter">Сакталган чыпканы алып салуу</string>
-    <string name="search_operators_hint">Операторлор: тартып:, бар:тиркеме, болуп:окулган эмес, кийин:ЖЖЖЖ-АА-КК, мурун:ЖЖЖЖ-АА-КК</string>
+    <string name="search_operators_hint">Операторлор: ичинен:, папка:, бар:тиркеме, бар:сүрөт,:окулган эмес,:жылдызча, кийин:ЖЖЖЖ-АА-Кк, мурун:ЖЖЖЖ-АА-КК</string>
     <string name="settings_archive_rules_title">Архив эрежелери</string>
     <string name="settings_archive_rules_summary">Кирүүчү билдирүүлөрдү сан маскасы же ачкыч сөз менен архивдеңиз</string>
     <string name="archive_rules_title">Архив эрежелери</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Эски MMS сүрөттөрүн кысуу</string>
     <string name="settings_auto_compress_summary">Күнүнө бир жолу MMS форматындагы 30 күндөн ашкан сүрөттөрдү кичине JPEG форматында кайра коддоңуз</string>
     <string name="storage_chat_photos">Сүрөттөр: %1$d · %2$s (кысылышы мүмкүн)</string>
+    <string name="archive_search_hint">Архивди издөө</string>
+    <string name="archive_search_empty">Архивден эч нерсе табылган жок</string>
+    <string name="trash_clear_all">Таштанды бош</string>
+    <string name="trash_clear_confirm_title">Таштанды бошотсунбу?</string>
+    <string name="trash_clear_confirm_text">Бардык жок кылынган чаттар биротоло өчүрүлөт. Аларды калыбына келтирүү мүмкүн эмес.</string>
+    <string name="trash_clear_confirm">бош</string>
+    <string name="trash_cleared">Таштанды тазаланды</string>
+    <string name="media_save_selected">Галереяга сактоо</string>
+    <string name="media_saved_count">Сакталган сүрөттөр: %1$d</string>
+    <string name="media_save_failed">Сүрөттөр сакталган жок</string>
+    <string name="notification_channel_backup">Эстеткичтердин камдык көчүрмөсү</string>
+    <string name="notification_backup_title">Камдык көчүрмө эскирген</string>
+    <string name="notification_backup_overdue_text">%1$d күн бою жаңы камдык көчүрмө жок. Папканы жана камдык орнотууларды текшериңиз.</string>
+    <string name="notification_backup_failed_text">Акыркы камдык көчүрмө аракети ишке ашкан жок. Папканы жана бош орунду текшериңиз.</string>
+    <string name="repeat_weekdays">Иш күндөрү</string>
 </resources>

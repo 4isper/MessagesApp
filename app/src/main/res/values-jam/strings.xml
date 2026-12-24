@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Clear</string>
     <string name="search_save_filter">Save filter</string>
     <string name="search_remove_filter">Tek weh di filter weh yuh save</string>
-    <string name="search_operators_hint">Operators: fram:, have:attachment, is:unread, afta:YYYY-MM-DD, before:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Operators: fram:, folder:, have:attachment, have:photo, is:unread, is:starred, afta:YYYY-MM-DD, before:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Archive rules</string>
     <string name="settings_archive_rules_summary">Archive incoming messages by number mask or keyword</string>
     <string name="archive_rules_title">Archive rules</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Compress old MMS photos</string>
     <string name="settings_auto_compress_summary">Once a day, re-encode photos inna MMS weh older dan 30 days as smaller JPEGs</string>
     <string name="storage_chat_photos">Photos: %1$d · %2$s (can be compressed)</string>
+    <string name="archive_search_hint">Search archive</string>
+    <string name="archive_search_empty">Notn no deh inna di archive</string>
+    <string name="trash_clear_all">Empty trash</string>
+    <string name="trash_clear_confirm_title">Empty trash?</string>
+    <string name="trash_clear_confirm_text">All deleted chats will be removed permanently. Dem cyaan get restore.</string>
+    <string name="trash_clear_confirm">Empty</string>
+    <string name="trash_cleared">Trash cleared</string>
+    <string name="media_save_selected">Save to gallery</string>
+    <string name="media_saved_count">Saved photos: %1$d</string>
+    <string name="media_save_failed">No couldn\'t save di photo dem</string>
+    <string name="notification_channel_backup">Backup reminders</string>
+    <string name="notification_backup_title">Backup out a date</string>
+    <string name="notification_backup_overdue_text">No new backup fi %1$d days. Check di folder an backup settings.</string>
+    <string name="notification_backup_failed_text">Di laas backup attempt fail. Check di folder an free space.</string>
+    <string name="repeat_weekdays">Weekdays</string>
 </resources>

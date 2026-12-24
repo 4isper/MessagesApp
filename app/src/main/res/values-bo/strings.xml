@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">དྭངས་མ</string>
     <string name="search_save_filter">ཚགས་རླུང་ཉར་ཚགས་བྱེད་པ།</string>
     <string name="search_remove_filter">གསོག་འཇོག་བྱས་པའི་ཚགས་རླུང་མེད་པར་བཟོས།</string>
-    <string name="search_operators_hint">བཀོལ་སྤྱོད་པ་: ནས:, ཡོད་:མཉམ་སྦྲེལ་, ནི་:མ་བཀླག, རྗེས་སུ:YYYY-MM-DD, སྔོན་:YYYY-MM-DD</string>
+    <string name="search_operators_hint">བཀོལ་སྤྱོད་པ། ནས་:, སྣོད:, ཡོད་:མཉམ་སྦྲེལ་, ཡོད་:པར་རིས། ཡོད་:མ་བཀླག, ཡོད་:སྐར་མ། རྗེས་:YYYY-MM-DD, སྔོན་:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">ཡིག་ཚགས་སྒྲིག་གཞི།</string>
     <string name="settings_archive_rules_summary">ཨང་གྲངས་ཁ་རས་དང་མིང་ཚིག་གཙོ་བོར་བརྟེན་ནས་ནང་འབྱོར་གྱི་འཕྲིན་ཡིག་ཡིག་ཚགས་བཟོས།</string>
     <string name="archive_rules_title">ཡིག་ཚགས་སྒྲིག་གཞི།</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">MMSཔར་རིས་རྙིང་པ་བསྡུ་རུབ་བྱེད་པ།</string>
     <string name="settings_auto_compress_summary">ཉིན་རེར་ཐེངས་གཅིག་ལ་ཉིན་30ལས་རྙིང་པའི་MMSནང་གི་པར་ཆུང་བ་JPEGལྟར་བསྐྱར་དུ་ཨང་རྟགས་བཀོད་དགོས།</string>
     <string name="storage_chat_photos">པར་རིས།: %1$d · %2$s (བསྡུ་སྒྲིག་བྱེད་ཐུབ།)</string>
+    <string name="archive_search_hint">འཚོལ་བཤེར་ཡིག་ཚགས།</string>
+    <string name="archive_search_empty">ཡིག་ཚགས་ལས་གང་ཡང་རྙེད་མེད།</string>
+    <string name="trash_clear_all">གད་སྙིགས་སྟོང་པ།</string>
+    <string name="trash_clear_confirm_title">གད་སྙིགས་སྟོང་པ་རེད་དམ།</string>
+    <string name="trash_clear_confirm_text">བསུབས་ཟིན་པའི་གླེང་མོལ་ཚང་མ་གཏན་ནས་མེད་པར་བཟོ་རྒྱུ་རེད། དེ་དག་སླར་གསོ་བྱེད་མི་ཐུབ།</string>
+    <string name="trash_clear_confirm">སྟོང་བ</string>
+    <string name="trash_cleared">གད་སྙིགས་གཙང་སེལ་བྱས།</string>
+    <string name="media_save_selected">འགྲེམས་སྟོན་ཁང་དུ་ཉར་ཚགས་བྱས།</string>
+    <string name="media_saved_count">ཉར་ཚགས་བྱས་པའི་པར་རིས: %1$d</string>
+    <string name="media_save_failed">པར་རིས་ཉར་ཚགས་བྱེད་མ་ཐུབ།</string>
+    <string name="notification_channel_backup">རྒྱབ་ལྗོངས་དྲན་སྐུལ།</string>
+    <string name="notification_backup_title">རྒྱབ་ལྗོངས་དུས་ཚོད་ཡོལ་ཟིན།</string>
+    <string name="notification_backup_overdue_text">ཉིན་ %1$d རིང་རྒྱབ་ལྗོངས་གསར་བ་མེད། སྣོད་ཐོ་དང་རྒྱབ་ལྗོངས་སྒྲིག་སྟངས་ལ་ཞིབ་བཤེར་བྱེད་དགོས།</string>
+    <string name="notification_backup_failed_text">མཐའ་མའི་རྒྱབ་སྣོན་ཚོད་ལྟ་དེ་ལམ་ལྷོང་བྱུང་མེད། སྣོད་དང་སྟོང་ཆ་ལ་ཞིབ་བཤེར་བྱས།</string>
+    <string name="repeat_weekdays">གཟའ་འཁོར་གྱི་ཉིན།</string>
 </resources>

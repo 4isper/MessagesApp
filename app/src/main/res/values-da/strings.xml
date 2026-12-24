@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Klar</string>
     <string name="search_save_filter">Gem filter</string>
     <string name="search_remove_filter">Fjern gemt filter</string>
-    <string name="search_operators_hint">Operatører: fra:, har:vedhæftet fil, er:ulæst, efter:ÅÅÅÅ-MM-DD, før:ÅÅÅÅ-MM-DD</string>
+    <string name="search_operators_hint">Operatører: fra:, mappe:, har:vedhæftet fil, har:foto, er:ulæst, er:stjernemarkeret, efter:ÅÅÅÅ-MM-DD, før:ÅÅÅÅ-MM-DD</string>
     <string name="settings_archive_rules_title">Arkivregler</string>
     <string name="settings_archive_rules_summary">Arkivér indgående beskeder efter nummermaske eller nøgleord</string>
     <string name="archive_rules_title">Arkivregler</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Komprimer gamle MMS-billeder</string>
     <string name="settings_auto_compress_summary">En gang om dagen, genindkode billeder i MMS ældre end 30 dage som mindre JPEG\'er</string>
     <string name="storage_chat_photos">Billeder: %1$d · %2$s (kan komprimeres)</string>
+    <string name="archive_search_hint">Søg i arkiv</string>
+    <string name="archive_search_empty">Intet fundet i arkivet</string>
+    <string name="trash_clear_all">Tøm papirkurven</string>
+    <string name="trash_clear_confirm_title">Tømme papirkurven?</string>
+    <string name="trash_clear_confirm_text">Alle slettede chats vil blive fjernet permanent. De kan ikke gendannes.</string>
+    <string name="trash_clear_confirm">Tom</string>
+    <string name="trash_cleared">Papirkurven ryddet</string>
+    <string name="media_save_selected">Gem i galleriet</string>
+    <string name="media_saved_count">Gemte billeder: %1$d</string>
+    <string name="media_save_failed">Kunne ikke gemme billeder</string>
+    <string name="notification_channel_backup">Backup-påmindelser</string>
+    <string name="notification_backup_title">Backup er forældet</string>
+    <string name="notification_backup_overdue_text">Ingen ny sikkerhedskopi i %1$d dage. Tjek mappe- og sikkerhedskopieringsindstillingerne.</string>
+    <string name="notification_backup_failed_text">Det sidste sikkerhedskopieringsforsøg mislykkedes. Tjek mappen og ledig plads.</string>
+    <string name="repeat_weekdays">Hverdage</string>
 </resources>

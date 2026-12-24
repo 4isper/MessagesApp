@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Mahino</string>
     <string name="search_save_filter">Tauhi \'a e filita</string>
     <string name="search_remove_filter">To\'o \'a e filter kuo fakahaofi</string>
-    <string name="search_operators_hint">Ngaahi ngaue: mei he:, \'oku \'i ai:fakapipiki, \'oku:ta\'e lau, hili:YYYY-MM-DD, kimu\'a:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Ngaahi ngaue: mei he:, folder:, \'oku:fakapipiki, \'oku:\'ata, \'oku:ta\'e lau, \'oku:fetu\'u, hili:YYYY-MM-DD, kimu\'a:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Ngaahi tu\'utu\'uni \'o e \'Akaivi</string>
     <string name="settings_archive_rules_summary">Fakatolonga \'a e ngaahi fekau \'oku ha\'u \'aki \'a e fika mask pe lea mahu\'inga</string>
     <string name="archive_rules_title">Ngaahi tu\'utu\'uni \'o e \'Akaivi</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Fakapipiki \'a e ngaahi \'ata MMS motu\'a</string>
     <string name="settings_auto_compress_summary">Tu\'o taha he \'aho, toe faka\'ilonga\'i \'a e ngaahi \'ata \'i he MMS motu\'a ange \'i he \'aho \'e 30 ko e JPEGs iiki ange .</string>
     <string name="storage_chat_photos">Ngaahi \'ata: %1$d · %2$s (\'e lava ke fakafefeka\'i)</string>
+    <string name="archive_search_hint">Fekumi ki he ʻākaivi</string>
+    <string name="archive_search_empty">ʻOku ʻikai ke maʻu ha meʻa ʻi he ʻākaivi</string>
+    <string name="trash_clear_all">Veve \'ata\'ataa</string>
+    <string name="trash_clear_confirm_title">Vevé ʻataʻatā?</string>
+    <string name="trash_clear_confirm_text">Ko e ngaahi talanoa kotoa pe kuo tamate\'i \'e to\'o tu\'uloa ia. He ʻikai lava ke fakafoki mai kinautolu.</string>
+    <string name="trash_clear_confirm">Osi</string>
+    <string name="trash_cleared">Kuo fakama\'a \'a e veve</string>
+    <string name="media_save_selected">Tauhi ki he fale faka\'ali\'ali</string>
+    <string name="media_saved_count">Ngaahi \'ata kuo tauhi: %1$d</string>
+    <string name="media_save_failed">\'Ikai lava ke tauhi \'a e ngaahi \'ata</string>
+    <string name="notification_channel_backup">Ngaahi fakamanatu fakafetongi</string>
+    <string name="notification_backup_title">Kuo \'osi \'a e taimi \'o e backup</string>
+    <string name="notification_backup_overdue_text">\'Ikai ha backup fo\'ou ki he %1$d \'aho. Vakaiʻi ʻa e folder mo e ngaahi tuʻunga ʻo e backup.</string>
+    <string name="notification_backup_failed_text">Naʻe ʻikai lava ʻa e feinga fakamuimui tahá. Vakaiʻi ʻa e folder mo e feituʻu ʻataʻatā.</string>
+    <string name="repeat_weekdays">Ngaahi \'aho \'o e uike</string>
 </resources>

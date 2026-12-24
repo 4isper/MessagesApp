@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Кхеташ</string>
     <string name="search_save_filter">Фильтр ларъе</string>
     <string name="search_remove_filter">ДӀаяккха ларйина фильтр .</string>
-    <string name="search_operators_hint">Операторш: из:, имеет:приложение, есть:непрочитанный, после:ГГГГ-ММ-ДД, хьалха:ГГГГ-ММ-ДД</string>
+    <string name="search_operators_hint">Операторш: из:, папка:, ю:приложение, ю:фото, ю:нечитано, ю:седарчий, тӀаьхьа:ГГГ-ММ-ДД, хьалха:ГГГ-ММ-ДД</string>
     <string name="settings_archive_rules_title">Архиван бакъонаш .</string>
     <string name="settings_archive_rules_summary">Архивехь чудогӀу хаамаш терахьийн маскаца я коьртачу дашца</string>
     <string name="archive_rules_title">Архиван бакъонаш .</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Шира ММС суьрташ дӀатоха</string>
     <string name="settings_auto_compress_summary">Дийнахь цкъа 30 дийнал шира MMS-хь долу суьрташ юха а кодировка е кегийра JPEG-ш санна</string>
     <string name="storage_chat_photos">Суьрташ: %1$d · %2$s (дӀатоха йиш ю)</string>
+    <string name="archive_search_hint">Архив леха</string>
+    <string name="archive_search_empty">Архивехь хӀумма а ца карийна .</string>
+    <string name="trash_clear_all">Яьсса нехаш</string>
+    <string name="trash_clear_confirm_title">Яьсса нехаш юй?</string>
+    <string name="trash_clear_confirm_text">Дерриге а дӀадаьхна чат дӀадоккхур ду гуттаренна а. Уьш меттахӀитто йиш яц.</string>
+    <string name="trash_clear_confirm">Еса</string>
+    <string name="trash_cleared">Нехаш дӀаяьхна</string>
+    <string name="media_save_selected">Галерей чу ларде</string>
+    <string name="media_saved_count">Суьрташ лардина: %1$d</string>
+    <string name="media_save_failed">Суьрташ лардан аьтто ца баьлла</string>
+    <string name="notification_channel_backup">Резерван дагадоуьйтуш</string>
+    <string name="notification_backup_title">Резерван копеш хан яьлла .</string>
+    <string name="notification_backup_overdue_text">%1$d дийнахь керла бекап яц. Папка а, резерван копеш а хьажа.</string>
+    <string name="notification_backup_failed_text">ТӀаьххьара бекап ян гӀортар ца хилира. Папка а, мукъа меттиг а теллина.</string>
+    <string name="repeat_weekdays">КӀиран денош</string>
 </resources>

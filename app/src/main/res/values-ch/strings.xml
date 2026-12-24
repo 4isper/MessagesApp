@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Klaru</string>
     <string name="search_save_filter">Na\'setbe i filter</string>
     <string name="search_remove_filter">Na\'suha i ma\'a\'atan na filter</string>
-    <string name="search_operators_hint">Operators: from:, has:attachment, is:unread, after:YYYY-MM-DD, before:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Operators: from:, folder:, has:attachment, has:photo, is:unread, is:starred, after:YYYY-MM-DD, before:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">I lai siha put i archive</string>
     <string name="settings_archive_rules_summary">Na\'fandaña\' i manmåtto na mensåhi siha gi numeron mask pat palabra klaru</string>
     <string name="archive_rules_title">I lai siha put i archive</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Na\'ma\'å\'ñao i antigu na MMS na litråtu siha</string>
     <string name="settings_auto_compress_summary">Un biåhi gi i ha\'åni, na\'lå\'la\' ta\'lo i litråtu siha gi MMS ni\' mas amko\' ki 30 dihas para mas dikike\' na JPEGs</string>
     <string name="storage_chat_photos">Litråtu siha: %1$d · %2$s (siña ma\'a\'a\'ñao)</string>
+    <string name="archive_search_hint">Fanli\'e\' gi i archive</string>
+    <string name="archive_search_empty">taya\' ma sodda\' gi i archive</string>
+    <string name="trash_clear_all">Basula ni\' tåya\' tåya\'-ña</string>
+    <string name="trash_clear_confirm_title">Basula tåya\'?</string>
+    <string name="trash_clear_confirm_text">Todu i ma na\'suha na chat siha para u ma na\'suha para todu i tiempo. Ti siña ma na\'lå\'la\' ta\'lo.</string>
+    <string name="trash_clear_confirm">Tai sinaguan</string>
+    <string name="trash_cleared">Ma na\'suha i basula</string>
+    <string name="media_save_selected">Na\'setbe gi i ga\'låri</string>
+    <string name="media_saved_count">Ma na\'setbe na litråtu siha: %1$d</string>
+    <string name="media_save_failed">Ti siña hu na\'setbe i litråtu siha</string>
+    <string name="notification_channel_backup">Manma\'å\'ñao para i backup</string>
+    <string name="notification_backup_title">Ti ma\'usa i backup</string>
+    <string name="notification_backup_overdue_text">Taya\' nuebu na backup para %1$d dihas. Chek i folder yan i setbisio para i backup.</string>
+    <string name="notification_backup_failed_text">Ti siña i uttimo na intension para u ma\'ayuda. Chek i folder yan i libre na lugåt.</string>
+    <string name="repeat_weekdays">Ha\'åni siha gi i Simana</string>
 </resources>

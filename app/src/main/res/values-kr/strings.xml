@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Farak</string>
     <string name="search_save_filter">Sasərtəram gənanəmin</string>
     <string name="search_remove_filter">Sasərtəram gənatənadə tuluwuye</string>
-    <string name="search_operators_hint">Cidawu: suro:, mbeji: kəllata, shima: kəratənyi, ngawo:YYYY-MM-DD, kawu:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Cidawu: suro:, folda:, mbeji:nzəkko, mbeji:foto, kəratənyi, shillewuwa, ngawo:YYYY-MM-DD, kawu:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Kaida gargamye</string>
     <string name="settings_archive_rules_summary">Kawuliwa isayinma lamba mask au kalma muhimlan gənanəmin</string>
     <string name="archive_rules_title">Kaida gargamye</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Fotowa MMSbe kureyedə kamne</string>
     <string name="settings_auto_compress_summary">Watə fal lan, fotowa MMS lan kawu 30 kozəna dəga waltəm encode diwo JPEGs sənanaro</string>
     <string name="storage_chat_photos">Fotowa: %1$d · %2$s (raktǝ gǝnatǝyin)</string>
+    <string name="archive_search_hint">Gargam kulasne</string>
+    <string name="archive_search_empty">Affima suro gargamdǝben tǝbandǝnyi</string>
+    <string name="trash_clear_all">Kaduwu de</string>
+    <string name="trash_clear_confirm_title">Kaduwu de?</string>
+    <string name="trash_clear_confirm_text">Chats do delete təna samma abadanro tutuluyin. Sandiga walta kalaktəyin ba.</string>
+    <string name="trash_clear_confirm">De</string>
+    <string name="trash_cleared">Kaduwu tǝragǝna</string>
+    <string name="media_save_selected">Galeriro gənanəmin</string>
+    <string name="media_saved_count">Fotowa gənatəna: %1$d</string>
+    <string name="media_save_failed">Fotowa gənatinba</string>
+    <string name="notification_channel_backup">Ngawo taktəwa</string>
+    <string name="notification_backup_title">Backup də zamanzə kozəna</string>
+    <string name="notification_backup_overdue_text">Kawu %1$d ro gənatə bəlin ba. Folder-a kuru futu backupbe-a kulashin.</string>
+    <string name="notification_backup_failed_text">Backup dareyedə teyero. Folder dəga kuru na free dəga kulasne.</string>
+    <string name="repeat_weekdays">Kawu mawube</string>
 </resources>

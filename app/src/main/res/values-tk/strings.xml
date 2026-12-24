@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Arassala</string>
     <string name="search_save_filter">Süzgüçi ýazdyryň</string>
     <string name="search_remove_filter">Saklanan süzgüçi aýyryň</string>
-    <string name="search_operators_hint">Operatorlar: -dan :, bar: goşundy,: okalmadyk, soň: YYYY-MM-DD, öň: YYYY-MM-DD</string>
+    <string name="search_operators_hint">Operatorlar: -dan :, bukjadan :, bar: goşundy, bar: surat, okalmadyk, is: ýyldyzly, soň: YYYY-MM-DD, öň: YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Arhiw düzgünleri</string>
     <string name="settings_archive_rules_summary">Gelýän habarlary san maskasy ýa-da açar söz bilen arhiwläň</string>
     <string name="archive_rules_title">Arhiw düzgünleri</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Köne MMS suratlaryny gysyň</string>
     <string name="settings_auto_compress_summary">Günde bir gezek, kiçijik JPEG-ler ýaly 30 günden uly MMS-de suratlary gaýtadan kodlaň</string>
     <string name="storage_chat_photos">Suratlar:%1$d ·%2$s (gysyp bolýar)</string>
+    <string name="archive_search_hint">Arhiw gözläň</string>
+    <string name="archive_search_empty">Arhiwde hiç zat tapylmady</string>
+    <string name="trash_clear_all">Boş hapa</string>
+    <string name="trash_clear_confirm_title">Boş hapa?</string>
+    <string name="trash_clear_confirm_text">Öçürilen söhbetleriň hemmesi hemişelik aýrylar. Olary dikeldip bolmaz.</string>
+    <string name="trash_clear_confirm">Boş</string>
+    <string name="trash_cleared">Zibil arassalandy</string>
+    <string name="media_save_selected">Galereýa ýazdyryň</string>
+    <string name="media_saved_count">Saklanan suratlar:%1$d</string>
+    <string name="media_save_failed">Suratlary ýatda saklap bolmady</string>
+    <string name="notification_channel_backup">Uptiýaçlyk ýatlatmalar</string>
+    <string name="notification_backup_title">Uptiýaçlyk nusgasy köne</string>
+    <string name="notification_backup_overdue_text">%1$d gün üçin täze ätiýaçlyk ýok. Papkany we ätiýaçlyk sazlamalaryny barlaň.</string>
+    <string name="notification_backup_failed_text">Soňky ätiýaçlyk synanyşygy şowsuz boldy. Papkany we boş ýeri barlaň.</string>
+    <string name="repeat_weekdays">Dynç günleri</string>
 </resources>

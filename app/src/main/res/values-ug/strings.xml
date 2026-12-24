@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Clear</string>
     <string name="search_save_filter">سۈزگۈچنى ساقلاڭ</string>
     <string name="search_remove_filter">ساقلانغان سۈزگۈچنى ئۆچۈرۈڭ</string>
-    <string name="search_operators_hint">تىجارەتچىلەر: دىن: ، بار: قوشۇمچە ، بولسا: ئوقۇلمىغان ، كېيىن: YYYY-MM-DD ، ئىلگىرى: YYYY-MM-DD</string>
+    <string name="search_operators_hint">تىجارەتچىلەر: دىن: ، ھۆججەت قىسقۇچ:</string>
     <string name="settings_archive_rules_title">ئارخىپ قائىدىلىرى</string>
     <string name="settings_archive_rules_summary">كەلگەن ئۇچۇرلارنى سان ماسكىسى ياكى ئاچقۇچلۇق سۆز بىلەن ئارخىپلاشتۇرۇڭ</string>
     <string name="archive_rules_title">ئارخىپ قائىدىلىرى</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">كونا MMS رەسىملىرىنى پىرىسلاڭ</string>
     <string name="settings_auto_compress_summary">كۈندە بىر قېتىم ، 30 كۈندىن ئاشقان MMS دىكى رەسىملەرنى كىچىكرەك JPEGs غا قايتا كودلاڭ</string>
     <string name="storage_chat_photos">سۈرەتلەر:%1$d ·%2$s (پىرىسلاشقا بولىدۇ)</string>
+    <string name="archive_search_hint">ئىزدەش ئارخىپى</string>
+    <string name="archive_search_empty">ئارخىپتا ھېچقانداق نەرسە تېپىلمىدى</string>
+    <string name="trash_clear_all">ئەخلەت ساندۇقى</string>
+    <string name="trash_clear_confirm_title">ئەخلەت ساندۇقى؟</string>
+    <string name="trash_clear_confirm_text">ئۆچۈرۈلگەن بارلىق پاراڭلار مەڭگۈلۈك ئۆچۈرۈلىدۇ. ئۇلارنى ئەسلىگە كەلتۈرگىلى بولمايدۇ.</string>
+    <string name="trash_clear_confirm">قۇرۇق</string>
+    <string name="trash_cleared">ئەخلەت تازىلاندى</string>
+    <string name="media_save_selected">رەسىم ئامبىرىغا ساقلاڭ</string>
+    <string name="media_saved_count">ساقلانغان سۈرەتلەر:%1$d</string>
+    <string name="media_save_failed">رەسىملەرنى ساقلىيالمىدى</string>
+    <string name="notification_channel_backup">زاپاس ئەسكەرتىش</string>
+    <string name="notification_backup_title">زاپاسلاش ۋاقتى ئۆتتى</string>
+    <string name="notification_backup_overdue_text">%1$d كۈن ئىچىدە يېڭى زاپاسلاش يوق. ھۆججەت قىسقۇچ ۋە زاپاسلاش تەڭشەكلىرىنى تەكشۈرۈڭ.</string>
+    <string name="notification_backup_failed_text">ئاخىرقى زاپاسلاش مەغلۇب بولدى. ھۆججەت قىسقۇچ ۋە بوش ئورۇننى تەكشۈرۈڭ.</string>
+    <string name="repeat_weekdays">ھەپتە كۈنلىرى</string>
 </resources>

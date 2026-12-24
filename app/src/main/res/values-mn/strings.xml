@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Тодорхой</string>
     <string name="search_save_filter">Шүүлтүүрийг хадгалах</string>
     <string name="search_remove_filter">Хадгалсан шүүлтүүрийг устгана уу</string>
-    <string name="search_operators_hint">Операторууд:-аас:, байна:хавсралт, байна:уншаагүй, дараа:ЖЭЭЖ-АА-ӨГ, өмнө:ЖЭЭЖ-АА-ӨГ</string>
+    <string name="search_operators_hint">Операторууд: -аас:, хавтас:, байна: хавсралт, байна: зураг, байна: уншаагүй, байна: одтой, дараа: ЖЭЭЖ-АА-ӨГ, өмнө: ЖЭЭЖ-АА-ӨГ</string>
     <string name="settings_archive_rules_title">Архивын дүрэм</string>
     <string name="settings_archive_rules_summary">Ирж буй мессежийг дугаарын маск эсвэл түлхүүр үгээр архивлах</string>
     <string name="archive_rules_title">Архивын дүрэм</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Хуучин MMS зургийг шахах</string>
     <string name="settings_auto_compress_summary">Өдөрт нэг удаа MMS-д 30 хоногоос дээш настай зургуудыг жижиг JPEG форматаар дахин кодчил</string>
     <string name="storage_chat_photos">Зураг: %1$d · %2$s (шахаж болно)</string>
+    <string name="archive_search_hint">Архив хайх</string>
+    <string name="archive_search_empty">Архиваас юу ч олдсонгүй</string>
+    <string name="trash_clear_all">Хогийн савыг хоослох</string>
+    <string name="trash_clear_confirm_title">Хогийн савыг хоослох уу?</string>
+    <string name="trash_clear_confirm_text">Бүх устгасан чатуудыг бүрмөсөн устгах болно. Тэднийг сэргээх боломжгүй.</string>
+    <string name="trash_clear_confirm">Хоосон</string>
+    <string name="trash_cleared">Хогийн савыг цэвэрлэв</string>
+    <string name="media_save_selected">Галерейд хадгалах</string>
+    <string name="media_saved_count">Хадгалсан зураг: %1$d</string>
+    <string name="media_save_failed">Зургуудыг хадгалж чадсангүй</string>
+    <string name="notification_channel_backup">Нөөц сануулагч</string>
+    <string name="notification_backup_title">Нөөцлөлт хуучирсан</string>
+    <string name="notification_backup_overdue_text">%1$d өдрийн турш шинэ нөөцлөлт байхгүй. Фолдер болон нөөцлөлтийн тохиргоог шалгана уу.</string>
+    <string name="notification_backup_failed_text">Сүүлчийн нөөцлөх оролдлого амжилтгүй боллоо. Хавтас болон хоосон зайг шалгана уу.</string>
+    <string name="repeat_weekdays">Ажлын өдрүүд</string>
 </resources>

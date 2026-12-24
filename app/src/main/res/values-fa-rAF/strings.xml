@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">شفاف</string>
     <string name="search_save_filter">فیلتر را ذخیره کنید</string>
     <string name="search_remove_filter">فیلتر ذخیره شده را حذف کنید</string>
-    <string name="search_operators_hint">اپراتورها: از:، دارد:ضمیمه، است:ناخوانده، بعد از:YYYY-MM-DD، قبل از:YYYY-MM-DD</string>
+    <string name="search_operators_hint">اپراتورها: از:، پوشه:، دارد:ضمیمه، دارد:عکس، خوانده نشده است، ستاره شده است، بعد از:YYYY-MM-DD، قبل از:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">قوانین آرشیف</string>
     <string name="settings_archive_rules_summary">آرشیف پیام های ورودی توسط ماسک شماره یا کلمه کلیدی</string>
     <string name="archive_rules_title">قوانین آرشیف</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">عکس های MMS قدیمی را فشرده کنید</string>
     <string name="settings_auto_compress_summary">یک بار در روز، عکس ها را در MMS کهنه تر از 30 روز به عنوان JPEG های کوچکتر دوباره رمزگذاری کنید</string>
     <string name="storage_chat_photos">عکس ها: %1$d · %2$s (میتواند فشرده شود)</string>
+    <string name="archive_search_hint">جستجوی آرشیف</string>
+    <string name="archive_search_empty">در آرشیف چیزی پیدا نشد</string>
+    <string name="trash_clear_all">زباله دانی خالی</string>
+    <string name="trash_clear_confirm_title">زباله خالی؟</string>
+    <string name="trash_clear_confirm_text">تمام چت های حذف شده برای همیشه حذف خواهند شد. آنها قابل بازسازی نیستند.</string>
+    <string name="trash_clear_confirm">خالی</string>
+    <string name="trash_cleared">زباله ها پاکسازی شد</string>
+    <string name="media_save_selected">در گالری ذخیره کنید</string>
+    <string name="media_saved_count">عکس های ذخیره شده: %1$d</string>
+    <string name="media_save_failed">عکس ها را ذخیره کرده نتوانست</string>
+    <string name="notification_channel_backup">یادآوری های پشتیبان گیری</string>
+    <string name="notification_backup_title">پشتیبان گیری تاریخ گذشته است</string>
+    <string name="notification_backup_overdue_text">هیچ پشتیبان گیری جدید برای %1$d روز وجود ندارد. پوشه و تنظیمات نسخه پشتیبان را چک کنید.</string>
+    <string name="notification_backup_failed_text">آخرین تلاش پشتیبان گیری ناکام شد. پوشه و فضای خالی را چک کنید.</string>
+    <string name="repeat_weekdays">روزهای هفته</string>
 </resources>

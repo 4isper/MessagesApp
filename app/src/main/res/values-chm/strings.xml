@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Эрыкташ</string>
     <string name="search_save_filter">Фильтрым аралаш</string>
     <string name="search_remove_filter">Арален кодымо фильтрым кораҥдаш</string>
-    <string name="search_operators_hint">Оператор-влак: гыч:, уло:приложений, уло:лудмо, вара:ГГГГ-ММ-ДД, деч ончыч:ГГГГ-ММ-ДД</string>
+    <string name="search_operators_hint">Оператор-влак: гыч:, папке:, уло:приложений, уло:фото, уло:лудмо, уло:шӱдыр, почеш:ГГГГ-ММ-ДД, деч ончыч:ГГГГ-ММ-ДД</string>
     <string name="settings_archive_rules_title">Архив правил-влак</string>
     <string name="settings_archive_rules_summary">Пурышо серыш-влакым номер маска але ключевые слова дене архивироватлаш</string>
     <string name="archive_rules_title">Архив правил-влак</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Тошто MMS фото-влакым тыгыдемдаш</string>
     <string name="settings_auto_compress_summary">Кече еда 30 кече деч кугурак ММС-ыште фото-влакым изирак JPEG семын угыч кодыза</string>
     <string name="storage_chat_photos">Фото-влак: %1$d · %2$s (тыгыдемдаш лиеш)</string>
+    <string name="archive_search_hint">Архивыште кычалмаш</string>
+    <string name="archive_search_empty">Архивыште нимомат муын огытыл</string>
+    <string name="trash_clear_all">Яра шӱкшак</string>
+    <string name="trash_clear_confirm_title">Яра шӱкшакым?</string>
+    <string name="trash_clear_confirm_text">Чыла кораҥдыме тототлымвер-влак мӧҥгешла кораҥдалтыт. Нуным пӧртылташ ок лий.</string>
+    <string name="trash_clear_confirm">Пуста</string>
+    <string name="trash_cleared">Шӱкшакым эрыктеныт</string>
+    <string name="media_save_selected">Галерейыш аралаш</string>
+    <string name="media_saved_count">Аралыме фото-влак: %1$d</string>
+    <string name="media_save_failed">Фото-влакым арален коден кертын огыл</string>
+    <string name="notification_channel_backup">Резервный копийлан ушештарыме</string>
+    <string name="notification_backup_title">Резерв копий тошто</string>
+    <string name="notification_backup_overdue_text">%1$d кече жапыште у резерв копий уке. Папкым да резервный копийлан параметр-влакым тергымаш.</string>
+    <string name="notification_backup_failed_text">Пытартыш резерв копийым ышташ тӧчымӧ лектын огыл. Папкым да яра верым тергымаш.</string>
+    <string name="repeat_weekdays">Паша кечылаште</string>
 </resources>

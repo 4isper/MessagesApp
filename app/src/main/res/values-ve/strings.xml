@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Vhonadzaho</string>
     <string name="search_save_filter">Vhulunga tshiṱuḓi</string>
     <string name="search_remove_filter">Bvisani tshiṱuḓi tsho vhulungwaho</string>
-    <string name="search_operators_hint">Vhashumisi: u bva kha:, vha na:nambatedzwa, ndi:a vho ngo vhaliwa, nga murahu ha:YYYY-MM-DD, phanḓa ha:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Vhashumisi: u bva kha:, foldara:, i na:nambatedzo, i na:tshifanyiso, a i athu vhaliwa, i:na ṋaledzi, nga murahu ha:YYYY-MM-DD, phanḓa ha:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Milayo ya u vhulunga</string>
     <string name="settings_archive_rules_summary">Kha vha vhulunge milaedza i dzhenaho nga nomboro kana ipfi ḽa ndeme</string>
     <string name="archive_rules_title">Milayo ya u vhulunga</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Kombetshedzani zwinepe zwa kale zwa MMS</string>
     <string name="settings_auto_compress_summary">Luthihi nga ḓuvha, ṅwalani hafhu zwinepe kha MMS zwa kale zwi fhiraho maḓuvha a 30 sa JPEG ṱhukhu .</string>
     <string name="storage_chat_photos">Zwinepe: %1$d · %2$s (zwi nga kombetshedzwa)</string>
+    <string name="archive_search_hint">Setsha akhaivi</string>
+    <string name="archive_search_empty">A hu na tsho wanalaho kha mbulungelo ya zwithu</string>
+    <string name="trash_clear_all">Tshithu tshi si na tshithu</string>
+    <string name="trash_clear_confirm_title">Tshithu tshi si na tshithu?</string>
+    <string name="trash_clear_confirm_text">Chat dzothe dzo phumulwaho dzi do bviswa lwa tshothe. Vha nga si kone u vhuyedzedzwa.</string>
+    <string name="trash_clear_confirm">A hu na tshithu</string>
+    <string name="trash_cleared">Thukhwi yo phumulwa</string>
+    <string name="media_save_selected">Vhulungani kha gaḽeri</string>
+    <string name="media_saved_count">Zwinepe zwo vhulungwaho: %1$d</string>
+    <string name="media_save_failed">A thi koni u vhulunga zwinepe</string>
+    <string name="notification_channel_backup">Khumbudzo dza bekhaphu</string>
+    <string name="notification_backup_title">Backup yo fhelelwa nga tshifhinga</string>
+    <string name="notification_backup_overdue_text">Ahuna backup ntswa ya maduvha a %1$d. Sedzani zwishumiswa zwa foldara na zwa u vhulunga.</string>
+    <string name="notification_backup_failed_text">U lingedza ha u fhedzisela ha u vhulunga zwo kundelwa. Sedzani foldara na tshikhala tsho vhofholowaho.</string>
+    <string name="repeat_weekdays">Maduvha a vhege</string>
 </resources>

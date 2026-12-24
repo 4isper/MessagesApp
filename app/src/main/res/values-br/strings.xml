@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Sklaer</string>
     <string name="search_save_filter">Enrollañ ar sil</string>
     <string name="search_remove_filter">Dilemel ar sil enrollet</string>
-    <string name="search_operators_hint">Obererion : adalek:, en deus:stagadenn, n\'eo ket lennet, goude:AAAA-MM-DD, a-raok:AAAA-MM-DD</string>
+    <string name="search_operators_hint">Obererion : adalek:, teuliad:, en deus:stagadenn, en deus:luc\'hskeudenn, n\'eo ket lennet, zo:steredennet, goude:AAAA-MM-DD, a-raok:AAAA-MM-DD</string>
     <string name="settings_archive_rules_title">Reolennoù an dielloù</string>
     <string name="settings_archive_rules_summary">Diellaouiñ ar c\'hemennadennoù deuet dre maskl niverel pe dre ger-alc\'hwez</string>
     <string name="archive_rules_title">Reolennoù an dielloù</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Gwaskañ luc\'hskeudennoù MMS kozh</string>
     <string name="settings_auto_compress_summary">Ur wech bemdez, adkodañ luc\'hskeudennoù MMS koshoc\'h eget 30 devezh evel JPEGoù bihanoc\'h</string>
     <string name="storage_chat_photos">Luc\'hskeudennoù : %1$d · %2$s (gallout a ra bezañ gwasket)</string>
+    <string name="archive_search_hint">Klask dielloù</string>
+    <string name="archive_search_empty">Netra bet kavet en dielloù</string>
+    <string name="trash_clear_all">Lastez goullo</string>
+    <string name="trash_clear_confirm_title">Lastez goullo ?</string>
+    <string name="trash_clear_confirm_text">Dilamet e vo an holl flapoù diverket da viken. Ne c\'hellont ket bezañ adsavet.</string>
+    <string name="trash_clear_confirm">Goullo</string>
+    <string name="trash_cleared">Naetaet al lastez</string>
+    <string name="media_save_selected">Enrollañ er palier</string>
+    <string name="media_saved_count">Luc\'hskeudennoù enrollet : %1$d</string>
+    <string name="media_save_failed">N\'eus ket bet gallet enrollañ al luc\'hskeudennoù</string>
+    <string name="notification_channel_backup">Soñjoù gwareziñ</string>
+    <string name="notification_backup_title">Diamzeret eo ar gwareziñ</string>
+    <string name="notification_backup_overdue_text">Enrolladenn nevez ebet e-pad %1$d devezh. Gwiriit ar renkell hag arventennoù an enrollañ.</string>
+    <string name="notification_backup_failed_text">C\'hwitet en deus ar c\'hlask gwareziñ diwezhañ. Gwiriit an teuliad hag an egor vak.</string>
+    <string name="repeat_weekdays">Devezhioù ar sizhun</string>
 </resources>

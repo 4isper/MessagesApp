@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">క్లియర్</string>
     <string name="search_save_filter">ఫిల్టర్‌ను సేవ్ చేయండి</string>
     <string name="search_remove_filter">సేవ్ చేసిన ఫిల్టర్‌ని తీసివేయండి</string>
-    <string name="search_operators_hint">ఆపరేటర్లు: నుండి:, కలిగి: జోడింపు, ఉంది: చదవనిది, తర్వాత:YYYY-MM-DD, ముందు:YYYY-MM-DD</string>
+    <string name="search_operators_hint">ఆపరేటర్‌లు: నుండి:, ఫోల్డర్:, ఉంది:అటాచ్‌మెంట్, ఉంది:ఫోటో, ఇది:చదవలేదు, ఇది:నక్షత్రం ఉంది, తర్వాత:YYYY-MM-DD, ముందు:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">ఆర్కైవ్ నియమాలు</string>
     <string name="settings_archive_rules_summary">నంబర్ మాస్క్ లేదా కీవర్డ్ ద్వారా ఇన్‌కమింగ్ సందేశాలను ఆర్కైవ్ చేయండి</string>
     <string name="archive_rules_title">ఆర్కైవ్ నియమాలు</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">పాత MMS ఫోటోలను కుదించండి</string>
     <string name="settings_auto_compress_summary">రోజుకు ఒకసారి, 30 రోజుల కంటే పాత MMSలోని ఫోటోలను చిన్న JPEGలుగా రీ-ఎన్‌కోడ్ చేయండి</string>
     <string name="storage_chat_photos">ఫోటోలు: %1$d · %2$s (కుదించవచ్చు)</string>
+    <string name="archive_search_hint">ఆర్కైవ్‌ను శోధించండి</string>
+    <string name="archive_search_empty">ఆర్కైవ్‌లో ఏదీ కనుగొనబడలేదు</string>
+    <string name="trash_clear_all">చెత్తను ఖాళీ చేయండి</string>
+    <string name="trash_clear_confirm_title">చెత్తను ఖాళీ చేయాలా?</string>
+    <string name="trash_clear_confirm_text">తొలగించబడిన అన్ని చాట్‌లు శాశ్వతంగా తీసివేయబడతాయి. వాటిని పునరుద్ధరించడం సాధ్యం కాదు.</string>
+    <string name="trash_clear_confirm">ఖాళీ</string>
+    <string name="trash_cleared">ట్రాష్ క్లియర్ చేయబడింది</string>
+    <string name="media_save_selected">గ్యాలరీకి సేవ్ చేయండి</string>
+    <string name="media_saved_count">సేవ్ చేసిన ఫోటోలు: %1$d</string>
+    <string name="media_save_failed">ఫోటోలను సేవ్ చేయడం సాధ్యపడలేదు</string>
+    <string name="notification_channel_backup">బ్యాకప్ రిమైండర్‌లు</string>
+    <string name="notification_backup_title">బ్యాకప్ గడువు ముగిసింది</string>
+    <string name="notification_backup_overdue_text">%1$d రోజుల పాటు కొత్త బ్యాకప్ లేదు. ఫోల్డర్ మరియు బ్యాకప్ సెట్టింగ్‌లను తనిఖీ చేయండి.</string>
+    <string name="notification_backup_failed_text">చివరి బ్యాకప్ ప్రయత్నం విఫలమైంది. ఫోల్డర్ మరియు ఖాళీ స్థలాన్ని తనిఖీ చేయండి.</string>
+    <string name="repeat_weekdays">వారం రోజులు</string>
 </resources>

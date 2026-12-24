@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Kwalibonia</string>
     <string name="search_save_filter">Bamba chisefa</string>
     <string name="search_remove_filter">Gwisya nsefa yakabamba</string>
-    <string name="search_operators_hint">Babelesyi: kuzwa:, kuli:chijatikizyidwe, nku:kutabala, musule:YYYY-MM-DD, kakutanaba:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Basikubelesya: kuzwa:, fooloda:, kuli:chijatikizyidwe, kuli:chifanikisyo, tiibakabalilwa, kuli:nyenyeezi, musule:YYYY-MM-DD, kakutanaba:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Milawu yakuyobola</string>
     <string name="settings_archive_rules_summary">Bbola milumbe iiboola kwiinda mukubelesya namba naa bbala lyakusaanguna</string>
     <string name="archive_rules_title">Milawu yakuyobola</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Kofwiinsya zifwoto zyakale zya MMS</string>
     <string name="settings_auto_compress_summary">Chiindi chomwe abuzuba, bikka zifwoto mu MMS zyainda mazuba aali 30 kuti zibe ma JPEG masyoonto</string>
     <string name="storage_chat_photos">Zifwanikiso: %1$d · %2$s (zilakonzya kufwinsigwa)</string>
+    <string name="archive_search_hint">Yanduula zintu zyakale</string>
+    <string name="archive_search_empty">Taakwe chakajanwa mubbuku lyamakani</string>
+    <string name="trash_clear_all">tombe litakwe chintu</string>
+    <string name="trash_clear_confirm_title">tombe litakwe chintu?</string>
+    <string name="trash_clear_confirm_text">Mibandi yoonse yakagwisigwa iyoogwisigwa kukabe kutamani. Tazikonzyi kujokolosyegwa pe.</string>
+    <string name="trash_clear_confirm">Tamukwe chintu</string>
+    <string name="trash_cleared">Tombe lyakagwisigwa</string>
+    <string name="media_save_selected">Bika muchibaka chazifwanikiso</string>
+    <string name="media_saved_count">Zifwoto zyakabambwa: %1$d</string>
+    <string name="media_save_failed">Teewakakonzya kubamba zifwoto</string>
+    <string name="notification_channel_backup">Ziyeekezyo zyakuyobola</string>
+    <string name="notification_backup_title">Kubamba kwakaindide</string>
+    <string name="notification_backup_overdue_text">Kunyina kubamba kupya kwa %1$d mazuba. Langa fooloda anzila zyakuyobola.</string>
+    <string name="notification_backup_failed_text">Kusoleka kwamamanino kwakukwabilila kwakaalilwa. Langa fooloda abusena butakwe chintu.</string>
+    <string name="repeat_weekdays">Mazuba aamvwiki</string>
 </resources>

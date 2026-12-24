@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Cleeir</string>
     <string name="search_save_filter">Screeuyn</string>
     <string name="search_remove_filter">Cur stiagh y filter s\'sauail</string>
-    <string name="search_operators_hint">Operatoryn: veih:, ta:co-cheangailt, ta:nagh vel er ny leah, erreish:BEE-MM-DD, roish:BEE-MM-DD</string>
+    <string name="search_operators_hint">Operatoryn: veih:, coadan:, ta:tastey, ta:photo, cha:leigh, ta:stayrt, erreish:YYYY-MM-DD, roish:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Reiltyssyn archive</string>
     <string name="settings_archive_rules_summary">Archive teachtyn ta cheet stiagh liorish mask uimhir ny fockle-key</string>
     <string name="archive_rules_title">Reiltyssyn archive</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Cur stiagh sean pictuyryn MMS</string>
     <string name="settings_auto_compress_summary">Un uair \'sy laa, ath-encode pictuyryn ayns MMS s\'seose na 30 laa myr JPEGyn ny s\'beggey</string>
     <string name="storage_chat_photos">Tallooyn: %1$d · %2$s (faggys da\'n ghrian)</string>
+    <string name="archive_search_hint">Clasht archive</string>
+    <string name="archive_search_empty">Cha nel nhee erbee er ny gheddyn ayns y thie-archive</string>
+    <string name="trash_clear_all">Trash follym</string>
+    <string name="trash_clear_confirm_title">Trash foshlit?</string>
+    <string name="trash_clear_confirm_text">Ta ooilley ny chats ta er nyn stroie er nyn goyrt magh dy bragh. Cha nel ad ry-gheddyn reesht.</string>
+    <string name="trash_clear_confirm">Endearment</string>
+    <string name="trash_cleared">Trash er ny ghlenney</string>
+    <string name="media_save_selected">Saghey gys gallery</string>
+    <string name="media_saved_count">Tammyltaghyn er nyn goyrt: %1$d</string>
+    <string name="media_save_failed">Cha b\'aashagh pictuyryn</string>
+    <string name="notification_channel_backup">Cur-my-ner</string>
+    <string name="notification_backup_title">Ta\'n backup er-dy-henney</string>
+    <string name="notification_backup_overdue_text">Cha nel cowraghyn noa son %1$d laa. Check y folder as ny s\'cosoylagh.</string>
+    <string name="notification_backup_failed_text">Cha dod y tryst backup s\'jerree. Check y folder as y spayrt.</string>
+    <string name="repeat_weekdays">Laaghyn y chiaghtin;</string>
 </resources>

@@ -28,14 +28,12 @@ class AutoBackupReceiver : BroadcastReceiver() {
                 Log.e(TAG, "Auto backup failed", e)
             } finally {
                 // Следующий запуск — через текущий интервал; выключили — будильник снимается.
-                val interval =
-                    runCatching {
-                        application.appGraph
-                            .observeSettings()
-                            .first()
-                            .autoBackupIntervalDays
-                    }.getOrNull()
-                if (interval != null) AutoBackupAlarmScheduler.schedule(application, interval)
+                val settings =
+                    runCatching { application.appGraph.observeSettings().first() }.getOrNull()
+                if (settings != null) {
+                    AutoBackupAlarmScheduler.schedule(application, settings.autoBackupIntervalDays)
+                    AutoBackupNotifier.sync(application, settings)
+                }
                 pendingResult.finish()
             }
         }

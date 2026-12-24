@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Wazi</string>
     <string name="search_save_filter">Hifadhi kichujio</string>
     <string name="search_remove_filter">Ondoa kichujio kilichohifadhiwa</string>
-    <string name="search_operators_hint">Waendeshaji: kutoka:, ina:kiambatisho, ni:haijasomwa, baada ya:YYYY-MM-DD, kabla ya:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Viendeshaji: kutoka:, folda:, ina:kiambatisho, kina:picha, haijasomwa, ni:yenye nyota, baada ya:YYYY-MM-DD, kabla ya:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Sheria za kuhifadhi kumbukumbu</string>
     <string name="settings_archive_rules_summary">Hifadhi barua pepe zinazoingia kwa kutumia kinyago cha nambari au nenomsingi</string>
     <string name="archive_rules_title">Sheria za kuhifadhi kumbukumbu</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Finya picha za zamani za MMS</string>
     <string name="settings_auto_compress_summary">Mara moja kwa siku, simba upya picha katika MMS za zaidi ya siku 30 kama JPEG ndogo</string>
     <string name="storage_chat_photos">Picha: %1$d · %2$s (zinaweza kubanwa)</string>
+    <string name="archive_search_hint">Tafuta kwenye kumbukumbu</string>
+    <string name="archive_search_empty">Hakuna kilichopatikana kwenye kumbukumbu</string>
+    <string name="trash_clear_all">Safisha tupio</string>
+    <string name="trash_clear_confirm_title">Safisha tupio?</string>
+    <string name="trash_clear_confirm_text">Soga zote zilizofutwa zitaondolewa kabisa. Haziwezi kurejeshwa.</string>
+    <string name="trash_clear_confirm">Tupu</string>
+    <string name="trash_cleared">Tupio limefutwa</string>
+    <string name="media_save_selected">Hifadhi kwenye ghala</string>
+    <string name="media_saved_count">Picha zilizohifadhiwa: %1$d</string>
+    <string name="media_save_failed">Haikuweza kuhifadhi picha</string>
+    <string name="notification_channel_backup">Vikumbusho vya chelezo</string>
+    <string name="notification_backup_title">Muda wa kuhifadhi nakala umepitwa na wakati</string>
+    <string name="notification_backup_overdue_text">Hakuna nakala mpya kwa siku %1$d. Angalia folda na mipangilio ya chelezo.</string>
+    <string name="notification_backup_failed_text">Jaribio la mwisho la kuhifadhi nakala halikufaulu. Angalia folda na nafasi ya bure.</string>
+    <string name="repeat_weekdays">Siku za wiki</string>
 </resources>

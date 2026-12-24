@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">صاف</string>
     <string name="search_save_filter">فلٹر محفوظ کرو</string>
     <string name="search_remove_filter">محفوظ کیتا گیا فلٹر ہٹا دیو</string>
-    <string name="search_operators_hint">آپریٹرز: توں:، ہے: منسلکہ، اے: ان ریڈ، بعد: YYYY-MM-DD، پہلے:YYYY-MM-DD</string>
+    <string name="search_operators_hint">آپریٹرز: توں:، فولڈر:، ہے:منسلکہ، ہے:فوٹو، اے:ان ریڈ، اے:سٹارڈ، بعد:YYYY-MM-DD، پہلے:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">آرکائیو دے اصول</string>
     <string name="settings_archive_rules_summary">نمبر ماسک یا کلیدی لفظ دے ذریعے آن آلے پیغامات نو آرکائیو کرو</string>
     <string name="archive_rules_title">آرکائیو دے اصول</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">پرانے ایم ایم ایس فوٹو کمپریس کرو</string>
     <string name="settings_auto_compress_summary">دن چ اک واری، 30 دن توں پرانے ایم ایم ایس چ تصویراں نو نکے جے پی ای جی دے طور تے دوبارہ انکوڈ کرو</string>
     <string name="storage_chat_photos">فوٹو: %1$d · %2$s (کمپریس کیتا جا سکدا اے)</string>
+    <string name="archive_search_hint">آرکائیو دی تلاش کرو</string>
+    <string name="archive_search_empty">آرکائیو وچ کجھ وی نئیں لبیا</string>
+    <string name="trash_clear_all">کوڑا خالی کرو</string>
+    <string name="trash_clear_confirm_title">خالی کوڑا؟</string>
+    <string name="trash_clear_confirm_text">ساریاں مٹائیاں گئیاں چیٹاں مستقل طور تے ہٹا دتیاں جان گیاں۔ اوہناں نوں بحال نئیں کیتا جا سکدا۔</string>
+    <string name="trash_clear_confirm">خالی</string>
+    <string name="trash_cleared">کوڑا کرکٹ صاف کر دتا گیا</string>
+    <string name="media_save_selected">گیلری وچ محفوظ کرو</string>
+    <string name="media_saved_count">محفوظ کیتیاں گئیاں تصویراں: %1$d</string>
+    <string name="media_save_failed">فوٹو محفوظ نئیں کر سکے</string>
+    <string name="notification_channel_backup">بیک اپ یاد دہانیاں</string>
+    <string name="notification_backup_title">بیک اپ پرانا ہو گیا اے</string>
+    <string name="notification_backup_overdue_text">%1$d دناں لئی کوئی نواں بیک اپ نئیں۔ فولڈر تے بیک اپ دی ترتیبات چیک کرو۔</string>
+    <string name="notification_backup_failed_text">آخری بیک اپ دی کوشش ناکام ہو گئی۔ فولڈر تے خالی تھاں چیک کرو۔</string>
+    <string name="repeat_weekdays">ہفتے دے دن</string>
 </resources>

@@ -22,6 +22,9 @@ interface TrashRepository {
     /** Удаляет запись из корзины навсегда. */
     suspend fun remove(id: String)
 
+    /** Удаляет все записи корзины навсегда. */
+    suspend fun removeAll()
+
     /** Удаляет записи старше 30 дней по времени [nowMillis]. */
     suspend fun prune(nowMillis: Long)
 }

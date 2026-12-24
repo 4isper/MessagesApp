@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Labde</string>
     <string name="search_save_filter">Hisnu filtirde</string>
     <string name="search_remove_filter">Ittu filtirde hisnaande</string>
-    <string name="search_operators_hint">Gollotooɓe: gila:, ina jogii:jokkondiral, ko:janngaaka, caggal:HAA-MM-DD, hade:HAA-MM-DD</string>
+    <string name="search_operators_hint">Gollotooɓe: gila:, foldere:, ina jogii:jokkondiral, ina jogii:foto, ina:janngaaka, ina:hoodere, caggal:YYYY-MM-DD, hade:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Kuule arsiif</string>
     <string name="settings_archive_rules_summary">Arsiif mesasuuji naatɗi e mask limoore walla kelme kuutorteeɗe</string>
     <string name="archive_rules_title">Kuule arsiif</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Koppir fotooje MMS ɓooyɗe</string>
     <string name="settings_auto_compress_summary">Ñalnde kala laawol gootol, rewtin fotooje e nder MMS ɓurɗe balɗe 30 ko JPEG tokoose</string>
     <string name="storage_chat_photos">Fotooje: %1$d · %2$s (ina waawi ɓuuɓde)</string>
+    <string name="archive_search_hint">Yiylo arsiif</string>
+    <string name="archive_search_empty">Alaa ko tawaa e defterdu nduu</string>
+    <string name="trash_clear_all">Kosam ɗam alaa ko woni</string>
+    <string name="trash_clear_confirm_title">Ko mbuuɗu meere?</string>
+    <string name="trash_clear_confirm_text">Jeewte mumtaaɗe ɗee kala maa ittu haa abada. Ɓe mbaawaa artirde.</string>
+    <string name="trash_clear_confirm">Wala kuje</string>
+    <string name="trash_cleared">Ko mbuuɗu laɓɓinaa</string>
+    <string name="media_save_selected">Hisnu e galle</string>
+    <string name="media_saved_count">Fotooje keɓtinaaɗe: %1$d</string>
+    <string name="media_save_failed">Waawaa hisnude fotooje</string>
+    <string name="notification_channel_backup">Siftordeeji baɗɗiiɗi</string>
+    <string name="notification_backup_title">Backup ina ɓooyi</string>
+    <string name="notification_backup_overdue_text">Alaa ko heddii e balɗe %1$d. Ƴeewto doggol ngol e dottaaɗe backup.</string>
+    <string name="notification_backup_failed_text">Enndugol cakkitiingol ngol ronkaama. Ƴeewto foldere ndee e nokku mo alaa ko woni.</string>
+    <string name="repeat_weekdays">Ñalɗi yontere</string>
 </resources>

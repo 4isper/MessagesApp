@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">ច្បាស់</string>
     <string name="search_save_filter">រក្សាទុកតម្រង</string>
     <string name="search_remove_filter">លុបតម្រងដែលបានរក្សាទុក</string>
-    <string name="search_operators_hint">ប្រតិបត្តិករ៖ ពី៖ មាន៖ ឯកសារភ្ជាប់ គឺ៖ មិនទាន់អាន ​​បន្ទាប់ពី៖ YYYY-MM-DD មុន៖ YYYY-MM-DD</string>
+    <string name="search_operators_hint">ប្រតិបត្តិករ៖ ពី៖ ថត៖ មាន៖ ឯកសារភ្ជាប់ មាន៖ រូបថត គឺ៖ មិនទាន់អាន ​​គឺ៖ ដាក់ផ្កាយ បន្ទាប់ពី៖ ព.ស.ស.</string>
     <string name="settings_archive_rules_title">ច្បាប់បណ្ណសារ</string>
     <string name="settings_archive_rules_summary">រក្សាទុកសារចូលដោយរបាំងលេខ ឬពាក្យគន្លឹះ</string>
     <string name="archive_rules_title">ច្បាប់បណ្ណសារ</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">បង្រួមរូបថត MMS ចាស់</string>
     <string name="settings_auto_compress_summary">មួយថ្ងៃម្តង អ៊ិនកូដរូបថតឡើងវិញក្នុង MMS ដែលចាស់ជាង 30 ថ្ងៃជា JPEG តូចជាង</string>
     <string name="storage_chat_photos">រូបថត៖ %1$d · %2$s (អាចបង្ហាប់បាន)</string>
+    <string name="archive_search_hint">ស្វែងរកបណ្ណសារ</string>
+    <string name="archive_search_empty">រកមិនឃើញអ្វីនៅក្នុងបណ្ណសារទេ។</string>
+    <string name="trash_clear_all">សំរាមទទេ</string>
+    <string name="trash_clear_confirm_title">ធុងសំរាមទទេ?</string>
+    <string name="trash_clear_confirm_text">ការជជែកដែលបានលុបទាំងអស់នឹងត្រូវបានយកចេញជាអចិន្ត្រៃយ៍។ ពួកគេមិនអាចស្តារឡើងវិញបានទេ។</string>
+    <string name="trash_clear_confirm">ទទេ</string>
+    <string name="trash_cleared">សំរាមត្រូវបានសម្អាត</string>
+    <string name="media_save_selected">រក្សាទុកទៅវិចិត្រសាល</string>
+    <string name="media_saved_count">រូបថតដែលបានរក្សាទុក៖ %1$d</string>
+    <string name="media_save_failed">មិនអាចរក្សាទុករូបថតបានទេ។</string>
+    <string name="notification_channel_backup">ការរំលឹកបម្រុងទុក</string>
+    <string name="notification_backup_title">ការបម្រុងទុកគឺហួសសម័យហើយ។</string>
+    <string name="notification_backup_overdue_text">មិនមានការបម្រុងទុកថ្មីសម្រាប់ %1$d ថ្ងៃទេ។ ពិនិត្យមើលការកំណត់ថតឯកសារ និងបម្រុងទុក។</string>
+    <string name="notification_backup_failed_text">ការប៉ុនប៉ងបម្រុងទុកចុងក្រោយបានបរាជ័យ។ ពិនិត្យថតឯកសារ និងទំហំទំនេរ។</string>
+    <string name="repeat_weekdays">ថ្ងៃធ្វើការ</string>
 </resources>

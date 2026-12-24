@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Maathag</string>
     <string name="search_save_filter">I-save ang filter</string>
     <string name="search_remove_filter">Kuhaa ang naluwas nga filter</string>
-    <string name="search_operators_hint">Operators: from:, may:attachment, is:unread, after:YYYY-MM-DD, before:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Operators: from:, folder:, may:attachment, may:photo, is:unread, is:starred, after:YYYY-MM-DD, before:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Mga pagsulundan sa archive</string>
     <string name="settings_archive_rules_summary">I-archive ang mga nagasulod nga mensahe paagi sa numero nga maskara ukon keyword</string>
     <string name="archive_rules_title">Mga pagsulundan sa archive</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">I-compress ang daan nga mga litrato sang MMS</string>
     <string name="settings_auto_compress_summary">Makaisa kada adlaw, i-encode liwat ang mga litrato sa MMS nga mas daan sangsa 30 ka adlaw bilang mas magagmay nga mga JPEG</string>
     <string name="storage_chat_photos">Mga litrato: %1$d · %2$s (mahimo ma-compress)</string>
+    <string name="archive_search_hint">Pangitaa ang archive</string>
+    <string name="archive_search_empty">Wala sing nakita sa archive</string>
+    <string name="trash_clear_all">Wala unod nga basura</string>
+    <string name="trash_clear_confirm_title">Wala sing unod nga basura?</string>
+    <string name="trash_clear_confirm_text">Ang tanan nga nadula nga mga chat pagakuhaon sing permanente. Indi na sila mabalik.</string>
+    <string name="trash_clear_confirm">Wala sulod</string>
+    <string name="trash_cleared">Gintinluan ang basura</string>
+    <string name="media_save_selected">I-save sa gallery</string>
+    <string name="media_saved_count">Na-save nga mga litrato: %1$d</string>
+    <string name="media_save_failed">Indi makatipig sang mga litrato</string>
+    <string name="notification_channel_backup">Mga pahanumdom sa pag-backup</string>
+    <string name="notification_backup_title">Ang backup wala na sa petsa</string>
+    <string name="notification_backup_overdue_text">Wala sing bag-o nga backup sa sulod sang %1$d nga mga adlaw. Tan-awa ang folder kag mga setting sang backup.</string>
+    <string name="notification_backup_failed_text">Ang katapusan nga pagtinguha sa pag-backup napakyas. Tan-awa ang folder kag libre nga espasyo.</string>
+    <string name="repeat_weekdays">Mga adlaw sang semana</string>
 </resources>

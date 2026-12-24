@@ -49,9 +49,26 @@ class ScheduledRepeatTest {
     }
 
     @Test
+    fun `weekdays skip weekends and start on the next weekday after the base`() {
+        val friday = millis(2026, 12, 25)
+        assertEquals(millis(2026, 12, 28), RepeatRule.WEEKDAYS.nextSendAt(friday, friday + 1_000L, zone))
+        val saturday = millis(2026, 12, 26, hour = 10)
+        assertEquals(millis(2026, 12, 28, hour = 10), RepeatRule.WEEKDAYS.nextSendAt(saturday, saturday + 1_000L, zone))
+        val mondayMorning = millis(2026, 12, 28, hour = 8)
+        assertEquals(millis(2026, 12, 28), RepeatRule.WEEKDAYS.nextSendAt(friday, mondayMorning, zone))
+        val tuesdayLater = millis(2027, 1, 5, hour = 10)
+        assertEquals(millis(2027, 1, 6), RepeatRule.WEEKDAYS.nextSendAt(friday, tuesdayLater, zone))
+        assertEquals(
+            millis(2026, 12, 28),
+            message(friday, RepeatRule.WEEKDAYS).nextOccurrence(friday + 1_000L, zone)?.sendAtMillis,
+        )
+    }
+
+    @Test
     fun `unknown stored rule falls back to none`() {
         assertEquals(RepeatRule.NONE, RepeatRule.fromName(null))
         assertEquals(RepeatRule.NONE, RepeatRule.fromName("HOURLY"))
         assertEquals(RepeatRule.YEARLY, RepeatRule.fromName("YEARLY"))
+        assertEquals(RepeatRule.WEEKDAYS, RepeatRule.fromName("WEEKDAYS"))
     }
 }

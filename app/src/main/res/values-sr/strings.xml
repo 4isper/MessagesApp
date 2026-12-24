@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Јасно</string>
     <string name="search_save_filter">Сачувај филтер</string>
     <string name="search_remove_filter">Уклоните сачувани филтер</string>
-    <string name="search_operators_hint">Оператори: фром:, има:прилог, је:непрочитано, после:ГГГГ-ММ-ДД, пре:ГГГГ-ММ-ДД</string>
+    <string name="search_operators_hint">Оператори: од:, фолдер:, има: прилог, има: фотографију, је: непрочитано, је: означено звездицом, после: ГГГГ-ММ-ДД, пре: ГГГГ-ММ-ДД</string>
     <string name="settings_archive_rules_title">Архивска правила</string>
     <string name="settings_archive_rules_summary">Архивирајте долазне поруке по маски броја или кључној речи</string>
     <string name="archive_rules_title">Архивска правила</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Компресујте старе ММС фотографије</string>
     <string name="settings_auto_compress_summary">Једном дневно поново кодирајте фотографије у ММС-у старије од 30 дана у мање ЈПЕГ датотеке</string>
     <string name="storage_chat_photos">Фотографије: %1$d · %2$s (могу да се компримују)</string>
+    <string name="archive_search_hint">Претражи архиву</string>
+    <string name="archive_search_empty">Ништа није пронађено у архиви</string>
+    <string name="trash_clear_all">Испразните смеће</string>
+    <string name="trash_clear_confirm_title">Испразните смеће?</string>
+    <string name="trash_clear_confirm_text">Сва избрисана ћаскања ће бити трајно уклоњена. Не могу се вратити.</string>
+    <string name="trash_clear_confirm">Празан</string>
+    <string name="trash_cleared">Отпад је очишћен</string>
+    <string name="media_save_selected">Сачувај у галерију</string>
+    <string name="media_saved_count">Сачуване фотографије: %1$d</string>
+    <string name="media_save_failed">Није могуће сачувати фотографије</string>
+    <string name="notification_channel_backup">Подсетници за резервне копије</string>
+    <string name="notification_backup_title">Резервна копија је застарела</string>
+    <string name="notification_backup_overdue_text">Нема нове резервне копије за %1$d дана. Проверите подешавања фасцикле и резервне копије.</string>
+    <string name="notification_backup_failed_text">Последњи покушај прављења резервне копије није успео. Проверите фасциклу и слободан простор.</string>
+    <string name="repeat_weekdays">Радним данима</string>
 </resources>

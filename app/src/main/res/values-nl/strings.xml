@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Duidelijk</string>
     <string name="search_save_filter">Filter opslaan</string>
     <string name="search_remove_filter">Verwijder opgeslagen filter</string>
-    <string name="search_operators_hint">Operatoren: van:, heeft:bijlage, is:ongelezen, na:JJJJ-MM-DD, vóór:JJJJ-MM-DD</string>
+    <string name="search_operators_hint">Operatoren: van:, map:, heeft: bijlage, heeft: foto, is: ongelezen, is: met ster, na: JJJJ-MM-DD, vóór: JJJJ-MM-DD</string>
     <string name="settings_archive_rules_title">Archiefregels</string>
     <string name="settings_archive_rules_summary">Archiveer inkomende berichten op nummermasker of trefwoord</string>
     <string name="archive_rules_title">Archiefregels</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Comprimeer oude MMS-foto\'s</string>
     <string name="settings_auto_compress_summary">Codeer één keer per dag foto\'s in MMS die ouder zijn dan 30 dagen opnieuw als kleinere JPEG\'s</string>
     <string name="storage_chat_photos">Foto\'s: %1$d · %2$s (kan worden gecomprimeerd)</string>
+    <string name="archive_search_hint">Zoek archief</string>
+    <string name="archive_search_empty">Niets gevonden in het archief</string>
+    <string name="trash_clear_all">Prullenbak leegmaken</string>
+    <string name="trash_clear_confirm_title">Prullenbak leegmaken?</string>
+    <string name="trash_clear_confirm_text">Alle verwijderde chats worden permanent verwijderd. Ze kunnen niet worden hersteld.</string>
+    <string name="trash_clear_confirm">Leeg</string>
+    <string name="trash_cleared">Afval opgeruimd</string>
+    <string name="media_save_selected">Opslaan in galerij</string>
+    <string name="media_saved_count">Opgeslagen foto\'s: %1$d</string>
+    <string name="media_save_failed">Kan foto\'s niet opslaan</string>
+    <string name="notification_channel_backup">Back-upherinneringen</string>
+    <string name="notification_backup_title">Back-up is verouderd</string>
+    <string name="notification_backup_overdue_text">Geen nieuwe back-up gedurende %1$d dagen. Controleer de map- en back-upinstellingen.</string>
+    <string name="notification_backup_failed_text">De laatste back-uppoging is mislukt. Controleer de map en vrije ruimte.</string>
+    <string name="repeat_weekdays">Weekdagen</string>
 </resources>

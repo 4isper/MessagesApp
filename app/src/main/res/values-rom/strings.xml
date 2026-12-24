@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Klàro</string>
     <string name="search_save_filter">Xramosar o filtro</string>
     <string name="search_remove_filter">Te lel pes o garavdo filtro</string>
-    <string name="search_operators_hint">Operatorură: katar:, si les:aśtipen, si:na-xramosardo, palal:AAA-MM-DD, anglal:AAA-MM-DD</string>
+    <string name="search_operators_hint">Operatorura: katar:, folder:, si les:attachment, si les:foto, si:na-xramosardo, si:stardo, palal:AAA-MM-DD, anglal:AAA-MM-DD</string>
     <string name="settings_archive_rules_title">Regule pal-o arxivo</string>
     <string name="settings_archive_rules_summary">Arxivisaren e mesaźură save aven palal o gin e maskaqo vaj palal o lav</string>
     <string name="archive_rules_title">Regule pal-o arxivo</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Komprimisaren purane MMS fotke</string>
     <string name="settings_auto_compress_summary">Jekhvar ano dive, re-kodirinen e fotke ano MMS maj phure kotar 30 dive sar maj cikne JPEG</string>
     <string name="storage_chat_photos">Fotografie: %1$d · %2$s (śaj te aven komprimime)</string>
+    <string name="archive_search_hint">Roden o arxivo</string>
+    <string name="archive_search_empty">Khanchi na sas arakhlo ando arxivo</string>
+    <string name="trash_clear_all">Pusto ćoro</string>
+    <string name="trash_clear_confirm_title">Pusto ćoro?</string>
+    <string name="trash_clear_confirm_text">Sa le xasarde ćàtura ka aven xasarde sajekh. Nashti te oven restaurime.</string>
+    <string name="trash_clear_confirm">Ćućo</string>
+    <string name="trash_cleared">O ćororipe si ćhivdo</string>
+    <string name="media_save_selected">Xramosar anθ-i galeria</string>
+    <string name="media_saved_count">Garavde fotògrafìe: %1$d</string>
+    <string name="media_save_failed">Nashti te garavav e fotke</string>
+    <string name="notification_channel_backup">Backup-esqe xramosarimata</string>
+    <string name="notification_backup_title">O backup si bi-vaxt</string>
+    <string name="notification_backup_overdue_text">Naj nevo backup vaś %1$d divesa. Dikh o folder thaj o backup-esqe paramètrură.</string>
+    <string name="notification_backup_failed_text">O paluno zumavipe te kerel pes backup naśti te kerel pes. Dikh o folder thaj o slobodo than.</string>
+    <string name="repeat_weekdays">Kurkeske divesa</string>
 </resources>

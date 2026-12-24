@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Thông thoáng</string>
     <string name="search_save_filter">Lưu bộ lọc</string>
     <string name="search_remove_filter">Xóa bộ lọc đã lưu</string>
-    <string name="search_operators_hint">Các toán tử: từ:, has:attachment, is:unread, after:YYYY-MM-DD, before:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Các toán tử: từ:, thư mục:, has:attachment, has:photo, is:unread, is:starred, after:YYYY-MM-DD, before:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Quy tắc lưu trữ</string>
     <string name="settings_archive_rules_summary">Lưu trữ tin nhắn đến theo mặt nạ số hoặc từ khóa</string>
     <string name="archive_rules_title">Quy tắc lưu trữ</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Nén ảnh MMS cũ</string>
     <string name="settings_auto_compress_summary">Mỗi ngày một lần, mã hóa lại ảnh trong MMS cũ hơn 30 ngày dưới dạng JPEG nhỏ hơn</string>
     <string name="storage_chat_photos">Ảnh: %1$d · %2$s (có thể nén)</string>
+    <string name="archive_search_hint">Tìm kiếm kho lưu trữ</string>
+    <string name="archive_search_empty">Không tìm thấy gì trong kho lưu trữ</string>
+    <string name="trash_clear_all">Dọn sạch thùng rác</string>
+    <string name="trash_clear_confirm_title">Dọn sạch thùng rác?</string>
+    <string name="trash_clear_confirm_text">Tất cả các cuộc trò chuyện đã xóa sẽ bị xóa vĩnh viễn. Chúng không thể được phục hồi.</string>
+    <string name="trash_clear_confirm">Trống</string>
+    <string name="trash_cleared">Đã xóa thùng rác</string>
+    <string name="media_save_selected">Lưu vào thư viện</string>
+    <string name="media_saved_count">Ảnh đã lưu: %1$d</string>
+    <string name="media_save_failed">Không thể lưu ảnh</string>
+    <string name="notification_channel_backup">Lời nhắc sao lưu</string>
+    <string name="notification_backup_title">Bản sao lưu đã lỗi thời</string>
+    <string name="notification_backup_overdue_text">Không có bản sao lưu mới trong %1$d ngày. Kiểm tra cài đặt thư mục và sao lưu.</string>
+    <string name="notification_backup_failed_text">Lần sao lưu cuối cùng không thành công. Kiểm tra thư mục và dung lượng trống.</string>
+    <string name="repeat_weekdays">Các ngày trong tuần</string>
 </resources>

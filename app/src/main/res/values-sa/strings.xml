@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">स्पष्टः</string>
     <string name="search_save_filter">फ़िल्टर रक्षतु</string>
     <string name="search_remove_filter">रक्षितं फ़िल्टरं निष्कासयन्तु</string>
-    <string name="search_operators_hint">संचालकाः: तः:, अस्ति:संलग्नता, अस्ति:अपठितः, पश्चात्:YYYY-MM-DD, पूर्वं:YYYY-MM-DD</string>
+    <string name="search_operators_hint">संचालकाः: तः:, फोल्डर:, अस्ति:संलग्नकम्, अस्ति:फोटो, अस्ति:अपठितः, अस्ति:तारकः, पश्चात्:YYYY-MM-DD, पूर्वं:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">अभिलेखागारस्य नियमाः</string>
     <string name="settings_archive_rules_summary">आगच्छन्तं सन्देशं संख्यामास्केन अथवा कीवर्डद्वारा संग्रहणं कुर्वन्तु</string>
     <string name="archive_rules_title">अभिलेखागारस्य नियमाः</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">पुरातन MMS फोटो संपीडयन्तु</string>
     <string name="settings_auto_compress_summary">दिने एकवारं ३० दिवसाभ्यधिकं MMS मध्ये लघु JPEG इति फोटो पुनः एन्कोड् कुर्वन्तु</string>
     <string name="storage_chat_photos">छायाचित्रम् : %1$d · %2$s (संपीडितुं शक्यते)</string>
+    <string name="archive_search_hint">अन्वेषण संग्रह</string>
+    <string name="archive_search_empty">अभिलेखागारे किमपि न लभ्यते</string>
+    <string name="trash_clear_all">रिक्त कचरा</string>
+    <string name="trash_clear_confirm_title">रिक्तं कचरा ?</string>
+    <string name="trash_clear_confirm_text">सर्वाणि विलोपितानि गपशपानि स्थायिरूपेण निष्कासितानि भविष्यन्ति। तेषां पुनर्स्थापनं कर्तुं न शक्यते।</string>
+    <string name="trash_clear_confirm">रिक्तम्‌</string>
+    <string name="trash_cleared">कचरा स्वच्छः अभवत्</string>
+    <string name="media_save_selected">गैलरी मध्ये रक्षन्तु</string>
+    <string name="media_saved_count">रक्षितानि छायाचित्राणि: %1$d</string>
+    <string name="media_save_failed">छायाचित्रं रक्षितुं न शक्तवान्</string>
+    <string name="notification_channel_backup">बैकअप स्मरणम्</string>
+    <string name="notification_backup_title">बैकअप पुरातनः अस्ति</string>
+    <string name="notification_backup_overdue_text">%1$d दिवसानां कृते नूतनं बैकअपं नास्ति । फोल्डर् तथा बैकअप सेटिङ्ग्स् पश्यन्तु ।</string>
+    <string name="notification_backup_failed_text">अन्तिमः बैकअप-प्रयासः असफलः अभवत् । पुटं मुक्तस्थानं च पश्यन्तु।</string>
+    <string name="repeat_weekdays">सप्ताहदिनानि</string>
 </resources>

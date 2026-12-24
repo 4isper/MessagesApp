@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">ಸ್ಪಷ್ಟ</string>
     <string name="search_save_filter">ಫಿಲ್ಟರ್ ನ್ ಉಳಿತಾಯ ಮಲ್ಪುಲೆ</string>
     <string name="search_remove_filter">ಉಳಿತಾಯ ಆಯಿನ ಫಿಲ್ಟರ್ ನ್ ತೆಗೆತ್ ಪಾಡ್ಲೆ</string>
-    <string name="search_operators_hint">ಆಪರೇಟರ್ಸ್: ಡ್ದ್:, ಉಂಡು:ಲಗತ್ತು, ಉಂಡು:ಓದಂದಿನ, ನಂತರ:YYYY-MM-DD, ದುಂಬು:YYYY-MM-DD</string>
+    <string name="search_operators_hint">ಆಪರೇಟರ್ಸ್: ಡ್ದ್:, ಫೋಲ್ಡರ್:, ಉಂಡು:ಲಗತ್ತು, ಉಂಡು:ಫೋಟೋ, ಉಂಡು:ಓದಂದಿನ, ಉಂಡು:ನಕ್ಷತ್ರ, ನಂತರ:YYYY-MM-DD, ದುಂಬು:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">ಆರ್ಕೈವ್ ನಿಯಮೊಲು</string>
     <string name="settings_archive_rules_summary">ಬರ್ಪಿನ ಸಂದೇಶೊಲೆನ್ ಸಂಖ್ಯೆದ ಮುಖವಾಡ ಅತ್ತಂಡ ಕೀವರ್ಡ್ ಡ್ ಆರ್ಕೈವ್ ಮಲ್ಪುಲೆ</string>
     <string name="archive_rules_title">ಆರ್ಕೈವ್ ನಿಯಮೊಲು</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">ಪಿರಾಕ್ದ ಎಂಎಂಎಸ್ ಫೋಟೋಲೆನ್ ಕುಗ್ಗಾವೊಡು</string>
     <string name="settings_auto_compress_summary">ದಿನೊಟು ಒಂಜಿ ಸರ್ತಿ, 30 ದಿನೊಡ್ದ್ ಪಿರಾಕ್ ದ ಎಂಎಂಎಸ್ ಡ್ ಉಪ್ಪುನ ಫೋಟೋಲೆನ್ ಎಲ್ಯ ಜೆಪಿಇಜಿಲೆನ ರೂಪೊಡು ಮರು-ಎನ್ಕೋಡ್ ಮಲ್ಪುಲೆ</string>
     <string name="storage_chat_photos">ಫೋಟೋಲು: %1$d · %2$s (ಕುಕುಚಿತ ಮಲ್ಪೆರೆ ಸಾಧ್ಯ)</string>
+    <string name="archive_search_hint">ಆರ್ಕೈವ್ ನ್ ಸರ್ಚ್ ಮಲ್ಪುಲೆ</string>
+    <string name="archive_search_empty">ಆರ್ಕೈವ್ ಡ್ ದಾಲ ತೋಜಿಜಿ</string>
+    <string name="trash_clear_all">ಖಾಲಿ ಕಸ</string>
+    <string name="trash_clear_confirm_title">ಖಾಲಿ ಕಸ?</string>
+    <string name="trash_clear_confirm_text">ಮಾತಾ ದೆತ್ತ್ ಪಾಡ್ದಿನ ಚಾಟ್ ಲೆನ್ ಶಾಶ್ವತವಾದ್ ದೆತ್ತ್ ಪಾಡುವೆರ್. ಅವೆನ್ ಪುನಃಸ್ಥಾಪಿಸರೆ ಸಾಧ್ಯ ಇಜ್ಜಿ.</string>
+    <string name="trash_clear_confirm">ಖಾಲಿ</string>
+    <string name="trash_cleared">ಕಸ ತೆರಿಪಾಯೆರ್</string>
+    <string name="media_save_selected">ಗ್ಯಾಲರಿಗ್ ಉಳಿತಾಯ ಮಲ್ಪುಲೆ</string>
+    <string name="media_saved_count">ಉಳಿಸಾಯಿನ ಫೋಟೋಲು: %1$d</string>
+    <string name="media_save_failed">ಫೋಟೋಲೆನ್ ಉಳಾಯೆರೆ ಸಾಧ್ಯ ಆಯಿಜಿ</string>
+    <string name="notification_channel_backup">ಬ್ಯಾಕಪ್ ನೆನಪುಲು</string>
+    <string name="notification_backup_title">ಬ್ಯಾಕಪ್ ಪಿರಾಕ್ ದ ಆತ್ಂಡ್</string>
+    <string name="notification_backup_overdue_text">%1$d ದಿನೊಕ್ಲೆಗ್ ಪೊಸ ಬ್ಯಾಕಪ್ ಇಜ್ಜಿ. ಫೋಲ್ಡರ್ ಬೊಕ್ಕ ಬ್ಯಾಕಪ್ ಸೆಟ್ಟಿಂಗ್ಸ್ ನ್ ತೂಲೆ.</string>
+    <string name="notification_backup_failed_text">ಕಡೆತ ಬ್ಯಾಕಪ್ ಪ್ರಯತ್ನ ವಿಫಲ ಆಂಡ್. ಫೋಲ್ಡರ್ ಬೊಕ್ಕ ಖಾಲಿ ಜಾಗೆನ್ ತೂಲೆ.</string>
+    <string name="repeat_weekdays">ವಾರದ ದಿನೊಕುಲು</string>
 </resources>

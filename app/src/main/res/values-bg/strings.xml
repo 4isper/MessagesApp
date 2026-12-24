@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">ясно</string>
     <string name="search_save_filter">Запазване на филтъра</string>
     <string name="search_remove_filter">Премахване на запазения филтър</string>
-    <string name="search_operators_hint">Оператори: from:, has:attachment, is:unread, after:YYYY-MM-DD, before:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Оператори: from:, folder:, has:attachment, has:photo, is:unread, is:starred, after:YYYY-MM-DD, before:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Правила за архивиране</string>
     <string name="settings_archive_rules_summary">Архивирайте входящите съобщения по маска на номер или ключова дума</string>
     <string name="archive_rules_title">Правила за архивиране</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Компресирайте стари MMS снимки</string>
     <string name="settings_auto_compress_summary">Веднъж на ден прекодирайте снимки в MMS, по-стари от 30 дни, като по-малки JPEG</string>
     <string name="storage_chat_photos">Снимки: %1$d · %2$s (могат да бъдат компресирани)</string>
+    <string name="archive_search_hint">Търсене в архив</string>
+    <string name="archive_search_empty">Нищо не е намерено в архива</string>
+    <string name="trash_clear_all">Изпразване на кошчето</string>
+    <string name="trash_clear_confirm_title">Изпразване на кошчето?</string>
+    <string name="trash_clear_confirm_text">Всички изтрити чатове ще бъдат премахнати за постоянно. Те не могат да бъдат възстановени.</string>
+    <string name="trash_clear_confirm">празна</string>
+    <string name="trash_cleared">Кошчето е изчистено</string>
+    <string name="media_save_selected">Запазване в галерия</string>
+    <string name="media_saved_count">Запазени снимки: %1$d</string>
+    <string name="media_save_failed">Снимките не можаха да бъдат запазени</string>
+    <string name="notification_channel_backup">Резервни напомняния</string>
+    <string name="notification_backup_title">Резервното копие е остаряло</string>
+    <string name="notification_backup_overdue_text">Няма ново архивиране за %1$d дни. Проверете папката и настройките за архивиране.</string>
+    <string name="notification_backup_failed_text">Последният опит за архивиране е неуспешен. Проверете папката и свободното място.</string>
+    <string name="repeat_weekdays">Делнични дни</string>
 </resources>

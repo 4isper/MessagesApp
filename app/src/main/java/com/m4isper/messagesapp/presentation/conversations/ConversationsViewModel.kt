@@ -6,7 +6,9 @@ import com.m4isper.messagesapp.domain.conversations.ConversationFilter
 import com.m4isper.messagesapp.domain.conversations.applyConversationFilter
 import com.m4isper.messagesapp.domain.conversations.filterByFolder
 import com.m4isper.messagesapp.domain.conversations.filterConversations
+import com.m4isper.messagesapp.domain.conversations.folderThreadIds
 import com.m4isper.messagesapp.domain.conversations.folderUnreadCounts
+import com.m4isper.messagesapp.domain.conversations.parseSearchQuery
 import com.m4isper.messagesapp.domain.conversations.unreadCountsByFilter
 import com.m4isper.messagesapp.domain.conversations.withDraftSnippets
 import com.m4isper.messagesapp.domain.model.ChatFolder
@@ -26,6 +28,7 @@ import com.m4isper.messagesapp.domain.usecase.ObserveChatFoldersUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveDraftsUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveSavedSearchesUseCase
+import com.m4isper.messagesapp.domain.usecase.ObserveStarredMessagesUseCase
 import com.m4isper.messagesapp.domain.usecase.RemoveSavedSearchUseCase
 import com.m4isper.messagesapp.domain.usecase.SaveSearchUseCase
 import com.m4isper.messagesapp.domain.usecase.SearchMessagesUseCase
@@ -106,6 +109,7 @@ private data class ConversationFilterInput(
     val filter: ConversationFilter,
     val folders: ChatFolders,
     val folderId: String?,
+    val starredThreadIds: Set<Long>,
 )
 
 @OptIn(ExperimentalCoroutinesApi::class)
@@ -135,7 +139,13 @@ class ConversationsViewModel(
     private val removeSavedSearch: RemoveSavedSearchUseCase,
     observeChatFolders: ObserveChatFoldersUseCase,
     private val setChatFolders: SetChatFoldersUseCase,
+    observeStarredMessages: ObserveStarredMessagesUseCase,
 ) : ViewModel() {
+    private val starredThreads: Flow<Set<Long>> =
+        observeStarredMessages()
+            .map { hits -> hits.map { hit -> hit.threadId }.toSet() }
+            .onStart { emit(emptySet()) }
+            .catch { emit(emptySet()) }
     private val contacts = MutableStateFlow<List<PhoneContact>>(emptyList())
     private val filter = MutableStateFlow(ConversationFilter.ALL)
     private val chatFolders = MutableStateFlow(ChatFolders())
@@ -180,8 +190,14 @@ class ConversationsViewModel(
     }
 
     private val filterInput: Flow<ConversationFilterInput> =
-        combine(query, filter, chatFolders, selectedFolder) { text, activeFilter, folders, folderId ->
-            ConversationFilterInput(text, activeFilter, folders, folderId)
+        combine(
+            query,
+            filter,
+            chatFolders,
+            selectedFolder,
+            starredThreads,
+        ) { text, activeFilter, folders, folderId, starred ->
+            ConversationFilterInput(text, activeFilter, folders, folderId, starred)
         }
 
     val uiState: StateFlow<ConversationsUiState> =
@@ -202,7 +218,7 @@ class ConversationsViewModel(
                 loaded
                     ?.active
                     ?.filterNot { conversation -> conversation.threadId in pendingIds }
-                    ?.let { active -> filterConversations(active, input.query) }
+                    ?.let { active -> filterConversations(active, input.query, currentFolders, input.starredThreadIds) }
                     .orEmpty()
             val bySmartFilter = applyConversationFilter(searched, input.filter)
             val visible = filterByFolder(bySmartFilter, currentFolders, selectedFolderId)
@@ -240,7 +256,13 @@ class ConversationsViewModel(
                     .orEmpty()
                     .map { it.threadId }
                     .toSet()
-            state.copy(searchHits = hits.filterNot { hit -> hit.threadId in lockedIds })
+            val folderThreads = parseSearchQuery(state.query).folderThreadIds(state.chatFolders)
+            state.copy(
+                searchHits =
+                    hits.filter { hit ->
+                        hit.threadId !in lockedIds && (folderThreads == null || hit.threadId in folderThreads)
+                    },
+            )
         }.combine(contacts) { state, list -> state.copy(contacts = list) }
             .combine(observeSavedSearches()) { state, saved -> state.copy(savedSearches = saved) }
             .stateIn(

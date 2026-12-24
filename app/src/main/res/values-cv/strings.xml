@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Ӑнланмалла</string>
     <string name="search_save_filter">Фильтр упраса хӑвар</string>
     <string name="search_remove_filter">Упраннӑ фильтра кӑларса пӑрахӑр</string>
-    <string name="search_operators_hint">Операторсем: ҫакӑнтан:, пур:ҫыхӑну, пур:вуламан, хыҫҫӑн:ГГГГ-ММ-ДД, умӗн:ГГГГ-ММ-ДД</string>
+    <string name="search_operators_hint">Операторсем: из:, папки:, пур:вложение, пур:сӑнӳкерчӗк, вуламан, ҫӑлтӑрлӑ, хыҫҫӑн:ГГГГ-ММ-ДД, умӗн:ГГГГ-ММ-ДД</string>
     <string name="settings_archive_rules_title">Архив правилисем</string>
     <string name="settings_archive_rules_summary">Кирекен хыпарсене номер маски е ключевӑй сӑмах тӑрӑх архивла</string>
     <string name="archive_rules_title">Архив правилисем</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Кивӗ MMS сӑнӳкерчӗксене пусӑрӑнтар</string>
     <string name="settings_auto_compress_summary">Кунне пӗрре 30 кунран аслӑрах MMS-ри сӑнӳкерчӗксене пӗчӗкрех JPEG-сем пек ҫӗнӗрен кодламалла</string>
     <string name="storage_chat_photos">Сӑнӳкерчӗксем: %1$d · %2$s (хӗстерме пулать)</string>
+    <string name="archive_search_hint">Архив шыравӗ</string>
+    <string name="archive_search_empty">Архивра нимӗн те тупаймарӗҫ</string>
+    <string name="trash_clear_all">Пушӑ ҫӳп-ҫап</string>
+    <string name="trash_clear_confirm_title">Пушӑ ҫӳп-ҫап?</string>
+    <string name="trash_clear_confirm_text">Пур ҫухатнӑ чатсене те яланлӑхах кӑларса пӑрахӗҫ. Вӗсене тавӑрма ҫук.</string>
+    <string name="trash_clear_confirm">Пушӑ</string>
+    <string name="trash_cleared">Ҫӳп-ҫапа тасатнӑ</string>
+    <string name="media_save_selected">Галерейӑна упрӑр</string>
+    <string name="media_saved_count">Упраннӑ сӑнӳкерчӗксем: %1$d</string>
+    <string name="media_save_failed">Сӑнӳкерчӗксене упраса хӑвараймарӑмӑр</string>
+    <string name="notification_channel_backup">Резерв копийӗн асаилӗвӗсем</string>
+    <string name="notification_backup_title">Резерв копийӗ кивелнӗ</string>
+    <string name="notification_backup_overdue_text">%1$d кун хушшинче ҫӗнӗ резерв копийӗ ҫук. Папкӑна тата резерв копийӗн настройкисене тӗрӗслӗр.</string>
+    <string name="notification_backup_failed_text">Юлашки хут резерв копийӗ тума хӑтланни ӑнӑҫсӑр пулнӑ. Папкӑна тата пушӑ вырӑна тӗрӗслӗр.</string>
+    <string name="repeat_weekdays">Ĕҫ кунӗсем</string>
 </resources>

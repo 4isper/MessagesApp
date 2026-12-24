@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Leer</string>
     <string name="search_save_filter">Sanc filtre</string>
     <string name="search_remove_filter">Dindil filtre biñ denc</string>
-    <string name="search_operators_hint">Operatër yi: daale ko ci:, amna:attache, mooy:lirewul, ginaaw:AAAA-MM-DD, balaa:AAAA-MM-DD</string>
+    <string name="search_operators_hint">Operatër yi: ci:, dosiye:, amna:attachement, amna:nataal, lirewul, am:am biddiiw, ginaaw:AAAA-MM-DD, balaa:AAAA-MM-DD</string>
     <string name="settings_archive_rules_title">sàrti archive</string>
     <string name="settings_archive_rules_summary">Archive mesaas yiy dugg ci masku nimero wala baatu-caabi</string>
     <string name="archive_rules_title">sàrti archive</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Komprime nataali MMS yu yàgg yi</string>
     <string name="settings_auto_compress_summary">Benn yoon ci bis bi, kodewaat nataal yi ci MMS yu weesu 30 fan ñu nekk JPEG yu gëna ndaw</string>
     <string name="storage_chat_photos">Nataal yi: %1$d · %2$s (mën nañu ko tënk)</string>
+    <string name="archive_search_hint">Seetal archive</string>
+    <string name="archive_search_empty">Gisu ñu dara ci archive bi</string>
+    <string name="trash_clear_all">Mbalit mi amul dara</string>
+    <string name="trash_clear_confirm_title">Mbalit bu amul dara?</string>
+    <string name="trash_clear_confirm_text">Bépp waxtaan buñ efaase dina ñu ko dindi ba fàww. Mënu leen defaraat.</string>
+    <string name="trash_clear_confirm">Sotti amul dara</string>
+    <string name="trash_cleared">mbalit mi fomp</string>
+    <string name="media_save_selected">Sanc ci galëri</string>
+    <string name="media_saved_count">Nataal yiñ denc: %1$d</string>
+    <string name="media_save_failed">Mënu ma denc ay nataal</string>
+    <string name="notification_channel_backup">Fattalikaayu saaga</string>
+    <string name="notification_backup_title">Backup bi daa màgget</string>
+    <string name="notification_backup_overdue_text">Amul backup bu bees ci %1$d fan. Saytu jekkal dosiye bi ak sauvegarde bi.</string>
+    <string name="notification_backup_failed_text">Jéem backup bi mujjee jàllul. Saytu dosiye bi ak bayaal bi amul.</string>
+    <string name="repeat_weekdays">Bisu ayu-bis</string>
 </resources>

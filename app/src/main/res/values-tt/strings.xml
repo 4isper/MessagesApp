@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Иске MMS фотоларын кысу</string>
     <string name="settings_auto_compress_summary">Көнгә бер тапкыр, кечерәк JPEGлар кебек 30 көннән олырак MMS-та фотоларны кабат кодлагыз</string>
     <string name="storage_chat_photos">Фотолар:%1$d ·%2$s (кысылырга мөмкин)</string>
+    <string name="archive_search_hint">Архив эзләү</string>
+    <string name="archive_search_empty">Архивта бернәрсә дә табылмады</string>
+    <string name="trash_clear_all">Буш чүп</string>
+    <string name="trash_clear_confirm_title">Буш чүп?</string>
+    <string name="trash_clear_confirm_text">Барлык бетерелгән чатлар даими бетереләчәк. Аларны торгызып булмый.</string>
+    <string name="trash_clear_confirm">Буш</string>
+    <string name="trash_cleared">Чүп-чар чистартылды</string>
+    <string name="media_save_selected">Галереяга саклагыз</string>
+    <string name="media_saved_count">Сакланган фотолар:%1$d</string>
+    <string name="media_save_failed">Фотоларны саклый алмыйм</string>
+    <string name="notification_channel_backup">Резерв искәрмәләр</string>
+    <string name="notification_backup_title">Резервлау искергән</string>
+    <string name="notification_backup_overdue_text">%1$d көнгә яңа резерв юк. Папканы һәм резерв көйләүләрне тикшерегез.</string>
+    <string name="notification_backup_failed_text">Соңгы резерв омтылыш уңышсыз булды. Папканы һәм буш урынны тикшерегез.</string>
+    <string name="repeat_weekdays">Ял көннәре</string>
 </resources>

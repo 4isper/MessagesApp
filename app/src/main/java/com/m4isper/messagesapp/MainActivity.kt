@@ -33,6 +33,7 @@ import com.m4isper.messagesapp.di.AppGraph
 import com.m4isper.messagesapp.domain.model.AppSecurity
 import com.m4isper.messagesapp.domain.model.AppSettings
 import com.m4isper.messagesapp.presentation.backup.AutoBackupAlarmScheduler
+import com.m4isper.messagesapp.presentation.backup.AutoBackupNotifier
 import com.m4isper.messagesapp.presentation.chat.ScheduledSendAlarmScheduler
 import com.m4isper.messagesapp.presentation.incoming.IncomingSmsNotifier
 import com.m4isper.messagesapp.presentation.intent.StartRequest
@@ -90,15 +91,15 @@ class MainActivity : ComponentActivity() {
         syncLanguageSetting()
         restoreScheduledAlarms()
         lifecycleScope.launch {
-            val interval =
+            val settings =
                 runCatching {
                     (application as MessagesApplication)
                         .appGraph
                         .observeSettings()
                         .first()
-                        .autoBackupIntervalDays
-                }.getOrDefault(0)
-            AutoBackupAlarmScheduler.schedule(applicationContext, interval)
+                }.getOrNull()
+            AutoBackupAlarmScheduler.schedule(applicationContext, settings?.autoBackupIntervalDays ?: 0)
+            if (settings != null) AutoBackupNotifier.sync(applicationContext, settings)
         }
         RetentionAlarmScheduler.schedule(this)
         lifecycleScope.launch(Dispatchers.IO) {

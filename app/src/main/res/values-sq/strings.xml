@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">E qartë</string>
     <string name="search_save_filter">Ruaj filtrin</string>
     <string name="search_remove_filter">Hiq filtrin e ruajtur</string>
-    <string name="search_operators_hint">Operatorët: nga:, ka:shtojcë, është:i palexuar, pas:YYYY-MM-DD, përpara:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Operatorët: nga:, dosja:, ka: bashkëngjitje, ka:foto, është: e palexuar, është: me yll, pas:YYYY-MM-DD, para:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Rregullat e arkivit</string>
     <string name="settings_archive_rules_summary">Arkivoni mesazhet hyrëse sipas maskës së numrave ose fjalës kyçe</string>
     <string name="archive_rules_title">Rregullat e arkivit</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Kompresoni fotot e vjetra MMS</string>
     <string name="settings_auto_compress_summary">Një herë në ditë, rikodoni fotot në MMS më të vjetra se 30 ditë si JPEG më të vogla</string>
     <string name="storage_chat_photos">Fotografitë: %1$d · %2$s (mund të kompresohen)</string>
+    <string name="archive_search_hint">Kërko arkivin</string>
+    <string name="archive_search_empty">Asgjë nuk u gjet në arkiv</string>
+    <string name="trash_clear_all">Zbraz plehra</string>
+    <string name="trash_clear_confirm_title">Të zbrazet koshi?</string>
+    <string name="trash_clear_confirm_text">Të gjitha bisedat e fshira do të hiqen përgjithmonë. Ato nuk mund të restaurohen.</string>
+    <string name="trash_clear_confirm">Bosh</string>
+    <string name="trash_cleared">Plehrat u pastruan</string>
+    <string name="media_save_selected">Ruaje në galeri</string>
+    <string name="media_saved_count">Fotografitë e ruajtura: %1$d</string>
+    <string name="media_save_failed">Fotot nuk mund të ruheshin</string>
+    <string name="notification_channel_backup">Rikujtues rezervë</string>
+    <string name="notification_backup_title">Rezervimi është i vjetëruar</string>
+    <string name="notification_backup_overdue_text">Nuk ka rezervë të re për %1$d ditë. Kontrolloni cilësimet e dosjes dhe kopjes rezervë.</string>
+    <string name="notification_backup_failed_text">Përpjekja e fundit e rezervimit dështoi. Kontrolloni dosjen dhe hapësirën e lirë.</string>
+    <string name="repeat_weekdays">Ditët e javës</string>
 </resources>

@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Share</string>
     <string name="search_save_filter">Ajiye tace</string>
     <string name="search_remove_filter">Cire tacewa</string>
-    <string name="search_operators_hint">Masu aiki: daga:, suna da: abin da aka makala, shine: ba a karantawa ba, bayan: YYYY-MM-DD, kafin: YYYY-MM-DD</string>
+    <string name="search_operators_hint">Masu aiki: daga:, babban fayil:, yana da: haɗe-haɗe, yana da: hoto, shine: ba a karanta ba, ana: alamar tauraro, bayan: YYYY-MM-DD, kafin: YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Dokokin ajiya</string>
     <string name="settings_archive_rules_summary">Ajiye saƙonni masu shigowa ta mashin lamba ko kalmar maɓalli</string>
     <string name="archive_rules_title">Dokokin ajiya</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Matsa tsoffin hotuna na MMS</string>
     <string name="settings_auto_compress_summary">Sau ɗaya a rana, sake sanya hotuna a cikin MMS waɗanda suka girmi kwanaki 30 azaman ƙananan JPEGs</string>
     <string name="storage_chat_photos">Hotuna: %1$d · %2$s (ana iya matsawa)</string>
+    <string name="archive_search_hint">Bincika rumbun adana bayanai</string>
+    <string name="archive_search_empty">Babu wani abu da aka samu a cikin tarihin</string>
+    <string name="trash_clear_all">Sharar banza</string>
+    <string name="trash_clear_confirm_title">Sharar banza?</string>
+    <string name="trash_clear_confirm_text">Za a cire duk tattaunawar da aka goge har abada. Ba za a iya dawo da su ba.</string>
+    <string name="trash_clear_confirm">Babu komai</string>
+    <string name="trash_cleared">Sharar da aka share</string>
+    <string name="media_save_selected">Ajiye zuwa gallery</string>
+    <string name="media_saved_count">Hotunan da aka ajiye: %1$d</string>
+    <string name="media_save_failed">An kasa ajiye hotuna</string>
+    <string name="notification_channel_backup">Ajiyayyen tunatarwa</string>
+    <string name="notification_backup_title">Ajiyayyen ya ƙare</string>
+    <string name="notification_backup_overdue_text">Babu sabon madadin na %1$d kwanaki. Duba babban fayil da saitunan wariyar ajiya.</string>
+    <string name="notification_backup_failed_text">Ƙoƙarin madadin na ƙarshe ya ci tura. Duba babban fayil da sarari kyauta.</string>
+    <string name="repeat_weekdays">Ranakun mako</string>
 </resources>

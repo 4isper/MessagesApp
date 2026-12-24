@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Maamaa</string>
     <string name="search_save_filter">Tiakina tātari</string>
     <string name="search_remove_filter">Tango tātari kua tiakina</string>
-    <string name="search_operators_hint">Kaimahi: mai i:, he:apiri, he:kaore i panuitia, muri:YYYY-MM-DD, i mua:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Kaimahi: mai i:, kōpaki:, he:āpitihanga, he:whakaahua, he:kare i panuitia, he:whetu, muri:YYYY-MM-DD, mua:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Ngā ture pūranga</string>
     <string name="settings_archive_rules_summary">Pūrangatia nga karere taumai ma te kanohi kanohi, kupu matua ranei</string>
     <string name="archive_rules_title">Ngā ture pūranga</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Kōpeke whakaahua MMS tawhito</string>
     <string name="settings_auto_compress_summary">Kia kotahi te ra, whakawaehere ano nga whakaahua i roto i te MMS neke atu i te 30 ra hei JPEG iti ake</string>
     <string name="storage_chat_photos">Whakaahua: %1$d · %2$s (ka taea te kōpeke)</string>
+    <string name="archive_search_hint">Rapu pūranga</string>
+    <string name="archive_search_empty">Kaore he mea i kitea i roto i te puranga</string>
+    <string name="trash_clear_all">Putea paru</string>
+    <string name="trash_clear_confirm_title">Putua paru?</string>
+    <string name="trash_clear_confirm_text">Ko nga korerorero kua mukua ka tangohia mo ake tonu atu. Kaore e taea te whakahoki mai.</string>
+    <string name="trash_clear_confirm">Putua</string>
+    <string name="trash_cleared">Kua whakakorehia te paru</string>
+    <string name="media_save_selected">Tiakina ki te taiwhanga</string>
+    <string name="media_saved_count">Whakaahua kua tiakina: %1$d</string>
+    <string name="media_save_failed">Kaore i taea te tiaki i nga whakaahua</string>
+    <string name="notification_channel_backup">Whakamaumahara tārua</string>
+    <string name="notification_backup_title">Kua tawhito te tārua</string>
+    <string name="notification_backup_overdue_text">Karekau he taapiri hou mo nga ra %1$d. Tirohia te kōpaki me ngā tautuhinga pūrua.</string>
+    <string name="notification_backup_failed_text">I rahua te nganatanga tārua whakamutunga. Tirohia te kōpaki me te mokowā wātea.</string>
+    <string name="repeat_weekdays">Nga wiki</string>
 </resources>

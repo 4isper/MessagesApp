@@ -1,5 +1,6 @@
 package com.m4isper.messagesapp.domain.model
 
+import java.time.DayOfWeek
 import java.time.Instant
 import java.time.ZoneId
 import java.time.ZonedDateTime
@@ -8,6 +9,7 @@ import java.time.ZonedDateTime
 enum class RepeatRule {
     NONE,
     DAILY,
+    WEEKDAYS,
     WEEKLY,
     MONTHLY,
     YEARLY,
@@ -23,10 +25,25 @@ enum class RepeatRule {
         zone: ZoneId,
     ): Long {
         val base = Instant.ofEpochMilli(sendAtMillis).atZone(zone)
+        if (this == WEEKDAYS) return nextWeekday(base, nowMillis).toInstant().toEpochMilli()
         var step = 1L
         while (step < MAX_STEPS && occurrence(base, step).toInstant().toEpochMilli() <= nowMillis) step++
         return occurrence(base, step).toInstant().toEpochMilli()
     }
+
+    /** Ближайший будний день после [base], который ещё не наступил ([nowMillis]). */
+    private fun nextWeekday(
+        base: ZonedDateTime,
+        nowMillis: Long,
+    ): ZonedDateTime {
+        var candidate = base.plusDays(1)
+        while (candidate.isWeekend() || candidate.toInstant().toEpochMilli() <= nowMillis) {
+            candidate = candidate.plusDays(1)
+        }
+        return candidate
+    }
+
+    private fun ZonedDateTime.isWeekend(): Boolean = dayOfWeek == DayOfWeek.SATURDAY || dayOfWeek == DayOfWeek.SUNDAY
 
     private fun occurrence(
         base: ZonedDateTime,
@@ -35,6 +52,8 @@ enum class RepeatRule {
         when (this) {
             NONE -> base
             DAILY -> base.plusDays(step)
+            // Для WEEKDAYS nextSendAt считает будни отдельно; ветка нужна для исчерпывающего when.
+            WEEKDAYS -> base.plusDays(step)
             WEEKLY -> base.plusWeeks(step)
             MONTHLY -> base.plusMonths(step)
             YEARLY -> base.plusYears(step)

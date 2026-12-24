@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Reinsa</string>
     <string name="search_save_filter">Goym filtur</string>
     <string name="search_remove_filter">Strika goymda filtur</string>
-    <string name="search_operators_hint">Operatørar: frá:, hevur:viðheft, er:ólisið, eftir:ÁÁ-MM-DD, áðrenn:ÁÁ-MM-DD</string>
+    <string name="search_operators_hint">Operatørar: frá:, mappa:, hevur:viðheft, hevur:mynd, er:ólisið, er:stjørnuskotið, eftir:ÁÁ-MM-DD, áðrenn:ÁÁ-MM-DD</string>
     <string name="settings_archive_rules_title">Arkivreglur</string>
     <string name="settings_archive_rules_summary">Arkivera innkomandi boð eftir nummarmasku ella leitorði</string>
     <string name="archive_rules_title">Arkivreglur</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Komprimera gamlar MMS myndir</string>
     <string name="settings_auto_compress_summary">Einaferð um dagin skalt tú endurkoda myndir í MMS, sum eru eldri enn 30 dagar, sum smærri JPEG-myndir</string>
     <string name="storage_chat_photos">Myndir: %1$d · %2$s (kann komprimerast)</string>
+    <string name="archive_search_hint">Leita í skjalasavni</string>
+    <string name="archive_search_empty">Einki funnið í skjalasavninum</string>
+    <string name="trash_clear_all">Tømt rusk</string>
+    <string name="trash_clear_confirm_title">Tómt rusk?</string>
+    <string name="trash_clear_confirm_text">Øll strikað kjak verða strikað varandi. Tey kunnu ikki endurreisast.</string>
+    <string name="trash_clear_confirm">Tøma</string>
+    <string name="trash_cleared">Rusk ruddað</string>
+    <string name="media_save_selected">Goym í myndasavn</string>
+    <string name="media_saved_count">Goymdar myndir: %1$d</string>
+    <string name="media_save_failed">Kundi ikki goyma myndir</string>
+    <string name="notification_channel_backup">Backup áminningar</string>
+    <string name="notification_backup_title">Backup er útgingin</string>
+    <string name="notification_backup_overdue_text">Einki nýtt backup í %1$d dagar. Kanna mappuna og backup innstillingarnar.</string>
+    <string name="notification_backup_failed_text">Seinasta backup royndin miseydnaðist. Kanna mappuna og fríplássið.</string>
+    <string name="repeat_weekdays">Gerandisdagar</string>
 </resources>

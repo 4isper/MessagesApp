@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Cad</string>
     <string name="search_save_filter">Kaydi filtarka</string>
     <string name="search_remove_filter">Ka saar filtarka kaydsan</string>
-    <string name="search_operators_hint">Hawl-wadeenada: ka:, haysta: lifaaq, waa: aan la akhriyin, ka dib: YYYY-MM-DD, ka hor: YYYY-MM-DD</string>
+    <string name="search_operators_hint">Hawl-wadeenada: laga bilaabo:, folder:, waxa uu leeyahay: lifaaqan, waxa uu leeyahay: sawir, waa: aan la akhriyin, waa: xiddigaysan, ka dib: YYYY-MM-DD, ka hor: YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Xeerarka kaydka</string>
     <string name="settings_archive_rules_summary">Ku kaydi fariimaha soo gala maaskaro lambar ah ama kelmad furaha ah</string>
     <string name="archive_rules_title">Xeerarka kaydka</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Cadaadis sawiradii hore ee MMS</string>
     <string name="settings_auto_compress_summary">Hal mar maalintii, dib u codee sawirada MMS ka weyn 30 maalmood sida JPEG-yada yaryar</string>
     <string name="storage_chat_photos">Sawirada: %1$d · %2$s (waa la isku cadaadi karaa)</string>
+    <string name="archive_search_hint">Raadi kaydka</string>
+    <string name="archive_search_empty">Waxba lagama helin kaydka</string>
+    <string name="trash_clear_all">Qashin faaruq ah</string>
+    <string name="trash_clear_confirm_title">Qashin madhan?</string>
+    <string name="trash_clear_confirm_text">Dhammaan sheekeysiga la tirtiray waa laga saari doonaa si joogto ah. Lama soo celin karo</string>
+    <string name="trash_clear_confirm">Madhan</string>
+    <string name="trash_cleared">qashinka waa la nadiifiyay</string>
+    <string name="media_save_selected">Ku keydi gallery</string>
+    <string name="media_saved_count">Sawirrada la kaydiyay: %1$d</string>
+    <string name="media_save_failed">Waa la kaydin kari waayay sawirro</string>
+    <string name="notification_channel_backup">Xusuusinta kaabta</string>
+    <string name="notification_backup_title">Kaabta ayaa dhacaysa</string>
+    <string name="notification_backup_overdue_text">Ma jiro kayd cusub oo %1$d maalmood ah. Hubi galka iyo dejinta kaydinta</string>
+    <string name="notification_backup_failed_text">Isku daygii u dambeeyay ee gurmadku wuu guuldarraystay. Hubi galka iyo meel bannaan.</string>
+    <string name="repeat_weekdays">Maalmaha shaqada</string>
 </resources>

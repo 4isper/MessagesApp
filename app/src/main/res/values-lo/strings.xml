@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">ຈະແຈ້ງ</string>
     <string name="search_save_filter">ບັນທຶກການກັ່ນຕອງ</string>
     <string name="search_remove_filter">ເອົາການກັ່ນຕອງທີ່ບັນທຶກໄວ້</string>
-    <string name="search_operators_hint">ຜູ້ປະກອບການ: ຈາກ:, ມີ:ໄຟລ໌ແນບ, ແມ່ນ:ຍັງບໍ່ໄດ້ອ່ານ, ຫຼັງຈາກ:ປປປປປປປປ-ດດ, ກ່ອນ:ປປປປປປປປ.</string>
+    <string name="search_operators_hint">ຜູ່ໃຫ້ບໍລິການ: ຈາກ:, folder:, has:attachment, has:photo, is:unread, is:starred, after:YYYY-MM-DD, before:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">ກົດລະບຽບການຈັດເກັບ</string>
     <string name="settings_archive_rules_summary">ຈັດເກັບຂໍ້ຄວາມທີ່ເຂົ້າມາໂດຍໜ້າກາກຕົວເລກ ຫຼືຄຳສຳຄັນ</string>
     <string name="archive_rules_title">ກົດລະບຽບການຈັດເກັບ</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">ບີບອັດຮູບ MMS ເກົ່າ</string>
     <string name="settings_auto_compress_summary">ມື້ລະຄັ້ງ, ເຂົ້າລະຫັດຮູບພາບໃນ MMS ເກົ່າກວ່າ 30 ມື້ເປັນ JPEG ໜ້ອຍລົງ</string>
     <string name="storage_chat_photos">ຮູບພາບ: %1$d · %2$s (ສາມາດບີບອັດໄດ້)</string>
+    <string name="archive_search_hint">ຊອກຫາແຟ້ມຈັດເກັບ</string>
+    <string name="archive_search_empty">ບໍ່ພົບອັນໃດຢູ່ໃນແຟ້ມຈັດເກັບ</string>
+    <string name="trash_clear_all">ຖິ້ມຂີ້ເຫຍື້ອ</string>
+    <string name="trash_clear_confirm_title">ຖັງຂີ້ເຫຍື້ອເປົ່າ?</string>
+    <string name="trash_clear_confirm_text">ການສົນທະນາທີ່ຖືກລຶບທັງໝົດຈະຖືກລຶບອອກຖາວອນ. ພວກມັນບໍ່ສາມາດຟື້ນຟູໄດ້.</string>
+    <string name="trash_clear_confirm">ຫວ່າງເປົ່າ</string>
+    <string name="trash_cleared">ລ້າງຖັງຂີ້ເຫຍື້ອແລ້ວ</string>
+    <string name="media_save_selected">ບັນທຶກໃສ່ຄັງຮູບ</string>
+    <string name="media_saved_count">ຮູບທີ່ບັນທຶກໄວ້: %1$d</string>
+    <string name="media_save_failed">ບໍ່ສາມາດບັນທຶກຮູບໄດ້</string>
+    <string name="notification_channel_backup">ການແຈ້ງເຕືອນສຳຮອງ</string>
+    <string name="notification_backup_title">ການສຳຮອງຂໍ້ມູນເກົ່າແລ້ວ</string>
+    <string name="notification_backup_overdue_text">ບໍ່ມີການສຳຮອງຂໍ້ມູນໃໝ່ເປັນເວລາ %1$d ມື້. ກວດເບິ່ງໂຟນເດີແລະການຕັ້ງຄ່າສໍາຮອງຂໍ້ມູນ.</string>
+    <string name="notification_backup_failed_text">ຄວາມພະຍາຍາມສຳຮອງຄັ້ງສຸດທ້າຍບໍ່ສຳເລັດ. ກວດເບິ່ງໂຟນເດີແລະພື້ນທີ່ຫວ່າງ.</string>
+    <string name="repeat_weekdays">ມື້ອາທິດ</string>
 </resources>

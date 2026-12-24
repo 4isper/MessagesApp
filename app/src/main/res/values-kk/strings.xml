@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Таза</string>
     <string name="search_save_filter">Сүзгіні сақтау</string>
     <string name="search_remove_filter">Сақталған сүзгіні алып тастаңыз</string>
-    <string name="search_operators_hint">Операторлар: бастап:, бар:тіркеме, is:оқылмаған, кейін:ЖЖЖЖ-АА-КК, бұрын:ЖЖЖЖ-АА-КК</string>
+    <string name="search_operators_hint">Операторлар: бастап:, қалта:, бар:тіркеме, бар:фото, is:оқылмаған, is:жұлдызша, кейін:ЖЖЖЖ-АА-КК, бұрын:ЖЖЖЖ-АА-КК</string>
     <string name="settings_archive_rules_title">Мұрағат ережелері</string>
     <string name="settings_archive_rules_summary">Кіріс хабарламаларды сандық маска немесе кілт сөз арқылы мұрағаттау</string>
     <string name="archive_rules_title">Мұрағат ережелері</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Ескі MMS фотосуреттерін сығыңыз</string>
     <string name="settings_auto_compress_summary">Күніне бір рет MMS форматындағы 30 күннен асқан фотосуреттерді кішірек JPEG форматында қайта кодтаңыз</string>
     <string name="storage_chat_photos">Фотосуреттер: %1$d · %2$s (сығуға болады)</string>
+    <string name="archive_search_hint">Мұрағатты іздеу</string>
+    <string name="archive_search_empty">Мұрағаттан ештеңе табылмады</string>
+    <string name="trash_clear_all">Бос қоқыс</string>
+    <string name="trash_clear_confirm_title">Қоқысты босату керек пе?</string>
+    <string name="trash_clear_confirm_text">Барлық жойылған чаттар біржола жойылады. Оларды қалпына келтіру мүмкін емес.</string>
+    <string name="trash_clear_confirm">Бос</string>
+    <string name="trash_cleared">Себет тазартылды</string>
+    <string name="media_save_selected">Галереяға сақтаңыз</string>
+    <string name="media_saved_count">Сақталған фотосуреттер: %1$d</string>
+    <string name="media_save_failed">Фотосуреттерді сақтау мүмкін болмады</string>
+    <string name="notification_channel_backup">Еске салғыштардың сақтық көшірмесін жасау</string>
+    <string name="notification_backup_title">Сақтық көшірме ескірген</string>
+    <string name="notification_backup_overdue_text">%1$d күн бойы жаңа сақтық көшірме жоқ. Қалтаны және сақтық көшірме параметрлерін тексеріңіз.</string>
+    <string name="notification_backup_failed_text">Соңғы сақтық көшірме жасау әрекеті сәтсіз аяқталды. Қалтаны және бос орынды тексеріңіз.</string>
+    <string name="repeat_weekdays">Жұмыс күндері</string>
 </resources>

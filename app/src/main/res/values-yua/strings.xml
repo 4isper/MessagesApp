@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Sáasil</string>
     <string name="search_save_filter">Ta\'akikubáa filtro</string>
     <string name="search_remove_filter">luk\'es le filtro ta\'akmaj</string>
-    <string name="search_operators_hint">Operadores: tak:, yaan:adjunto, jach:ma\' xook, ka\':AAAA-MM-DD, bey ma\':AAAA-MM-DD</string>
+    <string name="search_operators_hint">Operadores: tak:, carpeta:, yaan:adjunto, yaan:oochelo\', yaan:ma\' xook, yaan:estrellado, ka\':AAAA-MM-DD, bey ma\':AAAA-MM-DD</string>
     <string name="settings_archive_rules_title">Reglas ti\' archivo</string>
     <string name="settings_archive_rules_summary">Archivar mensajes entrantes tumen máscara meyaj ku wa t\'aano\' clave</string>
     <string name="archive_rules_title">Reglas ti\' archivo</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Comprimir úuchben oochelo\'ob MMS</string>
     <string name="settings_auto_compress_summary">Juntéene\' ti\' le k\'iino\', k\'a\' codificar fotos ti\' MMS asab úuchben u 30 k\'iino\'ob bey JPEGs asab mejen</string>
     <string name="storage_chat_photos">Oochelo\'ob: %1$d · %2$s (je\'el u páajtal u t\'o\'oxol)</string>
+    <string name="archive_search_hint">Kaxant archivo</string>
+    <string name="archive_search_empty">Mixba\'al kaxta\'ab te\' archivoo\'</string>
+    <string name="trash_clear_all">P\'o\'ik sojol</string>
+    <string name="trash_clear_confirm_title">Basura mina\'an mixba\'al?</string>
+    <string name="trash_clear_confirm_text">Tuláakal le chats eliminados yaan u eliminados utia\'al u permanentemente. ma\' tu páajtal u ka\'a suuto\'ob.</string>
+    <string name="trash_clear_confirm">Báasiyo</string>
+    <string name="trash_cleared">le sojol ts\'o\'ok u p\'o\'ik</string>
+    <string name="media_save_selected">ooks ti\' galería</string>
+    <string name="media_saved_count">oochelo\'ob ts\'o\'ok u ta\'akbesa\'alo\'ob: %1$d</string>
+    <string name="media_save_failed">Ma\' páajchaj u ooks fotos</string>
+    <string name="notification_channel_backup">K\'a\'ajsajij u ju\'unil ti\' seguridad</string>
+    <string name="notification_backup_title">Le ju\'unil ti\' seguridad ts\'o\'ok u máan u k\'iinil</string>
+    <string name="notification_backup_overdue_text">Mina\'an túumben ju\'unil ti\' seguridad uti\'al %1$d k\'iino\'ob. Ilawil le carpeta yéetel le configuración ju\'unil ti\' seguridad.</string>
+    <string name="notification_backup_failed_text">Le ts\'ook intento u ju\'unil ti\' seguridad ma\' bin. Ilawil le carpeta yéetel le kúuchil libre.</string>
+    <string name="repeat_weekdays">k\'iino\'ob meyaj</string>
 </resources>

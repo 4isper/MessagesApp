@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Ti ba ndo</string>
     <string name="search_save_filter">Filtre ti bata</string>
     <string name="search_remove_filter">Zia filtre so a bata ni .</string>
-    <string name="search_operators_hint">Azo so ayeke sara kua na ni: ti londo na:, ayeke na:attachement, ayeke:diko ni pëpe, na peko ti:AYAA-MM-DD, kozo na:AYAA-MM-DD</string>
+    <string name="search_operators_hint">Azo so ayeke sara kua na ni: alondo na:, dossier:, ayeke na:attachement, ayeke na:foto, ayeke:diko ni pëpe, ayeke:a-étoile, na peko ti:YYYY-MM-DD, kozoni na:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Andia ti batango ambeti</string>
     <string name="settings_archive_rules_summary">Archive asango so ayeke lï na lege ti masque ti numéro wala tënë ti kota tënë</string>
     <string name="archive_rules_title">Andia ti batango ambeti</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Comprimé angbene foto ti MMS .</string>
     <string name="settings_auto_compress_summary">Fani oko na yâ ti lango oko, kiri mo codé afoto so ayeke na yâ ti MMS so ahon lango 30 awe tongana akete JPEG .</string>
     <string name="storage_chat_photos">Afoto: %1$d · %2$s (a lingbi ti sara si a ga kete)</string>
+    <string name="archive_search_hint">Gi na ndo ti archive</string>
+    <string name="archive_search_empty">A wara mbeni ye na yâ ti archive ni pëpe .</string>
+    <string name="trash_clear_all">Poubelle so ayeke senge</string>
+    <string name="trash_clear_confirm_title">Poubelle so ayeke senge?</string>
+    <string name="trash_clear_confirm_text">A yeke zi ande a-chat kue so a supprimé ni biani biani. A lingbi ti kiri na ala pëpe.</string>
+    <string name="trash_clear_confirm">Senge</string>
+    <string name="trash_cleared">A zi poussière</string>
+    <string name="media_save_selected">Bata ni na yâ ti galerie</string>
+    <string name="media_saved_count">A bata afoto: %1$d</string>
+    <string name="media_save_failed">A lingbi ti bata afoto ni pëpe</string>
+    <string name="notification_channel_backup">A-rappel ti sauvegarde</string>
+    <string name="notification_backup_title">Sauvegarde ni ayeke na ngoi pëpe .</string>
+    <string name="notification_backup_overdue_text">Afini sauvegarde ayeke dä pëpe teti lango %1$d. Bâ dossier ni nga na paramètre ti sauvegarde ni.</string>
+    <string name="notification_backup_failed_text">Ndangba tara ti backup ni atï. Bâ dossier ni na place so ayeke dä.</string>
+    <string name="repeat_weekdays">Alango ti yenga</string>
 </resources>

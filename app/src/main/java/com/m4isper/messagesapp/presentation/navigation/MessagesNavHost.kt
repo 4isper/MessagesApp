@@ -177,6 +177,13 @@ private fun openStarred(backStack: MutableList<NavKey>) {
     backStack.add(StarredKey)
 }
 
+/** Уведомление о резервной копии: настройки → «Хранилище». */
+private fun openStorage(backStack: MutableList<NavKey>) {
+    resetToConversations(backStack)
+    backStack.add(SettingsKey)
+    backStack.add(StorageKey)
+}
+
 @OptIn(ExperimentalMaterial3AdaptiveApi::class)
 @Composable
 fun MessagesNavHost(
@@ -224,6 +231,7 @@ fun MessagesNavHost(
             }
             StartAction.Archive -> openArchive(backStack)
             StartAction.Starred -> openStarred(backStack)
+            StartAction.Storage -> openStorage(backStack)
             is StartAction.OpenChat -> {
                 // Запуск из виджета, ярлыка или уведомления: под чатом всегда список,
                 // а не экран, на котором приложение оставили в прошлый раз.

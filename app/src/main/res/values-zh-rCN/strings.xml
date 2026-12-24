@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">清除</string>
     <string name="search_save_filter">保存过滤器</string>
     <string name="search_remove_filter">删除已保存的过滤器</string>
-    <string name="search_operators_hint">运算符：from:、has:附件、is:未读、after:YYYY-MM-DD、before:YYYY-MM-DD</string>
+    <string name="search_operators_hint">运算符：来自：、文件夹：、具有：附件、具有：照片、是：未读、是：已加星标、之后：YYYY-MM-DD、之前：YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">存档规则</string>
     <string name="settings_archive_rules_summary">按号码掩码或关键字归档传入消息</string>
     <string name="archive_rules_title">存档规则</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">压缩旧彩信照片</string>
     <string name="settings_auto_compress_summary">每天一次，将 MMS 中超过 30 天的照片重新编码为较小的 JPEG</string>
     <string name="storage_chat_photos">照片：%1$d·%2$s（可以压缩）</string>
+    <string name="archive_search_hint">搜索档案</string>
+    <string name="archive_search_empty">存档中没有找到任何内容</string>
+    <string name="trash_clear_all">清空垃圾箱</string>
+    <string name="trash_clear_confirm_title">清空垃圾箱？</string>
+    <string name="trash_clear_confirm_text">所有已删除的聊天记录都将被永久删除。它们无法恢复。</string>
+    <string name="trash_clear_confirm">空的</string>
+    <string name="trash_cleared">垃圾已清除</string>
+    <string name="media_save_selected">保存到图库</string>
+    <string name="media_saved_count">保存的照片：%1$d</string>
+    <string name="media_save_failed">无法保存照片</string>
+    <string name="notification_channel_backup">备份提醒</string>
+    <string name="notification_backup_title">备份已过期</string>
+    <string name="notification_backup_overdue_text">%1$d 天没有新备份。检查文件夹和备份设置。</string>
+    <string name="notification_backup_failed_text">上次备份尝试失败。检查文件夹和可用空间。</string>
+    <string name="repeat_weekdays">平日</string>
 </resources>

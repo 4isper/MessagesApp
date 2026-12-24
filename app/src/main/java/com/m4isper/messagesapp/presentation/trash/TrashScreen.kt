@@ -17,6 +17,8 @@ import androidx.compose.material.icons.filled.DeleteSweep
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
@@ -65,6 +67,7 @@ fun TrashScreen(
     val timePattern = rememberTimePattern()
     val entries by viewModel.entries.collectAsStateWithLifecycle()
     var pendingDelete by remember { mutableStateOf<TrashEntry?>(null) }
+    var pendingClear by remember { mutableStateOf(false) }
     var busy by remember { mutableStateOf(false) }
     val unknownTitle = stringResource(R.string.conversation_unknown)
 
@@ -76,6 +79,19 @@ fun TrashScreen(
                 showBackButton = showBackButton,
                 onBack = onBack,
                 backTestTag = "trash_back",
+                actions = {
+                    if (entries.isNotEmpty()) {
+                        IconButton(
+                            onClick = { pendingClear = true },
+                            modifier = Modifier.testTag("trash_clear_all"),
+                        ) {
+                            Icon(
+                                imageVector = Icons.Filled.DeleteSweep,
+                                contentDescription = stringResource(R.string.trash_clear_all),
+                            )
+                        }
+                    }
+                },
             )
         },
     ) { innerPadding ->
@@ -135,6 +151,25 @@ fun TrashScreen(
                 }
             }
         }
+    }
+
+    if (pendingClear) {
+        ConfirmDialog(
+            title = stringResource(R.string.trash_clear_confirm_title),
+            text = stringResource(R.string.trash_clear_confirm_text),
+            confirmLabel = stringResource(R.string.trash_clear_confirm),
+            onConfirm = {
+                pendingClear = false
+                scope.launch {
+                    runCatching { viewModel.clearAll() }
+                    Toast.makeText(context, R.string.trash_cleared, Toast.LENGTH_SHORT).show()
+                }
+            },
+            onDismiss = { pendingClear = false },
+            danger = true,
+            confirmTestTag = "trash_clear_confirm",
+            dismissTestTag = "trash_clear_cancel",
+        )
     }
 
     pendingDelete?.let { entry ->

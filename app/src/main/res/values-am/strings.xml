@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">ግልጽ</string>
     <string name="search_save_filter">ማጣሪያ ያስቀምጡ</string>
     <string name="search_remove_filter">የተቀመጠ ማጣሪያን ያስወግዱ</string>
-    <string name="search_operators_hint">ኦፕሬተሮች፡ከ፡፡ ያለው፡አባሪ፡ነው፡ያልተነበበ፡ከ፡አአአአ-ወወ-ቀቀ፡ በፊት፡አአአ-ወወ-ዲ</string>
+    <string name="search_operators_hint">ኦፕሬተሮች፡ ከ፡፡ ማህደር፡፡፡ አባሪ፡ ያለው፡ ፎቶ፡ ነው፡፡ ያልተነበበ፡ ነው፡ ኮከብ የተደረገበት፡ ከ፡ በኋላ፡ ዓአአ-ወወ-ቀቀ፡ በፊት፡ ዓአህ-ወወ-ዲ</string>
     <string name="settings_archive_rules_title">የማህደር ህጎች</string>
     <string name="settings_archive_rules_summary">ገቢ መልዕክቶችን በቁጥር ጭምብል ወይም በቁልፍ ቃል ያስቀምጡ</string>
     <string name="archive_rules_title">የማህደር ህጎች</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">የድሮ ኤምኤምኤስ ፎቶዎችን ጨመቅ</string>
     <string name="settings_auto_compress_summary">በቀን አንድ ጊዜ፣ ከ30 ቀናት በላይ የቆዩ ፎቶዎችን በኤምኤምኤስ ውስጥ እንደ ትናንሽ JPEGዎች በድጋሚ ኮድ ያድርጉ</string>
     <string name="storage_chat_photos">ፎቶዎች፡ %1$d · %2$s (ሊጨመቅ ይችላል)</string>
+    <string name="archive_search_hint">መዝገብ ይፈልጉ</string>
+    <string name="archive_search_empty">በማህደሩ ውስጥ ምንም አልተገኘም።</string>
+    <string name="trash_clear_all">ባዶ ቆሻሻ</string>
+    <string name="trash_clear_confirm_title">ባዶ ቆሻሻ?</string>
+    <string name="trash_clear_confirm_text">ሁሉም የተሰረዙ ቻቶች እስከመጨረሻው ይወገዳሉ። ወደነበሩበት መመለስ አይችሉም።</string>
+    <string name="trash_clear_confirm">ባዶ</string>
+    <string name="trash_cleared">መጣያ ተጠርጓል።</string>
+    <string name="media_save_selected">ወደ ማዕከለ-ስዕላት አስቀምጥ</string>
+    <string name="media_saved_count">የተቀመጡ ፎቶዎች፡ %1$d</string>
+    <string name="media_save_failed">ፎቶዎችን ማስቀመጥ አልተቻለም</string>
+    <string name="notification_channel_backup">ምትኬ አስታዋሾች</string>
+    <string name="notification_backup_title">ምትኬ ጊዜው አልፎበታል።</string>
+    <string name="notification_backup_overdue_text">ለ%1$d ቀናት አዲስ ምትኬ የለም። አቃፊውን እና የመጠባበቂያ ቅንጅቶችን ይፈትሹ.</string>
+    <string name="notification_backup_failed_text">የመጨረሻው የመጠባበቂያ ሙከራ አልተሳካም። አቃፊውን እና ነፃ ቦታን ይፈትሹ.</string>
+    <string name="repeat_weekdays">የሳምንት ቀናት</string>
 </resources>

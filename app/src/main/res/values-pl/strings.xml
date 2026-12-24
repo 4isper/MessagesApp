@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Jasne</string>
     <string name="search_save_filter">Zapisz filtr</string>
     <string name="search_remove_filter">Usuń zapisany filtr</string>
-    <string name="search_operators_hint">Operatory: od:, ma:załącznik, jest:nieprzeczytany, po:RRRR-MM-DD, przed:RRRR-MM-DD</string>
+    <string name="search_operators_hint">Operatory: z:, folder:, ma:załącznik, ma:zdjęcie, jest:nieprzeczytany, jest:oznaczony gwiazdką, po:RRRR-MM-DD, przed:RRRR-MM-DD</string>
     <string name="settings_archive_rules_title">Regulamin archiwum</string>
     <string name="settings_archive_rules_summary">Archiwizuj wiadomości przychodzące według maski numeru lub słowa kluczowego</string>
     <string name="archive_rules_title">Regulamin archiwum</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Kompresuj stare zdjęcia MMS</string>
     <string name="settings_auto_compress_summary">Raz dziennie ponownie koduj zdjęcia w MMS-ach starsze niż 30 dni jako mniejsze pliki JPEG</string>
     <string name="storage_chat_photos">Zdjęcia: %1$d · %2$s (można skompresować)</string>
+    <string name="archive_search_hint">Przeszukaj archiwum</string>
+    <string name="archive_search_empty">W archiwum nic nie znaleziono</string>
+    <string name="trash_clear_all">Puste śmieci</string>
+    <string name="trash_clear_confirm_title">Pusty kosz?</string>
+    <string name="trash_clear_confirm_text">Wszystkie usunięte czaty zostaną trwale usunięte. Nie można ich przywrócić.</string>
+    <string name="trash_clear_confirm">Pusty</string>
+    <string name="trash_cleared">Kosz wyczyszczony</string>
+    <string name="media_save_selected">Zapisz w galerii</string>
+    <string name="media_saved_count">Zapisane zdjęcia: %1$d</string>
+    <string name="media_save_failed">Nie udało się zapisać zdjęć</string>
+    <string name="notification_channel_backup">Przypomnienia o kopiach zapasowych</string>
+    <string name="notification_backup_title">Kopia zapasowa jest nieaktualna</string>
+    <string name="notification_backup_overdue_text">Brak nowej kopii zapasowej przez %1$d dni. Sprawdź ustawienia folderu i kopii zapasowej.</string>
+    <string name="notification_backup_failed_text">Ostatnia próba utworzenia kopii zapasowej nie powiodła się. Sprawdź folder i wolne miejsce.</string>
+    <string name="repeat_weekdays">Dni powszednie</string>
 </resources>

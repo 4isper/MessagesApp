@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">ക്ലിയർ</string>
     <string name="search_save_filter">ഫിൽട്ടർ സംരക്ഷിക്കുക</string>
     <string name="search_remove_filter">സംരക്ഷിച്ച ഫിൽട്ടർ നീക്കം ചെയ്യുക</string>
-    <string name="search_operators_hint">ഓപ്പറേറ്റർമാർ: from:, ഉണ്ട്:അറ്റാച്ച്‌മെൻ്റ്, ആണ്:വായിക്കാത്തത്, ശേഷം:YYYY-MM-DD, മുമ്പ്:YYYY-MM-DD</string>
+    <string name="search_operators_hint">ഓപ്പറേറ്റർമാർ: from:, ഫോൾഡർ:, ഉണ്ട്:അറ്റാച്ച്‌മെൻ്റ്, ഉണ്ട്:ഫോട്ടോ, ആണ്:വായിച്ചിട്ടില്ല, ആണ്:നക്ഷത്രമിട്ടത്, ശേഷം:YYYY-MM-DD, മുമ്പ്:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">ആർക്കൈവ് നിയമങ്ങൾ</string>
     <string name="settings_archive_rules_summary">ഇൻകമിംഗ് സന്ദേശങ്ങൾ നമ്പർ മാസ്ക് അല്ലെങ്കിൽ കീവേഡ് ഉപയോഗിച്ച് ആർക്കൈവ് ചെയ്യുക</string>
     <string name="archive_rules_title">ആർക്കൈവ് നിയമങ്ങൾ</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">പഴയ MMS ഫോട്ടോകൾ കംപ്രസ് ചെയ്യുക</string>
     <string name="settings_auto_compress_summary">ദിവസത്തിൽ ഒരിക്കൽ, 30 ദിവസത്തിലധികം പഴക്കമുള്ള MMS-ൽ ഫോട്ടോകൾ ചെറിയ JPEG-കളായി വീണ്ടും എൻകോഡ് ചെയ്യുക</string>
     <string name="storage_chat_photos">ഫോട്ടോകൾ: %1$d · %2$s (കംപ്രസ് ചെയ്യാൻ കഴിയും)</string>
+    <string name="archive_search_hint">ആർക്കൈവ് തിരയുക</string>
+    <string name="archive_search_empty">ആർക്കൈവിൽ ഒന്നും കണ്ടെത്തിയില്ല</string>
+    <string name="trash_clear_all">ട്രാഷ് ശൂന്യമാക്കുക</string>
+    <string name="trash_clear_confirm_title">ട്രാഷ് ശൂന്യമാക്കണോ?</string>
+    <string name="trash_clear_confirm_text">ഇല്ലാതാക്കിയ എല്ലാ ചാറ്റുകളും ശാശ്വതമായി നീക്കം ചെയ്യപ്പെടും. അവ പുനഃസ്ഥാപിക്കാൻ കഴിയില്ല.</string>
+    <string name="trash_clear_confirm">ശൂന്യം</string>
+    <string name="trash_cleared">ട്രാഷ് മായ്ച്ചു</string>
+    <string name="media_save_selected">ഗാലറിയിൽ സംരക്ഷിക്കുക</string>
+    <string name="media_saved_count">സംരക്ഷിച്ച ഫോട്ടോകൾ: %1$d</string>
+    <string name="media_save_failed">ഫോട്ടോകൾ സംരക്ഷിക്കാനായില്ല</string>
+    <string name="notification_channel_backup">ബാക്കപ്പ് റിമൈൻഡറുകൾ</string>
+    <string name="notification_backup_title">ബാക്കപ്പ് കാലഹരണപ്പെട്ടതാണ്</string>
+    <string name="notification_backup_overdue_text">%1$d ദിവസത്തേക്ക് പുതിയ ബാക്കപ്പ് ഇല്ല. ഫോൾഡറും ബാക്കപ്പ് ക്രമീകരണങ്ങളും പരിശോധിക്കുക.</string>
+    <string name="notification_backup_failed_text">അവസാന ബാക്കപ്പ് ശ്രമം പരാജയപ്പെട്ടു. ഫോൾഡറും ശൂന്യമായ ഇടവും പരിശോധിക്കുക.</string>
+    <string name="repeat_weekdays">പ്രവൃത്തിദിനങ്ങൾ</string>
 </resources>

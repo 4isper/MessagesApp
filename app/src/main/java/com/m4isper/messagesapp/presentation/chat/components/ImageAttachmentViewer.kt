@@ -215,7 +215,7 @@ internal fun galleryFileName(attachment: MmsAttachment): String {
     return "image_${attachment.partId}.$extension"
 }
 
-private suspend fun saveAttachmentToGallery(
+internal suspend fun saveAttachmentToGallery(
     context: Context,
     attachment: MmsAttachment,
 ): Boolean =
@@ -248,6 +248,12 @@ private suspend fun saveAttachmentToGallery(
         }.getOrDefault(false)
     }
 
+/** Сохраняет вложения в галерею и возвращает число успешно сохранённых. */
+internal suspend fun saveMmsAttachmentsToGallery(
+    context: Context,
+    attachments: List<MmsAttachment>,
+): Int = attachments.count { attachment -> saveAttachmentToGallery(context, attachment) }
+
 /** Делится любой частью MMS (фото, аудио или файлом) через кэш и FileProvider. */
 internal fun shareMmsAttachment(
     context: Context,
@@ -255,26 +261,7 @@ internal fun shareMmsAttachment(
 ) {
     val shared =
         runCatching {
-            val dir = File(context.cacheDir, SHARED_DIR).apply { mkdirs() }
-            val shareName =
-                if (attachment.isImage) {
-                    galleryFileName(attachment)
-                } else {
-                    attachment.fileName
-                        .substringAfterLast('/')
-                        .trim()
-                        .ifBlank { "attachment_${attachment.partId}" }
-                }
-            val extension =
-                shareName
-                    .substringAfterLast('.', "bin")
-                    .filter(Char::isLetterOrDigit)
-                    .ifBlank { "bin" }
-            val file = File(dir, "shared_${attachment.partId}.$extension")
-            context.contentResolver.openInputStream(Uri.parse(mmsPartUri(attachment.partId)))?.use { input ->
-                file.outputStream().use { output -> input.copyTo(output) }
-            } ?: return@runCatching false
-            val uri = FileProvider.getUriForFile(context, "${context.packageName}.mmsfiles", file)
+            val uri = cacheAttachmentForShare(context, attachment) ?: return@runCatching false
             val send =
                 Intent(Intent.ACTION_SEND).apply {
                     type = attachment.contentType.ifBlank { "*/*" }
@@ -288,3 +275,60 @@ internal fun shareMmsAttachment(
         Toast.makeText(context, R.string.chat_image_share_failed, Toast.LENGTH_SHORT).show()
     }
 }
+
+/** Делится несколькими вложениями одним системным выбором (ACTION_SEND_MULTIPLE). */
+internal fun shareMmsAttachments(
+    context: Context,
+    attachments: List<MmsAttachment>,
+) {
+    if (attachments.isEmpty()) return
+    if (attachments.size == 1) {
+        shareMmsAttachment(context, attachments.first())
+        return
+    }
+    val shared =
+        runCatching {
+            val uris = ArrayList(attachments.mapNotNull { attachment -> cacheAttachmentForShare(context, attachment) })
+            if (uris.isEmpty()) return@runCatching false
+            val type = if (attachments.all { attachment -> attachment.isImage }) "image/*" else "*/*"
+            val send =
+                Intent(Intent.ACTION_SEND_MULTIPLE).apply {
+                    this.type = type
+                    putParcelableArrayListExtra(Intent.EXTRA_STREAM, uris)
+                    addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
+                }
+            context.startActivity(Intent.createChooser(send, context.getString(R.string.action_share)))
+            true
+        }.getOrDefault(false)
+    if (!shared) {
+        Toast.makeText(context, R.string.chat_image_share_failed, Toast.LENGTH_SHORT).show()
+    }
+}
+
+/** Копирует часть MMS в кэш и отдаёт безопасный FileProvider-URI для шаринга. */
+private fun cacheAttachmentForShare(
+    context: Context,
+    attachment: MmsAttachment,
+): Uri? =
+    runCatching {
+        val dir = File(context.cacheDir, SHARED_DIR).apply { mkdirs() }
+        val shareName =
+            if (attachment.isImage) {
+                galleryFileName(attachment)
+            } else {
+                attachment.fileName
+                    .substringAfterLast('/')
+                    .trim()
+                    .ifBlank { "attachment_${attachment.partId}" }
+            }
+        val extension =
+            shareName
+                .substringAfterLast('.', "bin")
+                .filter(Char::isLetterOrDigit)
+                .ifBlank { "bin" }
+        val file = File(dir, "shared_${attachment.partId}.$extension")
+        context.contentResolver.openInputStream(Uri.parse(mmsPartUri(attachment.partId)))?.use { input ->
+            file.outputStream().use { output -> input.copyTo(output) }
+        } ?: return@runCatching null
+        FileProvider.getUriForFile(context, "${context.packageName}.mmsfiles", file)
+    }.getOrNull()

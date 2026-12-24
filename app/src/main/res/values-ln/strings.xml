@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Polele</string>
     <string name="search_save_filter">Bomba filtre</string>
     <string name="search_remove_filter">Longola filtre oyo ebombami</string>
-    <string name="search_operators_hint">Ba opérateurs: uta:, ezali na:attachement, ezali:kotangama te, sima:YYYY-MM-DD, liboso:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Ba opérateurs: à partir ya:, dossier:, ezali na:attachement, ezali na:photo, ezali:etangami te, ezali:étourné, sima:YYYY-MM-DD, liboso:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Mibeko ya archive</string>
     <string name="settings_archive_rules_summary">Archive ba messages oyo ekoti na masque ya numéro to mot clé</string>
     <string name="archive_rules_title">Mibeko ya archive</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Compresser ba photos ya kala ya MMS</string>
     <string name="settings_auto_compress_summary">Mbala moko na mokolo, zongela code ya ba photos na MMS ya mikolo koleka 30 lokola ba JPEG ya mike</string>
     <string name="storage_chat_photos">Ba photos: %1$d · %2$s (ekoki kozala compressé)</string>
+    <string name="archive_search_hint">Boluka na archive</string>
+    <string name="archive_search_empty">Eloko moko te ezwami na archive</string>
+    <string name="trash_clear_all">Poubelle ya pamba</string>
+    <string name="trash_clear_confirm_title">Poubelle ya pamba?</string>
+    <string name="trash_clear_confirm_text">Ba chats nionso oyo elongolami ekolongolama libela. Bakoki kozongisama te.</string>
+    <string name="trash_clear_confirm">Mpamba</string>
+    <string name="trash_cleared">Balongolaki bosɔtɔ</string>
+    <string name="media_save_selected">Bomba na galerie</string>
+    <string name="media_saved_count">Ba photos oyo ebombami: %1$d</string>
+    <string name="media_save_failed">Ekokaki kobomba ba photos te</string>
+    <string name="notification_channel_backup">Ba rappels ya sauvegarde</string>
+    <string name="notification_backup_title">Backup esili koleka</string>
+    <string name="notification_backup_overdue_text">Sauvegarde ya sika te mpo na mikolo %1$d. Talá dossier mpe ba paramètres ya sauvegarde.</string>
+    <string name="notification_backup_failed_text">Meka ya suka ya kosala sauvegarde elongaki te. Tala dossier mpe esika ya ofele.</string>
+    <string name="repeat_weekdays">Mikolo ya pɔsɔ</string>
 </resources>

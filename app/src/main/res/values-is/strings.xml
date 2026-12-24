@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Hreinsa</string>
     <string name="search_save_filter">Vista síu</string>
     <string name="search_remove_filter">Fjarlægðu vistaða síu</string>
-    <string name="search_operators_hint">Rekstraraðilar: frá:, hefur:viðhengi, er:ólesið, eftir:ÁÁÁÁ-MM-DD, fyrir:ÁÁÁÁ-MM-DD</string>
+    <string name="search_operators_hint">Rekstraraðilar: frá:, mappa:, hefur:viðhengi, hefur:mynd, er:ólesin, er:stjörnumerkt, eftir:ÁÁÁÁ-MM-DD, fyrir:ÁÁÁÁ-MM-DD</string>
     <string name="settings_archive_rules_title">Skjalasafnsreglur</string>
     <string name="settings_archive_rules_summary">Geymdu komandi skilaboð í geymslu eftir númeragrímu eða lykilorði</string>
     <string name="archive_rules_title">Skjalasafnsreglur</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Þjappaðu gömlum MMS myndum</string>
     <string name="settings_auto_compress_summary">Einu sinni á dag skaltu endurkóða myndir í MMS eldri en 30 dögum sem minni JPEG myndir</string>
     <string name="storage_chat_photos">Myndir: %1$d · %2$s (hægt að þjappa saman)</string>
+    <string name="archive_search_hint">Leita í skjalasafni</string>
+    <string name="archive_search_empty">Ekkert fannst í skjalasafninu</string>
+    <string name="trash_clear_all">Tæma ruslið</string>
+    <string name="trash_clear_confirm_title">Tæma ruslið?</string>
+    <string name="trash_clear_confirm_text">Öll eytt spjall verður fjarlægð varanlega. Það er ekki hægt að endurheimta þær.</string>
+    <string name="trash_clear_confirm">Tómt</string>
+    <string name="trash_cleared">Ruslið hreinsað</string>
+    <string name="media_save_selected">Vista í myndasafni</string>
+    <string name="media_saved_count">Vistaðar myndir: %1$d</string>
+    <string name="media_save_failed">Ekki tókst að vista myndir</string>
+    <string name="notification_channel_backup">Áminningar um öryggisafrit</string>
+    <string name="notification_backup_title">Öryggisafritun er úrelt</string>
+    <string name="notification_backup_overdue_text">Ekkert nýtt öryggisafrit í %1$d daga. Athugaðu möppuna og öryggisafritsstillingarnar.</string>
+    <string name="notification_backup_failed_text">Síðasta varatilraun mistókst. Athugaðu möppuna og laus pláss.</string>
+    <string name="repeat_weekdays">Virka daga</string>
 </resources>

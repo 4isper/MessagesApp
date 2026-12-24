@@ -34,6 +34,7 @@ import java.util.UUID
 @Inject
 @SingleIn(AppScope::class)
 @ContributesBinding(AppScope::class)
+@Suppress("TooManyFunctions") // Осознанно: операции корзины и служебный разбор её файлов в одном месте.
 class TrashRepositoryImpl(
     context: Context,
     private val conversations: ConversationRepository,
@@ -113,6 +114,15 @@ class TrashRepositoryImpl(
     override suspend fun remove(id: String) =
         withContext(Dispatchers.IO) {
             fileOf(id)?.delete()
+            state.value = readEntries()
+        }
+
+    override suspend fun removeAll() =
+        withContext(Dispatchers.IO) {
+            directory
+                .listFiles { file -> file.isFile && file.name.endsWith(SUFFIX) }
+                .orEmpty()
+                .forEach { file -> file.delete() }
             state.value = readEntries()
         }
 

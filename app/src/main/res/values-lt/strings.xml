@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Aišku</string>
     <string name="search_save_filter">Išsaugoti filtrą</string>
     <string name="search_remove_filter">Pašalinti išsaugotą filtrą</string>
-    <string name="search_operators_hint">Operatoriai: nuo:, turi:priedas, yra:neskaitytas, po:MMMM-MM-DD, prieš:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Operatoriai: iš:, aplankas:, turi:priedas, turi:nuotrauka, yra:neskaitytas, yra:žvaigždute, po:MMMM-MM-DD, prieš:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Archyvo taisyklės</string>
     <string name="settings_archive_rules_summary">Archyvuokite gaunamus pranešimus pagal numerio kaukę arba raktinį žodį</string>
     <string name="archive_rules_title">Archyvo taisyklės</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Suspausti senas MMS nuotraukas</string>
     <string name="settings_auto_compress_summary">Kartą per dieną iš naujo užkoduokite nuotraukas MMS, senesnes nei 30 dienų, kaip mažesnius JPEG</string>
     <string name="storage_chat_photos">Nuotraukos: %1$d · %2$s (galima suspausti)</string>
+    <string name="archive_search_hint">Ieškoti archyve</string>
+    <string name="archive_search_empty">Archyve nieko nerasta</string>
+    <string name="trash_clear_all">Ištuštinti šiukšliadėžę</string>
+    <string name="trash_clear_confirm_title">Tuščia šiukšliadėžė?</string>
+    <string name="trash_clear_confirm_text">Visi ištrinti pokalbiai bus pašalinti visam laikui. Jų negalima atkurti.</string>
+    <string name="trash_clear_confirm">Tuščia</string>
+    <string name="trash_cleared">Šiukšliadėžė išvalyta</string>
+    <string name="media_save_selected">Išsaugoti galerijoje</string>
+    <string name="media_saved_count">Išsaugotos nuotraukos: %1$d</string>
+    <string name="media_save_failed">Nepavyko išsaugoti nuotraukų</string>
+    <string name="notification_channel_backup">Atsarginiai priminimai</string>
+    <string name="notification_backup_title">Atsarginė kopija yra pasenusi</string>
+    <string name="notification_backup_overdue_text">%1$d dienų nėra naujos atsarginės kopijos. Patikrinkite aplanko ir atsarginės kopijos nustatymus.</string>
+    <string name="notification_backup_failed_text">Paskutinis bandymas sukurti atsarginę kopiją nepavyko. Patikrinkite aplanką ir laisvą vietą.</string>
+    <string name="repeat_weekdays">Darbo dienomis</string>
 </resources>

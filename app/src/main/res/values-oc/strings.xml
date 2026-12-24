@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Clar</string>
     <string name="search_save_filter">Enregistrar lo filtre</string>
     <string name="search_remove_filter">Suprimir lo filtre enregistrat</string>
-    <string name="search_operators_hint">Operators: dempuèi:, a:annèxa, es:non legit, après:AAAA-MM-DD, abans:AAAA-MM-DD</string>
+    <string name="search_operators_hint">Operators: dempuèi:, dorsièr:, a:junch, a:fòto, es:non legit, es:estelat, après:AAAA-MM-DD, abans:AAAA-MM-DD</string>
     <string name="settings_archive_rules_title">Règlas d\'archiu</string>
     <string name="settings_archive_rules_summary">Archivar los messatges entrants per masca numerica o mot clau</string>
     <string name="archive_rules_title">Règlas d\'archiu</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Comprimir las fòtos MMS ancianas</string>
     <string name="settings_auto_compress_summary">Un còp per jorn, tornatz encodar las fòtos dins MMS mai ancianas que 30 jorns coma de JPEG mai pichons</string>
     <string name="storage_chat_photos">Fòtos: %1$d · %2$s (pòt èsser comprimit)</string>
+    <string name="archive_search_hint">Archiu de recèrca</string>
+    <string name="archive_search_empty">Res trobat dins l\'archiu</string>
+    <string name="trash_clear_all">Voidar l\'escobilhièr</string>
+    <string name="trash_clear_confirm_title">L\'escobilhièr vuèg?</string>
+    <string name="trash_clear_confirm_text">Totes los chats suprimits seràn suprimits definitivament. Pòdon pas èsser restaurats.</string>
+    <string name="trash_clear_confirm">Vuèg</string>
+    <string name="trash_cleared">Las escobilhas netejadas</string>
+    <string name="media_save_selected">Enregistrar dins la galariá</string>
+    <string name="media_saved_count">Fòtos enregistradas : %1$d</string>
+    <string name="media_save_failed">Poguèt pas enregistrar de fòtos</string>
+    <string name="notification_channel_backup">Rapèls de salvament</string>
+    <string name="notification_backup_title">La salvagarda es obsoleta</string>
+    <string name="notification_backup_overdue_text">Cap de còpia de seguretat novèl pendent %1$d jorns. Verificatz lo dorsièr e los paramètres de sauvagarda.</string>
+    <string name="notification_backup_failed_text">La darrièra temptativa de sauvagarda a fracassat. Verificatz lo dorsièr e l\'espaci liure.</string>
+    <string name="repeat_weekdays">Jorns de setmana</string>
 </resources>

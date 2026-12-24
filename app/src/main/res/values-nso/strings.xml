@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Tloša</string>
     <string name="search_save_filter">Boloka filtara</string>
     <string name="search_remove_filter">Tlosa sefa se bolokilwego</string>
-    <string name="search_operators_hint">Badiriši: go tšwa go:, e na le:sehlomathišo, ke:ga se ya balwa, ka morago ga:YYYY-MM-DD, pele:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Badiriši: go tšwa go:, foltara:, e na le:sehlomathišo, e na le:senepe, ke:ga se ya balwa, e:naledi, ka morago ga:YYYY-MM-DD, pele:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Melawana ya polokelo</string>
     <string name="settings_archive_rules_summary">Boloka melaetša ye e tsenago ka mask ya dinomoro goba lentšu la bohlokwa</string>
     <string name="archive_rules_title">Melawana ya polokelo</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Compress khale MMS difoto</string>
     <string name="settings_auto_compress_summary">Gatee ka letšatši, khoutu gape dinepe ka go MMS ya kgale go feta matšatši a 30 bjalo ka di-JPEG tše nnyane</string>
     <string name="storage_chat_photos">Photos: %1$d · %2$s (can be compressed)</string>
+    <string name="archive_search_hint">Batla polokelo</string>
+    <string name="archive_search_empty">Ga go selo seo se hweditšwego ka gare ga polokelo ya ditaba</string>
+    <string name="trash_clear_all">Ditlakala tše di se nago selo</string>
+    <string name="trash_clear_confirm_title">Ditlakala tše di se nago selo?</string>
+    <string name="trash_clear_confirm_text">Dipoledišano ka moka tše di phumotšwego di tla tlošwa sa ruri. Di ka se tsošološwe.</string>
+    <string name="trash_clear_confirm">Se nago selo</string>
+    <string name="trash_cleared">Ditlakala di ile tša hlwekišwa</string>
+    <string name="media_save_selected">Boloka go gallery</string>
+    <string name="media_saved_count">Difoto tše di bolokilwego: %1$d</string>
+    <string name="media_save_failed">Ga se ya kgona go boloka dinepe</string>
+    <string name="notification_channel_backup">Dikgopotšo tša bekapo</string>
+    <string name="notification_backup_title">Backup e fetilwe ke nako</string>
+    <string name="notification_backup_overdue_text">Ga go na bekapo ye mpsha ya matšatši a %1$d. Hlahloba foltara le di-setting tsa bekapo.</string>
+    <string name="notification_backup_failed_text">Boiteko bja mafelelo bja go dira bekapo bo paletšwe. Hlahloba foltara le sebaka sa mahala.</string>
+    <string name="repeat_weekdays">Matšatši a beke</string>
 </resources>

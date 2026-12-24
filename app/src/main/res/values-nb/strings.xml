@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Klar</string>
     <string name="search_save_filter">Lagre filter</string>
     <string name="search_remove_filter">Fjern lagret filter</string>
-    <string name="search_operators_hint">Operatører: fra:, har:vedlegg, er:ulest, etter:ÅÅÅÅ-MM-DD, før:ÅÅÅÅ-MM-DD</string>
+    <string name="search_operators_hint">Operatører: fra:, mappe:, har:vedlegg, har:bilde, er:ulest, er:stjernemerket, etter:ÅÅÅÅ-MM-DD, før:ÅÅÅÅ-MM-DD</string>
     <string name="settings_archive_rules_title">Arkivregler</string>
     <string name="settings_archive_rules_summary">Arkiver innkommende meldinger etter nummermaske eller nøkkelord</string>
     <string name="archive_rules_title">Arkivregler</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Komprimer gamle MMS-bilder</string>
     <string name="settings_auto_compress_summary">En gang om dagen, omkode bilder i MMS eldre enn 30 dager som mindre JPEG-er</string>
     <string name="storage_chat_photos">Bilder: %1$d · %2$s (kan komprimeres)</string>
+    <string name="archive_search_hint">Søk i arkiv</string>
+    <string name="archive_search_empty">Ingenting funnet i arkivet</string>
+    <string name="trash_clear_all">Tøm søppel</string>
+    <string name="trash_clear_confirm_title">Tømme søppel?</string>
+    <string name="trash_clear_confirm_text">Alle slettede chatter vil bli fjernet permanent. De kan ikke gjenopprettes.</string>
+    <string name="trash_clear_confirm">Tømme</string>
+    <string name="trash_cleared">Søppel tømt</string>
+    <string name="media_save_selected">Lagre i galleriet</string>
+    <string name="media_saved_count">Lagrede bilder: %1$d</string>
+    <string name="media_save_failed">Kunne ikke lagre bildene</string>
+    <string name="notification_channel_backup">Sikkerhetskopiering påminnelser</string>
+    <string name="notification_backup_title">Sikkerhetskopiering er utdatert</string>
+    <string name="notification_backup_overdue_text">Ingen ny sikkerhetskopi på %1$d dager. Sjekk mappe- og sikkerhetskopieringsinnstillingene.</string>
+    <string name="notification_backup_failed_text">Det siste sikkerhetskopieringsforsøket mislyktes. Sjekk mappen og ledig plass.</string>
+    <string name="repeat_weekdays">Hverdager</string>
 </resources>

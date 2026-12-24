@@ -39,6 +39,8 @@ class PruneOrphanChatDataUseCaseTest {
 
         override suspend fun remove(id: String) = Unit
 
+        override suspend fun removeAll() = Unit
+
         override suspend fun prune(nowMillis: Long) = Unit
     }
 

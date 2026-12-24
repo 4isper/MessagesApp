@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Сэзь</string>
     <string name="search_save_filter">Сохранить фильтр .</string>
     <string name="search_remove_filter">Лэдзны видзан фильтр .</string>
-    <string name="search_operators_hint">Операторъяс: из:, эм:приложение, эм:нечитанный, бӧрын:ГГГГ-ММ-ДД, водзын:ГГГГ-ММ-ДД</string>
+    <string name="search_operators_hint">Операторъяс: из:, папка:, эм:вложение, эм:фото, абу:лыддьӧма, эм:звездаӧн, бӧрын:ГГГ-ММ-ДД, водзын:ГГГ-ММ-ДД</string>
     <string name="settings_archive_rules_title">Архив правилӧяс .</string>
     <string name="settings_archive_rules_summary">Архивируйтны пырысь юӧръяс лыдпас маска либӧ ключевӧй кыв серти .</string>
     <string name="archive_rules_title">Архив правилӧяс .</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Сжимать важ ММС фотояс .</string>
     <string name="settings_auto_compress_summary">Луннас ӧтчыд выльысь кодйӧй 30 лунысь важджык ММС-ын фотояссӧ ичӧтджык JPEG-ясӧн .</string>
     <string name="storage_chat_photos">Снимокъяс: %1$d · %2$s (позьӧ ӧтувтны)</string>
+    <string name="archive_search_hint">Корсь архивысь .</string>
+    <string name="archive_search_empty">Архивысь нинӧм эз аддзыны .</string>
+    <string name="trash_clear_all">Пуста мусор</string>
+    <string name="trash_clear_confirm_title">Пуста мусор?</string>
+    <string name="trash_clear_confirm_text">Став бырӧдӧм чатъяссӧ бырӧдасны помтӧг. Найӧс оз позь восстановитны.</string>
+    <string name="trash_clear_confirm">Тыртӧм</string>
+    <string name="trash_cleared">Мусор бырӧдӧм .</string>
+    <string name="media_save_selected">Сохранить галереяӧ .</string>
+    <string name="media_saved_count">Снимокъяс: %1$d</string>
+    <string name="media_save_failed">Снимокъяссӧ эз вермы видзны .</string>
+    <string name="notification_channel_backup">Резервнӧй казьтылӧмъяс .</string>
+    <string name="notification_backup_title">Резервнӧй копияыс важмӧма .</string>
+    <string name="notification_backup_overdue_text">%1$d лун кежлӧ выль резервнӧй копия абу. Прӧверитӧй папка да резервнӧй копия лӧсьӧдӧм.</string>
+    <string name="notification_backup_failed_text">Бӧръя резервнӧй попыткаыс эз артмы. Прӧверитӧй папка да вольнӧй места.</string>
+    <string name="repeat_weekdays">Вежон лунъяс</string>
 </resources>

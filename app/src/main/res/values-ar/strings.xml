@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">واضح</string>
     <string name="search_save_filter">حفظ الفلتر</string>
     <string name="search_remove_filter">قم بإزالة الفلتر المحفوظ</string>
-    <string name="search_operators_hint">عوامل التشغيل: من:، تحتوي على: مرفق، هي: غير مقروءة، بعد: YYYY-MM-DD، قبل: YYYY-MM-DD</string>
+    <string name="search_operators_hint">عوامل التشغيل: من:، المجلد:، به: مرفق، به: صورة، هو: غير مقروء، هو: مميز بنجمة، بعد: YYYY-MM-DD، قبل: YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">قواعد الأرشفة</string>
     <string name="settings_archive_rules_summary">أرشفة الرسائل الواردة عن طريق قناع الرقم أو الكلمة الرئيسية</string>
     <string name="archive_rules_title">قواعد الأرشفة</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">ضغط صور رسائل الوسائط المتعددة القديمة</string>
     <string name="settings_auto_compress_summary">Once a day, re-encode photos in MMS older than 30 days as smaller JPEGs</string>
     <string name="storage_chat_photos">الصور: %1$d · %2$s (يمكن ضغطها)</string>
+    <string name="archive_search_hint">أرشيف البحث</string>
+    <string name="archive_search_empty">Nothing found in the archive</string>
+    <string name="trash_clear_all">سلة المهملات فارغة</string>
+    <string name="trash_clear_confirm_title">سلة المهملات فارغة؟</string>
+    <string name="trash_clear_confirm_text">All deleted chats will be removed permanently. لا يمكن استعادتها.</string>
+    <string name="trash_clear_confirm">فارغ</string>
+    <string name="trash_cleared">تم مسح المهملات</string>
+    <string name="media_save_selected">حفظ في المعرض</string>
+    <string name="media_saved_count">الصور المحفوظة: %1$d</string>
+    <string name="media_save_failed">تعذر حفظ الصور</string>
+    <string name="notification_channel_backup">تذكيرات النسخ الاحتياطي</string>
+    <string name="notification_backup_title">النسخ الاحتياطي قديم</string>
+    <string name="notification_backup_overdue_text">No new backup for %1$d days. Check the folder and backup settings.</string>
+    <string name="notification_backup_failed_text">The last backup attempt failed. Check the folder and free space.</string>
+    <string name="repeat_weekdays">أيام الأسبوع</string>
 </resources>

@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">खाली गर्नुहोस्</string>
     <string name="search_save_filter">फिल्टर बचत गर्नुहोस्</string>
     <string name="search_remove_filter">सुरक्षित फिल्टर हटाउनुहोस्</string>
-    <string name="search_operators_hint">अपरेटरहरू: बाट:, छ: संलग्न, हो: नपढिएको, पछि:YYYY-MM-DD, अघि:YYYY-MM-DD</string>
+    <string name="search_operators_hint">अपरेटरहरू: बाट:, फोल्डर:, छ:संलग्नक, छ:फोटो, हो:पढिएको, ताराङ्कित, पछि:YYYY-MM-DD, अघि:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">अभिलेख नियमहरू</string>
     <string name="settings_archive_rules_summary">नम्बर मास्क वा किवर्ड द्वारा आगमन सन्देशहरू संग्रह गर्नुहोस्</string>
     <string name="archive_rules_title">अभिलेख नियमहरू</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">पुराना MMS फोटोहरू कम्प्रेस गर्नुहोस्</string>
     <string name="settings_auto_compress_summary">दिनको एक पटक, MMS मा 30 दिन भन्दा पुराना तस्बिरहरू साना JPEG को रूपमा पुन: इन्कोड गर्नुहोस्</string>
     <string name="storage_chat_photos">तस्बिरहरू: %1$d · %2$s (कम्प्रेस गर्न सकिन्छ)</string>
+    <string name="archive_search_hint">अभिलेख खोज्नुहोस्</string>
+    <string name="archive_search_empty">अभिलेखमा केही फेला परेन</string>
+    <string name="trash_clear_all">खाली रद्दीटोकरी</string>
+    <string name="trash_clear_confirm_title">रद्दीटोकरी खाली गर्ने?</string>
+    <string name="trash_clear_confirm_text">सबै मेटाइएका च्याटहरू स्थायी रूपमा हटाइनेछन्। तिनीहरू पुनर्स्थापित गर्न सकिँदैन।</string>
+    <string name="trash_clear_confirm">खाली</string>
+    <string name="trash_cleared">रद्दीटोकरी खाली गरियो</string>
+    <string name="media_save_selected">ग्यालरीमा बचत गर्नुहोस्</string>
+    <string name="media_saved_count">सुरक्षित गरिएका तस्बिरहरू: %1$d</string>
+    <string name="media_save_failed">फोटोहरू सुरक्षित गर्न सकिएन</string>
+    <string name="notification_channel_backup">ब्याकअप रिमाइन्डरहरू</string>
+    <string name="notification_backup_title">ब्याकअपको म्याद सकिएको छ</string>
+    <string name="notification_backup_overdue_text">%1$d दिनको लागि कुनै नयाँ ब्याकअप छैन। फोल्डर र ब्याकअप सेटिङहरू जाँच गर्नुहोस्।</string>
+    <string name="notification_backup_failed_text">पछिल्लो ब्याकअप प्रयास असफल भयो। फोल्डर र खाली ठाउँ जाँच गर्नुहोस्।</string>
+    <string name="repeat_weekdays">हप्ताका दिनहरू</string>
 </resources>

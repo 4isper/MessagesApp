@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Imaarpoq</string>
     <string name="search_save_filter">Filterimik annaasaqarit</string>
     <string name="search_remove_filter">Filteri toqqarneqarsimasoq peerlugu</string>
-    <string name="search_operators_hint">Ingerlatsisut: fra:, peqarpoq:ilanngussaq, tassaavoq:atuarneqanngilaq, kingorna:AAAA-MM-DD, sioqqullugu:AAAA-MM-DD</string>
+    <string name="search_operators_hint">Ingerlatsisut: fra:, mappe:, peqarpoq:ilanngussaq, peqarpoq:foto, tassaavoq:atuarneqanngilaq, tassaavoq:stjerne, efter:ÅGY-MM-DD, sioqqullugu:ÅGY-MM-DD</string>
     <string name="settings_archive_rules_title">Arkivimut malittarisassat</string>
     <string name="settings_archive_rules_summary">Allakkat isertitat nummermask imaluunniit oqaatsit pingaarnerit atorlugit arkiveruk</string>
     <string name="archive_rules_title">Arkivimut malittarisassat</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">MMS-imi assit qangarnisat komprimererlugit</string>
     <string name="settings_auto_compress_summary">Ullormut ataasiaannarluni MMS-imi assit ullut 30-t sinnerlugit utoqqaanerusut JPEG-inik minnerusunik kodeqartassapput</string>
     <string name="storage_chat_photos">Assit: %1$d · %2$s (komprimereqarsinnaavoq)</string>
+    <string name="archive_search_hint">Arkivimi ujaasineq</string>
+    <string name="archive_search_empty">Arkivimi nassaartoqanngilaq</string>
+    <string name="trash_clear_all">Eqqakkanik imaqanngitsoq</string>
+    <string name="trash_clear_confirm_title">Eqqakkanik imaqanngitsoq?</string>
+    <string name="trash_clear_confirm_text">Chat-it piiarneqartut tamarmik piujuartumik piiarneqassapput. Taakku taarserneqarsinnaanngillat.</string>
+    <string name="trash_clear_confirm">Imaqanngilaq</string>
+    <string name="trash_cleared">Eqqakkanik piiaasoqarpoq</string>
+    <string name="media_save_selected">Gallerimut allattorlugu</string>
+    <string name="media_saved_count">Assit annaaneqarsimasut: %1$d</string>
+    <string name="media_save_failed">Assit allattorsinnaanngilai</string>
+    <string name="notification_channel_backup">Eqqaatissiissutit sillimmasiissutit</string>
+    <string name="notification_backup_title">Backup nutaajunngilaq</string>
+    <string name="notification_backup_overdue_text">Ullut %1$d-t nutaamik sillimmasiissuteqanngilaq. Mappe aamma backup-ip inissititerneqarnera misissoruk.</string>
+    <string name="notification_backup_failed_text">Sillimmasiisarneq kingulleq iluatsinngilaq. Mappe aamma inissaq akeqanngitsoq misissukkit.</string>
+    <string name="repeat_weekdays">Sapaatip akunnerani</string>
 </resources>

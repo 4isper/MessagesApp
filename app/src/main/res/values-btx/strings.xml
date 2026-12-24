@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Terang</string>
     <string name="search_save_filter">Simpan saringan</string>
     <string name="search_remove_filter">Hapus filter si enggo isimpan .</string>
-    <string name="search_operators_hint">Operator: mulai:, lit:lampiren, enggo:lenga ioge, kenca:TAA-MM-DD, ope:TAA-MM-DD</string>
+    <string name="search_operators_hint">Operator: i bas:, map:, lit:lampiren, lit:foto, la:ioge, lit:ibintangi, kenca:TAA-MM-DD, ope:TAA-MM-DD</string>
     <string name="settings_archive_rules_title">Aturan arsip .</string>
     <string name="settings_archive_rules_summary">Arsipken pesan si masuk alu topeng nomor ntah pe kata kunci .</string>
     <string name="archive_rules_title">Aturan arsip .</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Kompres foto MMS si ndekah .</string>
     <string name="settings_auto_compress_summary">Sekali sada wari, encode mulihi foto i bas MMS si lebih 30 wari jadi JPEG si lebih kitik .</string>
     <string name="storage_chat_photos">Foto: %1$d · %2$s (banci ikompres)</string>
+    <string name="archive_search_hint">Daramilah arsip</string>
+    <string name="archive_search_empty">La lit si idat i bas arsip .</string>
+    <string name="trash_clear_all">Sampah si kosong</string>
+    <string name="trash_clear_confirm_title">Sampah si kosong?</string>
+    <string name="trash_clear_confirm_text">Kerina chat si nggo ihapus e ihapus secara permanen. La banci iulihken kalak e.</string>
+    <string name="trash_clear_confirm">Kosong</string>
+    <string name="trash_cleared">Sampah enggo ibersihken</string>
+    <string name="media_save_selected">Simpan ku galeri .</string>
+    <string name="media_saved_count">Foto si enggo isimpan: %1$d</string>
+    <string name="media_save_failed">La banci isimpan foto</string>
+    <string name="notification_channel_backup">Persinget cadangan .</string>
+    <string name="notification_backup_title">Cadangan enggo ketinggalan jaman .</string>
+    <string name="notification_backup_overdue_text">La lit cadangan si mbaru i bas %1$d wari. Perdiateken pengaturen folder ras cadangan.</string>
+    <string name="notification_backup_failed_text">Usaha cadangan si terakhir gagal. Periksa folder ras ingan si kosong.</string>
+    <string name="repeat_weekdays">Wari minggu</string>
 </resources>

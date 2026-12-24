@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Hesakã</string>
     <string name="search_save_filter">Oñongatu filtro</string>
     <string name="search_remove_filter">Ojepe’a filtro oñeñongatúva</string>
-    <string name="search_operators_hint">Operador-kuéra:: guive, oguereko:adjunto, haꞌe:noñemoñeꞌeiva, rire:YYYY-MM-DD, mboyve:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Operadores: guive:, carpeta:, oguereko:adjunto, oguereko:ta’anga, ha’e:noñemoñe’ẽiva, ha’e:mbyjajere, rire:YYYY-MM-DD, mboyve:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Umi regla archivo rehegua</string>
     <string name="settings_archive_rules_summary">Eñongatu marandu oúva número máscara térã ñe’ẽ clave rupive</string>
     <string name="archive_rules_title">Umi regla archivo rehegua</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Oñembohysýi ta\'anga MMS tuja</string>
     <string name="settings_auto_compress_summary">Peteĩ jey peteĩ árape, ecodifica jey taꞌãngamýi MMS-pe itujavéva 30 áragui JPEG michĩvéva ramo</string>
     <string name="storage_chat_photos">Ta\'ãngamýi: %1$d · %2$s (ikatúva oñembohyru)</string>
+    <string name="archive_search_hint">Ojeheka archivo</string>
+    <string name="archive_search_empty">Mba’eve ndojejuhúi archivo-pe</string>
+    <string name="trash_clear_all">Basura vacía</string>
+    <string name="trash_clear_confirm_title">¿Basura vacía?</string>
+    <string name="trash_clear_confirm_text">Opaite chat oñembogueva’ekue ojeipe’áta tapiaite g̃uarã. Ndaikatúi ojerrestaura hikuái.</string>
+    <string name="trash_clear_confirm">Nandi</string>
+    <string name="trash_cleared">Basura oñembogue</string>
+    <string name="media_save_selected">Eñongatu galería-pe</string>
+    <string name="media_saved_count">Ta’ãngamýi oñeñongatúva: %1$d</string>
+    <string name="media_save_failed">Ndaikatúi oñongatu ta\'ãngamýi</string>
+    <string name="notification_channel_backup">Mandu’arã jekopytyjoja rehegua</string>
+    <string name="notification_backup_title">Pe copia de seguridad ndojepuruvéima</string>
+    <string name="notification_backup_overdue_text">Ndaipóri jekopytyjoja pyahu %1$d ára pukukue. Ehecháke pe kundaha ha jekopytyjoja ñemboheko.</string>
+    <string name="notification_backup_failed_text">Pe ñeha’ã paha ojejapo hag̃ua copia de seguridad ndoikói. Ehecháke pe carpeta ha espacio libre.</string>
+    <string name="repeat_weekdays">Arapokõindy ára</string>
 </resources>

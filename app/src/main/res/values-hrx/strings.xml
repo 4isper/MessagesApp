@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Taytlich</string>
     <string name="search_save_filter">Filter spaare</string>
     <string name="search_remove_filter">Entfernt tas kexpaartne filter</string>
-    <string name="search_operators_hint">Operatoren: fon:, hot:aanhang, is:unkeleest, noo:AAAA-MM-DD, foer:AAAA-MM-DD</string>
+    <string name="search_operators_hint">Operatoren: von:, folder:, hat:anhang, hat:foto, is:unleest, is:stern, nach:AAÀ-MM-DD, foer:AAË-MM-DD</string>
     <string name="settings_archive_rules_title">Arkiif reekele</string>
     <string name="settings_archive_rules_summary">Arkiwiire ti inkomëste pekhantmachunge torich numer mask orer xloswort .</string>
     <string name="archive_rules_title">Arkiif reekele</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Komprimiire alte MMS-fotos</string>
     <string name="settings_auto_compress_summary">Een mool im taach, tuu ti pilter in MMS woo mee wii 30 taache alt sin, wii kleenere JPEGs noch mool kotiire .</string>
     <string name="storage_chat_photos">Fotos: %1$d · %2$s (kann komprimiirt wëre)</string>
+    <string name="archive_search_hint">Arkiif suuche</string>
+    <string name="archive_search_empty">Niks im arxiif kefun</string>
+    <string name="trash_clear_all">Leere xpots</string>
+    <string name="trash_clear_confirm_title">Leere xpots?</string>
+    <string name="trash_clear_confirm_text">Al ti auslënter wërter wëre permanënt wëch ketuun. Tii khëne nët tsurik kenom wëre.</string>
+    <string name="trash_clear_confirm">Leyer</string>
+    <string name="trash_cleared">Trash wech xafe</string>
+    <string name="media_save_selected">Xpaar in te galerii</string>
+    <string name="media_saved_count">Kexpaartne fotos: %1$d</string>
+    <string name="media_save_failed">Konnt net ti fotos xpaare</string>
+    <string name="notification_channel_backup">Sicherheets erinerunge</string>
+    <string name="notification_backup_title">Sicherheits is uitgedatt</string>
+    <string name="notification_backup_overdue_text">Keen nay backup fer %1$d taache. Kuk ti instellunge fon te folter un fon te sicherheet.</string>
+    <string name="notification_backup_failed_text">Te letste xpanungs fersuuchung is ferloer kang. Kuk ti folter un ti fray plats.</string>
+    <string name="repeat_weekdays">Woche taache</string>
 </resources>

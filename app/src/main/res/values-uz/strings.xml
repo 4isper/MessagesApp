@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Tozalash</string>
     <string name="search_save_filter">Filtrni saqlash</string>
     <string name="search_remove_filter">Saqlangan filtrni olib tashlang</string>
-    <string name="search_operators_hint">Operatorlar: dan:, bor:ilova, is:o\'qilmagan, keyin:YYYY-AA-KK, oldin:YYYY-AA-KK</string>
+    <string name="search_operators_hint">Operatorlar: dan:, papka:, bor:ilova, bor:foto, is:o\'qilmagan, is:yulduzcha, keyin:YYYY-AA-KK, oldin:YYYY-AA-KK</string>
     <string name="settings_archive_rules_title">Arxiv qoidalari</string>
     <string name="settings_archive_rules_summary">Kiruvchi xabarlarni raqam niqobi yoki kalit so\'z bo\'yicha arxivlash</string>
     <string name="archive_rules_title">Arxiv qoidalari</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Eski MMS rasmlarini siqish</string>
     <string name="settings_auto_compress_summary">Kuniga bir marta MMS formatidagi 30 kundan ortiq eski rasmlarni kichikroq JPEG formatida qayta kodlang</string>
     <string name="storage_chat_photos">Rasmlar: %1$d · %2$s (siqilishi mumkin)</string>
+    <string name="archive_search_hint">Arxivni qidirish</string>
+    <string name="archive_search_empty">Arxivda hech narsa topilmadi</string>
+    <string name="trash_clear_all">Chiqindini bo\'shatish</string>
+    <string name="trash_clear_confirm_title">Chiqindi bo\'shatilsinmi?</string>
+    <string name="trash_clear_confirm_text">Barcha oʻchirilgan chatlar butunlay oʻchirib tashlanadi. Ularni qayta tiklash mumkin emas.</string>
+    <string name="trash_clear_confirm">Bo\'sh</string>
+    <string name="trash_cleared">Chiqindi tozalandi</string>
+    <string name="media_save_selected">Galereyaga saqlash</string>
+    <string name="media_saved_count">Saqlangan suratlar: %1$d</string>
+    <string name="media_save_failed">Suratlarni saqlab bo‘lmadi</string>
+    <string name="notification_channel_backup">Eslatmalarni zaxiralash</string>
+    <string name="notification_backup_title">Zaxira nusxasi eskirgan</string>
+    <string name="notification_backup_overdue_text">%1$d kun davomida yangi zaxira nusxasi yo‘q. Jild va zaxira sozlamalarini tekshiring.</string>
+    <string name="notification_backup_failed_text">Oxirgi zahiraga urinish muvaffaqiyatsiz tugadi. Jildni va bo\'sh joyni tekshiring.</string>
+    <string name="repeat_weekdays">Hafta kunlari</string>
 </resources>

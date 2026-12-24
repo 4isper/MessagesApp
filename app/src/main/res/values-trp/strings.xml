@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Kwsap</string>
     <string name="search_save_filter">Filter no mwthangdi</string>
     <string name="search_remove_filter">Sathangjak filter no swkak di</string>
-    <string name="search_operators_hint">Samung tangnairok: ni simi:, tongo: chapjak, wngkha: porijakya, ulo: BYYYY-MM-DD, swkang: BYYYY-MM-DD</string>
+    <string name="search_operators_hint">Samung tangnairok: ni simi:, folda:, tongo: chapjak, tongo: photo, porijak ya, tongo: chwla, ulo: BYYYY-MM-DD, swkang: BYYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Archive ni kerong</string>
     <string name="settings_archive_rules_summary">Phaimani koktwma no nambar mask eba kokthai bai archive khlai di</string>
     <string name="archive_rules_title">Archive ni kerong</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">MMS ni kwmajak mangpili no chapdi</string>
     <string name="settings_auto_compress_summary">Salsa-o kaisa, 30 salni slai kwcham MMS-o photorokno JPEGs wngwi encode khlai di</string>
     <string name="storage_chat_photos">Mwtai: %1$d · %2$s (kwplaisa wngwi mano)</string>
+    <string name="archive_search_hint">Archive nai di</string>
+    <string name="archive_search_empty">Archive o mungsa phano manliya</string>
+    <string name="trash_clear_all">Kwmajak trash</string>
+    <string name="trash_clear_confirm_title">Khakchangma kwrwi?</string>
+    <string name="trash_clear_confirm_text">Joto delete khaijak chat rok no permanently no rwjaknai. Bohrok no restore khlaiwi manliya.</string>
+    <string name="trash_clear_confirm">Bukcha</string>
+    <string name="trash_cleared">Trash swkakjak kha</string>
+    <string name="media_save_selected">Galeri o tonwi di</string>
+    <string name="media_saved_count">mwthangjak mangpili: %1$d</string>
+    <string name="media_save_failed">Photorokno mwthangwi manliya</string>
+    <string name="notification_channel_backup">Backup muitu rwmani</string>
+    <string name="notification_backup_title">Backup sal kwmakha</string>
+    <string name="notification_backup_overdue_text">%1$d salni bagwi kwtal backup kwrwi. Folder ni kok no naiwi backup khai nai.</string>
+    <string name="notification_backup_failed_text">Last backup khwlaimani try wngkha. Folder no naiwi naiwi tei free jaga no naiwi nai.</string>
+    <string name="repeat_weekdays">Hapta sal</string>
 </resources>

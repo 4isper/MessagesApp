@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Hlakileng</string>
     <string name="search_save_filter">Boloka sefe</string>
     <string name="search_remove_filter">Tlosa sefe e bolokiloeng</string>
-    <string name="search_operators_hint">Basebelisi: ho tloha:, e na le:sehlomathiso, ha se:ha se baloe, kamora:YYYY-MM-DD, pele:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Liopereishene: ho tloha:, foldara:, e na le:sephutheloana, se na le:setšoantšo, ha se:ha se baloe, ke:naleli, ka morao:YYYY-MM-DD, pele:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Melao ea polokelo</string>
     <string name="settings_archive_rules_summary">Boloka melaetsa e kenang ka nomoro ea mask kapa mantsoe a bohlokoa</string>
     <string name="archive_rules_title">Melao ea polokelo</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Tobetsa linepe tsa khale tsa MMS</string>
     <string name="settings_auto_compress_summary">Hang ka letsatsi, khouta linepe hape ho MMS ea khale ho feta matsatsi a 30 joalo ka li-JPEG tse nyane</string>
     <string name="storage_chat_photos">Linepe: %1$d · %2$s (li ka hatelloa)</string>
+    <string name="archive_search_hint">Batla polokelong ea litaba</string>
+    <string name="archive_search_empty">Ha ho letho le fumanoeng polokelong ea litaba</string>
+    <string name="trash_clear_all">Hlakola lithōle</string>
+    <string name="trash_clear_confirm_title">Hlakola lithōle?</string>
+    <string name="trash_clear_confirm_text">Lipuisano tsohle tse tlositsoeng li tla tlosoa ka ho sa feleng. Li ke ke tsa khutlisoa.</string>
+    <string name="trash_clear_confirm">Ha ho letho</string>
+    <string name="trash_cleared">Matlakala a tlositswe</string>
+    <string name="media_save_selected">Boloka ho la gallery</string>
+    <string name="media_saved_count">Lifoto tse bolokiloeng: %1$d</string>
+    <string name="media_save_failed">E hlolehile ho boloka linepe</string>
+    <string name="notification_channel_backup">Likhopotso tsa bekapo</string>
+    <string name="notification_backup_title">bekapo e siiloe ke nako</string>
+    <string name="notification_backup_overdue_text">Ha ho bekapo e ncha bakeng sa matsatsi a %1$d. Sheba foldara le li-setting tsa bekapo.</string>
+    <string name="notification_backup_failed_text">Boiteko ba ho qetela bo hlolehileng bo hlolehile. Sheba foldara le sebaka sa mahala.</string>
+    <string name="repeat_weekdays">Matsatsi a beke</string>
 </resources>

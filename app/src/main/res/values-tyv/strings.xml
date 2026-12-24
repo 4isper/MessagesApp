@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Арыг-силиг</string>
     <string name="search_save_filter">Фильтрни кадагала</string>
     <string name="search_remove_filter">Камгалаттынган фильтрни үндүрер</string>
-    <string name="search_operators_hint">Операторлар::дан:, каттыжыышкынныг, номчуттунмаан, соонда:ГГГГ-ММ-ДД, мурнунда:ГГГГ-ММ-ДД</string>
+    <string name="search_operators_hint">Операторлар::, папкадан:, бар: каттыжыышкын, бар: чурук, номчуттунмаан, сылдыстарлыг, соонда:ГГГГ-ММ-ДД, мурнунда:ГГГГ-ММ-ДД</string>
     <string name="settings_archive_rules_title">Архив дүрүмнери</string>
     <string name="settings_archive_rules_summary">Кирген медээлерни дугаарлыг маска азы кол сөс-биле архивтеп алыңар</string>
     <string name="archive_rules_title">Архив дүрүмнери</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Эрги MMS чуруктарны кыскаладыр</string>
     <string name="settings_auto_compress_summary">Хүнде чаңгыс катап, 30 хонуктан эрги ММС-те чуруктарны бичии JPEG кылдыр катап кодтаар</string>
     <string name="storage_chat_photos">Чуруктар: %1$d · %2$s (кыскаладыр)</string>
+    <string name="archive_search_hint">Архивти дилеп тывар</string>
+    <string name="archive_search_empty">Архивтен чүү-даа тывылбаан</string>
+    <string name="trash_clear_all">Куруг бок</string>
+    <string name="trash_clear_confirm_title">Куруг бок бе?</string>
+    <string name="trash_clear_confirm_text">Шупту өжүрүп каан чаттар кезээ мөңгеде өжүртүнүп каар. Оларны катап тургузуп болбас.</string>
+    <string name="trash_clear_confirm">Куруг</string>
+    <string name="trash_cleared">Бокту арыглаан</string>
+    <string name="media_save_selected">Галереяже кадагалап алыңар</string>
+    <string name="media_saved_count">Камгалаттынган чуруктар: %1$d</string>
+    <string name="media_save_failed">Чуруктарны кадагалап шыдаваан</string>
+    <string name="notification_channel_backup">Резервтиг сагындырыглар</string>
+    <string name="notification_backup_title">Резервтиг копия эргижирээн</string>
+    <string name="notification_backup_overdue_text">%1$d хонук дургузунда чаа копия чок. Папканы болгаш копияның настройкаларын хынап көрүңер.</string>
+    <string name="notification_backup_failed_text">Сөөлгү камгалал оралдажыышкыны үрелген. Папканы болгаш хостуг черни хынап көрүңер.</string>
+    <string name="repeat_weekdays">Ажыл хүннери</string>
 </resources>

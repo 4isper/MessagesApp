@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Chiaro</string>
     <string name="search_save_filter">Salva filtro</string>
     <string name="search_remove_filter">Rimuovi il filtro salvato</string>
-    <string name="search_operators_hint">Operatori: da:, ha:allegato, è:non letto, dopo:AAAA-MM-GG, prima:AAAA-MM-GG</string>
+    <string name="search_operators_hint">Operatori: da:, cartella:, ha:allegato, ha:foto, è:non letto, è:speciale, dopo:AAAA-MM-GG, prima:AAAA-MM-GG</string>
     <string name="settings_archive_rules_title">Regole di archiviazione</string>
     <string name="settings_archive_rules_summary">Archivia i messaggi in arrivo per maschera numerica o parola chiave</string>
     <string name="archive_rules_title">Regole di archiviazione</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Comprimi vecchie foto MMS</string>
     <string name="settings_auto_compress_summary">Una volta al giorno, ricodifica le foto in MMS più vecchie di 30 giorni come JPEG più piccoli</string>
     <string name="storage_chat_photos">Foto: %1$d · %2$s (può essere compresso)</string>
+    <string name="archive_search_hint">Cerca nell\'archivio</string>
+    <string name="archive_search_empty">Niente trovato nell\'archivio</string>
+    <string name="trash_clear_all">Svuota spazzatura</string>
+    <string name="trash_clear_confirm_title">Svuotare la spazzatura?</string>
+    <string name="trash_clear_confirm_text">Tutte le chat cancellate verranno rimosse in modo permanente. Non possono essere ripristinati.</string>
+    <string name="trash_clear_confirm">Vuoto</string>
+    <string name="trash_cleared">Cestino ripulito</string>
+    <string name="media_save_selected">Salva nella galleria</string>
+    <string name="media_saved_count">Foto salvate: %1$d</string>
+    <string name="media_save_failed">Impossibile salvare le foto</string>
+    <string name="notification_channel_backup">Promemoria di backup</string>
+    <string name="notification_backup_title">Il backup non è aggiornato</string>
+    <string name="notification_backup_overdue_text">Nessun nuovo backup per %1$d giorni. Controlla la cartella e le impostazioni di backup.</string>
+    <string name="notification_backup_failed_text">L\'ultimo tentativo di backup non è riuscito. Controlla la cartella e lo spazio libero.</string>
+    <string name="repeat_weekdays">Giorni feriali</string>
 </resources>

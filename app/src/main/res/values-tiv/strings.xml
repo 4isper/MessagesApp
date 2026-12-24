@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Wanger</string>
     <string name="search_save_filter">Sav filta</string>
     <string name="search_remove_filter">Dugh filta u i koso la kera</string>
-    <string name="search_operators_hint">Mbatomov: hii:, ngu a:kwagh u i we sha mi, ngu:i ôr ga, ken ijime:YYYY-MM-DD, cii man:YYYY-MM-DD</string>
+    <string name="search_operators_hint">Mbatomov: hii:, foda:, ngu a:kwagh u i we sha mi, ngu a:foto, ngu:i:ôr ga, ngu:asan, ken ijime:YYYY-MM-DD, cii man:YYYY-MM-DD</string>
     <string name="settings_archive_rules_title">Atindi a koson akaa</string>
     <string name="settings_archive_rules_summary">Koso loho u u lu van la sha namba u mask shin ishember i vesen</string>
     <string name="archive_rules_title">Atindi a koson akaa</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">Kohol ufoto mba MMS mba tsev</string>
     <string name="settings_auto_compress_summary">Kwa môm ken iyange, hide nger ufoto mba ve lu ken MMS mba ve hembe ayange 30 la, ve hingir JPEG mba kiriki .</string>
     <string name="storage_chat_photos">Ufoto: %1$d · %2$s (ka i lu u a cir)</string>
+    <string name="archive_search_hint">Ker kwagh u mbayiase</string>
+    <string name="archive_search_empty">I zua a kwagh môm ken iyou i koson akaa la ga .</string>
+    <string name="trash_clear_all">I cir ikyav mbi tswamev</string>
+    <string name="trash_clear_confirm_title">Ka ikyav mbi tswamev?</string>
+    <string name="trash_clear_confirm_text">I dugh akaa a u delete la cii kera gbem sha won. Vea kera lu a tahav mbu hiden a mi ga.</string>
+    <string name="trash_clear_confirm">Gbilin</string>
+    <string name="trash_cleared">I dugh ikyav mbi tswamev kera</string>
+    <string name="media_save_selected">Sav hen ijiir i tesen akaa</string>
+    <string name="media_saved_count">Ufoto mba i koso yô: %1$d</string>
+    <string name="media_save_failed">M fatyo u koson ufoto ga</string>
+    <string name="notification_channel_backup">Akaa a umbur se</string>
+    <string name="notification_backup_title">Backup kera ngu a inja ga .</string>
+    <string name="notification_backup_overdue_text">Kwagh u he u eren sha ayange %1$d ngu ga. Nenge ase akaa a i nger ken folder la.</string>
+    <string name="notification_backup_failed_text">Kwagh u masetyô u yange nôngo ér una er yô, yange er ga. Nenge ase folder la man ijiir i i lu gbilin la.</string>
+    <string name="repeat_weekdays">Ayange a kasua</string>
 </resources>

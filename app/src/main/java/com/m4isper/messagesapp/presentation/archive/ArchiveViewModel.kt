@@ -3,15 +3,21 @@ package com.m4isper.messagesapp.presentation.archive
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.m4isper.messagesapp.domain.conversations.filterByFolder
+import com.m4isper.messagesapp.domain.conversations.filterConversations
+import com.m4isper.messagesapp.domain.conversations.folderThreadIds
 import com.m4isper.messagesapp.domain.conversations.folderUnreadCounts
+import com.m4isper.messagesapp.domain.conversations.parseSearchQuery
 import com.m4isper.messagesapp.domain.conversations.withDraftSnippets
 import com.m4isper.messagesapp.domain.model.ChatFolders
 import com.m4isper.messagesapp.domain.model.ConversationList
 import com.m4isper.messagesapp.domain.model.ConversationSummary
+import com.m4isper.messagesapp.domain.model.SearchMessageHit
 import com.m4isper.messagesapp.domain.usecase.DeleteConversationUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveChatFoldersUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveDraftsUseCase
+import com.m4isper.messagesapp.domain.usecase.ObserveStarredMessagesUseCase
+import com.m4isper.messagesapp.domain.usecase.SearchMessagesUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationArchivedUseCase
 import com.m4isper.messagesapp.presentation.common.DeleteWindow
 import com.m4isper.messagesapp.presentation.common.Loadable
@@ -20,6 +26,8 @@ import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.ContributesIntoMap
 import dev.zacsweers.metro.Inject
 import dev.zacsweers.metrox.viewmodel.ViewModelKey
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
@@ -46,11 +54,22 @@ data class ArchiveUiState(
     val chatFolders: ChatFolders = ChatFolders(),
     val selectedFolderId: String? = null,
     val folderCounts: Map<String, Int> = emptyMap(),
+    val query: String = "",
+    val searchHits: List<SearchMessageHit> = emptyList(),
 )
 
 private data class ArchiveFolderInput(
     val folders: ChatFolders,
     val folderId: String?,
+    val starredThreadIds: Set<Long>,
+)
+
+private data class ArchiveFilterInput(
+    val folders: ChatFolders,
+    val folderId: String?,
+    val starredThreadIds: Set<Long>,
+    val query: String,
+    val hits: List<SearchMessageHit>,
 )
 
 @Inject
@@ -62,9 +81,14 @@ class ArchiveViewModel(
     deleteConversationUseCase: DeleteConversationUseCase,
     observeDrafts: ObserveDraftsUseCase,
     observeChatFolders: ObserveChatFoldersUseCase,
+    observeStarredMessages: ObserveStarredMessagesUseCase,
+    private val searchMessages: SearchMessagesUseCase,
 ) : ViewModel() {
     private val event = MutableStateFlow<ArchiveEvent?>(null)
     private val selectedFolder = MutableStateFlow<String?>(null)
+    private val query = MutableStateFlow("")
+    private val searchHits = MutableStateFlow<List<SearchMessageHit>>(emptyList())
+    private var searchJob: Job? = null
     private val pendingDelete =
         PendingDelete(
             scope = viewModelScope,
@@ -78,12 +102,24 @@ class ArchiveViewModel(
             .onStart { emit(Loadable.Loading) }
             .catch { emit(Loadable.Error(it)) }
 
+    private val starredThreads: Flow<Set<Long>> =
+        observeStarredMessages()
+            .map { hits -> hits.map { hit -> hit.threadId }.toSet() }
+            .onStart { emit(emptySet()) }
+            .catch { emit(emptySet()) }
+
     private val folderInput: Flow<ArchiveFolderInput> =
         combine(
             observeChatFolders().catch { emit(ChatFolders()) },
             selectedFolder,
-        ) { folders, folderId ->
-            ArchiveFolderInput(folders, folderId)
+            starredThreads,
+        ) { folders, folderId, starred ->
+            ArchiveFolderInput(folders, folderId, starred)
+        }
+
+    private val filterInput: Flow<ArchiveFilterInput> =
+        combine(folderInput, query, searchHits) { folder, raw, hits ->
+            ArchiveFilterInput(folder.folders, folder.folderId, folder.starredThreadIds, raw, hits)
         }
 
     val uiState: StateFlow<ArchiveUiState> =
@@ -92,29 +128,34 @@ class ArchiveViewModel(
             event,
             pendingDelete.window,
             observeDrafts(),
-            folderInput,
+            filterInput,
         ) { content, pendingEvent, window, drafts, input ->
             val pendingIds = window?.threadIds.orEmpty()
             val selectedFolderId =
                 input.folderId?.takeIf { id -> input.folders.folders.any { folder -> folder.id == id } }
             var folderCounts: Map<String, Int> = emptyMap()
-            val visible =
-                if (content is Loadable.Content) {
-                    val base = content.data.filterNot { it.threadId in pendingIds }
-                    folderCounts = folderUnreadCounts(base, input.folders)
-                    Loadable.Content(
-                        filterByFolder(base, input.folders, selectedFolderId).withDraftSnippets(drafts),
-                    )
-                } else {
-                    content
-                }
+            val visibleContent: Loadable<List<ConversationSummary>>
+            val visibleHits: List<SearchMessageHit>
+            if (content is Loadable.Content) {
+                val base = content.data.filterNot { it.threadId in pendingIds }
+                folderCounts = folderUnreadCounts(base, input.folders)
+                val scoped = filterByFolder(base, input.folders, selectedFolderId)
+                visibleHits = archivedSearchHits(scoped, input)
+                val filtered = filterConversations(scoped, input.query, input.folders, input.starredThreadIds)
+                visibleContent = Loadable.Content(filtered.withDraftSnippets(drafts))
+            } else {
+                visibleContent = content
+                visibleHits = emptyList()
+            }
             ArchiveUiState(
-                content = visible,
+                content = visibleContent,
                 event = pendingEvent,
                 deleteWindow = window,
                 chatFolders = input.folders,
                 selectedFolderId = selectedFolderId,
                 folderCounts = folderCounts,
+                query = input.query,
+                searchHits = visibleHits,
             )
         }.stateIn(
             scope = viewModelScope,
@@ -128,6 +169,31 @@ class ArchiveViewModel(
             uiState.value.chatFolders.folders
                 .any { folder -> folder.id == folderId }
         selectedFolder.value = folderId?.takeIf { known }
+    }
+
+    /** Строка поиска по архиву: фильтр диалогов и полнотекстовый поиск по их сообщениям. */
+    fun setQuery(value: String) {
+        query.value = value
+        searchJob?.cancel()
+        val trimmed = value.trim()
+        if (trimmed.isEmpty()) {
+            searchHits.value = emptyList()
+            return
+        }
+        searchJob =
+            viewModelScope.launch {
+                delay(SEARCH_DEBOUNCE_MS)
+                val found = runCatching { searchMessages(trimmed) }.getOrDefault(emptyList())
+                if (query.value.trim() == trimmed) searchHits.value = found
+            }
+    }
+
+    /** Сбрасывает поиск и фильтр папки — пустое состояние архива возвращает весь список. */
+    fun clearFilters() {
+        query.value = ""
+        searchJob?.cancel()
+        searchHits.value = emptyList()
+        selectedFolder.value = null
     }
 
     fun unarchive(threadId: Long) {
@@ -154,7 +220,20 @@ class ArchiveViewModel(
         event.value = null
     }
 
+    private fun archivedSearchHits(
+        scoped: List<ConversationSummary>,
+        input: ArchiveFilterInput,
+    ): List<SearchMessageHit> {
+        if (input.query.isBlank()) return emptyList()
+        val folderThreads = parseSearchQuery(input.query).folderThreadIds(input.folders)
+        val allowed = scoped.map { conversation -> conversation.threadId }.toSet()
+        return input.hits.filter { hit ->
+            hit.threadId in allowed && (folderThreads == null || hit.threadId in folderThreads)
+        }
+    }
+
     private companion object {
         const val STOP_TIMEOUT_MILLIS = 5_000L
+        const val SEARCH_DEBOUNCE_MS = 250L
     }
 }

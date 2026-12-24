@@ -556,7 +556,7 @@
     <string name="settings_auto_reply_clear">Pelepele</string>
     <string name="search_save_filter">Filtɛri mara</string>
     <string name="search_remove_filter">Filtɛri maranin bɔ</string>
-    <string name="search_operators_hint">Operatɛriw: ka bɔ:, be ni:nɔrɔnin ye, be:kalanbali ye, kɔfɛ:SAN-MM-DD, ka kɔn:SAN-MM-DD ɲɛ</string>
+    <string name="search_operators_hint">Operatɛriw: ka bɔ:, dosiye:, be ni:nɔrɔnin ye, be ni:foto ye, a:ma kalan, a be:lolo la, kɔfɛ:SAN-MM-DD, ka kɔn:San-MM-DD ɲɛ</string>
     <string name="settings_archive_rules_title">Fɛɛn marayɔrɔ sariyaw</string>
     <string name="settings_archive_rules_summary">Cikan minw be na, olu mara nimero masiri walima kumaden jɔnjɔn ye</string>
     <string name="archive_rules_title">Fɛɛn marayɔrɔ sariyaw</string>
@@ -659,4 +659,19 @@
     <string name="settings_auto_compress_title">MMS foto kɔrɔw sɛgɛsɛgɛ</string>
     <string name="settings_auto_compress_summary">Siɲɛ kelen loon o loon, foto minw be MMS kɔnɔ minw kɔrɔla ka tɛmɛ tile 30 kan, i k’u kɛ JPEG fitininw ye tugun .</string>
     <string name="storage_chat_photos">Jaaw: %1$d · %2$s (a be se ka sɛgɛsɛgɛ)</string>
+    <string name="archive_search_hint">Fɛɛn marayɔrɔ ɲinini</string>
+    <string name="archive_search_empty">Foyi ma sɔrɔ sɛbɛnmarayɔrɔ la</string>
+    <string name="trash_clear_all">Nɔgɔ lakolon</string>
+    <string name="trash_clear_confirm_title">Nɔgɔ lankolon wa?</string>
+    <string name="trash_clear_confirm_text">Chat minw bɛɛ tununa, u bena bɔ yen pewu. U tɛ se ka lakuraya.</string>
+    <string name="trash_clear_confirm">Lakolon</string>
+    <string name="trash_cleared">Nɔgɔ bɔra</string>
+    <string name="media_save_selected">A mara galeri kɔnɔ</string>
+    <string name="media_saved_count">Ja minw marala: %1$d</string>
+    <string name="media_save_failed">Jaaw ma se ka mara</string>
+    <string name="notification_channel_backup">Hakilijigifɛnw kɔfɛ</string>
+    <string name="notification_backup_title">Backup wagati tɛmɛna</string>
+    <string name="notification_backup_overdue_text">Backup kura tɛ yen %1$d tile kɔnɔ. A’ ye dosiye ni backup paramɛtiriw sɛgɛsɛgɛ.</string>
+    <string name="notification_backup_failed_text">O laɲinita laban ma ɲɛ. A’ ye dosiye ni yɔrɔ lakolon sɛgɛsɛgɛ.</string>
+    <string name="repeat_weekdays">Lɔgɔkun kɔnɔ</string>
 </resources>
