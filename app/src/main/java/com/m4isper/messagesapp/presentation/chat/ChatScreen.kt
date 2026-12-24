@@ -117,6 +117,7 @@ import com.m4isper.messagesapp.domain.mms.MmsLimits
 import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.domain.model.Message
 import com.m4isper.messagesapp.domain.model.MessageStatus
+import com.m4isper.messagesapp.domain.model.MessageTemplate
 import com.m4isper.messagesapp.domain.model.MmsAttachmentDraft
 import com.m4isper.messagesapp.domain.model.ScheduledMessage
 import com.m4isper.messagesapp.domain.model.SendFailureReason
@@ -314,6 +315,10 @@ fun ChatScreen(
             }
         }
     val messageList = messages.orEmpty()
+    val lastIncomingBody =
+        remember(messageList) { messageList.lastOrNull { message -> !message.isOutgoing }?.body }
+    val templateSuggestions =
+        remember(uiState.templates, lastIncomingBody) { suggestTemplates(uiState.templates, lastIncomingBody) }
     val printZone = remember { ZoneId.systemDefault() }
     val printTimePattern = rememberTimePattern()
     val printLocale = LocalConfiguration.current.locales[0]
@@ -557,6 +562,19 @@ fun ChatScreen(
                     } else {
                         null
                     },
+                templateSuggestions =
+                    if (uiState.draft.isBlank() &&
+                        !selectionMode
+                    ) {
+                        templateSuggestions
+                    } else {
+                        emptyList()
+                    },
+                onTemplateSuggestion = { template ->
+                    viewModel.onDraftChange(
+                        applyReplyTemplate(uiState.draft, applyTemplateVariables(template.text, uiState.title)),
+                    )
+                },
                 onScheduleClick =
                     if (uiState.draft.isNotBlank() && uiState.attachments.isEmpty() && uiState.subject.isBlank()) {
                         { scheduleOpen = true }
@@ -1044,6 +1062,8 @@ private fun ChatBottomBar(
     scheduled: List<ScheduledMessage>,
     onCancelScheduled: (String) -> Unit,
     onTemplatesClick: (() -> Unit)?,
+    templateSuggestions: List<MessageTemplate>,
+    onTemplateSuggestion: (MessageTemplate) -> Unit,
     onScheduleClick: (() -> Unit)?,
     attachments: List<MmsAttachmentDraft>,
     isAttaching: Boolean,
@@ -1078,6 +1098,12 @@ private fun ChatBottomBar(
                     seconds = recordingSeconds,
                     onStop = onStopRecording,
                     onCancel = onCancelRecording,
+                )
+            }
+            if (templateSuggestions.isNotEmpty()) {
+                TemplateSuggestionsRow(
+                    suggestions = templateSuggestions,
+                    onPick = onTemplateSuggestion,
                 )
             }
             MessageComposer(
