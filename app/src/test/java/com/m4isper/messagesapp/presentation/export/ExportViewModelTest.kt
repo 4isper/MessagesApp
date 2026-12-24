@@ -1,12 +1,14 @@
 package com.m4isper.messagesapp.presentation.export
 
+import com.m4isper.messagesapp.domain.backup.TextExportOptions
 import com.m4isper.messagesapp.domain.model.BackupAttachment
-import com.m4isper.messagesapp.domain.model.BackupFormat
 import com.m4isper.messagesapp.domain.model.BackupMessage
 import com.m4isper.messagesapp.domain.model.ConversationSummary
+import com.m4isper.messagesapp.domain.model.ExportFormat
 import com.m4isper.messagesapp.domain.model.Participant
 import com.m4isper.messagesapp.domain.usecase.BuildBackupJsonUseCase
 import com.m4isper.messagesapp.domain.usecase.BuildBackupXmlUseCase
+import com.m4isper.messagesapp.domain.usecase.BuildTextExportUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
 import com.m4isper.messagesapp.testing.FakeArchiveStore
 import com.m4isper.messagesapp.testing.FakeBlockStore
@@ -28,6 +30,8 @@ import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Before
 import org.junit.Test
+import java.time.ZoneOffset
+import java.util.Locale
 
 @OptIn(ExperimentalCoroutinesApi::class)
 class ExportViewModelTest {
@@ -36,6 +40,19 @@ class ExportViewModelTest {
     private val block = FakeBlockStore()
     private val flags = FakeFlagsStore()
     private val spam = FakeSpamStore()
+
+    private val textOptions =
+        TextExportOptions(
+            header = "Conversation export",
+            exportedAtLabel = "Exported",
+            outgoingLabel = "You",
+            attachmentLabel = "Attachment:",
+            fallbackTitle = "Unknown number",
+            noMessagesLabel = "No messages",
+            locale = Locale.ENGLISH,
+            zone = ZoneOffset.UTC,
+            timePattern = "HH:mm",
+        )
 
     @Before
     fun setUp() {
@@ -52,6 +69,7 @@ class ExportViewModelTest {
             observeConversations = ObserveConversationListUseCase(conversations, archive, block, flags, spam),
             buildBackupJson = BuildBackupJsonUseCase(conversations),
             buildBackupXml = BuildBackupXmlUseCase(conversations),
+            buildTextExport = BuildTextExportUseCase(conversations),
         )
 
     private fun TestScope.collectState(viewModel: ExportViewModel) {
@@ -116,23 +134,68 @@ class ExportViewModelTest {
                         read = true,
                         isMms = true,
                         attachments = listOf(BackupAttachment("image/jpeg", "a.jpg", "AQID")),
+                        threadId = 7L,
                     ),
                 )
             val viewModel = createViewModel()
             collectState(viewModel)
             advanceUntilIdle()
 
-            viewModel.setFormat(BackupFormat.SMS_BACKUP_XML)
+            viewModel.setFormat(ExportFormat.SMS_BACKUP_XML)
             advanceUntilIdle()
-            assertEquals(BackupFormat.SMS_BACKUP_XML, viewModel.uiState.value.format)
+            assertEquals(ExportFormat.SMS_BACKUP_XML, viewModel.uiState.value.format)
 
-            val xml = viewModel.buildContent(setOf(7L), viewModel.uiState.value.format)
+            val xml = viewModel.buildContent(setOf(7L), viewModel.uiState.value.format, textOptions)
             assertTrue(xml.contains("<mms"))
             assertTrue(xml.contains("data=\"AQID\""))
             assertEquals(setOf(7L), conversations.requestedBackupThreads)
 
-            val json = viewModel.buildContent(null, BackupFormat.JSON)
+            val json = viewModel.buildContent(null, ExportFormat.JSON, textOptions)
             assertTrue(json.contains("\"body\":\"Привет\""))
             assertEquals(null, conversations.requestedBackupThreads)
+        }
+
+    @Test
+    fun `text format exports only selected chats with titles and messages`() =
+        runTest {
+            conversations.conversations.value =
+                listOf(summary(7L, "Анна", 200L), summary(8L, "Борис", 100L))
+            conversations.backupMessages =
+                listOf(
+                    BackupMessage(
+                        address = "+79990000007",
+                        body = "Привет",
+                        timestampMillis = 1_700_000_000_000L,
+                        outgoing = false,
+                        read = true,
+                        threadId = 7L,
+                    ),
+                    BackupMessage(
+                        address = "+79990000008",
+                        body = "Секрет",
+                        timestampMillis = 1_700_000_100_000L,
+                        outgoing = false,
+                        read = true,
+                        threadId = 8L,
+                    ),
+                )
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            advanceUntilIdle()
+
+            viewModel.setFormat(ExportFormat.TEXT)
+            advanceUntilIdle()
+            assertEquals(ExportFormat.TEXT, viewModel.uiState.value.format)
+
+            val selectedText = viewModel.buildContent(setOf(7L), ExportFormat.TEXT, textOptions)
+            assertTrue(selectedText.contains("=== Анна ==="))
+            assertTrue(selectedText.contains("] Анна: Привет"))
+            assertFalse(selectedText.contains("Борис"))
+            assertFalse(selectedText.contains("Секрет"))
+            assertEquals(setOf(7L), conversations.requestedBackupThreads)
+
+            val allText = viewModel.buildContent(null, ExportFormat.TEXT, textOptions)
+            assertTrue(allText.indexOf("=== Анна ===") < allText.indexOf("=== Борис ==="))
+            assertTrue(allText.contains("] Борис: Секрет"))
         }
 }

@@ -198,6 +198,7 @@ class SmsSearchDataSource(
                             timestampMillis = cursor.longAt(SmsColumns.DATE),
                             outgoing = cursor.intAt(SmsColumns.TYPE) != SmsColumns.TYPE_INBOX,
                             read = cursor.intAt(SmsColumns.READ) != 0,
+                            threadId = cursor.longAt(SmsColumns.THREAD_ID),
                         )
                 }
             },
@@ -231,7 +232,7 @@ class SmsSearchDataSource(
                     val id = cursor.getLong(idIndex)
                     val threadId = cursor.longAt(SmsColumns.THREAD_ID)
                     if (allowedThreads != null && threadId !in allowedThreads) continue
-                    if (id > 0) appendBackupMms(into, cursor, id)
+                    if (id > 0) appendBackupMms(into, cursor, id, threadId)
                 }
             },
         )
@@ -241,6 +242,7 @@ class SmsSearchDataSource(
         into: MutableList<BackupMessage>,
         cursor: android.database.Cursor,
         id: Long,
+        threadId: Long,
     ) {
         val box = cursor.intAt(SmsColumns.MMS_MESSAGE_BOX)
         into +=
@@ -252,6 +254,7 @@ class SmsSearchDataSource(
                 read = cursor.intAt(SmsColumns.READ) != 0,
                 isMms = true,
                 attachments = loadMmsAttachments(resolver, id),
+                threadId = threadId,
             )
     }
 

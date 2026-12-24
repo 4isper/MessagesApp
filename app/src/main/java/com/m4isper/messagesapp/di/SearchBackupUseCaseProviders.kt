@@ -5,6 +5,7 @@ import com.m4isper.messagesapp.domain.repository.ConversationRepository
 import com.m4isper.messagesapp.domain.repository.SavedSearchStore
 import com.m4isper.messagesapp.domain.usecase.BuildBackupJsonUseCase
 import com.m4isper.messagesapp.domain.usecase.BuildBackupXmlUseCase
+import com.m4isper.messagesapp.domain.usecase.BuildTextExportUseCase
 import com.m4isper.messagesapp.domain.usecase.ImportBackupUseCase
 import com.m4isper.messagesapp.domain.usecase.LoadPhoneContactsUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveSavedSearchesUseCase
@@ -27,6 +28,10 @@ interface SearchBackupUseCaseProviders {
     @Provides
     fun provideBuildBackupXmlUseCase(repository: ConversationRepository): BuildBackupXmlUseCase =
         BuildBackupXmlUseCase(repository)
+
+    @Provides
+    fun provideBuildTextExportUseCase(repository: ConversationRepository): BuildTextExportUseCase =
+        BuildTextExportUseCase(repository)
 
     @Provides
     fun provideImportBackupUseCase(repository: ConversationRepository): ImportBackupUseCase =

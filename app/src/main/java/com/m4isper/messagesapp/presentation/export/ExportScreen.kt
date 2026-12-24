@@ -1,5 +1,6 @@
 package com.m4isper.messagesapp.presentation.export
 
+import android.content.Context
 import android.net.Uri
 import android.widget.Toast
 import androidx.activity.compose.rememberLauncherForActivityResult
@@ -28,6 +29,7 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
@@ -35,8 +37,10 @@ import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.m4isper.messagesapp.R
+import com.m4isper.messagesapp.domain.backup.TextExportOptions
 import com.m4isper.messagesapp.domain.backup.encryptBackup
-import com.m4isper.messagesapp.domain.model.BackupFormat
+import com.m4isper.messagesapp.domain.model.ExportFormat
+import com.m4isper.messagesapp.presentation.common.format.rememberTimePattern
 import com.m4isper.messagesapp.presentation.settings.ExportPasswordDialog
 import com.m4isper.messagesapp.presentation.settings.components.SettingsInfo
 import com.m4isper.messagesapp.presentation.settings.components.SettingsSection
@@ -47,8 +51,9 @@ import dev.zacsweers.metrox.viewmodel.metroViewModel
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
+import java.time.ZoneId
 
-/** Экспорт выбранных чатов в JSON приложения или XML SMS Backup & Restore. */
+/** Экспорт выбранных чатов в JSON приложения, XML SMS Backup & Restore или читаемый TXT. */
 @Composable
 fun ExportScreen(
     onBack: () -> Unit,
@@ -63,23 +68,23 @@ fun ExportScreen(
     var showPasswordDialog by remember { mutableStateOf(false) }
     var pendingPassword by remember { mutableStateOf("") }
     var pendingSelection by remember { mutableStateOf<Set<Long>?>(null) }
+    val textOptions = rememberTextExportOptions()
 
-    val writeExport: (Uri?, BackupFormat) -> Unit = { uri, chosenFormat ->
+    val writeExport: (Uri?, ExportFormat) -> Unit = { uri, chosenFormat ->
         if (uri != null) {
             val password = pendingPassword
             val selected = pendingSelection
             scope.launch {
                 val written =
-                    runCatching {
-                        val content = viewModel.buildContent(selected, chosenFormat)
-                        val payload = if (password.isNotEmpty()) encryptBackup(content, password) else content
-                        withContext(Dispatchers.IO) {
-                            context.contentResolver.openOutputStream(uri)?.use { stream ->
-                                stream.write(payload.toByteArray(Charsets.UTF_8))
-                                true
-                            } ?: false
-                        }
-                    }.getOrDefault(false)
+                    writeExportFile(
+                        context = context,
+                        viewModel = viewModel,
+                        uri = uri,
+                        selectedIds = selected,
+                        format = chosenFormat,
+                        password = password,
+                        textOptions = textOptions,
+                    )
                 Toast
                     .makeText(
                         context,
@@ -91,11 +96,15 @@ fun ExportScreen(
     }
     val jsonLauncher =
         rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("application/json")) { uri ->
-            writeExport(uri, BackupFormat.JSON)
+            writeExport(uri, ExportFormat.JSON)
         }
     val xmlLauncher =
         rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("text/xml")) { uri ->
-            writeExport(uri, BackupFormat.SMS_BACKUP_XML)
+            writeExport(uri, ExportFormat.SMS_BACKUP_XML)
+        }
+    val textLauncher =
+        rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("text/plain")) { uri ->
+            writeExport(uri, ExportFormat.TEXT)
         }
 
     Scaffold(
@@ -117,20 +126,7 @@ fun ExportScreen(
                         .verticalScroll(rememberScrollState())
                         .padding(vertical = spacing.s),
             ) {
-                SettingsSection(title = stringResource(R.string.export_format_title)) {
-                    ExportFormatRow(
-                        label = stringResource(R.string.export_format_json),
-                        selected = uiState.format == BackupFormat.JSON,
-                        onClick = { viewModel.setFormat(BackupFormat.JSON) },
-                        testTag = "export_format_json",
-                    )
-                    ExportFormatRow(
-                        label = stringResource(R.string.export_format_xml),
-                        selected = uiState.format == BackupFormat.SMS_BACKUP_XML,
-                        onClick = { viewModel.setFormat(BackupFormat.SMS_BACKUP_XML) },
-                        testTag = "export_format_xml",
-                    )
-                }
+                ExportFormatSection(format = uiState.format, onFormatChange = viewModel::setFormat)
                 SettingsSection(title = stringResource(R.string.export_chats_title)) {
                     if (uiState.conversations.isEmpty()) {
                         SettingsInfo(
@@ -155,7 +151,15 @@ fun ExportScreen(
                     }
                 }
                 Button(
-                    onClick = { showPasswordDialog = true },
+                    onClick = {
+                        pendingSelection = uiState.selectedIds
+                        if (uiState.format == ExportFormat.TEXT) {
+                            pendingPassword = ""
+                            textLauncher.launch("messages-export.txt")
+                        } else {
+                            showPasswordDialog = true
+                        }
+                    },
                     enabled = uiState.conversations.isNotEmpty() && !uiState.selectionEmpty,
                     modifier =
                         Modifier
@@ -175,14 +179,105 @@ fun ExportScreen(
                 showPasswordDialog = false
                 pendingPassword = password
                 pendingSelection = uiState.selectedIds
-                if (uiState.format == BackupFormat.SMS_BACKUP_XML) {
-                    xmlLauncher.launch("messages-backup.xml")
-                } else {
-                    jsonLauncher.launch("messages-backup.json")
-                }
+                launchExport(
+                    format = uiState.format,
+                    launchJson = { jsonLauncher.launch("messages-backup.json") },
+                    launchXml = { xmlLauncher.launch("messages-backup.xml") },
+                    launchText = { textLauncher.launch("messages-export.txt") },
+                )
             },
             onDismiss = { showPasswordDialog = false },
         )
+    }
+}
+
+@Suppress("LongParameterList") // Осознанно: запись файла получает состояние экрана экспорта одним вызовом.
+private suspend fun writeExportFile(
+    context: Context,
+    viewModel: ExportViewModel,
+    uri: Uri,
+    selectedIds: Set<Long>?,
+    format: ExportFormat,
+    password: String,
+    textOptions: TextExportOptions,
+): Boolean =
+    runCatching {
+        val content = viewModel.buildContent(selectedIds, format, textOptions)
+        val payload =
+            if (password.isNotEmpty() && format != ExportFormat.TEXT) {
+                encryptBackup(content, password)
+            } else {
+                content
+            }
+        withContext(Dispatchers.IO) {
+            context.contentResolver.openOutputStream(uri)?.use { stream ->
+                stream.write(payload.toByteArray(Charsets.UTF_8))
+                true
+            } ?: false
+        }
+    }.getOrDefault(false)
+
+private fun launchExport(
+    format: ExportFormat,
+    launchJson: () -> Unit,
+    launchXml: () -> Unit,
+    launchText: () -> Unit,
+) {
+    when (format) {
+        ExportFormat.JSON -> launchJson()
+        ExportFormat.SMS_BACKUP_XML -> launchXml()
+        ExportFormat.TEXT -> launchText()
+    }
+}
+
+@Composable
+private fun rememberTextExportOptions(): TextExportOptions {
+    val locale = LocalConfiguration.current.locales[0]
+    val zone = remember { ZoneId.systemDefault() }
+    val timePattern = rememberTimePattern()
+    return TextExportOptions(
+        header = stringResource(R.string.export_text_header),
+        exportedAtLabel = stringResource(R.string.export_text_exported_at),
+        outgoingLabel = stringResource(R.string.chat_reply_self),
+        attachmentLabel = stringResource(R.string.chat_print_attachment_prefix),
+        fallbackTitle = stringResource(R.string.conversation_unknown),
+        noMessagesLabel = stringResource(R.string.export_text_no_messages),
+        locale = locale,
+        zone = zone,
+        timePattern = timePattern,
+    )
+}
+
+@Composable
+private fun ExportFormatSection(
+    format: ExportFormat,
+    onFormatChange: (ExportFormat) -> Unit,
+) {
+    SettingsSection(title = stringResource(R.string.export_format_title)) {
+        ExportFormatRow(
+            label = stringResource(R.string.export_format_json),
+            selected = format == ExportFormat.JSON,
+            onClick = { onFormatChange(ExportFormat.JSON) },
+            testTag = "export_format_json",
+        )
+        ExportFormatRow(
+            label = stringResource(R.string.export_format_xml),
+            selected = format == ExportFormat.SMS_BACKUP_XML,
+            onClick = { onFormatChange(ExportFormat.SMS_BACKUP_XML) },
+            testTag = "export_format_xml",
+        )
+        ExportFormatRow(
+            label = stringResource(R.string.export_format_txt),
+            selected = format == ExportFormat.TEXT,
+            onClick = { onFormatChange(ExportFormat.TEXT) },
+            testTag = "export_format_txt",
+        )
+        if (format == ExportFormat.TEXT) {
+            SettingsInfo(
+                label = stringResource(R.string.export_text_hint),
+                testTag = "export_text_hint",
+            )
+        }
     }
 }
 

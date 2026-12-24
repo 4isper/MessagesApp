@@ -219,7 +219,7 @@
     <string name="chat_menu_select_messages">Выбрать сообщения</string>
     <string name="chat_delete_many_title">Удалить сообщения (%1$d)?</string>
     <string name="settings_export_title">Экспорт переписок</string>
-    <string name="settings_export_summary">Сохранить все SMS и MMS в JSON-файл на этом устройстве</string>
+    <string name="settings_export_summary">Экспорт чатов в файл на этом устройстве: резервная копия JSON или XML либо читаемый TXT</string>
     <string name="export_success">Экспортировано</string>
     <string name="export_failed">Не удалось экспортировать</string>
     <string name="settings_section_security">Защита</string>
@@ -327,7 +327,7 @@
     <string name="chat_text_size_large">Крупный</string>
     <string name="export_password_title">Экспорт переписок</string>
     <string name="export_password_label">Пароль (необязательно)</string>
-    <string name="export_password_hint">Оставьте пустым для обычного JSON. С паролем файл шифруется AES-256 и открывается только с этим паролем.</string>
+    <string name="export_password_hint">Оставьте пустым, чтобы сохранить файл без шифрования. С паролем файл шифруется AES-256 и открывается только с этим паролем.</string>
     <string name="export_action">Экспорт</string>
     <string name="import_password_title">Зашифрованный файл</string>
     <string name="import_password_label">Пароль</string>
@@ -571,4 +571,9 @@
     <string name="archive_rules_add_pattern">Добавить маску</string>
     <string name="archive_rules_invalid_pattern">Введите только цифры и *</string>
     <string name="archive_rules_hint">Подходящие входящие тихо остаются в архиве; открытый чат не архивируется.</string>
+    <string name="export_format_txt">TXT (читаемый текст)</string>
+    <string name="export_text_header">Экспорт переписки</string>
+    <string name="export_text_exported_at">Экспортировано</string>
+    <string name="export_text_no_messages">Нет сообщений</string>
+    <string name="export_text_hint">Обычный текст для чтения и пересылки. Сохраняется без пароля.</string>
 </resources>

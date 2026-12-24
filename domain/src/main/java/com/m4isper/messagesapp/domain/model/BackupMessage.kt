@@ -9,4 +9,6 @@ data class BackupMessage(
     val read: Boolean,
     val isMms: Boolean = false,
     val attachments: List<BackupAttachment> = emptyList(),
+    /** Ветка провайдера, из которой прочитана запись; 0 — ветка неизвестна (например, после импорта). */
+    val threadId: Long = 0L,
 )

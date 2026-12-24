@@ -112,7 +112,7 @@
     <string name="chat_menu_select_messages">Select messages</string>
     <string name="chat_delete_many_title">Delete %1$d messages?</string>
     <string name="settings_export_title">Export conversations</string>
-    <string name="settings_export_summary">Save all SMS and MMS as a JSON file on this device</string>
+    <string name="settings_export_summary">Export chats to a file on this device: backup JSON or XML, or readable TXT</string>
     <string name="export_success">Exported</string>
     <string name="export_failed">Couldn\'t export</string>
     <string name="settings_section_security">Security</string>
@@ -327,7 +327,7 @@
     <string name="chat_text_size_large">Large</string>
     <string name="export_password_title">Export conversations</string>
     <string name="export_password_label">Password (optional)</string>
-    <string name="export_password_hint">Leave empty to save plain JSON. With a password the file is encrypted with AES-256 and opens only with that password.</string>
+    <string name="export_password_hint">Leave empty to save an unencrypted file. With a password the file is encrypted with AES-256 and opens only with that password.</string>
     <string name="export_action">Export</string>
     <string name="import_password_title">Encrypted file</string>
     <string name="import_password_label">Password</string>
@@ -571,4 +571,9 @@
     <string name="archive_rules_add_pattern">Add mask</string>
     <string name="archive_rules_invalid_pattern">Enter digits and * only</string>
     <string name="archive_rules_hint">Matching incoming messages stay in Archive silently; an open chat is not archived.</string>
+    <string name="export_format_txt">TXT (readable text)</string>
+    <string name="export_text_header">Conversation export</string>
+    <string name="export_text_exported_at">Exported</string>
+    <string name="export_text_no_messages">No messages</string>
+    <string name="export_text_hint">Plain text for reading and sharing. Saved without a password.</string>
 </resources>

@@ -2,10 +2,12 @@ package com.m4isper.messagesapp.presentation.export
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.m4isper.messagesapp.domain.model.BackupFormat
+import com.m4isper.messagesapp.domain.backup.TextExportOptions
 import com.m4isper.messagesapp.domain.model.ConversationSummary
+import com.m4isper.messagesapp.domain.model.ExportFormat
 import com.m4isper.messagesapp.domain.usecase.BuildBackupJsonUseCase
 import com.m4isper.messagesapp.domain.usecase.BuildBackupXmlUseCase
+import com.m4isper.messagesapp.domain.usecase.BuildTextExportUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.ContributesIntoMap
@@ -22,7 +24,7 @@ import kotlinx.coroutines.flow.stateIn
 data class ExportUiState(
     val conversations: List<ConversationSummary> = emptyList(),
     val selectedIds: Set<Long>? = null,
-    val format: BackupFormat = BackupFormat.JSON,
+    val format: ExportFormat = ExportFormat.JSON,
 ) {
     fun isSelected(threadId: Long): Boolean = selectedIds == null || threadId in selectedIds
 
@@ -39,7 +41,7 @@ data class ExportUiState(
         get() = selectedIds?.size ?: conversations.size
 }
 
-/** Экран экспорта выбранных чатов в JSON или XML SMS Backup & Restore. */
+/** Экран экспорта выбранных чатов в JSON, XML SMS Backup & Restore или читаемый TXT. */
 @Inject
 @ViewModelKey
 @ContributesIntoMap(AppScope::class)
@@ -47,9 +49,10 @@ class ExportViewModel(
     observeConversations: ObserveConversationListUseCase,
     private val buildBackupJson: BuildBackupJsonUseCase,
     private val buildBackupXml: BuildBackupXmlUseCase,
+    private val buildTextExport: BuildTextExportUseCase,
 ) : ViewModel() {
     private val selectedIds = MutableStateFlow<Set<Long>?>(null)
-    private val format = MutableStateFlow(BackupFormat.JSON)
+    private val format = MutableStateFlow(ExportFormat.JSON)
     private val conversations =
         observeConversations()
             .map { list -> (list.active + list.archived).sortedByDescending { item -> item.dateMillis } }
@@ -63,7 +66,7 @@ class ExportViewModel(
             initialValue = ExportUiState(),
         )
 
-    fun setFormat(value: BackupFormat) {
+    fun setFormat(value: ExportFormat) {
         format.value = value
     }
 
@@ -88,12 +91,24 @@ class ExportViewModel(
     /** Строит содержимое файла для выбранных веток (`null` — все переписки) в выбранном формате. */
     suspend fun buildContent(
         threadIds: Set<Long>?,
-        chosenFormat: BackupFormat,
+        chosenFormat: ExportFormat,
+        textOptions: TextExportOptions,
     ): String =
         when (chosenFormat) {
-            BackupFormat.JSON -> buildBackupJson(threadIds)
-            BackupFormat.SMS_BACKUP_XML -> buildBackupXml(threadIds)
+            ExportFormat.JSON -> buildBackupJson(threadIds)
+            ExportFormat.SMS_BACKUP_XML -> buildBackupXml(threadIds)
+            ExportFormat.TEXT ->
+                buildTextExport(
+                    conversations = selectedConversations(threadIds),
+                    exportedAtMillis = System.currentTimeMillis(),
+                    options = textOptions,
+                )
         }
+
+    private fun selectedConversations(threadIds: Set<Long>?): List<ConversationSummary> {
+        val all = uiState.value.conversations
+        return if (threadIds == null) all else all.filter { it.threadId in threadIds }
+    }
 
     private companion object {
         const val STOP_TIMEOUT_MILLIS = 5_000L

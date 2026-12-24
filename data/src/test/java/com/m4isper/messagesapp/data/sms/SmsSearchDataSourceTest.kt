@@ -68,6 +68,7 @@ class SmsSearchDataSourceTest {
                 if (call.uri.toString() == "content://sms") {
                     cursorOf(
                         mapOf(
+                            SmsColumns.THREAD_ID to 3L,
                             SmsColumns.ADDRESS to "+79990001122",
                             SmsColumns.BODY to "Привет",
                             SmsColumns.DATE to 10L,
@@ -75,6 +76,7 @@ class SmsSearchDataSourceTest {
                             SmsColumns.READ to 0,
                         ),
                         mapOf(
+                            SmsColumns.THREAD_ID to 4L,
                             SmsColumns.ADDRESS to "+79990001122",
                             SmsColumns.BODY to "Ответ",
                             SmsColumns.DATE to 20L,
@@ -94,6 +96,8 @@ class SmsSearchDataSourceTest {
             assertEquals(false, backup[0].read)
             assertEquals(true, backup[1].outgoing)
             assertEquals("Ответ", backup[1].body)
+            assertEquals(3L, backup[0].threadId)
+            assertEquals(4L, backup[1].threadId)
         }
 
     @Test
@@ -185,6 +189,7 @@ class SmsSearchDataSourceTest {
                     "content://sms" ->
                         cursorOf(
                             mapOf(
+                                SmsColumns.THREAD_ID to 5L,
                                 SmsColumns.ADDRESS to "+79990001122",
                                 SmsColumns.BODY to "SMS",
                                 SmsColumns.DATE to 1_000L,
@@ -196,6 +201,7 @@ class SmsSearchDataSourceTest {
                         cursorOf(
                             mapOf(
                                 SmsColumns.ID to 4L,
+                                SmsColumns.THREAD_ID to 9L,
                                 SmsColumns.DATE to 2L,
                                 SmsColumns.MMS_MESSAGE_BOX to SmsColumns.MMS_BOX_INBOX,
                                 SmsColumns.READ to 0,
@@ -231,6 +237,8 @@ class SmsSearchDataSourceTest {
             assertEquals(2_000L, mms.timestampMillis)
             assertEquals(false, mms.outgoing)
             assertEquals(false, mms.read)
+            assertEquals(5L, backup[0].threadId)
+            assertEquals(9L, mms.threadId)
             assertEquals(
                 listOf(
                     BackupAttachment("image/jpeg", "photo.jpg", dataBase64 = "AQID"),
