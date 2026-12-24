@@ -11,6 +11,7 @@ import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 
 /** Закреплённые, беззвучные, настроенные по звуку/вибрации и закрытые замком диалоги в SharedPreferences. */
+@Suppress("TooManyFunctions") // Осознанно: один стор на все флаги диалогов.
 @Inject
 @SingleIn(AppScope::class)
 @ContributesBinding(AppScope::class)
@@ -39,9 +40,46 @@ class SharedPrefsConversationFlagsStore(
     ) {
         val current = state.value
         val next = if (muted) current.mutedThreadIds + threadId else current.mutedThreadIds - threadId
-        if (next == current.mutedThreadIds) return
-        prefs.edit().putStringSet(KEY_MUTED, next.map(Long::toString).toSet()).apply()
-        state.value = current.copy(mutedThreadIds = next)
+        val nextUntil = current.mutedUntilMillis - threadId
+        if (next == current.mutedThreadIds && nextUntil == current.mutedUntilMillis) return
+        persistMutes(
+            newMuted = next,
+            oldMuted = current.mutedThreadIds,
+            newUntil = nextUntil,
+            oldUntil = current.mutedUntilMillis,
+        )
+        state.value = current.copy(mutedThreadIds = next, mutedUntilMillis = nextUntil)
+    }
+
+    override suspend fun muteUntil(
+        threadId: Long,
+        untilMillis: Long,
+    ) {
+        val current = state.value
+        val nextMuted = current.mutedThreadIds - threadId
+        val nextUntil = current.mutedUntilMillis + (threadId to untilMillis)
+        if (nextMuted == current.mutedThreadIds && nextUntil == current.mutedUntilMillis) return
+        persistMutes(
+            newMuted = nextMuted,
+            oldMuted = current.mutedThreadIds,
+            newUntil = nextUntil,
+            oldUntil = current.mutedUntilMillis,
+        )
+        state.value = current.copy(mutedThreadIds = nextMuted, mutedUntilMillis = nextUntil)
+    }
+
+    private fun persistMutes(
+        newMuted: Set<Long>,
+        oldMuted: Set<Long>,
+        newUntil: Map<Long, Long>,
+        oldUntil: Map<Long, Long>,
+    ) {
+        val editor = prefs.edit()
+        if (newMuted != oldMuted) editor.putStringSet(KEY_MUTED, newMuted.map(Long::toString).toSet())
+        if (newUntil != oldUntil) {
+            editor.putStringSet(KEY_MUTED_UNTIL, newUntil.map { (id, until) -> "$id$ENTRY_SEPARATOR$until" }.toSet())
+        }
+        editor.apply()
     }
 
     override suspend fun setSoundUri(
@@ -99,6 +137,7 @@ class SharedPrefsConversationFlagsStore(
         ConversationFlags(
             pinnedThreadIds = readIds(KEY_PINNED),
             mutedThreadIds = readIds(KEY_MUTED),
+            mutedUntilMillis = readUntil(),
             soundUris = readSounds(),
             vibrationOffThreadIds = readIds(KEY_VIBRATION_OFF),
             lockedThreadIds = readIds(KEY_LOCKED),
@@ -115,6 +154,17 @@ class SharedPrefsConversationFlagsStore(
                 id to uri
             }.toMap()
 
+    private fun readUntil(): Map<Long, Long> =
+        prefs
+            .getStringSet(KEY_MUTED_UNTIL, emptySet())
+            .orEmpty()
+            .mapNotNull { entry ->
+                val parts = entry.split(ENTRY_SEPARATOR, limit = 2)
+                val id = parts.firstOrNull()?.toLongOrNull() ?: return@mapNotNull null
+                val until = parts.getOrNull(1)?.toLongOrNull() ?: return@mapNotNull null
+                id to until
+            }.toMap()
+
     private fun readIds(key: String): Set<Long> =
         prefs
             .getStringSet(key, emptySet())
@@ -126,6 +176,7 @@ class SharedPrefsConversationFlagsStore(
         const val PREFS_NAME = "conversation_flags"
         const val KEY_PINNED = "pinned_thread_ids"
         const val KEY_MUTED = "muted_thread_ids"
+        const val KEY_MUTED_UNTIL = "muted_until"
         const val KEY_SOUNDS = "sound_uris"
         const val KEY_VIBRATION_OFF = "vibration_off_thread_ids"
         const val KEY_LOCKED = "locked_thread_ids"

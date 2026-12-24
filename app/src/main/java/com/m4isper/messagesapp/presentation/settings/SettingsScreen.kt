@@ -5,7 +5,6 @@ import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
 import android.os.Build
-import android.provider.Settings
 import android.widget.Toast
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
@@ -19,6 +18,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.AutoDelete
 import androidx.compose.material.icons.filled.Backup
 import androidx.compose.material.icons.filled.Block
+import androidx.compose.material.icons.filled.ChatBubble
 import androidx.compose.material.icons.filled.ColorLens
 import androidx.compose.material.icons.filled.FileDownload
 import androidx.compose.material.icons.filled.FileUpload
@@ -38,6 +38,7 @@ import androidx.compose.material.icons.filled.Save
 import androidx.compose.material.icons.filled.Schedule
 import androidx.compose.material.icons.filled.ScheduleSend
 import androidx.compose.material.icons.filled.SimCard
+import androidx.compose.material.icons.filled.Storage
 import androidx.compose.material.icons.filled.SwapHoriz
 import androidx.compose.material.icons.filled.Timer
 import androidx.compose.material.icons.filled.Tune
@@ -63,7 +64,6 @@ import androidx.compose.ui.unit.LayoutDirection
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.m4isper.messagesapp.BuildConfig
 import com.m4isper.messagesapp.R
-import com.m4isper.messagesapp.domain.backup.encryptBackup
 import com.m4isper.messagesapp.domain.backup.isEncryptedBackup
 import com.m4isper.messagesapp.domain.model.AppSecurity
 import com.m4isper.messagesapp.domain.model.AppSettings
@@ -129,6 +129,8 @@ fun SettingsScreen(
     onBlockedWordsClicked: () -> Unit = {},
     onScheduledClicked: () -> Unit = {},
     onSpamClicked: () -> Unit = {},
+    onExportClicked: () -> Unit = {},
+    onStorageClicked: () -> Unit = {},
     viewModel: SettingsViewModel = metroViewModel(),
 ) {
     val context = LocalContext.current
@@ -139,34 +141,7 @@ fun SettingsScreen(
     var pendingImport by remember { mutableStateOf<String?>(null) }
     var pendingEncryptedImport by remember { mutableStateOf<String?>(null) }
     var importPasswordWrong by remember { mutableStateOf(false) }
-    var showExportPasswordDialog by remember { mutableStateOf(false) }
-    var pendingExportPassword by remember { mutableStateOf("") }
-    val exportLauncher =
-        rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("application/json")) { uri ->
-            if (uri != null) {
-                scope.launch {
-                    val password = pendingExportPassword
-                    pendingExportPassword = ""
-                    val written =
-                        runCatching {
-                            val json = viewModel.backupJson()
-                            withContext(Dispatchers.IO) {
-                                val payload = if (password.isNotEmpty()) encryptBackup(json, password) else json
-                                context.contentResolver.openOutputStream(uri)?.use { stream ->
-                                    stream.write(payload.toByteArray(Charsets.UTF_8))
-                                    true
-                                } ?: false
-                            }
-                        }.getOrDefault(false)
-                    Toast
-                        .makeText(
-                            context,
-                            if (written) R.string.export_success else R.string.export_failed,
-                            Toast.LENGTH_SHORT,
-                        ).show()
-                }
-            }
-        }
+    var showBackupPasswordDialog by remember { mutableStateOf(false) }
     val importLauncher =
         rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
             if (uri != null) {
@@ -338,6 +313,13 @@ fun SettingsScreen(
                         testTag = "settings_notification_channel",
                     )
                     SettingsActionRow(
+                        icon = Icons.Filled.ChatBubble,
+                        title = stringResource(R.string.settings_bubbles_title),
+                        subtitle = stringResource(R.string.settings_bubbles_summary),
+                        onClick = { openBubbleSettings(context) },
+                        testTag = "settings_bubbles",
+                    )
+                    SettingsActionRow(
                         icon = Icons.Filled.Block,
                         title = stringResource(R.string.settings_blocked_words),
                         subtitle = stringResource(R.string.settings_blocked_words_summary),
@@ -386,6 +368,25 @@ fun SettingsScreen(
                         subtitle = autoBackupFolderLabel(settings.autoBackupFolderUri),
                         onClick = { folderPicker.launch(null) },
                         testTag = "settings_auto_backup_folder",
+                    )
+                    SettingsActionRow(
+                        icon = Icons.Filled.Password,
+                        title = stringResource(R.string.settings_auto_backup_password_title),
+                        subtitle =
+                            if (settings.autoBackupPassword.isEmpty()) {
+                                stringResource(R.string.settings_auto_backup_password_off)
+                            } else {
+                                stringResource(R.string.settings_auto_backup_password_on)
+                            },
+                        onClick = { showBackupPasswordDialog = true },
+                        testTag = "settings_auto_backup_password",
+                    )
+                    SettingsActionRow(
+                        icon = Icons.Filled.Storage,
+                        title = stringResource(R.string.storage_title),
+                        subtitle = stringResource(R.string.settings_storage_summary),
+                        onClick = onStorageClicked,
+                        testTag = "settings_storage",
                     )
                     if (settings.autoBackupFolderUri.isNotBlank()) {
                         SettingsActionRow(
@@ -483,7 +484,7 @@ fun SettingsScreen(
                         icon = Icons.Filled.FileDownload,
                         title = stringResource(R.string.settings_export_title),
                         subtitle = stringResource(R.string.settings_export_summary),
-                        onClick = { showExportPasswordDialog = true },
+                        onClick = onExportClicked,
                         testTag = "settings_export",
                     )
                     SettingsInfo(
@@ -557,14 +558,18 @@ fun SettingsScreen(
             },
         )
     }
-    if (showExportPasswordDialog) {
-        ExportPasswordDialog(
-            onExport = { password ->
-                showExportPasswordDialog = false
-                pendingExportPassword = password
-                exportLauncher.launch("messages-backup.json")
+    if (showBackupPasswordDialog) {
+        BackupPasswordDialog(
+            hasPassword = settings.autoBackupPassword.isNotEmpty(),
+            onSave = { password ->
+                showBackupPasswordDialog = false
+                viewModel.setAutoBackupPassword(password)
             },
-            onDismiss = { showExportPasswordDialog = false },
+            onClear = {
+                showBackupPasswordDialog = false
+                viewModel.setAutoBackupPassword("")
+            },
+            onDismiss = { showBackupPasswordDialog = false },
         )
     }
 }
@@ -762,13 +767,6 @@ private fun ThemeMode.labelRes(): Int =
         ThemeMode.LIGHT -> R.string.settings_theme_light
         ThemeMode.DARK -> R.string.settings_theme_dark
     }
-
-private fun openNotificationSettings(context: Context) {
-    val intent =
-        Intent(Settings.ACTION_APP_NOTIFICATION_SETTINGS)
-            .putExtra(Settings.EXTRA_APP_PACKAGE, context.packageName)
-    context.startActivity(intent)
-}
 
 /** Системный диалог «добавить виджет на главный экран»: поддерживается не всеми лончерами. */
 private fun requestPinnedWidget(context: Context) {

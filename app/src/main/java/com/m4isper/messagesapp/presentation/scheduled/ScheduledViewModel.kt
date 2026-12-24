@@ -5,6 +5,7 @@ import androidx.lifecycle.viewModelScope
 import com.m4isper.messagesapp.domain.model.ScheduledMessage
 import com.m4isper.messagesapp.domain.usecase.CancelScheduledMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveScheduledMessagesUseCase
+import com.m4isper.messagesapp.domain.usecase.UpdateScheduledMessageUseCase
 import com.m4isper.messagesapp.presentation.chat.ScheduledSendAlarmScheduler
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.ContributesIntoMap
@@ -23,6 +24,7 @@ import kotlinx.coroutines.launch
 class ScheduledViewModel(
     observeScheduled: ObserveScheduledMessagesUseCase,
     private val cancelScheduled: CancelScheduledMessageUseCase,
+    private val updateScheduled: UpdateScheduledMessageUseCase,
     private val alarmScheduler: ScheduledSendAlarmScheduler,
 ) : ViewModel() {
     /** Ближайшие к отправке — первыми. */
@@ -38,6 +40,20 @@ class ScheduledViewModel(
     fun cancel(id: String) {
         alarmScheduler.cancel(id)
         viewModelScope.launch { cancelScheduled(id) }
+    }
+
+    /** Меняет текст и время отправки и переставляет будильник; при сбое возвращает старый. */
+    fun update(updated: ScheduledMessage) {
+        if (updated.body.isBlank() || updated.sendAtMillis <= 0L) return
+        val previous = uiState.value.firstOrNull { it.id == updated.id } ?: return
+        alarmScheduler.cancel(previous.id)
+        viewModelScope.launch {
+            if (updateScheduled(updated)) {
+                alarmScheduler.schedule(updated)
+            } else {
+                alarmScheduler.schedule(previous)
+            }
+        }
     }
 
     private companion object {

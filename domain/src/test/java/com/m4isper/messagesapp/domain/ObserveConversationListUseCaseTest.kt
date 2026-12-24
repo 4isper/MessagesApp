@@ -131,7 +131,19 @@ class ObserveConversationListUseCaseTest {
         ) {
             val current = flags.value
             val next = if (muted) current.mutedThreadIds + threadId else current.mutedThreadIds - threadId
-            flags.value = current.copy(mutedThreadIds = next)
+            flags.value = current.copy(mutedThreadIds = next, mutedUntilMillis = current.mutedUntilMillis - threadId)
+        }
+
+        override suspend fun muteUntil(
+            threadId: Long,
+            untilMillis: Long,
+        ) {
+            val current = flags.value
+            flags.value =
+                current.copy(
+                    mutedThreadIds = current.mutedThreadIds - threadId,
+                    mutedUntilMillis = current.mutedUntilMillis + (threadId to untilMillis),
+                )
         }
 
         override suspend fun setSoundUri(

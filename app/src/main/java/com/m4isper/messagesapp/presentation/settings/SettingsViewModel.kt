@@ -7,6 +7,7 @@ import com.m4isper.messagesapp.domain.model.AppSettings
 import com.m4isper.messagesapp.domain.model.AutoBackupOutcome
 import com.m4isper.messagesapp.domain.model.BackupImportResult
 import com.m4isper.messagesapp.domain.model.ChatTextSize
+import com.m4isper.messagesapp.domain.model.MessageTemplate
 import com.m4isper.messagesapp.domain.model.SimInfo
 import com.m4isper.messagesapp.domain.model.SwipeAction
 import com.m4isper.messagesapp.domain.model.ThemeMode
@@ -25,6 +26,7 @@ import com.m4isper.messagesapp.domain.usecase.SetAppLockBiometricsUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAppLockUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAutoBackupFolderUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAutoBackupIntervalUseCase
+import com.m4isper.messagesapp.domain.usecase.SetAutoBackupPasswordUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAutoDeleteOtpUseCase
 import com.m4isper.messagesapp.domain.usecase.SetBlockedKeywordsUseCase
 import com.m4isper.messagesapp.domain.usecase.SetChatTextSizeUseCase
@@ -54,7 +56,7 @@ data class SettingsUiState(
     val settings: AppSettings = AppSettings(),
     val sims: List<SimInfo> = emptyList(),
     val security: AppSecurity = AppSecurity(),
-    val templates: List<String> = emptyList(),
+    val templates: List<MessageTemplate> = emptyList(),
     val blockedKeywords: Set<String> = emptySet(),
 )
 
@@ -91,6 +93,7 @@ class SettingsViewModel(
     private val setAutoDeleteOtpUseCase: SetAutoDeleteOtpUseCase,
     private val setAutoBackupIntervalUseCase: SetAutoBackupIntervalUseCase,
     private val setAutoBackupFolderUseCase: SetAutoBackupFolderUseCase,
+    private val setAutoBackupPasswordUseCase: SetAutoBackupPasswordUseCase,
     private val runAutoBackupUseCase: RunAutoBackupUseCase,
 ) : ViewModel() {
     private val sims = MutableStateFlow<List<SimInfo>>(emptyList())
@@ -205,15 +208,22 @@ class SettingsViewModel(
         viewModelScope.launch { setAutoBackupFolderUseCase(uri) }
     }
 
+    fun setAutoBackupPassword(password: String) {
+        viewModelScope.launch { setAutoBackupPasswordUseCase(password) }
+    }
+
     /** Ручная копия сейчас, даже если срок ещё не подошёл; экран показывает итог тостом. */
     suspend fun runAutoBackupNow(): AutoBackupOutcome = runAutoBackupUseCase(force = true)
 
-    fun addTemplate(text: String) {
-        viewModelScope.launch { addTemplateUseCase(text) }
+    fun addTemplate(
+        text: String,
+        category: String = "",
+    ) {
+        viewModelScope.launch { addTemplateUseCase(text, category) }
     }
 
-    fun removeTemplate(text: String) {
-        viewModelScope.launch { removeTemplateUseCase(text) }
+    fun removeTemplate(id: String) {
+        viewModelScope.launch { removeTemplateUseCase(id) }
     }
 
     fun addBlockedWord(word: String) {

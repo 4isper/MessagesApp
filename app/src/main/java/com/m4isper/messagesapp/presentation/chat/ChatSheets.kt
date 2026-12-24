@@ -1,6 +1,7 @@
 package com.m4isper.messagesapp.presentation.chat
 
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -8,6 +9,7 @@ import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.Subject
 import androidx.compose.material.icons.filled.AttachFile
@@ -16,8 +18,10 @@ import androidx.compose.material.icons.filled.Mic
 import androidx.compose.material.icons.filled.Notifications
 import androidx.compose.material.icons.filled.PhotoCamera
 import androidx.compose.material.icons.filled.Vibration
+import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -29,13 +33,18 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.m4isper.messagesapp.R
+import com.m4isper.messagesapp.domain.model.MessageTemplate
+import com.m4isper.messagesapp.presentation.common.format.formatMessageDateTime
+import com.m4isper.messagesapp.presentation.common.format.rememberTimePattern
 import com.m4isper.messagesapp.ui.components.AppBottomSheet
 import com.m4isper.messagesapp.ui.theme.LocalSpacing
+import java.time.ZoneId
 
 /** Лист вложения MMS: выбрать картинку из галереи или любой файл. */
 @Composable
@@ -118,14 +127,18 @@ private fun AttachmentOption(
     }
 }
 
-/** Лист быстрых ответов: тап вставляет фразу в черновик. */
+/** Лист шаблонов: поиск, фильтр по категориям и вставка фразы в черновик. */
 @Composable
 fun TemplatesSheet(
-    templates: List<String>,
-    onPick: (String) -> Unit,
+    templates: List<MessageTemplate>,
+    onPick: (MessageTemplate) -> Unit,
     onDismiss: () -> Unit,
 ) {
     val spacing = LocalSpacing.current
+    var query by remember { mutableStateOf("") }
+    var selectedCategory by remember { mutableStateOf<String?>(null) }
+    val categories = remember(templates) { templates.map { it.category }.filter { it.isNotBlank() }.distinct() }
+    val visible = remember(templates, query, selectedCategory) { filterTemplates(templates, query, selectedCategory) }
     AppBottomSheet(
         onDismissRequest = onDismiss,
         modifier = Modifier.testTag("templates_sheet"),
@@ -134,22 +147,95 @@ fun TemplatesSheet(
             text = stringResource(R.string.chat_templates_title),
             style = MaterialTheme.typography.titleLarge,
         )
-        LazyColumn(
-            modifier = Modifier.fillMaxWidth().padding(top = spacing.s).heightIn(max = SHEET_LIST_MAX_HEIGHT),
-        ) {
-            items(items = templates, key = { template -> template }) { template ->
-                Text(
-                    text = template,
-                    style = MaterialTheme.typography.bodyLarge,
-                    modifier =
-                        Modifier
-                            .fillMaxWidth()
-                            .clickable { onPick(template) }
-                            .padding(vertical = spacing.m)
-                            .testTag("template_option"),
+        OutlinedTextField(
+            value = query,
+            onValueChange = { query = it },
+            label = { Text(stringResource(R.string.templates_search_hint)) },
+            singleLine = true,
+            modifier =
+                Modifier
+                    .fillMaxWidth()
+                    .padding(top = spacing.s)
+                    .testTag("templates_search"),
+        )
+        if (categories.isNotEmpty()) {
+            Row(
+                modifier =
+                    Modifier
+                        .fillMaxWidth()
+                        .horizontalScroll(rememberScrollState())
+                        .padding(top = spacing.xs),
+            ) {
+                FilterChip(
+                    selected = selectedCategory == null,
+                    onClick = { selectedCategory = null },
+                    label = { Text(stringResource(R.string.templates_filter_all)) },
+                    modifier = Modifier.padding(end = spacing.xs).testTag("template_category_all"),
                 )
+                categories.forEach { category ->
+                    FilterChip(
+                        selected = selectedCategory == category,
+                        onClick = {
+                            selectedCategory = if (selectedCategory == category) null else category
+                        },
+                        label = { Text(category) },
+                        modifier = Modifier.padding(end = spacing.xs).testTag("template_category_$category"),
+                    )
+                }
             }
         }
+        if (visible.isEmpty()) {
+            Text(
+                text = stringResource(R.string.templates_search_empty),
+                style = MaterialTheme.typography.bodyMedium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                modifier = Modifier.padding(vertical = spacing.m).testTag("templates_search_empty"),
+            )
+        } else {
+            LazyColumn(
+                modifier = Modifier.fillMaxWidth().padding(top = spacing.s).heightIn(max = SHEET_LIST_MAX_HEIGHT),
+            ) {
+                items(items = visible, key = { template -> template.id }) { template ->
+                    Column(
+                        modifier =
+                            Modifier
+                                .fillMaxWidth()
+                                .clickable { onPick(template) }
+                                .padding(vertical = spacing.m)
+                                .testTag("template_option"),
+                    ) {
+                        Text(
+                            text = template.text,
+                            style = MaterialTheme.typography.bodyLarge,
+                        )
+                        if (template.category.isNotBlank()) {
+                            Text(
+                                text = template.category,
+                                style = MaterialTheme.typography.labelSmall,
+                                color = MaterialTheme.colorScheme.primary,
+                            )
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+/** Поиск по тексту и категории плюс фильтр по выбранной категории. */
+internal fun filterTemplates(
+    templates: List<MessageTemplate>,
+    query: String,
+    category: String? = null,
+): List<MessageTemplate> {
+    val needle = query.trim()
+    return templates.filter { template ->
+        val matchesCategory = category == null || template.category == category
+        val matchesQuery =
+            needle.isEmpty() ||
+                template.text.contains(needle, ignoreCase = true) ||
+                template.category.contains(needle, ignoreCase = true)
+        matchesCategory && matchesQuery
     }
 }
 
@@ -227,9 +313,14 @@ fun ChatSoundSheet(
     soundLabel: String,
     hasCustomSound: Boolean,
     vibration: Boolean,
+    muted: Boolean,
+    muteUntilMillis: Long,
     onPickSound: () -> Unit,
     onResetSound: () -> Unit,
     onVibrationChange: (Boolean) -> Unit,
+    onMuteOff: () -> Unit,
+    onMuteFor: (Long) -> Unit,
+    onMuteForever: () -> Unit,
     onDismiss: () -> Unit,
 ) {
     val spacing = LocalSpacing.current
@@ -299,5 +390,76 @@ fun ChatSoundSheet(
                 modifier = Modifier.testTag("chat_vibration_switch"),
             )
         }
+        Text(
+            text = stringResource(R.string.chat_mute_title),
+            style = MaterialTheme.typography.titleSmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+        Text(
+            text = muteStatusLabel(muted = muted, muteUntilMillis = muteUntilMillis),
+            style = MaterialTheme.typography.bodySmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+            modifier = Modifier.testTag("chat_mute_status"),
+        )
+        Column(modifier = Modifier.padding(top = spacing.xs)) {
+            MuteOption(label = stringResource(R.string.chat_mute_1h), testTag = "chat_mute_1h") {
+                onMuteFor(MUTE_HOUR_MS)
+            }
+            MuteOption(label = stringResource(R.string.chat_mute_8h), testTag = "chat_mute_8h") {
+                onMuteFor(MUTE_8H_MS)
+            }
+            MuteOption(label = stringResource(R.string.chat_mute_1d), testTag = "chat_mute_1d") {
+                onMuteFor(MUTE_DAY_MS)
+            }
+            MuteOption(label = stringResource(R.string.chat_mute_forever), testTag = "chat_mute_forever") {
+                onMuteForever()
+            }
+            if (muted) {
+                MuteOption(label = stringResource(R.string.chat_mute_off), testTag = "chat_mute_off") {
+                    onMuteOff()
+                }
+            }
+        }
     }
 }
+
+@Composable
+private fun muteStatusLabel(
+    muted: Boolean,
+    muteUntilMillis: Long,
+): String {
+    val zone = remember { ZoneId.systemDefault() }
+    val locale = LocalConfiguration.current.locales[0]
+    val timePattern = rememberTimePattern()
+    return when {
+        !muted -> stringResource(R.string.chat_mute_on)
+        muteUntilMillis <= 0L -> stringResource(R.string.chat_mute_forever)
+        else -> {
+            val until = formatMessageDateTime(muteUntilMillis, zone, locale, timePattern)
+            stringResource(R.string.chat_mute_until, until)
+        }
+    }
+}
+
+@Composable
+private fun MuteOption(
+    label: String,
+    testTag: String,
+    onClick: () -> Unit,
+) {
+    val spacing = LocalSpacing.current
+    Text(
+        text = label,
+        style = MaterialTheme.typography.bodyLarge,
+        modifier =
+            Modifier
+                .fillMaxWidth()
+                .clickable(onClick = onClick)
+                .padding(vertical = spacing.s)
+                .testTag(testTag),
+    )
+}
+
+private const val MUTE_HOUR_MS = 60L * 60L * 1000L
+private const val MUTE_8H_MS = 8L * MUTE_HOUR_MS
+private const val MUTE_DAY_MS = 24L * MUTE_HOUR_MS

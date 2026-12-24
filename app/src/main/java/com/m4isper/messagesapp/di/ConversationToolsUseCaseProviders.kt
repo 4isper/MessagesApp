@@ -14,6 +14,7 @@ import com.m4isper.messagesapp.domain.usecase.ObserveTemplatesUseCase
 import com.m4isper.messagesapp.domain.usecase.RemoveTemplateUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationMutedUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationPinnedUseCase
+import com.m4isper.messagesapp.domain.usecase.UpdateScheduledMessageUseCase
 import dev.zacsweers.metro.Provides
 
 // Закрепление/беззвучие, непрочитанные, шаблоны и отложенные SMS:
@@ -55,4 +56,8 @@ interface ConversationToolsUseCaseProviders {
     @Provides
     fun provideCancelScheduledMessageUseCase(store: ScheduledMessageStore): CancelScheduledMessageUseCase =
         CancelScheduledMessageUseCase(store)
+
+    @Provides
+    fun provideUpdateScheduledMessageUseCase(store: ScheduledMessageStore): UpdateScheduledMessageUseCase =
+        UpdateScheduledMessageUseCase(store)
 }

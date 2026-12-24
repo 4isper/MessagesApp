@@ -42,6 +42,7 @@ interface AppGraph :
     ConversationStyleUseCaseProviders,
     RetentionUseCaseProviders,
     SearchBackupUseCaseProviders,
+    StorageUseCaseProviders,
     StarredUseCaseProviders,
     SecurityUseCaseProviders,
     SpamUseCaseProviders,

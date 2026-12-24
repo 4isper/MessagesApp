@@ -1,6 +1,7 @@
 package com.m4isper.messagesapp.domain.usecase
 
 import com.m4isper.messagesapp.domain.backup.autoBackupFileName
+import com.m4isper.messagesapp.domain.backup.encryptBackup
 import com.m4isper.messagesapp.domain.backup.isAutoBackupDue
 import com.m4isper.messagesapp.domain.model.AutoBackupOutcome
 import com.m4isper.messagesapp.domain.repository.AutoBackupStorage
@@ -27,16 +28,18 @@ class RunAutoBackupUseCase(
             !force && settings.autoBackupIntervalDays <= 0 -> AutoBackupOutcome.Disabled
             !force && !isAutoBackupDue(settings.autoBackupLastAtMillis, settings.autoBackupIntervalDays, now) ->
                 AutoBackupOutcome.NotDue
-            else -> saveBackup(folder, now)
+            else -> saveBackup(folder, now, settings.autoBackupPassword)
         }
     }
 
     private suspend fun saveBackup(
         folder: String,
         now: Long,
+        password: String,
     ): AutoBackupOutcome {
         val fileName = autoBackupFileName(now)
-        val content = buildBackupJson(repository.loadMessagesForBackup(), now)
+        val json = buildBackupJson(repository.loadMessagesForBackup(), now)
+        val content = if (password.isEmpty()) json else encryptBackup(json, password)
         if (!storage.save(folder, fileName, content)) return AutoBackupOutcome.Failed
         settingsStore.setAutoBackupLastAtMillis(now)
         return AutoBackupOutcome.Saved(fileName)

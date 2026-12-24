@@ -8,8 +8,8 @@ import com.m4isper.messagesapp.domain.repository.ConversationRepository
 class BuildBackupJsonUseCase(
     private val repository: ConversationRepository,
 ) {
-    suspend operator fun invoke(): String {
-        val messages = repository.loadMessagesForBackup()
+    suspend operator fun invoke(threadIds: Set<Long>? = null): String {
+        val messages = repository.loadMessagesForBackup(threadIds)
         return buildBackupJson(messages, System.currentTimeMillis())
     }
 }

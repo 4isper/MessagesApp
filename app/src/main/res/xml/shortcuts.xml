@@ -27,4 +27,15 @@
             android:targetClass="com.m4isper.messagesapp.MainActivity"
             android:targetPackage="com.m4isper.messagesapp" />
     </shortcut>
+    <shortcut
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutId="starred"
+        android:shortcutLongLabel="@string/shortcut_starred"
+        android:shortcutShortLabel="@string/shortcut_starred">
+        <intent
+            android:action="com.m4isper.messagesapp.action.SHOW_STARRED"
+            android:targetClass="com.m4isper.messagesapp.MainActivity"
+            android:targetPackage="com.m4isper.messagesapp" />
+    </shortcut>
 </shortcuts>

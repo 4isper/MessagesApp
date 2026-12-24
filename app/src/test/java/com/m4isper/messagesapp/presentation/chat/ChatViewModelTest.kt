@@ -35,9 +35,12 @@ import com.m4isper.messagesapp.domain.usecase.SendMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.SendMmsUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAppLockUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationLockUseCase
+import com.m4isper.messagesapp.domain.usecase.SetConversationMutedUntilUseCase
+import com.m4isper.messagesapp.domain.usecase.SetConversationMutedUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationSoundUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationVibrationUseCase
 import com.m4isper.messagesapp.domain.usecase.SetMessageStarredUseCase
+import com.m4isper.messagesapp.domain.usecase.SetSpamAddressUseCase
 import com.m4isper.messagesapp.presentation.security.ChatLockSession
 import com.m4isper.messagesapp.testing.FakeArchiveStore
 import com.m4isper.messagesapp.testing.FakeBlockStore
@@ -87,6 +90,7 @@ class ChatViewModelTest {
     private val archive = FakeArchiveStore()
     private val block = FakeBlockStore()
     private val flags = FakeFlagsStore()
+    private val spam = FakeSpamStore()
     private val drafts = FakeDraftStore()
     private val templates = FakeTemplatesStore()
     private val scheduled = FakeScheduledStore()
@@ -118,7 +122,7 @@ class ChatViewModelTest {
             markConversationRead = MarkConversationReadUseCase(conversations),
             markConversationUnread = MarkConversationUnreadUseCase(conversations),
             observeConversationList =
-                ObserveConversationListUseCase(conversations, archive, block, flags, FakeSpamStore()),
+                ObserveConversationListUseCase(conversations, archive, block, flags, spam),
             observeTemplates = ObserveTemplatesUseCase(templates),
             observeScheduled = ObserveScheduledMessagesUseCase(scheduled),
             addScheduledMessage = AddScheduledMessageUseCase(scheduled),
@@ -137,8 +141,11 @@ class ChatViewModelTest {
             observeSecurity = ObserveSecurityUseCase(security),
             setConversationSound = SetConversationSoundUseCase(flags),
             setConversationVibration = SetConversationVibrationUseCase(flags),
+            setConversationMuted = SetConversationMutedUseCase(flags),
+            setConversationMutedUntil = SetConversationMutedUntilUseCase(flags),
             setConversationLock = SetConversationLockUseCase(flags),
             setAppLock = SetAppLockUseCase(security, flags),
+            setSpamAddress = SetSpamAddressUseCase(spam),
             chatLockSession = lockSession,
         )
 
@@ -874,5 +881,44 @@ class ChatViewModelTest {
 
             assertFalse(flags.state.value.isLocked(7L))
             assertFalse(viewModel.uiState.value.lock.locked)
+        }
+
+    @Test
+    fun `timed mute stores the moment and unmute clears both modes`() =
+        runTest {
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            viewModel.open(threadId = 7L, address = "+79990001122", title = "Контакт", contactId = null)
+            advanceUntilIdle()
+
+            viewModel.muteChatFor(60L * 60L * 1000L)
+            advanceUntilIdle()
+            assertTrue(flags.state.value.isMuted(7L))
+            assertTrue(viewModel.uiState.value.chatMuted)
+            assertTrue(viewModel.uiState.value.chatMuteUntilMillis > System.currentTimeMillis())
+
+            viewModel.setChatMuted(true)
+            advanceUntilIdle()
+            assertTrue(flags.state.value.isMuted(7L))
+            assertEquals(0L, viewModel.uiState.value.chatMuteUntilMillis)
+
+            viewModel.setChatMuted(false)
+            advanceUntilIdle()
+            assertFalse(flags.state.value.isMuted(7L))
+            assertFalse(viewModel.uiState.value.chatMuted)
+        }
+
+    @Test
+    fun `marking a chat as spam hides it in the spam folder`() =
+        runTest {
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            viewModel.open(threadId = 7L, address = "+79990001122", title = "Контакт", contactId = null)
+            advanceUntilIdle()
+
+            viewModel.markAsSpam()
+            advanceUntilIdle()
+
+            assertTrue(spam.addresses.value.contains("+79990001122"))
         }
 }

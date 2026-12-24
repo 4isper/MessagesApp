@@ -5,6 +5,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.text.BasicTextField
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.Forward
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.ContentCopy
 import androidx.compose.material.icons.filled.Delete
@@ -117,6 +118,7 @@ internal fun ChatSelectionTopBar(
     onClose: () -> Unit,
     onCopy: () -> Unit,
     onShare: () -> Unit,
+    onForward: () -> Unit,
     onDelete: () -> Unit,
 ) {
     val hasSelection = selectedCount > 0
@@ -136,6 +138,16 @@ internal fun ChatSelectionTopBar(
             )
         },
         actions = {
+            IconButton(
+                onClick = onForward,
+                enabled = hasSelection,
+                modifier = Modifier.testTag("chat_selection_forward"),
+            ) {
+                Icon(
+                    imageVector = Icons.AutoMirrored.Filled.Forward,
+                    contentDescription = stringResource(R.string.chat_selection_forward),
+                )
+            }
             IconButton(onClick = onCopy, enabled = hasSelection, modifier = Modifier.testTag("chat_selection_copy")) {
                 Icon(
                     imageVector = Icons.Filled.ContentCopy,

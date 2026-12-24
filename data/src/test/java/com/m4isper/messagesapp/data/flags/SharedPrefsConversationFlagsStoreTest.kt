@@ -68,4 +68,40 @@ class SharedPrefsConversationFlagsStoreTest {
             val cleared = SharedPrefsConversationFlagsStore(context).observeFlags().first()
             assertTrue(cleared.lockedThreadIds.isEmpty())
         }
+
+    @Test
+    fun `timed mute survives a new instance and permanent mute clears the timer`() =
+        runTest {
+            val store = SharedPrefsConversationFlagsStore(context)
+            val until = System.currentTimeMillis() + 3_600_000L
+            store.muteUntil(7L, until)
+
+            val restored = SharedPrefsConversationFlagsStore(context).observeFlags().first()
+            assertTrue(restored.isMuted(7L))
+            assertEquals(until, restored.mutedUntilMillis[7L])
+            assertFalse(restored.isMuted(7L, nowMillis = until))
+            assertFalse(restored.isMuted(8L))
+
+            store.setMuted(7L, muted = true)
+            assertTrue(
+                store
+                    .observeFlags()
+                    .first()
+                    .mutedUntilMillis
+                    .isEmpty(),
+            )
+            assertTrue(store.observeFlags().first().isMuted(7L, nowMillis = Long.MAX_VALUE / 2))
+
+            store.setMuted(7L, muted = false)
+            store.muteUntil(7L, until)
+            store.setMuted(7L, muted = false)
+            assertTrue(
+                store
+                    .observeFlags()
+                    .first()
+                    .mutedUntilMillis
+                    .isEmpty(),
+            )
+            assertFalse(store.observeFlags().first().isMuted(7L))
+        }
 }

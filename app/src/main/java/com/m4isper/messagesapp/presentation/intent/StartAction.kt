@@ -20,6 +20,9 @@ sealed interface StartAction {
     /** Ярлык «Архив»: открыть экран архива. */
     data object Archive : StartAction
 
+    /** Ярлык «Избранное»: открыть избранные сообщения. */
+    data object Starred : StartAction
+
     /** Открыть диалог: существующий по [threadId] или новый по [address]. */
     data class OpenChat(
         val threadId: Long? = null,
@@ -43,6 +46,8 @@ const val ACTION_NEW_MESSAGE = "com.m4isper.messagesapp.action.NEW_MESSAGE"
 
 const val ACTION_SHOW_ARCHIVE = "com.m4isper.messagesapp.action.SHOW_ARCHIVE"
 
+const val ACTION_SHOW_STARRED = "com.m4isper.messagesapp.action.SHOW_STARRED"
+
 private val SMS_SCHEMES = setOf("sms", "smsto", "mms", "mmsto")
 
 /**
@@ -63,6 +68,7 @@ fun startActionOf(intent: Intent?): StartAction {
             )
         intent.action == ACTION_NEW_MESSAGE -> StartAction.NewMessage
         intent.action == ACTION_SHOW_ARCHIVE -> StartAction.Archive
+        intent.action == ACTION_SHOW_STARRED -> StartAction.Starred
         intent.action == Intent.ACTION_SEND -> shareActionOf(intent)
         intent.action == Intent.ACTION_SENDTO ->
             smsAddressOf(intent.data)?.let { address ->

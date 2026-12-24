@@ -25,6 +25,8 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.lifecycleScope
 import com.m4isper.messagesapp.di.AppGraph
@@ -149,17 +151,42 @@ class MainActivity : ComponentActivity() {
                                 end = settings.swipeEndAction,
                             ),
                     ) {
-                        if (currentSecurity.appLockEnabled && !unlocked) {
-                            AppLockScreen(
-                                pinHash = currentSecurity.pinHash,
-                                onUnlocked = { unlocked = true },
-                                biometricsEnabled = currentSecurity.appLockBiometrics,
-                            )
-                        } else {
-                            MessagesNavHost(
-                                startRequest = startRequest,
-                                onRestartRequired = { recreate() },
-                            )
+                        val locked = currentSecurity.appLockEnabled && !unlocked
+                        Box(modifier = Modifier.fillMaxSize()) {
+                            // Навигация остаётся в композиции под замком: возврат из SAF-пикеров
+                            // (экспорт, импорт, папка автобэкапа) не теряет экран и не отменяет
+                            // начатую запись, а запросы извне ждут разблокировки.
+                            Box(
+                                modifier =
+                                    Modifier
+                                        .fillMaxSize()
+                                        .then(if (locked) Modifier.clearAndSetSemantics {} else Modifier),
+                            ) {
+                                MessagesNavHost(
+                                    startRequest = if (locked) null else startRequest,
+                                    onRestartRequired = { recreate() },
+                                )
+                            }
+                            if (locked) {
+                                Box(
+                                    modifier =
+                                        Modifier
+                                            .fillMaxSize()
+                                            .pointerInput(Unit) {
+                                                awaitPointerEventScope {
+                                                    while (true) {
+                                                        awaitPointerEvent().changes.forEach { it.consume() }
+                                                    }
+                                                }
+                                            },
+                                ) {
+                                    AppLockScreen(
+                                        pinHash = currentSecurity.pinHash,
+                                        onUnlocked = { unlocked = true },
+                                        biometricsEnabled = currentSecurity.appLockBiometrics,
+                                    )
+                                }
+                            }
                         }
                     }
                 }

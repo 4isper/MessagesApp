@@ -1,5 +1,6 @@
 package com.m4isper.messagesapp.presentation.chat
 
+import com.m4isper.messagesapp.domain.model.MessageTemplate
 import com.m4isper.messagesapp.presentation.conversations.components.parseRecipients
 import org.junit.jupiter.api.Assertions.assertEquals
 import org.junit.jupiter.api.Test
@@ -18,5 +19,27 @@ class ChatToolsTest {
             parseRecipients("+79990001122, +79990003344; +79990005566\n+79990001122"),
         )
         assertEquals(emptyList<String>(), parseRecipients("  , ; \n"))
+    }
+
+    @Test
+    fun `template variable is replaced with the contact name`() {
+        assertEquals("Анна, добрый день!", applyTemplateVariables("{name}, добрый день!", " Анна "))
+        assertEquals(", без имени", applyTemplateVariables("{name}, без имени", ""))
+        assertEquals("Без переменных", applyTemplateVariables("Без переменных", "Анна"))
+    }
+
+    @Test
+    fun `template search matches text and category and filters by category`() {
+        val templates =
+            listOf(
+                MessageTemplate("1", "Привет, {name}", "Друзья"),
+                MessageTemplate("2", "Оплата получена", "Работа"),
+                MessageTemplate("3", "Доброе утро", ""),
+            )
+        assertEquals(listOf("1"), filterTemplates(templates, "привет").map { it.id })
+        assertEquals(listOf("2"), filterTemplates(templates, "работа").map { it.id })
+        assertEquals(listOf("3"), filterTemplates(templates, "доб").map { it.id })
+        assertEquals(listOf("2"), filterTemplates(templates, "", "Работа").map { it.id })
+        assertEquals(3, filterTemplates(templates, "  ").size)
     }
 }

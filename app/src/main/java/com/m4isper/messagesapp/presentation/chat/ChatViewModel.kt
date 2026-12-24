@@ -13,6 +13,7 @@ import com.m4isper.messagesapp.domain.model.ConversationFlags
 import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.domain.model.Message
 import com.m4isper.messagesapp.domain.model.MessageStatus
+import com.m4isper.messagesapp.domain.model.MessageTemplate
 import com.m4isper.messagesapp.domain.model.MmsAttachmentDraft
 import com.m4isper.messagesapp.domain.model.ScheduledMessage
 import com.m4isper.messagesapp.domain.model.SendFailureReason
@@ -45,9 +46,12 @@ import com.m4isper.messagesapp.domain.usecase.SendMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.SendMmsUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAppLockUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationLockUseCase
+import com.m4isper.messagesapp.domain.usecase.SetConversationMutedUntilUseCase
+import com.m4isper.messagesapp.domain.usecase.SetConversationMutedUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationSoundUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationVibrationUseCase
 import com.m4isper.messagesapp.domain.usecase.SetMessageStarredUseCase
+import com.m4isper.messagesapp.domain.usecase.SetSpamAddressUseCase
 import com.m4isper.messagesapp.presentation.common.Loadable
 import com.m4isper.messagesapp.presentation.security.ChatLockSession
 import dev.zacsweers.metro.AppScope
@@ -139,6 +143,99 @@ private class ChatReplyState {
 
     /** Текст к отправке: цитата исходного сообщения перед черновиком, если ответ выбран. */
     fun bodyFor(draft: String): String = target.value?.let { quotedReplyBody(it.body, draft) } ?: draft
+}
+
+/** Постановка текущего черновика в отложенные: проверки, очистка поля и запись в хранилище. */
+private class ChatDraftScheduler(
+    private val composerDraft: ChatComposerDraft,
+    private val scheduledDrafts: ChatScheduledDraft,
+    private val resolveSim: () -> Int?,
+    private val currentTarget: () -> ChatTarget?,
+) {
+    fun scheduleAfter(delayMillis: Long) = scheduleAt(System.currentTimeMillis() + delayMillis)
+
+    fun scheduleAt(sendAtMillis: Long) {
+        val current = currentTarget()
+        val address = current?.address
+        val text = composerDraft.draft.value.trim()
+        val hasMmsFields = composerDraft.attachments.value.isNotEmpty() || composerDraft.subject.value.isNotBlank()
+        if (current == null || address == null || hasMmsFields) return
+        if (text.isEmpty() || sendAtMillis <= System.currentTimeMillis()) return
+        composerDraft.setDraft("")
+        scheduledDrafts.schedule(
+            threadId = current.threadId,
+            address = address,
+            text = text,
+            sendAtMillis = sendAtMillis,
+            subscriptionId = resolveSim(),
+            draftKey = draftKey(current.threadId, address),
+        )
+    }
+
+    fun cancel(id: String) = scheduledDrafts.cancel(id)
+}
+
+/** Пометка адреса открытого чата как спама. */
+private class ChatSpamReporter(
+    private val scope: CoroutineScope,
+    private val setSpamAddress: SetSpamAddressUseCase,
+    private val address: () -> String?,
+) {
+    fun mark() {
+        val target = address().orEmpty()
+        if (target.isBlank()) return
+        scope.launch { setSpamAddress(target, true) }
+    }
+}
+
+/** Прочитанность при открытии чата и подстановка prefill-текста в черновик. */
+private class ChatReadTracker(
+    private val scope: CoroutineScope,
+    private val composerDraft: ChatComposerDraft,
+    private val saveDraft: SaveDraftUseCase,
+    private val markConversationRead: MarkConversationReadUseCase,
+    private val notificationStyle: ChatNotificationStyle,
+    private val lockController: ChatLockController,
+) {
+    fun applyPrefill(
+        next: ChatTarget,
+        prefill: String?,
+    ) {
+        if (prefill.isNullOrBlank()) return
+        val key = draftKey(next.threadId, next.address)
+        val merged = mergeDraftPrefill(composerDraft.draft.value, prefill)
+        composerDraft.setDraft(merged)
+        scope.launch { saveDraft(key, merged) }
+    }
+
+    fun markRead(threadId: Long) {
+        scope.launch { markConversationRead(threadId) }
+    }
+
+    /** Открытие закрытого чата не отмечает переписку прочитанной, пока не введён PIN. */
+    fun markReadOnOpen(threadId: Long) {
+        val locked = notificationStyle.flags.value?.isLocked(threadId) == true
+        if (!locked || lockController.isUnlocked(threadId)) markRead(threadId)
+    }
+}
+
+/** Беззвучный режим открытого чата: навсегда или на время. */
+private class ChatMuteController(
+    private val scope: CoroutineScope,
+    private val setMutedUseCase: SetConversationMutedUseCase,
+    private val setMutedUntilUseCase: SetConversationMutedUntilUseCase,
+    private val threadId: () -> Long?,
+) {
+    fun setMuted(muted: Boolean) {
+        val id = threadId() ?: return
+        scope.launch { setMutedUseCase(id, muted) }
+    }
+
+    fun muteFor(durationMillis: Long) {
+        val id = threadId() ?: return
+        if (durationMillis <= 0L) return
+        scope.launch { setMutedUntilUseCase(id, System.currentTimeMillis() + durationMillis) }
+    }
 }
 
 /** Настройки звука и вибрации уведомлений по диалогам. */
@@ -319,7 +416,7 @@ private suspend fun dispatchDraft(
 
 private data class ChatExtras(
     val forwardTargets: List<ConversationSummary>,
-    val templates: List<String>,
+    val templates: List<MessageTemplate>,
     val scheduled: List<ScheduledMessage>,
     val replyTo: Message?,
     val firstUnreadKey: String?,
@@ -402,7 +499,7 @@ data class ChatUiState(
     /** Активные диалоги для листа «Переслать в…». */
     val forwardTargets: List<ConversationSummary> = emptyList(),
     /** Шаблоны быстрых ответов для композера. */
-    val templates: List<String> = emptyList(),
+    val templates: List<MessageTemplate> = emptyList(),
     /** Отложенные SMS (экран показывает относящиеся к открытому диалогу). */
     val scheduled: List<ScheduledMessage> = emptyList(),
     /** Размер текста сообщений из настроек. */
@@ -425,6 +522,10 @@ data class ChatUiState(
     val chatSoundUri: String? = null,
     /** Включена ли вибрация уведомлений этого диалога. */
     val chatVibration: Boolean = true,
+    /** Включён ли беззвучный режим этого диалога (постоянный или временный). */
+    val chatMuted: Boolean = false,
+    /** До какого времени действует временный мьют; 0 — постоянный или выключен. */
+    val chatMuteUntilMillis: Long = 0L,
     /** Замок диалога: закрыт ли он и чем открывается. */
     val lock: ChatLockState = ChatLockState(),
 )
@@ -462,8 +563,11 @@ class ChatViewModel(
     observeSecurity: ObserveSecurityUseCase,
     setConversationSound: SetConversationSoundUseCase,
     setConversationVibration: SetConversationVibrationUseCase,
+    private val setConversationMuted: SetConversationMutedUseCase,
+    private val setConversationMutedUntil: SetConversationMutedUntilUseCase,
     private val setConversationLock: SetConversationLockUseCase,
     private val setAppLock: SetAppLockUseCase,
+    setSpamAddress: SetSpamAddressUseCase,
     chatLockSession: ChatLockSession,
 ) : ViewModel() {
     private val target = MutableStateFlow<ChatTarget?>(null)
@@ -474,16 +578,28 @@ class ChatViewModel(
     private val sims = MutableStateFlow<List<SimInfo>>(emptyList())
     private val chosenSimId = MutableStateFlow<Int?>(null)
     private val forwardTargets = MutableStateFlow<List<ConversationSummary>>(emptyList())
-    private val templates = MutableStateFlow<List<String>>(emptyList())
+    private val templates = MutableStateFlow<List<MessageTemplate>>(emptyList())
     private val scheduled = MutableStateFlow<List<ScheduledMessage>>(emptyList())
     private val reply = ChatReplyState()
     private val unread = ChatUnreadTracker()
     private val notificationStyle =
         ChatNotificationStyle(viewModelScope, observeConversationFlags, setConversationSound, setConversationVibration)
+    private val muteController =
+        ChatMuteController(viewModelScope, setConversationMuted, setConversationMutedUntil) { target.value?.threadId }
+    private val spamReporter = ChatSpamReporter(viewModelScope, setSpamAddress) { target.value?.address }
     private val lockObserver =
         ChatLockObserver(viewModelScope, observeConversationFlags, observeSecurity, chatLockSession)
     private val lockController =
         ChatLockController(viewModelScope, chatLockSession, setConversationLock, setAppLock)
+    private val readTracker =
+        ChatReadTracker(
+            viewModelScope,
+            composerDraft,
+            saveDraft,
+            markConversationRead,
+            notificationStyle,
+            lockController,
+        )
     private val starred = ChatStarredState(viewModelScope, observeStarredKeys, setMessageStarred)
     private val scheduledDrafts =
         ChatScheduledDraft(
@@ -492,6 +608,13 @@ class ChatViewModel(
             addScheduledMessage = addScheduledMessage,
             cancelScheduledMessage = cancelScheduledMessage,
             clearDraft = clearDraft,
+        )
+    private val draftScheduler =
+        ChatDraftScheduler(
+            composerDraft = composerDraft,
+            scheduledDrafts = scheduledDrafts,
+            resolveSim = { resolveEffectiveSim(chosenSimId.value, settings.value.defaultSimId, sims.value) },
+            currentTarget = { target.value },
         )
 
     private val settings: StateFlow<AppSettings> =
@@ -524,9 +647,14 @@ class ChatViewModel(
                 when (content) {
                     is Loadable.Content -> {
                         failureTracker.track(content.data) { message -> event.value = ChatEvent.Failed(message) }
-                        unread.onMessages(target.value?.threadId, content.data, ::markReadOnOpen)
+                        unread.onMessages(target.value?.threadId, content.data, readTracker::markReadOnOpen)
                     }
-                    Loadable.Empty -> unread.onMessages(target.value?.threadId, emptyList(), ::markReadOnOpen)
+                    Loadable.Empty ->
+                        unread.onMessages(
+                            target.value?.threadId,
+                            emptyList(),
+                            readTracker::markReadOnOpen,
+                        )
                     else -> Unit
                 }
             }
@@ -627,6 +755,8 @@ class ChatViewModel(
                 firstUnreadKey = extras.firstUnreadKey,
                 chatSoundUri = extras.flags?.soundUris?.get(state.threadId),
                 chatVibration = state.threadId?.let { id -> extras.flags?.isVibrationOff(id) != true } ?: true,
+                chatMuted = state.threadId?.let { id -> extras.flags?.isMuted(id) == true } ?: false,
+                chatMuteUntilMillis = state.threadId?.let { id -> extras.flags?.mutedUntilMillis?.get(id) ?: 0L } ?: 0L,
                 lock = chatLockStateOf(state.threadId, extras.lockSnapshot),
             )
         }.stateIn(
@@ -650,7 +780,7 @@ class ChatViewModel(
     ) {
         val next = chatTargetOf(threadId, address, title, contactId, extraAddresses)
         if (target.value == next) {
-            applyPrefill(next, prefill)
+            readTracker.applyPrefill(next, prefill)
             return
         }
         unread.onOpen(next.threadId)
@@ -701,6 +831,15 @@ class ChatViewModel(
     fun setChatVibration(enabled: Boolean) {
         target.value?.threadId?.let { threadId -> notificationStyle.setVibration(threadId, enabled) }
     }
+
+    /** Беззвучный режим чата навсегда или его отключение. */
+    fun setChatMuted(muted: Boolean) = muteController.setMuted(muted)
+
+    /** Временный беззвучный режим на [durationMillis]; по истечении звук вернётся сам. */
+    fun muteChatFor(durationMillis: Long) = muteController.muteFor(durationMillis)
+
+    /** Помечает адрес открытого чата спамом: переписка уходит в папку «Спам». */
+    fun markAsSpam() = spamReporter.mark()
 
     /** Ставит или снимает замок открытого диалога; текущий сеанс остаётся открытым. */
     fun setChatLocked(locked: Boolean) {
@@ -807,7 +946,7 @@ class ChatViewModel(
         } else if (current.extraAddresses.isNotEmpty()) {
             target.value = current.copy(extraAddresses = emptyList())
         }
-        markRead(queued.threadId)
+        readTracker.markRead(queued.threadId)
     }
 
     /** Повторная отправка упавшего сообщения: строка провайдера возвращается в outbox. */
@@ -872,7 +1011,7 @@ class ChatViewModel(
     /** Отмечает ветку прочитанной; вызывается, когда переписка показана на экране. */
     fun markRead() {
         val threadId = target.value?.threadId ?: return
-        unread.requestMarkRead(threadId, ::markRead)
+        unread.requestMarkRead(threadId, readTracker::markRead)
     }
 
     fun refresh() {
@@ -884,33 +1023,12 @@ class ChatViewModel(
     }
 
     /** Откладывает текущий черновик на [delayMillis] от текущего момента. */
-    fun scheduleDraft(delayMillis: Long) {
-        scheduleDraftAt(System.currentTimeMillis() + delayMillis)
-    }
+    fun scheduleDraft(delayMillis: Long) = draftScheduler.scheduleAfter(delayMillis)
 
     /** Откладывает текущий черновик на конкретное время: запись в хранилище + будильник. */
-    fun scheduleDraftAt(sendAtMillis: Long) {
-        val current = target.value
-        val address = current?.address
-        val text = composerDraft.draft.value.trim()
-        val hasMmsFields =
-            composerDraft.attachments.value.isNotEmpty() || composerDraft.subject.value.isNotBlank()
-        if (current == null || address == null || hasMmsFields) return
-        if (text.isEmpty() || sendAtMillis <= System.currentTimeMillis()) return
-        composerDraft.setDraft("")
-        scheduledDrafts.schedule(
-            threadId = current.threadId,
-            address = address,
-            text = text,
-            sendAtMillis = sendAtMillis,
-            subscriptionId = resolveEffectiveSim(chosenSimId.value, settings.value.defaultSimId, sims.value),
-            draftKey = draftKey(current.threadId, address),
-        )
-    }
+    fun scheduleDraftAt(sendAtMillis: Long) = draftScheduler.scheduleAt(sendAtMillis)
 
-    fun cancelScheduled(id: String) {
-        scheduledDrafts.cancel(id)
-    }
+    fun cancelScheduled(id: String) = draftScheduler.cancel(id)
 
     /** «Отметить непрочитанным» из меню чата: возвращает ветку непрочитанной и уводит в список. */
     fun markUnreadAndClose(onDone: () -> Unit) {
@@ -920,29 +1038,6 @@ class ChatViewModel(
             onDone()
         }
     }
-
-    private fun applyPrefill(
-        next: ChatTarget,
-        prefill: String?,
-    ) {
-        if (prefill.isNullOrBlank()) return
-        val key = draftKey(next.threadId, next.address)
-        val merged = mergeDraftPrefill(composerDraft.draft.value, prefill)
-        composerDraft.setDraft(merged)
-        viewModelScope.launch { saveDraft(key, merged) }
-    }
-
-    private fun markRead(threadId: Long) {
-        viewModelScope.launch { markConversationRead(threadId) }
-    }
-
-    /** Открытие закрытого чата не отмечает переписку прочитанной, пока не введён PIN. */
-    private fun markReadOnOpen(threadId: Long) {
-        val locked = notificationStyle.flags.value?.isLocked(threadId) == true
-        if (!locked || lockController.isUnlocked(threadId)) markRead(threadId)
-    }
-
-    private companion object {
-        const val STOP_TIMEOUT_MILLIS = 5_000L
-    }
 }
+
+private const val STOP_TIMEOUT_MILLIS = 5_000L

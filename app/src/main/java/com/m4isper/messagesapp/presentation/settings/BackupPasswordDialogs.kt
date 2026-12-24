@@ -123,3 +123,60 @@ internal fun ExportPasswordDialog(
         },
     )
 }
+
+/** Пароль шифрования автокопий: задать новый или убрать уже установленный. */
+@Composable
+internal fun BackupPasswordDialog(
+    hasPassword: Boolean,
+    onSave: (String) -> Unit,
+    onClear: () -> Unit,
+    onDismiss: () -> Unit,
+) {
+    var password by remember { mutableStateOf("") }
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        title = { Text(stringResource(R.string.backup_password_title)) },
+        text = {
+            Column {
+                Text(
+                    text = stringResource(R.string.backup_password_hint),
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+                OutlinedTextField(
+                    value = password,
+                    onValueChange = { password = it },
+                    label = { Text(stringResource(R.string.backup_password_label)) },
+                    singleLine = true,
+                    visualTransformation = PasswordVisualTransformation(),
+                    keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Password),
+                    modifier =
+                        Modifier
+                            .fillMaxWidth()
+                            .padding(top = 12.dp)
+                            .testTag("backup_password_input"),
+                )
+                if (hasPassword) {
+                    TextButton(
+                        onClick = onClear,
+                        modifier = Modifier.padding(top = 4.dp).testTag("backup_password_remove"),
+                    ) {
+                        Text(stringResource(R.string.backup_password_remove))
+                    }
+                }
+            }
+        },
+        confirmButton = {
+            Button(
+                onClick = { onSave(password) },
+                enabled = password.isNotBlank(),
+                modifier = Modifier.testTag("backup_password_confirm"),
+            ) {
+                Text(stringResource(R.string.backup_password_save))
+            }
+        },
+        dismissButton = {
+            TextButton(onClick = onDismiss) { Text(stringResource(R.string.cancel)) }
+        },
+    )
+}

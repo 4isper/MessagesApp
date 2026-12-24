@@ -49,6 +49,7 @@ import androidx.compose.material.icons.filled.Call
 import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.ContentCopy
+import androidx.compose.material.icons.filled.DateRange
 import androidx.compose.material.icons.filled.ErrorOutline
 import androidx.compose.material.icons.filled.KeyboardArrowDown
 import androidx.compose.material.icons.filled.Lock
@@ -59,6 +60,7 @@ import androidx.compose.material.icons.filled.Notifications
 import androidx.compose.material.icons.filled.Person
 import androidx.compose.material.icons.filled.PersonAdd
 import androidx.compose.material.icons.filled.Refresh
+import androidx.compose.material.icons.filled.Report
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.outlined.Schedule
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -163,6 +165,7 @@ fun ChatScreen(
     focusMessageKey: String? = null,
     extraAddresses: List<String> = emptyList(),
     onForward: (ConversationSummary, String) -> Unit = { _, _ -> },
+    onSpamRules: () -> Unit = {},
     onBack: () -> Unit,
     showBackButton: Boolean,
     modifier: Modifier = Modifier,
@@ -175,7 +178,11 @@ fun ChatScreen(
     val scope = rememberCoroutineScope()
     var pendingDelete by remember { mutableStateOf<Message?>(null) }
     var detailMessage by remember { mutableStateOf<Message?>(null) }
-    var forwardMessage by remember { mutableStateOf<Message?>(null) }
+    var forwardText by remember { mutableStateOf<String?>(null) }
+    var forwardFromBatch by remember { mutableStateOf(false) }
+    var datePickerOpen by remember { mutableStateOf(false) }
+    var dateJumpMillis by remember { mutableStateOf<Long?>(null) }
+    var confirmSpam by remember { mutableStateOf(false) }
     var templatesOpen by remember { mutableStateOf(false) }
     var scheduleOpen by remember { mutableStateOf(false) }
     var attachmentSheetOpen by remember { mutableStateOf(false) }
@@ -301,6 +308,7 @@ fun ChatScreen(
             message.isOutgoing && message.status == MessageStatus.FAILED
         }
     val selectedMessages = messageList.filter { message -> message.stableKey in selectedKeys }
+    val selectedText = selectedMessages.joinToString(separator = "\n\n") { message -> message.body }
     val replyPreview =
         uiState.replyTo?.let { target ->
             ReplyPreview(
@@ -340,6 +348,8 @@ fun ChatScreen(
         onRetry = viewModel::retry,
     )
     val copiedText = stringResource(R.string.chat_copied)
+    val spamMovedText = stringResource(R.string.chat_spam_moved)
+    val spamRulesAction = stringResource(R.string.spam_rules_title)
     val onCopyOtp: (String) -> Unit = { code -> copyToClipboard(context, code, copiedText) }
     val onCopy: (Message) -> Unit = { message ->
         context
@@ -367,19 +377,18 @@ fun ChatScreen(
                     selectedCount = selectedMessages.size,
                     onClose = clearBatchSelection,
                     onCopy = {
-                        copyToClipboard(
-                            context,
-                            selectedMessages.joinToString(separator = "\n\n") { message -> message.body },
-                            copiedText,
-                        )
+                        copyToClipboard(context, selectedText, copiedText)
                         clearBatchSelection()
                     },
                     onShare = {
-                        shareMessage(
-                            context,
-                            selectedMessages.joinToString(separator = "\n\n") { message -> message.body },
-                        )
+                        shareMessage(context, selectedText)
                         clearBatchSelection()
+                    },
+                    onForward = {
+                        if (selectedMessages.isNotEmpty()) {
+                            forwardText = selectedText
+                            forwardFromBatch = true
+                        }
                     },
                     onDelete = { if (selectedMessages.isNotEmpty()) pendingBatchDelete = selectedMessages },
                 )
@@ -422,6 +431,18 @@ fun ChatScreen(
                     },
                     canRetryAllFailed = hasFailedMessages,
                     onRetryAllFailed = viewModel::retryAllFailed,
+                    onGoToDate =
+                        if (messageList.isNotEmpty()) {
+                            { datePickerOpen = true }
+                        } else {
+                            null
+                        },
+                    onSpamClick =
+                        if (uiState.address.isNotBlank()) {
+                            { confirmSpam = true }
+                        } else {
+                            null
+                        },
                     onSoundClick =
                         if (uiState.threadId != null) {
                             { soundSheetOpen = true }
@@ -520,6 +541,8 @@ fun ChatScreen(
                         bottomPadding = spacing.s,
                         initialFocusKey = focusMessageKey,
                         scrollToKey = if (searchOpen && searchQuery.isNotBlank()) activeMatchKey else null,
+                        jumpToDateMillis = dateJumpMillis,
+                        onJumpToDateConsumed = { dateJumpMillis = null },
                         highlightQuery = if (searchOpen) searchQuery.trim() else "",
                         autoScrollPaused = searchOpen,
                         batchSelectionMode = selectionMode,
@@ -532,7 +555,10 @@ fun ChatScreen(
                         onCopy = onCopy,
                         onCopyOtp = onCopyOtp,
                         onShare = { message -> shareMessage(context, message.body) },
-                        onForward = { message -> forwardMessage = message },
+                        onForward = { message ->
+                            forwardText = message.body
+                            forwardFromBatch = false
+                        },
                         onReply = viewModel::startReply,
                         onDelete = { pendingDelete = it },
                         onDetails = { detailMessage = it },
@@ -577,6 +603,31 @@ fun ChatScreen(
         )
     }
 
+    if (confirmSpam) {
+        ConfirmDialog(
+            title = stringResource(R.string.chat_spam_confirm_title),
+            text = stringResource(R.string.chat_spam_confirm_text),
+            confirmLabel = stringResource(R.string.chat_spam_confirm_action),
+            onConfirm = {
+                confirmSpam = false
+                viewModel.markAsSpam()
+                scope.launch {
+                    val result =
+                        snackbarHostState.showSnackbar(
+                            message = spamMovedText,
+                            actionLabel = spamRulesAction,
+                            duration = SnackbarDuration.Long,
+                        )
+                    if (result == SnackbarResult.ActionPerformed) onSpamRules()
+                }
+            },
+            onDismiss = { confirmSpam = false },
+            confirmTestTag = "chat_spam_confirm",
+            dismissTestTag = "chat_spam_cancel",
+            danger = true,
+        )
+    }
+
     detailMessage?.let { message ->
         MessageDetailsDialog(
             message = message,
@@ -585,14 +636,31 @@ fun ChatScreen(
         )
     }
 
-    forwardMessage?.let { message ->
+    forwardText?.let { text ->
         ForwardSheet(
             targets = uiState.forwardTargets,
             onPick = { target ->
-                forwardMessage = null
-                onForward(target, message.body)
+                forwardText = null
+                if (forwardFromBatch) {
+                    forwardFromBatch = false
+                    clearBatchSelection()
+                }
+                onForward(target, text)
             },
-            onDismiss = { forwardMessage = null },
+            onDismiss = {
+                forwardText = null
+                forwardFromBatch = false
+            },
+        )
+    }
+
+    if (datePickerOpen) {
+        ChatDateJumpDialog(
+            onPicked = { dayStartMillis ->
+                datePickerOpen = false
+                dateJumpMillis = dayStartMillis
+            },
+            onDismiss = { datePickerOpen = false },
         )
     }
 
@@ -600,7 +668,9 @@ fun ChatScreen(
         TemplatesSheet(
             templates = uiState.templates,
             onPick = { template ->
-                viewModel.onDraftChange(applyReplyTemplate(uiState.draft, template))
+                viewModel.onDraftChange(
+                    applyReplyTemplate(uiState.draft, applyTemplateVariables(template.text, uiState.title)),
+                )
                 templatesOpen = false
             },
             onDismiss = { templatesOpen = false },
@@ -663,6 +733,8 @@ fun ChatScreen(
             soundLabel = chatSoundLabel,
             hasCustomSound = uiState.chatSoundUri != null,
             vibration = uiState.chatVibration,
+            muted = uiState.chatMuted,
+            muteUntilMillis = uiState.chatMuteUntilMillis,
             onPickSound = {
                 soundSheetOpen = false
                 val defaultUri = RingtoneManager.getDefaultUri(RingtoneManager.TYPE_NOTIFICATION)
@@ -682,6 +754,18 @@ fun ChatScreen(
             },
             onResetSound = { viewModel.setChatSound(null) },
             onVibrationChange = viewModel::setChatVibration,
+            onMuteOff = {
+                viewModel.setChatMuted(false)
+                soundSheetOpen = false
+            },
+            onMuteFor = { duration ->
+                viewModel.muteChatFor(duration)
+                soundSheetOpen = false
+            },
+            onMuteForever = {
+                viewModel.setChatMuted(true)
+                soundSheetOpen = false
+            },
             onDismiss = { soundSheetOpen = false },
         )
     }
@@ -725,6 +809,8 @@ private fun ChatTopBarHost(
     onSelectMessages: () -> Unit,
     canRetryAllFailed: Boolean,
     onRetryAllFailed: () -> Unit,
+    onGoToDate: (() -> Unit)?,
+    onSpamClick: (() -> Unit)?,
     onSoundClick: (() -> Unit)?,
     chatLocked: Boolean,
     onLockClick: (() -> Unit)?,
@@ -754,6 +840,8 @@ private fun ChatTopBarHost(
             onSelectMessages = onSelectMessages,
             canRetryAllFailed = canRetryAllFailed,
             onRetryAllFailed = onRetryAllFailed,
+            onGoToDate = onGoToDate,
+            onSpamClick = onSpamClick,
             onSoundClick = onSoundClick,
             chatLocked = chatLocked,
             onLockClick = onLockClick,
@@ -769,6 +857,8 @@ private fun ChatContent(
     bottomPadding: Dp,
     initialFocusKey: String?,
     scrollToKey: String?,
+    jumpToDateMillis: Long?,
+    onJumpToDateConsumed: () -> Unit,
     highlightQuery: String,
     autoScrollPaused: Boolean,
     batchSelectionMode: Boolean,
@@ -810,6 +900,8 @@ private fun ChatContent(
                 bottomPadding = bottomPadding,
                 initialFocusKey = initialFocusKey,
                 scrollToKey = scrollToKey,
+                jumpToDateMillis = jumpToDateMillis,
+                onJumpToDateConsumed = onJumpToDateConsumed,
                 highlightQuery = highlightQuery,
                 autoScrollPaused = autoScrollPaused,
                 batchSelectionMode = batchSelectionMode,
@@ -984,6 +1076,8 @@ private fun ChatTopBar(
     onSelectMessages: () -> Unit,
     canRetryAllFailed: Boolean,
     onRetryAllFailed: () -> Unit,
+    onGoToDate: (() -> Unit)?,
+    onSpamClick: (() -> Unit)?,
     onSoundClick: (() -> Unit)?,
     chatLocked: Boolean,
     onLockClick: (() -> Unit)?,
@@ -1116,6 +1210,17 @@ private fun ChatTopBar(
                                         modifier = Modifier.testTag("chat_lock_menu"),
                                     )
                                 }
+                                if (onSpamClick != null) {
+                                    AppMenuItem(
+                                        text = stringResource(R.string.chat_menu_spam),
+                                        onClick = {
+                                            menuOpen = false
+                                            onSpamClick()
+                                        },
+                                        icon = Icons.Filled.Report,
+                                        modifier = Modifier.testTag("chat_spam_menu"),
+                                    )
+                                }
                                 AppMenuItem(
                                     text = stringResource(R.string.chat_copy_number),
                                     onClick = {
@@ -1142,6 +1247,17 @@ private fun ChatTopBar(
                                             onRetryAllFailed()
                                         },
                                         icon = Icons.Filled.Refresh,
+                                    )
+                                }
+                                if (onGoToDate != null) {
+                                    AppMenuItem(
+                                        text = stringResource(R.string.chat_menu_go_to_date),
+                                        onClick = {
+                                            menuOpen = false
+                                            onGoToDate()
+                                        },
+                                        icon = Icons.Filled.DateRange,
+                                        modifier = Modifier.testTag("chat_go_to_date_menu"),
                                     )
                                 }
                                 if (canSelectMessages) {
@@ -1293,6 +1409,8 @@ private fun ChatTimelineList(
     bottomPadding: Dp,
     initialFocusKey: String?,
     scrollToKey: String?,
+    jumpToDateMillis: Long?,
+    onJumpToDateConsumed: () -> Unit,
     highlightQuery: String,
     autoScrollPaused: Boolean,
     batchSelectionMode: Boolean,
@@ -1400,6 +1518,25 @@ private fun ChatTimelineList(
         if (index >= 0) {
             val extra = if (visibleMessages.size < messages.size) 1 else 0
             listState.animateScrollToItem(index + extra)
+        }
+    }
+    // «К дате»: показываем всю переписку и прокручиваем к первому сообщению выбранного дня.
+    var pendingDateKey by remember(threadId) { mutableStateOf<String?>(null) }
+    LaunchedEffect(jumpToDateMillis) {
+        val dayStart = jumpToDateMillis ?: return@LaunchedEffect
+        val key = jumpToDateKey(messages, dayStart) ?: return@LaunchedEffect
+        visibleCount = messages.size
+        pendingDateKey = key
+        onJumpToDateConsumed()
+    }
+    LaunchedEffect(pendingDateKey, timeline.size) {
+        val key = pendingDateKey ?: return@LaunchedEffect
+        val index = timeline.indexOfFirst { item -> item is ChatTimelineItem.Bubble && item.message.stableKey == key }
+        if (index >= 0) {
+            val extra = if (visibleMessages.size < messages.size) 1 else 0
+            listState.scrollToItem(index + extra)
+            pendingDateKey = null
+            unseenNew = false
         }
     }
     // Переход к первому непрочитанному: при необходимости догружаем окно и прокручиваем к нему.

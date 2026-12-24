@@ -22,6 +22,7 @@ import com.m4isper.messagesapp.domain.usecase.SetAppLockBiometricsUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAppLockUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAutoBackupFolderUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAutoBackupIntervalUseCase
+import com.m4isper.messagesapp.domain.usecase.SetAutoBackupPasswordUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAutoDeleteOtpUseCase
 import com.m4isper.messagesapp.domain.usecase.SetBlockedKeywordsUseCase
 import com.m4isper.messagesapp.domain.usecase.SetChatTextSizeUseCase
@@ -111,6 +112,7 @@ class SettingsViewModelTest {
             setAutoDeleteOtpUseCase = SetAutoDeleteOtpUseCase(settings),
             setAutoBackupIntervalUseCase = SetAutoBackupIntervalUseCase(settings),
             setAutoBackupFolderUseCase = SetAutoBackupFolderUseCase(settings),
+            setAutoBackupPasswordUseCase = SetAutoBackupPasswordUseCase(settings),
             runAutoBackupUseCase = RunAutoBackupUseCase(settings, conversations, autoBackupStorage),
         )
 
@@ -338,7 +340,42 @@ class SettingsViewModelTest {
             assertEquals("content://docs/tree/primary%3ADownload", autoBackupStorage.saves.single().first)
             assertTrue(viewModel.uiState.value.settings.autoBackupLastAtMillis > 0L)
 
+            viewModel.setAutoBackupPassword("секрет")
+            advanceUntilIdle()
+            val encrypted = viewModel.runAutoBackupNow()
+            assertTrue(encrypted is AutoBackupOutcome.Saved)
+            assertTrue(viewModel.uiState.value.settings.autoBackupPassword == "секрет")
+            assertTrue(
+                autoBackupStorage.saves
+                    .last()
+                    .third
+                    .startsWith("MESSAGESAPP-ENC-V1:"),
+            )
+
             autoBackupStorage.result = false
             assertEquals(AutoBackupOutcome.Failed, viewModel.runAutoBackupNow())
+        }
+
+    @Test
+    fun `template category is saved and template is removed by id`() =
+        runTest {
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            advanceUntilIdle()
+
+            viewModel.addTemplate("Привет, {name}", "Друзья")
+            advanceUntilIdle()
+            val saved =
+                viewModel.uiState.value.templates
+                    .single()
+            assertEquals("Привет, {name}", saved.text)
+            assertEquals("Друзья", saved.category)
+
+            viewModel.removeTemplate(saved.id)
+            advanceUntilIdle()
+            assertTrue(
+                viewModel.uiState.value.templates
+                    .isEmpty(),
+            )
         }
 }

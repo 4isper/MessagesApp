@@ -89,6 +89,10 @@ class SharedPrefsSettingsStore(
         update { it.copy(autoBackupLastAtMillis = millis) }
     }
 
+    override suspend fun setAutoBackupPassword(password: String) {
+        update { it.copy(autoBackupPassword = password) }
+    }
+
     private fun update(transform: (AppSettings) -> AppSettings) {
         val current = state.value
         val next = transform(current)
@@ -109,6 +113,7 @@ class SharedPrefsSettingsStore(
                 .putInt(KEY_AUTO_BACKUP_INTERVAL_DAYS, next.autoBackupIntervalDays)
                 .putString(KEY_AUTO_BACKUP_FOLDER, next.autoBackupFolderUri)
                 .putLong(KEY_AUTO_BACKUP_LAST_AT, next.autoBackupLastAtMillis)
+                .putString(KEY_AUTO_BACKUP_PASSWORD, next.autoBackupPassword)
         val simId = next.defaultSimId
         if (simId == null) editor.remove(KEY_DEFAULT_SIM) else editor.putInt(KEY_DEFAULT_SIM, simId)
         editor.apply()
@@ -134,6 +139,7 @@ private fun read(prefs: android.content.SharedPreferences): AppSettings =
             AutoBackup.normalizeInterval(prefs.getInt(KEY_AUTO_BACKUP_INTERVAL_DAYS, AutoBackup.OFF)),
         autoBackupFolderUri = prefs.getString(KEY_AUTO_BACKUP_FOLDER, "").orEmpty(),
         autoBackupLastAtMillis = prefs.getLong(KEY_AUTO_BACKUP_LAST_AT, 0L),
+        autoBackupPassword = prefs.getString(KEY_AUTO_BACKUP_PASSWORD, "").orEmpty(),
     )
 
 /** Неизвестное значение (старая версия, правка вручную) откатывается к умолчанию. */
@@ -161,4 +167,5 @@ private const val KEY_AUTO_DELETE_OTP = "auto_delete_otp"
 private const val KEY_AUTO_BACKUP_INTERVAL_DAYS = "auto_backup_interval_days"
 private const val KEY_AUTO_BACKUP_FOLDER = "auto_backup_folder_uri"
 private const val KEY_AUTO_BACKUP_LAST_AT = "auto_backup_last_at_millis"
+private const val KEY_AUTO_BACKUP_PASSWORD = "auto_backup_password"
 private const val NO_SIM = -1

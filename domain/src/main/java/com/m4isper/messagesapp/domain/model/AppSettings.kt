@@ -45,4 +45,6 @@ data class AppSettings(
     val autoBackupFolderUri: String = "",
     /** Когда последний раз удалось сохранить автокопию; 0 — копий ещё не было. */
     val autoBackupLastAtMillis: Long = 0L,
+    /** Пароль шифрования автокопий; пусто — копии пишутся обычным JSON. */
+    val autoBackupPassword: String = "",
 )

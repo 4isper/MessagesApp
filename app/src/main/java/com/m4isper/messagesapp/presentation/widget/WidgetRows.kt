@@ -23,6 +23,7 @@ internal fun widgetStrings(context: Context): WidgetStrings =
         lockedTitle = context.getString(R.string.widget_locked_title),
         lockedHint = context.getString(R.string.widget_locked_hint),
         markRead = context.getString(R.string.notification_action_mark_read),
+        newMessage = context.getString(R.string.shortcut_new_message),
     )
 
 /** Состояние содержимого виджета по текущему списку диалогов. */

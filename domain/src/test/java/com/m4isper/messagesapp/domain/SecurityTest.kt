@@ -67,6 +67,11 @@ class SecurityTest {
             muted: Boolean,
         ) = Unit
 
+        override suspend fun muteUntil(
+            threadId: Long,
+            untilMillis: Long,
+        ) = Unit
+
         override suspend fun setSoundUri(
             threadId: Long,
             uri: String?,

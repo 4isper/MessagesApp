@@ -53,6 +53,23 @@ internal fun MessagesWidgetContent(
                         title = strings.title,
                         // Шапка ведёт в приложение: из виджета есть путь ко всем диалогам.
                         modifier = GlanceModifier.clickable(actionStartActivity(openApp)),
+                        actions = {
+                            Box(
+                                modifier =
+                                    GlanceModifier
+                                        .size(40.dp)
+                                        .clickable(actionStartActivity(newMessageIntent(packageName)))
+                                        .semantics { contentDescription = strings.newMessage },
+                                contentAlignment = Alignment.Center,
+                            ) {
+                                Image(
+                                    provider = ImageProvider(R.drawable.ic_shortcut_message),
+                                    contentDescription = null,
+                                    colorFilter = ColorFilter.tint(GlanceTheme.colors.onSurface),
+                                    modifier = GlanceModifier.size(20.dp),
+                                )
+                            }
+                        },
                     )
                 }
             } else {

@@ -1,7 +1,9 @@
 package com.m4isper.messagesapp.domain
 
 import com.m4isper.messagesapp.domain.backup.autoBackupFileName
+import com.m4isper.messagesapp.domain.backup.decryptBackup
 import com.m4isper.messagesapp.domain.backup.isAutoBackupDue
+import com.m4isper.messagesapp.domain.backup.isEncryptedBackup
 import com.m4isper.messagesapp.domain.backup.staleAutoBackupFiles
 import com.m4isper.messagesapp.domain.model.AppSettings
 import com.m4isper.messagesapp.domain.model.AutoBackup
@@ -19,6 +21,7 @@ import com.m4isper.messagesapp.domain.repository.SettingsStore
 import com.m4isper.messagesapp.domain.usecase.RunAutoBackupUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAutoBackupFolderUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAutoBackupIntervalUseCase
+import com.m4isper.messagesapp.domain.usecase.SetAutoBackupPasswordUseCase
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.emptyFlow
@@ -93,6 +96,10 @@ class AutoBackupTest {
 
         override suspend fun setAutoBackupLastAtMillis(millis: Long) {
             state.value = state.value.copy(autoBackupLastAtMillis = millis)
+        }
+
+        override suspend fun setAutoBackupPassword(password: String) {
+            state.value = state.value.copy(autoBackupPassword = password)
         }
     }
 
@@ -262,6 +269,38 @@ class AutoBackupTest {
 
             assertEquals(AutoBackupOutcome.Failed, useCase())
             assertEquals(lastAt, store.state.value.autoBackupLastAtMillis)
+        }
+
+    @Test
+    fun `saved copy is encrypted with the configured backup password`() =
+        runTest {
+            val store = FakeSettingsStore()
+            store.setAutoBackupFolderUri("content://docs/tree/primary%3ADownload")
+            store.setAutoBackupIntervalDays(AutoBackup.DAILY)
+            SetAutoBackupPasswordUseCase(store)("секрет")
+            val repository =
+                FakeRepository().apply {
+                    messages =
+                        listOf(
+                            BackupMessage(
+                                address = "+79990001122",
+                                body = "Приватный текст",
+                                timestampMillis = now - 1_000L,
+                                outgoing = false,
+                                read = false,
+                            ),
+                        )
+                }
+            val storage = FakeStorage()
+            val useCase = RunAutoBackupUseCase(store, repository, storage) { now }
+
+            assertEquals(AutoBackupOutcome.Saved(savedName), useCase())
+
+            val content = storage.saves.single().content
+            assertTrue(isEncryptedBackup(content))
+            val decrypted = decryptBackup(content, "секрет")
+            assertTrue(decrypted != null && decrypted.contains("Приватный текст"))
+            assertEquals(null, decryptBackup(content, "неверный"))
         }
 
     @Test

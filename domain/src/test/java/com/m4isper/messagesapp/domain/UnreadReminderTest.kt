@@ -46,6 +46,8 @@ class UnreadReminderTest {
         override suspend fun setAutoBackupFolderUri(uri: String) = Unit
 
         override suspend fun setAutoBackupLastAtMillis(millis: Long) = Unit
+
+        override suspend fun setAutoBackupPassword(password: String) = Unit
     }
 
     @Test

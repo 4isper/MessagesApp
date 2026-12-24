@@ -25,8 +25,11 @@ interface ConversationRepository {
     /** Загружает сообщения по ключам `sms-<id>` / `mms-<id>` (избранное), новые сверху. */
     suspend fun loadMessagesByKeys(keys: Set<String>): List<SearchMessageHit>
 
-    /** Все SMS для локального экспорта в JSON. */
+    /** Все SMS и MMS для локального экспорта. */
     suspend fun loadMessagesForBackup(): List<BackupMessage>
+
+    /** Сообщения выбранных веток для экспорта; `null` — все переписки. */
+    suspend fun loadMessagesForBackup(threadIds: Set<Long>?): List<BackupMessage> = loadMessagesForBackup()
 
     /** Записывает импортированные SMS в провайдер, пропуская уже существующие записи. */
     suspend fun importMessages(messages: List<BackupMessage>): ImportWriteResult

@@ -1,0 +1,171 @@
+package com.m4isper.messagesapp.presentation.storage
+
+import com.m4isper.messagesapp.domain.model.ConversationSummary
+import com.m4isper.messagesapp.domain.model.Participant
+import com.m4isper.messagesapp.domain.model.StorageUsage
+import com.m4isper.messagesapp.domain.model.ThreadStorage
+import com.m4isper.messagesapp.domain.repository.StorageRepository
+import com.m4isper.messagesapp.domain.usecase.DeleteAllMessagesUseCase
+import com.m4isper.messagesapp.domain.usecase.DeleteMmsAttachmentsUseCase
+import com.m4isper.messagesapp.domain.usecase.LoadStorageUsageUseCase
+import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
+import com.m4isper.messagesapp.testing.FakeArchiveStore
+import com.m4isper.messagesapp.testing.FakeBlockStore
+import com.m4isper.messagesapp.testing.FakeConversationRepository
+import com.m4isper.messagesapp.testing.FakeFlagsStore
+import com.m4isper.messagesapp.testing.FakeSpamStore
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.ExperimentalCoroutinesApi
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.test.TestScope
+import kotlinx.coroutines.test.UnconfinedTestDispatcher
+import kotlinx.coroutines.test.advanceUntilIdle
+import kotlinx.coroutines.test.resetMain
+import kotlinx.coroutines.test.runTest
+import kotlinx.coroutines.test.setMain
+import org.junit.After
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Before
+import org.junit.Test
+
+@OptIn(ExperimentalCoroutinesApi::class)
+class StorageViewModelTest {
+    private class FakeStorageRepository : StorageRepository {
+        var usage =
+            StorageUsage(
+                smsCount = 3,
+                mmsCount = 1,
+                attachmentCount = 2,
+                attachmentBytes = 5000L,
+                threads =
+                    listOf(
+                        ThreadStorage(
+                            threadId = 1L,
+                            smsCount = 2,
+                            mmsCount = 1,
+                            attachmentCount = 0,
+                            attachmentBytes = 0L,
+                        ),
+                        ThreadStorage(
+                            threadId = 2L,
+                            smsCount = 1,
+                            mmsCount = 1,
+                            attachmentCount = 2,
+                            attachmentBytes = 5000L,
+                        ),
+                    ),
+            )
+        var nextUsage: StorageUsage? = null
+        var deleteAllResult = true
+        var deleteAttachmentsResult = true
+        var deletedAll = 0
+        var deletedAttachments = 0
+
+        override suspend fun loadUsage(): StorageUsage = usage
+
+        override suspend fun deleteAllMessages(): Boolean {
+            deletedAll++
+            nextUsage?.let {
+                usage = it
+                nextUsage = null
+            }
+            return deleteAllResult
+        }
+
+        override suspend fun deleteMmsAttachments(): Boolean {
+            deletedAttachments++
+            nextUsage?.let {
+                usage = it
+                nextUsage = null
+            }
+            return deleteAttachmentsResult
+        }
+    }
+
+    private val conversations = FakeConversationRepository()
+    private val repository = FakeStorageRepository()
+    private val archive = FakeArchiveStore()
+    private val block = FakeBlockStore()
+    private val flags = FakeFlagsStore()
+    private val spam = FakeSpamStore()
+
+    @Before
+    fun setUp() {
+        Dispatchers.setMain(UnconfinedTestDispatcher())
+    }
+
+    @After
+    fun tearDown() {
+        Dispatchers.resetMain()
+    }
+
+    private fun summary(
+        threadId: Long,
+        title: String,
+    ) = ConversationSummary(
+        threadId = threadId,
+        participants = listOf(Participant(address = "+7999000$threadId", displayName = title)),
+        snippet = "Привет",
+        dateMillis = 100L,
+        unreadCount = 0,
+        messageCount = 1,
+    )
+
+    private fun createViewModel(): StorageViewModel =
+        StorageViewModel(
+            observeConversations = ObserveConversationListUseCase(conversations, archive, block, flags, spam),
+            loadUsage = LoadStorageUsageUseCase(repository),
+            deleteAllMessages = DeleteAllMessagesUseCase(repository),
+            deleteMmsAttachments = DeleteMmsAttachmentsUseCase(repository),
+        )
+
+    private fun TestScope.collectState(viewModel: StorageViewModel) {
+        backgroundScope.launch(UnconfinedTestDispatcher(testScheduler)) { viewModel.uiState.collect { } }
+    }
+
+    @Test
+    fun `usage is loaded and chats are sorted by attachment size with resolved titles`() =
+        runTest {
+            conversations.conversations.value = listOf(summary(1L, "Анна"), summary(2L, "Борис"))
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            advanceUntilIdle()
+
+            val state = viewModel.uiState.value
+            assertFalse(state.loading)
+            assertEquals(4, state.usage.messageCount)
+            assertEquals(5000L, state.usage.attachmentBytes)
+            assertEquals(listOf(2L, 1L), state.chats.map { it.threadId })
+            assertEquals("Борис", state.chats.first().title)
+            assertEquals(5000L, state.chats.first().attachmentBytes)
+            assertEquals("Анна", state.chats.last().title)
+        }
+
+    @Test
+    fun `deleting attachments refreshes usage and reports outcome`() =
+        runTest {
+            conversations.conversations.value = listOf(summary(1L, "Анна"))
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            advanceUntilIdle()
+
+            repository.nextUsage =
+                StorageUsage(
+                    mmsCount = 1,
+                    threads = listOf(ThreadStorage(threadId = 1L, mmsCount = 1)),
+                )
+            val ok = viewModel.deleteAttachments()
+            advanceUntilIdle()
+
+            assertTrue(ok)
+            assertEquals(1, repository.deletedAttachments)
+            assertEquals(0, viewModel.uiState.value.usage.attachmentCount)
+            assertEquals(0L, viewModel.uiState.value.usage.attachmentBytes)
+
+            repository.deleteAllResult = false
+            assertFalse(viewModel.deleteAll())
+            assertEquals(1, repository.deletedAll)
+        }
+}

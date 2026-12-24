@@ -1,6 +1,8 @@
 package com.m4isper.messagesapp.presentation.chat.components
 
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -13,6 +15,10 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -41,17 +47,29 @@ internal fun MmsAttachmentStrip(
     modifier: Modifier = Modifier,
 ) {
     val spacing = LocalSpacing.current
-    Column(
-        modifier = modifier,
-        verticalArrangement = Arrangement.spacedBy(spacing.xs),
-    ) {
-        attachments.forEachIndexed { index, attachment ->
-            if (attachment.isImage) {
-                MmsImageAttachment(attachment = attachment, index = index)
-            } else {
-                MmsFileAttachment(attachment = attachment, contentColor = contentColor)
+    var viewerPartId by remember { mutableStateOf<Long?>(null) }
+    Box(modifier = modifier) {
+        Column(verticalArrangement = Arrangement.spacedBy(spacing.xs)) {
+            attachments.forEachIndexed { index, attachment ->
+                when {
+                    attachment.isImage ->
+                        MmsImageAttachment(
+                            attachment = attachment,
+                            index = index,
+                            onClick = { viewerPartId = attachment.partId },
+                        )
+                    attachment.isAudio -> AudioAttachmentPlayer(attachment = attachment, contentColor = contentColor)
+                    else -> MmsFileAttachment(attachment = attachment, contentColor = contentColor)
+                }
             }
         }
+    }
+    viewerPartId?.let { partId ->
+        ImageAttachmentViewer(
+            attachments = attachments,
+            initialPartId = partId,
+            onDismiss = { viewerPartId = null },
+        )
     }
 }
 
@@ -59,6 +77,7 @@ internal fun MmsAttachmentStrip(
 private fun MmsImageAttachment(
     attachment: MmsAttachment,
     index: Int,
+    onClick: () -> Unit,
 ) {
     val context = LocalContext.current
     val label = stringResource(R.string.chat_mms_image_a11y, index + 1)
@@ -76,6 +95,7 @@ private fun MmsImageAttachment(
                 .width(IMAGE_WIDTH)
                 .height(IMAGE_HEIGHT)
                 .clip(RoundedCornerShape(IMAGE_CORNER))
+                .clickable(onClick = onClick)
                 .testTag("mms_image_${attachment.partId}"),
     )
 }
@@ -105,8 +125,8 @@ private fun MmsFileAttachment(
     }
 }
 
-/** Часть MMS лежит в системном провайдере по этому адресу; Coil читает её через ContentResolver. */
-private fun mmsPartUri(partId: Long): String = "content://mms/part/$partId"
+/** Часть MMS лежит в системном провайдере по этому адресу; Coil и плеер читают её через ContentResolver. */
+internal fun mmsPartUri(partId: Long): String = "content://mms/part/$partId"
 
 private val IMAGE_WIDTH = 220.dp
 private val IMAGE_HEIGHT = 160.dp

@@ -17,6 +17,7 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.BatteryAlert
 import androidx.compose.material.icons.filled.Close
+import androidx.compose.material.icons.filled.Edit
 import androidx.compose.material.icons.outlined.Schedule
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
@@ -28,7 +29,9 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalConfiguration
@@ -59,6 +62,7 @@ fun ScheduledScreen(
 ) {
     val items by viewModel.uiState.collectAsStateWithLifecycle()
     val spacing = LocalSpacing.current
+    var editing by remember { mutableStateOf<ScheduledMessage?>(null) }
     Scaffold(
         modifier = modifier.fillMaxSize().testTag("scheduled_screen"),
         topBar = {
@@ -88,7 +92,11 @@ fun ScheduledScreen(
                     contentPadding = PaddingValues(vertical = spacing.s),
                 ) {
                     items(items = items, key = { item -> item.id }) { item ->
-                        ScheduledCard(item = item, onCancel = { viewModel.cancel(item.id) })
+                        ScheduledCard(
+                            item = item,
+                            onEdit = { editing = item },
+                            onCancel = { viewModel.cancel(item.id) },
+                        )
                     }
                     item {
                         BatteryHintCard(modifier = Modifier.padding(horizontal = spacing.m, vertical = spacing.s))
@@ -97,11 +105,20 @@ fun ScheduledScreen(
             }
         }
     }
+    ScheduledEditHost(
+        item = editing,
+        onDismiss = { editing = null },
+        onSave = { updated ->
+            editing = null
+            viewModel.update(updated)
+        },
+    )
 }
 
 @Composable
 private fun ScheduledCard(
     item: ScheduledMessage,
+    onEdit: () -> Unit,
     onCancel: () -> Unit,
 ) {
     val spacing = LocalSpacing.current
@@ -142,6 +159,16 @@ private fun ScheduledCard(
                 )
             }
             Spacer(modifier = Modifier.width(spacing.xs))
+            IconButton(
+                onClick = onEdit,
+                modifier = Modifier.testTag("scheduled_item_edit"),
+            ) {
+                Icon(
+                    imageVector = Icons.Filled.Edit,
+                    contentDescription = stringResource(R.string.scheduled_edit_action),
+                    tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
             IconButton(
                 onClick = onCancel,
                 modifier = Modifier.testTag("scheduled_item_cancel"),

@@ -65,8 +65,10 @@ class ConversationRepositoryImpl(
                 .map { hit -> hit.copy(senderLabel = senderLabelOf(hit.address)) }
         }
 
-    override suspend fun loadMessagesForBackup(): List<BackupMessage> =
-        withContext(Dispatchers.IO) { search.loadBackupMessages() }
+    override suspend fun loadMessagesForBackup(): List<BackupMessage> = loadMessagesForBackup(null)
+
+    override suspend fun loadMessagesForBackup(threadIds: Set<Long>?): List<BackupMessage> =
+        withContext(Dispatchers.IO) { search.loadBackupMessages(threadIds) }
 
     override suspend fun importMessages(messages: List<BackupMessage>): ImportWriteResult =
         withContext(Dispatchers.IO) { importer.importMessages(messages) }

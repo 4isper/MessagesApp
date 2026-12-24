@@ -2,6 +2,7 @@ package com.m4isper.messagesapp.di
 
 import com.m4isper.messagesapp.domain.repository.ConversationFlagsStore
 import com.m4isper.messagesapp.domain.usecase.SetConversationLockUseCase
+import com.m4isper.messagesapp.domain.usecase.SetConversationMutedUntilUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationSoundUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationVibrationUseCase
 import dev.zacsweers.metro.Provides
@@ -20,4 +21,8 @@ interface ConversationStyleUseCaseProviders {
     @Provides
     fun provideSetConversationLockUseCase(store: ConversationFlagsStore): SetConversationLockUseCase =
         SetConversationLockUseCase(store)
+
+    @Provides
+    fun provideSetConversationMutedUntilUseCase(store: ConversationFlagsStore): SetConversationMutedUntilUseCase =
+        SetConversationMutedUntilUseCase(store)
 }

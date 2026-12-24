@@ -70,6 +70,12 @@ internal fun applyReplyTemplate(
     template: String,
 ): String = if (draft.isBlank()) template else draft.trimEnd() + " " + template
 
+/** Подставляет имя контакта в `{name}`; без имени переменная становится пустой строкой. */
+internal fun applyTemplateVariables(
+    template: String,
+    contactName: String,
+): String = template.replace("{name}", contactName.trim())
+
 /** Автофокус нужен только новому пустому чату (SENDTO/«Новое сообщение»), и один раз. */
 internal fun shouldAutoFocusNewChat(
     threadId: Long?,

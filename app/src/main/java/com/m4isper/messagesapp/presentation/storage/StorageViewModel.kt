@@ -1,0 +1,106 @@
+package com.m4isper.messagesapp.presentation.storage
+
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.viewModelScope
+import com.m4isper.messagesapp.domain.model.StorageUsage
+import com.m4isper.messagesapp.domain.model.ThreadStorage
+import com.m4isper.messagesapp.domain.usecase.DeleteAllMessagesUseCase
+import com.m4isper.messagesapp.domain.usecase.DeleteMmsAttachmentsUseCase
+import com.m4isper.messagesapp.domain.usecase.LoadStorageUsageUseCase
+import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
+import dev.zacsweers.metro.AppScope
+import dev.zacsweers.metro.ContributesIntoMap
+import dev.zacsweers.metro.Inject
+import dev.zacsweers.metrox.viewmodel.ViewModelKey
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.SharingStarted
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.flow.stateIn
+import kotlinx.coroutines.launch
+
+/** Строка разбивки хранилища по чату. */
+data class StorageChatRow(
+    val threadId: Long,
+    val title: String,
+    val messageCount: Int,
+    val attachmentBytes: Long,
+)
+
+/** Состояние экрана «Хранилище». */
+data class StorageUiState(
+    val loading: Boolean = true,
+    val usage: StorageUsage = StorageUsage(),
+    val chats: List<StorageChatRow> = emptyList(),
+)
+
+/** Сводка по хранилищу сообщений, разбивка по чатам и очистка. */
+@Inject
+@ViewModelKey
+@ContributesIntoMap(AppScope::class)
+class StorageViewModel(
+    observeConversations: ObserveConversationListUseCase,
+    private val loadUsage: LoadStorageUsageUseCase,
+    private val deleteAllMessages: DeleteAllMessagesUseCase,
+    private val deleteMmsAttachments: DeleteMmsAttachmentsUseCase,
+) : ViewModel() {
+    private val usage = MutableStateFlow<StorageUsage?>(null)
+    private val titles =
+        observeConversations().map { list ->
+            (list.active + list.archived + list.blocked + list.spam + list.locked)
+                .associate { conversation -> conversation.threadId to conversation.title }
+        }
+
+    val uiState: StateFlow<StorageUiState> =
+        combine(usage, titles) { loaded, titleMap ->
+            if (loaded == null) {
+                StorageUiState(loading = true)
+            } else {
+                StorageUiState(
+                    loading = false,
+                    usage = loaded,
+                    chats = loaded.threads.sortedWith(chatOrder).map { thread -> thread.toRow(titleMap) },
+                )
+            }
+        }.stateIn(
+            scope = viewModelScope,
+            started = SharingStarted.WhileSubscribed(STOP_TIMEOUT_MILLIS),
+            initialValue = StorageUiState(),
+        )
+
+    init {
+        refresh()
+    }
+
+    fun refresh() {
+        viewModelScope.launch {
+            usage.value = runCatching { loadUsage() }.getOrDefault(StorageUsage())
+        }
+    }
+
+    suspend fun deleteAll(): Boolean = runAction { deleteAllMessages() }
+
+    suspend fun deleteAttachments(): Boolean = runAction { deleteMmsAttachments() }
+
+    private suspend fun runAction(action: suspend () -> Boolean): Boolean {
+        val ok = action()
+        usage.value = runCatching { loadUsage() }.getOrDefault(StorageUsage())
+        return ok
+    }
+
+    private fun ThreadStorage.toRow(titleMap: Map<Long, String>) =
+        StorageChatRow(
+            threadId = threadId,
+            title = titleMap[threadId].orEmpty(),
+            messageCount = messageCount,
+            attachmentBytes = attachmentBytes,
+        )
+
+    private companion object {
+        const val STOP_TIMEOUT_MILLIS = 5_000L
+        val chatOrder =
+            compareByDescending<ThreadStorage> { it.attachmentBytes }
+                .thenByDescending { it.messageCount }
+    }
+}

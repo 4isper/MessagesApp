@@ -19,6 +19,7 @@ import androidx.glance.text.TextAlign
 import androidx.glance.text.TextStyle
 import com.m4isper.messagesapp.MainActivity
 import com.m4isper.messagesapp.presentation.incoming.IncomingSmsNotifier
+import com.m4isper.messagesapp.presentation.intent.ACTION_NEW_MESSAGE
 import com.m4isper.messagesapp.presentation.intent.ACTION_OPEN_CHAT
 
 /** Порог из канона: ниже 180 dp шапка отдаёт место списку. */
@@ -56,6 +57,7 @@ internal data class WidgetStrings(
     val lockedTitle: String,
     val lockedHint: String,
     val markRead: String,
+    val newMessage: String,
 )
 
 /** Пустое состояние и состояние без доступа: тап в любом месте открывает приложение. */
@@ -110,6 +112,14 @@ internal fun chatIntent(
         putExtra(IncomingSmsNotifier.EXTRA_ADDRESS, conversation.address)
         putExtra(IncomingSmsNotifier.EXTRA_TITLE, conversation.title)
         putExtra(IncomingSmsNotifier.EXTRA_CONTACT_ID, conversation.contactId ?: -1L)
+        addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+    }
+
+/** Интент действия «Новое сообщение» в шапке виджета: открывает лист нового сообщения. */
+internal fun newMessageIntent(packageName: String): Intent =
+    Intent().apply {
+        setClassName(packageName, MainActivity::class.java.name)
+        action = ACTION_NEW_MESSAGE
         addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
     }
 

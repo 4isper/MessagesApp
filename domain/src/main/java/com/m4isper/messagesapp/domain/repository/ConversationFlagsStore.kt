@@ -17,6 +17,12 @@ interface ConversationFlagsStore {
         muted: Boolean,
     )
 
+    /** Временный мьют до [untilMillis]; постоянный беззвучный флаг снимается. */
+    suspend fun muteUntil(
+        threadId: Long,
+        untilMillis: Long,
+    )
+
     /** Свой звук уведомлений диалога; `null` возвращает звук по умолчанию. */
     suspend fun setSoundUri(
         threadId: Long,

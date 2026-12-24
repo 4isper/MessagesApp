@@ -6,6 +6,7 @@ import com.m4isper.messagesapp.domain.repository.SettingsStore
 import com.m4isper.messagesapp.domain.usecase.RunAutoBackupUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAutoBackupFolderUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAutoBackupIntervalUseCase
+import com.m4isper.messagesapp.domain.usecase.SetAutoBackupPasswordUseCase
 import dev.zacsweers.metro.Provides
 
 // Автобэкап по расписанию: отдельная группа, чтобы не превышать лимит функций
@@ -25,4 +26,8 @@ interface AutoBackupUseCaseProviders {
     @Provides
     fun provideSetAutoBackupFolderUseCase(store: SettingsStore): SetAutoBackupFolderUseCase =
         SetAutoBackupFolderUseCase(store)
+
+    @Provides
+    fun provideSetAutoBackupPasswordUseCase(store: SettingsStore): SetAutoBackupPasswordUseCase =
+        SetAutoBackupPasswordUseCase(store)
 }

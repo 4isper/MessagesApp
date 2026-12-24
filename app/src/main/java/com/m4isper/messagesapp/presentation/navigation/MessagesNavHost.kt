@@ -32,6 +32,7 @@ import com.m4isper.messagesapp.presentation.archive.ArchiveScreen
 import com.m4isper.messagesapp.presentation.blocked.BlockedScreen
 import com.m4isper.messagesapp.presentation.chat.ChatScreen
 import com.m4isper.messagesapp.presentation.conversations.ConversationsScreen
+import com.m4isper.messagesapp.presentation.export.ExportScreen
 import com.m4isper.messagesapp.presentation.intent.StartAction
 import com.m4isper.messagesapp.presentation.intent.StartRequest
 import com.m4isper.messagesapp.presentation.locked.LockedScreen
@@ -44,6 +45,7 @@ import com.m4isper.messagesapp.presentation.settings.TemplatesScreen
 import com.m4isper.messagesapp.presentation.spam.SpamRulesScreen
 import com.m4isper.messagesapp.presentation.spam.SpamScreen
 import com.m4isper.messagesapp.presentation.starred.StarredScreen
+import com.m4isper.messagesapp.presentation.storage.StorageScreen
 import com.m4isper.messagesapp.ui.components.EmptyState
 import kotlinx.serialization.Serializable
 
@@ -67,6 +69,12 @@ data object SettingsKey : NavKey
 
 @Serializable
 data object LanguageKey : NavKey
+
+@Serializable
+data object ExportKey : NavKey
+
+@Serializable
+data object StorageKey : NavKey
 
 @Serializable
 data object SwipeActionsKey : NavKey
@@ -135,6 +143,13 @@ private fun openArchive(backStack: MutableList<NavKey>) {
     backStack.add(ArchiveKey)
 }
 
+/** Ярлык «Избранное»: открывает избранные сообщения поверх списка диалогов. */
+private fun openStarred(backStack: MutableList<NavKey>) {
+    if (backStack.lastOrNull() == StarredKey) return
+    resetToConversations(backStack)
+    backStack.add(StarredKey)
+}
+
 @OptIn(ExperimentalMaterial3AdaptiveApi::class)
 @Composable
 fun MessagesNavHost(
@@ -181,6 +196,7 @@ fun MessagesNavHost(
                 newMessageRequest = request.id
             }
             StartAction.Archive -> openArchive(backStack)
+            StartAction.Starred -> openStarred(backStack)
             is StartAction.OpenChat -> {
                 // Запуск из виджета, ярлыка или уведомления: под чатом всегда список,
                 // а не экран, на котором приложение оставили в прошлый раз.
@@ -353,6 +369,24 @@ fun MessagesNavHost(
                             onBlockedWordsClicked = { backStack.add(BlockedWordsKey) },
                             onScheduledClicked = { backStack.add(ScheduledKey) },
                             onSpamClicked = { backStack.add(SpamKey) },
+                            onExportClicked = { backStack.add(ExportKey) },
+                            onStorageClicked = { backStack.add(StorageKey) },
+                        )
+                    }
+                    entry<StorageKey>(
+                        metadata = ListDetailSceneStrategy.detailPane(sceneKey = SCENE_CONVERSATIONS),
+                    ) {
+                        StorageScreen(
+                            onBack = dropUnlessResumed { backStack.removeLastOrNull() },
+                            showBackButton = !isMediumOrWider,
+                        )
+                    }
+                    entry<ExportKey>(
+                        metadata = ListDetailSceneStrategy.detailPane(sceneKey = SCENE_CONVERSATIONS),
+                    ) {
+                        ExportScreen(
+                            onBack = dropUnlessResumed { backStack.removeLastOrNull() },
+                            showBackButton = !isMediumOrWider,
                         )
                     }
                     entry<SpamKey>(
@@ -456,6 +490,7 @@ fun MessagesNavHost(
                                         ),
                                 )
                             },
+                            onSpamRules = { backStack.add(SpamRulesKey) },
                             onBack = dropUnlessResumed { backStack.removeLastOrNull() },
                             showBackButton = !isMediumOrWider,
                         )

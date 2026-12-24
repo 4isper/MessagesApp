@@ -50,4 +50,7 @@ interface SettingsStore {
 
     /** Время последней удачной автокопии; 0 — копий ещё не было. */
     suspend fun setAutoBackupLastAtMillis(millis: Long)
+
+    /** Пароль шифрования автокопий; пустая строка — шифрование выключено. */
+    suspend fun setAutoBackupPassword(password: String)
 }

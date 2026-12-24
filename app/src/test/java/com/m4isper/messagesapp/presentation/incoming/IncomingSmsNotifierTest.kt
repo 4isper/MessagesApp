@@ -61,6 +61,14 @@ class IncomingSmsNotifierTest {
     }
 
     @Test
+    fun `message channels allow floating bubbles while the muted channel does not`() {
+        IncomingSmsNotifier.ensureChannel(context)
+
+        assertTrue(manager.getNotificationChannel(IncomingSmsNotifier.CHANNEL_ID).canBubble())
+        assertFalse(manager.getNotificationChannel(IncomingSmsNotifier.CHANNEL_ID_MUTED).canBubble())
+    }
+
+    @Test
     fun `muted and hidden notifications are not bubbled`() {
         shadowOf(context).grantPermissions(Manifest.permission.POST_NOTIFICATIONS)
 
@@ -79,6 +87,7 @@ class IncomingSmsNotifierTest {
         threadId: Long,
         muted: Boolean,
         hideContent: Boolean,
+        messages: List<Message> = history,
     ) {
         IncomingSmsNotifier.notifyIncoming(
             context = context,
@@ -86,10 +95,27 @@ class IncomingSmsNotifierTest {
             address = "+79990001122",
             contactId = 1L,
             title = "Анна",
-            history = history,
+            history = messages,
             muted = muted,
             hideContent = hideContent,
             reminderDelayMillis = 0L,
         )
+    }
+
+    @Test
+    fun `notification number counts unread incoming messages for the launcher badge`() {
+        shadowOf(context).grantPermissions(Manifest.permission.POST_NOTIFICATIONS)
+        val unread = history.first()
+        val messages =
+            listOf(
+                unread.copy(id = 1L, isRead = false),
+                unread.copy(id = 2L, isRead = false),
+                unread.copy(id = 3L, isRead = true),
+            )
+
+        notify(threadId = 5L, muted = false, hideContent = false, messages = messages)
+
+        val notification = shadowOf(manager).allNotifications.single()
+        assertEquals(2, notification.number)
     }
 }

@@ -18,6 +18,7 @@ import java.io.InputStream
 /** Поиск по тексту SMS/MMS и выгрузка сообщений для локального JSON-бэкапа. */
 @Inject
 @SingleIn(AppScope::class)
+@Suppress("TooManyFunctions") // Осознанно: поиск и выгрузка бэкапа живут в одном источнике.
 class SmsSearchDataSource(
     private val context: Context,
 ) {
@@ -41,10 +42,11 @@ class SmsSearchDataSource(
     }
 
     /** Все SMS и MMS (тема + текстовые части) для локального экспорта. */
-    fun loadBackupMessages(): List<BackupMessage> {
+    fun loadBackupMessages(threadIds: Set<Long>? = null): List<BackupMessage> {
+        if (threadIds != null && threadIds.isEmpty()) return emptyList()
         val messages = mutableListOf<BackupMessage>()
-        loadBackupSms(messages)
-        loadBackupMms(messages)
+        loadBackupSms(messages, threadIds)
+        loadBackupMms(messages, threadIds)
         return messages.sortedBy { it.timestampMillis }
     }
 
@@ -159,9 +161,13 @@ class SmsSearchDataSource(
         )
     }
 
-    private fun loadBackupSms(into: MutableList<BackupMessage>) {
+    private fun loadBackupSms(
+        into: MutableList<BackupMessage>,
+        allowedThreads: Set<Long>?,
+    ) {
         val projection =
             arrayOf(
+                SmsColumns.THREAD_ID,
                 SmsColumns.ADDRESS,
                 SmsColumns.BODY,
                 SmsColumns.DATE,
@@ -177,6 +183,7 @@ class SmsSearchDataSource(
             sort = "${SmsColumns.DATE} ASC, ${SmsColumns.ID} ASC",
             onCursor = { cursor ->
                 while (cursor.moveToNext()) {
+                    if (allowedThreads != null && cursor.longAt(SmsColumns.THREAD_ID) !in allowedThreads) continue
                     into +=
                         BackupMessage(
                             address = cursor.stringAt(SmsColumns.ADDRESS),
@@ -190,10 +197,14 @@ class SmsSearchDataSource(
         )
     }
 
-    private fun loadBackupMms(into: MutableList<BackupMessage>) {
+    private fun loadBackupMms(
+        into: MutableList<BackupMessage>,
+        allowedThreads: Set<Long>?,
+    ) {
         val projection =
             arrayOf(
                 SmsColumns.ID,
+                SmsColumns.THREAD_ID,
                 SmsColumns.DATE,
                 SmsColumns.MMS_MESSAGE_BOX,
                 SmsColumns.READ,
@@ -211,23 +222,30 @@ class SmsSearchDataSource(
                 if (idIndex < 0) return@querySafely
                 while (cursor.moveToNext()) {
                     val id = cursor.getLong(idIndex)
-                    if (id > 0) {
-                        val box = cursor.intAt(SmsColumns.MMS_MESSAGE_BOX)
-                        val subject = cursor.stringAt(SmsColumns.MMS_SUBJECT)
-                        into +=
-                            BackupMessage(
-                                address = mmsAddress(id, box),
-                                body = mmsBody(id, subject),
-                                timestampMillis = cursor.longAt(SmsColumns.DATE) * MILLIS_PER_SECOND,
-                                outgoing = box != SmsColumns.MMS_BOX_INBOX,
-                                read = cursor.intAt(SmsColumns.READ) != 0,
-                                isMms = true,
-                                attachments = loadMmsAttachments(resolver, id),
-                            )
-                    }
+                    val threadId = cursor.longAt(SmsColumns.THREAD_ID)
+                    if (allowedThreads != null && threadId !in allowedThreads) continue
+                    if (id > 0) appendBackupMms(into, cursor, id)
                 }
             },
         )
+    }
+
+    private fun appendBackupMms(
+        into: MutableList<BackupMessage>,
+        cursor: android.database.Cursor,
+        id: Long,
+    ) {
+        val box = cursor.intAt(SmsColumns.MMS_MESSAGE_BOX)
+        into +=
+            BackupMessage(
+                address = mmsAddress(id, box),
+                body = mmsBody(id, cursor.stringAt(SmsColumns.MMS_SUBJECT)),
+                timestampMillis = cursor.longAt(SmsColumns.DATE) * MILLIS_PER_SECOND,
+                outgoing = box != SmsColumns.MMS_BOX_INBOX,
+                read = cursor.intAt(SmsColumns.READ) != 0,
+                isMms = true,
+                attachments = loadMmsAttachments(resolver, id),
+            )
     }
 
     private fun mmsMeta(mmsId: Long): MmsMeta? {

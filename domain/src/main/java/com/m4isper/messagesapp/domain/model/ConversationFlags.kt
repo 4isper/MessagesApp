@@ -4,6 +4,8 @@ package com.m4isper.messagesapp.domain.model
 data class ConversationFlags(
     val pinnedThreadIds: Set<Long> = emptySet(),
     val mutedThreadIds: Set<Long> = emptySet(),
+    /** Временный мьют: threadId → момент, когда звук вернётся автоматически. */
+    val mutedUntilMillis: Map<Long, Long> = emptyMap(),
     /** URI звука уведомлений диалога; отсутствие — звук канала по умолчанию. */
     val soundUris: Map<Long, String> = emptyMap(),
     /** Диалоги с выключенной вибрацией уведомлений. */
@@ -13,7 +15,10 @@ data class ConversationFlags(
 ) {
     fun isPinned(threadId: Long): Boolean = threadId in pinnedThreadIds
 
-    fun isMuted(threadId: Long): Boolean = threadId in mutedThreadIds
+    fun isMuted(
+        threadId: Long,
+        nowMillis: Long = System.currentTimeMillis(),
+    ): Boolean = threadId in mutedThreadIds || (mutedUntilMillis[threadId] ?: 0L) > nowMillis
 
     fun soundUri(threadId: Long): String? = soundUris[threadId]
 

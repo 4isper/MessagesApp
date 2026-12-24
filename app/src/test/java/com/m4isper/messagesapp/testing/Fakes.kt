@@ -9,6 +9,7 @@ import com.m4isper.messagesapp.domain.model.ConversationFlags
 import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.domain.model.ImportWriteResult
 import com.m4isper.messagesapp.domain.model.Message
+import com.m4isper.messagesapp.domain.model.MessageTemplate
 import com.m4isper.messagesapp.domain.model.MmsAttachmentDraft
 import com.m4isper.messagesapp.domain.model.MmsAttachmentLoad
 import com.m4isper.messagesapp.domain.model.MmsSendOutcome
@@ -201,6 +202,15 @@ class FakeConversationRepository : ConversationRepository {
 
     override suspend fun loadMessagesForBackup(): List<BackupMessage> = backupMessages
 
+    var requestedBackupThreads: Set<Long>? = null
+    var backupThreadFilterApplied = false
+
+    override suspend fun loadMessagesForBackup(threadIds: Set<Long>?): List<BackupMessage> {
+        requestedBackupThreads = threadIds
+        backupThreadFilterApplied = threadIds != null
+        return backupMessages
+    }
+
     val importedMessages = mutableListOf<BackupMessage>()
     var importResult: ImportWriteResult? = null
 
@@ -323,6 +333,18 @@ class FakeFlagsStore : ConversationFlagsStore {
             state.value.copy(
                 mutedThreadIds =
                     if (muted) state.value.mutedThreadIds + threadId else state.value.mutedThreadIds - threadId,
+                mutedUntilMillis = state.value.mutedUntilMillis - threadId,
+            )
+    }
+
+    override suspend fun muteUntil(
+        threadId: Long,
+        untilMillis: Long,
+    ) {
+        state.value =
+            state.value.copy(
+                mutedThreadIds = state.value.mutedThreadIds - threadId,
+                mutedUntilMillis = state.value.mutedUntilMillis + (threadId to untilMillis),
             )
     }
 
@@ -392,16 +414,18 @@ class FakeDraftStore : DraftStore {
 }
 
 class FakeTemplatesStore : TemplatesStore {
-    val state = MutableStateFlow<List<String>>(emptyList())
+    val state = MutableStateFlow<List<MessageTemplate>>(emptyList())
 
-    override fun observeTemplates(): Flow<List<String>> = state
+    override fun observeTemplates(): Flow<List<MessageTemplate>> = state
 
-    override suspend fun addTemplate(text: String) {
-        state.value = state.value + text
+    override suspend fun addTemplate(template: MessageTemplate) {
+        if (state.value.none { it.text == template.text && it.category == template.category }) {
+            state.value = state.value + template
+        }
     }
 
-    override suspend fun removeTemplate(text: String) {
-        state.value = state.value - text
+    override suspend fun removeTemplate(id: String) {
+        state.value = state.value.filterNot { it.id == id }
     }
 }
 
@@ -497,6 +521,10 @@ class FakeSettingsStore : SettingsStore {
 
     override suspend fun setAutoBackupLastAtMillis(millis: Long) {
         state.value = state.value.copy(autoBackupLastAtMillis = millis)
+    }
+
+    override suspend fun setAutoBackupPassword(password: String) {
+        state.value = state.value.copy(autoBackupPassword = password)
     }
 }
 

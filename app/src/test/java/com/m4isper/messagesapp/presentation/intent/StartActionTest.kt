@@ -104,4 +104,11 @@ class StartActionTest {
         assertTrue(action is StartAction.OpenChat)
         assertEquals(null, (action as StartAction.OpenChat).prefill)
     }
+
+    @Test
+    fun `starred static shortcut opens the starred screen`() {
+        val intent = Intent(ACTION_SHOW_STARRED)
+
+        assertEquals(StartAction.Starred, startActionOf(intent))
+    }
 }

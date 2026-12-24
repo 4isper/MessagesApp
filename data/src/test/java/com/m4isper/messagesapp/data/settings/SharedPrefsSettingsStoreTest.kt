@@ -154,10 +154,12 @@ class SharedPrefsSettingsStoreTest {
             store.setAutoBackupIntervalDays(7)
             store.setAutoBackupFolderUri("content://docs/tree/primary%3ADownload")
             store.setAutoBackupLastAtMillis(1_700_000_000_000L)
+            store.setAutoBackupPassword("секрет")
             val restored = SharedPrefsSettingsStore(context).observeSettings().first()
             assertEquals(7, restored.autoBackupIntervalDays)
             assertEquals("content://docs/tree/primary%3ADownload", restored.autoBackupFolderUri)
             assertEquals(1_700_000_000_000L, restored.autoBackupLastAtMillis)
+            assertEquals("секрет", restored.autoBackupPassword)
 
             store.setAutoBackupIntervalDays(3)
             assertEquals(0, SharedPrefsSettingsStore(context).observeSettings().first().autoBackupIntervalDays)

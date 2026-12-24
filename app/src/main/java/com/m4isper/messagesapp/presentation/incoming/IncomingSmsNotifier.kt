@@ -51,6 +51,7 @@ object IncomingSmsNotifier {
                 NotificationManager.IMPORTANCE_HIGH,
             ).apply {
                 description = ui.getString(R.string.notification_channel_description)
+                setAllowBubbles(true)
             }
         val muted =
             NotificationChannel(
@@ -61,6 +62,7 @@ object IncomingSmsNotifier {
                 description = ui.getString(R.string.notification_channel_description)
                 setSound(null, null)
                 enableVibration(false)
+                setAllowBubbles(false)
             }
         // Повторный вызов с тем же id обновляет названия и описания каналов: они
         // следуют за выбранным языком приложения, не дожидаясь переустановки.
@@ -126,6 +128,7 @@ object IncomingSmsNotifier {
                     NotificationManager.IMPORTANCE_HIGH,
                 ).apply {
                     description = context.getString(R.string.notification_channel_description)
+                    setAllowBubbles(true)
                     if (soundUri != null) {
                         setSound(
                             Uri.parse(soundUri),
@@ -158,6 +161,7 @@ object IncomingSmsNotifier {
         val previewText = latestIncoming?.let { previewOf(context, it) }.orEmpty()
         // При включённом FLAG_SECURE (secure window) шторка и локскрин не показывают текст.
         val otpCode = if (hideContent) null else latestIncoming?.let { extractOtpCode(it.body) }
+        val unreadCount = history.count { message -> !message.isOutgoing && !message.isRead }.coerceAtLeast(1)
         val content = contentIntent(context, threadId, address, title, contactId)
         val builder =
             NotificationCompat
@@ -166,6 +170,7 @@ object IncomingSmsNotifier {
                 .setContentIntent(content)
                 .setAutoCancel(true)
                 .setCategory(NotificationCompat.CATEGORY_MESSAGE)
+                .setNumber(unreadCount)
                 .setPriority(if (muted) NotificationCompat.PRIORITY_LOW else NotificationCompat.PRIORITY_HIGH)
                 .addAction(replyAction(context, threadId, address))
                 .addAction(callAction(context, address))
