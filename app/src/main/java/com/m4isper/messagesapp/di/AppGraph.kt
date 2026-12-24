@@ -27,6 +27,7 @@ import com.m4isper.messagesapp.domain.usecase.SendMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAppLanguageUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationArchivedUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSpamAddressUseCase
+import com.m4isper.messagesapp.domain.usecase.ShouldArchiveIncomingUseCase
 import com.m4isper.messagesapp.domain.usecase.UpdateScheduledMessageUseCase
 import com.m4isper.messagesapp.presentation.security.ChatLockSession
 import dev.zacsweers.metro.AppScope
@@ -51,6 +52,7 @@ interface AppGraph :
     SpamUseCaseProviders,
     AutoBackupUseCaseProviders,
     AutoReplyUseCaseProviders,
+    ArchiveRulesUseCaseProviders,
     MmsUseCaseProviders {
     /** Точки входа Android: приёмник входящих SMS сохраняет их в провайдер. */
     val incomingSmsHandler: IncomingSmsHandler
@@ -70,6 +72,9 @@ interface AppGraph :
 
     /** Автоответ на входящее SMS, когда он включён и активен по расписанию. */
     val autoReply: AutoReplyUseCase
+
+    /** Тихая архивация входящих по локальным правилам масок и слов. */
+    val shouldArchiveIncoming: ShouldArchiveIncomingUseCase
 
     /** Входящее с заблокированного номера не уведомляет, а новое сообщение возвращает диалог из архива. */
     val isAddressBlocked: IsAddressBlockedUseCase

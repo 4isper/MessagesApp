@@ -558,4 +558,17 @@
     <string name="search_save_filter">Save filter</string>
     <string name="search_remove_filter">Remove saved filter</string>
     <string name="search_operators_hint">Operators: from:, has:attachment, is:unread, after:YYYY-MM-DD, before:YYYY-MM-DD</string>
+    <string name="settings_archive_rules_title">Archive rules</string>
+    <string name="settings_archive_rules_summary">Archive incoming messages by number mask or keyword</string>
+    <string name="archive_rules_title">Archive rules</string>
+    <string name="archive_rules_keywords_title">Keywords</string>
+    <string name="archive_rules_keywords_summary">Messages containing these words are archived automatically without notification</string>
+    <string name="archive_rules_patterns_title">Number masks</string>
+    <string name="archive_rules_patterns_summary">Masks like 900 or +7999* match the sender\'s number</string>
+    <string name="archive_rules_input_keyword">Word or phrase</string>
+    <string name="archive_rules_add_keyword">Add keyword</string>
+    <string name="archive_rules_input_pattern">Mask, e.g. +7999*</string>
+    <string name="archive_rules_add_pattern">Add mask</string>
+    <string name="archive_rules_invalid_pattern">Enter digits and * only</string>
+    <string name="archive_rules_hint">Matching incoming messages stay in Archive silently; an open chat is not archived.</string>
 </resources>

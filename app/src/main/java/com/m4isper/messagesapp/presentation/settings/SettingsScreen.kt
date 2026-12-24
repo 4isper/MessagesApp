@@ -15,6 +15,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Archive
 import androidx.compose.material.icons.filled.AutoDelete
 import androidx.compose.material.icons.filled.Backup
 import androidx.compose.material.icons.filled.Block
@@ -137,6 +138,7 @@ fun SettingsScreen(
     onBlockedWordsClicked: () -> Unit = {},
     onScheduledClicked: () -> Unit = {},
     onSpamClicked: () -> Unit = {},
+    onArchiveRulesClicked: () -> Unit = {},
     onExportClicked: () -> Unit = {},
     onStorageClicked: () -> Unit = {},
     viewModel: SettingsViewModel = metroViewModel(),
@@ -412,6 +414,13 @@ fun SettingsScreen(
                         subtitle = stringResource(R.string.settings_spam_summary),
                         onClick = onSpamClicked,
                         testTag = "settings_spam",
+                    )
+                    SettingsActionRow(
+                        icon = Icons.Filled.Archive,
+                        title = stringResource(R.string.settings_archive_rules_title),
+                        subtitle = stringResource(R.string.settings_archive_rules_summary),
+                        onClick = onArchiveRulesClicked,
+                        testTag = "settings_archive_rules",
                     )
                 }
                 SettingsSection(title = stringResource(R.string.settings_section_storage)) {

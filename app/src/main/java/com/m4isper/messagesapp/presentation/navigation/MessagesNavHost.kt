@@ -28,6 +28,7 @@ import androidx.navigation3.runtime.rememberSaveableStateHolderNavEntryDecorator
 import androidx.navigation3.ui.NavDisplay
 import androidx.window.core.layout.WindowSizeClass
 import com.m4isper.messagesapp.R
+import com.m4isper.messagesapp.presentation.archive.ArchiveRulesScreen
 import com.m4isper.messagesapp.presentation.archive.ArchiveScreen
 import com.m4isper.messagesapp.presentation.blocked.BlockedScreen
 import com.m4isper.messagesapp.presentation.chat.ChatScreen
@@ -57,6 +58,9 @@ data object ConversationsKey : NavKey
 
 @Serializable
 data object ArchiveKey : NavKey
+
+@Serializable
+data object ArchiveRulesKey : NavKey
 
 @Serializable
 data object LockedKey : NavKey
@@ -419,6 +423,7 @@ fun MessagesNavHost(
                             onBlockedWordsClicked = { backStack.add(BlockedWordsKey) },
                             onScheduledClicked = { backStack.add(ScheduledKey) },
                             onSpamClicked = { backStack.add(SpamKey) },
+                            onArchiveRulesClicked = { backStack.add(ArchiveRulesKey) },
                             onExportClicked = { backStack.add(ExportKey) },
                             onStorageClicked = { backStack.add(StorageKey) },
                         )
@@ -463,6 +468,14 @@ fun MessagesNavHost(
                         metadata = ListDetailSceneStrategy.detailPane(sceneKey = SCENE_CONVERSATIONS),
                     ) {
                         SpamRulesScreen(
+                            onBack = dropUnlessResumed { backStack.removeLastOrNull() },
+                            showBackButton = !isMediumOrWider,
+                        )
+                    }
+                    entry<ArchiveRulesKey>(
+                        metadata = ListDetailSceneStrategy.detailPane(sceneKey = SCENE_CONVERSATIONS),
+                    ) {
+                        ArchiveRulesScreen(
                             onBack = dropUnlessResumed { backStack.removeLastOrNull() },
                             showBackButton = !isMediumOrWider,
                         )

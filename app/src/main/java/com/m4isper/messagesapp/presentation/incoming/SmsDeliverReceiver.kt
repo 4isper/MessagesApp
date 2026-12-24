@@ -101,10 +101,13 @@ class SmsDeliverReceiver : BroadcastReceiver() {
         sms: SavedIncomingSms,
     ) {
         val graph = application.appGraph
-        graph.setConversationArchived(sms.threadId, archived = false)
+        val chatOpen = VisibleChat.threadId == sms.threadId
+        val archiveByRule = !chatOpen && graph.shouldArchiveIncoming(sms.address, sms.body)
+        graph.setConversationArchived(sms.threadId, archived = archiveByRule)
         val settings = graph.observeSettings().first()
         // Открытую переписку не уведомляем: она уже на экране и будет прочитана.
-        if (VisibleChat.threadId != sms.threadId) {
+        // Автоархивируемые по правилу сообщения тоже не будят и не получают автоответ.
+        if (!chatOpen && !archiveByRule) {
             runCatching { graph.autoReply(sms.threadId, sms.address, sms.body) }
             if (settings.notificationsEnabled) notifyAbout(application, sms, settings)
         }

@@ -118,7 +118,7 @@ fun SpamRulesScreen(
 }
 
 @Composable
-private fun SpamStringSection(
+internal fun SpamStringSection(
     icon: ImageVector,
     title: String,
     summary: String,

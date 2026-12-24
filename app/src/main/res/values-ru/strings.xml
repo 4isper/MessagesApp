@@ -558,4 +558,17 @@
     <string name="search_save_filter">Сохранить фильтр</string>
     <string name="search_remove_filter">Удалить сохранённый фильтр</string>
     <string name="search_operators_hint">Операторы: от:, есть:вложение, непрочитанные, после:ГГГГ-ММ-ДД, до:ГГГГ-ММ-ДД</string>
+    <string name="settings_archive_rules_title">Правила архивации</string>
+    <string name="settings_archive_rules_summary">Архивировать входящие по маске номера или слову</string>
+    <string name="archive_rules_title">Правила архивации</string>
+    <string name="archive_rules_keywords_title">Слова</string>
+    <string name="archive_rules_keywords_summary">Сообщения с этими словами автоматически уходят в архив без уведомления</string>
+    <string name="archive_rules_patterns_title">Маски номеров</string>
+    <string name="archive_rules_patterns_summary">Маски вроде 900 или +7999* совпадают с номером отправителя</string>
+    <string name="archive_rules_input_keyword">Слово или фраза</string>
+    <string name="archive_rules_add_keyword">Добавить слово</string>
+    <string name="archive_rules_input_pattern">Маска, например +7999*</string>
+    <string name="archive_rules_add_pattern">Добавить маску</string>
+    <string name="archive_rules_invalid_pattern">Введите только цифры и *</string>
+    <string name="archive_rules_hint">Подходящие входящие тихо остаются в архиве; открытый чат не архивируется.</string>
 </resources>

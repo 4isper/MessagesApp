@@ -105,9 +105,11 @@ class MmsDownloadReceiver : BroadcastReceiver() {
             graph.setSpamAddress(downloaded.sender, spam = true)
             return
         }
-        graph.setConversationArchived(downloaded.threadId, archived = false)
+        val chatOpen = VisibleChat.threadId == downloaded.threadId
+        val archiveByRule = !chatOpen && graph.shouldArchiveIncoming(downloaded.sender, text)
+        graph.setConversationArchived(downloaded.threadId, archived = archiveByRule)
         val settings = graph.observeSettings().first()
-        if (settings.notificationsEnabled && VisibleChat.threadId != downloaded.threadId) {
+        if (settings.notificationsEnabled && !chatOpen && !archiveByRule) {
             notifyAbout(application, downloaded, settings)
         }
     }
