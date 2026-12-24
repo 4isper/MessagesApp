@@ -53,7 +53,7 @@ class SmsSearchDataSourceTest {
         assertEquals(1, hits.size)
         val call = provider.queries.first { query -> query.uri.toString() == "content://sms" }
         assertTrue(call.selection.orEmpty().contains("LIKE"))
-        assertEquals(listOf("%100\\%\\_%"), call.selectionArgs)
+        assertEquals(listOf("%100\\%\\_%", "%100\\%\\_%"), call.selectionArgs)
         val mmsQuery = provider.queries.first { query -> query.uri.toString() == "content://mms" }
         assertEquals(listOf("%100\\%\\_%"), mmsQuery.selectionArgs)
         assertEquals("sms-7", hits.single().messageKey)

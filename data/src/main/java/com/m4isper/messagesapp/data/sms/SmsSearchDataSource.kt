@@ -63,13 +63,14 @@ class SmsSearchDataSource(
                 SmsColumns.BODY,
                 SmsColumns.DATE,
                 SmsColumns.TYPE,
+                SmsColumns.READ,
             )
         querySafely(
             resolver = resolver,
             uri = SmsUris.SMS,
             projection = projection,
-            selection = "${SmsColumns.BODY} LIKE ? ESCAPE '\\'",
-            args = arrayOf(pattern),
+            selection = "(${SmsColumns.BODY} LIKE ? ESCAPE '\\' OR ${SmsColumns.ADDRESS} LIKE ? ESCAPE '\\')",
+            args = arrayOf(pattern, pattern),
             sort = "${SmsColumns.DATE} DESC, ${SmsColumns.ID} DESC",
             onCursor = { cursor ->
                 while (cursor.moveToNext() && into.size < limit) {
@@ -80,6 +81,7 @@ class SmsSearchDataSource(
                             address = cursor.stringAt(SmsColumns.ADDRESS),
                             body = cursor.stringAt(SmsColumns.BODY),
                             timestampMillis = cursor.longAt(SmsColumns.DATE),
+                            isRead = cursor.intAt(SmsColumns.READ) != 0,
                         )
                 }
             },
@@ -99,6 +101,7 @@ class SmsSearchDataSource(
                 SmsColumns.DATE,
                 SmsColumns.MMS_MESSAGE_BOX,
                 SmsColumns.MMS_SUBJECT,
+                SmsColumns.READ,
             )
         querySafely(
             resolver = resolver,
@@ -121,6 +124,8 @@ class SmsSearchDataSource(
                             body = mmsBody(id, subject),
                             timestampMillis = cursor.longAt(SmsColumns.DATE) * MILLIS_PER_SECOND,
                             isMms = true,
+                            isRead = cursor.intAt(SmsColumns.READ) != 0,
+                            hasAttachment = mmsHasAttachment(id),
                         )
                 }
             },
@@ -154,6 +159,8 @@ class SmsSearchDataSource(
                                 body = mergeSubjectAndText(meta.subject, cursor.stringAt(PART_TEXT)),
                                 timestampMillis = meta.dateMillis,
                                 isMms = true,
+                                isRead = meta.read,
+                                hasAttachment = mmsHasAttachment(mid),
                             )
                     }
                 }
@@ -260,6 +267,7 @@ class SmsSearchDataSource(
                     SmsColumns.DATE,
                     SmsColumns.MMS_MESSAGE_BOX,
                     SmsColumns.MMS_SUBJECT,
+                    SmsColumns.READ,
                 ),
             selection = "${SmsColumns.ID} = ?",
             args = arrayOf(mmsId.toString()),
@@ -272,6 +280,7 @@ class SmsSearchDataSource(
                             dateMillis = cursor.longAt(SmsColumns.DATE) * MILLIS_PER_SECOND,
                             box = cursor.intAt(SmsColumns.MMS_MESSAGE_BOX),
                             subject = cursor.stringAt(SmsColumns.MMS_SUBJECT),
+                            read = cursor.intAt(SmsColumns.READ) != 0,
                         )
                 }
             },
@@ -336,7 +345,28 @@ class SmsSearchDataSource(
         val dateMillis: Long,
         val box: Int,
         val subject: String,
+        val read: Boolean,
     )
+
+    /** Есть ли у MMS нетекстовая часть (кроме SMIL): фото, аудио или файл. */
+    private fun mmsHasAttachment(mmsId: Long): Boolean {
+        var found = false
+        querySafely(
+            resolver = resolver,
+            uri = SmsUris.MMS_PART,
+            projection = arrayOf(PART_CT),
+            selection = "$PART_MID = ?",
+            args = arrayOf(mmsId.toString()),
+            sort = null,
+            onCursor = { cursor ->
+                while (cursor.moveToNext() && !found) {
+                    val ct = cursor.stringAt(PART_CT).trim().lowercase()
+                    found = ct.isNotEmpty() && !ct.startsWith("text/") && ct != "application/smil"
+                }
+            },
+        )
+        return found
+    }
 
     private companion object {
         const val PART_MID = "mid"

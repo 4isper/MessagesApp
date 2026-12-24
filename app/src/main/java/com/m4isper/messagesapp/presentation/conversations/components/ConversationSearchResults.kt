@@ -33,6 +33,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.m4isper.messagesapp.R
+import com.m4isper.messagesapp.domain.conversations.parseSearchQuery
 import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.domain.model.SearchMessageHit
 import com.m4isper.messagesapp.presentation.common.format.displayLabel
@@ -64,6 +65,7 @@ fun ConversationSearchResults(
     modifier: Modifier = Modifier,
 ) {
     val spacing = LocalSpacing.current
+    val highlightQuery = remember(query) { parseSearchQuery(query).text }
     val byThread = conversations.associateBy { conversation -> conversation.threadId }
     LazyColumn(
         modifier = modifier.fillMaxSize().testTag("search_results"),
@@ -76,7 +78,7 @@ fun ConversationSearchResults(
             items(items = hits, key = { hit -> "hit-${hit.messageKey}" }) { hit ->
                 SearchHitRow(
                     hit = hit,
-                    query = query,
+                    query = highlightQuery,
                     conversation = byThread[hit.threadId],
                     onClick = { onOpenHit(hit, byThread[hit.threadId]) },
                 )

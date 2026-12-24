@@ -19,6 +19,9 @@ import com.m4isper.messagesapp.domain.usecase.MarkConversationReadUseCase
 import com.m4isper.messagesapp.domain.usecase.MarkConversationUnreadUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveDraftsUseCase
+import com.m4isper.messagesapp.domain.usecase.ObserveSavedSearchesUseCase
+import com.m4isper.messagesapp.domain.usecase.RemoveSavedSearchUseCase
+import com.m4isper.messagesapp.domain.usecase.SaveSearchUseCase
 import com.m4isper.messagesapp.domain.usecase.SearchMessagesUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationArchivedUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationCustomizationUseCase
@@ -78,6 +81,8 @@ data class ConversationsUiState(
     val contacts: List<PhoneContact> = emptyList(),
     /** Активный быстрый фильтр списка. */
     val filter: ConversationFilter = ConversationFilter.ALL,
+    /** Сохранённые поисковые запросы с операторами. */
+    val savedSearches: List<String> = emptyList(),
 )
 
 @OptIn(ExperimentalCoroutinesApi::class)
@@ -102,6 +107,9 @@ class ConversationsViewModel(
     private val searchMessages: SearchMessagesUseCase,
     observeDrafts: ObserveDraftsUseCase,
     private val loadPhoneContacts: LoadPhoneContactsUseCase,
+    observeSavedSearches: ObserveSavedSearchesUseCase,
+    private val saveSearch: SaveSearchUseCase,
+    private val removeSavedSearch: RemoveSavedSearchUseCase,
 ) : ViewModel() {
     private val contacts = MutableStateFlow<List<PhoneContact>>(emptyList())
     private val filter = MutableStateFlow(ConversationFilter.ALL)
@@ -179,6 +187,7 @@ class ConversationsViewModel(
                     .toSet()
             state.copy(searchHits = hits.filterNot { hit -> hit.threadId in lockedIds })
         }.combine(contacts) { state, list -> state.copy(contacts = list) }
+            .combine(observeSavedSearches()) { state, saved -> state.copy(savedSearches = saved) }
             .stateIn(
                 scope = viewModelScope,
                 started = SharingStarted.WhileSubscribed(STOP_TIMEOUT_MILLIS),
@@ -232,6 +241,16 @@ class ConversationsViewModel(
         threadId: Long,
         untilMillis: Long,
     ) = snoozeController.snooze(threadId, untilMillis)
+
+    /** Сохраняет текущий поисковый запрос в список фильтров. */
+    fun saveSearchQuery(query: String) {
+        viewModelScope.launch { saveSearch(query) }
+    }
+
+    /** Удаляет сохранённый поисковый фильтр. */
+    fun removeSavedSearchQuery(query: String) {
+        viewModelScope.launch { removeSavedSearch(query) }
+    }
 
     /** Сохраняет локальное имя, заметку и цвет аватара диалога. */
     fun setCustomization(

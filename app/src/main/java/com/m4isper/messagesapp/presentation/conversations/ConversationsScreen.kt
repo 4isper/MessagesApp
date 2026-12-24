@@ -70,6 +70,7 @@ import com.m4isper.messagesapp.presentation.conversations.components.Conversatio
 import com.m4isper.messagesapp.presentation.conversations.components.DefaultSmsBanner
 import com.m4isper.messagesapp.presentation.conversations.components.HeaderCollapseState
 import com.m4isper.messagesapp.presentation.conversations.components.NewMessageDialog
+import com.m4isper.messagesapp.presentation.conversations.components.SearchSavedFiltersRow
 import com.m4isper.messagesapp.presentation.conversations.components.rememberHeaderCollapseConnection
 import com.m4isper.messagesapp.presentation.incoming.IncomingSmsNotifier
 import com.m4isper.messagesapp.presentation.snooze.ConversationSnoozeSheet
@@ -219,6 +220,8 @@ fun ConversationsScreen(
         onToggleMuteRequest = { conversation -> viewModel.toggleMuted(conversation.threadId, !conversation.muted) },
         onSnoozeRequest = { conversation -> snoozeTarget = conversation },
         onCustomizeRequest = { conversation -> customizeTarget = conversation },
+        onSaveSearch = viewModel::saveSearchQuery,
+        onRemoveSearch = viewModel::removeSavedSearchQuery,
         onArchiveSelected = viewModel::archiveConversations,
         onDeleteSelected = viewModel::deleteConversations,
         onMarkReadSelected = { ids ->
@@ -441,6 +444,8 @@ private fun ConversationsScaffold(
     onToggleMuteRequest: (ConversationSummary) -> Unit,
     onSnoozeRequest: (ConversationSummary) -> Unit,
     onCustomizeRequest: (ConversationSummary) -> Unit,
+    onSaveSearch: (String) -> Unit,
+    onRemoveSearch: (String) -> Unit,
     onArchiveSelected: (Set<Long>) -> Unit,
     onDeleteSelected: (Set<Long>) -> Unit,
     onMarkReadSelected: (Set<Long>) -> Unit,
@@ -549,6 +554,15 @@ private fun ConversationsScaffold(
                         Modifier
                             .padding(horizontal = spacing.m)
                             .padding(top = spacing.xs),
+                )
+            }
+            if (searchMode) {
+                SearchSavedFiltersRow(
+                    saved = uiState.savedSearches,
+                    currentQuery = uiState.query,
+                    onPick = onQueryChange,
+                    onSave = onSaveSearch,
+                    onRemove = onRemoveSearch,
                 )
             }
             val activeContent = (uiState.content as? Loadable.Content)?.data?.active

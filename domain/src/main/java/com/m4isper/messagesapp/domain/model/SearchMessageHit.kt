@@ -9,4 +9,7 @@ data class SearchMessageHit(
     val timestampMillis: Long,
     val senderLabel: String = "",
     val isMms: Boolean = false,
+    val isRead: Boolean = true,
+    /** У MMS есть нетекстовое вложение (фото, аудио, файл). */
+    val hasAttachment: Boolean = false,
 )

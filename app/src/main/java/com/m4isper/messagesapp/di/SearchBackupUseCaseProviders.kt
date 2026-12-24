@@ -2,10 +2,14 @@ package com.m4isper.messagesapp.di
 
 import com.m4isper.messagesapp.domain.repository.ContactsRepository
 import com.m4isper.messagesapp.domain.repository.ConversationRepository
+import com.m4isper.messagesapp.domain.repository.SavedSearchStore
 import com.m4isper.messagesapp.domain.usecase.BuildBackupJsonUseCase
 import com.m4isper.messagesapp.domain.usecase.BuildBackupXmlUseCase
 import com.m4isper.messagesapp.domain.usecase.ImportBackupUseCase
 import com.m4isper.messagesapp.domain.usecase.LoadPhoneContactsUseCase
+import com.m4isper.messagesapp.domain.usecase.ObserveSavedSearchesUseCase
+import com.m4isper.messagesapp.domain.usecase.RemoveSavedSearchUseCase
+import com.m4isper.messagesapp.domain.usecase.SaveSearchUseCase
 import com.m4isper.messagesapp.domain.usecase.SearchMessagesUseCase
 import dev.zacsweers.metro.Provides
 
@@ -31,4 +35,15 @@ interface SearchBackupUseCaseProviders {
     @Provides
     fun provideLoadPhoneContactsUseCase(repository: ContactsRepository): LoadPhoneContactsUseCase =
         LoadPhoneContactsUseCase(repository)
+
+    @Provides
+    fun provideObserveSavedSearchesUseCase(store: SavedSearchStore): ObserveSavedSearchesUseCase =
+        ObserveSavedSearchesUseCase(store)
+
+    @Provides
+    fun provideSaveSearchUseCase(store: SavedSearchStore): SaveSearchUseCase = SaveSearchUseCase(store)
+
+    @Provides
+    fun provideRemoveSavedSearchUseCase(store: SavedSearchStore): RemoveSavedSearchUseCase =
+        RemoveSavedSearchUseCase(store)
 }
