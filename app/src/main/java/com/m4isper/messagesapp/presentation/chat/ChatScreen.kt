@@ -311,6 +311,11 @@ fun ChatScreen(
     val printZone = remember { ZoneId.systemDefault() }
     val printTimePattern = rememberTimePattern()
     val printLocale = LocalConfiguration.current.locales[0]
+    val printAttachmentPrefix = stringResource(R.string.chat_print_attachment_prefix)
+    val printPrintedLabel = stringResource(R.string.chat_print_printed)
+    val printJobLabel = stringResource(R.string.chat_print_job)
+    val printUnknownTitle = stringResource(R.string.conversation_unknown)
+    val printOutgoingLabel = stringResource(R.string.chat_reply_self)
     val hasFailedMessages =
         messageList.any { message ->
             message.isOutgoing && message.status == MessageStatus.FAILED
@@ -449,28 +454,25 @@ fun ChatScreen(
                                         printLocale,
                                         printTimePattern,
                                     )
-                                val printTitle =
-                                    uiState.title.ifBlank { context.getString(R.string.conversation_unknown) }
-                                val attachmentPrefix = context.getString(R.string.chat_print_attachment_prefix)
+                                val printTitle = uiState.title.ifBlank { printUnknownTitle }
                                 val entries =
                                     buildChatTranscript(
                                         messages = messageList,
                                         title = printTitle,
-                                        printedAtLabel =
-                                            "${context.getString(R.string.chat_print_printed)}: $printedAt",
+                                        printedAtLabel = "$printPrintedLabel: $printedAt",
                                         zone = printZone,
                                         locale = printLocale,
                                         timePattern = printTimePattern,
-                                        outgoingLabel = context.getString(R.string.chat_reply_self),
+                                        outgoingLabel = printOutgoingLabel,
                                         attachmentLabel = { attachment ->
-                                            "$attachmentPrefix ${attachment.fileName.ifBlank {
+                                            "$printAttachmentPrefix ${attachment.fileName.ifBlank {
                                                 attachment.contentType
                                             }}"
                                         },
                                     )
                                 printChat(
                                     context = context,
-                                    title = "${context.getString(R.string.chat_print_job)}: $printTitle",
+                                    title = "$printJobLabel: $printTitle",
                                     entries = entries,
                                 )
                             }
