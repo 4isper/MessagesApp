@@ -36,10 +36,13 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.MessagesApp"
         tools:targetApi="33">
+        <!-- allowEmbedded и resizeableActivity нужны, чтобы диалог открывался в пузыре уведомления. -->
         <activity
             android:name=".MainActivity"
+            android:allowEmbedded="true"
             android:exported="true"
             android:launchMode="singleTop"
+            android:resizeableActivity="true"
             android:theme="@style/Theme.MessagesApp"
             android:windowSoftInputMode="adjustResize">
             <intent-filter>

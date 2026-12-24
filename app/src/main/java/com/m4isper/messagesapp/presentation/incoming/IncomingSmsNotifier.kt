@@ -12,6 +12,7 @@ import android.os.Build
 import androidx.core.app.NotificationCompat
 import androidx.core.app.Person
 import androidx.core.app.RemoteInput
+import androidx.core.graphics.drawable.IconCompat
 import androidx.core.net.toUri
 import com.m4isper.messagesapp.MainActivity
 import com.m4isper.messagesapp.R
@@ -20,10 +21,12 @@ import com.m4isper.messagesapp.domain.model.Message
 import com.m4isper.messagesapp.presentation.common.format.displayLabel
 import com.m4isper.messagesapp.presentation.common.permissions.hasPermission
 import com.m4isper.messagesapp.presentation.settings.withAppLanguage
+import com.m4isper.messagesapp.presentation.shortcuts.ConversationShortcuts
 
 /**
  * Уведомления о входящих SMS: MessagingStyle с историей переписки, быстрый ответ
- * и «Прочитано» прямо из шторки, тап — сразу в диалог.
+ * и «Прочитано» прямо из шторки, тап — сразу в диалог. Активный диалог получает
+ * метаданные пузыря, чтобы его можно было свернуть в плавающее окно.
  */
 @Suppress("TooManyFunctions") // Осознанно: уведомление, его содержимое, действия и каналы в одном месте.
 object IncomingSmsNotifier {
@@ -154,11 +157,12 @@ object IncomingSmsNotifier {
         val previewText = latestIncoming?.let { previewOf(context, it) }.orEmpty()
         // При включённом FLAG_SECURE (secure window) шторка и локскрин не показывают текст.
         val otpCode = if (hideContent) null else latestIncoming?.let { extractOtpCode(it.body) }
+        val content = contentIntent(context, threadId, address, title, contactId)
         val builder =
             NotificationCompat
                 .Builder(context, channelId)
                 .setSmallIcon(R.drawable.ic_stat_message)
-                .setContentIntent(contentIntent(context, threadId, address, title, contactId))
+                .setContentIntent(content)
                 .setAutoCancel(true)
                 .setCategory(NotificationCompat.CATEGORY_MESSAGE)
                 .setPriority(if (muted) NotificationCompat.PRIORITY_LOW else NotificationCompat.PRIORITY_HIGH)
@@ -170,7 +174,32 @@ object IncomingSmsNotifier {
         if (otpCode != null) {
             builder.addAction(copyCodeAction(context, threadId, otpCode))
         }
+        if (!muted && !hideContent) {
+            applyBubble(builder, context, threadId, address, title, contactId, content)
+        }
         return builder
+    }
+
+    /** Пузырь поверх других приложений для активного диалога; беззвучные и скрытые не пузырятся. */
+    private fun applyBubble(
+        builder: NotificationCompat.Builder,
+        context: Context,
+        threadId: Long,
+        address: String,
+        title: String,
+        contactId: Long?,
+        content: PendingIntent,
+    ) {
+        val shortcutId = ConversationShortcuts.publishChatShortcut(context, threadId, address, title, contactId)
+        val bubble =
+            NotificationCompat.BubbleMetadata
+                .Builder(content, IconCompat.createWithResource(context, R.drawable.ic_shortcut_message))
+                .setDesiredHeight(BUBBLE_HEIGHT_DP)
+                .setAutoExpandBubble(false)
+                .build()
+        builder
+            .setShortcutId(shortcutId)
+            .setBubbleMetadata(bubble)
     }
 
     private fun applyContent(
@@ -405,6 +434,7 @@ object IncomingSmsNotifier {
     }
 
     private const val HISTORY_LIMIT = 6
+    private const val BUBBLE_HEIGHT_DP = 600
     private const val MARK_READ_REQUEST_OFFSET = 100_000
     private const val BLOCK_REQUEST_OFFSET = 150_000
     private const val CALL_REQUEST_OFFSET = 160_000

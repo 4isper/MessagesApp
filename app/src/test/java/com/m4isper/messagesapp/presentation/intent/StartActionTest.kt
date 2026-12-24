@@ -22,6 +22,45 @@ class StartActionTest {
     }
 
     @Test
+    fun `direct share shortcut opens that chat with the shared text prefilled`() {
+        val intent =
+            Intent(Intent.ACTION_SEND).apply {
+                type = "text/plain"
+                putExtra(Intent.EXTRA_TEXT, "  Привет из другого приложения  ")
+                putExtra("android.intent.extra.shortcut.ID", "chat_42")
+            }
+
+        assertEquals(
+            StartAction.OpenChat(threadId = 42L, prefill = "Привет из другого приложения"),
+            startActionOf(intent),
+        )
+    }
+
+    @Test
+    fun `direct share shortcut with blank text still opens the chat`() {
+        val intent =
+            Intent(Intent.ACTION_SEND).apply {
+                type = "text/plain"
+                putExtra(Intent.EXTRA_TEXT, "   ")
+                putExtra("android.intent.extra.shortcut.ID", "chat_42")
+            }
+
+        assertEquals(StartAction.OpenChat(threadId = 42L, prefill = null), startActionOf(intent))
+    }
+
+    @Test
+    fun `unknown shortcut id falls back to sharing into a new message`() {
+        val intent =
+            Intent(Intent.ACTION_SEND).apply {
+                type = "text/plain"
+                putExtra(Intent.EXTRA_TEXT, "Текст")
+                putExtra("android.intent.extra.shortcut.ID", "other_7")
+            }
+
+        assertEquals(StartAction.ShareText("Текст"), startActionOf(intent))
+    }
+
+    @Test
     fun `blank or non plain text shares are ignored`() {
         assertEquals(
             StartAction.List,

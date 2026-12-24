@@ -3,6 +3,7 @@ package com.m4isper.messagesapp.presentation.intent
 import android.content.Intent
 import android.net.Uri
 import com.m4isper.messagesapp.presentation.incoming.IncomingSmsNotifier
+import com.m4isper.messagesapp.presentation.shortcuts.ConversationShortcuts
 
 /** Запуск приложения из системы: действие и его порядковый номер. */
 data class StartRequest(
@@ -62,7 +63,7 @@ fun startActionOf(intent: Intent?): StartAction {
             )
         intent.action == ACTION_NEW_MESSAGE -> StartAction.NewMessage
         intent.action == ACTION_SHOW_ARCHIVE -> StartAction.Archive
-        intent.action == Intent.ACTION_SEND -> shareTextOf(intent)?.let(StartAction::ShareText) ?: StartAction.List
+        intent.action == Intent.ACTION_SEND -> shareActionOf(intent)
         intent.action == Intent.ACTION_SENDTO ->
             smsAddressOf(intent.data)?.let { address ->
                 StartAction.OpenChat(
@@ -75,6 +76,23 @@ fun startActionOf(intent: Intent?): StartAction {
         else -> StartAction.List
     }
 }
+
+/**
+ * «Поделиться»: из Direct Share система добавляет id ярлыка диалога — открываем
+ * этот диалог с текстом в черновике; из обычного меню — лист нового сообщения.
+ */
+private fun shareActionOf(intent: Intent): StartAction {
+    val text = shareTextOf(intent)
+    val shortcutThreadId = ConversationShortcuts.threadIdOf(intent.getStringExtra(EXTRA_SHORTCUT_ID))
+    return when {
+        shortcutThreadId != null -> StartAction.OpenChat(threadId = shortcutThreadId, prefill = text)
+        text != null -> StartAction.ShareText(text)
+        else -> StartAction.List
+    }
+}
+
+/** `Intent.EXTRA_SHORTCUT_ID`: id ярлыка, выбранного в системном меню «Поделиться». */
+private const val EXTRA_SHORTCUT_ID = "android.intent.extra.shortcut.ID"
 
 private fun shareTextOf(intent: Intent): String? {
     val plainText = intent.type?.startsWith("text/plain") == true

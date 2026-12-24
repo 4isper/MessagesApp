@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Цель Direct Share: текст из меню «Поделиться» в диалог с ярлыком chat_<id>. -->
+    <share-target android:targetClass="com.m4isper.messagesapp.MainActivity">
+        <data android:mimeType="text/plain" />
+        <category android:name="com.m4isper.messagesapp.category.SHARE_CHAT" />
+    </share-target>
     <shortcut
         android:enabled="true"
         android:icon="@mipmap/ic_launcher"
