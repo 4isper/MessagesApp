@@ -49,5 +49,6 @@ private val ConversationFilter.labelRes: Int
             ConversationFilter.ALL -> R.string.conversations_filter_all
             ConversationFilter.UNREAD -> R.string.conversations_filter_unread
             ConversationFilter.CONTACTS -> R.string.conversations_filter_contacts
-            ConversationFilter.OTP -> R.string.conversations_filter_otp
+            ConversationFilter.SERVICES -> R.string.conversations_filter_otp
+            ConversationFilter.TRANSACTIONS -> R.string.conversations_filter_transactions
         }
