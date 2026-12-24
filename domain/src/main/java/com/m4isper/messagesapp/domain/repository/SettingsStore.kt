@@ -53,4 +53,13 @@ interface SettingsStore {
 
     /** Пароль шифрования автокопий; пустая строка — шифрование выключено. */
     suspend fun setAutoBackupPassword(password: String)
+
+    /** Включает или выключает тихие часы для входящих уведомлений. */
+    suspend fun setQuietHoursEnabled(enabled: Boolean)
+
+    /** Начало тихих часов в минутах от полуночи. */
+    suspend fun setQuietHoursStart(minutes: Int)
+
+    /** Окончание тихих часов в минутах от полуночи. */
+    suspend fun setQuietHoursEnd(minutes: Int)
 }

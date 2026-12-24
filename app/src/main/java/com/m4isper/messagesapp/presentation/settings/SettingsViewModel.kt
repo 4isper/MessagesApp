@@ -35,6 +35,7 @@ import com.m4isper.messagesapp.domain.usecase.SetDynamicColorUseCase
 import com.m4isper.messagesapp.domain.usecase.SetHideNotificationPreviewsUseCase
 import com.m4isper.messagesapp.domain.usecase.SetLockTimeoutUseCase
 import com.m4isper.messagesapp.domain.usecase.SetNotificationsEnabledUseCase
+import com.m4isper.messagesapp.domain.usecase.SetQuietHoursUseCase
 import com.m4isper.messagesapp.domain.usecase.SetRetentionDaysUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSecureWindowUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSwipeEndActionUseCase
@@ -76,6 +77,7 @@ class SettingsViewModel(
     private val setLockTimeoutUseCase: SetLockTimeoutUseCase,
     private val setHideNotificationPreviewsUseCase: SetHideNotificationPreviewsUseCase,
     private val setUnreadReminderMinutesUseCase: SetUnreadReminderMinutesUseCase,
+    private val setQuietHoursUseCase: SetQuietHoursUseCase,
     private val addTemplateUseCase: AddTemplateUseCase,
     private val removeTemplateUseCase: RemoveTemplateUseCase,
     private val setBlockedKeywordsUseCase: SetBlockedKeywordsUseCase,
@@ -186,6 +188,18 @@ class SettingsViewModel(
 
     fun setUnreadReminderMinutes(minutes: Int) {
         viewModelScope.launch { setUnreadReminderMinutesUseCase(minutes) }
+    }
+
+    fun setQuietHoursEnabled(enabled: Boolean) {
+        viewModelScope.launch { setQuietHoursUseCase.setEnabled(enabled) }
+    }
+
+    fun setQuietHoursStart(minutes: Int) {
+        viewModelScope.launch { setQuietHoursUseCase.setStart(minutes) }
+    }
+
+    fun setQuietHoursEnd(minutes: Int) {
+        viewModelScope.launch { setQuietHoursUseCase.setEnd(minutes) }
     }
 
     fun setChatTextSize(size: ChatTextSize) {

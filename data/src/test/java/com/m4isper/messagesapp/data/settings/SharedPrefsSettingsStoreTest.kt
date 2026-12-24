@@ -10,6 +10,7 @@ import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
@@ -18,6 +19,26 @@ import org.robolectric.RuntimeEnvironment
 @RunWith(RobolectricTestRunner::class)
 class SharedPrefsSettingsStoreTest {
     private val context = RuntimeEnvironment.getApplication()
+
+    @Test
+    fun `quiet hours persist and clamp minutes into a day`() =
+        runBlocking {
+            val store = SharedPrefsSettingsStore(context)
+            assertFalse(store.observeSettings().first().quietHoursEnabled)
+            store.setQuietHoursEnabled(true)
+            store.setQuietHoursStart(23 * 60)
+            store.setQuietHoursEnd(7 * 60)
+
+            val restored = SharedPrefsSettingsStore(context).observeSettings().first()
+            assertTrue(restored.quietHoursEnabled)
+            assertEquals(23 * 60, restored.quietHoursStartMinutes)
+            assertEquals(7 * 60, restored.quietHoursEndMinutes)
+
+            store.setQuietHoursStart(5000)
+            store.setQuietHoursEnd(-5)
+            assertEquals(1439, store.observeSettings().first().quietHoursStartMinutes)
+            assertEquals(0, store.observeSettings().first().quietHoursEndMinutes)
+        }
 
     @Test
     fun `defaults match the app without settings`() =

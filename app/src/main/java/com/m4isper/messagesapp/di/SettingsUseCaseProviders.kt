@@ -7,6 +7,7 @@ import com.m4isper.messagesapp.domain.usecase.SetChatTextSizeUseCase
 import com.m4isper.messagesapp.domain.usecase.SetDefaultSimIdUseCase
 import com.m4isper.messagesapp.domain.usecase.SetDynamicColorUseCase
 import com.m4isper.messagesapp.domain.usecase.SetNotificationsEnabledUseCase
+import com.m4isper.messagesapp.domain.usecase.SetQuietHoursUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSwipeEndActionUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSwipeStartActionUseCase
 import com.m4isper.messagesapp.domain.usecase.SetThemeModeUseCase
@@ -49,4 +50,7 @@ interface SettingsUseCaseProviders {
 
     @Provides
     fun provideSetChatTextSizeUseCase(store: SettingsStore): SetChatTextSizeUseCase = SetChatTextSizeUseCase(store)
+
+    @Provides
+    fun provideSetQuietHoursUseCase(store: SettingsStore): SetQuietHoursUseCase = SetQuietHoursUseCase(store)
 }

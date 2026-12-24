@@ -12,6 +12,7 @@ import com.m4isper.messagesapp.domain.model.Message
 import com.m4isper.messagesapp.domain.model.MessageDirection
 import com.m4isper.messagesapp.domain.model.MessageStatus
 import com.m4isper.messagesapp.domain.model.SavedIncomingSms
+import com.m4isper.messagesapp.domain.model.isQuietAt
 import com.m4isper.messagesapp.presentation.widget.refreshWidgetsAndShortcuts
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -127,7 +128,7 @@ class SmsDeliverReceiver : BroadcastReceiver() {
             contactId = participant.contactId,
             title = participant.label,
             history = historyOf(application, sms),
-            muted = flags.isMuted(sms.threadId),
+            muted = flags.isMuted(sms.threadId) || settings.isQuietAt(System.currentTimeMillis()),
             hideContent = hideContent,
             reminderDelayMillis = settings.unreadReminderMinutes.toLong() * MILLIS_PER_MINUTE,
             soundUri = flags.soundUri(sms.threadId),

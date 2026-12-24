@@ -7,6 +7,7 @@ import android.util.Log
 import androidx.core.app.RemoteInput
 import com.m4isper.messagesapp.MessagesApplication
 import com.m4isper.messagesapp.domain.model.SendMessageResult
+import com.m4isper.messagesapp.domain.model.isQuietAt
 import com.m4isper.messagesapp.presentation.widget.refreshWidgetsAndShortcuts
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -153,7 +154,7 @@ class SmsNotificationActionReceiver : BroadcastReceiver() {
                 contactId = participant.contactId,
                 title = participant.label,
                 history = history,
-                muted = flags.isMuted(threadId),
+                muted = flags.isMuted(threadId) || settings.isQuietAt(System.currentTimeMillis()),
                 hideContent =
                     graph.observeSecurity().first().hideNotificationPreviews ||
                         flags.isLocked(threadId),

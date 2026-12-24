@@ -102,6 +102,11 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
 /** Листы выбора, которые открывает свёрнутая строка настроек. */
+private enum class QuietHoursTarget {
+    START,
+    END,
+}
+
 private enum class SettingsSheet {
     THEME,
     DEFAULT_SIM,
@@ -142,6 +147,7 @@ fun SettingsScreen(
     var pendingEncryptedImport by remember { mutableStateOf<String?>(null) }
     var importPasswordWrong by remember { mutableStateOf(false) }
     var showBackupPasswordDialog by remember { mutableStateOf(false) }
+    var quietHoursTarget by remember { mutableStateOf<QuietHoursTarget?>(null) }
     val importLauncher =
         rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
             if (uri != null) {
@@ -291,6 +297,30 @@ fun SettingsScreen(
                         },
                         testTag = "notifications_switch",
                     )
+                    SettingsSwitch(
+                        icon = Icons.Filled.NotificationsOff,
+                        label = stringResource(R.string.settings_quiet_hours_title),
+                        description = stringResource(R.string.settings_quiet_hours_summary),
+                        checked = settings.quietHoursEnabled,
+                        onCheckedChange = viewModel::setQuietHoursEnabled,
+                        testTag = "settings_quiet_hours",
+                    )
+                    if (settings.quietHoursEnabled) {
+                        SettingsChoiceRow(
+                            icon = Icons.Filled.Schedule,
+                            title = stringResource(R.string.settings_quiet_hours_start_title),
+                            value = formatQuietTime(settings.quietHoursStartMinutes),
+                            onClick = { quietHoursTarget = QuietHoursTarget.START },
+                            testTag = "settings_quiet_hours_start",
+                        )
+                        SettingsChoiceRow(
+                            icon = Icons.Filled.Schedule,
+                            title = stringResource(R.string.settings_quiet_hours_end_title),
+                            value = formatQuietTime(settings.quietHoursEndMinutes),
+                            onClick = { quietHoursTarget = QuietHoursTarget.END },
+                            testTag = "settings_quiet_hours_end",
+                        )
+                    }
                     SettingsChoiceRow(
                         icon = Icons.Filled.Schedule,
                         title = stringResource(R.string.settings_reminder_title),
@@ -556,6 +586,26 @@ fun SettingsScreen(
                 pendingEncryptedImport = null
                 importPasswordWrong = false
             },
+        )
+    }
+    quietHoursTarget?.let { target ->
+        val isStart = target == QuietHoursTarget.START
+        QuietHoursTimeDialog(
+            title =
+                stringResource(
+                    if (isStart) {
+                        R.string.settings_quiet_hours_start_pick
+                    } else {
+                        R.string.settings_quiet_hours_end_pick
+                    },
+                ),
+            initialMinutes = if (isStart) settings.quietHoursStartMinutes else settings.quietHoursEndMinutes,
+            confirmTestTag = if (isStart) "quiet_hours_start_confirm" else "quiet_hours_end_confirm",
+            onPicked = { minutes ->
+                quietHoursTarget = null
+                if (isStart) viewModel.setQuietHoursStart(minutes) else viewModel.setQuietHoursEnd(minutes)
+            },
+            onDismiss = { quietHoursTarget = null },
         )
     }
     if (showBackupPasswordDialog) {

@@ -537,6 +537,18 @@ class FakeSettingsStore : SettingsStore {
     override suspend fun setAutoBackupPassword(password: String) {
         state.value = state.value.copy(autoBackupPassword = password)
     }
+
+    override suspend fun setQuietHoursEnabled(enabled: Boolean) {
+        state.value = state.value.copy(quietHoursEnabled = enabled)
+    }
+
+    override suspend fun setQuietHoursStart(minutes: Int) {
+        state.value = state.value.copy(quietHoursStartMinutes = minutes.coerceIn(0, 1439))
+    }
+
+    override suspend fun setQuietHoursEnd(minutes: Int) {
+        state.value = state.value.copy(quietHoursEndMinutes = minutes.coerceIn(0, 1439))
+    }
 }
 
 /** Хранилище автокопий в памяти: запоминает вызовы записи и умеет имитировать отказ. */

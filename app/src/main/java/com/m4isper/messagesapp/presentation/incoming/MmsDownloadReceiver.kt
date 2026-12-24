@@ -14,6 +14,7 @@ import com.m4isper.messagesapp.domain.model.Message
 import com.m4isper.messagesapp.domain.model.MessageDirection
 import com.m4isper.messagesapp.domain.model.MessageStatus
 import com.m4isper.messagesapp.domain.model.MmsDownloadContract
+import com.m4isper.messagesapp.domain.model.isQuietAt
 import com.m4isper.messagesapp.presentation.widget.refreshWidgetsAndShortcuts
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -127,7 +128,7 @@ class MmsDownloadReceiver : BroadcastReceiver() {
             contactId = participant.contactId,
             title = participant.label,
             history = historyOf(application, downloaded),
-            muted = flags.isMuted(downloaded.threadId),
+            muted = flags.isMuted(downloaded.threadId) || settings.isQuietAt(System.currentTimeMillis()),
             hideContent =
                 graph.observeSecurity().first().hideNotificationPreviews ||
                     flags.isLocked(downloaded.threadId),

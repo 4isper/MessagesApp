@@ -5,6 +5,7 @@ import android.content.Context
 import android.content.Intent
 import android.util.Log
 import com.m4isper.messagesapp.MessagesApplication
+import com.m4isper.messagesapp.domain.model.isQuietAt
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -28,18 +29,34 @@ class UnreadReminderReceiver : BroadcastReceiver() {
         val pendingResult = goAsync()
         CoroutineScope(SupervisorJob() + Dispatchers.IO).launch {
             try {
-                val graph = application.appGraph
-                if (VisibleChat.threadId == threadId) return@launch
-                val settings = graph.observeSettings().first()
-                if (!settings.notificationsEnabled) return@launch
-                // Напоминание могли выключить или изменить после планирования.
-                val reminderMinutes = settings.unreadReminderMinutes
-                if (reminderMinutes <= 0) return@launch
-                val flags = graph.observeConversationFlags().first()
-                if (flags.isMuted(threadId) || flags.isSnoozed(threadId)) return@launch
-                val history = graph.observeMessages(threadId).first()
-                val hasUnread = history.any { message -> !message.isOutgoing && !message.isRead }
-                if (!hasUnread) return@launch
+                remind(application, threadId, address)
+            } catch (e: Exception) {
+                Log.e(TAG, "Unread reminder failed", e)
+            } finally {
+                pendingResult.finish()
+            }
+        }
+    }
+
+    private suspend fun remind(
+        application: MessagesApplication,
+        threadId: Long,
+        address: String,
+    ) {
+        val graph = application.appGraph
+        val settings = graph.observeSettings().first()
+        val reminderMinutes = settings.unreadReminderMinutes
+        val windowOpen =
+            VisibleChat.threadId != threadId &&
+                settings.notificationsEnabled &&
+                reminderMinutes > 0 &&
+                !settings.isQuietAt(System.currentTimeMillis())
+        if (windowOpen) {
+            val flags = graph.observeConversationFlags().first()
+            val history = graph.observeMessages(threadId).first()
+            val hasUnread = history.any { message -> !message.isOutgoing && !message.isRead }
+            val allowed = !flags.isMuted(threadId) && !flags.isSnoozed(threadId) && hasUnread
+            if (allowed) {
                 val participant = graph.contactsLookup.lookup(address)
                 IncomingSmsNotifier.notifyIncoming(
                     context = application,
@@ -55,10 +72,6 @@ class UnreadReminderReceiver : BroadcastReceiver() {
                     soundUri = flags.soundUri(threadId),
                     vibrate = !flags.isVibrationOff(threadId),
                 )
-            } catch (e: Exception) {
-                Log.e(TAG, "Unread reminder failed", e)
-            } finally {
-                pendingResult.finish()
             }
         }
     }

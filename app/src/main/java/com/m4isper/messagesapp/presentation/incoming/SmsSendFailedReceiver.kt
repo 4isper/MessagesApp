@@ -5,6 +5,7 @@ import android.content.Context
 import android.content.Intent
 import android.util.Log
 import com.m4isper.messagesapp.MessagesApplication
+import com.m4isper.messagesapp.domain.model.isQuietAt
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -41,8 +42,8 @@ class SmsSendFailedReceiver : BroadcastReceiver() {
         CoroutineScope(SupervisorJob() + Dispatchers.IO).launch {
             try {
                 val graph = application.appGraph
-                val shouldNotify =
-                    VisibleChat.threadId != threadId && graph.observeSettings().first().notificationsEnabled
+                val settings = graph.observeSettings().first()
+                val shouldNotify = VisibleChat.threadId != threadId && settings.notificationsEnabled
                 if (shouldNotify) {
                     val title = graph.contactsLookup.lookup(address).label
                     val hideContent = graph.observeSecurity().first().hideNotificationPreviews
@@ -55,6 +56,7 @@ class SmsSendFailedReceiver : BroadcastReceiver() {
                         body = body,
                         hideContent = hideContent,
                         isMms = isMms,
+                        muted = settings.isQuietAt(System.currentTimeMillis()),
                     )
                 }
             } catch (e: Exception) {

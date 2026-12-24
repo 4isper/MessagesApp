@@ -47,4 +47,10 @@ data class AppSettings(
     val autoBackupLastAtMillis: Long = 0L,
     /** Пароль шифрования автокопий; пусто — копии пишутся обычным JSON. */
     val autoBackupPassword: String = "",
+    /** Тихие часы: не звонить и не вибрировать входящими в заданном окне. */
+    val quietHoursEnabled: Boolean = false,
+    /** Начало тихих часов в минутах от полуночи. */
+    val quietHoursStartMinutes: Int = QuietHours.DEFAULT_START_MINUTES,
+    /** Окончание тихих часов в минутах от полуночи. */
+    val quietHoursEndMinutes: Int = QuietHours.DEFAULT_END_MINUTES,
 )

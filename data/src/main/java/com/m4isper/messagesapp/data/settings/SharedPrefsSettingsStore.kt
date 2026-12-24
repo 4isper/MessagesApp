@@ -4,6 +4,7 @@ import android.content.Context
 import com.m4isper.messagesapp.domain.model.AppSettings
 import com.m4isper.messagesapp.domain.model.AutoBackup
 import com.m4isper.messagesapp.domain.model.ChatTextSize
+import com.m4isper.messagesapp.domain.model.QuietHours
 import com.m4isper.messagesapp.domain.model.Retention
 import com.m4isper.messagesapp.domain.model.SwipeAction
 import com.m4isper.messagesapp.domain.model.ThemeMode
@@ -93,6 +94,18 @@ class SharedPrefsSettingsStore(
         update { it.copy(autoBackupPassword = password) }
     }
 
+    override suspend fun setQuietHoursEnabled(enabled: Boolean) {
+        update { it.copy(quietHoursEnabled = enabled) }
+    }
+
+    override suspend fun setQuietHoursStart(minutes: Int) {
+        update { it.copy(quietHoursStartMinutes = QuietHours.normalizeMinutes(minutes)) }
+    }
+
+    override suspend fun setQuietHoursEnd(minutes: Int) {
+        update { it.copy(quietHoursEndMinutes = QuietHours.normalizeMinutes(minutes)) }
+    }
+
     private fun update(transform: (AppSettings) -> AppSettings) {
         val current = state.value
         val next = transform(current)
@@ -114,6 +127,9 @@ class SharedPrefsSettingsStore(
                 .putString(KEY_AUTO_BACKUP_FOLDER, next.autoBackupFolderUri)
                 .putLong(KEY_AUTO_BACKUP_LAST_AT, next.autoBackupLastAtMillis)
                 .putString(KEY_AUTO_BACKUP_PASSWORD, next.autoBackupPassword)
+                .putBoolean(KEY_QUIET_HOURS_ENABLED, next.quietHoursEnabled)
+                .putInt(KEY_QUIET_HOURS_START, next.quietHoursStartMinutes)
+                .putInt(KEY_QUIET_HOURS_END, next.quietHoursEndMinutes)
         val simId = next.defaultSimId
         if (simId == null) editor.remove(KEY_DEFAULT_SIM) else editor.putInt(KEY_DEFAULT_SIM, simId)
         editor.apply()
@@ -140,6 +156,15 @@ private fun read(prefs: android.content.SharedPreferences): AppSettings =
         autoBackupFolderUri = prefs.getString(KEY_AUTO_BACKUP_FOLDER, "").orEmpty(),
         autoBackupLastAtMillis = prefs.getLong(KEY_AUTO_BACKUP_LAST_AT, 0L),
         autoBackupPassword = prefs.getString(KEY_AUTO_BACKUP_PASSWORD, "").orEmpty(),
+        quietHoursEnabled = prefs.getBoolean(KEY_QUIET_HOURS_ENABLED, false),
+        quietHoursStartMinutes =
+            QuietHours.normalizeMinutes(
+                prefs.getInt(KEY_QUIET_HOURS_START, QuietHours.DEFAULT_START_MINUTES),
+            ),
+        quietHoursEndMinutes =
+            QuietHours.normalizeMinutes(
+                prefs.getInt(KEY_QUIET_HOURS_END, QuietHours.DEFAULT_END_MINUTES),
+            ),
     )
 
 /** Неизвестное значение (старая версия, правка вручную) откатывается к умолчанию. */
@@ -168,4 +193,7 @@ private const val KEY_AUTO_BACKUP_INTERVAL_DAYS = "auto_backup_interval_days"
 private const val KEY_AUTO_BACKUP_FOLDER = "auto_backup_folder_uri"
 private const val KEY_AUTO_BACKUP_LAST_AT = "auto_backup_last_at_millis"
 private const val KEY_AUTO_BACKUP_PASSWORD = "auto_backup_password"
+private const val KEY_QUIET_HOURS_ENABLED = "quiet_hours_enabled"
+private const val KEY_QUIET_HOURS_START = "quiet_hours_start_minutes"
+private const val KEY_QUIET_HOURS_END = "quiet_hours_end_minutes"
 private const val NO_SIM = -1

@@ -31,6 +31,7 @@ import com.m4isper.messagesapp.domain.usecase.SetDynamicColorUseCase
 import com.m4isper.messagesapp.domain.usecase.SetHideNotificationPreviewsUseCase
 import com.m4isper.messagesapp.domain.usecase.SetLockTimeoutUseCase
 import com.m4isper.messagesapp.domain.usecase.SetNotificationsEnabledUseCase
+import com.m4isper.messagesapp.domain.usecase.SetQuietHoursUseCase
 import com.m4isper.messagesapp.domain.usecase.SetRetentionDaysUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSecureWindowUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSwipeEndActionUseCase
@@ -95,6 +96,7 @@ class SettingsViewModelTest {
             setLockTimeoutUseCase = SetLockTimeoutUseCase(security),
             setHideNotificationPreviewsUseCase = SetHideNotificationPreviewsUseCase(security),
             setUnreadReminderMinutesUseCase = SetUnreadReminderMinutesUseCase(settings),
+            setQuietHoursUseCase = SetQuietHoursUseCase(settings),
             addTemplateUseCase = AddTemplateUseCase(templates),
             removeTemplateUseCase = RemoveTemplateUseCase(templates),
             setBlockedKeywordsUseCase = SetBlockedKeywordsUseCase(block),
@@ -354,6 +356,28 @@ class SettingsViewModelTest {
 
             autoBackupStorage.result = false
             assertEquals(AutoBackupOutcome.Failed, viewModel.runAutoBackupNow())
+        }
+
+    @Test
+    fun `quiet hours can be enabled and their boundaries are clamped`() =
+        runTest {
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            advanceUntilIdle()
+
+            viewModel.setQuietHoursEnabled(true)
+            viewModel.setQuietHoursStart(23 * 60)
+            viewModel.setQuietHoursEnd(7 * 60)
+            advanceUntilIdle()
+
+            val saved = viewModel.uiState.value.settings
+            assertTrue(saved.quietHoursEnabled)
+            assertEquals(23 * 60, saved.quietHoursStartMinutes)
+            assertEquals(7 * 60, saved.quietHoursEndMinutes)
+
+            viewModel.setQuietHoursStart(5000)
+            advanceUntilIdle()
+            assertEquals(1439, viewModel.uiState.value.settings.quietHoursStartMinutes)
         }
 
     @Test

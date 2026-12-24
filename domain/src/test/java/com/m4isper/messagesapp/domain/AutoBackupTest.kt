@@ -101,6 +101,12 @@ class AutoBackupTest {
         override suspend fun setAutoBackupPassword(password: String) {
             state.value = state.value.copy(autoBackupPassword = password)
         }
+
+        override suspend fun setQuietHoursEnabled(enabled: Boolean) = Unit
+
+        override suspend fun setQuietHoursStart(minutes: Int) = Unit
+
+        override suspend fun setQuietHoursEnd(minutes: Int) = Unit
     }
 
     private class FakeRepository : ConversationRepository {

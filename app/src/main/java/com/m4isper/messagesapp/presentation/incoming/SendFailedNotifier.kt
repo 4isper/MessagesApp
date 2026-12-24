@@ -30,6 +30,7 @@ object SendFailedNotifier {
         body: String,
         hideContent: Boolean = false,
         isMms: Boolean = false,
+        muted: Boolean = false,
     ) {
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU &&
             !hasPermission(context, Manifest.permission.POST_NOTIFICATIONS)
@@ -39,9 +40,10 @@ object SendFailedNotifier {
         val ui = context.withAppLanguage()
         val manager = ui.getSystemService(NotificationManager::class.java) ?: return
         IncomingSmsNotifier.ensureChannel(ui)
+        val channelId = if (muted) IncomingSmsNotifier.CHANNEL_ID_MUTED else IncomingSmsNotifier.CHANNEL_ID
         val notification =
             NotificationCompat
-                .Builder(ui, IncomingSmsNotifier.CHANNEL_ID)
+                .Builder(ui, channelId)
                 .setSmallIcon(R.drawable.ic_stat_message)
                 .setContentTitle(ui.getString(R.string.notification_send_failed_title))
                 .setContentText(
