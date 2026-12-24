@@ -1,5 +1,6 @@
 package com.m4isper.messagesapp.presentation.conversations
 
+import android.content.Context
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
@@ -224,10 +225,8 @@ fun ConversationsScreen(
         onRemoveSearch = viewModel::removeSavedSearchQuery,
         onArchiveSelected = viewModel::archiveConversations,
         onDeleteSelected = viewModel::deleteConversations,
-        onMarkReadSelected = { ids ->
-            ids.forEach { id -> IncomingSmsNotifier.cancel(context, id) }
-            viewModel.markConversationsRead(ids)
-        },
+        onMarkReadSelected = { ids -> markReadAndCancelNotifications(context, viewModel, ids) },
+        onMarkAllRead = { ids -> markReadAndCancelNotifications(context, viewModel, ids) },
         onOpenArchive = onOpenArchive,
         onOpenLocked = onOpenLocked,
         onOpenBlocked = onOpenBlocked,
@@ -449,6 +448,7 @@ private fun ConversationsScaffold(
     onArchiveSelected: (Set<Long>) -> Unit,
     onDeleteSelected: (Set<Long>) -> Unit,
     onMarkReadSelected: (Set<Long>) -> Unit,
+    onMarkAllRead: (Set<Long>) -> Unit,
     onOpenArchive: () -> Unit,
     onOpenLocked: () -> Unit,
     onOpenBlocked: () -> Unit,
@@ -477,6 +477,10 @@ private fun ConversationsScaffold(
         selectionMode = false
         selectedIds = emptySet()
     }
+    val unreadIds =
+        remember(uiState.content) {
+            (uiState.content as? Loadable.Content)?.data?.unreadThreadIds().orEmpty()
+        }
     Scaffold(
         modifier =
             modifier
@@ -517,6 +521,8 @@ private fun ConversationsScaffold(
                         selectionMode = true
                         selectedIds = emptySet()
                     },
+                    onMarkAllRead = { onMarkAllRead(unreadIds) },
+                    canMarkAllRead = unreadIds.isNotEmpty(),
                     collapse = headerCollapse,
                 )
             }
@@ -733,4 +739,14 @@ private fun ConversationsEmptyState(
             onPrimaryClick = onClearSearch,
         )
     }
+}
+
+/** Снимает уведомления отмеченных прочитанными диалогов и обновляет провайдер. */
+private fun markReadAndCancelNotifications(
+    context: Context,
+    viewModel: ConversationsViewModel,
+    ids: Set<Long>,
+) {
+    ids.forEach { id -> IncomingSmsNotifier.cancel(context, id) }
+    viewModel.markConversationsRead(ids)
 }

@@ -9,6 +9,7 @@ import androidx.compose.material.icons.filled.Archive
 import androidx.compose.material.icons.filled.Block
 import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.DeleteSweep
+import androidx.compose.material.icons.filled.DoneAll
 import androidx.compose.material.icons.filled.Image
 import androidx.compose.material.icons.filled.Lock
 import androidx.compose.material.icons.filled.MoreVert
@@ -55,6 +56,8 @@ internal fun ConversationsTopBar(
     onMediaClick: () -> Unit = {},
     onTrashClick: () -> Unit = {},
     onSelectChats: () -> Unit = {},
+    onMarkAllRead: () -> Unit = {},
+    canMarkAllRead: Boolean = false,
     collapse: HeaderCollapseState,
     modifier: Modifier = Modifier,
 ) {
@@ -106,6 +109,17 @@ internal fun ConversationsTopBar(
                         expanded = menu.expanded,
                         onDismissRequest = menu::close,
                     ) {
+                        if (canMarkAllRead) {
+                            AppMenuItem(
+                                text = stringResource(R.string.conversations_menu_mark_all_read),
+                                onClick = {
+                                    menu.close()
+                                    onMarkAllRead()
+                                },
+                                icon = Icons.Filled.DoneAll,
+                                modifier = Modifier.testTag("mark_all_read_menu_item"),
+                            )
+                        }
                         AppMenuItem(
                             text = stringResource(R.string.conversations_menu_select_chats),
                             onClick = {
