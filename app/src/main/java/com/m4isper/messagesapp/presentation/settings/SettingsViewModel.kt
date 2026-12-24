@@ -23,6 +23,7 @@ import com.m4isper.messagesapp.domain.usecase.ObserveSettingsUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveTemplatesUseCase
 import com.m4isper.messagesapp.domain.usecase.RemoveTemplateUseCase
 import com.m4isper.messagesapp.domain.usecase.RunAutoBackupUseCase
+import com.m4isper.messagesapp.domain.usecase.SetAmoledBlackUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAppLockBiometricsUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAppLockUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAutoBackupFolderUseCase
@@ -90,6 +91,7 @@ class SettingsViewModel(
     loadSims: LoadSimsUseCase,
     private val setThemeModeUseCase: SetThemeModeUseCase,
     private val setDynamicColorUseCase: SetDynamicColorUseCase,
+    private val setAmoledBlackUseCase: SetAmoledBlackUseCase,
     private val setNotificationsEnabledUseCase: SetNotificationsEnabledUseCase,
     private val setDefaultSimIdUseCase: SetDefaultSimIdUseCase,
     private val setSwipeStartActionUseCase: SetSwipeStartActionUseCase,
@@ -140,6 +142,11 @@ class SettingsViewModel(
 
     fun setDynamicColor(enabled: Boolean) {
         viewModelScope.launch { setDynamicColorUseCase(enabled) }
+    }
+
+    /** Чистый чёрный фон (AMOLED) в тёмной теме. */
+    fun setAmoledBlack(enabled: Boolean) {
+        viewModelScope.launch { setAmoledBlackUseCase(enabled) }
     }
 
     fun setNotificationsEnabled(enabled: Boolean) {

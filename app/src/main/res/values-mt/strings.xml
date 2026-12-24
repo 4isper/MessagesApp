@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Messaġġi mhux moqrija</string>
     <string name="chat_jump_to_unread">Aqbeż għal mhux moqri</string>
     <string name="notification_channel_chat">Messaġġi: %1$s</string>
-    <string name="chat_menu_sound">Ħoss u vibrazzjoni</string>
     <string name="chat_sound_title">Ħoss ta\' notifika</string>
     <string name="chat_sound_default">Default</string>
     <string name="chat_sound_pick">Agħżel il-ħoss</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Irrispondi tfakkira</string>
     <string name="reply_reminder_text">Tinsiex twieġeb: %1$s</string>
     <string name="settings_auto_reply_title">Awto-risposta</string>
-    <string name="settings_auto_reply_summary">Irrispondi awtomatikament għall-SMS deħlin waqt li tkun attivata. In-numri tas-servizz u l-mittenti ripetuti jinqabżu.</string>
+    <string name="settings_auto_reply_summary">Irrispondi awtomatikament għall-SMS u l-MMS deħlin waqt li tkun attivata. In-numri tas-servizz u l-mittenti ripetuti jinqabżu.</string>
     <string name="settings_auto_reply_text_title">Test ta\' tweġiba awtomatika</string>
     <string name="settings_auto_reply_text_empty">Mhux issettjat</string>
     <string name="settings_auto_reply_dialog_title">Test ta\' tweġiba awtomatika</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">L-ebda backup awtomatiku ma nstab fil-folder magħżul</string>
     <string name="storage_restore_failed">Ma setgħetx tirrestawra l-backup awtomatiku</string>
     <string name="media_search_hint">Fittex bil-fajl jew chat</string>
+    <string name="chat_menu_notifications">Notifiki u tweġiba awtomatika</string>
+    <string name="chat_hide_preview_title">Aħbi t-test fin-notifiki</string>
+    <string name="chat_auto_reply_title">Irrispondi awtomatikament f\'dan iċ-chat</string>
+    <string name="settings_amoled_title">AMOLED iswed</string>
+    <string name="settings_amoled_summary">Sfond iswed pur f\'tema skura</string>
+    <string name="scheduled_edit_sim_title">Ibgħat permezz ta\' SIM</string>
+    <string name="scheduled_sim_via">permezz ta\' %1$s</string>
 </resources>

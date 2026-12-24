@@ -9,6 +9,7 @@ import android.widget.Toast
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.annotation.StringRes
+import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
@@ -21,6 +22,7 @@ import androidx.compose.material.icons.filled.Backup
 import androidx.compose.material.icons.filled.Block
 import androidx.compose.material.icons.filled.ChatBubble
 import androidx.compose.material.icons.filled.ColorLens
+import androidx.compose.material.icons.filled.DarkMode
 import androidx.compose.material.icons.filled.FileDownload
 import androidx.compose.material.icons.filled.FileUpload
 import androidx.compose.material.icons.filled.Fingerprint
@@ -250,6 +252,17 @@ fun SettingsScreen(
                             checked = settings.dynamicColor,
                             onCheckedChange = viewModel::setDynamicColor,
                             testTag = "dynamic_color_switch",
+                        )
+                    }
+                    // AMOLED-фон имеет смысл только при тёмной теме: системной или выбранной вручную.
+                    if (settings.themeMode.isDark(isSystemInDarkTheme())) {
+                        SettingsSwitch(
+                            icon = Icons.Filled.DarkMode,
+                            label = stringResource(R.string.settings_amoled_title),
+                            description = stringResource(R.string.settings_amoled_summary),
+                            checked = settings.amoledBlack,
+                            onCheckedChange = viewModel::setAmoledBlack,
+                            testTag = "amoled_black_switch",
                         )
                     }
                     SettingsChoiceRow(

@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Mga mensahe nga wala mabasa</string>
     <string name="chat_jump_to_unread">Ambak sa wala pa mabasa</string>
     <string name="notification_channel_chat">Mga Mensahe: %1$s</string>
-    <string name="chat_menu_sound">Tingog ug vibration</string>
     <string name="chat_sound_title">Tingog sa pahibalo</string>
     <string name="chat_sound_default">Default</string>
     <string name="chat_sound_pick">Pilia ang tingog</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Pahinumdom sa tubag</string>
     <string name="reply_reminder_text">Ayaw kalimot sa pagtubag: %1$s</string>
     <string name="settings_auto_reply_title">Awtomatikong tubag</string>
-    <string name="settings_auto_reply_summary">Awtomatikong tubagon ang umaabot nga SMS samtang gipagana. Ang mga numero sa serbisyo ug mga nagbalikbalik nga nagpadala gilaktawan.</string>
+    <string name="settings_auto_reply_summary">Awtomatikong motubag sa umaabot nga SMS ug MMS samtang gipalihok. Ang mga numero sa serbisyo ug mga nagbalikbalik nga nagpadala gilaktawan.</string>
     <string name="settings_auto_reply_text_title">Auto-reply nga teksto</string>
     <string name="settings_auto_reply_text_empty">Wala gitakda</string>
     <string name="settings_auto_reply_dialog_title">Auto-reply nga teksto</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Walay auto backup nga makita sa pinili nga folder</string>
     <string name="storage_restore_failed">Dili mabalik ang auto backup</string>
     <string name="media_search_hint">Pangita pinaagi sa file o chat</string>
+    <string name="chat_menu_notifications">Mga pahibalo ug auto-reply</string>
+    <string name="chat_hide_preview_title">Itago ang teksto sa mga pahibalo</string>
+    <string name="chat_auto_reply_title">Auto-reply niini nga chat</string>
+    <string name="settings_amoled_title">AMOLED itom</string>
+    <string name="settings_amoled_summary">Purong itom nga background sa madulom nga tema</string>
+    <string name="scheduled_edit_sim_title">Ipadala pinaagi sa SIM</string>
+    <string name="scheduled_sim_via">pinaagi sa %1$s</string>
 </resources>

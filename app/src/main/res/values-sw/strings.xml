@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Ujumbe ambao haujasomwa</string>
     <string name="chat_jump_to_unread">Rukia bila kusoma</string>
     <string name="notification_channel_chat">Ujumbe: %1$s</string>
-    <string name="chat_menu_sound">Sauti na mtetemo</string>
     <string name="chat_sound_title">Sauti ya arifa</string>
     <string name="chat_sound_default">Chaguomsingi</string>
     <string name="chat_sound_pick">Chagua sauti</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Kikumbusho cha kujibu</string>
     <string name="reply_reminder_text">Usisahau kujibu: %1$s</string>
     <string name="settings_auto_reply_title">Jibu kiotomatiki</string>
-    <string name="settings_auto_reply_summary">Jibu SMS zinazoingia kiotomatiki ukiwashwa. Nambari za huduma na watumaji wanaorudia zimerukwa.</string>
+    <string name="settings_auto_reply_summary">Jibu SMS na MMS zinazoingia ukiwashwa. Nambari za huduma na watumaji wanaorudia zimerukwa.</string>
     <string name="settings_auto_reply_text_title">Maandishi ya kujibu kiotomatiki</string>
     <string name="settings_auto_reply_text_empty">Haijawekwa</string>
     <string name="settings_auto_reply_dialog_title">Maandishi ya kujibu kiotomatiki</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Hakuna nakala kiotomatiki iliyopatikana kwenye folda iliyochaguliwa</string>
     <string name="storage_restore_failed">Haikuweza kurejesha nakala kiotomatiki</string>
     <string name="media_search_hint">Tafuta kwa faili au gumzo</string>
+    <string name="chat_menu_notifications">Arifa na jibu la kiotomatiki</string>
+    <string name="chat_hide_preview_title">Ficha maandishi katika arifa</string>
+    <string name="chat_auto_reply_title">Jibu kiotomatiki katika gumzo hili</string>
+    <string name="settings_amoled_title">AMOLED nyeusi</string>
+    <string name="settings_amoled_summary">Mandhari meusi safi</string>
+    <string name="scheduled_edit_sim_title">Tuma kupitia SIM</string>
+    <string name="scheduled_sim_via">kupitia %1$s</string>
 </resources>

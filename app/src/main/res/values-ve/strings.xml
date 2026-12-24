@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Milaedza i songo vhaliwaho</string>
     <string name="chat_jump_to_unread">Jump kha zwi songo vhaliwaho</string>
     <string name="notification_channel_chat">Milaedza: %1$s</string>
-    <string name="chat_menu_sound">Mubvumo na u dzinginyea</string>
     <string name="chat_sound_title">Mubvumo wa nḓivhadzo</string>
     <string name="chat_sound_default">U sa badela</string>
     <string name="chat_sound_pick">Khethani mubvumo</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Humbudzo ya phindulo</string>
     <string name="reply_reminder_text">Vha songo hangwa u fhindula: %1$s</string>
     <string name="settings_auto_reply_title">Phindulo ya vhuḓiitisi</string>
-    <string name="settings_auto_reply_summary">U fhindula nga vhuḓiitisi kha SMS i dzhenaho musi yo vulea. Nomboro dza tshumelo na vharumeli vha dovhololaho vha a pfukwa.</string>
+    <string name="settings_auto_reply_summary">U fhindula nga vhuḓiitisi kha SMS na MMS dzi dzhenaho musi zwo vulea. Nomboro dza tshumelo na vharumeli vha dovhololaho vha a pfukwa.</string>
     <string name="settings_auto_reply_text_title">Maṅwalo a u fhindula nga vhuḓiitisi</string>
     <string name="settings_auto_reply_text_empty">A zwo ngo vhewa</string>
     <string name="settings_auto_reply_dialog_title">Maṅwalo a u fhindula nga vhuḓiitisi</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">A hu na bekhaphu ya vhuḓi yo wanalaho kha foldara yo khethiwaho</string>
     <string name="storage_restore_failed">A thi koni u vhuedzedza bekhaphu ya vhuḓiitisi</string>
     <string name="media_search_hint">Setshani nga faela kana nga nyambedzano</string>
+    <string name="chat_menu_notifications">Nḓivhadzo &amp; phindulo ya vhuḓiitisi</string>
+    <string name="chat_hide_preview_title">U dzumba maṅwalo kha nḓivhadzo</string>
+    <string name="chat_auto_reply_title">Phindulo ya vhuḓi kha nyambedzano iyi</string>
+    <string name="settings_amoled_title">AMOLED ntswu</string>
+    <string name="settings_amoled_summary">Mupo mutsu wo kunaho kha thero ya swiswi</string>
+    <string name="scheduled_edit_sim_title">Rumelani nga SIM</string>
+    <string name="scheduled_sim_via">nga kha %1$s</string>
 </resources>

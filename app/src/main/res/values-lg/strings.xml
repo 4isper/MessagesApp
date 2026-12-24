@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Obubaka obutasomeddwa</string>
     <string name="chat_jump_to_unread">Buuka ku butasoma</string>
     <string name="notification_channel_chat">Obubaka: %1$s</string>
-    <string name="chat_menu_sound">Amaloboozi &amp; okukankana</string>
     <string name="chat_sound_title">Eddoboozi ly’okumanyisa</string>
     <string name="chat_sound_default">Okukosamu</string>
     <string name="chat_sound_pick">Londa eddoboozi</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Okujjukiza okuddamu</string>
     <string name="reply_reminder_text">Tewerabira okuddamu: %1$s</string>
     <string name="settings_auto_reply_title">Okuddamu mu ngeri ey’okwekolako</string>
-    <string name="settings_auto_reply_summary">Ddamu otomatiki ku SMS eziyingira nga zikoleddwa. Ennamba z’empeereza n’abasindika abaddiŋŋana zisimbulwa.</string>
+    <string name="settings_auto_reply_summary">Ddamu otomatiki ku SMS ne MMS eziyingira nga zikoleddwa. Ennamba z’empeereza n’abasindika abaddiŋŋana zisimbulwa.</string>
     <string name="settings_auto_reply_text_title">Ebiwandiiko eby’okuddamu mu ngeri ey’okwekolako</string>
     <string name="settings_auto_reply_text_empty">Tekiteekeddwawo</string>
     <string name="settings_auto_reply_dialog_title">Ebiwandiiko eby’okuddamu mu ngeri ey’okwekolako</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Tewali auto backup esangibwa mu folda erongooseddwa</string>
     <string name="storage_restore_failed">Teyasobodde kuzzaawo auto backup</string>
     <string name="media_search_hint">Noonya nga okozesa fayiro oba mu mboozi</string>
+    <string name="chat_menu_notifications">Okumanyisibwa &amp; okuddamu mu ngeri ey\'okwekolako</string>
+    <string name="chat_hide_preview_title">Kweka ebiwandiiko mu kumanyisibwa</string>
+    <string name="chat_auto_reply_title">Auto-reply mu mboozi eno</string>
+    <string name="settings_amoled_title">AMOLED omuddugavu</string>
+    <string name="settings_amoled_summary">Pure black background mu mulamwa omuddugavu</string>
+    <string name="scheduled_edit_sim_title">Weereza ng’oyita ku SIM</string>
+    <string name="scheduled_sim_via">okuyita mu %1$s</string>
 </resources>

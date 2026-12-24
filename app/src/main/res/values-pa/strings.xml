@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">ਨਾ-ਪੜ੍ਹੇ ਸੁਨੇਹੇ</string>
     <string name="chat_jump_to_unread">ਬਿਨਾਂ ਪੜ੍ਹੇ \'ਤੇ ਜਾਓ</string>
     <string name="notification_channel_chat">ਸੁਨੇਹੇ: %1$s</string>
-    <string name="chat_menu_sound">ਧੁਨੀ ਅਤੇ ਵਾਈਬ੍ਰੇਸ਼ਨ</string>
     <string name="chat_sound_title">ਸੂਚਨਾ ਆਵਾਜ਼</string>
     <string name="chat_sound_default">ਡਿਫਾਲਟ</string>
     <string name="chat_sound_pick">ਆਵਾਜ਼ ਚੁਣੋ</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">ਰੀਮਾਈਂਡਰ ਦਾ ਜਵਾਬ ਦਿਓ</string>
     <string name="reply_reminder_text">ਜਵਾਬ ਦੇਣਾ ਨਾ ਭੁੱਲੋ: %1$s</string>
     <string name="settings_auto_reply_title">ਸਵੈ-ਜਵਾਬ</string>
-    <string name="settings_auto_reply_summary">ਚਾਲੂ ਹੋਣ \'ਤੇ ਆਉਣ ਵਾਲੇ SMS ਦਾ ਸਵੈਚਲਿਤ ਤੌਰ \'ਤੇ ਜਵਾਬ ਦਿਓ। ਸੇਵਾ ਨੰਬਰ ਅਤੇ ਦੁਹਰਾਉਣ ਵਾਲੇ ਭੇਜਣ ਵਾਲਿਆਂ ਨੂੰ ਛੱਡ ਦਿੱਤਾ ਗਿਆ ਹੈ।</string>
+    <string name="settings_auto_reply_summary">ਚਾਲੂ ਹੋਣ \'ਤੇ ਆਉਣ ਵਾਲੇ SMS ਅਤੇ MMS ਦਾ ਸਵੈਚਲਿਤ ਤੌਰ \'ਤੇ ਜਵਾਬ ਦਿਓ। ਸੇਵਾ ਨੰਬਰ ਅਤੇ ਦੁਹਰਾਉਣ ਵਾਲੇ ਭੇਜਣ ਵਾਲਿਆਂ ਨੂੰ ਛੱਡ ਦਿੱਤਾ ਗਿਆ ਹੈ।</string>
     <string name="settings_auto_reply_text_title">ਸਵੈ-ਜਵਾਬ ਲਿਖਤ</string>
     <string name="settings_auto_reply_text_empty">ਸੈੱਟ ਨਹੀਂ ਹੈ</string>
     <string name="settings_auto_reply_dialog_title">ਸਵੈ-ਜਵਾਬ ਲਿਖਤ</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">ਚੁਣੇ ਫੋਲਡਰ ਵਿੱਚ ਕੋਈ ਆਟੋ ਬੈਕਅੱਪ ਨਹੀਂ ਮਿਲਿਆ</string>
     <string name="storage_restore_failed">ਆਟੋ ਬੈਕਅੱਪ ਨੂੰ ਰੀਸਟੋਰ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ</string>
     <string name="media_search_hint">ਫਾਈਲ ਜਾਂ ਚੈਟ ਦੁਆਰਾ ਖੋਜ ਕਰੋ</string>
+    <string name="chat_menu_notifications">ਸੂਚਨਾਵਾਂ ਅਤੇ ਸਵੈ-ਜਵਾਬ</string>
+    <string name="chat_hide_preview_title">ਸੂਚਨਾਵਾਂ ਵਿੱਚ ਟੈਕਸਟ ਲੁਕਾਓ</string>
+    <string name="chat_auto_reply_title">ਇਸ ਚੈਟ ਵਿੱਚ ਸਵੈ-ਜਵਾਬ ਦਿਓ</string>
+    <string name="settings_amoled_title">AMOLED ਕਾਲਾ</string>
+    <string name="settings_amoled_summary">ਗੂੜ੍ਹੇ ਥੀਮ ਵਿੱਚ ਸ਼ੁੱਧ ਕਾਲਾ ਬੈਕਗ੍ਰਾਊਂਡ</string>
+    <string name="scheduled_edit_sim_title">ਸਿਮ ਰਾਹੀਂ ਭੇਜੋ</string>
+    <string name="scheduled_sim_via">%1$s ਰਾਹੀਂ</string>
 </resources>

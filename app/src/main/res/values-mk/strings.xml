@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Непрочитани пораки</string>
     <string name="chat_jump_to_unread">Префрли на непрочитано</string>
     <string name="notification_channel_chat">Пораки: %1$s</string>
-    <string name="chat_menu_sound">Звук и вибрации</string>
     <string name="chat_sound_title">Звук за известување</string>
     <string name="chat_sound_default">Стандардно</string>
     <string name="chat_sound_pick">Изберете звук</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Потсетник за одговор</string>
     <string name="reply_reminder_text">Не заборавајте да одговорите: %1$s</string>
     <string name="settings_auto_reply_title">Автоматски одговор</string>
-    <string name="settings_auto_reply_summary">Автоматски одговарајте на дојдовните СМС додека е овозможено. Броевите на услугите и повторените испраќачи се прескокнуваат.</string>
+    <string name="settings_auto_reply_summary">Автоматски одговарајте на дојдовните SMS и MMS додека е овозможено. Броевите на услугите и повторените испраќачи се прескокнуваат.</string>
     <string name="settings_auto_reply_text_title">Текст за автоматско одговор</string>
     <string name="settings_auto_reply_text_empty">Не е поставено</string>
     <string name="settings_auto_reply_dialog_title">Текст за автоматско одговор</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Не е пронајдена автоматска резервна копија во избраната папка</string>
     <string name="storage_restore_failed">Не може да се врати автоматската резервна копија</string>
     <string name="media_search_hint">Пребарувајте по датотека или разговор</string>
+    <string name="chat_menu_notifications">Известувања и автоматски одговор</string>
+    <string name="chat_hide_preview_title">Скриј текст во известувањата</string>
+    <string name="chat_auto_reply_title">Автоматски одговор во овој разговор</string>
+    <string name="settings_amoled_title">AMOLED црна боја</string>
+    <string name="settings_amoled_summary">Чиста црна позадина во темна тема</string>
+    <string name="scheduled_edit_sim_title">Испрати преку SIM</string>
+    <string name="scheduled_sim_via">преку %1$s</string>
 </resources>

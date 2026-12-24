@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">بغیر پڑھے ہوئے پیغامات</string>
     <string name="chat_jump_to_unread">بغیر پڑھے ہوئے پر جائیں۔</string>
     <string name="notification_channel_chat">پیغامات: %1$s</string>
-    <string name="chat_menu_sound">آواز اور کمپن</string>
     <string name="chat_sound_title">اطلاع کی آواز</string>
     <string name="chat_sound_default">طے شدہ</string>
     <string name="chat_sound_pick">آواز کا انتخاب کریں۔</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">یاد دہانی کا جواب دیں۔</string>
     <string name="reply_reminder_text">جواب دینا نہ بھولیں: %1$s</string>
     <string name="settings_auto_reply_title">خودکار جواب</string>
-    <string name="settings_auto_reply_summary">فعال ہونے پر آنے والے SMS کا خود بخود جواب دیں۔ سروس نمبرز اور دوبارہ بھیجنے والوں کو چھوڑ دیا گیا ہے۔</string>
+    <string name="settings_auto_reply_summary">فعال ہونے پر آنے والے SMS اور MMS کا خودکار طور پر جواب دیں۔ سروس نمبرز اور دوبارہ بھیجنے والوں کو چھوڑ دیا گیا ہے۔</string>
     <string name="settings_auto_reply_text_title">خودکار جواب کا متن</string>
     <string name="settings_auto_reply_text_empty">سیٹ نہیں ہے۔</string>
     <string name="settings_auto_reply_dialog_title">خودکار جواب کا متن</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">منتخب فولڈر میں کوئی آٹو بیک اپ نہیں ملا</string>
     <string name="storage_restore_failed">آٹو بیک اپ کو بحال نہیں کیا جا سکا</string>
     <string name="media_search_hint">فائل یا چیٹ کے ذریعہ تلاش کریں۔</string>
+    <string name="chat_menu_notifications">اطلاعات اور خودکار جواب</string>
+    <string name="chat_hide_preview_title">اطلاعات میں متن چھپائیں۔</string>
+    <string name="chat_auto_reply_title">اس چیٹ میں خودکار جواب دیں۔</string>
+    <string name="settings_amoled_title">AMOLED سیاہ</string>
+    <string name="settings_amoled_summary">سیاہ تھیم میں خالص سیاہ پس منظر</string>
+    <string name="scheduled_edit_sim_title">سم کے ذریعے بھیجیں۔</string>
+    <string name="scheduled_sim_via">بذریعہ %1$s</string>
 </resources>

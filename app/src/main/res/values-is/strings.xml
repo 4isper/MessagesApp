@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Ólesin skilaboð</string>
     <string name="chat_jump_to_unread">Hoppa í ólesið</string>
     <string name="notification_channel_chat">Skilaboð: %1$s</string>
-    <string name="chat_menu_sound">Hljóð &amp; titringur</string>
     <string name="chat_sound_title">Tilkynningahljóð</string>
     <string name="chat_sound_default">Sjálfgefið</string>
     <string name="chat_sound_pick">Veldu hljóð</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Svara áminning</string>
     <string name="reply_reminder_text">Ekki gleyma að svara: %1$s</string>
     <string name="settings_auto_reply_title">Sjálfvirkt svar</string>
-    <string name="settings_auto_reply_summary">Svaraðu SMS-skilaboðum sjálfkrafa á meðan það er virkt. Þjónustunúmerum og endurteknum sendendum er sleppt.</string>
+    <string name="settings_auto_reply_summary">Svaraðu sjálfkrafa mótteknum SMS og MMS á meðan það er virkt. Þjónustunúmerum og endurteknum sendendum er sleppt.</string>
     <string name="settings_auto_reply_text_title">Sjálfvirkt svar texta</string>
     <string name="settings_auto_reply_text_empty">Ekki stillt</string>
     <string name="settings_auto_reply_dialog_title">Sjálfvirkt svar texta</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Ekkert sjálfvirkt öryggisafrit fannst í völdu möppunni</string>
     <string name="storage_restore_failed">Ekki tókst að endurheimta sjálfvirka öryggisafritið</string>
     <string name="media_search_hint">Leitaðu eftir skrá eða spjalli</string>
+    <string name="chat_menu_notifications">Tilkynningar og sjálfvirkt svar</string>
+    <string name="chat_hide_preview_title">Fela texta í tilkynningum</string>
+    <string name="chat_auto_reply_title">Svaraðu sjálfkrafa í þessu spjalli</string>
+    <string name="settings_amoled_title">AMOLED svartur</string>
+    <string name="settings_amoled_summary">Hrein svartur bakgrunnur í dökku þema</string>
+    <string name="scheduled_edit_sim_title">Senda í gegnum SIM</string>
+    <string name="scheduled_sim_via">í gegnum %1$s</string>
 </resources>

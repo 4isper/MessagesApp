@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">చదవని సందేశాలు</string>
     <string name="chat_jump_to_unread">చదవని స్థితికి వెళ్లండి</string>
     <string name="notification_channel_chat">సందేశాలు: %1$s</string>
-    <string name="chat_menu_sound">సౌండ్ &amp; వైబ్రేషన్</string>
     <string name="chat_sound_title">నోటిఫికేషన్ ధ్వని</string>
     <string name="chat_sound_default">డిఫాల్ట్</string>
     <string name="chat_sound_pick">ధ్వనిని ఎంచుకోండి</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">ప్రత్యుత్తరం రిమైండర్</string>
     <string name="reply_reminder_text">ప్రత్యుత్తరం ఇవ్వడం మర్చిపోవద్దు: %1$s</string>
     <string name="settings_auto_reply_title">స్వీయ ప్రత్యుత్తరం</string>
-    <string name="settings_auto_reply_summary">ప్రారంభించబడినప్పుడు ఇన్‌కమింగ్ SMSకి స్వయంచాలకంగా ప్రత్యుత్తరం ఇవ్వండి. సర్వీస్ నంబర్‌లు మరియు రిపీట్ పంపినవారు దాటవేయబడ్డారు.</string>
+    <string name="settings_auto_reply_summary">ప్రారంభించబడినప్పుడు ఇన్‌కమింగ్ SMS మరియు MMSలకు స్వయంచాలకంగా ప్రత్యుత్తరం ఇవ్వండి. సర్వీస్ నంబర్‌లు మరియు రిపీట్ పంపినవారు దాటవేయబడ్డారు.</string>
     <string name="settings_auto_reply_text_title">స్వీయ ప్రత్యుత్తరం వచనం</string>
     <string name="settings_auto_reply_text_empty">సెట్ కాలేదు</string>
     <string name="settings_auto_reply_dialog_title">స్వీయ ప్రత్యుత్తరం వచనం</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">ఎంచుకున్న ఫోల్డర్‌లో ఆటో బ్యాకప్ ఏదీ కనుగొనబడలేదు</string>
     <string name="storage_restore_failed">స్వీయ బ్యాకప్‌ని పునరుద్ధరించడం సాధ్యపడలేదు</string>
     <string name="media_search_hint">ఫైల్ లేదా చాట్ ద్వారా శోధించండి</string>
+    <string name="chat_menu_notifications">నోటిఫికేషన్‌లు &amp; స్వీయ ప్రత్యుత్తరం</string>
+    <string name="chat_hide_preview_title">నోటిఫికేషన్‌లలో వచనాన్ని దాచండి</string>
+    <string name="chat_auto_reply_title">ఈ చాట్‌లో స్వీయ ప్రత్యుత్తరం</string>
+    <string name="settings_amoled_title">AMOLED నలుపు</string>
+    <string name="settings_amoled_summary">డార్క్ థీమ్‌లో స్వచ్ఛమైన నలుపు నేపథ్యం</string>
+    <string name="scheduled_edit_sim_title">SIM ద్వారా పంపండి</string>
+    <string name="scheduled_sim_via">%1$s ద్వారా</string>
 </resources>

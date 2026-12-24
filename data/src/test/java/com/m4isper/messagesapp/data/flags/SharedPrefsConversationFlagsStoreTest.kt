@@ -129,4 +129,27 @@ class SharedPrefsConversationFlagsStoreTest {
             )
             assertFalse(SharedPrefsConversationFlagsStore(context).observeFlags().first().isSnoozed(7L))
         }
+
+    @Test
+    fun `per-chat auto-reply and hidden preview survive a new instance and toggle back`() =
+        runTest {
+            val store = SharedPrefsConversationFlagsStore(context)
+            assertFalse(store.observeFlags().first().isAutoReplyOff(7L))
+            assertFalse(store.observeFlags().first().hidesPreview(7L))
+
+            store.setAutoReply(7L, enabled = false)
+            store.setHidePreview(7L, hidden = true)
+
+            val restored = SharedPrefsConversationFlagsStore(context).observeFlags().first()
+            assertTrue(restored.isAutoReplyOff(7L))
+            assertTrue(restored.hidesPreview(7L))
+            assertFalse(restored.isAutoReplyOff(8L))
+            assertFalse(restored.hidesPreview(8L))
+
+            store.setAutoReply(7L, enabled = true)
+            store.setHidePreview(7L, hidden = false)
+            val cleared = SharedPrefsConversationFlagsStore(context).observeFlags().first()
+            assertFalse(cleared.isAutoReplyOff(7L))
+            assertFalse(cleared.hidesPreview(7L))
+        }
 }

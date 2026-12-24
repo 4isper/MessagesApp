@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Allakkat atuarneqanngitsut</string>
     <string name="chat_jump_to_unread">Atuarneqanngitsumut ingerlagit</string>
     <string name="notification_channel_chat">Paasissutissat: %1$s</string>
-    <string name="chat_menu_sound">Nipit &amp; vibrations</string>
     <string name="chat_sound_title">Nalunaarut nipi</string>
     <string name="chat_sound_default">Nalinginnaasoq</string>
     <string name="chat_sound_pick">Nipit toqqaruk</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Akissuteqaat eqqaamasassaq</string>
     <string name="reply_reminder_text">Eqqaamajuk akissuteqarnissaq: %1$s</string>
     <string name="settings_auto_reply_title">Nammineq akissuteqaat</string>
-    <string name="settings_auto_reply_summary">Atortinneqarsimatillugu SMS-it tikittartut nammineerluni akisarpatit. Sullissinermut normuit aammalu uteqqittartut skip-erneqartarput.</string>
+    <string name="settings_auto_reply_summary">SMS-inut MMS-inullu tikittunut nammineerluni akisarneq atuutilertillugu. Sullissinermut normuit aammalu uteqqittartut skip-erneqartarput.</string>
     <string name="settings_auto_reply_text_title">Allaaserisaq nammineerluni akissuteqaat</string>
     <string name="settings_auto_reply_text_empty">Set-inngilaq</string>
     <string name="settings_auto_reply_dialog_title">Allaaserisaq nammineerluni akissuteqaat</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Mappimi toqqarneqarsimasumi auto backup nassaarineqanngilaq</string>
     <string name="storage_restore_failed">Auto backup-i iluarsisinnaanngilaq</string>
     <string name="media_search_hint">File imaluunniit chat atorlugu ujarlerneq</string>
+    <string name="chat_menu_notifications">Nalunaarutiginninnerit &amp; nammineq akissuteqarneq</string>
+    <string name="chat_hide_preview_title">Nalunaarutiginninnermi allattukkanik toqqorsineq</string>
+    <string name="chat_auto_reply_title">Oqaloqatigiinnermi tassani auto-akissuteqaat</string>
+    <string name="settings_amoled_title">AMOLED-imik sorlaqartoq</string>
+    <string name="settings_amoled_summary">Pure sorte bakgrund in dark tema</string>
+    <string name="scheduled_edit_sim_title">SIM atorlugu nassiuk</string>
+    <string name="scheduled_sim_via">%1$s aqqutigalugu</string>
 </resources>

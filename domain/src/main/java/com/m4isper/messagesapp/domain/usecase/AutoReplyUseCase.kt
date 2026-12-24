@@ -5,20 +5,23 @@ import com.m4isper.messagesapp.domain.model.AutoReply
 import com.m4isper.messagesapp.domain.model.SendMessageResult
 import com.m4isper.messagesapp.domain.model.isAutoReplyActive
 import com.m4isper.messagesapp.domain.repository.AutoReplyHistory
+import com.m4isper.messagesapp.domain.repository.ConversationFlagsStore
 import com.m4isper.messagesapp.domain.repository.MessageSender
 import com.m4isper.messagesapp.domain.repository.SettingsStore
 import kotlinx.coroutines.flow.first
 import java.time.ZoneId
 
 /**
- * Автоответ на входящее SMS: отвечает шаблоном, если автоответ включён и активен
- * по расписанию, отправитель не сервисный, это не петля с таким же текстом,
- * с последнего ответа прошло не меньше 6 часов и дневной лимит не исчерпан.
+ * Автоответ на входящее SMS или MMS: отвечает шаблоном с той же SIM, если автоответ
+ * включён глобально и активен по расписанию, в этом чате он не выключен, отправитель
+ * не сервисный, это не петля с таким же текстом, с последнего ответа прошло не меньше
+ * 6 часов и дневной лимит не исчерпан.
  */
 class AutoReplyUseCase(
     private val settingsStore: SettingsStore,
     private val history: AutoReplyHistory,
     private val sender: MessageSender,
+    private val flagsStore: ConversationFlagsStore,
     private val clock: () -> Long = System::currentTimeMillis,
     private val zone: () -> ZoneId = ZoneId::systemDefault,
 ) {
@@ -26,13 +29,16 @@ class AutoReplyUseCase(
         threadId: Long?,
         address: String,
         body: String,
+        subscriptionId: Int? = null,
     ): Boolean {
         val now = clock()
         val settings = settingsStore.observeSettings().first()
         val reply = AutoReply.normalizeText(settings.autoReplyText)
+        val offInChat = threadId != null && flagsStore.observeFlags().first().isAutoReplyOff(threadId)
+        val active = settings.isAutoReplyActive(now, zone()) && !offInChat
         val queued =
-            canReply(settings.isAutoReplyActive(now, zone()), reply, address, body, now) &&
-                sender.send(threadId, address, reply, subscriptionId = null) is SendMessageResult.Queued
+            canReply(active, reply, address, body, now) &&
+                sender.send(threadId, address, reply, subscriptionId = subscriptionId) is SendMessageResult.Queued
         if (queued) history.record(address, now)
         return queued
     }

@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Te mau poro\'i aita i tai\'ohia</string>
     <string name="chat_jump_to_unread">Horo i ni\'a i te tai\'oraa</string>
     <string name="notification_channel_chat">Ngaahi poro\'i: %1$s</string>
-    <string name="chat_menu_sound">Te reo e te aueueraa fenua</string>
     <string name="chat_sound_title">Te reo faaararaa</string>
     <string name="chat_sound_default">Tautea</string>
     <string name="chat_sound_pick">Ma\'iti i te reo</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Pahono i te haamana\'oraa</string>
     <string name="reply_reminder_text">Eiaha e haamo\'e i te pahono mai: %1$s</string>
     <string name="settings_auto_reply_title">Pahonoraa auto</string>
-    <string name="settings_auto_reply_summary">A pahono oioi noa i te mau SMS e tomo maira. E haapaehia te mau numera o te taviniraa e te mau taata tono faahou.</string>
+    <string name="settings_auto_reply_summary">A pahono oioi noa i te mau SMS e te mau MMS i tomo mai. E haapaehia te mau numera o te taviniraa e te mau taata tono faahou.</string>
     <string name="settings_auto_reply_text_title">Te papa\'iraa pahonoraa aunoa</string>
     <string name="settings_auto_reply_text_empty">Aita i haamauhia</string>
     <string name="settings_auto_reply_dialog_title">Te papa\'iraa pahonoraa aunoa</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Aita e faaho\'iraa auto i itehia i roto i te tauihaa i maitihia</string>
     <string name="storage_restore_failed">Aita i ti\'a ia faaho\'i faahou mai i te faaho\'i-faahou-raa mai i te auto</string>
     <string name="media_search_hint">Imi na roto i te hoho\'a aore râ, na roto i te aparauraa</string>
+    <string name="chat_menu_notifications">Te mau faaararaa e te mau pahonoraa auto</string>
+    <string name="chat_hide_preview_title">Huna i te mau parau i roto i te mau faaararaa</string>
+    <string name="chat_auto_reply_title">Pahonoraa auto i roto i teie aparauraa</string>
+    <string name="settings_amoled_title">AMOLED ereere</string>
+    <string name="settings_amoled_summary">Te hoê hoho\'a ereere maitai i roto i te hoê tumu parau oto</string>
+    <string name="scheduled_edit_sim_title">A tono na roto i te SIM</string>
+    <string name="scheduled_sim_via">na roto i te %1$s</string>
 </resources>

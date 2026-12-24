@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Negeseuon heb eu darllen</string>
     <string name="chat_jump_to_unread">Neidio i heb ei ddarllen</string>
     <string name="notification_channel_chat">Negeseuon: %1$s</string>
-    <string name="chat_menu_sound">Sain a dirgryniad</string>
     <string name="chat_sound_title">Sain hysbysu</string>
     <string name="chat_sound_default">Diofyn</string>
     <string name="chat_sound_pick">Dewiswch sain</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Ateb nodyn atgoffa</string>
     <string name="reply_reminder_text">Peidiwch ag anghofio ateb: %1$s</string>
     <string name="settings_auto_reply_title">Ateb awtomatig</string>
-    <string name="settings_auto_reply_summary">Ymateb yn awtomatig i SMS sy\'n dod i mewn tra\'i fod wedi\'i alluogi. Mae rhifau gwasanaeth ac anfonwyr mynych yn cael eu hepgor.</string>
+    <string name="settings_auto_reply_summary">Ymateb yn awtomatig i SMS ac MMS sy\'n dod i mewn tra\'n cael ei alluogi. Mae rhifau gwasanaeth ac anfonwyr mynych yn cael eu hepgor.</string>
     <string name="settings_auto_reply_text_title">Testun ateb awtomatig</string>
     <string name="settings_auto_reply_text_empty">Heb ei osod</string>
     <string name="settings_auto_reply_dialog_title">Testun ateb awtomatig</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Ni chanfuwyd copi wrth gefn yn y ffolder a ddewiswyd</string>
     <string name="storage_restore_failed">Ni fu modd adfer y copi wrth gefn yn awtomatig</string>
     <string name="media_search_hint">Chwilio yn ôl ffeil neu sgwrs</string>
+    <string name="chat_menu_notifications">Hysbysiadau ac ymateb awtomatig</string>
+    <string name="chat_hide_preview_title">Cuddio testun mewn hysbysiadau</string>
+    <string name="chat_auto_reply_title">Ateb yn awtomatig yn y sgwrs hon</string>
+    <string name="settings_amoled_title">AMOLED du</string>
+    <string name="settings_amoled_summary">Cefndir du pur mewn thema dywyll</string>
+    <string name="scheduled_edit_sim_title">Anfonwch trwy SIM</string>
+    <string name="scheduled_sim_via">trwy %1$s</string>
 </resources>

@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Unread messages</string>
     <string name="chat_jump_to_unread">Jump to unread</string>
     <string name="notification_channel_chat">Messages: %1$s</string>
-    <string name="chat_menu_sound">Sound &amp; vibration</string>
     <string name="chat_sound_title">Notification sound</string>
     <string name="chat_sound_default">Default</string>
     <string name="chat_sound_pick">Choose sound</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Reply reminder</string>
     <string name="reply_reminder_text">Don\'t forget to reply: %1$s</string>
     <string name="settings_auto_reply_title">Auto-reply</string>
-    <string name="settings_auto_reply_summary">Automatically reply to incoming SMS while enabled. Service numbers and repeat senders are skipped.</string>
+    <string name="settings_auto_reply_summary">Automatically reply to incoming SMS and MMS while enabled. Service numbers and repeat senders are skipped.</string>
     <string name="settings_auto_reply_text_title">Auto-reply text</string>
     <string name="settings_auto_reply_text_empty">Not set</string>
     <string name="settings_auto_reply_dialog_title">Auto-reply text</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">No auto backup found in the selected folder</string>
     <string name="storage_restore_failed">Couldn\'t restore the auto backup</string>
     <string name="media_search_hint">Search by file or chat</string>
+    <string name="chat_menu_notifications">Notifications &amp; auto-reply</string>
+    <string name="chat_hide_preview_title">Hide text in notifications</string>
+    <string name="chat_auto_reply_title">Auto-reply in this chat</string>
+    <string name="settings_amoled_title">AMOLED black</string>
+    <string name="settings_amoled_summary">Pure black background in dark theme</string>
+    <string name="scheduled_edit_sim_title">Send via SIM</string>
+    <string name="scheduled_sim_via">via %1$s</string>
 </resources>

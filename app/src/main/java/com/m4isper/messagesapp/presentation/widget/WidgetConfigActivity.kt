@@ -7,8 +7,12 @@ import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.compose.foundation.isSystemInDarkTheme
+import androidx.compose.runtime.getValue
 import androidx.glance.appwidget.GlanceAppWidgetManager
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.lifecycleScope
+import com.m4isper.messagesapp.MessagesApplication
+import com.m4isper.messagesapp.domain.model.AppSettings
 import com.m4isper.messagesapp.presentation.settings.withAppLanguage
 import com.m4isper.messagesapp.ui.theme.MessagesAppTheme
 import kotlinx.coroutines.launch
@@ -33,9 +37,12 @@ class WidgetConfigActivity : ComponentActivity() {
         }
         setResult(RESULT_CANCELED)
         setContent {
+            val graph = (application as MessagesApplication).appGraph
+            val settings by graph.observeSettings().collectAsStateWithLifecycle(initialValue = AppSettings())
             MessagesAppTheme(
-                darkTheme = isSystemInDarkTheme(),
-                dynamicColor = true,
+                darkTheme = settings.themeMode.isDark(isSystemInDarkTheme()),
+                dynamicColor = settings.dynamicColor,
+                amoledBlack = settings.amoledBlack,
             ) {
                 WidgetConfigScreen(onDone = { threadId -> applyConfig(appWidgetId, threadId) })
             }

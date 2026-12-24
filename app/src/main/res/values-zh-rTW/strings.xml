@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">未讀訊息</string>
     <string name="chat_jump_to_unread">跳轉至未讀</string>
     <string name="notification_channel_chat">訊息：%1$s</string>
-    <string name="chat_menu_sound">聲音和振動</string>
     <string name="chat_sound_title">通知聲音</string>
     <string name="chat_sound_default">預設</string>
     <string name="chat_sound_pick">選擇聲音</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">回覆提醒</string>
     <string name="reply_reminder_text">不要忘記回覆：%1$s</string>
     <string name="settings_auto_reply_title">自動回覆</string>
-    <string name="settings_auto_reply_summary">啟用後自動回覆收到的簡訊。服務號碼和重複寄件者將被跳過。</string>
+    <string name="settings_auto_reply_summary">啟用後自動回覆傳入的簡訊和彩信。服務號碼和重複寄件者將被跳過。</string>
     <string name="settings_auto_reply_text_title">自動回覆文字</string>
     <string name="settings_auto_reply_text_empty">未設定</string>
     <string name="settings_auto_reply_dialog_title">自動回覆文字</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">在所選資料夾中找不到自動備份</string>
     <string name="storage_restore_failed">無法恢復自動備份</string>
     <string name="media_search_hint">按文件或聊天搜尋</string>
+    <string name="chat_menu_notifications">通知和自動回复</string>
+    <string name="chat_hide_preview_title">隱藏通知中的文字</string>
+    <string name="chat_auto_reply_title">在此聊天中自動回复</string>
+    <string name="settings_amoled_title">AMOLED黑色</string>
+    <string name="settings_amoled_summary">深色主題中的純黑色背景</string>
+    <string name="scheduled_edit_sim_title">透過 SIM 卡發送</string>
+    <string name="scheduled_sim_via">通過%1$s</string>
 </resources>

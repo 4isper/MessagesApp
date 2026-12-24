@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Mesej yang belum dibaca</string>
     <string name="chat_jump_to_unread">Lompat ke belum dibaca</string>
     <string name="notification_channel_chat">Mesej: %1$s</string>
-    <string name="chat_menu_sound">Bunyi &amp; getaran</string>
     <string name="chat_sound_title">Bunyi pemberitahuan</string>
     <string name="chat_sound_default">Lalai</string>
     <string name="chat_sound_pick">Pilih bunyi</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Balas peringatan</string>
     <string name="reply_reminder_text">Jangan lupa balas: %1$s</string>
     <string name="settings_auto_reply_title">Balas automatik</string>
-    <string name="settings_auto_reply_summary">Balas SMS masuk secara automatik semasa didayakan. Nombor perkhidmatan dan penghantar ulangan dilangkau.</string>
+    <string name="settings_auto_reply_summary">Balas SMS dan MMS masuk secara automatik semasa didayakan. Nombor perkhidmatan dan penghantar ulangan dilangkau.</string>
     <string name="settings_auto_reply_text_title">Teks autobalas</string>
     <string name="settings_auto_reply_text_empty">Tidak ditetapkan</string>
     <string name="settings_auto_reply_dialog_title">Teks autobalas</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Tiada sandaran automatik ditemui dalam folder yang dipilih</string>
     <string name="storage_restore_failed">Tidak dapat memulihkan sandaran automatik</string>
     <string name="media_search_hint">Cari mengikut fail atau sembang</string>
+    <string name="chat_menu_notifications">Pemberitahuan &amp; autobalas</string>
+    <string name="chat_hide_preview_title">Sembunyikan teks dalam pemberitahuan</string>
+    <string name="chat_auto_reply_title">Balas automatik dalam sembang ini</string>
+    <string name="settings_amoled_title">AMOLED hitam</string>
+    <string name="settings_amoled_summary">Latar belakang hitam tulen dalam tema gelap</string>
+    <string name="scheduled_edit_sim_title">Hantar melalui SIM</string>
+    <string name="scheduled_sim_via">melalui %1$s</string>
 </resources>

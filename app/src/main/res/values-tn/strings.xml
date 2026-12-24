@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Melaetsa e e sa buisiwang</string>
     <string name="chat_jump_to_unread">Tlolela kwa go se se buisiwang</string>
     <string name="notification_channel_chat">Melaetsa: %1$s</string>
-    <string name="chat_menu_sound">Modumo le thoromo</string>
     <string name="chat_sound_title">Modumo wa kitsiso</string>
     <string name="chat_sound_default">Tlhokomologo</string>
     <string name="chat_sound_pick">Tlhopha modumo</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Kgopotso ya tsibogo</string>
     <string name="reply_reminder_text">O seka wa lebala go araba: %1$s</string>
     <string name="settings_auto_reply_title">Go ikarabela</string>
-    <string name="settings_auto_reply_summary">Araba ka go itirisa SMS e e tsenang fa e kgontshitswe. Dinomoro tsa tirelo le baromedi ba ba boelelang di a tlolwa.</string>
+    <string name="settings_auto_reply_summary">Araba ka go itirisa SMS le MMS tse di tsenang fa di kgontshitswe. Dinomoro tsa tirelo le baromedi ba ba boelelang di a tlolwa.</string>
     <string name="settings_auto_reply_text_title">Mokwalo wa go ikarabela</string>
     <string name="settings_auto_reply_text_empty">Ga e a setiwa</string>
     <string name="settings_auto_reply_dialog_title">Mokwalo wa go ikarabela</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Ga go na bekapo e e itirisang e e bonweng mo setsholadifaeleng se se tlhophilweng</string>
     <string name="storage_restore_failed">Ga e kgone go busetsa bekapo ya itiriso</string>
     <string name="media_search_hint">Batla ka faele kgotsa ka motlotlo</string>
+    <string name="chat_menu_notifications">Dikitsiso le phetolo ya itiriso</string>
+    <string name="chat_hide_preview_title">Fitlha mafoko mo dikitsisong</string>
+    <string name="chat_auto_reply_title">Ikarabela mo motlotlong ono</string>
+    <string name="settings_amoled_title">AMOLED e ntsho</string>
+    <string name="settings_amoled_summary">Lemorago le lentsho le le phepa mo setlhogong se se lefifi</string>
+    <string name="scheduled_edit_sim_title">Romela ka SIM</string>
+    <string name="scheduled_sim_via">ka %1$s</string>
 </resources>

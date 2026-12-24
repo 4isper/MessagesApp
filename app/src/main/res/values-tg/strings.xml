@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Паёмҳои хонданашуда</string>
     <string name="chat_jump_to_unread">Гузаштан ба нохонда</string>
     <string name="notification_channel_chat">Паёмҳо: %1$s</string>
-    <string name="chat_menu_sound">Садо ва ларзиш</string>
     <string name="chat_sound_title">Овози огоҳӣ</string>
     <string name="chat_sound_default">Пешфарз</string>
     <string name="chat_sound_pick">Овозро интихоб кунед</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Ёдраскуниро ҷавоб диҳед</string>
     <string name="reply_reminder_text">Ҷавоб доданро фаромӯш накунед: %1$s</string>
     <string name="settings_auto_reply_title">Ҷавоби худкор</string>
-    <string name="settings_auto_reply_summary">Ҳангоми фаъол шудан ба SMS-ҳои воридотӣ ба таври худкор ҷавоб диҳед. Рақамҳои хидматрасонӣ ва ирсолкунандагони такрорӣ гузаронида мешаванд.</string>
+    <string name="settings_auto_reply_summary">Ҳангоми фаъол шудан ба SMS ва MMS-и воридотӣ ба таври худкор ҷавоб диҳед. Рақамҳои хидматрасонӣ ва ирсолкунандагони такрорӣ гузаронида мешаванд.</string>
     <string name="settings_auto_reply_text_title">Матни худкор ҷавоб</string>
     <string name="settings_auto_reply_text_empty">Муқаррар нашудааст</string>
     <string name="settings_auto_reply_dialog_title">Матни худкор ҷавоб</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Дар ҷузвдони интихобшуда нусхаи эҳтиётии худкор ёфт нашуд</string>
     <string name="storage_restore_failed">Нусхаи худкориро барқарор карда натавонист</string>
     <string name="media_search_hint">Ҷустуҷӯ аз рӯи файл ё чат</string>
+    <string name="chat_menu_notifications">Огоҳиҳо ва ҷавоби худкор</string>
+    <string name="chat_hide_preview_title">Матнро дар огоҳиҳо пинҳон кунед</string>
+    <string name="chat_auto_reply_title">Дар ин чат худкор ҷавоб диҳед</string>
+    <string name="settings_amoled_title">AMOLED сиёҳ</string>
+    <string name="settings_amoled_summary">Заминаи поки сиёҳ дар мавзӯи торик</string>
+    <string name="scheduled_edit_sim_title">Ирсол тавассути SIM</string>
+    <string name="scheduled_sim_via">тавассути %1$s</string>
 </resources>

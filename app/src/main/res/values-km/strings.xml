@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">សារមិនទាន់អាន</string>
     <string name="chat_jump_to_unread">លោតទៅមិនទាន់បានអាន</string>
     <string name="notification_channel_chat">សារ៖ %1$s</string>
-    <string name="chat_menu_sound">សំឡេង &amp; រំញ័រ</string>
     <string name="chat_sound_title">សំឡេងជូនដំណឹង</string>
     <string name="chat_sound_default">លំនាំដើម</string>
     <string name="chat_sound_pick">ជ្រើសរើសសំឡេង</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">ឆ្លើយតបការរំលឹក</string>
     <string name="reply_reminder_text">កុំភ្លេចឆ្លើយតប៖ %1$s</string>
     <string name="settings_auto_reply_title">ឆ្លើយតបដោយស្វ័យប្រវត្តិ</string>
-    <string name="settings_auto_reply_summary">ឆ្លើយតបដោយស្វ័យប្រវត្តិទៅសារ SMS ចូល ខណៈពេលដែលបើកដំណើរការ។ លេខសេវាកម្ម និងអ្នកផ្ញើម្តងទៀតត្រូវបានរំលង។</string>
+    <string name="settings_auto_reply_summary">ឆ្លើយតបដោយស្វ័យប្រវត្តិទៅសារ SMS ចូល និង MMS នៅពេលបើកដំណើរការ។ លេខសេវាកម្ម និងអ្នកផ្ញើម្តងទៀតត្រូវបានរំលង។</string>
     <string name="settings_auto_reply_text_title">អត្ថបទឆ្លើយតបដោយស្វ័យប្រវត្តិ</string>
     <string name="settings_auto_reply_text_empty">មិនបានកំណត់</string>
     <string name="settings_auto_reply_dialog_title">អត្ថបទឆ្លើយតបដោយស្វ័យប្រវត្តិ</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">រកមិនឃើញការបម្រុងទុកដោយស្វ័យប្រវត្តិនៅក្នុងថតដែលបានជ្រើសរើសទេ។</string>
     <string name="storage_restore_failed">មិនអាចស្តារការបម្រុងទុកដោយស្វ័យប្រវត្តិបានទេ។</string>
     <string name="media_search_hint">ស្វែងរកតាមឯកសារ ឬជជែក</string>
+    <string name="chat_menu_notifications">ការជូនដំណឹង និងការឆ្លើយតបដោយស្វ័យប្រវត្តិ</string>
+    <string name="chat_hide_preview_title">លាក់អត្ថបទនៅក្នុងការជូនដំណឹង</string>
+    <string name="chat_auto_reply_title">ឆ្លើយតបដោយស្វ័យប្រវត្តិនៅក្នុងការជជែកនេះ។</string>
+    <string name="settings_amoled_title">AMOLED ខ្មៅ</string>
+    <string name="settings_amoled_summary">ផ្ទៃខាងក្រោយខ្មៅសុទ្ធនៅក្នុងស្បែកងងឹត</string>
+    <string name="scheduled_edit_sim_title">ផ្ញើតាមស៊ីម</string>
+    <string name="scheduled_sim_via">តាមរយៈ %1$s</string>
 </resources>

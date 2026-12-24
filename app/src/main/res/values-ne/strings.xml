@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">नपढिएका सन्देशहरू</string>
     <string name="chat_jump_to_unread">नपढिएकोमा जानुहोस्</string>
     <string name="notification_channel_chat">सन्देशहरू: %1$s</string>
-    <string name="chat_menu_sound">ध्वनि र कम्पन</string>
     <string name="chat_sound_title">सूचना ध्वनि</string>
     <string name="chat_sound_default">पूर्वनिर्धारित</string>
     <string name="chat_sound_pick">ध्वनि छान्नुहोस्</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">रिमाइन्डरको जवाफ दिनुहोस्</string>
     <string name="reply_reminder_text">जवाफ दिन नबिर्सनुहोस्: %1$s</string>
     <string name="settings_auto_reply_title">स्वत: जवाफ</string>
-    <string name="settings_auto_reply_summary">सक्षम हुँदा स्वचालित रूपमा आगमन SMS को जवाफ दिनुहोस्। सेवा नम्बरहरू र दोहोर्याउने प्रेषकहरू छोडिएका छन्।</string>
+    <string name="settings_auto_reply_summary">सक्षम हुँदा स्वचालित रूपमा आगमन SMS र MMS को जवाफ दिनुहोस्। सेवा नम्बरहरू र दोहोर्याउने प्रेषकहरू छोडिएका छन्।</string>
     <string name="settings_auto_reply_text_title">स्वत: जवाफ पाठ</string>
     <string name="settings_auto_reply_text_empty">सेट गरिएको छैन</string>
     <string name="settings_auto_reply_dialog_title">स्वत: जवाफ पाठ</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">चयन गरिएको फोल्डरमा कुनै स्वत: ब्याकअप फेला परेन</string>
     <string name="storage_restore_failed">स्वत: ब्याकअप पुनर्स्थापना गर्न सकिएन</string>
     <string name="media_search_hint">फाइल वा च्याट द्वारा खोज्नुहोस्</string>
+    <string name="chat_menu_notifications">सूचनाहरू र स्वत: जवाफ</string>
+    <string name="chat_hide_preview_title">सूचनाहरूमा पाठ लुकाउनुहोस्</string>
+    <string name="chat_auto_reply_title">यस च्याटमा स्वतः जवाफ दिनुहोस्</string>
+    <string name="settings_amoled_title">AMOLED कालो</string>
+    <string name="settings_amoled_summary">गाढा विषयवस्तुमा शुद्ध कालो पृष्ठभूमि</string>
+    <string name="scheduled_edit_sim_title">सिम मार्फत पठाउनुहोस्</string>
+    <string name="scheduled_sim_via">%1$s मार्फत</string>
 </resources>

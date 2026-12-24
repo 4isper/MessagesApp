@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">ނުކިޔާ މެސެޖުތަކެވެ</string>
     <string name="chat_jump_to_unread">ނުކިޔޭ ގޮތަށް ފުންމާލާށެވެ</string>
     <string name="notification_channel_chat">މެސެޖުތައް: %1$s</string>
-    <string name="chat_menu_sound">ސައުންޑް އެންޑް ވައިބަރޭޝަން</string>
     <string name="chat_sound_title">ނޮޓިފިކޭޝަން އަޑު</string>
     <string name="chat_sound_default">ޑީފޯލްޓް</string>
     <string name="chat_sound_pick">އަޑު ހޮވާށެވެ</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">ޖަވާބު ހަނދާންކޮށްދިނުން</string>
     <string name="reply_reminder_text">ޖަވާބު ދޭން ހަނދާން ނައްތާނުލާށެވެ: %1$s</string>
     <string name="settings_auto_reply_title">އޮޓޯ ރިޕްލައި ކޮށްލާށެވެ</string>
-    <string name="settings_auto_reply_summary">އެނެބަލްކޮށްފައި ހުންނައިރު އަންނަ އެސްއެމްއެސްތަކަށް އޮޓޮމެޓިކުން ޖަވާބު ދިނުން. ސާވިސް ނަންބަރުތަކާއި ތަކުރާރުކޮށް ފޮނުވާ ފަރާތްތައް ދޫކޮށްލަ އެވެ.</string>
+    <string name="settings_auto_reply_summary">އެނެބަލްކޮށްފައި ހުންނައިރު އަންނަ އެސްއެމްއެސް އާއި އެމްއެމްއެސް އަށް އޮޓޮމެޓިކުން ޖަވާބު ދިނުން. ސާވިސް ނަންބަރުތަކާއި ތަކުރާރުކޮށް ފޮނުވާ ފަރާތްތައް ދޫކޮށްލަ އެވެ.</string>
     <string name="settings_auto_reply_text_title">އޮޓޯ ރިޕްލައި ޓެކްސްޓް</string>
     <string name="settings_auto_reply_text_empty">ސެޓްއެއް ނޫނެވެ</string>
     <string name="settings_auto_reply_dialog_title">އޮޓޯ ރިޕްލައި ޓެކްސްޓް</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">ހޮވާފައިވާ ފޯލްޑަރ އިން އޮޓޯ ބެކަޕް ނުފެނެއެވެ</string>
     <string name="storage_restore_failed">އޮޓޯ ބެކަޕް ރިސްޓޯރ ނުކުރެވުނެވެ</string>
     <string name="media_search_hint">ފައިލް ނުވަތަ ޗެޓް މެދުވެރިކޮށް ހޯދާށެވެ</string>
+    <string name="chat_menu_notifications">ނޮޓިފިކޭޝަންސް &amp; އޮޓޯ ރިޕްލައި</string>
+    <string name="chat_hide_preview_title">ނޮޓިފިކޭޝަންތަކުގައި ލިޔުން ފޮރުވުން</string>
+    <string name="chat_auto_reply_title">މި ޗެޓްގައި އޮޓޯ ރިޕްލައި ކުރާށެވެ</string>
+    <string name="settings_amoled_title">އެމޮލެޑް ކަޅުކުލައެވެ</string>
+    <string name="settings_amoled_summary">އަނދިރި ތީމެއްގައި ސާފު ކަޅު ބެކްގްރައުންޑެކެވެ</string>
+    <string name="scheduled_edit_sim_title">ސިމް މެދުވެރިކޮށް ފޮނުވުން</string>
+    <string name="scheduled_sim_via">%1$s މެދުވެރިކޮށް</string>
 </resources>

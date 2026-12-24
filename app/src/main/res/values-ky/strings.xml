@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Окула элек билдирүүлөр</string>
     <string name="chat_jump_to_unread">Окула электерге өтүү</string>
     <string name="notification_channel_chat">Билдирүүлөр: %1$s</string>
-    <string name="chat_menu_sound">Үн жана титирөө</string>
     <string name="chat_sound_title">Билдирме үн</string>
     <string name="chat_sound_default">Демейки</string>
     <string name="chat_sound_pick">Үн тандаңыз</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Эстеткичке жооп берүү</string>
     <string name="reply_reminder_text">Жооп берүүнү унутпаңыз: %1$s</string>
     <string name="settings_auto_reply_title">Авто-жооп</string>
-    <string name="settings_auto_reply_summary">Иштетилгенде автоматтык түрдө кирүүчү SMSтерге жооп бериңиз. Кызмат номерлери жана кайталануучу жөнөтүүчүлөр өткөрүлбөйт.</string>
+    <string name="settings_auto_reply_summary">Иштетилгенде кирген SMS жана MMSке автоматтык түрдө жооп бериңиз. Кызмат номерлери жана кайталануучу жөнөтүүчүлөр өткөрүлбөйт.</string>
     <string name="settings_auto_reply_text_title">Авто-жооп тексти</string>
     <string name="settings_auto_reply_text_empty">коюлган эмес</string>
     <string name="settings_auto_reply_dialog_title">Авто-жооп тексти</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Тандалган папкада авто камдык көчүрмө табылган жок</string>
     <string name="storage_restore_failed">Автоматтык камдык көчүрмөнү калыбына келтирүү мүмкүн болгон жок</string>
     <string name="media_search_hint">Файл же чат боюнча издөө</string>
+    <string name="chat_menu_notifications">Эскертмелер жана авто-жооп</string>
+    <string name="chat_hide_preview_title">Билдирмелердеги текстти жашыруу</string>
+    <string name="chat_auto_reply_title">Бул чатта автоматтык түрдө жооп бериңиз</string>
+    <string name="settings_amoled_title">AMOLED кара</string>
+    <string name="settings_amoled_summary">Караңгы темада таза кара фон</string>
+    <string name="scheduled_edit_sim_title">SIM аркылуу жөнөтүү</string>
+    <string name="scheduled_sim_via">%1$s аркылуу</string>
 </resources>

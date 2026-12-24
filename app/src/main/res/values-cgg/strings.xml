@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Obutumwa obutashomirwe</string>
     <string name="chat_jump_to_unread">Jumbura aha kitashomire</string>
     <string name="notification_channel_chat">Obutumwa: %1$s</string>
-    <string name="chat_menu_sound">Amakuru n\'okutengeeta</string>
     <string name="chat_sound_title">Eiraka ry\'okumanyisa</string>
     <string name="chat_sound_default">Obuzibu</string>
     <string name="chat_sound_pick">Toorana eiraka</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Garukamu ekiijutsyo</string>
     <string name="reply_reminder_text">Otafeerwa kugarukamu: %1$s</string>
     <string name="settings_auto_reply_title">Okugarukamu kwawe</string>
-    <string name="settings_auto_reply_summary">Okugarukamu SMS ezirikwija obwo orikukora. Enamba z’obuheereza n’abarikugarukamu kuzituma nizirugaho.</string>
+    <string name="settings_auto_reply_summary">Okugarukamu SMS na MMS ezirikwija obwo orikukora. Enamba z’obuheereza n’abarikugarukamu kuzituma nizirugaho.</string>
     <string name="settings_auto_reply_text_title">Ekihandiiko ky\'okugarukamu kyonka</string>
     <string name="settings_auto_reply_text_empty">Tikiteirweho</string>
     <string name="settings_auto_reply_dialog_title">Ekihandiiko ky\'okugarukamu kyonka</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Tihariho backup eyashangirwe omu folda etoorainwe</string>
     <string name="storage_restore_failed">Tikirikubaasa kugaruraho okubiika</string>
     <string name="media_search_hint">Ronda orikurabira omu fairo nari omu kugaaniira</string>
+    <string name="chat_menu_notifications">Ebimanyiso &amp; okugarukamu kyonka</string>
+    <string name="chat_hide_preview_title">Shereka ebihandiiko omumanyiso</string>
+    <string name="chat_auto_reply_title">Okugarukamu omu kugaaniira oku</string>
+    <string name="settings_amoled_title">AMOLED erikwiragura</string>
+    <string name="settings_amoled_summary">Enyima erikwiragura omu mutwe gw\'omwirima</string>
+    <string name="scheduled_edit_sim_title">Yohereza kurabira ahari SIM</string>
+    <string name="scheduled_sim_via">kurabira omuri %1$s</string>
 </resources>

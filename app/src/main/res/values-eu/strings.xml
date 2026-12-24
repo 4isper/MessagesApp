@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Irakurri gabeko mezuak</string>
     <string name="chat_jump_to_unread">Egin salto irakurri gabekora</string>
     <string name="notification_channel_chat">Mezuak: %1$s</string>
-    <string name="chat_menu_sound">Soinua eta bibrazioa</string>
     <string name="chat_sound_title">Jakinarazpen-soinua</string>
     <string name="chat_sound_default">Lehenetsia</string>
     <string name="chat_sound_pick">Aukeratu soinua</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Erantzun abisua</string>
     <string name="reply_reminder_text">Ez ahaztu erantzutea: %1$s</string>
     <string name="settings_auto_reply_title">Erantzun automatikoa</string>
-    <string name="settings_auto_reply_summary">Erantzun automatikoki sarrerako SMSei gaituta dagoen bitartean. Zerbitzu-zenbakiak eta igorle errepikatuak saltatzen dira.</string>
+    <string name="settings_auto_reply_summary">Erantzun automatikoki sarrerako SMSei eta MMSei gaituta dagoen bitartean. Zerbitzu-zenbakiak eta igorle errepikatuak saltatzen dira.</string>
     <string name="settings_auto_reply_text_title">Erantzun automatikoko testua</string>
     <string name="settings_auto_reply_text_empty">Ezarrita</string>
     <string name="settings_auto_reply_dialog_title">Erantzun automatikoko testua</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Ez da babeskopia automatikorik aurkitu hautatutako karpetan</string>
     <string name="storage_restore_failed">Ezin izan da babeskopia automatikoa leheneratu</string>
     <string name="media_search_hint">Bilatu fitxategi edo txat bidez</string>
+    <string name="chat_menu_notifications">Jakinarazpenak eta erantzun automatikoa</string>
+    <string name="chat_hide_preview_title">Ezkutatu testua jakinarazpenetan</string>
+    <string name="chat_auto_reply_title">Erantzun automatikoki txat honetan</string>
+    <string name="settings_amoled_title">AMOLED beltza</string>
+    <string name="settings_amoled_summary">Hondo beltz hutsa gai ilunean</string>
+    <string name="scheduled_edit_sim_title">Bidali SIM bidez</string>
+    <string name="scheduled_sim_via">%1$s bidez</string>
 </resources>

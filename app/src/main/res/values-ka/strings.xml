@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">წაუკითხავი შეტყობინებები</string>
     <string name="chat_jump_to_unread">წაუკითხავზე გადასვლა</string>
     <string name="notification_channel_chat">შეტყობინებები: %1$s</string>
-    <string name="chat_menu_sound">ხმა და ვიბრაცია</string>
     <string name="chat_sound_title">შეტყობინების ხმა</string>
     <string name="chat_sound_default">ნაგულისხმევი</string>
     <string name="chat_sound_pick">აირჩიეთ ხმა</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">პასუხის შეხსენება</string>
     <string name="reply_reminder_text">არ დაგავიწყდეთ პასუხის გაცემა: %1$s</string>
     <string name="settings_auto_reply_title">ავტომატური პასუხი</string>
-    <string name="settings_auto_reply_summary">ავტომატური პასუხის გაცემა შემომავალ SMS-ზე ჩართვისას. სერვისის ნომრები და განმეორებითი გამგზავნი გამოტოვებულია.</string>
+    <string name="settings_auto_reply_summary">ჩართვისას ავტომატურად უპასუხეთ შემოსულ SMS-სა და MMS-ს. სერვისის ნომრები და განმეორებითი გამგზავნი გამოტოვებულია.</string>
     <string name="settings_auto_reply_text_title">ავტომატური პასუხის ტექსტი</string>
     <string name="settings_auto_reply_text_empty">არ არის დაყენებული</string>
     <string name="settings_auto_reply_dialog_title">ავტომატური პასუხის ტექსტი</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">არჩეულ საქაღალდეში ავტომატური სარეზერვო ასლი ვერ მოიძებნა</string>
     <string name="storage_restore_failed">ავტომატური სარეზერვო ასლის აღდგენა ვერ მოხერხდა</string>
     <string name="media_search_hint">ძიება ფაილის ან ჩატის მიხედვით</string>
+    <string name="chat_menu_notifications">შეტყობინებები და ავტომატური პასუხი</string>
+    <string name="chat_hide_preview_title">ტექსტის დამალვა შეტყობინებებში</string>
+    <string name="chat_auto_reply_title">ავტომატური პასუხი ამ ჩატში</string>
+    <string name="settings_amoled_title">AMOLED შავი</string>
+    <string name="settings_amoled_summary">სუფთა შავი ფონი მუქ თემაში</string>
+    <string name="scheduled_edit_sim_title">SIM-ით გაგზავნა</string>
+    <string name="scheduled_sim_via">%1$s-ის საშუალებით</string>
 </resources>

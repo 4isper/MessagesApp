@@ -832,6 +832,8 @@ fun ChatScreen(
             soundLabel = chatSoundLabel,
             hasCustomSound = uiState.chatSoundUri != null,
             vibration = uiState.chatVibration,
+            hidePreview = uiState.chatHidePreview,
+            autoReply = uiState.chatAutoReply,
             muted = uiState.chatMuted,
             muteUntilMillis = uiState.chatMuteUntilMillis,
             onPickSound = {
@@ -853,6 +855,8 @@ fun ChatScreen(
             },
             onResetSound = { viewModel.setChatSound(null) },
             onVibrationChange = viewModel::setChatVibration,
+            onHidePreviewChange = viewModel::setChatHidePreview,
+            onAutoReplyChange = viewModel::setChatAutoReply,
             onMuteOff = {
                 viewModel.setChatMuted(false)
                 soundSheetOpen = false
@@ -1370,7 +1374,7 @@ private fun ChatTopBar(
                                 }
                                 if (onSoundClick != null) {
                                     AppMenuItem(
-                                        text = stringResource(R.string.chat_menu_sound),
+                                        text = stringResource(R.string.chat_menu_notifications),
                                         onClick = {
                                             menuOpen = false
                                             onSoundClick()

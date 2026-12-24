@@ -23,6 +23,8 @@ enum class ThemeMode {
 data class AppSettings(
     val themeMode: ThemeMode = ThemeMode.SYSTEM,
     val dynamicColor: Boolean = true,
+    /** Чистый чёрный фон вместо тёмно-серого в тёмной теме (AMOLED). */
+    val amoledBlack: Boolean = false,
     val notificationsEnabled: Boolean = true,
     val defaultSimId: Int? = null,
     /** BCP-47 тег выбранного языка или пусто, когда язык берётся из системы. */

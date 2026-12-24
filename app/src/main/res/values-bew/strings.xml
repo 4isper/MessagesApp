@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Pesan yang belom dibaca</string>
     <string name="chat_jump_to_unread">Lompat ke belom dibaca</string>
     <string name="notification_channel_chat">Pesan: %1$s</string>
-    <string name="chat_menu_sound">Suara &amp; getaran</string>
     <string name="chat_sound_title">Suara notif</string>
     <string name="chat_sound_default">Lalai</string>
     <string name="chat_sound_pick">Pilih suara</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Bales pengingat</string>
     <string name="reply_reminder_text">Jangan lupa bales: %1$s</string>
     <string name="settings_auto_reply_title">Bales otomatis</string>
-    <string name="settings_auto_reply_summary">Otomatis bales SMS yang masuk pas diaktifin. Nomor layanan dan pengirim ulang dilewatin.</string>
+    <string name="settings_auto_reply_summary">Otomatis bales SMS dan MMS yang masuk pas diaktifin. Nomor layanan dan pengirim ulang dilewatin.</string>
     <string name="settings_auto_reply_text_title">Teks bales otomatis</string>
     <string name="settings_auto_reply_text_empty">Belom diatur</string>
     <string name="settings_auto_reply_dialog_title">Teks bales otomatis</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Gak ada cadangan otomatis yang ditemuin di folder yang dipilih</string>
     <string name="storage_restore_failed">Gak bisa ngembaliin cadangan otomatis</string>
     <string name="media_search_hint">Cari pake file atau chat</string>
+    <string name="chat_menu_notifications">Notifikasi &amp; balasan otomatis</string>
+    <string name="chat_hide_preview_title">Sembunyiin teks di notif</string>
+    <string name="chat_auto_reply_title">Bales otomatis di chat ini</string>
+    <string name="settings_amoled_title">AMOLED hitam</string>
+    <string name="settings_amoled_summary">Latar belakang hitam murni dengan tema gelap</string>
+    <string name="scheduled_edit_sim_title">Kirim lewat SIM</string>
+    <string name="scheduled_sim_via">lewat %1$s</string>
 </resources>

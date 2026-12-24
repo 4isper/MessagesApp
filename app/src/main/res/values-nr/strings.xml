@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Imilayezo engakafundwa</string>
     <string name="chat_jump_to_unread">Gxuma ukuya ekungafundeni</string>
     <string name="notification_channel_chat">Imilayezo: %1$s</string>
-    <string name="chat_menu_sound">Itjhada nokudlidliza</string>
     <string name="chat_sound_title">Itjhada lesaziso</string>
     <string name="chat_sound_default">Ngasiyo</string>
     <string name="chat_sound_pick">Khetha itjhada</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Phendula isikhumbuzo</string>
     <string name="reply_reminder_text">Ungakhohlwa ukuphendula: %1$s</string>
     <string name="settings_auto_reply_title">Ipendulo ngokuzenzakalelako</string>
-    <string name="settings_auto_reply_summary">Phendula ngokuzenzakalelako i-SMS engenako lokha nayivunyelwe. Inomboro zesevisi nabathumeli abaphindaphindiweko bayaphulwa.</string>
+    <string name="settings_auto_reply_summary">Phendula ngokuzenzakalelako kuma-SMS nama-MMS angenako lokha nawuvunyelwe. Inomboro zesevisi nabathumeli abaphindaphindiweko bayaphulwa.</string>
     <string name="settings_auto_reply_text_title">Umtlolo wokuphendula ngokuzenzakalelako</string>
     <string name="settings_auto_reply_text_empty">Akukasethwa</string>
     <string name="settings_auto_reply_dialog_title">Umtlolo wokuphendula ngokuzenzakalelako</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Akukho isipele esizenzakalelayo esitholakele kufolda ekhethiweko</string>
     <string name="storage_restore_failed">Bekungakghoni ukubuyisela isipele esizenzakalelayo</string>
     <string name="media_search_hint">Setjha ngefayela nofana ngengcoco</string>
+    <string name="chat_menu_notifications">Izaziso nokuphendula ngokuzenzakalelako</string>
+    <string name="chat_hide_preview_title">Fihla umtlolo ezazisweni</string>
+    <string name="chat_auto_reply_title">Phendula ngokuzenzakalelako engcocweni le</string>
+    <string name="settings_amoled_title">I-AMOLED emnyama</string>
+    <string name="settings_amoled_summary">Imvelaphi emnyama ehlanzekileko emmongo omnyama</string>
+    <string name="scheduled_edit_sim_title">Thumela nge-SIM</string>
+    <string name="scheduled_sim_via">nge-%1$s</string>
 </resources>

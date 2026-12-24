@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Neskaityti pranešimai</string>
     <string name="chat_jump_to_unread">Pereiti prie neskaitytų</string>
     <string name="notification_channel_chat">Žinutės: %1$s</string>
-    <string name="chat_menu_sound">Garsas ir vibracija</string>
     <string name="chat_sound_title">Pranešimo garsas</string>
     <string name="chat_sound_default">Numatytoji</string>
     <string name="chat_sound_pick">Pasirinkite garsą</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Atsakyti priminimas</string>
     <string name="reply_reminder_text">Nepamirškite atsakyti: %1$s</string>
     <string name="settings_auto_reply_title">Automatinis atsakymas</string>
-    <string name="settings_auto_reply_summary">Automatiškai atsakykite į gaunamas SMS, kai įjungta. Paslaugų numeriai ir pakartotiniai siuntėjai praleidžiami.</string>
+    <string name="settings_auto_reply_summary">Automatiškai atsakykite į gaunamas SMS ir MMS, kai įjungta. Paslaugų numeriai ir pakartotiniai siuntėjai praleidžiami.</string>
     <string name="settings_auto_reply_text_title">Automatinio atsakymo tekstas</string>
     <string name="settings_auto_reply_text_empty">Nenustatyta</string>
     <string name="settings_auto_reply_dialog_title">Automatinio atsakymo tekstas</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Pasirinktame aplanke automatinės atsarginės kopijos nerasta</string>
     <string name="storage_restore_failed">Nepavyko atkurti automatinės atsarginės kopijos</string>
     <string name="media_search_hint">Ieškokite pagal failą arba pokalbį</string>
+    <string name="chat_menu_notifications">Pranešimai ir automatinis atsakymas</string>
+    <string name="chat_hide_preview_title">Slėpti tekstą pranešimuose</string>
+    <string name="chat_auto_reply_title">Automatinis atsakymas šiame pokalbyje</string>
+    <string name="settings_amoled_title">AMOLED juoda</string>
+    <string name="settings_amoled_summary">Grynas juodas fonas tamsioje temoje</string>
+    <string name="scheduled_edit_sim_title">Siųsti per SIM</string>
+    <string name="scheduled_sim_via">per %1$s</string>
 </resources>

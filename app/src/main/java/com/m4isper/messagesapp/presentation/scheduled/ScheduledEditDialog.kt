@@ -25,16 +25,19 @@ import androidx.compose.ui.res.stringResource
 import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.domain.model.RepeatRule
 import com.m4isper.messagesapp.domain.model.ScheduledMessage
+import com.m4isper.messagesapp.domain.model.SimInfo
 import com.m4isper.messagesapp.presentation.chat.DateTimePickerDialog
+import com.m4isper.messagesapp.presentation.chat.components.simDisplayLabel
 import com.m4isper.messagesapp.presentation.chat.labelRes
 import com.m4isper.messagesapp.presentation.common.format.formatMessageDateTime
 import com.m4isper.messagesapp.presentation.common.format.rememberTimePattern
 import java.time.ZoneId
 
-/** Диалог правки отложенного SMS: текст и время (через системный выбор даты и времени). */
+/** Диалог правки отложенного SMS: текст, время, повтор и SIM для отправки. */
 @Composable
 internal fun ScheduledEditHost(
     item: ScheduledMessage?,
+    sims: List<SimInfo>,
     onDismiss: () -> Unit,
     onSave: (ScheduledMessage) -> Unit,
 ) {
@@ -92,6 +95,13 @@ internal fun ScheduledEditHost(
                         )
                     }
                 }
+                if (sims.size > 1) {
+                    ScheduledSimPicker(
+                        sims = sims,
+                        selectedSimId = edited.subscriptionId,
+                        onSelect = { simId -> edited = edited.copy(subscriptionId = simId) },
+                    )
+                }
             }
         },
         confirmButton = {
@@ -107,4 +117,42 @@ internal fun ScheduledEditHost(
             TextButton(onClick = onDismiss) { Text(stringResource(R.string.cancel)) }
         },
     )
+}
+
+/** Выбор SIM для отложенного SMS: «по умолчанию» или конкретная карта из списка. */
+@Composable
+private fun ScheduledSimPicker(
+    sims: List<SimInfo>,
+    selectedSimId: Int?,
+    onSelect: (Int?) -> Unit,
+) {
+    val spacing = com.m4isper.messagesapp.ui.theme.LocalSpacing.current
+    Text(
+        text = stringResource(R.string.scheduled_edit_sim_title),
+        style = MaterialTheme.typography.labelLarge,
+    )
+    Row(
+        modifier = Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()),
+    ) {
+        FilterChip(
+            selected = selectedSimId == null,
+            onClick = { onSelect(null) },
+            label = { Text(stringResource(R.string.chat_sim_default)) },
+            modifier =
+                Modifier
+                    .padding(end = spacing.xs)
+                    .testTag("scheduled_edit_sim_default"),
+        )
+        sims.forEachIndexed { index, sim ->
+            FilterChip(
+                selected = selectedSimId == sim.subscriptionId,
+                onClick = { onSelect(sim.subscriptionId) },
+                label = { Text(simDisplayLabel(sim, index)) },
+                modifier =
+                    Modifier
+                        .padding(end = spacing.xs)
+                        .testTag("scheduled_edit_sim_${sim.subscriptionId}"),
+            )
+        }
+    }
 }

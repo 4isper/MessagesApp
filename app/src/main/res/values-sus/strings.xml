@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">masen gni xaranxi</string>
     <string name="chat_jump_to_unread">Wo siga unread yire</string>
     <string name="notification_channel_chat">Masenyi: %1$s</string>
-    <string name="chat_menu_sound">Xui nun sEmbE</string>
     <string name="chat_sound_title">Notifikasion xui</string>
     <string name="chat_sound_default">Kiya kobi</string>
     <string name="chat_sound_pick">xui sugandi</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Yaabi ratufe</string>
     <string name="reply_reminder_text">Wo naxa nE wo xa a yabi: %1$s</string>
     <string name="settings_auto_reply_title">Yaabi yEtE ra</string>
-    <string name="settings_auto_reply_summary">SMS naxan fafe wo xa a yabi a yEtE ra wo na walife. SariyE kEdi nun a rasanbae man gbilen ma nE.</string>
+    <string name="settings_auto_reply_summary">Wo xa SMS nun MMS yaabi a yEtE ra wo na walife. SariyE kEdi nun a rasanbae man gbilen ma nE.</string>
     <string name="settings_auto_reply_text_title">Text yabi yEtE ra</string>
     <string name="settings_auto_reply_text_empty">A mu saxi</string>
     <string name="settings_auto_reply_dialog_title">Text yabi yEtE ra</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Auto backup yo mu toxi yi buki sugandixi kui</string>
     <string name="storage_restore_failed">A mu nOma a yEtE ragatade</string>
     <string name="media_search_hint">Wo fen file ra xa na mu chat ra</string>
+    <string name="chat_menu_notifications">Notifikasion &amp; auto-reply</string>
+    <string name="chat_hide_preview_title">Wo xa sEbEli nOxun notifikasion kui</string>
+    <string name="chat_auto_reply_title">Wo yEtE yaabi yi wOyEn kui</string>
+    <string name="settings_amoled_title">AMOLED gbeli</string>
+    <string name="settings_amoled_summary">Fond noir pure dans un theme noir</string>
+    <string name="scheduled_edit_sim_title">Wo xa a rasanba SIM saabui ra</string>
+    <string name="scheduled_sim_via">%1$s saabui ra</string>
 </resources>

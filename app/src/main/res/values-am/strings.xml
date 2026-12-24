@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">ያልተነበቡ መልእክቶች</string>
     <string name="chat_jump_to_unread">ወደማይነበብ ይዝለሉ</string>
     <string name="notification_channel_chat">መልዕክቶች፡ %1$s</string>
-    <string name="chat_menu_sound">ድምጽ እና ንዝረት</string>
     <string name="chat_sound_title">የማሳወቂያ ድምጽ</string>
     <string name="chat_sound_default">ነባሪ</string>
     <string name="chat_sound_pick">ድምጽ ይምረጡ</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">ምላሽ አስታዋሽ</string>
     <string name="reply_reminder_text">መልስ መስጠትን አይርሱ፡ %1$s</string>
     <string name="settings_auto_reply_title">ራስ-መልስ</string>
-    <string name="settings_auto_reply_summary">ሲነቃ ለገቢ ኤስኤምኤስ በራስ-ሰር ምላሽ ይስጡ። የአገልግሎት ቁጥሮች እና ተደጋጋሚ ላኪዎች ተዘለዋል።</string>
+    <string name="settings_auto_reply_summary">ሲነቃ ለገቢ ኤስኤምኤስ እና ኤምኤምኤስ በራስ-ሰር ምላሽ ይስጡ። የአገልግሎት ቁጥሮች እና ተደጋጋሚ ላኪዎች ተዘለዋል።</string>
     <string name="settings_auto_reply_text_title">ጽሑፍ በራስ-ሰር ምላሽ ይስጡ</string>
     <string name="settings_auto_reply_text_empty">አልተዘጋጀም።</string>
     <string name="settings_auto_reply_dialog_title">ጽሑፍ በራስ-ሰር ምላሽ ይስጡ</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">በተመረጠው አቃፊ ውስጥ ምንም ራስ-ምትኬ አልተገኘም።</string>
     <string name="storage_restore_failed">ራስ-ምትኬን ወደነበረበት መመለስ አልተቻለም</string>
     <string name="media_search_hint">በፋይል ወይም በውይይት ይፈልጉ</string>
+    <string name="chat_menu_notifications">ማሳወቂያዎች እና ራስ-ምላሽ</string>
+    <string name="chat_hide_preview_title">በማሳወቂያዎች ውስጥ ጽሑፍን ደብቅ</string>
+    <string name="chat_auto_reply_title">በዚህ ውይይት ውስጥ በራስ-ሰር መልስ ይስጡ</string>
+    <string name="settings_amoled_title">AMOLED ጥቁር</string>
+    <string name="settings_amoled_summary">ንፁህ ጥቁር ዳራ በጨለማ ገጽታ ውስጥ</string>
+    <string name="scheduled_edit_sim_title">በሲም ላክ</string>
+    <string name="scheduled_sim_via">በ%1$s በኩል</string>
 </resources>

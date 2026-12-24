@@ -83,6 +83,8 @@ class AutoBackupTest {
 
         override suspend fun setDynamicColor(enabled: Boolean) = Unit
 
+        override suspend fun setAmoledBlack(enabled: Boolean) = Unit
+
         override suspend fun setNotificationsEnabled(enabled: Boolean) = Unit
 
         override suspend fun setDefaultSimId(subscriptionId: Int?) = Unit

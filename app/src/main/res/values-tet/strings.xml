@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Mensajen sira ne\'ebé seidauk lee</string>
     <string name="chat_jump_to_unread">Hakat ba la lee</string>
     <string name="notification_channel_chat">Mensajen sira: %1$s</string>
-    <string name="chat_menu_sound">Son &amp; vibrasaun</string>
     <string name="chat_sound_title">Son notifikasaun nian</string>
     <string name="chat_sound_default">Padraun</string>
     <string name="chat_sound_pick">Hili lian</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Hatán lembransa</string>
     <string name="reply_reminder_text">Keta haluha hatan: %1$s</string>
     <string name="settings_auto_reply_title">Resposta automátika</string>
-    <string name="settings_auto_reply_summary">Resposta automatikamente ba SMS ne\'ebé tama enkuantu ativadu. Númeru servisu sira no haruka-na\'in sira ne\'ebé repete la liu.</string>
+    <string name="settings_auto_reply_summary">Resposta automatikamente ba SMS no MMS ne\'ebé tama enkuantu ativadu. Númeru servisu sira no haruka-na\'in sira ne\'ebé repete la liu.</string>
     <string name="settings_auto_reply_text_title">Testu auto-resposta</string>
     <string name="settings_auto_reply_text_empty">La tau</string>
     <string name="settings_auto_reply_dialog_title">Testu auto-resposta</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">La hetan backup automátiku iha pasta ne\'ebé maka hili ona</string>
     <string name="storage_restore_failed">La konsege restaura backup automátiku</string>
     <string name="media_search_hint">Buka tuir arkivu ka chat</string>
+    <string name="chat_menu_notifications">Notifikasaun sira &amp; resposta automátika</string>
+    <string name="chat_hide_preview_title">Subar testu iha notifikasaun sira</string>
+    <string name="chat_auto_reply_title">Resposta automátika iha chat ida-ne\'e</string>
+    <string name="settings_amoled_title">AMOLED metan</string>
+    <string name="settings_amoled_summary">Fundu metan ne\'ebé moos iha tema nakukun</string>
+    <string name="scheduled_edit_sim_title">Haruka liu husi SIM</string>
+    <string name="scheduled_sim_via">liuhosi %1$s</string>
 </resources>

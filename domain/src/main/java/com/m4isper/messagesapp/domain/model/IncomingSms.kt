@@ -13,4 +13,6 @@ data class SavedIncomingSms(
     val threadId: Long,
     val address: String,
     val body: String,
+    /** SIM, на которую пришло сообщение: автоответ уходит с неё же. */
+    val subscriptionId: Int? = null,
 )

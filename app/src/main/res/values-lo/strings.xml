@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">ຂໍ້ຄວາມທີ່ຍັງບໍ່ໄດ້ອ່ານ</string>
     <string name="chat_jump_to_unread">ຂ້າມໄປຫາຍັງບໍ່ໄດ້ອ່ານ</string>
     <string name="notification_channel_chat">ຂໍ້ຄວາມ: %1$s</string>
-    <string name="chat_menu_sound">ສຽງ &amp; ການສັ່ນສະເທືອນ</string>
     <string name="chat_sound_title">ສຽງ​ແຈ້ງ​ການ​</string>
     <string name="chat_sound_default">ຄ່າເລີ່ມຕົ້ນ</string>
     <string name="chat_sound_pick">ເລືອກສຽງ</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">ຕອບກັບການແຈ້ງເຕືອນ</string>
     <string name="reply_reminder_text">ຢ່າລືມຕອບກັບ: %1$s</string>
     <string name="settings_auto_reply_title">ຕອບກັບອັດຕະໂນມັດ</string>
-    <string name="settings_auto_reply_summary">ຕອບກັບ SMS ເຂົ້າມາໂດຍອັດຕະໂນມັດໃນຂະນະທີ່ເປີດໃຊ້. ໝາຍເລກບໍລິການ ແລະຜູ້ສົ່ງຊ້ຳແມ່ນຂ້າມໄປ.</string>
+    <string name="settings_auto_reply_summary">ຕອບກັບ SMS ແລະ MMS ຂາເຂົ້າໂດຍອັດຕະໂນມັດໃນຂະນະທີ່ເປີດໃຊ້. ໝາຍເລກບໍລິການ ແລະຜູ້ສົ່ງຊ້ຳແມ່ນຂ້າມໄປ.</string>
     <string name="settings_auto_reply_text_title">ຂໍ້ຄວາມຕອບອັດຕະໂນມັດ</string>
     <string name="settings_auto_reply_text_empty">ບໍ່ໄດ້ຕັ້ງ</string>
     <string name="settings_auto_reply_dialog_title">ຂໍ້ຄວາມຕອບອັດຕະໂນມັດ</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">ບໍ່ພົບການສຳຮອງຂໍ້ມູນອັດຕະໂນມັດໃນໂຟນເດີທີ່ເລືອກ</string>
     <string name="storage_restore_failed">ບໍ່ສາມາດກູ້ຂໍ້ມູນສຳຮອງອັດຕະໂນມັດຄືນມາໄດ້</string>
     <string name="media_search_hint">ຄົ້ນຫາໂດຍໄຟລ໌ຫຼືສົນທະນາ</string>
+    <string name="chat_menu_notifications">ການແຈ້ງເຕືອນ &amp; ຕອບກັບອັດຕະໂນມັດ</string>
+    <string name="chat_hide_preview_title">ເຊື່ອງຂໍ້ຄວາມໃນການແຈ້ງເຕືອນ</string>
+    <string name="chat_auto_reply_title">ຕອບກັບອັດຕະໂນມັດໃນການສົນທະນານີ້</string>
+    <string name="settings_amoled_title">AMOLED ສີດໍາ</string>
+    <string name="settings_amoled_summary">ພື້ນຫຼັງສີດຳບໍລິສຸດຢູ່ໃນຮູບແບບສີສັນມືດ</string>
+    <string name="scheduled_edit_sim_title">ສົ່ງຜ່ານ SIM</string>
+    <string name="scheduled_sim_via">ຜ່ານ %1$s</string>
 </resources>

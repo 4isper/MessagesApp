@@ -127,6 +127,7 @@ class MainActivity : ComponentActivity() {
             MessagesAppTheme(
                 darkTheme = darkTheme,
                 dynamicColor = settings.dynamicColor,
+                amoledBlack = settings.amoledBlack,
             ) {
                 val currentSecurity = security
                 if (currentSecurity == null) {

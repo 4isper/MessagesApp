@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Awọn ifiranṣẹ ti a ko ka</string>
     <string name="chat_jump_to_unread">Lọ si ai ka</string>
     <string name="notification_channel_chat">Awọn ifiranṣẹ: %1$s</string>
-    <string name="chat_menu_sound">Ohun &amp; gbigbọn</string>
     <string name="chat_sound_title">Ohun iwifunni</string>
     <string name="chat_sound_default">Aiyipada</string>
     <string name="chat_sound_pick">Yan ohun</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Olurannileti fesi</string>
     <string name="reply_reminder_text">Maṣe gbagbe lati fesi: %1$s</string>
     <string name="settings_auto_reply_title">Idahun aifọwọyi</string>
-    <string name="settings_auto_reply_summary">Fesi ni aladaaṣe si SMS ti nwọle lakoko ti o ti ṣiṣẹ. Awọn nọmba iṣẹ ati awọn olufiranṣẹ tun jẹ fo.</string>
+    <string name="settings_auto_reply_summary">Fesi ni aladaaṣe si SMS ti nwọle ati MMS lakoko ti o ti ṣiṣẹ. Awọn nọmba iṣẹ ati awọn olufiranṣẹ tun jẹ fo.</string>
     <string name="settings_auto_reply_text_title">Ọrọ idahun laifọwọyi</string>
     <string name="settings_auto_reply_text_empty">Ko ṣeto</string>
     <string name="settings_auto_reply_dialog_title">Ọrọ idahun laifọwọyi</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Ko si afẹyinti aifọwọyi ti a rii ninu folda ti o yan</string>
     <string name="storage_restore_failed">Ko le mu afẹyinti laifọwọyi pada</string>
     <string name="media_search_hint">Wa nipasẹ faili tabi iwiregbe</string>
+    <string name="chat_menu_notifications">Awọn iwifunni &amp; esi-laifọwọyi</string>
+    <string name="chat_hide_preview_title">Tọju ọrọ ni awọn iwifunni</string>
+    <string name="chat_auto_reply_title">Idahun laifọwọyi ninu iwiregbe yii</string>
+    <string name="settings_amoled_title">AMOLED dudu</string>
+    <string name="settings_amoled_summary">Ipilẹ dudu mimọ ni akori dudu</string>
+    <string name="scheduled_edit_sim_title">Firanṣẹ nipasẹ SIM</string>
+    <string name="scheduled_sim_via">nipasẹ %1$s</string>
 </resources>

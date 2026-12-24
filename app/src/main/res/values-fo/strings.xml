@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Ólisin boð</string>
     <string name="chat_jump_to_unread">Hopp til ólisin</string>
     <string name="notification_channel_chat">Boð: %1$s</string>
-    <string name="chat_menu_sound">Ljóð og vibratiónir</string>
     <string name="chat_sound_title">Fráboðanarljóð</string>
     <string name="chat_sound_default">Vanrøkt</string>
     <string name="chat_sound_pick">Vel ljóð</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Svara áminning</string>
     <string name="reply_reminder_text">Gloym ikki at svara: %1$s</string>
     <string name="settings_auto_reply_title">Sjálvvirkandi svar</string>
-    <string name="settings_auto_reply_summary">Svara sjálvvirkandi innkomandi SMS, meðan tað er virkið. Tænastunummur og endurtøkusendarar eru slept.</string>
+    <string name="settings_auto_reply_summary">Svara sjálvvirkandi innkomandi SMS og MMS, meðan tað er virkið. Tænastunummur og endurtøkusendarar eru slept.</string>
     <string name="settings_auto_reply_text_title">Sjálvvirkandi svartekstur</string>
     <string name="settings_auto_reply_text_empty">Ikki sett</string>
     <string name="settings_auto_reply_dialog_title">Sjálvvirkandi svartekstur</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Eingin sjálvvirkandi backup funnin í valdu mappuni</string>
     <string name="storage_restore_failed">Kundi ikki endurnýggja sjálvvirkandi backup\'ið</string>
     <string name="media_search_hint">Leita eftir fílu ella kjatti</string>
+    <string name="chat_menu_notifications">Fráboðanir og sjálvvirkandi svar</string>
+    <string name="chat_hide_preview_title">Fjal tekst í fráboðanum</string>
+    <string name="chat_auto_reply_title">Svar sjálvvirkandi í hesum kjakinum</string>
+    <string name="settings_amoled_title">AMOLED svart</string>
+    <string name="settings_amoled_summary">Rein svørt bakgrund í myrkum tema</string>
+    <string name="scheduled_edit_sim_title">Send umvegis SIM-kortið</string>
+    <string name="scheduled_sim_via">umvegis %1$s</string>
 </resources>

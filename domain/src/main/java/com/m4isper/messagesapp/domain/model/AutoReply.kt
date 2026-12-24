@@ -2,7 +2,7 @@ package com.m4isper.messagesapp.domain.model
 
 import java.time.ZoneId
 
-/** Правила автоответа на входящие SMS: окно, антипетли и лимиты. */
+/** Правила автоответа на входящие SMS и MMS: окно, антипетли и лимиты. */
 object AutoReply {
     const val MAX_TEXT_LENGTH = 500
     const val MIN_INTERVAL_MILLIS = 6L * 60L * 60L * 1000L

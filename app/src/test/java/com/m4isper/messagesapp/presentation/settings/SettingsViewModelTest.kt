@@ -19,6 +19,7 @@ import com.m4isper.messagesapp.domain.usecase.ObserveSettingsUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveTemplatesUseCase
 import com.m4isper.messagesapp.domain.usecase.RemoveTemplateUseCase
 import com.m4isper.messagesapp.domain.usecase.RunAutoBackupUseCase
+import com.m4isper.messagesapp.domain.usecase.SetAmoledBlackUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAppLockBiometricsUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAppLockUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAutoBackupFolderUseCase
@@ -109,6 +110,7 @@ class SettingsViewModelTest {
             loadSims = LoadSimsUseCase(FakeSimRepository()),
             setThemeModeUseCase = SetThemeModeUseCase(settings),
             setDynamicColorUseCase = SetDynamicColorUseCase(settings),
+            setAmoledBlackUseCase = SetAmoledBlackUseCase(settings),
             setNotificationsEnabledUseCase = SetNotificationsEnabledUseCase(settings),
             setDefaultSimIdUseCase = SetDefaultSimIdUseCase(settings),
             setSwipeStartActionUseCase = SetSwipeStartActionUseCase(settings),
@@ -419,6 +421,23 @@ class SettingsViewModelTest {
             viewModel.setQuietHoursStart(5000)
             advanceUntilIdle()
             assertEquals(1439, viewModel.uiState.value.settings.quietHoursStartMinutes)
+        }
+
+    @Test
+    fun `amoled black toggle is saved in settings`() =
+        runTest {
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            advanceUntilIdle()
+
+            assertFalse(viewModel.uiState.value.settings.amoledBlack)
+            viewModel.setAmoledBlack(true)
+            advanceUntilIdle()
+            assertTrue(viewModel.uiState.value.settings.amoledBlack)
+
+            viewModel.setAmoledBlack(false)
+            advanceUntilIdle()
+            assertFalse(viewModel.uiState.value.settings.amoledBlack)
         }
 
     @Test

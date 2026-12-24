@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Μη αναγνωσμένα μηνύματα</string>
     <string name="chat_jump_to_unread">Μετάβαση σε μη αναγνωσμένο</string>
     <string name="notification_channel_chat">Μηνύματα: %1$s</string>
-    <string name="chat_menu_sound">Ήχος &amp; δόνηση</string>
     <string name="chat_sound_title">Ήχος ειδοποίησης</string>
     <string name="chat_sound_default">Αθέτηση</string>
     <string name="chat_sound_pick">Επιλέξτε ήχο</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Υπενθύμιση απάντησης</string>
     <string name="reply_reminder_text">Μην ξεχάσετε να απαντήσετε: %1$s</string>
     <string name="settings_auto_reply_title">Αυτόματη απάντηση</string>
-    <string name="settings_auto_reply_summary">Αυτόματη απάντηση στα εισερχόμενα SMS ενώ είναι ενεργοποιημένο. Οι αριθμοί υπηρεσίας και οι επαναλαμβανόμενοι αποστολείς παραλείπονται.</string>
+    <string name="settings_auto_reply_summary">Αυτόματη απάντηση στα εισερχόμενα SMS και MMS ενώ είναι ενεργοποιημένο. Οι αριθμοί υπηρεσίας και οι επαναλαμβανόμενοι αποστολείς παραλείπονται.</string>
     <string name="settings_auto_reply_text_title">Κείμενο αυτόματης απάντησης</string>
     <string name="settings_auto_reply_text_empty">Δεν έχει οριστεί</string>
     <string name="settings_auto_reply_dialog_title">Κείμενο αυτόματης απάντησης</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Δεν βρέθηκε αυτόματη δημιουργία αντιγράφων ασφαλείας στον επιλεγμένο φάκελο</string>
     <string name="storage_restore_failed">Δεν ήταν δυνατή η επαναφορά του αυτόματου αντιγράφου ασφαλείας</string>
     <string name="media_search_hint">Αναζήτηση κατά αρχείο ή συνομιλία</string>
+    <string name="chat_menu_notifications">Ειδοποιήσεις και αυτόματη απάντηση</string>
+    <string name="chat_hide_preview_title">Απόκρυψη κειμένου στις ειδοποιήσεις</string>
+    <string name="chat_auto_reply_title">Αυτόματη απάντηση σε αυτήν τη συνομιλία</string>
+    <string name="settings_amoled_title">AMOLED μαύρο</string>
+    <string name="settings_amoled_summary">Καθαρό μαύρο φόντο σε σκούρο θέμα</string>
+    <string name="scheduled_edit_sim_title">Αποστολή μέσω SIM</string>
+    <string name="scheduled_sim_via">μέσω %1$s</string>
 </resources>

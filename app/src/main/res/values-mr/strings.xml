@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">न वाचलेले संदेश</string>
     <string name="chat_jump_to_unread">न वाचलेल्या वर जा</string>
     <string name="notification_channel_chat">संदेश: %1$s</string>
-    <string name="chat_menu_sound">ध्वनी आणि कंपन</string>
     <string name="chat_sound_title">सूचना आवाज</string>
     <string name="chat_sound_default">डीफॉल्ट</string>
     <string name="chat_sound_pick">आवाज निवडा</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">रिमाइंडरला उत्तर द्या</string>
     <string name="reply_reminder_text">उत्तर द्यायला विसरू नका: %1$s</string>
     <string name="settings_auto_reply_title">स्वयं-उत्तर</string>
-    <string name="settings_auto_reply_summary">सक्षम असताना इनकमिंग एसएमएसला स्वयंचलितपणे उत्तर द्या. सेवा क्रमांक आणि पुन्हा पाठवणारे वगळले आहेत.</string>
+    <string name="settings_auto_reply_summary">सक्षम असताना इनकमिंग SMS आणि MMS ला स्वयंचलितपणे प्रत्युत्तर द्या. सेवा क्रमांक आणि पुन्हा पाठवणारे वगळले आहेत.</string>
     <string name="settings_auto_reply_text_title">स्वयं-उत्तर मजकूर</string>
     <string name="settings_auto_reply_text_empty">सेट नाही</string>
     <string name="settings_auto_reply_dialog_title">स्वयं-उत्तर मजकूर</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">निवडलेल्या फोल्डरमध्ये कोणताही स्वयं बॅकअप आढळला नाही</string>
     <string name="storage_restore_failed">स्वयं बॅकअप पुनर्संचयित करू शकलो नाही</string>
     <string name="media_search_hint">फाइल किंवा चॅटद्वारे शोधा</string>
+    <string name="chat_menu_notifications">सूचना आणि स्वयं-उत्तर</string>
+    <string name="chat_hide_preview_title">सूचनांमध्ये मजकूर लपवा</string>
+    <string name="chat_auto_reply_title">या चॅटमध्ये स्वयं-उत्तर द्या</string>
+    <string name="settings_amoled_title">AMOLED काळा</string>
+    <string name="settings_amoled_summary">गडद थीममध्ये शुद्ध काळी पार्श्वभूमी</string>
+    <string name="scheduled_edit_sim_title">सिम द्वारे पाठवा</string>
+    <string name="scheduled_sim_via">%1$s द्वारे</string>
 </resources>

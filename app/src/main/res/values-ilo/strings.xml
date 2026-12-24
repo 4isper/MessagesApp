@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Dagiti di nabasa a mensahe</string>
     <string name="chat_jump_to_unread">Lumukso iti di nabasa</string>
     <string name="notification_channel_chat">Dagiti Mensahe: %1$s</string>
-    <string name="chat_menu_sound">Uni &amp; panagdayyeg</string>
     <string name="chat_sound_title">Uri ti pakaammo</string>
     <string name="chat_sound_default">Default</string>
     <string name="chat_sound_pick">Pilien ti uni</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Palagip ti sungbat</string>
     <string name="reply_reminder_text">Dimo liplipatan ti sumungbat: %1$s</string>
     <string name="settings_auto_reply_title">Auto-reply ti sungbat</string>
-    <string name="settings_auto_reply_summary">Automatiko a sungbatan ti sumsumrek nga SMS bayat nga enable. Malaksid dagiti numero ti serbisio ken dagiti maulit-ulit a mangipatulod.</string>
+    <string name="settings_auto_reply_summary">Automatiko a sungbatan dagiti sumsumrek nga SMS ken MMS bayat nga enable. Malaksid dagiti numero ti serbisio ken dagiti maulit-ulit a mangipatulod.</string>
     <string name="settings_auto_reply_text_title">Auto-reply ti teksto</string>
     <string name="settings_auto_reply_text_empty">Saan a naikeddeng</string>
     <string name="settings_auto_reply_dialog_title">Auto-reply ti teksto</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Awan ti nasarakan nga auto backup iti napili a folder</string>
     <string name="storage_restore_failed">Saan a maisubli ti auto backup</string>
     <string name="media_search_hint">Agbirok babaen ti file wenno chat</string>
+    <string name="chat_menu_notifications">Pakaammo &amp; auto-reply</string>
+    <string name="chat_hide_preview_title">Ilemmeng ti teksto kadagiti pakaammo</string>
+    <string name="chat_auto_reply_title">Auto-reply iti daytoy a chat</string>
+    <string name="settings_amoled_title">AMOLED nangisit</string>
+    <string name="settings_amoled_summary">Puro a nangisit a background iti nasipnget a tema</string>
+    <string name="scheduled_edit_sim_title">Ipatulod babaen ti SIM</string>
+    <string name="scheduled_sim_via">babaen ti %1$s</string>
 </resources>

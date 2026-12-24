@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Talatah nu can dibaca</string>
     <string name="chat_jump_to_unread">Luncat ka can dibaca</string>
     <string name="notification_channel_chat">Talatah: %1$s</string>
-    <string name="chat_menu_sound">Sora &amp; geter</string>
     <string name="chat_sound_title">Sora béwara</string>
     <string name="chat_sound_default">Default</string>
     <string name="chat_sound_pick">Pilih sora</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Balas pangeling-ngeling</string>
     <string name="reply_reminder_text">Tong hilap ngawalon: %1$s</string>
     <string name="settings_auto_reply_title">Bales otomatis</string>
-    <string name="settings_auto_reply_summary">Otomatis ngabales SMS asup bari diaktipkeun. Nomer jasa sareng pangirim ulangan dilewatan.</string>
+    <string name="settings_auto_reply_summary">Bales otomatis kana SMS sareng MMS anu asup nalika diaktipkeun. Nomer jasa sareng pangirim ulangan dilewatan.</string>
     <string name="settings_auto_reply_text_title">Téks balesan otomatis</string>
     <string name="settings_auto_reply_text_empty">Teu diatur</string>
     <string name="settings_auto_reply_dialog_title">Téks balesan otomatis</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Teu aya cadangan otomatis dina polder anu dipilih</string>
     <string name="storage_restore_failed">Teu bisa mulangkeun cadangan otomatis</string>
     <string name="media_search_hint">Pilarian ku file atanapi obrolan</string>
+    <string name="chat_menu_notifications">Bewara &amp; balesan otomatis</string>
+    <string name="chat_hide_preview_title">Sumputkeun téks dina béwara</string>
+    <string name="chat_auto_reply_title">Bales otomatis dina obrolan ieu</string>
+    <string name="settings_amoled_title">AMOLED hideung</string>
+    <string name="settings_amoled_summary">Latar hideung murni dina téma poék</string>
+    <string name="scheduled_edit_sim_title">Kirim via SIM</string>
+    <string name="scheduled_sim_via">ngaliwatan %1$s</string>
 </resources>

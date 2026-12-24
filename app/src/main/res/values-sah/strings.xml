@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Ааҕа илик суруктар</string>
     <string name="chat_jump_to_unread">Аахыллыбатах диэки көһүү</string>
     <string name="notification_channel_chat">Суруктар: %1$s</string>
-    <string name="chat_menu_sound">Тыас уонна вибрация</string>
     <string name="chat_sound_title">Биллэрии тыаһа</string>
     <string name="chat_sound_default">Куолутунан</string>
     <string name="chat_sound_pick">Тыаһы талыҥ</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Эппиэт өйдөтүү</string>
     <string name="reply_reminder_text">Эппиэттииргин умнума: %1$s</string>
     <string name="settings_auto_reply_title">Авто-эппиэт</string>
-    <string name="settings_auto_reply_summary">Киирэр СМС-ка автоматически хоруйдаан, үлэлиир кэмигэр. Сервис нүөмэрдэрэ уонна хатылыыр ыытааччылар умнуллубуттар.</string>
+    <string name="settings_auto_reply_summary">Киирэр СМС-ка уонна ММС-ка автоматически хоруйдаан, үлэлиир кэмигэр. Сервис нүөмэрдэрэ уонна хатылыыр ыытааччылар умнуллубуттар.</string>
     <string name="settings_auto_reply_text_title">Авто-эппиэт тиэкис</string>
     <string name="settings_auto_reply_text_empty">туруоруллубатах</string>
     <string name="settings_auto_reply_dialog_title">Авто-эппиэт тиэкис</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Талыллыбыт папкаҕа автоматическай резервнай копия булуллубатах</string>
     <string name="storage_restore_failed">Авто резервнай копияны төнүннэрэр кыах суох</string>
     <string name="media_search_hint">Поиск по файлу или чату</string>
+    <string name="chat_menu_notifications">Биллэриилэр уонна автоэппиэт</string>
+    <string name="chat_hide_preview_title">Биллэриигэ тиэкис кистиир</string>
+    <string name="chat_auto_reply_title">Бу чатка автоответ</string>
+    <string name="settings_amoled_title">AMOLED хара</string>
+    <string name="settings_amoled_summary">Хараҥа тиэмэҕэ ыраас хара фон</string>
+    <string name="scheduled_edit_sim_title">Симканан ыыт</string>
+    <string name="scheduled_sim_via">%1$s нөҥүө</string>
 </resources>

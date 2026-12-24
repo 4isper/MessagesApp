@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Naizlaseitys zinis .</string>
     <string name="chat_jump_to_unread">Pōrlēkt iz naskaiteitū .</string>
     <string name="notification_channel_chat">Ziņuojumi: %1$s</string>
-    <string name="chat_menu_sound">Skaņa i vibracejis</string>
     <string name="chat_sound_title">Paziņuojuma skaņa .</string>
     <string name="chat_sound_default">Nūklusejums</string>
     <string name="chat_sound_pick">Izvēlētīs skaņu .</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Atbiļdis atguodynuojums .</string>
     <string name="reply_reminder_text">Naaizmierstit atbiļdēt: %1$s</string>
     <string name="settings_auto_reply_title">Automatiskuo atbiļde</string>
-    <string name="settings_auto_reply_summary">Automatiski atbiļdēt iz īnuokūšajim SMS, cikom tys ir īspējuots. Pakalpuojuma numuri i atkuortuotī syuteituoji teik izlaisti.</string>
+    <string name="settings_auto_reply_summary">Automatiski atbiļdēt iz īnuokūšajim SMS i MMS, cikom tys ir īspējuots. Pakalpuojuma numuri i atkuortuotī syuteituoji teik izlaisti.</string>
     <string name="settings_auto_reply_text_title">Automatiskuos atbiļdis teksts</string>
     <string name="settings_auto_reply_text_empty">Nav īkuortuots .</string>
     <string name="settings_auto_reply_dialog_title">Automatiskuos atbiļdis teksts</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">100 doc#1281 Izvālātajā mapē nav atrosta automātiskuo dubliešona .</string>
     <string name="storage_restore_failed">100 doc#1159 Navarēja atjaunuot automātiskū dubliejumu .</string>
     <string name="media_search_hint">Meklēt piec faila voi čata .</string>
+    <string name="chat_menu_notifications">Paziņuojumi i automatiskuo atbiļde</string>
+    <string name="chat_hide_preview_title">Slēpt tekstu paziņōjumūs .</string>
+    <string name="chat_auto_reply_title">Automatiski atbiļdēt itymā čatā .</string>
+    <string name="settings_amoled_title">AMOLED malns .</string>
+    <string name="settings_amoled_summary">Teirs malns fons tymsā temā .</string>
+    <string name="scheduled_edit_sim_title">Syuteit caur SIM karti .</string>
+    <string name="scheduled_sim_via">caur %1$s</string>
 </resources>

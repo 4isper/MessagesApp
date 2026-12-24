@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Непрочетени съобщения</string>
     <string name="chat_jump_to_unread">Преминаване към непрочетени</string>
     <string name="notification_channel_chat">Съобщения: %1$s</string>
-    <string name="chat_menu_sound">Звук и вибрация</string>
     <string name="chat_sound_title">Звук за известяване</string>
     <string name="chat_sound_default">По подразбиране</string>
     <string name="chat_sound_pick">Изберете звук</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Напомняне за отговор</string>
     <string name="reply_reminder_text">Не забравяйте да отговорите: %1$s</string>
     <string name="settings_auto_reply_title">Автоматичен отговор</string>
-    <string name="settings_auto_reply_summary">Автоматично отговаряне на входящи SMS, докато е активирано. Сервизните номера и повторните податели се пропускат.</string>
+    <string name="settings_auto_reply_summary">Автоматично отговаряне на входящи SMS и MMS, докато е активирано. Сервизните номера и повторните податели се пропускат.</string>
     <string name="settings_auto_reply_text_title">Текст за автоматичен отговор</string>
     <string name="settings_auto_reply_text_empty">Не е зададено</string>
     <string name="settings_auto_reply_dialog_title">Текст за автоматичен отговор</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Няма намерено автоматично архивиране в избраната папка</string>
     <string name="storage_restore_failed">Автоматичното архивиране не можа да се възстанови</string>
     <string name="media_search_hint">Търсене по файл или чат</string>
+    <string name="chat_menu_notifications">Известия и автоматичен отговор</string>
+    <string name="chat_hide_preview_title">Скриване на текста в известията</string>
+    <string name="chat_auto_reply_title">Автоматичен отговор в този чат</string>
+    <string name="settings_amoled_title">AMOLED черен</string>
+    <string name="settings_amoled_summary">Чист черен фон в тъмна тема</string>
+    <string name="scheduled_edit_sim_title">Изпращане чрез SIM</string>
+    <string name="scheduled_sim_via">чрез %1$s</string>
 </resources>

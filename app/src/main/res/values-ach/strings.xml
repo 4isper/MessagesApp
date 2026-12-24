@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">kwena ma pwod pe ki kwano</string>
     <string name="chat_jump_to_unread">Cet kama pe ki kwano</string>
     <string name="notification_channel_chat">Lok: %1$s</string>
-    <string name="chat_menu_sound">Dwon ki yeng yeng</string>
     <string name="chat_sound_title">Dwon me ngec</string>
     <string name="chat_sound_default">Kit ma bino kwede</string>
     <string name="chat_sound_pick">Yer dwan</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Lagam me poyo wic</string>
     <string name="reply_reminder_text">Pe iwil me gamo: %1$s</string>
     <string name="settings_auto_reply_title">Lagam piri keni</string>
-    <string name="settings_auto_reply_summary">Gamo SMS ma bino oyot nongo tye ka tic. Namba me tic ki dano ma gi cwalo jami ni gi kato woko.</string>
+    <string name="settings_auto_reply_summary">Gam SMS ki MMS ma bino oyot nongo tye ka tic. Namba me tic ki dano ma gi cwalo jami ni gi kato woko.</string>
     <string name="settings_auto_reply_text_title">Coc ma ki gamo piri keni</string>
     <string name="settings_auto_reply_text_empty">Pe ki keto</string>
     <string name="settings_auto_reply_dialog_title">Coc ma ki gamo piri keni</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Pe ki nongo gin mo ma ki gwoko i folda ma ki yero ni</string>
     <string name="storage_restore_failed">Pi twero dwoko cen gin ma ki gwoko ni</string>
     <string name="media_search_hint">Yeny ki i karatac onyo lok</string>
+    <string name="chat_menu_notifications">Ngec ki lagam ma otiime piire kene</string>
+    <string name="chat_hide_preview_title">Kano coc i lok me ngec</string>
+    <string name="chat_auto_reply_title">Lagam piri keni i lok man</string>
+    <string name="settings_amoled_title">AMOLED macol</string>
+    <string name="settings_amoled_summary">Gin macol ma ki ngeyo i ngeye macol</string>
+    <string name="scheduled_edit_sim_title">Cwal ki SIM</string>
+    <string name="scheduled_sim_via">ki %1$s</string>
 </resources>

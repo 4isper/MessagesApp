@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Ongeleze beriechte</string>
     <string name="chat_jump_to_unread">Gaon nao ongeleze</string>
     <string name="notification_channel_chat">Berichte: %1$s</string>
-    <string name="chat_menu_sound">Geluid &amp; vibratie</string>
     <string name="chat_sound_title">Meldinggeluid</string>
     <string name="chat_sound_default">Sjtandaard</string>
     <string name="chat_sound_pick">Kies geluid</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Antwoord herinnering</string>
     <string name="reply_reminder_text">Vergeet neet te antwoorde: %1$s</string>
     <string name="settings_auto_reply_title">Automatisch antwoord</string>
-    <string name="settings_auto_reply_summary">Beantwoord automatisch op binnekommende SMS’s onderwieles dat ‘t is ingeschakeld. Servicenummers en herhaolde zenders weure euvergeslaon.</string>
+    <string name="settings_auto_reply_summary">Antwoorde automatisch op binnekommende SMS en MMS onderwieles ze ingeschakeld zien. Servicenummers en herhaolde zenders weure euvergeslaon.</string>
     <string name="settings_auto_reply_text_title">Auto-antwoordteks</string>
     <string name="settings_auto_reply_text_empty">Neet ingesteld</string>
     <string name="settings_auto_reply_dialog_title">Auto-antwoordteks</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Geen automatische reservekopie gevoonde in de geselecteerde map</string>
     <string name="storage_restore_failed">Kon de automatische reservekopie neet hersjtèlle</string>
     <string name="media_search_hint">Zoek per bestand of chat</string>
+    <string name="chat_menu_notifications">Meldingen &amp; auto-antwoord</string>
+    <string name="chat_hide_preview_title">Teks in meldinge verberge</string>
+    <string name="chat_auto_reply_title">Antwoord automatisch in deze chat</string>
+    <string name="settings_amoled_title">AMOLED zwart</string>
+    <string name="settings_amoled_summary">Pure zwarte achtergroond in doonker thema</string>
+    <string name="scheduled_edit_sim_title">Stuur via SIM</string>
+    <string name="scheduled_sim_via">via %1$s</string>
 </resources>

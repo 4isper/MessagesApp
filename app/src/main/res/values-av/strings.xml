@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">ЦӀаличӀел лъазабиял</string>
     <string name="chat_jump_to_unread">ЦӀаличӀеб бакӀалде кӀанцӀи</string>
     <string name="notification_channel_chat">Хабарал: %1$s</string>
-    <string name="chat_menu_sound">Гьаракь ва вибрация</string>
     <string name="chat_sound_title">Уведомление гьаракь .</string>
     <string name="chat_sound_default">КьунгутӀи</string>
     <string name="chat_sound_pick">Гьаракь тӀаса бищи .</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Жаваб ракӀалде щвезабулеб</string>
     <string name="reply_reminder_text">КӀочонге жаваб кьезе: %1$s</string>
     <string name="settings_auto_reply_title">Автоматияб жаваб</string>
-    <string name="settings_auto_reply_summary">Автоматически отвечать на входящие СМС, пока включен. Сервисалъул номерал ва такрар гьарулел ритӀулел чагӀи риччалел руго.</string>
+    <string name="settings_auto_reply_summary">Автоматически отвечать на входящие СМС и ММС, пока включен. Сервисалъул номерал ва такрар гьарулел ритӀулел чагӀи риччалел руго.</string>
     <string name="settings_auto_reply_text_title">Автоматияб жаваб кьолеб текст</string>
     <string name="settings_auto_reply_text_empty">Не установлено</string>
     <string name="settings_auto_reply_dialog_title">Автоматияб жаваб кьолеб текст</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Автоматияб резервалъулаб копия батичӀо тӀаса бищараб папкаялда</string>
     <string name="storage_restore_failed">Автоматияб резервалъулаб копия цӀигьабизе кӀвечӀо</string>
     <string name="media_search_hint">Поиск по файлу или чат</string>
+    <string name="chat_menu_notifications">Уведомления ва автоматияб жаваб</string>
+    <string name="chat_hide_preview_title">Скрыть текст в уведомлениях</string>
+    <string name="chat_auto_reply_title">Автоответ в этом чате</string>
+    <string name="settings_amoled_title">АМОЛЕД чӀегӀераб</string>
+    <string name="settings_amoled_summary">БацӀцӀадаб чӀегӀераб фон бецӀаб темаялда</string>
+    <string name="scheduled_edit_sim_title">БитӀе SIM-картаялдасан</string>
+    <string name="scheduled_sim_via">%1$s нухдасан</string>
 </resources>

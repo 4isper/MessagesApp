@@ -2,6 +2,7 @@ package com.m4isper.messagesapp.ui.theme
 
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
+import androidx.compose.material3.ColorScheme
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.dynamicDarkColorScheme
@@ -91,14 +92,29 @@ private val LightColorScheme =
         scrim = ScrimLight,
     )
 
+/** Заменяет фоны тёмной схемы на чистый чёрный: экономит батарею на AMOLED и убирает подсветку. */
+private fun ColorScheme.amoledBlack(): ColorScheme =
+    copy(
+        background = AmoledBackground,
+        surface = AmoledBackground,
+        surfaceDim = AmoledBackground,
+        surfaceContainerLowest = AmoledBackground,
+        surfaceContainerLow = AmoledSurfaceLow,
+        surfaceContainer = AmoledSurface,
+        surfaceContainerHigh = AmoledSurfaceHigh,
+        surfaceContainerHighest = AmoledSurfaceHighest,
+        surfaceBright = AmoledSurfaceBright,
+    )
+
 @Composable
 fun MessagesAppTheme(
     darkTheme: Boolean = isSystemInDarkTheme(),
     // Dynamic color is available on Android 12+
     dynamicColor: Boolean = true,
+    amoledBlack: Boolean = false,
     content: @Composable () -> Unit,
 ) {
-    val colorScheme =
+    val baseScheme =
         when {
             dynamicColor && Build.VERSION.SDK_INT >= Build.VERSION_CODES.S -> {
                 val context = LocalContext.current
@@ -108,6 +124,7 @@ fun MessagesAppTheme(
             darkTheme -> DarkColorScheme
             else -> LightColorScheme
         }
+    val colorScheme = if (darkTheme && amoledBlack) baseScheme.amoledBlack() else baseScheme
 
     CompositionLocalProvider(LocalSpacing provides Spacing()) {
         MaterialTheme(

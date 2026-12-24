@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Ote ma pok osomo</string>
     <string name="chat_jump_to_unread">Dhi nyaka ma pok osomo</string>
     <string name="notification_channel_chat">Oboke: %1$s</string>
-    <string name="chat_menu_sound">Duol kod yiengni</string>
     <string name="chat_sound_title">Duol mar lendo</string>
     <string name="chat_sound_default">Rem timo</string>
     <string name="chat_sound_pick">Yier dwol</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Duoko paro</string>
     <string name="reply_reminder_text">Okidwar dwoko: %1$s</string>
     <string name="settings_auto_reply_title">Duoko owuon</string>
-    <string name="settings_auto_reply_summary">Dwoko SMS mabiro giwegi ka oseketgi. Namba mag tijno kod jogo ma orogi kendo ok ondiki.</string>
+    <string name="settings_auto_reply_summary">Dwoko SMS kod MMS mabiro owuon ka oseketgi. Namba mag tijno kod jogo ma orogi kendo ok ondiki.</string>
     <string name="settings_auto_reply_text_title">Ndiko mar duoko owuon</string>
     <string name="settings_auto_reply_text_empty">Ok oket</string>
     <string name="settings_auto_reply_dialog_title">Ndiko mar duoko owuon</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Onge bekap ma yudore e folda moyier</string>
     <string name="storage_restore_failed">Ok nyal duoko bekap mar otoma</string>
     <string name="media_search_hint">Many ka itiyo gi fail kata mbaka</string>
+    <string name="chat_menu_notifications">Ong\'eyo kod duoko owuon</string>
+    <string name="chat_hide_preview_title">Pando weche e lendo</string>
+    <string name="chat_auto_reply_title">Duoko owuon e mbaka ni</string>
+    <string name="settings_amoled_title">AMOLED marateng\'</string>
+    <string name="settings_amoled_summary">Bakon marateng\' maler ei theme marateng\'</string>
+    <string name="scheduled_edit_sim_title">Oor kokalo kuom SIM</string>
+    <string name="scheduled_sim_via">kokalo kuom %1$s</string>
 </resources>

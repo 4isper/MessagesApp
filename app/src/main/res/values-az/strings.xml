@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Oxunmamış mesajlar</string>
     <string name="chat_jump_to_unread">Oxunmamışa keçin</string>
     <string name="notification_channel_chat">Mesajlar: %1$s</string>
-    <string name="chat_menu_sound">Səs və vibrasiya</string>
     <string name="chat_sound_title">Bildiriş səsi</string>
     <string name="chat_sound_default">Defolt</string>
     <string name="chat_sound_pick">Səs seçin</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Xatırlatmaya cavab verin</string>
     <string name="reply_reminder_text">Cavab verməyi unutmayın: %1$s</string>
     <string name="settings_auto_reply_title">Avtomatik cavab</string>
-    <string name="settings_auto_reply_summary">Aktiv olduqda daxil olan SMS-lərə avtomatik cavab verin. Xidmət nömrələri və təkrar göndərənlər atlanır.</string>
+    <string name="settings_auto_reply_summary">Aktiv olduqda daxil olan SMS və MMS-lərə avtomatik cavab verin. Xidmət nömrələri və təkrar göndərənlər atlanır.</string>
     <string name="settings_auto_reply_text_title">Avtomatik cavab mətni</string>
     <string name="settings_auto_reply_text_empty">Qurulmayıb</string>
     <string name="settings_auto_reply_dialog_title">Avtomatik cavab mətni</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Seçilmiş qovluqda avtomatik yedəkləmə tapılmadı</string>
     <string name="storage_restore_failed">Avtomatik yedəkləməni bərpa etmək mümkün olmadı</string>
     <string name="media_search_hint">Fayl və ya söhbətlə axtarın</string>
+    <string name="chat_menu_notifications">Bildirişlər və avtomatik cavab</string>
+    <string name="chat_hide_preview_title">Bildirişlərdə mətni gizlədin</string>
+    <string name="chat_auto_reply_title">Bu çatda avtomatik cavab verin</string>
+    <string name="settings_amoled_title">AMOLED qara</string>
+    <string name="settings_amoled_summary">Qaranlıq temada təmiz qara fon</string>
+    <string name="scheduled_edit_sim_title">SİM vasitəsilə göndərin</string>
+    <string name="scheduled_sim_via">%1$s vasitəsilə</string>
 </resources>

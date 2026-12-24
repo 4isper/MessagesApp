@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Tin nhắn chưa đọc</string>
     <string name="chat_jump_to_unread">Chuyển đến chưa đọc</string>
     <string name="notification_channel_chat">Tin nhắn: %1$s</string>
-    <string name="chat_menu_sound">Âm thanh và độ rung</string>
     <string name="chat_sound_title">Âm thanh thông báo</string>
     <string name="chat_sound_default">Mặc định</string>
     <string name="chat_sound_pick">Chọn âm thanh</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Lời nhắc trả lời</string>
     <string name="reply_reminder_text">Đừng quên trả lời: %1$s</string>
     <string name="settings_auto_reply_title">Tự động trả lời</string>
-    <string name="settings_auto_reply_summary">Tự động trả lời tin nhắn SMS đến khi được bật. Số dịch vụ và người gửi lặp lại bị bỏ qua.</string>
+    <string name="settings_auto_reply_summary">Tự động trả lời tin nhắn SMS và MMS đến khi được bật. Số dịch vụ và người gửi lặp lại bị bỏ qua.</string>
     <string name="settings_auto_reply_text_title">Văn bản trả lời tự động</string>
     <string name="settings_auto_reply_text_empty">Chưa đặt</string>
     <string name="settings_auto_reply_dialog_title">Văn bản trả lời tự động</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Không tìm thấy bản sao lưu tự động trong thư mục đã chọn</string>
     <string name="storage_restore_failed">Không thể khôi phục bản sao lưu tự động</string>
     <string name="media_search_hint">Tìm kiếm theo tập tin hoặc trò chuyện</string>
+    <string name="chat_menu_notifications">Thông báo và trả lời tự động</string>
+    <string name="chat_hide_preview_title">Ẩn văn bản trong thông báo</string>
+    <string name="chat_auto_reply_title">Tự động trả lời trong cuộc trò chuyện này</string>
+    <string name="settings_amoled_title">AMOLED màu đen</string>
+    <string name="settings_amoled_summary">Nền đen thuần khiết trong chủ đề tối</string>
+    <string name="scheduled_edit_sim_title">Gửi qua SIM</string>
+    <string name="scheduled_sim_via">qua %1$s</string>
 </resources>

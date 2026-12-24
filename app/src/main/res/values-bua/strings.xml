@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Уншагдаагүй мэдээсэлнүүд</string>
     <string name="chat_jump_to_unread">Уншагдаагүй руу орохо</string>
     <string name="notification_channel_chat">Захидалнууд: %1$s</string>
-    <string name="chat_menu_sound">Абяан ба чичиргэ</string>
     <string name="chat_sound_title">Мэдүүлгын абяан</string>
     <string name="chat_sound_default">Үгы байдал</string>
     <string name="chat_sound_pick">Абяа шэлэхэ</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Харюу һануулга</string>
     <string name="reply_reminder_text">Харюу үгэхэеэ бү мартагты: %1$s</string>
     <string name="settings_auto_reply_title">Авто-харюу</string>
-    <string name="settings_auto_reply_summary">Идэбхитэй байхадаа орожо ерэһэн SMS-үүдтэ автоматаар харюу үгэхэ. Үйлэшэлгын дугаарнууд ба дабтаһан эльгээгшэд алгасаһан байна.</string>
+    <string name="settings_auto_reply_summary">Идэвхжүүлһэн байхадаа орожо ерэһэн SMS болон MMS-үүдтэ автоматаар харюу үгэхэ. Үйлэшэлгын дугаарнууд ба дабтаһан эльгээгшэд алгасаһан байна.</string>
     <string name="settings_auto_reply_text_title">Авто-харюугай текст</string>
     <string name="settings_auto_reply_text_empty">Тогтоогүй</string>
     <string name="settings_auto_reply_dialog_title">Авто-харюугай текст</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Шэлэгдэhэн папка соо автомат нөөсэ олдоогүй</string>
     <string name="storage_restore_failed">Автомат нөөсэлэлгэ һэргээжэ шадаагүй</string>
     <string name="media_search_hint">Файл гү, али чатаар бэдэрхэ</string>
+    <string name="chat_menu_notifications">Мэдэгдэлнүүд ба автомат харюу</string>
+    <string name="chat_hide_preview_title">Мэдэгдэлнүүд соо текст нюуха</string>
+    <string name="chat_auto_reply_title">Энэ чат соо автомат харюу</string>
+    <string name="settings_amoled_title">AMOLED хара</string>
+    <string name="settings_amoled_summary">Хара сэдэбтэ сэбэр хара үнгэтэй</string>
+    <string name="scheduled_edit_sim_title">SIM-картаар эльгээхэ</string>
+    <string name="scheduled_sim_via">%1$s дамжуулан</string>
 </resources>

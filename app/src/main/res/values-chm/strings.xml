@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Луддымо серыш-влак</string>
     <string name="chat_jump_to_unread">Луддымо деке куснаш</string>
     <string name="notification_channel_chat">Увер-влак: %1$s</string>
-    <string name="chat_menu_sound">Йӱк да вибраций</string>
     <string name="chat_sound_title">Увертарымаш йӱк</string>
     <string name="chat_sound_default">Экшык</string>
     <string name="chat_sound_pick">Йӱкым ойырен налза</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Вашмут ушештарымаш</string>
     <string name="reply_reminder_text">Вашмутым пуаш ида мондо: %1$s</string>
     <string name="settings_auto_reply_title">Автоматически вашмут</string>
-    <string name="settings_auto_reply_summary">Пурышо SMS-лан вашмутым пуымо годым автоматически вашмутым пуыза. Сервис номер-влак да угыч колтышо-влак ӧрдыжкӧ лектыныт.</string>
+    <string name="settings_auto_reply_summary">Пурышо SMS ден MMS-лан вашмутым пуымо годым автоматически вашмутым пуыза. Сервис номер-влак да угыч колтышо-влак ӧрдыжкӧ лектыныт.</string>
     <string name="settings_auto_reply_text_title">Автоматически вашмутым пуышо текст</string>
     <string name="settings_auto_reply_text_empty">шындыме огыл</string>
     <string name="settings_auto_reply_dialog_title">Автоматически вашмутым пуышо текст</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Ойырен налме папкыште автоматический резервный копий уке</string>
     <string name="storage_restore_failed">Автоматический резервный копийым пӧртылтен кертын огыл</string>
     <string name="media_search_hint">Файл але тототлымвер почеш кычалаш</string>
+    <string name="chat_menu_notifications">Увертарымаш да автоматический вашмут</string>
+    <string name="chat_hide_preview_title">Увертарымашлаште текстым шылташ</string>
+    <string name="chat_auto_reply_title">Тиде тототлымверыште автоматически вашмут</string>
+    <string name="settings_amoled_title">AMOLED шем</string>
+    <string name="settings_amoled_summary">Пычкемыш теме дене ару шем фон</string>
+    <string name="scheduled_edit_sim_title">SIM гоч колташ</string>
+    <string name="scheduled_sim_via">%1$s гоч</string>
 </resources>

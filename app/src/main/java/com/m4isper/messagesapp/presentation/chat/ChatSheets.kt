@@ -17,7 +17,9 @@ import androidx.compose.material.icons.filled.Image
 import androidx.compose.material.icons.filled.Mic
 import androidx.compose.material.icons.filled.Notifications
 import androidx.compose.material.icons.filled.PhotoCamera
+import androidx.compose.material.icons.filled.Quickreply
 import androidx.compose.material.icons.filled.Vibration
+import androidx.compose.material.icons.filled.VisibilityOff
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
@@ -334,17 +336,21 @@ private fun ScheduleOption(
 private val SHEET_LIST_MAX_HEIGHT = 420.dp
 private const val HOUR_MS = 60 * 60 * 1000L
 
-/** Лист звука и вибрации уведомлений открытого диалога. */
+/** Лист уведомлений открытого диалога: звук, вибрация, превью, автоответ и беззвучный режим. */
 @Composable
 fun ChatSoundSheet(
     soundLabel: String,
     hasCustomSound: Boolean,
     vibration: Boolean,
+    hidePreview: Boolean,
+    autoReply: Boolean,
     muted: Boolean,
     muteUntilMillis: Long,
     onPickSound: () -> Unit,
     onResetSound: () -> Unit,
     onVibrationChange: (Boolean) -> Unit,
+    onHidePreviewChange: (Boolean) -> Unit,
+    onAutoReplyChange: (Boolean) -> Unit,
     onMuteOff: () -> Unit,
     onMuteFor: (Long) -> Unit,
     onMuteForever: () -> Unit,
@@ -356,7 +362,7 @@ fun ChatSoundSheet(
         modifier = Modifier.testTag("chat_sound_sheet"),
     ) {
         Text(
-            text = stringResource(R.string.chat_menu_sound),
+            text = stringResource(R.string.chat_menu_notifications),
             style = MaterialTheme.typography.titleLarge,
         )
         Row(
@@ -396,27 +402,27 @@ fun ChatSoundSheet(
                 Text(stringResource(R.string.chat_sound_reset))
             }
         }
-        Row(
-            modifier = Modifier.fillMaxWidth().padding(vertical = spacing.s),
-            verticalAlignment = Alignment.CenterVertically,
-        ) {
-            Icon(
-                imageVector = Icons.Filled.Vibration,
-                contentDescription = null,
-                tint = MaterialTheme.colorScheme.onSurfaceVariant,
-                modifier = Modifier.padding(end = spacing.s),
-            )
-            Text(
-                text = stringResource(R.string.chat_vibration_title),
-                style = MaterialTheme.typography.bodyLarge,
-                modifier = Modifier.weight(1f),
-            )
-            Switch(
-                checked = vibration,
-                onCheckedChange = onVibrationChange,
-                modifier = Modifier.testTag("chat_vibration_switch"),
-            )
-        }
+        ChatSwitchRow(
+            icon = Icons.Filled.Vibration,
+            label = stringResource(R.string.chat_vibration_title),
+            checked = vibration,
+            onCheckedChange = onVibrationChange,
+            testTag = "chat_vibration_switch",
+        )
+        ChatSwitchRow(
+            icon = Icons.Filled.VisibilityOff,
+            label = stringResource(R.string.chat_hide_preview_title),
+            checked = hidePreview,
+            onCheckedChange = onHidePreviewChange,
+            testTag = "chat_hide_preview_switch",
+        )
+        ChatSwitchRow(
+            icon = Icons.Filled.Quickreply,
+            label = stringResource(R.string.chat_auto_reply_title),
+            checked = autoReply,
+            onCheckedChange = onAutoReplyChange,
+            testTag = "chat_auto_reply_switch",
+        )
         Text(
             text = stringResource(R.string.chat_mute_title),
             style = MaterialTheme.typography.titleSmall,
@@ -447,6 +453,39 @@ fun ChatSoundSheet(
                 }
             }
         }
+    }
+}
+
+/** Строка листа чата с иконкой, подписью и переключателем. */
+@Composable
+private fun ChatSwitchRow(
+    icon: ImageVector,
+    label: String,
+    checked: Boolean,
+    onCheckedChange: (Boolean) -> Unit,
+    testTag: String,
+) {
+    val spacing = LocalSpacing.current
+    Row(
+        modifier = Modifier.fillMaxWidth().padding(vertical = spacing.s),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Icon(
+            imageVector = icon,
+            contentDescription = null,
+            tint = MaterialTheme.colorScheme.onSurfaceVariant,
+            modifier = Modifier.padding(end = spacing.s),
+        )
+        Text(
+            text = label,
+            style = MaterialTheme.typography.bodyLarge,
+            modifier = Modifier.weight(1f),
+        )
+        Switch(
+            checked = checked,
+            onCheckedChange = onCheckedChange,
+            modifier = Modifier.testTag(testTag),
+        )
     }
 }
 

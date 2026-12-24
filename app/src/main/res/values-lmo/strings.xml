@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Messagg minga lètt</string>
     <string name="chat_jump_to_unread">Salta a minga lett</string>
     <string name="notification_channel_chat">Messaj: %1$s</string>
-    <string name="chat_menu_sound">Son e vibraziun</string>
     <string name="chat_sound_title">Son de notifikaziun</string>
     <string name="chat_sound_default">Predefinid</string>
     <string name="chat_sound_pick">Scegli el son</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Rispund a ricord</string>
     <string name="reply_reminder_text">Desmentega-t de rispundè: %1$s</string>
     <string name="settings_auto_reply_title">Risposta automatica</string>
-    <string name="settings_auto_reply_summary">Rispund automaticamente ai SMS che rivan menter l’è abilì. I numer de servizi e i mittent ripetù sun saltà.</string>
+    <string name="settings_auto_reply_summary">Rispund en mod automatich ai SMS e ai MMS che rivan menter l’è abilì. I numer de servizi e i mittent ripetù sun saltà.</string>
     <string name="settings_auto_reply_text_title">Test de risposta automatica</string>
     <string name="settings_auto_reply_text_empty">Minga impostà</string>
     <string name="settings_auto_reply_dialog_title">Test de risposta automatica</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Nissun backup automatich truvà in de la cartella seleziunada</string>
     <string name="storage_restore_failed">Pudeva minga restaurar el backup automatich</string>
     <string name="media_search_hint">Cerca per file o chat</string>
+    <string name="chat_menu_notifications">Notificaziun e risposta automatich</string>
+    <string name="chat_hide_preview_title">Ascünd el test in di notificaziun</string>
+    <string name="chat_auto_reply_title">Risposta automaticamente in questa chat</string>
+    <string name="settings_amoled_title">nero AMOLED</string>
+    <string name="settings_amoled_summary">Sfond neger pur in tema scüro</string>
+    <string name="scheduled_edit_sim_title">Invia tramite SIM</string>
+    <string name="scheduled_sim_via">travers %1$s</string>
 </resources>

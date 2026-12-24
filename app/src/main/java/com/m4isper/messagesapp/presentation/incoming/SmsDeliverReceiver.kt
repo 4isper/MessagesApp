@@ -108,7 +108,7 @@ class SmsDeliverReceiver : BroadcastReceiver() {
         // Открытую переписку не уведомляем: она уже на экране и будет прочитана.
         // Автоархивируемые по правилу сообщения тоже не будят и не получают автоответ.
         if (!chatOpen && !archiveByRule) {
-            runCatching { graph.autoReply(sms.threadId, sms.address, sms.body) }
+            runCatching { graph.autoReply(sms.threadId, sms.address, sms.body, sms.subscriptionId) }
             if (settings.notificationsEnabled) notifyAbout(application, sms, settings)
         }
     }
@@ -123,8 +123,11 @@ class SmsDeliverReceiver : BroadcastReceiver() {
         val flags = graph.observeConversationFlags().first()
         // Отложенный чат молчит до срока: сообщения копятся в провайдере и счётчике.
         if (flags.isSnoozed(sms.threadId)) return
-        // Закрытый чат не показывает отправителя и текст в шторке, пока не введён PIN.
-        val hideContent = graph.observeSecurity().first().hideNotificationPreviews || flags.isLocked(sms.threadId)
+        // Закрытый чат или чат со скрытым превью не показывает отправителя и текст в шторке.
+        val hideContent =
+            graph.observeSecurity().first().hideNotificationPreviews ||
+                flags.isLocked(sms.threadId) ||
+                flags.hidesPreview(sms.threadId)
         IncomingSmsNotifier.notifyIncoming(
             context = application,
             threadId = sms.threadId,

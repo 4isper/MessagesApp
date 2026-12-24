@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">படிக்காத செய்திகள்</string>
     <string name="chat_jump_to_unread">படிக்காத நிலைக்கு செல்லவும்</string>
     <string name="notification_channel_chat">செய்திகள்: %1$s</string>
-    <string name="chat_menu_sound">ஒலி &amp; அதிர்வு</string>
     <string name="chat_sound_title">அறிவிப்பு ஒலி</string>
     <string name="chat_sound_default">இயல்புநிலை</string>
     <string name="chat_sound_pick">ஒலியைத் தேர்ந்தெடுக்கவும்</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">பதில் நினைவூட்டல்</string>
     <string name="reply_reminder_text">பதிலளிக்க மறக்காதீர்கள்: %1$s</string>
     <string name="settings_auto_reply_title">தானியங்கு பதில்</string>
-    <string name="settings_auto_reply_summary">இயக்கப்பட்டிருக்கும் போது உள்வரும் SMSக்குத் தானாகப் பதிலளிக்கவும். சேவை எண்கள் மற்றும் மீண்டும் அனுப்புபவர்கள் தவிர்க்கப்பட்டுள்ளனர்.</string>
+    <string name="settings_auto_reply_summary">இயக்கப்பட்டிருக்கும் போது உள்வரும் SMS மற்றும் MMSக்கு தானாகவே பதிலளிக்கவும். சேவை எண்கள் மற்றும் மீண்டும் அனுப்புபவர்கள் தவிர்க்கப்பட்டுள்ளனர்.</string>
     <string name="settings_auto_reply_text_title">தானியங்கு பதில் உரை</string>
     <string name="settings_auto_reply_text_empty">அமைக்கப்படவில்லை</string>
     <string name="settings_auto_reply_dialog_title">தானியங்கு பதில் உரை</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">தேர்ந்தெடுக்கப்பட்ட கோப்புறையில் தானியங்கு காப்புப்பிரதி இல்லை</string>
     <string name="storage_restore_failed">தானியங்கு காப்புப்பிரதியை மீட்டெடுக்க முடியவில்லை</string>
     <string name="media_search_hint">கோப்பு அல்லது அரட்டை மூலம் தேடவும்</string>
+    <string name="chat_menu_notifications">அறிவிப்புகள் &amp; தானியங்கு பதில்</string>
+    <string name="chat_hide_preview_title">அறிவிப்புகளில் உரையை மறைக்கவும்</string>
+    <string name="chat_auto_reply_title">இந்த அரட்டையில் தானியங்கு பதில்</string>
+    <string name="settings_amoled_title">AMOLED கருப்பு</string>
+    <string name="settings_amoled_summary">இருண்ட தீமில் தூய கருப்பு பின்னணி</string>
+    <string name="scheduled_edit_sim_title">சிம் மூலம் அனுப்பவும்</string>
+    <string name="scheduled_sim_via">%1$s வழியாக</string>
 </resources>

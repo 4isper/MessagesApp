@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Rel rih lomi cakuat</string>
     <string name="chat_jump_to_unread">rel rih lomi ah zuang</string>
     <string name="notification_channel_chat">Cakuat: %1$s</string>
-    <string name="chat_menu_sound">Aw le hninhnak</string>
     <string name="chat_sound_title">Theihternak aw</string>
     <string name="chat_sound_default">Tlolh</string>
     <string name="chat_sound_pick">Aw kha thim</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Lehnak theihternak</string>
     <string name="reply_reminder_text">Leh philh hlah: %1$s</string>
     <string name="settings_auto_reply_title">Mah tein lehnak</string>
-    <string name="settings_auto_reply_summary">A on lio ah a lutmi SMS kha amah tein leh. Riantuannak nambar le a kuat tthanmi hna cu an hlonh hna.</string>
+    <string name="settings_auto_reply_summary">A on lio ah a lutmi SMS le MMS kha amah tein leh. Riantuannak nambar le a kuat tthanmi hna cu an hlonh hna.</string>
     <string name="settings_auto_reply_text_title">Mah tein lehnak cakuat</string>
     <string name="settings_auto_reply_text_empty">A um lo</string>
     <string name="settings_auto_reply_dialog_title">Mah tein lehnak cakuat</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Thimmi folder ah mah tein backup tuahmi a um lo</string>
     <string name="storage_restore_failed">Mah tein backup tuah tthan khawh a si lo</string>
     <string name="media_search_hint">File asiloah chat in kawl</string>
+    <string name="chat_menu_notifications">Theihternak le mah tein lehnak</string>
+    <string name="chat_hide_preview_title">Theihternak ah cafang thuh</string>
+    <string name="chat_auto_reply_title">Hi chat ah hin mah tein lehnak tuah</string>
+    <string name="settings_amoled_title">AMOLED sen</string>
+    <string name="settings_amoled_summary">Muihnak theme ah a senmi hnulei</string>
+    <string name="scheduled_edit_sim_title">SIM in kuat</string>
+    <string name="scheduled_sim_via">%1$s hmangin</string>
 </resources>

@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">읽지 않은 메시지</string>
     <string name="chat_jump_to_unread">읽지 않은 항목으로 이동</string>
     <string name="notification_channel_chat">메시지: %1$s</string>
-    <string name="chat_menu_sound">소리 및 진동</string>
     <string name="chat_sound_title">알림음</string>
     <string name="chat_sound_default">기본</string>
     <string name="chat_sound_pick">소리 선택</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">답장 알림</string>
     <string name="reply_reminder_text">답장하는 것을 잊지 마세요: %1$s</string>
     <string name="settings_auto_reply_title">자동 응답</string>
-    <string name="settings_auto_reply_summary">활성화된 동안 수신 SMS에 자동으로 응답합니다. 서비스 번호와 반복 발신자는 건너뜁니다.</string>
+    <string name="settings_auto_reply_summary">활성화된 동안 수신 SMS 및 MMS에 자동으로 응답합니다. 서비스 번호와 반복 발신자는 건너뜁니다.</string>
     <string name="settings_auto_reply_text_title">자동 응답 텍스트</string>
     <string name="settings_auto_reply_text_empty">설정되지 않음</string>
     <string name="settings_auto_reply_dialog_title">자동 응답 텍스트</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">선택한 폴더에 자동 백업이 없습니다.</string>
     <string name="storage_restore_failed">자동 백업을 복원할 수 없습니다.</string>
     <string name="media_search_hint">파일 또는 채팅으로 검색</string>
+    <string name="chat_menu_notifications">알림 및 자동 응답</string>
+    <string name="chat_hide_preview_title">알림에서 텍스트 숨기기</string>
+    <string name="chat_auto_reply_title">이 채팅에서 자동 응답</string>
+    <string name="settings_amoled_title">아몰레드 블랙</string>
+    <string name="settings_amoled_summary">어두운 테마의 순수한 검정색 배경</string>
+    <string name="scheduled_edit_sim_title">SIM을 통해 보내기</string>
+    <string name="scheduled_sim_via">%1$s를 통해</string>
 </resources>

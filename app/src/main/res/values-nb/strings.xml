@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Uleste meldinger</string>
     <string name="chat_jump_to_unread">Hopp til ulest</string>
     <string name="notification_channel_chat">Meldinger: %1$s</string>
-    <string name="chat_menu_sound">Lyd og vibrasjon</string>
     <string name="chat_sound_title">Varslingslyd</string>
     <string name="chat_sound_default">Misligholde</string>
     <string name="chat_sound_pick">Velg lyd</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Svarpåminnelse</string>
     <string name="reply_reminder_text">Ikke glem å svare: %1$s</string>
     <string name="settings_auto_reply_title">Autosvar</string>
-    <string name="settings_auto_reply_summary">Svar automatisk på innkommende SMS mens aktivert. Tjenestenumre og gjentatte avsendere hoppes over.</string>
+    <string name="settings_auto_reply_summary">Svar automatisk på innkommende SMS og MMS mens aktivert. Tjenestenumre og gjentatte avsendere hoppes over.</string>
     <string name="settings_auto_reply_text_title">Autosvar tekst</string>
     <string name="settings_auto_reply_text_empty">Ikke satt</string>
     <string name="settings_auto_reply_dialog_title">Autosvar tekst</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Ingen automatisk sikkerhetskopiering funnet i den valgte mappen</string>
     <string name="storage_restore_failed">Kunne ikke gjenopprette automatisk sikkerhetskopiering</string>
     <string name="media_search_hint">Søk etter fil eller chat</string>
+    <string name="chat_menu_notifications">Varsler og autosvar</string>
+    <string name="chat_hide_preview_title">Skjul tekst i varsler</string>
+    <string name="chat_auto_reply_title">Autosvar i denne chatten</string>
+    <string name="settings_amoled_title">AMOLED svart</string>
+    <string name="settings_amoled_summary">Ren svart bakgrunn i mørkt tema</string>
+    <string name="scheduled_edit_sim_title">Send via SIM</string>
+    <string name="scheduled_sim_via">via %1$s</string>
 </resources>

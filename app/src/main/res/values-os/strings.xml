@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Æнæкæсгæ хъусынгæнинæгтæ</string>
     <string name="chat_jump_to_unread">Ахизын æнæкæсгæмæ</string>
     <string name="notification_channel_chat">Фыстæгтæ: %1$s</string>
-    <string name="chat_menu_sound">Хъæлæс æмæ æнкъуыст</string>
     <string name="chat_sound_title">Фидыды хъæр</string>
     <string name="chat_sound_default">Æнæмæнг</string>
     <string name="chat_sound_pick">Равзар хъæлæс</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Дзуапп зæрдылдарæн</string>
     <string name="reply_reminder_text">Дзуапп раттын ма ферох кæн: %1$s</string>
     <string name="settings_auto_reply_title">Авто-дзуапп</string>
-    <string name="settings_auto_reply_summary">Автоматонæй дзуапп дæттут æрбацæугæ SMS-тæн, куы уа æххæстгонд. Лæггады номыртæ æмæ фæлхатгæнæг æрвитæггæгтæ сты æнæфенгæ.</string>
+    <string name="settings_auto_reply_summary">Автоматонæй дзуапп дæттут æрбацæугæ SMS æмæ MMS-тæн, куы уа æххæстгонд. Лæггады номыртæ æмæ фæлхатгæнæг æрвитæггæгтæ сты æнæфенгæ.</string>
     <string name="settings_auto_reply_text_title">Авто-дзуаппы текст</string>
     <string name="settings_auto_reply_text_empty">Æвæрд нæу</string>
     <string name="settings_auto_reply_dialog_title">Авто-дзуаппы текст</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Æвзæрст папкæйы нæй автоматикон резервон копи</string>
     <string name="storage_restore_failed">Автоматон резервон копи сног кæнын нæ бантыст</string>
     <string name="media_search_hint">Агурут файлмæ гæсгæ кæнæ чатмæ гæсгæ</string>
+    <string name="chat_menu_notifications">Хъусынгæнинæгтæ æмæ автодзуапп</string>
+    <string name="chat_hide_preview_title">Текст æмбæхсын хъусынгæнинæгты</string>
+    <string name="chat_auto_reply_title">Авто-дзуапп ацы чаты</string>
+    <string name="settings_amoled_title">AMOLED сау</string>
+    <string name="settings_amoled_summary">Сыгъдæг сау фон талынг темæйыл</string>
+    <string name="scheduled_edit_sim_title">Арвит SIM-карты фæрцы</string>
+    <string name="scheduled_sim_via">%1$s-ы фæрцы</string>
 </resources>

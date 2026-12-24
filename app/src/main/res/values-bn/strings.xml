@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">অপঠিত বার্তা</string>
     <string name="chat_jump_to_unread">অপঠিত ঝাঁপ</string>
     <string name="notification_channel_chat">বার্তা: %1$s</string>
-    <string name="chat_menu_sound">শব্দ এবং কম্পন</string>
     <string name="chat_sound_title">বিজ্ঞপ্তি শব্দ</string>
     <string name="chat_sound_default">ডিফল্ট</string>
     <string name="chat_sound_pick">শব্দ চয়ন করুন</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">রিমাইন্ডারের উত্তর দিন</string>
     <string name="reply_reminder_text">উত্তর দিতে ভুলবেন না: %1$s</string>
     <string name="settings_auto_reply_title">স্বয়ংক্রিয় উত্তর</string>
-    <string name="settings_auto_reply_summary">সক্রিয় থাকা অবস্থায় স্বয়ংক্রিয়ভাবে ইনকামিং SMS-এর উত্তর দিন। পরিষেবা নম্বর এবং পুনরাবৃত্তি প্রেরক এড়িয়ে যাওয়া হয়.</string>
+    <string name="settings_auto_reply_summary">সক্রিয় থাকা অবস্থায় স্বয়ংক্রিয়ভাবে ইনকামিং SMS এবং MMS-এর উত্তর দিন। পরিষেবা নম্বর এবং পুনরাবৃত্তি প্রেরক এড়িয়ে যাওয়া হয়.</string>
     <string name="settings_auto_reply_text_title">স্বয়ংক্রিয় উত্তর টেক্সট</string>
     <string name="settings_auto_reply_text_empty">সেট করা হয়নি</string>
     <string name="settings_auto_reply_dialog_title">স্বয়ংক্রিয় উত্তর টেক্সট</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">নির্বাচিত ফোল্ডারে কোনো স্বয়ংক্রিয় ব্যাকআপ পাওয়া যায়নি</string>
     <string name="storage_restore_failed">স্বয়ংক্রিয় ব্যাকআপ পুনরুদ্ধার করা যায়নি</string>
     <string name="media_search_hint">ফাইল বা চ্যাট দ্বারা অনুসন্ধান করুন</string>
+    <string name="chat_menu_notifications">বিজ্ঞপ্তি এবং স্বয়ংক্রিয় উত্তর</string>
+    <string name="chat_hide_preview_title">বিজ্ঞপ্তিতে পাঠ্য লুকান</string>
+    <string name="chat_auto_reply_title">এই চ্যাটে স্বয়ংক্রিয়ভাবে উত্তর দিন</string>
+    <string name="settings_amoled_title">AMOLED কালো</string>
+    <string name="settings_amoled_summary">অন্ধকার থিমে বিশুদ্ধ কালো ব্যাকগ্রাউন্ড</string>
+    <string name="scheduled_edit_sim_title">সিমের মাধ্যমে পাঠান</string>
+    <string name="scheduled_sim_via">%1$s এর মাধ্যমে</string>
 </resources>

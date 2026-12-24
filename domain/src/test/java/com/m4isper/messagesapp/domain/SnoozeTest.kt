@@ -64,6 +64,16 @@ class SnoozeTest {
         override suspend fun clearSnooze(threadId: Long) {
             state.value = state.value.copy(snoozedUntilMillis = state.value.snoozedUntilMillis - threadId)
         }
+
+        override suspend fun setAutoReply(
+            threadId: Long,
+            enabled: Boolean,
+        ) = Unit
+
+        override suspend fun setHidePreview(
+            threadId: Long,
+            hidden: Boolean,
+        ) = Unit
     }
 
     private fun conversation(

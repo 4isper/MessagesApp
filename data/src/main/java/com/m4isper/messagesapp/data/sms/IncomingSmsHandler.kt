@@ -24,7 +24,14 @@ class IncomingSmsHandler(
                 .mapNotNull { (key, group) ->
                     val body = group.joinToString(separator = "") { it.body }
                     val threadId = writer.insertInbox(key.first, body, key.second, group.first().subscriptionId)
-                    threadId?.let { SavedIncomingSms(threadId = it, address = key.first, body = body) }
+                    threadId?.let {
+                        SavedIncomingSms(
+                            threadId = it,
+                            address = key.first,
+                            body = body,
+                            subscriptionId = group.first().subscriptionId,
+                        )
+                    }
                 }
         }
 }

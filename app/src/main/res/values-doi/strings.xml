@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">अनपढ़ संदेश</string>
     <string name="chat_jump_to_unread">अनपढ़े पर कूद जाओ</string>
     <string name="notification_channel_chat">संदेश: %1$s</string>
-    <string name="chat_menu_sound">साउंड &amp; कंपन</string>
     <string name="chat_sound_title">सूचना दी आवाज़</string>
     <string name="chat_sound_default">डिफाल्ट</string>
     <string name="chat_sound_pick">ध्वनि चुनें</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">रिप्लाई याद दिला दे</string>
     <string name="reply_reminder_text">जवाब देना मत भूलना: %1$s</string>
     <string name="settings_auto_reply_title">ऑटो रिप्लाई दे</string>
-    <string name="settings_auto_reply_summary">सक्षम होने पर आने आह् ले एसएमएस दा स्वतः जवाब देओ। सेवा नंबर ते बार-बार भेजने आह् ले गी छोड़ी दित्ता जंदा ऐ।</string>
+    <string name="settings_auto_reply_summary">सक्षम होने पर आने आह् ले एसएमएस ते एमएमएस दा स्वतः जवाब देओ। सेवा नंबर ते बार-बार भेजने आह् ले गी छोड़ी दित्ता जंदा ऐ।</string>
     <string name="settings_auto_reply_text_title">ऑटो-रिप्लाई टेक्स्ट</string>
     <string name="settings_auto_reply_text_empty">सेट नहीं</string>
     <string name="settings_auto_reply_dialog_title">ऑटो-रिप्लाई टेक्स्ट</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">चयनित फोल्डर च कोई ऑटो बैकअप नेईं लब्भा</string>
     <string name="storage_restore_failed">ऑटो बैकअप गी बहाल नेईं करी सकेआ</string>
     <string name="media_search_hint">फाइल जां चैट राहें सर्च करो</string>
+    <string name="chat_menu_notifications">सूचनाएं &amp; ऑटो-जवाब देना</string>
+    <string name="chat_hide_preview_title">सूचनाएं च पाठ छुपाओ</string>
+    <string name="chat_auto_reply_title">इस चैट च ऑटो रिप्लाई करो</string>
+    <string name="settings_amoled_title">एमोलेड काला</string>
+    <string name="settings_amoled_summary">गहरे रंग की थीम में शुद्ध काली पृष्ठभूमि</string>
+    <string name="scheduled_edit_sim_title">सिम दे जरिए भेजें</string>
+    <string name="scheduled_sim_via">%1$s दे माध्यम कन्नै</string>
 </resources>

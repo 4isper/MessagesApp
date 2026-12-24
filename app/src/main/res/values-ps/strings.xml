@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">نه لوستل شوي پیغامونه</string>
     <string name="chat_jump_to_unread">نه لوستل شوي ته لاړ شئ</string>
     <string name="notification_channel_chat">پیغامونه: %1$s</string>
-    <string name="chat_menu_sound">غږ او وایبریشن</string>
     <string name="chat_sound_title">د خبرتیا غږ</string>
     <string name="chat_sound_default">ډیفالټ</string>
     <string name="chat_sound_pick">غږ غوره کړئ</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">د یادونې ځواب ورکړئ</string>
     <string name="reply_reminder_text">ځواب ورکول مه هېروئ: %1$s</string>
     <string name="settings_auto_reply_title">اتومات ځواب</string>
-    <string name="settings_auto_reply_summary">په اوتومات ډول راتلونکو SMS ته ځواب ورکړئ پداسې حال کې چې فعال شوی وي. د خدماتو شمیرې او تکرار لیږونکي پریښودل شوي.</string>
+    <string name="settings_auto_reply_summary">په اوتومات ډول راتلونکو SMS او MMS ته ځواب ورکړئ پداسې حال کې چې فعال شوی وي. د خدماتو شمیرې او تکرار لیږونکي پریښودل شوي.</string>
     <string name="settings_auto_reply_text_title">د اتوماتیک ځواب متن</string>
     <string name="settings_auto_reply_text_empty">ټاکل شوی نه دی</string>
     <string name="settings_auto_reply_dialog_title">د اتوماتیک ځواب متن</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">په ټاکل شوي فولډر کې هیڅ اتومات بیک اپ ونه موندل شو</string>
     <string name="storage_restore_failed">د اتوماتیک بیک اپ بحال نشو</string>
     <string name="media_search_hint">د فایل یا چیٹ له لارې لټون وکړئ</string>
+    <string name="chat_menu_notifications">خبرتیاوې او اتومات ځواب</string>
+    <string name="chat_hide_preview_title">په خبرتیاو کې متن پټ کړئ</string>
+    <string name="chat_auto_reply_title">په دې خبرو اترو کې په اتوماتيک ډول ځواب ورکړئ</string>
+    <string name="settings_amoled_title">AMOLED تور</string>
+    <string name="settings_amoled_summary">په تیاره موضوع کې خالص تور پس منظر</string>
+    <string name="scheduled_edit_sim_title">د سیم له لارې لیږل</string>
+    <string name="scheduled_sim_via">د %1$s له لارې</string>
 </resources>

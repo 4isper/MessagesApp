@@ -1,6 +1,9 @@
 package com.m4isper.messagesapp.domain.model
 
-/** Локальные флаги диалога: закреплён, без звука, свой звук и вибрация уведомлений, замок, отложен. */
+/**
+ * Локальные флаги диалога: закреплён, без звука, свой звук и вибрация уведомлений,
+ * замок, отложен, автоответ выключен, текст в уведомлениях скрыт.
+ */
 data class ConversationFlags(
     val pinnedThreadIds: Set<Long> = emptySet(),
     val mutedThreadIds: Set<Long> = emptySet(),
@@ -14,6 +17,10 @@ data class ConversationFlags(
     val lockedThreadIds: Set<Long> = emptySet(),
     /** Отложенные диалоги: threadId → момент, когда чат вернётся в список сам. */
     val snoozedUntilMillis: Map<Long, Long> = emptyMap(),
+    /** Диалоги, в которых автоответ выключен, хотя глобально он включён. */
+    val autoReplyOffThreadIds: Set<Long> = emptySet(),
+    /** Диалоги, чей текст скрыт в уведомлениях, даже если глобально превью включены. */
+    val hidePreviewThreadIds: Set<Long> = emptySet(),
 ) {
     fun isPinned(threadId: Long): Boolean = threadId in pinnedThreadIds
 
@@ -32,4 +39,8 @@ data class ConversationFlags(
         threadId: Long,
         nowMillis: Long = System.currentTimeMillis(),
     ): Boolean = (snoozedUntilMillis[threadId] ?: 0L) > nowMillis
+
+    fun isAutoReplyOff(threadId: Long): Boolean = threadId in autoReplyOffThreadIds
+
+    fun hidesPreview(threadId: Long): Boolean = threadId in hidePreviewThreadIds
 }

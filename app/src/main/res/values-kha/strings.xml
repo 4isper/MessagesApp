@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Ki khubor bym pat pule</string>
     <string name="chat_jump_to_unread">Jump sha ka jingbym pule</string>
     <string name="notification_channel_chat">Ki khubor: %1$s</string>
-    <string name="chat_menu_sound">Ka sur bad ka jingkhih</string>
     <string name="chat_sound_title">Ka sur jingpynbna</string>
     <string name="chat_sound_default">Kabym ia mynjur lang</string>
     <string name="chat_sound_pick">Jied ia ka sur</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Ka jingpynkynmaw jubab</string>
     <string name="reply_reminder_text">Wat klet ban jubab: %1$s</string>
     <string name="settings_auto_reply_title">Ka jubab hi</string>
-    <string name="settings_auto_reply_summary">Ka jubab hi dalade ia ki SMS kiba wan katba dang pyntreikam. Ki nombar jingshakri bad ki nongphah biang ki shah skip.</string>
+    <string name="settings_auto_reply_summary">Ka jubab hi dalade ia ki SMS bad MMS kiba wan katba dang pyntreikam. Ki nombar jingshakri bad ki nongphah biang ki shah skip.</string>
     <string name="settings_auto_reply_text_title">Ka jingthoh jubab hi</string>
     <string name="settings_auto_reply_text_empty">Ba set</string>
     <string name="settings_auto_reply_dialog_title">Ka jingthoh jubab hi</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Ym shym la shem ia ka jingpynkylla hi ha ka folder ba la jied .</string>
     <string name="storage_restore_failed">Ym lah ban pynphai biang ia ka jingpynkylla auto</string>
     <string name="media_search_hint">Ka jingwad da ka file ne ka chat .</string>
+    <string name="chat_menu_notifications">Ki jingpynbna &amp; ka jingjubab hi</string>
+    <string name="chat_hide_preview_title">Burieh ia ki jingthoh ha ki jingpynbna</string>
+    <string name="chat_auto_reply_title">Ka jubab hi ha kane ka jingiakren</string>
+    <string name="settings_amoled_title">AMOLED kaba lieh</string>
+    <string name="settings_amoled_summary">Ka lyngkhot lyngkhai kaba lieh ha ka theme kaba dum</string>
+    <string name="scheduled_edit_sim_title">Phah lyngba ka SIM</string>
+    <string name="scheduled_sim_via">lyngba ka %1$s</string>
 </resources>

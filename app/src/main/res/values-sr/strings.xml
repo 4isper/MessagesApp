@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Непрочитане поруке</string>
     <string name="chat_jump_to_unread">Скочи на непрочитано</string>
     <string name="notification_channel_chat">Поруке: %1$s</string>
-    <string name="chat_menu_sound">Звук и вибрације</string>
     <string name="chat_sound_title">Звук обавештења</string>
     <string name="chat_sound_default">Подразумевано</string>
     <string name="chat_sound_pick">Изаберите звук</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Подсетник за одговор</string>
     <string name="reply_reminder_text">Не заборавите да одговорите: %1$s</string>
     <string name="settings_auto_reply_title">Аутоматски одговор</string>
-    <string name="settings_auto_reply_summary">Аутоматски одговарајте на долазни СМС док је омогућено. Сервисни бројеви и поновљени пошиљаоци се прескачу.</string>
+    <string name="settings_auto_reply_summary">Аутоматски одговарајте на долазне СМС и ММС док је омогућено. Сервисни бројеви и поновљени пошиљаоци се прескачу.</string>
     <string name="settings_auto_reply_text_title">Текст аутоматског одговора</string>
     <string name="settings_auto_reply_text_empty">Није постављено</string>
     <string name="settings_auto_reply_dialog_title">Текст аутоматског одговора</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">У изабраној фасцикли није пронађена аутоматска резервна копија</string>
     <string name="storage_restore_failed">Није могуће вратити аутоматску резервну копију</string>
     <string name="media_search_hint">Претражујте по датотеци или ћаскању</string>
+    <string name="chat_menu_notifications">Обавештења и аутоматски одговор</string>
+    <string name="chat_hide_preview_title">Сакриј текст у обавештењима</string>
+    <string name="chat_auto_reply_title">Аутоматски одговор у овом ћаскању</string>
+    <string name="settings_amoled_title">АМОЛЕД црна</string>
+    <string name="settings_amoled_summary">Чиста црна позадина у тамној теми</string>
+    <string name="scheduled_edit_sim_title">Пошаљи преко СИМ-а</string>
+    <string name="scheduled_sim_via">преко %1$s</string>
 </resources>

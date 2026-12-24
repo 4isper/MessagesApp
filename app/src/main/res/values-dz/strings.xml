@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">མ་ལྷག་པའི་འཕྲིན་ཡིག།</string>
     <string name="chat_jump_to_unread">མ་ལྷགཔ་ལུ་མཆོངས།</string>
     <string name="notification_channel_chat">བརྡ་དོན།: %1$s</string>
-    <string name="chat_menu_sound">སྒྲ་དང་འགུལ་ཤུགས།</string>
     <string name="chat_sound_title">བརྡ་ཐོའི་སྒྲ།</string>
     <string name="chat_sound_default">འཐུས་ཤོར</string>
     <string name="chat_sound_pick">སྒྲ་གདམ།</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">ལན་འདེབས་དྲན་སྐུལ།</string>
     <string name="reply_reminder_text">ལན་འདེབས་མ་བརྗེད་རོགས།: %1$s</string>
     <string name="settings_auto_reply_title">རང་བཞིན་ལན་འདེབས།</string>
-    <string name="settings_auto_reply_summary">ལྕོགས་ཅན་བཟོ་བའི་སྐབས་ རང་བཞིན་གྱིས་ ནང་འབྱོར་ཨེསི་ཨེམ་ཨེསི་ལུ་ ལན་གསལ་འབད། ཞབས་ཏོག་ཨང་གྲངས་དང་ བསྐྱར་གཏང་འབད་མི་ཚུ་ གོམ་འགྱོཝ་ཨིན།</string>
+    <string name="settings_auto_reply_summary">ལྕོགས་ཅན་བཟོ་བའི་སྐབས་ རང་བཞིན་གྱིས་ ནང་འབྱོར་ཨེསི་ཨེམ་ཨེསི་དང་ ཨེམ་ཨེམ་ཨེསི་ལུ་ ལན་གསལ་འབད། ཞབས་ཏོག་ཨང་གྲངས་དང་ བསྐྱར་གཏང་འབད་མི་ཚུ་ གོམ་འགྱོཝ་ཨིན།</string>
     <string name="settings_auto_reply_text_title">རང་བཞིན་ལན་གསལ་ཚིག་ཡིག།</string>
     <string name="settings_auto_reply_text_empty">གཞི་སྒྲིག་མ་འབད་བས།</string>
     <string name="settings_auto_reply_dialog_title">རང་བཞིན་ལན་གསལ་ཚིག་ཡིག།</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">སེལ་འཐུ་འབད་ཡོད་པའི་སྣོད་འཛིན་ནང་ རང་བཞིན་རྒྱབ་ཐག་འཚོལ་མ་ཐོབ།</string>
     <string name="storage_restore_failed">རང་བཞིན་རྒྱབ་ཐག་སླར་གསོ་འབད་མ་ཚུགས།</string>
     <string name="media_search_hint">ཡིག་སྣོད་ཡང་ན་ཁ་སླབ་ཀྱི་ཐོག་ལས་འཚོལ་ཞིབ་འབད།</string>
+    <string name="chat_menu_notifications">བརྡ་བསྐུལ་དང་རང་བཞིན་ལན་འདེབས།</string>
+    <string name="chat_hide_preview_title">བརྡ་བསྐུལ་ཚུ་ནང་ཚིག་ཡིག་སྦ།</string>
+    <string name="chat_auto_reply_title">ཁ་སླབ་འདི་ནང་རང་བཞིན་ལན་འདེབས།</string>
+    <string name="settings_amoled_title">AMOLED ནག་པོ།</string>
+    <string name="settings_amoled_summary">བརྗོད་དོན་གནགཔོ་ནང་རྒྱབ་གཞི་ནགཔོ་གཙང་མ།</string>
+    <string name="scheduled_edit_sim_title">སིམ་བརྒྱུད་དེ་གཏང་།</string>
+    <string name="scheduled_sim_via">%1$s བརྒྱུད་དེ།</string>
 </resources>

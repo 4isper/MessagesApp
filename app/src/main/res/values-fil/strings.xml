@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Mga hindi pa nababasang mensahe</string>
     <string name="chat_jump_to_unread">Tumalon sa hindi pa nababasa</string>
     <string name="notification_channel_chat">Mga Mensahe: %1$s</string>
-    <string name="chat_menu_sound">Tunog at panginginig ng boses</string>
     <string name="chat_sound_title">Tunog ng notification</string>
     <string name="chat_sound_default">Default</string>
     <string name="chat_sound_pick">Pumili ng tunog</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Paalala ng tugon</string>
     <string name="reply_reminder_text">Huwag kalimutang tumugon: %1$s</string>
     <string name="settings_auto_reply_title">Auto-reply</string>
-    <string name="settings_auto_reply_summary">Awtomatikong tumugon sa papasok na SMS habang naka-enable. Nilaktawan ang mga numero ng serbisyo at mga umuulit na nagpadala.</string>
+    <string name="settings_auto_reply_summary">Awtomatikong tumugon sa papasok na SMS at MMS habang naka-enable. Nilaktawan ang mga numero ng serbisyo at mga umuulit na nagpadala.</string>
     <string name="settings_auto_reply_text_title">Auto-reply text</string>
     <string name="settings_auto_reply_text_empty">Hindi nakatakda</string>
     <string name="settings_auto_reply_dialog_title">Auto-reply text</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Walang nakitang auto backup sa napiling folder</string>
     <string name="storage_restore_failed">Hindi ma-restore ang auto backup</string>
     <string name="media_search_hint">Maghanap sa pamamagitan ng file o chat</string>
+    <string name="chat_menu_notifications">Mga notification at auto-reply</string>
+    <string name="chat_hide_preview_title">Itago ang text sa mga notification</string>
+    <string name="chat_auto_reply_title">Auto-reply sa chat na ito</string>
+    <string name="settings_amoled_title">AMOLED na itim</string>
+    <string name="settings_amoled_summary">Purong itim na background sa madilim na tema</string>
+    <string name="scheduled_edit_sim_title">Ipadala sa pamamagitan ng SIM</string>
+    <string name="scheduled_sim_via">sa pamamagitan ng %1$s</string>
 </resources>

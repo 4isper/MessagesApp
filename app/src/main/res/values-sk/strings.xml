@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Neprečítané správy</string>
     <string name="chat_jump_to_unread">Prejsť na neprečítané</string>
     <string name="notification_channel_chat">Správy: %1$s</string>
-    <string name="chat_menu_sound">Zvuk a vibrácie</string>
     <string name="chat_sound_title">Zvuk upozornenia</string>
     <string name="chat_sound_default">Predvolené</string>
     <string name="chat_sound_pick">Vyberte zvuk</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Pripomenutie odpovede</string>
     <string name="reply_reminder_text">Nezabudnite odpovedať: %1$s</string>
     <string name="settings_auto_reply_title">Automatická odpoveď</string>
-    <string name="settings_auto_reply_summary">Automaticky odpovedať na prichádzajúce SMS, keď je povolené. Servisné čísla a opakujúci sa odosielatelia sa preskočia.</string>
+    <string name="settings_auto_reply_summary">Automaticky odpovedať na prichádzajúce SMS a MMS, keď je táto funkcia povolená. Servisné čísla a opakujúci sa odosielatelia sa preskočia.</string>
     <string name="settings_auto_reply_text_title">Text automatickej odpovede</string>
     <string name="settings_auto_reply_text_empty">Nie je nastavené</string>
     <string name="settings_auto_reply_dialog_title">Text automatickej odpovede</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Vo vybranom priečinku sa nenašlo žiadne automatické zálohovanie</string>
     <string name="storage_restore_failed">Nepodarilo sa obnoviť automatické zálohovanie</string>
     <string name="media_search_hint">Hľadajte podľa súboru alebo četu</string>
+    <string name="chat_menu_notifications">Upozornenia a automatická odpoveď</string>
+    <string name="chat_hide_preview_title">Skryť text v upozorneniach</string>
+    <string name="chat_auto_reply_title">Automatická odpoveď v tomto rozhovore</string>
+    <string name="settings_amoled_title">AMOLED čierna</string>
+    <string name="settings_amoled_summary">Čisto čierne pozadie v tmavej téme</string>
+    <string name="scheduled_edit_sim_title">Odoslať cez SIM</string>
+    <string name="scheduled_sim_via">cez %1$s</string>
 </resources>

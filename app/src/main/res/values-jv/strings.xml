@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Pesen sing durung diwaca</string>
     <string name="chat_jump_to_unread">Langsung menyang durung diwaca</string>
     <string name="notification_channel_chat">Pesen: %1$s</string>
-    <string name="chat_menu_sound">Swara &amp; geter</string>
     <string name="chat_sound_title">Swara notifikasi</string>
     <string name="chat_sound_default">Default</string>
     <string name="chat_sound_pick">Pilih swara</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Wangsulan pangeling</string>
     <string name="reply_reminder_text">Aja lali mbales: %1$s</string>
     <string name="settings_auto_reply_title">Wangsulan otomatis</string>
-    <string name="settings_auto_reply_summary">Bales SMS sing mlebu kanthi otomatis nalika diaktifake. Nomer layanan lan pangirim baleni dilewati.</string>
+    <string name="settings_auto_reply_summary">Bales SMS lan MMS sing mlebu kanthi otomatis nalika diaktifake. Nomer layanan lan pangirim baleni dilewati.</string>
     <string name="settings_auto_reply_text_title">Teks wangsulan otomatis</string>
     <string name="settings_auto_reply_text_empty">Ora disetel</string>
     <string name="settings_auto_reply_dialog_title">Teks wangsulan otomatis</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Ora ana serep otomatis sing ditemokake ing folder sing dipilih</string>
     <string name="storage_restore_failed">Ora bisa mulihake serep otomatis</string>
     <string name="media_search_hint">Telusuri kanthi file utawa chatting</string>
+    <string name="chat_menu_notifications">Kabar &amp; balesan otomatis</string>
+    <string name="chat_hide_preview_title">Singidaken teks ing kabar</string>
+    <string name="chat_auto_reply_title">Bales otomatis ing obrolan iki</string>
+    <string name="settings_amoled_title">AMOLED ireng</string>
+    <string name="settings_amoled_summary">Latar mburi ireng murni ing tema peteng</string>
+    <string name="scheduled_edit_sim_title">Kirim liwat SIM</string>
+    <string name="scheduled_sim_via">liwat %1$s</string>
 </resources>

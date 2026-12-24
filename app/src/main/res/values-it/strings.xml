@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Messaggi non letti</string>
     <string name="chat_jump_to_unread">Vai a non letto</string>
     <string name="notification_channel_chat">Messaggi: %1$s</string>
-    <string name="chat_menu_sound">Suono e vibrazione</string>
     <string name="chat_sound_title">Suono di notifica</string>
     <string name="chat_sound_default">Predefinito</string>
     <string name="chat_sound_pick">Scegli il suono</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Promemoria di risposta</string>
     <string name="reply_reminder_text">Non dimenticare di rispondere: %1$s</string>
     <string name="settings_auto_reply_title">Risposta automatica</string>
-    <string name="settings_auto_reply_summary">Rispondi automaticamente agli SMS in arrivo quando è abilitato. I numeri di servizio e i mittenti ripetuti vengono saltati.</string>
+    <string name="settings_auto_reply_summary">Rispondi automaticamente agli SMS e agli MMS in arrivo quando è abilitato. I numeri di servizio e i mittenti ripetuti vengono saltati.</string>
     <string name="settings_auto_reply_text_title">Testo di risposta automatica</string>
     <string name="settings_auto_reply_text_empty">Non impostato</string>
     <string name="settings_auto_reply_dialog_title">Testo di risposta automatica</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Nessun backup automatico trovato nella cartella selezionata</string>
     <string name="storage_restore_failed">Impossibile ripristinare il backup automatico</string>
     <string name="media_search_hint">Cerca per file o chat</string>
+    <string name="chat_menu_notifications">Notifiche e risposta automatica</string>
+    <string name="chat_hide_preview_title">Nascondi il testo nelle notifiche</string>
+    <string name="chat_auto_reply_title">Risposta automatica in questa chat</string>
+    <string name="settings_amoled_title">AMOLED nero</string>
+    <string name="settings_amoled_summary">Sfondo nero puro in tema scuro</string>
+    <string name="scheduled_edit_sim_title">Invia tramite SIM</string>
+    <string name="scheduled_sim_via">tramite %1$s</string>
 </resources>

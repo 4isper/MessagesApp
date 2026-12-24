@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Лыддьытӧм юӧръяс .</string>
     <string name="chat_jump_to_unread">Перейти на нечитанный .</string>
     <string name="notification_channel_chat">Юӧръяс: %1$s .</string>
-    <string name="chat_menu_sound">Звук да вибрация</string>
     <string name="chat_sound_title">Уведомление шы .</string>
     <string name="chat_sound_default">Водзвыв пуктӧм</string>
     <string name="chat_sound_pick">Бӧрйы шы .</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Вочавидзны казьтылӧм .</string>
     <string name="reply_reminder_text">Эн вунӧдӧй вочавидзны: %1$s .</string>
     <string name="settings_auto_reply_title">Автовочавидзӧм</string>
-    <string name="settings_auto_reply_summary">Автоматическӧй вочавидзӧм пырысь СМС-яс вылӧ, кор сійӧ лоӧ лэдзӧма. Служба номеръяс да повторнӧй ыстысьяс кольӧны.</string>
+    <string name="settings_auto_reply_summary">Автоматическӧй вочавидзӧм пырысь СМС-яс да ММС-яс вылӧ, кор сійӧ лоӧ лэдзӧма. Служба номеръяс да повторнӧй ыстысьяс кольӧны.</string>
     <string name="settings_auto_reply_text_title">Автовочавидзӧм текст .</string>
     <string name="settings_auto_reply_text_empty">Не сет .</string>
     <string name="settings_auto_reply_dialog_title">Автовочавидзӧм текст .</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Бӧрйӧм папкаын автоматическӧй резервнӧй копия абу аддзылӧма .</string>
     <string name="storage_restore_failed">Эз вермы восстановитны авто резервнӧй копия .</string>
     <string name="media_search_hint">Корсьны файл либӧ чат серти .</string>
+    <string name="chat_menu_notifications">Уведомлениеяс да автовочавидзӧм</string>
+    <string name="chat_hide_preview_title">Уведомлениеясын дзебны текст .</string>
+    <string name="chat_auto_reply_title">Автоответ тайӧ чат .</string>
+    <string name="settings_amoled_title">АМОЛЕД сьӧд</string>
+    <string name="settings_amoled_summary">Чистӧй сьӧд фон пемыд темаын .</string>
+    <string name="scheduled_edit_sim_title">СИМ-карта пыр ыстыны .</string>
+    <string name="scheduled_sim_via">%1$s пыр</string>
 </resources>

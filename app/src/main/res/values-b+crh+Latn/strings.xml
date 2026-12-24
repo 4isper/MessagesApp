@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Oqulmağan haberler</string>
     <string name="chat_jump_to_unread">Oqulmağan yerge atlanıñız</string>
     <string name="notification_channel_chat">Haberler: %1$s</string>
-    <string name="chat_menu_sound">Ses ve titrev</string>
     <string name="chat_sound_title">Haberdarlıq sesi</string>
     <string name="chat_sound_default">Ögünden köz ögüne alınğan</string>
     <string name="chat_sound_pick">Sesni seçip alıñız</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Cevap hatırlatması</string>
     <string name="reply_reminder_text">Cevap bermege unutma: %1$s</string>
     <string name="settings_auto_reply_title">Avtocevap</string>
-    <string name="settings_auto_reply_summary">İşletilgen vaqıtta kelgen SMS-lerge avtomatik cevap bermek. Hızmet raqamları ve tekrar yollayıcılar atılıp taşlana.</string>
+    <string name="settings_auto_reply_summary">İşletilgen vaqıtta kelgen SMS ve MMS-lerge avtomatik cevap bermek. Hızmet raqamları ve tekrar yollayıcılar atılıp taşlana.</string>
     <string name="settings_auto_reply_text_title">Avtocevap metni</string>
     <string name="settings_auto_reply_text_empty">Qoyulmağan</string>
     <string name="settings_auto_reply_dialog_title">Avtocevap metni</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Seçilgen papkada avtomatik arhiv tapılmadı</string>
     <string name="storage_restore_failed">Avtomatik arhivni qaytarmaq mümkün olmadı</string>
     <string name="media_search_hint">Fayl ya da çat boyunca qıdırıñız</string>
+    <string name="chat_menu_notifications">Haberdarlıqlar ve avtomatik cevap</string>
+    <string name="chat_hide_preview_title">Haberdarlıqlarda metinni gizlemek</string>
+    <string name="chat_auto_reply_title">Bu laqırdıda avtomatik cevap ber</string>
+    <string name="settings_amoled_title">AMOLED qara</string>
+    <string name="settings_amoled_summary">Qaranlıq mevzuda temiz qara fon</string>
+    <string name="scheduled_edit_sim_title">SIM-karta yardımınen yolla</string>
+    <string name="scheduled_sim_via">%1$s vastasınen</string>
 </resources>

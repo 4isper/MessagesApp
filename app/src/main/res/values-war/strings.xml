@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Waray pa mabasa nga mga mensahe</string>
     <string name="chat_jump_to_unread">Lumukso ngadto ha waray mabasa .</string>
     <string name="notification_channel_chat">Mga mensahe: %1$s</string>
-    <string name="chat_menu_sound">Tunog &amp; pag-uyog</string>
     <string name="chat_sound_title">Tunog han pahibaro</string>
     <string name="chat_sound_default">Kawaray</string>
     <string name="chat_sound_pick">Pilia an tunog .</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Pagbaton hin pahinumdom</string>
     <string name="reply_reminder_text">Ayaw hingalimti pagbaton: %1$s</string>
     <string name="settings_auto_reply_title">Awtomatiko nga pagbaton</string>
-    <string name="settings_auto_reply_summary">Awtomatiko nga magbaton ha mga nasulod nga SMS samtang naka-aktibo. Ginlalaktawan an mga numero han serbisyo ngan mga pauroutro nga nagpapadara.</string>
+    <string name="settings_auto_reply_summary">Awtomatiko nga magbaton ha mga nasulod nga SMS ngan MMS samtang naka-aktibo. Ginlalaktawan an mga numero han serbisyo ngan mga pauroutro nga nagpapadara.</string>
     <string name="settings_auto_reply_text_title">Teksto nga awtomatiko nga baton</string>
     <string name="settings_auto_reply_text_empty">Waray pa igbutang</string>
     <string name="settings_auto_reply_dialog_title">Teksto nga awtomatiko nga baton</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Waray awto nga backup nga nakit-an ha pinili nga folder .</string>
     <string name="storage_restore_failed">Waray maibalik an awto nga backup .</string>
     <string name="media_search_hint">Pagbiling pinaagi hin file o chat .</string>
+    <string name="chat_menu_notifications">Mga pahibaro &amp; awtomiko nga pagbaton</string>
+    <string name="chat_hide_preview_title">Itago an teksto ha mga pahibaro .</string>
+    <string name="chat_auto_reply_title">Awtomatiko nga pagbaton hini nga chat</string>
+    <string name="settings_amoled_title">AMOLED nga itom .</string>
+    <string name="settings_amoled_summary">Puro itom nga luyo ha madulom nga tema .</string>
+    <string name="scheduled_edit_sim_title">Ipadara pinaagi han SIM</string>
+    <string name="scheduled_sim_via">via %1$s</string>
 </resources>

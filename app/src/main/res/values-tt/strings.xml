@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Укылмаган хәбәрләр</string>
     <string name="chat_jump_to_unread">Укылмаганга сикерегез</string>
     <string name="notification_channel_chat">Хәбәрләр:%1$s</string>
-    <string name="chat_menu_sound">Тавыш һәм тибрәнү</string>
     <string name="chat_sound_title">Хәбәрләр тавышы</string>
     <string name="chat_sound_default">Килешү</string>
     <string name="chat_sound_pick">Тавышны сайлагыз</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Искә төшерү</string>
     <string name="reply_reminder_text">Answerавап бирергә онытмагыз:%1$s</string>
     <string name="settings_auto_reply_title">Авто-җавап</string>
-    <string name="settings_auto_reply_summary">Эшләтелгән вакытта килүче SMSка автоматик рәвештә җавап бирегез. Сервис номерлары һәм кабат җибәрүчеләр җибәрелә.</string>
+    <string name="settings_auto_reply_summary">Эшләтелгән вакытта килүче SMS һәм MMS-ка автоматик рәвештә җавап бирегез. Сервис номерлары һәм кабат җибәрүчеләр җибәрелә.</string>
     <string name="settings_auto_reply_text_title">Авто-җавап тексты</string>
     <string name="settings_auto_reply_text_empty">Көтелмәгән</string>
     <string name="settings_auto_reply_dialog_title">Авто-җавап тексты</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Сайланган папкада автоматик резерв табылмады</string>
     <string name="storage_restore_failed">Авто резервны торгыза алмыйм</string>
     <string name="media_search_hint">Файл яки чат буенча эзләгез</string>
+    <string name="chat_menu_notifications">Хәбәрләр һәм авто-җавап</string>
+    <string name="chat_hide_preview_title">Текстны хәбәрләрдә яшерегез</string>
+    <string name="chat_auto_reply_title">Бу чатта авто-җавап</string>
+    <string name="settings_amoled_title">АМОЛЕД кара</string>
+    <string name="settings_amoled_summary">Кара темада саф кара фон</string>
+    <string name="scheduled_edit_sim_title">SIM аша җибәрегез</string>
+    <string name="scheduled_sim_via">%1$s аша</string>
 </resources>

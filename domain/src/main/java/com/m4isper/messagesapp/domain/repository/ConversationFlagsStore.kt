@@ -3,7 +3,8 @@ package com.m4isper.messagesapp.domain.repository
 import com.m4isper.messagesapp.domain.model.ConversationFlags
 import kotlinx.coroutines.flow.Flow
 
-/** Закреплённые, беззвучные, настроенные по звуку/вибрации, закрытые замком и отложенные диалоги. */
+/** Флаги диалогов: закрепление, звук, вибрация, замок, отложенность, автоответ и превью уведомлений. */
+@Suppress("TooManyFunctions") // Осознанно: один стор на все локальные флаги диалогов.
 interface ConversationFlagsStore {
     fun observeFlags(): Flow<ConversationFlags>
 
@@ -50,4 +51,16 @@ interface ConversationFlagsStore {
 
     /** Возвращает отложенный диалог в список досрочно. */
     suspend fun clearSnooze(threadId: Long)
+
+    /** Включает или выключает автоответ в конкретном диалоге. */
+    suspend fun setAutoReply(
+        threadId: Long,
+        enabled: Boolean,
+    )
+
+    /** Скрывает или снова показывает текст сообщений диалога в уведомлениях. */
+    suspend fun setHidePreview(
+        threadId: Long,
+        hidden: Boolean,
+    )
 }

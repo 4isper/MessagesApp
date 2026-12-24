@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Olvasatlan üzenetek</string>
     <string name="chat_jump_to_unread">Ugrás az olvasatlanra</string>
     <string name="notification_channel_chat">Üzenetek: %1$s</string>
-    <string name="chat_menu_sound">Hang és rezgés</string>
     <string name="chat_sound_title">Értesítési hang</string>
     <string name="chat_sound_default">Alapértelmezett</string>
     <string name="chat_sound_pick">Válasszon hangot</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Válasz emlékeztető</string>
     <string name="reply_reminder_text">Ne felejtsen el válaszolni: %1$s</string>
     <string name="settings_auto_reply_title">Automatikus válasz</string>
-    <string name="settings_auto_reply_summary">Automatikus válasz a bejövő SMS-ekre, ha engedélyezve van. A szervizszámok és az ismétlődő feladók kimaradnak.</string>
+    <string name="settings_auto_reply_summary">Automatikus válasz a bejövő SMS-ekre és MMS-ekre, ha engedélyezve van. A szervizszámok és az ismétlődő feladók kimaradnak.</string>
     <string name="settings_auto_reply_text_title">Automatikus válasz szövege</string>
     <string name="settings_auto_reply_text_empty">Nincs beállítva</string>
     <string name="settings_auto_reply_dialog_title">Automatikus válasz szövege</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Nem található automatikus biztonsági mentés a kiválasztott mappában</string>
     <string name="storage_restore_failed">Nem sikerült visszaállítani az automatikus biztonsági mentést</string>
     <string name="media_search_hint">Keresés fájl vagy csevegés alapján</string>
+    <string name="chat_menu_notifications">Értesítések és automatikus válasz</string>
+    <string name="chat_hide_preview_title">Szöveg elrejtése az értesítésekben</string>
+    <string name="chat_auto_reply_title">Automatikus válasz ebben a csevegésben</string>
+    <string name="settings_amoled_title">AMOLED fekete</string>
+    <string name="settings_amoled_summary">Tiszta fekete háttér sötét témában</string>
+    <string name="scheduled_edit_sim_title">Küldés SIM-en keresztül</string>
+    <string name="scheduled_sim_via">a következőn keresztül: %1$s</string>
 </resources>

@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Mesaje necitite</string>
     <string name="chat_jump_to_unread">Salt la necitit</string>
     <string name="notification_channel_chat">Mesaje: %1$s</string>
-    <string name="chat_menu_sound">Sunete și vibrații</string>
     <string name="chat_sound_title">Sunet de notificare</string>
     <string name="chat_sound_default">Implicit</string>
     <string name="chat_sound_pick">Alegeți sunetul</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Memento de răspuns</string>
     <string name="reply_reminder_text">Nu uitați să răspundeți: %1$s</string>
     <string name="settings_auto_reply_title">Răspuns automat</string>
-    <string name="settings_auto_reply_summary">Răspundeți automat la SMS-urile primite când este activat. Numerele de serviciu și expeditorii repetă sunt omise.</string>
+    <string name="settings_auto_reply_summary">Răspundeți automat la SMS-urile și MMS-urile primite când sunt activate. Numerele de serviciu și expeditorii repetă sunt omise.</string>
     <string name="settings_auto_reply_text_title">Text de răspuns automat</string>
     <string name="settings_auto_reply_text_empty">Nu setat</string>
     <string name="settings_auto_reply_dialog_title">Text de răspuns automat</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Nu s-a găsit nicio copie de rezervă automată în folderul selectat</string>
     <string name="storage_restore_failed">Nu s-a putut restabili backupul automat</string>
     <string name="media_search_hint">Căutați după fișier sau chat</string>
+    <string name="chat_menu_notifications">Notificări și răspuns automat</string>
+    <string name="chat_hide_preview_title">Ascundeți textul în notificări</string>
+    <string name="chat_auto_reply_title">Răspuns automat în acest chat</string>
+    <string name="settings_amoled_title">AMOLED negru</string>
+    <string name="settings_amoled_summary">Fundal negru pur pe tema întunecată</string>
+    <string name="scheduled_edit_sim_title">Trimite prin SIM</string>
+    <string name="scheduled_sim_via">prin %1$s</string>
 </resources>

@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">bann mesaz ki pankor lir</string>
     <string name="chat_jump_to_unread">sot pour pa lir</string>
     <string name="notification_channel_chat">Mesaz: %1$s</string>
-    <string name="chat_menu_sound">son ek vibrasyon</string>
     <string name="chat_sound_title">son notifikasyon</string>
     <string name="chat_sound_default">Defo</string>
     <string name="chat_sound_pick">swazir son</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">rapel rapel</string>
     <string name="reply_reminder_text">pa bliye reponn: %1$s</string>
     <string name="settings_auto_reply_title">Repons otomatik</string>
-    <string name="settings_auto_reply_summary">reponn otomatikman bann SMS ki pe antre letan i aktive. bann nimero servis ek bann anvoyer repete i ganny sote.</string>
+    <string name="settings_auto_reply_summary">reponn otomatikman bann SMS ek MMS ki pe antre letan i aktive. bann nimero servis ek bann anvoyer repete i ganny sote.</string>
     <string name="settings_auto_reply_text_title">Teks repons otomatik</string>
     <string name="settings_auto_reply_text_empty">pa\'n ganny mete</string>
     <string name="settings_auto_reply_dialog_title">Teks repons otomatik</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">napa okenn backup otomatik ki\'n ganny trouve dan sa dosye selekte</string>
     <string name="storage_restore_failed">pa ti kapab restor sa backup otomatik</string>
     <string name="media_search_hint">rod par dosye oubyen chat</string>
+    <string name="chat_menu_notifications">notifikasyon &amp; larepons otomatik</string>
+    <string name="chat_hide_preview_title">kasyet teks dan notifikasyon</string>
+    <string name="chat_auto_reply_title">reponn otomatikman dan sa konversasyon</string>
+    <string name="settings_amoled_title">AMOLED nwanr</string>
+    <string name="settings_amoled_summary">fon nwanr pir dan tenm nwanr</string>
+    <string name="scheduled_edit_sim_title">Anvoy par SIM</string>
+    <string name="scheduled_sim_via">atraver %1$s</string>
 </resources>

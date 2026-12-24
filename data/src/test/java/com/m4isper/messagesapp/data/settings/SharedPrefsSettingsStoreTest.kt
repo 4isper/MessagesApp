@@ -90,6 +90,17 @@ class SharedPrefsSettingsStoreTest {
         }
 
     @Test
+    fun `amoled black survives a new store instance`() =
+        runBlocking {
+            val store = SharedPrefsSettingsStore(context)
+            assertFalse(store.observeSettings().first().amoledBlack)
+            store.setAmoledBlack(true)
+            assertTrue(SharedPrefsSettingsStore(context).observeSettings().first().amoledBlack)
+            store.setAmoledBlack(false)
+            assertFalse(SharedPrefsSettingsStore(context).observeSettings().first().amoledBlack)
+        }
+
+    @Test
     fun `toggles and default sim are persisted`() =
         runBlocking {
             SharedPrefsSettingsStore(context).apply {

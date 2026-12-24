@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Lugemata sõnumid</string>
     <string name="chat_jump_to_unread">Hüppa lugemata juurde</string>
     <string name="notification_channel_chat">Sõnumid: %1$s</string>
-    <string name="chat_menu_sound">Heli ja vibratsioon</string>
     <string name="chat_sound_title">Teavitusheli</string>
     <string name="chat_sound_default">Vaikimisi</string>
     <string name="chat_sound_pick">Valige heli</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Vastamise meeldetuletus</string>
     <string name="reply_reminder_text">Ärge unustage vastata: %1$s</string>
     <string name="settings_auto_reply_title">Automaatne vastus</string>
-    <string name="settings_auto_reply_summary">Kui see on lubatud, vastake sissetulevatele SMS-idele automaatselt. Teenuse numbrid ja korduvad saatjad jäetakse vahele.</string>
+    <string name="settings_auto_reply_summary">Kui see on lubatud, vastake automaatselt sissetulevatele SMS-idele ja MMS-idele. Teenuse numbrid ja korduvad saatjad jäetakse vahele.</string>
     <string name="settings_auto_reply_text_title">Automaatvastuse tekst</string>
     <string name="settings_auto_reply_text_empty">Pole määratud</string>
     <string name="settings_auto_reply_dialog_title">Automaatvastuse tekst</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Valitud kaustast ei leitud automaatset varundamist</string>
     <string name="storage_restore_failed">Automaatse varukoopia taastamine ei õnnestunud</string>
     <string name="media_search_hint">Otsige faili või vestluse järgi</string>
+    <string name="chat_menu_notifications">Märguanded ja automaatvastus</string>
+    <string name="chat_hide_preview_title">Peida tekst märguannetes</string>
+    <string name="chat_auto_reply_title">Automaatne vastamine selles vestluses</string>
+    <string name="settings_amoled_title">AMOLED must</string>
+    <string name="settings_amoled_summary">Puhas must taust tumedal teemal</string>
+    <string name="scheduled_edit_sim_title">Saada SIM-kaardi kaudu</string>
+    <string name="scheduled_sim_via">%1$s kaudu</string>
 </resources>

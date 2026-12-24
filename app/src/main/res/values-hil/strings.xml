@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Wala pa mabasa nga mga mensahe</string>
     <string name="chat_jump_to_unread">Maglukso sa wala mabasa</string>
     <string name="notification_channel_chat">Mga mensahe: %1$s</string>
-    <string name="chat_menu_sound">Tunog kag pagtiyog</string>
     <string name="chat_sound_title">Tunog sang abiso</string>
     <string name="chat_sound_default">Ikasarang</string>
     <string name="chat_sound_pick">Pilia ang tunog</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Pahanumdom sa pagsabat</string>
     <string name="reply_reminder_text">Indi pagkalimti nga magsabat: %1$s</string>
     <string name="settings_auto_reply_title">Auto-reply</string>
-    <string name="settings_auto_reply_summary">Awtomatiko nga magsabat sa nagasulod nga SMS samtang gina-enable. Ang mga numero sang serbisyo kag mga repeat sender ginalaktawan.</string>
+    <string name="settings_auto_reply_summary">Awtomatiko nga magsabat sa nagasulod nga SMS kag MMS samtang gina-enable. Ang mga numero sang serbisyo kag mga repeat sender ginalaktawan.</string>
     <string name="settings_auto_reply_text_title">Auto-reply text</string>
     <string name="settings_auto_reply_text_empty">Wala gintalana</string>
     <string name="settings_auto_reply_dialog_title">Auto-reply text</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Wala sing auto backup nga makita sa napili nga folder</string>
     <string name="storage_restore_failed">Indi mabalik ang auto backup</string>
     <string name="media_search_hint">Pangitaa paagi sa file ukon chat</string>
+    <string name="chat_menu_notifications">Mga abiso kag awtomatiko nga sabat</string>
+    <string name="chat_hide_preview_title">Itago ang teksto sa mga abiso</string>
+    <string name="chat_auto_reply_title">Auto-reply sa sini nga chat</string>
+    <string name="settings_amoled_title">AMOLED itom</string>
+    <string name="settings_amoled_summary">Puro itom nga background sa madulom nga tema</string>
+    <string name="scheduled_edit_sim_title">Ipadala paagi sa SIM</string>
+    <string name="scheduled_sim_via">paagi sa %1$s</string>
 </resources>

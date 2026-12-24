@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Okalmadyk habarlar</string>
     <string name="chat_jump_to_unread">Okalmadyk ýere geç</string>
     <string name="notification_channel_chat">Habarlar:%1$s</string>
-    <string name="chat_menu_sound">Ses we yrgyldy</string>
     <string name="chat_sound_title">Duýduryş sesi</string>
     <string name="chat_sound_default">Bellenen</string>
     <string name="chat_sound_pick">Ses saýlaň</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Eratlatma jogap ber</string>
     <string name="reply_reminder_text">Jogap bermegi ýatdan çykarmaň:%1$s</string>
     <string name="settings_auto_reply_title">Awto-jogap</string>
-    <string name="settings_auto_reply_summary">Işledilen wagty gelýän SMS-e awtomatiki jogap beriň. Hyzmat belgileri we gaýtalaýan iberijiler atlanýar.</string>
+    <string name="settings_auto_reply_summary">Işledilende gelýän SMS we MMS-e awtomatiki jogap beriň. Hyzmat belgileri we gaýtalaýan iberijiler atlanýar.</string>
     <string name="settings_auto_reply_text_title">Awto-jogap teksti</string>
     <string name="settings_auto_reply_text_empty">Bellenmedi</string>
     <string name="settings_auto_reply_dialog_title">Awto-jogap teksti</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Saýlanan bukjada awtomatiki ätiýaçlyk tapylmady</string>
     <string name="storage_restore_failed">Awto ätiýaçlyk nusgasyny dikeldip bolmady</string>
     <string name="media_search_hint">Faýl ýa-da söhbet arkaly gözläň</string>
+    <string name="chat_menu_notifications">Duýduryşlar we awtomatiki jogap</string>
+    <string name="chat_hide_preview_title">Teksti habarnamalarda gizläň</string>
+    <string name="chat_auto_reply_title">Bu söhbetdeşlikde awtomatiki jogap</string>
+    <string name="settings_amoled_title">AMOLED gara</string>
+    <string name="settings_amoled_summary">Garaňky mowzukda arassa gara fon</string>
+    <string name="scheduled_edit_sim_title">SIM arkaly iber</string>
+    <string name="scheduled_sim_via">%1$s arkaly</string>
 </resources>

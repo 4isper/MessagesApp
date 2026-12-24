@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Ngaahi pōpoaki teʻeki lau</string>
     <string name="chat_jump_to_unread">Puna ki he teʻeki lau</string>
     <string name="notification_channel_chat">Ngaahi fekau: %1$s</string>
-    <string name="chat_menu_sound">Le\'o &amp; ngaueue</string>
     <string name="chat_sound_title">Le\'o \'o e fakatokanga</string>
     <string name="chat_sound_default">Tefito</string>
     <string name="chat_sound_pick">Fili le\'o .</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Tali fakamanatu</string>
     <string name="reply_reminder_text">\'Oua \'e ngalo ke tali: %1$s</string>
     <string name="settings_auto_reply_title">Tali ʻotomētiki</string>
-    <string name="settings_auto_reply_summary">Tali \'otometiki ki he SMS \'oku ha\'u lolotonga \'oku faka\'ata. \'Oku fakalaka \'a e ngaahi fika \'o e sevesi mo e kau toutou \'ave.</string>
+    <string name="settings_auto_reply_summary">Tali \'otometiki ki he SMS mo e MMS \'oku ha\'u lolotonga \'oku faka\'ata. \'Oku fakalaka \'a e ngaahi fika \'o e sevesi mo e kau toutou \'ave.</string>
     <string name="settings_auto_reply_text_title">Ko e tohi tali ʻotomētiká</string>
     <string name="settings_auto_reply_text_empty">\'Ikai seti</string>
     <string name="settings_auto_reply_dialog_title">Ko e tohi tali ʻotomētiká</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">\'Oku \'ikai ke ma\'u ha backup \'otometiki \'i he folder kuo fili .</string>
     <string name="storage_restore_failed">Na\'e \'ikai lava ke fakafoki mai \'a e backup \'otometiki</string>
     <string name="media_search_hint">Fekumi \'i he faile pe talanoa .</string>
+    <string name="chat_menu_notifications">Ngaahi fakatokanga &amp; tali \'otometiki</string>
+    <string name="chat_hide_preview_title">Fufū e ngaahi tohi ʻi he ngaahi fakatokanga</string>
+    <string name="chat_auto_reply_title">Tali \'otometiki \'i he talanoa ko \'eni</string>
+    <string name="settings_amoled_title">AMOLED \'uli\'uli</string>
+    <string name="settings_amoled_summary">Fonua \'uli\'uli ma\'a \'i he kaveinga fakapo\'uli</string>
+    <string name="scheduled_edit_sim_title">Fekau\'i atu \'o fakafou \'i he SIM</string>
+    <string name="scheduled_sim_via">\'o fakafou \'i he %1$s</string>
 </resources>

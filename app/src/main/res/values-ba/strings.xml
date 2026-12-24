@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Уҡылмаған хәбәрҙәр</string>
     <string name="chat_jump_to_unread">Уҡылмағанға күсергә</string>
     <string name="notification_channel_chat">Хәбәрҙәр: %1$s</string>
-    <string name="chat_menu_sound">Тауыш һәм тирбәлеү</string>
     <string name="chat_sound_title">Хәбәр итеү тауышы</string>
     <string name="chat_sound_default">Иғтибарһыҙлыҡ</string>
     <string name="chat_sound_pick">Тауыш һайлау .</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Яуап иҫкәртмәһе</string>
     <string name="reply_reminder_text">Яуап бирергә онотмағыҙ: %1$s</string>
     <string name="settings_auto_reply_title">Автояуап</string>
-    <string name="settings_auto_reply_summary">Автоматик рәүештә килгән СМС-ҡа яуап бирергә, ә өҫтөндә. Хеҙмәт номерҙары һәм ҡабат ебәргәндәр үткәрелә.</string>
+    <string name="settings_auto_reply_summary">Автоматик рәүештә килгән СМС һәм ММС-ҡа яуап бирергә, ә өҫтөндә. Хеҙмәт номерҙары һәм ҡабат ебәргәндәр үткәрелә.</string>
     <string name="settings_auto_reply_text_title">Автояуап тексы</string>
     <string name="settings_auto_reply_text_empty">Ҡуйылмаған</string>
     <string name="settings_auto_reply_dialog_title">Автояуап тексы</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Һайланған папкала автоматик резерв күсермәһе табылмаған</string>
     <string name="storage_restore_failed">Авто резерв копияһын тергеҙә алманы</string>
     <string name="media_search_hint">Файл йәки чат буйынса эҙләү</string>
+    <string name="chat_menu_notifications">Хәбәр итеүҙәр һәм автояуап</string>
+    <string name="chat_hide_preview_title">Хәбәр итеүҙәрҙә тексты йәшереү</string>
+    <string name="chat_auto_reply_title">Был чатта автояуап бирегеҙ</string>
+    <string name="settings_amoled_title">АМОЛЕД ҡара</string>
+    <string name="settings_amoled_summary">Ҡараңғы темала саф ҡара фон</string>
+    <string name="scheduled_edit_sim_title">SIM-карта аша ебәрергә</string>
+    <string name="scheduled_sim_via">аша %1$s</string>
 </resources>

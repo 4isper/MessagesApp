@@ -180,6 +180,16 @@ class ObserveConversationListUseCaseTest {
         override suspend fun clearSnooze(threadId: Long) {
             flags.value = flags.value.copy(snoozedUntilMillis = flags.value.snoozedUntilMillis - threadId)
         }
+
+        override suspend fun setAutoReply(
+            threadId: Long,
+            enabled: Boolean,
+        ) = Unit
+
+        override suspend fun setHidePreview(
+            threadId: Long,
+            hidden: Boolean,
+        ) = Unit
     }
 
     private val anna = conversation(1L, "+79990001122")

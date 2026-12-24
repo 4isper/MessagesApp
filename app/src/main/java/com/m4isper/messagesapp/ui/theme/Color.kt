@@ -73,3 +73,11 @@ val InversePrimaryDark = Color(0xFF00696B)
 val SurfaceDimDark = Color(0xFF0D1514)
 val SurfaceBrightDark = Color(0xFF1E2725)
 val ScrimDark = Color(0xFF000000)
+
+// AMOLED-тёмная тема: чистый чёрный фон без teal-подсветки, контейнеры — нейтральные тёмно-серые.
+val AmoledBackground = Color(0xFF000000)
+val AmoledSurfaceLow = Color(0xFF0A0A0A)
+val AmoledSurface = Color(0xFF111111)
+val AmoledSurfaceHigh = Color(0xFF171717)
+val AmoledSurfaceHighest = Color(0xFF1F1F1F)
+val AmoledSurfaceBright = Color(0xFF2A2A2A)

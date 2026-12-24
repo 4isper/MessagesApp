@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Mesaji no łeti</string>
     <string name="chat_jump_to_unread">Salta a non leto</string>
     <string name="notification_channel_chat">Mesaji: %1$s</string>
-    <string name="chat_menu_sound">Sono e vibrasion</string>
     <string name="chat_sound_title">Son de notifica</string>
     <string name="chat_sound_default">Predefinìo</string>
     <string name="chat_sound_pick">Scegli el son</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Risposta ricordo</string>
     <string name="reply_reminder_text">No desmentegarte de rispondar: %1$s</string>
     <string name="settings_auto_reply_title">Risposta automatica</string>
-    <string name="settings_auto_reply_summary">Rispondi in modo automatico ai SMS in entrata co te si ativà. I numeri de servisio e i mitenti ripetuti i vien saltài.</string>
+    <string name="settings_auto_reply_summary">Rispondi in modo automatico ai SMS e ai MMS in entrata co te si ativà. I numeri de servisio e i mitenti ripetuti i vien saltài.</string>
     <string name="settings_auto_reply_text_title">Testo de risposta automatica</string>
     <string name="settings_auto_reply_text_empty">No stà meso</string>
     <string name="settings_auto_reply_dialog_title">Testo de risposta automatica</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">No ghe xe stà un backup automatico inte ła cartèła sełesionà</string>
     <string name="storage_restore_failed">No se pol ripristinar el backup automatico</string>
     <string name="media_search_hint">Serca par file o chat</string>
+    <string name="chat_menu_notifications">Notifeghe e risposta automatica</string>
+    <string name="chat_hide_preview_title">Sconder el testo inte łe notifeghe</string>
+    <string name="chat_auto_reply_title">Risposta automatica in sta ciacołada</string>
+    <string name="settings_amoled_title">nero AMOLED</string>
+    <string name="settings_amoled_summary">Sfondo nero puro in tema scuro</string>
+    <string name="scheduled_edit_sim_title">Manda via SIM</string>
+    <string name="scheduled_sim_via">via %1$s</string>
 </resources>

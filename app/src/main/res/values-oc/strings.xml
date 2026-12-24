@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Messatges non legits</string>
     <string name="chat_jump_to_unread">Sautatz a non legit</string>
     <string name="notification_channel_chat">Messatges : %1$s</string>
-    <string name="chat_menu_sound">Son e vibracion</string>
     <string name="chat_sound_title">Son de notificacion</string>
     <string name="chat_sound_default">Defaut</string>
     <string name="chat_sound_pick">Causissètz lo son</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Rapèl de responsa</string>
     <string name="reply_reminder_text">Oblidetz pas de respondre : %1$s</string>
     <string name="settings_auto_reply_title">Responsa automatica</string>
-    <string name="settings_auto_reply_summary">Respondètz automaticament als SMS entrants mentre qu\'es activat. Los numèros de servici e los expeditors repetits son sautats.</string>
+    <string name="settings_auto_reply_summary">Respondètz automaticament als SMS e MMS entrants mentre qu\'es activat. Los numèros de servici e los expeditors repetits son sautats.</string>
     <string name="settings_auto_reply_text_title">Tèxte de responsa automatica</string>
     <string name="settings_auto_reply_text_empty">Pas definit</string>
     <string name="settings_auto_reply_dialog_title">Tèxte de responsa automatica</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Cap de còpia de seguretat automatica pas trobada dins lo dorsièr seleccionat</string>
     <string name="storage_restore_failed">Impossible de restablir la còpia de seguretat automatica</string>
     <string name="media_search_hint">Cercar per fichièr o chat</string>
+    <string name="chat_menu_notifications">Notificacions e responsa automatica</string>
+    <string name="chat_hide_preview_title">Amagar lo tèxte dins las notificacions</string>
+    <string name="chat_auto_reply_title">Responsa automatica dins aqueste chat</string>
+    <string name="settings_amoled_title">negre AMOLED</string>
+    <string name="settings_amoled_summary">Fons negre pur en tèma escur</string>
+    <string name="scheduled_edit_sim_title">Enviar via SIM</string>
+    <string name="scheduled_sim_via">via %1$s</string>
 </resources>

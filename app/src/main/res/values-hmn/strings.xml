@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Cov lus tsis tau nyeem</string>
     <string name="chat_jump_to_unread">Dhia mus tsis tau nyeem</string>
     <string name="notification_channel_chat">Cov lus: %1$s</string>
-    <string name="chat_menu_sound">Suab &amp; vibration</string>
     <string name="chat_sound_title">Ceeb toom suab</string>
     <string name="chat_sound_default">Default</string>
     <string name="chat_sound_pick">Xaiv lub suab</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Teb ceeb toom</string>
     <string name="reply_reminder_text">Tsis txhob hnov ​​qab teb: %1$s</string>
     <string name="settings_auto_reply_title">Nws pib teb</string>
-    <string name="settings_auto_reply_summary">Tsis siv neeg teb rau SMS xa tuaj thaum qhib. Cov lej pabcuam thiab cov neeg xa rov qab tau hla.</string>
+    <string name="settings_auto_reply_summary">Tsis siv neeg teb rau SMS thiab MMS xa tuaj thaum qhib. Cov lej pabcuam thiab cov neeg xa rov qab tau hla.</string>
     <string name="settings_auto_reply_text_title">Auto-reply text</string>
     <string name="settings_auto_reply_text_empty">Tsis teem</string>
     <string name="settings_auto_reply_dialog_title">Auto-reply text</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Tsis muaj nws pib thaub qab pom nyob rau hauv daim nplaub tshev xaiv</string>
     <string name="storage_restore_failed">Tsis tuaj yeem rov qab pib qhov thaub qab</string>
     <string name="media_search_hint">Nrhiav los ntawm cov ntaub ntawv lossis sib tham</string>
+    <string name="chat_menu_notifications">Kev ceeb toom &amp; auto-reply</string>
+    <string name="chat_hide_preview_title">Nkaum ntawv hauv kev ceeb toom</string>
+    <string name="chat_auto_reply_title">Nws pib teb hauv qhov kev sib tham no</string>
+    <string name="settings_amoled_title">AMOLED dub</string>
+    <string name="settings_amoled_summary">Ntshiab dub tom qab hauv cov ntsiab lus tsaus</string>
+    <string name="scheduled_edit_sim_title">Xa los ntawm SIM</string>
+    <string name="scheduled_sim_via">ntawm %1$s</string>
 </resources>

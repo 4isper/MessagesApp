@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">ئوقۇلمىغان ئۇچۇرلار</string>
     <string name="chat_jump_to_unread">ئوقۇلماسلىققا ئاتلىنىڭ</string>
     <string name="notification_channel_chat">ئۇچۇرلار:%1$s</string>
-    <string name="chat_menu_sound">ئاۋاز ۋە تەۋرىنىش</string>
     <string name="chat_sound_title">ئۇقتۇرۇش ئاۋازى</string>
     <string name="chat_sound_default">سۈكۈتتىكى</string>
     <string name="chat_sound_pick">ئاۋازنى تاللاڭ</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">ئەسكەرتىش</string>
     <string name="reply_reminder_text">جاۋاب بېرىشنى ئۇنتۇپ قالماڭ:%1$s</string>
     <string name="settings_auto_reply_title">ئاپتوماتىك جاۋاب</string>
-    <string name="settings_auto_reply_summary">قوزغىتىلغان ۋاقىتتا كەلگەن قىسقا ئۇچۇرغا ئاپتوماتىك جاۋاب قايتۇرۇڭ. مۇلازىمەت نومۇرى ۋە تەكرار ئەۋەتكۈچىلەر ئاتلاپ كەتتى.</string>
+    <string name="settings_auto_reply_summary">قوزغىتىلغان ۋاقىتتا كەلگەن قىسقا ئۇچۇر ۋە MMS غا ئاپتوماتىك جاۋاب قايتۇرۇڭ. مۇلازىمەت نومۇرى ۋە تەكرار ئەۋەتكۈچىلەر ئاتلاپ كەتتى.</string>
     <string name="settings_auto_reply_text_title">ئاپتوماتىك جاۋاب تېكىستى</string>
     <string name="settings_auto_reply_text_empty">تەڭشەلمىدى</string>
     <string name="settings_auto_reply_dialog_title">ئاپتوماتىك جاۋاب تېكىستى</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">تاللانغان ھۆججەت قىسقۇچتا ئاپتوماتىك زاپاسلاش تېپىلمىدى</string>
     <string name="storage_restore_failed">ئاپتوماتىك زاپاسلاشنى ئەسلىگە كەلتۈرەلمىدى</string>
     <string name="media_search_hint">ھۆججەت ياكى پاراڭ ئارقىلىق ئىزدەڭ</string>
+    <string name="chat_menu_notifications">ئۇقتۇرۇش ۋە ئاپتوماتىك جاۋاب</string>
+    <string name="chat_hide_preview_title">ئۇقتۇرۇشتا تېكىستنى يوشۇرۇش</string>
+    <string name="chat_auto_reply_title">بۇ پاراڭدا ئاپتوماتىك جاۋاب قايتۇرۇش</string>
+    <string name="settings_amoled_title">AMOLED black</string>
+    <string name="settings_amoled_summary">قاراڭغۇ تېمىدىكى ساپ قارا تەگلىك</string>
+    <string name="scheduled_edit_sim_title">SIM ئارقىلىق ئەۋەتىڭ</string>
+    <string name="scheduled_sim_via">ئارقىلىق%1$s</string>
 </resources>

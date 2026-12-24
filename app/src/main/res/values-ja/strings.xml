@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">未読メッセージ</string>
     <string name="chat_jump_to_unread">未読にジャンプ</string>
     <string name="notification_channel_chat">メッセージ: %1$s</string>
-    <string name="chat_menu_sound">音と振動</string>
     <string name="chat_sound_title">通知音</string>
     <string name="chat_sound_default">デフォルト</string>
     <string name="chat_sound_pick">サウンドを選択する</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">返信リマインダー</string>
     <string name="reply_reminder_text">忘れずに返信してください: %1$s</string>
     <string name="settings_auto_reply_title">自動返信</string>
-    <string name="settings_auto_reply_summary">有効にすると、受信 SMS に自動的に返信します。サービス番号と再送信者はスキップされます。</string>
+    <string name="settings_auto_reply_summary">有効にすると、受信 SMS および MMS に自動的に返信します。サービス番号と再送信者はスキップされます。</string>
     <string name="settings_auto_reply_text_title">自動返信テキスト</string>
     <string name="settings_auto_reply_text_empty">未設定</string>
     <string name="settings_auto_reply_dialog_title">自動返信テキスト</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">選択したフォルダーに自動バックアップが見つかりません</string>
     <string name="storage_restore_failed">自動バックアップを復元できませんでした</string>
     <string name="media_search_hint">ファイルまたはチャットで検索</string>
+    <string name="chat_menu_notifications">通知と自動返信</string>
+    <string name="chat_hide_preview_title">通知内のテキストを非表示にする</string>
+    <string name="chat_auto_reply_title">このチャットで自動返信する</string>
+    <string name="settings_amoled_title">AMOLEDブラック</string>
+    <string name="settings_amoled_summary">暗いテーマの純粋な黒の背景</string>
+    <string name="scheduled_edit_sim_title">SIM経由で送信</string>
+    <string name="scheduled_sim_via">%1$s経由</string>
 </resources>

@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Непрочитані повідомлення</string>
     <string name="chat_jump_to_unread">Перейти до непрочитаного</string>
     <string name="notification_channel_chat">Повідомлення: %1$s</string>
-    <string name="chat_menu_sound">Звук і вібрація</string>
     <string name="chat_sound_title">Звук сповіщення</string>
     <string name="chat_sound_default">За замовчуванням</string>
     <string name="chat_sound_pick">Виберіть звук</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Нагадування про відповідь</string>
     <string name="reply_reminder_text">Не забудьте відповісти: %1$s</string>
     <string name="settings_auto_reply_title">Автовідповідь</string>
-    <string name="settings_auto_reply_summary">Автоматично відповідати на вхідні SMS, якщо ввімкнено. Сервісні номери та повторні відправники пропускаються.</string>
+    <string name="settings_auto_reply_summary">Автоматично відповідати на вхідні SMS і MMS, якщо ввімкнено. Сервісні номери та повторні відправники пропускаються.</string>
     <string name="settings_auto_reply_text_title">Текст автовідповіді</string>
     <string name="settings_auto_reply_text_empty">Не встановлено</string>
     <string name="settings_auto_reply_dialog_title">Текст автовідповіді</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">У вибраній папці не знайдено автоматичного резервного копіювання</string>
     <string name="storage_restore_failed">Не вдалося відновити автоматичне резервне копіювання</string>
     <string name="media_search_hint">Пошук по файлу або чату</string>
+    <string name="chat_menu_notifications">Сповіщення та автовідповідь</string>
+    <string name="chat_hide_preview_title">Приховати текст у сповіщеннях</string>
+    <string name="chat_auto_reply_title">Автовідповідь у цьому чаті</string>
+    <string name="settings_amoled_title">AMOLED чорний</string>
+    <string name="settings_amoled_summary">Чистий чорний фон у темній темі</string>
+    <string name="scheduled_edit_sim_title">Надіслати через SIM</string>
+    <string name="scheduled_sim_via">через %1$s</string>
 </resources>

@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Olästa meddelanden</string>
     <string name="chat_jump_to_unread">Hoppa till oläst</string>
     <string name="notification_channel_chat">Meddelanden: %1$s</string>
-    <string name="chat_menu_sound">Ljud &amp; vibration</string>
     <string name="chat_sound_title">Aviseringsljud</string>
     <string name="chat_sound_default">Standard</string>
     <string name="chat_sound_pick">Välj ljud</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Svarspåminnelse</string>
     <string name="reply_reminder_text">Glöm inte att svara: %1$s</string>
     <string name="settings_auto_reply_title">Autosvar</string>
-    <string name="settings_auto_reply_summary">Svara automatiskt på inkommande SMS när det är aktiverat. Servicenummer och återkommande avsändare hoppas över.</string>
+    <string name="settings_auto_reply_summary">Svara automatiskt på inkommande SMS och MMS när det är aktiverat. Servicenummer och återkommande avsändare hoppas över.</string>
     <string name="settings_auto_reply_text_title">Autosvar text</string>
     <string name="settings_auto_reply_text_empty">Inte inställt</string>
     <string name="settings_auto_reply_dialog_title">Autosvar text</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Ingen automatisk säkerhetskopiering hittades i den valda mappen</string>
     <string name="storage_restore_failed">Det gick inte att återställa den automatiska säkerhetskopieringen</string>
     <string name="media_search_hint">Sök efter fil eller chatt</string>
+    <string name="chat_menu_notifications">Aviseringar och autosvar</string>
+    <string name="chat_hide_preview_title">Dölj text i aviseringar</string>
+    <string name="chat_auto_reply_title">Svara automatiskt i den här chatten</string>
+    <string name="settings_amoled_title">AMOLED svart</string>
+    <string name="settings_amoled_summary">Ren svart bakgrund i mörkt tema</string>
+    <string name="scheduled_edit_sim_title">Skicka via SIM</string>
+    <string name="scheduled_sim_via">via %1$s</string>
 </resources>

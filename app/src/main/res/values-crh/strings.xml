@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Окъулмагъан хаберлер .</string>
     <string name="chat_jump_to_unread">Окъулмагъан ерге атламакъ .</string>
     <string name="notification_channel_chat">Хаберлер: %1$s</string>
-    <string name="chat_menu_sound">Сес ве титрев</string>
     <string name="chat_sound_title">Хабердарлыкъ сеси .</string>
     <string name="chat_sound_default">Огюнден козь огюне алынгъан</string>
     <string name="chat_sound_pick">Сесни сечип алынъыз .</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Джевап хатырлатмасы .</string>
     <string name="reply_reminder_text">Джевап бермеге унутма: %1$s</string>
     <string name="settings_auto_reply_title">Автоджевап</string>
-    <string name="settings_auto_reply_summary">Ишлетильген вакъытта кельген СМС-лерге автоматик джевап бермек. Хызмет ракъамлары ве текрар ёллайыджылар атыла.</string>
+    <string name="settings_auto_reply_summary">Ишлетильген вакъытта кельген СМС ве ММС-лерге автоматик джевап бермек. Хызмет ракъамлары ве текрар ёллайыджылар атыла.</string>
     <string name="settings_auto_reply_text_title">Автоджевап метни</string>
     <string name="settings_auto_reply_text_empty">Къойулмагъан .</string>
     <string name="settings_auto_reply_dialog_title">Автоджевап метни</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Сечильген папкада автоматик архив тапылмады .</string>
     <string name="storage_restore_failed">Автоматик архивни къайтарып оламады .</string>
     <string name="media_search_hint">Файл я да чат боюнджа къыдырынъыз .</string>
+    <string name="chat_menu_notifications">Хабердарлыкълар ве автоматик джевап</string>
+    <string name="chat_hide_preview_title">Бильдирювлерде метинни гизлемек .</string>
+    <string name="chat_auto_reply_title">Бу лакъырдыда автоджевап</string>
+    <string name="settings_amoled_title">АМОЛЕД къара .</string>
+    <string name="settings_amoled_summary">Къаранлыкъ мевзуда темиз къара фон .</string>
+    <string name="scheduled_edit_sim_title">СИМ-карта ярдымынен ёлламакъ</string>
+    <string name="scheduled_sim_via">%1$s вастасынен</string>
 </resources>

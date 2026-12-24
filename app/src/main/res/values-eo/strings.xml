@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Nelegitaj mesaĝoj</string>
     <string name="chat_jump_to_unread">Saltu al nelegita</string>
     <string name="notification_channel_chat">Mesaĝoj: %1$s</string>
-    <string name="chat_menu_sound">Sono kaj vibrado</string>
     <string name="chat_sound_title">Sciiga sono</string>
     <string name="chat_sound_default">Defaŭlte</string>
     <string name="chat_sound_pick">Elektu sonon</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Responda memorigilo</string>
     <string name="reply_reminder_text">Ne forgesu respondi: %1$s</string>
     <string name="settings_auto_reply_title">Aŭtomata respondo</string>
-    <string name="settings_auto_reply_summary">Aŭtomate respondu al envenanta SMS dum ĝi estas ebligita. Servaj numeroj kaj ripetaj sendintoj estas preterlasitaj.</string>
+    <string name="settings_auto_reply_summary">Aŭtomate respondu al envenantaj SMS kaj MMS dum ĝi estas ebligita. Servaj numeroj kaj ripetaj sendintoj estas preterlasitaj.</string>
     <string name="settings_auto_reply_text_title">Aŭtomate responda teksto</string>
     <string name="settings_auto_reply_text_empty">Ne fiksita</string>
     <string name="settings_auto_reply_dialog_title">Aŭtomate responda teksto</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Neniu aŭtomata sekurkopio trovita en la elektita dosierujo</string>
     <string name="storage_restore_failed">Ne eblis restarigi la aŭtomatan sekurkopion</string>
     <string name="media_search_hint">Serĉu per dosiero aŭ babilejo</string>
+    <string name="chat_menu_notifications">Sciigoj kaj aŭtomata respondo</string>
+    <string name="chat_hide_preview_title">Kaŝi tekston en sciigoj</string>
+    <string name="chat_auto_reply_title">Aŭtomate respondu en ĉi tiu babilejo</string>
+    <string name="settings_amoled_title">AMOLED nigra</string>
+    <string name="settings_amoled_summary">Pura nigra fono en malhela temo</string>
+    <string name="scheduled_edit_sim_title">Sendu per SIM</string>
+    <string name="scheduled_sim_via">per %1$s</string>
 </resources>

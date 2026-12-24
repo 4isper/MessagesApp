@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Neprebrana sporočila</string>
     <string name="chat_jump_to_unread">Skoči na neprebrano</string>
     <string name="notification_channel_chat">Sporočila: %1$s</string>
-    <string name="chat_menu_sound">Zvok in vibracije</string>
     <string name="chat_sound_title">Zvok obvestila</string>
     <string name="chat_sound_default">Privzeto</string>
     <string name="chat_sound_pick">Izberite zvok</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Opomnik za odgovor</string>
     <string name="reply_reminder_text">Ne pozabite odgovoriti: %1$s</string>
     <string name="settings_auto_reply_title">Samodejni odgovor</string>
-    <string name="settings_auto_reply_summary">Samodejno odgovori na dohodna sporočila SMS, ko je omogočeno. Servisne številke in ponavljajoči se pošiljatelji so preskočeni.</string>
+    <string name="settings_auto_reply_summary">Samodejno odgovori na dohodna sporočila SMS in MMS, ko je omogočeno. Servisne številke in ponavljajoči se pošiljatelji so preskočeni.</string>
     <string name="settings_auto_reply_text_title">Besedilo samodejnega odgovora</string>
     <string name="settings_auto_reply_text_empty">Ni nastavljeno</string>
     <string name="settings_auto_reply_dialog_title">Besedilo samodejnega odgovora</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">V izbrani mapi ni bilo mogoče najti samodejnega varnostnega kopiranja</string>
     <string name="storage_restore_failed">Samodejne varnostne kopije ni bilo mogoče obnoviti</string>
     <string name="media_search_hint">Išči po datoteki ali klepetu</string>
+    <string name="chat_menu_notifications">Obvestila in samodejni odgovor</string>
+    <string name="chat_hide_preview_title">Skrij besedilo v obvestilih</string>
+    <string name="chat_auto_reply_title">Samodejni odgovor v tem klepetu</string>
+    <string name="settings_amoled_title">AMOLED črna</string>
+    <string name="settings_amoled_summary">Čisto črno ozadje v temni temi</string>
+    <string name="scheduled_edit_sim_title">Pošlji prek kartice SIM</string>
+    <string name="scheduled_sim_via">prek %1$s</string>
 </resources>

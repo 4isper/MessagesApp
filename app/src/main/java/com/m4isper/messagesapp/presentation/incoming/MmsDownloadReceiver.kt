@@ -109,8 +109,9 @@ class MmsDownloadReceiver : BroadcastReceiver() {
         val archiveByRule = !chatOpen && graph.shouldArchiveIncoming(downloaded.sender, text)
         graph.setConversationArchived(downloaded.threadId, archived = archiveByRule)
         val settings = graph.observeSettings().first()
-        if (settings.notificationsEnabled && !chatOpen && !archiveByRule) {
-            notifyAbout(application, downloaded, settings)
+        if (!chatOpen && !archiveByRule) {
+            runCatching { graph.autoReply(downloaded.threadId, downloaded.sender, text, downloaded.subscriptionId) }
+            if (settings.notificationsEnabled) notifyAbout(application, downloaded, settings)
         }
     }
 
@@ -133,7 +134,8 @@ class MmsDownloadReceiver : BroadcastReceiver() {
             muted = flags.isMuted(downloaded.threadId) || settings.isQuietAt(System.currentTimeMillis()),
             hideContent =
                 graph.observeSecurity().first().hideNotificationPreviews ||
-                    flags.isLocked(downloaded.threadId),
+                    flags.isLocked(downloaded.threadId) ||
+                    flags.hidesPreview(downloaded.threadId),
             reminderDelayMillis = settings.unreadReminderMinutes.toLong() * MILLIS_PER_MINUTE,
             soundUri = flags.soundUri(downloaded.threadId),
             vibrate = !flags.isVibrationOff(downloaded.threadId),

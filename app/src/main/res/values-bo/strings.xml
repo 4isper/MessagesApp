@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">མ་བཀླགས་པའི་འཕྲིན་ཡིག།</string>
     <string name="chat_jump_to_unread">མ་བཀླགས་པར་མཆོངས།</string>
     <string name="notification_channel_chat">འཕྲིན་ཡིག: %1$s</string>
-    <string name="chat_menu_sound">སྒྲ་དང་འགུལ་སྐྱོད།</string>
     <string name="chat_sound_title">བརྡ་ཐོའི་སྒྲ།</string>
     <string name="chat_sound_default">ལུགས་འགལ</string>
     <string name="chat_sound_pick">སྒྲ་འདེམས།</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">ལན་འདེབས་དྲན་སྐུལ།</string>
     <string name="reply_reminder_text">ལན་འདེབས་མ་བརྗེད་རོགས།: %1$s</string>
     <string name="settings_auto_reply_title">རང་འགུལ་ལན་འདེབས།</string>
-    <string name="settings_auto_reply_summary">ལྕོགས་ཅན་བཟོས་པའི་སྐབས་སུ་རང་འགུལ་གྱིས་ནང་དུ་འབྱོར་བའི་འཕྲིན་ཐུང་ལ་ལན་འདེབས་བྱེད། ཞབས་ཞུའི་ཨང་གྲངས་དང་བསྐྱར་གཏོང་བྱེད་མཁན་བརྒལ་ཡོད།</string>
+    <string name="settings_auto_reply_summary">ལྕོགས་ཅན་བཟོས་པའི་སྐབས་སུ་ནང་དུ་འབྱོར་བའི་SMSདང་MMSལ་རང་འགུལ་གྱིས་ལན་འདེབས་བྱེད། ཞབས་ཞུའི་ཨང་གྲངས་དང་བསྐྱར་གཏོང་བྱེད་མཁན་བརྒལ་ཡོད།</string>
     <string name="settings_auto_reply_text_title">རང་འགུལ་ལན་འདེབས་ཡི་གེ།</string>
     <string name="settings_auto_reply_text_empty">སྒྲིག་མེད།</string>
     <string name="settings_auto_reply_dialog_title">རང་འགུལ་ལན་འདེབས་ཡི་གེ།</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">བདམས་པའི་སྣོད་ནང་རང་འགུལ་གྱི་རྒྱབ་སྣོན་རྙེད་མ་སོང་།</string>
     <string name="storage_restore_failed">རང་འགུལ་རྒྱབ་ལྗོངས་སླར་གསོ་བྱེད་མ་ཐུབ།</string>
     <string name="media_search_hint">ཡིག་ཆའམ་གླེང་མོལ་བརྒྱུད་འཚོལ་ཞིབ།</string>
+    <string name="chat_menu_notifications">བརྡ་ཁྱབ་དང་རང་འགུལ་ལན་འདེབས།</string>
+    <string name="chat_hide_preview_title">བརྡ་ཐོའི་ནང་ཡི་གེ་སྦས།</string>
+    <string name="chat_auto_reply_title">གླེང་མོལ་འདིའི་ནང་རང་འགུལ་ལན་འདེབས།</string>
+    <string name="settings_amoled_title">AMOLED ནག་པོ།</string>
+    <string name="settings_amoled_summary">ནག་པོའི་བརྗོད་གཞིའི་རྒྱབ་ལྗོངས་ནག་པོ་གཙང་མ།</string>
+    <string name="scheduled_edit_sim_title">SIM བརྒྱུད་ནས་བསྐུར།</string>
+    <string name="scheduled_sim_via">%1$s བརྒྱུད་ནས།</string>
 </resources>

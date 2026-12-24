@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Lukemattomat viestit</string>
     <string name="chat_jump_to_unread">Siirry lukemattomiin</string>
     <string name="notification_channel_chat">Viestit: %1$s</string>
-    <string name="chat_menu_sound">Ääni &amp; värinä</string>
     <string name="chat_sound_title">Ilmoitusääni</string>
     <string name="chat_sound_default">Oletus</string>
     <string name="chat_sound_pick">Valitse ääni</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Vastausmuistutus</string>
     <string name="reply_reminder_text">Muista vastata: %1$s</string>
     <string name="settings_auto_reply_title">Automaattinen vastaus</string>
-    <string name="settings_auto_reply_summary">Vastaa automaattisesti saapuviin tekstiviesteihin, kun se on käytössä. Palvelunumerot ja toistuvat lähettäjät ohitetaan.</string>
+    <string name="settings_auto_reply_summary">Vastaa automaattisesti saapuviin teksti- ja multimediaviesteihin, kun se on käytössä. Palvelunumerot ja toistuvat lähettäjät ohitetaan.</string>
     <string name="settings_auto_reply_text_title">Automaattinen vastausteksti</string>
     <string name="settings_auto_reply_text_empty">Ei asetettu</string>
     <string name="settings_auto_reply_dialog_title">Automaattinen vastausteksti</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Valitusta kansiosta ei löytynyt automaattista varmuuskopiointia</string>
     <string name="storage_restore_failed">Automaattista varmuuskopiointia ei voitu palauttaa</string>
     <string name="media_search_hint">Hae tiedostolla tai chatilla</string>
+    <string name="chat_menu_notifications">Ilmoitukset ja automaattinen vastaus</string>
+    <string name="chat_hide_preview_title">Piilota teksti ilmoituksista</string>
+    <string name="chat_auto_reply_title">Automaattinen vastaus tässä chatissa</string>
+    <string name="settings_amoled_title">AMOLED musta</string>
+    <string name="settings_amoled_summary">Puhdas musta tausta tummalla teemalla</string>
+    <string name="scheduled_edit_sim_title">Lähetä SIM-kortilla</string>
+    <string name="scheduled_sim_via">kautta %1$s</string>
 </resources>

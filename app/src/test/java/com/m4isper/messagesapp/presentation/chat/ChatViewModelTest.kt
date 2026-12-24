@@ -35,6 +35,8 @@ import com.m4isper.messagesapp.domain.usecase.SaveSimChoiceUseCase
 import com.m4isper.messagesapp.domain.usecase.SendMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.SendMmsUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAppLockUseCase
+import com.m4isper.messagesapp.domain.usecase.SetConversationAutoReplyUseCase
+import com.m4isper.messagesapp.domain.usecase.SetConversationHidePreviewUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationLockUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationMutedUntilUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationMutedUseCase
@@ -146,6 +148,8 @@ class ChatViewModelTest {
             setConversationVibration = SetConversationVibrationUseCase(flags),
             setConversationMuted = SetConversationMutedUseCase(flags),
             setConversationMutedUntil = SetConversationMutedUntilUseCase(flags),
+            setConversationAutoReply = SetConversationAutoReplyUseCase(flags),
+            setConversationHidePreview = SetConversationHidePreviewUseCase(flags),
             snoozedUntil = SetConversationSnoozedUntilUseCase(flags),
             clearSnooze = ClearConversationSnoozeUseCase(flags),
             snoozeScheduler = SnoozeAlarmScheduler(RuntimeEnvironment.getApplication()),
@@ -718,6 +722,35 @@ class ChatViewModelTest {
             assertFalse(flags.state.value.isVibrationOff(7L))
             assertNull(viewModel.uiState.value.chatSoundUri)
             assertTrue(viewModel.uiState.value.chatVibration)
+        }
+
+    @Test
+    fun `chat hidden preview and auto-reply toggles are stored per thread and exposed in state`() =
+        runTest {
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            viewModel.open(threadId = 7L, address = "+79990001122", title = "Контакт", contactId = null)
+            advanceUntilIdle()
+            assertFalse(viewModel.uiState.value.chatHidePreview)
+            assertTrue(viewModel.uiState.value.chatAutoReply)
+
+            viewModel.setChatHidePreview(true)
+            viewModel.setChatAutoReply(false)
+            advanceUntilIdle()
+
+            assertTrue(flags.state.value.hidesPreview(7L))
+            assertTrue(flags.state.value.isAutoReplyOff(7L))
+            assertTrue(viewModel.uiState.value.chatHidePreview)
+            assertFalse(viewModel.uiState.value.chatAutoReply)
+
+            viewModel.setChatHidePreview(false)
+            viewModel.setChatAutoReply(true)
+            advanceUntilIdle()
+
+            assertFalse(flags.state.value.hidesPreview(7L))
+            assertFalse(flags.state.value.isAutoReplyOff(7L))
+            assertFalse(viewModel.uiState.value.chatHidePreview)
+            assertTrue(viewModel.uiState.value.chatAutoReply)
         }
 
     @Test

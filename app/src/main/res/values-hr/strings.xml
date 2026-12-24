@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Nepročitane poruke</string>
     <string name="chat_jump_to_unread">Skoči na nepročitano</string>
     <string name="notification_channel_chat">Poruke: %1$s</string>
-    <string name="chat_menu_sound">Zvuk i vibracija</string>
     <string name="chat_sound_title">Zvuk obavijesti</string>
     <string name="chat_sound_default">Zadano</string>
     <string name="chat_sound_pick">Odaberite zvuk</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Podsjetnik za odgovor</string>
     <string name="reply_reminder_text">Ne zaboravite odgovoriti: %1$s</string>
     <string name="settings_auto_reply_title">Automatski odgovor</string>
-    <string name="settings_auto_reply_summary">Automatski odgovori na dolazne SMS dok je omogućeno. Servisni brojevi i ponovni pošiljatelji se preskaču.</string>
+    <string name="settings_auto_reply_summary">Automatski odgovori na dolazne SMS i MMS dok je omogućen. Servisni brojevi i ponovni pošiljatelji se preskaču.</string>
     <string name="settings_auto_reply_text_title">Tekst automatskog odgovora</string>
     <string name="settings_auto_reply_text_empty">Nije postavljeno</string>
     <string name="settings_auto_reply_dialog_title">Tekst automatskog odgovora</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">U odabranoj mapi nije pronađena automatska sigurnosna kopija</string>
     <string name="storage_restore_failed">Nije moguće vratiti automatsku sigurnosnu kopiju</string>
     <string name="media_search_hint">Pretražujte prema datoteci ili chatu</string>
+    <string name="chat_menu_notifications">Obavijesti i automatski odgovor</string>
+    <string name="chat_hide_preview_title">Sakrij tekst u obavijestima</string>
+    <string name="chat_auto_reply_title">Automatski odgovor u ovom chatu</string>
+    <string name="settings_amoled_title">AMOLED crna</string>
+    <string name="settings_amoled_summary">Čista crna pozadina u tamnoj temi</string>
+    <string name="scheduled_edit_sim_title">Pošalji putem SIM-a</string>
+    <string name="scheduled_sim_via">preko %1$s</string>
 </resources>

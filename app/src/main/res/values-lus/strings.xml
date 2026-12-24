@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Message chhiar loh te</string>
     <string name="chat_jump_to_unread">Chhiar loh lamah zuang thla rawh</string>
     <string name="notification_channel_chat">Thuchah: %1$s</string>
-    <string name="chat_menu_sound">Sound &amp; vibration a awm bawk</string>
     <string name="chat_sound_title">Hriattirna ri</string>
     <string name="chat_sound_default">Hlawhchhamna</string>
     <string name="chat_sound_pick">Sound thlang rawh</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Reply hriattirna</string>
     <string name="reply_reminder_text">Reply theihnghilh suh: %1$s</string>
     <string name="settings_auto_reply_title">Auto-reply a ni</string>
-    <string name="settings_auto_reply_summary">Enable a nih laiin SMS lo lut chu automatic in reply rawh. Service number leh repeat sender te chu skip a ni.</string>
+    <string name="settings_auto_reply_summary">Enable a nih laiin SMS leh MMS lo lut te chu automatic in reply rawh. Service number leh repeat sender te chu skip a ni.</string>
     <string name="settings_auto_reply_text_title">Auto-reply text a ni</string>
     <string name="settings_auto_reply_text_empty">Set lo</string>
     <string name="settings_auto_reply_dialog_title">Auto-reply text a ni</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Folder thlan ah auto backup hmuh tur a awm lo</string>
     <string name="storage_restore_failed">Auto backup chu a restore thei lo</string>
     <string name="media_search_hint">File emaw chat emaw hmangin zawng rawh</string>
+    <string name="chat_menu_notifications">Notifications &amp; auto-reply te pawh a awm bawk</string>
+    <string name="chat_hide_preview_title">Notification-ah thuziak thup rawh</string>
+    <string name="chat_auto_reply_title">He chat ah hian auto-reply rawh</string>
+    <string name="settings_amoled_title">AMOLED dum a ni</string>
+    <string name="settings_amoled_summary">Background dum thianghlim tak chu theme thim takah a awm</string>
+    <string name="scheduled_edit_sim_title">SIM hmangin thawn theih a ni</string>
+    <string name="scheduled_sim_via">%1$s hmangin a ni</string>
 </resources>

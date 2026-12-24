@@ -20,6 +20,9 @@ interface SettingsStore {
 
     suspend fun setDynamicColor(enabled: Boolean)
 
+    /** Чистый чёрный фон в тёмной теме (AMOLED). */
+    suspend fun setAmoledBlack(enabled: Boolean)
+
     suspend fun setNotificationsEnabled(enabled: Boolean)
 
     suspend fun setDefaultSimId(subscriptionId: Int?)

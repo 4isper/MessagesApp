@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">ಓದದ ಸಂದೇಶಗಳು</string>
     <string name="chat_jump_to_unread">ಓದದಿರುವಿಕೆಗೆ ಹೋಗು</string>
     <string name="notification_channel_chat">ಸಂದೇಶಗಳು: %1$s</string>
-    <string name="chat_menu_sound">ಧ್ವನಿ ಮತ್ತು ಕಂಪನ</string>
     <string name="chat_sound_title">ಅಧಿಸೂಚನೆ ಧ್ವನಿ</string>
     <string name="chat_sound_default">ಡೀಫಾಲ್ಟ್</string>
     <string name="chat_sound_pick">ಧ್ವನಿಯನ್ನು ಆರಿಸಿ</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">ಪ್ರತ್ಯುತ್ತರ ಜ್ಞಾಪನೆ</string>
     <string name="reply_reminder_text">ಪ್ರತ್ಯುತ್ತರಿಸಲು ಮರೆಯಬೇಡಿ: %1$s</string>
     <string name="settings_auto_reply_title">ಸ್ವಯಂ ಪ್ರತ್ಯುತ್ತರ</string>
-    <string name="settings_auto_reply_summary">ಸಕ್ರಿಯಗೊಳಿಸಿದಾಗ ಒಳಬರುವ SMS ಗೆ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಪ್ರತ್ಯುತ್ತರ ನೀಡಿ. ಸೇವಾ ಸಂಖ್ಯೆಗಳು ಮತ್ತು ಪುನರಾವರ್ತಿತ ಕಳುಹಿಸುವವರನ್ನು ಬಿಟ್ಟುಬಿಡಲಾಗಿದೆ.</string>
+    <string name="settings_auto_reply_summary">ಸಕ್ರಿಯಗೊಳಿಸಿದಾಗ ಒಳಬರುವ SMS ಮತ್ತು MMS ಗೆ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಪ್ರತ್ಯುತ್ತರ ನೀಡಿ. ಸೇವಾ ಸಂಖ್ಯೆಗಳು ಮತ್ತು ಪುನರಾವರ್ತಿತ ಕಳುಹಿಸುವವರನ್ನು ಬಿಟ್ಟುಬಿಡಲಾಗಿದೆ.</string>
     <string name="settings_auto_reply_text_title">ಸ್ವಯಂ ಪ್ರತ್ಯುತ್ತರ ಪಠ್ಯ</string>
     <string name="settings_auto_reply_text_empty">ಹೊಂದಿಸಿಲ್ಲ</string>
     <string name="settings_auto_reply_dialog_title">ಸ್ವಯಂ ಪ್ರತ್ಯುತ್ತರ ಪಠ್ಯ</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">ಆಯ್ಕೆಮಾಡಿದ ಫೋಲ್ಡರ್‌ನಲ್ಲಿ ಯಾವುದೇ ಸ್ವಯಂ ಬ್ಯಾಕಪ್ ಕಂಡುಬಂದಿಲ್ಲ</string>
     <string name="storage_restore_failed">ಸ್ವಯಂ ಬ್ಯಾಕಪ್ ಅನ್ನು ಮರುಸ್ಥಾಪಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</string>
     <string name="media_search_hint">ಫೈಲ್ ಅಥವಾ ಚಾಟ್ ಮೂಲಕ ಹುಡುಕಿ</string>
+    <string name="chat_menu_notifications">ಅಧಿಸೂಚನೆಗಳು ಮತ್ತು ಸ್ವಯಂ ಪ್ರತ್ಯುತ್ತರ</string>
+    <string name="chat_hide_preview_title">ಅಧಿಸೂಚನೆಗಳಲ್ಲಿ ಪಠ್ಯವನ್ನು ಮರೆಮಾಡಿ</string>
+    <string name="chat_auto_reply_title">ಈ ಚಾಟ್‌ನಲ್ಲಿ ಸ್ವಯಂ ಪ್ರತ್ಯುತ್ತರ</string>
+    <string name="settings_amoled_title">AMOLED ಕಪ್ಪು</string>
+    <string name="settings_amoled_summary">ಡಾರ್ಕ್ ಥೀಮ್‌ನಲ್ಲಿ ಶುದ್ಧ ಕಪ್ಪು ಹಿನ್ನೆಲೆ</string>
+    <string name="scheduled_edit_sim_title">ಸಿಮ್ ಮೂಲಕ ಕಳುಹಿಸಿ</string>
+    <string name="scheduled_sim_via">%1$s ಮೂಲಕ</string>
 </resources>

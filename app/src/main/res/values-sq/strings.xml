@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Mesazhe të palexuara</string>
     <string name="chat_jump_to_unread">Kalo tek e palexuar</string>
     <string name="notification_channel_chat">Mesazhet: %1$s</string>
-    <string name="chat_menu_sound">Tingulli dhe vibrimi</string>
     <string name="chat_sound_title">Tingulli i njoftimit</string>
     <string name="chat_sound_default">E paracaktuar</string>
     <string name="chat_sound_pick">Zgjidhni tingullin</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Përkujtues i përgjigjes</string>
     <string name="reply_reminder_text">Mos harroni të përgjigjeni: %1$s</string>
     <string name="settings_auto_reply_title">Përgjigje automatike</string>
-    <string name="settings_auto_reply_summary">Përgjigju automatikisht SMS-ve në hyrje kur është i aktivizuar. Numrat e shërbimit dhe dërguesit e përsëritur janë anashkaluar.</string>
+    <string name="settings_auto_reply_summary">Përgjigju automatikisht SMS-ve dhe MMS-ve në hyrje kur është i aktivizuar. Numrat e shërbimit dhe dërguesit e përsëritur janë anashkaluar.</string>
     <string name="settings_auto_reply_text_title">Teksti i përgjigjes automatike</string>
     <string name="settings_auto_reply_text_empty">Nuk është vendosur</string>
     <string name="settings_auto_reply_dialog_title">Teksti i përgjigjes automatike</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Nuk u gjet asnjë kopje rezervë automatike në dosjen e zgjedhur</string>
     <string name="storage_restore_failed">Rezervimi automatik nuk mund të rivendosej</string>
     <string name="media_search_hint">Kërkoni sipas skedarit ose bisedës</string>
+    <string name="chat_menu_notifications">Njoftimet dhe përgjigjet automatike</string>
+    <string name="chat_hide_preview_title">Fshih tekstin në njoftime</string>
+    <string name="chat_auto_reply_title">Përgjigju automatikisht në këtë bisedë</string>
+    <string name="settings_amoled_title">AMOLED e zezë</string>
+    <string name="settings_amoled_summary">Sfondi i zi i pastër në temë të errët</string>
+    <string name="scheduled_edit_sim_title">Dërgo me SIM</string>
+    <string name="scheduled_sim_via">nëpërmjet %1$s</string>
 </resources>

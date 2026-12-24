@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Չընթերցված հաղորդագրություններ</string>
     <string name="chat_jump_to_unread">Անցնել չկարդացվածի</string>
     <string name="notification_channel_chat">Հաղորդագրություններ՝ %1$s</string>
-    <string name="chat_menu_sound">Ձայն և թրթռում</string>
     <string name="chat_sound_title">Ծանուցման ձայն</string>
     <string name="chat_sound_default">Կանխադրված</string>
     <string name="chat_sound_pick">Ընտրեք ձայնը</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Պատասխանի հիշեցում</string>
     <string name="reply_reminder_text">Մի մոռացեք պատասխանել՝ %1$s</string>
     <string name="settings_auto_reply_title">Ավտոմատ պատասխան</string>
-    <string name="settings_auto_reply_summary">Ավտոմատ պատասխանել մուտքային SMS-ներին, երբ միացված է: Ծառայությունների համարները և կրկնվող ուղարկողները բաց են թողնվել:</string>
+    <string name="settings_auto_reply_summary">Ավտոմատ պատասխանել մուտքային SMS-ին և MMS-ին, երբ միացված է: Ծառայությունների համարները և կրկնվող ուղարկողները բաց են թողնվել:</string>
     <string name="settings_auto_reply_text_title">Ավտոմատ պատասխանի տեքստ</string>
     <string name="settings_auto_reply_text_empty">Սահմանված չէ</string>
     <string name="settings_auto_reply_dialog_title">Ավտոմատ պատասխանի տեքստ</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Ընտրված պանակում ավտոմատ պահուստավորում չի գտնվել</string>
     <string name="storage_restore_failed">Չհաջողվեց վերականգնել ավտոմատ պահուստավորումը</string>
     <string name="media_search_hint">Որոնել ըստ ֆայլի կամ զրույցի</string>
+    <string name="chat_menu_notifications">Ծանուցումներ և ավտոմատ պատասխան</string>
+    <string name="chat_hide_preview_title">Թաքցնել տեքստը ծանուցումների մեջ</string>
+    <string name="chat_auto_reply_title">Ավտոմատ պատասխանել այս զրուցարանում</string>
+    <string name="settings_amoled_title">AMOLED սև</string>
+    <string name="settings_amoled_summary">Մաքուր սև ֆոն մուգ թեմայով</string>
+    <string name="scheduled_edit_sim_title">Ուղարկել SIM-ի միջոցով</string>
+    <string name="scheduled_sim_via">%1$s-ի միջոցով</string>
 </resources>

@@ -44,6 +44,8 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.domain.model.RepeatRule
 import com.m4isper.messagesapp.domain.model.ScheduledMessage
+import com.m4isper.messagesapp.domain.model.SimInfo
+import com.m4isper.messagesapp.presentation.chat.components.simDisplayLabel
 import com.m4isper.messagesapp.presentation.chat.labelRes
 import com.m4isper.messagesapp.presentation.common.format.formatMessageDateTime
 import com.m4isper.messagesapp.presentation.common.format.rememberTimePattern
@@ -63,6 +65,7 @@ fun ScheduledScreen(
     viewModel: ScheduledViewModel = metroViewModel(),
 ) {
     val items by viewModel.uiState.collectAsStateWithLifecycle()
+    val sims by viewModel.sims.collectAsStateWithLifecycle()
     val spacing = LocalSpacing.current
     var editing by remember { mutableStateOf<ScheduledMessage?>(null) }
     Scaffold(
@@ -96,6 +99,7 @@ fun ScheduledScreen(
                     items(items = items, key = { item -> item.id }) { item ->
                         ScheduledCard(
                             item = item,
+                            sims = sims,
                             onEdit = { editing = item },
                             onCancel = { viewModel.cancel(item.id) },
                         )
@@ -109,6 +113,7 @@ fun ScheduledScreen(
     }
     ScheduledEditHost(
         item = editing,
+        sims = sims,
         onDismiss = { editing = null },
         onSave = { updated ->
             editing = null
@@ -120,6 +125,7 @@ fun ScheduledScreen(
 @Composable
 private fun ScheduledCard(
     item: ScheduledMessage,
+    sims: List<SimInfo>,
     onEdit: () -> Unit,
     onCancel: () -> Unit,
 ) {
@@ -155,6 +161,15 @@ private fun ScheduledCard(
                             ),
                         style = MaterialTheme.typography.labelSmall,
                         color = MaterialTheme.colorScheme.primary,
+                    )
+                }
+                val simLabel = scheduledSimLabel(item.subscriptionId, sims)
+                if (simLabel != null) {
+                    Text(
+                        text = stringResource(R.string.scheduled_sim_via, simLabel),
+                        style = MaterialTheme.typography.labelSmall,
+                        color = MaterialTheme.colorScheme.primary,
+                        modifier = Modifier.testTag("scheduled_item_sim"),
                     )
                 }
                 Text(
@@ -194,6 +209,17 @@ private fun ScheduledCard(
             }
         }
     }
+}
+
+/** Подпись выбранной SIM для карточки; для SIM по умолчанию или неизвестной карты — null. */
+@Composable
+private fun scheduledSimLabel(
+    subscriptionId: Int?,
+    sims: List<SimInfo>,
+): String? {
+    if (subscriptionId == null) return null
+    val index = sims.indexOfFirst { it.subscriptionId == subscriptionId }
+    return if (index >= 0) simDisplayLabel(sims[index], index) else null
 }
 
 @Composable

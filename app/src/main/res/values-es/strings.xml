@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Mensajes no leídos</string>
     <string name="chat_jump_to_unread">Saltar a no leído</string>
     <string name="notification_channel_chat">Mensajes: %1$s</string>
-    <string name="chat_menu_sound">Sonido y vibración</string>
     <string name="chat_sound_title">Sonido de notificación</string>
     <string name="chat_sound_default">Por defecto</string>
     <string name="chat_sound_pick">Elige sonido</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Recordatorio de respuesta</string>
     <string name="reply_reminder_text">No olvides responder: %1$s</string>
     <string name="settings_auto_reply_title">Respuesta automática</string>
-    <string name="settings_auto_reply_summary">Responde automáticamente a los SMS entrantes mientras esté habilitado. Se omiten los números de servicio y los remitentes repetidos.</string>
+    <string name="settings_auto_reply_summary">Responda automáticamente a los SMS y MMS entrantes mientras esté habilitado. Se omiten los números de servicio y los remitentes repetidos.</string>
     <string name="settings_auto_reply_text_title">Texto de respuesta automática</string>
     <string name="settings_auto_reply_text_empty">No establecido</string>
     <string name="settings_auto_reply_dialog_title">Texto de respuesta automática</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">No se encontró ninguna copia de seguridad automática en la carpeta seleccionada</string>
     <string name="storage_restore_failed">No se pudo restaurar la copia de seguridad automática</string>
     <string name="media_search_hint">Buscar por archivo o chat</string>
+    <string name="chat_menu_notifications">Notificaciones y respuesta automática</string>
+    <string name="chat_hide_preview_title">Ocultar texto en notificaciones</string>
+    <string name="chat_auto_reply_title">Respuesta automática en este chat</string>
+    <string name="settings_amoled_title">AMOLED negro</string>
+    <string name="settings_amoled_summary">Fondo negro puro en tema oscuro</string>
+    <string name="scheduled_edit_sim_title">Enviar vía SIM</string>
+    <string name="scheduled_sim_via">vía %1$s</string>
 </resources>

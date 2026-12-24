@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">اڻ پڙهيل پيغام</string>
     <string name="chat_jump_to_unread">اڻ پڙهيل ڏانهن وڃو</string>
     <string name="notification_channel_chat">نياپا: %1$s</string>
-    <string name="chat_menu_sound">آواز ۽ وائبريشن</string>
     <string name="chat_sound_title">نوٽيفڪيشن آواز</string>
     <string name="chat_sound_default">ڊفالٽ</string>
     <string name="chat_sound_pick">آواز چونڊيو</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">ياد ڏياريندڙ جواب ڏيو</string>
     <string name="reply_reminder_text">جواب ڏيڻ نه وساريو: %1$s</string>
     <string name="settings_auto_reply_title">خودڪار جواب</string>
-    <string name="settings_auto_reply_summary">فعال ٿيڻ دوران پاڻمرادو ايندڙ SMS جو جواب ڏيو. سروس نمبر ۽ ورجائي موڪليندڙن کي ڇڏي ڏنو ويو آهي.</string>
+    <string name="settings_auto_reply_summary">خودڪار طور تي ايندڙ ايس ايم ايس ۽ ايم ايم ايس جو جواب فعال ٿيڻ دوران. سروس نمبر ۽ ورجائي موڪليندڙن کي ڇڏي ڏنو ويو آهي.</string>
     <string name="settings_auto_reply_text_title">خودڪار جواب متن</string>
     <string name="settings_auto_reply_text_empty">مقرر نه ٿيو</string>
     <string name="settings_auto_reply_dialog_title">خودڪار جواب متن</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">منتخب ٿيل فولڊر ۾ ڪوبه خودڪار بيڪ اپ نه مليو</string>
     <string name="storage_restore_failed">خودڪار بيڪ اپ بحال نه ٿي سگھيو</string>
     <string name="media_search_hint">فائل يا چيٽ ذريعي ڳولھيو</string>
+    <string name="chat_menu_notifications">نوٽيفڪيشن ۽ خودڪار جواب</string>
+    <string name="chat_hide_preview_title">نوٽيفڪيشن ۾ متن لڪايو</string>
+    <string name="chat_auto_reply_title">هن چيٽ ۾ خودڪار جواب</string>
+    <string name="settings_amoled_title">AMOLED ڪارو</string>
+    <string name="settings_amoled_summary">اونداهي موضوع ۾ خالص ڪارو پس منظر</string>
+    <string name="scheduled_edit_sim_title">SIM ذريعي موڪليو</string>
+    <string name="scheduled_sim_via">ذريعي %1$s</string>
 </resources>

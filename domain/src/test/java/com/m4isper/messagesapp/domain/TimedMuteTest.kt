@@ -70,6 +70,16 @@ class TimedMuteTest {
         ) = Unit
 
         override suspend fun clearSnooze(threadId: Long) = Unit
+
+        override suspend fun setAutoReply(
+            threadId: Long,
+            enabled: Boolean,
+        ) = Unit
+
+        override suspend fun setHidePreview(
+            threadId: Long,
+            hidden: Boolean,
+        ) = Unit
     }
 
     @Test

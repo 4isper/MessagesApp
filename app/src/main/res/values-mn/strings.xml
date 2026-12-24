@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Уншаагүй мессежүүд</string>
     <string name="chat_jump_to_unread">Уншаагүй рүү оч</string>
     <string name="notification_channel_chat">Мессежүүд: %1$s</string>
-    <string name="chat_menu_sound">Дуу чимээ ба чичиргээ</string>
     <string name="chat_sound_title">Мэдэгдлийн дуу</string>
     <string name="chat_sound_default">Өгөгдмөл</string>
     <string name="chat_sound_pick">Дууг сонгоно уу</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Сануулгыг хариулах</string>
     <string name="reply_reminder_text">Хариулахаа бүү мартаарай: %1$s</string>
     <string name="settings_auto_reply_title">Автоматаар хариулах</string>
-    <string name="settings_auto_reply_summary">Идэвхжүүлсэн үед ирж буй SMS-д автоматаар хариу бичих. Үйлчилгээний дугаар болон давтан илгээгчийг алгассан.</string>
+    <string name="settings_auto_reply_summary">Идэвхжүүлсэн үед ирж буй SMS болон MMS-д автоматаар хариу бичих. Үйлчилгээний дугаар болон давтан илгээгчийг алгассан.</string>
     <string name="settings_auto_reply_text_title">Автоматаар хариу бичих текст</string>
     <string name="settings_auto_reply_text_empty">Тохируулаагүй</string>
     <string name="settings_auto_reply_dialog_title">Автоматаар хариу бичих текст</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Сонгосон фолдерт автомат нөөцлөлт олдсонгүй</string>
     <string name="storage_restore_failed">Автомат нөөцлөлтийг сэргээж чадсангүй</string>
     <string name="media_search_hint">Файл эсвэл чатаар хайх</string>
+    <string name="chat_menu_notifications">Мэдэгдэл ба автомат хариу</string>
+    <string name="chat_hide_preview_title">Мэдэгдэл дэх текстийг нуух</string>
+    <string name="chat_auto_reply_title">Энэ чатаар автоматаар хариулах</string>
+    <string name="settings_amoled_title">AMOLED хар</string>
+    <string name="settings_amoled_summary">Харанхуй загварт цэвэр хар дэвсгэр</string>
+    <string name="scheduled_edit_sim_title">SIM-ээр илгээх</string>
+    <string name="scheduled_sim_via">%1$s-ээр</string>
 </resources>

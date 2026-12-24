@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Kawuliwa kǝratǝnyi</string>
     <string name="chat_jump_to_unread">Kǝratǝnyiro tǝmbǝliwu</string>
     <string name="notification_channel_chat">Kawuliwa: %1$s</string>
-    <string name="chat_menu_sound">Kowo-a gǝrtǝgǝ-a</string>
     <string name="chat_sound_title">Kowo warmatǝgǝbe</string>
     <string name="chat_sound_default">Halaftə</string>
     <string name="chat_sound_pick">Kowo karne</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Jaawuwa taktəye</string>
     <string name="reply_reminder_text">Ja\'awudə wande njesne: %1$s</string>
     <string name="settings_auto_reply_title">Jaawuwa kəlanzəlaro</string>
-    <string name="settings_auto_reply_summary">SMS isayinma kəlanzəlaro jaaptə loktu yitagattəgənalan. Lambawa sabisbe-a kuru waltəm zutəmaso-adə təmowona.</string>
+    <string name="settings_auto_reply_summary">SMS-a MMS-a isayinma kəlanzəlaro jaaptə loktu shiga yitagattəgənalan. Lambawa sabisbe-a kuru waltəm zutəmaso-adə təmowona.</string>
     <string name="settings_auto_reply_text_title">Ruwo kəlanzəlaro zaawo</string>
     <string name="settings_auto_reply_text_empty">Set gǝnyi</string>
     <string name="settings_auto_reply_dialog_title">Ruwo kəlanzəlaro zaawo</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Backup otomatikbe suro folda kartǝnaben bawo</string>
     <string name="storage_restore_failed">Raksǝ awo gǝnatǝyedǝ waltǝm suwudǝnyi</string>
     <string name="media_search_hint">Fayil au zandemen kulasne</string>
+    <string name="chat_menu_notifications">Wartǝgǝma &amp; zaawo kǝlanzǝn</string>
+    <string name="chat_hide_preview_title">Ruwo-a suro notificationben gərane</string>
+    <string name="chat_auto_reply_title">Suro zande adəyen zaawo kəlanzəlaro yiwo</string>
+    <string name="settings_amoled_title">AMOLED sələm</string>
+    <string name="settings_amoled_summary">Ngawo sǝlǝm tahir suro mauduwu sǝlǝmlan</string>
+    <string name="scheduled_edit_sim_title">SIM men zuwatə</string>
+    <string name="scheduled_sim_via">%1$s men</string>
 </resources>

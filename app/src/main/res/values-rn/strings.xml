@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Ubutumwa butasomwe</string>
     <string name="chat_jump_to_unread">Simbira ku bitasomwe</string>
     <string name="notification_channel_chat">Ubutumwa: %1$s</string>
-    <string name="chat_menu_sound">Ijwi n\'ugunyiganyiga</string>
     <string name="chat_sound_title">Ijwi ry\'itangazo</string>
     <string name="chat_sound_default">Ibisanzwe</string>
     <string name="chat_sound_pick">Hitamwo ijwi</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Inyishu y\'ivyibutsa</string>
     <string name="reply_reminder_text">Ntimwibagire kwishura: %1$s</string>
     <string name="settings_auto_reply_title">Inyishu ubwayo</string>
-    <string name="settings_auto_reply_summary">Isubiza ubwo nyene SMS yinjira mu gihe ifunguye. Inomero z’ibikorwa n’abasubiramwo barasimburwa.</string>
+    <string name="settings_auto_reply_summary">Isubiza ubwo nyene SMS na MMS ziza mu gihe zishobojwe. Inomero z’ibikorwa n’abasubiramwo barasimburwa.</string>
     <string name="settings_auto_reply_text_title">Umwandiko wo kwishura ubwawo</string>
     <string name="settings_auto_reply_text_empty">Ntiyashizweho</string>
     <string name="settings_auto_reply_dialog_title">Umwandiko wo kwishura ubwawo</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Nta bubiko bwite bwabonetse muri dosiye yatowe</string>
     <string name="storage_restore_failed">Ntibishobora kugarura ububiko bwite</string>
     <string name="media_search_hint">Gushakisha kuri dosiye canke ku kiganiro</string>
+    <string name="chat_menu_notifications">Amatangazo n\'inyishu yihuta</string>
+    <string name="chat_hide_preview_title">Hisha umwandiko mu matangazo</string>
+    <string name="chat_auto_reply_title">Inyishu ubwayo muri iki kiganiro</string>
+    <string name="settings_amoled_title">AMOLED irabura</string>
+    <string name="settings_amoled_summary">Inyuma y\'umwirabura isukuye mu nsanganyamatsiko y\'umwiza</string>
+    <string name="scheduled_edit_sim_title">Wohereze kuri SIM</string>
+    <string name="scheduled_sim_via">biciye kuri %1$s</string>
 </resources>

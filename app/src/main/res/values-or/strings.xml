@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">ପ read ି ନଥିବା ବାର୍ତ୍ତା |</string>
     <string name="chat_jump_to_unread">ପ read ଼ିବାକୁ ଡେଇଁପଡ |</string>
     <string name="notification_channel_chat">ବାର୍ତ୍ତାଗୁଡିକ:%1$s</string>
-    <string name="chat_menu_sound">ଶବ୍ଦ ଏବଂ କମ୍ପନ |</string>
     <string name="chat_sound_title">ବିଜ୍ଞପ୍ତି ଧ୍ୱନି |</string>
     <string name="chat_sound_default">ଡିଫଲ୍ଟ |</string>
     <string name="chat_sound_pick">ଧ୍ୱନି ବାଛନ୍ତୁ |</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">ସ୍ମାରକପତ୍ରର ଉତ୍ତର ଦିଅ |</string>
     <string name="reply_reminder_text">ଉତ୍ତର ଦେବାକୁ ଭୁଲନ୍ତୁ ନାହିଁ:%1$s |</string>
     <string name="settings_auto_reply_title">ଅଟୋ-ଉତ୍ତର</string>
-    <string name="settings_auto_reply_summary">ସକ୍ଷମ ଥିବାବେଳେ ଆସୁଥିବା SMS କୁ ସ୍ୱୟଂଚାଳିତ ଭାବରେ ଉତ୍ତର ଦିଅ | ସେବା ନମ୍ବର ଏବଂ ପୁନରାବୃତ୍ତି ପ୍ରେରକଙ୍କୁ ଏଡ଼ାଇ ଦିଆଯାଏ |</string>
+    <string name="settings_auto_reply_summary">ସକ୍ଷମ ଥିବାବେଳେ ଆସୁଥିବା SMS ଏବଂ MMS କୁ ସ୍ୱୟଂଚାଳିତ ଭାବରେ ଉତ୍ତର ଦିଅ | ସେବା ନମ୍ବର ଏବଂ ପୁନରାବୃତ୍ତି ପ୍ରେରକଙ୍କୁ ଏଡ଼ାଇ ଦିଆଯାଏ |</string>
     <string name="settings_auto_reply_text_title">ଅଟୋ-ଉତ୍ତର ପାଠ</string>
     <string name="settings_auto_reply_text_empty">ସେଟ୍ ହୋଇନାହିଁ |</string>
     <string name="settings_auto_reply_dialog_title">ଅଟୋ-ଉତ୍ତର ପାଠ</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">ମନୋନୀତ ଫୋଲ୍ଡରରେ କ auto ଣସି ଅଟୋ ବ୍ୟାକଅପ୍ ମିଳିଲା ନାହିଁ |</string>
     <string name="storage_restore_failed">ଅଟୋ ବ୍ୟାକଅପ୍ ପୁନ restore ସ୍ଥାପନ କରିପାରିଲା ନାହିଁ |</string>
     <string name="media_search_hint">ଫାଇଲ୍ କିମ୍ବା ଚାଟ୍ ଦ୍ୱାରା ଖୋଜ |</string>
+    <string name="chat_menu_notifications">ବିଜ୍ଞପ୍ତି ଏବଂ ସ୍ auto ତ - ଉତ୍ତର</string>
+    <string name="chat_hide_preview_title">ବିଜ୍ଞପ୍ତିରେ ପାଠ ଲୁଚାନ୍ତୁ |</string>
+    <string name="chat_auto_reply_title">ଏହି ଚାଟରେ ଅଟୋ-ଉତ୍ତର |</string>
+    <string name="settings_amoled_title">AMOLED କଳା</string>
+    <string name="settings_amoled_summary">ଅନ୍ଧାର ଥିମ୍ ରେ ଶୁଦ୍ଧ କଳା ପୃଷ୍ଠଭୂମି |</string>
+    <string name="scheduled_edit_sim_title">ସିମ୍ ମାଧ୍ୟମରେ ପଠାନ୍ତୁ |</string>
+    <string name="scheduled_sim_via">%1$s ମାଧ୍ୟମରେ</string>
 </resources>

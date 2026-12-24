@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Ndɛ nga b\'a kannganman be nun\'n</string>
     <string name="chat_jump_to_unread">Tu ɔ lika nga be kannganman nun’n</string>
     <string name="notification_channel_chat">N\'dɛ\'m: %1$s</string>
-    <string name="chat_menu_sound">Son &amp; kejelɛ</string>
     <string name="chat_sound_title">Nzɔliɛ like</string>
     <string name="chat_sound_default">N\'ga ti man wɔ anwlinssu</string>
     <string name="chat_sound_pick">Fa son .</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Te kpɛnlɛ ndɛ’n su</string>
     <string name="reply_reminder_text">Nán amun wla fi su kɛ amun tɛ su: %1$s</string>
     <string name="settings_auto_reply_title">Auto-réponse</string>
-    <string name="settings_auto_reply_summary">Kɛ be ti activé’n, ɔ tɛ SMS nga be ba’n be su i bɔbɔ. Be kpɛman service nimero nin be nga be sunmannin be ekun’n be su.</string>
+    <string name="settings_auto_reply_summary">SMS nin MMS nga be ba’n, be su tɛlɛ’n i bɔbɔ. Be kpɛman service nimero nin be nga be sunmannin be ekun’n be su.</string>
     <string name="settings_auto_reply_text_title">Texte auto-réponse</string>
     <string name="settings_auto_reply_text_empty">Be siesieman</string>
     <string name="settings_auto_reply_dialog_title">Texte auto-réponse</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Be wunman autobackup fi dossier nga be fali’n i nun</string>
     <string name="storage_restore_failed">Ɔ kwlá faman auto backup’n siemɛn i osu.</string>
     <string name="media_search_hint">Kunndɛ i file annzɛ ndɛ kanlɛ nun</string>
+    <string name="chat_menu_notifications">N\'dɛ n\'ga be kan kle sran mun &amp; be tɛ su</string>
+    <string name="chat_hide_preview_title">Fiɛ ndɛ’m be su ndɛ’m be nun</string>
+    <string name="chat_auto_reply_title">Auto-réponse dans ce chat</string>
+    <string name="settings_amoled_title">AMOLED ble</string>
+    <string name="settings_amoled_summary">Fond noir pur dans un thème noir</string>
+    <string name="scheduled_edit_sim_title">Fa ko man SIM su</string>
+    <string name="scheduled_sim_via">%1$s su</string>
 </resources>

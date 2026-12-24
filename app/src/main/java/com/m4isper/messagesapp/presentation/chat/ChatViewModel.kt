@@ -47,6 +47,8 @@ import com.m4isper.messagesapp.domain.usecase.SaveSimChoiceUseCase
 import com.m4isper.messagesapp.domain.usecase.SendMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.SendMmsUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAppLockUseCase
+import com.m4isper.messagesapp.domain.usecase.SetConversationAutoReplyUseCase
+import com.m4isper.messagesapp.domain.usecase.SetConversationHidePreviewUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationLockUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationMutedUntilUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationMutedUseCase
@@ -537,6 +539,10 @@ data class ChatUiState(
     val chatMuteUntilMillis: Long = 0L,
     /** До какого времени чат отложен; 0 — не отложен. */
     val chatSnoozedUntilMillis: Long = 0L,
+    /** Скрыт ли текст сообщений этого чата в уведомлениях. */
+    val chatHidePreview: Boolean = false,
+    /** Включён ли автоответ в этом чате (глобальная настройка плюс локальный флаг). */
+    val chatAutoReply: Boolean = true,
     /** Замок диалога: закрыт ли он и чем открывается. */
     val lock: ChatLockState = ChatLockState(),
 )
@@ -576,6 +582,8 @@ class ChatViewModel(
     setConversationVibration: SetConversationVibrationUseCase,
     private val setConversationMuted: SetConversationMutedUseCase,
     private val setConversationMutedUntil: SetConversationMutedUntilUseCase,
+    private val setConversationAutoReply: SetConversationAutoReplyUseCase,
+    private val setConversationHidePreview: SetConversationHidePreviewUseCase,
     snoozedUntil: SetConversationSnoozedUntilUseCase,
     clearSnooze: ClearConversationSnoozeUseCase,
     snoozeScheduler: SnoozeAlarmScheduler,
@@ -774,6 +782,8 @@ class ChatViewModel(
                 chatMuteUntilMillis = state.threadId?.let { id -> extras.flags?.mutedUntilMillis?.get(id) ?: 0L } ?: 0L,
                 chatSnoozedUntilMillis =
                     state.threadId?.let { id -> extras.flags?.snoozedUntilMillis?.get(id) ?: 0L } ?: 0L,
+                chatHidePreview = state.threadId?.let { id -> extras.flags?.hidesPreview(id) == true } ?: false,
+                chatAutoReply = state.threadId?.let { id -> extras.flags?.isAutoReplyOff(id) != true } ?: true,
                 lock = chatLockStateOf(state.threadId, extras.lockSnapshot),
             )
         }.stateIn(
@@ -847,6 +857,18 @@ class ChatViewModel(
     /** Включает или выключает вибрацию уведомлений этого диалога. */
     fun setChatVibration(enabled: Boolean) {
         target.value?.threadId?.let { threadId -> notificationStyle.setVibration(threadId, enabled) }
+    }
+
+    /** Скрывает или показывает текст уведомлений этого диалога в шторке. */
+    fun setChatHidePreview(hidden: Boolean) {
+        val threadId = target.value?.threadId ?: return
+        viewModelScope.launch { setConversationHidePreview(threadId, hidden) }
+    }
+
+    /** Включает или выключает автоответ в этом диалоге, не меняя глобальную настройку. */
+    fun setChatAutoReply(enabled: Boolean) {
+        val threadId = target.value?.threadId ?: return
+        viewModelScope.launch { setConversationAutoReply(threadId, enabled) }
     }
 
     /** Беззвучный режим чата навсегда или его отключение. */

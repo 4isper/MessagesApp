@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">رسائل غير مقروءة</string>
     <string name="chat_jump_to_unread">انتقل إلى غير مقروءة</string>
     <string name="notification_channel_chat">الرسائل: %1$s</string>
-    <string name="chat_menu_sound">الصوت والاهتزاز</string>
     <string name="chat_sound_title">صوت الإخطار</string>
     <string name="chat_sound_default">تقصير</string>
     <string name="chat_sound_pick">اختر الصوت</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">تذكير بالرد</string>
     <string name="reply_reminder_text">لا تنس الرد: %1$s</string>
     <string name="settings_auto_reply_title">الرد التلقائي</string>
-    <string name="settings_auto_reply_summary">الرد تلقائيًا على الرسائل القصيرة الواردة أثناء التمكين. يتم تخطي أرقام الخدمة والمرسلين المتكررين.</string>
+    <string name="settings_auto_reply_summary">الرد تلقائيًا على الرسائل القصيرة ورسائل الوسائط المتعددة الواردة أثناء التمكين. يتم تخطي أرقام الخدمة والمرسلين المتكررين.</string>
     <string name="settings_auto_reply_text_title">نص الرد التلقائي</string>
     <string name="settings_auto_reply_text_empty">لم يتم ضبطه</string>
     <string name="settings_auto_reply_dialog_title">نص الرد التلقائي</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">لم يتم العثور على نسخة احتياطية تلقائية في المجلد المحدد</string>
     <string name="storage_restore_failed">تعذرت استعادة النسخة الاحتياطية التلقائية</string>
     <string name="media_search_hint">البحث عن طريق الملف أو الدردشة</string>
+    <string name="chat_menu_notifications">الإخطارات والرد التلقائي</string>
+    <string name="chat_hide_preview_title">إخفاء النص في الإخطارات</string>
+    <string name="chat_auto_reply_title">الرد التلقائي في هذه الدردشة</string>
+    <string name="settings_amoled_title">أموليد أسود</string>
+    <string name="settings_amoled_summary">خلفية سوداء نقية في موضوع مظلم</string>
+    <string name="scheduled_edit_sim_title">إرسال عبر SIM</string>
+    <string name="scheduled_sim_via">عبر %1$s</string>
 </resources>

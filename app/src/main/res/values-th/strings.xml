@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">ข้อความที่ยังไม่ได้อ่าน</string>
     <string name="chat_jump_to_unread">ข้ามไปที่ยังไม่ได้อ่าน</string>
     <string name="notification_channel_chat">ข้อความ: %1$s</string>
-    <string name="chat_menu_sound">เสียงและการสั่นสะเทือน</string>
     <string name="chat_sound_title">เสียงแจ้งเตือน</string>
     <string name="chat_sound_default">ค่าเริ่มต้น</string>
     <string name="chat_sound_pick">เลือกเสียง</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">คำเตือนการตอบกลับ</string>
     <string name="reply_reminder_text">อย่าลืมตอบกลับ: %1$s</string>
     <string name="settings_auto_reply_title">ตอบกลับอัตโนมัติ</string>
-    <string name="settings_auto_reply_summary">ตอบกลับ SMS ขาเข้าโดยอัตโนมัติขณะเปิดใช้งาน หมายเลขบริการและผู้ส่งซ้ำจะถูกข้ามไป</string>
+    <string name="settings_auto_reply_summary">ตอบกลับ SMS และ MMS ขาเข้าโดยอัตโนมัติขณะเปิดใช้งาน หมายเลขบริการและผู้ส่งซ้ำจะถูกข้ามไป</string>
     <string name="settings_auto_reply_text_title">ข้อความตอบกลับอัตโนมัติ</string>
     <string name="settings_auto_reply_text_empty">ไม่ได้ตั้งค่า</string>
     <string name="settings_auto_reply_dialog_title">ข้อความตอบกลับอัตโนมัติ</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">ไม่พบการสำรองข้อมูลอัตโนมัติในโฟลเดอร์ที่เลือก</string>
     <string name="storage_restore_failed">ไม่สามารถคืนค่าการสำรองข้อมูลอัตโนมัติได้</string>
     <string name="media_search_hint">ค้นหาตามไฟล์หรือแชท</string>
+    <string name="chat_menu_notifications">การแจ้งเตือนและการตอบกลับอัตโนมัติ</string>
+    <string name="chat_hide_preview_title">ซ่อนข้อความในการแจ้งเตือน</string>
+    <string name="chat_auto_reply_title">ตอบกลับอัตโนมัติในการแชทนี้</string>
+    <string name="settings_amoled_title">AMOLED สีดำ</string>
+    <string name="settings_amoled_summary">พื้นหลังสีดำล้วนในธีมสีเข้ม</string>
+    <string name="scheduled_edit_sim_title">ส่งผ่านซิม</string>
+    <string name="scheduled_sim_via">ผ่าน %1$s</string>
 </resources>

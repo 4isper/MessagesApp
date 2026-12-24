@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Оқылмаған хабарлар</string>
     <string name="chat_jump_to_unread">Оқылмағанға өту</string>
     <string name="notification_channel_chat">Хабарлар: %1$s</string>
-    <string name="chat_menu_sound">Дыбыс және діріл</string>
     <string name="chat_sound_title">Хабарландыру дыбысы</string>
     <string name="chat_sound_default">Әдепкі</string>
     <string name="chat_sound_pick">Дыбысты таңдаңыз</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Еске салғышқа жауап беру</string>
     <string name="reply_reminder_text">Жауап беруді ұмытпаңыз: %1$s</string>
     <string name="settings_auto_reply_title">Автоматты жауап беру</string>
-    <string name="settings_auto_reply_summary">Қосылған кезде кіріс SMS-ке автоматты түрде жауап беру. Қызмет нөмірлері мен қайталама жіберушілер өткізіп жіберіледі.</string>
+    <string name="settings_auto_reply_summary">Қосылған кезде кіріс SMS және MMS хабарларына автоматты түрде жауап беру. Қызмет нөмірлері мен қайталама жіберушілер өткізіп жіберіледі.</string>
     <string name="settings_auto_reply_text_title">Мәтінге автоматты түрде жауап беру</string>
     <string name="settings_auto_reply_text_empty">Орнатылмаған</string>
     <string name="settings_auto_reply_dialog_title">Мәтінге автоматты түрде жауап беру</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Таңдалған қалтада автоматты сақтық көшірме табылмады</string>
     <string name="storage_restore_failed">Автоматты сақтық көшірмені қалпына келтіру мүмкін болмады</string>
     <string name="media_search_hint">Файл немесе чат арқылы іздеу</string>
+    <string name="chat_menu_notifications">Хабарландырулар және автоматты жауап</string>
+    <string name="chat_hide_preview_title">Хабарландырулардағы мәтінді жасыру</string>
+    <string name="chat_auto_reply_title">Осы чатта автоматты түрде жауап беріңіз</string>
+    <string name="settings_amoled_title">AMOLED қара</string>
+    <string name="settings_amoled_summary">Қараңғы тақырыптағы таза қара фон</string>
+    <string name="scheduled_edit_sim_title">SIM арқылы жіберу</string>
+    <string name="scheduled_sim_via">%1$s арқылы</string>
 </resources>

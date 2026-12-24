@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">অপঠন বাৰ্তা</string>
     <string name="chat_jump_to_unread">অপঢ়ালৈ জপিয়াই যাওক</string>
     <string name="notification_channel_chat">বাৰ্তাসমূহ: %1$s</string>
-    <string name="chat_menu_sound">শব্দ আৰু কম্পন</string>
     <string name="chat_sound_title">অধিসূচনাৰ শব্দ</string>
     <string name="chat_sound_default">ডিফল্ট</string>
     <string name="chat_sound_pick">শব্দ বাছক</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">উত্তৰ সোঁৱৰাই দিয়া</string>
     <string name="reply_reminder_text">উত্তৰ দিবলৈ নাপাহৰিব: %1$s</string>
     <string name="settings_auto_reply_title">অটো-ৰিপ্লাই</string>
-    <string name="settings_auto_reply_summary">সক্ৰিয় হৈ থকাৰ সময়ত অহা এছএমএছৰ স্বয়ংক্ৰিয়ভাৱে উত্তৰ দিব। সেৱা নম্বৰ আৰু পুনৰাবৃত্তিকাৰী প্ৰেৰক এৰি দিয়া হয়।</string>
+    <string name="settings_auto_reply_summary">সক্ৰিয় হৈ থকাৰ সময়ত অহা এছএমএছ আৰু এমএমএছৰ স্বয়ংক্ৰিয়ভাৱে উত্তৰ দিয়ক। সেৱা নম্বৰ আৰু পুনৰাবৃত্তিকাৰী প্ৰেৰক এৰি দিয়া হয়।</string>
     <string name="settings_auto_reply_text_title">স্বয়ংক্ৰিয় উত্তৰ দিয়া লিখনী</string>
     <string name="settings_auto_reply_text_empty">ছেট কৰা হোৱা নাই</string>
     <string name="settings_auto_reply_dialog_title">স্বয়ংক্ৰিয় উত্তৰ দিয়া লিখনী</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">নিৰ্বাচিত ফোল্ডাৰত কোনো অটো বেকআপ পোৱা নগ\'ল</string>
     <string name="storage_restore_failed">অটো বেকআপ পুনৰুদ্ধাৰ কৰিব পৰা নগ\'ল</string>
     <string name="media_search_hint">ফাইল বা আড্ডাৰ দ্বাৰা সন্ধান কৰক</string>
+    <string name="chat_menu_notifications">জাননী আৰু অটো-উত্তৰ</string>
+    <string name="chat_hide_preview_title">জাননীসমূহত লিখনী লুকুৱাওক</string>
+    <string name="chat_auto_reply_title">এই আড্ডাত অটো ৰিপ্লাই দিয়ক</string>
+    <string name="settings_amoled_title">AMOLED ক\'লা</string>
+    <string name="settings_amoled_summary">ডাৰ্ক থিমত বিশুদ্ধ ক\'লা পটভূমি</string>
+    <string name="scheduled_edit_sim_title">চিমৰ জৰিয়তে প্ৰেৰণ কৰক</string>
+    <string name="scheduled_sim_via">%1$s ৰ যোগেদি</string>
 </resources>

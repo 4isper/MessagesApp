@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Ol toksave we yu no ritim yet</string>
     <string name="chat_jump_to_unread">Go long unread</string>
     <string name="notification_channel_chat">Ol toksave: %1$s</string>
-    <string name="chat_menu_sound">Nois na guria</string>
     <string name="chat_sound_title">Saon bilong toksave</string>
     <string name="chat_sound_default">Difolt</string>
     <string name="chat_sound_pick">Yu mas makim krai</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Bekim toksave</string>
     <string name="reply_reminder_text">Noken lusim tingting long bekim: %1$s</string>
     <string name="settings_auto_reply_title">Oto-bekim</string>
-    <string name="settings_auto_reply_summary">Bekim otomatik long ol SMS i kam taim yu opim. Ol namba bilong sevis na ol man i salim gen ol i lusim.</string>
+    <string name="settings_auto_reply_summary">Bekim otomatik long ol SMS na MMS i kam taim yu opim. Ol namba bilong sevis na ol man i salim gen ol i lusim.</string>
     <string name="settings_auto_reply_text_title">Oto-bekim teks</string>
     <string name="settings_auto_reply_text_empty">Nogat set</string>
     <string name="settings_auto_reply_dialog_title">Oto-bekim teks</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Nogat oto bek-ap i stap insait long folda yu makim</string>
     <string name="storage_restore_failed">I no inap long stretim \'auto backup\'</string>
     <string name="media_search_hint">Painim long fail o toktok</string>
+    <string name="chat_menu_notifications">Ol toksave na oto-bekim</string>
+    <string name="chat_hide_preview_title">Haitim teks insait long ol toksave</string>
+    <string name="chat_auto_reply_title">Bekim bekim long dispela toktok</string>
+    <string name="settings_amoled_title">AMOLED blak</string>
+    <string name="settings_amoled_summary">Blakpela bekgraun long tudak tim</string>
+    <string name="scheduled_edit_sim_title">Salim long SIM</string>
+    <string name="scheduled_sim_via">long %1$s</string>
 </resources>

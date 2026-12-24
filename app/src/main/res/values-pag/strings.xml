@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Saray agni nabasa ya mensahe</string>
     <string name="chat_jump_to_unread">Onlukso ed ag nabasa</string>
     <string name="notification_channel_chat">Mensahe: %1$s</string>
-    <string name="chat_menu_sound">Tanol tan yegyeg</string>
     <string name="chat_sound_title">Tanol na abiso</string>
     <string name="chat_sound_default">Babalingan</string>
     <string name="chat_sound_pick">Pilien so tanol</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Panonot ed ebat</string>
     <string name="reply_reminder_text">Agmo lilingwanan ya ebatan: %1$s</string>
     <string name="settings_auto_reply_title">Auto-reply</string>
-    <string name="settings_auto_reply_summary">Automatikon onebat ed onsasabin SMS legan ya aka-enable. Saray numero na serbisyo tan saray paulit-ulit ya mangipapawit et ag-onlalabas.</string>
+    <string name="settings_auto_reply_summary">Automatikon onebat ed onsasabin SMS tan MMS legan ya aka-enable. Saray numero na serbisyo tan saray paulit-ulit ya mangipapawit et ag-onlalabas.</string>
     <string name="settings_auto_reply_text_title">Auto-reply text</string>
     <string name="settings_auto_reply_text_empty">Ag-inletneg</string>
     <string name="settings_auto_reply_dialog_title">Auto-reply text</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Anggapoy auto backup ya aromog ed pinilin folder</string>
     <string name="storage_restore_failed">Agnayarin ipawil so auto backup</string>
     <string name="media_search_hint">Mananap base ed file odino chat</string>
+    <string name="chat_menu_notifications">Saray notipikasyon tan auto-reply</string>
+    <string name="chat_hide_preview_title">Itago so teksto ed saray abiso</string>
+    <string name="chat_auto_reply_title">Auto-reply ed sayan chat</string>
+    <string name="settings_amoled_title">AMOLED black</string>
+    <string name="settings_amoled_summary">Puron andeket ya background ed ambilunget ya tema</string>
+    <string name="scheduled_edit_sim_title">Ipawit panamegley na SIM</string>
+    <string name="scheduled_sim_via">panamegley na %1$s</string>
 </resources>

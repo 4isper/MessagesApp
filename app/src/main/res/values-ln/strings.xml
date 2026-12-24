@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Ba messages oyo etangami te</string>
     <string name="chat_jump_to_unread">Pumbwa na oyo etangami te</string>
     <string name="notification_channel_chat">Ba messages: %1$s</string>
-    <string name="chat_menu_sound">Son &amp; vibration ya koningana</string>
     <string name="chat_sound_title">Son ya notification</string>
     <string name="chat_sound_default">Mbeba</string>
     <string name="chat_sound_pick">Pona mongongo</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Bokundoli ya eyano</string>
     <string name="reply_reminder_text">Kobosana te koyanola: %1$s</string>
     <string name="settings_auto_reply_title">Kopesa eyano na ndenge ya automatique</string>
-    <string name="settings_auto_reply_summary">Répondre automatiquement na SMS oyo ekoti tango ozali activé. Ba numéros ya service mpe ba repetitionnels ba sauter.</string>
+    <string name="settings_auto_reply_summary">Répondre automatiquement na SMS na MMS oyo ekoti tango ozali activé. Ba numéros ya service mpe ba repetitionnels ba sauter.</string>
     <string name="settings_auto_reply_text_title">Mokanda ya koyanola na yango moko</string>
     <string name="settings_auto_reply_text_empty">Etiamaki te</string>
     <string name="settings_auto_reply_dialog_title">Mokanda ya koyanola na yango moko</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Auto sauvegarde ezwami te na dossier oyo oponi</string>
     <string name="storage_restore_failed">Ekokaki te kozongisa sauvegarde ya auto</string>
     <string name="media_search_hint">Luka na nzela ya fichier to na chat</string>
+    <string name="chat_menu_notifications">Mayebisi &amp; eyano ya automatique</string>
+    <string name="chat_hide_preview_title">Bomba makomi na kati ya mayebisi</string>
+    <string name="chat_auto_reply_title">Auto-reply na chat oyo</string>
+    <string name="settings_amoled_title">AMOLED ya moindo</string>
+    <string name="settings_amoled_summary">Pure fond noir na thème ya molili</string>
+    <string name="scheduled_edit_sim_title">Tinda na nzela ya SIM</string>
+    <string name="scheduled_sim_via">na nzela ya %1$s</string>
 </resources>

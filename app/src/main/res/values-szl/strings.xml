@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Niyprzeczytane kōmunikaty</string>
     <string name="chat_jump_to_unread">Przeskocz do niyprzeczytanego</string>
     <string name="notification_channel_chat">Wiadōmości: %1$s</string>
-    <string name="chat_menu_sound">Klang i dyrgania</string>
     <string name="chat_sound_title">Klang notyfikacyje</string>
     <string name="chat_sound_default">Sztandardowy</string>
     <string name="chat_sound_pick">Ôbiyraj źwiynk</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Przipōmniynie ô ôdpowiydź</string>
     <string name="reply_reminder_text">Niy zapōmnij ôdpedzieć: %1$s</string>
     <string name="settings_auto_reply_title">Automatyczno ôdpowiydź</string>
-    <string name="settings_auto_reply_summary">Autōmatycznie ôdpowiadaj na przichodzōnce SMS, kej je włōnczōny. Numery usług i powtorzalne nadowcy sōm pōmiyniane.</string>
+    <string name="settings_auto_reply_summary">Autōmatycznie ôdpowiadaj na przichodzōnce SMS i MMS, kej je włōnczōny. Numery usług i powtorzalne nadowcy sōm pōmiyniane.</string>
     <string name="settings_auto_reply_text_title">Tekst automatycznyj ôdpowiedzi</string>
     <string name="settings_auto_reply_text_empty">Niy ustawiōne</string>
     <string name="settings_auto_reply_dialog_title">Tekst automatycznyj ôdpowiedzi</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Niy znojdziōno automatycznego kopije zapasowyj w wybranym folderze</string>
     <string name="storage_restore_failed">Niy mōg prziwrōcić automatycznyj kopije zapasowyj</string>
     <string name="media_search_hint">Szukaj bez plik abo czat</string>
+    <string name="chat_menu_notifications">Notyfikacyje i automatyczno ôdpowiydź</string>
+    <string name="chat_hide_preview_title">Ukryj tekst w notyfikacyjach</string>
+    <string name="chat_auto_reply_title">Automatyczno ôdpowiydź w tym czacie</string>
+    <string name="settings_amoled_title">czorny AMOLED</string>
+    <string name="settings_amoled_summary">Czysto czorne tło w ćmawym motywie</string>
+    <string name="scheduled_edit_sim_title">Wysyłaj bez karta SIM</string>
+    <string name="scheduled_sim_via">bez %1$s</string>
 </resources>

@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Лыдӟымтэ ивортонъёс</string>
     <string name="chat_jump_to_unread">Лыдӟымтэ вылэ выжон</string>
     <string name="notification_channel_chat">Сообщениос: %1$s</string>
-    <string name="chat_menu_sound">Куара но вибрациос</string>
     <string name="chat_sound_title">Ивортон куара</string>
     <string name="chat_sound_default">Ватон</string>
     <string name="chat_sound_pick">Куараез быръе</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Ответ тодэ вайытон</string>
     <string name="reply_reminder_text">Валэктыны эн вунэтэ: %1$s</string>
     <string name="settings_auto_reply_title">Автоответ</string>
-    <string name="settings_auto_reply_summary">Автоматически ответ сётыны пырись SMS-лы, куке со лэземын. Сервис номеръёс но повторной отправительёс лэземын.</string>
+    <string name="settings_auto_reply_summary">Автоматически ответ сётыны пырись SMS но MMS дыръя лэземын. Сервис номеръёс но повторной отправительёс лэземын.</string>
     <string name="settings_auto_reply_text_title">Автоответ текст</string>
     <string name="settings_auto_reply_text_empty">Ӧз пукты</string>
     <string name="settings_auto_reply_dialog_title">Автоответ текст</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Быръем папкаын автоматической резервной копирование ӧз шедьтэ</string>
     <string name="storage_restore_failed">Автоматической резервной копиез берыктыны ӧз быгаты</string>
     <string name="media_search_hint">Файл яке чатъя утчан</string>
+    <string name="chat_menu_notifications">Ивортонъёс но автоответ</string>
+    <string name="chat_hide_preview_title">Ивортонъёсысь текстэз лушканы</string>
+    <string name="chat_auto_reply_title">Автоответ та чат</string>
+    <string name="settings_amoled_title">AMOLED сьӧд</string>
+    <string name="settings_amoled_summary">Чылкыт сьӧд фон пеймыт темая</string>
+    <string name="scheduled_edit_sim_title">SIM пыр келяны</string>
+    <string name="scheduled_sim_via">%1$s пыр</string>
 </resources>

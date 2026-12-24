@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Illecta nuntia</string>
     <string name="chat_jump_to_unread">Salire ut illectum</string>
     <string name="notification_channel_chat">Mandata: %1$s</string>
-    <string name="chat_menu_sound">Sonus &amp; tremor</string>
     <string name="chat_sound_title">Notification sonus</string>
     <string name="chat_sound_default">Default</string>
     <string name="chat_sound_pick">Elige sonus</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Respondeo commonitorium</string>
     <string name="reply_reminder_text">Noli oblivisci respondere: %1$s</string>
     <string name="settings_auto_reply_title">Auto-responsum</string>
-    <string name="settings_auto_reply_summary">Statim respondeo ad advenientes SMS dum para. Muneris numeri et mittentes repetere omittuntur.</string>
+    <string name="settings_auto_reply_summary">Statim respondeo ad advenientes SMS et MMS dum para. Muneris numeri et mittentes repetere omittuntur.</string>
     <string name="settings_auto_reply_text_title">Auto-responsio textus</string>
     <string name="settings_auto_reply_text_empty">Non posuit</string>
     <string name="settings_auto_reply_dialog_title">Auto-responsio textus</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Nulla auto tergum in lectus folder</string>
     <string name="storage_restore_failed">Non restituet auto tergum</string>
     <string name="media_search_hint">Quaerere per lima vel chat</string>
+    <string name="chat_menu_notifications">Acta Vicimediorum &amp; auto- responsa</string>
+    <string name="chat_hide_preview_title">In notificationes celare illud</string>
+    <string name="chat_auto_reply_title">Auto-responsum in hoc chat</string>
+    <string name="settings_amoled_title">AMOLED nigrum</string>
+    <string name="settings_amoled_summary">Pura nigra background in tenebris theme</string>
+    <string name="scheduled_edit_sim_title">Mitte per SIM</string>
+    <string name="scheduled_sim_via">per %1$s</string>
 </resources>

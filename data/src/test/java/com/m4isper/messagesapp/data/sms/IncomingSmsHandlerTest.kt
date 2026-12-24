@@ -46,7 +46,9 @@ class IncomingSmsHandlerTest {
                 )
 
             assertEquals(
-                listOf(SavedIncomingSms(threadId = 101L, address = ADDRESS, body = "Привет")),
+                listOf(
+                    SavedIncomingSms(threadId = 101L, address = ADDRESS, body = "Привет", subscriptionId = 2),
+                ),
                 saved,
             )
             val values = requireNotNull(provider.inserts.single().values)

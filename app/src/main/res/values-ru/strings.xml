@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Непрочитанные</string>
     <string name="chat_jump_to_unread">К непрочитанному</string>
     <string name="notification_channel_chat">Сообщения: %1$s</string>
-    <string name="chat_menu_sound">Звук и вибрация</string>
     <string name="chat_sound_title">Звук уведомлений</string>
     <string name="chat_sound_default">По умолчанию</string>
     <string name="chat_sound_pick">Выбрать звук</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Напоминание ответить</string>
     <string name="reply_reminder_text">Не забудьте ответить: %1$s</string>
     <string name="settings_auto_reply_title">Автоответ</string>
-    <string name="settings_auto_reply_summary">Автоматически отвечать на входящие SMS, пока включено. Сервисные номера и повторные отправители пропускаются.</string>
+    <string name="settings_auto_reply_summary">Автоматически отвечать на входящие SMS и MMS, пока включено. Сервисные номера и повторные отправители пропускаются.</string>
     <string name="settings_auto_reply_text_title">Текст автоответа</string>
     <string name="settings_auto_reply_text_empty">Не задан</string>
     <string name="settings_auto_reply_dialog_title">Текст автоответа</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">В выбранной папке нет автокопии</string>
     <string name="storage_restore_failed">Не удалось восстановить автокопию</string>
     <string name="media_search_hint">Поиск по файлу или чату</string>
+    <string name="chat_menu_notifications">Уведомления и автоответ</string>
+    <string name="chat_hide_preview_title">Скрывать текст в уведомлениях</string>
+    <string name="chat_auto_reply_title">Автоответ в этом чате</string>
+    <string name="settings_amoled_title">AMOLED-чёрный</string>
+    <string name="settings_amoled_summary">Чистый чёрный фон в тёмной теме</string>
+    <string name="scheduled_edit_sim_title">Отправлять с SIM</string>
+    <string name="scheduled_sim_via">через %1$s</string>
 </resources>

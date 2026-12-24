@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Mesaj ki pa li yo</string>
     <string name="chat_jump_to_unread">Ale nan pa li</string>
     <string name="notification_channel_chat">Mesaj: %1$s</string>
-    <string name="chat_menu_sound">Son &amp; Vibration</string>
     <string name="chat_sound_title">Son notifikasyon</string>
     <string name="chat_sound_default">Default</string>
     <string name="chat_sound_pick">Chwazi son</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Repons rapèl</string>
     <string name="reply_reminder_text">Pa bliye reponn: %1$s</string>
     <string name="settings_auto_reply_title">Oto-reponn</string>
-    <string name="settings_auto_reply_summary">Otomatikman reponn SMS fèk ap rantre pandan li aktive. Yo sote nimewo sèvis yo ak moun k ap repete yo.</string>
+    <string name="settings_auto_reply_summary">Otomatikman reponn SMS fèk ap rantre ak MMS pandan li aktive. Yo sote nimewo sèvis yo ak moun k ap repete yo.</string>
     <string name="settings_auto_reply_text_title">Tèks repons otomatik</string>
     <string name="settings_auto_reply_text_empty">Pa mete</string>
     <string name="settings_auto_reply_dialog_title">Tèks repons otomatik</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Pa gen okenn backup oto yo jwenn nan katab la chwazi</string>
     <string name="storage_restore_failed">Pa t \'kapab retabli backup oto a</string>
     <string name="media_search_hint">Chèche pa dosye oswa chat</string>
+    <string name="chat_menu_notifications">Notifikasyon ak repons oto</string>
+    <string name="chat_hide_preview_title">Kache tèks nan notifikasyon yo</string>
+    <string name="chat_auto_reply_title">Oto-reponn nan chat sa a</string>
+    <string name="settings_amoled_title">AMOLED nwa</string>
+    <string name="settings_amoled_summary">Pi nwa background nan tèm nwa</string>
+    <string name="scheduled_edit_sim_title">Voye via SIM</string>
+    <string name="scheduled_sim_via">atravè %1$s</string>
 </resources>

@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Mameseji asina kuverengwa</string>
     <string name="chat_jump_to_unread">Svetukira kune isina kuverenga</string>
     <string name="notification_channel_chat">Mashoko: %1$s</string>
-    <string name="chat_menu_sound">Inzwi &amp; vibration</string>
     <string name="chat_sound_title">Ruzivo rwekuzivisa</string>
     <string name="chat_sound_default">Default</string>
     <string name="chat_sound_pick">Sarudza inzwi</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Pindura chiyeuchidzo</string>
     <string name="reply_reminder_text">Usakanganwa kupindura: %1$s</string>
     <string name="settings_auto_reply_title">Auto-mhinduro</string>
-    <string name="settings_auto_reply_summary">Pindura otomatiki kuSMS iri kuuya uchibatidzwa. Nhamba dzesevhisi nevatumiri vanodzokororwa vanoregwa.</string>
+    <string name="settings_auto_reply_summary">Pindura otomatiki kune inouya SMS uye MMS uchigonesa. Nhamba dzesevhisi nevatumiri vanodzokororwa vanoregwa.</string>
     <string name="settings_auto_reply_text_title">Mhinduro yega yega</string>
     <string name="settings_auto_reply_text_empty">Not set</string>
     <string name="settings_auto_reply_dialog_title">Mhinduro yega yega</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Hapana auto backup inowanikwa mufolder rakasarudzwa</string>
     <string name="storage_restore_failed">Hatina kukwanisa kudzoreredza backup</string>
     <string name="media_search_hint">Tsvaga nefaira kana chat</string>
+    <string name="chat_menu_notifications">Zviziviso &amp; mhinduro otomatiki</string>
+    <string name="chat_hide_preview_title">Viga zvinyorwa muzviziviso</string>
+    <string name="chat_auto_reply_title">Pindura otomatiki mune ino chat</string>
+    <string name="settings_amoled_title">AMOLED dema</string>
+    <string name="settings_amoled_summary">Yakachena nhema kumashure mune rima dingindira</string>
+    <string name="scheduled_edit_sim_title">Tumira kuburikidza neSIM</string>
+    <string name="scheduled_sim_via">kuburikidza ne%1$s</string>
 </resources>

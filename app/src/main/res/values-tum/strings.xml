@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Mauthenga ghambura kuŵazgika</string>
     <string name="chat_jump_to_unread">Jumphani ku unread</string>
     <string name="notification_channel_chat">Mauthenga: %1$s</string>
-    <string name="chat_menu_sound">Mazgu na kugwedezeka</string>
     <string name="chat_sound_title">Mazgu ghakumanyiska</string>
     <string name="chat_sound_default">Kuleka kukwaniriska</string>
     <string name="chat_sound_pick">Sankhani mazgu</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Zgorani kukumbuska</string>
     <string name="reply_reminder_text">Mungaluwa yayi kuzgora: %1$s</string>
     <string name="settings_auto_reply_title">Kuzgora mwaŵene</string>
-    <string name="settings_auto_reply_summary">Kuzgora mwaŵene SMS iyo yikwiza apo mwazomerezgeka. Manambala ya uteŵeti na awo ŵakutumizga mwakuwerezgawerezga ŵakujumphika.</string>
+    <string name="settings_auto_reply_summary">Kuzgora mwaŵene ku SMS na MMS iyo yikwiza apo mwazomerezgeka. Manambala ya uteŵeti na awo ŵakutumizga mwakuwerezgawerezga ŵakujumphika.</string>
     <string name="settings_auto_reply_text_title">Mazgu ghakuzgora mwaŵene</string>
     <string name="settings_auto_reply_text_empty">Kuŵikika yayi</string>
     <string name="settings_auto_reply_dialog_title">Mazgu ghakuzgora mwaŵene</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Palije backup iyo yikusangika mu chikwatu icho mwasankha</string>
     <string name="storage_restore_failed">Kutondeka kuwezgerapo backup ya auto</string>
     <string name="media_search_hint">Penjani na fayilo panji kuchezga</string>
+    <string name="chat_menu_notifications">Vimanyisko na kuzgora mwaŵene</string>
+    <string name="chat_hide_preview_title">Bisani mazgu mu vimanyikwiro</string>
+    <string name="chat_auto_reply_title">Kuzgora kwakujiyimira paŵekha mu chat iyi</string>
+    <string name="settings_amoled_title">AMOLED wakufipa</string>
+    <string name="settings_amoled_summary">Kufipa kwakutowa mu mutu wakufipirwa</string>
+    <string name="scheduled_edit_sim_title">Tumirani kwizira mu SIM</string>
+    <string name="scheduled_sim_via">kwizira mu %1$s</string>
 </resources>

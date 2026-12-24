@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">अणपढ्या संदेश</string>
     <string name="chat_jump_to_unread">अणपढ़ माथै जावो</string>
     <string name="notification_channel_chat">संदेश: %1$s</string>
-    <string name="chat_menu_sound">ध्वनि अर कंपन</string>
     <string name="chat_sound_title">सूचना री आवाज</string>
     <string name="chat_sound_default">चूक</string>
     <string name="chat_sound_pick">ध्वनि चुणो</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">याद दिरावण रो जवाब</string>
     <string name="reply_reminder_text">जवाब देणो मत भूलजो: %1$s</string>
     <string name="settings_auto_reply_title">आपो-जवाब</string>
-    <string name="settings_auto_reply_summary">सक्षम रैवतां थकां आवा वाळा एसएमएस रो स्वचालित रूप सूं जवाब देवो। सेवा संख्या अर दोहरा प्रेषक नै छोड़ दियो गयो है।</string>
+    <string name="settings_auto_reply_summary">सक्षम रैवतां थकां आवा वाळा एसएमएस अर एमएमएस रो स्वचालित रूप सूं जवाब देवो। सेवा संख्या अर दोहरा प्रेषक नै छोड़ दियो गयो है।</string>
     <string name="settings_auto_reply_text_title">स्वतः उत्तर पाठ</string>
     <string name="settings_auto_reply_text_empty">सेट कोनी</string>
     <string name="settings_auto_reply_dialog_title">स्वतः उत्तर पाठ</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">चुणियोड़ा फोल्डर मांय कोई ऑटो बैकअप कोनी मिल्यो</string>
     <string name="storage_restore_failed">स्वचालित बैकअप नै बहाल कोनी कर सक्या</string>
     <string name="media_search_hint">फ़ाइल या चैट रै जरिये खोज करो</string>
+    <string name="chat_menu_notifications">सूचनावां अर स्वचालित उत्तर</string>
+    <string name="chat_hide_preview_title">सूचनावां रै मांय पाठ छुपाओ</string>
+    <string name="chat_auto_reply_title">इण चैट मांय आपो-जवाब देवो</string>
+    <string name="settings_amoled_title">एमोलेड काळा</string>
+    <string name="settings_amoled_summary">अंधेरे विषय रै मांय शुद्ध काळी पृष्ठभूमि</string>
+    <string name="scheduled_edit_sim_title">सिम रै जरिया भेजो</string>
+    <string name="scheduled_sim_via">%1$s रै माध्यम सूं</string>
 </resources>

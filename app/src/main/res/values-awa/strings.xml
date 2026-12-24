@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">अनपढ़ संदेश</string>
     <string name="chat_jump_to_unread">अनपढ़ मा कूदौ</string>
     <string name="notification_channel_chat">संदेश: %1$s</string>
-    <string name="chat_menu_sound">ध्वनि अऊर कंपन</string>
     <string name="chat_sound_title">सूचना आवाज</string>
     <string name="chat_sound_default">चूक</string>
     <string name="chat_sound_pick">ध्वनि चुनौ</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">जवाब अनुस्मारक</string>
     <string name="reply_reminder_text">जवाब देब न भूला: %1$s</string>
     <string name="settings_auto_reply_title">स्वचालित उत्तर</string>
-    <string name="settings_auto_reply_summary">सक्षम होए के दौरान आवै वाले एसएमएस का स्वचालित रूप से जवाब दें। सेवा संख्या अऊर दोहराए गए प्रेषकन का छोड़ दीन जात है।</string>
+    <string name="settings_auto_reply_summary">सक्षम होए के दौरान आवै वाले एसएमएस अऊर एमएमएस का स्वचालित रूप से जवाब दें। सेवा संख्या अऊर दोहराए गए प्रेषकन का छोड़ दीन जात है।</string>
     <string name="settings_auto_reply_text_title">स्वचालित-उत्तर पाठ</string>
     <string name="settings_auto_reply_text_empty">सेट नाहीं</string>
     <string name="settings_auto_reply_dialog_title">स्वचालित-उत्तर पाठ</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">चयनित फ़ोल्डर मा कौनो स्वचालित बैकअप नाहीं मिला</string>
     <string name="storage_restore_failed">स्वचालित बैकअप पुनर्स्थापित नाहीं कीन जा सकत रहा</string>
     <string name="media_search_hint">फ़ाइल या चैट से खोजौ</string>
+    <string name="chat_menu_notifications">सूचना अऊर स्वचालित उत्तर</string>
+    <string name="chat_hide_preview_title">सूचना मा पाठ छुपावा</string>
+    <string name="chat_auto_reply_title">यहि चैट मा ऑटो रिप्लाई करा</string>
+    <string name="settings_amoled_title">एमोलेड काला</string>
+    <string name="settings_amoled_summary">डार्क थीम मा शुद्ध काला पृष्ठभूमि</string>
+    <string name="scheduled_edit_sim_title">सिम के माध्यम से भेजौ</string>
+    <string name="scheduled_sim_via">%1$s के माध्यम से</string>
 </resources>

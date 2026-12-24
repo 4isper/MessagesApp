@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Tlajtoli tlen axmopoua</string>
     <string name="chat_jump_to_unread">Ximoketsa kampa amo tijpojtok</string>
     <string name="notification_channel_chat">Tlajtoli: %1$s</string>
-    <string name="chat_menu_sound">Tlatsotsonali uan tlatsotsonali</string>
     <string name="chat_sound_title">tlajtoli tlen tlajtoli</string>
     <string name="chat_sound_default">In tlapilchaualistli</string>
     <string name="chat_sound_pick">Xijtlapejpeni tlajtoli</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Xitlanankili tlalnamikilistli</string>
     <string name="reply_reminder_text">Amo xikilkaua xitlanankili: %1$s</string>
     <string name="settings_auto_reply_title">San iselti tlanankili</string>
-    <string name="settings_auto_reply_summary">San iselti xikinnankili nopa SMS tlen mitstitlanilis kemaj titekitij. Nopa números tlen tekitl uan tlen sampa kintitlanij amo kinpanoltiaj.</string>
+    <string name="settings_auto_reply_summary">San iselti xikinnankili nopa SMS uan MMS tlen mitspanoltiaj kemaj tijtsontekontlalia. Nopa números tlen tekitl uan tlen sampa kintitlanij amo kinpanoltiaj.</string>
     <string name="settings_auto_reply_text_title">Xijnankili tlajtoli</string>
     <string name="settings_auto_reply_text_empty">Ax kitlalijtokej</string>
     <string name="settings_auto_reply_dialog_title">Xijnankili tlajtoli</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Ax onka se auto copia ipan nopa carpeta tlen tijtlapejpenijtok</string>
     <string name="storage_restore_failed">Ax ueliyaya tijkuepas nopa auto copia</string>
     <string name="media_search_hint">Xijtemo ika archivo o ika chat</string>
+    <string name="chat_menu_notifications">Tlayolmelahuali uan san iselti tlanankilis</string>
+    <string name="chat_hide_preview_title">Xijtlaati tlajtoli ipan notificaciones</string>
+    <string name="chat_auto_reply_title">Ximo tlanankili ipan ni tlajtoli</string>
+    <string name="settings_amoled_title">AMOLED chichiltik</string>
+    <string name="settings_amoled_summary">Chichiltik tlapepecholi ika tlayoualotl</string>
+    <string name="scheduled_edit_sim_title">Xititlani ika SIM</string>
+    <string name="scheduled_sim_via">ika %1$s</string>
 </resources>

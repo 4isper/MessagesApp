@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">अपठितसन्देशाः</string>
     <string name="chat_jump_to_unread">अपठितं प्रति कूदतु</string>
     <string name="notification_channel_chat">सन्देशाः : %1$s</string>
-    <string name="chat_menu_sound">ध्वनि एवं स्पन्दन</string>
     <string name="chat_sound_title">अधिसूचना ध्वनि</string>
     <string name="chat_sound_default">मूलभूतम्‌</string>
     <string name="chat_sound_pick">ध्वनिं चिनोतु</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">उत्तर स्मरण</string>
     <string name="reply_reminder_text">उत्तरं दातुं मा विस्मरन्तु: %1$s</string>
     <string name="settings_auto_reply_title">स्वतः उत्तरं ददातु</string>
-    <string name="settings_auto_reply_summary">सक्षमं कृत्वा आगच्छन्तं SMS स्वयमेव उत्तरं ददातु। सेवासङ्ख्याः पुनरावृत्तिप्रेषकाः च त्यक्ताः भवन्ति ।</string>
+    <string name="settings_auto_reply_summary">सक्षमं कृत्वा आगच्छन्तं SMS तथा MMS स्वयमेव उत्तरं ददातु। सेवासङ्ख्याः पुनरावृत्तिप्रेषकाः च त्यक्ताः भवन्ति ।</string>
     <string name="settings_auto_reply_text_title">स्वतः उत्तरं पाठः</string>
     <string name="settings_auto_reply_text_empty">न सेट्</string>
     <string name="settings_auto_reply_dialog_title">स्वतः उत्तरं पाठः</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">चयनितपुटे स्वतः बैकअपः न प्राप्तः</string>
     <string name="storage_restore_failed">स्वतः बैकअपं पुनः स्थापयितुं न शक्तवान्</string>
     <string name="media_search_hint">सञ्चिकाद्वारा वा गपशपेन वा अन्वेषणं कुर्वन्तु</string>
+    <string name="chat_menu_notifications">अधिसूचना एवं स्वतः उत्तर</string>
+    <string name="chat_hide_preview_title">सूचनासु पाठं गोपयन्तु</string>
+    <string name="chat_auto_reply_title">अस्मिन् गपशपं स्वयमेव उत्तरं ददातु</string>
+    <string name="settings_amoled_title">AMOLED कृष्णवर्णः</string>
+    <string name="settings_amoled_summary">अन्धकारमयविषये शुद्धा कृष्णा पृष्ठभूमिः</string>
+    <string name="scheduled_edit_sim_title">सिमद्वारा प्रेषयन्तु</string>
+    <string name="scheduled_sim_via">%1$s मार्गेण</string>
 </resources>

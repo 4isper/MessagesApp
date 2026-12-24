@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Uqalimaaqtausimanngittut tusagaksait</string>
     <string name="chat_jump_to_unread">Uqalimaaqtausimanngittumut nuullutit</string>
     <string name="notification_channel_chat">Tusagaksait: %1$s</string>
-    <string name="chat_menu_sound">Nipi amma nipinniq</string>
     <string name="chat_sound_title">Qaujikkaijjuti nipinga</string>
     <string name="chat_sound_default">Akiittuinnginniq</string>
     <string name="chat_sound_pick">Niruarlugu nipi</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Kiujjuti iqqaitittijjuti</string>
     <string name="reply_reminder_text">Puiguqtailigit kiujariaksaq: %1$s</string>
     <string name="settings_auto_reply_title">Kiukautiginiq</string>
-    <string name="settings_auto_reply_summary">Kiuttautigilutit tikippalliajunut titiqqanut pijunnaqtitautillugu. Service numbers and repeat senders are skipped.</string>
+    <string name="settings_auto_reply_summary">Kiuttautigilutit tikippalliajunut titiqqanut titiqqanut ammalu titiqqanut titiqqanut pijunnaqtitautillugu. Pijittirautinut naasautingit ammalu tujuikkanniqattaqtut alluqtauvaktut.</string>
     <string name="settings_auto_reply_text_title">Kiukautigijuq titiraqsimajuq</string>
     <string name="settings_auto_reply_text_empty">Aaqqiktausimanngittuq</string>
     <string name="settings_auto_reply_dialog_title">Kiukautigijuq titiraqsimajuq</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Nanijausimajuqanngittuq niruaqtausimajumi paippaaqutimi</string>
     <string name="storage_restore_failed">Utiqtitaujunnanngilaq nangminiq nalliukkumaaq</string>
     <string name="media_search_hint">Qinirlutit paippaaqutitigut uqaqatigiigutikkulluunniit</string>
+    <string name="chat_menu_notifications">Qaujikkaijjutit amma kiujjutikautigijut</string>
+    <string name="chat_hide_preview_title">Ijiqsimalugu titiraqsimajuq qaujikkaijjutini</string>
+    <string name="chat_auto_reply_title">Kiuttautiginiq tavvani uqaqatigiingniujumi</string>
+    <string name="settings_amoled_title">Qirniqtaq</string>
+    <string name="settings_amoled_summary">Qirniqtallattaaq tunuani taaqtumi taiguusiq</string>
+    <string name="scheduled_edit_sim_title">Naksiujjilutit SIM-kut</string>
+    <string name="scheduled_sim_via">Aturlugu %1$s</string>
 </resources>

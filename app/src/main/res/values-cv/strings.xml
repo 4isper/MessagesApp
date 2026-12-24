@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Вуламан хыпарсем</string>
     <string name="chat_jump_to_unread">Вуламан ҫӗре куҫӑр</string>
     <string name="notification_channel_chat">Хыпарсем: %1$s</string>
-    <string name="chat_menu_sound">Сасӑ тата вибраци</string>
     <string name="chat_sound_title">Пӗлтерӳ сасси</string>
     <string name="chat_sound_default">Дефолт</string>
     <string name="chat_sound_pick">Сасӑ суйласа илӗр</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Ответ напоминание</string>
     <string name="reply_reminder_text">Хуравлама ан манӑр: %1$s</string>
     <string name="settings_auto_reply_title">Автоответ</string>
-    <string name="settings_auto_reply_summary">Ӗҫленӗ чухне кӗрекен СМС-сене автоматла хуравлӑр. Сервис номерӗсем тата тепӗр хут ярса паракансем сиктерсе хӑварнӑ.</string>
+    <string name="settings_auto_reply_summary">Ӗҫленӗ чухне кӗрекен SMS тата MMS ҫине автоматла хуравлӑр. Сервис номерӗсем тата тепӗр хут ярса паракансем сиктерсе хӑварнӑ.</string>
     <string name="settings_auto_reply_text_title">Автоответ текстӗ</string>
     <string name="settings_auto_reply_text_empty">Ҫук</string>
     <string name="settings_auto_reply_dialog_title">Автоответ текстӗ</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Суйласа илнӗ папкӑра автоматла резерв копийӗ тупӑнман</string>
     <string name="storage_restore_failed">Авто резерв копине ​​тавӑрма май килмерӗ</string>
     <string name="media_search_hint">Файл тӑрӑх е чат тӑрӑх шыра</string>
+    <string name="chat_menu_notifications">Пӗлтерӳсем тата автоответ</string>
+    <string name="chat_hide_preview_title">Пӗлтерӳсенче текста пытар</string>
+    <string name="chat_auto_reply_title">Ку чатра автоответ</string>
+    <string name="settings_amoled_title">AMOLED хура</string>
+    <string name="settings_amoled_summary">Тӗттӗм темӑпа таса хура фон</string>
+    <string name="scheduled_edit_sim_title">SIM урлӑ ярса парӑр</string>
+    <string name="scheduled_sim_via">%1$s урлӑ</string>
 </resources>

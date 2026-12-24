@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Ulæste beskeder</string>
     <string name="chat_jump_to_unread">Hop til ulæst</string>
     <string name="notification_channel_chat">Beskeder: %1$s</string>
-    <string name="chat_menu_sound">Lyd &amp; vibration</string>
     <string name="chat_sound_title">Notifikationslyd</string>
     <string name="chat_sound_default">Misligholdelse</string>
     <string name="chat_sound_pick">Vælg lyd</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Svarpåmindelse</string>
     <string name="reply_reminder_text">Glem ikke at svare: %1$s</string>
     <string name="settings_auto_reply_title">Automatisk svar</string>
-    <string name="settings_auto_reply_summary">Besvar automatisk indgående SMS, mens den er aktiveret. Servicenumre og gentagne afsendere springes over.</string>
+    <string name="settings_auto_reply_summary">Besvar automatisk indgående SMS og MMS, mens det er aktiveret. Servicenumre og gentagne afsendere springes over.</string>
     <string name="settings_auto_reply_text_title">Autosvar tekst</string>
     <string name="settings_auto_reply_text_empty">Ikke indstillet</string>
     <string name="settings_auto_reply_dialog_title">Autosvar tekst</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Ingen automatisk backup fundet i den valgte mappe</string>
     <string name="storage_restore_failed">Kunne ikke gendanne den automatiske sikkerhedskopiering</string>
     <string name="media_search_hint">Søg efter fil eller chat</string>
+    <string name="chat_menu_notifications">Underretninger og autosvar</string>
+    <string name="chat_hide_preview_title">Skjul tekst i notifikationer</string>
+    <string name="chat_auto_reply_title">Autosvar i denne chat</string>
+    <string name="settings_amoled_title">AMOLED sort</string>
+    <string name="settings_amoled_summary">Ren sort baggrund i mørkt tema</string>
+    <string name="scheduled_edit_sim_title">Send via SIM</string>
+    <string name="scheduled_sim_via">via %1$s</string>
 </resources>

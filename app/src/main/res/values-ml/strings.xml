@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">വായിക്കാത്ത സന്ദേശങ്ങൾ</string>
     <string name="chat_jump_to_unread">വായിക്കാത്തതിലേക്ക് പോകുക</string>
     <string name="notification_channel_chat">സന്ദേശങ്ങൾ: %1$s</string>
-    <string name="chat_menu_sound">ശബ്ദവും വൈബ്രേഷനും</string>
     <string name="chat_sound_title">അറിയിപ്പ് ശബ്ദം</string>
     <string name="chat_sound_default">സ്ഥിരസ്ഥിതി</string>
     <string name="chat_sound_pick">ശബ്ദം തിരഞ്ഞെടുക്കുക</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">മറുപടി ഓർമ്മപ്പെടുത്തൽ</string>
     <string name="reply_reminder_text">മറുപടി നൽകാൻ മറക്കരുത്: %1$s</string>
     <string name="settings_auto_reply_title">സ്വയമേവയുള്ള മറുപടി</string>
-    <string name="settings_auto_reply_summary">പ്രവർത്തനക്ഷമമാക്കിയിരിക്കുമ്പോൾ ഇൻകമിംഗ് SMS-ന് സ്വയമേവ മറുപടി നൽകുക. സേവന നമ്പറുകളും ആവർത്തിച്ച് അയയ്ക്കുന്നവരും ഒഴിവാക്കിയിരിക്കുന്നു.</string>
+    <string name="settings_auto_reply_summary">പ്രവർത്തനക്ഷമമാക്കിയിരിക്കുമ്പോൾ ഇൻകമിംഗ് SMS, MMS എന്നിവയ്ക്ക് സ്വയമേവ മറുപടി നൽകുക. സേവന നമ്പറുകളും ആവർത്തിച്ച് അയയ്ക്കുന്നവരും ഒഴിവാക്കിയിരിക്കുന്നു.</string>
     <string name="settings_auto_reply_text_title">സ്വയമേവയുള്ള മറുപടി വാചകം</string>
     <string name="settings_auto_reply_text_empty">സജ്ജമാക്കിയിട്ടില്ല</string>
     <string name="settings_auto_reply_dialog_title">സ്വയമേവയുള്ള മറുപടി വാചകം</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">തിരഞ്ഞെടുത്ത ഫോൾഡറിൽ യാന്ത്രിക ബാക്കപ്പൊന്നും കണ്ടെത്തിയില്ല</string>
     <string name="storage_restore_failed">യാന്ത്രിക ബാക്കപ്പ് പുനഃസ്ഥാപിക്കാനായില്ല</string>
     <string name="media_search_hint">ഫയൽ അല്ലെങ്കിൽ ചാറ്റ് വഴി തിരയുക</string>
+    <string name="chat_menu_notifications">അറിയിപ്പുകളും സ്വയമേവയുള്ള മറുപടിയും</string>
+    <string name="chat_hide_preview_title">അറിയിപ്പുകളിൽ ടെക്സ്റ്റ് മറയ്ക്കുക</string>
+    <string name="chat_auto_reply_title">ഈ ചാറ്റിൽ സ്വയമേവയുള്ള മറുപടി</string>
+    <string name="settings_amoled_title">അമോലെഡ് കറുപ്പ്</string>
+    <string name="settings_amoled_summary">ഇരുണ്ട തീമിൽ ശുദ്ധമായ കറുപ്പ് പശ്ചാത്തലം</string>
+    <string name="scheduled_edit_sim_title">സിം വഴി അയയ്ക്കുക</string>
+    <string name="scheduled_sim_via">%1$s വഴി</string>
 </resources>

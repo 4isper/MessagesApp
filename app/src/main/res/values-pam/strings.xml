@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">E pa mebasa a mensahi</string>
     <string name="chat_jump_to_unread">luksu keng e pa mebasa</string>
     <string name="notification_channel_chat">Mensahi: %1$s</string>
-    <string name="chat_menu_sound">tigtigan ampo pamangagting</string>
     <string name="chat_sound_title">Tigtigan ning pabalu</string>
     <string name="chat_sound_default">Panilinan</string>
     <string name="chat_sound_pick">mamili kang tigtigan</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">pakibatan ing paganaka</string>
     <string name="reply_reminder_text">E mu kakalingwan pakibatan: %1$s</string>
     <string name="settings_auto_reply_title">Auto-reply</string>
-    <string name="settings_auto_reply_summary">Automatic yang makibat kareng daratang a SMS kabang maka-enable ya. Deng serbisyung bilang ampo reng paulit-ulit a magpadala e la lalakwan.</string>
+    <string name="settings_auto_reply_summary">Automatic yang makibat kareng daratang a SMS ampo MMS kabang maka-enable ya. Deng serbisyung bilang ampo reng paulit-ulit a magpadala e la lalakwan.</string>
     <string name="settings_auto_reply_text_title">Auto-reply text</string>
     <string name="settings_auto_reply_text_empty">E ya mitakda</string>
     <string name="settings_auto_reply_dialog_title">Auto-reply text</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Ala yang auto backup ing mepili keng folder</string>
     <string name="storage_restore_failed">Eku agyung ibalik ing auto backup</string>
     <string name="media_search_hint">Manintun kapamilatan ning file o chat</string>
+    <string name="chat_menu_notifications">Notifications &amp; auto-reply</string>
+    <string name="chat_hide_preview_title">Itago me ing text keng notifications</string>
+    <string name="chat_auto_reply_title">Auto-reply kening chat ayni</string>
+    <string name="settings_amoled_title">AMOLED black</string>
+    <string name="settings_amoled_summary">Puro black background keng dark theme</string>
+    <string name="scheduled_edit_sim_title">Padala kapamilatan ning SIM</string>
+    <string name="scheduled_sim_via">kapamilatan ning %1$s</string>
 </resources>

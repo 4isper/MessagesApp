@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Melaetsa e sa baloang</string>
     <string name="chat_jump_to_unread">Tlolela ho e sa baloe</string>
     <string name="notification_channel_chat">Melaetsa: %1$s</string>
-    <string name="chat_menu_sound">Modumo &amp; vibration</string>
     <string name="chat_sound_title">Molumo oa tsebiso</string>
     <string name="chat_sound_default">Ea kamehla</string>
     <string name="chat_sound_pick">Khetha molumo</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Khopotso ea karabo</string>
     <string name="reply_reminder_text">Se ke oa lebala ho araba: %1$s</string>
     <string name="settings_auto_reply_title">Karabo ea boiketsetso</string>
-    <string name="settings_auto_reply_summary">Araba SMS e kenang ka bo eona ha u ntse u le teng. Linomoro tsa lits\'ebeletso le ba romellang ba pheta-phetoang li tlositsoe.</string>
+    <string name="settings_auto_reply_summary">Araba ka bo eona ho li-SMS le MMS tse kenang ha u ntse u le teng. Linomoro tsa lits\'ebeletso le ba romellang ba pheta-phetoang li tlositsoe.</string>
     <string name="settings_auto_reply_text_title">Mongolo o ikarabelang</string>
     <string name="settings_auto_reply_text_empty">Ha ea behoa</string>
     <string name="settings_auto_reply_dialog_title">Mongolo o ikarabelang</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Ha ho bekapo ea auto e fumanoeng sephutheling se khethiloeng</string>
     <string name="storage_restore_failed">E hlolehile ho khutlisa bekapo ea hau</string>
     <string name="media_search_hint">Batla ka faele kapa ka moqoqo</string>
+    <string name="chat_menu_notifications">Litsebiso &amp; karabo ea boiketsetso</string>
+    <string name="chat_hide_preview_title">Pata mongolo ho litsebiso</string>
+    <string name="chat_auto_reply_title">Karabo ea boiketsetso moqoqong ona</string>
+    <string name="settings_amoled_title">AMOLED e ntšo</string>
+    <string name="settings_amoled_summary">Bokantle bo ntsho bo ntsho ka tema e lefifi</string>
+    <string name="scheduled_edit_sim_title">Romella ka SIM</string>
+    <string name="scheduled_sim_via">ka %1$s</string>
 </resources>

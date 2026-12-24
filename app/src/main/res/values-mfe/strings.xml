@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Bann mesaz ki pankor lir</string>
     <string name="chat_jump_to_unread">Sot pou pa finn lir</string>
     <string name="notification_channel_chat">Mesaz: %1$s</string>
-    <string name="chat_menu_sound">Son ek vibrasion</string>
     <string name="chat_sound_title">Son notifikasyon</string>
     <string name="chat_sound_default">Defo</string>
     <string name="chat_sound_pick">Swazir son</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Rapel pou reponn</string>
     <string name="reply_reminder_text">Pa bliye reponn: %1$s</string>
     <string name="settings_auto_reply_title">Repons otomatik</string>
-    <string name="settings_auto_reply_summary">Reponn otomatikman bann SMS ki pe rantre kan li aktive. Bann nimero servis ek bann expediter repete finn sote.</string>
+    <string name="settings_auto_reply_summary">Reponn otomatikman bann SMS ek MMS ki pe rantre kan li aktive. Bann nimero servis ek bann expediter repete finn sote.</string>
     <string name="settings_auto_reply_text_title">Text repons otomatik</string>
     <string name="settings_auto_reply_text_empty">Pa finn fixe</string>
     <string name="settings_auto_reply_dialog_title">Text repons otomatik</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Pa finn trouv okenn backup otomatik dan dosie ki finn swazir</string>
     <string name="storage_restore_failed">Pa finn kapav restor backup otomatik</string>
     <string name="media_search_hint">Rod par fisie ou chat</string>
+    <string name="chat_menu_notifications">Bann notifikasyon &amp; repons otomatik</string>
+    <string name="chat_hide_preview_title">Kasyet text dan bann notifikasyon</string>
+    <string name="chat_auto_reply_title">Reponn otomatikman dan sa konversasion-la</string>
+    <string name="settings_amoled_title">AMOLED nwar</string>
+    <string name="settings_amoled_summary">Fond nwar pir dan tem som</string>
+    <string name="scheduled_edit_sim_title">Avoy par SIM</string>
+    <string name="scheduled_sim_via">atraver %1$s</string>
 </resources>

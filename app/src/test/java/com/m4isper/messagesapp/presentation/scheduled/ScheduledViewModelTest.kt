@@ -4,10 +4,12 @@ import android.app.AlarmManager
 import com.m4isper.messagesapp.domain.model.ScheduledMessage
 import com.m4isper.messagesapp.domain.repository.ScheduledMessageStore
 import com.m4isper.messagesapp.domain.usecase.CancelScheduledMessageUseCase
+import com.m4isper.messagesapp.domain.usecase.LoadSimsUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveScheduledMessagesUseCase
 import com.m4isper.messagesapp.domain.usecase.UpdateScheduledMessageUseCase
 import com.m4isper.messagesapp.presentation.chat.ScheduledSendAlarmScheduler
 import com.m4isper.messagesapp.presentation.chat.ScheduledSendReceiver
+import com.m4isper.messagesapp.testing.FakeSimRepository
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.Flow
@@ -65,6 +67,7 @@ class ScheduledViewModelTest {
             cancelScheduled = CancelScheduledMessageUseCase(store),
             updateScheduled = UpdateScheduledMessageUseCase(store),
             alarmScheduler = ScheduledSendAlarmScheduler(context),
+            loadSims = LoadSimsUseCase(FakeSimRepository()),
         )
 
     private fun sendAlarms() =
@@ -121,5 +124,35 @@ class ScheduledViewModelTest {
                     .body,
             )
             assertEquals(0, sendAlarms().size)
+        }
+
+    @Test
+    fun `update moves a scheduled message to another SIM and keeps it in the alarm`() =
+        runTest {
+            val original =
+                ScheduledMessage(
+                    id = "sched-3",
+                    address = "+79990001122",
+                    body = "Текст",
+                    sendAtMillis = System.currentTimeMillis() + 3_600_000L,
+                    subscriptionId = 1,
+                )
+            store.messages.value = listOf(original)
+            val viewModel = createViewModel()
+            backgroundScope.launch(UnconfinedTestDispatcher(testScheduler)) { viewModel.uiState.collect { } }
+            advanceUntilIdle()
+
+            viewModel.update(original.copy(subscriptionId = 2))
+            advanceUntilIdle()
+
+            assertEquals(
+                2,
+                store.messages.value
+                    .single()
+                    .subscriptionId,
+            )
+            val alarm = sendAlarms().single()
+            val intent = shadowOf(alarm.operation).savedIntent
+            assertEquals(2, intent.getIntExtra(ScheduledSendReceiver.EXTRA_SUBSCRIPTION_ID, -1))
         }
 }

@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Ongelies Messagen</string>
     <string name="chat_jump_to_unread">Wiesselt op ongelies</string>
     <string name="notification_channel_chat">Messagen: %1$s</string>
-    <string name="chat_menu_sound">Sound &amp; Vibration</string>
     <string name="chat_sound_title">Notifikatioun Toun</string>
     <string name="chat_sound_default">Default</string>
     <string name="chat_sound_pick">Wielt Toun</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Äntwert Erënnerung</string>
     <string name="reply_reminder_text">Vergiesst net ze äntweren: %1$s</string>
     <string name="settings_auto_reply_title">Auto-Äntwert</string>
-    <string name="settings_auto_reply_summary">Äntwert automatesch op erakommen SMS wärend aktivéiert. Servicenummeren a Widderhuelungssender ginn iwwersprangen.</string>
+    <string name="settings_auto_reply_summary">Äntwert automatesch op erakommen SMS an MMS wärend aktivéiert. Servicenummeren a Widderhuelungssender ginn iwwersprangen.</string>
     <string name="settings_auto_reply_text_title">Auto-Äntwert Text</string>
     <string name="settings_auto_reply_text_empty">Net gesat</string>
     <string name="settings_auto_reply_dialog_title">Auto-Äntwert Text</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Keen Auto-Backup fonnt am ausgewielten Dossier</string>
     <string name="storage_restore_failed">Konnt den Auto-Backup net restauréieren</string>
     <string name="media_search_hint">Sich no Fichier oder Chat</string>
+    <string name="chat_menu_notifications">Notifikatiounen &amp; Auto-Äntwert</string>
+    <string name="chat_hide_preview_title">Verstoppen Text an Notifikatiounen</string>
+    <string name="chat_auto_reply_title">Auto-Äntwert an dësem Chat</string>
+    <string name="settings_amoled_title">AMOLED schwaarz</string>
+    <string name="settings_amoled_summary">Pure schwaarzen Hannergrond am donkelen Thema</string>
+    <string name="scheduled_edit_sim_title">Schécken iwwer SIM</string>
+    <string name="scheduled_sim_via">iwwer %1$s</string>
 </resources>

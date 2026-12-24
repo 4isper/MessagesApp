@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Teachtaireachtaí gan léamh</string>
     <string name="chat_jump_to_unread">Léim go neamhléite</string>
     <string name="notification_channel_chat">Teachtaireachtaí: %1$s</string>
-    <string name="chat_menu_sound">Fuaim &amp; creathadh</string>
     <string name="chat_sound_title">Fuaim fógra</string>
     <string name="chat_sound_default">Réamhshocrú</string>
     <string name="chat_sound_pick">Roghnaigh fuaim</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Freagair meabhrúchán</string>
     <string name="reply_reminder_text">Ná déan dearmad freagra a thabhairt: %1$s</string>
     <string name="settings_auto_reply_title">Auto-freagra</string>
-    <string name="settings_auto_reply_summary">Freagair go huathoibríoch do SMS isteach agus tú cumasaithe. Ní dhéantar uimhreacha seirbhíse agus athsheoltóirí.</string>
+    <string name="settings_auto_reply_summary">Freagair go huathoibríoch SMS agus MMS isteach agus tú cumasaithe. Ní dhéantar uimhreacha seirbhíse agus athsheoltóirí.</string>
     <string name="settings_auto_reply_text_title">Téacs uathfhreagartha</string>
     <string name="settings_auto_reply_text_empty">Gan socraithe</string>
     <string name="settings_auto_reply_dialog_title">Téacs uathfhreagartha</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Níor aimsíodh cúltaca uathoibríoch san fhillteán roghnaithe</string>
     <string name="storage_restore_failed">Níorbh fhéidir an cúltaca uathoibríoch a chur ar ais</string>
     <string name="media_search_hint">Cuardaigh de réir comhad nó comhrá</string>
+    <string name="chat_menu_notifications">Fógraí &amp; uathfhreagra</string>
+    <string name="chat_hide_preview_title">Folaigh an téacs i bhfógraí</string>
+    <string name="chat_auto_reply_title">Uathfhreagairt sa chomhrá seo</string>
+    <string name="settings_amoled_title">AMOLED dubh</string>
+    <string name="settings_amoled_summary">Cúlra dubh íon i téama dorcha</string>
+    <string name="scheduled_edit_sim_title">Seol trí SIM</string>
+    <string name="scheduled_sim_via">trí %1$s</string>
 </resources>

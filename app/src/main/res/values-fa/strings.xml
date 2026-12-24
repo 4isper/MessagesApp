@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">پیام های خوانده نشده</string>
     <string name="chat_jump_to_unread">پرش به خوانده نشده</string>
     <string name="notification_channel_chat">پیام‌ها: %1$s</string>
-    <string name="chat_menu_sound">صدا و لرزش</string>
     <string name="chat_sound_title">صدای اعلان</string>
     <string name="chat_sound_default">پیش فرض</string>
     <string name="chat_sound_pick">صدا را انتخاب کنید</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">یادآوری پاسخ</string>
     <string name="reply_reminder_text">فراموش نکنید که پاسخ دهید: %1$s</string>
     <string name="settings_auto_reply_title">پاسخ خودکار</string>
-    <string name="settings_auto_reply_summary">پاسخ خودکار به پیامک های دریافتی در حالی که فعال است. شماره خدمات و فرستنده های تکراری نادیده گرفته می شوند.</string>
+    <string name="settings_auto_reply_summary">پاسخ خودکار به SMS و MMS دریافتی در حالی که فعال است. شماره خدمات و فرستنده های تکراری نادیده گرفته می شوند.</string>
     <string name="settings_auto_reply_text_title">متن پاسخ خودکار</string>
     <string name="settings_auto_reply_text_empty">تنظیم نشده است</string>
     <string name="settings_auto_reply_dialog_title">متن پاسخ خودکار</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">هیچ پشتیبان خودکار در پوشه انتخابی یافت نشد</string>
     <string name="storage_restore_failed">پشتیبان‌گیری خودکار بازیابی نشد</string>
     <string name="media_search_hint">جستجو بر اساس فایل یا چت</string>
+    <string name="chat_menu_notifications">اعلان ها و پاسخ خودکار</string>
+    <string name="chat_hide_preview_title">مخفی کردن متن در اعلان ها</string>
+    <string name="chat_auto_reply_title">پاسخ خودکار در این چت</string>
+    <string name="settings_amoled_title">AMOLED مشکی</string>
+    <string name="settings_amoled_summary">پس‌زمینه مشکی خالص با تم تیره</string>
+    <string name="scheduled_edit_sim_title">ارسال از طریق سیم کارت</string>
+    <string name="scheduled_sim_via">از طریق %1$s</string>
 </resources>

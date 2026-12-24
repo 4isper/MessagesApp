@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Missatges no llegits</string>
     <string name="chat_jump_to_unread">Salta a no llegit</string>
     <string name="notification_channel_chat">Missatges: %1$s</string>
-    <string name="chat_menu_sound">So i vibració</string>
     <string name="chat_sound_title">So de notificació</string>
     <string name="chat_sound_default">Per defecte</string>
     <string name="chat_sound_pick">Trieu el so</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Recordatori de resposta</string>
     <string name="reply_reminder_text">No us oblideu de respondre: %1$s</string>
     <string name="settings_auto_reply_title">Resposta automàtica</string>
-    <string name="settings_auto_reply_summary">Respon automàticament als SMS entrants mentre està activat. Els números de servei i els remitents repetits s\'ometen.</string>
+    <string name="settings_auto_reply_summary">Respon automàticament als SMS i MMS entrants mentre estigui activat. Els números de servei i els remitents repetits s\'ometen.</string>
     <string name="settings_auto_reply_text_title">Text de resposta automàtica</string>
     <string name="settings_auto_reply_text_empty">No configurat</string>
     <string name="settings_auto_reply_dialog_title">Text de resposta automàtica</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">No s\'ha trobat cap còpia de seguretat automàtica a la carpeta seleccionada</string>
     <string name="storage_restore_failed">No s\'ha pogut restaurar la còpia de seguretat automàtica</string>
     <string name="media_search_hint">Cerca per fitxer o xat</string>
+    <string name="chat_menu_notifications">Notificacions i resposta automàtica</string>
+    <string name="chat_hide_preview_title">Amaga el text a les notificacions</string>
+    <string name="chat_auto_reply_title">Respon automàticament en aquest xat</string>
+    <string name="settings_amoled_title">AMOLED negre</string>
+    <string name="settings_amoled_summary">Fons negre pur amb tema fosc</string>
+    <string name="scheduled_edit_sim_title">Enviar per SIM</string>
+    <string name="scheduled_sim_via">mitjançant %1$s</string>
 </resources>

@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">မဖတ်ရသေးသောစာများ</string>
     <string name="chat_jump_to_unread">မဖတ်ရသေးသောနေရာသို့ ခုန်ပါ။</string>
     <string name="notification_channel_chat">မက်ဆေ့ချ်များ- %1$s</string>
-    <string name="chat_menu_sound">အသံနှင့် တုန်ခါမှု</string>
     <string name="chat_sound_title">အကြောင်းကြားချက်အသံ</string>
     <string name="chat_sound_default">ပုံသေ</string>
     <string name="chat_sound_pick">အသံကိုရွေးချယ်ပါ။</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">ပြန်ကြားရန် သတိပေးချက်</string>
     <string name="reply_reminder_text">စာပြန်ရန် မမေ့ပါနှင့်- %1$s</string>
     <string name="settings_auto_reply_title">အလိုအလျောက် စာပြန်ပါ။</string>
-    <string name="settings_auto_reply_summary">ဖွင့်ထားစဉ်တွင် အဝင် SMS ကို အလိုအလျောက် အကြောင်းပြန်ပါ။ ဝန်ဆောင်မှုနံပါတ်များနှင့် ထပ်ခါတလဲလဲ ပေးပို့သူများကို ကျော်သွားပါသည်။</string>
+    <string name="settings_auto_reply_summary">ဖွင့်ထားစဉ်တွင် အဝင် SMS နှင့် MMS ကို အလိုအလျောက် အကြောင်းပြန်ပါ။ ဝန်ဆောင်မှုနံပါတ်များနှင့် ထပ်ခါတလဲလဲ ပေးပို့သူများကို ကျော်သွားပါသည်။</string>
     <string name="settings_auto_reply_text_title">အလိုအလျောက် စာပြန်ပါ။</string>
     <string name="settings_auto_reply_text_empty">မသတ်မှတ်ထားဘူး။</string>
     <string name="settings_auto_reply_dialog_title">အလိုအလျောက် စာပြန်ပါ။</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">ရွေးချယ်ထားသောဖိုင်တွဲတွင် အလိုအလျောက် မိတ္တူကူးခြင်း မတွေ့ပါ။</string>
     <string name="storage_restore_failed">အလိုအလျောက် မိတ္တူကို ပြန်မရနိုင်ပါ။</string>
     <string name="media_search_hint">ဖိုင် သို့မဟုတ် ချတ်ဖြင့် ရှာပါ။</string>
+    <string name="chat_menu_notifications">အကြောင်းကြားချက်များနှင့် အလိုအလျောက် စာပြန်ခြင်း။</string>
+    <string name="chat_hide_preview_title">အသိပေးချက်များတွင် စာသားကို ဝှက်ထားပါ။</string>
+    <string name="chat_auto_reply_title">ဤချတ်တွင် အလိုအလျောက် စာပြန်ပါ။</string>
+    <string name="settings_amoled_title">AMOLED အနက်ရောင်</string>
+    <string name="settings_amoled_summary">အမိုက်စား အပြင်အဆင်တွင် အနက်ရောင် နောက်ခံ</string>
+    <string name="scheduled_edit_sim_title">SIM မှတဆင့်ပေးပို့ပါ။</string>
+    <string name="scheduled_sim_via">%1$s မှတဆင့်</string>
 </resources>

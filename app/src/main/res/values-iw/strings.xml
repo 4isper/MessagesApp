@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">הודעות שלא נקראו</string>
     <string name="chat_jump_to_unread">קפוץ לבלתי נקרא</string>
     <string name="notification_channel_chat">הודעות: %1$s</string>
-    <string name="chat_menu_sound">קול ורטט</string>
     <string name="chat_sound_title">צליל התראה</string>
     <string name="chat_sound_default">בְּרִירַת מֶחדָל</string>
     <string name="chat_sound_pick">בחר צליל</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">תזכורת לתשובה</string>
     <string name="reply_reminder_text">אל תשכח להשיב: %1$s</string>
     <string name="settings_auto_reply_title">תשובה אוטומטית</string>
-    <string name="settings_auto_reply_summary">השב אוטומטית ל-SMS נכנס כאשר הוא מופעל. מדלגים על מספרי שירות ושולחים חוזרים.</string>
+    <string name="settings_auto_reply_summary">השב אוטומטית ל-SMS ו-MMS נכנסים כשהם מופעלים. מדלגים על מספרי שירות ושולחים חוזרים.</string>
     <string name="settings_auto_reply_text_title">טקסט תשובה אוטומטית</string>
     <string name="settings_auto_reply_text_empty">לא מוגדר</string>
     <string name="settings_auto_reply_dialog_title">טקסט תשובה אוטומטית</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">לא נמצא גיבוי אוטומטי בתיקייה שנבחרה</string>
     <string name="storage_restore_failed">לא ניתן היה לשחזר את הגיבוי האוטומטי</string>
     <string name="media_search_hint">חפש לפי קובץ או צ\'אט</string>
+    <string name="chat_menu_notifications">התראות ומענה אוטומטי</string>
+    <string name="chat_hide_preview_title">הסתר טקסט בהתראות</string>
+    <string name="chat_auto_reply_title">תשובה אוטומטית בצ\'אט הזה</string>
+    <string name="settings_amoled_title">AMOLED שחור</string>
+    <string name="settings_amoled_summary">רקע שחור טהור בעיצוב כהה</string>
+    <string name="scheduled_edit_sim_title">שלח באמצעות SIM</string>
+    <string name="scheduled_sim_via">דרך %1$s</string>
 </resources>

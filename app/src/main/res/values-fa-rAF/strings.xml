@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">پیام های خوانده نشده</string>
     <string name="chat_jump_to_unread">به ناخوانده بروید</string>
     <string name="notification_channel_chat">پیام ها: %1$s</string>
-    <string name="chat_menu_sound">صدا و لرزش</string>
     <string name="chat_sound_title">صدای اعلان</string>
     <string name="chat_sound_default">برگشت</string>
     <string name="chat_sound_pick">صدا را انتخاب کنید</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">یادآوری پاسخ</string>
     <string name="reply_reminder_text">پاسخ دادن را فراموش نکنید: %1$s</string>
     <string name="settings_auto_reply_title">پاسخ خودکار</string>
-    <string name="settings_auto_reply_summary">در حالیکه فعال است به SMS های ورودی بطور خودکار پاسخ دهید. شماره های خدمات و ارسال کنندگان تکراری رد میشوند.</string>
+    <string name="settings_auto_reply_summary">در حالیکه فعال است به SMS و MMS ورودی بطور خودکار پاسخ دهید. شماره های خدمات و ارسال کنندگان تکراری رد میشوند.</string>
     <string name="settings_auto_reply_text_title">متن پاسخ خودکار</string>
     <string name="settings_auto_reply_text_empty">تنظیم نشده</string>
     <string name="settings_auto_reply_dialog_title">متن پاسخ خودکار</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">هیچ نسخه پشتیبان خودکار در پوشه انتخاب شده یافت نشد</string>
     <string name="storage_restore_failed">نتوانست نسخه پشتیبان خودکار را بازیابی کند</string>
     <string name="media_search_hint">جستجو از طریق فایل یا چت</string>
+    <string name="chat_menu_notifications">اعلان ها و پاسخ خودکار</string>
+    <string name="chat_hide_preview_title">پنهان کردن متن در اعلانات</string>
+    <string name="chat_auto_reply_title">پاسخ خودکار در این گپ</string>
+    <string name="settings_amoled_title">AMOLED سیاه</string>
+    <string name="settings_amoled_summary">پس زمینه سیاه خالص در تم تاریک</string>
+    <string name="scheduled_edit_sim_title">ارسال از طریق سیم کارت</string>
+    <string name="scheduled_sim_via">از طریق %1$s</string>
 </resources>

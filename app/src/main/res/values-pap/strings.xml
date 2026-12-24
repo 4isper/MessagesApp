@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Mensahenan no lesá</string>
     <string name="chat_jump_to_unread">Salta pa no lesa</string>
     <string name="notification_channel_chat">Mensahenan: %1$s</string>
-    <string name="chat_menu_sound">Zonido &amp; vibrashon</string>
     <string name="chat_sound_title">Zonido di notifikashon</string>
     <string name="chat_sound_default">Standart</string>
     <string name="chat_sound_pick">Skohe zonido</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Rekordatorio di kontesta</string>
     <string name="reply_reminder_text">No lubidá di kontestá: %1$s</string>
     <string name="settings_auto_reply_title">Kontesta outomátiko</string>
-    <string name="settings_auto_reply_summary">Kontestá outomatikamente na SMS ku ta drenta miéntras e ta aktivá. Numbernan di servisio i mandadónan ripití ta wòrdu saltá.</string>
+    <string name="settings_auto_reply_summary">Kontestá outomatikamente na SMS i MMS ku ta drenta miéntras e ta aktivá. Numbernan di servisio i mandadónan ripití ta wòrdu saltá.</string>
     <string name="settings_auto_reply_text_title">Teksto di kontesta outomátiko</string>
     <string name="settings_auto_reply_text_empty">No ta set</string>
     <string name="settings_auto_reply_dialog_title">Teksto di kontesta outomátiko</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">No a haña backup outomátiko den e map selektá</string>
     <string name="storage_restore_failed">No por a restorá e backup outomátiko</string>
     <string name="media_search_hint">Buska pa archivo òf kòmbersashon</string>
+    <string name="chat_menu_notifications">Notifikashonnan &amp; kontesta outomátiko</string>
+    <string name="chat_hide_preview_title">Skonde teksto den notifikashonnan</string>
+    <string name="chat_auto_reply_title">Kontesta outomátiko den e kòmbersashon aki</string>
+    <string name="settings_amoled_title">AMOLED pretu</string>
+    <string name="settings_amoled_summary">Fondo pretu puru den tema skur</string>
+    <string name="scheduled_edit_sim_title">Manda via SIM</string>
+    <string name="scheduled_sim_via">via %1$s</string>
 </resources>

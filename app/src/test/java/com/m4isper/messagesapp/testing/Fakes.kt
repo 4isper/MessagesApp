@@ -412,6 +412,36 @@ class FakeFlagsStore : ConversationFlagsStore {
     override suspend fun clearSnooze(threadId: Long) {
         state.value = state.value.copy(snoozedUntilMillis = state.value.snoozedUntilMillis - threadId)
     }
+
+    override suspend fun setAutoReply(
+        threadId: Long,
+        enabled: Boolean,
+    ) {
+        state.value =
+            state.value.copy(
+                autoReplyOffThreadIds =
+                    if (enabled) {
+                        state.value.autoReplyOffThreadIds - threadId
+                    } else {
+                        state.value.autoReplyOffThreadIds + threadId
+                    },
+            )
+    }
+
+    override suspend fun setHidePreview(
+        threadId: Long,
+        hidden: Boolean,
+    ) {
+        state.value =
+            state.value.copy(
+                hidePreviewThreadIds =
+                    if (hidden) {
+                        state.value.hidePreviewThreadIds + threadId
+                    } else {
+                        state.value.hidePreviewThreadIds - threadId
+                    },
+            )
+    }
 }
 
 class FakeDraftStore : DraftStore {
@@ -493,6 +523,10 @@ class FakeSettingsStore : SettingsStore {
 
     override suspend fun setDynamicColor(enabled: Boolean) {
         state.value = state.value.copy(dynamicColor = enabled)
+    }
+
+    override suspend fun setAmoledBlack(enabled: Boolean) {
+        state.value = state.value.copy(amoledBlack = enabled)
     }
 
     override suspend fun setNotificationsEnabled(enabled: Boolean) {

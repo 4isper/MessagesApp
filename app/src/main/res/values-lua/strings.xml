@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Mikenji kayiyi mibala</string>
     <string name="chat_jump_to_unread">Tangila ku unread</string>
     <string name="notification_channel_chat">Mikenji: %1$s</string>
-    <string name="chat_menu_sound">Mutoyi ne dikankamika</string>
     <string name="chat_sound_title">Mutoyi wa dimanyisha</string>
     <string name="chat_sound_default">Tshilema</string>
     <string name="chat_sound_pick">Sungula mutoyi</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Kuandamuna tshivulukilu</string>
     <string name="reply_reminder_text">Kupu muoyo bua kuandamuna: %1$s</string>
     <string name="settings_auto_reply_title">Diandamuna dia nkayebe</string>
-    <string name="settings_auto_reply_summary">Kuandamuna ku mesaje adi afika nkayawu padiye muenzeja. Nomba ya mudimu ne badi batuma misangu ne misangu badi bapua muoyo.</string>
+    <string name="settings_auto_reply_summary">Diandamuna dia tshianana ku SMS ne MMS bidi bilua padibi bienza mudimu. Nomba ya mudimu ne badi batuma misangu ne misangu badi bapua muoyo.</string>
     <string name="settings_auto_reply_text_title">Mukanda wa diandamuna dia nkayebe</string>
     <string name="settings_auto_reply_text_empty">Kabiena biteka to</string>
     <string name="settings_auto_reply_dialog_title">Mukanda wa diandamuna dia nkayebe</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Kakuena dilama dia bintu mu tshilaminu tshisungula to</string>
     <string name="storage_restore_failed">Kakuena mushindu wa kupingaja tshilaminu tshia bintu to</string>
     <string name="media_search_hint">Keba ku diambuluisha dia mukanda anyi diakula</string>
+    <string name="chat_menu_notifications">Mamanyisha ne diandamuna dia pa nkaya</string>
+    <string name="chat_hide_preview_title">Sokoka meyi mu mamanyisha</string>
+    <string name="chat_auto_reply_title">Diandamuna dia nkayebe mu muyuki ewu</string>
+    <string name="settings_amoled_title">AMOLED mufiike</string>
+    <string name="settings_amoled_summary">Tshintu tshifiike tshia panyima pa tshiena bualu tshifiike</string>
+    <string name="scheduled_edit_sim_title">Tuma ku diambuluisha dia SIM</string>
+    <string name="scheduled_sim_via">ku diambuluisha dia %1$s</string>
 </resources>

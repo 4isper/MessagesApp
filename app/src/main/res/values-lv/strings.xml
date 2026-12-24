@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Nelasītas ziņas</string>
     <string name="chat_jump_to_unread">Pāriet uz nelasīto</string>
     <string name="notification_channel_chat">Ziņojumi: %1$s</string>
-    <string name="chat_menu_sound">Skaņa un vibrācija</string>
     <string name="chat_sound_title">Paziņojuma skaņa</string>
     <string name="chat_sound_default">Noklusējums</string>
     <string name="chat_sound_pick">Izvēlieties skaņu</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Atgādinājums par atbildi</string>
     <string name="reply_reminder_text">Neaizmirstiet atbildēt: %1$s</string>
     <string name="settings_auto_reply_title">Automātiskā atbilde</string>
-    <string name="settings_auto_reply_summary">Automātiski atbildiet uz ienākošajām īsziņām, kad tas ir iespējots. Pakalpojumu numuri un atkārtotie sūtītāji tiek izlaisti.</string>
+    <string name="settings_auto_reply_summary">Automātiski atbildiet uz ienākošajām SMS un MMS, kad tas ir iespējots. Pakalpojumu numuri un atkārtotie sūtītāji tiek izlaisti.</string>
     <string name="settings_auto_reply_text_title">Automātiskās atbildes teksts</string>
     <string name="settings_auto_reply_text_empty">Nav iestatīts</string>
     <string name="settings_auto_reply_dialog_title">Automātiskās atbildes teksts</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Atlasītajā mapē automātiskā dublēšana netika atrasta</string>
     <string name="storage_restore_failed">Nevarēja atjaunot automātisko dublējumu</string>
     <string name="media_search_hint">Meklējiet pēc faila vai tērzēšanas</string>
+    <string name="chat_menu_notifications">Paziņojumi un automātiskā atbilde</string>
+    <string name="chat_hide_preview_title">Paslēpt tekstu paziņojumos</string>
+    <string name="chat_auto_reply_title">Automātiskā atbilde šajā tērzēšanā</string>
+    <string name="settings_amoled_title">AMOLED melns</string>
+    <string name="settings_amoled_summary">Tīri melns fons tumšā motīvā</string>
+    <string name="scheduled_edit_sim_title">Sūtīt, izmantojot SIM</string>
+    <string name="scheduled_sim_via">izmantojot %1$s</string>
 </resources>

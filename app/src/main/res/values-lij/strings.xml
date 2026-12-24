@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Messaggi no lezzui</string>
     <string name="chat_jump_to_unread">Salta à no leze</string>
     <string name="notification_channel_chat">Messaggi: %1$s</string>
-    <string name="chat_menu_sound">Son e vibraçioin</string>
     <string name="chat_sound_title">Son de notificaçion</string>
     <string name="chat_sound_default">Predefinio</string>
     <string name="chat_sound_pick">Scegli o son</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Responde a-o rappòrto</string>
     <string name="reply_reminder_text">No ti desmentegâ de responde: %1$s</string>
     <string name="settings_auto_reply_title">Responsa automatica</string>
-    <string name="settings_auto_reply_summary">Responde automaticamente a-i SMS in arrivo tanto ch\'o l\'é attivo. I numeri de serviçio e i mittenti repetui son saltæ.</string>
+    <string name="settings_auto_reply_summary">Responde automaticamente a-i SMS e a-i MMS che vëgnan tanto ch\'o l\'é attivo. I numeri de serviçio e i mittenti repetui son saltæ.</string>
     <string name="settings_auto_reply_text_title">Testo de respòsta automatica</string>
     <string name="settings_auto_reply_text_empty">No l\'é stæto misso</string>
     <string name="settings_auto_reply_dialog_title">Testo de respòsta automatica</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Nisciun backup automatico o l\'é stæto attrovou inta cartella seleçionâ</string>
     <string name="storage_restore_failed">No l\'é stæto poscibile restaurâ o backup automatico</string>
     <string name="media_search_hint">Çerca pe file ò chat</string>
+    <string name="chat_menu_notifications">Notificaçioin e respòsta automatica</string>
+    <string name="chat_hide_preview_title">Asconde o testo inte notificaçioin</string>
+    <string name="chat_auto_reply_title">Responde automaticamente inte sta chat</string>
+    <string name="settings_amoled_title">AMOLED negro</string>
+    <string name="settings_amoled_summary">Sfondo negro puro in tema scuo</string>
+    <string name="scheduled_edit_sim_title">Inviâ pe mezo da SIM</string>
+    <string name="scheduled_sim_via">pe mezo de %1$s</string>
 </resources>

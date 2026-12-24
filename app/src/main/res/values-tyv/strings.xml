@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Номчуттунмаан медээлер</string>
     <string name="chat_jump_to_unread">Номчуттунмаан чүүлче шилчиир</string>
     <string name="notification_channel_chat">Медээлер: %1$s</string>
-    <string name="chat_menu_sound">Үн болгаш шимчээшкин</string>
     <string name="chat_sound_title">Уведомление үнү</string>
     <string name="chat_sound_default">Өйлээни-биле</string>
     <string name="chat_sound_pick">үннү шилип ал</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Харыы сагындырыг</string>
     <string name="reply_reminder_text">Харыылаарын утпаңар: %1$s</string>
     <string name="settings_auto_reply_title">Авто-харыы</string>
-    <string name="settings_auto_reply_summary">Ажылдап турда, кирип турар СМС-терге автоматтыг харыылаар. Сервис дугаарлары болгаш катап чорудуп турар улусту өттүр көрүп турар.</string>
+    <string name="settings_auto_reply_summary">Ажылдап турда, кирип турар СМС-терге болгаш ММС-терге автоматтыг харыылаар. Сервис дугаарлары болгаш катап чорудуп турар улусту өттүр көрүп турар.</string>
     <string name="settings_auto_reply_text_title">Авто-харыы бижии</string>
     <string name="settings_auto_reply_text_empty">Тургуспаан</string>
     <string name="settings_auto_reply_dialog_title">Авто-харыы бижии</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Шилип алган папкада автоматтыг копия тывылбаан</string>
     <string name="storage_restore_failed">Автокаптаашкынны катап тургузуп шыдаваан</string>
     <string name="media_search_hint">Файл азы чат аайы-биле дилээри</string>
+    <string name="chat_menu_notifications">Уведомлениелер болгаш автомат харыы</string>
+    <string name="chat_hide_preview_title">Уведомлениелерде бижикти чажырар</string>
+    <string name="chat_auto_reply_title">Бо чатка автомат харыы</string>
+    <string name="settings_amoled_title">АМОЛЕД кара</string>
+    <string name="settings_amoled_summary">Караңгы темалыг арыг кара фон</string>
+    <string name="scheduled_edit_sim_title">Симка таварыштыр чоргузуптар</string>
+    <string name="scheduled_sim_via">%1$s таварыштыр</string>
 </resources>

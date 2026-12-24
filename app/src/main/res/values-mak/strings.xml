@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Pesan tenayapa nibaca</string>
     <string name="chat_jump_to_unread">A\'letteki mange ri tenayapa nibaca</string>
     <string name="notification_channel_chat">Pesan: %1$s</string>
-    <string name="chat_menu_sound">Sa\'ra siagang getaran</string>
     <string name="chat_sound_title">sa\'ra notifikasi</string>
     <string name="chat_sound_default">Erangan</string>
     <string name="chat_sound_pick">Pilei sa\'ra</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Balas pappakainga</string>
     <string name="reply_reminder_text">Teako kaluppai appiali: %1$s</string>
     <string name="settings_auto_reply_title">Balas otomatis</string>
-    <string name="settings_auto_reply_summary">Otomatis appiali SMS antama punna ni aktifkan. Nomoro layanan siagang pengirim ulang ni lewai.</string>
+    <string name="settings_auto_reply_summary">Otomatis appiali SMS siagang MMS antama punna ni aktifkan. Nomoro layanan siagang pengirim ulang ni lewai.</string>
     <string name="settings_auto_reply_text_title">Teks balasan otomatis</string>
     <string name="settings_auto_reply_text_empty">Tena nipasang</string>
     <string name="settings_auto_reply_dialog_title">Teks balasan otomatis</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Tena cadangan otomatis ni gappa ri folder ni pile</string>
     <string name="storage_restore_failed">Tena nakkulle ammotere cadangan otomatis</string>
     <string name="media_search_hint">Pa\'boyai ri file iareka chat</string>
+    <string name="chat_menu_notifications">Pa\'pau &amp; pa\'balasa\' otomatis</string>
+    <string name="chat_hide_preview_title">Ancokkoi teks ri notifikasi</string>
+    <string name="chat_auto_reply_title">Balas otomatis ri anne chat</string>
+    <string name="settings_amoled_title">AMOLED itang</string>
+    <string name="settings_amoled_summary">Latar belakang itang murni ri tema gelap</string>
+    <string name="scheduled_edit_sim_title">Kirim melalui SIM</string>
+    <string name="scheduled_sim_via">battu ri %1$s</string>
 </resources>

@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Pesan na lape ibasa</string>
     <string name="chat_jump_to_unread">Lumpat hu na lape ibasa</string>
     <string name="notification_channel_chat">Pesan: %1$s</string>
-    <string name="chat_menu_sound">Sorani pakon getaran</string>
     <string name="chat_sound_title">Sorani pemberitahuan</string>
     <string name="chat_sound_default">Biak</string>
     <string name="chat_sound_pick">Pilih sora</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Balos ma pardingatan</string>
     <string name="reply_reminder_text">Ulang lupa nasiam mambalosi: %1$s</string>
     <string name="settings_auto_reply_title">Otomatis mambalosi</string>
-    <string name="settings_auto_reply_summary">Otomatis mambalosi SMS na masuk sanggah iaktifkon. Nomor layanan pakon pengirim na mangulang ilewati.</string>
+    <string name="settings_auto_reply_summary">Otomatis mambalosi SMS pakon MMS na masuk sanggah iaktifkon. Nomor layanan pakon pengirim na mangulang ilewati.</string>
     <string name="settings_auto_reply_text_title">Teks balos otomatis</string>
     <string name="settings_auto_reply_text_empty">Lang iatur</string>
     <string name="settings_auto_reply_dialog_title">Teks balos otomatis</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Lang dong cadangan otomatis na jumpah bani folder na ipilih</string>
     <string name="storage_restore_failed">Lang boi paulakhon cadangan otomatis</string>
     <string name="media_search_hint">Mangindahi marhitei file atap chat</string>
+    <string name="chat_menu_notifications">Pemberitahuan &amp; balos otomatis</string>
+    <string name="chat_hide_preview_title">Ponopkon teks bani pemberitahuan</string>
+    <string name="chat_auto_reply_title">Balos otomatis bani obrolan on</string>
+    <string name="settings_amoled_title">AMOLED hitam</string>
+    <string name="settings_amoled_summary">Latar belakang na hirang murni ibagas tema na golap</string>
+    <string name="scheduled_edit_sim_title">Kirim marhitei SIM</string>
+    <string name="scheduled_sim_via">marhitei %1$s</string>
 </resources>

@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">missaghji micca lettu</string>
     <string name="chat_jump_to_unread">Saltà à unread</string>
     <string name="notification_channel_chat">Missaghji: %1$s</string>
-    <string name="chat_menu_sound">Sonu è vibrazione</string>
     <string name="chat_sound_title">Sonu di notificazione</string>
     <string name="chat_sound_default">Default</string>
     <string name="chat_sound_pick">Sceglite u sonu</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Ricordu di risposta</string>
     <string name="reply_reminder_text">Ùn vi scurdate di risponde: %1$s</string>
     <string name="settings_auto_reply_title">Risposta automatica</string>
-    <string name="settings_auto_reply_summary">Rispondi automaticamente à l\'SMS entranti mentre hè attivatu. I numeri di serviziu è i mittenti ripetuti sò saltati.</string>
+    <string name="settings_auto_reply_summary">Rispondi automaticamente à SMS è MMS entranti mentre attivati. I numeri di serviziu è i mittenti ripetuti sò saltati.</string>
     <string name="settings_auto_reply_text_title">Testu di risposta automatica</string>
     <string name="settings_auto_reply_text_empty">Micca stabilitu</string>
     <string name="settings_auto_reply_dialog_title">Testu di risposta automatica</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Nisuna copia di salvezza automatica truvata in u cartulare sceltu</string>
     <string name="storage_restore_failed">Ùn pudia micca restaurà a copia di salvezza automatica</string>
     <string name="media_search_hint">Ricerca per file o chat</string>
+    <string name="chat_menu_notifications">Notificazioni è risposta automatica</string>
+    <string name="chat_hide_preview_title">Oculta u testu in e notificazioni</string>
+    <string name="chat_auto_reply_title">Rispondi automaticamente in questu chat</string>
+    <string name="settings_amoled_title">AMOLED neru</string>
+    <string name="settings_amoled_summary">Fondo neru puru in tema scuru</string>
+    <string name="scheduled_edit_sim_title">Mandate via SIM</string>
+    <string name="scheduled_sim_via">via %1$s</string>
 </resources>

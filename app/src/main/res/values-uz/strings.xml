@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">O\'qilmagan xabarlar</string>
     <string name="chat_jump_to_unread">Oʻqilmaganlarga oʻtish</string>
     <string name="notification_channel_chat">Xabarlar: %1$s</string>
-    <string name="chat_menu_sound">Ovoz va tebranish</string>
     <string name="chat_sound_title">Bildirishnoma ovozi</string>
     <string name="chat_sound_default">Standart</string>
     <string name="chat_sound_pick">Ovozni tanlang</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Eslatmaga javob berish</string>
     <string name="reply_reminder_text">Javob berishni unutmang: %1$s</string>
     <string name="settings_auto_reply_title">Avtomatik javob</string>
-    <string name="settings_auto_reply_summary">Yoqilgan holda kiruvchi SMS ga avtomatik javob berish. Xizmat raqamlari va takroriy jo\'natuvchilar o\'tkazib yuboriladi.</string>
+    <string name="settings_auto_reply_summary">Yoqilgan holda kiruvchi SMS va MMS xabarlarga avtomatik javob berish. Xizmat raqamlari va takroriy jo\'natuvchilar o\'tkazib yuboriladi.</string>
     <string name="settings_auto_reply_text_title">Avtomatik javob matni</string>
     <string name="settings_auto_reply_text_empty">Belgilanmagan</string>
     <string name="settings_auto_reply_dialog_title">Avtomatik javob matni</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Tanlangan jildda avtomatik zahira topilmadi</string>
     <string name="storage_restore_failed">Avtomatik zaxiralashni tiklab bo‘lmadi</string>
     <string name="media_search_hint">Fayl yoki chat orqali qidiring</string>
+    <string name="chat_menu_notifications">Bildirishnomalar va avtomatik javob</string>
+    <string name="chat_hide_preview_title">Bildirishnomalarda matnni yashirish</string>
+    <string name="chat_auto_reply_title">Ushbu chatda avtomatik javob bering</string>
+    <string name="settings_amoled_title">AMOLED qora</string>
+    <string name="settings_amoled_summary">Qorong\'i mavzuda toza qora fon</string>
+    <string name="scheduled_edit_sim_title">SIM orqali yuborish</string>
+    <string name="scheduled_sim_via">%1$s orqali</string>
 </resources>

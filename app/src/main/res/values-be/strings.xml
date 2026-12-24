@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Непрачытаныя паведамленні</string>
     <string name="chat_jump_to_unread">Перайсці да непрачытаных</string>
     <string name="notification_channel_chat">Паведамленні: %1$s</string>
-    <string name="chat_menu_sound">Гук і вібрацыя</string>
     <string name="chat_sound_title">Гук апавяшчэння</string>
     <string name="chat_sound_default">Па змаўчанні</string>
     <string name="chat_sound_pick">Выберыце гук</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Напамін пра адказ</string>
     <string name="reply_reminder_text">Не забудзьцеся адказаць: %1$s</string>
     <string name="settings_auto_reply_title">Аўтаадказ</string>
-    <string name="settings_auto_reply_summary">Аўтаматычна адказваць на ўваходныя SMS, пакуль уключана. Сэрвісныя нумары і паўторныя адпраўшчыкі прапускаюцца.</string>
+    <string name="settings_auto_reply_summary">Аўтаматычна адказваць на ўваходныя SMS і MMS, пакуль уключана. Сэрвісныя нумары і паўторныя адпраўшчыкі прапускаюцца.</string>
     <string name="settings_auto_reply_text_title">Тэкст аўтаадказу</string>
     <string name="settings_auto_reply_text_empty">Не ўстаноўлена</string>
     <string name="settings_auto_reply_dialog_title">Тэкст аўтаадказу</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Аўтаматычнае рэзервовае капіраванне не знойдзена ў выбранай папцы</string>
     <string name="storage_restore_failed">Не ўдалося аднавіць аўтаматычнае рэзервовае капіраванне</string>
     <string name="media_search_hint">Пошук па файлах або ў чаце</string>
+    <string name="chat_menu_notifications">Апавяшчэнні і аўтаадказ</string>
+    <string name="chat_hide_preview_title">Схаваць тэкст у апавяшчэннях</string>
+    <string name="chat_auto_reply_title">Аўтаматычны адказ у гэтым чаце</string>
+    <string name="settings_amoled_title">Чорны AMOLED</string>
+    <string name="settings_amoled_summary">Чысты чорны фон у цёмнай тэме</string>
+    <string name="scheduled_edit_sim_title">Адправіць праз SIM</string>
+    <string name="scheduled_sim_via">праз %1$s</string>
 </resources>

@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">ᐅᖃᓕᒫᖅᑕᐅᓯᒪᙱᑦᑐᑦ ᑐᓴᒐᒃᓴᑦ</string>
     <string name="chat_jump_to_unread">ᐅᖃᓕᒫᖅᑕᐅᓯᒪᙱᑦᑐᒧᑦ ᓅᓪᓗᑎᑦ</string>
     <string name="notification_channel_chat">ᑐᓴᒐᒃᓴᑦ: %1$s</string>
-    <string name="chat_menu_sound">ᓂᐱ ᐊᒻᒪ ᖁᐊᖅᓵᕐᓇᕐᓂᖅ</string>
     <string name="chat_sound_title">ᖃᐅᔨᒃᑲᐃᔾᔪᑎ ᓂᐱᖓ</string>
     <string name="chat_sound_default">ᐊᑮᑦᑐᐃᙱᓐᓂᖅ</string>
     <string name="chat_sound_pick">ᓂᕈᐊᕐᓗᒍ ᓂᐱ</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">ᑭᐅᔾᔪᑎ ᐃᖅᑲᐃᑎᑦᑎᔾᔪᑎ</string>
     <string name="reply_reminder_text">ᐳᐃᒍᖅᑕᐃᓕᒋᑦ ᑭᐅᔾᔪᑎᒃᓴᒥᒃ: %1$s</string>
     <string name="settings_auto_reply_title">ᑭᐅᔾᔪᑎᐅᑲᐅᑎᒋᔪᖅ</string>
-    <string name="settings_auto_reply_summary">ᑭᐅᑦᑕᐅᑎᒋᓗᓂ ᑎᑭᑉᐸᓪᓕᐊᔪᓄᑦ ᑎᑎᖅᑲᓄᑦ ᐱᔪᓐᓇᖅᑎᑕᐅᑎᓪᓗᒍ. ᐱᔨᑦᑎᕋᐅᑎᓄᑦ ᓈᓴᐅᑎᑦ ᐊᒻᒪ ᓇᒃᓯᐅᔾᔨᒃᑲᓐᓂᖃᑦᑕᖅᑐᑦ ᖄᖏᖅᑕᐅᓯᒪᕗᑦ.</string>
+    <string name="settings_auto_reply_summary">ᑭᐅᑦᑕᐅᑎᒋᓗᓂ ᑎᑭᑉᐸᓪᓕᐊᔪᓄᑦ ᑎᑎᖅᑲᓄᑦ ᐊᒻᒪᓗ ᑎᑎᖅᑲᓄᑦ ᐱᔪᓐᓇᖅᑎᑕᐅᑎᓪᓗᒍ. ᐱᔨᑦᑎᕋᐅᑎᓄᑦ ᓈᓴᐅᑎᑦ ᐊᒻᒪ ᓇᒃᓯᐅᔾᔨᒃᑲᓐᓂᖃᑦᑕᖅᑐᑦ ᖄᖏᖅᑕᐅᓯᒪᕗᑦ.</string>
     <string name="settings_auto_reply_text_title">ᑭᐅᔾᔪᑎᐅᑲᐅᑎᒋᔪᖅ ᑎᑎᕋᖅᓯᒪᔪᖅ</string>
     <string name="settings_auto_reply_text_empty">ᐋᖅᑭᒃᑕᐅᓯᒪᙱᑦᑐᖅ</string>
     <string name="settings_auto_reply_dialog_title">ᑭᐅᔾᔪᑎᐅᑲᐅᑎᒋᔪᖅ ᑎᑎᕋᖅᓯᒪᔪᖅ</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">ᓇᓂᔭᐅᓯᒪᙱᑦᑐᖅ ᓇᖕᒥᓂᖅ ᓇᓪᓕᐅᒃᑯᒫᖅ ᓂᕈᐊᖅᑕᐅᓯᒪᔪᒥ ᐸᐃᑉᐹᖁᑎᒥ</string>
     <string name="storage_restore_failed">ᐅᑎᖅᑎᑦᑐᓐᓇᙱᑕᕋ ᓇᖕᒥᓂᖅ ᓇᓪᓕᐅᒃᑯᒫᖅ</string>
     <string name="media_search_hint">ᕿᓂᕐᓗᑎᑦ ᑎᑎᖅᑲᖁᑎᑎᒍᑦ ᐅᕝᕙᓘᓐᓃᑦ ᐅᖃᖃᑎᒌᖕᓂᒃᑯᑦ</string>
+    <string name="chat_menu_notifications">ᖃᐅᔨᒃᑲᐃᔾᔪᑏᑦ ᑭᐅᑲᐅᑎᒋᔾᔪᑎᓪᓗ</string>
+    <string name="chat_hide_preview_title">ᐃᔨᖅᓯᒪᓗᒍ ᑎᑎᕋᖅᓯᒪᔪᖅ ᖃᐅᔨᒃᑲᐃᔾᔪᑎᓂ</string>
+    <string name="chat_auto_reply_title">ᑭᐅᔾᔪᑎᐅᑲᐅᑎᒋᔪᖅ ᑕᕝᕙᓂ ᐅᖃᖃᑎᒌᖕᓂᐅᔪᒥ</string>
+    <string name="settings_amoled_title">AMOLED ᕿᕐᓂᖅᑕᖅ</string>
+    <string name="settings_amoled_summary">ᕿᕐᓂᖅᑕᓪᓚᕆᒃ ᑐᓄᐊᓂ ᑖᖅᑐᒥ ᑕᐃᒎᓯᖃᖅᑐᒥ</string>
+    <string name="scheduled_edit_sim_title">ᓇᒃᓯᐅᔾᔨᓗᑎᑦ SIM-ᑯᑦ</string>
+    <string name="scheduled_sim_via">ᐊᖅᑯᑎᒋᓗᒍ %1$s</string>
 </resources>

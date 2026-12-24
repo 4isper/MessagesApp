@@ -2,10 +2,12 @@ package com.m4isper.messagesapp.domain
 
 import com.m4isper.messagesapp.domain.model.AppSettings
 import com.m4isper.messagesapp.domain.model.AutoReply
+import com.m4isper.messagesapp.domain.model.ConversationFlags
 import com.m4isper.messagesapp.domain.model.Message
 import com.m4isper.messagesapp.domain.model.SendMessageResult
 import com.m4isper.messagesapp.domain.model.isAutoReplyActive
 import com.m4isper.messagesapp.domain.repository.AutoReplyHistory
+import com.m4isper.messagesapp.domain.repository.ConversationFlagsStore
 import com.m4isper.messagesapp.domain.repository.MessageSender
 import com.m4isper.messagesapp.domain.repository.SettingsStore
 import com.m4isper.messagesapp.domain.usecase.AutoReplyUseCase
@@ -31,6 +33,8 @@ class AutoReplyTest {
         override suspend fun setThemeMode(mode: com.m4isper.messagesapp.domain.model.ThemeMode) = Unit
 
         override suspend fun setDynamicColor(enabled: Boolean) = Unit
+
+        override suspend fun setAmoledBlack(enabled: Boolean) = Unit
 
         override suspend fun setNotificationsEnabled(enabled: Boolean) = Unit
 
@@ -99,8 +103,74 @@ class AutoReplyTest {
         }
     }
 
+    private class FakeFlags : ConversationFlagsStore {
+        val state = MutableStateFlow(ConversationFlags())
+
+        override fun observeFlags(): Flow<ConversationFlags> = state
+
+        override suspend fun setPinned(
+            threadId: Long,
+            pinned: Boolean,
+        ) = Unit
+
+        override suspend fun setMuted(
+            threadId: Long,
+            muted: Boolean,
+        ) = Unit
+
+        override suspend fun muteUntil(
+            threadId: Long,
+            untilMillis: Long,
+        ) = Unit
+
+        override suspend fun setSoundUri(
+            threadId: Long,
+            uri: String?,
+        ) = Unit
+
+        override suspend fun setVibration(
+            threadId: Long,
+            enabled: Boolean,
+        ) = Unit
+
+        override suspend fun setLocked(
+            threadId: Long,
+            locked: Boolean,
+        ) = Unit
+
+        override suspend fun clearLocked() = Unit
+
+        override suspend fun snoozeUntil(
+            threadId: Long,
+            untilMillis: Long,
+        ) = Unit
+
+        override suspend fun clearSnooze(threadId: Long) = Unit
+
+        override suspend fun setAutoReply(
+            threadId: Long,
+            enabled: Boolean,
+        ) {
+            state.value =
+                state.value.copy(
+                    autoReplyOffThreadIds =
+                        if (enabled) {
+                            state.value.autoReplyOffThreadIds - threadId
+                        } else {
+                            state.value.autoReplyOffThreadIds + threadId
+                        },
+                )
+        }
+
+        override suspend fun setHidePreview(
+            threadId: Long,
+            hidden: Boolean,
+        ) = Unit
+    }
+
     private class FakeSender : MessageSender {
         val sent = mutableListOf<Triple<Long?, String, String>>()
+        val subscriptionIds = mutableListOf<Int?>()
         var result: SendMessageResult = SendMessageResult.Queued(7L)
 
         override suspend fun send(
@@ -110,6 +180,7 @@ class AutoReplyTest {
             subscriptionId: Int?,
         ): SendMessageResult {
             sent += Triple(threadId, address, body)
+            subscriptionIds += subscriptionId
             return result
         }
 
@@ -148,8 +219,9 @@ class AutoReplyTest {
             val store = FakeSettings().apply { state.value = settings() }
             val history = FakeHistory()
             val sender = FakeSender()
+            val flags = FakeFlags()
             var clock = now
-            val useCase = AutoReplyUseCase(store, history, sender, { clock }, { zone })
+            val useCase = AutoReplyUseCase(store, history, sender, flags, { clock }, { zone })
 
             assertTrue(useCase(7L, "+79990001122", "Привет"))
             assertEquals(listOf(Triple(7L, "+79990001122", "Я за рулём, отвечу позже")), sender.sent)
@@ -176,15 +248,36 @@ class AutoReplyTest {
             val history = FakeHistory()
             repeat(AutoReply.DAILY_LIMIT) { index -> history.record("+7999$index", now) }
             val sender = FakeSender()
-            val useCase = AutoReplyUseCase(store, history, sender, { now }, { zone })
+            val flags = FakeFlags()
+            val useCase = AutoReplyUseCase(store, history, sender, flags, { now }, { zone })
 
             assertFalse(useCase(null, "+79990001122", "Привет"))
             assertTrue(sender.sent.isEmpty())
 
             val emptyHistory = FakeHistory()
             sender.result = SendMessageResult.Rejected(com.m4isper.messagesapp.domain.model.SendFailureReason.FAILED)
-            val rejected = AutoReplyUseCase(store, emptyHistory, sender, { now }, { zone })
+            val rejected = AutoReplyUseCase(store, emptyHistory, sender, flags, { now }, { zone })
             assertFalse(rejected(null, "+79990001122", "Привет"))
             assertTrue(emptyHistory.entries.isEmpty())
+        }
+
+    @Test
+    fun `reply goes via the incoming SIM and per-chat switch disables it`() =
+        runTest {
+            val store = FakeSettings().apply { state.value = settings() }
+            val history = FakeHistory()
+            val sender = FakeSender()
+            val flags = FakeFlags()
+            val useCase = AutoReplyUseCase(store, history, sender, flags, { now }, { zone })
+
+            assertTrue(useCase(7L, "+79990001122", "Привет", subscriptionId = 2))
+            assertEquals(listOf<Int?>(2), sender.subscriptionIds)
+
+            flags.state.value = ConversationFlags(autoReplyOffThreadIds = setOf(8L))
+            assertFalse(useCase(8L, "+79990005566", "Привет", subscriptionId = 1))
+            assertEquals(1, sender.sent.size)
+            // Локальный выключатель не задевает другие чаты.
+            assertTrue(useCase(9L, "+79990007788", "Привет", subscriptionId = 1))
+            assertEquals(listOf<Int?>(2, 1), sender.subscriptionIds)
         }
 }

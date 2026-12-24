@@ -352,7 +352,6 @@
     <string name="chat_unread_divider">Ongelezen berichten</string>
     <string name="chat_jump_to_unread">Ga naar ongelezen</string>
     <string name="notification_channel_chat">Berichten: %1$s</string>
-    <string name="chat_menu_sound">Geluid &amp; trillingen</string>
     <string name="chat_sound_title">Meldingsgeluid</string>
     <string name="chat_sound_default">Standaard</string>
     <string name="chat_sound_pick">Kies geluid</string>
@@ -544,7 +543,7 @@
     <string name="reply_reminder_title">Herinnering voor antwoorden</string>
     <string name="reply_reminder_text">Vergeet niet te antwoorden: %1$s</string>
     <string name="settings_auto_reply_title">Automatisch antwoord</string>
-    <string name="settings_auto_reply_summary">Automatisch antwoorden op binnenkomende sms-berichten indien ingeschakeld. Servicenummers en herhaalde afzenders worden overgeslagen.</string>
+    <string name="settings_auto_reply_summary">Automatisch antwoorden op inkomende sms- en mms-berichten indien ingeschakeld. Servicenummers en herhaalde afzenders worden overgeslagen.</string>
     <string name="settings_auto_reply_text_title">Automatische antwoordtekst</string>
     <string name="settings_auto_reply_text_empty">Niet ingesteld</string>
     <string name="settings_auto_reply_dialog_title">Automatische antwoordtekst</string>
@@ -592,4 +591,11 @@
     <string name="storage_restore_no_backup">Geen automatische back-up gevonden in de geselecteerde map</string>
     <string name="storage_restore_failed">Kan de automatische back-up niet herstellen</string>
     <string name="media_search_hint">Zoek op bestand of chat</string>
+    <string name="chat_menu_notifications">Meldingen en automatisch antwoord</string>
+    <string name="chat_hide_preview_title">Verberg tekst in meldingen</string>
+    <string name="chat_auto_reply_title">Automatisch antwoord in deze chat</string>
+    <string name="settings_amoled_title">AMOLED-zwart</string>
+    <string name="settings_amoled_summary">Zuivere zwarte achtergrond in donker thema</string>
+    <string name="scheduled_edit_sim_title">Verzenden via simkaart</string>
+    <string name="scheduled_sim_via">via %1$s</string>
 </resources>

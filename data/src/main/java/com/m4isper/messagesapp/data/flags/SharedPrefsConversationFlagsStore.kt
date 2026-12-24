@@ -152,6 +152,38 @@ class SharedPrefsConversationFlagsStore(
         state.value = current.copy(snoozedUntilMillis = next)
     }
 
+    override suspend fun setAutoReply(
+        threadId: Long,
+        enabled: Boolean,
+    ) {
+        val current = state.value
+        val next =
+            if (enabled) {
+                current.autoReplyOffThreadIds - threadId
+            } else {
+                current.autoReplyOffThreadIds + threadId
+            }
+        if (next == current.autoReplyOffThreadIds) return
+        prefs.edit().putStringSet(KEY_AUTO_REPLY_OFF, next.map(Long::toString).toSet()).apply()
+        state.value = current.copy(autoReplyOffThreadIds = next)
+    }
+
+    override suspend fun setHidePreview(
+        threadId: Long,
+        hidden: Boolean,
+    ) {
+        val current = state.value
+        val next =
+            if (hidden) {
+                current.hidePreviewThreadIds + threadId
+            } else {
+                current.hidePreviewThreadIds - threadId
+            }
+        if (next == current.hidePreviewThreadIds) return
+        prefs.edit().putStringSet(KEY_HIDE_PREVIEW, next.map(Long::toString).toSet()).apply()
+        state.value = current.copy(hidePreviewThreadIds = next)
+    }
+
     private fun read(): ConversationFlags =
         ConversationFlags(
             pinnedThreadIds = readIds(KEY_PINNED),
@@ -161,6 +193,8 @@ class SharedPrefsConversationFlagsStore(
             vibrationOffThreadIds = readIds(KEY_VIBRATION_OFF),
             lockedThreadIds = readIds(KEY_LOCKED),
             snoozedUntilMillis = readMillisMap(KEY_SNOOZED_UNTIL),
+            autoReplyOffThreadIds = readIds(KEY_AUTO_REPLY_OFF),
+            hidePreviewThreadIds = readIds(KEY_HIDE_PREVIEW),
         )
 
     private fun readSounds(): Map<Long, String> =
@@ -204,6 +238,8 @@ class SharedPrefsConversationFlagsStore(
         const val KEY_VIBRATION_OFF = "vibration_off_thread_ids"
         const val KEY_LOCKED = "locked_thread_ids"
         const val KEY_SNOOZED_UNTIL = "snoozed_until"
+        const val KEY_AUTO_REPLY_OFF = "auto_reply_off_thread_ids"
+        const val KEY_HIDE_PREVIEW = "hide_preview_thread_ids"
         const val ENTRY_SEPARATOR = "|"
     }
 }
