@@ -1,6 +1,7 @@
 package com.m4isper.messagesapp.data.sim
 
-import android.content.Context
+import android.Manifest
+import android.app.Application
 import android.telephony.SubscriptionManager
 import com.m4isper.messagesapp.domain.model.SimInfo
 import kotlinx.coroutines.runBlocking
@@ -14,13 +15,18 @@ import org.robolectric.shadows.ShadowSubscriptionManager
 
 @RunWith(RobolectricTestRunner::class)
 class SimRepositoryImplTest {
-    private val context: Context = RuntimeEnvironment.getApplication()
-    private val manager = requireNotNull(context.getSystemService(SubscriptionManager::class.java))
-    private val repository = SimRepositoryImpl(context)
+    private val application: Application = RuntimeEnvironment.getApplication()
+    private val manager = requireNotNull(application.getSystemService(SubscriptionManager::class.java))
+    private val repository = SimRepositoryImpl(application)
+
+    private fun grantPhoneState() {
+        shadowOf(application).grantPermissions(Manifest.permission.READ_PHONE_STATE)
+    }
 
     @Test
     fun `active sims are mapped to domain models`() =
         runBlocking {
+            grantPhoneState()
             shadowOf(manager).setActiveSubscriptionInfos(
                 simInfo(id = 1, displayName = "Личная", carrierName = "MTS"),
                 simInfo(id = 2, displayName = "Рабочая", carrierName = "Beeline"),
@@ -38,12 +44,24 @@ class SimRepositoryImplTest {
     @Test
     fun `no active sims gives an empty list`() =
         runBlocking {
+            grantPhoneState()
+
+            assertEquals(emptyList<SimInfo>(), repository.activeSims())
+        }
+
+    @Test
+    fun `missing phone state permission gives an empty list without querying subscriptions`() =
+        runBlocking {
+            shadowOf(application).denyPermissions(Manifest.permission.READ_PHONE_STATE)
+            shadowOf(manager).setActiveSubscriptionInfos(simInfo(id = 1, displayName = "Личная", carrierName = "MTS"))
+
             assertEquals(emptyList<SimInfo>(), repository.activeSims())
         }
 
     @Test
     fun `denied subscription list gives an empty list`() =
         runBlocking {
+            grantPhoneState()
             shadowOf(manager).setThrowException(SecurityException("denied"))
 
             assertEquals(emptyList<SimInfo>(), repository.activeSims())
