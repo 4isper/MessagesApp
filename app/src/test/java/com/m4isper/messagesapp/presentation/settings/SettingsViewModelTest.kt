@@ -25,6 +25,7 @@ import com.m4isper.messagesapp.domain.usecase.SetAutoBackupFolderUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAutoBackupIntervalUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAutoBackupPasswordUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAutoDeleteOtpUseCase
+import com.m4isper.messagesapp.domain.usecase.SetAutoReplyUseCase
 import com.m4isper.messagesapp.domain.usecase.SetBlockedKeywordsUseCase
 import com.m4isper.messagesapp.domain.usecase.SetChatTextSizeUseCase
 import com.m4isper.messagesapp.domain.usecase.SetDefaultSimIdUseCase
@@ -99,6 +100,7 @@ class SettingsViewModelTest {
             setHideNotificationPreviewsUseCase = SetHideNotificationPreviewsUseCase(security),
             setUnreadReminderMinutesUseCase = SetUnreadReminderMinutesUseCase(settings),
             setQuietHoursUseCase = SetQuietHoursUseCase(settings),
+            setAutoReplyUseCase = SetAutoReplyUseCase(settings),
             addTemplateUseCase = AddTemplateUseCase(templates),
             removeTemplateUseCase = RemoveTemplateUseCase(templates),
             setBlockedKeywordsUseCase = SetBlockedKeywordsUseCase(block),
@@ -372,6 +374,29 @@ class SettingsViewModelTest {
             viewModel.setMmsQuality(MmsQuality.HIGH)
             advanceUntilIdle()
             assertEquals(MmsQuality.HIGH, settings.state.value.mmsQuality)
+        }
+
+    @Test
+    fun `auto reply settings enable text and schedule window`() =
+        runTest {
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            advanceUntilIdle()
+
+            viewModel.setAutoReplyEnabled(true)
+            viewModel.setAutoReplyText("  Я за рулём  ")
+            viewModel.setAutoReplyStart(9 * 60)
+            viewModel.setAutoReplyEnd(18 * 60)
+            advanceUntilIdle()
+            val saved = viewModel.uiState.value.settings
+            assertTrue(saved.autoReplyEnabled)
+            assertEquals("Я за рулём", saved.autoReplyText)
+            assertEquals(9 * 60, saved.autoReplyStartMinutes)
+            assertEquals(18 * 60, saved.autoReplyEndMinutes)
+
+            viewModel.setAutoReplyText("   ")
+            advanceUntilIdle()
+            assertEquals("", viewModel.uiState.value.settings.autoReplyText)
         }
 
     @Test

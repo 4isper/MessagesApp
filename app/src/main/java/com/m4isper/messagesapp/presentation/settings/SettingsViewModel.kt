@@ -29,6 +29,7 @@ import com.m4isper.messagesapp.domain.usecase.SetAutoBackupFolderUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAutoBackupIntervalUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAutoBackupPasswordUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAutoDeleteOtpUseCase
+import com.m4isper.messagesapp.domain.usecase.SetAutoReplyUseCase
 import com.m4isper.messagesapp.domain.usecase.SetBlockedKeywordsUseCase
 import com.m4isper.messagesapp.domain.usecase.SetChatTextSizeUseCase
 import com.m4isper.messagesapp.domain.usecase.SetDefaultSimIdUseCase
@@ -80,6 +81,7 @@ class SettingsViewModel(
     private val setHideNotificationPreviewsUseCase: SetHideNotificationPreviewsUseCase,
     private val setUnreadReminderMinutesUseCase: SetUnreadReminderMinutesUseCase,
     private val setQuietHoursUseCase: SetQuietHoursUseCase,
+    private val setAutoReplyUseCase: SetAutoReplyUseCase,
     private val addTemplateUseCase: AddTemplateUseCase,
     private val removeTemplateUseCase: RemoveTemplateUseCase,
     private val setBlockedKeywordsUseCase: SetBlockedKeywordsUseCase,
@@ -203,6 +205,22 @@ class SettingsViewModel(
 
     fun setQuietHoursEnd(minutes: Int) {
         viewModelScope.launch { setQuietHoursUseCase.setEnd(minutes) }
+    }
+
+    fun setAutoReplyEnabled(enabled: Boolean) {
+        viewModelScope.launch { setAutoReplyUseCase.setEnabled(enabled) }
+    }
+
+    fun setAutoReplyText(text: String) {
+        viewModelScope.launch { setAutoReplyUseCase.setText(text) }
+    }
+
+    fun setAutoReplyStart(minutes: Int) {
+        viewModelScope.launch { setAutoReplyUseCase.setStart(minutes) }
+    }
+
+    fun setAutoReplyEnd(minutes: Int) {
+        viewModelScope.launch { setAutoReplyUseCase.setEnd(minutes) }
     }
 
     fun setChatTextSize(size: ChatTextSize) {

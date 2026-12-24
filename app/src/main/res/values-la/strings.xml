@@ -543,4 +543,16 @@
     <string name="reply_reminder_tomorrow">Tomorrow at 10:00</string>
     <string name="reply_reminder_title">Reply reminder</string>
     <string name="reply_reminder_text">Don\'t forget to reply: %1$s</string>
+    <string name="settings_auto_reply_title">Auto-reply</string>
+    <string name="settings_auto_reply_summary">Automatically reply to incoming SMS while enabled. Service numbers and repeat senders are skipped.</string>
+    <string name="settings_auto_reply_text_title">Auto-reply text</string>
+    <string name="settings_auto_reply_text_empty">Not set</string>
+    <string name="settings_auto_reply_dialog_title">Auto-reply text</string>
+    <string name="settings_auto_reply_dialog_hint">Sent once per sender every 6 hours, up to 20 replies a day.</string>
+    <string name="settings_auto_reply_start_title">From</string>
+    <string name="settings_auto_reply_end_title">To</string>
+    <string name="settings_auto_reply_all_day">All day</string>
+    <string name="settings_auto_reply_start_pick">Auto-reply starts</string>
+    <string name="settings_auto_reply_end_pick">Auto-reply ends</string>
+    <string name="settings_auto_reply_clear">Clear</string>
 </resources>

@@ -104,8 +104,9 @@ class SmsDeliverReceiver : BroadcastReceiver() {
         graph.setConversationArchived(sms.threadId, archived = false)
         val settings = graph.observeSettings().first()
         // Открытую переписку не уведомляем: она уже на экране и будет прочитана.
-        if (settings.notificationsEnabled && VisibleChat.threadId != sms.threadId) {
-            notifyAbout(application, sms, settings)
+        if (VisibleChat.threadId != sms.threadId) {
+            runCatching { graph.autoReply(sms.threadId, sms.address, sms.body) }
+            if (settings.notificationsEnabled) notifyAbout(application, sms, settings)
         }
     }
 

@@ -151,6 +151,8 @@ fun SettingsScreen(
     var importPasswordWrong by remember { mutableStateOf(false) }
     var showBackupPasswordDialog by remember { mutableStateOf(false) }
     var quietHoursTarget by remember { mutableStateOf<QuietHoursTarget?>(null) }
+    var autoReplyTimeTarget by remember { mutableStateOf<QuietHoursTarget?>(null) }
+    var showAutoReplyTextDialog by remember { mutableStateOf(false) }
     val importLauncher =
         rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
             if (uri != null) {
@@ -322,6 +324,51 @@ fun SettingsScreen(
                             value = formatQuietTime(settings.quietHoursEndMinutes),
                             onClick = { quietHoursTarget = QuietHoursTarget.END },
                             testTag = "settings_quiet_hours_end",
+                        )
+                    }
+                    SettingsSwitch(
+                        icon = Icons.Filled.Quickreply,
+                        label = stringResource(R.string.settings_auto_reply_title),
+                        description = stringResource(R.string.settings_auto_reply_summary),
+                        checked = settings.autoReplyEnabled,
+                        onCheckedChange = viewModel::setAutoReplyEnabled,
+                        testTag = "settings_auto_reply",
+                    )
+                    if (settings.autoReplyEnabled) {
+                        SettingsActionRow(
+                            icon = Icons.Filled.Quickreply,
+                            title = stringResource(R.string.settings_auto_reply_text_title),
+                            subtitle =
+                                settings.autoReplyText.ifBlank {
+                                    stringResource(R.string.settings_auto_reply_text_empty)
+                                },
+                            onClick = { showAutoReplyTextDialog = true },
+                            testTag = "settings_auto_reply_text",
+                        )
+                        val allDay = settings.autoReplyStartMinutes == settings.autoReplyEndMinutes
+                        SettingsChoiceRow(
+                            icon = Icons.Filled.Schedule,
+                            title = stringResource(R.string.settings_auto_reply_start_title),
+                            value =
+                                if (allDay) {
+                                    stringResource(R.string.settings_auto_reply_all_day)
+                                } else {
+                                    formatQuietTime(settings.autoReplyStartMinutes)
+                                },
+                            onClick = { autoReplyTimeTarget = QuietHoursTarget.START },
+                            testTag = "settings_auto_reply_start",
+                        )
+                        SettingsChoiceRow(
+                            icon = Icons.Filled.Schedule,
+                            title = stringResource(R.string.settings_auto_reply_end_title),
+                            value =
+                                if (allDay) {
+                                    stringResource(R.string.settings_auto_reply_all_day)
+                                } else {
+                                    formatQuietTime(settings.autoReplyEndMinutes)
+                                },
+                            onClick = { autoReplyTimeTarget = QuietHoursTarget.END },
+                            testTag = "settings_auto_reply_end",
                         )
                     }
                     SettingsChoiceRow(
@@ -616,6 +663,40 @@ fun SettingsScreen(
                 if (isStart) viewModel.setQuietHoursStart(minutes) else viewModel.setQuietHoursEnd(minutes)
             },
             onDismiss = { quietHoursTarget = null },
+        )
+    }
+    autoReplyTimeTarget?.let { target ->
+        val isStart = target == QuietHoursTarget.START
+        QuietHoursTimeDialog(
+            title =
+                stringResource(
+                    if (isStart) {
+                        R.string.settings_auto_reply_start_pick
+                    } else {
+                        R.string.settings_auto_reply_end_pick
+                    },
+                ),
+            initialMinutes = if (isStart) settings.autoReplyStartMinutes else settings.autoReplyEndMinutes,
+            confirmTestTag = if (isStart) "auto_reply_start_confirm" else "auto_reply_end_confirm",
+            onPicked = { minutes ->
+                autoReplyTimeTarget = null
+                if (isStart) viewModel.setAutoReplyStart(minutes) else viewModel.setAutoReplyEnd(minutes)
+            },
+            onDismiss = { autoReplyTimeTarget = null },
+        )
+    }
+    if (showAutoReplyTextDialog) {
+        AutoReplyTextDialog(
+            initial = settings.autoReplyText,
+            onSave = { text ->
+                showAutoReplyTextDialog = false
+                viewModel.setAutoReplyText(text)
+            },
+            onClear = {
+                showAutoReplyTextDialog = false
+                viewModel.setAutoReplyText("")
+            },
+            onDismiss = { showAutoReplyTextDialog = false },
         )
     }
     if (showBackupPasswordDialog) {

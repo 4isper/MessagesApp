@@ -72,4 +72,12 @@ interface SettingsStore {
 
     /** Пресет сжатия фото для исходящих MMS. */
     suspend fun setMmsQuality(quality: MmsQuality)
+
+    suspend fun setAutoReplyEnabled(enabled: Boolean)
+
+    suspend fun setAutoReplyText(text: String)
+
+    suspend fun setAutoReplyStart(minutes: Int)
+
+    suspend fun setAutoReplyEnd(minutes: Int)
 }

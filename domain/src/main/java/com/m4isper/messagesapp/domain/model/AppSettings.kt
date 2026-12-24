@@ -59,4 +59,12 @@ data class AppSettings(
     val quietHoursEndMinutes: Int = QuietHours.DEFAULT_END_MINUTES,
     /** Пресет сжатия фото при добавлении в исходящую MMS. */
     val mmsQuality: MmsQuality = MmsQuality.STANDARD,
+    /** Автоответ на входящие SMS, пока включён и идёт окно расписания. */
+    val autoReplyEnabled: Boolean = false,
+    /** Текст автоответа; пустой — автоответ не отправляется. */
+    val autoReplyText: String = "",
+    /** Начало окна автоответа в минутах от полуночи; равно окончанию — круглосуточно. */
+    val autoReplyStartMinutes: Int = 0,
+    /** Окончание окна автоответа в минутах от полуночи. */
+    val autoReplyEndMinutes: Int = 0,
 )

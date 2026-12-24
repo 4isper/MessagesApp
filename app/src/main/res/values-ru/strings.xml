@@ -543,4 +543,16 @@
     <string name="reply_reminder_tomorrow">Завтра в 10:00</string>
     <string name="reply_reminder_title">Напоминание ответить</string>
     <string name="reply_reminder_text">Не забудьте ответить: %1$s</string>
+    <string name="settings_auto_reply_title">Автоответ</string>
+    <string name="settings_auto_reply_summary">Автоматически отвечать на входящие SMS, пока включено. Сервисные номера и повторные отправители пропускаются.</string>
+    <string name="settings_auto_reply_text_title">Текст автоответа</string>
+    <string name="settings_auto_reply_text_empty">Не задан</string>
+    <string name="settings_auto_reply_dialog_title">Текст автоответа</string>
+    <string name="settings_auto_reply_dialog_hint">Отправляется одному отправителю раз в 6 часов, не более 20 ответов в сутки.</string>
+    <string name="settings_auto_reply_start_title">С</string>
+    <string name="settings_auto_reply_end_title">До</string>
+    <string name="settings_auto_reply_all_day">Круглосуточно</string>
+    <string name="settings_auto_reply_start_pick">Начало автоответа</string>
+    <string name="settings_auto_reply_end_pick">Окончание автоответа</string>
+    <string name="settings_auto_reply_clear">Очистить</string>
 </resources>

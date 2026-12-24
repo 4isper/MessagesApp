@@ -569,6 +569,22 @@ class FakeSettingsStore : SettingsStore {
     override suspend fun setMmsQuality(quality: MmsQuality) {
         state.value = state.value.copy(mmsQuality = quality)
     }
+
+    override suspend fun setAutoReplyEnabled(enabled: Boolean) {
+        state.value = state.value.copy(autoReplyEnabled = enabled)
+    }
+
+    override suspend fun setAutoReplyText(text: String) {
+        state.value = state.value.copy(autoReplyText = text)
+    }
+
+    override suspend fun setAutoReplyStart(minutes: Int) {
+        state.value = state.value.copy(autoReplyStartMinutes = minutes)
+    }
+
+    override suspend fun setAutoReplyEnd(minutes: Int) {
+        state.value = state.value.copy(autoReplyEndMinutes = minutes)
+    }
 }
 
 /** Хранилище автокопий в памяти: запоминает вызовы записи и умеет имитировать отказ. */

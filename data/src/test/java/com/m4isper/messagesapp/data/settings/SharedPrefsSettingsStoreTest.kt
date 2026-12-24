@@ -57,6 +57,26 @@ class SharedPrefsSettingsStoreTest {
         }
 
     @Test
+    fun `auto reply settings persist and clamp minutes`() =
+        runBlocking {
+            val store = SharedPrefsSettingsStore(context)
+            assertFalse(store.observeSettings().first().autoReplyEnabled)
+            store.setAutoReplyEnabled(true)
+            store.setAutoReplyText("  Занят  ")
+            store.setAutoReplyStart(9 * 60)
+            store.setAutoReplyEnd(18 * 60)
+
+            val restored = SharedPrefsSettingsStore(context).observeSettings().first()
+            assertTrue(restored.autoReplyEnabled)
+            assertEquals("Занят", restored.autoReplyText)
+            assertEquals(9 * 60, restored.autoReplyStartMinutes)
+            assertEquals(18 * 60, restored.autoReplyEndMinutes)
+
+            store.setAutoReplyStart(9999)
+            assertEquals(1439, store.observeSettings().first().autoReplyStartMinutes)
+        }
+
+    @Test
     fun `defaults match the app without settings`() =
         runBlocking {
             assertEquals(AppSettings(), SharedPrefsSettingsStore(context).observeSettings().first())

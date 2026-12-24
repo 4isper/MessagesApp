@@ -7,6 +7,7 @@ import com.m4isper.messagesapp.data.retention.RetentionCleaner
 import com.m4isper.messagesapp.data.sms.IncomingSmsHandler
 import com.m4isper.messagesapp.domain.repository.MmsRepository
 import com.m4isper.messagesapp.domain.repository.MmsSender
+import com.m4isper.messagesapp.domain.usecase.AutoReplyUseCase
 import com.m4isper.messagesapp.domain.usecase.BlockAddressUseCase
 import com.m4isper.messagesapp.domain.usecase.CancelScheduledMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.ClearConversationSnoozeUseCase
@@ -49,6 +50,7 @@ interface AppGraph :
     SecurityUseCaseProviders,
     SpamUseCaseProviders,
     AutoBackupUseCaseProviders,
+    AutoReplyUseCaseProviders,
     MmsUseCaseProviders {
     /** Точки входа Android: приёмник входящих SMS сохраняет их в провайдер. */
     val incomingSmsHandler: IncomingSmsHandler
@@ -65,6 +67,9 @@ interface AppGraph :
 
     /** Список диалогов читают виджет и динамические ярлыки без запуска экранов. */
     val observeConversationList: ObserveConversationListUseCase
+
+    /** Автоответ на входящее SMS, когда он включён и активен по расписанию. */
+    val autoReply: AutoReplyUseCase
 
     /** Входящее с заблокированного номера не уведомляет, а новое сообщение возвращает диалог из архива. */
     val isAddressBlocked: IsAddressBlockedUseCase

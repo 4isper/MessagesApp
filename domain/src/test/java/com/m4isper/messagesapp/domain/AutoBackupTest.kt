@@ -118,6 +118,14 @@ class AutoBackupTest {
         override suspend fun setQuietHoursEnd(minutes: Int) = Unit
 
         override suspend fun setMmsQuality(quality: MmsQuality) = Unit
+
+        override suspend fun setAutoReplyEnabled(enabled: Boolean) = Unit
+
+        override suspend fun setAutoReplyText(text: String) = Unit
+
+        override suspend fun setAutoReplyStart(minutes: Int) = Unit
+
+        override suspend fun setAutoReplyEnd(minutes: Int) = Unit
     }
 
     private class FakeRepository : ConversationRepository {

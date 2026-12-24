@@ -3,6 +3,7 @@ package com.m4isper.messagesapp.data.settings
 import android.content.Context
 import com.m4isper.messagesapp.domain.model.AppSettings
 import com.m4isper.messagesapp.domain.model.AutoBackup
+import com.m4isper.messagesapp.domain.model.AutoReply
 import com.m4isper.messagesapp.domain.model.ChatTextSize
 import com.m4isper.messagesapp.domain.model.MmsQuality
 import com.m4isper.messagesapp.domain.model.QuietHours
@@ -119,6 +120,22 @@ class SharedPrefsSettingsStore(
         update { it.copy(mmsQuality = quality) }
     }
 
+    override suspend fun setAutoReplyEnabled(enabled: Boolean) {
+        update { it.copy(autoReplyEnabled = enabled) }
+    }
+
+    override suspend fun setAutoReplyText(text: String) {
+        update { it.copy(autoReplyText = AutoReply.normalizeText(text)) }
+    }
+
+    override suspend fun setAutoReplyStart(minutes: Int) {
+        update { it.copy(autoReplyStartMinutes = QuietHours.normalizeMinutes(minutes)) }
+    }
+
+    override suspend fun setAutoReplyEnd(minutes: Int) {
+        update { it.copy(autoReplyEndMinutes = QuietHours.normalizeMinutes(minutes)) }
+    }
+
     private fun update(transform: (AppSettings) -> AppSettings) {
         val current = state.value
         val next = transform(current)
@@ -146,6 +163,10 @@ class SharedPrefsSettingsStore(
                 .putLong(KEY_AUTO_BACKUP_LAST_FAILED_AT, next.autoBackupLastFailedAtMillis)
                 .putLong(KEY_AUTO_BACKUP_LAST_BYTES, next.autoBackupLastBytes)
                 .putString(KEY_MMS_QUALITY, next.mmsQuality.name)
+                .putBoolean(KEY_AUTO_REPLY_ENABLED, next.autoReplyEnabled)
+                .putString(KEY_AUTO_REPLY_TEXT, next.autoReplyText)
+                .putInt(KEY_AUTO_REPLY_START, next.autoReplyStartMinutes)
+                .putInt(KEY_AUTO_REPLY_END, next.autoReplyEndMinutes)
         val simId = next.defaultSimId
         if (simId == null) editor.remove(KEY_DEFAULT_SIM) else editor.putInt(KEY_DEFAULT_SIM, simId)
         editor.apply()
@@ -184,6 +205,10 @@ private fun read(prefs: android.content.SharedPreferences): AppSettings =
         autoBackupLastFailedAtMillis = prefs.getLong(KEY_AUTO_BACKUP_LAST_FAILED_AT, 0L).coerceAtLeast(0L),
         autoBackupLastBytes = prefs.getLong(KEY_AUTO_BACKUP_LAST_BYTES, 0L).coerceAtLeast(0L),
         mmsQuality = MmsQuality.fromName(prefs.getString(KEY_MMS_QUALITY, null)),
+        autoReplyEnabled = prefs.getBoolean(KEY_AUTO_REPLY_ENABLED, false),
+        autoReplyText = prefs.getString(KEY_AUTO_REPLY_TEXT, "").orEmpty(),
+        autoReplyStartMinutes = QuietHours.normalizeMinutes(prefs.getInt(KEY_AUTO_REPLY_START, 0)),
+        autoReplyEndMinutes = QuietHours.normalizeMinutes(prefs.getInt(KEY_AUTO_REPLY_END, 0)),
     )
 
 /** Неизвестное значение (старая версия, правка вручную) откатывается к умолчанию. */
@@ -218,4 +243,8 @@ private const val KEY_QUIET_HOURS_END = "quiet_hours_end_minutes"
 private const val KEY_AUTO_BACKUP_LAST_FAILED_AT = "auto_backup_last_failed_at_millis"
 private const val KEY_AUTO_BACKUP_LAST_BYTES = "auto_backup_last_bytes"
 private const val KEY_MMS_QUALITY = "mms_quality"
+private const val KEY_AUTO_REPLY_ENABLED = "auto_reply_enabled"
+private const val KEY_AUTO_REPLY_TEXT = "auto_reply_text"
+private const val KEY_AUTO_REPLY_START = "auto_reply_start_minutes"
+private const val KEY_AUTO_REPLY_END = "auto_reply_end_minutes"
 private const val NO_SIM = -1
