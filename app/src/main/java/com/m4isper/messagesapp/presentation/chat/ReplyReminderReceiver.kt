@@ -1,0 +1,112 @@
+package com.m4isper.messagesapp.presentation.chat
+
+import android.Manifest
+import android.app.NotificationManager
+import android.app.PendingIntent
+import android.content.BroadcastReceiver
+import android.content.Context
+import android.content.Intent
+import android.os.Build
+import androidx.core.app.NotificationCompat
+import com.m4isper.messagesapp.MainActivity
+import com.m4isper.messagesapp.MessagesApplication
+import com.m4isper.messagesapp.R
+import com.m4isper.messagesapp.domain.model.isQuietAt
+import com.m4isper.messagesapp.presentation.common.format.displayLabel
+import com.m4isper.messagesapp.presentation.common.permissions.hasPermission
+import com.m4isper.messagesapp.presentation.incoming.IncomingSmsNotifier
+import com.m4isper.messagesapp.presentation.settings.withAppLanguage
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.launch
+
+/** Показывает напоминание ответить на сообщение; уважает выключенные уведомления и тихие часы. */
+class ReplyReminderReceiver : BroadcastReceiver() {
+    @Suppress("TooGenericExceptionCaught") // Приёмник не должен ронять процесс из-за фоновой ошибки.
+    override fun onReceive(
+        context: Context,
+        intent: Intent,
+    ) {
+        val application = context.applicationContext as? MessagesApplication
+        val threadId = intent.getLongExtra(IncomingSmsNotifier.EXTRA_THREAD_ID, -1L).takeIf { it > 0 }
+        if (intent.action != ReplyReminderScheduler.ACTION_REPLY_REMINDER ||
+            application == null ||
+            threadId == null
+        ) {
+            return
+        }
+        val address = intent.getStringExtra(IncomingSmsNotifier.EXTRA_ADDRESS).orEmpty()
+        val title = intent.getStringExtra(IncomingSmsNotifier.EXTRA_TITLE).orEmpty()
+        val pendingResult = goAsync()
+        CoroutineScope(SupervisorJob() + Dispatchers.IO).launch {
+            try {
+                val settings = application.appGraph.observeSettings().first()
+                if (settings.notificationsEnabled) {
+                    notify(
+                        application,
+                        threadId,
+                        address,
+                        title,
+                        muted = settings.isQuietAt(System.currentTimeMillis()),
+                    )
+                }
+            } catch (e: Exception) {
+                android.util.Log.e(TAG, "Reply reminder failed", e)
+            } finally {
+                pendingResult.finish()
+            }
+        }
+    }
+
+    private fun notify(
+        context: Context,
+        threadId: Long,
+        address: String,
+        title: String,
+        muted: Boolean,
+    ) {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU &&
+            !hasPermission(context, Manifest.permission.POST_NOTIFICATIONS)
+        ) {
+            return
+        }
+        val ui = context.withAppLanguage()
+        val manager = ui.getSystemService(NotificationManager::class.java) ?: return
+        IncomingSmsNotifier.ensureChannel(ui)
+        val channelId = if (muted) IncomingSmsNotifier.CHANNEL_ID_MUTED else IncomingSmsNotifier.CHANNEL_ID
+        val displayTitle = title.ifBlank { address }.displayLabel()
+        val tapIntent =
+            Intent(ui, MainActivity::class.java).apply {
+                flags = Intent.FLAG_ACTIVITY_CLEAR_TOP or Intent.FLAG_ACTIVITY_SINGLE_TOP
+                putExtra(IncomingSmsNotifier.EXTRA_THREAD_ID, threadId)
+                putExtra(IncomingSmsNotifier.EXTRA_ADDRESS, address)
+                putExtra(IncomingSmsNotifier.EXTRA_TITLE, title)
+            }
+        val contentIntent =
+            PendingIntent.getActivity(
+                ui,
+                threadId.toInt() + NOTIFICATION_OFFSET,
+                tapIntent,
+                PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE,
+            )
+        val notification =
+            NotificationCompat
+                .Builder(ui, channelId)
+                .setSmallIcon(R.drawable.ic_stat_message)
+                .setContentTitle(ui.getString(R.string.reply_reminder_title))
+                .setContentText(ui.getString(R.string.reply_reminder_text, displayTitle))
+                .setContentIntent(contentIntent)
+                .setAutoCancel(true)
+                .setCategory(NotificationCompat.CATEGORY_REMINDER)
+                .setPriority(if (muted) NotificationCompat.PRIORITY_LOW else NotificationCompat.PRIORITY_DEFAULT)
+                .build()
+        manager.notify(threadId.toInt() + NOTIFICATION_OFFSET, notification)
+    }
+
+    private companion object {
+        const val TAG = "ReplyReminder"
+        const val NOTIFICATION_OFFSET = 600_000
+    }
+}

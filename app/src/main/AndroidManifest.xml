@@ -147,6 +147,11 @@
             android:name=".presentation.snooze.SnoozeExpiryReceiver"
             android:exported="false" />
 
+        <!-- Будильник напоминания ответить на сообщение. -->
+        <receiver
+            android:name=".presentation.chat.ReplyReminderReceiver"
+            android:exported="false" />
+
         <!-- Повторная отправка упавшего сообщения из уведомления. -->
 
         <!-- Виджет на главном экране: последние диалоги. -->

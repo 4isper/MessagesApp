@@ -45,6 +45,7 @@ import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.automirrored.filled.Chat
+import androidx.compose.material.icons.filled.Alarm
 import androidx.compose.material.icons.filled.Call
 import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.Close
@@ -178,6 +179,10 @@ fun ChatScreen(
     val context = LocalContext.current
     val spacing = LocalSpacing.current
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
+    // Открытие чата закрывает напоминание ответить: пользователь уже в переписке.
+    LaunchedEffect(uiState.threadId) {
+        uiState.threadId?.let { threadId -> ReplyReminderScheduler.cancel(context, threadId) }
+    }
     val snackbarHostState = remember { SnackbarHostState() }
     val scope = rememberCoroutineScope()
     var pendingDelete by remember { mutableStateOf<Message?>(null) }
@@ -192,6 +197,7 @@ fun ChatScreen(
     var attachmentSheetOpen by remember { mutableStateOf(false) }
     var soundSheetOpen by remember { mutableStateOf(false) }
     var snoozeSheetOpen by remember { mutableStateOf(false) }
+    var reminderSheetOpen by remember { mutableStateOf(false) }
     var appLockDialogOpen by remember { mutableStateOf(false) }
     // Перетаскивание файлов из других приложений в область чата добавляет их в черновик MMS.
     val dropTarget =
@@ -494,6 +500,12 @@ fun ChatScreen(
                     onSoundClick =
                         if (uiState.threadId != null) {
                             { soundSheetOpen = true }
+                        } else {
+                            null
+                        },
+                    onReminderClick =
+                        if (uiState.threadId != null) {
+                            { reminderSheetOpen = true }
                         } else {
                             null
                         },
@@ -840,6 +852,24 @@ fun ChatScreen(
         )
     }
 
+    if (reminderSheetOpen) {
+        ReplyReminderSheet(
+            onPick = { until ->
+                uiState.threadId?.let { threadId ->
+                    ReplyReminderScheduler.schedule(
+                        context = context,
+                        threadId = threadId,
+                        address = uiState.address,
+                        title = uiState.title,
+                        triggerAtMillis = until,
+                    )
+                }
+                reminderSheetOpen = false
+            },
+            onDismiss = { reminderSheetOpen = false },
+        )
+    }
+
     if (appLockDialogOpen) {
         // Замок на чат работает на PIN защиты приложения: если она ещё не включена,
         // предлагаем выбрать PIN, а после включения сразу запираем открытый диалог.
@@ -883,6 +913,7 @@ private fun ChatTopBarHost(
     onGoToDate: (() -> Unit)?,
     onSpamClick: (() -> Unit)?,
     onSoundClick: (() -> Unit)?,
+    onReminderClick: (() -> Unit)?,
     chatSnoozed: Boolean,
     onSnoozeClick: (() -> Unit)?,
     chatLocked: Boolean,
@@ -917,6 +948,7 @@ private fun ChatTopBarHost(
             onGoToDate = onGoToDate,
             onSpamClick = onSpamClick,
             onSoundClick = onSoundClick,
+            onReminderClick = onReminderClick,
             chatSnoozed = chatSnoozed,
             onSnoozeClick = onSnoozeClick,
             chatLocked = chatLocked,
@@ -1156,6 +1188,7 @@ private fun ChatTopBar(
     onGoToDate: (() -> Unit)?,
     onSpamClick: (() -> Unit)?,
     onSoundClick: (() -> Unit)?,
+    onReminderClick: (() -> Unit)?,
     chatSnoozed: Boolean,
     onSnoozeClick: (() -> Unit)?,
     chatLocked: Boolean,
@@ -1280,6 +1313,17 @@ private fun ChatTopBar(
                                         },
                                         icon = Icons.Filled.Snooze,
                                         modifier = Modifier.testTag("chat_snooze_menu"),
+                                    )
+                                }
+                                if (onReminderClick != null) {
+                                    AppMenuItem(
+                                        text = stringResource(R.string.chat_menu_reply_reminder),
+                                        onClick = {
+                                            menuOpen = false
+                                            onReminderClick()
+                                        },
+                                        icon = Icons.Filled.Alarm,
+                                        modifier = Modifier.testTag("chat_reply_reminder_menu"),
                                     )
                                 }
                                 if (onSoundClick != null) {
