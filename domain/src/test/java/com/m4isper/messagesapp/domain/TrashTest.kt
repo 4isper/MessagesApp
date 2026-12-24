@@ -30,12 +30,16 @@ class TrashTest {
 
         override fun observeEntries(): Flow<List<TrashEntry>> = entries
 
+        val savedSources = mutableListOf<Long?>()
+
         override suspend fun save(
             title: String,
             messages: List<BackupMessage>,
             deletedAtMillis: Long,
+            sourceThreadId: Long?,
         ): String? {
             saved += Triple(title, messages, deletedAtMillis)
+            savedSources += sourceThreadId
             return nextId
         }
 
@@ -117,6 +121,7 @@ class TrashTest {
             assertEquals("Анна", title)
             assertEquals(repo.backup, messages)
             assertEquals(now, deletedAt)
+            assertEquals(listOf(7L), trash.savedSources)
             assertEquals(listOf(now), trash.pruned)
             assertTrue(trash.removed.isEmpty())
         }

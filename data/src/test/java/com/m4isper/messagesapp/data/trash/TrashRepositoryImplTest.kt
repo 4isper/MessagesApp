@@ -1,13 +1,17 @@
 package com.m4isper.messagesapp.data.trash
 
+import com.m4isper.messagesapp.data.flags.SharedPrefsConversationCustomizationStore
+import com.m4isper.messagesapp.data.flags.SharedPrefsConversationFlagsStore
 import com.m4isper.messagesapp.domain.model.BackupAttachment
 import com.m4isper.messagesapp.domain.model.BackupMessage
+import com.m4isper.messagesapp.domain.model.ConversationCustomization
 import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.domain.model.ImportWriteResult
+import com.m4isper.messagesapp.domain.model.Participant
 import com.m4isper.messagesapp.domain.model.SearchMessageHit
 import com.m4isper.messagesapp.domain.repository.ConversationRepository
 import kotlinx.coroutines.flow.Flow
-import kotlinx.coroutines.flow.emptyFlow
+import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.test.runTest
 import org.junit.Assert.assertEquals
@@ -25,8 +29,9 @@ class TrashRepositoryImplTest {
         val imported = mutableListOf<List<BackupMessage>>()
         var importedResult = ImportWriteResult(imported = 1, duplicates = 0, failed = 0)
         var failImport = false
+        val conversations = MutableStateFlow<List<ConversationSummary>>(emptyList())
 
-        override fun observeConversations(): Flow<List<ConversationSummary>> = emptyFlow()
+        override fun observeConversations(): Flow<List<ConversationSummary>> = conversations
 
         override suspend fun markRead(threadId: Long) = Unit
 
@@ -52,7 +57,9 @@ class TrashRepositoryImplTest {
 
     private val context = RuntimeEnvironment.getApplication()
     private val conversations = FakeConversationRepository()
-    private val repo = TrashRepositoryImpl(context, conversations)
+    private val flagsStore = SharedPrefsConversationFlagsStore(context)
+    private val customizationStore = SharedPrefsConversationCustomizationStore(context)
+    private val repo = TrashRepositoryImpl(context, conversations, flagsStore, customizationStore)
     private val now = 1_800_000_000_000L
 
     private fun messages() =
@@ -72,8 +79,8 @@ class TrashRepositoryImplTest {
     @Test
     fun `saved chat appears in trash sorted newest first with preview`() =
         runTest {
-            val first = repo.save("Анна", messages(), now)
-            val second = repo.save("Борис", listOf(messages().first()), now + 1_000L)
+            val first = repo.save("Анна", messages(), now, sourceThreadId = null)
+            val second = repo.save("Борис", listOf(messages().first()), now + 1_000L, sourceThreadId = null)
 
             assertNotNull(first)
             assertNotNull(second)
@@ -89,7 +96,7 @@ class TrashRepositoryImplTest {
     @Test
     fun `restore imports messages with attachments removes the entry and failed import keeps it`() =
         runTest {
-            val id = repo.save("Анна", messages(), now)!!
+            val id = repo.save("Анна", messages(), now, sourceThreadId = null)!!
             conversations.failImport = true
             assertFalse(repo.restore(id))
             assertEquals(1, repo.observeEntries().first().size)
@@ -113,8 +120,8 @@ class TrashRepositoryImplTest {
     @Test
     fun `remove deletes an entry and prune drops only expired ones`() =
         runTest {
-            val expired = repo.save("Старый", messages(), now - 31L * 24 * 60 * 60 * 1000)!!
-            val fresh = repo.save("Свежий", messages(), now - 1_000L)!!
+            val expired = repo.save("Старый", messages(), now - 31L * 24 * 60 * 60 * 1000, sourceThreadId = null)!!
+            val fresh = repo.save("Свежий", messages(), now - 1_000L, sourceThreadId = null)!!
 
             repo.prune(now)
             assertEquals(listOf("Свежий"), repo.observeEntries().first().map { it.title })
@@ -122,5 +129,43 @@ class TrashRepositoryImplTest {
             repo.remove(fresh)
             assertTrue(repo.observeEntries().first().isEmpty())
             assertFalse(repo.restore(expired))
+        }
+
+    @Test
+    fun `restore transfers local customization and flags to the new thread`() =
+        runTest {
+            val source = 7L
+            val target = 77L
+            val id = repo.save("Анна", messages(), now, sourceThreadId = source)!!
+            flagsStore.setPinned(source, true)
+            flagsStore.setMuted(source, true)
+            flagsStore.setLocked(source, true)
+            flagsStore.setSoundUri(source, "content://media/ringtone/1")
+            flagsStore.setVibration(source, false)
+            customizationStore.setCustomization(source, ConversationCustomization("Анна", "Заметка", 2))
+            conversations.conversations.value =
+                listOf(
+                    ConversationSummary(
+                        threadId = target,
+                        participants = listOf(Participant(address = "+79990001122")),
+                        snippet = "Привет",
+                        dateMillis = now,
+                        unreadCount = 0,
+                        messageCount = 2,
+                    ),
+                )
+
+            assertTrue(repo.restore(id))
+
+            val flags = flagsStore.observeFlags().first()
+            assertTrue(flags.isPinned(target))
+            assertTrue(flags.isMuted(target))
+            assertTrue(flags.isLocked(target))
+            assertEquals("content://media/ringtone/1", flags.soundUri(target))
+            assertTrue(flags.isVibrationOff(target))
+            assertEquals(
+                ConversationCustomization("Анна", "Заметка", 2),
+                customizationStore.observeCustomizations().first()[target],
+            )
         }
 }

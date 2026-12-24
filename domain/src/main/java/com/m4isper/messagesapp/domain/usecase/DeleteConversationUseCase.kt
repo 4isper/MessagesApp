@@ -40,7 +40,7 @@ class DeleteConversationUseCase(
                             .firstOrNull { it.threadId == threadId }
                             ?.title
                     }.getOrNull().orEmpty().ifBlank { messages.first().address }
-                runCatching { store.save(title, messages, clock()) }.getOrNull()
+                runCatching { store.save(title, messages, clock(), threadId) }.getOrNull()
             }
         return saved
     }

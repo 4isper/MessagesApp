@@ -13,6 +13,7 @@ interface TrashRepository {
         title: String,
         messages: List<BackupMessage>,
         deletedAtMillis: Long,
+        sourceThreadId: Long?,
     ): String?
 
     /** Возвращает сообщения чата в провайдер; при успехе запись удаляется из корзины. */

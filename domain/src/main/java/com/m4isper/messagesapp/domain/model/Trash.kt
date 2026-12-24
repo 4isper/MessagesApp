@@ -7,6 +7,8 @@ data class TrashEntry(
     val deletedAtMillis: Long,
     val messageCount: Int,
     val preview: String = "",
+    /** Исходный threadId: по нему при восстановлении переносятся локальные настройки чата. */
+    val sourceThreadId: Long? = null,
 )
 
 /** Правила корзины: удалённые чаты хранятся ровно 30 дней. */

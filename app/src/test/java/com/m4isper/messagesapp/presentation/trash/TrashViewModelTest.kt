@@ -35,6 +35,7 @@ class TrashViewModelTest {
             title: String,
             messages: List<BackupMessage>,
             deletedAtMillis: Long,
+            sourceThreadId: Long?,
         ): String = "id"
 
         override suspend fun restore(id: String): Boolean = restoreResult

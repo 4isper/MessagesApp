@@ -3,9 +3,12 @@ package com.m4isper.messagesapp.data.trash
 import android.content.Context
 import android.util.Log
 import com.m4isper.messagesapp.domain.backup.parseBackupFile
+import com.m4isper.messagesapp.domain.conversations.sameAddress
 import com.m4isper.messagesapp.domain.model.BackupMessage
 import com.m4isper.messagesapp.domain.model.Trash
 import com.m4isper.messagesapp.domain.model.TrashEntry
+import com.m4isper.messagesapp.domain.repository.ConversationCustomizationStore
+import com.m4isper.messagesapp.domain.repository.ConversationFlagsStore
 import com.m4isper.messagesapp.domain.repository.ConversationRepository
 import com.m4isper.messagesapp.domain.repository.TrashRepository
 import com.m4isper.messagesapp.domain.usecase.buildBackupJson
@@ -16,6 +19,7 @@ import dev.zacsweers.metro.SingleIn
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.withContext
 import org.json.JSONObject
 import java.io.File
@@ -32,9 +36,12 @@ import java.util.UUID
 class TrashRepositoryImpl(
     context: Context,
     private val conversations: ConversationRepository,
+    flagsStore: ConversationFlagsStore,
+    customizationStore: ConversationCustomizationStore,
 ) : TrashRepository {
     private val directory = File(context.applicationContext.filesDir, TRASH_DIR)
     private val state = MutableStateFlow(readEntries())
+    private val transfer = TrashRestoreTransfer(conversations, flagsStore, customizationStore)
 
     override fun observeEntries(): Flow<List<TrashEntry>> = state
 
@@ -42,6 +49,7 @@ class TrashRepositoryImpl(
         title: String,
         messages: List<BackupMessage>,
         deletedAtMillis: Long,
+        sourceThreadId: Long?,
     ): String? =
         withContext(Dispatchers.IO) {
             val id = UUID.randomUUID().toString()
@@ -52,6 +60,7 @@ class TrashRepositoryImpl(
                     put(FIELD_DELETED_AT, deletedAtMillis)
                     put(FIELD_MESSAGE_COUNT, messages.size)
                     put(FIELD_PREVIEW, previewOf(messages))
+                    sourceThreadId?.let { put(FIELD_SOURCE_THREAD_ID, it) }
                     put(FIELD_PAYLOAD, JSONObject(buildBackupJson(messages, deletedAtMillis)))
                 }
             val saved =
@@ -68,9 +77,9 @@ class TrashRepositoryImpl(
     override suspend fun restore(id: String): Boolean =
         withContext(Dispatchers.IO) {
             val file = fileOf(id)
+            val root = file?.let(::parseRoot)
             val messages =
-                file
-                    ?.let(::parseRoot)
+                root
                     ?.optJSONObject(FIELD_PAYLOAD)
                     ?.toString()
                     ?.let(::parseBackupFile)
@@ -85,6 +94,9 @@ class TrashRepositoryImpl(
                     ?: false
             if (restored) {
                 file?.delete()
+                val sourceThreadId =
+                    root?.takeIf { it.has(FIELD_SOURCE_THREAD_ID) }?.optLong(FIELD_SOURCE_THREAD_ID)?.takeIf { it > 0 }
+                transfer.apply(sourceThreadId, messages)
                 state.value = readEntries()
             }
             restored
@@ -127,6 +139,12 @@ class TrashRepositoryImpl(
             deletedAtMillis = root.optLong(FIELD_DELETED_AT, 0L),
             messageCount = root.optInt(FIELD_MESSAGE_COUNT, 0),
             preview = root.optString(FIELD_PREVIEW, ""),
+            sourceThreadId =
+                if (root.has(FIELD_SOURCE_THREAD_ID)) {
+                    root.optLong(FIELD_SOURCE_THREAD_ID).takeIf { it > 0 }
+                } else {
+                    null
+                },
         )
     }
 
@@ -170,6 +188,78 @@ class TrashRepositoryImpl(
         const val FIELD_MESSAGE_COUNT = "messageCount"
         const val FIELD_PREVIEW = "preview"
         const val FIELD_PAYLOAD = "payload"
+        const val FIELD_SOURCE_THREAD_ID = "sourceThreadId"
         const val PREVIEW_LENGTH = 120
+    }
+}
+
+/**
+ * При восстановлении чат получает новую ветку в провайдере; переносим на неё
+ * локальное имя/заметку/цвет и флаги исходной ветки, чтобы чат выглядел как раньше.
+ */
+private class TrashRestoreTransfer(
+    private val conversations: ConversationRepository,
+    private val flagsStore: ConversationFlagsStore,
+    private val customizationStore: ConversationCustomizationStore,
+) {
+    suspend fun apply(
+        sourceThreadId: Long?,
+        messages: List<BackupMessage>,
+    ) {
+        if (sourceThreadId == null || messages.isEmpty()) return
+        val targetId = findRestoredThread(messages)
+        if (targetId == null || targetId == sourceThreadId) return
+        transferCustomization(sourceThreadId, targetId)
+        transferFlags(sourceThreadId, targetId)
+    }
+
+    private suspend fun findRestoredThread(messages: List<BackupMessage>): Long? {
+        val addresses = messages.map { it.address }.filter { it.isNotBlank() }.distinct()
+        val list = runCatching { conversations.observeConversations().first() }.getOrNull() ?: return null
+        return list
+            .firstOrNull { conversation ->
+                conversation.participants.any { participant ->
+                    addresses.any { address -> sameAddress(address, participant.address) }
+                }
+            }?.threadId
+    }
+
+    private suspend fun transferCustomization(
+        from: Long,
+        to: Long,
+    ) {
+        val custom = runCatching { customizationStore.observeCustomizations().first()[from] }.getOrNull() ?: return
+        runCatching { customizationStore.setCustomization(to, custom) }
+    }
+
+    private suspend fun transferFlags(
+        from: Long,
+        to: Long,
+    ) {
+        val flags = runCatching { flagsStore.observeFlags().first() }.getOrNull() ?: return
+        val now = System.currentTimeMillis()
+        if (flags.isPinned(from)) runCatching { flagsStore.setPinned(to, true) }
+        transferMute(from, to, flags, now)
+        flags.soundUri(from)?.let { uri -> runCatching { flagsStore.setSoundUri(to, uri) } }
+        if (flags.isVibrationOff(from)) runCatching { flagsStore.setVibration(to, false) }
+        if (flags.isLocked(from)) runCatching { flagsStore.setLocked(to, true) }
+        val snoozedUntil = flags.snoozedUntilMillis[from] ?: 0L
+        if (snoozedUntil > now) runCatching { flagsStore.snoozeUntil(to, snoozedUntil) }
+    }
+
+    private suspend fun transferMute(
+        from: Long,
+        to: Long,
+        flags: com.m4isper.messagesapp.domain.model.ConversationFlags,
+        now: Long,
+    ) {
+        if (!flags.isMuted(from, now)) return
+        val permanent = from in flags.mutedThreadIds
+        val until = flags.mutedUntilMillis[from] ?: 0L
+        if (permanent) {
+            runCatching { flagsStore.setMuted(to, true) }
+        } else if (until > now) {
+            runCatching { flagsStore.muteUntil(to, until) }
+        }
     }
 }
