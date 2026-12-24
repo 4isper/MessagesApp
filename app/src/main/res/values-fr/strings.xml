@@ -637,4 +637,26 @@
     <string name="storage_compress_done">%1$d photos compressées, %2$s enregistrés</string>
     <string name="storage_compress_nothing">Aucune photo n\'a besoin d\'être compressée</string>
     <string name="storage_compress_failed">Impossible de compresser les photos</string>
+    <string name="export_settings_only_title">Paramètres et règles uniquement</string>
+    <string name="export_settings_only_summary">Exportez les paramètres, les modèles, les règles, les dossiers et les styles de discussion sans messages (JSON uniquement)</string>
+    <string name="forward_rule_sim_title">Envoyer depuis la SIM</string>
+    <string name="forward_rule_sim_incoming">Carte SIM entrante</string>
+    <string name="forward_rule_sim_default">Carte SIM par défaut</string>
+    <string name="forward_rule_sim_label">Carte SIM : %1$s</string>
+    <string name="scheduled_edit_add_attachment">Ajouter une pièce jointe</string>
+    <string name="scheduled_edit_remove_attachment">Supprimer la pièce jointe</string>
+    <string name="scheduled_attachment_failed">Impossible d\'ajouter la pièce jointe</string>
+    <string name="chat_folders_title">Dossiers de discussion</string>
+    <string name="chat_folders_summary">Créez des dossiers et définissez leur ordre. Attribuez des chats dans Personnaliser le chat ou depuis le mode de sélection.</string>
+    <string name="chat_folders_empty">Aucun dossier pour l\'instant</string>
+    <string name="chat_folder_rename_title">Renommer le dossier</string>
+    <string name="chat_folder_move_up">Monter</string>
+    <string name="chat_folder_move_down">Descendre</string>
+    <string name="chat_folder_edit">Rebaptiser</string>
+    <string name="conversations_move_to_folder">Déplacer vers le dossier</string>
+    <string name="settings_chat_folders_title">Dossiers de discussion</string>
+    <string name="settings_chat_folders_summary">Créer, renommer et trier des dossiers</string>
+    <string name="settings_auto_compress_title">Compresser d\'anciennes photos MMS</string>
+    <string name="settings_auto_compress_summary">Une fois par jour, réencodez les photos dans MMS datant de plus de 30 jours sous forme de fichiers JPEG plus petits.</string>
+    <string name="storage_chat_photos">Photos : %1$d · %2$s (peuvent être compressées)</string>
 </resources>

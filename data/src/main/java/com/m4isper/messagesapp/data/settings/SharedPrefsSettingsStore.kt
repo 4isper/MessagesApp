@@ -129,6 +129,10 @@ class SharedPrefsSettingsStore(
         update { it.copy(mmsQuality = quality) }
     }
 
+    override suspend fun setAutoCompressOldMmsPhotos(enabled: Boolean) {
+        update { it.copy(autoCompressOldMmsPhotos = enabled) }
+    }
+
     override suspend fun setAutoReplyEnabled(enabled: Boolean) {
         update { it.copy(autoReplyEnabled = enabled) }
     }
@@ -178,6 +182,7 @@ class SharedPrefsSettingsStore(
                 .putLong(KEY_AUTO_BACKUP_LAST_FAILED_AT, next.autoBackupLastFailedAtMillis)
                 .putLong(KEY_AUTO_BACKUP_LAST_BYTES, next.autoBackupLastBytes)
                 .putString(KEY_MMS_QUALITY, next.mmsQuality.name)
+                .putBoolean(KEY_AUTO_COMPRESS_OLD_MMS_PHOTOS, next.autoCompressOldMmsPhotos)
                 .putBoolean(KEY_AUTO_REPLY_ENABLED, next.autoReplyEnabled)
                 .putBoolean(KEY_AUTO_RETRY_FAILED, next.autoRetryFailed)
                 .putString(KEY_AUTO_REPLY_TEXT, next.autoReplyText)
@@ -223,6 +228,7 @@ private fun read(prefs: android.content.SharedPreferences): AppSettings =
         autoBackupLastFailedAtMillis = prefs.getLong(KEY_AUTO_BACKUP_LAST_FAILED_AT, 0L).coerceAtLeast(0L),
         autoBackupLastBytes = prefs.getLong(KEY_AUTO_BACKUP_LAST_BYTES, 0L).coerceAtLeast(0L),
         mmsQuality = MmsQuality.fromName(prefs.getString(KEY_MMS_QUALITY, null)),
+        autoCompressOldMmsPhotos = prefs.getBoolean(KEY_AUTO_COMPRESS_OLD_MMS_PHOTOS, false),
         autoReplyEnabled = prefs.getBoolean(KEY_AUTO_REPLY_ENABLED, false),
         autoRetryFailed = prefs.getBoolean(KEY_AUTO_RETRY_FAILED, true),
         autoReplyText = prefs.getString(KEY_AUTO_REPLY_TEXT, "").orEmpty(),
@@ -264,6 +270,7 @@ private const val KEY_QUIET_HOURS_END = "quiet_hours_end_minutes"
 private const val KEY_AUTO_BACKUP_LAST_FAILED_AT = "auto_backup_last_failed_at_millis"
 private const val KEY_AUTO_BACKUP_LAST_BYTES = "auto_backup_last_bytes"
 private const val KEY_MMS_QUALITY = "mms_quality"
+private const val KEY_AUTO_COMPRESS_OLD_MMS_PHOTOS = "auto_compress_old_mms_photos"
 private const val KEY_AUTO_REPLY_ENABLED = "auto_reply_enabled"
 private const val KEY_AUTO_RETRY_FAILED = "auto_retry_failed"
 private const val KEY_AUTO_REPLY_TEXT = "auto_reply_text"

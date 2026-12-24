@@ -2,10 +2,14 @@ package com.m4isper.messagesapp.presentation.archive
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.m4isper.messagesapp.domain.conversations.filterByFolder
+import com.m4isper.messagesapp.domain.conversations.folderUnreadCounts
 import com.m4isper.messagesapp.domain.conversations.withDraftSnippets
+import com.m4isper.messagesapp.domain.model.ChatFolders
 import com.m4isper.messagesapp.domain.model.ConversationList
 import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.domain.usecase.DeleteConversationUseCase
+import com.m4isper.messagesapp.domain.usecase.ObserveChatFoldersUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveDraftsUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationArchivedUseCase
@@ -39,6 +43,14 @@ data class ArchiveUiState(
     val content: Loadable<List<ConversationSummary>> = Loadable.Loading,
     val event: ArchiveEvent? = null,
     val deleteWindow: DeleteWindow? = null,
+    val chatFolders: ChatFolders = ChatFolders(),
+    val selectedFolderId: String? = null,
+    val folderCounts: Map<String, Int> = emptyMap(),
+)
+
+private data class ArchiveFolderInput(
+    val folders: ChatFolders,
+    val folderId: String?,
 )
 
 @Inject
@@ -49,8 +61,10 @@ class ArchiveViewModel(
     private val setConversationArchived: SetConversationArchivedUseCase,
     deleteConversationUseCase: DeleteConversationUseCase,
     observeDrafts: ObserveDraftsUseCase,
+    observeChatFolders: ObserveChatFoldersUseCase,
 ) : ViewModel() {
     private val event = MutableStateFlow<ArchiveEvent?>(null)
+    private val selectedFolder = MutableStateFlow<String?>(null)
     private val pendingDelete =
         PendingDelete(
             scope = viewModelScope,
@@ -64,23 +78,57 @@ class ArchiveViewModel(
             .onStart { emit(Loadable.Loading) }
             .catch { emit(Loadable.Error(it)) }
 
+    private val folderInput: Flow<ArchiveFolderInput> =
+        combine(
+            observeChatFolders().catch { emit(ChatFolders()) },
+            selectedFolder,
+        ) { folders, folderId ->
+            ArchiveFolderInput(folders, folderId)
+        }
+
     val uiState: StateFlow<ArchiveUiState> =
-        combine(archived, event, pendingDelete.window, observeDrafts()) { content, pendingEvent, window, drafts ->
+        combine(
+            archived,
+            event,
+            pendingDelete.window,
+            observeDrafts(),
+            folderInput,
+        ) { content, pendingEvent, window, drafts, input ->
             val pendingIds = window?.threadIds.orEmpty()
+            val selectedFolderId =
+                input.folderId?.takeIf { id -> input.folders.folders.any { folder -> folder.id == id } }
+            var folderCounts: Map<String, Int> = emptyMap()
             val visible =
                 if (content is Loadable.Content) {
+                    val base = content.data.filterNot { it.threadId in pendingIds }
+                    folderCounts = folderUnreadCounts(base, input.folders)
                     Loadable.Content(
-                        content.data.filterNot { it.threadId in pendingIds }.withDraftSnippets(drafts),
+                        filterByFolder(base, input.folders, selectedFolderId).withDraftSnippets(drafts),
                     )
                 } else {
                     content
                 }
-            ArchiveUiState(content = visible, event = pendingEvent, deleteWindow = window)
+            ArchiveUiState(
+                content = visible,
+                event = pendingEvent,
+                deleteWindow = window,
+                chatFolders = input.folders,
+                selectedFolderId = selectedFolderId,
+                folderCounts = folderCounts,
+            )
         }.stateIn(
             scope = viewModelScope,
             started = SharingStarted.WhileSubscribed(STOP_TIMEOUT_MILLIS),
             initialValue = ArchiveUiState(),
         )
+
+    /** Выбирает папку как дополнительный фильтр архива; `null` — показать весь архив. */
+    fun setFolderFilter(folderId: String?) {
+        val known =
+            uiState.value.chatFolders.folders
+                .any { folder -> folder.id == folderId }
+        selectedFolder.value = folderId?.takeIf { known }
+    }
 
     fun unarchive(threadId: Long) {
         viewModelScope.launch {

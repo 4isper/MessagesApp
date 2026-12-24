@@ -87,16 +87,22 @@ class StorageDataSourceTest {
         assertEquals(2, usage.mmsCount)
         assertEquals(2, usage.attachmentCount)
         assertEquals(8L, usage.attachmentBytes)
+        assertEquals(1, usage.photoCount)
+        assertEquals(5L, usage.photoBytes)
         assertEquals(2, usage.threads.size)
         val thread1 = usage.threads.single { it.threadId == 1L }
         assertEquals(2, thread1.smsCount)
         assertEquals(1, thread1.mmsCount)
         assertEquals(1, thread1.attachmentCount)
         assertEquals(5L, thread1.attachmentBytes)
+        assertEquals(1, thread1.photoCount)
+        assertEquals(5L, thread1.photoBytes)
         val thread2 = usage.threads.single { it.threadId == 2L }
         assertEquals(1, thread2.smsCount)
         assertEquals(1, thread2.mmsCount)
         assertEquals(3L, thread2.attachmentBytes)
+        assertEquals(0, thread2.photoCount)
+        assertEquals(0L, thread2.photoBytes)
     }
 
     @Test

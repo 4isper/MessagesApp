@@ -637,4 +637,26 @@
     <string name="storage_compress_done">Komprimované fotografie (%1$d), uložené %2$s</string>
     <string name="storage_compress_nothing">Žiadne fotografie nevyžadujú kompresiu</string>
     <string name="storage_compress_failed">Fotografie sa nepodarilo komprimovať</string>
+    <string name="export_settings_only_title">Iba nastavenia a pravidlá</string>
+    <string name="export_settings_only_summary">Export nastavení, šablón, pravidiel, priečinkov a štýlov rozhovoru bez správ (iba JSON)</string>
+    <string name="forward_rule_sim_title">Odoslať zo SIM karty</string>
+    <string name="forward_rule_sim_incoming">Prichádzajúca SIM karta</string>
+    <string name="forward_rule_sim_default">Predvolená SIM karta</string>
+    <string name="forward_rule_sim_label">SIM: %1$s</string>
+    <string name="scheduled_edit_add_attachment">Pridajte prílohu</string>
+    <string name="scheduled_edit_remove_attachment">Odstráňte prílohu</string>
+    <string name="scheduled_attachment_failed">Prílohu sa nepodarilo pridať</string>
+    <string name="chat_folders_title">Priečinky chatu</string>
+    <string name="chat_folders_summary">Vytvorte priečinky a nastavte ich poradie. Priraďte chaty v Prispôsobiť chat alebo z režimu výberu.</string>
+    <string name="chat_folders_empty">Zatiaľ žiadne priečinky</string>
+    <string name="chat_folder_rename_title">Premenovať priečinok</string>
+    <string name="chat_folder_move_up">Posunúť sa hore</string>
+    <string name="chat_folder_move_down">Presuňte sa nadol</string>
+    <string name="chat_folder_edit">Premenovať</string>
+    <string name="conversations_move_to_folder">Presunúť do priečinka</string>
+    <string name="settings_chat_folders_title">Priečinky chatu</string>
+    <string name="settings_chat_folders_summary">Vytvárajte, premenovávajte a objednávajte priečinky</string>
+    <string name="settings_auto_compress_title">Komprimujte staré fotografie MMS</string>
+    <string name="settings_auto_compress_summary">Raz denne znova zakódujte fotografie v MMS staršie ako 30 dní ako menšie JPEG</string>
+    <string name="storage_chat_photos">Fotografie: %1$d · %2$s (možno komprimovať)</string>
 </resources>

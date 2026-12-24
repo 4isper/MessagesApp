@@ -637,4 +637,26 @@
     <string name="storage_compress_done">Συμπιέστηκαν %1$d φωτογραφίες, αποθηκεύτηκαν %2$s</string>
     <string name="storage_compress_nothing">Δεν χρειάζεται συμπίεση φωτογραφιών</string>
     <string name="storage_compress_failed">Δεν ήταν δυνατή η συμπίεση των φωτογραφιών</string>
+    <string name="export_settings_only_title">Μόνο ρυθμίσεις και κανόνες</string>
+    <string name="export_settings_only_summary">Εξαγωγή ρυθμίσεων, προτύπων, κανόνων, φακέλων και στυλ συνομιλίας χωρίς μηνύματα (μόνο JSON)</string>
+    <string name="forward_rule_sim_title">Αποστολή από SIM</string>
+    <string name="forward_rule_sim_incoming">Εισερχόμενη SIM</string>
+    <string name="forward_rule_sim_default">Προεπιλεγμένη SIM</string>
+    <string name="forward_rule_sim_label">SIM: %1$s</string>
+    <string name="scheduled_edit_add_attachment">Προσθήκη συνημμένου</string>
+    <string name="scheduled_edit_remove_attachment">Αφαιρέστε το συνημμένο</string>
+    <string name="scheduled_attachment_failed">Δεν ήταν δυνατή η προσθήκη συνημμένου</string>
+    <string name="chat_folders_title">Φάκελοι συνομιλίας</string>
+    <string name="chat_folders_summary">Δημιουργήστε φακέλους και ορίστε τη σειρά τους. Αντιστοιχίστε συνομιλίες στην Προσαρμογή συνομιλίας ή από τη λειτουργία επιλογής.</string>
+    <string name="chat_folders_empty">Δεν υπάρχουν φάκελοι ακόμα</string>
+    <string name="chat_folder_rename_title">Μετονομασία φακέλου</string>
+    <string name="chat_folder_move_up">Μετακινηθείτε προς τα πάνω</string>
+    <string name="chat_folder_move_down">Μετακίνηση προς τα κάτω</string>
+    <string name="chat_folder_edit">Μετονομάζω</string>
+    <string name="conversations_move_to_folder">Μετακίνηση στο φάκελο</string>
+    <string name="settings_chat_folders_title">Φάκελοι συνομιλίας</string>
+    <string name="settings_chat_folders_summary">Δημιουργία, μετονομασία και παραγγελία φακέλων</string>
+    <string name="settings_auto_compress_title">Συμπιέστε παλιές φωτογραφίες MMS</string>
+    <string name="settings_auto_compress_summary">Μία φορά την ημέρα, κωδικοποιήστε ξανά φωτογραφίες σε MMS παλαιότερες των 30 ημερών ως μικρότερα JPEG</string>
+    <string name="storage_chat_photos">Φωτογραφίες: %1$d · %2$s (μπορεί να συμπιεστεί)</string>
 </resources>

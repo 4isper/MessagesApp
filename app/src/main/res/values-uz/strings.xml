@@ -637,4 +637,26 @@
     <string name="storage_compress_done">Siqilgan %1$d ta surat, saqlangan %2$s</string>
     <string name="storage_compress_nothing">Hech qanday fotosurat siqishni talab qilmaydi</string>
     <string name="storage_compress_failed">Rasmlarni siqib bo‘lmadi</string>
+    <string name="export_settings_only_title">Faqat sozlamalar va qoidalar</string>
+    <string name="export_settings_only_summary">Sozlamalar, andozalar, qoidalar, papkalar va chat uslublarini xabarlarsiz eksport qiling (faqat JSON)</string>
+    <string name="forward_rule_sim_title">SIM kartadan yuborish</string>
+    <string name="forward_rule_sim_incoming">Kiruvchi SIM</string>
+    <string name="forward_rule_sim_default">Standart SIM</string>
+    <string name="forward_rule_sim_label">SIM: %1$s</string>
+    <string name="scheduled_edit_add_attachment">Qo\'shiq qo\'shish</string>
+    <string name="scheduled_edit_remove_attachment">Qo\'shimchani olib tashlang</string>
+    <string name="scheduled_attachment_failed">Biriktirma qo‘shib bo‘lmadi</string>
+    <string name="chat_folders_title">Chat papkalari</string>
+    <string name="chat_folders_summary">Papkalarni yarating va ularning tartibini o\'rnating. Suhbatni sozlash yoki tanlash rejimida chatlarni tayinlang.</string>
+    <string name="chat_folders_empty">Hali hech qanday jild mavjud emas</string>
+    <string name="chat_folder_rename_title">Jild nomini o\'zgartirish</string>
+    <string name="chat_folder_move_up">Yuqoriga siljiting</string>
+    <string name="chat_folder_move_down">Pastga siljiting</string>
+    <string name="chat_folder_edit">Nomini o\'zgartirish</string>
+    <string name="conversations_move_to_folder">Jildga o\'tkazing</string>
+    <string name="settings_chat_folders_title">Chat papkalari</string>
+    <string name="settings_chat_folders_summary">Jildlarni yarating, nomini o\'zgartiring va buyurtma qiling</string>
+    <string name="settings_auto_compress_title">Eski MMS rasmlarini siqish</string>
+    <string name="settings_auto_compress_summary">Kuniga bir marta MMS formatidagi 30 kundan ortiq eski rasmlarni kichikroq JPEG formatida qayta kodlang</string>
+    <string name="storage_chat_photos">Rasmlar: %1$d · %2$s (siqilishi mumkin)</string>
 </resources>

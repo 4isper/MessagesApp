@@ -222,6 +222,36 @@ class ExportViewModelTest {
         }
 
     @Test
+    fun `settings only export is available for json and resets on other formats`() =
+        runTest {
+            conversations.conversations.value = listOf(summary(7L, "Анна", 100L))
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            advanceUntilIdle()
+
+            viewModel.setSettingsOnly(true)
+            advanceUntilIdle()
+            assertTrue(viewModel.uiState.value.settingsOnly)
+
+            val json = viewModel.buildContent(null, ExportFormat.JSON, textOptions, settingsOnly = true)
+            assertTrue(json.contains("\"messages\":[]"))
+            assertFalse(json.contains("Привет"))
+
+            viewModel.setFormat(ExportFormat.TEXT)
+            advanceUntilIdle()
+            assertFalse(viewModel.uiState.value.settingsOnly)
+
+            viewModel.setSettingsOnly(true)
+            advanceUntilIdle()
+            assertFalse(viewModel.uiState.value.settingsOnly)
+
+            viewModel.setFormat(ExportFormat.JSON)
+            viewModel.setSettingsOnly(true)
+            advanceUntilIdle()
+            assertTrue(viewModel.uiState.value.settingsOnly)
+        }
+
+    @Test
     fun `query filters visible chats by title or address and keeps selection on all chats`() =
         runTest {
             conversations.conversations.value =

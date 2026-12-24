@@ -1,5 +1,6 @@
 package com.m4isper.messagesapp.presentation.archive
 
+import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
@@ -21,11 +22,14 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.unit.Dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.m4isper.messagesapp.R
+import com.m4isper.messagesapp.domain.conversations.ConversationFilter
 import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.presentation.common.Loadable
 import com.m4isper.messagesapp.presentation.common.format.displayLabel
+import com.m4isper.messagesapp.presentation.conversations.components.ConversationFilterRow
 import com.m4isper.messagesapp.presentation.conversations.components.ConversationList
 import com.m4isper.messagesapp.presentation.incoming.IncomingSmsNotifier
 import com.m4isper.messagesapp.ui.adaptive.ReadingColumn
@@ -53,7 +57,6 @@ fun ArchiveScreen(
     viewModel: ArchiveViewModel = metroViewModel(),
 ) {
     val context = LocalContext.current
-    val spacing = LocalSpacing.current
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
     val snackbarHostState = remember { SnackbarHostState() }
     var pendingDelete by remember { mutableStateOf<ConversationSummary?>(null) }
@@ -112,43 +115,24 @@ fun ArchiveScreen(
             )
         },
     ) { innerPadding ->
-        ReadingColumn(modifier = Modifier.padding(top = innerPadding.calculateTopPadding())) {
-            when (val content = uiState.content) {
-                Loadable.Loading -> ListSkeleton()
-                is Loadable.Error ->
-                    ErrorState(
-                        icon = Icons.Filled.Archive,
-                        title = stringResource(R.string.archive_load_error),
-                    )
-                Loadable.Empty -> ArchiveEmptyState()
-                is Loadable.Content ->
-                    if (content.data.isEmpty()) {
-                        ArchiveEmptyState()
-                    } else {
-                        ConversationList(
-                            conversations = content.data,
-                            onOpenChat = { conversation ->
-                                onOpenChat(
-                                    conversation.threadId,
-                                    conversation.primary?.address.orEmpty(),
-                                    conversation.title,
-                                    conversation.primary?.contactId,
-                                    conversation.isGroup,
-                                )
-                            },
-                            onDeleteRequest = { pendingDelete = it },
-                            onSwipeDeleteRequest = { conversation ->
-                                IncomingSmsNotifier.cancel(context, conversation.threadId)
-                                viewModel.deleteConversation(conversation.threadId)
-                            },
-                            isArchived = true,
-                            onToggleArchive = { conversation -> viewModel.unarchive(conversation.threadId) },
-                            bottomPadding = innerPadding.calculateBottomPadding() + spacing.m,
-                            testTag = "archive_list",
-                        )
-                    }
-            }
-        }
+        val actions =
+            ArchiveActions(
+                onOpenChat = onOpenChat,
+                onSelectFolder = viewModel::setFolderFilter,
+                onResetFilter = { viewModel.setFolderFilter(null) },
+                onDeleteRequest = { pendingDelete = it },
+                onSwipeDelete = { conversation ->
+                    IncomingSmsNotifier.cancel(context, conversation.threadId)
+                    viewModel.deleteConversation(conversation.threadId)
+                },
+                onUnarchive = { conversation -> viewModel.unarchive(conversation.threadId) },
+            )
+        ArchiveBody(
+            uiState = uiState,
+            actions = actions,
+            topPadding = innerPadding.calculateTopPadding(),
+            bottomPadding = innerPadding.calculateBottomPadding(),
+        )
     }
 
     pendingDelete?.let { conversation ->
@@ -168,6 +152,109 @@ fun ArchiveScreen(
             onDismiss = { pendingDelete = null },
             danger = true,
         )
+    }
+}
+
+private data class ArchiveActions(
+    val onOpenChat: (threadId: Long, address: String, title: String, contactId: Long?, isGroup: Boolean) -> Unit,
+    val onSelectFolder: (String?) -> Unit,
+    val onResetFilter: () -> Unit,
+    val onDeleteRequest: (ConversationSummary) -> Unit,
+    val onSwipeDelete: (ConversationSummary) -> Unit,
+    val onUnarchive: (ConversationSummary) -> Unit,
+)
+
+@Composable
+private fun ArchiveBody(
+    uiState: ArchiveUiState,
+    actions: ArchiveActions,
+    topPadding: Dp,
+    bottomPadding: Dp,
+) {
+    val spacing = LocalSpacing.current
+    ReadingColumn(modifier = Modifier.padding(top = topPadding)) {
+        Column(modifier = Modifier.fillMaxSize()) {
+            if (uiState.selectedFolderId != null || uiState.chatFolders.folders.isNotEmpty()) {
+                ConversationFilterRow(
+                    selected = ConversationFilter.ALL,
+                    onSelect = {},
+                    folders = uiState.chatFolders.folders,
+                    selectedFolderId = uiState.selectedFolderId,
+                    folderCounts = uiState.folderCounts,
+                    onSelectFolder = actions.onSelectFolder,
+                    showSmartFilters = false,
+                )
+            }
+            ArchiveContent(
+                content = uiState.content,
+                filteredByFolder = uiState.selectedFolderId != null,
+                actions = actions,
+                bottomPadding = bottomPadding + spacing.m,
+            )
+        }
+    }
+}
+
+@Composable
+private fun ArchiveContent(
+    content: Loadable<List<ConversationSummary>>,
+    filteredByFolder: Boolean,
+    actions: ArchiveActions,
+    bottomPadding: Dp,
+) {
+    when (content) {
+        Loadable.Loading -> ListSkeleton()
+        is Loadable.Error ->
+            ErrorState(
+                icon = Icons.Filled.Archive,
+                title = stringResource(R.string.archive_load_error),
+            )
+        Loadable.Empty -> ArchiveEmptyState()
+        is Loadable.Content ->
+            ArchiveListOrEmpty(
+                conversations = content.data,
+                filteredByFolder = filteredByFolder,
+                actions = actions,
+                bottomPadding = bottomPadding,
+            )
+    }
+}
+
+@Composable
+private fun ArchiveListOrEmpty(
+    conversations: List<ConversationSummary>,
+    filteredByFolder: Boolean,
+    actions: ArchiveActions,
+    bottomPadding: Dp,
+) {
+    when {
+        conversations.isEmpty() && filteredByFolder ->
+            EmptyState(
+                icon = Icons.Filled.Archive,
+                title = stringResource(R.string.conversations_filter_empty),
+                primaryLabel = stringResource(R.string.conversations_filter_reset),
+                onPrimaryClick = actions.onResetFilter,
+            )
+        conversations.isEmpty() -> ArchiveEmptyState()
+        else ->
+            ConversationList(
+                conversations = conversations,
+                onOpenChat = { conversation ->
+                    actions.onOpenChat(
+                        conversation.threadId,
+                        conversation.primary?.address.orEmpty(),
+                        conversation.title,
+                        conversation.primary?.contactId,
+                        conversation.isGroup,
+                    )
+                },
+                onDeleteRequest = actions.onDeleteRequest,
+                onSwipeDeleteRequest = actions.onSwipeDelete,
+                isArchived = true,
+                onToggleArchive = actions.onUnarchive,
+                bottomPadding = bottomPadding,
+                testTag = "archive_list",
+            )
     }
 }
 

@@ -637,4 +637,26 @@
     <string name="storage_compress_done">Suspausta %1$d nuotrauka, išsaugota %2$s</string>
     <string name="storage_compress_nothing">Nereikia nuotraukų suspausti</string>
     <string name="storage_compress_failed">Nepavyko suspausti nuotraukų</string>
+    <string name="export_settings_only_title">Tik nustatymai ir taisyklės</string>
+    <string name="export_settings_only_summary">Eksportuokite nustatymus, šablonus, taisykles, aplankus ir pokalbių stilius be pranešimų (tik JSON)</string>
+    <string name="forward_rule_sim_title">Siųsti iš SIM</string>
+    <string name="forward_rule_sim_incoming">Įeinanti SIM kortelė</string>
+    <string name="forward_rule_sim_default">Numatytoji SIM kortelė</string>
+    <string name="forward_rule_sim_label">SIM kortelė: %1$s</string>
+    <string name="scheduled_edit_add_attachment">Pridėti priedą</string>
+    <string name="scheduled_edit_remove_attachment">Pašalinti priedą</string>
+    <string name="scheduled_attachment_failed">Nepavyko pridėti priedo</string>
+    <string name="chat_folders_title">Pokalbių aplankai</string>
+    <string name="chat_folders_summary">Sukurkite aplankus ir nustatykite jų tvarką. Priskirkite pokalbius tinkinti pokalbį arba pasirinkimo režimu.</string>
+    <string name="chat_folders_empty">Aplankų dar nėra</string>
+    <string name="chat_folder_rename_title">Pervardyti aplanką</string>
+    <string name="chat_folder_move_up">Judėti aukštyn</string>
+    <string name="chat_folder_move_down">Judėti žemyn</string>
+    <string name="chat_folder_edit">Pervardyti</string>
+    <string name="conversations_move_to_folder">Perkelti į aplanką</string>
+    <string name="settings_chat_folders_title">Pokalbių aplankai</string>
+    <string name="settings_chat_folders_summary">Kurti, pervardyti ir užsisakyti aplankus</string>
+    <string name="settings_auto_compress_title">Suspausti senas MMS nuotraukas</string>
+    <string name="settings_auto_compress_summary">Kartą per dieną iš naujo užkoduokite nuotraukas MMS, senesnes nei 30 dienų, kaip mažesnius JPEG</string>
+    <string name="storage_chat_photos">Nuotraukos: %1$d · %2$s (galima suspausti)</string>
 </resources>

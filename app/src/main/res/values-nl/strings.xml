@@ -637,4 +637,26 @@
     <string name="storage_compress_done">%1$d foto\'s gecomprimeerd, %2$s opgeslagen</string>
     <string name="storage_compress_nothing">Geen foto\'s nodig compressie</string>
     <string name="storage_compress_failed">Kan foto\'s niet comprimeren</string>
+    <string name="export_settings_only_title">Alleen instellingen en regels</string>
+    <string name="export_settings_only_summary">Exporteer instellingen, sjablonen, regels, mappen en chatstijlen zonder berichten (alleen JSON)</string>
+    <string name="forward_rule_sim_title">Verzenden vanaf simkaart</string>
+    <string name="forward_rule_sim_incoming">Inkomende simkaart</string>
+    <string name="forward_rule_sim_default">Standaard simkaart</string>
+    <string name="forward_rule_sim_label">Simkaart: %1$s</string>
+    <string name="scheduled_edit_add_attachment">Bijlage toevoegen</string>
+    <string name="scheduled_edit_remove_attachment">Bijlage verwijderen</string>
+    <string name="scheduled_attachment_failed">Kan bijlage niet toevoegen</string>
+    <string name="chat_folders_title">Chatmappen</string>
+    <string name="chat_folders_summary">Maak mappen en stel de volgorde ervan in. Wijs chats toe in Chat aanpassen of vanuit de selectiemodus.</string>
+    <string name="chat_folders_empty">Nog geen mappen</string>
+    <string name="chat_folder_rename_title">Hernoem map</string>
+    <string name="chat_folder_move_up">Ga omhoog</string>
+    <string name="chat_folder_move_down">Ga naar beneden</string>
+    <string name="chat_folder_edit">Hernoemen</string>
+    <string name="conversations_move_to_folder">Verplaats naar map</string>
+    <string name="settings_chat_folders_title">Chatmappen</string>
+    <string name="settings_chat_folders_summary">Mappen maken, hernoemen en ordenen</string>
+    <string name="settings_auto_compress_title">Comprimeer oude MMS-foto\'s</string>
+    <string name="settings_auto_compress_summary">Codeer één keer per dag foto\'s in MMS die ouder zijn dan 30 dagen opnieuw als kleinere JPEG\'s</string>
+    <string name="storage_chat_photos">Foto\'s: %1$d · %2$s (kan worden gecomprimeerd)</string>
 </resources>

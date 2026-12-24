@@ -637,4 +637,26 @@
     <string name="storage_compress_done">Đã nén %1$d ảnh, đã lưu %2$s</string>
     <string name="storage_compress_nothing">Không cần nén ảnh</string>
     <string name="storage_compress_failed">Không thể nén ảnh</string>
+    <string name="export_settings_only_title">Chỉ cài đặt và quy tắc</string>
+    <string name="export_settings_only_summary">Xuất cài đặt, mẫu, quy tắc, thư mục và kiểu trò chuyện không có tin nhắn (chỉ JSON)</string>
+    <string name="forward_rule_sim_title">Gửi từ SIM</string>
+    <string name="forward_rule_sim_incoming">SIM đến</string>
+    <string name="forward_rule_sim_default">SIM mặc định</string>
+    <string name="forward_rule_sim_label">SIM: %1$s</string>
+    <string name="scheduled_edit_add_attachment">Thêm tệp đính kèm</string>
+    <string name="scheduled_edit_remove_attachment">Xóa tệp đính kèm</string>
+    <string name="scheduled_attachment_failed">Không thể thêm tệp đính kèm</string>
+    <string name="chat_folders_title">Thư mục trò chuyện</string>
+    <string name="chat_folders_summary">Tạo các thư mục và thiết lập thứ tự của chúng. Chỉ định cuộc trò chuyện trong Tùy chỉnh cuộc trò chuyện hoặc từ chế độ lựa chọn.</string>
+    <string name="chat_folders_empty">Chưa có thư mục nào</string>
+    <string name="chat_folder_rename_title">Đổi tên thư mục</string>
+    <string name="chat_folder_move_up">Di chuyển lên</string>
+    <string name="chat_folder_move_down">Di chuyển xuống</string>
+    <string name="chat_folder_edit">Đổi tên</string>
+    <string name="conversations_move_to_folder">Di chuyển đến thư mục</string>
+    <string name="settings_chat_folders_title">Thư mục trò chuyện</string>
+    <string name="settings_chat_folders_summary">Tạo, đổi tên và sắp xếp các thư mục</string>
+    <string name="settings_auto_compress_title">Nén ảnh MMS cũ</string>
+    <string name="settings_auto_compress_summary">Mỗi ngày một lần, mã hóa lại ảnh trong MMS cũ hơn 30 ngày dưới dạng JPEG nhỏ hơn</string>
+    <string name="storage_chat_photos">Ảnh: %1$d · %2$s (có thể nén)</string>
 </resources>

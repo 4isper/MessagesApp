@@ -637,4 +637,26 @@
     <string name="storage_compress_done">%1$d argazki konprimitu dira, %2$s gorde dira</string>
     <string name="storage_compress_nothing">Ez da argazkirik behar konpresiorik</string>
     <string name="storage_compress_failed">Ezin izan dira argazkiak konprimitu</string>
+    <string name="export_settings_only_title">Ezarpenak eta arauak soilik</string>
+    <string name="export_settings_only_summary">Esportatu ezarpenak, txantiloiak, arauak, karpetak eta txat estiloak mezurik gabe (JSON soilik)</string>
+    <string name="forward_rule_sim_title">Bidali SIMetik</string>
+    <string name="forward_rule_sim_incoming">Sarrerako SIMa</string>
+    <string name="forward_rule_sim_default">SIM lehenetsia</string>
+    <string name="forward_rule_sim_label">SIM: %1$s</string>
+    <string name="scheduled_edit_add_attachment">Gehitu eranskina</string>
+    <string name="scheduled_edit_remove_attachment">Kendu eranskina</string>
+    <string name="scheduled_attachment_failed">Ezin izan da eranskina gehitu</string>
+    <string name="chat_folders_title">Txat karpetak</string>
+    <string name="chat_folders_summary">Sortu karpetak eta ezarri haien ordena. Esleitu txatak Pertsonalizatu txata edo hautaketa modutik.</string>
+    <string name="chat_folders_empty">Oraindik ez dago karpetarik</string>
+    <string name="chat_folder_rename_title">Karpeta izena aldatu</string>
+    <string name="chat_folder_move_up">Gora</string>
+    <string name="chat_folder_move_down">Mugitu behera</string>
+    <string name="chat_folder_edit">Aldatu izena</string>
+    <string name="conversations_move_to_folder">Mugitu karpetara</string>
+    <string name="settings_chat_folders_title">Txat karpetak</string>
+    <string name="settings_chat_folders_summary">Sortu, izena aldatu eta ordenatu karpetak</string>
+    <string name="settings_auto_compress_title">Konprimitu MMS argazki zaharrak</string>
+    <string name="settings_auto_compress_summary">Egunean behin, berriro kodetu argazkiak 30 egun baino zaharragoak diren MMS batean JPEG txikiago gisa</string>
+    <string name="storage_chat_photos">Argazkiak: %1$d · %2$s (konprimitu daitezke)</string>
 </resources>

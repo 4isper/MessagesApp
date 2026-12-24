@@ -34,6 +34,7 @@ import com.m4isper.messagesapp.presentation.blocked.BlockedScreen
 import com.m4isper.messagesapp.presentation.chat.ChatScreen
 import com.m4isper.messagesapp.presentation.conversations.ConversationsScreen
 import com.m4isper.messagesapp.presentation.export.ExportScreen
+import com.m4isper.messagesapp.presentation.folders.ChatFoldersScreen
 import com.m4isper.messagesapp.presentation.forward.ForwardRulesScreen
 import com.m4isper.messagesapp.presentation.intent.StartAction
 import com.m4isper.messagesapp.presentation.intent.StartRequest
@@ -65,6 +66,9 @@ data object ArchiveRulesKey : NavKey
 
 @Serializable
 data object ForwardRulesKey : NavKey
+
+@Serializable
+data object ChatFoldersKey : NavKey
 
 @Serializable
 data object LockedKey : NavKey
@@ -432,6 +436,7 @@ fun MessagesNavHost(
                             onSpamClicked = { backStack.add(SpamKey) },
                             onArchiveRulesClicked = { backStack.add(ArchiveRulesKey) },
                             onForwardRulesClicked = { backStack.add(ForwardRulesKey) },
+                            onChatFoldersClicked = { backStack.add(ChatFoldersKey) },
                             onExportClicked = { backStack.add(ExportKey()) },
                             onStorageClicked = { backStack.add(StorageKey) },
                         )
@@ -485,6 +490,14 @@ fun MessagesNavHost(
                         metadata = ListDetailSceneStrategy.detailPane(sceneKey = SCENE_CONVERSATIONS),
                     ) {
                         ArchiveRulesScreen(
+                            onBack = dropUnlessResumed { backStack.removeLastOrNull() },
+                            showBackButton = !isMediumOrWider,
+                        )
+                    }
+                    entry<ChatFoldersKey>(
+                        metadata = ListDetailSceneStrategy.detailPane(sceneKey = SCENE_CONVERSATIONS),
+                    ) {
+                        ChatFoldersScreen(
                             onBack = dropUnlessResumed { backStack.removeLastOrNull() },
                             showBackButton = !isMediumOrWider,
                         )

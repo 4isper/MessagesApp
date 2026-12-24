@@ -1,10 +1,14 @@
 package com.m4isper.messagesapp.domain
 
+import com.m4isper.messagesapp.domain.backup.BackupChatStyle
 import com.m4isper.messagesapp.domain.backup.BackupPreferences
 import com.m4isper.messagesapp.domain.backup.parseBackupFile
 import com.m4isper.messagesapp.domain.model.AccentColor
 import com.m4isper.messagesapp.domain.model.ArchiveRules
+import com.m4isper.messagesapp.domain.model.ChatFolder
 import com.m4isper.messagesapp.domain.model.ChatTextSize
+import com.m4isper.messagesapp.domain.model.ForwardRule
+import com.m4isper.messagesapp.domain.model.ForwardSimChoice
 import com.m4isper.messagesapp.domain.model.MessageTemplate
 import com.m4isper.messagesapp.domain.model.MmsQuality
 import com.m4isper.messagesapp.domain.model.SpamRules
@@ -34,6 +38,7 @@ class BackupPreferencesTest {
             quietHoursStartMinutes = 23 * 60,
             quietHoursEndMinutes = 7 * 60,
             mmsQuality = MmsQuality.HIGH,
+            autoCompressOldMmsPhotos = true,
             autoReplyEnabled = true,
             autoReplyText = "Занят \"важно\"\nстрока",
             autoReplyStartMinutes = 9 * 60,
@@ -47,6 +52,34 @@ class BackupPreferencesTest {
             spamRules = SpamRules(filterUnknownSenders = true, keywords = setOf("кредит"), patterns = setOf("900")),
             archiveRules = ArchiveRules(keywords = setOf("акция"), patterns = setOf("+7999*")),
             blockedKeywords = setOf("стоп", "реклама"),
+            forwardRules =
+                listOf(
+                    ForwardRule(
+                        id = "r1",
+                        sourcePattern = "+7999*",
+                        keyword = "код",
+                        target = "+79990005555",
+                        enabled = false,
+                        simChoice = ForwardSimChoice.DEFAULT,
+                    ),
+                ),
+            chatFolders = listOf(ChatFolder("f1", "Семья")),
+            chatStyles =
+                listOf(
+                    BackupChatStyle(
+                        address = "+79990001122",
+                        title = "Анна «Лето»",
+                        note = "Заметка\nстрока",
+                        colorIndex = 3,
+                        pinned = true,
+                        muted = true,
+                        soundUri = "content://media/ringtone/1",
+                        vibrationOff = true,
+                        autoReplyOff = true,
+                        hidePreview = true,
+                        folder = "Семья",
+                    ),
+                ),
         )
 
     @Test

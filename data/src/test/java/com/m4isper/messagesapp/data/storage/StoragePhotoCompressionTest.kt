@@ -98,6 +98,48 @@ class StoragePhotoCompressionTest {
     }
 
     @Test
+    fun `cutoff limits compression to mms older than the given moment`() {
+        val original = gradientPng()
+        shadowOf(resolver).registerInputStream(
+            Uri.parse("content://mms/part/101"),
+            ByteArrayInputStream(original),
+        )
+        val newPartUri = Uri.parse("content://mms/part/200")
+        shadowOf(resolver).registerOutputStream(newPartUri, ByteArrayOutputStream())
+        provider.onQuery = { call ->
+            when (call.uri.toString()) {
+                "content://mms/part" ->
+                    cursorOf(
+                        listOf("_id", "mid", "ct", "name", "cl", "cid"),
+                        mapOf("_id" to 101L, "mid" to 5L, "ct" to "image/png", "name" to "old.png"),
+                        mapOf("_id" to 102L, "mid" to 6L, "ct" to "image/png", "name" to "new.png"),
+                    )
+                "content://mms" ->
+                    cursorOf(
+                        listOf("_id", "date"),
+                        mapOf("_id" to 5L, "date" to 1_000_000L),
+                        mapOf("_id" to 6L, "date" to 9_000_000L),
+                    )
+                else -> null
+            }
+        }
+        provider.onInsert = { uri, _ -> if (uri.toString() == "content://mms/5/part") newPartUri else null }
+        provider.onDelete = { 1 }
+
+        val result = source.compressMmsPhotos(MmsQuality.ECONOMY)
+
+        assertEquals(1, result.compressed)
+        assertEquals(listOf("content://mms/part/101"), provider.deletes.map { it.uri.toString() })
+        assertEquals(
+            "content://mms/5/part",
+            provider.inserts
+                .single()
+                .uri
+                .toString(),
+        )
+    }
+
+    @Test
     fun `tiny photos are skipped without touching provider`() {
         shadowOf(resolver).registerInputStream(
             Uri.parse("content://mms/part/101"),

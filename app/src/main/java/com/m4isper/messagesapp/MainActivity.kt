@@ -39,6 +39,7 @@ import com.m4isper.messagesapp.presentation.intent.StartRequest
 import com.m4isper.messagesapp.presentation.intent.startActionOf
 import com.m4isper.messagesapp.presentation.navigation.MessagesNavHost
 import com.m4isper.messagesapp.presentation.retention.RetentionAlarmScheduler
+import com.m4isper.messagesapp.presentation.scheduled.ScheduledAttachmentFiles
 import com.m4isper.messagesapp.presentation.security.AppLockScreen
 import com.m4isper.messagesapp.presentation.security.LockOnBackground
 import com.m4isper.messagesapp.presentation.security.SecureWindowEffect
@@ -104,6 +105,7 @@ class MainActivity : ComponentActivity() {
             val graph = (application as MessagesApplication).appGraph
             runCatching { graph.retentionCleaner.clean() }
             runCatching { graph.pruneOrphanChatData() }
+            runCatching { pruneScheduledAttachmentFiles(graph, application) }
         }
         // Превью виджета для списка виджетов: не чаще раза в час, вне критического пути.
         WidgetPreviews.publishIfStale(this)
@@ -264,4 +266,16 @@ class MainActivity : ComponentActivity() {
         requestCounter += 1
         startRequests.value = StartRequest(id = requestCounter, action = startActionOf(intent))
     }
+}
+
+/** Удаляет файлы вложений отложенных MMS, на которые больше не ссылается расписание. */
+private suspend fun pruneScheduledAttachmentFiles(
+    graph: AppGraph,
+    context: Context,
+) {
+    val active =
+        graph.observeScheduledMessages().first().associate { message ->
+            message.id to message.attachments.map { attachment -> attachment.filePath }.toSet()
+        }
+    ScheduledAttachmentFiles(context).pruneOrphans(active)
 }

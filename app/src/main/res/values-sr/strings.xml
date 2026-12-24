@@ -637,4 +637,26 @@
     <string name="storage_compress_done">Компресовано је %1$d слика, сачувано %2$s</string>
     <string name="storage_compress_nothing">Компресија није потребна за фотографије</string>
     <string name="storage_compress_failed">Није могуће компримовати фотографије</string>
+    <string name="export_settings_only_title">Само подешавања и правила</string>
+    <string name="export_settings_only_summary">Извезите подешавања, шаблоне, правила, фасцикле и стилове ћаскања без порука (само ЈСОН)</string>
+    <string name="forward_rule_sim_title">Пошаљите са СИМ картице</string>
+    <string name="forward_rule_sim_incoming">Долазни СИМ</string>
+    <string name="forward_rule_sim_default">Дефаулт СИМ</string>
+    <string name="forward_rule_sim_label">СИМ: %1$s</string>
+    <string name="scheduled_edit_add_attachment">Додајте прилог</string>
+    <string name="scheduled_edit_remove_attachment">Уклоните прилог</string>
+    <string name="scheduled_attachment_failed">Није могуће додати прилог</string>
+    <string name="chat_folders_title">Фасцикле за ћаскање</string>
+    <string name="chat_folders_summary">Креирајте фасцикле и поставите њихов редослед. Доделите ћаскања у Прилагоди ћаскање или из режима избора.</string>
+    <string name="chat_folders_empty">Још нема фолдера</string>
+    <string name="chat_folder_rename_title">Преименуј фасциклу</string>
+    <string name="chat_folder_move_up">Помери се горе</string>
+    <string name="chat_folder_move_down">Помери се доле</string>
+    <string name="chat_folder_edit">Преименуј</string>
+    <string name="conversations_move_to_folder">Премести у фасциклу</string>
+    <string name="settings_chat_folders_title">Фасцикле за ћаскање</string>
+    <string name="settings_chat_folders_summary">Креирајте, преименујте и наручите фасцикле</string>
+    <string name="settings_auto_compress_title">Компресујте старе ММС фотографије</string>
+    <string name="settings_auto_compress_summary">Једном дневно поново кодирајте фотографије у ММС-у старије од 30 дана у мање ЈПЕГ датотеке</string>
+    <string name="storage_chat_photos">Фотографије: %1$d · %2$s (могу да се компримују)</string>
 </resources>

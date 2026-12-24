@@ -637,4 +637,26 @@
     <string name="storage_compress_done">Komprimerade %1$d foton, sparade %2$s</string>
     <string name="storage_compress_nothing">Inga bilder behövs komprimering</string>
     <string name="storage_compress_failed">Det gick inte att komprimera foton</string>
+    <string name="export_settings_only_title">Endast inställningar och regler</string>
+    <string name="export_settings_only_summary">Exportera inställningar, mallar, regler, mappar och chattstilar utan meddelanden (endast JSON)</string>
+    <string name="forward_rule_sim_title">Skicka från SIM</string>
+    <string name="forward_rule_sim_incoming">Inkommande SIM</string>
+    <string name="forward_rule_sim_default">Standard SIM</string>
+    <string name="forward_rule_sim_label">SIM: %1$s</string>
+    <string name="scheduled_edit_add_attachment">Lägg till bilaga</string>
+    <string name="scheduled_edit_remove_attachment">Ta bort bilagan</string>
+    <string name="scheduled_attachment_failed">Det gick inte att lägga till bilagan</string>
+    <string name="chat_folders_title">Chattmappar</string>
+    <string name="chat_folders_summary">Skapa mappar och ställ in deras ordning. Tilldela chattar i Anpassa chatt eller från urvalsläge.</string>
+    <string name="chat_folders_empty">Inga mappar ännu</string>
+    <string name="chat_folder_rename_title">Byt namn på mapp</string>
+    <string name="chat_folder_move_up">Flytta upp</string>
+    <string name="chat_folder_move_down">Flytta ner</string>
+    <string name="chat_folder_edit">Döpa om</string>
+    <string name="conversations_move_to_folder">Flytta till mapp</string>
+    <string name="settings_chat_folders_title">Chattmappar</string>
+    <string name="settings_chat_folders_summary">Skapa, byt namn på och beställ mappar</string>
+    <string name="settings_auto_compress_title">Komprimera gamla MMS-bilder</string>
+    <string name="settings_auto_compress_summary">En gång om dagen, koda om foton i MMS äldre än 30 dagar som mindre JPEG</string>
+    <string name="storage_chat_photos">Foton: %1$d · %2$s (kan komprimeras)</string>
 </resources>

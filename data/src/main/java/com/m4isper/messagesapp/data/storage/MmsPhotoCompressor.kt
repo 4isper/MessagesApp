@@ -41,11 +41,15 @@ internal class MmsPhotoCompressor(
         data object Failed : PhotoOutcome
     }
 
-    fun compress(quality: MmsQuality): PhotoCompressionResult {
+    fun compress(
+        quality: MmsQuality,
+        olderThanMillis: Long? = null,
+    ): PhotoCompressionResult {
+        val oldIds = olderThanMillis?.let(::oldMmsIds)
         var compressed = 0
         var savedBytes = 0L
         var failed = 0
-        imageParts().forEach { part ->
+        imageParts(oldIds).forEach { part ->
             when (val outcome = compressPart(part, quality)) {
                 is PhotoOutcome.Saved -> {
                     compressed++
@@ -58,19 +62,21 @@ internal class MmsPhotoCompressor(
         return PhotoCompressionResult(compressed = compressed, savedBytes = savedBytes, failed = failed)
     }
 
-    private fun imageParts(): List<ImagePart> {
+    private fun imageParts(mmsIds: Set<Long>?): List<ImagePart> {
         val parts = mutableListOf<ImagePart>()
         querySafely(
             SmsUris.MMS_PART,
             arrayOf(SmsColumns.ID, PART_MID, PART_CT, PART_NAME, PART_CL, PART_CID),
         ) { cursor ->
             while (cursor.moveToNext()) {
+                val mmsId = cursor.getLong(COL_MID)
                 val contentType = cursor.getString(COL_CT).orEmpty()
-                if (contentType.startsWith("image/")) {
+                val matches = contentType.startsWith("image/") && (mmsIds == null || mmsId in mmsIds)
+                if (matches) {
                     parts +=
                         ImagePart(
                             id = cursor.getLong(COL_ID),
-                            mmsId = cursor.getLong(COL_MID),
+                            mmsId = mmsId,
                             name = cursor.getString(COL_NAME).orEmpty(),
                             contentLocation = cursor.getString(COL_CL).orEmpty(),
                             contentId = cursor.getString(COL_CID).orEmpty(),
@@ -79,6 +85,20 @@ internal class MmsPhotoCompressor(
             }
         }
         return parts
+    }
+
+    /** id MMS старше порога: дата в провайдере хранится в секундах эпохи. */
+    private fun oldMmsIds(cutoffMillis: Long): Set<Long> {
+        val ids = mutableSetOf<Long>()
+        runCatching {
+            resolver.query(SmsUris.MMS, arrayOf(SmsColumns.ID, COLUMN_DATE), null, null, null)?.use { cursor ->
+                while (cursor.moveToNext()) {
+                    val dateSeconds = cursor.getLong(1)
+                    if (dateSeconds > 0 && dateSeconds * MILLIS_PER_SECOND <= cutoffMillis) ids += cursor.getLong(0)
+                }
+            }
+        }
+        return ids
     }
 
     private fun compressPart(
@@ -174,6 +194,8 @@ internal class MmsPhotoCompressor(
         const val COL_NAME = 3
         const val COL_CL = 4
         const val COL_CID = 5
+        const val COLUMN_DATE = "date"
+        const val MILLIS_PER_SECOND = 1000L
         const val PART_MID = "mid"
         const val PART_CT = "ct"
         const val PART_NAME = "name"

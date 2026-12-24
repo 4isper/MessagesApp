@@ -31,6 +31,7 @@ import com.m4isper.messagesapp.domain.usecase.SetAppLockUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAutoBackupFolderUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAutoBackupIntervalUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAutoBackupPasswordUseCase
+import com.m4isper.messagesapp.domain.usecase.SetAutoCompressOldMmsPhotosUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAutoDeleteOtpUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAutoReplyUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAutoRetryFailedUseCase
@@ -103,6 +104,7 @@ class SettingsViewModel(
     private val setSwipeEndActionUseCase: SetSwipeEndActionUseCase,
     private val setChatTextSizeUseCase: SetChatTextSizeUseCase,
     private val setMmsQualityUseCase: SetMmsQualityUseCase,
+    private val setAutoCompressOldMmsPhotosUseCase: SetAutoCompressOldMmsPhotosUseCase,
     private val setRetentionDaysUseCase: SetRetentionDaysUseCase,
     private val setAutoDeleteOtpUseCase: SetAutoDeleteOtpUseCase,
     private val setAutoBackupIntervalUseCase: SetAutoBackupIntervalUseCase,
@@ -251,6 +253,11 @@ class SettingsViewModel(
 
     fun setMmsQuality(quality: MmsQuality) {
         viewModelScope.launch { setMmsQualityUseCase(quality) }
+    }
+
+    /** Автоматическое ежедневное сжатие фото MMS старше 30 дней. */
+    fun setAutoCompressOldMmsPhotos(enabled: Boolean) {
+        viewModelScope.launch { setAutoCompressOldMmsPhotosUseCase(enabled) }
     }
 
     fun setRetentionDays(days: Int) {

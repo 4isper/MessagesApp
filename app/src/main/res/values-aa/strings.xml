@@ -637,4 +637,26 @@
     <string name="storage_compress_done">axmuumeh %1$d muucitte, daanimte %2$s</string>
     <string name="storage_compress_nothing">uli muucitte axmuumuk mafaxximta</string>
     <string name="storage_compress_failed">muucitte axmuumem maduuda</string>
+    <string name="export_settings_only_title">farmoomaa kee madqooqi dubuk</string>
+    <string name="export_settings_only_summary">iroh ruubi farmooma, abnissoosa, madqooqi, cibtittee kee walal maagaxxi farmo sinnim ( JSON dubuk)</string>
+    <string name="forward_rule_sim_title">SIM fanah ruuba</string>
+    <string name="forward_rule_sim_incoming">tamaate SIM</string>
+    <string name="forward_rule_sim_default">sugte SIM</string>
+    <string name="forward_rule_sim_label">SIM: %1$s</string>
+    <string name="scheduled_edit_add_attachment">xakab edde osis</string>
+    <string name="scheduled_edit_remove_attachment">xakabuh edde kala</string>
+    <string name="scheduled_attachment_failed">xakab ossam maduuda</string>
+    <string name="chat_folders_title">Walal cibtitte</string>
+    <string name="chat_folders_summary">cibtitte hadlaanam kee ken yaakumik ciggil massoosaanama. mixxaagos walal massos walal akkek meexoh caalatak.</string>
+    <string name="chat_folders_empty">Uxih cibtitte matan</string>
+    <string name="chat_folder_rename_title">Cibti migaq milaag</string>
+    <string name="chat_folder_move_up">dagah esgey</string>
+    <string name="chat_folder_move_down">Gubaak esgey</string>
+    <string name="chat_folder_edit">Migaq milaag</string>
+    <string name="conversations_move_to_folder">Folxer fan esgey</string>
+    <string name="settings_chat_folders_title">Walal cibtitte</string>
+    <string name="settings_chat_folders_summary">Bicisaay, migaq milaagaay, cibtitte massoosa</string>
+    <string name="settings_auto_compress_title">raage MMS muucitte axmuumuk</string>
+    <string name="settings_auto_compress_summary">Ayrol inki adda, 30 ayrok dagah yan MMS addat tan muucitte qunxa JPEGs</string>
+    <string name="storage_chat_photos">muucitte: %1$d · %2$s (axmuumum duudah)</string>
 </resources>

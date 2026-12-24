@@ -637,4 +637,26 @@
     <string name="storage_compress_done">تم ضغط %1$d من الصور، وتم حفظ %2$s</string>
     <string name="storage_compress_nothing">لا توجد حاجة لضغط الصور</string>
     <string name="storage_compress_failed">لا يمكن ضغط الصور</string>
+    <string name="export_settings_only_title">الإعدادات والقواعد فقط</string>
+    <string name="export_settings_only_summary">Export settings, templates, rules, folders and chat styles without messages (JSON only)</string>
+    <string name="forward_rule_sim_title">إرسال من SIM</string>
+    <string name="forward_rule_sim_incoming">بطاقة SIM الواردة</string>
+    <string name="forward_rule_sim_default">بطاقة SIM الافتراضية</string>
+    <string name="forward_rule_sim_label">شريحة الاتصال: %1$s</string>
+    <string name="scheduled_edit_add_attachment">إضافة مرفق</string>
+    <string name="scheduled_edit_remove_attachment">إزالة المرفق</string>
+    <string name="scheduled_attachment_failed">لا يمكن إضافة المرفق</string>
+    <string name="chat_folders_title">مجلدات الدردشة</string>
+    <string name="chat_folders_summary">إنشاء المجلدات وضبط ترتيبها. Assign chats in Customize chat or from selection mode.</string>
+    <string name="chat_folders_empty">لا توجد مجلدات حتى الآن</string>
+    <string name="chat_folder_rename_title">إعادة تسمية المجلد</string>
+    <string name="chat_folder_move_up">تحرك للأعلى</string>
+    <string name="chat_folder_move_down">تحرك للأسفل</string>
+    <string name="chat_folder_edit">إعادة تسمية</string>
+    <string name="conversations_move_to_folder">الانتقال إلى المجلد</string>
+    <string name="settings_chat_folders_title">مجلدات الدردشة</string>
+    <string name="settings_chat_folders_summary">إنشاء المجلدات وإعادة تسميتها وترتيبها</string>
+    <string name="settings_auto_compress_title">ضغط صور رسائل الوسائط المتعددة القديمة</string>
+    <string name="settings_auto_compress_summary">Once a day, re-encode photos in MMS older than 30 days as smaller JPEGs</string>
+    <string name="storage_chat_photos">الصور: %1$d · %2$s (يمكن ضغطها)</string>
 </resources>

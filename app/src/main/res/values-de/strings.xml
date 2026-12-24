@@ -637,4 +637,26 @@
     <string name="storage_compress_done">%1$d Fotos komprimiert, %2$s gespeichert</string>
     <string name="storage_compress_nothing">Es ist keine Komprimierung der Fotos erforderlich</string>
     <string name="storage_compress_failed">Fotos konnten nicht komprimiert werden</string>
+    <string name="export_settings_only_title">Nur Einstellungen und Regeln</string>
+    <string name="export_settings_only_summary">Exportieren Sie Einstellungen, Vorlagen, Regeln, Ordner und Chat-Stile ohne Nachrichten (nur JSON)</string>
+    <string name="forward_rule_sim_title">Von SIM senden</string>
+    <string name="forward_rule_sim_incoming">Eingehende SIM-Karte</string>
+    <string name="forward_rule_sim_default">Standard-SIM</string>
+    <string name="forward_rule_sim_label">SIM: %1$s</string>
+    <string name="scheduled_edit_add_attachment">Anhang hinzufügen</string>
+    <string name="scheduled_edit_remove_attachment">Anhang entfernen</string>
+    <string name="scheduled_attachment_failed">Anhang konnte nicht hinzugefügt werden</string>
+    <string name="chat_folders_title">Chat-Ordner</string>
+    <string name="chat_folders_summary">Erstellen Sie Ordner und legen Sie deren Reihenfolge fest. Weisen Sie Chats im Chat anpassen oder im Auswahlmodus zu.</string>
+    <string name="chat_folders_empty">Noch keine Ordner</string>
+    <string name="chat_folder_rename_title">Ordner umbenennen</string>
+    <string name="chat_folder_move_up">Bewegen Sie sich nach oben</string>
+    <string name="chat_folder_move_down">Bewegen Sie sich nach unten</string>
+    <string name="chat_folder_edit">Umbenennen</string>
+    <string name="conversations_move_to_folder">In Ordner verschieben</string>
+    <string name="settings_chat_folders_title">Chat-Ordner</string>
+    <string name="settings_chat_folders_summary">Ordner erstellen, umbenennen und ordnen</string>
+    <string name="settings_auto_compress_title">Komprimieren Sie alte MMS-Fotos</string>
+    <string name="settings_auto_compress_summary">Kodieren Sie Fotos in MMS, die älter als 30 Tage sind, einmal täglich als kleinere JPEGs neu</string>
+    <string name="storage_chat_photos">Fotos: %1$d · %2$s (kann komprimiert werden)</string>
 </resources>

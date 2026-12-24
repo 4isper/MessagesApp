@@ -637,4 +637,26 @@
     <string name="storage_compress_done">Pig-compress an %1$d na mga retrato, na-save an %2$s</string>
     <string name="storage_compress_nothing">Mayo nin mga retrato na kaipuhan na i-compress</string>
     <string name="storage_compress_failed">Dai kayang i-compress an mga retrato</string>
+    <string name="export_settings_only_title">Mga setting asin patakaran sana</string>
+    <string name="export_settings_only_summary">I-export an mga setting, template, mga patakaran, mga folder asin mga estilo nin chat na mayong mga mensahe (JSON sana)</string>
+    <string name="forward_rule_sim_title">Magpadara hale sa SIM</string>
+    <string name="forward_rule_sim_incoming">Nag-aabot na SIM</string>
+    <string name="forward_rule_sim_default">Default na SIM</string>
+    <string name="forward_rule_sim_label">SIM: %1$s</string>
+    <string name="scheduled_edit_add_attachment">Magdagdag nin kalakip</string>
+    <string name="scheduled_edit_remove_attachment">Haleon an kalakip</string>
+    <string name="scheduled_attachment_failed">Dai nakadagdag nin attachment</string>
+    <string name="chat_folders_title">Mga folder nin chat</string>
+    <string name="chat_folders_summary">Maggibo nin mga folder asin ibugtak an saindang pagkasunod-sunod. Magtao nin mga chat sa Customize chat o gikan sa selection mode.</string>
+    <string name="chat_folders_empty">Mayo pang mga folder</string>
+    <string name="chat_folder_rename_title">Baguhon an pangaran kan folder</string>
+    <string name="chat_folder_move_up">Mag-itaas</string>
+    <string name="chat_folder_move_down">Magbaba</string>
+    <string name="chat_folder_edit">Ibago an pangaran</string>
+    <string name="conversations_move_to_folder">Ibalyo sa folder</string>
+    <string name="settings_chat_folders_title">Mga folder nin chat</string>
+    <string name="settings_chat_folders_summary">Magmukna, magbago nin pangaran asin mag-order nin mga folder</string>
+    <string name="settings_auto_compress_title">I-compress an mga lumang MMS na retrato</string>
+    <string name="settings_auto_compress_summary">Sarong beses kada aldaw, i-encode giraray an mga retrato sa MMS na mas gurang pa sa 30 aldaw bilang mas saradit na JPEG</string>
+    <string name="storage_chat_photos">Mga retrato: %1$d · %2$s (pwedeng i-compress)</string>
 </resources>

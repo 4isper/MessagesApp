@@ -3,10 +3,15 @@ package com.m4isper.messagesapp.domain
 import com.m4isper.messagesapp.domain.conversations.matchingForwardRules
 import com.m4isper.messagesapp.domain.model.ForwardRule
 import com.m4isper.messagesapp.domain.model.ForwardRules
+import com.m4isper.messagesapp.domain.model.ForwardSimChoice
 import com.m4isper.messagesapp.domain.model.Message
+import com.m4isper.messagesapp.domain.model.MmsAttachmentDraft
+import com.m4isper.messagesapp.domain.model.MmsSendOutcome
+import com.m4isper.messagesapp.domain.model.MmsSendRequest
 import com.m4isper.messagesapp.domain.model.SendMessageResult
 import com.m4isper.messagesapp.domain.repository.ForwardRulesStore
 import com.m4isper.messagesapp.domain.repository.MessageSender
+import com.m4isper.messagesapp.domain.repository.MmsSender
 import com.m4isper.messagesapp.domain.usecase.ForwardIncomingUseCase
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -46,6 +51,43 @@ class ForwardRulesTest {
         ): SendMessageResult = result
     }
 
+    private class FakeMmsSender : MmsSender {
+        data class SentCall(
+            val addresses: List<String>,
+            val body: String,
+            val subject: String,
+            val attachments: List<MmsAttachmentDraft>,
+            val subscriptionId: Int?,
+        )
+
+        val sent = mutableListOf<SentCall>()
+
+        override suspend fun send(
+            threadId: Long?,
+            addresses: List<String>,
+            body: String,
+            subject: String,
+            attachments: List<MmsAttachmentDraft>,
+            subscriptionId: Int?,
+        ): SendMessageResult {
+            sent += SentCall(addresses, body, subject, attachments, subscriptionId)
+            return SendMessageResult.Queued(1L)
+        }
+
+        override suspend fun resend(
+            message: Message,
+            subscriptionId: Int?,
+        ): SendMessageResult = SendMessageResult.Queued(message.threadId)
+
+        override suspend fun dispatch(request: MmsSendRequest): Boolean = true
+
+        override suspend fun completeSend(
+            request: MmsSendRequest,
+            resultCode: Int,
+            systemRowUri: String?,
+        ): MmsSendOutcome = MmsSendOutcome.SENT
+    }
+
     private val rules =
         ForwardRules(
             listOf(
@@ -74,7 +116,7 @@ class ForwardRulesTest {
         runTest {
             val store = FakeStore().apply { state.value = rules }
             val sender = FakeSender()
-            val useCase = ForwardIncomingUseCase(store, sender)
+            val useCase = ForwardIncomingUseCase(store, sender, FakeMmsSender())
 
             val forwarded = useCase("+79990001122", "Привет", subscriptionId = 2)
 
@@ -94,7 +136,7 @@ class ForwardRulesTest {
                 )
             val store = FakeStore().apply { state.value = duplicateRules }
             val sender = FakeSender()
-            val useCase = ForwardIncomingUseCase(store, sender)
+            val useCase = ForwardIncomingUseCase(store, sender, FakeMmsSender())
 
             assertEquals(1, useCase("+79990001122", "Код 42"))
             assertEquals(1, sender.sent.size)
@@ -102,5 +144,82 @@ class ForwardRulesTest {
             sender.result = SendMessageResult.Rejected(com.m4isper.messagesapp.domain.model.SendFailureReason.FAILED)
             assertEquals(0, useCase("+79990001122", "Код 42"))
             assertEquals(2, sender.sent.size)
+        }
+
+    @Test
+    fun `disabled rule is skipped and default sim choice sends without incoming subscription`() =
+        runTest {
+            val mixed =
+                ForwardRules(
+                    listOf(
+                        ForwardRule(id = "off", keyword = "код", target = "+79990005555", enabled = false),
+                        ForwardRule(
+                            id = "default",
+                            keyword = "код",
+                            target = "+79990006666",
+                            simChoice = ForwardSimChoice.DEFAULT,
+                        ),
+                        ForwardRule(
+                            id = "incoming",
+                            keyword = "код",
+                            target = "+79990007777",
+                            simChoice = ForwardSimChoice.INCOMING,
+                        ),
+                    ),
+                )
+            val store = FakeStore().apply { state.value = mixed }
+            val sender = FakeSender()
+            val useCase = ForwardIncomingUseCase(store, sender, FakeMmsSender())
+
+            assertEquals(2, useCase("+79990001122", "Код 42", subscriptionId = 2))
+
+            assertEquals(listOf("+79990006666", "+79990007777"), sender.sent.map { it.first })
+            assertEquals(listOf<Int?>(null, 2), sender.sent.map { it.third })
+        }
+
+    @Test
+    fun `mms attachments are forwarded as mms with subject and the rule sim`() =
+        runTest {
+            val store =
+                FakeStore().apply {
+                    state.value =
+                        ForwardRules(
+                            listOf(
+                                ForwardRule(
+                                    id = "photos",
+                                    keyword = "фото",
+                                    target = "+79990005555",
+                                    simChoice = ForwardSimChoice.DEFAULT,
+                                ),
+                            ),
+                        )
+                }
+            val sender = FakeSender()
+            val mmsSender = FakeMmsSender()
+            val useCase = ForwardIncomingUseCase(store, sender, mmsSender)
+            val attachment = MmsAttachmentDraft("image/jpeg", "photo.jpg", byteArrayOf(1, 2, 3))
+
+            val forwarded =
+                useCase(
+                    address = "+79990001122",
+                    body = "Смотри фото",
+                    subscriptionId = 2,
+                    subject = "Тема",
+                    attachments = listOf(attachment),
+                )
+
+            assertEquals(1, forwarded)
+            assertTrue(sender.sent.isEmpty())
+            val call = mmsSender.sent.single()
+            assertEquals(listOf("+79990005555"), call.addresses)
+            assertEquals("Смотри фото", call.body)
+            assertEquals("Тема", call.subject)
+            assertEquals(null, call.subscriptionId)
+            assertTrue(
+                call.attachments
+                    .single()
+                    .data
+                    .contentEquals(byteArrayOf(1, 2, 3)),
+            )
         }
 }

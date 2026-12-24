@@ -637,4 +637,26 @@
     <string name="storage_compress_done">%1$d llun cywasgedig, cadw %2$s</string>
     <string name="storage_compress_nothing">Nid oedd angen cywasgu lluniau</string>
     <string name="storage_compress_failed">Methu cywasgu lluniau</string>
+    <string name="export_settings_only_title">Gosodiadau a rheolau yn unig</string>
+    <string name="export_settings_only_summary">Allforio gosodiadau, templedi, rheolau, ffolderi ac arddulliau sgwrsio heb negeseuon (JSON yn unig)</string>
+    <string name="forward_rule_sim_title">Anfon o SIM</string>
+    <string name="forward_rule_sim_incoming">SIM sy\'n dod i mewn</string>
+    <string name="forward_rule_sim_default">SIM diofyn</string>
+    <string name="forward_rule_sim_label">SIM: %1$s</string>
+    <string name="scheduled_edit_add_attachment">Ychwanegu atodiad</string>
+    <string name="scheduled_edit_remove_attachment">Dileu atodiad</string>
+    <string name="scheduled_attachment_failed">Methu ychwanegu atodiad</string>
+    <string name="chat_folders_title">Ffolderi sgwrsio</string>
+    <string name="chat_folders_summary">Creu ffolderi a gosod eu trefn. Neilltuo sgyrsiau yn Customize sgwrsio neu o\'r modd dewis.</string>
+    <string name="chat_folders_empty">Dim ffolderi eto</string>
+    <string name="chat_folder_rename_title">Ail-enwi ffolder</string>
+    <string name="chat_folder_move_up">Symud i fyny</string>
+    <string name="chat_folder_move_down">Symud i lawr</string>
+    <string name="chat_folder_edit">Ailenwi</string>
+    <string name="conversations_move_to_folder">Symud i ffolder</string>
+    <string name="settings_chat_folders_title">Ffolderi sgwrsio</string>
+    <string name="settings_chat_folders_summary">Creu, ailenwi ac archebu ffolderi</string>
+    <string name="settings_auto_compress_title">Cywasgu hen luniau MMS</string>
+    <string name="settings_auto_compress_summary">Unwaith y dydd, ail-amgodio lluniau mewn MMS sy\'n hŷn na 30 diwrnod fel JPEGs llai</string>
+    <string name="storage_chat_photos">Lluniau: %1$d · %2$s (gellir eu cywasgu)</string>
 </resources>

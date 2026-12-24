@@ -15,6 +15,10 @@ class BuildBackupJsonUseCase(
         val messages = repository.loadMessagesForBackup(threadIds)
         return buildBackupJson(messages, System.currentTimeMillis(), collectPreferences?.invoke())
     }
+
+    /** JSON только с настройками, правилами, папками и оформлением чатов, без сообщений. */
+    suspend fun buildPreferencesOnly(): String =
+        buildBackupJson(emptyList(), System.currentTimeMillis(), collectPreferences?.invoke())
 }
 
 fun buildBackupJson(

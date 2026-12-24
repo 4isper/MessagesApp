@@ -1,5 +1,6 @@
 package com.m4isper.messagesapp.presentation.forward
 
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -15,11 +16,13 @@ import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
@@ -35,6 +38,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.domain.model.ForwardRule
+import com.m4isper.messagesapp.domain.model.ForwardSimChoice
 import com.m4isper.messagesapp.ui.adaptive.ReadingColumn
 import com.m4isper.messagesapp.ui.components.ScreenTopBar
 import com.m4isper.messagesapp.ui.theme.LocalSpacing
@@ -85,7 +89,13 @@ fun ForwardRulesScreen(
                         modifier = Modifier.padding(horizontal = spacing.m, vertical = spacing.m),
                     )
                 } else {
-                    rules.forEach { rule -> ForwardRuleCard(rule = rule, onRemove = { viewModel.removeRule(rule.id) }) }
+                    rules.forEach { rule ->
+                        ForwardRuleCard(
+                            rule = rule,
+                            onToggle = { enabled -> viewModel.setEnabled(rule.id, enabled) },
+                            onRemove = { viewModel.removeRule(rule.id) },
+                        )
+                    }
                 }
                 Button(
                     onClick = { adding = true },
@@ -109,8 +119,8 @@ fun ForwardRulesScreen(
     }
     if (adding) {
         ForwardRuleDialog(
-            onSave = { mask, keyword, target ->
-                viewModel.addRule(mask, keyword, target)
+            onSave = { mask, keyword, target, simChoice ->
+                viewModel.addRule(mask, keyword, target, simChoice)
                 adding = false
             },
             onDismiss = { adding = false },
@@ -121,6 +131,7 @@ fun ForwardRulesScreen(
 @Composable
 private fun ForwardRuleCard(
     rule: ForwardRule,
+    onToggle: (Boolean) -> Unit,
     onRemove: () -> Unit,
 ) {
     val spacing = LocalSpacing.current
@@ -162,7 +173,23 @@ private fun ForwardRuleCard(
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis,
                 )
+                if (rule.simChoice == ForwardSimChoice.DEFAULT) {
+                    Text(
+                        text =
+                            stringResource(
+                                R.string.forward_rule_sim_label,
+                                stringResource(R.string.forward_rule_sim_default),
+                            ),
+                        style = MaterialTheme.typography.labelSmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
             }
+            Switch(
+                checked = rule.enabled,
+                onCheckedChange = onToggle,
+                modifier = Modifier.testTag("forward_rule_enabled"),
+            )
             IconButton(
                 onClick = onRemove,
                 modifier = Modifier.testTag("forward_rule_delete"),
@@ -179,13 +206,14 @@ private fun ForwardRuleCard(
 
 @Composable
 private fun ForwardRuleDialog(
-    onSave: (String, String, String) -> Unit,
+    onSave: (String, String, String, ForwardSimChoice) -> Unit,
     onDismiss: () -> Unit,
 ) {
     val spacing = LocalSpacing.current
     var source by remember { mutableStateOf("") }
     var keyword by remember { mutableStateOf("") }
     var target by remember { mutableStateOf("") }
+    var simChoice by remember { mutableStateOf(ForwardSimChoice.INCOMING) }
     val canSave = (source.isNotBlank() || keyword.isNotBlank()) && target.any(Char::isDigit)
     AlertDialog(
         onDismissRequest = onDismiss,
@@ -215,11 +243,36 @@ private fun ForwardRuleDialog(
                     singleLine = true,
                     modifier = Modifier.fillMaxWidth().testTag("forward_rule_target"),
                 )
+                Spacer(modifier = Modifier.heightIn(min = spacing.xs))
+                Text(
+                    text = stringResource(R.string.forward_rule_sim_title),
+                    style = MaterialTheme.typography.labelLarge,
+                )
+                Row(horizontalArrangement = Arrangement.spacedBy(spacing.xs)) {
+                    ForwardSimChoice.entries.forEach { choice ->
+                        FilterChip(
+                            selected = simChoice == choice,
+                            onClick = { simChoice = choice },
+                            label = {
+                                Text(
+                                    stringResource(
+                                        if (choice == ForwardSimChoice.INCOMING) {
+                                            R.string.forward_rule_sim_incoming
+                                        } else {
+                                            R.string.forward_rule_sim_default
+                                        },
+                                    ),
+                                )
+                            },
+                            modifier = Modifier.testTag("forward_rule_sim_${choice.name.lowercase()}"),
+                        )
+                    }
+                }
             }
         },
         confirmButton = {
             Button(
-                onClick = { onSave(source, keyword, target) },
+                onClick = { onSave(source, keyword, target, simChoice) },
                 enabled = canSave,
                 modifier = Modifier.testTag("forward_rule_save"),
             ) {

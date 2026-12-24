@@ -5,6 +5,7 @@ import androidx.compose.material.icons.filled.Archive
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.Delete
 import androidx.compose.material.icons.filled.DoneAll
+import androidx.compose.material.icons.filled.Folder
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -23,6 +24,7 @@ import com.m4isper.messagesapp.R
 fun ConversationsSelectionTopBar(
     selectedCount: Int,
     onClose: () -> Unit,
+    onAssignFolder: () -> Unit = {},
     onArchive: () -> Unit,
     onMarkRead: () -> Unit,
     onDelete: () -> Unit,
@@ -46,6 +48,16 @@ fun ConversationsSelectionTopBar(
             )
         },
         actions = {
+            IconButton(
+                onClick = onAssignFolder,
+                enabled = hasSelection,
+                modifier = Modifier.testTag("selection_folder"),
+            ) {
+                Icon(
+                    imageVector = Icons.Filled.Folder,
+                    contentDescription = stringResource(R.string.conversations_move_to_folder),
+                )
+            }
             IconButton(
                 onClick = onArchive,
                 enabled = hasSelection,

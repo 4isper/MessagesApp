@@ -80,6 +80,9 @@ interface SettingsStore {
     /** Пресет сжатия фото для исходящих MMS. */
     suspend fun setMmsQuality(quality: MmsQuality)
 
+    /** Автоматическое ежедневное сжатие фото MMS старше 30 дней. */
+    suspend fun setAutoCompressOldMmsPhotos(enabled: Boolean)
+
     suspend fun setAutoReplyEnabled(enabled: Boolean)
 
     /** Автоматический повтор отправки упавших SMS и MMS. */

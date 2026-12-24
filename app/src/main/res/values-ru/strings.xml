@@ -637,4 +637,26 @@
     <string name="storage_compress_done">Сжато фото: %1$d, освобождено %2$s</string>
     <string name="storage_compress_nothing">Не нашлось фото для сжатия</string>
     <string name="storage_compress_failed">Не удалось сжать фото</string>
+    <string name="export_settings_only_title">Только настройки и правила</string>
+    <string name="export_settings_only_summary">Экспортировать настройки, шаблоны, правила, папки и оформление чатов без сообщений (только JSON)</string>
+    <string name="forward_rule_sim_title">Отправлять с SIM</string>
+    <string name="forward_rule_sim_incoming">Входящая SIM</string>
+    <string name="forward_rule_sim_default">SIM по умолчанию</string>
+    <string name="forward_rule_sim_label">SIM: %1$s</string>
+    <string name="scheduled_edit_add_attachment">Добавить вложение</string>
+    <string name="scheduled_edit_remove_attachment">Убрать вложение</string>
+    <string name="scheduled_attachment_failed">Не удалось добавить вложение</string>
+    <string name="chat_folders_title">Папки чатов</string>
+    <string name="chat_folders_summary">Создавайте папки и меняйте их порядок. Назначайте чаты в «Настроить чат» или из режима выбора.</string>
+    <string name="chat_folders_empty">Папок пока нет</string>
+    <string name="chat_folder_rename_title">Переименовать папку</string>
+    <string name="chat_folder_move_up">Переместить вверх</string>
+    <string name="chat_folder_move_down">Переместить вниз</string>
+    <string name="chat_folder_edit">Переименовать</string>
+    <string name="conversations_move_to_folder">В папку</string>
+    <string name="settings_chat_folders_title">Папки чатов</string>
+    <string name="settings_chat_folders_summary">Создавать, переименовывать и менять порядок папок</string>
+    <string name="settings_auto_compress_title">Сжимать старые фото MMS</string>
+    <string name="settings_auto_compress_summary">Раз в сутки пережимать фото в MMS старше 30 дней в JPEG поменьше</string>
+    <string name="storage_chat_photos">Фото: %1$d · %2$s (можно сжать)</string>
 </resources>

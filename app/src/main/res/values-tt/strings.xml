@@ -637,4 +637,26 @@
     <string name="storage_compress_done">Кысылган%1$d фотолар,%2$s сакланган</string>
     <string name="storage_compress_nothing">Фотоларны кысу кирәк түгел</string>
     <string name="storage_compress_failed">Фотоларны кысып булмый</string>
+    <string name="export_settings_only_title">Көйләүләр һәм кагыйдәләр генә</string>
+    <string name="export_settings_only_summary">Хәбәрләрсез көйләүләр, шаблоннар, кагыйдәләр, папкалар һәм чат стильләрен экспортлагыз (JSON гына)</string>
+    <string name="forward_rule_sim_title">SIM-тан җибәрегез</string>
+    <string name="forward_rule_sim_incoming">Килгән SIM</string>
+    <string name="forward_rule_sim_default">Килешенгән SIM</string>
+    <string name="forward_rule_sim_label">SIM:%1$s</string>
+    <string name="scheduled_edit_add_attachment">Кушымта өстәү</string>
+    <string name="scheduled_edit_remove_attachment">Кушымтаны бетерегез</string>
+    <string name="scheduled_attachment_failed">Кушымта өсти алмый</string>
+    <string name="chat_folders_title">Чат папкалары</string>
+    <string name="chat_folders_summary">Папкалар ясагыз һәм аларның тәртибен куегыз. Чатларны көйләүдә яки сайлау режимында чатларны билгеләгез.</string>
+    <string name="chat_folders_empty">Әле папкалар юк</string>
+    <string name="chat_folder_rename_title">Папканың исемен үзгәртү</string>
+    <string name="chat_folder_move_up">Күчерегез</string>
+    <string name="chat_folder_move_down">Түбәнгә күчегез</string>
+    <string name="chat_folder_edit">Исемнең исемен үзгәртү</string>
+    <string name="conversations_move_to_folder">Папкага күчү</string>
+    <string name="settings_chat_folders_title">Чат папкалары</string>
+    <string name="settings_chat_folders_summary">Папкалар ясау, исемен үзгәртү һәм заказ бирү</string>
+    <string name="settings_auto_compress_title">Иске MMS фотоларын кысу</string>
+    <string name="settings_auto_compress_summary">Көнгә бер тапкыр, кечерәк JPEGлар кебек 30 көннән олырак MMS-та фотоларны кабат кодлагыз</string>
+    <string name="storage_chat_photos">Фотолар:%1$d ·%2$s (кысылырга мөмкин)</string>
 </resources>

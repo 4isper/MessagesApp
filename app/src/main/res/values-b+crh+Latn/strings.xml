@@ -637,4 +637,26 @@
     <string name="storage_compress_done">Sığdırılğan %1$d foto, %2$s saqlanğan</string>
     <string name="storage_compress_nothing">Fotoresimlerni sıqıştırmaq kerekmey</string>
     <string name="storage_compress_failed">Fotoresimlerni sıqıştırmaq mümkün olmadı</string>
+    <string name="export_settings_only_title">Tek parametrler ve qaideleri</string>
+    <string name="export_settings_only_summary">Parametrlerni, şablonlarnı, qaideleri, papkalarnı ve laqırdı üslüplerini haberlersiz eksport etiñiz (tek JSON)</string>
+    <string name="forward_rule_sim_title">SIM-kartadan yolla</string>
+    <string name="forward_rule_sim_incoming">Kirgen SİM-karta</string>
+    <string name="forward_rule_sim_default">Standart SIM-karta</string>
+    <string name="forward_rule_sim_label">SİM-karta: %1$s</string>
+    <string name="scheduled_edit_add_attachment">Qoşma qoşmaq</string>
+    <string name="scheduled_edit_remove_attachment">Qoşmanı çıqarıñız</string>
+    <string name="scheduled_attachment_failed">Qoşma qoşıp olamadı</string>
+    <string name="chat_folders_title">Çat papkaları</string>
+    <string name="chat_folders_summary">Papkalar yapıñız ve olarnıñ tertibini qoyuñız. Çatlarnı «Çatnı özleştir» ya da seçim rejiminde tayinleñiz.</string>
+    <string name="chat_folders_empty">Alâ daa papkalar yoq</string>
+    <string name="chat_folder_rename_title">Papkanıñ adını deñiştir</string>
+    <string name="chat_folder_move_up">Yuqarığa köçiñiz</string>
+    <string name="chat_folder_move_down">Aşağı avuştırıñız</string>
+    <string name="chat_folder_edit">Adını deñiştir</string>
+    <string name="conversations_move_to_folder">Papkağa avuştırıñız</string>
+    <string name="settings_chat_folders_title">Çat papkaları</string>
+    <string name="settings_chat_folders_summary">Papkalarnı yaratıñız, adlarını deñiştiriñiz ve tertip etiñiz</string>
+    <string name="settings_auto_compress_title">Eski MMS fotoresimlerini sıqıştırıñız</string>
+    <string name="settings_auto_compress_summary">Künde bir kere 30 künden eski MMS-lerdeki fotoresimlerni daa kiçik JPEG-ler olaraq yañıdan kodlamaq kerek</string>
+    <string name="storage_chat_photos">Fotolar: %1$d · %2$s (sıqıştırmaq mümkün)</string>
 </resources>

@@ -637,4 +637,26 @@
     <string name="storage_compress_done">Pakattu %1$d kuvaa, tallennettu %2$s</string>
     <string name="storage_compress_nothing">Kuvia ei tarvita pakkaamiseen</string>
     <string name="storage_compress_failed">Valokuvia ei voitu pakata</string>
+    <string name="export_settings_only_title">Vain asetukset ja säännöt</string>
+    <string name="export_settings_only_summary">Vie asetuksia, malleja, sääntöjä, kansioita ja chat-tyylejä ilman viestejä (vain JSON)</string>
+    <string name="forward_rule_sim_title">Lähetä SIM-kortilta</string>
+    <string name="forward_rule_sim_incoming">Saapuva SIM</string>
+    <string name="forward_rule_sim_default">Oletus-SIM</string>
+    <string name="forward_rule_sim_label">SIM: %1$s</string>
+    <string name="scheduled_edit_add_attachment">Lisää liite</string>
+    <string name="scheduled_edit_remove_attachment">Poista liite</string>
+    <string name="scheduled_attachment_failed">Liitettä ei voitu lisätä</string>
+    <string name="chat_folders_title">Chat-kansiot</string>
+    <string name="chat_folders_summary">Luo kansioita ja aseta niiden järjestys. Määritä chatit Mukauta chatissa tai valintatilassa.</string>
+    <string name="chat_folders_empty">Ei kansioita vielä</string>
+    <string name="chat_folder_rename_title">Nimeä kansio uudelleen</string>
+    <string name="chat_folder_move_up">Siirrä ylös</string>
+    <string name="chat_folder_move_down">Siirry alas</string>
+    <string name="chat_folder_edit">Nimeä uudelleen</string>
+    <string name="conversations_move_to_folder">Siirrä kansioon</string>
+    <string name="settings_chat_folders_title">Chat-kansiot</string>
+    <string name="settings_chat_folders_summary">Luo, nimeä uudelleen ja tilaa kansioita</string>
+    <string name="settings_auto_compress_title">Pakkaa vanhat MMS-kuvat</string>
+    <string name="settings_auto_compress_summary">Koodaa yli 30 päivää vanhemmat MMS-kuvat uudelleen kerran päivässä pienempiä JPEG-tiedostoja</string>
+    <string name="storage_chat_photos">Valokuvat: %1$d · %2$s (voidaan pakata)</string>
 </resources>

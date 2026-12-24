@@ -637,4 +637,26 @@
     <string name="storage_compress_done">Սեղմվել է %1$d լուսանկար, պահվել է %2$s</string>
     <string name="storage_compress_nothing">Լուսանկարները սեղմման կարիք չունեն</string>
     <string name="storage_compress_failed">Չհաջողվեց սեղմել լուսանկարները</string>
+    <string name="export_settings_only_title">Միայն կարգավորումներ և կանոններ</string>
+    <string name="export_settings_only_summary">Արտահանել կարգավորումներ, ձևանմուշներ, կանոններ, թղթապանակներ և զրույցի ոճեր առանց հաղորդագրությունների (միայն JSON)</string>
+    <string name="forward_rule_sim_title">Ուղարկել SIM-ից</string>
+    <string name="forward_rule_sim_incoming">Մուտքային SIM</string>
+    <string name="forward_rule_sim_default">Կանխադրված SIM</string>
+    <string name="forward_rule_sim_label">SIM՝ %1$s</string>
+    <string name="scheduled_edit_add_attachment">Ավելացնել հավելված</string>
+    <string name="scheduled_edit_remove_attachment">Հեռացնել հավելվածը</string>
+    <string name="scheduled_attachment_failed">Չհաջողվեց ավելացնել կցորդ</string>
+    <string name="chat_folders_title">Զրույցի թղթապանակներ</string>
+    <string name="chat_folders_summary">Ստեղծեք թղթապանակներ և սահմանեք դրանց հերթականությունը: Նշանակեք զրույցներ Անհատականացնել զրույցի կամ ընտրության ռեժիմում:</string>
+    <string name="chat_folders_empty">Թղթապանակներ դեռ չկան</string>
+    <string name="chat_folder_rename_title">Վերանվանել թղթապանակը</string>
+    <string name="chat_folder_move_up">Շարժվեք վերև</string>
+    <string name="chat_folder_move_down">Տեղափոխեք ներքև</string>
+    <string name="chat_folder_edit">Վերանվանել</string>
+    <string name="conversations_move_to_folder">Տեղափոխել թղթապանակ</string>
+    <string name="settings_chat_folders_title">Զրույցի թղթապանակներ</string>
+    <string name="settings_chat_folders_summary">Ստեղծեք, վերանվանեք և պատվիրեք թղթապանակներ</string>
+    <string name="settings_auto_compress_title">Սեղմեք հին MMS լուսանկարները</string>
+    <string name="settings_auto_compress_summary">Օրը մեկ անգամ վերակոդավորեք 30 օրից ավելի հին MMS լուսանկարները որպես փոքր JPEG</string>
+    <string name="storage_chat_photos">Լուսանկարներ՝ %1$d · %2$s (կարելի է սեղմել)</string>
 </resources>

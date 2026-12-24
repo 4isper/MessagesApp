@@ -7,6 +7,7 @@ import com.m4isper.messagesapp.domain.repository.ConversationRepository
 import com.m4isper.messagesapp.domain.repository.DraftStore
 import com.m4isper.messagesapp.domain.repository.ForwardRulesStore
 import com.m4isper.messagesapp.domain.repository.MessageSender
+import com.m4isper.messagesapp.domain.repository.MmsSender
 import com.m4isper.messagesapp.domain.repository.SettingsStore
 import com.m4isper.messagesapp.domain.repository.SimChoiceStore
 import com.m4isper.messagesapp.domain.repository.TrashRepository
@@ -15,6 +16,7 @@ import com.m4isper.messagesapp.domain.usecase.ObserveChatFoldersUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveForwardRulesUseCase
 import com.m4isper.messagesapp.domain.usecase.PruneOrphanChatDataUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAccentColorUseCase
+import com.m4isper.messagesapp.domain.usecase.SetAutoCompressOldMmsPhotosUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAutoRetryFailedUseCase
 import com.m4isper.messagesapp.domain.usecase.SetChatFoldersUseCase
 import com.m4isper.messagesapp.domain.usecase.SetForwardRulesUseCase
@@ -30,6 +32,10 @@ interface MaintenanceUseCaseProviders {
     fun provideSetAccentColorUseCase(store: SettingsStore): SetAccentColorUseCase = SetAccentColorUseCase(store)
 
     @Provides
+    fun provideSetAutoCompressOldMmsPhotosUseCase(store: SettingsStore): SetAutoCompressOldMmsPhotosUseCase =
+        SetAutoCompressOldMmsPhotosUseCase(store)
+
+    @Provides
     fun provideObserveForwardRulesUseCase(store: ForwardRulesStore): ObserveForwardRulesUseCase =
         ObserveForwardRulesUseCase(store)
 
@@ -40,7 +46,8 @@ interface MaintenanceUseCaseProviders {
     fun provideForwardIncomingUseCase(
         store: ForwardRulesStore,
         sender: MessageSender,
-    ): ForwardIncomingUseCase = ForwardIncomingUseCase(store, sender)
+        mmsSender: MmsSender,
+    ): ForwardIncomingUseCase = ForwardIncomingUseCase(store, sender, mmsSender)
 
     @Provides
     fun provideObserveChatFoldersUseCase(store: ChatFolderStore): ObserveChatFoldersUseCase =

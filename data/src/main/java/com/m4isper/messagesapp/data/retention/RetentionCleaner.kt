@@ -4,6 +4,7 @@ import android.content.ContentUris
 import android.content.Context
 import com.m4isper.messagesapp.data.sms.SmsColumns
 import com.m4isper.messagesapp.data.sms.SmsUris
+import com.m4isper.messagesapp.data.storage.MmsPhotoCompressor
 import com.m4isper.messagesapp.domain.model.AppSettings
 import com.m4isper.messagesapp.domain.model.Message
 import com.m4isper.messagesapp.domain.model.MessageDirection
@@ -39,6 +40,14 @@ class RetentionCleaner(
                 deleted += deleteExpiredMms(settings.retentionDays, nowMillis)
             }
             deleteStaleTempFiles(nowMillis)
+            if (settings.autoCompressOldMmsPhotos) {
+                runCatching {
+                    MmsPhotoCompressor(context.contentResolver).compress(
+                        quality = settings.mmsQuality,
+                        olderThanMillis = nowMillis - AUTO_COMPRESS_AGE_MILLIS,
+                    )
+                }
+            }
             deleted
         }
 
@@ -129,3 +138,5 @@ class RetentionCleaner(
         const val MMS_DIR = "mms"
     }
 }
+
+private const val AUTO_COMPRESS_AGE_MILLIS = 30L * 24L * 60L * 60L * 1000L

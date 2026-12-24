@@ -637,4 +637,26 @@
     <string name="storage_compress_done">Saspiesti %1$d fotoattēli, saglabāti %2$s</string>
     <string name="storage_compress_nothing">Nav nepieciešama fotoattēlu saspiešana</string>
     <string name="storage_compress_failed">Nevarēja saspiest fotoattēlus</string>
+    <string name="export_settings_only_title">Tikai iestatījumi un noteikumi</string>
+    <string name="export_settings_only_summary">Eksportējiet iestatījumus, veidnes, noteikumus, mapes un tērzēšanas stilus bez ziņojumiem (tikai JSON)</string>
+    <string name="forward_rule_sim_title">Sūtīt no SIM kartes</string>
+    <string name="forward_rule_sim_incoming">Ienākošā SIM karte</string>
+    <string name="forward_rule_sim_default">Noklusējuma SIM</string>
+    <string name="forward_rule_sim_label">SIM karte: %1$s</string>
+    <string name="scheduled_edit_add_attachment">Pievienojiet pielikumu</string>
+    <string name="scheduled_edit_remove_attachment">Noņemiet pielikumu</string>
+    <string name="scheduled_attachment_failed">Nevarēja pievienot pielikumu</string>
+    <string name="chat_folders_title">Tērzēšanas mapes</string>
+    <string name="chat_folders_summary">Izveidojiet mapes un iestatiet to secību. Piešķiriet tērzēšanu sadaļā Pielāgot tērzēšanu vai atlases režīmā.</string>
+    <string name="chat_folders_empty">Vēl nav nevienas mapes</string>
+    <string name="chat_folder_rename_title">Pārdēvēt mapi</string>
+    <string name="chat_folder_move_up">Pārvietojieties uz augšu</string>
+    <string name="chat_folder_move_down">Pārvietojieties uz leju</string>
+    <string name="chat_folder_edit">Pārdēvēt</string>
+    <string name="conversations_move_to_folder">Pārvietot uz mapi</string>
+    <string name="settings_chat_folders_title">Tērzēšanas mapes</string>
+    <string name="settings_chat_folders_summary">Izveidojiet, pārdēvējiet un pasūtiet mapes</string>
+    <string name="settings_auto_compress_title">Saspiest vecos MMS fotoattēlus</string>
+    <string name="settings_auto_compress_summary">Reizi dienā atkārtoti kodējiet fotoattēlus MMS, kas vecāki par 30 dienām, kā mazākus JPEG</string>
+    <string name="storage_chat_photos">Fotoattēli: %1$d · %2$s (var saspiest)</string>
 </resources>

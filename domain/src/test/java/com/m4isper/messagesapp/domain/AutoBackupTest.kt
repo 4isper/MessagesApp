@@ -137,6 +137,8 @@ class AutoBackupTest {
 
         override suspend fun setMmsQuality(quality: MmsQuality) = Unit
 
+        override suspend fun setAutoCompressOldMmsPhotos(enabled: Boolean) = Unit
+
         override suspend fun setAutoReplyEnabled(enabled: Boolean) = Unit
 
         override suspend fun setAutoReplyText(text: String) = Unit

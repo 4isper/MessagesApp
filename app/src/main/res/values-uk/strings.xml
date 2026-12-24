@@ -637,4 +637,26 @@
     <string name="storage_compress_done">Стиснуто %1$d фото, збережено %2$s</string>
     <string name="storage_compress_nothing">Фотографії не потребують стиснення</string>
     <string name="storage_compress_failed">Не вдалося стиснути фотографії</string>
+    <string name="export_settings_only_title">Лише налаштування та правила</string>
+    <string name="export_settings_only_summary">Експорт налаштувань, шаблонів, правил, папок і стилів чату без повідомлень (лише JSON)</string>
+    <string name="forward_rule_sim_title">Надіслати з SIM</string>
+    <string name="forward_rule_sim_incoming">Вхідна SIM-карта</string>
+    <string name="forward_rule_sim_default">Стандартна SIM-карта</string>
+    <string name="forward_rule_sim_label">SIM: %1$s</string>
+    <string name="scheduled_edit_add_attachment">Додайте вкладення</string>
+    <string name="scheduled_edit_remove_attachment">Видаліть вкладення</string>
+    <string name="scheduled_attachment_failed">Не вдалося додати вкладення</string>
+    <string name="chat_folders_title">Папки чату</string>
+    <string name="chat_folders_summary">Створіть папки та встановіть їх порядок. Призначайте чати в Налаштувати чат або в режимі вибору.</string>
+    <string name="chat_folders_empty">Папок ще немає</string>
+    <string name="chat_folder_rename_title">Перейменувати папку</string>
+    <string name="chat_folder_move_up">Рухатися вгору</string>
+    <string name="chat_folder_move_down">Рухатися вниз</string>
+    <string name="chat_folder_edit">Перейменувати</string>
+    <string name="conversations_move_to_folder">Перемістити в папку</string>
+    <string name="settings_chat_folders_title">Папки чату</string>
+    <string name="settings_chat_folders_summary">Створення, перейменування та порядок папок</string>
+    <string name="settings_auto_compress_title">Стисніть старі фотографії MMS</string>
+    <string name="settings_auto_compress_summary">Раз на день перекодуйте фотографії в MMS, старіші за 30 днів, як менші файли JPEG</string>
+    <string name="storage_chat_photos">Фотографії: %1$d · %2$s (можна стиснути)</string>
 </resources>

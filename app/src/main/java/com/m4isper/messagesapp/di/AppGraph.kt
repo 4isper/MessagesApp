@@ -15,9 +15,11 @@ import com.m4isper.messagesapp.domain.usecase.ForwardIncomingUseCase
 import com.m4isper.messagesapp.domain.usecase.IsAddressBlockedUseCase
 import com.m4isper.messagesapp.domain.usecase.IsMessageBlockedUseCase
 import com.m4isper.messagesapp.domain.usecase.IsSpamMessageUseCase
+import com.m4isper.messagesapp.domain.usecase.LoadMmsAttachmentUseCase
 import com.m4isper.messagesapp.domain.usecase.MarkConversationReadUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationFlagsUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
+import com.m4isper.messagesapp.domain.usecase.ObserveForwardRulesUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveMessagesUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveScheduledMessagesUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveSecurityUseCase
@@ -89,6 +91,12 @@ interface AppGraph :
 
     /** Пересылка входящих SMS/MMS по локальным правилам. */
     val forwardIncoming: ForwardIncomingUseCase
+
+    /** Правила пересылки читает приёмник MMS, чтобы решить, грузить ли вложения. */
+    val observeForwardRules: ObserveForwardRulesUseCase
+
+    /** Загрузка вложения MMS из провайдера для пересылки входящей MMS с файлами. */
+    val loadMmsAttachment: LoadMmsAttachmentUseCase
 
     /** Тихая архивация входящих по локальным правилам масок и слов. */
     val shouldArchiveIncoming: ShouldArchiveIncomingUseCase

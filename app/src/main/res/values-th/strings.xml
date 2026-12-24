@@ -637,4 +637,26 @@
     <string name="storage_compress_done">บีบอัด %1$d รูปภาพ บันทึก %2$s</string>
     <string name="storage_compress_nothing">ไม่จำเป็นต้องบีบอัดรูปภาพ</string>
     <string name="storage_compress_failed">ไม่สามารถบีบอัดรูปภาพ</string>
+    <string name="export_settings_only_title">การตั้งค่าและกฎเท่านั้น</string>
+    <string name="export_settings_only_summary">ส่งออกการตั้งค่า เทมเพลต กฎ โฟลเดอร์ และรูปแบบการแชทโดยไม่มีข้อความ (JSON เท่านั้น)</string>
+    <string name="forward_rule_sim_title">ส่งจากซิม</string>
+    <string name="forward_rule_sim_incoming">ซิมขาเข้า</string>
+    <string name="forward_rule_sim_default">ซิมเริ่มต้น</string>
+    <string name="forward_rule_sim_label">ซิม: %1$s</string>
+    <string name="scheduled_edit_add_attachment">เพิ่มไฟล์แนบ</string>
+    <string name="scheduled_edit_remove_attachment">ลบไฟล์แนบ</string>
+    <string name="scheduled_attachment_failed">ไม่สามารถเพิ่มไฟล์แนบได้</string>
+    <string name="chat_folders_title">โฟลเดอร์แชท</string>
+    <string name="chat_folders_summary">สร้างโฟลเดอร์และกำหนดลำดับ กำหนดแชทในปรับแต่งแชทหรือจากโหมดการเลือก</string>
+    <string name="chat_folders_empty">ยังไม่มีโฟลเดอร์</string>
+    <string name="chat_folder_rename_title">เปลี่ยนชื่อโฟลเดอร์</string>
+    <string name="chat_folder_move_up">เลื่อนขึ้น</string>
+    <string name="chat_folder_move_down">เลื่อนลง</string>
+    <string name="chat_folder_edit">เปลี่ยนชื่อ</string>
+    <string name="conversations_move_to_folder">ย้ายไปที่โฟลเดอร์</string>
+    <string name="settings_chat_folders_title">โฟลเดอร์แชท</string>
+    <string name="settings_chat_folders_summary">สร้าง เปลี่ยนชื่อ และเรียงลำดับโฟลเดอร์</string>
+    <string name="settings_auto_compress_title">บีบอัดรูปภาพ MMS เก่า</string>
+    <string name="settings_auto_compress_summary">เข้ารหัสรูปภาพใน MMS ที่เก่ากว่า 30 วันเป็น JPEG ที่มีขนาดเล็กลงวันละครั้ง</string>
+    <string name="storage_chat_photos">รูปภาพ: %1$d · %2$s (สามารถบีบอัดได้)</string>
 </resources>

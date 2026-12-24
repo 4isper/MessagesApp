@@ -637,4 +637,26 @@
     <string name="storage_compress_done">കംപ്രസ്സുചെയ്‌ത %1$d ഫോട്ടോകൾ, %2$s സംരക്ഷിച്ചു</string>
     <string name="storage_compress_nothing">ഫോട്ടോകൾക്ക് കംപ്രഷൻ ആവശ്യമില്ല</string>
     <string name="storage_compress_failed">ഫോട്ടോകൾ കംപ്രസ്സുചെയ്യാനായില്ല</string>
+    <string name="export_settings_only_title">ക്രമീകരണങ്ങളും നിയമങ്ങളും മാത്രം</string>
+    <string name="export_settings_only_summary">സന്ദേശങ്ങളില്ലാതെ ക്രമീകരണങ്ങൾ, ടെംപ്ലേറ്റുകൾ, നിയമങ്ങൾ, ഫോൾഡറുകൾ, ചാറ്റ് ശൈലികൾ എന്നിവ കയറ്റുമതി ചെയ്യുക (JSON മാത്രം)</string>
+    <string name="forward_rule_sim_title">സിമ്മിൽ നിന്ന് അയയ്ക്കുക</string>
+    <string name="forward_rule_sim_incoming">ഇൻകമിംഗ് സിം</string>
+    <string name="forward_rule_sim_default">ഡിഫോൾട്ട് സിം</string>
+    <string name="forward_rule_sim_label">സിം: %1$s</string>
+    <string name="scheduled_edit_add_attachment">അറ്റാച്ച്മെൻ്റ് ചേർക്കുക</string>
+    <string name="scheduled_edit_remove_attachment">അറ്റാച്ച്മെൻ്റ് നീക്കം ചെയ്യുക</string>
+    <string name="scheduled_attachment_failed">അറ്റാച്ച്മെൻ്റ് ചേർക്കാൻ കഴിഞ്ഞില്ല</string>
+    <string name="chat_folders_title">ചാറ്റ് ഫോൾഡറുകൾ</string>
+    <string name="chat_folders_summary">ഫോൾഡറുകൾ സൃഷ്ടിച്ച് അവയുടെ ഓർഡർ സജ്ജമാക്കുക. ഇഷ്‌ടാനുസൃതമാക്കൽ ചാറ്റിൽ നിന്നോ തിരഞ്ഞെടുക്കൽ മോഡിൽ നിന്നോ ചാറ്റുകൾ അസൈൻ ചെയ്യുക.</string>
+    <string name="chat_folders_empty">ഇതുവരെ ഫോൾഡറുകളൊന്നുമില്ല</string>
+    <string name="chat_folder_rename_title">ഫോൾഡറിൻ്റെ പേരുമാറ്റുക</string>
+    <string name="chat_folder_move_up">മുകളിലേക്ക് നീങ്ങുക</string>
+    <string name="chat_folder_move_down">താഴേക്ക് നീങ്ങുക</string>
+    <string name="chat_folder_edit">പേരുമാറ്റുക</string>
+    <string name="conversations_move_to_folder">ഫോൾഡറിലേക്ക് നീക്കുക</string>
+    <string name="settings_chat_folders_title">ചാറ്റ് ഫോൾഡറുകൾ</string>
+    <string name="settings_chat_folders_summary">ഫോൾഡറുകൾ സൃഷ്ടിക്കുക, പേരുമാറ്റുക, ഓർഡർ ചെയ്യുക</string>
+    <string name="settings_auto_compress_title">പഴയ MMS ഫോട്ടോകൾ കംപ്രസ് ചെയ്യുക</string>
+    <string name="settings_auto_compress_summary">ദിവസത്തിൽ ഒരിക്കൽ, 30 ദിവസത്തിലധികം പഴക്കമുള്ള MMS-ൽ ഫോട്ടോകൾ ചെറിയ JPEG-കളായി വീണ്ടും എൻകോഡ് ചെയ്യുക</string>
+    <string name="storage_chat_photos">ഫോട്ടോകൾ: %1$d · %2$s (കംപ്രസ് ചെയ്യാൻ കഴിയും)</string>
 </resources>

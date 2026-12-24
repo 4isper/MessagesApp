@@ -637,4 +637,26 @@
     <string name="storage_compress_done">कम्प्रेस गरिएका %1$d तस्बिरहरू, सुरक्षित गरिएका %2$s</string>
     <string name="storage_compress_nothing">कुनै फोटो कम्प्रेसन आवश्यक छैन</string>
     <string name="storage_compress_failed">तस्बिरहरू कम्प्रेस गर्न सकिएन</string>
+    <string name="export_settings_only_title">सेटिङ र नियमहरू मात्र</string>
+    <string name="export_settings_only_summary">सन्देशहरू बिना सेटिङहरू, टेम्प्लेटहरू, नियमहरू, फोल्डरहरू र च्याट शैलीहरू निर्यात गर्नुहोस् (JSON मात्र)</string>
+    <string name="forward_rule_sim_title">सिमबाट पठाउनुहोस्</string>
+    <string name="forward_rule_sim_incoming">आगमन सिम</string>
+    <string name="forward_rule_sim_default">पूर्वनिर्धारित सिम</string>
+    <string name="forward_rule_sim_label">SIM: %1$s</string>
+    <string name="scheduled_edit_add_attachment">संलग्नक थप्नुहोस्</string>
+    <string name="scheduled_edit_remove_attachment">संलग्नक हटाउनुहोस्</string>
+    <string name="scheduled_attachment_failed">संलग्नक थप्न सकिएन</string>
+    <string name="chat_folders_title">च्याट फोल्डरहरू</string>
+    <string name="chat_folders_summary">फोल्डरहरू सिर्जना गर्नुहोस् र तिनीहरूको अर्डर सेट गर्नुहोस्। च्याटहरू अनुकूलित गर्नुहोस् वा चयन मोडबाट च्याटहरू असाइन गर्नुहोस्।</string>
+    <string name="chat_folders_empty">अहिलेसम्म कुनै फोल्डरहरू छैनन्</string>
+    <string name="chat_folder_rename_title">फोल्डर पुन: नामाकरण गर्नुहोस्</string>
+    <string name="chat_folder_move_up">माथि सार्नुहोस्</string>
+    <string name="chat_folder_move_down">तल सार्नुहोस्</string>
+    <string name="chat_folder_edit">पुन: नामाकरण गर्नुहोस्</string>
+    <string name="conversations_move_to_folder">फोल्डरमा सार्नुहोस्</string>
+    <string name="settings_chat_folders_title">च्याट फोल्डरहरू</string>
+    <string name="settings_chat_folders_summary">फोल्डरहरू सिर्जना गर्नुहोस्, पुन: नामकरण गर्नुहोस् र अर्डर गर्नुहोस्</string>
+    <string name="settings_auto_compress_title">पुराना MMS फोटोहरू कम्प्रेस गर्नुहोस्</string>
+    <string name="settings_auto_compress_summary">दिनको एक पटक, MMS मा 30 दिन भन्दा पुराना तस्बिरहरू साना JPEG को रूपमा पुन: इन्कोड गर्नुहोस्</string>
+    <string name="storage_chat_photos">तस्बिरहरू: %1$d · %2$s (कम्प्रेस गर्न सकिन्छ)</string>
 </resources>

@@ -147,6 +147,7 @@ fun SettingsScreen(
     onSpamClicked: () -> Unit = {},
     onArchiveRulesClicked: () -> Unit = {},
     onForwardRulesClicked: () -> Unit = {},
+    onChatFoldersClicked: () -> Unit = {},
     onExportClicked: () -> Unit = {},
     onStorageClicked: () -> Unit = {},
     viewModel: SettingsViewModel = metroViewModel(),
@@ -311,6 +312,13 @@ fun SettingsScreen(
                             ),
                         onClick = onSwipeActionsClicked,
                         testTag = "settings_swipe_actions",
+                    )
+                    SettingsActionRow(
+                        icon = Icons.Filled.Folder,
+                        title = stringResource(R.string.settings_chat_folders_title),
+                        subtitle = stringResource(R.string.settings_chat_folders_summary),
+                        onClick = onChatFoldersClicked,
+                        testTag = "settings_chat_folders",
                     )
                     SettingsActionRow(
                         icon = Icons.Filled.Quickreply,
@@ -486,6 +494,14 @@ fun SettingsScreen(
                         value = stringResource(settings.mmsQuality.labelRes()),
                         onClick = { openSheet = SettingsSheet.MMS_QUALITY },
                         testTag = "settings_mms_quality",
+                    )
+                    SettingsSwitch(
+                        icon = Icons.Filled.Image,
+                        label = stringResource(R.string.settings_auto_compress_title),
+                        description = stringResource(R.string.settings_auto_compress_summary),
+                        checked = settings.autoCompressOldMmsPhotos,
+                        onCheckedChange = viewModel::setAutoCompressOldMmsPhotos,
+                        testTag = "settings_auto_compress_photos",
                     )
                     SettingsSwitch(
                         icon = Icons.Filled.Password,

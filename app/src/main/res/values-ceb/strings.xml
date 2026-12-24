@@ -637,4 +637,26 @@
     <string name="storage_compress_done">Gi-compress ang %1$d nga mga litrato, gitipigan ang %2$s</string>
     <string name="storage_compress_nothing">Wala’y mga litrato nga kinahanglan pag-compress</string>
     <string name="storage_compress_failed">Dili ma-compress ang mga litrato</string>
+    <string name="export_settings_only_title">Mga setting ug lagda lamang</string>
+    <string name="export_settings_only_summary">I-export ang mga setting, templates, lagda, folder ug mga istilo sa chat nga walay mga mensahe (JSON lang)</string>
+    <string name="forward_rule_sim_title">Ipadala gikan sa SIM</string>
+    <string name="forward_rule_sim_incoming">Ang umaabot nga SIM</string>
+    <string name="forward_rule_sim_default">Default nga SIM</string>
+    <string name="forward_rule_sim_label">SIM: %1$s</string>
+    <string name="scheduled_edit_add_attachment">Idugang ang kadugtong</string>
+    <string name="scheduled_edit_remove_attachment">Kuhaa ang attachment</string>
+    <string name="scheduled_attachment_failed">Dili makadugang og attachment</string>
+    <string name="chat_folders_title">Mga folder sa chat</string>
+    <string name="chat_folders_summary">Paghimo og mga folder ug ibutang ang ilang order. I-assign ang mga chat sa Customize chat o gikan sa selection mode.</string>
+    <string name="chat_folders_empty">Wala pay mga folder</string>
+    <string name="chat_folder_rename_title">Usba ang ngalan sa folder</string>
+    <string name="chat_folder_move_up">Pagtaas</string>
+    <string name="chat_folder_move_down">Lihok paubos</string>
+    <string name="chat_folder_edit">Usba ang ngalan</string>
+    <string name="conversations_move_to_folder">Ibalhin sa folder</string>
+    <string name="settings_chat_folders_title">Mga folder sa chat</string>
+    <string name="settings_chat_folders_summary">Paghimo, pagbag-o sa ngalan ug pag-order sa mga folder</string>
+    <string name="settings_auto_compress_title">I-compress ang daan nga mga litrato sa MMS</string>
+    <string name="settings_auto_compress_summary">Kausa sa usa ka adlaw, i-encode pag-usab ang mga litrato sa MMS nga mas karaan pa sa 30 ka adlaw isip mas gagmay nga mga JPEG</string>
+    <string name="storage_chat_photos">Mga litrato: %1$d · %2$s (mahimong i-compress)</string>
 </resources>

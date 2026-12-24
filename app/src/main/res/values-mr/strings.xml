@@ -637,4 +637,26 @@
     <string name="storage_compress_done">%1$d फोटो संकुचित केले, %2$s जतन केले</string>
     <string name="storage_compress_nothing">कोणत्याही फोटोंना कॉम्प्रेशनची आवश्यकता नाही</string>
     <string name="storage_compress_failed">फोटो संकुचित करू शकलो नाही</string>
+    <string name="export_settings_only_title">फक्त सेटिंग्ज आणि नियम</string>
+    <string name="export_settings_only_summary">संदेशांशिवाय सेटिंग्ज, टेम्पलेट, नियम, फोल्डर आणि चॅट शैली निर्यात करा (केवळ JSON)</string>
+    <string name="forward_rule_sim_title">सिम वरून पाठवा</string>
+    <string name="forward_rule_sim_incoming">येणारे सिम</string>
+    <string name="forward_rule_sim_default">डीफॉल्ट सिम</string>
+    <string name="forward_rule_sim_label">सिम: %1$s</string>
+    <string name="scheduled_edit_add_attachment">संलग्नक जोडा</string>
+    <string name="scheduled_edit_remove_attachment">संलग्नक काढा</string>
+    <string name="scheduled_attachment_failed">संलग्नक जोडू शकलो नाही</string>
+    <string name="chat_folders_title">गप्पा फोल्डर</string>
+    <string name="chat_folders_summary">फोल्डर तयार करा आणि त्यांची ऑर्डर सेट करा. सानुकूलित चॅटमध्ये किंवा निवड मोडमधून चॅट नियुक्त करा.</string>
+    <string name="chat_folders_empty">अद्याप कोणतेही फोल्डर नाहीत</string>
+    <string name="chat_folder_rename_title">फोल्डरचे नाव बदला</string>
+    <string name="chat_folder_move_up">वर हलवा</string>
+    <string name="chat_folder_move_down">खाली हलवा</string>
+    <string name="chat_folder_edit">नाव बदला</string>
+    <string name="conversations_move_to_folder">फोल्डरमध्ये हलवा</string>
+    <string name="settings_chat_folders_title">गप्पा फोल्डर</string>
+    <string name="settings_chat_folders_summary">फोल्डर तयार करा, पुनर्नामित करा आणि ऑर्डर करा</string>
+    <string name="settings_auto_compress_title">जुने MMS फोटो संकुचित करा</string>
+    <string name="settings_auto_compress_summary">दिवसातून एकदा, लहान JPEG म्हणून 30 दिवसांपेक्षा जुने MMS मध्ये फोटो पुन्हा एन्कोड करा</string>
+    <string name="storage_chat_photos">फोटो: %1$d · %2$s (संकुचित केले जाऊ शकते)</string>
 </resources>

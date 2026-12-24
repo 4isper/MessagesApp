@@ -637,4 +637,26 @@
     <string name="storage_compress_done">דחוס %1$d תמונות, שמר %2$s</string>
     <string name="storage_compress_nothing">אין צורך בדחיסה של תמונות</string>
     <string name="storage_compress_failed">לא ניתן היה לדחוס תמונות</string>
+    <string name="export_settings_only_title">הגדרות וכללים בלבד</string>
+    <string name="export_settings_only_summary">ייצוא הגדרות, תבניות, כללים, תיקיות וסגנונות צ\'אט ללא הודעות (JSON בלבד)</string>
+    <string name="forward_rule_sim_title">שלח מ-SIM</string>
+    <string name="forward_rule_sim_incoming">SIM נכנס</string>
+    <string name="forward_rule_sim_default">סים ברירת מחדל</string>
+    <string name="forward_rule_sim_label">SIM: %1$s</string>
+    <string name="scheduled_edit_add_attachment">הוסף קובץ מצורף</string>
+    <string name="scheduled_edit_remove_attachment">הסר את הקובץ המצורף</string>
+    <string name="scheduled_attachment_failed">לא ניתן להוסיף קובץ מצורף</string>
+    <string name="chat_folders_title">תיקיות צ\'אט</string>
+    <string name="chat_folders_summary">צור תיקיות וקבע את הסדר שלהן. הקצה צ\'אטים בצ\'אט התאמה אישית או ממצב בחירה.</string>
+    <string name="chat_folders_empty">עדיין אין תיקיות</string>
+    <string name="chat_folder_rename_title">שנה את שם התיקיה</string>
+    <string name="chat_folder_move_up">לזוז למעלה</string>
+    <string name="chat_folder_move_down">לזוז למטה</string>
+    <string name="chat_folder_edit">שנה שם</string>
+    <string name="conversations_move_to_folder">העבר לתיקיה</string>
+    <string name="settings_chat_folders_title">תיקיות צ\'אט</string>
+    <string name="settings_chat_folders_summary">צור, שנה שם וסדר תיקיות</string>
+    <string name="settings_auto_compress_title">דחוס תמונות MMS ישנות</string>
+    <string name="settings_auto_compress_summary">פעם ביום, קודד מחדש תמונות ב-MMS מעל 30 יום כקובצי JPEG קטנים יותר</string>
+    <string name="storage_chat_photos">תמונות: %1$d · %2$s (ניתן לדחוס)</string>
 </resources>

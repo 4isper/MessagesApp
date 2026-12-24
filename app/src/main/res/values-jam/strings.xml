@@ -637,4 +637,26 @@
     <string name="storage_compress_done">Compressed %1$d photos, saved %2$s</string>
     <string name="storage_compress_nothing">No photos needed compression</string>
     <string name="storage_compress_failed">No couldn\'t compress photos</string>
+    <string name="export_settings_only_title">Settings &amp; rules only</string>
+    <string name="export_settings_only_summary">Export settings, templates, rules, folders an chat styles widout messages (JSON only)</string>
+    <string name="forward_rule_sim_title">Sen fram SIM</string>
+    <string name="forward_rule_sim_incoming">Incoming SIM</string>
+    <string name="forward_rule_sim_default">Default SIM</string>
+    <string name="forward_rule_sim_label">SIM: %1$s</string>
+    <string name="scheduled_edit_add_attachment">Add attachment</string>
+    <string name="scheduled_edit_remove_attachment">Tek weh attachment</string>
+    <string name="scheduled_attachment_failed">No couldn\'t add attachment</string>
+    <string name="chat_folders_title">Chat folders</string>
+    <string name="chat_folders_summary">Mek folders an set dem order. Assign chats inna Customize chat or fram selection mode.</string>
+    <string name="chat_folders_empty">No folders yet</string>
+    <string name="chat_folder_rename_title">Rename folder</string>
+    <string name="chat_folder_move_up">Move up</string>
+    <string name="chat_folder_move_down">Move dung</string>
+    <string name="chat_folder_edit">Rename</string>
+    <string name="conversations_move_to_folder">Move to folder</string>
+    <string name="settings_chat_folders_title">Chat folders</string>
+    <string name="settings_chat_folders_summary">Create, rename an order folders</string>
+    <string name="settings_auto_compress_title">Compress old MMS photos</string>
+    <string name="settings_auto_compress_summary">Once a day, re-encode photos inna MMS weh older dan 30 days as smaller JPEGs</string>
+    <string name="storage_chat_photos">Photos: %1$d · %2$s (can be compressed)</string>
 </resources>

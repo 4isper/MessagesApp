@@ -637,4 +637,26 @@
     <string name="storage_compress_done">সংকুচিত %1$dটি ফটো, সংরক্ষিত %2$s</string>
     <string name="storage_compress_nothing">কোন ফটো কম্প্রেশন প্রয়োজন</string>
     <string name="storage_compress_failed">ফটো কম্প্রেস করা যায়নি</string>
+    <string name="export_settings_only_title">সেটিংস এবং নিয়ম শুধুমাত্র</string>
+    <string name="export_settings_only_summary">বার্তা ছাড়াই সেটিংস, টেমপ্লেট, নিয়ম, ফোল্ডার এবং চ্যাট শৈলী রপ্তানি করুন (শুধুমাত্র JSON)</string>
+    <string name="forward_rule_sim_title">সিম থেকে পাঠান</string>
+    <string name="forward_rule_sim_incoming">ইনকামিং সিম</string>
+    <string name="forward_rule_sim_default">ডিফল্ট সিম</string>
+    <string name="forward_rule_sim_label">সিম: %1$s</string>
+    <string name="scheduled_edit_add_attachment">সংযুক্তি যোগ করুন</string>
+    <string name="scheduled_edit_remove_attachment">সংযুক্তি সরান</string>
+    <string name="scheduled_attachment_failed">সংযুক্তি যোগ করা যায়নি</string>
+    <string name="chat_folders_title">চ্যাট ফোল্ডার</string>
+    <string name="chat_folders_summary">ফোল্ডার তৈরি করুন এবং তাদের অর্ডার সেট করুন। কাস্টমাইজ চ্যাট বা নির্বাচন মোড থেকে চ্যাট বরাদ্দ করুন।</string>
+    <string name="chat_folders_empty">এখনো কোনো ফোল্ডার নেই</string>
+    <string name="chat_folder_rename_title">ফোল্ডারের নাম পরিবর্তন করুন</string>
+    <string name="chat_folder_move_up">উপরে সরান</string>
+    <string name="chat_folder_move_down">নিচে সরান</string>
+    <string name="chat_folder_edit">নাম পরিবর্তন করুন</string>
+    <string name="conversations_move_to_folder">ফোল্ডারে সরান</string>
+    <string name="settings_chat_folders_title">চ্যাট ফোল্ডার</string>
+    <string name="settings_chat_folders_summary">ফোল্ডারগুলি তৈরি করুন, পুনঃনামকরণ করুন এবং অর্ডার করুন</string>
+    <string name="settings_auto_compress_title">পুরানো MMS ফটো কম্প্রেস করুন</string>
+    <string name="settings_auto_compress_summary">দিনে একবার, ছোট JPEG হিসাবে 30 দিনের বেশি পুরানো MMS-এ ফটোগুলি পুনরায় এনকোড করুন৷</string>
+    <string name="storage_chat_photos">ফটো: %1$d · %2$s (সংকুচিত করা যেতে পারে)</string>
 </resources>

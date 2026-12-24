@@ -283,6 +283,23 @@ class ConversationsViewModel(
         saveFolders(current.copy(assignments = assignments))
     }
 
+    /** Назначает несколько чатов в папку (`null` — снять папку) одним изменением. */
+    fun assignFolderToThreads(
+        threadIds: Set<Long>,
+        folderId: String?,
+    ) {
+        if (threadIds.isEmpty()) return
+        val current = chatFolders.value
+        val valid = folderId?.takeIf { id -> current.folders.any { folder -> folder.id == id } }
+        val assignments =
+            if (valid == null) {
+                current.assignments - threadIds
+            } else {
+                current.assignments + threadIds.associateWith { valid }
+            }
+        saveFolders(current.copy(assignments = assignments))
+    }
+
     /** Создаёт папку [name] (или берёт одноимённую) и сразу назначает её чату. */
     fun createFolderAndAssign(
         threadId: Long,

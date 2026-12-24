@@ -3,7 +3,6 @@ package com.m4isper.messagesapp.domain.backup
 import com.m4isper.messagesapp.domain.model.AccentColor
 import com.m4isper.messagesapp.domain.model.ArchiveRules
 import com.m4isper.messagesapp.domain.model.ChatTextSize
-import com.m4isper.messagesapp.domain.model.MessageTemplate
 import com.m4isper.messagesapp.domain.model.MmsQuality
 import com.m4isper.messagesapp.domain.model.QuietHours
 import com.m4isper.messagesapp.domain.model.Retention
@@ -52,6 +51,7 @@ private fun withReply(
 ): BackupPreferences =
     base.copy(
         mmsQuality = enumOr(fields.text("mmsQuality"), MmsQuality.STANDARD),
+        autoCompressOldMmsPhotos = fields.flag("autoCompressOldMmsPhotos") ?: false,
         autoReplyEnabled = fields.flag("autoReplyEnabled") ?: false,
         autoReplyText = fields.text("autoReplyText").orEmpty(),
         autoReplyStartMinutes = fields.number("autoReplyStartMinutes") ?: 0,
@@ -79,34 +79,8 @@ private fun withRules(
                 patterns = archive.stringSet("patterns"),
             ),
         blockedKeywords = fields.stringSet("blockedKeywords"),
+        forwardRules = readForwardRules(fields),
+        chatFolders = readChatFolders(fields),
+        chatStyles = readChatStyles(fields),
     )
 }
-
-private fun templatesOf(fields: Map<String, JsonValue>): List<MessageTemplate> {
-    val items = (fields["templates"] as? JsonValue.Arr)?.items ?: return emptyList()
-    return items.mapNotNull { item ->
-        val templateFields = (item as? JsonValue.Obj)?.fields ?: return@mapNotNull null
-        val text = templateFields.text("text")?.trim().orEmpty()
-        if (text.isEmpty()) return@mapNotNull null
-        val id = templateFields.text("id")?.takeIf { it.isNotBlank() } ?: text
-        MessageTemplate(id = id, text = text, category = templateFields.text("category").orEmpty())
-    }
-}
-
-private fun Map<String, JsonValue>.text(key: String): String? = (this[key] as? JsonValue.Str)?.value
-
-private fun Map<String, JsonValue>.flag(key: String): Boolean? = (this[key] as? JsonValue.Bool)?.value
-
-private fun Map<String, JsonValue>.number(key: String): Int? = (this[key] as? JsonValue.Num)?.raw?.toIntOrNull()
-
-private fun Map<String, JsonValue>.stringSet(key: String): Set<String> =
-    (this[key] as? JsonValue.Arr)
-        ?.items
-        .orEmpty()
-        .mapNotNull { item -> (item as? JsonValue.Str)?.value?.trim()?.takeIf { it.isNotEmpty() } }
-        .toSet()
-
-private inline fun <reified E : Enum<E>> enumOr(
-    raw: String?,
-    default: E,
-): E = enumValues<E>().firstOrNull { it.name == raw } ?: default

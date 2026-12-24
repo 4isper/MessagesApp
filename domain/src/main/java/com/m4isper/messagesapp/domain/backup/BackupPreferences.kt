@@ -2,7 +2,9 @@ package com.m4isper.messagesapp.domain.backup
 
 import com.m4isper.messagesapp.domain.model.AccentColor
 import com.m4isper.messagesapp.domain.model.ArchiveRules
+import com.m4isper.messagesapp.domain.model.ChatFolder
 import com.m4isper.messagesapp.domain.model.ChatTextSize
+import com.m4isper.messagesapp.domain.model.ForwardRule
 import com.m4isper.messagesapp.domain.model.MessageTemplate
 import com.m4isper.messagesapp.domain.model.MmsQuality
 import com.m4isper.messagesapp.domain.model.QuietHours
@@ -33,6 +35,7 @@ data class BackupPreferences(
     val quietHoursStartMinutes: Int = QuietHours.DEFAULT_START_MINUTES,
     val quietHoursEndMinutes: Int = QuietHours.DEFAULT_END_MINUTES,
     val mmsQuality: MmsQuality = MmsQuality.STANDARD,
+    val autoCompressOldMmsPhotos: Boolean = false,
     val autoReplyEnabled: Boolean = false,
     val autoReplyText: String = "",
     val autoReplyStartMinutes: Int = 0,
@@ -42,31 +45,45 @@ data class BackupPreferences(
     val spamRules: SpamRules = SpamRules(),
     val archiveRules: ArchiveRules = ArchiveRules(),
     val blockedKeywords: Set<String> = emptySet(),
+    val forwardRules: List<ForwardRule> = emptyList(),
+    val chatFolders: List<ChatFolder> = emptyList(),
+    /** Оформление, флаги и папка чатов по адресату: переносятся на ветки с тем же собеседником. */
+    val chatStyles: List<BackupChatStyle> = emptyList(),
 )
+
+/** Локальное имя, заметка, цвет, безопасные флаги и папка чата, привязанные к адресату. */
+data class BackupChatStyle(
+    val address: String,
+    val title: String = "",
+    val note: String = "",
+    val colorIndex: Int? = null,
+    val pinned: Boolean = false,
+    val muted: Boolean = false,
+    val soundUri: String = "",
+    val vibrationOff: Boolean = false,
+    val autoReplyOff: Boolean = false,
+    val hidePreview: Boolean = false,
+    val folder: String = "",
+) {
+    val hasData: Boolean
+        get() =
+            title.isNotBlank() ||
+                note.isNotBlank() ||
+                colorIndex != null ||
+                pinned ||
+                muted ||
+                soundUri.isNotBlank() ||
+                vibrationOff ||
+                autoReplyOff ||
+                hidePreview ||
+                folder.isNotBlank()
+}
 
 internal fun backupPreferencesJson(preferences: BackupPreferences): String =
     buildString {
         append('{')
-        append("\"themeMode\":\"").append(preferences.themeMode.name).append("\",")
-        append("\"dynamicColor\":").append(preferences.dynamicColor).append(',')
-        append("\"amoledBlack\":").append(preferences.amoledBlack).append(',')
-        append("\"accentColor\":\"").append(preferences.accentColor.name).append("\",")
-        append("\"notificationsEnabled\":").append(preferences.notificationsEnabled).append(',')
-        append("\"swipeStartAction\":\"").append(preferences.swipeStartAction.name).append("\",")
-        append("\"swipeEndAction\":\"").append(preferences.swipeEndAction.name).append("\",")
-        append("\"unreadReminderMinutes\":").append(preferences.unreadReminderMinutes).append(',')
-        append("\"chatTextSize\":\"").append(preferences.chatTextSize.name).append("\",")
-        append("\"retentionDays\":").append(preferences.retentionDays).append(',')
-        append("\"autoDeleteOtp\":").append(preferences.autoDeleteOtp).append(',')
-        append("\"quietHoursEnabled\":").append(preferences.quietHoursEnabled).append(',')
-        append("\"quietHoursStartMinutes\":").append(preferences.quietHoursStartMinutes).append(',')
-        append("\"quietHoursEndMinutes\":").append(preferences.quietHoursEndMinutes).append(',')
-        append("\"mmsQuality\":\"").append(preferences.mmsQuality.name).append("\",")
-        append("\"autoReplyEnabled\":").append(preferences.autoReplyEnabled).append(',')
-        append("\"autoReplyText\":\"").append(preferences.autoReplyText.backupJsonEscaped()).append("\",")
-        append("\"autoReplyStartMinutes\":").append(preferences.autoReplyStartMinutes).append(',')
-        append("\"autoReplyEndMinutes\":").append(preferences.autoReplyEndMinutes).append(',')
-        append("\"autoRetryFailed\":").append(preferences.autoRetryFailed).append(',')
+        append(appearanceJson(preferences))
+        append(behaviorJson(preferences))
         append("\"templates\":[").append(templatesJson(preferences.templates)).append("],")
         append("\"blockedKeywords\":").append(stringSetJson(preferences.blockedKeywords)).append(',')
         append("\"archiveRules\":{\"keywords\":")
@@ -80,7 +97,70 @@ internal fun backupPreferencesJson(preferences: BackupPreferences): String =
             .append(stringSetJson(preferences.spamRules.keywords))
             .append(",\"patterns\":")
             .append(stringSetJson(preferences.spamRules.patterns))
-            .append("}}")
+            .append("},")
+        append("\"forwardRules\":").append(forwardRulesJson(preferences.forwardRules)).append(',')
+        append("\"chatFolders\":").append(foldersJson(preferences.chatFolders)).append(',')
+        append("\"chatStyles\":").append(chatStylesJson(preferences.chatStyles))
+        append('}')
+    }
+
+private fun appearanceJson(preferences: BackupPreferences): String =
+    buildString {
+        append("\"themeMode\":\"").append(preferences.themeMode.name).append("\",")
+        append("\"dynamicColor\":").append(preferences.dynamicColor).append(',')
+        append("\"amoledBlack\":").append(preferences.amoledBlack).append(',')
+        append("\"accentColor\":\"").append(preferences.accentColor.name).append("\",")
+        append("\"notificationsEnabled\":").append(preferences.notificationsEnabled).append(',')
+        append("\"swipeStartAction\":\"").append(preferences.swipeStartAction.name).append("\",")
+        append("\"swipeEndAction\":\"").append(preferences.swipeEndAction.name).append("\",")
+        append("\"unreadReminderMinutes\":").append(preferences.unreadReminderMinutes).append(',')
+        append("\"chatTextSize\":\"").append(preferences.chatTextSize.name).append("\",")
+        append("\"retentionDays\":").append(preferences.retentionDays).append(',')
+        append("\"autoDeleteOtp\":").append(preferences.autoDeleteOtp).append(',')
+    }
+
+private fun behaviorJson(preferences: BackupPreferences): String =
+    buildString {
+        append("\"quietHoursEnabled\":").append(preferences.quietHoursEnabled).append(',')
+        append("\"quietHoursStartMinutes\":").append(preferences.quietHoursStartMinutes).append(',')
+        append("\"quietHoursEndMinutes\":").append(preferences.quietHoursEndMinutes).append(',')
+        append("\"mmsQuality\":\"").append(preferences.mmsQuality.name).append("\",")
+        append("\"autoCompressOldMmsPhotos\":").append(preferences.autoCompressOldMmsPhotos).append(',')
+        append("\"autoReplyEnabled\":").append(preferences.autoReplyEnabled).append(',')
+        append("\"autoReplyText\":\"").append(preferences.autoReplyText.backupJsonEscaped()).append("\",")
+        append("\"autoReplyStartMinutes\":").append(preferences.autoReplyStartMinutes).append(',')
+        append("\"autoReplyEndMinutes\":").append(preferences.autoReplyEndMinutes).append(',')
+        append("\"autoRetryFailed\":").append(preferences.autoRetryFailed).append(',')
+    }
+
+private fun forwardRulesJson(rules: List<ForwardRule>): String =
+    rules.joinToString(separator = ",", prefix = "[", postfix = "]") { rule ->
+        "{\"id\":\"${rule.id.backupJsonEscaped()}\"," +
+            "\"sourcePattern\":\"${rule.sourcePattern.backupJsonEscaped()}\"," +
+            "\"keyword\":\"${rule.keyword.backupJsonEscaped()}\"," +
+            "\"target\":\"${rule.target.backupJsonEscaped()}\"," +
+            "\"enabled\":${rule.enabled}," +
+            "\"simChoice\":\"${rule.simChoice.name}\"}"
+    }
+
+private fun foldersJson(folders: List<ChatFolder>): String =
+    folders.joinToString(separator = ",", prefix = "[", postfix = "]") { folder ->
+        "{\"id\":\"${folder.id.backupJsonEscaped()}\",\"name\":\"${folder.name.backupJsonEscaped()}\"}"
+    }
+
+private fun chatStylesJson(styles: List<BackupChatStyle>): String =
+    styles.joinToString(separator = ",", prefix = "[", postfix = "]") { style ->
+        "{\"address\":\"${style.address.backupJsonEscaped()}\"," +
+            "\"title\":\"${style.title.backupJsonEscaped()}\"," +
+            "\"note\":\"${style.note.backupJsonEscaped()}\"," +
+            (style.colorIndex?.let { "\"colorIndex\":$it," } ?: "") +
+            "\"pinned\":${style.pinned}," +
+            "\"muted\":${style.muted}," +
+            "\"soundUri\":\"${style.soundUri.backupJsonEscaped()}\"," +
+            "\"vibrationOff\":${style.vibrationOff}," +
+            "\"autoReplyOff\":${style.autoReplyOff}," +
+            "\"hidePreview\":${style.hidePreview}," +
+            "\"folder\":\"${style.folder.backupJsonEscaped()}\"}"
     }
 
 private fun templatesJson(templates: List<MessageTemplate>): String =

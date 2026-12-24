@@ -24,7 +24,14 @@ internal class StorageDataSource(
         val photoCount: Int,
         val photoBytes: Long,
         val countsByThread: Map<Long, Int>,
-        val attachmentsByThread: Map<Long, Pair<Int, Long>>,
+        val attachmentsByThread: Map<Long, ThreadAttachments>,
+    )
+
+    private data class ThreadAttachments(
+        val count: Int,
+        val bytes: Long,
+        val photos: Int,
+        val photoBytes: Long,
     )
 
     private data class AttachmentStats(
@@ -39,13 +46,15 @@ internal class StorageDataSource(
         val mms = loadMmsUsage()
         val threads =
             (smsByThread.keys + mms.countsByThread.keys).map { threadId ->
-                val (count, bytes) = mms.attachmentsByThread[threadId] ?: (0 to 0L)
+                val stats = mms.attachmentsByThread[threadId] ?: ThreadAttachments(0, 0L, 0, 0L)
                 ThreadStorage(
                     threadId = threadId,
                     smsCount = smsByThread[threadId] ?: 0,
                     mmsCount = mms.countsByThread[threadId] ?: 0,
-                    attachmentCount = count,
-                    attachmentBytes = bytes,
+                    attachmentCount = stats.count,
+                    attachmentBytes = stats.bytes,
+                    photoCount = stats.photos,
+                    photoBytes = stats.photoBytes,
                 )
             }
         return StorageUsage(
@@ -72,16 +81,8 @@ internal class StorageDataSource(
 
     private fun loadMmsUsage(): MmsUsage {
         val counts = mutableMapOf<Long, Int>()
-        val mmsRows = mutableListOf<Pair<Long, Long>>()
-        querySafely(SmsUris.MMS, arrayOf(SmsColumns.ID, SmsColumns.THREAD_ID)) { cursor ->
-            while (cursor.moveToNext()) {
-                val mmsId = cursor.getLong(0)
-                val threadId = cursor.getLong(1)
-                counts[threadId] = (counts[threadId] ?: 0) + 1
-                if (mmsId > 0L) mmsRows += mmsId to threadId
-            }
-        }
-        val attachments = mutableMapOf<Long, Pair<Int, Long>>()
+        val mmsRows = loadMmsRows(counts)
+        val attachments = mutableMapOf<Long, ThreadAttachments>()
         var attachmentCount = 0
         var attachmentBytes = 0L
         var photoCount = 0
@@ -93,8 +94,14 @@ internal class StorageDataSource(
                 attachmentBytes += stats.bytes
                 photoCount += stats.photos
                 photoBytes += stats.photoBytes
-                val (oldCount, oldBytes) = attachments[threadId] ?: (0 to 0L)
-                attachments[threadId] = (oldCount + stats.count) to (oldBytes + stats.bytes)
+                val old = attachments[threadId] ?: ThreadAttachments(0, 0L, 0, 0L)
+                attachments[threadId] =
+                    ThreadAttachments(
+                        count = old.count + stats.count,
+                        bytes = old.bytes + stats.bytes,
+                        photos = old.photos + stats.photos,
+                        photoBytes = old.photoBytes + stats.photoBytes,
+                    )
             }
         }
         return MmsUsage(
@@ -106,6 +113,19 @@ internal class StorageDataSource(
             countsByThread = counts,
             attachmentsByThread = attachments,
         )
+    }
+
+    private fun loadMmsRows(counts: MutableMap<Long, Int>): List<Pair<Long, Long>> {
+        val mmsRows = mutableListOf<Pair<Long, Long>>()
+        querySafely(SmsUris.MMS, arrayOf(SmsColumns.ID, SmsColumns.THREAD_ID)) { cursor ->
+            while (cursor.moveToNext()) {
+                val mmsId = cursor.getLong(0)
+                val threadId = cursor.getLong(1)
+                counts[threadId] = (counts[threadId] ?: 0) + 1
+                if (mmsId > 0L) mmsRows += mmsId to threadId
+            }
+        }
+        return mmsRows
     }
 
     private fun attachmentUsage(mmsId: Long): AttachmentStats {

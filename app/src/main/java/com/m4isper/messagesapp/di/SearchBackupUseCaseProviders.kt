@@ -2,8 +2,12 @@ package com.m4isper.messagesapp.di
 
 import com.m4isper.messagesapp.domain.repository.ArchiveRulesStore
 import com.m4isper.messagesapp.domain.repository.BlockStore
+import com.m4isper.messagesapp.domain.repository.ChatFolderStore
 import com.m4isper.messagesapp.domain.repository.ContactsRepository
+import com.m4isper.messagesapp.domain.repository.ConversationCustomizationStore
+import com.m4isper.messagesapp.domain.repository.ConversationFlagsStore
 import com.m4isper.messagesapp.domain.repository.ConversationRepository
+import com.m4isper.messagesapp.domain.repository.ForwardRulesStore
 import com.m4isper.messagesapp.domain.repository.SavedSearchStore
 import com.m4isper.messagesapp.domain.repository.SettingsStore
 import com.m4isper.messagesapp.domain.repository.SpamStore
@@ -35,8 +39,24 @@ interface SearchBackupUseCaseProviders {
         spamStore: SpamStore,
         archiveRulesStore: ArchiveRulesStore,
         blockStore: BlockStore,
+        forwardRulesStore: ForwardRulesStore,
+        chatFolderStore: ChatFolderStore,
+        flagsStore: ConversationFlagsStore,
+        customizationStore: ConversationCustomizationStore,
+        conversations: ConversationRepository,
     ): CollectBackupPreferencesUseCase =
-        CollectBackupPreferencesUseCase(settingsStore, templatesStore, spamStore, archiveRulesStore, blockStore)
+        CollectBackupPreferencesUseCase(
+            settingsStore = settingsStore,
+            templatesStore = templatesStore,
+            spamStore = spamStore,
+            archiveRulesStore = archiveRulesStore,
+            blockStore = blockStore,
+            forwardRulesStore = forwardRulesStore,
+            chatFolderStore = chatFolderStore,
+            flagsStore = flagsStore,
+            customizationStore = customizationStore,
+            conversations = conversations,
+        )
 
     @Provides
     fun provideApplyBackupPreferencesUseCase(
@@ -45,8 +65,24 @@ interface SearchBackupUseCaseProviders {
         spamStore: SpamStore,
         archiveRulesStore: ArchiveRulesStore,
         blockStore: BlockStore,
+        forwardRulesStore: ForwardRulesStore,
+        chatFolderStore: ChatFolderStore,
+        flagsStore: ConversationFlagsStore,
+        customizationStore: ConversationCustomizationStore,
+        conversations: ConversationRepository,
     ): ApplyBackupPreferencesUseCase =
-        ApplyBackupPreferencesUseCase(settingsStore, templatesStore, spamStore, archiveRulesStore, blockStore)
+        ApplyBackupPreferencesUseCase(
+            settingsStore = settingsStore,
+            templatesStore = templatesStore,
+            spamStore = spamStore,
+            archiveRulesStore = archiveRulesStore,
+            blockStore = blockStore,
+            forwardRulesStore = forwardRulesStore,
+            chatFolderStore = chatFolderStore,
+            flagsStore = flagsStore,
+            customizationStore = customizationStore,
+            conversationsRepository = conversations,
+        )
 
     @Provides
     fun provideBuildBackupJsonUseCase(

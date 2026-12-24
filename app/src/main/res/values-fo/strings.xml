@@ -637,4 +637,26 @@
     <string name="storage_compress_done">Komprimeraðar %1$d myndir, goymdar %2$s</string>
     <string name="storage_compress_nothing">Ongar myndir hava tørv á at komprimera</string>
     <string name="storage_compress_failed">Kundi ikki komprimera myndir</string>
+    <string name="export_settings_only_title">Einans innstillingar og reglur</string>
+    <string name="export_settings_only_summary">Útflyt innstillingar, fyrimyndir, reglur, mappur og kjakstílar uttan boð (bara JSON)</string>
+    <string name="forward_rule_sim_title">Send frá SIM-kortinum</string>
+    <string name="forward_rule_sim_incoming">Innkomandi SIM-kort</string>
+    <string name="forward_rule_sim_default">Forsett SIM-kort</string>
+    <string name="forward_rule_sim_label">SIM: %1$s</string>
+    <string name="scheduled_edit_add_attachment">Legg viðheft til</string>
+    <string name="scheduled_edit_remove_attachment">Strika viðheftið</string>
+    <string name="scheduled_attachment_failed">Kundi ikki leggja viðheft til</string>
+    <string name="chat_folders_title">Kjakmappur</string>
+    <string name="chat_folders_summary">Stovna mappur og set teirra raðfylgju. Tilnevna kjak í Tillaga kjak ella frá valstilling.</string>
+    <string name="chat_folders_empty">Ongar mappur enn</string>
+    <string name="chat_folder_rename_title">Umnevna mappu</string>
+    <string name="chat_folder_move_up">Flyt upp</string>
+    <string name="chat_folder_move_down">Flyt niður</string>
+    <string name="chat_folder_edit">Umnevna</string>
+    <string name="conversations_move_to_folder">Flyt til mappu</string>
+    <string name="settings_chat_folders_title">Kjakmappur</string>
+    <string name="settings_chat_folders_summary">Stovna, umdoypa og bíleggja mappur</string>
+    <string name="settings_auto_compress_title">Komprimera gamlar MMS myndir</string>
+    <string name="settings_auto_compress_summary">Einaferð um dagin skalt tú endurkoda myndir í MMS, sum eru eldri enn 30 dagar, sum smærri JPEG-myndir</string>
+    <string name="storage_chat_photos">Myndir: %1$d · %2$s (kann komprimerast)</string>
 </resources>

@@ -637,4 +637,26 @@
     <string name="storage_compress_done">%1$d fotografi u kompresuan, %2$s u ruajtën</string>
     <string name="storage_compress_nothing">Asnjë foto nuk kërkon kompresim</string>
     <string name="storage_compress_failed">Fotot nuk mund të kompresoheshin</string>
+    <string name="export_settings_only_title">Vetëm cilësimet dhe rregullat</string>
+    <string name="export_settings_only_summary">Eksporto cilësimet, shabllonet, rregullat, dosjet dhe stilet e bisedës pa mesazhe (vetëm JSON)</string>
+    <string name="forward_rule_sim_title">Dërgo nga SIM</string>
+    <string name="forward_rule_sim_incoming">SIM në hyrje</string>
+    <string name="forward_rule_sim_default">SIM i parazgjedhur</string>
+    <string name="forward_rule_sim_label">SIM: %1$s</string>
+    <string name="scheduled_edit_add_attachment">Shto bashkëngjitje</string>
+    <string name="scheduled_edit_remove_attachment">Hiq shtojcën</string>
+    <string name="scheduled_attachment_failed">Nuk mund të shtohej bashkëngjitja</string>
+    <string name="chat_folders_title">Dosjet e bisedës</string>
+    <string name="chat_folders_summary">Krijoni dosje dhe vendosni rendin e tyre. Caktoni biseda në Personalizo bisedën ose nga modaliteti i përzgjedhjes.</string>
+    <string name="chat_folders_empty">Nuk ka ende dosje</string>
+    <string name="chat_folder_rename_title">Riemërto dosjen</string>
+    <string name="chat_folder_move_up">Lëvizni lart</string>
+    <string name="chat_folder_move_down">Lëvizni poshtë</string>
+    <string name="chat_folder_edit">Riemërto</string>
+    <string name="conversations_move_to_folder">Zhvendos te dosje</string>
+    <string name="settings_chat_folders_title">Dosjet e bisedës</string>
+    <string name="settings_chat_folders_summary">Krijoni, riemërtoni dhe porositni dosje</string>
+    <string name="settings_auto_compress_title">Kompresoni fotot e vjetra MMS</string>
+    <string name="settings_auto_compress_summary">Një herë në ditë, rikodoni fotot në MMS më të vjetra se 30 ditë si JPEG më të vogla</string>
+    <string name="storage_chat_photos">Fotografitë: %1$d · %2$s (mund të kompresohen)</string>
 </resources>

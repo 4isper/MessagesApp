@@ -637,4 +637,26 @@
     <string name="storage_compress_done">შეკუმშულია %1$d ფოტო, შენახულია %2$s</string>
     <string name="storage_compress_nothing">არ საჭიროებს ფოტოებს შეკუმშვა</string>
     <string name="storage_compress_failed">ფოტოების შეკუმშვა ვერ მოხერხდა</string>
+    <string name="export_settings_only_title">მხოლოდ პარამეტრები და წესები</string>
+    <string name="export_settings_only_summary">პარამეტრების, შაბლონების, წესების, საქაღალდეების და ჩეთის სტილის ექსპორტი შეტყობინებების გარეშე (მხოლოდ JSON)</string>
+    <string name="forward_rule_sim_title">გაგზავნა SIM-დან</string>
+    <string name="forward_rule_sim_incoming">შემომავალი SIM</string>
+    <string name="forward_rule_sim_default">ნაგულისხმევი SIM</string>
+    <string name="forward_rule_sim_label">SIM: %1$s</string>
+    <string name="scheduled_edit_add_attachment">დაამატეთ დანართი</string>
+    <string name="scheduled_edit_remove_attachment">დანართის წაშლა</string>
+    <string name="scheduled_attachment_failed">დანართის დამატება ვერ მოხერხდა</string>
+    <string name="chat_folders_title">ჩატის საქაღალდეები</string>
+    <string name="chat_folders_summary">შექმენით საქაღალდეები და დააყენეთ მათი რიგი. მიამაგრეთ ჩეთები ჩეთის მორგებაში ან შერჩევის რეჟიმში.</string>
+    <string name="chat_folders_empty">ჯერ არ არის საქაღალდეები</string>
+    <string name="chat_folder_rename_title">საქაღალდის გადარქმევა</string>
+    <string name="chat_folder_move_up">ზევით გადაადგილება</string>
+    <string name="chat_folder_move_down">ქვევით გადაადგილება</string>
+    <string name="chat_folder_edit">გადარქმევა</string>
+    <string name="conversations_move_to_folder">საქაღალდეში გადატანა</string>
+    <string name="settings_chat_folders_title">ჩატის საქაღალდეები</string>
+    <string name="settings_chat_folders_summary">საქაღალდეების შექმნა, სახელის გადარქმევა და შეკვეთა</string>
+    <string name="settings_auto_compress_title">შეკუმშოს ძველი MMS ფოტოები</string>
+    <string name="settings_auto_compress_summary">დღეში ერთხელ, ხელახლა დაშიფრეთ ფოტოები MMS-ში 30 დღეზე მეტი ხნის განმავლობაში, როგორც პატარა JPEG</string>
+    <string name="storage_chat_photos">ფოტოები: %1$d · %2$s (შეიძლება შეკუმშვა)</string>
 </resources>

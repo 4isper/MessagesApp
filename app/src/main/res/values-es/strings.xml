@@ -637,4 +637,26 @@
     <string name="storage_compress_done">%1$d fotos comprimidas, %2$s guardadas</string>
     <string name="storage_compress_nothing">No se necesitan fotos comprimidas</string>
     <string name="storage_compress_failed">No se pudieron comprimir las fotos</string>
+    <string name="export_settings_only_title">Solo configuraciones y reglas</string>
+    <string name="export_settings_only_summary">Exporte configuraciones, plantillas, reglas, carpetas y estilos de chat sin mensajes (solo JSON)</string>
+    <string name="forward_rule_sim_title">Enviar desde SIM</string>
+    <string name="forward_rule_sim_incoming">SIM entrante</string>
+    <string name="forward_rule_sim_default">Tarjeta SIM predeterminada</string>
+    <string name="forward_rule_sim_label">Tarjeta SIM: %1$s</string>
+    <string name="scheduled_edit_add_attachment">Agregar archivo adjunto</string>
+    <string name="scheduled_edit_remove_attachment">Quitar archivo adjunto</string>
+    <string name="scheduled_attachment_failed">No se pudo agregar el archivo adjunto</string>
+    <string name="chat_folders_title">Carpetas de chat</string>
+    <string name="chat_folders_summary">Crea carpetas y establece su orden. Asigna chats en Personalizar chat o desde el modo de selección.</string>
+    <string name="chat_folders_empty">Aún no hay carpetas</string>
+    <string name="chat_folder_rename_title">Cambiar nombre de carpeta</string>
+    <string name="chat_folder_move_up">Subir</string>
+    <string name="chat_folder_move_down">Bajar</string>
+    <string name="chat_folder_edit">Rebautizar</string>
+    <string name="conversations_move_to_folder">Mover a la carpeta</string>
+    <string name="settings_chat_folders_title">Carpetas de chat</string>
+    <string name="settings_chat_folders_summary">Crear, renombrar y ordenar carpetas</string>
+    <string name="settings_auto_compress_title">Comprimir fotos MMS antiguas</string>
+    <string name="settings_auto_compress_summary">Una vez al día, vuelva a codificar fotografías en MMS de más de 30 días como archivos JPEG más pequeños</string>
+    <string name="storage_chat_photos">Fotos: %1$d · %2$s (se pueden comprimir)</string>
 </resources>

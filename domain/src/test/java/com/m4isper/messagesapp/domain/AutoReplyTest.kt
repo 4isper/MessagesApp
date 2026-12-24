@@ -77,6 +77,8 @@ class AutoReplyTest {
 
         override suspend fun setMmsQuality(quality: com.m4isper.messagesapp.domain.model.MmsQuality) = Unit
 
+        override suspend fun setAutoCompressOldMmsPhotos(enabled: Boolean) = Unit
+
         override suspend fun setAutoReplyEnabled(enabled: Boolean) {
             state.value = state.value.copy(autoReplyEnabled = enabled)
         }

@@ -637,4 +637,26 @@
     <string name="storage_compress_done">%1$d عکس فشرده شده، %2$s ذخیره شده است</string>
     <string name="storage_compress_nothing">هیچ عکس نیاز به فشرده سازی ندارد</string>
     <string name="storage_compress_failed">نمیتوانست عکس ها را فشرده کند</string>
+    <string name="export_settings_only_title">فقط تنظیمات و قوانین</string>
+    <string name="export_settings_only_summary">صادرات تنظیمات، قالب ها، قوانین، پوشه ها و ستایل های چت بدون پیام (فقط JSON)</string>
+    <string name="forward_rule_sim_title">از سیم ارسال کنید</string>
+    <string name="forward_rule_sim_incoming">سیم کارت ورودی</string>
+    <string name="forward_rule_sim_default">سیم کارت پیش فرض</string>
+    <string name="forward_rule_sim_label">سیم کارت: %1$s</string>
+    <string name="scheduled_edit_add_attachment">ضمیمه اضافه کنید</string>
+    <string name="scheduled_edit_remove_attachment">ضمیمه را حذف کنید</string>
+    <string name="scheduled_attachment_failed">نتوانست ضمیمه اضافه کند</string>
+    <string name="chat_folders_title">پوشه های چت</string>
+    <string name="chat_folders_summary">پوشه ها را ایجاد کنید و ترتیب آنها را تنظیم کنید. چت ها را در چت سفارشی یا از حالت انتخاب اختصاص دهید.</string>
+    <string name="chat_folders_empty">هنوز هیچ پوشه وجود ندارد</string>
+    <string name="chat_folder_rename_title">تغییر نام پوشه</string>
+    <string name="chat_folder_move_up">بالا بروید</string>
+    <string name="chat_folder_move_down">به پایین حرکت کنید</string>
+    <string name="chat_folder_edit">تغییر نام</string>
+    <string name="conversations_move_to_folder">به پوشه انتقال دهید</string>
+    <string name="settings_chat_folders_title">پوشه های چت</string>
+    <string name="settings_chat_folders_summary">ایجاد، تغییر نام و ترتیب پوشه ها</string>
+    <string name="settings_auto_compress_title">عکس های MMS قدیمی را فشرده کنید</string>
+    <string name="settings_auto_compress_summary">یک بار در روز، عکس ها را در MMS کهنه تر از 30 روز به عنوان JPEG های کوچکتر دوباره رمزگذاری کنید</string>
+    <string name="storage_chat_photos">عکس ها: %1$d · %2$s (میتواند فشرده شود)</string>
 </resources>

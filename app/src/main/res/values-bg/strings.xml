@@ -637,4 +637,26 @@
     <string name="storage_compress_done">Компресирани %1$d снимки, запазени %2$s</string>
     <string name="storage_compress_nothing">Няма нужда от компресиране на снимки</string>
     <string name="storage_compress_failed">Снимките не можаха да се компресират</string>
+    <string name="export_settings_only_title">Само настройки и правила</string>
+    <string name="export_settings_only_summary">Експортиране на настройки, шаблони, правила, папки и стилове на чат без съобщения (само JSON)</string>
+    <string name="forward_rule_sim_title">Изпращане от SIM</string>
+    <string name="forward_rule_sim_incoming">Входяща SIM карта</string>
+    <string name="forward_rule_sim_default">SIM по подразбиране</string>
+    <string name="forward_rule_sim_label">SIM: %1$s</string>
+    <string name="scheduled_edit_add_attachment">Добавете прикачен файл</string>
+    <string name="scheduled_edit_remove_attachment">Премахване на прикачения файл</string>
+    <string name="scheduled_attachment_failed">Не можа да се добави прикачен файл</string>
+    <string name="chat_folders_title">Папки за чат</string>
+    <string name="chat_folders_summary">Създайте папки и задайте техния ред. Задайте чатове в Персонализиране на чат или от режим на избор.</string>
+    <string name="chat_folders_empty">Все още няма папки</string>
+    <string name="chat_folder_rename_title">Преименуване на папка</string>
+    <string name="chat_folder_move_up">Придвижете се нагоре</string>
+    <string name="chat_folder_move_down">Придвижете се надолу</string>
+    <string name="chat_folder_edit">Преименуване</string>
+    <string name="conversations_move_to_folder">Преместване в папка</string>
+    <string name="settings_chat_folders_title">Папки за чат</string>
+    <string name="settings_chat_folders_summary">Създавайте, преименувайте и подреждайте папки</string>
+    <string name="settings_auto_compress_title">Компресирайте стари MMS снимки</string>
+    <string name="settings_auto_compress_summary">Веднъж на ден прекодирайте снимки в MMS, по-стари от 30 дни, като по-малки JPEG</string>
+    <string name="storage_chat_photos">Снимки: %1$d · %2$s (могат да бъдат компресирани)</string>
 </resources>

@@ -26,6 +26,8 @@ data class ExportUiState(
     val selectedIds: Set<Long>? = null,
     val format: ExportFormat = ExportFormat.JSON,
     val query: String = "",
+    /** JSON только с настройками и правилами, без сообщений. */
+    val settingsOnly: Boolean = false,
 ) {
     fun isSelected(threadId: Long): Boolean = selectedIds == null || threadId in selectedIds
 
@@ -63,13 +65,20 @@ class ExportViewModel(
     private val selectedIds = MutableStateFlow<Set<Long>?>(null)
     private val format = MutableStateFlow(ExportFormat.JSON)
     private val query = MutableStateFlow("")
+    private val settingsOnly = MutableStateFlow(false)
     private val conversations =
         observeConversations()
             .map { list -> (list.active + list.archived).sortedByDescending { item -> item.dateMillis } }
 
     val uiState: StateFlow<ExportUiState> =
-        combine(conversations, selectedIds, format, query) { list, selected, chosenFormat, filter ->
-            ExportUiState(conversations = list, selectedIds = selected, format = chosenFormat, query = filter)
+        combine(conversations, selectedIds, format, query, settingsOnly) { list, selected, chosenFormat, filter, only ->
+            ExportUiState(
+                conversations = list,
+                selectedIds = selected,
+                format = chosenFormat,
+                query = filter,
+                settingsOnly = only && chosenFormat == ExportFormat.JSON,
+            )
         }.stateIn(
             scope = viewModelScope,
             started = SharingStarted.WhileSubscribed(STOP_TIMEOUT_MILLIS),
@@ -78,6 +87,12 @@ class ExportViewModel(
 
     fun setFormat(value: ExportFormat) {
         format.value = value
+        if (value != ExportFormat.JSON) settingsOnly.value = false
+    }
+
+    /** Экспортировать только настройки и правила без сообщений (только JSON). */
+    fun setSettingsOnly(enabled: Boolean) {
+        settingsOnly.value = enabled && format.value == ExportFormat.JSON
     }
 
     fun setQuery(value: String) {
@@ -112,9 +127,11 @@ class ExportViewModel(
         threadIds: Set<Long>?,
         chosenFormat: ExportFormat,
         textOptions: TextExportOptions,
+        settingsOnly: Boolean = false,
     ): String =
         when (chosenFormat) {
-            ExportFormat.JSON -> buildBackupJson(threadIds)
+            ExportFormat.JSON ->
+                if (settingsOnly) buildBackupJson.buildPreferencesOnly() else buildBackupJson(threadIds)
             ExportFormat.SMS_BACKUP_XML -> buildBackupXml(threadIds)
             ExportFormat.TEXT ->
                 buildTextExport(

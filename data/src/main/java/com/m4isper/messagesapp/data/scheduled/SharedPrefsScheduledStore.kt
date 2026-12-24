@@ -89,6 +89,7 @@ class SharedPrefsScheduledStore(
                                                     put("contentType", attachment.contentType)
                                                     put("fileName", attachment.fileName)
                                                     put("filePath", attachment.filePath)
+                                                    put("sizeBytes", attachment.sizeBytes)
                                                 },
                                             )
                                         }
@@ -159,6 +160,7 @@ class SharedPrefsScheduledStore(
                             contentType = contentType,
                             fileName = item.optString("fileName"),
                             filePath = filePath,
+                            sizeBytes = item.optLong("sizeBytes", 0L),
                         ),
                     )
                 }

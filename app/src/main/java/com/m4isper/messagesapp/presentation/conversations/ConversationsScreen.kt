@@ -64,6 +64,7 @@ import com.m4isper.messagesapp.presentation.common.permissions.openAppSettings
 import com.m4isper.messagesapp.presentation.common.permissions.smsPermissionsToRequest
 import com.m4isper.messagesapp.presentation.common.sms.defaultSmsRoleIntent
 import com.m4isper.messagesapp.presentation.common.sms.isDefaultSmsApp
+import com.m4isper.messagesapp.presentation.conversations.components.ChatFolderAssignDialog
 import com.m4isper.messagesapp.presentation.conversations.components.ConversationFilterRow
 import com.m4isper.messagesapp.presentation.conversations.components.ConversationList
 import com.m4isper.messagesapp.presentation.conversations.components.ConversationSearchResults
@@ -118,6 +119,7 @@ fun ConversationsScreen(
     var pendingBlock by remember { mutableStateOf<ConversationSummary?>(null) }
     var snoozeTarget by remember { mutableStateOf<ConversationSummary?>(null) }
     var customizeTarget by remember { mutableStateOf<ConversationSummary?>(null) }
+    var pendingFolderIds by remember { mutableStateOf<Set<Long>?>(null) }
     var searchMode by rememberSaveable { mutableStateOf(false) }
     val scope = rememberCoroutineScope()
     val snoozedMessage = stringResource(R.string.conversation_snoozed)
@@ -228,6 +230,7 @@ fun ConversationsScreen(
         onDeleteSelected = viewModel::deleteConversations,
         onMarkReadSelected = { ids -> markReadAndCancelNotifications(context, viewModel, ids) },
         onMarkAllRead = { ids -> markReadAndCancelNotifications(context, viewModel, ids) },
+        onAssignFolderSelected = { ids -> pendingFolderIds = ids },
         onOpenArchive = onOpenArchive,
         onOpenLocked = onOpenLocked,
         onOpenBlocked = onOpenBlocked,
@@ -274,6 +277,17 @@ fun ConversationsScreen(
             },
             onDismiss = { pendingDelete = null },
             danger = true,
+        )
+    }
+
+    pendingFolderIds?.let { ids ->
+        ChatFolderAssignDialog(
+            folders = uiState.chatFolders.folders,
+            onPick = { folderId ->
+                pendingFolderIds = null
+                viewModel.assignFolderToThreads(ids, folderId)
+            },
+            onDismiss = { pendingFolderIds = null },
         )
     }
 
@@ -464,6 +478,7 @@ private fun ConversationsScaffold(
     onDeleteSelected: (Set<Long>) -> Unit,
     onMarkReadSelected: (Set<Long>) -> Unit,
     onMarkAllRead: (Set<Long>) -> Unit,
+    onAssignFolderSelected: (Set<Long>) -> Unit,
     onOpenArchive: () -> Unit,
     onOpenLocked: () -> Unit,
     onOpenBlocked: () -> Unit,
@@ -508,6 +523,10 @@ private fun ConversationsScaffold(
                 ConversationsSelectionTopBar(
                     selectedCount = selectedIds.size,
                     onClose = clearSelection,
+                    onAssignFolder = {
+                        onAssignFolderSelected(selectedIds)
+                        clearSelection()
+                    },
                     onArchive = {
                         onArchiveSelected(selectedIds)
                         clearSelection()

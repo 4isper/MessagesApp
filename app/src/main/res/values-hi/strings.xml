@@ -637,4 +637,26 @@
     <string name="storage_compress_done">%1$d फ़ोटो संपीड़ित की गईं, %2$s सहेजे गए</string>
     <string name="storage_compress_nothing">किसी फ़ोटो को संपीड़न की आवश्यकता नहीं है</string>
     <string name="storage_compress_failed">फ़ोटो को संपीड़ित नहीं किया जा सका</string>
+    <string name="export_settings_only_title">केवल सेटिंग्स और नियम</string>
+    <string name="export_settings_only_summary">संदेशों के बिना सेटिंग्स, टेम्प्लेट, नियम, फ़ोल्डर और चैट शैलियाँ निर्यात करें (केवल JSON)</string>
+    <string name="forward_rule_sim_title">सिम से भेजें</string>
+    <string name="forward_rule_sim_incoming">इनकमिंग सिम</string>
+    <string name="forward_rule_sim_default">डिफ़ॉल्ट सिम</string>
+    <string name="forward_rule_sim_label">सिम: %1$s</string>
+    <string name="scheduled_edit_add_attachment">अय्टाचमेंट जोडे</string>
+    <string name="scheduled_edit_remove_attachment">अनुलग्नक हटाएँ</string>
+    <string name="scheduled_attachment_failed">अनुलग्नक नहीं जोड़ा जा सका</string>
+    <string name="chat_folders_title">चैट फ़ोल्डर</string>
+    <string name="chat_folders_summary">फ़ोल्डर्स बनाएं और उनका क्रम निर्धारित करें। कस्टमाइज़ चैट में या चयन मोड से चैट असाइन करें।</string>
+    <string name="chat_folders_empty">अभी तक कोई फ़ोल्डर नहीं</string>
+    <string name="chat_folder_rename_title">फ़ोल्डर का नाम बदलें</string>
+    <string name="chat_folder_move_up">बढ़ाना</string>
+    <string name="chat_folder_move_down">नीचे की ओर</string>
+    <string name="chat_folder_edit">नाम बदलें</string>
+    <string name="conversations_move_to_folder">फ़ोल्डर में ले जाएँ</string>
+    <string name="settings_chat_folders_title">चैट फ़ोल्डर</string>
+    <string name="settings_chat_folders_summary">फ़ोल्डर बनाएं, नाम बदलें और क्रमबद्ध करें</string>
+    <string name="settings_auto_compress_title">पुरानी एमएमएस तस्वीरें संपीड़ित करें</string>
+    <string name="settings_auto_compress_summary">दिन में एक बार, 30 दिन से अधिक पुराने एमएमएस फ़ोटो को छोटे जेपीईजी के रूप में पुनः एन्कोड करें</string>
+    <string name="storage_chat_photos">तस्वीरें: %1$d · %2$s (संपीड़ित किया जा सकता है)</string>
 </resources>

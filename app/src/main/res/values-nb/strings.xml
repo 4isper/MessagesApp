@@ -637,4 +637,26 @@
     <string name="storage_compress_done">Komprimerte %1$d bilder, lagret %2$s</string>
     <string name="storage_compress_nothing">Ingen bilder trenger komprimering</string>
     <string name="storage_compress_failed">Kunne ikke komprimere bilder</string>
+    <string name="export_settings_only_title">Kun innstillinger og regler</string>
+    <string name="export_settings_only_summary">Eksporter innstillinger, maler, regler, mapper og chattestiler uten meldinger (kun JSON)</string>
+    <string name="forward_rule_sim_title">Send fra SIM</string>
+    <string name="forward_rule_sim_incoming">Innkommende SIM</string>
+    <string name="forward_rule_sim_default">Standard SIM</string>
+    <string name="forward_rule_sim_label">SIM: %1$s</string>
+    <string name="scheduled_edit_add_attachment">Legg til vedlegg</string>
+    <string name="scheduled_edit_remove_attachment">Fjern vedlegg</string>
+    <string name="scheduled_attachment_failed">Kunne ikke legge til vedlegg</string>
+    <string name="chat_folders_title">Chat-mapper</string>
+    <string name="chat_folders_summary">Opprett mapper og angi rekkefølgen deres. Tildel chatter i Tilpass chat eller fra valgmodus.</string>
+    <string name="chat_folders_empty">Ingen mapper ennå</string>
+    <string name="chat_folder_rename_title">Gi nytt navn til mappen</string>
+    <string name="chat_folder_move_up">Flytt opp</string>
+    <string name="chat_folder_move_down">Flytt ned</string>
+    <string name="chat_folder_edit">Gi nytt navn</string>
+    <string name="conversations_move_to_folder">Flytt til mappe</string>
+    <string name="settings_chat_folders_title">Chat-mapper</string>
+    <string name="settings_chat_folders_summary">Opprett, gi nytt navn og bestill mapper</string>
+    <string name="settings_auto_compress_title">Komprimer gamle MMS-bilder</string>
+    <string name="settings_auto_compress_summary">En gang om dagen, omkode bilder i MMS eldre enn 30 dager som mindre JPEG-er</string>
+    <string name="storage_chat_photos">Bilder: %1$d · %2$s (kan komprimeres)</string>
 </resources>

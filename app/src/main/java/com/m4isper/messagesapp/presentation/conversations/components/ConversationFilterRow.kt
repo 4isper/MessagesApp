@@ -28,6 +28,7 @@ fun ConversationFilterRow(
     selectedFolderId: String? = null,
     folderCounts: Map<String, Int> = emptyMap(),
     onSelectFolder: (String?) -> Unit = {},
+    showSmartFilters: Boolean = true,
 ) {
     val spacing = LocalSpacing.current
     Row(
@@ -38,17 +39,19 @@ fun ConversationFilterRow(
                 .padding(horizontal = spacing.m, vertical = spacing.xs),
         horizontalArrangement = Arrangement.spacedBy(spacing.s),
     ) {
-        ConversationFilter.entries.forEach { filter ->
-            FilterChip(
-                selected = filter == selected,
-                onClick = { onSelect(filter) },
-                label = {
-                    val label = stringResource(filter.labelRes)
-                    val count = counts[filter] ?: 0
-                    Text(if (count > 0) "$label · $count" else label)
-                },
-                modifier = Modifier.testTag("conversation_filter_${filter.name.lowercase()}"),
-            )
+        if (showSmartFilters) {
+            ConversationFilter.entries.forEach { filter ->
+                FilterChip(
+                    selected = filter == selected,
+                    onClick = { onSelect(filter) },
+                    label = {
+                        val label = stringResource(filter.labelRes)
+                        val count = counts[filter] ?: 0
+                        Text(if (count > 0) "$label · $count" else label)
+                    },
+                    modifier = Modifier.testTag("conversation_filter_${filter.name.lowercase()}"),
+                )
+            }
         }
         folders.forEach { folder ->
             FilterChip(

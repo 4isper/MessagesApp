@@ -637,4 +637,26 @@
     <string name="storage_compress_done">Zkomprimováno %1$d fotek, uloženo %2$s</string>
     <string name="storage_compress_nothing">Žádné fotografie nepotřebovaly kompresi</string>
     <string name="storage_compress_failed">Fotografie nelze komprimovat</string>
+    <string name="export_settings_only_title">Pouze nastavení a pravidla</string>
+    <string name="export_settings_only_summary">Export nastavení, šablon, pravidel, složek a stylů chatu bez zpráv (pouze JSON)</string>
+    <string name="forward_rule_sim_title">Odeslat ze SIM</string>
+    <string name="forward_rule_sim_incoming">Příchozí SIM</string>
+    <string name="forward_rule_sim_default">Výchozí SIM</string>
+    <string name="forward_rule_sim_label">SIM: %1$s</string>
+    <string name="scheduled_edit_add_attachment">Přidat přílohu</string>
+    <string name="scheduled_edit_remove_attachment">Odstraňte přílohu</string>
+    <string name="scheduled_attachment_failed">Přílohu nelze přidat</string>
+    <string name="chat_folders_title">Složky chatu</string>
+    <string name="chat_folders_summary">Vytvořte složky a nastavte jejich pořadí. Přiřaďte chaty v Přizpůsobit chat nebo z režimu výběru.</string>
+    <string name="chat_folders_empty">Zatím žádné složky</string>
+    <string name="chat_folder_rename_title">Přejmenovat složku</string>
+    <string name="chat_folder_move_up">Posuňte se nahoru</string>
+    <string name="chat_folder_move_down">Posuňte se dolů</string>
+    <string name="chat_folder_edit">Přejmenovat</string>
+    <string name="conversations_move_to_folder">Přesunout do složky</string>
+    <string name="settings_chat_folders_title">Složky chatu</string>
+    <string name="settings_chat_folders_summary">Vytvářejte, přejmenovávejte a objednávajte složky</string>
+    <string name="settings_auto_compress_title">Komprimujte staré fotografie MMS</string>
+    <string name="settings_auto_compress_summary">Jednou denně překódujte fotografie v MMS starší než 30 dní jako menší JPEG</string>
+    <string name="storage_chat_photos">Fotky: %1$d · %2$s (lze komprimovat)</string>
 </resources>

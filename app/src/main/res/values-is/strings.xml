@@ -637,4 +637,26 @@
     <string name="storage_compress_done">Þjappað %1$d myndir, vistaðar %2$s</string>
     <string name="storage_compress_nothing">Engar myndir þarf þjöppun</string>
     <string name="storage_compress_failed">Ekki tókst að þjappa myndum</string>
+    <string name="export_settings_only_title">Aðeins stillingar og reglur</string>
+    <string name="export_settings_only_summary">Flytja út stillingar, sniðmát, reglur, möppur og spjallstíl án skilaboða (aðeins JSON)</string>
+    <string name="forward_rule_sim_title">Senda frá SIM</string>
+    <string name="forward_rule_sim_incoming">SIM-kort á innleið</string>
+    <string name="forward_rule_sim_default">Sjálfgefið SIM</string>
+    <string name="forward_rule_sim_label">SIM: %1$s</string>
+    <string name="scheduled_edit_add_attachment">Bæta við viðhengi</string>
+    <string name="scheduled_edit_remove_attachment">Fjarlægðu viðhengi</string>
+    <string name="scheduled_attachment_failed">Ekki tókst að bæta viðhengi við</string>
+    <string name="chat_folders_title">Spjallmöppur</string>
+    <string name="chat_folders_summary">Búðu til möppur og stilltu röð þeirra. Úthlutaðu spjalli í Sérsniðið spjall eða úr valstillingu.</string>
+    <string name="chat_folders_empty">Engar möppur ennþá</string>
+    <string name="chat_folder_rename_title">Endurnefna möppu</string>
+    <string name="chat_folder_move_up">Færðu þig upp</string>
+    <string name="chat_folder_move_down">Færðu þig niður</string>
+    <string name="chat_folder_edit">Endurnefna</string>
+    <string name="conversations_move_to_folder">Færa í möppu</string>
+    <string name="settings_chat_folders_title">Spjallmöppur</string>
+    <string name="settings_chat_folders_summary">Búðu til, endurnefna og pantaðu möppur</string>
+    <string name="settings_auto_compress_title">Þjappaðu gömlum MMS myndum</string>
+    <string name="settings_auto_compress_summary">Einu sinni á dag skaltu endurkóða myndir í MMS eldri en 30 dögum sem minni JPEG myndir</string>
+    <string name="storage_chat_photos">Myndir: %1$d · %2$s (hægt að þjappa saman)</string>
 </resources>

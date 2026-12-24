@@ -637,4 +637,26 @@
     <string name="storage_compress_done">Mifananidzo %1$d yakadzvanywa, yachengetwa %2$s</string>
     <string name="storage_compress_nothing">Hapana mapikicha aida compression</string>
     <string name="storage_compress_failed">Hatina kukwanisa kudzvanya mafoto</string>
+    <string name="export_settings_only_title">Settings &amp; mitemo chete</string>
+    <string name="export_settings_only_summary">Export marongero, matemplate, mitemo, maforodha uye masitaera ekutaura pasina mameseji (JSON chete)</string>
+    <string name="forward_rule_sim_title">Tumira kubva kuSIM</string>
+    <string name="forward_rule_sim_incoming">SIM iri kuuya</string>
+    <string name="forward_rule_sim_default">Default SIM</string>
+    <string name="forward_rule_sim_label">SIM: %1$s</string>
+    <string name="scheduled_edit_add_attachment">Wedzera attachment</string>
+    <string name="scheduled_edit_remove_attachment">Bvisa attachment</string>
+    <string name="scheduled_attachment_failed">Hatina kukwanisa kuwedzera chinamatidzwa</string>
+    <string name="chat_folders_title">Chat folders</string>
+    <string name="chat_folders_summary">Gadzira maforodha uye isa kurongeka kwavo. Govera chats muGadzirisa chat kana kubva pakusarudza maitiro.</string>
+    <string name="chat_folders_empty">Hapasati pave nemafolder</string>
+    <string name="chat_folder_rename_title">Rename folder</string>
+    <string name="chat_folder_move_up">Enda kumusoro</string>
+    <string name="chat_folder_move_down">Enda pasi</string>
+    <string name="chat_folder_edit">Rename</string>
+    <string name="conversations_move_to_folder">Enda kune folda</string>
+    <string name="settings_chat_folders_title">Chat folders</string>
+    <string name="settings_chat_folders_summary">Gadzira, tumidza zita uye rongedza maforodha</string>
+    <string name="settings_auto_compress_title">Dzvanya mapikicha ekare eMMS</string>
+    <string name="settings_auto_compress_summary">Kamwe chete pazuva, re-encode mafoto muMMS anopfuura mazuva makumi matatu semaJPEG madiki</string>
+    <string name="storage_chat_photos">Mifananidzo: %1$d · %2$s (inogona kudzvanywa)</string>
 </resources>

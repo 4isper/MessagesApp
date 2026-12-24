@@ -637,4 +637,26 @@
     <string name="storage_compress_done">ບີບອັດ %1$d ຮູບ, ບັນທຶກ %2$s</string>
     <string name="storage_compress_nothing">ບໍ່ຈຳເປັນຕ້ອງບີບອັດຮູບ</string>
     <string name="storage_compress_failed">ບໍ່ສາມາດບີບອັດຮູບພາບໄດ້</string>
+    <string name="export_settings_only_title">ການຕັ້ງຄ່າ ແລະກົດລະບຽບເທົ່ານັ້ນ</string>
+    <string name="export_settings_only_summary">ສົ່ງອອກການຕັ້ງຄ່າ, ແມ່ແບບ, ກົດລະບຽບ, ໂຟນເດີ ແລະຮູບແບບການສົນທະນາໂດຍບໍ່ມີຂໍ້ຄວາມ (JSON ເທົ່ານັ້ນ)</string>
+    <string name="forward_rule_sim_title">ສົ່ງຈາກ SIM</string>
+    <string name="forward_rule_sim_incoming">ຊິມເຂົ້າ</string>
+    <string name="forward_rule_sim_default">SIM ເລີ່ມຕົ້ນ</string>
+    <string name="forward_rule_sim_label">ຊິມ: %1$s</string>
+    <string name="scheduled_edit_add_attachment">ເພີ່ມໄຟລ໌ແນບ</string>
+    <string name="scheduled_edit_remove_attachment">ເອົາໄຟລ໌ແນບ</string>
+    <string name="scheduled_attachment_failed">ບໍ່ສາມາດເພີ່ມໄຟລ໌ແນບໄດ້</string>
+    <string name="chat_folders_title">ໂຟນເດີສົນທະນາ</string>
+    <string name="chat_folders_summary">ສ້າງໂຟນເດີແລະກໍານົດຄໍາສັ່ງຂອງເຂົາເຈົ້າ. ກຳນົດການສົນທະນາໃນ ປັບແຕ່ງການສົນທະນາ ຫຼືຈາກໂໝດການເລືອກ.</string>
+    <string name="chat_folders_empty">ບໍ່ມີໂຟນເດີເທື່ອ</string>
+    <string name="chat_folder_rename_title">ປ່ຽນຊື່ໂຟນເດີ</string>
+    <string name="chat_folder_move_up">ຍ້າຍຂຶ້ນ</string>
+    <string name="chat_folder_move_down">ຍ້າຍລົງ</string>
+    <string name="chat_folder_edit">ປ່ຽນຊື່</string>
+    <string name="conversations_move_to_folder">ຍ້າຍໄປໂຟນເດີ</string>
+    <string name="settings_chat_folders_title">ໂຟນເດີສົນທະນາ</string>
+    <string name="settings_chat_folders_summary">ສ້າງ, ປ່ຽນຊື່ ແລະສັ່ງໂຟນເດີ</string>
+    <string name="settings_auto_compress_title">ບີບອັດຮູບ MMS ເກົ່າ</string>
+    <string name="settings_auto_compress_summary">ມື້ລະຄັ້ງ, ເຂົ້າລະຫັດຮູບພາບໃນ MMS ເກົ່າກວ່າ 30 ມື້ເປັນ JPEG ໜ້ອຍລົງ</string>
+    <string name="storage_chat_photos">ຮູບພາບ: %1$d · %2$s (ສາມາດບີບອັດໄດ້)</string>
 </resources>

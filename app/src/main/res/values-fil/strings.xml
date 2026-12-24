@@ -637,4 +637,26 @@
     <string name="storage_compress_done">Na-compress ang %1$d na larawan, na-save ang %2$s</string>
     <string name="storage_compress_nothing">Walang mga larawan na nangangailangan ng compression</string>
     <string name="storage_compress_failed">Hindi ma-compress ang mga larawan</string>
+    <string name="export_settings_only_title">Mga setting at panuntunan lang</string>
+    <string name="export_settings_only_summary">I-export ang mga setting, template, panuntunan, folder, at istilo ng chat nang walang mga mensahe (JSON lang)</string>
+    <string name="forward_rule_sim_title">Ipadala mula sa SIM</string>
+    <string name="forward_rule_sim_incoming">Papasok na SIM</string>
+    <string name="forward_rule_sim_default">Default na SIM</string>
+    <string name="forward_rule_sim_label">SIM: %1$s</string>
+    <string name="scheduled_edit_add_attachment">Magdagdag ng attachment</string>
+    <string name="scheduled_edit_remove_attachment">Alisin ang attachment</string>
+    <string name="scheduled_attachment_failed">Hindi makapagdagdag ng attachment</string>
+    <string name="chat_folders_title">Mga folder ng chat</string>
+    <string name="chat_folders_summary">Lumikha ng mga folder at itakda ang kanilang pagkakasunud-sunod. Magtalaga ng mga chat sa I-customize ang chat o mula sa selection mode.</string>
+    <string name="chat_folders_empty">Wala pang mga folder</string>
+    <string name="chat_folder_rename_title">Palitan ang pangalan ng folder</string>
+    <string name="chat_folder_move_up">Umakyat</string>
+    <string name="chat_folder_move_down">Ilipat pababa</string>
+    <string name="chat_folder_edit">Palitan ang pangalan</string>
+    <string name="conversations_move_to_folder">Ilipat sa folder</string>
+    <string name="settings_chat_folders_title">Mga folder ng chat</string>
+    <string name="settings_chat_folders_summary">Lumikha, palitan ang pangalan at mag-order ng mga folder</string>
+    <string name="settings_auto_compress_title">I-compress ang mga lumang MMS na larawan</string>
+    <string name="settings_auto_compress_summary">Isang beses sa isang araw, muling i-encode ang mga larawan sa MMS na mas matanda sa 30 araw bilang mas maliliit na JPEG</string>
+    <string name="storage_chat_photos">Mga Larawan: %1$d · %2$s (maaaring i-compress)</string>
 </resources>

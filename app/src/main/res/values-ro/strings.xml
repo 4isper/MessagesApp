@@ -637,4 +637,26 @@
     <string name="storage_compress_done">%1$d fotografii comprimate, %2$s salvate</string>
     <string name="storage_compress_nothing">Nicio fotografie nu necesită compresie</string>
     <string name="storage_compress_failed">Nu s-au putut comprima fotografiile</string>
+    <string name="export_settings_only_title">Numai setări și reguli</string>
+    <string name="export_settings_only_summary">Exportați setări, șabloane, reguli, dosare și stiluri de chat fără mesaje (numai JSON)</string>
+    <string name="forward_rule_sim_title">Trimite de pe SIM</string>
+    <string name="forward_rule_sim_incoming">SIM primit</string>
+    <string name="forward_rule_sim_default">SIM implicit</string>
+    <string name="forward_rule_sim_label">SIM: %1$s</string>
+    <string name="scheduled_edit_add_attachment">Adăugați atașament</string>
+    <string name="scheduled_edit_remove_attachment">Scoateți atașamentul</string>
+    <string name="scheduled_attachment_failed">Nu s-a putut adăuga atașamentul</string>
+    <string name="chat_folders_title">Dosare de chat</string>
+    <string name="chat_folders_summary">Creați foldere și setați-le ordinea. Atribuiți chat-uri în Personalizare chat sau din modul de selecție.</string>
+    <string name="chat_folders_empty">Niciun folder încă</string>
+    <string name="chat_folder_rename_title">Redenumiți folderul</string>
+    <string name="chat_folder_move_up">Mișcă-te în sus</string>
+    <string name="chat_folder_move_down">Deplasați-vă în jos</string>
+    <string name="chat_folder_edit">Redenumiți</string>
+    <string name="conversations_move_to_folder">Mutați în dosar</string>
+    <string name="settings_chat_folders_title">Dosare de chat</string>
+    <string name="settings_chat_folders_summary">Creați, redenumiți și comandați foldere</string>
+    <string name="settings_auto_compress_title">Comprimați fotografii MMS vechi</string>
+    <string name="settings_auto_compress_summary">O dată pe zi, re-codificați fotografiile în MMS mai vechi de 30 de zile ca JPEG mai mici</string>
+    <string name="storage_chat_photos">Fotografii: %1$d · %2$s (poate fi comprimate)</string>
 </resources>

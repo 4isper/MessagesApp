@@ -637,4 +637,26 @@
     <string name="storage_compress_done">%1$d장의 사진을 압축하고 %2$s을 저장했습니다.</string>
     <string name="storage_compress_nothing">사진 압축이 필요하지 않습니다.</string>
     <string name="storage_compress_failed">사진을 압축할 수 없습니다.</string>
+    <string name="export_settings_only_title">설정 및 규칙만</string>
+    <string name="export_settings_only_summary">메시지 없이 설정, 템플릿, 규칙, 폴더 및 채팅 스타일 내보내기(JSON만 해당)</string>
+    <string name="forward_rule_sim_title">SIM에서 보내기</string>
+    <string name="forward_rule_sim_incoming">수신 SIM</string>
+    <string name="forward_rule_sim_default">기본 SIM</string>
+    <string name="forward_rule_sim_label">SIM: %1$s</string>
+    <string name="scheduled_edit_add_attachment">첨부파일 추가</string>
+    <string name="scheduled_edit_remove_attachment">첨부파일 삭제</string>
+    <string name="scheduled_attachment_failed">첨부파일을 추가할 수 없습니다.</string>
+    <string name="chat_folders_title">채팅 폴더</string>
+    <string name="chat_folders_summary">폴더를 만들고 순서를 설정하세요. 채팅 사용자 정의 또는 선택 모드에서 채팅을 할당하세요.</string>
+    <string name="chat_folders_empty">아직 폴더가 없습니다.</string>
+    <string name="chat_folder_rename_title">폴더 이름 바꾸기</string>
+    <string name="chat_folder_move_up">위로 이동</string>
+    <string name="chat_folder_move_down">아래로 이동</string>
+    <string name="chat_folder_edit">이름 바꾸기</string>
+    <string name="conversations_move_to_folder">폴더로 이동</string>
+    <string name="settings_chat_folders_title">채팅 폴더</string>
+    <string name="settings_chat_folders_summary">폴더 생성, 이름 바꾸기 및 순서 지정</string>
+    <string name="settings_auto_compress_title">오래된 MMS 사진 압축</string>
+    <string name="settings_auto_compress_summary">하루에 한 번 30일이 지난 MMS의 사진을 더 작은 JPEG로 다시 인코딩합니다.</string>
+    <string name="storage_chat_photos">사진: %1$d · %2$s(압축 가능)</string>
 </resources>

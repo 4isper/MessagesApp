@@ -637,4 +637,26 @@
     <string name="storage_compress_done">Komprimeret %1$d billeder, gemt %2$s</string>
     <string name="storage_compress_nothing">Ingen billeder kræves komprimering</string>
     <string name="storage_compress_failed">Kunne ikke komprimere billeder</string>
+    <string name="export_settings_only_title">Kun indstillinger og regler</string>
+    <string name="export_settings_only_summary">Eksporter indstillinger, skabeloner, regler, mapper og chatstile uden beskeder (kun JSON)</string>
+    <string name="forward_rule_sim_title">Send fra SIM</string>
+    <string name="forward_rule_sim_incoming">Indgående SIM</string>
+    <string name="forward_rule_sim_default">Standard SIM</string>
+    <string name="forward_rule_sim_label">SIM: %1$s</string>
+    <string name="scheduled_edit_add_attachment">Tilføj vedhæftet fil</string>
+    <string name="scheduled_edit_remove_attachment">Fjern vedhæftet fil</string>
+    <string name="scheduled_attachment_failed">Kunne ikke tilføje vedhæftet fil</string>
+    <string name="chat_folders_title">Chat mapper</string>
+    <string name="chat_folders_summary">Opret mapper og indstil deres rækkefølge. Tildel chats i Tilpas chat eller fra valgtilstand.</string>
+    <string name="chat_folders_empty">Ingen mapper endnu</string>
+    <string name="chat_folder_rename_title">Omdøb mappe</string>
+    <string name="chat_folder_move_up">Flyt op</string>
+    <string name="chat_folder_move_down">Flyt ned</string>
+    <string name="chat_folder_edit">Omdøb</string>
+    <string name="conversations_move_to_folder">Flyt til mappe</string>
+    <string name="settings_chat_folders_title">Chat mapper</string>
+    <string name="settings_chat_folders_summary">Opret, omdøb og bestil mapper</string>
+    <string name="settings_auto_compress_title">Komprimer gamle MMS-billeder</string>
+    <string name="settings_auto_compress_summary">En gang om dagen, genindkode billeder i MMS ældre end 30 dage som mindre JPEG\'er</string>
+    <string name="storage_chat_photos">Billeder: %1$d · %2$s (kan komprimeres)</string>
 </resources>

@@ -637,4 +637,26 @@
     <string name="storage_compress_done">Compressed %1$d photos, saved %2$s</string>
     <string name="storage_compress_nothing">ߖߌ߬ߦߊ߬ߓߍ߫ ߕߐ߬ߢߐ߲߬ߠߌ߲ ߡߊ߬ߞߏ߬ ߕߍ߫</string>
     <string name="storage_compress_failed">ߖߊߥߵ ߕߋ߫ ߛߋ߫ ߞߊ߬ ߘߜ߭ߐߦߊ</string>
+    <string name="export_settings_only_title">ߟߊ߬ߓߍ߲߬ߢߐ߲߰ߡߦߊ߬ߘߊ ߣߌ߫ ߞߎ߬ߙߎ߲߬ߘߎ ߟߎ߬ ߘߐߙߐ߲߫</string>
+    <string name="export_settings_only_summary">ߟߊ߬ߓߍ߲߬ߢߐ߲߰ߡߦߊ߬ߘߊ ߟߎ߬ ߟߊߝߏߦߌ߸ ߞߍߛߋ߲߸ ߞߎ߬ߙߎ߲߬ߘߎ ߟߎ߬߸ ߓߘߊ߬ߟߋ߲ ߠߎ߬ ߊ߬ ߣߌ߫ ߓߊ߬ߘߏ߬ߢߐ߲߰ߦߊ ߛߎ߯ߦߊ ߟߎ߬ ߣߌ߫ ߗߋߛߓߍߙߋ߲ ߠߎ߬ ߕߍ߫ (JSON ߘߐߙߐ߲߫)</string>
+    <string name="forward_rule_sim_title">ߗߋߟߌ ߞߊ߬ ߓߐ߫ ߛߌߡ</string>
+    <string name="forward_rule_sim_incoming">ߛߌߡߎ߲ ߡߌ߲ ߓߋ߫ ߘߏ߲</string>
+    <string name="forward_rule_sim_default">ߛߌߡ ߞߍߢߊߖߏߣߊ</string>
+    <string name="forward_rule_sim_label">SIM: %1$s</string>
+    <string name="scheduled_edit_add_attachment">ߛߌ߬ߘߌߒߝߍ߭ ߝߙߊ߬</string>
+    <string name="scheduled_edit_remove_attachment">ߛߌ߬ߘߌߒߝߍ߭ ߖߏ߬ߛߌ߬</string>
+    <string name="scheduled_attachment_failed">ߊ߬ ߡߊ߫ ߛߋ߫ ߞߊ߬ ߛߌ߬ߘߌߒߝߍ߭ ߝߙߊ߬ ߊ߬ ߞߊ߲߬</string>
+    <string name="chat_folders_title">ߓߊ߬ߘߏ߬ ߓߘߊ߬ߟߋ߲ ߠߎ߬</string>
+    <string name="chat_folders_summary">ߓߘߊ߬ߟߋ߲ ߠߎ߬ ߛߌ߲ߘߌ߫ ߞߵߊ߬ߟߎ߬ ߘߊߕߐߡߦߊߟߌ ߘߊ߲߬ߠߊߕߍ߰. ߓߊ߬ߘߏ߬ߢߐ߲߰ߦߊ ߞߙߍߞߙߍߟߌ ߓߊ߬ߘߏ߬ߢߐ߲߰ߦߊ ߞߙߍߞߙߍߣߍ߲ ߘߐ߫ ߥߟߊ߫ ߞߊ߬ ߓߐ߫ ߛߎߥߊ߲ߘߟߌ ߗߏ߯ߦߊ ߘߐ߫.</string>
+    <string name="chat_folders_empty">ߓߘߊ߬ߟߋ߲߬ ߕߴߦߋ߲߬ ߡߎߣߎ߲߬</string>
+    <string name="chat_folder_rename_title">ߓߘߊ߬ߟߋ߲ ߕߐ߯ ߡߊߝߊ߬ߟߋ߲߬</string>
+    <string name="chat_folder_move_up">ߕߊ߯ ߛߊ߲ߝߍ߬</string>
+    <string name="chat_folder_move_down">ߡߊߘߏ߬ߣߌ߲߬ ߞߊ߬ ߘߎ߰ߟߊ߫</string>
+    <string name="chat_folder_edit">ߕߐ߯ ߡߊߝߊ߬ߟߋ߲</string>
+    <string name="conversations_move_to_folder">ߦߟߍ߬ߡߊ ߞߊ߬ ߕߊ߯ ߓߘߊ߬ߟߋ߲ ߞߣߐ߫</string>
+    <string name="settings_chat_folders_title">ߓߊ߬ߘߏ߬ ߓߘߊ߬ߟߋ߲ ߠߎ߬</string>
+    <string name="settings_chat_folders_summary">ߓߘߊ߬ߟߋ߲ ߛߌ߲ߘߌ߸ ߕߐ߮ ߡߊߝߊ߬ߟߋ߲߬ ߊ߬ ߣߌ߫ ߞߵߊ߬ ߡߊߞߟߌ߫</string>
+    <string name="settings_auto_compress_title">MMS ߖߊ߭ ߞߙߐߥߵ ߘߜ߭ߐߦߊ</string>
+    <string name="settings_auto_compress_summary">ߛߋ߲߬ߢߊ߬ ߞߋߟߋ߲߫ ߕߋ߬ߟߋ ߞߘߐ߫߸ ߌ ߦߋ߫ ߖߌ߬ߦߊ߬ߓߍ ߟߎ߬ ߘߏߝߙߍߕߍߦߊ߫ MMS ߞߣߐ߫ ߡߍ߲ ߠߎ߬ ߞߘߐ߬ߡߊ߲߫ ߕߋ߬ߟߋ߫ ߃߀ ߘߌ߫ ߌߞߏ߫ JPEGs ߘߐ߰ߡߊ߲߬ߣߍ߲ ߠߎ߬</string>
+    <string name="storage_chat_photos">ߖߊߥߵ: %1$d · %2$s (ߓߋ߫ ߛߋ߫ ߞߊ߬ ߡߌ߬ߣߍ߬)</string>
 </resources>

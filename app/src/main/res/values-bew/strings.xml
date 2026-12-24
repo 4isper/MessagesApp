@@ -637,4 +637,26 @@
     <string name="storage_compress_done">Dikompres %1$d foto, disimpan %2$s</string>
     <string name="storage_compress_nothing">Gak perlu foto yang dikompresi</string>
     <string name="storage_compress_failed">Gak bisa kompres foto</string>
+    <string name="export_settings_only_title">Cuma pengaturan &amp; aturan</string>
+    <string name="export_settings_only_summary">Ekspor pengaturan, templat, aturan, folder dan gaya obrolan tanpa pesan (JSON doang)</string>
+    <string name="forward_rule_sim_title">Kirim dari SIM</string>
+    <string name="forward_rule_sim_incoming">SIM yang masuk</string>
+    <string name="forward_rule_sim_default">SIM bawaan</string>
+    <string name="forward_rule_sim_label">SIM: %1$s</string>
+    <string name="scheduled_edit_add_attachment">Tambahin lampiran</string>
+    <string name="scheduled_edit_remove_attachment">Hapus lampiran</string>
+    <string name="scheduled_attachment_failed">Kagak bisa nambahin lampiran</string>
+    <string name="chat_folders_title">Folder obrolan</string>
+    <string name="chat_folders_summary">Bikin folder dan atur urutannya. Netepin obrolan di obrolan khusus atau dari mode pilihan.</string>
+    <string name="chat_folders_empty">Belom ada map</string>
+    <string name="chat_folder_rename_title">Ganti nama folder</string>
+    <string name="chat_folder_move_up">Naik</string>
+    <string name="chat_folder_move_down">Turun</string>
+    <string name="chat_folder_edit">Ganti nama</string>
+    <string name="conversations_move_to_folder">Pindah ke map</string>
+    <string name="settings_chat_folders_title">Folder obrolan</string>
+    <string name="settings_chat_folders_summary">Bikin, ganti nama, dan urutin folder</string>
+    <string name="settings_auto_compress_title">Kompres foto MMS lama</string>
+    <string name="settings_auto_compress_summary">Sehari sekali, kode ulang foto di MMS yang lebih tua dari 30 hari jadi JPEG yang lebih kecil</string>
+    <string name="storage_chat_photos">Foto: %1$d · %2$s (bisa dikompresi)</string>
 </resources>

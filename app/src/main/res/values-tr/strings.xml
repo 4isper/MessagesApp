@@ -637,4 +637,26 @@
     <string name="storage_compress_done">%1$d fotoğraf sıkıştırıldı, %2$s kaydedildi</string>
     <string name="storage_compress_nothing">Fotoğrafların sıkıştırılmasına gerek yok</string>
     <string name="storage_compress_failed">Fotoğraflar sıkıştırılamadı</string>
+    <string name="export_settings_only_title">Yalnızca ayarlar ve kurallar</string>
+    <string name="export_settings_only_summary">Ayarları, şablonları, kuralları, klasörleri ve sohbet stillerini mesaj olmadan dışa aktarın (yalnızca JSON)</string>
+    <string name="forward_rule_sim_title">SIM\'den gönder</string>
+    <string name="forward_rule_sim_incoming">Gelen SIM</string>
+    <string name="forward_rule_sim_default">Varsayılan SIM</string>
+    <string name="forward_rule_sim_label">SIM: %1$s</string>
+    <string name="scheduled_edit_add_attachment">Ek ekle</string>
+    <string name="scheduled_edit_remove_attachment">Eki kaldır</string>
+    <string name="scheduled_attachment_failed">Ek eklenemedi</string>
+    <string name="chat_folders_title">Sohbet klasörleri</string>
+    <string name="chat_folders_summary">Klasörler oluşturun ve sıralarını ayarlayın. Sohbetleri özelleştir\'de veya seçim modundan sohbetleri atayın.</string>
+    <string name="chat_folders_empty">Henüz klasör yok</string>
+    <string name="chat_folder_rename_title">Klasörü yeniden adlandır</string>
+    <string name="chat_folder_move_up">Yukarı taşı</string>
+    <string name="chat_folder_move_down">Aşağı taşı</string>
+    <string name="chat_folder_edit">Yeniden isimlendirmek</string>
+    <string name="conversations_move_to_folder">Klasöre taşı</string>
+    <string name="settings_chat_folders_title">Sohbet klasörleri</string>
+    <string name="settings_chat_folders_summary">Klasörleri oluşturun, yeniden adlandırın ve sıralayın</string>
+    <string name="settings_auto_compress_title">Eski MMS fotoğraflarını sıkıştır</string>
+    <string name="settings_auto_compress_summary">Günde bir kez, MMS\'deki 30 günden eski fotoğrafları daha küçük JPEG\'ler olarak yeniden kodlayın</string>
+    <string name="storage_chat_photos">Fotoğraflar: %1$d · %2$s (sıkıştırılabilir)</string>
 </resources>

@@ -637,4 +637,26 @@
     <string name="storage_compress_done">%1$d fotos comprimidas, guardadas %2$s</string>
     <string name="storage_compress_nothing">Nenhuma foto precisava de compressão</string>
     <string name="storage_compress_failed">Não foi possível comprimir fotos</string>
+    <string name="export_settings_only_title">Apenas definições e regras</string>
+    <string name="export_settings_only_summary">Exporte definições, modelos, regras, pastas e estilos de chat sem mensagens (apenas JSON)</string>
+    <string name="forward_rule_sim_title">Enviar do SIM</string>
+    <string name="forward_rule_sim_incoming">SIM recebido</string>
+    <string name="forward_rule_sim_default">SIM padrão</string>
+    <string name="forward_rule_sim_label">SIM: %1$s</string>
+    <string name="scheduled_edit_add_attachment">Adicionar anexo</string>
+    <string name="scheduled_edit_remove_attachment">Remover anexo</string>
+    <string name="scheduled_attachment_failed">Não foi possível adicionar o anexo</string>
+    <string name="chat_folders_title">Pastas de chat</string>
+    <string name="chat_folders_summary">Crie pastas e defina a sua ordem. Atribua os chats em Personalizar chat ou no modo de seleção.</string>
+    <string name="chat_folders_empty">Ainda não há pastas</string>
+    <string name="chat_folder_rename_title">Renomear pasta</string>
+    <string name="chat_folder_move_up">Subir</string>
+    <string name="chat_folder_move_down">Mover para baixo</string>
+    <string name="chat_folder_edit">Renomear</string>
+    <string name="conversations_move_to_folder">Mover para pasta</string>
+    <string name="settings_chat_folders_title">Pastas de chat</string>
+    <string name="settings_chat_folders_summary">Crie, renomeie e ordene pastas</string>
+    <string name="settings_auto_compress_title">Compactar fotos MMS antigas</string>
+    <string name="settings_auto_compress_summary">Uma vez por dia, recodificar as fotografias em MMS com mais de 30 dias como JPEGs mais pequenos</string>
+    <string name="storage_chat_photos">Fotos: %1$d · %2$s (podem ser comprimidas)</string>
 </resources>

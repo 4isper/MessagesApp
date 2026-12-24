@@ -6,6 +6,8 @@ data class ScheduledAttachment(
     val fileName: String,
     /** Абсолютный путь в приватном хранилище приложения; чистится при отмене/отправке. */
     val filePath: String,
+    /** Размер файла в байтах: нужен для проверки лимитов при добавлении вложений. */
+    val sizeBytes: Long = 0L,
 )
 
 /** Отложенное SMS или MMS: уйдёт получателю в [sendAtMillis], пока жив будильник. */

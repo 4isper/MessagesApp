@@ -637,4 +637,26 @@
     <string name="storage_compress_done">Skompresowane zdjęcia %1$d, zapisane %2$s</string>
     <string name="storage_compress_nothing">Żadne zdjęcia nie wymagały kompresji</string>
     <string name="storage_compress_failed">Nie można skompresować zdjęć</string>
+    <string name="export_settings_only_title">Tylko ustawienia i zasady</string>
+    <string name="export_settings_only_summary">Eksportuj ustawienia, szablony, reguły, foldery i style czatu bez wiadomości (tylko JSON)</string>
+    <string name="forward_rule_sim_title">Wyślij z karty SIM</string>
+    <string name="forward_rule_sim_incoming">Przychodząca karta SIM</string>
+    <string name="forward_rule_sim_default">Domyślna karta SIM</string>
+    <string name="forward_rule_sim_label">Karta SIM: %1$s</string>
+    <string name="scheduled_edit_add_attachment">Dodaj załącznik</string>
+    <string name="scheduled_edit_remove_attachment">Usuń załącznik</string>
+    <string name="scheduled_attachment_failed">Nie można dodać załącznika</string>
+    <string name="chat_folders_title">Foldery czatu</string>
+    <string name="chat_folders_summary">Twórz foldery i ustalaj ich kolejność. Przypisz czaty w Dostosuj czat lub w trybie wyboru.</string>
+    <string name="chat_folders_empty">Nie ma jeszcze folderów</string>
+    <string name="chat_folder_rename_title">Zmień nazwę folderu</string>
+    <string name="chat_folder_move_up">Podnieść</string>
+    <string name="chat_folder_move_down">Opuszczać</string>
+    <string name="chat_folder_edit">Przemianować</string>
+    <string name="conversations_move_to_folder">Przenieś do folderu</string>
+    <string name="settings_chat_folders_title">Foldery czatu</string>
+    <string name="settings_chat_folders_summary">Twórz, zmieniaj nazwy i porządkuj foldery</string>
+    <string name="settings_auto_compress_title">Kompresuj stare zdjęcia MMS</string>
+    <string name="settings_auto_compress_summary">Raz dziennie ponownie koduj zdjęcia w MMS-ach starsze niż 30 dni jako mniejsze pliki JPEG</string>
+    <string name="storage_chat_photos">Zdjęcia: %1$d · %2$s (można skompresować)</string>
 </resources>

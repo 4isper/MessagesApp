@@ -637,4 +637,26 @@
     <string name="storage_compress_done">Stisnjenih %1$d fotografij, shranjenih %2$s</string>
     <string name="storage_compress_nothing">Stiskanje fotografij ni potrebno</string>
     <string name="storage_compress_failed">Fotografije ni bilo mogoče stisniti</string>
+    <string name="export_settings_only_title">Samo nastavitve in pravila</string>
+    <string name="export_settings_only_summary">Izvozi nastavitve, predloge, pravila, mape in sloge klepeta brez sporočil (samo JSON)</string>
+    <string name="forward_rule_sim_title">Pošlji s kartice SIM</string>
+    <string name="forward_rule_sim_incoming">Dohodna kartica SIM</string>
+    <string name="forward_rule_sim_default">Privzeta SIM</string>
+    <string name="forward_rule_sim_label">SIM: %1$s</string>
+    <string name="scheduled_edit_add_attachment">Dodajte prilogo</string>
+    <string name="scheduled_edit_remove_attachment">Odstrani prilogo</string>
+    <string name="scheduled_attachment_failed">Priloge ni bilo mogoče dodati</string>
+    <string name="chat_folders_title">Mape za klepet</string>
+    <string name="chat_folders_summary">Ustvarite mape in nastavite njihov vrstni red. Dodeljevanje klepetov v Prilagodi klepet ali v izbirnem načinu.</string>
+    <string name="chat_folders_empty">Še ni map</string>
+    <string name="chat_folder_rename_title">Preimenuj mapo</string>
+    <string name="chat_folder_move_up">Premakni se navzgor</string>
+    <string name="chat_folder_move_down">Premakni se navzdol</string>
+    <string name="chat_folder_edit">Preimenuj</string>
+    <string name="conversations_move_to_folder">Premakni v mapo</string>
+    <string name="settings_chat_folders_title">Mape za klepet</string>
+    <string name="settings_chat_folders_summary">Ustvarite, preimenujte in razvrstite mape</string>
+    <string name="settings_auto_compress_title">Stisnite stare fotografije MMS</string>
+    <string name="settings_auto_compress_summary">Enkrat na dan znova kodirajte fotografije v MMS, starejše od 30 dni, kot manjše datoteke JPEG</string>
+    <string name="storage_chat_photos">Fotografije: %1$d · %2$s (lahko jih stisnemo)</string>
 </resources>

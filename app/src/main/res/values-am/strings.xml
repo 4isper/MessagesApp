@@ -637,4 +637,26 @@
     <string name="storage_compress_done">የታመቁ %1$d ፎቶዎች፣ %2$s ተቀምጠዋል</string>
     <string name="storage_compress_nothing">ምንም ፎቶዎች መጭመቅ አያስፈልጋቸውም።</string>
     <string name="storage_compress_failed">ፎቶዎችን መጭመቅ አልተቻለም</string>
+    <string name="export_settings_only_title">ቅንብሮች እና ደንቦች ብቻ</string>
+    <string name="export_settings_only_summary">ቅንጅቶችን፣ አብነቶችን፣ ደንቦችን፣ ማህደሮችን እና የውይይት ቅጦችን ያለ መልእክቶች ወደ ውጪ ላክ (JSON ብቻ)</string>
+    <string name="forward_rule_sim_title">ከሲም ላክ</string>
+    <string name="forward_rule_sim_incoming">ገቢ ሲም</string>
+    <string name="forward_rule_sim_default">ነባሪ ሲም</string>
+    <string name="forward_rule_sim_label">ሲም፡ %1$s</string>
+    <string name="scheduled_edit_add_attachment">አባሪ ጨምር</string>
+    <string name="scheduled_edit_remove_attachment">አባሪ አስወግድ</string>
+    <string name="scheduled_attachment_failed">አባሪ ማከል አልተቻለም</string>
+    <string name="chat_folders_title">የውይይት አቃፊዎች</string>
+    <string name="chat_folders_summary">አቃፊዎችን ይፍጠሩ እና ቅደም ተከተላቸውን ያዘጋጁ. በውይይት አብጅ ወይም ከምርጫ ሁነታ ውይይቶችን መድብ።</string>
+    <string name="chat_folders_empty">እስካሁን ምንም አቃፊዎች የሉም</string>
+    <string name="chat_folder_rename_title">አቃፊ እንደገና ይሰይሙ</string>
+    <string name="chat_folder_move_up">ወደ ላይ ተንቀሳቀስ</string>
+    <string name="chat_folder_move_down">ወደ ታች ውሰድ</string>
+    <string name="chat_folder_edit">እንደገና ይሰይሙ</string>
+    <string name="conversations_move_to_folder">ወደ አቃፊ ውሰድ</string>
+    <string name="settings_chat_folders_title">የውይይት አቃፊዎች</string>
+    <string name="settings_chat_folders_summary">አቃፊዎችን ይፍጠሩ፣ እንደገና ይሰይሙ እና ይዘዙ</string>
+    <string name="settings_auto_compress_title">የድሮ ኤምኤምኤስ ፎቶዎችን ጨመቅ</string>
+    <string name="settings_auto_compress_summary">በቀን አንድ ጊዜ፣ ከ30 ቀናት በላይ የቆዩ ፎቶዎችን በኤምኤምኤስ ውስጥ እንደ ትናንሽ JPEGዎች በድጋሚ ኮድ ያድርጉ</string>
+    <string name="storage_chat_photos">ፎቶዎች፡ %1$d · %2$s (ሊጨመቅ ይችላል)</string>
 </resources>

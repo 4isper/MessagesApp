@@ -34,6 +34,8 @@ data class StorageChatRow(
     val title: String,
     val messageCount: Int,
     val attachmentBytes: Long,
+    val photoCount: Int = 0,
+    val photoBytes: Long = 0L,
 )
 
 /** Состояние экрана «Хранилище». */
@@ -123,6 +125,8 @@ class StorageViewModel(
             title = titleMap[threadId].orEmpty(),
             messageCount = messageCount,
             attachmentBytes = attachmentBytes,
+            photoCount = photoCount,
+            photoBytes = photoBytes,
         )
 
     private companion object {

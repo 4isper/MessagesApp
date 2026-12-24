@@ -17,6 +17,7 @@ import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Search
+import androidx.compose.material.icons.filled.Tune
 import androidx.compose.material3.Button
 import androidx.compose.material3.Checkbox
 import androidx.compose.material3.Icon
@@ -49,6 +50,7 @@ import com.m4isper.messagesapp.presentation.common.format.rememberTimePattern
 import com.m4isper.messagesapp.presentation.settings.ExportPasswordDialog
 import com.m4isper.messagesapp.presentation.settings.components.SettingsInfo
 import com.m4isper.messagesapp.presentation.settings.components.SettingsSection
+import com.m4isper.messagesapp.presentation.settings.components.SettingsSwitch
 import com.m4isper.messagesapp.ui.adaptive.ReadingColumn
 import com.m4isper.messagesapp.ui.components.ScreenTopBar
 import com.m4isper.messagesapp.ui.theme.LocalSpacing
@@ -77,12 +79,14 @@ fun ExportScreen(
     var showPasswordDialog by remember { mutableStateOf(false) }
     var pendingPassword by remember { mutableStateOf("") }
     var pendingSelection by remember { mutableStateOf<Set<Long>?>(null) }
+    var pendingSettingsOnly by remember { mutableStateOf(false) }
     val textOptions = rememberTextExportOptions()
 
     val writeExport: (Uri?, ExportFormat) -> Unit = { uri, chosenFormat ->
         if (uri != null) {
             val password = pendingPassword
             val selected = pendingSelection
+            val onlySettings = pendingSettingsOnly
             scope.launch {
                 val written =
                     writeExportFile(
@@ -93,6 +97,7 @@ fun ExportScreen(
                         format = chosenFormat,
                         password = password,
                         textOptions = textOptions,
+                        settingsOnly = onlySettings,
                     )
                 Toast
                     .makeText(
@@ -136,15 +141,28 @@ fun ExportScreen(
                         .padding(vertical = spacing.s),
             ) {
                 ExportFormatSection(format = uiState.format, onFormatChange = viewModel::setFormat)
-                ExportChatsSection(
-                    uiState = uiState,
-                    onToggleAll = viewModel::toggleAll,
-                    onToggleThread = viewModel::toggleThread,
-                    onQueryChange = viewModel::setQuery,
-                )
+                if (uiState.format == ExportFormat.JSON) {
+                    SettingsSwitch(
+                        icon = Icons.Filled.Tune,
+                        label = stringResource(R.string.export_settings_only_title),
+                        description = stringResource(R.string.export_settings_only_summary),
+                        checked = uiState.settingsOnly,
+                        onCheckedChange = viewModel::setSettingsOnly,
+                        testTag = "export_settings_only",
+                    )
+                }
+                if (!uiState.settingsOnly) {
+                    ExportChatsSection(
+                        uiState = uiState,
+                        onToggleAll = viewModel::toggleAll,
+                        onToggleThread = viewModel::toggleThread,
+                        onQueryChange = viewModel::setQuery,
+                    )
+                }
                 Button(
                     onClick = {
                         pendingSelection = uiState.selectedIds
+                        pendingSettingsOnly = uiState.settingsOnly
                         if (uiState.format == ExportFormat.TEXT) {
                             pendingPassword = ""
                             textLauncher.launch("messages-export.txt")
@@ -152,7 +170,7 @@ fun ExportScreen(
                             showPasswordDialog = true
                         }
                     },
-                    enabled = uiState.conversations.isNotEmpty() && !uiState.selectionEmpty,
+                    enabled = uiState.settingsOnly || (uiState.conversations.isNotEmpty() && !uiState.selectionEmpty),
                     modifier =
                         Modifier
                             .fillMaxWidth()
@@ -171,6 +189,7 @@ fun ExportScreen(
                 showPasswordDialog = false
                 pendingPassword = password
                 pendingSelection = uiState.selectedIds
+                pendingSettingsOnly = uiState.settingsOnly
                 launchExport(
                     format = uiState.format,
                     launchJson = { jsonLauncher.launch("messages-backup.json") },
@@ -192,9 +211,10 @@ private suspend fun writeExportFile(
     format: ExportFormat,
     password: String,
     textOptions: TextExportOptions,
+    settingsOnly: Boolean,
 ): Boolean =
     runCatching {
-        val content = viewModel.buildContent(selectedIds, format, textOptions)
+        val content = viewModel.buildContent(selectedIds, format, textOptions, settingsOnly)
         val payload =
             if (password.isNotEmpty() && format != ExportFormat.TEXT) {
                 encryptBackup(content, password)

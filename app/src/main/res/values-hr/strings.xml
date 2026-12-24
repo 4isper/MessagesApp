@@ -637,4 +637,26 @@
     <string name="storage_compress_done">Komprimirano %1$d fotografija, spremljeno %2$s</string>
     <string name="storage_compress_nothing">Kompresija fotografija nije potrebna</string>
     <string name="storage_compress_failed">Nije moguće komprimirati fotografije</string>
+    <string name="export_settings_only_title">Samo postavke i pravila</string>
+    <string name="export_settings_only_summary">Izvoz postavki, predložaka, pravila, mapa i stilova razgovora bez poruka (samo JSON)</string>
+    <string name="forward_rule_sim_title">Pošalji sa SIM-a</string>
+    <string name="forward_rule_sim_incoming">Dolazni SIM</string>
+    <string name="forward_rule_sim_default">Zadana SIM kartica</string>
+    <string name="forward_rule_sim_label">SIM: %1$s</string>
+    <string name="scheduled_edit_add_attachment">Dodajte prilog</string>
+    <string name="scheduled_edit_remove_attachment">Ukloni privitak</string>
+    <string name="scheduled_attachment_failed">Nije moguće dodati privitak</string>
+    <string name="chat_folders_title">Mape za chat</string>
+    <string name="chat_folders_summary">Stvorite mape i postavite njihov redoslijed. Dodijelite chatove u Prilagodite chat ili iz načina odabira.</string>
+    <string name="chat_folders_empty">Još nema mapa</string>
+    <string name="chat_folder_rename_title">Preimenuj mapu</string>
+    <string name="chat_folder_move_up">Pomakni se gore</string>
+    <string name="chat_folder_move_down">Pomakni se dolje</string>
+    <string name="chat_folder_edit">Preimenovati</string>
+    <string name="conversations_move_to_folder">Premjesti u mapu</string>
+    <string name="settings_chat_folders_title">Mape za chat</string>
+    <string name="settings_chat_folders_summary">Stvorite, preimenujte i naručite mape</string>
+    <string name="settings_auto_compress_title">Komprimirajte stare MMS fotografije</string>
+    <string name="settings_auto_compress_summary">Jednom dnevno ponovno kodirajte fotografije u MMS-u starije od 30 dana kao manje JPEG datoteke</string>
+    <string name="storage_chat_photos">Fotografije: %1$d · %2$s (mogu se komprimirati)</string>
 </resources>

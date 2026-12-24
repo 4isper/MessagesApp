@@ -637,4 +637,26 @@
     <string name="storage_compress_done">Tihendatud %1$d fotot, salvestatud %2$s</string>
     <string name="storage_compress_nothing">Fotod ei vaja tihendamist</string>
     <string name="storage_compress_failed">Fotosid ei saanud tihendada</string>
+    <string name="export_settings_only_title">Ainult seaded ja reeglid</string>
+    <string name="export_settings_only_summary">Seadete, mallide, reeglite, kaustade ja vestlusstiilide eksportimine ilma sõnumiteta (ainult JSON)</string>
+    <string name="forward_rule_sim_title">Saada SIM-ilt</string>
+    <string name="forward_rule_sim_incoming">Sissetulev SIM</string>
+    <string name="forward_rule_sim_default">Vaike-SIM</string>
+    <string name="forward_rule_sim_label">SIM-kaart: %1$s</string>
+    <string name="scheduled_edit_add_attachment">Lisa manus</string>
+    <string name="scheduled_edit_remove_attachment">Eemalda manus</string>
+    <string name="scheduled_attachment_failed">Manust ei saanud lisada</string>
+    <string name="chat_folders_title">Vestluskaustad</string>
+    <string name="chat_folders_summary">Looge kaustu ja määrake nende järjekord. Määrake vestlused vestluse kohandamise või valikurežiimis.</string>
+    <string name="chat_folders_empty">Pole veel kaustu</string>
+    <string name="chat_folder_rename_title">Nimeta kaust ümber</string>
+    <string name="chat_folder_move_up">Liigu üles</string>
+    <string name="chat_folder_move_down">Liigu alla</string>
+    <string name="chat_folder_edit">Nimeta ümber</string>
+    <string name="conversations_move_to_folder">Teisalda kausta</string>
+    <string name="settings_chat_folders_title">Vestluskaustad</string>
+    <string name="settings_chat_folders_summary">Looge, nimetage ümber ja tellige kaustu</string>
+    <string name="settings_auto_compress_title">Pakkige vanad MMS-fotod kokku</string>
+    <string name="settings_auto_compress_summary">Kord päevas kodeerige MMS-is olevad fotod, mis on vanemad kui 30 päeva, uuesti väiksemate JPEG-vormingutena</string>
+    <string name="storage_chat_photos">Fotod: %1$d · %2$s (saab tihendada)</string>
 </resources>

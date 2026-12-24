@@ -637,4 +637,26 @@
     <string name="storage_compress_done">%1$d عکس فشرده شد، %2$s ذخیره شد</string>
     <string name="storage_compress_nothing">هیچ عکسی نیاز به فشرده سازی ندارد</string>
     <string name="storage_compress_failed">نمی توان عکس ها را فشرده کرد</string>
+    <string name="export_settings_only_title">فقط تنظیمات و قوانین</string>
+    <string name="export_settings_only_summary">صادرات تنظیمات، الگوها، قوانین، پوشه‌ها و سبک‌های چت بدون پیام (فقط JSON)</string>
+    <string name="forward_rule_sim_title">ارسال از سیم کارت</string>
+    <string name="forward_rule_sim_incoming">سیم کارت ورودی</string>
+    <string name="forward_rule_sim_default">سیم کارت پیش فرض</string>
+    <string name="forward_rule_sim_label">سیم کارت: %1$s</string>
+    <string name="scheduled_edit_add_attachment">پیوست اضافه کنید</string>
+    <string name="scheduled_edit_remove_attachment">حذف پیوست</string>
+    <string name="scheduled_attachment_failed">پیوست اضافه نشد</string>
+    <string name="chat_folders_title">پوشه های چت</string>
+    <string name="chat_folders_summary">پوشه ها را ایجاد کنید و ترتیب آنها را تنظیم کنید. چت ها را در سفارشی کردن چت یا از حالت انتخاب اختصاص دهید.</string>
+    <string name="chat_folders_empty">هنوز پوشه ای وجود ندارد</string>
+    <string name="chat_folder_rename_title">تغییر نام پوشه</string>
+    <string name="chat_folder_move_up">حرکت به بالا</string>
+    <string name="chat_folder_move_down">به پایین حرکت کنید</string>
+    <string name="chat_folder_edit">تغییر نام دهید</string>
+    <string name="conversations_move_to_folder">انتقال به پوشه</string>
+    <string name="settings_chat_folders_title">پوشه های چت</string>
+    <string name="settings_chat_folders_summary">پوشه ها را ایجاد، تغییر نام و سفارش دهید</string>
+    <string name="settings_auto_compress_title">فشرده سازی عکس های MMS قدیمی</string>
+    <string name="settings_auto_compress_summary">یک بار در روز، عکس‌های قدیمی‌تر از 30 روز را در MMS به‌عنوان JPEG کوچک‌تر دوباره رمزگذاری کنید</string>
+    <string name="storage_chat_photos">عکس‌ها: %1$d · %2$s (قابل فشرده‌سازی)</string>
 </resources>

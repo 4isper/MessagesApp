@@ -71,7 +71,7 @@ class SharedPrefsScheduledStoreTest {
                     subject = "Тема",
                     attachments =
                         listOf(
-                            ScheduledAttachment("image/jpeg", "photo.jpg", photo.absolutePath),
+                            ScheduledAttachment("image/jpeg", "photo.jpg", photo.absolutePath, sizeBytes = 3L),
                             ScheduledAttachment("application/octet-stream", "file.bin", file.absolutePath),
                         ),
                 )
@@ -83,6 +83,7 @@ class SharedPrefsScheduledStoreTest {
             assertTrue(restored.isMms)
             assertEquals(2, restored.attachments.size)
             assertEquals(photo.absolutePath, restored.attachments.first().filePath)
+            assertEquals(3L, restored.attachments.first().sizeBytes)
 
             SharedPrefsScheduledStore(context).remove("mms-1")
             assertFalse(photo.exists())

@@ -4,6 +4,7 @@ import android.content.Context
 import android.util.Log
 import com.m4isper.messagesapp.domain.model.ForwardRule
 import com.m4isper.messagesapp.domain.model.ForwardRules
+import com.m4isper.messagesapp.domain.model.ForwardSimChoice
 import com.m4isper.messagesapp.domain.repository.ForwardRulesStore
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.ContributesBinding
@@ -37,6 +38,8 @@ class SharedPrefsForwardRulesStore(
                             put(FIELD_SOURCE, rule.sourcePattern)
                             put(FIELD_KEYWORD, rule.keyword)
                             put(FIELD_TARGET, rule.target)
+                            put(FIELD_ENABLED, rule.enabled)
+                            put(FIELD_SIM_CHOICE, rule.simChoice.name)
                         },
                     )
                 }
@@ -64,6 +67,10 @@ class SharedPrefsForwardRulesStore(
                 sourcePattern = fields.optString(FIELD_SOURCE).trim(),
                 keyword = fields.optString(FIELD_KEYWORD).trim(),
                 target = target,
+                enabled = fields.optBoolean(FIELD_ENABLED, true),
+                simChoice =
+                    ForwardSimChoice.entries.firstOrNull { choice -> choice.name == fields.optString(FIELD_SIM_CHOICE) }
+                        ?: ForwardSimChoice.INCOMING,
             )
         } else {
             null
@@ -78,5 +85,7 @@ class SharedPrefsForwardRulesStore(
         const val FIELD_SOURCE = "sourcePattern"
         const val FIELD_KEYWORD = "keyword"
         const val FIELD_TARGET = "target"
+        const val FIELD_ENABLED = "enabled"
+        const val FIELD_SIM_CHOICE = "simChoice"
     }
 }

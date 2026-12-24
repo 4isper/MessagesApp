@@ -637,4 +637,26 @@
     <string name="storage_compress_done">%1$d foto terkompresi, disimpan %2$s</string>
     <string name="storage_compress_nothing">Tidak ada foto yang memerlukan kompresi</string>
     <string name="storage_compress_failed">Tidak dapat mengompres foto</string>
+    <string name="export_settings_only_title">Pengaturan &amp; aturan saja</string>
+    <string name="export_settings_only_summary">Ekspor pengaturan, templat, aturan, folder, dan gaya obrolan tanpa pesan (khusus JSON)</string>
+    <string name="forward_rule_sim_title">Kirim dari SIM</string>
+    <string name="forward_rule_sim_incoming">SIM masuk</string>
+    <string name="forward_rule_sim_default">SIM bawaan</string>
+    <string name="forward_rule_sim_label">SIM: %1$s</string>
+    <string name="scheduled_edit_add_attachment">Tambahkan lampiran</string>
+    <string name="scheduled_edit_remove_attachment">Hapus lampiran</string>
+    <string name="scheduled_attachment_failed">Tidak dapat menambahkan lampiran</string>
+    <string name="chat_folders_title">Folder obrolan</string>
+    <string name="chat_folders_summary">Buat folder dan atur urutannya. Tetapkan obrolan di Sesuaikan obrolan atau dari mode pilihan.</string>
+    <string name="chat_folders_empty">Belum ada folder</string>
+    <string name="chat_folder_rename_title">Ganti nama folder</string>
+    <string name="chat_folder_move_up">Naik</string>
+    <string name="chat_folder_move_down">Pindah ke bawah</string>
+    <string name="chat_folder_edit">Ganti nama</string>
+    <string name="conversations_move_to_folder">Pindah ke map</string>
+    <string name="settings_chat_folders_title">Folder obrolan</string>
+    <string name="settings_chat_folders_summary">Membuat, mengganti nama, dan memesan folder</string>
+    <string name="settings_auto_compress_title">Kompres foto MMS lama</string>
+    <string name="settings_auto_compress_summary">Sekali sehari, enkode ulang foto dalam MMS yang berumur lebih dari 30 hari sebagai JPEG yang lebih kecil</string>
+    <string name="storage_chat_photos">Foto: %1$d · %2$s (dapat dikompresi)</string>
 </resources>

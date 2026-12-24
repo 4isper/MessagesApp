@@ -37,6 +37,7 @@ class ScheduledAttachmentFiles(
                             contentType = draft.contentType,
                             fileName = draft.fileName,
                             filePath = file.absolutePath,
+                            sizeBytes = draft.data.size.toLong(),
                         )
                     }
                 }.getOrNull()
@@ -45,6 +46,51 @@ class ScheduledAttachmentFiles(
             context.deleteDir(dir)
             emptyList()
         }
+    }
+
+    /** Досохраняет одно вложение с уникальным именем файла (для правки уже отложенной MMS). */
+    fun saveOne(
+        messageId: String,
+        draft: MmsAttachmentDraft,
+    ): ScheduledAttachment? {
+        val dir = File(root(), messageId)
+        return runCatching {
+            check(dir.mkdirs() || dir.isDirectory) { "Cannot create attachment dir" }
+            val file = File(dir, "${System.nanoTime()}_${safeName(draft.fileName, draft.contentType, 0)}")
+            file.writeBytes(draft.data)
+            ScheduledAttachment(
+                contentType = draft.contentType,
+                fileName = draft.fileName,
+                filePath = file.absolutePath,
+                sizeBytes = draft.data.size.toLong(),
+            )
+        }.getOrNull()
+    }
+
+    /**
+     * Убирает файлы и папки, не принадлежащие действующим записям расписания:
+     * [active] — id сообщения → множество путей его вложений.
+     */
+    fun pruneOrphans(active: Map<String, Set<String>>) {
+        root().listFiles().orEmpty().forEach { dir ->
+            val allowed = active[dir.name]
+            if (!dir.isDirectory || allowed == null) {
+                context.deleteDir(dir)
+            } else {
+                pruneFiles(dir, allowed)
+            }
+        }
+    }
+
+    private fun pruneFiles(
+        dir: File,
+        allowed: Set<String>,
+    ) {
+        dir
+            .listFiles()
+            .orEmpty()
+            .filter { file -> file.absolutePath !in allowed }
+            .forEach { file -> context.deleteDir(file) }
     }
 
     /** Читает байты вложения; `null`, если файл пропал или не читается. */

@@ -5,6 +5,7 @@ import androidx.lifecycle.viewModelScope
 import com.m4isper.messagesapp.domain.conversations.normalizeSpamPattern
 import com.m4isper.messagesapp.domain.model.ForwardRule
 import com.m4isper.messagesapp.domain.model.ForwardRules
+import com.m4isper.messagesapp.domain.model.ForwardSimChoice
 import com.m4isper.messagesapp.domain.usecase.ObserveForwardRulesUseCase
 import com.m4isper.messagesapp.domain.usecase.SetForwardRulesUseCase
 import dev.zacsweers.metro.AppScope
@@ -22,7 +23,7 @@ data class ForwardRulesUiState(
     val rules: ForwardRules = ForwardRules(),
 )
 
-/** Правила пересылки входящих SMS и MMS: добавление и удаление правил. */
+/** Правила пересылки входящих SMS и MMS: добавление, включение/выключение и удаление правил. */
 @Inject
 @ViewModelKey
 @ContributesIntoMap(AppScope::class)
@@ -44,14 +45,32 @@ class ForwardRulesViewModel(
         sourcePattern: String,
         keyword: String,
         target: String,
+        simChoice: ForwardSimChoice = ForwardSimChoice.INCOMING,
     ) {
         val rawPattern = sourcePattern.trim()
         val mask = if (rawPattern.isEmpty()) "" else normalizeSpamPattern(rawPattern) ?: return
         val word = keyword.trim()
         val to = target.trim()
         if ((mask.isEmpty() && word.isEmpty()) || to.none(Char::isDigit)) return
-        val rule = ForwardRule(id = UUID.randomUUID().toString(), sourcePattern = mask, keyword = word, target = to)
+        val rule =
+            ForwardRule(
+                id = UUID.randomUUID().toString(),
+                sourcePattern = mask,
+                keyword = word,
+                target = to,
+                simChoice = simChoice,
+            )
         update { rules -> rules.copy(rules = rules.rules + rule) }
+    }
+
+    /** Включает или выключает правило, не удаляя его. */
+    fun setEnabled(
+        id: String,
+        enabled: Boolean,
+    ) {
+        update { rules ->
+            rules.copy(rules = rules.rules.map { rule -> if (rule.id == id) rule.copy(enabled = enabled) else rule })
+        }
     }
 
     fun removeRule(id: String) {

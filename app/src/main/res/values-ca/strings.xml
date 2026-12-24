@@ -637,4 +637,26 @@
     <string name="storage_compress_done">S\'han comprimit %1$d fotos, s\'han desat %2$s</string>
     <string name="storage_compress_nothing">No cal comprimir cap foto</string>
     <string name="storage_compress_failed">No s\'han pogut comprimir les fotos</string>
+    <string name="export_settings_only_title">Configuració i regles només</string>
+    <string name="export_settings_only_summary">Exporta la configuració, les plantilles, les regles, les carpetes i els estils de xat sense missatges (només JSON)</string>
+    <string name="forward_rule_sim_title">Envia des de la SIM</string>
+    <string name="forward_rule_sim_incoming">SIM entrant</string>
+    <string name="forward_rule_sim_default">SIM per defecte</string>
+    <string name="forward_rule_sim_label">SIM: %1$s</string>
+    <string name="scheduled_edit_add_attachment">Afegeix un fitxer adjunt</string>
+    <string name="scheduled_edit_remove_attachment">Elimina el fitxer adjunt</string>
+    <string name="scheduled_attachment_failed">No s\'ha pogut afegir el fitxer adjunt</string>
+    <string name="chat_folders_title">Carpetes de xat</string>
+    <string name="chat_folders_summary">Creeu carpetes i configureu-ne l\'ordre. Assigna xats al xat Personalitza o des del mode de selecció.</string>
+    <string name="chat_folders_empty">Encara no hi ha carpetes</string>
+    <string name="chat_folder_rename_title">Canvia el nom de la carpeta</string>
+    <string name="chat_folder_move_up">Mou cap amunt</string>
+    <string name="chat_folder_move_down">Mou cap avall</string>
+    <string name="chat_folder_edit">Canvia el nom</string>
+    <string name="conversations_move_to_folder">Mou a la carpeta</string>
+    <string name="settings_chat_folders_title">Carpetes de xat</string>
+    <string name="settings_chat_folders_summary">Crear, canviar el nom i ordenar carpetes</string>
+    <string name="settings_auto_compress_title">Comprimiu fotos MMS antigues</string>
+    <string name="settings_auto_compress_summary">Un cop al dia, torna a codificar les fotos en MMS de més de 30 dies com a JPEG més petits</string>
+    <string name="storage_chat_photos">Fotos: %1$d · %2$s (es pot comprimir)</string>
 </resources>

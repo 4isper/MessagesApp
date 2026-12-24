@@ -637,4 +637,26 @@
     <string name="storage_compress_done">Compressed %1$d photos, saved %2$s</string>
     <string name="storage_compress_nothing">无需压缩照片</string>
     <string name="storage_compress_failed">无法压缩照片</string>
+    <string name="export_settings_only_title">仅设置和规则</string>
+    <string name="export_settings_only_summary">导出不带消息的设置、模板、规则、文件夹和聊天样式（仅限 JSON）</string>
+    <string name="forward_rule_sim_title">从 SIM 卡发送</string>
+    <string name="forward_rule_sim_incoming">传入 SIM 卡</string>
+    <string name="forward_rule_sim_default">默认SIM卡</string>
+    <string name="forward_rule_sim_label">SIM 卡：%1$s</string>
+    <string name="scheduled_edit_add_attachment">添加附件</string>
+    <string name="scheduled_edit_remove_attachment">删除附件</string>
+    <string name="scheduled_attachment_failed">无法添加附件</string>
+    <string name="chat_folders_title">聊天文件夹</string>
+    <string name="chat_folders_summary">创建文件夹并设置它们的顺序。在自定义聊天或选择模式中分配聊天。</string>
+    <string name="chat_folders_empty">还没有文件夹</string>
+    <string name="chat_folder_rename_title">重命名文件夹</string>
+    <string name="chat_folder_move_up">向上移动</string>
+    <string name="chat_folder_move_down">下移</string>
+    <string name="chat_folder_edit">重命名</string>
+    <string name="conversations_move_to_folder">移至文件夹</string>
+    <string name="settings_chat_folders_title">聊天文件夹</string>
+    <string name="settings_chat_folders_summary">创建、重命名和排序文件夹</string>
+    <string name="settings_auto_compress_title">压缩旧彩信照片</string>
+    <string name="settings_auto_compress_summary">每天一次，将 MMS 中超过 30 天的照片重新编码为较小的 JPEG</string>
+    <string name="storage_chat_photos">照片：%1$d·%2$s（可以压缩）</string>
 </resources>

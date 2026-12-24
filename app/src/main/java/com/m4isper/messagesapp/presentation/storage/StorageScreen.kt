@@ -466,6 +466,19 @@ private fun StorageChatItem(chat: StorageChatRow) {
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
+            if (chat.photoCount > 0) {
+                Text(
+                    text =
+                        stringResource(
+                            R.string.storage_chat_photos,
+                            chat.photoCount,
+                            formatStorageSize(chat.photoBytes),
+                        ),
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    modifier = Modifier.testTag("storage_chat_photos_${chat.threadId}"),
+                )
+            }
         }
     }
 }

@@ -29,6 +29,8 @@ data class ThreadStorage(
     val mmsCount: Int = 0,
     val attachmentCount: Int = 0,
     val attachmentBytes: Long = 0L,
+    val photoCount: Int = 0,
+    val photoBytes: Long = 0L,
 ) {
     val messageCount: Int
         get() = smsCount + mmsCount

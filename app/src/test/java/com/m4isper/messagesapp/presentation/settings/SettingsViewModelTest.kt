@@ -27,6 +27,7 @@ import com.m4isper.messagesapp.domain.usecase.SetAppLockUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAutoBackupFolderUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAutoBackupIntervalUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAutoBackupPasswordUseCase
+import com.m4isper.messagesapp.domain.usecase.SetAutoCompressOldMmsPhotosUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAutoDeleteOtpUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAutoReplyUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAutoRetryFailedUseCase
@@ -122,6 +123,7 @@ class SettingsViewModelTest {
             setSwipeEndActionUseCase = SetSwipeEndActionUseCase(settings),
             setChatTextSizeUseCase = SetChatTextSizeUseCase(settings),
             setMmsQualityUseCase = SetMmsQualityUseCase(settings),
+            setAutoCompressOldMmsPhotosUseCase = SetAutoCompressOldMmsPhotosUseCase(settings),
             setRetentionDaysUseCase = SetRetentionDaysUseCase(settings),
             setAutoDeleteOtpUseCase = SetAutoDeleteOtpUseCase(settings),
             setAutoBackupIntervalUseCase = SetAutoBackupIntervalUseCase(settings),
@@ -496,5 +498,18 @@ class SettingsViewModelTest {
                 viewModel.uiState.value.templates
                     .isEmpty(),
             )
+        }
+
+    @Test
+    fun `auto compress old mms photos toggle is saved in settings`() =
+        runTest {
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            advanceUntilIdle()
+
+            assertFalse(viewModel.uiState.value.settings.autoCompressOldMmsPhotos)
+            viewModel.setAutoCompressOldMmsPhotos(true)
+            advanceUntilIdle()
+            assertTrue(viewModel.uiState.value.settings.autoCompressOldMmsPhotos)
         }
 }

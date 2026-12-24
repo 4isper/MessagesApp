@@ -637,4 +637,26 @@
     <string name="storage_compress_done">%1$d зургийг шахаж, %2$s-г хадгалсан</string>
     <string name="storage_compress_nothing">Зураг шахах шаардлагагүй</string>
     <string name="storage_compress_failed">Зургийг шахаж чадсангүй</string>
+    <string name="export_settings_only_title">Зөвхөн тохиргоо, дүрэм</string>
+    <string name="export_settings_only_summary">Тохиргоо, загвар, дүрэм, хавтас, чатын хэв маягийг мессежгүйгээр экспортлох (зөвхөн JSON)</string>
+    <string name="forward_rule_sim_title">SIM-ээс илгээх</string>
+    <string name="forward_rule_sim_incoming">Ирж буй SIM</string>
+    <string name="forward_rule_sim_default">Өгөгдмөл SIM</string>
+    <string name="forward_rule_sim_label">SIM: %1$s</string>
+    <string name="scheduled_edit_add_attachment">Хавсралт нэмэх</string>
+    <string name="scheduled_edit_remove_attachment">Хавсралтыг арилгах</string>
+    <string name="scheduled_attachment_failed">Хавсралт нэмж чадсангүй</string>
+    <string name="chat_folders_title">Чатын фолдерууд</string>
+    <string name="chat_folders_summary">Хавтас үүсгэж, дарааллыг нь тохируулна уу. Чатыг тохируулах эсвэл сонгох горимоос чатыг оноож өгнө үү.</string>
+    <string name="chat_folders_empty">Одоогоор фолдер алга</string>
+    <string name="chat_folder_rename_title">Фолдерын нэрийг өөрчлөх</string>
+    <string name="chat_folder_move_up">Дээш хөдөл</string>
+    <string name="chat_folder_move_down">Доош хөдөл</string>
+    <string name="chat_folder_edit">Нэрээ өөрчлөх</string>
+    <string name="conversations_move_to_folder">Фолдер руу шилжих</string>
+    <string name="settings_chat_folders_title">Чатын фолдерууд</string>
+    <string name="settings_chat_folders_summary">Фолдер үүсгэх, нэрийг өөрчлөх, захиалах</string>
+    <string name="settings_auto_compress_title">Хуучин MMS зургийг шахах</string>
+    <string name="settings_auto_compress_summary">Өдөрт нэг удаа MMS-д 30 хоногоос дээш настай зургуудыг жижиг JPEG форматаар дахин кодчил</string>
+    <string name="storage_chat_photos">Зураг: %1$d · %2$s (шахаж болно)</string>
 </resources>

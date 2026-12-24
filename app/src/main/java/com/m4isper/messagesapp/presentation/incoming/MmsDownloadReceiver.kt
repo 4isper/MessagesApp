@@ -8,11 +8,14 @@ import android.content.Context
 import android.content.Intent
 import android.util.Log
 import com.m4isper.messagesapp.MessagesApplication
+import com.m4isper.messagesapp.di.AppGraph
+import com.m4isper.messagesapp.domain.conversations.matchingForwardRules
 import com.m4isper.messagesapp.domain.model.AppSettings
 import com.m4isper.messagesapp.domain.model.DownloadedMms
 import com.m4isper.messagesapp.domain.model.Message
 import com.m4isper.messagesapp.domain.model.MessageDirection
 import com.m4isper.messagesapp.domain.model.MessageStatus
+import com.m4isper.messagesapp.domain.model.MmsAttachmentLoad
 import com.m4isper.messagesapp.domain.model.MmsDownloadContract
 import com.m4isper.messagesapp.domain.model.isQuietAt
 import com.m4isper.messagesapp.presentation.widget.refreshWidgetsAndShortcuts
@@ -90,6 +93,47 @@ class MmsDownloadReceiver : BroadcastReceiver() {
         if (!started) Log.w(TAG, "MMS retry $requestId did not start")
     }
 
+    /**
+     * Пересылает MMS по правилам: если правило сработало, вложения из провайдера
+     * пережимаются пресетом качества и уходят как новая MMS; без вложений —
+     * прежним текстовым SMS.
+     */
+    private suspend fun forwardStoredMms(
+        graph: AppGraph,
+        downloaded: DownloadedMms,
+        text: String,
+    ) {
+        val rules = graph.observeForwardRules().first()
+        if (matchingForwardRules(downloaded.sender, text, rules).isEmpty()) return
+        val message =
+            runCatching {
+                graph
+                    .observeMessages(downloaded.threadId)
+                    .first()
+                    .firstOrNull { item -> item.id == downloaded.mmsId && item.isMms }
+            }.getOrNull()
+        val quality = graph.observeSettings().first().mmsQuality
+        val drafts =
+            message
+                ?.attachments
+                .orEmpty()
+                .mapNotNull { attachment ->
+                    val uri = "content://mms/part/${attachment.partId}"
+                    (graph.loadMmsAttachment(uri, quality) as? MmsAttachmentLoad.Loaded)?.attachment
+                }
+        if (drafts.isNotEmpty()) {
+            graph.forwardIncoming(
+                address = downloaded.sender,
+                body = downloaded.body,
+                subscriptionId = downloaded.subscriptionId,
+                subject = downloaded.subject,
+                attachments = drafts,
+            )
+        } else {
+            graph.forwardIncoming(downloaded.sender, text, downloaded.subscriptionId)
+        }
+    }
+
     /** Обработка сохранённой MMS после загрузки; internal — для Robolectric-тестов. */
     internal suspend fun onStored(
         application: MessagesApplication,
@@ -106,7 +150,7 @@ class MmsDownloadReceiver : BroadcastReceiver() {
             graph.setSpamAddress(downloaded.sender, spam = true)
             return
         }
-        runCatching { graph.forwardIncoming(downloaded.sender, text, downloaded.subscriptionId) }
+        runCatching { forwardStoredMms(graph, downloaded, text) }
         val chatOpen = VisibleChat.threadId == downloaded.threadId
         val archiveByRule = !chatOpen && graph.shouldArchiveIncoming(downloaded.sender, text)
         graph.setConversationArchived(downloaded.threadId, archived = archiveByRule)

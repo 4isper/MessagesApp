@@ -637,4 +637,26 @@
     <string name="storage_compress_done">%1$d फोटो संकुचित कइल गइल, %2$s सहेजल गइल</string>
     <string name="storage_compress_nothing">कवनो फोटो के संपीड़न के जरूरत ना रहे</string>
     <string name="storage_compress_failed">फोटो के संकुचित ना हो पावल</string>
+    <string name="export_settings_only_title">सेटिंग्स &amp; नियम के ही बा</string>
+    <string name="export_settings_only_summary">बिना संदेश के सेटिंग, टेम्पलेट, नियम, फोल्डर आ चैट स्टाइल निर्यात करीं (केवल JSON)</string>
+    <string name="forward_rule_sim_title">सिम से भेजल जाला</string>
+    <string name="forward_rule_sim_incoming">आवे वाला सिम</string>
+    <string name="forward_rule_sim_default">डिफ़ॉल्ट सिम के बा</string>
+    <string name="forward_rule_sim_label">सिम: %1$s के बा</string>
+    <string name="scheduled_edit_add_attachment">लगाव जोड़ल जाला</string>
+    <string name="scheduled_edit_remove_attachment">लगाव के हटा दिहल जाला</string>
+    <string name="scheduled_attachment_failed">लगाव ना जोड़ल जा सकल</string>
+    <string name="chat_folders_title">चैट फोल्डर के बा</string>
+    <string name="chat_folders_summary">फोल्डर बनाईं आ ओकर क्रम सेट करीं. कस्टमाइज चैट में या चयन मोड से चैट असाइन करीं।</string>
+    <string name="chat_folders_empty">अबहीं ले कवनो फोल्डर नइखे</string>
+    <string name="chat_folder_rename_title">फोल्डर के नाम बदल दिहल जाव</string>
+    <string name="chat_folder_move_up">ऊपर के ओर बढ़े के बा</string>
+    <string name="chat_folder_move_down">नीचे के ओर बढ़ल जाला</string>
+    <string name="chat_folder_edit">नाम बदल दिहल जाव</string>
+    <string name="conversations_move_to_folder">फोल्डर में चल जाईं</string>
+    <string name="settings_chat_folders_title">चैट फोल्डर के बा</string>
+    <string name="settings_chat_folders_summary">फोल्डर बनाईं, नाम बदलल आ ऑर्डर करीं</string>
+    <string name="settings_auto_compress_title">पुरान एमएमएस फोटो के संकुचित करीं</string>
+    <string name="settings_auto_compress_summary">दिन में एक बेर 30 दिन से पुरान एमएमएस में फोटो के छोट जेपीईजी के रूप में फिर से एन्कोड करीं</string>
+    <string name="storage_chat_photos">फोटो: %1$d · %2$s (संकुचित कइल जा सके ला)</string>
 </resources>

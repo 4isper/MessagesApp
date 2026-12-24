@@ -637,4 +637,26 @@
     <string name="storage_compress_done">Sıxılmış %1$d foto, yadda saxlanmış %2$s</string>
     <string name="storage_compress_nothing">Heç bir fotoşəkil sıxılma tələb etmir</string>
     <string name="storage_compress_failed">Fotoları sıxışdırmaq mümkün olmadı</string>
+    <string name="export_settings_only_title">Yalnız parametrlər və qaydalar</string>
+    <string name="export_settings_only_summary">Parametrləri, şablonları, qaydaları, qovluqları və söhbət üslublarını mesajsız ixrac edin (yalnız JSON)</string>
+    <string name="forward_rule_sim_title">SİM-dən göndərin</string>
+    <string name="forward_rule_sim_incoming">Gələn SIM</string>
+    <string name="forward_rule_sim_default">Defolt SIM</string>
+    <string name="forward_rule_sim_label">SIM: %1$s</string>
+    <string name="scheduled_edit_add_attachment">Qoşma əlavə edin</string>
+    <string name="scheduled_edit_remove_attachment">Qoşmanı çıxarın</string>
+    <string name="scheduled_attachment_failed">Qoşma əlavə etmək mümkün olmadı</string>
+    <string name="chat_folders_title">Söhbət qovluqları</string>
+    <string name="chat_folders_summary">Qovluqlar yaradın və onların sırasını təyin edin. Söhbətləri fərdiləşdirin və ya seçim rejimində təyin edin.</string>
+    <string name="chat_folders_empty">Hələ qovluq yoxdur</string>
+    <string name="chat_folder_rename_title">Qovluğun adını dəyişdirin</string>
+    <string name="chat_folder_move_up">Yuxarı hərəkət edin</string>
+    <string name="chat_folder_move_down">Aşağı hərəkət edin</string>
+    <string name="chat_folder_edit">Adını dəyişdirin</string>
+    <string name="conversations_move_to_folder">Qovluğa köçürün</string>
+    <string name="settings_chat_folders_title">Söhbət qovluqları</string>
+    <string name="settings_chat_folders_summary">Qovluqlar yaradın, adını dəyişdirin və sifariş edin</string>
+    <string name="settings_auto_compress_title">Köhnə MMS şəkillərini sıxın</string>
+    <string name="settings_auto_compress_summary">Gündə bir dəfə MMS-də 30 gündən köhnə fotoşəkilləri daha kiçik JPEG formatında yenidən kodlayın</string>
+    <string name="storage_chat_photos">Fotolar: %1$d · %2$s (sıxılmış ola bilər)</string>
 </resources>

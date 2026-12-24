@@ -637,4 +637,26 @@
     <string name="storage_compress_done">Қысылған %1$d фотосурет, %2$s сақталды</string>
     <string name="storage_compress_nothing">Фотосуреттерді қысу қажет емес</string>
     <string name="storage_compress_failed">Фотосуреттерді қысу мүмкін болмады</string>
+    <string name="export_settings_only_title">Тек параметрлер мен ережелер</string>
+    <string name="export_settings_only_summary">Параметрлерді, үлгілерді, ережелерді, қалталарды және чат мәнерлерін хабарламаларсыз экспорттау (тек JSON)</string>
+    <string name="forward_rule_sim_title">SIM картасынан жіберу</string>
+    <string name="forward_rule_sim_incoming">Кіріс SIM картасы</string>
+    <string name="forward_rule_sim_default">Әдепкі SIM</string>
+    <string name="forward_rule_sim_label">SIM: %1$s</string>
+    <string name="scheduled_edit_add_attachment">Қосымша қосу</string>
+    <string name="scheduled_edit_remove_attachment">Қосымшаны алып тастаңыз</string>
+    <string name="scheduled_attachment_failed">Қосымшаны қосу мүмкін болмады</string>
+    <string name="chat_folders_title">Чат қалталары</string>
+    <string name="chat_folders_summary">Қалталарды жасаңыз және олардың ретін орнатыңыз. Чатты теңшеу немесе таңдау режимінде чаттарды тағайындаңыз.</string>
+    <string name="chat_folders_empty">Әлі қалталар жоқ</string>
+    <string name="chat_folder_rename_title">Қалтаның атын өзгерту</string>
+    <string name="chat_folder_move_up">Жоғары жылжытыңыз</string>
+    <string name="chat_folder_move_down">Төмен жылжытыңыз</string>
+    <string name="chat_folder_edit">Атын өзгерту</string>
+    <string name="conversations_move_to_folder">Қалтаға жылжытыңыз</string>
+    <string name="settings_chat_folders_title">Чат қалталары</string>
+    <string name="settings_chat_folders_summary">Қалталарды жасаңыз, атын өзгертіңіз және тапсырыс беріңіз</string>
+    <string name="settings_auto_compress_title">Ескі MMS фотосуреттерін сығыңыз</string>
+    <string name="settings_auto_compress_summary">Күніне бір рет MMS форматындағы 30 күннен асқан фотосуреттерді кішірек JPEG форматында қайта кодтаңыз</string>
+    <string name="storage_chat_photos">Фотосуреттер: %1$d · %2$s (сығуға болады)</string>
 </resources>

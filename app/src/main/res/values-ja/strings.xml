@@ -637,4 +637,26 @@
     <string name="storage_compress_done">%1$d 枚の写真を圧縮し、%2$s 枚を保存しました</string>
     <string name="storage_compress_nothing">写真を圧縮する必要はありません</string>
     <string name="storage_compress_failed">写真を圧縮できませんでした</string>
+    <string name="export_settings_only_title">設定とルールのみ</string>
+    <string name="export_settings_only_summary">設定、テンプレート、ルール、フォルダー、チャット スタイルをメッセージなしでエクスポート (JSON のみ)</string>
+    <string name="forward_rule_sim_title">SIMから送信</string>
+    <string name="forward_rule_sim_incoming">受信SIM</string>
+    <string name="forward_rule_sim_default">デフォルトSIM</string>
+    <string name="forward_rule_sim_label">SIM: %1$s</string>
+    <string name="scheduled_edit_add_attachment">添付ファイルを追加する</string>
+    <string name="scheduled_edit_remove_attachment">添付ファイルを削除する</string>
+    <string name="scheduled_attachment_failed">添付ファイルを追加できませんでした</string>
+    <string name="chat_folders_title">チャットフォルダ</string>
+    <string name="chat_folders_summary">フォルダーを作成し、その順序を設定します。チャットの割り当ては、チャットのカスタマイズまたは選択モードから行います。</string>
+    <string name="chat_folders_empty">まだフォルダがありません</string>
+    <string name="chat_folder_rename_title">フォルダーの名前を変更する</string>
+    <string name="chat_folder_move_up">上に移動</string>
+    <string name="chat_folder_move_down">下に移動</string>
+    <string name="chat_folder_edit">名前の変更</string>
+    <string name="conversations_move_to_folder">フォルダに移動</string>
+    <string name="settings_chat_folders_title">チャットフォルダ</string>
+    <string name="settings_chat_folders_summary">フォルダーの作成、名前変更、順序付け</string>
+    <string name="settings_auto_compress_title">古いMMS写真を圧縮する</string>
+    <string name="settings_auto_compress_summary">1 日に 1 回、MMS 内の 30 日以上前の写真を小さい JPEG として再エンコードします。</string>
+    <string name="storage_chat_photos">写真: %1$d · %2$s (圧縮可能)</string>
 </resources>

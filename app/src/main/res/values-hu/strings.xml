@@ -637,4 +637,26 @@
     <string name="storage_compress_done">%1$d fotó tömörítve, %2$s mentve</string>
     <string name="storage_compress_nothing">A fényképek nem igényelnek tömörítést</string>
     <string name="storage_compress_failed">Nem sikerült tömöríteni a fényképeket</string>
+    <string name="export_settings_only_title">Csak beállítások és szabályok</string>
+    <string name="export_settings_only_summary">Beállítások, sablonok, szabályok, mappák és csevegési stílusok exportálása üzenetek nélkül (csak JSON)</string>
+    <string name="forward_rule_sim_title">Küldés SIM-ről</string>
+    <string name="forward_rule_sim_incoming">Bejövő SIM</string>
+    <string name="forward_rule_sim_default">Alapértelmezett SIM</string>
+    <string name="forward_rule_sim_label">SIM: %1$s</string>
+    <string name="scheduled_edit_add_attachment">Melléklet hozzáadása</string>
+    <string name="scheduled_edit_remove_attachment">Távolítsa el a mellékletet</string>
+    <string name="scheduled_attachment_failed">Nem sikerült hozzáadni a mellékletet</string>
+    <string name="chat_folders_title">Chat mappák</string>
+    <string name="chat_folders_summary">Hozzon létre mappákat, és állítsa be a sorrendjüket. Csevegéseket rendelhet hozzá a Csevegés testreszabása vagy kiválasztási módban.</string>
+    <string name="chat_folders_empty">Még nincsenek mappák</string>
+    <string name="chat_folder_rename_title">Mappa átnevezése</string>
+    <string name="chat_folder_move_up">Lépj felfelé</string>
+    <string name="chat_folder_move_down">Mozgás lefelé</string>
+    <string name="chat_folder_edit">Átnevezés</string>
+    <string name="conversations_move_to_folder">Áthelyezés mappába</string>
+    <string name="settings_chat_folders_title">Chat mappák</string>
+    <string name="settings_chat_folders_summary">Hozzon létre, nevezzen át és rendeljen mappákat</string>
+    <string name="settings_auto_compress_title">Régi MMS-fotók tömörítése</string>
+    <string name="settings_auto_compress_summary">Naponta egyszer kódolja újra a 30 napnál régebbi fényképeket MMS-ben kisebb JPEG-ként</string>
+    <string name="storage_chat_photos">Fényképek: %1$d · %2$s (tömöríthető)</string>
 </resources>

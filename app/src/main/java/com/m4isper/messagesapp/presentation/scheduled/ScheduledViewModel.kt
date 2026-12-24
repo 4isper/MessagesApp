@@ -2,11 +2,15 @@ package com.m4isper.messagesapp.presentation.scheduled
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.m4isper.messagesapp.domain.mms.MmsLimits
+import com.m4isper.messagesapp.domain.model.MmsAttachmentLoad
 import com.m4isper.messagesapp.domain.model.ScheduledMessage
 import com.m4isper.messagesapp.domain.model.SimInfo
 import com.m4isper.messagesapp.domain.usecase.CancelScheduledMessageUseCase
+import com.m4isper.messagesapp.domain.usecase.LoadMmsAttachmentUseCase
 import com.m4isper.messagesapp.domain.usecase.LoadSimsUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveScheduledMessagesUseCase
+import com.m4isper.messagesapp.domain.usecase.ObserveSettingsUseCase
 import com.m4isper.messagesapp.domain.usecase.UpdateScheduledMessageUseCase
 import com.m4isper.messagesapp.presentation.chat.ScheduledSendAlarmScheduler
 import dev.zacsweers.metro.AppScope
@@ -16,6 +20,7 @@ import dev.zacsweers.metrox.viewmodel.ViewModelKey
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
@@ -30,6 +35,9 @@ class ScheduledViewModel(
     private val updateScheduled: UpdateScheduledMessageUseCase,
     private val alarmScheduler: ScheduledSendAlarmScheduler,
     private val loadSims: LoadSimsUseCase,
+    private val loadMmsAttachment: LoadMmsAttachmentUseCase,
+    private val attachmentFiles: ScheduledAttachmentFiles,
+    private val observeSettings: ObserveSettingsUseCase,
 ) : ViewModel() {
     private val _sims = MutableStateFlow<List<SimInfo>>(emptyList())
 
@@ -66,6 +74,56 @@ class ScheduledViewModel(
             } else {
                 alarmScheduler.schedule(previous)
             }
+        }
+    }
+
+    /** Добавляет выбранный файл к отложенной MMS с учётом лимитов; итог — в [onResult]. */
+    fun addAttachment(
+        messageId: String,
+        uri: String,
+        onResult: (Boolean) -> Unit = {},
+    ) {
+        viewModelScope.launch { onResult(attach(messageId, uri)) }
+    }
+
+    /** Убирает вложение; если не остаётся ни текста, ни темы, ни вложений — запись не меняется. */
+    fun removeAttachment(
+        messageId: String,
+        filePath: String,
+    ) {
+        val current = uiState.value.firstOrNull { it.id == messageId } ?: return
+        val remaining = current.attachments.filterNot { it.filePath == filePath }
+        val updated = current.copy(attachments = remaining)
+        if (updated.body.isNotBlank() || updated.subject.isNotBlank() || remaining.isNotEmpty()) update(updated)
+    }
+
+    private suspend fun attach(
+        messageId: String,
+        uri: String,
+    ): Boolean {
+        val current = uiState.value.firstOrNull { it.id == messageId }
+        val draft =
+            current
+                ?.let { loadMmsAttachment(uri, observeSettings().first().mmsQuality) }
+                ?.let { it as? MmsAttachmentLoad.Loaded }
+                ?.attachment
+        val payload =
+            if (current != null && draft != null) {
+                current.attachments.sumOf { it.sizeBytes } + MmsLimits.payloadBytes(current.body, listOf(draft))
+            } else {
+                0L
+            }
+        val fits =
+            current != null &&
+                draft != null &&
+                current.attachments.size < MmsLimits.MAX_ATTACHMENTS &&
+                MmsLimits.fits(payload)
+        val saved = if (fits && draft != null) attachmentFiles.saveOne(messageId, draft) else null
+        return if (current != null && saved != null) {
+            update(current.copy(attachments = current.attachments + saved))
+            true
+        } else {
+            false
         }
     }
 

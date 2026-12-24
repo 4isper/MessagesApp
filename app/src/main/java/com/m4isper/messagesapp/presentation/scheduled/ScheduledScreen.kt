@@ -3,6 +3,7 @@ package com.m4isper.messagesapp.presentation.scheduled
 import android.content.Intent
 import android.net.Uri
 import android.provider.Settings
+import android.widget.Toast
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
@@ -28,6 +29,7 @@ import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -67,7 +69,16 @@ fun ScheduledScreen(
     val items by viewModel.uiState.collectAsStateWithLifecycle()
     val sims by viewModel.sims.collectAsStateWithLifecycle()
     val spacing = LocalSpacing.current
-    var editing by remember { mutableStateOf<ScheduledMessage?>(null) }
+    val context = LocalContext.current
+    var editingId by remember { mutableStateOf<String?>(null) }
+    val editing = items.firstOrNull { item -> item.id == editingId }
+    var attachmentFailed by remember { mutableStateOf(false) }
+    val attachmentFailedText = stringResource(R.string.scheduled_attachment_failed)
+    LaunchedEffect(attachmentFailed) {
+        if (!attachmentFailed) return@LaunchedEffect
+        Toast.makeText(context, attachmentFailedText, Toast.LENGTH_SHORT).show()
+        attachmentFailed = false
+    }
     Scaffold(
         modifier = modifier.fillMaxSize().testTag("scheduled_screen"),
         topBar = {
@@ -100,7 +111,7 @@ fun ScheduledScreen(
                         ScheduledCard(
                             item = item,
                             sims = sims,
-                            onEdit = { editing = item },
+                            onEdit = { editingId = item.id },
                             onCancel = { viewModel.cancel(item.id) },
                         )
                     }
@@ -114,11 +125,15 @@ fun ScheduledScreen(
     ScheduledEditHost(
         item = editing,
         sims = sims,
-        onDismiss = { editing = null },
+        onDismiss = { editingId = null },
         onSave = { updated ->
-            editing = null
+            editingId = null
             viewModel.update(updated)
         },
+        onAddAttachment = { message, uri ->
+            viewModel.addAttachment(message.id, uri) { ok -> if (!ok) attachmentFailed = true }
+        },
+        onRemoveAttachment = { message, filePath -> viewModel.removeAttachment(message.id, filePath) },
     )
 }
 

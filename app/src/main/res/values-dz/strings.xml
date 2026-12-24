@@ -637,4 +637,26 @@
     <string name="storage_compress_done">བསྡམ་བཞག་ཡོད་པའི་པར་ %1$d, སྲུང་བཞག་འབད་ཡོད་པའི་ %2$s</string>
     <string name="storage_compress_nothing">པར་ཚུ་ བསྡམ་བཞག་དགོཔ་མེད།</string>
     <string name="storage_compress_failed">པར་ཚུ་ཨེབ་གཏང་འབད་མ་ཚུགས།</string>
+    <string name="export_settings_only_title">སྒྲིག་སྟངས་དང་ལམ་ལུགས་རྐྱངམ་གཅིག།</string>
+    <string name="export_settings_only_summary">ཕྱིར་འདྲེན་སྒྲིག་སྟངས་དང་ཊེམ་པེལེཊིསི་ ལམ་ལུགས་ སྣོད་འཛིན་དང་ ཁ་སླབ་བཟོ་རྣམ་ཚུ་ འཕྲིན་དོན་ཚུ་མེདཔ་སྦེ་ (JSON རྐྱངམ་ཅིག་)</string>
+    <string name="forward_rule_sim_title">སིམ་ནང་ལས་གཏང་།</string>
+    <string name="forward_rule_sim_incoming">ནང་འབྱོར་སིམ།</string>
+    <string name="forward_rule_sim_default">སྔོན་སྒྲིག་སིམ།</string>
+    <string name="forward_rule_sim_label">སིམ་: %1$s</string>
+    <string name="scheduled_edit_add_attachment">མཉམ་སྦྲགས་ཁ་སྐོང་བརྐྱབ།</string>
+    <string name="scheduled_edit_remove_attachment">མཉམ་སྦྲགས་རྩ་བསྐྲད་གཏང་།</string>
+    <string name="scheduled_attachment_failed">མཉམ་སྦྲགས་ཁ་སྐོང་རྐྱབ་མ་ཚུགས།</string>
+    <string name="chat_folders_title">ཁ་སླབ་སྣོད་འཛིན་ཚུ།</string>
+    <string name="chat_folders_summary">སྣོད་འཛིན་ཚུ་གསར་བསྐྲུན་འབད་ཞིནམ་ལས་ དེ་ཚུ་གི་གོ་རིམ་གཞི་སྒྲིག་འབད། ཁ་སླབ་ཚུ་ སྲོལ་སྒྲིག་ཁ་སླབ་ནང་ ཡང་ན་ སེལ་འཐུ་ཐབས་ལམ་ལས་ འགན་སྤྲོད་འབད།</string>
+    <string name="chat_folders_empty">ད་ལྟོ་སྣོད་འཛིན་མེད།</string>
+    <string name="chat_folder_rename_title">སྣོད་འཛིན་ལུ་བསྐྱར་མིང་བཏགས།</string>
+    <string name="chat_folder_move_up">ཡར་སྤོ།</string>
+    <string name="chat_folder_move_down">མར་སྤོ་བཤུད་འབད།</string>
+    <string name="chat_folder_edit">མིང་བསྒྱུར།</string>
+    <string name="conversations_move_to_folder">སྣོད་འཛིན་ལུ་སྤོ་བཤུད་འབད།</string>
+    <string name="settings_chat_folders_title">ཁ་སླབ་སྣོད་འཛིན་ཚུ།</string>
+    <string name="settings_chat_folders_summary">སྣོད་འཛིན་ཚུ་གསར་བསྐྲུན་དང་མིང་བསྐྱར་མིང་ དེ་ལས་གོ་རིམ་སྒྲིག་ནི།</string>
+    <string name="settings_auto_compress_title">ཨེམ་ཨེམ་ཨེསི་པར་རྙིངམ་ཚུ་བསྡམ་བཞག།</string>
+    <string name="settings_auto_compress_summary">ཉིནམ་གཅིག་ལུ་ཚར་གཅིག་ ཉིནམ་༣༠ ལས་རྙིངམ་འབད་མི་ ཨེམ་ཨེམ་ཨེསི་ནང་ པར་ཚུ་ ཇེ་པི་ཨི་ཇི་ཆུང་བ་སྦེ་ ལོག་སྟེ་ཨིན་ཀོཌ།</string>
+    <string name="storage_chat_photos">པར་རིས།: %1$d · %2$s (བསྡམས་ཆོག)</string>
 </resources>

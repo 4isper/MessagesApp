@@ -727,6 +727,10 @@ class FakeSettingsStore : SettingsStore {
         state.value = state.value.copy(mmsQuality = quality)
     }
 
+    override suspend fun setAutoCompressOldMmsPhotos(enabled: Boolean) {
+        state.value = state.value.copy(autoCompressOldMmsPhotos = enabled)
+    }
+
     override suspend fun setAutoReplyEnabled(enabled: Boolean) {
         state.value = state.value.copy(autoReplyEnabled = enabled)
     }

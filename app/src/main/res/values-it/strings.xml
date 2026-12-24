@@ -637,4 +637,26 @@
     <string name="storage_compress_done">%1$d foto compresse, %2$s salvate</string>
     <string name="storage_compress_nothing">Nessuna foto necessitava di compressione</string>
     <string name="storage_compress_failed">Impossibile comprimere le foto</string>
+    <string name="export_settings_only_title">Solo impostazioni e regole</string>
+    <string name="export_settings_only_summary">Esporta impostazioni, modelli, regole, cartelle e stili di chat senza messaggi (solo JSON)</string>
+    <string name="forward_rule_sim_title">Invia dalla SIM</string>
+    <string name="forward_rule_sim_incoming">SIM in arrivo</string>
+    <string name="forward_rule_sim_default">SIM predefinita</string>
+    <string name="forward_rule_sim_label">SIM: %1$s</string>
+    <string name="scheduled_edit_add_attachment">Aggiungi allegato</string>
+    <string name="scheduled_edit_remove_attachment">Rimuovi l\'allegato</string>
+    <string name="scheduled_attachment_failed">Impossibile aggiungere l\'allegato</string>
+    <string name="chat_folders_title">Cartelle di chat</string>
+    <string name="chat_folders_summary">Crea cartelle e imposta il loro ordine. Assegna le chat in Personalizza chat o dalla modalità di selezione.</string>
+    <string name="chat_folders_empty">Nessuna cartella ancora</string>
+    <string name="chat_folder_rename_title">Rinomina cartella</string>
+    <string name="chat_folder_move_up">Vai su</string>
+    <string name="chat_folder_move_down">Spostati giù</string>
+    <string name="chat_folder_edit">Rinominare</string>
+    <string name="conversations_move_to_folder">Sposta nella cartella</string>
+    <string name="settings_chat_folders_title">Cartelle di chat</string>
+    <string name="settings_chat_folders_summary">Crea, rinomina e ordina cartelle</string>
+    <string name="settings_auto_compress_title">Comprimi vecchie foto MMS</string>
+    <string name="settings_auto_compress_summary">Una volta al giorno, ricodifica le foto in MMS più vecchie di 30 giorni come JPEG più piccoli</string>
+    <string name="storage_chat_photos">Foto: %1$d · %2$s (può essere compresso)</string>
 </resources>

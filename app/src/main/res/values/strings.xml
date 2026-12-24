@@ -637,4 +637,26 @@
     <string name="storage_compress_done">Compressed %1$d photos, saved %2$s</string>
     <string name="storage_compress_nothing">No photos needed compression</string>
     <string name="storage_compress_failed">Could not compress photos</string>
+    <string name="export_settings_only_title">Settings &amp; rules only</string>
+    <string name="export_settings_only_summary">Export settings, templates, rules, folders and chat styles without messages (JSON only)</string>
+    <string name="forward_rule_sim_title">Send from SIM</string>
+    <string name="forward_rule_sim_incoming">Incoming SIM</string>
+    <string name="forward_rule_sim_default">Default SIM</string>
+    <string name="forward_rule_sim_label">SIM: %1$s</string>
+    <string name="scheduled_edit_add_attachment">Add attachment</string>
+    <string name="scheduled_edit_remove_attachment">Remove attachment</string>
+    <string name="scheduled_attachment_failed">Could not add attachment</string>
+    <string name="chat_folders_title">Chat folders</string>
+    <string name="chat_folders_summary">Create folders and set their order. Assign chats in Customize chat or from selection mode.</string>
+    <string name="chat_folders_empty">No folders yet</string>
+    <string name="chat_folder_rename_title">Rename folder</string>
+    <string name="chat_folder_move_up">Move up</string>
+    <string name="chat_folder_move_down">Move down</string>
+    <string name="chat_folder_edit">Rename</string>
+    <string name="conversations_move_to_folder">Move to folder</string>
+    <string name="settings_chat_folders_title">Chat folders</string>
+    <string name="settings_chat_folders_summary">Create, rename and order folders</string>
+    <string name="settings_auto_compress_title">Compress old MMS photos</string>
+    <string name="settings_auto_compress_summary">Once a day, re-encode photos in MMS older than 30 days as smaller JPEGs</string>
+    <string name="storage_chat_photos">Photos: %1$d · %2$s (can be compressed)</string>
 </resources>
