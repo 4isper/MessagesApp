@@ -12,7 +12,9 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.Subject
 import androidx.compose.material.icons.filled.AttachFile
 import androidx.compose.material.icons.filled.Image
+import androidx.compose.material.icons.filled.Mic
 import androidx.compose.material.icons.filled.Notifications
+import androidx.compose.material.icons.filled.PhotoCamera
 import androidx.compose.material.icons.filled.Vibration
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
@@ -39,6 +41,8 @@ import com.m4isper.messagesapp.ui.theme.LocalSpacing
 @Composable
 fun AttachmentSheet(
     onPhoto: () -> Unit,
+    onCamera: () -> Unit,
+    onVoice: () -> Unit,
     onFile: () -> Unit,
     onSubject: () -> Unit,
     onDismiss: () -> Unit,
@@ -58,6 +62,18 @@ fun AttachmentSheet(
                 icon = Icons.Filled.Image,
                 testTag = "attach_photo",
                 onClick = onPhoto,
+            )
+            AttachmentOption(
+                label = stringResource(R.string.chat_attach_camera),
+                icon = Icons.Filled.PhotoCamera,
+                testTag = "attach_camera",
+                onClick = onCamera,
+            )
+            AttachmentOption(
+                label = stringResource(R.string.chat_attach_voice),
+                icon = Icons.Filled.Mic,
+                testTag = "attach_voice",
+                onClick = onVoice,
             )
             AttachmentOption(
                 label = stringResource(R.string.chat_attach_file),

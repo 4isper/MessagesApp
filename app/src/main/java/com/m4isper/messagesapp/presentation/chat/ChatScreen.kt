@@ -1,5 +1,6 @@
 package com.m4isper.messagesapp.presentation.chat
 
+import android.Manifest
 import android.app.Activity
 import android.content.ClipData
 import android.content.ClipboardManager
@@ -7,6 +8,8 @@ import android.content.Intent
 import android.media.RingtoneManager
 import android.net.Uri
 import android.os.Build
+import android.os.SystemClock
+import android.widget.Toast
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.PickVisualMediaRequest
@@ -73,6 +76,7 @@ import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -96,6 +100,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Density
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import androidx.core.content.FileProvider
 import androidx.core.content.IntentCompat
 import androidx.core.net.toUri
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -121,6 +126,7 @@ import com.m4isper.messagesapp.presentation.common.format.displayLabel
 import com.m4isper.messagesapp.presentation.common.format.formatChatDayHeader
 import com.m4isper.messagesapp.presentation.common.format.formatMessageTime
 import com.m4isper.messagesapp.presentation.common.format.rememberTimePattern
+import com.m4isper.messagesapp.presentation.common.permissions.hasPermission
 import com.m4isper.messagesapp.ui.adaptive.ReadingColumn
 import com.m4isper.messagesapp.ui.adaptive.ReadingWidth
 import com.m4isper.messagesapp.ui.components.AppMenu
@@ -133,8 +139,10 @@ import com.m4isper.messagesapp.ui.components.performHapticFeedback
 import com.m4isper.messagesapp.ui.theme.LocalSpacing
 import com.m4isper.messagesapp.ui.theme.PillShape
 import dev.zacsweers.metrox.viewmodel.metroViewModel
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.filterNotNull
 import kotlinx.coroutines.launch
+import java.io.File
 import java.time.LocalDate
 import java.time.ZoneId
 
@@ -206,6 +214,40 @@ fun ChatScreen(
                 viewModel.setChatSound(picked?.takeIf { uri -> uri != defaultUri }?.toString())
             }
         }
+    var pendingCameraUri by remember { mutableStateOf<Uri?>(null) }
+    val takePicture =
+        rememberLauncherForActivityResult(ActivityResultContracts.TakePicture()) { captured ->
+            val uri = pendingCameraUri
+            pendingCameraUri = null
+            if (captured && uri != null) viewModel.addAttachments(listOf(uri.toString()))
+        }
+    var recordingStartedAt by remember { mutableStateOf<Long?>(null) }
+    var recordingSeconds by remember { mutableStateOf(0) }
+    val voiceRecorder = remember(context) { VoiceNoteRecorder(context) }
+    val startRecording: () -> Unit = {
+        if (voiceRecorder.start()) {
+            recordingSeconds = 0
+            recordingStartedAt = SystemClock.elapsedRealtime()
+        }
+    }
+    val recordPermission =
+        rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
+            if (granted) {
+                startRecording()
+            } else {
+                Toast.makeText(context, R.string.chat_recording_denied, Toast.LENGTH_SHORT).show()
+            }
+        }
+    LaunchedEffect(recordingStartedAt) {
+        val started = recordingStartedAt ?: return@LaunchedEffect
+        while (true) {
+            recordingSeconds = ((SystemClock.elapsedRealtime() - started) / MILLIS_PER_SECOND).toInt()
+            delay(RECORDING_TICK_MS)
+        }
+    }
+    DisposableEffect(Unit) {
+        onDispose { voiceRecorder.cancel() }
+    }
 
     LaunchedEffect(threadId, address, title, contactId, prefill, extraAddresses) {
         viewModel.open(
@@ -402,6 +444,17 @@ fun ChatScreen(
                 onHideSubject = viewModel::hideSubjectField,
                 replyTo = replyPreview,
                 onCancelReply = viewModel::cancelReply,
+                recordingSeconds = recordingStartedAt?.let { recordingSeconds },
+                onStopRecording = {
+                    recordingStartedAt = null
+                    recordingSeconds = 0
+                    voiceRecorder.stop()?.let { uri -> viewModel.addAttachments(listOf(uri)) }
+                },
+                onCancelRecording = {
+                    recordingStartedAt = null
+                    recordingSeconds = 0
+                    voiceRecorder.cancel()
+                },
             )
         },
         snackbarHost = { SnackbarHost(snackbarHostState) },
@@ -532,6 +585,29 @@ fun ChatScreen(
             onPhoto = {
                 attachmentSheetOpen = false
                 photoPicker.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly))
+            },
+            onCamera = {
+                attachmentSheetOpen = false
+                val file =
+                    File(File(context.filesDir, MMS_DIR).apply { mkdirs() }, "photo_${System.currentTimeMillis()}.jpg")
+                runCatching {
+                    val uri =
+                        FileProvider.getUriForFile(
+                            context,
+                            "${context.packageName}.$MMS_FILE_PROVIDER_SUFFIX",
+                            file,
+                        )
+                    pendingCameraUri = uri
+                    takePicture.launch(uri)
+                }
+            },
+            onVoice = {
+                attachmentSheetOpen = false
+                if (hasPermission(context, Manifest.permission.RECORD_AUDIO)) {
+                    startRecording()
+                } else {
+                    recordPermission.launch(Manifest.permission.RECORD_AUDIO)
+                }
             },
             onFile = {
                 attachmentSheetOpen = false
@@ -723,6 +799,9 @@ private fun ChatBottomBar(
     onHideSubject: () -> Unit,
     replyTo: ReplyPreview?,
     onCancelReply: () -> Unit,
+    recordingSeconds: Int?,
+    onStopRecording: () -> Unit,
+    onCancelRecording: () -> Unit,
 ) {
     ReadingWidth {
         Column {
@@ -737,6 +816,13 @@ private fun ChatBottomBar(
             }
             if (scheduled.isNotEmpty()) {
                 ScheduledMessagesRow(scheduled = scheduled, onCancel = onCancelScheduled)
+            }
+            if (recordingSeconds != null) {
+                VoiceRecordingRow(
+                    seconds = recordingSeconds,
+                    onStop = onStopRecording,
+                    onCancel = onCancelRecording,
+                )
             }
             MessageComposer(
                 draft = draft,
@@ -1398,6 +1484,10 @@ private fun DayHeader(text: String) {
 }
 
 private const val PAGE_SIZE = 60
+private const val MMS_DIR = "mms"
+private const val MMS_FILE_PROVIDER_SUFFIX = "mmsfiles"
+private const val RECORDING_TICK_MS = 250L
+private const val MILLIS_PER_SECOND = 1000L
 private val SCHEDULED_ICON_SIZE = 16.dp
 private val SCHEDULED_CANCEL_SIZE = 36.dp
 private const val LOAD_OLDER_KEY = "load-older"
