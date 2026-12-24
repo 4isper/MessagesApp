@@ -97,7 +97,7 @@ class MediaViewModelTest {
         }
 
     @Test
-    fun `filter and period selection is kept in state and provider errors leave an empty list`() =
+    fun `filter period and query selection is kept in state and provider errors leave an empty list`() =
         runTest {
             media.fail = true
             val viewModel = createViewModel()
@@ -106,11 +106,14 @@ class MediaViewModelTest {
             assertFalse(viewModel.uiState.value.loading)
             assertEquals(emptyList<MediaEntry>(), viewModel.uiState.value.items)
             assertEquals(MediaPeriod.ALL, viewModel.uiState.value.period)
+            assertEquals("", viewModel.uiState.value.query)
 
             viewModel.setFilter(MediaFilter.AUDIO)
             viewModel.setPeriod(MediaPeriod.MONTH)
+            viewModel.setQuery("voice")
             advanceUntilIdle()
             assertEquals(MediaFilter.AUDIO, viewModel.uiState.value.filter)
             assertEquals(MediaPeriod.MONTH, viewModel.uiState.value.period)
+            assertEquals("voice", viewModel.uiState.value.query)
         }
 }

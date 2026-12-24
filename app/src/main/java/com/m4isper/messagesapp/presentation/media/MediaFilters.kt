@@ -28,14 +28,16 @@ data class MediaEntry(
 )
 
 /**
- * Отбирает вложения выбранной категории и периода, сохраняя порядок «новые сверху».
- * Период — скользящее окно от [nowMillis]; записи без даты в окна не попадают.
+ * Отбирает вложения выбранной категории, периода и поисковой строки, сохраняя порядок
+ * «новые сверху». Период — скользящее окно от [nowMillis] (записи без даты в окна не
+ * попадают), [query] ищет по имени файла, типу содержимого и названию чата без учёта регистра.
  */
 fun filterMedia(
     items: List<MediaEntry>,
     filter: MediaFilter,
     period: MediaPeriod = MediaPeriod.ALL,
     nowMillis: Long = 0L,
+    query: String = "",
 ): List<MediaEntry> {
     val byType =
         when (filter) {
@@ -48,10 +50,17 @@ fun filterMedia(
                     !attachment.isImage && !attachment.isAudio
                 }
         }
-    if (period == MediaPeriod.ALL) return byType
-    val cutoffMillis = nowMillis - period.windowMillis
-    return byType.filter { entry -> entry.item.dateMillis >= cutoffMillis }
+    val needle = query.trim().lowercase()
+    return byType
+        .filter { entry ->
+            period == MediaPeriod.ALL || entry.item.dateMillis >= nowMillis - period.windowMillis
+        }.filter { entry -> needle.isEmpty() || entry.matchesQuery(needle) }
 }
+
+private fun MediaEntry.matchesQuery(needle: String): Boolean =
+    item.fileName.lowercase().contains(needle) ||
+        item.contentType.lowercase().contains(needle) ||
+        chatTitle.lowercase().contains(needle)
 
 private const val MILLIS_PER_DAY = 86_400_000L
 private const val DAYS_PER_WEEK = 7L

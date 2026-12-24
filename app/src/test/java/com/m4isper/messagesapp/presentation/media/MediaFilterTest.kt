@@ -71,6 +71,29 @@ class MediaFilterTest {
         )
     }
 
+    @Test
+    fun `query matches file name content type or chat title and combines with filters`() {
+        val now = 1_000_000_000_000L
+        val photo = MediaEntry(MediaItem(1L, 10L, 7L, "image/jpeg", "Holiday.JPG", now - 1_000L), "Анна")
+        val audio = MediaEntry(MediaItem(2L, 11L, 8L, "audio/mp4", "voice.m4a", now - 2_000L), "Борис")
+        val doc =
+            MediaEntry(MediaItem(3L, 12L, 9L, "application/pdf", "passport.pdf", now - 3 * MILLIS_PER_DAY), "Семья")
+        val list = listOf(photo, audio, doc)
+
+        assertEquals(listOf(photo), filterMedia(list, MediaFilter.ALL, query = "holiday"))
+        assertEquals(listOf(audio), filterMedia(list, MediaFilter.ALL, query = "audio/"))
+        assertEquals(listOf(doc), filterMedia(list, MediaFilter.ALL, query = "семья"))
+        assertEquals(emptyList<MediaEntry>(), filterMedia(list, MediaFilter.ALL, query = "нет такого"))
+        assertEquals(
+            listOf(photo),
+            filterMedia(list, MediaFilter.IMAGES, MediaPeriod.DAY, now, " анна "),
+        )
+        assertEquals(
+            emptyList<MediaEntry>(),
+            filterMedia(list, MediaFilter.FILES, MediaPeriod.DAY, now, "passport"),
+        )
+    }
+
     private companion object {
         const val MILLIS_PER_DAY = 86_400_000L
     }

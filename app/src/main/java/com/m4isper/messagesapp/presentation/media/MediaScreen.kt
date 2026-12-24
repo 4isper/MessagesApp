@@ -19,6 +19,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.AttachFile
 import androidx.compose.material.icons.filled.Image
+import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.filled.SearchOff
 import androidx.compose.material.icons.filled.Share
 import androidx.compose.material3.Card
@@ -27,6 +28,7 @@ import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -84,8 +86,14 @@ fun MediaScreen(
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
     var viewerPartId by remember { mutableStateOf<Long?>(null) }
     val visible =
-        remember(uiState.items, uiState.filter, uiState.period) {
-            filterMedia(uiState.items, uiState.filter, uiState.period, System.currentTimeMillis())
+        remember(uiState.items, uiState.filter, uiState.period, uiState.query) {
+            filterMedia(
+                items = uiState.items,
+                filter = uiState.filter,
+                period = uiState.period,
+                nowMillis = System.currentTimeMillis(),
+                query = uiState.query,
+            )
         }
     val images =
         remember(uiState.items) {
@@ -105,6 +113,10 @@ fun MediaScreen(
     ) { innerPadding ->
         ReadingColumn(modifier = Modifier.padding(top = innerPadding.calculateTopPadding())) {
             Column(modifier = Modifier.fillMaxSize()) {
+                MediaSearchField(
+                    query = uiState.query,
+                    onQueryChange = viewModel::setQuery,
+                )
                 MediaFilterRow(
                     selected = uiState.filter,
                     onSelect = viewModel::setFilter,
@@ -124,6 +136,7 @@ fun MediaScreen(
                             onPrimaryClick = {
                                 viewModel.setFilter(MediaFilter.ALL)
                                 viewModel.setPeriod(MediaPeriod.ALL)
+                                viewModel.setQuery("")
                             },
                         )
                     else ->
@@ -158,6 +171,26 @@ fun MediaScreen(
             onDismiss = { viewerPartId = null },
         )
     }
+}
+
+@Composable
+private fun MediaSearchField(
+    query: String,
+    onQueryChange: (String) -> Unit,
+) {
+    val spacing = LocalSpacing.current
+    OutlinedTextField(
+        value = query,
+        onValueChange = onQueryChange,
+        placeholder = { Text(stringResource(R.string.media_search_hint)) },
+        leadingIcon = { Icon(imageVector = Icons.Filled.Search, contentDescription = null) },
+        singleLine = true,
+        modifier =
+            Modifier
+                .fillMaxWidth()
+                .padding(horizontal = spacing.m, vertical = spacing.xs)
+                .testTag("media_search"),
+    )
 }
 
 @Composable

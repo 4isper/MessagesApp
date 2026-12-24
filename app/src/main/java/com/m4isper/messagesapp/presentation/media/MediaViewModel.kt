@@ -16,12 +16,13 @@ import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 
-/** Состояние витрины «Медиа и файлы»: вложения всех чатов, фильтр типа и период. */
+/** Состояние витрины «Медиа и файлы»: вложения всех чатов, фильтр типа, период и поиск. */
 data class MediaUiState(
     val loading: Boolean = true,
     val items: List<MediaEntry> = emptyList(),
     val filter: MediaFilter = MediaFilter.ALL,
     val period: MediaPeriod = MediaPeriod.ALL,
+    val query: String = "",
 )
 
 /** Вложения MMS всех чатов с названиями переписок; фильтр применяется на экране. */
@@ -35,15 +36,22 @@ class MediaViewModel(
     private val loaded = MutableStateFlow<List<MediaItem>?>(null)
     private val filter = MutableStateFlow(MediaFilter.ALL)
     private val period = MutableStateFlow(MediaPeriod.ALL)
+    private val query = MutableStateFlow("")
 
     init {
         refresh()
     }
 
     val uiState: StateFlow<MediaUiState> =
-        combine(loaded, observeConversations(), filter, period) { items, conversations, activeFilter, activePeriod ->
+        combine(
+            loaded,
+            observeConversations(),
+            filter,
+            period,
+            query,
+        ) { items, conversations, activeFilter, activePeriod, activeQuery ->
             if (items == null) {
-                MediaUiState(loading = true, filter = activeFilter, period = activePeriod)
+                MediaUiState(loading = true, filter = activeFilter, period = activePeriod, query = activeQuery)
             } else {
                 val titles =
                     (
@@ -59,6 +67,7 @@ class MediaViewModel(
                     items = items.map { item -> MediaEntry(item = item, chatTitle = titles[item.threadId].orEmpty()) },
                     filter = activeFilter,
                     period = activePeriod,
+                    query = activeQuery,
                 )
             }
         }.stateIn(
@@ -80,6 +89,10 @@ class MediaViewModel(
 
     fun setPeriod(value: MediaPeriod) {
         period.value = value
+    }
+
+    fun setQuery(value: String) {
+        query.value = value
     }
 
     private companion object {
