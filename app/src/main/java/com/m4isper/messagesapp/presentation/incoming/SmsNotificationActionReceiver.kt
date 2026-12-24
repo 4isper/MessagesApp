@@ -8,6 +8,7 @@ import androidx.core.app.RemoteInput
 import com.m4isper.messagesapp.MessagesApplication
 import com.m4isper.messagesapp.domain.model.SendMessageResult
 import com.m4isper.messagesapp.domain.model.isQuietAt
+import com.m4isper.messagesapp.presentation.chat.ReplyReminderReceiver
 import com.m4isper.messagesapp.presentation.widget.refreshWidgetsAndShortcuts
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -29,6 +30,7 @@ class SmsNotificationActionReceiver : BroadcastReceiver() {
         val application = context.applicationContext as? MessagesApplication
         val threadId = intent.getLongExtra(IncomingSmsNotifier.EXTRA_THREAD_ID, -1L).takeIf { it > 0 }
         val action = intent.action
+        val fromReminder = intent.getBooleanExtra(EXTRA_FROM_REMINDER, false)
         val messageId = intent.getLongExtra(EXTRA_MESSAGE_ID, -1L).takeIf { it > 0 }
         val isMms = intent.getBooleanExtra(EXTRA_IS_MMS, false)
         val replyText =
@@ -51,6 +53,7 @@ class SmsNotificationActionReceiver : BroadcastReceiver() {
                     replyText = replyText,
                     messageId = messageId,
                     isMms = isMms,
+                    fromReminder = fromReminder,
                 )
             }
         }
@@ -67,6 +70,7 @@ class SmsNotificationActionReceiver : BroadcastReceiver() {
         replyText: String,
         messageId: Long?,
         isMms: Boolean,
+        fromReminder: Boolean,
     ) {
         val pendingResult = goAsync()
         CoroutineScope(SupervisorJob() + Dispatchers.IO).launch {
@@ -78,17 +82,10 @@ class SmsNotificationActionReceiver : BroadcastReceiver() {
                 } else if (action == ACTION_REPLY) {
                     when (val result = graph.sendMessage(threadId, address, replyText)) {
                         is SendMessageResult.Queued -> {
-                            graph.markConversationRead(threadId)
-                            refreshWidgetsAndShortcuts(application)
-                            // Закрываем broadcast сразу, чтобы SystemUI начал завершать
-                            // спиннер быстрого ответа.
+                            // Закрываем broadcast сразу, чтобы SystemUI начал завершать спиннер.
                             pendingResult.finish()
                             workDone = true
-                            // Пока висит спиннер, SystemUI игнорирует cancel: сначала
-                            // обновляем уведомление историей с нашим ответом, затем закрываем.
-                            updateNotification(application, threadId, address)
-                            delay(QUICK_REPLY_DISMISS_DELAY_MS)
-                            IncomingSmsNotifier.cancel(application, threadId)
+                            finishQuickReply(application, threadId, address, fromReminder)
                         }
                         is SendMessageResult.Rejected -> Log.w(TAG, "Quick reply rejected: ${result.reason}")
                     }
@@ -106,6 +103,25 @@ class SmsNotificationActionReceiver : BroadcastReceiver() {
             } finally {
                 if (!workDone) pendingResult.finish()
             }
+        }
+    }
+
+    private suspend fun finishQuickReply(
+        application: MessagesApplication,
+        threadId: Long,
+        address: String,
+        fromReminder: Boolean,
+    ) {
+        application.appGraph.markConversationRead(threadId)
+        refreshWidgetsAndShortcuts(application)
+        if (fromReminder) {
+            ReplyReminderReceiver.cancelNotification(application, threadId)
+        } else {
+            // Пока висит спиннер, SystemUI игнорирует cancel: сначала обновляем уведомление
+            // историей с нашим ответом, затем закрываем.
+            updateNotification(application, threadId, address)
+            delay(QUICK_REPLY_DISMISS_DELAY_MS)
+            IncomingSmsNotifier.cancel(application, threadId)
         }
     }
 
@@ -172,6 +188,7 @@ class SmsNotificationActionReceiver : BroadcastReceiver() {
         const val ACTION_RETRY = "com.m4isper.messagesapp.action.RETRY_SEND_FAILED"
         const val EXTRA_MESSAGE_ID = "com.m4isper.messagesapp.extra.MESSAGE_ID"
         const val EXTRA_IS_MMS = "com.m4isper.messagesapp.extra.IS_MMS"
+        const val EXTRA_FROM_REMINDER = "com.m4isper.messagesapp.extra.FROM_REMINDER"
         private const val TAG = "SmsNotificationAction"
         private const val QUICK_REPLY_DISMISS_DELAY_MS = 1500L
         private const val MILLIS_PER_MINUTE = 60_000L

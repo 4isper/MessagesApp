@@ -98,6 +98,7 @@ class ReplyReminderReceiver : BroadcastReceiver() {
                 .setContentTitle(ui.getString(R.string.reply_reminder_title))
                 .setContentText(ui.getString(R.string.reply_reminder_text, displayTitle))
                 .setContentIntent(contentIntent)
+                .addAction(IncomingSmsNotifier.replyAction(ui, threadId, address, fromReminder = true))
                 .setAutoCancel(true)
                 .setCategory(NotificationCompat.CATEGORY_REMINDER)
                 .setPriority(if (muted) NotificationCompat.PRIORITY_LOW else NotificationCompat.PRIORITY_DEFAULT)
@@ -105,8 +106,16 @@ class ReplyReminderReceiver : BroadcastReceiver() {
         manager.notify(threadId.toInt() + NOTIFICATION_OFFSET, notification)
     }
 
-    private companion object {
-        const val TAG = "ReplyReminder"
-        const val NOTIFICATION_OFFSET = 600_000
+    companion object {
+        private const val TAG = "ReplyReminder"
+        private const val NOTIFICATION_OFFSET = 600_000
+
+        /** Убирает уведомление напоминания после быстрого ответа из него. */
+        internal fun cancelNotification(
+            context: Context,
+            threadId: Long,
+        ) {
+            context.getSystemService(NotificationManager::class.java)?.cancel(threadId.toInt() + NOTIFICATION_OFFSET)
+        }
     }
 }

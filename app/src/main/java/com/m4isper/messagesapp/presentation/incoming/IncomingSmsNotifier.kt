@@ -40,6 +40,7 @@ object IncomingSmsNotifier {
     const val KEY_REPLY_TEXT = "com.m4isper.messagesapp.extra.REPLY_TEXT"
     private const val COPY_CODE_REQUEST_OFFSET = 200_000
     private const val BUBBLE_REQUEST_OFFSET = 100_000
+    private const val REMINDER_REPLY_OFFSET = 700_000
 
     fun ensureChannel(context: Context) {
         val ui = context.withAppLanguage()
@@ -351,22 +352,24 @@ object IncomingSmsNotifier {
             message.body
         }
 
-    private fun replyAction(
+    internal fun replyAction(
         context: Context,
         threadId: Long,
         address: String,
+        fromReminder: Boolean = false,
     ): NotificationCompat.Action {
         val replyIntent =
             Intent(context, SmsNotificationActionReceiver::class.java).apply {
                 action = SmsNotificationActionReceiver.ACTION_REPLY
                 putExtra(EXTRA_THREAD_ID, threadId)
                 putExtra(EXTRA_ADDRESS, address)
+                if (fromReminder) putExtra(SmsNotificationActionReceiver.EXTRA_FROM_REMINDER, true)
             }
         // RemoteInput заполняет система, поэтому PendingIntent должен быть изменяемым.
         val pendingIntent =
             PendingIntent.getBroadcast(
                 context,
-                threadId.toInt(),
+                threadId.toInt() + if (fromReminder) REMINDER_REPLY_OFFSET else 0,
                 replyIntent,
                 PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_MUTABLE,
             )
