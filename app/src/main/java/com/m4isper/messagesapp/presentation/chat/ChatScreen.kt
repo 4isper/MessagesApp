@@ -357,6 +357,7 @@ fun ChatScreen(
                 .getOrNull()
                 ?: stringResource(R.string.chat_sound_custom)
         } ?: stringResource(R.string.chat_sound_default)
+    val soundPickerTitle = stringResource(R.string.chat_sound_pick)
 
     Scaffold(
         modifier = modifier.fillMaxSize().chatDropTarget(dropTarget),
@@ -668,7 +669,7 @@ fun ChatScreen(
                 val intent =
                     Intent(RingtoneManager.ACTION_RINGTONE_PICKER).apply {
                         putExtra(RingtoneManager.EXTRA_RINGTONE_TYPE, RingtoneManager.TYPE_NOTIFICATION)
-                        putExtra(RingtoneManager.EXTRA_RINGTONE_TITLE, context.getString(R.string.chat_sound_pick))
+                        putExtra(RingtoneManager.EXTRA_RINGTONE_TITLE, soundPickerTitle)
                         putExtra(RingtoneManager.EXTRA_RINGTONE_SHOW_DEFAULT, true)
                         putExtra(RingtoneManager.EXTRA_RINGTONE_SHOW_SILENT, false)
                         putExtra(
