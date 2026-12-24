@@ -54,6 +54,10 @@ class UnreadReminderTest {
         override suspend fun setQuietHoursStart(minutes: Int) = Unit
 
         override suspend fun setQuietHoursEnd(minutes: Int) = Unit
+
+        override suspend fun setAutoBackupLastFailedAtMillis(millis: Long) = Unit
+
+        override suspend fun setAutoBackupLastBytes(bytes: Long) = Unit
     }
 
     @Test

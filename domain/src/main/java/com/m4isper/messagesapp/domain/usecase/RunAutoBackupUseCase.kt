@@ -40,8 +40,13 @@ class RunAutoBackupUseCase(
         val fileName = autoBackupFileName(now)
         val json = buildBackupJson(repository.loadMessagesForBackup(), now)
         val content = if (password.isEmpty()) json else encryptBackup(json, password)
-        if (!storage.save(folder, fileName, content)) return AutoBackupOutcome.Failed
+        if (!storage.save(folder, fileName, content)) {
+            settingsStore.setAutoBackupLastFailedAtMillis(now)
+            return AutoBackupOutcome.Failed
+        }
         settingsStore.setAutoBackupLastAtMillis(now)
+        settingsStore.setAutoBackupLastBytes(content.toByteArray(Charsets.UTF_8).size.toLong())
+        settingsStore.setAutoBackupLastFailedAtMillis(0L)
         return AutoBackupOutcome.Saved(fileName)
     }
 }

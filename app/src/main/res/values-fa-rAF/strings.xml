@@ -488,4 +488,15 @@
     <string name="settings_quiet_hours_end_title">Ends</string>
     <string name="settings_quiet_hours_start_pick">Quiet hours start</string>
     <string name="settings_quiet_hours_end_pick">Quiet hours end</string>
+    <string name="storage_backup_last">Last copy: %1$s</string>
+    <string name="storage_backup_ok">Last copy: %1$s · %2$s</string>
+    <string name="storage_backup_never">No copy yet</string>
+    <string name="storage_backup_never_detail">It will be created at the next scheduled run.</string>
+    <string name="storage_backup_failed">Last attempt failed: %1$s</string>
+    <string name="storage_backup_failed_detail">Check the selected folder and free space.</string>
+    <string name="storage_backup_overdue">Backup is overdue, last copy: %1$s</string>
+    <string name="storage_backup_overdue_detail">It will run when the system allows the next alarm.</string>
+    <string name="storage_backup_off">Automatic backup is off</string>
+    <string name="storage_backup_off_detail">Choose an interval and folder in Settings → Automatic backup.</string>
+    <string name="storage_backup_ok_detail">The 5 newest copies are kept in the selected folder.</string>
 </resources>

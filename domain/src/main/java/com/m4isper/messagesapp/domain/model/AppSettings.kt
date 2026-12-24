@@ -47,6 +47,10 @@ data class AppSettings(
     val autoBackupLastAtMillis: Long = 0L,
     /** Пароль шифрования автокопий; пусто — копии пишутся обычным JSON. */
     val autoBackupPassword: String = "",
+    /** Когда последняя попытка автобэкапа не удалась; 0 — после последней удачи сбоев не было. */
+    val autoBackupLastFailedAtMillis: Long = 0L,
+    /** Размер последней удачной автокопии в байтах; 0 — ещё не сохраняли. */
+    val autoBackupLastBytes: Long = 0L,
     /** Тихие часы: не звонить и не вибрировать входящими в заданном окне. */
     val quietHoursEnabled: Boolean = false,
     /** Начало тихих часов в минутах от полуночи. */

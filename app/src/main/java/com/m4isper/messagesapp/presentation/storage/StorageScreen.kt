@@ -10,10 +10,12 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Backup
 import androidx.compose.material.icons.filled.DeleteForever
 import androidx.compose.material.icons.filled.DeleteSweep
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
@@ -25,13 +27,18 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.m4isper.messagesapp.R
+import com.m4isper.messagesapp.domain.model.AutoBackupState
+import com.m4isper.messagesapp.domain.model.AutoBackupStatus
 import com.m4isper.messagesapp.domain.model.StorageUsage
+import com.m4isper.messagesapp.presentation.common.format.formatMessageDateTime
+import com.m4isper.messagesapp.presentation.common.format.rememberTimePattern
 import com.m4isper.messagesapp.presentation.settings.components.SettingsActionRow
 import com.m4isper.messagesapp.presentation.settings.components.SettingsInfo
 import com.m4isper.messagesapp.presentation.settings.components.SettingsSection
@@ -41,6 +48,7 @@ import com.m4isper.messagesapp.ui.components.ScreenTopBar
 import com.m4isper.messagesapp.ui.theme.LocalSpacing
 import dev.zacsweers.metrox.viewmodel.metroViewModel
 import kotlinx.coroutines.launch
+import java.time.ZoneId
 
 /** Экран «Хранилище»: занятое место, разбивка по чатам и очистка вложений или всех сообщений. */
 @Composable
@@ -74,6 +82,7 @@ fun StorageScreen(
                 contentPadding = PaddingValues(vertical = spacing.s),
             ) {
                 item { StorageSummaryCard(usage = uiState.usage) }
+                item { BackupHealthCard(status = uiState.backup) }
                 item {
                     SettingsSection(title = stringResource(R.string.storage_actions_title)) {
                         SettingsActionRow(
@@ -184,6 +193,97 @@ private fun StorageSummaryCard(usage: StorageUsage) {
         }
     }
 }
+
+@Composable
+private fun BackupHealthCard(status: AutoBackupStatus) {
+    val spacing = LocalSpacing.current
+    val locale = LocalConfiguration.current.locales[0]
+    val zone = remember { ZoneId.systemDefault() }
+    val timePattern = rememberTimePattern()
+
+    fun date(millis: Long): String = formatMessageDateTime(millis, zone, locale, timePattern)
+    val failed = status.state == AutoBackupState.FAILED
+    val overdue = status.state == AutoBackupState.OVERDUE
+    val statusText = backupStatusText(status, ::date)
+    val detailText = backupDetailText(status.state)
+    val accent =
+        when {
+            failed || overdue -> MaterialTheme.colorScheme.error
+            status.state == AutoBackupState.OK -> MaterialTheme.colorScheme.primary
+            else -> MaterialTheme.colorScheme.onSurfaceVariant
+        }
+    Card(
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow),
+        modifier =
+            Modifier
+                .fillMaxWidth()
+                .padding(horizontal = spacing.m, vertical = spacing.xs)
+                .testTag("storage_backup_health"),
+    ) {
+        Column(
+            modifier = Modifier.padding(spacing.m),
+            verticalArrangement = Arrangement.spacedBy(spacing.xs),
+        ) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Icon(
+                    imageVector = Icons.Filled.Backup,
+                    contentDescription = null,
+                    tint = accent,
+                    modifier = Modifier.padding(end = spacing.s),
+                )
+                Text(
+                    text = stringResource(R.string.settings_auto_backup_title),
+                    style = MaterialTheme.typography.titleMedium,
+                )
+            }
+            Text(
+                text = statusText,
+                style = MaterialTheme.typography.bodyLarge,
+                color = if (failed || overdue) MaterialTheme.colorScheme.error else MaterialTheme.colorScheme.onSurface,
+                modifier = Modifier.testTag("storage_backup_status"),
+            )
+            Text(
+                text = detailText,
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                modifier = Modifier.testTag("storage_backup_detail"),
+            )
+        }
+    }
+}
+
+@Composable
+private fun backupStatusText(
+    status: AutoBackupStatus,
+    date: (Long) -> String,
+): String =
+    when (status.state) {
+        AutoBackupState.OFF -> stringResource(R.string.storage_backup_off)
+        AutoBackupState.NEVER -> stringResource(R.string.storage_backup_never)
+        AutoBackupState.FAILED -> stringResource(R.string.storage_backup_failed, date(status.lastFailedAtMillis))
+        AutoBackupState.OVERDUE ->
+            stringResource(R.string.storage_backup_overdue, date(status.lastSuccessAtMillis))
+        AutoBackupState.OK ->
+            if (status.lastBytes > 0L) {
+                stringResource(
+                    R.string.storage_backup_ok,
+                    date(status.lastSuccessAtMillis),
+                    formatStorageSize(status.lastBytes),
+                )
+            } else {
+                stringResource(R.string.storage_backup_last, date(status.lastSuccessAtMillis))
+            }
+    }
+
+@Composable
+private fun backupDetailText(state: AutoBackupState): String =
+    when (state) {
+        AutoBackupState.OFF -> stringResource(R.string.storage_backup_off_detail)
+        AutoBackupState.NEVER -> stringResource(R.string.storage_backup_never_detail)
+        AutoBackupState.FAILED -> stringResource(R.string.storage_backup_failed_detail)
+        AutoBackupState.OVERDUE -> stringResource(R.string.storage_backup_overdue_detail)
+        AutoBackupState.OK -> stringResource(R.string.storage_backup_ok_detail)
+    }
 
 @Composable
 private fun SummaryLine(

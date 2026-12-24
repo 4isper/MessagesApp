@@ -1,5 +1,8 @@
 package com.m4isper.messagesapp.presentation.storage
 
+import com.m4isper.messagesapp.domain.model.AppSettings
+import com.m4isper.messagesapp.domain.model.AutoBackup
+import com.m4isper.messagesapp.domain.model.AutoBackupState
 import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.domain.model.Participant
 import com.m4isper.messagesapp.domain.model.StorageUsage
@@ -9,10 +12,12 @@ import com.m4isper.messagesapp.domain.usecase.DeleteAllMessagesUseCase
 import com.m4isper.messagesapp.domain.usecase.DeleteMmsAttachmentsUseCase
 import com.m4isper.messagesapp.domain.usecase.LoadStorageUsageUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
+import com.m4isper.messagesapp.domain.usecase.ObserveSettingsUseCase
 import com.m4isper.messagesapp.testing.FakeArchiveStore
 import com.m4isper.messagesapp.testing.FakeBlockStore
 import com.m4isper.messagesapp.testing.FakeConversationRepository
 import com.m4isper.messagesapp.testing.FakeFlagsStore
+import com.m4isper.messagesapp.testing.FakeSettingsStore
 import com.m4isper.messagesapp.testing.FakeSpamStore
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
@@ -90,6 +95,7 @@ class StorageViewModelTest {
     private val block = FakeBlockStore()
     private val flags = FakeFlagsStore()
     private val spam = FakeSpamStore()
+    private val settings = FakeSettingsStore()
 
     @Before
     fun setUp() {
@@ -116,6 +122,7 @@ class StorageViewModelTest {
     private fun createViewModel(): StorageViewModel =
         StorageViewModel(
             observeConversations = ObserveConversationListUseCase(conversations, archive, block, flags, spam),
+            observeSettings = ObserveSettingsUseCase(settings),
             loadUsage = LoadStorageUsageUseCase(repository),
             deleteAllMessages = DeleteAllMessagesUseCase(repository),
             deleteMmsAttachments = DeleteMmsAttachmentsUseCase(repository),
@@ -167,5 +174,32 @@ class StorageViewModelTest {
             repository.deleteAllResult = false
             assertFalse(viewModel.deleteAll())
             assertEquals(1, repository.deletedAll)
+        }
+
+    @Test
+    fun `backup health reports overdue and failed states from settings`() =
+        runTest {
+            val day = 24L * 60L * 60L * 1000L
+            val now = System.currentTimeMillis()
+            settings.state.value =
+                AppSettings(
+                    autoBackupIntervalDays = AutoBackup.DAILY,
+                    autoBackupFolderUri = "content://docs/tree/primary%3ADownload",
+                    autoBackupLastAtMillis = now - 2 * day,
+                    autoBackupLastBytes = 4096L,
+                )
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            advanceUntilIdle()
+            assertEquals(AutoBackupState.OVERDUE, viewModel.uiState.value.backup.state)
+            assertEquals(4096L, viewModel.uiState.value.backup.lastBytes)
+
+            settings.state.value = settings.state.value.copy(autoBackupLastFailedAtMillis = now)
+            advanceUntilIdle()
+            assertEquals(AutoBackupState.FAILED, viewModel.uiState.value.backup.state)
+
+            settings.state.value = AppSettings()
+            advanceUntilIdle()
+            assertEquals(AutoBackupState.OFF, viewModel.uiState.value.backup.state)
         }
 }

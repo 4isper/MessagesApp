@@ -2,12 +2,15 @@ package com.m4isper.messagesapp.presentation.storage
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.m4isper.messagesapp.domain.model.AutoBackupStatus
 import com.m4isper.messagesapp.domain.model.StorageUsage
 import com.m4isper.messagesapp.domain.model.ThreadStorage
+import com.m4isper.messagesapp.domain.model.autoBackupStatus
 import com.m4isper.messagesapp.domain.usecase.DeleteAllMessagesUseCase
 import com.m4isper.messagesapp.domain.usecase.DeleteMmsAttachmentsUseCase
 import com.m4isper.messagesapp.domain.usecase.LoadStorageUsageUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
+import com.m4isper.messagesapp.domain.usecase.ObserveSettingsUseCase
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.ContributesIntoMap
 import dev.zacsweers.metro.Inject
@@ -33,6 +36,7 @@ data class StorageUiState(
     val loading: Boolean = true,
     val usage: StorageUsage = StorageUsage(),
     val chats: List<StorageChatRow> = emptyList(),
+    val backup: AutoBackupStatus = AutoBackupStatus(),
 )
 
 /** Сводка по хранилищу сообщений, разбивка по чатам и очистка. */
@@ -41,6 +45,7 @@ data class StorageUiState(
 @ContributesIntoMap(AppScope::class)
 class StorageViewModel(
     observeConversations: ObserveConversationListUseCase,
+    observeSettings: ObserveSettingsUseCase,
     private val loadUsage: LoadStorageUsageUseCase,
     private val deleteAllMessages: DeleteAllMessagesUseCase,
     private val deleteMmsAttachments: DeleteMmsAttachmentsUseCase,
@@ -53,14 +58,15 @@ class StorageViewModel(
         }
 
     val uiState: StateFlow<StorageUiState> =
-        combine(usage, titles) { loaded, titleMap ->
+        combine(usage, titles, observeSettings()) { loaded, titleMap, settings ->
             if (loaded == null) {
-                StorageUiState(loading = true)
+                StorageUiState(loading = true, backup = autoBackupStatus(settings))
             } else {
                 StorageUiState(
                     loading = false,
                     usage = loaded,
                     chats = loaded.threads.sortedWith(chatOrder).map { thread -> thread.toRow(titleMap) },
+                    backup = autoBackupStatus(settings),
                 )
             }
         }.stateIn(

@@ -62,4 +62,10 @@ interface SettingsStore {
 
     /** Окончание тихих часов в минутах от полуночи. */
     suspend fun setQuietHoursEnd(minutes: Int)
+
+    /** Время последней неудачной попытки автобэкапа; 0 — сбросить после успеха. */
+    suspend fun setAutoBackupLastFailedAtMillis(millis: Long)
+
+    /** Размер последней удачной автокопии в байтах. */
+    suspend fun setAutoBackupLastBytes(bytes: Long)
 }

@@ -488,4 +488,15 @@
     <string name="settings_quiet_hours_end_title">Окончание</string>
     <string name="settings_quiet_hours_start_pick">Начало тихих часов</string>
     <string name="settings_quiet_hours_end_pick">Окончание тихих часов</string>
+    <string name="storage_backup_last">Последняя копия: %1$s</string>
+    <string name="storage_backup_ok">Последняя копия: %1$s · %2$s</string>
+    <string name="storage_backup_never">Копий ещё не было</string>
+    <string name="storage_backup_never_detail">Она появится при следующем запуске по расписанию.</string>
+    <string name="storage_backup_failed">Последняя попытка не удалась: %1$s</string>
+    <string name="storage_backup_failed_detail">Проверьте выбранную папку и свободное место.</string>
+    <string name="storage_backup_overdue">Копия просрочена, последняя: %1$s</string>
+    <string name="storage_backup_overdue_detail">Копия будет сделана при следующем будильнике.</string>
+    <string name="storage_backup_off">Автобэкап выключен</string>
+    <string name="storage_backup_off_detail">Выберите интервал и папку в Настройках → Автокопия.</string>
+    <string name="storage_backup_ok_detail">В выбранной папке хранятся 5 последних копий.</string>
 </resources>

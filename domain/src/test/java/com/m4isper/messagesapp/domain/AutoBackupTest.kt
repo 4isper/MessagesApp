@@ -102,6 +102,14 @@ class AutoBackupTest {
             state.value = state.value.copy(autoBackupPassword = password)
         }
 
+        override suspend fun setAutoBackupLastFailedAtMillis(millis: Long) {
+            state.value = state.value.copy(autoBackupLastFailedAtMillis = millis)
+        }
+
+        override suspend fun setAutoBackupLastBytes(bytes: Long) {
+            state.value = state.value.copy(autoBackupLastBytes = bytes)
+        }
+
         override suspend fun setQuietHoursEnabled(enabled: Boolean) = Unit
 
         override suspend fun setQuietHoursStart(minutes: Int) = Unit
@@ -307,6 +315,34 @@ class AutoBackupTest {
             val decrypted = decryptBackup(content, "секрет")
             assertTrue(decrypted != null && decrypted.contains("Приватный текст"))
             assertEquals(null, decryptBackup(content, "неверный"))
+        }
+
+    @Test
+    fun `failed attempt is remembered and the next success records size and clears failure`() =
+        runTest {
+            val store = FakeSettingsStore()
+            store.setAutoBackupFolderUri("content://docs/tree/primary%3ADownload")
+            store.setAutoBackupIntervalDays(AutoBackup.DAILY)
+            val storage = FakeStorage().apply { result = false }
+            val useCase = RunAutoBackupUseCase(store, FakeRepository(), storage) { now }
+
+            assertEquals(AutoBackupOutcome.Failed, useCase())
+            assertEquals(now, store.state.value.autoBackupLastFailedAtMillis)
+            assertEquals(0L, store.state.value.autoBackupLastAtMillis)
+
+            storage.result = true
+            assertEquals(AutoBackupOutcome.Saved(savedName), useCase(force = true))
+            assertEquals(0L, store.state.value.autoBackupLastFailedAtMillis)
+            assertEquals(now, store.state.value.autoBackupLastAtMillis)
+            assertEquals(
+                storage.saves
+                    .single()
+                    .content
+                    .toByteArray(Charsets.UTF_8)
+                    .size
+                    .toLong(),
+                store.state.value.autoBackupLastBytes,
+            )
         }
 
     @Test

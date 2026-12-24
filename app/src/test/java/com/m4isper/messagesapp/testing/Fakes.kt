@@ -549,6 +549,14 @@ class FakeSettingsStore : SettingsStore {
     override suspend fun setQuietHoursEnd(minutes: Int) {
         state.value = state.value.copy(quietHoursEndMinutes = minutes.coerceIn(0, 1439))
     }
+
+    override suspend fun setAutoBackupLastFailedAtMillis(millis: Long) {
+        state.value = state.value.copy(autoBackupLastFailedAtMillis = millis)
+    }
+
+    override suspend fun setAutoBackupLastBytes(bytes: Long) {
+        state.value = state.value.copy(autoBackupLastBytes = bytes)
+    }
 }
 
 /** Хранилище автокопий в памяти: запоминает вызовы записи и умеет имитировать отказ. */
