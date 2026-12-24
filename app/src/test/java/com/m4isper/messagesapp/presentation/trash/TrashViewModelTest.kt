@@ -1,8 +1,15 @@
 package com.m4isper.messagesapp.presentation.trash
 
 import com.m4isper.messagesapp.domain.model.BackupMessage
+import com.m4isper.messagesapp.domain.model.ConversationCustomization
 import com.m4isper.messagesapp.domain.model.TrashEntry
 import com.m4isper.messagesapp.domain.repository.TrashRepository
+import com.m4isper.messagesapp.domain.usecase.PruneOrphanChatDataUseCase
+import com.m4isper.messagesapp.testing.FakeConversationRepository
+import com.m4isper.messagesapp.testing.FakeCustomizationStore
+import com.m4isper.messagesapp.testing.FakeDraftStore
+import com.m4isper.messagesapp.testing.FakeFlagsStore
+import com.m4isper.messagesapp.testing.FakeSimChoiceStore
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.Flow
@@ -51,6 +58,18 @@ class TrashViewModelTest {
     }
 
     private val trash = FakeTrash()
+    private val flags = FakeFlagsStore()
+    private val customizations = FakeCustomizationStore()
+    private val drafts = FakeDraftStore()
+    private val simChoices = FakeSimChoiceStore()
+    private val pruneUseCase =
+        PruneOrphanChatDataUseCase(
+            conversations = FakeConversationRepository(),
+            flagsStore = flags,
+            customizationStore = customizations,
+            draftStore = drafts,
+            simChoiceStore = simChoices,
+        )
 
     @Before
     fun setUp() {
@@ -71,14 +90,16 @@ class TrashViewModelTest {
         runTest {
             val entry = TrashEntry("a", "Анна", 1_000L, 2, "Привет")
             trash.entries.value = listOf(entry)
-            val viewModel = TrashViewModel(trash)
+            val viewModel = TrashViewModel(trash, pruneUseCase)
             collectEntries(viewModel)
             advanceUntilIdle()
 
             assertEquals(listOf(entry), viewModel.entries.value)
             assertEquals(1, trash.pruned.size)
+            customizations.setCustomization(3L, ConversationCustomization(title = "Удалённый"))
 
             assertTrue(viewModel.restore("a"))
+            assertTrue("restore should prune orphan chat data", customizations.state.value.isEmpty())
             trash.restoreResult = false
             assertFalse(viewModel.restore("a"))
 

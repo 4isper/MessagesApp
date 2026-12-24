@@ -78,6 +78,9 @@ interface SettingsStore {
 
     suspend fun setAutoReplyEnabled(enabled: Boolean)
 
+    /** Автоматический повтор отправки упавших SMS и MMS. */
+    suspend fun setAutoRetryFailed(enabled: Boolean)
+
     suspend fun setAutoReplyText(text: String)
 
     suspend fun setAutoReplyStart(minutes: Int)

@@ -59,9 +59,9 @@ class SmsDeliverReceiver : BroadcastReceiver() {
     }
 
     // Приёмник не должен падать ни при каких ошибках провайдера: исключение
-    // логируется, а система получает finish() в finally.
+    // логируется, а система получает finish() в finally. internal — для Robolectric-тестов.
     @Suppress("TooGenericExceptionCaught")
-    private fun deliver(
+    internal fun deliver(
         application: MessagesApplication,
         parts: List<IncomingSmsPart>,
     ) {

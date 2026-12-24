@@ -43,4 +43,19 @@ class SharedPrefsSimChoiceStoreTest {
             assertEquals(1, store.chosenSim("thread:1"))
             assertEquals(2, store.chosenSim("thread:2"))
         }
+
+    @Test
+    fun `prune removes choices of missing threads but keeps address keys`() =
+        runBlocking {
+            val store = SharedPrefsSimChoiceStore(context)
+            store.setChosenSim("thread:1", 1)
+            store.setChosenSim("thread:2", 2)
+            store.setChosenSim("address:+79990001122", 1)
+
+            store.prune(setOf(2L))
+
+            assertNull(store.chosenSim("thread:1"))
+            assertEquals(2, store.chosenSim("thread:2"))
+            assertEquals(1, SharedPrefsSimChoiceStore(context).chosenSim("address:+79990001122"))
+        }
 }

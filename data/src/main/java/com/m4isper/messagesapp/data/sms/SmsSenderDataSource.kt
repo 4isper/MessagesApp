@@ -9,6 +9,7 @@ import android.os.Build
 import android.telephony.SmsManager
 import android.util.Log
 import com.m4isper.messagesapp.domain.model.Message
+import com.m4isper.messagesapp.domain.model.MessageStatus
 import com.m4isper.messagesapp.domain.model.SendFailureReason
 import com.m4isper.messagesapp.domain.model.SendMessageResult
 import com.m4isper.messagesapp.domain.repository.MessageSender
@@ -73,6 +74,7 @@ class SmsSenderDataSource(
                 address = message.address,
                 body = message.body,
                 subscriptionId = subscriptionId,
+                restoreOnReject = true,
             )
         }
 
@@ -81,6 +83,7 @@ class SmsSenderDataSource(
         address: String,
         body: String,
         subscriptionId: Int?,
+        restoreOnReject: Boolean = false,
     ): SendMessageResult =
         try {
             val smsManager = smsManagerFor(subscriptionId)
@@ -104,15 +107,15 @@ class SmsSenderDataSource(
             SendMessageResult.Queued(threadId = outbox.threadId)
         } catch (e: SecurityException) {
             Log.w(TAG, "SEND_SMS permission is missing", e)
-            discardOutbox(outbox)
+            rejectOutbox(outbox, restoreOnReject)
             SendMessageResult.Rejected(SendFailureReason.PERMISSION_DENIED)
         } catch (e: IllegalArgumentException) {
             Log.e(TAG, "SmsManager rejected the message", e)
-            discardOutbox(outbox)
+            rejectOutbox(outbox, restoreOnReject)
             SendMessageResult.Rejected(SendFailureReason.FAILED)
         } catch (e: IllegalStateException) {
             Log.e(TAG, "SmsManager is unavailable", e)
-            discardOutbox(outbox)
+            rejectOutbox(outbox, restoreOnReject)
             SendMessageResult.Rejected(SendFailureReason.FAILED)
         }
 
@@ -130,9 +133,25 @@ class SmsSenderDataSource(
     }
 
     /**
-     * Синхронный отказ SmsManager: сообщение в сеть не ушло и в провайдере ещё
-     * не должно оставаться — убираем outbox-строку, текст остаётся черновиком
-     * (иначе получился бы failed-пузырь и тот же текст в поле ввода).
+     * Синхронный отказ SmsManager. Для нового сообщения outbox-строку убираем,
+     * чтобы текст остался одним черновиком; для повтора уже упавшего сообщения
+     * возвращаем строку в failed, чтобы не потерять его и вложения/историю.
+     */
+    private fun rejectOutbox(
+        outbox: InsertedMessage,
+        restoreOnReject: Boolean,
+    ) {
+        if (restoreOnReject) {
+            runCatching { writer.updateMessageStatus(outbox.messageUri, MessageStatus.FAILED) }
+                .onFailure { error -> Log.w(TAG, "Failed to restore rejected message ${outbox.messageUri}", error) }
+        } else {
+            discardOutbox(outbox)
+        }
+    }
+
+    /**
+     * Убирает outbox-строку нового сообщения, которое SmsManager синхронно
+     * отклонил: текст остаётся одним черновиком в поле ввода, без failed-пузыря.
      */
     private fun discardOutbox(outbox: InsertedMessage) {
         try {

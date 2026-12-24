@@ -63,4 +63,7 @@ interface ConversationFlagsStore {
         threadId: Long,
         hidden: Boolean,
     )
+
+    /** Удаляет все локальные флаги веток, которых нет в [existingThreadIds]. */
+    suspend fun prune(existingThreadIds: Set<Long>)
 }

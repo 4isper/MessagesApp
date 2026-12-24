@@ -122,6 +122,27 @@ class SmsSenderDataSourceTest {
         }
 
     @Test
+    fun `resend restores failed row instead of deleting it when sms manager rejects synchronously`() =
+        runBlocking {
+            provider.onUpdate = { 1 }
+            TestSmsManagerShadow.sendFailure = IllegalArgumentException("bad destination")
+            try {
+                val result = sender.resend(failedMessage(id = 42L), subscriptionId = null)
+
+                assertEquals(SendMessageResult.Rejected(SendFailureReason.FAILED), result)
+                val reset = provider.updates.first()
+                assertEquals(SmsColumns.TYPE_OUTBOX, reset.values?.getAsInteger(SmsColumns.TYPE))
+                val restored = provider.updates.last()
+                assertEquals("content://sms/42", restored.uri.toString())
+                assertEquals(SmsColumns.TYPE_FAILED, restored.values?.getAsInteger(SmsColumns.TYPE))
+                assertEquals(SmsColumns.STATUS_FAILED, restored.values?.getAsInteger(SmsColumns.STATUS))
+                assertTrue(provider.deletes.isEmpty())
+            } finally {
+                TestSmsManagerShadow.sendFailure = null
+            }
+        }
+
+    @Test
     fun `resend rejects when the failed row is missing or forbidden`() =
         runBlocking {
             val failed = failedMessage(id = 42L)

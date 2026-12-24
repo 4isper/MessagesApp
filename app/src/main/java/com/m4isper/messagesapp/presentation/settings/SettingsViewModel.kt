@@ -31,6 +31,7 @@ import com.m4isper.messagesapp.domain.usecase.SetAutoBackupIntervalUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAutoBackupPasswordUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAutoDeleteOtpUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAutoReplyUseCase
+import com.m4isper.messagesapp.domain.usecase.SetAutoRetryFailedUseCase
 import com.m4isper.messagesapp.domain.usecase.SetBlockedKeywordsUseCase
 import com.m4isper.messagesapp.domain.usecase.SetChatTextSizeUseCase
 import com.m4isper.messagesapp.domain.usecase.SetDefaultSimIdUseCase
@@ -83,6 +84,7 @@ class SettingsViewModel(
     private val setUnreadReminderMinutesUseCase: SetUnreadReminderMinutesUseCase,
     private val setQuietHoursUseCase: SetQuietHoursUseCase,
     private val setAutoReplyUseCase: SetAutoReplyUseCase,
+    private val setAutoRetryFailedUseCase: SetAutoRetryFailedUseCase,
     private val addTemplateUseCase: AddTemplateUseCase,
     private val removeTemplateUseCase: RemoveTemplateUseCase,
     private val setBlockedKeywordsUseCase: SetBlockedKeywordsUseCase,
@@ -216,6 +218,11 @@ class SettingsViewModel(
 
     fun setAutoReplyEnabled(enabled: Boolean) {
         viewModelScope.launch { setAutoReplyUseCase.setEnabled(enabled) }
+    }
+
+    /** Автоматический повтор отправки упавших SMS и MMS. */
+    fun setAutoRetryFailed(enabled: Boolean) {
+        viewModelScope.launch { setAutoRetryFailedUseCase(enabled) }
     }
 
     fun setAutoReplyText(text: String) {

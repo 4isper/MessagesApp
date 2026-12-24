@@ -47,4 +47,20 @@ class SharedPrefsConversationCustomizationStoreTest {
                 .commit()
             assertTrue(SharedPrefsConversationCustomizationStore(context).observeCustomizations().first().isEmpty())
         }
+
+    @Test
+    fun `prune removes customization of missing threads and persists the rest`() =
+        runTest {
+            val store = SharedPrefsConversationCustomizationStore(context)
+            store.setCustomization(7L, ConversationCustomization(title = "Семья"))
+            store.setCustomization(8L, ConversationCustomization(title = "Работа", colorIndex = 2))
+            store.setCustomization(9L, ConversationCustomization(note = "В корзине"))
+
+            store.prune(setOf(8L, 9L))
+
+            val restored = SharedPrefsConversationCustomizationStore(context).observeCustomizations().first()
+            assertEquals(setOf(8L, 9L), restored.keys)
+            assertEquals("Работа", restored.getValue(8L).title)
+            assertEquals("В корзине", restored.getValue(9L).note)
+        }
 }

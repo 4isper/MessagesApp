@@ -142,6 +142,8 @@ class AutoBackupTest {
         override suspend fun setAutoReplyStart(minutes: Int) = Unit
 
         override suspend fun setAutoReplyEnd(minutes: Int) = Unit
+
+        override suspend fun setAutoRetryFailed(enabled: Boolean) = Unit
     }
 
     private class FakeRepository : ConversationRepository {

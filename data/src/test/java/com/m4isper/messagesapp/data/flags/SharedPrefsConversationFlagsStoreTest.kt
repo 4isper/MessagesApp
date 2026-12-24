@@ -152,4 +152,45 @@ class SharedPrefsConversationFlagsStoreTest {
             assertFalse(cleared.isAutoReplyOff(7L))
             assertFalse(cleared.hidesPreview(7L))
         }
+
+    @Test
+    fun `prune drops every flag of missing threads and keeps existing ones`() =
+        runTest {
+            val store = SharedPrefsConversationFlagsStore(context)
+            store.setPinned(7L, true)
+            store.setPinned(8L, true)
+            store.setMuted(7L, true)
+            store.setSoundUri(7L, "content://media/ringtone/1")
+            store.setVibration(7L, false)
+            store.setLocked(7L, true)
+            store.snoozeUntil(7L, 9_000L)
+            store.setAutoReply(7L, false)
+            store.setHidePreview(7L, true)
+
+            store.prune(setOf(8L))
+
+            val kept = SharedPrefsConversationFlagsStore(context).observeFlags().first()
+            assertTrue(kept.pinnedThreadIds == setOf(8L))
+            assertTrue(kept.mutedThreadIds.isEmpty())
+            assertTrue(kept.mutedUntilMillis.isEmpty())
+            assertTrue(kept.soundUris.isEmpty())
+            assertTrue(kept.vibrationOffThreadIds.isEmpty())
+            assertTrue(kept.lockedThreadIds.isEmpty())
+            assertTrue(kept.snoozedUntilMillis.isEmpty())
+            assertTrue(kept.autoReplyOffThreadIds.isEmpty())
+            assertTrue(kept.hidePreviewThreadIds.isEmpty())
+        }
+
+    @Test
+    fun `prune keeps flags of threads waiting in trash`() =
+        runTest {
+            val store = SharedPrefsConversationFlagsStore(context)
+            store.setPinned(7L, true)
+            store.setLocked(7L, true)
+
+            store.prune(setOf(7L))
+
+            assertTrue(store.observeFlags().first().isPinned(7L))
+            assertTrue(store.observeFlags().first().isLocked(7L))
+        }
 }

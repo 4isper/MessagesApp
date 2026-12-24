@@ -124,10 +124,30 @@ class MmsSentReceiverTest {
         MmsSentReceiver().receiveWithResult(resultCode = SmsManager.MMS_ERROR_INVALID_APN) {
             onReceive(context, intent)
         }
-        waitUntil { updated.isNotEmpty() && !file.exists() }
+        waitUntil {
+            updated.isNotEmpty() &&
+                !file.exists() &&
+                alarms().any { alarm ->
+                    shadowOf(alarm.operation).savedIntent?.action ==
+                        AutoRetryReceiver.ACTION_AUTO_RETRY
+                }
+        }
 
         assertTrue(deleted.contains(SYSTEM_ROW))
-        assertTrue(alarms().isEmpty())
+        assertFalse(
+            alarms().any { alarm ->
+                shadowOf(alarm.operation).savedIntent?.action ==
+                    MmsSendContract.ACTION_RETRY
+            },
+        )
+        val autoRetry =
+            alarms().single { alarm ->
+                shadowOf(alarm.operation).savedIntent?.action ==
+                    AutoRetryReceiver.ACTION_AUTO_RETRY
+            }
+        val autoRetryIntent = shadowOf(autoRetry.operation).savedIntent
+        assertEquals(OUTBOX_ID, autoRetryIntent.getLongExtra(AutoRetryReceiver.EXTRA_MESSAGE_ID, -1L))
+        assertTrue(autoRetryIntent.getBooleanExtra(AutoRetryReceiver.EXTRA_IS_MMS, false))
         val update =
             requireNotNull(updated.single { (uri, _) -> uri == "content://mms/$OUTBOX_ID" }.second)
         assertEquals(Telephony.Mms.MESSAGE_BOX_FAILED, update.getAsInteger(Telephony.Mms.MESSAGE_BOX))

@@ -42,6 +42,10 @@ class SmsSendFailedReceiver : BroadcastReceiver() {
         CoroutineScope(SupervisorJob() + Dispatchers.IO).launch {
             try {
                 val graph = application.appGraph
+                // SMS-провал планирует автоповтор здесь; MMS ставит будильник сам в MmsSentReceiver.
+                if (!isMms) {
+                    runCatching { graph.failedSendAutoRetry.scheduleNext(threadId, messageId, isMms = false) }
+                }
                 val settings = graph.observeSettings().first()
                 val shouldNotify = VisibleChat.threadId != threadId && settings.notificationsEnabled
                 if (shouldNotify) {

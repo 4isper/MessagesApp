@@ -45,4 +45,20 @@ class SharedPrefsDraftStoreTest {
             store.clear("thread:1")
             assertEquals(emptyMap<String, String>(), store.observeDrafts().first())
         }
+
+    @Test
+    fun `prune removes drafts of missing threads but keeps address keys`() =
+        runBlocking {
+            val store = SharedPrefsDraftStore(context)
+            store.save("thread:1", "Старый")
+            store.save("thread:2", "Живой")
+            store.save("address:+79990001122", "Новому номеру")
+
+            store.prune(setOf(2L))
+
+            assertEquals("", store.load("thread:1"))
+            assertEquals("Живой", store.load("thread:2"))
+            assertEquals("Новому номеру", store.load("address:+79990001122"))
+            assertEquals("", SharedPrefsDraftStore(context).load("thread:1"))
+        }
 }

@@ -74,6 +74,8 @@ class SnoozeTest {
             threadId: Long,
             hidden: Boolean,
         ) = Unit
+
+        override suspend fun prune(existingThreadIds: Set<Long>) = Unit
     }
 
     private fun conversation(

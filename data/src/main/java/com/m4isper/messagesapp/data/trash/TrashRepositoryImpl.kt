@@ -254,6 +254,21 @@ private class TrashRestoreTransfer(
         if (flags.isLocked(from)) runCatching { flagsStore.setLocked(to, true) }
         val snoozedUntil = flags.snoozedUntilMillis[from] ?: 0L
         if (snoozedUntil > now) runCatching { flagsStore.snoozeUntil(to, snoozedUntil) }
+        if (flags.isAutoReplyOff(from)) runCatching { flagsStore.setAutoReply(to, false) }
+        if (flags.hidesPreview(from)) runCatching { flagsStore.setHidePreview(to, true) }
+        clearSourceFlags(from)
+    }
+
+    /** После переноса старые флаги исходной ветки больше не нужны: не копим orphan-данные. */
+    private suspend fun clearSourceFlags(from: Long) {
+        runCatching { flagsStore.setPinned(from, false) }
+        runCatching { flagsStore.setMuted(from, false) }
+        runCatching { flagsStore.setSoundUri(from, null) }
+        runCatching { flagsStore.setVibration(from, true) }
+        runCatching { flagsStore.setLocked(from, false) }
+        runCatching { flagsStore.clearSnooze(from) }
+        runCatching { flagsStore.setAutoReply(from, true) }
+        runCatching { flagsStore.setHidePreview(from, false) }
     }
 
     private suspend fun transferMute(

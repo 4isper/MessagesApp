@@ -17,6 +17,7 @@ import kotlinx.coroutines.test.runTest
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotNull
+import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -151,6 +152,8 @@ class TrashRepositoryImplTest {
             flagsStore.setLocked(source, true)
             flagsStore.setSoundUri(source, "content://media/ringtone/1")
             flagsStore.setVibration(source, false)
+            flagsStore.setAutoReply(source, enabled = false)
+            flagsStore.setHidePreview(source, hidden = true)
             conversations.conversations.value =
                 listOf(
                     ConversationSummary(
@@ -171,6 +174,16 @@ class TrashRepositoryImplTest {
             assertTrue(flags.isLocked(target))
             assertEquals("content://media/ringtone/1", flags.soundUri(target))
             assertTrue(flags.isVibrationOff(target))
+            assertTrue(flags.isAutoReplyOff(target))
+            assertTrue(flags.hidesPreview(target))
+            // Старые флаги исходной ветки не остаются orphan-данными в prefs.
+            assertFalse(flags.isPinned(source))
+            assertFalse(flags.isMuted(source))
+            assertFalse(flags.isLocked(source))
+            assertNull(flags.soundUri(source))
+            assertFalse(flags.isVibrationOff(source))
+            assertFalse(flags.isAutoReplyOff(source))
+            assertFalse(flags.hidesPreview(source))
             assertEquals(
                 ConversationCustomization("Семья", "Заметка", 2),
                 customizationStore.observeCustomizations().first()[target],

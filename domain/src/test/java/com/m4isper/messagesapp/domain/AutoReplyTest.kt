@@ -78,6 +78,8 @@ class AutoReplyTest {
             state.value = state.value.copy(autoReplyEnabled = enabled)
         }
 
+        override suspend fun setAutoRetryFailed(enabled: Boolean) = Unit
+
         override suspend fun setAutoReplyText(text: String) {
             state.value = state.value.copy(autoReplyText = text)
         }
@@ -166,6 +168,8 @@ class AutoReplyTest {
             threadId: Long,
             hidden: Boolean,
         ) = Unit
+
+        override suspend fun prune(existingThreadIds: Set<Long>) = Unit
     }
 
     private class FakeSender : MessageSender {

@@ -68,6 +68,8 @@ class UnreadReminderTest {
 
         override suspend fun setAutoReplyEnd(minutes: Int) = Unit
 
+        override suspend fun setAutoRetryFailed(enabled: Boolean) = Unit
+
         override suspend fun setAutoBackupLastFailedAtMillis(millis: Long) = Unit
 
         override suspend fun setAutoBackupLastBytes(bytes: Long) = Unit

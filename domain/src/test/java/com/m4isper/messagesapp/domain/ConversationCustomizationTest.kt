@@ -32,6 +32,10 @@ class ConversationCustomizationTest {
                     state.value + (threadId to customization)
                 }
         }
+
+        override suspend fun prune(existingThreadIds: Set<Long>) {
+            state.value = state.value.filterKeys { it in existingThreadIds }
+        }
     }
 
     private fun conversation(threadId: Long = 7L) =

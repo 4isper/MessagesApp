@@ -90,7 +90,8 @@ class MmsDownloadReceiver : BroadcastReceiver() {
         if (!started) Log.w(TAG, "MMS retry $requestId did not start")
     }
 
-    private suspend fun onStored(
+    /** Обработка сохранённой MMS после загрузки; internal — для Robolectric-тестов. */
+    internal suspend fun onStored(
         application: MessagesApplication,
         downloaded: DownloadedMms,
     ) {

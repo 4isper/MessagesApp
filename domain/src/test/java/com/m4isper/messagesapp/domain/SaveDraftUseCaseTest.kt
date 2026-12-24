@@ -1,5 +1,6 @@
 package com.m4isper.messagesapp.domain
 
+import com.m4isper.messagesapp.domain.conversations.threadIdOfKey
 import com.m4isper.messagesapp.domain.repository.DraftStore
 import com.m4isper.messagesapp.domain.usecase.SaveDraftUseCase
 import kotlinx.coroutines.flow.Flow
@@ -28,6 +29,14 @@ class SaveDraftUseCaseTest {
         }
 
         override fun observeDrafts(): Flow<Map<String, String>> = flowOf(saved.toMap())
+
+        override suspend fun prune(existingThreadIds: Set<Long>) {
+            saved.keys
+                .filter { key ->
+                    val threadId = threadIdOfKey(key)
+                    threadId != null && threadId !in existingThreadIds
+                }.forEach(saved::remove)
+        }
     }
 
     @Test

@@ -80,6 +80,8 @@ class TimedMuteTest {
             threadId: Long,
             hidden: Boolean,
         ) = Unit
+
+        override suspend fun prune(existingThreadIds: Set<Long>) = Unit
     }
 
     @Test

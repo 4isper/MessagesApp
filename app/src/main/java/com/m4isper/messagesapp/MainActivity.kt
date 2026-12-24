@@ -101,7 +101,9 @@ class MainActivity : ComponentActivity() {
         }
         RetentionAlarmScheduler.schedule(this)
         lifecycleScope.launch(Dispatchers.IO) {
-            runCatching { (application as MessagesApplication).appGraph.retentionCleaner.clean() }
+            val graph = (application as MessagesApplication).appGraph
+            runCatching { graph.retentionCleaner.clean() }
+            runCatching { graph.pruneOrphanChatData() }
         }
         // Превью виджета для списка виджетов: не чаще раза в час, вне критического пути.
         WidgetPreviews.publishIfStale(this)

@@ -37,6 +37,7 @@ import androidx.compose.material.icons.filled.NotificationsOff
 import androidx.compose.material.icons.filled.Palette
 import androidx.compose.material.icons.filled.Password
 import androidx.compose.material.icons.filled.Quickreply
+import androidx.compose.material.icons.filled.Refresh
 import androidx.compose.material.icons.filled.Report
 import androidx.compose.material.icons.filled.Save
 import androidx.compose.material.icons.filled.Schedule
@@ -348,6 +349,14 @@ fun SettingsScreen(
                         checked = settings.autoReplyEnabled,
                         onCheckedChange = viewModel::setAutoReplyEnabled,
                         testTag = "settings_auto_reply",
+                    )
+                    SettingsSwitch(
+                        icon = Icons.Filled.Refresh,
+                        label = stringResource(R.string.settings_auto_retry_title),
+                        description = stringResource(R.string.settings_auto_retry_summary),
+                        checked = settings.autoRetryFailed,
+                        onCheckedChange = viewModel::setAutoRetryFailed,
+                        testTag = "settings_auto_retry",
                     )
                     if (settings.autoReplyEnabled) {
                         SettingsActionRow(

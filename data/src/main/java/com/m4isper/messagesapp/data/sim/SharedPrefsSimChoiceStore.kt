@@ -1,6 +1,7 @@
 package com.m4isper.messagesapp.data.sim
 
 import android.content.Context
+import com.m4isper.messagesapp.domain.conversations.threadIdOfKey
 import com.m4isper.messagesapp.domain.repository.SimChoiceStore
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.ContributesBinding
@@ -27,6 +28,18 @@ class SharedPrefsSimChoiceStore(
     ) {
         val editor = prefs.edit()
         if (subscriptionId == null) editor.remove(key) else editor.putInt(key, subscriptionId)
+        editor.apply()
+    }
+
+    override suspend fun prune(existingThreadIds: Set<Long>) {
+        val stale =
+            prefs.all.keys.filter { key ->
+                val threadId = threadIdOfKey(key)
+                threadId != null && threadId !in existingThreadIds
+            }
+        if (stale.isEmpty()) return
+        val editor = prefs.edit()
+        stale.forEach(editor::remove)
         editor.apply()
     }
 

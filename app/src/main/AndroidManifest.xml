@@ -124,6 +124,11 @@
             </intent-filter>
         </receiver>
 
+        <!-- Автоповтор неудачной отправки SMS/MMS: следующая попытка по будильнику. -->
+        <receiver
+            android:name=".presentation.incoming.AutoRetryReceiver"
+            android:exported="false" />
+
         <!-- Напоминание о непрочитанных через несколько минут после входящего. -->
         <receiver
             android:name=".presentation.incoming.UnreadReminderReceiver"

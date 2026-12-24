@@ -18,4 +18,7 @@ interface DraftStore {
 
     /** Все сохранённые черновики: список диалогов помечает ими строки без ожидания чата. */
     fun observeDrafts(): Flow<Map<String, String>>
+
+    /** Удаляет черновики веток, которых нет в [existingThreadIds] (ключи-адреса не трогает). */
+    suspend fun prune(existingThreadIds: Set<Long>)
 }

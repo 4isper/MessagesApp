@@ -1,6 +1,7 @@
 package com.m4isper.messagesapp.data.draft
 
 import android.content.Context
+import com.m4isper.messagesapp.domain.conversations.threadIdOfKey
 import com.m4isper.messagesapp.domain.repository.DraftStore
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.ContributesBinding
@@ -44,6 +45,21 @@ class SharedPrefsDraftStore(
     }
 
     override fun observeDrafts(): Flow<Map<String, String>> = state
+
+    override suspend fun prune(existingThreadIds: Set<Long>) {
+        withContext(Dispatchers.IO) {
+            val stale =
+                prefs.all.keys.filter { key ->
+                    val threadId = threadIdOfKey(key)
+                    threadId != null && threadId !in existingThreadIds
+                }
+            if (stale.isEmpty()) return@withContext
+            val editor = prefs.edit()
+            stale.forEach(editor::remove)
+            editor.apply()
+            state.value = state.value - stale.toSet()
+        }
+    }
 
     private fun readAll(): Map<String, String> =
         prefs

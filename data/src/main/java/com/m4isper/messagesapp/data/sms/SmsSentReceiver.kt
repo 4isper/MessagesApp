@@ -2,10 +2,12 @@ package com.m4isper.messagesapp.data.sms
 
 import android.app.Activity
 import android.content.BroadcastReceiver
+import android.content.ContentUris
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
 import android.util.Log
+import com.m4isper.messagesapp.data.retry.SharedPrefsAutoRetryStore
 import com.m4isper.messagesapp.domain.model.MessageStatus
 
 /** Результат отправки SMS от SmsManager: переводит outbox-строку в sent или failed. */
@@ -35,7 +37,18 @@ class SmsSentReceiver : BroadcastReceiver() {
                         .putExtra(EXTRA_BODY, details.body)
                 appContext.sendBroadcast(broadcast)
             }
+        } else {
+            clearAutoRetryAttempts(appContext, messageUri)
         }
+    }
+
+    /** Успешная отправка обнуляет счётчик автоповтора для этой строки SMS. */
+    private fun clearAutoRetryAttempts(
+        context: Context,
+        messageUri: Uri,
+    ) {
+        val id = runCatching { ContentUris.parseId(messageUri) }.getOrNull() ?: return
+        runCatching { SharedPrefsAutoRetryStore(context).clear(SharedPrefsAutoRetryStore.keyOf(id, isMms = false)) }
     }
 
     private fun readFailedMessage(

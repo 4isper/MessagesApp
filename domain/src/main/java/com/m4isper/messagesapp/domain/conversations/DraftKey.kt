@@ -14,3 +14,9 @@ fun draftKey(
     } else {
         "address:${address.orEmpty().trim().lowercase()}"
     }
+
+/** id ветки из ключа черновика или выбора SIM; `null` для ключа-адреса нового чата. */
+fun threadIdOfKey(key: String): Long? =
+    if (key.startsWith(THREAD_PREFIX)) key.removePrefix(THREAD_PREFIX).toLongOrNull() else null
+
+private const val THREAD_PREFIX = "thread:"

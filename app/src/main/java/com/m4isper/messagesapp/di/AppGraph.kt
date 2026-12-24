@@ -21,6 +21,7 @@ import com.m4isper.messagesapp.domain.usecase.ObserveMessagesUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveScheduledMessagesUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveSecurityUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveSettingsUseCase
+import com.m4isper.messagesapp.domain.usecase.PruneOrphanChatDataUseCase
 import com.m4isper.messagesapp.domain.usecase.RetryMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.RunAutoBackupUseCase
 import com.m4isper.messagesapp.domain.usecase.SendMessageUseCase
@@ -29,6 +30,7 @@ import com.m4isper.messagesapp.domain.usecase.SetConversationArchivedUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSpamAddressUseCase
 import com.m4isper.messagesapp.domain.usecase.ShouldArchiveIncomingUseCase
 import com.m4isper.messagesapp.domain.usecase.UpdateScheduledMessageUseCase
+import com.m4isper.messagesapp.presentation.incoming.FailedSendAutoRetry
 import com.m4isper.messagesapp.presentation.security.ChatLockSession
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.DependencyGraph
@@ -53,6 +55,7 @@ interface AppGraph :
     AutoBackupUseCaseProviders,
     AutoReplyUseCaseProviders,
     ArchiveRulesUseCaseProviders,
+    MaintenanceUseCaseProviders,
     MmsUseCaseProviders {
     /** Точки входа Android: приёмник входящих SMS сохраняет их в провайдер. */
     val incomingSmsHandler: IncomingSmsHandler
@@ -72,6 +75,12 @@ interface AppGraph :
 
     /** Автоответ на входящее SMS, когда он включён и активен по расписанию. */
     val autoReply: AutoReplyUseCase
+
+    /** Автоповтор упавшей отправки: счётчик попыток, будильник и сброс при успехе. */
+    val failedSendAutoRetry: FailedSendAutoRetry
+
+    /** Чистка флагов/оформления/черновиков/выбора SIM для удалённых чатов при старте и из корзины. */
+    val pruneOrphanChatData: PruneOrphanChatDataUseCase
 
     /** Тихая архивация входящих по локальным правилам масок и слов. */
     val shouldArchiveIncoming: ShouldArchiveIncomingUseCase

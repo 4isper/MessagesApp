@@ -1,5 +1,6 @@
 package com.m4isper.messagesapp.data.testing
 
+import android.app.PendingIntent
 import android.telephony.SmsManager
 import org.robolectric.annotation.Implementation
 import org.robolectric.annotation.Implements
@@ -25,7 +26,22 @@ class TestSmsManagerShadow : ShadowSmsManager() {
         return parts
     }
 
-    private companion object {
-        const val PART_LENGTH = 70
+    @Implementation
+    override fun sendTextMessage(
+        destinationAddress: String?,
+        scAddress: String?,
+        text: String?,
+        sentIntent: PendingIntent?,
+        deliveryIntent: PendingIntent?,
+    ) {
+        sendFailure?.let { throw it }
+        super.sendTextMessage(destinationAddress, scAddress, text, sentIntent, deliveryIntent)
+    }
+
+    companion object {
+        /** Если задано, sendTextMessage синхронно бросает это исключение (проверка отказа SmsManager). */
+        var sendFailure: RuntimeException? = null
+
+        private const val PART_LENGTH = 70
     }
 }

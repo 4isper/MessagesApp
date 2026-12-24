@@ -111,6 +111,8 @@ class SecurityTest {
             threadId: Long,
             hidden: Boolean,
         ) = Unit
+
+        override suspend fun prune(existingThreadIds: Set<Long>) = Unit
     }
 
     private fun flagsStore(): FakeFlagsStore = FakeFlagsStore()

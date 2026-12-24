@@ -128,6 +128,10 @@ class SharedPrefsSettingsStore(
         update { it.copy(autoReplyEnabled = enabled) }
     }
 
+    override suspend fun setAutoRetryFailed(enabled: Boolean) {
+        update { it.copy(autoRetryFailed = enabled) }
+    }
+
     override suspend fun setAutoReplyText(text: String) {
         update { it.copy(autoReplyText = AutoReply.normalizeText(text)) }
     }
@@ -169,6 +173,7 @@ class SharedPrefsSettingsStore(
                 .putLong(KEY_AUTO_BACKUP_LAST_BYTES, next.autoBackupLastBytes)
                 .putString(KEY_MMS_QUALITY, next.mmsQuality.name)
                 .putBoolean(KEY_AUTO_REPLY_ENABLED, next.autoReplyEnabled)
+                .putBoolean(KEY_AUTO_RETRY_FAILED, next.autoRetryFailed)
                 .putString(KEY_AUTO_REPLY_TEXT, next.autoReplyText)
                 .putInt(KEY_AUTO_REPLY_START, next.autoReplyStartMinutes)
                 .putInt(KEY_AUTO_REPLY_END, next.autoReplyEndMinutes)
@@ -212,6 +217,7 @@ private fun read(prefs: android.content.SharedPreferences): AppSettings =
         autoBackupLastBytes = prefs.getLong(KEY_AUTO_BACKUP_LAST_BYTES, 0L).coerceAtLeast(0L),
         mmsQuality = MmsQuality.fromName(prefs.getString(KEY_MMS_QUALITY, null)),
         autoReplyEnabled = prefs.getBoolean(KEY_AUTO_REPLY_ENABLED, false),
+        autoRetryFailed = prefs.getBoolean(KEY_AUTO_RETRY_FAILED, true),
         autoReplyText = prefs.getString(KEY_AUTO_REPLY_TEXT, "").orEmpty(),
         autoReplyStartMinutes = QuietHours.normalizeMinutes(prefs.getInt(KEY_AUTO_REPLY_START, 0)),
         autoReplyEndMinutes = QuietHours.normalizeMinutes(prefs.getInt(KEY_AUTO_REPLY_END, 0)),
@@ -251,6 +257,7 @@ private const val KEY_AUTO_BACKUP_LAST_FAILED_AT = "auto_backup_last_failed_at_m
 private const val KEY_AUTO_BACKUP_LAST_BYTES = "auto_backup_last_bytes"
 private const val KEY_MMS_QUALITY = "mms_quality"
 private const val KEY_AUTO_REPLY_ENABLED = "auto_reply_enabled"
+private const val KEY_AUTO_RETRY_FAILED = "auto_retry_failed"
 private const val KEY_AUTO_REPLY_TEXT = "auto_reply_text"
 private const val KEY_AUTO_REPLY_START = "auto_reply_start_minutes"
 private const val KEY_AUTO_REPLY_END = "auto_reply_end_minutes"

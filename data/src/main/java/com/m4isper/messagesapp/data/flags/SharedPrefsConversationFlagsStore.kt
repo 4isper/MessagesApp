@@ -184,6 +184,48 @@ class SharedPrefsConversationFlagsStore(
         state.value = current.copy(hidePreviewThreadIds = next)
     }
 
+    override suspend fun prune(existingThreadIds: Set<Long>) {
+        val current = state.value
+        val next =
+            current.copy(
+                pinnedThreadIds = current.pinnedThreadIds.filterTo(mutableSetOf()) { it in existingThreadIds },
+                mutedThreadIds = current.mutedThreadIds.filterTo(mutableSetOf()) { it in existingThreadIds },
+                mutedUntilMillis = current.mutedUntilMillis.filterKeys { it in existingThreadIds },
+                soundUris = current.soundUris.filterKeys { it in existingThreadIds },
+                vibrationOffThreadIds =
+                    current.vibrationOffThreadIds.filterTo(mutableSetOf()) { it in existingThreadIds },
+                lockedThreadIds = current.lockedThreadIds.filterTo(mutableSetOf()) { it in existingThreadIds },
+                snoozedUntilMillis = current.snoozedUntilMillis.filterKeys { it in existingThreadIds },
+                autoReplyOffThreadIds =
+                    current.autoReplyOffThreadIds.filterTo(mutableSetOf()) { it in existingThreadIds },
+                hidePreviewThreadIds =
+                    current.hidePreviewThreadIds.filterTo(mutableSetOf()) { it in existingThreadIds },
+            )
+        if (next == current) return
+        persistAll(next)
+        state.value = next
+    }
+
+    private fun persistAll(flags: ConversationFlags) {
+        prefs
+            .edit()
+            .putStringSet(KEY_PINNED, encodeIds(flags.pinnedThreadIds))
+            .putStringSet(KEY_MUTED, encodeIds(flags.mutedThreadIds))
+            .putStringSet(KEY_MUTED_UNTIL, encodeMillisMap(flags.mutedUntilMillis))
+            .putStringSet(KEY_SOUNDS, encodeSounds(flags.soundUris))
+            .putStringSet(KEY_VIBRATION_OFF, encodeIds(flags.vibrationOffThreadIds))
+            .putStringSet(KEY_LOCKED, encodeIds(flags.lockedThreadIds))
+            .putStringSet(KEY_SNOOZED_UNTIL, encodeMillisMap(flags.snoozedUntilMillis))
+            .putStringSet(KEY_AUTO_REPLY_OFF, encodeIds(flags.autoReplyOffThreadIds))
+            .putStringSet(KEY_HIDE_PREVIEW, encodeIds(flags.hidePreviewThreadIds))
+            .apply()
+    }
+
+    private fun encodeIds(ids: Set<Long>): Set<String> = ids.map(Long::toString).toSet()
+
+    private fun encodeSounds(uris: Map<Long, String>): Set<String> =
+        uris.map { (id, value) -> "$id$ENTRY_SEPARATOR$value" }.toSet()
+
     private fun read(): ConversationFlags =
         ConversationFlags(
             pinnedThreadIds = readIds(KEY_PINNED),

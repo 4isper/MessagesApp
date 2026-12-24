@@ -3,6 +3,7 @@ package com.m4isper.messagesapp.data.repository
 import android.content.Context
 import com.m4isper.messagesapp.data.common.observeUris
 import com.m4isper.messagesapp.data.contacts.ContactsLookupDataSource
+import com.m4isper.messagesapp.data.sms.SmsColumns
 import com.m4isper.messagesapp.data.sms.SmsImportDataSource
 import com.m4isper.messagesapp.data.sms.SmsKeyLookupDataSource
 import com.m4isper.messagesapp.data.sms.SmsReaderDataSource
@@ -24,6 +25,7 @@ import kotlinx.coroutines.flow.flowOn
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.withContext
 
+@Suppress("TooManyFunctions") // Репозиторий диалогов: список, чтение, поиск, экспорт, импорт и удаление.
 @Inject
 @SingleIn(AppScope::class)
 @ContributesBinding(AppScope::class)
@@ -77,6 +79,30 @@ class ConversationRepositoryImpl(
 
     override suspend fun deleteConversation(threadId: Long): Boolean =
         withContext(Dispatchers.IO) { writer.deleteThread(threadId) }
+
+    override suspend fun existingThreadIds(): Set<Long> =
+        withContext(Dispatchers.IO) {
+            val uri =
+                SmsUris.CONVERSATIONS
+                    .buildUpon()
+                    .appendQueryParameter("simple", "true")
+                    .build()
+            val cursor =
+                context.contentResolver.query(
+                    uri,
+                    arrayOf(SmsColumns.ID, SmsColumns.MESSAGE_COUNT),
+                    null,
+                    null,
+                    null,
+                ) ?: throw IllegalStateException("Conversations provider returned no cursor")
+            cursor.use { rows ->
+                buildSet {
+                    while (rows.moveToNext()) {
+                        if (rows.getInt(1) > 0) add(rows.getLong(0))
+                    }
+                }
+            }
+        }
 
     private fun loadConversations(): List<ConversationSummary> {
         // Пустые ветки (без единого сообщения) в списке не нужны.

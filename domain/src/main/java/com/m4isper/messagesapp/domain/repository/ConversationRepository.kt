@@ -37,6 +37,13 @@ interface ConversationRepository {
     /** Удаляет диалог вместе со всеми сообщениями; false, если удалить не позволили права. */
     suspend fun deleteConversation(threadId: Long): Boolean
 
+    /**
+     * id всех непустых веток провайдера. Нужен для чистки локальных данных
+     * удалённых чатов; при ошибке чтения провайдера бросает исключение, чтобы
+     * вызывающий код не принял пустой список за «чатов нет» и ничего не стёр.
+     */
+    suspend fun existingThreadIds(): Set<Long> = emptySet()
+
     companion object {
         const val DEFAULT_SEARCH_LIMIT = 50
     }

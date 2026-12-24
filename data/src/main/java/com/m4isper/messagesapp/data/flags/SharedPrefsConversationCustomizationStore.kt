@@ -37,6 +37,19 @@ class SharedPrefsConversationCustomizationStore(
                 current + (threadId to customization)
             }
         if (next == current) return
+        persist(next)
+        state.value = next
+    }
+
+    override suspend fun prune(existingThreadIds: Set<Long>) {
+        val current = state.value
+        val next = current.filterKeys { it in existingThreadIds }
+        if (next == current) return
+        persist(next)
+        state.value = next
+    }
+
+    private fun persist(next: Map<Long, ConversationCustomization>) {
         val root = JSONObject()
         next.forEach { (id, item) ->
             root.put(
@@ -49,7 +62,6 @@ class SharedPrefsConversationCustomizationStore(
             )
         }
         prefs.edit().putString(KEY_ITEMS, root.toString()).apply()
-        state.value = next
     }
 
     private fun read(): Map<Long, ConversationCustomization> {

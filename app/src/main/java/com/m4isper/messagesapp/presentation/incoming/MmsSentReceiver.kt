@@ -73,6 +73,7 @@ class MmsSentReceiver : BroadcastReceiver() {
         when (graph.mmsSender.completeSend(request, resultCode, systemRowUri)) {
             MmsSendOutcome.SENT -> {
                 Log.i(TAG, "MMS ${request.requestId} sent")
+                runCatching { graph.failedSendAutoRetry.clear(request.mmsRowId, isMms = true) }
                 refreshWidgetsAndShortcuts(application)
             }
             MmsSendOutcome.RETRY -> {
@@ -82,7 +83,7 @@ class MmsSentReceiver : BroadcastReceiver() {
             MmsSendOutcome.FAILED -> {
                 Log.w(TAG, "MMS ${request.requestId} failed: result=$resultCode")
                 refreshWidgetsAndShortcuts(application)
-                notifyFailedIfNeeded(application, graph, request)
+                onPermanentFailure(application, graph, request)
             }
         }
     }
@@ -96,8 +97,18 @@ class MmsSentReceiver : BroadcastReceiver() {
         if (!started) {
             Log.w(TAG, "MMS retry ${request.requestId} did not start")
             refreshWidgetsAndShortcuts(application)
-            notifyFailedIfNeeded(application, graph, request)
+            onPermanentFailure(application, graph, request)
         }
+    }
+
+    /** Окончательный провал: планирует автоповтор и показывает уведомление, если чат закрыт. */
+    private suspend fun onPermanentFailure(
+        application: MessagesApplication,
+        graph: AppGraph,
+        request: MmsSendRequest,
+    ) {
+        runCatching { graph.failedSendAutoRetry.scheduleNext(request.threadId, request.mmsRowId, isMms = true) }
+        notifyFailedIfNeeded(application, graph, request)
     }
 
     private suspend fun notifyFailedIfNeeded(

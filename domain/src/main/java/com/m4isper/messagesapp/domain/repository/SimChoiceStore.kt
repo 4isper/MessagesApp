@@ -11,4 +11,7 @@ interface SimChoiceStore {
         key: String,
         subscriptionId: Int?,
     )
+
+    /** Удаляет выбор SIM для веток, которых нет в [existingThreadIds] (ключи-адреса не трогает). */
+    suspend fun prune(existingThreadIds: Set<Long>)
 }

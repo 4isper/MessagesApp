@@ -27,6 +27,7 @@ import com.m4isper.messagesapp.domain.usecase.SetAutoBackupIntervalUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAutoBackupPasswordUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAutoDeleteOtpUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAutoReplyUseCase
+import com.m4isper.messagesapp.domain.usecase.SetAutoRetryFailedUseCase
 import com.m4isper.messagesapp.domain.usecase.SetBlockedKeywordsUseCase
 import com.m4isper.messagesapp.domain.usecase.SetChatTextSizeUseCase
 import com.m4isper.messagesapp.domain.usecase.SetDefaultSimIdUseCase
@@ -102,6 +103,7 @@ class SettingsViewModelTest {
             setUnreadReminderMinutesUseCase = SetUnreadReminderMinutesUseCase(settings),
             setQuietHoursUseCase = SetQuietHoursUseCase(settings),
             setAutoReplyUseCase = SetAutoReplyUseCase(settings),
+            setAutoRetryFailedUseCase = SetAutoRetryFailedUseCase(settings),
             addTemplateUseCase = AddTemplateUseCase(templates),
             removeTemplateUseCase = RemoveTemplateUseCase(templates),
             setBlockedKeywordsUseCase = SetBlockedKeywordsUseCase(block),
@@ -421,6 +423,23 @@ class SettingsViewModelTest {
             viewModel.setQuietHoursStart(5000)
             advanceUntilIdle()
             assertEquals(1439, viewModel.uiState.value.settings.quietHoursStartMinutes)
+        }
+
+    @Test
+    fun `auto retry toggle is saved in settings`() =
+        runTest {
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            advanceUntilIdle()
+
+            assertTrue(viewModel.uiState.value.settings.autoRetryFailed)
+            viewModel.setAutoRetryFailed(false)
+            advanceUntilIdle()
+            assertFalse(viewModel.uiState.value.settings.autoRetryFailed)
+
+            viewModel.setAutoRetryFailed(true)
+            advanceUntilIdle()
+            assertTrue(viewModel.uiState.value.settings.autoRetryFailed)
         }
 
     @Test

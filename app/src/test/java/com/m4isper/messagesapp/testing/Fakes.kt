@@ -1,11 +1,13 @@
 package com.m4isper.messagesapp.testing
 
 import com.m4isper.messagesapp.domain.conversations.sameAddress
+import com.m4isper.messagesapp.domain.conversations.threadIdOfKey
 import com.m4isper.messagesapp.domain.model.AppSecurity
 import com.m4isper.messagesapp.domain.model.AppSettings
 import com.m4isper.messagesapp.domain.model.AutoBackupSnapshot
 import com.m4isper.messagesapp.domain.model.BackupMessage
 import com.m4isper.messagesapp.domain.model.ChatTextSize
+import com.m4isper.messagesapp.domain.model.ConversationCustomization
 import com.m4isper.messagesapp.domain.model.ConversationFlags
 import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.domain.model.ImportWriteResult
@@ -26,6 +28,7 @@ import com.m4isper.messagesapp.domain.model.ThemeMode
 import com.m4isper.messagesapp.domain.repository.ArchiveStore
 import com.m4isper.messagesapp.domain.repository.AutoBackupStorage
 import com.m4isper.messagesapp.domain.repository.BlockStore
+import com.m4isper.messagesapp.domain.repository.ConversationCustomizationStore
 import com.m4isper.messagesapp.domain.repository.ConversationFlagsStore
 import com.m4isper.messagesapp.domain.repository.ConversationRepository
 import com.m4isper.messagesapp.domain.repository.DraftStore
@@ -229,6 +232,14 @@ class FakeConversationRepository : ConversationRepository {
     }
 
     override suspend fun deleteConversation(threadId: Long): Boolean = true
+
+    var existingThreadIds: Set<Long> = emptySet()
+    var existingThreadIdsError: Exception? = null
+
+    override suspend fun existingThreadIds(): Set<Long> {
+        existingThreadIdsError?.let { throw it }
+        return existingThreadIds
+    }
 }
 
 class FakeStarredStore : StarredStore {
@@ -442,6 +453,48 @@ class FakeFlagsStore : ConversationFlagsStore {
                     },
             )
     }
+
+    override suspend fun prune(existingThreadIds: Set<Long>) {
+        val current = state.value
+        state.value =
+            current.copy(
+                pinnedThreadIds = current.pinnedThreadIds.filterTo(mutableSetOf()) { it in existingThreadIds },
+                mutedThreadIds = current.mutedThreadIds.filterTo(mutableSetOf()) { it in existingThreadIds },
+                mutedUntilMillis = current.mutedUntilMillis.filterKeys { it in existingThreadIds },
+                soundUris = current.soundUris.filterKeys { it in existingThreadIds },
+                vibrationOffThreadIds =
+                    current.vibrationOffThreadIds.filterTo(mutableSetOf()) { it in existingThreadIds },
+                lockedThreadIds = current.lockedThreadIds.filterTo(mutableSetOf()) { it in existingThreadIds },
+                snoozedUntilMillis = current.snoozedUntilMillis.filterKeys { it in existingThreadIds },
+                autoReplyOffThreadIds =
+                    current.autoReplyOffThreadIds.filterTo(mutableSetOf()) { it in existingThreadIds },
+                hidePreviewThreadIds =
+                    current.hidePreviewThreadIds.filterTo(mutableSetOf()) { it in existingThreadIds },
+            )
+    }
+}
+
+/** Оформление чатов в памяти: используется тестами очистки и корзины. */
+class FakeCustomizationStore : ConversationCustomizationStore {
+    val state = MutableStateFlow<Map<Long, ConversationCustomization>>(emptyMap())
+
+    override fun observeCustomizations(): Flow<Map<Long, ConversationCustomization>> = state
+
+    override suspend fun setCustomization(
+        threadId: Long,
+        customization: ConversationCustomization,
+    ) {
+        state.value =
+            if (customization.isEmpty) {
+                state.value - threadId
+            } else {
+                state.value + (threadId to customization)
+            }
+    }
+
+    override suspend fun prune(existingThreadIds: Set<Long>) {
+        state.value = state.value.filterKeys { it in existingThreadIds }
+    }
 }
 
 class FakeDraftStore : DraftStore {
@@ -461,6 +514,14 @@ class FakeDraftStore : DraftStore {
     }
 
     override fun observeDrafts(): Flow<Map<String, String>> = drafts
+
+    override suspend fun prune(existingThreadIds: Set<Long>) {
+        drafts.value =
+            drafts.value.filterKeys { key ->
+                val threadId = threadIdOfKey(key)
+                threadId == null || threadId in existingThreadIds
+            }
+    }
 }
 
 class FakeTemplatesStore : TemplatesStore {
@@ -509,6 +570,14 @@ class FakeSimChoiceStore : SimChoiceStore {
         subscriptionId: Int?,
     ) {
         choices[key] = subscriptionId
+    }
+
+    override suspend fun prune(existingThreadIds: Set<Long>) {
+        choices.keys
+            .filter { key ->
+                val threadId = threadIdOfKey(key)
+                threadId != null && threadId !in existingThreadIds
+            }.forEach(choices::remove)
     }
 }
 
@@ -607,6 +676,10 @@ class FakeSettingsStore : SettingsStore {
 
     override suspend fun setAutoReplyEnabled(enabled: Boolean) {
         state.value = state.value.copy(autoReplyEnabled = enabled)
+    }
+
+    override suspend fun setAutoRetryFailed(enabled: Boolean) {
+        state.value = state.value.copy(autoRetryFailed = enabled)
     }
 
     override suspend fun setAutoReplyText(text: String) {

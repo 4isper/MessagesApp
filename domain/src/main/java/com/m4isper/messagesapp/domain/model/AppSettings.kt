@@ -61,6 +61,8 @@ data class AppSettings(
     val quietHoursEndMinutes: Int = QuietHours.DEFAULT_END_MINUTES,
     /** Пресет сжатия фото при добавлении в исходящую MMS. */
     val mmsQuality: MmsQuality = MmsQuality.STANDARD,
+    /** Автоматически повторять отправку упавших SMS и MMS (до трёх попыток). */
+    val autoRetryFailed: Boolean = true,
     /** Автоответ на входящие SMS, пока включён и идёт окно расписания. */
     val autoReplyEnabled: Boolean = false,
     /** Текст автоответа; пустой — автоответ не отправляется. */

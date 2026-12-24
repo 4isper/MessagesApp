@@ -12,4 +12,7 @@ interface ConversationCustomizationStore {
         threadId: Long,
         customization: ConversationCustomization,
     )
+
+    /** Удаляет оформление веток, которых нет в [existingThreadIds]. */
+    suspend fun prune(existingThreadIds: Set<Long>)
 }

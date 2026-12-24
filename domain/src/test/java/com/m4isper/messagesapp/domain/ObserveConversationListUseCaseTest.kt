@@ -190,6 +190,8 @@ class ObserveConversationListUseCaseTest {
             threadId: Long,
             hidden: Boolean,
         ) = Unit
+
+        override suspend fun prune(existingThreadIds: Set<Long>) = Unit
     }
 
     private val anna = conversation(1L, "+79990001122")

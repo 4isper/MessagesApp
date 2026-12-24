@@ -4,6 +4,7 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.m4isper.messagesapp.domain.model.TrashEntry
 import com.m4isper.messagesapp.domain.repository.TrashRepository
+import com.m4isper.messagesapp.domain.usecase.PruneOrphanChatDataUseCase
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.ContributesIntoMap
 import dev.zacsweers.metro.Inject
@@ -19,6 +20,7 @@ import kotlinx.coroutines.launch
 @ContributesIntoMap(AppScope::class)
 class TrashViewModel(
     private val trash: TrashRepository,
+    private val pruneOrphans: PruneOrphanChatDataUseCase,
 ) : ViewModel() {
     val entries: StateFlow<List<TrashEntry>> =
         trash
@@ -33,10 +35,15 @@ class TrashViewModel(
         viewModelScope.launch { runCatching { trash.prune(System.currentTimeMillis()) } }
     }
 
-    suspend fun restore(id: String): Boolean = trash.restore(id)
+    suspend fun restore(id: String): Boolean {
+        val restored = trash.restore(id)
+        if (restored) runCatching { pruneOrphans() }
+        return restored
+    }
 
     suspend fun remove(id: String) {
         trash.remove(id)
+        runCatching { pruneOrphans() }
     }
 
     private companion object {
