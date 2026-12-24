@@ -63,6 +63,13 @@ class TimedMuteTest {
         ) = Unit
 
         override suspend fun clearLocked() = Unit
+
+        override suspend fun snoozeUntil(
+            threadId: Long,
+            untilMillis: Long,
+        ) = Unit
+
+        override suspend fun clearSnooze(threadId: Long) = Unit
     }
 
     @Test

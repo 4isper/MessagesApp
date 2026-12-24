@@ -23,6 +23,7 @@ import com.m4isper.messagesapp.domain.sim.resolveEffectiveSim
 import com.m4isper.messagesapp.domain.sim.resolveSimChoice
 import com.m4isper.messagesapp.domain.usecase.AddScheduledMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.CancelScheduledMessageUseCase
+import com.m4isper.messagesapp.domain.usecase.ClearConversationSnoozeUseCase
 import com.m4isper.messagesapp.domain.usecase.ClearDraftUseCase
 import com.m4isper.messagesapp.domain.usecase.DeleteMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.LoadDraftUseCase
@@ -48,12 +49,15 @@ import com.m4isper.messagesapp.domain.usecase.SetAppLockUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationLockUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationMutedUntilUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationMutedUseCase
+import com.m4isper.messagesapp.domain.usecase.SetConversationSnoozedUntilUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationSoundUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationVibrationUseCase
 import com.m4isper.messagesapp.domain.usecase.SetMessageStarredUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSpamAddressUseCase
 import com.m4isper.messagesapp.presentation.common.Loadable
 import com.m4isper.messagesapp.presentation.security.ChatLockSession
+import com.m4isper.messagesapp.presentation.snooze.ConversationSnoozeController
+import com.m4isper.messagesapp.presentation.snooze.SnoozeAlarmScheduler
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.ContributesIntoMap
 import dev.zacsweers.metro.Inject
@@ -526,12 +530,14 @@ data class ChatUiState(
     val chatMuted: Boolean = false,
     /** До какого времени действует временный мьют; 0 — постоянный или выключен. */
     val chatMuteUntilMillis: Long = 0L,
+    /** До какого времени чат отложен; 0 — не отложен. */
+    val chatSnoozedUntilMillis: Long = 0L,
     /** Замок диалога: закрыт ли он и чем открывается. */
     val lock: ChatLockState = ChatLockState(),
 )
 
 @OptIn(ExperimentalCoroutinesApi::class)
-@Suppress("TooManyFunctions") // Осознанно: у экрана чата своя функция на каждое действие сообщения.
+@Suppress("TooManyFunctions", "LargeClass") // Чат: отправка, вложения, замок и звук в одном состоянии.
 @Inject
 @ViewModelKey
 @ContributesIntoMap(AppScope::class)
@@ -565,6 +571,9 @@ class ChatViewModel(
     setConversationVibration: SetConversationVibrationUseCase,
     private val setConversationMuted: SetConversationMutedUseCase,
     private val setConversationMutedUntil: SetConversationMutedUntilUseCase,
+    snoozedUntil: SetConversationSnoozedUntilUseCase,
+    clearSnooze: ClearConversationSnoozeUseCase,
+    snoozeScheduler: SnoozeAlarmScheduler,
     private val setConversationLock: SetConversationLockUseCase,
     private val setAppLock: SetAppLockUseCase,
     setSpamAddress: SetSpamAddressUseCase,
@@ -586,6 +595,8 @@ class ChatViewModel(
         ChatNotificationStyle(viewModelScope, observeConversationFlags, setConversationSound, setConversationVibration)
     private val muteController =
         ChatMuteController(viewModelScope, setConversationMuted, setConversationMutedUntil) { target.value?.threadId }
+    private val snoozeController =
+        ConversationSnoozeController(viewModelScope, snoozedUntil, clearSnooze, snoozeScheduler)
     private val spamReporter = ChatSpamReporter(viewModelScope, setSpamAddress) { target.value?.address }
     private val lockObserver =
         ChatLockObserver(viewModelScope, observeConversationFlags, observeSecurity, chatLockSession)
@@ -757,6 +768,8 @@ class ChatViewModel(
                 chatVibration = state.threadId?.let { id -> extras.flags?.isVibrationOff(id) != true } ?: true,
                 chatMuted = state.threadId?.let { id -> extras.flags?.isMuted(id) == true } ?: false,
                 chatMuteUntilMillis = state.threadId?.let { id -> extras.flags?.mutedUntilMillis?.get(id) ?: 0L } ?: 0L,
+                chatSnoozedUntilMillis =
+                    state.threadId?.let { id -> extras.flags?.snoozedUntilMillis?.get(id) ?: 0L } ?: 0L,
                 lock = chatLockStateOf(state.threadId, extras.lockSnapshot),
             )
         }.stateIn(
@@ -837,6 +850,12 @@ class ChatViewModel(
 
     /** Временный беззвучный режим на [durationMillis]; по истечении звук вернётся сам. */
     fun muteChatFor(durationMillis: Long) = muteController.muteFor(durationMillis)
+
+    /** Откладывает открытый чат до [untilMillis]: он скроется из списка и вернётся сам. */
+    fun snoozeChatUntil(untilMillis: Long) = snoozeController.snooze(target.value?.threadId, untilMillis)
+
+    /** Досрочно возвращает отложенный открытый чат в список. */
+    fun wakeChat() = target.value?.threadId?.let(snoozeController::wake)
 
     /** Помечает адрес открытого чата спамом: переписка уходит в папку «Спам». */
     fun markAsSpam() = spamReporter.mark()

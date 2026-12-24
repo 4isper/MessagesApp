@@ -463,4 +463,14 @@
     <string name="chat_spam_confirm_action">В спам</string>
     <string name="chat_spam_moved">Чат перемещён в спам</string>
     <string name="shortcut_starred">Избранное</string>
+    <string name="snoozed_title">Отложенные</string>
+    <string name="snoozed_empty_title">Нет отложенных чатов</string>
+    <string name="snoozed_empty_subtitle">Отложенные чаты не показываются в списке и не уведомляют до назначенного времени. Откройте такой чат, чтобы вернуть его сразу.</string>
+    <string name="chat_menu_snooze">Отложить</string>
+    <string name="chat_menu_unsnooze">Вернуть в список</string>
+    <string name="snooze_option_hour">Через 1 час</string>
+    <string name="snooze_option_eight_hours">Через 8 часов</string>
+    <string name="snooze_option_tomorrow">Завтра в 9:00</string>
+    <string name="snooze_option_week">Через неделю</string>
+    <string name="conversation_snoozed">Диалог отложен</string>
 </resources>

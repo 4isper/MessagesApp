@@ -104,4 +104,29 @@ class SharedPrefsConversationFlagsStoreTest {
             )
             assertFalse(store.observeFlags().first().isMuted(7L))
         }
+
+    @Test
+    fun `snooze survives a new instance and clearing brings the chat back`() =
+        runTest {
+            val store = SharedPrefsConversationFlagsStore(context)
+            val until = System.currentTimeMillis() + 3_600_000L
+            store.snoozeUntil(7L, until)
+
+            assertTrue(store.observeFlags().first().isSnoozed(7L))
+            assertFalse(store.observeFlags().first().isSnoozed(8L))
+            val restored = SharedPrefsConversationFlagsStore(context).observeFlags().first()
+            assertTrue(restored.isSnoozed(7L))
+            assertEquals(until, restored.snoozedUntilMillis[7L])
+            assertFalse(restored.isSnoozed(7L, nowMillis = until))
+
+            store.clearSnooze(7L)
+            assertTrue(
+                store
+                    .observeFlags()
+                    .first()
+                    .snoozedUntilMillis
+                    .isEmpty(),
+            )
+            assertFalse(SharedPrefsConversationFlagsStore(context).observeFlags().first().isSnoozed(7L))
+        }
 }

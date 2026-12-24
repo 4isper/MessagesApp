@@ -77,7 +77,7 @@ class SharedPrefsConversationFlagsStore(
         val editor = prefs.edit()
         if (newMuted != oldMuted) editor.putStringSet(KEY_MUTED, newMuted.map(Long::toString).toSet())
         if (newUntil != oldUntil) {
-            editor.putStringSet(KEY_MUTED_UNTIL, newUntil.map { (id, until) -> "$id$ENTRY_SEPARATOR$until" }.toSet())
+            editor.putStringSet(KEY_MUTED_UNTIL, encodeMillisMap(newUntil))
         }
         editor.apply()
     }
@@ -133,14 +133,34 @@ class SharedPrefsConversationFlagsStore(
         state.value = current.copy(lockedThreadIds = emptySet())
     }
 
+    override suspend fun snoozeUntil(
+        threadId: Long,
+        untilMillis: Long,
+    ) {
+        val current = state.value
+        val next = current.snoozedUntilMillis + (threadId to untilMillis)
+        if (next == current.snoozedUntilMillis) return
+        prefs.edit().putStringSet(KEY_SNOOZED_UNTIL, encodeMillisMap(next)).apply()
+        state.value = current.copy(snoozedUntilMillis = next)
+    }
+
+    override suspend fun clearSnooze(threadId: Long) {
+        val current = state.value
+        val next = current.snoozedUntilMillis - threadId
+        if (next == current.snoozedUntilMillis) return
+        prefs.edit().putStringSet(KEY_SNOOZED_UNTIL, encodeMillisMap(next)).apply()
+        state.value = current.copy(snoozedUntilMillis = next)
+    }
+
     private fun read(): ConversationFlags =
         ConversationFlags(
             pinnedThreadIds = readIds(KEY_PINNED),
             mutedThreadIds = readIds(KEY_MUTED),
-            mutedUntilMillis = readUntil(),
+            mutedUntilMillis = readMillisMap(KEY_MUTED_UNTIL),
             soundUris = readSounds(),
             vibrationOffThreadIds = readIds(KEY_VIBRATION_OFF),
             lockedThreadIds = readIds(KEY_LOCKED),
+            snoozedUntilMillis = readMillisMap(KEY_SNOOZED_UNTIL),
         )
 
     private fun readSounds(): Map<Long, String> =
@@ -154,9 +174,9 @@ class SharedPrefsConversationFlagsStore(
                 id to uri
             }.toMap()
 
-    private fun readUntil(): Map<Long, Long> =
+    private fun readMillisMap(key: String): Map<Long, Long> =
         prefs
-            .getStringSet(KEY_MUTED_UNTIL, emptySet())
+            .getStringSet(key, emptySet())
             .orEmpty()
             .mapNotNull { entry ->
                 val parts = entry.split(ENTRY_SEPARATOR, limit = 2)
@@ -164,6 +184,9 @@ class SharedPrefsConversationFlagsStore(
                 val until = parts.getOrNull(1)?.toLongOrNull() ?: return@mapNotNull null
                 id to until
             }.toMap()
+
+    private fun encodeMillisMap(entries: Map<Long, Long>): Set<String> =
+        entries.map { (id, until) -> "$id$ENTRY_SEPARATOR$until" }.toSet()
 
     private fun readIds(key: String): Set<Long> =
         prefs
@@ -180,6 +203,7 @@ class SharedPrefsConversationFlagsStore(
         const val KEY_SOUNDS = "sound_uris"
         const val KEY_VIBRATION_OFF = "vibration_off_thread_ids"
         const val KEY_LOCKED = "locked_thread_ids"
+        const val KEY_SNOOZED_UNTIL = "snoozed_until"
         const val ENTRY_SEPARATOR = "|"
     }
 }

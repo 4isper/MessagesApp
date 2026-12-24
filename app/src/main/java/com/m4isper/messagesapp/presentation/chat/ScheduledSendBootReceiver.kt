@@ -7,6 +7,7 @@ import android.util.Log
 import com.m4isper.messagesapp.MessagesApplication
 import com.m4isper.messagesapp.presentation.backup.AutoBackupAlarmScheduler
 import com.m4isper.messagesapp.presentation.retention.RetentionAlarmScheduler
+import com.m4isper.messagesapp.presentation.snooze.SnoozeAlarmScheduler
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -32,6 +33,12 @@ class ScheduledSendBootReceiver : BroadcastReceiver() {
                 val messages = application.appGraph.observeScheduledMessages().first()
                 val scheduler = ScheduledSendAlarmScheduler(application)
                 messages.forEach(scheduler::schedule)
+                val flags = application.appGraph.observeConversationFlags().first()
+                val now = System.currentTimeMillis()
+                val snoozeScheduler = SnoozeAlarmScheduler(application)
+                flags.snoozedUntilMillis.forEach { (threadId, until) ->
+                    if (until > now) snoozeScheduler.schedule(threadId, until)
+                }
                 RetentionAlarmScheduler.schedule(application)
                 val settings = application.appGraph.observeSettings().first()
                 AutoBackupAlarmScheduler.schedule(application, settings.autoBackupIntervalDays)

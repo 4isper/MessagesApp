@@ -42,6 +42,7 @@ import com.m4isper.messagesapp.presentation.settings.LanguageScreen
 import com.m4isper.messagesapp.presentation.settings.SettingsScreen
 import com.m4isper.messagesapp.presentation.settings.SwipeActionsScreen
 import com.m4isper.messagesapp.presentation.settings.TemplatesScreen
+import com.m4isper.messagesapp.presentation.snooze.SnoozedScreen
 import com.m4isper.messagesapp.presentation.spam.SpamRulesScreen
 import com.m4isper.messagesapp.presentation.spam.SpamScreen
 import com.m4isper.messagesapp.presentation.starred.StarredScreen
@@ -57,6 +58,9 @@ data object ArchiveKey : NavKey
 
 @Serializable
 data object LockedKey : NavKey
+
+@Serializable
+data object SnoozedKey : NavKey
 
 @Serializable
 data object BlockedKey : NavKey
@@ -285,6 +289,7 @@ fun MessagesNavHost(
                             },
                             onOpenArchive = { backStack.add(ArchiveKey) },
                             onOpenLocked = { backStack.add(LockedKey) },
+                            onOpenSnoozed = { backStack.add(SnoozedKey) },
                             onOpenBlocked = { backStack.add(BlockedKey) },
                             onOpenStarred = { backStack.add(StarredKey) },
                             onOpenSettings = { backStack.add(SettingsKey) },
@@ -316,6 +321,25 @@ fun MessagesNavHost(
                         metadata = ListDetailSceneStrategy.detailPane(sceneKey = SCENE_CONVERSATIONS),
                     ) {
                         LockedScreen(
+                            onOpenChat = { threadId, address, title, contactId, isGroup ->
+                                backStack.add(
+                                    ChatKey(
+                                        threadId = threadId,
+                                        address = address,
+                                        title = title,
+                                        contactId = contactId,
+                                        isGroup = isGroup,
+                                    ),
+                                )
+                            },
+                            onBack = dropUnlessResumed { backStack.removeLastOrNull() },
+                            showBackButton = !isMediumOrWider,
+                        )
+                    }
+                    entry<SnoozedKey>(
+                        metadata = ListDetailSceneStrategy.detailPane(sceneKey = SCENE_CONVERSATIONS),
+                    ) {
+                        SnoozedScreen(
                             onOpenChat = { threadId, address, title, contactId, isGroup ->
                                 backStack.add(
                                     ChatKey(

@@ -11,4 +11,6 @@ data class ConversationList(
     val spam: List<ConversationSummary> = emptyList(),
     /** Диалоги под замком: в остальных разделах они не показываются. */
     val locked: List<ConversationSummary> = emptyList(),
+    /** Отложенные диалоги: скрыты до срока, в остальных разделах не показываются. */
+    val snoozed: List<ConversationSummary> = emptyList(),
 )

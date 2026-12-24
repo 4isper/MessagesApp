@@ -119,6 +119,7 @@ class MmsDownloadReceiver : BroadcastReceiver() {
         val graph = application.appGraph
         val participant = graph.contactsLookup.lookup(downloaded.sender)
         val flags = graph.observeConversationFlags().first()
+        if (flags.isSnoozed(downloaded.threadId)) return
         IncomingSmsNotifier.notifyIncoming(
             context = application,
             threadId = downloaded.threadId,

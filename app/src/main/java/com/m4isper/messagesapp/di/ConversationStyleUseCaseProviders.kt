@@ -1,8 +1,10 @@
 package com.m4isper.messagesapp.di
 
 import com.m4isper.messagesapp.domain.repository.ConversationFlagsStore
+import com.m4isper.messagesapp.domain.usecase.ClearConversationSnoozeUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationLockUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationMutedUntilUseCase
+import com.m4isper.messagesapp.domain.usecase.SetConversationSnoozedUntilUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationSoundUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationVibrationUseCase
 import dev.zacsweers.metro.Provides
@@ -25,4 +27,12 @@ interface ConversationStyleUseCaseProviders {
     @Provides
     fun provideSetConversationMutedUntilUseCase(store: ConversationFlagsStore): SetConversationMutedUntilUseCase =
         SetConversationMutedUntilUseCase(store)
+
+    @Provides
+    fun provideSetConversationSnoozedUntilUseCase(store: ConversationFlagsStore): SetConversationSnoozedUntilUseCase =
+        SetConversationSnoozedUntilUseCase(store)
+
+    @Provides
+    fun provideClearConversationSnoozeUseCase(store: ConversationFlagsStore): ClearConversationSnoozeUseCase =
+        ClearConversationSnoozeUseCase(store)
 }

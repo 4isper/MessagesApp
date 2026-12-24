@@ -36,7 +36,7 @@ class UnreadReminderReceiver : BroadcastReceiver() {
                 val reminderMinutes = settings.unreadReminderMinutes
                 if (reminderMinutes <= 0) return@launch
                 val flags = graph.observeConversationFlags().first()
-                if (flags.isMuted(threadId)) return@launch
+                if (flags.isMuted(threadId) || flags.isSnoozed(threadId)) return@launch
                 val history = graph.observeMessages(threadId).first()
                 val hasUnread = history.any { message -> !message.isOutgoing && !message.isRead }
                 if (!hasUnread) return@launch

@@ -12,6 +12,7 @@ import com.m4isper.messagesapp.domain.model.SendMessageResult
 import com.m4isper.messagesapp.domain.security.hashPin
 import com.m4isper.messagesapp.domain.usecase.AddScheduledMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.CancelScheduledMessageUseCase
+import com.m4isper.messagesapp.domain.usecase.ClearConversationSnoozeUseCase
 import com.m4isper.messagesapp.domain.usecase.ClearDraftUseCase
 import com.m4isper.messagesapp.domain.usecase.DeleteMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.LoadDraftUseCase
@@ -37,11 +38,13 @@ import com.m4isper.messagesapp.domain.usecase.SetAppLockUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationLockUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationMutedUntilUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationMutedUseCase
+import com.m4isper.messagesapp.domain.usecase.SetConversationSnoozedUntilUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationSoundUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationVibrationUseCase
 import com.m4isper.messagesapp.domain.usecase.SetMessageStarredUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSpamAddressUseCase
 import com.m4isper.messagesapp.presentation.security.ChatLockSession
+import com.m4isper.messagesapp.presentation.snooze.SnoozeAlarmScheduler
 import com.m4isper.messagesapp.testing.FakeArchiveStore
 import com.m4isper.messagesapp.testing.FakeBlockStore
 import com.m4isper.messagesapp.testing.FakeConversationRepository
@@ -143,6 +146,9 @@ class ChatViewModelTest {
             setConversationVibration = SetConversationVibrationUseCase(flags),
             setConversationMuted = SetConversationMutedUseCase(flags),
             setConversationMutedUntil = SetConversationMutedUntilUseCase(flags),
+            snoozedUntil = SetConversationSnoozedUntilUseCase(flags),
+            clearSnooze = ClearConversationSnoozeUseCase(flags),
+            snoozeScheduler = SnoozeAlarmScheduler(RuntimeEnvironment.getApplication()),
             setConversationLock = SetConversationLockUseCase(flags),
             setAppLock = SetAppLockUseCase(security, flags),
             setSpamAddress = SetSpamAddressUseCase(spam),
@@ -906,6 +912,27 @@ class ChatViewModelTest {
             advanceUntilIdle()
             assertFalse(flags.state.value.isMuted(7L))
             assertFalse(viewModel.uiState.value.chatMuted)
+        }
+
+    @Test
+    fun `snooze hides the chat until the chosen time and wake brings it back`() =
+        runTest {
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            viewModel.open(threadId = 7L, address = "+79990001122", title = "Контакт", contactId = null)
+            advanceUntilIdle()
+
+            val until = System.currentTimeMillis() + 60L * 60L * 1000L
+            viewModel.snoozeChatUntil(until)
+            advanceUntilIdle()
+            assertEquals(until, flags.state.value.snoozedUntilMillis[7L])
+            assertEquals(until, viewModel.uiState.value.chatSnoozedUntilMillis)
+            assertTrue(flags.state.value.isSnoozed(7L))
+
+            viewModel.wakeChat()
+            advanceUntilIdle()
+            assertFalse(flags.state.value.isSnoozed(7L))
+            assertEquals(0L, viewModel.uiState.value.chatSnoozedUntilMillis)
         }
 
     @Test

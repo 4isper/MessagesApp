@@ -142,6 +142,11 @@
                 <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
             </intent-filter>
         </receiver>
+        <!-- Будильник отложенного чата: снимает отложку и возвращает диалог в список. -->
+        <receiver
+            android:name=".presentation.snooze.SnoozeExpiryReceiver"
+            android:exported="false" />
+
         <!-- Повторная отправка упавшего сообщения из уведомления. -->
 
         <!-- Виджет на главном экране: последние диалоги. -->

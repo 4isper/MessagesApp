@@ -9,6 +9,7 @@ import com.m4isper.messagesapp.domain.repository.MmsRepository
 import com.m4isper.messagesapp.domain.repository.MmsSender
 import com.m4isper.messagesapp.domain.usecase.BlockAddressUseCase
 import com.m4isper.messagesapp.domain.usecase.CancelScheduledMessageUseCase
+import com.m4isper.messagesapp.domain.usecase.ClearConversationSnoozeUseCase
 import com.m4isper.messagesapp.domain.usecase.IsAddressBlockedUseCase
 import com.m4isper.messagesapp.domain.usecase.IsMessageBlockedUseCase
 import com.m4isper.messagesapp.domain.usecase.IsSpamMessageUseCase
@@ -93,6 +94,9 @@ interface AppGraph :
 
     /** После перезагрузки будильники отложенных SMS восстанавливаются из хранилища. */
     val observeScheduledMessages: ObserveScheduledMessagesUseCase
+
+    /** Будильник отложенного чата возвращает его в список по истечении срока. */
+    val clearConversationSnooze: ClearConversationSnoozeUseCase
 
     /** Приём MMS: разбор WAP-push и загрузка через системный MmsService. */
     val mmsRepository: MmsRepository

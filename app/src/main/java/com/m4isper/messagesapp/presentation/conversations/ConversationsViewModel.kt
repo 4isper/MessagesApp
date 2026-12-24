@@ -11,6 +11,7 @@ import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.domain.model.PhoneContact
 import com.m4isper.messagesapp.domain.model.SearchMessageHit
 import com.m4isper.messagesapp.domain.usecase.BlockConversationUseCase
+import com.m4isper.messagesapp.domain.usecase.ClearConversationSnoozeUseCase
 import com.m4isper.messagesapp.domain.usecase.DeleteConversationUseCase
 import com.m4isper.messagesapp.domain.usecase.LoadPhoneContactsUseCase
 import com.m4isper.messagesapp.domain.usecase.MarkConversationReadUseCase
@@ -21,10 +22,13 @@ import com.m4isper.messagesapp.domain.usecase.SearchMessagesUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationArchivedUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationMutedUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationPinnedUseCase
+import com.m4isper.messagesapp.domain.usecase.SetConversationSnoozedUntilUseCase
 import com.m4isper.messagesapp.domain.usecase.UnblockAddressUseCase
 import com.m4isper.messagesapp.presentation.common.DeleteWindow
 import com.m4isper.messagesapp.presentation.common.Loadable
 import com.m4isper.messagesapp.presentation.common.PendingDelete
+import com.m4isper.messagesapp.presentation.snooze.ConversationSnoozeController
+import com.m4isper.messagesapp.presentation.snooze.SnoozeAlarmScheduler
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.ContributesIntoMap
 import dev.zacsweers.metro.Inject
@@ -89,6 +93,9 @@ class ConversationsViewModel(
     private val markConversationUnreadUseCase: MarkConversationUnreadUseCase,
     private val setConversationPinned: SetConversationPinnedUseCase,
     private val setConversationMuted: SetConversationMutedUseCase,
+    setConversationSnoozedUntil: SetConversationSnoozedUntilUseCase,
+    clearConversationSnooze: ClearConversationSnoozeUseCase,
+    snoozeAlarmScheduler: SnoozeAlarmScheduler,
     private val searchMessages: SearchMessagesUseCase,
     observeDrafts: ObserveDraftsUseCase,
     private val loadPhoneContacts: LoadPhoneContactsUseCase,
@@ -100,6 +107,13 @@ class ConversationsViewModel(
     private val query = MutableStateFlow("")
     private val refreshTrigger = MutableStateFlow(0)
     private val event = MutableStateFlow<ConversationsEvent?>(null)
+    private val snoozeController =
+        ConversationSnoozeController(
+            viewModelScope,
+            setConversationSnoozedUntil,
+            clearConversationSnooze,
+            snoozeAlarmScheduler,
+        )
     private val pendingDelete =
         PendingDelete(
             scope = viewModelScope,
@@ -209,6 +223,12 @@ class ConversationsViewModel(
     ) {
         viewModelScope.launch { setConversationMuted(threadId, muted) }
     }
+
+    /** Откладывает диалог до [untilMillis]: он уйдёт из списка и вернётся сам. */
+    fun snoozeConversation(
+        threadId: Long,
+        untilMillis: Long,
+    ) = snoozeController.snooze(threadId, untilMillis)
 
     fun markConversationUnread(threadId: Long) {
         viewModelScope.launch { markConversationUnreadUseCase(threadId) }

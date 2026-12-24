@@ -34,6 +34,7 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
@@ -70,6 +71,7 @@ import com.m4isper.messagesapp.presentation.conversations.components.HeaderColla
 import com.m4isper.messagesapp.presentation.conversations.components.NewMessageDialog
 import com.m4isper.messagesapp.presentation.conversations.components.rememberHeaderCollapseConnection
 import com.m4isper.messagesapp.presentation.incoming.IncomingSmsNotifier
+import com.m4isper.messagesapp.presentation.snooze.ConversationSnoozeSheet
 import com.m4isper.messagesapp.ui.components.ConfirmDialog
 import com.m4isper.messagesapp.ui.components.EmptyState
 import com.m4isper.messagesapp.ui.components.ErrorState
@@ -80,6 +82,7 @@ import com.m4isper.messagesapp.ui.theme.LocalSpacing
 import com.m4isper.messagesapp.ui.theme.PillShape
 import dev.zacsweers.metrox.viewmodel.metroViewModel
 import kotlinx.coroutines.flow.filterNotNull
+import kotlinx.coroutines.launch
 
 @Composable
 fun ConversationsScreen(
@@ -91,6 +94,7 @@ fun ConversationsScreen(
     onOpenBlocked: () -> Unit,
     onOpenStarred: () -> Unit,
     onOpenSettings: () -> Unit,
+    onOpenSnoozed: () -> Unit = {},
     modifier: Modifier = Modifier,
     newMessageRequest: Long? = null,
     newMessagePrefill: String? = null,
@@ -106,7 +110,10 @@ fun ConversationsScreen(
     var pendingNewMessagePrefill by remember { mutableStateOf<String?>(null) }
     var pendingDelete by remember { mutableStateOf<ConversationSummary?>(null) }
     var pendingBlock by remember { mutableStateOf<ConversationSummary?>(null) }
+    var snoozeTarget by remember { mutableStateOf<ConversationSummary?>(null) }
     var searchMode by rememberSaveable { mutableStateOf(false) }
+    val scope = rememberCoroutineScope()
+    val snoozedMessage = stringResource(R.string.conversation_snoozed)
 
     // Ярлык «Новое сообщение» или «Поделиться текстом»: открываем лист и сразу считаем запрос обработанным.
     LaunchedEffect(newMessageRequest) {
@@ -206,6 +213,7 @@ fun ConversationsScreen(
         },
         onTogglePinRequest = { conversation -> viewModel.togglePinned(conversation.threadId, !conversation.pinned) },
         onToggleMuteRequest = { conversation -> viewModel.toggleMuted(conversation.threadId, !conversation.muted) },
+        onSnoozeRequest = { conversation -> snoozeTarget = conversation },
         onArchiveSelected = viewModel::archiveConversations,
         onDeleteSelected = viewModel::deleteConversations,
         onMarkReadSelected = { ids ->
@@ -217,6 +225,7 @@ fun ConversationsScreen(
         onOpenBlocked = onOpenBlocked,
         onOpenStarred = onOpenStarred,
         onOpenSettings = onOpenSettings,
+        onOpenSnoozed = onOpenSnoozed,
         onFilterChange = viewModel::setFilter,
         modifier = modifier,
     )
@@ -257,6 +266,22 @@ fun ConversationsScreen(
         )
     }
 
+    ConversationSnoozeDialog(
+        target = snoozeTarget,
+        onDismiss = { snoozeTarget = null },
+        onSnooze = { conversation, until ->
+            viewModel.snoozeConversation(conversation.threadId, until)
+            IncomingSmsNotifier.cancel(context, conversation.threadId)
+            snoozeTarget = null
+            scope.launch {
+                snackbarHostState.showSnackbar(
+                    message = snoozedMessage,
+                    duration = SnackbarDuration.Short,
+                )
+            }
+        },
+    )
+
     pendingBlock?.let { conversation ->
         ConfirmDialog(
             title = stringResource(R.string.conversations_block_title),
@@ -274,6 +299,19 @@ fun ConversationsScreen(
             danger = true,
         )
     }
+}
+
+@Composable
+private fun ConversationSnoozeDialog(
+    target: ConversationSummary?,
+    onDismiss: () -> Unit,
+    onSnooze: (ConversationSummary, Long) -> Unit,
+) {
+    val conversation = target ?: return
+    ConversationSnoozeSheet(
+        onSnooze = { until -> onSnooze(conversation, until) },
+        onDismiss = onDismiss,
+    )
 }
 
 @Composable
@@ -360,6 +398,7 @@ private fun ConversationsScaffold(
     onMarkUnreadRequest: (ConversationSummary) -> Unit,
     onTogglePinRequest: (ConversationSummary) -> Unit,
     onToggleMuteRequest: (ConversationSummary) -> Unit,
+    onSnoozeRequest: (ConversationSummary) -> Unit,
     onArchiveSelected: (Set<Long>) -> Unit,
     onDeleteSelected: (Set<Long>) -> Unit,
     onMarkReadSelected: (Set<Long>) -> Unit,
@@ -368,6 +407,7 @@ private fun ConversationsScaffold(
     onOpenBlocked: () -> Unit,
     onOpenStarred: () -> Unit,
     onOpenSettings: () -> Unit,
+    onOpenSnoozed: () -> Unit,
     onFilterChange: (ConversationFilter) -> Unit,
     modifier: Modifier = Modifier,
 ) {
@@ -421,6 +461,7 @@ private fun ConversationsScaffold(
                     onLockedClick = onOpenLocked,
                     onBlockedClick = onOpenBlocked,
                     onStarredClick = onOpenStarred,
+                    onSnoozedClick = onOpenSnoozed,
                     onSelectChats = {
                         selectionMode = true
                         selectedIds = emptySet()
@@ -539,6 +580,7 @@ private fun ConversationsScaffold(
                                     onMarkUnreadRequest = onMarkUnreadRequest,
                                     onTogglePin = onTogglePinRequest,
                                     onToggleMute = onToggleMuteRequest,
+                                    onSnoozeRequest = onSnoozeRequest,
                                     selectionMode = selectionMode,
                                     selectedIds = selectedIds,
                                     onToggleSelected = { conversation ->

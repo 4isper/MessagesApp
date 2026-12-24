@@ -168,6 +168,18 @@ class ObserveConversationListUseCaseTest {
         override suspend fun clearLocked() {
             flags.value = flags.value.copy(lockedThreadIds = emptySet())
         }
+
+        override suspend fun snoozeUntil(
+            threadId: Long,
+            untilMillis: Long,
+        ) {
+            flags.value =
+                flags.value.copy(snoozedUntilMillis = flags.value.snoozedUntilMillis + (threadId to untilMillis))
+        }
+
+        override suspend fun clearSnooze(threadId: Long) {
+            flags.value = flags.value.copy(snoozedUntilMillis = flags.value.snoozedUntilMillis - threadId)
+        }
     }
 
     private val anna = conversation(1L, "+79990001122")

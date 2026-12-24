@@ -10,6 +10,7 @@ import androidx.compose.material.icons.filled.Block
 import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.Lock
 import androidx.compose.material.icons.filled.MoreVert
+import androidx.compose.material.icons.filled.Snooze
 import androidx.compose.material.icons.filled.Star
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
@@ -48,6 +49,7 @@ internal fun ConversationsTopBar(
     onBlockedClick: () -> Unit,
     onStarredClick: () -> Unit,
     onLockedClick: () -> Unit,
+    onSnoozedClick: () -> Unit = {},
     onSelectChats: () -> Unit = {},
     collapse: HeaderCollapseState,
     modifier: Modifier = Modifier,
@@ -126,6 +128,15 @@ internal fun ConversationsTopBar(
                             },
                             icon = Icons.Filled.Lock,
                             modifier = Modifier.testTag("locked_menu_item"),
+                        )
+                        AppMenuItem(
+                            text = stringResource(R.string.snoozed_title),
+                            onClick = {
+                                menu.close()
+                                onSnoozedClick()
+                            },
+                            icon = Icons.Filled.Snooze,
+                            modifier = Modifier.testTag("snoozed_menu_item"),
                         )
                         AppMenuItem(
                             text = stringResource(R.string.blocked_title),

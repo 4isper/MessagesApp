@@ -94,6 +94,13 @@ class SecurityTest {
         override suspend fun clearLocked() {
             state.value = state.value.copy(lockedThreadIds = emptySet())
         }
+
+        override suspend fun snoozeUntil(
+            threadId: Long,
+            untilMillis: Long,
+        ) = Unit
+
+        override suspend fun clearSnooze(threadId: Long) = Unit
     }
 
     private fun flagsStore(): FakeFlagsStore = FakeFlagsStore()

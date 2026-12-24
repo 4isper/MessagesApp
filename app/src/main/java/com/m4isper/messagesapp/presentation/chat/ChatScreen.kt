@@ -62,6 +62,7 @@ import androidx.compose.material.icons.filled.PersonAdd
 import androidx.compose.material.icons.filled.Refresh
 import androidx.compose.material.icons.filled.Report
 import androidx.compose.material.icons.filled.Search
+import androidx.compose.material.icons.filled.Snooze
 import androidx.compose.material.icons.outlined.Schedule
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.ExtendedFloatingActionButton
@@ -133,6 +134,7 @@ import com.m4isper.messagesapp.presentation.common.format.rememberTimePattern
 import com.m4isper.messagesapp.presentation.common.permissions.hasPermission
 import com.m4isper.messagesapp.presentation.security.AppLockDialog
 import com.m4isper.messagesapp.presentation.security.AppLockScreen
+import com.m4isper.messagesapp.presentation.snooze.ConversationSnoozeSheet
 import com.m4isper.messagesapp.ui.adaptive.ReadingColumn
 import com.m4isper.messagesapp.ui.adaptive.ReadingWidth
 import com.m4isper.messagesapp.ui.components.AppMenu
@@ -187,6 +189,7 @@ fun ChatScreen(
     var scheduleOpen by remember { mutableStateOf(false) }
     var attachmentSheetOpen by remember { mutableStateOf(false) }
     var soundSheetOpen by remember { mutableStateOf(false) }
+    var snoozeSheetOpen by remember { mutableStateOf(false) }
     var appLockDialogOpen by remember { mutableStateOf(false) }
     // Перетаскивание файлов из других приложений в область чата добавляет их в черновик MMS.
     val dropTarget =
@@ -446,6 +449,17 @@ fun ChatScreen(
                     onSoundClick =
                         if (uiState.threadId != null) {
                             { soundSheetOpen = true }
+                        } else {
+                            null
+                        },
+                    chatSnoozed = uiState.chatSnoozedUntilMillis > System.currentTimeMillis(),
+                    onSnoozeClick =
+                        if (uiState.threadId != null) {
+                            if (uiState.chatSnoozedUntilMillis > System.currentTimeMillis()) {
+                                { viewModel.wakeChat() }
+                            } else {
+                                { snoozeSheetOpen = true }
+                            }
                         } else {
                             null
                         },
@@ -770,6 +784,17 @@ fun ChatScreen(
         )
     }
 
+    if (snoozeSheetOpen) {
+        ConversationSnoozeSheet(
+            onSnooze = { until ->
+                viewModel.snoozeChatUntil(until)
+                snoozeSheetOpen = false
+                onBack()
+            },
+            onDismiss = { snoozeSheetOpen = false },
+        )
+    }
+
     if (appLockDialogOpen) {
         // Замок на чат работает на PIN защиты приложения: если она ещё не включена,
         // предлагаем выбрать PIN, а после включения сразу запираем открытый диалог.
@@ -812,6 +837,8 @@ private fun ChatTopBarHost(
     onGoToDate: (() -> Unit)?,
     onSpamClick: (() -> Unit)?,
     onSoundClick: (() -> Unit)?,
+    chatSnoozed: Boolean,
+    onSnoozeClick: (() -> Unit)?,
     chatLocked: Boolean,
     onLockClick: (() -> Unit)?,
 ) {
@@ -843,6 +870,8 @@ private fun ChatTopBarHost(
             onGoToDate = onGoToDate,
             onSpamClick = onSpamClick,
             onSoundClick = onSoundClick,
+            chatSnoozed = chatSnoozed,
+            onSnoozeClick = onSnoozeClick,
             chatLocked = chatLocked,
             onLockClick = onLockClick,
         )
@@ -1079,6 +1108,8 @@ private fun ChatTopBar(
     onGoToDate: (() -> Unit)?,
     onSpamClick: (() -> Unit)?,
     onSoundClick: (() -> Unit)?,
+    chatSnoozed: Boolean,
+    onSnoozeClick: (() -> Unit)?,
     chatLocked: Boolean,
     onLockClick: (() -> Unit)?,
 ) {
@@ -1185,6 +1216,24 @@ private fun ChatTopBar(
                                 expanded = menuOpen,
                                 onDismissRequest = { menuOpen = false },
                             ) {
+                                if (onSnoozeClick != null) {
+                                    AppMenuItem(
+                                        text =
+                                            stringResource(
+                                                if (chatSnoozed) {
+                                                    R.string.chat_menu_unsnooze
+                                                } else {
+                                                    R.string.chat_menu_snooze
+                                                },
+                                            ),
+                                        onClick = {
+                                            menuOpen = false
+                                            onSnoozeClick()
+                                        },
+                                        icon = Icons.Filled.Snooze,
+                                        modifier = Modifier.testTag("chat_snooze_menu"),
+                                    )
+                                }
                                 if (onSoundClick != null) {
                                     AppMenuItem(
                                         text = stringResource(R.string.chat_menu_sound),

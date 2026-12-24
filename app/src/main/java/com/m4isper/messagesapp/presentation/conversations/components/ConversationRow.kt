@@ -29,6 +29,7 @@ import androidx.compose.material.icons.filled.Notifications
 import androidx.compose.material.icons.filled.NotificationsOff
 import androidx.compose.material.icons.filled.PushPin
 import androidx.compose.material.icons.filled.RadioButtonUnchecked
+import androidx.compose.material.icons.filled.Snooze
 import androidx.compose.material.icons.filled.Unarchive
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
@@ -104,6 +105,7 @@ fun ConversationRow(
     onMarkUnread: (() -> Unit)? = null,
     onTogglePin: (() -> Unit)? = null,
     onToggleMute: (() -> Unit)? = null,
+    onSnooze: (() -> Unit)? = null,
     selectionMode: Boolean = false,
     selected: Boolean = false,
     onToggleSelected: (() -> Unit)? = null,
@@ -143,6 +145,7 @@ fun ConversationRow(
             onMarkUnread = onMarkUnread,
             onTogglePin = onTogglePin,
             onToggleMute = onToggleMute,
+            onSnooze = onSnooze,
             selectionMode = selectionMode,
             selected = selected,
             onToggleSelected = onToggleSelected,
@@ -188,6 +191,7 @@ fun ConversationRow(
             onMarkUnread = onMarkUnread,
             onTogglePin = onTogglePin,
             onToggleMute = onToggleMute,
+            onSnooze = onSnooze,
             selectionMode = selectionMode,
             selected = selected,
             onToggleSelected = onToggleSelected,
@@ -343,6 +347,7 @@ private fun ConversationCardSurface(
     onMarkUnread: (() -> Unit)?,
     onTogglePin: (() -> Unit)?,
     onToggleMute: (() -> Unit)?,
+    onSnooze: (() -> Unit)?,
     selectionMode: Boolean,
     selected: Boolean,
     onToggleSelected: (() -> Unit)?,
@@ -495,6 +500,7 @@ private fun ConversationCardSurface(
                     onMarkUnread = onMarkUnread,
                     onTogglePin = onTogglePin,
                     onToggleMute = onToggleMute,
+                    onSnooze = onSnooze,
                     onDelete = onDelete,
                 )
             }
@@ -551,6 +557,7 @@ private fun ConversationRowMenu(
     onMarkUnread: (() -> Unit)?,
     onTogglePin: (() -> Unit)?,
     onToggleMute: (() -> Unit)?,
+    onSnooze: (() -> Unit)?,
     onDelete: () -> Unit,
 ) {
     val spacing = LocalSpacing.current
@@ -603,6 +610,13 @@ private fun ConversationRowMenu(
             ConversationOrganizeItems(
                 isArchived = isArchived,
                 hasUnread = hasUnread,
+                onSnooze =
+                    onSnooze?.let { action ->
+                        {
+                            menu.close()
+                            action()
+                        }
+                    },
                 onToggleArchive = archiveAction,
                 onMarkRead =
                     onMarkRead?.let { action ->
@@ -667,11 +681,19 @@ private fun ConversationPinMuteItems(
 private fun ConversationOrganizeItems(
     isArchived: Boolean,
     hasUnread: Boolean,
+    onSnooze: (() -> Unit)?,
     onToggleArchive: (() -> Unit)?,
     onMarkRead: (() -> Unit)?,
     onMarkUnread: (() -> Unit)?,
     onBlock: (() -> Unit)?,
 ) {
+    if (onSnooze != null) {
+        RowMenuAction(
+            text = stringResource(R.string.chat_menu_snooze),
+            icon = Icons.Filled.Snooze,
+            onClick = onSnooze,
+        )
+    }
     if (onToggleArchive != null) {
         RowMenuAction(
             text =

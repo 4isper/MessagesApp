@@ -392,6 +392,17 @@ class FakeFlagsStore : ConversationFlagsStore {
     override suspend fun clearLocked() {
         state.value = state.value.copy(lockedThreadIds = emptySet())
     }
+
+    override suspend fun snoozeUntil(
+        threadId: Long,
+        untilMillis: Long,
+    ) {
+        state.value = state.value.copy(snoozedUntilMillis = state.value.snoozedUntilMillis + (threadId to untilMillis))
+    }
+
+    override suspend fun clearSnooze(threadId: Long) {
+        state.value = state.value.copy(snoozedUntilMillis = state.value.snoozedUntilMillis - threadId)
+    }
 }
 
 class FakeDraftStore : DraftStore {
