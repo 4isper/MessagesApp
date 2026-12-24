@@ -69,3 +69,12 @@ internal fun buildChatTranscript(
     }
     return entries
 }
+
+/** Текстовая версия расшифровки для «Поделиться»: те же строки, дни отделены пустой строкой. */
+internal fun transcriptToText(entries: List<TranscriptEntry>): String =
+    buildString {
+        entries.forEach { entry ->
+            if (entry.kind == TranscriptKind.DATE) append('\n')
+            append(entry.text).append('\n')
+        }
+    }.trimEnd()

@@ -64,6 +64,7 @@ import androidx.compose.material.icons.filled.Print
 import androidx.compose.material.icons.filled.Refresh
 import androidx.compose.material.icons.filled.Report
 import androidx.compose.material.icons.filled.Search
+import androidx.compose.material.icons.filled.Share
 import androidx.compose.material.icons.filled.Snooze
 import androidx.compose.material.icons.outlined.Schedule
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -327,6 +328,22 @@ fun ChatScreen(
     val printJobLabel = stringResource(R.string.chat_print_job)
     val printUnknownTitle = stringResource(R.string.conversation_unknown)
     val printOutgoingLabel = stringResource(R.string.chat_reply_self)
+    val transcriptFor: (String) -> List<TranscriptEntry> = { transcriptTitle ->
+        val transcriptAt =
+            formatMessageDateTime(System.currentTimeMillis(), printZone, printLocale, printTimePattern)
+        buildChatTranscript(
+            messages = messageList,
+            title = transcriptTitle,
+            printedAtLabel = "$printPrintedLabel: $transcriptAt",
+            zone = printZone,
+            locale = printLocale,
+            timePattern = printTimePattern,
+            outgoingLabel = printOutgoingLabel,
+            attachmentLabel = { attachment ->
+                "$printAttachmentPrefix ${attachment.fileName.ifBlank { attachment.contentType }}"
+            },
+        )
+    }
     val hasFailedMessages =
         messageList.any { message ->
             message.isOutgoing && message.status == MessageStatus.FAILED
@@ -458,34 +475,21 @@ fun ChatScreen(
                     onPrintClick =
                         if (messageList.isNotEmpty()) {
                             {
-                                val printedAt =
-                                    formatMessageDateTime(
-                                        System.currentTimeMillis(),
-                                        printZone,
-                                        printLocale,
-                                        printTimePattern,
-                                    )
                                 val printTitle = uiState.title.ifBlank { printUnknownTitle }
-                                val entries =
-                                    buildChatTranscript(
-                                        messages = messageList,
-                                        title = printTitle,
-                                        printedAtLabel = "$printPrintedLabel: $printedAt",
-                                        zone = printZone,
-                                        locale = printLocale,
-                                        timePattern = printTimePattern,
-                                        outgoingLabel = printOutgoingLabel,
-                                        attachmentLabel = { attachment ->
-                                            "$printAttachmentPrefix ${attachment.fileName.ifBlank {
-                                                attachment.contentType
-                                            }}"
-                                        },
-                                    )
                                 printChat(
                                     context = context,
                                     title = "$printJobLabel: $printTitle",
-                                    entries = entries,
+                                    entries = transcriptFor(printTitle),
                                 )
+                            }
+                        } else {
+                            null
+                        },
+                    onShareTranscriptClick =
+                        if (messageList.isNotEmpty()) {
+                            {
+                                val shareTitle = uiState.title.ifBlank { printUnknownTitle }
+                                shareMessage(context, transcriptToText(transcriptFor(shareTitle)))
                             }
                         } else {
                             null
@@ -928,6 +932,7 @@ private fun ChatTopBarHost(
     canRetryAllFailed: Boolean,
     onRetryAllFailed: () -> Unit,
     onPrintClick: (() -> Unit)?,
+    onShareTranscriptClick: (() -> Unit)?,
     onGoToDate: (() -> Unit)?,
     onSpamClick: (() -> Unit)?,
     onSoundClick: (() -> Unit)?,
@@ -963,6 +968,7 @@ private fun ChatTopBarHost(
             canRetryAllFailed = canRetryAllFailed,
             onRetryAllFailed = onRetryAllFailed,
             onPrintClick = onPrintClick,
+            onShareTranscriptClick = onShareTranscriptClick,
             onGoToDate = onGoToDate,
             onSpamClick = onSpamClick,
             onSoundClick = onSoundClick,
@@ -1211,6 +1217,7 @@ private fun ChatTopBar(
     canRetryAllFailed: Boolean,
     onRetryAllFailed: () -> Unit,
     onPrintClick: (() -> Unit)?,
+    onShareTranscriptClick: (() -> Unit)?,
     onGoToDate: (() -> Unit)?,
     onSpamClick: (() -> Unit)?,
     onSoundClick: (() -> Unit)?,
@@ -1436,6 +1443,17 @@ private fun ChatTopBar(
                                         },
                                         icon = Icons.Filled.Print,
                                         modifier = Modifier.testTag("chat_print_menu"),
+                                    )
+                                }
+                                if (onShareTranscriptClick != null) {
+                                    AppMenuItem(
+                                        text = stringResource(R.string.chat_menu_share_text),
+                                        onClick = {
+                                            menuOpen = false
+                                            onShareTranscriptClick()
+                                        },
+                                        icon = Icons.Filled.Share,
+                                        modifier = Modifier.testTag("chat_share_menu"),
                                     )
                                 }
                                 if (canSelectMessages) {

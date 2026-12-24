@@ -74,4 +74,25 @@ class ChatTranscriptTest {
             entries,
         )
     }
+
+    @Test
+    fun `transcript text joins entries and separates days with a blank line`() {
+        val text =
+            transcriptToText(
+                listOf(
+                    TranscriptEntry(TranscriptKind.TITLE, "Анна"),
+                    TranscriptEntry(TranscriptKind.SUBTITLE, "Printed: 24 December 2026"),
+                    TranscriptEntry(TranscriptKind.DATE, "24 December 2026"),
+                    TranscriptEntry(TranscriptKind.MESSAGE, "[10:15] Анна: Привет"),
+                    TranscriptEntry(TranscriptKind.DATE, "25 December 2026"),
+                    TranscriptEntry(TranscriptKind.MESSAGE, "[09:00] Анна\nAttachment: photo.jpg"),
+                ),
+            )
+
+        assertEquals(
+            "Анна\nPrinted: 24 December 2026\n\n24 December 2026\n[10:15] Анна: Привет\n\n" +
+                "25 December 2026\n[09:00] Анна\nAttachment: photo.jpg",
+            text,
+        )
+    }
 }
