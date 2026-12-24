@@ -2,6 +2,7 @@ package com.m4isper.messagesapp.domain.repository
 
 import com.m4isper.messagesapp.domain.model.AppSettings
 import com.m4isper.messagesapp.domain.model.ChatTextSize
+import com.m4isper.messagesapp.domain.model.MmsQuality
 import com.m4isper.messagesapp.domain.model.SwipeAction
 import com.m4isper.messagesapp.domain.model.ThemeMode
 import kotlinx.coroutines.flow.Flow
@@ -68,4 +69,7 @@ interface SettingsStore {
 
     /** Размер последней удачной автокопии в байтах. */
     suspend fun setAutoBackupLastBytes(bytes: Long)
+
+    /** Пресет сжатия фото для исходящих MMS. */
+    suspend fun setMmsQuality(quality: MmsQuality)
 }

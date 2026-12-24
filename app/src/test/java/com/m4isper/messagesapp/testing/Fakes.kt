@@ -12,6 +12,7 @@ import com.m4isper.messagesapp.domain.model.Message
 import com.m4isper.messagesapp.domain.model.MessageTemplate
 import com.m4isper.messagesapp.domain.model.MmsAttachmentDraft
 import com.m4isper.messagesapp.domain.model.MmsAttachmentLoad
+import com.m4isper.messagesapp.domain.model.MmsQuality
 import com.m4isper.messagesapp.domain.model.MmsSendOutcome
 import com.m4isper.messagesapp.domain.model.MmsSendRequest
 import com.m4isper.messagesapp.domain.model.ScheduledMessage
@@ -139,8 +140,15 @@ class FakeMmsAttachmentLoader : MmsAttachmentLoader {
     var defaultResult: MmsAttachmentLoad = MmsAttachmentLoad.Failed
     val loadedUris = mutableListOf<String>()
 
-    override suspend fun load(uri: String): MmsAttachmentLoad {
+    val loadedQualities = mutableListOf<MmsQuality>()
+    var nextQuality: MmsQuality = MmsQuality.STANDARD
+
+    override suspend fun load(
+        uri: String,
+        quality: MmsQuality,
+    ): MmsAttachmentLoad {
         loadedUris += uri
+        loadedQualities += quality
         return results[uri] ?: defaultResult
     }
 }
@@ -556,6 +564,10 @@ class FakeSettingsStore : SettingsStore {
 
     override suspend fun setAutoBackupLastBytes(bytes: Long) {
         state.value = state.value.copy(autoBackupLastBytes = bytes)
+    }
+
+    override suspend fun setMmsQuality(quality: MmsQuality) {
+        state.value = state.value.copy(mmsQuality = quality)
     }
 }
 

@@ -1,6 +1,7 @@
 package com.m4isper.messagesapp.domain
 
 import com.m4isper.messagesapp.domain.model.AppSettings
+import com.m4isper.messagesapp.domain.model.MmsQuality
 import com.m4isper.messagesapp.domain.model.UnreadReminder
 import com.m4isper.messagesapp.domain.repository.SettingsStore
 import com.m4isper.messagesapp.domain.usecase.SetUnreadReminderMinutesUseCase
@@ -54,6 +55,8 @@ class UnreadReminderTest {
         override suspend fun setQuietHoursStart(minutes: Int) = Unit
 
         override suspend fun setQuietHoursEnd(minutes: Int) = Unit
+
+        override suspend fun setMmsQuality(quality: MmsQuality) = Unit
 
         override suspend fun setAutoBackupLastFailedAtMillis(millis: Long) = Unit
 

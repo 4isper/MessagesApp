@@ -3,6 +3,7 @@ package com.m4isper.messagesapp.presentation.chat
 import com.m4isper.messagesapp.domain.mms.MmsLimits
 import com.m4isper.messagesapp.domain.model.MmsAttachmentDraft
 import com.m4isper.messagesapp.domain.model.MmsAttachmentLoad
+import com.m4isper.messagesapp.domain.model.MmsQuality
 import com.m4isper.messagesapp.domain.usecase.LoadMmsAttachmentUseCase
 import kotlinx.coroutines.flow.MutableStateFlow
 
@@ -12,6 +13,7 @@ import kotlinx.coroutines.flow.MutableStateFlow
  */
 internal class ChatComposerDraft(
     private val loadAttachment: LoadMmsAttachmentUseCase,
+    private val quality: () -> MmsQuality = { MmsQuality.STANDARD },
 ) {
     val draft = MutableStateFlow("")
     val attachments = MutableStateFlow<List<MmsAttachmentDraft>>(emptyList())
@@ -76,7 +78,7 @@ internal class ChatComposerDraft(
             return alreadyRejected ?: AttachmentRejectReason.TOO_MANY
         }
         val failure =
-            when (val result = loadAttachment(uri)) {
+            when (val result = loadAttachment(uri, quality())) {
                 is MmsAttachmentLoad.Loaded -> addIfFits(result.attachment, loaded)
                 MmsAttachmentLoad.TooLarge -> AttachmentRejectReason.TOO_LARGE
                 MmsAttachmentLoad.Failed -> AttachmentRejectReason.FAILED

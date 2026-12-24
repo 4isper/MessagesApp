@@ -2,6 +2,7 @@ package com.m4isper.messagesapp.data.settings
 
 import com.m4isper.messagesapp.domain.model.AppSettings
 import com.m4isper.messagesapp.domain.model.ChatTextSize
+import com.m4isper.messagesapp.domain.model.MmsQuality
 import com.m4isper.messagesapp.domain.model.SwipeAction
 import com.m4isper.messagesapp.domain.model.ThemeMode
 import com.m4isper.messagesapp.domain.model.UnreadReminder
@@ -38,6 +39,21 @@ class SharedPrefsSettingsStoreTest {
             store.setQuietHoursEnd(-5)
             assertEquals(1439, store.observeSettings().first().quietHoursStartMinutes)
             assertEquals(0, store.observeSettings().first().quietHoursEndMinutes)
+        }
+
+    @Test
+    fun `mms quality persists and unknown value falls back to standard`() =
+        runBlocking {
+            val store = SharedPrefsSettingsStore(context)
+            assertEquals(MmsQuality.STANDARD, store.observeSettings().first().mmsQuality)
+            store.setMmsQuality(MmsQuality.HIGH)
+            assertEquals(MmsQuality.HIGH, SharedPrefsSettingsStore(context).observeSettings().first().mmsQuality)
+            context
+                .getSharedPreferences("settings", 0)
+                .edit()
+                .putString("mms_quality", "ULTRA")
+                .commit()
+            assertEquals(MmsQuality.STANDARD, SharedPrefsSettingsStore(context).observeSettings().first().mmsQuality)
         }
 
     @Test

@@ -57,4 +57,6 @@ data class AppSettings(
     val quietHoursStartMinutes: Int = QuietHours.DEFAULT_START_MINUTES,
     /** Окончание тихих часов в минутах от полуночи. */
     val quietHoursEndMinutes: Int = QuietHours.DEFAULT_END_MINUTES,
+    /** Пресет сжатия фото при добавлении в исходящую MMS. */
+    val mmsQuality: MmsQuality = MmsQuality.STANDARD,
 )

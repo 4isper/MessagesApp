@@ -25,6 +25,7 @@ import androidx.compose.material.icons.filled.FileUpload
 import androidx.compose.material.icons.filled.Fingerprint
 import androidx.compose.material.icons.filled.Folder
 import androidx.compose.material.icons.filled.FormatSize
+import androidx.compose.material.icons.filled.Image
 import androidx.compose.material.icons.filled.Key
 import androidx.compose.material.icons.filled.Language
 import androidx.compose.material.icons.filled.Lock
@@ -70,6 +71,7 @@ import com.m4isper.messagesapp.domain.model.AppSettings
 import com.m4isper.messagesapp.domain.model.AutoBackup
 import com.m4isper.messagesapp.domain.model.ChatTextSize
 import com.m4isper.messagesapp.domain.model.LockTimeout
+import com.m4isper.messagesapp.domain.model.MmsQuality
 import com.m4isper.messagesapp.domain.model.Retention
 import com.m4isper.messagesapp.domain.model.SimInfo
 import com.m4isper.messagesapp.domain.model.ThemeMode
@@ -115,6 +117,7 @@ private enum class SettingsSheet {
     CHAT_TEXT_SIZE,
     RETENTION,
     AUTO_BACKUP,
+    MMS_QUALITY,
 }
 
 /**
@@ -376,6 +379,13 @@ fun SettingsScreen(
                             },
                         onClick = { openSheet = SettingsSheet.RETENTION },
                         testTag = "settings_retention",
+                    )
+                    SettingsChoiceRow(
+                        icon = Icons.Filled.Image,
+                        title = stringResource(R.string.settings_mms_quality_title),
+                        value = stringResource(settings.mmsQuality.labelRes()),
+                        onClick = { openSheet = SettingsSheet.MMS_QUALITY },
+                        testTag = "settings_mms_quality",
                     )
                     SettingsSwitch(
                         icon = Icons.Filled.Password,
@@ -713,6 +723,24 @@ private fun SettingsSheetHost(
                 },
                 onDismiss = onDismiss,
             )
+        SettingsSheet.MMS_QUALITY ->
+            SettingsChoiceSheet(
+                title = stringResource(R.string.settings_mms_quality_title),
+                options =
+                    MmsQuality.entries.map { quality ->
+                        SettingsChoice(
+                            quality,
+                            stringResource(quality.labelRes()),
+                            "mms_quality_${quality.name}",
+                        )
+                    },
+                selected = settings.mmsQuality,
+                onSelect = {
+                    viewModel.setMmsQuality(it)
+                    onDismiss()
+                },
+                onDismiss = onDismiss,
+            )
         SettingsSheet.AUTO_BACKUP ->
             SettingsChoiceSheet(
                 title = stringResource(R.string.settings_auto_backup_title),
@@ -744,6 +772,14 @@ private fun SettingsSheetHost(
             )
     }
 }
+
+@StringRes
+private fun MmsQuality.labelRes(): Int =
+    when (this) {
+        MmsQuality.ECONOMY -> R.string.settings_mms_quality_economy
+        MmsQuality.STANDARD -> R.string.settings_mms_quality_standard
+        MmsQuality.HIGH -> R.string.settings_mms_quality_high
+    }
 
 @StringRes
 private fun ChatTextSize.labelRes(): Int =

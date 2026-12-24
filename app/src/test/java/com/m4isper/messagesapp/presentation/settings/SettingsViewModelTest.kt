@@ -6,6 +6,7 @@ import com.m4isper.messagesapp.domain.model.BackupFormat
 import com.m4isper.messagesapp.domain.model.BackupMessage
 import com.m4isper.messagesapp.domain.model.ChatTextSize
 import com.m4isper.messagesapp.domain.model.ImportWriteResult
+import com.m4isper.messagesapp.domain.model.MmsQuality
 import com.m4isper.messagesapp.domain.security.hashPin
 import com.m4isper.messagesapp.domain.usecase.AddTemplateUseCase
 import com.m4isper.messagesapp.domain.usecase.BuildBackupJsonUseCase
@@ -30,6 +31,7 @@ import com.m4isper.messagesapp.domain.usecase.SetDefaultSimIdUseCase
 import com.m4isper.messagesapp.domain.usecase.SetDynamicColorUseCase
 import com.m4isper.messagesapp.domain.usecase.SetHideNotificationPreviewsUseCase
 import com.m4isper.messagesapp.domain.usecase.SetLockTimeoutUseCase
+import com.m4isper.messagesapp.domain.usecase.SetMmsQualityUseCase
 import com.m4isper.messagesapp.domain.usecase.SetNotificationsEnabledUseCase
 import com.m4isper.messagesapp.domain.usecase.SetQuietHoursUseCase
 import com.m4isper.messagesapp.domain.usecase.SetRetentionDaysUseCase
@@ -110,6 +112,7 @@ class SettingsViewModelTest {
             setSwipeStartActionUseCase = SetSwipeStartActionUseCase(settings),
             setSwipeEndActionUseCase = SetSwipeEndActionUseCase(settings),
             setChatTextSizeUseCase = SetChatTextSizeUseCase(settings),
+            setMmsQualityUseCase = SetMmsQualityUseCase(settings),
             setRetentionDaysUseCase = SetRetentionDaysUseCase(settings),
             setAutoDeleteOtpUseCase = SetAutoDeleteOtpUseCase(settings),
             setAutoBackupIntervalUseCase = SetAutoBackupIntervalUseCase(settings),
@@ -356,6 +359,19 @@ class SettingsViewModelTest {
 
             autoBackupStorage.result = false
             assertEquals(AutoBackupOutcome.Failed, viewModel.runAutoBackupNow())
+        }
+
+    @Test
+    fun `mms quality preset is saved`() =
+        runTest {
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            advanceUntilIdle()
+            assertEquals(MmsQuality.STANDARD, viewModel.uiState.value.settings.mmsQuality)
+
+            viewModel.setMmsQuality(MmsQuality.HIGH)
+            advanceUntilIdle()
+            assertEquals(MmsQuality.HIGH, settings.state.value.mmsQuality)
         }
 
     @Test

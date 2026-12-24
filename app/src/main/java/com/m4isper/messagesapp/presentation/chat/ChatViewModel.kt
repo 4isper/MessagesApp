@@ -580,7 +580,13 @@ class ChatViewModel(
     chatLockSession: ChatLockSession,
 ) : ViewModel() {
     private val target = MutableStateFlow<ChatTarget?>(null)
-    private val composerDraft = ChatComposerDraft(loadMmsAttachment)
+    private val settings: StateFlow<AppSettings> =
+        observeSettings().stateIn(
+            scope = viewModelScope,
+            started = SharingStarted.Eagerly,
+            initialValue = AppSettings(),
+        )
+    private val composerDraft = ChatComposerDraft(loadMmsAttachment) { settings.value.mmsQuality }
     private val isSending = MutableStateFlow(false)
     private val event = MutableStateFlow<ChatEvent?>(null)
     private val refreshTrigger = MutableStateFlow(0)
@@ -626,13 +632,6 @@ class ChatViewModel(
             scheduledDrafts = scheduledDrafts,
             resolveSim = { resolveEffectiveSim(chosenSimId.value, settings.value.defaultSimId, sims.value) },
             currentTarget = { target.value },
-        )
-
-    private val settings: StateFlow<AppSettings> =
-        observeSettings().stateIn(
-            scope = viewModelScope,
-            started = SharingStarted.Eagerly,
-            initialValue = AppSettings(),
         )
 
     private val messages: Flow<Loadable<List<Message>>> =

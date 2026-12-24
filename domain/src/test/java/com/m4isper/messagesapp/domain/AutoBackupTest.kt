@@ -12,6 +12,7 @@ import com.m4isper.messagesapp.domain.model.BackupMessage
 import com.m4isper.messagesapp.domain.model.ChatTextSize
 import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.domain.model.ImportWriteResult
+import com.m4isper.messagesapp.domain.model.MmsQuality
 import com.m4isper.messagesapp.domain.model.SearchMessageHit
 import com.m4isper.messagesapp.domain.model.SwipeAction
 import com.m4isper.messagesapp.domain.model.ThemeMode
@@ -115,6 +116,8 @@ class AutoBackupTest {
         override suspend fun setQuietHoursStart(minutes: Int) = Unit
 
         override suspend fun setQuietHoursEnd(minutes: Int) = Unit
+
+        override suspend fun setMmsQuality(quality: MmsQuality) = Unit
     }
 
     private class FakeRepository : ConversationRepository {

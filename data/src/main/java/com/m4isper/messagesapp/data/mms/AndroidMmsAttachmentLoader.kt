@@ -10,6 +10,7 @@ import android.util.Size
 import android.webkit.MimeTypeMap
 import com.m4isper.messagesapp.domain.model.MmsAttachmentDraft
 import com.m4isper.messagesapp.domain.model.MmsAttachmentLoad
+import com.m4isper.messagesapp.domain.model.MmsQuality
 import com.m4isper.messagesapp.domain.repository.MmsAttachmentLoader
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.ContributesBinding
@@ -32,13 +33,16 @@ import kotlin.math.roundToInt
 class AndroidMmsAttachmentLoader(
     private val context: Context,
 ) : MmsAttachmentLoader {
-    override suspend fun load(uri: String): MmsAttachmentLoad =
+    override suspend fun load(
+        uri: String,
+        quality: MmsQuality,
+    ): MmsAttachmentLoad =
         withContext(Dispatchers.IO) {
             val parsed = runCatching { Uri.parse(uri) }.getOrNull()
             val mime = parsed?.let(::resolveMimeType).orEmpty()
             when {
                 parsed == null || mime.isEmpty() -> MmsAttachmentLoad.Failed
-                mime.startsWith("image/") -> loadImage(parsed)
+                mime.startsWith("image/") -> loadImage(parsed, quality)
                 else -> loadFile(parsed, mime)
             }
         }
@@ -63,12 +67,18 @@ class AndroidMmsAttachmentLoader(
                 .orEmpty()
         }.getOrDefault("")
 
-    private fun loadImage(uri: Uri): MmsAttachmentLoad =
+    private fun loadImage(
+        uri: Uri,
+        quality: MmsQuality,
+    ): MmsAttachmentLoad =
         runCatching {
             val source = ImageDecoder.createSource(context.contentResolver, uri)
-            val bitmap = ImageDecoder.decodeBitmap(source) { decoder, info, _ -> configure(decoder, info.size) }
+            val bitmap =
+                ImageDecoder.decodeBitmap(
+                    source,
+                ) { decoder, info, _ -> configure(decoder, info.size, quality) }
             val output = ByteArrayOutputStream()
-            bitmap.compress(Bitmap.CompressFormat.JPEG, JPEG_QUALITY, output)
+            bitmap.compress(Bitmap.CompressFormat.JPEG, quality.jpegQuality, output)
             bitmap.recycle()
             val bytes = output.toByteArray()
             when {
@@ -92,11 +102,12 @@ class AndroidMmsAttachmentLoader(
     private fun configure(
         decoder: ImageDecoder,
         size: Size,
+        quality: MmsQuality,
     ) {
         decoder.allocator = ImageDecoder.ALLOCATOR_SOFTWARE
         val largestSide = maxOf(size.width, size.height)
-        if (largestSide > MAX_IMAGE_DIMENSION) {
-            val scale = MAX_IMAGE_DIMENSION.toFloat() / largestSide
+        if (largestSide > quality.maxDimension) {
+            val scale = quality.maxDimension.toFloat() / largestSide
             decoder.setTargetSize(
                 (size.width * scale).roundToInt().coerceAtLeast(1),
                 (size.height * scale).roundToInt().coerceAtLeast(1),
@@ -164,8 +175,6 @@ class AndroidMmsAttachmentLoader(
         const val FALLBACK_MIME = "application/octet-stream"
         const val DEFAULT_IMAGE_NAME = "image.jpg"
         const val DEFAULT_FILE_NAME = "file"
-        const val MAX_IMAGE_DIMENSION = 1280
-        const val JPEG_QUALITY = 82
         const val BUFFER_SIZE = 16 * 1024
         const val MAX_ATTACHMENT_BYTES = 1024 * 1024
     }

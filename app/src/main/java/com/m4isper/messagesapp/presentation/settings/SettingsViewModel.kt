@@ -8,6 +8,7 @@ import com.m4isper.messagesapp.domain.model.AutoBackupOutcome
 import com.m4isper.messagesapp.domain.model.BackupImportResult
 import com.m4isper.messagesapp.domain.model.ChatTextSize
 import com.m4isper.messagesapp.domain.model.MessageTemplate
+import com.m4isper.messagesapp.domain.model.MmsQuality
 import com.m4isper.messagesapp.domain.model.SimInfo
 import com.m4isper.messagesapp.domain.model.SwipeAction
 import com.m4isper.messagesapp.domain.model.ThemeMode
@@ -34,6 +35,7 @@ import com.m4isper.messagesapp.domain.usecase.SetDefaultSimIdUseCase
 import com.m4isper.messagesapp.domain.usecase.SetDynamicColorUseCase
 import com.m4isper.messagesapp.domain.usecase.SetHideNotificationPreviewsUseCase
 import com.m4isper.messagesapp.domain.usecase.SetLockTimeoutUseCase
+import com.m4isper.messagesapp.domain.usecase.SetMmsQualityUseCase
 import com.m4isper.messagesapp.domain.usecase.SetNotificationsEnabledUseCase
 import com.m4isper.messagesapp.domain.usecase.SetQuietHoursUseCase
 import com.m4isper.messagesapp.domain.usecase.SetRetentionDaysUseCase
@@ -91,6 +93,7 @@ class SettingsViewModel(
     private val setSwipeStartActionUseCase: SetSwipeStartActionUseCase,
     private val setSwipeEndActionUseCase: SetSwipeEndActionUseCase,
     private val setChatTextSizeUseCase: SetChatTextSizeUseCase,
+    private val setMmsQualityUseCase: SetMmsQualityUseCase,
     private val setRetentionDaysUseCase: SetRetentionDaysUseCase,
     private val setAutoDeleteOtpUseCase: SetAutoDeleteOtpUseCase,
     private val setAutoBackupIntervalUseCase: SetAutoBackupIntervalUseCase,
@@ -204,6 +207,10 @@ class SettingsViewModel(
 
     fun setChatTextSize(size: ChatTextSize) {
         viewModelScope.launch { setChatTextSizeUseCase(size) }
+    }
+
+    fun setMmsQuality(quality: MmsQuality) {
+        viewModelScope.launch { setMmsQualityUseCase(quality) }
     }
 
     fun setRetentionDays(days: Int) {

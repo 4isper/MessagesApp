@@ -4,6 +4,7 @@ import android.content.Context
 import com.m4isper.messagesapp.domain.model.AppSettings
 import com.m4isper.messagesapp.domain.model.AutoBackup
 import com.m4isper.messagesapp.domain.model.ChatTextSize
+import com.m4isper.messagesapp.domain.model.MmsQuality
 import com.m4isper.messagesapp.domain.model.QuietHours
 import com.m4isper.messagesapp.domain.model.Retention
 import com.m4isper.messagesapp.domain.model.SwipeAction
@@ -114,6 +115,10 @@ class SharedPrefsSettingsStore(
         update { it.copy(autoBackupLastBytes = bytes.coerceAtLeast(0L)) }
     }
 
+    override suspend fun setMmsQuality(quality: MmsQuality) {
+        update { it.copy(mmsQuality = quality) }
+    }
+
     private fun update(transform: (AppSettings) -> AppSettings) {
         val current = state.value
         val next = transform(current)
@@ -140,6 +145,7 @@ class SharedPrefsSettingsStore(
                 .putInt(KEY_QUIET_HOURS_END, next.quietHoursEndMinutes)
                 .putLong(KEY_AUTO_BACKUP_LAST_FAILED_AT, next.autoBackupLastFailedAtMillis)
                 .putLong(KEY_AUTO_BACKUP_LAST_BYTES, next.autoBackupLastBytes)
+                .putString(KEY_MMS_QUALITY, next.mmsQuality.name)
         val simId = next.defaultSimId
         if (simId == null) editor.remove(KEY_DEFAULT_SIM) else editor.putInt(KEY_DEFAULT_SIM, simId)
         editor.apply()
@@ -177,6 +183,7 @@ private fun read(prefs: android.content.SharedPreferences): AppSettings =
             ),
         autoBackupLastFailedAtMillis = prefs.getLong(KEY_AUTO_BACKUP_LAST_FAILED_AT, 0L).coerceAtLeast(0L),
         autoBackupLastBytes = prefs.getLong(KEY_AUTO_BACKUP_LAST_BYTES, 0L).coerceAtLeast(0L),
+        mmsQuality = MmsQuality.fromName(prefs.getString(KEY_MMS_QUALITY, null)),
     )
 
 /** Неизвестное значение (старая версия, правка вручную) откатывается к умолчанию. */
@@ -210,4 +217,5 @@ private const val KEY_QUIET_HOURS_START = "quiet_hours_start_minutes"
 private const val KEY_QUIET_HOURS_END = "quiet_hours_end_minutes"
 private const val KEY_AUTO_BACKUP_LAST_FAILED_AT = "auto_backup_last_failed_at_millis"
 private const val KEY_AUTO_BACKUP_LAST_BYTES = "auto_backup_last_bytes"
+private const val KEY_MMS_QUALITY = "mms_quality"
 private const val NO_SIM = -1
