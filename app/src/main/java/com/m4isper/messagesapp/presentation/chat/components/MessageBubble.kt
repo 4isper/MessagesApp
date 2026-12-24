@@ -18,6 +18,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.selection.SelectionContainer
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.Forward
+import androidx.compose.material.icons.automirrored.filled.Reply
 import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.ContentCopy
 import androidx.compose.material.icons.filled.Delete
@@ -105,6 +106,7 @@ fun MessageBubble(
     batchSelectionMode: Boolean = false,
     batchSelected: Boolean = false,
     onToggleBatchSelect: (() -> Unit)? = null,
+    onReply: () -> Unit = {},
 ) {
     val spacing = LocalSpacing.current
     val outgoing = message.isOutgoing
@@ -160,6 +162,7 @@ fun MessageBubble(
                     onCopy = onCopy,
                     onShare = onShare,
                     onForward = onForward,
+                    onReply = onReply,
                     onDetails = onDetails,
                     onCopyOtp = onCopyOtp,
                     onDelete = onDelete,
@@ -213,6 +216,7 @@ private fun BubbleSurface(
     onCopy: () -> Unit,
     onShare: () -> Unit,
     onForward: () -> Unit,
+    onReply: () -> Unit,
     onDetails: () -> Unit,
     onCopyOtp: (String) -> Unit,
     onDelete: () -> Unit,
@@ -330,6 +334,10 @@ private fun BubbleSurface(
                 menuOpen = false
                 onForward()
             },
+            onReply = {
+                menuOpen = false
+                onReply()
+            },
             onSelect = {
                 menuOpen = false
                 onSelect()
@@ -361,6 +369,7 @@ private fun BubbleMenu(
     onCopy: () -> Unit,
     onShare: () -> Unit,
     onForward: () -> Unit,
+    onReply: () -> Unit,
     onSelect: () -> Unit,
     onDetails: () -> Unit,
     onToggleStar: () -> Unit,
@@ -376,6 +385,12 @@ private fun BubbleMenu(
             )
         }
         if (hasText) {
+            AppMenuItem(
+                text = stringResource(R.string.chat_message_menu_reply),
+                onClick = onReply,
+                icon = Icons.AutoMirrored.Filled.Reply,
+                modifier = Modifier.testTag("message_reply_action"),
+            )
             AppMenuItem(
                 text = stringResource(R.string.chat_message_menu_copy),
                 onClick = onCopy,

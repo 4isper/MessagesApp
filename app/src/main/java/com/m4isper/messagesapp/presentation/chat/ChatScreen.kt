@@ -103,6 +103,7 @@ import com.m4isper.messagesapp.domain.model.SendFailureReason
 import com.m4isper.messagesapp.domain.model.SimInfo
 import com.m4isper.messagesapp.presentation.chat.components.MessageBubble
 import com.m4isper.messagesapp.presentation.chat.components.MessageComposer
+import com.m4isper.messagesapp.presentation.chat.components.ReplyPreview
 import com.m4isper.messagesapp.presentation.chat.components.SimSelector
 import com.m4isper.messagesapp.presentation.common.Loadable
 import com.m4isper.messagesapp.presentation.common.contacts.addContact
@@ -213,6 +214,18 @@ fun ChatScreen(
             message.isOutgoing && message.status == MessageStatus.FAILED
         }
     val selectedMessages = messageList.filter { message -> message.stableKey in selectedKeys }
+    val replyPreview =
+        uiState.replyTo?.let { target ->
+            ReplyPreview(
+                sender =
+                    if (target.isOutgoing) {
+                        stringResource(R.string.chat_reply_self)
+                    } else {
+                        target.senderLabel.ifBlank { target.address }.displayLabel()
+                    },
+                text = target.body.ifBlank { stringResource(R.string.chat_mms_placeholder) },
+            )
+        }
     val clearBatchSelection = {
         selectionMode = false
         selectedKeys = emptySet()
@@ -350,6 +363,8 @@ fun ChatScreen(
                 subjectVisible = uiState.subjectVisible,
                 onSubjectChange = viewModel::onSubjectChange,
                 onHideSubject = viewModel::hideSubjectField,
+                replyTo = replyPreview,
+                onCancelReply = viewModel::cancelReply,
             )
         },
         snackbarHost = { SnackbarHost(snackbarHostState) },
@@ -391,6 +406,7 @@ fun ChatScreen(
                         onCopyOtp = onCopyOtp,
                         onShare = { message -> shareMessage(context, message.body) },
                         onForward = { message -> forwardMessage = message },
+                        onReply = viewModel::startReply,
                         onDelete = { pendingDelete = it },
                         onDetails = { detailMessage = it },
                         starredKeys = uiState.starredKeys,
@@ -564,6 +580,7 @@ private fun ChatContent(
     onCopyOtp: (String) -> Unit,
     onShare: (Message) -> Unit,
     onForward: (Message) -> Unit,
+    onReply: (Message) -> Unit,
     onDelete: (Message) -> Unit,
     onDetails: (Message) -> Unit,
     starredKeys: Set<String>,
@@ -602,6 +619,7 @@ private fun ChatContent(
                 onCopyOtp = onCopyOtp,
                 onShare = onShare,
                 onForward = onForward,
+                onReply = onReply,
                 onDelete = onDelete,
                 onDetails = onDetails,
                 starredKeys = starredKeys,
@@ -633,6 +651,8 @@ private fun ChatBottomBar(
     subjectVisible: Boolean,
     onSubjectChange: (String) -> Unit,
     onHideSubject: () -> Unit,
+    replyTo: ReplyPreview?,
+    onCancelReply: () -> Unit,
 ) {
     ReadingWidth {
         Column {
@@ -664,6 +684,8 @@ private fun ChatBottomBar(
                 subjectVisible = subjectVisible,
                 onSubjectChange = onSubjectChange,
                 onHideSubject = onHideSubject,
+                replyTo = replyTo,
+                onCancelReply = onCancelReply,
             )
         }
     }
@@ -1040,6 +1062,7 @@ private fun ChatTimelineList(
     onCopyOtp: (String) -> Unit,
     onShare: (Message) -> Unit,
     onForward: (Message) -> Unit,
+    onReply: (Message) -> Unit,
     onDelete: (Message) -> Unit,
     onDetails: (Message) -> Unit,
     starredKeys: Set<String>,
@@ -1194,6 +1217,7 @@ private fun ChatTimelineList(
                             onCopy = { onCopy(message) },
                             onShare = { onShare(message) },
                             onForward = { onForward(message) },
+                            onReply = { onReply(message) },
                             onDetails = { onDetails(message) },
                             onCopyOtp = onCopyOtp,
                             onDelete = { onDelete(message) },

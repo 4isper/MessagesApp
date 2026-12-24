@@ -662,4 +662,54 @@ class ChatViewModelTest {
             assertEquals("Позже", stored.body)
             assertEquals("", viewModel.uiState.value.draft)
         }
+
+    @Test
+    fun `reply prefixes the quoted original and clears after send`() =
+        runTest {
+            val original =
+                Message(
+                    id = 1L,
+                    threadId = 7L,
+                    address = "+79990001122",
+                    body = "Привет\nКак дела",
+                    timestampMillis = 1L,
+                    direction = MessageDirection.INCOMING,
+                    status = MessageStatus.RECEIVED,
+                    isRead = true,
+                )
+            messages.setMessages(7L, listOf(original))
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            viewModel.open(threadId = 7L, address = "+79990001122", title = "Контакт", contactId = null)
+            advanceUntilIdle()
+
+            viewModel.startReply(original)
+            assertEquals(original, viewModel.uiState.value.replyTo)
+            viewModel.onDraftChange("Отлично")
+            viewModel.send()
+            advanceUntilIdle()
+
+            assertEquals("> Привет\n> Как дела\nОтлично", sender.sent.single().body)
+            assertNull(viewModel.uiState.value.replyTo)
+            assertEquals("", viewModel.uiState.value.draft)
+        }
+
+    @Test
+    fun `cancel reply and opening another chat drop the reply target`() =
+        runTest {
+            val original = message(1, MessageStatus.RECEIVED, outgoing = false)
+            messages.setMessages(7L, listOf(original))
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            viewModel.open(threadId = 7L, address = "+79990001122", title = "Контакт", contactId = null)
+            advanceUntilIdle()
+
+            viewModel.startReply(original)
+            viewModel.cancelReply()
+            assertNull(viewModel.uiState.value.replyTo)
+
+            viewModel.startReply(original)
+            viewModel.open(threadId = 8L, address = "+79990003344", title = "Другой", contactId = null)
+            assertNull(viewModel.uiState.value.replyTo)
+        }
 }

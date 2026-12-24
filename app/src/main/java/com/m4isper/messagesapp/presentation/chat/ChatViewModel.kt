@@ -4,6 +4,7 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.m4isper.messagesapp.domain.conversations.draftKey
 import com.m4isper.messagesapp.domain.conversations.mergeDraftPrefill
+import com.m4isper.messagesapp.domain.conversations.quotedReplyBody
 import com.m4isper.messagesapp.domain.conversations.simKey
 import com.m4isper.messagesapp.domain.model.AppSettings
 import com.m4isper.messagesapp.domain.model.ChatTextSize
@@ -73,6 +74,53 @@ private data class ChatTarget(
     val extraAddresses: List<String> = emptyList(),
 )
 
+/** Сообщение, на которое отвечает пользователь: цель ответа и сборка текста с цитатой. */
+private class ChatReplyState {
+    val target = MutableStateFlow<Message?>(null)
+
+    fun start(message: Message) {
+        target.value = message
+    }
+
+    fun cancel() {
+        target.value = null
+    }
+
+    /** Текст к отправке: цитата исходного сообщения перед черновиком, если ответ выбран. */
+    fun bodyFor(draft: String): String = target.value?.let { quotedReplyBody(it.body, draft) } ?: draft
+}
+
+private data class ChatExtras(
+    val forwardTargets: List<ConversationSummary>,
+    val templates: List<String>,
+    val scheduled: List<ScheduledMessage>,
+    val replyTo: Message?,
+)
+
+/** Приводит параметры открытия чата к каноническому виду: без пустых адресов и дублей. */
+private fun chatTargetOf(
+    threadId: Long?,
+    address: String?,
+    title: String,
+    contactId: Long?,
+    extraAddresses: List<String>,
+): ChatTarget {
+    val normalizedThreadId = threadId?.takeIf { it > 0 }
+    val normalizedAddress = address?.trim()?.takeIf { it.isNotBlank() }
+    val extras =
+        extraAddresses
+            .map { it.trim() }
+            .filter { it.isNotBlank() && it != normalizedAddress }
+            .distinct()
+    return ChatTarget(
+        threadId = normalizedThreadId,
+        address = normalizedAddress,
+        title = title.takeIf { it.isNotBlank() } ?: address.orEmpty(),
+        contactId = contactId,
+        extraAddresses = extras,
+    )
+}
+
 private data class ComposerState(
     val draft: String = "",
     val attachments: List<MmsAttachmentDraft> = emptyList(),
@@ -139,6 +187,8 @@ data class ChatUiState(
     val subjectVisible: Boolean = false,
     /** Ключи сообщений, помеченных звёздочкой (`sms-<id>` / `mms-<id>`). */
     val starredKeys: Set<String> = emptySet(),
+    /** Сообщение, на которое пользователь отвечает цитатой; `null` — обычный ввод. */
+    val replyTo: Message? = null,
 )
 
 @OptIn(ExperimentalCoroutinesApi::class)
@@ -181,6 +231,7 @@ class ChatViewModel(
     private val forwardTargets = MutableStateFlow<List<ConversationSummary>>(emptyList())
     private val templates = MutableStateFlow<List<String>>(emptyList())
     private val scheduled = MutableStateFlow<List<ScheduledMessage>>(emptyList())
+    private val reply = ChatReplyState()
     private val starred = ChatStarredState(viewModelScope, observeStarredKeys, setMessageStarred)
     private val scheduledDrafts =
         ChatScheduledDraft(
@@ -300,14 +351,20 @@ class ChatViewModel(
                     starredKeys = starred,
                 )
             },
-            combine(forwardTargets, templates, scheduled) { targets, templateList, scheduledList ->
-                Triple(targets, templateList, scheduledList)
+            combine(
+                forwardTargets,
+                templates,
+                scheduled,
+                reply.target,
+            ) { targets, templateList, scheduledList, replyTarget ->
+                ChatExtras(targets, templateList, scheduledList, replyTarget)
             },
         ) { state, extras ->
             state.copy(
-                forwardTargets = extras.first,
-                templates = extras.second,
-                scheduled = extras.third,
+                forwardTargets = extras.forwardTargets,
+                templates = extras.templates,
+                scheduled = extras.scheduled,
+                replyTo = extras.replyTo,
             )
         }.stateIn(
             scope = viewModelScope,
@@ -328,27 +385,14 @@ class ChatViewModel(
         prefill: String? = null,
         extraAddresses: List<String> = emptyList(),
     ) {
-        val normalizedThreadId = threadId?.takeIf { it > 0 }
-        val normalizedAddress = address?.trim()?.takeIf { it.isNotBlank() }
-        val extras =
-            extraAddresses
-                .map { it.trim() }
-                .filter { it.isNotBlank() && it != normalizedAddress }
-                .distinct()
-        val next =
-            ChatTarget(
-                threadId = normalizedThreadId,
-                address = normalizedAddress,
-                title = title.takeIf { it.isNotBlank() } ?: address.orEmpty(),
-                contactId = contactId,
-                extraAddresses = extras,
-            )
+        val next = chatTargetOf(threadId, address, title, contactId, extraAddresses)
         if (target.value == next) {
             applyPrefill(next, prefill)
             return
         }
         target.value = next
         event.value = null
+        reply.cancel()
         composerDraft.clearAll()
         chosenSimId.value = null
         primeTarget(next, prefill)
@@ -379,6 +423,11 @@ class ChatViewModel(
             }
         }
     }
+
+    /** Начинает ответ на сообщение: при отправке его текст попадёт в цитату. */
+    fun startReply(message: Message) = reply.start(message)
+
+    fun cancelReply() = reply.cancel()
 
     fun onDraftChange(value: String) {
         composerDraft.setDraft(value)
@@ -434,7 +483,8 @@ class ChatViewModel(
             val key = draftKey(current.threadId, address)
             val chosenSim = chosenSimId.value
             val effectiveSim = resolveEffectiveSim(chosenSim, settings.value.defaultSimId, sims.value)
-            val outcome = dispatchDraft(current, address, composerDraft.draft.value, files, title, effectiveSim)
+            val body = reply.bodyFor(composerDraft.draft.value)
+            val outcome = dispatchDraft(current, address, body, files, title, effectiveSim)
             applySendOutcome(current, address, key, chosenSim, outcome.firstQueued)
             if (outcome.rejection != null) event.value = ChatEvent.SendFailed(outcome.rejection)
             isSending.value = false
@@ -494,6 +544,7 @@ class ChatViewModel(
         queued: SendMessageResult.Queued?,
     ) {
         if (queued == null) return
+        reply.cancel()
         composerDraft.clearAll()
         clearDraft(key)
         if (target.value?.threadId == null) {

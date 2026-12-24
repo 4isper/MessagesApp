@@ -18,6 +18,7 @@ import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.Reply
 import androidx.compose.material.icons.automirrored.filled.Send
 import androidx.compose.material.icons.filled.AttachFile
 import androidx.compose.material.icons.filled.Close
@@ -41,6 +42,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.text.input.KeyboardCapitalization
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.domain.model.MmsAttachmentDraft
@@ -71,6 +73,8 @@ fun MessageComposer(
     subjectVisible: Boolean = false,
     onSubjectChange: (String) -> Unit = {},
     onHideSubject: (() -> Unit)? = null,
+    replyTo: ReplyPreview? = null,
+    onCancelReply: (() -> Unit)? = null,
 ) {
     val spacing = LocalSpacing.current
     Surface(
@@ -83,6 +87,9 @@ fun MessageComposer(
                     WindowInsets.ime.union(WindowInsets.navigationBars).only(WindowInsetsSides.Bottom),
                 ),
         ) {
+            if (replyTo != null) {
+                ReplyStrip(replyTo = replyTo, onCancel = onCancelReply)
+            }
             if (attachments.isNotEmpty()) {
                 DraftAttachmentStrip(attachments = attachments, onRemove = onRemoveAttachment)
             }
@@ -108,6 +115,64 @@ fun MessageComposer(
             )
             if (attachments.isEmpty() && subject.isBlank() && draft.isNotBlank()) {
                 SmsCounterLine(draft = draft)
+            }
+        }
+    }
+}
+
+/** Сообщение, на которое пользователь отвечает: имя автора и начало текста. */
+data class ReplyPreview(
+    val sender: String,
+    val text: String,
+)
+
+/** Полоса ответа над полем ввода: автор, цитата и крестик отмены. */
+@Composable
+private fun ReplyStrip(
+    replyTo: ReplyPreview,
+    onCancel: (() -> Unit)?,
+) {
+    val spacing = LocalSpacing.current
+    Row(
+        modifier =
+            Modifier
+                .fillMaxWidth()
+                .padding(start = spacing.m, end = spacing.xs, top = spacing.xs),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Icon(
+            imageVector = Icons.AutoMirrored.Filled.Reply,
+            contentDescription = null,
+            tint = MaterialTheme.colorScheme.primary,
+            modifier = Modifier.size(REPLY_ICON_SIZE),
+        )
+        Spacer(modifier = Modifier.width(spacing.s))
+        Column(modifier = Modifier.weight(1f)) {
+            Text(
+                text = replyTo.sender,
+                style = MaterialTheme.typography.labelMedium,
+                color = MaterialTheme.colorScheme.primary,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis,
+            )
+            Text(
+                text = replyTo.text,
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis,
+                modifier = Modifier.testTag("chat_reply_preview"),
+            )
+        }
+        if (onCancel != null) {
+            IconButton(
+                onClick = onCancel,
+                modifier = Modifier.size(ACTION_BUTTON_SIZE).testTag("chat_reply_cancel"),
+            ) {
+                Icon(
+                    imageVector = Icons.Filled.Close,
+                    contentDescription = stringResource(R.string.chat_reply_cancel),
+                )
             }
         }
     }
@@ -274,3 +339,4 @@ private fun SmsCounterLine(draft: String) {
 private const val MAX_INPUT_LINES = 5
 private val SEND_BUTTON_SIZE = 52.dp
 private val ACTION_BUTTON_SIZE = 40.dp
+private val REPLY_ICON_SIZE = 18.dp
