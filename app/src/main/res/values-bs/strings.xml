@@ -269,7 +269,7 @@
     <string name="import_confirm_text">Poruke iz datoteke će biti dodane u SMS aplikaciju. Postojeće poruke ostaju netaknute, a duplikati se preskaču.</string>
     <string name="import_confirm_action">Uvoz</string>
     <string name="import_result_title">Uvoz je završen</string>
-    <string name="import_result_summary">Dodano: %1$d
+    <string name="import_result_summary">Added: %1$d\nAlready existed: %2$d\nSkipped (invalid): %3$d\nNot written: %4$d</string>
 Već postojalo: %2$d
 Preskočeno (MMS ili nevažeći): %3$d
 Nije napisano: %4$d</string>

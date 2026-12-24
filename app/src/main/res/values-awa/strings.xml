@@ -269,7 +269,7 @@
     <string name="import_confirm_text">फ़ाइल से संदेश एसएमएस ऐप मा जोड़ा जइहैं। मौजूदा संदेश अछूते रहत हैं अऊर डुप्लिकेट छोड़ दीन जात हैं।</string>
     <string name="import_confirm_action">आयात</string>
     <string name="import_result_title">आयात पूरा होइगा</string>
-    <string name="import_result_summary">जोड़ा गा: %1$d
+    <string name="import_result_summary">Added: %1$d\nAlready existed: %2$d\nSkipped (invalid): %3$d\nNot written: %4$d</string>
 पहिले से मौजूद है: %2$d
 छोड़ा गा (एमएमएस या अमान्य): %3$d
 नाहीं लिखा: %4$d</string>

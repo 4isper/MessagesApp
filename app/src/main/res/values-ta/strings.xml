@@ -269,7 +269,7 @@
     <string name="import_confirm_text">கோப்பிலிருந்து வரும் செய்திகள் SMS பயன்பாட்டில் சேர்க்கப்படும். ஏற்கனவே உள்ள செய்திகள் தொடப்படாமல் இருக்கும் மற்றும் நகல்கள் தவிர்க்கப்படும்.</string>
     <string name="import_confirm_action">இறக்குமதி</string>
     <string name="import_result_title">இறக்குமதி முடிந்தது</string>
-    <string name="import_result_summary">சேர்க்கப்பட்டது: %1$d
+    <string name="import_result_summary">Added: %1$d\nAlready existed: %2$d\nSkipped (invalid): %3$d\nNot written: %4$d</string>
 ஏற்கனவே உள்ளது: %2$d
 தவிர்க்கப்பட்டது (MMS அல்லது தவறானது): %3$d
 எழுதப்படவில்லை: %4$d</string>

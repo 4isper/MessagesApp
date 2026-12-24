@@ -4,6 +4,7 @@ import android.content.ContentResolver
 import android.content.ContentValues
 import android.content.Context
 import android.util.Log
+import com.m4isper.messagesapp.data.mms.MmsBackupImporter
 import com.m4isper.messagesapp.domain.model.BackupMessage
 import com.m4isper.messagesapp.domain.model.ImportWriteResult
 import dev.zacsweers.metro.AppScope
@@ -13,9 +14,10 @@ import dev.zacsweers.metro.SingleIn
 private enum class ImportOutcome { IMPORTED, DUPLICATE, FAILED }
 
 /**
- * Импорт SMS из локального бэкапа: входящие кладутся как INBOX, исходящие —
+ * Импорт SMS и MMS из локального бэкапа: входящие кладутся как INBOX, исходящие —
  * как SENT с тем же временем. Уже существующие записи (адрес + время + текст +
  * направление) пропускаются, поэтому повторный импорт файла идемпотентен.
+ * MMS восстанавливаются вместе с текстом и вложениями из base64.
  */
 @Inject
 @SingleIn(AppScope::class)
@@ -23,6 +25,7 @@ class SmsImportDataSource(
     context: Context,
 ) {
     private val resolver: ContentResolver = context.contentResolver
+    private val mmsImporter = MmsBackupImporter(context)
 
     fun importMessages(messages: List<BackupMessage>): ImportWriteResult {
         val existing = existingFingerprints()
@@ -43,10 +46,15 @@ class SmsImportDataSource(
         message: BackupMessage,
         existing: MutableSet<String>,
     ): ImportOutcome {
-        val key = fingerprint(message.address, message.timestampMillis, message.outgoing, message.body)
+        val key =
+            if (message.isMms) {
+                mmsImporter.fingerprint(message)
+            } else {
+                fingerprint(message.address, message.timestampMillis, message.outgoing, message.body)
+            }
         return when {
-            message.isMms -> ImportOutcome.FAILED
             !existing.add(key) -> ImportOutcome.DUPLICATE
+            message.isMms -> if (mmsImporter.insert(message)) ImportOutcome.IMPORTED else ImportOutcome.FAILED
             insertImported(message) -> ImportOutcome.IMPORTED
             else -> ImportOutcome.FAILED
         }
@@ -78,6 +86,7 @@ class SmsImportDataSource(
         } catch (e: IllegalArgumentException) {
             Log.w(TAG, "SMS table is unavailable for import dedupe", e)
         }
+        keys += mmsImporter.existingFingerprints()
         return keys
     }
 

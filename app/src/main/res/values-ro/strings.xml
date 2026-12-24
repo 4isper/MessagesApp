@@ -269,7 +269,7 @@
     <string name="import_confirm_text">Mesajele din fișier vor fi adăugate în aplicația SMS. Mesajele existente rămân neatinse, iar duplicatele sunt omise.</string>
     <string name="import_confirm_action">Import</string>
     <string name="import_result_title">Import finalizat</string>
-    <string name="import_result_summary">Adăugat: %1$d
+    <string name="import_result_summary">Added: %1$d\nAlready existed: %2$d\nSkipped (invalid): %3$d\nNot written: %4$d</string>
 A existat deja: %2$d
 Omis (MMS sau nevalid): %3$d
 Nu este scris: %4$d</string>

@@ -269,7 +269,7 @@
     <string name="import_confirm_text">Messages from the file will be added to the SMS app. Existing messages stay untouched and duplicates are skipped.</string>
     <string name="import_confirm_action">Import</string>
     <string name="import_result_title">Import complete</string>
-    <string name="import_result_summary">Added: %1$d\nAlready existed: %2$d\nSkipped (MMS or invalid): %3$d\nNot written: %4$d</string>
+    <string name="import_result_summary">Added: %1$d\nAlready existed: %2$d\nSkipped (invalid): %3$d\nNot written: %4$d</string>
     <string name="import_unrecognized">Couldn\'t recognize this file. Choose a JSON export or an SMS Backup &amp; Restore XML file.</string>
     <string name="import_read_failed">Couldn\'t read the selected file</string>
     <string name="dialog_ok">OK</string>

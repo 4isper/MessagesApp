@@ -269,7 +269,7 @@
     <string name="import_confirm_text">ファイルのメッセージが SMS アプリに追加されます。既存のメッセージは変更されず、重複したメッセージはスキップされます。</string>
     <string name="import_confirm_action">輸入</string>
     <string name="import_result_title">インポートが完了しました</string>
-    <string name="import_result_summary">追加: %1$d
+    <string name="import_result_summary">Added: %1$d\nAlready existed: %2$d\nSkipped (invalid): %3$d\nNot written: %4$d</string>
 すでに存在します: %2$d
 スキップされました (MMS または無効): %3$d
 書き込まれていません: %4$d</string>

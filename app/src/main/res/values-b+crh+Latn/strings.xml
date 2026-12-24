@@ -269,7 +269,7 @@
     <string name="import_confirm_text">Fayldan kelgen haberler SMS-ilâvege qoşulacaq. Mevcut haberler toqunmayıp qalalar ve dublikatı atılıp taşlana.</string>
     <string name="import_confirm_action">Ital</string>
     <string name="import_result_title">İmport bitti</string>
-    <string name="import_result_summary">Qoşuldı: %1$d
+    <string name="import_result_summary">Added: %1$d\nAlready existed: %2$d\nSkipped (invalid): %3$d\nNot written: %4$d</string>
 Endi bar edi: %2$d
 Atılğan (MMS ya da doğru degil): %3$d
 Yazılmağan: %4$d</string>

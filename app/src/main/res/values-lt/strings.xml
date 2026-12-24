@@ -269,7 +269,7 @@
     <string name="import_confirm_text">Pranešimai iš failo bus įtraukti į SMS programėlę. Esami pranešimai lieka nepaliesti, o dublikatai praleidžiami.</string>
     <string name="import_confirm_action">Importuoti</string>
     <string name="import_result_title">Importavimas baigtas</string>
-    <string name="import_result_summary">Pridėta: %1$d
+    <string name="import_result_summary">Added: %1$d\nAlready existed: %2$d\nSkipped (invalid): %3$d\nNot written: %4$d</string>
 Jau egzistavo: %2$d
 Praleista (MMS arba netinkama): %3$d
 Neparašyta: %4$d</string>

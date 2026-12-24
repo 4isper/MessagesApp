@@ -269,7 +269,7 @@
     <string name="import_confirm_text">Mesazhet nga skedari do të shtohen në aplikacionin SMS. Mesazhet ekzistuese mbeten të paprekura dhe dublikatat anashkalohen.</string>
     <string name="import_confirm_action">Importi</string>
     <string name="import_result_title">Importi përfundoi</string>
-    <string name="import_result_summary">Shtuar: %1$d
+    <string name="import_result_summary">Added: %1$d\nAlready existed: %2$d\nSkipped (invalid): %3$d\nNot written: %4$d</string>
 Ka ekzistuar tashmë: %2$d
 U anashkalua (MMS ose e pavlefshme): %3$d
 Nuk është shkruar: %4$d</string>

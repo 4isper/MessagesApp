@@ -269,7 +269,7 @@
     <string name="import_confirm_text">ফাইল থেকে বার্তা SMS অ্যাপে যোগ করা হবে। বিদ্যমান বার্তাগুলি অস্পর্শিত থাকে এবং সদৃশগুলি এড়িয়ে যায়৷</string>
     <string name="import_confirm_action">আমদানি</string>
     <string name="import_result_title">আমদানি সম্পূর্ণ</string>
-    <string name="import_result_summary">যোগ করা হয়েছে: %1$d
+    <string name="import_result_summary">Added: %1$d\nAlready existed: %2$d\nSkipped (invalid): %3$d\nNot written: %4$d</string>
 ইতিমধ্যেই বিদ্যমান: %2$d৷
 এড়িয়ে যাওয়া (MMS বা অবৈধ): %3$d
 লেখা হয়নি: %4$d</string>

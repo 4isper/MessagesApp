@@ -1,5 +1,6 @@
 package com.m4isper.messagesapp.domain.backup
 
+import com.m4isper.messagesapp.domain.model.BackupAttachment
 import com.m4isper.messagesapp.domain.model.BackupFormat
 import com.m4isper.messagesapp.domain.model.BackupMessage
 import com.m4isper.messagesapp.domain.model.ParsedBackup
@@ -17,7 +18,7 @@ internal fun readJsonBackup(text: String): ParsedBackup? {
     return ParsedBackup(BackupFormat.JSON, messages, skipped)
 }
 
-/** Одно сообщение из массива `messages`; `null` — повреждённая запись или MMS (их не импортируем). */
+/** Одно сообщение из массива `messages`; `null` — повреждённая запись. */
 private fun backupMessageOf(value: JsonValue): BackupMessage? {
     val fields = (value as? JsonValue.Obj)?.fields
     val isMms = (fields?.get("mms") as? JsonValue.Bool)?.value == true
@@ -28,18 +29,38 @@ private fun backupMessageOf(value: JsonValue): BackupMessage? {
     val read = (fields?.get("read") as? JsonValue.Bool)?.value
     val hasCore = address.isNotBlank() && body != null && timestamp != null && timestamp > 0
     val hasFlags = outgoing != null && read != null
-    val valid = !isMms && hasCore && hasFlags
-    return if (valid) {
+    return if (hasCore && hasFlags) {
         BackupMessage(
             address = address,
             body = requireNotNull(body),
             timestampMillis = requireNotNull(timestamp),
             outgoing = requireNotNull(outgoing),
             read = requireNotNull(read),
+            isMms = isMms,
+            attachments = if (isMms) attachmentsOf(fields) else emptyList(),
         )
     } else {
         null
     }
+}
+
+/** Вложения MMS из массива `attachments`; записи без типа содержимого отбрасываются. */
+private fun attachmentsOf(fields: Map<String, JsonValue>?): List<BackupAttachment> {
+    val items = (fields?.get("attachments") as? JsonValue.Arr)?.items ?: return emptyList()
+    val attachments = mutableListOf<BackupAttachment>()
+    for (item in items) {
+        val attachmentFields = (item as? JsonValue.Obj)?.fields
+        val contentType = (attachmentFields?.get("contentType") as? JsonValue.Str)?.value?.trim().orEmpty()
+        if (contentType.isNotEmpty()) {
+            attachments +=
+                BackupAttachment(
+                    contentType = contentType,
+                    fileName = (attachmentFields?.get("name") as? JsonValue.Str)?.value.orEmpty(),
+                    dataBase64 = (attachmentFields?.get("data") as? JsonValue.Str)?.value,
+                )
+        }
+    }
+    return attachments
 }
 
 /** Минимальные JSON-значения: нужны только для чтения собственного экспорта. */

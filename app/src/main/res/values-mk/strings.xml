@@ -269,7 +269,7 @@
     <string name="import_confirm_text">Пораките од датотеката ќе се додадат во апликацијата за СМС. Постојните пораки остануваат недопрени, а дупликатите се прескокнуваат.</string>
     <string name="import_confirm_action">Увоз</string>
     <string name="import_result_title">Увозот е завршен</string>
-    <string name="import_result_summary">Додадено: %1$d
+    <string name="import_result_summary">Added: %1$d\nAlready existed: %2$d\nSkipped (invalid): %3$d\nNot written: %4$d</string>
 Веќе постоеше: %2$d
 Прескокнати (MMS или неважечки): %3$d
 Не е напишано: %4$d</string>

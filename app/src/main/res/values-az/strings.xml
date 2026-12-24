@@ -269,7 +269,7 @@
     <string name="import_confirm_text">Fayldan mesajlar SMS proqramına əlavə olunacaq. Mövcud mesajlara toxunulmaz qalır və dublikatlar atlanır.</string>
     <string name="import_confirm_action">İdxal</string>
     <string name="import_result_title">İdxal tamamlandı</string>
-    <string name="import_result_summary">Əlavə edilib: %1$d
+    <string name="import_result_summary">Added: %1$d\nAlready existed: %2$d\nSkipped (invalid): %3$d\nNot written: %4$d</string>
 Artıq mövcud idi: %2$d
 Atlandı (MMS və ya etibarsız): %3$d
 Yazılmayıb: %4$d</string>

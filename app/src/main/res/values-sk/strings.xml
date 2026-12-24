@@ -269,7 +269,7 @@
     <string name="import_confirm_text">Správy zo súboru sa pridajú do aplikácie SMS. Existujúce správy zostanú nedotknuté a duplikáty sa preskočia.</string>
     <string name="import_confirm_action">Importovať</string>
     <string name="import_result_title">Import dokončený</string>
-    <string name="import_result_summary">Pridané: %1$d
+    <string name="import_result_summary">Added: %1$d\nAlready existed: %2$d\nSkipped (invalid): %3$d\nNot written: %4$d</string>
 Už existuje: %2$d
 Preskočené (MMS alebo neplatná): %3$d
 Nezapísané: %4$d</string>

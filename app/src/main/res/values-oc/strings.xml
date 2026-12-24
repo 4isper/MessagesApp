@@ -269,7 +269,7 @@
     <string name="import_confirm_text">Los messatges del fichièr seràn aponduts a l\'aplicacion SMS. Los messatges existents demòran intactes e los dobles son sautats.</string>
     <string name="import_confirm_action">Importar</string>
     <string name="import_result_title">Importacion completa</string>
-    <string name="import_result_summary">Ajustat : %1$d
+    <string name="import_result_summary">Added: %1$d\nAlready existed: %2$d\nSkipped (invalid): %3$d\nNot written: %4$d</string>
 Existís ja : %2$d
 Sautat (MMS o pas valid) : %3$d
 Pas escrich : %4$d</string>

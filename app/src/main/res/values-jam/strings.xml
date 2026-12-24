@@ -269,7 +269,7 @@
     <string name="import_confirm_text">Messages fram di file ago be added to di SMS app. Existing messages stay untouched an duplicates are skipped.</string>
     <string name="import_confirm_action">Import</string>
     <string name="import_result_title">Import complete</string>
-    <string name="import_result_summary">Added: %1$d
+    <string name="import_result_summary">Added: %1$d\nAlready existed: %2$d\nSkipped (invalid): %3$d\nNot written: %4$d</string>
 Already existed: %2$d
 Skipped (MMS or invalid): %3$d
 No written: %4$d</string>

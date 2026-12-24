@@ -269,7 +269,7 @@
     <string name="import_confirm_text">Skilaboðum úr skránni verður bætt við SMS appið. Núverandi skilaboð eru ósnert og afritum er sleppt.</string>
     <string name="import_confirm_action">Innflutningur</string>
     <string name="import_result_title">Innflutningi lokið</string>
-    <string name="import_result_summary">Bætt við: %1$d
+    <string name="import_result_summary">Added: %1$d\nAlready existed: %2$d\nSkipped (invalid): %3$d\nNot written: %4$d</string>
 Var þegar til: %2$d
 Sleppt (MMS eða ógilt): %3$d
 Ekki skrifað: %4$d</string>

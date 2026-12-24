@@ -269,7 +269,7 @@
     <string name="import_confirm_text">Ziņojumi no faila tiks pievienoti SMS lietotnei. Esošie ziņojumi paliek neskarti, un dublikāti tiek izlaisti.</string>
     <string name="import_confirm_action">Importēt</string>
     <string name="import_result_title">Importēšana ir pabeigta</string>
-    <string name="import_result_summary">Pievienots: %1$d
+    <string name="import_result_summary">Added: %1$d\nAlready existed: %2$d\nSkipped (invalid): %3$d\nNot written: %4$d</string>
 Jau pastāvēja: %2$d
 Izlaists (MMS vai nederīgs): %3$d
 Nav rakstīts: %4$d</string>

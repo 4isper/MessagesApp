@@ -269,7 +269,7 @@
     <string name="import_confirm_text">Dosyadaki mesajlar SMS uygulamasına eklenecektir. Mevcut iletilere dokunulmaz ve kopyalar atlanır.</string>
     <string name="import_confirm_action">İçe aktarmak</string>
     <string name="import_result_title">İçe aktarma tamamlandı</string>
-    <string name="import_result_summary">Eklendi: %1$d
+    <string name="import_result_summary">Added: %1$d\nAlready existed: %2$d\nSkipped (invalid): %3$d\nNot written: %4$d</string>
 Zaten mevcut: %2$d
 Atlandı (MMS veya geçersiz): %3$d
 Yazılı değil: %4$d</string>

@@ -2,6 +2,7 @@ package com.m4isper.messagesapp.domain
 
 import com.m4isper.messagesapp.domain.backup.parseBackupFile
 import com.m4isper.messagesapp.domain.backup.unescapeXml
+import com.m4isper.messagesapp.domain.model.BackupAttachment
 import com.m4isper.messagesapp.domain.model.BackupFormat
 import com.m4isper.messagesapp.domain.model.BackupImportResult
 import com.m4isper.messagesapp.domain.model.BackupMessage
@@ -65,7 +66,7 @@ class BackupImportTest {
     }
 
     @Test
-    fun `json skips mms and malformed messages`() {
+    fun `json imports mms and skips malformed messages`() {
         val json =
             """
             {"version":1,"messages":[
@@ -78,9 +79,58 @@ class BackupImportTest {
 
         val parsed = requireNotNull(parseBackupFile(json))
 
-        assertEquals(1, parsed.messages.size)
-        assertEquals("ok", parsed.messages.single().body)
-        assertEquals(3, parsed.skipped)
+        assertEquals(2, parsed.messages.size)
+        assertEquals("ok", parsed.messages[0].body)
+        val mms = parsed.messages[1]
+        assertTrue(mms.isMms)
+        assertEquals("media", mms.body)
+        assertTrue(mms.attachments.isEmpty())
+        assertEquals(2, parsed.skipped)
+    }
+
+    @Test
+    fun `mms with attachments round trips through parser`() {
+        val source =
+            listOf(
+                BackupMessage(
+                    address = "+79990003344",
+                    body = "Фото\nСмотри",
+                    timestampMillis = 1_700_000_000_000L,
+                    outgoing = false,
+                    read = true,
+                    isMms = true,
+                    attachments =
+                        listOf(
+                            BackupAttachment("image/jpeg", "photo.jpg", dataBase64 = "AQID"),
+                            BackupAttachment("audio/amr", ""),
+                        ),
+                ),
+            )
+
+        val parsed = requireNotNull(parseBackupFile(buildBackupJson(source, 42L)))
+
+        assertEquals(source, parsed.messages)
+        assertEquals(0, parsed.skipped)
+    }
+
+    @Test
+    fun `malformed attachment entries are dropped but the mms stays`() {
+        val json =
+            """
+            {"version":1,"messages":[
+              {"address":"+79001112233","body":"media","timestampMillis":2000,"outgoing":false,"read":true,
+               "mms":true,"attachments":[{"name":"no-type.jpg"},{"contentType":"image/jpeg","name":"ok.jpg"},
+               {"contentType":"audio/amr","data":"AQID"},"oops"]}
+            ]}
+            """.trimIndent()
+
+        val parsed = requireNotNull(parseBackupFile(json))
+
+        val attachments = parsed.messages.single().attachments
+        assertEquals(2, attachments.size)
+        assertEquals(BackupAttachment("image/jpeg", "ok.jpg", dataBase64 = null), attachments[0])
+        assertEquals(BackupAttachment("audio/amr", "", dataBase64 = "AQID"), attachments[1])
+        assertEquals(0, parsed.skipped)
     }
 
     @Test
@@ -164,9 +214,9 @@ class BackupImportTest {
 
             val result = useCase(json)
 
-            assertEquals(2, repository.imported?.size)
+            assertEquals(3, repository.imported?.size)
             assertEquals(
-                BackupImportResult(BackupFormat.JSON, imported = 2, duplicates = 1, skipped = 1, failed = 0),
+                BackupImportResult(BackupFormat.JSON, imported = 2, duplicates = 1, skipped = 0, failed = 0),
                 result,
             )
         }

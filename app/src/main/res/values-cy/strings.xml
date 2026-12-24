@@ -269,7 +269,7 @@
     <string name="import_confirm_text">Bydd negeseuon o\'r ffeil yn cael eu hychwanegu at yr app SMS. Mae negeseuon presennol yn aros heb eu cyffwrdd ac mae copïau dyblyg yn cael eu hepgor.</string>
     <string name="import_confirm_action">Mewnforio</string>
     <string name="import_result_title">Mewnforio wedi\'i gwblhau</string>
-    <string name="import_result_summary">Ychwanegwyd: %1$d
+    <string name="import_result_summary">Added: %1$d\nAlready existed: %2$d\nSkipped (invalid): %3$d\nNot written: %4$d</string>
 Yn bodoli eisoes: %2$d
 Wedi\'i hepgor (MMS neu annilys): %3$d
 Heb ei ysgrifennu: %4$d</string>

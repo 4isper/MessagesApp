@@ -269,7 +269,7 @@
     <string name="import_confirm_text">फाइलमधील संदेश SMS ॲपमध्ये जोडले जातील. विद्यमान संदेश अस्पर्शित राहतात आणि डुप्लिकेट वगळले जातात.</string>
     <string name="import_confirm_action">आयात करा</string>
     <string name="import_result_title">आयात पूर्ण</string>
-    <string name="import_result_summary">जोडले: %1$d
+    <string name="import_result_summary">Added: %1$d\nAlready existed: %2$d\nSkipped (invalid): %3$d\nNot written: %4$d</string>
 आधीपासून अस्तित्वात आहे: %2$d
 वगळले (MMS किंवा अवैध): %3$d
 लिहिलेले नाही: %4$d</string>

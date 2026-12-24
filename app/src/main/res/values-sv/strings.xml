@@ -269,7 +269,7 @@
     <string name="import_confirm_text">Meddelanden från filen kommer att läggas till i SMS-appen. Befintliga meddelanden förblir orörda och dubbletter hoppas över.</string>
     <string name="import_confirm_action">Importera</string>
     <string name="import_result_title">Importen slutförd</string>
-    <string name="import_result_summary">Tillagd: %1$d
+    <string name="import_result_summary">Added: %1$d\nAlready existed: %2$d\nSkipped (invalid): %3$d\nNot written: %4$d</string>
 Fanns redan: %2$d
 Hoppat över (MMS eller ogiltigt): %3$d
 Ej skrivet: %4$d</string>

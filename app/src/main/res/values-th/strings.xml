@@ -269,7 +269,7 @@
     <string name="import_confirm_text">ข้อความจากไฟล์จะถูกเพิ่มลงในแอป SMS ข้อความที่มีอยู่จะไม่ถูกแตะต้องและข้อความที่ซ้ำกันจะถูกข้ามไป</string>
     <string name="import_confirm_action">นำเข้า</string>
     <string name="import_result_title">นำเข้าเสร็จสมบูรณ์</string>
-    <string name="import_result_summary">เพิ่มแล้ว: %1$d
+    <string name="import_result_summary">Added: %1$d\nAlready existed: %2$d\nSkipped (invalid): %3$d\nNot written: %4$d</string>
 มีอยู่แล้ว: %2$d
 ข้าม (MMS หรือไม่ถูกต้อง): %3$d
 ไม่ได้เขียน: %4$d</string>

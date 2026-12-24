@@ -269,7 +269,7 @@
     <string name="import_confirm_text">Τα μηνύματα από το αρχείο θα προστεθούν στην εφαρμογή SMS. Τα υπάρχοντα μηνύματα παραμένουν ανέγγιχτα και τα διπλότυπα παραλείπονται.</string>
     <string name="import_confirm_action">Εισαγωγή</string>
     <string name="import_result_title">Η εισαγωγή ολοκληρώθηκε</string>
-    <string name="import_result_summary">Προστέθηκε: %1$d
+    <string name="import_result_summary">Added: %1$d\nAlready existed: %2$d\nSkipped (invalid): %3$d\nNot written: %4$d</string>
 Υπήρχε ήδη: %2$d
 Παράβλεψη (MMS ή μη έγκυρο): %3$d
 Δεν γράφτηκε: %4$d</string>

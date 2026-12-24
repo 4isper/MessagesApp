@@ -269,7 +269,7 @@
     <string name="import_confirm_text">Сообщения из файла будут добавлены в SMS-приложение. Существующие сообщения не изменятся, дубли пропускаются.</string>
     <string name="import_confirm_action">Импортировать</string>
     <string name="import_result_title">Импорт завершён</string>
-    <string name="import_result_summary">Добавлено: %1$d\nУже были: %2$d\nПропущено (MMS или повреждённые): %3$d\nНе удалось записать: %4$d</string>
+    <string name="import_result_summary">Добавлено: %1$d\nУже были: %2$d\nПропущено (повреждённые): %3$d\nНе удалось записать: %4$d</string>
     <string name="import_unrecognized">Не удалось распознать файл. Выберите JSON-экспорт или XML SMS Backup &amp; Restore.</string>
     <string name="import_read_failed">Не удалось прочитать выбранный файл</string>
     <string name="dialog_ok">ОК</string>

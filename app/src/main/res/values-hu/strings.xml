@@ -269,7 +269,7 @@
     <string name="import_confirm_text">A fájlból származó üzenetek hozzáadódnak az SMS alkalmazáshoz. A meglévő üzenetek érintetlenek maradnak, a másolatok pedig kimaradnak.</string>
     <string name="import_confirm_action">Importálás</string>
     <string name="import_result_title">Az importálás befejeződött</string>
-    <string name="import_result_summary">Hozzáadva: %1$d
+    <string name="import_result_summary">Added: %1$d\nAlready existed: %2$d\nSkipped (invalid): %3$d\nNot written: %4$d</string>
 Már létezett: %2$d
 Kihagyva (MMS vagy érvénytelen): %3$d
 Nincs írva: %4$d</string>

@@ -269,7 +269,7 @@
     <string name="import_confirm_text">फाइलबाट सन्देशहरू SMS एपमा थपिने छन्। अवस्थित सन्देशहरू अछुतो रहन्छन् र नक्कलहरू छोडिन्छन्।</string>
     <string name="import_confirm_action">आयात गर्नुहोस्</string>
     <string name="import_result_title">आयात पूरा भयो</string>
-    <string name="import_result_summary">थपियो: %1$d
+    <string name="import_result_summary">Added: %1$d\nAlready existed: %2$d\nSkipped (invalid): %3$d\nNot written: %4$d</string>
 पहिले नै अवस्थित छ: %2$d
 छोडियो (MMS वा अमान्य): %3$d
 लेखिएको छैन: %4$d</string>

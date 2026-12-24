@@ -269,7 +269,7 @@
     <string name="import_confirm_text">Wiadomości z pliku zostaną dodane do aplikacji SMS. Istniejące wiadomości pozostają niezmienione, a duplikaty są pomijane.</string>
     <string name="import_confirm_action">Import</string>
     <string name="import_result_title">Import zakończony</string>
-    <string name="import_result_summary">Dodano: %1$d
+    <string name="import_result_summary">Added: %1$d\nAlready existed: %2$d\nSkipped (invalid): %3$d\nNot written: %4$d</string>
 Już istnieje: %2$d
 Pominięte (MMS lub nieprawidłowy): %3$d
 Nie zapisano: %4$d</string>

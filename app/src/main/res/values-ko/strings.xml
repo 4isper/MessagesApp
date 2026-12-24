@@ -269,7 +269,7 @@
     <string name="import_confirm_text">파일의 메시지가 SMS 앱에 추가됩니다. 기존 메시지는 그대로 유지되며 중복 메시지는 건너뜁니다.</string>
     <string name="import_confirm_action">수입</string>
     <string name="import_result_title">가져오기 완료</string>
-    <string name="import_result_summary">추가됨: %1$d
+    <string name="import_result_summary">Added: %1$d\nAlready existed: %2$d\nSkipped (invalid): %3$d\nNot written: %4$d</string>
 이미 존재함: %2$d
 건너뛰었습니다(MMS 또는 유효하지 않음): %3$d
 작성되지 않음: %4$d</string>

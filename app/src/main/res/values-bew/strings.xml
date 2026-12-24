@@ -269,7 +269,7 @@
     <string name="import_confirm_text">Pesan dari file bakal ditambahin ke aplikasi SMS. Pesan yang ada tetep kagak disentuh dan duplikat dilewatin.</string>
     <string name="import_confirm_action">Didatengin</string>
     <string name="import_result_title">Impor lengkap</string>
-    <string name="import_result_summary">Ditambahin: %1$d
+    <string name="import_result_summary">Added: %1$d\nAlready existed: %2$d\nSkipped (invalid): %3$d\nNot written: %4$d</string>
 Udah ada: %2$d
 Dilewatin (MMS atau kagak valid): %3$d
 Kagak ditulis: %4$d</string>

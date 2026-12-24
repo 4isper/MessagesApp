@@ -269,7 +269,7 @@
     <string name="import_confirm_text">Viestit tiedostosta lisätään tekstiviestisovellukseen. Olemassa olevat viestit pysyvät koskemattomina ja kaksoiskappaleet ohitetaan.</string>
     <string name="import_confirm_action">Tuoda</string>
     <string name="import_result_title">Tuonti valmis</string>
-    <string name="import_result_summary">Added: %1$d
+    <string name="import_result_summary">Added: %1$d\nAlready existed: %2$d\nSkipped (invalid): %3$d\nNot written: %4$d</string>
 Already existed: %2$d
 Ohitettu (MMS tai virheellinen): %3$d
 Not written: %4$d</string>

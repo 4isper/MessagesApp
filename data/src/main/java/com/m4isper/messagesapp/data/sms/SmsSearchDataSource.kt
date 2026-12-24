@@ -3,13 +3,17 @@ package com.m4isper.messagesapp.data.sms
 import android.content.ContentResolver
 import android.content.Context
 import android.database.Cursor
+import android.net.Uri
+import android.util.Base64
 import android.util.Log
+import com.m4isper.messagesapp.domain.model.BackupAttachment
 import com.m4isper.messagesapp.domain.model.BackupMessage
-import com.m4isper.messagesapp.domain.model.MmsAttachment
 import com.m4isper.messagesapp.domain.model.SearchMessageHit
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.Inject
 import dev.zacsweers.metro.SingleIn
+import java.io.ByteArrayOutputStream
+import java.io.InputStream
 
 /** Поиск по тексту SMS/MMS и выгрузка сообщений для локального JSON-бэкапа. */
 @Inject
@@ -361,7 +365,7 @@ private fun querySafely(
     }
 }
 
-private fun mergeSubjectAndText(
+internal fun mergeSubjectAndText(
     subject: String,
     text: String,
 ): String =
@@ -381,12 +385,12 @@ private fun String.escapeSqlLike(): String =
 
 private const val TAG = "SmsSearchDataSource"
 
-/** Нетекстовые части MMS (кроме SMIL): типы и имена файлов для экспорта. */
+/** Нетекстовые части MMS (кроме SMIL): типы, имена файлов и содержимое в base64 для экспорта. */
 private fun loadMmsAttachments(
     resolver: ContentResolver,
     mmsId: Long,
-): List<MmsAttachment> {
-    val attachments = mutableListOf<MmsAttachment>()
+): List<BackupAttachment> {
+    val attachments = mutableListOf<BackupAttachment>()
     querySafely(
         resolver = resolver,
         uri = SmsUris.MMS_PART,
@@ -405,14 +409,47 @@ private fun loadMmsAttachments(
                         .lowercase()
                 val name = cursor.getString(2).orEmpty().trim()
                 val skip = contentType.isEmpty() || contentType.startsWith("text/") || contentType == SMIL_TYPE
-                if (!skip && partId > 0) attachments += MmsAttachment(partId, contentType, name)
+                if (!skip && partId > 0) {
+                    attachments += BackupAttachment(contentType, name, readPartBase64(resolver, partId))
+                }
             }
         },
     )
     return attachments
 }
 
+/** Содержимое части MMS в base64; слишком большие или недоступные части пропускаются. */
+private fun readPartBase64(
+    resolver: ContentResolver,
+    partId: Long,
+): String? =
+    runCatching {
+        resolver
+            .openInputStream(Uri.parse("$MMS_PART_URI_PREFIX/$partId"))
+            ?.use { input -> input.readAtMost(MAX_BACKUP_ATTACHMENT_BYTES)?.let(::encodeBase64) }
+    }.onFailure { error -> Log.w(TAG, "MMS part $partId is unreadable for backup", error) }
+        .getOrNull()
+
+private fun encodeBase64(bytes: ByteArray): String = Base64.encodeToString(bytes, Base64.NO_WRAP)
+
+private fun InputStream.readAtMost(limit: Int): ByteArray? {
+    val output = ByteArrayOutputStream()
+    val buffer = ByteArray(READ_BUFFER)
+    var total = 0
+    var read = read(buffer)
+    while (read >= 0) {
+        total += read
+        if (total > limit) return null
+        output.write(buffer, 0, read)
+        read = read(buffer)
+    }
+    return output.toByteArray()
+}
+
 private const val PART_NAME = "name"
 private const val MMS_PART_CT = "ct"
 private const val MMS_PART_MID = "mid"
 private const val SMIL_TYPE = "application/smil"
+private const val MMS_PART_URI_PREFIX = "content://mms/part"
+private const val MAX_BACKUP_ATTACHMENT_BYTES = 4 * 1024 * 1024
+private const val READ_BUFFER = 8 * 1024

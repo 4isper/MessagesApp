@@ -10,7 +10,7 @@ data class BackupImportResult(
     val imported: Int = 0,
     /** Записи, которые уже были в провайдере (повторный импорт того же файла). */
     val duplicates: Int = 0,
-    /** MMS и повреждённые записи, которые не переносятся в SMS-провайдер. */
+    /** Повреждённые записи и MMS из XML SMS Backup & Restore: они не переносятся. */
     val skipped: Int = 0,
     /** Записи, которые провайдер не дал записать. */
     val failed: Int = 0,
@@ -23,7 +23,7 @@ data class BackupImportResult(
         get() = format != null
 }
 
-/** Разобранный файл импорта: готовые SMS и счётчик пропущенных (MMS, битые записи). */
+/** Разобранный файл импорта: готовые SMS и MMS и счётчик пропущенных (битые записи). */
 data class ParsedBackup(
     val format: BackupFormat,
     val messages: List<BackupMessage>,

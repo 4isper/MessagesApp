@@ -269,7 +269,7 @@
     <string name="import_confirm_text">Паведамленні з файла будуць дададзены ў праграму SMS. Існуючыя паведамленні застаюцца некранутымі, а дублікаты прапускаюцца.</string>
     <string name="import_confirm_action">Імпарт</string>
     <string name="import_result_title">Імпарт завершаны</string>
-    <string name="import_result_summary">Дададзена: %1$d
+    <string name="import_result_summary">Added: %1$d\nAlready existed: %2$d\nSkipped (invalid): %3$d\nNot written: %4$d</string>
 Ужо існуе: %2$d
 Прапушчана (MMS або несапраўднае): %3$d
 Не напісана: %4$d</string>

@@ -269,7 +269,7 @@
     <string name="import_confirm_text">文件中的消息将添加到 SMS 应用程序中。现有消息保持不变，并且重复的消息将被跳过。</string>
     <string name="import_confirm_action">进口</string>
     <string name="import_result_title">导入完成</string>
-    <string name="import_result_summary">已添加：%1$d
+    <string name="import_result_summary">Added: %1$d\nAlready existed: %2$d\nSkipped (invalid): %3$d\nNot written: %4$d</string>
 已存在：%2$d
 已跳过（彩信或无效）：%3$d
 未写入：%4$d</string>

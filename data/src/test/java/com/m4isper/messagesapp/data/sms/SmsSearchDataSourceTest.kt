@@ -1,8 +1,10 @@
 package com.m4isper.messagesapp.data.sms
 
+import android.net.Uri
 import com.m4isper.messagesapp.data.testing.FakeProvider
 import com.m4isper.messagesapp.data.testing.cursorOf
 import com.m4isper.messagesapp.data.testing.registerFakeProvider
+import com.m4isper.messagesapp.domain.model.BackupAttachment
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
@@ -10,6 +12,8 @@ import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.RuntimeEnvironment
+import org.robolectric.Shadows.shadowOf
+import java.io.ByteArrayInputStream
 
 @RunWith(RobolectricTestRunner::class)
 class SmsSearchDataSourceTest {
@@ -199,12 +203,23 @@ class SmsSearchDataSourceTest {
                             ),
                         )
                     "content://mms/part" ->
-                        cursorOf(mapOf("text" to "Текст"))
+                        if (call.selection.orEmpty().contains("ct LIKE 'text/%'")) {
+                            cursorOf(mapOf("text" to "Текст"))
+                        } else {
+                            cursorOf(
+                                mapOf("_id" to 41L, "ct" to "image/jpeg", "name" to "photo.jpg"),
+                                mapOf("_id" to 42L, "ct" to "text/plain", "name" to null),
+                                mapOf("_id" to 43L, "ct" to "application/smil", "name" to null),
+                                mapOf("_id" to 44L, "ct" to "audio/amr", "name" to ""),
+                            )
+                        }
                     "content://mms/4/addr" ->
                         cursorOf(mapOf("address" to "+79990005566", "type" to 137))
                     else -> null
                 }
             }
+            shadowOf(context.contentResolver)
+                .registerInputStream(Uri.parse("content://mms/part/41"), ByteArrayInputStream(byteArrayOf(1, 2, 3)))
 
             val backup = source.loadBackupMessages()
 
@@ -216,5 +231,12 @@ class SmsSearchDataSourceTest {
             assertEquals(2_000L, mms.timestampMillis)
             assertEquals(false, mms.outgoing)
             assertEquals(false, mms.read)
+            assertEquals(
+                listOf(
+                    BackupAttachment("image/jpeg", "photo.jpg", dataBase64 = "AQID"),
+                    BackupAttachment("audio/amr", "", dataBase64 = null),
+                ),
+                mms.attachments,
+            )
         }
 }

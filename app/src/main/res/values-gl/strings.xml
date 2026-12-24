@@ -269,7 +269,7 @@
     <string name="import_confirm_text">As mensaxes do ficheiro engadiranse á aplicación SMS. As mensaxes existentes permanecen intactas e omítense os duplicados.</string>
     <string name="import_confirm_action">Importar</string>
     <string name="import_result_title">Importación completada</string>
-    <string name="import_result_summary">Engadido: %1$d
+    <string name="import_result_summary">Added: %1$d\nAlready existed: %2$d\nSkipped (invalid): %3$d\nNot written: %4$d</string>
 Xa existía: %2$d
 Omitido (MMS ou non válido): %3$d
 Non escrito: %4$d</string>

@@ -269,7 +269,7 @@
     <string name="import_confirm_text">Meldinger fra filen legges til i SMS-appen. Eksisterende meldinger forblir urørt og duplikater hoppes over.</string>
     <string name="import_confirm_action">Import</string>
     <string name="import_result_title">Importen er fullført</string>
-    <string name="import_result_summary">Lagt til: %1$d
+    <string name="import_result_summary">Added: %1$d\nAlready existed: %2$d\nSkipped (invalid): %3$d\nNot written: %4$d</string>
 Eksisterte allerede: %2$d
 Hoppet over (MMS eller ugyldig): %3$d
 Ikke skrevet: %4$d</string>

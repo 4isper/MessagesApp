@@ -1,10 +1,10 @@
 package com.m4isper.messagesapp.domain.usecase
 
+import com.m4isper.messagesapp.domain.model.BackupAttachment
 import com.m4isper.messagesapp.domain.model.BackupMessage
-import com.m4isper.messagesapp.domain.model.MmsAttachment
 import com.m4isper.messagesapp.domain.repository.ConversationRepository
 
-/** Собирает локальный JSON-бэкап SMS; файл пользователь сохраняет сам через SAF. */
+/** Собирает локальный JSON-бэкап SMS и MMS (вложения в base64); файл пользователь сохраняет сам через SAF. */
 class BuildBackupJsonUseCase(
     private val repository: ConversationRepository,
 ) {
@@ -40,10 +40,14 @@ fun buildBackupJson(
     return "{\"version\":1,\"exportedAtMillis\":$exportedAtMillis,\"messages\":[$items]}"
 }
 
-private fun attachmentJson(attachment: MmsAttachment): String =
+private fun attachmentJson(attachment: BackupAttachment): String =
     buildString {
         append("{\"contentType\":\"").append(attachment.contentType.jsonEscaped()).append("\",")
-        append("\"name\":\"").append(attachment.fileName.jsonEscaped()).append("\"}")
+        append("\"name\":\"").append(attachment.fileName.jsonEscaped()).append("\"")
+        if (attachment.dataBase64 != null) {
+            append(",\"data\":\"").append(attachment.dataBase64.jsonEscaped()).append("\"")
+        }
+        append("}")
     }
 
 private fun String.jsonEscaped(): String =
