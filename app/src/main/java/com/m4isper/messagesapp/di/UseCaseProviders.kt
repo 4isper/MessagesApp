@@ -2,6 +2,7 @@ package com.m4isper.messagesapp.di
 
 import com.m4isper.messagesapp.domain.repository.ArchiveStore
 import com.m4isper.messagesapp.domain.repository.BlockStore
+import com.m4isper.messagesapp.domain.repository.ConversationCustomizationStore
 import com.m4isper.messagesapp.domain.repository.ConversationFlagsStore
 import com.m4isper.messagesapp.domain.repository.ConversationRepository
 import com.m4isper.messagesapp.domain.repository.DraftStore
@@ -32,6 +33,7 @@ interface UseCaseProviders {
         blockStore: BlockStore,
         flagsStore: ConversationFlagsStore,
         spamStore: SpamStore,
+        customizations: ConversationCustomizationStore,
     ): ObserveConversationListUseCase =
         ObserveConversationListUseCase(
             conversations = conversations,
@@ -39,6 +41,7 @@ interface UseCaseProviders {
             blockStore = blockStore,
             flagsStore = flagsStore,
             spamStore = spamStore,
+            customizationStore = customizations,
         )
 
     @Provides

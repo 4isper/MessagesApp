@@ -52,6 +52,7 @@ import androidx.lifecycle.compose.LifecycleResumeEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.domain.conversations.ConversationFilter
+import com.m4isper.messagesapp.domain.model.ConversationCustomization
 import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.domain.model.SearchMessageHit
 import com.m4isper.messagesapp.presentation.common.Loadable
@@ -112,6 +113,7 @@ fun ConversationsScreen(
     var pendingDelete by remember { mutableStateOf<ConversationSummary?>(null) }
     var pendingBlock by remember { mutableStateOf<ConversationSummary?>(null) }
     var snoozeTarget by remember { mutableStateOf<ConversationSummary?>(null) }
+    var customizeTarget by remember { mutableStateOf<ConversationSummary?>(null) }
     var searchMode by rememberSaveable { mutableStateOf(false) }
     val scope = rememberCoroutineScope()
     val snoozedMessage = stringResource(R.string.conversation_snoozed)
@@ -215,6 +217,7 @@ fun ConversationsScreen(
         onTogglePinRequest = { conversation -> viewModel.togglePinned(conversation.threadId, !conversation.pinned) },
         onToggleMuteRequest = { conversation -> viewModel.toggleMuted(conversation.threadId, !conversation.muted) },
         onSnoozeRequest = { conversation -> snoozeTarget = conversation },
+        onCustomizeRequest = { conversation -> customizeTarget = conversation },
         onArchiveSelected = viewModel::archiveConversations,
         onDeleteSelected = viewModel::deleteConversations,
         onMarkReadSelected = { ids ->
@@ -268,6 +271,20 @@ fun ConversationsScreen(
         )
     }
 
+    ConversationCustomizationHost(
+        target = customizeTarget,
+        onDismiss = { customizeTarget = null },
+        onSave = { conversation, customization ->
+            customizeTarget = null
+            viewModel.setCustomization(
+                threadId = conversation.threadId,
+                title = customization.title,
+                note = customization.note,
+                colorIndex = customization.colorIndex,
+            )
+        },
+    )
+
     ConversationSnoozeDialog(
         target = snoozeTarget,
         onDismiss = { snoozeTarget = null },
@@ -301,6 +318,26 @@ fun ConversationsScreen(
             danger = true,
         )
     }
+}
+
+@Composable
+private fun ConversationCustomizationHost(
+    target: ConversationSummary?,
+    onDismiss: () -> Unit,
+    onSave: (ConversationSummary, ConversationCustomization) -> Unit,
+) {
+    val conversation = target ?: return
+    ConversationCustomizationDialog(
+        titlePlaceholder = conversation.participants.joinToString(separator = ", ") { it.label },
+        current =
+            ConversationCustomization(
+                title = conversation.customTitle,
+                note = conversation.customNote,
+                colorIndex = conversation.customColor,
+            ),
+        onSave = { customization -> onSave(conversation, customization) },
+        onDismiss = onDismiss,
+    )
 }
 
 @Composable
@@ -401,6 +438,7 @@ private fun ConversationsScaffold(
     onTogglePinRequest: (ConversationSummary) -> Unit,
     onToggleMuteRequest: (ConversationSummary) -> Unit,
     onSnoozeRequest: (ConversationSummary) -> Unit,
+    onCustomizeRequest: (ConversationSummary) -> Unit,
     onArchiveSelected: (Set<Long>) -> Unit,
     onDeleteSelected: (Set<Long>) -> Unit,
     onMarkReadSelected: (Set<Long>) -> Unit,
@@ -585,6 +623,7 @@ private fun ConversationsScaffold(
                                     onTogglePin = onTogglePinRequest,
                                     onToggleMute = onToggleMuteRequest,
                                     onSnoozeRequest = onSnoozeRequest,
+                                    onCustomizeRequest = onCustomizeRequest,
                                     selectionMode = selectionMode,
                                     selectedIds = selectedIds,
                                     onToggleSelected = { conversation ->

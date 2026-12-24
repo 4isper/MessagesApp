@@ -21,6 +21,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Archive
 import androidx.compose.material.icons.filled.Block
 import androidx.compose.material.icons.filled.CheckCircle
+import androidx.compose.material.icons.filled.ColorLens
 import androidx.compose.material.icons.filled.Delete
 import androidx.compose.material.icons.filled.MarkChatRead
 import androidx.compose.material.icons.filled.MarkChatUnread
@@ -106,6 +107,7 @@ fun ConversationRow(
     onTogglePin: (() -> Unit)? = null,
     onToggleMute: (() -> Unit)? = null,
     onSnooze: (() -> Unit)? = null,
+    onCustomize: (() -> Unit)? = null,
     selectionMode: Boolean = false,
     selected: Boolean = false,
     onToggleSelected: (() -> Unit)? = null,
@@ -146,6 +148,7 @@ fun ConversationRow(
             onTogglePin = onTogglePin,
             onToggleMute = onToggleMute,
             onSnooze = onSnooze,
+            onCustomize = onCustomize,
             selectionMode = selectionMode,
             selected = selected,
             onToggleSelected = onToggleSelected,
@@ -192,6 +195,7 @@ fun ConversationRow(
             onTogglePin = onTogglePin,
             onToggleMute = onToggleMute,
             onSnooze = onSnooze,
+            onCustomize = onCustomize,
             selectionMode = selectionMode,
             selected = selected,
             onToggleSelected = onToggleSelected,
@@ -348,6 +352,7 @@ private fun ConversationCardSurface(
     onTogglePin: (() -> Unit)?,
     onToggleMute: (() -> Unit)?,
     onSnooze: (() -> Unit)?,
+    onCustomize: (() -> Unit)?,
     selectionMode: Boolean,
     selected: Boolean,
     onToggleSelected: (() -> Unit)?,
@@ -485,6 +490,17 @@ private fun ConversationCardSurface(
                         UnreadBadge(count = conversation.unreadCount)
                     }
                 }
+                if (conversation.customNote.isNotBlank()) {
+                    Spacer(modifier = Modifier.height(spacing.xs))
+                    Text(
+                        text = conversation.customNote,
+                        style = MaterialTheme.typography.labelSmall,
+                        color = MaterialTheme.colorScheme.primary,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis,
+                        modifier = Modifier.testTag("conversation_note_${conversation.threadId}"),
+                    )
+                }
             }
             if (!selectionMode) {
                 ConversationRowMenu(
@@ -501,6 +517,7 @@ private fun ConversationCardSurface(
                     onTogglePin = onTogglePin,
                     onToggleMute = onToggleMute,
                     onSnooze = onSnooze,
+                    onCustomize = onCustomize,
                     onDelete = onDelete,
                 )
             }
@@ -558,6 +575,7 @@ private fun ConversationRowMenu(
     onTogglePin: (() -> Unit)?,
     onToggleMute: (() -> Unit)?,
     onSnooze: (() -> Unit)?,
+    onCustomize: (() -> Unit)?,
     onDelete: () -> Unit,
 ) {
     val spacing = LocalSpacing.current
@@ -610,6 +628,13 @@ private fun ConversationRowMenu(
             ConversationOrganizeItems(
                 isArchived = isArchived,
                 hasUnread = hasUnread,
+                onCustomize =
+                    onCustomize?.let { action ->
+                        {
+                            menu.close()
+                            action()
+                        }
+                    },
                 onSnooze =
                     onSnooze?.let { action ->
                         {
@@ -681,12 +706,20 @@ private fun ConversationPinMuteItems(
 private fun ConversationOrganizeItems(
     isArchived: Boolean,
     hasUnread: Boolean,
+    onCustomize: (() -> Unit)?,
     onSnooze: (() -> Unit)?,
     onToggleArchive: (() -> Unit)?,
     onMarkRead: (() -> Unit)?,
     onMarkUnread: (() -> Unit)?,
     onBlock: (() -> Unit)?,
 ) {
+    if (onCustomize != null) {
+        RowMenuAction(
+            text = stringResource(R.string.conversations_menu_customize),
+            icon = Icons.Filled.ColorLens,
+            onClick = onCustomize,
+        )
+    }
     if (onSnooze != null) {
         RowMenuAction(
             text = stringResource(R.string.chat_menu_snooze),

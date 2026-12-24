@@ -14,6 +14,12 @@ data class ConversationSummary(
     val pinned: Boolean = false,
     /** Уведомления этого диалога приходят без звука. */
     val muted: Boolean = false,
+    /** Локальное имя чата вместо номера или участников группы; пусто — не задано. */
+    val customTitle: String = "",
+    /** Локальная заметка, видимая только владельцу устройства. */
+    val customNote: String = "",
+    /** Индекс цвета аватара из [com.m4isper.messagesapp.domain.model.ConversationCustomization.COLOR_COUNT]. */
+    val customColor: Int? = null,
 ) {
     val primary: Participant?
         get() = participants.firstOrNull()
@@ -21,9 +27,9 @@ data class ConversationSummary(
     val isGroup: Boolean
         get() = participants.size > 1
 
-    /** Заголовок строки: имя контакта или номер; для группы — перечисление участников. */
+    /** Заголовок строки: локальное имя, иначе имя контакта/номер или участники группы. */
     val title: String
-        get() = participants.joinToString(separator = ", ") { it.label }
+        get() = customTitle.ifBlank { participants.joinToString(separator = ", ") { it.label } }
 
     val hasUnread: Boolean
         get() = unreadCount > 0

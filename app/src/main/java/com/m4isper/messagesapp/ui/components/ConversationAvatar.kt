@@ -38,12 +38,13 @@ fun ConversationAvatar(
     size: Dp = LocalSpacing.current.avatarList,
 ) {
     val primary = conversation.primary
+    val (containerColor, contentColor) = chatAvatarColors(conversation.customColor)
     Box(
         modifier =
             modifier
                 .size(size)
                 .clip(CircleShape)
-                .background(MaterialTheme.colorScheme.primaryContainer)
+                .background(containerColor)
                 // Инициал/фото — украшение: TalkBack не должен читать последнюю цифру
                 // номера перед самим номером в строке диалога.
                 .clearAndSetSemantics {},
@@ -54,7 +55,7 @@ fun ConversationAvatar(
                 Icon(
                     imageVector = Icons.Filled.Group,
                     contentDescription = null,
-                    tint = MaterialTheme.colorScheme.onPrimaryContainer,
+                    tint = contentColor,
                     modifier = Modifier.size(size / 2),
                 )
             }
@@ -80,7 +81,7 @@ fun ConversationAvatar(
             else -> {
                 Text(
                     text = avatarInitial(primary?.label.orEmpty()),
-                    color = MaterialTheme.colorScheme.onPrimaryContainer,
+                    color = contentColor,
                     style = MaterialTheme.typography.titleMedium,
                     fontWeight = FontWeight.Bold,
                 )

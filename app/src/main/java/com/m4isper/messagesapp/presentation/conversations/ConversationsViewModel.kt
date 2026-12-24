@@ -6,6 +6,7 @@ import com.m4isper.messagesapp.domain.conversations.ConversationFilter
 import com.m4isper.messagesapp.domain.conversations.applyConversationFilter
 import com.m4isper.messagesapp.domain.conversations.filterConversations
 import com.m4isper.messagesapp.domain.conversations.withDraftSnippets
+import com.m4isper.messagesapp.domain.model.ConversationCustomization
 import com.m4isper.messagesapp.domain.model.ConversationList
 import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.domain.model.PhoneContact
@@ -20,6 +21,7 @@ import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveDraftsUseCase
 import com.m4isper.messagesapp.domain.usecase.SearchMessagesUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationArchivedUseCase
+import com.m4isper.messagesapp.domain.usecase.SetConversationCustomizationUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationMutedUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationPinnedUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationSnoozedUntilUseCase
@@ -96,6 +98,7 @@ class ConversationsViewModel(
     setConversationSnoozedUntil: SetConversationSnoozedUntilUseCase,
     clearConversationSnooze: ClearConversationSnoozeUseCase,
     snoozeAlarmScheduler: SnoozeAlarmScheduler,
+    private val setConversationCustomization: SetConversationCustomizationUseCase,
     private val searchMessages: SearchMessagesUseCase,
     observeDrafts: ObserveDraftsUseCase,
     private val loadPhoneContacts: LoadPhoneContactsUseCase,
@@ -229,6 +232,18 @@ class ConversationsViewModel(
         threadId: Long,
         untilMillis: Long,
     ) = snoozeController.snooze(threadId, untilMillis)
+
+    /** Сохраняет локальное имя, заметку и цвет аватара диалога. */
+    fun setCustomization(
+        threadId: Long,
+        title: String,
+        note: String,
+        colorIndex: Int?,
+    ) {
+        viewModelScope.launch {
+            setConversationCustomization(threadId, ConversationCustomization(title, note, colorIndex))
+        }
+    }
 
     fun markConversationUnread(threadId: Long) {
         viewModelScope.launch { markConversationUnreadUseCase(threadId) }

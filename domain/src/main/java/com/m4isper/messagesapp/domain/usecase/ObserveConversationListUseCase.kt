@@ -1,18 +1,31 @@
 package com.m4isper.messagesapp.domain.usecase
 
 import com.m4isper.messagesapp.domain.conversations.groupConversations
+import com.m4isper.messagesapp.domain.model.ConversationFlags
 import com.m4isper.messagesapp.domain.model.ConversationList
+import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.domain.repository.ArchiveStore
 import com.m4isper.messagesapp.domain.repository.BlockStore
+import com.m4isper.messagesapp.domain.repository.ConversationCustomizationStore
 import com.m4isper.messagesapp.domain.repository.ConversationFlagsStore
 import com.m4isper.messagesapp.domain.repository.ConversationRepository
 import com.m4isper.messagesapp.domain.repository.SpamStore
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.flowOf
+
+private data class ListSections(
+    val conversations: List<ConversationSummary>,
+    val archivedThreadIds: Set<Long>,
+    val blockedAddresses: Set<String>,
+    val flags: ConversationFlags,
+    val spamAddresses: Set<String>,
+)
 
 /**
- * Список диалогов, разложенный по разделам: обычные, архив и заблокированные.
- * Поток обновляется и при изменении провайдера, и при правке архива или блокировок.
+ * Список диалогов, разложенный по разделам: обычные, архив, спам, заблокированные,
+ * закрытые замком и отложенные. Поток обновляется при изменении провайдера,
+ * разделов и локального оформления чатов.
  */
 class ObserveConversationListUseCase(
     private val conversations: ConversationRepository,
@@ -20,21 +33,29 @@ class ObserveConversationListUseCase(
     private val blockStore: BlockStore,
     private val flagsStore: ConversationFlagsStore,
     private val spamStore: SpamStore,
+    private val customizationStore: ConversationCustomizationStore? = null,
 ) {
-    operator fun invoke(): Flow<ConversationList> =
-        combine(
-            conversations.observeConversations(),
-            archiveStore.observeArchivedThreadIds(),
-            blockStore.observeBlockedAddresses(),
-            flagsStore.observeFlags(),
-            spamStore.observeSpamAddresses(),
-        ) { all, archivedThreadIds, blockedAddresses, flags, spamAddresses ->
+    operator fun invoke(): Flow<ConversationList> {
+        val sections =
+            combine(
+                conversations.observeConversations(),
+                archiveStore.observeArchivedThreadIds(),
+                blockStore.observeBlockedAddresses(),
+                flagsStore.observeFlags(),
+                spamStore.observeSpamAddresses(),
+            ) { all, archivedThreadIds, blockedAddresses, flags, spamAddresses ->
+                ListSections(all, archivedThreadIds, blockedAddresses, flags, spamAddresses)
+            }
+        val customizations = customizationStore?.observeCustomizations() ?: flowOf(emptyMap())
+        return combine(sections, customizations) { data, custom ->
             groupConversations(
-                conversations = all,
-                archivedThreadIds = archivedThreadIds,
-                blockedAddresses = blockedAddresses,
-                flags = flags,
-                spamAddresses = spamAddresses,
+                conversations = data.conversations,
+                archivedThreadIds = data.archivedThreadIds,
+                blockedAddresses = data.blockedAddresses,
+                flags = data.flags,
+                spamAddresses = data.spamAddresses,
+                customizations = custom,
             )
         }
+    }
 }
