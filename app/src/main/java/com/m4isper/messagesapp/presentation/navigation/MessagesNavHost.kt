@@ -48,6 +48,7 @@ import com.m4isper.messagesapp.presentation.spam.SpamRulesScreen
 import com.m4isper.messagesapp.presentation.spam.SpamScreen
 import com.m4isper.messagesapp.presentation.starred.StarredScreen
 import com.m4isper.messagesapp.presentation.storage.StorageScreen
+import com.m4isper.messagesapp.presentation.trash.TrashScreen
 import com.m4isper.messagesapp.ui.components.EmptyState
 import kotlinx.serialization.Serializable
 
@@ -65,6 +66,9 @@ data object SnoozedKey : NavKey
 
 @Serializable
 data object MediaKey : NavKey
+
+@Serializable
+data object TrashKey : NavKey
 
 @Serializable
 data object BlockedKey : NavKey
@@ -295,6 +299,7 @@ fun MessagesNavHost(
                             onOpenLocked = { backStack.add(LockedKey) },
                             onOpenSnoozed = { backStack.add(SnoozedKey) },
                             onOpenMedia = { backStack.add(MediaKey) },
+                            onOpenTrash = { backStack.add(TrashKey) },
                             onOpenBlocked = { backStack.add(BlockedKey) },
                             onOpenStarred = { backStack.add(StarredKey) },
                             onOpenSettings = { backStack.add(SettingsKey) },
@@ -345,6 +350,14 @@ fun MessagesNavHost(
                         metadata = ListDetailSceneStrategy.detailPane(sceneKey = SCENE_CONVERSATIONS),
                     ) {
                         MediaScreen(
+                            onBack = dropUnlessResumed { backStack.removeLastOrNull() },
+                            showBackButton = !isMediumOrWider,
+                        )
+                    }
+                    entry<TrashKey>(
+                        metadata = ListDetailSceneStrategy.detailPane(sceneKey = SCENE_CONVERSATIONS),
+                    ) {
+                        TrashScreen(
                             onBack = dropUnlessResumed { backStack.removeLastOrNull() },
                             showBackButton = !isMediumOrWider,
                         )

@@ -513,4 +513,17 @@
     <string name="customize_color_default">Default</string>
     <string name="customize_save">Save</string>
     <string name="customize_reset">Reset</string>
+    <string name="trash_title">Trash</string>
+    <string name="trash_summary">Deleted chats are kept for 30 days, then removed forever.</string>
+    <string name="trash_empty_title">Trash is empty</string>
+    <string name="trash_empty_description">Deleted chats appear here and can be restored for 30 days.</string>
+    <string name="trash_deleted_at">Deleted %1$s</string>
+    <string name="trash_messages_count">Messages: %1$d</string>
+    <string name="trash_restore">Restore</string>
+    <string name="trash_delete_forever">Delete forever</string>
+    <string name="trash_restored">Chat restored</string>
+    <string name="trash_restore_failed">Couldn\'t restore the chat</string>
+    <string name="trash_removed">Deleted forever</string>
+    <string name="trash_delete_confirm_title">Delete forever?</string>
+    <string name="trash_delete_confirm_text">The chat “%1$s” and all its messages will be deleted permanently.</string>
 </resources>

@@ -8,6 +8,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Archive
 import androidx.compose.material.icons.filled.Block
 import androidx.compose.material.icons.filled.CheckCircle
+import androidx.compose.material.icons.filled.DeleteSweep
 import androidx.compose.material.icons.filled.Image
 import androidx.compose.material.icons.filled.Lock
 import androidx.compose.material.icons.filled.MoreVert
@@ -52,6 +53,7 @@ internal fun ConversationsTopBar(
     onLockedClick: () -> Unit,
     onSnoozedClick: () -> Unit = {},
     onMediaClick: () -> Unit = {},
+    onTrashClick: () -> Unit = {},
     onSelectChats: () -> Unit = {},
     collapse: HeaderCollapseState,
     modifier: Modifier = Modifier,
@@ -121,6 +123,15 @@ internal fun ConversationsTopBar(
                             },
                             icon = Icons.Filled.Image,
                             modifier = Modifier.testTag("media_menu_item"),
+                        )
+                        AppMenuItem(
+                            text = stringResource(R.string.trash_title),
+                            onClick = {
+                                menu.close()
+                                onTrashClick()
+                            },
+                            icon = Icons.Filled.DeleteSweep,
+                            modifier = Modifier.testTag("trash_menu_item"),
                         )
                         AppMenuItem(
                             text = stringResource(R.string.archive_title),

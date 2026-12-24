@@ -513,4 +513,17 @@
     <string name="customize_color_default">По умолчанию</string>
     <string name="customize_save">Сохранить</string>
     <string name="customize_reset">Сбросить</string>
+    <string name="trash_title">Корзина</string>
+    <string name="trash_summary">Удалённые чаты хранятся 30 дней, затем удаляются навсегда.</string>
+    <string name="trash_empty_title">Корзина пуста</string>
+    <string name="trash_empty_description">Здесь появятся удалённые чаты — их можно восстановить в течение 30 дней.</string>
+    <string name="trash_deleted_at">Удалён %1$s</string>
+    <string name="trash_messages_count">Сообщений: %1$d</string>
+    <string name="trash_restore">Восстановить</string>
+    <string name="trash_delete_forever">Удалить навсегда</string>
+    <string name="trash_restored">Чат восстановлен</string>
+    <string name="trash_restore_failed">Не удалось восстановить чат</string>
+    <string name="trash_removed">Удалено навсегда</string>
+    <string name="trash_delete_confirm_title">Удалить навсегда?</string>
+    <string name="trash_delete_confirm_text">Чат «%1$s» и все его сообщения будут удалены без возможности восстановления.</string>
 </resources>

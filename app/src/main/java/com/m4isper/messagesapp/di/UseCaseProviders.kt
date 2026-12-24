@@ -10,6 +10,7 @@ import com.m4isper.messagesapp.domain.repository.MessageRepository
 import com.m4isper.messagesapp.domain.repository.MessageSender
 import com.m4isper.messagesapp.domain.repository.MmsSender
 import com.m4isper.messagesapp.domain.repository.SpamStore
+import com.m4isper.messagesapp.domain.repository.TrashRepository
 import com.m4isper.messagesapp.domain.usecase.ClearDraftUseCase
 import com.m4isper.messagesapp.domain.usecase.DeleteConversationUseCase
 import com.m4isper.messagesapp.domain.usecase.DeleteMessageUseCase
@@ -66,8 +67,10 @@ interface UseCaseProviders {
         DeleteMessageUseCase(repository)
 
     @Provides
-    fun provideDeleteConversationUseCase(repository: ConversationRepository): DeleteConversationUseCase =
-        DeleteConversationUseCase(repository)
+    fun provideDeleteConversationUseCase(
+        repository: ConversationRepository,
+        trash: TrashRepository,
+    ): DeleteConversationUseCase = DeleteConversationUseCase(repository, trash)
 
     @Provides
     fun provideLoadDraftUseCase(store: DraftStore): LoadDraftUseCase = LoadDraftUseCase(store)
