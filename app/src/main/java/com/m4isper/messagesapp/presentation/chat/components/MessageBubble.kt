@@ -317,6 +317,11 @@ private fun BubbleSurface(
             message = message,
             failed = failed,
             starred = starred,
+            otpCode = otpCode,
+            onCopyOtp = { code ->
+                menuOpen = false
+                onCopyOtp(code)
+            },
             onDismiss = { menuOpen = false },
             onRetry = {
                 menuOpen = false
@@ -364,6 +369,8 @@ private fun BubbleMenu(
     message: Message,
     failed: Boolean,
     starred: Boolean,
+    otpCode: String?,
+    onCopyOtp: (String) -> Unit,
     onDismiss: () -> Unit,
     onRetry: () -> Unit,
     onCopy: () -> Unit,
@@ -396,6 +403,14 @@ private fun BubbleMenu(
                 onClick = onCopy,
                 icon = Icons.Filled.ContentCopy,
             )
+            if (otpCode != null) {
+                AppMenuItem(
+                    text = stringResource(R.string.notification_action_copy_code),
+                    onClick = { onCopyOtp(otpCode) },
+                    icon = Icons.Filled.ContentCopy,
+                    modifier = Modifier.testTag("message_copy_code_action"),
+                )
+            }
             AppMenuItem(
                 text = stringResource(R.string.action_share),
                 onClick = onShare,
