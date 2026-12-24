@@ -136,13 +136,21 @@ class TrashRepositoryImplTest {
         runTest {
             val source = 7L
             val target = 77L
-            val id = repo.save("Анна", messages(), now, sourceThreadId = source)!!
+            customizationStore.setCustomization(source, ConversationCustomization("Семья", "Заметка", 2))
+            val id = repo.save("+79990001122", messages(), now, sourceThreadId = source)!!
+            assertEquals(
+                "Семья",
+                repo
+                    .observeEntries()
+                    .first()
+                    .single()
+                    .title,
+            )
             flagsStore.setPinned(source, true)
             flagsStore.setMuted(source, true)
             flagsStore.setLocked(source, true)
             flagsStore.setSoundUri(source, "content://media/ringtone/1")
             flagsStore.setVibration(source, false)
-            customizationStore.setCustomization(source, ConversationCustomization("Анна", "Заметка", 2))
             conversations.conversations.value =
                 listOf(
                     ConversationSummary(
@@ -164,8 +172,9 @@ class TrashRepositoryImplTest {
             assertEquals("content://media/ringtone/1", flags.soundUri(target))
             assertTrue(flags.isVibrationOff(target))
             assertEquals(
-                ConversationCustomization("Анна", "Заметка", 2),
+                ConversationCustomization("Семья", "Заметка", 2),
                 customizationStore.observeCustomizations().first()[target],
             )
+            assertFalse(customizationStore.observeCustomizations().first().containsKey(source))
         }
 }

@@ -5,6 +5,7 @@ import android.util.Log
 import com.m4isper.messagesapp.domain.backup.parseBackupFile
 import com.m4isper.messagesapp.domain.conversations.sameAddress
 import com.m4isper.messagesapp.domain.model.BackupMessage
+import com.m4isper.messagesapp.domain.model.ConversationCustomization
 import com.m4isper.messagesapp.domain.model.Trash
 import com.m4isper.messagesapp.domain.model.TrashEntry
 import com.m4isper.messagesapp.domain.repository.ConversationCustomizationStore
@@ -37,7 +38,7 @@ class TrashRepositoryImpl(
     context: Context,
     private val conversations: ConversationRepository,
     flagsStore: ConversationFlagsStore,
-    customizationStore: ConversationCustomizationStore,
+    private val customizationStore: ConversationCustomizationStore,
 ) : TrashRepository {
     private val directory = File(context.applicationContext.filesDir, TRASH_DIR)
     private val state = MutableStateFlow(readEntries())
@@ -53,10 +54,17 @@ class TrashRepositoryImpl(
     ): String? =
         withContext(Dispatchers.IO) {
             val id = UUID.randomUUID().toString()
+            val displayTitle =
+                sourceThreadId
+                    ?.let { threadId ->
+                        runCatching { customizationStore.observeCustomizations().first()[threadId]?.title }
+                            .getOrNull()
+                            ?.takeIf { it.isNotBlank() }
+                    } ?: title
             val root =
                 JSONObject().apply {
                     put(FIELD_ID, id)
-                    put(FIELD_TITLE, title)
+                    put(FIELD_TITLE, displayTitle)
                     put(FIELD_DELETED_AT, deletedAtMillis)
                     put(FIELD_MESSAGE_COUNT, messages.size)
                     put(FIELD_PREVIEW, previewOf(messages))
@@ -230,6 +238,7 @@ private class TrashRestoreTransfer(
     ) {
         val custom = runCatching { customizationStore.observeCustomizations().first()[from] }.getOrNull() ?: return
         runCatching { customizationStore.setCustomization(to, custom) }
+        runCatching { customizationStore.setCustomization(from, ConversationCustomization()) }
     }
 
     private suspend fun transferFlags(
