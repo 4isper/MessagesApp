@@ -1,9 +1,15 @@
 package com.m4isper.messagesapp.presentation.scheduled
 
+import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
+import androidx.compose.material3.FilterChip
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -17,8 +23,10 @@ import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import com.m4isper.messagesapp.R
+import com.m4isper.messagesapp.domain.model.RepeatRule
 import com.m4isper.messagesapp.domain.model.ScheduledMessage
 import com.m4isper.messagesapp.presentation.chat.DateTimePickerDialog
+import com.m4isper.messagesapp.presentation.chat.labelRes
 import com.m4isper.messagesapp.presentation.common.format.formatMessageDateTime
 import com.m4isper.messagesapp.presentation.common.format.rememberTimePattern
 import java.time.ZoneId
@@ -43,6 +51,7 @@ internal fun ScheduledEditHost(
         )
         return
     }
+    val spacing = com.m4isper.messagesapp.ui.theme.LocalSpacing.current
     val zone = remember { ZoneId.systemDefault() }
     val locale = LocalConfiguration.current.locales[0]
     val timePattern = rememberTimePattern()
@@ -63,6 +72,25 @@ internal fun ScheduledEditHost(
                     modifier = Modifier.testTag("scheduled_edit_time"),
                 ) {
                     Text(stringResource(R.string.scheduled_edit_time, time))
+                }
+                Text(
+                    text = stringResource(R.string.schedule_repeat_title),
+                    style = MaterialTheme.typography.labelLarge,
+                )
+                Row(
+                    modifier = Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()),
+                ) {
+                    RepeatRule.entries.forEach { rule ->
+                        FilterChip(
+                            selected = edited.repeat == rule,
+                            onClick = { edited = edited.copy(repeat = rule) },
+                            label = { Text(stringResource(rule.labelRes())) },
+                            modifier =
+                                Modifier
+                                    .padding(end = spacing.xs)
+                                    .testTag("scheduled_edit_repeat_${rule.name.lowercase()}"),
+                        )
+                    }
                 }
             }
         },

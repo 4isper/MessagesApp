@@ -738,8 +738,8 @@ fun ChatScreen(
 
     if (scheduleOpen) {
         ScheduleSheet(
-            onPickAt = { sendAtMillis ->
-                viewModel.scheduleDraftAt(sendAtMillis)
+            onPickAt = { sendAtMillis, repeat ->
+                viewModel.scheduleDraftAt(sendAtMillis, repeat)
                 scheduleOpen = false
             },
             onDismiss = { scheduleOpen = false },

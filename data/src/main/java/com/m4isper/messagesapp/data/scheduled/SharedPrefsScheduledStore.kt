@@ -1,6 +1,7 @@
 package com.m4isper.messagesapp.data.scheduled
 
 import android.content.Context
+import com.m4isper.messagesapp.domain.model.RepeatRule
 import com.m4isper.messagesapp.domain.model.ScheduledMessage
 import com.m4isper.messagesapp.domain.repository.ScheduledMessageStore
 import dev.zacsweers.metro.AppScope
@@ -45,6 +46,7 @@ class SharedPrefsScheduledStore(
                             put("sendAtMillis", message.sendAtMillis)
                             message.subscriptionId?.let { put("subscriptionId", it) }
                             message.threadId?.let { put("threadId", it) }
+                            if (message.repeat != RepeatRule.NONE) put("repeat", message.repeat.name)
                         },
                     )
                 }
@@ -59,34 +61,27 @@ class SharedPrefsScheduledStore(
             val array = JSONArray(raw)
             buildList {
                 for (index in 0 until array.length()) {
-                    val item = array.optJSONObject(index) ?: continue
-                    val id = item.optString("id")
-                    val address = item.optString("address")
-                    val body = item.optString("body")
-                    val sendAt = item.optLong("sendAtMillis")
-                    if (isValid(id = id, address = address, body = body, sendAt = sendAt)) {
-                        add(
-                            ScheduledMessage(
-                                id = id,
-                                address = address,
-                                body = body,
-                                sendAtMillis = sendAt,
-                                subscriptionId =
-                                    if (item.has(
-                                            "subscriptionId",
-                                        )
-                                    ) {
-                                        item.optInt("subscriptionId")
-                                    } else {
-                                        null
-                                    },
-                                threadId = if (item.has("threadId")) item.optLong("threadId") else null,
-                            ),
-                        )
-                    }
+                    array.optJSONObject(index)?.let(::messageOf)?.let(::add)
                 }
             }
         }.getOrDefault(emptyList())
+    }
+
+    private fun messageOf(item: JSONObject): ScheduledMessage? {
+        val id = item.optString("id")
+        val address = item.optString("address")
+        val body = item.optString("body")
+        val sendAt = item.optLong("sendAtMillis")
+        if (!isValid(id = id, address = address, body = body, sendAt = sendAt)) return null
+        return ScheduledMessage(
+            id = id,
+            address = address,
+            body = body,
+            sendAtMillis = sendAt,
+            subscriptionId = if (item.has("subscriptionId")) item.optInt("subscriptionId") else null,
+            threadId = if (item.has("threadId")) item.optLong("threadId") else null,
+            repeat = if (item.has("repeat")) RepeatRule.fromName(item.optString("repeat")) else RepeatRule.NONE,
+        )
     }
 
     private fun isValid(

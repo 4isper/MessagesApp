@@ -5,8 +5,10 @@ import android.content.Context
 import android.content.Intent
 import android.util.Log
 import com.m4isper.messagesapp.MessagesApplication
+import com.m4isper.messagesapp.domain.model.RepeatRule
 import com.m4isper.messagesapp.domain.model.ScheduledMessage
 import com.m4isper.messagesapp.domain.model.SendMessageResult
+import com.m4isper.messagesapp.domain.model.nextOccurrence
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -37,7 +39,15 @@ class ScheduledSendReceiver : BroadcastReceiver() {
                 }
                 val result = graph.sendMessage(message.threadId, message.address, message.body, message.subscriptionId)
                 when (result) {
-                    is SendMessageResult.Queued -> graph.cancelScheduledMessage(id)
+                    is SendMessageResult.Queued -> {
+                        val next = message.nextOccurrence(System.currentTimeMillis())
+                        if (next == null) {
+                            graph.cancelScheduledMessage(id)
+                        } else {
+                            graph.updateScheduledMessage(next)
+                            ScheduledSendAlarmScheduler(application).schedule(next)
+                        }
+                    }
                     is SendMessageResult.Rejected -> {
                         Log.w(TAG, "Scheduled message rejected, will retry: ${result.reason}")
                         ScheduledSendAlarmScheduler(application).scheduleRetry(message)
@@ -77,6 +87,7 @@ class ScheduledSendReceiver : BroadcastReceiver() {
             sendAtMillis = sendAtMillis,
             subscriptionId = subscriptionId,
             threadId = threadId,
+            repeat = RepeatRule.fromName(intent.getStringExtra(EXTRA_REPEAT)),
         )
     }
 
@@ -88,6 +99,7 @@ class ScheduledSendReceiver : BroadcastReceiver() {
         const val EXTRA_SUBSCRIPTION_ID = "com.m4isper.messagesapp.extra.SUBSCRIPTION_ID"
         const val EXTRA_THREAD_ID = "com.m4isper.messagesapp.extra.THREAD_ID"
         const val EXTRA_SEND_AT = "com.m4isper.messagesapp.extra.SEND_AT"
+        const val EXTRA_REPEAT = "com.m4isper.messagesapp.extra.REPEAT"
         private const val TAG = "ScheduledSend"
     }
 }

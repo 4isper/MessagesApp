@@ -40,6 +40,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.domain.model.MessageTemplate
+import com.m4isper.messagesapp.domain.model.RepeatRule
 import com.m4isper.messagesapp.presentation.common.format.formatMessageDateTime
 import com.m4isper.messagesapp.presentation.common.format.rememberTimePattern
 import com.m4isper.messagesapp.ui.components.AppBottomSheet
@@ -242,11 +243,12 @@ internal fun filterTemplates(
 /** Лист выбора времени отложенной отправки: быстрые варианты и произвольные дата/время. */
 @Composable
 fun ScheduleSheet(
-    onPickAt: (Long) -> Unit,
+    onPickAt: (Long, RepeatRule) -> Unit,
     onDismiss: () -> Unit,
 ) {
     val spacing = LocalSpacing.current
     var pickingDateTime by remember { mutableStateOf(false) }
+    var repeat by remember { mutableStateOf(RepeatRule.NONE) }
     val options =
         listOf(
             stringResource(R.string.schedule_in_1h) to HOUR_MS,
@@ -262,11 +264,36 @@ fun ScheduleSheet(
             style = MaterialTheme.typography.titleLarge,
         )
         Column(modifier = Modifier.padding(top = spacing.s)) {
+            Text(
+                text = stringResource(R.string.schedule_repeat_title),
+                style = MaterialTheme.typography.titleSmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+            Row(
+                modifier =
+                    Modifier
+                        .fillMaxWidth()
+                        .horizontalScroll(rememberScrollState())
+                        .padding(vertical = spacing.xs),
+            ) {
+                RepeatRule.entries.forEach { rule ->
+                    FilterChip(
+                        selected = repeat == rule,
+                        onClick = { repeat = rule },
+                        label = { Text(stringResource(rule.labelRes())) },
+                        modifier =
+                            Modifier
+                                .padding(
+                                    end = spacing.xs,
+                                ).testTag("schedule_repeat_${rule.name.lowercase()}"),
+                    )
+                }
+            }
             options.forEach { (label, delay) ->
                 ScheduleOption(
                     label = label,
                     testTag = "schedule_option",
-                ) { onPickAt(System.currentTimeMillis() + delay) }
+                ) { onPickAt(System.currentTimeMillis() + delay, repeat) }
             }
             ScheduleOption(
                 label = stringResource(R.string.schedule_pick_datetime),
@@ -278,7 +305,7 @@ fun ScheduleSheet(
         DateTimePickerDialog(
             onPicked = { sendAtMillis ->
                 pickingDateTime = false
-                onPickAt(sendAtMillis)
+                onPickAt(sendAtMillis, repeat)
             },
             onDismiss = { pickingDateTime = false },
         )

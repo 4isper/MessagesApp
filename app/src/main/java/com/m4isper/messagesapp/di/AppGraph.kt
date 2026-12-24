@@ -26,6 +26,7 @@ import com.m4isper.messagesapp.domain.usecase.SendMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAppLanguageUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationArchivedUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSpamAddressUseCase
+import com.m4isper.messagesapp.domain.usecase.UpdateScheduledMessageUseCase
 import com.m4isper.messagesapp.presentation.security.ChatLockSession
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.DependencyGraph
@@ -91,6 +92,9 @@ interface AppGraph :
 
     /** Будильник отложенного SMS снимает запись из локального хранилища после отправки. */
     val cancelScheduledMessage: CancelScheduledMessageUseCase
+
+    /** Повторяющееся SMS после отправки переносится на следующий срок. */
+    val updateScheduledMessage: UpdateScheduledMessageUseCase
 
     /** После перезагрузки будильники отложенных SMS восстанавливаются из хранилища. */
     val observeScheduledMessages: ObserveScheduledMessagesUseCase

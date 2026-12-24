@@ -15,6 +15,7 @@ import com.m4isper.messagesapp.domain.model.Message
 import com.m4isper.messagesapp.domain.model.MessageStatus
 import com.m4isper.messagesapp.domain.model.MessageTemplate
 import com.m4isper.messagesapp.domain.model.MmsAttachmentDraft
+import com.m4isper.messagesapp.domain.model.RepeatRule
 import com.m4isper.messagesapp.domain.model.ScheduledMessage
 import com.m4isper.messagesapp.domain.model.SendFailureReason
 import com.m4isper.messagesapp.domain.model.SendMessageResult
@@ -158,7 +159,10 @@ private class ChatDraftScheduler(
 ) {
     fun scheduleAfter(delayMillis: Long) = scheduleAt(System.currentTimeMillis() + delayMillis)
 
-    fun scheduleAt(sendAtMillis: Long) {
+    fun scheduleAt(
+        sendAtMillis: Long,
+        repeat: RepeatRule = RepeatRule.NONE,
+    ) {
         val current = currentTarget()
         val address = current?.address
         val text = composerDraft.draft.value.trim()
@@ -173,6 +177,7 @@ private class ChatDraftScheduler(
             sendAtMillis = sendAtMillis,
             subscriptionId = resolveSim(),
             draftKey = draftKey(current.threadId, address),
+            repeat = repeat,
         )
     }
 
@@ -1044,7 +1049,10 @@ class ChatViewModel(
     fun scheduleDraft(delayMillis: Long) = draftScheduler.scheduleAfter(delayMillis)
 
     /** Откладывает текущий черновик на конкретное время: запись в хранилище + будильник. */
-    fun scheduleDraftAt(sendAtMillis: Long) = draftScheduler.scheduleAt(sendAtMillis)
+    fun scheduleDraftAt(
+        sendAtMillis: Long,
+        repeat: RepeatRule = RepeatRule.NONE,
+    ) = draftScheduler.scheduleAt(sendAtMillis, repeat)
 
     fun cancelScheduled(id: String) = draftScheduler.cancel(id)
 

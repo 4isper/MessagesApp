@@ -8,4 +8,6 @@ data class ScheduledMessage(
     val sendAtMillis: Long,
     val subscriptionId: Int? = null,
     val threadId: Long? = null,
+    /** Повтор после успешной отправки: дни рождения, напоминания и т. п. */
+    val repeat: RepeatRule = RepeatRule.NONE,
 )

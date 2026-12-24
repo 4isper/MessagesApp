@@ -1,5 +1,6 @@
 package com.m4isper.messagesapp.data.scheduled
 
+import com.m4isper.messagesapp.domain.model.RepeatRule
 import com.m4isper.messagesapp.domain.model.ScheduledMessage
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.runBlocking
@@ -26,6 +27,7 @@ class SharedPrefsScheduledStoreTest {
                     sendAtMillis = 1_000L,
                     subscriptionId = 2,
                     threadId = 7L,
+                    repeat = RepeatRule.YEARLY,
                 ),
             )
 
@@ -35,6 +37,8 @@ class SharedPrefsScheduledStoreTest {
             assertEquals(2, restored.first().subscriptionId)
             assertEquals(7L, restored.first().threadId)
             assertEquals(1_000L, restored.first().sendAtMillis)
+            assertEquals(RepeatRule.YEARLY, restored.first().repeat)
+            assertEquals(RepeatRule.NONE, restored.last().repeat)
         }
 
     @Test

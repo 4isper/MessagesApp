@@ -62,6 +62,7 @@ class ScheduledSendAlarmScheduler(
                 putExtra(ScheduledSendReceiver.EXTRA_SEND_AT, message.sendAtMillis)
                 message.subscriptionId?.let { putExtra(ScheduledSendReceiver.EXTRA_SUBSCRIPTION_ID, it) }
                 message.threadId?.let { putExtra(ScheduledSendReceiver.EXTRA_THREAD_ID, it) }
+                putExtra(ScheduledSendReceiver.EXTRA_REPEAT, message.repeat.name)
             }
         return PendingIntent.getBroadcast(context, message.id.hashCode(), intent, flags)
     }

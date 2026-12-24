@@ -1,5 +1,6 @@
 package com.m4isper.messagesapp.presentation.chat
 
+import com.m4isper.messagesapp.domain.model.RepeatRule
 import com.m4isper.messagesapp.domain.model.ScheduledMessage
 import com.m4isper.messagesapp.domain.usecase.AddScheduledMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.CancelScheduledMessageUseCase
@@ -23,6 +24,7 @@ internal class ChatScheduledDraft(
         sendAtMillis: Long,
         subscriptionId: Int?,
         draftKey: String,
+        repeat: RepeatRule = RepeatRule.NONE,
     ) {
         val message =
             ScheduledMessage(
@@ -32,6 +34,7 @@ internal class ChatScheduledDraft(
                 sendAtMillis = sendAtMillis,
                 subscriptionId = subscriptionId,
                 threadId = threadId,
+                repeat = repeat,
             )
         scope.launch {
             addScheduledMessage(message)
