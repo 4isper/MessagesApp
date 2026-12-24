@@ -198,4 +198,46 @@ class ExportViewModelTest {
             assertTrue(allText.indexOf("=== Анна ===") < allText.indexOf("=== Борис ==="))
             assertTrue(allText.contains("] Борис: Секрет"))
         }
+
+    @Test
+    fun `query filters visible chats by title or address and keeps selection on all chats`() =
+        runTest {
+            conversations.conversations.value =
+                listOf(summary(1L, "Анна", 300L), summary(2L, "Борис", 200L), summary(3L, "Аня", 100L))
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            advanceUntilIdle()
+
+            viewModel.setQuery("ан")
+            advanceUntilIdle()
+            assertEquals(
+                listOf(1L, 3L),
+                viewModel.uiState.value.visibleConversations
+                    .map { it.threadId },
+            )
+            assertTrue(viewModel.uiState.value.allSelected)
+            assertEquals(3, viewModel.uiState.value.selectedCount)
+
+            viewModel.toggleThread(1L)
+            advanceUntilIdle()
+            assertFalse(viewModel.uiState.value.isSelected(1L))
+            assertTrue(viewModel.uiState.value.isSelected(3L))
+            assertFalse(viewModel.uiState.value.allSelected)
+
+            viewModel.setQuery("+79990002")
+            advanceUntilIdle()
+            assertEquals(
+                listOf(2L),
+                viewModel.uiState.value.visibleConversations
+                    .map { it.threadId },
+            )
+
+            viewModel.setQuery("  ")
+            advanceUntilIdle()
+            assertEquals(
+                listOf(1L, 2L, 3L),
+                viewModel.uiState.value.visibleConversations
+                    .map { it.threadId },
+            )
+        }
 }

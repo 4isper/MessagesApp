@@ -20,13 +20,22 @@ import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.stateIn
 
-/** Состояние экрана экспорта: какие чаты выбраны (`null` — все) и формат файла. */
+/** Состояние экрана экспорта: какие чаты выбраны (`null` — все), формат файла и поиск по списку. */
 data class ExportUiState(
     val conversations: List<ConversationSummary> = emptyList(),
     val selectedIds: Set<Long>? = null,
     val format: ExportFormat = ExportFormat.JSON,
+    val query: String = "",
 ) {
     fun isSelected(threadId: Long): Boolean = selectedIds == null || threadId in selectedIds
+
+    /** Чаты, попадающие под строку поиска; пустой запрос показывает весь список. */
+    val visibleConversations: List<ConversationSummary>
+        get() {
+            val needle = query.trim().lowercase()
+            if (needle.isEmpty()) return conversations
+            return conversations.filter { conversation -> conversation.matches(needle) }
+        }
 
     val allSelected: Boolean
         get() =
@@ -53,13 +62,14 @@ class ExportViewModel(
 ) : ViewModel() {
     private val selectedIds = MutableStateFlow<Set<Long>?>(null)
     private val format = MutableStateFlow(ExportFormat.JSON)
+    private val query = MutableStateFlow("")
     private val conversations =
         observeConversations()
             .map { list -> (list.active + list.archived).sortedByDescending { item -> item.dateMillis } }
 
     val uiState: StateFlow<ExportUiState> =
-        combine(conversations, selectedIds, format) { list, selected, chosenFormat ->
-            ExportUiState(conversations = list, selectedIds = selected, format = chosenFormat)
+        combine(conversations, selectedIds, format, query) { list, selected, chosenFormat, filter ->
+            ExportUiState(conversations = list, selectedIds = selected, format = chosenFormat, query = filter)
         }.stateIn(
             scope = viewModelScope,
             started = SharingStarted.WhileSubscribed(STOP_TIMEOUT_MILLIS),
@@ -68,6 +78,10 @@ class ExportViewModel(
 
     fun setFormat(value: ExportFormat) {
         format.value = value
+    }
+
+    fun setQuery(value: String) {
+        query.value = value
     }
 
     fun toggleAll() {
@@ -114,3 +128,13 @@ class ExportViewModel(
         const val STOP_TIMEOUT_MILLIS = 5_000L
     }
 }
+
+private fun ConversationSummary.matches(needle: String): Boolean =
+    title.lowercase().contains(needle) ||
+        participants.any { participant ->
+            participant.address.lowercase().contains(needle) ||
+                participant.displayName
+                    .orEmpty()
+                    .lowercase()
+                    .contains(needle)
+        }

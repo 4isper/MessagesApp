@@ -15,9 +15,13 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Search
 import androidx.compose.material3.Button
 import androidx.compose.material3.Checkbox
+import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.RadioButton
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
@@ -127,29 +131,12 @@ fun ExportScreen(
                         .padding(vertical = spacing.s),
             ) {
                 ExportFormatSection(format = uiState.format, onFormatChange = viewModel::setFormat)
-                SettingsSection(title = stringResource(R.string.export_chats_title)) {
-                    if (uiState.conversations.isEmpty()) {
-                        SettingsInfo(
-                            label = stringResource(R.string.export_chats_empty),
-                            testTag = "export_chats_empty",
-                        )
-                    } else {
-                        ExportChatRow(
-                            title = stringResource(R.string.export_chats_all),
-                            checked = uiState.allSelected,
-                            onToggle = viewModel::toggleAll,
-                            testTag = "export_all_chats",
-                        )
-                        uiState.conversations.forEach { conversation ->
-                            ExportChatRow(
-                                title = conversation.title.ifBlank { conversation.primary?.address.orEmpty() },
-                                checked = uiState.isSelected(conversation.threadId),
-                                onToggle = { viewModel.toggleThread(conversation.threadId) },
-                                testTag = "export_chat_${conversation.threadId}",
-                            )
-                        }
-                    }
-                }
+                ExportChatsSection(
+                    uiState = uiState,
+                    onToggleAll = viewModel::toggleAll,
+                    onToggleThread = viewModel::toggleThread,
+                    onQueryChange = viewModel::setQuery,
+                )
                 Button(
                     onClick = {
                         pendingSelection = uiState.selectedIds
@@ -227,6 +214,59 @@ private fun launchExport(
         ExportFormat.JSON -> launchJson()
         ExportFormat.SMS_BACKUP_XML -> launchXml()
         ExportFormat.TEXT -> launchText()
+    }
+}
+
+@Composable
+private fun ExportChatsSection(
+    uiState: ExportUiState,
+    onToggleAll: () -> Unit,
+    onToggleThread: (Long) -> Unit,
+    onQueryChange: (String) -> Unit,
+) {
+    val spacing = LocalSpacing.current
+    SettingsSection(title = stringResource(R.string.export_chats_title)) {
+        if (uiState.conversations.isEmpty()) {
+            SettingsInfo(
+                label = stringResource(R.string.export_chats_empty),
+                testTag = "export_chats_empty",
+            )
+        } else {
+            OutlinedTextField(
+                value = uiState.query,
+                onValueChange = onQueryChange,
+                placeholder = { Text(stringResource(R.string.export_search_hint)) },
+                leadingIcon = { Icon(imageVector = Icons.Filled.Search, contentDescription = null) },
+                singleLine = true,
+                modifier =
+                    Modifier
+                        .fillMaxWidth()
+                        .padding(horizontal = spacing.m, vertical = spacing.xs)
+                        .testTag("export_search"),
+            )
+            ExportChatRow(
+                title = stringResource(R.string.export_chats_all),
+                checked = uiState.allSelected,
+                onToggle = onToggleAll,
+                testTag = "export_all_chats",
+            )
+            val visible = uiState.visibleConversations
+            if (visible.isEmpty()) {
+                SettingsInfo(
+                    label = stringResource(R.string.export_search_empty),
+                    testTag = "export_search_empty",
+                )
+            } else {
+                visible.forEach { conversation ->
+                    ExportChatRow(
+                        title = conversation.title.ifBlank { conversation.primary?.address.orEmpty() },
+                        checked = uiState.isSelected(conversation.threadId),
+                        onToggle = { onToggleThread(conversation.threadId) },
+                        testTag = "export_chat_${conversation.threadId}",
+                    )
+                }
+            }
+        }
     }
 }
 
