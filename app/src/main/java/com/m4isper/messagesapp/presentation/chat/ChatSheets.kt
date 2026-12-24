@@ -12,9 +12,13 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.Subject
 import androidx.compose.material.icons.filled.AttachFile
 import androidx.compose.material.icons.filled.Image
+import androidx.compose.material.icons.filled.Notifications
+import androidx.compose.material.icons.filled.Vibration
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -25,6 +29,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.ui.components.AppBottomSheet
@@ -199,3 +204,84 @@ private fun ScheduleOption(
 
 private val SHEET_LIST_MAX_HEIGHT = 420.dp
 private const val HOUR_MS = 60 * 60 * 1000L
+
+/** Лист звука и вибрации уведомлений открытого диалога. */
+@Composable
+fun ChatSoundSheet(
+    soundLabel: String,
+    hasCustomSound: Boolean,
+    vibration: Boolean,
+    onPickSound: () -> Unit,
+    onResetSound: () -> Unit,
+    onVibrationChange: (Boolean) -> Unit,
+    onDismiss: () -> Unit,
+) {
+    val spacing = LocalSpacing.current
+    AppBottomSheet(
+        onDismissRequest = onDismiss,
+        modifier = Modifier.testTag("chat_sound_sheet"),
+    ) {
+        Text(
+            text = stringResource(R.string.chat_menu_sound),
+            style = MaterialTheme.typography.titleLarge,
+        )
+        Row(
+            modifier =
+                Modifier
+                    .fillMaxWidth()
+                    .clickable(onClick = onPickSound)
+                    .padding(vertical = spacing.m)
+                    .testTag("chat_sound_pick"),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Icon(
+                imageVector = Icons.Filled.Notifications,
+                contentDescription = null,
+                tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                modifier = Modifier.padding(end = spacing.s),
+            )
+            Column(modifier = Modifier.weight(1f)) {
+                Text(
+                    text = stringResource(R.string.chat_sound_title),
+                    style = MaterialTheme.typography.bodyLarge,
+                )
+                Text(
+                    text = soundLabel,
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
+                )
+            }
+        }
+        if (hasCustomSound) {
+            TextButton(
+                onClick = onResetSound,
+                modifier = Modifier.testTag("chat_sound_reset"),
+            ) {
+                Text(stringResource(R.string.chat_sound_reset))
+            }
+        }
+        Row(
+            modifier = Modifier.fillMaxWidth().padding(vertical = spacing.s),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Icon(
+                imageVector = Icons.Filled.Vibration,
+                contentDescription = null,
+                tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                modifier = Modifier.padding(end = spacing.s),
+            )
+            Text(
+                text = stringResource(R.string.chat_vibration_title),
+                style = MaterialTheme.typography.bodyLarge,
+                modifier = Modifier.weight(1f),
+            )
+            Switch(
+                checked = vibration,
+                onCheckedChange = onVibrationChange,
+                modifier = Modifier.testTag("chat_vibration_switch"),
+            )
+        }
+    }
+}

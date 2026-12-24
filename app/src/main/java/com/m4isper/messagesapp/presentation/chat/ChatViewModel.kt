@@ -8,6 +8,7 @@ import com.m4isper.messagesapp.domain.conversations.quotedReplyBody
 import com.m4isper.messagesapp.domain.conversations.simKey
 import com.m4isper.messagesapp.domain.model.AppSettings
 import com.m4isper.messagesapp.domain.model.ChatTextSize
+import com.m4isper.messagesapp.domain.model.ConversationFlags
 import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.domain.model.Message
 import com.m4isper.messagesapp.domain.model.MessageStatus
@@ -28,6 +29,7 @@ import com.m4isper.messagesapp.domain.usecase.LoadSimChoiceUseCase
 import com.m4isper.messagesapp.domain.usecase.LoadSimsUseCase
 import com.m4isper.messagesapp.domain.usecase.MarkConversationReadUseCase
 import com.m4isper.messagesapp.domain.usecase.MarkConversationUnreadUseCase
+import com.m4isper.messagesapp.domain.usecase.ObserveConversationFlagsUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveMessagesUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveScheduledMessagesUseCase
@@ -39,12 +41,15 @@ import com.m4isper.messagesapp.domain.usecase.SaveDraftUseCase
 import com.m4isper.messagesapp.domain.usecase.SaveSimChoiceUseCase
 import com.m4isper.messagesapp.domain.usecase.SendMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.SendMmsUseCase
+import com.m4isper.messagesapp.domain.usecase.SetConversationSoundUseCase
+import com.m4isper.messagesapp.domain.usecase.SetConversationVibrationUseCase
 import com.m4isper.messagesapp.domain.usecase.SetMessageStarredUseCase
 import com.m4isper.messagesapp.presentation.common.Loadable
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.ContributesIntoMap
 import dev.zacsweers.metro.Inject
 import dev.zacsweers.metrox.viewmodel.ViewModelKey
+import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -131,12 +136,94 @@ private class ChatReplyState {
     fun bodyFor(draft: String): String = target.value?.let { quotedReplyBody(it.body, draft) } ?: draft
 }
 
+/** Настройки звука и вибрации уведомлений по диалогам. */
+private class ChatNotificationStyle(
+    private val scope: CoroutineScope,
+    observeFlags: ObserveConversationFlagsUseCase,
+    private val setSoundUseCase: SetConversationSoundUseCase,
+    private val setVibrationUseCase: SetConversationVibrationUseCase,
+) {
+    val flags = MutableStateFlow(ConversationFlags())
+
+    init {
+        scope.launch {
+            observeFlags()
+                .catch { emit(ConversationFlags()) }
+                .collect { value -> flags.value = value }
+        }
+    }
+
+    fun setSoundUri(
+        threadId: Long,
+        uri: String?,
+    ) {
+        scope.launch { setSoundUseCase(threadId, uri) }
+    }
+
+    fun setVibration(
+        threadId: Long,
+        enabled: Boolean,
+    ) {
+        scope.launch { setVibrationUseCase(threadId, enabled) }
+    }
+}
+
+/** Отправляет SMS каждому адресату по очереди; первый отказ сохраняется для снекбара. */
+private suspend fun dispatchSms(
+    current: ChatTarget,
+    address: String,
+    body: String,
+    effectiveSim: Int?,
+    sendMessageUseCase: SendMessageUseCase,
+): SendOutcome {
+    var firstQueued: SendMessageResult.Queued? = null
+    var rejection: SendFailureReason? = null
+    for (recipient in listOf(address) + current.extraAddresses) {
+        val thread = if (recipient == address) current.threadId else null
+        when (val result = sendMessageUseCase(thread, recipient, body, effectiveSim)) {
+            is SendMessageResult.Queued -> if (firstQueued == null) firstQueued = result
+            is SendMessageResult.Rejected -> if (rejection == null) rejection = result.reason
+        }
+    }
+    return SendOutcome(firstQueued = firstQueued, rejection = rejection)
+}
+
+/** MMS при вложениях или теме, иначе SMS; групповая MMS уходит одним PDU на все адреса. */
+private suspend fun dispatchDraft(
+    current: ChatTarget,
+    address: String,
+    body: String,
+    files: List<MmsAttachmentDraft>,
+    title: String,
+    effectiveSim: Int?,
+    sendMmsUseCase: SendMmsUseCase,
+    sendMessageUseCase: SendMessageUseCase,
+): SendOutcome =
+    if (files.isNotEmpty() || title.isNotBlank()) {
+        val result =
+            sendMmsUseCase(
+                current.threadId,
+                listOf(address) + current.extraAddresses,
+                body,
+                title,
+                files,
+                effectiveSim,
+            )
+        when (result) {
+            is SendMessageResult.Queued -> SendOutcome(firstQueued = result)
+            is SendMessageResult.Rejected -> SendOutcome(rejection = result.reason)
+        }
+    } else {
+        dispatchSms(current, address, body, effectiveSim, sendMessageUseCase)
+    }
+
 private data class ChatExtras(
     val forwardTargets: List<ConversationSummary>,
     val templates: List<String>,
     val scheduled: List<ScheduledMessage>,
     val replyTo: Message?,
     val firstUnreadKey: String?,
+    val flags: ConversationFlags,
 )
 
 /** Приводит параметры открытия чата к каноническому виду: без пустых адресов и дублей. */
@@ -233,6 +320,10 @@ data class ChatUiState(
     val replyTo: Message? = null,
     /** Ключ первого непрочитанного входящего на момент открытия чата. */
     val firstUnreadKey: String? = null,
+    /** Свой звук уведомлений диалога; `null` — звук по умолчанию. */
+    val chatSoundUri: String? = null,
+    /** Включена ли вибрация уведомлений этого диалога. */
+    val chatVibration: Boolean = true,
 )
 
 @OptIn(ExperimentalCoroutinesApi::class)
@@ -264,6 +355,9 @@ class ChatViewModel(
     observeSettings: ObserveSettingsUseCase,
     observeStarredKeys: ObserveStarredKeysUseCase,
     private val setMessageStarred: SetMessageStarredUseCase,
+    observeConversationFlags: ObserveConversationFlagsUseCase,
+    setConversationSound: SetConversationSoundUseCase,
+    setConversationVibration: SetConversationVibrationUseCase,
 ) : ViewModel() {
     private val target = MutableStateFlow<ChatTarget?>(null)
     private val composerDraft = ChatComposerDraft(loadMmsAttachment)
@@ -277,6 +371,8 @@ class ChatViewModel(
     private val scheduled = MutableStateFlow<List<ScheduledMessage>>(emptyList())
     private val reply = ChatReplyState()
     private val unread = ChatUnreadTracker()
+    private val notificationStyle =
+        ChatNotificationStyle(viewModelScope, observeConversationFlags, setConversationSound, setConversationVibration)
     private val starred = ChatStarredState(viewModelScope, observeStarredKeys, setMessageStarred)
     private val scheduledDrafts =
         ChatScheduledDraft(
@@ -402,13 +498,13 @@ class ChatViewModel(
                 )
             },
             combine(
-                forwardTargets,
-                templates,
-                scheduled,
-                reply.target,
-                unread.firstUnreadKey,
-            ) { targets, templateList, scheduledList, replyTarget, unreadKey ->
-                ChatExtras(targets, templateList, scheduledList, replyTarget, unreadKey)
+                combine(forwardTargets, templates) { targets, templateList -> targets to templateList },
+                combine(scheduled, reply.target, unread.firstUnreadKey) { list, replyTarget, unreadKey ->
+                    Triple(list, replyTarget, unreadKey)
+                },
+                notificationStyle.flags,
+            ) { (targets, templateList), (scheduledList, replyTarget, unreadKey), flags ->
+                ChatExtras(targets, templateList, scheduledList, replyTarget, unreadKey, flags)
             },
         ) { state, extras ->
             state.copy(
@@ -417,6 +513,8 @@ class ChatViewModel(
                 scheduled = extras.scheduled,
                 replyTo = extras.replyTo,
                 firstUnreadKey = extras.firstUnreadKey,
+                chatSoundUri = extras.flags.soundUris[state.threadId],
+                chatVibration = state.threadId?.let { id -> !extras.flags.isVibrationOff(id) } ?: true,
             )
         }.stateIn(
             scope = viewModelScope,
@@ -481,6 +579,16 @@ class ChatViewModel(
 
     fun cancelReply() = reply.cancel()
 
+    /** Выбирает свой звук уведомлений диалога; `null` возвращает звук по умолчанию. */
+    fun setChatSound(uri: String?) {
+        target.value?.threadId?.let { threadId -> notificationStyle.setSoundUri(threadId, uri) }
+    }
+
+    /** Включает или выключает вибрацию уведомлений этого диалога. */
+    fun setChatVibration(enabled: Boolean) {
+        target.value?.threadId?.let { threadId -> notificationStyle.setVibration(threadId, enabled) }
+    }
+
     fun onDraftChange(value: String) {
         composerDraft.setDraft(value)
         val current = target.value ?: return
@@ -536,56 +644,12 @@ class ChatViewModel(
             val chosenSim = chosenSimId.value
             val effectiveSim = resolveEffectiveSim(chosenSim, settings.value.defaultSimId, sims.value)
             val body = reply.bodyFor(composerDraft.draft.value)
-            val outcome = dispatchDraft(current, address, body, files, title, effectiveSim)
+            val outcome =
+                dispatchDraft(current, address, body, files, title, effectiveSim, sendMmsUseCase, sendMessageUseCase)
             applySendOutcome(current, address, key, chosenSim, outcome.firstQueued)
             if (outcome.rejection != null) event.value = ChatEvent.SendFailed(outcome.rejection)
             isSending.value = false
         }
-    }
-
-    private suspend fun dispatchDraft(
-        current: ChatTarget,
-        address: String,
-        body: String,
-        files: List<MmsAttachmentDraft>,
-        title: String,
-        effectiveSim: Int?,
-    ): SendOutcome =
-        if (files.isNotEmpty() || title.isNotBlank()) {
-            // MMS с несколькими адресатами уходит одной групповой MMS в общий диалог.
-            val result =
-                sendMmsUseCase(
-                    current.threadId,
-                    listOf(address) + current.extraAddresses,
-                    body,
-                    title,
-                    files,
-                    effectiveSim,
-                )
-            when (result) {
-                is SendMessageResult.Queued -> SendOutcome(firstQueued = result)
-                is SendMessageResult.Rejected -> SendOutcome(rejection = result.reason)
-            }
-        } else {
-            dispatchSms(current, address, body, effectiveSim)
-        }
-
-    private suspend fun dispatchSms(
-        current: ChatTarget,
-        address: String,
-        body: String,
-        effectiveSim: Int?,
-    ): SendOutcome {
-        var firstQueued: SendMessageResult.Queued? = null
-        var rejection: SendFailureReason? = null
-        for (recipient in listOf(address) + current.extraAddresses) {
-            val thread = if (recipient == address) current.threadId else null
-            when (val result = sendMessageUseCase(thread, recipient, body, effectiveSim)) {
-                is SendMessageResult.Queued -> if (firstQueued == null) firstQueued = result
-                is SendMessageResult.Rejected -> if (rejection == null) rejection = result.reason
-            }
-        }
-        return SendOutcome(firstQueued = firstQueued, rejection = rejection)
     }
 
     private suspend fun applySendOutcome(

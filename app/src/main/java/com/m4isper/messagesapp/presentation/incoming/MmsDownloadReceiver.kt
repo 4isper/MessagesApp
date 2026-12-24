@@ -118,7 +118,7 @@ class MmsDownloadReceiver : BroadcastReceiver() {
     ) {
         val graph = application.appGraph
         val participant = graph.contactsLookup.lookup(downloaded.sender)
-        val muted = graph.observeConversationFlags().first().isMuted(downloaded.threadId)
+        val flags = graph.observeConversationFlags().first()
         IncomingSmsNotifier.notifyIncoming(
             context = application,
             threadId = downloaded.threadId,
@@ -126,9 +126,11 @@ class MmsDownloadReceiver : BroadcastReceiver() {
             contactId = participant.contactId,
             title = participant.label,
             history = historyOf(application, downloaded),
-            muted = muted,
+            muted = flags.isMuted(downloaded.threadId),
             hideContent = graph.observeSecurity().first().hideNotificationPreviews,
             reminderDelayMillis = settings.unreadReminderMinutes.toLong() * MILLIS_PER_MINUTE,
+            soundUri = flags.soundUri(downloaded.threadId),
+            vibrate = !flags.isVibrationOff(downloaded.threadId),
         )
     }
 

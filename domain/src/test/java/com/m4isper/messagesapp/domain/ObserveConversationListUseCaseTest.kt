@@ -133,6 +133,16 @@ class ObserveConversationListUseCaseTest {
             val next = if (muted) current.mutedThreadIds + threadId else current.mutedThreadIds - threadId
             flags.value = current.copy(mutedThreadIds = next)
         }
+
+        override suspend fun setSoundUri(
+            threadId: Long,
+            uri: String?,
+        ) = Unit
+
+        override suspend fun setVibration(
+            threadId: Long,
+            enabled: Boolean,
+        ) = Unit
     }
 
     private val anna = conversation(1L, "+79990001122")

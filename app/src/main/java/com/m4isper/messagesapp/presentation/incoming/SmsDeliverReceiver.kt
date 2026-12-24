@@ -115,7 +115,7 @@ class SmsDeliverReceiver : BroadcastReceiver() {
     ) {
         val graph = application.appGraph
         val participant = graph.contactsLookup.lookup(sms.address)
-        val muted = graph.observeConversationFlags().first().isMuted(sms.threadId)
+        val flags = graph.observeConversationFlags().first()
         val hideContent = graph.observeSecurity().first().hideNotificationPreviews
         IncomingSmsNotifier.notifyIncoming(
             context = application,
@@ -124,9 +124,11 @@ class SmsDeliverReceiver : BroadcastReceiver() {
             contactId = participant.contactId,
             title = participant.label,
             history = historyOf(application, sms),
-            muted = muted,
+            muted = flags.isMuted(sms.threadId),
             hideContent = hideContent,
             reminderDelayMillis = settings.unreadReminderMinutes.toLong() * MILLIS_PER_MINUTE,
+            soundUri = flags.soundUri(sms.threadId),
+            vibrate = !flags.isVibrationOff(sms.threadId),
         )
     }
 

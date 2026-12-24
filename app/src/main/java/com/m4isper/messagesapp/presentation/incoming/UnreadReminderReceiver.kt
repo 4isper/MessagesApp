@@ -35,7 +35,8 @@ class UnreadReminderReceiver : BroadcastReceiver() {
                 // Напоминание могли выключить или изменить после планирования.
                 val reminderMinutes = settings.unreadReminderMinutes
                 if (reminderMinutes <= 0) return@launch
-                if (graph.observeConversationFlags().first().isMuted(threadId)) return@launch
+                val flags = graph.observeConversationFlags().first()
+                if (flags.isMuted(threadId)) return@launch
                 val history = graph.observeMessages(threadId).first()
                 val hasUnread = history.any { message -> !message.isOutgoing && !message.isRead }
                 if (!hasUnread) return@launch
@@ -49,6 +50,8 @@ class UnreadReminderReceiver : BroadcastReceiver() {
                     history = history,
                     hideContent = graph.observeSecurity().first().hideNotificationPreviews,
                     reminderDelayMillis = reminderMinutes.toLong() * MILLIS_PER_MINUTE,
+                    soundUri = flags.soundUri(threadId),
+                    vibrate = !flags.isVibrationOff(threadId),
                 )
             } catch (e: Exception) {
                 Log.e(TAG, "Unread reminder failed", e)

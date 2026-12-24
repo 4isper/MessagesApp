@@ -6,6 +6,7 @@ import android.app.NotificationManager
 import android.app.PendingIntent
 import android.content.Context
 import android.content.Intent
+import android.media.AudioAttributes
 import android.net.Uri
 import android.os.Build
 import androidx.core.app.NotificationCompat
@@ -73,6 +74,8 @@ object IncomingSmsNotifier {
         muted: Boolean = false,
         hideContent: Boolean = false,
         reminderDelayMillis: Long = UnreadReminderScheduler.DEFAULT_DELAY_MS,
+        soundUri: String? = null,
+        vibrate: Boolean = true,
     ) {
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU &&
             !hasPermission(context, Manifest.permission.POST_NOTIFICATIONS)
@@ -81,9 +84,9 @@ object IncomingSmsNotifier {
         }
         val ui = context.withAppLanguage()
         val manager = ui.getSystemService(NotificationManager::class.java) ?: return
-        ensureChannel(ui)
+        val channelId = resolveChannel(ui, manager, threadId, title, muted, soundUri, vibrate)
         val notification =
-            buildNotification(ui, threadId, address, contactId, title, history, muted, hideContent)
+            buildNotification(ui, channelId, threadId, address, contactId, title, history, muted, hideContent)
         manager.notify(threadId.toInt(), notification.build())
         if (!muted && reminderDelayMillis > 0) {
             UnreadReminderScheduler.schedule(ui, threadId, address, title, contactId, reminderDelayMillis)
@@ -92,8 +95,53 @@ object IncomingSmsNotifier {
         }
     }
 
+    /**
+     * Канал уведомления: обычный или беззвучный, либо отдельный канал диалога
+     * со своим звуком и вибрацией. Настройки канала в Android неизменяемы, поэтому
+     * вариант настройки входит в id канала.
+     */
+    private fun resolveChannel(
+        context: Context,
+        manager: NotificationManager,
+        threadId: Long,
+        title: String,
+        muted: Boolean,
+        soundUri: String?,
+        vibrate: Boolean,
+    ): String {
+        ensureChannel(context)
+        if (muted) return CHANNEL_ID_MUTED
+        return if (soundUri == null && vibrate) {
+            CHANNEL_ID
+        } else {
+            val id = "chat_${threadId}_${soundUri?.hashCode() ?: 0}_${if (vibrate) 1 else 0}"
+            val channel =
+                NotificationChannel(
+                    id,
+                    context.getString(R.string.notification_channel_chat, title.displayLabel()),
+                    NotificationManager.IMPORTANCE_HIGH,
+                ).apply {
+                    description = context.getString(R.string.notification_channel_description)
+                    if (soundUri != null) {
+                        setSound(
+                            Uri.parse(soundUri),
+                            AudioAttributes
+                                .Builder()
+                                .setUsage(AudioAttributes.USAGE_NOTIFICATION)
+                                .setContentType(AudioAttributes.CONTENT_TYPE_SONIFICATION)
+                                .build(),
+                        )
+                    }
+                    enableVibration(vibrate)
+                }
+            manager.createNotificationChannel(channel)
+            id
+        }
+    }
+
     private fun buildNotification(
         context: Context,
+        channelId: String,
         threadId: Long,
         address: String,
         contactId: Long?,
@@ -108,7 +156,7 @@ object IncomingSmsNotifier {
         val otpCode = if (hideContent) null else latestIncoming?.let { extractOtpCode(it.body) }
         val builder =
             NotificationCompat
-                .Builder(context, if (muted) CHANNEL_ID_MUTED else CHANNEL_ID)
+                .Builder(context, channelId)
                 .setSmallIcon(R.drawable.ic_stat_message)
                 .setContentIntent(contentIntent(context, threadId, address, title, contactId))
                 .setAutoCancel(true)

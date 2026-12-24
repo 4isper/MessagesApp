@@ -10,7 +10,7 @@ import dev.zacsweers.metro.SingleIn
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 
-/** Закреплённые и беззвучные диалоги в приватных SharedPreferences. */
+/** Закреплённые, беззвучные и настроенные по звуку/вибрации диалоги в приватных SharedPreferences. */
 @Inject
 @SingleIn(AppScope::class)
 @ContributesBinding(AppScope::class)
@@ -44,11 +44,57 @@ class SharedPrefsConversationFlagsStore(
         state.value = current.copy(mutedThreadIds = next)
     }
 
+    override suspend fun setSoundUri(
+        threadId: Long,
+        uri: String?,
+    ) {
+        val current = state.value
+        val next =
+            if (uri.isNullOrBlank()) {
+                current.soundUris - threadId
+            } else {
+                current.soundUris + (threadId to uri)
+            }
+        if (next == current.soundUris) return
+        val stored = next.map { (id, value) -> "$id$ENTRY_SEPARATOR$value" }.toSet()
+        prefs.edit().putStringSet(KEY_SOUNDS, stored).apply()
+        state.value = current.copy(soundUris = next)
+    }
+
+    override suspend fun setVibration(
+        threadId: Long,
+        enabled: Boolean,
+    ) {
+        val current = state.value
+        val next =
+            if (enabled) {
+                current.vibrationOffThreadIds - threadId
+            } else {
+                current.vibrationOffThreadIds + threadId
+            }
+        if (next == current.vibrationOffThreadIds) return
+        prefs.edit().putStringSet(KEY_VIBRATION_OFF, next.map(Long::toString).toSet()).apply()
+        state.value = current.copy(vibrationOffThreadIds = next)
+    }
+
     private fun read(): ConversationFlags =
         ConversationFlags(
             pinnedThreadIds = readIds(KEY_PINNED),
             mutedThreadIds = readIds(KEY_MUTED),
+            soundUris = readSounds(),
+            vibrationOffThreadIds = readIds(KEY_VIBRATION_OFF),
         )
+
+    private fun readSounds(): Map<Long, String> =
+        prefs
+            .getStringSet(KEY_SOUNDS, emptySet())
+            .orEmpty()
+            .mapNotNull { entry ->
+                val parts = entry.split(ENTRY_SEPARATOR, limit = 2)
+                val id = parts.firstOrNull()?.toLongOrNull() ?: return@mapNotNull null
+                val uri = parts.getOrNull(1)?.takeIf { it.isNotBlank() } ?: return@mapNotNull null
+                id to uri
+            }.toMap()
 
     private fun readIds(key: String): Set<Long> =
         prefs
@@ -61,5 +107,8 @@ class SharedPrefsConversationFlagsStore(
         const val PREFS_NAME = "conversation_flags"
         const val KEY_PINNED = "pinned_thread_ids"
         const val KEY_MUTED = "muted_thread_ids"
+        const val KEY_SOUNDS = "sound_uris"
+        const val KEY_VIBRATION_OFF = "vibration_off_thread_ids"
+        const val ENTRY_SEPARATOR = "|"
     }
 }

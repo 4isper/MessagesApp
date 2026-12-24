@@ -1,7 +1,11 @@
 package com.m4isper.messagesapp.presentation.chat
 
+import android.app.Activity
 import android.content.ClipData
 import android.content.ClipboardManager
+import android.content.Intent
+import android.media.RingtoneManager
+import android.net.Uri
 import android.os.Build
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
@@ -46,6 +50,7 @@ import androidx.compose.material.icons.filled.ErrorOutline
 import androidx.compose.material.icons.filled.KeyboardArrowDown
 import androidx.compose.material.icons.filled.MarkChatUnread
 import androidx.compose.material.icons.filled.MoreVert
+import androidx.compose.material.icons.filled.Notifications
 import androidx.compose.material.icons.filled.Person
 import androidx.compose.material.icons.filled.PersonAdd
 import androidx.compose.material.icons.filled.Refresh
@@ -91,6 +96,8 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Density
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import androidx.core.content.IntentCompat
+import androidx.core.net.toUri
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.domain.conversations.sameAddress
@@ -160,6 +167,7 @@ fun ChatScreen(
     var templatesOpen by remember { mutableStateOf(false) }
     var scheduleOpen by remember { mutableStateOf(false) }
     var attachmentSheetOpen by remember { mutableStateOf(false) }
+    var soundSheetOpen by remember { mutableStateOf(false) }
     // Перетаскивание файлов из других приложений в область чата добавляет их в черновик MMS.
     val dropTarget =
         remember(viewModel) {
@@ -182,6 +190,21 @@ fun ChatScreen(
     val filePicker =
         rememberLauncherForActivityResult(ActivityResultContracts.OpenMultipleDocuments()) { uris ->
             viewModel.addAttachments(uris.map { uri -> uri.toString() })
+        }
+    val soundPicker =
+        rememberLauncherForActivityResult(ActivityResultContracts.StartActivityForResult()) { result ->
+            if (result.resultCode == Activity.RESULT_OK) {
+                val picked =
+                    result.data?.let { data ->
+                        IntentCompat.getParcelableExtra(
+                            data,
+                            RingtoneManager.EXTRA_RINGTONE_PICKED_URI,
+                            Uri::class.java,
+                        )
+                    }
+                val defaultUri = RingtoneManager.getDefaultUri(RingtoneManager.TYPE_NOTIFICATION)
+                viewModel.setChatSound(picked?.takeIf { uri -> uri != defaultUri }?.toString())
+            }
         }
 
     LaunchedEffect(threadId, address, title, contactId, prefill, extraAddresses) {
@@ -265,6 +288,13 @@ fun ChatScreen(
         }
     }
 
+    val chatSoundLabel =
+        uiState.chatSoundUri?.let { uri ->
+            runCatching { RingtoneManager.getRingtone(context, uri.toUri())?.getTitle(context) }
+                .getOrNull()
+                ?: stringResource(R.string.chat_sound_custom)
+        } ?: stringResource(R.string.chat_sound_default)
+
     Scaffold(
         modifier = modifier.fillMaxSize().chatDropTarget(dropTarget),
         topBar = {
@@ -328,6 +358,12 @@ fun ChatScreen(
                     },
                     canRetryAllFailed = hasFailedMessages,
                     onRetryAllFailed = viewModel::retryAllFailed,
+                    onSoundClick =
+                        if (uiState.threadId != null) {
+                            { soundSheetOpen = true }
+                        } else {
+                            null
+                        },
                 )
             }
         },
@@ -508,6 +544,34 @@ fun ChatScreen(
             onDismiss = { attachmentSheetOpen = false },
         )
     }
+
+    if (soundSheetOpen) {
+        ChatSoundSheet(
+            soundLabel = chatSoundLabel,
+            hasCustomSound = uiState.chatSoundUri != null,
+            vibration = uiState.chatVibration,
+            onPickSound = {
+                soundSheetOpen = false
+                val defaultUri = RingtoneManager.getDefaultUri(RingtoneManager.TYPE_NOTIFICATION)
+                val intent =
+                    Intent(RingtoneManager.ACTION_RINGTONE_PICKER).apply {
+                        putExtra(RingtoneManager.EXTRA_RINGTONE_TYPE, RingtoneManager.TYPE_NOTIFICATION)
+                        putExtra(RingtoneManager.EXTRA_RINGTONE_TITLE, context.getString(R.string.chat_sound_pick))
+                        putExtra(RingtoneManager.EXTRA_RINGTONE_SHOW_DEFAULT, true)
+                        putExtra(RingtoneManager.EXTRA_RINGTONE_SHOW_SILENT, false)
+                        putExtra(
+                            RingtoneManager.EXTRA_RINGTONE_EXISTING_URI,
+                            uiState.chatSoundUri?.toUri() ?: defaultUri,
+                        )
+                        putExtra(RingtoneManager.EXTRA_RINGTONE_DEFAULT_URI, defaultUri)
+                    }
+                runCatching { soundPicker.launch(intent) }
+            },
+            onResetSound = { viewModel.setChatSound(null) },
+            onVibrationChange = viewModel::setChatVibration,
+            onDismiss = { soundSheetOpen = false },
+        )
+    }
 }
 
 @Composable
@@ -533,6 +597,7 @@ private fun ChatTopBarHost(
     onSelectMessages: () -> Unit,
     canRetryAllFailed: Boolean,
     onRetryAllFailed: () -> Unit,
+    onSoundClick: (() -> Unit)?,
 ) {
     if (searchOpen) {
         ChatSearchTopBar(
@@ -559,6 +624,7 @@ private fun ChatTopBarHost(
             onSelectMessages = onSelectMessages,
             canRetryAllFailed = canRetryAllFailed,
             onRetryAllFailed = onRetryAllFailed,
+            onSoundClick = onSoundClick,
         )
     }
 }
@@ -760,6 +826,7 @@ private fun ScheduledMessagesRow(
 }
 
 @OptIn(ExperimentalMaterial3Api::class)
+@Suppress("CyclomaticComplexMethod") // Осознанно: шапка чата держит поиск, звонок, контакт и меню действий.
 @Composable
 private fun ChatTopBar(
     title: String,
@@ -775,6 +842,7 @@ private fun ChatTopBar(
     onSelectMessages: () -> Unit,
     canRetryAllFailed: Boolean,
     onRetryAllFailed: () -> Unit,
+    onSoundClick: (() -> Unit)?,
 ) {
     val context = LocalContext.current
     val spacing = LocalSpacing.current
@@ -879,6 +947,17 @@ private fun ChatTopBar(
                                 expanded = menuOpen,
                                 onDismissRequest = { menuOpen = false },
                             ) {
+                                if (onSoundClick != null) {
+                                    AppMenuItem(
+                                        text = stringResource(R.string.chat_menu_sound),
+                                        onClick = {
+                                            menuOpen = false
+                                            onSoundClick()
+                                        },
+                                        icon = Icons.Filled.Notifications,
+                                        modifier = Modifier.testTag("chat_sound_menu"),
+                                    )
+                                }
                                 AppMenuItem(
                                     text = stringResource(R.string.chat_copy_number),
                                     onClick = {

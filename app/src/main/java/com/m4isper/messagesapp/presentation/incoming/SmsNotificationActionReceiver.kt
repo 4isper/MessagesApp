@@ -144,7 +144,7 @@ class SmsNotificationActionReceiver : BroadcastReceiver() {
                     emptyList()
                 }
         if (history.isNotEmpty()) {
-            val muted = graph.observeConversationFlags().first().isMuted(threadId)
+            val flags = graph.observeConversationFlags().first()
             val settings = graph.observeSettings().first()
             IncomingSmsNotifier.notifyIncoming(
                 context = application,
@@ -153,9 +153,11 @@ class SmsNotificationActionReceiver : BroadcastReceiver() {
                 contactId = participant.contactId,
                 title = participant.label,
                 history = history,
-                muted = muted,
+                muted = flags.isMuted(threadId),
                 hideContent = graph.observeSecurity().first().hideNotificationPreviews,
                 reminderDelayMillis = settings.unreadReminderMinutes.toLong() * MILLIS_PER_MINUTE,
+                soundUri = flags.soundUri(threadId),
+                vibrate = !flags.isVibrationOff(threadId),
             )
         }
     }

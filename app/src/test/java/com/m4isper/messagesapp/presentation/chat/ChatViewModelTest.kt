@@ -18,6 +18,7 @@ import com.m4isper.messagesapp.domain.usecase.LoadSimChoiceUseCase
 import com.m4isper.messagesapp.domain.usecase.LoadSimsUseCase
 import com.m4isper.messagesapp.domain.usecase.MarkConversationReadUseCase
 import com.m4isper.messagesapp.domain.usecase.MarkConversationUnreadUseCase
+import com.m4isper.messagesapp.domain.usecase.ObserveConversationFlagsUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveMessagesUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveScheduledMessagesUseCase
@@ -29,6 +30,8 @@ import com.m4isper.messagesapp.domain.usecase.SaveDraftUseCase
 import com.m4isper.messagesapp.domain.usecase.SaveSimChoiceUseCase
 import com.m4isper.messagesapp.domain.usecase.SendMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.SendMmsUseCase
+import com.m4isper.messagesapp.domain.usecase.SetConversationSoundUseCase
+import com.m4isper.messagesapp.domain.usecase.SetConversationVibrationUseCase
 import com.m4isper.messagesapp.domain.usecase.SetMessageStarredUseCase
 import com.m4isper.messagesapp.testing.FakeArchiveStore
 import com.m4isper.messagesapp.testing.FakeBlockStore
@@ -123,6 +126,9 @@ class ChatViewModelTest {
             observeSettings = ObserveSettingsUseCase(settings),
             observeStarredKeys = ObserveStarredKeysUseCase(starred),
             setMessageStarred = SetMessageStarredUseCase(starred),
+            observeConversationFlags = ObserveConversationFlagsUseCase(flags),
+            setConversationSound = SetConversationSoundUseCase(flags),
+            setConversationVibration = SetConversationVibrationUseCase(flags),
         )
 
     private fun TestScope.collectState(viewModel: ChatViewModel) {
@@ -661,6 +667,33 @@ class ChatViewModelTest {
             assertEquals(sendAt, stored.sendAtMillis)
             assertEquals("Позже", stored.body)
             assertEquals("", viewModel.uiState.value.draft)
+        }
+
+    @Test
+    fun `chat sound and vibration are stored per thread and exposed in state`() =
+        runTest {
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            viewModel.open(threadId = 7L, address = "+79990001122", title = "Контакт", contactId = null)
+            advanceUntilIdle()
+
+            viewModel.setChatSound("content://media/ringtone/1")
+            viewModel.setChatVibration(false)
+            advanceUntilIdle()
+
+            assertEquals("content://media/ringtone/1", flags.state.value.soundUri(7L))
+            assertTrue(flags.state.value.isVibrationOff(7L))
+            assertEquals("content://media/ringtone/1", viewModel.uiState.value.chatSoundUri)
+            assertFalse(viewModel.uiState.value.chatVibration)
+
+            viewModel.setChatSound(null)
+            viewModel.setChatVibration(true)
+            advanceUntilIdle()
+
+            assertNull(flags.state.value.soundUri(7L))
+            assertFalse(flags.state.value.isVibrationOff(7L))
+            assertNull(viewModel.uiState.value.chatSoundUri)
+            assertTrue(viewModel.uiState.value.chatVibration)
         }
 
     @Test

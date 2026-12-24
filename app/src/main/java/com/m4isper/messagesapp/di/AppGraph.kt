@@ -36,6 +36,7 @@ interface AppGraph :
     SimUseCaseProviders,
     SettingsUseCaseProviders,
     ConversationToolsUseCaseProviders,
+    ConversationStyleUseCaseProviders,
     SearchBackupUseCaseProviders,
     StarredUseCaseProviders,
     SecurityUseCaseProviders,

@@ -324,6 +324,36 @@ class FakeFlagsStore : ConversationFlagsStore {
                     if (muted) state.value.mutedThreadIds + threadId else state.value.mutedThreadIds - threadId,
             )
     }
+
+    override suspend fun setSoundUri(
+        threadId: Long,
+        uri: String?,
+    ) {
+        state.value =
+            state.value.copy(
+                soundUris =
+                    if (uri.isNullOrBlank()) {
+                        state.value.soundUris - threadId
+                    } else {
+                        state.value.soundUris + (threadId to uri)
+                    },
+            )
+    }
+
+    override suspend fun setVibration(
+        threadId: Long,
+        enabled: Boolean,
+    ) {
+        state.value =
+            state.value.copy(
+                vibrationOffThreadIds =
+                    if (enabled) {
+                        state.value.vibrationOffThreadIds - threadId
+                    } else {
+                        state.value.vibrationOffThreadIds + threadId
+                    },
+            )
+    }
 }
 
 class FakeDraftStore : DraftStore {
