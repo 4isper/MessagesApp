@@ -219,6 +219,8 @@ fun ConversationsScreen(
     if (showNewMessageDialog) {
         NewMessageDialog(
             prefill = pendingNewMessagePrefill,
+            contacts = uiState.contacts,
+            onLoadContacts = viewModel::loadContacts,
             onDismiss = {
                 showNewMessageDialog = false
                 pendingNewMessagePrefill = null

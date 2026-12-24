@@ -1,8 +1,10 @@
 package com.m4isper.messagesapp.di
 
+import com.m4isper.messagesapp.domain.repository.ContactsRepository
 import com.m4isper.messagesapp.domain.repository.ConversationRepository
 import com.m4isper.messagesapp.domain.usecase.BuildBackupJsonUseCase
 import com.m4isper.messagesapp.domain.usecase.ImportBackupUseCase
+import com.m4isper.messagesapp.domain.usecase.LoadPhoneContactsUseCase
 import com.m4isper.messagesapp.domain.usecase.SearchMessagesUseCase
 import dev.zacsweers.metro.Provides
 
@@ -20,4 +22,8 @@ interface SearchBackupUseCaseProviders {
     @Provides
     fun provideImportBackupUseCase(repository: ConversationRepository): ImportBackupUseCase =
         ImportBackupUseCase(repository)
+
+    @Provides
+    fun provideLoadPhoneContactsUseCase(repository: ContactsRepository): LoadPhoneContactsUseCase =
+        LoadPhoneContactsUseCase(repository)
 }

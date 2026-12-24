@@ -6,9 +6,11 @@ import com.m4isper.messagesapp.domain.conversations.filterConversations
 import com.m4isper.messagesapp.domain.conversations.withDraftSnippets
 import com.m4isper.messagesapp.domain.model.ConversationList
 import com.m4isper.messagesapp.domain.model.ConversationSummary
+import com.m4isper.messagesapp.domain.model.PhoneContact
 import com.m4isper.messagesapp.domain.model.SearchMessageHit
 import com.m4isper.messagesapp.domain.usecase.BlockConversationUseCase
 import com.m4isper.messagesapp.domain.usecase.DeleteConversationUseCase
+import com.m4isper.messagesapp.domain.usecase.LoadPhoneContactsUseCase
 import com.m4isper.messagesapp.domain.usecase.MarkConversationReadUseCase
 import com.m4isper.messagesapp.domain.usecase.MarkConversationUnreadUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
@@ -64,6 +66,8 @@ data class ConversationsUiState(
     val deleteWindow: DeleteWindow? = null,
     /** Найденные по тексту сообщения во всех ветках (полнотекстовый поиск). */
     val searchHits: List<SearchMessageHit> = emptyList(),
+    /** Контакты с номерами для пикера в листе нового сообщения. */
+    val contacts: List<PhoneContact> = emptyList(),
 )
 
 @OptIn(ExperimentalCoroutinesApi::class)
@@ -83,7 +87,9 @@ class ConversationsViewModel(
     private val setConversationMuted: SetConversationMutedUseCase,
     private val searchMessages: SearchMessagesUseCase,
     observeDrafts: ObserveDraftsUseCase,
+    private val loadPhoneContacts: LoadPhoneContactsUseCase,
 ) : ViewModel() {
+    private val contacts = MutableStateFlow<List<PhoneContact>>(emptyList())
     private val searchHits = MutableStateFlow<List<SearchMessageHit>>(emptyList())
     private var searchJob: Job? = null
     private val query = MutableStateFlow("")
@@ -135,11 +141,20 @@ class ConversationsViewModel(
                 event = pendingEvent,
                 deleteWindow = window,
             )
-        }.combine(searchHits) { state, hits -> state.copy(searchHits = hits) }.stateIn(
-            scope = viewModelScope,
-            started = SharingStarted.WhileSubscribed(STOP_TIMEOUT_MILLIS),
-            initialValue = ConversationsUiState(),
-        )
+        }.combine(searchHits) { state, hits -> state.copy(searchHits = hits) }
+            .combine(contacts) { state, list -> state.copy(contacts = list) }
+            .stateIn(
+                scope = viewModelScope,
+                started = SharingStarted.WhileSubscribed(STOP_TIMEOUT_MILLIS),
+                initialValue = ConversationsUiState(),
+            )
+
+    /** Загружает контакты для пикера получателей; без доступа к ним список остаётся пустым. */
+    fun loadContacts() {
+        viewModelScope.launch {
+            contacts.value = runCatching { loadPhoneContacts() }.getOrDefault(emptyList())
+        }
+    }
 
     fun onQueryChange(value: String) {
         query.value = value
