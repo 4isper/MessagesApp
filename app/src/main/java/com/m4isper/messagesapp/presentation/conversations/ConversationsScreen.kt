@@ -87,6 +87,7 @@ fun ConversationsScreen(
     onOpenSearchHit: (SearchMessageHit, ConversationSummary?) -> Unit = { _, _ -> },
     onNewChat: (addresses: List<String>, prefill: String?) -> Unit,
     onOpenArchive: () -> Unit,
+    onOpenLocked: () -> Unit,
     onOpenBlocked: () -> Unit,
     onOpenStarred: () -> Unit,
     onOpenSettings: () -> Unit,
@@ -212,6 +213,7 @@ fun ConversationsScreen(
             viewModel.markConversationsRead(ids)
         },
         onOpenArchive = onOpenArchive,
+        onOpenLocked = onOpenLocked,
         onOpenBlocked = onOpenBlocked,
         onOpenStarred = onOpenStarred,
         onOpenSettings = onOpenSettings,
@@ -362,6 +364,7 @@ private fun ConversationsScaffold(
     onDeleteSelected: (Set<Long>) -> Unit,
     onMarkReadSelected: (Set<Long>) -> Unit,
     onOpenArchive: () -> Unit,
+    onOpenLocked: () -> Unit,
     onOpenBlocked: () -> Unit,
     onOpenStarred: () -> Unit,
     onOpenSettings: () -> Unit,
@@ -415,6 +418,7 @@ private fun ConversationsScaffold(
                     onSearchClose = onSearchClose,
                     onSettingsClick = onOpenSettings,
                     onArchiveClick = onOpenArchive,
+                    onLockedClick = onOpenLocked,
                     onBlockedClick = onOpenBlocked,
                     onStarredClick = onOpenStarred,
                     onSelectChats = {

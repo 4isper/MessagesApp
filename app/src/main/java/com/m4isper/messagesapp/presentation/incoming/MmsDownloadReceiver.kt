@@ -127,7 +127,9 @@ class MmsDownloadReceiver : BroadcastReceiver() {
             title = participant.label,
             history = historyOf(application, downloaded),
             muted = flags.isMuted(downloaded.threadId),
-            hideContent = graph.observeSecurity().first().hideNotificationPreviews,
+            hideContent =
+                graph.observeSecurity().first().hideNotificationPreviews ||
+                    flags.isLocked(downloaded.threadId),
             reminderDelayMillis = settings.unreadReminderMinutes.toLong() * MILLIS_PER_MINUTE,
             soundUri = flags.soundUri(downloaded.threadId),
             vibrate = !flags.isVibrationOff(downloaded.threadId),

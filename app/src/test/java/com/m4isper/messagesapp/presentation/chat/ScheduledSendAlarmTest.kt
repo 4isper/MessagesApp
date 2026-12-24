@@ -25,6 +25,12 @@ class ScheduledSendAlarmTest {
 
     private fun scheduledAlarms(): List<ShadowAlarmManager.ScheduledAlarm> = shadowOf(alarmManager).scheduledAlarms
 
+    /** Только будильники отложенных SMS: после перезагрузки приёмник ставит ещё и будильник очистки. */
+    private fun sendAlarms(): List<ShadowAlarmManager.ScheduledAlarm> =
+        scheduledAlarms().filter { alarm ->
+            shadowOf(alarm.operation).savedIntent?.action == ScheduledSendReceiver.ACTION_SEND_SCHEDULED
+        }
+
     @Test
     fun `schedule places an allow-while-idle alarm with retry and send extras`() {
         val sendAt = System.currentTimeMillis() + 120_000L
@@ -87,11 +93,11 @@ class ScheduledSendAlarmTest {
         ScheduledSendBootReceiver().receiveWithResult {
             onReceive(context, Intent(Intent.ACTION_BOOT_COMPLETED))
         }
-        waitUntil { scheduledAlarms().isNotEmpty() }
+        waitUntil { sendAlarms().isNotEmpty() }
 
-        val intent = shadowOf(scheduledAlarms().single().operation).savedIntent
+        val intent = shadowOf(sendAlarms().single().operation).savedIntent
         assertEquals("scheduled-boot", intent.getStringExtra(ScheduledSendReceiver.EXTRA_ID))
-        assertEquals(message.sendAtMillis, scheduledAlarms().single().triggerAtTime)
+        assertEquals(message.sendAtMillis, sendAlarms().single().triggerAtTime)
     }
 
     @Test

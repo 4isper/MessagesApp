@@ -3,7 +3,7 @@ package com.m4isper.messagesapp.domain.repository
 import com.m4isper.messagesapp.domain.model.ConversationFlags
 import kotlinx.coroutines.flow.Flow
 
-/** Закреплённые, беззвучные и настроенные по звуку/вибрации диалоги: хранятся локально. */
+/** Закреплённые, беззвучные, настроенные по звуку/вибрации и закрытые замком диалоги: хранятся локально. */
 interface ConversationFlagsStore {
     fun observeFlags(): Flow<ConversationFlags>
 
@@ -27,4 +27,12 @@ interface ConversationFlagsStore {
         threadId: Long,
         enabled: Boolean,
     )
+
+    suspend fun setLocked(
+        threadId: Long,
+        locked: Boolean,
+    )
+
+    /** Снимает замок со всех диалогов: без PIN защиты приложения закрытые чаты были бы недоступны. */
+    suspend fun clearLocked()
 }

@@ -2,6 +2,7 @@ package com.m4isper.messagesapp.domain
 
 import com.m4isper.messagesapp.domain.conversations.groupConversations
 import com.m4isper.messagesapp.domain.conversations.isConversationBlocked
+import com.m4isper.messagesapp.domain.model.ConversationFlags
 import com.m4isper.messagesapp.domain.model.ConversationList
 import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.domain.model.Participant
@@ -68,5 +69,40 @@ class GroupConversationsTest {
     fun `group is blocked when at least one participant is blocked`() {
         assertTrue(isConversationBlocked(group, setOf("+7 999 000-00-02")))
         assertFalse(isConversationBlocked(group, setOf("+79990000003")))
+    }
+
+    @Test
+    fun `locked conversation is hidden from every other section`() {
+        val flags = ConversationFlags(lockedThreadIds = setOf(1L, 4L))
+        val result =
+            groupConversations(
+                conversations = all,
+                archivedThreadIds = setOf(1L, 2L),
+                blockedAddresses = setOf("+79995550000"),
+                flags = flags,
+                spamAddresses = setOf("+7 999 555-35-35"),
+            )
+
+        assertEquals(listOf(anna, blocked), result.locked)
+        assertEquals(listOf(group), result.active)
+        assertEquals(listOf(unknown), result.spam)
+        assertTrue(result.archived.isEmpty())
+        assertTrue(result.blocked.isEmpty())
+    }
+
+    @Test
+    fun `locked conversations keep pinned ones on top`() {
+        val second = conversation(threadId = 5L, address = "+79990000005")
+        val flags = ConversationFlags(pinnedThreadIds = setOf(5L), lockedThreadIds = setOf(1L, 5L))
+        val result =
+            groupConversations(
+                conversations = listOf(anna, second),
+                archivedThreadIds = emptySet(),
+                blockedAddresses = emptySet(),
+                flags = flags,
+            )
+
+        assertEquals(listOf(second.threadId, anna.threadId), result.locked.map { it.threadId })
+        assertTrue(result.locked.first().pinned)
     }
 }

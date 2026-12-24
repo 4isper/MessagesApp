@@ -5,8 +5,9 @@ import com.m4isper.messagesapp.domain.model.ConversationList
 import com.m4isper.messagesapp.domain.model.ConversationSummary
 
 /**
- * Раскладывает диалоги по разделам: заблокированные номера важнее спама,
- * спам важнее архива, поэтому такой диалог не попадает ни в обычные, ни в архив.
+ * Раскладывает диалоги по разделам: замок важнее всего — закрытый чат не попадает
+ * ни в обычные, ни в архив, ни в спам, ни к заблокированным. Дальше заблокированные
+ * номера важнее спама, спам важнее архива.
  */
 fun groupConversations(
     conversations: List<ConversationSummary>,
@@ -22,7 +23,8 @@ fun groupConversations(
                 muted = flags.isMuted(conversation.threadId),
             )
         }
-    val (blocked, rest) = flagged.partition { isConversationBlocked(it, blockedAddresses) }
+    val (locked, visible) = flagged.partition { flags.isLocked(it.threadId) }
+    val (blocked, rest) = visible.partition { isConversationBlocked(it, blockedAddresses) }
     val (spam, regular) = rest.partition { isConversationSpam(it, spamAddresses) }
     val (archived, active) = regular.partition { it.threadId in archivedThreadIds }
     // Закреплённые наверху; среди равных сохраняется порядок по дате от провайдера.
@@ -31,6 +33,7 @@ fun groupConversations(
         archived = archived,
         blocked = blocked,
         spam = spam,
+        locked = locked.sortedByDescending { it.pinned },
     )
 }
 

@@ -51,6 +51,8 @@ import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.ContentCopy
 import androidx.compose.material.icons.filled.ErrorOutline
 import androidx.compose.material.icons.filled.KeyboardArrowDown
+import androidx.compose.material.icons.filled.Lock
+import androidx.compose.material.icons.filled.LockOpen
 import androidx.compose.material.icons.filled.MarkChatUnread
 import androidx.compose.material.icons.filled.MoreVert
 import androidx.compose.material.icons.filled.Notifications
@@ -127,6 +129,8 @@ import com.m4isper.messagesapp.presentation.common.format.formatChatDayHeader
 import com.m4isper.messagesapp.presentation.common.format.formatMessageTime
 import com.m4isper.messagesapp.presentation.common.format.rememberTimePattern
 import com.m4isper.messagesapp.presentation.common.permissions.hasPermission
+import com.m4isper.messagesapp.presentation.security.AppLockDialog
+import com.m4isper.messagesapp.presentation.security.AppLockScreen
 import com.m4isper.messagesapp.ui.adaptive.ReadingColumn
 import com.m4isper.messagesapp.ui.adaptive.ReadingWidth
 import com.m4isper.messagesapp.ui.components.AppMenu
@@ -176,6 +180,7 @@ fun ChatScreen(
     var scheduleOpen by remember { mutableStateOf(false) }
     var attachmentSheetOpen by remember { mutableStateOf(false) }
     var soundSheetOpen by remember { mutableStateOf(false) }
+    var appLockDialogOpen by remember { mutableStateOf(false) }
     // Перетаскивание файлов из других приложений в область чата добавляет их в черновик MMS.
     val dropTarget =
         remember(viewModel) {
@@ -258,6 +263,22 @@ fun ChatScreen(
             prefill = prefill,
             extraAddresses = extraAddresses,
         )
+    }
+
+    // Пока не прочитаны флаги и защита, не показываем переписку: закрытый чат
+    // не должен мигнуть содержимым до экрана ввода PIN.
+    if (!uiState.lock.ready) {
+        Surface(modifier = modifier.fillMaxSize(), color = MaterialTheme.colorScheme.surface) {}
+        return
+    }
+    if (uiState.lock.gateVisible) {
+        AppLockScreen(
+            pinHash = uiState.lock.pinHash,
+            onUnlocked = viewModel::unlockChat,
+            biometricsEnabled = uiState.lock.biometricsEnabled,
+            modifier = modifier,
+        )
+        return
     }
 
     val messages = (uiState.content as? Loadable.Content)?.data
@@ -403,6 +424,21 @@ fun ChatScreen(
                     onSoundClick =
                         if (uiState.threadId != null) {
                             { soundSheetOpen = true }
+                        } else {
+                            null
+                        },
+                    chatLocked = uiState.lock.locked,
+                    onLockClick =
+                        if (uiState.threadId != null) {
+                            {
+                                when {
+                                    uiState.lock.locked -> viewModel.setChatLocked(locked = false)
+                                    uiState.lock.appLockEnabled && uiState.lock.pinHash.isNotEmpty() -> {
+                                        viewModel.setChatLocked(locked = true)
+                                    }
+                                    else -> appLockDialogOpen = true
+                                }
+                            }
                         } else {
                             null
                         },
@@ -648,6 +684,21 @@ fun ChatScreen(
             onDismiss = { soundSheetOpen = false },
         )
     }
+
+    if (appLockDialogOpen) {
+        // Замок на чат работает на PIN защиты приложения: если она ещё не включена,
+        // предлагаем выбрать PIN, а после включения сразу запираем открытый диалог.
+        AppLockDialog(
+            enabled = false,
+            pinHash = uiState.lock.pinHash,
+            onEnable = { pin ->
+                appLockDialogOpen = false
+                viewModel.enableAppLockAndLock(pin)
+            },
+            onDisable = {},
+            onDismiss = { appLockDialogOpen = false },
+        )
+    }
 }
 
 @Composable
@@ -674,6 +725,8 @@ private fun ChatTopBarHost(
     canRetryAllFailed: Boolean,
     onRetryAllFailed: () -> Unit,
     onSoundClick: (() -> Unit)?,
+    chatLocked: Boolean,
+    onLockClick: (() -> Unit)?,
 ) {
     if (searchOpen) {
         ChatSearchTopBar(
@@ -701,6 +754,8 @@ private fun ChatTopBarHost(
             canRetryAllFailed = canRetryAllFailed,
             onRetryAllFailed = onRetryAllFailed,
             onSoundClick = onSoundClick,
+            chatLocked = chatLocked,
+            onLockClick = onLockClick,
         )
     }
 }
@@ -929,6 +984,8 @@ private fun ChatTopBar(
     canRetryAllFailed: Boolean,
     onRetryAllFailed: () -> Unit,
     onSoundClick: (() -> Unit)?,
+    chatLocked: Boolean,
+    onLockClick: (() -> Unit)?,
 ) {
     val context = LocalContext.current
     val spacing = LocalSpacing.current
@@ -1042,6 +1099,20 @@ private fun ChatTopBar(
                                         },
                                         icon = Icons.Filled.Notifications,
                                         modifier = Modifier.testTag("chat_sound_menu"),
+                                    )
+                                }
+                                if (onLockClick != null) {
+                                    AppMenuItem(
+                                        text =
+                                            stringResource(
+                                                if (chatLocked) R.string.chat_menu_unlock else R.string.chat_menu_lock,
+                                            ),
+                                        onClick = {
+                                            menuOpen = false
+                                            onLockClick()
+                                        },
+                                        icon = if (chatLocked) Icons.Filled.LockOpen else Icons.Filled.Lock,
+                                        modifier = Modifier.testTag("chat_lock_menu"),
                                     )
                                 }
                                 AppMenuItem(

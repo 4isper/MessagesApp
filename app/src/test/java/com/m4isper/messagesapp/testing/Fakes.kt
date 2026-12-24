@@ -354,6 +354,21 @@ class FakeFlagsStore : ConversationFlagsStore {
                     },
             )
     }
+
+    override suspend fun setLocked(
+        threadId: Long,
+        locked: Boolean,
+    ) {
+        state.value =
+            state.value.copy(
+                lockedThreadIds =
+                    if (locked) state.value.lockedThreadIds + threadId else state.value.lockedThreadIds - threadId,
+            )
+    }
+
+    override suspend fun clearLocked() {
+        state.value = state.value.copy(lockedThreadIds = emptySet())
+    }
 }
 
 class FakeDraftStore : DraftStore {

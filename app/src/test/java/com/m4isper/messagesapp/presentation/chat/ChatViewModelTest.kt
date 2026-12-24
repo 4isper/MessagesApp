@@ -1,6 +1,7 @@
 package com.m4isper.messagesapp.presentation.chat
 
 import com.m4isper.messagesapp.domain.mms.MmsLimits
+import com.m4isper.messagesapp.domain.model.AppSecurity
 import com.m4isper.messagesapp.domain.model.Message
 import com.m4isper.messagesapp.domain.model.MessageDirection
 import com.m4isper.messagesapp.domain.model.MessageStatus
@@ -8,6 +9,7 @@ import com.m4isper.messagesapp.domain.model.MmsAttachmentDraft
 import com.m4isper.messagesapp.domain.model.MmsAttachmentLoad
 import com.m4isper.messagesapp.domain.model.SendFailureReason
 import com.m4isper.messagesapp.domain.model.SendMessageResult
+import com.m4isper.messagesapp.domain.security.hashPin
 import com.m4isper.messagesapp.domain.usecase.AddScheduledMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.CancelScheduledMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.ClearDraftUseCase
@@ -22,6 +24,7 @@ import com.m4isper.messagesapp.domain.usecase.ObserveConversationFlagsUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveMessagesUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveScheduledMessagesUseCase
+import com.m4isper.messagesapp.domain.usecase.ObserveSecurityUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveSettingsUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveStarredKeysUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveTemplatesUseCase
@@ -30,9 +33,12 @@ import com.m4isper.messagesapp.domain.usecase.SaveDraftUseCase
 import com.m4isper.messagesapp.domain.usecase.SaveSimChoiceUseCase
 import com.m4isper.messagesapp.domain.usecase.SendMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.SendMmsUseCase
+import com.m4isper.messagesapp.domain.usecase.SetAppLockUseCase
+import com.m4isper.messagesapp.domain.usecase.SetConversationLockUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationSoundUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationVibrationUseCase
 import com.m4isper.messagesapp.domain.usecase.SetMessageStarredUseCase
+import com.m4isper.messagesapp.presentation.security.ChatLockSession
 import com.m4isper.messagesapp.testing.FakeArchiveStore
 import com.m4isper.messagesapp.testing.FakeBlockStore
 import com.m4isper.messagesapp.testing.FakeConversationRepository
@@ -89,6 +95,7 @@ class ChatViewModelTest {
     private val settings = FakeSettingsStore()
     private val security = FakeSecurityStore()
     private val starred = FakeStarredStore()
+    private val lockSession = ChatLockSession()
 
     @Before
     fun setUp() {
@@ -127,8 +134,12 @@ class ChatViewModelTest {
             observeStarredKeys = ObserveStarredKeysUseCase(starred),
             setMessageStarred = SetMessageStarredUseCase(starred),
             observeConversationFlags = ObserveConversationFlagsUseCase(flags),
+            observeSecurity = ObserveSecurityUseCase(security),
             setConversationSound = SetConversationSoundUseCase(flags),
             setConversationVibration = SetConversationVibrationUseCase(flags),
+            setConversationLock = SetConversationLockUseCase(flags),
+            setAppLock = SetAppLockUseCase(security, flags),
+            chatLockSession = lockSession,
         )
 
     private fun TestScope.collectState(viewModel: ChatViewModel) {
@@ -764,5 +775,104 @@ class ChatViewModelTest {
             viewModel.startReply(original)
             viewModel.open(threadId = 8L, address = "+79990003344", title = "Другой", contactId = null)
             assertNull(viewModel.uiState.value.replyTo)
+        }
+
+    @Test
+    fun `locking a chat stores the lock and keeps the current chat open`() =
+        runTest {
+            messages.setMessages(7L, listOf(message(1, MessageStatus.SENT)))
+            security.state.value = AppSecurity(appLockEnabled = true, pinHash = hashPin("1234"))
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            viewModel.open(threadId = 7L, address = "+79990001122", title = "Контакт", contactId = null)
+            advanceUntilIdle()
+
+            viewModel.setChatLocked(locked = true)
+            advanceUntilIdle()
+
+            assertTrue(flags.state.value.isLocked(7L))
+            assertTrue(viewModel.uiState.value.lock.locked)
+            assertTrue(viewModel.uiState.value.lock.unlocked)
+            assertFalse(viewModel.uiState.value.lock.gateVisible)
+            assertTrue(lockSession.isUnlocked(7L))
+        }
+
+    @Test
+    fun `opening a locked chat gates content until unlock and defers mark read`() =
+        runTest {
+            messages.setMessages(7L, listOf(message(1, MessageStatus.RECEIVED, outgoing = false)))
+            security.state.value = AppSecurity(appLockEnabled = true, pinHash = hashPin("1234"))
+            flags.state.value = flags.state.value.copy(lockedThreadIds = setOf(7L))
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            viewModel.open(threadId = 7L, address = "+79990001122", title = "Контакт", contactId = null)
+            advanceUntilIdle()
+
+            assertTrue(viewModel.uiState.value.lock.ready)
+            assertTrue(viewModel.uiState.value.lock.locked)
+            assertFalse(viewModel.uiState.value.lock.unlocked)
+            assertTrue(viewModel.uiState.value.lock.gateVisible)
+            assertTrue(conversations.readCalls.isEmpty())
+
+            viewModel.unlockChat()
+            advanceUntilIdle()
+
+            assertFalse(viewModel.uiState.value.lock.gateVisible)
+            assertTrue(lockSession.isUnlocked(7L))
+            assertEquals(listOf(7L), conversations.readCalls)
+        }
+
+    @Test
+    fun `unlocking the locked list opens locked chats in the same session`() =
+        runTest {
+            security.state.value = AppSecurity(appLockEnabled = true, pinHash = hashPin("1234"))
+            flags.state.value = flags.state.value.copy(lockedThreadIds = setOf(7L))
+            lockSession.unlockLockedList()
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            viewModel.open(threadId = 7L, address = "+79990001122", title = "Контакт", contactId = null)
+            advanceUntilIdle()
+
+            assertTrue(viewModel.uiState.value.lock.unlocked)
+            assertFalse(viewModel.uiState.value.lock.gateVisible)
+        }
+
+    @Test
+    fun `enableAppLockAndLock turns on app lock and locks the chat`() =
+        runTest {
+            messages.setMessages(7L, listOf(message(1, MessageStatus.SENT)))
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            viewModel.open(threadId = 7L, address = "+79990001122", title = "Контакт", contactId = null)
+            advanceUntilIdle()
+            assertFalse(viewModel.uiState.value.lock.appLockEnabled)
+
+            viewModel.enableAppLockAndLock("1234")
+            advanceUntilIdle()
+
+            assertTrue(security.state.value.appLockEnabled)
+            assertEquals(hashPin("1234"), security.state.value.pinHash)
+            assertTrue(flags.state.value.isLocked(7L))
+            assertTrue(viewModel.uiState.value.lock.locked)
+            assertFalse(viewModel.uiState.value.lock.gateVisible)
+        }
+
+    @Test
+    fun `removing the lock keeps the chat visible and clears the flag`() =
+        runTest {
+            messages.setMessages(7L, listOf(message(1, MessageStatus.SENT)))
+            security.state.value = AppSecurity(appLockEnabled = true, pinHash = hashPin("1234"))
+            flags.state.value = flags.state.value.copy(lockedThreadIds = setOf(7L))
+            lockSession.unlock(7L)
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            viewModel.open(threadId = 7L, address = "+79990001122", title = "Контакт", contactId = null)
+            advanceUntilIdle()
+
+            viewModel.setChatLocked(locked = false)
+            advanceUntilIdle()
+
+            assertFalse(flags.state.value.isLocked(7L))
+            assertFalse(viewModel.uiState.value.lock.locked)
         }
 }

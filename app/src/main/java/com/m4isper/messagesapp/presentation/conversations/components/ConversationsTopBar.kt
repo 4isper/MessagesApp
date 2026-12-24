@@ -8,6 +8,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Archive
 import androidx.compose.material.icons.filled.Block
 import androidx.compose.material.icons.filled.CheckCircle
+import androidx.compose.material.icons.filled.Lock
 import androidx.compose.material.icons.filled.MoreVert
 import androidx.compose.material.icons.filled.Star
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -46,6 +47,7 @@ internal fun ConversationsTopBar(
     onArchiveClick: () -> Unit,
     onBlockedClick: () -> Unit,
     onStarredClick: () -> Unit,
+    onLockedClick: () -> Unit,
     onSelectChats: () -> Unit = {},
     collapse: HeaderCollapseState,
     modifier: Modifier = Modifier,
@@ -115,6 +117,15 @@ internal fun ConversationsTopBar(
                             },
                             icon = Icons.Filled.Archive,
                             modifier = Modifier.testTag("archive_menu_item"),
+                        )
+                        AppMenuItem(
+                            text = stringResource(R.string.locked_title),
+                            onClick = {
+                                menu.close()
+                                onLockedClick()
+                            },
+                            icon = Icons.Filled.Lock,
+                            modifier = Modifier.testTag("locked_menu_item"),
                         )
                         AppMenuItem(
                             text = stringResource(R.string.blocked_title),

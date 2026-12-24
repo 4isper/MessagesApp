@@ -48,7 +48,9 @@ class UnreadReminderReceiver : BroadcastReceiver() {
                     contactId = participant.contactId,
                     title = participant.label,
                     history = history,
-                    hideContent = graph.observeSecurity().first().hideNotificationPreviews,
+                    hideContent =
+                        graph.observeSecurity().first().hideNotificationPreviews ||
+                            flags.isLocked(threadId),
                     reminderDelayMillis = reminderMinutes.toLong() * MILLIS_PER_MINUTE,
                     soundUri = flags.soundUri(threadId),
                     vibrate = !flags.isVibrationOff(threadId),

@@ -154,7 +154,9 @@ class SmsNotificationActionReceiver : BroadcastReceiver() {
                 title = participant.label,
                 history = history,
                 muted = flags.isMuted(threadId),
-                hideContent = graph.observeSecurity().first().hideNotificationPreviews,
+                hideContent =
+                    graph.observeSecurity().first().hideNotificationPreviews ||
+                        flags.isLocked(threadId),
                 reminderDelayMillis = settings.unreadReminderMinutes.toLong() * MILLIS_PER_MINUTE,
                 soundUri = flags.soundUri(threadId),
                 vibrate = !flags.isVibrationOff(threadId),

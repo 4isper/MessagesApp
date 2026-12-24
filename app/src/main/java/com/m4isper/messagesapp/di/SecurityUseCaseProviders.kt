@@ -1,5 +1,6 @@
 package com.m4isper.messagesapp.di
 
+import com.m4isper.messagesapp.domain.repository.ConversationFlagsStore
 import com.m4isper.messagesapp.domain.repository.SecurityStore
 import com.m4isper.messagesapp.domain.usecase.ChangeAppLockPinUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveSecurityUseCase
@@ -15,7 +16,10 @@ interface SecurityUseCaseProviders {
     fun provideObserveSecurityUseCase(store: SecurityStore): ObserveSecurityUseCase = ObserveSecurityUseCase(store)
 
     @Provides
-    fun provideSetAppLockUseCase(store: SecurityStore): SetAppLockUseCase = SetAppLockUseCase(store)
+    fun provideSetAppLockUseCase(
+        store: SecurityStore,
+        flagsStore: ConversationFlagsStore,
+    ): SetAppLockUseCase = SetAppLockUseCase(store, flagsStore)
 
     @Provides
     fun provideSetSecureWindowUseCase(store: SecurityStore): SetSecureWindowUseCase = SetSecureWindowUseCase(store)

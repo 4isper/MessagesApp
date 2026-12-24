@@ -124,7 +124,11 @@ class MainActivity : ComponentActivity() {
                     LockOnBackground(
                         enabled = currentSecurity.appLockEnabled,
                         timeoutSeconds = currentSecurity.lockTimeoutSeconds,
-                        onLock = { unlocked = false },
+                        onLock = {
+                            unlocked = false
+                            // Приложение снова под замком — закрытые чаты опять спрашивают PIN.
+                            graph.chatLockSession.clear()
+                        },
                     )
                     CompositionLocalProvider(
                         LocalSwipeActions provides

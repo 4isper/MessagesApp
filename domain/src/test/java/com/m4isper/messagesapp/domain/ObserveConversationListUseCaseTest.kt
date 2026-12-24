@@ -143,6 +143,19 @@ class ObserveConversationListUseCaseTest {
             threadId: Long,
             enabled: Boolean,
         ) = Unit
+
+        override suspend fun setLocked(
+            threadId: Long,
+            locked: Boolean,
+        ) {
+            val current = flags.value
+            val next = if (locked) current.lockedThreadIds + threadId else current.lockedThreadIds - threadId
+            flags.value = current.copy(lockedThreadIds = next)
+        }
+
+        override suspend fun clearLocked() {
+            flags.value = flags.value.copy(lockedThreadIds = emptySet())
+        }
     }
 
     private val anna = conversation(1L, "+79990001122")

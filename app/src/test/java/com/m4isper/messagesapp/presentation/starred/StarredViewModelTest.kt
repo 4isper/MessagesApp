@@ -1,10 +1,12 @@
 package com.m4isper.messagesapp.presentation.starred
 
 import com.m4isper.messagesapp.domain.model.SearchMessageHit
+import com.m4isper.messagesapp.domain.usecase.ObserveConversationFlagsUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveStarredMessagesUseCase
 import com.m4isper.messagesapp.domain.usecase.SetMessageStarredUseCase
 import com.m4isper.messagesapp.presentation.common.Loadable
 import com.m4isper.messagesapp.testing.FakeConversationRepository
+import com.m4isper.messagesapp.testing.FakeFlagsStore
 import com.m4isper.messagesapp.testing.FakeStarredStore
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
@@ -28,6 +30,7 @@ import org.robolectric.RobolectricTestRunner
 class StarredViewModelTest {
     private val store = FakeStarredStore()
     private val repository = FakeConversationRepository()
+    private val flags = FakeFlagsStore()
 
     @Before
     fun setUp() {
@@ -42,6 +45,7 @@ class StarredViewModelTest {
     private fun createViewModel(): StarredViewModel =
         StarredViewModel(
             observeStarredMessages = ObserveStarredMessagesUseCase(store, repository),
+            observeConversationFlags = ObserveConversationFlagsUseCase(flags),
             setMessageStarred = SetMessageStarredUseCase(store),
         )
 
@@ -107,5 +111,18 @@ class StarredViewModelTest {
             advanceUntilIdle()
 
             assertTrue(viewModel.uiState.value.content is Loadable.Error)
+        }
+
+    @Test
+    fun `messages from locked chats are hidden from starred`() =
+        runTest {
+            repository.messagesByKeys = mapOf("sms-1" to hit("sms-1", 10L))
+            store.keys.value = setOf("sms-1")
+            flags.state.value = flags.state.value.copy(lockedThreadIds = setOf(1L))
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            advanceUntilIdle()
+
+            assertEquals(Loadable.Empty, viewModel.uiState.value.content)
         }
 }

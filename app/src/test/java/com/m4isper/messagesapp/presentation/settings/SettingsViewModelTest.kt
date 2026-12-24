@@ -34,6 +34,7 @@ import com.m4isper.messagesapp.domain.usecase.SetThemeModeUseCase
 import com.m4isper.messagesapp.domain.usecase.SetUnreadReminderMinutesUseCase
 import com.m4isper.messagesapp.testing.FakeBlockStore
 import com.m4isper.messagesapp.testing.FakeConversationRepository
+import com.m4isper.messagesapp.testing.FakeFlagsStore
 import com.m4isper.messagesapp.testing.FakeSecurityStore
 import com.m4isper.messagesapp.testing.FakeSettingsStore
 import com.m4isper.messagesapp.testing.FakeSimRepository
@@ -59,6 +60,7 @@ import org.junit.Test
 class SettingsViewModelTest {
     private val settings = FakeSettingsStore()
     private val security = FakeSecurityStore()
+    private val flags = FakeFlagsStore()
     private val templates = FakeTemplatesStore()
     private val block = FakeBlockStore()
     private val conversations = FakeConversationRepository()
@@ -79,7 +81,7 @@ class SettingsViewModelTest {
             observeSecurity = ObserveSecurityUseCase(security),
             observeTemplates = ObserveTemplatesUseCase(templates),
             observeBlockedKeywords = ObserveBlockedKeywordsUseCase(block),
-            setAppLockUseCase = SetAppLockUseCase(security),
+            setAppLockUseCase = SetAppLockUseCase(security, flags),
             setSecureWindowUseCase = SetSecureWindowUseCase(security),
             setAppLockBiometricsUseCase = SetAppLockBiometricsUseCase(security),
             changeAppLockPinUseCase = ChangeAppLockPinUseCase(security),
@@ -202,8 +204,9 @@ class SettingsViewModelTest {
             assertEquals(BackupFormat.JSON, result.format)
             assertEquals(1, result.imported)
             assertEquals(1, result.duplicates)
-            assertEquals(1, result.skipped)
-            assertEquals(1, conversations.importedMessages.size)
+            // MMS-строка без вложений теперь тоже импортируется, а не пропускается.
+            assertEquals(0, result.skipped)
+            assertEquals(2, conversations.importedMessages.size)
 
             viewModel.clearImportResult()
             assertNull(viewModel.importResult.value)

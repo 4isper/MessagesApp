@@ -116,7 +116,8 @@ class SmsDeliverReceiver : BroadcastReceiver() {
         val graph = application.appGraph
         val participant = graph.contactsLookup.lookup(sms.address)
         val flags = graph.observeConversationFlags().first()
-        val hideContent = graph.observeSecurity().first().hideNotificationPreviews
+        // Закрытый чат не показывает отправителя и текст в шторке, пока не введён PIN.
+        val hideContent = graph.observeSecurity().first().hideNotificationPreviews || flags.isLocked(sms.threadId)
         IncomingSmsNotifier.notifyIncoming(
             context = application,
             threadId = sms.threadId,

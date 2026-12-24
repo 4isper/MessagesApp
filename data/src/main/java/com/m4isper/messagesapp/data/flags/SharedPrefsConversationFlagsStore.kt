@@ -10,7 +10,7 @@ import dev.zacsweers.metro.SingleIn
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 
-/** Закреплённые, беззвучные и настроенные по звуку/вибрации диалоги в приватных SharedPreferences. */
+/** Закреплённые, беззвучные, настроенные по звуку/вибрации и закрытые замком диалоги в SharedPreferences. */
 @Inject
 @SingleIn(AppScope::class)
 @ContributesBinding(AppScope::class)
@@ -77,12 +77,31 @@ class SharedPrefsConversationFlagsStore(
         state.value = current.copy(vibrationOffThreadIds = next)
     }
 
+    override suspend fun setLocked(
+        threadId: Long,
+        locked: Boolean,
+    ) {
+        val current = state.value
+        val next = if (locked) current.lockedThreadIds + threadId else current.lockedThreadIds - threadId
+        if (next == current.lockedThreadIds) return
+        prefs.edit().putStringSet(KEY_LOCKED, next.map(Long::toString).toSet()).apply()
+        state.value = current.copy(lockedThreadIds = next)
+    }
+
+    override suspend fun clearLocked() {
+        val current = state.value
+        if (current.lockedThreadIds.isEmpty()) return
+        prefs.edit().remove(KEY_LOCKED).apply()
+        state.value = current.copy(lockedThreadIds = emptySet())
+    }
+
     private fun read(): ConversationFlags =
         ConversationFlags(
             pinnedThreadIds = readIds(KEY_PINNED),
             mutedThreadIds = readIds(KEY_MUTED),
             soundUris = readSounds(),
             vibrationOffThreadIds = readIds(KEY_VIBRATION_OFF),
+            lockedThreadIds = readIds(KEY_LOCKED),
         )
 
     private fun readSounds(): Map<Long, String> =
@@ -109,6 +128,7 @@ class SharedPrefsConversationFlagsStore(
         const val KEY_MUTED = "muted_thread_ids"
         const val KEY_SOUNDS = "sound_uris"
         const val KEY_VIBRATION_OFF = "vibration_off_thread_ids"
+        const val KEY_LOCKED = "locked_thread_ids"
         const val ENTRY_SEPARATOR = "|"
     }
 }

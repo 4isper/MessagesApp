@@ -6,6 +6,7 @@ import com.m4isper.messagesapp.domain.conversations.draftKey
 import com.m4isper.messagesapp.domain.conversations.mergeDraftPrefill
 import com.m4isper.messagesapp.domain.conversations.quotedReplyBody
 import com.m4isper.messagesapp.domain.conversations.simKey
+import com.m4isper.messagesapp.domain.model.AppSecurity
 import com.m4isper.messagesapp.domain.model.AppSettings
 import com.m4isper.messagesapp.domain.model.ChatTextSize
 import com.m4isper.messagesapp.domain.model.ConversationFlags
@@ -33,6 +34,7 @@ import com.m4isper.messagesapp.domain.usecase.ObserveConversationFlagsUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveMessagesUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveScheduledMessagesUseCase
+import com.m4isper.messagesapp.domain.usecase.ObserveSecurityUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveSettingsUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveStarredKeysUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveTemplatesUseCase
@@ -41,10 +43,13 @@ import com.m4isper.messagesapp.domain.usecase.SaveDraftUseCase
 import com.m4isper.messagesapp.domain.usecase.SaveSimChoiceUseCase
 import com.m4isper.messagesapp.domain.usecase.SendMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.SendMmsUseCase
+import com.m4isper.messagesapp.domain.usecase.SetAppLockUseCase
+import com.m4isper.messagesapp.domain.usecase.SetConversationLockUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationSoundUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationVibrationUseCase
 import com.m4isper.messagesapp.domain.usecase.SetMessageStarredUseCase
 import com.m4isper.messagesapp.presentation.common.Loadable
+import com.m4isper.messagesapp.presentation.security.ChatLockSession
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.ContributesIntoMap
 import dev.zacsweers.metro.Inject
@@ -143,7 +148,8 @@ private class ChatNotificationStyle(
     private val setSoundUseCase: SetConversationSoundUseCase,
     private val setVibrationUseCase: SetConversationVibrationUseCase,
 ) {
-    val flags = MutableStateFlow(ConversationFlags())
+    /** `null` — флаги ещё не прочитаны: экран чата не должен мигнуть закрытой перепиской. */
+    val flags = MutableStateFlow<ConversationFlags?>(null)
 
     init {
         scope.launch {
@@ -166,6 +172,100 @@ private class ChatNotificationStyle(
     ) {
         scope.launch { setVibrationUseCase(threadId, enabled) }
     }
+}
+
+/** Снимок для замка открытого диалога: флаги, защита приложения и открытые в сеансе чаты. */
+private data class ChatLockSnapshot(
+    val flags: ConversationFlags,
+    val security: AppSecurity,
+    val unlockedIds: Set<Long>,
+    val lockedListUnlocked: Boolean,
+)
+
+/** Собирает флаги, защиту и сеанс замка в один поток; до первой сборки — `null`. */
+private class ChatLockObserver(
+    scope: CoroutineScope,
+    observeFlags: ObserveConversationFlagsUseCase,
+    observeSecurity: ObserveSecurityUseCase,
+    session: ChatLockSession,
+) {
+    val snapshot: StateFlow<ChatLockSnapshot?> =
+        combine(
+            observeFlags().catch { emit(ConversationFlags()) },
+            observeSecurity().catch { emit(AppSecurity()) },
+            session.unlockedThreadIds,
+            session.lockedListUnlocked,
+        ) { flags, security, unlockedIds, lockedListUnlocked ->
+            ChatLockSnapshot(flags, security, unlockedIds, lockedListUnlocked)
+        }.stateIn(scope = scope, started = SharingStarted.Eagerly, initialValue = null)
+}
+
+/** Замок открытого диалога: поставить или снять замок, включить защиту и открыть чат по PIN. */
+private class ChatLockController(
+    private val scope: CoroutineScope,
+    private val session: ChatLockSession,
+    private val setConversationLock: SetConversationLockUseCase,
+    private val setAppLock: SetAppLockUseCase,
+) {
+    /** Замок на текущий сеанс остаётся открытым: пользователь уже внутри чата. */
+    fun setLocked(
+        threadId: Long,
+        locked: Boolean,
+    ) {
+        scope.launch {
+            setConversationLock(threadId, locked)
+            if (locked) session.unlock(threadId)
+        }
+    }
+
+    /** Включает защиту приложения с новым PIN и сразу запирает диалог. */
+    fun enableAppLockAndLock(
+        threadId: Long,
+        pin: String,
+    ) {
+        scope.launch {
+            setAppLock(enabled = true, pin = pin)
+            setConversationLock(threadId, locked = true)
+            session.unlock(threadId)
+        }
+    }
+
+    fun unlock(threadId: Long) {
+        session.unlock(threadId)
+    }
+
+    fun isUnlocked(threadId: Long): Boolean = session.isUnlocked(threadId)
+}
+
+/** Замок открытого диалога: закрыт ли он и чем его открыть. */
+data class ChatLockState(
+    val ready: Boolean = false,
+    val locked: Boolean = false,
+    val unlocked: Boolean = false,
+    val appLockEnabled: Boolean = false,
+    val pinHash: String = "",
+    val biometricsEnabled: Boolean = false,
+) {
+    /** Вместо переписки нужно показать экран ввода PIN или биометрии. */
+    val gateVisible: Boolean
+        get() = ready && locked && !unlocked && appLockEnabled && pinHash.isNotEmpty()
+}
+
+private fun chatLockStateOf(
+    threadId: Long?,
+    snapshot: ChatLockSnapshot?,
+): ChatLockState {
+    if (snapshot == null) return ChatLockState()
+    return ChatLockState(
+        ready = true,
+        locked = threadId != null && snapshot.flags.isLocked(threadId),
+        unlocked =
+            threadId != null &&
+                (snapshot.lockedListUnlocked || threadId in snapshot.unlockedIds),
+        appLockEnabled = snapshot.security.appLockEnabled,
+        pinHash = snapshot.security.pinHash,
+        biometricsEnabled = snapshot.security.appLockBiometrics,
+    )
 }
 
 /** Отправляет SMS каждому адресату по очереди; первый отказ сохраняется для снекбара. */
@@ -223,7 +323,8 @@ private data class ChatExtras(
     val scheduled: List<ScheduledMessage>,
     val replyTo: Message?,
     val firstUnreadKey: String?,
-    val flags: ConversationFlags,
+    val flags: ConversationFlags?,
+    val lockSnapshot: ChatLockSnapshot?,
 )
 
 /** Приводит параметры открытия чата к каноническому виду: без пустых адресов и дублей. */
@@ -324,6 +425,8 @@ data class ChatUiState(
     val chatSoundUri: String? = null,
     /** Включена ли вибрация уведомлений этого диалога. */
     val chatVibration: Boolean = true,
+    /** Замок диалога: закрыт ли он и чем открывается. */
+    val lock: ChatLockState = ChatLockState(),
 )
 
 @OptIn(ExperimentalCoroutinesApi::class)
@@ -356,8 +459,12 @@ class ChatViewModel(
     observeStarredKeys: ObserveStarredKeysUseCase,
     private val setMessageStarred: SetMessageStarredUseCase,
     observeConversationFlags: ObserveConversationFlagsUseCase,
+    observeSecurity: ObserveSecurityUseCase,
     setConversationSound: SetConversationSoundUseCase,
     setConversationVibration: SetConversationVibrationUseCase,
+    private val setConversationLock: SetConversationLockUseCase,
+    private val setAppLock: SetAppLockUseCase,
+    chatLockSession: ChatLockSession,
 ) : ViewModel() {
     private val target = MutableStateFlow<ChatTarget?>(null)
     private val composerDraft = ChatComposerDraft(loadMmsAttachment)
@@ -373,6 +480,10 @@ class ChatViewModel(
     private val unread = ChatUnreadTracker()
     private val notificationStyle =
         ChatNotificationStyle(viewModelScope, observeConversationFlags, setConversationSound, setConversationVibration)
+    private val lockObserver =
+        ChatLockObserver(viewModelScope, observeConversationFlags, observeSecurity, chatLockSession)
+    private val lockController =
+        ChatLockController(viewModelScope, chatLockSession, setConversationLock, setAppLock)
     private val starred = ChatStarredState(viewModelScope, observeStarredKeys, setMessageStarred)
     private val scheduledDrafts =
         ChatScheduledDraft(
@@ -413,9 +524,9 @@ class ChatViewModel(
                 when (content) {
                     is Loadable.Content -> {
                         failureTracker.track(content.data) { message -> event.value = ChatEvent.Failed(message) }
-                        unread.onMessages(target.value?.threadId, content.data, ::markRead)
+                        unread.onMessages(target.value?.threadId, content.data, ::markReadOnOpen)
                     }
-                    Loadable.Empty -> unread.onMessages(target.value?.threadId, emptyList(), ::markRead)
+                    Loadable.Empty -> unread.onMessages(target.value?.threadId, emptyList(), ::markReadOnOpen)
                     else -> Unit
                 }
             }
@@ -503,8 +614,9 @@ class ChatViewModel(
                     Triple(list, replyTarget, unreadKey)
                 },
                 notificationStyle.flags,
-            ) { (targets, templateList), (scheduledList, replyTarget, unreadKey), flags ->
-                ChatExtras(targets, templateList, scheduledList, replyTarget, unreadKey, flags)
+                lockObserver.snapshot,
+            ) { (targets, templateList), (scheduledList, replyTarget, unreadKey), flags, lockSnapshot ->
+                ChatExtras(targets, templateList, scheduledList, replyTarget, unreadKey, flags, lockSnapshot)
             },
         ) { state, extras ->
             state.copy(
@@ -513,8 +625,9 @@ class ChatViewModel(
                 scheduled = extras.scheduled,
                 replyTo = extras.replyTo,
                 firstUnreadKey = extras.firstUnreadKey,
-                chatSoundUri = extras.flags.soundUris[state.threadId],
-                chatVibration = state.threadId?.let { id -> !extras.flags.isVibrationOff(id) } ?: true,
+                chatSoundUri = extras.flags?.soundUris?.get(state.threadId),
+                chatVibration = state.threadId?.let { id -> extras.flags?.isVibrationOff(id) != true } ?: true,
+                lock = chatLockStateOf(state.threadId, extras.lockSnapshot),
             )
         }.stateIn(
             scope = viewModelScope,
@@ -587,6 +700,25 @@ class ChatViewModel(
     /** Включает или выключает вибрацию уведомлений этого диалога. */
     fun setChatVibration(enabled: Boolean) {
         target.value?.threadId?.let { threadId -> notificationStyle.setVibration(threadId, enabled) }
+    }
+
+    /** Ставит или снимает замок открытого диалога; текущий сеанс остаётся открытым. */
+    fun setChatLocked(locked: Boolean) {
+        val threadId = target.value?.threadId ?: return
+        lockController.setLocked(threadId, locked)
+    }
+
+    /** Включает защиту приложения с новым PIN и сразу запирает открытый диалог. */
+    fun enableAppLockAndLock(pin: String) {
+        val threadId = target.value?.threadId ?: return
+        lockController.enableAppLockAndLock(threadId, pin)
+    }
+
+    /** PIN или биометрия пройдены: диалог открыт до конца сеанса, переписка читается. */
+    fun unlockChat() {
+        val threadId = target.value?.threadId ?: return
+        lockController.unlock(threadId)
+        markRead()
     }
 
     fun onDraftChange(value: String) {
@@ -802,6 +934,12 @@ class ChatViewModel(
 
     private fun markRead(threadId: Long) {
         viewModelScope.launch { markConversationRead(threadId) }
+    }
+
+    /** Открытие закрытого чата не отмечает переписку прочитанной, пока не введён PIN. */
+    private fun markReadOnOpen(threadId: Long) {
+        val locked = notificationStyle.flags.value?.isLocked(threadId) == true
+        if (!locked || lockController.isUnlocked(threadId)) markRead(threadId)
     }
 
     private companion object {

@@ -1,7 +1,9 @@
 package com.m4isper.messagesapp.domain
 
 import com.m4isper.messagesapp.domain.model.AppSecurity
+import com.m4isper.messagesapp.domain.model.ConversationFlags
 import com.m4isper.messagesapp.domain.model.LockTimeout
+import com.m4isper.messagesapp.domain.repository.ConversationFlagsStore
 import com.m4isper.messagesapp.domain.repository.SecurityStore
 import com.m4isper.messagesapp.domain.security.hashPin
 import com.m4isper.messagesapp.domain.security.isValidPin
@@ -50,6 +52,47 @@ class SecurityTest {
         }
     }
 
+    private class FakeFlagsStore : ConversationFlagsStore {
+        val state = MutableStateFlow(ConversationFlags())
+
+        override fun observeFlags(): Flow<ConversationFlags> = state
+
+        override suspend fun setPinned(
+            threadId: Long,
+            pinned: Boolean,
+        ) = Unit
+
+        override suspend fun setMuted(
+            threadId: Long,
+            muted: Boolean,
+        ) = Unit
+
+        override suspend fun setSoundUri(
+            threadId: Long,
+            uri: String?,
+        ) = Unit
+
+        override suspend fun setVibration(
+            threadId: Long,
+            enabled: Boolean,
+        ) = Unit
+
+        override suspend fun setLocked(
+            threadId: Long,
+            locked: Boolean,
+        ) {
+            val current = state.value
+            val next = if (locked) current.lockedThreadIds + threadId else current.lockedThreadIds - threadId
+            state.value = current.copy(lockedThreadIds = next)
+        }
+
+        override suspend fun clearLocked() {
+            state.value = state.value.copy(lockedThreadIds = emptySet())
+        }
+    }
+
+    private fun flagsStore(): FakeFlagsStore = FakeFlagsStore()
+
     @Test
     fun `pin validation accepts only four digits`() {
         assertTrue(isValidPin("1234"))
@@ -69,7 +112,7 @@ class SecurityTest {
     fun `enabling app lock stores hash and disabling clears it`() =
         runTest {
             val store = FakeSecurityStore()
-            val setAppLock = SetAppLockUseCase(store)
+            val setAppLock = SetAppLockUseCase(store, flagsStore())
 
             setAppLock(enabled = true, pin = "1234")
             val enabled = store.observeSecurity().first()
@@ -89,7 +132,7 @@ class SecurityTest {
     fun `change pin requires the current pin and rejects malformed new pins`() =
         runTest {
             val store = FakeSecurityStore()
-            SetAppLockUseCase(store)(enabled = true, pin = "1234")
+            SetAppLockUseCase(store, flagsStore())(enabled = true, pin = "1234")
             val changePin = ChangeAppLockPinUseCase(store)
 
             assertFalse(changePin(currentPin = "0000", newPin = "5678"))
@@ -111,9 +154,23 @@ class SecurityTest {
             setBiometrics(true)
             assertFalse(store.observeSecurity().first().appLockBiometrics)
 
-            SetAppLockUseCase(store)(enabled = true, pin = "1234")
+            SetAppLockUseCase(store, flagsStore())(enabled = true, pin = "1234")
             setBiometrics(true)
             assertTrue(store.observeSecurity().first().appLockBiometrics)
+        }
+
+    @Test
+    fun `disabling app lock clears chat locks so they do not become unreachable`() =
+        runTest {
+            val store = FakeSecurityStore()
+            val flags = flagsStore()
+            val setAppLock = SetAppLockUseCase(store, flags)
+
+            setAppLock(enabled = true, pin = "1234")
+            flags.setLocked(7L, locked = true)
+            setAppLock(enabled = false)
+
+            assertFalse(flags.observeFlags().first().isLocked(7L))
         }
 
     @Test

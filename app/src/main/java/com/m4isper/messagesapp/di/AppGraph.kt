@@ -24,6 +24,7 @@ import com.m4isper.messagesapp.domain.usecase.SendMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAppLanguageUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationArchivedUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSpamAddressUseCase
+import com.m4isper.messagesapp.presentation.security.ChatLockSession
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.DependencyGraph
 import dev.zacsweers.metro.Provides
@@ -80,6 +81,9 @@ interface AppGraph :
 
     /** Защита приложения читается до показа первого экрана, чтобы не мигнуть содержимым. */
     val observeSecurity: ObserveSecurityUseCase
+
+    /** Открытые по PIN закрытые чаты: сеанс сбрасывается, когда приложение снова запирается. */
+    val chatLockSession: ChatLockSession
 
     /** Будильник отложенного SMS снимает запись из локального хранилища после отправки. */
     val cancelScheduledMessage: CancelScheduledMessageUseCase

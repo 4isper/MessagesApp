@@ -151,8 +151,17 @@ class ConversationsViewModel(
                 deleteWindow = window,
                 filter = currentFilter,
             )
-        }.combine(searchHits) { state, hits -> state.copy(searchHits = hits) }
-            .combine(contacts) { state, list -> state.copy(contacts = list) }
+        }.combine(searchHits) { state, hits ->
+            // Совпадения из закрытых чатов не должны всплывать в поиске по списку.
+            val lockedIds =
+                (state.content as? Loadable.Content)
+                    ?.data
+                    ?.locked
+                    .orEmpty()
+                    .map { it.threadId }
+                    .toSet()
+            state.copy(searchHits = hits.filterNot { hit -> hit.threadId in lockedIds })
+        }.combine(contacts) { state, list -> state.copy(contacts = list) }
             .stateIn(
                 scope = viewModelScope,
                 started = SharingStarted.WhileSubscribed(STOP_TIMEOUT_MILLIS),
