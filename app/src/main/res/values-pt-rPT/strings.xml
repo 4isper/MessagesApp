@@ -622,4 +622,19 @@
     <string name="forward_rule_contains">Contém: %1$s</string>
     <string name="forward_rule_to">Para: %1$s</string>
     <string name="forward_rule_hint">As máscaras utilizam dígitos e *; ambas as condições devem corresponder quando ambas estão definidas. Uma regra nunca reencaminha uma mensagem de volta para o remetente.</string>
+    <string name="scheduled_mms_subject">Assunto: %1$s</string>
+    <string name="scheduled_mms_attachments">Anexos: %1$d</string>
+    <string name="customize_folder_label">Pasta</string>
+    <string name="customize_folder_none">Nenhuma pasta</string>
+    <string name="customize_folder_new">Nova pasta</string>
+    <string name="customize_folder_create">Criar</string>
+    <string name="customize_folder_delete">Apagar pasta %1$s</string>
+    <string name="storage_compress_title">Comprimir fotos MMS</string>
+    <string name="storage_compress_summary">Fotos: %1$d · %2$s. Recodificar como JPEGs mais pequenos</string>
+    <string name="storage_compress_confirm_title">Comprimir fotografias MMS?</string>
+    <string name="storage_compress_confirm_text">As fotografias serão recodificadas, uma vez que os JPEG mais pequenos e os textos MMS permanecerão intactos.</string>
+    <string name="storage_compress_action">Compressa</string>
+    <string name="storage_compress_done">%1$d fotos comprimidas, guardadas %2$s</string>
+    <string name="storage_compress_nothing">Nenhuma foto precisava de compressão</string>
+    <string name="storage_compress_failed">Não foi possível comprimir fotos</string>
 </resources>

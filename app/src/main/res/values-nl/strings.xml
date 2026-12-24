@@ -622,4 +622,19 @@
     <string name="forward_rule_contains">Bevat: %1$s</string>
     <string name="forward_rule_to">Aan: %1$s</string>
     <string name="forward_rule_hint">Maskers gebruiken cijfers en *; beide voorwaarden moeten overeenkomen als beide zijn ingesteld. Een regel stuurt een bericht nooit terug naar de afzender.</string>
+    <string name="scheduled_mms_subject">Onderwerp: %1$s</string>
+    <string name="scheduled_mms_attachments">Bijlagen: %1$d</string>
+    <string name="customize_folder_label">Map</string>
+    <string name="customize_folder_none">Geen map</string>
+    <string name="customize_folder_new">Nieuwe map</string>
+    <string name="customize_folder_create">Creëren</string>
+    <string name="customize_folder_delete">Verwijder map %1$s</string>
+    <string name="storage_compress_title">MMS-foto\'s comprimeren</string>
+    <string name="storage_compress_summary">Foto\'s: %1$d · %2$s. Opnieuw coderen als kleinere JPEG\'s</string>
+    <string name="storage_compress_confirm_title">MMS-foto\'s comprimeren?</string>
+    <string name="storage_compress_confirm_text">Foto\'s worden opnieuw gecodeerd omdat kleinere JPEG\'s en MMS-teksten onaangeroerd blijven.</string>
+    <string name="storage_compress_action">Comprimeren</string>
+    <string name="storage_compress_done">%1$d foto\'s gecomprimeerd, %2$s opgeslagen</string>
+    <string name="storage_compress_nothing">Geen foto\'s nodig compressie</string>
+    <string name="storage_compress_failed">Kan foto\'s niet comprimeren</string>
 </resources>

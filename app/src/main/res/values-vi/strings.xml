@@ -622,4 +622,19 @@
     <string name="forward_rule_contains">Chứa: %1$s</string>
     <string name="forward_rule_to">Tới: %1$s</string>
     <string name="forward_rule_hint">Mặt nạ sử dụng chữ số và *; cả hai điều kiện phải phù hợp khi cả hai đều được đặt. Một quy tắc không bao giờ chuyển tiếp tin nhắn trở lại người gửi của nó.</string>
+    <string name="scheduled_mms_subject">Chủ đề: %1$s</string>
+    <string name="scheduled_mms_attachments">Tệp đính kèm: %1$d</string>
+    <string name="customize_folder_label">Thư mục</string>
+    <string name="customize_folder_none">Không có thư mục</string>
+    <string name="customize_folder_new">Thư mục mới</string>
+    <string name="customize_folder_create">Tạo nên</string>
+    <string name="customize_folder_delete">Xóa thư mục %1$s</string>
+    <string name="storage_compress_title">Nén ảnh MMS</string>
+    <string name="storage_compress_summary">Ảnh: %1$d · %2$s. Mã hóa lại thành ảnh JPEG nhỏ hơn</string>
+    <string name="storage_compress_confirm_title">Nén ảnh MMS?</string>
+    <string name="storage_compress_confirm_text">Ảnh sẽ được mã hóa lại dưới dạng văn bản JPEG và MMS nhỏ hơn không bị ảnh hưởng.</string>
+    <string name="storage_compress_action">nén</string>
+    <string name="storage_compress_done">Đã nén %1$d ảnh, đã lưu %2$s</string>
+    <string name="storage_compress_nothing">Không cần nén ảnh</string>
+    <string name="storage_compress_failed">Không thể nén ảnh</string>
 </resources>

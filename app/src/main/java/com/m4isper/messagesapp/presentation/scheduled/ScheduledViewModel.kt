@@ -57,7 +57,7 @@ class ScheduledViewModel(
 
     /** Меняет текст и время отправки и переставляет будильник; при сбое возвращает старый. */
     fun update(updated: ScheduledMessage) {
-        if (updated.body.isBlank() || updated.sendAtMillis <= 0L) return
+        if ((updated.body.isBlank() && !updated.isMms) || updated.sendAtMillis <= 0L) return
         val previous = uiState.value.firstOrNull { it.id == updated.id } ?: return
         alarmScheduler.cancel(previous.id)
         viewModelScope.launch {

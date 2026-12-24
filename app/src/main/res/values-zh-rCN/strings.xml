@@ -622,4 +622,19 @@
     <string name="forward_rule_contains">包含：%1$s</string>
     <string name="forward_rule_to">至：%1$s</string>
     <string name="forward_rule_hint">掩码使用数字和*；当两个条件都设置时，两个条件必须匹配。规则永远不会将消息转发回其发件人。</string>
+    <string name="scheduled_mms_subject">主题：%1$s</string>
+    <string name="scheduled_mms_attachments">附件：%1$d</string>
+    <string name="customize_folder_label">文件夹</string>
+    <string name="customize_folder_none">无文件夹</string>
+    <string name="customize_folder_new">新建文件夹</string>
+    <string name="customize_folder_create">创造</string>
+    <string name="customize_folder_delete">删除文件夹%1$s</string>
+    <string name="storage_compress_title">压缩彩信照片</string>
+    <string name="storage_compress_summary">照片：%1$d·%2$s。重新编码为较小的 JPEG</string>
+    <string name="storage_compress_confirm_title">压缩彩信照片？</string>
+    <string name="storage_compress_confirm_text">照片将被重新编码为较小的 JPEG，而彩信文本保持不变。</string>
+    <string name="storage_compress_action">压缩</string>
+    <string name="storage_compress_done">Compressed %1$d photos, saved %2$s</string>
+    <string name="storage_compress_nothing">无需压缩照片</string>
+    <string name="storage_compress_failed">无法压缩照片</string>
 </resources>

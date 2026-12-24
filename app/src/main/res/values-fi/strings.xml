@@ -622,4 +622,19 @@
     <string name="forward_rule_contains">Sisältää: %1$s</string>
     <string name="forward_rule_to">Vastaanottaja: %1$s</string>
     <string name="forward_rule_hint">Maskeissa käytetään numeroita ja *; molempien ehtojen on vastattava, kun molemmat on asetettu. Sääntö ei koskaan välitä viestiä takaisin lähettäjälleen.</string>
+    <string name="scheduled_mms_subject">Aihe: %1$s</string>
+    <string name="scheduled_mms_attachments">Liitteet: %1$d</string>
+    <string name="customize_folder_label">Kansio</string>
+    <string name="customize_folder_none">Ei kansiota</string>
+    <string name="customize_folder_new">Uusi kansio</string>
+    <string name="customize_folder_create">Luoda</string>
+    <string name="customize_folder_delete">Poista kansio %1$s</string>
+    <string name="storage_compress_title">Pakkaa MMS-kuvat</string>
+    <string name="storage_compress_summary">Valokuvat: %1$d · %2$s. Koodaa uudelleen pienempiä JPEG-tiedostoja</string>
+    <string name="storage_compress_confirm_title">Pakkaako MMS-kuvat?</string>
+    <string name="storage_compress_confirm_text">Valokuvat koodataan uudelleen, kun pienemmät JPEG- ja MMS-tekstit pysyvät koskemattomina.</string>
+    <string name="storage_compress_action">Pakkaa</string>
+    <string name="storage_compress_done">Pakattu %1$d kuvaa, tallennettu %2$s</string>
+    <string name="storage_compress_nothing">Kuvia ei tarvita pakkaamiseen</string>
+    <string name="storage_compress_failed">Valokuvia ei voitu pakata</string>
 </resources>

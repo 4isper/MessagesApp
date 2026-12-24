@@ -53,6 +53,7 @@ import androidx.lifecycle.compose.LifecycleResumeEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.domain.conversations.ConversationFilter
+import com.m4isper.messagesapp.domain.model.ChatFolders
 import com.m4isper.messagesapp.domain.model.ConversationCustomization
 import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.domain.model.SearchMessageHit
@@ -236,6 +237,7 @@ fun ConversationsScreen(
         onOpenMedia = onOpenMedia,
         onOpenTrash = onOpenTrash,
         onFilterChange = viewModel::setFilter,
+        onFolderFilterChange = viewModel::setFolderFilter,
         modifier = modifier,
     )
 
@@ -277,6 +279,7 @@ fun ConversationsScreen(
 
     ConversationCustomizationHost(
         target = customizeTarget,
+        folders = uiState.chatFolders,
         onDismiss = { customizeTarget = null },
         onSave = { conversation, customization ->
             customizeTarget = null
@@ -287,6 +290,9 @@ fun ConversationsScreen(
                 colorIndex = customization.colorIndex,
             )
         },
+        onFolderSelected = { conversation, folderId -> viewModel.assignFolder(conversation.threadId, folderId) },
+        onCreateFolder = { conversation, name -> viewModel.createFolderAndAssign(conversation.threadId, name) },
+        onDeleteFolder = viewModel::deleteFolder,
     )
 
     ConversationSnoozeDialog(
@@ -327,8 +333,12 @@ fun ConversationsScreen(
 @Composable
 private fun ConversationCustomizationHost(
     target: ConversationSummary?,
+    folders: ChatFolders,
     onDismiss: () -> Unit,
     onSave: (ConversationSummary, ConversationCustomization) -> Unit,
+    onFolderSelected: (ConversationSummary, String?) -> Unit,
+    onCreateFolder: (ConversationSummary, String) -> Unit,
+    onDeleteFolder: (String) -> Unit,
 ) {
     val conversation = target ?: return
     ConversationCustomizationDialog(
@@ -339,6 +349,11 @@ private fun ConversationCustomizationHost(
                 note = conversation.customNote,
                 colorIndex = conversation.customColor,
             ),
+        folders = folders.folders,
+        selectedFolderId = folders.assignments[conversation.threadId],
+        onFolderSelected = { folderId -> onFolderSelected(conversation, folderId) },
+        onCreateFolder = { name -> onCreateFolder(conversation, name) },
+        onDeleteFolder = onDeleteFolder,
         onSave = { customization -> onSave(conversation, customization) },
         onDismiss = onDismiss,
     )
@@ -458,6 +473,7 @@ private fun ConversationsScaffold(
     onOpenMedia: () -> Unit,
     onOpenTrash: () -> Unit,
     onFilterChange: (ConversationFilter) -> Unit,
+    onFolderFilterChange: (String?) -> Unit,
     modifier: Modifier = Modifier,
 ) {
     val spacing = LocalSpacing.current
@@ -575,12 +591,21 @@ private fun ConversationsScaffold(
             val showFilters =
                 !searchMode &&
                     uiState.content is Loadable.Content &&
-                    (!activeContent.isNullOrEmpty() || uiState.filter != ConversationFilter.ALL)
+                    (
+                        !activeContent.isNullOrEmpty() ||
+                            uiState.filter != ConversationFilter.ALL ||
+                            uiState.selectedFolderId != null ||
+                            uiState.chatFolders.folders.isNotEmpty()
+                    )
             if (showFilters) {
                 ConversationFilterRow(
                     selected = uiState.filter,
                     onSelect = onFilterChange,
                     counts = uiState.filterCounts,
+                    folders = uiState.chatFolders.folders,
+                    selectedFolderId = uiState.selectedFolderId,
+                    folderCounts = uiState.folderCounts,
+                    onSelectFolder = onFolderFilterChange,
                 )
             }
             Box(modifier = Modifier.fillMaxSize()) {
@@ -626,12 +651,16 @@ private fun ConversationsScaffold(
                                     onToggleMute = onToggleMuteRequest,
                                     bottomPadding = innerPadding.calculateBottomPadding() + spacing.fabClearance,
                                 )
-                            content.data.active.isEmpty() && uiState.filter != ConversationFilter.ALL ->
+                            content.data.active.isEmpty() &&
+                                (uiState.filter != ConversationFilter.ALL || uiState.selectedFolderId != null) ->
                                 EmptyState(
                                     icon = Icons.Filled.SearchOff,
                                     title = stringResource(R.string.conversations_filter_empty),
                                     primaryLabel = stringResource(R.string.conversations_filter_reset),
-                                    onPrimaryClick = { onFilterChange(ConversationFilter.ALL) },
+                                    onPrimaryClick = {
+                                        onFilterChange(ConversationFilter.ALL)
+                                        onFolderFilterChange(null)
+                                    },
                                 )
                             content.data.active.isEmpty() ->
                                 ConversationsEmptyState(query = "", onClearSearch = onSearchClose)

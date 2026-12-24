@@ -622,4 +622,19 @@
     <string name="forward_rule_contains">Үүнд: %1$s</string>
     <string name="forward_rule_to">Хэнд: %1$s</string>
     <string name="forward_rule_hint">Маск нь цифр болон * ашигладаг; Хоёуланг нь тохируулсан үед хоёр нөхцөл тохирч байх ёстой. Дүрэм нь хэзээ ч мессежийг илгээгч рүү буцаадаггүй.</string>
+    <string name="scheduled_mms_subject">Гарчиг: %1$s</string>
+    <string name="scheduled_mms_attachments">Хавсралт: %1$d</string>
+    <string name="customize_folder_label">Хавтас</string>
+    <string name="customize_folder_none">Хавтас байхгүй</string>
+    <string name="customize_folder_new">Шинэ хавтас</string>
+    <string name="customize_folder_create">Үүсгэх</string>
+    <string name="customize_folder_delete">%1$s фолдерыг устгана уу</string>
+    <string name="storage_compress_title">MMS зургийг шахах</string>
+    <string name="storage_compress_summary">Зураг: %1$d · %2$s. Жижиг JPEG форматаар дахин кодчил</string>
+    <string name="storage_compress_confirm_title">MMS зургийг шахах уу?</string>
+    <string name="storage_compress_confirm_text">Жижиг JPEG болон MMS текстүүд хөндөгдөөгүй тул зургийг дахин кодчилно.</string>
+    <string name="storage_compress_action">Шахах</string>
+    <string name="storage_compress_done">%1$d зургийг шахаж, %2$s-г хадгалсан</string>
+    <string name="storage_compress_nothing">Зураг шахах шаардлагагүй</string>
+    <string name="storage_compress_failed">Зургийг шахаж чадсангүй</string>
 </resources>

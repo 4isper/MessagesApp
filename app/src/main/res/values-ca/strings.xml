@@ -622,4 +622,19 @@
     <string name="forward_rule_contains">Conté: %1$s</string>
     <string name="forward_rule_to">A: %1$s</string>
     <string name="forward_rule_hint">Les màscares utilitzen dígits i *; ambdues condicions han de coincidir quan totes dues estan establertes. Una regla mai reenvia un missatge al seu remitent.</string>
+    <string name="scheduled_mms_subject">Assumpte: %1$s</string>
+    <string name="scheduled_mms_attachments">Fitxers adjunts: %1$d</string>
+    <string name="customize_folder_label">Carpeta</string>
+    <string name="customize_folder_none">Cap carpeta</string>
+    <string name="customize_folder_new">Carpeta nova</string>
+    <string name="customize_folder_create">Crear</string>
+    <string name="customize_folder_delete">Suprimeix la carpeta %1$s</string>
+    <string name="storage_compress_title">Comprimiu fotos MMS</string>
+    <string name="storage_compress_summary">Fotos: %1$d · %2$s. Torneu a codificar com a JPEG més petit</string>
+    <string name="storage_compress_confirm_title">Voleu comprimir les fotos MMS?</string>
+    <string name="storage_compress_confirm_text">Les fotos es tornaran a codificar a mesura que els textos JPEG i MMS més petits no es toquen.</string>
+    <string name="storage_compress_action">Comprimir</string>
+    <string name="storage_compress_done">S\'han comprimit %1$d fotos, s\'han desat %2$s</string>
+    <string name="storage_compress_nothing">No cal comprimir cap foto</string>
+    <string name="storage_compress_failed">No s\'han pogut comprimir les fotos</string>
 </resources>

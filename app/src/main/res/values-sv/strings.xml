@@ -622,4 +622,19 @@
     <string name="forward_rule_contains">Innehåller: %1$s</string>
     <string name="forward_rule_to">Till: %1$s</string>
     <string name="forward_rule_hint">Masker använder siffror och *; båda villkoren måste matcha när båda är inställda. En regel vidarebefordrar aldrig ett meddelande tillbaka till avsändaren.</string>
+    <string name="scheduled_mms_subject">Ämne: %1$s</string>
+    <string name="scheduled_mms_attachments">Bilagor: %1$d</string>
+    <string name="customize_folder_label">Mapp</string>
+    <string name="customize_folder_none">Ingen mapp</string>
+    <string name="customize_folder_new">Ny mapp</string>
+    <string name="customize_folder_create">Skapa</string>
+    <string name="customize_folder_delete">Ta bort mappen %1$s</string>
+    <string name="storage_compress_title">Komprimera MMS-bilder</string>
+    <string name="storage_compress_summary">Foton: %1$d · %2$s. Koda om som mindre JPEG-filer</string>
+    <string name="storage_compress_confirm_title">Komprimera MMS-bilder?</string>
+    <string name="storage_compress_confirm_text">Foton kommer att omkodas när mindre JPEG- och MMS-texter förblir orörda.</string>
+    <string name="storage_compress_action">Komprimera</string>
+    <string name="storage_compress_done">Komprimerade %1$d foton, sparade %2$s</string>
+    <string name="storage_compress_nothing">Inga bilder behövs komprimering</string>
+    <string name="storage_compress_failed">Det gick inte att komprimera foton</string>
 </resources>

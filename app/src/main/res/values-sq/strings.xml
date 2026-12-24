@@ -622,4 +622,19 @@
     <string name="forward_rule_contains">Përmban: %1$s</string>
     <string name="forward_rule_to">Për: %1$s</string>
     <string name="forward_rule_hint">Maskat përdorin shifra dhe *; të dyja kushtet duhet të përputhen kur të dyja janë vendosur. Një rregull nuk e përcjell kurrë një mesazh te dërguesi i tij.</string>
+    <string name="scheduled_mms_subject">Tema: %1$s</string>
+    <string name="scheduled_mms_attachments">Bashkëngjitjet: %1$d</string>
+    <string name="customize_folder_label">Dosja</string>
+    <string name="customize_folder_none">Asnjë dosje</string>
+    <string name="customize_folder_new">Dosje e re</string>
+    <string name="customize_folder_create">Krijo</string>
+    <string name="customize_folder_delete">Fshi dosjen %1$s</string>
+    <string name="storage_compress_title">Kompresoni fotot MMS</string>
+    <string name="storage_compress_summary">Fotografitë: %1$d · %2$s. Ri-kodoni si JPEG më të vegjël</string>
+    <string name="storage_compress_confirm_title">Të kompresohen fotot MMS?</string>
+    <string name="storage_compress_confirm_text">Fotografitë do të rikodohen pasi tekstet më të vogla JPEG dhe MMS mbeten të paprekura.</string>
+    <string name="storage_compress_action">Kompresoni</string>
+    <string name="storage_compress_done">%1$d fotografi u kompresuan, %2$s u ruajtën</string>
+    <string name="storage_compress_nothing">Asnjë foto nuk kërkon kompresim</string>
+    <string name="storage_compress_failed">Fotot nuk mund të kompresoheshin</string>
 </resources>

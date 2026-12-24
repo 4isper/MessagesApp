@@ -622,4 +622,19 @@
     <string name="forward_rule_contains">包含： %1$s</string>
     <string name="forward_rule_to">到： %1$s</string>
     <string name="forward_rule_hint">面具用數字同 * ；當兩個條件都設定好嗰陣，兩個條件都要匹配。規則永遠唔會將訊息轉寄返畀佢嘅寄件者。</string>
+    <string name="scheduled_mms_subject">主題： %1$s</string>
+    <string name="scheduled_mms_attachments">Attachments: %1$d</string>
+    <string name="customize_folder_label">資料夾</string>
+    <string name="customize_folder_none">冇資料夾</string>
+    <string name="customize_folder_new">新資料夾</string>
+    <string name="customize_folder_create">創造</string>
+    <string name="customize_folder_delete">刪除資料夾 %1$s</string>
+    <string name="storage_compress_title">壓縮彩信相片</string>
+    <string name="storage_compress_summary">相片： %1$d · %2$s 。重新編碼成較小嘅 JPEG</string>
+    <string name="storage_compress_confirm_title">壓縮 MMS 相片？</string>
+    <string name="storage_compress_confirm_text">由於較小嘅 JPEG 同 MMS 文字保持不變，所以相片會重新編碼。</string>
+    <string name="storage_compress_action">壓縮</string>
+    <string name="storage_compress_done">Compressed %1$d photos, saved %2$s</string>
+    <string name="storage_compress_nothing">唔需要壓縮相片</string>
+    <string name="storage_compress_failed">壓縮唔到相片</string>
 </resources>

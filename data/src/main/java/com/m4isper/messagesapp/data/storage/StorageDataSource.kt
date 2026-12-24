@@ -7,6 +7,8 @@ import android.net.Uri
 import android.util.Log
 import com.m4isper.messagesapp.data.sms.SmsColumns
 import com.m4isper.messagesapp.data.sms.SmsUris
+import com.m4isper.messagesapp.domain.model.MmsQuality
+import com.m4isper.messagesapp.domain.model.PhotoCompressionResult
 import com.m4isper.messagesapp.domain.model.StorageUsage
 import com.m4isper.messagesapp.domain.model.ThreadStorage
 import java.io.InputStream
@@ -19,8 +21,17 @@ internal class StorageDataSource(
         val count: Int,
         val attachmentCount: Int,
         val attachmentBytes: Long,
+        val photoCount: Int,
+        val photoBytes: Long,
         val countsByThread: Map<Long, Int>,
         val attachmentsByThread: Map<Long, Pair<Int, Long>>,
+    )
+
+    private data class AttachmentStats(
+        val count: Int,
+        val bytes: Long,
+        val photos: Int,
+        val photoBytes: Long,
     )
 
     fun loadUsage(): StorageUsage {
@@ -42,6 +53,8 @@ internal class StorageDataSource(
             mmsCount = mms.count,
             attachmentCount = mms.attachmentCount,
             attachmentBytes = mms.attachmentBytes,
+            photoCount = mms.photoCount,
+            photoBytes = mms.photoBytes,
             threads = threads,
         )
     }
@@ -71,27 +84,35 @@ internal class StorageDataSource(
         val attachments = mutableMapOf<Long, Pair<Int, Long>>()
         var attachmentCount = 0
         var attachmentBytes = 0L
+        var photoCount = 0
+        var photoBytes = 0L
         mmsRows.forEach { (mmsId, threadId) ->
-            val (count, bytes) = attachmentUsage(mmsId)
-            if (count > 0) {
-                attachmentCount += count
-                attachmentBytes += bytes
+            val stats = attachmentUsage(mmsId)
+            if (stats.count > 0) {
+                attachmentCount += stats.count
+                attachmentBytes += stats.bytes
+                photoCount += stats.photos
+                photoBytes += stats.photoBytes
                 val (oldCount, oldBytes) = attachments[threadId] ?: (0 to 0L)
-                attachments[threadId] = (oldCount + count) to (oldBytes + bytes)
+                attachments[threadId] = (oldCount + stats.count) to (oldBytes + stats.bytes)
             }
         }
         return MmsUsage(
             count = counts.values.sum(),
             attachmentCount = attachmentCount,
             attachmentBytes = attachmentBytes,
+            photoCount = photoCount,
+            photoBytes = photoBytes,
             countsByThread = counts,
             attachmentsByThread = attachments,
         )
     }
 
-    private fun attachmentUsage(mmsId: Long): Pair<Int, Long> {
+    private fun attachmentUsage(mmsId: Long): AttachmentStats {
         var count = 0
         var bytes = 0L
+        var photos = 0
+        var photoBytes = 0L
         querySafely(
             SmsUris.MMS_PART,
             arrayOf(SmsColumns.ID, PART_CT),
@@ -101,28 +122,26 @@ internal class StorageDataSource(
             while (cursor.moveToNext()) {
                 val contentType = cursor.getString(1).orEmpty()
                 if (contentType.startsWith("text/")) continue
+                val size = partBytes(cursor.getLong(0)).size.toLong()
                 count++
-                bytes += partSize(cursor.getLong(0))
+                bytes += size
+                if (contentType.startsWith("image/")) {
+                    photos++
+                    photoBytes += size
+                }
             }
         }
-        return count to bytes
+        return AttachmentStats(count = count, bytes = bytes, photos = photos, photoBytes = photoBytes)
     }
 
-    private fun partSize(partId: Long): Long {
+    private fun partBytes(partId: Long): ByteArray {
         val uri = ContentUris.withAppendedId(SmsUris.MMS_PART, partId)
-        return runCatching { resolver.openInputStream(uri)?.use(::streamSize) ?: 0L }.getOrDefault(0L)
+        return runCatching { resolver.openInputStream(uri)?.use(::readStream) ?: ByteArray(0) }
+            .getOrDefault(ByteArray(0))
     }
 
-    private fun streamSize(stream: InputStream): Long {
-        val buffer = ByteArray(BUFFER_SIZE)
-        var total = 0L
-        while (true) {
-            val read = stream.read(buffer)
-            if (read < 0) break
-            total += read
-        }
-        return total
-    }
+    /** Пережимает фото-части MMS в JPEG и возвращает итог; логика вынесена в MmsPhotoCompressor. */
+    fun compressMmsPhotos(quality: MmsQuality): PhotoCompressionResult = MmsPhotoCompressor(resolver).compress(quality)
 
     fun deleteAllMessages(): Boolean =
         try {
@@ -177,6 +196,7 @@ internal class StorageDataSource(
         const val TAG = "StorageDataSource"
         const val PART_MID = "mid"
         const val PART_CT = "ct"
-        const val BUFFER_SIZE = 16 * 1024
     }
+
+    private fun readStream(stream: InputStream): ByteArray = stream.readBytes()
 }

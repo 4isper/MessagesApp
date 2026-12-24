@@ -622,4 +622,19 @@
     <string name="forward_rule_contains">Курамында: %1$s</string>
     <string name="forward_rule_to">Кимге: %1$s</string>
     <string name="forward_rule_hint">Маскалар цифраларды жана * колдонушат; экөө тең коюлганда эки шарт дал келиши керек. Эреже эч качан билдирүүнү жөнөтүүчүгө кайра жөнөтпөйт.</string>
+    <string name="scheduled_mms_subject">Тема: %1$s</string>
+    <string name="scheduled_mms_attachments">Тиркемелер: %1$d</string>
+    <string name="customize_folder_label">Папка</string>
+    <string name="customize_folder_none">Папка жок</string>
+    <string name="customize_folder_new">Жаңы папка</string>
+    <string name="customize_folder_create">Түзүү</string>
+    <string name="customize_folder_delete">%1$s папканы жок кылуу</string>
+    <string name="storage_compress_title">MMS сүрөттөрүн кысуу</string>
+    <string name="storage_compress_summary">Сүрөттөр: %1$d · %2$s. Кичирээк JPEG форматында кайра коддоңуз</string>
+    <string name="storage_compress_confirm_title">MMS сүрөттөрүн кысуубу?</string>
+    <string name="storage_compress_confirm_text">Кичирээк JPEG жана MMS тексттери тийбей калгандыктан, сүрөттөр кайра коддолот.</string>
+    <string name="storage_compress_action">Компресс</string>
+    <string name="storage_compress_done">Кысылган %1$d сүрөт, сакталган %2$s</string>
+    <string name="storage_compress_nothing">Сүрөттөрдү кысуу талап кылынбайт</string>
+    <string name="storage_compress_failed">Сүрөттөр кысылган жок</string>
 </resources>

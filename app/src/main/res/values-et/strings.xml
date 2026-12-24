@@ -622,4 +622,19 @@
     <string name="forward_rule_contains">Sisaldab: %1$s</string>
     <string name="forward_rule_to">Saaja: %1$s</string>
     <string name="forward_rule_hint">Maskides kasutatakse numbreid ja *; mõlemad tingimused peavad vastama, kui mõlemad on seatud. Reegel ei edasta kunagi sõnumit selle saatjale tagasi.</string>
+    <string name="scheduled_mms_subject">Teema: %1$s</string>
+    <string name="scheduled_mms_attachments">Manused: %1$d</string>
+    <string name="customize_folder_label">Kaust</string>
+    <string name="customize_folder_none">Pole kausta</string>
+    <string name="customize_folder_new">Uus kaust</string>
+    <string name="customize_folder_create">Loo</string>
+    <string name="customize_folder_delete">Kustuta kaust %1$s</string>
+    <string name="storage_compress_title">MMS-i fotode tihendamine</string>
+    <string name="storage_compress_summary">Fotod: %1$d · %2$s. Kodeerige uuesti väiksemate JPEG-failidena</string>
+    <string name="storage_compress_confirm_title">Pakkida MMS-fotod?</string>
+    <string name="storage_compress_confirm_text">Fotod kodeeritakse uuesti, kuna väiksemad JPEG-failid ja MMS-tekstid jäävad puutumata.</string>
+    <string name="storage_compress_action">Suru kokku</string>
+    <string name="storage_compress_done">Tihendatud %1$d fotot, salvestatud %2$s</string>
+    <string name="storage_compress_nothing">Fotod ei vaja tihendamist</string>
+    <string name="storage_compress_failed">Fotosid ei saanud tihendada</string>
 </resources>

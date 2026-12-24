@@ -622,4 +622,19 @@
     <string name="forward_rule_contains">Змяшчае: %1$s</string>
     <string name="forward_rule_to">Каму: %1$s</string>
     <string name="forward_rule_hint">У масках выкарыстоўваюцца лічбы і *; абодва ўмовы павінны адпавядаць, калі абодва ўсталяваны. Правіла ніколі не перасылае паведамленне адпраўніку.</string>
+    <string name="scheduled_mms_subject">Тэма: %1$s</string>
+    <string name="scheduled_mms_attachments">Далучэнні: %1$d</string>
+    <string name="customize_folder_label">Папка</string>
+    <string name="customize_folder_none">Няма папкі</string>
+    <string name="customize_folder_new">Новая тэчка</string>
+    <string name="customize_folder_create">Ствараць</string>
+    <string name="customize_folder_delete">Выдаліць папку %1$s</string>
+    <string name="storage_compress_title">Сціснуць фатаграфіі MMS</string>
+    <string name="storage_compress_summary">Фота: %1$d · %2$s. Паўторна закадзіраваць як меншыя файлы JPEG</string>
+    <string name="storage_compress_confirm_title">Сціснуць фатаграфіі MMS?</string>
+    <string name="storage_compress_confirm_text">Фатаграфіі будуць перакадзіраваны, паколькі файлы JPEG і MMS меншага памеру застануцца некранутымі.</string>
+    <string name="storage_compress_action">Кампрэс</string>
+    <string name="storage_compress_done">Сціснута %1$d фота, захавана %2$s</string>
+    <string name="storage_compress_nothing">Фотаздымкі не патрабуюць сціску</string>
+    <string name="storage_compress_failed">Не атрымалася сціснуць фатаграфіі</string>
 </resources>

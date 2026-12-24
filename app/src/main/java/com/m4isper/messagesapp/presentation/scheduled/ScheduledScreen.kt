@@ -172,19 +172,37 @@ private fun ScheduledCard(
                         modifier = Modifier.testTag("scheduled_item_sim"),
                     )
                 }
+                if (item.subject.isNotBlank()) {
+                    Text(
+                        text = stringResource(R.string.scheduled_mms_subject, item.subject),
+                        style = MaterialTheme.typography.labelSmall,
+                        color = MaterialTheme.colorScheme.primary,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis,
+                    )
+                }
+                if (item.attachments.isNotEmpty()) {
+                    Text(
+                        text = stringResource(R.string.scheduled_mms_attachments, item.attachments.size),
+                        style = MaterialTheme.typography.labelSmall,
+                        color = MaterialTheme.colorScheme.primary,
+                    )
+                }
                 Text(
                     text = item.address,
                     style = MaterialTheme.typography.titleSmall,
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis,
                 )
-                Text(
-                    text = item.body,
-                    style = MaterialTheme.typography.bodyMedium,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    maxLines = 2,
-                    overflow = TextOverflow.Ellipsis,
-                )
+                if (item.body.isNotBlank()) {
+                    Text(
+                        text = item.body,
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        maxLines = 2,
+                        overflow = TextOverflow.Ellipsis,
+                    )
+                }
             }
             Spacer(modifier = Modifier.width(spacing.xs))
             IconButton(

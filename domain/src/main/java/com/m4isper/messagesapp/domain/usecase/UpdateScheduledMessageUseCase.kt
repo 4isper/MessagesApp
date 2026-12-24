@@ -9,9 +9,12 @@ class UpdateScheduledMessageUseCase(
 ) {
     suspend operator fun invoke(message: ScheduledMessage): Boolean {
         val hasTarget = message.id.isNotEmpty() && message.address.isNotEmpty()
-        val hasContent = message.body.isNotBlank() && message.sendAtMillis > 0L
+        val hasContent =
+            (message.body.isNotBlank() || message.isMms) &&
+                message.sendAtMillis > 0L &&
+                message.attachments.all { attachment -> attachment.contentType.isNotBlank() }
         if (!hasTarget || !hasContent) return false
-        store.add(message.copy(body = message.body.trim()))
+        store.add(message.copy(body = message.body.trim(), subject = message.subject.trim()))
         return true
     }
 }

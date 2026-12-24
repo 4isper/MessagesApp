@@ -45,6 +45,7 @@ import com.m4isper.messagesapp.domain.usecase.SetConversationSoundUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationVibrationUseCase
 import com.m4isper.messagesapp.domain.usecase.SetMessageStarredUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSpamAddressUseCase
+import com.m4isper.messagesapp.presentation.scheduled.ScheduledAttachmentFiles
 import com.m4isper.messagesapp.presentation.security.ChatLockSession
 import com.m4isper.messagesapp.presentation.snooze.SnoozeAlarmScheduler
 import com.m4isper.messagesapp.testing.FakeArchiveStore
@@ -157,6 +158,7 @@ class ChatViewModelTest {
             setAppLock = SetAppLockUseCase(security, flags),
             setSpamAddress = SetSpamAddressUseCase(spam),
             chatLockSession = lockSession,
+            scheduledAttachmentFiles = ScheduledAttachmentFiles(RuntimeEnvironment.getApplication()),
         )
 
     private fun TestScope.collectState(viewModel: ChatViewModel) {
@@ -402,9 +404,10 @@ class ChatViewModelTest {
         }
 
     @Test
-    fun `scheduleDraft ignores drafts with attachments`() =
+    fun `scheduleDraft stores scheduled mms with attachment files and clears the composer`() =
         runTest {
-            attachmentLoader.results["content://pick/1"] = MmsAttachmentLoad.Loaded(smallAttachment())
+            val attachment = smallAttachment()
+            attachmentLoader.results["content://pick/1"] = MmsAttachmentLoad.Loaded(attachment)
             val viewModel = createViewModel()
             collectState(viewModel)
             viewModel.open(threadId = 7L, address = "+79990001122", title = "Контакт", contactId = null)
@@ -416,9 +419,24 @@ class ChatViewModelTest {
             viewModel.scheduleDraft(3_600_000L)
             advanceUntilIdle()
 
-            assertTrue(scheduled.state.value.isEmpty())
-            assertEquals("Позже", viewModel.uiState.value.draft)
-            assertEquals(1, viewModel.uiState.value.attachments.size)
+            val stored = scheduled.state.value.single()
+            assertEquals("Позже", stored.body)
+            assertTrue(stored.isMms)
+            val savedAttachment = stored.attachments.single()
+            assertEquals(attachment.contentType, savedAttachment.contentType)
+            assertEquals(attachment.fileName, savedAttachment.fileName)
+            assertTrue(java.io.File(savedAttachment.filePath).exists())
+            assertTrue(
+                java.io
+                    .File(savedAttachment.filePath)
+                    .readBytes()
+                    .contentEquals(attachment.data),
+            )
+            assertEquals("", viewModel.uiState.value.draft)
+            assertTrue(
+                viewModel.uiState.value.attachments
+                    .isEmpty(),
+            )
         }
 
     @Test
@@ -536,7 +554,7 @@ class ChatViewModelTest {
         }
 
     @Test
-    fun `scheduleDraft ignores drafts with subject`() =
+    fun `scheduleDraft stores mms with subject and clears text and subject fields`() =
         runTest {
             val viewModel = createViewModel()
             collectState(viewModel)
@@ -549,9 +567,12 @@ class ChatViewModelTest {
             viewModel.scheduleDraft(3_600_000L)
             advanceUntilIdle()
 
-            assertTrue(scheduled.state.value.isEmpty())
-            assertEquals("Позже", viewModel.uiState.value.draft)
-            assertEquals("Тема", viewModel.uiState.value.subject)
+            val stored = scheduled.state.value.single()
+            assertEquals("Позже", stored.body)
+            assertEquals("Тема", stored.subject)
+            assertTrue(stored.isMms)
+            assertEquals("", viewModel.uiState.value.draft)
+            assertEquals("", viewModel.uiState.value.subject)
         }
 
     @Test

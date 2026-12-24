@@ -1,6 +1,8 @@
 package com.m4isper.messagesapp.data.storage
 
 import android.content.Context
+import com.m4isper.messagesapp.domain.model.MmsQuality
+import com.m4isper.messagesapp.domain.model.PhotoCompressionResult
 import com.m4isper.messagesapp.domain.model.StorageUsage
 import com.m4isper.messagesapp.domain.repository.StorageRepository
 import dev.zacsweers.metro.AppScope
@@ -23,4 +25,7 @@ class StorageRepositoryImpl(
     override suspend fun deleteAllMessages(): Boolean = withContext(Dispatchers.IO) { source.deleteAllMessages() }
 
     override suspend fun deleteMmsAttachments(): Boolean = withContext(Dispatchers.IO) { source.deleteMmsAttachments() }
+
+    override suspend fun compressMmsPhotos(quality: MmsQuality): PhotoCompressionResult =
+        withContext(Dispatchers.IO) { source.compressMmsPhotos(quality) }
 }

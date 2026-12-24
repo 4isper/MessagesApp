@@ -1,10 +1,13 @@
 package com.m4isper.messagesapp.domain
 
 import com.m4isper.messagesapp.domain.model.BackupMessage
+import com.m4isper.messagesapp.domain.model.ChatFolder
+import com.m4isper.messagesapp.domain.model.ChatFolders
 import com.m4isper.messagesapp.domain.model.ConversationCustomization
 import com.m4isper.messagesapp.domain.model.TrashEntry
 import com.m4isper.messagesapp.domain.repository.TrashRepository
 import com.m4isper.messagesapp.domain.usecase.PruneOrphanChatDataUseCase
+import com.m4isper.messagesapp.testing.FakeChatFolderStore
 import com.m4isper.messagesapp.testing.FakeConversationRepository
 import com.m4isper.messagesapp.testing.FakeCustomizationStore
 import com.m4isper.messagesapp.testing.FakeDraftStore
@@ -12,6 +15,7 @@ import com.m4isper.messagesapp.testing.FakeFlagsStore
 import com.m4isper.messagesapp.testing.FakeSimChoiceStore
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.runBlocking
 import kotlinx.coroutines.test.runTest
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
@@ -44,6 +48,7 @@ class PruneOrphanChatDataUseCaseTest {
     private val drafts = FakeDraftStore()
     private val simChoices = FakeSimChoiceStore()
     private val trash = FakeTrash()
+    private val chatFolders = FakeChatFolderStore()
 
     private fun useCase(): PruneOrphanChatDataUseCase =
         PruneOrphanChatDataUseCase(
@@ -53,6 +58,7 @@ class PruneOrphanChatDataUseCaseTest {
             draftStore = drafts,
             simChoiceStore = simChoices,
             trash = trash,
+            chatFolderStore = chatFolders,
         )
 
     private suspend fun seed() {
@@ -74,6 +80,19 @@ class PruneOrphanChatDataUseCaseTest {
         simChoices.setChosenSim("thread:2", 2)
         simChoices.setChosenSim("thread:3", 1)
         simChoices.setChosenSim("address:+79990001122", 1)
+        runBlocking {
+            chatFolders.setFolders(
+                ChatFolders(
+                    folders = listOf(ChatFolder("f1", "Семья")),
+                    assignments =
+                        mapOf(
+                            2L to "f1",
+                            3L to "f1",
+                            9L to "f1",
+                        ),
+                ),
+            )
+        }
     }
 
     @Test
@@ -96,6 +115,7 @@ class PruneOrphanChatDataUseCaseTest {
             assertEquals(setOf(2L, 9L), customizations.state.value.keys)
             assertEquals(setOf("thread:2", "address:+79990001122"), drafts.drafts.value.keys)
             assertEquals(setOf("thread:2", "address:+79990001122"), simChoices.choices.keys)
+            assertEquals(mapOf(2L to "f1", 9L to "f1"), chatFolders.state.value.assignments)
         }
 
     @Test
@@ -113,6 +133,7 @@ class PruneOrphanChatDataUseCaseTest {
             assertTrue(customizations.state.value.containsKey(3L))
             assertEquals("Удалённый", drafts.drafts.value["thread:3"])
             assertEquals(1, simChoices.choices["thread:3"])
+            assertEquals(setOf(2L, 3L, 9L), chatFolders.state.value.assignments.keys)
         }
 
     @Test

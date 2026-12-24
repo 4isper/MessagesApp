@@ -622,4 +622,19 @@
     <string name="forward_rule_contains">Tartalma: %1$s</string>
     <string name="forward_rule_to">Címzett: %1$s</string>
     <string name="forward_rule_hint">A maszkok számjegyeket és *-ot használnak; mindkét feltételnek meg kell egyeznie, ha mindkettő be van állítva. A szabály soha nem továbbítja vissza az üzenetet a feladójának.</string>
+    <string name="scheduled_mms_subject">Tárgy: %1$s</string>
+    <string name="scheduled_mms_attachments">Mellékletek: %1$d</string>
+    <string name="customize_folder_label">Mappa</string>
+    <string name="customize_folder_none">Nincs mappa</string>
+    <string name="customize_folder_new">Új mappa</string>
+    <string name="customize_folder_create">Teremt</string>
+    <string name="customize_folder_delete">Törölje a(z) %1$s mappát</string>
+    <string name="storage_compress_title">MMS-fotók tömörítése</string>
+    <string name="storage_compress_summary">Fényképek: %1$d · %2$s. Újrakódolás kisebb JPEG-ként</string>
+    <string name="storage_compress_confirm_title">MMS-fotók tömörítése?</string>
+    <string name="storage_compress_confirm_text">A fotók újrakódolásra kerülnek, mivel a kisebb JPEG-fájlok és MMS-szövegek érintetlenek maradnak.</string>
+    <string name="storage_compress_action">Borogatás</string>
+    <string name="storage_compress_done">%1$d fotó tömörítve, %2$s mentve</string>
+    <string name="storage_compress_nothing">A fényképek nem igényelnek tömörítést</string>
+    <string name="storage_compress_failed">Nem sikerült tömöríteni a fényképeket</string>
 </resources>

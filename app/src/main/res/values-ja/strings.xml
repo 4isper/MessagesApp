@@ -622,4 +622,19 @@
     <string name="forward_rule_contains">含まれるもの: %1$s</string>
     <string name="forward_rule_to">宛先: %1$s</string>
     <string name="forward_rule_hint">マスクには数字と * を使用します。両方が設定されている場合は、両方の条件が一致する必要があります。ルールはメッセージを送信者に転送しません。</string>
+    <string name="scheduled_mms_subject">件名: %1$s</string>
+    <string name="scheduled_mms_attachments">添付ファイル: %1$d</string>
+    <string name="customize_folder_label">フォルダ</string>
+    <string name="customize_folder_none">フォルダがありません</string>
+    <string name="customize_folder_new">新しいフォルダー</string>
+    <string name="customize_folder_create">作成する</string>
+    <string name="customize_folder_delete">フォルダ %1$s を削除</string>
+    <string name="storage_compress_title">MMS 写真を圧縮する</string>
+    <string name="storage_compress_summary">写真: %1$d · %2$s。より小さい JPEG として再エンコードする</string>
+    <string name="storage_compress_confirm_title">MMS 写真を圧縮しますか?</string>
+    <string name="storage_compress_confirm_text">写真は小さい JPEG として再エンコードされ、MMS テキストはそのまま残ります。</string>
+    <string name="storage_compress_action">圧縮する</string>
+    <string name="storage_compress_done">%1$d 枚の写真を圧縮し、%2$s 枚を保存しました</string>
+    <string name="storage_compress_nothing">写真を圧縮する必要はありません</string>
+    <string name="storage_compress_failed">写真を圧縮できませんでした</string>
 </resources>

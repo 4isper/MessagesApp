@@ -622,4 +622,19 @@
     <string name="forward_rule_contains">समावेश गर्दछ: %1$s</string>
     <string name="forward_rule_to">प्रति: %1$s</string>
     <string name="forward_rule_hint">मास्कले अंक र * प्रयोग गर्दछ; दुवै सर्तहरू मिल्नुपर्छ जब दुवै सेट गरिन्छ। एउटा नियमले कहिल्यै सन्देश पठाउनेलाई फिर्ता गर्दैन।</string>
+    <string name="scheduled_mms_subject">विषय: %1$s</string>
+    <string name="scheduled_mms_attachments">संलग्नहरू: %1$d</string>
+    <string name="customize_folder_label">फोल्डर</string>
+    <string name="customize_folder_none">कुनै फोल्डर छैन</string>
+    <string name="customize_folder_new">नयाँ फोल्डर</string>
+    <string name="customize_folder_create">सिर्जना गर्नुहोस्</string>
+    <string name="customize_folder_delete">फोल्डर %1$s मेटाउनुहोस्</string>
+    <string name="storage_compress_title">MMS फोटोहरू कम्प्रेस गर्नुहोस्</string>
+    <string name="storage_compress_summary">तस्बिरहरू: %1$d · %2$s। साना JPEGs को रूपमा पुन: इन्कोड गर्नुहोस्</string>
+    <string name="storage_compress_confirm_title">MMS फोटो कम्प्रेस गर्ने हो?</string>
+    <string name="storage_compress_confirm_text">साना JPEG हरू र MMS पाठहरू अछुतो रहँदा तस्बिरहरू पुन: सङ्केत गरिनेछ।</string>
+    <string name="storage_compress_action">कम्प्रेस गर्नुहोस्</string>
+    <string name="storage_compress_done">कम्प्रेस गरिएका %1$d तस्बिरहरू, सुरक्षित गरिएका %2$s</string>
+    <string name="storage_compress_nothing">कुनै फोटो कम्प्रेसन आवश्यक छैन</string>
+    <string name="storage_compress_failed">तस्बिरहरू कम्प्रेस गर्न सकिएन</string>
 </resources>

@@ -13,7 +13,12 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Close
 import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.FilterChip
+import androidx.compose.material3.FilterChipDefaults
+import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
@@ -34,16 +39,23 @@ import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import com.m4isper.messagesapp.R
+import com.m4isper.messagesapp.domain.model.ChatFolder
+import com.m4isper.messagesapp.domain.model.ChatFolders
 import com.m4isper.messagesapp.domain.model.ConversationCustomization
 import com.m4isper.messagesapp.ui.components.chatAvatarColors
 import com.m4isper.messagesapp.ui.components.customChatColors
 import com.m4isper.messagesapp.ui.theme.LocalSpacing
 
-/** Диалог локального оформления чата: имя, заметка и цвет аватара. */
+/** Диалог локального оформления чата: имя, заметка, цвет аватара и пользовательская папка. */
 @Composable
 internal fun ConversationCustomizationDialog(
     titlePlaceholder: String,
     current: ConversationCustomization,
+    folders: List<ChatFolder> = emptyList(),
+    selectedFolderId: String? = null,
+    onFolderSelected: (String?) -> Unit = {},
+    onCreateFolder: (String) -> Unit = {},
+    onDeleteFolder: (String) -> Unit = {},
     onSave: (ConversationCustomization) -> Unit,
     onDismiss: () -> Unit,
 ) {
@@ -51,6 +63,7 @@ internal fun ConversationCustomizationDialog(
     var name by remember { mutableStateOf(current.title) }
     var note by remember { mutableStateOf(current.note) }
     var colorIndex by remember { mutableStateOf(current.colorIndex) }
+    var newFolder by remember { mutableStateOf("") }
     val changed = name.trim() != current.title || note.trim() != current.note || colorIndex != current.colorIndex
     AlertDialog(
         onDismissRequest = onDismiss,
@@ -103,6 +116,65 @@ internal fun ConversationCustomizationDialog(
                             testTag = "customize_color_$index",
                             label = "${stringResource(R.string.customize_color_label)} ${index + 1}",
                         )
+                    }
+                }
+                Text(
+                    text = stringResource(R.string.customize_folder_label),
+                    style = MaterialTheme.typography.labelLarge,
+                )
+                Row(
+                    modifier = Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()),
+                    horizontalArrangement = Arrangement.spacedBy(spacing.s),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    FilterChip(
+                        selected = selectedFolderId == null,
+                        onClick = { onFolderSelected(null) },
+                        label = { Text(stringResource(R.string.customize_folder_none)) },
+                        modifier = Modifier.testTag("customize_folder_none"),
+                    )
+                    folders.forEach { folder ->
+                        FilterChip(
+                            selected = selectedFolderId == folder.id,
+                            onClick = { onFolderSelected(folder.id) },
+                            label = { Text(folder.name, maxLines = 1) },
+                            trailingIcon = {
+                                Icon(
+                                    imageVector = Icons.Filled.Close,
+                                    contentDescription =
+                                        stringResource(R.string.customize_folder_delete, folder.name),
+                                    modifier =
+                                        Modifier
+                                            .size(FilterChipDefaults.IconSize)
+                                            .clickable { onDeleteFolder(folder.id) }
+                                            .testTag("customize_folder_delete_${folder.id}"),
+                                )
+                            },
+                            modifier = Modifier.testTag("customize_folder_${folder.id}"),
+                        )
+                    }
+                }
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(spacing.s),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    OutlinedTextField(
+                        value = newFolder,
+                        onValueChange = { value -> newFolder = value.take(ChatFolders.MAX_NAME_LENGTH) },
+                        label = { Text(stringResource(R.string.customize_folder_new)) },
+                        singleLine = true,
+                        modifier = Modifier.weight(1f).testTag("customize_folder_new"),
+                    )
+                    TextButton(
+                        onClick = {
+                            onCreateFolder(newFolder)
+                            newFolder = ""
+                        },
+                        enabled = newFolder.isNotBlank(),
+                        modifier = Modifier.testTag("customize_folder_create"),
+                    ) {
+                        Text(stringResource(R.string.customize_folder_create))
                     }
                 }
             }

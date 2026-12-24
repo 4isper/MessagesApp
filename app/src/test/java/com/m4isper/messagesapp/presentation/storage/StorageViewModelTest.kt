@@ -7,10 +7,13 @@ import com.m4isper.messagesapp.domain.model.AutoBackupSnapshot
 import com.m4isper.messagesapp.domain.model.AutoBackupState
 import com.m4isper.messagesapp.domain.model.BackupMessage
 import com.m4isper.messagesapp.domain.model.ConversationSummary
+import com.m4isper.messagesapp.domain.model.MmsQuality
 import com.m4isper.messagesapp.domain.model.Participant
+import com.m4isper.messagesapp.domain.model.PhotoCompressionResult
 import com.m4isper.messagesapp.domain.model.StorageUsage
 import com.m4isper.messagesapp.domain.model.ThreadStorage
 import com.m4isper.messagesapp.domain.repository.StorageRepository
+import com.m4isper.messagesapp.domain.usecase.CompressMmsPhotosUseCase
 import com.m4isper.messagesapp.domain.usecase.DeleteAllMessagesUseCase
 import com.m4isper.messagesapp.domain.usecase.DeleteMmsAttachmentsUseCase
 import com.m4isper.messagesapp.domain.usecase.ImportBackupUseCase
@@ -74,6 +77,8 @@ class StorageViewModelTest {
         var deleteAttachmentsResult = true
         var deletedAll = 0
         var deletedAttachments = 0
+        var compressedQuality: MmsQuality? = null
+        var compressionResult = PhotoCompressionResult()
 
         override suspend fun loadUsage(): StorageUsage = usage
 
@@ -93,6 +98,15 @@ class StorageViewModelTest {
                 nextUsage = null
             }
             return deleteAttachmentsResult
+        }
+
+        override suspend fun compressMmsPhotos(quality: MmsQuality): PhotoCompressionResult {
+            compressedQuality = quality
+            nextUsage?.let {
+                usage = it
+                nextUsage = null
+            }
+            return compressionResult
         }
     }
 
@@ -134,6 +148,7 @@ class StorageViewModelTest {
             loadUsage = LoadStorageUsageUseCase(repository),
             deleteAllMessages = DeleteAllMessagesUseCase(repository),
             deleteMmsAttachments = DeleteMmsAttachmentsUseCase(repository),
+            compressMmsPhotos = CompressMmsPhotosUseCase(repository),
             restoreLatestAutoBackup =
                 RestoreLatestAutoBackupUseCase(
                     settings,
@@ -248,5 +263,24 @@ class StorageViewModelTest {
             assertTrue(outcome is AutoBackupRestoreOutcome.Restored)
             assertEquals("content://docs/tree/primary%3ADownload", autoBackup.latestFolder)
             assertEquals(listOf("Из копии"), conversations.importedMessages.map { it.body })
+        }
+
+    @Test
+    fun `compress photos uses settings quality reloads usage and returns the result`() =
+        runTest {
+            repository.compressionResult = PhotoCompressionResult(compressed = 2, savedBytes = 3000L, failed = 1)
+            repository.nextUsage = repository.usage.copy(photoCount = 0, photoBytes = 0L)
+            settings.state.value = settings.state.value.copy(mmsQuality = MmsQuality.ECONOMY)
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            advanceUntilIdle()
+
+            val result = viewModel.compressPhotos()
+            advanceUntilIdle()
+
+            assertEquals(MmsQuality.ECONOMY, repository.compressedQuality)
+            assertEquals(2, result.compressed)
+            assertEquals(3000L, result.savedBytes)
+            assertEquals(0, viewModel.uiState.value.usage.photoCount)
         }
 }

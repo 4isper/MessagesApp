@@ -107,7 +107,7 @@ internal fun ScheduledEditHost(
         confirmButton = {
             Button(
                 onClick = { onSave(edited) },
-                enabled = edited.body.isNotBlank(),
+                enabled = edited.body.isNotBlank() || edited.isMms,
                 modifier = Modifier.testTag("scheduled_edit_save"),
             ) {
                 Text(stringResource(R.string.scheduled_save))

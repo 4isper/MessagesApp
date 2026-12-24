@@ -622,4 +622,19 @@
     <string name="forward_rule_contains">Sadrži: %1$s</string>
     <string name="forward_rule_to">Za: %1$s</string>
     <string name="forward_rule_hint">Maske koriste cifre i *; oba uslova se moraju podudarati kada su oba postavljena. Pravilo nikada ne prosljeđuje poruku natrag njenom pošiljaocu.</string>
+    <string name="scheduled_mms_subject">Predmet: %1$s</string>
+    <string name="scheduled_mms_attachments">Prilozi: %1$d</string>
+    <string name="customize_folder_label">Folder</string>
+    <string name="customize_folder_none">Nema foldera</string>
+    <string name="customize_folder_new">Novi folder</string>
+    <string name="customize_folder_create">Kreiraj</string>
+    <string name="customize_folder_delete">Izbrišite folder %1$s</string>
+    <string name="storage_compress_title">Kompresujte MMS fotografije</string>
+    <string name="storage_compress_summary">Fotografije: %1$d · %2$s. Ponovo kodirajte kao manje JPEG datoteke</string>
+    <string name="storage_compress_confirm_title">Komprimirati MMS fotografije?</string>
+    <string name="storage_compress_confirm_text">Fotografije će biti ponovo kodirane jer manji JPEG i MMS tekstovi ostaju netaknuti.</string>
+    <string name="storage_compress_action">Compress</string>
+    <string name="storage_compress_done">Kompresovano %1$d fotografija, sačuvano %2$s</string>
+    <string name="storage_compress_nothing">Kompresija nije potrebna za fotografije</string>
+    <string name="storage_compress_failed">Nije moguće komprimirati fotografije</string>
 </resources>

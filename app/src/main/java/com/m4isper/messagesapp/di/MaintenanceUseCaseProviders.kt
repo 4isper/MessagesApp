@@ -1,5 +1,6 @@
 package com.m4isper.messagesapp.di
 
+import com.m4isper.messagesapp.domain.repository.ChatFolderStore
 import com.m4isper.messagesapp.domain.repository.ConversationCustomizationStore
 import com.m4isper.messagesapp.domain.repository.ConversationFlagsStore
 import com.m4isper.messagesapp.domain.repository.ConversationRepository
@@ -10,10 +11,12 @@ import com.m4isper.messagesapp.domain.repository.SettingsStore
 import com.m4isper.messagesapp.domain.repository.SimChoiceStore
 import com.m4isper.messagesapp.domain.repository.TrashRepository
 import com.m4isper.messagesapp.domain.usecase.ForwardIncomingUseCase
+import com.m4isper.messagesapp.domain.usecase.ObserveChatFoldersUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveForwardRulesUseCase
 import com.m4isper.messagesapp.domain.usecase.PruneOrphanChatDataUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAccentColorUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAutoRetryFailedUseCase
+import com.m4isper.messagesapp.domain.usecase.SetChatFoldersUseCase
 import com.m4isper.messagesapp.domain.usecase.SetForwardRulesUseCase
 import dev.zacsweers.metro.Provides
 
@@ -40,6 +43,13 @@ interface MaintenanceUseCaseProviders {
     ): ForwardIncomingUseCase = ForwardIncomingUseCase(store, sender)
 
     @Provides
+    fun provideObserveChatFoldersUseCase(store: ChatFolderStore): ObserveChatFoldersUseCase =
+        ObserveChatFoldersUseCase(store)
+
+    @Provides
+    fun provideSetChatFoldersUseCase(store: ChatFolderStore): SetChatFoldersUseCase = SetChatFoldersUseCase(store)
+
+    @Provides
     fun providePruneOrphanChatDataUseCase(
         conversations: ConversationRepository,
         flagsStore: ConversationFlagsStore,
@@ -47,6 +57,7 @@ interface MaintenanceUseCaseProviders {
         draftStore: DraftStore,
         simChoiceStore: SimChoiceStore,
         trash: TrashRepository,
+        chatFolderStore: ChatFolderStore,
     ): PruneOrphanChatDataUseCase =
         PruneOrphanChatDataUseCase(
             conversations = conversations,
@@ -55,5 +66,6 @@ interface MaintenanceUseCaseProviders {
             draftStore = draftStore,
             simChoiceStore = simChoiceStore,
             trash = trash,
+            chatFolderStore = chatFolderStore,
         )
 }

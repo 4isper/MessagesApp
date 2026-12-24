@@ -1,5 +1,6 @@
 package com.m4isper.messagesapp.domain.usecase
 
+import com.m4isper.messagesapp.domain.repository.ChatFolderStore
 import com.m4isper.messagesapp.domain.repository.ConversationCustomizationStore
 import com.m4isper.messagesapp.domain.repository.ConversationFlagsStore
 import com.m4isper.messagesapp.domain.repository.ConversationRepository
@@ -21,6 +22,7 @@ class PruneOrphanChatDataUseCase(
     private val draftStore: DraftStore,
     private val simChoiceStore: SimChoiceStore,
     private val trash: TrashRepository? = null,
+    private val chatFolderStore: ChatFolderStore? = null,
 ) {
     suspend operator fun invoke() {
         val keep = conversations.existingThreadIds() + trashThreadIds()
@@ -28,6 +30,7 @@ class PruneOrphanChatDataUseCase(
         runCatching { customizationStore.prune(keep) }
         runCatching { draftStore.prune(keep) }
         runCatching { simChoiceStore.prune(keep) }
+        runCatching { chatFolderStore?.prune(keep) }
     }
 
     private suspend fun trashThreadIds(): Set<Long> =

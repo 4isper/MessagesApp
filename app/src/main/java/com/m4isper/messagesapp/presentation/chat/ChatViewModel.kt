@@ -58,6 +58,7 @@ import com.m4isper.messagesapp.domain.usecase.SetConversationVibrationUseCase
 import com.m4isper.messagesapp.domain.usecase.SetMessageStarredUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSpamAddressUseCase
 import com.m4isper.messagesapp.presentation.common.Loadable
+import com.m4isper.messagesapp.presentation.scheduled.ScheduledAttachmentFiles
 import com.m4isper.messagesapp.presentation.security.ChatLockSession
 import com.m4isper.messagesapp.presentation.snooze.ConversationSnoozeController
 import com.m4isper.messagesapp.presentation.snooze.SnoozeAlarmScheduler
@@ -168,19 +169,24 @@ private class ChatDraftScheduler(
         val current = currentTarget()
         val address = current?.address
         val text = composerDraft.draft.value.trim()
-        val hasMmsFields = composerDraft.attachments.value.isNotEmpty() || composerDraft.subject.value.isNotBlank()
-        if (current == null || address == null || hasMmsFields) return
-        if (text.isEmpty() || sendAtMillis <= System.currentTimeMillis()) return
-        composerDraft.setDraft("")
-        scheduledDrafts.schedule(
-            threadId = current.threadId,
-            address = address,
-            text = text,
-            sendAtMillis = sendAtMillis,
-            subscriptionId = resolveSim(),
-            draftKey = draftKey(current.threadId, address),
-            repeat = repeat,
-        )
+        val attachments = composerDraft.attachments.value
+        val subject = composerDraft.subject.value.trim()
+        val hasContent = text.isNotEmpty() || attachments.isNotEmpty() || subject.isNotEmpty()
+        if (current == null || address == null || !hasContent) return
+        if (sendAtMillis <= System.currentTimeMillis()) return
+        val scheduled =
+            scheduledDrafts.schedule(
+                threadId = current.threadId,
+                address = address,
+                text = text,
+                sendAtMillis = sendAtMillis,
+                subscriptionId = resolveSim(),
+                draftKey = draftKey(current.threadId, address),
+                repeat = repeat,
+                subject = subject,
+                attachments = attachments,
+            )
+        if (scheduled) composerDraft.clearAll()
     }
 
     fun cancel(id: String) = scheduledDrafts.cancel(id)
@@ -570,6 +576,7 @@ class ChatViewModel(
     private val loadDraft: LoadDraftUseCase,
     private val saveDraft: SaveDraftUseCase,
     private val clearDraft: ClearDraftUseCase,
+    scheduledAttachmentFiles: ScheduledAttachmentFiles,
     private val loadSims: LoadSimsUseCase,
     private val loadSimChoice: LoadSimChoiceUseCase,
     private val saveSimChoice: SaveSimChoiceUseCase,
@@ -638,6 +645,7 @@ class ChatViewModel(
             addScheduledMessage = addScheduledMessage,
             cancelScheduledMessage = cancelScheduledMessage,
             clearDraft = clearDraft,
+            attachmentFiles = scheduledAttachmentFiles,
         )
     private val draftScheduler =
         ChatDraftScheduler(

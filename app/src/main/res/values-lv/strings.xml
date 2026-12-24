@@ -622,4 +622,19 @@
     <string name="forward_rule_contains">Satur: %1$s</string>
     <string name="forward_rule_to">Kam: %1$s</string>
     <string name="forward_rule_hint">Maskās tiek izmantoti cipari un *; abiem nosacījumiem ir jāsakrīt, ja abi ir iestatīti. Noteikums nekad nepārsūta ziņojumu atpakaļ tā sūtītājam.</string>
+    <string name="scheduled_mms_subject">Temats: %1$s</string>
+    <string name="scheduled_mms_attachments">Pielikumi: %1$d</string>
+    <string name="customize_folder_label">Mape</string>
+    <string name="customize_folder_none">Nav mapes</string>
+    <string name="customize_folder_new">Jauna mape</string>
+    <string name="customize_folder_create">Izveidot</string>
+    <string name="customize_folder_delete">Dzēst mapi %1$s</string>
+    <string name="storage_compress_title">Saspiest MMS fotoattēlus</string>
+    <string name="storage_compress_summary">Fotogrāfijas: %1$d · %2$s. Pārkodēt kā mazākus JPEG</string>
+    <string name="storage_compress_confirm_title">Saspiest multiziņu fotoattēlus?</string>
+    <string name="storage_compress_confirm_text">Fotoattēli tiks atkārtoti kodēti, jo mazāki JPEG un MMS teksti paliks neskarti.</string>
+    <string name="storage_compress_action">Saspiest</string>
+    <string name="storage_compress_done">Saspiesti %1$d fotoattēli, saglabāti %2$s</string>
+    <string name="storage_compress_nothing">Nav nepieciešama fotoattēlu saspiešana</string>
+    <string name="storage_compress_failed">Nevarēja saspiest fotoattēlus</string>
 </resources>

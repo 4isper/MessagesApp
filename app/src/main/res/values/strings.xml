@@ -622,4 +622,19 @@
     <string name="forward_rule_contains">Contains: %1$s</string>
     <string name="forward_rule_to">To: %1$s</string>
     <string name="forward_rule_hint">Masks use digits and *; both conditions must match when both are set. A rule never forwards a message back to its sender.</string>
+    <string name="scheduled_mms_subject">Subject: %1$s</string>
+    <string name="scheduled_mms_attachments">Attachments: %1$d</string>
+    <string name="customize_folder_label">Folder</string>
+    <string name="customize_folder_none">No folder</string>
+    <string name="customize_folder_new">New folder</string>
+    <string name="customize_folder_create">Create</string>
+    <string name="customize_folder_delete">Delete folder %1$s</string>
+    <string name="storage_compress_title">Compress MMS photos</string>
+    <string name="storage_compress_summary">Photos: %1$d · %2$s. Re-encode as smaller JPEGs</string>
+    <string name="storage_compress_confirm_title">Compress MMS photos?</string>
+    <string name="storage_compress_confirm_text">Photos will be re-encoded as smaller JPEGs and MMS texts stay untouched.</string>
+    <string name="storage_compress_action">Compress</string>
+    <string name="storage_compress_done">Compressed %1$d photos, saved %2$s</string>
+    <string name="storage_compress_nothing">No photos needed compression</string>
+    <string name="storage_compress_failed">Could not compress photos</string>
 </resources>

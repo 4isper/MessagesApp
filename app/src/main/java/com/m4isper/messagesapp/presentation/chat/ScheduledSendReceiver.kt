@@ -5,10 +5,13 @@ import android.content.Context
 import android.content.Intent
 import android.util.Log
 import com.m4isper.messagesapp.MessagesApplication
+import com.m4isper.messagesapp.di.AppGraph
+import com.m4isper.messagesapp.domain.model.MmsAttachmentDraft
 import com.m4isper.messagesapp.domain.model.RepeatRule
 import com.m4isper.messagesapp.domain.model.ScheduledMessage
 import com.m4isper.messagesapp.domain.model.SendMessageResult
 import com.m4isper.messagesapp.domain.model.nextOccurrence
+import com.m4isper.messagesapp.presentation.scheduled.ScheduledAttachmentFiles
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -30,29 +33,7 @@ class ScheduledSendReceiver : BroadcastReceiver() {
         val pendingResult = goAsync()
         CoroutineScope(SupervisorJob() + Dispatchers.IO).launch {
             try {
-                val graph = application.appGraph
-                val message = scheduledMessageOf(intent, id)
-                if (message == null) {
-                    // Испорченная запись не должна висеть и будить приложение вечно.
-                    graph.cancelScheduledMessage(id)
-                    return@launch
-                }
-                val result = graph.sendMessage(message.threadId, message.address, message.body, message.subscriptionId)
-                when (result) {
-                    is SendMessageResult.Queued -> {
-                        val next = message.nextOccurrence(System.currentTimeMillis())
-                        if (next == null) {
-                            graph.cancelScheduledMessage(id)
-                        } else {
-                            graph.updateScheduledMessage(next)
-                            ScheduledSendAlarmScheduler(application).schedule(next)
-                        }
-                    }
-                    is SendMessageResult.Rejected -> {
-                        Log.w(TAG, "Scheduled message rejected, will retry: ${result.reason}")
-                        ScheduledSendAlarmScheduler(application).scheduleRetry(message)
-                    }
-                }
+                deliver(application, id, intent)
             } catch (e: Exception) {
                 Log.e(TAG, "Scheduled send failed, will retry", e)
                 scheduledMessageOf(intent, id)?.let { message ->
@@ -64,13 +45,85 @@ class ScheduledSendReceiver : BroadcastReceiver() {
         }
     }
 
+    private suspend fun deliver(
+        application: MessagesApplication,
+        id: String,
+        intent: Intent,
+    ) {
+        val graph = application.appGraph
+        val message = scheduledMessageOf(intent, id)
+        if (message == null) {
+            // Испорченная запись не должна висеть и будить приложение вечно.
+            graph.cancelScheduledMessage(id)
+            return
+        }
+        val result =
+            if (message.isMms) {
+                sendMms(application, graph, id, message)
+            } else {
+                graph.sendMessage(message.threadId, message.address, message.body, message.subscriptionId)
+            }
+        when (result) {
+            null -> Unit
+            is SendMessageResult.Queued -> {
+                val next = message.nextOccurrence(System.currentTimeMillis())
+                if (next == null) {
+                    graph.cancelScheduledMessage(id)
+                } else {
+                    graph.updateScheduledMessage(next)
+                    ScheduledSendAlarmScheduler(application).schedule(next)
+                }
+            }
+            is SendMessageResult.Rejected -> {
+                Log.w(TAG, "Scheduled message rejected, will retry: ${result.reason}")
+                ScheduledSendAlarmScheduler(application).scheduleRetry(message)
+            }
+        }
+    }
+
+    /** Отправляет отложенную MMS из сохранённых файлов; пропавшие вложения отменяют запись (`null`). */
+    private suspend fun sendMms(
+        application: MessagesApplication,
+        graph: AppGraph,
+        id: String,
+        message: ScheduledMessage,
+    ): SendMessageResult? {
+        val files = ScheduledAttachmentFiles(application)
+        val drafts =
+            message.attachments.mapNotNull { attachment ->
+                files.load(attachment)?.let { bytes ->
+                    MmsAttachmentDraft(
+                        contentType = attachment.contentType,
+                        fileName = attachment.fileName,
+                        data = bytes,
+                    )
+                }
+            }
+        if (drafts.size != message.attachments.size) {
+            Log.e(TAG, "Scheduled MMS $id is missing attachment files; dropping it")
+            graph.cancelScheduledMessage(id)
+            return null
+        }
+        return graph.sendMms(
+            threadId = message.threadId,
+            addresses = listOf(message.address),
+            body = message.body,
+            subject = message.subject,
+            attachments = drafts,
+            subscriptionId = message.subscriptionId,
+        )
+    }
+
     private fun scheduledMessageOf(
         intent: Intent,
         id: String,
     ): ScheduledMessage? {
         val address = intent.getStringExtra(EXTRA_ADDRESS)?.trim().orEmpty()
         val body = intent.getStringExtra(EXTRA_BODY)?.trim().orEmpty()
-        if (address.isBlank() || body.isBlank()) return null
+        val subject = intent.getStringExtra(EXTRA_SUBJECT)?.trim().orEmpty()
+        val attachments = ScheduledMmsExtras.decode(intent.getStringArrayListExtra(EXTRA_ATTACHMENTS))
+        val hasContent = body.isNotBlank() || subject.isNotBlank() || attachments.isNotEmpty()
+        if (address.isBlank() || !hasContent) return null
         val subscriptionId =
             if (intent.hasExtra(EXTRA_SUBSCRIPTION_ID)) {
                 intent.getIntExtra(EXTRA_SUBSCRIPTION_ID, -1).takeIf { it >= 0 }
@@ -88,6 +141,8 @@ class ScheduledSendReceiver : BroadcastReceiver() {
             subscriptionId = subscriptionId,
             threadId = threadId,
             repeat = RepeatRule.fromName(intent.getStringExtra(EXTRA_REPEAT)),
+            subject = subject,
+            attachments = attachments,
         )
     }
 
@@ -100,6 +155,8 @@ class ScheduledSendReceiver : BroadcastReceiver() {
         const val EXTRA_THREAD_ID = "com.m4isper.messagesapp.extra.THREAD_ID"
         const val EXTRA_SEND_AT = "com.m4isper.messagesapp.extra.SEND_AT"
         const val EXTRA_REPEAT = "com.m4isper.messagesapp.extra.REPEAT"
+        const val EXTRA_SUBJECT = "com.m4isper.messagesapp.extra.SUBJECT"
+        const val EXTRA_ATTACHMENTS = "com.m4isper.messagesapp.extra.ATTACHMENTS"
         private const val TAG = "ScheduledSend"
     }
 }

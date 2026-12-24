@@ -13,6 +13,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Backup
 import androidx.compose.material.icons.filled.DeleteForever
 import androidx.compose.material.icons.filled.DeleteSweep
+import androidx.compose.material.icons.filled.Image
 import androidx.compose.material.icons.filled.SettingsBackupRestore
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
@@ -39,6 +40,7 @@ import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.domain.model.AutoBackupRestoreOutcome
 import com.m4isper.messagesapp.domain.model.AutoBackupState
 import com.m4isper.messagesapp.domain.model.AutoBackupStatus
+import com.m4isper.messagesapp.domain.model.PhotoCompressionResult
 import com.m4isper.messagesapp.domain.model.StorageUsage
 import com.m4isper.messagesapp.presentation.common.format.formatMessageDateTime
 import com.m4isper.messagesapp.presentation.common.format.rememberTimePattern
@@ -67,8 +69,8 @@ fun StorageScreen(
     val scope = rememberCoroutineScope()
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
     var confirmAttachments by remember { mutableStateOf(false) }
+    var confirmCompress by remember { mutableStateOf(false) }
     var confirmAll by remember { mutableStateOf(false) }
-
     Scaffold(
         modifier = modifier.fillMaxSize().testTag("storage_screen"),
         topBar = {
@@ -90,6 +92,20 @@ fun StorageScreen(
                 item {
                     SettingsSection(title = stringResource(R.string.storage_actions_title)) {
                         RestoreBackupRow(viewModel = viewModel)
+                        if (uiState.usage.photoCount > 0) {
+                            SettingsActionRow(
+                                icon = Icons.Filled.Image,
+                                title = stringResource(R.string.storage_compress_title),
+                                subtitle =
+                                    stringResource(
+                                        R.string.storage_compress_summary,
+                                        uiState.usage.photoCount,
+                                        formatStorageSize(uiState.usage.photoBytes),
+                                    ),
+                                onClick = { confirmCompress = true },
+                                testTag = "storage_compress_photos",
+                            )
+                        }
                         SettingsActionRow(
                             icon = Icons.Filled.DeleteSweep,
                             title = stringResource(R.string.storage_delete_attachments_title),
@@ -121,6 +137,11 @@ fun StorageScreen(
         }
     }
 
+    CompressPhotosConfirmDialog(
+        visible = confirmCompress,
+        onDismiss = { confirmCompress = false },
+        viewModel = viewModel,
+    )
     if (confirmAttachments) {
         ConfirmDialog(
             title = stringResource(R.string.storage_delete_attachments_confirm_title),
@@ -155,6 +176,49 @@ fun StorageScreen(
             onDismiss = { confirmAll = false },
             confirmTestTag = "storage_delete_all_confirm",
             dismissTestTag = "storage_delete_all_cancel",
+        )
+    }
+}
+
+@Composable
+private fun CompressPhotosConfirmDialog(
+    visible: Boolean,
+    onDismiss: () -> Unit,
+    viewModel: StorageViewModel,
+) {
+    val context = LocalContext.current
+    val scope = rememberCoroutineScope()
+    var compressResult by remember { mutableStateOf<PhotoCompressionResult?>(null) }
+    val compressMessage =
+        compressResult?.let { result ->
+            when {
+                result.compressed > 0 ->
+                    stringResource(
+                        R.string.storage_compress_done,
+                        result.compressed,
+                        formatStorageSize(result.savedBytes),
+                    )
+                result.failed > 0 -> stringResource(R.string.storage_compress_failed)
+                else -> stringResource(R.string.storage_compress_nothing)
+            }
+        }
+    LaunchedEffect(compressResult) {
+        val message = compressMessage ?: return@LaunchedEffect
+        Toast.makeText(context, message, Toast.LENGTH_SHORT).show()
+        compressResult = null
+    }
+    if (visible) {
+        ConfirmDialog(
+            title = stringResource(R.string.storage_compress_confirm_title),
+            text = stringResource(R.string.storage_compress_confirm_text),
+            confirmLabel = stringResource(R.string.storage_compress_action),
+            onConfirm = {
+                onDismiss()
+                scope.launch { compressResult = viewModel.compressPhotos() }
+            },
+            onDismiss = onDismiss,
+            confirmTestTag = "storage_compress_confirm",
+            dismissTestTag = "storage_compress_cancel",
         )
     }
 }

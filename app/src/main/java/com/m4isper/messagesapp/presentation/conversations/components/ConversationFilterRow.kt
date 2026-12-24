@@ -14,6 +14,7 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.domain.conversations.ConversationFilter
+import com.m4isper.messagesapp.domain.model.ChatFolder
 import com.m4isper.messagesapp.ui.theme.LocalSpacing
 
 /** Горизонтальная полоса быстрых фильтров над списком диалогов. */
@@ -23,6 +24,10 @@ fun ConversationFilterRow(
     onSelect: (ConversationFilter) -> Unit,
     modifier: Modifier = Modifier,
     counts: Map<ConversationFilter, Int> = emptyMap(),
+    folders: List<ChatFolder> = emptyList(),
+    selectedFolderId: String? = null,
+    folderCounts: Map<String, Int> = emptyMap(),
+    onSelectFolder: (String?) -> Unit = {},
 ) {
     val spacing = LocalSpacing.current
     Row(
@@ -43,6 +48,17 @@ fun ConversationFilterRow(
                     Text(if (count > 0) "$label · $count" else label)
                 },
                 modifier = Modifier.testTag("conversation_filter_${filter.name.lowercase()}"),
+            )
+        }
+        folders.forEach { folder ->
+            FilterChip(
+                selected = folder.id == selectedFolderId,
+                onClick = { onSelectFolder(if (folder.id == selectedFolderId) null else folder.id) },
+                label = {
+                    val count = folderCounts[folder.id] ?: 0
+                    Text(if (count > 0) "${folder.name} · $count" else folder.name)
+                },
+                modifier = Modifier.testTag("conversation_folder_${folder.id}"),
             )
         }
     }

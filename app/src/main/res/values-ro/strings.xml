@@ -622,4 +622,19 @@
     <string name="forward_rule_contains">Conține: %1$s</string>
     <string name="forward_rule_to">Către: %1$s</string>
     <string name="forward_rule_hint">Măștile folosesc cifre și *; ambele condiții trebuie să se potrivească când ambele sunt setate. O regulă nu transmite niciodată un mesaj înapoi către expeditorul său.</string>
+    <string name="scheduled_mms_subject">Subiect: %1$s</string>
+    <string name="scheduled_mms_attachments">Atașamente: %1$d</string>
+    <string name="customize_folder_label">Pliant</string>
+    <string name="customize_folder_none">Niciun folder</string>
+    <string name="customize_folder_new">Dosar nou</string>
+    <string name="customize_folder_create">Crea</string>
+    <string name="customize_folder_delete">Ștergeți folderul %1$s</string>
+    <string name="storage_compress_title">Comprimați fotografii MMS</string>
+    <string name="storage_compress_summary">Fotografii: %1$d · %2$s. Recodificați ca JPEG mai mici</string>
+    <string name="storage_compress_confirm_title">Comprimați fotografiile MMS?</string>
+    <string name="storage_compress_confirm_text">Fotografiile vor fi re-codificate, pe măsură ce textele JPEG și MMS mai mici rămân neatinse.</string>
+    <string name="storage_compress_action">Comprima</string>
+    <string name="storage_compress_done">%1$d fotografii comprimate, %2$s salvate</string>
+    <string name="storage_compress_nothing">Nicio fotografie nu necesită compresie</string>
+    <string name="storage_compress_failed">Nu s-au putut comprima fotografiile</string>
 </resources>

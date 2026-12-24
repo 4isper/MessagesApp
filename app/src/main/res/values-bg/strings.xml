@@ -622,4 +622,19 @@
     <string name="forward_rule_contains">Съдържа: %1$s</string>
     <string name="forward_rule_to">До: %1$s</string>
     <string name="forward_rule_hint">Маските използват цифри и *; и двете условия трябва да съвпадат, когато са зададени и двете. Правилото никога не препраща съобщение обратно към неговия подател.</string>
+    <string name="scheduled_mms_subject">Тема: %1$s</string>
+    <string name="scheduled_mms_attachments">Прикачени файлове: %1$d</string>
+    <string name="customize_folder_label">Папка</string>
+    <string name="customize_folder_none">Няма папка</string>
+    <string name="customize_folder_new">Нова папка</string>
+    <string name="customize_folder_create">Създавайте</string>
+    <string name="customize_folder_delete">Изтриване на папка %1$s</string>
+    <string name="storage_compress_title">Компресирайте MMS снимки</string>
+    <string name="storage_compress_summary">Снимки: %1$d · %2$s. Прекодирайте като по-малки JPEG файлове</string>
+    <string name="storage_compress_confirm_title">Компресиране на MMS снимки?</string>
+    <string name="storage_compress_confirm_text">Снимките ще бъдат прекодирани, тъй като по-малките JPEG и MMS текстове остават недокоснати.</string>
+    <string name="storage_compress_action">Компресирайте</string>
+    <string name="storage_compress_done">Компресирани %1$d снимки, запазени %2$s</string>
+    <string name="storage_compress_nothing">Няма нужда от компресиране на снимки</string>
+    <string name="storage_compress_failed">Снимките не можаха да се компресират</string>
 </resources>

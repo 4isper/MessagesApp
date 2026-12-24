@@ -622,4 +622,19 @@
     <string name="forward_rule_contains">Содержит: %1$s</string>
     <string name="forward_rule_to">Кому: %1$s</string>
     <string name="forward_rule_hint">Маска — цифры и *; если заданы оба условия, нужны оба. Правило не пересылает сообщение обратно его отправителю.</string>
+    <string name="scheduled_mms_subject">Тема: %1$s</string>
+    <string name="scheduled_mms_attachments">Вложений: %1$d</string>
+    <string name="customize_folder_label">Папка</string>
+    <string name="customize_folder_none">Без папки</string>
+    <string name="customize_folder_new">Новая папка</string>
+    <string name="customize_folder_create">Создать</string>
+    <string name="customize_folder_delete">Удалить папку %1$s</string>
+    <string name="storage_compress_title">Сжать фото MMS</string>
+    <string name="storage_compress_summary">Фото: %1$d · %2$s. Пережать в JPEG поменьше</string>
+    <string name="storage_compress_confirm_title">Сжать фото MMS?</string>
+    <string name="storage_compress_confirm_text">Фото будут пережаты в JPEG поменьше, тексты MMS останутся на месте.</string>
+    <string name="storage_compress_action">Сжать</string>
+    <string name="storage_compress_done">Сжато фото: %1$d, освобождено %2$s</string>
+    <string name="storage_compress_nothing">Не нашлось фото для сжатия</string>
+    <string name="storage_compress_failed">Не удалось сжать фото</string>
 </resources>

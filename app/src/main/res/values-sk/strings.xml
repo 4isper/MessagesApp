@@ -622,4 +622,19 @@
     <string name="forward_rule_contains">Obsahuje: %1$s</string>
     <string name="forward_rule_to">Komu: %1$s</string>
     <string name="forward_rule_hint">Masky používajú číslice a *; obe podmienky sa musia zhodovať, keď sú nastavené obe. Pravidlo nikdy neprepošle správu späť jej odosielateľovi.</string>
+    <string name="scheduled_mms_subject">Predmet: %1$s</string>
+    <string name="scheduled_mms_attachments">Prílohy: %1$d</string>
+    <string name="customize_folder_label">Priečinok</string>
+    <string name="customize_folder_none">Žiadny priečinok</string>
+    <string name="customize_folder_new">Nový priečinok</string>
+    <string name="customize_folder_create">Vytvorte</string>
+    <string name="customize_folder_delete">Odstrániť priečinok %1$s</string>
+    <string name="storage_compress_title">Komprimujte fotografie MMS</string>
+    <string name="storage_compress_summary">Fotografie: %1$d · %2$s. Znova kódujte ako menšie JPEG</string>
+    <string name="storage_compress_confirm_title">Komprimovať fotografie MMS?</string>
+    <string name="storage_compress_confirm_text">Fotografie budú znova zakódované, pretože menšie JPEG a texty MMS zostanú nedotknuté.</string>
+    <string name="storage_compress_action">Komprimovať</string>
+    <string name="storage_compress_done">Komprimované fotografie (%1$d), uložené %2$s</string>
+    <string name="storage_compress_nothing">Žiadne fotografie nevyžadujú kompresiu</string>
+    <string name="storage_compress_failed">Fotografie sa nepodarilo komprimovať</string>
 </resources>

@@ -63,6 +63,15 @@ class ScheduledSendAlarmScheduler(
                 message.subscriptionId?.let { putExtra(ScheduledSendReceiver.EXTRA_SUBSCRIPTION_ID, it) }
                 message.threadId?.let { putExtra(ScheduledSendReceiver.EXTRA_THREAD_ID, it) }
                 putExtra(ScheduledSendReceiver.EXTRA_REPEAT, message.repeat.name)
+                if (message.subject.isNotBlank()) {
+                    putExtra(ScheduledSendReceiver.EXTRA_SUBJECT, message.subject)
+                }
+                if (message.attachments.isNotEmpty()) {
+                    putStringArrayListExtra(
+                        ScheduledSendReceiver.EXTRA_ATTACHMENTS,
+                        ScheduledMmsExtras.encode(message.attachments),
+                    )
+                }
             }
         return PendingIntent.getBroadcast(context, message.id.hashCode(), intent, flags)
     }

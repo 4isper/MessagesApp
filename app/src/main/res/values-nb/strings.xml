@@ -622,4 +622,19 @@
     <string name="forward_rule_contains">Inneholder: %1$s</string>
     <string name="forward_rule_to">Til: %1$s</string>
     <string name="forward_rule_hint">Masker bruker sifre og *; begge betingelsene må samsvare når begge er satt. En regel videresender aldri en melding tilbake til avsenderen.</string>
+    <string name="scheduled_mms_subject">Emne: %1$s</string>
+    <string name="scheduled_mms_attachments">Vedlegg: %1$d</string>
+    <string name="customize_folder_label">Mappe</string>
+    <string name="customize_folder_none">Ingen mappe</string>
+    <string name="customize_folder_new">Ny mappe</string>
+    <string name="customize_folder_create">Skape</string>
+    <string name="customize_folder_delete">Slett mappe %1$s</string>
+    <string name="storage_compress_title">Komprimer MMS-bilder</string>
+    <string name="storage_compress_summary">Bilder: %1$d · %2$s. Omkode som mindre JPEG-er</string>
+    <string name="storage_compress_confirm_title">Komprimere MMS-bilder?</string>
+    <string name="storage_compress_confirm_text">Bilder blir omkodet ettersom mindre JPEG-er og MMS-tekster forblir urørt.</string>
+    <string name="storage_compress_action">Komprimere</string>
+    <string name="storage_compress_done">Komprimerte %1$d bilder, lagret %2$s</string>
+    <string name="storage_compress_nothing">Ingen bilder trenger komprimering</string>
+    <string name="storage_compress_failed">Kunne ikke komprimere bilder</string>
 </resources>

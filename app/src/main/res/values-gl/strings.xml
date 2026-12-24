@@ -622,4 +622,19 @@
     <string name="forward_rule_contains">Contén: %1$s</string>
     <string name="forward_rule_to">Para: %1$s</string>
     <string name="forward_rule_hint">As máscaras usan díxitos e *; ambas as condicións deben coincidir cando se establecen ambas. Unha regra nunca reenvía unha mensaxe ao seu remitente.</string>
+    <string name="scheduled_mms_subject">Asunto: %1$s</string>
+    <string name="scheduled_mms_attachments">Anexos: %1$d</string>
+    <string name="customize_folder_label">Cartafol</string>
+    <string name="customize_folder_none">Sen cartafol</string>
+    <string name="customize_folder_new">Novo cartafol</string>
+    <string name="customize_folder_create">Crear</string>
+    <string name="customize_folder_delete">Eliminar o cartafol %1$s</string>
+    <string name="storage_compress_title">Comprimir fotos MMS</string>
+    <string name="storage_compress_summary">Fotos: %1$d · %2$s. Volve a codificar como JPEG máis pequeno</string>
+    <string name="storage_compress_confirm_title">Queres comprimir as fotos MMS?</string>
+    <string name="storage_compress_confirm_text">As fotos volveranse codificar a medida que os textos JPEG e MMS máis pequenos non se toquen.</string>
+    <string name="storage_compress_action">Comprimir</string>
+    <string name="storage_compress_done">%1$d fotos comprimidas, gardadas %2$s</string>
+    <string name="storage_compress_nothing">Non precisa compresión de fotos</string>
+    <string name="storage_compress_failed">Non se puideron comprimir as fotos</string>
 </resources>

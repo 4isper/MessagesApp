@@ -2,6 +2,7 @@ package com.m4isper.messagesapp.di
 
 import com.m4isper.messagesapp.domain.repository.MediaRepository
 import com.m4isper.messagesapp.domain.repository.StorageRepository
+import com.m4isper.messagesapp.domain.usecase.CompressMmsPhotosUseCase
 import com.m4isper.messagesapp.domain.usecase.DeleteAllMessagesUseCase
 import com.m4isper.messagesapp.domain.usecase.DeleteMmsAttachmentsUseCase
 import com.m4isper.messagesapp.domain.usecase.LoadMediaUseCase
@@ -21,6 +22,10 @@ interface StorageUseCaseProviders {
     @Provides
     fun provideDeleteMmsAttachmentsUseCase(repository: StorageRepository): DeleteMmsAttachmentsUseCase =
         DeleteMmsAttachmentsUseCase(repository)
+
+    @Provides
+    fun provideCompressMmsPhotosUseCase(repository: StorageRepository): CompressMmsPhotosUseCase =
+        CompressMmsPhotosUseCase(repository)
 
     @Provides
     fun provideLoadMediaUseCase(repository: MediaRepository): LoadMediaUseCase = LoadMediaUseCase(repository)

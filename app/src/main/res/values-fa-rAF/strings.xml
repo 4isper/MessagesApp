@@ -622,4 +622,19 @@
     <string name="forward_rule_contains">شامل: %1$s</string>
     <string name="forward_rule_to">به: %1$s</string>
     <string name="forward_rule_hint">ماسک ها از ارقام و * استفاده میکنند؛ هر دو شرایط باید زمانیکه هر دو تنظیم شده باشند مطابقت داشته باشند. یک قاعده هیچگاه یک پیام را به فرستنده اش ارسال نمیکند.</string>
+    <string name="scheduled_mms_subject">موضوع: %1$s</string>
+    <string name="scheduled_mms_attachments">ضمیمه ها: %1$d</string>
+    <string name="customize_folder_label">پوشه</string>
+    <string name="customize_folder_none">بدون پوشه</string>
+    <string name="customize_folder_new">پوشه جدید</string>
+    <string name="customize_folder_create">ایجاد</string>
+    <string name="customize_folder_delete">پوشه %1$s را حذف کنید</string>
+    <string name="storage_compress_title">عکس های MMS را فشرده کنید</string>
+    <string name="storage_compress_summary">عکس ها: %1$d · %2$s. به عنوان JPEG های کوچکتر دوباره رمزگذاری کنید</string>
+    <string name="storage_compress_confirm_title">عکس های MMS را فشرده کنید؟</string>
+    <string name="storage_compress_confirm_text">عکس ها دوباره کودگذاری خواهند شد طوریکه JPEG های کوچکتر و متون MMS دست نخورده باقی میمانند.</string>
+    <string name="storage_compress_action">فشرده سازی</string>
+    <string name="storage_compress_done">%1$d عکس فشرده شده، %2$s ذخیره شده است</string>
+    <string name="storage_compress_nothing">هیچ عکس نیاز به فشرده سازی ندارد</string>
+    <string name="storage_compress_failed">نمیتوانست عکس ها را فشرده کند</string>
 </resources>

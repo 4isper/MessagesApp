@@ -26,6 +26,7 @@ import com.m4isper.messagesapp.domain.usecase.PruneOrphanChatDataUseCase
 import com.m4isper.messagesapp.domain.usecase.RetryMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.RunAutoBackupUseCase
 import com.m4isper.messagesapp.domain.usecase.SendMessageUseCase
+import com.m4isper.messagesapp.domain.usecase.SendMmsUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAppLanguageUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationArchivedUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSpamAddressUseCase
@@ -66,6 +67,9 @@ interface AppGraph :
 
     /** Быстрый ответ из уведомления отправляет SMS и помечает диалог прочитанным. */
     val sendMessage: SendMessageUseCase
+
+    /** Будильник отложенной MMS отправляет вложения через системный MmsService. */
+    val sendMms: SendMmsUseCase
     val markConversationRead: MarkConversationReadUseCase
 
     /** История переписки для MessagingStyle-уведомления. */

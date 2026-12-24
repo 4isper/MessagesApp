@@ -622,4 +622,19 @@
     <string name="forward_rule_contains">ประกอบด้วย: %1$s</string>
     <string name="forward_rule_to">ถึง: %1$s</string>
     <string name="forward_rule_hint">มาสก์ใช้ตัวเลขและ *; เงื่อนไขทั้งสองจะต้องตรงกันเมื่อตั้งค่าทั้งสองเงื่อนไข กฎจะไม่ส่งต่อข้อความกลับไปยังผู้ส่ง</string>
+    <string name="scheduled_mms_subject">เรื่อง: %1$s</string>
+    <string name="scheduled_mms_attachments">ไฟล์แนบ: %1$d</string>
+    <string name="customize_folder_label">โฟลเดอร์</string>
+    <string name="customize_folder_none">ไม่มีโฟลเดอร์</string>
+    <string name="customize_folder_new">โฟลเดอร์ใหม่</string>
+    <string name="customize_folder_create">สร้าง</string>
+    <string name="customize_folder_delete">ลบโฟลเดอร์ %1$s</string>
+    <string name="storage_compress_title">บีบอัดรูปภาพ MMS</string>
+    <string name="storage_compress_summary">รูปภาพ: %1$d · %2$s เข้ารหัสอีกครั้งเป็น JPEG ที่เล็กลง</string>
+    <string name="storage_compress_confirm_title">บีบอัดรูปภาพ MMS?</string>
+    <string name="storage_compress_confirm_text">รูปภาพจะถูกเข้ารหัสอีกครั้งเนื่องจากข้อความ JPEG และ MMS ขนาดเล็กยังคงเหมือนเดิม</string>
+    <string name="storage_compress_action">บีบอัด</string>
+    <string name="storage_compress_done">บีบอัด %1$d รูปภาพ บันทึก %2$s</string>
+    <string name="storage_compress_nothing">ไม่จำเป็นต้องบีบอัดรูปภาพ</string>
+    <string name="storage_compress_failed">ไม่สามารถบีบอัดรูปภาพ</string>
 </resources>

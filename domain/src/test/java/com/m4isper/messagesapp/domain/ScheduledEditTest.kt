@@ -62,4 +62,31 @@ class ScheduledEditTest {
             assertFalse(update(original.copy(sendAtMillis = 0L)))
             assertEquals(listOf(original), store.messages.value)
         }
+
+    @Test
+    fun `mms with subject or attachments is valid even with an empty body`() =
+        runTest {
+            val store = FakeStore(listOf(original))
+            val update = UpdateScheduledMessageUseCase(store)
+            val mms =
+                original.copy(
+                    body = "  ",
+                    subject = " Тема ",
+                    attachments =
+                        listOf(
+                            com.m4isper.messagesapp.domain.model.ScheduledAttachment(
+                                "image/jpeg",
+                                "photo.jpg",
+                                "/tmp/photo.jpg",
+                            ),
+                        ),
+                )
+
+            assertTrue(update(mms))
+            val saved = store.messages.value.single()
+            assertEquals("", saved.body)
+            assertEquals("Тема", saved.subject)
+            assertTrue(saved.isMms)
+            assertFalse(update(original.copy(body = "   ")))
+        }
 }

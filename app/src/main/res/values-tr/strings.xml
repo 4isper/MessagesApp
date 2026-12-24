@@ -622,4 +622,19 @@
     <string name="forward_rule_contains">İçeriği: %1$s</string>
     <string name="forward_rule_to">Alıcı: %1$s</string>
     <string name="forward_rule_hint">Maskeler rakam ve * kullanır; her ikisi de ayarlandığında her iki koşulun da eşleşmesi gerekir. Bir kural hiçbir zaman bir mesajı gönderene geri iletmez.</string>
+    <string name="scheduled_mms_subject">Konu: %1$s</string>
+    <string name="scheduled_mms_attachments">Ekler: %1$d</string>
+    <string name="customize_folder_label">Dosya</string>
+    <string name="customize_folder_none">Klasör yok</string>
+    <string name="customize_folder_new">Yeni klasör</string>
+    <string name="customize_folder_create">Yaratmak</string>
+    <string name="customize_folder_delete">%1$s klasörünü sil</string>
+    <string name="storage_compress_title">MMS fotoğraflarını sıkıştır</string>
+    <string name="storage_compress_summary">Fotoğraflar: %1$d · %2$s. Daha küçük JPEG\'ler olarak yeniden kodlayın</string>
+    <string name="storage_compress_confirm_title">MMS fotoğrafları sıkıştırılsın mı?</string>
+    <string name="storage_compress_confirm_text">Fotoğraflar daha küçük JPEG\'ler ve MMS metinleri değiştirilmeden yeniden kodlanacak.</string>
+    <string name="storage_compress_action">Kompres</string>
+    <string name="storage_compress_done">%1$d fotoğraf sıkıştırıldı, %2$s kaydedildi</string>
+    <string name="storage_compress_nothing">Fotoğrafların sıkıştırılmasına gerek yok</string>
+    <string name="storage_compress_failed">Fotoğraflar sıkıştırılamadı</string>
 </resources>

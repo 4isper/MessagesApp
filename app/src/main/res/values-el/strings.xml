@@ -622,4 +622,19 @@
     <string name="forward_rule_contains">Περιέχει: %1$s</string>
     <string name="forward_rule_to">Προς: %1$s</string>
     <string name="forward_rule_hint">Οι μάσκες χρησιμοποιούν ψηφία και *; και οι δύο συνθήκες πρέπει να ταιριάζουν όταν έχουν οριστεί και οι δύο. Ένας κανόνας δεν προωθεί ποτέ ένα μήνυμα πίσω στον αποστολέα του.</string>
+    <string name="scheduled_mms_subject">Θέμα: %1$s</string>
+    <string name="scheduled_mms_attachments">Συνημμένα: %1$d</string>
+    <string name="customize_folder_label">Ντοσιέ</string>
+    <string name="customize_folder_none">Χωρίς φάκελο</string>
+    <string name="customize_folder_new">Νέος φάκελος</string>
+    <string name="customize_folder_create">Δημιουργώ</string>
+    <string name="customize_folder_delete">Διαγραφή φακέλου %1$s</string>
+    <string name="storage_compress_title">Συμπίεση φωτογραφιών MMS</string>
+    <string name="storage_compress_summary">Φωτογραφίες: %1$d · %2$s. Κωδικοποιήστε ξανά ως μικρότερα JPEG</string>
+    <string name="storage_compress_confirm_title">Συμπίεση φωτογραφιών MMS;</string>
+    <string name="storage_compress_confirm_text">Οι φωτογραφίες θα επανακωδικοποιηθούν καθώς τα μικρότερα JPEG και τα κείμενα MMS παραμένουν ανέγγιχτα.</string>
+    <string name="storage_compress_action">Κομπρέσα</string>
+    <string name="storage_compress_done">Συμπιέστηκαν %1$d φωτογραφίες, αποθηκεύτηκαν %2$s</string>
+    <string name="storage_compress_nothing">Δεν χρειάζεται συμπίεση φωτογραφιών</string>
+    <string name="storage_compress_failed">Δεν ήταν δυνατή η συμπίεση των φωτογραφιών</string>
 </resources>

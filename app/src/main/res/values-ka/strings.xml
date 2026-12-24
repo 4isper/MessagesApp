@@ -622,4 +622,19 @@
     <string name="forward_rule_contains">შეიცავს: %1$s</string>
     <string name="forward_rule_to">მისამართი: %1$s</string>
     <string name="forward_rule_hint">ნიღბები იყენებენ ციფრებს და *; ორივე პირობა უნდა ემთხვეოდეს, როდესაც ორივე დაყენებულია. წესი არასოდეს უგზავნის შეტყობინებას თავის გამგზავნს.</string>
+    <string name="scheduled_mms_subject">თემა: %1$s</string>
+    <string name="scheduled_mms_attachments">დანართები: %1$d</string>
+    <string name="customize_folder_label">საქაღალდე</string>
+    <string name="customize_folder_none">საქაღალდე არ არის</string>
+    <string name="customize_folder_new">ახალი საქაღალდე</string>
+    <string name="customize_folder_create">შექმნა</string>
+    <string name="customize_folder_delete">%1$s საქაღალდის წაშლა</string>
+    <string name="storage_compress_title">MMS ფოტოების შეკუმშვა</string>
+    <string name="storage_compress_summary">ფოტოები: %1$d · %2$s. ხელახლა დაშიფვრა, როგორც პატარა JPEG</string>
+    <string name="storage_compress_confirm_title">შეკუმშოს MMS ფოტოები?</string>
+    <string name="storage_compress_confirm_text">ფოტოები ხელახლა იქნება დაშიფრული, რადგან პატარა JPEG და MMS ტექსტები ხელუხლებელი დარჩება.</string>
+    <string name="storage_compress_action">შეკუმშოს</string>
+    <string name="storage_compress_done">შეკუმშულია %1$d ფოტო, შენახულია %2$s</string>
+    <string name="storage_compress_nothing">არ საჭიროებს ფოტოებს შეკუმშვა</string>
+    <string name="storage_compress_failed">ფოტოების შეკუმშვა ვერ მოხერხდა</string>
 </resources>

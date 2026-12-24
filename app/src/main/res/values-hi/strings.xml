@@ -622,4 +622,19 @@
     <string name="forward_rule_contains">शामिल हैं: %1$s</string>
     <string name="forward_rule_to">प्रति: %1$s</string>
     <string name="forward_rule_hint">मास्क अंकों का उपयोग करते हैं और *; जब दोनों सेट हों तो दोनों स्थितियाँ मेल खानी चाहिए। एक नियम कभी भी किसी संदेश को उसके प्रेषक को वापस अग्रेषित नहीं करता है।</string>
+    <string name="scheduled_mms_subject">विषय: %1$s</string>
+    <string name="scheduled_mms_attachments">अनुलग्नक: %1$d</string>
+    <string name="customize_folder_label">फ़ोल्डर</string>
+    <string name="customize_folder_none">कोई फ़ोल्डर नहीं</string>
+    <string name="customize_folder_new">नया फ़ोल्डर</string>
+    <string name="customize_folder_create">बनाएं</string>
+    <string name="customize_folder_delete">फ़ोल्डर %1$s हटाएँ</string>
+    <string name="storage_compress_title">एमएमएस फ़ोटो को संपीड़ित करें</string>
+    <string name="storage_compress_summary">फ़ोटो: %1$d · %2$s. छोटे JPEGs के रूप में पुनः एन्कोड करें</string>
+    <string name="storage_compress_confirm_title">एमएमएस तस्वीरें संपीड़ित करें?</string>
+    <string name="storage_compress_confirm_text">फ़ोटो को फिर से एन्कोड किया जाएगा क्योंकि छोटे JPEG और MMS टेक्स्ट अछूते रहेंगे।</string>
+    <string name="storage_compress_action">संकुचित करें</string>
+    <string name="storage_compress_done">%1$d फ़ोटो संपीड़ित की गईं, %2$s सहेजे गए</string>
+    <string name="storage_compress_nothing">किसी फ़ोटो को संपीड़न की आवश्यकता नहीं है</string>
+    <string name="storage_compress_failed">फ़ोटो को संपीड़ित नहीं किया जा सका</string>
 </resources>

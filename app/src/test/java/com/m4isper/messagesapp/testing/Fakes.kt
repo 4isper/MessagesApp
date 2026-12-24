@@ -8,6 +8,7 @@ import com.m4isper.messagesapp.domain.model.AppSettings
 import com.m4isper.messagesapp.domain.model.ArchiveRules
 import com.m4isper.messagesapp.domain.model.AutoBackupSnapshot
 import com.m4isper.messagesapp.domain.model.BackupMessage
+import com.m4isper.messagesapp.domain.model.ChatFolders
 import com.m4isper.messagesapp.domain.model.ChatTextSize
 import com.m4isper.messagesapp.domain.model.ConversationCustomization
 import com.m4isper.messagesapp.domain.model.ConversationFlags
@@ -32,6 +33,7 @@ import com.m4isper.messagesapp.domain.repository.ArchiveRulesStore
 import com.m4isper.messagesapp.domain.repository.ArchiveStore
 import com.m4isper.messagesapp.domain.repository.AutoBackupStorage
 import com.m4isper.messagesapp.domain.repository.BlockStore
+import com.m4isper.messagesapp.domain.repository.ChatFolderStore
 import com.m4isper.messagesapp.domain.repository.ConversationCustomizationStore
 import com.m4isper.messagesapp.domain.repository.ConversationFlagsStore
 import com.m4isper.messagesapp.domain.repository.ConversationRepository
@@ -298,6 +300,28 @@ class FakeBlockStore : BlockStore {
 
     override suspend fun isKeywordBlocked(body: String): Boolean =
         keywords.value.any { keyword -> body.contains(keyword, ignoreCase = true) }
+}
+
+class FakeChatFolderStore : ChatFolderStore {
+    val state = MutableStateFlow(ChatFolders())
+
+    override fun observeFolders(): Flow<ChatFolders> = state
+
+    override suspend fun setFolders(folders: ChatFolders) {
+        state.value = folders
+    }
+
+    override suspend fun prune(existingThreadIds: Set<Long>) {
+        val current = state.value
+        val valid = current.folders.map { folder -> folder.id }.toSet()
+        state.value =
+            current.copy(
+                assignments =
+                    current.assignments.filter { (threadId, folderId) ->
+                        threadId in existingThreadIds && folderId in valid
+                    },
+            )
+    }
 }
 
 class FakeArchiveRulesStore : ArchiveRulesStore {

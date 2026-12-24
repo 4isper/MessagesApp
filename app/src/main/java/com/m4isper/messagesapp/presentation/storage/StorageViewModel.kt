@@ -4,9 +4,11 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.m4isper.messagesapp.domain.model.AutoBackupRestoreOutcome
 import com.m4isper.messagesapp.domain.model.AutoBackupStatus
+import com.m4isper.messagesapp.domain.model.PhotoCompressionResult
 import com.m4isper.messagesapp.domain.model.StorageUsage
 import com.m4isper.messagesapp.domain.model.ThreadStorage
 import com.m4isper.messagesapp.domain.model.autoBackupStatus
+import com.m4isper.messagesapp.domain.usecase.CompressMmsPhotosUseCase
 import com.m4isper.messagesapp.domain.usecase.DeleteAllMessagesUseCase
 import com.m4isper.messagesapp.domain.usecase.DeleteMmsAttachmentsUseCase
 import com.m4isper.messagesapp.domain.usecase.LoadStorageUsageUseCase
@@ -21,6 +23,7 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
@@ -47,10 +50,11 @@ data class StorageUiState(
 @ContributesIntoMap(AppScope::class)
 class StorageViewModel(
     observeConversations: ObserveConversationListUseCase,
-    observeSettings: ObserveSettingsUseCase,
+    private val observeSettings: ObserveSettingsUseCase,
     private val loadUsage: LoadStorageUsageUseCase,
     private val deleteAllMessages: DeleteAllMessagesUseCase,
     private val deleteMmsAttachments: DeleteMmsAttachmentsUseCase,
+    private val compressMmsPhotos: CompressMmsPhotosUseCase,
     private val restoreLatestAutoBackup: RestoreLatestAutoBackupUseCase,
 ) : ViewModel() {
     private val usage = MutableStateFlow<StorageUsage?>(null)
@@ -91,6 +95,14 @@ class StorageViewModel(
     suspend fun deleteAll(): Boolean = runAction { deleteAllMessages() }
 
     suspend fun deleteAttachments(): Boolean = runAction { deleteMmsAttachments() }
+
+    /** Пережимает фото MMS текущим пресетом качества из настроек и обновляет сводку. */
+    suspend fun compressPhotos(): PhotoCompressionResult {
+        val quality = observeSettings().first().mmsQuality
+        val result = runCatching { compressMmsPhotos(quality) }.getOrDefault(PhotoCompressionResult(failed = 1))
+        usage.value = runCatching { loadUsage() }.getOrDefault(StorageUsage())
+        return result
+    }
 
     /** Восстанавливает сообщения из свежей автокопии в выбранной папке и обновляет сводку. */
     suspend fun restoreLatest(password: String? = null): AutoBackupRestoreOutcome {

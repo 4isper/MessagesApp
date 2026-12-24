@@ -622,4 +622,19 @@
     <string name="forward_rule_contains">Sudėtyje yra: %1$s</string>
     <string name="forward_rule_to">Kam: %1$s</string>
     <string name="forward_rule_hint">Kaukėse naudojami skaitmenys ir *; abi sąlygos turi atitikti, kai abi nustatytos. Taisyklė niekada nepersiunčia pranešimo atgal jo siuntėjui.</string>
+    <string name="scheduled_mms_subject">Tema: %1$s</string>
+    <string name="scheduled_mms_attachments">Priedai: %1$d</string>
+    <string name="customize_folder_label">Aplankas</string>
+    <string name="customize_folder_none">Nėra aplanko</string>
+    <string name="customize_folder_new">Naujas aplankas</string>
+    <string name="customize_folder_create">Sukurti</string>
+    <string name="customize_folder_delete">Ištrinti aplanką %1$s</string>
+    <string name="storage_compress_title">Suspausti MMS nuotraukas</string>
+    <string name="storage_compress_summary">Nuotraukos: %1$d · %2$s. Perkoduoti kaip mažesnius JPEG</string>
+    <string name="storage_compress_confirm_title">Suspausti MMS nuotraukas?</string>
+    <string name="storage_compress_confirm_text">Nuotraukos bus iš naujo užkoduotos, nes mažesni JPEG ir MMS tekstai liks nepaliesti.</string>
+    <string name="storage_compress_action">Suspausti</string>
+    <string name="storage_compress_done">Suspausta %1$d nuotrauka, išsaugota %2$s</string>
+    <string name="storage_compress_nothing">Nereikia nuotraukų suspausti</string>
+    <string name="storage_compress_failed">Nepavyko suspausti nuotraukų</string>
 </resources>

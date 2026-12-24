@@ -622,4 +622,19 @@
     <string name="forward_rule_contains">Naglalaman ng: %1$s</string>
     <string name="forward_rule_to">Para kay: %1$s</string>
     <string name="forward_rule_hint">Gumagamit ang mga maskara ng mga digit at *; ang parehong mga kundisyon ay dapat tumugma kapag pareho ang itinakda. Ang isang panuntunan ay hindi kailanman nagpapasa ng mensahe pabalik sa nagpadala nito.</string>
+    <string name="scheduled_mms_subject">Paksa: %1$s</string>
+    <string name="scheduled_mms_attachments">Mga Kalakip: %1$d</string>
+    <string name="customize_folder_label">Folder</string>
+    <string name="customize_folder_none">Walang folder</string>
+    <string name="customize_folder_new">Bagong folder</string>
+    <string name="customize_folder_create">Lumikha</string>
+    <string name="customize_folder_delete">Tanggalin ang folder na %1$s</string>
+    <string name="storage_compress_title">I-compress ang mga larawan ng MMS</string>
+    <string name="storage_compress_summary">Mga Larawan: %1$d · %2$s. Muling i-encode bilang mas maliliit na JPEG</string>
+    <string name="storage_compress_confirm_title">I-compress ang mga larawan ng MMS?</string>
+    <string name="storage_compress_confirm_text">Ang mga larawan ay muling ie-encode habang ang mas maliliit na JPEG at MMS na mga teksto ay mananatiling hindi nagalaw.</string>
+    <string name="storage_compress_action">I-compress</string>
+    <string name="storage_compress_done">Na-compress ang %1$d na larawan, na-save ang %2$s</string>
+    <string name="storage_compress_nothing">Walang mga larawan na nangangailangan ng compression</string>
+    <string name="storage_compress_failed">Hindi ma-compress ang mga larawan</string>
 </resources>

@@ -586,7 +586,10 @@ fun ChatScreen(
                     )
                 },
                 onScheduleClick =
-                    if (uiState.draft.isNotBlank() && uiState.attachments.isEmpty() && uiState.subject.isBlank()) {
+                    if (uiState.draft.isNotBlank() ||
+                        uiState.attachments.isNotEmpty() ||
+                        uiState.subject.isNotBlank()
+                    ) {
                         { scheduleOpen = true }
                     } else {
                         null

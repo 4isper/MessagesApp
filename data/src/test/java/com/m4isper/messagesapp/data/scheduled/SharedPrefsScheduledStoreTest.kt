@@ -1,14 +1,18 @@
 package com.m4isper.messagesapp.data.scheduled
 
 import com.m4isper.messagesapp.domain.model.RepeatRule
+import com.m4isper.messagesapp.domain.model.ScheduledAttachment
 import com.m4isper.messagesapp.domain.model.ScheduledMessage
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.RuntimeEnvironment
+import java.io.File
 
 @RunWith(RobolectricTestRunner::class)
 class SharedPrefsScheduledStoreTest {
@@ -50,5 +54,39 @@ class SharedPrefsScheduledStoreTest {
             store.remove("a")
             val restored = SharedPrefsScheduledStore(context).observeScheduledMessages().first()
             assertEquals(listOf("b"), restored.map { it.id })
+        }
+
+    @Test
+    fun `mms subject and attachments survive restart and files are deleted with the record`() =
+        runBlocking {
+            val dir = File(File(context.filesDir, "scheduled_mms"), "mms-1").apply { mkdirs() }
+            val photo = File(dir, "0_photo.jpg").apply { writeBytes(byteArrayOf(1, 2, 3)) }
+            val file = File(dir, "1_file.bin").apply { writeBytes(byteArrayOf(4)) }
+            val message =
+                ScheduledMessage(
+                    id = "mms-1",
+                    address = "+79990001122",
+                    body = "",
+                    sendAtMillis = 5_000L,
+                    subject = "Тема",
+                    attachments =
+                        listOf(
+                            ScheduledAttachment("image/jpeg", "photo.jpg", photo.absolutePath),
+                            ScheduledAttachment("application/octet-stream", "file.bin", file.absolutePath),
+                        ),
+                )
+
+            SharedPrefsScheduledStore(context).add(message)
+            val restored = SharedPrefsScheduledStore(context).observeScheduledMessages().first().single()
+
+            assertEquals("Тема", restored.subject)
+            assertTrue(restored.isMms)
+            assertEquals(2, restored.attachments.size)
+            assertEquals(photo.absolutePath, restored.attachments.first().filePath)
+
+            SharedPrefsScheduledStore(context).remove("mms-1")
+            assertFalse(photo.exists())
+            assertFalse(file.exists())
+            assertFalse(dir.exists())
         }
 }

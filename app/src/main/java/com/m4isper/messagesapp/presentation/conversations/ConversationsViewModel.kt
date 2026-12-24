@@ -4,9 +4,13 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.m4isper.messagesapp.domain.conversations.ConversationFilter
 import com.m4isper.messagesapp.domain.conversations.applyConversationFilter
+import com.m4isper.messagesapp.domain.conversations.filterByFolder
 import com.m4isper.messagesapp.domain.conversations.filterConversations
+import com.m4isper.messagesapp.domain.conversations.folderUnreadCounts
 import com.m4isper.messagesapp.domain.conversations.unreadCountsByFilter
 import com.m4isper.messagesapp.domain.conversations.withDraftSnippets
+import com.m4isper.messagesapp.domain.model.ChatFolder
+import com.m4isper.messagesapp.domain.model.ChatFolders
 import com.m4isper.messagesapp.domain.model.ConversationCustomization
 import com.m4isper.messagesapp.domain.model.ConversationList
 import com.m4isper.messagesapp.domain.model.ConversationSummary
@@ -18,12 +22,14 @@ import com.m4isper.messagesapp.domain.usecase.DeleteConversationUseCase
 import com.m4isper.messagesapp.domain.usecase.LoadPhoneContactsUseCase
 import com.m4isper.messagesapp.domain.usecase.MarkConversationReadUseCase
 import com.m4isper.messagesapp.domain.usecase.MarkConversationUnreadUseCase
+import com.m4isper.messagesapp.domain.usecase.ObserveChatFoldersUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveDraftsUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveSavedSearchesUseCase
 import com.m4isper.messagesapp.domain.usecase.RemoveSavedSearchUseCase
 import com.m4isper.messagesapp.domain.usecase.SaveSearchUseCase
 import com.m4isper.messagesapp.domain.usecase.SearchMessagesUseCase
+import com.m4isper.messagesapp.domain.usecase.SetChatFoldersUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationArchivedUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationCustomizationUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationMutedUseCase
@@ -53,6 +59,7 @@ import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.onStart
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
+import java.util.UUID
 
 sealed interface ConversationsEvent {
     data class Deleted(
@@ -86,6 +93,19 @@ data class ConversationsUiState(
     val filterCounts: Map<ConversationFilter, Int> = emptyMap(),
     /** Сохранённые поисковые запросы с операторами. */
     val savedSearches: List<String> = emptyList(),
+    /** Пользовательские папки чатов и назначения веток. */
+    val chatFolders: ChatFolders = ChatFolders(),
+    /** Выбранная папка как дополнительный фильтр; `null` — без папки. */
+    val selectedFolderId: String? = null,
+    /** Число непрочитанных чатов в каждой папке (нулевые не входят). */
+    val folderCounts: Map<String, Int> = emptyMap(),
+)
+
+private data class ConversationFilterInput(
+    val query: String,
+    val filter: ConversationFilter,
+    val folders: ChatFolders,
+    val folderId: String?,
 )
 
 @OptIn(ExperimentalCoroutinesApi::class)
@@ -113,9 +133,13 @@ class ConversationsViewModel(
     observeSavedSearches: ObserveSavedSearchesUseCase,
     private val saveSearch: SaveSearchUseCase,
     private val removeSavedSearch: RemoveSavedSearchUseCase,
+    observeChatFolders: ObserveChatFoldersUseCase,
+    private val setChatFolders: SetChatFoldersUseCase,
 ) : ViewModel() {
     private val contacts = MutableStateFlow<List<PhoneContact>>(emptyList())
     private val filter = MutableStateFlow(ConversationFilter.ALL)
+    private val chatFolders = MutableStateFlow(ChatFolders())
+    private val selectedFolder = MutableStateFlow<String?>(null)
     private val searchHits = MutableStateFlow<List<SearchMessageHit>>(emptyList())
     private var searchJob: Job? = null
     private val query = MutableStateFlow("")
@@ -143,31 +167,52 @@ class ConversationsViewModel(
                 .catch { emit(Loadable.Error(it)) }
         }
 
+    init {
+        viewModelScope.launch {
+            observeChatFolders()
+                .catch { emit(ChatFolders()) }
+                .collect { folders ->
+                    chatFolders.value = folders
+                    val selected = selectedFolder.value
+                    if (selected != null && folders.folders.none { it.id == selected }) selectedFolder.value = null
+                }
+        }
+    }
+
+    private val filterInput: Flow<ConversationFilterInput> =
+        combine(query, filter, chatFolders, selectedFolder) { text, activeFilter, folders, folderId ->
+            ConversationFilterInput(text, activeFilter, folders, folderId)
+        }
+
     val uiState: StateFlow<ConversationsUiState> =
         combine(
             conversations,
-            combine(query, filter) { text, activeFilter -> text to activeFilter },
+            filterInput,
             event,
             pendingDelete.window,
             observeDrafts(),
-        ) { content, queryAndFilter, pendingEvent, window, drafts ->
-            val (currentQuery, currentFilter) = queryAndFilter
+        ) { content, input, pendingEvent, window, drafts ->
             // Удаляемый диалог скрыт, пока открыто окно отмены: провайдер ещё не тронут.
             val pendingIds = window?.threadIds.orEmpty()
             val loaded = (content as? Loadable.Content)?.data
+            val currentFolders = input.folders
+            val selectedFolderId =
+                input.folderId?.takeIf { id -> currentFolders.folders.any { folder -> folder.id == id } }
             val searched =
                 loaded
                     ?.active
                     ?.filterNot { conversation -> conversation.threadId in pendingIds }
-                    ?.let { active -> filterConversations(active, currentQuery) }
+                    ?.let { active -> filterConversations(active, input.query) }
                     .orEmpty()
+            val bySmartFilter = applyConversationFilter(searched, input.filter)
+            val visible = filterByFolder(bySmartFilter, currentFolders, selectedFolderId)
             val filtered =
                 if (loaded == null) {
                     content
                 } else {
                     Loadable.Content(
                         loaded.copy(
-                            active = applyConversationFilter(searched, currentFilter).withDraftSnippets(drafts),
+                            active = visible.withDraftSnippets(drafts),
                             archived =
                                 loaded.archived.filterNot { conversation ->
                                     conversation.threadId in pendingIds
@@ -176,12 +221,15 @@ class ConversationsViewModel(
                     )
                 }
             ConversationsUiState(
-                query = currentQuery,
+                query = input.query,
                 content = filtered,
                 event = pendingEvent,
                 deleteWindow = window,
-                filter = currentFilter,
+                filter = input.filter,
                 filterCounts = unreadCountsByFilter(searched),
+                chatFolders = currentFolders,
+                selectedFolderId = selectedFolderId,
+                folderCounts = folderUnreadCounts(searched, currentFolders),
             )
         }.combine(searchHits) { state, hits ->
             // Совпадения из закрытых чатов не должны всплывать в поиске по списку.
@@ -211,6 +259,61 @@ class ConversationsViewModel(
     /** Переключает быстрый фильтр списка диалогов. */
     fun setFilter(value: ConversationFilter) {
         filter.value = value
+    }
+
+    /** Выбирает папку чатов как дополнительный фильтр; `null` — показать все папки. */
+    fun setFolderFilter(folderId: String?) {
+        val known = chatFolders.value.folders.any { folder -> folder.id == folderId }
+        selectedFolder.value = folderId?.takeIf { known }
+    }
+
+    /** Назначает чат в папку; `null` снимает назначение. */
+    fun assignFolder(
+        threadId: Long,
+        folderId: String?,
+    ) {
+        val current = chatFolders.value
+        val valid = folderId?.takeIf { id -> current.folders.any { folder -> folder.id == id } }
+        val assignments =
+            if (valid == null) {
+                current.assignments - threadId
+            } else {
+                current.assignments + (threadId to valid)
+            }
+        saveFolders(current.copy(assignments = assignments))
+    }
+
+    /** Создаёт папку [name] (или берёт одноимённую) и сразу назначает её чату. */
+    fun createFolderAndAssign(
+        threadId: Long,
+        name: String,
+    ) {
+        val cleaned = name.trim().take(ChatFolders.MAX_NAME_LENGTH)
+        if (cleaned.isEmpty()) return
+        val current = chatFolders.value
+        val existing = current.folders.firstOrNull { folder -> folder.name.equals(cleaned, ignoreCase = true) }
+        if (existing == null && current.folders.size >= ChatFolders.MAX_FOLDERS) return
+        val folder = existing ?: ChatFolder(id = UUID.randomUUID().toString(), name = cleaned)
+        val folders = if (existing == null) current.folders + folder else current.folders
+        saveFolders(current.copy(folders = folders, assignments = current.assignments + (threadId to folder.id)))
+    }
+
+    /** Удаляет папку и снимает назначения её чатов; выбранный фильтр папки сбрасывается. */
+    fun deleteFolder(folderId: String) {
+        val current = chatFolders.value
+        if (current.folders.none { folder -> folder.id == folderId }) return
+        saveFolders(
+            current.copy(
+                folders = current.folders.filterNot { folder -> folder.id == folderId },
+                assignments = current.assignments.filterValues { assigned -> assigned != folderId },
+            ),
+        )
+        if (selectedFolder.value == folderId) selectedFolder.value = null
+    }
+
+    private fun saveFolders(next: ChatFolders) {
+        chatFolders.value = next
+        viewModelScope.launch { setChatFolders(next) }
     }
 
     fun onQueryChange(value: String) {
