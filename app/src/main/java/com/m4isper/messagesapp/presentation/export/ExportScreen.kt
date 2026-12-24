@@ -26,6 +26,7 @@ import androidx.compose.material3.RadioButton
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -62,6 +63,7 @@ import java.time.ZoneId
 fun ExportScreen(
     onBack: () -> Unit,
     showBackButton: Boolean,
+    initialThreadId: Long? = null,
     modifier: Modifier = Modifier,
     viewModel: ExportViewModel = metroViewModel(),
 ) {
@@ -69,6 +71,9 @@ fun ExportScreen(
     val spacing = LocalSpacing.current
     val scope = rememberCoroutineScope()
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
+    LaunchedEffect(initialThreadId) {
+        if (initialThreadId != null) viewModel.selectOnly(setOf(initialThreadId))
+    }
     var showPasswordDialog by remember { mutableStateOf(false) }
     var pendingPassword by remember { mutableStateOf("") }
     var pendingSelection by remember { mutableStateOf<Set<Long>?>(null) }

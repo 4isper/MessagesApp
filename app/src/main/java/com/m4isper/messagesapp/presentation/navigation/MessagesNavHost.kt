@@ -86,8 +86,11 @@ data object SettingsKey : NavKey
 @Serializable
 data object LanguageKey : NavKey
 
+/** Экспорт переписок; [initialThreadId] — диалог, из меню которого открыли экспорт. */
 @Serializable
-data object ExportKey : NavKey
+data class ExportKey(
+    val initialThreadId: Long? = null,
+) : NavKey
 
 @Serializable
 data object StorageKey : NavKey
@@ -424,7 +427,7 @@ fun MessagesNavHost(
                             onScheduledClicked = { backStack.add(ScheduledKey) },
                             onSpamClicked = { backStack.add(SpamKey) },
                             onArchiveRulesClicked = { backStack.add(ArchiveRulesKey) },
-                            onExportClicked = { backStack.add(ExportKey) },
+                            onExportClicked = { backStack.add(ExportKey()) },
                             onStorageClicked = { backStack.add(StorageKey) },
                         )
                     }
@@ -438,10 +441,11 @@ fun MessagesNavHost(
                     }
                     entry<ExportKey>(
                         metadata = ListDetailSceneStrategy.detailPane(sceneKey = SCENE_CONVERSATIONS),
-                    ) {
+                    ) { key ->
                         ExportScreen(
                             onBack = dropUnlessResumed { backStack.removeLastOrNull() },
                             showBackButton = !isMediumOrWider,
+                            initialThreadId = key.initialThreadId,
                         )
                     }
                     entry<SpamKey>(
@@ -554,6 +558,9 @@ fun MessagesNavHost(
                                 )
                             },
                             onSpamRules = { backStack.add(SpamRulesKey) },
+                            onExportChat = { exportThreadId ->
+                                backStack.add(ExportKey(initialThreadId = exportThreadId))
+                            },
                             onBack = dropUnlessResumed { backStack.removeLastOrNull() },
                             showBackButton = !isMediumOrWider,
                         )

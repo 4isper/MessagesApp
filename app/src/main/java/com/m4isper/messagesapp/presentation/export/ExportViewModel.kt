@@ -84,6 +84,11 @@ class ExportViewModel(
         query.value = value
     }
 
+    /** Оставляет выбранными только переданные ветки: переход «Экспортировать чат» из диалога. */
+    fun selectOnly(threadIds: Set<Long>) {
+        selectedIds.value = threadIds
+    }
+
     fun toggleAll() {
         val all =
             uiState.value.conversations

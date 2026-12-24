@@ -200,6 +200,28 @@ class ExportViewModelTest {
         }
 
     @Test
+    fun `selectOnly preselects one chat and clears the all-chats default`() =
+        runTest {
+            conversations.conversations.value =
+                listOf(summary(1L, "Анна", 300L), summary(2L, "Борис", 200L))
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            advanceUntilIdle()
+            assertTrue(viewModel.uiState.value.allSelected)
+
+            viewModel.selectOnly(setOf(2L))
+            advanceUntilIdle()
+
+            val state = viewModel.uiState.value
+            assertEquals(setOf(2L), state.selectedIds)
+            assertEquals(1, state.selectedCount)
+            assertFalse(state.isSelected(1L))
+            assertTrue(state.isSelected(2L))
+            assertFalse(state.allSelected)
+            assertFalse(state.selectionEmpty)
+        }
+
+    @Test
     fun `query filters visible chats by title or address and keeps selection on all chats`() =
         runTest {
             conversations.conversations.value =

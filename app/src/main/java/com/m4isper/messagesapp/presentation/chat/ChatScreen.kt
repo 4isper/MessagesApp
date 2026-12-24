@@ -52,6 +52,7 @@ import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.ContentCopy
 import androidx.compose.material.icons.filled.DateRange
 import androidx.compose.material.icons.filled.ErrorOutline
+import androidx.compose.material.icons.filled.FileDownload
 import androidx.compose.material.icons.filled.KeyboardArrowDown
 import androidx.compose.material.icons.filled.Lock
 import androidx.compose.material.icons.filled.LockOpen
@@ -173,6 +174,7 @@ fun ChatScreen(
     extraAddresses: List<String> = emptyList(),
     onForward: (ConversationSummary, String) -> Unit = { _, _ -> },
     onSpamRules: () -> Unit = {},
+    onExportChat: (Long) -> Unit = {},
     onBack: () -> Unit,
     showBackButton: Boolean,
     modifier: Modifier = Modifier,
@@ -493,6 +495,10 @@ fun ChatScreen(
                             }
                         } else {
                             null
+                        },
+                    onExportChatClick =
+                        uiState.threadId?.takeIf { messageList.isNotEmpty() }?.let { exportThreadId ->
+                            { onExportChat(exportThreadId) }
                         },
                     onGoToDate =
                         if (messageList.isNotEmpty()) {
@@ -933,6 +939,7 @@ private fun ChatTopBarHost(
     onRetryAllFailed: () -> Unit,
     onPrintClick: (() -> Unit)?,
     onShareTranscriptClick: (() -> Unit)?,
+    onExportChatClick: (() -> Unit)?,
     onGoToDate: (() -> Unit)?,
     onSpamClick: (() -> Unit)?,
     onSoundClick: (() -> Unit)?,
@@ -969,6 +976,7 @@ private fun ChatTopBarHost(
             onRetryAllFailed = onRetryAllFailed,
             onPrintClick = onPrintClick,
             onShareTranscriptClick = onShareTranscriptClick,
+            onExportChatClick = onExportChatClick,
             onGoToDate = onGoToDate,
             onSpamClick = onSpamClick,
             onSoundClick = onSoundClick,
@@ -1218,6 +1226,7 @@ private fun ChatTopBar(
     onRetryAllFailed: () -> Unit,
     onPrintClick: (() -> Unit)?,
     onShareTranscriptClick: (() -> Unit)?,
+    onExportChatClick: (() -> Unit)?,
     onGoToDate: (() -> Unit)?,
     onSpamClick: (() -> Unit)?,
     onSoundClick: (() -> Unit)?,
@@ -1454,6 +1463,17 @@ private fun ChatTopBar(
                                         },
                                         icon = Icons.Filled.Share,
                                         modifier = Modifier.testTag("chat_share_menu"),
+                                    )
+                                }
+                                if (onExportChatClick != null) {
+                                    AppMenuItem(
+                                        text = stringResource(R.string.chat_menu_export),
+                                        onClick = {
+                                            menuOpen = false
+                                            onExportChatClick()
+                                        },
+                                        icon = Icons.Filled.FileDownload,
+                                        modifier = Modifier.testTag("chat_export_menu"),
                                     )
                                 }
                                 if (canSelectMessages) {
