@@ -359,4 +359,10 @@
     <string name="chat_sound_reset">Сбросить</string>
     <string name="chat_vibration_title">Вибрация</string>
     <string name="chat_sound_custom">Свой звук</string>
+    <string name="settings_section_storage">Хранение</string>
+    <string name="settings_retention_title">Срок хранения</string>
+    <string name="settings_retention_off">Бессрочно</string>
+    <string name="settings_retention_days">%1$d дней</string>
+    <string name="settings_auto_delete_otp_title">Удалять коды через 24 часа</string>
+    <string name="settings_auto_delete_otp_summary">Входящие SMS с кодом подтверждения удаляются автоматически.</string>
 </resources>

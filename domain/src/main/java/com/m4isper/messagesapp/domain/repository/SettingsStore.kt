@@ -8,9 +8,10 @@ import kotlinx.coroutines.flow.Flow
 
 /**
  * Локальные настройки приложения: тема, цвета обоев, уведомления, SIM
- * по умолчанию, язык и действия свайпа. Наблюдение отдаёт текущее состояние
- * сразу при подписке.
+ * по умолчанию, язык, свайпы, размер текста и срок хранения сообщений.
+ * Наблюдение отдаёт текущее состояние сразу при подписке.
  */
+@Suppress("TooManyFunctions") // Осознанно: один стор на все локальные настройки.
 interface SettingsStore {
     fun observeSettings(): Flow<AppSettings>
 
@@ -34,4 +35,10 @@ interface SettingsStore {
 
     /** Размер текста сообщений в переписке. */
     suspend fun setChatTextSize(size: ChatTextSize)
+
+    /** Срок хранения сообщений в днях; 0 — бессрочно. */
+    suspend fun setRetentionDays(days: Int)
+
+    /** Автоудаление входящих SMS с кодами подтверждения старше суток. */
+    suspend fun setAutoDeleteOtp(enabled: Boolean)
 }

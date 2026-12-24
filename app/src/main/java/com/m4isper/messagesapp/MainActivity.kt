@@ -35,6 +35,7 @@ import com.m4isper.messagesapp.presentation.incoming.IncomingSmsNotifier
 import com.m4isper.messagesapp.presentation.intent.StartRequest
 import com.m4isper.messagesapp.presentation.intent.startActionOf
 import com.m4isper.messagesapp.presentation.navigation.MessagesNavHost
+import com.m4isper.messagesapp.presentation.retention.RetentionAlarmScheduler
 import com.m4isper.messagesapp.presentation.security.AppLockScreen
 import com.m4isper.messagesapp.presentation.security.LockOnBackground
 import com.m4isper.messagesapp.presentation.security.SecureWindowEffect
@@ -49,6 +50,7 @@ import com.m4isper.messagesapp.ui.components.LocalSwipeActions
 import com.m4isper.messagesapp.ui.components.SwipeActions
 import com.m4isper.messagesapp.ui.theme.MessagesAppTheme
 import dev.zacsweers.metrox.viewmodel.LocalMetroViewModelFactory
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.distinctUntilChanged
@@ -83,6 +85,10 @@ class MainActivity : ComponentActivity() {
         syncWidgetsAndShortcuts()
         syncLanguageSetting()
         restoreScheduledAlarms()
+        RetentionAlarmScheduler.schedule(this)
+        lifecycleScope.launch(Dispatchers.IO) {
+            runCatching { (application as MessagesApplication).appGraph.retentionCleaner.clean() }
+        }
         // Превью виджета для списка виджетов: не чаще раза в час, вне критического пути.
         WidgetPreviews.publishIfStale(this)
         MessagesWidgetProvider.refreshIfLanguageChanged(this)

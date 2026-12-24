@@ -5,6 +5,7 @@ import android.content.Context
 import android.content.Intent
 import android.util.Log
 import com.m4isper.messagesapp.MessagesApplication
+import com.m4isper.messagesapp.presentation.retention.RetentionAlarmScheduler
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -30,6 +31,7 @@ class ScheduledSendBootReceiver : BroadcastReceiver() {
                 val messages = application.appGraph.observeScheduledMessages().first()
                 val scheduler = ScheduledSendAlarmScheduler(application)
                 messages.forEach(scheduler::schedule)
+                RetentionAlarmScheduler.schedule(application)
             } catch (e: Exception) {
                 Log.e(TAG, "Couldn't restore scheduled messages", e)
             } finally {

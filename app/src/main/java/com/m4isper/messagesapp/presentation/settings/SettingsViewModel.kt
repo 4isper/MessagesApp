@@ -21,6 +21,7 @@ import com.m4isper.messagesapp.domain.usecase.ObserveTemplatesUseCase
 import com.m4isper.messagesapp.domain.usecase.RemoveTemplateUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAppLockBiometricsUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAppLockUseCase
+import com.m4isper.messagesapp.domain.usecase.SetAutoDeleteOtpUseCase
 import com.m4isper.messagesapp.domain.usecase.SetBlockedKeywordsUseCase
 import com.m4isper.messagesapp.domain.usecase.SetChatTextSizeUseCase
 import com.m4isper.messagesapp.domain.usecase.SetDefaultSimIdUseCase
@@ -28,6 +29,7 @@ import com.m4isper.messagesapp.domain.usecase.SetDynamicColorUseCase
 import com.m4isper.messagesapp.domain.usecase.SetHideNotificationPreviewsUseCase
 import com.m4isper.messagesapp.domain.usecase.SetLockTimeoutUseCase
 import com.m4isper.messagesapp.domain.usecase.SetNotificationsEnabledUseCase
+import com.m4isper.messagesapp.domain.usecase.SetRetentionDaysUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSecureWindowUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSwipeEndActionUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSwipeStartActionUseCase
@@ -81,6 +83,8 @@ class SettingsViewModel(
     private val setSwipeStartActionUseCase: SetSwipeStartActionUseCase,
     private val setSwipeEndActionUseCase: SetSwipeEndActionUseCase,
     private val setChatTextSizeUseCase: SetChatTextSizeUseCase,
+    private val setRetentionDaysUseCase: SetRetentionDaysUseCase,
+    private val setAutoDeleteOtpUseCase: SetAutoDeleteOtpUseCase,
 ) : ViewModel() {
     private val sims = MutableStateFlow<List<SimInfo>>(emptyList())
     private val importResultFlow = MutableStateFlow<BackupImportResult?>(null)
@@ -176,6 +180,14 @@ class SettingsViewModel(
 
     fun setChatTextSize(size: ChatTextSize) {
         viewModelScope.launch { setChatTextSizeUseCase(size) }
+    }
+
+    fun setRetentionDays(days: Int) {
+        viewModelScope.launch { setRetentionDaysUseCase(days) }
+    }
+
+    fun setAutoDeleteOtp(enabled: Boolean) {
+        viewModelScope.launch { setAutoDeleteOtpUseCase(enabled) }
     }
 
     fun addTemplate(text: String) {

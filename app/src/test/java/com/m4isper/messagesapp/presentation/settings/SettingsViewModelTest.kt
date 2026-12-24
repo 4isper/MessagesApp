@@ -18,6 +18,7 @@ import com.m4isper.messagesapp.domain.usecase.ObserveTemplatesUseCase
 import com.m4isper.messagesapp.domain.usecase.RemoveTemplateUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAppLockBiometricsUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAppLockUseCase
+import com.m4isper.messagesapp.domain.usecase.SetAutoDeleteOtpUseCase
 import com.m4isper.messagesapp.domain.usecase.SetBlockedKeywordsUseCase
 import com.m4isper.messagesapp.domain.usecase.SetChatTextSizeUseCase
 import com.m4isper.messagesapp.domain.usecase.SetDefaultSimIdUseCase
@@ -25,6 +26,7 @@ import com.m4isper.messagesapp.domain.usecase.SetDynamicColorUseCase
 import com.m4isper.messagesapp.domain.usecase.SetHideNotificationPreviewsUseCase
 import com.m4isper.messagesapp.domain.usecase.SetLockTimeoutUseCase
 import com.m4isper.messagesapp.domain.usecase.SetNotificationsEnabledUseCase
+import com.m4isper.messagesapp.domain.usecase.SetRetentionDaysUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSecureWindowUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSwipeEndActionUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSwipeStartActionUseCase
@@ -97,6 +99,8 @@ class SettingsViewModelTest {
             setSwipeStartActionUseCase = SetSwipeStartActionUseCase(settings),
             setSwipeEndActionUseCase = SetSwipeEndActionUseCase(settings),
             setChatTextSizeUseCase = SetChatTextSizeUseCase(settings),
+            setRetentionDaysUseCase = SetRetentionDaysUseCase(settings),
+            setAutoDeleteOtpUseCase = SetAutoDeleteOtpUseCase(settings),
         )
 
     private fun TestScope.collectState(viewModel: SettingsViewModel) {
@@ -283,5 +287,24 @@ class SettingsViewModelTest {
             assertEquals(BackupFormat.JSON, result.format)
             assertEquals(1, result.imported)
             assertEquals("Секрет", conversations.importedMessages.single().body)
+        }
+
+    @Test
+    fun `retention period and otp cleanup are saved in settings`() =
+        runTest {
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            advanceUntilIdle()
+
+            viewModel.setRetentionDays(90)
+            viewModel.setAutoDeleteOtp(true)
+            advanceUntilIdle()
+
+            assertEquals(90, viewModel.uiState.value.settings.retentionDays)
+            assertTrue(viewModel.uiState.value.settings.autoDeleteOtp)
+
+            viewModel.setRetentionDays(15)
+            advanceUntilIdle()
+            assertEquals(90, viewModel.uiState.value.settings.retentionDays)
         }
 }

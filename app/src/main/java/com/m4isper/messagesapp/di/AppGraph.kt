@@ -3,6 +3,7 @@ package com.m4isper.messagesapp.di
 import android.app.Application
 import android.content.Context
 import com.m4isper.messagesapp.data.contacts.ContactsLookupDataSource
+import com.m4isper.messagesapp.data.retention.RetentionCleaner
 import com.m4isper.messagesapp.data.sms.IncomingSmsHandler
 import com.m4isper.messagesapp.domain.repository.MmsRepository
 import com.m4isper.messagesapp.domain.repository.MmsSender
@@ -37,6 +38,7 @@ interface AppGraph :
     SettingsUseCaseProviders,
     ConversationToolsUseCaseProviders,
     ConversationStyleUseCaseProviders,
+    RetentionUseCaseProviders,
     SearchBackupUseCaseProviders,
     StarredUseCaseProviders,
     SecurityUseCaseProviders,
@@ -87,6 +89,9 @@ interface AppGraph :
 
     /** Приём MMS: разбор WAP-push и загрузка через системный MmsService. */
     val mmsRepository: MmsRepository
+
+    /** Очистка сообщений по сроку хранения и старых кодов подтверждения. */
+    val retentionCleaner: RetentionCleaner
 
     /** Отправка MMS: результат из системного MmsService и повтор по будильнику. */
     val mmsSender: MmsSender

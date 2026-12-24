@@ -228,6 +228,9 @@
                 <data android:scheme="mmsto" />
             </intent-filter>
         </service>
+            <receiver
+            android:name=".presentation.retention.RetentionReceiver"
+            android:exported="false" />
     </application>
 
 </manifest>

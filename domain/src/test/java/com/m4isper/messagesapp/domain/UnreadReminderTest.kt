@@ -36,6 +36,10 @@ class UnreadReminderTest {
         }
 
         override suspend fun setChatTextSize(size: com.m4isper.messagesapp.domain.model.ChatTextSize) = Unit
+
+        override suspend fun setRetentionDays(days: Int) = Unit
+
+        override suspend fun setAutoDeleteOtp(enabled: Boolean) = Unit
     }
 
     @Test

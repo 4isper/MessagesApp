@@ -462,6 +462,14 @@ class FakeSettingsStore : SettingsStore {
     override suspend fun setChatTextSize(size: ChatTextSize) {
         state.value = state.value.copy(chatTextSize = size)
     }
+
+    override suspend fun setRetentionDays(days: Int) {
+        state.value = state.value.copy(retentionDays = days)
+    }
+
+    override suspend fun setAutoDeleteOtp(enabled: Boolean) {
+        state.value = state.value.copy(autoDeleteOtp = enabled)
+    }
 }
 
 class FakeSecurityStore : SecurityStore {

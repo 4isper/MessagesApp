@@ -16,6 +16,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.AutoDelete
 import androidx.compose.material.icons.filled.Block
 import androidx.compose.material.icons.filled.ColorLens
 import androidx.compose.material.icons.filled.FileDownload
@@ -28,6 +29,7 @@ import androidx.compose.material.icons.filled.Lock
 import androidx.compose.material.icons.filled.Notifications
 import androidx.compose.material.icons.filled.NotificationsOff
 import androidx.compose.material.icons.filled.Palette
+import androidx.compose.material.icons.filled.Password
 import androidx.compose.material.icons.filled.Quickreply
 import androidx.compose.material.icons.filled.Report
 import androidx.compose.material.icons.filled.Schedule
@@ -64,11 +66,13 @@ import com.m4isper.messagesapp.domain.model.AppSecurity
 import com.m4isper.messagesapp.domain.model.AppSettings
 import com.m4isper.messagesapp.domain.model.ChatTextSize
 import com.m4isper.messagesapp.domain.model.LockTimeout
+import com.m4isper.messagesapp.domain.model.Retention
 import com.m4isper.messagesapp.domain.model.SimInfo
 import com.m4isper.messagesapp.domain.model.ThemeMode
 import com.m4isper.messagesapp.domain.model.UnreadReminder
 import com.m4isper.messagesapp.domain.sim.resolveSimChoice
 import com.m4isper.messagesapp.presentation.incoming.IncomingSmsNotifier
+import com.m4isper.messagesapp.presentation.retention.RetentionReceiver
 import com.m4isper.messagesapp.presentation.security.AppLockDialog
 import com.m4isper.messagesapp.presentation.security.ChangePinDialog
 import com.m4isper.messagesapp.presentation.security.biometricsAvailable
@@ -99,6 +103,7 @@ private enum class SettingsSheet {
     REMINDER,
     LOCK_TIMEOUT,
     CHAT_TEXT_SIZE,
+    RETENTION,
 }
 
 /**
@@ -328,6 +333,28 @@ fun SettingsScreen(
                         testTag = "settings_spam",
                     )
                 }
+                SettingsSection(title = stringResource(R.string.settings_section_storage)) {
+                    SettingsChoiceRow(
+                        icon = Icons.Filled.AutoDelete,
+                        title = stringResource(R.string.settings_retention_title),
+                        value =
+                            if (settings.retentionDays <= 0) {
+                                stringResource(R.string.settings_retention_off)
+                            } else {
+                                stringResource(R.string.settings_retention_days, settings.retentionDays)
+                            },
+                        onClick = { openSheet = SettingsSheet.RETENTION },
+                        testTag = "settings_retention",
+                    )
+                    SettingsSwitch(
+                        icon = Icons.Filled.Password,
+                        label = stringResource(R.string.settings_auto_delete_otp_title),
+                        description = stringResource(R.string.settings_auto_delete_otp_summary),
+                        checked = settings.autoDeleteOtp,
+                        onCheckedChange = viewModel::setAutoDeleteOtp,
+                        testTag = "settings_auto_delete_otp",
+                    )
+                }
                 if (uiState.sims.size > 1) {
                     SettingsSection(title = stringResource(R.string.settings_section_default_sim)) {
                         SettingsChoiceRow(
@@ -508,6 +535,7 @@ private fun SettingsSheetHost(
     onDismiss: () -> Unit,
     viewModel: SettingsViewModel,
 ) {
+    val context = LocalContext.current
     when (sheet) {
         null -> Unit
         SettingsSheet.THEME ->
@@ -559,6 +587,29 @@ private fun SettingsSheetHost(
                 selected = security.lockTimeoutSeconds,
                 onSelect = {
                     viewModel.setLockTimeout(it)
+                    onDismiss()
+                },
+                onDismiss = onDismiss,
+            )
+        SettingsSheet.RETENTION ->
+            SettingsChoiceSheet(
+                title = stringResource(R.string.settings_retention_title),
+                options =
+                    Retention.DAY_OPTIONS.map { days ->
+                        SettingsChoice(
+                            days,
+                            if (days <= 0) {
+                                stringResource(R.string.settings_retention_off)
+                            } else {
+                                stringResource(R.string.settings_retention_days, days)
+                            },
+                            "retention_$days",
+                        )
+                    },
+                selected = settings.retentionDays,
+                onSelect = {
+                    viewModel.setRetentionDays(it)
+                    RetentionReceiver.cleanNow(context)
                     onDismiss()
                 },
                 onDismiss = onDismiss,

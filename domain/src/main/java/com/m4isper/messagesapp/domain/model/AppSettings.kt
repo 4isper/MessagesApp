@@ -35,4 +35,8 @@ data class AppSettings(
     val unreadReminderMinutes: Int = UnreadReminder.DEFAULT_MINUTES,
     /** Размер текста сообщений в чате. */
     val chatTextSize: ChatTextSize = ChatTextSize.NORMAL,
+    /** Срок хранения сообщений в днях; 0 — бессрочно. */
+    val retentionDays: Int = Retention.OFF,
+    /** Автоматически удалять входящие SMS с кодами подтверждения старше суток. */
+    val autoDeleteOtp: Boolean = false,
 )

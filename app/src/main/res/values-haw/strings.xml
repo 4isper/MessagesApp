@@ -362,4 +362,10 @@ Kāpae ʻia (MMS a i ʻole kūpono ʻole): %3$d
     <string name="chat_sound_reset">Reset to default</string>
     <string name="chat_vibration_title">Vibration</string>
     <string name="chat_sound_custom">Custom sound</string>
+    <string name="settings_section_storage">Storage</string>
+    <string name="settings_retention_title">Keep messages</string>
+    <string name="settings_retention_off">Forever</string>
+    <string name="settings_retention_days">%1$d days</string>
+    <string name="settings_auto_delete_otp_title">Delete codes after 24 hours</string>
+    <string name="settings_auto_delete_otp_summary">Incoming SMS with a verification code are removed automatically.</string>
 </resources>

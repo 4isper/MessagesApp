@@ -3,6 +3,7 @@ package com.m4isper.messagesapp.data.settings
 import android.content.Context
 import com.m4isper.messagesapp.domain.model.AppSettings
 import com.m4isper.messagesapp.domain.model.ChatTextSize
+import com.m4isper.messagesapp.domain.model.Retention
 import com.m4isper.messagesapp.domain.model.SwipeAction
 import com.m4isper.messagesapp.domain.model.ThemeMode
 import com.m4isper.messagesapp.domain.model.UnreadReminder
@@ -19,6 +20,7 @@ import kotlinx.coroutines.flow.MutableStateFlow
  * Состояние читается синхронно при создании и обновляется сразу после записи,
  * чтобы тема и переключатели не ждали диск.
  */
+@Suppress("TooManyFunctions") // Осознанно: один стор на все локальные настройки.
 @Inject
 @SingleIn(AppScope::class)
 @ContributesBinding(AppScope::class)
@@ -66,6 +68,14 @@ class SharedPrefsSettingsStore(
         update { it.copy(chatTextSize = size) }
     }
 
+    override suspend fun setRetentionDays(days: Int) {
+        update { it.copy(retentionDays = Retention.normalizeDays(days)) }
+    }
+
+    override suspend fun setAutoDeleteOtp(enabled: Boolean) {
+        update { it.copy(autoDeleteOtp = enabled) }
+    }
+
     private fun update(transform: (AppSettings) -> AppSettings) {
         val current = state.value
         val next = transform(current)
@@ -81,6 +91,8 @@ class SharedPrefsSettingsStore(
                 .putString(KEY_SWIPE_END, next.swipeEndAction.name)
                 .putInt(KEY_UNREAD_REMINDER_MINUTES, next.unreadReminderMinutes)
                 .putString(KEY_CHAT_TEXT_SIZE, next.chatTextSize.name)
+                .putInt(KEY_RETENTION_DAYS, next.retentionDays)
+                .putBoolean(KEY_AUTO_DELETE_OTP, next.autoDeleteOtp)
         val simId = next.defaultSimId
         if (simId == null) editor.remove(KEY_DEFAULT_SIM) else editor.putInt(KEY_DEFAULT_SIM, simId)
         editor.apply()
@@ -100,6 +112,8 @@ private fun read(prefs: android.content.SharedPreferences): AppSettings =
         unreadReminderMinutes =
             UnreadReminder.normalize(prefs.getInt(KEY_UNREAD_REMINDER_MINUTES, UnreadReminder.DEFAULT_MINUTES)),
         chatTextSize = readEnum(prefs, KEY_CHAT_TEXT_SIZE, ChatTextSize.NORMAL),
+        retentionDays = Retention.normalizeDays(prefs.getInt(KEY_RETENTION_DAYS, Retention.OFF)),
+        autoDeleteOtp = prefs.getBoolean(KEY_AUTO_DELETE_OTP, false),
     )
 
 /** Неизвестное значение (старая версия, правка вручную) откатывается к умолчанию. */
@@ -122,4 +136,6 @@ private const val KEY_SWIPE_START = "swipe_start_action"
 private const val KEY_SWIPE_END = "swipe_end_action"
 private const val KEY_UNREAD_REMINDER_MINUTES = "unread_reminder_minutes"
 private const val KEY_CHAT_TEXT_SIZE = "chat_text_size"
+private const val KEY_RETENTION_DAYS = "retention_days"
+private const val KEY_AUTO_DELETE_OTP = "auto_delete_otp"
 private const val NO_SIM = -1
