@@ -16,11 +16,12 @@ import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 
-/** Состояние витрины «Медиа и файлы»: вложения всех чатов и выбранный фильтр. */
+/** Состояние витрины «Медиа и файлы»: вложения всех чатов, фильтр типа и период. */
 data class MediaUiState(
     val loading: Boolean = true,
     val items: List<MediaEntry> = emptyList(),
     val filter: MediaFilter = MediaFilter.ALL,
+    val period: MediaPeriod = MediaPeriod.ALL,
 )
 
 /** Вложения MMS всех чатов с названиями переписок; фильтр применяется на экране. */
@@ -33,15 +34,16 @@ class MediaViewModel(
 ) : ViewModel() {
     private val loaded = MutableStateFlow<List<MediaItem>?>(null)
     private val filter = MutableStateFlow(MediaFilter.ALL)
+    private val period = MutableStateFlow(MediaPeriod.ALL)
 
     init {
         refresh()
     }
 
     val uiState: StateFlow<MediaUiState> =
-        combine(loaded, observeConversations(), filter) { items, conversations, activeFilter ->
+        combine(loaded, observeConversations(), filter, period) { items, conversations, activeFilter, activePeriod ->
             if (items == null) {
-                MediaUiState(loading = true, filter = activeFilter)
+                MediaUiState(loading = true, filter = activeFilter, period = activePeriod)
             } else {
                 val titles =
                     (
@@ -56,6 +58,7 @@ class MediaViewModel(
                     loading = false,
                     items = items.map { item -> MediaEntry(item = item, chatTitle = titles[item.threadId].orEmpty()) },
                     filter = activeFilter,
+                    period = activePeriod,
                 )
             }
         }.stateIn(
@@ -73,6 +76,10 @@ class MediaViewModel(
 
     fun setFilter(value: MediaFilter) {
         filter.value = value
+    }
+
+    fun setPeriod(value: MediaPeriod) {
+        period.value = value
     }
 
     private companion object {

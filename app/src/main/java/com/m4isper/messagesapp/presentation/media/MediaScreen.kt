@@ -83,7 +83,10 @@ fun MediaScreen(
     val timePattern = rememberTimePattern()
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
     var viewerPartId by remember { mutableStateOf<Long?>(null) }
-    val visible = remember(uiState.items, uiState.filter) { filterMedia(uiState.items, uiState.filter) }
+    val visible =
+        remember(uiState.items, uiState.filter, uiState.period) {
+            filterMedia(uiState.items, uiState.filter, uiState.period, System.currentTimeMillis())
+        }
     val images =
         remember(uiState.items) {
             uiState.items.map { entry -> entry.item.attachment }.filter { attachment -> attachment.isImage }
@@ -106,6 +109,10 @@ fun MediaScreen(
                     selected = uiState.filter,
                     onSelect = viewModel::setFilter,
                 )
+                MediaPeriodRow(
+                    selected = uiState.period,
+                    onSelect = viewModel::setPeriod,
+                )
                 when {
                     uiState.loading -> ListSkeleton()
                     uiState.items.isEmpty() -> MediaEmptyState()
@@ -114,7 +121,10 @@ fun MediaScreen(
                             icon = Icons.Filled.SearchOff,
                             title = stringResource(R.string.media_filter_empty),
                             primaryLabel = stringResource(R.string.conversations_filter_reset),
-                            onPrimaryClick = { viewModel.setFilter(MediaFilter.ALL) },
+                            onPrimaryClick = {
+                                viewModel.setFilter(MediaFilter.ALL)
+                                viewModel.setPeriod(MediaPeriod.ALL)
+                            },
                         )
                     else ->
                         LazyColumn(
@@ -170,6 +180,31 @@ private fun MediaFilterRow(
                 onClick = { onSelect(filter) },
                 label = { Text(stringResource(filter.labelRes)) },
                 modifier = Modifier.testTag("media_filter_${filter.name.lowercase()}"),
+            )
+        }
+    }
+}
+
+@Composable
+private fun MediaPeriodRow(
+    selected: MediaPeriod,
+    onSelect: (MediaPeriod) -> Unit,
+) {
+    val spacing = LocalSpacing.current
+    Row(
+        modifier =
+            Modifier
+                .fillMaxWidth()
+                .horizontalScroll(rememberScrollState())
+                .padding(horizontal = spacing.m, vertical = spacing.xs),
+        horizontalArrangement = Arrangement.spacedBy(spacing.s),
+    ) {
+        MediaPeriod.entries.forEach { period ->
+            FilterChip(
+                selected = period == selected,
+                onClick = { onSelect(period) },
+                label = { Text(stringResource(period.labelRes)) },
+                modifier = Modifier.testTag("media_period_${period.name.lowercase()}"),
             )
         }
     }
@@ -338,6 +373,16 @@ private val MediaFilter.labelRes: Int
             MediaFilter.IMAGES -> R.string.media_filter_photos
             MediaFilter.AUDIO -> R.string.media_filter_audio
             MediaFilter.FILES -> R.string.media_filter_files
+        }
+
+private val MediaPeriod.labelRes: Int
+    get() =
+        when (this) {
+            MediaPeriod.ALL -> R.string.media_period_all
+            MediaPeriod.DAY -> R.string.media_period_day
+            MediaPeriod.WEEK -> R.string.media_period_week
+            MediaPeriod.MONTH -> R.string.media_period_month
+            MediaPeriod.YEAR -> R.string.media_period_year
         }
 
 private val THUMB_SIZE = 56.dp
