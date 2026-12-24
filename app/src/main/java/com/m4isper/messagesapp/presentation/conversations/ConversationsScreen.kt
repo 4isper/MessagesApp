@@ -50,6 +50,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.lifecycle.compose.LifecycleResumeEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.m4isper.messagesapp.R
+import com.m4isper.messagesapp.domain.conversations.ConversationFilter
 import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.domain.model.SearchMessageHit
 import com.m4isper.messagesapp.presentation.common.Loadable
@@ -59,6 +60,7 @@ import com.m4isper.messagesapp.presentation.common.permissions.openAppSettings
 import com.m4isper.messagesapp.presentation.common.permissions.smsPermissionsToRequest
 import com.m4isper.messagesapp.presentation.common.sms.defaultSmsRoleIntent
 import com.m4isper.messagesapp.presentation.common.sms.isDefaultSmsApp
+import com.m4isper.messagesapp.presentation.conversations.components.ConversationFilterRow
 import com.m4isper.messagesapp.presentation.conversations.components.ConversationList
 import com.m4isper.messagesapp.presentation.conversations.components.ConversationSearchResults
 import com.m4isper.messagesapp.presentation.conversations.components.ConversationsSelectionTopBar
@@ -213,6 +215,7 @@ fun ConversationsScreen(
         onOpenBlocked = onOpenBlocked,
         onOpenStarred = onOpenStarred,
         onOpenSettings = onOpenSettings,
+        onFilterChange = viewModel::setFilter,
         modifier = modifier,
     )
 
@@ -362,6 +365,7 @@ private fun ConversationsScaffold(
     onOpenBlocked: () -> Unit,
     onOpenStarred: () -> Unit,
     onOpenSettings: () -> Unit,
+    onFilterChange: (ConversationFilter) -> Unit,
     modifier: Modifier = Modifier,
 ) {
     val spacing = LocalSpacing.current
@@ -456,6 +460,17 @@ private fun ConversationsScaffold(
                             .padding(top = spacing.xs),
                 )
             }
+            val activeContent = (uiState.content as? Loadable.Content)?.data?.active
+            val showFilters =
+                !searchMode &&
+                    uiState.content is Loadable.Content &&
+                    (!activeContent.isNullOrEmpty() || uiState.filter != ConversationFilter.ALL)
+            if (showFilters) {
+                ConversationFilterRow(
+                    selected = uiState.filter,
+                    onSelect = onFilterChange,
+                )
+            }
             Box(modifier = Modifier.fillMaxSize()) {
                 when (val content = uiState.content) {
                     Loadable.Loading -> ListSkeleton()
@@ -498,6 +513,13 @@ private fun ConversationsScaffold(
                                     onTogglePin = onTogglePinRequest,
                                     onToggleMute = onToggleMuteRequest,
                                     bottomPadding = innerPadding.calculateBottomPadding() + spacing.fabClearance,
+                                )
+                            content.data.active.isEmpty() && uiState.filter != ConversationFilter.ALL ->
+                                EmptyState(
+                                    icon = Icons.Filled.SearchOff,
+                                    title = stringResource(R.string.conversations_filter_empty),
+                                    primaryLabel = stringResource(R.string.conversations_filter_reset),
+                                    onPrimaryClick = { onFilterChange(ConversationFilter.ALL) },
                                 )
                             content.data.active.isEmpty() ->
                                 ConversationsEmptyState(query = "", onClearSearch = onSearchClose)

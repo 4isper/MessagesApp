@@ -664,6 +664,26 @@ class ChatViewModelTest {
         }
 
     @Test
+    fun `opening chat remembers the first unread and marks the thread read`() =
+        runTest {
+            val readIncoming = message(1, MessageStatus.RECEIVED, outgoing = false)
+            val unreadIncoming = message(2, MessageStatus.RECEIVED, outgoing = false).copy(isRead = false)
+            val unreadLater = message(3, MessageStatus.RECEIVED, outgoing = false).copy(isRead = false)
+            messages.setMessages(7L, listOf(readIncoming, unreadIncoming, unreadLater))
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            viewModel.open(threadId = 7L, address = "+79990001122", title = "Контакт", contactId = null)
+            advanceUntilIdle()
+
+            assertEquals("sms-2", viewModel.uiState.value.firstUnreadKey)
+            assertEquals(listOf(7L), conversations.readCalls)
+
+            viewModel.open(threadId = 8L, address = "+79990003344", title = "Другой", contactId = null)
+            advanceUntilIdle()
+            assertNull(viewModel.uiState.value.firstUnreadKey)
+        }
+
+    @Test
     fun `reply prefixes the quoted original and clears after send`() =
         runTest {
             val original =

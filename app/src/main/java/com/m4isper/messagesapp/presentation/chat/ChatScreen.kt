@@ -52,6 +52,7 @@ import androidx.compose.material.icons.filled.Refresh
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.outlined.Schedule
 import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.ExtendedFloatingActionButton
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
@@ -411,6 +412,7 @@ fun ChatScreen(
                         onDetails = { detailMessage = it },
                         starredKeys = uiState.starredKeys,
                         onToggleStar = viewModel::toggleStarred,
+                        firstUnreadKey = uiState.firstUnreadKey,
                     )
                 }
             }
@@ -585,6 +587,7 @@ private fun ChatContent(
     onDetails: (Message) -> Unit,
     starredKeys: Set<String>,
     onToggleStar: (Message) -> Unit,
+    firstUnreadKey: String?,
 ) {
     when (content) {
         Loadable.Loading -> ChatBubblesSkeleton()
@@ -624,6 +627,7 @@ private fun ChatContent(
                 onDetails = onDetails,
                 starredKeys = starredKeys,
                 onToggleStar = onToggleStar,
+                firstUnreadKey = firstUnreadKey,
             )
     }
 }
@@ -1067,6 +1071,7 @@ private fun ChatTimelineList(
     onDetails: (Message) -> Unit,
     starredKeys: Set<String>,
     onToggleStar: (Message) -> Unit,
+    firstUnreadKey: String?,
 ) {
     val spacing = LocalSpacing.current
     val zone = remember { ZoneId.systemDefault() }
@@ -1091,6 +1096,10 @@ private fun ChatTimelineList(
     var selectingKey by remember(threadId) { mutableStateOf<String?>(null) }
     var pendingAnchorKey by remember(threadId) { mutableStateOf<String?>(null) }
     var pendingAnchorOffset by remember(threadId) { mutableStateOf(0) }
+    var pendingUnreadJump by remember(threadId) { mutableStateOf(false) }
+    var unreadJumped by remember(threadId) { mutableStateOf(false) }
+    val unreadLabel = stringResource(R.string.chat_unread_divider)
+    val jumpToUnreadLabel = stringResource(R.string.chat_jump_to_unread)
 
     LaunchedEffect(timeline.size, threadId) {
         if (timeline.isEmpty()) {
@@ -1156,6 +1165,20 @@ private fun ChatTimelineList(
             listState.animateScrollToItem(index + extra)
         }
     }
+    // Переход к первому непрочитанному: при необходимости догружаем окно и прокручиваем к нему.
+    LaunchedEffect(pendingUnreadJump, timeline.size) {
+        if (!pendingUnreadJump) return@LaunchedEffect
+        val index =
+            timeline.indexOfFirst { item ->
+                item is ChatTimelineItem.Bubble && item.message.stableKey == firstUnreadKey
+            }
+        if (index >= 0) {
+            val extra = if (visibleMessages.size < messages.size) 1 else 0
+            listState.animateScrollToItem(index + extra)
+            pendingUnreadJump = false
+            unreadJumped = true
+        }
+    }
     // Пользователь сам докрутил до низа — кнопка «к последним» больше не нужна.
     LaunchedEffect(listState) {
         snapshotFlow { !listState.canScrollForward }.collect { atEnd ->
@@ -1206,32 +1229,51 @@ private fun ChatTimelineList(
                     is ChatTimelineItem.Bubble -> {
                         val message = item.message
                         val key = message.stableKey
-                        MessageBubble(
-                            message = message,
-                            showSender = showGroupSenders,
-                            selecting = selectingKey == key,
-                            hasSelection = selectingKey != null,
-                            onSelect = { selectingKey = key },
-                            onExitSelection = { selectingKey = null },
-                            onRetry = { onRetry(message) },
-                            onCopy = { onCopy(message) },
-                            onShare = { onShare(message) },
-                            onForward = { onForward(message) },
-                            onReply = { onReply(message) },
-                            onDetails = { onDetails(message) },
-                            onCopyOtp = onCopyOtp,
-                            onDelete = { onDelete(message) },
-                            starred = key in starredKeys,
-                            onToggleStar = { onToggleStar(message) },
-                            highlightQuery = highlightQuery,
-                            batchSelectionMode = batchSelectionMode,
-                            batchSelected = key in selectedKeys,
-                            onToggleBatchSelect = { onToggleSelected(key) },
-                            modifier = Modifier.padding(vertical = spacing.xs),
-                        )
+                        Column {
+                            if (key == firstUnreadKey) UnreadDivider(text = unreadLabel)
+                            MessageBubble(
+                                message = message,
+                                showSender = showGroupSenders,
+                                selecting = selectingKey == key,
+                                hasSelection = selectingKey != null,
+                                onSelect = { selectingKey = key },
+                                onExitSelection = { selectingKey = null },
+                                onRetry = { onRetry(message) },
+                                onCopy = { onCopy(message) },
+                                onShare = { onShare(message) },
+                                onForward = { onForward(message) },
+                                onReply = { onReply(message) },
+                                onDetails = { onDetails(message) },
+                                onCopyOtp = onCopyOtp,
+                                onDelete = { onDelete(message) },
+                                starred = key in starredKeys,
+                                onToggleStar = { onToggleStar(message) },
+                                highlightQuery = highlightQuery,
+                                batchSelectionMode = batchSelectionMode,
+                                batchSelected = key in selectedKeys,
+                                onToggleBatchSelect = { onToggleSelected(key) },
+                                modifier = Modifier.padding(vertical = spacing.xs),
+                            )
+                        }
                     }
                 }
             }
+        }
+        if (firstUnreadKey != null && !unreadJumped && !batchSelectionMode) {
+            ExtendedFloatingActionButton(
+                onClick = {
+                    val unreadIndex = messages.indexOfFirst { message -> message.stableKey == firstUnreadKey }
+                    if (unreadIndex >= 0) visibleCount = messages.size
+                    pendingUnreadJump = true
+                },
+                icon = { Icon(imageVector = Icons.Filled.MarkChatUnread, contentDescription = null) },
+                text = { Text(jumpToUnreadLabel) },
+                modifier =
+                    Modifier
+                        .align(Alignment.BottomCenter)
+                        .padding(bottom = spacing.s)
+                        .testTag("chat_jump_to_unread"),
+            )
         }
         AnimatedVisibility(
             visible = unseenNew,

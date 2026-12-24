@@ -74,6 +74,47 @@ private data class ChatTarget(
     val extraAddresses: List<String> = emptyList(),
 )
 
+/**
+ * Запоминает первое непрочитанное входящее при открытии чата, пока провайдер
+ * ещё не снял флаг прочтения, и только затем отмечает ветку прочитанной.
+ */
+private class ChatUnreadTracker {
+    val firstUnreadKey = MutableStateFlow<String?>(null)
+    private var pendingThreadId: Long? = null
+    private var readRequested = false
+
+    fun onOpen(threadId: Long?) {
+        firstUnreadKey.value = null
+        pendingThreadId = threadId
+        readRequested = threadId != null
+    }
+
+    fun onMessages(
+        threadId: Long?,
+        messages: List<Message>,
+        markRead: (Long) -> Unit,
+    ) {
+        if (threadId == null || pendingThreadId != threadId) return
+        firstUnreadKey.value = messages.firstOrNull { !it.isOutgoing && !it.isRead }?.stableKey
+        pendingThreadId = null
+        if (readRequested) {
+            readRequested = false
+            markRead(threadId)
+        }
+    }
+
+    fun requestMarkRead(
+        threadId: Long,
+        markRead: (Long) -> Unit,
+    ) {
+        if (pendingThreadId == threadId) {
+            readRequested = true
+        } else {
+            markRead(threadId)
+        }
+    }
+}
+
 /** Сообщение, на которое отвечает пользователь: цель ответа и сборка текста с цитатой. */
 private class ChatReplyState {
     val target = MutableStateFlow<Message?>(null)
@@ -95,6 +136,7 @@ private data class ChatExtras(
     val templates: List<String>,
     val scheduled: List<ScheduledMessage>,
     val replyTo: Message?,
+    val firstUnreadKey: String?,
 )
 
 /** Приводит параметры открытия чата к каноническому виду: без пустых адресов и дублей. */
@@ -189,6 +231,8 @@ data class ChatUiState(
     val starredKeys: Set<String> = emptySet(),
     /** Сообщение, на которое пользователь отвечает цитатой; `null` — обычный ввод. */
     val replyTo: Message? = null,
+    /** Ключ первого непрочитанного входящего на момент открытия чата. */
+    val firstUnreadKey: String? = null,
 )
 
 @OptIn(ExperimentalCoroutinesApi::class)
@@ -232,6 +276,7 @@ class ChatViewModel(
     private val templates = MutableStateFlow<List<String>>(emptyList())
     private val scheduled = MutableStateFlow<List<ScheduledMessage>>(emptyList())
     private val reply = ChatReplyState()
+    private val unread = ChatUnreadTracker()
     private val starred = ChatStarredState(viewModelScope, observeStarredKeys, setMessageStarred)
     private val scheduledDrafts =
         ChatScheduledDraft(
@@ -269,8 +314,13 @@ class ChatViewModel(
     init {
         viewModelScope.launch {
             messages.collect { content ->
-                if (content is Loadable.Content) {
-                    failureTracker.track(content.data) { message -> event.value = ChatEvent.Failed(message) }
+                when (content) {
+                    is Loadable.Content -> {
+                        failureTracker.track(content.data) { message -> event.value = ChatEvent.Failed(message) }
+                        unread.onMessages(target.value?.threadId, content.data, ::markRead)
+                    }
+                    Loadable.Empty -> unread.onMessages(target.value?.threadId, emptyList(), ::markRead)
+                    else -> Unit
                 }
             }
         }
@@ -356,8 +406,9 @@ class ChatViewModel(
                 templates,
                 scheduled,
                 reply.target,
-            ) { targets, templateList, scheduledList, replyTarget ->
-                ChatExtras(targets, templateList, scheduledList, replyTarget)
+                unread.firstUnreadKey,
+            ) { targets, templateList, scheduledList, replyTarget, unreadKey ->
+                ChatExtras(targets, templateList, scheduledList, replyTarget, unreadKey)
             },
         ) { state, extras ->
             state.copy(
@@ -365,6 +416,7 @@ class ChatViewModel(
                 templates = extras.templates,
                 scheduled = extras.scheduled,
                 replyTo = extras.replyTo,
+                firstUnreadKey = extras.firstUnreadKey,
             )
         }.stateIn(
             scope = viewModelScope,
@@ -390,13 +442,13 @@ class ChatViewModel(
             applyPrefill(next, prefill)
             return
         }
+        unread.onOpen(next.threadId)
         target.value = next
         event.value = null
         reply.cancel()
         composerDraft.clearAll()
         chosenSimId.value = null
         primeTarget(next, prefill)
-        next.threadId?.let(::markRead)
     }
 
     /** Поднимает черновик (с пересылкой) и выбор SIM для только что открытого диалога. */
@@ -623,7 +675,8 @@ class ChatViewModel(
 
     /** Отмечает ветку прочитанной; вызывается, когда переписка показана на экране. */
     fun markRead() {
-        target.value?.threadId?.let(::markRead)
+        val threadId = target.value?.threadId ?: return
+        unread.requestMarkRead(threadId, ::markRead)
     }
 
     fun refresh() {

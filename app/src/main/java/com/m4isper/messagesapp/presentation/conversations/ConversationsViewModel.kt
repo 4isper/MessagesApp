@@ -2,6 +2,8 @@ package com.m4isper.messagesapp.presentation.conversations
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.m4isper.messagesapp.domain.conversations.ConversationFilter
+import com.m4isper.messagesapp.domain.conversations.applyConversationFilter
 import com.m4isper.messagesapp.domain.conversations.filterConversations
 import com.m4isper.messagesapp.domain.conversations.withDraftSnippets
 import com.m4isper.messagesapp.domain.model.ConversationList
@@ -68,6 +70,8 @@ data class ConversationsUiState(
     val searchHits: List<SearchMessageHit> = emptyList(),
     /** Контакты с номерами для пикера в листе нового сообщения. */
     val contacts: List<PhoneContact> = emptyList(),
+    /** Активный быстрый фильтр списка. */
+    val filter: ConversationFilter = ConversationFilter.ALL,
 )
 
 @OptIn(ExperimentalCoroutinesApi::class)
@@ -90,6 +94,7 @@ class ConversationsViewModel(
     private val loadPhoneContacts: LoadPhoneContactsUseCase,
 ) : ViewModel() {
     private val contacts = MutableStateFlow<List<PhoneContact>>(emptyList())
+    private val filter = MutableStateFlow(ConversationFilter.ALL)
     private val searchHits = MutableStateFlow<List<SearchMessageHit>>(emptyList())
     private var searchJob: Job? = null
     private val query = MutableStateFlow("")
@@ -113,11 +118,12 @@ class ConversationsViewModel(
     val uiState: StateFlow<ConversationsUiState> =
         combine(
             conversations,
-            query,
+            combine(query, filter) { text, activeFilter -> text to activeFilter },
             event,
             pendingDelete.window,
             observeDrafts(),
-        ) { content, currentQuery, pendingEvent, window, drafts ->
+        ) { content, queryAndFilter, pendingEvent, window, drafts ->
+            val (currentQuery, currentFilter) = queryAndFilter
             // Удаляемый диалог скрыт, пока открыто окно отмены: провайдер ещё не тронут.
             val pendingIds = window?.threadIds.orEmpty()
             val filtered =
@@ -126,9 +132,12 @@ class ConversationsViewModel(
                         Loadable.Content(
                             content.data.copy(
                                 active =
-                                    filterConversations(
-                                        content.data.active.filterNot { it.threadId in pendingIds },
-                                        currentQuery,
+                                    applyConversationFilter(
+                                        filterConversations(
+                                            content.data.active.filterNot { it.threadId in pendingIds },
+                                            currentQuery,
+                                        ),
+                                        currentFilter,
                                     ).withDraftSnippets(drafts),
                                 archived = content.data.archived.filterNot { it.threadId in pendingIds },
                             ),
@@ -140,6 +149,7 @@ class ConversationsViewModel(
                 content = filtered,
                 event = pendingEvent,
                 deleteWindow = window,
+                filter = currentFilter,
             )
         }.combine(searchHits) { state, hits -> state.copy(searchHits = hits) }
             .combine(contacts) { state, list -> state.copy(contacts = list) }
@@ -154,6 +164,11 @@ class ConversationsViewModel(
         viewModelScope.launch {
             contacts.value = runCatching { loadPhoneContacts() }.getOrDefault(emptyList())
         }
+    }
+
+    /** Переключает быстрый фильтр списка диалогов. */
+    fun setFilter(value: ConversationFilter) {
+        filter.value = value
     }
 
     fun onQueryChange(value: String) {
