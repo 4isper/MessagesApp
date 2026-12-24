@@ -39,6 +39,7 @@ object IncomingSmsNotifier {
     const val EXTRA_COPY_CODE = "com.m4isper.messagesapp.extra.COPY_CODE"
     const val KEY_REPLY_TEXT = "com.m4isper.messagesapp.extra.REPLY_TEXT"
     private const val COPY_CODE_REQUEST_OFFSET = 200_000
+    private const val BUBBLE_REQUEST_OFFSET = 100_000
 
     fun ensureChannel(context: Context) {
         val ui = context.withAppLanguage()
@@ -175,7 +176,7 @@ object IncomingSmsNotifier {
             builder.addAction(copyCodeAction(context, threadId, otpCode))
         }
         if (!muted && !hideContent) {
-            applyBubble(builder, context, threadId, address, title, contactId, content)
+            applyBubble(builder, context, threadId, address, title, contactId)
         }
         return builder
     }
@@ -188,12 +189,15 @@ object IncomingSmsNotifier {
         address: String,
         title: String,
         contactId: Long?,
-        content: PendingIntent,
     ) {
         val shortcutId = ConversationShortcuts.publishChatShortcut(context, threadId, address, title, contactId)
+        // Система требует изменяемый PendingIntent для пузыря: она дописывает в него
+        // свои данные при разворачивании. Для обычного тапа остаётся неизменяемый.
+        val bubbleIntent =
+            chatPendingIntent(context, threadId, address, title, contactId, BUBBLE_REQUEST_OFFSET, mutable = true)
         val bubble =
             NotificationCompat.BubbleMetadata
-                .Builder(content, IconCompat.createWithResource(context, R.drawable.ic_shortcut_message))
+                .Builder(bubbleIntent, IconCompat.createWithResource(context, R.drawable.ic_shortcut_message))
                 .setDesiredHeight(BUBBLE_HEIGHT_DP)
                 .setAutoExpandBubble(false)
                 .build()
@@ -254,6 +258,17 @@ object IncomingSmsNotifier {
         address: String,
         title: String,
         contactId: Long?,
+    ): PendingIntent = chatPendingIntent(context, threadId, address, title, contactId, offset = 0, mutable = false)
+
+    @Suppress("LongParameterList") // Осознанно: параметры тапа по уведомлению нужны обоим PendingIntent.
+    private fun chatPendingIntent(
+        context: Context,
+        threadId: Long,
+        address: String,
+        title: String,
+        contactId: Long?,
+        offset: Int,
+        mutable: Boolean,
     ): PendingIntent {
         val tapIntent =
             Intent(context, MainActivity::class.java).apply {
@@ -263,11 +278,17 @@ object IncomingSmsNotifier {
                 putExtra(EXTRA_TITLE, title)
                 if (contactId != null) putExtra(EXTRA_CONTACT_ID, contactId)
             }
+        val mutability =
+            when {
+                !mutable -> PendingIntent.FLAG_IMMUTABLE
+                Build.VERSION.SDK_INT >= Build.VERSION_CODES.S -> PendingIntent.FLAG_MUTABLE
+                else -> 0
+            }
         return PendingIntent.getActivity(
             context,
-            threadId.toInt(),
+            threadId.toInt() + offset,
             tapIntent,
-            PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE,
+            PendingIntent.FLAG_UPDATE_CURRENT or mutability,
         )
     }
 

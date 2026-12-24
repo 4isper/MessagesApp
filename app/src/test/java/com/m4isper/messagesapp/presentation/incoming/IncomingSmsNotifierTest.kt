@@ -2,12 +2,15 @@ package com.m4isper.messagesapp.presentation.incoming
 
 import android.Manifest
 import android.app.NotificationManager
+import android.app.PendingIntent
 import com.m4isper.messagesapp.domain.model.Message
 import com.m4isper.messagesapp.domain.model.MessageDirection
 import com.m4isper.messagesapp.domain.model.MessageStatus
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
@@ -42,6 +45,19 @@ class IncomingSmsNotifierTest {
         val notification = shadowOf(manager).allNotifications.single()
         assertNotNull(notification.bubbleMetadata)
         assertEquals("chat_5", notification.shortcutId)
+    }
+
+    @Test
+    fun `bubble intent is mutable for the system while the tap target stays immutable`() {
+        shadowOf(context).grantPermissions(Manifest.permission.POST_NOTIFICATIONS)
+
+        notify(threadId = 5L, muted = false, hideContent = false)
+
+        val notification = shadowOf(manager).allNotifications.single()
+        val bubbleIntent = requireNotNull(notification.bubbleMetadata?.intent)
+        assertTrue(shadowOf(bubbleIntent).flags and PendingIntent.FLAG_MUTABLE != 0)
+        assertFalse(shadowOf(bubbleIntent).isImmutable)
+        assertTrue(shadowOf(notification.contentIntent).isImmutable)
     }
 
     @Test
