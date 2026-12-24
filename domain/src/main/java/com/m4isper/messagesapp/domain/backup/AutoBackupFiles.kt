@@ -21,11 +21,13 @@ fun autoBackupFileName(
 fun staleAutoBackupFiles(
     fileNames: List<String>,
     keep: Int = AutoBackup.KEEP_FILES,
-): List<String> =
-    fileNames
-        .filter { name -> name.startsWith(AutoBackup.FILE_PREFIX) && name.endsWith(AutoBackup.FILE_SUFFIX) }
-        .sorted()
-        .dropLast(keep.coerceAtLeast(0))
+): List<String> = fileNames.filter(::isAutoBackupFile).sorted().dropLast(keep.coerceAtLeast(0))
+
+/** Имя самой свежей автокопии в папке (метка времени сортируется лексикографически); null — копий нет. */
+fun latestAutoBackupFile(fileNames: List<String>): String? = fileNames.filter(::isAutoBackupFile).maxOrNull()
+
+private fun isAutoBackupFile(name: String): Boolean =
+    name.startsWith(AutoBackup.FILE_PREFIX) && name.endsWith(AutoBackup.FILE_SUFFIX)
 
 /** Пора ли делать копию: интервал включён, копий ещё не было или прошёл срок. */
 fun isAutoBackupDue(

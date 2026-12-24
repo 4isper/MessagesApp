@@ -2,6 +2,7 @@ package com.m4isper.messagesapp.presentation.storage
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.m4isper.messagesapp.domain.model.AutoBackupRestoreOutcome
 import com.m4isper.messagesapp.domain.model.AutoBackupStatus
 import com.m4isper.messagesapp.domain.model.StorageUsage
 import com.m4isper.messagesapp.domain.model.ThreadStorage
@@ -11,6 +12,7 @@ import com.m4isper.messagesapp.domain.usecase.DeleteMmsAttachmentsUseCase
 import com.m4isper.messagesapp.domain.usecase.LoadStorageUsageUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveSettingsUseCase
+import com.m4isper.messagesapp.domain.usecase.RestoreLatestAutoBackupUseCase
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.ContributesIntoMap
 import dev.zacsweers.metro.Inject
@@ -49,6 +51,7 @@ class StorageViewModel(
     private val loadUsage: LoadStorageUsageUseCase,
     private val deleteAllMessages: DeleteAllMessagesUseCase,
     private val deleteMmsAttachments: DeleteMmsAttachmentsUseCase,
+    private val restoreLatestAutoBackup: RestoreLatestAutoBackupUseCase,
 ) : ViewModel() {
     private val usage = MutableStateFlow<StorageUsage?>(null)
     private val titles =
@@ -88,6 +91,13 @@ class StorageViewModel(
     suspend fun deleteAll(): Boolean = runAction { deleteAllMessages() }
 
     suspend fun deleteAttachments(): Boolean = runAction { deleteMmsAttachments() }
+
+    /** Восстанавливает сообщения из свежей автокопии в выбранной папке и обновляет сводку. */
+    suspend fun restoreLatest(password: String? = null): AutoBackupRestoreOutcome {
+        val outcome = restoreLatestAutoBackup(password)
+        if (outcome is AutoBackupRestoreOutcome.Restored) refresh()
+        return outcome
+    }
 
     private suspend fun runAction(action: suspend () -> Boolean): Boolean {
         val ok = action()

@@ -586,4 +586,9 @@
     <string name="media_period_month">Месяц</string>
     <string name="media_period_year">Год</string>
     <string name="conversations_menu_mark_all_read">Прочитать все</string>
+    <string name="storage_restore_latest_title">Восстановить из последней копии</string>
+    <string name="storage_restore_latest_summary">Загрузить сообщения из самой свежей автокопии в выбранной папке</string>
+    <string name="storage_restore_done">Восстановлено: %1$d, пропущено дублей: %2$d</string>
+    <string name="storage_restore_no_backup">В выбранной папке нет автокопии</string>
+    <string name="storage_restore_failed">Не удалось восстановить автокопию</string>
 </resources>

@@ -3,6 +3,7 @@ package com.m4isper.messagesapp.testing
 import com.m4isper.messagesapp.domain.conversations.sameAddress
 import com.m4isper.messagesapp.domain.model.AppSecurity
 import com.m4isper.messagesapp.domain.model.AppSettings
+import com.m4isper.messagesapp.domain.model.AutoBackupSnapshot
 import com.m4isper.messagesapp.domain.model.BackupMessage
 import com.m4isper.messagesapp.domain.model.ChatTextSize
 import com.m4isper.messagesapp.domain.model.ConversationFlags
@@ -591,6 +592,8 @@ class FakeSettingsStore : SettingsStore {
 class FakeAutoBackupStorage : AutoBackupStorage {
     val saves = mutableListOf<Triple<String, String, String>>()
     var result = true
+    var latest: AutoBackupSnapshot? = null
+    var latestFolder: String? = null
 
     override suspend fun save(
         folderUri: String,
@@ -599,6 +602,11 @@ class FakeAutoBackupStorage : AutoBackupStorage {
     ): Boolean {
         if (result) saves += Triple(folderUri, fileName, content)
         return result
+    }
+
+    override suspend fun readLatest(folderUri: String): AutoBackupSnapshot? {
+        latestFolder = folderUri
+        return latest
     }
 }
 

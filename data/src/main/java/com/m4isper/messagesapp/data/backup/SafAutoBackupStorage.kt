@@ -4,7 +4,9 @@ import android.content.ContentResolver
 import android.content.Context
 import android.net.Uri
 import android.provider.DocumentsContract
+import com.m4isper.messagesapp.domain.backup.latestAutoBackupFile
 import com.m4isper.messagesapp.domain.backup.staleAutoBackupFiles
+import com.m4isper.messagesapp.domain.model.AutoBackupSnapshot
 import com.m4isper.messagesapp.domain.repository.AutoBackupStorage
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.ContributesBinding
@@ -35,6 +37,24 @@ class SafAutoBackupStorage(
         withContext(Dispatchers.IO) {
             runCatching { write(folderUri, fileName, content) }.getOrDefault(false)
         }
+
+    override suspend fun readLatest(folderUri: String): AutoBackupSnapshot? =
+        withContext(Dispatchers.IO) {
+            runCatching { readLatestOrNull(folderUri) }.getOrNull()
+        }
+
+    private fun readLatestOrNull(folderUri: String): AutoBackupSnapshot? {
+        val tree = Uri.parse(folderUri)
+        val parentId = DocumentsContract.getTreeDocumentId(tree)
+        val byName = listChildren(DocumentsContract.buildChildDocumentsUriUsingTree(tree, parentId))
+        val name = latestAutoBackupFile(byName.keys.toList())
+        val documentId = name?.let(byName::get)
+        val content = documentId?.let { id -> readContent(DocumentsContract.buildDocumentUriUsingTree(tree, id)) }
+        return if (name != null && content != null) AutoBackupSnapshot(name, content) else null
+    }
+
+    private fun readContent(document: Uri): String? =
+        resolver.openInputStream(document)?.use { stream -> stream.readBytes().toString(Charsets.UTF_8) }
 
     private fun write(
         folderUri: String,

@@ -2,12 +2,16 @@ package com.m4isper.messagesapp.domain
 
 import com.m4isper.messagesapp.domain.backup.autoBackupFileName
 import com.m4isper.messagesapp.domain.backup.decryptBackup
+import com.m4isper.messagesapp.domain.backup.encryptBackup
 import com.m4isper.messagesapp.domain.backup.isAutoBackupDue
 import com.m4isper.messagesapp.domain.backup.isEncryptedBackup
+import com.m4isper.messagesapp.domain.backup.latestAutoBackupFile
 import com.m4isper.messagesapp.domain.backup.staleAutoBackupFiles
 import com.m4isper.messagesapp.domain.model.AppSettings
 import com.m4isper.messagesapp.domain.model.AutoBackup
 import com.m4isper.messagesapp.domain.model.AutoBackupOutcome
+import com.m4isper.messagesapp.domain.model.AutoBackupRestoreOutcome
+import com.m4isper.messagesapp.domain.model.AutoBackupSnapshot
 import com.m4isper.messagesapp.domain.model.BackupMessage
 import com.m4isper.messagesapp.domain.model.ChatTextSize
 import com.m4isper.messagesapp.domain.model.ConversationSummary
@@ -19,10 +23,13 @@ import com.m4isper.messagesapp.domain.model.ThemeMode
 import com.m4isper.messagesapp.domain.repository.AutoBackupStorage
 import com.m4isper.messagesapp.domain.repository.ConversationRepository
 import com.m4isper.messagesapp.domain.repository.SettingsStore
+import com.m4isper.messagesapp.domain.usecase.ImportBackupUseCase
+import com.m4isper.messagesapp.domain.usecase.RestoreLatestAutoBackupUseCase
 import com.m4isper.messagesapp.domain.usecase.RunAutoBackupUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAutoBackupFolderUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAutoBackupIntervalUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAutoBackupPasswordUseCase
+import com.m4isper.messagesapp.domain.usecase.buildBackupJson
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.emptyFlow
@@ -48,7 +55,9 @@ class AutoBackupTest {
 
     private class FakeStorage : AutoBackupStorage {
         val saves = mutableListOf<SaveCall>()
+        val readFolders = mutableListOf<String>()
         var result = true
+        var latest: AutoBackupSnapshot? = null
 
         override suspend fun save(
             folderUri: String,
@@ -57,6 +66,11 @@ class AutoBackupTest {
         ): Boolean {
             if (result) saves += SaveCall(folderUri, fileName, content)
             return result
+        }
+
+        override suspend fun readLatest(folderUri: String): AutoBackupSnapshot? {
+            readFolders += folderUri
+            return latest
         }
     }
 
@@ -130,6 +144,7 @@ class AutoBackupTest {
 
     private class FakeRepository : ConversationRepository {
         var messages: List<BackupMessage> = emptyList()
+        val imported = mutableListOf<BackupMessage>()
 
         override fun observeConversations(): Flow<List<ConversationSummary>> = emptyFlow()
 
@@ -146,8 +161,10 @@ class AutoBackupTest {
 
         override suspend fun loadMessagesForBackup(): List<BackupMessage> = messages
 
-        override suspend fun importMessages(messages: List<BackupMessage>): ImportWriteResult =
-            ImportWriteResult(messages.size, 0, 0)
+        override suspend fun importMessages(messages: List<BackupMessage>): ImportWriteResult {
+            imported += messages
+            return ImportWriteResult(messages.size, 0, 0)
+        }
 
         override suspend fun deleteConversation(threadId: Long): Boolean = true
     }
@@ -371,5 +388,127 @@ class AutoBackupTest {
 
             setFolder("  content://docs/tree/primary%3ADownload  ")
             assertEquals("content://docs/tree/primary%3ADownload", store.observeSettings().first().autoBackupFolderUri)
+        }
+
+    @Test
+    fun `latest auto backup picks the newest copy by file name`() {
+        val names =
+            listOf(
+                "messages-auto-backup-20261221-090000.json",
+                "notes.json",
+                "messages-auto-backup-20261223-090507.json",
+                "messages-backup.json",
+            )
+
+        assertEquals("messages-auto-backup-20261223-090507.json", latestAutoBackupFile(names))
+        assertEquals(null, latestAutoBackupFile(listOf("notes.json")))
+    }
+
+    @Test
+    fun `restore without a folder or copies reports no backup`() =
+        runTest {
+            val store = FakeSettingsStore()
+            val storage = FakeStorage()
+            val repository = FakeRepository()
+            val useCase = RestoreLatestAutoBackupUseCase(store, storage, ImportBackupUseCase(repository))
+
+            assertEquals(AutoBackupRestoreOutcome.NoBackup, useCase())
+            assertTrue(storage.readFolders.isEmpty())
+
+            store.setAutoBackupFolderUri("content://docs/tree/primary%3ADownload")
+            assertEquals(AutoBackupRestoreOutcome.NoBackup, useCase())
+            assertEquals(listOf("content://docs/tree/primary%3ADownload"), storage.readFolders)
+        }
+
+    @Test
+    fun `restore imports messages from a plain latest copy`() =
+        runTest {
+            val store = FakeSettingsStore()
+            store.setAutoBackupFolderUri("content://docs/tree/primary%3ADownload")
+            val repository = FakeRepository()
+            val json =
+                buildBackupJson(
+                    listOf(
+                        BackupMessage(
+                            address = "+79990001122",
+                            body = "Из автокопии",
+                            timestampMillis = now - 1_000L,
+                            outgoing = false,
+                            read = true,
+                        ),
+                    ),
+                    now,
+                )
+            val storage =
+                FakeStorage().apply {
+                    latest = AutoBackupSnapshot("messages-auto-backup-20261223-090507.json", json)
+                }
+            val useCase = RestoreLatestAutoBackupUseCase(store, storage, ImportBackupUseCase(repository))
+
+            val restored = useCase() as AutoBackupRestoreOutcome.Restored
+
+            assertEquals("messages-auto-backup-20261223-090507.json", restored.fileName)
+            assertEquals(1, restored.result.imported)
+            assertEquals(listOf("Из автокопии"), repository.imported.map { it.body })
+        }
+
+    @Test
+    fun `encrypted latest copy asks for a password and rejects a wrong one`() =
+        runTest {
+            val store = FakeSettingsStore()
+            store.setAutoBackupFolderUri("content://docs/tree/primary%3ADownload")
+            val repository = FakeRepository()
+            val json =
+                buildBackupJson(
+                    listOf(
+                        BackupMessage(
+                            address = "+79990001122",
+                            body = "Секрет",
+                            timestampMillis = now - 1_000L,
+                            outgoing = true,
+                            read = true,
+                        ),
+                    ),
+                    now,
+                )
+            val storage =
+                FakeStorage().apply {
+                    latest =
+                        AutoBackupSnapshot(
+                            "messages-auto-backup-20261223-090507.json",
+                            encryptBackup(json, "секрет"),
+                        )
+                }
+            val useCase = RestoreLatestAutoBackupUseCase(store, storage, ImportBackupUseCase(repository))
+
+            assertEquals(
+                AutoBackupRestoreOutcome.PasswordRequired("messages-auto-backup-20261223-090507.json"),
+                useCase(),
+            )
+            assertEquals(
+                AutoBackupRestoreOutcome.WrongPassword("messages-auto-backup-20261223-090507.json"),
+                useCase("неверный"),
+            )
+            assertTrue(repository.imported.isEmpty())
+
+            val restored = useCase("секрет") as AutoBackupRestoreOutcome.Restored
+            assertEquals(listOf("Секрет"), repository.imported.map { it.body })
+        }
+
+    @Test
+    fun `unrecognized latest copy reports failure`() =
+        runTest {
+            val store = FakeSettingsStore()
+            store.setAutoBackupFolderUri("content://docs/tree/primary%3ADownload")
+            val storage =
+                FakeStorage().apply {
+                    latest = AutoBackupSnapshot("messages-auto-backup-20261223-090507.json", "не бэкап")
+                }
+            val useCase = RestoreLatestAutoBackupUseCase(store, storage, ImportBackupUseCase(FakeRepository()))
+
+            assertEquals(
+                AutoBackupRestoreOutcome.Failed("messages-auto-backup-20261223-090507.json"),
+                useCase(),
+            )
         }
 }

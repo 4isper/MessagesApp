@@ -13,6 +13,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Backup
 import androidx.compose.material.icons.filled.DeleteForever
 import androidx.compose.material.icons.filled.DeleteSweep
+import androidx.compose.material.icons.filled.SettingsBackupRestore
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.Icon
@@ -20,6 +21,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -34,11 +36,13 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.m4isper.messagesapp.R
+import com.m4isper.messagesapp.domain.model.AutoBackupRestoreOutcome
 import com.m4isper.messagesapp.domain.model.AutoBackupState
 import com.m4isper.messagesapp.domain.model.AutoBackupStatus
 import com.m4isper.messagesapp.domain.model.StorageUsage
 import com.m4isper.messagesapp.presentation.common.format.formatMessageDateTime
 import com.m4isper.messagesapp.presentation.common.format.rememberTimePattern
+import com.m4isper.messagesapp.presentation.settings.ImportPasswordDialog
 import com.m4isper.messagesapp.presentation.settings.components.SettingsActionRow
 import com.m4isper.messagesapp.presentation.settings.components.SettingsInfo
 import com.m4isper.messagesapp.presentation.settings.components.SettingsSection
@@ -85,6 +89,7 @@ fun StorageScreen(
                 item { BackupHealthCard(status = uiState.backup) }
                 item {
                     SettingsSection(title = stringResource(R.string.storage_actions_title)) {
+                        RestoreBackupRow(viewModel = viewModel)
                         SettingsActionRow(
                             icon = Icons.Filled.DeleteSweep,
                             title = stringResource(R.string.storage_delete_attachments_title),
@@ -150,6 +155,63 @@ fun StorageScreen(
             onDismiss = { confirmAll = false },
             confirmTestTag = "storage_delete_all_confirm",
             dismissTestTag = "storage_delete_all_cancel",
+        )
+    }
+}
+
+@Composable
+private fun RestoreBackupRow(viewModel: StorageViewModel) {
+    val context = LocalContext.current
+    val scope = rememberCoroutineScope()
+    var outcome by remember { mutableStateOf<AutoBackupRestoreOutcome?>(null) }
+    var passwordDialog by remember { mutableStateOf(false) }
+    var wrongPassword by remember { mutableStateOf(false) }
+    val restoredMessage =
+        (outcome as? AutoBackupRestoreOutcome.Restored)?.let { restored ->
+            stringResource(R.string.storage_restore_done, restored.result.imported, restored.result.duplicates)
+        }
+
+    LaunchedEffect(outcome) {
+        when (val result = outcome) {
+            null -> Unit
+            AutoBackupRestoreOutcome.NoBackup ->
+                Toast.makeText(context, R.string.storage_restore_no_backup, Toast.LENGTH_SHORT).show()
+            is AutoBackupRestoreOutcome.PasswordRequired -> {
+                wrongPassword = false
+                passwordDialog = true
+            }
+            is AutoBackupRestoreOutcome.WrongPassword -> {
+                wrongPassword = true
+                passwordDialog = true
+            }
+            is AutoBackupRestoreOutcome.Failed ->
+                Toast.makeText(context, R.string.storage_restore_failed, Toast.LENGTH_SHORT).show()
+            is AutoBackupRestoreOutcome.Restored -> {
+                passwordDialog = false
+                wrongPassword = false
+                if (restoredMessage != null) {
+                    Toast.makeText(context, restoredMessage, Toast.LENGTH_LONG).show()
+                }
+            }
+        }
+        outcome = null
+    }
+
+    SettingsActionRow(
+        icon = Icons.Filled.SettingsBackupRestore,
+        title = stringResource(R.string.storage_restore_latest_title),
+        subtitle = stringResource(R.string.storage_restore_latest_summary),
+        onClick = { scope.launch { outcome = viewModel.restoreLatest() } },
+        testTag = "storage_restore_latest",
+    )
+    if (passwordDialog) {
+        ImportPasswordDialog(
+            wrongPassword = wrongPassword,
+            onUnlock = { password -> scope.launch { outcome = viewModel.restoreLatest(password) } },
+            onDismiss = {
+                passwordDialog = false
+                wrongPassword = false
+            },
         )
     }
 }

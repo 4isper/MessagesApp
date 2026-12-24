@@ -2,7 +2,10 @@ package com.m4isper.messagesapp.presentation.storage
 
 import com.m4isper.messagesapp.domain.model.AppSettings
 import com.m4isper.messagesapp.domain.model.AutoBackup
+import com.m4isper.messagesapp.domain.model.AutoBackupRestoreOutcome
+import com.m4isper.messagesapp.domain.model.AutoBackupSnapshot
 import com.m4isper.messagesapp.domain.model.AutoBackupState
+import com.m4isper.messagesapp.domain.model.BackupMessage
 import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.domain.model.Participant
 import com.m4isper.messagesapp.domain.model.StorageUsage
@@ -10,10 +13,14 @@ import com.m4isper.messagesapp.domain.model.ThreadStorage
 import com.m4isper.messagesapp.domain.repository.StorageRepository
 import com.m4isper.messagesapp.domain.usecase.DeleteAllMessagesUseCase
 import com.m4isper.messagesapp.domain.usecase.DeleteMmsAttachmentsUseCase
+import com.m4isper.messagesapp.domain.usecase.ImportBackupUseCase
 import com.m4isper.messagesapp.domain.usecase.LoadStorageUsageUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveSettingsUseCase
+import com.m4isper.messagesapp.domain.usecase.RestoreLatestAutoBackupUseCase
+import com.m4isper.messagesapp.domain.usecase.buildBackupJson
 import com.m4isper.messagesapp.testing.FakeArchiveStore
+import com.m4isper.messagesapp.testing.FakeAutoBackupStorage
 import com.m4isper.messagesapp.testing.FakeBlockStore
 import com.m4isper.messagesapp.testing.FakeConversationRepository
 import com.m4isper.messagesapp.testing.FakeFlagsStore
@@ -96,6 +103,7 @@ class StorageViewModelTest {
     private val flags = FakeFlagsStore()
     private val spam = FakeSpamStore()
     private val settings = FakeSettingsStore()
+    private val autoBackup = FakeAutoBackupStorage()
 
     @Before
     fun setUp() {
@@ -126,6 +134,12 @@ class StorageViewModelTest {
             loadUsage = LoadStorageUsageUseCase(repository),
             deleteAllMessages = DeleteAllMessagesUseCase(repository),
             deleteMmsAttachments = DeleteMmsAttachmentsUseCase(repository),
+            restoreLatestAutoBackup =
+                RestoreLatestAutoBackupUseCase(
+                    settings,
+                    autoBackup,
+                    ImportBackupUseCase(conversations),
+                ),
         )
 
     private fun TestScope.collectState(viewModel: StorageViewModel) {
@@ -201,5 +215,38 @@ class StorageViewModelTest {
             settings.state.value = AppSettings()
             advanceUntilIdle()
             assertEquals(AutoBackupState.OFF, viewModel.uiState.value.backup.state)
+        }
+
+    @Test
+    fun `restore latest imports messages from the newest auto backup copy`() =
+        runTest {
+            settings.setAutoBackupFolderUri("content://docs/tree/primary%3ADownload")
+            autoBackup.latest =
+                AutoBackupSnapshot(
+                    fileName = "messages-auto-backup-20261223-090507.json",
+                    content =
+                        buildBackupJson(
+                            listOf(
+                                BackupMessage(
+                                    address = "+79990002233",
+                                    body = "Из копии",
+                                    timestampMillis = 1_000L,
+                                    outgoing = false,
+                                    read = true,
+                                ),
+                            ),
+                            exportedAtMillis = 2_000L,
+                        ),
+                )
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            advanceUntilIdle()
+
+            val outcome = viewModel.restoreLatest()
+            advanceUntilIdle()
+
+            assertTrue(outcome is AutoBackupRestoreOutcome.Restored)
+            assertEquals("content://docs/tree/primary%3ADownload", autoBackup.latestFolder)
+            assertEquals(listOf("Из копии"), conversations.importedMessages.map { it.body })
         }
 }

@@ -19,6 +19,12 @@ object AutoBackup {
     fun normalizeInterval(days: Int): Int = days.takeIf { it in INTERVAL_OPTIONS } ?: OFF
 }
 
+/** Прочитанная автокопия из папки: имя файла и его содержимое (обычный или зашифрованный JSON). */
+data class AutoBackupSnapshot(
+    val fileName: String,
+    val content: String,
+)
+
 /** Итог запуска автобэкапа: сохранили, ещё не время, выключен или не удалось записать. */
 sealed interface AutoBackupOutcome {
     data object Disabled : AutoBackupOutcome

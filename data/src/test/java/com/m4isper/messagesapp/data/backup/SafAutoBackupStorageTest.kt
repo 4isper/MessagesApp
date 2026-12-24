@@ -86,11 +86,14 @@ private class FakeDocumentsProvider : ContentProvider() {
         mode: String,
     ): ParcelFileDescriptor {
         val file = filesById.getValue(DocumentsContract.getDocumentId(uri))
-        return ParcelFileDescriptor.open(
-            file,
-            ParcelFileDescriptor.MODE_CREATE or ParcelFileDescriptor.MODE_READ_WRITE or
-                ParcelFileDescriptor.MODE_TRUNCATE,
-        )
+        val flags =
+            if (mode.contains('w') || mode.contains('t')) {
+                ParcelFileDescriptor.MODE_CREATE or ParcelFileDescriptor.MODE_READ_WRITE or
+                    ParcelFileDescriptor.MODE_TRUNCATE
+            } else {
+                ParcelFileDescriptor.MODE_READ_ONLY
+            }
+        return ParcelFileDescriptor.open(file, flags)
     }
 
     override fun getType(uri: Uri): String = "application/json"
@@ -212,6 +215,37 @@ class SafAutoBackupStorageTest {
             assertFalse(ok)
             assertTrue(savedNames().isEmpty())
         }
+
+    @Test
+    fun `read latest returns the newest auto backup content and ignores foreign files`() =
+        runBlocking {
+            seed("messages-auto-backup-20261222-090000.json", """{"messages":["old"]}""")
+            seed("messages-auto-backup-20261223-090000.json", """{"messages":["new"]}""")
+            seed("notes.json", "notes")
+
+            val latest = storage.readLatest(treeUri)
+
+            assertEquals("messages-auto-backup-20261223-090000.json", latest?.fileName)
+            assertEquals("""{"messages":["new"]}""", latest?.content)
+        }
+
+    @Test
+    fun `read latest reports null for missing copies or non-tree uri`() =
+        runBlocking {
+            seed("notes.json", "notes")
+
+            assertNull(storage.readLatest(treeUri))
+            assertNull(storage.readLatest("content://$AUTHORITY/document/primary%3ADownload"))
+        }
+
+    private fun seed(
+        name: String,
+        content: String,
+    ) {
+        val id = "seed-${provider.namesById.size}"
+        provider.namesById[id] = name
+        provider.filesById[id] = File(provider.dir, id).apply { writeText(content) }
+    }
 
     private companion object {
         const val AUTHORITY = "com.m4isper.messagesapp.test.documents"

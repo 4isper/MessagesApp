@@ -586,4 +586,9 @@
     <string name="media_period_month">Month</string>
     <string name="media_period_year">Year</string>
     <string name="conversations_menu_mark_all_read">Mark all as read</string>
+    <string name="storage_restore_latest_title">Restore latest copy</string>
+    <string name="storage_restore_latest_summary">Import messages from the newest auto backup in the selected folder</string>
+    <string name="storage_restore_done">Restored: %1$d, duplicates skipped: %2$d</string>
+    <string name="storage_restore_no_backup">No auto backup found in the selected folder</string>
+    <string name="storage_restore_failed">Couldn\'t restore the auto backup</string>
 </resources>
