@@ -6,6 +6,7 @@ import android.content.ContentValues
 import android.database.Cursor
 import android.database.MatrixCursor
 import android.net.Uri
+import java.util.concurrent.CopyOnWriteArrayList
 
 private val SMS_URI: Uri = Uri.parse("content://sms")
 
@@ -19,10 +20,11 @@ class FakeSmsProvider : ContentProvider() {
     private val threads = mutableMapOf<String, Long>()
     private var nextId = 100L
     private var nextThreadId = 1_000L
-    val inserts = mutableListOf<ContentValues>()
-    val updates = mutableListOf<Pair<Long, ContentValues>>()
+    val inserts = CopyOnWriteArrayList<ContentValues>()
+    val updates = CopyOnWriteArrayList<Pair<Long, ContentValues>>()
 
     /** Закрепляет ветку за адресом: входящие и ответы попадут в один диалог. */
+    @Synchronized
     fun threadFor(
         address: String,
         threadId: Long,
@@ -31,6 +33,7 @@ class FakeSmsProvider : ContentProvider() {
     }
 
     /** Кладёт готовую строку (например, упавшее исходящее) и возвращает её id. */
+    @Synchronized
     fun seed(values: ContentValues): Long {
         val id = nextId++
         val copy = ContentValues(values)
@@ -39,6 +42,7 @@ class FakeSmsProvider : ContentProvider() {
         return id
     }
 
+    @Synchronized
     fun row(id: Long): ContentValues? = rows[id]
 
     fun insertsWithBody(body: String): List<ContentValues> =
@@ -46,6 +50,7 @@ class FakeSmsProvider : ContentProvider() {
 
     override fun onCreate(): Boolean = true
 
+    @Synchronized
     override fun insert(
         uri: Uri,
         values: ContentValues?,
@@ -63,6 +68,7 @@ class FakeSmsProvider : ContentProvider() {
         return ContentUris.withAppendedId(SMS_URI, id)
     }
 
+    @Synchronized
     override fun query(
         uri: Uri,
         projection: Array<out String>?,
@@ -87,6 +93,7 @@ class FakeSmsProvider : ContentProvider() {
         return matched?.let { pairs -> cursorOf(columns, pairs) }
     }
 
+    @Synchronized
     override fun update(
         uri: Uri,
         values: ContentValues?,
@@ -105,6 +112,7 @@ class FakeSmsProvider : ContentProvider() {
         }
     }
 
+    @Synchronized
     override fun delete(
         uri: Uri,
         selection: String?,
@@ -132,6 +140,7 @@ class FakeSmsProvider : ContentProvider() {
 class EmptyMmsProvider : ContentProvider() {
     override fun onCreate(): Boolean = true
 
+    @Synchronized
     override fun query(
         uri: Uri,
         projection: Array<out String>?,
@@ -142,17 +151,20 @@ class EmptyMmsProvider : ContentProvider() {
 
     override fun getType(uri: Uri): String? = null
 
+    @Synchronized
     override fun insert(
         uri: Uri,
         values: ContentValues?,
     ): Uri? = null
 
+    @Synchronized
     override fun delete(
         uri: Uri,
         selection: String?,
         selectionArgs: Array<out String>?,
     ): Int = 0
 
+    @Synchronized
     override fun update(
         uri: Uri,
         values: ContentValues?,

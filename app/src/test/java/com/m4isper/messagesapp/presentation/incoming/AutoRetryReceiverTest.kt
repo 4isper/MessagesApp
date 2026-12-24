@@ -79,15 +79,17 @@ class AutoRetryReceiverTest {
         AutoRetryReceiver().receiveWithResult { onReceive(context, retryIntent(id)) }
 
         waitUntil {
-            provider.updates.any { (rowId, values) ->
-                rowId == id &&
-                    values.getAsInteger(
-                        "type",
-                    ) == TYPE_OUTBOX
-            }
+            val movedToOutbox =
+                provider.updates.any { (rowId, values) ->
+                    rowId == id && values.getAsInteger("type") == TYPE_OUTBOX
+                }
+            // Обновление строки в провайдере происходит до вызова SmsManager, поэтому
+            // ждём и сам факт передачи текста в SmsManager, иначе на медленном CI гонка.
+            movedToOutbox && shadowOf(smsManager).lastSentTextMessageParams?.text == BODY
         }
-        assertEquals(BODY, shadowOf(smsManager).lastSentTextMessageParams.text)
-        assertEquals(ADDRESS, shadowOf(smsManager).lastSentTextMessageParams.destinationAddress)
+        val sent = requireNotNull(shadowOf(smsManager).lastSentTextMessageParams)
+        assertEquals(BODY, sent.text)
+        assertEquals(ADDRESS, sent.destinationAddress)
     }
 
     @Test
