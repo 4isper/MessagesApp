@@ -580,6 +580,7 @@ private fun ConversationsScaffold(
                 ConversationFilterRow(
                     selected = uiState.filter,
                     onSelect = onFilterChange,
+                    counts = uiState.filterCounts,
                 )
             }
             Box(modifier = Modifier.fillMaxSize()) {

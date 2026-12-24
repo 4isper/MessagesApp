@@ -1,6 +1,8 @@
 package com.m4isper.messagesapp.domain
 
+import com.m4isper.messagesapp.domain.conversations.ConversationFilter
 import com.m4isper.messagesapp.domain.conversations.filterConversations
+import com.m4isper.messagesapp.domain.conversations.unreadCountsByFilter
 import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.domain.model.Participant
 import org.junit.jupiter.api.Assertions.assertEquals
@@ -68,5 +70,57 @@ class FilterConversationsTest {
     @Test
     fun `returns empty list when nothing matches`() {
         assertEquals(emptyList<ConversationSummary>(), filterConversations(conversations, "нет такого"))
+    }
+
+    @Test
+    fun `unread counts show unread chats per filter except the unread filter itself`() {
+        val contactUnread =
+            ConversationSummary(
+                threadId = 10L,
+                participants = listOf(Participant("+79990001122", contactId = 1L, displayName = "Анна")),
+                snippet = "Привет",
+                dateMillis = 1_000L,
+                unreadCount = 2,
+                messageCount = 1,
+            )
+        val serviceUnread =
+            ConversationSummary(
+                threadId = 11L,
+                participants = listOf(Participant("900")),
+                snippet = "Код подтверждения 1234",
+                dateMillis = 2_000L,
+                unreadCount = 1,
+                messageCount = 1,
+            )
+        val transactionUnread =
+            ConversationSummary(
+                threadId = 12L,
+                participants = listOf(Participant("+79990005555")),
+                snippet = "Покупка 540 ₽",
+                dateMillis = 3_000L,
+                unreadCount = 3,
+                messageCount = 1,
+            )
+        val readContact =
+            ConversationSummary(
+                threadId = 13L,
+                participants = listOf(Participant("+79990006666", contactId = 2L, displayName = "Борис")),
+                snippet = "Привет",
+                dateMillis = 4_000L,
+                unreadCount = 0,
+                messageCount = 1,
+            )
+        val list = listOf(contactUnread, serviceUnread, transactionUnread, readContact)
+
+        assertEquals(
+            mapOf(
+                ConversationFilter.ALL to 3,
+                ConversationFilter.CONTACTS to 1,
+                ConversationFilter.SERVICES to 1,
+                ConversationFilter.TRANSACTIONS to 1,
+            ),
+            unreadCountsByFilter(list),
+        )
+        assertEquals(emptyMap<ConversationFilter, Int>(), unreadCountsByFilter(listOf(readContact)))
     }
 }

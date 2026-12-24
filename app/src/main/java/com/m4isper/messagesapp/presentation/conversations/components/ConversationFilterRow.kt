@@ -22,6 +22,7 @@ fun ConversationFilterRow(
     selected: ConversationFilter,
     onSelect: (ConversationFilter) -> Unit,
     modifier: Modifier = Modifier,
+    counts: Map<ConversationFilter, Int> = emptyMap(),
 ) {
     val spacing = LocalSpacing.current
     Row(
@@ -36,7 +37,11 @@ fun ConversationFilterRow(
             FilterChip(
                 selected = filter == selected,
                 onClick = { onSelect(filter) },
-                label = { Text(stringResource(filter.labelRes)) },
+                label = {
+                    val label = stringResource(filter.labelRes)
+                    val count = counts[filter] ?: 0
+                    Text(if (count > 0) "$label · $count" else label)
+                },
                 modifier = Modifier.testTag("conversation_filter_${filter.name.lowercase()}"),
             )
         }

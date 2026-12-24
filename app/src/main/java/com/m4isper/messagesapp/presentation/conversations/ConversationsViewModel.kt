@@ -5,6 +5,7 @@ import androidx.lifecycle.viewModelScope
 import com.m4isper.messagesapp.domain.conversations.ConversationFilter
 import com.m4isper.messagesapp.domain.conversations.applyConversationFilter
 import com.m4isper.messagesapp.domain.conversations.filterConversations
+import com.m4isper.messagesapp.domain.conversations.unreadCountsByFilter
 import com.m4isper.messagesapp.domain.conversations.withDraftSnippets
 import com.m4isper.messagesapp.domain.model.ConversationCustomization
 import com.m4isper.messagesapp.domain.model.ConversationList
@@ -81,6 +82,8 @@ data class ConversationsUiState(
     val contacts: List<PhoneContact> = emptyList(),
     /** Активный быстрый фильтр списка. */
     val filter: ConversationFilter = ConversationFilter.ALL,
+    /** Число непрочитанных диалогов по каждому быстрому фильтру (нулевые не входят). */
+    val filterCounts: Map<ConversationFilter, Int> = emptyMap(),
     /** Сохранённые поисковые запросы с операторами. */
     val savedSearches: List<String> = emptyList(),
 )
@@ -151,23 +154,26 @@ class ConversationsViewModel(
             val (currentQuery, currentFilter) = queryAndFilter
             // Удаляемый диалог скрыт, пока открыто окно отмены: провайдер ещё не тронут.
             val pendingIds = window?.threadIds.orEmpty()
+            val loaded = (content as? Loadable.Content)?.data
+            val searched =
+                loaded
+                    ?.active
+                    ?.filterNot { conversation -> conversation.threadId in pendingIds }
+                    ?.let { active -> filterConversations(active, currentQuery) }
+                    .orEmpty()
             val filtered =
-                when (content) {
-                    is Loadable.Content ->
-                        Loadable.Content(
-                            content.data.copy(
-                                active =
-                                    applyConversationFilter(
-                                        filterConversations(
-                                            content.data.active.filterNot { it.threadId in pendingIds },
-                                            currentQuery,
-                                        ),
-                                        currentFilter,
-                                    ).withDraftSnippets(drafts),
-                                archived = content.data.archived.filterNot { it.threadId in pendingIds },
-                            ),
-                        )
-                    else -> content
+                if (loaded == null) {
+                    content
+                } else {
+                    Loadable.Content(
+                        loaded.copy(
+                            active = applyConversationFilter(searched, currentFilter).withDraftSnippets(drafts),
+                            archived =
+                                loaded.archived.filterNot { conversation ->
+                                    conversation.threadId in pendingIds
+                                },
+                        ),
+                    )
                 }
             ConversationsUiState(
                 query = currentQuery,
@@ -175,6 +181,7 @@ class ConversationsViewModel(
                 event = pendingEvent,
                 deleteWindow = window,
                 filter = currentFilter,
+                filterCounts = unreadCountsByFilter(searched),
             )
         }.combine(searchHits) { state, hits ->
             // Совпадения из закрытых чатов не должны всплывать в поиске по списку.

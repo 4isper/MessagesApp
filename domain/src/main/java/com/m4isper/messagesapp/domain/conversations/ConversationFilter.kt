@@ -26,3 +26,13 @@ fun applyConversationFilter(
         ConversationFilter.SERVICES -> conversations.filter(::isServiceConversation)
         ConversationFilter.TRANSACTIONS -> conversations.filter(::isTransactionConversation)
     }
+
+/**
+ * Непрочитанные диалоги по быстрым фильтрам: «Все» и категории без фильтра
+ * «Непрочитанные» (его счётчик совпал бы со «Все»). Нулевые значения опущены.
+ */
+fun unreadCountsByFilter(conversations: List<ConversationSummary>): Map<ConversationFilter, Int> =
+    ConversationFilter.entries
+        .filter { filter -> filter != ConversationFilter.UNREAD }
+        .associateWith { filter -> applyConversationFilter(conversations, filter).count { it.hasUnread } }
+        .filterValues { count -> count > 0 }
