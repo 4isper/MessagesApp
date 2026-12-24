@@ -36,6 +36,7 @@ import com.m4isper.messagesapp.presentation.export.ExportScreen
 import com.m4isper.messagesapp.presentation.intent.StartAction
 import com.m4isper.messagesapp.presentation.intent.StartRequest
 import com.m4isper.messagesapp.presentation.locked.LockedScreen
+import com.m4isper.messagesapp.presentation.media.MediaScreen
 import com.m4isper.messagesapp.presentation.scheduled.ScheduledScreen
 import com.m4isper.messagesapp.presentation.settings.BlockedWordsScreen
 import com.m4isper.messagesapp.presentation.settings.LanguageScreen
@@ -61,6 +62,9 @@ data object LockedKey : NavKey
 
 @Serializable
 data object SnoozedKey : NavKey
+
+@Serializable
+data object MediaKey : NavKey
 
 @Serializable
 data object BlockedKey : NavKey
@@ -290,6 +294,7 @@ fun MessagesNavHost(
                             onOpenArchive = { backStack.add(ArchiveKey) },
                             onOpenLocked = { backStack.add(LockedKey) },
                             onOpenSnoozed = { backStack.add(SnoozedKey) },
+                            onOpenMedia = { backStack.add(MediaKey) },
                             onOpenBlocked = { backStack.add(BlockedKey) },
                             onOpenStarred = { backStack.add(StarredKey) },
                             onOpenSettings = { backStack.add(SettingsKey) },
@@ -332,6 +337,14 @@ fun MessagesNavHost(
                                     ),
                                 )
                             },
+                            onBack = dropUnlessResumed { backStack.removeLastOrNull() },
+                            showBackButton = !isMediumOrWider,
+                        )
+                    }
+                    entry<MediaKey>(
+                        metadata = ListDetailSceneStrategy.detailPane(sceneKey = SCENE_CONVERSATIONS),
+                    ) {
+                        MediaScreen(
                             onBack = dropUnlessResumed { backStack.removeLastOrNull() },
                             showBackButton = !isMediumOrWider,
                         )

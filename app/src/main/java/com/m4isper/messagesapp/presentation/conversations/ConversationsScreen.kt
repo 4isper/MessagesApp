@@ -95,6 +95,7 @@ fun ConversationsScreen(
     onOpenStarred: () -> Unit,
     onOpenSettings: () -> Unit,
     onOpenSnoozed: () -> Unit = {},
+    onOpenMedia: () -> Unit = {},
     modifier: Modifier = Modifier,
     newMessageRequest: Long? = null,
     newMessagePrefill: String? = null,
@@ -226,6 +227,7 @@ fun ConversationsScreen(
         onOpenStarred = onOpenStarred,
         onOpenSettings = onOpenSettings,
         onOpenSnoozed = onOpenSnoozed,
+        onOpenMedia = onOpenMedia,
         onFilterChange = viewModel::setFilter,
         modifier = modifier,
     )
@@ -408,6 +410,7 @@ private fun ConversationsScaffold(
     onOpenStarred: () -> Unit,
     onOpenSettings: () -> Unit,
     onOpenSnoozed: () -> Unit,
+    onOpenMedia: () -> Unit,
     onFilterChange: (ConversationFilter) -> Unit,
     modifier: Modifier = Modifier,
 ) {
@@ -462,6 +465,7 @@ private fun ConversationsScaffold(
                     onBlockedClick = onOpenBlocked,
                     onStarredClick = onOpenStarred,
                     onSnoozedClick = onOpenSnoozed,
+                    onMediaClick = onOpenMedia,
                     onSelectChats = {
                         selectionMode = true
                         selectedIds = emptySet()

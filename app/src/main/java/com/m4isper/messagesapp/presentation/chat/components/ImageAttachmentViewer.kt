@@ -116,7 +116,7 @@ internal fun ImageAttachmentViewer(
                 )
                 Spacer(modifier = Modifier.weight(1f))
                 IconButton(
-                    onClick = { shareAttachment(context, current) },
+                    onClick = { shareMmsAttachment(context, current) },
                     modifier = Modifier.testTag("image_viewer_share"),
                 ) {
                     Icon(
@@ -248,14 +248,28 @@ private suspend fun saveAttachmentToGallery(
         }.getOrDefault(false)
     }
 
-private fun shareAttachment(
+/** Делится любой частью MMS (фото, аудио или файлом) через кэш и FileProvider. */
+internal fun shareMmsAttachment(
     context: Context,
     attachment: MmsAttachment,
 ) {
     val shared =
         runCatching {
             val dir = File(context.cacheDir, SHARED_DIR).apply { mkdirs() }
-            val extension = galleryFileName(attachment).substringAfterLast('.', "jpg")
+            val shareName =
+                if (attachment.isImage) {
+                    galleryFileName(attachment)
+                } else {
+                    attachment.fileName
+                        .substringAfterLast('/')
+                        .trim()
+                        .ifBlank { "attachment_${attachment.partId}" }
+                }
+            val extension =
+                shareName
+                    .substringAfterLast('.', "bin")
+                    .filter(Char::isLetterOrDigit)
+                    .ifBlank { "bin" }
             val file = File(dir, "shared_${attachment.partId}.$extension")
             context.contentResolver.openInputStream(Uri.parse(mmsPartUri(attachment.partId)))?.use { input ->
                 file.outputStream().use { output -> input.copyTo(output) }
@@ -263,7 +277,7 @@ private fun shareAttachment(
             val uri = FileProvider.getUriForFile(context, "${context.packageName}.mmsfiles", file)
             val send =
                 Intent(Intent.ACTION_SEND).apply {
-                    type = attachment.contentType.ifBlank { "image/*" }
+                    type = attachment.contentType.ifBlank { "*/*" }
                     putExtra(Intent.EXTRA_STREAM, uri)
                     addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
                 }
