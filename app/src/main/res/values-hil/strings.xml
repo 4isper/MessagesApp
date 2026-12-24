@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">paagi sa %1$s</string>
     <string name="settings_auto_retry_title">Tilawi liwat ang napaslawan nga mga pagpadala</string>
     <string name="settings_auto_retry_summary">Awtomatiko nga ipadala liwat ang SMS kag MMS tubtob tatlo ka beses pagkatapos sang kapaslawan</string>
+    <string name="settings_accent_title">Kolor sang accent</string>
+    <string name="accent_teal">Teal</string>
+    <string name="accent_blue">Asul</string>
+    <string name="accent_green">Berde</string>
+    <string name="accent_violet">Violet</string>
+    <string name="accent_rose">Rose</string>
+    <string name="import_preferences_restored">Ang mga setting kag mga pagsulundan ginbalik man</string>
+    <string name="settings_forward_rules_title">Mga pagsulundan sa pagpasa</string>
+    <string name="settings_forward_rules_summary">Ipasa ang mga nagasulod nga mensahe paagi sa numero ukon tinaga sa iban nga numero</string>
+    <string name="forward_rules_title">Mga pagsulundan sa pagpasa</string>
+    <string name="forward_rules_summary">Ang nagasulod nga SMS kag MMS nga nagahisanto sa isa ka pagsulundan ginapasa sa ginpili nga numero gikan sa SIM nga nakabaton sini. Sa dimagkubos isa ka maskara sang numero ukon isa ka tinaga ang kinahanglanon.</string>
+    <string name="forward_rules_empty">Wala pa sang mga pagsulundan sa pagpasa</string>
+    <string name="forward_rule_add">Idugang ang pagsulundan</string>
+    <string name="forward_rule_dialog_title">Bag-o nga pagsulundan sa pagpasa</string>
+    <string name="forward_rule_source_label">Maskara sang nagpadala (+7999*)</string>
+    <string name="forward_rule_keyword_label">Pulong sa teksto</string>
+    <string name="forward_rule_target_label">Ipasa sa numero</string>
+    <string name="forward_rule_delete">Papason ang pagsulundan</string>
+    <string name="forward_rule_from">Gikan sa: %1$s</string>
+    <string name="forward_rule_contains">Nagaunod: %1$s</string>
+    <string name="forward_rule_to">Sa: %1$s</string>
+    <string name="forward_rule_hint">Ang mga maskara nagagamit sang mga numero kag *; ang duha ka kondisyon dapat mag-anggid kon ang duha ginbutang. Ang isa ka pagsulundan wala gid nagapadala sang mensahe pabalik sa nagpadala sini.</string>
 </resources>

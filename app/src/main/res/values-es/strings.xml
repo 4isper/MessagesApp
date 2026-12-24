@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">vía %1$s</string>
     <string name="settings_auto_retry_title">Reintentar envíos fallidos</string>
     <string name="settings_auto_retry_summary">Reenviar SMS y MMS automáticamente hasta tres veces después de un error</string>
+    <string name="settings_accent_title">Color de acento</string>
+    <string name="accent_teal">verde azulado</string>
+    <string name="accent_blue">Azul</string>
+    <string name="accent_green">Verde</string>
+    <string name="accent_violet">Violeta</string>
+    <string name="accent_rose">Rosa</string>
+    <string name="import_preferences_restored">También se restauraron la configuración y las reglas.</string>
+    <string name="settings_forward_rules_title">Reglas de reenvío</string>
+    <string name="settings_forward_rules_summary">Reenviar mensajes entrantes por número o palabra a otro número</string>
+    <string name="forward_rules_title">Reglas de reenvío</string>
+    <string name="forward_rules_summary">Los SMS y MMS entrantes que coinciden con una regla se reenvían al número elegido desde la tarjeta SIM que los recibió. Se requiere al menos una máscara numérica o una palabra.</string>
+    <string name="forward_rules_empty">Aún no hay reglas de reenvío</string>
+    <string name="forward_rule_add">Agregar regla</string>
+    <string name="forward_rule_dialog_title">Nueva regla de reenvío</string>
+    <string name="forward_rule_source_label">Máscara del remitente (+7999*)</string>
+    <string name="forward_rule_keyword_label">Palabra en texto</string>
+    <string name="forward_rule_target_label">Reenviar al número</string>
+    <string name="forward_rule_delete">Eliminar regla</string>
+    <string name="forward_rule_from">De: %1$s</string>
+    <string name="forward_rule_contains">Contiene: %1$s</string>
+    <string name="forward_rule_to">Para: %1$s</string>
+    <string name="forward_rule_hint">Las máscaras utilizan dígitos y *; ambas condiciones deben coincidir cuando se establecen ambas. Una regla nunca reenvía un mensaje a su remitente.</string>
 </resources>

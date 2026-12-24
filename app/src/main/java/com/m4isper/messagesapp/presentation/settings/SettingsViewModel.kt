@@ -2,6 +2,7 @@ package com.m4isper.messagesapp.presentation.settings
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.m4isper.messagesapp.domain.model.AccentColor
 import com.m4isper.messagesapp.domain.model.AppSecurity
 import com.m4isper.messagesapp.domain.model.AppSettings
 import com.m4isper.messagesapp.domain.model.AutoBackupOutcome
@@ -23,6 +24,7 @@ import com.m4isper.messagesapp.domain.usecase.ObserveSettingsUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveTemplatesUseCase
 import com.m4isper.messagesapp.domain.usecase.RemoveTemplateUseCase
 import com.m4isper.messagesapp.domain.usecase.RunAutoBackupUseCase
+import com.m4isper.messagesapp.domain.usecase.SetAccentColorUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAmoledBlackUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAppLockBiometricsUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAppLockUseCase
@@ -94,6 +96,7 @@ class SettingsViewModel(
     private val setThemeModeUseCase: SetThemeModeUseCase,
     private val setDynamicColorUseCase: SetDynamicColorUseCase,
     private val setAmoledBlackUseCase: SetAmoledBlackUseCase,
+    private val setAccentColorUseCase: SetAccentColorUseCase,
     private val setNotificationsEnabledUseCase: SetNotificationsEnabledUseCase,
     private val setDefaultSimIdUseCase: SetDefaultSimIdUseCase,
     private val setSwipeStartActionUseCase: SetSwipeStartActionUseCase,
@@ -149,6 +152,11 @@ class SettingsViewModel(
     /** Чистый чёрный фон (AMOLED) в тёмной теме. */
     fun setAmoledBlack(enabled: Boolean) {
         viewModelScope.launch { setAmoledBlackUseCase(enabled) }
+    }
+
+    /** Акцентная палитра брендовой темы. */
+    fun setAccentColor(color: AccentColor) {
+        viewModelScope.launch { setAccentColorUseCase(color) }
     }
 
     fun setNotificationsEnabled(enabled: Boolean) {

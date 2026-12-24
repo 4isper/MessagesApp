@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">sa paagi kan %1$s</string>
     <string name="settings_auto_retry_title">Probaran giraray an mga palpak na pagpadara</string>
     <string name="settings_auto_retry_summary">Awtomatikong magpadara giraray nin SMS asin MMS sagkod sa tolong beses pagkatapos nin sarong pagkabigo</string>
+    <string name="settings_accent_title">Kolor nin aksento</string>
+    <string name="accent_teal">Teal</string>
+    <string name="accent_blue">Azul</string>
+    <string name="accent_green">Berde</string>
+    <string name="accent_violet">Violet</string>
+    <string name="accent_rose">Rose</string>
+    <string name="import_preferences_restored">An mga setting asin mga patakaran ibinalik man</string>
+    <string name="settings_forward_rules_title">Mga patakaran sa pagpadara</string>
+    <string name="settings_forward_rules_summary">Ipadara an mga nag-aabot na mensahe sa paagi nin numero o tataramon sa ibang numero</string>
+    <string name="forward_rules_title">Mga patakaran sa pagpadara</string>
+    <string name="forward_rules_summary">An mga naglalaog na SMS asin MMS na nakakatugma sa sarong patakaran ipinapasa sa piniling numero gikan sa SIM na nag-ako kaini. Kaipuhan an dai mababa sa sarong maskara nin numero o sarong tataramon.</string>
+    <string name="forward_rules_empty">Mayo pang mga patakaran sa pagpadara</string>
+    <string name="forward_rule_add">Magdagdag nin patakaran</string>
+    <string name="forward_rule_dialog_title">Bagong patakaran sa pagpadara</string>
+    <string name="forward_rule_source_label">Maskara kan parapadara (+7999*)</string>
+    <string name="forward_rule_keyword_label">Tataramon sa teksto</string>
+    <string name="forward_rule_target_label">Ipasa sa numero</string>
+    <string name="forward_rule_delete">Burahon an susundon</string>
+    <string name="forward_rule_from">Gikan sa: %1$s</string>
+    <string name="forward_rule_contains">Igwa nin: %1$s</string>
+    <string name="forward_rule_to">Sa: %1$s</string>
+    <string name="forward_rule_hint">An mga maskara naggagamit nin mga numero asin *; an duwang kondisyon dapat na magkapareho kun parehong nakabugtak. An sarong susundon dai nanggad nagpapadara nin mensahe pabalik sa nagpadara kaini.</string>
 </resources>

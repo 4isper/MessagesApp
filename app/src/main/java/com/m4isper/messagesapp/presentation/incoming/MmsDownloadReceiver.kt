@@ -106,6 +106,7 @@ class MmsDownloadReceiver : BroadcastReceiver() {
             graph.setSpamAddress(downloaded.sender, spam = true)
             return
         }
+        runCatching { graph.forwardIncoming(downloaded.sender, text, downloaded.subscriptionId) }
         val chatOpen = VisibleChat.threadId == downloaded.threadId
         val archiveByRule = !chatOpen && graph.shouldArchiveIncoming(downloaded.sender, text)
         graph.setConversationArchived(downloaded.threadId, archived = archiveByRule)

@@ -34,6 +34,7 @@ import com.m4isper.messagesapp.presentation.blocked.BlockedScreen
 import com.m4isper.messagesapp.presentation.chat.ChatScreen
 import com.m4isper.messagesapp.presentation.conversations.ConversationsScreen
 import com.m4isper.messagesapp.presentation.export.ExportScreen
+import com.m4isper.messagesapp.presentation.forward.ForwardRulesScreen
 import com.m4isper.messagesapp.presentation.intent.StartAction
 import com.m4isper.messagesapp.presentation.intent.StartRequest
 import com.m4isper.messagesapp.presentation.locked.LockedScreen
@@ -61,6 +62,9 @@ data object ArchiveKey : NavKey
 
 @Serializable
 data object ArchiveRulesKey : NavKey
+
+@Serializable
+data object ForwardRulesKey : NavKey
 
 @Serializable
 data object LockedKey : NavKey
@@ -427,6 +431,7 @@ fun MessagesNavHost(
                             onScheduledClicked = { backStack.add(ScheduledKey) },
                             onSpamClicked = { backStack.add(SpamKey) },
                             onArchiveRulesClicked = { backStack.add(ArchiveRulesKey) },
+                            onForwardRulesClicked = { backStack.add(ForwardRulesKey) },
                             onExportClicked = { backStack.add(ExportKey()) },
                             onStorageClicked = { backStack.add(StorageKey) },
                         )
@@ -480,6 +485,14 @@ fun MessagesNavHost(
                         metadata = ListDetailSceneStrategy.detailPane(sceneKey = SCENE_CONVERSATIONS),
                     ) {
                         ArchiveRulesScreen(
+                            onBack = dropUnlessResumed { backStack.removeLastOrNull() },
+                            showBackButton = !isMediumOrWider,
+                        )
+                    }
+                    entry<ForwardRulesKey>(
+                        metadata = ListDetailSceneStrategy.detailPane(sceneKey = SCENE_CONVERSATIONS),
+                    ) {
+                        ForwardRulesScreen(
                             onBack = dropUnlessResumed { backStack.removeLastOrNull() },
                             showBackButton = !isMediumOrWider,
                         )

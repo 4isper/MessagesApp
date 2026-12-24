@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">kupitia %1$s</string>
     <string name="settings_auto_retry_title">Imeshindwa kujaribu tena kutuma</string>
     <string name="settings_auto_retry_summary">Tuma tena SMS na MMS kiotomatiki hadi mara tatu baada ya kutofaulu</string>
+    <string name="settings_accent_title">Rangi ya msisitizo</string>
+    <string name="accent_teal">Teal</string>
+    <string name="accent_blue">Bluu</string>
+    <string name="accent_green">Kijani</string>
+    <string name="accent_violet">Violet</string>
+    <string name="accent_rose">Rose</string>
+    <string name="import_preferences_restored">Mipangilio na sheria zilirejeshwa pia</string>
+    <string name="settings_forward_rules_title">Sheria za usambazaji</string>
+    <string name="settings_forward_rules_summary">Sambaza ujumbe unaoingia kwa nambari au neno kwa nambari nyingine</string>
+    <string name="forward_rules_title">Sheria za usambazaji</string>
+    <string name="forward_rules_summary">SMS zinazoingia na MMS zinazolingana na sheria hutumwa kwa nambari iliyochaguliwa kutoka kwa SIM iliyopokea. Angalau kinyago cha nambari au neno inahitajika.</string>
+    <string name="forward_rules_empty">Bado hakuna sheria za usambazaji</string>
+    <string name="forward_rule_add">Ongeza kanuni</string>
+    <string name="forward_rule_dialog_title">Sheria mpya ya usambazaji</string>
+    <string name="forward_rule_source_label">Kinyago cha mtumaji (+7999*)</string>
+    <string name="forward_rule_keyword_label">Neno katika maandishi</string>
+    <string name="forward_rule_target_label">Sambaza kwa nambari</string>
+    <string name="forward_rule_delete">Futa kanuni</string>
+    <string name="forward_rule_from">Kutoka: %1$s</string>
+    <string name="forward_rule_contains">Ina: %1$s</string>
+    <string name="forward_rule_to">Kwa: %1$s</string>
+    <string name="forward_rule_hint">Masks hutumia tarakimu na *; masharti yote mawili lazima yalingane wakati yote yamewekwa. Sheria hairudishi tena ujumbe kwa mtumaji wake.</string>
 </resources>

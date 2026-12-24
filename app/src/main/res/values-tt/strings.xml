@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">%1$s аша</string>
     <string name="settings_auto_retry_title">Кабат җибәрмәгез</string>
     <string name="settings_auto_retry_summary">Уңышсызлыктан соң өч тапкыр SMS һәм MMSны автоматик рәвештә җибәрегез</string>
+    <string name="settings_accent_title">Акцент төсе</string>
+    <string name="accent_teal">Чәй</string>
+    <string name="accent_blue">Зәңгәр</string>
+    <string name="accent_green">Яшел</string>
+    <string name="accent_violet">Виолет</string>
+    <string name="accent_rose">Роза</string>
+    <string name="import_preferences_restored">Көйләүләр һәм кагыйдәләр дә торгызылды</string>
+    <string name="settings_forward_rules_title">Алга җибәрү кагыйдәләре</string>
+    <string name="settings_forward_rules_summary">Килгән хәбәрләрне сан яки сүз буенча бүтән номерга җибәрү</string>
+    <string name="forward_rules_title">Алга җибәрү кагыйдәләре</string>
+    <string name="forward_rules_summary">Кагыйдәгә туры килгән килүче SMS һәм MMS, аларны алган SIM-тан сайланган номерга җибәрелә. Ким дигәндә сан маскасы яки сүз кирәк.</string>
+    <string name="forward_rules_empty">Алга җибәрү кагыйдәләре юк</string>
+    <string name="forward_rule_add">Кагыйдә өстәгез</string>
+    <string name="forward_rule_dialog_title">Яңа җибәрү кагыйдәсе</string>
+    <string name="forward_rule_source_label">Enderибәрүче битлек (+ 7999 *)</string>
+    <string name="forward_rule_keyword_label">Текстта сүз</string>
+    <string name="forward_rule_target_label">Санга алга</string>
+    <string name="forward_rule_delete">Кагыйдәне бетерү</string>
+    <string name="forward_rule_from">Кемнән:%1$s</string>
+    <string name="forward_rule_contains">Эчтәлек:%1$s</string>
+    <string name="forward_rule_to">Кемгә:%1$s</string>
+    <string name="forward_rule_hint">Маскалар саннарны кулланалар һәм *; икесе дә куелган вакытта ике шарт та туры килергә тиеш. Кагыйдә беркайчан да хәбәр җибәрүчегә җибәрелми.</string>
 </resources>

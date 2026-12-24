@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">%1$s এর মাধ্যমে</string>
     <string name="settings_auto_retry_title">ব্যর্থ পাঠানোর পুনরায় চেষ্টা করুন৷</string>
     <string name="settings_auto_retry_summary">একটি ব্যর্থতার পরে স্বয়ংক্রিয়ভাবে তিন বার পর্যন্ত SMS এবং MMS পুনরায় পাঠান৷</string>
+    <string name="settings_accent_title">অ্যাকসেন্ট রঙ</string>
+    <string name="accent_teal">টিল</string>
+    <string name="accent_blue">নীল</string>
+    <string name="accent_green">সবুজ</string>
+    <string name="accent_violet">ভায়োলেট</string>
+    <string name="accent_rose">গোলাপ</string>
+    <string name="import_preferences_restored">সেটিংস এবং নিয়মগুলিও পুনরুদ্ধার করা হয়েছিল</string>
+    <string name="settings_forward_rules_title">ফরোয়ার্ড করার নিয়ম</string>
+    <string name="settings_forward_rules_summary">অন্য নম্বরে নম্বর বা শব্দ দ্বারা আগত বার্তা ফরোয়ার্ড করুন</string>
+    <string name="forward_rules_title">ফরোয়ার্ড করার নিয়ম</string>
+    <string name="forward_rules_summary">একটি নিয়মের সাথে মেলে ইনকামিং এসএমএস এবং এমএমএস তাদের প্রাপ্ত সিম থেকে নির্বাচিত নম্বরে ফরোয়ার্ড করা হয়। অন্তত একটি সংখ্যা মাস্ক বা একটি শব্দ প্রয়োজন.</string>
+    <string name="forward_rules_empty">এখনো ফরওয়ার্ড করার কোন নিয়ম নেই</string>
+    <string name="forward_rule_add">নিয়ম যোগ করুন</string>
+    <string name="forward_rule_dialog_title">ফরওয়ার্ড করার নতুন নিয়ম</string>
+    <string name="forward_rule_source_label">প্রেরকের মুখোশ (+7999*)</string>
+    <string name="forward_rule_keyword_label">টেক্সট শব্দ</string>
+    <string name="forward_rule_target_label">নম্বর ফরোয়ার্ড</string>
+    <string name="forward_rule_delete">নিয়ম মুছুন</string>
+    <string name="forward_rule_from">থেকে: %1$s</string>
+    <string name="forward_rule_contains">রয়েছে: %1$s</string>
+    <string name="forward_rule_to">প্রতি: %1$s</string>
+    <string name="forward_rule_hint">মুখোশগুলি সংখ্যা এবং * ব্যবহার করে; উভয় শর্ত মেলে যখন উভয় সেট করা হয়. একটি নিয়ম তার প্রেরকের কাছে একটি বার্তা ফেরত পাঠায় না।</string>
 </resources>

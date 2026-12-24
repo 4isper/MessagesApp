@@ -2,14 +2,17 @@ package com.m4isper.messagesapp.testing
 
 import com.m4isper.messagesapp.domain.conversations.sameAddress
 import com.m4isper.messagesapp.domain.conversations.threadIdOfKey
+import com.m4isper.messagesapp.domain.model.AccentColor
 import com.m4isper.messagesapp.domain.model.AppSecurity
 import com.m4isper.messagesapp.domain.model.AppSettings
+import com.m4isper.messagesapp.domain.model.ArchiveRules
 import com.m4isper.messagesapp.domain.model.AutoBackupSnapshot
 import com.m4isper.messagesapp.domain.model.BackupMessage
 import com.m4isper.messagesapp.domain.model.ChatTextSize
 import com.m4isper.messagesapp.domain.model.ConversationCustomization
 import com.m4isper.messagesapp.domain.model.ConversationFlags
 import com.m4isper.messagesapp.domain.model.ConversationSummary
+import com.m4isper.messagesapp.domain.model.ForwardRules
 import com.m4isper.messagesapp.domain.model.ImportWriteResult
 import com.m4isper.messagesapp.domain.model.Message
 import com.m4isper.messagesapp.domain.model.MessageTemplate
@@ -25,6 +28,7 @@ import com.m4isper.messagesapp.domain.model.SimInfo
 import com.m4isper.messagesapp.domain.model.SpamRules
 import com.m4isper.messagesapp.domain.model.SwipeAction
 import com.m4isper.messagesapp.domain.model.ThemeMode
+import com.m4isper.messagesapp.domain.repository.ArchiveRulesStore
 import com.m4isper.messagesapp.domain.repository.ArchiveStore
 import com.m4isper.messagesapp.domain.repository.AutoBackupStorage
 import com.m4isper.messagesapp.domain.repository.BlockStore
@@ -32,6 +36,7 @@ import com.m4isper.messagesapp.domain.repository.ConversationCustomizationStore
 import com.m4isper.messagesapp.domain.repository.ConversationFlagsStore
 import com.m4isper.messagesapp.domain.repository.ConversationRepository
 import com.m4isper.messagesapp.domain.repository.DraftStore
+import com.m4isper.messagesapp.domain.repository.ForwardRulesStore
 import com.m4isper.messagesapp.domain.repository.MessageRepository
 import com.m4isper.messagesapp.domain.repository.MessageSender
 import com.m4isper.messagesapp.domain.repository.MmsAttachmentLoader
@@ -293,6 +298,26 @@ class FakeBlockStore : BlockStore {
 
     override suspend fun isKeywordBlocked(body: String): Boolean =
         keywords.value.any { keyword -> body.contains(keyword, ignoreCase = true) }
+}
+
+class FakeArchiveRulesStore : ArchiveRulesStore {
+    val state = MutableStateFlow(ArchiveRules())
+
+    override fun observeRules(): Flow<ArchiveRules> = state
+
+    override suspend fun setRules(rules: ArchiveRules) {
+        state.value = rules
+    }
+}
+
+class FakeForwardRulesStore : ForwardRulesStore {
+    val state = MutableStateFlow(ForwardRules())
+
+    override fun observeRules(): Flow<ForwardRules> = state
+
+    override suspend fun setRules(rules: ForwardRules) {
+        state.value = rules
+    }
 }
 
 class FakeSpamStore : SpamStore {
@@ -596,6 +621,10 @@ class FakeSettingsStore : SettingsStore {
 
     override suspend fun setAmoledBlack(enabled: Boolean) {
         state.value = state.value.copy(amoledBlack = enabled)
+    }
+
+    override suspend fun setAccentColor(color: AccentColor) {
+        state.value = state.value.copy(accentColor = color)
     }
 
     override suspend fun setNotificationsEnabled(enabled: Boolean) {

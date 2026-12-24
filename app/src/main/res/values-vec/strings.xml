@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">via %1$s</string>
     <string name="settings_auto_retry_title">Riprova inviamenti falìi</string>
     <string name="settings_auto_retry_summary">Rimandar automaticamente SMS e MMS fin a tre volte dopo un guasto</string>
+    <string name="settings_accent_title">Cołor de asento</string>
+    <string name="accent_teal">Teal</string>
+    <string name="accent_blue">Blu</string>
+    <string name="accent_green">Verde</string>
+    <string name="accent_violet">Viola</string>
+    <string name="accent_rose">Rosa</string>
+    <string name="import_preferences_restored">Anca łe inpostasion e łe regołe łe xe stàe restauràe</string>
+    <string name="settings_forward_rules_title">Regołe de inoltramento</string>
+    <string name="settings_forward_rules_summary">Inoltrare i messaggi in entrata per numero o parola a un altro numero</string>
+    <string name="forward_rules_title">Regołe de inoltramento</string>
+    <string name="forward_rules_summary">I SMS e i MMS in entrata che corisponde a na regoła i vien inoltrai al numero sielto dała SIM che li ga ricevesti. Almeno una mascherina numerica o una parola è richiesta.</string>
+    <string name="forward_rules_empty">No ghe xe ancora regołe de inoltro</string>
+    <string name="forward_rule_add">Xonta regoła</string>
+    <string name="forward_rule_dialog_title">Nova regoła de inoltramento</string>
+    <string name="forward_rule_source_label">Mascara del mitente (+7999*)</string>
+    <string name="forward_rule_keyword_label">Parola in testo</string>
+    <string name="forward_rule_target_label">Avanti al numero</string>
+    <string name="forward_rule_delete">Canceła regoła</string>
+    <string name="forward_rule_from">Da: %1$s</string>
+    <string name="forward_rule_contains">Contiene: %1$s</string>
+    <string name="forward_rule_to">A: %1$s</string>
+    <string name="forward_rule_hint">Łe màscare łe dopara cifre e *; tute e do łe condisión łe ga da corispóndar co tute e do łe xe inpostàe. Na regoła no ła inoltra mai un mesajo al so mitente.</string>
 </resources>

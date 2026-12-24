@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">ผ่าน %1$s</string>
     <string name="settings_auto_retry_title">ลองส่งล้มเหลวอีกครั้ง</string>
     <string name="settings_auto_retry_summary">ส่ง SMS และ MMS อีกครั้งโดยอัตโนมัติสูงสุดสามครั้งหลังจากเกิดข้อผิดพลาด</string>
+    <string name="settings_accent_title">สีเน้น</string>
+    <string name="accent_teal">นกเป็ดน้ำ</string>
+    <string name="accent_blue">สีฟ้า</string>
+    <string name="accent_green">สีเขียว</string>
+    <string name="accent_violet">สีม่วง</string>
+    <string name="accent_rose">ดอกกุหลาบ</string>
+    <string name="import_preferences_restored">การตั้งค่าและกฎก็ได้รับการกู้คืนเช่นกัน</string>
+    <string name="settings_forward_rules_title">กฎการส่งต่อ</string>
+    <string name="settings_forward_rules_summary">ส่งต่อข้อความขาเข้าตามหมายเลขหรือคำไปยังหมายเลขอื่น</string>
+    <string name="forward_rules_title">กฎการส่งต่อ</string>
+    <string name="forward_rules_summary">SMS และ MMS ขาเข้าที่ตรงกับกฎจะถูกส่งต่อไปยังหมายเลขที่เลือกจากซิมที่ได้รับ อย่างน้อยต้องมีมาสก์ตัวเลขหรือคำ</string>
+    <string name="forward_rules_empty">ยังไม่มีกฎการส่งต่อ</string>
+    <string name="forward_rule_add">เพิ่มกฎ</string>
+    <string name="forward_rule_dialog_title">กฎการส่งต่อใหม่</string>
+    <string name="forward_rule_source_label">หน้ากากผู้ส่ง (+7999*)</string>
+    <string name="forward_rule_keyword_label">คำในข้อความ</string>
+    <string name="forward_rule_target_label">ส่งต่อไปยังหมายเลข</string>
+    <string name="forward_rule_delete">ลบกฎ</string>
+    <string name="forward_rule_from">จาก: %1$s</string>
+    <string name="forward_rule_contains">ประกอบด้วย: %1$s</string>
+    <string name="forward_rule_to">ถึง: %1$s</string>
+    <string name="forward_rule_hint">มาสก์ใช้ตัวเลขและ *; เงื่อนไขทั้งสองจะต้องตรงกันเมื่อตั้งค่าทั้งสองเงื่อนไข กฎจะไม่ส่งต่อข้อความกลับไปยังผู้ส่ง</string>
 </resources>

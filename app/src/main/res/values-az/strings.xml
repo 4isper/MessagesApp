@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">%1$s vasitəsilə</string>
     <string name="settings_auto_retry_title">Göndərmələri təkrar cəhd etmək alınmadı</string>
     <string name="settings_auto_retry_summary">Uğursuzluqdan sonra üç dəfəyə qədər SMS və MMS-i avtomatik olaraq yenidən göndərin</string>
+    <string name="settings_accent_title">Vurğu rəngi</string>
+    <string name="accent_teal">Mavi</string>
+    <string name="accent_blue">Mavi</string>
+    <string name="accent_green">Yaşıl</string>
+    <string name="accent_violet">Bənövşə</string>
+    <string name="accent_rose">Gül</string>
+    <string name="import_preferences_restored">Parametrlər və qaydalar da bərpa edildi</string>
+    <string name="settings_forward_rules_title">Göndərmə qaydaları</string>
+    <string name="settings_forward_rules_summary">Daxil olan mesajları nömrə və ya sözlə başqa nömrəyə yönləndirin</string>
+    <string name="forward_rules_title">Göndərmə qaydaları</string>
+    <string name="forward_rules_summary">Qaydaya uyğun gələn gələn SMS və MMS onları qəbul edən SİM-dən seçilmiş nömrəyə yönləndirilir. Ən azı nömrə maskası və ya söz tələb olunur.</string>
+    <string name="forward_rules_empty">Hələ ötürmə qaydaları yoxdur</string>
+    <string name="forward_rule_add">Qayda əlavə edin</string>
+    <string name="forward_rule_dialog_title">Yeni ötürmə qaydası</string>
+    <string name="forward_rule_source_label">Göndərən maskası (+7999*)</string>
+    <string name="forward_rule_keyword_label">Mətndə söz</string>
+    <string name="forward_rule_target_label">Nömrəyə yönləndirin</string>
+    <string name="forward_rule_delete">Qayda silin</string>
+    <string name="forward_rule_from">Kimdən: %1$s</string>
+    <string name="forward_rule_contains">Tərkibində: %1$s</string>
+    <string name="forward_rule_to">Kimə: %1$s</string>
+    <string name="forward_rule_hint">Maskalar rəqəmlərdən və * istifadə edir; hər ikisi təyin edildikdə hər iki şərt uyğun olmalıdır. Qayda heç vaxt mesajı göndərənə geri göndərmir.</string>
 </resources>

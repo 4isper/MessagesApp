@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">чрез %1$s</string>
     <string name="settings_auto_retry_title">Повторен опит за неуспешни изпращания</string>
     <string name="settings_auto_retry_summary">Автоматично повторно изпращане на SMS и MMS до три пъти след повреда</string>
+    <string name="settings_accent_title">Цвят на акцента</string>
+    <string name="accent_teal">Тил</string>
+    <string name="accent_blue">Синьо</string>
+    <string name="accent_green">Зелено</string>
+    <string name="accent_violet">Виолетово</string>
+    <string name="accent_rose">Роза</string>
+    <string name="import_preferences_restored">Настройките и правилата също бяха възстановени</string>
+    <string name="settings_forward_rules_title">Правила за препращане</string>
+    <string name="settings_forward_rules_summary">Препращане на входящи съобщения по номер или дума към друг номер</string>
+    <string name="forward_rules_title">Правила за препращане</string>
+    <string name="forward_rules_summary">Входящите SMS и MMS, които отговарят на правило, се препращат към избрания номер от SIM картата, която ги е получила. Изисква се поне маска на число или дума.</string>
+    <string name="forward_rules_empty">Все още няма правила за препращане</string>
+    <string name="forward_rule_add">Добавете правило</string>
+    <string name="forward_rule_dialog_title">Ново правило за препращане</string>
+    <string name="forward_rule_source_label">Маска на изпращача (+7999*)</string>
+    <string name="forward_rule_keyword_label">Дума в текст</string>
+    <string name="forward_rule_target_label">Препращане към номер</string>
+    <string name="forward_rule_delete">Изтриване на правило</string>
+    <string name="forward_rule_from">От: %1$s</string>
+    <string name="forward_rule_contains">Съдържа: %1$s</string>
+    <string name="forward_rule_to">До: %1$s</string>
+    <string name="forward_rule_hint">Маските използват цифри и *; и двете условия трябва да съвпадат, когато са зададени и двете. Правилото никога не препраща съобщение обратно към неговия подател.</string>
 </resources>

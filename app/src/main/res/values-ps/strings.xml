@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">د %1$s له لارې</string>
     <string name="settings_auto_retry_title">بیا هڅه ناکامه لیږل</string>
     <string name="settings_auto_retry_summary">د ناکامۍ وروسته تر درې ځله پورې په اتوماتيک ډول SMS او MMS بیا واستوئ</string>
+    <string name="settings_accent_title">د تلفظ رنګ</string>
+    <string name="accent_teal">تېل</string>
+    <string name="accent_blue">آبي</string>
+    <string name="accent_green">شین</string>
+    <string name="accent_violet">وایلټ</string>
+    <string name="accent_rose">ګلاب</string>
+    <string name="import_preferences_restored">ترتیبات او قواعد هم بحال شوي</string>
+    <string name="settings_forward_rules_title">د لیږلو قواعد</string>
+    <string name="settings_forward_rules_summary">راتلونکی پیغامونه د شمیرې یا کلمې له لارې بلې شمیرې ته واستوئ</string>
+    <string name="forward_rules_title">د لیږلو قواعد</string>
+    <string name="forward_rules_summary">راتلونکی SMS او MMS چې د قاعدې سره سمون لري د سیم څخه غوره شوي شمیرې ته لیږل کیږي چې دوی یې ترلاسه کړي. لږترلږه یو شمیر ماسک یا کلمې ته اړتیا ده.</string>
+    <string name="forward_rules_empty">تر اوسه د لیږلو مقررات نشته</string>
+    <string name="forward_rule_add">قاعده اضافه کړئ</string>
+    <string name="forward_rule_dialog_title">د لیږلو نوی قانون</string>
+    <string name="forward_rule_source_label">د لیږونکي ماسک (+7999*)</string>
+    <string name="forward_rule_keyword_label">په متن کې کلمه</string>
+    <string name="forward_rule_target_label">شمیره پریږدئ</string>
+    <string name="forward_rule_delete">قاعده حذف کړئ</string>
+    <string name="forward_rule_from">له: %1$s</string>
+    <string name="forward_rule_contains">لري: %1$s</string>
+    <string name="forward_rule_to">ته: %1$s</string>
+    <string name="forward_rule_hint">ماسکونه عددونه او * کاروي؛ دواړه شرایط باید سره سمون ولري کله چې دواړه تنظیم شوي وي. یو قاعده هیڅکله یو پیغام بیرته خپل لیږونکي ته نه لیږدوي.</string>
 </resources>

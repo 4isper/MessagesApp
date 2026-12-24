@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">%1$s के माध्यम से</string>
     <string name="settings_auto_retry_title">पुनर्प्रयास विफल रहा</string>
     <string name="settings_auto_retry_summary">विफलता के बाद स्वचालित रूप से तीन बार तक एसएमएस और एमएमएस पुनः भेजें</string>
+    <string name="settings_accent_title">उच्चारण रंग</string>
+    <string name="accent_teal">टील</string>
+    <string name="accent_blue">नीला</string>
+    <string name="accent_green">हरा</string>
+    <string name="accent_violet">बैंगनी</string>
+    <string name="accent_rose">गुलाब</string>
+    <string name="import_preferences_restored">सेटिंग्स और नियम भी बहाल कर दिए गए</string>
+    <string name="settings_forward_rules_title">अग्रेषण नियम</string>
+    <string name="settings_forward_rules_summary">आने वाले संदेशों को नंबर या शब्द के आधार पर दूसरे नंबर पर अग्रेषित करें</string>
+    <string name="forward_rules_title">अग्रेषण नियम</string>
+    <string name="forward_rules_summary">आने वाले एसएमएस और एमएमएस जो किसी नियम से मेल खाते हैं, उन्हें प्राप्त सिम से चुने गए नंबर पर भेज दिए जाते हैं। कम से कम एक नंबर मास्क या एक शब्द तो चाहिए ही.</string>
+    <string name="forward_rules_empty">अभी तक कोई अग्रेषण नियम नहीं है</string>
+    <string name="forward_rule_add">नियम जोड़ें</string>
+    <string name="forward_rule_dialog_title">नया अग्रेषण नियम</string>
+    <string name="forward_rule_source_label">प्रेषक मास्क (+7999*)</string>
+    <string name="forward_rule_keyword_label">पाठ में शब्द</string>
+    <string name="forward_rule_target_label">नंबर पर अग्रेषित करें</string>
+    <string name="forward_rule_delete">नियम हटाएँ</string>
+    <string name="forward_rule_from">प्रेषक: %1$s</string>
+    <string name="forward_rule_contains">शामिल हैं: %1$s</string>
+    <string name="forward_rule_to">प्रति: %1$s</string>
+    <string name="forward_rule_hint">मास्क अंकों का उपयोग करते हैं और *; जब दोनों सेट हों तो दोनों स्थितियाँ मेल खानी चाहिए। एक नियम कभी भी किसी संदेश को उसके प्रेषक को वापस अग्रेषित नहीं करता है।</string>
 </resources>

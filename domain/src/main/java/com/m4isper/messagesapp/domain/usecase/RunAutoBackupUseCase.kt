@@ -17,6 +17,7 @@ class RunAutoBackupUseCase(
     private val settingsStore: SettingsStore,
     private val repository: ConversationRepository,
     private val storage: AutoBackupStorage,
+    private val preferences: CollectBackupPreferencesUseCase? = null,
     private val clock: () -> Long = System::currentTimeMillis,
 ) {
     suspend operator fun invoke(force: Boolean = false): AutoBackupOutcome {
@@ -38,7 +39,7 @@ class RunAutoBackupUseCase(
         password: String,
     ): AutoBackupOutcome {
         val fileName = autoBackupFileName(now)
-        val json = buildBackupJson(repository.loadMessagesForBackup(), now)
+        val json = buildBackupJson(repository.loadMessagesForBackup(), now, preferences?.invoke())
         val content = if (password.isEmpty()) json else encryptBackup(json, password)
         if (!storage.save(folder, fileName, content)) {
             settingsStore.setAutoBackupLastFailedAtMillis(now)

@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">%1$s හරහා</string>
     <string name="settings_auto_retry_title">යැවීම අසාර්ථක විය</string>
     <string name="settings_auto_retry_summary">අසාර්ථක වීමෙන් පසු තුන් වරක් දක්වා SMS සහ MMS ස්වයංක්‍රීයව යවන්න</string>
+    <string name="settings_accent_title">උච්චාරණ වර්ණය</string>
+    <string name="accent_teal">ටීල්</string>
+    <string name="accent_blue">නිල්</string>
+    <string name="accent_green">කොළ පාටයි</string>
+    <string name="accent_violet">වයලට්</string>
+    <string name="accent_rose">රෝස</string>
+    <string name="import_preferences_restored">සැකසීම් සහ රීති ද ප්‍රතිසාධනය කරන ලදී</string>
+    <string name="settings_forward_rules_title">යොමු කිරීමේ නීති</string>
+    <string name="settings_forward_rules_summary">එන පණිවිඩ අංකයෙන් හෝ වචනයෙන් වෙනත් අංකයකට යොමු කරන්න</string>
+    <string name="forward_rules_title">යොමු කිරීමේ නීති</string>
+    <string name="forward_rules_summary">රීතියකට ගැලපෙන එන SMS සහ MMS ඒවා ලැබුණු SIM එකෙන් තෝරාගත් අංකයට යොමු කෙරේ. අවම වශයෙන් අංක ආවරණයක් හෝ වචනයක් අවශ්‍ය වේ.</string>
+    <string name="forward_rules_empty">තවමත් යොමු කිරීමේ නීති නොමැත</string>
+    <string name="forward_rule_add">රීතිය එක් කරන්න</string>
+    <string name="forward_rule_dialog_title">නව යොමු කිරීමේ රීතිය</string>
+    <string name="forward_rule_source_label">යවන්නාගේ වෙස් මුහුණ (+7999*)</string>
+    <string name="forward_rule_keyword_label">පෙළෙහි වචනය</string>
+    <string name="forward_rule_target_label">අංකයට යොමු කරන්න</string>
+    <string name="forward_rule_delete">රීතිය මකන්න</string>
+    <string name="forward_rule_from">වෙතින්: %1$s</string>
+    <string name="forward_rule_contains">අඩංගු වන්නේ: %1$s</string>
+    <string name="forward_rule_to">වෙත: %1$s</string>
+    <string name="forward_rule_hint">වෙස් මුහුණු ඉලක්කම් සහ *; දෙකම සකසා ඇති විට කොන්දේසි දෙකම ගැලපිය යුතුය. රීතියක් කිසි විටෙකත් පණිවිඩයක් යවන්නා වෙත ආපසු නොයවයි.</string>
 </resources>

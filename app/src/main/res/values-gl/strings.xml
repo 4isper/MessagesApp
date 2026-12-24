@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">a través de %1$s</string>
     <string name="settings_auto_retry_title">Reintento de envíos errados</string>
     <string name="settings_auto_retry_summary">Volve enviar SMS e MMS automaticamente ata tres veces despois dun fallo</string>
+    <string name="settings_accent_title">Cor de acento</string>
+    <string name="accent_teal">Cerceta</string>
+    <string name="accent_blue">Azul</string>
+    <string name="accent_green">Verde</string>
+    <string name="accent_violet">Violeta</string>
+    <string name="accent_rose">Rosa</string>
+    <string name="import_preferences_restored">Tamén se restauráronse a configuración e as regras</string>
+    <string name="settings_forward_rules_title">Normas de reenvío</string>
+    <string name="settings_forward_rules_summary">Reenviar as mensaxes entrantes por número ou palabra a outro número</string>
+    <string name="forward_rules_title">Normas de reenvío</string>
+    <string name="forward_rules_summary">Os SMS e MMS entrantes que coincidan cunha regra envíanse ao número escollido desde a SIM que os recibiu. Requírese polo menos unha máscara numérica ou unha palabra.</string>
+    <string name="forward_rules_empty">Aínda non hai regras de reenvío</string>
+    <string name="forward_rule_add">Engadir regra</string>
+    <string name="forward_rule_dialog_title">Nova regra de reenvío</string>
+    <string name="forward_rule_source_label">Máscara de remitente (+7999*)</string>
+    <string name="forward_rule_keyword_label">Palabra en texto</string>
+    <string name="forward_rule_target_label">Reenviar ao número</string>
+    <string name="forward_rule_delete">Eliminar regra</string>
+    <string name="forward_rule_from">Desde: %1$s</string>
+    <string name="forward_rule_contains">Contén: %1$s</string>
+    <string name="forward_rule_to">Para: %1$s</string>
+    <string name="forward_rule_hint">As máscaras usan díxitos e *; ambas as condicións deben coincidir cando se establecen ambas. Unha regra nunca reenvía unha mensaxe ao seu remitente.</string>
 </resources>

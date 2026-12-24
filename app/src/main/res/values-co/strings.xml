@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">via %1$s</string>
     <string name="settings_auto_retry_title">Riprova i mandati falluti</string>
     <string name="settings_auto_retry_summary">Rienvia automaticamente SMS è MMS finu à trè volte dopu un fallimentu</string>
+    <string name="settings_accent_title">Culore accentu</string>
+    <string name="accent_teal">Teal</string>
+    <string name="accent_blue">Turchinu</string>
+    <string name="accent_green">Verde</string>
+    <string name="accent_violet">Viola</string>
+    <string name="accent_rose">Rose</string>
+    <string name="import_preferences_restored">I paràmetri è e regule sò stati restaurati ancu</string>
+    <string name="settings_forward_rules_title">Reguli di spedizione</string>
+    <string name="settings_forward_rules_summary">Trasmette i missaghji ricevuti per numeru o parolla à un altru numeru</string>
+    <string name="forward_rules_title">Reguli di spedizione</string>
+    <string name="forward_rules_summary">L\'SMS è l\'MMS entranti chì currispondenu à una regula sò trasmessi à u numeru sceltu da a SIM chì li riceve. Almenu una maschera numerica o una parolla hè necessaria.</string>
+    <string name="forward_rules_empty">Nisuna regule di spedizione ancora</string>
+    <string name="forward_rule_add">Aghjunghjite a regula</string>
+    <string name="forward_rule_dialog_title">Nova regula di spedizione</string>
+    <string name="forward_rule_source_label">Mascara di mittente (+7999*)</string>
+    <string name="forward_rule_keyword_label">Parola in testu</string>
+    <string name="forward_rule_target_label">Avanzate à u numeru</string>
+    <string name="forward_rule_delete">Sguassà a regula</string>
+    <string name="forward_rule_from">Da: %1$s</string>
+    <string name="forward_rule_contains">Cuntene : %1$s</string>
+    <string name="forward_rule_to">À : %1$s</string>
+    <string name="forward_rule_hint">E maschere usanu cifre è *; e duie cundizioni devenu cuncordà quandu e duie sò stabilite. Una regula ùn rinvia mai un missaghju à u so mittente.</string>
 </resources>

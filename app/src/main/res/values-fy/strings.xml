@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">fia %1$s</string>
     <string name="settings_auto_retry_title">Opnij besykje mislearre ferstjoeren</string>
     <string name="settings_auto_retry_summary">Stjoer SMS en MMS automatysk opnij oant trije kear nei in mislearring</string>
+    <string name="settings_accent_title">Accent kleur</string>
+    <string name="accent_teal">Teal</string>
+    <string name="accent_blue">Blau</string>
+    <string name="accent_green">Grien</string>
+    <string name="accent_violet">Fiolet</string>
+    <string name="accent_rose">Roas</string>
+    <string name="import_preferences_restored">Ynstellings en regels waarden ek werombrocht</string>
+    <string name="settings_forward_rules_title">Forwarding regels</string>
+    <string name="settings_forward_rules_summary">Trochstjoere ynkommende berjochten troch nûmer of wurd nei in oar nûmer</string>
+    <string name="forward_rules_title">Forwarding regels</string>
+    <string name="forward_rules_summary">Ynkommende SMS en MMS dy\'t oerienkomme mei in regel wurde trochstjoerd nei it keazen nûmer fan \'e SIM dy\'t se ûntfongen hat. Op syn minst in nûmermasker of in wurd is ferplicht.</string>
+    <string name="forward_rules_empty">Noch gjin trochstjoerregels</string>
+    <string name="forward_rule_add">Regel tafoegje</string>
+    <string name="forward_rule_dialog_title">Nije trochstjoerregel</string>
+    <string name="forward_rule_source_label">Stjoermasker (+7999*)</string>
+    <string name="forward_rule_keyword_label">Wurd yn tekst</string>
+    <string name="forward_rule_target_label">Trochstjoere nei nûmer</string>
+    <string name="forward_rule_delete">Regel wiskje</string>
+    <string name="forward_rule_from">Fan: %1$s</string>
+    <string name="forward_rule_contains">Befettet: %1$s</string>
+    <string name="forward_rule_to">Oan: %1$s</string>
+    <string name="forward_rule_hint">Maskers brûke sifers en *; beide betingsten moatte oerienkomme as beide ynsteld binne. In regel stjoert noait in berjocht werom nei de stjoerder.</string>
 </resources>

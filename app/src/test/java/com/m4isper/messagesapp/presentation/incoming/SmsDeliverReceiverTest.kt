@@ -7,7 +7,10 @@ import android.app.NotificationManager
 import com.m4isper.messagesapp.MessagesApplication
 import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.data.flags.SharedPrefsConversationFlagsStore
+import com.m4isper.messagesapp.data.forward.SharedPrefsForwardRulesStore
 import com.m4isper.messagesapp.data.settings.SharedPrefsSettingsStore
+import com.m4isper.messagesapp.domain.model.ForwardRule
+import com.m4isper.messagesapp.domain.model.ForwardRules
 import com.m4isper.messagesapp.domain.model.IncomingSmsPart
 import com.m4isper.messagesapp.testing.EmptyMmsProvider
 import com.m4isper.messagesapp.testing.FakeSmsProvider
@@ -160,8 +163,38 @@ class SmsDeliverReceiverTest {
         assertNotNull(notification.bubbleMetadata)
     }
 
+    @Test
+    fun `forwarding rule sends incoming sms to the target number`() {
+        runBlocking {
+            SharedPrefsForwardRulesStore(context).setRules(
+                ForwardRules(listOf(ForwardRule(id = "r1", sourcePattern = "+7999*", target = FORWARD_TARGET))),
+            )
+        }
+
+        deliverIncoming("Код 1234", subscriptionId = 2)
+
+        waitUntil { provider.inserts.any { values -> values.getAsString("address") == FORWARD_TARGET } }
+        val forwarded = provider.inserts.first { values -> values.getAsString("address") == FORWARD_TARGET }
+        assertEquals("Код 1234", forwarded.getAsString("body"))
+    }
+
+    @Test
+    fun `forwarding rule never sends the message back to its sender`() {
+        runBlocking {
+            SharedPrefsForwardRulesStore(context).setRules(
+                ForwardRules(listOf(ForwardRule(id = "r1", sourcePattern = "+7999*", target = address))),
+            )
+        }
+
+        deliverIncoming("Привет")
+
+        waitUntil { shadowOf(manager).getNotification(threadId.toInt()) != null }
+        assertEquals(1, provider.inserts.count { values -> values.getAsString("address") == address })
+    }
+
     private companion object {
         const val THREAD_ID = 4L
         const val ADDRESS = "+79990003344"
+        const val FORWARD_TARGET = "+79990005555"
     }
 }

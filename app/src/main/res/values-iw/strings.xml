@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">דרך %1$s</string>
     <string name="settings_auto_retry_title">נסה שוב שליחה נכשלה</string>
     <string name="settings_auto_retry_summary">שלח שוב SMS ו-MMS עד שלוש פעמים לאחר תקלה</string>
+    <string name="settings_accent_title">צבע מבטא</string>
+    <string name="accent_teal">צהבהב</string>
+    <string name="accent_blue">כְּחוֹל</string>
+    <string name="accent_green">יָרוֹק</string>
+    <string name="accent_violet">סָגוֹל</string>
+    <string name="accent_rose">וֶרֶד</string>
+    <string name="import_preferences_restored">גם ההגדרות והכללים שוחזרו</string>
+    <string name="settings_forward_rules_title">כללי העברה</string>
+    <string name="settings_forward_rules_summary">העבר הודעות נכנסות לפי מספר או מילה למספר אחר</string>
+    <string name="forward_rules_title">כללי העברה</string>
+    <string name="forward_rules_summary">SMS ו-MMS נכנסים התואמים כלל מועברים למספר הנבחר מה-SIM שקיבל אותם. נדרשת מסיכת מספר או מילה לפחות.</string>
+    <string name="forward_rules_empty">אין עדיין חוקי העברה</string>
+    <string name="forward_rule_add">הוסף כלל</string>
+    <string name="forward_rule_dialog_title">כלל חדש להעברה</string>
+    <string name="forward_rule_source_label">מסיכת שולח (+7999*)</string>
+    <string name="forward_rule_keyword_label">מילה בטקסט</string>
+    <string name="forward_rule_target_label">העבר למספר</string>
+    <string name="forward_rule_delete">מחק כלל</string>
+    <string name="forward_rule_from">מאת: %1$s</string>
+    <string name="forward_rule_contains">מכיל: %1$s</string>
+    <string name="forward_rule_to">אל: %1$s</string>
+    <string name="forward_rule_hint">מסכות משתמשות בספרות ו-*; שני התנאים חייבים להתאים כאשר שניהם מוגדרים. כלל לעולם לא מעביר הודעה בחזרה לשולח שלה.</string>
 </resources>

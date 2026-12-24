@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">%1$s வழியாக</string>
     <string name="settings_auto_retry_title">மீண்டும் முயற்சி தோல்வியடைந்த அனுப்புதல்கள்</string>
     <string name="settings_auto_retry_summary">தோல்விக்குப் பிறகு மூன்று முறை வரை தானாகவே SMS மற்றும் MMS ஐ மீண்டும் அனுப்பவும்</string>
+    <string name="settings_accent_title">உச்சரிப்பு நிறம்</string>
+    <string name="accent_teal">டீல்</string>
+    <string name="accent_blue">நீலம்</string>
+    <string name="accent_green">பச்சை</string>
+    <string name="accent_violet">வயலட்</string>
+    <string name="accent_rose">ரோஜா</string>
+    <string name="import_preferences_restored">அமைப்புகளும் விதிகளும் மீட்டெடுக்கப்பட்டன</string>
+    <string name="settings_forward_rules_title">பகிர்தல் விதிகள்</string>
+    <string name="settings_forward_rules_summary">உள்வரும் செய்திகளை எண் அல்லது வார்த்தை மூலம் வேறு எண்ணுக்கு அனுப்பவும்</string>
+    <string name="forward_rules_title">பகிர்தல் விதிகள்</string>
+    <string name="forward_rules_summary">ஒரு விதியுடன் பொருந்தக்கூடிய உள்வரும் SMS மற்றும் MMS அவற்றைப் பெற்ற சிம்மில் இருந்து தேர்ந்தெடுக்கப்பட்ட எண்ணுக்கு அனுப்பப்படும். குறைந்தபட்சம் ஒரு எண் முகமூடி அல்லது ஒரு வார்த்தை தேவை.</string>
+    <string name="forward_rules_empty">இன்னும் பகிர்தல் விதிகள் இல்லை</string>
+    <string name="forward_rule_add">விதியைச் சேர்க்கவும்</string>
+    <string name="forward_rule_dialog_title">புதிய பகிர்தல் விதி</string>
+    <string name="forward_rule_source_label">அனுப்புநர் முகமூடி (+7999*)</string>
+    <string name="forward_rule_keyword_label">உரையில் சொல்</string>
+    <string name="forward_rule_target_label">எண்ணுக்கு முன்னோக்கி</string>
+    <string name="forward_rule_delete">விதியை நீக்கு</string>
+    <string name="forward_rule_from">அனுப்புபவர்: %1$s</string>
+    <string name="forward_rule_contains">கொண்டுள்ளது: %1$s</string>
+    <string name="forward_rule_to">பெறுநர்: %1$s</string>
+    <string name="forward_rule_hint">முகமூடிகள் இலக்கங்களைப் பயன்படுத்துகின்றன மற்றும் *; இரண்டும் அமைக்கப்படும் போது இரண்டு நிபந்தனைகளும் பொருந்த வேண்டும். ஒரு விதி ஒரு செய்தியை அனுப்புபவருக்கு திருப்பி அனுப்புவதில்லை.</string>
 </resources>

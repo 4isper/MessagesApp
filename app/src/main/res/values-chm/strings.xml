@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">%1$s гоч</string>
     <string name="settings_auto_retry_title">Уэш тӧчен колтымо лектын огыл</string>
     <string name="settings_auto_retry_summary">Автоматически SMS ден MMS-ым кум гана марте колтымо деч вара</string>
+    <string name="settings_accent_title">Акцент тӱс</string>
+    <string name="accent_teal">Тел</string>
+    <string name="accent_blue">Көк</string>
+    <string name="accent_green">Ужар</string>
+    <string name="accent_violet">Виолетта</string>
+    <string name="accent_rose">Роза</string>
+    <string name="import_preferences_restored">Настройко ден правил-влакым тыгак пӧртылтеныт</string>
+    <string name="settings_forward_rules_title">Переадресация правил-влак</string>
+    <string name="settings_forward_rules_summary">Толшо серышым номер але мут дене вес номерыш колташ</string>
+    <string name="forward_rules_title">Переадресация правил-влак</string>
+    <string name="forward_rules_summary">Правиллан келшыше пурышо SMS ден MMS-влакым нуным налше SIM-карта гыч ойырен налме номерыш колтат. Кеч числа маска але мут кӱлеш.</string>
+    <string name="forward_rules_empty">Эше колтымо правил уке</string>
+    <string name="forward_rule_add">Правилым ешарыза</string>
+    <string name="forward_rule_dialog_title">У колтымо правил</string>
+    <string name="forward_rule_source_label">Колтышо маска (+7999*)</string>
+    <string name="forward_rule_keyword_label">Текстыште мут</string>
+    <string name="forward_rule_target_label">Номерыш колташ</string>
+    <string name="forward_rule_delete">Правилым кораҥдаш</string>
+    <string name="forward_rule_from">%1$s гыч</string>
+    <string name="forward_rule_contains">Содержанийже: %1$s</string>
+    <string name="forward_rule_to">%1$s деке</string>
+    <string name="forward_rule_hint">Маска-влак цифр ден *-влакым кучылтыт; кок условий келшен толшаш улыт, кунам коктынат шындалтыт. Правил нигунамат серышым колтышо деке ок колто.</string>
 </resources>

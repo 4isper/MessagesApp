@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">über %1$s</string>
     <string name="settings_auto_retry_title">Versuchen Sie fehlgeschlagene Versendungen erneut</string>
     <string name="settings_auto_retry_summary">Senden Sie SMS und MMS nach einem Fehler bis zu dreimal automatisch erneut</string>
+    <string name="settings_accent_title">Akzentfarbe</string>
+    <string name="accent_teal">Blaugrün</string>
+    <string name="accent_blue">Blau</string>
+    <string name="accent_green">Grün</string>
+    <string name="accent_violet">Violett</string>
+    <string name="accent_rose">Rose</string>
+    <string name="import_preferences_restored">Einstellungen und Regeln wurden ebenfalls wiederhergestellt</string>
+    <string name="settings_forward_rules_title">Weiterleitungsregeln</string>
+    <string name="settings_forward_rules_summary">Eingehende Nachrichten per Nummer oder Wort an eine andere Nummer weiterleiten</string>
+    <string name="forward_rules_title">Weiterleitungsregeln</string>
+    <string name="forward_rules_summary">Eingehende SMS und MMS, die einer Regel entsprechen, werden an die ausgewählte Nummer der SIM-Karte weitergeleitet, die sie empfangen hat. Es ist mindestens eine Zahlenmaske oder ein Wort erforderlich.</string>
+    <string name="forward_rules_empty">Noch keine Weiterleitungsregeln</string>
+    <string name="forward_rule_add">Regel hinzufügen</string>
+    <string name="forward_rule_dialog_title">Neue Weiterleitungsregel</string>
+    <string name="forward_rule_source_label">Absendermaske (+7999*)</string>
+    <string name="forward_rule_keyword_label">Wort im Text</string>
+    <string name="forward_rule_target_label">Weiterleiten an Nummer</string>
+    <string name="forward_rule_delete">Regel löschen</string>
+    <string name="forward_rule_from">Von: %1$s</string>
+    <string name="forward_rule_contains">Enthält: %1$s</string>
+    <string name="forward_rule_to">An: %1$s</string>
+    <string name="forward_rule_hint">Masken verwenden Ziffern und *; Beide Bedingungen müssen übereinstimmen, wenn beide festgelegt sind. Eine Regel leitet eine Nachricht niemals an ihren Absender zurück.</string>
 </resources>

@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">kudzera %1$s</string>
     <string name="settings_auto_retry_title">Yesaninso kutumiza zomwe zalephera</string>
     <string name="settings_auto_retry_summary">Tumizaninso zokha ma SMS ndi MMS mpaka katatu mukalephera</string>
+    <string name="settings_accent_title">Mtundu wa mawu</string>
+    <string name="accent_teal">Teal</string>
+    <string name="accent_blue">Buluu</string>
+    <string name="accent_green">Green</string>
+    <string name="accent_violet">Violet</string>
+    <string name="accent_rose">Rose</string>
+    <string name="import_preferences_restored">Zokonda ndi malamulo adabwezeretsedwanso</string>
+    <string name="settings_forward_rules_title">Malamulo otumizira</string>
+    <string name="settings_forward_rules_summary">Tumizani mauthenga obwera ndi nambala kapena mawu ku nambala ina</string>
+    <string name="forward_rules_title">Malamulo otumizira</string>
+    <string name="forward_rules_summary">Ma SMS obwera ndi MMS omwe amafanana ndi lamulo amatumizidwa ku nambala yosankhidwa kuchokera ku SIM yomwe idalandira. Pakufunika chigoba cha nambala kapena mawu.</string>
+    <string name="forward_rules_empty">Palibe malamulo otumizira panobe</string>
+    <string name="forward_rule_add">Onjezani lamulo</string>
+    <string name="forward_rule_dialog_title">Lamulo latsopano lotumizira</string>
+    <string name="forward_rule_source_label">Wotumiza chigoba (+7999*)</string>
+    <string name="forward_rule_keyword_label">Mawu m\'malemba</string>
+    <string name="forward_rule_target_label">Pitani ku nambala</string>
+    <string name="forward_rule_delete">Chotsani lamulo</string>
+    <string name="forward_rule_from">Kuchokera ku: %1$s</string>
+    <string name="forward_rule_contains">Muli: %1$s</string>
+    <string name="forward_rule_to">Kwa: %1$s</string>
+    <string name="forward_rule_hint">Masks amagwiritsa ntchito manambala ndi *; zinthu zonse ziyenera kufanana pamene zonse zakhazikitsidwa. Lamulo silitumiza uthenga kwa wotumiza.</string>
 </resources>

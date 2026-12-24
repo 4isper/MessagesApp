@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">%1$s aracılığıyla</string>
     <string name="settings_auto_retry_title">Başarısız gönderimleri yeniden dene</string>
     <string name="settings_auto_retry_summary">Arıza sonrasında SMS ve MMS\'i üç defaya kadar otomatik olarak yeniden gönderin</string>
+    <string name="settings_accent_title">Vurgu rengi</string>
+    <string name="accent_teal">turkuaz</string>
+    <string name="accent_blue">Mavi</string>
+    <string name="accent_green">Yeşil</string>
+    <string name="accent_violet">Menekşe</string>
+    <string name="accent_rose">Gül</string>
+    <string name="import_preferences_restored">Ayarlar ve kurallar da geri yüklendi</string>
+    <string name="settings_forward_rules_title">İletim kuralları</string>
+    <string name="settings_forward_rules_summary">Gelen mesajları numaraya veya kelimeye göre başka bir numaraya iletme</string>
+    <string name="forward_rules_title">İletim kuralları</string>
+    <string name="forward_rules_summary">Bir kuralla eşleşen gelen SMS ve MMS, onları alan SIM\'den seçilen numaraya iletilir. En az bir sayı maskesi veya bir kelime gereklidir.</string>
+    <string name="forward_rules_empty">Henüz iletim kuralı yok</string>
+    <string name="forward_rule_add">Kural ekle</string>
+    <string name="forward_rule_dialog_title">Yeni iletim kuralı</string>
+    <string name="forward_rule_source_label">Gönderici maskesi (+7999*)</string>
+    <string name="forward_rule_keyword_label">Metindeki kelime</string>
+    <string name="forward_rule_target_label">Numaraya ilet</string>
+    <string name="forward_rule_delete">Kuralı sil</string>
+    <string name="forward_rule_from">Gönderen: %1$s</string>
+    <string name="forward_rule_contains">İçeriği: %1$s</string>
+    <string name="forward_rule_to">Alıcı: %1$s</string>
+    <string name="forward_rule_hint">Maskeler rakam ve * kullanır; her ikisi de ayarlandığında her iki koşulun da eşleşmesi gerekir. Bir kural hiçbir zaman bir mesajı gönderene geri iletmez.</string>
 </resources>

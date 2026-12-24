@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">caur %1$s</string>
     <string name="settings_auto_retry_title">Atkuortuots raudzejums naizadeve syuta .</string>
     <string name="settings_auto_retry_summary">100 doc#1159 Automatiski puorsyuteit SMS i MMS leidz pat trejom reizem piec naveiksmis .</string>
+    <string name="settings_accent_title">Akcentu kruosa .</string>
+    <string name="accent_teal">Teals</string>
+    <string name="accent_blue">Zyls</string>
+    <string name="accent_green">Zaļš</string>
+    <string name="accent_violet">Violeta</string>
+    <string name="accent_rose">Rūze</string>
+    <string name="import_preferences_restored">100 doc#1159 Tyka atjaunuoti ari īstatejumi i nūteikumi .</string>
+    <string name="settings_forward_rules_title">Pōrsyuteišonas nūteikumi .</string>
+    <string name="settings_forward_rules_summary">100 doc#1163 īnuokūšūs ziņuojumus puorsyuteit ar numeri voi vuordu iz cytu numeri .</string>
+    <string name="forward_rules_title">Pōrsyuteišonas nūteikumi .</string>
+    <string name="forward_rules_summary">Īnuokūšī SMS i MMS, kas atbylst kaidam nūteikumam, teik puorsyuteiti iz izvālātū numuru nu SIM kartis, kas tūs sajiems. Vajadzeiga vysmoz skaitļu maska ​​voi vuords.</string>
+    <string name="forward_rules_empty">100 doc#1159 Vēļ nav puorsyuteišonys nūsacejumu .</string>
+    <string name="forward_rule_add">Pīvīnuot nūsacejumu</string>
+    <string name="forward_rule_dialog_title">Jauns puorsyuteišonys nūteikums .</string>
+    <string name="forward_rule_source_label">Syuteituoja maska ​​(+7999*)</string>
+    <string name="forward_rule_keyword_label">Vuords tekstā .</string>
+    <string name="forward_rule_target_label">Iz prīšku iz numuru 1 .</string>
+    <string name="forward_rule_delete">Izdzēst nūteikumu</string>
+    <string name="forward_rule_from">Nu: %1$s</string>
+    <string name="forward_rule_contains">Satur: %1$s</string>
+    <string name="forward_rule_to">Iz: %1$s</string>
+    <string name="forward_rule_hint">Maskuos izmontoj cyparus i *; obejim nūsacejumim ir juoatbylst, kod obeji ir nūteikti. Nūteikums nikod napuorsyuta viestejumu atpakaļ tuo syuteituojam.</string>
 </resources>

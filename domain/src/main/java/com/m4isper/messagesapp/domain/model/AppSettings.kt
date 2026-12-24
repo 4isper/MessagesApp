@@ -25,6 +25,8 @@ data class AppSettings(
     val dynamicColor: Boolean = true,
     /** Чистый чёрный фон вместо тёмно-серого в тёмной теме (AMOLED). */
     val amoledBlack: Boolean = false,
+    /** Акцентная палитра брендовой темы, когда динамические цвета выключены. */
+    val accentColor: AccentColor = AccentColor.TEAL,
     val notificationsEnabled: Boolean = true,
     val defaultSimId: Int? = null,
     /** BCP-47 тег выбранного языка или пусто, когда язык берётся из системы. */

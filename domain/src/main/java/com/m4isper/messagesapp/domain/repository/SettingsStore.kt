@@ -1,5 +1,6 @@
 package com.m4isper.messagesapp.domain.repository
 
+import com.m4isper.messagesapp.domain.model.AccentColor
 import com.m4isper.messagesapp.domain.model.AppSettings
 import com.m4isper.messagesapp.domain.model.ChatTextSize
 import com.m4isper.messagesapp.domain.model.MmsQuality
@@ -22,6 +23,9 @@ interface SettingsStore {
 
     /** Чистый чёрный фон в тёмной теме (AMOLED). */
     suspend fun setAmoledBlack(enabled: Boolean)
+
+    /** Акцентная палитра при выключенных динамических цветах. */
+    suspend fun setAccentColor(color: AccentColor)
 
     suspend fun setNotificationsEnabled(enabled: Boolean)
 

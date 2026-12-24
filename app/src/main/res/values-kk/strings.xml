@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">%1$s арқылы</string>
     <string name="settings_auto_retry_title">Жіберулерді қайталау сәтсіз аяқталды</string>
     <string name="settings_auto_retry_summary">Сәтсіздіктен кейін SMS және MMS хабарламаларын үш ретке дейін автоматты түрде қайта жіберіңіз</string>
+    <string name="settings_accent_title">Акцент түсі</string>
+    <string name="accent_teal">Қызғылт</string>
+    <string name="accent_blue">Көк</string>
+    <string name="accent_green">Жасыл</string>
+    <string name="accent_violet">Күлгін</string>
+    <string name="accent_rose">Роза</string>
+    <string name="import_preferences_restored">Параметрлер мен ережелер де қалпына келтірілді</string>
+    <string name="settings_forward_rules_title">Қайта жіберу ережелері</string>
+    <string name="settings_forward_rules_summary">Кіріс хабарламаларды нөмір немесе сөз бойынша басқа нөмірге бағыттаңыз</string>
+    <string name="forward_rules_title">Қайта жіберу ережелері</string>
+    <string name="forward_rules_summary">Ережеге сәйкес келетін кіріс SMS және MMS оларды алған SIM картасынан таңдалған нөмірге жіберіледі. Кем дегенде сандық маска немесе сөз қажет.</string>
+    <string name="forward_rules_empty">Әзірге қайта жіберу ережелері жоқ</string>
+    <string name="forward_rule_add">Ереже қосу</string>
+    <string name="forward_rule_dialog_title">Жаңа жіберу ережесі</string>
+    <string name="forward_rule_source_label">Жіберуші маскасы (+7999*)</string>
+    <string name="forward_rule_keyword_label">Мәтіндегі сөз</string>
+    <string name="forward_rule_target_label">Нөмірге бағыттау</string>
+    <string name="forward_rule_delete">Ережені жою</string>
+    <string name="forward_rule_from">Кімнен: %1$s</string>
+    <string name="forward_rule_contains">Құрамында: %1$s</string>
+    <string name="forward_rule_to">Кімге: %1$s</string>
+    <string name="forward_rule_hint">Маскалар сандарды және * пайдаланады; екеуі де орнатылған кезде екі шарт сәйкес келуі керек. Ереже хабарламаны жіберушіге ешқашан жібермейді.</string>
 </resources>

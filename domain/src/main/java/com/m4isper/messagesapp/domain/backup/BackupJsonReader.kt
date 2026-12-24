@@ -15,7 +15,8 @@ internal fun readJsonBackup(text: String): ParsedBackup? {
         val message = backupMessageOf(item)
         if (message == null) skipped++ else messages += message
     }
-    return ParsedBackup(BackupFormat.JSON, messages, skipped)
+    val preferences = readBackupPreferences(root?.fields?.get("preferences"))
+    return ParsedBackup(BackupFormat.JSON, messages, skipped, preferences = preferences)
 }
 
 /** Одно сообщение из массива `messages`; `null` — повреждённая запись. */

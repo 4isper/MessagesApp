@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">بذریعہ %1$s</string>
     <string name="settings_auto_retry_title">دوبارہ کوشش ناکام بھیجیں۔</string>
     <string name="settings_auto_retry_summary">ناکامی کے بعد تین بار تک خود بخود SMS اور MMS دوبارہ بھیجیں۔</string>
+    <string name="settings_accent_title">لہجے کا رنگ</string>
+    <string name="accent_teal">ٹیل</string>
+    <string name="accent_blue">نیلا</string>
+    <string name="accent_green">سبز</string>
+    <string name="accent_violet">وایلیٹ</string>
+    <string name="accent_rose">گلاب</string>
+    <string name="import_preferences_restored">سیٹنگز اور رولز بھی بحال کر دیے گئے۔</string>
+    <string name="settings_forward_rules_title">فارورڈنگ کے قواعد</string>
+    <string name="settings_forward_rules_summary">آنے والے پیغامات کو نمبر یا لفظ کے ذریعے دوسرے نمبر پر بھیجیں۔</string>
+    <string name="forward_rules_title">فارورڈنگ کے قواعد</string>
+    <string name="forward_rules_summary">آنے والے ایس ایم ایس اور ایم ایم ایس جو کسی اصول سے مماثلت رکھتے ہیں ان کو موصول ہونے والی سم سے منتخب کردہ نمبر پر بھیج دیا جاتا ہے۔ کم از کم ایک عدد ماسک یا ایک لفظ درکار ہے۔</string>
+    <string name="forward_rules_empty">ابھی تک کوئی فارورڈنگ اصول نہیں۔</string>
+    <string name="forward_rule_add">اصول شامل کریں۔</string>
+    <string name="forward_rule_dialog_title">فارورڈنگ کا نیا اصول</string>
+    <string name="forward_rule_source_label">بھیجنے والا ماسک (+7999*)</string>
+    <string name="forward_rule_keyword_label">متن میں لفظ</string>
+    <string name="forward_rule_target_label">نمبر پر فارورڈ کریں۔</string>
+    <string name="forward_rule_delete">اصول کو حذف کریں۔</string>
+    <string name="forward_rule_from">منجانب: %1$s</string>
+    <string name="forward_rule_contains">پر مشتمل ہے: %1$s</string>
+    <string name="forward_rule_to">بنام: %1$s</string>
+    <string name="forward_rule_hint">ماسک ہندسوں کا استعمال کرتے ہیں اور *؛ جب دونوں سیٹ ہوں تو دونوں شرائط مماثل ہونی چاہئیں۔ ایک اصول کبھی بھی پیغام بھیجنے والے کو واپس نہیں بھیجتا ہے۔</string>
 </resources>

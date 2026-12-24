@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">%1$s မှတဆင့်</string>
     <string name="settings_auto_retry_title">မအောင်မြင်သော ပေးပို့မှုများကို ထပ်မံကြိုးစားပါ။</string>
     <string name="settings_auto_retry_summary">ပျက်ကွက်ပြီးနောက် သုံးကြိမ်အထိ SMS နှင့် MMS ကို အလိုအလျောက်ပြန်ပို့ပါ။</string>
+    <string name="settings_accent_title">လေယူလေသိမ်းအရောင်</string>
+    <string name="accent_teal">စိမ်းပြာရောင်</string>
+    <string name="accent_blue">အပြာ</string>
+    <string name="accent_green">အစိမ်းရောင်</string>
+    <string name="accent_violet">ခရမ်းရောင်</string>
+    <string name="accent_rose">နှင်းဆီ</string>
+    <string name="import_preferences_restored">ဆက်တင်များနှင့် စည်းမျဥ်းစည်းကမ်းများကိုလည်း ပြန်လည်ရယူခဲ့သည်။</string>
+    <string name="settings_forward_rules_title">ထပ်ဆင့်စည်းမျဉ်းများ</string>
+    <string name="settings_forward_rules_summary">နံပါတ် သို့မဟုတ် စကားလုံးဖြင့် အဝင်မက်ဆေ့ဂျ်များကို အခြားနံပါတ်သို့ ထပ်ဆင့်ပို့ပါ။</string>
+    <string name="forward_rules_title">ထပ်ဆင့်စည်းမျဉ်းများ</string>
+    <string name="forward_rules_summary">စည်းမျဉ်းတစ်ခုနှင့် ကိုက်ညီသော အဝင် SMS နှင့် MMS တို့ကို လက်ခံရရှိသည့် SIM မှ ရွေးချယ်ထားသော နံပါတ်သို့ ထပ်ဆင့်ပို့သည်။ အနည်းဆုံး ဂဏန်းမျက်နှာဖုံး သို့မဟုတ် စကားလုံးတစ်လုံး လိုအပ်သည်။</string>
+    <string name="forward_rules_empty">ထပ်ဆင့် စည်းမျဉ်းများ မရှိသေးပါ။</string>
+    <string name="forward_rule_add">စည်းကမ်းထည့်ပါ။</string>
+    <string name="forward_rule_dialog_title">ထပ်ဆင့်ပို့ခြင်းဆိုင်ရာ စည်းမျဉ်းအသစ်</string>
+    <string name="forward_rule_source_label">ပေးပို့သူမျက်နှာဖုံး (+7999*)</string>
+    <string name="forward_rule_keyword_label">စာသားတွင်စကားလုံး</string>
+    <string name="forward_rule_target_label">နံပါတ်သို့ရှေ့ဆက်ပါ။</string>
+    <string name="forward_rule_delete">စည်းကမ်းကိုဖျက်ပါ။</string>
+    <string name="forward_rule_from">မှ- %1$s</string>
+    <string name="forward_rule_contains">ပါဝင်သည်- %1$s</string>
+    <string name="forward_rule_to">သို့- %1$s</string>
+    <string name="forward_rule_hint">မျက်နှာဖုံးများကို ဂဏန်းများနှင့် *; သတ်မှတ်ချိန်တွင် နှစ်ခုလုံးသည် တူညီရပါမည်။ စည်းမျဉ်းတစ်ခုသည် ၎င်း၏ပေးပို့သူထံ မက်ဆေ့ချ်ကို ဘယ်တော့မှ ထပ်မပို့ပါ။</string>
 </resources>

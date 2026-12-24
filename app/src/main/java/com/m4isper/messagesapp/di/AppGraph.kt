@@ -11,6 +11,7 @@ import com.m4isper.messagesapp.domain.usecase.AutoReplyUseCase
 import com.m4isper.messagesapp.domain.usecase.BlockAddressUseCase
 import com.m4isper.messagesapp.domain.usecase.CancelScheduledMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.ClearConversationSnoozeUseCase
+import com.m4isper.messagesapp.domain.usecase.ForwardIncomingUseCase
 import com.m4isper.messagesapp.domain.usecase.IsAddressBlockedUseCase
 import com.m4isper.messagesapp.domain.usecase.IsMessageBlockedUseCase
 import com.m4isper.messagesapp.domain.usecase.IsSpamMessageUseCase
@@ -81,6 +82,9 @@ interface AppGraph :
 
     /** Чистка флагов/оформления/черновиков/выбора SIM для удалённых чатов при старте и из корзины. */
     val pruneOrphanChatData: PruneOrphanChatDataUseCase
+
+    /** Пересылка входящих SMS/MMS по локальным правилам. */
+    val forwardIncoming: ForwardIncomingUseCase
 
     /** Тихая архивация входящих по локальным правилам масок и слов. */
     val shouldArchiveIncoming: ShouldArchiveIncomingUseCase

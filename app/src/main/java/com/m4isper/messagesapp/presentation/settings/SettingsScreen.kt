@@ -20,6 +20,7 @@ import androidx.compose.material.icons.filled.Archive
 import androidx.compose.material.icons.filled.AutoDelete
 import androidx.compose.material.icons.filled.Backup
 import androidx.compose.material.icons.filled.Block
+import androidx.compose.material.icons.filled.Brush
 import androidx.compose.material.icons.filled.ChatBubble
 import androidx.compose.material.icons.filled.ColorLens
 import androidx.compose.material.icons.filled.DarkMode
@@ -28,6 +29,7 @@ import androidx.compose.material.icons.filled.FileUpload
 import androidx.compose.material.icons.filled.Fingerprint
 import androidx.compose.material.icons.filled.Folder
 import androidx.compose.material.icons.filled.FormatSize
+import androidx.compose.material.icons.filled.Forward
 import androidx.compose.material.icons.filled.Image
 import androidx.compose.material.icons.filled.Key
 import androidx.compose.material.icons.filled.Language
@@ -70,6 +72,7 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.m4isper.messagesapp.BuildConfig
 import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.domain.backup.isEncryptedBackup
+import com.m4isper.messagesapp.domain.model.AccentColor
 import com.m4isper.messagesapp.domain.model.AppSecurity
 import com.m4isper.messagesapp.domain.model.AppSettings
 import com.m4isper.messagesapp.domain.model.AutoBackup
@@ -115,6 +118,7 @@ private enum class QuietHoursTarget {
 
 private enum class SettingsSheet {
     THEME,
+    ACCENT,
     DEFAULT_SIM,
     REMINDER,
     LOCK_TIMEOUT,
@@ -142,6 +146,7 @@ fun SettingsScreen(
     onScheduledClicked: () -> Unit = {},
     onSpamClicked: () -> Unit = {},
     onArchiveRulesClicked: () -> Unit = {},
+    onForwardRulesClicked: () -> Unit = {},
     onExportClicked: () -> Unit = {},
     onStorageClicked: () -> Unit = {},
     viewModel: SettingsViewModel = metroViewModel(),
@@ -264,6 +269,16 @@ fun SettingsScreen(
                             checked = settings.amoledBlack,
                             onCheckedChange = viewModel::setAmoledBlack,
                             testTag = "amoled_black_switch",
+                        )
+                    }
+                    // Акцент брендовой палитры виден, только когда динамические цвета не перекрывают её.
+                    if (!settings.dynamicColor || Build.VERSION.SDK_INT < Build.VERSION_CODES.S) {
+                        SettingsChoiceRow(
+                            icon = Icons.Filled.Brush,
+                            title = stringResource(R.string.settings_accent_title),
+                            value = stringResource(settings.accentColor.labelRes()),
+                            onClick = { openSheet = SettingsSheet.ACCENT },
+                            testTag = "settings_accent",
                         )
                     }
                     SettingsChoiceRow(
@@ -443,6 +458,13 @@ fun SettingsScreen(
                         subtitle = stringResource(R.string.settings_archive_rules_summary),
                         onClick = onArchiveRulesClicked,
                         testTag = "settings_archive_rules",
+                    )
+                    SettingsActionRow(
+                        icon = Icons.Filled.Forward,
+                        title = stringResource(R.string.settings_forward_rules_title),
+                        subtitle = stringResource(R.string.settings_forward_rules_summary),
+                        onClick = onForwardRulesClicked,
+                        testTag = "settings_forward_rules",
                     )
                 }
                 SettingsSection(title = stringResource(R.string.settings_section_storage)) {
@@ -773,6 +795,20 @@ private fun SettingsSheetHost(
                 },
                 onDismiss = onDismiss,
             )
+        SettingsSheet.ACCENT ->
+            SettingsChoiceSheet(
+                title = stringResource(R.string.settings_accent_title),
+                options =
+                    AccentColor.entries.map { accent ->
+                        SettingsChoice(accent, stringResource(accent.labelRes()), "accent_${accent.name.lowercase()}")
+                    },
+                selected = settings.accentColor,
+                onSelect = {
+                    viewModel.setAccentColor(it)
+                    onDismiss()
+                },
+                onDismiss = onDismiss,
+            )
         SettingsSheet.DEFAULT_SIM ->
             SettingsChoiceSheet(
                 title = stringResource(R.string.settings_section_default_sim),
@@ -957,14 +993,6 @@ private fun simLabel(
     sim: SimInfo,
     index: Int,
 ): String = sim.label.ifBlank { stringResource(R.string.chat_sim_fallback, index + 1) }
-
-@StringRes
-private fun ThemeMode.labelRes(): Int =
-    when (this) {
-        ThemeMode.SYSTEM -> R.string.settings_theme_system
-        ThemeMode.LIGHT -> R.string.settings_theme_light
-        ThemeMode.DARK -> R.string.settings_theme_dark
-    }
 
 /** Системный диалог «добавить виджет на главный экран»: поддерживается не всеми лончерами. */
 private fun requestPinnedWidget(context: Context) {

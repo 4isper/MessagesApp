@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">%1$s ಮೂಲಕ</string>
     <string name="settings_auto_retry_title">ವಿಫಲವಾದ ಕಳುಹಿಸುವಿಕೆಗಳನ್ನು ಮರುಪ್ರಯತ್ನಿಸಿ</string>
     <string name="settings_auto_retry_summary">ವೈಫಲ್ಯದ ನಂತರ ಮೂರು ಬಾರಿ SMS ಮತ್ತು MMS ಅನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಮರುಕಳುಹಿಸಿ</string>
+    <string name="settings_accent_title">ಉಚ್ಚಾರಣಾ ಬಣ್ಣ</string>
+    <string name="accent_teal">ಟೀಲ್</string>
+    <string name="accent_blue">ನೀಲಿ</string>
+    <string name="accent_green">ಹಸಿರು</string>
+    <string name="accent_violet">ನೇರಳೆ</string>
+    <string name="accent_rose">ಗುಲಾಬಿ</string>
+    <string name="import_preferences_restored">ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಮತ್ತು ನಿಯಮಗಳನ್ನು ಸಹ ಮರುಸ್ಥಾಪಿಸಲಾಗಿದೆ</string>
+    <string name="settings_forward_rules_title">ಫಾರ್ವರ್ಡ್ ಮಾಡುವ ನಿಯಮಗಳು</string>
+    <string name="settings_forward_rules_summary">ಒಳಬರುವ ಸಂದೇಶಗಳನ್ನು ಸಂಖ್ಯೆ ಅಥವಾ ಪದದ ಮೂಲಕ ಮತ್ತೊಂದು ಸಂಖ್ಯೆಗೆ ಫಾರ್ವರ್ಡ್ ಮಾಡಿ</string>
+    <string name="forward_rules_title">ಫಾರ್ವರ್ಡ್ ಮಾಡುವ ನಿಯಮಗಳು</string>
+    <string name="forward_rules_summary">ನಿಯಮಕ್ಕೆ ಹೊಂದಿಕೆಯಾಗುವ ಒಳಬರುವ SMS ಮತ್ತು MMS ಅನ್ನು ಸ್ವೀಕರಿಸಿದ ಸಿಮ್‌ನಿಂದ ಆಯ್ಕೆಮಾಡಿದ ಸಂಖ್ಯೆಗೆ ಫಾರ್ವರ್ಡ್ ಮಾಡಲಾಗುತ್ತದೆ. ಕನಿಷ್ಠ ಸಂಖ್ಯೆಯ ಮುಖವಾಡ ಅಥವಾ ಪದದ ಅಗತ್ಯವಿದೆ.</string>
+    <string name="forward_rules_empty">ಯಾವುದೇ ಫಾರ್ವರ್ಡ್ ಮಾಡುವ ನಿಯಮಗಳಿಲ್ಲ</string>
+    <string name="forward_rule_add">ನಿಯಮವನ್ನು ಸೇರಿಸಿ</string>
+    <string name="forward_rule_dialog_title">ಹೊಸ ಫಾರ್ವರ್ಡ್ ನಿಯಮ</string>
+    <string name="forward_rule_source_label">ಕಳುಹಿಸುವವರ ಮುಖವಾಡ (+7999*)</string>
+    <string name="forward_rule_keyword_label">ಪಠ್ಯದಲ್ಲಿ ಪದ</string>
+    <string name="forward_rule_target_label">ಸಂಖ್ಯೆಗೆ ಫಾರ್ವರ್ಡ್ ಮಾಡಿ</string>
+    <string name="forward_rule_delete">ನಿಯಮವನ್ನು ಅಳಿಸಿ</string>
+    <string name="forward_rule_from">ಇವರಿಂದ: %1$s</string>
+    <string name="forward_rule_contains">ಒಳಗೊಂಡಿದೆ: %1$s</string>
+    <string name="forward_rule_to">ಇವರಿಗೆ: %1$s</string>
+    <string name="forward_rule_hint">ಮುಖವಾಡಗಳು ಅಂಕೆಗಳನ್ನು ಬಳಸುತ್ತವೆ ಮತ್ತು *; ಎರಡನ್ನೂ ಹೊಂದಿಸಿದಾಗ ಎರಡೂ ಷರತ್ತುಗಳು ಹೊಂದಿಕೆಯಾಗಬೇಕು. ನಿಯಮವು ಸಂದೇಶವನ್ನು ಕಳುಹಿಸುವವರಿಗೆ ಎಂದಿಗೂ ಫಾರ್ವರ್ಡ್ ಮಾಡುವುದಿಲ್ಲ.</string>
 </resources>

@@ -4,18 +4,40 @@ import com.m4isper.messagesapp.domain.repository.ConversationCustomizationStore
 import com.m4isper.messagesapp.domain.repository.ConversationFlagsStore
 import com.m4isper.messagesapp.domain.repository.ConversationRepository
 import com.m4isper.messagesapp.domain.repository.DraftStore
+import com.m4isper.messagesapp.domain.repository.ForwardRulesStore
+import com.m4isper.messagesapp.domain.repository.MessageSender
 import com.m4isper.messagesapp.domain.repository.SettingsStore
 import com.m4isper.messagesapp.domain.repository.SimChoiceStore
 import com.m4isper.messagesapp.domain.repository.TrashRepository
+import com.m4isper.messagesapp.domain.usecase.ForwardIncomingUseCase
+import com.m4isper.messagesapp.domain.usecase.ObserveForwardRulesUseCase
 import com.m4isper.messagesapp.domain.usecase.PruneOrphanChatDataUseCase
+import com.m4isper.messagesapp.domain.usecase.SetAccentColorUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAutoRetryFailedUseCase
+import com.m4isper.messagesapp.domain.usecase.SetForwardRulesUseCase
 import dev.zacsweers.metro.Provides
 
-// Автоповтор неудачной отправки и обслуживание локальных данных чатов.
+// Автоповтор, акцент, пересылка входящих и обслуживание локальных данных чатов.
 interface MaintenanceUseCaseProviders {
     @Provides
     fun provideSetAutoRetryFailedUseCase(store: SettingsStore): SetAutoRetryFailedUseCase =
         SetAutoRetryFailedUseCase(store)
+
+    @Provides
+    fun provideSetAccentColorUseCase(store: SettingsStore): SetAccentColorUseCase = SetAccentColorUseCase(store)
+
+    @Provides
+    fun provideObserveForwardRulesUseCase(store: ForwardRulesStore): ObserveForwardRulesUseCase =
+        ObserveForwardRulesUseCase(store)
+
+    @Provides
+    fun provideSetForwardRulesUseCase(store: ForwardRulesStore): SetForwardRulesUseCase = SetForwardRulesUseCase(store)
+
+    @Provides
+    fun provideForwardIncomingUseCase(
+        store: ForwardRulesStore,
+        sender: MessageSender,
+    ): ForwardIncomingUseCase = ForwardIncomingUseCase(store, sender)
 
     @Provides
     fun providePruneOrphanChatDataUseCase(

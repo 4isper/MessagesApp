@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">%1$s bidez</string>
     <string name="settings_auto_retry_title">Berriro saiatu bidalketak huts egin ditu</string>
     <string name="settings_auto_retry_summary">Automatikoki birbidali SMSak eta MMSak hiru aldiz hutsegite baten ondoren</string>
+    <string name="settings_accent_title">Azentu kolorea</string>
+    <string name="accent_teal">Zertzeta</string>
+    <string name="accent_blue">Urdina</string>
+    <string name="accent_green">Berdea</string>
+    <string name="accent_violet">Violeta</string>
+    <string name="accent_rose">Arrosa</string>
+    <string name="import_preferences_restored">Ezarpenak eta arauak ere berrezarri ziren</string>
+    <string name="settings_forward_rules_title">Bidalketa-arauak</string>
+    <string name="settings_forward_rules_summary">Birbidali sarrerako mezuak zenbakiz edo hitzez beste zenbaki batera</string>
+    <string name="forward_rules_title">Bidalketa-arauak</string>
+    <string name="forward_rules_summary">Arau batekin bat datozen SMSak eta MMSak jasotako SMSak aukeratutako zenbakira birbidaltzen dira. Gutxienez zenbaki maskara bat edo hitz bat behar da.</string>
+    <string name="forward_rules_empty">Oraindik ez dago birbidaltze-araurik</string>
+    <string name="forward_rule_add">Gehitu araua</string>
+    <string name="forward_rule_dialog_title">Bidalketa-arau berria</string>
+    <string name="forward_rule_source_label">Bidaltzailearen maskara (+7999*)</string>
+    <string name="forward_rule_keyword_label">Hitza testuan</string>
+    <string name="forward_rule_target_label">Birbidali zenbakira</string>
+    <string name="forward_rule_delete">Ezabatu araua</string>
+    <string name="forward_rule_from">Nork: %1$s</string>
+    <string name="forward_rule_contains">Honek dauka: %1$s</string>
+    <string name="forward_rule_to">Nori: %1$s</string>
+    <string name="forward_rule_hint">Maskarek digituak eta * erabiltzen dituzte; bi baldintzak bat etorri behar dira biak ezartzen direnean. Arau batek ez dio inoiz mezu bat itzultzen bere igorleari.</string>
 </resources>

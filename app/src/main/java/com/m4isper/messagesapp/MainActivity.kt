@@ -130,6 +130,7 @@ class MainActivity : ComponentActivity() {
                 darkTheme = darkTheme,
                 dynamicColor = settings.dynamicColor,
                 amoledBlack = settings.amoledBlack,
+                accentColor = settings.accentColor,
             ) {
                 val currentSecurity = security
                 if (currentSecurity == null) {

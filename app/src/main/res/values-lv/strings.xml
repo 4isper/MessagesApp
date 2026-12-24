@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">izmantojot %1$s</string>
     <string name="settings_auto_retry_title">Mēģiniet vēlreiz neizdevās nosūtīt</string>
     <string name="settings_auto_retry_summary">Automātiski atkārtoti nosūtiet SMS un MMS līdz trīs reizēm pēc kļūmes</string>
+    <string name="settings_accent_title">Akcenta krāsa</string>
+    <string name="accent_teal">Teal</string>
+    <string name="accent_blue">Zils</string>
+    <string name="accent_green">Zaļš</string>
+    <string name="accent_violet">Violeta</string>
+    <string name="accent_rose">Roze</string>
+    <string name="import_preferences_restored">Tika atjaunoti arī iestatījumi un noteikumi</string>
+    <string name="settings_forward_rules_title">Pārsūtīšanas noteikumi</string>
+    <string name="settings_forward_rules_summary">Pārsūtiet ienākošās ziņas pēc numura vai vārda uz citu numuru</string>
+    <string name="forward_rules_title">Pārsūtīšanas noteikumi</string>
+    <string name="forward_rules_summary">Ienākošās SMS un MMS, kas atbilst noteikumam, tiek pārsūtītas uz izvēlēto numuru no SIM kartes, kas tās saņēma. Nepieciešama vismaz skaitļu maska ​​vai vārds.</string>
+    <string name="forward_rules_empty">Vēl nav pārsūtīšanas noteikumu</string>
+    <string name="forward_rule_add">Pievienojiet noteikumu</string>
+    <string name="forward_rule_dialog_title">Jauns pārsūtīšanas noteikums</string>
+    <string name="forward_rule_source_label">Sūtītāja maska ​​(+7999*)</string>
+    <string name="forward_rule_keyword_label">Vārds tekstā</string>
+    <string name="forward_rule_target_label">Pārsūtīt uz numuru</string>
+    <string name="forward_rule_delete">Dzēst noteikumu</string>
+    <string name="forward_rule_from">No: %1$s</string>
+    <string name="forward_rule_contains">Satur: %1$s</string>
+    <string name="forward_rule_to">Kam: %1$s</string>
+    <string name="forward_rule_hint">Maskās tiek izmantoti cipari un *; abiem nosacījumiem ir jāsakrīt, ja abi ir iestatīti. Noteikums nekad nepārsūta ziņojumu atpakaļ tā sūtītājam.</string>
 </resources>

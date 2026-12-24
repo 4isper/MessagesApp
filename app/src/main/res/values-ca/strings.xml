@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">mitjançant %1$s</string>
     <string name="settings_auto_retry_title">Torneu a provar els enviaments fallits</string>
     <string name="settings_auto_retry_summary">Torna a enviar SMS i MMS automàticament fins a tres vegades després d\'un error</string>
+    <string name="settings_accent_title">Color d\'accent</string>
+    <string name="accent_teal">Teal</string>
+    <string name="accent_blue">Blau</string>
+    <string name="accent_green">Verd</string>
+    <string name="accent_violet">Violeta</string>
+    <string name="accent_rose">Rosa</string>
+    <string name="import_preferences_restored">També es van restaurar la configuració i les regles</string>
+    <string name="settings_forward_rules_title">Normes d\'enviament</string>
+    <string name="settings_forward_rules_summary">Reenvia els missatges entrants per número o paraula a un altre número</string>
+    <string name="forward_rules_title">Normes d\'enviament</string>
+    <string name="forward_rules_summary">Els SMS i MMS entrants que coincideixen amb una regla es reenvien al número escollit de la SIM que els va rebre. Es requereix almenys una màscara numèrica o una paraula.</string>
+    <string name="forward_rules_empty">Encara no hi ha regles de reenviament</string>
+    <string name="forward_rule_add">Afegeix una regla</string>
+    <string name="forward_rule_dialog_title">Nova regla de reenviament</string>
+    <string name="forward_rule_source_label">Màscara del remitent (+7999*)</string>
+    <string name="forward_rule_keyword_label">Paraula en text</string>
+    <string name="forward_rule_target_label">Reenviar al número</string>
+    <string name="forward_rule_delete">Suprimeix la regla</string>
+    <string name="forward_rule_from">Des de: %1$s</string>
+    <string name="forward_rule_contains">Conté: %1$s</string>
+    <string name="forward_rule_to">A: %1$s</string>
+    <string name="forward_rule_hint">Les màscares utilitzen dígits i *; ambdues condicions han de coincidir quan totes dues estan establertes. Una regla mai reenvia un missatge al seu remitent.</string>
 </resources>

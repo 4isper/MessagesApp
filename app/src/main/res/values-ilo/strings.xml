@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">babaen ti %1$s</string>
     <string name="settings_auto_retry_title">Padasen manen dagiti napaay a mangipatulod</string>
     <string name="settings_auto_retry_summary">Automatiko nga ipatulod manen ti SMS ken MMS agingga iti mamitlo kalpasan ti pannakapaay</string>
+    <string name="settings_accent_title">Kolor ti aksento</string>
+    <string name="accent_teal">Teal nga</string>
+    <string name="accent_blue">Asul</string>
+    <string name="accent_green">Berde</string>
+    <string name="accent_violet">Violet ni Violet</string>
+    <string name="accent_rose">Rose</string>
+    <string name="import_preferences_restored">Naisubli met dagiti setting ken pagannurotan</string>
+    <string name="settings_forward_rules_title">Dagiti pagannurotan iti panagipatulod</string>
+    <string name="settings_forward_rules_summary">Ipatulod dagiti sumsumrek a mensahe babaen ti numero wenno sao iti sabali a numero</string>
+    <string name="forward_rules_title">Dagiti pagannurotan iti panagipatulod</string>
+    <string name="forward_rules_summary">Dagiti sumsumrek nga SMS ken MMS a maitunos iti maysa a pagannurotan ket maipasa iti napili a numero manipud iti SIM a nakaawat kadagitoy. Di kumurang a kasapulan ti number mask wenno maysa a sao.</string>
+    <string name="forward_rules_empty">Awan pay ti pagannurotan iti panagipatulod</string>
+    <string name="forward_rule_add">Inayon ti pagannurotan</string>
+    <string name="forward_rule_dialog_title">Baro a pagannurotan iti panagipatulod</string>
+    <string name="forward_rule_source_label">Maskara ti nangipatulod (+7999*) .</string>
+    <string name="forward_rule_keyword_label">Sao iti teksto</string>
+    <string name="forward_rule_target_label">Ipasango iti numero</string>
+    <string name="forward_rule_delete">I-delete ti pagannurotan</string>
+    <string name="forward_rule_from">Manipud iti: %1$s</string>
+    <string name="forward_rule_contains">Naglaon ti: %1$s</string>
+    <string name="forward_rule_to">Iti: %1$s</string>
+    <string name="forward_rule_hint">Dagiti maskara ket agus-usar kadagiti digit ken *; agpada a masapul nga agpapada dagiti kondision no agpada a naikeddeng. Saan a pulos nga ipatulod ti maysa a pagannurotan ti mensahe nga agsubli iti nangipatulod iti dayta.</string>
 </resources>

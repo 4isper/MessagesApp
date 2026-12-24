@@ -1,5 +1,7 @@
 package com.m4isper.messagesapp.domain.usecase
 
+import com.m4isper.messagesapp.domain.backup.BackupPreferences
+import com.m4isper.messagesapp.domain.backup.backupPreferencesJson
 import com.m4isper.messagesapp.domain.model.BackupAttachment
 import com.m4isper.messagesapp.domain.model.BackupMessage
 import com.m4isper.messagesapp.domain.repository.ConversationRepository
@@ -7,16 +9,18 @@ import com.m4isper.messagesapp.domain.repository.ConversationRepository
 /** Собирает локальный JSON-бэкап SMS и MMS (вложения в base64); файл пользователь сохраняет сам через SAF. */
 class BuildBackupJsonUseCase(
     private val repository: ConversationRepository,
+    private val collectPreferences: CollectBackupPreferencesUseCase? = null,
 ) {
     suspend operator fun invoke(threadIds: Set<Long>? = null): String {
         val messages = repository.loadMessagesForBackup(threadIds)
-        return buildBackupJson(messages, System.currentTimeMillis())
+        return buildBackupJson(messages, System.currentTimeMillis(), collectPreferences?.invoke())
     }
 }
 
 fun buildBackupJson(
     messages: List<BackupMessage>,
     exportedAtMillis: Long,
+    preferences: BackupPreferences? = null,
 ): String {
     val items =
         messages.joinToString(separator = ",") { message ->
@@ -37,7 +41,8 @@ fun buildBackupJson(
                 append("}")
             }
         }
-    return "{\"version\":1,\"exportedAtMillis\":$exportedAtMillis,\"messages\":[$items]}"
+    val preferencesPart = preferences?.let { value -> ",\"preferences\":${backupPreferencesJson(value)}" }.orEmpty()
+    return "{\"version\":1,\"exportedAtMillis\":$exportedAtMillis,\"messages\":[$items]$preferencesPart}"
 }
 
 private fun attachmentJson(attachment: BackupAttachment): String =

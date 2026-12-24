@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">%1$s経由</string>
     <string name="settings_auto_retry_title">失敗した送信を再試行する</string>
     <string name="settings_auto_retry_summary">失敗後、SMS と MMS を最大 3 回まで自動的に再送信します</string>
+    <string name="settings_accent_title">アクセントカラー</string>
+    <string name="accent_teal">ティール</string>
+    <string name="accent_blue">青</string>
+    <string name="accent_green">緑</string>
+    <string name="accent_violet">バイオレット</string>
+    <string name="accent_rose">薔薇</string>
+    <string name="import_preferences_restored">設定とルールも復元されました</string>
+    <string name="settings_forward_rules_title">転送ルール</string>
+    <string name="settings_forward_rules_summary">受信メッセージを番号または単語で別の番号に転送する</string>
+    <string name="forward_rules_title">転送ルール</string>
+    <string name="forward_rules_summary">ルールに一致する受信 SMS および MMS は、受信した SIM から選択された番号に転送されます。少なくとも数値マスクまたは単語が必要です。</string>
+    <string name="forward_rules_empty">転送ルールはまだありません</string>
+    <string name="forward_rule_add">ルールの追加</string>
+    <string name="forward_rule_dialog_title">新しい転送ルール</string>
+    <string name="forward_rule_source_label">送信者マスク (+7999*)</string>
+    <string name="forward_rule_keyword_label">本文中の単語</string>
+    <string name="forward_rule_target_label">番号に転送</string>
+    <string name="forward_rule_delete">ルールの削除</string>
+    <string name="forward_rule_from">送信者: %1$s</string>
+    <string name="forward_rule_contains">含まれるもの: %1$s</string>
+    <string name="forward_rule_to">宛先: %1$s</string>
+    <string name="forward_rule_hint">マスクには数字と * を使用します。両方が設定されている場合は、両方の条件が一致する必要があります。ルールはメッセージを送信者に転送しません。</string>
 </resources>

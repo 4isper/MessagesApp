@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">通过%1$s</string>
     <string name="settings_auto_retry_title">重试发送失败</string>
     <string name="settings_auto_retry_summary">失败后自动重新发送短信和彩信最多 3 次</string>
+    <string name="settings_accent_title">强调色</string>
+    <string name="accent_teal">青色</string>
+    <string name="accent_blue">蓝色的</string>
+    <string name="accent_green">绿色的</string>
+    <string name="accent_violet">紫色</string>
+    <string name="accent_rose">玫瑰</string>
+    <string name="import_preferences_restored">设置和规则也恢复了</string>
+    <string name="settings_forward_rules_title">转发规则</string>
+    <string name="settings_forward_rules_summary">按号码或单词将收到的消息转发到另一个号码</string>
+    <string name="forward_rules_title">转发规则</string>
+    <string name="forward_rules_summary">与规则匹配的传入 SMS 和 MMS 将从接收它们的 SIM 卡转发到所选号码。至少需要一个数字掩码或一个单词。</string>
+    <string name="forward_rules_empty">还没有转发规则</string>
+    <string name="forward_rule_add">添加规则</string>
+    <string name="forward_rule_dialog_title">新转发规则</string>
+    <string name="forward_rule_source_label">发件人掩码 (+7999*)</string>
+    <string name="forward_rule_keyword_label">文字中的字</string>
+    <string name="forward_rule_target_label">转发至号码</string>
+    <string name="forward_rule_delete">删除规则</string>
+    <string name="forward_rule_from">来自：%1$s</string>
+    <string name="forward_rule_contains">包含：%1$s</string>
+    <string name="forward_rule_to">至：%1$s</string>
+    <string name="forward_rule_hint">掩码使用数字和*；当两个条件都设置时，两个条件必须匹配。规则永远不会将消息转发回其发件人。</string>
 </resources>

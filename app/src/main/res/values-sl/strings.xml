@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">prek %1$s</string>
     <string name="settings_auto_retry_title">Poskusite znova neuspešna pošiljanja</string>
     <string name="settings_auto_retry_summary">Samodejno znova pošlji SMS in MMS do trikrat po napaki</string>
+    <string name="settings_accent_title">Poudarjena barva</string>
+    <string name="accent_teal">Teal</string>
+    <string name="accent_blue">Modra</string>
+    <string name="accent_green">zelena</string>
+    <string name="accent_violet">Vijolična</string>
+    <string name="accent_rose">Rose</string>
+    <string name="import_preferences_restored">Obnovljene so bile tudi nastavitve in pravila</string>
+    <string name="settings_forward_rules_title">Pravila posredovanja</string>
+    <string name="settings_forward_rules_summary">Posredujte dohodna sporočila po številki ali besedi na drugo številko</string>
+    <string name="forward_rules_title">Pravila posredovanja</string>
+    <string name="forward_rules_summary">Dohodni SMS in MMS, ki ustrezajo pravilu, se posredujejo na izbrano številko s kartice SIM, ki jih je prejela. Zahtevana je vsaj številska maska ​​ali beseda.</string>
+    <string name="forward_rules_empty">Še ni pravil za posredovanje</string>
+    <string name="forward_rule_add">Dodaj pravilo</string>
+    <string name="forward_rule_dialog_title">Novo pravilo posredovanja</string>
+    <string name="forward_rule_source_label">Maska pošiljatelja (+7999*)</string>
+    <string name="forward_rule_keyword_label">Beseda v besedilu</string>
+    <string name="forward_rule_target_label">Posreduj na številko</string>
+    <string name="forward_rule_delete">Izbriši pravilo</string>
+    <string name="forward_rule_from">Od: %1$s</string>
+    <string name="forward_rule_contains">Vsebuje: %1$s</string>
+    <string name="forward_rule_to">Za: %1$s</string>
+    <string name="forward_rule_hint">Maske uporabljajo številke in *; oba pogoja se morata ujemati, ko sta nastavljena oba. Pravilo nikoli ne posreduje sporočila nazaj pošiljatelju.</string>
 </resources>

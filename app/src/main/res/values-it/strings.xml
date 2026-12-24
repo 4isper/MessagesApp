@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">tramite %1$s</string>
     <string name="settings_auto_retry_title">Riprovare gli invii non riusciti</string>
     <string name="settings_auto_retry_summary">Reinvia automaticamente SMS e MMS fino a tre volte dopo un errore</string>
+    <string name="settings_accent_title">Colore accento</string>
+    <string name="accent_teal">Verde acqua</string>
+    <string name="accent_blue">Blu</string>
+    <string name="accent_green">Verde</string>
+    <string name="accent_violet">Viola</string>
+    <string name="accent_rose">Rosa</string>
+    <string name="import_preferences_restored">Anche le impostazioni e le regole sono state ripristinate</string>
+    <string name="settings_forward_rules_title">Regole di inoltro</string>
+    <string name="settings_forward_rules_summary">Inoltra i messaggi in arrivo per numero o parola a un altro numero</string>
+    <string name="forward_rules_title">Regole di inoltro</string>
+    <string name="forward_rules_summary">Gli SMS e gli MMS in entrata che soddisfano una regola vengono inoltrati al numero scelto dalla SIM che li ha ricevuti. È richiesta almeno una maschera numerica o una parola.</string>
+    <string name="forward_rules_empty">Nessuna regola di inoltro ancora</string>
+    <string name="forward_rule_add">Aggiungi regola</string>
+    <string name="forward_rule_dialog_title">Nuova regola di inoltro</string>
+    <string name="forward_rule_source_label">Maschera mittente (+7999*)</string>
+    <string name="forward_rule_keyword_label">Parola nel testo</string>
+    <string name="forward_rule_target_label">Inoltra al numero</string>
+    <string name="forward_rule_delete">Elimina regola</string>
+    <string name="forward_rule_from">Da: %1$s</string>
+    <string name="forward_rule_contains">Contiene: %1$s</string>
+    <string name="forward_rule_to">A: %1$s</string>
+    <string name="forward_rule_hint">Le maschere utilizzano cifre e *; entrambe le condizioni devono corrispondere quando sono impostate entrambe. Una regola non inoltra mai un messaggio al mittente.</string>
 </resources>

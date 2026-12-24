@@ -1,5 +1,6 @@
 package com.m4isper.messagesapp.domain
 
+import com.m4isper.messagesapp.domain.model.AccentColor
 import com.m4isper.messagesapp.domain.model.AppSettings
 import com.m4isper.messagesapp.domain.model.AutoReply
 import com.m4isper.messagesapp.domain.model.ConversationFlags
@@ -35,6 +36,8 @@ class AutoReplyTest {
         override suspend fun setDynamicColor(enabled: Boolean) = Unit
 
         override suspend fun setAmoledBlack(enabled: Boolean) = Unit
+
+        override suspend fun setAccentColor(color: AccentColor) = Unit
 
         override suspend fun setNotificationsEnabled(enabled: Boolean) = Unit
 

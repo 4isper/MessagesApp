@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">از طریق %1$s</string>
     <string name="settings_auto_retry_title">ارسال های ناموفق را دوباره امتحان کنید</string>
     <string name="settings_auto_retry_summary">ارسال خودکار SMS و MMS تا سه بار پس از شکست</string>
+    <string name="settings_accent_title">رنگ تاکیدی</string>
+    <string name="accent_teal">آبی رنگ</string>
+    <string name="accent_blue">آبی</string>
+    <string name="accent_green">سبز</string>
+    <string name="accent_violet">بنفش</string>
+    <string name="accent_rose">رز</string>
+    <string name="import_preferences_restored">تنظیمات و قوانین نیز بازیابی شدند</string>
+    <string name="settings_forward_rules_title">قوانین حمل و نقل</string>
+    <string name="settings_forward_rules_summary">پیام های دریافتی را با شماره یا کلمه به شماره دیگری فوروارد کنید</string>
+    <string name="forward_rules_title">قوانین حمل و نقل</string>
+    <string name="forward_rules_summary">پیامک‌ها و فراپیام‌های دریافتی که با یک قانون مطابقت دارند به شماره انتخابی از سیم کارتی که آنها را دریافت کرده است، ارسال می‌شود. حداقل یک ماسک عددی یا یک کلمه مورد نیاز است.</string>
+    <string name="forward_rules_empty">هنوز قوانین حمل و نقل وجود ندارد</string>
+    <string name="forward_rule_add">قانون اضافه کنید</string>
+    <string name="forward_rule_dialog_title">قانون حمل و نقل جدید</string>
+    <string name="forward_rule_source_label">ماسک فرستنده (+7999*)</string>
+    <string name="forward_rule_keyword_label">کلمه در متن</string>
+    <string name="forward_rule_target_label">فوروارد به شماره</string>
+    <string name="forward_rule_delete">حذف قانون</string>
+    <string name="forward_rule_from">از: %1$s</string>
+    <string name="forward_rule_contains">شامل: %1$s</string>
+    <string name="forward_rule_to">به: %1$s</string>
+    <string name="forward_rule_hint">ماسک ها از اعداد و * استفاده می کنند. هر دو شرط باید مطابقت داشته باشند زمانی که هر دو تنظیم شده اند. یک قانون هرگز پیامی را به فرستنده خود فوروارد نمی کند.</string>
 </resources>

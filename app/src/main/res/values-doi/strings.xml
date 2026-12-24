@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">%1$s दे माध्यम कन्नै</string>
     <string name="settings_auto_retry_title">दोबारा कोशिश करो असफल भेजदा ऐ</string>
     <string name="settings_auto_retry_summary">असफलता दे बाद त्रै बारी तगर एसएमएस ते एमएमएस गी स्वतः दुबारा भेजना</string>
+    <string name="settings_accent_title">लहजा रंग</string>
+    <string name="accent_teal">टील</string>
+    <string name="accent_blue">नीला</string>
+    <string name="accent_green">सैल्ला</string>
+    <string name="accent_violet">वायलेट</string>
+    <string name="accent_rose">गुलाब</string>
+    <string name="import_preferences_restored">सेटिंग्स ते नियम बी बहाल कीते गे</string>
+    <string name="settings_forward_rules_title">अग्गें भेजने दे नियम</string>
+    <string name="settings_forward_rules_summary">आने आह् ले संदेशें गी नंबर जां शब्द राहें कुसै होर नंबर पर अग्गें भेजो</string>
+    <string name="forward_rules_title">अग्गें भेजने दे नियम</string>
+    <string name="forward_rules_summary">आने आह् ले एसएमएस ते एमएमएस जेह् ड़े कुसै नियम कन्नै मेल खंदे न, उस सिम थमां चुने गेदे नंबर पर भेजे जंदे न। कम से कम नंबर मास्क या इक शब्द दी लोड़ होंदी ऐ।</string>
+    <string name="forward_rules_empty">अजे तक कोई फॉरवर्डिंग नियम नहीं</string>
+    <string name="forward_rule_add">नियम जोड़ो</string>
+    <string name="forward_rule_dialog_title">नया फॉरवर्डिंग नियम</string>
+    <string name="forward_rule_source_label">प्रेषक मास्क (+7999*) ऐ।</string>
+    <string name="forward_rule_keyword_label">पाठ में शब्द</string>
+    <string name="forward_rule_target_label">नंबर पर अग्गें बधाओ</string>
+    <string name="forward_rule_delete">नियम हटाओ</string>
+    <string name="forward_rule_from">से: %1$s</string>
+    <string name="forward_rule_contains">शामिल ऐ: %1$s</string>
+    <string name="forward_rule_to">करने के लिए: %1$s</string>
+    <string name="forward_rule_hint">मास्क अंक ते * दा इस्तेमाल करदे न; जदूं दौनें शर्तें गी सेट कीता जंदा ऐ तां दौनें शर्तें दा मेल होना चाहिदा ऐ। कोई नियम कदें बी कुसै संदेश गी अपने भेजने आह् ले गी वापस नेईं भेजदा ऐ।</string>
 </resources>

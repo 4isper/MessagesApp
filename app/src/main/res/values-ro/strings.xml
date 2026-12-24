@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">prin %1$s</string>
     <string name="settings_auto_retry_title">Reîncercați trimiterile eșuate</string>
     <string name="settings_auto_retry_summary">Retrimiteți automat SMS-urile și MMS-urile de până la trei ori după o eroare</string>
+    <string name="settings_accent_title">Culoare de accent</string>
+    <string name="accent_teal">Teal</string>
+    <string name="accent_blue">Albastru</string>
+    <string name="accent_green">Verde</string>
+    <string name="accent_violet">Violet</string>
+    <string name="accent_rose">Trandafir</string>
+    <string name="import_preferences_restored">De asemenea, setările și regulile au fost restaurate</string>
+    <string name="settings_forward_rules_title">Reguli de expediere</string>
+    <string name="settings_forward_rules_summary">Redirecționați mesajele primite după număr sau cuvânt către alt număr</string>
+    <string name="forward_rules_title">Reguli de expediere</string>
+    <string name="forward_rules_summary">SMS-urile și MMS-urile primite care corespund unei reguli sunt redirecționate către numărul ales de pe SIM-ul care le-a primit. Este necesară cel puțin o mască numerică sau un cuvânt.</string>
+    <string name="forward_rules_empty">Încă nu există reguli de redirecționare</string>
+    <string name="forward_rule_add">Adăugați o regulă</string>
+    <string name="forward_rule_dialog_title">Nouă regulă de expediere</string>
+    <string name="forward_rule_source_label">Mască expeditor (+7999*)</string>
+    <string name="forward_rule_keyword_label">Cuvânt în text</string>
+    <string name="forward_rule_target_label">Redirecționați la număr</string>
+    <string name="forward_rule_delete">Ștergeți regula</string>
+    <string name="forward_rule_from">De la: %1$s</string>
+    <string name="forward_rule_contains">Conține: %1$s</string>
+    <string name="forward_rule_to">Către: %1$s</string>
+    <string name="forward_rule_hint">Măștile folosesc cifre și *; ambele condiții trebuie să se potrivească când ambele sunt setate. O regulă nu transmite niciodată un mesaj înapoi către expeditorul său.</string>
 </resources>

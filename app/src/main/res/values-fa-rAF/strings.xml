@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">از طریق %1$s</string>
     <string name="settings_auto_retry_title">تلاش مجدد ارسال های ناکام</string>
     <string name="settings_auto_retry_summary">ارسال خودکار SMS و MMS تا سه بار بعد از یک ناکامی</string>
+    <string name="settings_accent_title">رنگ لهجه</string>
+    <string name="accent_teal">تیل</string>
+    <string name="accent_blue">آبی</string>
+    <string name="accent_green">سبز</string>
+    <string name="accent_violet">بنفش</string>
+    <string name="accent_rose">گل سرخ</string>
+    <string name="import_preferences_restored">تنظیمات و قوانین نیز بازگردانده شدند</string>
+    <string name="settings_forward_rules_title">قوانین ارسال</string>
+    <string name="settings_forward_rules_summary">ارسال پیام های ورودی توسط شماره یا کلمه به شماره دیگر</string>
+    <string name="forward_rules_title">قوانین ارسال</string>
+    <string name="forward_rules_summary">SMS و MMS ورودی که با یک قاعده مطابقت دارد به شماره انتخاب شده از SIM که آنها را دریافت کرده است ارسال میشود. حداقل یک ماسک عددی یا یک کلمه نیاز است.</string>
+    <string name="forward_rules_empty">هنوز هیچ قاعده ارسال وجود ندارد</string>
+    <string name="forward_rule_add">قاعده را اضافه کنید</string>
+    <string name="forward_rule_dialog_title">قاعده جدید ارسال</string>
+    <string name="forward_rule_source_label">ماسک فرستنده (+7999*)</string>
+    <string name="forward_rule_keyword_label">کلمه در متن</string>
+    <string name="forward_rule_target_label">به شماره ارسال کنید</string>
+    <string name="forward_rule_delete">قاعده حذف</string>
+    <string name="forward_rule_from">از: %1$s</string>
+    <string name="forward_rule_contains">شامل: %1$s</string>
+    <string name="forward_rule_to">به: %1$s</string>
+    <string name="forward_rule_hint">ماسک ها از ارقام و * استفاده میکنند؛ هر دو شرایط باید زمانیکه هر دو تنظیم شده باشند مطابقت داشته باشند. یک قاعده هیچگاه یک پیام را به فرستنده اش ارسال نمیکند.</string>
 </resources>

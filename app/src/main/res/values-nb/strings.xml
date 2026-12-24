@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">via %1$s</string>
     <string name="settings_auto_retry_title">Prøv på nytt mislykkede sendinger</string>
     <string name="settings_auto_retry_summary">Send SMS og MMS automatisk på nytt opptil tre ganger etter en feil</string>
+    <string name="settings_accent_title">Aksentfarge</string>
+    <string name="accent_teal">Blågrønn</string>
+    <string name="accent_blue">Blå</string>
+    <string name="accent_green">Grønn</string>
+    <string name="accent_violet">Fiolett</string>
+    <string name="accent_rose">Rose</string>
+    <string name="import_preferences_restored">Innstillinger og regler ble også gjenopprettet</string>
+    <string name="settings_forward_rules_title">Regler for videresending</string>
+    <string name="settings_forward_rules_summary">Videresend innkommende meldinger etter nummer eller ord til et annet nummer</string>
+    <string name="forward_rules_title">Regler for videresending</string>
+    <string name="forward_rules_summary">Innkommende SMS og MMS som samsvarer med en regel videresendes til det valgte nummeret fra SIM-kortet som mottok dem. Minst en tallmaske eller et ord kreves.</string>
+    <string name="forward_rules_empty">Ingen videresendingsregler ennå</string>
+    <string name="forward_rule_add">Legg til regel</string>
+    <string name="forward_rule_dialog_title">Ny videresendingsregel</string>
+    <string name="forward_rule_source_label">Avsendermaske (+7999*)</string>
+    <string name="forward_rule_keyword_label">Ord i tekst</string>
+    <string name="forward_rule_target_label">Videresend til nummer</string>
+    <string name="forward_rule_delete">Slett regel</string>
+    <string name="forward_rule_from">Fra: %1$s</string>
+    <string name="forward_rule_contains">Inneholder: %1$s</string>
+    <string name="forward_rule_to">Til: %1$s</string>
+    <string name="forward_rule_hint">Masker bruker sifre og *; begge betingelsene må samsvare når begge er satt. En regel videresender aldri en melding tilbake til avsenderen.</string>
 </resources>

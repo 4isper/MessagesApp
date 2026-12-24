@@ -7,8 +7,11 @@ import android.app.NotificationManager
 import com.m4isper.messagesapp.MessagesApplication
 import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.data.flags.SharedPrefsConversationFlagsStore
+import com.m4isper.messagesapp.data.forward.SharedPrefsForwardRulesStore
 import com.m4isper.messagesapp.data.settings.SharedPrefsSettingsStore
 import com.m4isper.messagesapp.domain.model.DownloadedMms
+import com.m4isper.messagesapp.domain.model.ForwardRule
+import com.m4isper.messagesapp.domain.model.ForwardRules
 import com.m4isper.messagesapp.testing.EmptyMmsProvider
 import com.m4isper.messagesapp.testing.FakeSmsProvider
 import com.m4isper.messagesapp.testing.TestSmsManagerShadow
@@ -130,8 +133,23 @@ class MmsDownloadReceiverTest {
         assertFalse(notification.extras.containsKey(Notification.EXTRA_MESSAGES))
     }
 
+    @Test
+    fun `forwarding rule sends incoming mms text to the target number`() {
+        runBlocking {
+            SharedPrefsForwardRulesStore(context).setRules(
+                ForwardRules(listOf(ForwardRule(id = "r1", keyword = "Текст", target = FORWARD_TARGET))),
+            )
+        }
+
+        storeMms()
+
+        val forwarded = provider.inserts.first { values -> values.getAsString("address") == FORWARD_TARGET }
+        assertEquals("Тема\nТекст MMS", forwarded.getAsString("body"))
+    }
+
     private companion object {
         const val THREAD_ID = 4L
         const val SENDER = "+79990003344"
+        const val FORWARD_TARGET = "+79990005555"
     }
 }

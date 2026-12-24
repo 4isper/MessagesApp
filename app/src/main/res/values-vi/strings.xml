@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">qua %1$s</string>
     <string name="settings_auto_retry_title">Thử lại gửi không thành công</string>
     <string name="settings_auto_retry_summary">Tự động gửi lại SMS và MMS tối đa ba lần sau khi thất bại</string>
+    <string name="settings_accent_title">Màu nhấn</string>
+    <string name="accent_teal">màu xanh mòng két</string>
+    <string name="accent_blue">Màu xanh da trời</string>
+    <string name="accent_green">Màu xanh lá</string>
+    <string name="accent_violet">màu tím</string>
+    <string name="accent_rose">Hoa hồng</string>
+    <string name="import_preferences_restored">Cài đặt và quy tắc cũng đã được khôi phục</string>
+    <string name="settings_forward_rules_title">Quy tắc chuyển tiếp</string>
+    <string name="settings_forward_rules_summary">Chuyển tiếp tin nhắn đến theo số hoặc từ sang số khác</string>
+    <string name="forward_rules_title">Quy tắc chuyển tiếp</string>
+    <string name="forward_rules_summary">SMS và MMS đến phù hợp với quy tắc sẽ được chuyển tiếp đến số đã chọn từ SIM đã nhận chúng. Cần ít nhất một mặt nạ số hoặc một từ.</string>
+    <string name="forward_rules_empty">Chưa có quy tắc chuyển tiếp nào</string>
+    <string name="forward_rule_add">Thêm quy tắc</string>
+    <string name="forward_rule_dialog_title">Quy tắc chuyển tiếp mới</string>
+    <string name="forward_rule_source_label">Mặt nạ người gửi (+7999*)</string>
+    <string name="forward_rule_keyword_label">Từ trong văn bản</string>
+    <string name="forward_rule_target_label">Chuyển tiếp tới số</string>
+    <string name="forward_rule_delete">Xóa quy tắc</string>
+    <string name="forward_rule_from">Từ: %1$s</string>
+    <string name="forward_rule_contains">Chứa: %1$s</string>
+    <string name="forward_rule_to">Tới: %1$s</string>
+    <string name="forward_rule_hint">Mặt nạ sử dụng chữ số và *; cả hai điều kiện phải phù hợp khi cả hai đều được đặt. Một quy tắc không bao giờ chuyển tiếp tin nhắn trở lại người gửi của nó.</string>
 </resources>

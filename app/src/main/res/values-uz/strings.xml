@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">%1$s orqali</string>
     <string name="settings_auto_retry_title">Qayta urinish muvaffaqiyatsiz yuborilgan</string>
     <string name="settings_auto_retry_summary">Muvaffaqiyatsizlikdan keyin SMS va MMS ni uch martagacha avtomatik ravishda qayta yuboring</string>
+    <string name="settings_accent_title">Urg\'u rangi</string>
+    <string name="accent_teal">Teal</string>
+    <string name="accent_blue">Moviy</string>
+    <string name="accent_green">Yashil</string>
+    <string name="accent_violet">Binafsha</string>
+    <string name="accent_rose">Rose</string>
+    <string name="import_preferences_restored">Sozlamalar va qoidalar ham tiklandi</string>
+    <string name="settings_forward_rules_title">Yo\'naltirish qoidalari</string>
+    <string name="settings_forward_rules_summary">Kiruvchi xabarlarni raqam yoki so\'z bo\'yicha boshqa raqamga yo\'naltiring</string>
+    <string name="forward_rules_title">Yo\'naltirish qoidalari</string>
+    <string name="forward_rules_summary">Qoidaga mos keladigan kiruvchi SMS va MMS ularni qabul qilgan SIM-kartadan tanlangan raqamga yo\'naltiriladi. Hech bo\'lmaganda raqam niqobi yoki so\'z kerak.</string>
+    <string name="forward_rules_empty">Hozircha uzatish qoidalari yo\'q</string>
+    <string name="forward_rule_add">Qoida qo\'shing</string>
+    <string name="forward_rule_dialog_title">Yangi uzatish qoidasi</string>
+    <string name="forward_rule_source_label">Yuboruvchi niqobi (+7999*)</string>
+    <string name="forward_rule_keyword_label">Matndagi so\'z</string>
+    <string name="forward_rule_target_label">Raqamga yo\'naltiring</string>
+    <string name="forward_rule_delete">Qoidani o\'chirish</string>
+    <string name="forward_rule_from">Kimdan: %1$s</string>
+    <string name="forward_rule_contains">Tarkibida: %1$s</string>
+    <string name="forward_rule_to">Kimga: %1$s</string>
+    <string name="forward_rule_hint">Maskalar raqamlar va * dan foydalanadi; ikkala shart ham o\'rnatilganda mos kelishi kerak. Qoida hech qachon xabarni jo\'natuvchiga qaytarmaydi.</string>
 </resources>

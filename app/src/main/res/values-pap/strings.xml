@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">via %1$s</string>
     <string name="settings_auto_retry_title">Purba di nobo mandamentunan ku a frakasá</string>
     <string name="settings_auto_retry_summary">Remanda SMS i MMS outomatikamente te ku tres biaha despues di un fayo</string>
+    <string name="settings_accent_title">Koló di aksento</string>
+    <string name="accent_teal">Teal</string>
+    <string name="accent_blue">Blou</string>
+    <string name="accent_green">Bèrdè</string>
+    <string name="accent_violet">Violeta</string>
+    <string name="accent_rose">Rosa</string>
+    <string name="import_preferences_restored">Settings i reglanan a wòrdu restourá tambe</string>
+    <string name="settings_forward_rules_title">Reglanan di reenvio</string>
+    <string name="settings_forward_rules_summary">Reenviá mensahenan entrante pa number òf palabra pa un otro number</string>
+    <string name="forward_rules_title">Reglanan di reenvio</string>
+    <string name="forward_rules_summary">SMS i MMS entrante ku ta kuadra ku un regla ta wòrdu forward pa e number skohé for di e SIM ku a risibí nan. Por lo ménos un maskarada di number òf un palabra ta nesesario.</string>
+    <string name="forward_rules_empty">No tin regla di reenvio ainda</string>
+    <string name="forward_rule_add">Agregá regla</string>
+    <string name="forward_rule_dialog_title">Regla nobo di reenvio</string>
+    <string name="forward_rule_source_label">Maskarada di remitente (+7999*)</string>
+    <string name="forward_rule_keyword_label">Palabra den teksto</string>
+    <string name="forward_rule_target_label">Manda pa number</string>
+    <string name="forward_rule_delete">Elimina regla</string>
+    <string name="forward_rule_from">For di: %1$s</string>
+    <string name="forward_rule_contains">Kontené: %1$s</string>
+    <string name="forward_rule_to">Na: %1$s</string>
+    <string name="forward_rule_hint">Maskarada ta usa sifra i *; tur dos kondishon mester kuadra ora tur dos ta fihá. Un regla nunka ta manda un mensahe bèk pa su remitente.</string>
 </resources>

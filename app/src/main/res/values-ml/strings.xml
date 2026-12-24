@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">%1$s വഴി</string>
     <string name="settings_auto_retry_title">അയയ്‌ക്കാൻ വീണ്ടും ശ്രമിച്ചു പരാജയപ്പെട്ടു</string>
     <string name="settings_auto_retry_summary">ഒരു പരാജയത്തിന് ശേഷം മൂന്ന് തവണ വരെ SMS, MMS എന്നിവ സ്വയമേവ വീണ്ടും അയയ്ക്കുക</string>
+    <string name="settings_accent_title">ആക്സൻ്റ് നിറം</string>
+    <string name="accent_teal">ടീൽ</string>
+    <string name="accent_blue">നീല</string>
+    <string name="accent_green">പച്ച</string>
+    <string name="accent_violet">വയലറ്റ്</string>
+    <string name="accent_rose">റോസ്</string>
+    <string name="import_preferences_restored">ക്രമീകരണങ്ങളും നിയമങ്ങളും പുനഃസ്ഥാപിച്ചു</string>
+    <string name="settings_forward_rules_title">ഫോർവേഡിംഗ് നിയമങ്ങൾ</string>
+    <string name="settings_forward_rules_summary">ഇൻകമിംഗ് സന്ദേശങ്ങൾ നമ്പർ അല്ലെങ്കിൽ വാക്ക് വഴി മറ്റൊരു നമ്പറിലേക്ക് ഫോർവേഡ് ചെയ്യുക</string>
+    <string name="forward_rules_title">ഫോർവേഡിംഗ് നിയമങ്ങൾ</string>
+    <string name="forward_rules_summary">ഒരു നിയമവുമായി പൊരുത്തപ്പെടുന്ന ഇൻകമിംഗ് എസ്എംഎസും എംഎംഎസും അവ ലഭിച്ച സിമ്മിൽ നിന്ന് തിരഞ്ഞെടുത്ത നമ്പറിലേക്ക് ഫോർവേഡ് ചെയ്യുന്നു. കുറഞ്ഞത് ഒരു നമ്പർ മാസ്‌ക്കോ ഒരു വാക്കോ ആവശ്യമാണ്.</string>
+    <string name="forward_rules_empty">ഇതുവരെ കൈമാറൽ നിയമങ്ങളൊന്നുമില്ല</string>
+    <string name="forward_rule_add">നിയമം ചേർക്കുക</string>
+    <string name="forward_rule_dialog_title">പുതിയ ഫോർവേഡിംഗ് നിയമം</string>
+    <string name="forward_rule_source_label">അയച്ചയാളുടെ മാസ്ക് (+7999*)</string>
+    <string name="forward_rule_keyword_label">വാചകത്തിലെ വാക്ക്</string>
+    <string name="forward_rule_target_label">നമ്പറിലേക്ക് ഫോർവേഡ് ചെയ്യുക</string>
+    <string name="forward_rule_delete">നിയമം ഇല്ലാതാക്കുക</string>
+    <string name="forward_rule_from">അയച്ചത്: %1$s</string>
+    <string name="forward_rule_contains">അടങ്ങിയിരിക്കുന്നു: %1$s</string>
+    <string name="forward_rule_to">സ്വീകർത്താവ്: %1$s</string>
+    <string name="forward_rule_hint">മാസ്കുകൾ അക്കങ്ങളും *; രണ്ടും സജ്ജീകരിക്കുമ്പോൾ രണ്ട് വ്യവസ്ഥകളും പൊരുത്തപ്പെടണം. ഒരു റൂൾ ഒരിക്കലും ഒരു സന്ദേശം അയച്ചയാൾക്ക് തിരികെ കൈമാറില്ല.</string>
 </resources>

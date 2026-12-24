@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">%1$s를 통해</string>
     <string name="settings_auto_retry_title">실패한 보내기 재시도</string>
     <string name="settings_auto_retry_summary">실패 후 최대 3번까지 SMS 및 MMS를 자동으로 재전송합니다.</string>
+    <string name="settings_accent_title">악센트 색상</string>
+    <string name="accent_teal">물오리</string>
+    <string name="accent_blue">파란색</string>
+    <string name="accent_green">녹색</string>
+    <string name="accent_violet">제비꽃</string>
+    <string name="accent_rose">장미</string>
+    <string name="import_preferences_restored">설정 및 규칙도 복원되었습니다.</string>
+    <string name="settings_forward_rules_title">전달 규칙</string>
+    <string name="settings_forward_rules_summary">수신 메시지를 번호 또는 단어로 다른 번호로 전달</string>
+    <string name="forward_rules_title">전달 규칙</string>
+    <string name="forward_rules_summary">규칙과 일치하는 수신 SMS 및 MMS는 이를 수신한 SIM에서 선택한 번호로 전달됩니다. 최소한 숫자 마스크나 단어가 필요합니다.</string>
+    <string name="forward_rules_empty">아직 전달 규칙이 없습니다.</string>
+    <string name="forward_rule_add">규칙 추가</string>
+    <string name="forward_rule_dialog_title">새로운 전달 규칙</string>
+    <string name="forward_rule_source_label">송신자 마스크(+7999*)</string>
+    <string name="forward_rule_keyword_label">텍스트 속의 단어</string>
+    <string name="forward_rule_target_label">번호로 전달</string>
+    <string name="forward_rule_delete">규칙 삭제</string>
+    <string name="forward_rule_from">보낸 사람: %1$s</string>
+    <string name="forward_rule_contains">포함: %1$s</string>
+    <string name="forward_rule_to">받는 사람: %1$s</string>
+    <string name="forward_rule_hint">마스크는 숫자와 *를 사용합니다. 두 조건이 모두 설정된 경우 두 조건이 모두 일치해야 합니다. 규칙은 메시지를 보낸 사람에게 다시 전달하지 않습니다.</string>
 </resources>

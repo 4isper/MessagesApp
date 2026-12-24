@@ -85,6 +85,8 @@ class AutoBackupTest {
 
         override suspend fun setAmoledBlack(enabled: Boolean) = Unit
 
+        override suspend fun setAccentColor(color: com.m4isper.messagesapp.domain.model.AccentColor) = Unit
+
         override suspend fun setNotificationsEnabled(enabled: Boolean) = Unit
 
         override suspend fun setDefaultSimId(subscriptionId: Int?) = Unit

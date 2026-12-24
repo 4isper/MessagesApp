@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">ngaliwatan %1$s</string>
     <string name="settings_auto_retry_title">Coba deui kiriman anu gagal</string>
     <string name="settings_auto_retry_summary">Kirim ulang SMS sareng MMS sacara otomatis dugi ka tilu kali saatos gagal</string>
+    <string name="settings_accent_title">Warna aksen</string>
+    <string name="accent_teal">Teal</string>
+    <string name="accent_blue">Biru</string>
+    <string name="accent_green">Héjo</string>
+    <string name="accent_violet">Violet</string>
+    <string name="accent_rose">Mawar</string>
+    <string name="import_preferences_restored">Setélan sareng aturan ogé disimpen deui</string>
+    <string name="settings_forward_rules_title">Aturan diteruskeun</string>
+    <string name="settings_forward_rules_summary">Teruskeun talatah asup ku nomer atawa kecap ka nomer séjén</string>
+    <string name="forward_rules_title">Aturan diteruskeun</string>
+    <string name="forward_rules_summary">SMS sareng MMS asup anu cocog sareng aturan diteruskeun ka nomer anu dipilih ti SIM anu nampi éta. Sahenteuna masker angka atawa kecap diperlukeun.</string>
+    <string name="forward_rules_empty">Taya aturan diteruskeun acan</string>
+    <string name="forward_rule_add">Tambahkeun aturan</string>
+    <string name="forward_rule_dialog_title">Aturan diteruskeun anyar</string>
+    <string name="forward_rule_source_label">Topeng pangirim (+7999*)</string>
+    <string name="forward_rule_keyword_label">Kecap dina téks</string>
+    <string name="forward_rule_target_label">Teruskeun kana nomer</string>
+    <string name="forward_rule_delete">Hapus aturan</string>
+    <string name="forward_rule_from">Ti: %1$s</string>
+    <string name="forward_rule_contains">Ngandung: %1$s</string>
+    <string name="forward_rule_to">Ka: %1$s</string>
+    <string name="forward_rule_hint">Masker nganggo angka sareng *; duanana kaayaan kudu cocog nalika duanana diatur. Hiji aturan teu pernah neraskeun pesen deui ka pangirimna.</string>
 </resources>

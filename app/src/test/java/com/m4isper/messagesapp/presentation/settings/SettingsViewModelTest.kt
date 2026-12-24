@@ -1,6 +1,7 @@
 package com.m4isper.messagesapp.presentation.settings
 
 import com.m4isper.messagesapp.domain.backup.encryptBackup
+import com.m4isper.messagesapp.domain.model.AccentColor
 import com.m4isper.messagesapp.domain.model.AutoBackupOutcome
 import com.m4isper.messagesapp.domain.model.BackupFormat
 import com.m4isper.messagesapp.domain.model.BackupMessage
@@ -19,6 +20,7 @@ import com.m4isper.messagesapp.domain.usecase.ObserveSettingsUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveTemplatesUseCase
 import com.m4isper.messagesapp.domain.usecase.RemoveTemplateUseCase
 import com.m4isper.messagesapp.domain.usecase.RunAutoBackupUseCase
+import com.m4isper.messagesapp.domain.usecase.SetAccentColorUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAmoledBlackUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAppLockBiometricsUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAppLockUseCase
@@ -113,6 +115,7 @@ class SettingsViewModelTest {
             setThemeModeUseCase = SetThemeModeUseCase(settings),
             setDynamicColorUseCase = SetDynamicColorUseCase(settings),
             setAmoledBlackUseCase = SetAmoledBlackUseCase(settings),
+            setAccentColorUseCase = SetAccentColorUseCase(settings),
             setNotificationsEnabledUseCase = SetNotificationsEnabledUseCase(settings),
             setDefaultSimIdUseCase = SetDefaultSimIdUseCase(settings),
             setSwipeStartActionUseCase = SetSwipeStartActionUseCase(settings),
@@ -440,6 +443,19 @@ class SettingsViewModelTest {
             viewModel.setAutoRetryFailed(true)
             advanceUntilIdle()
             assertTrue(viewModel.uiState.value.settings.autoRetryFailed)
+        }
+
+    @Test
+    fun `accent color is saved in settings`() =
+        runTest {
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            advanceUntilIdle()
+
+            assertEquals(AccentColor.TEAL, viewModel.uiState.value.settings.accentColor)
+            viewModel.setAccentColor(AccentColor.ROSE)
+            advanceUntilIdle()
+            assertEquals(AccentColor.ROSE, viewModel.uiState.value.settings.accentColor)
         }
 
     @Test

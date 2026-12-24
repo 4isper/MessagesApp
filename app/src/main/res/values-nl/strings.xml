@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">via %1$s</string>
     <string name="settings_auto_retry_title">Opnieuw mislukte verzending</string>
     <string name="settings_auto_retry_summary">Automatisch sms- en mms-berichten tot drie keer opnieuw verzenden na een storing</string>
+    <string name="settings_accent_title">Accentkleur</string>
+    <string name="accent_teal">Wintertaling</string>
+    <string name="accent_blue">Blauw</string>
+    <string name="accent_green">Groente</string>
+    <string name="accent_violet">Violet</string>
+    <string name="accent_rose">Roos</string>
+    <string name="import_preferences_restored">Instellingen en regels zijn ook hersteld</string>
+    <string name="settings_forward_rules_title">Regels voor doorsturen</string>
+    <string name="settings_forward_rules_summary">Stuur inkomende berichten per nummer of woord door naar een ander nummer</string>
+    <string name="forward_rules_title">Regels voor doorsturen</string>
+    <string name="forward_rules_summary">Inkomende sms- en mms-berichten die aan een regel voldoen, worden doorgestuurd naar het gekozen nummer van de simkaart die ze heeft ontvangen. Er is minimaal een cijfermasker of een woord vereist.</string>
+    <string name="forward_rules_empty">Er zijn nog geen doorstuurregels</string>
+    <string name="forward_rule_add">Regel toevoegen</string>
+    <string name="forward_rule_dialog_title">Nieuwe doorstuurregel</string>
+    <string name="forward_rule_source_label">Afzendermasker (+7999*)</string>
+    <string name="forward_rule_keyword_label">Woord in tekst</string>
+    <string name="forward_rule_target_label">Doorsturen naar nummer</string>
+    <string name="forward_rule_delete">Regel verwijderen</string>
+    <string name="forward_rule_from">Van: %1$s</string>
+    <string name="forward_rule_contains">Bevat: %1$s</string>
+    <string name="forward_rule_to">Aan: %1$s</string>
+    <string name="forward_rule_hint">Maskers gebruiken cijfers en *; beide voorwaarden moeten overeenkomen als beide zijn ingesteld. Een regel stuurt een bericht nooit terug naar de afzender.</string>
 </resources>

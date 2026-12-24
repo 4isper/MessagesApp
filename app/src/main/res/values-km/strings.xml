@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">តាមរយៈ %1$s</string>
     <string name="settings_auto_retry_title">ព្យាយាមផ្ញើម្តងទៀតមិនបានជោគជ័យ</string>
     <string name="settings_auto_retry_summary">ផ្ញើសារ SMS និង MMS ឡើងវិញដោយស្វ័យប្រវត្តិរហូតដល់បីដងបន្ទាប់ពីការបរាជ័យ</string>
+    <string name="settings_accent_title">ពណ៌សង្កត់សំឡេង</string>
+    <string name="accent_teal">ទឹកប្រៃ</string>
+    <string name="accent_blue">ខៀវ</string>
+    <string name="accent_green">បៃតង</string>
+    <string name="accent_violet">វីយ៉ូឡែត</string>
+    <string name="accent_rose">ផ្កាកុលាប</string>
+    <string name="import_preferences_restored">ការកំណត់ និងច្បាប់ក៏ត្រូវបានស្ដារឡើងវិញផងដែរ។</string>
+    <string name="settings_forward_rules_title">ច្បាប់បញ្ជូនបន្ត</string>
+    <string name="settings_forward_rules_summary">បញ្ជូន​សារ​ចូល​តាម​លេខ ឬ​ពាក្យ​ទៅ​លេខ​ផ្សេង</string>
+    <string name="forward_rules_title">ច្បាប់បញ្ជូនបន្ត</string>
+    <string name="forward_rules_summary">សារ SMS ចូល និង MMS ដែលផ្គូផ្គងនឹងច្បាប់ត្រូវបានបញ្ជូនបន្តទៅលេខដែលបានជ្រើសរើសពីស៊ីមដែលបានទទួលពួកគេ។ យ៉ាងហោចណាស់មានរបាំងលេខ ឬពាក្យមួយត្រូវបានទាមទារ។</string>
+    <string name="forward_rules_empty">មិនទាន់មានច្បាប់បញ្ជូនបន្តទេ។</string>
+    <string name="forward_rule_add">បន្ថែមច្បាប់</string>
+    <string name="forward_rule_dialog_title">ច្បាប់បញ្ជូនបន្តថ្មី។</string>
+    <string name="forward_rule_source_label">របាំងអ្នកផ្ញើ (+7999*)</string>
+    <string name="forward_rule_keyword_label">ពាក្យនៅក្នុងអត្ថបទ</string>
+    <string name="forward_rule_target_label">បញ្ជូនបន្តទៅលេខ</string>
+    <string name="forward_rule_delete">លុបច្បាប់</string>
+    <string name="forward_rule_from">ពី៖ %1$s</string>
+    <string name="forward_rule_contains">មាន៖ %1$s</string>
+    <string name="forward_rule_to">ទៅ៖ %1$s</string>
+    <string name="forward_rule_hint">របាំងប្រើលេខនិង *; លក្ខខណ្ឌទាំងពីរត្រូវតែផ្គូផ្គងនៅពេលដែលទាំងពីរត្រូវបានកំណត់។ ច្បាប់មិនបញ្ជូនសារត្រឡប់ទៅអ្នកផ្ញើរបស់វាវិញទេ។</string>
 </resources>

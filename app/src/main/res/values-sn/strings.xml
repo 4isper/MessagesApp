@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">kuburikidza ne%1$s</string>
     <string name="settings_auto_retry_title">Edza zvekare kutumira</string>
     <string name="settings_auto_retry_summary">Tumira otomatiki SMS neMMS kusvika katatu mushure mekutadza</string>
+    <string name="settings_accent_title">Accent color</string>
+    <string name="accent_teal">Teal</string>
+    <string name="accent_blue">Bhuruu</string>
+    <string name="accent_green">Girinhi</string>
+    <string name="accent_violet">Violet</string>
+    <string name="accent_rose">Rose</string>
+    <string name="import_preferences_restored">Zvirongwa nemitemo zvakadzorerwa zvakare</string>
+    <string name="settings_forward_rules_title">Mitemo yekutumira</string>
+    <string name="settings_forward_rules_summary">Tumira mameseji anouya nenhamba kana izwi kune imwe nhamba</string>
+    <string name="forward_rules_title">Mitemo yekutumira</string>
+    <string name="forward_rules_summary">Inouya SMS uye MMS inoenderana nemutemo inotumirwa kune yakasarudzwa nhamba kubva kuSIM yakavagamuchira. Inodiwa nhamba yemask kana izwi.</string>
+    <string name="forward_rules_empty">Hapana mitemo yekuendesa mberi</string>
+    <string name="forward_rule_add">Wedzera mutemo</string>
+    <string name="forward_rule_dialog_title">Mutemo mutsva wekutumira</string>
+    <string name="forward_rule_source_label">Sender mask (+7999*)</string>
+    <string name="forward_rule_keyword_label">Shoko muchinyorwa</string>
+    <string name="forward_rule_target_label">Pamberi nenhamba</string>
+    <string name="forward_rule_delete">Delete mutemo</string>
+    <string name="forward_rule_from">Kubva: %1$s</string>
+    <string name="forward_rule_contains">Zvine: %1$s</string>
+    <string name="forward_rule_to">Ku: %1$s</string>
+    <string name="forward_rule_hint">Masiki anoshandisa manhamba uye *; zvese zviri zviviri zvinofanirwa kuenderana kana zvese zvaiswa. Mutemo haudzoreri meseji kune anoitumira.</string>
 </resources>

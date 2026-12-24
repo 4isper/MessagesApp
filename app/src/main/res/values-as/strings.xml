@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">%1$s ৰ যোগেদি</string>
     <string name="settings_auto_retry_title">পুনৰ চেষ্টা কৰক ব্যৰ্থ প্ৰেৰণসমূহ</string>
     <string name="settings_auto_retry_summary">বিফলতাৰ পিছত তিনিবাৰলৈকে স্বয়ংক্ৰিয়ভাৱে এছএমএছ আৰু এমএমএছ পুনৰ প্ৰেৰণ কৰক</string>
+    <string name="settings_accent_title">উচ্চাৰণৰ ৰং</string>
+    <string name="accent_teal">টিল</string>
+    <string name="accent_blue">নীলা</string>
+    <string name="accent_green">সেউজীয়া</string>
+    <string name="accent_violet">ভায়োলেট</string>
+    <string name="accent_rose">ৰোজ</string>
+    <string name="import_preferences_restored">ছেটিংছ আৰু নিয়মবোৰো পুনৰুদ্ধাৰ কৰা হ’ল</string>
+    <string name="settings_forward_rules_title">ফৰৱাৰ্ডিংৰ নিয়ম</string>
+    <string name="settings_forward_rules_summary">সংখ্যা বা শব্দৰ দ্বাৰা অহা বাৰ্তাসমূহ অন্য নম্বৰলৈ প্ৰেৰণ কৰক</string>
+    <string name="forward_rules_title">ফৰৱাৰ্ডিংৰ নিয়ম</string>
+    <string name="forward_rules_summary">এটা নিয়মৰ সৈতে মিল থকা অহা এছএমএছ আৰু এমএমএছ সেইবোৰ গ্ৰহণ কৰা চিমৰ পৰা নিৰ্বাচিত নম্বৰলৈ প্ৰেৰণ কৰা হয়। অন্ততঃ এটা নম্বৰ মাস্ক বা এটা শব্দৰ প্ৰয়োজন।</string>
+    <string name="forward_rules_empty">এতিয়াও কোনো ফৰৱাৰ্ডিং নিয়ম নাই</string>
+    <string name="forward_rule_add">নিয়ম যোগ কৰক</string>
+    <string name="forward_rule_dialog_title">নতুন ফৰৱাৰ্ডিং নিয়ম</string>
+    <string name="forward_rule_source_label">প্ৰেৰক মাস্ক (+7999*)</string>
+    <string name="forward_rule_keyword_label">পাঠ্যত শব্দ</string>
+    <string name="forward_rule_target_label">নম্বৰলৈ আগবঢ়াই দিয়ক</string>
+    <string name="forward_rule_delete">ডিলিট নিয়ম</string>
+    <string name="forward_rule_from">পৰা: %1$s</string>
+    <string name="forward_rule_contains">অন্তৰ্ভুক্ত: %1$s</string>
+    <string name="forward_rule_to">লৈ: %1$s</string>
+    <string name="forward_rule_hint">মাস্কত সংখ্যা আৰু * ব্যৱহাৰ কৰা হয়; দুয়োটা চৰ্ত মিলিব লাগিব যেতিয়া দুয়োটা সংহতি কৰা হয়। এটা নিয়মে কেতিয়াও এটা বাৰ্তা নিজৰ প্ৰেৰকলৈ ঘূৰাই পঠিয়াই নিদিয়ে।</string>
 </resources>

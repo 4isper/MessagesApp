@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">via %1$s</string>
     <string name="settings_auto_retry_title">Försök igen misslyckades sändningar</string>
     <string name="settings_auto_retry_summary">Skicka SMS och MMS automatiskt upp till tre gånger efter ett fel</string>
+    <string name="settings_accent_title">Accentfärg</string>
+    <string name="accent_teal">Kricka</string>
+    <string name="accent_blue">Blå</string>
+    <string name="accent_green">Grön</string>
+    <string name="accent_violet">Violett</string>
+    <string name="accent_rose">Ros</string>
+    <string name="import_preferences_restored">Inställningar och regler återställdes också</string>
+    <string name="settings_forward_rules_title">Regler för vidarebefordran</string>
+    <string name="settings_forward_rules_summary">Vidarebefordra inkommande meddelanden med nummer eller ord till ett annat nummer</string>
+    <string name="forward_rules_title">Regler för vidarebefordran</string>
+    <string name="forward_rules_summary">Inkommande SMS och MMS som matchar en regel vidarebefordras till det valda numret från SIM-kortet som tog emot dem. Minst en siffermask eller ett ord krävs.</string>
+    <string name="forward_rules_empty">Inga vidarebefordransregler ännu</string>
+    <string name="forward_rule_add">Lägg till regel</string>
+    <string name="forward_rule_dialog_title">Ny vidarebefordranregel</string>
+    <string name="forward_rule_source_label">Avsändarmask (+7999*)</string>
+    <string name="forward_rule_keyword_label">Ord i text</string>
+    <string name="forward_rule_target_label">Vidarebefordra till nummer</string>
+    <string name="forward_rule_delete">Ta bort regel</string>
+    <string name="forward_rule_from">Från: %1$s</string>
+    <string name="forward_rule_contains">Innehåller: %1$s</string>
+    <string name="forward_rule_to">Till: %1$s</string>
+    <string name="forward_rule_hint">Masker använder siffror och *; båda villkoren måste matcha när båda är inställda. En regel vidarebefordrar aldrig ett meddelande tillbaka till avsändaren.</string>
 </resources>

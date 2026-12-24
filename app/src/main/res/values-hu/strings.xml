@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">a következőn keresztül: %1$s</string>
     <string name="settings_auto_retry_title">Próbálja újra a sikertelen küldést</string>
     <string name="settings_auto_retry_summary">Hiba után akár háromszor is automatikusan újraküldheti az SMS-t és MMS-t</string>
+    <string name="settings_accent_title">Kiemelt szín</string>
+    <string name="accent_teal">Böjti réce</string>
+    <string name="accent_blue">Kék</string>
+    <string name="accent_green">Zöld</string>
+    <string name="accent_violet">Ibolya</string>
+    <string name="accent_rose">Rózsa</string>
+    <string name="import_preferences_restored">A beállításokat és a szabályokat is visszaállították</string>
+    <string name="settings_forward_rules_title">Továbbítási szabályok</string>
+    <string name="settings_forward_rules_summary">A bejövő üzeneteket számmal vagy szóval továbbítsa egy másik számra</string>
+    <string name="forward_rules_title">Továbbítási szabályok</string>
+    <string name="forward_rules_summary">A szabálynak megfelelő bejövő SMS-eket és MMS-eket a rendszer a fogadó SIM-ről a kiválasztott számra továbbítja. Legalább egy számmaszk vagy egy szó szükséges.</string>
+    <string name="forward_rules_empty">Még nincsenek továbbítási szabályok</string>
+    <string name="forward_rule_add">Szabály hozzáadása</string>
+    <string name="forward_rule_dialog_title">Új továbbítási szabály</string>
+    <string name="forward_rule_source_label">Feladó maszk (+7999*)</string>
+    <string name="forward_rule_keyword_label">Szó a szövegben</string>
+    <string name="forward_rule_target_label">Továbbítás a számra</string>
+    <string name="forward_rule_delete">Szabály törlése</string>
+    <string name="forward_rule_from">Feladó: %1$s</string>
+    <string name="forward_rule_contains">Tartalma: %1$s</string>
+    <string name="forward_rule_to">Címzett: %1$s</string>
+    <string name="forward_rule_hint">A maszkok számjegyeket és *-ot használnak; mindkét feltételnek meg kell egyeznie, ha mindkettő be van állítva. A szabály soha nem továbbítja vissza az üzenetet a feladójának.</string>
 </resources>

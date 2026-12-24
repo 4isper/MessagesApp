@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">%1$s аркылуу</string>
     <string name="settings_auto_retry_title">Кайра аракет кылуу ишке ашкан жок</string>
     <string name="settings_auto_retry_summary">Ката болгондон кийин автоматтык түрдө үч жолу SMS жана MMS жөнөтүү</string>
+    <string name="settings_accent_title">Акцент түсү</string>
+    <string name="accent_teal">Teal</string>
+    <string name="accent_blue">Көк</string>
+    <string name="accent_green">Жашыл</string>
+    <string name="accent_violet">Violet</string>
+    <string name="accent_rose">Rose</string>
+    <string name="import_preferences_restored">Орнотуулар жана эрежелер да калыбына келтирилди</string>
+    <string name="settings_forward_rules_title">Багыттоо эрежелери</string>
+    <string name="settings_forward_rules_summary">Кирүүчү билдирүүлөрдү номер же сөз боюнча башка номерге багыттаңыз</string>
+    <string name="forward_rules_title">Багыттоо эрежелери</string>
+    <string name="forward_rules_summary">Эрежеге дал келген келген SMS жана MMS аларды кабыл алган SIM картадан тандалган номерге жөнөтүлөт. Жок дегенде сан маскасы же сөз керек.</string>
+    <string name="forward_rules_empty">Азырынча жөнөтүү эрежелери жок</string>
+    <string name="forward_rule_add">Эреже кошуу</string>
+    <string name="forward_rule_dialog_title">Жаңы жөнөтүү эрежеси</string>
+    <string name="forward_rule_source_label">Жөнөтүүчү маска (+7999*)</string>
+    <string name="forward_rule_keyword_label">Тексттеги сөз</string>
+    <string name="forward_rule_target_label">Номерге багытта</string>
+    <string name="forward_rule_delete">Эрежени жок кылуу</string>
+    <string name="forward_rule_from">Кимден: %1$s</string>
+    <string name="forward_rule_contains">Курамында: %1$s</string>
+    <string name="forward_rule_to">Кимге: %1$s</string>
+    <string name="forward_rule_hint">Маскалар цифраларды жана * колдонушат; экөө тең коюлганда эки шарт дал келиши керек. Эреже эч качан билдирүүнү жөнөтүүчүгө кайра жөнөтпөйт.</string>
 </resources>

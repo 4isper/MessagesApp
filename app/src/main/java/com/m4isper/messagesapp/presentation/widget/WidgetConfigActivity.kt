@@ -43,6 +43,7 @@ class WidgetConfigActivity : ComponentActivity() {
                 darkTheme = settings.themeMode.isDark(isSystemInDarkTheme()),
                 dynamicColor = settings.dynamicColor,
                 amoledBlack = settings.amoledBlack,
+                accentColor = settings.accentColor,
             ) {
                 WidgetConfigScreen(onDone = { threadId -> applyConfig(appWidgetId, threadId) })
             }

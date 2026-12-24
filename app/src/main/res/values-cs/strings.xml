@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">přes %1$s</string>
     <string name="settings_auto_retry_title">Opakovat neúspěšné odeslání</string>
     <string name="settings_auto_retry_summary">Automaticky znovu odeslat SMS a MMS až třikrát po selhání</string>
+    <string name="settings_accent_title">Barva přízvuku</string>
+    <string name="accent_teal">Teal</string>
+    <string name="accent_blue">Modrý</string>
+    <string name="accent_green">Zelený</string>
+    <string name="accent_violet">Fialový</string>
+    <string name="accent_rose">Růže</string>
+    <string name="import_preferences_restored">Nastavení a pravidla byla také obnovena</string>
+    <string name="settings_forward_rules_title">Pravidla přeposílání</string>
+    <string name="settings_forward_rules_summary">Přeposílání příchozích zpráv podle čísla nebo slova na jiné číslo</string>
+    <string name="forward_rules_title">Pravidla přeposílání</string>
+    <string name="forward_rules_summary">Příchozí SMS a MMS, které odpovídají pravidlu, jsou přesměrovány na zvolené číslo ze SIM karty, která je přijala. Je vyžadována alespoň číselná maska ​​nebo slovo.</string>
+    <string name="forward_rules_empty">Zatím žádná pravidla pro přeposílání</string>
+    <string name="forward_rule_add">Přidat pravidlo</string>
+    <string name="forward_rule_dialog_title">Nové pravidlo přeposílání</string>
+    <string name="forward_rule_source_label">Maska odesílatele (+7999*)</string>
+    <string name="forward_rule_keyword_label">Slovo v textu</string>
+    <string name="forward_rule_target_label">Přeposlat na číslo</string>
+    <string name="forward_rule_delete">Smazat pravidlo</string>
+    <string name="forward_rule_from">Od: %1$s</string>
+    <string name="forward_rule_contains">Obsahuje: %1$s</string>
+    <string name="forward_rule_to">Komu: %1$s</string>
+    <string name="forward_rule_hint">Masky používají číslice a *; obě podmínky se musí shodovat, když jsou nastaveny obě. Pravidlo nikdy nepřepošle zprávu zpět jejímu odesílateli.</string>
 </resources>

@@ -1,6 +1,7 @@
 package com.m4isper.messagesapp.data.settings
 
 import android.content.Context
+import com.m4isper.messagesapp.domain.model.AccentColor
 import com.m4isper.messagesapp.domain.model.AppSettings
 import com.m4isper.messagesapp.domain.model.AutoBackup
 import com.m4isper.messagesapp.domain.model.AutoReply
@@ -46,6 +47,10 @@ class SharedPrefsSettingsStore(
 
     override suspend fun setAmoledBlack(enabled: Boolean) {
         update { it.copy(amoledBlack = enabled) }
+    }
+
+    override suspend fun setAccentColor(color: AccentColor) {
+        update { it.copy(accentColor = color) }
     }
 
     override suspend fun setNotificationsEnabled(enabled: Boolean) {
@@ -154,6 +159,7 @@ class SharedPrefsSettingsStore(
                 .putString(KEY_THEME_MODE, next.themeMode.name)
                 .putBoolean(KEY_DYNAMIC_COLOR, next.dynamicColor)
                 .putBoolean(KEY_AMOLED_BLACK, next.amoledBlack)
+                .putString(KEY_ACCENT_COLOR, next.accentColor.name)
                 .putBoolean(KEY_NOTIFICATIONS, next.notificationsEnabled)
                 .putString(KEY_APP_LANGUAGE, next.appLanguage)
                 .putString(KEY_SWIPE_START, next.swipeStartAction.name)
@@ -189,6 +195,7 @@ private fun read(prefs: android.content.SharedPreferences): AppSettings =
         themeMode = readEnum(prefs, KEY_THEME_MODE, ThemeMode.SYSTEM),
         dynamicColor = prefs.getBoolean(KEY_DYNAMIC_COLOR, true),
         amoledBlack = prefs.getBoolean(KEY_AMOLED_BLACK, false),
+        accentColor = readEnum(prefs, KEY_ACCENT_COLOR, AccentColor.TEAL),
         notificationsEnabled = prefs.getBoolean(KEY_NOTIFICATIONS, true),
         defaultSimId = prefs.getInt(KEY_DEFAULT_SIM, NO_SIM).takeIf { it >= 0 },
         appLanguage = prefs.getString(KEY_APP_LANGUAGE, "").orEmpty(),
@@ -237,6 +244,7 @@ private const val PREFS_NAME = "settings"
 private const val KEY_THEME_MODE = "theme_mode"
 private const val KEY_DYNAMIC_COLOR = "dynamic_color"
 private const val KEY_AMOLED_BLACK = "amoled_black"
+private const val KEY_ACCENT_COLOR = "accent_color"
 private const val KEY_NOTIFICATIONS = "notifications_enabled"
 private const val KEY_DEFAULT_SIM = "default_sim_id"
 private const val KEY_APP_LANGUAGE = "app_language"

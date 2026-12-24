@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">via %1$s</string>
     <string name="settings_auto_retry_title">Retry failed sends</string>
     <string name="settings_auto_retry_summary">Automatically resend SMS an MMS up to three times afta a failure</string>
+    <string name="settings_accent_title">Accent color</string>
+    <string name="accent_teal">Teal</string>
+    <string name="accent_blue">Blue</string>
+    <string name="accent_green">Green</string>
+    <string name="accent_violet">Violet</string>
+    <string name="accent_rose">Rose</string>
+    <string name="import_preferences_restored">Settings an rules dem did restore too</string>
+    <string name="settings_forward_rules_title">Forwarding rules</string>
+    <string name="settings_forward_rules_summary">Forward incoming messages by numba or word to anodda numba</string>
+    <string name="forward_rules_title">Forwarding rules</string>
+    <string name="forward_rules_summary">Incoming SMS an MMS weh match a rule get forward to di chosen numba fram di SIM weh get dem. At least a numba mask or a word is required.</string>
+    <string name="forward_rules_empty">No forwarding rules yet</string>
+    <string name="forward_rule_add">Add rule</string>
+    <string name="forward_rule_dialog_title">New forwarding rule</string>
+    <string name="forward_rule_source_label">Sender mask (+7999*)</string>
+    <string name="forward_rule_keyword_label">Wod inna text</string>
+    <string name="forward_rule_target_label">Forward to numba</string>
+    <string name="forward_rule_delete">Delete rule</string>
+    <string name="forward_rule_from">Fram: %1$s</string>
+    <string name="forward_rule_contains">Contains: %1$s</string>
+    <string name="forward_rule_to">To: %1$s</string>
+    <string name="forward_rule_hint">Masks use digits an *; both conditions haffi match wen both set. A rule neva forward a message back to it sender.</string>
 </resources>

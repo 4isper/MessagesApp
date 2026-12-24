@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">%1$s के माध्यम से</string>
     <string name="settings_auto_retry_title">पुनः प्रयास असफल भेजैत अछि</string>
     <string name="settings_auto_retry_summary">असफलता कें बाद तीन बेर तइक एसएमएस आ एमएमएस स्वचालित रूप सं फेर सं भेजूं</string>
+    <string name="settings_accent_title">उच्चारण रंग</string>
+    <string name="accent_teal">टील</string>
+    <string name="accent_blue">नील</string>
+    <string name="accent_green">हरियर</string>
+    <string name="accent_violet">वायलेट</string>
+    <string name="accent_rose">गुलाब</string>
+    <string name="import_preferences_restored">सेटिंग आ नियम सेहो बहाल भ गेल</string>
+    <string name="settings_forward_rules_title">अग्रेषण के नियम</string>
+    <string name="settings_forward_rules_summary">आबै वाला संदेश कें नंबर या शब्द कें अनुसार दोसर नंबर पर अग्रेषित करूं</string>
+    <string name="forward_rules_title">अग्रेषण के नियम</string>
+    <string name="forward_rules_summary">आबै वाला एसएमएस आ एमएमएस जे कोनों नियम सं मेल खायत छै, ओकरा ओय सिम सं चुनल गेल नंबर पर भेजल जायत छै. कम स कम नंबर मास्क या एकटा शब्द के जरूरत अछि।</string>
+    <string name="forward_rules_empty">एखन धरि कोनो फॉरवर्डिंग नियम नहि</string>
+    <string name="forward_rule_add">नियम जोड़ू</string>
+    <string name="forward_rule_dialog_title">नया फॉरवर्डिंग नियम</string>
+    <string name="forward_rule_source_label">प्रेषक मास्क (+7999*)</string>
+    <string name="forward_rule_keyword_label">पाठ में शब्द</string>
+    <string name="forward_rule_target_label">नंबर पर आगू बढ़ू</string>
+    <string name="forward_rule_delete">नियम मेटाउ</string>
+    <string name="forward_rule_from">से: %1$s</string>
+    <string name="forward_rule_contains">समाहित अछि: %1$s</string>
+    <string name="forward_rule_to">के लेल: %1$s</string>
+    <string name="forward_rule_hint">मास्क अंक आ * के प्रयोग करैत अछि; दुनू शर्तक मेल हेबाक चाही जखन दुनू सेट कएल गेल अछि. कोनों नियम कहियो कोनों संदेश कें वापस अपन प्रेषक कें पास नहि भेजएयत छै.</string>
 </resources>

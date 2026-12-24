@@ -21,20 +21,25 @@ fun ImportResultDialog(
         onDismissRequest = onDismiss,
         title = { Text(stringResource(R.string.import_result_title)) },
         text = {
-            Text(
-                text =
-                    if (result.recognized) {
-                        stringResource(
-                            R.string.import_result_summary,
-                            result.imported,
-                            result.duplicates,
-                            result.skipped,
-                            result.failed,
-                        )
-                    } else {
-                        stringResource(R.string.import_unrecognized)
-                    },
-            )
+            val summary =
+                if (result.recognized) {
+                    stringResource(
+                        R.string.import_result_summary,
+                        result.imported,
+                        result.duplicates,
+                        result.skipped,
+                        result.failed,
+                    )
+                } else {
+                    stringResource(R.string.import_unrecognized)
+                }
+            val restored =
+                if (result.preferencesRestored) {
+                    "\n\n" + stringResource(R.string.import_preferences_restored)
+                } else {
+                    ""
+                }
+            Text(text = summary + restored)
         },
         confirmButton = {
             TextButton(

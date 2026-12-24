@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">através de %1$s</string>
     <string name="settings_auto_retry_title">Tentar novamente envios com falha</string>
     <string name="settings_auto_retry_summary">Reenviar automaticamente SMS e MMS até três vezes após uma falha</string>
+    <string name="settings_accent_title">Cor de destaque</string>
+    <string name="accent_teal">Cerceta</string>
+    <string name="accent_blue">Azul</string>
+    <string name="accent_green">Verde</string>
+    <string name="accent_violet">Violeta</string>
+    <string name="accent_rose">Rosa</string>
+    <string name="import_preferences_restored">Configurações e regras também foram restauradas</string>
+    <string name="settings_forward_rules_title">Regras de encaminhamento</string>
+    <string name="settings_forward_rules_summary">Encaminhar mensagens recebidas por número ou palavra para outro número</string>
+    <string name="forward_rules_title">Regras de encaminhamento</string>
+    <string name="forward_rules_summary">SMS e MMS recebidos que correspondam a uma regra são encaminhados para o número escolhido pelo SIM que os recebeu. É necessária pelo menos uma máscara numérica ou uma palavra.</string>
+    <string name="forward_rules_empty">Ainda não há regras de encaminhamento</string>
+    <string name="forward_rule_add">Adicionar regra</string>
+    <string name="forward_rule_dialog_title">Nova regra de encaminhamento</string>
+    <string name="forward_rule_source_label">Máscara do remetente (+7999*)</string>
+    <string name="forward_rule_keyword_label">Palavra no texto</string>
+    <string name="forward_rule_target_label">Encaminhar para o número</string>
+    <string name="forward_rule_delete">Excluir regra</string>
+    <string name="forward_rule_from">De: %1$s</string>
+    <string name="forward_rule_contains">Contém: %1$s</string>
+    <string name="forward_rule_to">Para: %1$s</string>
+    <string name="forward_rule_hint">As máscaras usam dígitos e *; ambas as condições devem corresponder quando ambas estão definidas. Uma regra nunca encaminha uma mensagem de volta ao remetente.</string>
 </resources>

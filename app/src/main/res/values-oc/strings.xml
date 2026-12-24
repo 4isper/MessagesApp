@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">via %1$s</string>
     <string name="settings_auto_retry_title">Tornatz ensajar los mandadis fracassats</string>
     <string name="settings_auto_retry_summary">Tornatz mandar automaticament SMS e MMS fins a tres còps après un fracàs</string>
+    <string name="settings_accent_title">Color d\'accent</string>
+    <string name="accent_teal">Teal</string>
+    <string name="accent_blue">Blau</string>
+    <string name="accent_green">Verd</string>
+    <string name="accent_violet">Violeta</string>
+    <string name="accent_rose">Ròsa</string>
+    <string name="import_preferences_restored">Los paramètres e las règlas foguèron tanben restablits</string>
+    <string name="settings_forward_rules_title">Règlas de reenviament</string>
+    <string name="settings_forward_rules_summary">Transmetre los messatges entrants per numèro o mot cap a un autre numèro</string>
+    <string name="forward_rules_title">Règlas de reenviament</string>
+    <string name="forward_rules_summary">Los SMS e los MMS entrants que correspondon a una règla son remandats al numèro causit dempuèi la SIM que los a recebuts. Al mens una masca de nombre o un mot es requerit.</string>
+    <string name="forward_rules_empty">Pas de règla de renviament encara</string>
+    <string name="forward_rule_add">Apondre una règla</string>
+    <string name="forward_rule_dialog_title">Novèla règla de renviament</string>
+    <string name="forward_rule_source_label">Masca d\'expeditor (+7999*)</string>
+    <string name="forward_rule_keyword_label">Mot dins lo tèxte</string>
+    <string name="forward_rule_target_label">Transmetre al numèro</string>
+    <string name="forward_rule_delete">Suprimir règla</string>
+    <string name="forward_rule_from">Dempuèi : %1$s</string>
+    <string name="forward_rule_contains">Conten : %1$s</string>
+    <string name="forward_rule_to">A : %1$s</string>
+    <string name="forward_rule_hint">Las mascas utilizan de chifras e *; las doas condicions devon correspondre quand las doas son definidas. Una règla renvia pas jamai un messatge a son expeditor.</string>
 </resources>

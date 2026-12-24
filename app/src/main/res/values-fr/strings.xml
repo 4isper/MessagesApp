@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">via %1$s</string>
     <string name="settings_auto_retry_title">Réessayer les envois ayant échoué</string>
     <string name="settings_auto_retry_summary">Renvoyer automatiquement des SMS et MMS jusqu\'à trois fois après un échec</string>
+    <string name="settings_accent_title">Couleur d\'accentuation</string>
+    <string name="accent_teal">Sarcelle</string>
+    <string name="accent_blue">Bleu</string>
+    <string name="accent_green">Vert</string>
+    <string name="accent_violet">Violet</string>
+    <string name="accent_rose">Rose</string>
+    <string name="import_preferences_restored">Les paramètres et les règles ont également été restaurés</string>
+    <string name="settings_forward_rules_title">Règles de transfert</string>
+    <string name="settings_forward_rules_summary">Transférer les messages entrants par numéro ou par mot vers un autre numéro</string>
+    <string name="forward_rules_title">Règles de transfert</string>
+    <string name="forward_rules_summary">Les SMS et MMS entrants correspondant à une règle sont transférés vers le numéro choisi depuis la SIM qui les a reçus. Au moins un masque numérique ou un mot est requis.</string>
+    <string name="forward_rules_empty">Pas encore de règles de transfert</string>
+    <string name="forward_rule_add">Ajouter une règle</string>
+    <string name="forward_rule_dialog_title">Nouvelle règle de transfert</string>
+    <string name="forward_rule_source_label">Masque de l\'expéditeur (+7999*)</string>
+    <string name="forward_rule_keyword_label">Mot dans le texte</string>
+    <string name="forward_rule_target_label">Transférer au numéro</string>
+    <string name="forward_rule_delete">Supprimer la règle</string>
+    <string name="forward_rule_from">De : %1$s</string>
+    <string name="forward_rule_contains">Contient : %1$s</string>
+    <string name="forward_rule_to">À : %1$s</string>
+    <string name="forward_rule_hint">Les masques utilisent des chiffres et * ; les deux conditions doivent correspondre lorsque les deux sont définies. Une règle ne renvoie jamais un message à son expéditeur.</string>
 </resources>

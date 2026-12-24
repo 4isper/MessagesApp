@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">ka %1$s</string>
     <string name="settings_auto_retry_title">Leka hape melaetsa e hlolehileng</string>
     <string name="settings_auto_retry_summary">Romella SMS le MMS ka bo eona ho fihlela makhetlo a mararo ka mor\'a hore u hlolehe</string>
+    <string name="settings_accent_title">\'Mala oa molumo</string>
+    <string name="accent_teal">Teal</string>
+    <string name="accent_blue">Putsoa</string>
+    <string name="accent_green">Botala</string>
+    <string name="accent_violet">Violet</string>
+    <string name="accent_rose">Rosa</string>
+    <string name="import_preferences_restored">Litlhophiso le melao le tsona li ile tsa tsosolosoa</string>
+    <string name="settings_forward_rules_title">Melao ea ho fetisa</string>
+    <string name="settings_forward_rules_summary">Fetisetsa melaetsa e kenang ka nomoro kapa lentsoe ho nomoro e \'ngoe</string>
+    <string name="forward_rules_title">Melao ea ho fetisa</string>
+    <string name="forward_rules_summary">Li-SMS tse kenang le li-MMS tse lumellanang le molao li fetisetsoa ho nomoro e khethiloeng ho SIM e li amohetseng. Bonyane ho hlokahala mask a nomoro kapa lentsoe.</string>
+    <string name="forward_rules_empty">Ha ho na melao ea ho fetisa</string>
+    <string name="forward_rule_add">Eketsa molao</string>
+    <string name="forward_rule_dialog_title">Molao o mocha oa ho fetisa</string>
+    <string name="forward_rule_source_label">Motho ea romelang maske (+7999*)</string>
+    <string name="forward_rule_keyword_label">Lentsoe ka mongolo</string>
+    <string name="forward_rule_target_label">Fetisetsa ho nomoro</string>
+    <string name="forward_rule_delete">Hlakola molao</string>
+    <string name="forward_rule_from">Ho tsoa ho: %1$s</string>
+    <string name="forward_rule_contains">E na le: %1$s</string>
+    <string name="forward_rule_to">Ho ea ho: %1$s</string>
+    <string name="forward_rule_hint">Li-mask li sebelisa linomoro le *; maemo ka bobeli a tlameha ho lumellana ha bobeli bo setiloe. Molao ha o fetisetse molaetsa ho motho ea o rometseng.</string>
 </resources>

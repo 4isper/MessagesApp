@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">via %1$s</string>
     <string name="settings_auto_retry_title">Herprobeer mislukte versendings</string>
     <string name="settings_auto_retry_summary">Stuur SMS en MMS outomaties tot drie keer na \'n mislukking</string>
+    <string name="settings_accent_title">Aksentkleur</string>
+    <string name="accent_teal">Blauwgroen</string>
+    <string name="accent_blue">Blou</string>
+    <string name="accent_green">Groen</string>
+    <string name="accent_violet">Viooltjie</string>
+    <string name="accent_rose">Roos</string>
+    <string name="import_preferences_restored">Instellings en reëls is ook herstel</string>
+    <string name="settings_forward_rules_title">Aanstuurreëls</string>
+    <string name="settings_forward_rules_summary">Stuur inkomende boodskappe per nommer of woord aan na \'n ander nommer</string>
+    <string name="forward_rules_title">Aanstuurreëls</string>
+    <string name="forward_rules_summary">Inkomende SMS en MMS wat by \'n reël pas, word aangestuur na die gekose nommer van die SIM wat dit ontvang het. Ten minste \'n getallemasker of \'n woord word vereis.</string>
+    <string name="forward_rules_empty">Nog geen aanstuurreëls nie</string>
+    <string name="forward_rule_add">Voeg reël by</string>
+    <string name="forward_rule_dialog_title">Nuwe aanstuurreël</string>
+    <string name="forward_rule_source_label">Sendermasker (+7999*)</string>
+    <string name="forward_rule_keyword_label">Woord in teks</string>
+    <string name="forward_rule_target_label">Stuur aan na nommer</string>
+    <string name="forward_rule_delete">Vee reël uit</string>
+    <string name="forward_rule_from">Van: %1$s</string>
+    <string name="forward_rule_contains">Bevat: %1$s</string>
+    <string name="forward_rule_to">Aan: %1$s</string>
+    <string name="forward_rule_hint">Maskers gebruik syfers en *; beide voorwaardes moet ooreenstem wanneer albei gestel is. \'n Reël stuur nooit \'n boodskap terug na die sender daarvan nie.</string>
 </resources>

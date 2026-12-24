@@ -91,7 +91,10 @@ class SmsDeliverReceiver : BroadcastReceiver() {
         when {
             graph.isSpamMessage(sms.address, sms.body, knownContact) ->
                 graph.setSpamAddress(sms.address, spam = true)
-            else -> showSavedConversation(application, sms)
+            else -> {
+                showSavedConversation(application, sms)
+                runCatching { graph.forwardIncoming(sms.address, sms.body, sms.subscriptionId) }
+            }
         }
     }
 

@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">%1$s vastasınen</string>
     <string name="settings_auto_retry_title">Yañıdan tırışıp baqıñız yollaylar</string>
     <string name="settings_auto_retry_summary">Avariyadan soñ üç kerege qadar avtomatik olaraq SMS ve MMS yollay</string>
+    <string name="settings_accent_title">Urğu tüsü</string>
+    <string name="accent_teal">Til</string>
+    <string name="accent_blue">Mavı</string>
+    <string name="accent_green">Yeşil</string>
+    <string name="accent_violet">Meñlibay</string>
+    <string name="accent_rose">Gül</string>
+    <string name="import_preferences_restored">Parametrler ve qaideleri de tiklendi</string>
+    <string name="settings_forward_rules_title">Yollanuv qaideleri</string>
+    <string name="settings_forward_rules_summary">Kelgen haberlerni raqam ya da söznen başqa raqamğa yollamaq</string>
+    <string name="forward_rules_title">Yollanuv qaideleri</string>
+    <string name="forward_rules_summary">Qaidege kelişken kelgen SMS ve MMS olarnı qabul ettirgen SIM-kartadan saylanğan raqamğa yollana. Eñ olmağanda, raqam maskası ya da söz kerek.</string>
+    <string name="forward_rules_empty">Alâ daa yollav qaideleri yoq</string>
+    <string name="forward_rule_add">Qaide qoşmaq</string>
+    <string name="forward_rule_dialog_title">Yañı yollav qaidesi</string>
+    <string name="forward_rule_source_label">Yollayıcı maskası (+7999*)</string>
+    <string name="forward_rule_keyword_label">Metinde söz</string>
+    <string name="forward_rule_target_label">1-nci raqamğa ögge ketmek</string>
+    <string name="forward_rule_delete">Silmek qaidesi</string>
+    <string name="forward_rule_from">Kinden: %1$s</string>
+    <string name="forward_rule_contains">İçinde: %1$s</string>
+    <string name="forward_rule_to">Qara: %1$s</string>
+    <string name="forward_rule_hint">Maskalarda raqamlar ve * qullanıla; ekisi de qoyulğanda, eki şart da kelişmek kerek. Qaide iç bir vaqıt haberni yollağan adamğa qaytarıp yollamay.</string>
 </resources>

@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">%1$s таварыштыр</string>
     <string name="settings_auto_retry_title">Катап шенеп көргеш, үрелген чорудуу</string>
     <string name="settings_auto_retry_summary">СМС биле ММС-ти үш катап чедир автоматтыг катап чорудуптар, үрелген соонда</string>
+    <string name="settings_accent_title">Акцент өңү</string>
+    <string name="accent_teal">Тил</string>
+    <string name="accent_blue">Көк</string>
+    <string name="accent_green">Ногаан</string>
+    <string name="accent_violet">Виолетта</string>
+    <string name="accent_rose">Роза</string>
+    <string name="import_preferences_restored">Настройкалар болгаш дүрүмнер база катап тургустунган</string>
+    <string name="settings_forward_rules_title">Дамчыдылга дүрүмнери</string>
+    <string name="settings_forward_rules_summary">Кирген медээлерни дугаар азы сөс-биле өске дугаарже дамчыдар</string>
+    <string name="forward_rules_title">Дамчыдылга дүрүмнери</string>
+    <string name="forward_rules_summary">Дүрүмге дүгжүп турар кирип турар СМС-тер болгаш ММС-терни хүлээп алган SIM-картадан шилип алган дугаарже дамчыдар. Эвээш дизе сан масказы азы сөс херек.</string>
+    <string name="forward_rules_empty">Амдыызында дамчыдылга дүрүмнери чок</string>
+    <string name="forward_rule_add">Дүрүмнү немээр</string>
+    <string name="forward_rule_dialog_title">Чаа дамчыдылга дүрүмү</string>
+    <string name="forward_rule_source_label">Чорудуп турар маска (+7999*)</string>
+    <string name="forward_rule_keyword_label">Сөзүглелде сөс</string>
+    <string name="forward_rule_target_label">дугаарже дамчыдар</string>
+    <string name="forward_rule_delete">Дүрүмнү өжүрер</string>
+    <string name="forward_rule_from">%1$s-тен</string>
+    <string name="forward_rule_contains">Ында: %1$s</string>
+    <string name="forward_rule_to">К: %1$s</string>
+    <string name="forward_rule_hint">Маскалар саннар болгаш * ажыглап турар; ийи байдал тургустунган болза, ийи байдал дүгжүр ужурлуг. Дүрүм кажан-даа медээни чоруткан кижизинге дамчытпас.</string>
 </resources>

@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">per %1$s</string>
     <string name="settings_auto_retry_title">Reprovi malsukcesajn sendojn</string>
     <string name="settings_auto_retry_summary">Aŭtomate resendu SMS kaj MMS ĝis tri fojojn post malsukceso</string>
+    <string name="settings_accent_title">Akcentkoloro</string>
+    <string name="accent_teal">Kreko</string>
+    <string name="accent_blue">Blua</string>
+    <string name="accent_green">Verda</string>
+    <string name="accent_violet">Viola</string>
+    <string name="accent_rose">Rozo</string>
+    <string name="import_preferences_restored">Ankaŭ agordoj kaj reguloj estis restarigitaj</string>
+    <string name="settings_forward_rules_title">Reguloj pri plusendado</string>
+    <string name="settings_forward_rules_summary">Plusendu envenantajn mesaĝojn laŭ nombro aŭ vorto al alia nombro</string>
+    <string name="forward_rules_title">Reguloj pri plusendado</string>
+    <string name="forward_rules_summary">Alvenantaj SMS kaj MMS kiuj kongruas kun regulo estas plusenditaj al la elektita numero de la SIM kiu ricevis ilin. Almenaŭ nombra masko aŭ vorto estas bezonata.</string>
+    <string name="forward_rules_empty">Ankoraŭ neniuj reguloj pri plusendado</string>
+    <string name="forward_rule_add">Aldonu regulon</string>
+    <string name="forward_rule_dialog_title">Nova plusenda regulo</string>
+    <string name="forward_rule_source_label">Sendanto-masko (+7999*)</string>
+    <string name="forward_rule_keyword_label">Vorto en teksto</string>
+    <string name="forward_rule_target_label">Plusendu al numero</string>
+    <string name="forward_rule_delete">Forigi regulon</string>
+    <string name="forward_rule_from">De: %1$s</string>
+    <string name="forward_rule_contains">Enhavas: %1$s</string>
+    <string name="forward_rule_to">Al: %1$s</string>
+    <string name="forward_rule_hint">Maskoj uzas ciferojn kaj *; ambaŭ kondiĉoj devas kongrui kiam ambaŭ estas fiksitaj. Regulo neniam plusendas mesaĝon reen al sia sendinto.</string>
 </resources>

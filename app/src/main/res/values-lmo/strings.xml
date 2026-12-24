@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">travers %1$s</string>
     <string name="settings_auto_retry_title">Ripruvar invii fallì</string>
     <string name="settings_auto_retry_summary">Riinviar automaticamente SMS e MMS fin a tri volt dopu un guast</string>
+    <string name="settings_accent_title">Culur del accent</string>
+    <string name="accent_teal">Teal</string>
+    <string name="accent_blue">Blœ</string>
+    <string name="accent_green">Verd</string>
+    <string name="accent_violet">Violetta</string>
+    <string name="accent_rose">Rosa</string>
+    <string name="import_preferences_restored">Anca i impostaziun e i regul sun stà restaurà</string>
+    <string name="settings_forward_rules_title">Regole de inoltrament</string>
+    <string name="settings_forward_rules_summary">Inoltra i messagg che rivan per numer o parolla a un olter numer</string>
+    <string name="forward_rules_title">Regole de inoltrament</string>
+    <string name="forward_rules_summary">I SMS e i MMS che rivan e che currispunden a una regul sun inoltrà al numer scernì de ​​la SIM che i g’ha ricevü. L’è necesaria almen una maschera numerich o una parolla.</string>
+    <string name="forward_rules_empty">Ancamò nissun regul de spediziun</string>
+    <string name="forward_rule_add">Aggiungi regola</string>
+    <string name="forward_rule_dialog_title">Nœuva regula de spediziun</string>
+    <string name="forward_rule_source_label">Maschera del mittent (+7999*)</string>
+    <string name="forward_rule_keyword_label">Parolla in test</string>
+    <string name="forward_rule_target_label">Avanti al numer</string>
+    <string name="forward_rule_delete">Eliminar la regula</string>
+    <string name="forward_rule_from">De: %1$s</string>
+    <string name="forward_rule_contains">Cuntien: %1$s</string>
+    <string name="forward_rule_to">A: %1$s</string>
+    <string name="forward_rule_hint">I maschere duperan cifre e *; tüt i dü i cundiziun g’han de curispund quand tüt i dü sun impostà. Una regola la manda mai indré un messaj a’l mitent.</string>
 </resources>

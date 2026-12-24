@@ -11,6 +11,7 @@ import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.ui.platform.LocalContext
+import com.m4isper.messagesapp.domain.model.AccentColor
 
 private val DarkColorScheme =
     darkColorScheme(
@@ -106,12 +107,33 @@ private fun ColorScheme.amoledBlack(): ColorScheme =
         surfaceBright = AmoledSurfaceBright,
     )
 
+/** Перекрашивает акцентные роли брендовой схемы под выбранную палитру. */
+private fun ColorScheme.withAccent(
+    accent: AccentColor,
+    dark: Boolean,
+): ColorScheme {
+    if (accent == AccentColor.TEAL) return this
+    val palette = accentPalette(accent, dark)
+    return copy(
+        primary = palette.primary,
+        onPrimary = palette.onPrimary,
+        primaryContainer = palette.primaryContainer,
+        onPrimaryContainer = palette.onPrimaryContainer,
+        secondary = palette.secondary,
+        onSecondary = palette.onSecondary,
+        secondaryContainer = palette.secondaryContainer,
+        onSecondaryContainer = palette.onSecondaryContainer,
+        surfaceTint = palette.primary,
+    )
+}
+
 @Composable
 fun MessagesAppTheme(
     darkTheme: Boolean = isSystemInDarkTheme(),
     // Dynamic color is available on Android 12+
     dynamicColor: Boolean = true,
     amoledBlack: Boolean = false,
+    accentColor: AccentColor = AccentColor.TEAL,
     content: @Composable () -> Unit,
 ) {
     val baseScheme =
@@ -124,7 +146,8 @@ fun MessagesAppTheme(
             darkTheme -> DarkColorScheme
             else -> LightColorScheme
         }
-    val colorScheme = if (darkTheme && amoledBlack) baseScheme.amoledBlack() else baseScheme
+    val accentScheme = if (dynamicColor) baseScheme else baseScheme.withAccent(accentColor, darkTheme)
+    val colorScheme = if (darkTheme && amoledBlack) accentScheme.amoledBlack() else accentScheme
 
     CompositionLocalProvider(LocalSpacing provides Spacing()) {
         MaterialTheme(

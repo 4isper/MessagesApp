@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">透過 %1$s</string>
     <string name="settings_auto_retry_title">重試失敗嘅發送</string>
     <string name="settings_auto_retry_summary">故障後自動重新發送短訊同彩信最多三次</string>
+    <string name="settings_accent_title">口音顏色</string>
+    <string name="accent_teal">藍綠色</string>
+    <string name="accent_blue">藍色</string>
+    <string name="accent_green">綠色</string>
+    <string name="accent_violet">紫羅蘭</string>
+    <string name="accent_rose">玫瑰</string>
+    <string name="import_preferences_restored">設定同規則亦都恢復咗</string>
+    <string name="settings_forward_rules_title">轉寄規則</string>
+    <string name="settings_forward_rules_summary">將收到嘅訊息按號碼或者字轉寄去另一個號碼</string>
+    <string name="forward_rules_title">轉寄規則</string>
+    <string name="forward_rules_summary">收到嘅短訊同彩信，如果符合規則，就會由收到嘅 SIM 卡轉寄去所選號碼。至少要有數字掩碼或者一個字。</string>
+    <string name="forward_rules_empty">仲未有轉寄規則</string>
+    <string name="forward_rule_add">加入規則</string>
+    <string name="forward_rule_dialog_title">新嘅轉寄規則</string>
+    <string name="forward_rule_source_label">寄件者口罩（ + 7999 * ）</string>
+    <string name="forward_rule_keyword_label">文字中嘅字</string>
+    <string name="forward_rule_target_label">轉寄去數字</string>
+    <string name="forward_rule_delete">刪除規則</string>
+    <string name="forward_rule_from">由： %1$s</string>
+    <string name="forward_rule_contains">包含： %1$s</string>
+    <string name="forward_rule_to">到： %1$s</string>
+    <string name="forward_rule_hint">面具用數字同 * ；當兩個條件都設定好嗰陣，兩個條件都要匹配。規則永遠唔會將訊息轉寄返畀佢嘅寄件者。</string>
 </resources>

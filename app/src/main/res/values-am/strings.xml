@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">በ%1$s በኩል</string>
     <string name="settings_auto_retry_title">ያልተሳኩ መላኮችን እንደገና ይሞክሩ</string>
     <string name="settings_auto_retry_summary">ከተሳካ በኋላ ኤስኤምኤስ እና ኤምኤምኤስ እስከ ሶስት ጊዜ ያህል በራስ-ሰር እንደገና ይላኩ።</string>
+    <string name="settings_accent_title">የአነጋገር ቀለም</string>
+    <string name="accent_teal">ሻይ</string>
+    <string name="accent_blue">ሰማያዊ</string>
+    <string name="accent_green">አረንጓዴ</string>
+    <string name="accent_violet">ቫዮሌት</string>
+    <string name="accent_rose">ሮዝ</string>
+    <string name="import_preferences_restored">ቅንብሮች እና ደንቦችም ወደነበሩበት ተመልሰዋል።</string>
+    <string name="settings_forward_rules_title">የማስተላለፍ ህጎች</string>
+    <string name="settings_forward_rules_summary">ገቢ መልዕክቶችን በቁጥር ወይም በቃላት ወደ ሌላ ቁጥር ያስተላልፉ</string>
+    <string name="forward_rules_title">የማስተላለፍ ህጎች</string>
+    <string name="forward_rules_summary">ገቢ ኤስኤምኤስ እና ከህግ ጋር የሚዛመዱ ኤምኤምኤስ ከተቀበላቸው ሲም ወደ ተመረጠው ቁጥር ይተላለፋሉ። ቢያንስ የቁጥር ጭንብል ወይም ቃል ያስፈልጋል።</string>
+    <string name="forward_rules_empty">እስካሁን ምንም የማስተላለፍ ህጎች የሉም</string>
+    <string name="forward_rule_add">ደንብ ጨምር</string>
+    <string name="forward_rule_dialog_title">አዲስ የማስተላለፍ ህግ</string>
+    <string name="forward_rule_source_label">የላኪ ጭንብል (+7999*)</string>
+    <string name="forward_rule_keyword_label">በጽሁፍ ውስጥ ቃል</string>
+    <string name="forward_rule_target_label">ወደ ቁጥር አስተላልፍ</string>
+    <string name="forward_rule_delete">ደንብ ሰርዝ</string>
+    <string name="forward_rule_from">ከ: %1$s</string>
+    <string name="forward_rule_contains">ይይዛል፡ %1$s</string>
+    <string name="forward_rule_to">ለ፡ %1$s</string>
+    <string name="forward_rule_hint">ጭምብሎች አሃዞችን እና *; ሁለቱም ሁኔታዎች ሲዘጋጁ ሁለቱም ሁኔታዎች መዛመድ አለባቸው። አንድ ደንብ መልእክትን ወደ ላኪው በጭራሽ አያስተላልፍም።</string>
 </resources>

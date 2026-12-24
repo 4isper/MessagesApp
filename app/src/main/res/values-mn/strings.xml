@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">%1$s-ээр</string>
     <string name="settings_auto_retry_title">Илгээлт амжилтгүй болсон</string>
     <string name="settings_auto_retry_summary">Алдаа гарсны дараа автоматаар SMS болон MMS-ийг гурав хүртэлх удаа дахин илгээнэ үү</string>
+    <string name="settings_accent_title">Өргөлтийн өнгө</string>
+    <string name="accent_teal">Цайвар</string>
+    <string name="accent_blue">Цэнхэр</string>
+    <string name="accent_green">Ногоон</string>
+    <string name="accent_violet">Нил ягаан</string>
+    <string name="accent_rose">Сарнай</string>
+    <string name="import_preferences_restored">Тохиргоо болон дүрмийг мөн сэргээсэн</string>
+    <string name="settings_forward_rules_title">Дамжуулах дүрэм</string>
+    <string name="settings_forward_rules_summary">Ирж буй мессежийг дугаар эсвэл үгээр өөр дугаар руу дамжуулах</string>
+    <string name="forward_rules_title">Дамжуулах дүрэм</string>
+    <string name="forward_rules_summary">Дүрэмд нийцсэн ирж буй SMS болон MMS-ийг хүлээн авсан SIM картаас сонгосон дугаар руу шилжүүлнэ. Наад зах нь тооны маск эсвэл үг шаардлагатай.</string>
+    <string name="forward_rules_empty">Дамжуулах дүрэм одоогоор алга</string>
+    <string name="forward_rule_add">Дүрэм нэмэх</string>
+    <string name="forward_rule_dialog_title">Дамжуулах шинэ дүрэм</string>
+    <string name="forward_rule_source_label">Илгээгчийн маск (+7999*)</string>
+    <string name="forward_rule_keyword_label">Текст дэх үг</string>
+    <string name="forward_rule_target_label">Дугаар руу шилжүүлэх</string>
+    <string name="forward_rule_delete">Дүрмийг устгах</string>
+    <string name="forward_rule_from">Хэнээс: %1$s</string>
+    <string name="forward_rule_contains">Үүнд: %1$s</string>
+    <string name="forward_rule_to">Хэнд: %1$s</string>
+    <string name="forward_rule_hint">Маск нь цифр болон * ашигладаг; Хоёуланг нь тохируулсан үед хоёр нөхцөл тохирч байх ёстой. Дүрэм нь хэзээ ч мессежийг илгээгч рүү буцаадаггүй.</string>
 </resources>

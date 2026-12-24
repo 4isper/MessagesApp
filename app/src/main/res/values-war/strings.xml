@@ -600,4 +600,26 @@
     <string name="scheduled_sim_via">via %1$s</string>
     <string name="settings_auto_retry_title">Pagsari utro pakyas nga nagpapadara</string>
     <string name="settings_auto_retry_summary">Awtomatiko nga pagpadara utro hin SMS ngan MMS tubtob ha tulo ka beses katapos hin kapakyasan .</string>
+    <string name="settings_accent_title">Kolor han aksento</string>
+    <string name="accent_teal">Teal</string>
+    <string name="accent_blue">Asul</string>
+    <string name="accent_green">Berde</string>
+    <string name="accent_violet">Violet</string>
+    <string name="accent_rose">Rosas</string>
+    <string name="import_preferences_restored">Ginbalik liwat an mga kahimtang ngan mga surundon .</string>
+    <string name="settings_forward_rules_title">Mga patakaran ha pagpasa</string>
+    <string name="settings_forward_rules_summary">Ipasa an mga nasulod nga mensahe pinaagi hin numero o pulong ngadto ha iba nga numero .</string>
+    <string name="forward_rules_title">Mga patakaran ha pagpasa</string>
+    <string name="forward_rules_summary">An mga nasulod nga SMS ngan MMS nga katugbang hin usa nga patakaran in iginpapadara ha ginpili nga numero tikang ha SIM nga nakarawat hini. Kinahanglan hin porlomenos numero nga maskara o pulong.</string>
+    <string name="forward_rules_empty">Waray pa mga patakaran ha pagpasa</string>
+    <string name="forward_rule_add">Dugangi hin lagda</string>
+    <string name="forward_rule_dialog_title">Bag-o nga lagda ha pagpasa</string>
+    <string name="forward_rule_source_label">Maskara han nagpadara (+7999*)</string>
+    <string name="forward_rule_keyword_label">Pulong ha teksto</string>
+    <string name="forward_rule_target_label">Ipasa ha numero 1.</string>
+    <string name="forward_rule_delete">Paraa an lagda .</string>
+    <string name="forward_rule_from">Gikan: %1$s</string>
+    <string name="forward_rule_contains">Naglalakip: %1$s</string>
+    <string name="forward_rule_to">To: %1$s</string>
+    <string name="forward_rule_hint">An mga maskara nagamit hin mga numero ngan *; pareho nga kondisyon in kinahanglan magkatugbang kun pareho na nga ginbutang. An surundon diri gud nagpapadara hin mensahe tipabalik ha nagpadara hito.</string>
 </resources>
