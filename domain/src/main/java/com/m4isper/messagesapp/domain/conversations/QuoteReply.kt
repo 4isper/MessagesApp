@@ -13,15 +13,16 @@ fun quotedReplyBody(
     reply: String,
     maxChars: Int = QUOTE_MAX_CHARS,
 ): String {
-    if (reply.isBlank()) return reply
     val source = original.trim()
-    if (source.isEmpty()) return reply
-    val clipped =
-        if (source.length > maxChars) {
-            source.take(maxChars).trimEnd() + "…"
-        } else {
-            source
-        }
-    val quote = clipped.lines().joinToString("\n") { line -> "> $line" }
-    return quote + "\n" + reply
+    return if (reply.isBlank() || source.isEmpty()) {
+        reply
+    } else {
+        val clipped =
+            if (source.length > maxChars) {
+                source.take(maxChars).trimEnd() + "…"
+            } else {
+                source
+            }
+        clipped.lines().joinToString("\n") { line -> "> $line" } + "\n" + reply
+    }
 }
