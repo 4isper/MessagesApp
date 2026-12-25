@@ -48,15 +48,15 @@ class ContactCardRepositoryImpl(
     /** Системный выбор возвращает строку Data; запасной вариант — URI самого контакта. */
     private fun contactIdOf(contactUri: String): Long? {
         val uri = runCatching { Uri.parse(contactUri) }.getOrNull() ?: return null
-        val fromRow =
-            runCatching {
-                context.contentResolver
-                    .query(uri, arrayOf(ContactsContract.Data.CONTACT_ID), null, null, null)
-                    ?.use { cursor -> if (cursor.moveToFirst()) cursor.getLong(0).takeIf { it > 0 } else null }
-            }.getOrNull()
-        if (fromRow != null) return fromRow
-        return runCatching { ContentUris.parseId(uri).takeIf { it > 0 } }.getOrNull()
+        return contactIdFromRow(uri) ?: runCatching { ContentUris.parseId(uri).takeIf { it > 0 } }.getOrNull()
     }
+
+    private fun contactIdFromRow(uri: Uri): Long? =
+        runCatching {
+            context.contentResolver
+                .query(uri, arrayOf(ContactsContract.Data.CONTACT_ID), null, null, null)
+                ?.use { cursor -> if (cursor.moveToFirst()) cursor.getLong(0).takeIf { it > 0 } else null }
+        }.getOrNull()
 
     private fun readCard(contactId: Long): ContactCard? {
         val displayName = loadDisplayName(contactId)

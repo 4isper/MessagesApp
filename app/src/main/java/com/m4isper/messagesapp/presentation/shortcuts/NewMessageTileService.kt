@@ -1,5 +1,6 @@
 package com.m4isper.messagesapp.presentation.shortcuts
 
+import android.annotation.SuppressLint
 import android.app.PendingIntent
 import android.content.Context
 import android.content.Intent
@@ -17,6 +18,8 @@ class NewMessageTileService : TileService() {
         unlockAndRun { openNewMessage() }
     }
 
+    // До Android 14 у TileService нет перегрузки с PendingIntent: там нужен старый Intent.
+    @SuppressLint("StartActivityAndCollapseDeprecated")
     private fun openNewMessage() {
         val intent = newMessageIntent(this)
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {

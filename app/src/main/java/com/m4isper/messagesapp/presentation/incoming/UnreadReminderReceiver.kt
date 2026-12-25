@@ -5,6 +5,10 @@ import android.content.Context
 import android.content.Intent
 import android.util.Log
 import com.m4isper.messagesapp.MessagesApplication
+import com.m4isper.messagesapp.domain.model.AppSettings
+import com.m4isper.messagesapp.domain.model.ConversationFlags
+import com.m4isper.messagesapp.domain.model.Message
+import com.m4isper.messagesapp.domain.model.NotificationTone
 import com.m4isper.messagesapp.domain.model.notificationToneFor
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -58,13 +62,7 @@ class UnreadReminderReceiver : BroadcastReceiver() {
             val allowed = !flags.isMuted(threadId) && !flags.isSnoozed(threadId) && hasUnread
             if (allowed) {
                 val participant = graph.contactsLookup.lookup(address)
-                val tone =
-                    notificationToneFor(
-                        settings = settings,
-                        subscriptionId = history.lastOrNull { message -> !message.isOutgoing }?.subscriptionId,
-                        chatSoundUri = flags.soundUri(threadId),
-                        chatVibrationOff = flags.isVibrationOff(threadId),
-                    )
+                val tone = reminderTone(history, settings, flags, threadId)
                 IncomingSmsNotifier.notifyIncoming(
                     context = application,
                     threadId = threadId,
@@ -84,6 +82,19 @@ class UnreadReminderReceiver : BroadcastReceiver() {
             }
         }
     }
+
+    private fun reminderTone(
+        history: List<Message>,
+        settings: AppSettings,
+        flags: ConversationFlags,
+        threadId: Long,
+    ): NotificationTone =
+        notificationToneFor(
+            settings = settings,
+            subscriptionId = history.lastOrNull { message -> !message.isOutgoing }?.subscriptionId,
+            chatSoundUri = flags.soundUri(threadId),
+            chatVibrationOff = flags.isVibrationOff(threadId),
+        )
 
     private companion object {
         const val TAG = "UnreadReminder"

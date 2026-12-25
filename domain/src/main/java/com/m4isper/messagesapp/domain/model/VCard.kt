@@ -132,9 +132,15 @@ object VCard {
 
     private fun utf8Length(codePoint: Int): Int =
         when {
-            codePoint <= 0x7F -> 1
-            codePoint <= 0x7FF -> 2
-            codePoint <= 0xFFFF -> 3
-            else -> 4
+            codePoint <= ASCII_MAX_CODE_POINT -> 1
+            codePoint <= TWO_BYTE_MAX_CODE_POINT -> 2
+            codePoint <= THREE_BYTE_MAX_CODE_POINT -> THREE_BYTES
+            else -> FOUR_BYTES
         }
+
+    private const val ASCII_MAX_CODE_POINT = 0x7F
+    private const val TWO_BYTE_MAX_CODE_POINT = 0x7FF
+    private const val THREE_BYTE_MAX_CODE_POINT = 0xFFFF
+    private const val THREE_BYTES = 3
+    private const val FOUR_BYTES = 4
 }

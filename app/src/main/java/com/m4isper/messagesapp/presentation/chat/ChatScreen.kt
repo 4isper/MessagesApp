@@ -63,7 +63,6 @@ import androidx.compose.material.icons.filled.Notifications
 import androidx.compose.material.icons.filled.Person
 import androidx.compose.material.icons.filled.PersonAdd
 import androidx.compose.material.icons.filled.Print
-import androidx.compose.material.icons.filled.PushPin
 import androidx.compose.material.icons.filled.Refresh
 import androidx.compose.material.icons.filled.Report
 import androidx.compose.material.icons.filled.Search
@@ -241,7 +240,11 @@ fun ChatScreen(
     val contactsPermission =
         rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
             if (granted) {
-                ignoreFailure { contactPicker.launch(contactPickIntent()) }
+                ignoreFailure {
+                    contactPicker.launch(
+                        Intent(Intent.ACTION_PICK, ContactsContract.CommonDataKinds.Phone.CONTENT_URI),
+                    )
+                }
             } else {
                 Toast.makeText(context, R.string.chat_attach_contact_denied, Toast.LENGTH_SHORT).show()
             }
@@ -859,7 +862,11 @@ fun ChatScreen(
             onContact = {
                 attachmentSheetOpen = false
                 if (hasPermission(context, Manifest.permission.READ_CONTACTS)) {
-                    ignoreFailure { contactPicker.launch(contactPickIntent()) }
+                    ignoreFailure {
+                        contactPicker.launch(
+                            Intent(Intent.ACTION_PICK, ContactsContract.CommonDataKinds.Phone.CONTENT_URI),
+                        )
+                    }
                 } else {
                     contactsPermission.launch(Manifest.permission.READ_CONTACTS)
                 }
@@ -1968,60 +1975,6 @@ private fun ChatTimelineList(
     }
 }
 
-/** Плашка свежего закреплённого сообщения над лентой: текст и кнопка открепления. */
-@Composable
-private fun PinnedBanner(
-    text: String,
-    onUnpin: () -> Unit,
-) {
-    val spacing = LocalSpacing.current
-    Surface(
-        color = MaterialTheme.colorScheme.surfaceContainerHigh,
-        shape = MaterialTheme.shapes.medium,
-        modifier =
-            Modifier
-                .fillMaxWidth()
-                .padding(horizontal = spacing.m, vertical = spacing.xs)
-                .testTag("pinned_banner"),
-    ) {
-        Row(
-            modifier = Modifier.padding(start = spacing.s, end = spacing.xs, top = spacing.xs, bottom = spacing.xs),
-            verticalAlignment = Alignment.CenterVertically,
-        ) {
-            Icon(
-                imageVector = Icons.Filled.PushPin,
-                contentDescription = null,
-                tint = MaterialTheme.colorScheme.primary,
-                modifier = Modifier.size(PINNED_ICON_SIZE),
-            )
-            Spacer(modifier = Modifier.width(spacing.s))
-            Column(modifier = Modifier.weight(1f)) {
-                Text(
-                    text = stringResource(R.string.chat_pinned_label),
-                    style = MaterialTheme.typography.labelSmall,
-                    color = MaterialTheme.colorScheme.primary,
-                )
-                Text(
-                    text = text,
-                    style = MaterialTheme.typography.bodyMedium,
-                    maxLines = 2,
-                    overflow = TextOverflow.Ellipsis,
-                )
-            }
-            IconButton(
-                onClick = onUnpin,
-                modifier = Modifier.size(PINNED_UNPIN_SIZE).testTag("pinned_banner_unpin"),
-            ) {
-                Icon(
-                    imageVector = Icons.Filled.Close,
-                    contentDescription = stringResource(R.string.chat_pinned_unpin),
-                    modifier = Modifier.size(PINNED_ICON_SIZE),
-                )
-            }
-        }
-    }
-}
-
 @Composable
 private fun DayHeader(text: String) {
     val spacing = LocalSpacing.current
@@ -2044,11 +1997,7 @@ private fun DayHeader(text: String) {
 }
 
 /** Системный список телефонов: выбранный контакт вернётся URI строки Data. */
-private fun contactPickIntent(): Intent = Intent(Intent.ACTION_PICK, ContactsContract.CommonDataKinds.Phone.CONTENT_URI)
-
 private const val PAGE_SIZE = 60
-private val PINNED_ICON_SIZE = 18.dp
-private val PINNED_UNPIN_SIZE = 36.dp
 private const val MMS_DIR = "mms"
 private const val MMS_FILE_PROVIDER_SUFFIX = "mmsfiles"
 private const val RECORDING_TICK_MS = 250L

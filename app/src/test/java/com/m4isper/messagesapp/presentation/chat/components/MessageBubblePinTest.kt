@@ -62,7 +62,7 @@ class MessageBubblePinTest {
                 up()
             }
         compose.waitForIdle()
-        compose.onNodeWithText("Pin").assertExists()
+        compose.onNodeWithText("Pin message").assertExists()
         compose.onNodeWithTag("message_pin_action").assertExists().performClick()
 
         assertEquals(1, pinClicks)

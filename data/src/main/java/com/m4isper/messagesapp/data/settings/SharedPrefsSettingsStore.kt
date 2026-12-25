@@ -263,14 +263,22 @@ class SharedPrefsSettingsStore(
             .putInt(KEY_AUTO_REPLY_START, next.autoReplyStartMinutes)
             .putInt(KEY_AUTO_REPLY_END, next.autoReplyEndMinutes)
             .putBoolean(KEY_AUTO_REPLY_CONTACTS_ONLY, next.autoReplyContactsOnly)
+        val simId = next.defaultSimId
+        if (simId == null) editor.remove(KEY_DEFAULT_SIM) else editor.putInt(KEY_DEFAULT_SIM, simId)
+        writeMessageAndSimSettings(editor, next)
+    }
+
+    private fun writeMessageAndSimSettings(
+        editor: android.content.SharedPreferences.Editor,
+        next: AppSettings,
+    ) {
+        editor
             .putBoolean(KEY_SIGNATURE_ENABLED, next.signatureEnabled)
             .putString(KEY_SIGNATURE_TEXT, next.signatureText)
             .putStringSet(
                 KEY_SIM_SOUND_URIS,
                 next.simSoundUris.map { (id, uri) -> "$id$SIM_ENTRY_SEPARATOR$uri" }.toSet(),
             ).putStringSet(KEY_SIM_VIBRATION_OFF, next.simVibrationOff.map(Int::toString).toSet())
-        val simId = next.defaultSimId
-        if (simId == null) editor.remove(KEY_DEFAULT_SIM) else editor.putInt(KEY_DEFAULT_SIM, simId)
     }
 }
 
@@ -287,6 +295,10 @@ private fun read(prefs: android.content.SharedPreferences): AppSettings =
             ),
         quietHoursSkipImportant = prefs.getBoolean(KEY_QUIET_HOURS_SKIP_IMPORTANT, false),
         autoReplyContactsOnly = prefs.getBoolean(KEY_AUTO_REPLY_CONTACTS_ONLY, false),
+        signatureEnabled = prefs.getBoolean(KEY_SIGNATURE_ENABLED, false),
+        signatureText = prefs.getString(KEY_SIGNATURE_TEXT, "").orEmpty(),
+        simSoundUris = readSimSounds(prefs),
+        simVibrationOff = readSimVibrationOff(prefs),
     )
 
 private fun readCore(prefs: android.content.SharedPreferences): AppSettings =
@@ -328,10 +340,6 @@ private fun readCore(prefs: android.content.SharedPreferences): AppSettings =
         autoReplyText = prefs.getString(KEY_AUTO_REPLY_TEXT, "").orEmpty(),
         autoReplyStartMinutes = QuietHours.normalizeMinutes(prefs.getInt(KEY_AUTO_REPLY_START, 0)),
         autoReplyEndMinutes = QuietHours.normalizeMinutes(prefs.getInt(KEY_AUTO_REPLY_END, 0)),
-        signatureEnabled = prefs.getBoolean(KEY_SIGNATURE_ENABLED, false),
-        signatureText = prefs.getString(KEY_SIGNATURE_TEXT, "").orEmpty(),
-        simSoundUris = readSimSounds(prefs),
-        simVibrationOff = readSimVibrationOff(prefs),
     )
 
 /** Звуки SIM: пары `id|uri`; битые записи пропускаются. */

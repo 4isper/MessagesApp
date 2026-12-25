@@ -159,6 +159,7 @@ fun SettingsScreen(
     val context = LocalContext.current
     val spacing = LocalSpacing.current
     val scope = rememberCoroutineScope()
+    val simSoundPickerTitle = stringResource(R.string.chat_sound_pick)
     var showAppLockDialog by remember { mutableStateOf(false) }
     var showChangePinDialog by remember { mutableStateOf(false) }
     var pendingImport by remember { mutableStateOf<String?>(null) }
@@ -670,7 +671,7 @@ fun SettingsScreen(
                                             )
                                             putExtra(
                                                 RingtoneManager.EXTRA_RINGTONE_TITLE,
-                                                context.getString(R.string.chat_sound_pick),
+                                                simSoundPickerTitle,
                                             )
                                             putExtra(RingtoneManager.EXTRA_RINGTONE_SHOW_DEFAULT, true)
                                             putExtra(RingtoneManager.EXTRA_RINGTONE_SHOW_SILENT, false)
