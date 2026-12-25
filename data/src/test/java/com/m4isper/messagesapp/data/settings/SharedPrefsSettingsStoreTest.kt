@@ -244,6 +244,26 @@ class SharedPrefsSettingsStoreTest {
         }
 
     @Test
+    fun `message signature persists and is trimmed`() =
+        runBlocking {
+            val store = SharedPrefsSettingsStore(context)
+            val defaults = store.observeSettings().first()
+            assertFalse(defaults.signatureEnabled)
+            assertEquals("", defaults.signatureText)
+
+            store.setSignatureEnabled(true)
+            store.setSignatureText("  — Иван  ")
+
+            val restored = SharedPrefsSettingsStore(context).observeSettings().first()
+            assertTrue(restored.signatureEnabled)
+            assertEquals("— Иван", restored.signatureText)
+
+            store.setSignatureEnabled(false)
+            assertFalse(SharedPrefsSettingsStore(context).observeSettings().first().signatureEnabled)
+            assertEquals("— Иван", SharedPrefsSettingsStore(context).observeSettings().first().signatureText)
+        }
+
+    @Test
     fun `quiet hours weekend, important skip and contacts-only auto-reply persist`() =
         runBlocking {
             val store = SharedPrefsSettingsStore(context)

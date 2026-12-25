@@ -794,6 +794,14 @@ class FakeSettingsStore : SettingsStore {
     override suspend fun setAutoReplyContactsOnly(enabled: Boolean) {
         state.value = state.value.copy(autoReplyContactsOnly = enabled)
     }
+
+    override suspend fun setSignatureEnabled(enabled: Boolean) {
+        state.value = state.value.copy(signatureEnabled = enabled)
+    }
+
+    override suspend fun setSignatureText(text: String) {
+        state.value = state.value.copy(signatureText = text.trim())
+    }
 }
 
 /** Хранилище автокопий в памяти: запоминает вызовы записи и умеет имитировать отказ. */

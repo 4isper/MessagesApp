@@ -26,6 +26,7 @@ import androidx.compose.material.icons.filled.Brush
 import androidx.compose.material.icons.filled.ChatBubble
 import androidx.compose.material.icons.filled.ColorLens
 import androidx.compose.material.icons.filled.DarkMode
+import androidx.compose.material.icons.filled.Edit
 import androidx.compose.material.icons.filled.FileDownload
 import androidx.compose.material.icons.filled.FileUpload
 import androidx.compose.material.icons.filled.Fingerprint
@@ -161,6 +162,7 @@ fun SettingsScreen(
     var quietHoursTarget by remember { mutableStateOf<QuietHoursTarget?>(null) }
     var autoReplyTimeTarget by remember { mutableStateOf<QuietHoursTarget?>(null) }
     var showAutoReplyTextDialog by remember { mutableStateOf(false) }
+    var showSignatureDialog by remember { mutableStateOf(false) }
     val importLauncher =
         rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
             if (uri != null) {
@@ -324,6 +326,28 @@ fun SettingsScreen(
                         onClick = onTemplatesClicked,
                         testTag = "settings_templates",
                     )
+                }
+                SettingsSection(title = stringResource(R.string.settings_section_messages)) {
+                    SettingsSwitch(
+                        icon = Icons.Filled.Edit,
+                        label = stringResource(R.string.settings_signature_title),
+                        description = stringResource(R.string.settings_signature_summary),
+                        checked = settings.signatureEnabled,
+                        onCheckedChange = viewModel::setSignatureEnabled,
+                        testTag = "settings_signature",
+                    )
+                    if (settings.signatureEnabled) {
+                        SettingsActionRow(
+                            icon = Icons.Filled.Edit,
+                            title = stringResource(R.string.settings_signature_text_title),
+                            subtitle =
+                                settings.signatureText.ifBlank {
+                                    stringResource(R.string.settings_signature_text_empty)
+                                },
+                            onClick = { showSignatureDialog = true },
+                            testTag = "settings_signature_text",
+                        )
+                    }
                 }
                 SettingsSection(title = stringResource(R.string.settings_section_notifications)) {
                     SettingsSwitch(
@@ -795,8 +819,12 @@ fun SettingsScreen(
         )
     }
     if (showAutoReplyTextDialog) {
-        AutoReplyTextDialog(
+        TextSettingDialog(
             initial = settings.autoReplyText,
+            title = stringResource(R.string.settings_auto_reply_dialog_title),
+            hint = stringResource(R.string.settings_auto_reply_dialog_hint),
+            clearLabel = stringResource(R.string.settings_auto_reply_clear),
+            testTag = "auto_reply_text",
             onSave = { text ->
                 showAutoReplyTextDialog = false
                 viewModel.setAutoReplyText(text)
@@ -806,6 +834,24 @@ fun SettingsScreen(
                 viewModel.setAutoReplyText("")
             },
             onDismiss = { showAutoReplyTextDialog = false },
+        )
+    }
+    if (showSignatureDialog) {
+        TextSettingDialog(
+            initial = settings.signatureText,
+            title = stringResource(R.string.settings_signature_dialog_title),
+            hint = stringResource(R.string.settings_signature_dialog_hint),
+            clearLabel = stringResource(R.string.settings_signature_clear),
+            testTag = "signature_text",
+            onSave = { text ->
+                showSignatureDialog = false
+                viewModel.setSignatureText(text)
+            },
+            onClear = {
+                showSignatureDialog = false
+                viewModel.setSignatureText("")
+            },
+            onDismiss = { showSignatureDialog = false },
         )
     }
     if (showBackupPasswordDialog) {

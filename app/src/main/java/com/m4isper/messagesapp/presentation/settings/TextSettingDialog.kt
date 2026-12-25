@@ -19,10 +19,14 @@ import androidx.compose.ui.res.stringResource
 import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.ui.theme.LocalSpacing
 
-/** Диалог текста автоответа: многострочное поле, сохранение и очистка. */
+/** Многострочный диалог текстовой настройки: поле, подсказка, сохранение и очистка. */
 @Composable
-internal fun AutoReplyTextDialog(
+internal fun TextSettingDialog(
     initial: String,
+    title: String,
+    hint: String,
+    clearLabel: String,
+    testTag: String,
     onSave: (String) -> Unit,
     onClear: () -> Unit,
     onDismiss: () -> Unit,
@@ -31,19 +35,19 @@ internal fun AutoReplyTextDialog(
     var text by remember { mutableStateOf(initial) }
     AlertDialog(
         onDismissRequest = onDismiss,
-        modifier = Modifier.testTag("auto_reply_text_dialog"),
-        title = { Text(stringResource(R.string.settings_auto_reply_dialog_title)) },
+        modifier = Modifier.testTag("${testTag}_dialog"),
+        title = { Text(title) },
         text = {
             Column {
                 OutlinedTextField(
                     value = text,
                     onValueChange = { value -> text = value },
-                    modifier = Modifier.fillMaxWidth().testTag("auto_reply_text_field"),
+                    modifier = Modifier.fillMaxWidth().testTag("${testTag}_field"),
                     minLines = DIALOG_MIN_LINES,
                     maxLines = DIALOG_MAX_LINES,
                 )
                 Text(
-                    text = stringResource(R.string.settings_auto_reply_dialog_hint),
+                    text = hint,
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                     modifier = Modifier.padding(top = spacing.xs),
@@ -51,9 +55,9 @@ internal fun AutoReplyTextDialog(
                 if (initial.isNotBlank()) {
                     TextButton(
                         onClick = onClear,
-                        modifier = Modifier.testTag("auto_reply_text_clear"),
+                        modifier = Modifier.testTag("${testTag}_clear"),
                     ) {
-                        Text(stringResource(R.string.settings_auto_reply_clear))
+                        Text(clearLabel)
                     }
                 }
             }
@@ -62,7 +66,7 @@ internal fun AutoReplyTextDialog(
             TextButton(
                 onClick = { onSave(text) },
                 enabled = text.isNotBlank(),
-                modifier = Modifier.testTag("auto_reply_text_save"),
+                modifier = Modifier.testTag("${testTag}_save"),
             ) {
                 Text(stringResource(R.string.customize_save))
             }
@@ -70,7 +74,7 @@ internal fun AutoReplyTextDialog(
         dismissButton = {
             TextButton(
                 onClick = onDismiss,
-                modifier = Modifier.testTag("auto_reply_text_cancel"),
+                modifier = Modifier.testTag("${testTag}_cancel"),
             ) {
                 Text(stringResource(R.string.cancel))
             }

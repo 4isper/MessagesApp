@@ -46,6 +46,7 @@ import com.m4isper.messagesapp.domain.usecase.SetNotificationsEnabledUseCase
 import com.m4isper.messagesapp.domain.usecase.SetQuietHoursUseCase
 import com.m4isper.messagesapp.domain.usecase.SetRetentionDaysUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSecureWindowUseCase
+import com.m4isper.messagesapp.domain.usecase.SetSignatureUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSwipeEndActionUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSwipeStartActionUseCase
 import com.m4isper.messagesapp.domain.usecase.SetThemeModeUseCase
@@ -88,6 +89,7 @@ class SettingsViewModel(
     private val setQuietHoursUseCase: SetQuietHoursUseCase,
     private val setAutoReplyUseCase: SetAutoReplyUseCase,
     private val setAutoRetryFailedUseCase: SetAutoRetryFailedUseCase,
+    private val setSignatureUseCase: SetSignatureUseCase,
     private val addTemplateUseCase: AddTemplateUseCase,
     private val removeTemplateUseCase: RemoveTemplateUseCase,
     private val setBlockedKeywordsUseCase: SetBlockedKeywordsUseCase,
@@ -265,6 +267,15 @@ class SettingsViewModel(
 
     fun setAutoReplyContactsOnly(enabled: Boolean) {
         viewModelScope.launch { setAutoReplyUseCase.setContactsOnly(enabled) }
+    }
+
+    /** Подпись исходящих SMS и MMS. */
+    fun setSignatureEnabled(enabled: Boolean) {
+        viewModelScope.launch { setSignatureUseCase.setEnabled(enabled) }
+    }
+
+    fun setSignatureText(text: String) {
+        viewModelScope.launch { setSignatureUseCase.setText(text) }
     }
 
     fun setChatTextSize(size: ChatTextSize) {

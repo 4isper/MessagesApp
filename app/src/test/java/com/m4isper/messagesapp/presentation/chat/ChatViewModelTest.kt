@@ -121,8 +121,8 @@ class ChatViewModelTest {
     private fun createViewModel(): ChatViewModel =
         ChatViewModel(
             observeMessages = ObserveMessagesUseCase(messages),
-            sendMessageUseCase = SendMessageUseCase(sender),
-            sendMmsUseCase = SendMmsUseCase(mmsSender),
+            sendMessageUseCase = SendMessageUseCase(sender, settings),
+            sendMmsUseCase = SendMmsUseCase(mmsSender, settings),
             loadMmsAttachment = LoadMmsAttachmentUseCase(attachmentLoader),
             retryMessageUseCase = RetryMessageUseCase(sender, mmsSender),
             deleteMessageUseCase = DeleteMessageUseCase(messages),

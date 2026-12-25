@@ -9,6 +9,7 @@ import com.m4isper.messagesapp.domain.repository.DraftStore
 import com.m4isper.messagesapp.domain.repository.MessageRepository
 import com.m4isper.messagesapp.domain.repository.MessageSender
 import com.m4isper.messagesapp.domain.repository.MmsSender
+import com.m4isper.messagesapp.domain.repository.SettingsStore
 import com.m4isper.messagesapp.domain.repository.SpamStore
 import com.m4isper.messagesapp.domain.repository.TrashRepository
 import com.m4isper.messagesapp.domain.usecase.ClearDraftUseCase
@@ -50,7 +51,10 @@ interface UseCaseProviders {
         ObserveMessagesUseCase(repository)
 
     @Provides
-    fun provideSendMessageUseCase(sender: MessageSender): SendMessageUseCase = SendMessageUseCase(sender)
+    fun provideSendMessageUseCase(
+        sender: MessageSender,
+        store: SettingsStore,
+    ): SendMessageUseCase = SendMessageUseCase(sender, store)
 
     @Provides
     fun provideRetryMessageUseCase(

@@ -6,6 +6,7 @@ import com.m4isper.messagesapp.domain.model.AppSettings
 import com.m4isper.messagesapp.domain.model.AutoBackup
 import com.m4isper.messagesapp.domain.model.AutoReply
 import com.m4isper.messagesapp.domain.model.ChatTextSize
+import com.m4isper.messagesapp.domain.model.MessageSignature
 import com.m4isper.messagesapp.domain.model.MmsQuality
 import com.m4isper.messagesapp.domain.model.QuietHours
 import com.m4isper.messagesapp.domain.model.Retention
@@ -173,6 +174,14 @@ class SharedPrefsSettingsStore(
         update { it.copy(autoReplyContactsOnly = enabled) }
     }
 
+    override suspend fun setSignatureEnabled(enabled: Boolean) {
+        update { it.copy(signatureEnabled = enabled) }
+    }
+
+    override suspend fun setSignatureText(text: String) {
+        update { it.copy(signatureText = MessageSignature.normalize(text)) }
+    }
+
     private fun update(transform: (AppSettings) -> AppSettings) {
         val current = state.value
         val next = transform(current)
@@ -221,6 +230,8 @@ class SharedPrefsSettingsStore(
             .putInt(KEY_AUTO_REPLY_START, next.autoReplyStartMinutes)
             .putInt(KEY_AUTO_REPLY_END, next.autoReplyEndMinutes)
             .putBoolean(KEY_AUTO_REPLY_CONTACTS_ONLY, next.autoReplyContactsOnly)
+            .putBoolean(KEY_SIGNATURE_ENABLED, next.signatureEnabled)
+            .putString(KEY_SIGNATURE_TEXT, next.signatureText)
         val simId = next.defaultSimId
         if (simId == null) editor.remove(KEY_DEFAULT_SIM) else editor.putInt(KEY_DEFAULT_SIM, simId)
     }
@@ -280,6 +291,8 @@ private fun readCore(prefs: android.content.SharedPreferences): AppSettings =
         autoReplyText = prefs.getString(KEY_AUTO_REPLY_TEXT, "").orEmpty(),
         autoReplyStartMinutes = QuietHours.normalizeMinutes(prefs.getInt(KEY_AUTO_REPLY_START, 0)),
         autoReplyEndMinutes = QuietHours.normalizeMinutes(prefs.getInt(KEY_AUTO_REPLY_END, 0)),
+        signatureEnabled = prefs.getBoolean(KEY_SIGNATURE_ENABLED, false),
+        signatureText = prefs.getString(KEY_SIGNATURE_TEXT, "").orEmpty(),
     )
 
 /** Неизвестное значение (старая версия, правка вручную) откатывается к умолчанию. */
@@ -327,4 +340,6 @@ private const val KEY_AUTO_REPLY_TEXT = "auto_reply_text"
 private const val KEY_AUTO_REPLY_START = "auto_reply_start_minutes"
 private const val KEY_AUTO_REPLY_END = "auto_reply_end_minutes"
 private const val KEY_AUTO_REPLY_CONTACTS_ONLY = "auto_reply_contacts_only"
+private const val KEY_SIGNATURE_ENABLED = "signature_enabled"
+private const val KEY_SIGNATURE_TEXT = "signature_text"
 private const val NO_SIM = -1

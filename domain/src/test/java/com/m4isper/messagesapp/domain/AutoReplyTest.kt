@@ -102,6 +102,10 @@ class AutoReplyTest {
         override suspend fun setQuietHoursSkipImportant(enabled: Boolean) = Unit
 
         override suspend fun setAutoReplyContactsOnly(enabled: Boolean) = Unit
+
+        override suspend fun setSignatureEnabled(enabled: Boolean) = Unit
+
+        override suspend fun setSignatureText(text: String) = Unit
     }
 
     private class FakeHistory : AutoReplyHistory {

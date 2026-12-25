@@ -42,6 +42,7 @@ import com.m4isper.messagesapp.domain.usecase.SetNotificationsEnabledUseCase
 import com.m4isper.messagesapp.domain.usecase.SetQuietHoursUseCase
 import com.m4isper.messagesapp.domain.usecase.SetRetentionDaysUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSecureWindowUseCase
+import com.m4isper.messagesapp.domain.usecase.SetSignatureUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSwipeEndActionUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSwipeStartActionUseCase
 import com.m4isper.messagesapp.domain.usecase.SetThemeModeUseCase
@@ -107,6 +108,7 @@ class SettingsViewModelTest {
             setQuietHoursUseCase = SetQuietHoursUseCase(settings),
             setAutoReplyUseCase = SetAutoReplyUseCase(settings),
             setAutoRetryFailedUseCase = SetAutoRetryFailedUseCase(settings),
+            setSignatureUseCase = SetSignatureUseCase(settings),
             addTemplateUseCase = AddTemplateUseCase(templates),
             removeTemplateUseCase = RemoveTemplateUseCase(templates),
             setBlockedKeywordsUseCase = SetBlockedKeywordsUseCase(block),
@@ -534,5 +536,20 @@ class SettingsViewModelTest {
             assertTrue(saved.quietHoursSkipImportant)
             assertTrue(saved.autoReplyContactsOnly)
             assertEquals(saved, settings.state.value)
+        }
+
+    @Test
+    fun `message signature is saved through the view model`() =
+        runTest {
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            advanceUntilIdle()
+
+            viewModel.setSignatureEnabled(true)
+            viewModel.setSignatureText("  — Иван  ")
+            advanceUntilIdle()
+            val saved = viewModel.uiState.value.settings
+            assertTrue(saved.signatureEnabled)
+            assertEquals("— Иван", saved.signatureText)
         }
 }

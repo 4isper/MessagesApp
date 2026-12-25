@@ -1,5 +1,6 @@
 package com.m4isper.messagesapp.domain.usecase
 
+import com.m4isper.messagesapp.domain.model.AppSettings
 import com.m4isper.messagesapp.domain.model.Message
 import com.m4isper.messagesapp.domain.model.MmsAttachmentDraft
 import com.m4isper.messagesapp.domain.model.MmsSendOutcome
@@ -7,6 +8,7 @@ import com.m4isper.messagesapp.domain.model.MmsSendRequest
 import com.m4isper.messagesapp.domain.model.SendFailureReason
 import com.m4isper.messagesapp.domain.model.SendMessageResult
 import com.m4isper.messagesapp.domain.repository.MmsSender
+import com.m4isper.messagesapp.domain.testing.TestSettingsStore
 import kotlinx.coroutines.test.runTest
 import org.junit.jupiter.api.Assertions.assertEquals
 import org.junit.jupiter.api.Assertions.assertNull
@@ -14,6 +16,8 @@ import org.junit.jupiter.api.Assertions.assertTrue
 import org.junit.jupiter.api.Test
 
 class SendMmsUseCaseTest {
+    private val settings = TestSettingsStore()
+
     private class RecordingMmsSender(
         private val result: SendMessageResult = SendMessageResult.Queued(threadId = 7L),
     ) : MmsSender {
@@ -64,7 +68,7 @@ class SendMmsUseCaseTest {
         runTest {
             val sender = RecordingMmsSender()
             val result =
-                SendMmsUseCase(sender)(
+                SendMmsUseCase(sender, settings)(
                     threadId = 1L,
                     addresses = listOf("+79990001122"),
                     body = "  ",
@@ -80,7 +84,7 @@ class SendMmsUseCaseTest {
             val sender = RecordingMmsSender()
             val file = attachment()
             val result =
-                SendMmsUseCase(sender)(
+                SendMmsUseCase(sender, settings)(
                     threadId = 1L,
                     addresses = listOf("+79990001122"),
                     body = " ",
@@ -96,7 +100,7 @@ class SendMmsUseCaseTest {
         runTest {
             val sender = RecordingMmsSender()
             val result =
-                SendMmsUseCase(sender)(
+                SendMmsUseCase(sender, settings)(
                     threadId = null,
                     addresses = listOf(" "),
                     body = "Привет",
@@ -112,7 +116,7 @@ class SendMmsUseCaseTest {
             val sender = RecordingMmsSender()
             val huge = attachment(size = 1024 * 1024)
             val result =
-                SendMmsUseCase(sender)(
+                SendMmsUseCase(sender, settings)(
                     threadId = 1L,
                     addresses = listOf("+79990001122"),
                     body = "Ещё байт",
@@ -127,7 +131,7 @@ class SendMmsUseCaseTest {
         runTest {
             val sender = RecordingMmsSender()
             val file = attachment()
-            SendMmsUseCase(sender)(
+            SendMmsUseCase(sender, settings)(
                 threadId = 7L,
                 addresses = listOf(" +79990001122 ", "+79990002233", "", "+79990002233"),
                 body = "  Привет  ",
@@ -148,7 +152,7 @@ class SendMmsUseCaseTest {
         runTest {
             val sender = RecordingMmsSender()
             val result =
-                SendMmsUseCase(sender)(
+                SendMmsUseCase(sender, settings)(
                     threadId = 7L,
                     addresses = listOf("+79990001122"),
                     body = "",
@@ -160,5 +164,35 @@ class SendMmsUseCaseTest {
             assertEquals("Тема", call.subject)
             assertEquals("", call.body)
             assertTrue(call.attachments.isEmpty())
+        }
+
+    @Test
+    fun `enabled signature is appended to the mms body`() =
+        runTest {
+            settings.state.value =
+                AppSettings(signatureEnabled = true, signatureText = "— Иван")
+            val sender = RecordingMmsSender()
+            SendMmsUseCase(sender, settings)(
+                threadId = 7L,
+                addresses = listOf("+79990001122"),
+                body = "Привет",
+                attachments = listOf(attachment()),
+            )
+            assertEquals("Привет\n— Иван", sender.lastCall?.body)
+        }
+
+    @Test
+    fun `attachment-only mms with signature enabled sends signature as text`() =
+        runTest {
+            settings.state.value =
+                AppSettings(signatureEnabled = true, signatureText = "— Иван")
+            val sender = RecordingMmsSender()
+            SendMmsUseCase(sender, settings)(
+                threadId = 7L,
+                addresses = listOf("+79990001122"),
+                body = " ",
+                attachments = listOf(attachment()),
+            )
+            assertEquals("— Иван", sender.lastCall?.body)
         }
 }

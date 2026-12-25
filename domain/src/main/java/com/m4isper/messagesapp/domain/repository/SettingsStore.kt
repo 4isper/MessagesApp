@@ -108,4 +108,9 @@ interface SettingsStore {
 
     /** Автоответ только отправителям из контактов. */
     suspend fun setAutoReplyContactsOnly(enabled: Boolean)
+
+    /** Подпись исходящих SMS и MMS. */
+    suspend fun setSignatureEnabled(enabled: Boolean)
+
+    suspend fun setSignatureText(text: String)
 }

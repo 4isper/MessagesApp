@@ -85,4 +85,8 @@ data class AppSettings(
     val autoReplyEndMinutes: Int = 0,
     /** Отвечать автоответом только отправителям из контактов. */
     val autoReplyContactsOnly: Boolean = false,
+    /** Добавлять подпись к исходящим SMS и MMS. */
+    val signatureEnabled: Boolean = false,
+    /** Текст подписи; пустой — подпись не дописывается. */
+    val signatureText: String = "",
 )

@@ -178,6 +178,10 @@ class AutoBackupTest {
 
         override suspend fun setAutoReplyContactsOnly(enabled: Boolean) = Unit
 
+        override suspend fun setSignatureEnabled(enabled: Boolean) = Unit
+
+        override suspend fun setSignatureText(text: String) = Unit
+
         override suspend fun setAutoRetryFailed(enabled: Boolean) = Unit
     }
 
