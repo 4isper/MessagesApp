@@ -26,6 +26,7 @@ import androidx.compose.material.icons.filled.DoneAll
 import androidx.compose.material.icons.filled.ErrorOutline
 import androidx.compose.material.icons.filled.Image
 import androidx.compose.material.icons.filled.Info
+import androidx.compose.material.icons.filled.PushPin
 import androidx.compose.material.icons.filled.Refresh
 import androidx.compose.material.icons.filled.SelectAll
 import androidx.compose.material.icons.filled.Share
@@ -103,6 +104,8 @@ fun MessageBubble(
     onCopyOtp: (String) -> Unit = {},
     starred: Boolean = false,
     onToggleStar: () -> Unit = {},
+    pinned: Boolean = false,
+    onTogglePinned: () -> Unit = {},
     highlightQuery: String = "",
     batchSelectionMode: Boolean = false,
     batchSelected: Boolean = false,
@@ -171,6 +174,8 @@ fun MessageBubble(
                     onExitSelection = onExitSelection,
                     starred = starred,
                     onToggleStar = onToggleStar,
+                    pinned = pinned,
+                    onTogglePinned = onTogglePinned,
                 )
             }
         }
@@ -225,6 +230,8 @@ private fun BubbleSurface(
     onExitSelection: () -> Unit,
     starred: Boolean,
     onToggleStar: () -> Unit,
+    pinned: Boolean,
+    onTogglePinned: () -> Unit,
 ) {
     val spacing = LocalSpacing.current
     val context = LocalContext.current
@@ -309,6 +316,7 @@ private fun BubbleSurface(
                     timeText = timeText,
                     metaColor = contentColor.copy(alpha = META_ALPHA),
                     starred = starred,
+                    pinned = pinned,
                     modifier = Modifier.align(Alignment.End),
                 )
             }
@@ -318,6 +326,7 @@ private fun BubbleSurface(
             message = message,
             failed = failed,
             starred = starred,
+            pinned = pinned,
             otpCode = otpCode,
             onCopyOtp = { code ->
                 menuOpen = false
@@ -356,6 +365,10 @@ private fun BubbleSurface(
                 menuOpen = false
                 onToggleStar()
             },
+            onTogglePinned = {
+                menuOpen = false
+                onTogglePinned()
+            },
             onDelete = {
                 menuOpen = false
                 onDelete()
@@ -370,6 +383,7 @@ private fun BubbleMenu(
     message: Message,
     failed: Boolean,
     starred: Boolean,
+    pinned: Boolean,
     otpCode: String?,
     onCopyOtp: (String) -> Unit,
     onDismiss: () -> Unit,
@@ -381,6 +395,7 @@ private fun BubbleMenu(
     onSelect: () -> Unit,
     onDetails: () -> Unit,
     onToggleStar: () -> Unit,
+    onTogglePinned: () -> Unit,
     onDelete: () -> Unit,
 ) {
     val hasText = message.body.isNotBlank()
@@ -436,6 +451,12 @@ private fun BubbleMenu(
             onClick = onToggleStar,
             icon = if (starred) Icons.Filled.Star else Icons.Outlined.StarBorder,
             modifier = Modifier.testTag("message_star_action"),
+        )
+        AppMenuItem(
+            text = stringResource(if (pinned) R.string.chat_message_menu_unpin else R.string.chat_message_menu_pin),
+            onClick = onTogglePinned,
+            icon = Icons.Filled.PushPin,
+            modifier = Modifier.testTag("message_pin_action"),
         )
         AppMenuItem(
             text = stringResource(R.string.chat_message_menu_details),
@@ -591,6 +612,7 @@ private fun BubbleMeta(
     timeText: String,
     metaColor: Color,
     starred: Boolean,
+    pinned: Boolean,
     modifier: Modifier = Modifier,
 ) {
     val spacing = LocalSpacing.current
@@ -598,6 +620,15 @@ private fun BubbleMeta(
     val notDelivered =
         message.isOutgoing && message.status == MessageStatus.SENT && message.delivery == DeliveryState.FAILED
     Row(modifier = modifier, verticalAlignment = Alignment.CenterVertically) {
+        if (pinned) {
+            Icon(
+                imageVector = Icons.Filled.PushPin,
+                contentDescription = stringResource(R.string.chat_pinned_label),
+                tint = metaColor,
+                modifier = Modifier.size(STAR_ICON_SIZE),
+            )
+            Spacer(modifier = Modifier.width(STAR_ICON_GAP))
+        }
         if (starred) {
             Icon(
                 imageVector = Icons.Filled.Star,

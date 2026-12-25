@@ -27,6 +27,7 @@ import com.m4isper.messagesapp.domain.usecase.MarkConversationUnreadUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationFlagsUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveMessagesUseCase
+import com.m4isper.messagesapp.domain.usecase.ObservePinnedKeysUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveScheduledMessagesUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveSecurityUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveSettingsUseCase
@@ -47,6 +48,7 @@ import com.m4isper.messagesapp.domain.usecase.SetConversationMutedUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationSnoozedUntilUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationSoundUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationVibrationUseCase
+import com.m4isper.messagesapp.domain.usecase.SetMessagePinnedUseCase
 import com.m4isper.messagesapp.domain.usecase.SetMessageStarredUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSpamAddressUseCase
 import com.m4isper.messagesapp.presentation.scheduled.ScheduledAttachmentFiles
@@ -62,6 +64,7 @@ import com.m4isper.messagesapp.testing.FakeMessageRepository
 import com.m4isper.messagesapp.testing.FakeMessageSender
 import com.m4isper.messagesapp.testing.FakeMmsAttachmentLoader
 import com.m4isper.messagesapp.testing.FakeMmsSender
+import com.m4isper.messagesapp.testing.FakePinnedStore
 import com.m4isper.messagesapp.testing.FakeScheduledStore
 import com.m4isper.messagesapp.testing.FakeSecurityStore
 import com.m4isper.messagesapp.testing.FakeSettingsStore
@@ -110,6 +113,7 @@ class ChatViewModelTest {
     private val settings = FakeSettingsStore()
     private val security = FakeSecurityStore()
     private val starred = FakeStarredStore()
+    private val pinned = FakePinnedStore()
     private val contactCards = FakeContactCardRepository()
     private val lockSession = ChatLockSession()
 
@@ -150,6 +154,8 @@ class ChatViewModelTest {
             observeSettings = ObserveSettingsUseCase(settings),
             observeStarredKeys = ObserveStarredKeysUseCase(starred),
             setMessageStarred = SetMessageStarredUseCase(starred),
+            observePinnedKeys = ObservePinnedKeysUseCase(pinned),
+            setMessagePinned = SetMessagePinnedUseCase(pinned),
             observeConversationFlags = ObserveConversationFlagsUseCase(flags),
             observeSecurity = ObserveSecurityUseCase(security),
             setConversationSound = SetConversationSoundUseCase(flags),
@@ -1072,6 +1078,52 @@ class ChatViewModelTest {
             assertEquals(
                 ChatEvent.AttachmentRejected(AttachmentRejectReason.FAILED),
                 viewModel.uiState.value.event,
+            )
+        }
+
+    @Test
+    fun `togglePinned pins and unpins a message and reflects it in state`() =
+        runTest {
+            val target = message(2, MessageStatus.RECEIVED, outgoing = false)
+            messages.setMessages(7L, listOf(target))
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            viewModel.open(threadId = 7L, address = "+79990001122", title = "Контакт", contactId = null)
+            advanceUntilIdle()
+
+            viewModel.togglePinned(target)
+            advanceUntilIdle()
+            assertEquals(listOf("sms-2"), pinned.state.value)
+            assertEquals(listOf("sms-2"), viewModel.uiState.value.pinnedKeys)
+
+            viewModel.togglePinned(target)
+            advanceUntilIdle()
+            assertTrue(pinned.state.value.isEmpty())
+            assertTrue(
+                viewModel.uiState.value.pinnedKeys
+                    .isEmpty(),
+            )
+        }
+
+    @Test
+    fun `deleting a pinned message clears its pin`() =
+        runTest {
+            val target = message(3, MessageStatus.RECEIVED, outgoing = false)
+            messages.setMessages(7L, listOf(target))
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            viewModel.open(threadId = 7L, address = "+79990001122", title = "Контакт", contactId = null)
+            advanceUntilIdle()
+            viewModel.togglePinned(target)
+            advanceUntilIdle()
+
+            viewModel.deleteMessage(target)
+            advanceUntilIdle()
+
+            assertTrue(pinned.state.value.isEmpty())
+            assertTrue(
+                viewModel.uiState.value.pinnedKeys
+                    .isEmpty(),
             )
         }
 }

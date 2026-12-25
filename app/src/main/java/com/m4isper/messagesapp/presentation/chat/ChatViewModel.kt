@@ -37,6 +37,7 @@ import com.m4isper.messagesapp.domain.usecase.MarkConversationUnreadUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationFlagsUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveMessagesUseCase
+import com.m4isper.messagesapp.domain.usecase.ObservePinnedKeysUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveScheduledMessagesUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveSecurityUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveSettingsUseCase
@@ -57,6 +58,7 @@ import com.m4isper.messagesapp.domain.usecase.SetConversationMutedUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationSnoozedUntilUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationSoundUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationVibrationUseCase
+import com.m4isper.messagesapp.domain.usecase.SetMessagePinnedUseCase
 import com.m4isper.messagesapp.domain.usecase.SetMessageStarredUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSpamAddressUseCase
 import com.m4isper.messagesapp.presentation.common.Loadable
@@ -536,6 +538,8 @@ data class ChatUiState(
     val subjectVisible: Boolean = false,
     /** Ключи сообщений, помеченных звёздочкой (`sms-<id>` / `mms-<id>`). */
     val starredKeys: Set<String> = emptySet(),
+    /** Ключи закреплённых сообщений, сначала самые свежие. */
+    val pinnedKeys: List<String> = emptyList(),
     /** Сообщение, на которое пользователь отвечает цитатой; `null` — обычный ввод. */
     val replyTo: Message? = null,
     /** Ключ первого непрочитанного входящего на момент открытия чата. */
@@ -591,6 +595,8 @@ class ChatViewModel(
     observeSettings: ObserveSettingsUseCase,
     observeStarredKeys: ObserveStarredKeysUseCase,
     private val setMessageStarred: SetMessageStarredUseCase,
+    observePinnedKeys: ObservePinnedKeysUseCase,
+    setMessagePinned: SetMessagePinnedUseCase,
     observeConversationFlags: ObserveConversationFlagsUseCase,
     observeSecurity: ObserveSecurityUseCase,
     setConversationSound: SetConversationSoundUseCase,
@@ -647,6 +653,7 @@ class ChatViewModel(
             lockController,
         )
     private val starred = ChatStarredState(viewModelScope, observeStarredKeys, setMessageStarred)
+    private val pinned = ChatPinnedState(viewModelScope, observePinnedKeys, setMessagePinned)
     private val scheduledDrafts =
         ChatScheduledDraft(
             scope = viewModelScope,
@@ -762,18 +769,19 @@ class ChatViewModel(
         combine(
             combine(
                 conversationState,
+                combine(starred.keys, pinned.keys) { starredKeys, pinnedKeys -> starredKeys to pinnedKeys },
                 sims,
                 chosenSimId,
                 settings,
-                starred.keys,
-            ) { state, availableSims, chosen, prefs, starred ->
+            ) { state, markers, availableSims, chosen, prefs ->
                 state.copy(
                     sims = availableSims,
                     selectedSimId = resolveEffectiveSim(chosen, prefs.defaultSimId, availableSims),
                     chosenSimId = resolveSimChoice(chosen, availableSims),
                     defaultSimId = resolveSimChoice(prefs.defaultSimId, availableSims),
                     chatTextSize = prefs.chatTextSize,
-                    starredKeys = starred,
+                    starredKeys = markers.first,
+                    pinnedKeys = markers.second,
                 )
             },
             combine(
@@ -1072,10 +1080,16 @@ class ChatViewModel(
         starred.toggle(message)
     }
 
+    /** Закрепляет сообщение (видно плашкой над лентой) или открепляет его. */
+    fun togglePinned(message: Message) {
+        pinned.toggle(message)
+    }
+
     fun deleteMessage(message: Message) {
         viewModelScope.launch {
             if (deleteMessageUseCase(message)) {
                 starred.clear(message.stableKey)
+                pinned.clear(message.stableKey)
             } else {
                 event.value = ChatEvent.MessageNotDeleted
             }
@@ -1089,6 +1103,7 @@ class ChatViewModel(
             val results = messages.map { message -> deleteMessageUseCase(message) to message }
             results.filter { (deleted, _) -> deleted }.forEach { (_, message) ->
                 starred.clear(message.stableKey)
+                pinned.clear(message.stableKey)
             }
             if (results.any { (deleted, _) -> !deleted }) event.value = ChatEvent.MessageNotDeleted
         }

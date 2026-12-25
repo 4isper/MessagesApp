@@ -47,6 +47,7 @@ import com.m4isper.messagesapp.domain.repository.MessageRepository
 import com.m4isper.messagesapp.domain.repository.MessageSender
 import com.m4isper.messagesapp.domain.repository.MmsAttachmentLoader
 import com.m4isper.messagesapp.domain.repository.MmsSender
+import com.m4isper.messagesapp.domain.repository.PinnedMessageStore
 import com.m4isper.messagesapp.domain.repository.ScheduledMessageStore
 import com.m4isper.messagesapp.domain.repository.SecurityStore
 import com.m4isper.messagesapp.domain.repository.SettingsStore
@@ -887,4 +888,23 @@ class FakeContactCardRepository : ContactCardRepository {
     val cards = mutableMapOf<String, ContactCard>()
 
     override suspend fun load(contactUri: String): ContactCard? = cards[contactUri]
+}
+
+class FakePinnedStore : PinnedMessageStore {
+    val state = MutableStateFlow<List<String>>(emptyList())
+
+    override fun observePinnedKeys(): Flow<List<String>> = state
+
+    override suspend fun setPinned(
+        key: String,
+        pinned: Boolean,
+    ) {
+        val current = state.value
+        state.value =
+            if (pinned) {
+                (listOf(key) + (current - key)).take(PinnedMessageStore.MAX_COUNT)
+            } else {
+                current - key
+            }
+    }
 }
