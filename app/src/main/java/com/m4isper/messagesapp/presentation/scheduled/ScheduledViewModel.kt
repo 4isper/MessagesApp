@@ -107,18 +107,15 @@ class ScheduledViewModel(
                 ?.let { loadMmsAttachment(uri, observeSettings().first().mmsQuality) }
                 ?.let { it as? MmsAttachmentLoad.Loaded }
                 ?.attachment
-        val payload =
+        val saved =
             if (current != null && draft != null) {
-                current.attachments.sumOf { it.sizeBytes } + MmsLimits.payloadBytes(current.body, listOf(draft))
+                val payload =
+                    current.attachments.sumOf { it.sizeBytes } + MmsLimits.payloadBytes(current.body, listOf(draft))
+                val fits = current.attachments.size < MmsLimits.MAX_ATTACHMENTS && MmsLimits.fits(payload)
+                if (fits) attachmentFiles.saveOne(messageId, draft) else null
             } else {
-                0L
+                null
             }
-        val fits =
-            current != null &&
-                draft != null &&
-                current.attachments.size < MmsLimits.MAX_ATTACHMENTS &&
-                MmsLimits.fits(payload)
-        val saved = if (fits && draft != null) attachmentFiles.saveOne(messageId, draft) else null
         return if (current != null && saved != null) {
             update(current.copy(attachments = current.attachments + saved))
             true

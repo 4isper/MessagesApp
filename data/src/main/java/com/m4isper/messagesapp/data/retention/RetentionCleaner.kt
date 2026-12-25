@@ -11,6 +11,7 @@ import com.m4isper.messagesapp.domain.model.MessageDirection
 import com.m4isper.messagesapp.domain.model.MessageStatus
 import com.m4isper.messagesapp.domain.model.Retention
 import com.m4isper.messagesapp.domain.repository.SettingsStore
+import com.m4isper.messagesapp.domain.util.ignoreFailure
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.Inject
 import dev.zacsweers.metro.SingleIn
@@ -41,7 +42,7 @@ class RetentionCleaner(
             }
             deleteStaleTempFiles(nowMillis)
             if (settings.autoCompressOldMmsPhotos) {
-                runCatching {
+                ignoreFailure {
                     MmsPhotoCompressor(context.contentResolver).compress(
                         quality = settings.mmsQuality,
                         olderThanMillis = nowMillis - AUTO_COMPRESS_AGE_MILLIS,
@@ -128,7 +129,7 @@ class RetentionCleaner(
         val cutoff = nowMillis - STALE_FILE_AGE_MILLIS
         val dir = File(context.filesDir, MMS_DIR)
         dir.listFiles().orEmpty().forEach { file ->
-            if (file.isFile && file.lastModified() < cutoff) runCatching { file.delete() }
+            if (file.isFile && file.lastModified() < cutoff) ignoreFailure { file.delete() }
         }
     }
 

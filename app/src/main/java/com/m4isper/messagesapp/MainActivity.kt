@@ -32,6 +32,7 @@ import androidx.lifecycle.lifecycleScope
 import com.m4isper.messagesapp.di.AppGraph
 import com.m4isper.messagesapp.domain.model.AppSecurity
 import com.m4isper.messagesapp.domain.model.AppSettings
+import com.m4isper.messagesapp.domain.util.ignoreFailure
 import com.m4isper.messagesapp.presentation.backup.AutoBackupAlarmScheduler
 import com.m4isper.messagesapp.presentation.backup.AutoBackupNotifier
 import com.m4isper.messagesapp.presentation.chat.ScheduledSendAlarmScheduler
@@ -104,9 +105,9 @@ class MainActivity : ComponentActivity() {
         RetentionAlarmScheduler.schedule(this)
         lifecycleScope.launch(Dispatchers.IO) {
             val graph = (application as MessagesApplication).appGraph
-            runCatching { graph.retentionCleaner.clean() }
-            runCatching { graph.pruneOrphanChatData() }
-            runCatching { pruneScheduledAttachmentFiles(graph, application) }
+            ignoreFailure { graph.retentionCleaner.clean() }
+            ignoreFailure { graph.pruneOrphanChatData() }
+            ignoreFailure { pruneScheduledAttachmentFiles(graph, application) }
         }
         // Превью виджета для списка виджетов: не чаще раза в час, вне критического пути.
         WidgetPreviews.publishIfStale(this)

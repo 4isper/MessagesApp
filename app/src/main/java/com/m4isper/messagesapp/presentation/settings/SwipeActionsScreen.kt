@@ -19,8 +19,8 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.ArrowBack
-import androidx.compose.material.icons.filled.ArrowForward
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material.icons.automirrored.filled.ArrowForward
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.MaterialTheme
@@ -124,14 +124,14 @@ fun SwipeActionsScreen(
                 ) {
                     Column(modifier = Modifier.padding(vertical = spacing.s)) {
                         SettingsChoiceRow(
-                            icon = Icons.Filled.ArrowForward,
+                            icon = Icons.AutoMirrored.Filled.ArrowForward,
                             title = stringResource(R.string.settings_swipe_right),
                             value = stringResource(sides.right.labelRes()),
                             onClick = { openSide = SwipeSide.RIGHT },
                             testTag = "settings_swipe_right",
                         )
                         SettingsChoiceRow(
-                            icon = Icons.Filled.ArrowBack,
+                            icon = Icons.AutoMirrored.Filled.ArrowBack,
                             title = stringResource(R.string.settings_swipe_left),
                             value = stringResource(sides.left.labelRes()),
                             onClick = { openSide = SwipeSide.LEFT },

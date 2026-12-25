@@ -15,7 +15,7 @@ internal fun readJsonBackup(text: String): ParsedBackup? {
         val message = backupMessageOf(item)
         if (message == null) skipped++ else messages += message
     }
-    val preferences = readBackupPreferences(root?.fields?.get("preferences"))
+    val preferences = readBackupPreferences(root.fields["preferences"])
     return ParsedBackup(BackupFormat.JSON, messages, skipped, preferences = preferences)
 }
 

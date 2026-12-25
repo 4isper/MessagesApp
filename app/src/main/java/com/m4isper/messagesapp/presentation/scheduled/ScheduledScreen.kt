@@ -47,6 +47,7 @@ import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.domain.model.RepeatRule
 import com.m4isper.messagesapp.domain.model.ScheduledMessage
 import com.m4isper.messagesapp.domain.model.SimInfo
+import com.m4isper.messagesapp.domain.util.ignoreFailure
 import com.m4isper.messagesapp.presentation.chat.components.simDisplayLabel
 import com.m4isper.messagesapp.presentation.chat.labelRes
 import com.m4isper.messagesapp.presentation.common.format.formatMessageDateTime
@@ -286,7 +287,7 @@ private fun BatteryHintCard(modifier: Modifier = Modifier) {
                             Settings.ACTION_APPLICATION_DETAILS_SETTINGS,
                             Uri.fromParts("package", context.packageName, null),
                         )
-                    runCatching { context.startActivity(intent) }
+                    ignoreFailure { context.startActivity(intent) }
                 },
                 modifier = Modifier.testTag("scheduled_battery_settings"),
             ) {

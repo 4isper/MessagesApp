@@ -19,11 +19,11 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.Reply
+import androidx.compose.material.icons.automirrored.filled.ScheduleSend
 import androidx.compose.material.icons.automirrored.filled.Send
 import androidx.compose.material.icons.filled.AttachFile
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.Quickreply
-import androidx.compose.material.icons.filled.ScheduleSend
 import androidx.compose.material3.FilledIconButton
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -245,7 +245,7 @@ private fun ComposerRow(
                 modifier = Modifier.size(ACTION_BUTTON_SIZE).testTag("chat_schedule"),
             ) {
                 Icon(
-                    imageVector = Icons.Filled.ScheduleSend,
+                    imageVector = Icons.AutoMirrored.Filled.ScheduleSend,
                     contentDescription = stringResource(R.string.chat_schedule_action),
                 )
             }

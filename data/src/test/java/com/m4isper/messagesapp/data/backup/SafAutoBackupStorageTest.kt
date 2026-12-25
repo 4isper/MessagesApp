@@ -8,6 +8,7 @@ import android.net.Uri
 import android.os.Bundle
 import android.os.ParcelFileDescriptor
 import android.provider.DocumentsContract
+import androidx.core.os.BundleCompat
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
@@ -66,12 +67,12 @@ private class FakeDocumentsProvider : ContentProvider() {
                 val file = File(dir, id).apply { writeBytes(ByteArray(0)) }
                 namesById[id] = title
                 filesById[id] = file
-                val parent = extras?.getParcelable<Uri>(EXTRA_URI)
+                val parent = extras?.let { BundleCompat.getParcelable(it, EXTRA_URI, Uri::class.java) }
                 val uri = DocumentsContract.buildDocumentUriUsingTree(parent!!, id)
                 bundle.putParcelable(EXTRA_URI, uri)
             }
             METHOD_DELETE_DOCUMENT -> {
-                val document = extras?.getParcelable<Uri>(EXTRA_URI)
+                val document = extras?.let { BundleCompat.getParcelable(it, EXTRA_URI, Uri::class.java) }
                 val id = DocumentsContract.getDocumentId(document!!)
                 namesById.remove(id)
                 filesById.remove(id)?.delete()

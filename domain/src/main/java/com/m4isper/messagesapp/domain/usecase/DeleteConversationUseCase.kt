@@ -2,6 +2,7 @@ package com.m4isper.messagesapp.domain.usecase
 
 import com.m4isper.messagesapp.domain.repository.ConversationRepository
 import com.m4isper.messagesapp.domain.repository.TrashRepository
+import com.m4isper.messagesapp.domain.util.ignoreFailure
 import kotlinx.coroutines.flow.first
 
 /**
@@ -18,9 +19,9 @@ class DeleteConversationUseCase(
         val savedId = saveToTrash(threadId)
         val deleted = repository.deleteConversation(threadId)
         if (deleted) {
-            trash?.let { store -> runCatching { store.prune(clock()) } }
+            trash?.let { store -> ignoreFailure { store.prune(clock()) } }
         } else {
-            savedId?.let { id -> runCatching { trash?.remove(id) } }
+            savedId?.let { id -> ignoreFailure { trash?.remove(id) } }
         }
         return deleted
     }

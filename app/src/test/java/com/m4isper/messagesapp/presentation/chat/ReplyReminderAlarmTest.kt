@@ -2,6 +2,7 @@ package com.m4isper.messagesapp.presentation.chat
 
 import android.app.AlarmManager
 import com.m4isper.messagesapp.presentation.incoming.IncomingSmsNotifier
+import com.m4isper.messagesapp.testing.operationIntent
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test
@@ -26,8 +27,8 @@ class ReplyReminderAlarmTest {
         ReplyReminderScheduler.schedule(context, 7L, "+79990001122", "Анна", triggerAt)
 
         val alarm = alarms().single()
-        assertEquals(triggerAt, alarm.triggerAtTime)
-        val intent = shadowOf(alarm.operation).savedIntent
+        assertEquals(triggerAt, alarm.triggerAtMs)
+        val intent = shadowOf(alarm.operationIntent()).savedIntent
         assertEquals(ReplyReminderScheduler.ACTION_REPLY_REMINDER, intent.action)
         assertEquals(7L, intent.getLongExtra(IncomingSmsNotifier.EXTRA_THREAD_ID, -1L))
         assertEquals("+79990001122", intent.getStringExtra(IncomingSmsNotifier.EXTRA_ADDRESS))

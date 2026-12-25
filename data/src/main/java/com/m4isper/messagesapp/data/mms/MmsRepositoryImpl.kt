@@ -9,6 +9,7 @@ import com.m4isper.messagesapp.domain.model.MmsDownloadContract
 import com.m4isper.messagesapp.domain.model.MmsNotification
 import com.m4isper.messagesapp.domain.model.MmsReportKind
 import com.m4isper.messagesapp.domain.repository.MmsRepository
+import com.m4isper.messagesapp.domain.util.ignoreFailure
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.ContributesBinding
 import dev.zacsweers.metro.Inject
@@ -72,7 +73,7 @@ class MmsRepositoryImpl(
                 request != null &&
                     request.attempts < MmsDownloadContract.MAX_DOWNLOAD_ATTEMPTS &&
                     !isMmsRequestExpired(request.expiresAtMillis)
-            val next = if (canRetry) request?.copy(attempts = request.attempts + 1) else null
+            val next = if (canRetry) request.copy(attempts = request.attempts + 1) else null
             val started = next != null && queueAndDispatch(next)
             if (!started) cleanup(context, requestId)
             started
@@ -148,7 +149,7 @@ class MmsRepositoryImpl(
         requestId: String,
     ) {
         requests.remove(requestId)
-        runCatching { mmsFileFor(context, requestId).delete() }
+        ignoreFailure { mmsFileFor(context, requestId).delete() }
     }
 
     private companion object {

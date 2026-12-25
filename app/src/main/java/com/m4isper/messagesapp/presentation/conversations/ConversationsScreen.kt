@@ -57,6 +57,7 @@ import com.m4isper.messagesapp.domain.model.ChatFolders
 import com.m4isper.messagesapp.domain.model.ConversationCustomization
 import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.domain.model.SearchMessageHit
+import com.m4isper.messagesapp.domain.util.ignoreFailure
 import com.m4isper.messagesapp.presentation.common.Loadable
 import com.m4isper.messagesapp.presentation.common.format.displayLabel
 import com.m4isper.messagesapp.presentation.common.permissions.hasCoreSmsPermissions
@@ -499,7 +500,7 @@ private fun ConversationsScaffold(
     // поиска с открытой клавиатурой поверх половины списка.
     val initialFocus = remember { FocusRequester() }
     LaunchedEffect(Unit) {
-        runCatching { initialFocus.requestFocus() }
+        ignoreFailure { initialFocus.requestFocus() }
     }
     var selectionMode by remember { mutableStateOf(false) }
     var selectedIds by remember { mutableStateOf<Set<Long>>(emptySet()) }

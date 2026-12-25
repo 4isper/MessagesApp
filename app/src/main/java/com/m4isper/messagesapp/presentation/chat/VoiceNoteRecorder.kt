@@ -5,6 +5,7 @@ import android.media.MediaRecorder
 import android.os.Build
 import android.util.Log
 import androidx.core.content.FileProvider
+import com.m4isper.messagesapp.domain.util.ignoreFailure
 import java.io.File
 
 /**
@@ -47,7 +48,7 @@ internal class VoiceNoteRecorder(
         recorder = null
         currentFile = null
         val stopped = runCatching { active.stop() }.isSuccess
-        runCatching { active.release() }
+        ignoreFailure { active.release() }
         return if (stopped && isRecorded(file)) {
             runCatching {
                 FileProvider.getUriForFile(context, "${context.packageName}.$FILE_PROVIDER_SUFFIX", file!!).toString()
@@ -67,14 +68,14 @@ internal class VoiceNoteRecorder(
         recorder = null
         currentFile = null
         if (active != null) {
-            runCatching { active.stop() }
-            runCatching { active.release() }
+            ignoreFailure { active.stop() }
+            ignoreFailure { active.release() }
         }
         file?.delete()
     }
 
     private fun release() {
-        recorder?.let { active -> runCatching { active.release() } }
+        recorder?.let { active -> ignoreFailure { active.release() } }
         recorder = null
         currentFile = null
     }

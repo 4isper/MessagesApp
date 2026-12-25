@@ -13,6 +13,7 @@ import com.m4isper.messagesapp.domain.repository.ConversationFlagsStore
 import com.m4isper.messagesapp.domain.repository.ConversationRepository
 import com.m4isper.messagesapp.domain.repository.TrashRepository
 import com.m4isper.messagesapp.domain.usecase.buildBackupJson
+import com.m4isper.messagesapp.domain.util.ignoreFailure
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.ContributesBinding
 import dev.zacsweers.metro.Inject
@@ -247,8 +248,8 @@ private class TrashRestoreTransfer(
         to: Long,
     ) {
         val custom = runCatching { customizationStore.observeCustomizations().first()[from] }.getOrNull() ?: return
-        runCatching { customizationStore.setCustomization(to, custom) }
-        runCatching { customizationStore.setCustomization(from, ConversationCustomization()) }
+        ignoreFailure { customizationStore.setCustomization(to, custom) }
+        ignoreFailure { customizationStore.setCustomization(from, ConversationCustomization()) }
     }
 
     private suspend fun transferFlags(
@@ -257,28 +258,28 @@ private class TrashRestoreTransfer(
     ) {
         val flags = runCatching { flagsStore.observeFlags().first() }.getOrNull() ?: return
         val now = System.currentTimeMillis()
-        if (flags.isPinned(from)) runCatching { flagsStore.setPinned(to, true) }
+        if (flags.isPinned(from)) ignoreFailure { flagsStore.setPinned(to, true) }
         transferMute(from, to, flags, now)
-        flags.soundUri(from)?.let { uri -> runCatching { flagsStore.setSoundUri(to, uri) } }
-        if (flags.isVibrationOff(from)) runCatching { flagsStore.setVibration(to, false) }
-        if (flags.isLocked(from)) runCatching { flagsStore.setLocked(to, true) }
+        flags.soundUri(from)?.let { uri -> ignoreFailure { flagsStore.setSoundUri(to, uri) } }
+        if (flags.isVibrationOff(from)) ignoreFailure { flagsStore.setVibration(to, false) }
+        if (flags.isLocked(from)) ignoreFailure { flagsStore.setLocked(to, true) }
         val snoozedUntil = flags.snoozedUntilMillis[from] ?: 0L
-        if (snoozedUntil > now) runCatching { flagsStore.snoozeUntil(to, snoozedUntil) }
-        if (flags.isAutoReplyOff(from)) runCatching { flagsStore.setAutoReply(to, false) }
-        if (flags.hidesPreview(from)) runCatching { flagsStore.setHidePreview(to, true) }
+        if (snoozedUntil > now) ignoreFailure { flagsStore.snoozeUntil(to, snoozedUntil) }
+        if (flags.isAutoReplyOff(from)) ignoreFailure { flagsStore.setAutoReply(to, false) }
+        if (flags.hidesPreview(from)) ignoreFailure { flagsStore.setHidePreview(to, true) }
         clearSourceFlags(from)
     }
 
     /** После переноса старые флаги исходной ветки больше не нужны: не копим orphan-данные. */
     private suspend fun clearSourceFlags(from: Long) {
-        runCatching { flagsStore.setPinned(from, false) }
-        runCatching { flagsStore.setMuted(from, false) }
-        runCatching { flagsStore.setSoundUri(from, null) }
-        runCatching { flagsStore.setVibration(from, true) }
-        runCatching { flagsStore.setLocked(from, false) }
-        runCatching { flagsStore.clearSnooze(from) }
-        runCatching { flagsStore.setAutoReply(from, true) }
-        runCatching { flagsStore.setHidePreview(from, false) }
+        ignoreFailure { flagsStore.setPinned(from, false) }
+        ignoreFailure { flagsStore.setMuted(from, false) }
+        ignoreFailure { flagsStore.setSoundUri(from, null) }
+        ignoreFailure { flagsStore.setVibration(from, true) }
+        ignoreFailure { flagsStore.setLocked(from, false) }
+        ignoreFailure { flagsStore.clearSnooze(from) }
+        ignoreFailure { flagsStore.setAutoReply(from, true) }
+        ignoreFailure { flagsStore.setHidePreview(from, false) }
     }
 
     private suspend fun transferMute(
@@ -291,9 +292,9 @@ private class TrashRestoreTransfer(
         val permanent = from in flags.mutedThreadIds
         val until = flags.mutedUntilMillis[from] ?: 0L
         if (permanent) {
-            runCatching { flagsStore.setMuted(to, true) }
+            ignoreFailure { flagsStore.setMuted(to, true) }
         } else if (until > now) {
-            runCatching { flagsStore.muteUntil(to, until) }
+            ignoreFailure { flagsStore.muteUntil(to, until) }
         }
     }
 }

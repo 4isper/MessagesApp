@@ -2,7 +2,7 @@ package com.m4isper.messagesapp.presentation.conversations.components
 
 import androidx.compose.ui.test.assertIsNotSelected
 import androidx.compose.ui.test.assertIsSelected
-import androidx.compose.ui.test.junit4.createComposeRule
+import androidx.compose.ui.test.junit4.v2.createComposeRule
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import com.m4isper.messagesapp.domain.model.ConversationSummary

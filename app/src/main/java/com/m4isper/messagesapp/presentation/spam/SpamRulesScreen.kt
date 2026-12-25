@@ -135,7 +135,7 @@ internal fun SpamStringSection(
     val spacing = LocalSpacing.current
     var input by remember { mutableStateOf("") }
     val valid = addEnabled(input)
-    val showError = invalidMessage != null && input.isNotBlank() && !valid
+    val errorText = invalidMessage?.takeIf { input.isNotBlank() && !valid }
     SettingsSection(title = title) {
         Column(modifier = Modifier.padding(horizontal = spacing.m, vertical = spacing.s)) {
             Text(
@@ -175,13 +175,8 @@ internal fun SpamStringSection(
                     onValueChange = { input = it },
                     label = { Text(inputLabel) },
                     singleLine = true,
-                    isError = showError,
-                    supportingText =
-                        if (showError && invalidMessage != null) {
-                            { Text(invalidMessage) }
-                        } else {
-                            null
-                        },
+                    isError = errorText != null,
+                    supportingText = errorText?.let { message -> { Text(message) } },
                     modifier = Modifier.weight(1f).testTag("${prefix}_input"),
                 )
                 IconButton(

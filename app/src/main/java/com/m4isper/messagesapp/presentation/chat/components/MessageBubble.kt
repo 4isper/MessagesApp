@@ -64,6 +64,7 @@ import com.m4isper.messagesapp.domain.conversations.extractOtpCode
 import com.m4isper.messagesapp.domain.model.DeliveryState
 import com.m4isper.messagesapp.domain.model.Message
 import com.m4isper.messagesapp.domain.model.MessageStatus
+import com.m4isper.messagesapp.domain.util.ignoreFailure
 import com.m4isper.messagesapp.presentation.common.format.displayLabel
 import com.m4isper.messagesapp.presentation.common.format.formatMessageTime
 import com.m4isper.messagesapp.presentation.common.format.rememberTimePattern
@@ -523,7 +524,7 @@ private fun BubbleBody(
                     onTap = { position ->
                         val link = linkAtTap(linked.links, currentLayout.value, position)
                         if (link != null) {
-                            runCatching { uriHandler.openUri(link.url) }
+                            ignoreFailure { uriHandler.openUri(link.url) }
                         } else {
                             currentOnTap.value()
                         }

@@ -9,6 +9,7 @@ import android.net.Uri
 import android.util.Log
 import com.m4isper.messagesapp.data.retry.SharedPrefsAutoRetryStore
 import com.m4isper.messagesapp.domain.model.MessageStatus
+import com.m4isper.messagesapp.domain.util.ignoreFailure
 
 /** Результат отправки SMS от SmsManager: переводит outbox-строку в sent или failed. */
 class SmsSentReceiver : BroadcastReceiver() {
@@ -48,7 +49,7 @@ class SmsSentReceiver : BroadcastReceiver() {
         messageUri: Uri,
     ) {
         val id = runCatching { ContentUris.parseId(messageUri) }.getOrNull() ?: return
-        runCatching { SharedPrefsAutoRetryStore(context).clear(SharedPrefsAutoRetryStore.keyOf(id, isMms = false)) }
+        ignoreFailure { SharedPrefsAutoRetryStore(context).clear(SharedPrefsAutoRetryStore.keyOf(id, isMms = false)) }
     }
 
     private fun readFailedMessage(

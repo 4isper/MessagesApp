@@ -10,6 +10,7 @@ import android.net.Uri
 import android.provider.Telephony
 import android.telephony.SmsManager
 import com.m4isper.messagesapp.domain.model.MmsSendContract
+import com.m4isper.messagesapp.testing.operationIntent
 import com.m4isper.messagesapp.testing.receiveWithResult
 import org.junit.After
 import org.junit.Assert.assertEquals
@@ -105,8 +106,8 @@ class MmsSentReceiverTest {
         assertTrue(deleted.contains(SYSTEM_ROW))
         assertFalse(updated.any { (uri, _) -> uri == "content://mms/$OUTBOX_ID" })
         val alarm = alarms().single()
-        assertTrue(alarm.triggerAtTime >= System.currentTimeMillis() + 59_000L)
-        val saved = shadowOf(alarm.operation).savedIntent
+        assertTrue(alarm.triggerAtMs >= System.currentTimeMillis() + 59_000L)
+        val saved = shadowOf(alarm.operationIntent()).savedIntent
         assertEquals(MmsSendContract.ACTION_RETRY, saved.action)
         assertEquals(2, saved.getIntExtra(MmsSendContract.EXTRA_ATTEMPTS, 0))
         assertEquals(OUTBOX_ID, saved.getLongExtra(MmsSendContract.EXTRA_MMS_ROW_ID, -1L))
@@ -128,7 +129,7 @@ class MmsSentReceiverTest {
             updated.isNotEmpty() &&
                 !file.exists() &&
                 alarms().any { alarm ->
-                    shadowOf(alarm.operation).savedIntent?.action ==
+                    shadowOf(alarm.operationIntent()).savedIntent?.action ==
                         AutoRetryReceiver.ACTION_AUTO_RETRY
                 }
         }
@@ -136,16 +137,16 @@ class MmsSentReceiverTest {
         assertTrue(deleted.contains(SYSTEM_ROW))
         assertFalse(
             alarms().any { alarm ->
-                shadowOf(alarm.operation).savedIntent?.action ==
+                shadowOf(alarm.operationIntent()).savedIntent?.action ==
                     MmsSendContract.ACTION_RETRY
             },
         )
         val autoRetry =
             alarms().single { alarm ->
-                shadowOf(alarm.operation).savedIntent?.action ==
+                shadowOf(alarm.operationIntent()).savedIntent?.action ==
                     AutoRetryReceiver.ACTION_AUTO_RETRY
             }
-        val autoRetryIntent = shadowOf(autoRetry.operation).savedIntent
+        val autoRetryIntent = shadowOf(autoRetry.operationIntent()).savedIntent
         assertEquals(OUTBOX_ID, autoRetryIntent.getLongExtra(AutoRetryReceiver.EXTRA_MESSAGE_ID, -1L))
         assertTrue(autoRetryIntent.getBooleanExtra(AutoRetryReceiver.EXTRA_IS_MMS, false))
         val update =

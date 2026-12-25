@@ -11,6 +11,10 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.foundation.text.input.InputTransformation
+import androidx.compose.foundation.text.input.TextObfuscationMode
+import androidx.compose.foundation.text.input.rememberTextFieldState
+import androidx.compose.foundation.text.input.setTextAndPlaceCursorAtEnd
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Lock
 import androidx.compose.material3.AlertDialog
@@ -18,15 +22,18 @@ import androidx.compose.material3.Button
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
-import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.OutlinedSecureTextField
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.setValue
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
@@ -37,13 +44,19 @@ import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.input.KeyboardType
-import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.LifecycleResumeEffect
 import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.domain.security.PIN_LENGTH
 import com.m4isper.messagesapp.domain.security.hashPin
 import com.m4isper.messagesapp.domain.security.isValidPin
+
+/** Ввод PIN: только цифры и не длиннее [PIN_LENGTH]. */
+private val PinInputTransformation =
+    InputTransformation {
+        val digits = asCharSequence().filter(Char::isDigit).take(PIN_LENGTH)
+        if (digits.length != length) replace(0, length, digits)
+    }
 
 /** Экран блокировки приложения: PIN из 4 цифр до показа списка диалогов. */
 @Composable
@@ -53,8 +66,12 @@ fun AppLockScreen(
     modifier: Modifier = Modifier,
     biometricsEnabled: Boolean = false,
 ) {
-    var pin by remember { mutableStateOf("") }
+    val pinState = rememberTextFieldState()
+    val pin = pinState.text.toString()
     var wrong by remember { mutableStateOf(false) }
+    LaunchedEffect(pinState) {
+        snapshotFlow { pinState.text.toString() }.collect { wrong = false }
+    }
     val context = LocalContext.current
     val biometricActive = biometricsEnabled && remember(context) { biometricsAvailable(context) }
     val promptTitle = stringResource(R.string.app_lock_title)
@@ -104,14 +121,10 @@ fun AppLockScreen(
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                 modifier = Modifier.padding(top = 8.dp),
             )
-            OutlinedTextField(
-                value = pin,
-                onValueChange = { value ->
-                    pin = value.filter(Char::isDigit).take(PIN_LENGTH)
-                    wrong = false
-                },
-                singleLine = true,
-                visualTransformation = PasswordVisualTransformation(),
+            OutlinedSecureTextField(
+                state = pinState,
+                inputTransformation = PinInputTransformation,
+                textObfuscationMode = TextObfuscationMode.Hidden,
                 keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.NumberPassword),
                 shape = MaterialTheme.shapes.medium,
                 modifier =
@@ -343,12 +356,22 @@ private fun PinField(
     label: String,
     tag: String,
 ) {
-    OutlinedTextField(
-        value = value,
-        onValueChange = { input -> onValueChange(input.filter(Char::isDigit).take(PIN_LENGTH)) },
+    val state = rememberTextFieldState(initialText = value)
+    val latestValue = rememberUpdatedState(value)
+    val latestOnValueChange = rememberUpdatedState(onValueChange)
+    LaunchedEffect(value) {
+        if (state.text.toString() != value) state.setTextAndPlaceCursorAtEnd(value)
+    }
+    LaunchedEffect(state) {
+        snapshotFlow { state.text.toString() }.collect { text ->
+            if (text != latestValue.value) latestOnValueChange.value(text)
+        }
+    }
+    OutlinedSecureTextField(
+        state = state,
+        inputTransformation = PinInputTransformation,
+        textObfuscationMode = TextObfuscationMode.Hidden,
         label = { Text(label) },
-        singleLine = true,
-        visualTransformation = PasswordVisualTransformation(),
         keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.NumberPassword),
         shape = MaterialTheme.shapes.medium,
         modifier = Modifier.fillMaxWidth().testTag(tag),

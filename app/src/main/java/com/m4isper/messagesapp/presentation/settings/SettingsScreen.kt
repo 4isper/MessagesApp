@@ -16,6 +16,8 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.Forward
+import androidx.compose.material.icons.automirrored.filled.ScheduleSend
 import androidx.compose.material.icons.filled.Archive
 import androidx.compose.material.icons.filled.AutoDelete
 import androidx.compose.material.icons.filled.Backup
@@ -29,7 +31,6 @@ import androidx.compose.material.icons.filled.FileUpload
 import androidx.compose.material.icons.filled.Fingerprint
 import androidx.compose.material.icons.filled.Folder
 import androidx.compose.material.icons.filled.FormatSize
-import androidx.compose.material.icons.filled.Forward
 import androidx.compose.material.icons.filled.Image
 import androidx.compose.material.icons.filled.Key
 import androidx.compose.material.icons.filled.Language
@@ -43,7 +44,6 @@ import androidx.compose.material.icons.filled.Refresh
 import androidx.compose.material.icons.filled.Report
 import androidx.compose.material.icons.filled.Save
 import androidx.compose.material.icons.filled.Schedule
-import androidx.compose.material.icons.filled.ScheduleSend
 import androidx.compose.material.icons.filled.SimCard
 import androidx.compose.material.icons.filled.Storage
 import androidx.compose.material.icons.filled.SwapHoriz
@@ -84,6 +84,7 @@ import com.m4isper.messagesapp.domain.model.SimInfo
 import com.m4isper.messagesapp.domain.model.ThemeMode
 import com.m4isper.messagesapp.domain.model.UnreadReminder
 import com.m4isper.messagesapp.domain.sim.resolveSimChoice
+import com.m4isper.messagesapp.domain.util.ignoreFailure
 import com.m4isper.messagesapp.presentation.backup.AutoBackupAlarmScheduler
 import com.m4isper.messagesapp.presentation.incoming.IncomingSmsNotifier
 import com.m4isper.messagesapp.presentation.retention.RetentionReceiver
@@ -192,7 +193,7 @@ fun SettingsScreen(
         rememberLauncherForActivityResult(ActivityResultContracts.OpenDocumentTree()) { uri ->
             if (uri != null) {
                 // Доступ к папке переживает перезапуск: без него фоновый будильник не запишет копию.
-                runCatching {
+                ignoreFailure {
                     context.contentResolver.takePersistableUriPermission(
                         uri,
                         Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_GRANT_WRITE_URI_PERMISSION,
@@ -426,7 +427,7 @@ fun SettingsScreen(
                         testTag = "settings_reminder",
                     )
                     SettingsActionRow(
-                        icon = Icons.Filled.ScheduleSend,
+                        icon = Icons.AutoMirrored.Filled.ScheduleSend,
                         title = stringResource(R.string.settings_scheduled_title),
                         subtitle = stringResource(R.string.settings_scheduled_summary),
                         onClick = onScheduledClicked,
@@ -468,7 +469,7 @@ fun SettingsScreen(
                         testTag = "settings_archive_rules",
                     )
                     SettingsActionRow(
-                        icon = Icons.Filled.Forward,
+                        icon = Icons.AutoMirrored.Filled.Forward,
                         title = stringResource(R.string.settings_forward_rules_title),
                         subtitle = stringResource(R.string.settings_forward_rules_summary),
                         onClick = onForwardRulesClicked,

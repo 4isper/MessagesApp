@@ -4,6 +4,7 @@ import android.app.AlarmManager
 import android.content.Intent
 import com.m4isper.messagesapp.data.settings.SharedPrefsSettingsStore
 import com.m4isper.messagesapp.presentation.chat.ScheduledSendBootReceiver
+import com.m4isper.messagesapp.testing.operationIntent
 import com.m4isper.messagesapp.testing.receiveWithResult
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertEquals
@@ -26,7 +27,9 @@ class AutoBackupAlarmTest {
     private fun backupAlarms(): List<ShadowAlarmManager.ScheduledAlarm> =
         shadowOf(alarmManager)
             .scheduledAlarms
-            .filter { alarm -> shadowOf(alarm.operation).savedIntent?.action == AutoBackupReceiver.ACTION_BACKUP }
+            .filter { alarm ->
+                shadowOf(alarm.operationIntent()).savedIntent?.action == AutoBackupReceiver.ACTION_BACKUP
+            }
 
     @Test
     fun `schedule places an allow-while-idle alarm one interval ahead`() {
@@ -34,9 +37,9 @@ class AutoBackupAlarmTest {
         AutoBackupAlarmScheduler.schedule(context, intervalDays = 7)
 
         val alarm = backupAlarms().single()
-        assertTrue(alarm.allowWhileIdle)
-        assertTrue(alarm.triggerAtTime >= before + 7 * day)
-        assertTrue(alarm.triggerAtTime <= System.currentTimeMillis() + 7 * day)
+        assertTrue(alarm.isAllowWhileIdle)
+        assertTrue(alarm.triggerAtMs >= before + 7 * day)
+        assertTrue(alarm.triggerAtMs <= System.currentTimeMillis() + 7 * day)
     }
 
     @Test
@@ -57,7 +60,7 @@ class AutoBackupAlarmTest {
         }
         waitUntil { backupAlarms().isNotEmpty() }
 
-        assertTrue(backupAlarms().single().triggerAtTime > System.currentTimeMillis())
+        assertTrue(backupAlarms().single().triggerAtMs > System.currentTimeMillis())
     }
 
     @Test
@@ -69,7 +72,7 @@ class AutoBackupAlarmTest {
         }
         waitUntil { backupAlarms().isNotEmpty() }
 
-        assertTrue(backupAlarms().single().triggerAtTime >= System.currentTimeMillis() + 7 * day - 1_000L)
+        assertTrue(backupAlarms().single().triggerAtMs >= System.currentTimeMillis() + 7 * day - 1_000L)
     }
 
     private fun waitUntil(condition: () -> Boolean) {

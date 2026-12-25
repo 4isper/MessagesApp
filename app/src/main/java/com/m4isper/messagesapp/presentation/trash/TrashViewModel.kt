@@ -5,6 +5,7 @@ import androidx.lifecycle.viewModelScope
 import com.m4isper.messagesapp.domain.model.TrashEntry
 import com.m4isper.messagesapp.domain.repository.TrashRepository
 import com.m4isper.messagesapp.domain.usecase.PruneOrphanChatDataUseCase
+import com.m4isper.messagesapp.domain.util.ignoreFailure
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.ContributesIntoMap
 import dev.zacsweers.metro.Inject
@@ -32,24 +33,24 @@ class TrashViewModel(
             )
 
     init {
-        viewModelScope.launch { runCatching { trash.prune(System.currentTimeMillis()) } }
+        viewModelScope.launch { ignoreFailure { trash.prune(System.currentTimeMillis()) } }
     }
 
     suspend fun restore(id: String): Boolean {
         val restored = trash.restore(id)
-        if (restored) runCatching { pruneOrphans() }
+        if (restored) ignoreFailure { pruneOrphans() }
         return restored
     }
 
     suspend fun remove(id: String) {
         trash.remove(id)
-        runCatching { pruneOrphans() }
+        ignoreFailure { pruneOrphans() }
     }
 
     /** Безвозвратно очищает всю корзину и подчищает осиротевшие локальные данные чатов. */
     suspend fun clearAll() {
         trash.removeAll()
-        runCatching { pruneOrphans() }
+        ignoreFailure { pruneOrphans() }
     }
 
     private companion object {

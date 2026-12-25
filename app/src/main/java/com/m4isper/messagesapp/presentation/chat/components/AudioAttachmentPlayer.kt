@@ -38,6 +38,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.domain.model.MmsAttachment
+import com.m4isper.messagesapp.domain.util.ignoreFailure
 import com.m4isper.messagesapp.ui.theme.LocalSpacing
 import kotlinx.coroutines.delay
 
@@ -60,10 +61,10 @@ internal fun AudioAttachmentPlayer(
     var positionMillis by remember(attachment.partId) { mutableLongStateOf(0L) }
 
     DisposableEffect(player) {
-        onDispose { runCatching { player.release() } }
+        onDispose { ignoreFailure { player.release() } }
     }
     LaunchedEffect(player, attachment.partId) {
-        runCatching {
+        ignoreFailure {
             player.setDataSource(context, Uri.parse(mmsPartUri(attachment.partId)))
             player.setOnPreparedListener { ready ->
                 isPrepared = true
@@ -72,7 +73,7 @@ internal fun AudioAttachmentPlayer(
             player.setOnCompletionListener { done ->
                 isPlaying = false
                 positionMillis = 0L
-                runCatching { done.seekTo(0) }
+                ignoreFailure { done.seekTo(0) }
             }
             player.prepareAsync()
         }
@@ -99,7 +100,7 @@ internal fun AudioAttachmentPlayer(
         IconButton(
             onClick = {
                 if (!isPrepared) return@IconButton
-                runCatching {
+                ignoreFailure {
                     if (player.isPlaying) {
                         player.pause()
                         isPlaying = false

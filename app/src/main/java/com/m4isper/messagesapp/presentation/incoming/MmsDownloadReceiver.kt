@@ -18,6 +18,7 @@ import com.m4isper.messagesapp.domain.model.MessageStatus
 import com.m4isper.messagesapp.domain.model.MmsAttachmentLoad
 import com.m4isper.messagesapp.domain.model.MmsDownloadContract
 import com.m4isper.messagesapp.domain.model.isQuietAt
+import com.m4isper.messagesapp.domain.util.ignoreFailure
 import com.m4isper.messagesapp.presentation.widget.refreshWidgetsAndShortcuts
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -150,13 +151,13 @@ class MmsDownloadReceiver : BroadcastReceiver() {
             graph.setSpamAddress(downloaded.sender, spam = true)
             return
         }
-        runCatching { forwardStoredMms(graph, downloaded, text) }
+        ignoreFailure { forwardStoredMms(graph, downloaded, text) }
         val chatOpen = VisibleChat.threadId == downloaded.threadId
         val archiveByRule = !chatOpen && graph.shouldArchiveIncoming(downloaded.sender, text)
         graph.setConversationArchived(downloaded.threadId, archived = archiveByRule)
         val settings = graph.observeSettings().first()
         if (!chatOpen && !archiveByRule) {
-            runCatching { graph.autoReply(downloaded.threadId, downloaded.sender, text, downloaded.subscriptionId) }
+            ignoreFailure { graph.autoReply(downloaded.threadId, downloaded.sender, text, downloaded.subscriptionId) }
             if (settings.notificationsEnabled) notifyAbout(application, downloaded, settings)
         }
     }

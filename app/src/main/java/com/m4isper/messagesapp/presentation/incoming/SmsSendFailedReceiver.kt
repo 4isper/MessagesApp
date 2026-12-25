@@ -6,6 +6,7 @@ import android.content.Intent
 import android.util.Log
 import com.m4isper.messagesapp.MessagesApplication
 import com.m4isper.messagesapp.domain.model.isQuietAt
+import com.m4isper.messagesapp.domain.util.ignoreFailure
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -44,7 +45,7 @@ class SmsSendFailedReceiver : BroadcastReceiver() {
                 val graph = application.appGraph
                 // SMS-провал планирует автоповтор здесь; MMS ставит будильник сам в MmsSentReceiver.
                 if (!isMms) {
-                    runCatching { graph.failedSendAutoRetry.scheduleNext(threadId, messageId, isMms = false) }
+                    ignoreFailure { graph.failedSendAutoRetry.scheduleNext(threadId, messageId, isMms = false) }
                 }
                 val settings = graph.observeSettings().first()
                 val shouldNotify = VisibleChat.threadId != threadId && settings.notificationsEnabled

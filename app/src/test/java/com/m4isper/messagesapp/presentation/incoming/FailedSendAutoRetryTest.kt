@@ -3,6 +3,7 @@ package com.m4isper.messagesapp.presentation.incoming
 import android.app.AlarmManager
 import com.m4isper.messagesapp.data.retry.SharedPrefsAutoRetryStore
 import com.m4isper.messagesapp.testing.FakeSettingsStore
+import com.m4isper.messagesapp.testing.operationIntent
 import kotlinx.coroutines.test.runTest
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
@@ -28,7 +29,10 @@ class FailedSendAutoRetryTest {
     private fun retryAlarms(): List<ShadowAlarmManager.ScheduledAlarm> =
         shadowOf(alarmManager)
             .scheduledAlarms
-            .filter { alarm -> shadowOf(alarm.operation).savedIntent?.action == AutoRetryReceiver.ACTION_AUTO_RETRY }
+            .filter { alarm ->
+                shadowOf(alarm.operationIntent()).savedIntent?.action ==
+                    AutoRetryReceiver.ACTION_AUTO_RETRY
+            }
 
     @Test
     fun `failures are retried three times with growing delays and then given up`() =
@@ -36,8 +40,8 @@ class FailedSendAutoRetryTest {
             val first = System.currentTimeMillis()
             assertTrue(autoRetry.scheduleNext(threadId = 7L, messageId = 42L, isMms = false))
             val alarm1 = retryAlarms().single()
-            assertTrue(alarm1.triggerAtTime >= first + 60_000L)
-            val intent1 = shadowOf(alarm1.operation).savedIntent
+            assertTrue(alarm1.triggerAtMs >= first + 60_000L)
+            val intent1 = shadowOf(alarm1.operationIntent()).savedIntent
             assertEquals(7L, intent1.getLongExtra(AutoRetryReceiver.EXTRA_THREAD_ID, -1L))
             assertEquals(42L, intent1.getLongExtra(AutoRetryReceiver.EXTRA_MESSAGE_ID, -1L))
             assertFalse(intent1.getBooleanExtra(AutoRetryReceiver.EXTRA_IS_MMS, true))
@@ -46,13 +50,13 @@ class FailedSendAutoRetryTest {
             val second = System.currentTimeMillis()
             assertTrue(autoRetry.scheduleNext(threadId = 7L, messageId = 42L, isMms = false))
             val alarm2 = retryAlarms().single()
-            assertTrue(alarm2.triggerAtTime >= second + 5 * 60_000L)
+            assertTrue(alarm2.triggerAtMs >= second + 5 * 60_000L)
             assertEquals(2, store.attempts("sms-42"))
 
             val third = System.currentTimeMillis()
             assertTrue(autoRetry.scheduleNext(threadId = 7L, messageId = 42L, isMms = false))
             val alarm3 = retryAlarms().single()
-            assertTrue(alarm3.triggerAtTime >= third + 30 * 60_000L)
+            assertTrue(alarm3.triggerAtMs >= third + 30 * 60_000L)
             assertEquals(3, store.attempts("sms-42"))
 
             assertFalse(autoRetry.scheduleNext(threadId = 7L, messageId = 42L, isMms = false))
@@ -65,7 +69,7 @@ class FailedSendAutoRetryTest {
         runTest {
             assertTrue(autoRetry.scheduleNext(threadId = 7L, messageId = 42L, isMms = true))
             assertEquals(1, store.attempts("mms-42"))
-            val intent = shadowOf(retryAlarms().single().operation).savedIntent
+            val intent = shadowOf(retryAlarms().single().operationIntent()).savedIntent
             assertTrue(intent.getBooleanExtra(AutoRetryReceiver.EXTRA_IS_MMS, false))
 
             autoRetry.clear(messageId = 42L, isMms = true)

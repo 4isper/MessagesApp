@@ -10,6 +10,7 @@ import com.m4isper.messagesapp.data.sms.SmsColumns
 import com.m4isper.messagesapp.data.sms.SmsUris
 import com.m4isper.messagesapp.domain.model.MmsQuality
 import com.m4isper.messagesapp.domain.model.PhotoCompressionResult
+import com.m4isper.messagesapp.domain.util.ignoreFailure
 import java.io.ByteArrayOutputStream
 import java.nio.ByteBuffer
 import kotlin.math.roundToInt
@@ -90,7 +91,7 @@ internal class MmsPhotoCompressor(
     /** id MMS старше порога: дата в провайдере хранится в секундах эпохи. */
     private fun oldMmsIds(cutoffMillis: Long): Set<Long> {
         val ids = mutableSetOf<Long>()
-        runCatching {
+        ignoreFailure {
             resolver.query(SmsUris.MMS, arrayOf(SmsColumns.ID, COLUMN_DATE), null, null, null)?.use { cursor ->
                 while (cursor.moveToNext()) {
                     val dateSeconds = cursor.getLong(1)
@@ -149,7 +150,7 @@ internal class MmsPhotoCompressor(
             created != null &&
                 runCatching { resolver.delete(ContentUris.withAppendedId(SmsUris.MMS_PART, part.id), null, null) }
                     .getOrDefault(0) > 0
-        if (!replaced && created != null) runCatching { resolver.delete(created, null, null) }
+        if (!replaced && created != null) ignoreFailure { resolver.delete(created, null, null) }
         return replaced
     }
 
@@ -169,7 +170,7 @@ internal class MmsPhotoCompressor(
             runCatching {
                 resolver.openOutputStream(newUri)?.use { output -> output.write(bytes) } != null
             }.getOrDefault(false)
-        if (!written) runCatching { resolver.delete(newUri, null, null) }
+        if (!written) ignoreFailure { resolver.delete(newUri, null, null) }
         return newUri.takeIf { written }
     }
 
@@ -184,7 +185,7 @@ internal class MmsPhotoCompressor(
         projection: Array<String>,
         onCursor: (android.database.Cursor) -> Unit,
     ) {
-        runCatching { resolver.query(uri, projection, null, null, null)?.use(onCursor) }
+        ignoreFailure { resolver.query(uri, projection, null, null, null)?.use(onCursor) }
     }
 
     private companion object {

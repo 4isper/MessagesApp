@@ -14,6 +14,7 @@ import com.m4isper.messagesapp.data.sms.mergeSubjectAndText
 import com.m4isper.messagesapp.domain.model.BackupAttachment
 import com.m4isper.messagesapp.domain.model.BackupMessage
 import com.m4isper.messagesapp.domain.model.MmsPartData
+import com.m4isper.messagesapp.domain.util.ignoreFailure
 
 /**
  * Восстанавливает MMS из локального JSON-бэкапа: строка `mms` в нужной папке
@@ -72,7 +73,7 @@ internal class MmsBackupImporter(
             val outcome = writeParts(mmsId, message, parts)
             if (outcome.isFailure) {
                 Log.w(TAG, "Importing MMS $mmsId failed", outcome.exceptionOrNull())
-                runCatching { writer.deleteMessage(mmsId) }
+                ignoreFailure { writer.deleteMessage(mmsId) }
             }
             outcome.isSuccess
         }

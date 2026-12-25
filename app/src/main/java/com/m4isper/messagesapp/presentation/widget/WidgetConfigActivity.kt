@@ -13,6 +13,7 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.lifecycleScope
 import com.m4isper.messagesapp.MessagesApplication
 import com.m4isper.messagesapp.domain.model.AppSettings
+import com.m4isper.messagesapp.domain.util.ignoreFailure
 import com.m4isper.messagesapp.presentation.settings.withAppLanguage
 import com.m4isper.messagesapp.ui.theme.MessagesAppTheme
 import kotlinx.coroutines.launch
@@ -56,7 +57,7 @@ class WidgetConfigActivity : ComponentActivity() {
     ) {
         WidgetConfig.setPinnedThreadId(this, appWidgetId, threadId)
         lifecycleScope.launch {
-            runCatching {
+            ignoreFailure {
                 val manager = GlanceAppWidgetManager(this@WidgetConfigActivity)
                 MessagesGlanceWidget().update(this@WidgetConfigActivity, manager.getGlanceIdBy(appWidgetId))
             }

@@ -3,6 +3,7 @@ package com.m4isper.messagesapp.presentation.chat
 import android.app.AlarmManager
 import com.m4isper.messagesapp.domain.model.ScheduledAttachment
 import com.m4isper.messagesapp.domain.model.ScheduledMessage
+import com.m4isper.messagesapp.testing.operationIntent
 import org.junit.Assert.assertEquals
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -34,7 +35,7 @@ class ScheduledMmsAlarmTest {
         scheduler.schedule(message)
 
         val alarm = shadowOf(alarmManager).scheduledAlarms.single()
-        val intent = shadowOf(alarm.operation).savedIntent
+        val intent = shadowOf(alarm.operationIntent()).savedIntent
         assertEquals(ScheduledSendReceiver.ACTION_SEND_SCHEDULED, intent.action)
         assertEquals("Тема", intent.getStringExtra(ScheduledSendReceiver.EXTRA_SUBJECT))
         val decoded = ScheduledMmsExtras.decode(intent.getStringArrayListExtra(ScheduledSendReceiver.EXTRA_ATTACHMENTS))
@@ -53,7 +54,7 @@ class ScheduledMmsAlarmTest {
 
         scheduler.schedule(message)
 
-        val intent = shadowOf(shadowOf(alarmManager).scheduledAlarms.single().operation).savedIntent
+        val intent = shadowOf(shadowOf(alarmManager).scheduledAlarms.single().operationIntent()).savedIntent
         assertEquals(null, intent.getStringExtra(ScheduledSendReceiver.EXTRA_SUBJECT))
         assertEquals(null, intent.getStringArrayListExtra(ScheduledSendReceiver.EXTRA_ATTACHMENTS))
         assertEquals(emptyList<ScheduledAttachment>(), ScheduledMmsExtras.decode(listOf("broken", "a\tb\tc\td")))

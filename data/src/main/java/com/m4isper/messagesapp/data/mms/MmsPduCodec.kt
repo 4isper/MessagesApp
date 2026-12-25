@@ -170,7 +170,7 @@ class MmsPduCodec {
         )
 
     private fun addressesOf(values: Array<EncodedStringValue>?): List<String> =
-        values.orEmpty().mapNotNull { value -> value?.string?.trim()?.takeIf { it.isNotEmpty() } }
+        values.orEmpty().mapNotNull { value -> value.string?.trim()?.takeIf { it.isNotEmpty() } }
 
     private fun partsOf(body: PduBody?): List<MmsPartData> {
         if (body == null) return emptyList()

@@ -61,7 +61,7 @@ class ScheduledSendReceiverTest {
             waitUntil { scheduledAlarms().isNotEmpty() }
 
             val alarms = scheduledAlarms()
-            assertTrue(alarms.single().triggerAtTime >= before + ScheduledSendAlarmScheduler.RETRY_DELAY_MS)
+            assertTrue(alarms.single().triggerAtMs >= before + ScheduledSendAlarmScheduler.RETRY_DELAY_MS)
             val stored = SharedPrefsScheduledStore(context).observeScheduledMessages().first()
             assertTrue(stored.any { it.id == message.id })
         }

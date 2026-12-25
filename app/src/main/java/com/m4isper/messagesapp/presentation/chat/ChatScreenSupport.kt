@@ -39,6 +39,7 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.LifecycleResumeEffect
 import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.domain.model.Message
+import com.m4isper.messagesapp.domain.util.ignoreFailure
 import com.m4isper.messagesapp.presentation.common.Loadable
 import com.m4isper.messagesapp.presentation.incoming.IncomingSmsNotifier
 import com.m4isper.messagesapp.presentation.incoming.VisibleChat
@@ -111,7 +112,7 @@ internal fun shareMessage(
         Intent(Intent.ACTION_SEND)
             .setType("text/plain")
             .putExtra(Intent.EXTRA_TEXT, body)
-    runCatching { context.startActivity(Intent.createChooser(send, context.getString(R.string.action_share))) }
+    ignoreFailure { context.startActivity(Intent.createChooser(send, context.getString(R.string.action_share))) }
 }
 
 /**

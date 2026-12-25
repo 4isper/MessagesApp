@@ -3,6 +3,7 @@ package com.m4isper.messagesapp.presentation.scheduled
 import android.content.Context
 import com.m4isper.messagesapp.domain.model.MmsAttachmentDraft
 import com.m4isper.messagesapp.domain.model.ScheduledAttachment
+import com.m4isper.messagesapp.domain.util.ignoreFailure
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.Inject
 import dev.zacsweers.metro.SingleIn
@@ -134,7 +135,7 @@ class ScheduledAttachmentFiles(
 }
 
 private fun Context.deleteDir(dir: File) {
-    runCatching {
+    ignoreFailure {
         val root = File(applicationContext.filesDir, "scheduled_mms").canonicalPath
         if (dir.canonicalPath.startsWith(root)) dir.deleteRecursively()
     }

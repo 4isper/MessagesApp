@@ -124,6 +124,7 @@ import com.m4isper.messagesapp.domain.model.MmsAttachmentDraft
 import com.m4isper.messagesapp.domain.model.ScheduledMessage
 import com.m4isper.messagesapp.domain.model.SendFailureReason
 import com.m4isper.messagesapp.domain.model.SimInfo
+import com.m4isper.messagesapp.domain.util.ignoreFailure
 import com.m4isper.messagesapp.presentation.chat.components.MessageBubble
 import com.m4isper.messagesapp.presentation.chat.components.MessageComposer
 import com.m4isper.messagesapp.presentation.chat.components.ReplyPreview
@@ -380,7 +381,7 @@ fun ChatScreen(
         hasMessages = messages != null,
         onMarkRead = viewModel::markRead,
         onAutoFocus = {
-            runCatching { inputFocusRequester.requestFocus() }
+            ignoreFailure { inputFocusRequester.requestFocus() }
             keyboard?.show()
         },
     )
@@ -799,7 +800,7 @@ fun ChatScreen(
                 attachmentSheetOpen = false
                 val file =
                     File(File(context.filesDir, MMS_DIR).apply { mkdirs() }, "photo_${System.currentTimeMillis()}.jpg")
-                runCatching {
+                ignoreFailure {
                     val uri =
                         FileProvider.getUriForFile(
                             context,
@@ -854,7 +855,7 @@ fun ChatScreen(
                         )
                         putExtra(RingtoneManager.EXTRA_RINGTONE_DEFAULT_URI, defaultUri)
                     }
-                runCatching { soundPicker.launch(intent) }
+                ignoreFailure { soundPicker.launch(intent) }
             },
             onResetSound = { viewModel.setChatSound(null) },
             onVibrationChange = viewModel::setChatVibration,

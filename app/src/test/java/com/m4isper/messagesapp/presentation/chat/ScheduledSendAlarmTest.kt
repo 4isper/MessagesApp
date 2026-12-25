@@ -4,6 +4,7 @@ import android.app.AlarmManager
 import android.content.Intent
 import com.m4isper.messagesapp.data.scheduled.SharedPrefsScheduledStore
 import com.m4isper.messagesapp.domain.model.ScheduledMessage
+import com.m4isper.messagesapp.testing.operationIntent
 import com.m4isper.messagesapp.testing.receiveWithResult
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertEquals
@@ -28,7 +29,7 @@ class ScheduledSendAlarmTest {
     /** Только будильники отложенных SMS: после перезагрузки приёмник ставит ещё и будильник очистки. */
     private fun sendAlarms(): List<ShadowAlarmManager.ScheduledAlarm> =
         scheduledAlarms().filter { alarm ->
-            shadowOf(alarm.operation).savedIntent?.action == ScheduledSendReceiver.ACTION_SEND_SCHEDULED
+            shadowOf(alarm.operationIntent()).savedIntent?.action == ScheduledSendReceiver.ACTION_SEND_SCHEDULED
         }
 
     @Test
@@ -47,9 +48,9 @@ class ScheduledSendAlarmTest {
         scheduler.schedule(message)
 
         val alarm = scheduledAlarms().single()
-        assertEquals(sendAt, alarm.triggerAtTime)
-        assertTrue(alarm.allowWhileIdle)
-        val intent = shadowOf(alarm.operation).savedIntent
+        assertEquals(sendAt, alarm.triggerAtMs)
+        assertTrue(alarm.isAllowWhileIdle)
+        val intent = shadowOf(alarm.operationIntent()).savedIntent
         assertEquals(ScheduledSendReceiver.ACTION_SEND_SCHEDULED, intent.action)
         assertEquals("scheduled-1", intent.getStringExtra(ScheduledSendReceiver.EXTRA_ID))
         assertEquals("+79990001122", intent.getStringExtra(ScheduledSendReceiver.EXTRA_ADDRESS))
@@ -76,7 +77,7 @@ class ScheduledSendAlarmTest {
         scheduler.scheduleRetry(message)
 
         val alarm = scheduledAlarms().single()
-        assertTrue(alarm.triggerAtTime >= before + ScheduledSendAlarmScheduler.RETRY_DELAY_MS)
+        assertTrue(alarm.triggerAtMs >= before + ScheduledSendAlarmScheduler.RETRY_DELAY_MS)
     }
 
     @Test
@@ -95,9 +96,9 @@ class ScheduledSendAlarmTest {
         }
         waitUntil { sendAlarms().isNotEmpty() }
 
-        val intent = shadowOf(sendAlarms().single().operation).savedIntent
+        val intent = shadowOf(sendAlarms().single().operationIntent()).savedIntent
         assertEquals("scheduled-boot", intent.getStringExtra(ScheduledSendReceiver.EXTRA_ID))
-        assertEquals(message.sendAtMillis, sendAlarms().single().triggerAtTime)
+        assertEquals(message.sendAtMillis, sendAlarms().single().triggerAtMs)
     }
 
     @Test

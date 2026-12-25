@@ -13,6 +13,7 @@ import com.m4isper.messagesapp.domain.model.MessageDirection
 import com.m4isper.messagesapp.domain.model.MessageStatus
 import com.m4isper.messagesapp.domain.model.SavedIncomingSms
 import com.m4isper.messagesapp.domain.model.isQuietAt
+import com.m4isper.messagesapp.domain.util.ignoreFailure
 import com.m4isper.messagesapp.presentation.widget.refreshWidgetsAndShortcuts
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -93,7 +94,7 @@ class SmsDeliverReceiver : BroadcastReceiver() {
                 graph.setSpamAddress(sms.address, spam = true)
             else -> {
                 showSavedConversation(application, sms)
-                runCatching { graph.forwardIncoming(sms.address, sms.body, sms.subscriptionId) }
+                ignoreFailure { graph.forwardIncoming(sms.address, sms.body, sms.subscriptionId) }
             }
         }
     }
@@ -111,7 +112,7 @@ class SmsDeliverReceiver : BroadcastReceiver() {
         // Открытую переписку не уведомляем: она уже на экране и будет прочитана.
         // Автоархивируемые по правилу сообщения тоже не будят и не получают автоответ.
         if (!chatOpen && !archiveByRule) {
-            runCatching { graph.autoReply(sms.threadId, sms.address, sms.body, sms.subscriptionId) }
+            ignoreFailure { graph.autoReply(sms.threadId, sms.address, sms.body, sms.subscriptionId) }
             if (settings.notificationsEnabled) notifyAbout(application, sms, settings)
         }
     }

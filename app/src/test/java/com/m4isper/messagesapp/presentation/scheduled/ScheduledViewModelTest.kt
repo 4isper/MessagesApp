@@ -18,6 +18,7 @@ import com.m4isper.messagesapp.presentation.chat.ScheduledSendReceiver
 import com.m4isper.messagesapp.testing.FakeMmsAttachmentLoader
 import com.m4isper.messagesapp.testing.FakeSettingsStore
 import com.m4isper.messagesapp.testing.FakeSimRepository
+import com.m4isper.messagesapp.testing.operationIntent
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.Flow
@@ -88,7 +89,11 @@ class ScheduledViewModelTest {
     private fun sendAlarms() =
         shadowOf(alarmManager)
             .scheduledAlarms
-            .filter { shadowOf(it.operation).savedIntent?.action == ScheduledSendReceiver.ACTION_SEND_SCHEDULED }
+            .filter {
+                shadowOf(
+                    it.operationIntent(),
+                ).savedIntent?.action == ScheduledSendReceiver.ACTION_SEND_SCHEDULED
+            }
 
     @Test
     fun `update saves new text and time and moves the alarm`() =
@@ -113,7 +118,7 @@ class ScheduledViewModelTest {
             assertEquals("Новый текст", saved.body)
             assertEquals(newTime, saved.sendAtMillis)
             val alarm = sendAlarms().single()
-            assertEquals(newTime, alarm.triggerAtTime)
+            assertEquals(newTime, alarm.triggerAtMs)
         }
 
     @Test
@@ -167,7 +172,7 @@ class ScheduledViewModelTest {
                     .subscriptionId,
             )
             val alarm = sendAlarms().single()
-            val intent = shadowOf(alarm.operation).savedIntent
+            val intent = shadowOf(alarm.operationIntent()).savedIntent
             assertEquals(2, intent.getIntExtra(ScheduledSendReceiver.EXTRA_SUBSCRIPTION_ID, -1))
         }
 
@@ -201,7 +206,7 @@ class ScheduledViewModelTest {
             assertEquals("photo.jpg", attachment.fileName)
             assertEquals(2048L, attachment.sizeBytes)
             assertTrue(File(attachment.filePath).isFile)
-            val intent = shadowOf(sendAlarms().single().operation).savedIntent
+            val intent = shadowOf(sendAlarms().single().operationIntent()).savedIntent
             val decoded =
                 ScheduledMmsExtras.decode(
                     intent.getStringArrayListExtra(ScheduledSendReceiver.EXTRA_ATTACHMENTS),
@@ -262,7 +267,7 @@ class ScheduledViewModelTest {
             val saved = store.messages.value.single()
             assertTrue(saved.attachments.isEmpty())
             assertEquals("Тема", saved.subject)
-            val intent = shadowOf(sendAlarms().single().operation).savedIntent
+            val intent = shadowOf(sendAlarms().single().operationIntent()).savedIntent
             assertEquals(null, intent.getStringArrayListExtra(ScheduledSendReceiver.EXTRA_ATTACHMENTS))
         }
 }

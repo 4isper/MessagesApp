@@ -1,13 +1,17 @@
 package com.m4isper.messagesapp.presentation.ui
 
 import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.assertIsEnabled
 import androidx.compose.ui.test.assertIsNotEnabled
-import androidx.compose.ui.test.junit4.createComposeRule
+import androidx.compose.ui.test.junit4.v2.createComposeRule
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performTextInput
 import androidx.compose.ui.test.performTouchInput
 import androidx.compose.ui.test.swipeLeft
 import androidx.compose.ui.test.swipeRight
@@ -262,5 +266,28 @@ class ComposeKeyScenariosTest {
         assertEquals(1, next)
         assertEquals(1, prev)
         assertTrue(closed)
+    }
+
+    @Test
+    fun `chat search top bar propagates typed text to the query owner`() {
+        var query by mutableStateOf("")
+        compose.setContent {
+            MessagesAppTheme(dynamicColor = false) {
+                ChatSearchTopBar(
+                    query = query,
+                    onQueryChange = { query = it },
+                    matchesCount = 0,
+                    currentIndex = 0,
+                    onPrev = {},
+                    onNext = {},
+                    onClose = {},
+                )
+            }
+        }
+
+        compose.onNodeWithTag("chat_search_input").performTextInput("код")
+        compose.waitForIdle()
+
+        assertEquals("код", query)
     }
 }

@@ -155,7 +155,7 @@ private fun ZoomableAttachmentImage(
     var scale by remember(attachment.partId) { mutableFloatStateOf(1f) }
     var offset by remember(attachment.partId) { mutableStateOf(Offset.Zero) }
     val transformState =
-        rememberTransformableState { zoomChange, panChange, _ ->
+        rememberTransformableState { _, zoomChange, panChange, _ ->
             val nextScale = (scale * zoomChange).coerceIn(1f, MAX_ZOOM)
             scale = nextScale
             offset = if (nextScale > 1f) offset + panChange else Offset.Zero

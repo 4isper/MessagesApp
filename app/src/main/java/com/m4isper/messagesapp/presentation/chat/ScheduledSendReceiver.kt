@@ -11,6 +11,7 @@ import com.m4isper.messagesapp.domain.model.RepeatRule
 import com.m4isper.messagesapp.domain.model.ScheduledMessage
 import com.m4isper.messagesapp.domain.model.SendMessageResult
 import com.m4isper.messagesapp.domain.model.nextOccurrence
+import com.m4isper.messagesapp.domain.util.ignoreFailure
 import com.m4isper.messagesapp.presentation.scheduled.ScheduledAttachmentFiles
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -37,7 +38,7 @@ class ScheduledSendReceiver : BroadcastReceiver() {
             } catch (e: Exception) {
                 Log.e(TAG, "Scheduled send failed, will retry", e)
                 scheduledMessageOf(intent, id)?.let { message ->
-                    runCatching { ScheduledSendAlarmScheduler(application).scheduleRetry(message) }
+                    ignoreFailure { ScheduledSendAlarmScheduler(application).scheduleRetry(message) }
                 }
             } finally {
                 pendingResult.finish()

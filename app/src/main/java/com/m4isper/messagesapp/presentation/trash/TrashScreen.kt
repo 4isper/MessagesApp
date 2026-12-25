@@ -39,6 +39,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.domain.model.TrashEntry
+import com.m4isper.messagesapp.domain.util.ignoreFailure
 import com.m4isper.messagesapp.presentation.common.format.displayLabel
 import com.m4isper.messagesapp.presentation.common.format.formatMessageDateTime
 import com.m4isper.messagesapp.presentation.common.format.rememberTimePattern
@@ -161,7 +162,7 @@ fun TrashScreen(
             onConfirm = {
                 pendingClear = false
                 scope.launch {
-                    runCatching { viewModel.clearAll() }
+                    ignoreFailure { viewModel.clearAll() }
                     Toast.makeText(context, R.string.trash_cleared, Toast.LENGTH_SHORT).show()
                 }
             },
@@ -184,7 +185,7 @@ fun TrashScreen(
             onConfirm = {
                 pendingDelete = null
                 scope.launch {
-                    runCatching { viewModel.remove(entry.id) }
+                    ignoreFailure { viewModel.remove(entry.id) }
                     Toast.makeText(context, R.string.trash_removed, Toast.LENGTH_SHORT).show()
                 }
             },

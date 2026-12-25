@@ -7,6 +7,7 @@ import com.m4isper.messagesapp.domain.repository.ConversationRepository
 import com.m4isper.messagesapp.domain.repository.DraftStore
 import com.m4isper.messagesapp.domain.repository.SimChoiceStore
 import com.m4isper.messagesapp.domain.repository.TrashRepository
+import com.m4isper.messagesapp.domain.util.ignoreFailure
 import kotlinx.coroutines.flow.first
 
 /**
@@ -26,11 +27,11 @@ class PruneOrphanChatDataUseCase(
 ) {
     suspend operator fun invoke() {
         val keep = conversations.existingThreadIds() + trashThreadIds()
-        runCatching { flagsStore.prune(keep) }
-        runCatching { customizationStore.prune(keep) }
-        runCatching { draftStore.prune(keep) }
-        runCatching { simChoiceStore.prune(keep) }
-        runCatching { chatFolderStore?.prune(keep) }
+        ignoreFailure { flagsStore.prune(keep) }
+        ignoreFailure { customizationStore.prune(keep) }
+        ignoreFailure { draftStore.prune(keep) }
+        ignoreFailure { simChoiceStore.prune(keep) }
+        ignoreFailure { chatFolderStore?.prune(keep) }
     }
 
     private suspend fun trashThreadIds(): Set<Long> =

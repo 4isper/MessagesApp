@@ -4,6 +4,9 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.text.BasicTextField
+import androidx.compose.foundation.text.input.TextFieldLineLimits
+import androidx.compose.foundation.text.input.rememberTextFieldState
+import androidx.compose.foundation.text.input.setTextAndPlaceCursorAtEnd
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.Forward
 import androidx.compose.material.icons.filled.Close
@@ -19,6 +22,11 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberUpdatedState
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.platform.testTag
@@ -39,6 +47,25 @@ internal fun ChatSearchTopBar(
     onClose: () -> Unit,
 ) {
     val spacing = LocalSpacing.current
+    val textState = rememberTextFieldState(initialText = query)
+    val latestQuery = rememberUpdatedState(query)
+    val latestOnQueryChange = rememberUpdatedState(onQueryChange)
+    // Текст, который уже отправлен владельцу: запоздавший внешний query не должен
+    // затирать символы, набранные быстрее, чем пришло обновление состояния.
+    val lastReportedQuery = remember { mutableStateOf<String?>(null) }
+    LaunchedEffect(query) {
+        if (query != lastReportedQuery.value && textState.text.toString() != query) {
+            textState.setTextAndPlaceCursorAtEnd(query)
+        }
+    }
+    LaunchedEffect(textState) {
+        snapshotFlow { textState.text.toString() }.collect { text ->
+            if (text != latestQuery.value) {
+                lastReportedQuery.value = text
+                latestOnQueryChange.value(text)
+            }
+        }
+    }
     TopAppBar(
         navigationIcon = {
             IconButton(
@@ -53,15 +80,14 @@ internal fun ChatSearchTopBar(
         },
         title = {
             BasicTextField(
-                value = query,
-                onValueChange = onQueryChange,
-                singleLine = true,
+                state = textState,
+                lineLimits = TextFieldLineLimits.SingleLine,
                 textStyle = MaterialTheme.typography.bodyLarge.copy(color = MaterialTheme.colorScheme.onSurface),
                 cursorBrush = SolidColor(MaterialTheme.colorScheme.primary),
                 modifier = Modifier.fillMaxWidth().testTag("chat_search_input"),
-                decorationBox = { innerTextField ->
+                decorator = { innerTextField ->
                     Box {
-                        if (query.isEmpty()) {
+                        if (textState.text.isEmpty()) {
                             Text(
                                 text = stringResource(R.string.chat_search_placeholder),
                                 style = MaterialTheme.typography.bodyLarge,

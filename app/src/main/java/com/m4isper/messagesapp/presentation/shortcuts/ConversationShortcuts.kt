@@ -25,7 +25,6 @@ object ConversationShortcuts {
     const val SHARE_CATEGORY = "com.m4isper.messagesapp.category.SHARE_CHAT"
 
     private const val MAX_SHORTCUTS = 3
-    private const val SEND_MESSAGE_CAPABILITY = "actions.intent.SEND_MESSAGE"
     private const val SHORTCUT_ID_PREFIX = "chat_"
 
     fun shortcutId(threadId: Long): String = "$SHORTCUT_ID_PREFIX$threadId"
@@ -107,7 +106,6 @@ object ConversationShortcuts {
             .setIntent(intent)
             .setCategories(setOf(SHARE_CATEGORY))
             .setLongLived(true)
-            .addCapabilityBinding(SEND_MESSAGE_CAPABILITY)
             .build()
     }
 

@@ -5,6 +5,7 @@ import com.m4isper.messagesapp.domain.model.RepeatRule
 import com.m4isper.messagesapp.domain.model.ScheduledAttachment
 import com.m4isper.messagesapp.domain.model.ScheduledMessage
 import com.m4isper.messagesapp.domain.repository.ScheduledMessageStore
+import com.m4isper.messagesapp.domain.util.ignoreFailure
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.ContributesBinding
 import dev.zacsweers.metro.Inject
@@ -55,7 +56,7 @@ class SharedPrefsScheduledStore(
     }
 
     private fun deleteFile(path: String) {
-        runCatching {
+        ignoreFailure {
             val file = File(path)
             val root = File(context.applicationContext.filesDir, ATTACHMENTS_DIR).canonicalPath
             if (file.canonicalPath.startsWith(root)) {

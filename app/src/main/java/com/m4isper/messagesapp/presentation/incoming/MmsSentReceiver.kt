@@ -11,6 +11,7 @@ import com.m4isper.messagesapp.di.AppGraph
 import com.m4isper.messagesapp.domain.model.MmsSendContract
 import com.m4isper.messagesapp.domain.model.MmsSendOutcome
 import com.m4isper.messagesapp.domain.model.MmsSendRequest
+import com.m4isper.messagesapp.domain.util.ignoreFailure
 import com.m4isper.messagesapp.presentation.widget.refreshWidgetsAndShortcuts
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -73,7 +74,7 @@ class MmsSentReceiver : BroadcastReceiver() {
         when (graph.mmsSender.completeSend(request, resultCode, systemRowUri)) {
             MmsSendOutcome.SENT -> {
                 Log.i(TAG, "MMS ${request.requestId} sent")
-                runCatching { graph.failedSendAutoRetry.clear(request.mmsRowId, isMms = true) }
+                ignoreFailure { graph.failedSendAutoRetry.clear(request.mmsRowId, isMms = true) }
                 refreshWidgetsAndShortcuts(application)
             }
             MmsSendOutcome.RETRY -> {
@@ -107,7 +108,7 @@ class MmsSentReceiver : BroadcastReceiver() {
         graph: AppGraph,
         request: MmsSendRequest,
     ) {
-        runCatching { graph.failedSendAutoRetry.scheduleNext(request.threadId, request.mmsRowId, isMms = true) }
+        ignoreFailure { graph.failedSendAutoRetry.scheduleNext(request.threadId, request.mmsRowId, isMms = true) }
         notifyFailedIfNeeded(application, graph, request)
     }
 
