@@ -7,6 +7,8 @@ import android.content.Intent
 import android.graphics.Color
 import android.os.Build
 import android.os.Bundle
+import android.view.KeyEvent
+import android.view.Window
 import android.widget.Toast
 import androidx.activity.ComponentActivity
 import androidx.activity.SystemBarStyle
@@ -20,6 +22,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.SideEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -52,6 +55,8 @@ import com.m4isper.messagesapp.presentation.shortcuts.ConversationShortcuts
 import com.m4isper.messagesapp.presentation.widget.MessagesWidgetProvider
 import com.m4isper.messagesapp.presentation.widget.WidgetConversations
 import com.m4isper.messagesapp.presentation.widget.WidgetPreviews
+import com.m4isper.messagesapp.ui.components.KeyShortcutDispatcher
+import com.m4isper.messagesapp.ui.components.LocalKeyShortcutDispatcher
 import com.m4isper.messagesapp.ui.components.LocalSwipeActions
 import com.m4isper.messagesapp.ui.components.SwipeActions
 import com.m4isper.messagesapp.ui.theme.MessagesAppTheme
@@ -66,6 +71,10 @@ import kotlinx.coroutines.launch
 class MainActivity : ComponentActivity() {
     private var requestCounter = 0L
     private val startRequests = MutableStateFlow<StartRequest?>(null)
+    private val shortcutDispatcher = KeyShortcutDispatcher()
+
+    // Пока показан замок или настройки защиты ещё не прочитаны, горячие клавиши экранам не отдаём.
+    private var shortcutsLocked = true
 
     override fun attachBaseContext(newBase: Context) {
         // Язык может меняться и с системной страницы «Язык приложения» (Android 13+):
@@ -84,8 +93,14 @@ class MainActivity : ComponentActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        // Аппаратные сочетания клавиш (планшеты, DeX) перехватываем на уровне колбэка окна:
+        // это раньше фокуса Compose, но не требует переопределять dispatchKeyEvent
+        // из ограниченного ComponentActivity. Диалоги и листы — отдельные окна.
+        window.callback?.let { original ->
+            window.callback = ShortcutWindowCallback(original, shortcutDispatcher) { shortcutsLocked }
+        }
         if (savedInstanceState == null) {
-            handleCopyCode(intent)
+            handleCopyCode(this, intent)
             publishStartAction(intent)
         }
         syncWidgetsAndShortcuts()
@@ -123,7 +138,10 @@ class MainActivity : ComponentActivity() {
     @Composable
     private fun MainContent(graph: AppGraph) {
         val vmFactory = graph.metroViewModelFactory
-        CompositionLocalProvider(LocalMetroViewModelFactory provides vmFactory) {
+        CompositionLocalProvider(
+            LocalMetroViewModelFactory provides vmFactory,
+            LocalKeyShortcutDispatcher provides shortcutDispatcher,
+        ) {
             val startRequest by startRequests.collectAsStateWithLifecycle()
             val settings by graph.observeSettings().collectAsStateWithLifecycle(initialValue = AppSettings())
             val security by graph.observeSecurity().collectAsStateWithLifecycle(initialValue = null as AppSecurity?)
@@ -138,6 +156,7 @@ class MainActivity : ComponentActivity() {
             ) {
                 val currentSecurity = security
                 if (currentSecurity == null) {
+                    SideEffect { shortcutsLocked = true }
                     // Ждём настройки защиты, чтобы не мигнуть содержимым до замка.
                     Box(modifier = Modifier.fillMaxSize().background(MaterialTheme.colorScheme.surface))
                 } else {
@@ -160,6 +179,7 @@ class MainActivity : ComponentActivity() {
                             ),
                     ) {
                         val locked = currentSecurity.appLockEnabled && !unlocked
+                        SideEffect { shortcutsLocked = locked }
                         Box(modifier = Modifier.fillMaxSize()) {
                             // Навигация остаётся в композиции под замком: возврат из SAF-пикеров
                             // (экспорт, импорт, папка автобэкапа) не теряет экран и не отменяет
@@ -213,16 +233,8 @@ class MainActivity : ComponentActivity() {
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
         setIntent(intent)
-        handleCopyCode(intent)
+        handleCopyCode(this, intent)
         publishStartAction(intent)
-    }
-
-    /** Действие «Скопировать код» из уведомления: буфер доступен только активной активити. */
-    private fun handleCopyCode(intent: Intent?) {
-        val code = intent?.getStringExtra(IncomingSmsNotifier.EXTRA_COPY_CODE)?.takeIf { it.isNotBlank() } ?: return
-        intent.removeExtra(IncomingSmsNotifier.EXTRA_COPY_CODE)
-        getSystemService(ClipboardManager::class.java)?.setPrimaryClip(ClipData.newPlainText(null, code))
-        Toast.makeText(this, R.string.chat_copied, Toast.LENGTH_SHORT).show()
     }
 
     /** Виджет и ярлыки следуют за списком диалогов: входящие, прочтение, архив, блокировка, удаление. */
@@ -268,6 +280,30 @@ class MainActivity : ComponentActivity() {
         requestCounter += 1
         startRequests.value = StartRequest(id = requestCounter, action = startActionOf(intent))
     }
+}
+
+/**
+ * Прослойка колбэка окна: отдаёт аппаратные клавиши реестру горячих клавиш
+ * до фокуса Compose, а всё остальное (и всё под замком) — исходному колбэку.
+ */
+private class ShortcutWindowCallback(
+    private val delegate: Window.Callback,
+    private val dispatcher: KeyShortcutDispatcher,
+    private val shortcutsLocked: () -> Boolean,
+) : Window.Callback by delegate {
+    override fun dispatchKeyEvent(event: KeyEvent): Boolean =
+        if (!shortcutsLocked() && dispatcher.dispatch(event)) true else delegate.dispatchKeyEvent(event)
+}
+
+/** Действие «Скопировать код» из уведомления: буфер доступен только активной активити. */
+private fun handleCopyCode(
+    context: Context,
+    intent: Intent?,
+) {
+    val code = intent?.getStringExtra(IncomingSmsNotifier.EXTRA_COPY_CODE)?.takeIf { it.isNotBlank() } ?: return
+    intent.removeExtra(IncomingSmsNotifier.EXTRA_COPY_CODE)
+    context.getSystemService(ClipboardManager::class.java)?.setPrimaryClip(ClipData.newPlainText(null, code))
+    Toast.makeText(context, R.string.chat_copied, Toast.LENGTH_SHORT).show()
 }
 
 /** Удаляет файлы вложений отложенных MMS, на которые больше не ссылается расписание. */

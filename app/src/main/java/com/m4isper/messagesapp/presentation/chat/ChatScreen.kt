@@ -26,6 +26,7 @@ import androidx.compose.animation.fadeOut
 import androidx.compose.animation.scaleIn
 import androidx.compose.animation.scaleOut
 import androidx.compose.foundation.background
+import androidx.compose.foundation.focusable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
@@ -100,6 +101,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
+import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
@@ -151,6 +153,7 @@ import com.m4isper.messagesapp.ui.components.ConfirmDialog
 import com.m4isper.messagesapp.ui.components.EmptyState
 import com.m4isper.messagesapp.ui.components.ErrorState
 import com.m4isper.messagesapp.ui.components.HapticImpact
+import com.m4isper.messagesapp.ui.components.ScreenKeyShortcuts
 import com.m4isper.messagesapp.ui.components.performHapticFeedback
 import com.m4isper.messagesapp.ui.theme.LocalSpacing
 import com.m4isper.messagesapp.ui.theme.PillShape
@@ -214,7 +217,12 @@ fun ChatScreen(
     var selectionMode by remember { mutableStateOf(false) }
     var selectedKeys by remember { mutableStateOf<Set<String>>(emptySet()) }
     var pendingBatchDelete by remember { mutableStateOf<List<Message>?>(null) }
+    // Текстовое выделение в пузыре поднято из ленты: Esc снимает его раньше выхода из чата.
+    var selectingKey by remember(threadId) { mutableStateOf<String?>(null) }
+    // Фокус с клавиатуры внутри чата: на широком экране он решает, кому адресованы горячие клавиши.
+    var chatHasFocus by remember { mutableStateOf(false) }
     val inputFocusRequester = remember { FocusRequester() }
+    val chatRootFocusRequester = remember { FocusRequester() }
     val keyboard = LocalSoftwareKeyboardController.current
     var searchOpen by remember { mutableStateOf(false) }
     var searchQuery by remember { mutableStateOf("") }
@@ -324,6 +332,14 @@ fun ChatScreen(
             modifier = modifier,
         )
         return
+    }
+
+    // Открытый чат забирает клавиатурный фокус себе: на широком экране горячие
+    // клавиши адресуются открытой переписке, а не списку слева. Новый пустой чат
+    // позже перехватывает фокус в композер через ChatPresenceEffects, а пока открыт
+    // поиск, фокус держит его поле ввода.
+    LaunchedEffect(threadId, address, searchOpen) {
+        if (!searchOpen) ignoreFailure { chatRootFocusRequester.requestFocus() }
     }
 
     val messages = (uiState.content as? Loadable.Content)?.data
@@ -440,9 +456,50 @@ fun ChatScreen(
                 ?: stringResource(R.string.chat_sound_custom)
         } ?: stringResource(R.string.chat_sound_default)
     val soundPickerTitle = stringResource(R.string.chat_sound_pick)
+    val canSendByShortcut =
+        !uiState.isSending &&
+            !uiState.isAttaching &&
+            (uiState.draft.isNotBlank() || uiState.attachments.isNotEmpty() || uiState.subject.isNotBlank())
+
+    ScreenKeyShortcuts(
+        priority = CHAT_SHORTCUT_PRIORITY,
+        isFocused = { chatHasFocus },
+    ) { event ->
+        val action =
+            chatShortcutAction(
+                event = event,
+                searchOpen = searchOpen,
+                selectionMode = selectionMode,
+                textSelectionActive = selectingKey != null,
+            ) ?: return@ScreenKeyShortcuts false
+        when (action) {
+            ChatShortcutAction.SEND -> if (canSendByShortcut) viewModel.send()
+            ChatShortcutAction.OPEN_SEARCH -> searchOpen = true
+            ChatShortcutAction.CLOSE_SEARCH -> {
+                searchOpen = false
+                searchQuery = ""
+            }
+            ChatShortcutAction.CLEAR_SELECTION -> {
+                clearBatchSelection()
+                ignoreFailure { chatRootFocusRequester.requestFocus() }
+            }
+            ChatShortcutAction.EXIT_TEXT_SELECTION -> {
+                selectingKey = null
+                ignoreFailure { chatRootFocusRequester.requestFocus() }
+            }
+            ChatShortcutAction.BACK -> onBack()
+        }
+        true
+    }
 
     Scaffold(
-        modifier = modifier.fillMaxSize().chatDropTarget(dropTarget),
+        modifier =
+            modifier
+                .fillMaxSize()
+                .onFocusChanged { chatHasFocus = it.hasFocus }
+                .focusRequester(chatRootFocusRequester)
+                .focusable()
+                .chatDropTarget(dropTarget),
         topBar = {
             if (selectionMode) {
                 ChatSelectionTopBar(
@@ -689,6 +746,8 @@ fun ChatScreen(
                                 onToggleSelected = { key ->
                                     selectedKeys = if (key in selectedKeys) selectedKeys - key else selectedKeys + key
                                 },
+                                selectingKey = selectingKey,
+                                onSelectingKeyChange = { selectingKey = it },
                                 onRefresh = viewModel::refresh,
                                 onRetry = viewModel::retry,
                                 onCopy = onCopy,
@@ -1084,6 +1143,8 @@ private fun ChatContent(
     batchSelectionMode: Boolean,
     selectedKeys: Set<String>,
     onToggleSelected: (String) -> Unit,
+    selectingKey: String?,
+    onSelectingKeyChange: (String?) -> Unit,
     onRefresh: () -> Unit,
     onRetry: (Message) -> Unit,
     onCopy: (Message) -> Unit,
@@ -1129,6 +1190,8 @@ private fun ChatContent(
                 batchSelectionMode = batchSelectionMode,
                 selectedKeys = selectedKeys,
                 onToggleSelected = onToggleSelected,
+                selectingKey = selectingKey,
+                onSelectingKeyChange = onSelectingKeyChange,
                 onRetry = onRetry,
                 onCopy = onCopy,
                 onCopyOtp = onCopyOtp,
@@ -1716,6 +1779,8 @@ private fun ChatTimelineList(
     batchSelectionMode: Boolean,
     selectedKeys: Set<String>,
     onToggleSelected: (String) -> Unit,
+    selectingKey: String?,
+    onSelectingKeyChange: (String?) -> Unit,
     onRetry: (Message) -> Unit,
     onCopy: (Message) -> Unit,
     onCopyOtp: (String) -> Unit,
@@ -1750,7 +1815,6 @@ private fun ChatTimelineList(
     var initialScrollDone by remember(threadId) { mutableStateOf(false) }
     var previousCount by remember(threadId) { mutableStateOf(0) }
     var unseenNew by remember(threadId) { mutableStateOf(false) }
-    var selectingKey by remember(threadId) { mutableStateOf<String?>(null) }
     var pendingAnchorKey by remember(threadId) { mutableStateOf<String?>(null) }
     var pendingAnchorOffset by remember(threadId) { mutableStateOf(0) }
     var pendingUnreadJump by remember(threadId) { mutableStateOf(false) }
@@ -1861,7 +1925,7 @@ private fun ChatTimelineList(
             if (atEnd) unseenNew = false
         }
     }
-    BackHandler(enabled = selectingKey != null) { selectingKey = null }
+    BackHandler(enabled = selectingKey != null) { onSelectingKeyChange(null) }
     val hasOlder = visibleMessages.size < messages.size
 
     Box(modifier = Modifier.fillMaxSize()) {
@@ -1912,8 +1976,8 @@ private fun ChatTimelineList(
                                 showSender = showGroupSenders,
                                 selecting = selectingKey == key,
                                 hasSelection = selectingKey != null,
-                                onSelect = { selectingKey = key },
-                                onExitSelection = { selectingKey = null },
+                                onSelect = { onSelectingKeyChange(key) },
+                                onExitSelection = { onSelectingKeyChange(null) },
                                 onRetry = { onRetry(message) },
                                 onCopy = { onCopy(message) },
                                 onShare = { onShare(message) },

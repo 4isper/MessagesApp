@@ -24,10 +24,13 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.focus.FocusRequester
+import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.m4isper.messagesapp.R
+import com.m4isper.messagesapp.domain.util.ignoreFailure
 import com.m4isper.messagesapp.ui.theme.BrandIcon
 import com.m4isper.messagesapp.ui.theme.BrandIcons
 import com.m4isper.messagesapp.ui.theme.LocalSpacing
@@ -37,6 +40,8 @@ import kotlinx.coroutines.flow.drop
  * Поле поиска в стиле M3 SearchBar: свёрнуто — однострочная поверхность,
  * в фокусе — режим поиска со стрелкой назад, которая закрывает поиск.
  * [trailing] — дополнительные иконки в правой части (действия панели).
+ * [focusRequest] — увеличение счётчика ставит фокус в поле: так поиск открывают
+ * горячие клавиши, когда поле раскрылось без касания.
  */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -47,14 +52,23 @@ internal fun AppSearchField(
     onExpandedChange: (Boolean) -> Unit,
     onClose: () -> Unit,
     modifier: Modifier = Modifier,
+    focusRequest: Int = 0,
     trailing: @Composable () -> Unit = {},
 ) {
     val spacing = LocalSpacing.current
     val textFieldState = remember { TextFieldState(query) }
     val searchBarState = rememberSearchBarState()
+    val inputFocusRequester = remember { FocusRequester() }
 
     LaunchedEffect(expanded) {
         if (expanded) searchBarState.animateToExpanded() else searchBarState.animateToCollapsed()
+    }
+
+    LaunchedEffect(focusRequest) {
+        if (focusRequest > 0) {
+            searchBarState.animateToExpanded()
+            ignoreFailure { inputFocusRequester.requestFocus() }
+        }
     }
 
     // Поле само раскрывается на фокус, клик и набор текста (контракт M3) —
@@ -132,6 +146,7 @@ internal fun AppSearchField(
             modifier =
                 Modifier
                     .fillMaxWidth()
+                    .focusRequester(inputFocusRequester)
                     .testTag("search_field"),
         )
     }

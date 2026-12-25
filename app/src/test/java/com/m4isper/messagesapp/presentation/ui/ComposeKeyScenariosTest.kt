@@ -6,6 +6,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.assertIsEnabled
+import androidx.compose.ui.test.assertIsFocused
 import androidx.compose.ui.test.assertIsNotEnabled
 import androidx.compose.ui.test.junit4.v2.createComposeRule
 import androidx.compose.ui.test.onNodeWithTag
@@ -289,6 +290,26 @@ class ComposeKeyScenariosTest {
         compose.waitForIdle()
 
         assertEquals("код", query)
+    }
+
+    @Test
+    fun `chat search top bar focuses its input as soon as it appears`() {
+        compose.setContent {
+            MessagesAppTheme(dynamicColor = false) {
+                ChatSearchTopBar(
+                    query = "",
+                    onQueryChange = {},
+                    matchesCount = 0,
+                    currentIndex = 0,
+                    onPrev = {},
+                    onNext = {},
+                    onClose = {},
+                )
+            }
+        }
+        compose.waitForIdle()
+
+        compose.onNodeWithTag("chat_search_input").assertIsFocused()
     }
 
     @Test

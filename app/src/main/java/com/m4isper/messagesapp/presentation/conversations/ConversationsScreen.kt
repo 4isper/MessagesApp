@@ -44,6 +44,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
+import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.ui.input.nestedscroll.nestedScroll
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
@@ -83,6 +84,7 @@ import com.m4isper.messagesapp.ui.components.EmptyState
 import com.m4isper.messagesapp.ui.components.ErrorState
 import com.m4isper.messagesapp.ui.components.HapticImpact
 import com.m4isper.messagesapp.ui.components.ListSkeleton
+import com.m4isper.messagesapp.ui.components.ScreenKeyShortcuts
 import com.m4isper.messagesapp.ui.components.performHapticFeedback
 import com.m4isper.messagesapp.ui.theme.LocalSpacing
 import com.m4isper.messagesapp.ui.theme.PillShape
@@ -511,6 +513,10 @@ private fun ConversationsScaffold(
     var selectionMode by remember { mutableStateOf(false) }
     var selectedIds by remember { mutableStateOf<Set<Long>>(emptySet()) }
     var pendingBatchDelete by remember { mutableStateOf<Set<Long>?>(null) }
+    // Растёт при открытии поиска с клавиатуры (Ctrl+F): поле получает фокус без касания.
+    var searchFocusRequest by remember { mutableStateOf(0) }
+    // Фокус с клавиатуры внутри списка: на широком экране он решает, кому адресованы горячие клавиши.
+    var rootHasFocus by remember { mutableStateOf(false) }
     val clearSelection = {
         selectionMode = false
         selectedIds = emptySet()
@@ -519,10 +525,37 @@ private fun ConversationsScaffold(
         remember(uiState.content) {
             (uiState.content as? Loadable.Content)?.data?.unreadThreadIds().orEmpty()
         }
+    ScreenKeyShortcuts(
+        priority = CONVERSATIONS_SHORTCUT_PRIORITY,
+        isFocused = { rootHasFocus },
+    ) { event ->
+        val action = conversationsShortcutAction(event, searchMode, selectionMode) ?: return@ScreenKeyShortcuts false
+        when (action) {
+            ConversationsShortcutAction.OPEN_SEARCH -> {
+                if (selectionMode) clearSelection()
+                searchFocusRequest += 1
+                onSearchOpen()
+            }
+            ConversationsShortcutAction.NEW_MESSAGE -> {
+                if (selectionMode) clearSelection()
+                onNewMessageClick()
+            }
+            ConversationsShortcutAction.CLOSE_SEARCH -> {
+                onSearchClose()
+                ignoreFailure { initialFocus.requestFocus() }
+            }
+            ConversationsShortcutAction.CLEAR_SELECTION -> {
+                clearSelection()
+                ignoreFailure { initialFocus.requestFocus() }
+            }
+        }
+        true
+    }
     Scaffold(
         modifier =
             modifier
                 .fillMaxSize()
+                .onFocusChanged { rootHasFocus = it.hasFocus }
                 .focusRequester(initialFocus)
                 .focusable(),
         topBar = {
@@ -585,6 +618,7 @@ private fun ConversationsScaffold(
                     },
                     onMarkAllRead = { onMarkAllRead(unreadIds) },
                     canMarkAllRead = unreadIds.isNotEmpty(),
+                    searchFocusRequest = searchFocusRequest,
                     collapse = headerCollapse,
                 )
             }

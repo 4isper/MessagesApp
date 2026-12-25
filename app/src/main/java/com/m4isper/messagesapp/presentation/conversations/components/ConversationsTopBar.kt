@@ -58,6 +58,7 @@ internal fun ConversationsTopBar(
     onSelectChats: () -> Unit = {},
     onMarkAllRead: () -> Unit = {},
     canMarkAllRead: Boolean = false,
+    searchFocusRequest: Int = 0,
     collapse: HeaderCollapseState,
     modifier: Modifier = Modifier,
 ) {
@@ -79,6 +80,7 @@ internal fun ConversationsTopBar(
             onQueryChange = onSearchQueryChange,
             onExpandedChange = { shouldOpen -> if (shouldOpen) onSearchOpen() },
             onClose = onSearchClose,
+            focusRequest = searchFocusRequest,
             // Поле несёт свой тег "search_field"; строка — отдельный семантический узел.
             trailing = {
                 if (!isSearchMode) {

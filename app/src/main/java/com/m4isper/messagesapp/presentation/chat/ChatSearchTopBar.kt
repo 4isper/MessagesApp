@@ -28,11 +28,14 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.focus.FocusRequester
+import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextOverflow
 import com.m4isper.messagesapp.R
+import com.m4isper.messagesapp.domain.util.ignoreFailure
 import com.m4isper.messagesapp.ui.theme.LocalSpacing
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -48,6 +51,11 @@ internal fun ChatSearchTopBar(
 ) {
     val spacing = LocalSpacing.current
     val textState = rememberTextFieldState(initialText = query)
+    val inputFocusRequester = remember { FocusRequester() }
+    // Панель поиска появляется уже готовой к вводу — и по нажатию иконки, и по Ctrl+F.
+    LaunchedEffect(Unit) {
+        ignoreFailure { inputFocusRequester.requestFocus() }
+    }
     val latestQuery = rememberUpdatedState(query)
     val latestOnQueryChange = rememberUpdatedState(onQueryChange)
     // Текст, который уже отправлен владельцу: запоздавший внешний query не должен
@@ -84,7 +92,11 @@ internal fun ChatSearchTopBar(
                 lineLimits = TextFieldLineLimits.SingleLine,
                 textStyle = MaterialTheme.typography.bodyLarge.copy(color = MaterialTheme.colorScheme.onSurface),
                 cursorBrush = SolidColor(MaterialTheme.colorScheme.primary),
-                modifier = Modifier.fillMaxWidth().testTag("chat_search_input"),
+                modifier =
+                    Modifier
+                        .fillMaxWidth()
+                        .focusRequester(inputFocusRequester)
+                        .testTag("chat_search_input"),
                 decorator = { innerTextField ->
                     Box {
                         if (textState.text.isEmpty()) {
