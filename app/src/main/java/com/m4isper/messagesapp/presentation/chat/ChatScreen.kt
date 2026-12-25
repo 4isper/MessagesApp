@@ -9,6 +9,7 @@ import android.media.RingtoneManager
 import android.net.Uri
 import android.os.Build
 import android.os.SystemClock
+import android.provider.ContactsContract
 import android.widget.Toast
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
@@ -227,6 +228,22 @@ fun ChatScreen(
     val filePicker =
         rememberLauncherForActivityResult(ActivityResultContracts.OpenMultipleDocuments()) { uris ->
             viewModel.addAttachments(uris.map { uri -> uri.toString() })
+        }
+    // Системный выбор телефона контакта: URI строки Data превращается во вложение vCard.
+    val contactPicker =
+        rememberLauncherForActivityResult(ActivityResultContracts.StartActivityForResult()) { result ->
+            val picked = result.data?.data
+            if (result.resultCode == Activity.RESULT_OK && picked != null) {
+                viewModel.addContactVCard(picked.toString())
+            }
+        }
+    val contactsPermission =
+        rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
+            if (granted) {
+                ignoreFailure { contactPicker.launch(contactPickIntent()) }
+            } else {
+                Toast.makeText(context, R.string.chat_attach_contact_denied, Toast.LENGTH_SHORT).show()
+            }
         }
     val soundPicker =
         rememberLauncherForActivityResult(ActivityResultContracts.StartActivityForResult()) { result ->
@@ -818,6 +835,14 @@ fun ChatScreen(
                     startRecording()
                 } else {
                     recordPermission.launch(Manifest.permission.RECORD_AUDIO)
+                }
+            },
+            onContact = {
+                attachmentSheetOpen = false
+                if (hasPermission(context, Manifest.permission.READ_CONTACTS)) {
+                    ignoreFailure { contactPicker.launch(contactPickIntent()) }
+                } else {
+                    contactsPermission.launch(Manifest.permission.READ_CONTACTS)
                 }
             },
             onFile = {
@@ -1936,6 +1961,9 @@ private fun DayHeader(text: String) {
         }
     }
 }
+
+/** Системный список телефонов: выбранный контакт вернётся URI строки Data. */
+private fun contactPickIntent(): Intent = Intent(Intent.ACTION_PICK, ContactsContract.CommonDataKinds.Phone.CONTENT_URI)
 
 private const val PAGE_SIZE = 60
 private const val MMS_DIR = "mms"

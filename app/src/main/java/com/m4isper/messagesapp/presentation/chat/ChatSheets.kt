@@ -16,6 +16,7 @@ import androidx.compose.material.icons.filled.AttachFile
 import androidx.compose.material.icons.filled.Image
 import androidx.compose.material.icons.filled.Mic
 import androidx.compose.material.icons.filled.Notifications
+import androidx.compose.material.icons.filled.Person
 import androidx.compose.material.icons.filled.PhotoCamera
 import androidx.compose.material.icons.filled.Quickreply
 import androidx.compose.material.icons.filled.Vibration
@@ -56,6 +57,7 @@ fun AttachmentSheet(
     onPhoto: () -> Unit,
     onCamera: () -> Unit,
     onVoice: () -> Unit,
+    onContact: () -> Unit,
     onFile: () -> Unit,
     onSubject: () -> Unit,
     onDismiss: () -> Unit,
@@ -87,6 +89,12 @@ fun AttachmentSheet(
                 icon = Icons.Filled.Mic,
                 testTag = "attach_voice",
                 onClick = onVoice,
+            )
+            AttachmentOption(
+                label = stringResource(R.string.chat_attach_contact),
+                icon = Icons.Filled.Person,
+                testTag = "attach_contact",
+                onClick = onContact,
             )
             AttachmentOption(
                 label = stringResource(R.string.chat_attach_file),

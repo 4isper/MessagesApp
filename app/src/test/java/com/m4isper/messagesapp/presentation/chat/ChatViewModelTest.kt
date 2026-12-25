@@ -2,6 +2,8 @@ package com.m4isper.messagesapp.presentation.chat
 
 import com.m4isper.messagesapp.domain.mms.MmsLimits
 import com.m4isper.messagesapp.domain.model.AppSecurity
+import com.m4isper.messagesapp.domain.model.ContactCard
+import com.m4isper.messagesapp.domain.model.ContactPhone
 import com.m4isper.messagesapp.domain.model.Message
 import com.m4isper.messagesapp.domain.model.MessageDirection
 import com.m4isper.messagesapp.domain.model.MessageStatus
@@ -11,6 +13,7 @@ import com.m4isper.messagesapp.domain.model.SendFailureReason
 import com.m4isper.messagesapp.domain.model.SendMessageResult
 import com.m4isper.messagesapp.domain.security.hashPin
 import com.m4isper.messagesapp.domain.usecase.AddScheduledMessageUseCase
+import com.m4isper.messagesapp.domain.usecase.BuildContactVCardUseCase
 import com.m4isper.messagesapp.domain.usecase.CancelScheduledMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.ClearConversationSnoozeUseCase
 import com.m4isper.messagesapp.domain.usecase.ClearDraftUseCase
@@ -51,6 +54,7 @@ import com.m4isper.messagesapp.presentation.security.ChatLockSession
 import com.m4isper.messagesapp.presentation.snooze.SnoozeAlarmScheduler
 import com.m4isper.messagesapp.testing.FakeArchiveStore
 import com.m4isper.messagesapp.testing.FakeBlockStore
+import com.m4isper.messagesapp.testing.FakeContactCardRepository
 import com.m4isper.messagesapp.testing.FakeConversationRepository
 import com.m4isper.messagesapp.testing.FakeDraftStore
 import com.m4isper.messagesapp.testing.FakeFlagsStore
@@ -106,6 +110,7 @@ class ChatViewModelTest {
     private val settings = FakeSettingsStore()
     private val security = FakeSecurityStore()
     private val starred = FakeStarredStore()
+    private val contactCards = FakeContactCardRepository()
     private val lockSession = ChatLockSession()
 
     @Before
@@ -123,6 +128,7 @@ class ChatViewModelTest {
             observeMessages = ObserveMessagesUseCase(messages),
             sendMessageUseCase = SendMessageUseCase(sender, settings),
             sendMmsUseCase = SendMmsUseCase(mmsSender, settings),
+            buildContactVCard = BuildContactVCardUseCase(contactCards),
             loadMmsAttachment = LoadMmsAttachmentUseCase(attachmentLoader),
             retryMessageUseCase = RetryMessageUseCase(sender, mmsSender),
             deleteMessageUseCase = DeleteMessageUseCase(messages),
@@ -1023,5 +1029,49 @@ class ChatViewModelTest {
             advanceUntilIdle()
             assertNull(flags.state.value.autoReplyText(7L))
             assertEquals("", viewModel.uiState.value.chatAutoReplyText)
+        }
+
+    @Test
+    fun `picked contact is attached as a vcard draft`() =
+        runTest {
+            contactCards.cards["content://contacts/data/7"] =
+                ContactCard(displayName = "Анна", phones = listOf(ContactPhone("+79990001122", "CELL")))
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            viewModel.open(threadId = 7L, address = "+79990001122", title = "Анна", contactId = 1L)
+            advanceUntilIdle()
+
+            viewModel.addContactVCard("content://contacts/data/7")
+            advanceUntilIdle()
+
+            val attachment =
+                viewModel.uiState.value.attachments
+                    .single()
+            assertEquals("text/x-vcard", attachment.contentType)
+            assertEquals("Анна.vcf", attachment.fileName)
+            val text = attachment.data.toString(Charsets.UTF_8)
+            assertTrue(text, text.contains("FN:Анна"))
+            assertTrue(text, text.contains("TEL;TYPE=CELL:+79990001122"))
+        }
+
+    @Test
+    fun `unknown contact reports attachment failure`() =
+        runTest {
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            viewModel.open(threadId = 7L, address = "+79990001122", title = "Анна", contactId = 1L)
+            advanceUntilIdle()
+
+            viewModel.addContactVCard("content://contacts/data/404")
+            advanceUntilIdle()
+
+            assertTrue(
+                viewModel.uiState.value.attachments
+                    .isEmpty(),
+            )
+            assertEquals(
+                ChatEvent.AttachmentRejected(AttachmentRejectReason.FAILED),
+                viewModel.uiState.value.event,
+            )
         }
 }

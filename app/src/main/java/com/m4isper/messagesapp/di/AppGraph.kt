@@ -63,7 +63,8 @@ interface AppGraph :
     ArchiveRulesUseCaseProviders,
     MaintenanceUseCaseProviders,
     MmsUseCaseProviders,
-    SignatureUseCaseProviders {
+    SignatureUseCaseProviders,
+    ContactUseCaseProviders {
     /** Точки входа Android: приёмник входящих SMS сохраняет их в провайдер. */
     val incomingSmsHandler: IncomingSmsHandler
 

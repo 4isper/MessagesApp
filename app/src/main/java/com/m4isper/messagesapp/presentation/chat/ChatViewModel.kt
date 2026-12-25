@@ -23,6 +23,7 @@ import com.m4isper.messagesapp.domain.model.SimInfo
 import com.m4isper.messagesapp.domain.sim.resolveEffectiveSim
 import com.m4isper.messagesapp.domain.sim.resolveSimChoice
 import com.m4isper.messagesapp.domain.usecase.AddScheduledMessageUseCase
+import com.m4isper.messagesapp.domain.usecase.BuildContactVCardUseCase
 import com.m4isper.messagesapp.domain.usecase.CancelScheduledMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.ClearConversationSnoozeUseCase
 import com.m4isper.messagesapp.domain.usecase.ClearDraftUseCase
@@ -568,6 +569,7 @@ class ChatViewModel(
     private val observeMessages: ObserveMessagesUseCase,
     private val sendMessageUseCase: SendMessageUseCase,
     private val sendMmsUseCase: SendMmsUseCase,
+    private val buildContactVCard: BuildContactVCardUseCase,
     private val loadMmsAttachment: LoadMmsAttachmentUseCase,
     private val retryMessageUseCase: RetryMessageUseCase,
     private val deleteMessageUseCase: DeleteMessageUseCase,
@@ -940,6 +942,23 @@ class ChatViewModel(
         val opened = target.value
         viewModelScope.launch {
             val rejected = composerDraft.loadAttachments(uris) { target.value == opened }
+            if (rejected != null) event.value = ChatEvent.AttachmentRejected(rejected)
+        }
+    }
+
+    /** Читает контакт по URI из системного выбора и добавляет его vCard-вложением в черновик. */
+    fun addContactVCard(uri: String) {
+        val opened = target.value ?: return
+        if (composerDraft.isAttaching.value) return
+        viewModelScope.launch {
+            val attachment = buildContactVCard(uri)
+            if (target.value != opened) return@launch
+            val rejected =
+                if (attachment == null) {
+                    AttachmentRejectReason.FAILED
+                } else {
+                    composerDraft.addAttachment(attachment)
+                }
             if (rejected != null) event.value = ChatEvent.AttachmentRejected(rejected)
         }
     }

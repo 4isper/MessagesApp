@@ -96,6 +96,16 @@ internal class ChatComposerDraft(
         return if (fits) null else AttachmentRejectReason.TOO_LARGE
     }
 
+    /** Добавляет готовое вложение (например, vCard контакта), соблюдая лимиты MMS. */
+    fun addAttachment(attachment: MmsAttachmentDraft): AttachmentRejectReason? {
+        val current = attachments.value
+        if (current.size >= MmsLimits.MAX_ATTACHMENTS) return AttachmentRejectReason.TOO_MANY
+        val loaded = current.toMutableList()
+        val rejection = addIfFits(attachment, loaded)
+        if (rejection == null) attachments.value = loaded.toList()
+        return rejection
+    }
+
     fun clearAll() {
         draft.value = ""
         attachments.value = emptyList()

@@ -11,6 +11,7 @@ import com.m4isper.messagesapp.domain.model.AutoBackupSnapshot
 import com.m4isper.messagesapp.domain.model.BackupMessage
 import com.m4isper.messagesapp.domain.model.ChatFolders
 import com.m4isper.messagesapp.domain.model.ChatTextSize
+import com.m4isper.messagesapp.domain.model.ContactCard
 import com.m4isper.messagesapp.domain.model.ConversationCustomization
 import com.m4isper.messagesapp.domain.model.ConversationFlags
 import com.m4isper.messagesapp.domain.model.ConversationSummary
@@ -36,6 +37,7 @@ import com.m4isper.messagesapp.domain.repository.AutoBackupHistoryStore
 import com.m4isper.messagesapp.domain.repository.AutoBackupStorage
 import com.m4isper.messagesapp.domain.repository.BlockStore
 import com.m4isper.messagesapp.domain.repository.ChatFolderStore
+import com.m4isper.messagesapp.domain.repository.ContactCardRepository
 import com.m4isper.messagesapp.domain.repository.ConversationCustomizationStore
 import com.m4isper.messagesapp.domain.repository.ConversationFlagsStore
 import com.m4isper.messagesapp.domain.repository.ConversationRepository
@@ -879,4 +881,10 @@ class FakeSecurityStore : SecurityStore {
     override suspend fun setHideNotificationPreviews(enabled: Boolean) {
         state.value = state.value.copy(hideNotificationPreviews = enabled)
     }
+}
+
+class FakeContactCardRepository : ContactCardRepository {
+    val cards = mutableMapOf<String, ContactCard>()
+
+    override suspend fun load(contactUri: String): ContactCard? = cards[contactUri]
 }
