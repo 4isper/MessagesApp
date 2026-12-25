@@ -137,6 +137,49 @@ class SmsDeliverReceiverTest {
     }
 
     @Test
+    fun `contacts only auto-reply skips unknown sender`() {
+        enableAutoReply()
+        runBlocking { SharedPrefsSettingsStore(context).setAutoReplyContactsOnly(true) }
+
+        deliverIncoming("Привет")
+
+        waitUntil { shadowOf(manager).getNotification(threadId.toInt()) != null }
+        assertTrue(provider.insertsWithBody(reply).isEmpty())
+        assertEquals(1, provider.inserts.size)
+    }
+
+    @Test
+    fun `per-chat auto-reply text overrides the global reply`() {
+        enableAutoReply()
+        runBlocking { SharedPrefsConversationFlagsStore(context).setAutoReplyText(threadId, "Свой ответ") }
+
+        deliverIncoming("Привет")
+
+        waitUntil { provider.insertsWithBody("Свой ответ").isNotEmpty() }
+        assertTrue(provider.insertsWithBody(reply).isEmpty())
+    }
+
+    @Test
+    fun `quiet hours send pinned chat through the normal channel`() {
+        runBlocking {
+            val now = java.time.ZonedDateTime.now()
+            val start = now.hour * 60 + now.minute
+            SharedPrefsSettingsStore(context).apply {
+                setQuietHoursEnabled(true)
+                setQuietHoursStart(start)
+                setQuietHoursEnd((start + 2) % 1440)
+                setQuietHoursSkipImportant(true)
+            }
+            SharedPrefsConversationFlagsStore(context).setPinned(threadId, true)
+        }
+
+        deliverIncoming("Привет")
+
+        waitUntil { shadowOf(manager).getNotification(threadId.toInt()) != null }
+        assertEquals(IncomingSmsNotifier.CHANNEL_ID, notification().channelId)
+    }
+
+    @Test
     fun `per-chat hidden preview replaces notification content`() {
         runBlocking { SharedPrefsConversationFlagsStore(context).setHidePreview(threadId, hidden = true) }
 

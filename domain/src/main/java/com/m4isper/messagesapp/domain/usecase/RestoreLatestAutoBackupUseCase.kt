@@ -15,14 +15,20 @@ class RestoreLatestAutoBackupUseCase(
     private val storage: AutoBackupStorage,
     private val importBackup: ImportBackupUseCase,
 ) {
-    suspend operator fun invoke(password: String? = null): AutoBackupRestoreOutcome {
+    suspend operator fun invoke(
+        password: String? = null,
+        fileName: String? = null,
+    ): AutoBackupRestoreOutcome {
         val snapshot =
             settingsStore
                 .observeSettings()
                 .first()
                 .autoBackupFolderUri
                 .takeIf { folder -> folder.isNotBlank() }
-                ?.let { folder -> storage.readLatest(folder) }
+                ?.let { folder ->
+                    val chosen = fileName?.trim().orEmpty()
+                    if (chosen.isNotEmpty()) storage.read(folder, chosen) else storage.readLatest(folder)
+                }
         return if (snapshot == null) {
             AutoBackupRestoreOutcome.NoBackup
         } else {

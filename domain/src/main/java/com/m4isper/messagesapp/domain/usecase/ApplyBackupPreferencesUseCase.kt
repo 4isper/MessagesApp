@@ -65,12 +65,17 @@ class ApplyBackupPreferencesUseCase(
         store.setQuietHoursEnabled(preferences.quietHoursEnabled)
         store.setQuietHoursStart(preferences.quietHoursStartMinutes)
         store.setQuietHoursEnd(preferences.quietHoursEndMinutes)
+        store.setQuietHoursWeekendEnabled(preferences.quietHoursWeekendEnabled)
+        store.setQuietHoursWeekendStart(preferences.quietHoursWeekendStartMinutes)
+        store.setQuietHoursWeekendEnd(preferences.quietHoursWeekendEndMinutes)
+        store.setQuietHoursSkipImportant(preferences.quietHoursSkipImportant)
         store.setMmsQuality(preferences.mmsQuality)
         store.setAutoCompressOldMmsPhotos(preferences.autoCompressOldMmsPhotos)
         store.setAutoReplyEnabled(preferences.autoReplyEnabled)
         store.setAutoReplyText(preferences.autoReplyText)
         store.setAutoReplyStart(preferences.autoReplyStartMinutes)
         store.setAutoReplyEnd(preferences.autoReplyEndMinutes)
+        store.setAutoReplyContactsOnly(preferences.autoReplyContactsOnly)
         store.setAutoRetryFailed(preferences.autoRetryFailed)
     }
 
@@ -144,6 +149,7 @@ class ApplyBackupPreferencesUseCase(
         flagsStore.setSoundUri(threadId, style.soundUri.takeIf { it.isNotBlank() })
         flagsStore.setVibration(threadId, !style.vibrationOff)
         flagsStore.setAutoReply(threadId, enabled = !style.autoReplyOff)
+        flagsStore.setAutoReplyText(threadId, style.autoReplyText.takeIf { it.isNotBlank() })
         flagsStore.setHidePreview(threadId, style.hidePreview)
     }
 

@@ -6,6 +6,7 @@ import com.m4isper.messagesapp.domain.model.AccentColor
 import com.m4isper.messagesapp.domain.model.AppSecurity
 import com.m4isper.messagesapp.domain.model.AppSettings
 import com.m4isper.messagesapp.domain.model.ArchiveRules
+import com.m4isper.messagesapp.domain.model.AutoBackupRecord
 import com.m4isper.messagesapp.domain.model.AutoBackupSnapshot
 import com.m4isper.messagesapp.domain.model.BackupMessage
 import com.m4isper.messagesapp.domain.model.ChatFolders
@@ -31,6 +32,7 @@ import com.m4isper.messagesapp.domain.model.SwipeAction
 import com.m4isper.messagesapp.domain.model.ThemeMode
 import com.m4isper.messagesapp.domain.repository.ArchiveRulesStore
 import com.m4isper.messagesapp.domain.repository.ArchiveStore
+import com.m4isper.messagesapp.domain.repository.AutoBackupHistoryStore
 import com.m4isper.messagesapp.domain.repository.AutoBackupStorage
 import com.m4isper.messagesapp.domain.repository.BlockStore
 import com.m4isper.messagesapp.domain.repository.ChatFolderStore
@@ -231,6 +233,7 @@ class FakeConversationRepository : ConversationRepository {
     }
 
     val importedMessages = mutableListOf<BackupMessage>()
+    val deletedThreads = mutableListOf<Long>()
     var importResult: ImportWriteResult? = null
 
     override suspend fun importMessages(messages: List<BackupMessage>): ImportWriteResult {
@@ -238,7 +241,10 @@ class FakeConversationRepository : ConversationRepository {
         return importResult ?: ImportWriteResult(imported = messages.size, duplicates = 0, failed = 0)
     }
 
-    override suspend fun deleteConversation(threadId: Long): Boolean = true
+    override suspend fun deleteConversation(threadId: Long): Boolean {
+        deletedThreads += threadId
+        return true
+    }
 
     var existingThreadIds: Set<Long> = emptySet()
     var existingThreadIdsError: Exception? = null
@@ -503,6 +509,23 @@ class FakeFlagsStore : ConversationFlagsStore {
             )
     }
 
+    override suspend fun setAutoReplyText(
+        threadId: Long,
+        text: String?,
+    ) {
+        val normalized = text?.trim()?.takeIf { it.isNotEmpty() }
+        val texts = state.value.autoReplyTexts
+        state.value =
+            state.value.copy(
+                autoReplyTexts =
+                    if (normalized == null) {
+                        texts - threadId
+                    } else {
+                        texts + (threadId to normalized)
+                    },
+            )
+    }
+
     override suspend fun prune(existingThreadIds: Set<Long>) {
         val current = state.value
         state.value =
@@ -519,6 +542,7 @@ class FakeFlagsStore : ConversationFlagsStore {
                     current.autoReplyOffThreadIds.filterTo(mutableSetOf()) { it in existingThreadIds },
                 hidePreviewThreadIds =
                     current.hidePreviewThreadIds.filterTo(mutableSetOf()) { it in existingThreadIds },
+                autoReplyTexts = current.autoReplyTexts.filterKeys { it in existingThreadIds },
             )
     }
 }
@@ -750,6 +774,26 @@ class FakeSettingsStore : SettingsStore {
     override suspend fun setAutoReplyEnd(minutes: Int) {
         state.value = state.value.copy(autoReplyEndMinutes = minutes)
     }
+
+    override suspend fun setQuietHoursWeekendEnabled(enabled: Boolean) {
+        state.value = state.value.copy(quietHoursWeekendEnabled = enabled)
+    }
+
+    override suspend fun setQuietHoursWeekendStart(minutes: Int) {
+        state.value = state.value.copy(quietHoursWeekendStartMinutes = minutes.coerceIn(0, 1439))
+    }
+
+    override suspend fun setQuietHoursWeekendEnd(minutes: Int) {
+        state.value = state.value.copy(quietHoursWeekendEndMinutes = minutes.coerceIn(0, 1439))
+    }
+
+    override suspend fun setQuietHoursSkipImportant(enabled: Boolean) {
+        state.value = state.value.copy(quietHoursSkipImportant = enabled)
+    }
+
+    override suspend fun setAutoReplyContactsOnly(enabled: Boolean) {
+        state.value = state.value.copy(autoReplyContactsOnly = enabled)
+    }
 }
 
 /** Хранилище автокопий в памяти: запоминает вызовы записи и умеет имитировать отказ. */
@@ -758,6 +802,7 @@ class FakeAutoBackupStorage : AutoBackupStorage {
     var result = true
     var latest: AutoBackupSnapshot? = null
     var latestFolder: String? = null
+    val named = mutableMapOf<String, AutoBackupSnapshot>()
 
     override suspend fun save(
         folderUri: String,
@@ -771,6 +816,25 @@ class FakeAutoBackupStorage : AutoBackupStorage {
     override suspend fun readLatest(folderUri: String): AutoBackupSnapshot? {
         latestFolder = folderUri
         return latest
+    }
+
+    override suspend fun read(
+        folderUri: String,
+        fileName: String,
+    ): AutoBackupSnapshot? {
+        latestFolder = folderUri
+        return named[fileName]
+    }
+}
+
+/** История автобэкапов в памяти для тестов. */
+class FakeAutoBackupHistoryStore : AutoBackupHistoryStore {
+    val state = MutableStateFlow<List<AutoBackupRecord>>(emptyList())
+
+    override fun observeHistory(): Flow<List<AutoBackupRecord>> = state
+
+    override suspend fun record(record: AutoBackupRecord) {
+        state.value = (state.value + record).sortedByDescending { it.atMillis }.take(5)
     }
 }
 

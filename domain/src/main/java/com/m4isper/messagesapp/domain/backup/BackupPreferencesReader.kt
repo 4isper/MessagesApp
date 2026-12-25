@@ -43,6 +43,12 @@ private fun withBehavior(
         quietHoursEnabled = fields.flag("quietHoursEnabled") ?: false,
         quietHoursStartMinutes = fields.number("quietHoursStartMinutes") ?: QuietHours.DEFAULT_START_MINUTES,
         quietHoursEndMinutes = fields.number("quietHoursEndMinutes") ?: QuietHours.DEFAULT_END_MINUTES,
+        quietHoursWeekendEnabled = fields.flag("quietHoursWeekendEnabled") ?: false,
+        quietHoursWeekendStartMinutes =
+            fields.number("quietHoursWeekendStartMinutes") ?: QuietHours.DEFAULT_WEEKEND_START_MINUTES,
+        quietHoursWeekendEndMinutes =
+            fields.number("quietHoursWeekendEndMinutes") ?: QuietHours.DEFAULT_WEEKEND_END_MINUTES,
+        quietHoursSkipImportant = fields.flag("quietHoursSkipImportant") ?: false,
     )
 
 private fun withReply(
@@ -56,6 +62,7 @@ private fun withReply(
         autoReplyText = fields.text("autoReplyText").orEmpty(),
         autoReplyStartMinutes = fields.number("autoReplyStartMinutes") ?: 0,
         autoReplyEndMinutes = fields.number("autoReplyEndMinutes") ?: 0,
+        autoReplyContactsOnly = fields.flag("autoReplyContactsOnly") ?: false,
         autoRetryFailed = fields.flag("autoRetryFailed") ?: true,
     )
 

@@ -10,6 +10,7 @@ import com.m4isper.messagesapp.domain.backup.staleAutoBackupFiles
 import com.m4isper.messagesapp.domain.model.AppSettings
 import com.m4isper.messagesapp.domain.model.AutoBackup
 import com.m4isper.messagesapp.domain.model.AutoBackupOutcome
+import com.m4isper.messagesapp.domain.model.AutoBackupRecord
 import com.m4isper.messagesapp.domain.model.AutoBackupRestoreOutcome
 import com.m4isper.messagesapp.domain.model.AutoBackupSnapshot
 import com.m4isper.messagesapp.domain.model.BackupMessage
@@ -20,6 +21,7 @@ import com.m4isper.messagesapp.domain.model.MmsQuality
 import com.m4isper.messagesapp.domain.model.SearchMessageHit
 import com.m4isper.messagesapp.domain.model.SwipeAction
 import com.m4isper.messagesapp.domain.model.ThemeMode
+import com.m4isper.messagesapp.domain.repository.AutoBackupHistoryStore
 import com.m4isper.messagesapp.domain.repository.AutoBackupStorage
 import com.m4isper.messagesapp.domain.repository.ConversationRepository
 import com.m4isper.messagesapp.domain.repository.SettingsStore
@@ -58,6 +60,7 @@ class AutoBackupTest {
         val readFolders = mutableListOf<String>()
         var result = true
         var latest: AutoBackupSnapshot? = null
+        val named = mutableMapOf<String, AutoBackupSnapshot>()
 
         override suspend fun save(
             folderUri: String,
@@ -71,6 +74,24 @@ class AutoBackupTest {
         override suspend fun readLatest(folderUri: String): AutoBackupSnapshot? {
             readFolders += folderUri
             return latest
+        }
+
+        override suspend fun read(
+            folderUri: String,
+            fileName: String,
+        ): AutoBackupSnapshot? {
+            readFolders += folderUri
+            return named[fileName]
+        }
+    }
+
+    private class FakeHistory : AutoBackupHistoryStore {
+        val records = mutableListOf<AutoBackupRecord>()
+
+        override fun observeHistory(): Flow<List<AutoBackupRecord>> = MutableStateFlow(records.toList())
+
+        override suspend fun record(record: AutoBackupRecord) {
+            records += record
         }
     }
 
@@ -146,6 +167,16 @@ class AutoBackupTest {
         override suspend fun setAutoReplyStart(minutes: Int) = Unit
 
         override suspend fun setAutoReplyEnd(minutes: Int) = Unit
+
+        override suspend fun setQuietHoursWeekendEnabled(enabled: Boolean) = Unit
+
+        override suspend fun setQuietHoursWeekendStart(minutes: Int) = Unit
+
+        override suspend fun setQuietHoursWeekendEnd(minutes: Int) = Unit
+
+        override suspend fun setQuietHoursSkipImportant(enabled: Boolean) = Unit
+
+        override suspend fun setAutoReplyContactsOnly(enabled: Boolean) = Unit
 
         override suspend fun setAutoRetryFailed(enabled: Boolean) = Unit
     }
@@ -518,5 +549,72 @@ class AutoBackupTest {
                 AutoBackupRestoreOutcome.Failed("messages-auto-backup-20261223-090507.json"),
                 useCase(),
             )
+        }
+
+    @Test
+    fun `auto backup records successful and failed attempts in history`() =
+        runTest {
+            val store = FakeSettingsStore()
+            store.setAutoBackupFolderUri("content://docs/tree/primary%3ADownload")
+            store.setAutoBackupIntervalDays(AutoBackup.DAILY)
+            val storage = FakeStorage()
+            val history = FakeHistory()
+            val useCase =
+                RunAutoBackupUseCase(store, FakeRepository(), storage, preferences = null, history = history) { now }
+
+            assertEquals(AutoBackupOutcome.Saved(savedName), useCase())
+            val record = history.records.single()
+            assertEquals(savedName, record.fileName)
+            assertEquals(now, record.atMillis)
+            assertTrue(record.success)
+            assertTrue(record.bytes > 0L)
+
+            storage.result = false
+            assertEquals(AutoBackupOutcome.Failed, useCase(force = true))
+            assertEquals(2, history.records.size)
+            assertFalse(history.records.last().success)
+            assertEquals(0L, history.records.last().bytes)
+        }
+
+    @Test
+    fun `restore can pick a specific backup file by name from history`() =
+        runTest {
+            val store = FakeSettingsStore()
+            store.setAutoBackupFolderUri("content://docs/tree/primary%3ADownload")
+            val repository = FakeRepository()
+            val oldJson =
+                buildBackupJson(
+                    listOf(
+                        BackupMessage(
+                            address = "+79990001122",
+                            body = "Старая копия",
+                            timestampMillis = now - 5_000L,
+                            outgoing = false,
+                            read = true,
+                        ),
+                    ),
+                    now - 5_000L,
+                )
+            val storage =
+                FakeStorage().apply {
+                    latest =
+                        AutoBackupSnapshot(
+                            "messages-auto-backup-20261223-090507.json",
+                            buildBackupJson(emptyList(), now),
+                        )
+                    named["messages-auto-backup-20261222-090507.json"] =
+                        AutoBackupSnapshot(
+                            "messages-auto-backup-20261222-090507.json",
+                            oldJson,
+                        )
+                }
+            val useCase = RestoreLatestAutoBackupUseCase(store, storage, ImportBackupUseCase(repository))
+
+            val restored =
+                useCase(fileName = "messages-auto-backup-20261222-090507.json") as AutoBackupRestoreOutcome.Restored
+
+            assertEquals("messages-auto-backup-20261222-090507.json", restored.fileName)
+            assertEquals(listOf("Старая копия"), repository.imported.map { it.body })
+            assertTrue(storage.readFolders.all { it == "content://docs/tree/primary%3ADownload" })
         }
 }

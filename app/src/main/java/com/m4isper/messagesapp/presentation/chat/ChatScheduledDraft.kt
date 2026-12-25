@@ -9,6 +9,7 @@ import com.m4isper.messagesapp.domain.usecase.ClearDraftUseCase
 import com.m4isper.messagesapp.presentation.scheduled.ScheduledAttachmentFiles
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.launch
+import java.time.DayOfWeek
 import java.util.UUID
 
 /** Постановка и отмена отложенных SMS/MMS: запись в хранилище, будильник и очистка черновика. */
@@ -29,6 +30,7 @@ internal class ChatScheduledDraft(
         subscriptionId: Int?,
         draftKey: String,
         repeat: RepeatRule = RepeatRule.NONE,
+        repeatDays: Set<DayOfWeek> = emptySet(),
         subject: String = "",
         attachments: List<MmsAttachmentDraft> = emptyList(),
     ): Boolean {
@@ -48,6 +50,7 @@ internal class ChatScheduledDraft(
                 subscriptionId = subscriptionId,
                 threadId = threadId,
                 repeat = repeat,
+                repeatDays = repeatDays,
                 subject = subject.trim(),
                 attachments = savedAttachments,
             )

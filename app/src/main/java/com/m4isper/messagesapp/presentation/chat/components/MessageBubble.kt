@@ -479,7 +479,8 @@ private fun BubbleBody(
     onLongPress: () -> Unit,
 ) {
     val spacing = LocalSpacing.current
-    if (message.isMms && message.body.isBlank() && message.attachments.isEmpty()) {
+    val bareMms = message.isMms && message.body.isBlank() && message.attachments.isEmpty()
+    if (bareMms && message.slides.isEmpty()) {
         Row(verticalAlignment = Alignment.CenterVertically) {
             Icon(
                 imageVector = Icons.Filled.Image,
@@ -500,6 +501,7 @@ private fun BubbleBody(
             attachments = message.attachments,
             contentColor = contentColor,
             modifier = Modifier.testTag("mms_attachments_${message.stableKey}"),
+            slides = message.slides,
         )
         if (message.body.isNotBlank()) Spacer(modifier = Modifier.height(spacing.xs))
     }

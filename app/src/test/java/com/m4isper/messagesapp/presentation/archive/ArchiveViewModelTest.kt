@@ -11,6 +11,7 @@ import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveDraftsUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveStarredMessagesUseCase
 import com.m4isper.messagesapp.domain.usecase.SearchMessagesUseCase
+import com.m4isper.messagesapp.domain.usecase.SetChatFoldersUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationArchivedUseCase
 import com.m4isper.messagesapp.presentation.common.Loadable
 import com.m4isper.messagesapp.testing.FakeArchiveStore
@@ -32,6 +33,7 @@ import kotlinx.coroutines.test.runTest
 import kotlinx.coroutines.test.setMain
 import org.junit.After
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Before
@@ -81,6 +83,7 @@ class ArchiveViewModelTest {
             observeChatFolders = ObserveChatFoldersUseCase(folders),
             observeStarredMessages = ObserveStarredMessagesUseCase(starred, conversations),
             searchMessages = SearchMessagesUseCase(conversations, starred),
+            setChatFolders = SetChatFoldersUseCase(folders),
         )
 
     private fun TestScope.collectState(viewModel: ArchiveViewModel) {
@@ -191,5 +194,41 @@ class ArchiveViewModelTest {
                 viewModel.uiState.value.searchHits
                     .map { hit -> hit.messageKey },
             )
+        }
+
+    @Test
+    fun `batch actions unarchive assign folder and delete selected archived chats`() =
+        runTest {
+            conversations.conversations.value =
+                listOf(
+                    summary(1L, "Анна", "Привет", 300L),
+                    summary(2L, "Борис", "Дела", 200L),
+                    summary(3L, "Работа", "Отчёт", 100L),
+                )
+            archive.archived.value = setOf(1L, 2L, 3L)
+            folders.state.value = ChatFolders(folders = listOf(ChatFolder("f1", "Семья")))
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            advanceUntilIdle()
+
+            viewModel.unarchiveConversations(setOf(1L, 2L))
+            advanceUntilIdle()
+            assertFalse(1L in archive.archived.value)
+            assertFalse(2L in archive.archived.value)
+            assertTrue(3L in archive.archived.value)
+
+            viewModel.assignFolderToThreads(setOf(2L, 3L), "f1")
+            advanceUntilIdle()
+            assertEquals("f1", folders.state.value.assignments[2L])
+            assertEquals("f1", folders.state.value.assignments[3L])
+
+            viewModel.assignFolderToThreads(setOf(2L), folderId = null)
+            advanceUntilIdle()
+            assertNull(folders.state.value.assignments[2L])
+            assertEquals("f1", folders.state.value.assignments[3L])
+
+            viewModel.deleteConversations(setOf(3L))
+            advanceUntilIdle()
+            assertTrue(conversations.deletedThreads.contains(3L))
         }
 }

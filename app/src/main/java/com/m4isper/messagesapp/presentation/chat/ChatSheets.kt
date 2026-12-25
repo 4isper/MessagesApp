@@ -47,6 +47,7 @@ import com.m4isper.messagesapp.presentation.common.format.formatMessageDateTime
 import com.m4isper.messagesapp.presentation.common.format.rememberTimePattern
 import com.m4isper.messagesapp.ui.components.AppBottomSheet
 import com.m4isper.messagesapp.ui.theme.LocalSpacing
+import java.time.DayOfWeek
 import java.time.ZoneId
 
 /** Лист вложения MMS: выбрать картинку из галереи или любой файл. */
@@ -245,12 +246,13 @@ internal fun filterTemplates(
 /** Лист выбора времени отложенной отправки: быстрые варианты и произвольные дата/время. */
 @Composable
 fun ScheduleSheet(
-    onPickAt: (Long, RepeatRule) -> Unit,
+    onPickAt: (Long, RepeatRule, Set<DayOfWeek>) -> Unit,
     onDismiss: () -> Unit,
 ) {
     val spacing = LocalSpacing.current
     var pickingDateTime by remember { mutableStateOf(false) }
     var repeat by remember { mutableStateOf(RepeatRule.NONE) }
+    var repeatDays by remember { mutableStateOf(emptySet<DayOfWeek>()) }
     val options =
         listOf(
             stringResource(R.string.schedule_in_1h) to HOUR_MS,
@@ -266,36 +268,21 @@ fun ScheduleSheet(
             style = MaterialTheme.typography.titleLarge,
         )
         Column(modifier = Modifier.padding(top = spacing.s)) {
-            Text(
-                text = stringResource(R.string.schedule_repeat_title),
-                style = MaterialTheme.typography.titleSmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            RepeatPicker(
+                repeat = repeat,
+                repeatDays = repeatDays,
+                baseDateMillis = System.currentTimeMillis(),
+                tagPrefix = "schedule_repeat",
+                onChange = { rule, days ->
+                    repeat = rule
+                    repeatDays = days
+                },
             )
-            Row(
-                modifier =
-                    Modifier
-                        .fillMaxWidth()
-                        .horizontalScroll(rememberScrollState())
-                        .padding(vertical = spacing.xs),
-            ) {
-                RepeatRule.entries.forEach { rule ->
-                    FilterChip(
-                        selected = repeat == rule,
-                        onClick = { repeat = rule },
-                        label = { Text(stringResource(rule.labelRes())) },
-                        modifier =
-                            Modifier
-                                .padding(
-                                    end = spacing.xs,
-                                ).testTag("schedule_repeat_${rule.name.lowercase()}"),
-                    )
-                }
-            }
             options.forEach { (label, delay) ->
                 ScheduleOption(
                     label = label,
                     testTag = "schedule_option",
-                ) { onPickAt(System.currentTimeMillis() + delay, repeat) }
+                ) { onPickAt(System.currentTimeMillis() + delay, repeat, repeatDays) }
             }
             ScheduleOption(
                 label = stringResource(R.string.schedule_pick_datetime),
@@ -307,7 +294,7 @@ fun ScheduleSheet(
         DateTimePickerDialog(
             onPicked = { sendAtMillis ->
                 pickingDateTime = false
-                onPickAt(sendAtMillis, repeat)
+                onPickAt(sendAtMillis, repeat, repeatDays)
             },
             onDismiss = { pickingDateTime = false },
         )
@@ -344,6 +331,7 @@ fun ChatSoundSheet(
     vibration: Boolean,
     hidePreview: Boolean,
     autoReply: Boolean,
+    autoReplyText: String = "",
     muted: Boolean,
     muteUntilMillis: Long,
     onPickSound: () -> Unit,
@@ -351,6 +339,7 @@ fun ChatSoundSheet(
     onVibrationChange: (Boolean) -> Unit,
     onHidePreviewChange: (Boolean) -> Unit,
     onAutoReplyChange: (Boolean) -> Unit,
+    onEditAutoReplyText: () -> Unit = {},
     onMuteOff: () -> Unit,
     onMuteFor: (Long) -> Unit,
     onMuteForever: () -> Unit,
@@ -423,6 +412,41 @@ fun ChatSoundSheet(
             onCheckedChange = onAutoReplyChange,
             testTag = "chat_auto_reply_switch",
         )
+        if (autoReply) {
+            Row(
+                modifier =
+                    Modifier
+                        .fillMaxWidth()
+                        .clickable(onClick = onEditAutoReplyText)
+                        .padding(vertical = spacing.s)
+                        .testTag("chat_auto_reply_text_row"),
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                Icon(
+                    imageVector = Icons.Filled.Quickreply,
+                    contentDescription = null,
+                    tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                    modifier = Modifier.padding(end = spacing.s),
+                )
+                Column(modifier = Modifier.weight(1f)) {
+                    Text(
+                        text = stringResource(R.string.chat_auto_reply_text_title),
+                        style = MaterialTheme.typography.bodyLarge,
+                    )
+                    Text(
+                        text =
+                            autoReplyText.ifBlank {
+                                stringResource(R.string.chat_auto_reply_text_default)
+                            },
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis,
+                        modifier = Modifier.testTag("chat_auto_reply_text_value"),
+                    )
+                }
+            }
+        }
         Text(
             text = stringResource(R.string.chat_mute_title),
             style = MaterialTheme.typography.titleSmall,

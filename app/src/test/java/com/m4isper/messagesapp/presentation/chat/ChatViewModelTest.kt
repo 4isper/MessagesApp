@@ -35,6 +35,7 @@ import com.m4isper.messagesapp.domain.usecase.SaveSimChoiceUseCase
 import com.m4isper.messagesapp.domain.usecase.SendMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.SendMmsUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAppLockUseCase
+import com.m4isper.messagesapp.domain.usecase.SetConversationAutoReplyTextUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationAutoReplyUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationHidePreviewUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationLockUseCase
@@ -150,6 +151,7 @@ class ChatViewModelTest {
             setConversationMuted = SetConversationMutedUseCase(flags),
             setConversationMutedUntil = SetConversationMutedUntilUseCase(flags),
             setConversationAutoReply = SetConversationAutoReplyUseCase(flags),
+            setConversationAutoReplyText = SetConversationAutoReplyTextUseCase(flags),
             setConversationHidePreview = SetConversationHidePreviewUseCase(flags),
             snoozedUntil = SetConversationSnoozedUntilUseCase(flags),
             clearSnooze = ClearConversationSnoozeUseCase(flags),
@@ -1001,5 +1003,25 @@ class ChatViewModelTest {
             advanceUntilIdle()
 
             assertTrue(spam.addresses.value.contains("+79990001122"))
+        }
+
+    @Test
+    fun `per-chat auto-reply text overrides and clears in state and flags`() =
+        runTest {
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            viewModel.open(threadId = 7L, address = "+79990001122", title = "Контакт", contactId = null)
+            advanceUntilIdle()
+            assertEquals("", viewModel.uiState.value.chatAutoReplyText)
+
+            viewModel.setChatAutoReplyText("  Я на встрече до 18:00  ")
+            advanceUntilIdle()
+            assertEquals("Я на встрече до 18:00", flags.state.value.autoReplyText(7L))
+            assertEquals("Я на встрече до 18:00", viewModel.uiState.value.chatAutoReplyText)
+
+            viewModel.setChatAutoReplyText("   ")
+            advanceUntilIdle()
+            assertNull(flags.state.value.autoReplyText(7L))
+            assertEquals("", viewModel.uiState.value.chatAutoReplyText)
         }
 }

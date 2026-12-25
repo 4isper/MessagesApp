@@ -54,20 +54,73 @@ internal fun MessagesWidgetContent(
                         // Шапка ведёт в приложение: из виджета есть путь ко всем диалогам.
                         modifier = GlanceModifier.clickable(actionStartActivity(openApp)),
                         actions = {
-                            Box(
-                                modifier =
-                                    GlanceModifier
-                                        .size(40.dp)
-                                        .clickable(actionStartActivity(newMessageIntent(packageName)))
-                                        .semantics { contentDescription = strings.newMessage },
-                                contentAlignment = Alignment.Center,
-                            ) {
-                                Image(
-                                    provider = ImageProvider(R.drawable.ic_shortcut_message),
-                                    contentDescription = null,
-                                    colorFilter = ColorFilter.tint(GlanceTheme.colors.onSurface),
-                                    modifier = GlanceModifier.size(20.dp),
-                                )
+                            Row(verticalAlignment = Alignment.Vertical.CenterVertically) {
+                                val unreadTotal =
+                                    widgetUnreadTotal(
+                                        (state as? MessagesWidgetState.Content)?.conversations.orEmpty(),
+                                    )
+                                if (unreadTotal > 0) {
+                                    Box(
+                                        modifier =
+                                            GlanceModifier
+                                                .padding(end = 4.dp)
+                                                .size(28.dp)
+                                                .cornerRadius(14.dp)
+                                                .background(GlanceTheme.colors.primary)
+                                                .semantics {
+                                                    contentDescription =
+                                                        strings.unreadTotal.format(unreadTotal)
+                                                },
+                                        contentAlignment = Alignment.Center,
+                                    ) {
+                                        Text(
+                                            text =
+                                                if (unreadTotal >
+                                                    MAX_BADGE_COUNT
+                                                ) {
+                                                    "$MAX_BADGE_COUNT+"
+                                                } else {
+                                                    unreadTotal.toString()
+                                                },
+                                            style =
+                                                TextStyle(
+                                                    color = GlanceTheme.colors.onPrimary,
+                                                    fontSize = 11.sp,
+                                                    fontWeight = FontWeight.Bold,
+                                                ),
+                                        )
+                                    }
+                                    Box(
+                                        modifier =
+                                            GlanceModifier
+                                                .size(40.dp)
+                                                .clickable(actionRunCallback<MarkAllReadActionCallback>())
+                                                .semantics { contentDescription = strings.markAllRead },
+                                        contentAlignment = Alignment.Center,
+                                    ) {
+                                        Image(
+                                            provider = ImageProvider(R.drawable.ic_done_all),
+                                            contentDescription = null,
+                                            colorFilter = ColorFilter.tint(GlanceTheme.colors.onSurface),
+                                            modifier = GlanceModifier.size(20.dp),
+                                        )
+                                    }
+                                }
+                                Box(
+                                    modifier =
+                                        GlanceModifier
+                                            .size(40.dp)
+                                            .clickable(actionStartActivity(newMessageIntent(packageName)))
+                                            .semantics { contentDescription = strings.newMessage },
+                                    contentAlignment = Alignment.Center,
+                                ) {
+                                    Image(
+                                        provider = ImageProvider(R.drawable.ic_shortcut_message),
+                                        contentDescription = null,
+                                        colorFilter = ColorFilter.tint(GlanceTheme.colors.onSurface),
+                                        modifier = GlanceModifier.size(20.dp),
+                                    )
+                                }
                             }
                         },
                     )

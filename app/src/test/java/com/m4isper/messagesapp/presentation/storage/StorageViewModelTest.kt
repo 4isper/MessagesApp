@@ -2,6 +2,7 @@ package com.m4isper.messagesapp.presentation.storage
 
 import com.m4isper.messagesapp.domain.model.AppSettings
 import com.m4isper.messagesapp.domain.model.AutoBackup
+import com.m4isper.messagesapp.domain.model.AutoBackupRecord
 import com.m4isper.messagesapp.domain.model.AutoBackupRestoreOutcome
 import com.m4isper.messagesapp.domain.model.AutoBackupSnapshot
 import com.m4isper.messagesapp.domain.model.AutoBackupState
@@ -18,11 +19,13 @@ import com.m4isper.messagesapp.domain.usecase.DeleteAllMessagesUseCase
 import com.m4isper.messagesapp.domain.usecase.DeleteMmsAttachmentsUseCase
 import com.m4isper.messagesapp.domain.usecase.ImportBackupUseCase
 import com.m4isper.messagesapp.domain.usecase.LoadStorageUsageUseCase
+import com.m4isper.messagesapp.domain.usecase.ObserveAutoBackupHistoryUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveSettingsUseCase
 import com.m4isper.messagesapp.domain.usecase.RestoreLatestAutoBackupUseCase
 import com.m4isper.messagesapp.domain.usecase.buildBackupJson
 import com.m4isper.messagesapp.testing.FakeArchiveStore
+import com.m4isper.messagesapp.testing.FakeAutoBackupHistoryStore
 import com.m4isper.messagesapp.testing.FakeAutoBackupStorage
 import com.m4isper.messagesapp.testing.FakeBlockStore
 import com.m4isper.messagesapp.testing.FakeConversationRepository
@@ -118,6 +121,7 @@ class StorageViewModelTest {
     private val spam = FakeSpamStore()
     private val settings = FakeSettingsStore()
     private val autoBackup = FakeAutoBackupStorage()
+    private val backupHistory = FakeAutoBackupHistoryStore()
 
     @Before
     fun setUp() {
@@ -145,6 +149,7 @@ class StorageViewModelTest {
         StorageViewModel(
             observeConversations = ObserveConversationListUseCase(conversations, archive, block, flags, spam),
             observeSettings = ObserveSettingsUseCase(settings),
+            observeBackupHistory = ObserveAutoBackupHistoryUseCase(backupHistory),
             loadUsage = LoadStorageUsageUseCase(repository),
             deleteAllMessages = DeleteAllMessagesUseCase(repository),
             deleteMmsAttachments = DeleteMmsAttachmentsUseCase(repository),
@@ -282,5 +287,51 @@ class StorageViewModelTest {
             assertEquals(2, result.compressed)
             assertEquals(3000L, result.savedBytes)
             assertEquals(0, viewModel.uiState.value.usage.photoCount)
+        }
+
+    @Test
+    fun `backup history is exposed and restore can target a chosen file`() =
+        runTest {
+            backupHistory.state.value =
+                listOf(
+                    AutoBackupRecord(
+                        fileName = "messages-auto-backup-20261222-090507.json",
+                        atMillis = 1_700_000_000_000L,
+                        bytes = 2048L,
+                    ),
+                )
+            settings.setAutoBackupFolderUri("content://docs/tree/primary%3ADownload")
+            autoBackup.named["messages-auto-backup-20261222-090507.json"] =
+                AutoBackupSnapshot(
+                    fileName = "messages-auto-backup-20261222-090507.json",
+                    content =
+                        buildBackupJson(
+                            listOf(
+                                BackupMessage(
+                                    address = "+79990002233",
+                                    body = "Старая копия",
+                                    timestampMillis = 1_000L,
+                                    outgoing = false,
+                                    read = true,
+                                ),
+                            ),
+                            exportedAtMillis = 2_000L,
+                        ),
+                )
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            advanceUntilIdle()
+
+            assertEquals(
+                listOf("messages-auto-backup-20261222-090507.json"),
+                viewModel.uiState.value.history
+                    .map { it.fileName },
+            )
+
+            val outcome = viewModel.restoreLatest(fileName = "messages-auto-backup-20261222-090507.json")
+            advanceUntilIdle()
+
+            assertTrue(outcome is AutoBackupRestoreOutcome.Restored)
+            assertEquals(listOf("Старая копия"), conversations.importedMessages.map { it.body })
         }
 }

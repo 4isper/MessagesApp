@@ -49,6 +49,8 @@ data class Message(
     val delivery: DeliveryState? = null,
     /** Вложения MMS, уже сохранённые в провайдере устройства. */
     val attachments: List<MmsAttachment> = emptyList(),
+    /** Слайды входящей MMS, разобранные из SMIL: порядок, подписи и длительности. */
+    val slides: List<MmsSlide> = emptyList(),
 ) {
     /** Ключ для списка: id SMS и MMS живут в разных таблицах провайдера. */
     val stableKey: String

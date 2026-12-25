@@ -120,6 +120,10 @@ fun ExportScreen(
         rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("text/plain")) { uri ->
             writeExport(uri, ExportFormat.TEXT)
         }
+    val htmlLauncher =
+        rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("text/html")) { uri ->
+            writeExport(uri, ExportFormat.HTML)
+        }
 
     Scaffold(
         modifier = modifier.fillMaxSize().testTag("export_screen"),
@@ -163,11 +167,16 @@ fun ExportScreen(
                     onClick = {
                         pendingSelection = uiState.selectedIds
                         pendingSettingsOnly = uiState.settingsOnly
-                        if (uiState.format == ExportFormat.TEXT) {
-                            pendingPassword = ""
-                            textLauncher.launch("messages-export.txt")
-                        } else {
-                            showPasswordDialog = true
+                        when (uiState.format) {
+                            ExportFormat.TEXT -> {
+                                pendingPassword = ""
+                                textLauncher.launch("messages-export.txt")
+                            }
+                            ExportFormat.HTML -> {
+                                pendingPassword = ""
+                                htmlLauncher.launch("messages-export.html")
+                            }
+                            else -> showPasswordDialog = true
                         }
                     },
                     enabled = uiState.settingsOnly || (uiState.conversations.isNotEmpty() && !uiState.selectionEmpty),
@@ -195,6 +204,7 @@ fun ExportScreen(
                     launchJson = { jsonLauncher.launch("messages-backup.json") },
                     launchXml = { xmlLauncher.launch("messages-backup.xml") },
                     launchText = { textLauncher.launch("messages-export.txt") },
+                    launchHtml = { htmlLauncher.launch("messages-export.html") },
                 )
             },
             onDismiss = { showPasswordDialog = false },
@@ -216,7 +226,7 @@ private suspend fun writeExportFile(
     runCatching {
         val content = viewModel.buildContent(selectedIds, format, textOptions, settingsOnly)
         val payload =
-            if (password.isNotEmpty() && format != ExportFormat.TEXT) {
+            if (password.isNotEmpty() && format != ExportFormat.TEXT && format != ExportFormat.HTML) {
                 encryptBackup(content, password)
             } else {
                 content
@@ -234,11 +244,13 @@ private fun launchExport(
     launchJson: () -> Unit,
     launchXml: () -> Unit,
     launchText: () -> Unit,
+    launchHtml: () -> Unit,
 ) {
     when (format) {
         ExportFormat.JSON -> launchJson()
         ExportFormat.SMS_BACKUP_XML -> launchXml()
         ExportFormat.TEXT -> launchText()
+        ExportFormat.HTML -> launchHtml()
     }
 }
 
@@ -337,10 +349,22 @@ private fun ExportFormatSection(
             onClick = { onFormatChange(ExportFormat.TEXT) },
             testTag = "export_format_txt",
         )
+        ExportFormatRow(
+            label = stringResource(R.string.export_format_html),
+            selected = format == ExportFormat.HTML,
+            onClick = { onFormatChange(ExportFormat.HTML) },
+            testTag = "export_format_html",
+        )
         if (format == ExportFormat.TEXT) {
             SettingsInfo(
                 label = stringResource(R.string.export_text_hint),
                 testTag = "export_text_hint",
+            )
+        }
+        if (format == ExportFormat.HTML) {
+            SettingsInfo(
+                label = stringResource(R.string.export_html_hint),
+                testTag = "export_html_hint",
             )
         }
     }

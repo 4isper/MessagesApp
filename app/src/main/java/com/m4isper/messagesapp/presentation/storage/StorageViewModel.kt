@@ -2,6 +2,7 @@ package com.m4isper.messagesapp.presentation.storage
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.m4isper.messagesapp.domain.model.AutoBackupRecord
 import com.m4isper.messagesapp.domain.model.AutoBackupRestoreOutcome
 import com.m4isper.messagesapp.domain.model.AutoBackupStatus
 import com.m4isper.messagesapp.domain.model.PhotoCompressionResult
@@ -12,6 +13,7 @@ import com.m4isper.messagesapp.domain.usecase.CompressMmsPhotosUseCase
 import com.m4isper.messagesapp.domain.usecase.DeleteAllMessagesUseCase
 import com.m4isper.messagesapp.domain.usecase.DeleteMmsAttachmentsUseCase
 import com.m4isper.messagesapp.domain.usecase.LoadStorageUsageUseCase
+import com.m4isper.messagesapp.domain.usecase.ObserveAutoBackupHistoryUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveSettingsUseCase
 import com.m4isper.messagesapp.domain.usecase.RestoreLatestAutoBackupUseCase
@@ -44,6 +46,7 @@ data class StorageUiState(
     val usage: StorageUsage = StorageUsage(),
     val chats: List<StorageChatRow> = emptyList(),
     val backup: AutoBackupStatus = AutoBackupStatus(),
+    val history: List<AutoBackupRecord> = emptyList(),
 )
 
 /** Сводка по хранилищу сообщений, разбивка по чатам и очистка. */
@@ -53,6 +56,7 @@ data class StorageUiState(
 class StorageViewModel(
     observeConversations: ObserveConversationListUseCase,
     private val observeSettings: ObserveSettingsUseCase,
+    observeBackupHistory: ObserveAutoBackupHistoryUseCase,
     private val loadUsage: LoadStorageUsageUseCase,
     private val deleteAllMessages: DeleteAllMessagesUseCase,
     private val deleteMmsAttachments: DeleteMmsAttachmentsUseCase,
@@ -67,15 +71,16 @@ class StorageViewModel(
         }
 
     val uiState: StateFlow<StorageUiState> =
-        combine(usage, titles, observeSettings()) { loaded, titleMap, settings ->
+        combine(usage, titles, observeSettings(), observeBackupHistory()) { loaded, titleMap, settings, history ->
             if (loaded == null) {
-                StorageUiState(loading = true, backup = autoBackupStatus(settings))
+                StorageUiState(loading = true, backup = autoBackupStatus(settings), history = history)
             } else {
                 StorageUiState(
                     loading = false,
                     usage = loaded,
                     chats = loaded.threads.sortedWith(chatOrder).map { thread -> thread.toRow(titleMap) },
                     backup = autoBackupStatus(settings),
+                    history = history,
                 )
             }
         }.stateIn(
@@ -107,8 +112,11 @@ class StorageViewModel(
     }
 
     /** Восстанавливает сообщения из свежей автокопии в выбранной папке и обновляет сводку. */
-    suspend fun restoreLatest(password: String? = null): AutoBackupRestoreOutcome {
-        val outcome = restoreLatestAutoBackup(password)
+    suspend fun restoreLatest(
+        password: String? = null,
+        fileName: String? = null,
+    ): AutoBackupRestoreOutcome {
+        val outcome = restoreLatestAutoBackup(password, fileName)
         if (outcome is AutoBackupRestoreOutcome.Restored) refresh()
         return outcome
     }

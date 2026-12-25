@@ -153,49 +153,95 @@ class SharedPrefsSettingsStore(
         update { it.copy(autoReplyEndMinutes = QuietHours.normalizeMinutes(minutes)) }
     }
 
+    override suspend fun setQuietHoursWeekendEnabled(enabled: Boolean) {
+        update { it.copy(quietHoursWeekendEnabled = enabled) }
+    }
+
+    override suspend fun setQuietHoursWeekendStart(minutes: Int) {
+        update { it.copy(quietHoursWeekendStartMinutes = QuietHours.normalizeMinutes(minutes)) }
+    }
+
+    override suspend fun setQuietHoursWeekendEnd(minutes: Int) {
+        update { it.copy(quietHoursWeekendEndMinutes = QuietHours.normalizeMinutes(minutes)) }
+    }
+
+    override suspend fun setQuietHoursSkipImportant(enabled: Boolean) {
+        update { it.copy(quietHoursSkipImportant = enabled) }
+    }
+
+    override suspend fun setAutoReplyContactsOnly(enabled: Boolean) {
+        update { it.copy(autoReplyContactsOnly = enabled) }
+    }
+
     private fun update(transform: (AppSettings) -> AppSettings) {
         val current = state.value
         val next = transform(current)
         if (next == current) return
-        val editor =
-            prefs
-                .edit()
-                .putString(KEY_THEME_MODE, next.themeMode.name)
-                .putBoolean(KEY_DYNAMIC_COLOR, next.dynamicColor)
-                .putBoolean(KEY_AMOLED_BLACK, next.amoledBlack)
-                .putString(KEY_ACCENT_COLOR, next.accentColor.name)
-                .putBoolean(KEY_NOTIFICATIONS, next.notificationsEnabled)
-                .putString(KEY_APP_LANGUAGE, next.appLanguage)
-                .putString(KEY_SWIPE_START, next.swipeStartAction.name)
-                .putString(KEY_SWIPE_END, next.swipeEndAction.name)
-                .putInt(KEY_UNREAD_REMINDER_MINUTES, next.unreadReminderMinutes)
-                .putString(KEY_CHAT_TEXT_SIZE, next.chatTextSize.name)
-                .putInt(KEY_RETENTION_DAYS, next.retentionDays)
-                .putBoolean(KEY_AUTO_DELETE_OTP, next.autoDeleteOtp)
-                .putInt(KEY_AUTO_BACKUP_INTERVAL_DAYS, next.autoBackupIntervalDays)
-                .putString(KEY_AUTO_BACKUP_FOLDER, next.autoBackupFolderUri)
-                .putLong(KEY_AUTO_BACKUP_LAST_AT, next.autoBackupLastAtMillis)
-                .putString(KEY_AUTO_BACKUP_PASSWORD, next.autoBackupPassword)
-                .putBoolean(KEY_QUIET_HOURS_ENABLED, next.quietHoursEnabled)
-                .putInt(KEY_QUIET_HOURS_START, next.quietHoursStartMinutes)
-                .putInt(KEY_QUIET_HOURS_END, next.quietHoursEndMinutes)
-                .putLong(KEY_AUTO_BACKUP_LAST_FAILED_AT, next.autoBackupLastFailedAtMillis)
-                .putLong(KEY_AUTO_BACKUP_LAST_BYTES, next.autoBackupLastBytes)
-                .putString(KEY_MMS_QUALITY, next.mmsQuality.name)
-                .putBoolean(KEY_AUTO_COMPRESS_OLD_MMS_PHOTOS, next.autoCompressOldMmsPhotos)
-                .putBoolean(KEY_AUTO_REPLY_ENABLED, next.autoReplyEnabled)
-                .putBoolean(KEY_AUTO_RETRY_FAILED, next.autoRetryFailed)
-                .putString(KEY_AUTO_REPLY_TEXT, next.autoReplyText)
-                .putInt(KEY_AUTO_REPLY_START, next.autoReplyStartMinutes)
-                .putInt(KEY_AUTO_REPLY_END, next.autoReplyEndMinutes)
-        val simId = next.defaultSimId
-        if (simId == null) editor.remove(KEY_DEFAULT_SIM) else editor.putInt(KEY_DEFAULT_SIM, simId)
+        val editor = prefs.edit()
+        writeTo(editor, next)
         editor.apply()
         state.value = next
+    }
+
+    private fun writeTo(
+        editor: android.content.SharedPreferences.Editor,
+        next: AppSettings,
+    ) {
+        editor
+            .putString(KEY_THEME_MODE, next.themeMode.name)
+            .putBoolean(KEY_DYNAMIC_COLOR, next.dynamicColor)
+            .putBoolean(KEY_AMOLED_BLACK, next.amoledBlack)
+            .putString(KEY_ACCENT_COLOR, next.accentColor.name)
+            .putBoolean(KEY_NOTIFICATIONS, next.notificationsEnabled)
+            .putString(KEY_APP_LANGUAGE, next.appLanguage)
+            .putString(KEY_SWIPE_START, next.swipeStartAction.name)
+            .putString(KEY_SWIPE_END, next.swipeEndAction.name)
+            .putInt(KEY_UNREAD_REMINDER_MINUTES, next.unreadReminderMinutes)
+            .putString(KEY_CHAT_TEXT_SIZE, next.chatTextSize.name)
+            .putInt(KEY_RETENTION_DAYS, next.retentionDays)
+            .putBoolean(KEY_AUTO_DELETE_OTP, next.autoDeleteOtp)
+            .putInt(KEY_AUTO_BACKUP_INTERVAL_DAYS, next.autoBackupIntervalDays)
+            .putString(KEY_AUTO_BACKUP_FOLDER, next.autoBackupFolderUri)
+            .putLong(KEY_AUTO_BACKUP_LAST_AT, next.autoBackupLastAtMillis)
+            .putString(KEY_AUTO_BACKUP_PASSWORD, next.autoBackupPassword)
+            .putBoolean(KEY_QUIET_HOURS_ENABLED, next.quietHoursEnabled)
+            .putInt(KEY_QUIET_HOURS_START, next.quietHoursStartMinutes)
+            .putInt(KEY_QUIET_HOURS_END, next.quietHoursEndMinutes)
+            .putBoolean(KEY_QUIET_HOURS_WEEKEND_ENABLED, next.quietHoursWeekendEnabled)
+            .putInt(KEY_QUIET_HOURS_WEEKEND_START, next.quietHoursWeekendStartMinutes)
+            .putInt(KEY_QUIET_HOURS_WEEKEND_END, next.quietHoursWeekendEndMinutes)
+            .putBoolean(KEY_QUIET_HOURS_SKIP_IMPORTANT, next.quietHoursSkipImportant)
+            .putLong(KEY_AUTO_BACKUP_LAST_FAILED_AT, next.autoBackupLastFailedAtMillis)
+            .putLong(KEY_AUTO_BACKUP_LAST_BYTES, next.autoBackupLastBytes)
+            .putString(KEY_MMS_QUALITY, next.mmsQuality.name)
+            .putBoolean(KEY_AUTO_COMPRESS_OLD_MMS_PHOTOS, next.autoCompressOldMmsPhotos)
+            .putBoolean(KEY_AUTO_REPLY_ENABLED, next.autoReplyEnabled)
+            .putBoolean(KEY_AUTO_RETRY_FAILED, next.autoRetryFailed)
+            .putString(KEY_AUTO_REPLY_TEXT, next.autoReplyText)
+            .putInt(KEY_AUTO_REPLY_START, next.autoReplyStartMinutes)
+            .putInt(KEY_AUTO_REPLY_END, next.autoReplyEndMinutes)
+            .putBoolean(KEY_AUTO_REPLY_CONTACTS_ONLY, next.autoReplyContactsOnly)
+        val simId = next.defaultSimId
+        if (simId == null) editor.remove(KEY_DEFAULT_SIM) else editor.putInt(KEY_DEFAULT_SIM, simId)
     }
 }
 
 private fun read(prefs: android.content.SharedPreferences): AppSettings =
+    readCore(prefs).copy(
+        quietHoursWeekendEnabled = prefs.getBoolean(KEY_QUIET_HOURS_WEEKEND_ENABLED, false),
+        quietHoursWeekendStartMinutes =
+            QuietHours.normalizeMinutes(
+                prefs.getInt(KEY_QUIET_HOURS_WEEKEND_START, QuietHours.DEFAULT_WEEKEND_START_MINUTES),
+            ),
+        quietHoursWeekendEndMinutes =
+            QuietHours.normalizeMinutes(
+                prefs.getInt(KEY_QUIET_HOURS_WEEKEND_END, QuietHours.DEFAULT_WEEKEND_END_MINUTES),
+            ),
+        quietHoursSkipImportant = prefs.getBoolean(KEY_QUIET_HOURS_SKIP_IMPORTANT, false),
+        autoReplyContactsOnly = prefs.getBoolean(KEY_AUTO_REPLY_CONTACTS_ONLY, false),
+    )
+
+private fun readCore(prefs: android.content.SharedPreferences): AppSettings =
     AppSettings(
         themeMode = readEnum(prefs, KEY_THEME_MODE, ThemeMode.SYSTEM),
         dynamicColor = prefs.getBoolean(KEY_DYNAMIC_COLOR, true),
@@ -267,6 +313,10 @@ private const val KEY_AUTO_BACKUP_PASSWORD = "auto_backup_password"
 private const val KEY_QUIET_HOURS_ENABLED = "quiet_hours_enabled"
 private const val KEY_QUIET_HOURS_START = "quiet_hours_start_minutes"
 private const val KEY_QUIET_HOURS_END = "quiet_hours_end_minutes"
+private const val KEY_QUIET_HOURS_WEEKEND_ENABLED = "quiet_hours_weekend_enabled"
+private const val KEY_QUIET_HOURS_WEEKEND_START = "quiet_hours_weekend_start_minutes"
+private const val KEY_QUIET_HOURS_WEEKEND_END = "quiet_hours_weekend_end_minutes"
+private const val KEY_QUIET_HOURS_SKIP_IMPORTANT = "quiet_hours_skip_important"
 private const val KEY_AUTO_BACKUP_LAST_FAILED_AT = "auto_backup_last_failed_at_millis"
 private const val KEY_AUTO_BACKUP_LAST_BYTES = "auto_backup_last_bytes"
 private const val KEY_MMS_QUALITY = "mms_quality"
@@ -276,4 +326,5 @@ private const val KEY_AUTO_RETRY_FAILED = "auto_retry_failed"
 private const val KEY_AUTO_REPLY_TEXT = "auto_reply_text"
 private const val KEY_AUTO_REPLY_START = "auto_reply_start_minutes"
 private const val KEY_AUTO_REPLY_END = "auto_reply_end_minutes"
+private const val KEY_AUTO_REPLY_CONTACTS_ONLY = "auto_reply_contacts_only"
 private const val NO_SIM = -1

@@ -57,6 +57,8 @@ internal data class WidgetStrings(
     val lockedTitle: String,
     val lockedHint: String,
     val markRead: String,
+    val markAllRead: String,
+    val unreadTotal: String,
     val newMessage: String,
 )
 

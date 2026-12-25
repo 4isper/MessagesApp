@@ -92,6 +92,16 @@ class AutoReplyTest {
         override suspend fun setAutoReplyStart(minutes: Int) = Unit
 
         override suspend fun setAutoReplyEnd(minutes: Int) = Unit
+
+        override suspend fun setQuietHoursWeekendEnabled(enabled: Boolean) = Unit
+
+        override suspend fun setQuietHoursWeekendStart(minutes: Int) = Unit
+
+        override suspend fun setQuietHoursWeekendEnd(minutes: Int) = Unit
+
+        override suspend fun setQuietHoursSkipImportant(enabled: Boolean) = Unit
+
+        override suspend fun setAutoReplyContactsOnly(enabled: Boolean) = Unit
     }
 
     private class FakeHistory : AutoReplyHistory {
@@ -174,6 +184,11 @@ class AutoReplyTest {
             hidden: Boolean,
         ) = Unit
 
+        override suspend fun setAutoReplyText(
+            threadId: Long,
+            text: String?,
+        ) = Unit
+
         override suspend fun prune(existingThreadIds: Set<Long>) = Unit
     }
 
@@ -218,7 +233,7 @@ class AutoReplyTest {
         assertFalse(AutoReply.isWindowActive(13 * 60, 18 * 60, now, zone))
         assertTrue(AutoReply.isWindowActive(22 * 60, 8 * 60, now - 12 * 3_600_000L, zone))
         assertTrue(settings().isAutoReplyActive(now, zone))
-        assertFalse(settings(text = "  ").isAutoReplyActive(now, zone))
+        assertTrue(settings(text = "  ").isAutoReplyActive(now, zone))
         assertFalse(settings(enabled = false).isAutoReplyActive(now, zone))
     }
 
@@ -268,6 +283,46 @@ class AutoReplyTest {
             val rejected = AutoReplyUseCase(store, emptyHistory, sender, flags, { now }, { zone })
             assertFalse(rejected(null, "+79990001122", "Привет"))
             assertTrue(emptyHistory.entries.isEmpty())
+        }
+
+    @Test
+    fun `blank global text skips auto-reply while a chat-specific text still replies`() =
+        runTest {
+            val store = FakeSettings().apply { state.value = settings(text = "") }
+            val history = FakeHistory()
+            val sender = FakeSender()
+            val flags = FakeFlags()
+            val useCase = AutoReplyUseCase(store, history, sender, flags, { now }, { zone })
+
+            assertFalse(useCase(7L, "+79990001122", "Привет"))
+            assertTrue(sender.sent.isEmpty())
+
+            flags.state.value = ConversationFlags(autoReplyTexts = mapOf(7L to "Я на встрече"))
+            assertTrue(useCase(7L, "+79990001122", "Привет"))
+            assertEquals("Я на встрече", sender.sent.single().third)
+            assertFalse(useCase(8L, "+79990005566", "Привет"))
+            assertEquals(1, sender.sent.size)
+        }
+
+    @Test
+    fun `contacts only skips unknown senders unless they are known contacts`() =
+        runTest {
+            val store = FakeSettings().apply { state.value = settings().copy(autoReplyContactsOnly = true) }
+            val history = FakeHistory()
+            val sender = FakeSender()
+            val flags = FakeFlags()
+            val useCase = AutoReplyUseCase(store, history, sender, flags, { now }, { zone })
+
+            assertFalse(useCase(7L, "+79990001122", "Привет"))
+            assertFalse(useCase(7L, "+79990001122", "Привет", knownContact = false))
+            assertTrue(sender.sent.isEmpty())
+
+            assertTrue(useCase(7L, "+79990001122", "Привет", knownContact = true))
+            assertEquals(1, sender.sent.size)
+
+            store.state.value = settings().copy(autoReplyContactsOnly = false)
+            assertTrue(useCase(8L, "+79990003344", "Привет", knownContact = false))
+            assertEquals(2, sender.sent.size)
         }
 
     @Test

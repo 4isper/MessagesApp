@@ -47,6 +47,7 @@ import com.m4isper.messagesapp.domain.usecase.SaveSimChoiceUseCase
 import com.m4isper.messagesapp.domain.usecase.SendMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.SendMmsUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAppLockUseCase
+import com.m4isper.messagesapp.domain.usecase.SetConversationAutoReplyTextUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationAutoReplyUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationHidePreviewUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationLockUseCase
@@ -81,6 +82,7 @@ import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.onStart
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
+import java.time.DayOfWeek
 
 /** Открытый диалог: существующая ветка или новый номер без ветки. */
 private data class SendOutcome(
@@ -165,6 +167,7 @@ private class ChatDraftScheduler(
     fun scheduleAt(
         sendAtMillis: Long,
         repeat: RepeatRule = RepeatRule.NONE,
+        repeatDays: Set<DayOfWeek> = emptySet(),
     ) {
         val current = currentTarget()
         val address = current?.address
@@ -183,6 +186,7 @@ private class ChatDraftScheduler(
                 subscriptionId = resolveSim(),
                 draftKey = draftKey(current.threadId, address),
                 repeat = repeat,
+                repeatDays = repeatDays,
                 subject = subject,
                 attachments = attachments,
             )
@@ -549,6 +553,8 @@ data class ChatUiState(
     val chatHidePreview: Boolean = false,
     /** Включён ли автоответ в этом чате (глобальная настройка плюс локальный флаг). */
     val chatAutoReply: Boolean = true,
+    /** Свой текст автоответа для этого чата; пусто — берётся общий из настроек. */
+    val chatAutoReplyText: String = "",
     /** Замок диалога: закрыт ли он и чем открывается. */
     val lock: ChatLockState = ChatLockState(),
 )
@@ -590,6 +596,7 @@ class ChatViewModel(
     private val setConversationMuted: SetConversationMutedUseCase,
     private val setConversationMutedUntil: SetConversationMutedUntilUseCase,
     private val setConversationAutoReply: SetConversationAutoReplyUseCase,
+    private val setConversationAutoReplyText: SetConversationAutoReplyTextUseCase,
     private val setConversationHidePreview: SetConversationHidePreviewUseCase,
     snoozedUntil: SetConversationSnoozedUntilUseCase,
     clearSnooze: ClearConversationSnoozeUseCase,
@@ -792,6 +799,7 @@ class ChatViewModel(
                     state.threadId?.let { id -> extras.flags?.snoozedUntilMillis?.get(id) ?: 0L } ?: 0L,
                 chatHidePreview = state.threadId?.let { id -> extras.flags?.hidesPreview(id) == true } ?: false,
                 chatAutoReply = state.threadId?.let { id -> extras.flags?.isAutoReplyOff(id) != true } ?: true,
+                chatAutoReplyText = state.threadId?.let { id -> extras.flags?.autoReplyText(id).orEmpty() } ?: "",
                 lock = chatLockStateOf(state.threadId, extras.lockSnapshot),
             )
         }.stateIn(
@@ -877,6 +885,12 @@ class ChatViewModel(
     fun setChatAutoReply(enabled: Boolean) {
         val threadId = target.value?.threadId ?: return
         viewModelScope.launch { setConversationAutoReply(threadId, enabled) }
+    }
+
+    /** Свой текст автоответа для этого диалога; пустой возвращает общий текст настроек. */
+    fun setChatAutoReplyText(text: String) {
+        val threadId = target.value?.threadId ?: return
+        viewModelScope.launch { setConversationAutoReplyText(threadId, text) }
     }
 
     /** Беззвучный режим чата навсегда или его отключение. */
@@ -1082,7 +1096,8 @@ class ChatViewModel(
     fun scheduleDraftAt(
         sendAtMillis: Long,
         repeat: RepeatRule = RepeatRule.NONE,
-    ) = draftScheduler.scheduleAt(sendAtMillis, repeat)
+        repeatDays: Set<DayOfWeek> = emptySet(),
+    ) = draftScheduler.scheduleAt(sendAtMillis, repeat, repeatDays)
 
     fun cancelScheduled(id: String) = draftScheduler.cancel(id)
 

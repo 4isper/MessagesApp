@@ -290,4 +290,42 @@ class ComposeKeyScenariosTest {
 
         assertEquals("код", query)
     }
+
+    @Test
+    fun `selection overflow menu triggers pin mute and clear folder actions`() {
+        var pinned = 0
+        var muted = 0
+        var cleared = 0
+        compose.setContent {
+            MessagesAppTheme(dynamicColor = false) {
+                ConversationsSelectionTopBar(
+                    selectedCount = 2,
+                    onClose = {},
+                    onArchive = {},
+                    onMarkRead = {},
+                    onDelete = {},
+                    onPin = { pinned += 1 },
+                    onMute = { muted += 1 },
+                    onClearFolder = { cleared += 1 },
+                )
+            }
+        }
+
+        compose.onNodeWithTag("selection_more").performClick()
+        compose.waitForIdle()
+        compose.onNodeWithTag("selection_pin").performClick()
+        compose.waitForIdle()
+        compose.onNodeWithTag("selection_more").performClick()
+        compose.waitForIdle()
+        compose.onNodeWithTag("selection_mute").performClick()
+        compose.waitForIdle()
+        compose.onNodeWithTag("selection_more").performClick()
+        compose.waitForIdle()
+        compose.onNodeWithTag("selection_clear_folder").performClick()
+        compose.waitForIdle()
+
+        assertEquals(1, pinned)
+        assertEquals(1, muted)
+        assertEquals(1, cleared)
+    }
 }

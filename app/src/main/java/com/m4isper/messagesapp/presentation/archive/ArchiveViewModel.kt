@@ -18,6 +18,7 @@ import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveDraftsUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveStarredMessagesUseCase
 import com.m4isper.messagesapp.domain.usecase.SearchMessagesUseCase
+import com.m4isper.messagesapp.domain.usecase.SetChatFoldersUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationArchivedUseCase
 import com.m4isper.messagesapp.presentation.common.DeleteWindow
 import com.m4isper.messagesapp.presentation.common.Loadable
@@ -75,14 +76,16 @@ private data class ArchiveFilterInput(
 @Inject
 @ViewModelKey
 @ContributesIntoMap(AppScope::class)
+@Suppress("TooManyFunctions") // Осознанно: поиск, фильтр папки и пакетные действия архива в одном ViewModel.
 class ArchiveViewModel(
     observeConversationList: ObserveConversationListUseCase,
     private val setConversationArchived: SetConversationArchivedUseCase,
-    deleteConversationUseCase: DeleteConversationUseCase,
+    private val deleteConversationUseCase: DeleteConversationUseCase,
     observeDrafts: ObserveDraftsUseCase,
     observeChatFolders: ObserveChatFoldersUseCase,
     observeStarredMessages: ObserveStarredMessagesUseCase,
     private val searchMessages: SearchMessagesUseCase,
+    private val setChatFolders: SetChatFoldersUseCase,
 ) : ViewModel() {
     private val event = MutableStateFlow<ArchiveEvent?>(null)
     private val selectedFolder = MutableStateFlow<String?>(null)
@@ -200,6 +203,40 @@ class ArchiveViewModel(
         viewModelScope.launch {
             setConversationArchived(threadId, archived = false)
         }
+    }
+
+    /** Пакетно возвращает выбранные чаты из архива. */
+    fun unarchiveConversations(threadIds: Set<Long>) {
+        if (threadIds.isEmpty()) return
+        viewModelScope.launch {
+            threadIds.forEach { threadId -> setConversationArchived(threadId, archived = false) }
+        }
+    }
+
+    /** Пакетно назначает архивные чаты в папку; `null` снимает папку. */
+    fun assignFolderToThreads(
+        threadIds: Set<Long>,
+        folderId: String?,
+    ) {
+        if (threadIds.isEmpty()) return
+        val current = uiState.value.chatFolders
+        val valid = folderId?.takeIf { id -> current.folders.any { folder -> folder.id == id } }
+        val assignments =
+            if (valid == null) {
+                current.assignments - threadIds
+            } else {
+                current.assignments + threadIds.associateWith { valid }
+            }
+        viewModelScope.launch {
+            setChatFolders(current.copy(assignments = assignments))
+        }
+    }
+
+    /** Пакетное удаление из архива: одно окно отмены на все выбранные чаты. */
+    fun deleteConversations(threadIds: Set<Long>) {
+        if (threadIds.isEmpty()) return
+        threadIds.forEach(pendingDelete::stage)
+        event.value = ArchiveEvent.Deleted(threadIds.first())
     }
 
     /** Скрывает диалог сразу и запускает окно отмены: провайдер чистится по таймеру. */

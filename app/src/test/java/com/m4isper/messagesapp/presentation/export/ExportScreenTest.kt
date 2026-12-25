@@ -12,6 +12,7 @@ import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.domain.model.Participant
 import com.m4isper.messagesapp.domain.usecase.BuildBackupJsonUseCase
 import com.m4isper.messagesapp.domain.usecase.BuildBackupXmlUseCase
+import com.m4isper.messagesapp.domain.usecase.BuildHtmlExportUseCase
 import com.m4isper.messagesapp.domain.usecase.BuildTextExportUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
 import com.m4isper.messagesapp.testing.FakeArchiveStore
@@ -58,6 +59,7 @@ class ExportScreenTest {
                 buildBackupJson = BuildBackupJsonUseCase(conversations),
                 buildBackupXml = BuildBackupXmlUseCase(conversations),
                 buildTextExport = BuildTextExportUseCase(conversations),
+                buildHtmlExport = BuildHtmlExportUseCase(conversations),
             )
         compose.setContent {
             MessagesAppTheme(dynamicColor = false) {
@@ -128,5 +130,24 @@ class ExportScreenTest {
         compose.onNodeWithTag("export_format_json").performScrollTo().performClick()
         compose.waitForIdle()
         compose.onNodeWithTag("export_settings_only").assertExists()
+    }
+
+    @Test
+    fun `html format shows its hint hides settings only and needs chats`() {
+        setScreen()
+        compose.waitForIdle()
+
+        compose.onNodeWithTag("export_format_html").performScrollTo().performClick()
+        compose.waitForIdle()
+
+        compose.onNodeWithTag("export_html_hint").assertExists()
+        compose.onNodeWithTag("export_text_hint").assertDoesNotExist()
+        compose.onNodeWithTag("export_settings_only").assertDoesNotExist()
+        compose.onNodeWithTag("export_confirm").assertIsNotEnabled()
+
+        compose.onNodeWithTag("export_format_json").performScrollTo().performClick()
+        compose.waitForIdle()
+        compose.onNodeWithTag("export_settings_only").assertExists()
+        compose.onNodeWithTag("export_html_hint").assertDoesNotExist()
     }
 }

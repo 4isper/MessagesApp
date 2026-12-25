@@ -71,6 +71,18 @@ interface SettingsStore {
     /** Окончание тихих часов в минутах от полуночи. */
     suspend fun setQuietHoursEnd(minutes: Int)
 
+    /** Отдельное окно тихих часов на выходных. */
+    suspend fun setQuietHoursWeekendEnabled(enabled: Boolean)
+
+    /** Начало выходного окна тихих часов в минутах от полуночи. */
+    suspend fun setQuietHoursWeekendStart(minutes: Int)
+
+    /** Окончание выходного окна тихих часов в минутах от полуночи. */
+    suspend fun setQuietHoursWeekendEnd(minutes: Int)
+
+    /** Закреплённые и избранные чаты звучат даже в тихие часы. */
+    suspend fun setQuietHoursSkipImportant(enabled: Boolean)
+
     /** Время последней неудачной попытки автобэкапа; 0 — сбросить после успеха. */
     suspend fun setAutoBackupLastFailedAtMillis(millis: Long)
 
@@ -93,4 +105,7 @@ interface SettingsStore {
     suspend fun setAutoReplyStart(minutes: Int)
 
     suspend fun setAutoReplyEnd(minutes: Int)
+
+    /** Автоответ только отправителям из контактов. */
+    suspend fun setAutoReplyContactsOnly(enabled: Boolean)
 }

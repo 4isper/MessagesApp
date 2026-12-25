@@ -32,12 +32,11 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextOverflow
 import com.m4isper.messagesapp.R
-import com.m4isper.messagesapp.domain.model.RepeatRule
 import com.m4isper.messagesapp.domain.model.ScheduledMessage
 import com.m4isper.messagesapp.domain.model.SimInfo
 import com.m4isper.messagesapp.presentation.chat.DateTimePickerDialog
+import com.m4isper.messagesapp.presentation.chat.RepeatPicker
 import com.m4isper.messagesapp.presentation.chat.components.simDisplayLabel
-import com.m4isper.messagesapp.presentation.chat.labelRes
 import com.m4isper.messagesapp.presentation.common.format.formatMessageDateTime
 import com.m4isper.messagesapp.presentation.common.format.rememberTimePattern
 import java.time.ZoneId
@@ -103,25 +102,13 @@ internal fun ScheduledEditHost(
                 ) {
                     Text(stringResource(R.string.scheduled_edit_time, time))
                 }
-                Text(
-                    text = stringResource(R.string.schedule_repeat_title),
-                    style = MaterialTheme.typography.labelLarge,
+                RepeatPicker(
+                    repeat = edited.repeat,
+                    repeatDays = edited.repeatDays,
+                    baseDateMillis = edited.sendAtMillis,
+                    tagPrefix = "scheduled_edit_repeat",
+                    onChange = { rule, days -> edited = edited.copy(repeat = rule, repeatDays = days) },
                 )
-                Row(
-                    modifier = Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()),
-                ) {
-                    RepeatRule.entries.forEach { rule ->
-                        FilterChip(
-                            selected = edited.repeat == rule,
-                            onClick = { edited = edited.copy(repeat = rule) },
-                            label = { Text(stringResource(rule.labelRes())) },
-                            modifier =
-                                Modifier
-                                    .padding(end = spacing.xs)
-                                    .testTag("scheduled_edit_repeat_${rule.name.lowercase()}"),
-                        )
-                    }
-                }
                 ScheduledAttachmentsEditor(
                     item = edited,
                     onAdd = { picker.launch(arrayOf("*/*")) },

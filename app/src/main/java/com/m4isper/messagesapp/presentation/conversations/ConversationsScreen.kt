@@ -232,6 +232,9 @@ fun ConversationsScreen(
         onMarkReadSelected = { ids -> markReadAndCancelNotifications(context, viewModel, ids) },
         onMarkAllRead = { ids -> markReadAndCancelNotifications(context, viewModel, ids) },
         onAssignFolderSelected = { ids -> pendingFolderIds = ids },
+        onPinSelected = viewModel::setConversationsPinned,
+        onMuteSelected = viewModel::setConversationsMuted,
+        onClearFolderSelected = { ids -> viewModel.assignFolderToThreads(ids, folderId = null) },
         onOpenArchive = onOpenArchive,
         onOpenLocked = onOpenLocked,
         onOpenBlocked = onOpenBlocked,
@@ -480,6 +483,9 @@ private fun ConversationsScaffold(
     onMarkReadSelected: (Set<Long>) -> Unit,
     onMarkAllRead: (Set<Long>) -> Unit,
     onAssignFolderSelected: (Set<Long>) -> Unit,
+    onPinSelected: (Set<Long>, Boolean) -> Unit,
+    onMuteSelected: (Set<Long>, Boolean) -> Unit,
+    onClearFolderSelected: (Set<Long>) -> Unit,
     onOpenArchive: () -> Unit,
     onOpenLocked: () -> Unit,
     onOpenBlocked: () -> Unit,
@@ -537,6 +543,26 @@ private fun ConversationsScaffold(
                         clearSelection()
                     },
                     onDelete = { pendingBatchDelete = selectedIds },
+                    onPin = {
+                        onPinSelected(selectedIds, true)
+                        clearSelection()
+                    },
+                    onUnpin = {
+                        onPinSelected(selectedIds, false)
+                        clearSelection()
+                    },
+                    onMute = {
+                        onMuteSelected(selectedIds, true)
+                        clearSelection()
+                    },
+                    onUnmute = {
+                        onMuteSelected(selectedIds, false)
+                        clearSelection()
+                    },
+                    onClearFolder = {
+                        onClearFolderSelected(selectedIds)
+                        clearSelection()
+                    },
                 )
             } else {
                 ConversationsTopBar(

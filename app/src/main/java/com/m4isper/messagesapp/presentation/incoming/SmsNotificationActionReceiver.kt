@@ -7,7 +7,6 @@ import android.util.Log
 import androidx.core.app.RemoteInput
 import com.m4isper.messagesapp.MessagesApplication
 import com.m4isper.messagesapp.domain.model.SendMessageResult
-import com.m4isper.messagesapp.domain.model.isQuietAt
 import com.m4isper.messagesapp.presentation.chat.ReplyReminderReceiver
 import com.m4isper.messagesapp.presentation.widget.refreshWidgetsAndShortcuts
 import kotlinx.coroutines.CoroutineScope
@@ -43,7 +42,8 @@ class SmsNotificationActionReceiver : BroadcastReceiver() {
         if (application != null && threadId != null) {
             val isReply = action == ACTION_REPLY && replyText.isNotEmpty()
             val isRetry = action == ACTION_RETRY && messageId != null
-            val handledWithoutText = action == ACTION_MARK_READ || action == ACTION_BLOCK
+            val handledWithoutText =
+                action == ACTION_MARK_READ || action == ACTION_BLOCK || action == ACTION_SNOOZE_REMINDER
             if (handledWithoutText || isReply || isRetry) {
                 startWork(
                     application = application,
@@ -89,6 +89,8 @@ class SmsNotificationActionReceiver : BroadcastReceiver() {
                         }
                         is SendMessageResult.Rejected -> Log.w(TAG, "Quick reply rejected: ${result.reason}")
                     }
+                } else if (action == ACTION_SNOOZE_REMINDER) {
+                    snoozeReminder(application, threadId, address)
                 } else if (action == ACTION_BLOCK) {
                     if (address.isNotBlank()) graph.blockAddress(address)
                     refreshWidgetsAndShortcuts(application)
@@ -104,6 +106,24 @@ class SmsNotificationActionReceiver : BroadcastReceiver() {
                 if (!workDone) pendingResult.finish()
             }
         }
+    }
+
+    /** «Напомнить позже»: убирает текущее уведомление и будит о непрочитанном через час. */
+    private suspend fun snoozeReminder(
+        application: MessagesApplication,
+        threadId: Long,
+        address: String,
+    ) {
+        val participant = application.appGraph.contactsLookup.lookup(address)
+        IncomingSmsNotifier.cancel(application, threadId)
+        UnreadReminderScheduler.schedule(
+            context = application,
+            threadId = threadId,
+            address = address,
+            title = participant.label,
+            contactId = participant.contactId,
+            delayMillis = REMIND_LATER_DELAY_MS,
+        )
     }
 
     private suspend fun finishQuickReply(
@@ -170,7 +190,7 @@ class SmsNotificationActionReceiver : BroadcastReceiver() {
                 contactId = participant.contactId,
                 title = participant.label,
                 history = history,
-                muted = flags.isMuted(threadId) || settings.isQuietAt(System.currentTimeMillis()),
+                muted = flags.isMuted(threadId) || graph.isQuietForThread(threadId, settings, flags),
                 hideContent =
                     graph.observeSecurity().first().hideNotificationPreviews ||
                         flags.isLocked(threadId) ||
@@ -187,11 +207,13 @@ class SmsNotificationActionReceiver : BroadcastReceiver() {
         const val ACTION_MARK_READ = "com.m4isper.messagesapp.action.MARK_READ"
         const val ACTION_BLOCK = "com.m4isper.messagesapp.action.BLOCK"
         const val ACTION_RETRY = "com.m4isper.messagesapp.action.RETRY_SEND_FAILED"
+        const val ACTION_SNOOZE_REMINDER = "com.m4isper.messagesapp.action.SNOOZE_REMINDER"
         const val EXTRA_MESSAGE_ID = "com.m4isper.messagesapp.extra.MESSAGE_ID"
         const val EXTRA_IS_MMS = "com.m4isper.messagesapp.extra.IS_MMS"
         const val EXTRA_FROM_REMINDER = "com.m4isper.messagesapp.extra.FROM_REMINDER"
         private const val TAG = "SmsNotificationAction"
         private const val QUICK_REPLY_DISMISS_DELAY_MS = 1500L
+        private const val REMIND_LATER_DELAY_MS = 60L * 60L * 1000L
         private const val MILLIS_PER_MINUTE = 60_000L
     }
 }

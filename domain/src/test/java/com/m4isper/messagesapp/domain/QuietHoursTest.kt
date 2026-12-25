@@ -1,8 +1,10 @@
 package com.m4isper.messagesapp.domain
 
 import com.m4isper.messagesapp.domain.model.AppSettings
+import com.m4isper.messagesapp.domain.model.ConversationFlags
 import com.m4isper.messagesapp.domain.model.QuietHours
 import com.m4isper.messagesapp.domain.model.isQuietAt
+import com.m4isper.messagesapp.domain.model.isQuietFor
 import org.junit.jupiter.api.Assertions.assertEquals
 import org.junit.jupiter.api.Assertions.assertFalse
 import org.junit.jupiter.api.Assertions.assertTrue
@@ -57,6 +59,55 @@ class QuietHoursTest {
         assertFalse(settings(start = 60, end = 60).isQuietAt(at(1, 0), zone))
         val instant = at(23, 30)
         assertFalse(settings().isQuietAt(instant, ZoneId.of("UTC")))
+    }
+
+    private fun on(
+        date: String,
+        hour: Int,
+        minute: Int,
+    ): Long =
+        Instant
+            .parse("${date}T00:00:00Z")
+            .atZone(zone)
+            .withHour(hour)
+            .withMinute(minute)
+            .toInstant()
+            .toEpochMilli()
+
+    @Test
+    fun `weekend window overrides normal quiet hours on saturday and sunday only`() {
+        val values =
+            settings(enabled = true, start = 22 * 60, end = 8 * 60).copy(
+                quietHoursWeekendEnabled = true,
+                quietHoursWeekendStartMinutes = 10 * 60,
+                quietHoursWeekendEndMinutes = 12 * 60,
+            )
+
+        assertTrue(values.isQuietAt(on("2026-12-26", 11, 0), zone))
+        assertFalse(values.isQuietAt(on("2026-12-26", 13, 0), zone))
+        assertFalse(values.isQuietAt(on("2026-12-26", 7, 0), zone))
+        assertFalse(values.isQuietAt(on("2026-12-27", 9, 59), zone))
+        assertFalse(values.isQuietAt(on("2026-12-24", 11, 0), zone))
+        assertTrue(values.isQuietAt(on("2026-12-24", 23, 0), zone))
+
+        val weekdaysOnly = values.copy(quietHoursWeekendEnabled = false)
+        assertTrue(weekdaysOnly.isQuietAt(on("2026-12-26", 7, 0), zone))
+        assertFalse(weekdaysOnly.isQuietAt(on("2026-12-26", 11, 0), zone))
+    }
+
+    @Test
+    fun `quiet hours skip pinned and starred chats when exception is enabled`() {
+        val values = settings().copy(quietHoursSkipImportant = true)
+        val night = on("2026-12-24", 23, 0)
+        val pinned = ConversationFlags(pinnedThreadIds = setOf(1L))
+
+        assertFalse(values.isQuietFor(1L, pinned, emptySet(), night, zone))
+        assertFalse(values.isQuietFor(2L, ConversationFlags(), setOf(2L), night, zone))
+        assertTrue(values.isQuietFor(3L, pinned, setOf(2L), night, zone))
+        assertFalse(values.isQuietFor(1L, pinned, emptySet(), on("2026-12-24", 12, 0), zone))
+
+        val withoutException = values.copy(quietHoursSkipImportant = false)
+        assertTrue(withoutException.isQuietFor(1L, pinned, setOf(2L), night, zone))
     }
 
     @Test

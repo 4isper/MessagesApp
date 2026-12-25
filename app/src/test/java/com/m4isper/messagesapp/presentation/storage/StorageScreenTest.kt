@@ -1,11 +1,13 @@
 package com.m4isper.messagesapp.presentation.storage
 
+import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.assertTextContains
 import androidx.compose.ui.test.hasTestTag
 import androidx.compose.ui.test.junit4.v2.createComposeRule
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollToNode
+import com.m4isper.messagesapp.domain.model.AutoBackupRecord
 import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.domain.model.MmsQuality
 import com.m4isper.messagesapp.domain.model.Participant
@@ -18,10 +20,12 @@ import com.m4isper.messagesapp.domain.usecase.DeleteAllMessagesUseCase
 import com.m4isper.messagesapp.domain.usecase.DeleteMmsAttachmentsUseCase
 import com.m4isper.messagesapp.domain.usecase.ImportBackupUseCase
 import com.m4isper.messagesapp.domain.usecase.LoadStorageUsageUseCase
+import com.m4isper.messagesapp.domain.usecase.ObserveAutoBackupHistoryUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveSettingsUseCase
 import com.m4isper.messagesapp.domain.usecase.RestoreLatestAutoBackupUseCase
 import com.m4isper.messagesapp.testing.FakeArchiveStore
+import com.m4isper.messagesapp.testing.FakeAutoBackupHistoryStore
 import com.m4isper.messagesapp.testing.FakeAutoBackupStorage
 import com.m4isper.messagesapp.testing.FakeBlockStore
 import com.m4isper.messagesapp.testing.FakeConversationRepository
@@ -112,11 +116,13 @@ class StorageScreenTest {
         messageCount = 1,
     )
 
-    private fun setScreen() {
+    private fun setScreen(history: List<AutoBackupRecord> = emptyList()) {
+        val historyStore = FakeAutoBackupHistoryStore().apply { state.value = history }
         val viewModel =
             StorageViewModel(
                 observeConversations = ObserveConversationListUseCase(conversations, archive, block, flags, spam),
                 observeSettings = ObserveSettingsUseCase(settings),
+                observeBackupHistory = ObserveAutoBackupHistoryUseCase(historyStore),
                 loadUsage = LoadStorageUsageUseCase(repository),
                 deleteAllMessages = DeleteAllMessagesUseCase(repository),
                 deleteMmsAttachments = DeleteMmsAttachmentsUseCase(repository),
@@ -170,5 +176,33 @@ class StorageScreenTest {
         compose.onNodeWithTag("storage_chat_photos_2").assertExists()
         compose.onNodeWithTag("storage_chat_photos_2").assertTextContains("Photos: 2", substring = true)
         compose.onNodeWithTag("storage_chat_photos_1").assertDoesNotExist()
+    }
+
+    @Test
+    fun `backup history lists attempts and offers restore only for successful copies`() {
+        setScreen(
+            history =
+                listOf(
+                    AutoBackupRecord("messages-auto-backup-20261223-090000.json", 1_700_000_000_000L, 2048L),
+                    AutoBackupRecord(
+                        "messages-auto-backup-20261222-090000.json",
+                        1_699_000_000_000L,
+                        success = false,
+                    ),
+                ),
+        )
+        compose.waitForIdle()
+
+        compose
+            .onNodeWithTag("storage_list")
+            .performScrollToNode(hasTestTag("backup_history_restore_messages-auto-backup-20261223-090000.json"))
+        compose.waitForIdle()
+        compose
+            .onNodeWithTag("backup_history_restore_messages-auto-backup-20261223-090000.json")
+            .assertExists()
+            .assertIsDisplayed()
+        compose
+            .onNodeWithTag("backup_history_restore_messages-auto-backup-20261222-090000.json")
+            .assertDoesNotExist()
     }
 }

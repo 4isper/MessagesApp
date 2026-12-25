@@ -17,6 +17,7 @@ import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.launch
+import java.time.DayOfWeek
 
 /**
  * Будильник отложенного SMS: отправляет сообщение и убирает запись после
@@ -134,6 +135,13 @@ class ScheduledSendReceiver : BroadcastReceiver() {
         val threadId = intent.getLongExtra(EXTRA_THREAD_ID, -1L).takeIf { it > 0 }
         val sendAtMillis =
             intent.getLongExtra(EXTRA_SEND_AT, 0L).takeIf { it > 0 } ?: System.currentTimeMillis()
+        val repeatDays =
+            intent
+                .getStringExtra(EXTRA_REPEAT_DAYS)
+                .orEmpty()
+                .split(',')
+                .mapNotNull { name -> DayOfWeek.entries.firstOrNull { day -> day.name == name } }
+                .toSet()
         return ScheduledMessage(
             id = id,
             address = address,
@@ -142,6 +150,7 @@ class ScheduledSendReceiver : BroadcastReceiver() {
             subscriptionId = subscriptionId,
             threadId = threadId,
             repeat = RepeatRule.fromName(intent.getStringExtra(EXTRA_REPEAT)),
+            repeatDays = repeatDays,
             subject = subject,
             attachments = attachments,
         )
@@ -156,6 +165,7 @@ class ScheduledSendReceiver : BroadcastReceiver() {
         const val EXTRA_THREAD_ID = "com.m4isper.messagesapp.extra.THREAD_ID"
         const val EXTRA_SEND_AT = "com.m4isper.messagesapp.extra.SEND_AT"
         const val EXTRA_REPEAT = "com.m4isper.messagesapp.extra.REPEAT"
+        const val EXTRA_REPEAT_DAYS = "com.m4isper.messagesapp.extra.REPEAT_DAYS"
         const val EXTRA_SUBJECT = "com.m4isper.messagesapp.extra.SUBJECT"
         const val EXTRA_ATTACHMENTS = "com.m4isper.messagesapp.extra.ATTACHMENTS"
         private const val TAG = "ScheduledSend"

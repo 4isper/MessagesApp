@@ -7,6 +7,7 @@ import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.domain.model.ExportFormat
 import com.m4isper.messagesapp.domain.usecase.BuildBackupJsonUseCase
 import com.m4isper.messagesapp.domain.usecase.BuildBackupXmlUseCase
+import com.m4isper.messagesapp.domain.usecase.BuildHtmlExportUseCase
 import com.m4isper.messagesapp.domain.usecase.BuildTextExportUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
 import dev.zacsweers.metro.AppScope
@@ -61,6 +62,7 @@ class ExportViewModel(
     private val buildBackupJson: BuildBackupJsonUseCase,
     private val buildBackupXml: BuildBackupXmlUseCase,
     private val buildTextExport: BuildTextExportUseCase,
+    private val buildHtmlExport: BuildHtmlExportUseCase,
 ) : ViewModel() {
     private val selectedIds = MutableStateFlow<Set<Long>?>(null)
     private val format = MutableStateFlow(ExportFormat.JSON)
@@ -135,6 +137,12 @@ class ExportViewModel(
             ExportFormat.SMS_BACKUP_XML -> buildBackupXml(threadIds)
             ExportFormat.TEXT ->
                 buildTextExport(
+                    conversations = selectedConversations(threadIds),
+                    exportedAtMillis = System.currentTimeMillis(),
+                    options = textOptions,
+                )
+            ExportFormat.HTML ->
+                buildHtmlExport(
                     conversations = selectedConversations(threadIds),
                     exportedAtMillis = System.currentTimeMillis(),
                     options = textOptions,

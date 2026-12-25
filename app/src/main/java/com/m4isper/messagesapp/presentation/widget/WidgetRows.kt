@@ -23,8 +23,13 @@ internal fun widgetStrings(context: Context): WidgetStrings =
         lockedTitle = context.getString(R.string.widget_locked_title),
         lockedHint = context.getString(R.string.widget_locked_hint),
         markRead = context.getString(R.string.notification_action_mark_read),
+        markAllRead = context.getString(R.string.widget_mark_all_read),
+        unreadTotal = context.getString(R.string.widget_unread_total),
         newMessage = context.getString(R.string.shortcut_new_message),
     )
+
+/** Общее число непрочитанных в показанных строках виджета. */
+internal fun widgetUnreadTotal(conversations: List<WidgetConversation>): Int = conversations.sumOf { it.unreadCount }
 
 /** Состояние содержимого виджета по текущему списку диалогов. */
 internal fun widgetStateOf(

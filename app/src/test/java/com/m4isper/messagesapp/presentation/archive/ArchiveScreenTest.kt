@@ -18,6 +18,7 @@ import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveDraftsUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveStarredMessagesUseCase
 import com.m4isper.messagesapp.domain.usecase.SearchMessagesUseCase
+import com.m4isper.messagesapp.domain.usecase.SetChatFoldersUseCase
 import com.m4isper.messagesapp.domain.usecase.SetConversationArchivedUseCase
 import com.m4isper.messagesapp.testing.FakeArchiveStore
 import com.m4isper.messagesapp.testing.FakeBlockStore
@@ -29,6 +30,7 @@ import com.m4isper.messagesapp.testing.FakeSpamStore
 import com.m4isper.messagesapp.testing.FakeStarredStore
 import com.m4isper.messagesapp.ui.theme.MessagesAppTheme
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -76,6 +78,7 @@ class ArchiveScreenTest {
                 observeChatFolders = ObserveChatFoldersUseCase(folders),
                 observeStarredMessages = ObserveStarredMessagesUseCase(starred, conversations),
                 searchMessages = SearchMessagesUseCase(conversations, starred),
+                setChatFolders = SetChatFoldersUseCase(folders),
             )
         compose.setContent {
             MessagesAppTheme(dynamicColor = false) {
@@ -173,5 +176,40 @@ class ArchiveScreenTest {
         compose.onNodeWithTag("search_hit_sms-20").assertExists().performClick()
         compose.waitForIdle()
         assertEquals(1L, openedThread)
+    }
+
+    @Test
+    fun `selection mode batch unarchives and assigns folders from the archive`() {
+        conversations.conversations.value =
+            listOf(
+                summary(1L, "Анна", "Привет", 300L),
+                summary(2L, "Борис", "Дела", 200L),
+            )
+        archive.archived.value = setOf(1L, 2L)
+        folders.state.value = ChatFolders(folders = listOf(ChatFolder("f1", "Семья")))
+        setScreen()
+        compose.waitForIdle()
+
+        compose.onNodeWithTag("archive_select").performClick()
+        compose.waitForIdle()
+        compose.onNodeWithTag("archive_selection_top_bar").assertExists()
+
+        compose.onNodeWithTag("conversation_1").performClick()
+        compose.waitForIdle()
+        compose.onNodeWithTag("archive_selection_unarchive").performClick()
+        compose.waitForIdle()
+        assertFalse(1L in archive.archived.value)
+        compose.onNodeWithTag("archive_selection_top_bar").assertDoesNotExist()
+
+        compose.onNodeWithTag("archive_select").performClick()
+        compose.waitForIdle()
+        compose.onNodeWithTag("conversation_2").performClick()
+        compose.waitForIdle()
+        compose.onNodeWithTag("archive_selection_folder").performClick()
+        compose.waitForIdle()
+        compose.onNodeWithTag("folder_assign_f1").performClick()
+        compose.waitForIdle()
+        assertEquals("f1", folders.state.value.assignments[2L])
+        compose.onNodeWithTag("archive_selection_top_bar").assertDoesNotExist()
     }
 }

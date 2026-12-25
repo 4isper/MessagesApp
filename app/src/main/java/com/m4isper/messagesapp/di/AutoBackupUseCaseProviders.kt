@@ -1,10 +1,12 @@
 package com.m4isper.messagesapp.di
 
+import com.m4isper.messagesapp.domain.repository.AutoBackupHistoryStore
 import com.m4isper.messagesapp.domain.repository.AutoBackupStorage
 import com.m4isper.messagesapp.domain.repository.ConversationRepository
 import com.m4isper.messagesapp.domain.repository.SettingsStore
 import com.m4isper.messagesapp.domain.usecase.CollectBackupPreferencesUseCase
 import com.m4isper.messagesapp.domain.usecase.ImportBackupUseCase
+import com.m4isper.messagesapp.domain.usecase.ObserveAutoBackupHistoryUseCase
 import com.m4isper.messagesapp.domain.usecase.RestoreLatestAutoBackupUseCase
 import com.m4isper.messagesapp.domain.usecase.RunAutoBackupUseCase
 import com.m4isper.messagesapp.domain.usecase.SetAutoBackupFolderUseCase
@@ -21,7 +23,12 @@ interface AutoBackupUseCaseProviders {
         repository: ConversationRepository,
         storage: AutoBackupStorage,
         preferences: CollectBackupPreferencesUseCase,
-    ): RunAutoBackupUseCase = RunAutoBackupUseCase(settingsStore, repository, storage, preferences)
+        history: AutoBackupHistoryStore,
+    ): RunAutoBackupUseCase = RunAutoBackupUseCase(settingsStore, repository, storage, preferences, history)
+
+    @Provides
+    fun provideObserveAutoBackupHistoryUseCase(history: AutoBackupHistoryStore): ObserveAutoBackupHistoryUseCase =
+        ObserveAutoBackupHistoryUseCase(history)
 
     @Provides
     fun provideRestoreLatestAutoBackupUseCase(

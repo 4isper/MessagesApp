@@ -12,4 +12,16 @@ class SetQuietHoursUseCase(
     suspend fun setStart(minutes: Int) = store.setQuietHoursStart(QuietHours.normalizeMinutes(minutes))
 
     suspend fun setEnd(minutes: Int) = store.setQuietHoursEnd(QuietHours.normalizeMinutes(minutes))
+
+    /** Включает или выключает отдельное окно тихих часов на выходных. */
+    suspend fun setWeekendEnabled(enabled: Boolean) = store.setQuietHoursWeekendEnabled(enabled)
+
+    /** Начало выходного окна тихих часов. */
+    suspend fun setWeekendStart(minutes: Int) = store.setQuietHoursWeekendStart(QuietHours.normalizeMinutes(minutes))
+
+    /** Окончание выходного окна тихих часов. */
+    suspend fun setWeekendEnd(minutes: Int) = store.setQuietHoursWeekendEnd(QuietHours.normalizeMinutes(minutes))
+
+    /** Пропускать ли тихие часы для закреплённых и избранных чатов. */
+    suspend fun setSkipImportant(enabled: Boolean) = store.setQuietHoursSkipImportant(enabled)
 }

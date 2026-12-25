@@ -8,6 +8,7 @@ import com.m4isper.messagesapp.domain.model.ExportFormat
 import com.m4isper.messagesapp.domain.model.Participant
 import com.m4isper.messagesapp.domain.usecase.BuildBackupJsonUseCase
 import com.m4isper.messagesapp.domain.usecase.BuildBackupXmlUseCase
+import com.m4isper.messagesapp.domain.usecase.BuildHtmlExportUseCase
 import com.m4isper.messagesapp.domain.usecase.BuildTextExportUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationListUseCase
 import com.m4isper.messagesapp.testing.FakeArchiveStore
@@ -70,6 +71,7 @@ class ExportViewModelTest {
             buildBackupJson = BuildBackupJsonUseCase(conversations),
             buildBackupXml = BuildBackupXmlUseCase(conversations),
             buildTextExport = BuildTextExportUseCase(conversations),
+            buildHtmlExport = BuildHtmlExportUseCase(conversations),
         )
 
     private fun TestScope.collectState(viewModel: ExportViewModel) {
@@ -291,5 +293,35 @@ class ExportViewModelTest {
                 viewModel.uiState.value.visibleConversations
                     .map { it.threadId },
             )
+        }
+
+    @Test
+    fun `html export builds a self-contained page with embedded photos`() =
+        runTest {
+            conversations.conversations.value = listOf(summary(1L, "Анна", 200L))
+            conversations.backupMessages =
+                listOf(
+                    BackupMessage(
+                        address = "+79990001122",
+                        body = "Привет из HTML",
+                        timestampMillis = 1_000L,
+                        outgoing = false,
+                        read = true,
+                        isMms = true,
+                        attachments = listOf(BackupAttachment("image/jpeg", "photo.jpg", "AQID")),
+                        threadId = 1L,
+                    ),
+                )
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            advanceUntilIdle()
+
+            val html = viewModel.buildContent(setOf(1L), ExportFormat.HTML, textOptions)
+
+            assertTrue(html.startsWith("<!DOCTYPE html>"))
+            assertTrue(html.contains("Привет из HTML"))
+            assertTrue(html.contains("data:image/jpeg;base64,AQID"))
+            assertTrue(html.contains("photo.jpg"))
+            assertFalse(html.contains("Контакты"))
         }
 }

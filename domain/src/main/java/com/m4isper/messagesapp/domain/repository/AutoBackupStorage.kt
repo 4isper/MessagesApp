@@ -13,4 +13,10 @@ interface AutoBackupStorage {
 
     /** Самая свежая автокопия из папки [folderUri] по имени файла; null — копий нет или нет доступа. */
     suspend fun readLatest(folderUri: String): AutoBackupSnapshot?
+
+    /** Конкретная автокопия [fileName] из папки [folderUri]; null — файла нет или нет доступа. */
+    suspend fun read(
+        folderUri: String,
+        fileName: String,
+    ): AutoBackupSnapshot? = null
 }

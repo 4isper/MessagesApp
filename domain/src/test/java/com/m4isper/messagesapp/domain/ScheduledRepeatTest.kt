@@ -6,6 +6,7 @@ import com.m4isper.messagesapp.domain.model.nextOccurrence
 import org.junit.jupiter.api.Assertions.assertEquals
 import org.junit.jupiter.api.Assertions.assertNull
 import org.junit.jupiter.api.Test
+import java.time.DayOfWeek
 import java.time.ZoneId
 import java.time.ZonedDateTime
 
@@ -62,6 +63,43 @@ class ScheduledRepeatTest {
             millis(2026, 12, 28),
             message(friday, RepeatRule.WEEKDAYS).nextOccurrence(friday + 1_000L, zone)?.sendAtMillis,
         )
+    }
+
+    @Test
+    fun `selected days repeat only on chosen weekdays`() {
+        val thursday = millis(2026, 12, 24, hour = 10)
+        val days = setOf(DayOfWeek.MONDAY, DayOfWeek.WEDNESDAY, DayOfWeek.FRIDAY)
+        assertEquals(
+            millis(2026, 12, 25, hour = 10),
+            RepeatRule.SELECTED_DAYS.nextSendAt(thursday, thursday + 1_000L, zone, days),
+        )
+        assertEquals(
+            millis(2026, 12, 28, hour = 10),
+            RepeatRule.SELECTED_DAYS.nextSendAt(thursday, millis(2026, 12, 25, hour = 11), zone, days),
+        )
+        val friday = millis(2026, 12, 25, hour = 10)
+        assertEquals(
+            millis(2026, 12, 28, hour = 10),
+            RepeatRule.SELECTED_DAYS.nextSendAt(friday, friday + 1_000L, zone, days),
+        )
+        val message =
+            ScheduledMessage(
+                "id",
+                "+79990001122",
+                "Текст",
+                friday,
+                repeat = RepeatRule.SELECTED_DAYS,
+                repeatDays = days,
+            )
+        assertEquals(
+            millis(2026, 12, 28, hour = 10),
+            message.nextOccurrence(friday + 1_000L, zone)?.sendAtMillis,
+        )
+        assertEquals(
+            millis(2026, 12, 28, hour = 10),
+            RepeatRule.SELECTED_DAYS.nextSendAt(friday, friday + 1_000L, zone, emptySet()),
+        )
+        assertEquals(RepeatRule.SELECTED_DAYS, RepeatRule.fromName("SELECTED_DAYS"))
     }
 
     @Test

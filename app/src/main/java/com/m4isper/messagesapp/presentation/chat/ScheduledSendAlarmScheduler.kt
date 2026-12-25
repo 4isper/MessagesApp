@@ -63,6 +63,12 @@ class ScheduledSendAlarmScheduler(
                 message.subscriptionId?.let { putExtra(ScheduledSendReceiver.EXTRA_SUBSCRIPTION_ID, it) }
                 message.threadId?.let { putExtra(ScheduledSendReceiver.EXTRA_THREAD_ID, it) }
                 putExtra(ScheduledSendReceiver.EXTRA_REPEAT, message.repeat.name)
+                if (message.repeatDays.isNotEmpty()) {
+                    putExtra(
+                        ScheduledSendReceiver.EXTRA_REPEAT_DAYS,
+                        message.repeatDays.joinToString(separator = ",") { day -> day.name },
+                    )
+                }
                 if (message.subject.isNotBlank()) {
                     putExtra(ScheduledSendReceiver.EXTRA_SUBJECT, message.subject)
                 }

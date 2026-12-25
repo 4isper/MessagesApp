@@ -28,7 +28,7 @@ import com.m4isper.messagesapp.presentation.shortcuts.ConversationShortcuts
  * и «Прочитано» прямо из шторки, тап — сразу в диалог. Активный диалог получает
  * метаданные пузыря, чтобы его можно было свернуть в плавающее окно.
  */
-@Suppress("TooManyFunctions") // Осознанно: уведомление, его содержимое, действия и каналы в одном месте.
+@Suppress("TooManyFunctions", "LargeClass") // Осознанно: уведомление, его содержимое, действия и каналы в одном месте.
 object IncomingSmsNotifier {
     const val CHANNEL_ID = "messages"
     const val CHANNEL_ID_MUTED = "messages_silent"
@@ -83,6 +83,7 @@ object IncomingSmsNotifier {
         reminderDelayMillis: Long = UnreadReminderScheduler.DEFAULT_DELAY_MS,
         soundUri: String? = null,
         vibrate: Boolean = true,
+        reminder: Boolean = false,
     ) {
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU &&
             !hasPermission(context, Manifest.permission.POST_NOTIFICATIONS)
@@ -93,7 +94,7 @@ object IncomingSmsNotifier {
         val manager = ui.getSystemService(NotificationManager::class.java) ?: return
         val channelId = resolveChannel(ui, manager, threadId, title, muted, soundUri, vibrate)
         val notification =
-            buildNotification(ui, channelId, threadId, address, contactId, title, history, muted, hideContent)
+            buildNotification(ui, channelId, threadId, address, contactId, title, history, muted, hideContent, reminder)
         manager.notify(threadId.toInt(), notification.build())
         if (!muted && reminderDelayMillis > 0) {
             UnreadReminderScheduler.schedule(ui, threadId, address, title, contactId, reminderDelayMillis)
@@ -157,6 +158,7 @@ object IncomingSmsNotifier {
         history: List<Message>,
         muted: Boolean,
         hideContent: Boolean,
+        reminder: Boolean,
     ): NotificationCompat.Builder {
         val latestIncoming = history.lastOrNull { !it.isOutgoing }
         val previewText = latestIncoming?.let { previewOf(context, it) }.orEmpty()
@@ -173,10 +175,7 @@ object IncomingSmsNotifier {
                 .setCategory(NotificationCompat.CATEGORY_MESSAGE)
                 .setNumber(unreadCount)
                 .setPriority(if (muted) NotificationCompat.PRIORITY_LOW else NotificationCompat.PRIORITY_HIGH)
-                .addAction(replyAction(context, threadId, address))
-                .addAction(callAction(context, address))
-                .addAction(markReadAction(context, threadId))
-                .addAction(blockAction(context, threadId, address))
+        addActions(builder, context, threadId, address, reminder)
         applyContent(builder, context, title, address, history, hideContent, previewText)
         if (otpCode != null) {
             builder.addAction(copyCodeAction(context, threadId, otpCode))
@@ -185,6 +184,39 @@ object IncomingSmsNotifier {
             applyBubble(builder, context, threadId, address, title, contactId)
         }
         return builder
+    }
+
+    /**
+     * Действия уведомления. Напоминание о непрочитанном выводит «Напомнить позже» в первых
+     * трёх кнопках, которые видны в шторке; у обычного уведомления порядок привычный.
+     */
+    private fun addActions(
+        builder: NotificationCompat.Builder,
+        context: Context,
+        threadId: Long,
+        address: String,
+        reminder: Boolean,
+    ) {
+        val reply = replyAction(context, threadId, address)
+        val call = callAction(context, address)
+        val markRead = markReadAction(context, threadId)
+        val remindLater = remindLaterAction(context, threadId, address)
+        val block = blockAction(context, threadId, address)
+        if (reminder) {
+            builder
+                .addAction(reply)
+                .addAction(markRead)
+                .addAction(remindLater)
+                .addAction(call)
+                .addAction(block)
+        } else {
+            builder
+                .addAction(reply)
+                .addAction(call)
+                .addAction(markRead)
+                .addAction(block)
+                .addAction(remindLater)
+        }
     }
 
     /** Пузырь поверх других приложений для активного диалога; беззвучные и скрытые не пузырятся. */
@@ -438,6 +470,33 @@ object IncomingSmsNotifier {
             ).build()
     }
 
+    /** Закрывает уведомление и просит напомнить о непрочитанном через час. */
+    private fun remindLaterAction(
+        context: Context,
+        threadId: Long,
+        address: String,
+    ): NotificationCompat.Action {
+        val intent =
+            Intent(context, SmsNotificationActionReceiver::class.java).apply {
+                action = SmsNotificationActionReceiver.ACTION_SNOOZE_REMINDER
+                putExtra(EXTRA_THREAD_ID, threadId)
+                putExtra(EXTRA_ADDRESS, address)
+            }
+        val pendingIntent =
+            PendingIntent.getBroadcast(
+                context,
+                threadId.toInt() + REMIND_LATER_REQUEST_OFFSET,
+                intent,
+                PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE,
+            )
+        return NotificationCompat.Action
+            .Builder(
+                R.drawable.ic_schedule,
+                context.getString(R.string.notification_action_remind_later),
+                pendingIntent,
+            ).build()
+    }
+
     private fun markReadAction(
         context: Context,
         threadId: Long,
@@ -465,6 +524,7 @@ object IncomingSmsNotifier {
     private const val HISTORY_LIMIT = 6
     private const val BUBBLE_HEIGHT_DP = 600
     private const val MARK_READ_REQUEST_OFFSET = 100_000
+    private const val REMIND_LATER_REQUEST_OFFSET = 170_000
     private const val BLOCK_REQUEST_OFFSET = 150_000
     private const val CALL_REQUEST_OFFSET = 160_000
 }

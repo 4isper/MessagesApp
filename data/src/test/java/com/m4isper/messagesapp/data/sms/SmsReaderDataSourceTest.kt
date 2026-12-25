@@ -331,6 +331,71 @@ class SmsReaderDataSourceTest {
     }
 
     @Test
+    fun `mms smil presentation becomes ordered slides with captions`() {
+        provider.onQuery = { call ->
+            when (call.uri.toString()) {
+                "content://sms" -> null
+                "content://mms" ->
+                    cursorOf(
+                        mmsRow(id = 8, box = SmsColumns.MMS_BOX_INBOX, dateSeconds = 20, subject = "Слайды", read = 0),
+                    )
+                "content://mms/part" ->
+                    cursorOf(
+                        mapOf(
+                            "_id" to 81L,
+                            "mid" to 8L,
+                            "ct" to "application/smil",
+                            "text" to
+                                "<smil><body>" +
+                                "<par dur=\"5s\"><img src=\"cid:image1.jpg\"/><text src=\"cid:text1.txt\"/></par>" +
+                                "<par dur=\"3s\"><img src=\"image2.png\"/><text>Второй</text></par>" +
+                                "</body></smil>",
+                            "name" to null,
+                        ),
+                        mapOf(
+                            "_id" to 82L,
+                            "mid" to 8L,
+                            "ct" to "image/jpeg",
+                            "text" to null,
+                            "name" to "image1.jpg",
+                            "cid" to "image1.jpg",
+                            "fn" to "image1.jpg",
+                        ),
+                        mapOf(
+                            "_id" to 83L,
+                            "mid" to 8L,
+                            "ct" to "text/plain",
+                            "text" to "Подпись",
+                            "name" to "text1.txt",
+                            "cid" to "text1.txt",
+                        ),
+                        mapOf(
+                            "_id" to 84L,
+                            "mid" to 8L,
+                            "ct" to "image/png",
+                            "text" to null,
+                            "name" to "image2.png",
+                            "cl" to "http://mms/image2.png",
+                        ),
+                    )
+                else -> null
+            }
+        }
+
+        val mms = reader.loadMessages(7L).single()
+
+        assertEquals(2, mms.attachments.size)
+        assertEquals(listOf(82L, 84L), mms.attachments.map { it.partId })
+        assertEquals(2, mms.slides.size)
+        assertEquals(82L, mms.slides[0].imagePartId)
+        assertEquals("Подпись", mms.slides[0].caption)
+        assertEquals(5_000L, mms.slides[0].durationMillis)
+        assertEquals(84L, mms.slides[1].imagePartId)
+        assertEquals("Второй", mms.slides[1].caption)
+        assertEquals(3_000L, mms.slides[1].durationMillis)
+    }
+
+    @Test
     fun `mms text part stored as a file is decoded from the part stream`() {
         provider.onQuery = { call ->
             when (call.uri.toString()) {

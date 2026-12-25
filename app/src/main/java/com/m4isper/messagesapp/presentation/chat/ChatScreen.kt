@@ -201,6 +201,7 @@ fun ChatScreen(
     var scheduleOpen by remember { mutableStateOf(false) }
     var attachmentSheetOpen by remember { mutableStateOf(false) }
     var soundSheetOpen by remember { mutableStateOf(false) }
+    var autoReplyTextDialogOpen by remember { mutableStateOf(false) }
     var snoozeSheetOpen by remember { mutableStateOf(false) }
     var reminderSheetOpen by remember { mutableStateOf(false) }
     var appLockDialogOpen by remember { mutableStateOf(false) }
@@ -782,8 +783,8 @@ fun ChatScreen(
 
     if (scheduleOpen) {
         ScheduleSheet(
-            onPickAt = { sendAtMillis, repeat ->
-                viewModel.scheduleDraftAt(sendAtMillis, repeat)
+            onPickAt = { sendAtMillis, repeat, repeatDays ->
+                viewModel.scheduleDraftAt(sendAtMillis, repeat, repeatDays)
                 scheduleOpen = false
             },
             onDismiss = { scheduleOpen = false },
@@ -838,6 +839,7 @@ fun ChatScreen(
             vibration = uiState.chatVibration,
             hidePreview = uiState.chatHidePreview,
             autoReply = uiState.chatAutoReply,
+            autoReplyText = uiState.chatAutoReplyText,
             muted = uiState.chatMuted,
             muteUntilMillis = uiState.chatMuteUntilMillis,
             onPickSound = {
@@ -861,6 +863,10 @@ fun ChatScreen(
             onVibrationChange = viewModel::setChatVibration,
             onHidePreviewChange = viewModel::setChatHidePreview,
             onAutoReplyChange = viewModel::setChatAutoReply,
+            onEditAutoReplyText = {
+                soundSheetOpen = false
+                autoReplyTextDialogOpen = true
+            },
             onMuteOff = {
                 viewModel.setChatMuted(false)
                 soundSheetOpen = false
@@ -874,6 +880,21 @@ fun ChatScreen(
                 soundSheetOpen = false
             },
             onDismiss = { soundSheetOpen = false },
+        )
+    }
+
+    if (autoReplyTextDialogOpen) {
+        ChatAutoReplyTextDialog(
+            initial = uiState.chatAutoReplyText,
+            onSave = { text ->
+                autoReplyTextDialogOpen = false
+                viewModel.setChatAutoReplyText(text)
+            },
+            onClear = {
+                autoReplyTextDialogOpen = false
+                viewModel.setChatAutoReplyText("")
+            },
+            onDismiss = { autoReplyTextDialogOpen = false },
         )
     }
 

@@ -24,6 +24,7 @@ import com.m4isper.messagesapp.domain.usecase.ObserveMessagesUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveScheduledMessagesUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveSecurityUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveSettingsUseCase
+import com.m4isper.messagesapp.domain.usecase.ObserveStarredMessagesUseCase
 import com.m4isper.messagesapp.domain.usecase.PruneOrphanChatDataUseCase
 import com.m4isper.messagesapp.domain.usecase.RetryMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.RunAutoBackupUseCase
@@ -52,6 +53,7 @@ interface AppGraph :
     ConversationStyleUseCaseProviders,
     RetentionUseCaseProviders,
     SearchBackupUseCaseProviders,
+    ExportUseCaseProviders,
     StorageUseCaseProviders,
     StarredUseCaseProviders,
     SecurityUseCaseProviders,
@@ -82,6 +84,9 @@ interface AppGraph :
 
     /** Автоответ на входящее SMS, когда он включён и активен по расписанию. */
     val autoReply: AutoReplyUseCase
+
+    /** Избранные сообщения: тихие часы пропускают чаты со звёздочкой. */
+    val observeStarredMessages: ObserveStarredMessagesUseCase
 
     /** Автоповтор упавшей отправки: счётчик попыток, будильник и сброс при успехе. */
     val failedSendAutoRetry: FailedSendAutoRetry

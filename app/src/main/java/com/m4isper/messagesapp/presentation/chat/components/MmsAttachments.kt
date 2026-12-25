@@ -11,9 +11,11 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.AttachFile
+import androidx.compose.material.icons.filled.Slideshow
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -34,6 +36,7 @@ import coil3.request.ImageRequest
 import coil3.request.crossfade
 import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.domain.model.MmsAttachment
+import com.m4isper.messagesapp.domain.model.MmsSlide
 import com.m4isper.messagesapp.ui.theme.LocalSpacing
 
 /**
@@ -45,11 +48,32 @@ internal fun MmsAttachmentStrip(
     attachments: List<MmsAttachment>,
     contentColor: Color,
     modifier: Modifier = Modifier,
+    slides: List<MmsSlide> = emptyList(),
 ) {
     val spacing = LocalSpacing.current
     var viewerPartId by remember { mutableStateOf<Long?>(null) }
+    var showSlides by remember { mutableStateOf(false) }
     Box(modifier = modifier) {
         Column(verticalArrangement = Arrangement.spacedBy(spacing.xs)) {
+            if (slides.isNotEmpty()) {
+                TextButton(
+                    onClick = { showSlides = true },
+                    modifier = Modifier.testTag("mms_slides_open"),
+                ) {
+                    Icon(
+                        imageVector = Icons.Filled.Slideshow,
+                        contentDescription = null,
+                        tint = contentColor,
+                        modifier = Modifier.width(ICON_SIZE).height(ICON_SIZE),
+                    )
+                    Spacer(modifier = Modifier.width(spacing.xs))
+                    Text(
+                        text = stringResource(R.string.mms_slides_open, slides.size),
+                        color = contentColor,
+                        style = MaterialTheme.typography.bodySmall,
+                    )
+                }
+            }
             attachments.forEachIndexed { index, attachment ->
                 when {
                     attachment.isImage ->
@@ -70,6 +94,9 @@ internal fun MmsAttachmentStrip(
             initialPartId = partId,
             onDismiss = { viewerPartId = null },
         )
+    }
+    if (showSlides && slides.isNotEmpty()) {
+        MmsSlideshowDialog(slides = slides, onDismiss = { showSlides = false })
     }
 }
 

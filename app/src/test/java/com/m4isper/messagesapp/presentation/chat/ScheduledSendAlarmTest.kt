@@ -3,6 +3,7 @@ package com.m4isper.messagesapp.presentation.chat
 import android.app.AlarmManager
 import android.content.Intent
 import com.m4isper.messagesapp.data.scheduled.SharedPrefsScheduledStore
+import com.m4isper.messagesapp.domain.model.RepeatRule
 import com.m4isper.messagesapp.domain.model.ScheduledMessage
 import com.m4isper.messagesapp.testing.operationIntent
 import com.m4isper.messagesapp.testing.receiveWithResult
@@ -16,6 +17,7 @@ import org.robolectric.RuntimeEnvironment
 import org.robolectric.Shadows.shadowOf
 import org.robolectric.annotation.Config
 import org.robolectric.shadows.ShadowAlarmManager
+import java.time.DayOfWeek
 
 @RunWith(RobolectricTestRunner::class)
 @Config(sdk = [34])
@@ -115,5 +117,26 @@ class ScheduledSendAlarmTest {
             Thread.sleep(20)
         }
         assertTrue("condition was not met in time", condition())
+    }
+
+    @Test
+    fun `selected weekdays survive in alarm extras`() {
+        val message =
+            ScheduledMessage(
+                id = "scheduled-days",
+                address = "+79990001122",
+                body = "По дням",
+                sendAtMillis = System.currentTimeMillis() + 60_000L,
+                repeat = RepeatRule.SELECTED_DAYS,
+                repeatDays = setOf(DayOfWeek.MONDAY, DayOfWeek.FRIDAY),
+            )
+
+        scheduler.schedule(message)
+
+        val intent = shadowOf(shadowOf(alarmManager).scheduledAlarms.single().operationIntent()).savedIntent
+        assertEquals(RepeatRule.SELECTED_DAYS.name, intent.getStringExtra(ScheduledSendReceiver.EXTRA_REPEAT))
+        assertEquals("MONDAY,FRIDAY", intent.getStringExtra(ScheduledSendReceiver.EXTRA_REPEAT_DAYS))
+        scheduler.cancel(message.id)
+        assertTrue(scheduledAlarms().isEmpty())
     }
 }

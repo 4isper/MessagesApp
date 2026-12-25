@@ -64,6 +64,12 @@ interface ConversationFlagsStore {
         hidden: Boolean,
     )
 
+    /** Свой текст автоответа для диалога; `null` или пустая строка возвращают глобальный. */
+    suspend fun setAutoReplyText(
+        threadId: Long,
+        text: String?,
+    )
+
     /** Удаляет все локальные флаги веток, которых нет в [existingThreadIds]. */
     suspend fun prune(existingThreadIds: Set<Long>)
 }

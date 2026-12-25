@@ -39,6 +39,8 @@ import androidx.compose.material.icons.filled.Notifications
 import androidx.compose.material.icons.filled.NotificationsOff
 import androidx.compose.material.icons.filled.Palette
 import androidx.compose.material.icons.filled.Password
+import androidx.compose.material.icons.filled.Person
+import androidx.compose.material.icons.filled.PushPin
 import androidx.compose.material.icons.filled.Quickreply
 import androidx.compose.material.icons.filled.Refresh
 import androidx.compose.material.icons.filled.Report
@@ -110,12 +112,6 @@ import dev.zacsweers.metrox.viewmodel.metroViewModel
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-
-/** Листы выбора, которые открывает свёрнутая строка настроек. */
-private enum class QuietHoursTarget {
-    START,
-    END,
-}
 
 private enum class SettingsSheet {
     THEME,
@@ -365,6 +361,38 @@ fun SettingsScreen(
                             onClick = { quietHoursTarget = QuietHoursTarget.END },
                             testTag = "settings_quiet_hours_end",
                         )
+                        SettingsSwitch(
+                            icon = Icons.Filled.PushPin,
+                            label = stringResource(R.string.settings_quiet_hours_skip_important_title),
+                            description = stringResource(R.string.settings_quiet_hours_skip_important_summary),
+                            checked = settings.quietHoursSkipImportant,
+                            onCheckedChange = viewModel::setQuietHoursSkipImportant,
+                            testTag = "settings_quiet_hours_skip_important",
+                        )
+                        SettingsSwitch(
+                            icon = Icons.Filled.Schedule,
+                            label = stringResource(R.string.settings_quiet_hours_weekend_title),
+                            description = stringResource(R.string.settings_quiet_hours_weekend_summary),
+                            checked = settings.quietHoursWeekendEnabled,
+                            onCheckedChange = viewModel::setQuietHoursWeekendEnabled,
+                            testTag = "settings_quiet_hours_weekend",
+                        )
+                        if (settings.quietHoursWeekendEnabled) {
+                            SettingsChoiceRow(
+                                icon = Icons.Filled.Schedule,
+                                title = stringResource(R.string.settings_quiet_hours_weekend_start_title),
+                                value = formatQuietTime(settings.quietHoursWeekendStartMinutes),
+                                onClick = { quietHoursTarget = QuietHoursTarget.WEEKEND_START },
+                                testTag = "settings_quiet_hours_weekend_start",
+                            )
+                            SettingsChoiceRow(
+                                icon = Icons.Filled.Schedule,
+                                title = stringResource(R.string.settings_quiet_hours_weekend_end_title),
+                                value = formatQuietTime(settings.quietHoursWeekendEndMinutes),
+                                onClick = { quietHoursTarget = QuietHoursTarget.WEEKEND_END },
+                                testTag = "settings_quiet_hours_weekend_end",
+                            )
+                        }
                     }
                     SettingsSwitch(
                         icon = Icons.Filled.Quickreply,
@@ -392,6 +420,14 @@ fun SettingsScreen(
                                 },
                             onClick = { showAutoReplyTextDialog = true },
                             testTag = "settings_auto_reply_text",
+                        )
+                        SettingsSwitch(
+                            icon = Icons.Filled.Person,
+                            label = stringResource(R.string.settings_auto_reply_contacts_only_title),
+                            description = stringResource(R.string.settings_auto_reply_contacts_only_summary),
+                            checked = settings.autoReplyContactsOnly,
+                            onCheckedChange = viewModel::setAutoReplyContactsOnly,
+                            testTag = "settings_auto_reply_contacts_only",
                         )
                         val allDay = settings.autoReplyStartMinutes == settings.autoReplyEndMinutes
                         SettingsChoiceRow(
@@ -716,21 +752,24 @@ fun SettingsScreen(
         )
     }
     quietHoursTarget?.let { target ->
-        val isStart = target == QuietHoursTarget.START
         QuietHoursTimeDialog(
-            title =
-                stringResource(
-                    if (isStart) {
-                        R.string.settings_quiet_hours_start_pick
-                    } else {
-                        R.string.settings_quiet_hours_end_pick
-                    },
-                ),
-            initialMinutes = if (isStart) settings.quietHoursStartMinutes else settings.quietHoursEndMinutes,
-            confirmTestTag = if (isStart) "quiet_hours_start_confirm" else "quiet_hours_end_confirm",
+            title = stringResource(quietHoursPickTitle(target)),
+            initialMinutes = quietHoursInitialMinutes(settings, target),
+            confirmTestTag =
+                when (target) {
+                    QuietHoursTarget.START -> "quiet_hours_start_confirm"
+                    QuietHoursTarget.END -> "quiet_hours_end_confirm"
+                    QuietHoursTarget.WEEKEND_START -> "quiet_hours_weekend_start_confirm"
+                    QuietHoursTarget.WEEKEND_END -> "quiet_hours_weekend_end_confirm"
+                },
             onPicked = { minutes ->
                 quietHoursTarget = null
-                if (isStart) viewModel.setQuietHoursStart(minutes) else viewModel.setQuietHoursEnd(minutes)
+                when (target) {
+                    QuietHoursTarget.START -> viewModel.setQuietHoursStart(minutes)
+                    QuietHoursTarget.END -> viewModel.setQuietHoursEnd(minutes)
+                    QuietHoursTarget.WEEKEND_START -> viewModel.setQuietHoursWeekendStart(minutes)
+                    QuietHoursTarget.WEEKEND_END -> viewModel.setQuietHoursWeekendEnd(minutes)
+                }
             },
             onDismiss = { quietHoursTarget = null },
         )

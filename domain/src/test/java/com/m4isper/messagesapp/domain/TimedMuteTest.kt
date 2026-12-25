@@ -81,6 +81,11 @@ class TimedMuteTest {
             hidden: Boolean,
         ) = Unit
 
+        override suspend fun setAutoReplyText(
+            threadId: Long,
+            text: String?,
+        ) = Unit
+
         override suspend fun prune(existingThreadIds: Set<Long>) = Unit
     }
 

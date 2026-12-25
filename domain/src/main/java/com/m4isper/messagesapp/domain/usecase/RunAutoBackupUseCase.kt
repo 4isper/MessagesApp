@@ -4,6 +4,8 @@ import com.m4isper.messagesapp.domain.backup.autoBackupFileName
 import com.m4isper.messagesapp.domain.backup.encryptBackup
 import com.m4isper.messagesapp.domain.backup.isAutoBackupDue
 import com.m4isper.messagesapp.domain.model.AutoBackupOutcome
+import com.m4isper.messagesapp.domain.model.AutoBackupRecord
+import com.m4isper.messagesapp.domain.repository.AutoBackupHistoryStore
 import com.m4isper.messagesapp.domain.repository.AutoBackupStorage
 import com.m4isper.messagesapp.domain.repository.ConversationRepository
 import com.m4isper.messagesapp.domain.repository.SettingsStore
@@ -18,6 +20,7 @@ class RunAutoBackupUseCase(
     private val repository: ConversationRepository,
     private val storage: AutoBackupStorage,
     private val preferences: CollectBackupPreferencesUseCase? = null,
+    private val history: AutoBackupHistoryStore? = null,
     private val clock: () -> Long = System::currentTimeMillis,
 ) {
     suspend operator fun invoke(force: Boolean = false): AutoBackupOutcome {
@@ -43,11 +46,14 @@ class RunAutoBackupUseCase(
         val content = if (password.isEmpty()) json else encryptBackup(json, password)
         if (!storage.save(folder, fileName, content)) {
             settingsStore.setAutoBackupLastFailedAtMillis(now)
+            history?.record(AutoBackupRecord(fileName, now, bytes = 0L, success = false))
             return AutoBackupOutcome.Failed
         }
+        val bytes = content.toByteArray(Charsets.UTF_8).size.toLong()
         settingsStore.setAutoBackupLastAtMillis(now)
-        settingsStore.setAutoBackupLastBytes(content.toByteArray(Charsets.UTF_8).size.toLong())
+        settingsStore.setAutoBackupLastBytes(bytes)
         settingsStore.setAutoBackupLastFailedAtMillis(0L)
+        history?.record(AutoBackupRecord(fileName, now, bytes, success = true))
         return AutoBackupOutcome.Saved(fileName)
     }
 }

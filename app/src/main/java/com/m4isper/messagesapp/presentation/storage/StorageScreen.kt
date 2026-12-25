@@ -90,6 +90,14 @@ fun StorageScreen(
                 item { StorageSummaryCard(usage = uiState.usage) }
                 item { BackupHealthCard(status = uiState.backup) }
                 item {
+                    BackupHistorySection(
+                        history = uiState.history,
+                        onRestore = { password, fileName ->
+                            viewModel.restoreLatest(password = password, fileName = fileName)
+                        },
+                    )
+                }
+                item {
                     SettingsSection(title = stringResource(R.string.storage_actions_title)) {
                         RestoreBackupRow(viewModel = viewModel)
                         if (uiState.usage.photoCount > 0) {

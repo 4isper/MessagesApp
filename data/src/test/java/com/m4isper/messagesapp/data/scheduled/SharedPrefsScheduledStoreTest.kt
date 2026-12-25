@@ -13,6 +13,7 @@ import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.RuntimeEnvironment
 import java.io.File
+import java.time.DayOfWeek
 
 @RunWith(RobolectricTestRunner::class)
 class SharedPrefsScheduledStoreTest {
@@ -31,7 +32,8 @@ class SharedPrefsScheduledStoreTest {
                     sendAtMillis = 1_000L,
                     subscriptionId = 2,
                     threadId = 7L,
-                    repeat = RepeatRule.YEARLY,
+                    repeat = RepeatRule.SELECTED_DAYS,
+                    repeatDays = setOf(DayOfWeek.MONDAY, DayOfWeek.WEDNESDAY, DayOfWeek.FRIDAY),
                 ),
             )
 
@@ -41,8 +43,13 @@ class SharedPrefsScheduledStoreTest {
             assertEquals(2, restored.first().subscriptionId)
             assertEquals(7L, restored.first().threadId)
             assertEquals(1_000L, restored.first().sendAtMillis)
-            assertEquals(RepeatRule.YEARLY, restored.first().repeat)
+            assertEquals(RepeatRule.SELECTED_DAYS, restored.first().repeat)
+            assertEquals(
+                setOf(DayOfWeek.MONDAY, DayOfWeek.WEDNESDAY, DayOfWeek.FRIDAY),
+                restored.first().repeatDays,
+            )
             assertEquals(RepeatRule.NONE, restored.last().repeat)
+            assertTrue(restored.last().repeatDays.isEmpty())
         }
 
     @Test

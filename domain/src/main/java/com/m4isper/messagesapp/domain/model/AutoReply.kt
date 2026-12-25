@@ -33,5 +33,4 @@ fun AppSettings.isAutoReplyActive(
     zone: ZoneId = ZoneId.systemDefault(),
 ): Boolean =
     autoReplyEnabled &&
-        autoReplyText.isNotBlank() &&
         AutoReply.isWindowActive(autoReplyStartMinutes, autoReplyEndMinutes, nowMillis, zone)

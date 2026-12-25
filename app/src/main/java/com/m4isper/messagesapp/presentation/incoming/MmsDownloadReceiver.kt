@@ -17,7 +17,6 @@ import com.m4isper.messagesapp.domain.model.MessageDirection
 import com.m4isper.messagesapp.domain.model.MessageStatus
 import com.m4isper.messagesapp.domain.model.MmsAttachmentLoad
 import com.m4isper.messagesapp.domain.model.MmsDownloadContract
-import com.m4isper.messagesapp.domain.model.isQuietAt
 import com.m4isper.messagesapp.domain.util.ignoreFailure
 import com.m4isper.messagesapp.presentation.widget.refreshWidgetsAndShortcuts
 import kotlinx.coroutines.CoroutineScope
@@ -157,7 +156,15 @@ class MmsDownloadReceiver : BroadcastReceiver() {
         graph.setConversationArchived(downloaded.threadId, archived = archiveByRule)
         val settings = graph.observeSettings().first()
         if (!chatOpen && !archiveByRule) {
-            ignoreFailure { graph.autoReply(downloaded.threadId, downloaded.sender, text, downloaded.subscriptionId) }
+            ignoreFailure {
+                graph.autoReply(
+                    downloaded.threadId,
+                    downloaded.sender,
+                    text,
+                    downloaded.subscriptionId,
+                    knownContact,
+                )
+            }
             if (settings.notificationsEnabled) notifyAbout(application, downloaded, settings)
         }
     }
@@ -178,7 +185,9 @@ class MmsDownloadReceiver : BroadcastReceiver() {
             contactId = participant.contactId,
             title = participant.label,
             history = historyOf(application, downloaded),
-            muted = flags.isMuted(downloaded.threadId) || settings.isQuietAt(System.currentTimeMillis()),
+            muted =
+                flags.isMuted(downloaded.threadId) ||
+                    graph.isQuietForThread(downloaded.threadId, settings, flags),
             hideContent =
                 graph.observeSecurity().first().hideNotificationPreviews ||
                     flags.isLocked(downloaded.threadId) ||

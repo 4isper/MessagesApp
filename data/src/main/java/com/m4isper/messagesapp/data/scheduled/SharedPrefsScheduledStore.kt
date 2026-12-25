@@ -15,11 +15,13 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import org.json.JSONArray
 import org.json.JSONObject
 import java.io.File
+import java.time.DayOfWeek
 
 /** Отложенные SMS в приватных SharedPreferences (JSON-массив). */
 @Inject
 @SingleIn(AppScope::class)
 @ContributesBinding(AppScope::class)
+@Suppress("TooManyFunctions") // Осознанно: JSON-сериализация и файлы вложений расписания в одном сторе.
 class SharedPrefsScheduledStore(
     private val context: Context,
 ) : ScheduledMessageStore {
@@ -67,43 +69,40 @@ class SharedPrefsScheduledStore(
     }
 
     private fun update(next: List<ScheduledMessage>) {
-        val array =
-            JSONArray().apply {
-                next.forEach { message ->
-                    put(
-                        JSONObject().apply {
-                            put("id", message.id)
-                            put("address", message.address)
-                            put("body", message.body)
-                            put("sendAtMillis", message.sendAtMillis)
-                            message.subscriptionId?.let { put("subscriptionId", it) }
-                            message.threadId?.let { put("threadId", it) }
-                            if (message.repeat != RepeatRule.NONE) put("repeat", message.repeat.name)
-                            if (message.subject.isNotBlank()) put("subject", message.subject)
-                            if (message.attachments.isNotEmpty()) {
-                                put(
-                                    "attachments",
-                                    JSONArray().apply {
-                                        message.attachments.forEach { attachment ->
-                                            put(
-                                                JSONObject().apply {
-                                                    put("contentType", attachment.contentType)
-                                                    put("fileName", attachment.fileName)
-                                                    put("filePath", attachment.filePath)
-                                                    put("sizeBytes", attachment.sizeBytes)
-                                                },
-                                            )
-                                        }
-                                    },
-                                )
-                            }
-                        },
-                    )
-                }
-            }
+        val array = JSONArray().apply { next.forEach { message -> put(messageJson(message)) } }
         prefs.edit().putString(KEY_MESSAGES, array.toString()).apply()
         state.value = next
     }
+
+    private fun messageJson(message: ScheduledMessage): JSONObject =
+        JSONObject().apply {
+            put("id", message.id)
+            put("address", message.address)
+            put("body", message.body)
+            put("sendAtMillis", message.sendAtMillis)
+            message.subscriptionId?.let { put("subscriptionId", it) }
+            message.threadId?.let { put("threadId", it) }
+            if (message.repeat != RepeatRule.NONE) put("repeat", message.repeat.name)
+            if (message.repeatDays.isNotEmpty()) {
+                put("repeatDays", JSONArray(message.repeatDays.map { day -> day.name }))
+            }
+            if (message.subject.isNotBlank()) put("subject", message.subject)
+            if (message.attachments.isNotEmpty()) put("attachments", attachmentsJson(message.attachments))
+        }
+
+    private fun attachmentsJson(attachments: List<ScheduledAttachment>): JSONArray =
+        JSONArray().apply {
+            attachments.forEach { attachment ->
+                put(
+                    JSONObject().apply {
+                        put("contentType", attachment.contentType)
+                        put("fileName", attachment.fileName)
+                        put("filePath", attachment.filePath)
+                        put("sizeBytes", attachment.sizeBytes)
+                    },
+                )
+            }
+        }
 
     private fun read(): List<ScheduledMessage> {
         val raw = prefs.getString(KEY_MESSAGES, null) ?: return emptyList()
@@ -143,9 +142,20 @@ class SharedPrefsScheduledStore(
             subscriptionId = if (item.has("subscriptionId")) item.optInt("subscriptionId") else null,
             threadId = if (item.has("threadId")) item.optLong("threadId") else null,
             repeat = if (item.has("repeat")) RepeatRule.fromName(item.optString("repeat")) else RepeatRule.NONE,
+            repeatDays = repeatDaysOf(item.optJSONArray("repeatDays")),
             subject = subject,
             attachments = attachments,
         )
+    }
+
+    private fun repeatDaysOf(array: JSONArray?): Set<DayOfWeek> {
+        if (array == null) return emptySet()
+        val byName = DayOfWeek.entries.associateBy { day -> day.name }
+        return buildSet {
+            for (index in 0 until array.length()) {
+                byName[array.optString(index)]?.let(::add)
+            }
+        }
     }
 
     private fun attachmentsOf(array: JSONArray?): List<ScheduledAttachment> {

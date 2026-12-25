@@ -43,6 +43,26 @@ class SafAutoBackupStorage(
             runCatching { readLatestOrNull(folderUri) }.getOrNull()
         }
 
+    override suspend fun read(
+        folderUri: String,
+        fileName: String,
+    ): AutoBackupSnapshot? =
+        withContext(Dispatchers.IO) {
+            runCatching { readNamedOrNull(folderUri, fileName) }.getOrNull()
+        }
+
+    private fun readNamedOrNull(
+        folderUri: String,
+        fileName: String,
+    ): AutoBackupSnapshot? {
+        val tree = Uri.parse(folderUri)
+        val parentId = DocumentsContract.getTreeDocumentId(tree)
+        val byName = listChildren(DocumentsContract.buildChildDocumentsUriUsingTree(tree, parentId))
+        val documentId = byName[fileName] ?: return null
+        val content = readContent(DocumentsContract.buildDocumentUriUsingTree(tree, documentId))
+        return if (content != null) AutoBackupSnapshot(fileName, content) else null
+    }
+
     private fun readLatestOrNull(folderUri: String): AutoBackupSnapshot? {
         val tree = Uri.parse(folderUri)
         val parentId = DocumentsContract.getTreeDocumentId(tree)

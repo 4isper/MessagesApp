@@ -512,4 +512,27 @@ class SettingsViewModelTest {
             advanceUntilIdle()
             assertTrue(viewModel.uiState.value.settings.autoCompressOldMmsPhotos)
         }
+
+    @Test
+    fun `quiet hours exceptions and contacts-only auto-reply persist through the view model`() =
+        runTest {
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            advanceUntilIdle()
+
+            viewModel.setQuietHoursWeekendEnabled(true)
+            viewModel.setQuietHoursWeekendStart(23 * 60 + 30)
+            viewModel.setQuietHoursWeekendEnd(9 * 60)
+            viewModel.setQuietHoursSkipImportant(true)
+            viewModel.setAutoReplyContactsOnly(true)
+            advanceUntilIdle()
+
+            val saved = viewModel.uiState.value.settings
+            assertTrue(saved.quietHoursWeekendEnabled)
+            assertEquals(23 * 60 + 30, saved.quietHoursWeekendStartMinutes)
+            assertEquals(9 * 60, saved.quietHoursWeekendEndMinutes)
+            assertTrue(saved.quietHoursSkipImportant)
+            assertTrue(saved.autoReplyContactsOnly)
+            assertEquals(saved, settings.state.value)
+        }
 }

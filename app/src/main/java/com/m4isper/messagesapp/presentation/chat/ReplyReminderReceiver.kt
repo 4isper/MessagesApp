@@ -11,10 +11,10 @@ import androidx.core.app.NotificationCompat
 import com.m4isper.messagesapp.MainActivity
 import com.m4isper.messagesapp.MessagesApplication
 import com.m4isper.messagesapp.R
-import com.m4isper.messagesapp.domain.model.isQuietAt
 import com.m4isper.messagesapp.presentation.common.format.displayLabel
 import com.m4isper.messagesapp.presentation.common.permissions.hasPermission
 import com.m4isper.messagesapp.presentation.incoming.IncomingSmsNotifier
+import com.m4isper.messagesapp.presentation.incoming.isQuietForThread
 import com.m4isper.messagesapp.presentation.settings.withAppLanguage
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -42,14 +42,16 @@ class ReplyReminderReceiver : BroadcastReceiver() {
         val pendingResult = goAsync()
         CoroutineScope(SupervisorJob() + Dispatchers.IO).launch {
             try {
-                val settings = application.appGraph.observeSettings().first()
+                val graph = application.appGraph
+                val settings = graph.observeSettings().first()
                 if (settings.notificationsEnabled) {
+                    val flags = graph.observeConversationFlags().first()
                     notify(
                         application,
                         threadId,
                         address,
                         title,
-                        muted = settings.isQuietAt(System.currentTimeMillis()),
+                        muted = graph.isQuietForThread(threadId, settings, flags),
                     )
                 }
             } catch (e: Exception) {

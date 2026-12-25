@@ -5,4 +5,5 @@ enum class ExportFormat {
     JSON,
     SMS_BACKUP_XML,
     TEXT,
+    HTML,
 }

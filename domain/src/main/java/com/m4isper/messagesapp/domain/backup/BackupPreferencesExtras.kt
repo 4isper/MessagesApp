@@ -56,6 +56,7 @@ internal fun readChatStyles(fields: Map<String, JsonValue>): List<BackupChatStyl
             soundUri = style.text("soundUri").orEmpty(),
             vibrationOff = style.flag("vibrationOff") ?: false,
             autoReplyOff = style.flag("autoReplyOff") ?: false,
+            autoReplyText = style.text("autoReplyText").orEmpty(),
             hidePreview = style.flag("hidePreview") ?: false,
             folder = style.text("folder").orEmpty(),
         )

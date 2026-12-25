@@ -72,6 +72,16 @@ class UnreadReminderTest {
 
         override suspend fun setAutoReplyEnd(minutes: Int) = Unit
 
+        override suspend fun setQuietHoursWeekendEnabled(enabled: Boolean) = Unit
+
+        override suspend fun setQuietHoursWeekendStart(minutes: Int) = Unit
+
+        override suspend fun setQuietHoursWeekendEnd(minutes: Int) = Unit
+
+        override suspend fun setQuietHoursSkipImportant(enabled: Boolean) = Unit
+
+        override suspend fun setAutoReplyContactsOnly(enabled: Boolean) = Unit
+
         override suspend fun setAutoRetryFailed(enabled: Boolean) = Unit
 
         override suspend fun setAutoBackupLastFailedAtMillis(millis: Long) = Unit

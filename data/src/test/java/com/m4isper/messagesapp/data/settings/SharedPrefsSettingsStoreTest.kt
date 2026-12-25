@@ -3,6 +3,7 @@ package com.m4isper.messagesapp.data.settings
 import com.m4isper.messagesapp.domain.model.AppSettings
 import com.m4isper.messagesapp.domain.model.ChatTextSize
 import com.m4isper.messagesapp.domain.model.MmsQuality
+import com.m4isper.messagesapp.domain.model.QuietHours
 import com.m4isper.messagesapp.domain.model.SwipeAction
 import com.m4isper.messagesapp.domain.model.ThemeMode
 import com.m4isper.messagesapp.domain.model.UnreadReminder
@@ -240,5 +241,36 @@ class SharedPrefsSettingsStoreTest {
 
             store.setAutoBackupIntervalDays(3)
             assertEquals(0, SharedPrefsSettingsStore(context).observeSettings().first().autoBackupIntervalDays)
+        }
+
+    @Test
+    fun `quiet hours weekend, important skip and contacts-only auto-reply persist`() =
+        runBlocking {
+            val store = SharedPrefsSettingsStore(context)
+            val defaults = store.observeSettings().first()
+            assertFalse(defaults.quietHoursWeekendEnabled)
+            assertEquals(QuietHours.DEFAULT_WEEKEND_START_MINUTES, defaults.quietHoursWeekendStartMinutes)
+            assertEquals(QuietHours.DEFAULT_WEEKEND_END_MINUTES, defaults.quietHoursWeekendEndMinutes)
+            assertFalse(defaults.quietHoursSkipImportant)
+            assertFalse(defaults.autoReplyContactsOnly)
+
+            store.setQuietHoursWeekendEnabled(true)
+            store.setQuietHoursWeekendStart(23 * 60 + 30)
+            store.setQuietHoursWeekendEnd(9 * 60)
+            store.setQuietHoursSkipImportant(true)
+            store.setAutoReplyContactsOnly(true)
+
+            val restored = SharedPrefsSettingsStore(context).observeSettings().first()
+            assertTrue(restored.quietHoursWeekendEnabled)
+            assertEquals(23 * 60 + 30, restored.quietHoursWeekendStartMinutes)
+            assertEquals(9 * 60, restored.quietHoursWeekendEndMinutes)
+            assertTrue(restored.quietHoursSkipImportant)
+            assertTrue(restored.autoReplyContactsOnly)
+
+            store.setQuietHoursWeekendStart(5000)
+            store.setQuietHoursWeekendEnd(-5)
+            val clamped = SharedPrefsSettingsStore(context).observeSettings().first()
+            assertEquals(QuietHours.MINUTES_PER_DAY - 1, clamped.quietHoursWeekendStartMinutes)
+            assertEquals(0, clamped.quietHoursWeekendEndMinutes)
         }
 }

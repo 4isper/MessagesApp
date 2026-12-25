@@ -24,3 +24,17 @@ internal class MarkReadActionCallback : ActionCallback {
         refreshWidgetsAndShortcuts(application)
     }
 }
+
+/** Нажатие «Прочитать все» в шапке виджета: помечает все непрочитанные диалоги прочитанными. */
+internal class MarkAllReadActionCallback : ActionCallback {
+    override suspend fun onAction(
+        context: Context,
+        glanceId: GlanceId,
+        parameters: ActionParameters,
+    ) {
+        val application = context.applicationContext as? MessagesApplication ?: return
+        val unread = WidgetConversations.load(application).filter { conversation -> conversation.hasUnread }
+        unread.forEach { conversation -> application.appGraph.markConversationRead(conversation.threadId) }
+        refreshWidgetsAndShortcuts(application)
+    }
+}

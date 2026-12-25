@@ -49,7 +49,7 @@ import com.m4isper.messagesapp.domain.model.ScheduledMessage
 import com.m4isper.messagesapp.domain.model.SimInfo
 import com.m4isper.messagesapp.domain.util.ignoreFailure
 import com.m4isper.messagesapp.presentation.chat.components.simDisplayLabel
-import com.m4isper.messagesapp.presentation.chat.labelRes
+import com.m4isper.messagesapp.presentation.chat.repeatLabelText
 import com.m4isper.messagesapp.presentation.common.format.formatMessageDateTime
 import com.m4isper.messagesapp.presentation.common.format.rememberTimePattern
 import com.m4isper.messagesapp.ui.adaptive.ReadingColumn
@@ -173,7 +173,7 @@ private fun ScheduledCard(
                         text =
                             stringResource(
                                 R.string.scheduled_repeat_label,
-                                stringResource(item.repeat.labelRes()),
+                                repeatLabelText(item.repeat, item.repeatDays, locale),
                             ),
                         style = MaterialTheme.typography.labelSmall,
                         color = MaterialTheme.colorScheme.primary,

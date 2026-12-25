@@ -1,11 +1,15 @@
 package com.m4isper.messagesapp.presentation.incoming
 
 import android.Manifest
+import android.app.AlarmManager
 import android.app.NotificationManager
 import android.app.PendingIntent
+import android.content.Intent
+import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.domain.model.Message
 import com.m4isper.messagesapp.domain.model.MessageDirection
 import com.m4isper.messagesapp.domain.model.MessageStatus
+import com.m4isper.messagesapp.testing.receiveWithResult
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotNull
@@ -88,6 +92,7 @@ class IncomingSmsNotifierTest {
         muted: Boolean,
         hideContent: Boolean,
         messages: List<Message> = history,
+        reminder: Boolean = false,
     ) {
         IncomingSmsNotifier.notifyIncoming(
             context = context,
@@ -99,6 +104,7 @@ class IncomingSmsNotifierTest {
             muted = muted,
             hideContent = hideContent,
             reminderDelayMillis = 0L,
+            reminder = reminder,
         )
     }
 
@@ -117,5 +123,62 @@ class IncomingSmsNotifierTest {
 
         val notification = shadowOf(manager).allNotifications.single()
         assertEquals(2, notification.number)
+    }
+
+    @Test
+    fun `notification carries a remind later action that reschedules the reminder`() {
+        shadowOf(context).grantPermissions(Manifest.permission.POST_NOTIFICATIONS)
+        notify(threadId = 5L, muted = false, hideContent = false)
+        val notification = shadowOf(manager).allNotifications.single()
+        val remindAction =
+            notification.actions.orEmpty().firstOrNull { action ->
+                action.title.toString() == context.getString(R.string.notification_action_remind_later)
+            }
+        assertNotNull(remindAction)
+
+        val alarmManager = context.getSystemService(AlarmManager::class.java)
+        val before = System.currentTimeMillis()
+        SmsNotificationActionReceiver().receiveWithResult {
+            onReceive(
+                context,
+                Intent(context, SmsNotificationActionReceiver::class.java).apply {
+                    action = SmsNotificationActionReceiver.ACTION_SNOOZE_REMINDER
+                    putExtra(IncomingSmsNotifier.EXTRA_THREAD_ID, 5L)
+                    putExtra(IncomingSmsNotifier.EXTRA_ADDRESS, "+79990001122")
+                },
+            )
+        }
+
+        val deadline = System.currentTimeMillis() + 5_000L
+        while (shadowOf(alarmManager).scheduledAlarms.none { it.triggerAtMs >= before + 3_600_000L } &&
+            System.currentTimeMillis() < deadline
+        ) {
+            Thread.sleep(20)
+        }
+        val alarm = shadowOf(alarmManager).scheduledAlarms.single { it.triggerAtMs >= before + 3_600_000L }
+        assertTrue(alarm.triggerAtMs >= before + 3_600_000L)
+        assertNull(shadowOf(manager).getNotification(5))
+    }
+
+    @Test
+    fun `unread reminder puts remind later among the first three actions`() {
+        shadowOf(context).grantPermissions(Manifest.permission.POST_NOTIFICATIONS)
+
+        notify(threadId = 5L, muted = false, hideContent = false, reminder = true)
+
+        val notification = shadowOf(manager).allNotifications.single()
+        val visible =
+            notification.actions
+                .orEmpty()
+                .take(3)
+                .map { action -> action.title.toString() }
+        assertEquals(
+            listOf(
+                context.getString(R.string.notification_action_reply),
+                context.getString(R.string.notification_action_mark_read),
+                context.getString(R.string.notification_action_remind_later),
+            ),
+            visible,
+        )
     }
 }

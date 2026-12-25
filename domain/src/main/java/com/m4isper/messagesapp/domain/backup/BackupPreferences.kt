@@ -34,12 +34,17 @@ data class BackupPreferences(
     val quietHoursEnabled: Boolean = false,
     val quietHoursStartMinutes: Int = QuietHours.DEFAULT_START_MINUTES,
     val quietHoursEndMinutes: Int = QuietHours.DEFAULT_END_MINUTES,
+    val quietHoursWeekendEnabled: Boolean = false,
+    val quietHoursWeekendStartMinutes: Int = QuietHours.DEFAULT_WEEKEND_START_MINUTES,
+    val quietHoursWeekendEndMinutes: Int = QuietHours.DEFAULT_WEEKEND_END_MINUTES,
+    val quietHoursSkipImportant: Boolean = false,
     val mmsQuality: MmsQuality = MmsQuality.STANDARD,
     val autoCompressOldMmsPhotos: Boolean = false,
     val autoReplyEnabled: Boolean = false,
     val autoReplyText: String = "",
     val autoReplyStartMinutes: Int = 0,
     val autoReplyEndMinutes: Int = 0,
+    val autoReplyContactsOnly: Boolean = false,
     val autoRetryFailed: Boolean = true,
     val templates: List<MessageTemplate> = emptyList(),
     val spamRules: SpamRules = SpamRules(),
@@ -62,6 +67,7 @@ data class BackupChatStyle(
     val soundUri: String = "",
     val vibrationOff: Boolean = false,
     val autoReplyOff: Boolean = false,
+    val autoReplyText: String = "",
     val hidePreview: Boolean = false,
     val folder: String = "",
 ) {
@@ -75,6 +81,7 @@ data class BackupChatStyle(
                 soundUri.isNotBlank() ||
                 vibrationOff ||
                 autoReplyOff ||
+                autoReplyText.isNotBlank() ||
                 hidePreview ||
                 folder.isNotBlank()
 }
@@ -124,12 +131,17 @@ private fun behaviorJson(preferences: BackupPreferences): String =
         append("\"quietHoursEnabled\":").append(preferences.quietHoursEnabled).append(',')
         append("\"quietHoursStartMinutes\":").append(preferences.quietHoursStartMinutes).append(',')
         append("\"quietHoursEndMinutes\":").append(preferences.quietHoursEndMinutes).append(',')
+        append("\"quietHoursWeekendEnabled\":").append(preferences.quietHoursWeekendEnabled).append(',')
+        append("\"quietHoursWeekendStartMinutes\":").append(preferences.quietHoursWeekendStartMinutes).append(',')
+        append("\"quietHoursWeekendEndMinutes\":").append(preferences.quietHoursWeekendEndMinutes).append(',')
+        append("\"quietHoursSkipImportant\":").append(preferences.quietHoursSkipImportant).append(',')
         append("\"mmsQuality\":\"").append(preferences.mmsQuality.name).append("\",")
         append("\"autoCompressOldMmsPhotos\":").append(preferences.autoCompressOldMmsPhotos).append(',')
         append("\"autoReplyEnabled\":").append(preferences.autoReplyEnabled).append(',')
         append("\"autoReplyText\":\"").append(preferences.autoReplyText.backupJsonEscaped()).append("\",")
         append("\"autoReplyStartMinutes\":").append(preferences.autoReplyStartMinutes).append(',')
         append("\"autoReplyEndMinutes\":").append(preferences.autoReplyEndMinutes).append(',')
+        append("\"autoReplyContactsOnly\":").append(preferences.autoReplyContactsOnly).append(',')
         append("\"autoRetryFailed\":").append(preferences.autoRetryFailed).append(',')
     }
 
@@ -159,6 +171,7 @@ private fun chatStylesJson(styles: List<BackupChatStyle>): String =
             "\"soundUri\":\"${style.soundUri.backupJsonEscaped()}\"," +
             "\"vibrationOff\":${style.vibrationOff}," +
             "\"autoReplyOff\":${style.autoReplyOff}," +
+            "\"autoReplyText\":\"${style.autoReplyText.backupJsonEscaped()}\"," +
             "\"hidePreview\":${style.hidePreview}," +
             "\"folder\":\"${style.folder.backupJsonEscaped()}\"}"
     }

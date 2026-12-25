@@ -5,7 +5,6 @@ import android.content.Context
 import android.content.Intent
 import android.util.Log
 import com.m4isper.messagesapp.MessagesApplication
-import com.m4isper.messagesapp.domain.model.isQuietAt
 import com.m4isper.messagesapp.domain.util.ignoreFailure
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -65,7 +64,7 @@ class SmsSendFailedReceiver : BroadcastReceiver() {
                         body = body,
                         hideContent = hideContent,
                         isMms = isMms,
-                        muted = settings.isQuietAt(System.currentTimeMillis()),
+                        muted = graph.isQuietForThread(threadId, settings, flags),
                     )
                 }
             } catch (e: Exception) {

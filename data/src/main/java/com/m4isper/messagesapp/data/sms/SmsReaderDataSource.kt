@@ -6,10 +6,13 @@ import android.database.Cursor
 import android.net.Uri
 import android.util.Log
 import com.m4isper.messagesapp.data.mms.decodeMmsText
+import com.m4isper.messagesapp.domain.mms.SmilPart
+import com.m4isper.messagesapp.domain.mms.parseSmilSlides
 import com.m4isper.messagesapp.domain.model.Message
 import com.m4isper.messagesapp.domain.model.MessageDirection
 import com.m4isper.messagesapp.domain.model.MessageStatus
 import com.m4isper.messagesapp.domain.model.MmsAttachment
+import com.m4isper.messagesapp.domain.model.MmsSlide
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.Inject
 import dev.zacsweers.metro.SingleIn
@@ -223,24 +226,25 @@ class SmsReaderDataSource(
             isRead = cursor.intOrZero(SmsColumns.READ) != 0,
             isMms = true,
             attachments = parts.attachments,
+            slides = parts.slides,
         )
     }
 
-    /** Текстовые части MMS идут в тело сообщения, остальные (кроме SMIL) — вложения. */
+    /** Текстовые части MMS идут в тело сообщения, остальные (кроме SMIL) — вложения; SMIL даёт слайды. */
     private fun loadMmsParts(mmsId: Long): MmsParts {
-        val texts = mutableListOf<String>()
-        val attachments = mutableListOf<MmsAttachment>()
+        val builder = MmsPartsBuilder()
+        val collector = MmsPartsCollector(resolver)
         try {
             resolver
                 .query(
                     SmsUris.MMS_PART,
-                    arrayOf(PART_ID, PART_MID, PART_CT, PART_TEXT, PART_NAME, PART_CHARSET),
+                    arrayOf(PART_ID, PART_MID, PART_CT, PART_TEXT, PART_NAME, PART_CHARSET, PART_CID, PART_CL, PART_FN),
                     "$PART_MID = ?",
                     arrayOf(mmsId.toString()),
                     null,
                 )?.use { cursor ->
                     while (cursor.moveToNext()) {
-                        collectMmsPart(cursor, texts, attachments)
+                        collector.collect(cursor, builder)
                     }
                 }
         } catch (e: SecurityException) {
@@ -248,36 +252,120 @@ class SmsReaderDataSource(
         } catch (e: IllegalArgumentException) {
             Log.w(TAG, "MMS part table is unavailable on this device", e)
         }
-        return MmsParts(texts.joinToString(separator = "\n"), attachments)
+        val slides =
+            builder.smilXml?.let { smil -> parseSmilSlides(smil, builder.smilParts) }.orEmpty()
+        return MmsParts(builder.texts.joinToString(separator = "\n"), builder.attachments, slides)
     }
 
-    private fun collectMmsPart(
-        cursor: Cursor,
-        texts: MutableList<String>,
-        attachments: MutableList<MmsAttachment>,
+    private class MmsPartsCollector(
+        private val resolver: ContentResolver,
     ) {
-        val partId = cursor.longOrZero(PART_ID)
-        val contentType =
-            cursor
-                .stringOrNull(PART_CT)
-                .orEmpty()
-                .trim()
-                .lowercase()
-        val inlineText = cursor.stringOrNull(PART_TEXT).orEmpty().trim()
-        val name = cursor.stringOrNull(PART_NAME).orEmpty().trim()
-        when {
-            contentType.startsWith("text/") -> {
-                val text = inlineText.ifEmpty { readMmsPartText(resolver, partId, cursor.intOrZero(PART_CHARSET)) }
-                if (text.isNotEmpty()) texts += text
+        fun collect(
+            cursor: Cursor,
+            builder: MmsPartsBuilder,
+        ) {
+            val meta = metaOf(cursor)
+            when {
+                meta.contentType == SMIL_TYPE -> attachSmil(meta, builder)
+                meta.contentType.startsWith("text/") -> attachText(meta, builder)
+                meta.contentType.isNotEmpty() && meta.partId > 0 -> attachMedia(meta, builder)
             }
-            contentType.isNotEmpty() && contentType != SMIL_TYPE && partId > 0 ->
-                attachments += MmsAttachment(partId = partId, contentType = contentType, fileName = name)
         }
+
+        private fun metaOf(cursor: Cursor): MmsPartMeta {
+            val name = cursor.stringOrNull(PART_NAME).orEmpty().trim()
+            return MmsPartMeta(
+                partId = cursor.longOrZero(PART_ID),
+                contentType =
+                    cursor
+                        .stringOrNull(PART_CT)
+                        .orEmpty()
+                        .trim()
+                        .lowercase(),
+                inlineText = cursor.stringOrNull(PART_TEXT).orEmpty().trim(),
+                charset = cursor.intOrZero(PART_CHARSET),
+                name = name,
+                fileName =
+                    cursor
+                        .stringOrNull(PART_FN)
+                        .orEmpty()
+                        .trim()
+                        .ifEmpty { name },
+                contentId = cursor.stringOrNull(PART_CID).orEmpty().trim(),
+                contentLocation = cursor.stringOrNull(PART_CL).orEmpty().trim(),
+            )
+        }
+
+        private fun attachSmil(
+            meta: MmsPartMeta,
+            builder: MmsPartsBuilder,
+        ) {
+            if (meta.partId > 0) builder.smilXml = textOf(meta)
+        }
+
+        private fun attachText(
+            meta: MmsPartMeta,
+            builder: MmsPartsBuilder,
+        ) {
+            val text = textOf(meta)
+            if (text.isNotEmpty()) builder.texts += text
+            if (meta.partId > 0) builder.smilParts += smilPartOf(meta, text)
+        }
+
+        private fun attachMedia(
+            meta: MmsPartMeta,
+            builder: MmsPartsBuilder,
+        ) {
+            builder.attachments +=
+                MmsAttachment(partId = meta.partId, contentType = meta.contentType, fileName = meta.name)
+            builder.smilParts += smilPartOf(meta, text = "")
+        }
+
+        private fun textOf(meta: MmsPartMeta): String {
+            val inline = meta.inlineText
+            return if (inline.isNotEmpty() || meta.partId <= 0) {
+                inline
+            } else {
+                readMmsPartText(resolver, meta.partId, meta.charset)
+            }
+        }
+
+        private fun smilPartOf(
+            meta: MmsPartMeta,
+            text: String,
+        ): SmilPart =
+            SmilPart(
+                partId = meta.partId,
+                contentType = meta.contentType,
+                contentId = meta.contentId,
+                contentLocation = meta.contentLocation,
+                fileName = meta.fileName,
+                text = text,
+            )
+    }
+
+    private data class MmsPartMeta(
+        val partId: Long,
+        val contentType: String,
+        val inlineText: String,
+        val charset: Int,
+        val name: String,
+        val fileName: String,
+        val contentId: String,
+        val contentLocation: String,
+    )
+
+    private class MmsPartsBuilder {
+        val texts = mutableListOf<String>()
+        val attachments = mutableListOf<MmsAttachment>()
+        val smilParts = mutableListOf<SmilPart>()
+        var smilXml: String? = null
     }
 
     private data class MmsParts(
         val text: String,
         val attachments: List<MmsAttachment>,
+        val slides: List<MmsSlide>,
     )
 
     private companion object {
@@ -289,6 +377,9 @@ class SmsReaderDataSource(
         const val PART_TEXT = "text"
         const val PART_NAME = "name"
         const val PART_CHARSET = "chset"
+        const val PART_CID = "cid"
+        const val PART_CL = "cl"
+        const val PART_FN = "fn"
         const val SMIL_TYPE = "application/smil"
     }
 }

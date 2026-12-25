@@ -5,7 +5,6 @@ import android.content.Context
 import android.content.Intent
 import android.util.Log
 import com.m4isper.messagesapp.MessagesApplication
-import com.m4isper.messagesapp.domain.model.isQuietAt
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -45,14 +44,14 @@ class UnreadReminderReceiver : BroadcastReceiver() {
     ) {
         val graph = application.appGraph
         val settings = graph.observeSettings().first()
+        val flags = graph.observeConversationFlags().first()
         val reminderMinutes = settings.unreadReminderMinutes
         val windowOpen =
             VisibleChat.threadId != threadId &&
                 settings.notificationsEnabled &&
                 reminderMinutes > 0 &&
-                !settings.isQuietAt(System.currentTimeMillis())
+                !graph.isQuietForThread(threadId, settings, flags)
         if (windowOpen) {
-            val flags = graph.observeConversationFlags().first()
             val history = graph.observeMessages(threadId).first()
             val hasUnread = history.any { message -> !message.isOutgoing && !message.isRead }
             val allowed = !flags.isMuted(threadId) && !flags.isSnoozed(threadId) && hasUnread
@@ -72,6 +71,7 @@ class UnreadReminderReceiver : BroadcastReceiver() {
                     reminderDelayMillis = reminderMinutes.toLong() * MILLIS_PER_MINUTE,
                     soundUri = flags.soundUri(threadId),
                     vibrate = !flags.isVibrationOff(threadId),
+                    reminder = true,
                 )
             }
         }

@@ -13,11 +13,22 @@ object AutoBackup {
     /** Сколько последних копий оставлять в папке: более старые удаляются при записи. */
     const val KEEP_FILES = 5
 
+    /** Сколько последних попыток хранить в локальной истории автобэкапов. */
+    const val HISTORY_LIMIT = 5
+
     const val FILE_PREFIX = "messages-auto-backup-"
     const val FILE_SUFFIX = ".json"
 
     fun normalizeInterval(days: Int): Int = days.takeIf { it in INTERVAL_OPTIONS } ?: OFF
 }
+
+/** Запись локальной истории автобэкапов: файл, время, размер и удалась ли запись. */
+data class AutoBackupRecord(
+    val fileName: String,
+    val atMillis: Long,
+    val bytes: Long = 0L,
+    val success: Boolean = true,
+)
 
 /** Прочитанная автокопия из папки: имя файла и его содержимое (обычный или зашифрованный JSON). */
 data class AutoBackupSnapshot(

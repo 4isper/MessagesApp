@@ -10,6 +10,7 @@ enum class RepeatRule {
     NONE,
     DAILY,
     WEEKDAYS,
+    SELECTED_DAYS,
     WEEKLY,
     MONTHLY,
     YEARLY,
@@ -19,16 +20,47 @@ enum class RepeatRule {
      * Следующий момент после [sendAtMillis], который ещё не наступил ([nowMillis]).
      * Шаг считается от исходной даты, поэтому «31-е число» и 29 февраля не съезжают.
      */
+    @Suppress("LongParameterList") // Осознанно: правило, дата, «сейчас», пояс и выбранные дни недели.
     fun nextSendAt(
         sendAtMillis: Long,
         nowMillis: Long,
         zone: ZoneId,
+        selectedDays: Set<DayOfWeek> = emptySet(),
     ): Long {
         val base = Instant.ofEpochMilli(sendAtMillis).atZone(zone)
-        if (this == WEEKDAYS) return nextWeekday(base, nowMillis).toInstant().toEpochMilli()
+        val candidate =
+            when (this) {
+                WEEKDAYS -> nextWeekday(base, nowMillis)
+                SELECTED_DAYS -> nextSelected(base, nowMillis, selectedDays.ifEmpty { WEEKDAYS_SET })
+                else -> nextStep(base, nowMillis)
+            }
+        return candidate.toInstant().toEpochMilli()
+    }
+
+    private fun nextStep(
+        base: ZonedDateTime,
+        nowMillis: Long,
+    ): ZonedDateTime {
         var step = 1L
         while (step < MAX_STEPS && occurrence(base, step).toInstant().toEpochMilli() <= nowMillis) step++
-        return occurrence(base, step).toInstant().toEpochMilli()
+        return occurrence(base, step)
+    }
+
+    /** Ближайший день из [days] после [base], начиная со следующего дня, и позже [nowMillis]. */
+    private fun nextSelected(
+        base: ZonedDateTime,
+        nowMillis: Long,
+        days: Set<DayOfWeek>,
+    ): ZonedDateTime {
+        var candidate = base.plusDays(1)
+        var guard = 0
+        while ((candidate.dayOfWeek !in days || candidate.toInstant().toEpochMilli() <= nowMillis) &&
+            guard < MAX_DAY_STEPS
+        ) {
+            candidate = candidate.plusDays(1)
+            guard++
+        }
+        return candidate
     }
 
     /** Ближайший будний день после [base], который ещё не наступил ([nowMillis]). */
@@ -52,8 +84,9 @@ enum class RepeatRule {
         when (this) {
             NONE -> base
             DAILY -> base.plusDays(step)
-            // Для WEEKDAYS nextSendAt считает будни отдельно; ветка нужна для исчерпывающего when.
+            // Для WEEKDAYS и SELECTED_DAYS nextSendAt считает дни отдельно; ветки нужны для when.
             WEEKDAYS -> base.plusDays(step)
+            SELECTED_DAYS -> base.plusWeeks(step)
             WEEKLY -> base.plusWeeks(step)
             MONTHLY -> base.plusMonths(step)
             YEARLY -> base.plusYears(step)
@@ -61,6 +94,9 @@ enum class RepeatRule {
 
     companion object {
         private const val MAX_STEPS = 100_000L
+        private const val MAX_DAY_STEPS = 21_000
+        private val WEEKDAYS_SET =
+            setOf(DayOfWeek.MONDAY, DayOfWeek.TUESDAY, DayOfWeek.WEDNESDAY, DayOfWeek.THURSDAY, DayOfWeek.FRIDAY)
 
         /** Неизвестное или отсутствующее значение — без повтора. */
         fun fromName(name: String?): RepeatRule = entries.firstOrNull { it.name == name } ?: NONE
@@ -75,5 +111,5 @@ fun ScheduledMessage.nextOccurrence(
     if (repeat == RepeatRule.NONE) {
         null
     } else {
-        copy(sendAtMillis = repeat.nextSendAt(sendAtMillis, nowMillis, zone))
+        copy(sendAtMillis = repeat.nextSendAt(sendAtMillis, nowMillis, zone, repeatDays))
     }

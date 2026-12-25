@@ -15,4 +15,7 @@ class SetAutoReplyUseCase(
     suspend fun setStart(minutes: Int) = store.setAutoReplyStart(QuietHours.normalizeMinutes(minutes))
 
     suspend fun setEnd(minutes: Int) = store.setAutoReplyEnd(QuietHours.normalizeMinutes(minutes))
+
+    /** Отвечать автоответом только контактам из телефонной книги. */
+    suspend fun setContactsOnly(enabled: Boolean) = store.setAutoReplyContactsOnly(enabled)
 }

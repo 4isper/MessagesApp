@@ -231,6 +231,19 @@ class SafAutoBackupStorageTest {
         }
 
     @Test
+    fun `read returns a specific backup by file name and null when missing`() =
+        runBlocking {
+            seed("messages-auto-backup-20261222-090000.json", """{"messages":["old"]}""")
+            seed("messages-auto-backup-20261223-090000.json", """{"messages":["new"]}""")
+
+            val chosen = storage.read(treeUri, "messages-auto-backup-20261222-090000.json")
+
+            assertEquals("messages-auto-backup-20261222-090000.json", chosen?.fileName)
+            assertEquals("""{"messages":["old"]}""", chosen?.content)
+            assertNull(storage.read(treeUri, "messages-auto-backup-20260101-090000.json"))
+        }
+
+    @Test
     fun `read latest reports null for missing copies or non-tree uri`() =
         runBlocking {
             seed("notes.json", "notes")

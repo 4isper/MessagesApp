@@ -12,7 +12,6 @@ import com.m4isper.messagesapp.domain.model.Message
 import com.m4isper.messagesapp.domain.model.MessageDirection
 import com.m4isper.messagesapp.domain.model.MessageStatus
 import com.m4isper.messagesapp.domain.model.SavedIncomingSms
-import com.m4isper.messagesapp.domain.model.isQuietAt
 import com.m4isper.messagesapp.domain.util.ignoreFailure
 import com.m4isper.messagesapp.presentation.widget.refreshWidgetsAndShortcuts
 import kotlinx.coroutines.CoroutineScope
@@ -93,7 +92,7 @@ class SmsDeliverReceiver : BroadcastReceiver() {
             graph.isSpamMessage(sms.address, sms.body, knownContact) ->
                 graph.setSpamAddress(sms.address, spam = true)
             else -> {
-                showSavedConversation(application, sms)
+                showSavedConversation(application, sms, knownContact)
                 ignoreFailure { graph.forwardIncoming(sms.address, sms.body, sms.subscriptionId) }
             }
         }
@@ -103,6 +102,7 @@ class SmsDeliverReceiver : BroadcastReceiver() {
     private suspend fun showSavedConversation(
         application: MessagesApplication,
         sms: SavedIncomingSms,
+        knownContact: Boolean,
     ) {
         val graph = application.appGraph
         val chatOpen = VisibleChat.threadId == sms.threadId
@@ -112,7 +112,9 @@ class SmsDeliverReceiver : BroadcastReceiver() {
         // Открытую переписку не уведомляем: она уже на экране и будет прочитана.
         // Автоархивируемые по правилу сообщения тоже не будят и не получают автоответ.
         if (!chatOpen && !archiveByRule) {
-            ignoreFailure { graph.autoReply(sms.threadId, sms.address, sms.body, sms.subscriptionId) }
+            ignoreFailure {
+                graph.autoReply(sms.threadId, sms.address, sms.body, sms.subscriptionId, knownContact)
+            }
             if (settings.notificationsEnabled) notifyAbout(application, sms, settings)
         }
     }
@@ -139,7 +141,7 @@ class SmsDeliverReceiver : BroadcastReceiver() {
             contactId = participant.contactId,
             title = participant.label,
             history = historyOf(application, sms),
-            muted = flags.isMuted(sms.threadId) || settings.isQuietAt(System.currentTimeMillis()),
+            muted = flags.isMuted(sms.threadId) || graph.isQuietForThread(sms.threadId, settings, flags),
             hideContent = hideContent,
             reminderDelayMillis = settings.unreadReminderMinutes.toLong() * MILLIS_PER_MINUTE,
             soundUri = flags.soundUri(sms.threadId),

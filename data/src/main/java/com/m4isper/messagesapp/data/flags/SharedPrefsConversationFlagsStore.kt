@@ -184,6 +184,23 @@ class SharedPrefsConversationFlagsStore(
         state.value = current.copy(hidePreviewThreadIds = next)
     }
 
+    override suspend fun setAutoReplyText(
+        threadId: Long,
+        text: String?,
+    ) {
+        val current = state.value
+        val normalized = text?.trim()?.takeIf { it.isNotEmpty() }
+        val next =
+            if (normalized == null) {
+                current.autoReplyTexts - threadId
+            } else {
+                current.autoReplyTexts + (threadId to normalized)
+            }
+        if (next == current.autoReplyTexts) return
+        prefs.edit().putStringSet(KEY_AUTO_REPLY_TEXTS, encodeTexts(next)).apply()
+        state.value = current.copy(autoReplyTexts = next)
+    }
+
     override suspend fun prune(existingThreadIds: Set<Long>) {
         val current = state.value
         val next =
@@ -200,6 +217,7 @@ class SharedPrefsConversationFlagsStore(
                     current.autoReplyOffThreadIds.filterTo(mutableSetOf()) { it in existingThreadIds },
                 hidePreviewThreadIds =
                     current.hidePreviewThreadIds.filterTo(mutableSetOf()) { it in existingThreadIds },
+                autoReplyTexts = current.autoReplyTexts.filterKeys { it in existingThreadIds },
             )
         if (next == current) return
         persistAll(next)
@@ -218,6 +236,7 @@ class SharedPrefsConversationFlagsStore(
             .putStringSet(KEY_SNOOZED_UNTIL, encodeMillisMap(flags.snoozedUntilMillis))
             .putStringSet(KEY_AUTO_REPLY_OFF, encodeIds(flags.autoReplyOffThreadIds))
             .putStringSet(KEY_HIDE_PREVIEW, encodeIds(flags.hidePreviewThreadIds))
+            .putStringSet(KEY_AUTO_REPLY_TEXTS, encodeTexts(flags.autoReplyTexts))
             .apply()
     }
 
@@ -225,6 +244,21 @@ class SharedPrefsConversationFlagsStore(
 
     private fun encodeSounds(uris: Map<Long, String>): Set<String> =
         uris.map { (id, value) -> "$id$ENTRY_SEPARATOR$value" }.toSet()
+
+    /** Текст может содержать `|`, поэтому разделитель только между id и текстом. */
+    private fun encodeTexts(texts: Map<Long, String>): Set<String> =
+        texts.map { (id, value) -> "$id$ENTRY_SEPARATOR$value" }.toSet()
+
+    private fun readTexts(): Map<Long, String> =
+        prefs
+            .getStringSet(KEY_AUTO_REPLY_TEXTS, emptySet())
+            .orEmpty()
+            .mapNotNull { entry ->
+                val parts = entry.split(ENTRY_SEPARATOR, limit = 2)
+                val id = parts.firstOrNull()?.toLongOrNull() ?: return@mapNotNull null
+                val text = parts.getOrNull(1)?.trim()?.takeIf { it.isNotEmpty() } ?: return@mapNotNull null
+                id to text
+            }.toMap()
 
     private fun read(): ConversationFlags =
         ConversationFlags(
@@ -237,6 +271,7 @@ class SharedPrefsConversationFlagsStore(
             snoozedUntilMillis = readMillisMap(KEY_SNOOZED_UNTIL),
             autoReplyOffThreadIds = readIds(KEY_AUTO_REPLY_OFF),
             hidePreviewThreadIds = readIds(KEY_HIDE_PREVIEW),
+            autoReplyTexts = readTexts(),
         )
 
     private fun readSounds(): Map<Long, String> =
@@ -282,6 +317,7 @@ class SharedPrefsConversationFlagsStore(
         const val KEY_SNOOZED_UNTIL = "snoozed_until"
         const val KEY_AUTO_REPLY_OFF = "auto_reply_off_thread_ids"
         const val KEY_HIDE_PREVIEW = "hide_preview_thread_ids"
+        const val KEY_AUTO_REPLY_TEXTS = "auto_reply_texts"
         const val ENTRY_SEPARATOR = "|"
     }
 }

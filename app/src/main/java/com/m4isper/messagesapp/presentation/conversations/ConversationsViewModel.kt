@@ -455,6 +455,26 @@ class ConversationsViewModel(
         }
     }
 
+    /** Пакетно закрепляет или открепляет выбранные диалоги. */
+    fun setConversationsPinned(
+        threadIds: Set<Long>,
+        pinned: Boolean,
+    ) {
+        viewModelScope.launch {
+            threadIds.forEach { id -> setConversationPinned(id, pinned) }
+        }
+    }
+
+    /** Пакетно включает или выключает беззвучный режим выбранных диалогов. */
+    fun setConversationsMuted(
+        threadIds: Set<Long>,
+        muted: Boolean,
+    ) {
+        viewModelScope.launch {
+            threadIds.forEach { id -> setConversationMuted(id, muted) }
+        }
+    }
+
     fun markConversationsRead(threadIds: Set<Long>) {
         viewModelScope.launch {
             threadIds.forEach { id -> markConversationReadUseCase(id) }

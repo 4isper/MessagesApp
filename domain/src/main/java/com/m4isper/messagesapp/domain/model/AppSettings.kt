@@ -61,6 +61,14 @@ data class AppSettings(
     val quietHoursStartMinutes: Int = QuietHours.DEFAULT_START_MINUTES,
     /** Окончание тихих часов в минутах от полуночи. */
     val quietHoursEndMinutes: Int = QuietHours.DEFAULT_END_MINUTES,
+    /** Отдельное окно тихих часов на субботе и воскресенье. */
+    val quietHoursWeekendEnabled: Boolean = false,
+    /** Начало окна тихих часов на выходных в минутах от полуночи. */
+    val quietHoursWeekendStartMinutes: Int = QuietHours.DEFAULT_WEEKEND_START_MINUTES,
+    /** Окончание окна тихих часов на выходных в минутах от полуночи. */
+    val quietHoursWeekendEndMinutes: Int = QuietHours.DEFAULT_WEEKEND_END_MINUTES,
+    /** Закреплённые и избранные чаты звучат даже в тихие часы. */
+    val quietHoursSkipImportant: Boolean = false,
     /** Пресет сжатия фото при добавлении в исходящую MMS. */
     val mmsQuality: MmsQuality = MmsQuality.STANDARD,
     /** Раз в сутки пережимать фото MMS старше 30 дней выбранным пресетом качества. */
@@ -75,4 +83,6 @@ data class AppSettings(
     val autoReplyStartMinutes: Int = 0,
     /** Окончание окна автоответа в минутах от полуночи. */
     val autoReplyEndMinutes: Int = 0,
+    /** Отвечать автоответом только отправителям из контактов. */
+    val autoReplyContactsOnly: Boolean = false,
 )

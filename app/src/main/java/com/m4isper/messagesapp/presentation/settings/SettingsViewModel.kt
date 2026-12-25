@@ -226,6 +226,22 @@ class SettingsViewModel(
         viewModelScope.launch { setQuietHoursUseCase.setEnd(minutes) }
     }
 
+    fun setQuietHoursWeekendEnabled(enabled: Boolean) {
+        viewModelScope.launch { setQuietHoursUseCase.setWeekendEnabled(enabled) }
+    }
+
+    fun setQuietHoursWeekendStart(minutes: Int) {
+        viewModelScope.launch { setQuietHoursUseCase.setWeekendStart(minutes) }
+    }
+
+    fun setQuietHoursWeekendEnd(minutes: Int) {
+        viewModelScope.launch { setQuietHoursUseCase.setWeekendEnd(minutes) }
+    }
+
+    fun setQuietHoursSkipImportant(enabled: Boolean) {
+        viewModelScope.launch { setQuietHoursUseCase.setSkipImportant(enabled) }
+    }
+
     fun setAutoReplyEnabled(enabled: Boolean) {
         viewModelScope.launch { setAutoReplyUseCase.setEnabled(enabled) }
     }
@@ -245,6 +261,10 @@ class SettingsViewModel(
 
     fun setAutoReplyEnd(minutes: Int) {
         viewModelScope.launch { setAutoReplyUseCase.setEnd(minutes) }
+    }
+
+    fun setAutoReplyContactsOnly(enabled: Boolean) {
+        viewModelScope.launch { setAutoReplyUseCase.setContactsOnly(enabled) }
     }
 
     fun setChatTextSize(size: ChatTextSize) {
