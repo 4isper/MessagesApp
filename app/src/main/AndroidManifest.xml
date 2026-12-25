@@ -231,6 +231,18 @@
             </intent-filter>
         </receiver>
 
+        <!-- Плитка быстрых настроек «Новое сообщение». -->
+        <service
+            android:name=".presentation.shortcuts.NewMessageTileService"
+            android:exported="true"
+            android:icon="@drawable/ic_shortcut_message"
+            android:label="@string/tile_new_message"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+        </service>
+
         <!-- Быстрый ответ из уведомлений и гарнитур. Обязателен для роли SMS-приложения. -->
         <service
             android:name=".presentation.incoming.HeadlessSmsSendService"
