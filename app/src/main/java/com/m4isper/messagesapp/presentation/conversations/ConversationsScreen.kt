@@ -7,29 +7,21 @@ import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.focusable
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.size
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.Chat
 import androidx.compose.material.icons.filled.Edit
 import androidx.compose.material.icons.filled.ErrorOutline
-import androidx.compose.material.icons.filled.Lock
 import androidx.compose.material.icons.filled.SearchOff
-import androidx.compose.material3.Button
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.FloatingActionButton
 import androidx.compose.material3.Icon
-import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.SnackbarDuration
 import androidx.compose.material3.SnackbarHost
 import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.SnackbarResult
-import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -40,7 +32,6 @@ import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.snapshotFlow
-import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
@@ -49,7 +40,6 @@ import androidx.compose.ui.input.nestedscroll.nestedScroll
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.text.style.TextAlign
 import androidx.lifecycle.compose.LifecycleResumeEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.m4isper.messagesapp.R
@@ -61,7 +51,9 @@ import com.m4isper.messagesapp.domain.model.SearchMessageHit
 import com.m4isper.messagesapp.domain.util.ignoreFailure
 import com.m4isper.messagesapp.presentation.common.Loadable
 import com.m4isper.messagesapp.presentation.common.format.displayLabel
+import com.m4isper.messagesapp.presentation.common.permissions.PermissionGate
 import com.m4isper.messagesapp.presentation.common.permissions.hasCoreSmsPermissions
+import com.m4isper.messagesapp.presentation.common.permissions.needsRestrictedSettingsHelp
 import com.m4isper.messagesapp.presentation.common.permissions.openAppSettings
 import com.m4isper.messagesapp.presentation.common.permissions.smsPermissionsToRequest
 import com.m4isper.messagesapp.presentation.common.sms.defaultSmsRoleIntent
@@ -87,7 +79,6 @@ import com.m4isper.messagesapp.ui.components.ListSkeleton
 import com.m4isper.messagesapp.ui.components.ScreenKeyShortcuts
 import com.m4isper.messagesapp.ui.components.performHapticFeedback
 import com.m4isper.messagesapp.ui.theme.LocalSpacing
-import com.m4isper.messagesapp.ui.theme.PillShape
 import dev.zacsweers.metrox.viewmodel.metroViewModel
 import kotlinx.coroutines.flow.filterNotNull
 import kotlinx.coroutines.launch
@@ -115,6 +106,8 @@ fun ConversationsScreen(
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
     val snackbarHostState = remember { SnackbarHostState() }
     var hasPermissions by remember { mutableStateOf(hasCoreSmsPermissions(context)) }
+    // Установка не из магазина на Android 13+: система прячет SMS за «ограниченными настройками».
+    val restrictedSettingsHelp = remember { needsRestrictedSettingsHelp(context) }
     var isDefaultSms by remember { mutableStateOf(isDefaultSmsApp(context)) }
     var showNewMessageDialog by remember { mutableStateOf(false) }
     var pendingNewMessagePrefill by remember { mutableStateOf<String?>(null) }
@@ -190,6 +183,7 @@ fun ConversationsScreen(
             modifier = modifier,
             onAllow = { permissionLauncher.launch(smsPermissionsToRequest()) },
             onOpenSettings = { context.openAppSettings() },
+            showRestrictedSettingsHelp = restrictedSettingsHelp,
         )
         return
     }
@@ -785,48 +779,6 @@ private fun ConversationsScaffold(
             onDismiss = { pendingBatchDelete = null },
             danger = true,
         )
-    }
-}
-
-@Composable
-private fun PermissionGate(
-    onAllow: () -> Unit,
-    onOpenSettings: () -> Unit,
-    modifier: Modifier = Modifier,
-) {
-    val spacing = LocalSpacing.current
-    Box(
-        modifier = modifier.fillMaxSize(),
-        contentAlignment = Alignment.Center,
-    ) {
-        Column(
-            horizontalAlignment = Alignment.CenterHorizontally,
-            modifier = Modifier.padding(spacing.xl),
-        ) {
-            Icon(
-                imageVector = Icons.Filled.Lock,
-                contentDescription = null,
-                tint = MaterialTheme.colorScheme.onSurfaceVariant,
-                modifier = Modifier.size(spacing.xxl),
-            )
-            Spacer(modifier = Modifier.height(spacing.m))
-            Text(
-                text = stringResource(R.string.permission_rationale),
-                style = MaterialTheme.typography.bodyLarge,
-                textAlign = TextAlign.Center,
-            )
-            Spacer(modifier = Modifier.height(spacing.xl))
-            Button(
-                onClick = onAllow,
-                shape = PillShape,
-            ) {
-                Text(stringResource(R.string.permission_allow))
-            }
-            Spacer(modifier = Modifier.height(spacing.xs))
-            TextButton(onClick = onOpenSettings) {
-                Text(stringResource(R.string.permission_open_settings))
-            }
-        }
     }
 }
 
