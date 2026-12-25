@@ -721,4 +721,10 @@
     <string name="settings_section_sim_notifications">Upozornění na SIM</string>
     <string name="settings_sim_sound_title">Zvuk: %1$s</string>
     <string name="settings_sim_vibration_title">Vibrace: %1$s</string>
+    <string name="permission_restricted_title">SMS jsou blokovány systémem Android</string>
+    <string name="permission_restricted_intro">Tato ochrana se vztahuje na aplikace nainstalované ze souboru APK nebo z obchodu třetí strany. Povolit přístup jednou:</string>
+    <string name="permission_restricted_step_open">1. Klepněte na „Otevřít nastavení“ níže – otevře se stránka s informacemi o aplikaci</string>
+    <string name="permission_restricted_step_menu">2. Klepněte na nabídku se třemi tečkami v pravém horním rohu a vyberte „Povolit omezená nastavení“</string>
+    <string name="permission_restricted_step_confirm">3. Potvrďte pomocí PIN nebo otisku prstu, vraťte se a znovu klepněte na „Povolit“.</string>
+    <string name="permission_restricted_note">Po prvním pokusu o povolení přístupu se v této nabídce objeví položka „Povolit omezená nastavení“.</string>
 </resources>

@@ -721,4 +721,10 @@
     <string name="settings_section_sim_notifications">SIM 卡通知</string>
     <string name="settings_sim_sound_title">声音：%1$s</string>
     <string name="settings_sim_vibration_title">振动：%1$s</string>
+    <string name="permission_restricted_title">短信被 Android 屏蔽</string>
+    <string name="permission_restricted_intro">此保护适用于从 APK 文件或第三方商店安装的应用程序。允许访问一次：</string>
+    <string name="permission_restricted_step_open">1. 点击下面的“打开设置”——打开应用程序信息页面</string>
+    <string name="permission_restricted_step_menu">2. 点击右上角的三点菜单，然后选择“允许受限设置”</string>
+    <string name="permission_restricted_step_confirm">3. 使用 PIN 码或指纹确认，返回并再次点击“允许”</string>
+    <string name="permission_restricted_note">第一次尝试允许访问后，“允许限制设置”项会出现在此菜单中。</string>
 </resources>

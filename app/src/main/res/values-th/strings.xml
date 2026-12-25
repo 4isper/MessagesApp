@@ -721,4 +721,10 @@
     <string name="settings_section_sim_notifications">การแจ้งเตือนทางซิม</string>
     <string name="settings_sim_sound_title">เสียง: %1$s</string>
     <string name="settings_sim_vibration_title">การสั่นสะเทือน: %1$s</string>
+    <string name="permission_restricted_title">SMS ถูกบล็อกโดย Android</string>
+    <string name="permission_restricted_intro">การป้องกันนี้ใช้กับแอพที่ติดตั้งจากไฟล์ APK หรือร้านค้าบุคคลที่สาม อนุญาตให้เข้าถึงได้ครั้งเดียว:</string>
+    <string name="permission_restricted_step_open">1. แตะ \"เปิดการตั้งค่า\" ด้านล่าง — หน้าข้อมูลแอปจะเปิดขึ้น</string>
+    <string name="permission_restricted_step_menu">2. แตะเมนูสามจุดที่มุมขวาบนแล้วเลือก \"อนุญาตการตั้งค่าแบบจำกัด\"</string>
+    <string name="permission_restricted_step_confirm">3. ยืนยันด้วย PIN หรือลายนิ้วมือ ย้อนกลับแล้วแตะ \"อนุญาต\" อีกครั้ง</string>
+    <string name="permission_restricted_note">รายการ “อนุญาตการตั้งค่าแบบจำกัด” จะปรากฏในเมนูนี้หลังจากพยายามอนุญาตการเข้าถึงครั้งแรก</string>
 </resources>

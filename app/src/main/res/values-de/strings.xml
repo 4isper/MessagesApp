@@ -721,4 +721,10 @@
     <string name="settings_section_sim_notifications">Benachrichtigungen per SIM</string>
     <string name="settings_sim_sound_title">Ton: %1$s</string>
     <string name="settings_sim_vibration_title">Vibration: %1$s</string>
+    <string name="permission_restricted_title">SMS werden von Android blockiert</string>
+    <string name="permission_restricted_intro">Dieser Schutz gilt für Apps, die aus einer APK-Datei oder einem Drittanbieter-Store installiert werden. Zugriff einmalig erlauben:</string>
+    <string name="permission_restricted_step_open">1. Tippen Sie unten auf „Einstellungen öffnen“ – die App-Infoseite wird geöffnet</string>
+    <string name="permission_restricted_step_menu">2. Tippen Sie auf das Dreipunktmenü in der oberen rechten Ecke und wählen Sie „Eingeschränkte Einstellungen zulassen“</string>
+    <string name="permission_restricted_step_confirm">3. Bestätigen Sie mit PIN oder Fingerabdruck, gehen Sie zurück und tippen Sie erneut auf „Zulassen“.</string>
+    <string name="permission_restricted_note">Nach dem ersten Versuch, den Zugriff zu erlauben, erscheint in diesem Menü der Punkt „Eingeschränkte Einstellungen zulassen“.</string>
 </resources>

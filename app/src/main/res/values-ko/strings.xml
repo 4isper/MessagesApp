@@ -721,4 +721,10 @@
     <string name="settings_section_sim_notifications">SIM을 통한 알림</string>
     <string name="settings_sim_sound_title">소리: %1$s</string>
     <string name="settings_sim_vibration_title">진동: %1$s</string>
+    <string name="permission_restricted_title">Android에서 SMS를 차단했습니다.</string>
+    <string name="permission_restricted_intro">이 보호는 APK 파일이나 타사 스토어에서 설치된 앱에 적용됩니다. 한 번만 액세스 허용:</string>
+    <string name="permission_restricted_step_open">1. 아래의 \'설정 열기\'를 탭하세요. 앱 정보 페이지가 열립니다.</string>
+    <string name="permission_restricted_step_menu">2. 오른쪽 상단에 있는 점 3개 메뉴를 누르고 \'제한된 설정 허용\'을 선택하세요.</string>
+    <string name="permission_restricted_step_confirm">3. PIN 또는 지문으로 확인하고 뒤로 돌아가서 “허용”을 다시 탭하세요.</string>
+    <string name="permission_restricted_note">첫 번째 액세스 허용 시도 후에 이 메뉴에 \"제한된 설정 허용\" 항목이 나타납니다.</string>
 </resources>

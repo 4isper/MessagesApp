@@ -721,4 +721,10 @@
     <string name="settings_section_sim_notifications">Уведомления по SIM</string>
     <string name="settings_sim_sound_title">Звук: %1$s</string>
     <string name="settings_sim_vibration_title">Вибрация: %1$s</string>
+    <string name="permission_restricted_title">Android блокирует доступ к SMS</string>
+    <string name="permission_restricted_intro">Защита действует для приложений, установленных из APK-файла или стороннего магазина. Разрешите доступ один раз:</string>
+    <string name="permission_restricted_step_open">1. Нажмите «Открыть настройки» ниже — откроется страница приложения</string>
+    <string name="permission_restricted_step_menu">2. В правом верхнем углу нажмите меню из трёх точек и выберите «Разрешить ограниченные настройки»</string>
+    <string name="permission_restricted_step_confirm">3. Подтвердите PIN или отпечатком, вернитесь и нажмите «Разрешить» ещё раз</string>
+    <string name="permission_restricted_note">Пункт «Разрешить ограниченные настройки» появляется в меню после первой попытки разрешить доступ.</string>
 </resources>

@@ -721,4 +721,10 @@
     <string name="settings_section_sim_notifications">Meddelelser via SIM</string>
     <string name="settings_sim_sound_title">Lyd: %1$s</string>
     <string name="settings_sim_vibration_title">Vibration: %1$s</string>
+    <string name="permission_restricted_title">SMS er blokeret af Android</string>
+    <string name="permission_restricted_intro">Denne beskyttelse gælder for apps installeret fra en APK-fil eller en tredjepartsbutik. Tillad adgang én gang:</string>
+    <string name="permission_restricted_step_open">1. Tryk på \"Åbn indstillinger\" nedenfor - siden med appoplysninger åbnes</string>
+    <string name="permission_restricted_step_menu">2. Tryk på menuen med tre prikker i øverste højre hjørne, og vælg \"Tillad begrænsede indstillinger\"</string>
+    <string name="permission_restricted_step_confirm">3. Bekræft med PIN-kode eller fingeraftryk, gå tilbage og tryk på \"Tillad\" igen</string>
+    <string name="permission_restricted_note">Punktet \"Tillad begrænsede indstillinger\" vises i denne menu efter det første forsøg på at tillade adgang.</string>
 </resources>

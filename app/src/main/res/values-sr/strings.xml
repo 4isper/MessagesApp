@@ -721,4 +721,10 @@
     <string name="settings_section_sim_notifications">Обавештења преко СИМ-а</string>
     <string name="settings_sim_sound_title">Звук: %1$s</string>
     <string name="settings_sim_vibration_title">Вибрација: %1$s</string>
+    <string name="permission_restricted_title">Андроид блокира СМС</string>
+    <string name="permission_restricted_intro">Ова заштита се примењује на апликације инсталиране из АПК датотеке или продавнице треће стране. Дозволи приступ једном:</string>
+    <string name="permission_restricted_step_open">1. Додирните „Отвори подешавања“ испод — отвара се страница са информацијама о апликацији</string>
+    <string name="permission_restricted_step_menu">2. Додирните мени са три тачке у горњем десном углу и изаберите „Дозволи ограничена подешавања“</string>
+    <string name="permission_restricted_step_confirm">3. Потврдите ПИН-ом или отиском прста, вратите се и поново додирните „Дозволи“.</string>
+    <string name="permission_restricted_note">Ставка „Дозволи ограничена подешавања“ се појављује у овом менију након првог покушаја да се дозволи приступ.</string>
 </resources>

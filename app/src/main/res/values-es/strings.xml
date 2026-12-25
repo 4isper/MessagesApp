@@ -721,4 +721,10 @@
     <string name="settings_section_sim_notifications">Notificaciones por SIM</string>
     <string name="settings_sim_sound_title">Sonido: %1$s</string>
     <string name="settings_sim_vibration_title">Vibración: %1$s</string>
+    <string name="permission_restricted_title">Los SMS están bloqueados por Android</string>
+    <string name="permission_restricted_intro">Esta protección se aplica a las aplicaciones instaladas desde un archivo APK o una tienda de terceros. Permitir el acceso una vez:</string>
+    <string name="permission_restricted_step_open">1. Toca \"Abrir configuración\" a continuación: se abre la página de información de la aplicación.</string>
+    <string name="permission_restricted_step_menu">2. Toque el menú de tres puntos en la esquina superior derecha y elija \"Permitir configuraciones restringidas\".</string>
+    <string name="permission_restricted_step_confirm">3. Confirme con PIN o huella digital, regrese y toque \"Permitir\" nuevamente</string>
+    <string name="permission_restricted_note">El elemento \"Permitir configuraciones restringidas\" aparece en este menú después del primer intento de permitir el acceso.</string>
 </resources>

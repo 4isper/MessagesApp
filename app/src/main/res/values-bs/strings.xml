@@ -721,4 +721,10 @@
     <string name="settings_section_sim_notifications">Obavještenja putem SIM-a</string>
     <string name="settings_sim_sound_title">Zvuk: %1$s</string>
     <string name="settings_sim_vibration_title">Vibracija: %1$s</string>
+    <string name="permission_restricted_title">Android je blokirao SMS</string>
+    <string name="permission_restricted_intro">Ova zaštita se odnosi na aplikacije instalirane iz APK datoteke ili trgovine treće strane. Dozvolite pristup jednom:</string>
+    <string name="permission_restricted_step_open">1. Dodirnite „Otvori postavke“ ispod — otvara se stranica sa informacijama o aplikaciji</string>
+    <string name="permission_restricted_step_menu">2. Dodirnite meni sa tri tačke u gornjem desnom uglu i odaberite „Dozvoli ograničena podešavanja“</string>
+    <string name="permission_restricted_step_confirm">3. Potvrdite PIN-om ili otiskom prsta, vratite se i ponovo dodirnite “Dozvoli”.</string>
+    <string name="permission_restricted_note">Stavka „Dozvoli ograničena podešavanja“ pojavljuje se u ovom meniju nakon prvog pokušaja da se dozvoli pristup.</string>
 </resources>

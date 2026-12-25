@@ -721,4 +721,10 @@
     <string name="settings_section_sim_notifications">Notificări prin SIM</string>
     <string name="settings_sim_sound_title">Sunet: %1$s</string>
     <string name="settings_sim_vibration_title">Vibrație: %1$s</string>
+    <string name="permission_restricted_title">SMS-ul este blocat de Android</string>
+    <string name="permission_restricted_intro">Această protecție se aplică aplicațiilor instalate dintr-un fișier APK sau dintr-un magazin terță parte. Permiteți accesul o dată:</string>
+    <string name="permission_restricted_step_open">1. Atingeți „Deschideți setările” de mai jos — se deschide pagina de informații despre aplicație</string>
+    <string name="permission_restricted_step_menu">2. Atingeți meniul cu trei puncte din colțul din dreapta sus și alegeți „Permite setări restricționate”</string>
+    <string name="permission_restricted_step_confirm">3. Confirmați cu codul PIN sau amprenta, reveniți și apăsați din nou „Permite”.</string>
+    <string name="permission_restricted_note">Elementul „Permite setări restricționate” apare în acest meniu după prima încercare de a permite accesul.</string>
 </resources>

@@ -721,4 +721,10 @@
     <string name="settings_section_sim_notifications">Powiadomienia z karty SIM</string>
     <string name="settings_sim_sound_title">Dźwięk: %1$s</string>
     <string name="settings_sim_vibration_title">Wibracja: %1$s</string>
+    <string name="permission_restricted_title">SMS-y są blokowane przez Androida</string>
+    <string name="permission_restricted_intro">Ta ochrona dotyczy aplikacji zainstalowanych z pliku APK lub sklepu strony trzeciej. Zezwól na dostęp raz:</string>
+    <string name="permission_restricted_step_open">1. Kliknij „Otwórz ustawienia” poniżej – otworzy się strona z informacjami o aplikacji</string>
+    <string name="permission_restricted_step_menu">2. Kliknij menu z trzema kropkami w prawym górnym rogu i wybierz „Zezwalaj na ograniczone ustawienia”</string>
+    <string name="permission_restricted_step_confirm">3. Potwierdź kodem PIN lub odciskiem palca, wróć i ponownie dotknij „Zezwalaj”.</string>
+    <string name="permission_restricted_note">Pozycja „Zezwalaj na ograniczone ustawienia” pojawia się w tym menu po pierwszej próbie zezwolenia na dostęp.</string>
 </resources>

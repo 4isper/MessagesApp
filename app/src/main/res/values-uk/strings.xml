@@ -721,4 +721,10 @@
     <string name="settings_section_sim_notifications">Сповіщення по SIM</string>
     <string name="settings_sim_sound_title">Звук: %1$s</string>
     <string name="settings_sim_vibration_title">Вібрація: %1$s</string>
+    <string name="permission_restricted_title">Android блокує SMS</string>
+    <string name="permission_restricted_intro">Цей захист застосовується до програм, встановлених із файлу APK або стороннього магазину. Дозволити доступ один раз:</string>
+    <string name="permission_restricted_step_open">1. Натисніть «Відкрити налаштування» нижче — відкриється сторінка інформації про програму</string>
+    <string name="permission_restricted_step_menu">2. Торкніться меню з трьома крапками у верхньому правому куті та виберіть «Дозволити обмежені налаштування»</string>
+    <string name="permission_restricted_step_confirm">3. Підтвердьте PIN-кодом або відбитком пальця, поверніться назад і знову натисніть «Дозволити».</string>
+    <string name="permission_restricted_note">Пункт «Дозволити обмежені налаштування» з’являється в цьому меню після першої спроби дозволу доступу.</string>
 </resources>

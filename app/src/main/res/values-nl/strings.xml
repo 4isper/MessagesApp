@@ -721,4 +721,10 @@
     <string name="settings_section_sim_notifications">Meldingen per simkaart</string>
     <string name="settings_sim_sound_title">Geluid: %1$s</string>
     <string name="settings_sim_vibration_title">Trilling: %1$s</string>
+    <string name="permission_restricted_title">Sms wordt geblokkeerd door Android</string>
+    <string name="permission_restricted_intro">Deze bescherming is van toepassing op apps die zijn geïnstalleerd vanuit een APK-bestand of een winkel van derden. Eén keer toegang toestaan:</string>
+    <string name="permission_restricted_step_open">1. Tik hieronder op \'Instellingen openen\'. De app-infopagina wordt geopend</string>
+    <string name="permission_restricted_step_menu">2. Tik op het menu met drie stippen in de rechterbovenhoek en kies \'Beperkte instellingen toestaan\'</string>
+    <string name="permission_restricted_step_confirm">3. Bevestig met pincode of vingerafdruk, ga terug en tik nogmaals op “Toestaan”.</string>
+    <string name="permission_restricted_note">Het item “Beperkte instellingen toestaan” verschijnt in dit menu na de eerste poging om toegang toe te staan.</string>
 </resources>

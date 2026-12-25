@@ -721,4 +721,10 @@
     <string name="settings_section_sim_notifications">SIMによる通知</string>
     <string name="settings_sim_sound_title">サウンド: %1$s</string>
     <string name="settings_sim_vibration_title">振動: %1$s</string>
+    <string name="permission_restricted_title">SMS が Android によってブロックされている</string>
+    <string name="permission_restricted_intro">この保護は、APK ファイルまたはサードパーティ ストアからインストールされたアプリに適用されます。アクセスを一度許可します。</string>
+    <string name="permission_restricted_step_open">1. 下の「設定を開く」をタップします — アプリ情報ページが開きます</string>
+    <string name="permission_restricted_step_menu">2. 右上隅にある三点メニューをタップし、「制限付き設定を許可する」を選択します</string>
+    <string name="permission_restricted_step_confirm">3. PIN または指紋で確認し、戻ってもう一度「許可」をタップします</string>
+    <string name="permission_restricted_note">最初にアクセスを許可しようとすると、「制限付き設定を許可する」項目がこのメニューに表示されます。</string>
 </resources>

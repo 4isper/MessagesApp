@@ -721,4 +721,10 @@
     <string name="settings_section_sim_notifications">SIM ile bildirimler</string>
     <string name="settings_sim_sound_title">Ses: %1$s</string>
     <string name="settings_sim_vibration_title">Titreşim: %1$s</string>
+    <string name="permission_restricted_title">SMS Android tarafından engellendi</string>
+    <string name="permission_restricted_intro">Bu koruma, bir APK dosyasından veya üçüncü taraf bir mağazadan yüklenen uygulamalar için geçerlidir. Erişime bir kez izin ver:</string>
+    <string name="permission_restricted_step_open">1. Aşağıdaki \"Ayarları aç\"a dokunun; uygulama bilgi sayfası açılır</string>
+    <string name="permission_restricted_step_menu">2. Sağ üst köşedeki üç noktalı menüye dokunun ve \"Kısıtlanmış ayarlara izin ver\"i seçin</string>
+    <string name="permission_restricted_step_confirm">3. PIN veya parmak iziyle onaylayın, geri dönün ve tekrar \"İzin Ver\"e dokunun</string>
+    <string name="permission_restricted_note">Erişime izin vermek için yapılan ilk denemeden sonra bu menüde \"Kısıtlanmış ayarlara izin ver\" öğesi görünür.</string>
 </resources>

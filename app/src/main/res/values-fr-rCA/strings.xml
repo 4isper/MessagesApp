@@ -721,4 +721,10 @@
     <string name="settings_section_sim_notifications">Notifications par carte SIM</string>
     <string name="settings_sim_sound_title">Son : %1$s</string>
     <string name="settings_sim_vibration_title">Vibration : %1$s</string>
+    <string name="permission_restricted_title">Les textos sont bloqués par Android</string>
+    <string name="permission_restricted_intro">Cette protection s\'applique aux applications installées à partir d\'un fichier APK ou d\'une boutique tierce. Autoriser l\'accès une fois :</string>
+    <string name="permission_restricted_step_open">1. Appuyez sur « Ouvrir les paramètres » ci-dessous : la page d\'informations sur l\'application s\'ouvre.</string>
+    <string name="permission_restricted_step_menu">2. Appuyez sur le menu à trois points dans le coin supérieur droit et choisissez « Autoriser les paramètres restreints »</string>
+    <string name="permission_restricted_step_confirm">3. Confirmez avec votre NIP ou votre empreinte digitale, revenez en arrière et appuyez de nouveau sur « Autoriser »</string>
+    <string name="permission_restricted_note">L\'élément « Autoriser les paramètres restreints » apparaît dans ce menu après la première tentative d\'autorisation d\'accès.</string>
 </resources>

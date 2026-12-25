@@ -721,4 +721,10 @@
     <string name="settings_section_sim_notifications">由 SIM 卡發出嘅通知</string>
     <string name="settings_sim_sound_title">聲音： %1$s</string>
     <string name="settings_sim_vibration_title">震動： %1$s</string>
+    <string name="permission_restricted_title">短訊被 Android 封鎖</string>
+    <string name="permission_restricted_intro">呢個保護適用於喺 APK 檔案或者第三方商店安裝嘅應用程式。允許存取一次：</string>
+    <string name="permission_restricted_step_open">1. 撳下面嘅「開啟設定」 — 應用程式資訊頁面就會開啟</string>
+    <string name="permission_restricted_step_menu">2. 㩒一下右上角嘅三點選單，然後揀「允許受限制嘅設定」</string>
+    <string name="permission_restricted_step_confirm">3. 用 PIN 或指紋確認，返去再撳一次「允許」</string>
+    <string name="permission_restricted_note">喺第一次嘗試允許存取之後，呢個選單會出現「允許受限制嘅設定」項目。</string>
 </resources>

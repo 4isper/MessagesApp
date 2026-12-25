@@ -721,4 +721,10 @@
     <string name="settings_section_sim_notifications">Ilmoitukset SIM-kortilla</string>
     <string name="settings_sim_sound_title">Ääni: %1$s</string>
     <string name="settings_sim_vibration_title">Tärinä: %1$s</string>
+    <string name="permission_restricted_title">Android on estänyt tekstiviestit</string>
+    <string name="permission_restricted_intro">Tämä suojaus koskee APK-tiedostosta tai kolmannen osapuolen kaupasta asennettuja sovelluksia. Salli pääsy kerran:</string>
+    <string name="permission_restricted_step_open">1. Napauta \"Avaa asetukset\" alla – sovelluksen tietosivu avautuu</string>
+    <string name="permission_restricted_step_menu">2. Napauta kolmen pisteen valikkoa oikeassa yläkulmassa ja valitse \"Salli rajoitetut asetukset\".</string>
+    <string name="permission_restricted_step_confirm">3. Vahvista PIN-koodilla tai sormenjäljellä, palaa takaisin ja napauta \"Salli\" uudelleen</string>
+    <string name="permission_restricted_note">\"Salli rajoitetut asetukset\" -kohta tulee näkyviin tähän valikkoon ensimmäisen kerran, kun yritetään sallia pääsy.</string>
 </resources>

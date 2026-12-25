@@ -721,4 +721,10 @@
     <string name="settings_section_sim_notifications">Notifications by SIM</string>
     <string name="settings_sim_sound_title">Sound: %1$s</string>
     <string name="settings_sim_vibration_title">Vibration: %1$s</string>
+    <string name="permission_restricted_title">SMS is blocked by Android</string>
+    <string name="permission_restricted_intro">Dis protection apply to apps weh yuh install fram an APK file or a third-party store. Allow access once:</string>
+    <string name="permission_restricted_step_open">1. Tap “Open settings” below — di app info page open</string>
+    <string name="permission_restricted_step_menu">2. Tap di three-dot menu inna di top-right corner an choose “Allow restricted settings”</string>
+    <string name="permission_restricted_step_confirm">3. Confirm wid PIN or fingerprint, go back an tap “Allow” again</string>
+    <string name="permission_restricted_note">Di “Allow restricted settings” item appear inna dis menu afta di first attempt fi allow access.</string>
 </resources>

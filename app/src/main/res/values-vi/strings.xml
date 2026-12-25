@@ -721,4 +721,10 @@
     <string name="settings_section_sim_notifications">Thông báo bằng SIM</string>
     <string name="settings_sim_sound_title">Âm thanh: %1$s</string>
     <string name="settings_sim_vibration_title">Rung: %1$s</string>
+    <string name="permission_restricted_title">SMS bị Android chặn</string>
+    <string name="permission_restricted_intro">Biện pháp bảo vệ này áp dụng cho các ứng dụng được cài đặt từ tệp APK hoặc cửa hàng bên thứ ba. Cho phép truy cập một lần:</string>
+    <string name="permission_restricted_step_open">1. Nhấn vào “Mở cài đặt” bên dưới — trang thông tin ứng dụng sẽ mở ra</string>
+    <string name="permission_restricted_step_menu">2. Nhấn vào menu ba chấm ở góc trên bên phải và chọn “Cho phép cài đặt bị hạn chế”</string>
+    <string name="permission_restricted_step_confirm">3. Xác nhận bằng mã PIN hoặc dấu vân tay, quay lại và nhấn “Cho phép” lần nữa</string>
+    <string name="permission_restricted_note">Mục “Cho phép cài đặt bị hạn chế” xuất hiện trong menu này sau lần thử cấp quyền truy cập đầu tiên.</string>
 </resources>
