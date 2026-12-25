@@ -2,6 +2,8 @@ package com.m4isper.messagesapp.presentation.navigation
 
 import androidx.compose.animation.AnimatedContentTransitionScope
 import androidx.compose.animation.ContentTransform
+import androidx.compose.animation.core.LinearEasing
+import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
 import androidx.compose.animation.slideInHorizontally
@@ -57,9 +59,22 @@ internal fun messagesPopTransitionSpec(): AnimatedContentTransitionScope<Scene<N
         }
     }
 
-/** Предиктивный жест «назад» повторяет обычную анимацию возврата. */
+/**
+ * Предиктивный жест «назад»: сам визуал (карточка, скругление, затемнение) рисует
+ * PredictiveCardScene, а этот переход остаётся невидимым и лишь удерживает обе сцены
+ * на длительность перехода (см. CARD_PREDICTIVE_DURATION_MILLIS), чтобы NavDisplay доиграл
+ * жест после отпускания пальца.
+ */
 internal fun messagesPredictivePopTransitionSpec():
     AnimatedContentTransitionScope<Scene<NavKey>>.(Int) -> ContentTransform =
     {
-        messagesPopTransitionSpec().invoke(this)
+        val spec = tween<Float>(CARD_PREDICTIVE_DURATION_MILLIS, easing = LinearEasing)
+        // Альфа 0.999, а не 1.0: при одинаковых from/to Compose не создаёт анимацию,
+        // totalDurationNanos = 0, и NavDisplay мгновенно убирает уходящую сцену.
+        // Отличие в 0.1% незаметно, но удерживает карточку на время доигрывания.
+        fadeIn(spec, initialAlpha = CARD_PREDICTIVE_ALPHA) togetherWith
+            fadeOut(spec, targetAlpha = CARD_PREDICTIVE_ALPHA)
     }
+
+/** Почти непрозрачная альфа, задающая ненулевую длительность невидимого перехода. */
+private const val CARD_PREDICTIVE_ALPHA = 0.999f
