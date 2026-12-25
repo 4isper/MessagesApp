@@ -157,6 +157,28 @@ class ComposeKeyScenariosTest {
     }
 
     @Test
+    fun `selection top bar triggers folder assignment only with selection`() {
+        var assigned = 0
+        compose.setContent {
+            MessagesAppTheme(dynamicColor = false) {
+                ConversationsSelectionTopBar(
+                    selectedCount = 1,
+                    onClose = {},
+                    onAssignFolder = { assigned += 1 },
+                    onArchive = {},
+                    onMarkRead = {},
+                    onDelete = {},
+                )
+            }
+        }
+
+        compose.onNodeWithTag("selection_folder").assertIsEnabled().performClick()
+        compose.waitForIdle()
+
+        assertEquals(1, assigned)
+    }
+
+    @Test
     fun `selection top bar disables batch actions when nothing is selected`() {
         compose.setContent {
             MessagesAppTheme(dynamicColor = false) {
@@ -171,6 +193,7 @@ class ComposeKeyScenariosTest {
         }
 
         compose.onNodeWithTag("selection_delete").assertIsNotEnabled()
+        compose.onNodeWithTag("selection_folder").assertIsNotEnabled()
     }
 
     @Test
