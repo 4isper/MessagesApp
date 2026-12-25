@@ -703,4 +703,22 @@
     <string name="storage_backup_history_title">История автобэкапов</string>
     <string name="storage_backup_history_failed">ошибка</string>
     <string name="storage_backup_history_restore">Восстановить</string>
+    <string name="settings_section_messages">Сообщения</string>
+    <string name="settings_signature_title">Подпись</string>
+    <string name="settings_signature_summary">Добавлять подпись к исходящим SMS и MMS. Автоответы и повторные отправки остаются без неё.</string>
+    <string name="settings_signature_text_title">Текст подписи</string>
+    <string name="settings_signature_text_empty">Не задана</string>
+    <string name="settings_signature_dialog_title">Текст подписи</string>
+    <string name="settings_signature_dialog_hint">Добавляется новой строкой к исходящим SMS и MMS, до 100 символов.</string>
+    <string name="settings_signature_clear">Очистить</string>
+    <string name="chat_attach_contact">Контакт</string>
+    <string name="chat_attach_contact_denied">Разрешите доступ к контактам, чтобы прикрепить карточку контакта</string>
+    <string name="tile_new_message">Новое сообщение</string>
+    <string name="chat_message_menu_pin">Закрепить сообщение</string>
+    <string name="chat_message_menu_unpin">Открепить сообщение</string>
+    <string name="chat_pinned_label">Закреплено</string>
+    <string name="chat_pinned_unpin">Открепить сообщение</string>
+    <string name="settings_section_sim_notifications">Уведомления по SIM</string>
+    <string name="settings_sim_sound_title">Звук: %1$s</string>
+    <string name="settings_sim_vibration_title">Вибрация: %1$s</string>
 </resources>

@@ -703,4 +703,22 @@
     <string name="storage_backup_history_title">ऑटो-बैकअप के इतिहास बा</string>
     <string name="storage_backup_history_failed">असफल</string>
     <string name="storage_backup_history_restore">बहाल कईल</string>
+    <string name="settings_section_messages">संदेश दिहल जाला</string>
+    <string name="settings_signature_title">हस्ताक्षर</string>
+    <string name="settings_signature_summary">आउटगोइंग एसएमएस आ एमएमएस में आपन हस्ताक्षर जोड़ीं. ऑटो-रिप्लाई आ रिसेंड बिना साइन कइल रहेला.</string>
+    <string name="settings_signature_text_title">हस्ताक्षर के पाठ बा</string>
+    <string name="settings_signature_text_empty">सेट नइखे भइल</string>
+    <string name="settings_signature_dialog_title">हस्ताक्षर के पाठ बा</string>
+    <string name="settings_signature_dialog_hint">आउटगोइंग एसएमएस अवुरी एमएमएस में एगो नाया लाइन प जोड़ल गईल, 100 अक्षर तक।</string>
+    <string name="settings_signature_clear">साफ</string>
+    <string name="chat_attach_contact">संपर्क</string>
+    <string name="chat_attach_contact_denied">संपर्क कार्ड संलग्न करे खातिर संपर्क के पहुँच के अनुमति दीं</string>
+    <string name="tile_new_message">नया संदेश बा</string>
+    <string name="chat_message_menu_pin">पिन संदेश दिहल जाला</string>
+    <string name="chat_message_menu_unpin">संदेश के अनपिन करीं</string>
+    <string name="chat_pinned_label">पिन हो गइल बा</string>
+    <string name="chat_pinned_unpin">संदेश के अनपिन करीं</string>
+    <string name="settings_section_sim_notifications">सिम के माध्यम से सूचना दिहल जाला</string>
+    <string name="settings_sim_sound_title">ध्वनि: %1$s के बा</string>
+    <string name="settings_sim_vibration_title">कंपन: %1$s के बा</string>
 </resources>

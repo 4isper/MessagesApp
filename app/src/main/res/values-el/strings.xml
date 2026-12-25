@@ -703,4 +703,22 @@
     <string name="storage_backup_history_title">Ιστορικό αυτόματης δημιουργίας αντιγράφων ασφαλείας</string>
     <string name="storage_backup_history_failed">αποτυχημένος</string>
     <string name="storage_backup_history_restore">Επαναφέρω</string>
+    <string name="settings_section_messages">Μηνύματα</string>
+    <string name="settings_signature_title">Υπογραφή</string>
+    <string name="settings_signature_summary">Προσθέστε την υπογραφή σας στα εξερχόμενα SMS και MMS. Οι αυτόματες απαντήσεις και οι επαναποστολές παραμένουν ανυπόγραφες.</string>
+    <string name="settings_signature_text_title">Κείμενο υπογραφής</string>
+    <string name="settings_signature_text_empty">Δεν έχει οριστεί</string>
+    <string name="settings_signature_dialog_title">Κείμενο υπογραφής</string>
+    <string name="settings_signature_dialog_hint">Προστέθηκε σε νέα γραμμή σε εξερχόμενα SMS και MMS, έως 100 χαρακτήρες.</string>
+    <string name="settings_signature_clear">Σαφής</string>
+    <string name="chat_attach_contact">Επαφή</string>
+    <string name="chat_attach_contact_denied">Επιτρέψτε στις επαφές την πρόσβαση για επισύναψη κάρτας επαφής</string>
+    <string name="tile_new_message">Νέο μήνυμα</string>
+    <string name="chat_message_menu_pin">Καρφιτσώστε το μήνυμα</string>
+    <string name="chat_message_menu_unpin">Ξεκαρφιτσώστε το μήνυμα</string>
+    <string name="chat_pinned_label">Καρφιτσωμένο</string>
+    <string name="chat_pinned_unpin">Ξεκαρφιτσώστε το μήνυμα</string>
+    <string name="settings_section_sim_notifications">Ειδοποιήσεις από SIM</string>
+    <string name="settings_sim_sound_title">Ήχος: %1$s</string>
+    <string name="settings_sim_vibration_title">Δόνηση: %1$s</string>
 </resources>

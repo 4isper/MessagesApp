@@ -703,4 +703,22 @@
     <string name="storage_backup_history_title">Előzmények automatikus biztonsági mentése</string>
     <string name="storage_backup_history_failed">sikertelen</string>
     <string name="storage_backup_history_restore">Visszaállítás</string>
+    <string name="settings_section_messages">Üzenetek</string>
+    <string name="settings_signature_title">Aláírás</string>
+    <string name="settings_signature_summary">Adja hozzá aláírását a kimenő SMS-ekhez és MMS-ekhez. Az automatikus válaszok és újraküldések aláírás nélkül maradnak.</string>
+    <string name="settings_signature_text_title">Aláírás szövege</string>
+    <string name="settings_signature_text_empty">Nincs beállítva</string>
+    <string name="settings_signature_dialog_title">Aláírás szövege</string>
+    <string name="settings_signature_dialog_hint">Új sorban hozzáadva a kimenő SMS-ekhez és MMS-ekhez, legfeljebb 100 karakter.</string>
+    <string name="settings_signature_clear">Világos</string>
+    <string name="chat_attach_contact">Érintkezés</string>
+    <string name="chat_attach_contact_denied">Hozzáférés engedélyezése a névjegykártyák csatolásához</string>
+    <string name="tile_new_message">Új üzenet</string>
+    <string name="chat_message_menu_pin">Üzenet rögzítése</string>
+    <string name="chat_message_menu_unpin">Üzenet rögzítésének feloldása</string>
+    <string name="chat_pinned_label">Rögzítve</string>
+    <string name="chat_pinned_unpin">Üzenet rögzítésének feloldása</string>
+    <string name="settings_section_sim_notifications">Értesítések SIM-ről</string>
+    <string name="settings_sim_sound_title">Hang: %1$s</string>
+    <string name="settings_sim_vibration_title">Rezgés: %1$s</string>
 </resources>
