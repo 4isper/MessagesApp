@@ -43,6 +43,7 @@ import com.m4isper.messagesapp.domain.usecase.SetQuietHoursUseCase
 import com.m4isper.messagesapp.domain.usecase.SetRetentionDaysUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSecureWindowUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSignatureUseCase
+import com.m4isper.messagesapp.domain.usecase.SetSimNotificationUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSwipeEndActionUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSwipeStartActionUseCase
 import com.m4isper.messagesapp.domain.usecase.SetThemeModeUseCase
@@ -109,6 +110,7 @@ class SettingsViewModelTest {
             setAutoReplyUseCase = SetAutoReplyUseCase(settings),
             setAutoRetryFailedUseCase = SetAutoRetryFailedUseCase(settings),
             setSignatureUseCase = SetSignatureUseCase(settings),
+            setSimNotificationUseCase = SetSimNotificationUseCase(settings),
             addTemplateUseCase = AddTemplateUseCase(templates),
             removeTemplateUseCase = RemoveTemplateUseCase(templates),
             setBlockedKeywordsUseCase = SetBlockedKeywordsUseCase(block),
@@ -551,5 +553,32 @@ class SettingsViewModelTest {
             val saved = viewModel.uiState.value.settings
             assertTrue(saved.signatureEnabled)
             assertEquals("— Иван", saved.signatureText)
+        }
+
+    @Test
+    fun `per-sim notification sound and vibration are saved through the view model`() =
+        runTest {
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            advanceUntilIdle()
+
+            viewModel.setSimSound(1, "content://sound/sim1")
+            viewModel.setSimVibration(2, false)
+            advanceUntilIdle()
+            val saved = viewModel.uiState.value.settings
+            assertEquals(mapOf(1 to "content://sound/sim1"), saved.simSoundUris)
+            assertEquals(setOf(2), saved.simVibrationOff)
+
+            viewModel.setSimSound(1, null)
+            viewModel.setSimVibration(2, true)
+            advanceUntilIdle()
+            assertTrue(
+                viewModel.uiState.value.settings.simSoundUris
+                    .isEmpty(),
+            )
+            assertTrue(
+                viewModel.uiState.value.settings.simVibrationOff
+                    .isEmpty(),
+            )
         }
 }

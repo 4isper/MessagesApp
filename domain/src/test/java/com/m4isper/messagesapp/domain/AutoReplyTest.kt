@@ -106,6 +106,16 @@ class AutoReplyTest {
         override suspend fun setSignatureEnabled(enabled: Boolean) = Unit
 
         override suspend fun setSignatureText(text: String) = Unit
+
+        override suspend fun setSimSoundUri(
+            subscriptionId: Int,
+            uri: String?,
+        ) = Unit
+
+        override suspend fun setSimVibration(
+            subscriptionId: Int,
+            enabled: Boolean,
+        ) = Unit
     }
 
     private class FakeHistory : AutoReplyHistory {

@@ -264,6 +264,40 @@ class SharedPrefsSettingsStoreTest {
         }
 
     @Test
+    fun `per-sim notification sound and vibration persist`() =
+        runBlocking {
+            val store = SharedPrefsSettingsStore(context)
+            assertTrue(
+                store
+                    .observeSettings()
+                    .first()
+                    .simSoundUris
+                    .isEmpty(),
+            )
+            assertTrue(
+                store
+                    .observeSettings()
+                    .first()
+                    .simVibrationOff
+                    .isEmpty(),
+            )
+
+            store.setSimSoundUri(1, "  content://sound/sim1  ")
+            store.setSimSoundUri(2, "content://sound/sim2")
+            store.setSimVibration(2, enabled = false)
+
+            val restored = SharedPrefsSettingsStore(context).observeSettings().first()
+            assertEquals(mapOf(1 to "content://sound/sim1", 2 to "content://sound/sim2"), restored.simSoundUris)
+            assertEquals(setOf(2), restored.simVibrationOff)
+
+            store.setSimSoundUri(1, null)
+            store.setSimVibration(2, enabled = true)
+            val cleared = SharedPrefsSettingsStore(context).observeSettings().first()
+            assertEquals(mapOf(2 to "content://sound/sim2"), cleared.simSoundUris)
+            assertTrue(cleared.simVibrationOff.isEmpty())
+        }
+
+    @Test
     fun `quiet hours weekend, important skip and contacts-only auto-reply persist`() =
         runBlocking {
             val store = SharedPrefsSettingsStore(context)

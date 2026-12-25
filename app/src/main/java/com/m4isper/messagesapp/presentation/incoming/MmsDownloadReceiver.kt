@@ -17,6 +17,7 @@ import com.m4isper.messagesapp.domain.model.MessageDirection
 import com.m4isper.messagesapp.domain.model.MessageStatus
 import com.m4isper.messagesapp.domain.model.MmsAttachmentLoad
 import com.m4isper.messagesapp.domain.model.MmsDownloadContract
+import com.m4isper.messagesapp.domain.model.notificationToneFor
 import com.m4isper.messagesapp.domain.util.ignoreFailure
 import com.m4isper.messagesapp.presentation.widget.refreshWidgetsAndShortcuts
 import kotlinx.coroutines.CoroutineScope
@@ -178,6 +179,13 @@ class MmsDownloadReceiver : BroadcastReceiver() {
         val participant = graph.contactsLookup.lookup(downloaded.sender)
         val flags = graph.observeConversationFlags().first()
         if (flags.isSnoozed(downloaded.threadId)) return
+        val tone =
+            notificationToneFor(
+                settings = settings,
+                subscriptionId = downloaded.subscriptionId,
+                chatSoundUri = flags.soundUri(downloaded.threadId),
+                chatVibrationOff = flags.isVibrationOff(downloaded.threadId),
+            )
         IncomingSmsNotifier.notifyIncoming(
             context = application,
             threadId = downloaded.threadId,
@@ -193,8 +201,8 @@ class MmsDownloadReceiver : BroadcastReceiver() {
                     flags.isLocked(downloaded.threadId) ||
                     flags.hidesPreview(downloaded.threadId),
             reminderDelayMillis = settings.unreadReminderMinutes.toLong() * MILLIS_PER_MINUTE,
-            soundUri = flags.soundUri(downloaded.threadId),
-            vibrate = !flags.isVibrationOff(downloaded.threadId),
+            soundUri = tone.soundUri,
+            vibrate = tone.vibrate,
         )
     }
 

@@ -113,4 +113,16 @@ interface SettingsStore {
     suspend fun setSignatureEnabled(enabled: Boolean)
 
     suspend fun setSignatureText(text: String)
+
+    /** Звук уведомлений для входящих на SIM; `null` возвращает звук по умолчанию. */
+    suspend fun setSimSoundUri(
+        subscriptionId: Int,
+        uri: String?,
+    )
+
+    /** Вибрация уведомлений для входящих на SIM. */
+    suspend fun setSimVibration(
+        subscriptionId: Int,
+        enabled: Boolean,
+    )
 }

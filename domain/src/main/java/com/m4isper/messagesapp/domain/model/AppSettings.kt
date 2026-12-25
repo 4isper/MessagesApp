@@ -89,4 +89,8 @@ data class AppSettings(
     val signatureEnabled: Boolean = false,
     /** Текст подписи; пустой — подпись не дописывается. */
     val signatureText: String = "",
+    /** Свой звук уведомлений для входящих на SIM; ключ — subscriptionId. */
+    val simSoundUris: Map<Int, String> = emptyMap(),
+    /** Входящие на эти SIM приходят без вибрации. */
+    val simVibrationOff: Set<Int> = emptySet(),
 )

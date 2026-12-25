@@ -1,9 +1,12 @@
 package com.m4isper.messagesapp.presentation.settings
 
+import android.app.Activity
 import android.appwidget.AppWidgetManager
 import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
+import android.media.RingtoneManager
+import android.net.Uri
 import android.os.Build
 import android.widget.Toast
 import androidx.activity.compose.rememberLauncherForActivityResult
@@ -52,6 +55,7 @@ import androidx.compose.material.icons.filled.Storage
 import androidx.compose.material.icons.filled.SwapHoriz
 import androidx.compose.material.icons.filled.Timer
 import androidx.compose.material.icons.filled.Tune
+import androidx.compose.material.icons.filled.Vibration
 import androidx.compose.material.icons.filled.VisibilityOff
 import androidx.compose.material.icons.filled.Widgets
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -71,6 +75,8 @@ import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.LayoutDirection
+import androidx.core.content.IntentCompat
+import androidx.core.net.toUri
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.m4isper.messagesapp.BuildConfig
 import com.m4isper.messagesapp.R
@@ -163,6 +169,24 @@ fun SettingsScreen(
     var autoReplyTimeTarget by remember { mutableStateOf<QuietHoursTarget?>(null) }
     var showAutoReplyTextDialog by remember { mutableStateOf(false) }
     var showSignatureDialog by remember { mutableStateOf(false) }
+    var pendingSimSoundId by remember { mutableStateOf<Int?>(null) }
+    val simSoundPicker =
+        rememberLauncherForActivityResult(ActivityResultContracts.StartActivityForResult()) { result ->
+            val simId = pendingSimSoundId
+            pendingSimSoundId = null
+            if (result.resultCode == Activity.RESULT_OK && simId != null) {
+                val picked =
+                    result.data?.let { data ->
+                        IntentCompat.getParcelableExtra(
+                            data,
+                            RingtoneManager.EXTRA_RINGTONE_PICKED_URI,
+                            Uri::class.java,
+                        )
+                    }
+                val defaultUri = RingtoneManager.getDefaultUri(RingtoneManager.TYPE_NOTIFICATION)
+                viewModel.setSimSound(simId, picked?.takeIf { uri -> uri != defaultUri }?.toString())
+            }
+        }
     val importLauncher =
         rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
             if (uri != null) {
@@ -626,6 +650,47 @@ fun SettingsScreen(
                             onClick = { openSheet = SettingsSheet.DEFAULT_SIM },
                             testTag = "settings_default_sim",
                         )
+                    }
+                    SettingsSection(title = stringResource(R.string.settings_section_sim_notifications)) {
+                        uiState.sims.forEachIndexed { index, sim ->
+                            val label = simLabel(sim, index)
+                            SettingsChoiceRow(
+                                icon = Icons.Filled.Notifications,
+                                title = stringResource(R.string.settings_sim_sound_title, label),
+                                value = simSoundLabel(settings.simSoundUris[sim.subscriptionId]),
+                                onClick = {
+                                    pendingSimSoundId = sim.subscriptionId
+                                    val defaultUri = RingtoneManager.getDefaultUri(RingtoneManager.TYPE_NOTIFICATION)
+                                    val current = settings.simSoundUris[sim.subscriptionId]?.toUri() ?: defaultUri
+                                    val intent =
+                                        Intent(RingtoneManager.ACTION_RINGTONE_PICKER).apply {
+                                            putExtra(
+                                                RingtoneManager.EXTRA_RINGTONE_TYPE,
+                                                RingtoneManager.TYPE_NOTIFICATION,
+                                            )
+                                            putExtra(
+                                                RingtoneManager.EXTRA_RINGTONE_TITLE,
+                                                context.getString(R.string.chat_sound_pick),
+                                            )
+                                            putExtra(RingtoneManager.EXTRA_RINGTONE_SHOW_DEFAULT, true)
+                                            putExtra(RingtoneManager.EXTRA_RINGTONE_SHOW_SILENT, false)
+                                            putExtra(RingtoneManager.EXTRA_RINGTONE_EXISTING_URI, current)
+                                            putExtra(RingtoneManager.EXTRA_RINGTONE_DEFAULT_URI, defaultUri)
+                                        }
+                                    ignoreFailure { simSoundPicker.launch(intent) }
+                                },
+                                testTag = "settings_sim_sound_${sim.subscriptionId}",
+                            )
+                            SettingsSwitch(
+                                icon = Icons.Filled.Vibration,
+                                label = stringResource(R.string.settings_sim_vibration_title, label),
+                                checked = sim.subscriptionId !in settings.simVibrationOff,
+                                onCheckedChange = { enabled ->
+                                    viewModel.setSimVibration(sim.subscriptionId, enabled)
+                                },
+                                testTag = "settings_sim_vibration_${sim.subscriptionId}",
+                            )
+                        }
                     }
                 }
                 SettingsSection(title = stringResource(R.string.settings_section_security)) {
@@ -1095,6 +1160,17 @@ private fun simLabel(
     sim: SimInfo,
     index: Int,
 ): String = sim.label.ifBlank { stringResource(R.string.chat_sim_fallback, index + 1) }
+
+@Composable
+private fun simSoundLabel(uri: String?): String {
+    if (uri == null) return stringResource(R.string.chat_sound_default)
+    val context = LocalContext.current
+    val title =
+        remember(uri) {
+            runCatching { RingtoneManager.getRingtone(context, uri.toUri())?.getTitle(context) }.getOrNull()
+        }
+    return title ?: stringResource(R.string.chat_sound_custom)
+}
 
 /** Системный диалог «добавить виджет на главный экран»: поддерживается не всеми лончерами. */
 private fun requestPinnedWidget(context: Context) {

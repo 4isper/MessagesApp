@@ -7,6 +7,7 @@ import android.util.Log
 import androidx.core.app.RemoteInput
 import com.m4isper.messagesapp.MessagesApplication
 import com.m4isper.messagesapp.domain.model.SendMessageResult
+import com.m4isper.messagesapp.domain.model.notificationToneFor
 import com.m4isper.messagesapp.presentation.chat.ReplyReminderReceiver
 import com.m4isper.messagesapp.presentation.widget.refreshWidgetsAndShortcuts
 import kotlinx.coroutines.CoroutineScope
@@ -183,6 +184,13 @@ class SmsNotificationActionReceiver : BroadcastReceiver() {
         if (history.isNotEmpty()) {
             val flags = graph.observeConversationFlags().first()
             val settings = graph.observeSettings().first()
+            val tone =
+                notificationToneFor(
+                    settings = settings,
+                    subscriptionId = history.lastOrNull { message -> !message.isOutgoing }?.subscriptionId,
+                    chatSoundUri = flags.soundUri(threadId),
+                    chatVibrationOff = flags.isVibrationOff(threadId),
+                )
             IncomingSmsNotifier.notifyIncoming(
                 context = application,
                 threadId = threadId,
@@ -196,8 +204,8 @@ class SmsNotificationActionReceiver : BroadcastReceiver() {
                         flags.isLocked(threadId) ||
                         flags.hidesPreview(threadId),
                 reminderDelayMillis = settings.unreadReminderMinutes.toLong() * MILLIS_PER_MINUTE,
-                soundUri = flags.soundUri(threadId),
-                vibrate = !flags.isVibrationOff(threadId),
+                soundUri = tone.soundUri,
+                vibrate = tone.vibrate,
             )
         }
     }

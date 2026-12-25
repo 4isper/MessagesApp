@@ -182,6 +182,39 @@ class SharedPrefsSettingsStore(
         update { it.copy(signatureText = MessageSignature.normalize(text)) }
     }
 
+    override suspend fun setSimSoundUri(
+        subscriptionId: Int,
+        uri: String?,
+    ) {
+        if (subscriptionId < 0) return
+        val normalized = uri?.trim()?.takeIf { it.isNotEmpty() }
+        update { current ->
+            val next =
+                if (normalized == null) {
+                    current.simSoundUris - subscriptionId
+                } else {
+                    current.simSoundUris + (subscriptionId to normalized)
+                }
+            current.copy(simSoundUris = next)
+        }
+    }
+
+    override suspend fun setSimVibration(
+        subscriptionId: Int,
+        enabled: Boolean,
+    ) {
+        if (subscriptionId < 0) return
+        update { current ->
+            val next =
+                if (enabled) {
+                    current.simVibrationOff - subscriptionId
+                } else {
+                    current.simVibrationOff + subscriptionId
+                }
+            current.copy(simVibrationOff = next)
+        }
+    }
+
     private fun update(transform: (AppSettings) -> AppSettings) {
         val current = state.value
         val next = transform(current)
@@ -232,6 +265,10 @@ class SharedPrefsSettingsStore(
             .putBoolean(KEY_AUTO_REPLY_CONTACTS_ONLY, next.autoReplyContactsOnly)
             .putBoolean(KEY_SIGNATURE_ENABLED, next.signatureEnabled)
             .putString(KEY_SIGNATURE_TEXT, next.signatureText)
+            .putStringSet(
+                KEY_SIM_SOUND_URIS,
+                next.simSoundUris.map { (id, uri) -> "$id$SIM_ENTRY_SEPARATOR$uri" }.toSet(),
+            ).putStringSet(KEY_SIM_VIBRATION_OFF, next.simVibrationOff.map(Int::toString).toSet())
         val simId = next.defaultSimId
         if (simId == null) editor.remove(KEY_DEFAULT_SIM) else editor.putInt(KEY_DEFAULT_SIM, simId)
     }
@@ -293,7 +330,29 @@ private fun readCore(prefs: android.content.SharedPreferences): AppSettings =
         autoReplyEndMinutes = QuietHours.normalizeMinutes(prefs.getInt(KEY_AUTO_REPLY_END, 0)),
         signatureEnabled = prefs.getBoolean(KEY_SIGNATURE_ENABLED, false),
         signatureText = prefs.getString(KEY_SIGNATURE_TEXT, "").orEmpty(),
+        simSoundUris = readSimSounds(prefs),
+        simVibrationOff = readSimVibrationOff(prefs),
     )
+
+/** Звуки SIM: пары `id|uri`; битые записи пропускаются. */
+private fun readSimSounds(prefs: android.content.SharedPreferences): Map<Int, String> =
+    prefs
+        .getStringSet(KEY_SIM_SOUND_URIS, emptySet())
+        .orEmpty()
+        .mapNotNull { entry ->
+            val separator = entry.indexOf(SIM_ENTRY_SEPARATOR)
+            if (separator <= 0) return@mapNotNull null
+            val id = entry.substring(0, separator).toIntOrNull()?.takeIf { it >= 0 } ?: return@mapNotNull null
+            val uri = entry.substring(separator + 1).trim()
+            uri.takeIf { it.isNotEmpty() }?.let { id to it }
+        }.toMap()
+
+private fun readSimVibrationOff(prefs: android.content.SharedPreferences): Set<Int> =
+    prefs
+        .getStringSet(KEY_SIM_VIBRATION_OFF, emptySet())
+        .orEmpty()
+        .mapNotNull { value -> value.toIntOrNull()?.takeIf { it >= 0 } }
+        .toSet()
 
 /** Неизвестное значение (старая версия, правка вручную) откатывается к умолчанию. */
 private inline fun <reified E : Enum<E>> readEnum(
@@ -342,4 +401,7 @@ private const val KEY_AUTO_REPLY_END = "auto_reply_end_minutes"
 private const val KEY_AUTO_REPLY_CONTACTS_ONLY = "auto_reply_contacts_only"
 private const val KEY_SIGNATURE_ENABLED = "signature_enabled"
 private const val KEY_SIGNATURE_TEXT = "signature_text"
+private const val KEY_SIM_SOUND_URIS = "sim_sound_uris"
+private const val KEY_SIM_VIBRATION_OFF = "sim_vibration_off"
+private const val SIM_ENTRY_SEPARATOR = "|"
 private const val NO_SIM = -1

@@ -47,6 +47,7 @@ import com.m4isper.messagesapp.domain.usecase.SetQuietHoursUseCase
 import com.m4isper.messagesapp.domain.usecase.SetRetentionDaysUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSecureWindowUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSignatureUseCase
+import com.m4isper.messagesapp.domain.usecase.SetSimNotificationUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSwipeEndActionUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSwipeStartActionUseCase
 import com.m4isper.messagesapp.domain.usecase.SetThemeModeUseCase
@@ -90,6 +91,7 @@ class SettingsViewModel(
     private val setAutoReplyUseCase: SetAutoReplyUseCase,
     private val setAutoRetryFailedUseCase: SetAutoRetryFailedUseCase,
     private val setSignatureUseCase: SetSignatureUseCase,
+    private val setSimNotificationUseCase: SetSimNotificationUseCase,
     private val addTemplateUseCase: AddTemplateUseCase,
     private val removeTemplateUseCase: RemoveTemplateUseCase,
     private val setBlockedKeywordsUseCase: SetBlockedKeywordsUseCase,
@@ -276,6 +278,22 @@ class SettingsViewModel(
 
     fun setSignatureText(text: String) {
         viewModelScope.launch { setSignatureUseCase.setText(text) }
+    }
+
+    /** Свой звук уведомлений для входящих на SIM; `null` возвращает звук по умолчанию. */
+    fun setSimSound(
+        subscriptionId: Int,
+        uri: String?,
+    ) {
+        viewModelScope.launch { setSimNotificationUseCase.setSoundUri(subscriptionId, uri) }
+    }
+
+    /** Вибрация уведомлений для входящих на SIM. */
+    fun setSimVibration(
+        subscriptionId: Int,
+        enabled: Boolean,
+    ) {
+        viewModelScope.launch { setSimNotificationUseCase.setVibration(subscriptionId, enabled) }
     }
 
     fun setChatTextSize(size: ChatTextSize) {

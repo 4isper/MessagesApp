@@ -805,6 +805,29 @@ class FakeSettingsStore : SettingsStore {
     override suspend fun setSignatureText(text: String) {
         state.value = state.value.copy(signatureText = text.trim())
     }
+
+    override suspend fun setSimSoundUri(
+        subscriptionId: Int,
+        uri: String?,
+    ) {
+        val current = state.value.simSoundUris
+        state.value =
+            state.value.copy(
+                simSoundUris =
+                    if (uri == null) current - subscriptionId else current + (subscriptionId to uri.trim()),
+            )
+    }
+
+    override suspend fun setSimVibration(
+        subscriptionId: Int,
+        enabled: Boolean,
+    ) {
+        val current = state.value.simVibrationOff
+        state.value =
+            state.value.copy(
+                simVibrationOff = if (enabled) current - subscriptionId else current + subscriptionId,
+            )
+    }
 }
 
 /** Хранилище автокопий в памяти: запоминает вызовы записи и умеет имитировать отказ. */

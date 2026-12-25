@@ -12,6 +12,7 @@ import com.m4isper.messagesapp.domain.model.Message
 import com.m4isper.messagesapp.domain.model.MessageDirection
 import com.m4isper.messagesapp.domain.model.MessageStatus
 import com.m4isper.messagesapp.domain.model.SavedIncomingSms
+import com.m4isper.messagesapp.domain.model.notificationToneFor
 import com.m4isper.messagesapp.domain.util.ignoreFailure
 import com.m4isper.messagesapp.presentation.widget.refreshWidgetsAndShortcuts
 import kotlinx.coroutines.CoroutineScope
@@ -134,6 +135,13 @@ class SmsDeliverReceiver : BroadcastReceiver() {
             graph.observeSecurity().first().hideNotificationPreviews ||
                 flags.isLocked(sms.threadId) ||
                 flags.hidesPreview(sms.threadId)
+        val tone =
+            notificationToneFor(
+                settings = settings,
+                subscriptionId = sms.subscriptionId,
+                chatSoundUri = flags.soundUri(sms.threadId),
+                chatVibrationOff = flags.isVibrationOff(sms.threadId),
+            )
         IncomingSmsNotifier.notifyIncoming(
             context = application,
             threadId = sms.threadId,
@@ -144,8 +152,8 @@ class SmsDeliverReceiver : BroadcastReceiver() {
             muted = flags.isMuted(sms.threadId) || graph.isQuietForThread(sms.threadId, settings, flags),
             hideContent = hideContent,
             reminderDelayMillis = settings.unreadReminderMinutes.toLong() * MILLIS_PER_MINUTE,
-            soundUri = flags.soundUri(sms.threadId),
-            vibrate = !flags.isVibrationOff(sms.threadId),
+            soundUri = tone.soundUri,
+            vibrate = tone.vibrate,
         )
     }
 

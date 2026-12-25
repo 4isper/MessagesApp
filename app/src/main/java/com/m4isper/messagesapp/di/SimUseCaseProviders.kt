@@ -1,10 +1,12 @@
 package com.m4isper.messagesapp.di
 
+import com.m4isper.messagesapp.domain.repository.SettingsStore
 import com.m4isper.messagesapp.domain.repository.SimChoiceStore
 import com.m4isper.messagesapp.domain.repository.SimRepository
 import com.m4isper.messagesapp.domain.usecase.LoadSimChoiceUseCase
 import com.m4isper.messagesapp.domain.usecase.LoadSimsUseCase
 import com.m4isper.messagesapp.domain.usecase.SaveSimChoiceUseCase
+import com.m4isper.messagesapp.domain.usecase.SetSimNotificationUseCase
 import dev.zacsweers.metro.Provides
 
 // Use cases выбора SIM: отдельный интерфейс, чтобы не превышать лимит функций
@@ -18,4 +20,8 @@ interface SimUseCaseProviders {
 
     @Provides
     fun provideSaveSimChoiceUseCase(store: SimChoiceStore): SaveSimChoiceUseCase = SaveSimChoiceUseCase(store)
+
+    @Provides
+    fun provideSetSimNotificationUseCase(store: SettingsStore): SetSimNotificationUseCase =
+        SetSimNotificationUseCase(store)
 }

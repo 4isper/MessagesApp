@@ -182,6 +182,16 @@ class AutoBackupTest {
 
         override suspend fun setSignatureText(text: String) = Unit
 
+        override suspend fun setSimSoundUri(
+            subscriptionId: Int,
+            uri: String?,
+        ) = Unit
+
+        override suspend fun setSimVibration(
+            subscriptionId: Int,
+            enabled: Boolean,
+        ) = Unit
+
         override suspend fun setAutoRetryFailed(enabled: Boolean) = Unit
     }
 

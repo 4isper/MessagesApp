@@ -5,6 +5,7 @@ import android.content.Context
 import android.content.Intent
 import android.util.Log
 import com.m4isper.messagesapp.MessagesApplication
+import com.m4isper.messagesapp.domain.model.notificationToneFor
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -57,6 +58,13 @@ class UnreadReminderReceiver : BroadcastReceiver() {
             val allowed = !flags.isMuted(threadId) && !flags.isSnoozed(threadId) && hasUnread
             if (allowed) {
                 val participant = graph.contactsLookup.lookup(address)
+                val tone =
+                    notificationToneFor(
+                        settings = settings,
+                        subscriptionId = history.lastOrNull { message -> !message.isOutgoing }?.subscriptionId,
+                        chatSoundUri = flags.soundUri(threadId),
+                        chatVibrationOff = flags.isVibrationOff(threadId),
+                    )
                 IncomingSmsNotifier.notifyIncoming(
                     context = application,
                     threadId = threadId,
@@ -69,8 +77,8 @@ class UnreadReminderReceiver : BroadcastReceiver() {
                             flags.isLocked(threadId) ||
                             flags.hidesPreview(threadId),
                     reminderDelayMillis = reminderMinutes.toLong() * MILLIS_PER_MINUTE,
-                    soundUri = flags.soundUri(threadId),
-                    vibrate = !flags.isVibrationOff(threadId),
+                    soundUri = tone.soundUri,
+                    vibrate = tone.vibrate,
                     reminder = true,
                 )
             }
