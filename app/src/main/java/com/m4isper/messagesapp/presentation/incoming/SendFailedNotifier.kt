@@ -11,6 +11,7 @@ import androidx.core.content.ContextCompat
 import com.m4isper.messagesapp.MainActivity
 import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.presentation.common.format.displayLabel
+import com.m4isper.messagesapp.presentation.common.notifications.withContactAvatar
 import com.m4isper.messagesapp.presentation.common.permissions.hasPermission
 import com.m4isper.messagesapp.presentation.settings.withAppLanguage
 
@@ -57,6 +58,7 @@ object SendFailedNotifier {
                 ).setContentIntent(contentIntent(ui, threadId, address, title))
                 .setAutoCancel(true)
                 .setCategory(NotificationCompat.CATEGORY_ERROR)
+                .apply { if (!hideContent) withContactAvatar(ui, address, title) }
                 .addAction(retryAction(ui, threadId, messageId, address, isMms))
                 .build()
         manager.notify(threadId.toInt() + NOTIFICATION_OFFSET, notification)

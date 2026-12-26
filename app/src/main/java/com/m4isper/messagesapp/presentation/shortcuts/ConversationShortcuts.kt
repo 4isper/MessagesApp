@@ -11,6 +11,7 @@ import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.domain.conversations.selectShortcutConversations
 import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.presentation.common.format.displayLabel
+import com.m4isper.messagesapp.presentation.common.notifications.ContactAvatars
 import com.m4isper.messagesapp.presentation.incoming.IncomingSmsNotifier
 import com.m4isper.messagesapp.presentation.intent.ACTION_OPEN_CHAT
 import com.m4isper.messagesapp.presentation.settings.withAppLanguage
@@ -54,7 +55,7 @@ object ConversationShortcuts {
             } else {
                 selected.joinToString("|") { conversation ->
                     val primary = conversation.primary
-                    "${conversation.threadId}:${conversation.title}:${primary?.address}:${primary?.contactId}"
+                    "${conversation.threadId}:${conversation.title}:${primary?.address}:${primary?.contactId}:${primary?.photoUri}"
                 }
             }
         if (lastSignature.getAndSet(signature) == signature) return
@@ -76,7 +77,10 @@ object ConversationShortcuts {
         val app = context.applicationContext.withAppLanguage()
         val id = shortcutId(threadId)
         val intent = chatIntent(app, threadId, address, title, contactId)
-        runCatching { ShortcutManagerCompat.pushDynamicShortcut(app, chatShortcut(app, id, title, intent)) }
+        val icon =
+            ContactAvatars.forAddress(app, address, title)?.adaptive
+                ?: IconCompat.createWithResource(app, R.drawable.ic_shortcut_message)
+        runCatching { ShortcutManagerCompat.pushDynamicShortcut(app, chatShortcut(app, id, title, intent, icon)) }
             .onFailure { error -> Log.w(TAG, "Publishing shortcut $id failed", error) }
         return id
     }
@@ -84,8 +88,11 @@ object ConversationShortcuts {
     private fun shortcutOf(
         app: Context,
         conversation: ConversationSummary,
-    ): ShortcutInfoCompat =
-        chatShortcut(
+    ): ShortcutInfoCompat {
+        val icon =
+            ContactAvatars.forConversation(app, conversation)?.adaptive
+                ?: IconCompat.createWithResource(app, R.drawable.ic_shortcut_message)
+        return chatShortcut(
             app = app,
             id = shortcutId(conversation.threadId),
             title = conversation.title,
@@ -97,20 +104,23 @@ object ConversationShortcuts {
                     title = conversation.title,
                     contactId = conversation.primary?.contactId,
                 ),
+            icon = icon,
         )
+    }
 
     private fun chatShortcut(
         app: Context,
         id: String,
         title: String,
         intent: Intent,
+        icon: IconCompat,
     ): ShortcutInfoCompat {
         val label = title.ifBlank { app.getString(R.string.conversation_unknown) }.displayLabel()
         return ShortcutInfoCompat
             .Builder(app, id)
             .setShortLabel(label)
             .setLongLabel(app.getString(R.string.shortcut_chat_long, label))
-            .setIcon(IconCompat.createWithResource(app, R.drawable.ic_shortcut_message))
+            .setIcon(icon)
             .setIntent(intent)
             .setCategories(setOf(SHARE_CATEGORY))
             .setLongLived(true)

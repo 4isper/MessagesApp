@@ -20,6 +20,7 @@ import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.domain.conversations.extractOtpCode
 import com.m4isper.messagesapp.domain.model.Message
 import com.m4isper.messagesapp.presentation.common.format.displayLabel
+import com.m4isper.messagesapp.presentation.common.notifications.ContactAvatars
 import com.m4isper.messagesapp.presentation.common.permissions.hasPermission
 import com.m4isper.messagesapp.presentation.settings.withAppLanguage
 import com.m4isper.messagesapp.presentation.shortcuts.ConversationShortcuts
@@ -235,9 +236,12 @@ object IncomingSmsNotifier {
         // свои данные при разворачивании. Для обычного тапа остаётся неизменяемый.
         val bubbleIntent =
             chatPendingIntent(context, threadId, address, title, contactId, BUBBLE_REQUEST_OFFSET, mutable = true)
+        val bubbleIcon =
+            ContactAvatars.forAddress(context, address, title)?.adaptive
+                ?: IconCompat.createWithResource(context, R.drawable.ic_shortcut_message)
         val bubble =
             NotificationCompat.BubbleMetadata
-                .Builder(bubbleIntent, IconCompat.createWithResource(context, R.drawable.ic_shortcut_message))
+                .Builder(bubbleIntent, bubbleIcon)
                 .setDesiredHeight(BUBBLE_HEIGHT_DP)
                 .setAutoExpandBubble(false)
                 .build()
@@ -364,7 +368,9 @@ object IncomingSmsNotifier {
                 .setName(title.displayLabel())
                 .setKey(address)
                 .setImportant(true)
-                .build()
+                .apply {
+                    ContactAvatars.forAddress(context, address, title)?.plain?.let { icon -> setIcon(icon) }
+                }.build()
         history.takeLast(HISTORY_LIMIT).forEach { message ->
             val text = previewOf(context, message)
             if (message.isOutgoing) {

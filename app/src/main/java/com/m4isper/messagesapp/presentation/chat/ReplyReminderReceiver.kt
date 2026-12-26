@@ -13,6 +13,7 @@ import com.m4isper.messagesapp.MainActivity
 import com.m4isper.messagesapp.MessagesApplication
 import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.presentation.common.format.displayLabel
+import com.m4isper.messagesapp.presentation.common.notifications.withContactAvatar
 import com.m4isper.messagesapp.presentation.common.permissions.hasPermission
 import com.m4isper.messagesapp.presentation.incoming.IncomingSmsNotifier
 import com.m4isper.messagesapp.presentation.incoming.isQuietForThread
@@ -63,6 +64,7 @@ class ReplyReminderReceiver : BroadcastReceiver() {
         }
     }
 
+    @Suppress("LongMethod") // Осознанно: единая сборка напоминания — текст, действие «Ответить» и аватар.
     private fun notify(
         context: Context,
         threadId: Long,
@@ -106,6 +108,7 @@ class ReplyReminderReceiver : BroadcastReceiver() {
                 .setAutoCancel(true)
                 .setCategory(NotificationCompat.CATEGORY_REMINDER)
                 .setPriority(if (muted) NotificationCompat.PRIORITY_LOW else NotificationCompat.PRIORITY_DEFAULT)
+                .withContactAvatar(ui, address, displayTitle)
                 .build()
         manager.notify(threadId.toInt() + NOTIFICATION_OFFSET, notification)
     }
