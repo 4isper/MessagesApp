@@ -123,19 +123,13 @@
     <string name="app_lock_title">Xabarlar qulflangan</string>
     <string name="app_lock_subtitle">Qulfni ochish uchun PIN kodingizni kiriting</string>
     <string name="app_lock_wrong_pin">PIN kod noto‘g‘ri</string>
-    <string name="app_lock_unlock">Qulfni ochish</string>
-    <string name="app_lock_dialog_title">Ilova blokirovkasi</string>
     <string name="app_lock_set_hint">4 xonali PIN-kodni tanlang</string>
     <string name="app_lock_confirm_hint">PIN-kodni takrorlang</string>
     <string name="app_lock_disable_hint">O\'chirish uchun joriy PIN-kodni kiriting</string>
     <string name="app_lock_pin_mismatch">PIN-kodlar mos kelmaydi</string>
-    <string name="app_lock_pin_length">PIN kod 4 ta raqamdan iborat bo‘lishi kerak</string>
-    <string name="app_lock_enable">Yoqish; ishga tushirish</string>
-    <string name="app_lock_disable">O\'chirib qo\'yish</string>
-    <string name="app_lock_biometrics">Biometrik bilan qulfni oching</string>
     <string name="app_lock_use_pin">PIN koddan foydalaning</string>
     <string name="app_lock_change_pin">PIN-kodni o\'zgartiring</string>
-    <string name="app_lock_current_hint">Joriy PIN-kod</string>
+    <string name="app_lock_current_hint">Joriy PIN-kodni kiriting</string>
     <string name="settings_app_lock_biometrics">Biometrik</string>
     <string name="settings_app_lock_biometrics_summary">Barmoq izi yoki yuz bilan qulfni oching</string>
     <string name="notification_hidden_title">Yangi xabar</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Bir martalik, hisobsiz</string>
     <string name="email_failed">Elektron pochta ilovasini ochib bo‘lmadi</string>
     <string name="website_failed">Havolani ochib bo\'lmadi</string>
+    <string name="app_lock_key_delete">Oxirgi raqamni o\'chiring</string>
+    <string name="app_lock_dots_state">%1$d / %2$d ta raqam</string>
+    <string name="app_lock_setup_next">Keyingisi</string>
+    <string name="app_lock_too_many_attempts">Juda koʻp urinishlar. %1$d s dan keyin qayta urinib ko‘ring</string>
+    <string name="settings_forgot_pin">PIN kodni unutdingizmi? Ilova ma\'lumotlarini tozalash uni qayta tiklaydi. Xabarlarga ta\'sir qilmaydi.</string>
+    <string name="app_lock_retry_biometrics">Biometrik qulfdan chiqarishni qaytadan urining</string>
 </resources>

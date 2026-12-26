@@ -123,19 +123,13 @@
     <string name="app_lock_title">Messages dem lock</string>
     <string name="app_lock_subtitle">Put iin yuh PIN fi unlock</string>
     <string name="app_lock_wrong_pin">Wrong PIN</string>
-    <string name="app_lock_unlock">Unlock</string>
-    <string name="app_lock_dialog_title">App lock</string>
     <string name="app_lock_set_hint">Choose a 4-digit PIN</string>
     <string name="app_lock_confirm_hint">Repeat di PIN</string>
     <string name="app_lock_disable_hint">Enter current PIN fi turn off</string>
     <string name="app_lock_pin_mismatch">PINs nuh match</string>
-    <string name="app_lock_pin_length">PIN haffi be 4 digits</string>
-    <string name="app_lock_enable">Turn on</string>
-    <string name="app_lock_disable">Turn off</string>
-    <string name="app_lock_biometrics">Unlock wid biometrics</string>
     <string name="app_lock_use_pin">Yuz PIN</string>
     <string name="app_lock_change_pin">Chienj PIN</string>
-    <string name="app_lock_current_hint">Current PIN</string>
+    <string name="app_lock_current_hint">Enter di current PIN</string>
     <string name="settings_app_lock_biometrics">Biometrics</string>
     <string name="settings_app_lock_biometrics_summary">Unlock wid fingerprint or face</string>
     <string name="notification_hidden_title">New message</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">One-time, no account</string>
     <string name="email_failed">Mi couldn\'t open di email app</string>
     <string name="website_failed">Mi couldn\'t open di link</string>
+    <string name="app_lock_key_delete">Delete di last digit</string>
+    <string name="app_lock_dots_state">%1$d a %2$d digits</string>
+    <string name="app_lock_setup_next">Neks</string>
+    <string name="app_lock_too_many_attempts">Too much attempts. Try again inna %1$d s</string>
+    <string name="settings_forgot_pin">Yuh figet di PIN? Clearing di app\'s data reset it. Messages dem nuh affected.</string>
+    <string name="app_lock_retry_biometrics">Retry biometric unlock</string>
 </resources>

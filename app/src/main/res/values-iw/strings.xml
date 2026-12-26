@@ -123,19 +123,13 @@
     <string name="app_lock_title">ההודעות ננעלות</string>
     <string name="app_lock_subtitle">הזן את ה-PIN שלך כדי לבטל את הנעילה</string>
     <string name="app_lock_wrong_pin">PIN שגוי</string>
-    <string name="app_lock_unlock">לִפְתוֹחַ</string>
-    <string name="app_lock_dialog_title">נעילת אפליקציה</string>
     <string name="app_lock_set_hint">בחר PIN בן 4 ספרות</string>
     <string name="app_lock_confirm_hint">חזור על ה-PIN</string>
     <string name="app_lock_disable_hint">הזן PIN נוכחי כדי לכבות</string>
     <string name="app_lock_pin_mismatch">מספרי ה-PIN אינם תואמים</string>
-    <string name="app_lock_pin_length">PIN חייב להיות בן 4 ספרות</string>
-    <string name="app_lock_enable">לְהַפְעִיל</string>
-    <string name="app_lock_disable">לְכַבּוֹת</string>
-    <string name="app_lock_biometrics">פתח את הנעילה באמצעות ביומטריה</string>
     <string name="app_lock_use_pin">השתמש ב-PIN</string>
     <string name="app_lock_change_pin">שנה PIN</string>
-    <string name="app_lock_current_hint">PIN נוכחי</string>
+    <string name="app_lock_current_hint">הזן את ה-PIN הנוכחי</string>
     <string name="settings_app_lock_biometrics">ביומטריה</string>
     <string name="settings_app_lock_biometrics_summary">בטל את הנעילה באמצעות טביעת אצבע או פנים</string>
     <string name="notification_hidden_title">הודעה חדשה</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">חד פעמי, ללא חשבון</string>
     <string name="email_failed">לא ניתן היה לפתוח את אפליקציית האימייל</string>
     <string name="website_failed">לא ניתן היה לפתוח את הקישור</string>
+    <string name="app_lock_key_delete">מחק את הספרה האחרונה</string>
+    <string name="app_lock_dots_state">%1$d מתוך %2$d ספרות</string>
+    <string name="app_lock_setup_next">הַבָּא</string>
+    <string name="app_lock_too_many_attempts">יותר מדי ניסיונות. נסה שוב בעוד %1$d שניות</string>
+    <string name="settings_forgot_pin">שכחת את ה-PIN? ניקוי נתוני האפליקציה מאפס אותה. ההודעות אינן מושפעות.</string>
+    <string name="app_lock_retry_biometrics">נסה שוב פתיחה ביומטרית</string>
 </resources>

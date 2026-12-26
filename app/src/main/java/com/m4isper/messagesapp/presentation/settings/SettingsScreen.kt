@@ -52,8 +52,8 @@ import com.m4isper.messagesapp.domain.sim.resolveSimChoice
 import com.m4isper.messagesapp.domain.util.ignoreFailure
 import com.m4isper.messagesapp.presentation.backup.AutoBackupAlarmScheduler
 import com.m4isper.messagesapp.presentation.retention.RetentionReceiver
-import com.m4isper.messagesapp.presentation.security.AppLockDialog
-import com.m4isper.messagesapp.presentation.security.ChangePinDialog
+import com.m4isper.messagesapp.presentation.security.PinSetupSheet
+import com.m4isper.messagesapp.presentation.security.PinVerifySheet
 import com.m4isper.messagesapp.presentation.settings.components.SettingsChoice
 import com.m4isper.messagesapp.presentation.settings.components.SettingsChoiceSheet
 import com.m4isper.messagesapp.presentation.settings.components.SettingsSearchTopBar
@@ -69,6 +69,14 @@ import dev.zacsweers.metrox.viewmodel.metroViewModel
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
+
+/** Лист PIN в настройках: установка нового кода или проверка текущего. */
+private enum class PinSheet {
+    SETUP_ENABLE,
+    VERIFY_DISABLE,
+    VERIFY_CHANGE,
+    SETUP_CHANGE,
+}
 
 /**
  * Настройки в стиле «Контактов»: карточки-секции с иконками, строки выбора
@@ -97,8 +105,8 @@ fun SettingsScreen(
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
     val simSoundPickerTitle = stringResource(R.string.chat_sound_pick)
-    var showAppLockDialog by remember { mutableStateOf(false) }
-    var showChangePinDialog by remember { mutableStateOf(false) }
+    var pinSheet by rememberSaveable { mutableStateOf<PinSheet?>(null) }
+    var verifiedPin by rememberSaveable { mutableStateOf("") }
     var pendingImport by remember { mutableStateOf<String?>(null) }
     var pendingEncryptedImport by remember { mutableStateOf<String?>(null) }
     var importPasswordWrong by remember { mutableStateOf(false) }
@@ -213,8 +221,15 @@ fun SettingsScreen(
                 SettingsMainHandlers(
                     onOpenSheet = { openSheet = it },
                     onOpenSubScreen = { subScreen = it },
-                    onAppLockClick = { showAppLockDialog = true },
-                    onChangePinClick = { showChangePinDialog = true },
+                    onAppLockClick = {
+                        pinSheet =
+                            if (uiState.security.appLockEnabled) {
+                                PinSheet.VERIFY_DISABLE
+                            } else {
+                                PinSheet.SETUP_ENABLE
+                            }
+                    },
+                    onChangePinClick = { pinSheet = PinSheet.VERIFY_CHANGE },
                     onSignatureTextClick = { showSignatureDialog = true },
                     onImportClick = { importLauncher.launch(arrayOf("*/*")) },
                     onPickSimSound = { sim ->
@@ -332,21 +347,50 @@ fun SettingsScreen(
     if (supportSheetVisible) {
         SupportSheet(onDismiss = { supportSheetVisible = false })
     }
-    if (showAppLockDialog) {
-        AppLockDialog(
-            enabled = uiState.security.appLockEnabled,
-            pinHash = uiState.security.pinHash,
-            onEnable = viewModel::enableAppLock,
-            onDisable = viewModel::disableAppLock,
-            onDismiss = { showAppLockDialog = false },
-        )
-    }
-    if (showChangePinDialog) {
-        ChangePinDialog(
-            pinHash = uiState.security.pinHash,
-            onChange = viewModel::changeAppLockPin,
-            onDismiss = { showChangePinDialog = false },
-        )
+    val activePinSheet = pinSheet
+    if (activePinSheet != null) {
+        when (activePinSheet) {
+            PinSheet.SETUP_ENABLE ->
+                PinSetupSheet(
+                    onConfirm = { pin ->
+                        pinSheet = null
+                        viewModel.enableAppLock(pin)
+                    },
+                    onDismiss = { pinSheet = null },
+                )
+            PinSheet.VERIFY_DISABLE ->
+                PinVerifySheet(
+                    title = stringResource(R.string.app_lock_disable_hint),
+                    pinHash = uiState.security.pinHash,
+                    onVerified = {
+                        pinSheet = null
+                        viewModel.disableAppLock()
+                    },
+                    onDismiss = { pinSheet = null },
+                )
+            PinSheet.VERIFY_CHANGE ->
+                PinVerifySheet(
+                    title = stringResource(R.string.app_lock_current_hint),
+                    pinHash = uiState.security.pinHash,
+                    onVerified = { current ->
+                        verifiedPin = current
+                        pinSheet = PinSheet.SETUP_CHANGE
+                    },
+                    onDismiss = { pinSheet = null },
+                )
+            PinSheet.SETUP_CHANGE ->
+                PinSetupSheet(
+                    onConfirm = { pin ->
+                        pinSheet = null
+                        viewModel.changeAppLockPin(verifiedPin, pin)
+                        verifiedPin = ""
+                    },
+                    onDismiss = {
+                        pinSheet = null
+                        verifiedPin = ""
+                    },
+                )
+        }
     }
     pendingImport?.let { content ->
         ConfirmDialog(

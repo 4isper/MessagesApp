@@ -123,19 +123,13 @@
     <string name="app_lock_title">Pesan si enggo ikunci .</string>
     <string name="app_lock_subtitle">Masukken PINndu guna mbuka kunci .</string>
     <string name="app_lock_wrong_pin">PIN si salah</string>
-    <string name="app_lock_unlock">Buka kunci</string>
-    <string name="app_lock_dialog_title">Kunci aplikasi</string>
     <string name="app_lock_set_hint">Pilihlah PIN si lit 4 digitna .</string>
     <string name="app_lock_confirm_hint">Ulangi PIN e .</string>
     <string name="app_lock_disable_hint">Masukken PIN si gundari guna mateken .</string>
     <string name="app_lock_pin_mismatch">PIN-na labo cocok .</string>
-    <string name="app_lock_pin_length">PIN arus lit 4 angka .</string>
-    <string name="app_lock_enable">Ihidupken</string>
-    <string name="app_lock_disable">Mateken .</string>
-    <string name="app_lock_biometrics">Buka kunci alu biometrik .</string>
     <string name="app_lock_use_pin">Gunaken PIN</string>
     <string name="app_lock_change_pin">Ubah PIN</string>
-    <string name="app_lock_current_hint">PIN si genduari</string>
+    <string name="app_lock_current_hint">Masukken PIN si gundari .</string>
     <string name="settings_app_lock_biometrics">Biometrik</string>
     <string name="settings_app_lock_biometrics_summary">Buka kunci alu sidik jari ntah pe ayo .</string>
     <string name="notification_hidden_title">Pesan si mbaru</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Sada-sada, la lit rekeningna .</string>
     <string name="email_failed">La banci ibuka aplikasi email .</string>
     <string name="website_failed">Labo banci ibuka linkna .</string>
+    <string name="app_lock_key_delete">Hapus angka si terakhir .</string>
+    <string name="app_lock_dots_state">%1$d ibas angka %2$d nari</string>
+    <string name="app_lock_setup_next">Selanjutna</string>
+    <string name="app_lock_too_many_attempts">Melala kel usaha si ilakokenna. Cubaken mulihi i bas %1$d s .</string>
+    <string name="settings_forgot_pin">Lupa kam PIN-na? Adi ibersihkenndu data aplikasi e, banci i-resetndu. Pesan-pesan enda la terpengaruh.</string>
+    <string name="app_lock_retry_biometrics">Cubaken mulihi buka kunci biometrik .</string>
 </resources>

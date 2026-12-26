@@ -123,19 +123,13 @@
     <string name="app_lock_title">Imilayeto ikhiyiwe</string>
     <string name="app_lock_subtitle">Faka i-PIN yakho kute uvule</string>
     <string name="app_lock_wrong_pin">I-PIN lengakalungi</string>
-    <string name="app_lock_unlock">Vula</string>
-    <string name="app_lock_dialog_title">Kukhiya lokusebenta</string>
     <string name="app_lock_set_hint">Khetsa i-PIN lenemadijithi langu-4</string>
     <string name="app_lock_confirm_hint">Phindza i-PIN</string>
     <string name="app_lock_disable_hint">Faka i-PIN yamanje kute ucishe</string>
     <string name="app_lock_pin_mismatch">Ema-PIN akahambisani</string>
-    <string name="app_lock_pin_length">I-PIN kumele ibe ngemadijithi langu-4</string>
-    <string name="app_lock_enable">Vula</string>
-    <string name="app_lock_disable">Cisha</string>
-    <string name="app_lock_biometrics">Vula nge-biometrics</string>
     <string name="app_lock_use_pin">Sebentisa i-PIN</string>
     <string name="app_lock_change_pin">Shintsha i-PIN</string>
-    <string name="app_lock_current_hint">I-PIN yamanje</string>
+    <string name="app_lock_current_hint">Faka i-PIN lekhona nyalo</string>
     <string name="settings_app_lock_biometrics">I-Biometrics</string>
     <string name="settings_app_lock_biometrics_summary">Vula ngeminwe noma ngebuso</string>
     <string name="notification_hidden_title">Umlayeto lomusha</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Sikhatsi sinye, kute i-akhawunti</string>
     <string name="email_failed">Ayikhoni kuvula i-app ye-imeyili</string>
     <string name="website_failed">Ayikhoni kuvula le link</string>
+    <string name="app_lock_key_delete">Cisha idijithi yekugcina</string>
+    <string name="app_lock_dots_state">%1$d we %2$d emadijithi</string>
+    <string name="app_lock_setup_next">Lokulandzelako</string>
+    <string name="app_lock_too_many_attempts">Imizamo leminyenti kakhulu. Zama futsi ku %1$d s</string>
+    <string name="settings_forgot_pin">Ukhohliwe i-PIN? Kususa idatha ye-app kuyisetha kabusha. Imilayeto ayitsintseki.</string>
+    <string name="app_lock_retry_biometrics">Phindza uzame kuvula nge-biometric</string>
 </resources>

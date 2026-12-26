@@ -123,19 +123,13 @@
     <string name="app_lock_title">Správy sú uzamknuté</string>
     <string name="app_lock_subtitle">Na odomknutie zadajte svoj PIN</string>
     <string name="app_lock_wrong_pin">Nesprávny PIN</string>
-    <string name="app_lock_unlock">Odomknúť</string>
-    <string name="app_lock_dialog_title">Zámok aplikácie</string>
     <string name="app_lock_set_hint">Zvoľte 4-ciferný PIN</string>
     <string name="app_lock_confirm_hint">Zopakujte PIN</string>
     <string name="app_lock_disable_hint">Pre vypnutie zadajte aktuálny PIN</string>
     <string name="app_lock_pin_mismatch">Kódy PIN sa nezhodujú</string>
-    <string name="app_lock_pin_length">PIN musí mať 4 číslice</string>
-    <string name="app_lock_enable">Zapnite</string>
-    <string name="app_lock_disable">Vypnite</string>
-    <string name="app_lock_biometrics">Odomknite pomocou biometrie</string>
     <string name="app_lock_use_pin">Použite PIN</string>
     <string name="app_lock_change_pin">Zmeniť PIN</string>
-    <string name="app_lock_current_hint">Aktuálny PIN</string>
+    <string name="app_lock_current_hint">Zadajte aktuálny PIN</string>
     <string name="settings_app_lock_biometrics">Biometria</string>
     <string name="settings_app_lock_biometrics_summary">Odomknite pomocou odtlačku prsta alebo tváre</string>
     <string name="notification_hidden_title">Nová správa</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Jednorazovo, bez účtu</string>
     <string name="email_failed">E-mailovú aplikáciu sa nepodarilo otvoriť</string>
     <string name="website_failed">Odkaz sa nepodarilo otvoriť</string>
+    <string name="app_lock_key_delete">Vymažte poslednú číslicu</string>
+    <string name="app_lock_dots_state">%1$d z %2$d číslic</string>
+    <string name="app_lock_setup_next">Ďalej</string>
+    <string name="app_lock_too_many_attempts">Príliš veľa pokusov. Skúste to znova o %1$d s</string>
+    <string name="settings_forgot_pin">Zabudli ste PIN? Vymazaním údajov aplikácie sa obnoví. Správy nie sú ovplyvnené.</string>
+    <string name="app_lock_retry_biometrics">Znova skúste biometrické odomknutie</string>
 </resources>

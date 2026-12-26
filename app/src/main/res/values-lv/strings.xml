@@ -123,19 +123,13 @@
     <string name="app_lock_title">Ziņojumi ir bloķēti</string>
     <string name="app_lock_subtitle">Ievadiet savu PIN, lai atbloķētu</string>
     <string name="app_lock_wrong_pin">Nepareizs PIN</string>
-    <string name="app_lock_unlock">Atbloķēt</string>
-    <string name="app_lock_dialog_title">Lietotņu bloķēšana</string>
     <string name="app_lock_set_hint">Izvēlieties 4 ciparu PIN</string>
     <string name="app_lock_confirm_hint">Atkārtojiet PIN</string>
     <string name="app_lock_disable_hint">Ievadiet pašreizējo PIN, lai izslēgtu</string>
     <string name="app_lock_pin_mismatch">PIN kodi nesakrīt</string>
-    <string name="app_lock_pin_length">PIN ir jābūt 4 cipariem</string>
-    <string name="app_lock_enable">Ieslēdziet</string>
-    <string name="app_lock_disable">Izslēdziet</string>
-    <string name="app_lock_biometrics">Atbloķējiet, izmantojot biometriskos datus</string>
     <string name="app_lock_use_pin">Izmantojiet PIN</string>
     <string name="app_lock_change_pin">Mainīt PIN</string>
-    <string name="app_lock_current_hint">Pašreizējais PIN</string>
+    <string name="app_lock_current_hint">Ievadiet pašreizējo PIN</string>
     <string name="settings_app_lock_biometrics">Biometrija</string>
     <string name="settings_app_lock_biometrics_summary">Atbloķējiet ar pirksta nospiedumu vai seju</string>
     <string name="notification_hidden_title">Jauna ziņa</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Vienreizējs, bez konta</string>
     <string name="email_failed">Nevarēja atvērt e-pasta lietotni</string>
     <string name="website_failed">Nevarēja atvērt saiti</string>
+    <string name="app_lock_key_delete">Dzēst pēdējo ciparu</string>
+    <string name="app_lock_dots_state">%1$d no %2$d cipariem</string>
+    <string name="app_lock_setup_next">Tālāk</string>
+    <string name="app_lock_too_many_attempts">Pārāk daudz mēģinājumu. Mēģiniet vēlreiz pēc %1$d s</string>
+    <string name="settings_forgot_pin">Aizmirsāt PIN? Notīrot lietotnes datus, tā tiek atiestatīta. Ziņojumi netiek ietekmēti.</string>
+    <string name="app_lock_retry_biometrics">Mēģiniet vēlreiz ar biometrisko atbloķēšanu</string>
 </resources>

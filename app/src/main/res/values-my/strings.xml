@@ -123,19 +123,13 @@
     <string name="app_lock_title">မက်ဆေ့ချ်များကို သော့ခတ်ထားသည်။</string>
     <string name="app_lock_subtitle">လော့ခ်ဖွင့်ရန် သင့်ပင်နံပါတ်ကို ထည့်သွင်းပါ။</string>
     <string name="app_lock_wrong_pin">ပင်နံပါတ် မှားနေသည်။</string>
-    <string name="app_lock_unlock">သော့ဖွင့်ပါ။</string>
-    <string name="app_lock_dialog_title">အက်ပ်လော့ခ်</string>
     <string name="app_lock_set_hint">ဂဏန်း 4 လုံး PIN ကို ရွေးပါ။</string>
     <string name="app_lock_confirm_hint">PIN ကို ပြန်လုပ်ပါ။</string>
     <string name="app_lock_disable_hint">ပိတ်ရန် လက်ရှိ PIN ကို ရိုက်ထည့်ပါ။</string>
     <string name="app_lock_pin_mismatch">ပင်နံပါတ်များသည် မကိုက်ညီပါ။</string>
-    <string name="app_lock_pin_length">ပင်နံပါတ်သည် ဂဏန်း ၄ လုံးဖြစ်ရမည်။</string>
-    <string name="app_lock_enable">ဖွင့်သည်</string>
-    <string name="app_lock_disable">ပိတ်ပါ။</string>
-    <string name="app_lock_biometrics">biometrics ဖြင့် လော့ခ်ဖွင့်ပါ။</string>
     <string name="app_lock_use_pin">PIN ကိုသုံးပါ။</string>
     <string name="app_lock_change_pin">ပင်နံပါတ်ပြောင်းပါ။</string>
-    <string name="app_lock_current_hint">လက်ရှိ PIN</string>
+    <string name="app_lock_current_hint">လက်ရှိ PIN ကို ထည့်ပါ။</string>
     <string name="settings_app_lock_biometrics">Biometrics</string>
     <string name="settings_app_lock_biometrics_summary">လက်ဗွေ သို့မဟုတ် မျက်နှာဖြင့် လော့ခ်ဖွင့်ပါ။</string>
     <string name="notification_hidden_title">မက်ဆေ့ခ်ျအသစ်</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">တစ်ကြိမ်၊ အကောင့်မရှိပါ။</string>
     <string name="email_failed">အီးမေးလ်အက်ပ်ကို ဖွင့်၍မရပါ။</string>
     <string name="website_failed">လင့်ခ်ကို ဖွင့်၍မရပါ။</string>
+    <string name="app_lock_key_delete">နောက်ဆုံးဂဏန်းကိုဖျက်ပါ။</string>
+    <string name="app_lock_dots_state">%2$d ဂဏန်းများမှ %1$d</string>
+    <string name="app_lock_setup_next">နောက်တစ်ခု</string>
+    <string name="app_lock_too_many_attempts">ကြိုးစားမှု များလွန်းတယ်။ %1$d s တွင် ထပ်စမ်းကြည့်ပါ။</string>
+    <string name="settings_forgot_pin">ပင်နံပါတ်ကို မေ့နေပါသလား။ အက်ပ်၏ဒေတာကို ရှင်းလင်းခြင်းဖြင့် ၎င်းကို ပြန်လည်သတ်မှတ်သည်။ မက်ဆေ့ချ်များကို မထိခိုက်ပါ။</string>
+    <string name="app_lock_retry_biometrics">ဇီဝမက်ထရစ်လော့ခ်ကို ပြန်စမ်းကြည့်ပါ။</string>
 </resources>

@@ -123,19 +123,13 @@
     <string name="app_lock_title">Milaedza yo khiiwa .</string>
     <string name="app_lock_subtitle">Ṅwalani PIN yaṋu u itela u vula</string>
     <string name="app_lock_wrong_pin">PIN yo khakheaho</string>
-    <string name="app_lock_unlock">Vulani</string>
-    <string name="app_lock_dialog_title">Khiya app</string>
     <string name="app_lock_set_hint">Khethani PIN ya digithi nṋa</string>
     <string name="app_lock_confirm_hint">Dovhololani PIN</string>
     <string name="app_lock_disable_hint">Ṅwalani PIN ya zwino u itela u dzima</string>
     <string name="app_lock_pin_mismatch">PIN a dzi fani</string>
-    <string name="app_lock_pin_length">PIN i tea u vha 4 digits</string>
-    <string name="app_lock_enable">Kha vha vule</string>
-    <string name="app_lock_disable">Dzima</string>
-    <string name="app_lock_biometrics">Vula nga biometrics</string>
     <string name="app_lock_use_pin">Shumisani PIN</string>
     <string name="app_lock_change_pin">Shandukisani PIN</string>
-    <string name="app_lock_current_hint">PIN ya zwino</string>
+    <string name="app_lock_current_hint">Kha vha dzhene kha PIN ya zwino</string>
     <string name="settings_app_lock_biometrics">Biometriki</string>
     <string name="settings_app_lock_biometrics_summary">U vula nga minwe kana tshifhaṱuwo</string>
     <string name="notification_hidden_title">Mulaedza muswa</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Tshifhinga tshithihi, a hu na akhaunthu</string>
     <string name="email_failed">A thi koni u vula app ya imeiḽi</string>
     <string name="website_failed">A thi koni u vula link</string>
+    <string name="app_lock_key_delete">Phumula digithi ya u fhedzisela</string>
+    <string name="app_lock_dots_state">%1$d ya %2$d dzidijithi</string>
+    <string name="app_lock_setup_next">Tevhelaho</string>
+    <string name="app_lock_too_many_attempts">U lingedza ho kalulaho. Lingedzani hafhu nga %1$d s</string>
+    <string name="settings_forgot_pin">Vho hangwa PIN? U bvisa data ya app zwi a i reset. Milaedza a i kwamei.</string>
+    <string name="app_lock_retry_biometrics">Lingedzani hafhu u vula biometric</string>
 </resources>

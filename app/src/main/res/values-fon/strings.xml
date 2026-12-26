@@ -123,19 +123,13 @@
     <string name="app_lock_title">È sú wɛn lɛ .</string>
     <string name="app_lock_subtitle">Wlan PIN towe bo na dó hun hɔn ɔ .</string>
     <string name="app_lock_wrong_pin">PIN e ma sɔgbe ǎ é</string>
-    <string name="app_lock_unlock">Hùn hɔn ɔ</string>
-    <string name="app_lock_dialog_title">App ɔ sín hɔnsú</string>
     <string name="app_lock_set_hint">Sɔ́ PIN e ɖó wuntun ɛnɛ é ɖé</string>
     <string name="app_lock_confirm_hint">Vɔ PIN ɔ ɖɔ</string>
     <string name="app_lock_disable_hint">Wlan PIN din tɔn ɔ bo na do ci</string>
     <string name="app_lock_pin_mismatch">PIN lɛ nɔ sɔgbe ǎ</string>
-    <string name="app_lock_pin_length">PIN ɔ ɖo na nyi 4</string>
-    <string name="app_lock_enable">Mi hun .</string>
-    <string name="app_lock_disable">Cí</string>
-    <string name="app_lock_biometrics">Hùn kpo biométrie kpo</string>
     <string name="app_lock_use_pin">Zǎn PIN</string>
     <string name="app_lock_change_pin">Ðyɔ PIN</string>
-    <string name="app_lock_current_hint">PIN din tɔn</string>
+    <string name="app_lock_current_hint">Wlan PIN din tɔn ɔ</string>
     <string name="settings_app_lock_biometrics">Biométrie</string>
     <string name="settings_app_lock_biometrics_summary">Hùn kpo alɔví sín wuntun kpo alǒ nukúnmɛ kpo</string>
     <string name="notification_hidden_title">Wɛn yɔyɔ</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Azɔn ɖokpo, akwɛzinzan ɖě ɖò finɛ ǎ .</string>
     <string name="email_failed">Mi sixú hun email appli ɔ ǎ</string>
     <string name="website_failed">Mi sixú hun xókwin ɔ ǎ</string>
+    <string name="app_lock_key_delete">Súnsún kɛ́n gudo tɔn ɔ</string>
+    <string name="app_lock_dots_state">%1$d ɖo %2$d sin ɖiɖe lɛ mɛ</string>
+    <string name="app_lock_setup_next">Mɛ e ná bɔ d\'ewu é</string>
+    <string name="app_lock_too_many_attempts">Tɛnkpɔn gègě wɛ. Tɛnkpɔn ɖevo ɖo %1$d s mɛ .</string>
+    <string name="settings_forgot_pin">A wɔn PIN ɔ à ? Enyi è súnsún nǔ e ɖò appli ɔ mɛ lɛ é ɔ, é nɔ vɔ́ ɛ blóɖó. Mɛsɛ́dó lɛ nɔ wà nǔ dó ye wu ǎ.</string>
+    <string name="app_lock_retry_biometrics">Vɔ tɛnkpɔn bo hun biométrique</string>
 </resources>

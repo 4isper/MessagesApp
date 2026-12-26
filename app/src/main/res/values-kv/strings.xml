@@ -123,19 +123,13 @@
     <string name="app_lock_title">Юӧръяс локтӧны .</string>
     <string name="app_lock_subtitle">Пыртӧй ассьыныд PIN-код, медым разблокируйтны .</string>
     <string name="app_lock_wrong_pin">Ӧшыбка PIN</string>
-    <string name="app_lock_unlock">Разблокируйтны</string>
-    <string name="app_lock_dialog_title">Приложение локтӧм .</string>
     <string name="app_lock_set_hint">Бӧрйы 4 цифраа PIN-код .</string>
     <string name="app_lock_confirm_hint">Повторитӧй пин-код .</string>
     <string name="app_lock_disable_hint">Пырт ӧнія PIN-код, медым кусӧдны .</string>
     <string name="app_lock_pin_mismatch">ПИН-кодъяс оз лӧсявны .</string>
-    <string name="app_lock_pin_length">PIN-код колӧ лоны 4 цифраӧн .</string>
-    <string name="app_lock_enable">Включитны</string>
-    <string name="app_lock_disable">Кусӧдны .</string>
-    <string name="app_lock_biometrics">Разблокируйтны биометрияӧн .</string>
     <string name="app_lock_use_pin">PIN-кодӧн вӧдитчӧм .</string>
     <string name="app_lock_change_pin">Вежны PIN-код</string>
-    <string name="app_lock_current_hint">Ӧнія PIN-код</string>
+    <string name="app_lock_current_hint">Пыртӧй ӧнія PIN-код .</string>
     <string name="settings_app_lock_biometrics">Биометрия</string>
     <string name="settings_app_lock_biometrics_summary">Разблокируйтны пальчик мачӧн либӧ лицоӧн .</string>
     <string name="notification_hidden_title">Выль юӧр .</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Ӧти кадӧ, нинӧм абу счёт .</string>
     <string name="email_failed">Эз вермы восьтыны электроннӧй почта приложение .</string>
     <string name="website_failed">Ссылкасӧ восьтыны эз вермы .</string>
+    <string name="app_lock_key_delete">Бӧръя цифрасӧ бырӧдны .</string>
+    <string name="app_lock_dots_state">%1$d %2$d цифраысь</string>
+    <string name="app_lock_setup_next">Мӧд</string>
+    <string name="app_lock_too_many_attempts">Ёна уна попытка. Пыртӧй выльысь %1$d s .</string>
+    <string name="settings_forgot_pin">Вунӧдін пин-кодсӧ? Приложениелысь даннӧйяссӧ бырӧдӧмӧн сійӧ лоӧ сброснӧйӧн. Юӧръяс оз ковны.</string>
+    <string name="app_lock_retry_biometrics">Перепробуйте биометрический разблокировка .</string>
 </resources>

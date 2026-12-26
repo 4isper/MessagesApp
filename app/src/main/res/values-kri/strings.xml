@@ -123,19 +123,13 @@
     <string name="app_lock_title">Dɛn kin lɔk di mɛsej dɛn</string>
     <string name="app_lock_subtitle">Ɛntay yu PIN fɔ ɔplɔk</string>
     <string name="app_lock_wrong_pin">PIN we nɔ rayt</string>
-    <string name="app_lock_unlock">Unlock</string>
-    <string name="app_lock_dialog_title">Ap lɔk</string>
     <string name="app_lock_set_hint">Pik wan PIN we gɛt 4 dijit</string>
     <string name="app_lock_confirm_hint">Ripit di PIN</string>
     <string name="app_lock_disable_hint">Enta PIN we de naw fɔ ɔf</string>
     <string name="app_lock_pin_mismatch">PIN dɛn nɔ de mach</string>
-    <string name="app_lock_pin_length">PIN fɔ bi 4 dijit</string>
-    <string name="app_lock_enable">Turn pan am</string>
-    <string name="app_lock_disable">Ɔf am</string>
-    <string name="app_lock_biometrics">Unlock wit bayometrik</string>
     <string name="app_lock_use_pin">Yuz PIN fɔ yuz</string>
     <string name="app_lock_change_pin">Chenj PIN</string>
-    <string name="app_lock_current_hint">PIN we yu de yuz naw</string>
+    <string name="app_lock_current_hint">Enta di PIN we yu de yuz naw</string>
     <string name="settings_app_lock_biometrics">Bayometrik fɔ yuz</string>
     <string name="settings_app_lock_biometrics_summary">Unlock wit finga prɛnt ɔ fes</string>
     <string name="notification_hidden_title">Nyu mɛsej</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Wan tɛm, nɔ gɛt ɛni akɔn</string>
     <string name="email_failed">I nɔ bin ebul fɔ opin di imel ap</string>
     <string name="website_failed">I nɔ bin ebul fɔ opin di link</string>
+    <string name="app_lock_key_delete">Dilit di las dijit</string>
+    <string name="app_lock_dots_state">%1$d ɔf %2$d dijit dɛn</string>
+    <string name="app_lock_setup_next">Nɛks</string>
+    <string name="app_lock_too_many_attempts">Tumɔs tray fɔ tray. Tray bak insay %1$d s</string>
+    <string name="settings_forgot_pin">Yu fɔgɛt di PIN? We yu klin di ap in data, i de riset am. Mesej dɛn nɔ de afɛkt.</string>
+    <string name="app_lock_retry_biometrics">Tray bak fɔ ɔplɔk bayometrik</string>
 </resources>

@@ -123,19 +123,13 @@
     <string name="app_lock_title">Prennet eo ar c\'hemennadennoù</string>
     <string name="app_lock_subtitle">Lakait ho PIN evit dibrennañ</string>
     <string name="app_lock_wrong_pin">PIN fazius</string>
-    <string name="app_lock_unlock">Dibrennañ</string>
-    <string name="app_lock_dialog_title">Prennañ an arload</string>
     <string name="app_lock_set_hint">Dibabit ur PIN 4 sifr</string>
     <string name="app_lock_confirm_hint">Adlavaret ar PIN</string>
     <string name="app_lock_disable_hint">Lakait ar PIN bremanel evit diweredekaat</string>
     <string name="app_lock_pin_mismatch">Ne glot ket ar PINoù</string>
-    <string name="app_lock_pin_length">Ret eo d\'ar PIN bezañ 4 sifr</string>
-    <string name="app_lock_enable">Lakaat war-sav</string>
-    <string name="app_lock_disable">Lazhañ</string>
-    <string name="app_lock_biometrics">Dibrennañ gant ar biometriezh</string>
     <string name="app_lock_use_pin">Implijout ar PIN</string>
     <string name="app_lock_change_pin">Cheñch PIN</string>
-    <string name="app_lock_current_hint">PIN bremanel</string>
+    <string name="app_lock_current_hint">Lakait ar PIN bremanel</string>
     <string name="settings_app_lock_biometrics">Biometriezh</string>
     <string name="settings_app_lock_biometrics_summary">Dibrennañ gant roudoù biz pe dremm</string>
     <string name="notification_hidden_title">Kemennadenn nevez</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Ur wech hepken, kont ebet</string>
     <string name="email_failed">N\'eus ket bet gallet digeriñ an arload posteloù</string>
     <string name="website_failed">N\'eus ket bet gallet digeriñ al liamm</string>
+    <string name="app_lock_key_delete">Dilemel ar sifr diwezhañ</string>
+    <string name="app_lock_dots_state">%1$d eus %2$d sifr</string>
+    <string name="app_lock_setup_next">Kentañ</string>
+    <string name="app_lock_too_many_attempts">Re a glaskoù. Klaskit en-dro a-benn %1$d s</string>
+    <string name="settings_forgot_pin">Ankounac\'haet hoc\'h eus ar PIN ? Diverkañ roadennoù an arload a adloc\'h anezhañ. N\'eo ket gwallet ar c\'hemennadennoù.</string>
+    <string name="app_lock_retry_biometrics">Klaskit dibrennañ biometrikel en-dro</string>
 </resources>

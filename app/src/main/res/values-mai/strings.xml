@@ -123,19 +123,13 @@
     <string name="app_lock_title">संदेश लॉक भ गेल अछि</string>
     <string name="app_lock_subtitle">अनलॉक करबाक लेल अपन पिन दर्ज करू</string>
     <string name="app_lock_wrong_pin">गलत पिन</string>
-    <string name="app_lock_unlock">अनलॉक करू</string>
-    <string name="app_lock_dialog_title">ऐप लॉक</string>
     <string name="app_lock_set_hint">4 अंकक पिन चुनू</string>
     <string name="app_lock_confirm_hint">पिन दोहराउ</string>
     <string name="app_lock_disable_hint">बंद करय लेल वर्तमान पिन दर्ज करू</string>
     <string name="app_lock_pin_mismatch">पिन मेल नहि खाइत अछि</string>
-    <string name="app_lock_pin_length">पिन 4 अंकक होबाक चाही</string>
-    <string name="app_lock_enable">चालू करू</string>
-    <string name="app_lock_disable">बंद करू</string>
-    <string name="app_lock_biometrics">बायोमेट्रिक के साथ अनलॉक</string>
     <string name="app_lock_use_pin">पिन के प्रयोग करू</string>
     <string name="app_lock_change_pin">पिन बदलू</string>
-    <string name="app_lock_current_hint">वर्तमान पिन</string>
+    <string name="app_lock_current_hint">वर्तमान पिन दर्ज करू</string>
     <string name="settings_app_lock_biometrics">बायोमेट्रिक्स</string>
     <string name="settings_app_lock_biometrics_summary">फिंगरप्रिंट या चेहरा के साथ अनलॉक</string>
     <string name="notification_hidden_title">नया संदेश</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">एक बेर, कोनो हिसाब नहि</string>
     <string name="email_failed">ईमेल ऐप नहि खोलि सकल</string>
     <string name="website_failed">लिंक नहि खोलि सकल</string>
+    <string name="app_lock_key_delete">अंतिम अंक मेटा दियौ</string>
+    <string name="app_lock_dots_state">%2$d अंकक %1$d</string>
+    <string name="app_lock_setup_next">अगिला</string>
+    <string name="app_lock_too_many_attempts">बहुत बेसी प्रयास। %1$d s मे फेर सँ प्रयास करू</string>
+    <string name="settings_forgot_pin">पिन बिसरि गेलौं ? ऐप के डाटा क्लियर करला सं ओकरा रीसेट भ जायत अछि. संदेश प्रभावित नहि होइत अछि।</string>
+    <string name="app_lock_retry_biometrics">बायोमेट्रिक अनलॉक पुनः प्रयास करू</string>
 </resources>

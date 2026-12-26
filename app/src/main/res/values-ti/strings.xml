@@ -123,19 +123,13 @@
     <string name="app_lock_title">መልእኽትታት ተዓጽዮም ኣለዉ።</string>
     <string name="app_lock_subtitle">ንኽትከፍቶ ፒንካ ኣእቱ</string>
     <string name="app_lock_wrong_pin">ጌጋ ፒን</string>
-    <string name="app_lock_unlock">ምኽፋት።</string>
-    <string name="app_lock_dialog_title">ኣፕ ሎክ</string>
     <string name="app_lock_set_hint">4 ኣሃዝ ዘለዎ ፒን ምረጽ</string>
     <string name="app_lock_confirm_hint">ፒን ደግሞ</string>
     <string name="app_lock_disable_hint">ንኽትጠፍእ ናይ ሕጂ ፒን ኣእቱ</string>
     <string name="app_lock_pin_mismatch">ፒን ኣይሰማማዕን እዩ።</string>
-    <string name="app_lock_pin_length">ፒን 4 ኣሃዝ ክኸውን ኣለዎ።</string>
-    <string name="app_lock_enable">ወልዕ</string>
-    <string name="app_lock_disable">ኣጥፍእዎ።</string>
-    <string name="app_lock_biometrics">ብባዮሜትሪክስ ምኽፋት።</string>
     <string name="app_lock_use_pin">ፒን ተጠቐም</string>
     <string name="app_lock_change_pin">ፒን ምቕያር</string>
-    <string name="app_lock_current_hint">ናይ ሕጂ ፒን</string>
+    <string name="app_lock_current_hint">ናይ ሕጂ ፒን ኣእትዉ</string>
     <string name="settings_app_lock_biometrics">ባዮሜትሪክስ</string>
     <string name="settings_app_lock_biometrics_summary">ብኣሰር ኣጻብዕቲ ወይ ገጽ ምኽፋት።</string>
     <string name="notification_hidden_title">ሓድሽ መልእኽቲ</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">ሓደ ግዜ፡ ኣካውንት የለን</string>
     <string name="email_failed">ናይ ኢመይል ኣፕ ክኸፍቶ ኣይከኣለን</string>
     <string name="website_failed">ነቲ ሊንክ ክኸፍቶ ኣይከኣለን</string>
+    <string name="app_lock_key_delete">ናይ መወዳእታ ኣሃዝ ደምስሶ</string>
+    <string name="app_lock_dots_state">%1$d ናይ %2$d ኣሃዛት።</string>
+    <string name="app_lock_setup_next">ቀፃሊ</string>
+    <string name="app_lock_too_many_attempts">ብዙሕ ፈተነታት። ኣብ %1$d s ደጊምካ ፈትን።</string>
+    <string name="settings_forgot_pin">ፒን ረሲዕካዮ? ናይቲ ኣፕ ዳታ ምጽራይ ዳግማይ ይሰርሖ። መልእኽትታት ኣይጽለዉን እዮም።</string>
+    <string name="app_lock_retry_biometrics">ባዮሜትሪክ ምኽፋት ዳግማይ ፈትን።</string>
 </resources>

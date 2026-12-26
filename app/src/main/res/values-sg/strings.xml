@@ -123,19 +123,13 @@
     <string name="app_lock_title">A yeke wara a-message .</string>
     <string name="app_lock_subtitle">Zia PIN ti mo ti zi yanga ti da ni .</string>
     <string name="app_lock_wrong_pin">PIN so ayeke na lege ni pëpe</string>
-    <string name="app_lock_unlock">Zi yanga ti</string>
-    <string name="app_lock_dialog_title">Application verrouillage</string>
     <string name="app_lock_set_hint">Soro mbeni PIN so ayeke na chiffre 4 .</string>
     <string name="app_lock_confirm_hint">Zia PIN ni .</string>
     <string name="app_lock_disable_hint">Zia PIN ti mo ti zi ni .</string>
     <string name="app_lock_pin_mismatch">A-PIN ni alingbi tere pëpe .</string>
-    <string name="app_lock_pin_length">A lingbi PIN ni aduti na chiffre 4 .</string>
-    <string name="app_lock_enable">Zia .</string>
-    <string name="app_lock_disable">Zia .</string>
-    <string name="app_lock_biometrics">Zia na biométrie .</string>
     <string name="app_lock_use_pin">Lo PIN .</string>
     <string name="app_lock_change_pin">Changé PIN</string>
-    <string name="app_lock_current_hint">PIN ti fadeso</string>
+    <string name="app_lock_current_hint">Zia PIN ti mo .</string>
     <string name="settings_app_lock_biometrics">Biométrie</string>
     <string name="settings_app_lock_biometrics_summary">Zia ni na empreinte ti maboko wala na lê ti zo .</string>
     <string name="notification_hidden_title">Fini tokua</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Fani oko, mbeni compte pëpe .</string>
     <string name="email_failed">A lingbi ti zi application ti e-mail ni pëpe .</string>
     <string name="website_failed">A lingbi ti zi lien ni pëpe .</string>
+    <string name="app_lock_key_delete">Effacé ndangba chiffre ni .</string>
+    <string name="app_lock_dots_state">%1$d ti %2$d wungo</string>
+    <string name="app_lock_setup_next">Ti peko</string>
+    <string name="app_lock_too_many_attempts">A tara ni mingi. Tara ti kiri ti sara ni na %1$d s .</string>
+    <string name="settings_forgot_pin">Mo girisa PIN ni awe? Ti zi asango ti application ni ayeke kiri na ni na place ni. A yeke sara ngangu na ndo ti asango ni pëpe.</string>
+    <string name="app_lock_retry_biometrics">Kiri mo tara ti zi déverrouillage biométrique .</string>
 </resources>

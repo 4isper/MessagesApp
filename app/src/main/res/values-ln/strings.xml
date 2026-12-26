@@ -123,19 +123,13 @@
     <string name="app_lock_title">Ba messages ekangami</string>
     <string name="app_lock_subtitle">Tyá PIN na yo mpo na kofungola</string>
     <string name="app_lock_wrong_pin">PIN ya mabe</string>
-    <string name="app_lock_unlock">Déverrouiller</string>
-    <string name="app_lock_dialog_title">Blocage ya app</string>
     <string name="app_lock_set_hint">Pona PIN ya 4 chiffres</string>
     <string name="app_lock_confirm_hint">Zongela PIN na yango</string>
     <string name="app_lock_disable_hint">Tyá PIN ya lelo mpo na kokanga</string>
     <string name="app_lock_pin_mismatch">Ba PIN ekokani te</string>
-    <string name="app_lock_pin_length">PIN esengeli kozala na 4 chiffres</string>
-    <string name="app_lock_enable">Bofungola</string>
-    <string name="app_lock_disable">Boma yango</string>
-    <string name="app_lock_biometrics">Débloquer na biométrie</string>
     <string name="app_lock_use_pin">Salelá PIN</string>
     <string name="app_lock_change_pin">Bobongola PIN</string>
-    <string name="app_lock_current_hint">PIN ya lelo</string>
+    <string name="app_lock_current_hint">Tyá PIN oyo ozali na yango</string>
     <string name="settings_app_lock_biometrics">Biométrie ya makambo</string>
     <string name="settings_app_lock_biometrics_summary">Débloquer na empreinte ya misapi to elongi</string>
     <string name="notification_hidden_title">Message ya sika</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Mbala moko, compte moko te</string>
     <string name="email_failed">Ekokaki te kofungola appli ya email</string>
     <string name="website_failed">Ekokaki kofungola lien te</string>
+    <string name="app_lock_key_delete">Bolongola chiffre ya suka</string>
+    <string name="app_lock_dots_state">%1$d ya ba chiffres ya %2$d</string>
+    <string name="app_lock_setup_next">Oyo elandi</string>
+    <string name="app_lock_too_many_attempts">Ba tentatives ebele trop. Meka lisusu na %1$d s</string>
+    <string name="settings_forgot_pin">Obosani PIN yango? Kolongola ba données ya app ezo réinitialiser yango. Ba messages ezo affecter te.</string>
+    <string name="app_lock_retry_biometrics">Meka lisusu kofungola biométrique</string>
 </resources>

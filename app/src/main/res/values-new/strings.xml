@@ -123,19 +123,13 @@
     <string name="app_lock_title">हसनात तालं ग्वयातल ।</string>
     <string name="app_lock_subtitle">अनलक यायेत छंगु पिन दुथ्याकि ।</string>
     <string name="app_lock_wrong_pin">गलत पिन</string>
-    <string name="app_lock_unlock">अनलक</string>
-    <string name="app_lock_dialog_title">एप लक</string>
     <string name="app_lock_set_hint">४-अंकया पिन ल्य</string>
     <string name="app_lock_confirm_hint">पिन हानं या</string>
     <string name="app_lock_disable_hint">बन्द यायेत आःया पिन दुथ्याकि ।</string>
     <string name="app_lock_pin_mismatch">पिनत ज्वःमलाः ।</string>
-    <string name="app_lock_pin_length">पिन ४ अंक जुइमाः</string>
-    <string name="app_lock_enable">चायेकि</string>
-    <string name="app_lock_disable">बन्द या</string>
-    <string name="app_lock_biometrics">बायोमेट्रिक्सं अनलक या</string>
     <string name="app_lock_use_pin">पिन छ्य</string>
     <string name="app_lock_change_pin">पिन हिलादिसँ</string>
-    <string name="app_lock_current_hint">आःया पिन</string>
+    <string name="app_lock_current_hint">आःयागु पिन दुथ्याकि</string>
     <string name="settings_app_lock_biometrics">बायोमेट्रिक्स</string>
     <string name="settings_app_lock_biometrics_summary">पतिंचाया चिं बाय् ख्वालं अनलक या ।</string>
     <string name="notification_hidden_title">न्हुगु हसना</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">छक्वः, खाता मदु</string>
     <string name="email_failed">इमेल एप चायेके मफुत ।</string>
     <string name="website_failed">लिङ्क चायेके मफुत ।</string>
+    <string name="app_lock_key_delete">लिपांगु ल्याः हुयाछ्व ।</string>
+    <string name="app_lock_dots_state">%2$d अंकया %1$d</string>
+    <string name="app_lock_setup_next">मेगु</string>
+    <string name="app_lock_too_many_attempts">यक्व कुतः । %1$d s य् हानं कुतः या</string>
+    <string name="settings_forgot_pin">पिन ल्वःमन ला ? एपया डाटा क्लियर यायेबलय् थुकियात रिसेट याइ । हसनायात छुं लिच्वः लाइ मखु ।</string>
+    <string name="app_lock_retry_biometrics">बायोमेट्रिक अनलक हानं कुतः या</string>
 </resources>

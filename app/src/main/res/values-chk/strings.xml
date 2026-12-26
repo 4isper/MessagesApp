@@ -123,19 +123,13 @@
     <string name="app_lock_title">Message ra fis .</string>
     <string name="app_lock_subtitle">Kopwe makkei om PIN pwe kopwe tongeni suki .</string>
     <string name="app_lock_wrong_pin">PIN mi mwaal</string>
-    <string name="app_lock_unlock">Kopwe suki</string>
-    <string name="app_lock_dialog_title">Apw loki</string>
     <string name="app_lock_set_hint">Fili ew PIN mei wor 4 nampaan .</string>
     <string name="app_lock_confirm_hint">Kopwe apasa ewe PIN .</string>
     <string name="app_lock_disable_hint">Kopwe makkei ewe PIN ikenai pwe kopwe tongeni fiti .</string>
     <string name="app_lock_pin_mismatch">PINs rese fiti .</string>
-    <string name="app_lock_pin_length">PIN epwe wor 4 nampa .</string>
-    <string name="app_lock_enable">Kopwe suki</string>
-    <string name="app_lock_disable">Kopwe suki</string>
-    <string name="app_lock_biometrics">Kopwe suki ren ekkewe pisekin nengeni</string>
     <string name="app_lock_use_pin">Kopwe aea PIN .</string>
     <string name="app_lock_change_pin">Siwini PIN</string>
-    <string name="app_lock_current_hint">PIN ikenai</string>
+    <string name="app_lock_current_hint">Kopwe makkei ewe PIN mi nomw .</string>
     <string name="settings_app_lock_biometrics">Biometrik</string>
     <string name="settings_app_lock_biometrics_summary">Kopwe suki ren poum ika mesom .</string>
     <string name="notification_hidden_title">Pworaus mi fö</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Ew-fansoun, ese wor account .</string>
     <string name="email_failed">Ese tongeni suuki ewe appin email .</string>
     <string name="website_failed">Ese tongeni suuki ewe link .</string>
+    <string name="app_lock_key_delete">Kopwe angei ewe amuchunon digit .</string>
+    <string name="app_lock_dots_state">%1$d seni %2$d ekkewe nampa</string>
+    <string name="app_lock_setup_next">Mwirin</string>
+    <string name="app_lock_too_many_attempts">A chommong ekkewe sossot. Kopwe sotuni sefan non %1$d s .</string>
+    <string name="settings_forgot_pin">Ka fen monuki ewe PIN? Ach sipwe äeä ewe app le äeäsefäl. Message rese fiti.</string>
+    <string name="app_lock_retry_biometrics">Kopwe sotuni sefani ewe biometric</string>
 </resources>

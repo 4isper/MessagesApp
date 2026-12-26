@@ -123,19 +123,13 @@
     <string name="app_lock_title">Cikanw datugunin lo</string>
     <string name="app_lock_subtitle">I ka PIN sɛbɛ ka dayɛlɛ</string>
     <string name="app_lock_wrong_pin">PIN jugu</string>
-    <string name="app_lock_unlock">Dayɛlɛ</string>
-    <string name="app_lock_dialog_title">App datugu</string>
     <string name="app_lock_set_hint">PIN min be ni jatiden 4 ye, o sugandi</string>
     <string name="app_lock_confirm_hint">Segi PIN kan</string>
     <string name="app_lock_disable_hint">PIN min be yen sisan, o sɛbɛ walisa k’a faga</string>
     <string name="app_lock_pin_mismatch">PINw tɛ bɛn ɲɔgɔn ma</string>
-    <string name="app_lock_pin_length">PIN ka kan ka kɛ jatiden 4 ye</string>
-    <string name="app_lock_enable">A yɛlɛ</string>
-    <string name="app_lock_disable">Faga</string>
-    <string name="app_lock_biometrics">Dayɛlɛ ni biyɔmetriki ye</string>
     <string name="app_lock_use_pin">Baara kɛ ni PIN ye</string>
     <string name="app_lock_change_pin">PIN yɛlɛma</string>
-    <string name="app_lock_current_hint">PIN min be yen sisan</string>
+    <string name="app_lock_current_hint">PIN min be yen sisan, o sɛbɛ</string>
     <string name="settings_app_lock_biometrics">Biyometriki</string>
     <string name="settings_app_lock_biometrics_summary">A dayɛlɛ ni bolokunnaden wala ɲɛda ye</string>
     <string name="notification_hidden_title">Cikan kura</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Siɲɛ kelen, kɔnti tɛ</string>
     <string name="email_failed">A ma se ka e-mail porogaramu dayɛlɛ</string>
     <string name="website_failed">A ma se ka yɔrɔ nin dayɛlɛ</string>
+    <string name="app_lock_key_delete">Jatiden laban jɔsi</string>
+    <string name="app_lock_dots_state">%1$d ka bɔ %2$d jatidenw na</string>
+    <string name="app_lock_setup_next">Nata</string>
+    <string name="app_lock_too_many_attempts">A y’a ɲini ka koo caaman kɛ. A lajɛ tugun %1$d s kɔnɔ .</string>
+    <string name="settings_forgot_pin">I ɲinɛna PIN kɔ wa? N’i ​​be porogramu ka kunnafoniw jɔɔsi, o b’a lakuraya. O tɛ nɔɔ to cikanw kan.</string>
+    <string name="app_lock_retry_biometrics">Biyometriki dayɛlɛli lajɛ tugun</string>
 </resources>

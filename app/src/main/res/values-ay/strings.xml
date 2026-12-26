@@ -123,19 +123,13 @@
     <string name="app_lock_title">Yatiyäwinakax llawintatänwa</string>
     <string name="app_lock_subtitle">PIN ukar mantañamawa jist’arañataki</string>
     <string name="app_lock_wrong_pin">Jan wali PIN</string>
-    <string name="app_lock_unlock">Jisk’a t’aqa</string>
-    <string name="app_lock_dialog_title">App ukax mä bloqueo ukhamawa</string>
     <string name="app_lock_set_hint">Mä PIN 4 chimpunak ajlliñamawa</string>
     <string name="app_lock_confirm_hint">PIN ukampi mayampi luraña</string>
     <string name="app_lock_disable_hint">Jichha PIN ukar mantañamawa jist’antañataki</string>
     <string name="app_lock_pin_mismatch">PIN ukax janiw kikipäkiti</string>
-    <string name="app_lock_pin_length">PIN ukax 4 chimpunïñapawa</string>
-    <string name="app_lock_enable">Ukax mä juk’a pachanakanwa</string>
-    <string name="app_lock_disable">Ukax mä juk’a pachanakanwa</string>
-    <string name="app_lock_biometrics">Biometría ukampi jist’araña</string>
     <string name="app_lock_use_pin">PIN uka apnaqaña</string>
     <string name="app_lock_change_pin">PIN mayjt’ayaña</string>
-    <string name="app_lock_current_hint">Jichha pacha PIN</string>
+    <string name="app_lock_current_hint">Jichha PIN ukar mantañamawa</string>
     <string name="settings_app_lock_biometrics">Biométrica ukaxa mä juk’a pachanakwa lurasi</string>
     <string name="settings_app_lock_biometrics_summary">Huella digital jan ukax ajanumpiw jist’arañama</string>
     <string name="notification_hidden_title">Machaq yatiyawi</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Mä kutikiw, janiw kuna cuentas utjkiti</string>
     <string name="email_failed">Janiw correo electrónico app ukax jist’aratäkänti</string>
     <string name="website_failed">Janiw uka link jist’arañjamäkiti</string>
+    <string name="app_lock_key_delete">Qhipa chimpu chhaqtayaña</string>
+    <string name="app_lock_dots_state">%1$d ukax %2$d chimpunaka</string>
+    <string name="app_lock_setup_next">Jutiri</string>
+    <string name="app_lock_too_many_attempts">Sinti walja yant’awinaka. %1$d s ukan mayamp yant’aña</string>
+    <string name="settings_forgot_pin">¿PIN ukat armasxtati? App ukan yatiyawinakap q’umachañax wasitat utt’ayatawa. Yatiyäwinakax janiw jan walt’ayatäkiti.</string>
+    <string name="app_lock_retry_biometrics">Biométrico jist’araña mayampi yant’aña</string>
 </resources>

@@ -123,19 +123,13 @@
     <string name="app_lock_title">संदेश लॉक हैं</string>
     <string name="app_lock_subtitle">अनलॉक करने के लिए अपना पिन दर्ज करें</string>
     <string name="app_lock_wrong_pin">ग़लत पिन</string>
-    <string name="app_lock_unlock">अनलॉक</string>
-    <string name="app_lock_dialog_title">ऐप लॉक</string>
     <string name="app_lock_set_hint">4 अंकों का पिन चुनें</string>
     <string name="app_lock_confirm_hint">पिन दोहराएँ</string>
     <string name="app_lock_disable_hint">बंद करने के लिए वर्तमान पिन दर्ज करें</string>
     <string name="app_lock_pin_mismatch">पिन मेल नहीं खाते</string>
-    <string name="app_lock_pin_length">पिन 4 अंक का होना चाहिए</string>
-    <string name="app_lock_enable">चालू करो</string>
-    <string name="app_lock_disable">बंद करें</string>
-    <string name="app_lock_biometrics">बायोमेट्रिक्स से अनलॉक करें</string>
     <string name="app_lock_use_pin">पिन का प्रयोग करें</string>
     <string name="app_lock_change_pin">पिन बदलें</string>
-    <string name="app_lock_current_hint">वर्तमान पिन</string>
+    <string name="app_lock_current_hint">वर्तमान पिन दर्ज करें</string>
     <string name="settings_app_lock_biometrics">बॉयोमेट्रिक्स</string>
     <string name="settings_app_lock_biometrics_summary">फ़िंगरप्रिंट या चेहरे से अनलॉक करें</string>
     <string name="notification_hidden_title">नया सन्देश</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">एकमुश्त, कोई हिसाब नहीं</string>
     <string name="email_failed">ईमेल ऐप नहीं खुल सका</string>
     <string name="website_failed">लिंक नहीं खुल सका</string>
+    <string name="app_lock_key_delete">अंतिम अंक हटाएँ</string>
+    <string name="app_lock_dots_state">%2$d अंकों में से %1$d</string>
+    <string name="app_lock_setup_next">अगला</string>
+    <string name="app_lock_too_many_attempts">बहुत अधिक प्रयास. %1$d s में पुनः प्रयास करें</string>
+    <string name="settings_forgot_pin">पिन भूल गए? ऐप का डेटा साफ़ करने से यह रीसेट हो जाता है। संदेश प्रभावित नहीं होते.</string>
+    <string name="app_lock_retry_biometrics">बायोमेट्रिक अनलॉक का पुनः प्रयास करें</string>
 </resources>

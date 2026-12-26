@@ -123,19 +123,13 @@
     <string name="app_lock_title">Los mensajes están bloqueados</string>
     <string name="app_lock_subtitle">Ingrese su PIN para desbloquear</string>
     <string name="app_lock_wrong_pin">PIN incorrecto</string>
-    <string name="app_lock_unlock">Descubrir</string>
-    <string name="app_lock_dialog_title">Bloqueo de aplicaciones</string>
     <string name="app_lock_set_hint">Elija un PIN de 4 dígitos</string>
     <string name="app_lock_confirm_hint">Repetir el PIN</string>
     <string name="app_lock_disable_hint">Ingrese el PIN actual para apagar</string>
     <string name="app_lock_pin_mismatch">Los PIN no coinciden</string>
-    <string name="app_lock_pin_length">El PIN debe tener 4 dígitos</string>
-    <string name="app_lock_enable">Encender</string>
-    <string name="app_lock_disable">Apagar</string>
-    <string name="app_lock_biometrics">Desbloquear con biometría</string>
     <string name="app_lock_use_pin">Usar PIN</string>
     <string name="app_lock_change_pin">Cambiar PIN</string>
-    <string name="app_lock_current_hint">PIN actual</string>
+    <string name="app_lock_current_hint">Ingrese el PIN actual</string>
     <string name="settings_app_lock_biometrics">Biometría</string>
     <string name="settings_app_lock_biometrics_summary">Desbloquear con huella digital o rostro</string>
     <string name="notification_hidden_title">Nuevo mensaje</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Única vez, sin cuenta</string>
     <string name="email_failed">No se pudo abrir la aplicación de correo electrónico</string>
     <string name="website_failed">No se pudo abrir el enlace</string>
+    <string name="app_lock_key_delete">Eliminar el último dígito</string>
+    <string name="app_lock_dots_state">%1$d de %2$d dígitos</string>
+    <string name="app_lock_setup_next">Próximo</string>
+    <string name="app_lock_too_many_attempts">Demasiados intentos. Vuelve a intentarlo en %1$d s</string>
+    <string name="settings_forgot_pin">¿Olvidaste el PIN? Borrar los datos de la aplicación la restablece. Los mensajes no se ven afectados.</string>
+    <string name="app_lock_retry_biometrics">Reintentar desbloqueo biométrico</string>
 </resources>

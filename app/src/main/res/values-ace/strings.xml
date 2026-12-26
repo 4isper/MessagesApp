@@ -123,19 +123,13 @@
     <string name="app_lock_title">Peusan ka geukunci .</string>
     <string name="app_lock_subtitle">Tapeutamong PIN droeneuh keu neubuka kunci .</string>
     <string name="app_lock_wrong_pin">Salah PIN</string>
-    <string name="app_lock_unlock">Buka kunci</string>
-    <string name="app_lock_dialog_title">Kunci aplikasi</string>
     <string name="app_lock_set_hint">Pileh PIN 4 digit .</string>
     <string name="app_lock_confirm_hint">Neu ulang PIN nyan</string>
     <string name="app_lock_disable_hint">Tapeutamong PIN jinoe keu tapeumate .</string>
     <string name="app_lock_pin_mismatch">PIN hana cocok</string>
-    <string name="app_lock_pin_length">PIN wajeb na 4 boh angka .</string>
-    <string name="app_lock_enable">Peuhidup</string>
-    <string name="app_lock_disable">Peumaté</string>
-    <string name="app_lock_biometrics">Buka kunci ngon biometrik</string>
     <string name="app_lock_use_pin">Pakèk PIN</string>
     <string name="app_lock_change_pin">Gantoe PIN</string>
-    <string name="app_lock_current_hint">PIN jinoe</string>
+    <string name="app_lock_current_hint">Tapeutamong PIN jinoe .</string>
     <string name="settings_app_lock_biometrics">Biometrik</string>
     <string name="settings_app_lock_biometrics_summary">Buka kunci ngon sidik jari atawa muka .</string>
     <string name="notification_hidden_title">Peusan baro</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Sigo-go, hana akun</string>
     <string name="email_failed">Hana jeut buka aplikasi email .</string>
     <string name="website_failed">Hana jeut buka link</string>
+    <string name="app_lock_key_delete">Hapus angka nyang akhé</string>
+    <string name="app_lock_dots_state">%1$d nibak %2$d angka</string>
+    <string name="app_lock_setup_next">Ukeu</string>
+    <string name="app_lock_too_many_attempts">Kakeuh le that usaha. Neucuba lom lam %1$d s .</string>
+    <string name="settings_forgot_pin">Lupa PIN nyan? Meunyo neu peugleh data app nyan, neu reset. Peusan hana keunong.</string>
+    <string name="app_lock_retry_biometrics">Coba lom buka kunci biometrik</string>
 </resources>

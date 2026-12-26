@@ -123,19 +123,13 @@
     <string name="app_lock_title">Pesan domma ikunci</string>
     <string name="app_lock_subtitle">Masukkon PIN nassiam laho mambuka kunci</string>
     <string name="app_lock_wrong_pin">PIN na lepak</string>
-    <string name="app_lock_unlock">Buka kunci</string>
-    <string name="app_lock_dialog_title">Kunci aplikasi</string>
     <string name="app_lock_set_hint">Pilih PIN 4 digit</string>
     <string name="app_lock_confirm_hint">Ulang PIN ai</string>
     <string name="app_lock_disable_hint">Masukkon PIN sonari laho mamateihon</string>
     <string name="app_lock_pin_mismatch">PIN lang sosok</string>
-    <string name="app_lock_pin_length">PIN maningon 4 digit</string>
-    <string name="app_lock_enable">Hidupkon</string>
-    <string name="app_lock_disable">Pamatei</string>
-    <string name="app_lock_biometrics">Buka kunci marhiteihon biometrik</string>
     <string name="app_lock_use_pin">Manggunahon PIN</string>
     <string name="app_lock_change_pin">Ubah PIN</string>
-    <string name="app_lock_current_hint">PIN sonari</string>
+    <string name="app_lock_current_hint">Masukkon ma PIN na sonari</string>
     <string name="settings_app_lock_biometrics">Biometrik</string>
     <string name="settings_app_lock_biometrics_summary">Buka kunci marhitei sidik jari atap bohi</string>
     <string name="notification_hidden_title">Pesan na baru</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Sahali, lang dong akun</string>
     <string name="email_failed">Lang boi ibuka aplikasi email</string>
     <string name="website_failed">Lang boi ibuka link ai</string>
+    <string name="app_lock_key_delete">Hapus ma digit na parpudi</string>
+    <string name="app_lock_dots_state">%1$d humbani %2$d digit</string>
+    <string name="app_lock_setup_next">Selanjutni</string>
+    <string name="app_lock_too_many_attempts">Buei tumang do upaya. Coba use bani %1$d s</string>
+    <string name="settings_forgot_pin">Lupa ham bani PIN ai? Manghapus data ni aplikasi ai mambahen ia reset. Pesan lang terpengaruh.</string>
+    <string name="app_lock_retry_biometrics">Coba use mambuka kunci biometrik</string>
 </resources>

@@ -123,19 +123,13 @@
     <string name="app_lock_title">Tin nhắn bị khóa</string>
     <string name="app_lock_subtitle">Nhập mã PIN của bạn để mở khóa</string>
     <string name="app_lock_wrong_pin">Mã PIN sai</string>
-    <string name="app_lock_unlock">Mở khóa</string>
-    <string name="app_lock_dialog_title">Khóa ứng dụng</string>
     <string name="app_lock_set_hint">Chọn mã PIN gồm 4 chữ số</string>
     <string name="app_lock_confirm_hint">Lặp lại mã PIN</string>
     <string name="app_lock_disable_hint">Nhập mã PIN hiện tại để tắt</string>
     <string name="app_lock_pin_mismatch">Mã PIN không khớp</string>
-    <string name="app_lock_pin_length">Mã PIN phải có 4 chữ số</string>
-    <string name="app_lock_enable">Bật</string>
-    <string name="app_lock_disable">Tắt</string>
-    <string name="app_lock_biometrics">Mở khóa bằng sinh trắc học</string>
     <string name="app_lock_use_pin">Sử dụng mã PIN</string>
     <string name="app_lock_change_pin">Thay đổi mã PIN</string>
-    <string name="app_lock_current_hint">Mã PIN hiện tại</string>
+    <string name="app_lock_current_hint">Nhập mã PIN hiện tại</string>
     <string name="settings_app_lock_biometrics">Sinh trắc học</string>
     <string name="settings_app_lock_biometrics_summary">Mở khóa bằng vân tay hoặc khuôn mặt</string>
     <string name="notification_hidden_title">Tin nhắn mới</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Một lần, không có tài khoản</string>
     <string name="email_failed">Không thể mở ứng dụng email</string>
     <string name="website_failed">Không thể mở liên kết</string>
+    <string name="app_lock_key_delete">Xóa chữ số cuối cùng</string>
+    <string name="app_lock_dots_state">%1$d trong tổng số %2$d chữ số</string>
+    <string name="app_lock_setup_next">Kế tiếp</string>
+    <string name="app_lock_too_many_attempts">Quá nhiều nỗ lực. Hãy thử lại sau %1$d giây</string>
+    <string name="settings_forgot_pin">Quên mã PIN? Xóa dữ liệu của ứng dụng sẽ đặt lại nó. Tin nhắn không bị ảnh hưởng.</string>
+    <string name="app_lock_retry_biometrics">Thử lại mở khóa sinh trắc học</string>
 </resources>

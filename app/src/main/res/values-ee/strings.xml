@@ -123,19 +123,13 @@
     <string name="app_lock_title">Wotu gbedasiwo</string>
     <string name="app_lock_subtitle">Ŋlɔ wò PIN be nàʋui</string>
     <string name="app_lock_wrong_pin">PIN si mesɔ o</string>
-    <string name="app_lock_unlock">Ʋuʋu</string>
-    <string name="app_lock_dialog_title">App ƒe ʋuʋu</string>
     <string name="app_lock_set_hint">Tia PIN si me xexlẽdzesi 4 le</string>
     <string name="app_lock_confirm_hint">Gbugbɔ wɔ PIN la</string>
     <string name="app_lock_disable_hint">Ŋlɔ PIN si li fifia be nàtsi</string>
     <string name="app_lock_pin_mismatch">PINwo mewɔ ɖeka o</string>
-    <string name="app_lock_pin_length">Ele be PIN nanye xexlẽdzesi 4</string>
-    <string name="app_lock_enable">Trɔ asi le eŋu</string>
-    <string name="app_lock_disable">Tsie</string>
-    <string name="app_lock_biometrics">Ʋuʋu kple biometrics</string>
     <string name="app_lock_use_pin">Zã PIN</string>
     <string name="app_lock_change_pin">Trɔ PIN</string>
-    <string name="app_lock_current_hint">PIN si li fifia</string>
+    <string name="app_lock_current_hint">Ŋlɔ PIN si nèzãna fifia</string>
     <string name="settings_app_lock_biometrics">Biometrics ƒe dɔwɔwɔ</string>
     <string name="settings_app_lock_biometrics_summary">Ʋuʋu kple asibidɛ ƒe dzesi alo mo</string>
     <string name="notification_hidden_title">Gbedasi yeye</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Zi ɖeka, akɔntabubu aɖeke meli o</string>
     <string name="email_failed">Mete ŋu ʋu email dɔwɔnua o</string>
     <string name="website_failed">Mete ŋu ʋu kadodoa o</string>
+    <string name="app_lock_key_delete">Tu xexlẽdzesi mamlɛtɔa ɖa</string>
+    <string name="app_lock_dots_state">%1$d ƒe %2$d xexlẽdzesiwo</string>
+    <string name="app_lock_setup_next">Esi kplᴐe ɖo</string>
+    <string name="app_lock_too_many_attempts">Agbagbadzedze geɖe akpa. Gadze agbagba ake le %1$d s me</string>
+    <string name="settings_forgot_pin">Èŋlɔ PIN la bea? Ne èkɔ dɔwɔnua ƒe nyatakakawo ŋu la, egbugbɔa esia ɖona. Gbedasiwo mekpɔa ŋusẽ ɖe wo dzi o.</string>
+    <string name="app_lock_retry_biometrics">Gbugbɔ te biometric ʋuʋu kpɔ</string>
 </resources>

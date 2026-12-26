@@ -123,19 +123,13 @@
     <string name="app_lock_title">ବାର୍ତ୍ତାଗୁଡ଼ିକ ଲକ୍ ହୋଇଛି |</string>
     <string name="app_lock_subtitle">ଅନଲକ୍ କରିବାକୁ ଆପଣଙ୍କର PIN ପ୍ରବେଶ କରନ୍ତୁ |</string>
     <string name="app_lock_wrong_pin">ଭୁଲ PIN</string>
-    <string name="app_lock_unlock">ଅନଲକ୍ କରନ୍ତୁ |</string>
-    <string name="app_lock_dialog_title">ଆପ୍ ଲକ୍ |</string>
     <string name="app_lock_set_hint">ଏକ 4-ଅଙ୍କ ବିଶିଷ୍ଟ PIN ବାଛନ୍ତୁ |</string>
     <string name="app_lock_confirm_hint">PIN ପୁନରାବୃତ୍ତି କରନ୍ତୁ |</string>
     <string name="app_lock_disable_hint">ବନ୍ଦ କରିବାକୁ ସାମ୍ପ୍ରତିକ PIN ପ୍ରବେଶ କରନ୍ତୁ |</string>
     <string name="app_lock_pin_mismatch">PIN ଗୁଡିକ ମେଳ ଖାଉ ନାହିଁ |</string>
-    <string name="app_lock_pin_length">PIN ନିଶ୍ଚିତ ଭାବରେ 4 ଅଙ୍କ ବିଶିଷ୍ଟ |</string>
-    <string name="app_lock_enable">ଟର୍ନ୍ ଅନ୍ କରନ୍ତୁ |</string>
-    <string name="app_lock_disable">ବନ୍ଦ କର |</string>
-    <string name="app_lock_biometrics">ବାୟୋମେଟ୍ରିକ୍ସ ସହିତ ଅନଲକ୍ କରନ୍ତୁ |</string>
     <string name="app_lock_use_pin">PIN ବ୍ୟବହାର କରନ୍ତୁ |</string>
     <string name="app_lock_change_pin">PIN ପରିବର୍ତ୍ତନ କରନ୍ତୁ |</string>
-    <string name="app_lock_current_hint">ସାମ୍ପ୍ରତିକ PIN |</string>
+    <string name="app_lock_current_hint">ସାମ୍ପ୍ରତିକ PIN ପ୍ରବେଶ କରନ୍ତୁ |</string>
     <string name="settings_app_lock_biometrics">ବାୟୋମେଟ୍ରିକ୍ସ |</string>
     <string name="settings_app_lock_biometrics_summary">ଫିଙ୍ଗର ପ୍ରିଣ୍ଟ କିମ୍ବା ଚେହେରା ସହିତ ଅନଲକ୍ କରନ୍ତୁ |</string>
     <string name="notification_hidden_title">ନୂତନ ବାର୍ତ୍ତା |</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">ଗୋଟିଏ ଥର, ଖାତା ନାହିଁ |</string>
     <string name="email_failed">ଇମେଲ୍ ଆପ୍ ଖୋଲିପାରିଲା ନାହିଁ |</string>
     <string name="website_failed">ଲିଙ୍କ୍ ଖୋଲିପାରିଲା ନାହିଁ |</string>
+    <string name="app_lock_key_delete">ଶେଷ ଅଙ୍କ ବିଲୋପ କରନ୍ତୁ |</string>
+    <string name="app_lock_dots_state">%2$d ଅଙ୍କର%1$d</string>
+    <string name="app_lock_setup_next">ପରବର୍ତ୍ତୀ</string>
+    <string name="app_lock_too_many_attempts">ବହୁତ ଚେଷ୍ଟା | %1$d s ରେ ପୁନର୍ବାର ଚେଷ୍ଟା କରନ୍ତୁ |</string>
+    <string name="settings_forgot_pin">PIN ଭୁଲିଗଲେ କି? ଆପ୍ ର ଡାଟା ସଫା କରିବା ଏହାକୁ ପୁନ ets ସେଟ୍ କରେ | ବାର୍ତ୍ତା ପ୍ରଭାବିତ ନୁହେଁ |</string>
+    <string name="app_lock_retry_biometrics">ବାୟୋମେଟ୍ରିକ୍ ଅନଲକ୍ ପୁନ ry ଚେଷ୍ଟା କରନ୍ତୁ |</string>
 </resources>

@@ -123,19 +123,13 @@
     <string name="app_lock_title">Message ni hpe pat da ai</string>
     <string name="app_lock_subtitle">PIN hpe bang nna hpaw dat u</string>
     <string name="app_lock_wrong_pin">PIN shut ai</string>
-    <string name="app_lock_unlock">Hpaw u</string>
-    <string name="app_lock_dialog_title">App hpe pat da ai</string>
     <string name="app_lock_set_hint">nambat 4 rawng ai PIN hpe lata la u</string>
     <string name="app_lock_confirm_hint">PIN hpe bai kahtap tsun u</string>
     <string name="app_lock_disable_hint">Ya na PIN hpe pat kau na matu bang u</string>
     <string name="app_lock_pin_mismatch">PIN ni n htap htuk ai</string>
-    <string name="app_lock_pin_length">PIN gaw nambat 4 rai ra ai</string>
-    <string name="app_lock_enable">Hpaw dat u</string>
-    <string name="app_lock_disable">pat kau u</string>
-    <string name="app_lock_biometrics">Biometrics hte hpaw dat u</string>
     <string name="app_lock_use_pin">PIN hpe lang u</string>
     <string name="app_lock_change_pin">PIN hpe galai kau u</string>
-    <string name="app_lock_current_hint">Ya na PIN</string>
+    <string name="app_lock_current_hint">Ya na PIN hpe bang u</string>
     <string name="settings_app_lock_biometrics">Biometrics</string>
     <string name="settings_app_lock_biometrics_summary">Lata masat (sh) myi man hte hpaw u</string>
     <string name="notification_hidden_title">Shiga nnan</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Kalang lang, account n nga ai</string>
     <string name="email_failed">Email app hpe n mai hpaw ai .</string>
     <string name="website_failed">Link hpe n mai hpaw ai</string>
+    <string name="app_lock_key_delete">Hpang jahtum na nambat hpe yeng seng kau u</string>
+    <string name="app_lock_dots_state">%2$d nambat kaw na %1$d</string>
+    <string name="app_lock_setup_next">Hpang langai</string>
+    <string name="app_lock_too_many_attempts">Grai law hkra shakut ai. %1$d s hta bai shakut yu u.</string>
+    <string name="settings_forgot_pin">PIN hpe malap kau sai kun? App a data hpe clear galaw dat yang bai gram lajang ya ai. Message ni hpe n hkra ai.</string>
+    <string name="app_lock_retry_biometrics">Biometric hpaw ai hpe bai shakut yu u</string>
 </resources>

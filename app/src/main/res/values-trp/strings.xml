@@ -123,19 +123,13 @@
     <string name="app_lock_title">Kokthairok lock wngkha</string>
     <string name="app_lock_subtitle">Unlock khulokna bagwi nini PIN rwdi</string>
     <string name="app_lock_wrong_pin">PIN chaya</string>
-    <string name="app_lock_unlock">Lock khulokdi</string>
-    <string name="app_lock_dialog_title">App no ​​lock khai di</string>
     <string name="app_lock_set_hint">4-ni PIN chongdi</string>
     <string name="app_lock_confirm_hint">PIN no teisa khaidi</string>
     <string name="app_lock_disable_hint">Off wngna bagwi tabuk ni PIN swidi</string>
     <string name="app_lock_pin_mismatch">PIN rok kaisa wngya</string>
-    <string name="app_lock_pin_length">PIN 4 digit wngna nangnai</string>
-    <string name="app_lock_enable">On khaidi</string>
-    <string name="app_lock_disable">Bof khaidi</string>
-    <string name="app_lock_biometrics">Biometrics bai khulokdi</string>
     <string name="app_lock_use_pin">PIN use khaidi</string>
     <string name="app_lock_change_pin">PIN swlai di</string>
-    <string name="app_lock_current_hint">Tabuk ni PIN</string>
+    <string name="app_lock_current_hint">Tabuk ni PIN no swidi</string>
     <string name="settings_app_lock_biometrics">Biometrik</string>
     <string name="settings_app_lock_biometrics_summary">yakni mung eba mwkhang bai lock phiyok di</string>
     <string name="notification_hidden_title">Kwtal koktwma</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Kaisa-jora, account kwrwi</string>
     <string name="email_failed">Email app khulaiwi manliya</string>
     <string name="website_failed">Link khulaiwi manliya</string>
+    <string name="app_lock_key_delete">Poito ni digit no swkak di</string>
+    <string name="app_lock_dots_state">%1$d ni %2$d ni mung</string>
+    <string name="app_lock_setup_next">Tei kubuni</string>
+    <string name="app_lock_too_many_attempts">Kwbangma try khaimani. %1$d ni bisingo teisa try khaidi</string>
+    <string name="settings_forgot_pin">PIN no muitu wngkha de? App ni data clear khai khe reset wngnai. Message rok no wngkha.</string>
+    <string name="app_lock_retry_biometrics">Biometric phiyogwi naidi</string>
 </resources>

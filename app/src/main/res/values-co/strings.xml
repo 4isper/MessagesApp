@@ -123,19 +123,13 @@
     <string name="app_lock_title">I missaghji sò chjusi</string>
     <string name="app_lock_subtitle">Inserite u vostru PIN per sbloccare</string>
     <string name="app_lock_wrong_pin">PIN sbagliatu</string>
-    <string name="app_lock_unlock">Sbloccare</string>
-    <string name="app_lock_dialog_title">Lock App</string>
     <string name="app_lock_set_hint">Sceglite un PIN di 4 cifre</string>
     <string name="app_lock_confirm_hint">Repetite u PIN</string>
     <string name="app_lock_disable_hint">Inserite u PIN attuale per disattivà</string>
     <string name="app_lock_pin_mismatch">I PIN ùn currispondenu micca</string>
-    <string name="app_lock_pin_length">U PIN deve esse 4 cifre</string>
-    <string name="app_lock_enable">Accende</string>
-    <string name="app_lock_disable">Chjode</string>
-    <string name="app_lock_biometrics">Sbloccare cù biometria</string>
     <string name="app_lock_use_pin">Aduprà PIN</string>
     <string name="app_lock_change_pin">Cambia PIN</string>
-    <string name="app_lock_current_hint">PIN attuale</string>
+    <string name="app_lock_current_hint">Inserite u PIN attuale</string>
     <string name="settings_app_lock_biometrics">Biometria</string>
     <string name="settings_app_lock_biometrics_summary">Sbloccate cù impronte digitali o faccia</string>
     <string name="notification_hidden_title">Novu missaghju</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Una volta, senza contu</string>
     <string name="email_failed">Ùn pudia micca apre l\'app di email</string>
     <string name="website_failed">Ùn pudia apre u ligame</string>
+    <string name="app_lock_key_delete">Sguassà l\'ultimu cifru</string>
+    <string name="app_lock_dots_state">%1$d di %2$d cifre</string>
+    <string name="app_lock_setup_next">Dopu</string>
+    <string name="app_lock_too_many_attempts">Troppu tentativi. Pruvate di novu in %1$d s</string>
+    <string name="settings_forgot_pin">Avete scurdatu u PIN? Sguassà i dati di l\'app resetta. I missaghji ùn sò micca affettati.</string>
+    <string name="app_lock_retry_biometrics">Riprova u sbloccare biometricu</string>
 </resources>

@@ -123,19 +123,13 @@
     <string name="app_lock_title">Mesazhet janë të kyçura</string>
     <string name="app_lock_subtitle">Futni kodin PIN për ta zhbllokuar</string>
     <string name="app_lock_wrong_pin">PIN i gabuar</string>
-    <string name="app_lock_unlock">Zhblloko</string>
-    <string name="app_lock_dialog_title">Kyçja e aplikacionit</string>
     <string name="app_lock_set_hint">Zgjidhni një PIN 4-shifror</string>
     <string name="app_lock_confirm_hint">Përsëriteni PIN-in</string>
     <string name="app_lock_disable_hint">Futni kodin PIN aktual për ta çaktivizuar</string>
     <string name="app_lock_pin_mismatch">PIN-et nuk përputhen</string>
-    <string name="app_lock_pin_length">Kodi PIN duhet të jetë 4 shifror</string>
-    <string name="app_lock_enable">Ndize</string>
-    <string name="app_lock_disable">Fike</string>
-    <string name="app_lock_biometrics">Zhbllokoni me biometrikë</string>
     <string name="app_lock_use_pin">Përdorni PIN</string>
     <string name="app_lock_change_pin">Ndrysho PIN-in</string>
-    <string name="app_lock_current_hint">PIN-i aktual</string>
+    <string name="app_lock_current_hint">Futni kodin PIN aktual</string>
     <string name="settings_app_lock_biometrics">Biometrike</string>
     <string name="settings_app_lock_biometrics_summary">Zhbllokoni me gjurmë gishtash ose fytyrë</string>
     <string name="notification_hidden_title">Mesazh i ri</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Një herë, pa llogari</string>
     <string name="email_failed">Aplikacioni i emailit nuk mund të hapej</string>
     <string name="website_failed">Lidhja nuk mund të hapej</string>
+    <string name="app_lock_key_delete">Fshini shifrën e fundit</string>
+    <string name="app_lock_dots_state">%1$d nga %2$d shifra</string>
+    <string name="app_lock_setup_next">Tjetra</string>
+    <string name="app_lock_too_many_attempts">Shumë përpjekje. Provo sërish për %1$d s</string>
+    <string name="settings_forgot_pin">Keni harruar kodin PIN? Pastrimi i të dhënave të aplikacionit e rivendos atë. Mesazhet nuk preken.</string>
+    <string name="app_lock_retry_biometrics">Provo sërish shkyçjen biometrike</string>
 </resources>

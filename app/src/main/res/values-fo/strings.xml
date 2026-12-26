@@ -123,19 +123,13 @@
     <string name="app_lock_title">Boð eru læst</string>
     <string name="app_lock_subtitle">Skriva títt PIN-kotu fyri at læsa upp</string>
     <string name="app_lock_wrong_pin">Skeivt PIN</string>
-    <string name="app_lock_unlock">Læs upp</string>
-    <string name="app_lock_dialog_title">Applás</string>
     <string name="app_lock_set_hint">Vel eitt 4-siffrað PIN-kotu</string>
     <string name="app_lock_confirm_hint">Endurtak PIN-kotuna</string>
     <string name="app_lock_disable_hint">Skriva núverandi PIN-kotu fyri at sløkkja</string>
     <string name="app_lock_pin_mismatch">PIN-kotur passa ikki</string>
-    <string name="app_lock_pin_length">PIN-kotið skal vera 4 siffur</string>
-    <string name="app_lock_enable">Tendra</string>
-    <string name="app_lock_disable">Sløkk</string>
-    <string name="app_lock_biometrics">Læs upp við biometri</string>
     <string name="app_lock_use_pin">Brúka PIN</string>
     <string name="app_lock_change_pin">Broyt PIN-kotuna</string>
-    <string name="app_lock_current_hint">Núverandi PIN-kotu</string>
+    <string name="app_lock_current_hint">Skriva núverandi PIN-kotu</string>
     <string name="settings_app_lock_biometrics">Biometri</string>
     <string name="settings_app_lock_biometrics_summary">Læs upp við fingramerki ella andliti</string>
     <string name="notification_hidden_title">Nýggj boð</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Einaferð, eingin konto</string>
     <string name="email_failed">Fekk ikki opna teldupost appina</string>
     <string name="website_failed">Fekk ikki opna leinkjuna</string>
+    <string name="app_lock_key_delete">Strika seinasta siffrið</string>
+    <string name="app_lock_dots_state">%1$d av %2$d tølum</string>
+    <string name="app_lock_setup_next">Næsti</string>
+    <string name="app_lock_too_many_attempts">Ov nógvar royndir. Royn aftur í %1$d s</string>
+    <string name="settings_forgot_pin">Gloymt PIN-kotuna? At rudda dáturnar í appini nullstillar hana. Boð eru ikki ávirkað.</string>
+    <string name="app_lock_retry_biometrics">Royn biometriskt upplæsing aftur</string>
 </resources>

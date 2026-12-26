@@ -123,19 +123,13 @@
     <string name="app_lock_title">Медээлер хагдынган</string>
     <string name="app_lock_subtitle">Ажыдарда PIN-кодуңарны киирер</string>
     <string name="app_lock_wrong_pin">Шын эвес PIN</string>
-    <string name="app_lock_unlock">Ажыдар</string>
-    <string name="app_lock_dialog_title">Приложениениң хаалгазы</string>
     <string name="app_lock_set_hint">4 санныг PIN-кодту шилип алыңар</string>
     <string name="app_lock_confirm_hint">PIN-кодту катаптаар</string>
     <string name="app_lock_disable_hint">Өжүрер дизе амгы PIN-кодту киирер</string>
     <string name="app_lock_pin_mismatch">PIN-кодтар таарышпас</string>
-    <string name="app_lock_pin_length">PIN 4 санныг болур ужурлуг</string>
-    <string name="app_lock_enable">Кыпсыр</string>
-    <string name="app_lock_disable">Өжүрүп кааптыңар</string>
-    <string name="app_lock_biometrics">Биометрия-биле ажыдып алыңар</string>
     <string name="app_lock_use_pin">PIN-кодту ажыглаар</string>
     <string name="app_lock_change_pin">PIN-кодту өскертир</string>
-    <string name="app_lock_current_hint">Амгы PIN</string>
+    <string name="app_lock_current_hint">Амгы PIN-кодту киирер</string>
     <string name="settings_app_lock_biometrics">Биометрия</string>
     <string name="settings_app_lock_biometrics_summary">Дакпиль азы арны-биле ажыт</string>
     <string name="notification_hidden_title">Чаа медээ</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Чаңгыс катап, аккаунт чок</string>
     <string name="email_failed">Электроннуг почта приложениезин ажыдып шыдаваан</string>
     <string name="website_failed">Ссылканы ажыдып шыдаваан</string>
+    <string name="app_lock_key_delete">Сөөлгү санны өжүрүп кааптыңар</string>
+    <string name="app_lock_dots_state">%2$d саннарның %1$d</string>
+    <string name="app_lock_setup_next">Дараазында</string>
+    <string name="app_lock_too_many_attempts">Хөй оралдажыышкыннар. %1$d s-те катап шенеп көрүңер</string>
+    <string name="settings_forgot_pin">PIN-коду уттупкан бе? Приложениениң данныйларын арыглаары ону катап тургузуптар. Медээлер салдар чок.</string>
+    <string name="app_lock_retry_biometrics">Биометриктиг ажыдыышкынны катап шенеп көрүңер</string>
 </resources>

@@ -123,19 +123,13 @@
     <string name="app_lock_title">Naka-lock ang mga mensahe</string>
     <string name="app_lock_subtitle">Ilagay ang iyong PIN para i-unlock</string>
     <string name="app_lock_wrong_pin">Maling PIN</string>
-    <string name="app_lock_unlock">I-unlock</string>
-    <string name="app_lock_dialog_title">Lock ng app</string>
     <string name="app_lock_set_hint">Pumili ng 4 na digit na PIN</string>
     <string name="app_lock_confirm_hint">Ulitin ang PIN</string>
     <string name="app_lock_disable_hint">Ilagay ang kasalukuyang PIN upang i-off</string>
     <string name="app_lock_pin_mismatch">Hindi tugma ang mga PIN</string>
-    <string name="app_lock_pin_length">Ang PIN ay dapat na 4 na digit</string>
-    <string name="app_lock_enable">I-on</string>
-    <string name="app_lock_disable">Patayin</string>
-    <string name="app_lock_biometrics">I-unlock gamit ang biometrics</string>
     <string name="app_lock_use_pin">Gumamit ng PIN</string>
     <string name="app_lock_change_pin">Baguhin ang PIN</string>
-    <string name="app_lock_current_hint">Kasalukuyang PIN</string>
+    <string name="app_lock_current_hint">Ilagay ang kasalukuyang PIN</string>
     <string name="settings_app_lock_biometrics">Biometrics</string>
     <string name="settings_app_lock_biometrics_summary">I-unlock gamit ang fingerprint o mukha</string>
     <string name="notification_hidden_title">Bagong mensahe</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Isang beses, walang account</string>
     <string name="email_failed">Hindi mabuksan ang email app</string>
     <string name="website_failed">Hindi mabuksan ang link</string>
+    <string name="app_lock_key_delete">Tanggalin ang huling digit</string>
+    <string name="app_lock_dots_state">%1$d ng %2$d digit</string>
+    <string name="app_lock_setup_next">Susunod</string>
+    <string name="app_lock_too_many_attempts">Masyadong maraming pagtatangka. Subukang muli sa %1$d s</string>
+    <string name="settings_forgot_pin">Nakalimutan ang PIN? Ang pag-clear sa data ng app ay nagre-reset nito. Hindi apektado ang mga mensahe.</string>
+    <string name="app_lock_retry_biometrics">Subukan muli ang biometric unlock</string>
 </resources>

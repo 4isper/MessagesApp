@@ -123,19 +123,13 @@
     <string name="app_lock_title">Pesen dikunci</string>
     <string name="app_lock_subtitle">Ketik PIN kanggo mbukak kunci</string>
     <string name="app_lock_wrong_pin">Salah PIN</string>
-    <string name="app_lock_unlock">Mbukak kunci</string>
-    <string name="app_lock_dialog_title">Kunci aplikasi</string>
     <string name="app_lock_set_hint">Pilih PIN 4 digit</string>
     <string name="app_lock_confirm_hint">Baleni PIN</string>
     <string name="app_lock_disable_hint">Ketik PIN saiki kanggo mateni</string>
     <string name="app_lock_pin_mismatch">PIN ora cocog</string>
-    <string name="app_lock_pin_length">PIN kudu 4 digit</string>
-    <string name="app_lock_enable">Nguripake</string>
-    <string name="app_lock_disable">Pateni</string>
-    <string name="app_lock_biometrics">Mbukak kunci kanthi biometrik</string>
     <string name="app_lock_use_pin">Gunakake PIN</string>
     <string name="app_lock_change_pin">Ganti PIN</string>
-    <string name="app_lock_current_hint">PIN saiki</string>
+    <string name="app_lock_current_hint">Ketik PIN saiki</string>
     <string name="settings_app_lock_biometrics">Biometrik</string>
     <string name="settings_app_lock_biometrics_summary">Mbukak kunci nganggo bekas driji utawa pasuryan</string>
     <string name="notification_hidden_title">Pesen anyar</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Sepisan, ora ana akun</string>
     <string name="email_failed">Ora bisa mbukak aplikasi email</string>
     <string name="website_failed">Ora bisa mbukak link</string>
+    <string name="app_lock_key_delete">Mbusak digit pungkasan</string>
+    <string name="app_lock_dots_state">%1$d saka %2$d digit</string>
+    <string name="app_lock_setup_next">Sabanjure</string>
+    <string name="app_lock_too_many_attempts">Kakehan usaha. Coba maneh ing %1$d s</string>
+    <string name="settings_forgot_pin">Kelalen PIN? Mbusak data app bakal ngreset. Pesen ora kena pengaruh.</string>
+    <string name="app_lock_retry_biometrics">Coba bukak kunci biometrik maneh</string>
 </resources>

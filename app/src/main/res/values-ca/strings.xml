@@ -123,19 +123,13 @@
     <string name="app_lock_title">Els missatges estan bloquejats</string>
     <string name="app_lock_subtitle">Introdueix el teu PIN per desbloquejar</string>
     <string name="app_lock_wrong_pin">PIN incorrecte</string>
-    <string name="app_lock_unlock">Desbloqueja</string>
-    <string name="app_lock_dialog_title">Bloqueig de l\'aplicació</string>
     <string name="app_lock_set_hint">Trieu un PIN de 4 dígits</string>
     <string name="app_lock_confirm_hint">Repetiu el PIN</string>
     <string name="app_lock_disable_hint">Introduïu el PIN actual per desactivar-lo</string>
     <string name="app_lock_pin_mismatch">Els PIN no coincideixen</string>
-    <string name="app_lock_pin_length">El PIN ha de tenir 4 dígits</string>
-    <string name="app_lock_enable">Enceneu</string>
-    <string name="app_lock_disable">Apagueu</string>
-    <string name="app_lock_biometrics">Desbloqueja amb biometria</string>
     <string name="app_lock_use_pin">Utilitza el PIN</string>
     <string name="app_lock_change_pin">Canvia el PIN</string>
-    <string name="app_lock_current_hint">PIN actual</string>
+    <string name="app_lock_current_hint">Introduïu el PIN actual</string>
     <string name="settings_app_lock_biometrics">Biometria</string>
     <string name="settings_app_lock_biometrics_summary">Desbloqueja amb l\'empremta digital o la cara</string>
     <string name="notification_hidden_title">Nou missatge</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Una vegada, sense compte</string>
     <string name="email_failed">No s\'ha pogut obrir l\'aplicació de correu electrònic</string>
     <string name="website_failed">No s\'ha pogut obrir l\'enllaç</string>
+    <string name="app_lock_key_delete">Esborra l\'últim dígit</string>
+    <string name="app_lock_dots_state">%1$d de %2$d dígits</string>
+    <string name="app_lock_setup_next">A continuació</string>
+    <string name="app_lock_too_many_attempts">Massa intents. Torna-ho a provar d\'aquí a %1$d s</string>
+    <string name="settings_forgot_pin">Heu oblidat el PIN? En esborrar les dades de l\'aplicació, es restableixen. Els missatges no es veuen afectats.</string>
+    <string name="app_lock_retry_biometrics">Torna a provar el desbloqueig biomètric</string>
 </resources>

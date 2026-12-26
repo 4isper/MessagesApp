@@ -123,19 +123,13 @@
     <string name="app_lock_title">الرسائل مقفلة</string>
     <string name="app_lock_subtitle">أدخل رقم التعريف الشخصي الخاص بك لفتح القفل</string>
     <string name="app_lock_wrong_pin">رقم تعريف شخصي خاطئ</string>
-    <string name="app_lock_unlock">فتح</string>
-    <string name="app_lock_dialog_title">قفل التطبيق</string>
     <string name="app_lock_set_hint">اختر رقم التعريف الشخصي المكون من 4 أرقام</string>
     <string name="app_lock_confirm_hint">كرر رقم التعريف الشخصي</string>
     <string name="app_lock_disable_hint">أدخل رقم التعريف الشخصي الحالي لإيقاف التشغيل</string>
     <string name="app_lock_pin_mismatch">أرقام التعريف الشخصية غير متطابقة</string>
-    <string name="app_lock_pin_length">يجب أن يتكون رقم التعريف الشخصي من 4 أرقام</string>
-    <string name="app_lock_enable">تشغيل</string>
-    <string name="app_lock_disable">إيقاف</string>
-    <string name="app_lock_biometrics">فتح مع القياسات الحيوية</string>
     <string name="app_lock_use_pin">استخدم رقم التعريف الشخصي</string>
     <string name="app_lock_change_pin">تغيير رقم التعريف الشخصي</string>
-    <string name="app_lock_current_hint">رقم التعريف الشخصي الحالي</string>
+    <string name="app_lock_current_hint">أدخل رقم التعريف الشخصي الحالي</string>
     <string name="settings_app_lock_biometrics">القياسات الحيوية</string>
     <string name="settings_app_lock_biometrics_summary">فتح القفل ببصمة الإصبع أو الوجه</string>
     <string name="notification_hidden_title">رسالة جديدة</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">لمرة واحدة، بدون حساب</string>
     <string name="email_failed">تعذر فتح تطبيق البريد الإلكتروني</string>
     <string name="website_failed">تعذر فتح الرابط</string>
+    <string name="app_lock_key_delete">احذف الرقم الأخير</string>
+    <string name="app_lock_dots_state">%1$d من %2$d رقم</string>
+    <string name="app_lock_setup_next">التالي</string>
+    <string name="app_lock_too_many_attempts">محاولات كثيرة جدًا. حاول مرة أخرى خلال %1$d ثانية</string>
+    <string name="settings_forgot_pin">هل نسيت رقم التعريف الشخصي؟ يؤدي مسح بيانات التطبيق إلى إعادة تعيينه. لا تتأثر الرسائل.</string>
+    <string name="app_lock_retry_biometrics">أعد محاولة فتح القفل البيومتري</string>
 </resources>

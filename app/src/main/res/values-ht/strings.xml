@@ -123,19 +123,13 @@
     <string name="app_lock_title">Mesaj yo fèmen</string>
     <string name="app_lock_subtitle">Antre PIN ou pou déblotché</string>
     <string name="app_lock_wrong_pin">Move PIN</string>
-    <string name="app_lock_unlock">Debloke</string>
-    <string name="app_lock_dialog_title">App lock</string>
     <string name="app_lock_set_hint">Chwazi yon PIN 4 chif</string>
     <string name="app_lock_confirm_hint">Repete PIN la</string>
     <string name="app_lock_disable_hint">Antre PIN aktyèl la pou fèmen</string>
     <string name="app_lock_pin_mismatch">PIN yo pa koresponn</string>
-    <string name="app_lock_pin_length">PIN dwe gen 4 chif</string>
-    <string name="app_lock_enable">Limen</string>
-    <string name="app_lock_disable">Fèmen</string>
-    <string name="app_lock_biometrics">Debloke ak byometrik</string>
     <string name="app_lock_use_pin">Sèvi ak PIN</string>
     <string name="app_lock_change_pin">Chanje PIN</string>
-    <string name="app_lock_current_hint">PIN aktyèl la</string>
+    <string name="app_lock_current_hint">Antre PIN aktyèl la</string>
     <string name="settings_app_lock_biometrics">Byometrik</string>
     <string name="settings_app_lock_biometrics_summary">Debloke ak anprent oswa figi</string>
     <string name="notification_hidden_title">Nouvo mesaj</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Yon sèl fwa, pa gen kont</string>
     <string name="email_failed">Pa t \'kapab louvri aplikasyon an imel</string>
     <string name="website_failed">Pa t \'kapab louvri lyen an</string>
+    <string name="app_lock_key_delete">Efase dènye chif la</string>
+    <string name="app_lock_dots_state">%1$d sou %2$d chif</string>
+    <string name="app_lock_setup_next">Next</string>
+    <string name="app_lock_too_many_attempts">Twòp tantativ. Eseye ankò nan %1$d s</string>
+    <string name="settings_forgot_pin">Ou bliye PIN la? Netwaye done app a reset li. Mesaj yo pa afekte.</string>
+    <string name="app_lock_retry_biometrics">Reesye debloke byometrik</string>
 </resources>

@@ -123,19 +123,13 @@
     <string name="app_lock_title">Τα μηνύματα είναι κλειδωμένα</string>
     <string name="app_lock_subtitle">Εισαγάγετε το PIN σας για ξεκλείδωμα</string>
     <string name="app_lock_wrong_pin">Λάθος PIN</string>
-    <string name="app_lock_unlock">Ξεκλειδώνω</string>
-    <string name="app_lock_dialog_title">Κλείδωμα εφαρμογής</string>
     <string name="app_lock_set_hint">Επιλέξτε ένα 4ψήφιο PIN</string>
     <string name="app_lock_confirm_hint">Επαναλάβετε το PIN</string>
     <string name="app_lock_disable_hint">Εισαγάγετε το τρέχον PIN για απενεργοποίηση</string>
     <string name="app_lock_pin_mismatch">Τα PIN δεν ταιριάζουν</string>
-    <string name="app_lock_pin_length">Το PIN πρέπει να είναι 4 ψηφία</string>
-    <string name="app_lock_enable">Ανάβω</string>
-    <string name="app_lock_disable">Κλείνω</string>
-    <string name="app_lock_biometrics">Ξεκλείδωμα με βιομετρικά στοιχεία</string>
     <string name="app_lock_use_pin">Χρησιμοποιήστε το PIN</string>
     <string name="app_lock_change_pin">Αλλαγή PIN</string>
-    <string name="app_lock_current_hint">Τρέχον PIN</string>
+    <string name="app_lock_current_hint">Εισαγάγετε το τρέχον PIN</string>
     <string name="settings_app_lock_biometrics">Βιομετρική</string>
     <string name="settings_app_lock_biometrics_summary">Ξεκλείδωμα με δακτυλικό αποτύπωμα ή πρόσωπο</string>
     <string name="notification_hidden_title">Νέο μήνυμα</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Εφάπαξ, χωρίς λογαριασμό</string>
     <string name="email_failed">Δεν ήταν δυνατό το άνοιγμα της εφαρμογής ηλεκτρονικού ταχυδρομείου</string>
     <string name="website_failed">Δεν ήταν δυνατό το άνοιγμα του συνδέσμου</string>
+    <string name="app_lock_key_delete">Διαγράψτε το τελευταίο ψηφίο</string>
+    <string name="app_lock_dots_state">%1$d από %2$d ψηφία</string>
+    <string name="app_lock_setup_next">Επόμενος</string>
+    <string name="app_lock_too_many_attempts">Πάρα πολλές προσπάθειες. Δοκιμάστε ξανά σε %1$d δευτ</string>
+    <string name="settings_forgot_pin">Ξεχάσατε το PIN; Η εκκαθάριση των δεδομένων της εφαρμογής επαναφέρει. Τα μηνύματα δεν επηρεάζονται.</string>
+    <string name="app_lock_retry_biometrics">Δοκιμάστε ξανά το βιομετρικό ξεκλείδωμα</string>
 </resources>

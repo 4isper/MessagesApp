@@ -123,19 +123,13 @@
     <string name="app_lock_title">Ruacni̱ ca kɛ gäk</string>
     <string name="app_lock_subtitle">Gɔ̱ri PIN du kɛ ɣöö biɛ kulɛ lëp</string>
     <string name="app_lock_wrong_pin">PIN mi̱ jiääk</string>
-    <string name="app_lock_unlock">Käp thokdɛ</string>
-    <string name="app_lock_dialog_title">App lock</string>
     <string name="app_lock_set_hint">Kuɛn PIN mi̱ tekɛ di̱jitni̱ da̱ŋ ŋuaan</string>
     <string name="app_lock_confirm_hint">Luɔc PIN</string>
     <string name="app_lock_disable_hint">Gɔ̱ri PIN in thia̱k kɛ ɣöö ba kulɛ woc</string>
     <string name="app_lock_pin_mismatch">PINni̱ /ci̱kɛ päär</string>
-    <string name="app_lock_pin_length">PIN bɛ yi̱k tekɛ di̱jitni̱ da̱ŋ ŋuaan</string>
-    <string name="app_lock_enable">Turn on</string>
-    <string name="app_lock_disable">Cuɔ̱ŋ</string>
-    <string name="app_lock_biometrics">Käpdɛ raar kɛ baömetrikni̱</string>
     <string name="app_lock_use_pin">La̱tdɛ PIN</string>
     <string name="app_lock_change_pin">Gɛri PIN</string>
-    <string name="app_lock_current_hint">PIN in thia̱k</string>
+    <string name="app_lock_current_hint">Gɔ̱ri PIN in thia̱k</string>
     <string name="settings_app_lock_biometrics">Baömetrikni̱</string>
     <string name="settings_app_lock_biometrics_summary">Kämni jɛ piny kɛ yiɛt kiɛ nhiam</string>
     <string name="notification_hidden_title">Ruac mi̱ pay ben</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Gua̱th kɛl, thiɛlɛ kuak</string>
     <string name="email_failed">/Ka̱n app i-meel lɛp</string>
     <string name="website_failed">/Ka̱n link lɛp</string>
+    <string name="app_lock_key_delete">Delete di̱jit in jɔak</string>
+    <string name="app_lock_dots_state">%1$d kä %2$d di̱jitni̱</string>
+    <string name="app_lock_setup_next">Min dɔŋ</string>
+    <string name="app_lock_too_many_attempts">Kä ɣɔ̱ndɛ ɛlɔ̱ŋ. Ɣɔ̱nɛ ɛ nyɔk rɛy %1$d s</string>
+    <string name="settings_forgot_pin">Ci̱ PIN ɛmɔ pa̱l ruëëc? Mi̱ ci̱ data app ɛmɔ woc bɛ jɛ nyɔk kɛ lätni̱. Messages /ca kɛ gɛr.</string>
+    <string name="app_lock_retry_biometrics">Ɣɔ̱nɛ baömetrik kɛ lëp</string>
 </resources>

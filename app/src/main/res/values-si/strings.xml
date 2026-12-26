@@ -123,19 +123,13 @@
     <string name="app_lock_title">පණිවිඩ අගුලු දමා ඇත</string>
     <string name="app_lock_subtitle">අගුලු හැරීමට ඔබගේ PIN ඇතුලත් කරන්න</string>
     <string name="app_lock_wrong_pin">වැරදි PIN අංකය</string>
-    <string name="app_lock_unlock">අගුළු හරින්න</string>
-    <string name="app_lock_dialog_title">යෙදුම් අගුල</string>
     <string name="app_lock_set_hint">ඉලක්කම් 4ක PIN එකක් තෝරන්න</string>
     <string name="app_lock_confirm_hint">PIN එක නැවත කරන්න</string>
     <string name="app_lock_disable_hint">අක්‍රිය කිරීමට වත්මන් PIN ඇතුලත් කරන්න</string>
     <string name="app_lock_pin_mismatch">PIN නොගැලපේ</string>
-    <string name="app_lock_pin_length">PIN අංකය ඉලක්කම් 4ක් විය යුතුය</string>
-    <string name="app_lock_enable">ක්රියාත්මක කරන්න</string>
-    <string name="app_lock_disable">නිවා දමන්න</string>
-    <string name="app_lock_biometrics">ජෛවමිතික සමඟ අගුළු හරින්න</string>
     <string name="app_lock_use_pin">PIN භාවිතා කරන්න</string>
     <string name="app_lock_change_pin">PIN වෙනස් කරන්න</string>
-    <string name="app_lock_current_hint">වත්මන් PIN අංකය</string>
+    <string name="app_lock_current_hint">වත්මන් PIN අංකය ඇතුළත් කරන්න</string>
     <string name="settings_app_lock_biometrics">ජෛවමිතික</string>
     <string name="settings_app_lock_biometrics_summary">ඇඟිලි සලකුණ හෝ මුහුණ සමඟ අගුලු හරින්න</string>
     <string name="notification_hidden_title">නව පණිවිඩයක්</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">එක් වරක්, ගිණුමක් නැත</string>
     <string name="email_failed">ඊමේල් යෙදුම විවෘත කිරීමට නොහැකි විය</string>
     <string name="website_failed">සබැඳිය විවෘත කිරීමට නොහැකි විය</string>
+    <string name="app_lock_key_delete">අවසාන ඉලක්කම් මකන්න</string>
+    <string name="app_lock_dots_state">ඉලක්කම් %2$d න් %1$d</string>
+    <string name="app_lock_setup_next">ඊළඟ</string>
+    <string name="app_lock_too_many_attempts">බොහෝ උත්සාහයන්. තත්පර %1$d කින් නැවත උත්සාහ කරන්න</string>
+    <string name="settings_forgot_pin">PIN එක අමතකද? යෙදුමේ දත්ත ඉවත් කිරීමෙන් එය නැවත සකසයි. පණිවිඩවලට බලපෑමක් නැත.</string>
+    <string name="app_lock_retry_biometrics">ජෛවමිතික අගුලු හැරීම නැවත උත්සාහ කරන්න</string>
 </resources>

@@ -123,19 +123,13 @@
     <string name="app_lock_title">Հաղորդագրությունները կողպված են</string>
     <string name="app_lock_subtitle">Մուտքագրեք ձեր PIN կոդը ապակողպելու համար</string>
     <string name="app_lock_wrong_pin">Սխալ PIN կոդը</string>
-    <string name="app_lock_unlock">Ապակողպել</string>
-    <string name="app_lock_dialog_title">Հավելվածի կողպեք</string>
     <string name="app_lock_set_hint">Ընտրեք 4 նիշանոց PIN</string>
     <string name="app_lock_confirm_hint">Կրկնեք PIN-ը</string>
     <string name="app_lock_disable_hint">Անջատելու համար մուտքագրեք ընթացիկ PIN կոդը</string>
     <string name="app_lock_pin_mismatch">PIN-ները չեն համընկնում</string>
-    <string name="app_lock_pin_length">PIN կոդը պետք է լինի 4 նիշ</string>
-    <string name="app_lock_enable">Միացնել</string>
-    <string name="app_lock_disable">Անջատեք</string>
-    <string name="app_lock_biometrics">Բացեք կենսաչափական տվյալների միջոցով</string>
     <string name="app_lock_use_pin">Օգտագործեք PIN կոդը</string>
     <string name="app_lock_change_pin">Փոխել PIN-ը</string>
-    <string name="app_lock_current_hint">Ընթացիկ PIN կոդը</string>
+    <string name="app_lock_current_hint">Մուտքագրեք ընթացիկ PIN-ը</string>
     <string name="settings_app_lock_biometrics">Կենսաչափություն</string>
     <string name="settings_app_lock_biometrics_summary">Ապակողպեք մատնահետքով կամ դեմքով</string>
     <string name="notification_hidden_title">Նոր հաղորդագրություն</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Մեկանգամյա, առանց հաշիվ</string>
     <string name="email_failed">Չհաջողվեց բացել էլփոստի հավելվածը</string>
     <string name="website_failed">Չհաջողվեց բացել հղումը</string>
+    <string name="app_lock_key_delete">Ջնջել վերջին թվանշանը</string>
+    <string name="app_lock_dots_state">%1$d %2$d թվանշաններից</string>
+    <string name="app_lock_setup_next">Հաջորդը</string>
+    <string name="app_lock_too_many_attempts">Չափազանց շատ փորձեր: Նորից փորձեք %1$d վրկ-ից</string>
+    <string name="settings_forgot_pin">Մոռացե՞լ եք PIN-ը: Հավելվածի տվյալները ջնջելով՝ այն կվերականգնվի: Հաղորդագրությունները չեն ազդում:</string>
+    <string name="app_lock_retry_biometrics">Կրկին փորձեք կենսաչափական ապակողպումը</string>
 </resources>

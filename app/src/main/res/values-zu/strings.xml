@@ -123,19 +123,13 @@
     <string name="app_lock_title">Imilayezo ikhiyiwe</string>
     <string name="app_lock_subtitle">Faka i-PIN yakho ukuze uvule</string>
     <string name="app_lock_wrong_pin">Iphinikhodi engalungile</string>
-    <string name="app_lock_unlock">Vula</string>
-    <string name="app_lock_dialog_title">Ukhiye wohlelo lokusebenza</string>
     <string name="app_lock_set_hint">Khetha iphinikhodi enamadijithi angu-4</string>
     <string name="app_lock_confirm_hint">Phinda iphinikhodi</string>
     <string name="app_lock_disable_hint">Faka iphinikhodi yamanje ukuze uvale</string>
     <string name="app_lock_pin_mismatch">Ama-PIN awafani</string>
-    <string name="app_lock_pin_length">Iphinikhodi kufanele ibe amadijithi angu-4</string>
-    <string name="app_lock_enable">Vula</string>
-    <string name="app_lock_disable">Vala</string>
-    <string name="app_lock_biometrics">Vula nge-biometrics</string>
     <string name="app_lock_use_pin">Sebenzisa i-PIN</string>
     <string name="app_lock_change_pin">Shintsha iphinikhodi</string>
-    <string name="app_lock_current_hint">Iphinikhodi yamanje</string>
+    <string name="app_lock_current_hint">Faka i-PIN yamanje</string>
     <string name="settings_app_lock_biometrics">I-Biometrics</string>
     <string name="settings_app_lock_biometrics_summary">Vula ngezigxivizo zeminwe noma ubuso</string>
     <string name="notification_hidden_title">Umlayezo omusha</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Kanye, ayikho i-akhawunti</string>
     <string name="email_failed">Ayikwazanga ukuvula uhlelo lokusebenza lwe-imeyili</string>
     <string name="website_failed">Ayikwazanga ukuvula isixhumanisi</string>
+    <string name="app_lock_key_delete">Susa idijithi yokugcina</string>
+    <string name="app_lock_dots_state">%1$d kwezingu-%2$d amadijithi</string>
+    <string name="app_lock_setup_next">Olandelayo</string>
+    <string name="app_lock_too_many_attempts">Imizamo eminingi kakhulu. Zama futhi ngemuva kwe-%1$d s</string>
+    <string name="settings_forgot_pin">Ukhohlwe i-PIN? Ukusula idatha yohlelo lokusebenza kuyisetha kabusha. Imilayezo ayithinteki.</string>
+    <string name="app_lock_retry_biometrics">Zama futhi ukuvula i-biometric</string>
 </resources>

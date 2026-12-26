@@ -123,19 +123,13 @@
     <string name="app_lock_title">Sandes ko lock akana</string>
     <string name="app_lock_subtitle">Unlock lạgit te̱ amak’ PIN ol me̱</string>
     <string name="app_lock_wrong_pin">Bhul PIN</string>
-    <string name="app_lock_unlock">Talk jhić me̱</string>
-    <string name="app_lock_dialog_title">App lock</string>
     <string name="app_lock_set_hint">ḍijiṭ PIN bachao me̱</string>
     <string name="app_lock_confirm_hint">PIN do̠ho̠e me̠</string>
     <string name="app_lock_disable_hint">Bond lạgit̕ nit̕ak̕ PIN ol me</string>
     <string name="app_lock_pin_mismatch">PIN ko do̠ baṅ mit́ akana</string>
-    <string name="app_lock_pin_length">PIN do 4 digit huyuk\' ma</string>
-    <string name="app_lock_enable">Cạlu me̱</string>
-    <string name="app_lock_disable">Bond me̱</string>
-    <string name="app_lock_biometrics">Bayometrik sãote lock jhić me</string>
     <string name="app_lock_use_pin">PIN bebọhar me̱</string>
     <string name="app_lock_change_pin">PIN bodol me̱</string>
-    <string name="app_lock_current_hint">Nitya PIN</string>
+    <string name="app_lock_current_hint">Nit̕ reak̕ PIN kạmi me</string>
     <string name="settings_app_lock_biometrics">Bayometriks</string>
     <string name="settings_app_lock_biometrics_summary">Kaṭaḱ reaḱ cinhạ se muṭhạn te unlock me</string>
     <string name="notification_hidden_title">Nawa sombad</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Mit̕ dhao, hisạb do̠ baṅ</string>
     <string name="email_failed">Email app baṅ jhić daṛeaḱa</string>
     <string name="website_failed">Link baṅ jhić daṛeaḱa</string>
+    <string name="app_lock_key_delete">Mucạt̕ ḍijit do̠ delete me</string>
+    <string name="app_lock_dots_state">%2$d ḍạrko reak̕ %1$d</string>
+    <string name="app_lock_setup_next">Do̱sar</string>
+    <string name="app_lock_too_many_attempts">Adi gan kurumutu. %1$d s re arhõ kurumuṭu me</string>
+    <string name="settings_forgot_pin">PIN hiṛiń akana? App reak̕ data clear kate ona do̠ reset hoyok̕ kana. Message ko do̠ baṅ ạḍi jạruṛa.</string>
+    <string name="app_lock_retry_biometrics">Bayometrik unlok reak’ arhõ̱ kurumuṭu me̱</string>
 </resources>

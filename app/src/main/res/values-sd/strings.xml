@@ -123,19 +123,13 @@
     <string name="app_lock_title">نياپا بند ٿيل آهن</string>
     <string name="app_lock_subtitle">ان لاڪ ڪرڻ لاءِ پنھنجو PIN داخل ڪريو</string>
     <string name="app_lock_wrong_pin">غلط PIN</string>
-    <string name="app_lock_unlock">لاڪ</string>
-    <string name="app_lock_dialog_title">ايپ لاڪ</string>
     <string name="app_lock_set_hint">4 عددي پن چونڊيو</string>
     <string name="app_lock_confirm_hint">پن کي ورجايو</string>
     <string name="app_lock_disable_hint">بند ڪرڻ لاءِ موجوده پن داخل ڪريو</string>
     <string name="app_lock_pin_mismatch">PIN نه ملندا آهن</string>
-    <string name="app_lock_pin_length">PIN 4 انگن جو هجڻ گهرجي</string>
-    <string name="app_lock_enable">هلايو</string>
-    <string name="app_lock_disable">بند ڪريو</string>
-    <string name="app_lock_biometrics">بايوميٽرڪس سان کوليو</string>
     <string name="app_lock_use_pin">استعمال ڪريو PIN</string>
     <string name="app_lock_change_pin">PIN تبديل ڪريو</string>
-    <string name="app_lock_current_hint">موجوده پن</string>
+    <string name="app_lock_current_hint">موجوده PIN داخل ڪريو</string>
     <string name="settings_app_lock_biometrics">بايوميٽرڪس</string>
     <string name="settings_app_lock_biometrics_summary">فنگر پرنٽ يا منهن سان کوليو</string>
     <string name="notification_hidden_title">نئون پيغام</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">هڪ دفعي، ڪوبه حساب ڪتاب</string>
     <string name="email_failed">اي ميل ايپ کولي نه سگھي</string>
     <string name="website_failed">لنڪ کولي نه سگهيو</string>
+    <string name="app_lock_key_delete">آخري عدد ختم ڪريو</string>
+    <string name="app_lock_dots_state">%1$d مان %2$d عدد</string>
+    <string name="app_lock_setup_next">اڳيان</string>
+    <string name="app_lock_too_many_attempts">تمام گهڻيون ڪوششون. %1$d ۾ ٻيهر ڪوشش ڪريو</string>
+    <string name="settings_forgot_pin">PIN وساريو؟ ايپ جي ڊيٽا کي صاف ڪرڻ ان کي ري سيٽ ڪري ٿو. پيغام متاثر نه آهن.</string>
+    <string name="app_lock_retry_biometrics">ٻيهر ڪوشش ڪريو بايوميٽرڪ انلاڪ</string>
 </resources>

@@ -123,19 +123,13 @@
     <string name="app_lock_title">Ba message me kangama</string>
     <string name="app_lock_subtitle">Sonika PIN na nge sambu na kukangula</string>
     <string name="app_lock_wrong_pin">PIN ya mbi</string>
-    <string name="app_lock_unlock">Kangula</string>
-    <string name="app_lock_dialog_title">Kukanga application</string>
     <string name="app_lock_set_hint">Pona PIN ya ntalu 4</string>
     <string name="app_lock_confirm_hint">Vutula PIN</string>
     <string name="app_lock_disable_hint">Sonika PIN ya sesepi sambu na kufwa</string>
     <string name="app_lock_pin_mismatch">Ba PIN ke wakana ve</string>
-    <string name="app_lock_pin_length">PIN fwete vanda ti ntalu 4</string>
-    <string name="app_lock_enable">Kangula</string>
-    <string name="app_lock_disable">Katula</string>
-    <string name="app_lock_biometrics">Kangula ti biométrique</string>
     <string name="app_lock_use_pin">Sadila PIN</string>
     <string name="app_lock_change_pin">Soba PIN</string>
-    <string name="app_lock_current_hint">PIN ya sesepi</string>
+    <string name="app_lock_current_hint">Sonika PIN ya sesepi</string>
     <string name="settings_app_lock_biometrics">Biometrie</string>
     <string name="settings_app_lock_biometrics_summary">Kangula ti bidimbu ya musapi to luse</string>
     <string name="notification_hidden_title">Nsangu ya mpa</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Mbala mosi, ata konti mosi ve</string>
     <string name="email_failed">Kulendaka ve kukangula application ya e-mail</string>
     <string name="website_failed">Kulendaka ve kukangula lien</string>
+    <string name="app_lock_key_delete">Kufwa ntalu ya nsuka</string>
+    <string name="app_lock_dots_state">%1$d ya %2$d ntalu</string>
+    <string name="app_lock_setup_next">Ya me landa</string>
+    <string name="app_lock_too_many_attempts">Bametode mingi kibeni. Meka diaka na %1$d s</string>
+    <string name="settings_forgot_pin">Nge me vila PIN? Kukatula bansangu ya application ke vutulaka yo diaka. Ba nsangu ke vandaka ve ti bupusi.</string>
+    <string name="app_lock_retry_biometrics">Meka diaka kukangula biométrique</string>
 </resources>

@@ -123,19 +123,13 @@
     <string name="app_lock_title">Eb’ li esil tz’aptz’ookeb’ .</string>
     <string name="app_lock_subtitle">K’e laa PIN re xteeb’al .</string>
     <string name="app_lock_wrong_pin">PIN moko us ta</string>
-    <string name="app_lock_unlock">Xteeb’al</string>
-    <string name="app_lock_dialog_title">Xtz\'apb\'al li aplicación</string>
     <string name="app_lock_set_hint">Sik’ ru jun li PIN 4 chi ajl .</string>
     <string name="app_lock_confirm_hint">Ka’suti li PIN .</string>
     <string name="app_lock_disable_hint">K’e li PIN anajwan re xsachb’al .</string>
     <string name="app_lock_pin_mismatch">Ebʼ li PIN inkʼaʼ nekeʼxkʼam ribʼ</string>
-    <string name="app_lock_pin_length">Li PIN tento naq wanq 4 chi ajl .</string>
-    <string name="app_lock_enable">Xk’eeb’al chi k’anjelak</string>
-    <string name="app_lock_disable">Xchupb\'al</string>
-    <string name="app_lock_biometrics">Xteeb’al rik’in li biometría .</string>
     <string name="app_lock_use_pin">Oksi li PIN</string>
     <string name="app_lock_change_pin">Jal li PIN</string>
-    <string name="app_lock_current_hint">Li PIN re li hoonal</string>
+    <string name="app_lock_current_hint">K’e li PIN li wank anajwan .</string>
     <string name="settings_app_lock_biometrics">Biometría</string>
     <string name="settings_app_lock_biometrics_summary">Xteeb’al rik’in li xhuhil li ruq’ malaj li ru .</string>
     <string name="notification_hidden_title">Ak’ esil</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Jun sut, maak’a’ xk’ulub’ .</string>
     <string name="email_failed">Ink\'a\' kiru xteeb\'al li aplicación re li correo electrónico</string>
     <string name="website_failed">Ink\'a\' kiru xteeb\'al li link</string>
+    <string name="app_lock_key_delete">Xsachb’al li roso’jik ajl .</string>
+    <string name="app_lock_dots_state">%1$d re li %2$d ajl</string>
+    <string name="app_lock_setup_next">Jalan</string>
+    <string name="app_lock_too_many_attempts">K’a’jo’ xk’ihal li xyalb’al. Yal wi’chik sa’ %1$d s .</string>
+    <string name="settings_forgot_pin">Ma xsach sa’ eech’ool li PIN? Xch’ajb’al li resilal li app naxk’e wi’chik chi k’anjelak. Ink’a’ neke’xk’ul li esil.</string>
+    <string name="app_lock_retry_biometrics">Yal wi’chik li biométrico re xjachb’al ru .</string>
 </resources>

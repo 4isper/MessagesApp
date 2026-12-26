@@ -123,19 +123,13 @@
     <string name="app_lock_title">ਸੁਨੇਹੇ ਲਾਕ ਹਨ</string>
     <string name="app_lock_subtitle">ਅਨਲੌਕ ਕਰਨ ਲਈ ਆਪਣਾ ਪਿੰਨ ਦਾਖਲ ਕਰੋ</string>
     <string name="app_lock_wrong_pin">ਗਲਤ ਪਿੰਨ</string>
-    <string name="app_lock_unlock">ਅਨਲੌਕ ਕਰੋ</string>
-    <string name="app_lock_dialog_title">ਐਪ ਲੌਕ</string>
     <string name="app_lock_set_hint">ਇੱਕ 4-ਅੰਕਾਂ ਵਾਲਾ ਪਿੰਨ ਚੁਣੋ</string>
     <string name="app_lock_confirm_hint">ਪਿੰਨ ਨੂੰ ਦੁਹਰਾਓ</string>
     <string name="app_lock_disable_hint">ਬੰਦ ਕਰਨ ਲਈ ਮੌਜੂਦਾ ਪਿੰਨ ਦਾਖਲ ਕਰੋ</string>
     <string name="app_lock_pin_mismatch">ਪਿੰਨ ਮੇਲ ਨਹੀਂ ਖਾਂਦੇ</string>
-    <string name="app_lock_pin_length">ਪਿੰਨ 4 ਅੰਕਾਂ ਦਾ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ</string>
-    <string name="app_lock_enable">ਚਾਲੂ ਕਰੋ</string>
-    <string name="app_lock_disable">ਬੰਦ ਕਰ ਦਿਓ</string>
-    <string name="app_lock_biometrics">ਬਾਇਓਮੈਟ੍ਰਿਕਸ ਨਾਲ ਅਨਲੌਕ ਕਰੋ</string>
     <string name="app_lock_use_pin">ਪਿੰਨ ਦੀ ਵਰਤੋਂ ਕਰੋ</string>
     <string name="app_lock_change_pin">ਪਿੰਨ ਬਦਲੋ</string>
-    <string name="app_lock_current_hint">ਮੌਜੂਦਾ ਪਿੰਨ</string>
+    <string name="app_lock_current_hint">ਮੌਜੂਦਾ ਪਿੰਨ ਦਾਖਲ ਕਰੋ</string>
     <string name="settings_app_lock_biometrics">ਬਾਇਓਮੈਟ੍ਰਿਕਸ</string>
     <string name="settings_app_lock_biometrics_summary">ਫਿੰਗਰਪ੍ਰਿੰਟ ਜਾਂ ਚਿਹਰੇ ਨਾਲ ਅਨਲੌਕ ਕਰੋ</string>
     <string name="notification_hidden_title">ਨਵਾਂ ਸੁਨੇਹਾ</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">ਇੱਕ ਵਾਰ, ਕੋਈ ਖਾਤਾ ਨਹੀਂ</string>
     <string name="email_failed">ਈਮੇਲ ਐਪ ਨੂੰ ਖੋਲ੍ਹਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ</string>
     <string name="website_failed">ਲਿੰਕ ਖੋਲ੍ਹਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ</string>
+    <string name="app_lock_key_delete">ਆਖਰੀ ਅੰਕ ਮਿਟਾਓ</string>
+    <string name="app_lock_dots_state">%2$d ਅੰਕਾਂ ਵਿੱਚੋਂ %1$d</string>
+    <string name="app_lock_setup_next">ਅਗਲਾ</string>
+    <string name="app_lock_too_many_attempts">ਬਹੁਤ ਸਾਰੀਆਂ ਕੋਸ਼ਿਸ਼ਾਂ। %1$d ਵਿੱਚ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ</string>
+    <string name="settings_forgot_pin">ਪਿੰਨ ਭੁੱਲ ਗਏ ਹੋ? ਐਪ ਦੇ ਡੇਟਾ ਨੂੰ ਸਾਫ਼ ਕਰਨ ਨਾਲ ਇਹ ਰੀਸੈੱਟ ਹੋ ਜਾਂਦਾ ਹੈ। ਸੁਨੇਹੇ ਪ੍ਰਭਾਵਿਤ ਨਹੀਂ ਹੁੰਦੇ।</string>
+    <string name="app_lock_retry_biometrics">ਬਾਇਓਮੈਟ੍ਰਿਕ ਅਨਲੌਕ ਦੀ ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ</string>
 </resources>

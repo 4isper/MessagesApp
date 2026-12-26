@@ -123,19 +123,13 @@
     <string name="app_lock_title">Mensahenan ta tranka</string>
     <string name="app_lock_subtitle">Introdusí bo PIN pa desblokea</string>
     <string name="app_lock_wrong_pin">PIN robes</string>
-    <string name="app_lock_unlock">Desblokea</string>
-    <string name="app_lock_dialog_title">Blokeo di app</string>
     <string name="app_lock_set_hint">Skohe un PIN di 4 sifra</string>
     <string name="app_lock_confirm_hint">Ripití e PIN</string>
     <string name="app_lock_disable_hint">Introdusí PIN aktual pa desaktivá</string>
     <string name="app_lock_pin_mismatch">PINnan no ta kuadra</string>
-    <string name="app_lock_pin_length">PIN mester ta 4 sifra</string>
-    <string name="app_lock_enable">Sende</string>
-    <string name="app_lock_disable">Apagá</string>
-    <string name="app_lock_biometrics">Habri ku biometria</string>
     <string name="app_lock_use_pin">Usa PIN</string>
     <string name="app_lock_change_pin">Kambia PIN</string>
-    <string name="app_lock_current_hint">PIN aktual</string>
+    <string name="app_lock_current_hint">Introdusí e PIN aktual</string>
     <string name="settings_app_lock_biometrics">Biometria</string>
     <string name="settings_app_lock_biometrics_summary">Desblokea ku marka di dede òf kara</string>
     <string name="notification_hidden_title">Mensahe nobo</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Un biaha, sin kuenta</string>
     <string name="email_failed">No por a habri e app di email</string>
     <string name="website_failed">No por a habri e link</string>
+    <string name="app_lock_key_delete">Elimina e último sifra</string>
+    <string name="app_lock_dots_state">%1$d di %2$d sifra</string>
+    <string name="app_lock_setup_next">Siguiente</string>
+    <string name="app_lock_too_many_attempts">Demasiado intento. Purba atrobe den %1$d s</string>
+    <string name="settings_forgot_pin">Bo a lubidá e PIN? Limpiando e datonan di e app ta reset esaki. Mensahenan no ta wòrdu afektá.</string>
+    <string name="app_lock_retry_biometrics">Purba desblokeo biométriko di nobo</string>
 </resources>

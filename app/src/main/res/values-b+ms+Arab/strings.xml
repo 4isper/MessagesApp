@@ -123,19 +123,13 @@
     <string name="app_lock_title">ميسيج دكونچي</string>
     <string name="app_lock_subtitle">ماسوقكن ڤين اندا اونتوق ممبوك كونچي</string>
     <string name="app_lock_wrong_pin">ڤين يڠ ساله</string>
-    <string name="app_lock_unlock">بوك كونچي</string>
-    <string name="app_lock_dialog_title">كونچي اڤليكسي</string>
     <string name="app_lock_set_hint">ڤيليه ڤين 4 ديڬيت</string>
     <string name="app_lock_confirm_hint">اولڠي ڤين</string>
     <string name="app_lock_disable_hint">ماسوقكن ڤين سكارڠ اونتوق مماتيكن</string>
     <string name="app_lock_pin_mismatch">ڤين تيدق سسواي</string>
-    <string name="app_lock_pin_length">ڤين هاروس 4 ديڬيت</string>
-    <string name="app_lock_enable">هيدوڤكن</string>
-    <string name="app_lock_disable">ماتيكن</string>
-    <string name="app_lock_biometrics">بوك كونچي دڠن بيوميتريك</string>
     <string name="app_lock_use_pin">ڬوناكن ڤين</string>
     <string name="app_lock_change_pin">توكر ڤين</string>
-    <string name="app_lock_current_hint">ڤي سكارڠ</string>
+    <string name="app_lock_current_hint">ماسوقكن ڤي سكارڠ</string>
     <string name="settings_app_lock_biometrics">بيوميتريك</string>
     <string name="settings_app_lock_biometrics_summary">بوك كونچي دڠن چڤ جاري اتاو موك</string>
     <string name="notification_hidden_title">ميسيج بارو</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">ساتو كالي، تياد اكاءون</string>
     <string name="email_failed">تيدق داڤت ممبوك اڤليكسي اي-ميل</string>
     <string name="website_failed">تيدق داڤت ممبوك ڤاءوتن</string>
+    <string name="app_lock_key_delete">ڤادمكن ديڬيت تراخير</string>
+    <string name="app_lock_dots_state">%1$d دري %2$d ديڬيت</string>
+    <string name="app_lock_setup_next">ستروسڽ</string>
+    <string name="app_lock_too_many_attempts">ترلالو باڽق ڤرچوبأن. چوبا لاڬي دالم %1$d s</string>
+    <string name="settings_forgot_pin">لوڤا ڤي؟ ممبرسيهكن داتا اڤليكسي اكن مڠمباليكنڽ. ميسيج تيدق ترججس.</string>
+    <string name="app_lock_retry_biometrics">چوبا سمولا بوك كونچي بيوميتريك</string>
 </resources>

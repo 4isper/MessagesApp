@@ -123,19 +123,13 @@
     <string name="app_lock_title">Ennaan ko rej lock</string>
     <string name="app_lock_subtitle">Kōlla PIN eo am ñan kōtlok</string>
     <string name="app_lock_wrong_pin">PIN eo ebōd</string>
-    <string name="app_lock_unlock">Kōpeḷḷọk</string>
-    <string name="app_lock_dialog_title">App lock</string>
     <string name="app_lock_set_hint">Kālet juon PIN 4-digit</string>
     <string name="app_lock_confirm_hint">Bar kōmmane PIN eo</string>
     <string name="app_lock_disable_hint">Likūt PIN eo kiiō n̄an kōjem̧ļo̧ke</string>
     <string name="app_lock_pin_mismatch">PIN ko rejjab errā</string>
-    <string name="app_lock_pin_length">PIN eo ej aikuj in 4 oran</string>
-    <string name="app_lock_enable">Kōjerbal</string>
-    <string name="app_lock_disable">Kōjemlok</string>
-    <string name="app_lock_biometrics">Kōpeļļo̧k kōn biometrics</string>
     <string name="app_lock_use_pin">Kōjerbal PIN</string>
     <string name="app_lock_change_pin">Ukōt PIN</string>
-    <string name="app_lock_current_hint">PIN eo kiō</string>
+    <string name="app_lock_current_hint">Kōllaajrake PIN eo kiiō</string>
     <string name="settings_app_lock_biometrics">Biometrics</string>
     <string name="settings_app_lock_biometrics_summary">Kōpeļļo̧k kōn m̧ōttan pein ak mejān</string>
     <string name="notification_hidden_title">Ennaan eo ekãl</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Juon-ien, ejelok akaun</string>
     <string name="email_failed">Ejelok maroñ in kōpeļļo k email app eo</string>
     <string name="website_failed">Ejjab maroñ in kōpeļļo k link eo</string>
+    <string name="app_lock_key_delete">Jolok dijit eo eliktata</string>
+    <string name="app_lock_dots_state">%1$d in %2$d digit ko</string>
+    <string name="app_lock_setup_next">Bar juon</string>
+    <string name="app_lock_too_many_attempts">Elap an kar kajeoñ. Bar kajeoñ ilo %1$d s</string>
+    <string name="settings_forgot_pin">Kwar meloklok ke PIN eo? Kōmman bwe en jako data ko an app eo ej bar kōmmane. Ennaan ko rejjab jelet.</string>
+    <string name="app_lock_retry_biometrics">Bar kajeoñ in kōtlok biometric</string>
 </resources>

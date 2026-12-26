@@ -123,19 +123,13 @@
     <string name="app_lock_title">ꯃꯦꯁꯦꯖꯁꯤꯡ ꯂꯣꯛ ꯇꯧꯏ꯫</string>
     <string name="app_lock_subtitle">ꯑꯅꯂꯣꯛ ꯇꯧꯅꯕꯥ ꯅꯍꯥꯛꯀꯤ PIN ꯑꯗꯨ ꯑꯦꯟꯇꯔ ꯇꯧꯔꯣ꯫</string>
     <string name="app_lock_wrong_pin">ꯑꯔꯥꯅꯕꯥ ꯄꯤꯟ꯫</string>
-    <string name="app_lock_unlock">ꯑꯅꯂꯣꯛ ꯇꯧꯕꯥ꯫</string>
-    <string name="app_lock_dialog_title">ꯑꯦꯞ ꯂꯣꯛ ꯇꯧꯕꯥ꯫</string>
     <string name="app_lock_set_hint">ꯗꯤꯖꯤꯠ 4ꯒꯤ PIN ꯑꯃꯥ ꯈꯜꯂꯨ꯫</string>
     <string name="app_lock_confirm_hint">ꯄꯤꯟ ꯑꯗꯨ ꯍꯟꯖꯤꯟ ꯍꯟꯖꯤꯟ ꯇꯧ꯫</string>
     <string name="app_lock_disable_hint">ꯑꯣꯐ ꯇꯧꯅꯕꯥ ꯍꯧꯖꯤꯛꯀꯤ PIN ꯑꯗꯨ ꯑꯦꯟꯇꯔ ꯇꯧꯔꯣ꯫</string>
     <string name="app_lock_pin_mismatch">ꯄꯤꯅꯁꯤꯡ ꯑꯁꯤ ꯃꯥꯟꯅꯗꯦ꯫</string>
-    <string name="app_lock_pin_length">PIN ꯑꯁꯤ ꯗꯤꯖꯤꯠ 4 ꯑꯣꯏꯒꯗꯕꯅꯤ꯫</string>
-    <string name="app_lock_enable">ꯑꯣꯟ ꯇꯧꯔꯣ꯫</string>
-    <string name="app_lock_disable">ꯑꯣꯐ ꯇꯧꯔꯣ꯫</string>
-    <string name="app_lock_biometrics">ꯕꯥꯏꯑꯣꯃꯦꯠꯔꯤꯀꯁꯤꯡꯒꯥ ꯂꯣꯌꯅꯅꯥ ꯑꯅꯂꯣꯛ ꯇꯧꯕꯥ꯫</string>
     <string name="app_lock_use_pin">PIN ꯁꯤꯖꯤꯟꯅꯧ꯫</string>
     <string name="app_lock_change_pin">PIN ꯍꯣꯡꯗꯣꯀꯄꯥ꯫</string>
-    <string name="app_lock_current_hint">ꯍꯧꯖꯤꯛ ꯂꯩꯔꯤꯕꯥ ꯄꯤ.ꯑꯦꯟ</string>
+    <string name="app_lock_current_hint">ꯍꯧꯖꯤꯛ ꯂꯩꯔꯤꯕꯥ PIN ꯑꯗꯨ ꯑꯦꯟꯇꯔ ꯇꯧꯔꯣ꯫</string>
     <string name="settings_app_lock_biometrics">ꯕꯥꯏꯑꯣꯃꯦꯠꯔꯤꯛ ꯑꯣꯏꯕꯥ꯫</string>
     <string name="settings_app_lock_biometrics_summary">ꯐꯤꯉ꯭ꯒꯔ ꯄ꯭ꯔꯤꯟꯇ ꯅꯠꯠꯔꯒꯥ ꯐꯦꯁꯀꯥ ꯂꯣꯌꯅꯅꯥ ꯑꯅꯂꯣꯛ ꯇꯧ꯫</string>
     <string name="notification_hidden_title">ꯑꯅꯧꯕꯥ ꯄꯥꯎꯖꯦꯜ꯫</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">ꯋꯥꯟ-ꯇꯥꯏꯝ, ꯑꯦꯀꯥꯎꯟꯇ ꯑꯃꯠꯇꯥ ꯂꯩꯇꯦ꯫</string>
     <string name="email_failed">ꯏꯃꯦꯜ ꯑꯦꯞ ꯍꯥꯡꯗꯣꯀꯄꯥ ꯉꯃꯈꯤꯗꯦ꯫</string>
     <string name="website_failed">ꯂꯤꯉ꯭ꯛ ꯑꯁꯤ ꯍꯥꯡꯗꯣꯀꯄꯥ ꯉꯃꯈꯤꯗꯦ꯫</string>
+    <string name="app_lock_key_delete">ꯑꯔꯣꯏꯕꯥ ꯗꯤꯖꯤꯠ ꯑꯗꯨ ꯃꯨꯠꯊꯠꯂꯨ꯫</string>
+    <string name="app_lock_dots_state">%2$d ꯗꯤꯖꯤꯠꯁꯤꯡꯒꯤ %1$d</string>
+    <string name="app_lock_setup_next">ꯃꯊꯪ</string>
+    <string name="app_lock_too_many_attempts">ꯍꯣꯠꯅꯕꯥ ꯀꯌꯥ ꯑꯃꯥ꯫ %1$d s ꯗꯥ ꯑꯃꯨꯛ ꯍꯟꯅꯥ ꯍꯣꯠꯅꯧ</string>
+    <string name="settings_forgot_pin">ꯄꯤꯟ ꯀꯥꯑꯣꯊꯣꯀꯈ꯭ꯔꯦ? ꯑꯦꯄꯀꯤ ꯗꯦꯇꯥ ꯀ꯭ꯂꯤꯌꯔ ꯇꯧꯕꯅꯥ ꯃꯁꯤ ꯔꯤꯁꯦꯠ ꯇꯧꯏ꯫ ꯃꯦꯁꯦꯖꯁꯤꯡꯗꯥ ꯑꯀꯥꯌꯕꯥ ꯄꯤꯗꯦ꯫</string>
+    <string name="app_lock_retry_biometrics">ꯕꯥꯏꯑꯣꯃꯦꯠꯔꯤꯛ ꯑꯅꯂꯣꯛ ꯑꯃꯨꯛ ꯍꯟꯅꯥ ꯍꯣꯠꯅꯧ꯫</string>
 </resources>

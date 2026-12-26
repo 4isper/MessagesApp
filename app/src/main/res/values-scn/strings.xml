@@ -123,19 +123,13 @@
     <string name="app_lock_title">Li missaggi sunnu chiusi</string>
     <string name="app_lock_subtitle">Diggìri lu PIN pi sbluccari</string>
     <string name="app_lock_wrong_pin">PIN sbagghiatu</string>
-    <string name="app_lock_unlock">Sblocca</string>
-    <string name="app_lock_dialog_title">Bloccu di l\'app</string>
     <string name="app_lock_set_hint">Scegghi nu PIN a 4 cifri</string>
     <string name="app_lock_confirm_hint">Ripeti lu PIN</string>
     <string name="app_lock_disable_hint">Diggìri lu PIN attuali pi spènniri</string>
     <string name="app_lock_pin_mismatch">Li PIN nun currispùnninu</string>
-    <string name="app_lock_pin_length">Lu PIN havi a èssiri di 4 cifri</string>
-    <string name="app_lock_enable">Accendi</string>
-    <string name="app_lock_disable">Spegni</string>
-    <string name="app_lock_biometrics">Sblocca cu la biumitrìa</string>
     <string name="app_lock_use_pin">Usa lu PIN</string>
     <string name="app_lock_change_pin">Cancia PIN</string>
-    <string name="app_lock_current_hint">PIN attuali</string>
+    <string name="app_lock_current_hint">Diggìri lu PIN attuali</string>
     <string name="settings_app_lock_biometrics">Biumitrìa</string>
     <string name="settings_app_lock_biometrics_summary">Sblocca cu l\'impronta o la facci</string>
     <string name="notification_hidden_title">Missaggiu novu</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Na vota, senza cuntu</string>
     <string name="email_failed">Nun potti apriri l\'app email</string>
     <string name="website_failed">Nun potti grapiri lu liami</string>
+    <string name="app_lock_key_delete">Cancilla l\'ùrtima cifra</string>
+    <string name="app_lock_dots_state">%1$d di cifri %2$d</string>
+    <string name="app_lock_setup_next">Pròssimu</string>
+    <string name="app_lock_too_many_attempts">Troppi tintativi. Pruva n\'autra vota nta %1$d s</string>
+    <string name="settings_forgot_pin">Scurdàsti lu PIN? Cancillari li dati di l\'app lu riinizzia. Li messaggi non sunu nfruenzati.</string>
+    <string name="app_lock_retry_biometrics">Riprova lu sbloccu biumètricu</string>
 </resources>

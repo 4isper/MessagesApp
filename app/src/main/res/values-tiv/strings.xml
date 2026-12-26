@@ -123,19 +123,13 @@
     <string name="app_lock_title">Mba tindin a loho .</string>
     <string name="app_lock_subtitle">Nyôr a PIN wou sha er u bugh yô .</string>
     <string name="app_lock_wrong_pin">PIN u shami ga</string>
-    <string name="app_lock_unlock">Bugh</string>
-    <string name="app_lock_dialog_title">App u eren tom</string>
     <string name="app_lock_set_hint">Tsua PIN u a lu a ajiir 4 la .</string>
     <string name="app_lock_confirm_hint">Hide nger PIN la .</string>
     <string name="app_lock_disable_hint">Nyôr a PIN u hegen ne sha er u wua yô.</string>
     <string name="app_lock_pin_mismatch">PINs mba kwagh môm ga .</string>
-    <string name="app_lock_pin_length">Gba u PIN una lu a ajiir 4</string>
-    <string name="app_lock_enable">Bugh sha</string>
-    <string name="app_lock_disable">Cir</string>
-    <string name="app_lock_biometrics">Bugh sha u eren tom a biometrics</string>
     <string name="app_lock_use_pin">U er tom a PIN .</string>
     <string name="app_lock_change_pin">Gema PIN</string>
-    <string name="app_lock_current_hint">PIN u hegen ne</string>
+    <string name="app_lock_current_hint">Nyôr a PIN u u lu a mi la .</string>
     <string name="settings_app_lock_biometrics">Akaa a ken iyol</string>
     <string name="settings_app_lock_biometrics_summary">Bugh sha ikyav i uwegh shin ishigh .</string>
     <string name="notification_hidden_title">Loho u he</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Kwa môm, akaa a eren ga .</string>
     <string name="email_failed">M kera fatyo u bughun app u email la ga.</string>
     <string name="website_failed">M fatyo u bughun link la ga</string>
+    <string name="app_lock_key_delete">Delete namba u masetyô la</string>
+    <string name="app_lock_dots_state">%1$d u %2$d u iyenge i</string>
+    <string name="app_lock_setup_next">Ugeen</string>
+    <string name="app_lock_too_many_attempts">Ka i nôngo kwagh kpishi. Hide nôngo ken %1$d s .</string>
+    <string name="settings_forgot_pin">U hungur PIN la kpa? U sôron akaa a ken app la ka a hide a sôr kwagh la. Mbamlumun mba sha kwagh ne mba a inja ga.</string>
+    <string name="app_lock_retry_biometrics">Hide nôngo u bughun biometric</string>
 </resources>

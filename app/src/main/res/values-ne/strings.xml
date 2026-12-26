@@ -123,19 +123,13 @@
     <string name="app_lock_title">सन्देशहरू बन्द छन्</string>
     <string name="app_lock_subtitle">अनलक गर्न आफ्नो PIN प्रविष्ट गर्नुहोस्</string>
     <string name="app_lock_wrong_pin">गलत PIN</string>
-    <string name="app_lock_unlock">अनलक गर्नुहोस्</string>
-    <string name="app_lock_dialog_title">एप लक</string>
     <string name="app_lock_set_hint">४-अङ्कको PIN छान्नुहोस्</string>
     <string name="app_lock_confirm_hint">PIN दोहोर्याउनुहोस्</string>
     <string name="app_lock_disable_hint">बन्द गर्न हालको PIN प्रविष्ट गर्नुहोस्</string>
     <string name="app_lock_pin_mismatch">PIN मिल्दैनन्</string>
-    <string name="app_lock_pin_length">PIN अनिवार्य रूपमा 4 अंकको हुनुपर्छ</string>
-    <string name="app_lock_enable">खोल्नुहोस्</string>
-    <string name="app_lock_disable">बन्द गर्नुहोस्</string>
-    <string name="app_lock_biometrics">बायोमेट्रिक्सको साथ अनलक गर्नुहोस्</string>
     <string name="app_lock_use_pin">PIN प्रयोग गर्नुहोस्</string>
     <string name="app_lock_change_pin">PIN परिवर्तन गर्नुहोस्</string>
-    <string name="app_lock_current_hint">हालको PIN</string>
+    <string name="app_lock_current_hint">हालको PIN प्रविष्ट गर्नुहोस्</string>
     <string name="settings_app_lock_biometrics">बायोमेट्रिक्स</string>
     <string name="settings_app_lock_biometrics_summary">फिंगरप्रिन्ट वा अनुहारको साथ अनलक गर्नुहोस्</string>
     <string name="notification_hidden_title">नयाँ सन्देश</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">एक पटक, कुनै खाता छैन</string>
     <string name="email_failed">इमेल एप खोल्न सकिएन</string>
     <string name="website_failed">लिङ्क खोल्न सकिएन</string>
+    <string name="app_lock_key_delete">अन्तिम अंक मेटाउनुहोस्</string>
+    <string name="app_lock_dots_state">%2$d अंकहरू मध्ये %1$d</string>
+    <string name="app_lock_setup_next">अर्को</string>
+    <string name="app_lock_too_many_attempts">धेरै प्रयासहरू। %1$d s मा फेरि प्रयास गर्नुहोस्</string>
+    <string name="settings_forgot_pin">PIN बिर्सनुभयो? एपको डाटा खाली गर्नाले यसलाई रिसेट गर्छ। सन्देशहरू प्रभावित छैनन्।</string>
+    <string name="app_lock_retry_biometrics">बायोमेट्रिक अनलक पुन: प्रयास गर्नुहोस्</string>
 </resources>

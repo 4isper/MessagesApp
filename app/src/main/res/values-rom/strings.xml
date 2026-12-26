@@ -123,19 +123,13 @@
     <string name="app_lock_title">Le mesaźură si phanle</string>
     <string name="app_lock_subtitle">Thov tiro PIN te putares</string>
     <string name="app_lock_wrong_pin">Na-laćho PIN</string>
-    <string name="app_lock_unlock">Putar</string>
-    <string name="app_lock_dialog_title">Phandipe e aplikacienqo</string>
     <string name="app_lock_set_hint">Alosar jekh 4-cifrenqo PIN</string>
     <string name="app_lock_confirm_hint">Keren palem o PIN</string>
     <string name="app_lock_disable_hint">Thov o akanutno PIN te phandel pes</string>
     <string name="app_lock_pin_mismatch">PIN-ură na malaven pen</string>
-    <string name="app_lock_pin_length">PIN trubul te avel 4 cifre</string>
-    <string name="app_lock_enable">Putar</string>
-    <string name="app_lock_disable">Te phandel pes</string>
-    <string name="app_lock_biometrics">Putar e biometrikane</string>
     <string name="app_lock_use_pin">Ker buti e PIN-esa</string>
     <string name="app_lock_change_pin">Paruv o PIN</string>
-    <string name="app_lock_current_hint">Akanutno PIN</string>
+    <string name="app_lock_current_hint">Thov o akanutno PIN</string>
     <string name="settings_app_lock_biometrics">Biometria</string>
     <string name="settings_app_lock_biometrics_summary">Putar o phanglipe e vastesa vaj e mujesa</string>
     <string name="notification_hidden_title">Nevo mesažo</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Jekhvar, bi kontàktosqo</string>
     <string name="email_failed">Nashti te putrav e e-mail app</string>
     <string name="website_failed">Nashti te putrav o phanglipe</string>
+    <string name="app_lock_key_delete">Xasar o paluno gin</string>
+    <string name="app_lock_dots_state">%1$d katar %2$d cifre</string>
+    <string name="app_lock_setup_next">Palutno</string>
+    <string name="app_lock_too_many_attempts">But zumavimata. Zumav pale anθ-o %1$d s</string>
+    <string name="settings_forgot_pin">Bisterdan o PIN? Te ćhives e data e app-esqe, resetisarel la. Le mesaźură na si afektisarde.</string>
+    <string name="app_lock_retry_biometrics">Probisar pale o biometrikano putaripen</string>
 </resources>

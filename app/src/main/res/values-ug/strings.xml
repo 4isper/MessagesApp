@@ -123,19 +123,13 @@
     <string name="app_lock_title">ئۇچۇرلار قۇلۇپلاندى</string>
     <string name="app_lock_subtitle">قۇلۇپ ئېچىش ئۈچۈن PIN نى كىرگۈزۈڭ</string>
     <string name="app_lock_wrong_pin">خاتا PIN</string>
-    <string name="app_lock_unlock">قۇلۇپ ئېچىش</string>
-    <string name="app_lock_dialog_title">ئەپ قۇلۇپ</string>
     <string name="app_lock_set_hint">4 خانىلىق PIN نى تاللاڭ</string>
     <string name="app_lock_confirm_hint">PIN نى تەكرارلاڭ</string>
     <string name="app_lock_disable_hint">تاقاش ئۈچۈن نۆۋەتتىكى PIN نى كىرگۈزۈڭ</string>
     <string name="app_lock_pin_mismatch">PIN ماس كەلمەيدۇ</string>
-    <string name="app_lock_pin_length">PIN چوقۇم 4 خانىلىق سان بولۇشى كېرەك</string>
-    <string name="app_lock_enable">قوزغىتىڭ</string>
-    <string name="app_lock_disable">تاقاش</string>
-    <string name="app_lock_biometrics">بىئولوگىيەلىك ئۆلچەم بىلەن ئېچىڭ</string>
     <string name="app_lock_use_pin">PIN نى ئىشلىتىڭ</string>
     <string name="app_lock_change_pin">PIN نى ئۆزگەرتىڭ</string>
-    <string name="app_lock_current_hint">نۆۋەتتىكى PIN</string>
+    <string name="app_lock_current_hint">نۆۋەتتىكى PIN نى كىرگۈزۈڭ</string>
     <string name="settings_app_lock_biometrics">Biometrics</string>
     <string name="settings_app_lock_biometrics_summary">بارماق ئىزى ياكى يۈز بىلەن ئېچىڭ</string>
     <string name="notification_hidden_title">يېڭى ئۇچۇر</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">بىر قېتىم ، ھېسابات يوق</string>
     <string name="email_failed">ئېلېكترونلۇق خەت ئەپىنى ئاچالمىدى</string>
     <string name="website_failed">ئۇلىنىشنى ئاچالمىدى</string>
+    <string name="app_lock_key_delete">ئاخىرقى رەقەمنى ئۆچۈرۈڭ</string>
+    <string name="app_lock_dots_state">%1$d نىڭ%2$d خانىسى</string>
+    <string name="app_lock_setup_next">كېيىنكى</string>
+    <string name="app_lock_too_many_attempts">بەك كۆپ ئۇرۇنۇش. %1$d s نى قايتا سىناڭ</string>
+    <string name="settings_forgot_pin">PIN نى ئۇنتۇپ قالدىڭىزمۇ؟ ئەپنىڭ سانلىق مەلۇماتلىرىنى تازىلاش ئۇنى ئەسلىگە كەلتۈرىدۇ. ئۇچۇرلار تەسىرگە ئۇچرىمايدۇ.</string>
+    <string name="app_lock_retry_biometrics">بىئولوگىيەلىك قۇلۇپنى قايتا سىناڭ</string>
 </resources>

@@ -123,19 +123,13 @@
     <string name="app_lock_title">Mesajlar kilidlənib</string>
     <string name="app_lock_subtitle">Kilidi açmaq üçün PİN kodu daxil edin</string>
     <string name="app_lock_wrong_pin">Yanlış PIN</string>
-    <string name="app_lock_unlock">Kilidi aç</string>
-    <string name="app_lock_dialog_title">Proqram kilidi</string>
     <string name="app_lock_set_hint">4 rəqəmli PİN kodu seçin</string>
     <string name="app_lock_confirm_hint">PİN kodu təkrarlayın</string>
     <string name="app_lock_disable_hint">Söndürmək üçün cari PIN kodu daxil edin</string>
     <string name="app_lock_pin_mismatch">PIN-lər uyğun gəlmir</string>
-    <string name="app_lock_pin_length">PIN kod 4 rəqəmli olmalıdır</string>
-    <string name="app_lock_enable">Yandırın</string>
-    <string name="app_lock_disable">Söndürün</string>
-    <string name="app_lock_biometrics">Biometrika ilə kilidini açın</string>
     <string name="app_lock_use_pin">PIN kodu istifadə edin</string>
     <string name="app_lock_change_pin">PİN kodu dəyişdirin</string>
-    <string name="app_lock_current_hint">Cari PIN</string>
+    <string name="app_lock_current_hint">Cari PİN kodu daxil edin</string>
     <string name="settings_app_lock_biometrics">Biometrika</string>
     <string name="settings_app_lock_biometrics_summary">Barmaq izi və ya üz ilə kilidi açın</string>
     <string name="notification_hidden_title">Yeni mesaj</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Birdəfəlik, hesab yoxdur</string>
     <string name="email_failed">E-poçt tətbiqini açmaq mümkün olmadı</string>
     <string name="website_failed">Linki açmaq mümkün olmadı</string>
+    <string name="app_lock_key_delete">Son rəqəmi silin</string>
+    <string name="app_lock_dots_state">%2$d rəqəmdən %1$d</string>
+    <string name="app_lock_setup_next">Sonrakı</string>
+    <string name="app_lock_too_many_attempts">Həddindən artıq cəhd. %1$d s sonra yenidən cəhd edin</string>
+    <string name="settings_forgot_pin">PİN kodu unutmusunuz? Proqramın məlumatlarının təmizlənməsi onu sıfırlayır. Mesajlar təsirlənmir.</string>
+    <string name="app_lock_retry_biometrics">Biometrik kilidi yenidən cəhd edin</string>
 </resources>

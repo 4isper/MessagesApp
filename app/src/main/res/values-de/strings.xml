@@ -123,19 +123,13 @@
     <string name="app_lock_title">Nachrichten sind gesperrt</string>
     <string name="app_lock_subtitle">Geben Sie zum Entsperren Ihre PIN ein</string>
     <string name="app_lock_wrong_pin">Falsche PIN</string>
-    <string name="app_lock_unlock">Entsperren</string>
-    <string name="app_lock_dialog_title">App-Sperre</string>
     <string name="app_lock_set_hint">Wählen Sie eine 4-stellige PIN</string>
     <string name="app_lock_confirm_hint">Wiederholen Sie die PIN</string>
     <string name="app_lock_disable_hint">Geben Sie zum Ausschalten die aktuelle PIN ein</string>
     <string name="app_lock_pin_mismatch">PINs stimmen nicht überein</string>
-    <string name="app_lock_pin_length">Die PIN muss 4-stellig sein</string>
-    <string name="app_lock_enable">Einschalten</string>
-    <string name="app_lock_disable">Ausschalten</string>
-    <string name="app_lock_biometrics">Mit Biometrie entsperren</string>
     <string name="app_lock_use_pin">PIN verwenden</string>
     <string name="app_lock_change_pin">PIN ändern</string>
-    <string name="app_lock_current_hint">Aktuelle PIN</string>
+    <string name="app_lock_current_hint">Geben Sie die aktuelle PIN ein</string>
     <string name="settings_app_lock_biometrics">Biometrie</string>
     <string name="settings_app_lock_biometrics_summary">Mit Fingerabdruck oder Gesicht entsperren</string>
     <string name="notification_hidden_title">Neue Nachricht</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Einmalig, kein Konto</string>
     <string name="email_failed">Die E-Mail-App konnte nicht geöffnet werden</string>
     <string name="website_failed">Der Link konnte nicht geöffnet werden</string>
+    <string name="app_lock_key_delete">Löschen Sie die letzte Ziffer</string>
+    <string name="app_lock_dots_state">%1$d von %2$d Ziffern</string>
+    <string name="app_lock_setup_next">Nächste</string>
+    <string name="app_lock_too_many_attempts">Zu viele Versuche. Versuchen Sie es in %1$d Sekunden erneut</string>
+    <string name="settings_forgot_pin">PIN vergessen? Durch das Löschen der Daten der App wird diese zurückgesetzt. Nachrichten sind nicht betroffen.</string>
+    <string name="app_lock_retry_biometrics">Versuchen Sie erneut, die biometrische Entsperrung durchzuführen</string>
 </resources>

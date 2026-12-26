@@ -123,19 +123,13 @@
     <string name="app_lock_title">Ua opanihia te mau poroi</string>
     <string name="app_lock_subtitle">A tomo i to outou PIN no te iriti</string>
     <string name="app_lock_wrong_pin">PIN hape</string>
-    <string name="app_lock_unlock">Tatara</string>
-    <string name="app_lock_dialog_title">Te mauhaa o te faanahoraa</string>
     <string name="app_lock_set_hint">Ma\'iti i te hoê PIN e 4 numera</string>
     <string name="app_lock_confirm_hint">A faahiti faahou i te PIN</string>
     <string name="app_lock_disable_hint">A tomo i te PIN i teie nei no te tape\'a</string>
     <string name="app_lock_pin_mismatch">Aita te mau PIN e au</string>
-    <string name="app_lock_pin_length">E ti\'a i te PIN ia 4 mati</string>
-    <string name="app_lock_enable">A faaueue</string>
-    <string name="app_lock_disable">A tape\'a</string>
-    <string name="app_lock_biometrics">Tatara na roto i te mau biometrics</string>
     <string name="app_lock_use_pin">A faaohipa i te PIN</string>
     <string name="app_lock_change_pin">Taui i te PIN</string>
-    <string name="app_lock_current_hint">PIN i teie nei</string>
+    <string name="app_lock_current_hint">A tomo i te PIN i teie nei</string>
     <string name="settings_app_lock_biometrics">Te mau hoho\'a</string>
     <string name="settings_app_lock_biometrics_summary">Tatara na roto i te hoho\'a rima e aore râ, te mata</string>
     <string name="notification_hidden_title">Poro\'i apî</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Hoê taime, aita e moni</string>
     <string name="email_failed">Aita i ti\'a ia iriti i te faanahoraa imeera</string>
     <string name="website_failed">Aita i ti\'a ia iriti i te hono</string>
+    <string name="app_lock_key_delete">Tamau i te numera hopea</string>
+    <string name="app_lock_dots_state">%1$d no te mau numera %2$d</string>
+    <string name="app_lock_setup_next">Hepohepo</string>
+    <string name="app_lock_too_many_attempts">E rave rahi roa te mau tamataraa. A tamata faahou i roto i te %1$d s</string>
+    <string name="settings_forgot_pin">Ua moe ia outou te PIN? E faaho\'i-faahou-hia te reira na roto i te tamâraa i te mau haamaramaramaraa o te faanahoraa. Aita te mau poro\'i e faainohia.</string>
+    <string name="app_lock_retry_biometrics">A tamata faahou i te iriti</string>
 </resources>

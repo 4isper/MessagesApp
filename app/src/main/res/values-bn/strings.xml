@@ -123,19 +123,13 @@
     <string name="app_lock_title">বার্তা লক করা আছে</string>
     <string name="app_lock_subtitle">আনলক করতে আপনার পিন লিখুন</string>
     <string name="app_lock_wrong_pin">ভুল পিন</string>
-    <string name="app_lock_unlock">আনলক</string>
-    <string name="app_lock_dialog_title">অ্যাপ লক</string>
     <string name="app_lock_set_hint">একটি 4-সংখ্যার পিন চয়ন করুন৷</string>
     <string name="app_lock_confirm_hint">পিনটি পুনরাবৃত্তি করুন</string>
     <string name="app_lock_disable_hint">বন্ধ করতে বর্তমান পিন লিখুন</string>
     <string name="app_lock_pin_mismatch">পিন মেলে না</string>
-    <string name="app_lock_pin_length">পিন অবশ্যই 4 সংখ্যার হতে হবে</string>
-    <string name="app_lock_enable">চালু করুন</string>
-    <string name="app_lock_disable">বন্ধ করুন</string>
-    <string name="app_lock_biometrics">বায়োমেট্রিক্স দিয়ে আনলক করুন</string>
     <string name="app_lock_use_pin">পিন ব্যবহার করুন</string>
     <string name="app_lock_change_pin">পিন পরিবর্তন করুন</string>
-    <string name="app_lock_current_hint">বর্তমান পিন</string>
+    <string name="app_lock_current_hint">বর্তমান পিন লিখুন</string>
     <string name="settings_app_lock_biometrics">বায়োমেট্রিক্স</string>
     <string name="settings_app_lock_biometrics_summary">আঙুলের ছাপ বা মুখ দিয়ে আনলক করুন</string>
     <string name="notification_hidden_title">নতুন বার্তা</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">এককালীন, কোনো হিসাব নেই</string>
     <string name="email_failed">ইমেল অ্যাপ খোলা যায়নি</string>
     <string name="website_failed">লিঙ্কটি খুলতে পারিনি</string>
+    <string name="app_lock_key_delete">শেষ অঙ্কটি মুছুন</string>
+    <string name="app_lock_dots_state">%2$d সংখ্যার মধ্যে %1$dটি</string>
+    <string name="app_lock_setup_next">পরবর্তী</string>
+    <string name="app_lock_too_many_attempts">অনেক চেষ্টা. %1$d সেকেন্ডের মধ্যে আবার চেষ্টা করুন</string>
+    <string name="settings_forgot_pin">পিন ভুলে গেছেন? অ্যাপের ডেটা সাফ করা এটি পুনরায় সেট করে। বার্তা প্রভাবিত হয় না.</string>
+    <string name="app_lock_retry_biometrics">বায়োমেট্রিক আনলক পুনরায় চেষ্টা করুন</string>
 </resources>

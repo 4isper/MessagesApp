@@ -123,19 +123,13 @@
     <string name="app_lock_title">សារត្រូវបានចាក់សោ</string>
     <string name="app_lock_subtitle">បញ្ចូលកូដ PIN របស់អ្នកដើម្បីដោះសោ</string>
     <string name="app_lock_wrong_pin">កូដ PIN ខុស</string>
-    <string name="app_lock_unlock">ដោះសោ</string>
-    <string name="app_lock_dialog_title">ចាក់សោកម្មវិធី</string>
     <string name="app_lock_set_hint">ជ្រើសរើសកូដ PIN 4 ខ្ទង់</string>
     <string name="app_lock_confirm_hint">ធ្វើកូដ PIN ម្តងទៀត</string>
     <string name="app_lock_disable_hint">បញ្ចូលកូដ PIN បច្ចុប្បន្នដើម្បីបិទ</string>
     <string name="app_lock_pin_mismatch">កូដ PIN មិនត្រូវគ្នាទេ។</string>
-    <string name="app_lock_pin_length">កូដ PIN ត្រូវតែមាន 4 ខ្ទង់</string>
-    <string name="app_lock_enable">បើក</string>
-    <string name="app_lock_disable">បិទ</string>
-    <string name="app_lock_biometrics">ដោះសោដោយប្រើជីវមាត្រ</string>
     <string name="app_lock_use_pin">ប្រើលេខសម្ងាត់</string>
     <string name="app_lock_change_pin">ផ្លាស់ប្តូរលេខសម្ងាត់</string>
-    <string name="app_lock_current_hint">លេខសម្ងាត់បច្ចុប្បន្ន</string>
+    <string name="app_lock_current_hint">បញ្ចូលកូដ PIN បច្ចុប្បន្ន</string>
     <string name="settings_app_lock_biometrics">ជីវមាត្រ</string>
     <string name="settings_app_lock_biometrics_summary">ដោះសោដោយប្រើស្នាមម្រាមដៃ ឬមុខ</string>
     <string name="notification_hidden_title">សារថ្មី។</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">មួយដង គ្មានគណនី</string>
     <string name="email_failed">មិនអាចបើកកម្មវិធីអ៊ីមែលបានទេ។</string>
     <string name="website_failed">មិនអាចបើកតំណបានទេ។</string>
+    <string name="app_lock_key_delete">លុបលេខចុងក្រោយ</string>
+    <string name="app_lock_dots_state">%1$d នៃ %2$d ខ្ទង់</string>
+    <string name="app_lock_setup_next">បន្ទាប់</string>
+    <string name="app_lock_too_many_attempts">ការព្យាយាមច្រើនពេក។ ព្យាយាមម្តងទៀតក្នុង %1$d s</string>
+    <string name="settings_forgot_pin">ភ្លេចលេខសម្ងាត់? ការសម្អាតទិន្នន័យរបស់កម្មវិធីកំណត់វាឡើងវិញ។ សារមិនត្រូវបានប៉ះពាល់ទេ។</string>
+    <string name="app_lock_retry_biometrics">ព្យាយាមដោះសោជីវមាត្រម្តងទៀត</string>
 </resources>

@@ -123,19 +123,13 @@
     <string name="app_lock_title">אַרטיקלען זענען פארשפארט</string>
     <string name="app_lock_subtitle">אַרייַן דיין PIN צו ופשליסן</string>
     <string name="app_lock_wrong_pin">פאַלש PIN</string>
-    <string name="app_lock_unlock">ופשליסן</string>
-    <string name="app_lock_dialog_title">אַפּ שלאָס</string>
     <string name="app_lock_set_hint">קלייַבן אַ 4-ציפֿער PIN</string>
     <string name="app_lock_confirm_hint">איבערחזרן די PIN</string>
     <string name="app_lock_disable_hint">אַרייַן די קראַנט PIN צו קער אַוועק</string>
     <string name="app_lock_pin_mismatch">PINס שטימען נישט</string>
-    <string name="app_lock_pin_length">PIN מוזן זיין 4 דידזשאַץ</string>
-    <string name="app_lock_enable">קער אויף</string>
-    <string name="app_lock_disable">קער אַוועק</string>
-    <string name="app_lock_biometrics">ופשליסן מיט ביאָמעטריק</string>
     <string name="app_lock_use_pin">ניצן PIN</string>
     <string name="app_lock_change_pin">טוישן די PIN</string>
-    <string name="app_lock_current_hint">קראַנט PIN</string>
+    <string name="app_lock_current_hint">אַרייַן די קראַנט PIN</string>
     <string name="settings_app_lock_biometrics">ביאָמעטריקס</string>
     <string name="settings_app_lock_biometrics_summary">ופשליסן מיט פינגערפּרינט אָדער פּנים</string>
     <string name="notification_hidden_title">נייַ אָנזאָג</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">איין מאָל, קיין חשבון</string>
     <string name="email_failed">קען נישט עפענען די E- בריוו אַפּ</string>
     <string name="website_failed">קען נישט עפענען דעם לינק</string>
+    <string name="app_lock_key_delete">ויסמעקן די לעצטע ציפֿער</string>
+    <string name="app_lock_dots_state">%1$d פון %2$d דידזשאַץ</string>
+    <string name="app_lock_setup_next">ווייַטער</string>
+    <string name="app_lock_too_many_attempts">צו פילע פרווון. פּרוּווט ווידער אין %1$d ס</string>
+    <string name="settings_forgot_pin">פארגעסן די PIN? קלירינג די אַפּ ס דאַטן ריסעץ עס. אַרטיקלען זענען נישט אַפעקטאַד.</string>
+    <string name="app_lock_retry_biometrics">פרובירט ווידער אַ ביאָמעטריק ופשליסן</string>
 </resources>

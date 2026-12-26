@@ -123,19 +123,13 @@
     <string name="app_lock_title">Meddelanden är låsta</string>
     <string name="app_lock_subtitle">Ange din PIN-kod för att låsa upp</string>
     <string name="app_lock_wrong_pin">Fel PIN-kod</string>
-    <string name="app_lock_unlock">Låsa upp</string>
-    <string name="app_lock_dialog_title">Applås</string>
     <string name="app_lock_set_hint">Välj en 4-siffrig PIN-kod</string>
     <string name="app_lock_confirm_hint">Upprepa PIN-koden</string>
     <string name="app_lock_disable_hint">Ange aktuell PIN-kod för att stänga av</string>
     <string name="app_lock_pin_mismatch">PIN-koderna matchar inte</string>
-    <string name="app_lock_pin_length">PIN-koden måste vara fyrasiffrig</string>
-    <string name="app_lock_enable">Sätta på</string>
-    <string name="app_lock_disable">Stänga av</string>
-    <string name="app_lock_biometrics">Lås upp med biometri</string>
     <string name="app_lock_use_pin">Använd PIN</string>
     <string name="app_lock_change_pin">Ändra PIN-kod</string>
-    <string name="app_lock_current_hint">Aktuell PIN-kod</string>
+    <string name="app_lock_current_hint">Ange den aktuella PIN-koden</string>
     <string name="settings_app_lock_biometrics">Biometri</string>
     <string name="settings_app_lock_biometrics_summary">Lås upp med fingeravtryck eller ansikte</string>
     <string name="notification_hidden_title">Nytt meddelande</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Engång, inget konto</string>
     <string name="email_failed">Det gick inte att öppna e-postappen</string>
     <string name="website_failed">Det gick inte att öppna länken</string>
+    <string name="app_lock_key_delete">Radera den sista siffran</string>
+    <string name="app_lock_dots_state">%1$d av %2$d siffror</string>
+    <string name="app_lock_setup_next">Nästa</string>
+    <string name="app_lock_too_many_attempts">För många försök. Försök igen om %1$d s</string>
+    <string name="settings_forgot_pin">Glömt PIN-koden? Om du rensar appens data återställs den. Meddelanden påverkas inte.</string>
+    <string name="app_lock_retry_biometrics">Försök med biometrisk upplåsning igen</string>
 </resources>

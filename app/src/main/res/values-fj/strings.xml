@@ -123,19 +123,13 @@
     <string name="app_lock_title">Sa lokataki na itukutuku</string>
     <string name="app_lock_subtitle">Vakacuruma na nomu PIN mo dolava</string>
     <string name="app_lock_wrong_pin">PIN cala</string>
-    <string name="app_lock_unlock">Dolava</string>
-    <string name="app_lock_dialog_title">Loka ni app</string>
     <string name="app_lock_set_hint">Digitaka e dua na PIN 4 na digidigi</string>
     <string name="app_lock_confirm_hint">Tokaruataka na PIN</string>
     <string name="app_lock_disable_hint">Vakacuruma na PIN ni gauna oqo me bokoci</string>
     <string name="app_lock_pin_mismatch">PIN sega ni veiganiti</string>
-    <string name="app_lock_pin_length">PIN e dodonu me 4 na digidigi</string>
-    <string name="app_lock_enable">Vukica</string>
-    <string name="app_lock_disable">Bokoca</string>
-    <string name="app_lock_biometrics">Dolava na veika bula</string>
     <string name="app_lock_use_pin">Vakayagataka na PIN</string>
     <string name="app_lock_change_pin">Veisautaka na PIN</string>
-    <string name="app_lock_current_hint">PIN ni gauna oqo</string>
+    <string name="app_lock_current_hint">Vakacuruma na PIN ni gauna oqo</string>
     <string name="settings_app_lock_biometrics">Biometriki</string>
     <string name="settings_app_lock_biometrics_summary">Dolava na ivakatakilakila ni iqaqalo se mata</string>
     <string name="notification_hidden_title">Tukutuku vou</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Dua ga na gauna, sega na akaude .</string>
     <string name="email_failed">Sega ni rawa ni dolava na app ni imeli</string>
     <string name="website_failed">Sega ni rawa ni dolava na isema</string>
+    <string name="app_lock_key_delete">Bokoca na iotioti ni digidigi</string>
+    <string name="app_lock_dots_state">%1$d ni %2$d digidigi</string>
+    <string name="app_lock_setup_next">Tarava</string>
+    <string name="app_lock_too_many_attempts">Sa rui levu na sasaga. Tovolea tale ena %1$d s .</string>
+    <string name="settings_forgot_pin">Guilecava na PIN? Na kena vakasavasavataki na itukutuku ni app e vakavoutaka tale. E sega ni vakaleqai na itukutuku.</string>
+    <string name="app_lock_retry_biometrics">Tovolea tale na dolavi ni biometric</string>
 </resources>

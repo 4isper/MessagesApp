@@ -123,19 +123,13 @@
     <string name="app_lock_title">Paasissutissat matuneqarput</string>
     <string name="app_lock_subtitle">PIN-it allaguk ammarniarlugu</string>
     <string name="app_lock_wrong_pin">PIN-i eqqunngilaq</string>
-    <string name="app_lock_unlock">Ammaasoq</string>
-    <string name="app_lock_dialog_title">App-imik lås</string>
     <string name="app_lock_set_hint">PIN-imik 4-cifrimik toqqaagit</string>
     <string name="app_lock_confirm_hint">PIN-imik taaguuteqarit</string>
     <string name="app_lock_disable_hint">PIN-i ullumikkut atuuttoq allaguk qaminniarlugu</string>
     <string name="app_lock_pin_mismatch">PIN-it naleqqutinngillat</string>
-    <string name="app_lock_pin_length">PIN 4-nik siffissaqartariaqarpoq</string>
-    <string name="app_lock_enable">Ikkukkit</string>
-    <string name="app_lock_disable">Qamillugu</string>
-    <string name="app_lock_biometrics">Biometrimik atorlugu ammaassineq</string>
     <string name="app_lock_use_pin">PIN atorlugu</string>
     <string name="app_lock_change_pin">PIN allanngortiguk</string>
-    <string name="app_lock_current_hint">Ullumikkut PIN</string>
+    <string name="app_lock_current_hint">PIN-i ullumikkut atuuttoq allaguk</string>
     <string name="settings_app_lock_biometrics">Biometrimik suliaqarneq</string>
     <string name="settings_app_lock_biometrics_summary">Fingerprint-imik imaluunniit ansig-imik ammassaaq</string>
     <string name="notification_hidden_title">Paasissutissaq nutaaq</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Ataasiaannarluni, kontoqanngilaq</string>
     <string name="email_failed">Email-app ammarsinnaanngilara</string>
     <string name="website_failed">Linki ammassinnaanngilara</string>
+    <string name="app_lock_key_delete">Sifri kingulleq piiaruk</string>
+    <string name="app_lock_dots_state">%1$d %2$d-mik cifrinik</string>
+    <string name="app_lock_setup_next">Tullia</string>
+    <string name="app_lock_too_many_attempts">Misilitsinnerit amerlasoorpassuit. %1$d s-imi misiliigit</string>
+    <string name="settings_forgot_pin">PIN-imik puigorpit? App-imi datanik piiaaneq nutartertarpaa. Paasissutissat sunniuteqanngillat.</string>
+    <string name="app_lock_retry_biometrics">Biometrimik ammaassineq misiliigit</string>
 </resources>

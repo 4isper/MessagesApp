@@ -698,6 +698,19 @@ private fun securityRows(
             )
         },
         SettingsRowSpec(
+            key = "forgot_pin",
+            title = stringResource(R.string.settings_forgot_pin),
+            testTag = "forgot_pin_note",
+            visible = lockEnabled,
+            searchable = false,
+        ) {
+            // Восстановления PIN нет: пользователь должен знать цену до блокировки.
+            SettingsNote(
+                text = stringResource(R.string.settings_forgot_pin),
+                modifier = Modifier.testTag("forgot_pin_note"),
+            )
+        },
+        SettingsRowSpec(
             key = "secure_window",
             title = stringResource(R.string.settings_secure_window_title),
             subtitle = stringResource(R.string.settings_secure_window_summary),

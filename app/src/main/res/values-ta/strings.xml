@@ -123,19 +123,13 @@
     <string name="app_lock_title">செய்திகள் பூட்டப்பட்டுள்ளன</string>
     <string name="app_lock_subtitle">திறக்க உங்கள் பின்னை உள்ளிடவும்</string>
     <string name="app_lock_wrong_pin">தவறான பின்</string>
-    <string name="app_lock_unlock">திறக்கவும்</string>
-    <string name="app_lock_dialog_title">பயன்பாட்டு பூட்டு</string>
     <string name="app_lock_set_hint">4 இலக்க பின்னைத் தேர்வு செய்யவும்</string>
     <string name="app_lock_confirm_hint">பின்னை மீண்டும் செய்யவும்</string>
     <string name="app_lock_disable_hint">முடக்க தற்போதைய பின்னை உள்ளிடவும்</string>
     <string name="app_lock_pin_mismatch">பின்கள் பொருந்தவில்லை</string>
-    <string name="app_lock_pin_length">பின் 4 இலக்கங்களாக இருக்க வேண்டும்</string>
-    <string name="app_lock_enable">இயக்கவும்</string>
-    <string name="app_lock_disable">அணைக்க</string>
-    <string name="app_lock_biometrics">பயோமெட்ரிக்ஸ் மூலம் திறக்கவும்</string>
     <string name="app_lock_use_pin">பின்னைப் பயன்படுத்தவும்</string>
     <string name="app_lock_change_pin">பின்னை மாற்றவும்</string>
-    <string name="app_lock_current_hint">தற்போதைய பின்</string>
+    <string name="app_lock_current_hint">தற்போதைய பின்னை உள்ளிடவும்</string>
     <string name="settings_app_lock_biometrics">பயோமெட்ரிக்ஸ்</string>
     <string name="settings_app_lock_biometrics_summary">கைரேகை அல்லது முகம் மூலம் திறக்கவும்</string>
     <string name="notification_hidden_title">புதிய செய்தி</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">ஒரு முறை, கணக்கு இல்லை</string>
     <string name="email_failed">மின்னஞ்சல் பயன்பாட்டைத் திறக்க முடியவில்லை</string>
     <string name="website_failed">இணைப்பைத் திறக்க முடியவில்லை</string>
+    <string name="app_lock_key_delete">கடைசி இலக்கத்தை நீக்கு</string>
+    <string name="app_lock_dots_state">%1$d இல் %2$d இலக்கங்கள்</string>
+    <string name="app_lock_setup_next">அடுத்து</string>
+    <string name="app_lock_too_many_attempts">பல முயற்சிகள். %1$d வினாடிகளில் மீண்டும் முயற்சிக்கவும்</string>
+    <string name="settings_forgot_pin">பின்னை மறந்துவிட்டீர்களா? பயன்பாட்டின் தரவை அழிப்பது அதை மீட்டமைக்கிறது. செய்திகள் பாதிக்கப்படாது.</string>
+    <string name="app_lock_retry_biometrics">பயோமெட்ரிக் அன்லாக்கை மீண்டும் முயற்சிக்கவும்</string>
 </resources>

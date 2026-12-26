@@ -123,19 +123,13 @@
     <string name="app_lock_title">Il-messaġġi huma msakkra</string>
     <string name="app_lock_subtitle">Daħħal il-PIN tiegħek biex tiftaħ</string>
     <string name="app_lock_wrong_pin">PIN żbaljat</string>
-    <string name="app_lock_unlock">Nisfruttaw</string>
-    <string name="app_lock_dialog_title">App lock</string>
     <string name="app_lock_set_hint">Agħżel PIN b\'4 ċifri</string>
     <string name="app_lock_confirm_hint">Irrepeti l-PIN</string>
     <string name="app_lock_disable_hint">Daħħal il-PIN attwali biex itfi</string>
     <string name="app_lock_pin_mismatch">PINs ma jaqblux</string>
-    <string name="app_lock_pin_length">Il-PIN għandu jkun ta\' 4 ċifri</string>
-    <string name="app_lock_enable">Ixgħel</string>
-    <string name="app_lock_disable">Itfi</string>
-    <string name="app_lock_biometrics">Nisfruttaw bil-bijometrika</string>
     <string name="app_lock_use_pin">Uża PIN</string>
     <string name="app_lock_change_pin">Ibdel il-PIN</string>
-    <string name="app_lock_current_hint">PIN kurrenti</string>
+    <string name="app_lock_current_hint">Daħħal il-PIN attwali</string>
     <string name="settings_app_lock_biometrics">Bijometrika</string>
     <string name="settings_app_lock_biometrics_summary">Nisfruttaw bil-marki tas-swaba\' jew bil-wiċċ</string>
     <string name="notification_hidden_title">Messaġġ ġdid</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Ta \'darba, l-ebda kont</string>
     <string name="email_failed">Ma setgħetx tiftaħ l-app tal-email</string>
     <string name="website_failed">Ma setgħetx tiftaħ il-link</string>
+    <string name="app_lock_key_delete">Ħassar l-aħħar ċifra</string>
+    <string name="app_lock_dots_state">%1$d minn %2$d ċifri</string>
+    <string name="app_lock_setup_next">Li jmiss</string>
+    <string name="app_lock_too_many_attempts">Wisq tentattivi. Erġa\' pprova f\'%1$d s</string>
+    <string name="settings_forgot_pin">Insejt il-PIN? L-ikklerjar tad-dejta tal-app jerġa\' jġibha. Il-messaġġi mhumiex affettwati.</string>
+    <string name="app_lock_retry_biometrics">Erġa\' pprova nisfrutta bijometrika</string>
 </resources>

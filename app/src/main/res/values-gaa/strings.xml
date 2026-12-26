@@ -123,19 +123,13 @@
     <string name="app_lock_title">Atswa shɛɛ saji lɛ</string>
     <string name="app_lock_subtitle">Ŋmaa o-PIN lɛ koni ogbele</string>
     <string name="app_lock_wrong_pin">PIN ni ejaaa</string>
-    <string name="app_lock_unlock">Gbelemɔ</string>
-    <string name="app_lock_dialog_title">App lɛ naa</string>
     <string name="app_lock_set_hint">Halamɔ PIN ni hiɛ yibɔi ejwɛ</string>
     <string name="app_lock_confirm_hint">Tĩi PIN lɛ mli ekoŋŋ</string>
     <string name="app_lock_disable_hint">Ŋmaa PIN ni yɔɔ amrɔ nɛɛ koni ogbe</string>
     <string name="app_lock_pin_mismatch">PINs lɛ kɛ amɛhe kpaaa gbee</string>
-    <string name="app_lock_pin_length">Esa akɛ PIN lɛ afee yibɔi ejwɛ</string>
-    <string name="app_lock_enable">Suumɔ</string>
-    <string name="app_lock_disable">Gbemɔ</string>
-    <string name="app_lock_biometrics">Gbelemɔ kɛ biometrik</string>
     <string name="app_lock_use_pin">Kɛ PIN atsu nii</string>
     <string name="app_lock_change_pin">Tsakemɔ PIN</string>
-    <string name="app_lock_current_hint">PIN ni yɔɔ amrɔ nɛɛ</string>
+    <string name="app_lock_current_hint">Ŋmaa PIN ni yɔɔ amrɔ nɛɛ</string>
     <string name="settings_app_lock_biometrics">Biɔmɛtriks</string>
     <string name="settings_app_lock_biometrics_summary">Gbelemɔ kɛ nine okadi loo hiɛ</string>
     <string name="notification_hidden_title">Shɛɛ sane hee</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Be kome, akɔntaabuu ko bɛ</string>
     <string name="email_failed">Enyɛɛɛ egbele email app lɛ</string>
     <string name="website_failed">Enyɛɛɛ egbele link lɛ</string>
+    <string name="app_lock_key_delete">Gbalamɔ naagbee yibɔ lɛ</string>
+    <string name="app_lock_dots_state">%1$d kɛjɛ %2$d yibɔi</string>
+    <string name="app_lock_setup_next">Tsa nɔ</string>
+    <string name="app_lock_too_many_attempts">Mɔdɛŋbɔɔi babaoo tsɔ. Kaa ekoŋŋ yɛ %1$d s mli</string>
+    <string name="settings_forgot_pin">Ohiɛ kpa PIN lɛ nɔ? Kɛ́ ojie app lɛ mli saji lɛ, ehaa ebaa ekoŋŋ. Shɛɛ saji lɛ bɛ he sɛɛ.</string>
+    <string name="app_lock_retry_biometrics">Kaa biometrik gbelemɔ ekoŋŋ</string>
 </resources>

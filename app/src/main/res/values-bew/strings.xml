@@ -123,19 +123,13 @@
     <string name="app_lock_title">Pesan dikunci</string>
     <string name="app_lock_subtitle">Masukin PIN lu buat buka kunci</string>
     <string name="app_lock_wrong_pin">PIN yang salah</string>
-    <string name="app_lock_unlock">Buka kunci</string>
-    <string name="app_lock_dialog_title">Kunci aplikasi</string>
     <string name="app_lock_set_hint">Pilih PIN 4 digit</string>
     <string name="app_lock_confirm_hint">Ulangin PINnye</string>
     <string name="app_lock_disable_hint">Masukin PIN sekarang buat matiin</string>
     <string name="app_lock_pin_mismatch">PIN kagak cocok</string>
-    <string name="app_lock_pin_length">PIN harus 4 digit</string>
-    <string name="app_lock_enable">Nyalain</string>
-    <string name="app_lock_disable">Matiin</string>
-    <string name="app_lock_biometrics">Buka kunci dengan biometrik</string>
     <string name="app_lock_use_pin">Pake PIN</string>
     <string name="app_lock_change_pin">Ganti PIN</string>
-    <string name="app_lock_current_hint">PIN yang sekarang</string>
+    <string name="app_lock_current_hint">Masukin PIN yang sekarang</string>
     <string name="settings_app_lock_biometrics">Biometrik</string>
     <string name="settings_app_lock_biometrics_summary">Buka kunci pake sidik jari atau muka</string>
     <string name="notification_hidden_title">Pesan baru</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Sekali, kagak ada akun</string>
     <string name="email_failed">Kagak bisa buka aplikasi email</string>
     <string name="website_failed">Kagak bisa buka tautannye</string>
+    <string name="app_lock_key_delete">Hapus angka terakhir</string>
+    <string name="app_lock_dots_state">%1$d dari %2$d angka</string>
+    <string name="app_lock_setup_next">Berikutnye</string>
+    <string name="app_lock_too_many_attempts">Banyak banget usaha. Coba lagi di %1$d s</string>
+    <string name="settings_forgot_pin">Lupa PINnye? Bersihin data aplikasi bakalan nge-reset. Pesan kagak terpengaruh.</string>
+    <string name="app_lock_retry_biometrics">Coba lagi buka kunci biometrik</string>
 </resources>

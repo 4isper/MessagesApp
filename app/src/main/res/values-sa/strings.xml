@@ -123,19 +123,13 @@
     <string name="app_lock_title">सन्देशाः ताडिताः भवन्ति</string>
     <string name="app_lock_subtitle">अनलॉक् कर्तुं स्वस्य PIN प्रविष्टं कुर्वन्तु</string>
     <string name="app_lock_wrong_pin">गलत पिन</string>
-    <string name="app_lock_unlock">अनलॉक</string>
-    <string name="app_lock_dialog_title">एप्लिकेशन ताला</string>
     <string name="app_lock_set_hint">४ अङ्कीयं पिन चिनुत</string>
     <string name="app_lock_confirm_hint">पिन पुनः पुनः कुर्वन्तु</string>
     <string name="app_lock_disable_hint">अवरम्भं कर्तुं वर्तमानपिन् प्रविष्टं कुर्वन्तु</string>
     <string name="app_lock_pin_mismatch">पिनः न मेलन्ति</string>
-    <string name="app_lock_pin_length">पिन ४ अङ्काः भवितुमर्हन्ति</string>
-    <string name="app_lock_enable">चालू कुर्वन्तु</string>
-    <string name="app_lock_disable">निष्क्रियं कुर्वन्तु</string>
-    <string name="app_lock_biometrics">बायोमेट्रिक्स इत्यनेन सह अनलॉक् कुर्वन्तु</string>
     <string name="app_lock_use_pin">पिनस्य उपयोगं कुर्वन्तु</string>
     <string name="app_lock_change_pin">पिन परिवर्तयन्तु</string>
-    <string name="app_lock_current_hint">वर्तमान पिन</string>
+    <string name="app_lock_current_hint">वर्तमानं पिन प्रविष्टं कुर्वन्तु</string>
     <string name="settings_app_lock_biometrics">बायोमेट्रिक्स</string>
     <string name="settings_app_lock_biometrics_summary">अङ्गुलिचिह्नेन वा मुखेन वा अनलॉक् कुर्वन्तु</string>
     <string name="notification_hidden_title">नूतनः सन्देशः</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">एकवारं, न लेखा</string>
     <string name="email_failed">ईमेल-अनुप्रयोगं उद्घाटयितुं न शक्तवान्</string>
     <string name="website_failed">लिङ्कं उद्घाटयितुं न शक्तवान्</string>
+    <string name="app_lock_key_delete">अन्तिमाङ्कं विलोपयन्तु</string>
+    <string name="app_lock_dots_state">%2$d अङ्कानां %1$d</string>
+    <string name="app_lock_setup_next">अग्रिम</string>
+    <string name="app_lock_too_many_attempts">अतिप्रयासाः। %1$d s इत्यत्र पुनः प्रयासं कुर्वन्तु</string>
+    <string name="settings_forgot_pin">पिन विस्मृतवान् ? एप् इत्यस्य दत्तांशं स्वच्छं कृत्वा पुनः सेट् भवति । सन्देशाः प्रभाविताः न भवन्ति।</string>
+    <string name="app_lock_retry_biometrics">बायोमेट्रिक अनलॉक पुनः प्रयासं कुर्वन्तु</string>
 </resources>

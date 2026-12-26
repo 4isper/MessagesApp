@@ -123,19 +123,13 @@
     <string name="app_lock_title">Awọn ifiranṣẹ ti wa ni titiipa</string>
     <string name="app_lock_subtitle">Tẹ PIN rẹ sii lati ṣii</string>
     <string name="app_lock_wrong_pin">PIN ti ko tọ</string>
-    <string name="app_lock_unlock">Ṣii silẹ</string>
-    <string name="app_lock_dialog_title">App titiipa</string>
     <string name="app_lock_set_hint">Yan PIN oni-nọmba mẹrin kan</string>
     <string name="app_lock_confirm_hint">Tun PIN naa tun</string>
     <string name="app_lock_disable_hint">Tẹ PIN ti isiyi sii lati paa</string>
     <string name="app_lock_pin_mismatch">Awọn PIN ko baramu</string>
-    <string name="app_lock_pin_length">PIN gbọdọ jẹ awọn nọmba 4</string>
-    <string name="app_lock_enable">Tan-an</string>
-    <string name="app_lock_disable">Paa</string>
-    <string name="app_lock_biometrics">Ṣii silẹ pẹlu biometrics</string>
     <string name="app_lock_use_pin">Lo PIN</string>
     <string name="app_lock_change_pin">Yi PIN pada</string>
-    <string name="app_lock_current_hint">PIN lọwọlọwọ</string>
+    <string name="app_lock_current_hint">Tẹ PIN ti isiyi sii</string>
     <string name="settings_app_lock_biometrics">Biometrics</string>
     <string name="settings_app_lock_biometrics_summary">Ṣii silẹ pẹlu itẹka tabi oju</string>
     <string name="notification_hidden_title">Ifiranṣẹ titun</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Ọkan-akoko, ko si iroyin</string>
     <string name="email_failed">Ko le ṣi ohun elo imeeli naa</string>
     <string name="website_failed">Ko le ṣi ọna asopọ naa</string>
+    <string name="app_lock_key_delete">Pa nọmba ti o kẹhin rẹ</string>
+    <string name="app_lock_dots_state">%1$d ti %2$d awọn nọmba</string>
+    <string name="app_lock_setup_next">Itele</string>
+    <string name="app_lock_too_many_attempts">Awọn igbiyanju pupọ pupọ. Gbiyanju lẹẹkansi ni %1$d s</string>
+    <string name="settings_forgot_pin">Ṣe o gbagbe PIN naa? Pipasilẹ data app naa yoo tunto rẹ. Awọn ifiranṣẹ ko ni fowo.</string>
+    <string name="app_lock_retry_biometrics">Tun igbiyanju biometric ṣiṣi silẹ</string>
 </resources>

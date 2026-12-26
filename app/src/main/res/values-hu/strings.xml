@@ -123,19 +123,13 @@
     <string name="app_lock_title">Az üzenetek zárolva vannak</string>
     <string name="app_lock_subtitle">A feloldáshoz írja be a PIN-kódot</string>
     <string name="app_lock_wrong_pin">Hibás PIN</string>
-    <string name="app_lock_unlock">Kinyit</string>
-    <string name="app_lock_dialog_title">Alkalmazászár</string>
     <string name="app_lock_set_hint">Válasszon egy 4 számjegyű PIN-kódot</string>
     <string name="app_lock_confirm_hint">Ismételje meg a PIN-kódot</string>
     <string name="app_lock_disable_hint">A kikapcsoláshoz írja be a jelenlegi PIN-kódot</string>
     <string name="app_lock_pin_mismatch">A PIN-kódok nem egyeznek</string>
-    <string name="app_lock_pin_length">A PIN-kódnak 4 számjegyből kell állnia</string>
-    <string name="app_lock_enable">Bekapcsol</string>
-    <string name="app_lock_disable">Kapcsolja ki</string>
-    <string name="app_lock_biometrics">Feloldás biometrikus adatokkal</string>
     <string name="app_lock_use_pin">Használja a PIN-kódot</string>
     <string name="app_lock_change_pin">PIN módosítása</string>
-    <string name="app_lock_current_hint">Jelenlegi PIN-kód</string>
+    <string name="app_lock_current_hint">Írja be az aktuális PIN-kódot</string>
     <string name="settings_app_lock_biometrics">Biometrikus adatok</string>
     <string name="settings_app_lock_biometrics_summary">Feloldás ujjlenyomattal vagy arccal</string>
     <string name="notification_hidden_title">Új üzenet</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Egyszeri, számla nélkül</string>
     <string name="email_failed">Nem sikerült megnyitni az e-mail alkalmazást</string>
     <string name="website_failed">Nem sikerült megnyitni a linket</string>
+    <string name="app_lock_key_delete">Törölje az utolsó számjegyet</string>
+    <string name="app_lock_dots_state">%1$d/%2$d számjegy</string>
+    <string name="app_lock_setup_next">Következő</string>
+    <string name="app_lock_too_many_attempts">Túl sok próbálkozás. Próbálja újra %1$d s múlva</string>
+    <string name="settings_forgot_pin">Elfelejtette a PIN-kódot? Az alkalmazás adatainak törlése visszaállítja az alkalmazást. Az üzeneteket ez nem érinti.</string>
+    <string name="app_lock_retry_biometrics">Próbálja újra a biometrikus feloldást</string>
 </resources>

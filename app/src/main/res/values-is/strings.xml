@@ -123,19 +123,13 @@
     <string name="app_lock_title">Skilaboð eru læst</string>
     <string name="app_lock_subtitle">Sláðu inn PIN-númerið þitt til að opna</string>
     <string name="app_lock_wrong_pin">Rangt PIN</string>
-    <string name="app_lock_unlock">Opnaðu</string>
-    <string name="app_lock_dialog_title">App læsing</string>
     <string name="app_lock_set_hint">Veldu 4 stafa PIN-númer</string>
     <string name="app_lock_confirm_hint">Endurtaktu PIN-númerið</string>
     <string name="app_lock_disable_hint">Sláðu inn núverandi PIN-númer til að slökkva á</string>
     <string name="app_lock_pin_mismatch">PIN-númer passa ekki</string>
-    <string name="app_lock_pin_length">PIN-númer verður að vera 4 tölustafir</string>
-    <string name="app_lock_enable">Kveiktu á</string>
-    <string name="app_lock_disable">Slökktu á</string>
-    <string name="app_lock_biometrics">Opnaðu með líffræðileg tölfræði</string>
     <string name="app_lock_use_pin">Notaðu PIN</string>
     <string name="app_lock_change_pin">Breyta PIN</string>
-    <string name="app_lock_current_hint">Núverandi PIN-númer</string>
+    <string name="app_lock_current_hint">Sláðu inn núverandi PIN-númer</string>
     <string name="settings_app_lock_biometrics">Líffræðileg tölfræði</string>
     <string name="settings_app_lock_biometrics_summary">Opnaðu með fingrafari eða andliti</string>
     <string name="notification_hidden_title">Ný skilaboð</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Einu sinni, enginn reikningur</string>
     <string name="email_failed">Gat ekki opnað tölvupóstforritið</string>
     <string name="website_failed">Gat ekki opnað hlekkinn</string>
+    <string name="app_lock_key_delete">Eyddu síðasta tölustafnum</string>
+    <string name="app_lock_dots_state">%1$d af %2$d tölustöfum</string>
+    <string name="app_lock_setup_next">Næst</string>
+    <string name="app_lock_too_many_attempts">Of margar tilraunir. Reyndu aftur eftir %1$d s</string>
+    <string name="settings_forgot_pin">Gleymdirðu PIN-númerinu? Með því að hreinsa gögn appsins er það endurstillt. Skilaboð verða ekki fyrir áhrifum.</string>
+    <string name="app_lock_retry_biometrics">Reyndu aftur líffræðileg tölfræðiopnun</string>
 </resources>

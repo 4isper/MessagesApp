@@ -123,19 +123,13 @@
     <string name="app_lock_title">Messages are locked</string>
     <string name="app_lock_subtitle">Enter your PIN to unlock</string>
     <string name="app_lock_wrong_pin">Wrong PIN</string>
-    <string name="app_lock_unlock">Unlock</string>
-    <string name="app_lock_dialog_title">App lock</string>
     <string name="app_lock_set_hint">Choose a 4-digit PIN</string>
     <string name="app_lock_confirm_hint">Repeat the PIN</string>
     <string name="app_lock_disable_hint">Enter current PIN to turn off</string>
     <string name="app_lock_pin_mismatch">PINs don\'t match</string>
-    <string name="app_lock_pin_length">PIN must be 4 digits</string>
-    <string name="app_lock_enable">Turn on</string>
-    <string name="app_lock_disable">Turn off</string>
-    <string name="app_lock_biometrics">Unlock with biometrics</string>
     <string name="app_lock_use_pin">Use PIN</string>
     <string name="app_lock_change_pin">Change PIN</string>
-    <string name="app_lock_current_hint">Current PIN</string>
+    <string name="app_lock_current_hint">Enter the current PIN</string>
     <string name="settings_app_lock_biometrics">Biometrics</string>
     <string name="settings_app_lock_biometrics_summary">Unlock with fingerprint or face</string>
     <string name="notification_hidden_title">New message</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">One-time, no account</string>
     <string name="email_failed">Couldn\'t open the email app</string>
     <string name="website_failed">Couldn\'t open the link</string>
+    <string name="app_lock_key_delete">Delete the last digit</string>
+    <string name="app_lock_dots_state">%1$d of %2$d digits</string>
+    <string name="app_lock_setup_next">Next</string>
+    <string name="app_lock_too_many_attempts">Too many attempts. Try again in %1$d s</string>
+    <string name="settings_forgot_pin">Forgot the PIN? Clearing the app\'s data resets it. Messages are not affected.</string>
+    <string name="app_lock_retry_biometrics">Retry biometric unlock</string>
 </resources>

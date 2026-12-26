@@ -123,19 +123,13 @@
     <string name="app_lock_title">Haberler kilitlengen</string>
     <string name="app_lock_subtitle">Qulfnı açmaq içün PIN-kodnı kirsetiñiz</string>
     <string name="app_lock_wrong_pin">Yañlış PİN</string>
-    <string name="app_lock_unlock">Qulfnı aç</string>
-    <string name="app_lock_dialog_title">Qullanmanıñ kiliti</string>
     <string name="app_lock_set_hint">raqamlı PIN-kodnı seçip alıñız</string>
     <string name="app_lock_confirm_hint">PIN-kodnı tekrarla</string>
     <string name="app_lock_disable_hint">Söndürmek içün şimdiki PIN-kodnı kirsetiñiz</string>
     <string name="app_lock_pin_mismatch">PIN-kodlar kelişmey</string>
-    <string name="app_lock_pin_length">PIN 4 raqamlı olmaq kerek</string>
-    <string name="app_lock_enable">Yaqıñız</string>
-    <string name="app_lock_disable">Söndürmek</string>
-    <string name="app_lock_biometrics">Biometriya yardımınen qulfnı açıñız</string>
     <string name="app_lock_use_pin">PIN qullanıñız</string>
     <string name="app_lock_change_pin">PIN-kodnı deñiştiriñiz</string>
-    <string name="app_lock_current_hint">Şimdiki PIN-kod</string>
+    <string name="app_lock_current_hint">Şimdiki PIN-kodnı kirsetiñiz</string>
     <string name="settings_app_lock_biometrics">Biometriya</string>
     <string name="settings_app_lock_biometrics_summary">Parmaq izlerinen ya da betnen kilitni açıñız</string>
     <string name="notification_hidden_title">Yañı haber</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Bir kerelik, esap yoq</string>
     <string name="email_failed">Elektron poçta qullanmasını açıp olamadı</string>
     <string name="website_failed">Ssılkanı açıp olamadı</string>
+    <string name="app_lock_key_delete">Soñki raqamnı yoq etiñiz</string>
+    <string name="app_lock_dots_state">%1$d %2$d raqamlarından</string>
+    <string name="app_lock_setup_next">Nevbetteki</string>
+    <string name="app_lock_too_many_attempts">Pek çoq tırışuvlar. %1$d s içinde kene tırışıñız</string>
+    <string name="settings_forgot_pin">PİN-kodnı unuttıñmı? Qollanmanıñ malümatlarını temizlemek onı yañıdan tikley. Haberlerge tesir etmey.</string>
+    <string name="app_lock_retry_biometrics">Biometrik qulfnı açmaqnı yañıdan baqıñız</string>
 </resources>

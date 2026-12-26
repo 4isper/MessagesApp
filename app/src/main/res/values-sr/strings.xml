@@ -123,19 +123,13 @@
     <string name="app_lock_title">Поруке су закључане</string>
     <string name="app_lock_subtitle">Унесите свој ПИН за откључавање</string>
     <string name="app_lock_wrong_pin">Погрешан ПИН</string>
-    <string name="app_lock_unlock">Откључај</string>
-    <string name="app_lock_dialog_title">Закључавање апликације</string>
     <string name="app_lock_set_hint">Изаберите 4-цифрени ПИН</string>
     <string name="app_lock_confirm_hint">Поновите ПИН</string>
     <string name="app_lock_disable_hint">Унесите тренутни ПИН да бисте искључили</string>
     <string name="app_lock_pin_mismatch">ПИН-ови се не поклапају</string>
-    <string name="app_lock_pin_length">ПИН мора да има 4 цифре</string>
-    <string name="app_lock_enable">Укључи</string>
-    <string name="app_lock_disable">Искључи</string>
-    <string name="app_lock_biometrics">Откључајте биометријом</string>
     <string name="app_lock_use_pin">Користите ПИН</string>
     <string name="app_lock_change_pin">Промените ПИН</string>
-    <string name="app_lock_current_hint">Тренутни ПИН</string>
+    <string name="app_lock_current_hint">Унесите тренутни ПИН</string>
     <string name="settings_app_lock_biometrics">Биометрија</string>
     <string name="settings_app_lock_biometrics_summary">Откључајте отиском прста или лицем</string>
     <string name="notification_hidden_title">Нова порука</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Једнократно, без рачуна</string>
     <string name="email_failed">Није могуће отворити апликацију за е-пошту</string>
     <string name="website_failed">Није могуће отворити везу</string>
+    <string name="app_lock_key_delete">Избришите последњу цифру</string>
+    <string name="app_lock_dots_state">%1$d од %2$d цифара</string>
+    <string name="app_lock_setup_next">Следеће</string>
+    <string name="app_lock_too_many_attempts">Превише покушаја. Пробајте поново за %1$d с</string>
+    <string name="settings_forgot_pin">Заборавили сте ПИН? Брисањем података апликације се ресетује. Не утиче на поруке.</string>
+    <string name="app_lock_retry_biometrics">Покушајте поново биометријско откључавање</string>
 </resources>

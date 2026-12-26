@@ -123,19 +123,13 @@
     <string name="app_lock_title">Nakandaduan dagiti mensahe</string>
     <string name="app_lock_subtitle">Iserrek ti PIN-mo tapno mailukat</string>
     <string name="app_lock_wrong_pin">Di umiso a PIN</string>
-    <string name="app_lock_unlock">Ilukat ti kandado</string>
-    <string name="app_lock_dialog_title">App lock ti app</string>
     <string name="app_lock_set_hint">Pilien ti 4-digit a PIN</string>
     <string name="app_lock_confirm_hint">Uliten ti PIN</string>
     <string name="app_lock_disable_hint">Iserrek ti agdama a PIN tapno maiddep</string>
     <string name="app_lock_pin_mismatch">Saan nga agtunos dagiti PIN</string>
-    <string name="app_lock_pin_length">Masapul nga 4 a digit ti PIN</string>
-    <string name="app_lock_enable">I-on ti</string>
-    <string name="app_lock_disable">Iddepen</string>
-    <string name="app_lock_biometrics">Ilukat ti kandado babaen ti biometrics</string>
     <string name="app_lock_use_pin">Usaren ti PIN</string>
     <string name="app_lock_change_pin">Baliwan ti PIN</string>
-    <string name="app_lock_current_hint">Agdama a PIN</string>
+    <string name="app_lock_current_hint">Iserrek ti agdama a PIN</string>
     <string name="settings_app_lock_biometrics">Biometriko ti</string>
     <string name="settings_app_lock_biometrics_summary">Ilukat babaen ti fingerprint wenno rupa</string>
     <string name="notification_hidden_title">Baro a mensahe</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Maminsan laeng, awan ti kuenta</string>
     <string name="email_failed">Saan a malukatan ti email app</string>
     <string name="website_failed">Saan a mabalin a luktan ti link</string>
+    <string name="app_lock_key_delete">Buraken ti maudi a digit</string>
+    <string name="app_lock_dots_state">%1$d ti %2$d a digito</string>
+    <string name="app_lock_setup_next">Sumaruno</string>
+    <string name="app_lock_too_many_attempts">Adu unay ti panangpadas. Padasen manen iti %1$d s</string>
+    <string name="settings_forgot_pin">Nalipatanyo ti PIN? Ti panangikkat iti data ti app i-reset dayta. Saan a maapektaran dagiti mensahe.</string>
+    <string name="app_lock_retry_biometrics">Padasen manen ti biometric unlock</string>
 </resources>

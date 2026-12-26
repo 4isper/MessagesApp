@@ -123,19 +123,13 @@
     <string name="app_lock_title">Tá teachtaireachtaí faoi ghlas</string>
     <string name="app_lock_subtitle">Cuir isteach do UAP le díghlasáil</string>
     <string name="app_lock_wrong_pin">UAP mícheart</string>
-    <string name="app_lock_unlock">Díghlasáil</string>
-    <string name="app_lock_dialog_title">Glasáil app</string>
     <string name="app_lock_set_hint">Roghnaigh UAP 4 dhigit</string>
     <string name="app_lock_confirm_hint">Déan an PIN arís</string>
     <string name="app_lock_disable_hint">Cuir isteach UAP reatha chun é a mhúchadh</string>
     <string name="app_lock_pin_mismatch">Ní hionann PINanna</string>
-    <string name="app_lock_pin_length">Caithfidh 4 dhigit a bheith ar an PIN</string>
-    <string name="app_lock_enable">Cas ar</string>
-    <string name="app_lock_disable">Múch</string>
-    <string name="app_lock_biometrics">Díghlasáil le bithmhéadracht</string>
     <string name="app_lock_use_pin">Úsáid PIN</string>
     <string name="app_lock_change_pin">Athraigh UAP</string>
-    <string name="app_lock_current_hint">UAP reatha</string>
+    <string name="app_lock_current_hint">Cuir isteach an UAP reatha</string>
     <string name="settings_app_lock_biometrics">Bithmhéadracht</string>
     <string name="settings_app_lock_biometrics_summary">Díghlasáil le méarloirg nó aghaidh</string>
     <string name="notification_hidden_title">Teachtaireacht nua</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Aon-uaire, gan cuntas</string>
     <string name="email_failed">Níorbh fhéidir an aip ríomhphoist a oscailt</string>
     <string name="website_failed">Níorbh fhéidir an nasc a oscailt</string>
+    <string name="app_lock_key_delete">Scrios an digit dheireanach</string>
+    <string name="app_lock_dots_state">%1$d de %2$d dhigit</string>
+    <string name="app_lock_setup_next">Ar aghaidh</string>
+    <string name="app_lock_too_many_attempts">An iomarca iarrachtaí. Bain triail eile as i %1$d s</string>
+    <string name="settings_forgot_pin">Dearmad ar an UAP? Athshocraíonn sé sonraí an app a ghlanadh. Ní dhéantar difear do theachtaireachtaí.</string>
+    <string name="app_lock_retry_biometrics">Bain triail eile as díghlasáil bithmhéadrach</string>
 </resources>

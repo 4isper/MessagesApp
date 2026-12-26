@@ -123,19 +123,13 @@
     <string name="app_lock_title">Mesajele sunt blocate</string>
     <string name="app_lock_subtitle">Introduceți codul PIN pentru a debloca</string>
     <string name="app_lock_wrong_pin">PIN greșit</string>
-    <string name="app_lock_unlock">Deblocați</string>
-    <string name="app_lock_dialog_title">Blocare aplicație</string>
     <string name="app_lock_set_hint">Alegeți un PIN din 4 cifre</string>
     <string name="app_lock_confirm_hint">Repetați codul PIN</string>
     <string name="app_lock_disable_hint">Introduceți codul PIN actual pentru a dezactiva</string>
     <string name="app_lock_pin_mismatch">PIN-urile nu se potrivesc</string>
-    <string name="app_lock_pin_length">PIN-ul trebuie să aibă 4 cifre</string>
-    <string name="app_lock_enable">Porniți</string>
-    <string name="app_lock_disable">Opriți</string>
-    <string name="app_lock_biometrics">Deblocați cu biometrie</string>
     <string name="app_lock_use_pin">Utilizați codul PIN</string>
     <string name="app_lock_change_pin">Schimbați codul PIN</string>
-    <string name="app_lock_current_hint">PIN curent</string>
+    <string name="app_lock_current_hint">Introduceți codul PIN actual</string>
     <string name="settings_app_lock_biometrics">Biometrie</string>
     <string name="settings_app_lock_biometrics_summary">Deblocați cu amprenta sau cu fața</string>
     <string name="notification_hidden_title">Mesaj nou</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">O singură dată, fără cont</string>
     <string name="email_failed">Nu s-a putut deschide aplicația de e-mail</string>
     <string name="website_failed">Nu s-a putut deschide linkul</string>
+    <string name="app_lock_key_delete">Ștergeți ultima cifră</string>
+    <string name="app_lock_dots_state">%1$d din %2$d cifre</string>
+    <string name="app_lock_setup_next">Următorul</string>
+    <string name="app_lock_too_many_attempts">Prea multe încercări. Încercați din nou peste %1$d s</string>
+    <string name="settings_forgot_pin">Ați uitat PIN-ul? Ștergerea datelor aplicației o resetează. Mesajele nu sunt afectate.</string>
+    <string name="app_lock_retry_biometrics">Reîncercați deblocarea biometrică</string>
 </resources>

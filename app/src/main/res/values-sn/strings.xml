@@ -123,19 +123,13 @@
     <string name="app_lock_title">Mharidzo dzakavharwa</string>
     <string name="app_lock_subtitle">Isa PIN yako kuti uvhure</string>
     <string name="app_lock_wrong_pin">PIN isiriyo</string>
-    <string name="app_lock_unlock">Kiinura</string>
-    <string name="app_lock_dialog_title">App lock</string>
     <string name="app_lock_set_hint">Sarudza PIN ine manhamba</string>
     <string name="app_lock_confirm_hint">Dzokorora PIN</string>
     <string name="app_lock_disable_hint">Isa PIN yazvino kuti udzime</string>
     <string name="app_lock_pin_mismatch">MaPIN haaenderane</string>
-    <string name="app_lock_pin_length">PIN inofanira kuva manhamba mana</string>
-    <string name="app_lock_enable">Batidza</string>
-    <string name="app_lock_disable">Dzima</string>
-    <string name="app_lock_biometrics">Vhura ne biometrics</string>
     <string name="app_lock_use_pin">Shandisa PIN</string>
     <string name="app_lock_change_pin">Chinja PIN</string>
-    <string name="app_lock_current_hint">PIN yazvino</string>
+    <string name="app_lock_current_hint">Isa PIN yazvino</string>
     <string name="settings_app_lock_biometrics">Biometrics</string>
     <string name="settings_app_lock_biometrics_summary">Vhura nemunwe kana kumeso</string>
     <string name="notification_hidden_title">Mharidzo itsva</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Imwe-nguva, hapana account</string>
     <string name="email_failed">Tatadza kuvhura email app</string>
     <string name="website_failed">Hatina kukwanisa kuvhura chinongedzo</string>
+    <string name="app_lock_key_delete">Dzima nhamba yekupedzisira</string>
+    <string name="app_lock_dots_state">%1$d ye %2$d manhamba</string>
+    <string name="app_lock_setup_next">Next</string>
+    <string name="app_lock_too_many_attempts">Kuedza kwakawanda. Edza zvakare mu %1$d s</string>
+    <string name="settings_forgot_pin">Wakanganwa PIN? Kubvisa data yeapp inoigadzirisa zvakare. Mharidzo hadzina kukanganiswa.</string>
+    <string name="app_lock_retry_biometrics">Edzazve kukiinura biometric</string>
 </resources>

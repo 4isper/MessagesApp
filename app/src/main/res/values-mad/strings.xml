@@ -123,19 +123,13 @@
     <string name="app_lock_title">Pessen èkunci</string>
     <string name="app_lock_subtitle">Maso\'aghi PIN kaangghuy mokka\'</string>
     <string name="app_lock_wrong_pin">PIN sè sala</string>
-    <string name="app_lock_unlock">mokka\' kuncina</string>
-    <string name="app_lock_dialog_title">Kunci aplikasi</string>
     <string name="app_lock_set_hint">Pèlè PIN 4 digit</string>
     <string name="app_lock_confirm_hint">Ulang PIN</string>
     <string name="app_lock_disable_hint">Maso\'aghi PIN samangkèn kaangghuy mate\'è</string>
     <string name="app_lock_pin_mismatch">PIN ta\' cocok</string>
-    <string name="app_lock_pin_length">PIN kodhu 4 angka</string>
-    <string name="app_lock_enable">Nyalaaghi</string>
-    <string name="app_lock_disable">mate\'è</string>
-    <string name="app_lock_biometrics">Bukka\' kalabân biometrik</string>
     <string name="app_lock_use_pin">Angghuy PIN</string>
     <string name="app_lock_change_pin">Obâ PIN</string>
-    <string name="app_lock_current_hint">PIN samangkèn</string>
+    <string name="app_lock_current_hint">Maso\'aghi PIN sè samangkèn</string>
     <string name="settings_app_lock_biometrics">Biometrik</string>
     <string name="settings_app_lock_biometrics_summary">Buka kunci kalabân sidik jari otabâ mowana</string>
     <string name="notification_hidden_title">Pessen anyar</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">sèttong bâkto, tadâ\' akun</string>
     <string name="email_failed">ta\' bisa mokka\' aplikasi email</string>
     <string name="website_failed">ta\' bisa mokka\' tautanna</string>
+    <string name="app_lock_key_delete">Hapus angka sè terakhir</string>
+    <string name="app_lock_dots_state">%1$d dâri %2$d angka</string>
+    <string name="app_lock_setup_next">Selanjotta</string>
+    <string name="app_lock_too_many_attempts">Bânnya\' usaha. Coba polè è %1$d s</string>
+    <string name="settings_forgot_pin">loppa PIN? èberse\'è data aplikasi èreset polè. Pessen ta\' èpangaro.</string>
+    <string name="app_lock_retry_biometrics">Coba polè mokka\' kunci biometrik</string>
 </resources>

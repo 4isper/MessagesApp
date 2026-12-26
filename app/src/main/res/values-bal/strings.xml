@@ -123,19 +123,13 @@
     <string name="app_lock_title">پیغام بند انت</string>
     <string name="app_lock_subtitle">انلاک کنغ واستا وثی پن درج کن</string>
     <string name="app_lock_wrong_pin">ردیں پن</string>
-    <string name="app_lock_unlock">انلاک کن</string>
-    <string name="app_lock_dialog_title">ایپ لاک</string>
     <string name="app_lock_set_hint">چار عددی پن ئے گچین کن</string>
     <string name="app_lock_confirm_hint">پن ئا پدا کن</string>
     <string name="app_lock_disable_hint">بند کنغ واستا نوخیں پن درج کن</string>
     <string name="app_lock_pin_mismatch">پن یک نہ بنت</string>
-    <string name="app_lock_pin_length">پن چار ہندسہ بہ بیت</string>
-    <string name="app_lock_enable">چالو کن</string>
-    <string name="app_lock_disable">بند کن</string>
-    <string name="app_lock_biometrics">بائیومیٹرک ئا گوں انلاک کن</string>
     <string name="app_lock_use_pin">پن کارمرز کن</string>
     <string name="app_lock_change_pin">پن بدل کن</string>
-    <string name="app_lock_current_hint">انوگیں پن</string>
+    <string name="app_lock_current_hint">انوگیں پن درج کن</string>
     <string name="settings_app_lock_biometrics">بائیومیٹرک</string>
     <string name="settings_app_lock_biometrics_summary">انگل ءِ نشان یا دیم ءَ گوں تالا پچ کن</string>
     <string name="notification_hidden_title">نوخیں پیغام</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">یک رندے، اکاؤنٹ نیست</string>
     <string name="email_failed">ای میل ایپ پچ نہ بوت</string>
     <string name="website_failed">لنک پچ نہ بوت</string>
+    <string name="app_lock_key_delete">گڈی ہندسہ گار کن</string>
+    <string name="app_lock_dots_state">%1$d ئے %2$d ہندسہ</string>
+    <string name="app_lock_setup_next">دومی</string>
+    <string name="app_lock_too_many_attempts">بازیں جہد ءُ کوشست۔ %1$d s نیاما پذا کوشش کن</string>
+    <string name="settings_forgot_pin">پن شموشتگ؟ ایپ ءِ ڈیٹا ءَ چہ ھلاس کنگ ءَ پد آ ری سیٹ بیت۔ پیغامات متاثر نہ بنت۔</string>
+    <string name="app_lock_retry_biometrics">بائیومیٹرک انلاک ءِ پدا جہد کن</string>
 </resources>

@@ -123,19 +123,13 @@
     <string name="app_lock_title">Wɔatoto nkrasɛm ahorow mu</string>
     <string name="app_lock_subtitle">Hyehyɛ wo PIN no na bue</string>
     <string name="app_lock_wrong_pin">PIN a ɛnteɛ</string>
-    <string name="app_lock_unlock">Bue afiri no mu</string>
-    <string name="app_lock_dialog_title">App lock no mu</string>
     <string name="app_lock_set_hint">Paw PIN a ɛwɔ digit 4</string>
     <string name="app_lock_confirm_hint">Tia PIN no mu bio</string>
     <string name="app_lock_disable_hint">Hyehyɛ PIN a ɛwɔ hɔ mprempren no na dum</string>
     <string name="app_lock_pin_mismatch">PIN ahorow no nhyia</string>
-    <string name="app_lock_pin_length">Ɛsɛ sɛ PIN yɛ digit 4</string>
-    <string name="app_lock_enable">Dane wo ho</string>
-    <string name="app_lock_disable">Dum</string>
-    <string name="app_lock_biometrics">Fa biometrics bue ano</string>
     <string name="app_lock_use_pin">Fa PIN di dwuma</string>
     <string name="app_lock_change_pin">Sesa PIN no</string>
-    <string name="app_lock_current_hint">Mprempren PIN a ɛwɔ hɔ</string>
+    <string name="app_lock_current_hint">Hyehyɛ PIN a ɛwɔ hɔ mprempren no</string>
     <string name="settings_app_lock_biometrics">Biometrics a wɔde yɛ nneɛma</string>
     <string name="settings_app_lock_biometrics_summary">Fa nsateaa anaa anim bue</string>
     <string name="notification_hidden_title">Nkrasɛm foforo</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Pɛnkoro, akontaabu biara nni hɔ</string>
     <string name="email_failed">Entumi mmue email app no</string>
     <string name="website_failed">Entumi mmue link no</string>
+    <string name="app_lock_key_delete">Popa digit a etwa to no</string>
+    <string name="app_lock_dots_state">%1$d a ɛyɛ %2$d digit ahorow</string>
+    <string name="app_lock_setup_next">Deɛ ɛdi hɔ</string>
+    <string name="app_lock_too_many_attempts">Mmɔdenbɔ pii dodo. Sɔ hwɛ bio wɔ %1$d s mu</string>
+    <string name="settings_forgot_pin">Wo werɛ afi PIN no? Sɛ wopopa app no ​​data a, ɛsan de ba bio. Nkrasɛm ahorow no nnya nkɛntɛnso.</string>
+    <string name="app_lock_retry_biometrics">San sɔ biometric bue hwɛ</string>
 </resources>

@@ -123,19 +123,13 @@
     <string name="app_lock_title">Boodskappe is gesluit</string>
     <string name="app_lock_subtitle">Voer jou PIN in om te ontsluit</string>
     <string name="app_lock_wrong_pin">Verkeerde PIN</string>
-    <string name="app_lock_unlock">Ontsluit</string>
-    <string name="app_lock_dialog_title">Toepassingslot</string>
     <string name="app_lock_set_hint">Kies \'n 4-syfer-PIN</string>
     <string name="app_lock_confirm_hint">Herhaal die PIN</string>
     <string name="app_lock_disable_hint">Voer huidige PIN in om af te skakel</string>
     <string name="app_lock_pin_mismatch">PIN\'s stem nie ooreen nie</string>
-    <string name="app_lock_pin_length">PIN moet 4 syfers wees</string>
-    <string name="app_lock_enable">Skakel aan</string>
-    <string name="app_lock_disable">Skakel af</string>
-    <string name="app_lock_biometrics">Ontsluit met biometrie</string>
     <string name="app_lock_use_pin">Gebruik PIN</string>
     <string name="app_lock_change_pin">Verander PIN</string>
-    <string name="app_lock_current_hint">Huidige PIN</string>
+    <string name="app_lock_current_hint">Voer die huidige PIN in</string>
     <string name="settings_app_lock_biometrics">Biometrie</string>
     <string name="settings_app_lock_biometrics_summary">Ontsluit met vingerafdruk of gesig</string>
     <string name="notification_hidden_title">Nuwe boodskap</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Eenmalig, geen rekening nie</string>
     <string name="email_failed">Kon nie die e-posprogram oopmaak nie</string>
     <string name="website_failed">Kon nie die skakel oopmaak nie</string>
+    <string name="app_lock_key_delete">Vee die laaste syfer uit</string>
+    <string name="app_lock_dots_state">%1$d van %2$d syfers</string>
+    <string name="app_lock_setup_next">Volgende</string>
+    <string name="app_lock_too_many_attempts">Te veel pogings. Probeer weer oor %1$d s</string>
+    <string name="settings_forgot_pin">Het die PIN vergeet? Deur die program se data uit te vee, word dit teruggestel. Boodskappe word nie geraak nie.</string>
+    <string name="app_lock_retry_biometrics">Probeer weer biometriese ontsluiting</string>
 </resources>

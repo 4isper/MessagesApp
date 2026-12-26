@@ -123,19 +123,13 @@
     <string name="app_lock_title">Mesaas yi dañu tëju</string>
     <string name="app_lock_subtitle">Bindal sa PIN ngir tijji</string>
     <string name="app_lock_wrong_pin">PIN bu jaarul yoon</string>
-    <string name="app_lock_unlock">Tijji</string>
-    <string name="app_lock_dialog_title">tëjug aplikaasioŋ</string>
     <string name="app_lock_set_hint">Tannal PIN bu am 4 araf</string>
     <string name="app_lock_confirm_hint">Baamtu PIN bi</string>
     <string name="app_lock_disable_hint">Bindal PIN bi fi nekk ngir fay</string>
     <string name="app_lock_pin_mismatch">PIN yi méngoo wuñu</string>
-    <string name="app_lock_pin_length">PIN warna am 4 araf</string>
-    <string name="app_lock_enable">Taalal</string>
-    <string name="app_lock_disable">Fatt</string>
-    <string name="app_lock_biometrics">Tijji ak biometrik</string>
     <string name="app_lock_use_pin">Jëfandikool PIN</string>
     <string name="app_lock_change_pin">Soppi PIN</string>
-    <string name="app_lock_current_hint">PIN bi fi nekk</string>
+    <string name="app_lock_current_hint">Bindal PIN bi fi nekk</string>
     <string name="settings_app_lock_biometrics">Biometrik</string>
     <string name="settings_app_lock_biometrics_summary">Tijji ak emprent baraam wala kanam</string>
     <string name="notification_hidden_title">Mesaas bu bees</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Benn yoon, amul kontu</string>
     <string name="email_failed">Mënu ma ubbi aplikaasioŋu imeel bi</string>
     <string name="website_failed">Mënu ma ubbi lëkkalekaay bi</string>
+    <string name="app_lock_key_delete">efaase lim bu mujj bi</string>
+    <string name="app_lock_dots_state">%1$d ci %2$d lim</string>
+    <string name="app_lock_setup_next">Bi ci topp</string>
+    <string name="app_lock_too_many_attempts">Jéem yu bari lool. Jéemaat ci %1$d s</string>
+    <string name="settings_forgot_pin">Fatte nga PIN bi? Soo fompee done yi ci aplikaasioŋ bi daf koy reset. mesaas yi duñu laal.</string>
+    <string name="app_lock_retry_biometrics">Jéemaat tijji biometrik</string>
 </resources>

@@ -123,19 +123,13 @@
     <string name="app_lock_title">پەیامەکان قفڵ کراون</string>
     <string name="app_lock_subtitle">بۆ کردنەوەی قفڵەکەت PIN ـەکەت بنووسە</string>
     <string name="app_lock_wrong_pin">PIN ی هەڵە</string>
-    <string name="app_lock_unlock">قفڵەکە بکەرەوە</string>
-    <string name="app_lock_dialog_title">قفڵی ئەپەکان</string>
     <string name="app_lock_set_hint">PIN ی 4 ژمارەیی هەڵبژێرە</string>
     <string name="app_lock_confirm_hint">PIN دووبارە بکەرەوە</string>
     <string name="app_lock_disable_hint">بۆ کوژانەوە PIN ی ئێستا داخڵ بکە</string>
     <string name="app_lock_pin_mismatch">پینەکان یەک ناگرنەوە</string>
-    <string name="app_lock_pin_length">PIN دەبێت 4 ژمارە بێت</string>
-    <string name="app_lock_enable">داگیرسێنە</string>
-    <string name="app_lock_disable">بیکوژێنەرەوە</string>
-    <string name="app_lock_biometrics">بە بایۆمەتری قفڵەکە بکەرەوە</string>
     <string name="app_lock_use_pin">PIN بەکاربهێنە</string>
     <string name="app_lock_change_pin">گۆڕینی PIN</string>
-    <string name="app_lock_current_hint">PIN ی ئێستا</string>
+    <string name="app_lock_current_hint">PIN ی ئێستا داخڵ بکە</string>
     <string name="settings_app_lock_biometrics">بایۆمەتری</string>
     <string name="settings_app_lock_biometrics_summary">بە پەنجەمۆر یان دەموچاو قفڵەکە بکەرەوە</string>
     <string name="notification_hidden_title">پەیامی نوێ</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">یەکجارە، هیچ ئەکاونتێک نییە</string>
     <string name="email_failed">نەتوانرا ئەپی ئیمەیڵەکە بکرێتەوە</string>
     <string name="website_failed">نەتوانرا بەستەرەکە بکرێتەوە</string>
+    <string name="app_lock_key_delete">دوا ژمارە بسڕەوە</string>
+    <string name="app_lock_dots_state">%1$d لە ژمارەکانی %2$d</string>
+    <string name="app_lock_setup_next">داهاتوو</string>
+    <string name="app_lock_too_many_attempts">زۆر هەوڵدان. دووبارە هەوڵبدەرەوە لە %1$d s</string>
+    <string name="settings_forgot_pin">پینەکەت لەبیر کردووە؟ پاککردنەوەی داتاکانی ئەپەکە ڕێست دەکات. پەیامەکان کاریگەرییان لەسەر نییە.</string>
+    <string name="app_lock_retry_biometrics">دووبارە هەوڵبدەرەوە قفڵی بایۆمەتری بکەرەوە</string>
 </resources>

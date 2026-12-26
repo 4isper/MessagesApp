@@ -142,8 +142,8 @@ import com.m4isper.messagesapp.presentation.common.format.formatMessageDateTime
 import com.m4isper.messagesapp.presentation.common.format.formatMessageTime
 import com.m4isper.messagesapp.presentation.common.format.rememberTimePattern
 import com.m4isper.messagesapp.presentation.common.permissions.hasPermission
-import com.m4isper.messagesapp.presentation.security.AppLockDialog
 import com.m4isper.messagesapp.presentation.security.AppLockScreen
+import com.m4isper.messagesapp.presentation.security.PinSetupSheet
 import com.m4isper.messagesapp.presentation.snooze.ConversationSnoozeSheet
 import com.m4isper.messagesapp.ui.adaptive.ReadingColumn
 import com.m4isper.messagesapp.ui.adaptive.ReadingWidth
@@ -208,7 +208,7 @@ fun ChatScreen(
     var autoReplyTextDialogOpen by remember { mutableStateOf(false) }
     var snoozeSheetOpen by remember { mutableStateOf(false) }
     var reminderSheetOpen by remember { mutableStateOf(false) }
-    var appLockDialogOpen by remember { mutableStateOf(false) }
+    var appLockSetupOpen by remember { mutableStateOf(false) }
     // Перетаскивание файлов из других приложений в область чата добавляет их в черновик MMS.
     val dropTarget =
         remember(viewModel) {
@@ -630,7 +630,7 @@ fun ChatScreen(
                                     uiState.lock.appLockEnabled && uiState.lock.pinHash.isNotEmpty() -> {
                                         viewModel.setChatLocked(locked = true)
                                     }
-                                    else -> appLockDialogOpen = true
+                                    else -> appLockSetupOpen = true
                                 }
                             }
                         } else {
@@ -1038,18 +1038,15 @@ fun ChatScreen(
         )
     }
 
-    if (appLockDialogOpen) {
+    if (appLockSetupOpen) {
         // Замок на чат работает на PIN защиты приложения: если она ещё не включена,
         // предлагаем выбрать PIN, а после включения сразу запираем открытый диалог.
-        AppLockDialog(
-            enabled = false,
-            pinHash = uiState.lock.pinHash,
-            onEnable = { pin ->
-                appLockDialogOpen = false
+        PinSetupSheet(
+            onConfirm = { pin ->
+                appLockSetupOpen = false
                 viewModel.enableAppLockAndLock(pin)
             },
-            onDisable = {},
-            onDismiss = { appLockDialogOpen = false },
+            onDismiss = { appLockSetupOpen = false },
         )
     }
 }

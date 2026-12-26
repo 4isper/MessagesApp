@@ -123,19 +123,13 @@
     <string name="app_lock_title">Be kata ndɛ’m be su .</string>
     <string name="app_lock_subtitle">Klɛ ɔ PIN naan w’a tike</string>
     <string name="app_lock_wrong_pin">PIN ng’ɔ timan su’n</string>
-    <string name="app_lock_unlock">Tike anuan’n</string>
-    <string name="app_lock_dialog_title">Appli lakle</string>
     <string name="app_lock_set_hint">Fa PIN m’ɔ le nzɔliɛ 4</string>
     <string name="app_lock_confirm_hint">PIN’n i su ekun</string>
     <string name="app_lock_disable_hint">Klɛ PIN dɔ nga su’n naan w’a nunnun</string>
     <string name="app_lock_pin_mismatch">PIN’m be nin be wiengu’m be kɔman likawlɛ</string>
-    <string name="app_lock_pin_length">PIN ɔ fata kɛ ɔ yo nzɔliɛ nnan</string>
-    <string name="app_lock_enable">Kaci</string>
-    <string name="app_lock_disable">Nun</string>
-    <string name="app_lock_biometrics">Tike anuan’n nin biometrie</string>
     <string name="app_lock_use_pin">Fa PIN</string>
     <string name="app_lock_change_pin">Kaci PIN</string>
-    <string name="app_lock_current_hint">PIN dɔ nga su</string>
+    <string name="app_lock_current_hint">Klɛ PIN nga a o lɛ dɔ nga su’n</string>
     <string name="settings_app_lock_biometrics">Biometrie</string>
     <string name="settings_app_lock_biometrics_summary">Tike anuan’n i sa mma’n annzɛ i ɲrun’n su</string>
     <string name="notification_hidden_title">Ndɛ uflɛ</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Kpɛ kunngba cɛ, ɔ leman konte</string>
     <string name="email_failed">Ɔ kwlá tikeman e-mail appli’n su</string>
     <string name="website_failed">Ɔ kwlá tikeman lika sɔ’n</string>
+    <string name="app_lock_key_delete">Supprimer le dernier chiffre</string>
+    <string name="app_lock_dots_state">%1$d i %2$d nzɔliɛ</string>
+    <string name="app_lock_setup_next">Issi liɛ</string>
+    <string name="app_lock_too_many_attempts">Ɔ miɛnnin i ɲin kpa. Maan e yo ekun %1$d s nun.</string>
+    <string name="settings_forgot_pin">\?Amun wla w’a fi PIN’n su? Sɛ a nunnun appli’n i nun ndɛ’n, ɔ yo maan ɔ kaci. Be kanman ndɛ’m be ndɛ.</string>
+    <string name="app_lock_retry_biometrics">Maan e yo biométrique tikelɛ ekun</string>
 </resources>

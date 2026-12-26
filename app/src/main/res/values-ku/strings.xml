@@ -123,19 +123,13 @@
     <string name="app_lock_title">Mesaj têne girtin</string>
     <string name="app_lock_subtitle">PIN-a xwe binivîsin da ku vekin</string>
     <string name="app_lock_wrong_pin">PIN çewt</string>
-    <string name="app_lock_unlock">Vekirin</string>
-    <string name="app_lock_dialog_title">App lock</string>
     <string name="app_lock_set_hint">PINek 4-reqemî hilbijêrin</string>
     <string name="app_lock_confirm_hint">PIN-ê dubare bikin</string>
     <string name="app_lock_disable_hint">PIN-a heyî binivîsin da ku vekin</string>
     <string name="app_lock_pin_mismatch">PIN hev nagirin</string>
-    <string name="app_lock_pin_length">PIN divê 4 reqem be</string>
-    <string name="app_lock_enable">Vekirin</string>
-    <string name="app_lock_disable">Temirandin</string>
-    <string name="app_lock_biometrics">Bi biyometrîkan vekin</string>
     <string name="app_lock_use_pin">PIN bikar bînin</string>
     <string name="app_lock_change_pin">PIN biguherînin</string>
-    <string name="app_lock_current_hint">PIN a niha</string>
+    <string name="app_lock_current_hint">PIN-a heyî binivîse</string>
     <string name="settings_app_lock_biometrics">Biyometrîk</string>
     <string name="settings_app_lock_biometrics_summary">Bi şopa tilikê an rûyê xwe vekin</string>
     <string name="notification_hidden_title">Peyama nû</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Yek carî, bê hesab</string>
     <string name="email_failed">Nekarî sepana e-nameyê veke</string>
     <string name="website_failed">Nekarî lînkê veke</string>
+    <string name="app_lock_key_delete">Reqema dawî jêbirin</string>
+    <string name="app_lock_dots_state">%1$d ji %2$d reqeman</string>
+    <string name="app_lock_setup_next">Piştî</string>
+    <string name="app_lock_too_many_attempts">Gelek hewldan. %1$d s dîsa biceribîne</string>
+    <string name="settings_forgot_pin">PIN ji bîr kir? Paqijkirina daneyên sepanê wê ji nû ve vedike. Mesaj nayên bandor kirin.</string>
+    <string name="app_lock_retry_biometrics">Vekirina biyometrîk ji nû ve biceribîne</string>
 </resources>

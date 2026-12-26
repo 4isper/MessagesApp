@@ -123,19 +123,13 @@
     <string name="app_lock_title">Sporočila so zaklenjena</string>
     <string name="app_lock_subtitle">Vnesite PIN za odklepanje</string>
     <string name="app_lock_wrong_pin">Napačen PIN</string>
-    <string name="app_lock_unlock">Odkleni</string>
-    <string name="app_lock_dialog_title">Zaklepanje aplikacij</string>
     <string name="app_lock_set_hint">Izberite 4-mestno kodo PIN</string>
     <string name="app_lock_confirm_hint">Ponovite PIN</string>
     <string name="app_lock_disable_hint">Za izklop vnesite trenutni PIN</string>
     <string name="app_lock_pin_mismatch">PIN-a se ne ujemata</string>
-    <string name="app_lock_pin_length">PIN mora biti 4-mesten</string>
-    <string name="app_lock_enable">Vklopi</string>
-    <string name="app_lock_disable">Izklopi</string>
-    <string name="app_lock_biometrics">Odklepanje z biometrijo</string>
     <string name="app_lock_use_pin">Uporabi PIN</string>
     <string name="app_lock_change_pin">Spremeni PIN</string>
-    <string name="app_lock_current_hint">Trenutni PIN</string>
+    <string name="app_lock_current_hint">Vnesite trenutni PIN</string>
     <string name="settings_app_lock_biometrics">Biometrija</string>
     <string name="settings_app_lock_biometrics_summary">Odklepanje s prstnim odtisom ali obrazom</string>
     <string name="notification_hidden_title">Novo sporočilo</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Enkratno, brez računa</string>
     <string name="email_failed">E-poštne aplikacije ni bilo mogoče odpreti</string>
     <string name="website_failed">Povezave ni bilo mogoče odpreti</string>
+    <string name="app_lock_key_delete">Izbrišite zadnjo številko</string>
+    <string name="app_lock_dots_state">%1$d od %2$d števk</string>
+    <string name="app_lock_setup_next">Naprej</string>
+    <string name="app_lock_too_many_attempts">Preveč poskusov. Poskusite znova čez %1$d s</string>
+    <string name="settings_forgot_pin">Ste pozabili kodo PIN? Če počistite podatke aplikacije, jo ponastavite. To ne vpliva na sporočila.</string>
+    <string name="app_lock_retry_biometrics">Znova poskusite z biometričnim odklepanjem</string>
 </resources>

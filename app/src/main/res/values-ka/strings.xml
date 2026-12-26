@@ -123,19 +123,13 @@
     <string name="app_lock_title">შეტყობინებები დაბლოკილია</string>
     <string name="app_lock_subtitle">შეიყვანეთ თქვენი PIN განბლოკვისთვის</string>
     <string name="app_lock_wrong_pin">არასწორი PIN</string>
-    <string name="app_lock_unlock">განბლოკვა</string>
-    <string name="app_lock_dialog_title">აპლიკაციის დაბლოკვა</string>
     <string name="app_lock_set_hint">აირჩიეთ 4-ნიშნა PIN</string>
     <string name="app_lock_confirm_hint">გაიმეორეთ PIN</string>
     <string name="app_lock_disable_hint">ჩაწერეთ მიმდინარე PIN გამოსართავად</string>
     <string name="app_lock_pin_mismatch">PIN-კოდები არ ემთხვევა</string>
-    <string name="app_lock_pin_length">PIN უნდა იყოს 4 ციფრი</string>
-    <string name="app_lock_enable">ჩართეთ</string>
-    <string name="app_lock_disable">გამორთეთ</string>
-    <string name="app_lock_biometrics">განბლოკვა ბიომეტრიით</string>
     <string name="app_lock_use_pin">გამოიყენეთ PIN</string>
     <string name="app_lock_change_pin">PIN-ის შეცვლა</string>
-    <string name="app_lock_current_hint">მიმდინარე PIN</string>
+    <string name="app_lock_current_hint">შეიყვანეთ მიმდინარე PIN</string>
     <string name="settings_app_lock_biometrics">ბიომეტრია</string>
     <string name="settings_app_lock_biometrics_summary">განბლოკვა თითის ანაბეჭდით ან სახით</string>
     <string name="notification_hidden_title">ახალი შეტყობინება</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">ერთჯერადი, ანგარიშის გარეშე</string>
     <string name="email_failed">ელფოსტის აპის გახსნა ვერ მოხერხდა</string>
     <string name="website_failed">ლინკი ვერ გაიხსნა</string>
+    <string name="app_lock_key_delete">წაშალეთ ბოლო ციფრი</string>
+    <string name="app_lock_dots_state">%1$d %2$d ციფრიდან</string>
+    <string name="app_lock_setup_next">შემდეგი</string>
+    <string name="app_lock_too_many_attempts">ძალიან ბევრი მცდელობა. ხელახლა სცადეთ %1$d წამში</string>
+    <string name="settings_forgot_pin">დაგავიწყდათ PIN? აპლიკაციის მონაცემების გასუფთავება აღადგენს მას. შეტყობინებები არ იმოქმედებს.</string>
+    <string name="app_lock_retry_biometrics">ხელახლა სცადეთ ბიომეტრიული განბლოკვა</string>
 </resources>

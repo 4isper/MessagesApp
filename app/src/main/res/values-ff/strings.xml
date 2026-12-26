@@ -123,19 +123,13 @@
     <string name="app_lock_title">Mesaasuuji ina cokli</string>
     <string name="app_lock_subtitle">Winndu PIN maa ngam udditde</string>
     <string name="app_lock_wrong_pin">PIN mo sellaani</string>
-    <string name="app_lock_unlock">Uddit</string>
-    <string name="app_lock_dialog_title">Koppi app</string>
     <string name="app_lock_set_hint">Suɓo PIN mo limre 4</string>
     <string name="app_lock_confirm_hint">Fuɗɗito PIN oo</string>
     <string name="app_lock_disable_hint">Winndu PIN jooni oo ngam momtude</string>
     <string name="app_lock_pin_mismatch">PIN en njiidaani</string>
-    <string name="app_lock_pin_length">PIN ina foti wonde dijital 4</string>
-    <string name="app_lock_enable">Huɓɓu</string>
-    <string name="app_lock_disable">Mumtu</string>
-    <string name="app_lock_biometrics">Udditde e biometiri</string>
     <string name="app_lock_use_pin">Huutoro PIN</string>
     <string name="app_lock_change_pin">Waylu PIN</string>
-    <string name="app_lock_current_hint">PIN jooni oo</string>
+    <string name="app_lock_current_hint">Winndu PIN jooni oo</string>
     <string name="settings_app_lock_biometrics">Biyometrik</string>
     <string name="settings_app_lock_biometrics_summary">Udditde e mbaydi koppi walla yeeso</string>
     <string name="notification_hidden_title">Mesaas keso</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Wakkati gooto, alaa konngol</string>
     <string name="email_failed">Waawaa udditaade app imeel oo</string>
     <string name="website_failed">Waawaa udditde jokkorde ndee</string>
+    <string name="app_lock_key_delete">Mumtu diidi cakkitiiɗi ɗii</string>
+    <string name="app_lock_dots_state">%1$d e %2$d diidi</string>
+    <string name="app_lock_setup_next">Tokki</string>
+    <string name="app_lock_too_many_attempts">Enndude ina heewi. Enndu kadi e nder %1$d s</string>
+    <string name="settings_forgot_pin">Yejjitii PIN oo? Laɓɓinde dokke app oo ina reentoo ɗum. Mesaasuuji ɗii njiytaaka heen.</string>
+    <string name="app_lock_retry_biometrics">Enndu kadi udditde biometiri</string>
 </resources>

@@ -123,19 +123,13 @@
     <string name="app_lock_title">संदेश लॉक हो जाला</string>
     <string name="app_lock_subtitle">अनलॉक करे खातिर आपन पिन डालीं</string>
     <string name="app_lock_wrong_pin">गलत पिन बा</string>
-    <string name="app_lock_unlock">अनलॉक करीं</string>
-    <string name="app_lock_dialog_title">ऐप लॉक के बा</string>
     <string name="app_lock_set_hint">4 अंक के पिन चुनीं</string>
     <string name="app_lock_confirm_hint">पिन के दोहरावल जाला</string>
     <string name="app_lock_disable_hint">बंद होखे खातिर वर्तमान पिन दर्ज करीं</string>
     <string name="app_lock_pin_mismatch">पिन मेल ना खाला</string>
-    <string name="app_lock_pin_length">पिन 4 अंक के होखे के चाहीं</string>
-    <string name="app_lock_enable">चालू कर दिहल जाव</string>
-    <string name="app_lock_disable">बंद कर दिहल जाव</string>
-    <string name="app_lock_biometrics">बायोमेट्रिक के साथ अनलॉक करीं</string>
     <string name="app_lock_use_pin">पिन के इस्तेमाल करीं</string>
     <string name="app_lock_change_pin">पिन बदले के बा</string>
-    <string name="app_lock_current_hint">वर्तमान पिन के बा</string>
+    <string name="app_lock_current_hint">वर्तमान पिन दर्ज करीं</string>
     <string name="settings_app_lock_biometrics">बायोमेट्रिक के बारे में बतावल गइल बा</string>
     <string name="settings_app_lock_biometrics_summary">फिंगरप्रिंट भा चेहरा से अनलॉक करीं</string>
     <string name="notification_hidden_title">नया संदेश बा</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">एक बेर के, कवनो हिसाब ना</string>
     <string name="email_failed">ईमेल ऐप ना खोल पावल</string>
     <string name="website_failed">लिंक ना खोल पावल</string>
+    <string name="app_lock_key_delete">आखिरी अंक के हटा दिहल जाव</string>
+    <string name="app_lock_dots_state">%2$d अंक के %1$d बा</string>
+    <string name="app_lock_setup_next">अगिला</string>
+    <string name="app_lock_too_many_attempts">बहुते कोशिश कइल गइल. %1$d s में फिर से कोशिश करीं</string>
+    <string name="settings_forgot_pin">पिन भुला गइल बानी? ऐप के डेटा साफ कईला से एकरा के रीसेट क दिहल जाला। संदेशन पर कवनो असर ना पड़े.</string>
+    <string name="app_lock_retry_biometrics">बायोमेट्रिक अनलॉक के दोबारा कोशिश करीं</string>
 </resources>

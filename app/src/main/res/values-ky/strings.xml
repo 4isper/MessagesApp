@@ -123,19 +123,13 @@
     <string name="app_lock_title">Билдирүүлөр кулпуланган</string>
     <string name="app_lock_subtitle">Кулпуну ачуу үчүн PIN кодуңузду киргизиңиз</string>
     <string name="app_lock_wrong_pin">PIN туура эмес</string>
-    <string name="app_lock_unlock">Кулпуну ачуу</string>
-    <string name="app_lock_dialog_title">Колдонмонун кулпусу</string>
     <string name="app_lock_set_hint">4 орундуу PIN кодду тандаңыз</string>
     <string name="app_lock_confirm_hint">PIN кодду кайталаңыз</string>
     <string name="app_lock_disable_hint">Өчүрүү үчүн учурдагы PIN кодду киргизиңиз</string>
     <string name="app_lock_pin_mismatch">PIN коддор дал келбейт</string>
-    <string name="app_lock_pin_length">PIN код 4 сандан турушу керек</string>
-    <string name="app_lock_enable">Күйгүзүү</string>
-    <string name="app_lock_disable">Өчүрүү</string>
-    <string name="app_lock_biometrics">Биометрика менен кулпусун ачыңыз</string>
     <string name="app_lock_use_pin">PIN кодду колдонуңуз</string>
     <string name="app_lock_change_pin">PIN кодун өзгөртүү</string>
-    <string name="app_lock_current_hint">Учурдагы PIN</string>
+    <string name="app_lock_current_hint">Учурдагы PIN кодду киргизиңиз</string>
     <string name="settings_app_lock_biometrics">Биометрика</string>
     <string name="settings_app_lock_biometrics_summary">Кулпуну манжа изи же жүз менен ачыңыз</string>
     <string name="notification_hidden_title">Жаңы билдирүү</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Бир жолу, эсеп жок</string>
     <string name="email_failed">Электрондук почта колдонмосу ачылган жок</string>
     <string name="website_failed">Шилтеме ачылбай койду</string>
+    <string name="app_lock_key_delete">Акыркы цифраны өчүрүңүз</string>
+    <string name="app_lock_dots_state">%1$d ичинен %2$d сан</string>
+    <string name="app_lock_setup_next">Кийинки</string>
+    <string name="app_lock_too_many_attempts">Өтө көп аракет. %1$d с кийин кайталап көрүңүз</string>
+    <string name="settings_forgot_pin">PIN кодду унутуп калдыңызбы? Колдонмонун дайындарын тазалоо аны баштапкы абалга келтирет. Билдирүүлөр таасир этпейт.</string>
+    <string name="app_lock_retry_biometrics">Биометрикалык кулпусун ачууну кайталап көрүңүз</string>
 </resources>

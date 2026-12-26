@@ -123,19 +123,13 @@
     <string name="app_lock_title">پیام ها قفل شده اند</string>
     <string name="app_lock_subtitle">برای باز کردن قفل PIN خود را وارد کنید</string>
     <string name="app_lock_wrong_pin">پین اشتباه</string>
-    <string name="app_lock_unlock">باز کنید</string>
-    <string name="app_lock_dialog_title">قفل اپلیکیشن</string>
     <string name="app_lock_set_hint">یک PIN 4 رقمی را انتخاب کنید</string>
     <string name="app_lock_confirm_hint">پین را تکرار کنید</string>
     <string name="app_lock_disable_hint">برای خاموش کردن PIN فعلی را وارد کنید</string>
     <string name="app_lock_pin_mismatch">پین ها با هم مطابقت ندارند</string>
-    <string name="app_lock_pin_length">PIN باید 4 رقم باشد</string>
-    <string name="app_lock_enable">روشن کنید</string>
-    <string name="app_lock_disable">خاموش کنید</string>
-    <string name="app_lock_biometrics">با بایومتریک باز کنید</string>
     <string name="app_lock_use_pin">از پین استفاده کنید</string>
     <string name="app_lock_change_pin">تغییر پین</string>
-    <string name="app_lock_current_hint">پین فعلی</string>
+    <string name="app_lock_current_hint">پین فعلی را وارد کنید</string>
     <string name="settings_app_lock_biometrics">بایومتریک</string>
     <string name="settings_app_lock_biometrics_summary">باز کردن با اثر انگشت یا چهره</string>
     <string name="notification_hidden_title">پیام جدید</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">یک بار، بدون حساب</string>
     <string name="email_failed">اپلیکیشن ایمیل را باز کرده نتوانست</string>
     <string name="website_failed">لینک را باز کرده نتوانست</string>
+    <string name="app_lock_key_delete">آخرین رقم را حذف کنید</string>
+    <string name="app_lock_dots_state">%1$d از %2$d رقم</string>
+    <string name="app_lock_setup_next">بعدی</string>
+    <string name="app_lock_too_many_attempts">تلاش های خیلی زیاد. در %1$d s دوباره تلاش کنید</string>
+    <string name="settings_forgot_pin">پین را فراموش کردید؟ پاک کردن معلومات اپلیکیشن آنرا از سر میگیرد. پیام ها متاثر نمیشوند.</string>
+    <string name="app_lock_retry_biometrics">باز کردن بایومتریک را دوباره امتحان کنید</string>
 </resources>

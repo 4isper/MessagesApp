@@ -123,19 +123,13 @@
     <string name="app_lock_title">Les messages sont verrouillés</string>
     <string name="app_lock_subtitle">Entrez votre NIP pour déverrouiller</string>
     <string name="app_lock_wrong_pin">Code NIP incorrect</string>
-    <string name="app_lock_unlock">Ouvrir</string>
-    <string name="app_lock_dialog_title">Verrouillage d\'application</string>
     <string name="app_lock_set_hint">Choisissez un NIP à 4 chiffres</string>
     <string name="app_lock_confirm_hint">Répétez le NIP</string>
     <string name="app_lock_disable_hint">Entrez le NIP actuel pour désactiver</string>
     <string name="app_lock_pin_mismatch">Les NIP ne correspondent pas</string>
-    <string name="app_lock_pin_length">Le NIP doit être composé de 4 chiffres</string>
-    <string name="app_lock_enable">Allumer</string>
-    <string name="app_lock_disable">Éteindre</string>
-    <string name="app_lock_biometrics">Déverrouillez avec la biométrie</string>
     <string name="app_lock_use_pin">Utiliser le NIP</string>
     <string name="app_lock_change_pin">Changer le NIP</string>
-    <string name="app_lock_current_hint">Code NIP actuel</string>
+    <string name="app_lock_current_hint">Entrez le NIP actuel</string>
     <string name="settings_app_lock_biometrics">Biométrie</string>
     <string name="settings_app_lock_biometrics_summary">Déverrouiller avec l\'empreinte digitale ou le visage</string>
     <string name="notification_hidden_title">Nouveau message</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Une fois, pas de compte</string>
     <string name="email_failed">Impossible d\'ouvrir l\'application de messagerie</string>
     <string name="website_failed">Impossible d\'ouvrir le lien</string>
+    <string name="app_lock_key_delete">Supprimer le dernier chiffre</string>
+    <string name="app_lock_dots_state">%1$d sur %2$d chiffres</string>
+    <string name="app_lock_setup_next">Suivant</string>
+    <string name="app_lock_too_many_attempts">Trop de tentatives. Réessayez dans %1$d s</string>
+    <string name="settings_forgot_pin">Avez-vous oublié le NIP ? La suppression des données de l\'application la réinitialise. Les messages ne sont pas affectés.</string>
+    <string name="app_lock_retry_biometrics">Réessayez le déverrouillage biométrique</string>
 </resources>

@@ -123,19 +123,13 @@
     <string name="app_lock_title">سنیہے لاک ہو گئے نیں</string>
     <string name="app_lock_subtitle">انلاک کرن لئی اپنا پن درج کرو</string>
     <string name="app_lock_wrong_pin">غلط پن</string>
-    <string name="app_lock_unlock">انلاک کرو</string>
-    <string name="app_lock_dialog_title">ایپ لاک</string>
     <string name="app_lock_set_hint">4 ہندسیاں دا پن چنو</string>
     <string name="app_lock_confirm_hint">پن دہراؤ</string>
     <string name="app_lock_disable_hint">بند کرن لئی موجودہ پن درج کرو</string>
     <string name="app_lock_pin_mismatch">پن میل نئیں کھاندے</string>
-    <string name="app_lock_pin_length">پن 4 ہندسے دا ہونا چائیدا اے</string>
-    <string name="app_lock_enable">آن کرو</string>
-    <string name="app_lock_disable">بند کرو</string>
-    <string name="app_lock_biometrics">بائیومیٹرک دے نال انلاک کرو</string>
     <string name="app_lock_use_pin">پن ورتو</string>
     <string name="app_lock_change_pin">پن بدلو</string>
-    <string name="app_lock_current_hint">موجودہ پن</string>
+    <string name="app_lock_current_hint">موجودہ پن درج کرو</string>
     <string name="settings_app_lock_biometrics">بائیو میٹرکس</string>
     <string name="settings_app_lock_biometrics_summary">فنگر پرنٹ یا چہرے نال انلاک کرو</string>
     <string name="notification_hidden_title">نواں سنیہا</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">اک واری، کوئی اکاؤنٹ نئیں</string>
     <string name="email_failed">ای میل ایپ نئیں کھول سکیا</string>
     <string name="website_failed">لنک نئیں کھولیا جا سکیا</string>
+    <string name="app_lock_key_delete">آخری ہندسہ مٹا دیو</string>
+    <string name="app_lock_dots_state">%2$d ہندسےآں چوں %1$d</string>
+    <string name="app_lock_setup_next">اگلا</string>
+    <string name="app_lock_too_many_attempts">بہت ساریاں کوششاں۔ %1$d s چ دوبارہ کوشش کرو</string>
+    <string name="settings_forgot_pin">پن بھل گئے او؟ ایپ دا ڈیٹا صاف کرن نال ایہ ری سیٹ ہو جاندا اے۔ سنیہے متاثر نئیں ہوندے۔</string>
+    <string name="app_lock_retry_biometrics">بائیو میٹرک ان لاک دوبارہ آزماؤ</string>
 </resources>

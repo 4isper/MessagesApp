@@ -123,19 +123,13 @@
     <string name="app_lock_title">I messaggi son bloccæ .</string>
     <string name="app_lock_subtitle">Inserî o seu PIN pe desbloccâ</string>
     <string name="app_lock_wrong_pin">PIN errou</string>
-    <string name="app_lock_unlock">Sbloccâ</string>
-    <string name="app_lock_dialog_title">Blocco de app</string>
     <string name="app_lock_set_hint">Sceglie un PIN à 4 çiffre</string>
     <string name="app_lock_confirm_hint">Repeti o PIN .</string>
     <string name="app_lock_disable_hint">Imprimme o PIN corrente pe desmette</string>
     <string name="app_lock_pin_mismatch">I PIN no correspondan</string>
-    <string name="app_lock_pin_length">O PIN o dev\'ëse 4 çiffre</string>
-    <string name="app_lock_enable">Açende</string>
-    <string name="app_lock_disable">Spegne</string>
-    <string name="app_lock_biometrics">Sbloccâ co-a biometria</string>
     <string name="app_lock_use_pin">Utilizzâ o PIN</string>
     <string name="app_lock_change_pin">Cangiâ o PIN</string>
-    <string name="app_lock_current_hint">PIN corrente</string>
+    <string name="app_lock_current_hint">Inserî o PIN corrente</string>
     <string name="settings_app_lock_biometrics">Biometria</string>
     <string name="settings_app_lock_biometrics_summary">Sbloccâ con l\'impronta digitale ò a faccia</string>
     <string name="notification_hidden_title">Neuvo messaggio</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Unna vòtta, nisciun conto</string>
     <string name="email_failed">No l\'é stæto poscibile arvî l\'app pe email</string>
     <string name="website_failed">No l\'é stæto poscibile arvî o link</string>
+    <string name="app_lock_key_delete">Cancellâ l\'urtima çiffra</string>
+    <string name="app_lock_dots_state">%1$d de çiffre %2$d</string>
+    <string name="app_lock_setup_next">Pròscimo</string>
+    <string name="app_lock_too_many_attempts">Tròppo tentativi. Provâ torna inte %1$d s</string>
+    <string name="settings_forgot_pin">Ti t\'æ desmentegou o PIN? A cançellaçion di dæti de l\'app a ô resetta. I messaggi no son interessæ.</string>
+    <string name="app_lock_retry_biometrics">Provâ torna o sblocco biometrico</string>
 </resources>

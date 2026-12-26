@@ -123,19 +123,13 @@
     <string name="app_lock_title">Tlajtoli tsaktok</string>
     <string name="app_lock_subtitle">Xikijkuilo mo PIN para tijtlapos</string>
     <string name="app_lock_wrong_pin">PIN tlen ax nelia</string>
-    <string name="app_lock_unlock">Xijtlapoli</string>
-    <string name="app_lock_dialog_title">App lock</string>
     <string name="app_lock_set_hint">Xijtlapejpeni se PIN tlen kipia naui dígitos</string>
     <string name="app_lock_confirm_hint">Xijchiua nopa PIN</string>
     <string name="app_lock_disable_hint">Xikijkuilo nopa PIN tlen tijpia para tijtlamis</string>
     <string name="app_lock_pin_mismatch">PINs ax sanse</string>
-    <string name="app_lock_pin_length">PIN moneki kipias naui dígitos</string>
-    <string name="app_lock_enable">Xijtlapoli</string>
-    <string name="app_lock_disable">Xi tlami</string>
-    <string name="app_lock_biometrics">Xijtlapo ika biometría</string>
     <string name="app_lock_use_pin">Xitekiui PIN</string>
     <string name="app_lock_change_pin">Xijpatla PIN</string>
-    <string name="app_lock_current_hint">PIN tlen nama</string>
+    <string name="app_lock_current_hint">Xikijkuilo nopa PIN tlen tijpixtok</string>
     <string name="settings_app_lock_biometrics">Biometría</string>
     <string name="settings_app_lock_biometrics_summary">Xijtlapo ika momajpil o ika moixko</string>
     <string name="notification_hidden_title">Yankuik tlajtoli</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">San se uelta, ax onka cuenta</string>
     <string name="email_failed">Ax ueliyaya tijtlapos nopa correo electrónico</string>
     <string name="website_failed">Ax ueliyaya tijtlapos nopa link</string>
+    <string name="app_lock_key_delete">Xikixti nopa tlami dígito</string>
+    <string name="app_lock_dots_state">%1$d tlen %2$d dígitos</string>
+    <string name="app_lock_setup_next">Tech</string>
+    <string name="app_lock_too_many_attempts">Miak tlatlanilistli. Xijyejyeko sempa ipan %1$d s</string>
+    <string name="settings_forgot_pin">¿Tikilkauak nopa PIN? Kema tijpajpakas nopa datos tlen nopa aplicación, sampa kitlalis. Nopa tlajtoli ax tleno ki chiua.</string>
+    <string name="app_lock_retry_biometrics">Xijyejyeko sempa tijtlapos biométrico</string>
 </resources>

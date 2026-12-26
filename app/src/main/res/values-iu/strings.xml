@@ -123,19 +123,13 @@
     <string name="app_lock_title">ᑐᓴᒐᒃᓴᑦ ᑮᒃᓯᒪᕗᑦ</string>
     <string name="app_lock_subtitle">ᑎᑎᕋᕐᓗᒍ PIN-ᒋᔭᐃᑦ ᒪᑐᐃᖅᓯᓂᐊᕐᓗᑎᑦ</string>
     <string name="app_lock_wrong_pin">ᑕᒻᒪᖅᓯᒪᔪᖅ PIN</string>
-    <string name="app_lock_unlock">ᒪᑐᐃᕐᓗᒍ</string>
-    <string name="app_lock_dialog_title">ᖃᕆᑕᐅᔭᒃᑯᑦ ᒪᑐ</string>
     <string name="app_lock_set_hint">ᓂᕈᐊᕐᓗᑎᑦ ᑎᓴᒪᓂᒃ ᓈᓴᐅᑎᓕᖕᒥᒃ PIN-ᒥᒃ</string>
     <string name="app_lock_confirm_hint">ᐅᖃᒃᑲᓐᓂᕐᓗᒍ PIN</string>
     <string name="app_lock_disable_hint">ᑎᑎᕋᕐᓗᒍ ᒫᓐᓇᐅᔪᖅ PIN ᖃᒥᑦᑎᓂᐊᕐᓗᒍ</string>
     <string name="app_lock_pin_mismatch">PIN-ᖑᓂᕋᖅᑕᐅᔪᑦ ᐊᔾᔨᒌᙱᓚᑦ</string>
-    <string name="app_lock_pin_length">PIN ᑎᓴᒪᓂᒃ ᓈᓴᐅᑎᖃᕆᐊᖃᖅᐳᖅ</string>
-    <string name="app_lock_enable">ᐃᑭᓪᓗᒍ</string>
-    <string name="app_lock_disable">ᖃᒥᑦᑎᓗᒍ</string>
-    <string name="app_lock_biometrics">ᒪᑐᐃᖅᓯᓗᓂ ᑎᒥᒃᑯᑦ ᖃᐅᔨᓴᕈᑎᓂᒃ</string>
     <string name="app_lock_use_pin">ᐊᑐᕐᓗᒍ PIN</string>
     <string name="app_lock_change_pin">ᐊᓯᔾᔨᕐᓗᒍ PIN</string>
-    <string name="app_lock_current_hint">ᒫᓐᓇᐅᔪᖅ PIN</string>
+    <string name="app_lock_current_hint">ᑎᑎᕋᕐᓗᒍ ᒫᓐᓇᐅᔪᖅ PIN</string>
     <string name="settings_app_lock_biometrics">ᑎᒥᒃᑯᑦ ᖃᐅᔨᓴᕈᑏᑦ</string>
     <string name="settings_app_lock_biometrics_summary">ᒪᑐᐃᕐᓗᒍ ᑎᒥᐅᑉ ᑎᑎᕋᐅᔭᖅᓯᒪᓂᖓᓄᑦ ᐅᕝᕙᓘᓐᓃᑦ ᑮᓇᖓᓄᑦ</string>
     <string name="notification_hidden_title">ᓄᑖᖅ ᑐᓴᒐᒃᓴᖅ</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">ᐊᑕᐅᓯᐊᕐᓗᓂ, ᐊᑭᓕᒃᓴᖃᙱᓪᓗᓂ</string>
     <string name="email_failed">ᒪᑐᐃᖅᓯᔪᓐᓇᙱᓚᖅ ᐃᕐᖐᓐᓈᖅᑕᐅᑎᒃᑯᑦ ᖃᕆᑕᐅᔭᒃᑯᑦ ᑐᒃᓯᕋᐅᑎᒥᒃ</string>
     <string name="website_failed">ᒪᑐᐃᕈᓐᓇᓚᐅᙱᓚᕋ ᖃᕆᑕᐅᔭᒃᑯᑦ ᑐᕌᕈᑎᖓ</string>
+    <string name="app_lock_key_delete">ᐲᕐᓗᒍ ᑭᖑᓪᓕᖅᐹᖅ ᓈᓴᐅᑎ</string>
+    <string name="app_lock_dots_state">%1$d ᐅᑯᓇᙵᑦ %2$d ᓈᓴᐅᑎᑦ</string>
+    <string name="app_lock_setup_next">ᑭᖑᓪᓕᖅ</string>
+    <string name="app_lock_too_many_attempts">ᐊᒥᓱᐊᖅᑎᓗᐊᖅᑐᑎᒃ ᐱᓇᓱᐊᕐᓂᐅᔪᑦ. ᐆᒃᑐᒃᑲᓐᓂᕆᑦ %1$d s ᐃᓗᐊᓂ</string>
+    <string name="settings_forgot_pin">ᐳᐃᒍᖅᐱᐅᒃ ᓇᓗᓇᐃᒃᑯᑕᖅ? ᐲᔭᐃᓂᖅ ᖃᕆᑕᐅᔭᒃᑯᑦ ᑐᑭᓯᒋᐊᕈᑎᒃᓴᓂᒃ ᐋᖅᑭᒃᓱᐃᒃᑲᓐᓂᖅᐳᖅ. ᑐᓴᒐᒃᓴᐃᑦ ᐊᒃᑐᖅᑕᐅᓯᒪᙱᑦᑐᑦ.</string>
+    <string name="app_lock_retry_biometrics">ᐆᒃᑐᒃᑲᓐᓂᕐᓗᒍ ᐆᒪᔪᕐᓄᑦ ᒪᑐᐃᖅᓯᔾᔪᑎ</string>
 </resources>

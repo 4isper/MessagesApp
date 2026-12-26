@@ -123,19 +123,13 @@
     <string name="app_lock_title">Beskeder er låst</string>
     <string name="app_lock_subtitle">Indtast din pinkode for at låse op</string>
     <string name="app_lock_wrong_pin">Forkert pinkode</string>
-    <string name="app_lock_unlock">Lås op</string>
-    <string name="app_lock_dialog_title">App lås</string>
     <string name="app_lock_set_hint">Vælg en 4-cifret PIN-kode</string>
     <string name="app_lock_confirm_hint">Gentag PIN-koden</string>
     <string name="app_lock_disable_hint">Indtast den aktuelle PIN-kode for at slukke</string>
     <string name="app_lock_pin_mismatch">PIN-koder stemmer ikke overens</string>
-    <string name="app_lock_pin_length">PIN-koden skal være på 4 cifre</string>
-    <string name="app_lock_enable">Tænd</string>
-    <string name="app_lock_disable">Sluk</string>
-    <string name="app_lock_biometrics">Lås op med biometri</string>
     <string name="app_lock_use_pin">Brug PIN</string>
     <string name="app_lock_change_pin">Skift pinkode</string>
-    <string name="app_lock_current_hint">Nuværende pinkode</string>
+    <string name="app_lock_current_hint">Indtast den aktuelle PIN-kode</string>
     <string name="settings_app_lock_biometrics">Biometri</string>
     <string name="settings_app_lock_biometrics_summary">Lås op med fingeraftryk eller ansigt</string>
     <string name="notification_hidden_title">Ny besked</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Engangs, ingen konto</string>
     <string name="email_failed">Kunne ikke åbne e-mail-appen</string>
     <string name="website_failed">Kunne ikke åbne linket</string>
+    <string name="app_lock_key_delete">Slet det sidste ciffer</string>
+    <string name="app_lock_dots_state">%1$d af %2$d cifre</string>
+    <string name="app_lock_setup_next">Næste</string>
+    <string name="app_lock_too_many_attempts">For mange forsøg. Prøv igen om %1$d s</string>
+    <string name="settings_forgot_pin">Har du glemt PIN-koden? Rydning af appens data nulstiller den. Beskeder påvirkes ikke.</string>
+    <string name="app_lock_retry_biometrics">Prøv biometrisk oplåsning igen</string>
 </resources>

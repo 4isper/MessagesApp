@@ -123,19 +123,13 @@
     <string name="app_lock_title">Mikenji idi mikanga</string>
     <string name="app_lock_subtitle">Funda PIN webe bua kunzulula</string>
     <string name="app_lock_wrong_pin">PIN mubi</string>
-    <string name="app_lock_unlock">Kangula</string>
-    <string name="app_lock_dialog_title">App lock</string>
     <string name="app_lock_set_hint">Sungula PIN wa nomba 4</string>
     <string name="app_lock_confirm_hint">Upingaje PIN</string>
     <string name="app_lock_disable_hint">Funda PIN wa mpindieu bua kujima</string>
     <string name="app_lock_pin_mismatch">Ma PIN kaena apetangana to</string>
-    <string name="app_lock_pin_length">PIN udi ne tshia kuikala ne nomba 4</string>
-    <string name="app_lock_enable">Temesha</string>
-    <string name="app_lock_disable">Jima</string>
-    <string name="app_lock_biometrics">Kukangula ne biometre</string>
     <string name="app_lock_use_pin">Ingidija PIN</string>
     <string name="app_lock_change_pin">Shintulula PIN</string>
-    <string name="app_lock_current_hint">PIN wa mpindieu</string>
+    <string name="app_lock_current_hint">Funda PIN udiku mpindieu</string>
     <string name="settings_app_lock_biometrics">Biometrie</string>
     <string name="settings_app_lock_biometrics_summary">Kangula ne tshimanyishilu tshia munu anyi mpala</string>
     <string name="notification_hidden_title">Mukenji mupiamupia</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Musangu umua, kakuyi konte</string>
     <string name="email_failed">Kakuvua mushindu wa kunzulula programe wa email to</string>
     <string name="website_failed">Kakuvua mushindu wa kunzulula tshisanji to</string>
+    <string name="app_lock_key_delete">Supula nomba wa ndekelu</string>
+    <string name="app_lock_dots_state">%1$d wa %2$d nomba</string>
+    <string name="app_lock_setup_next">Bidi bilonda</string>
+    <string name="app_lock_too_many_attempts">Diteta dia bungi. Teta kabidi mu %1$d s</string>
+    <string name="settings_forgot_pin">Udi mupue PIN muoyo anyi? Kumbusha bintu bia mu tshiamu kudi kutshipingaja. Mikenji kayena inyanguka to.</string>
+    <string name="app_lock_retry_biometrics">Teta kabidi tshiunzulula tshia biometric</string>
 </resources>

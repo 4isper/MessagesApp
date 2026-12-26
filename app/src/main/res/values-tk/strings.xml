@@ -123,19 +123,13 @@
     <string name="app_lock_title">Habarlar gulplandy</string>
     <string name="app_lock_subtitle">Gulpy açmak üçin PIN-i giriziň</string>
     <string name="app_lock_wrong_pin">Nädogry PIN</string>
-    <string name="app_lock_unlock">Gulpy aç</string>
-    <string name="app_lock_dialog_title">Programma gulpy</string>
     <string name="app_lock_set_hint">4 sanly PIN saýlaň</string>
     <string name="app_lock_confirm_hint">PIN-i gaýtalaň</string>
     <string name="app_lock_disable_hint">Öçürmek üçin häzirki PIN-i giriziň</string>
     <string name="app_lock_pin_mismatch">PIN-ler gabat gelenok</string>
-    <string name="app_lock_pin_length">PIN 4 san bolmaly</string>
-    <string name="app_lock_enable">Işlediň</string>
-    <string name="app_lock_disable">Öçür</string>
-    <string name="app_lock_biometrics">Biometrika bilen açyň</string>
     <string name="app_lock_use_pin">PIN ulanyň</string>
     <string name="app_lock_change_pin">PIN üýtgediň</string>
-    <string name="app_lock_current_hint">Häzirki PIN</string>
+    <string name="app_lock_current_hint">Häzirki PIN-i giriziň</string>
     <string name="settings_app_lock_biometrics">Biometrika</string>
     <string name="settings_app_lock_biometrics_summary">Barmak yzy ýa-da ýüzi bilen açyň</string>
     <string name="notification_hidden_title">Täze habar</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Bir gezeklik, hasap ýok</string>
     <string name="email_failed">E-poçta programmasyny açyp bolmady</string>
     <string name="website_failed">Baglanyşygy açyp bolmady</string>
+    <string name="app_lock_key_delete">Soňky belgini pozuň</string>
+    <string name="app_lock_dots_state">%1$d%2$d sanlardan</string>
+    <string name="app_lock_setup_next">Indiki</string>
+    <string name="app_lock_too_many_attempts">Gaty köp synanyşyk. %1$d s-de gaýtadan synanyşyň</string>
+    <string name="settings_forgot_pin">PIN ýatdan çykardyňyzmy? Programmanyň maglumatlaryny arassalamak ony täzeden düzýär. Habarlara täsir edilmeýär.</string>
+    <string name="app_lock_retry_biometrics">Biometrik gulpy täzeden synap görüň</string>
 </resources>

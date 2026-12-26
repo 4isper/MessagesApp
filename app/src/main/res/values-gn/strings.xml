@@ -123,19 +123,13 @@
     <string name="app_lock_title">Marandu oñemboty</string>
     <string name="app_lock_subtitle">Emoinge nde PIN edesblokea hag̃ua</string>
     <string name="app_lock_wrong_pin">PIN vai</string>
-    <string name="app_lock_unlock">Desbloqueo</string>
-    <string name="app_lock_dialog_title">App bloqueo rehegua</string>
     <string name="app_lock_set_hint">Eiporavo peteĩ PIN 4 dígito rehegua</string>
     <string name="app_lock_confirm_hint">Ejapo jey pe PIN</string>
     <string name="app_lock_disable_hint">Eike PIN ko’áĝagua embogue haĝua</string>
     <string name="app_lock_pin_mismatch">Umi PIN ndojoajúi</string>
-    <string name="app_lock_pin_length">PIN oguerekova’erã 4 dígito</string>
-    <string name="app_lock_enable">Oñembogue</string>
-    <string name="app_lock_disable">Oñembogue</string>
-    <string name="app_lock_biometrics">Ojepe’a biometría rupive</string>
     <string name="app_lock_use_pin">Eipuru PIN</string>
     <string name="app_lock_change_pin">Omoambue PIN</string>
-    <string name="app_lock_current_hint">PIN ko’áĝagua</string>
+    <string name="app_lock_current_hint">Emoinge PIN ko’áĝagua</string>
     <string name="settings_app_lock_biometrics">Biométrica rehegua</string>
     <string name="settings_app_lock_biometrics_summary">Ojepe’a huella digital térã hova reheve</string>
     <string name="notification_hidden_title">Marandu pyahu</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Peteĩ jey, ndaipóri cuenta</string>
     <string name="email_failed">Ndaikatúi ojeipe’a pe aplicación correo electrónico rehegua</string>
     <string name="website_failed">Ndaikatúi ojeipe\'a pe enlace</string>
+    <string name="app_lock_key_delete">Embogue pe dígito paha</string>
+    <string name="app_lock_dots_state">%1$d umi %2$d dígito-gui</string>
+    <string name="app_lock_setup_next">Ag̃ui</string>
+    <string name="app_lock_too_many_attempts">Hetaiterei ñeha’ã. Eñeha\'ã jey %1$d s-pe</string>
+    <string name="settings_forgot_pin">¿Hesarái piko pe PIN-gui? Oñemopotĩvo umi dato app rehegua omoĩjey. Marandu ndojehúi mba’eve.</string>
+    <string name="app_lock_retry_biometrics">Eñeha’ã jey desbloqueo biométrico rehegua</string>
 </resources>

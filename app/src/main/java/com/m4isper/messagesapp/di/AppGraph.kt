@@ -36,10 +36,12 @@ import com.m4isper.messagesapp.domain.usecase.SetSpamAddressUseCase
 import com.m4isper.messagesapp.domain.usecase.ShouldArchiveIncomingUseCase
 import com.m4isper.messagesapp.domain.usecase.UpdateScheduledMessageUseCase
 import com.m4isper.messagesapp.presentation.incoming.FailedSendAutoRetry
+import com.m4isper.messagesapp.presentation.security.AppLockAttempts
 import com.m4isper.messagesapp.presentation.security.ChatLockSession
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.DependencyGraph
 import dev.zacsweers.metro.Provides
+import dev.zacsweers.metro.SingleIn
 import dev.zacsweers.metrox.viewmodel.ViewModelGraph
 
 @DependencyGraph(AppScope::class)
@@ -133,6 +135,9 @@ interface AppGraph :
     /** Открытые по PIN закрытые чаты: сеанс сбрасывается, когда приложение снова запирается. */
     val chatLockSession: ChatLockSession
 
+    /** Неудачные попытки PIN: общая пауза после серии ошибок для всех экранов замка. */
+    val appLockAttempts: AppLockAttempts
+
     /** Будильник отложенного SMS снимает запись из локального хранилища после отправки. */
     val cancelScheduledMessage: CancelScheduledMessageUseCase
 
@@ -165,6 +170,10 @@ interface AppGraph :
 
     @Provides
     fun provideContext(application: Application): Context = application.applicationContext
+
+    @Provides
+    @SingleIn(AppScope::class)
+    fun provideAppLockAttempts(): AppLockAttempts = AppLockAttempts()
 
     @DependencyGraph.Factory
     fun interface Factory {

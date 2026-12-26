@@ -123,19 +123,13 @@
     <string name="app_lock_title">Повідомлення заблоковані</string>
     <string name="app_lock_subtitle">Введіть PIN-код, щоб розблокувати</string>
     <string name="app_lock_wrong_pin">Неправильний PIN-код</string>
-    <string name="app_lock_unlock">Розблокувати</string>
-    <string name="app_lock_dialog_title">Блокування програми</string>
     <string name="app_lock_set_hint">Виберіть 4-значний PIN-код</string>
     <string name="app_lock_confirm_hint">Повторіть PIN-код</string>
     <string name="app_lock_disable_hint">Введіть поточний PIN-код, щоб вимкнути</string>
     <string name="app_lock_pin_mismatch">PIN-коди не збігаються</string>
-    <string name="app_lock_pin_length">PIN-код має складатися з 4 цифр</string>
-    <string name="app_lock_enable">Увімкніть</string>
-    <string name="app_lock_disable">Вимкнути</string>
-    <string name="app_lock_biometrics">Розблокування за допомогою біометрії</string>
     <string name="app_lock_use_pin">Використовуйте PIN-код</string>
     <string name="app_lock_change_pin">Змінити PIN-код</string>
-    <string name="app_lock_current_hint">Поточний PIN-код</string>
+    <string name="app_lock_current_hint">Введіть поточний PIN-код</string>
     <string name="settings_app_lock_biometrics">Біометрія</string>
     <string name="settings_app_lock_biometrics_summary">Розблокуйте за допомогою відбитка пальця або обличчя</string>
     <string name="notification_hidden_title">Нове повідомлення</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Одноразово, без рахунку</string>
     <string name="email_failed">Не вдалося відкрити програму електронної пошти</string>
     <string name="website_failed">Не вдалося відкрити посилання</string>
+    <string name="app_lock_key_delete">Видалити останню цифру</string>
+    <string name="app_lock_dots_state">%1$d з %2$d цифр</string>
+    <string name="app_lock_setup_next">Далі</string>
+    <string name="app_lock_too_many_attempts">Забагато спроб. Повторіть спробу через %1$d с</string>
+    <string name="settings_forgot_pin">Забули PIN-код? Очищення даних програми скидає її налаштування. На повідомлення це не впливає.</string>
+    <string name="app_lock_retry_biometrics">Повторіть спробу біометричного розблокування</string>
 </resources>

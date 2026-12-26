@@ -123,19 +123,13 @@
     <string name="app_lock_title">Pasan lah takunci</string>
     <string name="app_lock_subtitle">Masuakkan PIN Sanak untuak mambukak kunci</string>
     <string name="app_lock_wrong_pin">PIN nan salah</string>
-    <string name="app_lock_unlock">Bukak kunci</string>
-    <string name="app_lock_dialog_title">Kunci aplikasi</string>
     <string name="app_lock_set_hint">Piliah PIN 4 digit</string>
     <string name="app_lock_confirm_hint">Ulang PIN</string>
     <string name="app_lock_disable_hint">Masuakkan PIN kini untuak mamatian</string>
     <string name="app_lock_pin_mismatch">PIN indak cocok</string>
-    <string name="app_lock_pin_length">PIN harus 4 angka</string>
-    <string name="app_lock_enable">Hiduik an</string>
-    <string name="app_lock_disable">Matikan</string>
-    <string name="app_lock_biometrics">Bukak kunci jo biometrik</string>
     <string name="app_lock_use_pin">Gunoan PIN</string>
     <string name="app_lock_change_pin">Ganti PIN</string>
-    <string name="app_lock_current_hint">PIN kini</string>
+    <string name="app_lock_current_hint">Masuakkan PIN kini</string>
     <string name="settings_app_lock_biometrics">Biometrik</string>
     <string name="settings_app_lock_biometrics_summary">Bukak kunci jo sidik jari atau muko</string>
     <string name="notification_hidden_title">Pasan baru</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Sakali sajo, indak ado rekening</string>
     <string name="email_failed">Indak dapek mambuka aplikasi email</string>
     <string name="website_failed">Indak dapek mambukak linknyo</string>
+    <string name="app_lock_key_delete">Hapuih angko tarakhia</string>
+    <string name="app_lock_dots_state">%1$d dari %2$d angka</string>
+    <string name="app_lock_setup_next">Barikuiknyo</string>
+    <string name="app_lock_too_many_attempts">Talampau banyak usaho. Cubo baliak dalam %1$d s</string>
+    <string name="settings_forgot_pin">Lupo PINnyo? Mambarasiahan data aplikasi tu ma-resetnyo. Pasan indak kanai.</string>
+    <string name="app_lock_retry_biometrics">Cubo baliak mambukak kunci biometrik</string>
 </resources>

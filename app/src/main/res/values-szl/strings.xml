@@ -123,19 +123,13 @@
     <string name="app_lock_title">Wiadōmości sōm zablokowane</string>
     <string name="app_lock_subtitle">Wkludź swōj PIN, coby ôdblokować</string>
     <string name="app_lock_wrong_pin">Niywłaściwy PIN</string>
-    <string name="app_lock_unlock">Ôdblokowanie</string>
-    <string name="app_lock_dialog_title">Blokada aplikacyje</string>
     <string name="app_lock_set_hint">Ôbiyraj 4-cyfrowy PIN</string>
     <string name="app_lock_confirm_hint">Powtōrz PIN</string>
     <string name="app_lock_disable_hint">Wkludź teroźny PIN, coby wyłōnczyć</string>
     <string name="app_lock_pin_mismatch">PIN-y niy ôdpadajōm</string>
-    <string name="app_lock_pin_length">PIN musi być 4 cyfrowy</string>
-    <string name="app_lock_enable">Włōncz</string>
-    <string name="app_lock_disable">Wyłōnczyć</string>
-    <string name="app_lock_biometrics">Ôdblokować ze pōmocōm biōmetryje</string>
     <string name="app_lock_use_pin">Użyj PIN</string>
     <string name="app_lock_change_pin">Zmiyń PIN</string>
-    <string name="app_lock_current_hint">Teroźny PIN</string>
+    <string name="app_lock_current_hint">Wkludź teroźny PIN</string>
     <string name="settings_app_lock_biometrics">Biōmetryjo</string>
     <string name="settings_app_lock_biometrics_summary">Ôdblokować ze pōmocōm ôdcisku palca abo gyzichtu</string>
     <string name="notification_hidden_title">Nowo wiadōmość</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Jednorazowy, bez kōnta</string>
     <string name="email_failed">Niy mōg ôtworzyć aplikacyje e-mail</string>
     <string name="website_failed">Niy mōg ôtworzyć linku</string>
+    <string name="app_lock_key_delete">Usuń ôstatnio cyfra</string>
+    <string name="app_lock_dots_state">%1$d z %2$d cyfr</string>
+    <string name="app_lock_setup_next">Nastympny</string>
+    <string name="app_lock_too_many_attempts">Za moc prōb. Sprōbuj jeszcze raz w %1$d s</string>
+    <string name="settings_forgot_pin">Zapōmniołeś PIN? Wyczyszczynie danych aplikacyje resetuje je. Wiadōmości niy sōm wpłyniynte.</string>
+    <string name="app_lock_retry_biometrics">Sprōbuj ponownie biōmetryczne ôdblokowanie</string>
 </resources>

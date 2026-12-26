@@ -123,19 +123,13 @@
     <string name="app_lock_title">Dieđut leat giddejuvvon</string>
     <string name="app_lock_subtitle">Čále iežat PIN-koda vai beasat rahpat</string>
     <string name="app_lock_wrong_pin">Boastut PIN-koda</string>
-    <string name="app_lock_unlock">Raba</string>
-    <string name="app_lock_dialog_title">Áppa lássin</string>
     <string name="app_lock_set_hint">Vállje njealjesiffáraš PIN-koda</string>
     <string name="app_lock_confirm_hint">Geahča PIN-koda</string>
     <string name="app_lock_disable_hint">Čále dálá PIN-koda vai sáhtát heaittihit</string>
     <string name="app_lock_pin_mismatch">PIN-kodat eai heive oktii</string>
-    <string name="app_lock_pin_length">PIN-koda galgá leat 4 siffara</string>
-    <string name="app_lock_enable">Váldde johtui</string>
-    <string name="app_lock_disable">Heaitte</string>
-    <string name="app_lock_biometrics">Rahpat biometriijain</string>
     <string name="app_lock_use_pin">Geavat PIN-koda</string>
     <string name="app_lock_change_pin">Rievdat PIN-koda</string>
-    <string name="app_lock_current_hint">Dálá PIN-koda</string>
+    <string name="app_lock_current_hint">Čále dálá PIN-koda</string>
     <string name="settings_app_lock_biometrics">Biometriija</string>
     <string name="settings_app_lock_biometrics_summary">Raba giehtačállosiin dahje čalmmiiguin</string>
     <string name="notification_hidden_title">Ođđa diehtu</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Ovtta geardde, ii konto</string>
     <string name="email_failed">Ii sáhttán rahpat e-poastaáppa</string>
     <string name="website_failed">Ii sáhttán rahpat liŋkka</string>
+    <string name="app_lock_key_delete">Deaddilat maŋimuš logu</string>
+    <string name="app_lock_dots_state">%1$d %2$d siffaris</string>
+    <string name="app_lock_setup_next">Čuovvovaš</string>
+    <string name="app_lock_too_many_attempts">Ollu geahččaleamit. Geahččal fas %1$d s</string>
+    <string name="settings_forgot_pin">Leat go vajálduhttán PIN-koda? Go buhtistit áppa dieđuid, de dat nuppástuvvá. Dieđut eai váikkuhuvvo.</string>
+    <string name="app_lock_retry_biometrics">Geahččal ođđasit biometriijalaš rahpama</string>
 </resources>

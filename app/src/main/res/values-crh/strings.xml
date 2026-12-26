@@ -123,19 +123,13 @@
     <string name="app_lock_title">Хаберлер килитленген .</string>
     <string name="app_lock_subtitle">Къулфны ачмакъ ичюн PIN-кодны кирсетинъиз .</string>
     <string name="app_lock_wrong_pin">Янълыш PIN</string>
-    <string name="app_lock_unlock">Къулфны ачмакъ .</string>
-    <string name="app_lock_dialog_title">Къулланманынъ килити</string>
     <string name="app_lock_set_hint">ракъамлы PIN-кодны сечип алынъыз .</string>
     <string name="app_lock_confirm_hint">ПИН-кодны текрарла .</string>
     <string name="app_lock_disable_hint">Сёндюрмек ичюн шимдики PIN-кодны кирсетинъиз .</string>
     <string name="app_lock_pin_mismatch">ПИН-кодлар келишмей</string>
-    <string name="app_lock_pin_length">ПИН 4 ракъамлы олмакъ керек .</string>
-    <string name="app_lock_enable">Якъынъыз .</string>
-    <string name="app_lock_disable">Сёндюрмек .</string>
-    <string name="app_lock_biometrics">Биометрия ярдымынен къулфны ачынъыз .</string>
     <string name="app_lock_use_pin">PIN-кодны къулланынъыз .</string>
     <string name="app_lock_change_pin">PIN-кодны денъиштиринъиз</string>
-    <string name="app_lock_current_hint">Шимдики PIN-код</string>
+    <string name="app_lock_current_hint">Шимдики PIN-кодны кирсетинъиз .</string>
     <string name="settings_app_lock_biometrics">Биометрия</string>
     <string name="settings_app_lock_biometrics_summary">Пармакъ излеринен я да бетнен килитни ачынъыз .</string>
     <string name="notification_hidden_title">Янъы хабер .</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Бир керелик, эсап ёкъ</string>
     <string name="email_failed">Электрон почта къулланмасыны ачып оламады</string>
     <string name="website_failed">Ссылканы ачып оламады .</string>
+    <string name="app_lock_key_delete">Сонъки ракъамны ёкъ этинъиз .</string>
+    <string name="app_lock_dots_state">%2$d ракъамларындан %1$d</string>
+    <string name="app_lock_setup_next">Невбеттеки</string>
+    <string name="app_lock_too_many_attempts">Пек чокъ тырышувлар. %1$d s ичинде кене тырышынъыз.</string>
+    <string name="settings_forgot_pin">ПИН-кодны унуттынъмы? Къошманынъ малюматларыны темизлемек оны янъыдан тиклей. Хаберлерге тесир этмей.</string>
+    <string name="app_lock_retry_biometrics">Биометрик къулфны ачмакъны янъыдан бакъынъыз .</string>
 </resources>

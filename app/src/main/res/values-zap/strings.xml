@@ -123,19 +123,13 @@
     <string name="app_lock_title">Ca mensaje ca raca bloquear cani .</string>
     <string name="app_lock_subtitle">Bicaa PIN stiluʼ para guiree ni .</string>
     <string name="app_lock_wrong_pin">PIN ni cadi jneza</string>
-    <string name="app_lock_unlock">Desbloquear</string>
-    <string name="app_lock_dialog_title">Bloqueo de aplicación</string>
     <string name="app_lock_set_hint">Bicaa ti PIN de 4 dígitos .</string>
     <string name="app_lock_confirm_hint">Biʼniʼ repetir PIN .</string>
     <string name="app_lock_disable_hint">Bicaa PIN actual para gucueezaluʼ .</string>
     <string name="app_lock_pin_mismatch">Ca PIN ca cadi dxandíʼ cani .</string>
-    <string name="app_lock_pin_length">PIN ca naquiiñeʼ gapa ni 4 dígito .</string>
-    <string name="app_lock_enable">Bicaa .</string>
-    <string name="app_lock_disable">Bicueeza .</string>
-    <string name="app_lock_biometrics">Desbloquear né biometría .</string>
     <string name="app_lock_use_pin">Biquiiñeʼ PIN</string>
     <string name="app_lock_change_pin">Bichaa PIN</string>
-    <string name="app_lock_current_hint">PIN ni nuu yanna</string>
+    <string name="app_lock_current_hint">Bicaa PIN ni nuu yanna .</string>
     <string name="settings_app_lock_biometrics">Biometría</string>
     <string name="settings_app_lock_biometrics_summary">Desbloquear con huella digital o cara .</string>
     <string name="notification_hidden_title">Mensaje nacubi</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Ti biaje si, qué gapa cuenta .</string>
     <string name="email_failed">Qué ñanda diʼ nuxheleʼ aplicación de correu electrónicu .</string>
     <string name="website_failed">Qué ñanda diʼ nuxheleʼ enlace que .</string>
+    <string name="app_lock_key_delete">Biʼniʼ borrar últimu dígito ca .</string>
+    <string name="app_lock_dots_state">%1$d de %2$d dígitos</string>
+    <string name="app_lock_setup_next">Sti</string>
+    <string name="app_lock_too_many_attempts">Nabé stale intento bíʼnibe. Biiyaʼ sti biaje lu %1$d s .</string>
+    <string name="settings_forgot_pin">Pa guiaandaʼ lii PIN stiluʼ la? Ora ribeecabe ca datu stiʼ aplicación ca, raca restablecer ni. Ca mensaje ca maʼ qué raca afectar cani.</string>
+    <string name="app_lock_retry_biometrics">Biʼniʼ desbloquear biométrico sti biaje .</string>
 </resources>

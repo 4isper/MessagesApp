@@ -123,19 +123,13 @@
     <string name="app_lock_title">Ginkandado an mga mensahe .</string>
     <string name="app_lock_subtitle">Igsulod an imo PIN para ma-abrihan .</string>
     <string name="app_lock_wrong_pin">Sayop nga PIN</string>
-    <string name="app_lock_unlock">Abrihi</string>
-    <string name="app_lock_dialog_title">Pag-lock han app</string>
     <string name="app_lock_set_hint">Pili hin 4-ka-digit nga PIN .</string>
     <string name="app_lock_confirm_hint">Utroha an PIN .</string>
     <string name="app_lock_disable_hint">Igsulod an yana nga PIN para mapatay .</string>
     <string name="app_lock_pin_mismatch">Diri magkatugbang an mga PIN</string>
-    <string name="app_lock_pin_length">Kinahanglan 4 ka numero an PIN .</string>
-    <string name="app_lock_enable">Paandara</string>
-    <string name="app_lock_disable">Parongon</string>
-    <string name="app_lock_biometrics">Abrihi gamit an biometrik</string>
     <string name="app_lock_use_pin">Gamita an PIN</string>
     <string name="app_lock_change_pin">Bag-oha an PIN</string>
-    <string name="app_lock_current_hint">Yana nga PIN</string>
+    <string name="app_lock_current_hint">Igsulod an yana nga PIN .</string>
     <string name="settings_app_lock_biometrics">Biometrik</string>
     <string name="settings_app_lock_biometrics_summary">Abrihi gamit an marka han tudlo o nawong .</string>
     <string name="notification_hidden_title">Bag-o nga mensahe</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Usa ka beses, waray kuwenta .</string>
     <string name="email_failed">Waray maabrihi an app han email</string>
     <string name="website_failed">Waray maabrihi an link</string>
+    <string name="app_lock_key_delete">Paraa an urhi nga numero .</string>
+    <string name="app_lock_dots_state">%1$d han %2$d nga numero</string>
+    <string name="app_lock_setup_next">Sunod</string>
+    <string name="app_lock_too_many_attempts">Sobra kadamo nga mga pagsari. Sulayi utro ha %1$d s .</string>
+    <string name="settings_forgot_pin">Nahikalimot ka han PIN? An paglimpyo han datos han app nagpapabalik hito. Diri apektado an mga mensahe.</string>
+    <string name="app_lock_retry_biometrics">Sarihi utro an pag-abri han biometric</string>
 </resources>

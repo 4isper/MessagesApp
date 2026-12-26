@@ -123,19 +123,13 @@
     <string name="app_lock_title">Melaetsa e notletsoe</string>
     <string name="app_lock_subtitle">Kenya PIN ea hau ho notlolla</string>
     <string name="app_lock_wrong_pin">PIN e fosahetse</string>
-    <string name="app_lock_unlock">Notlolla</string>
-    <string name="app_lock_dialog_title">Sesebelisoa sa senotlolo</string>
     <string name="app_lock_set_hint">Khetha PIN ea linomoro tse 4</string>
     <string name="app_lock_confirm_hint">Pheta PIN</string>
     <string name="app_lock_disable_hint">Kenya PIN ea hajoale ho tima</string>
     <string name="app_lock_pin_mismatch">Li-PIN ha li lumellane</string>
-    <string name="app_lock_pin_length">PIN e tlameha ho ba linomoro tse 4</string>
-    <string name="app_lock_enable">Bulela</string>
-    <string name="app_lock_disable">Koala</string>
-    <string name="app_lock_biometrics">Notlolla ka biometrics</string>
     <string name="app_lock_use_pin">Sebelisa PIN</string>
     <string name="app_lock_change_pin">Fetola PIN</string>
-    <string name="app_lock_current_hint">PIN ea hajoale</string>
+    <string name="app_lock_current_hint">Kenya PIN ea hajoale</string>
     <string name="settings_app_lock_biometrics">Biometrics</string>
     <string name="settings_app_lock_biometrics_summary">Notlolla ka menoana kapa sefahleho</string>
     <string name="notification_hidden_title">Molaetsa o mocha</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Nako e le \'ngoe, ha ho na akhaonto</string>
     <string name="email_failed">E hlolehile ho bula sesebelisoa sa lengolo-tsoibila</string>
     <string name="website_failed">E hlolehile ho bula sehokelo</string>
+    <string name="app_lock_key_delete">Hlakola nomoro ea ho qetela</string>
+    <string name="app_lock_dots_state">%1$d ea %2$d linomoro</string>
+    <string name="app_lock_setup_next">E \'ngoe</string>
+    <string name="app_lock_too_many_attempts">Maiteko a mangata haholo. Leka hape ka mor\'a %1$d s</string>
+    <string name="settings_forgot_pin">U lebetse PIN? Ho hlakola data ea sesebelisoa ho e khutlisa. Melaetsa ha e amehe.</string>
+    <string name="app_lock_retry_biometrics">Leka hape ho notlolla biometric</string>
 </resources>

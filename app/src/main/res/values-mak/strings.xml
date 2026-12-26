@@ -123,19 +123,13 @@
     <string name="app_lock_title">Pesan ni kunci</string>
     <string name="app_lock_subtitle">Pa\'nassaang PINnu untu\' ansungkei</string>
     <string name="app_lock_wrong_pin">PIN sala</string>
-    <string name="app_lock_unlock">Buka kunci</string>
-    <string name="app_lock_dialog_title">Kunci aplikasi</string>
     <string name="app_lock_set_hint">Pilei PIN 4 digit</string>
     <string name="app_lock_confirm_hint">Ulangi PIN</string>
     <string name="app_lock_disable_hint">Pa\'nassaang PIN kamma kammayya anne untu\' ampamatei</string>
     <string name="app_lock_pin_mismatch">PIN tena nasangkamma</string>
-    <string name="app_lock_pin_length">PIN musti 4 digit</string>
-    <string name="app_lock_enable">Nyala</string>
-    <string name="app_lock_disable">matei</string>
-    <string name="app_lock_biometrics">Buka kunci siagang biometrik</string>
     <string name="app_lock_use_pin">Pakei PIN</string>
     <string name="app_lock_change_pin">Pinra PIN</string>
-    <string name="app_lock_current_hint">PIN kamma kammayya anne</string>
+    <string name="app_lock_current_hint">Pa\'nassaang PIN kamma kammayya anne</string>
     <string name="settings_app_lock_biometrics">Biometrik</string>
     <string name="settings_app_lock_biometrics_summary">Buka kunci siagang sidik jari atau rupanna</string>
     <string name="notification_hidden_title">Pappasanna beru</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">se\'re wattu, tena akun</string>
     <string name="email_failed">Tena nakkulle ansungkei aplikasi email</string>
     <string name="website_failed">Tena nakkulle ansungkei linkna</string>
+    <string name="app_lock_key_delete">Hapus digit terakhir</string>
+    <string name="app_lock_dots_state">%1$d battu ri %2$d digit</string>
+    <string name="app_lock_setup_next">Lebakna</string>
+    <string name="app_lock_too_many_attempts">Jai sikali usaha. Cobai pole ri %1$d s</string>
+    <string name="settings_forgot_pin">Nukaluppai PIN? Pa\'le\'ba\'na data app a\'reset poleang. Pesan tena na ni pengaruhi.</string>
+    <string name="app_lock_retry_biometrics">Cobai pole buka kunci biometrik</string>
 </resources>

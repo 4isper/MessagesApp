@@ -123,19 +123,13 @@
     <string name="app_lock_title">Хыпарсем питӗрӗннӗ</string>
     <string name="app_lock_subtitle">Уҫма PIN-кода кӗртӗр</string>
     <string name="app_lock_wrong_pin">Йӑнӑш PIN</string>
-    <string name="app_lock_unlock">Уҫ</string>
-    <string name="app_lock_dialog_title">Приложени ҫӑраҫҫи</string>
     <string name="app_lock_set_hint">4-цифрӑллӑ PIN-кода суйласа илӗр</string>
     <string name="app_lock_confirm_hint">PIN-кода тепӗр хут ҫырӑр</string>
     <string name="app_lock_disable_hint">Сӳнтерме хальхи PIN-кода кӗртӗр</string>
     <string name="app_lock_pin_mismatch">PIN-кодсем пӗр пек мар</string>
-    <string name="app_lock_pin_length">PIN 4 цифрӑллӑ пулмалла</string>
-    <string name="app_lock_enable">Включить</string>
-    <string name="app_lock_disable">Сӳнтер</string>
-    <string name="app_lock_biometrics">Биометрипе уҫӑр</string>
     <string name="app_lock_use_pin">PIN-кодпа усӑ курӑр</string>
     <string name="app_lock_change_pin">PIN-кода улӑштарӑр</string>
-    <string name="app_lock_current_hint">Хальхи PIN</string>
+    <string name="app_lock_current_hint">Хальхи PIN-кода кӗртӗр</string>
     <string name="settings_app_lock_biometrics">Биометри</string>
     <string name="settings_app_lock_biometrics_summary">Пӳрне йӗрӗпе е питпе уҫӑр</string>
     <string name="notification_hidden_title">Çӗнӗ хыпар</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Пӗр хутчен, аккаунтсӑр</string>
     <string name="email_failed">Электронлӑ почта приложенине уҫаймарӑм</string>
     <string name="website_failed">Ссылкӑна уҫаймарӑм</string>
+    <string name="app_lock_key_delete">Юлашки цифрӑна кӑларса пӑрахӑр</string>
+    <string name="app_lock_dots_state">%1$d %2$d цифрӑсенчен</string>
+    <string name="app_lock_setup_next">Тепри</string>
+    <string name="app_lock_too_many_attempts">Ытла та нумай хӑтланни. %1$d s хыҫҫӑн тепӗр хут тытӑнса пӑхӑр</string>
+    <string name="settings_forgot_pin">PIN-кода маннӑ-и? Приложени даннӑйӗсене тасатни ӑна ҫӗнӗрен пуҫлать. Хыпарсем ҫине витӗм кӳмеҫҫӗ.</string>
+    <string name="app_lock_retry_biometrics">Биометриллӗ ҫыхӑнӑва тепӗр хут уҫса пӑхӑр</string>
 </resources>

@@ -123,19 +123,13 @@
     <string name="app_lock_title">Mesaĝoj estas ŝlositaj</string>
     <string name="app_lock_subtitle">Enigu vian PIN por malŝlosi</string>
     <string name="app_lock_wrong_pin">Malĝusta PIN</string>
-    <string name="app_lock_unlock">Malŝlosu</string>
-    <string name="app_lock_dialog_title">Aplika seruro</string>
     <string name="app_lock_set_hint">Elektu 4-ciferan PIN</string>
     <string name="app_lock_confirm_hint">Ripetu la PIN</string>
     <string name="app_lock_disable_hint">Enigu nunan PIN por malŝalti</string>
     <string name="app_lock_pin_mismatch">PIN-oj ne kongruas</string>
-    <string name="app_lock_pin_length">PIN devas esti 4 ciferoj</string>
-    <string name="app_lock_enable">Ŝaltu</string>
-    <string name="app_lock_disable">Malŝaltu</string>
-    <string name="app_lock_biometrics">Malŝlosu per biometriko</string>
     <string name="app_lock_use_pin">Uzu PIN</string>
     <string name="app_lock_change_pin">Ŝanĝu PIN</string>
-    <string name="app_lock_current_hint">Nuna PIN</string>
+    <string name="app_lock_current_hint">Enigu la nunan PIN</string>
     <string name="settings_app_lock_biometrics">Biometriko</string>
     <string name="settings_app_lock_biometrics_summary">Malŝlosu per fingrospuro aŭ vizaĝo</string>
     <string name="notification_hidden_title">Nova mesaĝo</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Unufoja, neniu konto</string>
     <string name="email_failed">Ne eblis malfermi la retpoŝtan apon</string>
     <string name="website_failed">Ne eblis malfermi la ligilon</string>
+    <string name="app_lock_key_delete">Forigu la lastan ciferon</string>
+    <string name="app_lock_dots_state">%1$d el %2$d ciferoj</string>
+    <string name="app_lock_setup_next">Poste</string>
+    <string name="app_lock_too_many_attempts">Tro da provoj. Provu denove en %1$d s</string>
+    <string name="settings_forgot_pin">Ĉu vi forgesis la PIN? Malplenigante la datumojn de la programo restarigas ĝin. Mesaĝoj ne estas tuŝitaj.</string>
+    <string name="app_lock_retry_biometrics">Reprovi biometrian malŝlosi</string>
 </resources>

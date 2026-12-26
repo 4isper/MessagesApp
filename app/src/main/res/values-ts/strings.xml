@@ -123,19 +123,13 @@
     <string name="app_lock_title">Mahungu ya lotleriwile</string>
     <string name="app_lock_subtitle">Nghenisa PIN ya wena ku pfula</string>
     <string name="app_lock_wrong_pin">PIN leyi hoxeke</string>
-    <string name="app_lock_unlock">Pfula swilo</string>
-    <string name="app_lock_dialog_title">Xilotlelo xa app</string>
     <string name="app_lock_set_hint">Hlawula PIN ya 4-digit</string>
     <string name="app_lock_confirm_hint">Phindha PIN</string>
     <string name="app_lock_disable_hint">Nghenisa PIN ya sweswi ku tima</string>
     <string name="app_lock_pin_mismatch">Ti PIN a ti fambelani</string>
-    <string name="app_lock_pin_length">PIN yi fanele ku va 4 wa tidijithali</string>
-    <string name="app_lock_enable">Vulavula hi ku pfula</string>
-    <string name="app_lock_disable">Tima tima</string>
-    <string name="app_lock_biometrics">Pfula hi byometriki</string>
     <string name="app_lock_use_pin">Tirhisa PIN</string>
     <string name="app_lock_change_pin">Cinca PIN</string>
-    <string name="app_lock_current_hint">PIN ya sweswi</string>
+    <string name="app_lock_current_hint">Nghenisa PIN ya sweswi</string>
     <string name="settings_app_lock_biometrics">Bayometriki</string>
     <string name="settings_app_lock_biometrics_summary">Pfula hi xikombiso xa tintiho kumbe xikandza</string>
     <string name="notification_hidden_title">Rungula lerintshwa</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Nkarhi wun’we, ku hava akhawunti</string>
     <string name="email_failed">A swi swi kotanga ku pfula app ya email</string>
     <string name="website_failed">A swi swi kotanga ku pfula xihlanganisi</string>
+    <string name="app_lock_key_delete">Susa dijiti yo hetelela</string>
+    <string name="app_lock_dots_state">%1$d ya %2$d ya tidijithali</string>
+    <string name="app_lock_setup_next">Landzelaka</string>
+    <string name="app_lock_too_many_attempts">Ku ringeta ko tala ngopfu. Ringeta nakambe eka %1$d s</string>
+    <string name="settings_forgot_pin">U rivele PIN? Ku basisa data ya app swi yi tlherisela. Mahungu a ma khumbeki.</string>
+    <string name="app_lock_retry_biometrics">Ringeta nakambe ku pfula hi byometriki</string>
 </resources>

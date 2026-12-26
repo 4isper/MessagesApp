@@ -123,19 +123,13 @@
     <string name="app_lock_title">پیغامونه بند دي</string>
     <string name="app_lock_subtitle">د خلاصولو لپاره خپل PIN دننه کړئ</string>
     <string name="app_lock_wrong_pin">غلط PIN</string>
-    <string name="app_lock_unlock">خلاصول</string>
-    <string name="app_lock_dialog_title">د اپلیکیشن لاک</string>
     <string name="app_lock_set_hint">د 4 عددي PIN غوره کړئ</string>
     <string name="app_lock_confirm_hint">PIN تکرار کړئ</string>
     <string name="app_lock_disable_hint">د بندولو لپاره اوسنی PIN دننه کړئ</string>
     <string name="app_lock_pin_mismatch">PINs سره سمون نه خوري</string>
-    <string name="app_lock_pin_length">PIN باید 4 عددي وي</string>
-    <string name="app_lock_enable">چالانول</string>
-    <string name="app_lock_disable">بندول</string>
-    <string name="app_lock_biometrics">د بایومیټریک سره خلاص کړئ</string>
     <string name="app_lock_use_pin">PIN وکاروئ</string>
     <string name="app_lock_change_pin">PIN بدل کړئ</string>
-    <string name="app_lock_current_hint">اوسنی PIN</string>
+    <string name="app_lock_current_hint">اوسنی PIN دننه کړئ</string>
     <string name="settings_app_lock_biometrics">بایومتریک</string>
     <string name="settings_app_lock_biometrics_summary">د ګوتو نښې یا مخ سره خلاص کړئ</string>
     <string name="notification_hidden_title">نوی پیغام</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">یو ځل، هیڅ حساب نشته</string>
     <string name="email_failed">د بریښنالیک ایپ خلاص نشو</string>
     <string name="website_failed">لینک خلاص نشو</string>
+    <string name="app_lock_key_delete">وروستۍ عدد ړنګ کړئ</string>
+    <string name="app_lock_dots_state">%1$d د %2$d عددونه</string>
+    <string name="app_lock_setup_next">بل</string>
+    <string name="app_lock_too_many_attempts">ډیرې هڅې. په %1$d کې بیا هڅه وکړئ</string>
+    <string name="settings_forgot_pin">PIN هېر شوی؟ د ایپ ډیټا پاکول دا بیا تنظیموي. پیغامونه اغیزمن ندي.</string>
+    <string name="app_lock_retry_biometrics">د بایومتریک انلاک بیا هڅه وکړئ</string>
 </resources>

@@ -123,19 +123,13 @@
     <string name="app_lock_title">Masenyie bara balan</string>
     <string name="app_lock_subtitle">Wo xa PIN sEbE ala ko wo xa a rabi</string>
     <string name="app_lock_wrong_pin">PIN kobi</string>
-    <string name="app_lock_unlock">A rabi</string>
-    <string name="app_lock_dialog_title">App lock</string>
     <string name="app_lock_set_hint">PIN 4 sugandi</string>
     <string name="app_lock_confirm_hint">PIN man gbilen</string>
     <string name="app_lock_disable_hint">Wo xa PIN sEbE ala ko a xa kana</string>
     <string name="app_lock_pin_mismatch">PINs mu lanma</string>
-    <string name="app_lock_pin_length">PIN lan ma a xa findi 4 nan na</string>
-    <string name="app_lock_enable">A rafelen</string>
-    <string name="app_lock_disable">A faxa</string>
-    <string name="app_lock_biometrics">A rabi biometriki ra</string>
     <string name="app_lock_use_pin">PIN usi</string>
     <string name="app_lock_change_pin">PIN masara</string>
-    <string name="app_lock_current_hint">PIN yakOsi</string>
+    <string name="app_lock_current_hint">Wo yi PIN sEbE</string>
     <string name="settings_app_lock_biometrics">Biometrie</string>
     <string name="settings_app_lock_biometrics_summary">A rabi wo bElExE ra xa na mu wo yatagi ra</string>
     <string name="notification_hidden_title">Masenyi nEnE</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">waxati keren, kOnti yo mu na</string>
     <string name="email_failed">Wo mu nOma email appli rabi de</string>
     <string name="website_failed">A mu nOma na link rabi de</string>
+    <string name="app_lock_key_delete">Wo xa digiti dOnxE ba</string>
+    <string name="app_lock_dots_state">%1$d of %2$d digits</string>
+    <string name="app_lock_setup_next">Yaré</string>
+    <string name="app_lock_too_many_attempts">A wuyaxi. Wo man xa kata %1$d s</string>
+    <string name="settings_forgot_pin">Wo nE nE PIN ma? App xa kEdie raxafe a ra gbilen ma nE. Masenyie mu kanama.</string>
+    <string name="app_lock_retry_biometrics">Wo xa biometriki rafelen manE</string>
 </resources>

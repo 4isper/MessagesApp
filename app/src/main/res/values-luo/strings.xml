@@ -123,19 +123,13 @@
     <string name="app_lock_title">Oboke osegoki</string>
     <string name="app_lock_subtitle">Ndik PIN mari mondo iyaw</string>
     <string name="app_lock_wrong_pin">PIN marach</string>
-    <string name="app_lock_unlock">Yar dhoot</string>
-    <string name="app_lock_dialog_title">Loko program</string>
     <string name="app_lock_set_hint">Yier PIN ma nigi namba 4</string>
     <string name="app_lock_confirm_hint">Dwok PIN</string>
     <string name="app_lock_disable_hint">Ndik PIN ma sani mondo ilor</string>
     <string name="app_lock_pin_mismatch">PIN ok chalre</string>
-    <string name="app_lock_pin_length">PIN nyaka bed gi namba 4</string>
-    <string name="app_lock_enable">Yak</string>
-    <string name="app_lock_disable">Otur</string>
-    <string name="app_lock_biometrics">Yar dhoot ka itiyo gi pimimetri</string>
     <string name="app_lock_use_pin">Ti kod PIN</string>
     <string name="app_lock_change_pin">Loki PIN</string>
-    <string name="app_lock_current_hint">PIN ma sani</string>
+    <string name="app_lock_current_hint">Iketo PIN ma sani</string>
     <string name="settings_app_lock_biometrics">Biometri</string>
     <string name="settings_app_lock_biometrics_summary">Yar dhoot ka itiyo gi ranyisi mar lith lwedo kata wang\'</string>
     <string name="notification_hidden_title">Oda manyien</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Dichiel, onge akaunt</string>
     <string name="email_failed">Ok nyal yawo program mar oro e-mail</string>
     <string name="website_failed">Ok nyal yawo link</string>
+    <string name="app_lock_key_delete">Ruch namba mogik</string>
+    <string name="app_lock_dots_state">%1$d mar namba %2$d</string>
+    <string name="app_lock_setup_next">Machiegni</string>
+    <string name="app_lock_too_many_attempts">Too many attempts. Try again in %1$d s</string>
+    <string name="settings_forgot_pin">Be wiye wil gi PIN? Ka igolo data mag programno, ibiro dwokogi kendo. Oboke ok yudre.</string>
+    <string name="app_lock_retry_biometrics">Tem kendo golo bayometri</string>
 </resources>

@@ -123,19 +123,13 @@
     <string name="app_lock_title">Pabesen sampun kakunci</string>
     <string name="app_lock_subtitle">Unggahang PIN Sametoné anggén mukak kunci</string>
     <string name="app_lock_wrong_pin">PIN sané iwang</string>
-    <string name="app_lock_unlock">Bukak kunci</string>
-    <string name="app_lock_dialog_title">Kunci apl</string>
     <string name="app_lock_set_hint">Pilih PIN 4 digit</string>
     <string name="app_lock_confirm_hint">Wawanin PIN</string>
     <string name="app_lock_disable_hint">Unggahang PIN sané mangkin anggén matiang</string>
     <string name="app_lock_pin_mismatch">PIN nénten cocok</string>
-    <string name="app_lock_pin_length">PIN mangda 4 digit</string>
-    <string name="app_lock_enable">Idupang</string>
-    <string name="app_lock_disable">Matiang</string>
-    <string name="app_lock_biometrics">Bukak kunci nganggén biometrik</string>
     <string name="app_lock_use_pin">Anggén PIN</string>
     <string name="app_lock_change_pin">Uwah PIN</string>
-    <string name="app_lock_current_hint">PIN sané mangkin</string>
+    <string name="app_lock_current_hint">Unggahang PIN sané mangkin</string>
     <string name="settings_app_lock_biometrics">Biometrik</string>
     <string name="settings_app_lock_biometrics_summary">Bukak kunci nganggén sidik jari utawi prarain</string>
     <string name="notification_hidden_title">Pabesen anyar</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Apisan, nénten wénten akun</string>
     <string name="email_failed">Nénten prasida mukak apl email</string>
     <string name="website_failed">Nénten prasida mukak cantélan</string>
+    <string name="app_lock_key_delete">Icalang angka sané kaping untat</string>
+    <string name="app_lock_dots_state">%1$d saking angka %2$d</string>
+    <string name="app_lock_setup_next">Salanjutné</string>
+    <string name="app_lock_too_many_attempts">Kaliwat akeh utsaha. Indayang malih ring %1$d s</string>
+    <string name="settings_forgot_pin">Lali PIN? Ngicalang data apl pacang ngatur malih. Pabesen nénten keni panglalah.</string>
+    <string name="app_lock_retry_biometrics">Indayang malih bukak kunci biometrik</string>
 </resources>

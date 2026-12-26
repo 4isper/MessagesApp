@@ -123,19 +123,13 @@
     <string name="app_lock_title">Wël aacï keek thiöök nhïïm</string>
     <string name="app_lock_subtitle">Tääu ë PIN du yic ba ɣöt liep</string>
     <string name="app_lock_wrong_pin">PIN cie yic</string>
-    <string name="app_lock_unlock">Liepthok</string>
-    <string name="app_lock_dialog_title">App thiök</string>
     <string name="app_lock_set_hint">Kuany PIN nɔŋ nambaai kaa 4</string>
     <string name="app_lock_confirm_hint">Dhuɔ̈kë PIN</string>
     <string name="app_lock_disable_hint">Tääu ë PIN ëmɛn bï yïn jäl</string>
     <string name="app_lock_pin_mismatch">PINs acie thöŋ</string>
-    <string name="app_lock_pin_length">PIN adhil ya nambaai kaa 4</string>
-    <string name="app_lock_enable">Tääu ë</string>
-    <string name="app_lock_disable">Cuɔp</string>
-    <string name="app_lock_biometrics">Liepthok në käke thëm</string>
     <string name="app_lock_use_pin">Luɔ̈ɔ̈i ë PIN</string>
     <string name="app_lock_change_pin">Waar PIN</string>
-    <string name="app_lock_current_hint">PIN de yemɛɛn</string>
+    <string name="app_lock_current_hint">Tääu ë PIN ëmɛn</string>
     <string name="settings_app_lock_biometrics">Käke Thëm</string>
     <string name="settings_app_lock_biometrics_summary">Löny thok në gɛ̈tgɛ̈t de cin wɛ̈lɛ̈/ka nyin</string>
     <string name="notification_hidden_title">Wɛ̈t yam</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Thaar tök, acïn wëu</string>
     <string name="email_failed">Acï lëu ba app de imeel liep</string>
     <string name="website_failed">Acï lëu bï kë cï rek liep</string>
+    <string name="app_lock_key_delete">Cuɔth namba de akër</string>
+    <string name="app_lock_dots_state">%1$d de %2$d nimirai</string>
+    <string name="app_lock_setup_next">Dɛ̈ɛ̈t në</string>
+    <string name="app_lock_too_many_attempts">Kä juëc apɛi cï them. Them ëya dɛ̈t në %1$d s .</string>
+    <string name="settings_forgot_pin">Cï PIN nhom määr? Cɔl ë wël ke app ë tɛ̈ɛ̈u ë yeen. Wël acïï keek ye riɔ̈ɔ̈k.</string>
+    <string name="app_lock_retry_biometrics">Them ba biömötïr liep thok</string>
 </resources>

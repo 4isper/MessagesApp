@@ -123,19 +123,13 @@
     <string name="app_lock_title">Mameseji akavharwa .</string>
     <string name="app_lock_subtitle">Nyora PIN yako kuti uvhure .</string>
     <string name="app_lock_wrong_pin">PIN yakashata</string>
-    <string name="app_lock_unlock">Kuvhura .</string>
-    <string name="app_lock_dialog_title">App inovharwa</string>
     <string name="app_lock_set_hint">Sarudza PIN ine nhamba 4</string>
     <string name="app_lock_confirm_hint">Dzokorora PIN .</string>
     <string name="app_lock_disable_hint">Nyora PIN yemazuwa ano kuti udzime</string>
     <string name="app_lock_pin_mismatch">MaPIN haaenderani .</string>
-    <string name="app_lock_pin_length">PIN inofanira kuva 4 manhamba</string>
-    <string name="app_lock_enable">Tutsira</string>
-    <string name="app_lock_disable">Dzima .</string>
-    <string name="app_lock_biometrics">Vhura nge biometrics .</string>
     <string name="app_lock_use_pin">Shandisa PIN</string>
     <string name="app_lock_change_pin">Shandura PIN</string>
-    <string name="app_lock_current_hint">PIN yemazuwa ano</string>
+    <string name="app_lock_current_hint">Nyora PIN iripo</string>
     <string name="settings_app_lock_biometrics">Biometrics</string>
     <string name="settings_app_lock_biometrics_summary">Vhura ngezvigunwe kana chiso .</string>
     <string name="notification_hidden_title">Mashoko matsva</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Nguva imwe chete, hapana akaundi .</string>
     <string name="email_failed">Handikwanisi kuvhura email app</string>
     <string name="website_failed">Ndakakorera kuvhura link</string>
+    <string name="app_lock_key_delete">Dzima nhamba yekupedzisira .</string>
+    <string name="app_lock_dots_state">%1$d ye%2$d manhamba</string>
+    <string name="app_lock_setup_next">Umweni</string>
+    <string name="app_lock_too_many_attempts">Kuedza kwakawanda maningi. Edza zvakare mu%1$d s .</string>
+    <string name="settings_forgot_pin">Wakakariarwa PIN ere? Kuchenesa data ye app inoigadzirisa zvakare. Mashoko haana kukanganiswa.</string>
+    <string name="app_lock_retry_biometrics">Edza zvakare biometric kuvhura</string>
 </resources>

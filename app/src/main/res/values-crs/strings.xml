@@ -123,19 +123,13 @@
     <string name="app_lock_title">bann mesaz i bloke</string>
     <string name="app_lock_subtitle">fer antre ou PIN pou debloke</string>
     <string name="app_lock_wrong_pin">PIN mal</string>
-    <string name="app_lock_unlock">deblok</string>
-    <string name="app_lock_dialog_title">lock app</string>
     <string name="app_lock_set_hint">swazir en PIN 4 sif</string>
     <string name="app_lock_confirm_hint">repet sa PIN</string>
     <string name="app_lock_disable_hint">antre PIN aktyel pou tennyen</string>
     <string name="app_lock_pin_mismatch">PIN pa koresponn</string>
-    <string name="app_lock_pin_length">PIN i bezwen 4 sif</string>
-    <string name="app_lock_enable">alimen</string>
-    <string name="app_lock_disable">tennyen</string>
-    <string name="app_lock_biometrics">deblok avek biometrik</string>
     <string name="app_lock_use_pin">servi PIN</string>
     <string name="app_lock_change_pin">sanz PIN</string>
-    <string name="app_lock_current_hint">PIN aktyel</string>
+    <string name="app_lock_current_hint">Fer antre sa PIN aktyel</string>
     <string name="settings_app_lock_biometrics">Biometrics</string>
     <string name="settings_app_lock_biometrics_summary">deblok avek lanprint ou figir</string>
     <string name="notification_hidden_title">Nouvo mesaz</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">en fwa, napa kont</string>
     <string name="email_failed">pa ti kapab ouver sa laplikasyon imel</string>
     <string name="website_failed">pa ti kapab ouver sa lyen</string>
+    <string name="app_lock_key_delete">efas dernyen sif</string>
+    <string name="app_lock_dots_state">%1$d dan %2$d sif</string>
+    <string name="app_lock_setup_next">Apre</string>
+    <string name="app_lock_too_many_attempts">tro bokou lesey. esey ankor dan %1$d s</string>
+    <string name="settings_forgot_pin">ou\'n oubliy sa PIN? efas lenformasyon sa app i reset li. bann mesaz pa ganny afekte.</string>
+    <string name="app_lock_retry_biometrics">Reesey deblok biometrik</string>
 </resources>

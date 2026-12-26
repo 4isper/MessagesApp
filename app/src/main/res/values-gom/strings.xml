@@ -123,19 +123,13 @@
     <string name="app_lock_title">संदेश लॉक केल्ले आसतात</string>
     <string name="app_lock_subtitle">अनलॉक करपाक तुमचो पिन घालात</string>
     <string name="app_lock_wrong_pin">चुकीचो पिन</string>
-    <string name="app_lock_unlock">अनलॉक करचें</string>
-    <string name="app_lock_dialog_title">अॅप लॉक करप</string>
     <string name="app_lock_set_hint">4 अंकांचें पिन निवडात</string>
     <string name="app_lock_confirm_hint">पिन परतून करचें</string>
     <string name="app_lock_disable_hint">बंद करपाक सद्याचो पिन घालात</string>
     <string name="app_lock_pin_mismatch">पिन जुळनात</string>
-    <string name="app_lock_pin_length">पिन 4 अंक आसपाक जाय</string>
-    <string name="app_lock_enable">चालू करचें</string>
-    <string name="app_lock_disable">बंद करचें</string>
-    <string name="app_lock_biometrics">बायोमेट्रीक वापरून अनलॉक करचें</string>
     <string name="app_lock_use_pin">पिन वापरात</string>
     <string name="app_lock_change_pin">पिन बदलात</string>
-    <string name="app_lock_current_hint">सद्याचो पिन</string>
+    <string name="app_lock_current_hint">सद्याचो पिन दाखयात</string>
     <string name="settings_app_lock_biometrics">बायोमेट्रीक</string>
     <string name="settings_app_lock_biometrics_summary">बोटांच्या छाप्यान वा तोंडान अनलॉक करचें</string>
     <string name="notification_hidden_title">नवो संदेश</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">एकदां, हिशोब ना</string>
     <string name="email_failed">ईमेल ऍप्लिकेशन उगडूंक शकलो ना</string>
     <string name="website_failed">लिंक उगडूंक शकलो ना</string>
+    <string name="app_lock_key_delete">निमाणो अंक काडून उडोवप</string>
+    <string name="app_lock_dots_state">%2$d अंकांचे %1$d</string>
+    <string name="app_lock_setup_next">फुडें</string>
+    <string name="app_lock_too_many_attempts">चड यत्न. %1$d s मदीं परतून यत्न करात</string>
+    <string name="settings_forgot_pin">पिन विसरलो? अॅपाचो डेटा निवळ केल्यार तो रीसेट जाता. संदेशांचेर परिणाम जायना.</string>
+    <string name="app_lock_retry_biometrics">बायोमेट्रीक अनलॉक परतून यत्न करात</string>
 </resources>

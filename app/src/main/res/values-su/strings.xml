@@ -123,19 +123,13 @@
     <string name="app_lock_title">Pesen dikonci</string>
     <string name="app_lock_subtitle">Lebetkeun PIN anjeun pikeun muka konci</string>
     <string name="app_lock_wrong_pin">PIN salah</string>
-    <string name="app_lock_unlock">Muka konci</string>
-    <string name="app_lock_dialog_title">Konci aplikasi</string>
     <string name="app_lock_set_hint">Pilih PIN 4-angka</string>
     <string name="app_lock_confirm_hint">Malikan deui PIN</string>
     <string name="app_lock_disable_hint">Lebetkeun PIN ayeuna pikeun mareuman</string>
     <string name="app_lock_pin_mismatch">PIN teu cocog</string>
-    <string name="app_lock_pin_length">PIN kudu 4 digit</string>
-    <string name="app_lock_enable">Hurungkeun</string>
-    <string name="app_lock_disable">Pareuman</string>
-    <string name="app_lock_biometrics">Buka konci kalayan biometrik</string>
     <string name="app_lock_use_pin">Paké PIN</string>
     <string name="app_lock_change_pin">Robah PIN</string>
-    <string name="app_lock_current_hint">PIN ayeuna</string>
+    <string name="app_lock_current_hint">Lebetkeun PIN ayeuna</string>
     <string name="settings_app_lock_biometrics">Biometrik</string>
     <string name="settings_app_lock_biometrics_summary">Buka konci ku sidik atanapi raray</string>
     <string name="notification_hidden_title">Pesen anyar</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Hiji-waktos, euweuh akun</string>
     <string name="email_failed">Teu bisa muka aplikasi surelek</string>
     <string name="website_failed">Teu bisa muka link</string>
+    <string name="app_lock_key_delete">Pupus digit panungtungan</string>
+    <string name="app_lock_dots_state">%1$d tina %2$d digit</string>
+    <string name="app_lock_setup_next">Teras</string>
+    <string name="app_lock_too_many_attempts">Loba teuing usaha. Cobian deui dina %1$d s</string>
+    <string name="settings_forgot_pin">Hilap PIN? Ngabersihan data aplikasi bakal ngareset. Talatah teu kapangaruhan.</string>
+    <string name="app_lock_retry_biometrics">Coba deui muka konci biometrik</string>
 </resources>

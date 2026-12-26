@@ -123,19 +123,13 @@
     <string name="app_lock_title">Mezuak blokeatuta daude</string>
     <string name="app_lock_subtitle">Sartu PINa desblokeatzeko</string>
     <string name="app_lock_wrong_pin">PIN okerra</string>
-    <string name="app_lock_unlock">Desblokeatu</string>
-    <string name="app_lock_dialog_title">Aplikazioaren blokeoa</string>
     <string name="app_lock_set_hint">Aukeratu 4 digituko PIN bat</string>
     <string name="app_lock_confirm_hint">Errepikatu PINa</string>
     <string name="app_lock_disable_hint">Idatzi uneko PINa desaktibatzeko</string>
     <string name="app_lock_pin_mismatch">PINak ez datoz bat</string>
-    <string name="app_lock_pin_length">PINak 4 digitu izan behar ditu</string>
-    <string name="app_lock_enable">Piztu</string>
-    <string name="app_lock_disable">Itzali</string>
-    <string name="app_lock_biometrics">Desblokeatu biometrikoarekin</string>
     <string name="app_lock_use_pin">Erabili PINa</string>
     <string name="app_lock_change_pin">Aldatu PINa</string>
-    <string name="app_lock_current_hint">Uneko PINa</string>
+    <string name="app_lock_current_hint">Sartu uneko PINa</string>
     <string name="settings_app_lock_biometrics">Biometria</string>
     <string name="settings_app_lock_biometrics_summary">Desblokeatu hatz-markarekin edo aurpegiarekin</string>
     <string name="notification_hidden_title">Mezu berria</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Behin-behinekoa, konturik gabe</string>
     <string name="email_failed">Ezin izan da posta elektronikoaren aplikazioa ireki</string>
     <string name="website_failed">Ezin izan da esteka ireki</string>
+    <string name="app_lock_key_delete">Ezabatu azken zifra</string>
+    <string name="app_lock_dots_state">%1$d/%2$d digitu</string>
+    <string name="app_lock_setup_next">Hurrengoa</string>
+    <string name="app_lock_too_many_attempts">Saiakera gehiegi. Saiatu berriro %1$d s barru</string>
+    <string name="settings_forgot_pin">PINa ahaztu al duzu? Aplikazioaren datuak garbitzeak berrezartzen ditu. Mezuei ez zaie eragiten.</string>
+    <string name="app_lock_retry_biometrics">Saiatu berriro desblokeatu biometrikoa</string>
 </resources>

@@ -123,19 +123,13 @@
     <string name="app_lock_title">Mandata sunt clausa</string>
     <string name="app_lock_subtitle">Nulla ACUS ad recludam</string>
     <string name="app_lock_wrong_pin">Nefas ACUS</string>
-    <string name="app_lock_unlock">Basem</string>
-    <string name="app_lock_dialog_title">App cincinno</string>
     <string name="app_lock_set_hint">Elige IV digiti ACUS</string>
     <string name="app_lock_confirm_hint">Iterare ACUS</string>
     <string name="app_lock_disable_hint">Intra current ACUS et averte</string>
     <string name="app_lock_pin_mismatch">PINs non aequare</string>
-    <string name="app_lock_pin_length">ACUS oportet IV numeri</string>
-    <string name="app_lock_enable">Turn in</string>
-    <string name="app_lock_disable">Illuminationes</string>
-    <string name="app_lock_biometrics">Basem cum biometrics</string>
     <string name="app_lock_use_pin">Usus PIN</string>
     <string name="app_lock_change_pin">Mutatio PIN</string>
-    <string name="app_lock_current_hint">Current PIN</string>
+    <string name="app_lock_current_hint">Intra hodiernam ACUS</string>
     <string name="settings_app_lock_biometrics">Biometrics</string>
     <string name="settings_app_lock_biometrics_summary">Recludam cum fingerprints aut facies</string>
     <string name="notification_hidden_title">Novus nuntius</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Unum tempus nulla ratione</string>
     <string name="email_failed">Non aperire inscriptio app</string>
     <string name="website_failed">Non aperire nexum</string>
+    <string name="app_lock_key_delete">Delere extremum digiti</string>
+    <string name="app_lock_dots_state">%1$d of %2$d digiti</string>
+    <string name="app_lock_setup_next">Proximum</string>
+    <string name="app_lock_too_many_attempts">Too many attempts. Try again in %1$d s</string>
+    <string name="settings_forgot_pin">ACUS oblitus es? App notitia resets derelinquens est. Epistulae non sunt affectus.</string>
+    <string name="app_lock_retry_biometrics">Retry biometric unlock</string>
 </resources>

@@ -123,19 +123,13 @@
     <string name="app_lock_title">پیغامات مقفل ہیں۔</string>
     <string name="app_lock_subtitle">غیر مقفل کرنے کے لیے اپنا PIN درج کریں۔</string>
     <string name="app_lock_wrong_pin">غلط PIN</string>
-    <string name="app_lock_unlock">غیر مقفل کریں۔</string>
-    <string name="app_lock_dialog_title">ایپ لاک</string>
     <string name="app_lock_set_hint">4 ہندسوں کا پن منتخب کریں۔</string>
     <string name="app_lock_confirm_hint">پن کو دہرائیں۔</string>
     <string name="app_lock_disable_hint">آف کرنے کے لیے موجودہ PIN درج کریں۔</string>
     <string name="app_lock_pin_mismatch">PINs مماثل نہیں ہیں۔</string>
-    <string name="app_lock_pin_length">PIN 4 ہندسوں کا ہونا چاہیے۔</string>
-    <string name="app_lock_enable">آن کریں۔</string>
-    <string name="app_lock_disable">بند کر دیں۔</string>
-    <string name="app_lock_biometrics">بائیو میٹرکس کے ساتھ غیر مقفل کریں۔</string>
     <string name="app_lock_use_pin">PIN استعمال کریں۔</string>
     <string name="app_lock_change_pin">پن تبدیل کریں۔</string>
-    <string name="app_lock_current_hint">موجودہ پن</string>
+    <string name="app_lock_current_hint">موجودہ PIN درج کریں۔</string>
     <string name="settings_app_lock_biometrics">بایومیٹرکس</string>
     <string name="settings_app_lock_biometrics_summary">فنگر پرنٹ یا چہرے کے ساتھ غیر مقفل کریں۔</string>
     <string name="notification_hidden_title">نیا پیغام</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">ایک بار، کوئی اکاؤنٹ نہیں۔</string>
     <string name="email_failed">ای میل ایپ نہیں کھول سکی</string>
     <string name="website_failed">لنک نہیں کھول سکا</string>
+    <string name="app_lock_key_delete">آخری ہندسہ حذف کریں۔</string>
+    <string name="app_lock_dots_state">%1$d از %2$d ہندسے</string>
+    <string name="app_lock_setup_next">اگلا</string>
+    <string name="app_lock_too_many_attempts">بہت زیادہ کوششیں %1$d میں دوبارہ کوشش کریں۔</string>
+    <string name="settings_forgot_pin">PIN بھول گئے؟ ایپ کے ڈیٹا کو صاف کرنے سے یہ ری سیٹ ہو جاتا ہے۔ پیغامات متاثر نہیں ہوتے ہیں۔</string>
+    <string name="app_lock_retry_biometrics">بائیو میٹرک انلاک کی دوبارہ کوشش کریں۔</string>
 </resources>

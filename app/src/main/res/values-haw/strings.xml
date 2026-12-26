@@ -123,19 +123,13 @@
     <string name="app_lock_title">Paʻa nā memo</string>
     <string name="app_lock_subtitle">E hoʻokomo i kāu PIN e wehe</string>
     <string name="app_lock_wrong_pin">hewa PIN</string>
-    <string name="app_lock_unlock">Wehe</string>
-    <string name="app_lock_dialog_title">Laka polokalamu</string>
     <string name="app_lock_set_hint">E koho i kahi PIN helu 4</string>
     <string name="app_lock_confirm_hint">E hana hou i ka PIN</string>
     <string name="app_lock_disable_hint">E hoʻokomo i ka PIN o kēia manawa e hoʻopau</string>
     <string name="app_lock_pin_mismatch">ʻAʻole like nā PIN</string>
-    <string name="app_lock_pin_length">Pono ʻo PIN he 4 mau huahelu</string>
-    <string name="app_lock_enable">Hōʻā</string>
-    <string name="app_lock_disable">Hoʻopio</string>
-    <string name="app_lock_biometrics">Wehe me ka biometrics</string>
     <string name="app_lock_use_pin">E hoʻohana i ka PIN</string>
     <string name="app_lock_change_pin">Hoʻololi PIN</string>
-    <string name="app_lock_current_hint">PIN o kēia manawa</string>
+    <string name="app_lock_current_hint">E hoʻokomo i ka PIN o kēia manawa</string>
     <string name="settings_app_lock_biometrics">Biometrics</string>
     <string name="settings_app_lock_biometrics_summary">Wehe me ka manamana lima a i ʻole ke alo</string>
     <string name="notification_hidden_title">Memo hou</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Hoʻokahi manawa, ʻaʻohe moʻokāki</string>
     <string name="email_failed">ʻAʻole hiki ke wehe i ka polokalamu leka uila</string>
     <string name="website_failed">ʻAʻole hiki ke wehe i ka loulou</string>
+    <string name="app_lock_key_delete">Holoi i ka huahelu hope</string>
+    <string name="app_lock_dots_state">%1$d o %2$d huahelu</string>
+    <string name="app_lock_setup_next">Aʻe</string>
+    <string name="app_lock_too_many_attempts">Nui loa na hoao. E ho\'āʻo hou i %1$d s</string>
+    <string name="settings_forgot_pin">Poina i ka PIN? ʻO ka holoi ʻana i ka ʻikepili o ka polokalamu e hoʻihoʻi hou iā ia. ʻAʻole pili nā memo.</string>
+    <string name="app_lock_retry_biometrics">E ho\'āʻo hou i ka wehe biometric</string>
 </resources>

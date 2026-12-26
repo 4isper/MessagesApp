@@ -230,19 +230,13 @@
     <string name="app_lock_title">Сообщения заблокированы</string>
     <string name="app_lock_subtitle">Введите PIN для разблокировки</string>
     <string name="app_lock_wrong_pin">Неверный PIN</string>
-    <string name="app_lock_unlock">Разблокировать</string>
-    <string name="app_lock_dialog_title">Защита приложения</string>
     <string name="app_lock_set_hint">Придумайте PIN из 4 цифр</string>
     <string name="app_lock_confirm_hint">Повторите PIN</string>
     <string name="app_lock_disable_hint">Введите текущий PIN, чтобы отключить</string>
     <string name="app_lock_pin_mismatch">PIN-коды не совпадают</string>
-    <string name="app_lock_pin_length">PIN должен состоять из 4 цифр</string>
-    <string name="app_lock_enable">Включить</string>
-    <string name="app_lock_disable">Отключить</string>
-    <string name="app_lock_biometrics">Разблокировать биометрией</string>
     <string name="app_lock_use_pin">Ввести PIN</string>
     <string name="app_lock_change_pin">Сменить PIN</string>
-    <string name="app_lock_current_hint">Текущий PIN</string>
+    <string name="app_lock_current_hint">Введите текущий PIN-код</string>
     <string name="settings_app_lock_biometrics">Биометрия</string>
     <string name="settings_app_lock_biometrics_summary">Разблокировка отпечатком или лицом</string>
     <string name="notification_hidden_title">Новое сообщение</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Разово, без аккаунта</string>
     <string name="email_failed">Не удалось открыть почтовое приложение</string>
     <string name="website_failed">Не удалось открыть ссылку</string>
+    <string name="app_lock_key_delete">Удалить последнюю цифру</string>
+    <string name="app_lock_dots_state">%1$d из %2$d цифр</string>
+    <string name="app_lock_setup_next">Далее</string>
+    <string name="app_lock_too_many_attempts">Слишком много попыток. Повторите через %1$d с</string>
+    <string name="settings_forgot_pin">Забыли PIN? Сброс данных приложения сбросит его. Сообщения не пострадают.</string>
+    <string name="app_lock_retry_biometrics">Повторить разблокировку по биометрии</string>
 </resources>

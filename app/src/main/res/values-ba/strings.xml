@@ -123,19 +123,13 @@
     <string name="app_lock_title">Хәбәрҙәр бикләнгән</string>
     <string name="app_lock_subtitle">Блокировканы асыу өсөн PIN-кодты индерегеҙ</string>
     <string name="app_lock_wrong_pin">Яңылыш PIN</string>
-    <string name="app_lock_unlock">Блокировканы асыу</string>
-    <string name="app_lock_dialog_title">Ҡушымтаны бикләү</string>
     <string name="app_lock_set_hint">һанлы PIN-кодты һайлағыҙ</string>
     <string name="app_lock_confirm_hint">PIN-кодты ҡабатлағыҙ</string>
     <string name="app_lock_disable_hint">Һүндереү өсөн ағымдағы PIN-кодты индерегеҙ</string>
     <string name="app_lock_pin_mismatch">ПИН-кодтар тап килмәй</string>
-    <string name="app_lock_pin_length">PIN-код 4 һанлы булырға тейеш</string>
-    <string name="app_lock_enable">Ҡабыҙырға</string>
-    <string name="app_lock_disable">Һүндерергә</string>
-    <string name="app_lock_biometrics">Биометрия менән блокировканы асыу</string>
     <string name="app_lock_use_pin">PIN-кодты ҡулланығыҙ</string>
     <string name="app_lock_change_pin">PIN-кодты үҙгәртергә</string>
-    <string name="app_lock_current_hint">Ағымдағы PIN-код</string>
+    <string name="app_lock_current_hint">Ағымдағы PIN-кодты индерегеҙ</string>
     <string name="settings_app_lock_biometrics">Биометрия</string>
     <string name="settings_app_lock_biometrics_summary">Бармаҡ эҙе йәки йөҙө менән блокировканы асыу</string>
     <string name="notification_hidden_title">Яңы хәбәр</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Бер тапҡыр, иҫәп юҡ</string>
     <string name="email_failed">Электрон почта ҡушымтаһын аса алманым</string>
     <string name="website_failed">Һылтанманы аса алманым</string>
+    <string name="app_lock_key_delete">Һуңғы һанды юйырға</string>
+    <string name="app_lock_dots_state">%1$d %2$d һандарҙан</string>
+    <string name="app_lock_setup_next">Киләһе</string>
+    <string name="app_lock_too_many_attempts">Артыҡ күп тырышыуҙар. %1$d с эсендә яңынан тырышығыҙ</string>
+    <string name="settings_forgot_pin">ПИН-кодты оноттоңмо? Ҡушымтаның мәғлүмәттәрен таҙартыу уны ҡабаттан тергеҙә. Хәбәрҙәргә йоғонто яһамай.</string>
+    <string name="app_lock_retry_biometrics">Биометрик блокировканы асыуҙы ҡабаттан ҡарағыҙ</string>
 </resources>

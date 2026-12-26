@@ -123,19 +123,13 @@
     <string name="app_lock_title">I messaçs a son blocâts</string>
     <string name="app_lock_subtitle">Inserî il to PIN par disblocâ</string>
     <string name="app_lock_wrong_pin">PIN sbalît</string>
-    <string name="app_lock_unlock">Sblocâ</string>
-    <string name="app_lock_dialog_title">Blocament de aplicazion</string>
     <string name="app_lock_set_hint">Sielzi un PIN a cuatri cifris</string>
     <string name="app_lock_confirm_hint">Ripeti il ​​PIN</string>
     <string name="app_lock_disable_hint">Inserî il PIN corint par disabilitâ</string>
     <string name="app_lock_pin_mismatch">I PIN no corispuindin</string>
-    <string name="app_lock_pin_length">Il PIN al à di jessi di 4 cifris</string>
-    <string name="app_lock_enable">Accendi</string>
-    <string name="app_lock_disable">Spegne</string>
-    <string name="app_lock_biometrics">Sblocâ cun la biometrie</string>
     <string name="app_lock_use_pin">Utilizâ il PIN</string>
     <string name="app_lock_change_pin">Cambiâ il PIN</string>
-    <string name="app_lock_current_hint">PIN corint</string>
+    <string name="app_lock_current_hint">Inserî il PIN corint</string>
     <string name="settings_app_lock_biometrics">Biometrie</string>
     <string name="settings_app_lock_biometrics_summary">Sblocâ cun impront digitâl o muse</string>
     <string name="notification_hidden_title">Gnûf messaç</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Une volte, cence conto</string>
     <string name="email_failed">No si è rivât a vierzi la aplicazion email</string>
     <string name="website_failed">No si è rivât a vierzi il leam</string>
+    <string name="app_lock_key_delete">Elimina l’ultime cifre</string>
+    <string name="app_lock_dots_state">%1$d di cifris %2$d</string>
+    <string name="app_lock_setup_next">Prossim</string>
+    <string name="app_lock_too_many_attempts">Masse tentatîfs. Prove di gnûf in %1$d s</string>
+    <string name="settings_forgot_pin">Dismenteât il PIN? Cancelâ i dâts de aplicazion al lu azere. I messaçs a no son interessâts.</string>
+    <string name="app_lock_retry_biometrics">Tornâ a provâ il disbloc biometric</string>
 </resources>

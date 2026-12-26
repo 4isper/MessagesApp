@@ -123,19 +123,13 @@
     <string name="app_lock_title">Kawuliwa kokogata</string>
     <string name="app_lock_subtitle">PINnǝm yike kazǝmu</string>
     <string name="app_lock_wrong_pin">PIN kalkalgǝnyi</string>
-    <string name="app_lock_unlock">Kazǝ</string>
-    <string name="app_lock_dialog_title">Kokko manhajabe</string>
     <string name="app_lock_set_hint">PIN arawu-4 karne</string>
     <string name="app_lock_confirm_hint">PIN dəga waltəgə</string>
     <string name="app_lock_disable_hint">PIN kərmabedə yike təmtəgəro</string>
     <string name="app_lock_pin_mismatch">PINs sodə kalkalzayi</string>
-    <string name="app_lock_pin_length">PIN də mburo walzəna aruwuwa 4</string>
-    <string name="app_lock_enable">Wane</string>
-    <string name="app_lock_disable">Kǝrne</string>
-    <string name="app_lock_biometrics">Biometrics lan kazə</string>
     <string name="app_lock_use_pin">PIN faidatǝne</string>
     <string name="app_lock_change_pin">PIN faltə</string>
-    <string name="app_lock_current_hint">PIN kərmabe</string>
+    <string name="app_lock_current_hint">PIN kərmabedə yike</string>
     <string name="settings_app_lock_biometrics">Biometrics</string>
     <string name="settings_app_lock_biometrics_summary">Ngulondolan au fuskalan kazə</string>
     <string name="notification_hidden_title">Kawuli bǝlin</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Loktu-fal, akawunt ba</string>
     <string name="email_failed">Raksǝ app emailbedǝ katinba</string>
     <string name="website_failed">Raksǝ link dǝga kazǝnyi</string>
+    <string name="app_lock_key_delete">Aruwu dareyedə cinne</string>
+    <string name="app_lock_dots_state">%1$d suro %2$d aruwuwaben</string>
+    <string name="app_lock_setup_next">Fuwuye</string>
+    <string name="app_lock_too_many_attempts">Jarabtǝ kada. Waltə jarabne suro %1$d s</string>
+    <string name="settings_forgot_pin">PIN dǝga njesǝna? Data app ye dəga cintəgə lan waltə shiga waljin. Kawuliwadəga lezənyi.</string>
+    <string name="app_lock_retry_biometrics">Biometric kazə waltə jarabne</string>
 </resources>

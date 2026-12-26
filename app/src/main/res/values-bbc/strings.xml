@@ -123,19 +123,13 @@
     <string name="app_lock_title">Pesan na dikunci .</string>
     <string name="app_lock_subtitle">Masukkon ma PIN muna laho mambuka kunci .</string>
     <string name="app_lock_wrong_pin">PIN na sala</string>
-    <string name="app_lock_unlock">Buka kunci</string>
-    <string name="app_lock_dialog_title">Kunci aplikasi</string>
     <string name="app_lock_set_hint">Pillit ma PIN 4 angka .</string>
     <string name="app_lock_confirm_hint">Ulang ma PIN .</string>
     <string name="app_lock_disable_hint">Masukkon PIN saonari asa boi mate .</string>
     <string name="app_lock_pin_mismatch">PIN dang sarupa</string>
-    <string name="app_lock_pin_length">PIN ikkon 4 angka .</string>
-    <string name="app_lock_enable">Hidupkan</string>
-    <string name="app_lock_disable">Matehon</string>
-    <string name="app_lock_biometrics">Buka kunci dohot biometrik .</string>
     <string name="app_lock_use_pin">Anggo PIN</string>
     <string name="app_lock_change_pin">Ganti PIN</string>
-    <string name="app_lock_current_hint">PIN saonari</string>
+    <string name="app_lock_current_hint">Masukkon PIN na baru .</string>
     <string name="settings_app_lock_biometrics">Biometrik</string>
     <string name="settings_app_lock_biometrics_summary">Buka kunci dohot sidik jari manang bohi .</string>
     <string name="notification_hidden_title">Pesan na baru</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Sahali, ndang adong rekening .</string>
     <string name="email_failed">Dang boi dibuka aplikasi email</string>
     <string name="website_failed">Dang boi dibuka link na .</string>
+    <string name="app_lock_key_delete">Hapus ma angka na parpudi .</string>
+    <string name="app_lock_dots_state">%1$d sian %2$d angka</string>
+    <string name="app_lock_setup_next">Satorusna</string>
+    <string name="app_lock_too_many_attempts">Godang do usaha. Coba ma muse di %1$d s .</string>
+    <string name="settings_forgot_pin">Lupa PIN na? Molo dihapus data ni aplikasi i, gabe diulahi ma i. Pesan ndang terpengaruh.</string>
+    <string name="app_lock_retry_biometrics">Coba ma muse mambuka kunci biometrik</string>
 </resources>

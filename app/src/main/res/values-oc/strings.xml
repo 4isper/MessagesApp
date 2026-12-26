@@ -123,19 +123,13 @@
     <string name="app_lock_title">Los messatges son blocats</string>
     <string name="app_lock_subtitle">Picatz vòstre PIN per desblocar</string>
     <string name="app_lock_wrong_pin">PIN incorrècte</string>
-    <string name="app_lock_unlock">Desblocar</string>
-    <string name="app_lock_dialog_title">Verrolhatge de l\'aplicacion</string>
     <string name="app_lock_set_hint">Causissètz un PIN de 4 chifras</string>
     <string name="app_lock_confirm_hint">Repetir lo PIN</string>
     <string name="app_lock_disable_hint">Picatz lo PIN actual per desactivar</string>
     <string name="app_lock_pin_mismatch">Los PIN correspondon pas</string>
-    <string name="app_lock_pin_length">PIN deu aver 4 chifras</string>
-    <string name="app_lock_enable">Accionar</string>
-    <string name="app_lock_disable">Apagar</string>
-    <string name="app_lock_biometrics">Desblocar amb la biometria</string>
     <string name="app_lock_use_pin">Utilizar lo PIN</string>
     <string name="app_lock_change_pin">Cambiar PIN</string>
-    <string name="app_lock_current_hint">PIN actual</string>
+    <string name="app_lock_current_hint">Picatz lo PIN actual</string>
     <string name="settings_app_lock_biometrics">Biometria</string>
     <string name="settings_app_lock_biometrics_summary">Desblocar amb l\'emprenta digitala o la cara</string>
     <string name="notification_hidden_title">Messatge novèl</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Un còp, pas de compte</string>
     <string name="email_failed">Poguèt pas dobrir l\'aplicacion de corrièl</string>
     <string name="website_failed">Poguèt pas dobrir lo ligam</string>
+    <string name="app_lock_key_delete">Suprimir lo darrièr chifra</string>
+    <string name="app_lock_dots_state">%1$d de %2$d chifras</string>
+    <string name="app_lock_setup_next">Venent</string>
+    <string name="app_lock_too_many_attempts">Tròp d\'ensags. Ensajatz tornarmai dins %1$d s</string>
+    <string name="settings_forgot_pin">Oblidètz lo PIN? L\'escafament de las donadas de l\'aplicacion la reïnicializa. Los messatges son pas afectats.</string>
+    <string name="app_lock_retry_biometrics">Tornatz ensajar lo desblocatge biometric</string>
 </resources>

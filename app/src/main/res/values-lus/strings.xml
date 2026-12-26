@@ -123,19 +123,13 @@
     <string name="app_lock_title">Message te chu lock a ni</string>
     <string name="app_lock_subtitle">Unlock turin i PIN kha ziak lut rawh</string>
     <string name="app_lock_wrong_pin">PIN dik lo</string>
-    <string name="app_lock_unlock">Unlock rawh</string>
-    <string name="app_lock_dialog_title">App lock a ni</string>
     <string name="app_lock_set_hint">Digit 4 awmna PIN thlang rawh</string>
     <string name="app_lock_confirm_hint">PIN kha ti leh rawh</string>
     <string name="app_lock_disable_hint">Off turin current PIN kha ziak lut rawh</string>
     <string name="app_lock_pin_mismatch">PIN a inmil lo</string>
-    <string name="app_lock_pin_length">PIN hi digit 4 a ni tur a ni</string>
-    <string name="app_lock_enable">On rawh</string>
-    <string name="app_lock_disable">Off rawh</string>
-    <string name="app_lock_biometrics">Biometrics hmangin unlock rawh</string>
     <string name="app_lock_use_pin">PIN hmang rawh</string>
     <string name="app_lock_change_pin">PIN thlak rawh</string>
-    <string name="app_lock_current_hint">Tuna PIN awm mek</string>
+    <string name="app_lock_current_hint">Tuna PIN awm mek chu ziak lut rawh</string>
     <string name="settings_app_lock_biometrics">Biometrics hmanga thil tih a ni</string>
     <string name="settings_app_lock_biometrics_summary">Fingerprint emaw hmai emaw hmangin unlock rawh</string>
     <string name="notification_hidden_title">Thuchah thar</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Vawi khat, account nei lo</string>
     <string name="email_failed">Email app a hawng thei lo</string>
     <string name="website_failed">Link a hawng thei lo</string>
+    <string name="app_lock_key_delete">Digit hnuhnung ber chu delete rawh</string>
+    <string name="app_lock_dots_state">%1$d chu %2$d digit a ni</string>
+    <string name="app_lock_setup_next">Dawtchiah</string>
+    <string name="app_lock_too_many_attempts">Attempt tam lutuk. %1$d s ah han tum leh rawh</string>
+    <string name="settings_forgot_pin">PIN kha i theihnghilh em? App data clear hian a reset leh thin. Message a nghawng lo.</string>
+    <string name="app_lock_retry_biometrics">Biometric unlock chu han ti leh teh</string>
 </resources>

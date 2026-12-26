@@ -123,19 +123,13 @@
     <string name="app_lock_title">Akpọchiri ozi</string>
     <string name="app_lock_subtitle">Tinye PIN gị ka ịkpọghee</string>
     <string name="app_lock_wrong_pin">PIN ezighi ezi</string>
-    <string name="app_lock_unlock">Mepee</string>
-    <string name="app_lock_dialog_title">Mkpọchi ngwa</string>
     <string name="app_lock_set_hint">Họrọ PIN ọnụọgụ anọ</string>
     <string name="app_lock_confirm_hint">Tinyegharịa PIN ahụ</string>
     <string name="app_lock_disable_hint">Tinye PIN ugbu a ka gbanyụọ</string>
     <string name="app_lock_pin_mismatch">PIN adabaghị</string>
-    <string name="app_lock_pin_length">PIN ga-abụrịrị nkeji 4</string>
-    <string name="app_lock_enable">Gbanwuo</string>
-    <string name="app_lock_disable">Gbanyụọ</string>
-    <string name="app_lock_biometrics">Jiri biometrics meghee</string>
     <string name="app_lock_use_pin">Jiri PIN</string>
     <string name="app_lock_change_pin">Gbanwee PIN</string>
-    <string name="app_lock_current_hint">PIN dị ugbu a</string>
+    <string name="app_lock_current_hint">Tinye PIN dị ugbu a</string>
     <string name="settings_app_lock_biometrics">Biometrics</string>
     <string name="settings_app_lock_biometrics_summary">Jiri akara mkpisiaka ma ọ bụ ihu meghee</string>
     <string name="notification_hidden_title">Ozi ọhụrụ</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Otu oge, enweghị akaụntụ</string>
     <string name="email_failed">Enweghị ike imepe ngwa email ahụ</string>
     <string name="website_failed">Enweghị ike imepe njikọ ahụ</string>
+    <string name="app_lock_key_delete">Hichapụ ọnụọgụ ikpeazụ</string>
+    <string name="app_lock_dots_state">%1$d nke %2$d mkpụrụọnụọgụgụ</string>
+    <string name="app_lock_setup_next">Osote</string>
+    <string name="app_lock_too_many_attempts">Ọtụtụ mbọ. Nwaa ọzọ na %1$d s</string>
+    <string name="settings_forgot_pin">Chefuru PIN? Ikpochapụ data ngwa ahụ na-emegharị ya. emetụtaghị ozi.</string>
+    <string name="app_lock_retry_biometrics">Gbalịa kpọghee biometric</string>
 </resources>

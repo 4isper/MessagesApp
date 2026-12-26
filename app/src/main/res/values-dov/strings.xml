@@ -123,19 +123,13 @@
     <string name="app_lock_title">Milumbe ilijalidwe</string>
     <string name="app_lock_subtitle">Bika PIN yako kuti ujalule</string>
     <string name="app_lock_wrong_pin">PIN iitaluzi</string>
-    <string name="app_lock_unlock">Jula</string>
-    <string name="app_lock_dialog_title">Kujala kwaapp</string>
     <string name="app_lock_set_hint">Sala PIN yamadijiti one</string>
     <string name="app_lock_confirm_hint">Amwiinduluke PIN</string>
     <string name="app_lock_disable_hint">Bika PIN yachiindi kuti uzime</string>
     <string name="app_lock_pin_mismatch">Ma PIN taayendelani pe</string>
-    <string name="app_lock_pin_length">PIN yeelede kuba anamba zyone</string>
-    <string name="app_lock_enable">Jula</string>
-    <string name="app_lock_disable">Zima</string>
-    <string name="app_lock_biometrics">Jula a biometrics</string>
     <string name="app_lock_use_pin">Belesya PIN</string>
     <string name="app_lock_change_pin">Sandula PIN</string>
-    <string name="app_lock_current_hint">PIN yamazubaano</string>
+    <string name="app_lock_current_hint">Bika PIN yachiindi eechi</string>
     <string name="settings_app_lock_biometrics">Biometrics</string>
     <string name="settings_app_lock_biometrics_summary">Jula amunwe naakuti busyu</string>
     <string name="notification_hidden_title">Mulumbe mupya</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Chiindi chomwe, kakunyina akaunti</string>
     <string name="email_failed">Teewakakonzya kujalula pulogilamu ya email</string>
     <string name="website_failed">teensi wakakonzya kujalula linki</string>
+    <string name="app_lock_key_delete">Zima namba yamamanino</string>
+    <string name="app_lock_dots_state">%1$d ya %2$d manamba</string>
+    <string name="app_lock_setup_next">Chiza</string>
+    <string name="app_lock_too_many_attempts">Kusoleka kunji loko. Kosola alimwi mu %1$d s</string>
+    <string name="settings_forgot_pin">Waluba PIN? Kugwisya data yaapp kulachibambulula. Milumbe taijatikizyigwi pe.</string>
+    <string name="app_lock_retry_biometrics">Amusole alimwi kujalula biometric</string>
 </resources>

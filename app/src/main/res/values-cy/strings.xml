@@ -123,19 +123,13 @@
     <string name="app_lock_title">Mae negeseuon wedi\'u cloi</string>
     <string name="app_lock_subtitle">Rhowch eich PIN i ddatgloi</string>
     <string name="app_lock_wrong_pin">PIN anghywir</string>
-    <string name="app_lock_unlock">Datgloi</string>
-    <string name="app_lock_dialog_title">Clo app</string>
     <string name="app_lock_set_hint">Dewiswch PIN 4 digid</string>
     <string name="app_lock_confirm_hint">Ailadroddwch y PIN</string>
     <string name="app_lock_disable_hint">Rhowch y PIN cyfredol i\'w ddiffodd</string>
     <string name="app_lock_pin_mismatch">Nid yw PINs yn cyfateb</string>
-    <string name="app_lock_pin_length">Rhaid i\'r PIN fod yn 4 digid</string>
-    <string name="app_lock_enable">Trowch ymlaen</string>
-    <string name="app_lock_disable">Trowch i ffwrdd</string>
-    <string name="app_lock_biometrics">Datgloi gyda biometreg</string>
     <string name="app_lock_use_pin">Defnyddiwch PIN</string>
     <string name="app_lock_change_pin">Newid PIN</string>
-    <string name="app_lock_current_hint">PIN cyfredol</string>
+    <string name="app_lock_current_hint">Rhowch y PIN cyfredol</string>
     <string name="settings_app_lock_biometrics">Biometreg</string>
     <string name="settings_app_lock_biometrics_summary">Datgloi gydag olion bysedd neu wyneb</string>
     <string name="notification_hidden_title">Neges newydd</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Un-tro, dim cyfrif</string>
     <string name="email_failed">Methu agor yr ap e-bost</string>
     <string name="website_failed">Methu agor y ddolen</string>
+    <string name="app_lock_key_delete">Dileu\'r digid olaf</string>
+    <string name="app_lock_dots_state">%1$d o %2$d digid</string>
+    <string name="app_lock_setup_next">Nesaf</string>
+    <string name="app_lock_too_many_attempts">Gormod o ymdrechion. Ceisiwch eto ymhen %1$d s</string>
+    <string name="settings_forgot_pin">Wedi anghofio\'r PIN? Mae clirio data\'r app yn ei ailosod. Nid yw negeseuon yn cael eu heffeithio.</string>
+    <string name="app_lock_retry_biometrics">Rhowch gynnig arall ar ddatgloi biometrig</string>
 </resources>

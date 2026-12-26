@@ -123,19 +123,13 @@
     <string name="app_lock_title">Ua lokaina savali</string>
     <string name="app_lock_subtitle">Ulufale lau PIN e tatala ai</string>
     <string name="app_lock_wrong_pin">Sese PIN</string>
-    <string name="app_lock_unlock">Tatala</string>
-    <string name="app_lock_dialog_title">Loka app</string>
     <string name="app_lock_set_hint">Filifili se PIN e 4-numera</string>
     <string name="app_lock_confirm_hint">Toe fai le PIN</string>
     <string name="app_lock_disable_hint">Ulufale PIN o iai nei e tape ai</string>
     <string name="app_lock_pin_mismatch">E le fetaui PIN</string>
-    <string name="app_lock_pin_length">PIN e tatau ona 4 numera</string>
-    <string name="app_lock_enable">Ki</string>
-    <string name="app_lock_disable">Tape</string>
-    <string name="app_lock_biometrics">Tatala i biometrics</string>
     <string name="app_lock_use_pin">Fa\'aoga PIN</string>
     <string name="app_lock_change_pin">Suia le PIN</string>
-    <string name="app_lock_current_hint">PIN nei</string>
+    <string name="app_lock_current_hint">Ulufale le PIN o iai nei</string>
     <string name="settings_app_lock_biometrics">Biometrics</string>
     <string name="settings_app_lock_biometrics_summary">Tatala i tamatamailima po o foliga</string>
     <string name="notification_hidden_title">Fe\'au fou</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">E tasi le taimi, leai se tala</string>
     <string name="email_failed">Le mafai ona tatala le imeli app</string>
     <string name="website_failed">Le mafai ona tatala le so\'oga</string>
+    <string name="app_lock_key_delete">Aveese le numera mulimuli</string>
+    <string name="app_lock_dots_state">%1$d o %2$d numera</string>
+    <string name="app_lock_setup_next">Sosoo ai</string>
+    <string name="app_lock_too_many_attempts">Ua tele naua taumafaiga. Toe taumafai i le %1$d s</string>
+    <string name="settings_forgot_pin">Ua galo le PIN? O le kilia o fa\'amaumauga a le app e toe setiina ai. E le afaina fe\'au.</string>
+    <string name="app_lock_retry_biometrics">Toe taumafai tatala biometric</string>
 </resources>

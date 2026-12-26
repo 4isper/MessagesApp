@@ -123,19 +123,13 @@
     <string name="app_lock_title">Хабарлар құлыпталған</string>
     <string name="app_lock_subtitle">Құлыпты ашу үшін PIN кодын енгізіңіз</string>
     <string name="app_lock_wrong_pin">Қате PIN</string>
-    <string name="app_lock_unlock">Құлыпты ашу</string>
-    <string name="app_lock_dialog_title">Қолданба құлпы</string>
     <string name="app_lock_set_hint">4 таңбалы PIN кодын таңдаңыз</string>
     <string name="app_lock_confirm_hint">PIN кодын қайталаңыз</string>
     <string name="app_lock_disable_hint">Өшіру үшін ағымдағы PIN кодын енгізіңіз</string>
     <string name="app_lock_pin_mismatch">PIN кодтары сәйкес келмейді</string>
-    <string name="app_lock_pin_length">PIN коды 4 сан болуы керек</string>
-    <string name="app_lock_enable">Қосу</string>
-    <string name="app_lock_disable">Өшіру</string>
-    <string name="app_lock_biometrics">Биометрика арқылы құлыпты ашыңыз</string>
     <string name="app_lock_use_pin">PIN кодын пайдаланыңыз</string>
     <string name="app_lock_change_pin">PIN кодын өзгерту</string>
-    <string name="app_lock_current_hint">Ағымдағы PIN</string>
+    <string name="app_lock_current_hint">Ағымдағы PIN кодын енгізіңіз</string>
     <string name="settings_app_lock_biometrics">Биометрия</string>
     <string name="settings_app_lock_biometrics_summary">Құлыпты саусақ ізімен немесе бетпен ашыңыз</string>
     <string name="notification_hidden_title">Жаңа хабар</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Бір реттік, шот жоқ</string>
     <string name="email_failed">Электрондық пошта қолданбасын ашу мүмкін болмады</string>
     <string name="website_failed">Сілтемені ашу мүмкін болмады</string>
+    <string name="app_lock_key_delete">Соңғы санды жойыңыз</string>
+    <string name="app_lock_dots_state">%1$d/ %2$d сан</string>
+    <string name="app_lock_setup_next">Келесі</string>
+    <string name="app_lock_too_many_attempts">Тым көп әрекет. %1$d s кейін қайталап көріңіз</string>
+    <string name="settings_forgot_pin">PIN кодын ұмыттыңыз ба? Қолданба деректерін тазалау оны қалпына келтіреді. Хабарларға әсер етпейді.</string>
+    <string name="app_lock_retry_biometrics">Биометриялық құлыпты ашуды қайталап көріңіз</string>
 </resources>

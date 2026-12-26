@@ -123,19 +123,13 @@
     <string name="app_lock_title">I messaj sun blocà</string>
     <string name="app_lock_subtitle">Digita el PIN per sbloccar</string>
     <string name="app_lock_wrong_pin">PIN sbagliad</string>
-    <string name="app_lock_unlock">Sblocca</string>
-    <string name="app_lock_dialog_title">Blocco di aplicaziun</string>
     <string name="app_lock_set_hint">Scegli un PIN a 4 cifre</string>
     <string name="app_lock_confirm_hint">Ripeti el PIN</string>
     <string name="app_lock_disable_hint">Digita el PIN atual per disattivar</string>
     <string name="app_lock_pin_mismatch">I PIN curispunden minga</string>
-    <string name="app_lock_pin_length">El PIN g’ha de vèss 4 cifre</string>
-    <string name="app_lock_enable">Accendi</string>
-    <string name="app_lock_disable">Sciòppa</string>
-    <string name="app_lock_biometrics">Sblocca cun la biometria</string>
     <string name="app_lock_use_pin">Dupera el PIN</string>
     <string name="app_lock_change_pin">Cambia el PIN</string>
-    <string name="app_lock_current_hint">PIN atual</string>
+    <string name="app_lock_current_hint">Digita el PIN atual</string>
     <string name="settings_app_lock_biometrics">Biometria</string>
     <string name="settings_app_lock_biometrics_summary">Sblocca cun l’impronta digital o la facia</string>
     <string name="notification_hidden_title">Nœuf messaj</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Una volta, nissun cunt</string>
     <string name="email_failed">Pudeva minga dervir l\'app per e-mail</string>
     <string name="website_failed">Pudeva minga dervir el link</string>
+    <string name="app_lock_key_delete">Cancella l\'ultima cifra</string>
+    <string name="app_lock_dots_state">%1$d de %2$d cifre</string>
+    <string name="app_lock_setup_next">Prossem</string>
+    <string name="app_lock_too_many_attempts">Tropp tentatif. Pruvà ancamò en %1$d s</string>
+    <string name="settings_forgot_pin">Te g’he desmentegà el PIN? Cancellar i dati del app el ripristina. I messaj sun minga interessà.</string>
+    <string name="app_lock_retry_biometrics">Pruvar ancamò el sblocco biometrich</string>
 </resources>

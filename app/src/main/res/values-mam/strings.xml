@@ -123,19 +123,13 @@
     <string name="app_lock_title">Aye tqanil n-chi tzyet</string>
     <string name="app_lock_subtitle">tz´ib´inxa t-PIN tun t-xi t-jaqo´na</string>
     <string name="app_lock_wrong_pin">mya b´a´n PIN</string>
-    <string name="app_lock_unlock">Jaqet t-xlekumal</string>
-    <string name="app_lock_dialog_title">App lock</string>
     <string name="app_lock_set_hint">Jyo´n jun PIN te 4-dígitos</string>
     <string name="app_lock_confirm_hint">Q´onxa juntl maj aju PIN</string>
     <string name="app_lock_disable_hint">tz´ib´inxa PIN jalin tun t-xi ttzaqpi´na</string>
     <string name="app_lock_pin_mismatch">Aye PINs mya junx kyten</string>
-    <string name="app_lock_pin_length">PIN il ti´j tu´n tten 4 tajlal</string>
-    <string name="app_lock_enable">Q´onxa q´aq´</string>
-    <string name="app_lock_disable">Q´onk</string>
-    <string name="app_lock_biometrics">Jaqet t-xaq tuk´e biometría</string>
     <string name="app_lock_use_pin">B´incha PIN</string>
     <string name="app_lock_change_pin">Ch´expu´n PIN</string>
-    <string name="app_lock_current_hint">PIN jalin</string>
+    <string name="app_lock_current_hint">tz´ib´inxa aju PIN jalin</string>
     <string name="settings_app_lock_biometrics">Biometría</string>
     <string name="settings_app_lock_biometrics_summary">Jaqet t-xaq tuk´e t-xaq tq´ob´a moqa twitz</string>
     <string name="notification_hidden_title">ak´aj tqanil</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">jun majx, mya t-xilen</string>
     <string name="email_failed">Mya b´ant t-jaqo´n aju´ aplicación te correo electrónico</string>
     <string name="website_failed">Mya b´ant t-jaqo´n aju´ tmojb´ab´il</string>
+    <string name="app_lock_key_delete">Q´onk t-xe´l t-xilen</string>
+    <string name="app_lock_dots_state">%1$d te %2$d tajlal</string>
+    <string name="app_lock_setup_next">Juntl</string>
+    <string name="app_lock_too_many_attempts">nimxix t-xilen. B´inchama juntl majl toj %1$d s</string>
+    <string name="settings_forgot_pin">¿Ma tz´el naj ti´j tk´u´ja aju PIN? Aj t-xi t-saqset tqanil te aplicación n-chi tzaj t-ximan juntl majl. Aye tqanil mya n-chi b´aj kyi´j.</string>
+    <string name="app_lock_retry_biometrics">B´inchama juntl majl t-xlekumal biométrico</string>
 </resources>

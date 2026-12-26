@@ -123,19 +123,13 @@
     <string name="app_lock_title">Messagen sinn gespaart</string>
     <string name="app_lock_subtitle">Gitt Äre PIN un fir ze spären</string>
     <string name="app_lock_wrong_pin">Falsche PIN</string>
-    <string name="app_lock_unlock">Spär op</string>
-    <string name="app_lock_dialog_title">App Spär</string>
     <string name="app_lock_set_hint">Wielt eng 4-Zifferen PIN</string>
     <string name="app_lock_confirm_hint">Widderhuelen de PIN</string>
     <string name="app_lock_disable_hint">Gitt aktuell PIN fir auszeschalten</string>
     <string name="app_lock_pin_mismatch">PINs passen net</string>
-    <string name="app_lock_pin_length">PIN muss 4 Ziffere ginn</string>
-    <string name="app_lock_enable">Maacht op</string>
-    <string name="app_lock_disable">Ausschalten</string>
-    <string name="app_lock_biometrics">Spär mat Biometrie</string>
     <string name="app_lock_use_pin">Benotzt PIN</string>
     <string name="app_lock_change_pin">PIN änneren</string>
-    <string name="app_lock_current_hint">Aktuelle PIN</string>
+    <string name="app_lock_current_hint">Gitt déi aktuell PIN</string>
     <string name="settings_app_lock_biometrics">Biometrie</string>
     <string name="settings_app_lock_biometrics_summary">Spär mat Fangerofdrock oder Gesiicht</string>
     <string name="notification_hidden_title">Neie Message</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Eemol, kee Kont</string>
     <string name="email_failed">Konnt d\'E-Mail-App net opmaachen</string>
     <string name="website_failed">Konnt de Link net opmaachen</string>
+    <string name="app_lock_key_delete">Läscht déi lescht Ziffer</string>
+    <string name="app_lock_dots_state">%1$d vun %2$d Zifferen</string>
+    <string name="app_lock_setup_next">Nächst</string>
+    <string name="app_lock_too_many_attempts">Ze vill Versich. Probéiert nach eng Kéier an %1$d s</string>
+    <string name="settings_forgot_pin">PIN vergiess? D\'Date vun der App läschen setzt se zréck. Messagen sinn net betraff.</string>
+    <string name="app_lock_retry_biometrics">Probéiert nach eng Kéier biometresch Spär</string>
 </resources>

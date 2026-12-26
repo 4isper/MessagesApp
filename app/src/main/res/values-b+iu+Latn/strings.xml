@@ -123,19 +123,13 @@
     <string name="app_lock_title">Titiqqait matujausimavut</string>
     <string name="app_lock_subtitle">Titirarlugu PIN-gijait matuiqsiniarlutit</string>
     <string name="app_lock_wrong_pin">Tammaqsimajuq PIN</string>
-    <string name="app_lock_unlock">Matuiqsiluni</string>
-    <string name="app_lock_dialog_title">Qaritaujakkut tuksirauti matujauninga</string>
     <string name="app_lock_set_hint">Niruarlutit tisamanik naasautilingmik PIN-mik</string>
     <string name="app_lock_confirm_hint">Uqakkannirlugu PIN</string>
     <string name="app_lock_disable_hint">Titirarlugu maannaujuq PIN qamittiniarlutit</string>
     <string name="app_lock_pin_mismatch">PIN-ngujut tukilianngilat</string>
-    <string name="app_lock_pin_length">PIN tisamanik naasautiqariaqaqpuq</string>
-    <string name="app_lock_enable">Ikillugu</string>
-    <string name="app_lock_disable">Qamillugu</string>
-    <string name="app_lock_biometrics">Matuiqsiluni uumajurnut qaujisarutinik</string>
     <string name="app_lock_use_pin">Aturlugu PIN</string>
     <string name="app_lock_change_pin">Asijjirlugu PIN</string>
-    <string name="app_lock_current_hint">Maannaujuq PIN</string>
+    <string name="app_lock_current_hint">Titirarlugu maannaujuq PIN</string>
     <string name="settings_app_lock_biometrics">Uumajuit qaujisaqtauningit</string>
     <string name="settings_app_lock_biometrics_summary">Matuiqsilutit timiup titiraujaqsimaninganut uvvaluunniit kiinanganut</string>
     <string name="notification_hidden_title">Nutaaq tusagaksaq</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Atausiarluni, akiliksaqanngilluni</string>
     <string name="email_failed">Matuiqsijunnanngilaq qaritaujakkut titirarviksamik</string>
     <string name="website_failed">Matuirunnanngilara qaritaujakkut turaarutinga</string>
+    <string name="app_lock_key_delete">Piirlugu kingulliqpaaq naasauti</string>
+    <string name="app_lock_dots_state">%1$d uvanngat %2$d naasautit</string>
+    <string name="app_lock_setup_next">Kingulliq</string>
+    <string name="app_lock_too_many_attempts">Amisuuluaqtutik pinasuarniujut. Uuktukkannirit %1$d s -mi</string>
+    <string name="settings_forgot_pin">Puiguraviuk nalunaikkutaq? Piijainiq qaritaujakkut tukisigiarutinik aaqqiksuikkanniqpuq. Tusagaksait aktuqtausimanngittut.</string>
+    <string name="app_lock_retry_biometrics">Uuktukkannirlugu uumajurnut matuiqsijjuti</string>
 </resources>

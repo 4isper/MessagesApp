@@ -123,19 +123,13 @@
     <string name="app_lock_title">訊息被鎖定</string>
     <string name="app_lock_subtitle">輸入您的 PIN 碼進行解鎖</string>
     <string name="app_lock_wrong_pin">PIN 碼錯誤</string>
-    <string name="app_lock_unlock">開鎖</string>
-    <string name="app_lock_dialog_title">應用鎖</string>
     <string name="app_lock_set_hint">選擇 4 位元 PIN 碼</string>
     <string name="app_lock_confirm_hint">重複輸入 PIN 碼</string>
     <string name="app_lock_disable_hint">輸入目前 PIN 碼以關閉</string>
     <string name="app_lock_pin_mismatch">PIN 碼不匹配</string>
-    <string name="app_lock_pin_length">PIN 碼必須為 4 位數字</string>
-    <string name="app_lock_enable">打開</string>
-    <string name="app_lock_disable">關</string>
-    <string name="app_lock_biometrics">使用生物辨識技術解鎖</string>
     <string name="app_lock_use_pin">使用密碼</string>
     <string name="app_lock_change_pin">更改密碼</string>
-    <string name="app_lock_current_hint">目前密碼</string>
+    <string name="app_lock_current_hint">輸入目前的 PIN 碼</string>
     <string name="settings_app_lock_biometrics">生物辨識技術</string>
     <string name="settings_app_lock_biometrics_summary">透過指紋或人臉解鎖</string>
     <string name="notification_hidden_title">新訊息</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">一次性，無帳戶</string>
     <string name="email_failed">無法開啟電子郵件應用程式</string>
     <string name="website_failed">無法開啟連結</string>
+    <string name="app_lock_key_delete">刪除最後一位數字</string>
+    <string name="app_lock_dots_state">%1$d，共 %2$d 位</string>
+    <string name="app_lock_setup_next">下一個</string>
+    <string name="app_lock_too_many_attempts">嘗試次數太多。 %1$d 後重試</string>
+    <string name="settings_forgot_pin">忘記密碼？清除應用程式的資料會將其重設。訊息不受影響。</string>
+    <string name="app_lock_retry_biometrics">重試生物辨識解鎖</string>
 </resources>

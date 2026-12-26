@@ -123,19 +123,13 @@
     <string name="app_lock_title">Фыстæгтæ сты æхгæд</string>
     <string name="app_lock_subtitle">Бафыссут уæ PIN-код, цæмæй йæ байгом кæнат</string>
     <string name="app_lock_wrong_pin">Рæдыд PIN</string>
-    <string name="app_lock_unlock">Рагом кæнын</string>
-    <string name="app_lock_dialog_title">Æхгæд æфтуан</string>
     <string name="app_lock_set_hint">Равзарут 4-нысанон PIN</string>
     <string name="app_lock_confirm_hint">Сфæлхатт кæнут PIN</string>
     <string name="app_lock_disable_hint">Бафыссут ныртæккæйы PIN, цæмæй йæ ахуыссын кæнат</string>
     <string name="app_lock_pin_mismatch">PIN-тæ нæ æмбæлынц</string>
-    <string name="app_lock_pin_length">PIN хъуамæ уа 4 нымæцы</string>
-    <string name="app_lock_enable">Скусын кæнын</string>
-    <string name="app_lock_disable">Ахуыссын</string>
-    <string name="app_lock_biometrics">Байгом кæнын биометрийы фæрцы</string>
     <string name="app_lock_use_pin">Пайда кæн PIN-æй</string>
     <string name="app_lock_change_pin">PIN-код ивын</string>
-    <string name="app_lock_current_hint">Ныртæккæйы PIN</string>
+    <string name="app_lock_current_hint">Бафыссут ныртæккæйы PIN</string>
     <string name="settings_app_lock_biometrics">Биометри</string>
     <string name="settings_app_lock_biometrics_summary">Байгом кæн æнгуылдзы фæдæй кæнæ цæсгомæй</string>
     <string name="notification_hidden_title">Ног хъусынгæнинаг</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Иухаттон, æнæ хыгъдæй</string>
     <string name="email_failed">Нæ бантыст электронон почтæйы æфтуан байгом кæнын</string>
     <string name="website_failed">Ссылкæ байгом кæнын нæ бантыст</string>
+    <string name="app_lock_key_delete">Фæстаг нымæц фесаф</string>
+    <string name="app_lock_dots_state">%1$d %2$d нымæцæй</string>
+    <string name="app_lock_setup_next">Иннæ</string>
+    <string name="app_lock_too_many_attempts">Æгæр бирæ бафæлвæрдтæ. Ногæй бафæлвар %1$d s</string>
+    <string name="settings_forgot_pin">Ферох дæ PIN-код? Приложенийы бæрæггæнæнтæ куы ссыгъдæг кæнай, уæд æй сног кæны. Фыстæгтæ нæ хъыгдарынц.</string>
+    <string name="app_lock_retry_biometrics">Ногæй бафæлварут биометрион æрбайгом кæнын</string>
 </resources>

@@ -123,19 +123,13 @@
     <string name="app_lock_title">メッセージはロックされています</string>
     <string name="app_lock_subtitle">ロックを解除するにはPINを入力してください</string>
     <string name="app_lock_wrong_pin">間違ったPIN</string>
-    <string name="app_lock_unlock">ロックを解除する</string>
-    <string name="app_lock_dialog_title">アプリロック</string>
     <string name="app_lock_set_hint">4桁のPINを選択してください</string>
     <string name="app_lock_confirm_hint">PIN を繰り返し入力する</string>
     <string name="app_lock_disable_hint">オフにするには現在の PIN を入力してください</string>
     <string name="app_lock_pin_mismatch">PIN が一致しません</string>
-    <string name="app_lock_pin_length">PIN は 4 桁である必要があります</string>
-    <string name="app_lock_enable">オンにする</string>
-    <string name="app_lock_disable">消す</string>
-    <string name="app_lock_biometrics">生体認証でロックを解除する</string>
     <string name="app_lock_use_pin">PINを使用する</string>
     <string name="app_lock_change_pin">PINの変更</string>
-    <string name="app_lock_current_hint">現在のPIN</string>
+    <string name="app_lock_current_hint">現在のPINを入力してください</string>
     <string name="settings_app_lock_biometrics">生体認証</string>
     <string name="settings_app_lock_biometrics_summary">指紋または顔でロックを解除する</string>
     <string name="notification_hidden_title">新しいメッセージ</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">ワンタイム、アカウントなし</string>
     <string name="email_failed">メールアプリを開けませんでした</string>
     <string name="website_failed">リンクを開けませんでした</string>
+    <string name="app_lock_key_delete">最後の桁を削除</string>
+    <string name="app_lock_dots_state">%2$d 桁中 %1$d</string>
+    <string name="app_lock_setup_next">次</string>
+    <string name="app_lock_too_many_attempts">試行回数が多すぎます。 %1$d 秒後に再試行してください</string>
+    <string name="settings_forgot_pin">PIN を忘れましたか?アプリのデータを消去するとリセットされます。メッセージは影響を受けません。</string>
+    <string name="app_lock_retry_biometrics">生体認証によるロック解除を再試行してください</string>
 </resources>

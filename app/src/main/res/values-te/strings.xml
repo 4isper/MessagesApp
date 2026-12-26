@@ -123,19 +123,13 @@
     <string name="app_lock_title">సందేశాలు లాక్ చేయబడ్డాయి</string>
     <string name="app_lock_subtitle">అన్‌లాక్ చేయడానికి మీ PINని నమోదు చేయండి</string>
     <string name="app_lock_wrong_pin">తప్పు పిన్</string>
-    <string name="app_lock_unlock">అన్‌లాక్ చేయండి</string>
-    <string name="app_lock_dialog_title">యాప్ లాక్</string>
     <string name="app_lock_set_hint">4-అంకెల పిన్‌ని ఎంచుకోండి</string>
     <string name="app_lock_confirm_hint">PINని పునరావృతం చేయండి</string>
     <string name="app_lock_disable_hint">ఆఫ్ చేయడానికి ప్రస్తుత PINని నమోదు చేయండి</string>
     <string name="app_lock_pin_mismatch">పిన్‌లు సరిపోలడం లేదు</string>
-    <string name="app_lock_pin_length">పిన్ తప్పనిసరిగా 4 అంకెలు ఉండాలి</string>
-    <string name="app_lock_enable">ఆన్ చేయండి</string>
-    <string name="app_lock_disable">ఆఫ్ చేయండి</string>
-    <string name="app_lock_biometrics">బయోమెట్రిక్స్‌తో అన్‌లాక్ చేయండి</string>
     <string name="app_lock_use_pin">పిన్ ఉపయోగించండి</string>
     <string name="app_lock_change_pin">పిన్ మార్చండి</string>
-    <string name="app_lock_current_hint">ప్రస్తుత పిన్</string>
+    <string name="app_lock_current_hint">ప్రస్తుత PINని నమోదు చేయండి</string>
     <string name="settings_app_lock_biometrics">బయోమెట్రిక్స్</string>
     <string name="settings_app_lock_biometrics_summary">వేలిముద్ర లేదా ముఖంతో అన్‌లాక్ చేయండి</string>
     <string name="notification_hidden_title">కొత్త సందేశం</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">ఒక్కసారి, ఖాతా లేదు</string>
     <string name="email_failed">ఇమెయిల్ యాప్‌ను తెరవడం సాధ్యపడలేదు</string>
     <string name="website_failed">లింక్‌ని తెరవడం సాధ్యపడలేదు</string>
+    <string name="app_lock_key_delete">చివరి అంకెను తొలగించండి</string>
+    <string name="app_lock_dots_state">%2$dలో %1$d అంకెలు</string>
+    <string name="app_lock_setup_next">తదుపరి</string>
+    <string name="app_lock_too_many_attempts">చాలా ప్రయత్నాలు. %1$d సెలో మళ్లీ ప్రయత్నించండి</string>
+    <string name="settings_forgot_pin">పిన్ మర్చిపోయారా? యాప్ డేటాను క్లియర్ చేయడం వల్ల అది రీసెట్ అవుతుంది. సందేశాలు ప్రభావితం కావు.</string>
+    <string name="app_lock_retry_biometrics">బయోమెట్రిక్ అన్‌లాక్‌ని మళ్లీ ప్రయత్నించండి</string>
 </resources>

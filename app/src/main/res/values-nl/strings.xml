@@ -123,19 +123,13 @@
     <string name="app_lock_title">Berichten zijn vergrendeld</string>
     <string name="app_lock_subtitle">Voer uw pincode in om te ontgrendelen</string>
     <string name="app_lock_wrong_pin">Verkeerde pincode</string>
-    <string name="app_lock_unlock">Ontgrendelen</string>
-    <string name="app_lock_dialog_title">App-vergrendeling</string>
     <string name="app_lock_set_hint">Kies een pincode van 4 cijfers</string>
     <string name="app_lock_confirm_hint">Herhaal de pincode</string>
     <string name="app_lock_disable_hint">Voer de huidige pincode in om uit te schakelen</string>
     <string name="app_lock_pin_mismatch">Pincodes komen niet overeen</string>
-    <string name="app_lock_pin_length">De pincode moet uit 4 cijfers bestaan</string>
-    <string name="app_lock_enable">Schakel in</string>
-    <string name="app_lock_disable">Schakel uit</string>
-    <string name="app_lock_biometrics">Ontgrendel met biometrie</string>
     <string name="app_lock_use_pin">Gebruik pincode</string>
     <string name="app_lock_change_pin">Wijzig pincode</string>
-    <string name="app_lock_current_hint">Huidige pincode</string>
+    <string name="app_lock_current_hint">Voer de huidige pincode in</string>
     <string name="settings_app_lock_biometrics">Biometrie</string>
     <string name="settings_app_lock_biometrics_summary">Ontgrendel met vingerafdruk of gezicht</string>
     <string name="notification_hidden_title">Nieuw bericht</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Eenmalig, geen account</string>
     <string name="email_failed">Kan de e-mailapp niet openen</string>
     <string name="website_failed">Kan de link niet openen</string>
+    <string name="app_lock_key_delete">Verwijder het laatste cijfer</string>
+    <string name="app_lock_dots_state">%1$d van %2$d cijfers</string>
+    <string name="app_lock_setup_next">Volgende</string>
+    <string name="app_lock_too_many_attempts">Te veel pogingen. Probeer het over %1$d s opnieuw</string>
+    <string name="settings_forgot_pin">Pincode vergeten? Als u de gegevens van de app wist, wordt deze opnieuw ingesteld. Berichten worden niet beïnvloed.</string>
+    <string name="app_lock_retry_biometrics">Probeer biometrische ontgrendeling opnieuw</string>
 </resources>

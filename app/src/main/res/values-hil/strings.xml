@@ -123,19 +123,13 @@
     <string name="app_lock_title">Ang mga mensahe naka-lock</string>
     <string name="app_lock_subtitle">Isulod ang imo PIN para ma-unlock</string>
     <string name="app_lock_wrong_pin">Sala nga PIN</string>
-    <string name="app_lock_unlock">I-unlock</string>
-    <string name="app_lock_dialog_title">App lock</string>
     <string name="app_lock_set_hint">Magpili sang 4-digit nga PIN</string>
     <string name="app_lock_confirm_hint">Balika ang PIN</string>
     <string name="app_lock_disable_hint">Isulod ang karon nga PIN para mapatay</string>
     <string name="app_lock_pin_mismatch">Ang mga PIN wala nagahisanto</string>
-    <string name="app_lock_pin_length">Ang PIN dapat 4 ka numero</string>
-    <string name="app_lock_enable">I-on</string>
-    <string name="app_lock_disable">Patya</string>
-    <string name="app_lock_biometrics">I-unlock gamit ang biometrics</string>
     <string name="app_lock_use_pin">Gamita ang PIN</string>
     <string name="app_lock_change_pin">Ibaylo ang PIN</string>
-    <string name="app_lock_current_hint">Karon nga PIN</string>
+    <string name="app_lock_current_hint">Isulod ang karon nga PIN</string>
     <string name="settings_app_lock_biometrics">Biometrics</string>
     <string name="settings_app_lock_biometrics_summary">I-unlock gamit ang fingerprint ukon guya</string>
     <string name="notification_hidden_title">Bag-o nga mensahe</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Isa ka beses, wala sing account</string>
     <string name="email_failed">Indi mabuksan ang email app</string>
     <string name="website_failed">Indi mabuksan ang link</string>
+    <string name="app_lock_key_delete">Panason ang katapusan nga numero</string>
+    <string name="app_lock_dots_state">%1$d sang %2$d nga mga numero</string>
+    <string name="app_lock_setup_next">Sunod</string>
+    <string name="app_lock_too_many_attempts">Madamo nga mga pagtinguha. Tilawi liwat sa %1$d s</string>
+    <string name="settings_forgot_pin">Nalipatan ang PIN? Ang paghawan sang data sang app naga-reset sini. Ang mga mensahe wala maapektuhan.</string>
+    <string name="app_lock_retry_biometrics">Tilawi liwat ang biometric unlock</string>
 </resources>

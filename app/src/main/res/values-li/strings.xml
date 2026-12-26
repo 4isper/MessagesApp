@@ -123,19 +123,13 @@
     <string name="app_lock_title">Berichte zien vergrendeld</string>
     <string name="app_lock_subtitle">Voer eur PIN in um te ontgrendele</string>
     <string name="app_lock_wrong_pin">Verkeerde PIN</string>
-    <string name="app_lock_unlock">Ontgrendele</string>
-    <string name="app_lock_dialog_title">App-sjloet</string>
     <string name="app_lock_set_hint">Kies un 4-ciefer PIN</string>
     <string name="app_lock_confirm_hint">Herhaol de PIN</string>
     <string name="app_lock_disable_hint">Voer de huidige PIN in um oet te sjakele</string>
     <string name="app_lock_pin_mismatch">PIN\'s komme neet euverein</string>
-    <string name="app_lock_pin_length">PIN mot 4 ciefers höbbe</string>
-    <string name="app_lock_enable">Slaag aan</string>
-    <string name="app_lock_disable">Sjakel uit</string>
-    <string name="app_lock_biometrics">Ontgrendele mit biometrie</string>
     <string name="app_lock_use_pin">Gebruuk PIN</string>
     <string name="app_lock_change_pin">PIN wissele</string>
-    <string name="app_lock_current_hint">Huidige PIN</string>
+    <string name="app_lock_current_hint">Voer de huidige PIN in</string>
     <string name="settings_app_lock_biometrics">Biometrie</string>
     <string name="settings_app_lock_biometrics_summary">Ontgrendele mit vingeraafdrök of gezich</string>
     <string name="notification_hidden_title">Nuuj boodsjap</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Ein keer, gein rekening</string>
     <string name="email_failed">Kon de e-mail-app neet opene</string>
     <string name="website_failed">Kon de link neet opene</string>
+    <string name="app_lock_key_delete">Wis ut lètste ciefer</string>
+    <string name="app_lock_dots_state">%1$d vaan %2$d ciefers</string>
+    <string name="app_lock_setup_next">Neeve</string>
+    <string name="app_lock_too_many_attempts">Te väöl poginge. Probeer nog ummer in %1$d s</string>
+    <string name="settings_forgot_pin">De PIN vergete? Door de data vaan de app te wissen, weurt deze reset. Berichte weure neet beïnvlood.</string>
+    <string name="app_lock_retry_biometrics">Probeer biometrisch ontgrendeling opnuuj</string>
 </resources>

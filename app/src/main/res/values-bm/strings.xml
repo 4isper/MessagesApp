@@ -123,19 +123,13 @@
     <string name="app_lock_title">Cikanw bɛ datugu</string>
     <string name="app_lock_subtitle">I ka PIN don walasa ka da wuli</string>
     <string name="app_lock_wrong_pin">PIN jugu</string>
-    <string name="app_lock_unlock">Da wuli</string>
-    <string name="app_lock_dialog_title">App lock (Aplikasi lock).</string>
     <string name="app_lock_set_hint">PIN min ye nimɔrɔ 4 ye, o sugandi</string>
     <string name="app_lock_confirm_hint">Aw bɛ segin PIN kan</string>
     <string name="app_lock_disable_hint">Aw bɛ PIN sisan don walasa ka a faga</string>
     <string name="app_lock_pin_mismatch">PINw tɛ bɛn ɲɔgɔn ma</string>
-    <string name="app_lock_pin_length">PIN ka kan ka kɛ nimɔrɔ 4 ye</string>
-    <string name="app_lock_enable">Aw bɛ a da wuli</string>
-    <string name="app_lock_disable">Aw bɛ a faga</string>
-    <string name="app_lock_biometrics">Da wuli ni biometriki ye</string>
     <string name="app_lock_use_pin">Baara kɛ ni PIN ye</string>
     <string name="app_lock_change_pin">PIN Changer</string>
-    <string name="app_lock_current_hint">PIN min bɛ yen sisan</string>
+    <string name="app_lock_current_hint">PIN min bɛ yen sisan, o don</string>
     <string name="settings_app_lock_biometrics">Biometriki (Biometrique) ye</string>
     <string name="settings_app_lock_biometrics_summary">Aw bɛ a da wuli ni bolokɔni walima ɲɛda ye</string>
     <string name="notification_hidden_title">Cikan kura</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Siɲɛ kelen, jatebɔ tɛ</string>
     <string name="email_failed">A ma se ka email app da wuli</string>
     <string name="website_failed">A ma se ka jɛgɛnsira da wuli</string>
+    <string name="app_lock_key_delete">Aw bɛ jateden laban bɔ</string>
+    <string name="app_lock_dots_state">%1$d ye %2$d jatedenw ye</string>
+    <string name="app_lock_setup_next">Nata</string>
+    <string name="app_lock_too_many_attempts">A ɲinini ka ca kojugu. A ɲini tuguni %1$d s kɔnɔ</string>
+    <string name="settings_forgot_pin">I ɲinɛna PIN kɔ wa? Ni i ye appli (application) ka kunnafoniw saniya, o b’a lasegin a cogo kɔrɔ la. Cikanw tɛ nɔ bila u la.</string>
+    <string name="app_lock_retry_biometrics">Aw bɛ segin ka biometriki da wuli</string>
 </resources>

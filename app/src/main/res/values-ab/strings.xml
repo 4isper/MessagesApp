@@ -123,19 +123,13 @@
     <string name="app_lock_title">Ацҳарақәа аркуп</string>
     <string name="app_lock_subtitle">Иҭажәгал шә-PIN ашәхымс аартразы</string>
     <string name="app_lock_wrong_pin">Ииашам ПИН</string>
-    <string name="app_lock_unlock">Ашәхымс аартра</string>
-    <string name="app_lock_dialog_title">Апрограмма аркра</string>
     <string name="app_lock_set_hint">4-цифрала PIN алхтәуп</string>
     <string name="app_lock_confirm_hint">АПИН-код еиҭаҳәа</string>
     <string name="app_lock_disable_hint">Иҭажәгал уажәтәи PIN-код арцәаразы</string>
     <string name="app_lock_pin_mismatch">АПИНқәа еиқәшәаӡом</string>
-    <string name="app_lock_pin_length">PIN 4 цифра амазароуп</string>
-    <string name="app_lock_enable">Иаҿактәуп</string>
-    <string name="app_lock_disable">Ирцәатәуп</string>
-    <string name="app_lock_biometrics">Абиометрикала ашәхымс аартра</string>
     <string name="app_lock_use_pin">PIN ахархәара</string>
     <string name="app_lock_change_pin">АПИН ԥсахтәуп</string>
-    <string name="app_lock_current_hint">Уажәтәи АПИН</string>
+    <string name="app_lock_current_hint">Иҭажәгал уажәтәи PIN</string>
     <string name="settings_app_lock_biometrics">Абиометриа</string>
     <string name="settings_app_lock_biometrics_summary">Анацәашьҭа ма аҿаԥшыра ала аартра</string>
     <string name="notification_hidden_title">Адырраҭара ҿыц</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Зныктәи, аҳасабрада</string>
     <string name="email_failed">Ае-маил апрограмма аартра ауам</string>
     <string name="website_failed">Азхьарԥш аартра ауам</string>
+    <string name="app_lock_key_delete">Ианыхтәуп аҵыхәтәантәи ацифра</string>
+    <string name="app_lock_dots_state">%1$d %2$d ацифрақәа рҟынтә</string>
+    <string name="app_lock_setup_next">Анаҩсантәи</string>
+    <string name="app_lock_too_many_attempts">Аҽазышәарақәа рацәоуп. Даҽазнык шәҽазышәшәа %1$d s аҟны</string>
+    <string name="settings_forgot_pin">АПИН шәхашҭма? Апрограмма адыррақәа рыцқьара уи ҿыц иаԥнаҵоит. Аацҳарақәа ирныруам.</string>
+    <string name="app_lock_retry_biometrics">Абиометриатә аартра даҽазнык иԥышәшәа</string>
 </resources>

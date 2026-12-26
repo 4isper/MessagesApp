@@ -123,19 +123,13 @@
     <string name="app_lock_title">Viestit on lukittu</string>
     <string name="app_lock_subtitle">Avaa lukitus antamalla PIN-koodi</string>
     <string name="app_lock_wrong_pin">Väärä PIN</string>
-    <string name="app_lock_unlock">Avata</string>
-    <string name="app_lock_dialog_title">Sovelluksen lukitus</string>
     <string name="app_lock_set_hint">Valitse 4-numeroinen PIN-koodi</string>
     <string name="app_lock_confirm_hint">Toista PIN-koodi</string>
     <string name="app_lock_disable_hint">Anna nykyinen PIN-koodi sammuttaaksesi</string>
     <string name="app_lock_pin_mismatch">PIN-koodit eivät täsmää</string>
-    <string name="app_lock_pin_length">PIN-koodissa on oltava 4 numeroa</string>
-    <string name="app_lock_enable">Kytke päälle</string>
-    <string name="app_lock_disable">Sammuta</string>
-    <string name="app_lock_biometrics">Avaa lukitus biometrisilla tiedoilla</string>
     <string name="app_lock_use_pin">Käytä PIN-koodia</string>
     <string name="app_lock_change_pin">Vaihda PIN</string>
-    <string name="app_lock_current_hint">Nykyinen PIN-koodi</string>
+    <string name="app_lock_current_hint">Anna nykyinen PIN-koodi</string>
     <string name="settings_app_lock_biometrics">Biometriset tiedot</string>
     <string name="settings_app_lock_biometrics_summary">Avaa lukitus sormenjäljellä tai kasvoilla</string>
     <string name="notification_hidden_title">Uusi viesti</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Kertaluonteinen, ei tiliä</string>
     <string name="email_failed">Sähköpostisovellusta ei voitu avata</string>
     <string name="website_failed">Linkkiä ei voitu avata</string>
+    <string name="app_lock_key_delete">Poista viimeinen numero</string>
+    <string name="app_lock_dots_state">%1$d/%2$d numeroa</string>
+    <string name="app_lock_setup_next">Seuraavaksi</string>
+    <string name="app_lock_too_many_attempts">Liikaa yrityksiä. Yritä uudelleen %1$d s kuluttua</string>
+    <string name="settings_forgot_pin">Unohditko PIN-koodin? Sovelluksen tietojen tyhjentäminen nollaa sen. Tämä ei vaikuta viesteihin.</string>
+    <string name="app_lock_retry_biometrics">Yritä biometristä lukituksen avausta uudelleen</string>
 </resources>

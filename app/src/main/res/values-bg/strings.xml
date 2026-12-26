@@ -123,19 +123,13 @@
     <string name="app_lock_title">Съобщенията са заключени</string>
     <string name="app_lock_subtitle">Въведете вашия ПИН за отключване</string>
     <string name="app_lock_wrong_pin">Грешен ПИН</string>
-    <string name="app_lock_unlock">Отключи</string>
-    <string name="app_lock_dialog_title">Заключване на приложението</string>
     <string name="app_lock_set_hint">Изберете 4-цифрен ПИН</string>
     <string name="app_lock_confirm_hint">Повторете ПИН кода</string>
     <string name="app_lock_disable_hint">Въведете текущия PIN за изключване</string>
     <string name="app_lock_pin_mismatch">ПИН кодовете не съвпадат</string>
-    <string name="app_lock_pin_length">PIN трябва да е 4 цифри</string>
-    <string name="app_lock_enable">Включете</string>
-    <string name="app_lock_disable">Изключете</string>
-    <string name="app_lock_biometrics">Отключване с биометрия</string>
     <string name="app_lock_use_pin">Използвайте PIN</string>
     <string name="app_lock_change_pin">Промяна на PIN</string>
-    <string name="app_lock_current_hint">Актуален ПИН</string>
+    <string name="app_lock_current_hint">Въведете текущия PIN</string>
     <string name="settings_app_lock_biometrics">Биометрия</string>
     <string name="settings_app_lock_biometrics_summary">Отключване с пръстов отпечатък или лице</string>
     <string name="notification_hidden_title">Ново съобщение</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Еднократно, без сметка</string>
     <string name="email_failed">Приложението за имейл не можа да се отвори</string>
     <string name="website_failed">Връзката не можа да се отвори</string>
+    <string name="app_lock_key_delete">Изтрийте последната цифра</string>
+    <string name="app_lock_dots_state">%1$d от %2$d цифри</string>
+    <string name="app_lock_setup_next">Следваща</string>
+    <string name="app_lock_too_many_attempts">Твърде много опити. Опитайте отново след %1$d сек</string>
+    <string name="settings_forgot_pin">Забравихте ПИН кода? Изчистването на данните на приложението го нулира. Съобщенията не са засегнати.</string>
+    <string name="app_lock_retry_biometrics">Повторен опит за биометрично отключване</string>
 </resources>

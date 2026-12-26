@@ -123,19 +123,13 @@
     <string name="app_lock_title">Berjochten binne beskoattele</string>
     <string name="app_lock_subtitle">Fier jo PIN yn om te ûntsluten</string>
     <string name="app_lock_wrong_pin">Ferkearde PIN</string>
-    <string name="app_lock_unlock">Untskoattelje</string>
-    <string name="app_lock_dialog_title">App slot</string>
     <string name="app_lock_set_hint">Kies in 4-sifers PIN</string>
     <string name="app_lock_confirm_hint">Werhelje de PIN</string>
     <string name="app_lock_disable_hint">Fier aktuele PIN yn om út te skeakeljen</string>
     <string name="app_lock_pin_mismatch">PINs komme net oerien</string>
-    <string name="app_lock_pin_length">PIN moat 4 sifers wêze</string>
-    <string name="app_lock_enable">Oansette</string>
-    <string name="app_lock_disable">Útsette</string>
-    <string name="app_lock_biometrics">Untskoattelje mei biometrics</string>
     <string name="app_lock_use_pin">Brûk PIN</string>
     <string name="app_lock_change_pin">Feroarje PIN</string>
-    <string name="app_lock_current_hint">Aktuele PIN</string>
+    <string name="app_lock_current_hint">Fier de aktuele PIN yn</string>
     <string name="settings_app_lock_biometrics">Biometrics</string>
     <string name="settings_app_lock_biometrics_summary">Untskoattelje mei fingerprint of gesicht</string>
     <string name="notification_hidden_title">Nij berjocht</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Ien kear, gjin akkount</string>
     <string name="email_failed">Koe de e-postapp net iepenje</string>
     <string name="website_failed">Koe de keppeling net iepenje</string>
+    <string name="app_lock_key_delete">Wiskje it lêste sifer</string>
+    <string name="app_lock_dots_state">%1$d fan %2$d sifers</string>
+    <string name="app_lock_setup_next">Folgjende</string>
+    <string name="app_lock_too_many_attempts">Tefolle besykjen. Besykje it nochris oer %1$d s</string>
+    <string name="settings_forgot_pin">PIN fergetten? It wiskjen fan de gegevens fan \'e app stelt it werom. Berjochten wurde net beynfloede.</string>
+    <string name="app_lock_retry_biometrics">Besykje biometrysk ûntsluten opnij</string>
 </resources>

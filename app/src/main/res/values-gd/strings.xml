@@ -123,19 +123,13 @@
     <string name="app_lock_title">Tha teachdaireachdan glaiste</string>
     <string name="app_lock_subtitle">Cuir a-steach am PIN agad gus fhuasgladh</string>
     <string name="app_lock_wrong_pin">PIN ceàrr</string>
-    <string name="app_lock_unlock">Fuasgail</string>
-    <string name="app_lock_dialog_title">Glasadh app</string>
     <string name="app_lock_set_hint">Tagh PIN 4-fhigearach</string>
     <string name="app_lock_confirm_hint">Dèan a-rithist am PIN</string>
     <string name="app_lock_disable_hint">Cuir a-steach am PIN gnàthach gus a chuir dheth</string>
     <string name="app_lock_pin_mismatch">Chan eil PINan a\' freagairt</string>
-    <string name="app_lock_pin_length">Feumaidh PIN a bhith 4 figear</string>
-    <string name="app_lock_enable">Tionndaidh air</string>
-    <string name="app_lock_disable">Tionndaidh dheth</string>
-    <string name="app_lock_biometrics">Fuasgail le biometrics</string>
     <string name="app_lock_use_pin">Cleachd PIN</string>
     <string name="app_lock_change_pin">Atharraich PIN</string>
-    <string name="app_lock_current_hint">PIN gnàthach</string>
+    <string name="app_lock_current_hint">Cuir a-steach am PIN gnàthach</string>
     <string name="settings_app_lock_biometrics">Biometrics</string>
     <string name="settings_app_lock_biometrics_summary">Fuasgail le lorgan-meòir no aghaidh</string>
     <string name="notification_hidden_title">Teachdaireachd ùr</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Aon uair, gun chunntas</string>
     <string name="email_failed">Cha b\' urrainn dhuinn an aplacaid post-d fhosgladh</string>
     <string name="website_failed">Cha b\' urrainn dhuinn an ceangal fhosgladh</string>
+    <string name="app_lock_key_delete">Sguab às an fhigear mu dheireadh</string>
+    <string name="app_lock_dots_state">%1$d à %2$d fhigear</string>
+    <string name="app_lock_setup_next">Air adhart</string>
+    <string name="app_lock_too_many_attempts">Cus oidhirpean. Feuch ris a-rithist ann an %1$d s</string>
+    <string name="settings_forgot_pin">Na dhìochuimhnich thu am PIN? Bidh glanadh dàta an aplacaid ga ath-shuidheachadh. Chan eil buaidh air teachdaireachdan.</string>
+    <string name="app_lock_retry_biometrics">Feuch a-rithist fuasgladh biometric</string>
 </resources>

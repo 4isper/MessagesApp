@@ -123,19 +123,13 @@
     <string name="app_lock_title">Izen ttwaqqnen</string>
     <string name="app_lock_subtitle">Ssekcem PIN-ik iwakken ad tfeḍ</string>
     <string name="app_lock_wrong_pin">PIN ixuṣṣen</string>
-    <string name="app_lock_unlock">Rẓem</string>
-    <string name="app_lock_dialog_title">Asekkil n useɣzan</string>
     <string name="app_lock_set_hint">Fren yiwen n PIN n 4 n wuṭṭunen</string>
     <string name="app_lock_confirm_hint">Ɛawed PIN</string>
     <string name="app_lock_disable_hint">Skecm PIN n tura iwakken ad t-texṣeḍ</string>
     <string name="app_lock_pin_mismatch">PINs ur mqabalen ara</string>
-    <string name="app_lock_pin_length">PIN yessefk ad yili s 4 n wuṭṭunen</string>
-    <string name="app_lock_enable">Cɛel</string>
-    <string name="app_lock_disable">Ssexsi</string>
-    <string name="app_lock_biometrics">Rẓem s tbiyumitrit</string>
     <string name="app_lock_use_pin">Seqdec PIN</string>
     <string name="app_lock_change_pin">Beddel PIN</string>
-    <string name="app_lock_current_hint">PIN n tura</string>
+    <string name="app_lock_current_hint">Ssekcem PIN n tura</string>
     <string name="settings_app_lock_biometrics">Tabiyumitrit</string>
     <string name="settings_app_lock_biometrics_summary">Rẓem s uḍad neɣ s wudem</string>
     <string name="notification_hidden_title">Izen amaynut</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Yiwet n tikkelt, ulac amiḍan</string>
     <string name="email_failed">Ur yezmir ara ad yeldi asnas n yimayl</string>
     <string name="website_failed">Ur yezmir ara ad yeldi assaɣ</string>
+    <string name="app_lock_key_delete">Kkes uṭṭun aneggaru</string>
+    <string name="app_lock_dots_state">%1$d n %2$d n wuṭṭunen</string>
+    <string name="app_lock_setup_next">Win i d-iteddun</string>
+    <string name="app_lock_too_many_attempts">Aṭas n yiɛewwiqen. Ɛreḍ tikkelt nniḍen deg %1$d s .</string>
+    <string name="settings_forgot_pin">Ttuḍ PIN-nni? Asekcem n yisefka n tesgilt yettbeddilen-t. Izen ur ttwaḥuzan ara.</string>
+    <string name="app_lock_retry_biometrics">Ɛreḍ aɛiwed n uslelli abiyumitri</string>
 </resources>

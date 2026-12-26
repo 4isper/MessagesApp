@@ -123,19 +123,13 @@
     <string name="app_lock_title">Bann mesaz finn bloke</string>
     <string name="app_lock_subtitle">Met ou PIN pou deblok</string>
     <string name="app_lock_wrong_pin">Move PIN</string>
-    <string name="app_lock_unlock">Deverouy</string>
-    <string name="app_lock_dialog_title">Verouy aplikasion</string>
     <string name="app_lock_set_hint">Swazir enn PIN 4-sif</string>
     <string name="app_lock_confirm_hint">Repet PIN-la</string>
     <string name="app_lock_disable_hint">Met PIN aktyel pou dezaktive</string>
     <string name="app_lock_pin_mismatch">Bann PIN pa koresponn</string>
-    <string name="app_lock_pin_length">PIN bizin ena 4 sif</string>
-    <string name="app_lock_enable">Alim</string>
-    <string name="app_lock_disable">Tegn</string>
-    <string name="app_lock_biometrics">Debloke avek biometrik</string>
     <string name="app_lock_use_pin">Servi PIN</string>
     <string name="app_lock_change_pin">Sanz PIN</string>
-    <string name="app_lock_current_hint">PIN aktyel</string>
+    <string name="app_lock_current_hint">Met PIN aktyel</string>
     <string name="settings_app_lock_biometrics">Biometrik</string>
     <string name="settings_app_lock_biometrics_summary">Deverouy avek lanprint ou figir</string>
     <string name="notification_hidden_title">Nouvo mesaz</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Enn sel fwa, pena kont</string>
     <string name="email_failed">Pa finn kapav ouver aplikasion email-la</string>
     <string name="website_failed">Pa finn kapav ouver lien-la</string>
+    <string name="app_lock_key_delete">Efas dernie sif-la</string>
+    <string name="app_lock_dots_state">%1$d lor %2$d sif</string>
+    <string name="app_lock_setup_next">Swivan</string>
+    <string name="app_lock_too_many_attempts">Tro boukou tantativ. Sey ankor dan %1$d s</string>
+    <string name="settings_forgot_pin">Ou finn bliye PIN-la? Kan efas bann done app-la, li reset li. Bann mesaz pa afekte.</string>
+    <string name="app_lock_retry_biometrics">Resey debloke biometrik</string>
 </resources>

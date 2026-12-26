@@ -123,19 +123,13 @@
     <string name="app_lock_title">I mesaji i xe blocài</string>
     <string name="app_lock_subtitle">Inserisci el PIN per sbloccare</string>
     <string name="app_lock_wrong_pin">PIN sbalià</string>
-    <string name="app_lock_unlock">Sbloca</string>
-    <string name="app_lock_dialog_title">Bloco de l\'app</string>
     <string name="app_lock_set_hint">Scegli un PIN a 4 cifre</string>
     <string name="app_lock_confirm_hint">Ripeti el PIN</string>
     <string name="app_lock_disable_hint">Inserì el PIN corente par disativare</string>
     <string name="app_lock_pin_mismatch">I PIN no i corisponde</string>
-    <string name="app_lock_pin_length">El PIN el ga da vér 4 sifre</string>
-    <string name="app_lock_enable">Accendi</string>
-    <string name="app_lock_disable">Spegnere</string>
-    <string name="app_lock_biometrics">Sbloca co ła biometria</string>
     <string name="app_lock_use_pin">Dopara el PIN</string>
     <string name="app_lock_change_pin">Canbia PIN</string>
-    <string name="app_lock_current_hint">PIN corente</string>
+    <string name="app_lock_current_hint">Inserìr el PIN corente</string>
     <string name="settings_app_lock_biometrics">Biometria</string>
     <string name="settings_app_lock_biometrics_summary">Sblocca con l\'impronta digitale o la faccia</string>
     <string name="notification_hidden_title">Novo mesajo</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Na volta, sensa conto</string>
     <string name="email_failed">No se pol verxare l’app de email</string>
     <string name="website_failed">No se pol verxare el link</string>
+    <string name="app_lock_key_delete">Elimina l\'ultima cifra</string>
+    <string name="app_lock_dots_state">%1$d de %2$d cifre</string>
+    <string name="app_lock_setup_next">Prossimo</string>
+    <string name="app_lock_too_many_attempts">Massa tentativi. Riprova in %1$d s</string>
+    <string name="settings_forgot_pin">Te ga desmentegà el PIN? Cancełando i dati de l’app ła se reseta. I mesaji no i xe influensài.</string>
+    <string name="app_lock_retry_biometrics">Riprova el sbloco biometrico</string>
 </resources>

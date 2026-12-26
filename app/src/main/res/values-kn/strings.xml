@@ -123,19 +123,13 @@
     <string name="app_lock_title">ಸಂದೇಶಗಳನ್ನು ಲಾಕ್ ಮಾಡಲಾಗಿದೆ</string>
     <string name="app_lock_subtitle">ಅನ್‌ಲಾಕ್ ಮಾಡಲು ನಿಮ್ಮ ಪಿನ್ ನಮೂದಿಸಿ</string>
     <string name="app_lock_wrong_pin">ತಪ್ಪಾದ ಪಿನ್</string>
-    <string name="app_lock_unlock">ಅನ್ಲಾಕ್ ಮಾಡಿ</string>
-    <string name="app_lock_dialog_title">ಅಪ್ಲಿಕೇಶನ್ ಲಾಕ್</string>
     <string name="app_lock_set_hint">4-ಅಂಕಿಯ ಪಿನ್ ಆಯ್ಕೆಮಾಡಿ</string>
     <string name="app_lock_confirm_hint">ಪಿನ್ ಅನ್ನು ಪುನರಾವರ್ತಿಸಿ</string>
     <string name="app_lock_disable_hint">ಆಫ್ ಮಾಡಲು ಪ್ರಸ್ತುತ ಪಿನ್ ನಮೂದಿಸಿ</string>
     <string name="app_lock_pin_mismatch">ಪಿನ್‌ಗಳು ಹೊಂದಿಕೆಯಾಗುತ್ತಿಲ್ಲ</string>
-    <string name="app_lock_pin_length">ಪಿನ್ 4 ಅಂಕಿಗಳಾಗಿರಬೇಕು</string>
-    <string name="app_lock_enable">ಆನ್ ಮಾಡಿ</string>
-    <string name="app_lock_disable">ಆಫ್ ಮಾಡಿ</string>
-    <string name="app_lock_biometrics">ಬಯೋಮೆಟ್ರಿಕ್‌ಗಳೊಂದಿಗೆ ಅನ್‌ಲಾಕ್ ಮಾಡಿ</string>
     <string name="app_lock_use_pin">ಪಿನ್ ಬಳಸಿ</string>
     <string name="app_lock_change_pin">ಪಿನ್ ಬದಲಾಯಿಸಿ</string>
-    <string name="app_lock_current_hint">ಪ್ರಸ್ತುತ ಪಿನ್</string>
+    <string name="app_lock_current_hint">ಪ್ರಸ್ತುತ ಪಿನ್ ನಮೂದಿಸಿ</string>
     <string name="settings_app_lock_biometrics">ಬಯೋಮೆಟ್ರಿಕ್ಸ್</string>
     <string name="settings_app_lock_biometrics_summary">ಫಿಂಗರ್‌ಪ್ರಿಂಟ್ ಅಥವಾ ಮುಖದ ಮೂಲಕ ಅನ್‌ಲಾಕ್ ಮಾಡಿ</string>
     <string name="notification_hidden_title">ಹೊಸ ಸಂದೇಶ</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">ಒಂದು ಬಾರಿ, ಯಾವುದೇ ಖಾತೆಯಿಲ್ಲ</string>
     <string name="email_failed">ಇಮೇಲ್ ಅಪ್ಲಿಕೇಶನ್ ತೆರೆಯಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</string>
     <string name="website_failed">ಲಿಂಕ್ ತೆರೆಯಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</string>
+    <string name="app_lock_key_delete">ಕೊನೆಯ ಅಂಕೆ ಅಳಿಸಿ</string>
+    <string name="app_lock_dots_state">%2$d ಅಂಕೆಗಳಲ್ಲಿ %1$d</string>
+    <string name="app_lock_setup_next">ಮುಂದೆ</string>
+    <string name="app_lock_too_many_attempts">ಹಲವಾರು ಪ್ರಯತ್ನಗಳು. %1$d s ನಲ್ಲಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ</string>
+    <string name="settings_forgot_pin">ಪಿನ್ ಮರೆತಿರುವಿರಾ? ಅಪ್ಲಿಕೇಶನ್‌ನ ಡೇಟಾವನ್ನು ತೆರವುಗೊಳಿಸುವುದು ಅದನ್ನು ಮರುಹೊಂದಿಸುತ್ತದೆ. ಸಂದೇಶಗಳು ಪರಿಣಾಮ ಬೀರುವುದಿಲ್ಲ.</string>
+    <string name="app_lock_retry_biometrics">ಬಯೋಮೆಟ್ರಿಕ್ ಅನ್‌ಲಾಕ್ ಅನ್ನು ಮರುಪ್ರಯತ್ನಿಸಿ</string>
 </resources>

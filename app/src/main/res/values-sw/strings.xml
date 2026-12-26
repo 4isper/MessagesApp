@@ -123,19 +123,13 @@
     <string name="app_lock_title">Ujumbe umefungwa</string>
     <string name="app_lock_subtitle">Weka PIN yako ili kufungua</string>
     <string name="app_lock_wrong_pin">PIN si sahihi</string>
-    <string name="app_lock_unlock">Fungua</string>
-    <string name="app_lock_dialog_title">Kufunga programu</string>
     <string name="app_lock_set_hint">Chagua PIN yenye tarakimu 4</string>
     <string name="app_lock_confirm_hint">Rudia PIN</string>
     <string name="app_lock_disable_hint">Weka PIN ya sasa ili kuzima</string>
     <string name="app_lock_pin_mismatch">PIN hazilingani</string>
-    <string name="app_lock_pin_length">PIN lazima iwe na tarakimu 4</string>
-    <string name="app_lock_enable">Washa</string>
-    <string name="app_lock_disable">Zima</string>
-    <string name="app_lock_biometrics">Fungua kwa kutumia bayometriki</string>
     <string name="app_lock_use_pin">Tumia PIN</string>
     <string name="app_lock_change_pin">Badilisha PIN</string>
-    <string name="app_lock_current_hint">PIN ya sasa</string>
+    <string name="app_lock_current_hint">Weka PIN ya sasa</string>
     <string name="settings_app_lock_biometrics">Biometriska</string>
     <string name="settings_app_lock_biometrics_summary">Fungua kwa alama ya vidole au uso</string>
     <string name="notification_hidden_title">Ujumbe mpya</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Mara moja, hakuna akaunti</string>
     <string name="email_failed">Haikuweza kufungua programu ya barua pepe</string>
     <string name="website_failed">Haikuweza kufungua kiungo</string>
+    <string name="app_lock_key_delete">Futa tarakimu ya mwisho</string>
+    <string name="app_lock_dots_state">%1$d kati ya tarakimu %2$d</string>
+    <string name="app_lock_setup_next">Inayofuata</string>
+    <string name="app_lock_too_many_attempts">Majaribio mengi sana. Jaribu tena baada ya %1$d s</string>
+    <string name="settings_forgot_pin">Je, umesahau PIN? Kufuta data ya programu huiweka upya. Ujumbe hauathiriwi.</string>
+    <string name="app_lock_retry_biometrics">Jaribu tena kufungua kibayometriki</string>
 </resources>

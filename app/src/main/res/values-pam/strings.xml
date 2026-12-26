@@ -123,19 +123,13 @@
     <string name="app_lock_title">Makakandadu la reng mensahi</string>
     <string name="app_lock_subtitle">Isulat me ing PIN mu para abuklat me</string>
     <string name="app_lock_wrong_pin">Maling PIN</string>
-    <string name="app_lock_unlock">Ibuklat</string>
-    <string name="app_lock_dialog_title">App lock</string>
     <string name="app_lock_set_hint">Mamili kang 4-digit a PIN</string>
     <string name="app_lock_confirm_hint">Ulitan me ing PIN</string>
     <string name="app_lock_disable_hint">Isulat me ing kasalukuyan a PIN para i-off</string>
     <string name="app_lock_pin_mismatch">E la makatuglung deng PIN</string>
-    <string name="app_lock_pin_length">Ing PIN dapat 4 digit ya</string>
-    <string name="app_lock_enable">I-on me</string>
-    <string name="app_lock_disable">patdan</string>
-    <string name="app_lock_biometrics">Ibuklat me ing biometrics</string>
     <string name="app_lock_use_pin">Gamitan me ing PIN</string>
     <string name="app_lock_change_pin">Palitan ing PIN</string>
-    <string name="app_lock_current_hint">Kasalukuyan a PIN</string>
+    <string name="app_lock_current_hint">Isulat me ing kasalukuyan a PIN</string>
     <string name="settings_app_lock_biometrics">Biometrics</string>
     <string name="settings_app_lock_biometrics_summary">Ibuklat me ing fingerprint o lupa</string>
     <string name="notification_hidden_title">Bayung mensahi</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">One-time, alang account</string>
     <string name="email_failed">Eku agyung buklat ing email app</string>
     <string name="website_failed">Eku agyung buklat ing link</string>
+    <string name="app_lock_key_delete">Bura me ing tauling digit</string>
+    <string name="app_lock_dots_state">%1$d ning %2$d a digit</string>
+    <string name="app_lock_setup_next">Tutuki</string>
+    <string name="app_lock_too_many_attempts">Dakal a pamagpursigi. Subukan meng pasibayu keng %1$d s</string>
+    <string name="settings_forgot_pin">Kalingwan me ing PIN? Ing pamaglinis keng data ning app mag reset ya. E la apektadu deng mensahi.</string>
+    <string name="app_lock_retry_biometrics">Subukan meng pasibayu ing biometric unlock</string>
 </resources>

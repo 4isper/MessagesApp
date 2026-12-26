@@ -123,19 +123,13 @@
     <string name="app_lock_title">Obutumwa bukingirwe</string>
     <string name="app_lock_subtitle">Tamu PIN yaawe kwiguraho</string>
     <string name="app_lock_wrong_pin">PIN etahikire</string>
-    <string name="app_lock_unlock">Kwigura</string>
-    <string name="app_lock_dialog_title">Okukingaho app</string>
     <string name="app_lock_set_hint">Toorana PIN ey\'enamba 4</string>
     <string name="app_lock_confirm_hint">Garuka okore PIN</string>
     <string name="app_lock_disable_hint">Tamu PIN eriho hati kwihaho</string>
     <string name="app_lock_pin_mismatch">PINs tizirikushushana</string>
-    <string name="app_lock_pin_length">PIN eshemerire kuba eine digito 4</string>
-    <string name="app_lock_enable">Taho</string>
-    <string name="app_lock_disable">Zima</string>
-    <string name="app_lock_biometrics">Kwiguraho n\'eby\'amagara</string>
     <string name="app_lock_use_pin">Kozesa PIN</string>
     <string name="app_lock_change_pin">Hindura PIN</string>
-    <string name="app_lock_current_hint">PIN eriho hati</string>
+    <string name="app_lock_current_hint">Tamu PIN eriho hati</string>
     <string name="settings_app_lock_biometrics">Ebipimo by\'amagara</string>
     <string name="settings_app_lock_biometrics_summary">Kwiguraho n\'enkumu nari omu maisho</string>
     <string name="notification_hidden_title">Obutumwa busya</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Obwire bumwe, tihaine akawunti</string>
     <string name="email_failed">Tikirikubaasa kwigura app ya email</string>
     <string name="website_failed">Tikirikubaasa kwiguraho link</string>
+    <string name="app_lock_key_delete">Yihaho enamba erikuhererukayo</string>
+    <string name="app_lock_dots_state">%1$d ahari %2$d emibaro</string>
+    <string name="app_lock_setup_next">Ondijo</string>
+    <string name="app_lock_too_many_attempts">Okugyezaho kwingi munonga. Gyezaho kandi omu %1$d s</string>
+    <string name="settings_forgot_pin">Oyebirwe PIN? Okwihaho data ya app nikigaruraho. Obutumwa tiburikukwatwaho.</string>
+    <string name="app_lock_retry_biometrics">Garuka ogyezeho kwiguraho</string>
 </resources>

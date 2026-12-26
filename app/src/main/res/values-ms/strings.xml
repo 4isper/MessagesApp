@@ -123,19 +123,13 @@
     <string name="app_lock_title">Mesej dikunci</string>
     <string name="app_lock_subtitle">Masukkan PIN anda untuk membuka kunci</string>
     <string name="app_lock_wrong_pin">PIN salah</string>
-    <string name="app_lock_unlock">Buka kunci</string>
-    <string name="app_lock_dialog_title">Kunci apl</string>
     <string name="app_lock_set_hint">Pilih PIN 4 digit</string>
     <string name="app_lock_confirm_hint">Ulang PIN</string>
     <string name="app_lock_disable_hint">Masukkan PIN semasa untuk mematikan</string>
     <string name="app_lock_pin_mismatch">PIN tidak sepadan</string>
-    <string name="app_lock_pin_length">PIN mestilah 4 digit</string>
-    <string name="app_lock_enable">Hidupkan</string>
-    <string name="app_lock_disable">Matikan</string>
-    <string name="app_lock_biometrics">Buka kunci dengan biometrik</string>
     <string name="app_lock_use_pin">Gunakan PIN</string>
     <string name="app_lock_change_pin">Tukar PIN</string>
-    <string name="app_lock_current_hint">PIN semasa</string>
+    <string name="app_lock_current_hint">Masukkan PIN semasa</string>
     <string name="settings_app_lock_biometrics">Biometrik</string>
     <string name="settings_app_lock_biometrics_summary">Buka kunci dengan cap jari atau muka</string>
     <string name="notification_hidden_title">Mesej baharu</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Sekali, tiada akaun</string>
     <string name="email_failed">Tidak dapat membuka apl e-mel</string>
     <string name="website_failed">Tidak dapat membuka pautan</string>
+    <string name="app_lock_key_delete">Padamkan digit terakhir</string>
+    <string name="app_lock_dots_state">%1$d daripada %2$d digit</string>
+    <string name="app_lock_setup_next">Seterusnya</string>
+    <string name="app_lock_too_many_attempts">Terlalu banyak percubaan. Cuba lagi dalam %1$d s</string>
+    <string name="settings_forgot_pin">Lupa PIN? Mengosongkan data apl menetapkannya semula. Mesej tidak terjejas.</string>
+    <string name="app_lock_retry_biometrics">Cuba semula buka kunci biometrik</string>
 </resources>

@@ -123,19 +123,13 @@
     <string name="app_lock_title">Хәбәрләр бикле</string>
     <string name="app_lock_subtitle">Блокны ачу өчен PIN-ны кертегез</string>
     <string name="app_lock_wrong_pin">Ялгыш ПИН</string>
-    <string name="app_lock_unlock">Блокны ачу</string>
-    <string name="app_lock_dialog_title">Кушымта йозак</string>
     <string name="app_lock_set_hint">4 санлы PIN сайлагыз</string>
     <string name="app_lock_confirm_hint">ПИНны кабатлагыз</string>
     <string name="app_lock_disable_hint">Сүндерү өчен хәзерге PIN кертегез</string>
     <string name="app_lock_pin_mismatch">ПИН туры килми</string>
-    <string name="app_lock_pin_length">PIN 4 сан булырга тиеш</string>
-    <string name="app_lock_enable">Эшлә</string>
-    <string name="app_lock_disable">Сүндер</string>
-    <string name="app_lock_biometrics">Биометрика белән ачу</string>
     <string name="app_lock_use_pin">PIN кулланыгыз</string>
     <string name="app_lock_change_pin">PIN үзгәртү</string>
-    <string name="app_lock_current_hint">Хәзерге PIN</string>
+    <string name="app_lock_current_hint">Хәзерге PIN кертегез</string>
     <string name="settings_app_lock_biometrics">Биометрика</string>
     <string name="settings_app_lock_biometrics_summary">Бармак эзе яки бит белән ачу</string>
     <string name="notification_hidden_title">Яңа хәбәр</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Бер тапкыр, хисап юк</string>
     <string name="email_failed">Электрон почта кушымтасын ача алмады</string>
     <string name="website_failed">Ссылка ача алмады</string>
+    <string name="app_lock_key_delete">Соңгы санны бетерегез</string>
+    <string name="app_lock_dots_state">%1$d%2$d саннар</string>
+    <string name="app_lock_setup_next">Киләсе</string>
+    <string name="app_lock_too_many_attempts">Бик күп тырышлыклар. %1$d s эчендә кабатлап карагыз</string>
+    <string name="settings_forgot_pin">ПИНны оныттыгызмы? Кушымта мәгълүматларын чистарту аны яңадан торгыза. Хәбәрләр тәэсир итми.</string>
+    <string name="app_lock_retry_biometrics">Биометрик ачуны кабатлап карагыз</string>
 </resources>

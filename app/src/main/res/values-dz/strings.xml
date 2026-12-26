@@ -123,19 +123,13 @@
     <string name="app_lock_title">འཕྲིན་དོན་ཚུ་ལྡེ་མིག་བརྐྱབ་ཡོདཔ།</string>
     <string name="app_lock_subtitle">ལྡེ་མིག་ཕྱེ་ནིའི་དོན་ལུ་ ཁྱོད་རའི་པི་ཨེན་བཙུགས།</string>
     <string name="app_lock_wrong_pin">PIN འཛོལ་བ།</string>
-    <string name="app_lock_unlock">ལྡེ་མིག་ཕྱེ།</string>
-    <string name="app_lock_dialog_title">App ལྡེ་མིག།</string>
     <string name="app_lock_set_hint">ཨང་གྲངས་༤ ཅན་གྱི་ PIN གདམ་ཁ་རྐྱབས།</string>
     <string name="app_lock_confirm_hint">པི་ཨེན་འདི་ཡང་བསྐྱར་འབད།</string>
     <string name="app_lock_disable_hint">ཨོཕ་འབད་ནི་ལུ་ ད་ལྟོའི་པི་ཨེན་བཙུགས།</string>
     <string name="app_lock_pin_mismatch">PINs མཐུན་སྒྲིག་མི་འབད།</string>
-    <string name="app_lock_pin_length">PIN འདི་ ཨང་གྲངས་ ༤ འོང་དགོ།</string>
-    <string name="app_lock_enable">ཁ་ཕྱེ།</string>
-    <string name="app_lock_disable">ཁ་བསྡམས།</string>
-    <string name="app_lock_biometrics">སྐྱེ་ལྡན་ཚད་འཇལ་གྱི་ཐོག་ལས་ལྡེ་མིག་ཕྱེ།</string>
     <string name="app_lock_use_pin">PIN ལག་ལེན་འཐབ།</string>
     <string name="app_lock_change_pin">PIN བསྒྱུར་བཅོས་འབད།</string>
-    <string name="app_lock_current_hint">ད་ལྟོའི་ PIN ལུ།</string>
+    <string name="app_lock_current_hint">ད་ལྟོའི་པི་ཨེན་བཙུགས།</string>
     <string name="settings_app_lock_biometrics">སྐྱེ་ལྡན་ཚད་འཇལ་རིག་པ།</string>
     <string name="settings_app_lock_biometrics_summary">མཛུབ་རྗེས་སམ་གདོང་གིས་ལྡེ་མིག་ཕྱེ།</string>
     <string name="notification_hidden_title">འཕྲིན་དོན་གསརཔ།</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">ཚར་གཅིག རྩིས་ཁྲ་མེད།</string>
     <string name="email_failed">གློག་འཕྲིན་གློག་རིམ་ཁ་ཕྱེ་མ་ཚུགས།</string>
     <string name="website_failed">འབྲེལ་ལམ་ཁ་ཕྱེ་མ་ཚུགས།</string>
+    <string name="app_lock_key_delete">མཇུག་གི་ཨང་ཡིག་བཏོན་གཏང་།</string>
+    <string name="app_lock_dots_state">ཨང་གྲངས་ %2$d གི་ %1$d ཚུ།</string>
+    <string name="app_lock_setup_next">ཤུལ༌མའི</string>
+    <string name="app_lock_too_many_attempts">དཔའ་བཅམ་པ་མང་དྲགས། %1$d s ནང་ཡང་བསྐྱར་འབད་རྩོལ་བསྐྱེད།</string>
+    <string name="settings_forgot_pin">PIN བརྗེད་སོངཔ་ཨིན་ན? གློག་རིམ་གྱི་གནད་སྡུད་བསལ་མི་འདི་གིས་ སླར་སྒྲིག་འབདཝ་ཨིན། འཕྲིན་དོན་ཚུ་ལུ་གནོད་པ་མེད།</string>
+    <string name="app_lock_retry_biometrics">སྐྱེ་ལྡན་ཚད་འཇལ་གྱི་ལྡེ་མིག་ཕྱེ་ནི་ཡང་བསྐྱར་འབད་རྩོལ་བསྐྱེད།</string>
 </resources>

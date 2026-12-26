@@ -123,19 +123,13 @@
     <string name="app_lock_title">Mensajen sira taka metin</string>
     <string name="app_lock_subtitle">Hatama ita-boot nia PIN atu loke</string>
     <string name="app_lock_wrong_pin">PIN ne\'ebé sala</string>
-    <string name="app_lock_unlock">Loke</string>
-    <string name="app_lock_dialog_title">Trava aplikasaun</string>
     <string name="app_lock_set_hint">Hili PIN ho díjitu 4</string>
     <string name="app_lock_confirm_hint">Repete PIN</string>
     <string name="app_lock_disable_hint">Hatama PIN atuál atu hamate</string>
     <string name="app_lock_pin_mismatch">PIN sira la hanesan</string>
-    <string name="app_lock_pin_length">PIN tenke iha díjitu 4</string>
-    <string name="app_lock_enable">Loke</string>
-    <string name="app_lock_disable">Mate</string>
-    <string name="app_lock_biometrics">Loke ho biometria</string>
     <string name="app_lock_use_pin">Uza PIN</string>
     <string name="app_lock_change_pin">Troka PIN</string>
-    <string name="app_lock_current_hint">PIN atuál</string>
+    <string name="app_lock_current_hint">Hatama PIN atuál</string>
     <string name="settings_app_lock_biometrics">Biometria</string>
     <string name="settings_app_lock_biometrics_summary">Loke ho imprime liman-fuan ka oin</string>
     <string name="notification_hidden_title">Mensajen foun</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Dala ida de\'it, laiha konta</string>
     <string name="email_failed">Labele loke aplikasaun email nian</string>
     <string name="website_failed">La konsege loke ligasaun</string>
+    <string name="app_lock_key_delete">Hamoos díjitu ikus</string>
+    <string name="app_lock_dots_state">%1$d husi %2$d díjitu sira</string>
+    <string name="app_lock_setup_next">Tuir mai</string>
+    <string name="app_lock_too_many_attempts">Tentativa barak liu. Koko fali iha %1$d s</string>
+    <string name="settings_forgot_pin">Haluha PIN? Hamoos dadus aplikasaun nian halo reset ida-ne\'e. Mensajen sira la afetadu.</string>
+    <string name="app_lock_retry_biometrics">Koko fali loke biométriku</string>
 </resources>

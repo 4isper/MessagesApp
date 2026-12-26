@@ -123,19 +123,13 @@
     <string name="app_lock_title">메시지가 잠겨 있습니다.</string>
     <string name="app_lock_subtitle">잠금을 해제하려면 PIN을 입력하세요.</string>
     <string name="app_lock_wrong_pin">잘못된 PIN</string>
-    <string name="app_lock_unlock">터놓다</string>
-    <string name="app_lock_dialog_title">앱 잠금</string>
     <string name="app_lock_set_hint">4자리 PIN을 선택하세요</string>
     <string name="app_lock_confirm_hint">PIN을 반복하세요.</string>
     <string name="app_lock_disable_hint">끄려면 현재 PIN을 입력하세요.</string>
     <string name="app_lock_pin_mismatch">PIN이 일치하지 않습니다.</string>
-    <string name="app_lock_pin_length">PIN은 4자리여야 합니다.</string>
-    <string name="app_lock_enable">켜다</string>
-    <string name="app_lock_disable">끄다</string>
-    <string name="app_lock_biometrics">생체 인식으로 잠금 해제</string>
     <string name="app_lock_use_pin">PIN 사용</string>
     <string name="app_lock_change_pin">PIN 변경</string>
-    <string name="app_lock_current_hint">현재 PIN</string>
+    <string name="app_lock_current_hint">현재 PIN을 입력하세요.</string>
     <string name="settings_app_lock_biometrics">생체 인식</string>
     <string name="settings_app_lock_biometrics_summary">지문이나 얼굴로 잠금 해제</string>
     <string name="notification_hidden_title">새 메시지</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">일회성, 계정 없음</string>
     <string name="email_failed">이메일 앱을 열 수 없습니다</string>
     <string name="website_failed">링크를 열 수 없습니다.</string>
+    <string name="app_lock_key_delete">마지막 숫자 삭제</string>
+    <string name="app_lock_dots_state">%2$d 자리 중 %1$d</string>
+    <string name="app_lock_setup_next">다음</string>
+    <string name="app_lock_too_many_attempts">시도 횟수가 너무 많습니다. %1$d초 후에 다시 시도하세요</string>
+    <string name="settings_forgot_pin">PIN을 잊으셨나요? 앱의 데이터를 지우면 재설정됩니다. 메시지는 영향을 받지 않습니다.</string>
+    <string name="app_lock_retry_biometrics">생체 인식 잠금 해제 다시 시도</string>
 </resources>

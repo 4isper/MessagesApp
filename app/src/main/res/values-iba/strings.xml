@@ -123,19 +123,13 @@
     <string name="app_lock_title">Pesan udah dikunchi .</string>
     <string name="app_lock_subtitle">Masukka PIN nuan kena muka kunci .</string>
     <string name="app_lock_wrong_pin">PIN ti salah</string>
-    <string name="app_lock_unlock">Buka kunchi</string>
-    <string name="app_lock_dialog_title">Kunci app</string>
     <string name="app_lock_set_hint">Pilih PIN 4 angka</string>
     <string name="app_lock_confirm_hint">Ulang PIN nya</string>
     <string name="app_lock_disable_hint">Masukka PIN ke diatu kena madamka</string>
     <string name="app_lock_pin_mismatch">PIN enda setipak</string>
-    <string name="app_lock_pin_length">PIN mesti bisi 4 digit .</string>
-    <string name="app_lock_enable">Ngidupka</string>
-    <string name="app_lock_disable">Padamka</string>
-    <string name="app_lock_biometrics">Buka kunchi enggau biometrik</string>
     <string name="app_lock_use_pin">Ngena PIN</string>
     <string name="app_lock_change_pin">Tukar PIN</string>
-    <string name="app_lock_current_hint">PIN ke diatu</string>
+    <string name="app_lock_current_hint">Masukka PIN ke diatu</string>
     <string name="settings_app_lock_biometrics">Biometrik</string>
     <string name="settings_app_lock_biometrics_summary">Buka kunci ngena cap jari tauka mua .</string>
     <string name="notification_hidden_title">Pesan baru</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Sekali aja, nadai akaun</string>
     <string name="email_failed">Enda ulih muka app email</string>
     <string name="website_failed">Enda ulih muka link nya</string>
+    <string name="app_lock_key_delete">Padamka digit ti penudi</string>
+    <string name="app_lock_dots_state">%1$d ari %2$d angka</string>
+    <string name="app_lock_setup_next">Dhnyak</string>
+    <string name="app_lock_too_many_attempts">Kelalu mayuh nguji. Uji baru dalam %1$d s .</string>
+    <string name="settings_forgot_pin">Lupa enggau PIN? Ngelepaska data app nya ngasuh iya baru. Pesan enda kena empas.</string>
+    <string name="app_lock_retry_biometrics">Uji baru muka kunchi biometrik</string>
 </resources>

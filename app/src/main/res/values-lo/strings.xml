@@ -123,19 +123,13 @@
     <string name="app_lock_title">ຂໍ້ຄວາມຖືກລັອກ</string>
     <string name="app_lock_subtitle">ໃສ່ລະຫັດ PIN ຂອງທ່ານເພື່ອປົດລັອກ</string>
     <string name="app_lock_wrong_pin">PIN ຜິດ</string>
-    <string name="app_lock_unlock">ປົດລັອກ</string>
-    <string name="app_lock_dialog_title">ລັອກແອັບ</string>
     <string name="app_lock_set_hint">ເລືອກ PIN 4 ຕົວເລກ</string>
     <string name="app_lock_confirm_hint">ເຮັດຊ້ຳ PIN</string>
     <string name="app_lock_disable_hint">ປ້ອນ PIN ໃນປັດຈຸບັນເພື່ອປິດ</string>
     <string name="app_lock_pin_mismatch">PIN ບໍ່ກົງກັນ</string>
-    <string name="app_lock_pin_length">PIN ຕ້ອງມີ 4 ຕົວເລກ</string>
-    <string name="app_lock_enable">ເປີດ</string>
-    <string name="app_lock_disable">ປິດ</string>
-    <string name="app_lock_biometrics">ປົດລັອກດ້ວຍ biometrics</string>
     <string name="app_lock_use_pin">ໃຊ້ PIN</string>
     <string name="app_lock_change_pin">ປ່ຽນ PIN</string>
-    <string name="app_lock_current_hint">PIN ປັດຈຸບັນ</string>
+    <string name="app_lock_current_hint">ປ້ອນ PIN ປັດຈຸບັນ</string>
     <string name="settings_app_lock_biometrics">ຊີວະມິຕິ</string>
     <string name="settings_app_lock_biometrics_summary">ປົດລັອກດ້ວຍລາຍນິ້ວມື ຫຼື ໃບໜ້າ</string>
     <string name="notification_hidden_title">ຂໍ້ຄວາມໃໝ່</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">ຄັ້ງດຽວ, ບໍ່ມີບັນຊີ</string>
     <string name="email_failed">ບໍ່ສາມາດເປີດແອັບຯອີເມວໄດ້</string>
     <string name="website_failed">ບໍ່ສາມາດເປີດລິ້ງໄດ້</string>
+    <string name="app_lock_key_delete">ລຶບຕົວເລກສຸດທ້າຍ</string>
+    <string name="app_lock_dots_state">%1$d ຈາກທັງໝົດ %2$d ຕົວເລກ</string>
+    <string name="app_lock_setup_next">ຕໍ່ໄປ</string>
+    <string name="app_lock_too_many_attempts">ພະຍາຍາມຫຼາຍເກີນໄປ. ລອງອີກຄັ້ງໃນ %1$d s</string>
+    <string name="settings_forgot_pin">ລືມ PIN ບໍ? ການລຶບລ້າງຂໍ້ມູນຂອງແອັບຈະຣີເຊັດມັນ. ຂໍ້ຄວາມບໍ່ໄດ້ຮັບຜົນກະທົບ.</string>
+    <string name="app_lock_retry_biometrics">ລອງປົດລັອກຊີວະມິຕິອີກຄັ້ງ</string>
 </resources>

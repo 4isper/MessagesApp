@@ -123,19 +123,13 @@
     <string name="app_lock_title">An mga mensahe naka-lock</string>
     <string name="app_lock_subtitle">Ilaag an saimong PIN tanganing ma-unlock</string>
     <string name="app_lock_wrong_pin">Sala na PIN</string>
-    <string name="app_lock_unlock">I-unlock</string>
-    <string name="app_lock_dialog_title">I-lock an app</string>
     <string name="app_lock_set_hint">Pumili nin 4-digit na PIN</string>
     <string name="app_lock_confirm_hint">Utrohon an PIN</string>
     <string name="app_lock_disable_hint">Ilaag an presenteng PIN tanganing ma-off</string>
     <string name="app_lock_pin_mismatch">An mga PIN dai magkapareho</string>
-    <string name="app_lock_pin_length">An PIN dapat 4 na numero</string>
-    <string name="app_lock_enable">I-on</string>
-    <string name="app_lock_disable">Parongon</string>
-    <string name="app_lock_biometrics">I-unlock gamit an biometrics</string>
     <string name="app_lock_use_pin">Gamiton an PIN</string>
     <string name="app_lock_change_pin">Baguhon an PIN</string>
-    <string name="app_lock_current_hint">Kasalukuyang PIN</string>
+    <string name="app_lock_current_hint">Ilaog an presenteng PIN</string>
     <string name="settings_app_lock_biometrics">Biometrics</string>
     <string name="settings_app_lock_biometrics_summary">I-unlock gamit an fingerprint o lalawgon</string>
     <string name="notification_hidden_title">Bagong mensahe</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Sarong beses, mayong account</string>
     <string name="email_failed">Dai nabuksan an email app</string>
     <string name="website_failed">Dai nabuksan an sumpay</string>
+    <string name="app_lock_key_delete">Buraon an huring numero</string>
+    <string name="app_lock_dots_state">%1$d kan %2$d na numero</string>
+    <string name="app_lock_setup_next">Sunod</string>
+    <string name="app_lock_too_many_attempts">Kadakol na pagprobar. Probaran giraray sa %1$d s</string>
+    <string name="settings_forgot_pin">Nalingawan an PIN? An paghale kan datos kan app mina-reset kaini. Dai apektado an mga mensahe.</string>
+    <string name="app_lock_retry_biometrics">Probaran giraray an biometric unlock</string>
 </resources>

@@ -123,19 +123,13 @@
     <string name="app_lock_title">Obubaka busibiddwa</string>
     <string name="app_lock_subtitle">Yingiza PIN yo okusumulula</string>
     <string name="app_lock_wrong_pin">PIN enkyamu</string>
-    <string name="app_lock_unlock">Sumulula kkufulu</string>
-    <string name="app_lock_dialog_title">App lock</string>
     <string name="app_lock_set_hint">Londa PIN ya digito 4</string>
     <string name="app_lock_confirm_hint">Ddamu okuwandiika PIN</string>
     <string name="app_lock_disable_hint">Yingiza PIN eriwo kati okuggyako</string>
     <string name="app_lock_pin_mismatch">PINs tezikwatagana</string>
-    <string name="app_lock_pin_length">PIN erina okuba nga ya digito 4</string>
-    <string name="app_lock_enable">Ggyako ku nsonga eno</string>
-    <string name="app_lock_disable">Ggyako</string>
-    <string name="app_lock_biometrics">Sumulula ne biometrics</string>
     <string name="app_lock_use_pin">Kozesa PIN</string>
     <string name="app_lock_change_pin">Kyusa PIN</string>
-    <string name="app_lock_current_hint">PIN eriwo kati</string>
+    <string name="app_lock_current_hint">Yingiza PIN eriwo kati</string>
     <string name="settings_app_lock_biometrics">Ebipimo by’obulamu (biometrics).</string>
     <string name="settings_app_lock_biometrics_summary">Sumulula n’engalo oba ffeesi</string>
     <string name="notification_hidden_title">Obubaka obupya</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Omulundi gumu, tewali akawunti</string>
     <string name="email_failed">Teyasobodde kuggulawo app ya email</string>
     <string name="website_failed">Teyasobodde kuggulawo link</string>
+    <string name="app_lock_key_delete">Ssaako digito esembayo</string>
+    <string name="app_lock_dots_state">%1$d ya digito za %2$d</string>
+    <string name="app_lock_setup_next">Ekiddako</string>
+    <string name="app_lock_too_many_attempts">Okugezaako kungi nnyo. Gezaako nate mu %1$d s</string>
+    <string name="settings_forgot_pin">Werabidde PIN? Okugogola data ya app eddaamu. Obubaka tebukosebwa.</string>
+    <string name="app_lock_retry_biometrics">Ddamu gezaako okusumulula biometric</string>
 </resources>

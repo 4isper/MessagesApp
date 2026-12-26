@@ -123,19 +123,13 @@
     <string name="app_lock_title">Saray mensahe et aka-lock</string>
     <string name="app_lock_subtitle">Iloob so PIN mo pian nalukasan</string>
     <string name="app_lock_wrong_pin">Aliwan PIN</string>
-    <string name="app_lock_unlock">Ilukas</string>
-    <string name="app_lock_dialog_title">App lock</string>
     <string name="app_lock_set_hint">Manpili na 4-digit ya PIN</string>
     <string name="app_lock_confirm_hint">Uliten so PIN</string>
     <string name="app_lock_disable_hint">Iloob so kaplesan ya PIN pian na-off</string>
     <string name="app_lock_pin_mismatch">Ag mantutunosan iray PIN</string>
-    <string name="app_lock_pin_length">Say PIN et nepeg ya 4 a numero</string>
-    <string name="app_lock_enable">I-on</string>
-    <string name="app_lock_disable">I-off</string>
-    <string name="app_lock_biometrics">Ilukas panamegley na biometrics</string>
     <string name="app_lock_use_pin">Usaren so PIN</string>
     <string name="app_lock_change_pin">Umanen so PIN</string>
-    <string name="app_lock_current_hint">Kaplesan ya PIN</string>
+    <string name="app_lock_current_hint">Iloob so kaplesan ya PIN</string>
     <string name="settings_app_lock_biometrics">Biometrics</string>
     <string name="settings_app_lock_biometrics_summary">Ilukas panamegley na fingerprint o lupa</string>
     <string name="notification_hidden_title">Balon mensahe</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Sakey a panaon, anggapoy account</string>
     <string name="email_failed">Agko nalukasan so email app</string>
     <string name="website_failed">Agko nalukasan so link</string>
+    <string name="app_lock_key_delete">Buraen so unor ya numero</string>
+    <string name="app_lock_dots_state">%1$d na %2$d ya numero</string>
+    <string name="app_lock_setup_next">Ontumbok</string>
+    <string name="app_lock_too_many_attempts">Dakel so pansasagpot. Salien lamet ed %1$d s</string>
+    <string name="settings_forgot_pin">Alingwanan mo so PIN? No punasen so data na app, nareset to itan. Saray mensahe et ag naapektoan.</string>
+    <string name="app_lock_retry_biometrics">Salien lamet so biometric unlock</string>
 </resources>

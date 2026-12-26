@@ -123,19 +123,13 @@
     <string name="app_lock_title">Kua maukati nga karere</string>
     <string name="app_lock_subtitle">Whakauruhia to PIN hei iriti</string>
     <string name="app_lock_wrong_pin">PIN he</string>
-    <string name="app_lock_unlock">Wewete</string>
-    <string name="app_lock_dialog_title">Maukati taupānga</string>
     <string name="app_lock_set_hint">Kōwhiria he PIN 4 mati</string>
     <string name="app_lock_confirm_hint">Whakahokia te PIN</string>
     <string name="app_lock_disable_hint">Whakauruhia te PIN o naianei hei whakaweto</string>
     <string name="app_lock_pin_mismatch">Karekau nga PIN e taurite</string>
-    <string name="app_lock_pin_length">Me 4 mati te PIN</string>
-    <string name="app_lock_enable">Whakakā</string>
-    <string name="app_lock_disable">Whakawetohia</string>
-    <string name="app_lock_biometrics">Wewete me te biometrics</string>
     <string name="app_lock_use_pin">Whakamahia te PIN</string>
     <string name="app_lock_change_pin">Huri PIN</string>
-    <string name="app_lock_current_hint">PIN o nāianei</string>
+    <string name="app_lock_current_hint">Whakauruhia te PIN onāianei</string>
     <string name="settings_app_lock_biometrics">Biometrics</string>
     <string name="settings_app_lock_biometrics_summary">Wewete ki te matimati, kanohi ranei</string>
     <string name="notification_hidden_title">Karere hou</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Kotahi te wa, kaore he kaute</string>
     <string name="email_failed">Kāore i taea te tūwhera te taupānga īmēra</string>
     <string name="website_failed">Kāore i taea te tūwhera te hono</string>
+    <string name="app_lock_key_delete">Mukua te mati whakamutunga</string>
+    <string name="app_lock_dots_state">%1$d o %2$d mati</string>
+    <string name="app_lock_setup_next">Whai muri</string>
+    <string name="app_lock_too_many_attempts">He maha rawa nga nganatanga. Ngana ano i roto i te %1$d s</string>
+    <string name="settings_forgot_pin">Kua wareware te PIN? Ma te whakakore i nga raraunga o te taupānga ka tautuhi ano. Kaore e pa ana nga karere.</string>
+    <string name="app_lock_retry_biometrics">Ngana ano i te iriti biometric</string>
 </resources>

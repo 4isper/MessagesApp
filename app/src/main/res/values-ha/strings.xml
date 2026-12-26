@@ -123,19 +123,13 @@
     <string name="app_lock_title">Ana kulle saƙonni</string>
     <string name="app_lock_subtitle">Shigar da PIN naka don buɗewa</string>
     <string name="app_lock_wrong_pin">PIN mara daidai</string>
-    <string name="app_lock_unlock">Buɗe</string>
-    <string name="app_lock_dialog_title">Kulle app</string>
     <string name="app_lock_set_hint">Zaɓi PIN mai lamba 4</string>
     <string name="app_lock_confirm_hint">Maimaita PIN</string>
     <string name="app_lock_disable_hint">Shigar da PIN na yanzu don kashewa</string>
     <string name="app_lock_pin_mismatch">PINs basu daidaita ba</string>
-    <string name="app_lock_pin_length">PIN dole ne ya zama lambobi 4</string>
-    <string name="app_lock_enable">Kunna</string>
-    <string name="app_lock_disable">Kashe</string>
-    <string name="app_lock_biometrics">Buɗe tare da nazarin halittu</string>
     <string name="app_lock_use_pin">Yi amfani da PIN</string>
     <string name="app_lock_change_pin">Canza PIN</string>
-    <string name="app_lock_current_hint">PIN na yanzu</string>
+    <string name="app_lock_current_hint">Shigar da PIN na yanzu</string>
     <string name="settings_app_lock_biometrics">Kwayoyin halitta</string>
     <string name="settings_app_lock_biometrics_summary">Buɗe da sawun yatsa ko fuska</string>
     <string name="notification_hidden_title">Sabon sako</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Lokaci guda, babu asusu</string>
     <string name="email_failed">An kasa buɗe app ɗin imel</string>
     <string name="website_failed">An kasa buɗe hanyar haɗin gwiwa</string>
+    <string name="app_lock_key_delete">Share lamba ta ƙarshe</string>
+    <string name="app_lock_dots_state">%1$d na %2$d lambobi</string>
+    <string name="app_lock_setup_next">Na gaba</string>
+    <string name="app_lock_too_many_attempts">Ƙoƙari da yawa. A sake gwadawa a cikin %1$d s</string>
+    <string name="settings_forgot_pin">Manta PIN? Share bayanan app yana sake saita shi. Ba a shafi saƙonni ba.</string>
+    <string name="app_lock_retry_biometrics">Sake gwada buše biometric</string>
 </resources>

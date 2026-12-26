@@ -123,19 +123,13 @@
     <string name="app_lock_title">Хабарал къан руго .</string>
     <string name="app_lock_subtitle">Введите свой PIN-код, чтобы разблокировать</string>
     <string name="app_lock_wrong_pin">Мекъаб PIN</string>
-    <string name="app_lock_unlock">Разблокировать</string>
-    <string name="app_lock_dialog_title">Приложение замок</string>
     <string name="app_lock_set_hint">ТӀаса бище 4 цифраялъул PIN-код</string>
     <string name="app_lock_confirm_hint">Такрар гьабе PIN .</string>
     <string name="app_lock_disable_hint">Введите текущий PIN-код, чтобы выключить</string>
     <string name="app_lock_pin_mismatch">ПИН-кодал данде кколаро</string>
-    <string name="app_lock_pin_length">PIN букӀине ккола 4 цифра</string>
-    <string name="app_lock_enable">Включить</string>
-    <string name="app_lock_disable">Свинабизе .</string>
-    <string name="app_lock_biometrics">Разблокировать с помощью биометрии</string>
     <string name="app_lock_use_pin">ХӀалтӀизабе PIN</string>
     <string name="app_lock_change_pin">ПИН хисизабизе</string>
-    <string name="app_lock_current_hint">ГьабсагӀаталда бугеб PIN-код</string>
+    <string name="app_lock_current_hint">ГьабсагӀаталда бугеб PIN-код хъвай</string>
     <string name="settings_app_lock_biometrics">Биометрия</string>
     <string name="settings_app_lock_biometrics_summary">Разблокировать с помощью отпечатка пальцев или лица</string>
     <string name="notification_hidden_title">ЦӀияб хабар</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Цо нухалъ, хӀисаб гьечӀо</string>
     <string name="email_failed">Электронияб почалъул приложение рагьизе кӀвечӀо</string>
     <string name="website_failed">Не удалось открыть ссылку</string>
+    <string name="app_lock_key_delete">Ахирисеб цифра бацӀцӀад гьабе .</string>
+    <string name="app_lock_dots_state">%1$d %2$d цифрабазул</string>
+    <string name="app_lock_setup_next">Хадусеб</string>
+    <string name="app_lock_too_many_attempts">ЦӀакъ гӀемер хӀалбихьиял. ЦӀидасан хӀалбихье %1$d s .</string>
+    <string name="settings_forgot_pin">ПИН-код кӀочон тунищ? Приложениялъул баянал рацӀцӀад гьариялъ гьеб сброс гьабула. Хабаразе асар гьабуларо.</string>
+    <string name="app_lock_retry_biometrics">ЦӀидасан хӀалбихье биометриялъулаб разблокировка</string>
 </resources>

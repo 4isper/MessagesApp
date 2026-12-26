@@ -123,19 +123,13 @@
     <string name="app_lock_title">Zprávy jsou uzamčeny</string>
     <string name="app_lock_subtitle">Pro odemknutí zadejte svůj PIN</string>
     <string name="app_lock_wrong_pin">Chybný PIN</string>
-    <string name="app_lock_unlock">Odemknout</string>
-    <string name="app_lock_dialog_title">Zámek aplikace</string>
     <string name="app_lock_set_hint">Zvolte 4místný PIN</string>
     <string name="app_lock_confirm_hint">Opakujte PIN</string>
     <string name="app_lock_disable_hint">Pro vypnutí zadejte aktuální PIN</string>
     <string name="app_lock_pin_mismatch">Kódy PIN se neshodují</string>
-    <string name="app_lock_pin_length">PIN musí mít 4 číslice</string>
-    <string name="app_lock_enable">Zapnout</string>
-    <string name="app_lock_disable">Vypnout</string>
-    <string name="app_lock_biometrics">Odemkněte pomocí biometrie</string>
     <string name="app_lock_use_pin">Použijte PIN</string>
     <string name="app_lock_change_pin">Změňte PIN</string>
-    <string name="app_lock_current_hint">Aktuální PIN</string>
+    <string name="app_lock_current_hint">Zadejte aktuální PIN</string>
     <string name="settings_app_lock_biometrics">Biometrie</string>
     <string name="settings_app_lock_biometrics_summary">Odemkněte otiskem prstu nebo obličejem</string>
     <string name="notification_hidden_title">Nová zpráva</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Jednorázově, bez účtu</string>
     <string name="email_failed">E-mailovou aplikaci nelze otevřít</string>
     <string name="website_failed">Odkaz nelze otevřít</string>
+    <string name="app_lock_key_delete">Smažte poslední číslici</string>
+    <string name="app_lock_dots_state">%1$d z %2$d číslic</string>
+    <string name="app_lock_setup_next">Další</string>
+    <string name="app_lock_too_many_attempts">Příliš mnoho pokusů. Zkuste to znovu za %1$d s</string>
+    <string name="settings_forgot_pin">Zapomněli jste PIN? Vymazáním dat aplikace se resetuje. Zprávy nejsou ovlivněny.</string>
+    <string name="app_lock_retry_biometrics">Opakujte biometrické odemknutí</string>
 </resources>

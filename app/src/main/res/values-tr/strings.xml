@@ -123,19 +123,13 @@
     <string name="app_lock_title">Mesajlar kilitlendi</string>
     <string name="app_lock_subtitle">Kilidi açmak için PIN\'inizi girin</string>
     <string name="app_lock_wrong_pin">Yanlış PIN</string>
-    <string name="app_lock_unlock">Kilidi aç</string>
-    <string name="app_lock_dialog_title">Uygulama kilidi</string>
     <string name="app_lock_set_hint">4 haneli bir PIN seçin</string>
     <string name="app_lock_confirm_hint">PIN\'i tekrarlayın</string>
     <string name="app_lock_disable_hint">Kapatmak için geçerli PIN\'i girin</string>
     <string name="app_lock_pin_mismatch">PIN\'ler eşleşmiyor</string>
-    <string name="app_lock_pin_length">PIN 4 haneli olmalıdır</string>
-    <string name="app_lock_enable">Aç</string>
-    <string name="app_lock_disable">Kapamak</string>
-    <string name="app_lock_biometrics">Biyometri ile kilidi açın</string>
     <string name="app_lock_use_pin">PIN\'i kullan</string>
     <string name="app_lock_change_pin">PIN\'i değiştir</string>
-    <string name="app_lock_current_hint">Mevcut PIN</string>
+    <string name="app_lock_current_hint">Geçerli PIN\'i girin</string>
     <string name="settings_app_lock_biometrics">Biyometri</string>
     <string name="settings_app_lock_biometrics_summary">Parmak izi veya yüz ile kilidi açın</string>
     <string name="notification_hidden_title">Yeni mesaj</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Tek seferlik, hesap yok</string>
     <string name="email_failed">E-posta uygulaması açılamadı</string>
     <string name="website_failed">Bağlantı açılamadı</string>
+    <string name="app_lock_key_delete">Son rakamı sil</string>
+    <string name="app_lock_dots_state">%1$d / %2$d hane</string>
+    <string name="app_lock_setup_next">Sonraki</string>
+    <string name="app_lock_too_many_attempts">Çok fazla deneme. %1$d sn sonra tekrar deneyin</string>
+    <string name="settings_forgot_pin">PIN\'inizi mi unuttunuz? Uygulamanın verilerinin temizlenmesi uygulamayı sıfırlar. Mesajlar etkilenmez.</string>
+    <string name="app_lock_retry_biometrics">Biyometrik kilit açmayı yeniden dene</string>
 </resources>

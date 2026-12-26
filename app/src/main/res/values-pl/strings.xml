@@ -123,19 +123,13 @@
     <string name="app_lock_title">Wiadomości są zablokowane</string>
     <string name="app_lock_subtitle">Wprowadź swój PIN, aby odblokować</string>
     <string name="app_lock_wrong_pin">Zły PIN</string>
-    <string name="app_lock_unlock">Odblokować</string>
-    <string name="app_lock_dialog_title">Blokada aplikacji</string>
     <string name="app_lock_set_hint">Wybierz 4-cyfrowy PIN</string>
     <string name="app_lock_confirm_hint">Powtórz PIN</string>
     <string name="app_lock_disable_hint">Wprowadź aktualny PIN, aby wyłączyć</string>
     <string name="app_lock_pin_mismatch">PIN-y nie pasują</string>
-    <string name="app_lock_pin_length">PIN musi składać się z 4 cyfr</string>
-    <string name="app_lock_enable">Włączyć coś</string>
-    <string name="app_lock_disable">Wyłączyć coś</string>
-    <string name="app_lock_biometrics">Odblokuj za pomocą danych biometrycznych</string>
     <string name="app_lock_use_pin">Użyj PIN-u</string>
     <string name="app_lock_change_pin">Zmień PIN</string>
-    <string name="app_lock_current_hint">Aktualny PIN</string>
+    <string name="app_lock_current_hint">Wprowadź aktualny PIN</string>
     <string name="settings_app_lock_biometrics">Biometria</string>
     <string name="settings_app_lock_biometrics_summary">Odblokuj odciskiem palca lub twarzą</string>
     <string name="notification_hidden_title">Nowa wiadomość</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Jednorazowo, bez konta</string>
     <string name="email_failed">Nie można otworzyć aplikacji e-mail</string>
     <string name="website_failed">Nie udało się otworzyć linku</string>
+    <string name="app_lock_key_delete">Usuń ostatnią cyfrę</string>
+    <string name="app_lock_dots_state">%1$d z %2$d cyfr</string>
+    <string name="app_lock_setup_next">Następny</string>
+    <string name="app_lock_too_many_attempts">Zbyt wiele prób. Spróbuj ponownie za %1$d s</string>
+    <string name="settings_forgot_pin">Zapomniałeś kodu PIN? Wyczyszczenie danych aplikacji powoduje ich zresetowanie. Nie ma to wpływu na wiadomości.</string>
+    <string name="app_lock_retry_biometrics">Spróbuj ponownie odblokować biometrycznie</string>
 </resources>

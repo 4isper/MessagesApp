@@ -123,19 +123,13 @@
     <string name="app_lock_title">Мэдээсэлнүүд түлхигдэһэн байна</string>
     <string name="app_lock_subtitle">Түлхюур нээхэ PIN оруулха</string>
     <string name="app_lock_wrong_pin">Буруу PIN</string>
-    <string name="app_lock_unlock">Түлхюур нээхэ</string>
-    <string name="app_lock_dialog_title">Апп түлхюур</string>
     <string name="app_lock_set_hint">4-оронтой PIN шэлэхэ</string>
     <string name="app_lock_confirm_hint">PIN-кодые дабтаха</string>
     <string name="app_lock_disable_hint">Унтарахын тула мүнөөнэй PIN оруулха</string>
     <string name="app_lock_pin_mismatch">PIN-үүд тааранагүй</string>
-    <string name="app_lock_pin_length">PIN 4 оронтой байха ёһотой</string>
-    <string name="app_lock_enable">Асааха</string>
-    <string name="app_lock_disable">Унтарааха</string>
-    <string name="app_lock_biometrics">Биометрээр түлхюур нээхэ</string>
     <string name="app_lock_use_pin">PIN хэрэглэхэ</string>
     <string name="app_lock_change_pin">PIN һэлгэхэ</string>
-    <string name="app_lock_current_hint">Мүнөөнэй PIN</string>
+    <string name="app_lock_current_hint">Мүнөөнэй PIN оруулха</string>
     <string name="settings_app_lock_biometrics">Биометри</string>
     <string name="settings_app_lock_biometrics_summary">Хуруунай мүрөөр гү, али нюураар түлхюур нээхэ</string>
     <string name="notification_hidden_title">Шэнэ мэдээсэл</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Нэгэ удаагай, дансагүй</string>
     <string name="email_failed">Сахим бэшэгэй апп нээжэ шадаагүй</string>
     <string name="website_failed">Холбооһо нээжэ шадаагүй</string>
+    <string name="app_lock_key_delete">Һүүлшын тоо усадхаха</string>
+    <string name="app_lock_dots_state">%2$d тооной %1$d</string>
+    <string name="app_lock_setup_next">Удаадахи</string>
+    <string name="app_lock_too_many_attempts">Хэтэрмэ олон оролдолгонууд. %1$d s соо дахин туршагты</string>
+    <string name="settings_forgot_pin">PIN мартаба гүт? Аппын мэдээсэлые сэбэрлэхэдээ тэрэниие һэргээнэ. Мэдээсэлнүүд нүлөөлнэгүй.</string>
+    <string name="app_lock_retry_biometrics">Биометрическэ түлхюур нээхэеэ дахин туршагты</string>
 </resources>

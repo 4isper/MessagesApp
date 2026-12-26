@@ -123,19 +123,13 @@
     <string name="app_lock_title">As mensagens estão bloqueadas</string>
     <string name="app_lock_subtitle">Digite seu PIN para desbloquear</string>
     <string name="app_lock_wrong_pin">PIN errado</string>
-    <string name="app_lock_unlock">Desbloquear</string>
-    <string name="app_lock_dialog_title">Bloqueio de aplicativo</string>
     <string name="app_lock_set_hint">Escolha um PIN de 4 dígitos</string>
     <string name="app_lock_confirm_hint">Repita o PIN</string>
     <string name="app_lock_disable_hint">Digite o PIN atual para desligar</string>
     <string name="app_lock_pin_mismatch">Os PINs não correspondem</string>
-    <string name="app_lock_pin_length">O PIN deve ter quatro dígitos</string>
-    <string name="app_lock_enable">Ligar</string>
-    <string name="app_lock_disable">Desligar</string>
-    <string name="app_lock_biometrics">Desbloqueie com biometria</string>
     <string name="app_lock_use_pin">Usar PIN</string>
     <string name="app_lock_change_pin">Alterar PIN</string>
-    <string name="app_lock_current_hint">PIN atual</string>
+    <string name="app_lock_current_hint">Insira o PIN atual</string>
     <string name="settings_app_lock_biometrics">Biometria</string>
     <string name="settings_app_lock_biometrics_summary">Desbloquear com impressão digital ou rosto</string>
     <string name="notification_hidden_title">Nova mensagem</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Uma vez, sem conta</string>
     <string name="email_failed">Não foi possível abrir o aplicativo de e-mail</string>
     <string name="website_failed">Não foi possível abrir o link</string>
+    <string name="app_lock_key_delete">Exclua o último dígito</string>
+    <string name="app_lock_dots_state">%1$d de %2$d dígitos</string>
+    <string name="app_lock_setup_next">Próximo</string>
+    <string name="app_lock_too_many_attempts">Muitas tentativas. Tente novamente em %1$d s</string>
+    <string name="settings_forgot_pin">Esqueceu o PIN? Limpar os dados do aplicativo o redefine. As mensagens não são afetadas.</string>
+    <string name="app_lock_retry_biometrics">Tentar novamente o desbloqueio biométrico</string>
 </resources>

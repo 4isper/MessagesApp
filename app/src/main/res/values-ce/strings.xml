@@ -123,19 +123,13 @@
     <string name="app_lock_title">Хаамаш дӀакъевлина бу .</string>
     <string name="app_lock_subtitle">Хьайн PIN-код язъе, дӀакъовла</string>
     <string name="app_lock_wrong_pin">ГӀалат PIN</string>
-    <string name="app_lock_unlock">Разблокировать</string>
-    <string name="app_lock_dialog_title">Апп дӀакъовла</string>
     <string name="app_lock_set_hint">терахь долу PIN-код харжа</string>
     <string name="app_lock_confirm_hint">PIN-код карлаяккха .</string>
     <string name="app_lock_disable_hint">ДӀаяккха карарчу хенахь йолу PIN-код язъе</string>
     <string name="app_lock_pin_mismatch">PIN-кодаш нийса ца йогӀу</string>
-    <string name="app_lock_pin_length">PIN 4 терахь хила деза .</string>
-    <string name="app_lock_enable">ДӀайилла</string>
-    <string name="app_lock_disable">ДӀаяккха</string>
-    <string name="app_lock_biometrics">Биометрица дӀакъовла .</string>
     <string name="app_lock_use_pin">PIN-код лелае</string>
     <string name="app_lock_change_pin">Хийца PIN</string>
-    <string name="app_lock_current_hint">Карарчу хенахь PIN</string>
+    <string name="app_lock_current_hint">ХӀинцалера PIN-код язъе .</string>
     <string name="settings_app_lock_biometrics">Биометри</string>
     <string name="settings_app_lock_biometrics_summary">ПӀелгийн ларца я юьхьца схьаделла</string>
     <string name="notification_hidden_title">Керла хаам</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Цкъа ханна, хьесап доцуш</string>
     <string name="email_failed">Электронни почтан программа схьаелла аьтто ца баьлла</string>
     <string name="website_failed">Ссылка схьаелла ца кхиира</string>
+    <string name="app_lock_key_delete">ТӀаьххьара терахь дӀадаккха .</string>
+    <string name="app_lock_dots_state">%1$d %2$d терахьех</string>
+    <string name="app_lock_setup_next">PoгӀepa</string>
+    <string name="app_lock_too_many_attempts">ТӀех дукха гӀертарш. Юха а хьажа %1$d s чохь</string>
+    <string name="settings_forgot_pin">ПИН дицделла? Аппан даннаш дӀадахарца иза юхаметтахӀоттадо. Хаамаш хьакхалуш бац.</string>
+    <string name="app_lock_retry_biometrics">Юха а хьажа биометрически дӀакъовлар .</string>
 </resources>

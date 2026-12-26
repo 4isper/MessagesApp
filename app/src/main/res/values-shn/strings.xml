@@ -123,19 +123,13 @@
     <string name="app_lock_title">ၶေႃႈၵႂၢမ်း လႆႈပိၵ်ႉဝႆႉ</string>
     <string name="app_lock_subtitle">သႂ်ႇ PIN ၸဝ်ႈၵဝ်ႇ တႃႇပိုတ်ႇ</string>
     <string name="app_lock_wrong_pin">PIN ၽိတ်း</string>
-    <string name="app_lock_unlock">ပိုတ်ႇၽုၺ်ႇ</string>
-    <string name="app_lock_dialog_title">ပိၵ်ႉဢႅပ်ႉ</string>
     <string name="app_lock_set_hint">လိူၵ်ႈဢဝ် PIN ဢၼ်မီးတူဝ်ၼပ်ႉ 4 တူဝ်</string>
     <string name="app_lock_confirm_hint">ၶိုၼ်းႁဵတ်း PIN မၼ်း</string>
     <string name="app_lock_disable_hint">သႂ်ႇ PIN ယၢမ်းလဵဝ် တႃႇပိၵ်ႉ</string>
     <string name="app_lock_pin_mismatch">PIN ဢမ်ႇမႅၼ်ႈၵၼ်</string>
-    <string name="app_lock_pin_length">PIN တေလႆႈမီး 4 တူဝ်</string>
-    <string name="app_lock_enable">ပိၵ်ႉ</string>
-    <string name="app_lock_disable">ပိၵ်ႉပႅတ်ႈ</string>
-    <string name="app_lock_biometrics">ပိုတ်ႇၽုၺ်ႇ လူၺ်ႈပၢႆးၸႂ်</string>
     <string name="app_lock_use_pin">ၸႂ်ႉ PIN</string>
     <string name="app_lock_change_pin">လႅၵ်ႈလၢႆႈ PIN</string>
-    <string name="app_lock_current_hint">PIN ဢၼ်ၸႂ်ႉယူႇယၢမ်းလဵဝ်</string>
+    <string name="app_lock_current_hint">သႂ်ႇ PIN ဢၼ်ၸႂ်ႉယူႇယၢမ်းလဵဝ်</string>
     <string name="settings_app_lock_biometrics">ပၢႆးၸႂ်</string>
     <string name="settings_app_lock_biometrics_summary">ပိုတ်ႇလူၺ်ႈႁွႆးမိုဝ်း ဢမ်ႇၼၼ် ၼႃႈ</string>
     <string name="notification_hidden_title">ၶေႃႈၵႂၢမ်းမႂ်ႇ</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">ၵမ်းလဵဝ် ဢမ်ႇမီးဢၵွင်ႉ</string>
     <string name="email_failed">ဢမ်ႇၽုၺ်ႇလႆႈ ဢႅပ်ႉဢီးမေးလ်</string>
     <string name="website_failed">ပိုတ်ႇလိင်ႉမၼ်းဢမ်ႇလႆႈ</string>
+    <string name="app_lock_key_delete">မွတ်ႇပႅတ်ႈတူဝ်ၼပ်ႉလိုၼ်းသုတ်း</string>
+    <string name="app_lock_dots_state">%1$d ၶွင် %2$d တူဝ်ၼပ်ႉ</string>
+    <string name="app_lock_setup_next">ထႅင်ႈဢၼ်ၼိူင်ႈ</string>
+    <string name="app_lock_too_many_attempts">ၶတ်းၸႂ်ၼမ်ပူၼ်ႉတီႈ။ ၶိုၼ်းၶတ်းၸႂ်တူၺ်းၼႂ်း %1$d s</string>
+    <string name="settings_forgot_pin">လိုမ်း PIN မၼ်းယဝ်ႉႁႃႉ? ပေႃး Clear ၶေႃႈမုၼ်း ဢႅပ်ႉၼၼ်ႉ မၼ်းၶိုၼ်းမႄးၶိုၼ်း။ ၶေႃႈၵႂၢမ်း ဢမ်ႇလႆႈထုၵ်ႇတုမ်ႉတိူဝ်ႉ။</string>
+    <string name="app_lock_retry_biometrics">ၶိုၼ်းၸၢမ်းတူၺ်း လွင်ႈပိုတ်ႇၽုၺ်ႇ ပၢႆးၸႂ်</string>
 </resources>

@@ -123,19 +123,13 @@
     <string name="app_lock_title">ข้อความถูกล็อค</string>
     <string name="app_lock_subtitle">ป้อน PIN ของคุณเพื่อปลดล็อค</string>
     <string name="app_lock_wrong_pin">PIN ผิด</string>
-    <string name="app_lock_unlock">ปลดล็อค</string>
-    <string name="app_lock_dialog_title">ล็อคแอพ</string>
     <string name="app_lock_set_hint">เลือก PIN 4 หลัก</string>
     <string name="app_lock_confirm_hint">ทำซ้ำ PIN</string>
     <string name="app_lock_disable_hint">ป้อน PIN ปัจจุบันเพื่อปิด</string>
     <string name="app_lock_pin_mismatch">PIN ไม่ตรงกัน</string>
-    <string name="app_lock_pin_length">PIN ต้องเป็นตัวเลข 4 หลัก</string>
-    <string name="app_lock_enable">เปิดเครื่อง</string>
-    <string name="app_lock_disable">ปิดเครื่อง</string>
-    <string name="app_lock_biometrics">ปลดล็อคด้วยไบโอเมตริกซ์</string>
     <string name="app_lock_use_pin">ใช้รหัส PIN</string>
     <string name="app_lock_change_pin">เปลี่ยนรหัส PIN</string>
-    <string name="app_lock_current_hint">รหัสประจำตัวปัจจุบัน</string>
+    <string name="app_lock_current_hint">ป้อน PIN ปัจจุบัน</string>
     <string name="settings_app_lock_biometrics">ไบโอเมตริกซ์</string>
     <string name="settings_app_lock_biometrics_summary">ปลดล็อคด้วยลายนิ้วมือหรือใบหน้า</string>
     <string name="notification_hidden_title">ข้อความใหม่</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">ครั้งเดียวไม่มีบัญชี</string>
     <string name="email_failed">ไม่สามารถเปิดแอปอีเมลได้</string>
     <string name="website_failed">ไม่สามารถเปิดลิงก์ได้</string>
+    <string name="app_lock_key_delete">ลบเลขหลักสุดท้าย</string>
+    <string name="app_lock_dots_state">%1$d จาก %2$d หลัก</string>
+    <string name="app_lock_setup_next">ต่อไป</string>
+    <string name="app_lock_too_many_attempts">มีความพยายามมากเกินไป ลองอีกครั้งใน %1$d วินาที</string>
+    <string name="settings_forgot_pin">ลืมรหัส PIN? การล้างข้อมูลของแอปจะรีเซ็ต ข้อความจะไม่ได้รับผลกระทบ</string>
+    <string name="app_lock_retry_biometrics">ลองปลดล็อคไบโอเมตริกซ์อีกครั้ง</string>
 </resources>

@@ -123,19 +123,13 @@
     <string name="app_lock_title">Amashiwi yalikakilwe</string>
     <string name="app_lock_subtitle">Ingisha PIN yobe pakuti wisule</string>
     <string name="app_lock_wrong_pin">PIN iyalubana</string>
-    <string name="app_lock_unlock">Ukwisula</string>
-    <string name="app_lock_dialog_title">Ukufunga app</string>
     <string name="app_lock_set_hint">Saleni PIN iya manambala 4</string>
     <string name="app_lock_confirm_hint">Bwelelenipo PIN</string>
     <string name="app_lock_disable_hint">Ingisha PIN iya nomba pakuti wime</string>
     <string name="app_lock_pin_mismatch">Ama PIN tayapalana</string>
-    <string name="app_lock_pin_length">PIN ilingile ukuba amanambala 4</string>
-    <string name="app_lock_enable">Aseni</string>
-    <string name="app_lock_disable">Ima</string>
-    <string name="app_lock_biometrics">Isuleni ukubomfya ifipimo fya bumi</string>
     <string name="app_lock_use_pin">Bomfyeni PIN</string>
     <string name="app_lock_change_pin">Cinjeni PIN</string>
-    <string name="app_lock_current_hint">PIN iya nomba</string>
+    <string name="app_lock_current_hint">Ingisha PIN iya nomba</string>
     <string name="settings_app_lock_biometrics">Imitantikile ya bumi</string>
     <string name="settings_app_lock_biometrics_summary">Isuleni ukubomfya ifishibilo fya minwe nangula icinso</string>
     <string name="notification_hidden_title">Imbila iipya</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Inshita imo, tapali akaunti</string>
     <string name="email_failed">Teti tekuti twisule app ya imeli</string>
     <string name="website_failed">Teti twisule ukusuntinkanya</string>
+    <string name="app_lock_key_delete">Fuuta inambala iyakulekelesha</string>
+    <string name="app_lock_dots_state">%1$d iya %2$d amanamba</string>
+    <string name="app_lock_setup_next">Konkelepo</string>
+    <string name="app_lock_too_many_attempts">Ukuesha ukucilapo. Esheni nakabili mu %1$d s</string>
+    <string name="settings_forgot_pin">Bushe mwaluba PIN? Ukufumyapo amashiwi ya app kulabwekeshapo. Amashiwi tayakuma.</string>
+    <string name="app_lock_retry_biometrics">Esheni nakabili ukufungulula</string>
 </resources>

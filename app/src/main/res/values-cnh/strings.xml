@@ -123,19 +123,13 @@
     <string name="app_lock_title">Cakuat pawl cu khar an si</string>
     <string name="app_lock_subtitle">On khawhnak ding caah na PIN kha khumh</string>
     <string name="app_lock_wrong_pin">PIN a palh</string>
-    <string name="app_lock_unlock">On</string>
-    <string name="app_lock_dialog_title">App khar</string>
     <string name="app_lock_set_hint">Nambar 4 PIN kha thim</string>
     <string name="app_lock_confirm_hint">PIN kha tuah tthan</string>
     <string name="app_lock_disable_hint">phih awkah a tu PIN kha khumh</string>
     <string name="app_lock_pin_mismatch">PINs cu aa tlak lo</string>
-    <string name="app_lock_pin_length">PIN cu nambar 4 a si lai</string>
-    <string name="app_lock_enable">On</string>
-    <string name="app_lock_disable">Hmit</string>
-    <string name="app_lock_biometrics">Biometrics in on</string>
     <string name="app_lock_use_pin">PIN hmang</string>
     <string name="app_lock_change_pin">PIN thlen</string>
-    <string name="app_lock_current_hint">Atu lio PIN</string>
+    <string name="app_lock_current_hint">Atu lio PIN kha khumh</string>
     <string name="settings_app_lock_biometrics">Biometrics</string>
     <string name="settings_app_lock_biometrics_summary">Kutdong hmelchunhnak asiloah hmai in on</string>
     <string name="notification_hidden_title">Cakuat thar</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Voikhat, account um lo</string>
     <string name="email_failed">Email app cu a on kho lo</string>
     <string name="website_failed">Link cu ka on kho lo</string>
+    <string name="app_lock_key_delete">A donghnak nambar kha hloh</string>
+    <string name="app_lock_dots_state">%2$d nambar chungin %1$d</string>
+    <string name="app_lock_setup_next">Mah dih</string>
+    <string name="app_lock_too_many_attempts">A tam tuk i zuam. %1$d s ah i zuam tthan</string>
+    <string name="settings_forgot_pin">PIN na philh maw? App data thianhnak nih a thar in a ser ṭhan. Cakuat pawl cu a hnorsuan hna lo.</string>
+    <string name="app_lock_retry_biometrics">Biometric on kha i zuam ṭhan</string>
 </resources>

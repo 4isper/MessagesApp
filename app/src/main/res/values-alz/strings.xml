@@ -123,19 +123,13 @@
     <string name="app_lock_title">Lembe jugwoko</string>
     <string name="app_lock_subtitle">Keth PIN peri mi yabo</string>
     <string name="app_lock_wrong_pin">PIN marac</string>
-    <string name="app_lock_unlock">Yab</string>
-    <string name="app_lock_dialog_title">Ceng pa app</string>
     <string name="app_lock_set_hint">Yer PIN ma namba angwen</string>
     <string name="app_lock_confirm_hint">Dwok PIN</string>
     <string name="app_lock_disable_hint">Keth PIN ma kawoni mi juku</string>
     <string name="app_lock_pin_mismatch">PINs urombo ngo</string>
-    <string name="app_lock_pin_length">PIN umaku obed namba angwen</string>
-    <string name="app_lock_enable">Yab</string>
-    <string name="app_lock_disable">Wek</string>
-    <string name="app_lock_biometrics">Yab ku biometrics</string>
     <string name="app_lock_use_pin">Ti ku PIN</string>
     <string name="app_lock_change_pin">Lok PIN</string>
-    <string name="app_lock_current_hint">PIN ma kawoni</string>
+    <string name="app_lock_current_hint">Keth PIN ma kawoni</string>
     <string name="settings_app_lock_biometrics">Biometrics</string>
     <string name="settings_app_lock_biometrics_summary">Yab ku lanyuth pa cing nyo wang</string>
     <string name="notification_hidden_title">Lembe manyen</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Wang acel, akaunti epe</string>
     <string name="email_failed">Acopo yabo ngo app mi email</string>
     <string name="website_failed">Acopo yabo ngo link ne</string>
+    <string name="app_lock_key_delete">Thum namba ma tok cen</string>
+    <string name="app_lock_dots_state">%1$d pa %2$d namba</string>
+    <string name="app_lock_setup_next">Mukende</string>
+    <string name="app_lock_too_many_attempts">Tembe madwong. Tem kendu in %1$d s</string>
+    <string name="settings_forgot_pin">Wilo PIN? Ka igoyo lembe pa app, edwoko piny manyen. Lembe ma jukyewo epe.</string>
+    <string name="app_lock_retry_biometrics">Tem kendu biometric yabu</string>
 </resources>

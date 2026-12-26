@@ -123,19 +123,13 @@
     <string name="app_lock_title">\'Oku loka\'i \'a e ngaahi fekau .</string>
     <string name="app_lock_subtitle">Fakahu ho\'o PIN ke fakaava .</string>
     <string name="app_lock_wrong_pin">PIN hala</string>
-    <string name="app_lock_unlock">Fakaava</string>
-    <string name="app_lock_dialog_title">Loka App</string>
     <string name="app_lock_set_hint">Fili ha PIN fika 4</string>
     <string name="app_lock_confirm_hint">Toe fai \'a e PIN .</string>
     <string name="app_lock_disable_hint">Fakahu e PIN lolotonga ke tamate\'i</string>
     <string name="app_lock_pin_mismatch">\'Oku \'ikai ke tatau \'a e ngaahi PIN</string>
-    <string name="app_lock_pin_length">Kuo pau ke fika 4 \'a e PIN</string>
-    <string name="app_lock_enable">Fakamoʻui</string>
-    <string name="app_lock_disable">Tamateʻi</string>
-    <string name="app_lock_biometrics">Fakaava \'aki \'a e paiometrics</string>
     <string name="app_lock_use_pin">Ngāueʻaki ʻa e PIN</string>
     <string name="app_lock_change_pin">Liliu e PIN</string>
-    <string name="app_lock_current_hint">PIN lolotonga</string>
+    <string name="app_lock_current_hint">Fakahu e PIN lolotonga</string>
     <string name="settings_app_lock_biometrics">Paiometriki</string>
     <string name="settings_app_lock_biometrics_summary">Fakaava \'aki \'a e tuhutuhu pe fofonga .</string>
     <string name="notification_hidden_title">Fekau fo\'ou</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Taimi-taha, \'ikai ha \'akauni .</string>
     <string name="email_failed">\'Ikai lava ke fakaava \'a e polokalama \'imeili</string>
     <string name="website_failed">\'Ikai lava ke fakaava \'a e fehokotaki\'anga</string>
+    <string name="app_lock_key_delete">Tamateʻi ʻa e fika fakaʻosí</string>
+    <string name="app_lock_dots_state">%1$d \'o e %2$d ngaahi fika</string>
+    <string name="app_lock_setup_next">Hoko mai</string>
+    <string name="app_lock_too_many_attempts">Fu\'u lahi \'a e feinga. Toe feinga \'i he %1$d s .</string>
+    <string name="settings_forgot_pin">Ngalo \'a e PIN? Ko hono fakama\'a \'o e fakamatala \'o e app \'oku ne toe fakafoki ia. ʻOku ʻikai uesia ʻa e ngaahi pōpoakí.</string>
+    <string name="app_lock_retry_biometrics">Toe feinga ke fakaava \'a e paiometric</string>
 </resources>

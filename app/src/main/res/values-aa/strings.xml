@@ -123,19 +123,13 @@
     <string name="app_lock_title">Farmooma alfimteh</string>
     <string name="app_lock_subtitle">aliftuh isi PIN culus</string>
     <string name="app_lock_wrong_pin">Hoxat yan PIN</string>
-    <string name="app_lock_unlock">Fakey</string>
-    <string name="app_lock_dialog_title">Assabalta alfenta</string>
     <string name="app_lock_set_hint">4-ixxima le PIN doora</string>
     <string name="app_lock_confirm_hint">PIN qagis</string>
     <string name="app_lock_disable_hint">Awayih PIN culus aliftuh</string>
     <string name="app_lock_pin_mismatch">PINitte ramad mali</string>
-    <string name="app_lock_pin_length">PIN 4 ixxima takkem faxximta</string>
-    <string name="app_lock_enable">Ursa</string>
-    <string name="app_lock_disable">Bargus</string>
-    <string name="app_lock_biometrics">bayometrik alif</string>
     <string name="app_lock_use_pin">PIN doqaysima</string>
     <string name="app_lock_change_pin">PIN milaag</string>
-    <string name="app_lock_current_hint">Awayih PIN</string>
+    <string name="app_lock_current_hint">Awayih PIN culus</string>
     <string name="settings_app_lock_biometrics">Biyometrik</string>
     <string name="settings_app_lock_biometrics_summary">Feera raata akkek foocat fakey</string>
     <string name="notification_hidden_title">Qusba farmo</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Inki-uddur, akkaawonti mali</string>
     <string name="email_failed">Emayil assabalta fakam maduuda</string>
     <string name="website_failed">Yasgaarawi fakam maduuda</string>
+    <string name="app_lock_key_delete">illacaboh ixxima duuga</string>
+    <string name="app_lock_dots_state">%1$d ak %2$d ixximaami</string>
+    <string name="app_lock_setup_next">Ciggiilak</string>
+    <string name="app_lock_too_many_attempts">kaxxam mango gibbatu. Qagitaak gibbat %1$d s</string>
+    <string name="settings_forgot_pin">PIN habbaalee? assabalta oyti fiyaanam qagitak qemmisele. Farmooma matakka.</string>
+    <string name="app_lock_retry_biometrics">Biometrik alfenta qagitak gibbat</string>
 </resources>

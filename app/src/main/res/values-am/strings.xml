@@ -123,19 +123,13 @@
     <string name="app_lock_title">መልዕክቶች ተቆልፈዋል</string>
     <string name="app_lock_subtitle">ለመክፈት ፒንዎን ያስገቡ</string>
     <string name="app_lock_wrong_pin">የተሳሳተ ፒን</string>
-    <string name="app_lock_unlock">ክፈት</string>
-    <string name="app_lock_dialog_title">የመተግበሪያ መቆለፊያ</string>
     <string name="app_lock_set_hint">ባለ 4-አሃዝ ፒን ይምረጡ</string>
     <string name="app_lock_confirm_hint">ፒኑን ይድገሙት</string>
     <string name="app_lock_disable_hint">ለማጥፋት የአሁኑን ፒን ያስገቡ</string>
     <string name="app_lock_pin_mismatch">ፒኖች አይዛመዱም።</string>
-    <string name="app_lock_pin_length">ፒን 4 አሃዞች መሆን አለበት።</string>
-    <string name="app_lock_enable">ማዞር</string>
-    <string name="app_lock_disable">አጥፋ</string>
-    <string name="app_lock_biometrics">በባዮሜትሪክስ ይክፈቱ</string>
     <string name="app_lock_use_pin">ፒን ተጠቀም</string>
     <string name="app_lock_change_pin">ፒን ቀይር</string>
-    <string name="app_lock_current_hint">የአሁኑ ፒን</string>
+    <string name="app_lock_current_hint">የአሁኑን ፒን ያስገቡ</string>
     <string name="settings_app_lock_biometrics">ባዮሜትሪክስ</string>
     <string name="settings_app_lock_biometrics_summary">በጣት አሻራ ወይም ፊት ይክፈቱ</string>
     <string name="notification_hidden_title">አዲስ መልእክት</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">አንድ ጊዜ፣ ምንም መለያ የለም።</string>
     <string name="email_failed">የኢሜል መተግበሪያውን መክፈት አልተቻለም</string>
     <string name="website_failed">አገናኙን መክፈት አልተቻለም</string>
+    <string name="app_lock_key_delete">የመጨረሻውን አሃዝ ሰርዝ</string>
+    <string name="app_lock_dots_state">%1$d ከ%2$d አሃዞች</string>
+    <string name="app_lock_setup_next">ቀጥሎ</string>
+    <string name="app_lock_too_many_attempts">በጣም ብዙ ሙከራዎች። በ%1$d s ውስጥ እንደገና ይሞክሩ</string>
+    <string name="settings_forgot_pin">ፒኑን ረሱት? የመተግበሪያውን ውሂብ ማጽዳት እንደገና ያስጀምረዋል። መልዕክቶች አልተነኩም።</string>
+    <string name="app_lock_retry_biometrics">የባዮሜትሪክ መክፈቻን እንደገና ይሞክሩ</string>
 </resources>

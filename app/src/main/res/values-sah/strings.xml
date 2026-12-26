@@ -123,19 +123,13 @@
     <string name="app_lock_title">Суруктар хаайыллыбыттар</string>
     <string name="app_lock_subtitle">Блокировканы арыйарга PIN-кодкун киллэр</string>
     <string name="app_lock_wrong_pin">Сыыһа PIN</string>
-    <string name="app_lock_unlock">Блокировканы арый</string>
-    <string name="app_lock_dialog_title">Приложение блокировката</string>
     <string name="app_lock_set_hint">Түөрт сыыппаралаах PIN-коду талыҥ</string>
     <string name="app_lock_confirm_hint">PIN-коду хатылаа</string>
     <string name="app_lock_disable_hint">Билиҥҥи PIN-коду киллэрэн умуруор</string>
     <string name="app_lock_pin_mismatch">PIN-кодтар сөп түбэспэттэр</string>
-    <string name="app_lock_pin_length">PIN 4 сыыппаралаах буолуохтаах</string>
-    <string name="app_lock_enable">Включай</string>
-    <string name="app_lock_disable">Умуруор</string>
-    <string name="app_lock_biometrics">Биометриянан арый</string>
     <string name="app_lock_use_pin">PIN туттуҥ</string>
     <string name="app_lock_change_pin">PIN-коду уларыт</string>
-    <string name="app_lock_current_hint">Билиҥҥи PIN</string>
+    <string name="app_lock_current_hint">Билиҥҥи PIN-коду киллэр</string>
     <string name="settings_app_lock_biometrics">Биометрия</string>
     <string name="settings_app_lock_biometrics_summary">Тарбах бэлиэтинэн эбэтэр сирэйинэн арый</string>
     <string name="notification_hidden_title">Саҥа сурук</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Биир кэмнээх, учуот суох</string>
     <string name="email_failed">Электроннай почта приложениетын арыйар кыах суох</string>
     <string name="website_failed">Ссылканы кыайан арыйбатым</string>
+    <string name="app_lock_key_delete">Бүтэһик сыыппараны соттор</string>
+    <string name="app_lock_dots_state">%1$d %2$d сыыппараттан</string>
+    <string name="app_lock_setup_next">Аныгыскы</string>
+    <string name="app_lock_too_many_attempts">Аһара элбэх сорунуу. %1$d с иһигэр хаттаан көр</string>
+    <string name="settings_forgot_pin">PIN-кодун умнубуккун дуо? Приложение даннайдарын ыраастааһын кинини сброс оҥорор. Суруктар дьайбаттар.</string>
+    <string name="app_lock_retry_biometrics">Биометрическай блокировканы хаттаан оҥоро сатаа</string>
 </resources>

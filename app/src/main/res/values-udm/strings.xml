@@ -123,19 +123,13 @@
     <string name="app_lock_title">Сообщениос пытсамын</string>
     <string name="app_lock_subtitle">PIN-кодэз пыртэ, мед усьтозы</string>
     <string name="app_lock_wrong_pin">Янгыш PIN</string>
-    <string name="app_lock_unlock">Усьтыны</string>
-    <string name="app_lock_dialog_title">Приложениез пытсан</string>
     <string name="app_lock_set_hint">Быръе 4-цифраен PIN-кода</string>
     <string name="app_lock_confirm_hint">PIN-кодэз выльысь лэсьтэ</string>
     <string name="app_lock_disable_hint">Пыре али PIN-кода, сое ӝутыны</string>
     <string name="app_lock_pin_mismatch">PIN-кодъёс уг тупало</string>
-    <string name="app_lock_pin_length">PIN 4 лыдпусо луыны кулэ</string>
-    <string name="app_lock_enable">Включать</string>
-    <string name="app_lock_disable">Выключать</string>
-    <string name="app_lock_biometrics">Биометрия амалэн усьтыны</string>
     <string name="app_lock_use_pin">PIN-кодэз уже кутыны</string>
     <string name="app_lock_change_pin">PIN-кодэз воштыны</string>
-    <string name="app_lock_current_hint">Туала PIN-код</string>
+    <string name="app_lock_current_hint">Пыре туала PIN-кода</string>
     <string name="settings_app_lock_biometrics">Биометрия</string>
     <string name="settings_app_lock_biometrics_summary">Пальтоен яке ымнырен усьтыны</string>
     <string name="notification_hidden_title">Выль ивортон</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Одӥг пол, учётной ӧвӧл</string>
     <string name="email_failed">Электронной почта приложениез усьтыны ӧз быгаты</string>
     <string name="website_failed">Ссылкаез усьтыны ӧз быгаты</string>
+    <string name="app_lock_key_delete">Берпуметӥ лыдпусэз утялтэ</string>
+    <string name="app_lock_dots_state">%1$d %2$d лыдпусъёс пӧлысь</string>
+    <string name="app_lock_setup_next">Вуоно</string>
+    <string name="app_lock_too_many_attempts">Туж трос тыршонъёс. %1$d s-ын выльысь тырше</string>
+    <string name="settings_forgot_pin">ПИН-кодэз вунэтӥд-а? Приложениелэсь даннойёссэ чылкытатон сое сброс каре. Сообщениос уг шӧдӥсько.</string>
+    <string name="app_lock_retry_biometrics">Биометрической разблокировкаез выльысь тырше</string>
 </resources>

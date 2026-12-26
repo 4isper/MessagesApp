@@ -123,19 +123,13 @@
     <string name="app_lock_title">Ubutumwa burakingiwe</string>
     <string name="app_lock_subtitle">Injira PIN yawe kugira ngo ufungure</string>
     <string name="app_lock_wrong_pin">PIN idakwiriye</string>
-    <string name="app_lock_unlock">Gufungura</string>
-    <string name="app_lock_dialog_title">Ugufunga porogaramu</string>
     <string name="app_lock_set_hint">Hitamwo PIN y\'imibare 4</string>
     <string name="app_lock_confirm_hint">Subiramwo PIN</string>
     <string name="app_lock_disable_hint">Injira muri PIN ubu kugira ngo uzime</string>
     <string name="app_lock_pin_mismatch">PINs ntizihuye</string>
-    <string name="app_lock_pin_length">PIN igomba kuba imibare 4</string>
-    <string name="app_lock_enable">Gufungura</string>
-    <string name="app_lock_disable">Zima</string>
-    <string name="app_lock_biometrics">Gufungura n\'ibipimo vy\'ubuzima</string>
     <string name="app_lock_use_pin">Koresha PIN</string>
     <string name="app_lock_change_pin">Guhindura PIN</string>
-    <string name="app_lock_current_hint">PIN iriho ubu</string>
+    <string name="app_lock_current_hint">Injira PIN iriho ubu</string>
     <string name="settings_app_lock_biometrics">Ivy\'ubuzima</string>
     <string name="settings_app_lock_biometrics_summary">Gufungura n\'urutoke canke mu maso</string>
     <string name="notification_hidden_title">Ubutumwa bushasha</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Igihe kimwe, nta konti</string>
     <string name="email_failed">Ntibishobora gufungura porogaramu ya imeyili</string>
     <string name="website_failed">Ntibishobora gufungura uruhuza</string>
+    <string name="app_lock_key_delete">Gukuraho umubare wanyuma</string>
+    <string name="app_lock_dots_state">%1$d ya %2$d imibare</string>
+    <string name="app_lock_setup_next">Igikurikira</string>
+    <string name="app_lock_too_many_attempts">Ivyiyumviro vyinshi cane. Gerageza kandi muri %1$d s</string>
+    <string name="settings_forgot_pin">Wibagiwe PIN? Gukuraho amakuru ya porogarama birayisubizaho. Ubutumwa ntibugira ico bukoze.</string>
+    <string name="app_lock_retry_biometrics">Subira ugerageze gufungura</string>
 </resources>

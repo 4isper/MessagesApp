@@ -123,19 +123,13 @@
     <string name="app_lock_title">Willakuykunaqa wichqasqam kachkan</string>
     <string name="app_lock_subtitle">PIN nisqaykitaqa qillqay kichanaykipaq</string>
     <string name="app_lock_wrong_pin">Pantasqa PIN</string>
-    <string name="app_lock_unlock">Desbloquear</string>
-    <string name="app_lock_dialog_title">App bloqueo</string>
     <string name="app_lock_set_hint">4 yupayniyuq PIN nisqa akllay</string>
     <string name="app_lock_confirm_hint">PIN nisqawan yapamanta ruway</string>
     <string name="app_lock_disable_hint">Kunan PIN nisqa qillqay wañuchinaykipaq</string>
     <string name="app_lock_pin_mismatch">PIN nisqakunaqa manam tupanchu</string>
-    <string name="app_lock_pin_length">PIN 4 yupayniyuq kanan tiyan</string>
-    <string name="app_lock_enable">Llank’achiy</string>
-    <string name="app_lock_disable">Apagay</string>
-    <string name="app_lock_biometrics">Biometría nisqawan kichay</string>
     <string name="app_lock_use_pin">PIN nisqawan yanapachikuy</string>
     <string name="app_lock_change_pin">PIN nisqa tikray</string>
-    <string name="app_lock_current_hint">Kunan kaq PIN</string>
+    <string name="app_lock_current_hint">Kunan kaq PIN nisqapi qillqay</string>
     <string name="settings_app_lock_biometrics">Biométrica nisqa</string>
     <string name="settings_app_lock_biometrics_summary">Dedo huellawan utaq uyawan kichay</string>
     <string name="notification_hidden_title">Musuq willakuy</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Huk kutilla, mana cuentayuq</string>
     <string name="email_failed">Mana correo electrónico nisqa appta kichayta atirqanchu</string>
     <string name="website_failed">Mana t\'inkita kichayta atirqanchu</string>
+    <string name="app_lock_key_delete">Qhipa kaq yupayta qulluy</string>
+    <string name="app_lock_dots_state">%1$d %2$d yupaykunamanta</string>
+    <string name="app_lock_setup_next">Qatiq</string>
+    <string name="app_lock_too_many_attempts">Nishu achka kallpachakuykuna. %1$d s nisqapi hukmanta kallpachakuy</string>
+    <string name="settings_forgot_pin">¿Qunqarqankichu PIN nisqamanta? Apppa datunkunata chuyanchayqa chayta kutichipun. Willakuykunaqa manam afectasqachu.</string>
+    <string name="app_lock_retry_biometrics">Yapamanta kallpachakuy biométrico kichayta</string>
 </resources>

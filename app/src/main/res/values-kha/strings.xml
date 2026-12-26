@@ -123,19 +123,13 @@
     <string name="app_lock_title">Ki khubor ki la khang</string>
     <string name="app_lock_subtitle">Pynrung ia u PIN jong phi ban plie .</string>
     <string name="app_lock_wrong_pin">U PIN uba bakla</string>
-    <string name="app_lock_unlock">Plie ia ka jingkhang</string>
-    <string name="app_lock_dialog_title">Khang ia ka app</string>
     <string name="app_lock_set_hint">Jied ia u PIN uba don 4 dak</string>
     <string name="app_lock_confirm_hint">Pynkylla biang ia u PIN .</string>
     <string name="app_lock_disable_hint">Pynrung ia u PIN ba mynta ban pynlip</string>
     <string name="app_lock_pin_mismatch">Ki PIN kim ​​iadei</string>
-    <string name="app_lock_pin_length">U PIN u dei ban long 4 dak .</string>
-    <string name="app_lock_enable">Pynmeh</string>
-    <string name="app_lock_disable">Pynlip</string>
-    <string name="app_lock_biometrics">Plie da ki jingkhein jingdiah</string>
     <string name="app_lock_use_pin">Pyndonkam ia u PIN</string>
     <string name="app_lock_change_pin">Pynkylla ia u PIN</string>
-    <string name="app_lock_current_hint">U PIN ba mynta</string>
+    <string name="app_lock_current_hint">Pynrung ia u PIN ba mynta</string>
     <string name="settings_app_lock_biometrics">Ki jingkhein jingdiah</string>
     <string name="settings_app_lock_biometrics_summary">Plie da ki dak kti ne ka khmat</string>
     <string name="notification_hidden_title">Ka khubor bathymmai</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Shisien, khlem jingkhein</string>
     <string name="email_failed">Ym lah ban plie ia ka email app</string>
     <string name="website_failed">Ym lah ban plie ia ka link</string>
+    <string name="app_lock_key_delete">Pynduh noh ia u dak ba khatduh .</string>
+    <string name="app_lock_dots_state">%1$d jong ki %2$d dak</string>
+    <string name="app_lock_setup_next">Babud</string>
+    <string name="app_lock_too_many_attempts">Ki jingpyrshang kiba bun palat. Pyrshang biang ha %1$d s .</string>
+    <string name="settings_forgot_pin">La klet ia ka PIN? Ka jingpynkhuid ia ki data jong ka app ka pynkylla biang ia ka. Ki khubor kim shah ktah.</string>
+    <string name="app_lock_retry_biometrics">Pyrshang biang ban plie ia ka biometric</string>
 </resources>

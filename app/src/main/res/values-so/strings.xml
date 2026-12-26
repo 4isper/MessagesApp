@@ -123,19 +123,13 @@
     <string name="app_lock_title">Fariimaha waa quful</string>
     <string name="app_lock_subtitle">Geli PIN kaaga si aad u furto</string>
     <string name="app_lock_wrong_pin">PIN khaldan</string>
-    <string name="app_lock_unlock">Fur</string>
-    <string name="app_lock_dialog_title">App quful</string>
     <string name="app_lock_set_hint">Dooro PIN 4-god ah</string>
     <string name="app_lock_confirm_hint">Ku celi PIN-ka</string>
     <string name="app_lock_disable_hint">Geli PIN hadda jira si aad u damiso</string>
     <string name="app_lock_pin_mismatch">PIN-yadu isma dhigmaan</string>
-    <string name="app_lock_pin_length">PIN waa inuu noqdaa 4 nambar</string>
-    <string name="app_lock_enable">Daar</string>
-    <string name="app_lock_disable">Demi</string>
-    <string name="app_lock_biometrics">Ku fur qalabka biometrics</string>
     <string name="app_lock_use_pin">Isticmaal PIN</string>
     <string name="app_lock_change_pin">Beddel PIN</string>
-    <string name="app_lock_current_hint">PIN hadda</string>
+    <string name="app_lock_current_hint">Geli lambarka sirta ah ee hadda</string>
     <string name="settings_app_lock_biometrics">Biometrics</string>
     <string name="settings_app_lock_biometrics_summary">Ku fur faraha ama wejiga</string>
     <string name="notification_hidden_title">Farriin cusub</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Hal mar, xisaab la\'aan</string>
     <string name="email_failed">Waa la furi waayay abka iimaylka</string>
     <string name="website_failed">Ma furi karo isku xirka</string>
+    <string name="app_lock_key_delete">Tirtir lambarka u dambeeya</string>
+    <string name="app_lock_dots_state">%1$d ee %2$d lambar</string>
+    <string name="app_lock_setup_next">Xiga</string>
+    <string name="app_lock_too_many_attempts">Isku dayo badan Isku day marlabaad gudaha %1$d s</string>
+    <string name="settings_forgot_pin">Ma illowday PIN-ka? Nadiifinta xogta abka waxay dib u dejinaysaa Fariimaha ma saameeyaan</string>
+    <string name="app_lock_retry_biometrics">Isku day furitaanka biometric</string>
 </resources>

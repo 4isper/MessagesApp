@@ -123,19 +123,13 @@
     <string name="app_lock_title">Мессежүүд түгжигдсэн байна</string>
     <string name="app_lock_subtitle">Түгжээг тайлахын тулд PIN кодоо оруулна уу</string>
     <string name="app_lock_wrong_pin">Буруу ПИН</string>
-    <string name="app_lock_unlock">Түгжээг тайлах</string>
-    <string name="app_lock_dialog_title">Апп түгжээ</string>
     <string name="app_lock_set_hint">4 оронтой ПИН код сонгоно уу</string>
     <string name="app_lock_confirm_hint">ПИН кодыг давтана уу</string>
     <string name="app_lock_disable_hint">Унтраахын тулд одоогийн ПИН кодоо оруулна уу</string>
     <string name="app_lock_pin_mismatch">ПИН код таарахгүй байна</string>
-    <string name="app_lock_pin_length">ПИН код 4 оронтой байх ёстой</string>
-    <string name="app_lock_enable">Асаах</string>
-    <string name="app_lock_disable">Унтраах</string>
-    <string name="app_lock_biometrics">Биометрийн тусламжтайгаар түгжээг тайл</string>
     <string name="app_lock_use_pin">ПИН код ашиглана уу</string>
     <string name="app_lock_change_pin">ПИН код солих</string>
-    <string name="app_lock_current_hint">Одоогийн ПИН</string>
+    <string name="app_lock_current_hint">Одоогийн ПИН кодоо оруулна уу</string>
     <string name="settings_app_lock_biometrics">Биометр</string>
     <string name="settings_app_lock_biometrics_summary">Хурууны хээ эсвэл царайгаар түгжээг тайл</string>
     <string name="notification_hidden_title">Шинэ мессеж</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Нэг удаагийн, дансгүй</string>
     <string name="email_failed">Имэйл програмыг нээж чадсангүй</string>
     <string name="website_failed">Холбоосыг нээж чадсангүй</string>
+    <string name="app_lock_key_delete">Сүүлийн цифрийг устгана уу</string>
+    <string name="app_lock_dots_state">%2$d цифрээс %1$d</string>
+    <string name="app_lock_setup_next">Дараа нь</string>
+    <string name="app_lock_too_many_attempts">Хэт олон оролдлого. %1$d секундын дараа дахин оролдоно уу</string>
+    <string name="settings_forgot_pin">ПИН кодоо мартсан уу? Програмын өгөгдлийг устгаснаар үүнийг дахин тохируулна. Зурвасуудад нөлөөлөхгүй.</string>
+    <string name="app_lock_retry_biometrics">Биометрийн түгжээг тайлахыг дахин оролдоно уу</string>
 </resources>

@@ -123,19 +123,13 @@
     <string name="app_lock_title">Ta teyrmyn er nyn ghlassey</string>
     <string name="app_lock_subtitle">Cur stiagh dty PIN dy foshlit</string>
     <string name="app_lock_wrong_pin">PIN foalsey</string>
-    <string name="app_lock_unlock">Fosley</string>
-    <string name="app_lock_dialog_title">Glass app</string>
     <string name="app_lock_set_hint">Taght PIN 4-siffrey</string>
     <string name="app_lock_confirm_hint">Reayrt y PIN</string>
     <string name="app_lock_disable_hint">Cur stiagh PIN nish dy chur magh</string>
     <string name="app_lock_pin_mismatch">PINyn cha nel ad co-chosney</string>
-    <string name="app_lock_pin_length">Feme dy bee PIN 4 figyr</string>
-    <string name="app_lock_enable">Cur er</string>
-    <string name="app_lock_disable">Cur magh</string>
-    <string name="app_lock_biometrics">Fosley lesh biometrics</string>
     <string name="app_lock_use_pin">Cleays PIN</string>
     <string name="app_lock_change_pin">Caghlaa PIN</string>
-    <string name="app_lock_current_hint">PIN ry-hoi</string>
+    <string name="app_lock_current_hint">Cur stiagh yn PIN nish</string>
     <string name="settings_app_lock_biometrics">Biometryck</string>
     <string name="settings_app_lock_biometrics_summary">Foshlit lesh lhoob ny veeal</string>
     <string name="notification_hidden_title">Teaghlagh noa</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Un-traa, cha nel cuntait</string>
     <string name="email_failed">Cha b\'aashagh yn app e-mail</string>
     <string name="website_failed">Cha dod mee yn cheet-stiagh y foshley</string>
+    <string name="app_lock_key_delete">Smooinee yn earroo s\'jerree</string>
+    <string name="app_lock_dots_state">%1$d jeh %2$d earrooyn</string>
+    <string name="app_lock_setup_next">By niessey</string>
+    <string name="app_lock_too_many_attempts">Roish y ghraih. Feayrish reesht ayns %1$d s</string>
+    <string name="settings_forgot_pin">T\'ou er n\'yannoo y PIN? As t\'eh cleayney data y app, t\'eh reset. Cha nel testimonyn er nyn stroie.</string>
+    <string name="app_lock_retry_biometrics">Feayrish y biometric</string>
 </resources>

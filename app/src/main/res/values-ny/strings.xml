@@ -123,19 +123,13 @@
     <string name="app_lock_title">Mauthenga atsekedwa</string>
     <string name="app_lock_subtitle">Lowetsani PIN yanu kuti mutsegule</string>
     <string name="app_lock_wrong_pin">PIN yolakwika</string>
-    <string name="app_lock_unlock">Tsegulani</string>
-    <string name="app_lock_dialog_title">App loko</string>
     <string name="app_lock_set_hint">Sankhani PIN ya manambala 4</string>
     <string name="app_lock_confirm_hint">Bwerezani PIN</string>
     <string name="app_lock_disable_hint">Lowetsani PIN yamakono kuti muzimitse</string>
     <string name="app_lock_pin_mismatch">Ma PIN sakufanana</string>
-    <string name="app_lock_pin_length">PIN ikuyenera kukhala manambala 4</string>
-    <string name="app_lock_enable">Yatsani</string>
-    <string name="app_lock_disable">Zimitsa</string>
-    <string name="app_lock_biometrics">Tsegulani ndi ma biometric</string>
     <string name="app_lock_use_pin">Gwiritsani ntchito PIN</string>
     <string name="app_lock_change_pin">Sinthani PIN</string>
-    <string name="app_lock_current_hint">PIN yapano</string>
+    <string name="app_lock_current_hint">Lowetsani PIN yapano</string>
     <string name="settings_app_lock_biometrics">Biometrics</string>
     <string name="settings_app_lock_biometrics_summary">Tsegulani ndi zala kapena nkhope</string>
     <string name="notification_hidden_title">Uthenga watsopano</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Nthawi imodzi, palibe akaunti</string>
     <string name="email_failed">Sitinathe kutsegula pulogalamu ya imelo</string>
     <string name="website_failed">Sitinathe kutsegula ulalo</string>
+    <string name="app_lock_key_delete">Chotsani manambala omaliza</string>
+    <string name="app_lock_dots_state">%1$d mwa manambala %2$d</string>
+    <string name="app_lock_setup_next">Ena</string>
+    <string name="app_lock_too_many_attempts">Kuyesera kochuluka. Yesaninso pakadutsa %1$d s</string>
+    <string name="settings_forgot_pin">Mwayiwala PIN? Kuchotsa deta app bwererani izo. Mauthenga samakhudzidwa.</string>
+    <string name="app_lock_retry_biometrics">Yesaninso kutsegula kwa biometric</string>
 </resources>

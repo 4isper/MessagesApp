@@ -123,19 +123,13 @@
     <string name="app_lock_title">Mauthenga ghakujalika</string>
     <string name="app_lock_subtitle">Lembani PIN yinu kuti mujure</string>
     <string name="app_lock_wrong_pin">PIN yakubudika</string>
-    <string name="app_lock_unlock">Julani</string>
-    <string name="app_lock_dialog_title">Kujara pulogiramu</string>
     <string name="app_lock_set_hint">Sankhani PIN ya madijiti 4</string>
     <string name="app_lock_confirm_hint">Bweleranipo PIN</string>
     <string name="app_lock_disable_hint">Lembani PIN ya sono kuti muzime</string>
     <string name="app_lock_pin_mismatch">Ma PIN ghakuyana yayi</string>
-    <string name="app_lock_pin_length">PIN yikwenera kuŵa na madijiti 4</string>
-    <string name="app_lock_enable">Yambiskani</string>
-    <string name="app_lock_disable">Zimani</string>
-    <string name="app_lock_biometrics">Julani na vyamoyo</string>
     <string name="app_lock_use_pin">Gwiliskirani nchito PIN</string>
     <string name="app_lock_change_pin">Sinthani PIN</string>
-    <string name="app_lock_current_hint">PIN ya sono</string>
+    <string name="app_lock_current_hint">Lembani PIN iyo muli nayo sono</string>
     <string name="settings_app_lock_biometrics">Biometrics</string>
     <string name="settings_app_lock_biometrics_summary">Julani na vimanyikwiro vya minwe panji nkhope</string>
     <string name="notification_hidden_title">Uthenga uphya</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Nyengo yimoza, palije akaunti</string>
     <string name="email_failed">Nkhatondeka kujura pulogiramu ya email</string>
     <string name="website_failed">Nkhatondeka kujura linki</string>
+    <string name="app_lock_key_delete">Fufutani dijiti yaumaliro</string>
+    <string name="app_lock_dots_state">%1$d ya %2$d manambala</string>
+    <string name="app_lock_setup_next">Chinyakhe</string>
+    <string name="app_lock_too_many_attempts">Kuyezgayezga chomene. Yezgaso mu %1$d s</string>
+    <string name="settings_forgot_pin">Kasi mwaluwa PIN? Kuwuskapo data ya pulogiramu iyi kukuyiwezgerapo. Mauthenga ghakukhwaskika yayi.</string>
+    <string name="app_lock_retry_biometrics">Yezgaso kujura vya biometric</string>
 </resources>

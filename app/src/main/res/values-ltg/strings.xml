@@ -123,19 +123,13 @@
     <string name="app_lock_title">100 doc#1159 Ziņuojumi ir aizslāgti .</string>
     <string name="app_lock_subtitle">Īrokstit sovu PIN, lai atblokuotu .</string>
     <string name="app_lock_wrong_pin">Napareizs PIN</string>
-    <string name="app_lock_unlock">Atblokuot .</string>
-    <string name="app_lock_dialog_title">Lītuotnis atslāga</string>
     <string name="app_lock_set_hint">Izvēlētīs 4 ciparu PIN .</string>
     <string name="app_lock_confirm_hint">Atkuortuot PIN .</string>
     <string name="app_lock_disable_hint">Īrokstit tagadejū PIN, lai izslāgtu .</string>
     <string name="app_lock_pin_mismatch">PIN nasakreit .</string>
-    <string name="app_lock_pin_length">PIN juobyut 4 ciparim .</string>
-    <string name="app_lock_enable">Īslēgt .</string>
-    <string name="app_lock_disable">Izslēgt .</string>
-    <string name="app_lock_biometrics">100 doc#1159 Atbloķēt ar biometriju .</string>
     <string name="app_lock_use_pin">Izmontuot PIN</string>
     <string name="app_lock_change_pin">Mainiet PIN</string>
-    <string name="app_lock_current_hint">Pošreizejais PIN</string>
+    <string name="app_lock_current_hint">Īrokstit tagadejū PIN .</string>
     <string name="settings_app_lock_biometrics">Biometreja</string>
     <string name="settings_app_lock_biometrics_summary">100 doc#1159 Atbloķēt ar pierstu nūspīdumim voi seju .</string>
     <string name="notification_hidden_title">Jauns viestejums .</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Vīnreizejs, bez konta .</string>
     <string name="email_failed">Navarēja atvērt e-posta lītuotni .</string>
     <string name="website_failed">Navarēja atvērt saiti .</string>
+    <string name="app_lock_key_delete">Izdzēst pādejū cyparu .</string>
+    <string name="app_lock_dots_state">%1$d nu %2$d cyparu</string>
+    <string name="app_lock_setup_next">Nuokušais</string>
+    <string name="app_lock_too_many_attempts">Par daudz mieginuojumu. Raugi vēļreiz %1$d s .</string>
+    <string name="settings_forgot_pin">Aizmiersi PIN? Izteirejūt lītys datus, tys teik atiestateits. Ziņuojumi nateik ītekmāti.</string>
+    <string name="app_lock_retry_biometrics">Atkuortuoti raudzeit biometriskū atblokuošonu .</string>
 </resources>

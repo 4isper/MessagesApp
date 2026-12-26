@@ -123,19 +123,13 @@
     <string name="app_lock_title">Sõnumid on lukus</string>
     <string name="app_lock_subtitle">Avamiseks sisestage PIN-kood</string>
     <string name="app_lock_wrong_pin">Vale PIN</string>
-    <string name="app_lock_unlock">Avage lukustus</string>
-    <string name="app_lock_dialog_title">Rakenduse lukk</string>
     <string name="app_lock_set_hint">Valige 4-kohaline PIN-kood</string>
     <string name="app_lock_confirm_hint">Korrake PIN-koodi</string>
     <string name="app_lock_disable_hint">Väljalülitamiseks sisestage praegune PIN-kood</string>
     <string name="app_lock_pin_mismatch">PIN-koodid ei ühti</string>
-    <string name="app_lock_pin_length">PIN-kood peab olema 4-kohaline</string>
-    <string name="app_lock_enable">Lülitage sisse</string>
-    <string name="app_lock_disable">Lülita välja</string>
-    <string name="app_lock_biometrics">Avage biomeetria abil</string>
     <string name="app_lock_use_pin">Kasutage PIN-koodi</string>
     <string name="app_lock_change_pin">Muuda PIN-koodi</string>
-    <string name="app_lock_current_hint">Praegune PIN-kood</string>
+    <string name="app_lock_current_hint">Sisestage praegune PIN-kood</string>
     <string name="settings_app_lock_biometrics">Biomeetria</string>
     <string name="settings_app_lock_biometrics_summary">Avage sõrmejälje või näo abil</string>
     <string name="notification_hidden_title">Uus sõnum</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Ühekordne, konto puudub</string>
     <string name="email_failed">Meilirakendust ei saanud avada</string>
     <string name="website_failed">Linki ei saanud avada</string>
+    <string name="app_lock_key_delete">Kustutage viimane number</string>
+    <string name="app_lock_dots_state">%1$d numbrit %2$d-st</string>
+    <string name="app_lock_setup_next">Edasi</string>
+    <string name="app_lock_too_many_attempts">Liiga palju katseid. Proovige uuesti %1$d s pärast</string>
+    <string name="settings_forgot_pin">Unustasite PIN-koodi? Rakenduse andmete kustutamine lähtestab selle. Sõnumeid see ei mõjuta.</string>
+    <string name="app_lock_retry_biometrics">Proovige uuesti biomeetrilist avamist</string>
 </resources>

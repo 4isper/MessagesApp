@@ -123,19 +123,13 @@
     <string name="app_lock_title">Manma\'å\'ñao i mensåhi siha</string>
     <string name="app_lock_subtitle">Na\'halom i PIN-mu para un na\'lå\'la\'</string>
     <string name="app_lock_wrong_pin">ti maolek na PIN</string>
-    <string name="app_lock_unlock">Na\'lå\'la\'</string>
-    <string name="app_lock_dialog_title">App lock</string>
     <string name="app_lock_set_hint">Na\'i un 4-digit na PIN</string>
     <string name="app_lock_confirm_hint">Na\'lå\'la\' ta\'lo i PIN</string>
     <string name="app_lock_disable_hint">Na\'halom i PIN på\'go para un na\'suha</string>
     <string name="app_lock_pin_mismatch">Ti parehu i PIN siha</string>
-    <string name="app_lock_pin_length">debi di u guaha kuatro na numero i PIN</string>
-    <string name="app_lock_enable">Na\'lå\'la\'</string>
-    <string name="app_lock_disable">Na\'suha</string>
-    <string name="app_lock_biometrics">Na\'lå\'la\' i lina\'la\'-mu gi i biometrics</string>
     <string name="app_lock_use_pin">Usa i PIN</string>
     <string name="app_lock_change_pin">Na\'lå\'la\' i PIN</string>
-    <string name="app_lock_current_hint">PIN på\'go</string>
+    <string name="app_lock_current_hint">Na\'halom i PIN på\'go</string>
     <string name="settings_app_lock_biometrics">Biometrics</string>
     <string name="settings_app_lock_biometrics_summary">Na\'lå\'la\' i kannai-mu pat i fi\'on-mu</string>
     <string name="notification_hidden_title">nuebu na mensåhi</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Un biåhi ha\', taya\' kuenta-ña</string>
     <string name="email_failed">Ti siña hu abri i email app</string>
     <string name="website_failed">Ti siña hu abri i link</string>
+    <string name="app_lock_key_delete">Na\'suha i uttimo na numero</string>
+    <string name="app_lock_dots_state">%1$d gi %2$d na numero</string>
+    <string name="app_lock_setup_next">Otro mas</string>
+    <string name="app_lock_too_many_attempts">Meggai na intension. Påtte ta\'lo gi %1$d s</string>
+    <string name="settings_forgot_pin">Un li\'e\' i PIN? Yanggen un na\'suha i datos i app, ha na\'lå\'la\' ta\'lo. Ti ma afekta i mensåhi siha.</string>
+    <string name="app_lock_retry_biometrics">Påra ta\'lo i biometric unlock</string>
 </resources>

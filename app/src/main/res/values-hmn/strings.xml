@@ -123,19 +123,13 @@
     <string name="app_lock_title">Cov lus raug kaw</string>
     <string name="app_lock_subtitle">Sau koj tus PIN kom qhib</string>
     <string name="app_lock_wrong_pin">PIN yuam kev</string>
-    <string name="app_lock_unlock">Xauv</string>
-    <string name="app_lock_dialog_title">App xauv</string>
     <string name="app_lock_set_hint">Xaiv tus PIN 4 tus lej</string>
     <string name="app_lock_confirm_hint">Rov ua dua tus PIN</string>
     <string name="app_lock_disable_hint">Sau tus PIN tam sim no kom tua</string>
     <string name="app_lock_pin_mismatch">PINs tsis sib xws</string>
-    <string name="app_lock_pin_length">PIN yuav tsum yog 4 tus lej</string>
-    <string name="app_lock_enable">Qhib</string>
-    <string name="app_lock_disable">Tua tawm</string>
-    <string name="app_lock_biometrics">Xauv nrog biometrics</string>
     <string name="app_lock_use_pin">Siv tus PIN</string>
     <string name="app_lock_change_pin">Hloov tus PIN</string>
-    <string name="app_lock_current_hint">Tus PIN tam sim no</string>
+    <string name="app_lock_current_hint">Sau tus PIN tam sim no</string>
     <string name="settings_app_lock_biometrics">Biometrics</string>
     <string name="settings_app_lock_biometrics_summary">Xauv nrog ntiv tes lossis ntsej muag</string>
     <string name="notification_hidden_title">Xov xwm tshiab</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Ib zaug, tsis muaj tus account</string>
     <string name="email_failed">Tsis tuaj yeem qhib email app</string>
     <string name="website_failed">Qhib tsis tau qhov txuas</string>
+    <string name="app_lock_key_delete">Rho tawm tus lej kawg</string>
+    <string name="app_lock_dots_state">%1$d ntawm %2$d tus lej</string>
+    <string name="app_lock_setup_next">Tom ntej no</string>
+    <string name="app_lock_too_many_attempts">Kev sim ntau dhau lawm. Sim dua hauv %1$d s</string>
+    <string name="settings_forgot_pin">Tsis nco qab tus PIN? Clearing lub app cov ntaub ntawv rov pib dua nws. Cov lus tsis cuam tshuam.</string>
+    <string name="app_lock_retry_biometrics">Rov sim biometric xauv</string>
 </resources>

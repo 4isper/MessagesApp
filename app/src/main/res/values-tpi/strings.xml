@@ -123,19 +123,13 @@
     <string name="app_lock_title">Ol toksave i pas</string>
     <string name="app_lock_subtitle">Putim PIN bilong yu long opim lok</string>
     <string name="app_lock_wrong_pin">Rong PIN</string>
-    <string name="app_lock_unlock">Opim lok</string>
-    <string name="app_lock_dialog_title">Ap lok</string>
     <string name="app_lock_set_hint">Yu mas makim wanpela 4-dijit PIN</string>
     <string name="app_lock_confirm_hint">Ripitim PIN</string>
     <string name="app_lock_disable_hint">Putim PIN bilong nau long pasim</string>
     <string name="app_lock_pin_mismatch">Ol PIN i no wankain</string>
-    <string name="app_lock_pin_length">PIN i mas gat 4-pela namba</string>
-    <string name="app_lock_enable">On</string>
-    <string name="app_lock_disable">Ofaim</string>
-    <string name="app_lock_biometrics">Opim wantaim \'biometrics\'</string>
     <string name="app_lock_use_pin">Yusim PIN</string>
     <string name="app_lock_change_pin">Senisim PIN</string>
-    <string name="app_lock_current_hint">PIN bilong nau</string>
+    <string name="app_lock_current_hint">Putim PIN bilong nau</string>
     <string name="settings_app_lock_biometrics">Biometriks</string>
     <string name="settings_app_lock_biometrics_summary">Opim lok wantaim mak bilong pinga o pes</string>
     <string name="notification_hidden_title">Nupela toksave</string>
@@ -747,4 +741,10 @@
     <string name="settings_support_donationalerts_hint">Wanpela taim tasol, nogat akaun</string>
     <string name="email_failed">Mi no inap opim email ap</string>
     <string name="website_failed">Mi no inap opim link</string>
+    <string name="app_lock_key_delete">Rausim laspela namba</string>
+    <string name="app_lock_dots_state">%1$d bilong %2$d namba</string>
+    <string name="app_lock_setup_next">Narapela</string>
+    <string name="app_lock_too_many_attempts">Planti traim tumas. Traim gen insait long %1$d s</string>
+    <string name="settings_forgot_pin">Yu lusim tingting long PIN? Taim yu rausim ol data bilong ap, em i save kamap gen. Ol mesej i no kisim bagarap.</string>
+    <string name="app_lock_retry_biometrics">Traim gen \'biometric unlock\'</string>
 </resources>
