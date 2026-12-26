@@ -38,8 +38,7 @@ val localPropertiesText =
     }
 val localProperties = Properties().apply { load(StringReader(localPropertiesText)) }
 
-fun localProperty(key: String): String? =
-    localProperties.getProperty(key)?.trim()?.takeIf { it.isNotEmpty() }
+fun localProperty(key: String): String? = localProperties.getProperty(key)?.trim()?.takeIf { it.isNotEmpty() }
 
 val releaseStoreFile = localProperty("RELEASE_STORE_PATH")?.let { rootProject.file(it) }
 val releaseStorePassword = localProperty("RELEASE_STORE_PASSWORD")
