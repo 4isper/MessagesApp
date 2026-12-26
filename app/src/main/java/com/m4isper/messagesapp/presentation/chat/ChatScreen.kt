@@ -1827,7 +1827,8 @@ private fun ChatTimelineList(
             previousCount = 0
             return@LaunchedEffect
         }
-        if (pendingAnchorKey != null) {
+        // Догрузка истории или переход к непрочитанному: это не новые сообщения внизу.
+        if (pendingAnchorKey != null || pendingUnreadJump) {
             previousCount = timeline.size
             return@LaunchedEffect
         }
@@ -1912,12 +1913,15 @@ private fun ChatTimelineList(
             timeline.indexOfFirst { item ->
                 item is ChatTimelineItem.Bubble && item.message.stableKey == firstUnreadKey
             }
-        if (index >= 0) {
-            val extra = if (visibleMessages.size < messages.size) 1 else 0
-            listState.animateScrollToItem(index + extra)
+        if (index < 0) {
+            // Сообщение уже удалено или вне ленты: сбрасываем запрос, чтобы кнопка не залипла.
             pendingUnreadJump = false
-            unreadJumped = true
+            return@LaunchedEffect
         }
+        val extra = if (visibleMessages.size < messages.size) 1 else 0
+        listState.animateScrollToItem(index + extra)
+        pendingUnreadJump = false
+        unreadJumped = true
     }
     // Пользователь сам докрутил до низа — кнопка «к последним» больше не нужна.
     LaunchedEffect(listState) {
