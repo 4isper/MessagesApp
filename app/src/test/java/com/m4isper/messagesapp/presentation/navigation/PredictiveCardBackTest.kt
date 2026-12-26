@@ -81,6 +81,15 @@ class PredictiveCardBackTest {
     }
 
     @Test
+    fun `commit slide lasts fixed 150ms unless display runs out of time`() {
+        assertEquals(150, cardCommitDurationMillis(0.25f))
+        assertEquals(150, cardCommitDurationMillis(0.5f))
+        assertEquals(150, cardCommitDurationMillis(0.75f))
+        assertEquals(120, cardCommitDurationMillis(0.8f))
+        assertEquals(1, cardCommitDurationMillis(1f))
+    }
+
+    @Test
     fun `idle fallback cancels active gesture without release`() {
         val state = PredictiveCardState()
         state.start(scene("chat"), scene("list"), fromLeftEdge = true)

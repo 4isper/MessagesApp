@@ -42,6 +42,7 @@ import androidx.navigationevent.NavigationEventTransitionState
 import androidx.navigationevent.compose.NavigationEventState
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.filterIsInstance
+import kotlin.math.roundToInt
 
 /** Масштаб карточки в максимальном превью — как у системного cross-activity перехода. */
 private const val CARD_SCALE = 0.86f
@@ -64,12 +65,15 @@ private const val CARD_SCRIM_ALPHA_LIGHT = 0.28f
 private const val CARD_SCRIM_ALPHA_DARK = 0.55f
 
 /**
- * Длительность предиктивного перехода NavDisplay, под которую подстроено доигрывание.
- * Система (DefaultCrossActivityBackAnimation) тратит на доигрывание после отпускания 450 мс;
- * NavDisplay укорачивает остаток пропорционально пройденной доле жеста, поэтому база 600 мс
- * даёт ~440 мс при обычном отпускании (пройдено ~26%).
+ * Длительность невидимого перехода NavDisplay; задаёт, сколько он держит уходящую сцену
+ * после отпускания: (1 - progress) × 600 мс. Взято с запасом, чтобы фиксированный уезд
+ * карточки (150 мс) успевал завершиться при обычном свайпе (до ~75% пути); на более
+ * длинных свайпах остаток сцены меньше, и уезд ускоряется под него.
  */
 internal const val CARD_PREDICTIVE_DURATION_MILLIS = 600
+
+/** Фиксированная длительность уезда карточки вбок после отпускания, мс. */
+private const val CARD_COMMIT_DURATION_MILLIS = 150
 
 /** Возврат карточки при отмене жеста (короче перехода, чтобы не отставать от snapTo). */
 private const val CARD_CANCEL_DURATION_MILLIS = 250
@@ -79,6 +83,15 @@ private const val CARD_IDLE_FALLBACK_MILLIS = 48L
 
 /** Системный BackGestureInterpolator (0.1, 0.1, 0, 1): лёгкий разгон в начале и торможение. */
 private val CardBackGestureEasing = CubicBezierEasing(0.1f, 0.1f, 0f, 1f)
+
+/**
+ * Длительность уезда после отпускания: фиксированные 150 мс, но не дольше, чем NavDisplay
+ * держит уходящую сцену при почти полном свайпе.
+ */
+internal fun cardCommitDurationMillis(progress: Float): Int {
+    val sceneRemaining = ((1f - progress.coerceIn(0f, 1f)) * CARD_PREDICTIVE_DURATION_MILLIS).roundToInt()
+    return minOf(sceneRemaining, CARD_COMMIT_DURATION_MILLIS).coerceAtLeast(1)
+}
 
 /** Плавный уезд карточки вбок после отпускания: мягкий старт и мягкое завершение. */
 private val CardSlideEasing = CubicBezierEasing(0.3f, 0f, 0.7f, 1f)
@@ -243,10 +256,7 @@ internal fun PredictiveCardEffect(
     LaunchedEffect(card, card.release) {
         when (card.release) {
             CardRelease.COMMIT -> {
-                val remaining =
-                    ((1f - card.rawProgress) * CARD_PREDICTIVE_DURATION_MILLIS)
-                        .toInt()
-                        .coerceAtLeast(1)
+                val remaining = cardCommitDurationMillis(card.rawProgress)
                 animate(0f, 1f, animationSpec = tween(remaining, easing = CardSlideEasing)) { value, _ ->
                     card.updateDismiss(value)
                 }
