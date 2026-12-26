@@ -1,8 +1,14 @@
 package com.m4isper.messagesapp.presentation.chat
 
+import com.m4isper.messagesapp.domain.model.Message
+import com.m4isper.messagesapp.domain.model.MessageDirection
+import com.m4isper.messagesapp.domain.model.MessageStatus
 import com.m4isper.messagesapp.domain.model.MessageTemplate
+import com.m4isper.messagesapp.presentation.common.Loadable
 import com.m4isper.messagesapp.presentation.conversations.components.parseRecipients
 import org.junit.jupiter.api.Assertions.assertEquals
+import org.junit.jupiter.api.Assertions.assertFalse
+import org.junit.jupiter.api.Assertions.assertTrue
 import org.junit.jupiter.api.Test
 
 class ChatToolsTest {
@@ -29,6 +35,20 @@ class ChatToolsTest {
     }
 
     @Test
+    fun `unread incoming is detected only for received incoming messages`() {
+        assertFalse(hasUnreadIncoming(Loadable.Empty))
+        assertFalse(hasUnreadIncoming(Loadable.Content(listOf(message(id = 1L, isRead = true)))))
+        assertFalse(
+            hasUnreadIncoming(
+                Loadable.Content(
+                    listOf(message(id = 1L, isRead = false, direction = MessageDirection.OUTGOING)),
+                ),
+            ),
+        )
+        assertTrue(hasUnreadIncoming(Loadable.Content(listOf(message(id = 1L, isRead = false)))))
+    }
+
+    @Test
     fun `template search matches text and category and filters by category`() {
         val templates =
             listOf(
@@ -42,4 +62,20 @@ class ChatToolsTest {
         assertEquals(listOf("2"), filterTemplates(templates, "", "Работа").map { it.id })
         assertEquals(3, filterTemplates(templates, "  ").size)
     }
+
+    private fun message(
+        id: Long,
+        isRead: Boolean,
+        direction: MessageDirection = MessageDirection.INCOMING,
+    ): Message =
+        Message(
+            id = id,
+            threadId = 7L,
+            address = "+79990001122",
+            body = "Текст",
+            timestampMillis = id,
+            direction = direction,
+            status = MessageStatus.RECEIVED,
+            isRead = isRead,
+        )
 }

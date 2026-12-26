@@ -77,6 +77,10 @@ internal fun applyTemplateVariables(
     contactName: String,
 ): String = template.replace("{name}", contactName.trim())
 
+/** В переписке есть непрочитанное входящее: его пора отметить прочитанным. */
+internal fun hasUnreadIncoming(content: Loadable<List<Message>>): Boolean =
+    content is Loadable.Content && content.data.any { message -> !message.isOutgoing && !message.isRead }
+
 /** Автофокус нужен только новому пустому чату (SENDTO/«Новое сообщение»), и один раз. */
 internal fun shouldAutoFocusNewChat(
     threadId: Long?,
@@ -136,7 +140,15 @@ internal fun ChatPresenceEffects(
     }
     LaunchedEffect(threadId, hasMessages) {
         if (threadId != null && hasMessages) {
-            // Переписка на экране: уведомление по ней больше не нужно, а входящие прочитаны.
+            // Переписка на экране: уведомление по ней больше не нужно.
+            IncomingSmsNotifier.cancel(context, threadId)
+        }
+    }
+    val hasUnread = hasUnreadIncoming(content)
+    LaunchedEffect(threadId, hasUnread) {
+        if (threadId != null && hasUnread) {
+            // Входящее пришло в уже открытый чат: оно на экране, снимаем непрочитанность
+            // сразу, иначе счётчик в списке чатов останется до повторного открытия.
             IncomingSmsNotifier.cancel(context, threadId)
             onMarkRead()
         }
