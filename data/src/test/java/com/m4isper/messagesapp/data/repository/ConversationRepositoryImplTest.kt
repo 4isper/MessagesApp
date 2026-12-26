@@ -3,6 +3,7 @@ package com.m4isper.messagesapp.data.repository
 import android.Manifest
 import android.database.Cursor
 import com.m4isper.messagesapp.data.contacts.ContactsLookupDataSource
+import com.m4isper.messagesapp.data.sms.LocalReadStore
 import com.m4isper.messagesapp.data.sms.SmsColumns
 import com.m4isper.messagesapp.data.sms.SmsImportDataSource
 import com.m4isper.messagesapp.data.sms.SmsKeyLookupDataSource
@@ -29,6 +30,7 @@ import org.robolectric.Shadows.shadowOf
 class ConversationRepositoryImplTest {
     private val application = RuntimeEnvironment.getApplication()
     private val provider: FakeProvider = registerFakeProvider("sms", "mms", "mms-sms", "com.android.contacts")
+    private val localReadStore = LocalReadStore(application)
     private val repository =
         ConversationRepositoryImpl(
             context = application,
@@ -38,6 +40,7 @@ class ConversationRepositoryImplTest {
             writer = SmsWriterDataSource(application),
             importer = SmsImportDataSource(application),
             contacts = ContactsLookupDataSource(application),
+            localReadStore = localReadStore,
         )
 
     @Before
@@ -77,10 +80,10 @@ class ConversationRepositoryImplTest {
                     )
                 "content://sms" ->
                     cursorOf(
-                        mapOf(SmsColumns.THREAD_ID to 1L),
-                        mapOf(SmsColumns.THREAD_ID to 3L),
+                        mapOf(SmsColumns.ID to 1L, SmsColumns.THREAD_ID to 1L),
+                        mapOf(SmsColumns.ID to 2L, SmsColumns.THREAD_ID to 3L),
                     )
-                "content://mms" -> cursorOf(mapOf(SmsColumns.THREAD_ID to 1L))
+                "content://mms" -> cursorOf(mapOf(SmsColumns.ID to 3L, SmsColumns.THREAD_ID to 1L))
                 else -> contactsAnswer(call.uri.toString(), call.uri.lastPathSegment)
             }
         }
@@ -145,6 +148,94 @@ class ConversationRepositoryImplTest {
                 listOf("content://mms-sms/conversations/1", "content://sms", "content://mms"),
                 provider.deletes.map { it.uri.toString() },
             )
+        }
+
+    @Test
+    fun `mark read falls back to local state when provider denies write`() =
+        runBlocking {
+            provider.onUpdate = { throw SecurityException("not default sms app") }
+            provider.onQuery = { call ->
+                when {
+                    call.uri.toString() == "content://sms" && call.selection == "thread_id = ?" ->
+                        cursorOf(
+                            mapOf(SmsColumns.ID to 1L, SmsColumns.READ to 0),
+                            mapOf(SmsColumns.ID to 2L, SmsColumns.READ to 1),
+                        )
+                    call.uri.toString() == "content://mms" && call.selection == "thread_id = ?" -> cursorOf()
+                    call.uri.toString() == "content://mms-sms/conversations?simple=true" ->
+                        cursorOf(
+                            mapOf(
+                                SmsColumns.ID to 1L,
+                                SmsColumns.DATE to 300L,
+                                SmsColumns.MESSAGE_COUNT to 2,
+                                SmsColumns.SNIPPET to "Свежее",
+                                SmsColumns.RECIPIENT_IDS to "10",
+                            ),
+                        )
+                    call.uri.toString() == "content://mms-sms/canonical-addresses" ->
+                        cursorOf(
+                            mapOf(SmsColumns.CANONICAL_ID to 10L, SmsColumns.CANONICAL_ADDRESS to "+79990000010"),
+                        )
+                    call.uri.toString() == "content://sms" ->
+                        cursorOf(mapOf(SmsColumns.ID to 1L, SmsColumns.THREAD_ID to 1L))
+                    call.uri.toString() == "content://mms" -> cursorOf()
+                    else -> null
+                }
+            }
+
+            repository.markRead(1L)
+
+            val unread =
+                repository
+                    .observeConversations()
+                    .first()
+                    .single()
+                    .unreadCount
+            assertEquals(0, unread)
+            assertEquals(mapOf("sms-1" to 1L), localReadStore.state.value.readThreads)
+        }
+
+    @Test
+    fun `mark unread falls back to local override when provider denies write`() =
+        runBlocking {
+            provider.onUpdate = { throw SecurityException("not default sms app") }
+            provider.onQuery = { call ->
+                when {
+                    call.uri.toString() == "content://sms" && call.selection == "thread_id = ?" ->
+                        if (call.projection == listOf(SmsColumns.ID, SmsColumns.READ)) {
+                            cursorOf(mapOf(SmsColumns.ID to 2L, SmsColumns.READ to 1))
+                        } else {
+                            cursorOf(mapOf(SmsColumns.ID to 2L))
+                        }
+                    call.uri.toString() == "content://mms" -> cursorOf()
+                    call.uri.toString() == "content://mms-sms/conversations?simple=true" ->
+                        cursorOf(
+                            mapOf(
+                                SmsColumns.ID to 1L,
+                                SmsColumns.DATE to 300L,
+                                SmsColumns.MESSAGE_COUNT to 1,
+                                SmsColumns.SNIPPET to "Свежее",
+                                SmsColumns.RECIPIENT_IDS to "10",
+                            ),
+                        )
+                    call.uri.toString() == "content://mms-sms/canonical-addresses" ->
+                        cursorOf(
+                            mapOf(SmsColumns.CANONICAL_ID to 10L, SmsColumns.CANONICAL_ADDRESS to "+79990000010"),
+                        )
+                    else -> null
+                }
+            }
+
+            repository.markUnread(1L)
+
+            assertEquals(mapOf("sms-2" to 1L), localReadStore.state.value.unreadThreads)
+            val unread =
+                repository
+                    .observeConversations()
+                    .first()
+                    .single()
+                    .unreadCount
+            assertEquals(1, unread)
         }
 
     @Test

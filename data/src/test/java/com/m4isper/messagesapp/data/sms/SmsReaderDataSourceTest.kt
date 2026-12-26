@@ -88,14 +88,14 @@ class SmsReaderDataSourceTest {
             when {
                 call.uri.toString() == "content://sms" && call.selection == "read = 0" ->
                     cursorOf(
-                        mapOf(SmsColumns.THREAD_ID to 7L),
-                        mapOf(SmsColumns.THREAD_ID to 7L),
-                        mapOf(SmsColumns.THREAD_ID to 8L),
+                        mapOf(SmsColumns.ID to 1L, SmsColumns.THREAD_ID to 7L),
+                        mapOf(SmsColumns.ID to 2L, SmsColumns.THREAD_ID to 7L),
+                        mapOf(SmsColumns.ID to 3L, SmsColumns.THREAD_ID to 8L),
                     )
                 call.uri.toString() == "content://mms" && call.selection == "read = 0" ->
                     cursorOf(
-                        mapOf(SmsColumns.THREAD_ID to 8L),
-                        mapOf(SmsColumns.THREAD_ID to 9L),
+                        mapOf(SmsColumns.ID to 4L, SmsColumns.THREAD_ID to 8L),
+                        mapOf(SmsColumns.ID to 5L, SmsColumns.THREAD_ID to 9L),
                     )
                 else -> null
             }
@@ -112,10 +112,81 @@ class SmsReaderDataSourceTest {
             if (call.uri.toString() == "content://sms") {
                 throw SecurityException("denied")
             }
-            cursorOf(mapOf(SmsColumns.THREAD_ID to 9L))
+            cursorOf(mapOf(SmsColumns.ID to 5L, SmsColumns.THREAD_ID to 9L))
         }
 
         assertEquals(mapOf(9L to 1), reader.loadUnreadCounts())
+    }
+
+    @Test
+    fun `unread counts apply local read and unread overrides`() {
+        provider.onQuery = { call ->
+            when {
+                call.uri.toString() == "content://sms" && call.selection == "read = 0" ->
+                    cursorOf(
+                        mapOf(SmsColumns.ID to 1L, SmsColumns.THREAD_ID to 7L),
+                        mapOf(SmsColumns.ID to 2L, SmsColumns.THREAD_ID to 7L),
+                    )
+                call.uri.toString() == "content://mms" && call.selection == "read = 0" -> cursorOf()
+                else -> null
+            }
+        }
+        val localRead =
+            LocalReadState(
+                readThreads = mapOf("sms-1" to 7L),
+                unreadThreads = mapOf("sms-2" to 7L, "sms-9" to 7L),
+            )
+
+        val counts = reader.loadUnreadCounts(localRead)
+
+        // sms-1 прочитан локально, sms-2 уже непрочитан в провайдере, sms-9 — прочитан в провайдере.
+        assertEquals(mapOf(7L to 2), counts)
+    }
+
+    @Test
+    fun `messages overlay local read state`() {
+        provider.onQuery = { call ->
+            if (call.uri.toString() == "content://sms") {
+                cursorOf(
+                    smsRow(1, SmsColumns.TYPE_INBOX, SmsColumns.STATUS_NONE, read = 0, subId = null),
+                    smsRow(2, SmsColumns.TYPE_INBOX, SmsColumns.STATUS_NONE, read = 1, subId = null),
+                )
+            } else {
+                null
+            }
+        }
+        val localRead = LocalReadState(readThreads = mapOf("sms-1" to 7L), unreadThreads = mapOf("sms-2" to 7L))
+
+        val messages = reader.loadMessages(7L, localRead)
+
+        assertEquals(listOf(true, false), messages.map { it.isRead })
+    }
+
+    @Test
+    fun `read states and latest key come from provider rows`() {
+        provider.onQuery = { call ->
+            when (call.uri.toString()) {
+                "content://sms" ->
+                    if (call.projection == listOf(SmsColumns.ID, SmsColumns.READ)) {
+                        cursorOf(
+                            mapOf(SmsColumns.ID to 1L, SmsColumns.READ to 0),
+                            mapOf(SmsColumns.ID to 2L, SmsColumns.READ to 1),
+                        )
+                    } else {
+                        cursorOf(mapOf(SmsColumns.ID to 2L))
+                    }
+                "content://mms" ->
+                    if (call.projection == listOf(SmsColumns.ID, SmsColumns.READ)) {
+                        cursorOf(mapOf(SmsColumns.ID to 6L, SmsColumns.READ to 0))
+                    } else {
+                        cursorOf()
+                    }
+                else -> null
+            }
+        }
+
+        assertEquals(mapOf("sms-1" to false, "sms-2" to true, "mms-6" to false), reader.loadMessageReadStates(7L))
+        assertEquals("sms-2", reader.latestMessageKey(7L))
     }
 
     @Test

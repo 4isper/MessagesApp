@@ -3,6 +3,8 @@ package com.m4isper.messagesapp.data.repository
 import android.content.Context
 import com.m4isper.messagesapp.data.common.observeUris
 import com.m4isper.messagesapp.data.contacts.ContactsLookupDataSource
+import com.m4isper.messagesapp.data.sms.LocalReadState
+import com.m4isper.messagesapp.data.sms.LocalReadStore
 import com.m4isper.messagesapp.data.sms.SmsColumns
 import com.m4isper.messagesapp.data.sms.SmsImportDataSource
 import com.m4isper.messagesapp.data.sms.SmsKeyLookupDataSource
@@ -21,8 +23,8 @@ import dev.zacsweers.metro.Inject
 import dev.zacsweers.metro.SingleIn
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.flowOn
-import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.withContext
 
 @Suppress("TooManyFunctions") // Репозиторий диалогов: список, чтение, поиск, экспорт, импорт и удаление.
@@ -37,17 +39,36 @@ class ConversationRepositoryImpl(
     private val writer: SmsWriterDataSource,
     private val importer: SmsImportDataSource,
     private val contacts: ContactsLookupDataSource,
+    private val localReadStore: LocalReadStore,
 ) : ConversationRepository {
     override fun observeConversations(): Flow<List<ConversationSummary>> =
-        context.contentResolver
-            .observeUris(SmsUris.SMS, SmsUris.MMS, SmsUris.CONVERSATIONS)
-            .map { loadConversations() }
+        combine(
+            context.contentResolver.observeUris(SmsUris.SMS, SmsUris.MMS, SmsUris.CONVERSATIONS),
+            localReadStore.state,
+        ) { _, localRead -> loadConversations(localRead) }
             .flowOn(Dispatchers.IO)
 
-    override suspend fun markRead(threadId: Long) = withContext(Dispatchers.IO) { writer.markThreadRead(threadId) }
+    override suspend fun markRead(threadId: Long) {
+        withContext(Dispatchers.IO) {
+            writer.markThreadRead(threadId)
+            // Провайдер мог молча не применить запись (не SMS-приложение по умолчанию):
+            // смотрим, остались ли непрочитанные, и при необходимости помним прочтение локально.
+            val states = reader.loadMessageReadStates(threadId)
+            if (states.any { (_, providerRead) -> !providerRead }) {
+                localReadStore.markThreadRead(threadId, states)
+            } else {
+                localReadStore.clearThread(threadId)
+            }
+        }
+    }
 
     override suspend fun markUnread(threadId: Long) {
-        withContext(Dispatchers.IO) { writer.markThreadUnread(threadId) }
+        withContext(Dispatchers.IO) {
+            writer.markThreadUnread(threadId)
+            val key = reader.latestMessageKey(threadId) ?: return@withContext
+            val providerRead = reader.loadMessageReadStates(threadId)[key] ?: false
+            localReadStore.markMessageUnread(threadId, key, providerRead)
+        }
     }
 
     override suspend fun searchMessages(
@@ -55,17 +76,22 @@ class ConversationRepositoryImpl(
         limit: Int,
     ): List<SearchMessageHit> =
         withContext(Dispatchers.IO) {
+            val localRead = localReadStore.state.value
             search
                 .searchSms(query, limit)
-                .map { hit -> hit.copy(senderLabel = senderLabelOf(hit.address)) }
+                .map { hit -> hit.withLocalRead(localRead).copy(senderLabel = senderLabelOf(hit.address)) }
         }
 
     override suspend fun loadMessagesByKeys(keys: Set<String>): List<SearchMessageHit> =
         withContext(Dispatchers.IO) {
+            val localRead = localReadStore.state.value
             keyLookup
                 .loadByKeys(keys)
-                .map { hit -> hit.copy(senderLabel = senderLabelOf(hit.address)) }
+                .map { hit -> hit.withLocalRead(localRead).copy(senderLabel = senderLabelOf(hit.address)) }
         }
+
+    private fun SearchMessageHit.withLocalRead(localRead: LocalReadState): SearchMessageHit =
+        copy(isRead = localRead.effectiveRead(messageKey, isRead))
 
     override suspend fun loadMessagesForBackup(): List<BackupMessage> = loadMessagesForBackup(null)
 
@@ -104,11 +130,11 @@ class ConversationRepositoryImpl(
             }
         }
 
-    private fun loadConversations(): List<ConversationSummary> {
+    private fun loadConversations(localRead: LocalReadState): List<ConversationSummary> {
         // Пустые ветки (без единого сообщения) в списке не нужны.
         val rows = reader.loadConversationRows().filter { it.messageCount > 0 }
         val canonical = reader.loadCanonicalAddresses(rows.flatMap { it.recipientIds }.toSet())
-        val unread = reader.loadUnreadCounts()
+        val unread = reader.loadUnreadCounts(localRead)
         return rows.map { row ->
             val participants =
                 row.recipientIds

@@ -29,30 +29,34 @@ class SmsWriterDataSource(
     private val resolver: ContentResolver
         get() = context.contentResolver
 
-    fun markThreadRead(threadId: Long) {
+    /**
+     * Отмечает ветку прочитанной в провайдере. `false` — провайдер запретил
+     * запись (приложение не SMS-приложение по умолчанию): отметка хранится локально.
+     */
+    fun markThreadRead(threadId: Long): Boolean {
         val args = arrayOf(threadId.toString())
         val values =
             ContentValues().apply {
                 put(SmsColumns.READ, 1)
                 put(SmsColumns.SEEN, 1)
             }
-        // Без роли SMS-приложения по умолчанию запись в провайдер запрещена:
-        // отметка не критична, диалог просто останется непрочитанным.
-        markRead(SmsUris.SMS, values, args)
-        markRead(SmsUris.MMS, values, args)
+        val sms = markRead(SmsUris.SMS, values, args)
+        val mms = markRead(SmsUris.MMS, values, args)
+        return sms && mms
     }
 
     private fun markRead(
         table: Uri,
         values: ContentValues,
         args: Array<String>,
-    ) {
+    ): Boolean =
         try {
             resolver.update(table, values, "${SmsColumns.THREAD_ID} = ? AND ${SmsColumns.READ} = 0", args)
+            true
         } catch (e: SecurityException) {
             Log.w(TAG, "Mark-read is not allowed for $table", e)
+            false
         }
-    }
 
     /**
      * Кладёт исходящее SMS в outbox. Для нового номера провайдер сам создаёт

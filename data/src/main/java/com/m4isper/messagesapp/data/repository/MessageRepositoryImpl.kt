@@ -4,6 +4,7 @@ import android.content.Context
 import com.m4isper.messagesapp.data.common.observeUris
 import com.m4isper.messagesapp.data.contacts.ContactsLookupDataSource
 import com.m4isper.messagesapp.data.mms.SharedPrefsMmsReportStore
+import com.m4isper.messagesapp.data.sms.LocalReadStore
 import com.m4isper.messagesapp.data.sms.SharedPrefsDeliveryStore
 import com.m4isper.messagesapp.data.sms.SmsReaderDataSource
 import com.m4isper.messagesapp.data.sms.SmsUris
@@ -31,15 +32,17 @@ class MessageRepositoryImpl(
     private val deliveryStore: SharedPrefsDeliveryStore,
     private val mmsReports: SharedPrefsMmsReportStore,
     private val contacts: ContactsLookupDataSource,
+    private val localReadStore: LocalReadStore,
 ) : MessageRepository {
     override fun observeMessages(threadId: Long): Flow<List<Message>> =
         combine(
             context.contentResolver.observeUris(SmsUris.SMS, SmsUris.MMS),
             deliveryStore.states,
             mmsReports.states,
-        ) { _, deliveries, mmsDeliveries ->
+            localReadStore.state,
+        ) { _, deliveries, mmsDeliveries, localRead ->
             reader
-                .loadMessages(threadId)
+                .loadMessages(threadId, localRead)
                 .map { message -> message.withDelivery(deliveries, mmsDeliveries).withSenderLabel() }
         }.flowOn(Dispatchers.IO)
 

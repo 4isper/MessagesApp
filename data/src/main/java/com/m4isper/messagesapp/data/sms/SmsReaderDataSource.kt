@@ -34,6 +34,7 @@ data class RawConversation(
  */
 @Inject
 @SingleIn(AppScope::class)
+@Suppress("TooManyFunctions") // Чтение SMS/MMS: ветки, сообщения, непрочитанные и состояния прочтения.
 class SmsReaderDataSource(
     private val context: Context,
 ) {
@@ -98,34 +99,116 @@ class SmsReaderDataSource(
         return result
     }
 
-    /** Число непрочитанных по веткам: SMS и MMS считаются вместе. */
-    fun loadUnreadCounts(): Map<Long, Int> {
+    /** Число непрочитанных по веткам: SMS и MMS считаются вместе, с учётом локальных отметок. */
+    fun loadUnreadCounts(localRead: LocalReadState = LocalReadState()): Map<Long, Int> {
         val counts = mutableMapOf<Long, Int>()
-        countUnread(SmsUris.SMS, counts)
-        countUnread(SmsUris.MMS, counts)
+        val providerUnread = mutableSetOf<String>()
+        countUnread(SmsUris.SMS, SMS_MESSAGE_PREFIX, localRead, counts, providerUnread)
+        countUnread(SmsUris.MMS, MMS_MESSAGE_PREFIX, localRead, counts, providerUnread)
+        // Сообщения, прочитанные в провайдере, но отмеченные непрочитанными локально.
+        localRead.unreadThreads.forEach { (key, threadId) ->
+            if (key !in providerUnread) counts[threadId] = (counts[threadId] ?: 0) + 1
+        }
         return counts
     }
 
-    fun loadMessages(threadId: Long): List<Message> {
+    fun loadMessages(
+        threadId: Long,
+        localRead: LocalReadState = LocalReadState(),
+    ): List<Message> {
         val messages = loadSmsMessages(threadId) + loadMmsMessages(threadId)
-        return messages.sortedWith(compareBy<Message> { it.timestampMillis }.thenBy { it.stableKey })
+        return messages
+            .sortedWith(compareBy<Message> { it.timestampMillis }.thenBy { it.stableKey })
+            .map { message -> message.withLocalRead(localRead) }
+    }
+
+    /** Прочитанность сообщений ветки в провайдере: ключ сообщения → флаг `read`. */
+    fun loadMessageReadStates(threadId: Long): Map<String, Boolean> {
+        val states = mutableMapOf<String, Boolean>()
+        val args = arrayOf(threadId.toString())
+        readStatesOf(SmsUris.SMS, SMS_MESSAGE_PREFIX, args, states)
+        readStatesOf(SmsUris.MMS, MMS_MESSAGE_PREFIX, args, states)
+        return states
+    }
+
+    /** Ключ последнего сообщения ветки: SMS приоритетнее MMS, как в отметке «непрочитано». */
+    fun latestMessageKey(threadId: Long): String? {
+        val args = arrayOf(threadId.toString())
+        return latestKeyOf(SmsUris.SMS, SMS_MESSAGE_PREFIX, args) ?: latestKeyOf(SmsUris.MMS, MMS_MESSAGE_PREFIX, args)
     }
 
     private fun countUnread(
         table: Uri,
+        prefix: String,
+        localRead: LocalReadState,
         into: MutableMap<Long, Int>,
+        providerUnread: MutableSet<String>,
     ) {
-        val projection = arrayOf(SmsColumns.THREAD_ID)
-        try {
-            resolver.query(table, projection, "${SmsColumns.READ} = 0", null, null)?.use { cursor ->
-                while (cursor.moveToNext()) {
-                    val threadId = cursor.longOrZero(SmsColumns.THREAD_ID)
-                    into[threadId] = (into[threadId] ?: 0) + 1
-                }
+        val projection = arrayOf(SmsColumns.ID, SmsColumns.THREAD_ID)
+        val cursor =
+            try {
+                resolver.query(table, projection, "${SmsColumns.READ} = 0", null, null)
+            } catch (e: SecurityException) {
+                Log.w(TAG, "Unread count is unavailable for $table", e)
+                null
             }
-        } catch (e: SecurityException) {
-            Log.w(TAG, "Unread count is unavailable for $table", e)
+        cursor?.use { rows ->
+            while (rows.moveToNext()) {
+                val key = "$prefix${rows.longOf(SmsColumns.ID)}"
+                providerUnread += key
+                if (key in localRead.readThreads) continue
+                val threadId = rows.longOrZero(SmsColumns.THREAD_ID)
+                into[threadId] = (into[threadId] ?: 0) + 1
+            }
         }
+    }
+
+    private fun readStatesOf(
+        table: Uri,
+        prefix: String,
+        args: Array<String>,
+        into: MutableMap<String, Boolean>,
+    ) {
+        try {
+            resolver
+                .query(
+                    table,
+                    arrayOf(SmsColumns.ID, SmsColumns.READ),
+                    "${SmsColumns.THREAD_ID} = ?",
+                    args,
+                    null,
+                )?.use { cursor ->
+                    while (cursor.moveToNext()) {
+                        into["$prefix${cursor.longOf(SmsColumns.ID)}"] = cursor.intOrZero(SmsColumns.READ) != 0
+                    }
+                }
+        } catch (e: SecurityException) {
+            Log.w(TAG, "Read states are unavailable for $table", e)
+        } catch (e: IllegalArgumentException) {
+            Log.w(TAG, "Read states table is unavailable on this device", e)
+        }
+    }
+
+    private fun latestKeyOf(
+        table: Uri,
+        prefix: String,
+        args: Array<String>,
+    ): String? =
+        try {
+            resolver
+                .query(table, arrayOf(SmsColumns.ID), "${SmsColumns.THREAD_ID} = ?", args, "${SmsColumns.DATE} DESC")
+                ?.use { cursor -> if (cursor.moveToFirst()) "$prefix${cursor.longOf(SmsColumns.ID)}" else null }
+        } catch (e: SecurityException) {
+            Log.w(TAG, "Latest message is unavailable for $table", e)
+            null
+        } catch (e: IllegalArgumentException) {
+            Log.w(TAG, "Latest message table is unavailable on this device", e)
+            null
+        }
+
+    private fun Message.withLocalRead(localRead: LocalReadState): Message {
+        val read = localRead.effectiveRead(stableKey, isRead)
+        return if (read == isRead) this else copy(isRead = read)
     }
 
     private fun loadSmsMessages(threadId: Long): List<Message> {

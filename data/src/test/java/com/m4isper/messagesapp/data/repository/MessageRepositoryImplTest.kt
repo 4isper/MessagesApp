@@ -2,6 +2,7 @@ package com.m4isper.messagesapp.data.repository
 
 import com.m4isper.messagesapp.data.contacts.ContactsLookupDataSource
 import com.m4isper.messagesapp.data.mms.SharedPrefsMmsReportStore
+import com.m4isper.messagesapp.data.sms.LocalReadStore
 import com.m4isper.messagesapp.data.sms.SharedPrefsDeliveryStore
 import com.m4isper.messagesapp.data.sms.SmsColumns
 import com.m4isper.messagesapp.data.sms.SmsReaderDataSource
@@ -29,6 +30,7 @@ class MessageRepositoryImplTest {
     private val provider: FakeProvider = registerFakeProvider("sms", "mms", "mms-sms")
     private val deliveryStore = SharedPrefsDeliveryStore(context)
     private val mmsReports = SharedPrefsMmsReportStore(context)
+    private val localReadStore = LocalReadStore(context)
     private val repository =
         MessageRepositoryImpl(
             context = context,
@@ -37,6 +39,7 @@ class MessageRepositoryImplTest {
             deliveryStore = deliveryStore,
             mmsReports = mmsReports,
             contacts = ContactsLookupDataSource(context),
+            localReadStore = localReadStore,
         )
 
     @Test
@@ -179,6 +182,27 @@ class MessageRepositoryImplTest {
                 listOf(DeliveryState.DELIVERED, DeliveryState.READ, null),
                 messages.map { it.delivery },
             )
+        }
+
+    @Test
+    fun `local read overrides provider read flag`() =
+        runBlocking {
+            provider.onQuery = { call ->
+                when (call.uri.toString()) {
+                    "content://sms" ->
+                        cursorOf(
+                            smsRow(id = 1, type = SmsColumns.TYPE_INBOX, date = 100, read = 0),
+                            smsRow(id = 2, type = SmsColumns.TYPE_INBOX, date = 200, read = 1),
+                        )
+                    else -> null
+                }
+            }
+            localReadStore.markThreadRead(5L, mapOf("sms-1" to false))
+            localReadStore.markMessageUnread(5L, "sms-2", providerRead = true)
+
+            val messages = repository.observeMessages(5L).first()
+
+            assertEquals(listOf(true, false), messages.map { it.isRead })
         }
 
     @Test

@@ -26,7 +26,7 @@ class SmsWriterDataSourceTest {
     fun `mark thread read updates sms and mms rows`() {
         provider.onUpdate = { 2 }
 
-        writer.markThreadRead(7L)
+        assertTrue(writer.markThreadRead(7L))
 
         assertEquals(listOf("content://sms", "content://mms"), provider.updates.map { it.uri.toString() })
         provider.updates.forEach { call ->
@@ -44,7 +44,7 @@ class SmsWriterDataSourceTest {
             2
         }
 
-        writer.markThreadRead(7L)
+        assertFalse(writer.markThreadRead(7L))
 
         assertEquals(listOf("content://mms"), provider.updates.map { it.uri.toString() })
     }
