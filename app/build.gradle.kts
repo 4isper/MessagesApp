@@ -1,3 +1,6 @@
+import java.io.StringReader
+import java.util.Properties
+
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)
@@ -26,10 +29,43 @@ fun git(vararg args: String): String =
 val commitCount = git("rev-list", "--count", "HEAD").toInt()
 val commitHash = git("rev-parse", "--short", "HEAD")
 
+val localPropertiesFile = rootProject.layout.projectDirectory.file("local.properties")
+val localPropertiesText =
+    if (localPropertiesFile.asFile.isFile) {
+        providers.fileContents(localPropertiesFile).asText.get()
+    } else {
+        ""
+    }
+val localProperties = Properties().apply { load(StringReader(localPropertiesText)) }
+
+fun localProperty(key: String): String? =
+    localProperties.getProperty(key)?.trim()?.takeIf { it.isNotEmpty() }
+
+val releaseStoreFile = localProperty("RELEASE_STORE_PATH")?.let { rootProject.file(it) }
+val releaseStorePassword = localProperty("RELEASE_STORE_PASSWORD")
+val releaseKeyAlias = localProperty("RELEASE_KEY_ALIAS")
+val releaseKeyPassword = localProperty("RELEASE_KEY_PASSWORD")
+val hasReleaseSigning =
+    releaseStoreFile?.isFile == true &&
+        releaseStorePassword != null &&
+        releaseKeyAlias != null &&
+        releaseKeyPassword != null
+
 android {
     namespace = "com.m4isper.messagesapp"
     compileSdk = 37
     compileSdkMinor = 1
+
+    signingConfigs {
+        if (hasReleaseSigning) {
+            create("release") {
+                storeFile = releaseStoreFile
+                storePassword = releaseStorePassword
+                keyAlias = releaseKeyAlias
+                keyPassword = releaseKeyPassword
+            }
+        }
+    }
 
     defaultConfig {
         applicationId = "com.m4isper.messagesapp"
@@ -46,6 +82,9 @@ android {
             versionNameSuffix = "-dev-$commitHash"
         }
         release {
+            if (hasReleaseSigning) {
+                signingConfig = signingConfigs.getByName("release")
+            }
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(
@@ -138,3 +177,5 @@ dependencies {
 tasks.withType<Test> {
     useJUnitPlatform()
 }
+
+apply(from = rootProject.file("gradle/telegram-release.gradle.kts"))
