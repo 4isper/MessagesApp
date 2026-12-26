@@ -35,6 +35,14 @@ class ChatToolsTest {
     }
 
     @Test
+    fun `unread anchor is shown only for regular chat open without focus target`() {
+        assertEquals("sms-2", unreadAnchorKey(firstUnreadKey = "sms-2", focusMessageKey = null))
+        assertEquals(null, unreadAnchorKey(firstUnreadKey = "sms-2", focusMessageKey = "sms-9"))
+        assertEquals(null, unreadAnchorKey(firstUnreadKey = null, focusMessageKey = null))
+        assertEquals(null, unreadAnchorKey(firstUnreadKey = null, focusMessageKey = "sms-9"))
+    }
+
+    @Test
     fun `unread incoming is detected only for received incoming messages`() {
         assertFalse(hasUnreadIncoming(Loadable.Empty))
         assertFalse(hasUnreadIncoming(Loadable.Content(listOf(message(id = 1L, isRead = true)))))

@@ -13,3 +13,20 @@ internal fun shouldAutoScrollToLatest(
     lastVisibleIndex: Int,
     ownMessageAppended: Boolean,
 ): Boolean = ownMessageAppended || (previousItemCount > 0 && lastVisibleIndex >= previousItemCount - 1)
+
+/**
+ * Нужно ли при открытии чата встать на первое непрочитанное вместо низа ленты.
+ * [visibleOffset] — смещение элемента с разделителем «Непрочитанные» после прокрутки
+ * вниз; `null`, если он не попал в окно, отрицательное — разделитель срезан сверху.
+ * Тогда блок непрочитанных не помещается на экран и читать его удобнее с начала.
+ */
+internal fun shouldScrollToUnread(
+    unreadItemIndex: Int,
+    visibleOffset: Int?,
+): Boolean = unreadItemIndex >= 0 && (visibleOffset == null || visibleOffset < 0)
+
+/** Показывать ли круглую стрелку «к последним»: пользователь выше низа или пришли новые снизу. */
+internal fun shouldShowScrollToLatest(
+    canScrollDown: Boolean,
+    hasNewBelow: Boolean,
+): Boolean = canScrollDown || hasNewBelow

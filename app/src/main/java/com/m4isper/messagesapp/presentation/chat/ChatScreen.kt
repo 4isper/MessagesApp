@@ -44,6 +44,7 @@ import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.lazy.rememberLazyListState
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.automirrored.filled.Chat
@@ -71,7 +72,6 @@ import androidx.compose.material.icons.filled.Share
 import androidx.compose.material.icons.filled.Snooze
 import androidx.compose.material.icons.outlined.Schedule
 import androidx.compose.material3.ExperimentalMaterial3Api
-import androidx.compose.material3.ExtendedFloatingActionButton
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
@@ -1815,34 +1815,39 @@ private fun ChatTimelineList(
     val scope = rememberCoroutineScope()
     var initialScrollDone by remember(threadId) { mutableStateOf(false) }
     var previousCount by remember(threadId) { mutableStateOf(0) }
+    var previousLastKey by remember(threadId) { mutableStateOf<String?>(null) }
     var unseenNew by remember(threadId) { mutableStateOf(false) }
     var pendingAnchorKey by remember(threadId) { mutableStateOf<String?>(null) }
     var pendingAnchorOffset by remember(threadId) { mutableStateOf(0) }
-    var pendingUnreadJump by remember(threadId) { mutableStateOf(false) }
-    var unreadJumped by remember(threadId) { mutableStateOf(false) }
+    var canScrollDown by remember(threadId) { mutableStateOf(false) }
+    var autoScrolling by remember(threadId) { mutableStateOf(false) }
     val unreadLabel = stringResource(R.string.chat_unread_divider)
-    val jumpToUnreadLabel = stringResource(R.string.chat_jump_to_unread)
+    val unreadKey = unreadAnchorKey(firstUnreadKey, initialFocusKey)
+    val hasOlder = visibleMessages.size < messages.size
+    val lastKey = timeline.lastOrNull()?.key
 
-    LaunchedEffect(timeline.size, threadId) {
+    LaunchedEffect(timeline.size, lastKey, threadId) {
         if (timeline.isEmpty()) {
             previousCount = 0
             return@LaunchedEffect
         }
-        // Догрузка истории или переход к непрочитанному: это не новые сообщения внизу.
-        if (pendingAnchorKey != null || pendingUnreadJump) {
+        // Догрузка более ранней истории: это не новые сообщения внизу.
+        if (pendingAnchorKey != null) {
             previousCount = timeline.size
             return@LaunchedEffect
         }
+        val extra = if (hasOlder) 1 else 0
         val lastIndex = timeline.lastIndex
         if (!initialScrollDone || previousCount == 0) {
-            val focusIndex =
-                timeline.indexOfFirst { item ->
-                    item is ChatTimelineItem.Bubble &&
-                        item.message.stableKey == initialFocusKey
-                }
-            listState.scrollToItem(if (focusIndex >= 0) focusIndex else lastIndex)
+            // Первое непрочитанное старше окна в 60 сообщений: сначала догружаем ветку.
+            if (needsOlderMessagesForUnread(timeline, messages, unreadKey, hasOlder)) {
+                visibleCount = messages.size
+                return@LaunchedEffect
+            }
+            scrollToInitialPosition(listState, timeline, initialFocusKey, unreadKey, extra)
             initialScrollDone = true
             previousCount = timeline.size
+            previousLastKey = lastKey
             unseenNew = false
             return@LaunchedEffect
         }
@@ -1851,10 +1856,12 @@ private fun ChatTimelineList(
             listState.layoutInfo.visibleItemsInfo
                 .lastOrNull()
                 ?.index ?: -1
-        val appended = timeline.size > previous
+        // В длинной ветке окно скользит: размер ленты может не измениться, а последний ключ — да.
+        val appended = timeline.size > previous || (lastKey != null && lastKey != previousLastKey)
         val ownLast =
             appended && (timeline.lastOrNull() as? ChatTimelineItem.Bubble)?.message?.isOutgoing == true
         previousCount = timeline.size
+        previousLastKey = lastKey
         if (!appended) return@LaunchedEffect
         if (autoScrollPaused) {
             unseenNew = true
@@ -1862,9 +1869,14 @@ private fun ChatTimelineList(
         }
         if (shouldAutoScrollToLatest(previous, visibleLast, ownLast)) {
             unseenNew = false
-            listState.animateScrollToItem(lastIndex)
+            autoScrolling = true
+            try {
+                listState.animateScrollToItem(lastIndex + extra)
+            } finally {
+                autoScrolling = false
+            }
         } else {
-            // Пользователь читает историю: не дёргаем ленту, а показываем кнопку «к последним».
+            // Пользователь читает историю: не дёргаем ленту, а показываем стрелку к последним.
             unseenNew = true
         }
     }
@@ -1907,31 +1919,14 @@ private fun ChatTimelineList(
             unseenNew = false
         }
     }
-    // Переход к первому непрочитанному: при необходимости догружаем окно и прокручиваем к нему.
-    LaunchedEffect(pendingUnreadJump, timeline.size) {
-        if (!pendingUnreadJump) return@LaunchedEffect
-        val index =
-            timeline.indexOfFirst { item ->
-                item is ChatTimelineItem.Bubble && item.message.stableKey == firstUnreadKey
-            }
-        if (index < 0) {
-            // Сообщение уже удалено или вне ленты: сбрасываем запрос, чтобы кнопка не залипла.
-            pendingUnreadJump = false
-            return@LaunchedEffect
-        }
-        val extra = if (visibleMessages.size < messages.size) 1 else 0
-        listState.animateScrollToItem(index + extra)
-        pendingUnreadJump = false
-        unreadJumped = true
-    }
-    // Пользователь сам докрутил до низа — кнопка «к последним» больше не нужна.
+    // Пользователь сам докрутил до низа — стрелка «к последним» больше не нужна.
     LaunchedEffect(listState) {
-        snapshotFlow { !listState.canScrollForward }.collect { atEnd ->
-            if (atEnd) unseenNew = false
+        snapshotFlow { listState.canScrollForward }.collect { canScroll ->
+            canScrollDown = canScroll
+            if (!canScroll) unseenNew = false
         }
     }
     BackHandler(enabled = selectingKey != null) { onSelectingKeyChange(null) }
-    val hasOlder = visibleMessages.size < messages.size
 
     Box(modifier = Modifier.fillMaxSize()) {
         LazyColumn(
@@ -1975,7 +1970,7 @@ private fun ChatTimelineList(
                         val message = item.message
                         val key = message.stableKey
                         Column {
-                            if (key == firstUnreadKey) UnreadDivider(text = unreadLabel)
+                            if (key == unreadKey) UnreadDivider(text = unreadLabel)
                             MessageBubble(
                                 message = message,
                                 showSender = showGroupSenders,
@@ -2006,39 +2001,47 @@ private fun ChatTimelineList(
                 }
             }
         }
-        if (firstUnreadKey != null && !unreadJumped && !batchSelectionMode) {
-            ExtendedFloatingActionButton(
-                onClick = {
-                    val unreadIndex = messages.indexOfFirst { message -> message.stableKey == firstUnreadKey }
-                    if (unreadIndex >= 0) visibleCount = messages.size
-                    pendingUnreadJump = true
-                },
-                icon = { Icon(imageVector = Icons.Filled.MarkChatUnread, contentDescription = null) },
-                text = { Text(jumpToUnreadLabel) },
-                modifier =
-                    Modifier
-                        .align(Alignment.BottomCenter)
-                        .padding(bottom = spacing.s)
-                        .testTag("chat_jump_to_unread"),
+        val showScrollDown =
+            shouldShowScrollToLatest(
+                canScrollDown = canScrollDown && !autoScrolling,
+                hasNewBelow = unseenNew && !autoScrolling,
             )
-        }
         AnimatedVisibility(
-            visible = unseenNew,
+            visible = showScrollDown,
             modifier = Modifier.align(Alignment.BottomEnd).padding(end = spacing.m, bottom = spacing.s),
             enter = fadeIn() + scaleIn(),
             exit = fadeOut() + scaleOut(),
         ) {
-            SmallFloatingActionButton(
-                onClick = {
-                    unseenNew = false
-                    scope.launch { listState.animateScrollToItem(timeline.lastIndex + if (hasOlder) 1 else 0) }
-                },
-                modifier = Modifier.testTag("chat_scroll_to_latest"),
-            ) {
-                Icon(
-                    imageVector = Icons.Filled.KeyboardArrowDown,
-                    contentDescription = scrollToLatestLabel,
-                )
+            Box {
+                SmallFloatingActionButton(
+                    onClick = {
+                        unseenNew = false
+                        scope.launch {
+                            autoScrolling = true
+                            try {
+                                listState.animateScrollToItem(timeline.lastIndex + if (hasOlder) 1 else 0)
+                            } finally {
+                                autoScrolling = false
+                            }
+                        }
+                    },
+                    modifier = Modifier.testTag("chat_scroll_to_latest"),
+                ) {
+                    Icon(
+                        imageVector = Icons.Filled.KeyboardArrowDown,
+                        contentDescription = scrollToLatestLabel,
+                    )
+                }
+                if (unseenNew) {
+                    Box(
+                        modifier =
+                            Modifier
+                                .align(Alignment.TopEnd)
+                                .padding(top = 3.dp, end = 3.dp)
+                                .size(8.dp)
+                                .background(MaterialTheme.colorScheme.primary, CircleShape),
+                    )
+                }
             }
         }
     }
