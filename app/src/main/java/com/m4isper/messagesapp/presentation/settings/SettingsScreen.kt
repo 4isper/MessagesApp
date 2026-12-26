@@ -182,6 +182,7 @@ fun SettingsScreen(
     var subScreen by rememberSaveable { mutableStateOf<SettingsSubScreen?>(null) }
     var searchActive by rememberSaveable { mutableStateOf(false) }
     var searchQuery by rememberSaveable { mutableStateOf("") }
+    var supportSheetVisible by rememberSaveable { mutableStateOf(false) }
     val closeSearch = {
         searchActive = false
         searchQuery = ""
@@ -235,6 +236,7 @@ fun SettingsScreen(
                         ignoreFailure { simSoundPicker.launch(intent) }
                     },
                     onAddWidgetClick = { requestPinnedWidget(context) },
+                    onSupportClick = { supportSheetVisible = true },
                 ),
         )
     val activeSubScreen = subScreen
@@ -327,6 +329,9 @@ fun SettingsScreen(
         onDismiss = { openSheet = null },
         viewModel = viewModel,
     )
+    if (supportSheetVisible) {
+        SupportSheet(onDismiss = { supportSheetVisible = false })
+    }
     if (showAppLockDialog) {
         AppLockDialog(
             enabled = uiState.security.appLockEnabled,

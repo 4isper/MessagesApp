@@ -8,7 +8,6 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.Forward
 import androidx.compose.material.icons.automirrored.filled.ScheduleSend
 import androidx.compose.material.icons.filled.Archive
-import androidx.compose.material.icons.filled.Article
 import androidx.compose.material.icons.filled.AutoDelete
 import androidx.compose.material.icons.filled.Backup
 import androidx.compose.material.icons.filled.Block
@@ -50,7 +49,6 @@ import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.LayoutDirection
-import com.m4isper.messagesapp.BuildConfig
 import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.domain.model.AppSecurity
 import com.m4isper.messagesapp.domain.model.AppSettings
@@ -59,7 +57,6 @@ import com.m4isper.messagesapp.presentation.incoming.IncomingSmsNotifier
 import com.m4isper.messagesapp.presentation.security.biometricsAvailable
 import com.m4isper.messagesapp.presentation.settings.components.SettingsActionRow
 import com.m4isper.messagesapp.presentation.settings.components.SettingsChoiceRow
-import com.m4isper.messagesapp.presentation.settings.components.SettingsInfo
 import com.m4isper.messagesapp.presentation.settings.components.SettingsNote
 import com.m4isper.messagesapp.presentation.settings.components.SettingsSubheading
 import com.m4isper.messagesapp.presentation.settings.components.SettingsSwitch
@@ -105,6 +102,7 @@ internal data class SettingsMainHandlers(
     val onImportClick: () -> Unit,
     val onPickSimSound: (SimInfo) -> Unit,
     val onAddWidgetClick: () -> Unit,
+    val onSupportClick: () -> Unit,
 )
 
 @Suppress("LongParameterList") // Осознанно: каталог собирается из состояния экрана и колбэков.
@@ -170,7 +168,7 @@ internal fun buildMainSettingsSections(
                 ),
             )
         }
-        add(SettingsSectionSpec("about", stringResource(R.string.settings_section_about), aboutRows(handlers)))
+        add(SettingsSectionSpec("about", stringResource(R.string.settings_section_about), aboutRows(context, handlers)))
     }
 
 @Composable
@@ -941,45 +939,3 @@ private fun simRows(
             )
         }
     }
-
-@Composable
-private fun aboutRows(handlers: SettingsMainHandlers): List<SettingsRowSpec> =
-    listOf(
-        SettingsRowSpec(
-            key = "version",
-            title = stringResource(R.string.settings_version, BuildConfig.VERSION_NAME),
-            testTag = "app_version",
-            searchable = false,
-        ) {
-            SettingsInfo(
-                label = stringResource(R.string.settings_version, BuildConfig.VERSION_NAME),
-                testTag = "app_version",
-            )
-        },
-        SettingsRowSpec(
-            key = "licenses",
-            title = stringResource(R.string.settings_licenses_title),
-            subtitle = stringResource(R.string.settings_licenses_summary),
-            testTag = "settings_licenses",
-            keywords = "licenses open source apache notice copyright",
-        ) {
-            SettingsActionRow(
-                icon = Icons.Filled.Article,
-                title = stringResource(R.string.settings_licenses_title),
-                subtitle = stringResource(R.string.settings_licenses_summary),
-                onClick = { handlers.onOpenSubScreen(SettingsSubScreen.LICENSES) },
-                testTag = "settings_licenses",
-            )
-        },
-        SettingsRowSpec(
-            key = "privacy_note",
-            title = stringResource(R.string.settings_about_privacy),
-            testTag = "app_privacy_note",
-            searchable = false,
-        ) {
-            SettingsNote(
-                text = stringResource(R.string.settings_about_privacy),
-                modifier = Modifier.testTag("app_privacy_note"),
-            )
-        },
-    )
