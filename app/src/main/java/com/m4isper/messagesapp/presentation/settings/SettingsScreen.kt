@@ -12,13 +12,14 @@ import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.annotation.StringRes
-import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.SearchOff
 import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -55,13 +56,15 @@ import com.m4isper.messagesapp.presentation.security.AppLockDialog
 import com.m4isper.messagesapp.presentation.security.ChangePinDialog
 import com.m4isper.messagesapp.presentation.settings.components.SettingsChoice
 import com.m4isper.messagesapp.presentation.settings.components.SettingsChoiceSheet
-import com.m4isper.messagesapp.presentation.settings.components.SettingsSearchField
+import com.m4isper.messagesapp.presentation.settings.components.SettingsSearchTopBar
 import com.m4isper.messagesapp.presentation.settings.components.SettingsSections
 import com.m4isper.messagesapp.presentation.widget.MessagesWidgetProvider
 import com.m4isper.messagesapp.ui.adaptive.ReadingColumn
 import com.m4isper.messagesapp.ui.components.ConfirmDialog
+import com.m4isper.messagesapp.ui.components.EmptyState
 import com.m4isper.messagesapp.ui.components.ScreenTopBar
-import com.m4isper.messagesapp.ui.theme.LocalSpacing
+import com.m4isper.messagesapp.ui.theme.BrandIcon
+import com.m4isper.messagesapp.ui.theme.BrandIcons
 import dev.zacsweers.metrox.viewmodel.metroViewModel
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
@@ -92,7 +95,6 @@ fun SettingsScreen(
     viewModel: SettingsViewModel = metroViewModel(),
 ) {
     val context = LocalContext.current
-    val spacing = LocalSpacing.current
     val scope = rememberCoroutineScope()
     val simSoundPickerTitle = stringResource(R.string.chat_sound_pick)
     var showAppLockDialog by remember { mutableStateOf(false) }
@@ -178,7 +180,12 @@ fun SettingsScreen(
     }
     var openSheet by remember { mutableStateOf<SettingsSheet?>(null) }
     var subScreen by rememberSaveable { mutableStateOf<SettingsSubScreen?>(null) }
+    var searchActive by rememberSaveable { mutableStateOf(false) }
     var searchQuery by rememberSaveable { mutableStateOf("") }
+    val closeSearch = {
+        searchActive = false
+        searchQuery = ""
+    }
     val navActions =
         SettingsNavActions(
             onLanguageClicked = onLanguageClicked,
@@ -242,60 +249,71 @@ fun SettingsScreen(
             onBackupNow = { scope.launch { showAutoBackupResult(context, viewModel.runAutoBackupNow()) } },
         )
     BackHandler(enabled = activeSubScreen != null) { subScreen = null }
-    BackHandler(enabled = activeSubScreen == null && searchQuery.isNotEmpty()) { searchQuery = "" }
+    BackHandler(enabled = activeSubScreen == null && searchActive) { closeSearch() }
     Scaffold(
         modifier = modifier.fillMaxSize(),
         topBar = {
-            if (activeSubScreen != null) {
-                ScreenTopBar(
-                    title = stringResource(settingsSubScreenTitleRes(activeSubScreen)),
-                    showBackButton = true,
-                    onBack = { subScreen = null },
-                    backTestTag = "settings_sub_back",
-                )
-            } else {
-                ScreenTopBar(
-                    title = stringResource(R.string.settings_title),
-                    showBackButton = showBackButton,
-                    onBack = onBack,
-                    backTestTag = "settings_back_button",
-                )
+            when {
+                activeSubScreen != null -> {
+                    ScreenTopBar(
+                        title = stringResource(settingsSubScreenTitleRes(activeSubScreen)),
+                        showBackButton = true,
+                        onBack = { subScreen = null },
+                        backTestTag = "settings_sub_back",
+                    )
+                }
+                searchActive -> {
+                    SettingsSearchTopBar(
+                        query = searchQuery,
+                        onQueryChange = { searchQuery = it },
+                        onClose = closeSearch,
+                    )
+                }
+                else -> {
+                    ScreenTopBar(
+                        title = stringResource(R.string.settings_title),
+                        showBackButton = showBackButton,
+                        onBack = onBack,
+                        backTestTag = "settings_back_button",
+                        actions = {
+                            IconButton(
+                                onClick = { searchActive = true },
+                                modifier = Modifier.testTag("settings_search_action"),
+                            ) {
+                                BrandIcon(
+                                    imageVector = BrandIcons.Search,
+                                    contentDescription = stringResource(R.string.settings_search_hint),
+                                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                )
+                            }
+                        },
+                    )
+                }
             }
         },
     ) { innerPadding ->
         // Читаемая колонка: на планшете список настроек центрирован, а не растянут на всю ширину.
         ReadingColumn(modifier = Modifier.padding(innerPadding)) {
-            Column(modifier = Modifier.fillMaxSize()) {
-                if (activeSubScreen == null) {
-                    SettingsSearchField(query = searchQuery, onQueryChange = { searchQuery = it })
-                }
-                Column(modifier = Modifier.weight(1f)) {
-                    if (activeSubScreen != null) {
-                        SettingsSubScreenContent(
-                            subScreen = activeSubScreen,
-                            settings = settings,
-                            viewModel = viewModel,
-                            handlers = subScreenHandlers,
-                        )
-                    } else {
-                        val filteredSections = SettingsSearch.filterSections(mainSections, searchQuery)
-                        if (searchQuery.isNotBlank() && filteredSections.isEmpty()) {
-                            Text(
-                                text = stringResource(R.string.settings_search_empty),
-                                style = MaterialTheme.typography.bodyLarge,
-                                color = MaterialTheme.colorScheme.onSurfaceVariant,
-                                modifier =
-                                    Modifier
-                                        .padding(spacing.m)
-                                        .testTag("settings_search_empty"),
-                            )
-                        } else {
-                            SettingsSections(
-                                sections = filteredSections,
-                                animate = searchQuery.isBlank(),
-                            )
-                        }
-                    }
+            if (activeSubScreen != null) {
+                SettingsSubScreenContent(
+                    subScreen = activeSubScreen,
+                    settings = settings,
+                    viewModel = viewModel,
+                    handlers = subScreenHandlers,
+                )
+            } else {
+                val filteredSections = SettingsSearch.filterSections(mainSections, searchQuery)
+                if (searchQuery.isNotBlank() && filteredSections.isEmpty()) {
+                    EmptyState(
+                        icon = Icons.Filled.SearchOff,
+                        title = stringResource(R.string.settings_search_empty),
+                        modifier = Modifier.testTag("settings_search_empty"),
+                    )
+                } else {
+                    SettingsSections(
+                        sections = filteredSections,
+                        animate = searchQuery.isBlank(),
+                    )
                 }
             }
         }
