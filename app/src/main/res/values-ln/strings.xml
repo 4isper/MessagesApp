@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Bomba SMS na MMS nionso lokola fichier JSON na appareil oyo</string>
     <string name="export_success">Ezali kotindama na mikili mosusu</string>
     <string name="export_failed">Ekokaki kosala exportation te</string>
-    <string name="settings_section_security">Libateli</string>
+    <string name="settings_section_security">Bobateli &amp; bomoi ya moto ye moko</string>
     <string name="settings_app_lock_title">Blocage ya app</string>
     <string name="settings_app_lock_summary">Esengeli PIN mpo na kofungola Messages</string>
     <string name="settings_secure_window_title">Bomba makambo na app switcher</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Minɔkɔ moko te ezwami mpo na “%1$s” .</string>
     <string name="settings_section_notifications">Mayebisi</string>
     <string name="settings_notifications_title">Ba notifications ya message oyo ekoti</string>
-    <string name="settings_notifications_summary">Lakisa mayebisi mpe eyano ya mbangu mpo na SMS ya sika</string>
+    <string name="settings_notifications_summary">Lakisa mayebisi mpe eyano ya mbangu mpo na SMS mpe MMS ya sika</string>
     <string name="settings_notification_channel">Paramètres ya notification ya système</string>
     <string name="settings_notification_channel_summary">Son, vibration na Kotungisa Te</string>
     <string name="settings_section_default_sim">SIM ya liboso</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Bozongisi na esika ya liboso</string>
     <string name="chat_vibration_title">Koningana ya nzoto</string>
     <string name="chat_sound_custom">Son personnalisé</string>
-    <string name="settings_section_storage">Esika ya kobomba biloko</string>
+    <string name="settings_section_storage">Bobombi &amp; kosala sauvegarde</string>
     <string name="settings_retention_title">Bomba ba messages</string>
     <string name="settings_retention_off">Mbula na mbula</string>
     <string name="settings_retention_days">%1$d mikolo</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Histoire ya sauvegarde automatique</string>
     <string name="storage_backup_history_failed">kolonga te</string>
     <string name="storage_backup_history_restore">Kozongisa</string>
-    <string name="settings_section_messages">Ba messages</string>
+    <string name="settings_section_messages">Ba chats &amp; ba messages</string>
     <string name="settings_signature_title">Siniatire</string>
     <string name="settings_signature_summary">Bakisa signature na yo na SMS mpe MMS oyo ezali kobima. Ba réponses automatiques na ba resends etikalaka sans signature.</string>
     <string name="settings_signature_text_title">Mokanda ya sinyatili</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Finá menu oyo ezali na bapɔsɔ misato na coin ya likoló na lobɔkɔ ya mobali mpe poná “Allow restricted paramètres” .</string>
     <string name="permission_restricted_step_confirm">3. Confirmer na PIN to empreinte ya mosapi, zonga sima mpe finá lisusu “Allow”.</string>
     <string name="permission_restricted_note">Eloko “Tiká ba paramètres oyo epekisami” ekobima na menu oyo nsima ya komeka mbala ya liboso kopesa nzela ya kokɔta.</string>
+    <string name="settings_search_hint">Ba paramètres ya koluka</string>
+    <string name="settings_search_empty">Ba paramètres ezwami te</string>
+    <string name="settings_section_rules">Mibeko &amp; ba filtres</string>
+    <string name="settings_section_sim">Ba cartes SIM</string>
+    <string name="settings_notifications_off_hint">Ba notifications oyo ekoti ezali kokangama — bangonga ya kimia mpe makundoli ezali na effet moko te.</string>
+    <string name="settings_app_lock_status_on">On · PIN esengeli pona kofungola Messages</string>
+    <string name="settings_app_lock_status_off">Off · esengaka PIN pona kofungola Messages</string>
+    <string name="settings_auto_backup_folder_hint">Pona liboso dossier ya sauvegarde</string>
+    <string name="settings_licenses_title">Ba licences ya source ouverte</string>
+    <string name="settings_licenses_summary">Apache 2.0 mpe mayebisi ya bato mosusu</string>
+    <string name="settings_auto_backup_interval_title">Fréquence ya sauvegarde</string>
 </resources>

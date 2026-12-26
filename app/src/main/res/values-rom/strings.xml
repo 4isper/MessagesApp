@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Garav sa e SMS thaj MMS sar JSON lil pe akava aparato</string>
     <string name="export_success">Exportirime</string>
     <string name="export_failed">Nashti te exportirinel pes</string>
-    <string name="settings_section_security">Sekuritèta</string>
+    <string name="settings_section_security">Sekuritato thaj privatnipe</string>
     <string name="settings_app_lock_title">Phandipe e aplikacienqo</string>
     <string name="settings_app_lock_summary">Trubul jekh PIN te putres e mesaźură</string>
     <string name="settings_secure_window_title">Garav o sasto ano app switcher</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Na arakhline chib vash “%1$s”</string>
     <string name="settings_section_notifications">Notifikàcie</string>
     <string name="settings_notifications_title">Notifikàcie pal-e mesaźură save aven</string>
-    <string name="settings_notifications_summary">Sikaven notifikacie thaj sigo atùnćipen vaś neve SMS</string>
+    <string name="settings_notifications_summary">Sikaven notifikacie thaj sigo atùnćipen vaś neve SMS thaj MMS</string>
     <string name="settings_notification_channel">Paramètrură pal-i notifikàcia e sistemosqi</string>
     <string name="settings_notification_channel_summary">Zvuko, vibracia thaj Na ćhiven</string>
     <string name="settings_section_default_sim">SIM standardo</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Reset ko standardo</string>
     <string name="chat_vibration_title">Vibracia</string>
     <string name="chat_sound_custom">Zvuko personalizirime</string>
-    <string name="settings_section_storage">Depòzito</string>
+    <string name="settings_section_storage">Arakhipnasqo thaj backup</string>
     <string name="settings_retention_title">Te garaven e mesaźură</string>
     <string name="settings_retention_off">Etèrno</string>
     <string name="settings_retention_days">%1$d divesa</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Historia pal-o auto-backup</string>
     <string name="storage_backup_history_failed">n-aśtisardăs</string>
     <string name="storage_backup_history_restore">Laćharel</string>
-    <string name="settings_section_messages">Mesaźură</string>
+    <string name="settings_section_messages">Chatura thaj mesaźură</string>
     <string name="settings_signature_title">Telalxramosaripen</string>
     <string name="settings_signature_summary">Thov tiri signatura ko SMS thaj MMS so ikljon. Le auto-respònse thaj le bićhalde pale ačhen bi-xramosarde.</string>
     <string name="settings_signature_text_title">Teksto e xramosaripnasko</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Thov o trin-punktosqo menu anθ-o upreder-ćaćutno rig thaj alosar “Mukh e restriktirime paramètrură”</string>
     <string name="permission_restricted_step_confirm">3. Konfirmisaren e PIN-eça vaj e śereça, źan palpale thaj thoven pale “Allow”</string>
     <string name="permission_restricted_note">O artiklo “Mukh restrikciake paramètrură” sikavel pes anθ-o kadava menu palal o angluno zumavipen te mukhes o akceso.</string>
+    <string name="settings_search_hint">Roden paramètrură</string>
+    <string name="settings_search_empty">Na arakhline paramètrură</string>
+    <string name="settings_section_rules">Regule thaj filtre</string>
+    <string name="settings_section_sim">SIM karte</string>
+    <string name="settings_notifications_off_hint">E notifikàcie save aven si phanle — e ćàsurǎ ćuće thaj e xramosarimata na si len efekto.</string>
+    <string name="settings_app_lock_status_on">Pe · PIN trubul te putarel pes e mesaźură</string>
+    <string name="settings_app_lock_status_off">Off · trubul jekh PIN te putres e mesaźură</string>
+    <string name="settings_auto_backup_folder_hint">Alosar anglal jekh backup folder</string>
+    <string name="settings_licenses_title">Licencie putarde źanglimaske</string>
+    <string name="settings_licenses_summary">Apache 2.0 thaj notifikacie katar trinto rig</string>
+    <string name="settings_auto_backup_interval_title">Frekvenca e rezervàciaqi</string>
 </resources>

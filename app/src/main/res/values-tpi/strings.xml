@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Sevim olgeta SMS na MMS olsem wanpela JSON fail long dispela divais</string>
     <string name="export_success">Ol i salim i go aut</string>
     <string name="export_failed">No inap long salim i go aut</string>
-    <string name="settings_section_security">Sekuriti</string>
+    <string name="settings_section_security">Sekuriti na praivesi</string>
     <string name="settings_app_lock_title">Ap lok</string>
     <string name="settings_app_lock_summary">Yu mas gat wanpela PIN long opim ol toksave</string>
     <string name="settings_secure_window_title">Haitim ol samting insait long ap switsa</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Nogat tokples i stap long \"%1$s\"</string>
     <string name="settings_section_notifications">Ol toksave</string>
     <string name="settings_notifications_title">Ol toksave i kam insait</string>
-    <string name="settings_notifications_summary">Soim ol toksave na kwik bekim bilong nupela SMS</string>
+    <string name="settings_notifications_summary">Soim ol toksave na kwik bekim bilong ol nupela SMS na MMS</string>
     <string name="settings_notification_channel">Ol seting bilong sistem notifikesen</string>
     <string name="settings_notification_channel_summary">Nois, guria na Noken Bagarapim</string>
     <string name="settings_section_default_sim">Difolt SIM</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Resetim i go long difolt</string>
     <string name="chat_vibration_title">Vaibresen</string>
     <string name="chat_sound_custom">Kastom krai</string>
-    <string name="settings_section_storage">Ples bilong putim samting</string>
+    <string name="settings_section_storage">Stoa &amp; bekap</string>
     <string name="settings_retention_title">Holim ol toksave</string>
     <string name="settings_retention_off">Oltaim oltaim</string>
     <string name="settings_retention_days">%1$d de</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Histri bilong oto-bekap</string>
     <string name="storage_backup_history_failed">i no mekim</string>
     <string name="storage_backup_history_restore">Stretim bek gen</string>
-    <string name="settings_section_messages">Ol toksave</string>
+    <string name="settings_section_messages">Ol toktok na ol toksave</string>
     <string name="settings_signature_title">Siknesa</string>
     <string name="settings_signature_summary">Putim sain bilong yu long ol SMS na MMS i go aut. Ol oto-bekim na salim gen i no gat sain.</string>
     <string name="settings_signature_text_title">Teks bilong sainim</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Taitim tripela dot menu long kona antap long rait sait na makim \"Larim ol seting we i tambu\"</string>
     <string name="permission_restricted_step_confirm">3. Konfemim wantaim PIN o fingaprint, go bek na paitim \"Larim\" gen</string>
     <string name="permission_restricted_note">Dispela samting \"Larim ol seting we i tambu\" i kamap long dispela menu bihain long namba wan taim yu traim long larim ol i go insait.</string>
+    <string name="settings_search_hint">Ol seting bilong painim</string>
+    <string name="settings_search_empty">Nogat seting i stap</string>
+    <string name="settings_section_rules">Ol rul na ol filta</string>
+    <string name="settings_section_sim">ol SIM kat</string>
+    <string name="settings_notifications_off_hint">Ol toksave i kam insait i no wok — ol aua bilong stap isi na ol toksave i no gat wok.</string>
+    <string name="settings_app_lock_status_on">On · PIN i mas stap bilong opim ol toksave</string>
+    <string name="settings_app_lock_status_off">Off · nidim wanpela PIN long opim ol mesej</string>
+    <string name="settings_auto_backup_folder_hint">Yu mas makim wanpela bekap folda pastaim</string>
+    <string name="settings_licenses_title">Open sos laisens</string>
+    <string name="settings_licenses_summary">Apache 2.0 na ol toksave bilong ol narapela lain</string>
+    <string name="settings_auto_backup_interval_title">Bekap frikwensi</string>
 </resources>

@@ -115,7 +115,7 @@
     <string name="settings_export_summary">ཡོ་ཆས་འདིའི་སྟེང་དུ་SMSདང་MMSཚང་མ་JSONཡིག་ཆ་ལྟར་ཉར་ཚགས་བྱས།</string>
     <string name="export_success">ཕྱིར་གཏོང་བྱས།</string>
     <string name="export_failed">ཕྱིར་གཏོང་བྱེད་མ་ཐུབ།</string>
-    <string name="settings_section_security">ཉེན་སྲུང</string>
+    <string name="settings_section_security">བདེ་འཇགས་དང་གསང་བ།</string>
     <string name="settings_app_lock_title">མཉེན་ཆས་ལྡེ་མིག</string>
     <string name="settings_app_lock_summary">འཕྲིན་ཡིག་ཁ་ཕྱེ་བར་PINདགོས་པ།</string>
     <string name="settings_secure_window_title">མཉེན་ཆས་བརྗེ་སྒྱུར་ནང་ནང་དོན་སྦས།</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">“%1$s” ལ་སྐད་ཡིག་གཅིག་ཀྱང་མ་རྙེད།</string>
     <string name="settings_section_notifications">བརྡ་ཐོ།</string>
     <string name="settings_notifications_title">འཕྲིན་ཡིག་འབྱོར་བའི་བརྡ་ཐོ།</string>
-    <string name="settings_notifications_summary">འཕྲིན་ཐུང་གསར་པར་བརྡ་ཐོ་དང་མྱུར་ལན་སྟོན།</string>
+    <string name="settings_notifications_summary">འཕྲིན་ཐུང་དང་སྐད་འཕྲིན་གསར་པ་ལ་བརྡ་ཐོ་སྟོན་པ་དང་མགྱོགས་མྱུར་ལན་འདེབས་བྱེད།</string>
     <string name="settings_notification_channel">མ་ལག་བརྡ་ཁྱབ་སྒྲིག་བཀོད།</string>
     <string name="settings_notification_channel_summary">སྒྲ་དང་འགུལ་སྐྱོད་དང་བར་ཆད་མི་གཏོང་།</string>
     <string name="settings_section_default_sim">སྔོན་སྒྲིག་སིམ།</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">སྔོན་སྒྲིག་ལ་སླར་སྒྲིག་བྱེད་པ།</string>
     <string name="chat_vibration_title">འདར་འདོམ།</string>
     <string name="chat_sound_custom">སྒྲིག་སྲོལ་གྱི་སྒྲ།</string>
-    <string name="settings_section_storage">ཤོང་ཚད</string>
+    <string name="settings_section_storage">གསོག་འཇོག་དང་རྒྱབ་སྣོན།</string>
     <string name="settings_retention_title">འཕྲིན་ཡིག་ཉར་ཚགས་བྱེད་པ།</string>
     <string name="settings_retention_off">ནམ་ཡང</string>
     <string name="settings_retention_days">%1$d ཉིན།</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">རང་འགུལ་རྒྱབ་ལྗོངས་ལོ་རྒྱུས།</string>
     <string name="storage_backup_history_failed">མ་བྱུང་བ</string>
     <string name="storage_backup_history_restore">བསྐྱར་གསོ</string>
-    <string name="settings_section_messages">བརྡ་འཕྲིན།</string>
+    <string name="settings_section_messages">གླེང་མོལ་དང་འཕྲིན་ཐུང་།</string>
     <string name="settings_signature_title">མིང་རྟགས</string>
     <string name="settings_signature_summary">ཁྱེད་རང་གི་མིང་རྟགས་དེ་ཕྱིར་འགྲོ་བའི་SMSདང་MMSལ་ཁ་སྣོན་བྱེད་དགོས། རང་འགུལ་ལན་འདེབས་དང་བསྐྱར་གཏོང་མིང་རྟགས་མེད་པར་བསྡད་ཡོད།</string>
     <string name="settings_signature_text_title">མིང་རྟགས་ཡི་གེ།</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. གཡས་ཕྱོགས་ཀྱི་སྟེང་ཟུར་གྱི་ཚག་གསུམ་གྱི་རེའུ་མིག་ལ་རྡེབ་ནས་ “ཚད་བཀག་ཅན་གྱི་སྒྲིག་བཀོད་ཆོག་མཆན་སྤྲོད་པ” འདེམས།</string>
     <string name="permission_restricted_step_confirm">3. PIN ཡང་ན་མཛུབ་མོའི་པར་རིས་བཀོལ་ནས་གཏན་འཁེལ་བྱས་ནས་ཕྱིར་ལོག་ནས་“ཆོག་མཆན་”ལ་ཡང་བསྐྱར་རྡེབ་དགོས།</string>
     <string name="permission_restricted_note">འཛུལ་སྤྱོད་ཆོག་པའི་ཚོད་ལྟ་ཐོག་མ་བྱས་རྗེས་དཀར་ཆག་འདིའི་ནང་“ཚད་བཀག་ཅན་གྱི་སྒྲིག་བཀོད་ཆོག་མཆན་སྤྲོད་”ཞེས་པའི་རྣམ་གྲངས་དེ་མངོན་ཡོད།</string>
+    <string name="settings_search_hint">འཚོལ་བཤེར་སྒྲིག་སྟངས།</string>
+    <string name="settings_search_empty">སྒྲིག་སྟངས་རྙེད་མ་སོང་།</string>
+    <string name="settings_section_rules">ཁྲིམས་ལུགས་དང་ཚགས་རླུང་།</string>
+    <string name="settings_section_sim">སིམ་བྱང་།</string>
+    <string name="settings_notifications_off_hint">ནང་དུ་འོང་བའི་བརྡ་ཐོ་དེ་ཚོ་ཁ་བརྒྱབ་ཡོད། ཆུ་ཚོད་ཁུ་སིམ་པོ་དང་དྲན་སྐུལ་ལ་ནུས་པ་གང་ཡང་མེད།</string>
+    <string name="settings_app_lock_status_on">ཁ་ཕྱེ། · འཕྲིན་ཡིག་ཁ་ཕྱེ་བར་PINདགོས།</string>
+    <string name="settings_app_lock_status_off">ཁ་བསྡམས། · འཕྲིན་ཡིག་ཁ་ཕྱེ་བར་PINདགོས།</string>
+    <string name="settings_auto_backup_folder_hint">དང་པོ་རྒྱབ་ལྗོངས་སྣོད་ཅིག་འདེམས།</string>
+    <string name="settings_licenses_title">ཁ་ཕྱེ་བའི་ཐོན་ཁུངས་ཆོག་མཆན།</string>
+    <string name="settings_licenses_summary">Apache 2.0 དང་ཕྱོགས་གསུམ་པའི་བརྡ་ཐོ།</string>
+    <string name="settings_auto_backup_interval_title">རྒྱབ་ལྗོངས་ཀྱི་བསྐྱར་ཟློས།</string>
 </resources>

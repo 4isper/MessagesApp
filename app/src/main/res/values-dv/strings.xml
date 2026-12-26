@@ -115,7 +115,7 @@
     <string name="settings_export_summary">މި ޑިވައިސްގައި ހުރިހާ އެސްއެމްއެސް އާއި އެމްއެމްއެސް ޖޭއެސްއޯއެން ފައިލެއްގެ ގޮތުގައި ސޭވް ކުރާށެވެ</string>
     <string name="export_success">އެކްސްޕޯޓްކޮށްފައި</string>
     <string name="export_failed">އެކްސްޕޯޓް ނުކުރެވުނެވެ</string>
-    <string name="settings_section_security">ރައްކާތެރިކަން</string>
+    <string name="settings_section_security">ސެކިއުރިޓީ އެންޑް ޕްރައިވެސީ</string>
     <string name="settings_app_lock_title">އެޕް ލޮކް ކުރުން</string>
     <string name="settings_app_lock_summary">މެސެޖްތައް ހުޅުވުމަށް ޕިން އެއް ބޭނުންވެއެވެ</string>
     <string name="settings_secure_window_title">އެޕް ސްވިޗަރ ގައި ކޮންޓެންޓް ފޮރުވުން</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">“%1$s” އަށް އެއްވެސް ބަހެއް ނުފެނެއެވެ.</string>
     <string name="settings_section_notifications">ނޮޓިފިކޭޝަންތައް</string>
     <string name="settings_notifications_title">އަންނަ މެސެޖް ނޮޓިފިކޭޝަންތަކެވެ</string>
-    <string name="settings_notifications_summary">އާ އެސްއެމްއެސް އަށް ނޮޓިފިކޭޝަންތައް ދެއްކުމާއި އަވަސް ޖަވާބު ދިނުން</string>
+    <string name="settings_notifications_summary">އާ އެސްއެމްއެސް އާއި އެމްއެމްއެސް އަށް ނޮޓިފިކޭޝަންތައް ދެއްކުމާއި އަވަސް ޖަވާބު ދިނުން</string>
     <string name="settings_notification_channel">ސިސްޓަމް ނޮޓިފިކޭޝަން ސެޓިންގސް</string>
     <string name="settings_notification_channel_summary">އަޑު، ވައިބަރޭޝަން އަދި ޑޯ ނޮޓް ޑިސްޓަރބް އެވެ</string>
     <string name="settings_section_default_sim">ޑިފޯލްޓް ސިމް</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">ޑިފޯލްޓް އަށް ރީސެޓް ކުރާށެވެ</string>
     <string name="chat_vibration_title">ވައިބަރޭޝަން</string>
     <string name="chat_sound_custom">ކަސްޓަމް ސައުންޑް</string>
-    <string name="settings_section_storage">ތަކެތި ރައްކާކުރާތަން</string>
+    <string name="settings_section_storage">ސްޓޯރޭޖް އެންޑް ބެކަޕް</string>
     <string name="settings_retention_title">މެސެޖުތައް ބެހެއްޓުން</string>
     <string name="settings_retention_off">އަބަދަށް</string>
     <string name="settings_retention_days">%1$d ދުވަސްތަކެވެ</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">އޮޓޯ ބެކަޕް ހީސްޓްރީ</string>
     <string name="storage_backup_history_failed">ފެއިލްވުން</string>
     <string name="storage_backup_history_restore">ރީސްޓޯރ</string>
-    <string name="settings_section_messages">މެސެޖުތައް</string>
+    <string name="settings_section_messages">ޗެޓްސް &amp; މެސެޖުތައް</string>
     <string name="settings_signature_title">ސޮއި</string>
     <string name="settings_signature_summary">އައުޓްގޯއިން އެސްއެމްއެސް އަދި އެމްއެމްއެސް އަށް ސޮއި އިތުރުކުރުން. އޮޓޯ ރިޕްލައިސް އާއި ރީސެންޑްސް ސޮއި ނުކޮށް ހުރެއެވެ.</string>
     <string name="settings_signature_text_title">ސޮއި ލިޔުން</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. މަތީ ކަނާތްފަރާތުގައިވާ ތިން ޑޮޓް މެނޫއަށް ފިތާލުމަށްފަހު “Allow restricted settings” ހޮވާށެވެ.</string>
     <string name="permission_restricted_step_confirm">3. ޕިން ނުވަތަ ފިންގަރޕްރިންޓުން ކޮންފަރމްކޮށް، އެނބުރި ގޮސް އަނެއްކާވެސް “އެލޯ” އަށް ފިތާލާށެވެ</string>
     <string name="permission_restricted_note">މި މެނޫއިން “އެލޯ ރެސްޓްރިކްޓެޑް ސެޓިންގސް” އައިޓަމް ފެންނާނީ އެކްސެސް އަށް ހުއްދަ ދިނުމަށް ފުރަތަމަ މަސައްކަތް ކުރުމުންނެވެ.</string>
+    <string name="settings_search_hint">ސަރޗް ސެޓިންގސް</string>
+    <string name="settings_search_empty">ސެޓިންގްސްއެއް ނުފެނެއެވެ</string>
+    <string name="settings_section_rules">ގަވާއިދުތަކާއި ފިލްޓަރުތައް</string>
+    <string name="settings_section_sim">ސިމް ކާޑުތަކެވެ</string>
+    <string name="settings_notifications_off_hint">އަންނަ ނޮޓިފިކޭޝަންތައް އޮފް — ހަމަހިމޭން ގަޑިތަކާއި ހަނދާންކޮށްދިނުމުގެ އެއްވެސް އަސަރެއް ނުކުރެއެވެ.</string>
+    <string name="settings_app_lock_status_on">އޮން · މެސެޖްތައް ހުޅުވުމަށް ޕިން ބޭނުންވެއެވެ</string>
+    <string name="settings_app_lock_status_off">އޮފް · މެސެޖްތައް ހުޅުވުމަށް ޕިން އެއް ބޭނުންވެއެވެ</string>
+    <string name="settings_auto_backup_folder_hint">ފުރަތަމަ ބެކަޕް ފޯލްޑަރެއް ހޮވާށެވެ</string>
+    <string name="settings_licenses_title">އޮޕަން ސޯސް ލައިސަންސް</string>
+    <string name="settings_licenses_summary">އަޕޭޗީ 2.0 އަދި ތިންވަނަ ފަރާތެއްގެ ނޯޓިސްތަކެވެ</string>
+    <string name="settings_auto_backup_interval_title">ބެކަޕް ފްރީކުއެންސީ</string>
 </resources>

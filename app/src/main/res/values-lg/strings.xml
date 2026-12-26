@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Teeka SMS ne MMS zonna nga fayiro ya JSON ku kyuma kino</string>
     <string name="export_success">Ebifulumizibwa ebweru w’eggwanga</string>
     <string name="export_failed">Teyasobodde kufulumya bweru</string>
-    <string name="settings_section_security">Obukuumi</string>
+    <string name="settings_section_security">Obukuumi &amp; eby\'ekyama</string>
     <string name="settings_app_lock_title">App lock</string>
     <string name="settings_app_lock_summary">Weetaaga PIN okuggulawo Obubaka</string>
     <string name="settings_secure_window_title">Kweka ebirimu mu app switcher</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Tewali nnimi zizuuliddwa ku “%1$s”</string>
     <string name="settings_section_notifications">Ebimanyisibwa</string>
     <string name="settings_notifications_title">Okumanyisibwa obubaka obuyingira</string>
-    <string name="settings_notifications_summary">Laga okumanyisibwa n\'okuddamu amangu ku SMS empya</string>
+    <string name="settings_notifications_summary">Laga okumanyisibwa n\'okuddamu amangu ku SMS ne MMS empya</string>
     <string name="settings_notification_channel">Enteekateeka z’okumanyisa enkola</string>
     <string name="settings_notification_channel_summary">Amaloboozi, okukankana ne Totaataaganya</string>
     <string name="settings_section_default_sim">SIM eya bulijjo</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Ddamu okuteekebwa ku default</string>
     <string name="chat_vibration_title">Okukankana</string>
     <string name="chat_sound_custom">Eddoboozi erya custom</string>
-    <string name="settings_section_storage">Okutereka</string>
+    <string name="settings_section_storage">Okutereka &amp; okutereka</string>
     <string name="settings_retention_title">Kuuma obubaka</string>
     <string name="settings_retention_off">Lubeerera</string>
     <string name="settings_retention_days">%1$d ennaku</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Ebyafaayo bya auto-backup</string>
     <string name="storage_backup_history_failed">okugwa</string>
     <string name="storage_backup_history_restore">Okuwona</string>
-    <string name="settings_section_messages">Obubaka</string>
+    <string name="settings_section_messages">Chats &amp; obubaka</string>
     <string name="settings_signature_title">Okutekako omukono</string>
     <string name="settings_signature_summary">Yongera omukono gwo ku SMS ne MMS ezifuluma. Auto-replies ne resends zisigala nga tezirina mukono.</string>
     <string name="settings_signature_text_title">Ebiwandiiko eby’omukono</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Koona ku menu eriko ennyiriri ssatu mu nsonda eya waggulu ku ddyo n’olonda “Allow restricted settings” .</string>
     <string name="permission_restricted_step_confirm">3. Kakasa ne PIN oba fingerprint, ddayo oddemu onyige ku “Allow”.</string>
     <string name="permission_restricted_note">Ekintu “Allow restricted settings” kirabika mu menu eno oluvannyuma lw’okugezaako okusooka okukkiriza okuyingira.</string>
+    <string name="settings_search_hint">Enteekateeka z’okunoonya</string>
+    <string name="settings_search_empty">Tewali nteekateeka yonna ezuuliddwa</string>
+    <string name="settings_section_rules">Amateeka &amp; ebisengejja</string>
+    <string name="settings_section_sim">SIM cards</string>
+    <string name="settings_notifications_off_hint">Okumanyisibwa okuyingira kuzikidde — essaawa ezisirise n’okujjukiza tebirina kye bikola.</string>
+    <string name="settings_app_lock_status_on">On · PIN yeetaagibwa okuggulawo Messages</string>
+    <string name="settings_app_lock_status_off">Off · kyetaagisa PIN okuggulawo Messages</string>
+    <string name="settings_auto_backup_folder_hint">Sooka olonde folda ya backup</string>
+    <string name="settings_licenses_title">Layisinsi z’ensibuko enzigule</string>
+    <string name="settings_licenses_summary">Apache 2.0 n’ebirango by’abantu ab’okusatu</string>
+    <string name="settings_auto_backup_interval_title">Frequency ya backup</string>
 </resources>

@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Ruani të gjitha SMS dhe MMS si skedar JSON në këtë pajisje</string>
     <string name="export_success">Eksportohet</string>
     <string name="export_failed">Nuk mund të eksportohej</string>
-    <string name="settings_section_security">Siguria</string>
+    <string name="settings_section_security">Siguria dhe privatësia</string>
     <string name="settings_app_lock_title">Kyçja e aplikacionit</string>
     <string name="settings_app_lock_summary">Kërkoni një PIN për të hapur Mesazhet</string>
     <string name="settings_secure_window_title">Fshih përmbajtjen në ndërruesin e aplikacioneve</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Nuk u gjet asnjë gjuhë për \"%1$s\"</string>
     <string name="settings_section_notifications">Njoftimet</string>
     <string name="settings_notifications_title">Njoftimet e mesazheve hyrëse</string>
-    <string name="settings_notifications_summary">Shfaq njoftimet dhe përgjigje të shpejtë për SMS të reja</string>
+    <string name="settings_notifications_summary">Shfaq njoftimet dhe përgjigje të shpejtë për SMS dhe MMS të reja</string>
     <string name="settings_notification_channel">Cilësimet e njoftimit të sistemit</string>
     <string name="settings_notification_channel_summary">Tingull, dridhje dhe Mos shqetëso</string>
     <string name="settings_section_default_sim">SIM i parazgjedhur</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Rivendos në parazgjedhje</string>
     <string name="chat_vibration_title">Dridhja</string>
     <string name="chat_sound_custom">Tingull i personalizuar</string>
-    <string name="settings_section_storage">Magazinimi</string>
+    <string name="settings_section_storage">Hapësirë ​​ruajtëse dhe rezervë</string>
     <string name="settings_retention_title">Mbani mesazhe</string>
     <string name="settings_retention_off">Përgjithmonë</string>
     <string name="settings_retention_days">%1$d ditë</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Historia e rezervimit automatik</string>
     <string name="storage_backup_history_failed">dështoi</string>
     <string name="storage_backup_history_restore">Rivendos</string>
-    <string name="settings_section_messages">Mesazhet</string>
+    <string name="settings_section_messages">Biseda dhe mesazhe</string>
     <string name="settings_signature_title">Nënshkrimi</string>
     <string name="settings_signature_summary">Shtoni nënshkrimin tuaj në SMS dhe MMS në dalje. Përgjigjet automatike dhe ridërgimet mbeten të panënshkruara.</string>
     <string name="settings_signature_text_title">Teksti i nënshkrimit</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Prekni menunë me tre pika në këndin e sipërm djathtas dhe zgjidhni \"Lejo cilësimet e kufizuara\"</string>
     <string name="permission_restricted_step_confirm">3. Konfirmoni me PIN ose gjurmë gishtash, kthehuni prapa dhe trokitni sërish \"Lejo\".</string>
     <string name="permission_restricted_note">Artikulli \"Lejo cilësimet e kufizuara\" shfaqet në këtë meny pas përpjekjes së parë për të lejuar aksesin.</string>
+    <string name="settings_search_hint">Cilësimet e kërkimit</string>
+    <string name="settings_search_empty">Nuk u gjet asnjë cilësim</string>
+    <string name="settings_section_rules">Rregullat dhe filtrat</string>
+    <string name="settings_section_sim">kartat SIM</string>
+    <string name="settings_notifications_off_hint">Njoftimet hyrëse janë joaktive - orët e qeta dhe përkujtuesit nuk kanë efekt.</string>
+    <string name="settings_app_lock_status_on">Aktiv · Kërkohet PIN për të hapur Mesazhet</string>
+    <string name="settings_app_lock_status_off">Joaktiv · kërkon një PIN për të hapur Mesazhet</string>
+    <string name="settings_auto_backup_folder_hint">Së pari zgjidhni një dosje rezervë</string>
+    <string name="settings_licenses_title">Licencat me burim të hapur</string>
+    <string name="settings_licenses_summary">Apache 2.0 dhe njoftime të palëve të treta</string>
+    <string name="settings_auto_backup_interval_title">Frekuenca rezervë</string>
 </resources>

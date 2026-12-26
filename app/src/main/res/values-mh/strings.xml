@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Kōjparok ao SMS im MMS einwot juon JSON file ilo device in</string>
     <string name="export_success">Kar jilkintok</string>
     <string name="export_failed">Ejjab maroñ in jilkinlok</string>
-    <string name="settings_section_security">Kejbarok</string>
+    <string name="settings_section_security">Kōjparok im kōjparok</string>
     <string name="settings_app_lock_title">App lock</string>
     <string name="settings_app_lock_summary">Aikuj juon PIN ñan kōpellok ennaan ko</string>
     <string name="settings_secure_window_title">Tile men ko ilo app switcher</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Ejelok kajin ko rar walok ñan “%1$s”</string>
     <string name="settings_section_notifications">Kōjjeḷā ko</string>
     <string name="settings_notifications_title">Melele ko rej itok</string>
-    <string name="settings_notifications_summary">Kwalok melele ko im uwaak ko mõkaj ñan SMS ko rekãl</string>
+    <string name="settings_notifications_summary">Kwalok melele ko im uwaak ko mõkaj ñan SMS im MMS ko rekãl</string>
     <string name="settings_notification_channel">Kōllaajrak in kōjjelā ko an system eo</string>
     <string name="settings_notification_channel_summary">Ainikien, mōkaj im jab kōmman jorrāān</string>
     <string name="settings_section_default_sim">SIM eo emōj an jerbal</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Bar jeblak ñan joñan eo mokta</string>
     <string name="chat_vibration_title">Vibration</string>
     <string name="chat_sound_custom">Ainikien eo ekkar</string>
-    <string name="settings_section_storage">Kakwōn</string>
+    <string name="settings_section_storage">Kōjparok im kōjparok</string>
     <string name="settings_retention_title">Kōjparok ennaan ko</string>
     <string name="settings_retention_off">Ñan indeo</string>
     <string name="settings_retention_days">%1$d raan ko</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Bwebwenato in auto-backup</string>
     <string name="storage_backup_history_failed">emōj likjab</string>
     <string name="storage_backup_history_restore">Bar kakajur</string>
-    <string name="settings_section_messages">Ennaan ko</string>
+    <string name="settings_section_messages">Chat ko im ennaan ko</string>
     <string name="settings_signature_title">Jain in etan</string>
     <string name="settings_signature_summary">Kobaik signature eo am ñan SMS im MMS ko rej diwōjtok. Uwaak ko im bar jilkintok ko rejjab sign.</string>
     <string name="settings_signature_text_title">Text in signature</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Kōtlok jilu-dot menu eo ilo kona eo ilōñ-anbijmaroñ im kãlet “Allow restricted settings”</string>
     <string name="permission_restricted_step_confirm">3. Kamool kin PIN ak fingerprint, jeblak im bar jibwe “Allow”</string>
     <string name="permission_restricted_note">Men eo “Kōtlok bwe en wor joñan ko” ej walok ilo menu in elikin am kar kajeoñ in kōtlok deloñ.</string>
+    <string name="settings_search_hint">Pukot jikin ko</string>
+    <string name="settings_search_empty">Ejelok setting ko rar walok</string>
+    <string name="settings_section_rules">Kien ko im menin kalikar ko</string>
+    <string name="settings_section_sim">SIM card ko</string>
+    <string name="settings_notifications_off_hint">Kōjjeļā ko rej itok rejjab jerbal — awa ko rejimwe im kakeememej ko rejjab jerbal.</string>
+    <string name="settings_app_lock_status_on">On · PIN ej aikuj in kōmman bwe en maroñ in bellok Messages ko</string>
+    <string name="settings_app_lock_status_off">Jab · aikuj juon PIN ñan kōpellok ennaan ko</string>
+    <string name="settings_auto_backup_folder_hint">Kālet juon jikin kōjparok mokta</string>
+    <string name="settings_licenses_title">Open source license ko</string>
+    <string name="settings_licenses_summary">Apache 2.0 im melele ko jen ro jet</string>
+    <string name="settings_auto_backup_interval_title">Backup frequency</string>
 </resources>

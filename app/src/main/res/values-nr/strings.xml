@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Londoloza woke ama-SMS nama-MMS njengefayela le-JSON kuledivayisi</string>
     <string name="export_success">Ithunyelwe ngaphandle</string>
     <string name="export_failed">Angeze yakghona ukuthumela ngaphandle</string>
-    <string name="settings_section_security">Ivikeleko</string>
+    <string name="settings_section_security">Ukuvikeleka nobumfihlo</string>
     <string name="settings_app_lock_title">Ukukhiya kwe-app</string>
     <string name="settings_app_lock_summary">Ufuna i-PIN ukuvula imilayezo</string>
     <string name="settings_secure_window_title">Fihla okuqukethwe ku-app switcher</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Akukho limi elitholakeleko le-“%1$s”</string>
     <string name="settings_section_notifications">Izaziso</string>
     <string name="settings_notifications_title">Izaziso zemilayezo engenako</string>
-    <string name="settings_notifications_summary">Tjengisa izaziso kanye nokuphendula okurhabako kwe-SMS etja</string>
+    <string name="settings_notifications_summary">Tjengisa izaziso nokuphendula okurhabako kwe-SMS ne-MMS etja</string>
     <string name="settings_notification_channel">Amasethingi wesaziso sesistimu</string>
     <string name="settings_notification_channel_summary">Itjhada, ukudlidliza kanye nokuthi Ungaphazamisi</string>
     <string name="settings_section_default_sim">I-SIM ejwayelekileko</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Setha kabutjha ukuya kokuzenzakalelayo</string>
     <string name="chat_vibration_title">Ukudlidliza</string>
     <string name="chat_sound_custom">Itjhada elenziwe ngokwezifiso</string>
-    <string name="settings_section_storage">Indawo yokubeka</string>
+    <string name="settings_section_storage">Isitoreji nokusekela</string>
     <string name="settings_retention_title">Gcina imilayezo</string>
     <string name="settings_retention_off">Kwanaphakade</string>
     <string name="settings_retention_days">%1$d amalanga</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Umlando wokusekela ngokuzenzakalelako</string>
     <string name="storage_backup_history_failed">bhalelwe</string>
     <string name="storage_backup_history_restore">Buyisela esigeni</string>
-    <string name="settings_section_messages">Imilayezo</string>
+    <string name="settings_section_messages">Iingcoco nemilayezo</string>
     <string name="settings_signature_title">Umtlikitlo</string>
     <string name="settings_signature_summary">Faka isiginetjha yakho kuma-SMS nama-MMS aphumako. Ukuphendula ngokuzenzakalelako nokuthunyelwa kabutjha kuhlala kungakatlikitlwa.</string>
     <string name="settings_signature_text_title">Umtlolo otlikitliweko</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Thepha imenyu yamachashaza amathathu ekhoneni eliphezulu kwesokudla bese ukhetha \"Vumela amasethingi avinjelweko\"</string>
     <string name="permission_restricted_step_confirm">3. Qinisekisa nge-PIN nofana ngeminwe, buyela emuva bese uthepha \"Vumela\" godu</string>
     <string name="permission_restricted_note">Into ethi \"Vumela amasethingi avinjelweko\" ivela kulemenyu ngemva komzamo wokuthoma wokuvumela ukufinyelela.</string>
+    <string name="settings_search_hint">Ukusesha amasethingi</string>
+    <string name="settings_search_empty">Akukatholwa amasethingi</string>
+    <string name="settings_section_rules">Imithetho namasefo</string>
+    <string name="settings_section_sim">ama-SIM khadi</string>
+    <string name="settings_notifications_off_hint">Izaziso ezingenako azivaliwe — ama-awa wokuthula nezikhumbuzo azinamthelela.</string>
+    <string name="settings_app_lock_status_on">Ivuliwe · I-PIN iyatlhogeka ukuvula imilayezo</string>
+    <string name="settings_app_lock_status_off">Vala · udinga i-PIN ukuvula imilayezo</string>
+    <string name="settings_auto_backup_folder_hint">Khetha ifolda yokusekela kokuthoma</string>
+    <string name="settings_licenses_title">Amalayisense womthombo ovulekileko</string>
+    <string name="settings_licenses_summary">I-Apache 2.0 kanye nezaziso zabantu besithathu</string>
+    <string name="settings_auto_backup_interval_title">Imvamisa yokusekela</string>
 </resources>

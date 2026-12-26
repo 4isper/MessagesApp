@@ -115,7 +115,7 @@
     <string name="settings_export_summary">prezerv tou SMS ek MMS koman en dosye JSON lo sa laparey</string>
     <string name="export_success">eksporte</string>
     <string name="export_failed">pa ti kapab eksporte</string>
-    <string name="settings_section_security">Sekirite</string>
+    <string name="settings_section_security">sekirite ek lavi prive</string>
     <string name="settings_app_lock_title">lock app</string>
     <string name="settings_app_lock_summary">bezwen en PIN pou ouver bann mesaz</string>
     <string name="settings_secure_window_title">kasyet konteni dan app switcher</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">napa langaz ki\'n ganny trouve pour “%1$s”</string>
     <string name="settings_section_notifications">Notifikasyon</string>
     <string name="settings_notifications_title">notifikasyon mesaz ki pe antre</string>
-    <string name="settings_notifications_summary">montre notifikasyon e larepons rapid pou nouvo SMS</string>
+    <string name="settings_notifications_summary">montre notifikasyon e larepons rapid pou nouvo SMS ek MMS</string>
     <string name="settings_notification_channel">laranzman notifikasyon sistenm</string>
     <string name="settings_notification_channel_summary">son, vibrasyon e pa deranze</string>
     <string name="settings_section_default_sim">SIM par defo</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">reset lo defo</string>
     <string name="chat_vibration_title">Vibrasyon</string>
     <string name="chat_sound_custom">son personnalize</string>
-    <string name="settings_section_storage">Stokaz</string>
+    <string name="settings_section_storage">stokaz ek backup</string>
     <string name="settings_retention_title">gard bann mesaz</string>
     <string name="settings_retention_off">Pour touzour</string>
     <string name="settings_retention_days">%1$d zour</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">listwar backup otomatik</string>
     <string name="storage_backup_history_failed">esoue</string>
     <string name="storage_backup_history_restore">Restore</string>
-    <string name="settings_section_messages">Mesaz</string>
+    <string name="settings_section_messages">bann konversasyon ek mesaz</string>
     <string name="settings_signature_title">Sinyatir</string>
     <string name="settings_signature_summary">azout ou sinyatir lo bann SMS ek MMS sorti. bann repons otomatik e re-anvoy i reste san sinyen.</string>
     <string name="settings_signature_text_title">Teks sinyatir</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Tap lo meni trwa pwen dan kwen anler lo kote drwat e swazir “Allow restricted settings”</string>
     <string name="permission_restricted_step_confirm">3. konfirm avek PIN ou lanprint, retourn an aryer e tap “Allow” ankor</string>
     <string name="permission_restricted_note">sa item “Allow restricted settings” i aparet dan sa meni apre premye lesey pou les akse.</string>
+    <string name="settings_search_hint">seting resers</string>
+    <string name="settings_search_empty">napa laranzman ki\'n ganny trouve</string>
+    <string name="settings_section_rules">bann lareg ek filter</string>
+    <string name="settings_section_sim">kart SIM</string>
+    <string name="settings_notifications_off_hint">bann notifikasyon ki pe antre i tennyen — bann erdtan trankil ek bann rapel napa okenn lefe.</string>
+    <string name="settings_app_lock_status_on">lo · PIN i neseser pou ouver bann mesaz</string>
+    <string name="settings_app_lock_status_off">Tennyen · demann en PIN pou ouver bann mesaz</string>
+    <string name="settings_auto_backup_folder_hint">swazir en dosye backup avan</string>
+    <string name="settings_licenses_title">bann laysenns sours ouver</string>
+    <string name="settings_licenses_summary">Apache 2.0 ek bann notis trwazyenm parti</string>
+    <string name="settings_auto_backup_interval_title">Frekans backup</string>
 </resources>

@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Joto SMS tei MMS no JSON file wngwi o manwi o swnamdi</string>
     <string name="export_success">Phatar rohorjak</string>
     <string name="export_failed">Export rwwi manliya</string>
-    <string name="settings_section_security">Sak katimung</string>
+    <string name="settings_section_security">Raktharmung tei sakni tongmung</string>
     <string name="settings_app_lock_title">App no ​​lock khai di</string>
     <string name="settings_app_lock_summary">Message kholokna bagwi PIN nangnai</string>
     <string name="settings_secure_window_title">App swlainai bisingo tongmani manwirokno chukdi</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">“%1$s” ni bagwi kokthai kwrwi</string>
     <string name="settings_section_notifications">Koktwmarok</string>
     <string name="settings_notifications_title">Phaimani koktwma koktwma</string>
-    <string name="settings_notifications_summary">SMS kwtalni bagwi koktwma phunukdi tei dakti answer rwdi</string>
+    <string name="settings_notifications_summary">SMS tei MMS kwtalni bagwi koktwma phunukdi tei dakti answer rwdi</string>
     <string name="settings_notification_channel">Sistim koktwma swnammani</string>
     <string name="settings_notification_channel_summary">Khorang, chirikhogwi tongmani tei Ta khamdi</string>
     <string name="settings_section_default_sim">swkangni SIM</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">swkangni hai khe reset khai di</string>
     <string name="chat_vibration_title">Kwchangma</string>
     <string name="chat_sound_custom">Khorang swnamjak</string>
-    <string name="settings_section_storage">Storage</string>
+    <string name="settings_section_storage">Twi tonmani tei backup</string>
     <string name="settings_retention_title">Kokthairokno tonwi tongdi</string>
     <string name="settings_retention_off">Langma choyasak</string>
     <string name="settings_retention_days">%1$d sal</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Sak bai sak backup ni koktwma</string>
     <string name="storage_backup_history_failed">mechenkha</string>
     <string name="storage_backup_history_restore">Restore</string>
-    <string name="settings_section_messages">koktwma</string>
+    <string name="settings_section_messages">Kok salaima tei koktwma</string>
     <string name="settings_signature_title">Soi rwmani</string>
     <string name="settings_signature_summary">SMS tei MMS wngwi thangmani jorao nini signature rwdi. Auto-jobab rwmani tei rohormani sign wngyawi tongnai.</string>
     <string name="settings_signature_text_title">Sinimung swijak</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Saka-chaya bwkhakni three-dot menu no tap khai di tei “Kwmajak settings no rwdi” hwnwi chongdi.</string>
     <string name="permission_restricted_step_confirm">3. PIN eba yakni mung bai swmai tangdi, kiphilwi thangwi “Allow” no teisa tap di .</string>
     <string name="permission_restricted_note">“Restricted settings no rwdi” hwnwi sajakmani kok no puila rwdi hwnwi sajakmani ulo o menu o nukjaknai.</string>
+    <string name="settings_search_hint">Settings nai di</string>
+    <string name="settings_search_empty">Settings manliya</string>
+    <string name="settings_section_rules">Raida tei filter</string>
+    <string name="settings_section_sim">Sim card rok</string>
+    <string name="settings_notifications_off_hint">Phaimani koktwmarok off wngkha — kwchang kwchang jora tei muitu rwmani mungsa phano effect kwrwi.</string>
+    <string name="settings_app_lock_status_on">On · Kokthai kholokna bagwi PIN nangnai</string>
+    <string name="settings_app_lock_status_off">Off · koktwma kholokna bagwi PIN nangnai</string>
+    <string name="settings_auto_backup_folder_hint">Puila kaisa backup jaga chongdi</string>
+    <string name="settings_licenses_title">Kholobwi license</string>
+    <string name="settings_licenses_summary">Apache 2.0 tei khorokthamni koktwma</string>
+    <string name="settings_auto_backup_interval_title">Backup kwbangma jora</string>
 </resources>

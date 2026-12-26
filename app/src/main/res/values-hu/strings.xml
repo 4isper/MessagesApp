@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Mentse az összes SMS-t és MMS-t JSON-fájlként ezen az eszközön</string>
     <string name="export_success">Exportált</string>
     <string name="export_failed">Nem sikerült exportálni</string>
-    <string name="settings_section_security">Biztonság</string>
+    <string name="settings_section_security">Biztonság és adatvédelem</string>
     <string name="settings_app_lock_title">Alkalmazászár</string>
     <string name="settings_app_lock_summary">A Messages megnyitásához PIN-kód szükséges</string>
     <string name="settings_secure_window_title">Tartalom elrejtése az alkalmazásváltóban</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Nem található nyelv a következőhöz: „%1$s”</string>
     <string name="settings_section_notifications">Értesítések</string>
     <string name="settings_notifications_title">Bejövő üzenetek értesítései</string>
-    <string name="settings_notifications_summary">Értesítések megjelenítése és gyors válasz az új SMS-ekre</string>
+    <string name="settings_notifications_summary">Értesítések és gyors válaszok megjelenítése új SMS-ekre és MMS-ekre</string>
     <string name="settings_notification_channel">A rendszer értesítési beállításai</string>
     <string name="settings_notification_channel_summary">Hang, rezgés és Ne zavarjanak</string>
     <string name="settings_section_default_sim">Alapértelmezett SIM</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Visszaállítás alapértelmezettre</string>
     <string name="chat_vibration_title">Rezgés</string>
     <string name="chat_sound_custom">Egyedi hangzás</string>
-    <string name="settings_section_storage">Tárolás</string>
+    <string name="settings_section_storage">Tárolás és biztonsági mentés</string>
     <string name="settings_retention_title">Tartsa meg az üzeneteket</string>
     <string name="settings_retention_off">Örökre</string>
     <string name="settings_retention_days">%1$d nap</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Előzmények automatikus biztonsági mentése</string>
     <string name="storage_backup_history_failed">sikertelen</string>
     <string name="storage_backup_history_restore">Visszaállítás</string>
-    <string name="settings_section_messages">Üzenetek</string>
+    <string name="settings_section_messages">Csevegések és üzenetek</string>
     <string name="settings_signature_title">Aláírás</string>
     <string name="settings_signature_summary">Adja hozzá aláírását a kimenő SMS-ekhez és MMS-ekhez. Az automatikus válaszok és újraküldések aláírás nélkül maradnak.</string>
     <string name="settings_signature_text_title">Aláírás szövege</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Érintse meg a hárompontos menüt a jobb felső sarokban, és válassza a „Korlátozott beállítások engedélyezése” lehetőséget.</string>
     <string name="permission_restricted_step_confirm">3. Erősítse meg PIN-kóddal vagy ujjlenyomattal, lépjen vissza, és érintse meg ismét az „Engedélyezés” gombot</string>
     <string name="permission_restricted_note">A „Korlátozott beállítások engedélyezése” elem a hozzáférés engedélyezésének első kísérlete után jelenik meg ebben a menüben.</string>
+    <string name="settings_search_hint">Keresési beállítások</string>
+    <string name="settings_search_empty">Nem találhatók beállítások</string>
+    <string name="settings_section_rules">Szabályok és szűrők</string>
+    <string name="settings_section_sim">SIM-kártyák</string>
+    <string name="settings_notifications_off_hint">A bejövő értesítések ki vannak kapcsolva – a csendes óráknak és az emlékeztetőknek nincs hatása.</string>
+    <string name="settings_app_lock_status_on">Be · Az Üzenetek megnyitásához PIN-kód szükséges</string>
+    <string name="settings_app_lock_status_off">Ki · PIN-kód szükséges az Üzenetek megnyitásához</string>
+    <string name="settings_auto_backup_folder_hint">Először válasszon egy biztonsági mentési mappát</string>
+    <string name="settings_licenses_title">Nyílt forráskódú licencek</string>
+    <string name="settings_licenses_summary">Apache 2.0 és harmadik felek értesítései</string>
+    <string name="settings_auto_backup_interval_title">Biztonsági mentés gyakorisága</string>
 </resources>

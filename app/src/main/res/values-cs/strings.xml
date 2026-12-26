@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Uložte všechny SMS a MMS jako soubor JSON do tohoto zařízení</string>
     <string name="export_success">Exportováno</string>
     <string name="export_failed">Export se nezdařil</string>
-    <string name="settings_section_security">Zabezpečení</string>
+    <string name="settings_section_security">Zabezpečení a soukromí</string>
     <string name="settings_app_lock_title">Zámek aplikace</string>
     <string name="settings_app_lock_summary">K otevření Zpráv vyžadovat PIN</string>
     <string name="settings_secure_window_title">Skrýt obsah v přepínači aplikací</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Pro „%1$s“ nebyly nalezeny žádné jazyky</string>
     <string name="settings_section_notifications">Oznámení</string>
     <string name="settings_notifications_title">Upozornění na příchozí zprávy</string>
-    <string name="settings_notifications_summary">Zobrazte upozornění a rychle odpovězte na nové SMS</string>
+    <string name="settings_notifications_summary">Zobrazovat upozornění a rychle odpovídat na nové SMS a MMS</string>
     <string name="settings_notification_channel">Nastavení systémových upozornění</string>
     <string name="settings_notification_channel_summary">Zvuk, vibrace a režim Nerušit</string>
     <string name="settings_section_default_sim">Výchozí SIM</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Obnovit výchozí</string>
     <string name="chat_vibration_title">Vibrace</string>
     <string name="chat_sound_custom">Vlastní zvuk</string>
-    <string name="settings_section_storage">Skladování</string>
+    <string name="settings_section_storage">Ukládání a zálohování</string>
     <string name="settings_retention_title">Uchovávejte zprávy</string>
     <string name="settings_retention_off">Navždy</string>
     <string name="settings_retention_days">%1$d dnů</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Historie automatického zálohování</string>
     <string name="storage_backup_history_failed">nepodařilo</string>
     <string name="storage_backup_history_restore">Obnovit</string>
-    <string name="settings_section_messages">Zprávy</string>
+    <string name="settings_section_messages">Chaty a zprávy</string>
     <string name="settings_signature_title">Podpis</string>
     <string name="settings_signature_summary">Přidejte svůj podpis k odchozím SMS a MMS. Automatické odpovědi a opětovné odeslání zůstanou nepodepsané.</string>
     <string name="settings_signature_text_title">Text podpisu</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Klepněte na nabídku se třemi tečkami v pravém horním rohu a vyberte „Povolit omezená nastavení“</string>
     <string name="permission_restricted_step_confirm">3. Potvrďte pomocí PIN nebo otisku prstu, vraťte se a znovu klepněte na „Povolit“.</string>
     <string name="permission_restricted_note">Po prvním pokusu o povolení přístupu se v této nabídce objeví položka „Povolit omezená nastavení“.</string>
+    <string name="settings_search_hint">Nastavení vyhledávání</string>
+    <string name="settings_search_empty">Nebyla nalezena žádná nastavení</string>
+    <string name="settings_section_rules">Pravidla a filtry</string>
+    <string name="settings_section_sim">SIM karty</string>
+    <string name="settings_notifications_off_hint">Příchozí oznámení jsou vypnutá – tiché hodiny a připomenutí nemají žádný vliv.</string>
+    <string name="settings_app_lock_status_on">Zapnuto · K otevření zpráv je vyžadován PIN</string>
+    <string name="settings_app_lock_status_off">Vypnuto · vyžadovat PIN pro otevření zpráv</string>
+    <string name="settings_auto_backup_folder_hint">Nejprve vyberte záložní složku</string>
+    <string name="settings_licenses_title">Open source licence</string>
+    <string name="settings_licenses_summary">Apache 2.0 a upozornění třetích stran</string>
+    <string name="settings_auto_backup_interval_title">Záložní frekvence</string>
 </resources>

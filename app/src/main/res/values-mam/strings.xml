@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Q´onk tkyaqil SMS exttzen MMS tza´n jun archivo JSON toj t-xmilal lu</string>
     <string name="export_success">etz q´i´n</string>
     <string name="export_failed">Mya b´ant t-xi t-sama´n</string>
-    <string name="settings_section_security">Xq´uq´il</string>
+    <string name="settings_section_security">Seguridad &amp; privacidad</string>
     <string name="settings_app_lock_title">App lock</string>
     <string name="settings_app_lock_summary">Ilti´j jun PIN tun t-xi t-jaqo´n tqanil</string>
     <string name="settings_secure_window_title">Ewin t-xilen toj app switcher</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Myia jun yol n-kanet te “%1$s”</string>
     <string name="settings_section_notifications">tqanil</string>
     <string name="settings_notifications_title">tqanil n-okx toj tqanil</string>
-    <string name="settings_notifications_summary">Q´onk tqanil ex tzaq´web´il jun rat te ak´aj SMS</string>
+    <string name="settings_notifications_summary">Q´onk t-xnaq´tzb´il extzen tzaq´web´il jun rat te ak´aj SMS exttzen MMS</string>
     <string name="settings_notification_channel">t-xilen tqanil te sistema</string>
     <string name="settings_notification_channel_summary">tq´ajq´ajel, t-xob´il extzen mya tzaj t-xob´a</string>
     <string name="settings_section_default_sim">SIM te tnejel</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Q´onxa juntl majl te tnejel</string>
     <string name="chat_vibration_title">Vibración</string>
     <string name="chat_sound_custom">tq´ajq´ajel twi´</string>
-    <string name="settings_section_storage">K\'ulte</string>
+    <string name="settings_section_storage">K´ub´il ex t-xq´uqb´il</string>
     <string name="settings_retention_title">Q´onxa tqanil</string>
     <string name="settings_retention_off">Te jotx q´ij</string>
     <string name="settings_retention_days">%1$d q´ij</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Tqanil te t-xq´uqb´il tjunalx</string>
     <string name="storage_backup_history_failed">ma tzakj</string>
     <string name="storage_backup_history_restore">K\'awil wab\'j</string>
-    <string name="settings_section_messages">tqanil</string>
+    <string name="settings_section_messages">Chats &amp; mensajes</string>
     <string name="settings_signature_title">Sqitil</string>
     <string name="settings_signature_summary">Q´onxa t-firma toj SMS exttzen MMS n-chi etz. Aye tzaq´web´il exttzen aye tzaq´web´il n-chi kyaj ten mya b´i´n ky-firma.</string>
     <string name="settings_signature_text_title">Tqanil te firma</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Tz´ib´inxa aju menú te oxe t-xaq toj t-xaq t-xe t-xaq extzen t-xi t-sk´o´na “Permitir configuraciones restringidas”</string>
     <string name="permission_restricted_step_confirm">3. Q´onk t-xilen tuk´e PIN moqa tuk´e jun t-xilen tq´ob´a, meltz´aja ex tz´okx ttzyu´na juntl majl “Permitir”</string>
     <string name="permission_restricted_note">A “Allow restricted settings” n-chi yek´un toj menú lu t-xelju tnejel maj n-chi tzaj tqona amb´il tun t-xi´ya.</string>
+    <string name="settings_search_hint">Jyon t-xim</string>
+    <string name="settings_search_empty">myia b´i´n t-xilen t-xilen</string>
+    <string name="settings_section_rules">kawb´il ex t-xilen</string>
+    <string name="settings_section_sim">tarjetas SIM</string>
+    <string name="settings_notifications_off_hint">Aye notificaciones n-chi ul mya b´a´nqe — aye or te ch´in ex aye nab´il mya b´a´n kye.</string>
+    <string name="settings_app_lock_status_on">Toj · PIN il ti´j tu´n t-xi t-jaqo´n tqanil</string>
+    <string name="settings_app_lock_status_off">Off · il ti´j tu´n tten jun PIN tun t-xi t-jaqo´n tqanil</string>
+    <string name="settings_auto_backup_folder_hint">tnejel tzaj t-sk´o´na jun t-xaq u´j</string>
+    <string name="settings_licenses_title">Licencias de código abierto</string>
+    <string name="settings_licenses_summary">Apache 2.0 extzen t-xilen t-xnaq´tzb´il</string>
+    <string name="settings_auto_backup_interval_title">Frecuencia de respaldo</string>
 </resources>

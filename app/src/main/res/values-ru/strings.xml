@@ -154,7 +154,7 @@
     <string name="language_search_empty">Ничего не найдено по запросу «%1$s»</string>
     <string name="settings_section_notifications">Уведомления</string>
     <string name="settings_notifications_title">Уведомления о входящих</string>
-    <string name="settings_notifications_summary">Показывать уведомления и быстрый ответ на новые SMS</string>
+    <string name="settings_notifications_summary">Показывать уведомления и быстрый ответ на новые SMS и MMS</string>
     <string name="settings_notification_channel">Системные настройки уведомлений</string>
     <string name="settings_notification_channel_summary">Звук, вибрация и режим «Не беспокоить»</string>
     <string name="settings_section_default_sim">SIM по умолчанию</string>
@@ -222,7 +222,7 @@
     <string name="settings_export_summary">Экспорт чатов в файл на этом устройстве: резервная копия JSON или XML либо читаемый TXT</string>
     <string name="export_success">Экспортировано</string>
     <string name="export_failed">Не удалось экспортировать</string>
-    <string name="settings_section_security">Защита</string>
+    <string name="settings_section_security">Безопасность и приватность</string>
     <string name="settings_app_lock_title">Защита приложения</string>
     <string name="settings_app_lock_summary">Запрашивать PIN при открытии</string>
     <string name="settings_secure_window_title">Скрывать содержимое в списке приложений</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Сбросить</string>
     <string name="chat_vibration_title">Вибрация</string>
     <string name="chat_sound_custom">Свой звук</string>
-    <string name="settings_section_storage">Хранение</string>
+    <string name="settings_section_storage">Хранилище и резервные копии</string>
     <string name="settings_retention_title">Срок хранения</string>
     <string name="settings_retention_off">Бессрочно</string>
     <string name="settings_retention_days">%1$d дней</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">История автобэкапов</string>
     <string name="storage_backup_history_failed">ошибка</string>
     <string name="storage_backup_history_restore">Восстановить</string>
-    <string name="settings_section_messages">Сообщения</string>
+    <string name="settings_section_messages">Чаты и сообщения</string>
     <string name="settings_signature_title">Подпись</string>
     <string name="settings_signature_summary">Добавлять подпись к исходящим SMS и MMS. Автоответы и повторные отправки остаются без неё.</string>
     <string name="settings_signature_text_title">Текст подписи</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. В правом верхнем углу нажмите меню из трёх точек и выберите «Разрешить ограниченные настройки»</string>
     <string name="permission_restricted_step_confirm">3. Подтвердите PIN или отпечатком, вернитесь и нажмите «Разрешить» ещё раз</string>
     <string name="permission_restricted_note">Пункт «Разрешить ограниченные настройки» появляется в меню после первой попытки разрешить доступ.</string>
+    <string name="settings_search_hint">Поиск по настройкам</string>
+    <string name="settings_search_empty">Ничего не найдено</string>
+    <string name="settings_section_rules">Правила и фильтры</string>
+    <string name="settings_section_sim">SIM-карты</string>
+    <string name="settings_notifications_off_hint">Уведомления о входящих выключены — тихие часы и напоминания не действуют.</string>
+    <string name="settings_app_lock_status_on">Вкл. · для входа нужен PIN</string>
+    <string name="settings_app_lock_status_off">Выкл. · требовать PIN для входа</string>
+    <string name="settings_auto_backup_folder_hint">Сначала выберите папку для копий</string>
+    <string name="settings_licenses_title">Лицензии открытого кода</string>
+    <string name="settings_licenses_summary">Apache 2.0 и уведомления третьих сторон</string>
+    <string name="settings_auto_backup_interval_title">Частота резервных копий</string>
 </resources>

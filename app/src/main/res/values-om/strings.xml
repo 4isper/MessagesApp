@@ -115,7 +115,7 @@
     <string name="settings_export_summary">SMS fi MMS hunda akka faayilii JSON meeshaa kana irratti saagi</string>
     <string name="export_success">Al-ergii kan godhame</string>
     <string name="export_failed">Al-ergii gochuu hin dandeenye</string>
-    <string name="settings_section_security">Nageenya</string>
+    <string name="settings_section_security">Nageenya &amp; iccitii</string>
     <string name="settings_app_lock_title">App lock cufuu</string>
     <string name="settings_app_lock_summary">Ergaawwan banuuf PIN barbaachisa</string>
     <string name="settings_secure_window_title">Qabiyyee app switcher keessatti dhoksi</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Afaanonni “%1$s” jedhanii hin argamne.</string>
     <string name="settings_section_notifications">Beeksisa</string>
     <string name="settings_notifications_title">Beeksisa ergaa dhufu</string>
-    <string name="settings_notifications_summary">Ergaa gabaabaa haaraadhaaf beeksisa agarsiisuu fi deebii ariifataa kennuu</string>
+    <string name="settings_notifications_summary">Ergaa gabaabaa fi MMS haaraadhaaf beeksisa agarsiisuu fi deebii ariifataa kennuu</string>
     <string name="settings_notification_channel">Sajoo beeksisa sirnaa</string>
     <string name="settings_notification_channel_summary">Sagalee, raafama fi Hin Jeeqin</string>
     <string name="settings_section_default_sim">SIM durtii</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Gara durtiitti deebisi</string>
     <string name="chat_vibration_title">Raafamni</string>
     <string name="chat_sound_custom">Sagalee amala</string>
-    <string name="settings_section_storage">Kuusaa</string>
+    <string name="settings_section_storage">Kuusaa &amp; duwwaa</string>
     <string name="settings_retention_title">Ergaa qabadhaa</string>
     <string name="settings_retention_off">Barabaraan</string>
     <string name="settings_retention_days">%1$d guyyoota</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Seenaa ofumaan duwwaa gochuu</string>
     <string name="storage_backup_history_failed">kufe</string>
     <string name="storage_backup_history_restore">Bakka duraaniitti deebisuu</string>
-    <string name="settings_section_messages">Ergaawwan</string>
+    <string name="settings_section_messages">Chaat &amp; ergaa</string>
     <string name="settings_signature_title">Mallattoo</string>
     <string name="settings_signature_summary">Mallattoo keessan ergaa gabaabaa fi MMS ba\'u irratti dabalaa. Ofiin deebii kennuu fi irra deebi\'ee erguun osoo hin mallattaa\'in hafa.</string>
     <string name="settings_signature_text_title">Barreeffama mallattoo</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Menuu tuqaa sadii kan golee mirgaa gubbaa jiru tuquun “Allow restricted settings” filadhu.</string>
     <string name="permission_restricted_step_confirm">3. PIN ykn ashaaraa qubaatiin mirkaneessi, duubatti deebi’ii ammas “Allow” tuqi</string>
     <string name="permission_restricted_note">Wanti “Sajoo daangeffame hayyami” jedhu erga yaaliin jalqabaa qaqqabummaa hayyamuuf godhamee booda menu kana keessatti mul’ata.</string>
+    <string name="settings_search_hint">Sajoo barbaacha</string>
+    <string name="settings_search_empty">Sajoo hin argamne</string>
+    <string name="settings_section_rules">Seera &amp; filtara</string>
+    <string name="settings_section_sim">SIM kaardii</string>
+    <string name="settings_notifications_off_hint">Beeksisni dhufu cufama — sa’aatiin callisaa fi yaadachiisni bu’aa hin qabu.</string>
+    <string name="settings_app_lock_status_on">On · Messages banuuf PIN barbaachisa</string>
+    <string name="settings_app_lock_status_off">Off · Ergaa banuuf PIN barbaachisa</string>
+    <string name="settings_auto_backup_folder_hint">Dursa galmee duwwaa filadhu</string>
+    <string name="settings_licenses_title">Hayyama madda banaa</string>
+    <string name="settings_licenses_summary">Apache 2.0 fi beeksisa qaama sadaffaa</string>
+    <string name="settings_auto_backup_interval_title">Firikuweensii duwwaa (backup frequency).</string>
 </resources>

@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Hemî SMS û MMS wekî pelek JSON li ser vê cîhazê hilînin</string>
     <string name="export_success">Export kirin</string>
     <string name="export_failed">Nikare hinarde bike</string>
-    <string name="settings_section_security">Ewlekarî</string>
+    <string name="settings_section_security">Ewlekarî &amp; nepenî</string>
     <string name="settings_app_lock_title">App lock</string>
     <string name="settings_app_lock_summary">Ji bo vekirina Mesajan PINek hewce bike</string>
     <string name="settings_secure_window_title">Naveroka di veguherînerê sepanê de veşêrin</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Ji bo \"%1$s\" tu ziman nehat dîtin</string>
     <string name="settings_section_notifications">Notifications</string>
     <string name="settings_notifications_title">Agahiyên peyamên hatin</string>
-    <string name="settings_notifications_summary">Ji bo SMS-ya nû agahdarî û bersivek bilez nîşan bidin</string>
+    <string name="settings_notifications_summary">Ji bo SMS û MMS-a nû agahdarî û bersivek bilez nîşan bidin</string>
     <string name="settings_notification_channel">Mîhengên ragihandina pergalê</string>
     <string name="settings_notification_channel_summary">Deng, lerzîn û Nerehet nebin</string>
     <string name="settings_section_default_sim">SIM-ya standard</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Vegerîne ser xwerû</string>
     <string name="chat_vibration_title">Vibration</string>
     <string name="chat_sound_custom">dengê Custom</string>
-    <string name="settings_section_storage">Embarkirinî</string>
+    <string name="settings_section_storage">Storage &amp; hilanînê</string>
     <string name="settings_retention_title">Mesajên xwe biparêzin</string>
     <string name="settings_retention_off">Herdem</string>
     <string name="settings_retention_days">%1$d roj</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Dîroka hilanînê ya otomatîkî</string>
     <string name="storage_backup_history_failed">têkçû</string>
     <string name="storage_backup_history_restore">Nûvdekirin</string>
-    <string name="settings_section_messages">Messages</string>
+    <string name="settings_section_messages">Sohbet &amp; peyam</string>
     <string name="settings_signature_title">Destnîşan</string>
     <string name="settings_signature_summary">Îmzeya xwe li SMS û MMS-ya derketinê zêde bikin. Bersivên otomatîk û ji nû ve şandin bê îmze dimînin.</string>
     <string name="settings_signature_text_title">Nivîsa îmza</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Li quncika jorîn-rastê menuya sê xalî bikirtînin û \"Destûrê bide mîhengên sînorkirî\" hilbijêrin</string>
     <string name="permission_restricted_step_confirm">3. Bi PIN an şopa tiliyê piştrast bikin, vegerin û dîsa \"Destûr\" bikirtînin</string>
     <string name="permission_restricted_note">Tişta \"Destûrê bide mîhengên bisînorkirî\" piştî hewildana yekem a destûrdayîna gihîştinê di vê menuyê de xuya dike.</string>
+    <string name="settings_search_hint">Mîhengên lêgerînê</string>
+    <string name="settings_search_empty">Mîheng nehat dîtin</string>
+    <string name="settings_section_rules">Rêbaz &amp; Parzûn</string>
+    <string name="settings_section_sim">SIM kartên</string>
+    <string name="settings_notifications_off_hint">Agahiyên hatinî neçalak in - demjimêrên bêdeng û bîranînan tu bandorek nakin.</string>
+    <string name="settings_app_lock_status_on">Li · PIN ji bo vekirina Mesajan pêwîst e</string>
+    <string name="settings_app_lock_status_off">Off · Ji bo vekirina Mesajan PINek hewce dike</string>
+    <string name="settings_auto_backup_folder_hint">Pêşî peldankek hilanînê hilbijêrin</string>
+    <string name="settings_licenses_title">Lîsansên çavkaniya vekirî</string>
+    <string name="settings_licenses_summary">Apache 2.0 û agahdariyên partiya sêyemîn</string>
+    <string name="settings_auto_backup_interval_title">Frekansa hilanînê</string>
 </resources>

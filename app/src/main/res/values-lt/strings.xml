@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Išsaugokite visas SMS ir MMS kaip JSON failą šiame įrenginyje</string>
     <string name="export_success">Eksportuota</string>
     <string name="export_failed">Nepavyko eksportuoti</string>
-    <string name="settings_section_security">Saugumas</string>
+    <string name="settings_section_security">Saugumas ir privatumas</string>
     <string name="settings_app_lock_title">Programėlės užraktas</string>
     <string name="settings_app_lock_summary">Reikalauti PIN, kad atidarytumėte „Messages“.</string>
     <string name="settings_secure_window_title">Slėpti turinį programų perjungiklyje</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Nerasta „%1$s“ kalbų</string>
     <string name="settings_section_notifications">Pranešimai</string>
     <string name="settings_notifications_title">Pranešimai apie gaunamus pranešimus</string>
-    <string name="settings_notifications_summary">Rodyti pranešimus ir greitą atsakymą į naujas SMS</string>
+    <string name="settings_notifications_summary">Rodyti pranešimus ir greitą atsakymą į naujas SMS ir MMS</string>
     <string name="settings_notification_channel">Sistemos pranešimų nustatymai</string>
     <string name="settings_notification_channel_summary">Garsas, vibracija ir netrukdymo režimas</string>
     <string name="settings_section_default_sim">Numatytoji SIM kortelė</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Iš naujo nustatyti numatytuosius</string>
     <string name="chat_vibration_title">Vibracija</string>
     <string name="chat_sound_custom">Pasirinktinis garsas</string>
-    <string name="settings_section_storage">Sandėliavimas</string>
+    <string name="settings_section_storage">Saugykla ir atsarginė kopija</string>
     <string name="settings_retention_title">Laikyti žinutes</string>
     <string name="settings_retention_off">Amžinai</string>
     <string name="settings_retention_days">%1$d dienų</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Automatinio atsarginio kopijavimo istorija</string>
     <string name="storage_backup_history_failed">nepavyko</string>
     <string name="storage_backup_history_restore">Atkurti</string>
-    <string name="settings_section_messages">Žinutės</string>
+    <string name="settings_section_messages">Pokalbiai ir žinutės</string>
     <string name="settings_signature_title">Parašas</string>
     <string name="settings_signature_summary">Pridėkite savo parašą prie siunčiamų SMS ir MMS. Automatiniai atsakymai ir pakartotiniai siuntimai lieka nepasirašyti.</string>
     <string name="settings_signature_text_title">Parašo tekstas</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Viršutiniame dešiniajame kampe bakstelėkite trijų taškų meniu ir pasirinkite „Leisti ribotus nustatymus“.</string>
     <string name="permission_restricted_step_confirm">3. Patvirtinkite PIN kodu arba piršto atspaudu, grįžkite atgal ir dar kartą bakstelėkite „Leisti“.</string>
     <string name="permission_restricted_note">Elementas „Leisti ribotus nustatymus“ šiame meniu pasirodo po pirmo bandymo leisti prieigą.</string>
+    <string name="settings_search_hint">Paieškos nustatymai</string>
+    <string name="settings_search_empty">Nustatymų nerasta</string>
+    <string name="settings_section_rules">Taisyklės ir filtrai</string>
+    <string name="settings_section_sim">SIM kortelės</string>
+    <string name="settings_notifications_off_hint">Gaunami pranešimai išjungti – tylios valandos ir priminimai neturi jokios įtakos.</string>
+    <string name="settings_app_lock_status_on">Įjungta · PIN reikalingas norint atidaryti Messages</string>
+    <string name="settings_app_lock_status_off">Išjungta · reikalauti PIN kodo norint atidaryti Messages</string>
+    <string name="settings_auto_backup_folder_hint">Pirmiausia pasirinkite atsarginės kopijos aplanką</string>
+    <string name="settings_licenses_title">Atvirojo kodo licencijos</string>
+    <string name="settings_licenses_summary">Apache 2.0 ir trečiųjų šalių pranešimai</string>
+    <string name="settings_auto_backup_interval_title">Atsarginės kopijos dažnis</string>
 </resources>

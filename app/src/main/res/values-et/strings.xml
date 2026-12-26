@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Salvestage kõik SMS-id ja MMS-id sellesse seadmesse JSON-failina</string>
     <string name="export_success">Eksporditud</string>
     <string name="export_failed">Ei saanud eksportida</string>
-    <string name="settings_section_security">Turvalisus</string>
+    <string name="settings_section_security">Turvalisus ja privaatsus</string>
     <string name="settings_app_lock_title">Rakenduse lukk</string>
     <string name="settings_app_lock_summary">Rakenduse Messages avamiseks nõua PIN-koodi</string>
     <string name="settings_secure_window_title">Peida sisu rakenduste vahetajas</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">„%1$s” jaoks ei leitud ühtegi keelt</string>
     <string name="settings_section_notifications">Märguanded</string>
     <string name="settings_notifications_title">Sissetulevate sõnumite märguanded</string>
-    <string name="settings_notifications_summary">Kuva teated ja kiire vastus uutele SMS-idele</string>
+    <string name="settings_notifications_summary">Kuva uute SMS-ide ja MMS-ide märguanded ja kiire vastus</string>
     <string name="settings_notification_channel">Süsteemi teavitusseaded</string>
     <string name="settings_notification_channel_summary">Heli, vibratsioon ja režiim Mitte segada</string>
     <string name="settings_section_default_sim">Vaike-SIM</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Lähtestage vaikeseadetele</string>
     <string name="chat_vibration_title">Vibratsioon</string>
     <string name="chat_sound_custom">Kohandatud heli</string>
-    <string name="settings_section_storage">Säilitamine</string>
+    <string name="settings_section_storage">Salvestus ja varundamine</string>
     <string name="settings_retention_title">Hoidke sõnumeid alles</string>
     <string name="settings_retention_off">Igavesti</string>
     <string name="settings_retention_days">%1$d päeva</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Automaatse varundamise ajalugu</string>
     <string name="storage_backup_history_failed">ebaõnnestunud</string>
     <string name="storage_backup_history_restore">Taasta</string>
-    <string name="settings_section_messages">Sõnumid</string>
+    <string name="settings_section_messages">Vestlused ja sõnumid</string>
     <string name="settings_signature_title">Allkiri</string>
     <string name="settings_signature_summary">Lisage oma allkiri väljaminevatele SMS-idele ja MMS-idele. Automaatvastused ja uuesti saatmised jäävad allkirjastamata.</string>
     <string name="settings_signature_text_title">Allkirja tekst</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Puudutage paremas ülanurgas kolme punktiga menüüd ja valige „Luba piiratud seaded”.</string>
     <string name="permission_restricted_step_confirm">3. Kinnitage PIN-koodi või sõrmejäljega, minge tagasi ja puudutage uuesti „Luba”.</string>
     <string name="permission_restricted_note">Üksus „Luba piiratud seaded” kuvatakse selles menüüs pärast esimest juurdepääsu lubamise katset.</string>
+    <string name="settings_search_hint">Otsinguseaded</string>
+    <string name="settings_search_empty">Seadeid ei leitud</string>
+    <string name="settings_section_rules">Reeglid ja filtrid</string>
+    <string name="settings_section_sim">SIM-kaardid</string>
+    <string name="settings_notifications_off_hint">Sissetulevad märguanded on välja lülitatud – vaiksel ajal ja meeldetuletustel pole mõju.</string>
+    <string name="settings_app_lock_status_on">Sees · Sõnumite avamiseks on vaja PIN-koodi</string>
+    <string name="settings_app_lock_status_off">Väljas · nõuda sõnumite avamiseks PIN-koodi</string>
+    <string name="settings_auto_backup_folder_hint">Valige esmalt varukaust</string>
+    <string name="settings_licenses_title">Avatud lähtekoodiga litsentsid</string>
+    <string name="settings_licenses_summary">Apache 2.0 ja kolmandate osapoolte teated</string>
+    <string name="settings_auto_backup_interval_title">Varundamise sagedus</string>
 </resources>

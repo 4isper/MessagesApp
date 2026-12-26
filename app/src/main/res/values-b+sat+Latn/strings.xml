@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Noa ḍibhiṭi re jo̠to̠ SMS ar MMS JSON file lekate bańcao me</string>
     <string name="export_success">Oḍok akana</string>
     <string name="export_failed">Export baṅ hoe daṛeaḱa</string>
-    <string name="settings_section_security">Rukhiạ</string>
+    <string name="settings_section_security">Suraksha &amp; gota</string>
     <string name="settings_app_lock_title">App lock</string>
     <string name="settings_app_lock_summary">Message ko khojoḱ lạgit́ PIN reaḱ jạruṛ menak̕a</string>
     <string name="settings_secure_window_title">App swicar re̱ jinis ukạo me̱</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">“%1$s” lạgit jahan pạrsi baṅ ńamlena</string>
     <string name="settings_section_notifications">Noṭiphikeśana</string>
     <string name="settings_notifications_title">Hijuk̕kan sombad reak̕ no̠tifikaṭion</string>
-    <string name="settings_notifications_summary">Nawa SMS lạgit̕ no̠tice ar usạra tela em</string>
+    <string name="settings_notifications_summary">Nawa SMS ar MMS lạgit̕ no̠tice ar usạrate jobab em</string>
     <string name="settings_notification_channel">Sisṭēma nōṭiphikēśana sēṭiṁ</string>
     <string name="settings_notification_channel_summary">Saḍe, ḍaṅra ar Alo̠m Disturb</string>
     <string name="settings_section_default_sim">Diphọlṭ sim</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Diphạlṭ re̱ reset me̱</string>
     <string name="chat_vibration_title">Kạṭiṅan</string>
     <string name="chat_sound_custom">Kasṭm aṛaṅ</string>
-    <string name="settings_section_storage">Go̱dam</string>
+    <string name="settings_section_storage">Sṭōrej ar bek’ap</string>
     <string name="settings_retention_title">Sambat ko rakhna</string>
     <string name="settings_retention_off">Jaejug</string>
     <string name="settings_retention_days">%1$d din</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Aṭo-bekaup itihas</string>
     <string name="storage_backup_history_failed">bertha</string>
     <string name="storage_backup_history_restore">Jogao doho</string>
-    <string name="settings_section_messages">Sandes ko</string>
+    <string name="settings_section_messages">Chat ar sandes</string>
     <string name="settings_signature_title">Suhi</string>
     <string name="settings_signature_summary">O̠ḍok calak̕kan SMS ar MMS re apnar suhiạ jogao me. Auto-tela ar arhõ ko kol do̠ be̠go̠r suhiạ tahena.</string>
     <string name="settings_signature_text_title">Suhi lekha</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Cetan-jojom ṭhen 3 ḍot menu re tạp kate “Bạṛić seṭing ko ạḍi jạruṛa” bachao me.</string>
     <string name="permission_restricted_step_confirm">3. PIN se̠ kạṭic̕ kạṭic̕ kạṭic̕ kạṭic̕ kạṭic̕ kạṭic̕ kạṭic̕ kạṭic̕ kạṭic̕ kạṭic̕ kạṭic̕ kạṭic̕ kạṭic̕ kạṭic̕ kạṭic̕ kạṭic̕ kạṭic̕ “Allow” re ṭap me</string>
     <string name="permission_restricted_note">“Baṅgladisom reaḱ settings em” reaḱ pạhil kạmi tayom noa menu re ńelok̕a.</string>
+    <string name="settings_search_hint">Seṭing ko sendrae me̱</string>
+    <string name="settings_search_empty">Jahan seṭing baṅ ńamlena</string>
+    <string name="settings_section_rules">Niyom ar filter</string>
+    <string name="settings_section_sim">Sim karḍ</string>
+    <string name="settings_notifications_off_hint">Hijuk̕kan no̠tice do̠ bo̠nd gea — thir ghạṛić ar disạ dohoe reak̕ jãhãn porho do̠ baṅ tahena.</string>
+    <string name="settings_app_lock_status_on">On · So̠mbatko kho̠jo̠k̕ lạgit̕ PIN jạruṛa</string>
+    <string name="settings_app_lock_status_off">Off · Message ko jhić lạgit́ PIN reaḱ jạruṛ menak̕a</string>
+    <string name="settings_auto_backup_folder_hint">Pạhil do̠ mit̕ṭen backup folder bachao me</string>
+    <string name="settings_licenses_title">Khulạ sạriaḱ licence ko</string>
+    <string name="settings_licenses_summary">Apache 2.0 ar tesar hạṭiń reaḱ no̠tis</string>
+    <string name="settings_auto_backup_interval_title">Bekaup phrikuensi</string>
 </resources>

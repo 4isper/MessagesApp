@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Fa SMS nin MMS kwlaa sie i JSON nun mannzin sɔ’n su .</string>
     <string name="export_success">Be fa kɔ nvle uflɛ nun</string>
     <string name="export_failed">E kwlá faman be kɔman lika uflɛ</string>
-    <string name="settings_section_security">N\'ga sã tɛ numan lɛ</string>
+    <string name="settings_section_security">Sécurité &amp; confidentialité</string>
     <string name="settings_app_lock_title">Appli lakle</string>
     <string name="settings_app_lock_summary">Ɔ fata kɛ a ɲan PIN naan w’a kwla tike Messages .</string>
     <string name="settings_secure_window_title">Fiɛ i nun ndɛ’n appli kacifuɛ’n nun</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Be wunman aniɛn fi “%1$s” nun.</string>
     <string name="settings_section_notifications">N\'dɛ\'m</string>
     <string name="settings_notifications_title">Ndɛ nga be ba’n be su ndɛ’n</string>
-    <string name="settings_notifications_summary">Kle ndɛ nga be kan kle wɔ’n, ɔ nin SMS uflɛuflɛ’m be su tɛlɛ ndɛndɛ’n</string>
+    <string name="settings_notifications_summary">Kle ndɛ nga be kan kle sran mun’n, ɔ nin SMS nin MMS uflɛuflɛ’m be su tɛlɛ ndɛndɛ’n</string>
     <string name="settings_notification_channel">Système i nzɔliɛ like\'m</string>
     <string name="settings_notification_channel_summary">Son, vibration et Nán amun kle sran yalɛ .</string>
     <string name="settings_section_default_sim">SIM ng’ɔ o lɛ’n</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Reset à défaut</string>
     <string name="chat_vibration_title">Vibrasiɔn</string>
     <string name="chat_sound_custom">Son personnalisé</string>
-    <string name="settings_section_storage">Issie wlɛ</string>
+    <string name="settings_section_storage">Like sielɛ &amp; lika sielɛ</string>
     <string name="settings_retention_title">Fa ndɛ’m be sie</string>
     <string name="settings_retention_off">Ʃin kula</string>
     <string name="settings_retention_days">%1$d cɛn</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Histoire auto-backup</string>
     <string name="storage_backup_history_failed">wa kwla man</string>
     <string name="storage_backup_history_restore">Yo i wuflɛ</string>
-    <string name="settings_section_messages">Ndɛ\'m</string>
+    <string name="settings_section_messages">Chats &amp; messages</string>
     <string name="settings_signature_title">I signaturi</string>
     <string name="settings_signature_summary">Fa ɔ siɲe’n wla SMS nin MMS nga be kɔ’n be nun. Auto-réponse nin reenvoir be kaman be sa nun.</string>
     <string name="settings_signature_text_title">Texte n\'ga be siɲe</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Tin like nga be flɛ i kɛ menu nsan m’ɔ o nglo lɔ lika’n nun’n, kpɛkun fa “Allow paramètres restrictés” .</string>
     <string name="permission_restricted_step_confirm">3. Fa PIN annzɛ ɔ sa’n i nzɔliɛ’n fa jran su, kɔ i sin lɔ naan tin “Allow” su ekun .</string>
     <string name="permission_restricted_note">Kɛ be ko man sran’m be atin kpɛ klikli’n, like nga be flɛ i kɛ “Allow restricted settings”’n, ɔ fite mɛn sɔ’n nun.</string>
+    <string name="settings_search_hint">Kunndɛ ninnge’m be siesielɛ</string>
+    <string name="settings_search_empty">Be wunman like fi</string>
+    <string name="settings_section_rules">Mmla nin filtri</string>
+    <string name="settings_section_sim">karti SIM</string>
+    <string name="settings_notifications_off_hint">Notifications nga be ba’n, be timan — dɔ nga be ti diin’n, ɔ nin ndɛ nga be kpɛn sran’m be wla’n, be leman ta.</string>
+    <string name="settings_app_lock_status_on">On · PIN ng’ɔ fata kɛ be fa tike ndɛ’m be su’n</string>
+    <string name="settings_app_lock_status_off">Off · ɔ fata kɛ a ɲan PIN naan w’a tike ndɛ’m be su</string>
+    <string name="settings_auto_backup_folder_hint">Fa dossier kun m’ɔ ti backup’n i klikli nun .</string>
+    <string name="settings_licenses_title">License ouverte</string>
+    <string name="settings_licenses_summary">Apache 2.0 nin sran uflɛ’m be ndɛ’m be su .</string>
+    <string name="settings_auto_backup_interval_title">Fréquence de sauvegarde</string>
 </resources>

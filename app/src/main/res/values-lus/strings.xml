@@ -115,7 +115,7 @@
     <string name="settings_export_summary">SMS leh MMS zawng zawng hi JSON file angin he device ah hian save vek rawh</string>
     <string name="export_success">Export a ni</string>
     <string name="export_failed">Export theih a ni lo</string>
-    <string name="settings_section_security">Himna</string>
+    <string name="settings_section_security">Security &amp; mimal chanchin</string>
     <string name="settings_app_lock_title">App lock a ni</string>
     <string name="settings_app_lock_summary">Messages hawn nan PIN a ngai</string>
     <string name="settings_secure_window_title">App switcher ah content thup rawh</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">“%1$s” tih tawngkam hmuh tur a awm lo.</string>
     <string name="settings_section_notifications">Hriattirna te</string>
     <string name="settings_notifications_title">Message lo lut tur hriattirna</string>
-    <string name="settings_notifications_summary">SMS thar dawng tur chuan notification leh quick reply entir rawh</string>
+    <string name="settings_notifications_summary">SMS leh MMS thar tan notification entir leh quick reply</string>
     <string name="settings_notification_channel">System hriattirna settings a awm bawk</string>
     <string name="settings_notification_channel_summary">Sound, vibration leh Tibuai suh</string>
     <string name="settings_section_default_sim">SIM hmasa ber a ni</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Default ah reset leh rawh</string>
     <string name="chat_vibration_title">Vibration a awm</string>
     <string name="chat_sound_custom">Custom sound a ni</string>
-    <string name="settings_section_storage">Dahthatna</string>
+    <string name="settings_section_storage">Storage &amp; backup a awm bawk</string>
     <string name="settings_retention_title">Message te chu vawng reng rawh</string>
     <string name="settings_retention_off">Chatuan</string>
     <string name="settings_retention_days">%1$d ni</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Auto-backup a ni tawh</string>
     <string name="storage_backup_history_failed">hlawhchham</string>
     <string name="storage_backup_history_restore">Siamtha</string>
-    <string name="settings_section_messages">Thuchah te</string>
+    <string name="settings_section_messages">Chat &amp; message te pawh a awm bawk</string>
     <string name="settings_signature_title">Hmingziak</string>
     <string name="settings_signature_summary">I signature chu outgoing SMS leh MMS ah te dah la. Auto-replies leh resends te chu sign lohvin a awm thin.</string>
     <string name="settings_signature_text_title">Signature thuziak a ni</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. A chunglam dinglam sir a dot thum awmna menu chu tap la, “Allow restricted settings” tih kha thlang rawh.</string>
     <string name="permission_restricted_step_confirm">3. PIN emaw fingerprint emaw hmangin confirm la, kir leh la, “Allow” kha tap leh rawh</string>
     <string name="permission_restricted_note">Access phalsak tum hmasak ber hnuah he menu-ah hian “Allow restricted settings” tih item a rawn lang ang.</string>
+    <string name="settings_search_hint">Settings zawng rawh</string>
+    <string name="settings_search_empty">Settings hmuh tur a awm lo</string>
+    <string name="settings_section_rules">Rules &amp; filter hrang hrangte</string>
+    <string name="settings_section_sim">SIM card hmanga siam a ni</string>
+    <string name="settings_notifications_off_hint">Incoming notifications off — quiet hours leh reminder te hian nghawng a nei lo.</string>
+    <string name="settings_app_lock_status_on">On · Messages hawn nan PIN a ngai</string>
+    <string name="settings_app_lock_status_off">Off · Messages hawn nan PIN a ngai</string>
+    <string name="settings_auto_backup_folder_hint">Backup folder pakhat thlang hmasa phawt ang che</string>
+    <string name="settings_licenses_title">Open source licenses te pawh a awm bawk</string>
+    <string name="settings_licenses_summary">Apache 2.0 leh third-party hriattirna te a awm bawk</string>
+    <string name="settings_auto_backup_interval_title">Backup a awm fo thin</string>
 </resources>

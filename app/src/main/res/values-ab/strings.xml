@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Еиқәырхатәуп SMS-қәеи MMS-қәеи зегьы JSON фаилҵас абри аиқәыршәагаҿы</string>
     <string name="export_success">Аекспорт</string>
     <string name="export_failed">Аекспорт ауам</string>
-    <string name="settings_section_security">Ахьчара</string>
+    <string name="settings_section_security">Ашәарҭадареи амаӡареи</string>
     <string name="settings_app_lock_title">Апрограмма аркра</string>
     <string name="settings_app_lock_summary">Аацҳарақәа раартразы PIN-код аҭахуп</string>
     <string name="settings_secure_window_title">Апрограмма аиҭагага аҟны аҵакы ҵәахтәуп</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">“%1$s” азы бызшәақәа ыҟам</string>
     <string name="settings_section_notifications">Ардыргақәа</string>
     <string name="settings_notifications_title">Иаауа адырраҭарақәа рзы ардыррақәа</string>
-    <string name="settings_notifications_summary">Ардыргақәеи СМС ҿыцқәа рзы ирццаку аҭак аарԥшреи</string>
+    <string name="settings_notifications_summary">Иаарԥштәуп ардыррақәеи ирццаку аҭакҟаҵареи СМС-и ММС-и ҿыцқәа рзы</string>
     <string name="settings_notification_channel">Асистема ардырра архиарақәа</string>
     <string name="settings_notification_channel_summary">Абжьы, адырдырра, насгьы Уԥырхагамхан</string>
     <string name="settings_section_default_sim">Асим-карта ишыҟоу</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Адефолт ахь еиҭашьақәыргылатәуп</string>
     <string name="chat_vibration_title">Аҵысра</string>
     <string name="chat_sound_custom">Иҷыдоу абжьы</string>
-    <string name="settings_section_storage">Аҵәахырҭа</string>
+    <string name="settings_section_storage">Аҵәахырҭа &amp; аҵәахра</string>
     <string name="settings_retention_title">Аацҳарақәа рыхьчара</string>
     <string name="settings_retention_off">Наӡаӡа</string>
     <string name="settings_retention_days">%1$d мышқәа</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Авто-ҵәахра аҭоурых</string>
     <string name="storage_backup_history_failed">иуқәманшәалахаз</string>
     <string name="storage_backup_history_restore">Арҿыцра</string>
-    <string name="settings_section_messages">Аацҳарақәа</string>
+    <string name="settings_section_messages">Аицәажәарақәеи адырраҭарақәеи</string>
     <string name="settings_signature_title">Анапынҵа</string>
     <string name="settings_signature_summary">Унапынҵамҭа ацҵатәуп идәықәҵахо СМС-қәеи ММС-қәеи рахь. Авто-ҭакқәеи ҿыц ашьҭрақәеи рнапынҵамҭада иаанхоит.</string>
     <string name="settings_signature_text_title">Анапынҵамҭа атекст</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Хыхьтәи аарӷьарахьтәи акәакь аҿы иҟоу х-кәаԥк змоу амениу иақәыӷәӷәаны иалышәх «Азин аҭара ԥкра змам архиарақәа»</string>
     <string name="permission_restricted_step_confirm">3. PIN-кодла ма анацәаҭыԥла ишьақәшәырӷәӷәа, шәхынҳәны “Aзин” еиҭа шәықәыӷәӷәа</string>
     <string name="permission_restricted_note">«Азин аҭара ԥкра змоу архиарақәа» ҳәа ахьӡ змоу аелемент ари амениу аҿы иааԥшуеит раԥхьатәи анеирҭа азин аҭара аҽазышәара ашьҭахь.</string>
+    <string name="settings_search_hint">Аԥшаара архиарақәа</string>
+    <string name="settings_search_empty">Архиарақәа ыҟам</string>
+    <string name="settings_section_rules">Аԥҟарақәеи афильтрқәеи</string>
+    <string name="settings_section_sim">Асим-картақәа</string>
+    <string name="settings_notifications_off_hint">Иаауа ардыррақәа ҿыхуп — аҭынчратә сааҭқәеи агәаларшәарақәеи ԥсыхәа рымам.</string>
+    <string name="settings_app_lock_status_on">Иаҿакуп · Аацҳарақәа раартразы PIN-код аҭахуп</string>
+    <string name="settings_app_lock_status_off">Иҿыхуп · Аацҳарақәа раартразы PIN-код аҭахуп</string>
+    <string name="settings_auto_backup_folder_hint">Раԥхьа аҵәахратә папка алхтәуп</string>
+    <string name="settings_licenses_title">Иаарту ахыҵхырҭа алицензиақәа</string>
+    <string name="settings_licenses_summary">Apache 2.0 насгьы ахԥатәи аган ардыррақәа</string>
+    <string name="settings_auto_backup_interval_title">Аҵәахратә лассыласра</string>
 </resources>

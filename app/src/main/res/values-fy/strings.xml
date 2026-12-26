@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Bewarje alle SMS en MMS as in JSON-bestân op dit apparaat</string>
     <string name="export_success">Eksportearre</string>
     <string name="export_failed">Koe net eksportearje</string>
-    <string name="settings_section_security">Feiligens</string>
+    <string name="settings_section_security">Feiligens &amp; privacy</string>
     <string name="settings_app_lock_title">App slot</string>
     <string name="settings_app_lock_summary">Fereaskje in PIN om Berjochten te iepenjen</string>
     <string name="settings_secure_window_title">Ferbergje ynhâld yn app-wikseler</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Gjin talen fûn foar “%1$s”</string>
     <string name="settings_section_notifications">Notifikaasjes</string>
     <string name="settings_notifications_title">Notifikaasjes fan ynkommende berjochten</string>
-    <string name="settings_notifications_summary">Lit notifikaasjes sjen en fluch antwurd foar nije SMS</string>
+    <string name="settings_notifications_summary">Lit notifikaasjes en fluch antwurd sjen foar nije SMS en MMS</string>
     <string name="settings_notification_channel">Systeem notifikaasje ynstellings</string>
     <string name="settings_notification_channel_summary">Lûd, trilling en net steure</string>
     <string name="settings_section_default_sim">Standert SIM</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Weromsette nei standert</string>
     <string name="chat_vibration_title">Vibraasje</string>
     <string name="chat_sound_custom">Oanpaste lûd</string>
-    <string name="settings_section_storage">Opslach</string>
+    <string name="settings_section_storage">Opslach &amp; backup</string>
     <string name="settings_retention_title">Berjochten hâlde</string>
     <string name="settings_retention_off">Ivich</string>
     <string name="settings_retention_days">%1$d dagen</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Auto-backup skiednis</string>
     <string name="storage_backup_history_failed">mislearre</string>
     <string name="storage_backup_history_restore">Weromsette</string>
-    <string name="settings_section_messages">Berjochten</string>
+    <string name="settings_section_messages">Chats &amp; berjochten</string>
     <string name="settings_signature_title">Hantekening</string>
     <string name="settings_signature_summary">Foegje jo hantekening ta oan útgeande SMS en MMS. Auto-antwurden en opnij ferstjoeren bliuwe net ûndertekene.</string>
     <string name="settings_signature_text_title">Hantekening tekst</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Tik op it menu mei trije punten yn \'e rjochter boppeste hoeke en kies \"Beheinde ynstellings tastean\"</string>
     <string name="permission_restricted_step_confirm">3. Befêstigje mei PIN of fingerprint, gean werom en tap \"Tastean\" wer</string>
     <string name="permission_restricted_note">It item \"Tastean beheinde ynstellings\" ferskynt yn dit menu nei de earste besykjen om tagong ta te stean.</string>
+    <string name="settings_search_hint">Sykje ynstellings</string>
+    <string name="settings_search_empty">Gjin ynstellings fûn</string>
+    <string name="settings_section_rules">Regels en filters</string>
+    <string name="settings_section_sim">SIM kaarten</string>
+    <string name="settings_notifications_off_hint">Ynkommende notifikaasjes binne út - stille oeren en herinneringen hawwe gjin effekt.</string>
+    <string name="settings_app_lock_status_on">Oan · PIN fereaske om Berjochten te iepenjen</string>
+    <string name="settings_app_lock_status_off">Off · easkje in PIN om Berjochten te iepenjen</string>
+    <string name="settings_auto_backup_folder_hint">Kies earst in reservekopymap</string>
+    <string name="settings_licenses_title">Iepen boarne lisinsjes</string>
+    <string name="settings_licenses_summary">Apache 2.0 en meidielings fan tredden</string>
+    <string name="settings_auto_backup_interval_title">Reservekopy frekwinsje</string>
 </resources>

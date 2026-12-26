@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Sungeni amashiwi yonse aya SMS na MMS nga failo ya JSON pali ici cibombelo</string>
     <string name="export_success">Ukutuma kunse</string>
     <string name="export_failed">Teti cikonke ukutuma kunse</string>
-    <string name="settings_section_security">Ubucingo</string>
+    <string name="settings_section_security">Ubucingililo &amp; inkama</string>
     <string name="settings_app_lock_title">Ukufunga app</string>
     <string name="settings_app_lock_summary">Mulefwaya PIN pakuti mwisule Amashiwi</string>
     <string name="settings_secure_window_title">Fiseni ifyaba muli app</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Tapali ifitundu ifyasangwa ifya “%1$s”</string>
     <string name="settings_section_notifications">Ifishibisho</string>
     <string name="settings_notifications_title">Ifishibisho fya mashiwi ayaleisa</string>
-    <string name="settings_notifications_summary">Langisheni ifishibisho no kwasuka bwangu kuli SMS iipya</string>
+    <string name="settings_notifications_summary">Langisheni ifishibisho no kwasuka bwangu kuli SMS na MMS iipya</string>
     <string name="settings_notification_channel">Imitantikile ya fishibisho fya mibombele</string>
     <string name="settings_notification_channel_summary">Iciunda, ukutenta no Mwisakamika</string>
     <string name="settings_section_default_sim">SIM iyabako</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Ukubweseshamo ku fyakubalilapo</string>
     <string name="chat_vibration_title">Ukutenteka</string>
     <string name="chat_sound_custom">Iciunda icapangwa</string>
-    <string name="settings_section_storage">Umwakusungila</string>
+    <string name="settings_section_storage">Ukusunga &amp; ukusunga</string>
     <string name="settings_retention_title">Sunga amashiwi</string>
     <string name="settings_retention_off">Umuyaya</string>
     <string name="settings_retention_days">%1$d inshiku</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Ilyashi lya kale ilya kusunga</string>
     <string name="storage_backup_history_failed">ukufilwa</string>
     <string name="storage_backup_history_restore">Ukubwekeshepo</string>
-    <string name="settings_section_messages">Amashiwi</string>
+    <string name="settings_section_messages">Ukulanshanya na mashiwi</string>
     <string name="settings_signature_title">Ukusaina</string>
     <string name="settings_signature_summary">Lundako ukusaina kobe kuli SMS na MMS iyafuma. Amasuko ayaibela no kutuma nakabili tayasainilwe.</string>
     <string name="settings_signature_text_title">Ifilembo fyakusaina</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Tinikeni pa menyu ya tudodo tutatu mu cifutu ca pa muulu ku kulyo no kusalapo “Suminisheni ukubika ifintu ifyakanishiwa” .</string>
     <string name="permission_restricted_step_confirm">3. Shininkisheni na PIN nelyo ifishibilo fya minwe, bweleleni no kutapa “Suminisheni” na kabili .</string>
     <string name="permission_restricted_note">Icikomo ca kuti “Suminisheni ifintu ifikanshiwa” cimoneka muli iyi menyu pa numa ya kwesha kwa kubalilapo ukusuminisha ukufikako.</string>
+    <string name="settings_search_hint">Imitantikile ya kufwaya</string>
+    <string name="settings_search_empty">Tapali imitantikile iyasangwa</string>
+    <string name="settings_section_rules">Amafunde ne fyakusalapo</string>
+    <string name="settings_section_sim">Amakaadi ya SIM</string>
+    <string name="settings_notifications_off_hint">Ifishibisho ifiisa fyaliimikwa — insa sha mutelelwe ne fibukisho tafyakwata amaka.</string>
+    <string name="settings_app_lock_status_on">Pa · PIN ilekabilwa pa kwisula Amashiwi</string>
+    <string name="settings_app_lock_status_off">Ukuleka · ukufwaya PIN pakuti wisule Amashiwi</string>
+    <string name="settings_auto_backup_folder_hint">Saleni intanshi icibikilo cakusungilamo</string>
+    <string name="settings_licenses_title">Amalayisensi ayaisulwa</string>
+    <string name="settings_licenses_summary">Apache 2.0 ne fishibisho fya bambi</string>
+    <string name="settings_auto_backup_interval_title">Imiku iingi iya kubwesha</string>
 </resources>

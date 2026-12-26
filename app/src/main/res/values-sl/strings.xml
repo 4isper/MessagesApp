@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Shranite vsa sporočila SMS in MMS kot datoteko JSON v tej napravi</string>
     <string name="export_success">Izvoženo</string>
     <string name="export_failed">Ni bilo mogoče izvoziti</string>
-    <string name="settings_section_security">Varnost</string>
+    <string name="settings_section_security">Varnost in zasebnost</string>
     <string name="settings_app_lock_title">Zaklepanje aplikacij</string>
     <string name="settings_app_lock_summary">Zahtevaj PIN za odpiranje sporočil</string>
     <string name="settings_secure_window_title">Skrij vsebino v preklopniku aplikacij</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Ni jezikov za »%1$s«</string>
     <string name="settings_section_notifications">Obvestila</string>
     <string name="settings_notifications_title">Obvestila o dohodnih sporočilih</string>
-    <string name="settings_notifications_summary">Pokaži obvestila in hiter odgovor za nov SMS</string>
+    <string name="settings_notifications_summary">Prikaz obvestil in hiter odgovor za nova sporočila SMS in MMS</string>
     <string name="settings_notification_channel">Nastavitve sistemskih obvestil</string>
     <string name="settings_notification_channel_summary">Zvok, vibriranje in način Ne moti</string>
     <string name="settings_section_default_sim">Privzeta SIM</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Ponastavi na privzeto</string>
     <string name="chat_vibration_title">Vibracije</string>
     <string name="chat_sound_custom">Zvok po meri</string>
-    <string name="settings_section_storage">Shranjevanje</string>
+    <string name="settings_section_storage">Shranjevanje in varnostno kopiranje</string>
     <string name="settings_retention_title">Shrani sporočila</string>
     <string name="settings_retention_off">Za vedno</string>
     <string name="settings_retention_days">%1$d dni</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Zgodovina samodejnega varnostnega kopiranja</string>
     <string name="storage_backup_history_failed">ni uspelo</string>
     <string name="storage_backup_history_restore">Obnovi</string>
-    <string name="settings_section_messages">Sporočila</string>
+    <string name="settings_section_messages">Klepeti in sporočila</string>
     <string name="settings_signature_title">Podpis</string>
     <string name="settings_signature_summary">Dodajte svoj podpis odhodnim SMS in MMS. Samodejni odgovori in ponovna pošiljanja ostanejo nepodpisani.</string>
     <string name="settings_signature_text_title">Besedilo podpisa</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Tapnite meni s tremi pikami v zgornjem desnem kotu in izberite »Dovoli omejene nastavitve«.</string>
     <string name="permission_restricted_step_confirm">3. Potrdite s kodo PIN ali prstnim odtisom, pojdite nazaj in znova tapnite »Dovoli«.</string>
     <string name="permission_restricted_note">Element »Dovoli omejene nastavitve« se prikaže v tem meniju po prvem poskusu dovolitve dostopa.</string>
+    <string name="settings_search_hint">Nastavitve iskanja</string>
+    <string name="settings_search_empty">Ni nastavitev</string>
+    <string name="settings_section_rules">Pravila in filtri</string>
+    <string name="settings_section_sim">SIM kartice</string>
+    <string name="settings_notifications_off_hint">Dohodna obvestila so izklopljena — mirne ure in opomniki nimajo učinka.</string>
+    <string name="settings_app_lock_status_on">Vklopljeno · Za odpiranje sporočil je potrebna koda PIN</string>
+    <string name="settings_app_lock_status_off">Izklopljeno · zahtevaj PIN za odpiranje sporočil</string>
+    <string name="settings_auto_backup_folder_hint">Najprej izberite mapo za varnostno kopijo</string>
+    <string name="settings_licenses_title">Odprtokodne licence</string>
+    <string name="settings_licenses_summary">Apache 2.0 in obvestila tretjih oseb</string>
+    <string name="settings_auto_backup_interval_title">Pogostost varnostnega kopiranja</string>
 </resources>

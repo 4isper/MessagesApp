@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Saglabājiet visas SMS un MMS kā JSON failu šajā ierīcē</string>
     <string name="export_success">Eksportēts</string>
     <string name="export_failed">Nevarēja eksportēt</string>
-    <string name="settings_section_security">Drošība</string>
+    <string name="settings_section_security">Drošība un privātums</string>
     <string name="settings_app_lock_title">Lietotņu bloķēšana</string>
     <string name="settings_app_lock_summary">Pieprasīt PIN, lai atvērtu lietotni Ziņojumi</string>
     <string name="settings_secure_window_title">Paslēpt saturu lietotņu pārslēdzējā</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Vaicājumam “%1$s” nav atrasta neviena valoda</string>
     <string name="settings_section_notifications">Paziņojumi</string>
     <string name="settings_notifications_title">Ienākošo ziņojumu paziņojumi</string>
-    <string name="settings_notifications_summary">Rādīt paziņojumus un ātru atbildi uz jaunām īsziņām</string>
+    <string name="settings_notifications_summary">Rādīt paziņojumus un ātru atbildi uz jaunām SMS un MMS</string>
     <string name="settings_notification_channel">Sistēmas paziņojumu iestatījumi</string>
     <string name="settings_notification_channel_summary">Skaņa, vibrācija un režīms Netraucēt</string>
     <string name="settings_section_default_sim">Noklusējuma SIM</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Atiestatīt uz noklusējuma vērtību</string>
     <string name="chat_vibration_title">Vibrācija</string>
     <string name="chat_sound_custom">Pielāgota skaņa</string>
-    <string name="settings_section_storage">Uzglabāšana</string>
+    <string name="settings_section_storage">Krātuve un dublēšana</string>
     <string name="settings_retention_title">Saglabājiet ziņas</string>
     <string name="settings_retention_off">Uz visiem laikiem</string>
     <string name="settings_retention_days">%1$d dienas</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Automātiskās dublēšanas vēsture</string>
     <string name="storage_backup_history_failed">neizdevās</string>
     <string name="storage_backup_history_restore">Atjaunot</string>
-    <string name="settings_section_messages">Ziņojumi</string>
+    <string name="settings_section_messages">Tērzēšana un ziņas</string>
     <string name="settings_signature_title">Paraksts</string>
     <string name="settings_signature_summary">Pievienojiet savu parakstu izejošajām SMS un MMS. Automātiskās atbildes un atkārtotas sūtīšanas paliek neparakstītas.</string>
     <string name="settings_signature_text_title">Paraksta teksts</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Pieskarieties trīs punktu izvēlnei augšējā labajā stūrī un izvēlieties “Atļaut ierobežotos iestatījumus”.</string>
     <string name="permission_restricted_step_confirm">3. Apstipriniet ar PIN vai pirksta nospiedumu, dodieties atpakaļ un vēlreiz pieskarieties “Atļaut”.</string>
     <string name="permission_restricted_note">Vienums “Atļaut ierobežotos iestatījumus” parādās šajā izvēlnē pēc pirmā mēģinājuma atļaut piekļuvi.</string>
+    <string name="settings_search_hint">Meklēšanas iestatījumi</string>
+    <string name="settings_search_empty">Iestatījumi nav atrasti</string>
+    <string name="settings_section_rules">Noteikumi un filtri</string>
+    <string name="settings_section_sim">SIM kartes</string>
+    <string name="settings_notifications_off_hint">Ienākošie paziņojumi ir izslēgti — klusajām stundām un atgādinājumiem nav nekādas ietekmes.</string>
+    <string name="settings_app_lock_status_on">Ieslēgts · Lai atvērtu lietotni Ziņojumi, nepieciešams PIN</string>
+    <string name="settings_app_lock_status_off">Izslēgts · pieprasīt PIN, lai atvērtu lietotni Ziņas</string>
+    <string name="settings_auto_backup_folder_hint">Vispirms izvēlieties dublējuma mapi</string>
+    <string name="settings_licenses_title">Atvērtā pirmkoda licences</string>
+    <string name="settings_licenses_summary">Apache 2.0 un trešo pušu paziņojumi</string>
+    <string name="settings_auto_backup_interval_title">Rezerves kopēšanas biežums</string>
 </resources>

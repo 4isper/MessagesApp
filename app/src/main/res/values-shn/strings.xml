@@ -115,7 +115,7 @@
     <string name="settings_export_summary">သိမ်းဝႆႉ SMS လႄႈ MMS တင်းမူတ်း ႁႂ်ႈပဵၼ် JSON file တီႈၼႂ်းၶိူင်ႈၼႆႉ</string>
     <string name="export_success">သူင်ႇဢွၵ်ႇ</string>
     <string name="export_failed">သူင်ႇဢွၵ်ႇဢမ်ႇလႆႈ</string>
-    <string name="settings_section_security">လွင်ႈႁူမ်ႇလူမ်ႈ</string>
+    <string name="settings_section_security">လွင်ႈႁူမ်ႇလူမ်ႈ &amp; လွင်ႈသုၼ်ႇတူဝ်</string>
     <string name="settings_app_lock_title">ပိၵ်ႉဢႅပ်ႉ</string>
     <string name="settings_app_lock_summary">လူဝ်ႇ PIN တႃႇပိုတ်ႇလိၵ်ႈ</string>
     <string name="settings_secure_window_title">လပ်ႉၶေႃႈၼမ်းၼႂ်း ၶိူင်ႈလႅၵ်ႈလၢႆႈဢႅပ်ႉ</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">ဢမ်ႇႁၼ်ၽႃႇသႃႇ တွၼ်ႈတႃႇ “%1$s”</string>
     <string name="settings_section_notifications">ၶေႃႈၸီႉသင်ႇ</string>
     <string name="settings_notifications_title">ၶေႃႈၸီႉသင်ႇ ၶေႃႈၵႂၢမ်း ဢၼ်ၶဝ်ႈမႃး</string>
-    <string name="settings_notifications_summary">ၼႄပၼ်ၶေႃႈၸီႉသင်ႇလႄႈ တွပ်ႇၶိုၼ်းဝႆးဝႆး တွၼ်ႈတႃႇ SMS မႂ်ႇ</string>
+    <string name="settings_notifications_summary">ၼႄပၼ်ၶေႃႈၸီႉသင်ႇလႄႈ တွပ်ႇၶိုၼ်းဝႆးဝႆး တွၼ်ႈတႃႇ SMS လႄႈ MMS မႂ်ႇ</string>
     <string name="settings_notification_channel">လွင်ႈတမ်းဝၢင်း ၶေႃႈၸီႉသင်ႇ ၶိူင်ႈၸၢၵ်ႈ</string>
     <string name="settings_notification_channel_summary">သဵင်၊သၼ်ႇဝႆ လႄႈ ယႃႇပေယႃႉၵဝ်း</string>
     <string name="settings_section_default_sim">SIM ဢၼ်ပဵၼ်ပိူင်ၵဝ်ႇ</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">ၶိုၼ်းမႄးပဵၼ်ပိူင်ၵဝ်ႇ</string>
     <string name="chat_vibration_title">လွင်ႈသၼ်ႇဝႆ</string>
     <string name="chat_sound_custom">သဵင်ၶိုၵ်ႉတွၼ်း</string>
-    <string name="settings_section_storage">တီႈသိမ်းၶူဝ်း</string>
+    <string name="settings_section_storage">တီႈသိမ်းဝႆႉလႄႈ တႃႇႁဵတ်း backup</string>
     <string name="settings_retention_title">သိမ်းဝႆႉၶေႃႈၵႂၢမ်း</string>
     <string name="settings_retention_off">တေႃႇၸူဝ်ႊ</string>
     <string name="settings_retention_days">%1$d ဝၼ်း</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">ပိုၼ်းႁဵတ်း Backup ႁင်းမၼ်း</string>
     <string name="storage_backup_history_failed">တူၵ်းသုမ်း</string>
     <string name="storage_backup_history_restore">ၶိုၼ်းဝႆႉၶိုၼ်း</string>
-    <string name="settings_section_messages">ၶေႃႈၵႂၢမ်း</string>
+    <string name="settings_section_messages">ၶၢဝ်ႇငၢဝ်း လႄႈ လိၵ်ႈသူင်ႇ</string>
     <string name="settings_signature_title">လၢႆးမိုဝ်း</string>
     <string name="settings_signature_summary">သႂ်ႇလူင်းလၢႆးမိုဝ်း တီႈၼႂ်း SMS လႄႈ MMS ဢၼ်ဢွၵ်ႇ။ ဢၼ်တွပ်ႇၶိုၼ်း လႄႈ ဢၼ်သူင်ႇၶိုၼ်းၼၼ်ႉ ဢမ်ႇလႆႈလူင်းလၢႆးမိုဝ်း။</string>
     <string name="settings_signature_text_title">လိၵ်ႈလူင်းလၢႆးမိုဝ်း</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. ၼဵၵ်းတီႈ ဢၼ်မီးသၢမ်ၸုတ်ႇ ဢၼ်မီးတီႈ ၽၢႆႇၼိူဝ် ၽၢႆႇၶႂႃၼၼ်ႉသေ လိူၵ်ႈဢဝ် “ပၼ်ၶႂၢင်ႉ လွင်ႈႁႄႉႁၢမ်ႈ” ။</string>
     <string name="permission_restricted_step_confirm">3. ဢဝ် PIN ဢမ်ႇၼၼ် ႁွႆးမိုဝ်းသေ မၵ်းမၼ်ႈ ၶိုၼ်းၵႂႃႇၼဵၵ်း “Allow” ၶိုၼ်း</string>
     <string name="permission_restricted_note">ဝၢႆးသေ ၶတ်းၸႂ်ပၼ်ၶႂၢင်ႉ တႃႇၶဝ်ႈတူၺ်း ပွၵ်ႈဢွၼ်တၢင်းသုတ်းယဝ်ႉ ၼႂ်းမႅၼ်ႇၼူဝ်ႇၼႆႉ တေဢွၵ်ႇမႃး တီႈ “ပၼ်ၶႂၢင်ႉ လွင်ႈတမ်းဝၢင်း ဢၼ်ႁႄႉႁၢမ်ႈဝႆႉ” ၼၼ်ႉယဝ်ႉ။</string>
+    <string name="settings_search_hint">ၶူၼ်ႉႁႃ လွင်ႈတမ်းဝၢင်း</string>
+    <string name="settings_search_empty">ဢမ်ႇႁၼ်လွင်ႈတမ်းဝၢင်း</string>
+    <string name="settings_section_rules">ပၵ်းပိူင်လႄႈ ၶိူင်ႈထတ်း</string>
+    <string name="settings_section_sim">သိမ်ႇၵၢတ်ႉ</string>
+    <string name="settings_notifications_off_hint">ၶေႃႈၸီႉသင်ႇ ဢၼ်ၶဝ်ႈမႃးၼၼ်ႉ ပိၵ်ႉဝႆႉ — ၶၢဝ်းယၢမ်း ဢၼ်ယဵၼ်သီႇသီႇ လႄႈ ၶေႃႈၾၢင်ႉ ဢမ်ႇမီးၽွၼ်းလီသင်။</string>
+    <string name="settings_app_lock_status_on">On · လူဝ်ႇ PIN တႃႇပိုတ်ႇလိၵ်ႈ</string>
+    <string name="settings_app_lock_status_off">Off · လူဝ်ႇ PIN တႃႇပိုတ်ႇလိၵ်ႈ</string>
+    <string name="settings_auto_backup_folder_hint">လိူၵ်ႈဢဝ် ၽူဝ်ႇတႃႇ ဢၼ်တေႁဵတ်း Backup ဢွၼ်တၢင်း</string>
+    <string name="settings_licenses_title">မၢႆၾၢင်ပိုတ်ႇၽုၺ်ႇ</string>
+    <string name="settings_licenses_summary">Apache 2.0 လႄႈ ၶေႃႈသင်ႇ ၽၢႆႇသၢမ်</string>
+    <string name="settings_auto_backup_interval_title">လွင်ႈၵမ်းၵမ်းႁဵတ်း Backup</string>
 </resources>

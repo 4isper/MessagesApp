@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Ku kaydi dhammaan SMS iyo MMS sidii faylka JSON ee qalabkan</string>
     <string name="export_success">La dhoofiyo</string>
     <string name="export_failed">Waa la dhoofin kari waayay</string>
-    <string name="settings_section_security">Amniga</string>
+    <string name="settings_section_security">Amniga &amp; asturnaanta</string>
     <string name="settings_app_lock_title">App quful</string>
     <string name="settings_app_lock_summary">U baahan PIN si aad fariimaha u furto</string>
     <string name="settings_secure_window_title">Ku qari macluumaadka ku jira beddelaha abka</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Looma helin luqado \"%1$s\"</string>
     <string name="settings_section_notifications">Ogeysiisyada</string>
     <string name="settings_notifications_title">Ogeysiinta fariinta soo socota</string>
-    <string name="settings_notifications_summary">Muuji ogeysiisyo iyo jawaab degdeg ah SMS cusub</string>
+    <string name="settings_notifications_summary">Muuji ogeysiisyo iyo jawaab degdeg ah SMS iyo MMS cusub</string>
     <string name="settings_notification_channel">Dejinta ogeysiinta nidaamka</string>
     <string name="settings_notification_channel_summary">Cod, gariir oo ha qasin</string>
     <string name="settings_section_default_sim">SIM-ka caadiga ah</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Dib u deji si aan caadi ahayn</string>
     <string name="chat_vibration_title">Gariir</string>
     <string name="chat_sound_custom">Codka gaarka ah</string>
-    <string name="settings_section_storage">Kaydinta</string>
+    <string name="settings_section_storage">Kaydinta &amp; kaydinta</string>
     <string name="settings_retention_title">Hayso fariimaha</string>
     <string name="settings_retention_off">Waligaa</string>
     <string name="settings_retention_days">%1$d maalmood</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Taariikhda dib u celinta tooska ah</string>
     <string name="storage_backup_history_failed">fashilantay</string>
     <string name="storage_backup_history_restore">Soo celi</string>
-    <string name="settings_section_messages">Fariimaha</string>
+    <string name="settings_section_messages">Sheeko &amp; fariimo</string>
     <string name="settings_signature_title">Saxeexa</string>
     <string name="settings_signature_summary">Ku dar saxeexaaga SMS-ka baxaya iyo MMS. Jawaabaha otomaatiga ah iyo soo celinta ayaa ah mid aan saxiixin.</string>
     <string name="settings_signature_text_title">Qoraalka saxiixa</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Taabo liiska saddexda dhibcood ee geeska sare ee midig oo dooro \"Oggolow goobaha xaddidan\"</string>
     <string name="permission_restricted_step_confirm">3. Ku xaqiiji PIN ama faraha, dib u noqo oo taabo \"Oggolow\" mar labaad</string>
     <string name="permission_restricted_note">Shayga \"Ogolow xaddidaadaha xaddidan\" ayaa ka muuqda liiskan ka dib isku daygii ugu horreeyay ee oggolaanshaha gelitaanka.</string>
+    <string name="settings_search_hint">Goobaha raadinta</string>
+    <string name="settings_search_empty">Wax dejin ah lama helin</string>
+    <string name="settings_section_rules">Xeerarka &amp; filtarrada</string>
+    <string name="settings_section_sim">SIM-kaarka</string>
+    <string name="settings_notifications_off_hint">Ogeysiisyada soo socdaa waa dansan yihiin - saacado aamusan iyo xasuusiyayaashu wax saamayn ah kuma laha.</string>
+    <string name="settings_app_lock_status_on">Daar · PIN ayaa loo baahan yahay si loo furo fariimaha</string>
+    <string name="settings_app_lock_status_off">Demin · u baahan PIN si aad fariimaha u furto</string>
+    <string name="settings_auto_backup_folder_hint">Marka hore dooro galka kaydinta</string>
+    <string name="settings_licenses_title">Shatiyada isha furan</string>
+    <string name="settings_licenses_summary">Apache 2.0 iyo ogeysiisyada qolo saddexaad</string>
+    <string name="settings_auto_backup_interval_title">Inta jeer ee kaabta</string>
 </resources>

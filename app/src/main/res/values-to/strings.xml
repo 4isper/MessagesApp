@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Tauhi \'a e SMS mo e MMS kotoa pe ko ha faile JSON \'i he device ko \'eni .</string>
     <string name="export_success">Fakahū atu ki tuʻapuleʻanga</string>
     <string name="export_failed">Na\'e \'ikai lava ke \'ave ki tu\'apule\'anga</string>
-    <string name="settings_section_security">Malu\'i</string>
+    <string name="settings_section_security">Malu &amp; fakapulipuli</string>
     <string name="settings_app_lock_title">Loka App</string>
     <string name="settings_app_lock_summary">Fiema\'u ha PIN ke fakaava \'a e ngaahi fekau .</string>
     <string name="settings_secure_window_title">Fufū ʻa e kakanó ʻi he switcher ʻo e polokalamá</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">\'Oku \'ikai ke ma\'u ha ngaahi lea ki he “%1$s”</string>
     <string name="settings_section_notifications">Ngaahi Fakatokanga</string>
     <string name="settings_notifications_title">Ngaahi fakatokanga fekau \'oku ha\'u</string>
-    <string name="settings_notifications_summary">Faka\'ali\'ali \'a e ngaahi fakatokanga mo e tali vave ki he SMS fo\'ou</string>
+    <string name="settings_notifications_summary">Faka\'ali\'ali \'a e ngaahi fakatokanga mo e tali vave ki he SMS mo e MMS fo\'ou</string>
     <string name="settings_notification_channel">Ngaahi fokotuʻutuʻu fakatokanga ʻo e sisitemí</string>
     <string name="settings_notification_channel_summary">Le\'o, ngaueue mo e \'Oua \'e Fakahoha\'asi .</string>
     <string name="settings_section_default_sim">SIM tu\'uma\'u</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Toe fakafoki ki he default</string>
     <string name="chat_vibration_title">Ngaue</string>
     <string name="chat_sound_custom">Le\'o angamaheni</string>
-    <string name="settings_section_storage">Tuku\'anga me\'a</string>
+    <string name="settings_section_storage">Tauhi\'anga &amp; backup</string>
     <string name="settings_retention_title">Tauhi e ngaahi fekau .</string>
     <string name="settings_retention_off">Ta\'engata</string>
     <string name="settings_retention_days">%1$d \'aho</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Hisitōlia fakafoki ʻotomētiká</string>
     <string name="storage_backup_history_failed">tōo</string>
     <string name="storage_backup_history_restore">Fakafoki</string>
-    <string name="settings_section_messages">Ngaahi pōpoaki</string>
+    <string name="settings_section_messages">Ngaahi talanoa &amp; ngaahi fekau</string>
     <string name="settings_signature_title">Fakamo\'oni</string>
     <string name="settings_signature_summary">Tānaki atu hoʻo fakamoʻoni hingoá ki he SMS mo e MMS ʻoku ʻalu atu. \'Oku nofo \'a e ngaahi tali \'otometiki mo e resends \'o \'ikai fakamo\'oni hingoa.</string>
     <string name="settings_signature_text_title">Tohi fakamo\'oni hingoa</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Lomiʻi ʻa e menu toti ʻe tolu ʻi he tuliki ʻi ʻolunga-toʻomataʻu pea fili ʻa e “Fakaʻatā ʻa e ngaahi tuʻunga fakangatangata” .</string>
     <string name="permission_restricted_step_confirm">3. Fakapapau\'i \'aki \'a e PIN pe fingerprint, foki pea lomi\'i \'a e “Faka\'ata” toe .</string>
     <string name="permission_restricted_note">ʻOku ʻasi ʻa e meʻa “Fakaʻatā ʻa e ngaahi tuʻunga fakangatangatá” ʻi he menu ko ʻení hili ʻa e ʻuluaki feinga ke fakaʻatā ʻa e hū ki aí.</string>
+    <string name="settings_search_hint">Fekumi ki he ngaahi setingi</string>
+    <string name="settings_search_empty">\'Ikai ke ma\'u ha ngaahi setingi</string>
+    <string name="settings_section_rules">Ngaahi tu\'utu\'uni &amp; ngaahi filita</string>
+    <string name="settings_section_sim">Ngaahi kaati SIM</string>
+    <string name="settings_notifications_off_hint">\'Oku mate \'a e ngaahi fakatokanga \'oku ha\'u — \'oku \'ikai ha ola \'o e ngaahi houa fakalongolongo mo e ngaahi fakamanatu.</string>
+    <string name="settings_app_lock_status_on">On · PIN \'oku fie ma\'u ke fakaava \'a e ngaahi fekau</string>
+    <string name="settings_app_lock_status_off">Off · fie ma\'u ha PIN ke fakaava \'a e ngaahi fekau</string>
+    <string name="settings_auto_backup_folder_hint">Fili ha folder backup \'uluaki .</string>
+    <string name="settings_licenses_title">Ngaahi laiseni ma\'u\'anga fakamatala fakaava</string>
+    <string name="settings_licenses_summary">Apache 2.0 mo e ngaahi fakatokanga \'a e paati hono tolu .</string>
+    <string name="settings_auto_backup_interval_title">Tu\'o lahi \'o e backup</string>
 </resources>

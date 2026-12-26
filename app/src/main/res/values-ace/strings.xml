@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Simpan mandum SMS ngon MMS seubagoe file JSON bak alat nyoe .</string>
     <string name="export_success">Diekspor</string>
     <string name="export_failed">Hana jeuet ta eksport</string>
-    <string name="settings_section_security">Sikuriti</string>
+    <string name="settings_section_security">Keamanan &amp; privasi</string>
     <string name="settings_app_lock_title">Kunci aplikasi</string>
     <string name="settings_app_lock_summary">Peureulee PIN keu buka Peusan .</string>
     <string name="settings_secure_window_title">Peusom asoe lam peugantoe aplikasi</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Hana bahsa nyang meuteumeung keu “%1$s”</string>
     <string name="settings_section_notifications">Peunyata</string>
     <string name="settings_notifications_title">Peunyata peusan nyang tamong</string>
-    <string name="settings_notifications_summary">Peuleumah pemberitahuan dan balasan bagah keu SMS baro .</string>
+    <string name="settings_notifications_summary">Peuleumah pemberitahuan dan balasan bagah keu SMS dan MMS baro .</string>
     <string name="settings_notification_channel">Peuatoe pemberitahuan sistem</string>
     <string name="settings_notification_channel_summary">Su, getaran dan Bek Ganggu .</string>
     <string name="settings_section_default_sim">SIM lalai</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Reset keu awai</string>
     <string name="chat_vibration_title">Geutar</string>
     <string name="chat_sound_custom">Su adat</string>
-    <string name="settings_section_storage">Teumpat keubah sipeu peu</string>
+    <string name="settings_section_storage">Teumpat simpan &amp; cadangan</string>
     <string name="settings_retention_title">Simpan peusan</string>
     <string name="settings_retention_off">Seulama jih</string>
     <string name="settings_retention_days">%1$d uroe</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Riwayat cadangan otomatis</string>
     <string name="storage_backup_history_failed">hana sukseh</string>
     <string name="storage_backup_history_restore">Peuduek balek</string>
-    <string name="settings_section_messages">Peusan</string>
+    <string name="settings_section_messages">Chat &amp; peusan</string>
     <string name="settings_signature_title">Teken</string>
     <string name="settings_signature_summary">Tambah tandatangan droeneuh bak SMS ngon MMS nyang teuka. Balasan otomatis ngon kirem lom teutap hana tandatangan.</string>
     <string name="settings_signature_text_title">Teks tandatangan</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Tap menu lhee titek di sagoe uneun ateuh dan pilih “Izinkan pengaturan terbatas” .</string>
     <string name="permission_restricted_step_confirm">3. Konfirmasi ngon PIN atawa sidik jari, neuwoe dan neutap “Izinkan” lom .</string>
     <string name="permission_restricted_note">Item “Izinkan pengaturan terbatas” deuh lam menu nyoe lheuh usaha phon keu izinkan akses.</string>
+    <string name="settings_search_hint">Setelan mita</string>
+    <string name="settings_search_empty">Hana meuteumeung setting</string>
+    <string name="settings_section_rules">Aturan &amp; saringan</string>
+    <string name="settings_section_sim">Kartu SIM</string>
+    <string name="settings_notifications_off_hint">Peunyataan nyang tamong ka mate — jam seungap ngon peuingat hana efek.</string>
+    <string name="settings_app_lock_status_on">On · PIN nyang peureulee keu buka Peusan .</string>
+    <string name="settings_app_lock_status_off">Off · peureulee PIN keu buka Peusan .</string>
+    <string name="settings_auto_backup_folder_hint">Pileh saboh folder cadangan dilee .</string>
+    <string name="settings_licenses_title">Lisensi sumber teubuka</string>
+    <string name="settings_licenses_summary">Apache 2.0 ngon peunyata pihak keu lhee .</string>
+    <string name="settings_auto_backup_interval_title">Frekuensi cadangan</string>
 </resources>

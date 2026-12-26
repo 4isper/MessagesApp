@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Save all SMS an MMS as a JSON file pan dis device</string>
     <string name="export_success">Exported</string>
     <string name="export_failed">kudn export</string>
-    <string name="settings_section_security">Protecshan</string>
+    <string name="settings_section_security">Security &amp; privacy</string>
     <string name="settings_app_lock_title">App lock</string>
     <string name="settings_app_lock_summary">Yuh need a PIN fi open Messages</string>
     <string name="settings_secure_window_title">Hide content inna app switcher</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">No language find fi “%1$s”</string>
     <string name="settings_section_notifications">Notifications</string>
     <string name="settings_notifications_title">Incoming message notifications</string>
-    <string name="settings_notifications_summary">Show notifications an quick reply fi new SMS</string>
+    <string name="settings_notifications_summary">Show notifications an quick reply fi new SMS an MMS</string>
     <string name="settings_notification_channel">System notification settings</string>
     <string name="settings_notification_channel_summary">Sound, vibration an Do Not Disturb</string>
     <string name="settings_section_default_sim">Default SIM</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Reset to default</string>
     <string name="chat_vibration_title">Vibration</string>
     <string name="chat_sound_custom">Custom sound</string>
-    <string name="settings_section_storage">Storij</string>
+    <string name="settings_section_storage">Storage &amp; backup</string>
     <string name="settings_retention_title">Keep messages</string>
     <string name="settings_retention_off">Fi eva</string>
     <string name="settings_retention_days">%1$d days</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Auto-backup history</string>
     <string name="storage_backup_history_failed">neva pass</string>
     <string name="storage_backup_history_restore">Bring back</string>
-    <string name="settings_section_messages">Messages</string>
+    <string name="settings_section_messages">Chats &amp; messages</string>
     <string name="settings_signature_title">Signicha</string>
     <string name="settings_signature_summary">Add yuh signature to outgoing SMS an MMS. Auto-replies an resends stay unsigned.</string>
     <string name="settings_signature_text_title">Signature text</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Tap di three-dot menu inna di top-right corner an choose “Allow restricted settings”</string>
     <string name="permission_restricted_step_confirm">3. Confirm wid PIN or fingerprint, go back an tap “Allow” again</string>
     <string name="permission_restricted_note">Di “Allow restricted settings” item appear inna dis menu afta di first attempt fi allow access.</string>
+    <string name="settings_search_hint">Search settings</string>
+    <string name="settings_search_empty">No settings find</string>
+    <string name="settings_section_rules">Rules &amp; filters</string>
+    <string name="settings_section_sim">SIM cards</string>
+    <string name="settings_notifications_off_hint">Incoming notifications dem off — quiet hours an reminders have no effect.</string>
+    <string name="settings_app_lock_status_on">On · PIN required fi open Messages</string>
+    <string name="settings_app_lock_status_off">Off · require a PIN fi open Messages</string>
+    <string name="settings_auto_backup_folder_hint">Choose a backup folder fos</string>
+    <string name="settings_licenses_title">Open source licenses</string>
+    <string name="settings_licenses_summary">Apache 2.0 an third-party notices</string>
+    <string name="settings_auto_backup_interval_title">Backup frequency</string>
 </resources>

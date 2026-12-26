@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Збережіть усі SMS і MMS як файл JSON на цьому пристрої</string>
     <string name="export_success">Експортовано</string>
     <string name="export_failed">Не вдалося експортувати</string>
-    <string name="settings_section_security">Безпека</string>
+    <string name="settings_section_security">Безпека та конфіденційність</string>
     <string name="settings_app_lock_title">Блокування програми</string>
     <string name="settings_app_lock_summary">Вимагати PIN-код, щоб відкрити Повідомлення</string>
     <string name="settings_secure_window_title">Приховати вміст у перемикачі програм</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Не знайдено мов для «%1$s»</string>
     <string name="settings_section_notifications">Сповіщення</string>
     <string name="settings_notifications_title">Сповіщення про вхідні повідомлення</string>
-    <string name="settings_notifications_summary">Показувати сповіщення та швидку відповідь на нові SMS</string>
+    <string name="settings_notifications_summary">Показувати сповіщення та швидку відповідь на нові SMS та MMS</string>
     <string name="settings_notification_channel">Налаштування системних сповіщень</string>
     <string name="settings_notification_channel_summary">Звук, вібрація та режим «Не турбувати».</string>
     <string name="settings_section_default_sim">Стандартна SIM-карта</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Скинути до замовчування</string>
     <string name="chat_vibration_title">Вібрація</string>
     <string name="chat_sound_custom">Спеціальний звук</string>
-    <string name="settings_section_storage">Зберігання</string>
+    <string name="settings_section_storage">Зберігання та резервне копіювання</string>
     <string name="settings_retention_title">Зберігайте повідомлення</string>
     <string name="settings_retention_off">Назавжди</string>
     <string name="settings_retention_days">%1$d днів</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Історія автоматичного резервного копіювання</string>
     <string name="storage_backup_history_failed">не вдалося</string>
     <string name="storage_backup_history_restore">Відновити</string>
-    <string name="settings_section_messages">Повідомлення</string>
+    <string name="settings_section_messages">Чати та повідомлення</string>
     <string name="settings_signature_title">Підпис</string>
     <string name="settings_signature_summary">Додайте свій підпис до вихідних SMS і MMS. Автоматичні відповіді та повторне надсилання залишаються без підпису.</string>
     <string name="settings_signature_text_title">Текст підпису</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Торкніться меню з трьома крапками у верхньому правому куті та виберіть «Дозволити обмежені налаштування»</string>
     <string name="permission_restricted_step_confirm">3. Підтвердьте PIN-кодом або відбитком пальця, поверніться назад і знову натисніть «Дозволити».</string>
     <string name="permission_restricted_note">Пункт «Дозволити обмежені налаштування» з’являється в цьому меню після першої спроби дозволу доступу.</string>
+    <string name="settings_search_hint">Налаштування пошуку</string>
+    <string name="settings_search_empty">Налаштувань не знайдено</string>
+    <string name="settings_section_rules">Правила та фільтри</string>
+    <string name="settings_section_sim">SIM-карти</string>
+    <string name="settings_notifications_off_hint">Вхідні сповіщення вимкнено — години тиші та нагадування не діють.</string>
+    <string name="settings_app_lock_status_on">Увімкнено · Щоб відкрити повідомлення, потрібен PIN-код</string>
+    <string name="settings_app_lock_status_off">Вимкнено · вимагати PIN-код, щоб відкрити повідомлення</string>
+    <string name="settings_auto_backup_folder_hint">Спочатку виберіть папку резервного копіювання</string>
+    <string name="settings_licenses_title">Ліцензії з відкритим кодом</string>
+    <string name="settings_licenses_summary">Apache 2.0 і зауваження сторонніх розробників</string>
+    <string name="settings_auto_backup_interval_title">Частота резервного копіювання</string>
 </resources>

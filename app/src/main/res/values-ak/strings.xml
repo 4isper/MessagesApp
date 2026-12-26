@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Fa SMS ne MMS nyinaa sie sɛ JSON fael wɔ saa afiri yi so</string>
     <string name="export_success">Wɔde kɔ amannɔne</string>
     <string name="export_failed">Entumi mfa nkɔ amannɔne</string>
-    <string name="settings_section_security">Bammɔ</string>
+    <string name="settings_section_security">Ahobammɔ &amp; kokoam nsɛm</string>
     <string name="settings_app_lock_title">App lock no mu</string>
     <string name="settings_app_lock_summary">Hwehwɛ PIN na woatumi abue Messages</string>
     <string name="settings_secure_window_title">Fa emu nsɛm sie wɔ app switcher mu</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Wɔanhu kasa biara mma “%1$s” .</string>
     <string name="settings_section_notifications">Amanneɛbɔ ahorow</string>
     <string name="settings_notifications_title">Nkrasɛm a ɛba no ho amanneɛbɔ</string>
-    <string name="settings_notifications_summary">Kyerɛ amanneɛbɔ ne mmuae ntɛm ma SMS foforo</string>
+    <string name="settings_notifications_summary">Kyerɛ amanneɛbɔ ne mmuae ntɛm ma SMS ne MMS foforo</string>
     <string name="settings_notification_channel">System no amanneɛbɔ nhyehyɛe</string>
     <string name="settings_notification_channel_summary">Nnyigyei, wosow ne Nhaw adwene</string>
     <string name="settings_section_default_sim">SIM a wɔahyɛ da ayɛ</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Reset kɔ default so</string>
     <string name="chat_vibration_title">Wosow a ɛwosow</string>
     <string name="chat_sound_custom">Nnyigyei a wɔahyɛ da ayɛ</string>
-    <string name="settings_section_storage">Akoraeɛ</string>
+    <string name="settings_section_storage">Nneɛma a wɔkora so &amp; backup</string>
     <string name="settings_retention_title">Fa nkrasɛm sie</string>
     <string name="settings_retention_off">Daa</string>
     <string name="settings_retention_days">%1$d nna</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Auto-backup abakɔsɛm</string>
     <string name="storage_backup_history_failed">dii nkoguo</string>
     <string name="storage_backup_history_restore">San fa bra</string>
-    <string name="settings_section_messages">Nkrasɛm ahorow</string>
+    <string name="settings_section_messages">Nkɔmmɔbɔ &amp; nkrasɛm</string>
     <string name="settings_signature_title">Nsaanodin</string>
     <string name="settings_signature_summary">Fa wo nsaano nkyerɛwee ka SMS ne MMS a ɛrekɔ no ho. Auto-replies ne resends tra hɔ a wɔmfa wɔn nsa nhyɛ ase.</string>
     <string name="settings_signature_text_title">Nkyerɛwee a wɔde wɔn nsa hyɛ ase</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Klik menu a ɛwɔ nsensanee abiɛsa a ɛwɔ atifi nifa so no so na paw “Allow restricted settings” .</string>
     <string name="permission_restricted_step_confirm">3. Fa PIN anaa nsateaa nkyerɛwee si so dua, san kɔ akyi na pia “Ma kwan” bio</string>
     <string name="permission_restricted_note">“Allow restricted settings” ade no bɛda adi wɔ menu yi mu bere a woabɔ mmɔden a edi kan sɛ wobɛma kwan ma woakɔ mu no akyi.</string>
+    <string name="settings_search_hint">Hwehwɛ nhyehyɛe ahorow</string>
+    <string name="settings_search_empty">Wonhuu nhyehyɛe biara</string>
+    <string name="settings_section_rules">Mmara &amp; nsɛm a wɔde yiyi nneɛma mu</string>
+    <string name="settings_section_sim">SIM kaad ahorow</string>
+    <string name="settings_notifications_off_hint">Notifications a ɛba no adum — nnɔnhwerew a ɛyɛ komm ne nkaebɔ nni nkɛntɛnso biara.</string>
+    <string name="settings_app_lock_status_on">On · PIN a ɛho hia na woabue Messages</string>
+    <string name="settings_app_lock_status_off">Off · hwehwɛ PIN na woabue Messages</string>
+    <string name="settings_auto_backup_folder_hint">Di kan paw backup folda bi</string>
+    <string name="settings_licenses_title">Tumi krataa a wɔde ma a wɔabue ano</string>
+    <string name="settings_licenses_summary">Apache 2.0 ne nnipa a wɔto so abiɛsa amanneɛbɔ</string>
+    <string name="settings_auto_backup_interval_title">Backup frequency a wɔde yɛ adwuma</string>
 </resources>

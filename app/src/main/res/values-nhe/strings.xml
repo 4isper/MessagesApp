@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Xikin tlaati nochi SMS uan MMS kej se archivo JSON ipan ni tepos</string>
     <string name="export_success">Kikixtijkej</string>
     <string name="export_failed">Ax ueliyaya tijtitlanis</string>
-    <string name="settings_section_security">Tlakatokak</string>
+    <string name="settings_section_security">Tlamokuitlauilistli uan tlamokuitlauilistli</string>
     <string name="settings_app_lock_title">App lock</string>
     <string name="settings_app_lock_summary">moneki se PIN para tijtlapos tlajtoli</string>
     <string name="settings_secure_window_title">Xijtlaati tlen eltok ipan app switcher</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Ax onka tlajtoli tlen ika “%1$s”</string>
     <string name="settings_section_notifications">Tlayolmelahuali</string>
     <string name="settings_notifications_title">Tlajtoli tlen kalaki</string>
-    <string name="settings_notifications_summary">Xikinnextili tlajtoli uan xitlanankili ika yankuik SMS</string>
+    <string name="settings_notifications_summary">Xikinnextili tlajtoli uan xitlanankili tlen yankuik SMS uan MMS</string>
     <string name="settings_notification_channel">Tlayejyekoli tlen tlajtoli</string>
     <string name="settings_notification_channel_summary">Tlatsotsonali, tlatsotsonali uan amo ximotekipacho</string>
     <string name="settings_section_default_sim">SIM tlen achtoui</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Xijpatla tlen achtoui</string>
     <string name="chat_vibration_title">Tlatsotsonali</string>
     <string name="chat_sound_custom">Tlajtoli tlen mosentlalijtok</string>
-    <string name="settings_section_storage">Semanali</string>
+    <string name="settings_section_storage">Tlaajokuili uan tlamokuitlauilistli</string>
     <string name="settings_retention_title">Xijpixto tlajtoli</string>
     <string name="settings_retention_off">Nochipa</string>
     <string name="settings_retention_days">%1$d tonali</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Historia de copia automática</string>
     <string name="storage_backup_history_failed">fallé</string>
     <string name="storage_backup_history_restore">Tlapajtia</string>
-    <string name="settings_section_messages">Tlajtoli</string>
+    <string name="settings_section_messages">Tlajtoli uan tlajtoli</string>
     <string name="settings_signature_title">Tlaneltiloni</string>
     <string name="settings_signature_summary">Xijtlali mo firma ipan SMS uan MMS tlen kisa. Nopa auto-respuestas uan reenvíos mokauaj amo firmados.</string>
     <string name="settings_signature_text_title">Texto tlen firma</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Xijtsonpechili nopa menú tlen kipia eyi puntos tlen eltok tlakpak ika inejmatl uan xijtlapejpeni “Xijkaua ma tijchiuakaj tlen amo kinamiki”</string>
     <string name="permission_restricted_step_confirm">3. Xijnexti ika PIN o ika momajpil, ximokuepa uan xijtsonpechili “Xijkaua” sempa</string>
     <string name="permission_restricted_note">Ipan ni menú nesi nopa tlamantli “Xijkaua ma tijchiuakaj tlen amo kinamiki” kema ya tijyejyekos tijkauas ma kalaki.</string>
+    <string name="settings_search_hint">Xijtemo tlasenkaualistli</string>
+    <string name="settings_search_empty">Ax onka tlasenkaualistli</string>
+    <string name="settings_section_rules">Tlanauatili uan tlatemolistli</string>
+    <string name="settings_section_sim">tarjetas SIM</string>
+    <string name="settings_notifications_off_hint">Nopa tlajtoli tlen uala amo tekiti — nopa horas tlen amo tleno kichiuaj uan nopa tlalnamikilistli amo tleno kichiuaj.</string>
+    <string name="settings_app_lock_status_on">On · PIN moneki para tijtlapos tlajtoli</string>
+    <string name="settings_app_lock_status_off">Amo · moneki se PIN para tijtlapos tlajtoli</string>
+    <string name="settings_auto_backup_folder_hint">Achtoui xijtlapejpeni se carpeta tlen ika timomanauis</string>
+    <string name="settings_licenses_title">Licencias tlen tlapojtok</string>
+    <string name="settings_licenses_summary">Apache 2.0 uan sekinok tlajtoli</string>
+    <string name="settings_auto_backup_interval_title">Frecuencia de respaldo</string>
 </resources>

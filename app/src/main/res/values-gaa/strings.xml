@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Kɛ SMS kɛ MMS fɛɛ ato akɛ JSON faili yɛ tsɔne nɛɛ nɔ</string>
     <string name="export_success">Akɛtee maŋsɛɛ</string>
     <string name="export_failed">Anyɛɛɛ akɛmaje</string>
-    <string name="settings_section_security">Henɔ kwɛmɔ</string>
+    <string name="settings_section_security">Shweshweeshwefeemɔ kɛ teemɔŋ saji</string>
     <string name="settings_app_lock_title">App lɛ naa</string>
     <string name="settings_app_lock_summary">Taomɔ PIN koni ogbele Shɛɛ Saji</string>
     <string name="settings_secure_window_title">Kɛ nibii ni yɔɔ app switcher lɛ mli lɛ ato</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Anaaa wiemɔ ko kɛha “%1$s”</string>
     <string name="settings_section_notifications">Adafitswai</string>
     <string name="settings_notifications_title">Shɛɛ sane ni miiba lɛ he adafitswaa</string>
-    <string name="settings_notifications_summary">Tsɔɔmɔ adafitswaa kɛ hetoo oya kɛha SMS hee</string>
+    <string name="settings_notifications_summary">Tsɔɔmɔ adafitswaa kɛ hetoo oya kɛha SMS kɛ MMS heei</string>
     <string name="settings_notification_channel">Gbɛjianɔtoo adafitswaa gbɛjianɔtoo</string>
     <string name="settings_notification_channel_summary">Gbee, vibration kɛ Kaagbala Mɔ naa</string>
     <string name="settings_section_default_sim">SIM ni yɔɔ momo</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Tsɔɔmɔ ekoŋŋ kɛya tsutsu lɛ nɔ</string>
     <string name="chat_vibration_title">Hosomɔ</string>
     <string name="chat_sound_custom">Gbee ni afee lɛ diɛŋtsɛ</string>
-    <string name="settings_section_storage">Toɔ</string>
+    <string name="settings_section_storage">Nitoohe kɛ sɛɛfimɔ</string>
     <string name="settings_retention_title">Kɛ shɛɛ saji ato</string>
     <string name="settings_retention_off">Daa kɛ daa</string>
     <string name="settings_retention_days">%1$d gbii</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Yinɔsane ni sɛɛfiɔ ehe</string>
     <string name="storage_backup_history_failed">yeee omanye</string>
     <string name="storage_backup_history_restore">Ku sɛɛ kɛba</string>
-    <string name="settings_section_messages">Shɛɛ Saji</string>
+    <string name="settings_section_messages">Sanegbaai kɛ shɛɛ saji</string>
     <string name="settings_signature_title">Nineshi woo</string>
     <string name="settings_signature_summary">Kɛ onine afata SMS kɛ MMS ni yaa lɛ he. Hetooi ni akɛhaa kɛ nibii ni akɛmajeɔ ekoŋŋ lɛ ahiɔ shi ni akadiko nɔ.</string>
     <string name="settings_signature_text_title">Waonaa niŋmaa</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Nyɛɛ nɔ ni yɔɔ ŋwɛi-ninejurɔgbɛ ni yɔɔ ŋwɛigbɛ lɛ nɔ ni ohala “Ŋmɛɛ gbɛ ni ato gbɛjianɔi ni agu” .</string>
     <string name="permission_restricted_step_confirm">3. Kɛ PIN loo nineshi okadi ama nɔ mi, ku osɛɛ ni otswa “Allow” ekoŋŋ</string>
     <string name="permission_restricted_note">“Ha gbɛ ni ato he gbɛjianɔ” lɛ jeɔ kpo yɛ nɛkɛ menyu nɛɛ mli yɛ klɛŋklɛŋ mɔdɛŋ ni abɔ koni aŋmɛ gbɛ ni mɔ ko abote mli lɛ sɛɛ.</string>
+    <string name="settings_search_hint">Taomɔ gbɛjianɔtoo</string>
+    <string name="settings_search_empty">Anaaa gbɛjianɔtoo ko</string>
+    <string name="settings_section_rules">Mlai kɛ nibii ni ajieɔ kɛjɛɔ mli</string>
+    <string name="settings_section_sim">SIM kaadii</string>
+    <string name="settings_notifications_off_hint">Adafitswaa ni baa lɛ egbo — ŋmɛlɛtswai ni yɔɔ dioo kɛ kaimɔi bɛ hewalɛ ko.</string>
+    <string name="settings_app_lock_status_on">On · PIN he hiaa koni agbele Shɛɛ Saji</string>
+    <string name="settings_app_lock_status_off">Off · biɔ PIN koni ogbele Shɛɛ Saji</string>
+    <string name="settings_auto_backup_folder_hint">Halamɔ sɛɛkuu folda klɛŋklɛŋ</string>
+    <string name="settings_licenses_title">Gbelemɔ jɛɛhe gbɛŋmɛɛ woji</string>
+    <string name="settings_licenses_summary">Apache 2.0 kɛ mɛi krokomɛi adafitswai</string>
+    <string name="settings_auto_backup_interval_title">Shii abɔ ni akɛtoɔ sɛɛ</string>
 </resources>

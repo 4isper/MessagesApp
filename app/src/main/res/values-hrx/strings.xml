@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Tuu ale SMS un MMS wii een JSON-file uf tiise apteelung xraype .</string>
     <string name="export_success">Exportiert</string>
     <string name="export_failed">Konnt net exportiire</string>
-    <string name="settings_section_security">Sicherheet</string>
+    <string name="settings_section_security">Sicherheet &amp; priwatsiteet</string>
     <string name="settings_app_lock_title">App xlos</string>
     <string name="settings_app_lock_summary">Ferlangt een PIN fer ti Messages uf mache .</string>
     <string name="settings_secure_window_title">Ferxtekelt inhalt in te applicatsioons xwitser</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Keen xprooche sin fer “%1$s” kefun kep.</string>
     <string name="settings_section_notifications">Notifikatsioone</string>
     <string name="settings_notifications_title">Inkomënde notisye fon te notisye</string>
-    <string name="settings_notifications_summary">Tsaych notisye un xnël antwort fer naye SMS .</string>
+    <string name="settings_notifications_summary">Tsaych notisye un xnël antwort fer naye SMS un MMS .</string>
     <string name="settings_notification_channel">Sisteem notifikatsioons instellunge</string>
     <string name="settings_notification_channel_summary">Klang, vibratsioon un Nicht xpoote</string>
     <string name="settings_section_default_sim">Standart SIM</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Reset uf tas standard</string>
     <string name="chat_vibration_title">Vibratsioon</string>
     <string name="chat_sound_custom">Persoonlich klang</string>
-    <string name="settings_section_storage">Xaste</string>
+    <string name="settings_section_storage">Lager &amp; Sicherheit</string>
     <string name="settings_retention_title">Halt ti notisye .</string>
     <string name="settings_retention_off">Fer imer</string>
     <string name="settings_retention_days">%1$d taache</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Auto-sicherheets kexicht</string>
     <string name="storage_backup_history_failed">fersaat</string>
     <string name="storage_backup_history_restore">Wiiter xtele</string>
-    <string name="settings_section_messages">Messages</string>
+    <string name="settings_section_messages">Chats &amp; notisye</string>
     <string name="settings_signature_title">Unertsaychung</string>
     <string name="settings_signature_summary">Tuu tayn unerxrit in te auslënter SMS un MMS xraype. Auto-antworte un resends plaype oone unertsaychent.</string>
     <string name="settings_signature_text_title">Tekst fon te unerxrit</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Tip uf tas menü mit tray phunkte in te rechts sayt un suuch “Erlaupe ti instellunge woo in te richtich tsayt sin” .</string>
     <string name="permission_restricted_step_confirm">3. Konfirmiire mit PIN orer fingerprint, keet tsurik un klikt noch mool uf “Erlaupe” .</string>
     <string name="permission_restricted_note">Tas itee “Erlaupe ti instellunge woo in te richtich tsayt sin” khomt in tiise menü noo tëm eyerste fersuuchung fer tas akses erlaupe.</string>
+    <string name="settings_search_hint">Suuch instellunge</string>
+    <string name="settings_search_empty">Keen instellungen kefun</string>
+    <string name="settings_section_rules">Regel &amp; filter</string>
+    <string name="settings_section_sim">SIM-karte</string>
+    <string name="settings_notifications_off_hint">Ti inkomëste notisye sin aus — ti ruich xtune un ti erinerunge hon khee efekt.</string>
+    <string name="settings_app_lock_status_on">Aan · PIN ferlangt fer ti notisye uf mache</string>
+    <string name="settings_app_lock_status_off">Aus · ferlange een PIN fer ti notisye uf mache</string>
+    <string name="settings_auto_backup_folder_hint">Tuu ëyerst een sicherheetsfolder raus suuche .</string>
+    <string name="settings_licenses_title">Lisensien fon te open source</string>
+    <string name="settings_licenses_summary">Apache 2.0 un ti notisye fon te trite sayt</string>
+    <string name="settings_auto_backup_interval_title">Sicherheitsfrequenz</string>
 </resources>

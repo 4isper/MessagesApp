@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Bewaar alle sms- en mms-berichten als JSON-bestand op dit apparaat</string>
     <string name="export_success">Geëxporteerd</string>
     <string name="export_failed">Kan niet exporteren</string>
-    <string name="settings_section_security">Beveiliging</string>
+    <string name="settings_section_security">Beveiliging en privacy</string>
     <string name="settings_app_lock_title">App-vergrendeling</string>
     <string name="settings_app_lock_summary">Een pincode vereisen om Berichten te openen</string>
     <string name="settings_secure_window_title">Inhoud verbergen in app-switcher</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Geen talen gevonden voor “%1$s”</string>
     <string name="settings_section_notifications">Meldingen</string>
     <string name="settings_notifications_title">Meldingen van binnenkomende berichten</string>
-    <string name="settings_notifications_summary">Toon meldingen en snel antwoord voor nieuwe sms-berichten</string>
+    <string name="settings_notifications_summary">Toon meldingen en snel antwoord voor nieuwe sms en mms</string>
     <string name="settings_notification_channel">Instellingen voor systeemmeldingen</string>
     <string name="settings_notification_channel_summary">Geluid, trillingen en niet storen</string>
     <string name="settings_section_default_sim">Standaard simkaart</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Resetten naar standaard</string>
     <string name="chat_vibration_title">Trillingen</string>
     <string name="chat_sound_custom">Aangepast geluid</string>
-    <string name="settings_section_storage">Opslag</string>
+    <string name="settings_section_storage">Opslag en back-up</string>
     <string name="settings_retention_title">Bewaar berichten</string>
     <string name="settings_retention_off">Voor altijd</string>
     <string name="settings_retention_days">%1$d dagen</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Automatische back-upgeschiedenis</string>
     <string name="storage_backup_history_failed">mislukt</string>
     <string name="storage_backup_history_restore">Herstellen</string>
-    <string name="settings_section_messages">Berichten</string>
+    <string name="settings_section_messages">Chats en berichten</string>
     <string name="settings_signature_title">Handtekening</string>
     <string name="settings_signature_summary">Voeg uw handtekening toe aan uitgaande sms en mms. Automatische antwoorden en opnieuw verzonden berichten blijven niet ondertekend.</string>
     <string name="settings_signature_text_title">Handtekeningtekst</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Tik op het menu met drie stippen in de rechterbovenhoek en kies \'Beperkte instellingen toestaan\'</string>
     <string name="permission_restricted_step_confirm">3. Bevestig met pincode of vingerafdruk, ga terug en tik nogmaals op “Toestaan”.</string>
     <string name="permission_restricted_note">Het item “Beperkte instellingen toestaan” verschijnt in dit menu na de eerste poging om toegang toe te staan.</string>
+    <string name="settings_search_hint">Zoekinstellingen</string>
+    <string name="settings_search_empty">Geen instellingen gevonden</string>
+    <string name="settings_section_rules">Regels en filters</string>
+    <string name="settings_section_sim">SIM-kaarten</string>
+    <string name="settings_notifications_off_hint">Inkomende meldingen zijn uitgeschakeld. Stille uren en herinneringen hebben geen effect.</string>
+    <string name="settings_app_lock_status_on">Aan · Pincode vereist om Berichten te openen</string>
+    <string name="settings_app_lock_status_off">Uit · vereist een pincode om Berichten te openen</string>
+    <string name="settings_auto_backup_folder_hint">Kies eerst een back-upmap</string>
+    <string name="settings_licenses_title">Open source-licenties</string>
+    <string name="settings_licenses_summary">Apache 2.0 en kennisgevingen van derden</string>
+    <string name="settings_auto_backup_interval_title">Back-upfrequentie</string>
 </resources>

@@ -115,7 +115,7 @@
     <string name="settings_export_summary">ਇਸ ਡੀਵਾਈਸ \'ਤੇ ਸਾਰੇ SMS ਅਤੇ MMS ਨੂੰ JSON ਫ਼ਾਈਲ ਵਜੋਂ ਰੱਖਿਅਤ ਕਰੋ</string>
     <string name="export_success">ਨਿਰਯਾਤ</string>
     <string name="export_failed">ਨਿਰਯਾਤ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ</string>
-    <string name="settings_section_security">ਸੁਰੱਖਿਆ</string>
+    <string name="settings_section_security">ਸੁਰੱਖਿਆ ਅਤੇ ਗੋਪਨੀਯਤਾ</string>
     <string name="settings_app_lock_title">ਐਪ ਲੌਕ</string>
     <string name="settings_app_lock_summary">ਸੁਨੇਹੇ ਖੋਲ੍ਹਣ ਲਈ ਇੱਕ ਪਿੰਨ ਦੀ ਲੋੜ ਹੈ</string>
     <string name="settings_secure_window_title">ਐਪ ਸਵਿੱਚਰ ਵਿੱਚ ਸਮੱਗਰੀ ਨੂੰ ਲੁਕਾਓ</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">“%1$s” ਲਈ ਕੋਈ ਭਾਸ਼ਾ ਨਹੀਂ ਮਿਲੀ</string>
     <string name="settings_section_notifications">ਸੂਚਨਾਵਾਂ</string>
     <string name="settings_notifications_title">ਆਉਣ ਵਾਲੇ ਸੰਦੇਸ਼ ਸੂਚਨਾਵਾਂ</string>
-    <string name="settings_notifications_summary">ਨਵੇਂ SMS ਲਈ ਸੂਚਨਾਵਾਂ ਅਤੇ ਤੁਰੰਤ ਜਵਾਬ ਦਿਖਾਓ</string>
+    <string name="settings_notifications_summary">ਨਵੇਂ SMS ਅਤੇ MMS ਲਈ ਸੂਚਨਾਵਾਂ ਅਤੇ ਤੁਰੰਤ ਜਵਾਬ ਦਿਖਾਓ</string>
     <string name="settings_notification_channel">ਸਿਸਟਮ ਸੂਚਨਾ ਸੈਟਿੰਗਾਂ</string>
     <string name="settings_notification_channel_summary">ਧੁਨੀ, ਵਾਈਬ੍ਰੇਸ਼ਨ ਅਤੇ ਪਰੇਸ਼ਾਨ ਨਾ ਕਰੋ</string>
     <string name="settings_section_default_sim">ਪੂਰਵ-ਨਿਰਧਾਰਤ ਸਿਮ</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">ਪੂਰਵ-ਨਿਰਧਾਰਤ \'ਤੇ ਰੀਸੈਟ ਕਰੋ</string>
     <string name="chat_vibration_title">ਵਾਈਬ੍ਰੇਸ਼ਨ</string>
     <string name="chat_sound_custom">ਕਸਟਮ ਆਵਾਜ਼</string>
-    <string name="settings_section_storage">ਸਟੋਰੇਜ</string>
+    <string name="settings_section_storage">ਸਟੋਰੇਜ ਅਤੇ ਬੈਕਅੱਪ</string>
     <string name="settings_retention_title">ਸੁਨੇਹੇ ਰੱਖੋ</string>
     <string name="settings_retention_off">ਸਦਾ ਲਈ</string>
     <string name="settings_retention_days">%1$d ਦਿਨ</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">ਆਟੋ-ਬੈਕਅੱਪ ਇਤਿਹਾਸ</string>
     <string name="storage_backup_history_failed">ਅਸਫਲ</string>
     <string name="storage_backup_history_restore">ਰੀਸਟੋਰ ਕਰੋ</string>
-    <string name="settings_section_messages">ਸੁਨੇਹੇ</string>
+    <string name="settings_section_messages">ਚੈਟ ਅਤੇ ਸੁਨੇਹੇ</string>
     <string name="settings_signature_title">ਦਸਤਖਤ</string>
     <string name="settings_signature_summary">ਆਊਟਗੋਇੰਗ SMS ਅਤੇ MMS ਵਿੱਚ ਆਪਣੇ ਦਸਤਖਤ ਸ਼ਾਮਲ ਕਰੋ। ਸਵੈ-ਜਵਾਬ ਅਤੇ ਮੁੜ ਭੇਜੇ ਬਿਨਾਂ ਹਸਤਾਖਰ ਕੀਤੇ ਰਹਿੰਦੇ ਹਨ।</string>
     <string name="settings_signature_text_title">ਦਸਤਖਤ ਪਾਠ</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. ਉੱਪਰੀ-ਸੱਜੇ ਕੋਨੇ ਵਿੱਚ ਤਿੰਨ-ਬਿੰਦੀਆਂ ਵਾਲੇ ਮੀਨੂ \'ਤੇ ਟੈਪ ਕਰੋ ਅਤੇ \"ਪ੍ਰਤੀਬੰਧਿਤ ਸੈਟਿੰਗਾਂ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ\" ਨੂੰ ਚੁਣੋ।</string>
     <string name="permission_restricted_step_confirm">3. ਪਿੰਨ ਜਾਂ ਫਿੰਗਰਪ੍ਰਿੰਟ ਨਾਲ ਪੁਸ਼ਟੀ ਕਰੋ, ਵਾਪਸ ਜਾਓ ਅਤੇ \"ਇਜਾਜ਼ਤ ਦਿਓ\" \'ਤੇ ਦੁਬਾਰਾ ਟੈਪ ਕਰੋ</string>
     <string name="permission_restricted_note">ਪਹੁੰਚ ਦੀ ਇਜਾਜ਼ਤ ਦੇਣ ਦੀ ਪਹਿਲੀ ਕੋਸ਼ਿਸ਼ ਤੋਂ ਬਾਅਦ ਇਸ ਮੀਨੂ ਵਿੱਚ \"ਪ੍ਰਤੀਬੰਧਿਤ ਸੈਟਿੰਗਾਂ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ\" ਆਈਟਮ ਦਿਖਾਈ ਦਿੰਦੀ ਹੈ।</string>
+    <string name="settings_search_hint">ਖੋਜ ਸੈਟਿੰਗਾਂ</string>
+    <string name="settings_search_empty">ਕੋਈ ਸੈਟਿੰਗ ਨਹੀਂ ਮਿਲੀ</string>
+    <string name="settings_section_rules">ਨਿਯਮ ਅਤੇ ਫਿਲਟਰ</string>
+    <string name="settings_section_sim">ਸਿਮ ਕਾਰਡ</string>
+    <string name="settings_notifications_off_hint">ਆਉਣ ਵਾਲੀਆਂ ਸੂਚਨਾਵਾਂ ਬੰਦ ਹਨ — ਸ਼ਾਂਤ ਘੰਟੇ ਅਤੇ ਰੀਮਾਈਂਡਰ ਦਾ ਕੋਈ ਪ੍ਰਭਾਵ ਨਹੀਂ ਹੁੰਦਾ।</string>
+    <string name="settings_app_lock_status_on">ਚਾਲੂ · ਸੁਨੇਹੇ ਖੋਲ੍ਹਣ ਲਈ ਪਿੰਨ ਦੀ ਲੋੜ ਹੈ</string>
+    <string name="settings_app_lock_status_off">ਬੰਦ · ਸੁਨੇਹੇ ਖੋਲ੍ਹਣ ਲਈ ਇੱਕ ਪਿੰਨ ਦੀ ਲੋੜ ਹੈ</string>
+    <string name="settings_auto_backup_folder_hint">ਪਹਿਲਾਂ ਇੱਕ ਬੈਕਅੱਪ ਫੋਲਡਰ ਚੁਣੋ</string>
+    <string name="settings_licenses_title">ਓਪਨ ਸੋਰਸ ਲਾਇਸੰਸ</string>
+    <string name="settings_licenses_summary">ਅਪਾਚੇ 2.0 ਅਤੇ ਤੀਜੀ-ਧਿਰ ਨੋਟਿਸ</string>
+    <string name="settings_auto_backup_interval_title">ਬੈਕਅੱਪ ਬਾਰੰਬਾਰਤਾ</string>
 </resources>

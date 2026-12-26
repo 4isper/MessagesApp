@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Sove tout SMS ak MMS kòm yon dosye JSON sou aparèy sa a</string>
     <string name="export_success">Ekspòte</string>
     <string name="export_failed">Pa t \'kapab ekspòte</string>
-    <string name="settings_section_security">Sekirite</string>
+    <string name="settings_section_security">Sekirite ak vi prive</string>
     <string name="settings_app_lock_title">App lock</string>
     <string name="settings_app_lock_summary">Mande yon PIN pou ouvri Messages</string>
     <string name="settings_secure_window_title">Kache kontni nan app switcher</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Pa jwenn okenn lang pou \"%1$s\"</string>
     <string name="settings_section_notifications">Notifikasyon</string>
     <string name="settings_notifications_title">Notifikasyon mesaj kap vini yo</string>
-    <string name="settings_notifications_summary">Montre notifikasyon ak repons rapid pou nouvo SMS</string>
+    <string name="settings_notifications_summary">Montre notifikasyon ak repons rapid pou nouvo SMS ak MMS</string>
     <string name="settings_notification_channel">Anviwònman notifikasyon sistèm</string>
     <string name="settings_notification_channel_summary">Son, Vibration ak Pa deranje</string>
     <string name="settings_section_default_sim">Default SIM</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Reyajiste nan default</string>
     <string name="chat_vibration_title">Vibration</string>
     <string name="chat_sound_custom">Son koutim</string>
-    <string name="settings_section_storage">Depo</string>
+    <string name="settings_section_storage">Depo &amp; backup</string>
     <string name="settings_retention_title">Kenbe mesaj yo</string>
     <string name="settings_retention_off">Pou tout tan</string>
     <string name="settings_retention_days">%1$d jou</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Istwa oto-sovgad</string>
     <string name="storage_backup_history_failed">echwe</string>
     <string name="storage_backup_history_restore">Restore</string>
-    <string name="settings_section_messages">Mesaj</string>
+    <string name="settings_section_messages">Chat ak mesaj</string>
     <string name="settings_signature_title">Siyati</string>
     <string name="settings_signature_summary">Ajoute siyati w nan SMS ak MMS k ap soti. Oto-repons ak renvoie rete san siyen.</string>
     <string name="settings_signature_text_title">Tèks siyati</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Tape meni twa pwen nan kwen anlè adwat epi chwazi \"Pèmèt anviwònman ki genyen restriksyon\"</string>
     <string name="permission_restricted_step_confirm">3. Konfime ak PIN oswa anprent, tounen epi tape \"Pèmèt\" ankò</string>
     <string name="permission_restricted_note">Atik \"Pèmèt anviwònman restriksyon\" parèt nan meni sa a apre premye tantativ pou pèmèt aksè.</string>
+    <string name="settings_search_hint">Anviwònman rechèch</string>
+    <string name="settings_search_empty">Pa gen okenn paramèt yo jwenn</string>
+    <string name="settings_section_rules">Règ ak filtè</string>
+    <string name="settings_section_sim">kat SIM</string>
+    <string name="settings_notifications_off_hint">Notifikasyon k ap vini yo koupe - èdtan trankil ak rapèl pa gen okenn efè.</string>
+    <string name="settings_app_lock_status_on">Sou · PIN obligatwa pou louvri Messages</string>
+    <string name="settings_app_lock_status_off">Off · mande yon PIN pou louvri Messages</string>
+    <string name="settings_auto_backup_folder_hint">Chwazi yon dosye backup an premye</string>
+    <string name="settings_licenses_title">Lisans sous louvri</string>
+    <string name="settings_licenses_summary">Apache 2.0 ak avi twazyèm pati yo</string>
+    <string name="settings_auto_backup_interval_title">Frekans sovgad</string>
 </resources>

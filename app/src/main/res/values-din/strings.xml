@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Tɔ̈ɔ̈u ë SMS ku MMS ëbɛ̈n ke ye athör JSON në ye adit kënë yic .</string>
     <string name="export_success">Acï tuɔɔc wei</string>
     <string name="export_failed">Acï lëu bï lɛɛr aɣeer</string>
-    <string name="settings_section_security">Kä ye gël</string>
+    <string name="settings_section_security">Tiɛ̈t &amp; käke raan yetök</string>
     <string name="settings_app_lock_title">App thiök</string>
     <string name="settings_app_lock_summary">Akɔɔr PIN ba wël liep</string>
     <string name="settings_secure_window_title">Thiaan kë tɔ̈ thïn në kë ye app waar yic</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Acïn thook cï yök tënë “%1$s”</string>
     <string name="settings_section_notifications">Kä ye kɔc lɛ̈k</string>
     <string name="settings_notifications_title">Wël bɔ̈ thïn ye kɔc lɛ̈k</string>
-    <string name="settings_notifications_summary">Nyuɔɔthë kä ye kɔc lɛ̈k ku dhuk nhom de SMS yam</string>
+    <string name="settings_notifications_summary">Nyuɔɔthë wël ë lëk ku dhuk nhom de SMS ku MMS yam</string>
     <string name="settings_notification_channel">Ajuɛɛr de lëk de ajuɛɛr</string>
     <string name="settings_notification_channel_summary">Röl, kä ye röt gɛɛi ku Duk ye riɔ̈ɔ̈c</string>
     <string name="settings_section_default_sim">SIM thɛɛr</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Dhuɔ̈kë të thɛɛr</string>
     <string name="chat_vibration_title">Kë ye rɔt yiɛ̈ɛ̈k</string>
     <string name="chat_sound_custom">Röl cï looi</string>
-    <string name="settings_section_storage">Tɛ̈n tɔ̈ɔ̈u thïn</string>
+    <string name="settings_section_storage">Tɔ̈ɔ̈u &amp; tɔ̈ɔ̈u</string>
     <string name="settings_retention_title">Tɔ̈ɔ̈u wël</string>
     <string name="settings_retention_off">Ku bï rëër thïn</string>
     <string name="settings_retention_days">%1$d nïn</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Akököl ye rot gël yetök</string>
     <string name="storage_backup_history_failed">cë bɛ̈n</string>
     <string name="storage_backup_history_restore">Bɛ̈n lɔ</string>
-    <string name="settings_section_messages">Wël</string>
+    <string name="settings_section_messages">Jam &amp; wël</string>
     <string name="settings_signature_title">Tɛ̈t nhom</string>
     <string name="settings_signature_summary">Tääu ë thäätku yiic tënë SMS ku MMS ë jäl. Kä ye dhuknhïïm ke röt ku kä ye keek tuɔɔc aye rëër ke këc keek thaany.</string>
     <string name="settings_signature_text_title">Wël cï keek thaany</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Tääu ë thäät kadiäk tɔ̈u nhial-cuëc ku kuany “Päl thäät cï keek gël”</string>
     <string name="permission_restricted_step_confirm">3. Cɔk PIN wala gɛ̈tgɛ̈t ë cin, dhuk ciëën ku tääu “Päl” ëya dɛ̈t .</string>
     <string name="permission_restricted_note">“Päl käk cï gël” kën acï bɛ̈n bei ë thäät yiic wën cïn thëm tueŋ bï yök.</string>
+    <string name="settings_search_hint">Käk wïc</string>
+    <string name="settings_search_empty">Acïn kë cï yök</string>
+    <string name="settings_section_rules">Lööŋ &amp; kä ye käŋ dhiim</string>
+    <string name="settings_section_sim">SIM kaat</string>
+    <string name="settings_notifications_off_hint">Käk ë lëk ë bɔ̈ thïn aacï thök — thɛɛr ë lɔ̈ŋ ku käk ë lëk acïn kë ye looi.</string>
+    <string name="settings_app_lock_status_on">Në · PIN akɔɔr bï Wël liep</string>
+    <string name="settings_app_lock_status_off">Off · awïc PIN ba Wël liep</string>
+    <string name="settings_auto_backup_folder_hint">Kuany kë bï tɔ̈ɔ̈u tueŋ</string>
+    <string name="settings_licenses_title">Lïthïn ë yök ë käŋ</string>
+    <string name="settings_licenses_summary">Apache 2.0 ku lööŋ ke akutnhom de diäk</string>
+    <string name="settings_auto_backup_interval_title">Kë ye lac dhuɔ̈kciëën</string>
 </resources>

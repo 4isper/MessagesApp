@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Anrezistre tou bann SMS ek MMS kouma enn fisie JSON lor sa laparey-la</string>
     <string name="export_success">Finn exporte</string>
     <string name="export_failed">Pa finn kapav exporte</string>
-    <string name="settings_section_security">Sekirite</string>
+    <string name="settings_section_security">Sekirite ek konfidansialite</string>
     <string name="settings_app_lock_title">Verouy aplikasion</string>
     <string name="settings_app_lock_summary">Bizin enn PIN pou ouver bann mesaz</string>
     <string name="settings_secure_window_title">Kasyet konteni dan app switcher</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Pa finn trouv okenn langaz pou “%1$s”</string>
     <string name="settings_section_notifications">Bann notifikasyon</string>
     <string name="settings_notifications_title">Bann notifikasyon mesaz ki pe rantre</string>
-    <string name="settings_notifications_summary">Montre bann notifikasyon ek repons rapid pou bann nouvo SMS</string>
+    <string name="settings_notifications_summary">Montre bann notifikasyon ek repons rapid pou bann nouvo SMS ek MMS</string>
     <string name="settings_notification_channel">Paramet notifikasyon sistem</string>
     <string name="settings_notification_channel_summary">Son, vibrasion ek Pa deranze</string>
     <string name="settings_section_default_sim">SIM par defo</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Remet lor defo</string>
     <string name="chat_vibration_title">Vibrasion</string>
     <string name="chat_sound_custom">Son personalize</string>
-    <string name="settings_section_storage">Stokaz</string>
+    <string name="settings_section_storage">Stokaz &amp; backup</string>
     <string name="settings_retention_title">Gard bann mesaz</string>
     <string name="settings_retention_off">Pou toultan</string>
     <string name="settings_retention_days">%1$d zour</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Listwar backup otomatik</string>
     <string name="storage_backup_history_failed">fel</string>
     <string name="storage_backup_history_restore">Restore</string>
-    <string name="settings_section_messages">Bann mesaz</string>
+    <string name="settings_section_messages">Bann konversasion ek mesaz</string>
     <string name="settings_signature_title">Siniatir</string>
     <string name="settings_signature_summary">Azout ou signatir dan bann SMS ek MMS sorti. Bann repons otomatik ek bann re-avoy res san sign.</string>
     <string name="settings_signature_text_title">Text signatir</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Klik lor meni trwa pwin dan kwin lao-drwat ek swazir “Amet bann konfigirasion restrikte”</string>
     <string name="permission_restricted_step_confirm">3. Konfirme avek PIN ou lanprint, retourn an aryer ek tap “Allow” ankor</string>
     <string name="permission_restricted_note">Item “Permet bann konfigirasion restrikte” aparet dan sa meni-la apre premie tantativ pou permet akse.</string>
+    <string name="settings_search_hint">Paramet resers</string>
+    <string name="settings_search_empty">Pa finn trouv okenn konfigirasion</string>
+    <string name="settings_section_rules">Bann reg ek bann filtr</string>
+    <string name="settings_section_sim">Bann kart SIM</string>
+    <string name="settings_notifications_off_hint">Bann notifikasyon ki pe rantre finn arete — bann ler trankil ek bann rapel pena okenn lefe.</string>
+    <string name="settings_app_lock_status_on">On · PIN neseser pou ouver bann mesaz</string>
+    <string name="settings_app_lock_status_off">Dezaktive · bizin enn PIN pou ouver bann mesaz</string>
+    <string name="settings_auto_backup_folder_hint">Swazir enn dosye backup avan</string>
+    <string name="settings_licenses_title">Bann lisans open source</string>
+    <string name="settings_licenses_summary">Apache 2.0 ek bann notis tiers</string>
+    <string name="settings_auto_backup_interval_title">Frekans backup</string>
 </resources>

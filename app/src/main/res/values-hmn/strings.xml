@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Txuag tag nrho SMS thiab MMS ua JSON cov ntaub ntawv ntawm lub cuab yeej no</string>
     <string name="export_success">Exported</string>
     <string name="export_failed">Export tsis tau</string>
-    <string name="settings_section_security">Kev ruaj ntseg</string>
+    <string name="settings_section_security">Kev ruaj ntseg &amp; kev ceev ntiag tug</string>
     <string name="settings_app_lock_title">App xauv</string>
     <string name="settings_app_lock_summary">Xav tau tus PIN kom qhib Messages</string>
     <string name="settings_secure_window_title">Nkaum cov ntsiab lus hauv app switcher</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Tsis pom hom lus rau “%1$s”</string>
     <string name="settings_section_notifications">Kev ceeb toom</string>
     <string name="settings_notifications_title">Cov lus ceeb toom tuaj</string>
-    <string name="settings_notifications_summary">Qhia cov ntawv ceeb toom thiab teb sai rau SMS tshiab</string>
+    <string name="settings_notifications_summary">Qhia cov ntawv ceeb toom thiab teb sai rau SMS thiab MMS tshiab</string>
     <string name="settings_notification_channel">Kev ceeb toom kev teeb tsa</string>
     <string name="settings_notification_channel_summary">Suab, vibration thiab Do Not Disturb</string>
     <string name="settings_section_default_sim">Default SIM</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Rov qab mus rau qhov qub</string>
     <string name="chat_vibration_title">Kev vibration</string>
     <string name="chat_sound_custom">Custom suab</string>
-    <string name="settings_section_storage">Cia</string>
+    <string name="settings_section_storage">Cia &amp; thaub qab</string>
     <string name="settings_retention_title">Khaws cov lus</string>
     <string name="settings_retention_off">Mus ib txhis</string>
     <string name="settings_retention_days">%1$d hnub</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Auto-backup keeb kwm</string>
     <string name="storage_backup_history_failed">ua tsis tiav</string>
     <string name="storage_backup_history_restore">Rov qab los</string>
-    <string name="settings_section_messages">Cov lus</string>
+    <string name="settings_section_messages">Chats &amp; lus</string>
     <string name="settings_signature_title">Kos npe</string>
     <string name="settings_signature_summary">Ntxiv koj kos npe rau SMS thiab MMS. Auto-replies thiab resends nyob twj ywm unsigned.</string>
     <string name="settings_signature_text_title">Cov ntawv kos npe</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Coj mus rhaub cov ntawv qhia peb-dot nyob rau sab saum toj-txoj cai ces kaum thiab xaiv \"Tso cai txwv chaw\"</string>
     <string name="permission_restricted_step_confirm">3. Paub meej nrog tus PIN lossis tus ntiv tes, rov qab mus thiab coj mus rhaub \"Pom\" dua</string>
     <string name="permission_restricted_note">Cov khoom \"Thov txwv qhov chaw\" tshwm hauv cov ntawv qhia zaub mov tom qab thawj zaug sim tso cai nkag mus.</string>
+    <string name="settings_search_hint">Nrhiav chaw</string>
+    <string name="settings_search_empty">Tsis pom kev teeb tsa</string>
+    <string name="settings_section_rules">Cov cai &amp; lim</string>
+    <string name="settings_section_sim">SIM daim npav</string>
+    <string name="settings_notifications_off_hint">Cov ntawv ceeb toom nkag tau raug kaw - cov sij hawm nyob ntsiag to thiab ceeb toom tsis muaj txiaj ntsig.</string>
+    <string name="settings_app_lock_status_on">On · PIN yuav tsum qhib lus</string>
+    <string name="settings_app_lock_status_off">Off · xav tau tus PIN los qhib Cov Lus</string>
+    <string name="settings_auto_backup_folder_hint">Xaiv ib tug thaub qab nplaub tshev ua ntej</string>
+    <string name="settings_licenses_title">Qhib cov ntawv tso cai</string>
+    <string name="settings_licenses_summary">Apache 2.0 thiab cov ntawv ceeb toom thib peb</string>
+    <string name="settings_auto_backup_interval_title">Backup zaus</string>
 </resources>

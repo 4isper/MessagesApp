@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Sev ɔl SMS ɛn MMS as JSON fayl na dis divays</string>
     <string name="export_success">Dɛn dɔn ɛkspɔt am</string>
     <string name="export_failed">I nɔ bin ebul fɔ ɛkspɔt</string>
-    <string name="settings_section_security">Natin nɔ de fɔ fred</string>
+    <string name="settings_section_security">Sekyuriti &amp; prayvet pat</string>
     <string name="settings_app_lock_title">Ap lɔk</string>
     <string name="settings_app_lock_summary">Yu nid fɔ gɛt PIN fɔ opin Mɛsej dɛn</string>
     <string name="settings_secure_window_title">Ayd kɔntinyu insay ap switcha</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">No langwej nɔ de fɔ “%1$s”</string>
     <string name="settings_section_notifications">Notis dɛn we dɛn kin gi</string>
     <string name="settings_notifications_title">Mesej notis dɛn we de kam</string>
-    <string name="settings_notifications_summary">Sho notis ɛn kwik riply fɔ nyu SMS</string>
+    <string name="settings_notifications_summary">Sho notis ɛn kwik riply fɔ nyu SMS ɛn MMS</string>
     <string name="settings_notification_channel">Sistem notis sɛtin dɛn</string>
     <string name="settings_notification_channel_summary">Saund, vibration ɛn Nɔ Distɔb</string>
     <string name="settings_section_default_sim">Difɔlt SIM we dɛn kin yuz</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Riset to difɔlt</string>
     <string name="chat_vibration_title">Vaybreshɔn we de mek pɔsin shek</string>
     <string name="chat_sound_custom">Kastom sawnd</string>
-    <string name="settings_section_storage">Usay fɔ kip</string>
+    <string name="settings_section_storage">Stɔrej &amp; bak-ap</string>
     <string name="settings_retention_title">Kip mɛsej dɛn</string>
     <string name="settings_retention_off">Sote go</string>
     <string name="settings_retention_days">%1$d dez</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Ɔto-bɛk-ap istri</string>
     <string name="storage_backup_history_failed">dɔn fel</string>
     <string name="storage_backup_history_restore">Briŋ bak</string>
-    <string name="settings_section_messages">Mɛsej dɛn</string>
+    <string name="settings_section_messages">Chat &amp; mɛsej dɛn</string>
     <string name="settings_signature_title">Sayn</string>
     <string name="settings_signature_summary">Ad yu sayn to SMS ɛn MMS we de kɔmɔt. Di ɔto-riply ɛn risens dɛn kin de we dɛn nɔ sayn.</string>
     <string name="settings_signature_text_title">Sayn tɛks</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Tap di tri-dɔt mɛnyu we de ɔp-rayt kɔna ɛn pik “Allow restricted settings” .</string>
     <string name="permission_restricted_step_confirm">3. Kɔnfɛm wit PIN ɔ finga prɛnt, go bak ɛn tap “Allow” bak</string>
     <string name="permission_restricted_note">Di tin we se “Allow restricted settings” go apia na dis mɛnyu afta di fɔs tɛm we yu tray fɔ alaw pɔsin fɔ yuz am.</string>
+    <string name="settings_search_hint">Sɔch sɛtin dɛn</string>
+    <string name="settings_search_empty">No setin nɔ de we dɛn nɔ fɛn</string>
+    <string name="settings_section_rules">Rul dɛn &amp; filta dɛn</string>
+    <string name="settings_section_sim">SIM kad dɛn</string>
+    <string name="settings_notifications_off_hint">Notis we de kam de ɔf — kwayɛt awa ɛn mɛmba dɛn nɔ gɛt ɛni ɛfɛkt.</string>
+    <string name="settings_app_lock_status_on">On · PIN we yu nid fɔ opin Mɛsej dɛn</string>
+    <string name="settings_app_lock_status_off">Off · nid PIN fɔ opin Mɛsej dɛn</string>
+    <string name="settings_auto_backup_folder_hint">Pik wan bak-ap fɔlda fɔs</string>
+    <string name="settings_licenses_title">Opin sos laysens dɛn</string>
+    <string name="settings_licenses_summary">Apache 2.0 ɛn tɔd-pati notis dɛn</string>
+    <string name="settings_auto_backup_interval_title">Bak-ap frikshɔn</string>
 </resources>

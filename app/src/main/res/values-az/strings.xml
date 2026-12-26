@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Bütün SMS və MMS-ləri bu cihazda JSON faylı kimi yadda saxlayın</string>
     <string name="export_success">İxrac edildi</string>
     <string name="export_failed">İxrac etmək mümkün olmadı</string>
-    <string name="settings_section_security">Təhlükəsizlik</string>
+    <string name="settings_section_security">Təhlükəsizlik və məxfilik</string>
     <string name="settings_app_lock_title">Proqram kilidi</string>
     <string name="settings_app_lock_summary">Mesajları açmaq üçün PIN tələb edin</string>
     <string name="settings_secure_window_title">Tətbiq dəyişdiricisində məzmunu gizlədin</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">“%1$s” üçün dil tapılmadı</string>
     <string name="settings_section_notifications">Bildirişlər</string>
     <string name="settings_notifications_title">Gələn mesaj bildirişləri</string>
-    <string name="settings_notifications_summary">Bildirişləri göstərin və yeni SMS üçün tez cavab verin</string>
+    <string name="settings_notifications_summary">Yeni SMS və MMS üçün bildirişləri göstərin və cəld cavab verin</string>
     <string name="settings_notification_channel">Sistem bildiriş parametrləri</string>
     <string name="settings_notification_channel_summary">Səs, vibrasiya və Narahat Etməyin</string>
     <string name="settings_section_default_sim">Defolt SIM</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Standarta sıfırlayın</string>
     <string name="chat_vibration_title">Vibrasiya</string>
     <string name="chat_sound_custom">Fərdi səs</string>
-    <string name="settings_section_storage">Saxlama</string>
+    <string name="settings_section_storage">Saxlama və ehtiyat nüsxə</string>
     <string name="settings_retention_title">Mesajları saxlayın</string>
     <string name="settings_retention_off">Əbədi</string>
     <string name="settings_retention_days">%1$d gün</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Avtomatik yedəkləmə tarixçəsi</string>
     <string name="storage_backup_history_failed">uğursuz oldu</string>
     <string name="storage_backup_history_restore">Bərpa et</string>
-    <string name="settings_section_messages">Mesajlar</string>
+    <string name="settings_section_messages">Söhbətlər və mesajlar</string>
     <string name="settings_signature_title">İmza</string>
     <string name="settings_signature_summary">İmzanızı gedən SMS və MMS-ə əlavə edin. Avtomatik cavablar və təkrar göndərmələr imzasız qalır.</string>
     <string name="settings_signature_text_title">İmza mətni</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Yuxarı sağ küncdəki üç nöqtəli menyuya toxunun və “Məhdud parametrlərə icazə verin” seçin</string>
     <string name="permission_restricted_step_confirm">3. PİN və ya barmaq izi ilə təsdiqləyin, geri qayıdın və yenidən “İcazə verin” üzərinə klikləyin</string>
     <string name="permission_restricted_note">Giriş icazəsi verməyə ilk cəhddən sonra bu menyuda “Məhdud parametrlərə icazə ver” elementi görünür.</string>
+    <string name="settings_search_hint">Axtarış parametrləri</string>
+    <string name="settings_search_empty">Heç bir parametr tapılmadı</string>
+    <string name="settings_section_rules">Qaydalar və filtrlər</string>
+    <string name="settings_section_sim">SİM kartlar</string>
+    <string name="settings_notifications_off_hint">Gələn bildirişlər deaktivdir — sakit saatlar və xatırlatmaların heç bir təsiri yoxdur.</string>
+    <string name="settings_app_lock_status_on">Aktiv · Mesajları açmaq üçün PIN tələb olunur</string>
+    <string name="settings_app_lock_status_off">Deaktiv · Mesajları açmaq üçün PIN tələb olunur</string>
+    <string name="settings_auto_backup_folder_hint">Əvvəlcə ehtiyat qovluğu seçin</string>
+    <string name="settings_licenses_title">Açıq mənbə lisenziyaları</string>
+    <string name="settings_licenses_summary">Apache 2.0 və üçüncü tərəf bildirişləri</string>
+    <string name="settings_auto_backup_interval_title">Yedəkləmə tezliyi</string>
 </resources>

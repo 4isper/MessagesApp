@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Sɔ́ SMS kpo MMS kpo bǐ ɖó JSON jí ɖò nǔ elɔ jí .</string>
     <string name="export_success">È sɛ́dó tò ɖevo mɛ</string>
     <string name="export_failed">Sixu sɛ́ dó tò ɖevo mɛ ǎ</string>
-    <string name="settings_section_security">Sekirité</string>
+    <string name="settings_section_security">Acɛkpikpa kpo mɛɖesunɔ sín nǔ lɛ kpo</string>
     <string name="settings_app_lock_title">App ɔ sín hɔnsú</string>
     <string name="settings_app_lock_summary">Byɔ PIN ɖé cobo na hun Wɛn lɛ .</string>
     <string name="settings_secure_window_title">Hwla nǔ e ɖò appli ɖyɔɖyɔtɔ́ ɔ mɛ é</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Gbè ɖě ɖò “%1$s” mɛ ǎ</string>
     <string name="settings_section_notifications">Gbeɖiɖó lɛ</string>
     <string name="settings_notifications_title">Wɛn e ɖò wìwá wɛ lɛ é sín gbeɖiɖó</string>
-    <string name="settings_notifications_summary">Mi xlɛ gbeɖiɖe lɛ kpodo gbeyiyi tlolo kpo nu SMS yɔyɔ lɛ</string>
+    <string name="settings_notifications_summary">Xlɛ́ nǔ e è nɔ jla lɛ é kpo xósin e nɔ yawu na nú SMS kpo MMS kpo yɔyɔ̌ lɛ é kpo</string>
     <string name="settings_notification_channel">Nǔjlɛ́dónùwú tutoblonunu ɔ tɔn</string>
     <string name="settings_notification_channel_summary">Gbeɖiɖó, xixo kpo Ma dó tagba nú mɛ ó .</string>
     <string name="settings_section_default_sim">SIM xóxó ɔ</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Vɔ jla ɖó xóxó ɔ jí</string>
     <string name="chat_vibration_title">Dìnhún</string>
     <string name="chat_sound_custom">Gbeɖiɖó mɛɖesunɔ tɔn</string>
-    <string name="settings_section_storage">Sin</string>
+    <string name="settings_section_storage">Nǔhɛ́ntɛn kpódó hwlɛnhwlɛn kpó</string>
     <string name="settings_retention_title">Mi hɛn wɛn lɛ</string>
     <string name="settings_retention_off">Káká sɔ́yi</string>
     <string name="settings_retention_days">%1$d azǎn</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Tan ɖiɖe ɖ’ayǐ éɖesunɔ tɔn</string>
     <string name="storage_backup_history_failed">nǔ jɛ ǎ</string>
     <string name="storage_backup_history_restore">Ɖyɔ́n</string>
-    <string name="settings_section_messages">Wɛn lɛ</string>
+    <string name="settings_section_messages">Xóɖɔɖókpɔ́ lɛ kpo wɛn lɛ kpo</string>
     <string name="settings_signature_title">Alɔwliwli</string>
     <string name="settings_signature_summary">Gɔ́ alɔnuwema towe nú SMS kpo MMS kpo e ɖò sɛ́dó wɛ lɛ é. Xósin e è nɔ sɛ́dó mɛɖesunɔ lɛ é kpo ee è nɔ sɛ́dó mɛ lɛ é kpo nɔ nɔ alɔnu mɛ ǎ.</string>
     <string name="settings_signature_text_title">Nǔwlanwlan alɔwliwli tɔn</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Zǐn nǔ e jí è wlan nǔ atɔn dó é ɖò zwe e ɖò aga ɖò ɖisixwé é jí bo sɔ́ “Nɔ gbè nú nǔ e è ɖó dogbó na lɛ é” .</string>
     <string name="permission_restricted_step_confirm">3. Ðɔ xó dó PIN alǒ alɔví sín wuntun jí, bo lɛ́vɔ zín “Allow” .</string>
     <string name="permission_restricted_note">Nǔ e è nɔ ylɔ ɖɔ “Na gbè nǔ e è ɖó dogbó na lɛ é” é nɔ tɔ́n ɖò nǔ elɔ mɛ hwenu e è tɛ́n kpɔ́n azɔn nukɔntɔn ɔ bo na gbè bɔ è na byɔ mɛ é gudo.</string>
+    <string name="settings_search_hint">Nǔ e è nɔ ba lɛ é</string>
+    <string name="settings_search_empty">È mɔ nǔ ɖebǔ ǎ</string>
+    <string name="settings_section_rules">Sɛ́n lɛ kpo nǔ e nɔ xò nǔ kpɔ́n lɛ é kpo</string>
+    <string name="settings_section_sim">SIM kati lɛ</string>
+    <string name="settings_notifications_off_hint">Nǔ e è nɔ jla lɛ é nɔ kú — ganxixo e mɛ è nɔ nɔ cí xwii lɛ é kpo flínflín lɛ kpo ɖó hlɔnhlɔn ɖebǔ ǎ.</string>
+    <string name="settings_app_lock_status_on">On · PIN e è byɔ cobɔ è na hun wɛn lɛ é</string>
+    <string name="settings_app_lock_status_off">Off · byɔ PIN bo na hun wɛn lɛ</string>
+    <string name="settings_auto_backup_folder_hint">Sɔ́ wema e mɛ è na hɛn nǔ lɛ ɖó é ɖé jɛ nukɔn .</string>
+    <string name="settings_licenses_title">Acɛ e è nɔ na mɛ lɛ é</string>
+    <string name="settings_licenses_summary">Apache 2.0 kpo mɛ ɖevo lɛ sín gbeɖiɖó lɛ kpo</string>
+    <string name="settings_auto_backup_interval_title">Azɔn nabi e è nɔ hɛn ɖ\'ayǐ é</string>
 </resources>

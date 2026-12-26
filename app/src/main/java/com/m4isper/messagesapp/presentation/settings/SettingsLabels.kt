@@ -1,5 +1,8 @@
 package com.m4isper.messagesapp.presentation.settings
 
+import androidx.annotation.StringRes
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.res.stringResource
 import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.domain.model.AccentColor
 import com.m4isper.messagesapp.domain.model.AppSettings
@@ -46,4 +49,32 @@ internal fun quietHoursInitialMinutes(
         QuietHoursTarget.END -> settings.quietHoursEndMinutes
         QuietHoursTarget.WEEKEND_START -> settings.quietHoursWeekendStartMinutes
         QuietHoursTarget.WEEKEND_END -> settings.quietHoursWeekendEndMinutes
+    }
+
+@StringRes
+internal fun settingsSubScreenTitleRes(subScreen: SettingsSubScreen): Int =
+    when (subScreen) {
+        SettingsSubScreen.QUIET_HOURS -> R.string.settings_quiet_hours_title
+        SettingsSubScreen.AUTO_REPLY -> R.string.settings_auto_reply_title
+        SettingsSubScreen.AUTO_BACKUP -> R.string.settings_auto_backup_title
+        SettingsSubScreen.LICENSES -> R.string.settings_licenses_title
+    }
+
+/** Текущее окно тихих часов в строке настроек: «Off» или «23:00–07:00». */
+@Composable
+internal fun quietHoursSummary(settings: AppSettings): String =
+    if (!settings.quietHoursEnabled) {
+        stringResource(R.string.settings_reminder_off)
+    } else {
+        "${formatQuietTime(settings.quietHoursStartMinutes)}–${formatQuietTime(settings.quietHoursEndMinutes)}"
+    }
+
+/** Текущее окно автоответа в строке настроек: «Off», «All day» или время начала и конца. */
+@Composable
+internal fun autoReplySummary(settings: AppSettings): String =
+    when {
+        !settings.autoReplyEnabled -> stringResource(R.string.settings_reminder_off)
+        settings.autoReplyStartMinutes == settings.autoReplyEndMinutes ->
+            stringResource(R.string.settings_auto_reply_all_day)
+        else -> "${formatQuietTime(settings.autoReplyStartMinutes)}–${formatQuietTime(settings.autoReplyEndMinutes)}"
     }

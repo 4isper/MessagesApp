@@ -115,7 +115,7 @@
     <string name="settings_export_summary">SMS nun MMS birin sa JSON kui yi masini ma</string>
     <string name="export_success">A ra minixi</string>
     <string name="export_failed">A mu nOma raminide</string>
-    <string name="settings_section_security">Makantè</string>
+    <string name="settings_section_security">Security &amp; privacy</string>
     <string name="settings_app_lock_title">App lock</string>
     <string name="settings_app_lock_summary">Wo lan ma wo xa PIN sOtO ala ko wo xa masen gni rabi</string>
     <string name="settings_secure_window_title">Wo fe nOxun appli switcher kui</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Xui yo mu toxi “%1$s” bE</string>
     <string name="settings_section_notifications">Notifee</string>
     <string name="settings_notifications_title">Masenyi naxan fafe</string>
-    <string name="settings_notifications_summary">Wo xa masen gni masen a nun wo xa yaabi mafuren SMS nEnE ma</string>
+    <string name="settings_notifications_summary">Wo xa masen gni masen a nun wo xa yaabi mafuren SMS nun MMS nEnE ma</string>
     <string name="settings_notification_channel">SisitEm masen gni paramEtrE</string>
     <string name="settings_notification_channel_summary">Xui, sEmbE kanafen a nun wo naxa mixi tOrO</string>
     <string name="settings_section_default_sim">SIM singe</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">A gbilen fe singe ma</string>
     <string name="chat_vibration_title">Vibration</string>
     <string name="chat_sound_custom">xui keren</string>
-    <string name="settings_section_storage">Ragatadé</string>
+    <string name="settings_section_storage">Sagati nun ragatafe</string>
     <string name="settings_retention_title">Wo xa masen gni ragata</string>
     <string name="settings_retention_off">Koudèyi</string>
     <string name="settings_retention_days">%1$d lOxE</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Taruxui ra gatafe a yEtE ra</string>
     <string name="storage_backup_history_failed">Lossi fé</string>
     <string name="storage_backup_history_restore">Aragbilénfé</string>
-    <string name="settings_section_messages">Masenyi</string>
+    <string name="settings_section_messages">wOyEn &amp; masen gni</string>
     <string name="settings_signature_title">Bèlèkhè fökhi</string>
     <string name="settings_signature_summary">Wo wo bElExE sa SMS nun MMS ma. Yaabi yEtE ra a nun a rasanbafe mu sEbExi.</string>
     <string name="settings_signature_text_title">Signature text</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Wo yi yire saxan din naxan na yirefanyi ma a nun wo sugandi “Allow restricted settings”</string>
     <string name="permission_restricted_step_confirm">3. Wo xa a kolon PIN ra xa na mu wo bElExE ra, wo gbilen wo man xa “Allow” din</string>
     <string name="permission_restricted_note">“Allow restricted settings” naxan minixi yi buki kui a to gbata a singe ra.</string>
+    <string name="settings_search_hint">Fe fenfe paramEtrE</string>
+    <string name="settings_search_empty">ParamEtre yo mu toxi</string>
+    <string name="settings_section_rules">sariyEe nun filtEr</string>
+    <string name="settings_section_sim">SIM karte</string>
+    <string name="settings_notifications_off_hint">Notifikasion naxan fafe a bara kana — waxati dunduxi nun ratufe mu nOma rabade.</string>
+    <string name="settings_app_lock_status_on">On · PIN naxan lan ma a xa masen gni rabi</string>
+    <string name="settings_app_lock_status_off">Off · PIN nan lan ma i xa masen gni rabi</string>
+    <string name="settings_auto_backup_folder_hint">Wo xa kEdi sugandi singe ra</string>
+    <string name="settings_licenses_title">Open source licenses</string>
+    <string name="settings_licenses_summary">Apache 2.0 a nun mixi gbEtE xa masen gni</string>
+    <string name="settings_auto_backup_interval_title">Backup frequency</string>
 </resources>

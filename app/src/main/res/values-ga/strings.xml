@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Sábháil gach SMS agus MMS mar chomhad JSON ar an ngléas seo</string>
     <string name="export_success">Onnmhairithe</string>
     <string name="export_failed">Níorbh fhéidir easpórtáil</string>
-    <string name="settings_section_security">Slándáil</string>
+    <string name="settings_section_security">Slándáil &amp; príobháideacht</string>
     <string name="settings_app_lock_title">Glasáil app</string>
     <string name="settings_app_lock_summary">Teastaíonn UAP chun Teachtaireachtaí a oscailt</string>
     <string name="settings_secure_window_title">Folaigh an t-ábhar i lascóir aipeanna</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Níor aimsíodh aon teanga le haghaidh “%1$s”</string>
     <string name="settings_section_notifications">Fógraí</string>
     <string name="settings_notifications_title">Fógraí teachtaireachta ag teacht isteach</string>
-    <string name="settings_notifications_summary">Taispeáin fógraí agus freagra tapa do SMS nua</string>
+    <string name="settings_notifications_summary">Taispeáin fógraí agus freagra tapa do SMS agus MMS nua</string>
     <string name="settings_notification_channel">Socruithe fógra córais</string>
     <string name="settings_notification_channel_summary">Fuaim, creathadh agus Ná Cuir Isteach</string>
     <string name="settings_section_default_sim">SIM réamhshocraithe</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Athshocraigh go réamhshocrú</string>
     <string name="chat_vibration_title">Creathadh</string>
     <string name="chat_sound_custom">Fuaime saincheaptha</string>
-    <string name="settings_section_storage">Stóráil</string>
+    <string name="settings_section_storage">Stóráil &amp; cúltaca</string>
     <string name="settings_retention_title">Coinnigh teachtaireachtaí</string>
     <string name="settings_retention_off">go deo</string>
     <string name="settings_retention_days">%1$d lá</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Stair uathchúltaca</string>
     <string name="storage_backup_history_failed">theip</string>
     <string name="storage_backup_history_restore">Athchóirigh</string>
-    <string name="settings_section_messages">Teachtaireachtaí</string>
+    <string name="settings_section_messages">Comhráite &amp; teachtaireachtaí</string>
     <string name="settings_signature_title">Síniú</string>
     <string name="settings_signature_summary">Cuir do shíniú le SMS agus MMS atá ag dul as oifig. Fanann uathfhreagraí agus athsheoltaí gan síniú.</string>
     <string name="settings_signature_text_title">Téacs sínithe</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Tapáil an roghchlár trí phonc sa chúinne uachtarach ar dheis agus roghnaigh \"Ceadaigh socruithe srianta\"</string>
     <string name="permission_restricted_step_confirm">3. Deimhnigh le PIN nó méarloirg, dul ar ais agus sconna \"Ceadaigh\" arís</string>
     <string name="permission_restricted_note">Taispeántar an mhír “Ceadaigh socruithe srianta” sa roghchlár seo tar éis an chéad iarracht rochtain a cheadú.</string>
+    <string name="settings_search_hint">Socruithe cuardaigh</string>
+    <string name="settings_search_empty">Níor aimsíodh aon socruithe</string>
+    <string name="settings_section_rules">Rialacha &amp; scagairí</string>
+    <string name="settings_section_sim">cártaí SIM</string>
+    <string name="settings_notifications_off_hint">Tá fógraí isteach múchta - níl aon éifeacht ag uaireanta ciúine agus meabhrúcháin.</string>
+    <string name="settings_app_lock_status_on">Ar · UAP ag teastáil chun Teachtaireachtaí a oscailt</string>
+    <string name="settings_app_lock_status_off">Múchta · a cheangal ar PIN chun Teachtaireachtaí a oscailt</string>
+    <string name="settings_auto_backup_folder_hint">Roghnaigh fillteán cúltaca ar dtús</string>
+    <string name="settings_licenses_title">Ceadúnais foinse oscailte</string>
+    <string name="settings_licenses_summary">Apache 2.0 agus fógraí tríú páirtí</string>
+    <string name="settings_auto_backup_interval_title">Minicíocht cúltaca</string>
 </resources>

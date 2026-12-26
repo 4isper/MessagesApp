@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Salva tutti gli SMS e gli MMS come file JSON su questo dispositivo</string>
     <string name="export_success">Esportato</string>
     <string name="export_failed">Impossibile esportare</string>
-    <string name="settings_section_security">Sicurezza</string>
+    <string name="settings_section_security">Sicurezza e privacy</string>
     <string name="settings_app_lock_title">Blocco dell\'app</string>
     <string name="settings_app_lock_summary">Richiedi un PIN per aprire Messaggi</string>
     <string name="settings_secure_window_title">Nascondi il contenuto nel commutatore di app</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Nessuna lingua trovata per “%1$s”</string>
     <string name="settings_section_notifications">Notifiche</string>
     <string name="settings_notifications_title">Notifiche dei messaggi in arrivo</string>
-    <string name="settings_notifications_summary">Mostra notifiche e risposta rapida per nuovi SMS</string>
+    <string name="settings_notifications_summary">Mostra notifiche e risposta rapida per nuovi SMS e MMS</string>
     <string name="settings_notification_channel">Impostazioni di notifica del sistema</string>
     <string name="settings_notification_channel_summary">Suono, vibrazione e Non disturbare</string>
     <string name="settings_section_default_sim">SIM predefinita</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Ripristina le impostazioni predefinite</string>
     <string name="chat_vibration_title">Vibrazione</string>
     <string name="chat_sound_custom">Suono personalizzato</string>
-    <string name="settings_section_storage">Magazzinaggio</string>
+    <string name="settings_section_storage">Archiviazione e backup</string>
     <string name="settings_retention_title">Conserva i messaggi</string>
     <string name="settings_retention_off">Per sempre</string>
     <string name="settings_retention_days">%1$d giorni</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Cronologia del backup automatico</string>
     <string name="storage_backup_history_failed">fallito</string>
     <string name="storage_backup_history_restore">Ripristinare</string>
-    <string name="settings_section_messages">Messaggi</string>
+    <string name="settings_section_messages">Chat e messaggi</string>
     <string name="settings_signature_title">Firma</string>
     <string name="settings_signature_summary">Aggiungi la tua firma agli SMS e agli MMS in uscita. Le risposte automatiche e i rinvii rimangono non firmati.</string>
     <string name="settings_signature_text_title">Testo della firma</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Tocca il menu a tre punti nell\'angolo in alto a destra e seleziona \"Consenti impostazioni limitate\"</string>
     <string name="permission_restricted_step_confirm">3. Conferma con PIN o impronta digitale, torna indietro e tocca nuovamente \"Consenti\".</string>
     <string name="permission_restricted_note">La voce “Consenti impostazioni limitate” appare in questo menu dopo il primo tentativo di consentire l\'accesso.</string>
+    <string name="settings_search_hint">Impostazioni di ricerca</string>
+    <string name="settings_search_empty">Nessuna impostazione trovata</string>
+    <string name="settings_section_rules">Regole e filtri</string>
+    <string name="settings_section_sim">Carte SIM</string>
+    <string name="settings_notifications_off_hint">Le notifiche in arrivo sono disattivate: le ore tranquille e i promemoria non hanno alcun effetto.</string>
+    <string name="settings_app_lock_status_on">Attivo · PIN richiesto per aprire Messaggi</string>
+    <string name="settings_app_lock_status_off">Disattivato · richiede un PIN per aprire Messaggi</string>
+    <string name="settings_auto_backup_folder_hint">Scegli prima una cartella di backup</string>
+    <string name="settings_licenses_title">Licenze open source</string>
+    <string name="settings_licenses_summary">Apache 2.0 e avvisi di terze parti</string>
+    <string name="settings_auto_backup_interval_title">Frequenza di backup</string>
 </resources>

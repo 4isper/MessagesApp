@@ -115,7 +115,7 @@
     <string name="settings_export_summary">ഈ ഉപകരണത്തിൽ എല്ലാ SMS-ഉം MMS-ഉം JSON ഫയലായി സംരക്ഷിക്കുക</string>
     <string name="export_success">കയറ്റുമതി ചെയ്തു</string>
     <string name="export_failed">കയറ്റുമതി ചെയ്യാനായില്ല</string>
-    <string name="settings_section_security">സുരക്ഷ</string>
+    <string name="settings_section_security">സുരക്ഷയും സ്വകാര്യതയും</string>
     <string name="settings_app_lock_title">ആപ്പ് ലോക്ക്</string>
     <string name="settings_app_lock_summary">സന്ദേശങ്ങൾ തുറക്കാൻ ഒരു പിൻ ആവശ്യമാണ്</string>
     <string name="settings_secure_window_title">ആപ്പ് സ്വിച്ചറിൽ ഉള്ളടക്കം മറയ്ക്കുക</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">\"%1$s\" എന്നതിന് ഭാഷകളൊന്നും കണ്ടെത്തിയില്ല</string>
     <string name="settings_section_notifications">അറിയിപ്പുകൾ</string>
     <string name="settings_notifications_title">ഇൻകമിംഗ് സന്ദേശ അറിയിപ്പുകൾ</string>
-    <string name="settings_notifications_summary">പുതിയ SMS-ന് അറിയിപ്പുകളും പെട്ടെന്നുള്ള മറുപടിയും കാണിക്കുക</string>
+    <string name="settings_notifications_summary">പുതിയ SMS, MMS എന്നിവയ്‌ക്കായി അറിയിപ്പുകളും പെട്ടെന്നുള്ള മറുപടിയും കാണിക്കുക</string>
     <string name="settings_notification_channel">സിസ്റ്റം അറിയിപ്പ് ക്രമീകരണങ്ങൾ</string>
     <string name="settings_notification_channel_summary">ശബ്‌ദം, വൈബ്രേഷൻ, ശല്യപ്പെടുത്തരുത്</string>
     <string name="settings_section_default_sim">ഡിഫോൾട്ട് സിം</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">സ്ഥിരസ്ഥിതിയിലേക്ക് പുനഃസജ്ജമാക്കുക</string>
     <string name="chat_vibration_title">വൈബ്രേഷൻ</string>
     <string name="chat_sound_custom">ഇഷ്ടാനുസൃത ശബ്ദം</string>
-    <string name="settings_section_storage">സംഭരണം</string>
+    <string name="settings_section_storage">സംഭരണവും ബാക്കപ്പും</string>
     <string name="settings_retention_title">സന്ദേശങ്ങൾ സൂക്ഷിക്കുക</string>
     <string name="settings_retention_off">എന്നേക്കും</string>
     <string name="settings_retention_days">%1$d ദിവസം</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">യാന്ത്രിക ബാക്കപ്പ് ചരിത്രം</string>
     <string name="storage_backup_history_failed">പരാജയപ്പെട്ടു</string>
     <string name="storage_backup_history_restore">പുനഃസ്ഥാപിക്കുക</string>
-    <string name="settings_section_messages">സന്ദേശങ്ങൾ</string>
+    <string name="settings_section_messages">ചാറ്റുകളും സന്ദേശങ്ങളും</string>
     <string name="settings_signature_title">ഒപ്പ്</string>
     <string name="settings_signature_summary">ഔട്ട്‌ഗോയിംഗ് SMS, MMS എന്നിവയിലേക്ക് നിങ്ങളുടെ ഒപ്പ് ചേർക്കുക. സ്വയമേവയുള്ള മറുപടികളും വീണ്ടും അയയ്‌ക്കലുകളും ഒപ്പിടാതെ തുടരും.</string>
     <string name="settings_signature_text_title">ഒപ്പ് വാചകം</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. മുകളിൽ വലത് കോണിലുള്ള ത്രീ-ഡോട്ട് മെനുവിൽ ടാപ്പ് ചെയ്‌ത് \"നിയന്ത്രിത ക്രമീകരണങ്ങൾ അനുവദിക്കുക\" തിരഞ്ഞെടുക്കുക</string>
     <string name="permission_restricted_step_confirm">3. പിൻ അല്ലെങ്കിൽ ഫിംഗർപ്രിൻ്റ് ഉപയോഗിച്ച് സ്ഥിരീകരിക്കുക, തിരികെ പോയി \"അനുവദിക്കുക\" വീണ്ടും ടാപ്പ് ചെയ്യുക</string>
     <string name="permission_restricted_note">ആക്സസ് അനുവദിക്കുന്നതിനുള്ള ആദ്യ ശ്രമത്തിന് ശേഷം ഈ മെനുവിൽ \"നിയന്ത്രിത ക്രമീകരണങ്ങൾ അനുവദിക്കുക\" ഇനം ദൃശ്യമാകും.</string>
+    <string name="settings_search_hint">തിരയൽ ക്രമീകരണങ്ങൾ</string>
+    <string name="settings_search_empty">ക്രമീകരണങ്ങളൊന്നും കണ്ടെത്തിയില്ല</string>
+    <string name="settings_section_rules">നിയമങ്ങളും ഫിൽട്ടറുകളും</string>
+    <string name="settings_section_sim">സിം കാർഡുകൾ</string>
+    <string name="settings_notifications_off_hint">ഇൻകമിംഗ് അറിയിപ്പുകൾ ഓഫാണ് - നിശ്ശബ്ദമായ സമയങ്ങളും ഓർമ്മപ്പെടുത്തലുകളും ഒരു ഫലവുമുണ്ടാക്കില്ല.</string>
+    <string name="settings_app_lock_status_on">ഓണാണ് · സന്ദേശങ്ങൾ തുറക്കാൻ പിൻ ആവശ്യമാണ്</string>
+    <string name="settings_app_lock_status_off">ഓഫ് · സന്ദേശങ്ങൾ തുറക്കാൻ ഒരു പിൻ ആവശ്യമാണ്</string>
+    <string name="settings_auto_backup_folder_hint">ആദ്യം ഒരു ബാക്കപ്പ് ഫോൾഡർ തിരഞ്ഞെടുക്കുക</string>
+    <string name="settings_licenses_title">ഓപ്പൺ സോഴ്സ് ലൈസൻസുകൾ</string>
+    <string name="settings_licenses_summary">അപ്പാച്ചെ 2.0, മൂന്നാം കക്ഷി അറിയിപ്പുകൾ</string>
+    <string name="settings_auto_backup_interval_title">ബാക്കപ്പ് ആവൃത്തി</string>
 </resources>

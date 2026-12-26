@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Faasaoina uma SMS ma MMS o se faila JSON i luga o lenei masini</string>
     <string name="export_success">auina atu i fafo</string>
     <string name="export_failed">Le mafai ona auina atu i fafo</string>
-    <string name="settings_section_security">Saogalemu</string>
+    <string name="settings_section_security">Puipuiga &amp; fa\'alilolilo</string>
     <string name="settings_app_lock_title">Loka app</string>
     <string name="settings_app_lock_summary">Manaomia se PIN e tatala ai Feau</string>
     <string name="settings_secure_window_title">Natia mea i totonu o le app switcher</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Leai gagana na maua mo “%1$s”</string>
     <string name="settings_section_notifications">Fa\'asilasilaga</string>
     <string name="settings_notifications_title">Fa\'aaliga fe\'au o\'o mai</string>
-    <string name="settings_notifications_summary">Fa\'aali fa\'amatalaga ma tali vave mo SMS fou</string>
+    <string name="settings_notifications_summary">Fa\'aali fa\'amatalaga ma tali vave mo SMS fou ma MMS</string>
     <string name="settings_notification_channel">Fa\'atonuga o fa\'amatalaga fa\'aoga</string>
     <string name="settings_notification_channel_summary">Leo, vibration ma Aua le Fa\'alavelave</string>
     <string name="settings_section_default_sim">SIM masani</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Toe seti i le faaletonu</string>
     <string name="chat_vibration_title">Tetete</string>
     <string name="chat_sound_custom">Leo fa\'apitoa</string>
-    <string name="settings_section_storage">Teuina</string>
+    <string name="settings_section_storage">Teuga &amp; faaleoleo</string>
     <string name="settings_retention_title">Taofi savali</string>
     <string name="settings_retention_off">Fa\'avavau</string>
     <string name="settings_retention_days">%1$d aso</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Auto-backup history</string>
     <string name="storage_backup_history_failed">toilalo</string>
     <string name="storage_backup_history_restore">Toe fa\'afo\'isia</string>
-    <string name="settings_section_messages">Feau</string>
+    <string name="settings_section_messages">Talanoaga &amp; fe\'au</string>
     <string name="settings_signature_title">Saini</string>
     <string name="settings_signature_summary">Fa\'aopoopo lau saini ile SMS ma le MMS. O tali-autometi ma toe lafo e tumau e le\'i sainia.</string>
     <string name="settings_signature_text_title">Tusi saini</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Oomi le lisi o togi e tolu i le tulimanu pito i luga taumatau ma filifili \"Fa\'ataga fa\'atapula\'aina\"</string>
     <string name="permission_restricted_step_confirm">3. Fa\'amaonia i le PIN po\'o le tamatamailima, toe fo\'i i tua ma tap \"Fa\'ataga\" toe</string>
     <string name="permission_restricted_note">O le mea \"Fa\'ataga fa\'atapula\'aina\" o lo\'o fa\'aalia i lenei lisi pe a mae\'a le taumafaiga muamua e fa\'atagaina avanoa.</string>
+    <string name="settings_search_hint">Su\'e tulaga</string>
+    <string name="settings_search_empty">Leai se seti na maua</string>
+    <string name="settings_section_rules">Tulafono &amp; filiga</string>
+    <string name="settings_section_sim">kata SIM</string>
+    <string name="settings_notifications_off_hint">O fa\'asilasilaga o lo\'o o\'o mai ua pe - itula filemu ma fa\'amanatu e leai se aoga.</string>
+    <string name="settings_app_lock_status_on">I luga · PIN e mana\'omia e tatala ai Feau</string>
+    <string name="settings_app_lock_status_off">Tape · mana\'omia se PIN e tatala ai Feau</string>
+    <string name="settings_auto_backup_folder_hint">Filifili muamua se faila faaleoleo</string>
+    <string name="settings_licenses_title">Laisene tatala puna</string>
+    <string name="settings_licenses_summary">Apache 2.0 ma fa\'asilasilaga lona tolu</string>
+    <string name="settings_auto_backup_interval_title">Fa\'asao fa\'asao</string>
 </resources>

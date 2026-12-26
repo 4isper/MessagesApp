@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Lưu tất cả SMS và MMS dưới dạng tệp JSON trên thiết bị này</string>
     <string name="export_success">Đã xuất</string>
     <string name="export_failed">Không thể xuất</string>
-    <string name="settings_section_security">Bảo vệ</string>
+    <string name="settings_section_security">Bảo mật và quyền riêng tư</string>
     <string name="settings_app_lock_title">Khóa ứng dụng</string>
     <string name="settings_app_lock_summary">Yêu cầu mã PIN để mở Tin nhắn</string>
     <string name="settings_secure_window_title">Ẩn nội dung trong trình chuyển đổi ứng dụng</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Không tìm thấy ngôn ngữ nào cho “%1$s”</string>
     <string name="settings_section_notifications">Thông báo</string>
     <string name="settings_notifications_title">Thông báo tin nhắn đến</string>
-    <string name="settings_notifications_summary">Hiển thị thông báo và trả lời nhanh cho SMS mới</string>
+    <string name="settings_notifications_summary">Hiển thị thông báo và trả lời nhanh cho SMS và MMS mới</string>
     <string name="settings_notification_channel">Cài đặt thông báo hệ thống</string>
     <string name="settings_notification_channel_summary">Âm thanh, độ rung và Không làm phiền</string>
     <string name="settings_section_default_sim">SIM mặc định</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Đặt lại về mặc định</string>
     <string name="chat_vibration_title">Rung</string>
     <string name="chat_sound_custom">Âm thanh tùy chỉnh</string>
-    <string name="settings_section_storage">Kho</string>
+    <string name="settings_section_storage">Lưu trữ và sao lưu</string>
     <string name="settings_retention_title">Giữ tin nhắn</string>
     <string name="settings_retention_off">Mãi mãi</string>
     <string name="settings_retention_days">%1$d ngày</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Lịch sử tự động sao lưu</string>
     <string name="storage_backup_history_failed">thất bại</string>
     <string name="storage_backup_history_restore">Khôi phục</string>
-    <string name="settings_section_messages">Tin nhắn</string>
+    <string name="settings_section_messages">Trò chuyện và tin nhắn</string>
     <string name="settings_signature_title">Chữ ký</string>
     <string name="settings_signature_summary">Thêm chữ ký của bạn vào tin nhắn SMS và MMS gửi đi. Thư trả lời tự động và gửi lại không được ký tên.</string>
     <string name="settings_signature_text_title">Văn bản chữ ký</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Nhấn vào menu ba chấm ở góc trên bên phải và chọn “Cho phép cài đặt bị hạn chế”</string>
     <string name="permission_restricted_step_confirm">3. Xác nhận bằng mã PIN hoặc dấu vân tay, quay lại và nhấn “Cho phép” lần nữa</string>
     <string name="permission_restricted_note">Mục “Cho phép cài đặt bị hạn chế” xuất hiện trong menu này sau lần thử cấp quyền truy cập đầu tiên.</string>
+    <string name="settings_search_hint">Cài đặt tìm kiếm</string>
+    <string name="settings_search_empty">Không tìm thấy cài đặt nào</string>
+    <string name="settings_section_rules">Quy tắc &amp; bộ lọc</string>
+    <string name="settings_section_sim">thẻ SIM</string>
+    <string name="settings_notifications_off_hint">Thông báo đến bị tắt — giờ yên tĩnh và lời nhắc không có hiệu lực.</string>
+    <string name="settings_app_lock_status_on">Đang bật · Cần có mã PIN để mở Tin nhắn</string>
+    <string name="settings_app_lock_status_off">Tắt · yêu cầu mã PIN để mở Tin nhắn</string>
+    <string name="settings_auto_backup_folder_hint">Chọn thư mục sao lưu trước</string>
+    <string name="settings_licenses_title">Giấy phép nguồn mở</string>
+    <string name="settings_licenses_summary">Thông báo của Apache 2.0 và bên thứ ba</string>
+    <string name="settings_auto_backup_interval_title">Tần suất dự phòng</string>
 </resources>

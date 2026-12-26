@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Enregistrar totes los SMS e MMS coma un fichièr JSON sus aqueste periferic</string>
     <string name="export_success">Exportat</string>
     <string name="export_failed">Poguèt pas exportar</string>
-    <string name="settings_section_security">Seguretat</string>
+    <string name="settings_section_security">Seguretat e vida privada</string>
     <string name="settings_app_lock_title">Verrolhatge de l\'aplicacion</string>
     <string name="settings_app_lock_summary">Necessitatz un PIN per dobrir los messatges</string>
     <string name="settings_secure_window_title">Amagar lo contengut dins lo commutador d\'aplicacions</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Cap de lenga pas trobada per « %1$s »</string>
     <string name="settings_section_notifications">Notificacions</string>
     <string name="settings_notifications_title">Notificacions de messatge entrant</string>
-    <string name="settings_notifications_summary">Afichar las notificacions e la responsa rapida pels SMS novèls</string>
+    <string name="settings_notifications_summary">Afichar las notificacions e la responsa rapida pels SMS e MMS novèls</string>
     <string name="settings_notification_channel">Paramètres de notificacion del sistèma</string>
     <string name="settings_notification_channel_summary">Son, vibracion e Destorbar pas</string>
     <string name="settings_section_default_sim">SIM per defaut</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Reïnicializar a la valor per defaut</string>
     <string name="chat_vibration_title">Vibracion</string>
     <string name="chat_sound_custom">Son personalizat</string>
-    <string name="settings_section_storage">Entrepausatge</string>
+    <string name="settings_section_storage">Emmagazinatge e sauvagarda</string>
     <string name="settings_retention_title">Gardar los messatges</string>
     <string name="settings_retention_off">Per totjorn</string>
     <string name="settings_retention_days">%1$d jorns</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">L\'istoric de sauvagarda automatica</string>
     <string name="storage_backup_history_failed">mancat</string>
     <string name="storage_backup_history_restore">Restaurar</string>
-    <string name="settings_section_messages">Messatges</string>
+    <string name="settings_section_messages">Chats e messatges</string>
     <string name="settings_signature_title">Signatura</string>
     <string name="settings_signature_summary">Apondètz vòstra signatura als SMS e MMS sortents. Las responsas automaticas e los reenviaments demòran pas signats.</string>
     <string name="settings_signature_text_title">Tèxte de signatura</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Picatz lo menú a tres punts dins lo canton naut drech e causissètz « Autorizar los paramètres restrenchs »</string>
     <string name="permission_restricted_step_confirm">3. Confirmatz amb un PIN o l\'emprenta digitala, tornatz enrè e quichatz tornarmai sus « Autorizar »</string>
     <string name="permission_restricted_note">L\'element « Autorizar los paramètres restrenchs » apareis dins aqueste menú après lo primièr ensag d\'autorizar l\'accès.</string>
+    <string name="settings_search_hint">Paramètres de recèrca</string>
+    <string name="settings_search_empty">Cap de paramètre pas trobat</string>
+    <string name="settings_section_rules">Règlas e filtres</string>
+    <string name="settings_section_sim">cartas SIM</string>
+    <string name="settings_notifications_off_hint">Las notificacions entrantas son desactivadas — las oras de silenci e los rapèls an pas cap d\'efièch.</string>
+    <string name="settings_app_lock_status_on">Activat · PIN requerit per dobrir los messatges</string>
+    <string name="settings_app_lock_status_off">Desactivat · demandar un PIN per dobrir los messatges</string>
+    <string name="settings_auto_backup_folder_hint">Causissètz d\'en primièr un dorsièr de salvament</string>
+    <string name="settings_licenses_title">Licéncias de còde dobèrt</string>
+    <string name="settings_licenses_summary">Apache 2.0 e avís de tèrces</string>
+    <string name="settings_auto_backup_interval_title">Frequéncia de salvagarda</string>
 </resources>

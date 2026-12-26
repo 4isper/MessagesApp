@@ -115,7 +115,7 @@
     <string name="settings_export_summary">په دې وسیله ټول SMS او MMS د JSON فایل په توګه خوندي کړئ</string>
     <string name="export_success">صادر شوي</string>
     <string name="export_failed">صادر نه شو</string>
-    <string name="settings_section_security">امنیت</string>
+    <string name="settings_section_security">امنیت او محرمیت</string>
     <string name="settings_app_lock_title">د اپلیکیشن لاک</string>
     <string name="settings_app_lock_summary">د پیغامونو خلاصولو لپاره PIN ته اړتیا لرئ</string>
     <string name="settings_secure_window_title">په اپلیکیشن سویچر کې مینځپانګې پټ کړئ</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">د \"%1$s\" لپاره کومه ژبه ونه موندل شوه</string>
     <string name="settings_section_notifications">خبرتیاوې</string>
     <string name="settings_notifications_title">د راتلوونکي پیغام خبرتیاوې</string>
-    <string name="settings_notifications_summary">د نوي SMS لپاره خبرتیاوې او چټک ځواب وښایاست</string>
+    <string name="settings_notifications_summary">د نوي SMS او MMS لپاره خبرتیاوې او چټک ځواب وښایاست</string>
     <string name="settings_notification_channel">د سیسټم خبرتیا تنظیمات</string>
     <string name="settings_notification_channel_summary">غږ، کمپن او ګډوډ مه کوئ</string>
     <string name="settings_section_default_sim">ډیفالټ سیم</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">ډیفالټ ته بیا تنظیم کړئ</string>
     <string name="chat_vibration_title">وایبریشن</string>
     <string name="chat_sound_custom">دودیز غږ</string>
-    <string name="settings_section_storage">ذخیره کول</string>
+    <string name="settings_section_storage">ذخیره او بیک اپ</string>
     <string name="settings_retention_title">پیغامونه وساتئ</string>
     <string name="settings_retention_off">د تل لپاره</string>
     <string name="settings_retention_days">%1$d ورځې</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">د اتوماتیک بیک اپ تاریخ</string>
     <string name="storage_backup_history_failed">ناکام</string>
     <string name="storage_backup_history_restore">بیا رغول</string>
-    <string name="settings_section_messages">پیغامونه</string>
+    <string name="settings_section_messages">خبرې اترې او پیغامونه</string>
     <string name="settings_signature_title">لاسلیک</string>
     <string name="settings_signature_summary">خپل لاسلیک په وتلو SMS او MMS کې اضافه کړئ. اتومات ځوابونه او بیا لیږل غیر لاسلیک شوي پاتې کیږي.</string>
     <string name="settings_signature_text_title">د لاسلیک متن</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. په پورتنۍ ښیې کونج کې د درې نقطو مینو کې ټایپ کړئ او \"محدود ترتیباتو ته اجازه ورکړئ\" غوره کړئ</string>
     <string name="permission_restricted_step_confirm">3. د PIN یا د ګوتو نښان سره تایید کړئ، بیرته لاړ شئ او بیا \"اجازه\" ټایپ کړئ</string>
     <string name="permission_restricted_note">\"محدود ترتیباتو ته اجازه ورکړئ\" توکي په دې مینو کې د لاسرسي اجازه ورکولو له لومړۍ هڅې وروسته څرګندیږي.</string>
+    <string name="settings_search_hint">د لټون ترتیبات</string>
+    <string name="settings_search_empty">هیڅ ترتیبات ونه موندل شول</string>
+    <string name="settings_section_rules">قواعد او فلټرونه</string>
+    <string name="settings_section_sim">سیم کارتونه</string>
+    <string name="settings_notifications_off_hint">راتلونکی خبرتیاوې بندې دي - خاموش ساعتونه او یادونه هیڅ اغیزه نلري.</string>
+    <string name="settings_app_lock_status_on">آن · د پیغامونو خلاصولو لپاره PIN اړین دی</string>
+    <string name="settings_app_lock_status_off">بند · د پیغامونو خلاصولو لپاره PIN ته اړتیا لري</string>
+    <string name="settings_auto_backup_folder_hint">لومړی د بیک اپ فولډر غوره کړئ</string>
+    <string name="settings_licenses_title">د خلاصې سرچینې جوازونه</string>
+    <string name="settings_licenses_summary">اپاچی 2.0 او د دریمې ډلې خبرتیاوې</string>
+    <string name="settings_auto_backup_interval_title">د بیک اپ فریکونسۍ</string>
 </resources>

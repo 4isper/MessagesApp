@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Тиде ӱзгарыште чыла SMS ден MMS-ым JSON-файл семын аралаш</string>
     <string name="export_success">Экспортироватлыме</string>
     <string name="export_failed">Экспортироватлаш ок лий</string>
-    <string name="settings_section_security">Лӱдыкшыдымылык</string>
+    <string name="settings_section_security">Лӱдыкшыдымылык да конфиденциальность</string>
     <string name="settings_app_lock_title">Приложений локтылалтмаш</string>
     <string name="settings_app_lock_summary">Серыш-влакым почаш PIN-код кӱлеш</string>
     <string name="settings_secure_window_title">Приложений коммутаторышто контентым шылташ</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">«%1$s» йылме-влакым мумо огыл</string>
     <string name="settings_section_notifications">Увертарымаш-влак</string>
     <string name="settings_notifications_title">Толшо увертарымаш-влак</string>
-    <string name="settings_notifications_summary">У SMS-лан увертарымашым да писын вашмутым ончыктыза</string>
+    <string name="settings_notifications_summary">У SMS ден MMS-лан увертарымашым да писын вашмутым ончыктыза</string>
     <string name="settings_notification_channel">Системым увертарыме параметр-влак</string>
     <string name="settings_notification_channel_summary">Йӱк, вибраций да ит тургыжландаре</string>
     <string name="settings_section_default_sim">SIM-карта умолчание</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Умолчание марте пӧртылташ</string>
     <string name="chat_vibration_title">Вибраций</string>
     <string name="chat_sound_custom">Шке ыштыме йӱк</string>
-    <string name="settings_section_storage">Аралаш</string>
+    <string name="settings_section_storage">Саклыме да резервный копий</string>
     <string name="settings_retention_title">Увер-влакым аралаш</string>
     <string name="settings_retention_off">Курымла</string>
     <string name="settings_retention_days">%1$d кече</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Автоматический резервный копийлан историй</string>
     <string name="storage_backup_history_failed">кумыкталташ</string>
     <string name="storage_backup_history_restore">Шогалтеныт</string>
-    <string name="settings_section_messages">Увер-влак</string>
+    <string name="settings_section_messages">Тототлымвер-влак да серыш-влак</string>
     <string name="settings_signature_title">Кидпале</string>
     <string name="settings_signature_summary">Лӱмын ыштыме SMS ден MMS-лашке шке подписьдам ешарыза. Автоматически вашмут да угыч колтымо колтымаш-влак подпись деч посна кодыт.</string>
     <string name="settings_signature_text_title">Кидпись текст</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Ӱлыл пурла лукышто кум точко гыч шогышо менюм темдал да «Ограничительный параметр-влакым эрыкым пуаш» темдал</string>
     <string name="permission_restricted_step_confirm">3. PIN але отпечаток дене пеҥгыдемдыза, пӧртылза да уэш «Разрешить» кнопкым темдалза</string>
     <string name="permission_restricted_note">Икымше гана пураш эрыкым пуымо деч вара тиде менюшто «Ограничительный параметр-влакым эрыкым пуаш» пункт лектеш.</string>
+    <string name="settings_search_hint">Кычалмаш параметр-влак</string>
+    <string name="settings_search_empty">Параметр-влакым мумо огыл</string>
+    <string name="settings_section_rules">Правил ден фильтр-влак</string>
+    <string name="settings_section_sim">SIM-картым</string>
+    <string name="settings_notifications_off_hint">Толшо увертарымаш-влак йӧршын огыт лий — шып жап да ушештарыме-влак нимогай эффектым огыт ыште.</string>
+    <string name="settings_app_lock_status_on">On · PIN кӱлеш, серышым почаш манын</string>
+    <string name="settings_app_lock_status_off">Off · серышым почаш PIN-код кӱлеш</string>
+    <string name="settings_auto_backup_folder_hint">Ончыч резервный копийлан папкым ойырен налза</string>
+    <string name="settings_licenses_title">Почылтшо источник лицензий-влак</string>
+    <string name="settings_licenses_summary">Apache 2.0 да кумшо лицан увертарымашыже-влак</string>
+    <string name="settings_auto_backup_interval_title">Резерв копийлан чӱчкыдылык</string>
 </resources>

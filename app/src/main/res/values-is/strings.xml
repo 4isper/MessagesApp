@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Vistaðu öll SMS og MMS sem JSON skrá á þessu tæki</string>
     <string name="export_success">Flutt út</string>
     <string name="export_failed">Ekki tókst að flytja út</string>
-    <string name="settings_section_security">Öryggi</string>
+    <string name="settings_section_security">Öryggi og næði</string>
     <string name="settings_app_lock_title">App læsing</string>
     <string name="settings_app_lock_summary">Krefjast PIN-númers til að opna Skilaboð</string>
     <string name="settings_secure_window_title">Fela efni í forritaskiptara</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Engin tungumál fundust fyrir „%1$s“</string>
     <string name="settings_section_notifications">Tilkynningar</string>
     <string name="settings_notifications_title">Tilkynningar um mótteknar skilaboð</string>
-    <string name="settings_notifications_summary">Sýna tilkynningar og skjót svör fyrir ný SMS</string>
+    <string name="settings_notifications_summary">Sýna tilkynningar og skjót svör fyrir ný SMS og MMS</string>
     <string name="settings_notification_channel">Stillingar kerfistilkynninga</string>
     <string name="settings_notification_channel_summary">Hljóð, titringur og Ekki trufla</string>
     <string name="settings_section_default_sim">Sjálfgefið SIM</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Endurstilla í sjálfgefið</string>
     <string name="chat_vibration_title">Titringur</string>
     <string name="chat_sound_custom">Sérsniðið hljóð</string>
-    <string name="settings_section_storage">Geymsla</string>
+    <string name="settings_section_storage">Geymsla og öryggisafrit</string>
     <string name="settings_retention_title">Geymdu skilaboð</string>
     <string name="settings_retention_off">Að eilífu</string>
     <string name="settings_retention_days">%1$d dagar</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Ferill sjálfvirkrar afritunar</string>
     <string name="storage_backup_history_failed">mistókst</string>
     <string name="storage_backup_history_restore">Endurheimta</string>
-    <string name="settings_section_messages">Skilaboð</string>
+    <string name="settings_section_messages">Spjall &amp; skilaboð</string>
     <string name="settings_signature_title">Undirskrift</string>
     <string name="settings_signature_summary">Bættu undirskriftinni þinni við sendandi SMS og MMS. Sjálfvirk svör og endursendingar eru óundirritaðar.</string>
     <string name="settings_signature_text_title">Undirskriftartexti</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Pikkaðu á þriggja punkta valmyndina efst í hægra horninu og veldu „Leyfa takmarkaðar stillingar“</string>
     <string name="permission_restricted_step_confirm">3. Staðfestu með PIN eða fingrafari, farðu til baka og pikkaðu aftur á „Leyfa“</string>
     <string name="permission_restricted_note">Atriðið „Leyfa takmarkaðar stillingar“ birtist í þessari valmynd eftir fyrstu tilraun til að leyfa aðgang.</string>
+    <string name="settings_search_hint">Leitarstillingar</string>
+    <string name="settings_search_empty">Engar stillingar fundust</string>
+    <string name="settings_section_rules">Reglur og síur</string>
+    <string name="settings_section_sim">SIM kort</string>
+    <string name="settings_notifications_off_hint">Slökkt er á tilkynningum sem berast - rólegir tímar og áminningar hafa engin áhrif.</string>
+    <string name="settings_app_lock_status_on">Virkt · PIN-númer þarf til að opna Skilaboð</string>
+    <string name="settings_app_lock_status_off">Slökkt · krefjast PIN-númers til að opna Skilaboð</string>
+    <string name="settings_auto_backup_folder_hint">Veldu öryggisafrit möppu fyrst</string>
+    <string name="settings_licenses_title">Opinn uppspretta leyfi</string>
+    <string name="settings_licenses_summary">Apache 2.0 og tilkynningar frá þriðja aðila</string>
+    <string name="settings_auto_backup_interval_title">Afritunartíðni</string>
 </resources>

@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Boloka di-SMS le di-MMS tsotlhe jaaka faele ya JSON mo sedirisweng seno</string>
     <string name="export_success">E rometswe kwa ntle</string>
     <string name="export_failed">Ga e kgone go romela ntle</string>
-    <string name="settings_section_security">Tshireletso</string>
+    <string name="settings_section_security">Tshireletsego le polokodiphiri</string>
     <string name="settings_app_lock_title">Selotlolo sa tiriswa</string>
     <string name="settings_app_lock_summary">Tlhoka PIN go bula Melaetsa</string>
     <string name="settings_secure_window_title">Fitlha diteng mo sefetoleding sa tiriswa</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Ga go na dipuo tse di bonweng tsa “%1$s”</string>
     <string name="settings_section_notifications">Dikitsiso</string>
     <string name="settings_notifications_title">Dikitsiso tsa melaetsa e e tsenang</string>
-    <string name="settings_notifications_summary">Bontsha dikitsiso le karabo ya ka bonako ya SMS e ntšhwa</string>
+    <string name="settings_notifications_summary">Bontsha dikitsiso le phetolo ya ka bonako ya SMS le MMS e ntšhwa</string>
     <string name="settings_notification_channel">Diseting tsa kitsiso ya tsamaiso</string>
     <string name="settings_notification_channel_summary">Modumo, thoromo le Se Tshwenye</string>
     <string name="settings_section_default_sim">SIM ya thulaganyetsoruri</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Seta gape go thulaganyetsoruri</string>
     <string name="chat_vibration_title">Thoromo</string>
     <string name="chat_sound_custom">Modumo o o itebagantseng</string>
-    <string name="settings_section_storage">Polokelo</string>
+    <string name="settings_section_storage">Polokelo le bekapo</string>
     <string name="settings_retention_title">Boloka melaetsa</string>
     <string name="settings_retention_off">Saruri</string>
     <string name="settings_retention_days">%1$d ya malatsi</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Hisetori ya go dira bekapo ka itiriso</string>
     <string name="storage_backup_history_failed">go sa falole</string>
     <string name="storage_backup_history_restore">Busetsa</string>
-    <string name="settings_section_messages">Melaetsa</string>
+    <string name="settings_section_messages">Dipuisano le melaetsa</string>
     <string name="settings_signature_title">Tshaeno</string>
     <string name="settings_signature_summary">Tsenya mosaeno wa gago mo SMS le MMS tse di tswang. Dikarabo tse di itirisang le dithomelo gape di nna di sa saeniwa.</string>
     <string name="settings_signature_text_title">Mokwalo wa tshaeno</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Tlanya menyu wa marontho a mararo mo sekhutlong se se kwa godimo sa moja mme o tlhophe “Letla dipeakanyo tse di thibetsweng” .</string>
     <string name="permission_restricted_step_confirm">3. Netefatsa ka PIN kgotsa kgatiso ya menwana, boela morago o bo o tobetsa “Letla” gape .</string>
     <string name="permission_restricted_note">Ntlha ya “Letla dipeakanyo tse di thibetsweng” e tlhagelela mo menyung ono morago ga maiteko a ntlha a go letla go tsena.</string>
+    <string name="settings_search_hint">Diseting tsa patlo</string>
+    <string name="settings_search_empty">Ga go a bonwa diseting</string>
+    <string name="settings_section_rules">Melao le ditlhotlhi</string>
+    <string name="settings_section_sim">Dikarata tsa SIM</string>
+    <string name="settings_notifications_off_hint">Dikitsiso tse kenang di timilwe — dihora tse kgutsitseng le dikgopotso ha di na phello.</string>
+    <string name="settings_app_lock_status_on">On · PIN e a tlhokega go bula Melaetsa</string>
+    <string name="settings_app_lock_status_off">Tima · tlhoka PIN go bula Melaetsa</string>
+    <string name="settings_auto_backup_folder_hint">Tlhopha setsholadifaele sa bekapo pele</string>
+    <string name="settings_licenses_title">Dilaesense tsa motswedi o o bulegileng</string>
+    <string name="settings_licenses_summary">Apache 2.0 le dikitsiso tsa motho yo mongwe</string>
+    <string name="settings_auto_backup_interval_title">Poeletso ya bekapo</string>
 </resources>

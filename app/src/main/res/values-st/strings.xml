@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Boloka li-SMS le MMS kaofela joalo ka faele ea JSON sesebelisoa sena</string>
     <string name="export_success">E rometsoe</string>
     <string name="export_failed">Ha e khone ho romela kantle</string>
-    <string name="settings_section_security">Tshireletso</string>
+    <string name="settings_section_security">Tshireletso &amp; khupamarama</string>
     <string name="settings_app_lock_title">Sesebelisoa sa senotlolo</string>
     <string name="settings_app_lock_summary">E hloka PIN ho bula Melaetsa</string>
     <string name="settings_secure_window_title">Pata litaba ho app switcher</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Ha ho lipuo tse fumanoeng tsa \"%1$s\"</string>
     <string name="settings_section_notifications">Litsebiso</string>
     <string name="settings_notifications_title">Litsebiso tsa molaetsa o kenang</string>
-    <string name="settings_notifications_summary">Hlahisa litsebiso le karabo e potlakileng bakeng sa SMS e ncha</string>
+    <string name="settings_notifications_summary">Hlahisa litemoso le likarabo tse potlakileng bakeng sa li-SMS le MMS tse ncha</string>
     <string name="settings_notification_channel">Litlhophiso tsa tsebiso ea sistimi</string>
     <string name="settings_notification_channel_summary">Modumo, vibrate le Seke wa Tshwantsha</string>
     <string name="settings_section_default_sim">SIM ea kamehla</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Khutlela ho ea kamehla</string>
     <string name="chat_vibration_title">Ho thothomela</string>
     <string name="chat_sound_custom">Molumo o tloaelehileng</string>
-    <string name="settings_section_storage">Polokelo</string>
+    <string name="settings_section_storage">Polokelo &amp; bekapo</string>
     <string name="settings_retention_title">Boloka melaetsa</string>
     <string name="settings_retention_off">Ka ho sa feleng</string>
     <string name="settings_retention_days">%1$d matsatsi</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Auto-backup nalane</string>
     <string name="storage_backup_history_failed">hlolehile</string>
     <string name="storage_backup_history_restore">Khutlisa</string>
-    <string name="settings_section_messages">Melaetsa</string>
+    <string name="settings_section_messages">Meqoqo le melaetsa</string>
     <string name="settings_signature_title">Tshaeno</string>
     <string name="settings_signature_summary">Kenya mosaeno oa hau ho li-SMS tse tsoang le MMS. Likarabo tsa boiketsetso le tse rometsoeng hape li lula li sa saena.</string>
     <string name="settings_signature_text_title">Mongolo oa ho saena</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Tlanya lenane la matheba a mararo hukung e kaholimo ho le letona ebe u khetha \"Lumella litlhophiso tse thibetsoeng\"</string>
     <string name="permission_restricted_step_confirm">3. Tiisa ka PIN kapa monoana, khutlela morao \'me u tlanye \"Lumella\" hape</string>
     <string name="permission_restricted_note">Ntho ea \"Lumella li-setting tse thibetsoeng\" e hlaha ho menu ena ka mor\'a teko ea pele ea ho lumella ho kena.</string>
+    <string name="settings_search_hint">Litlhophiso tsa ho batla</string>
+    <string name="settings_search_empty">Ha ho litlhophiso tse fumanoeng</string>
+    <string name="settings_section_rules">Melao &amp; filters</string>
+    <string name="settings_section_sim">Li-SIM card</string>
+    <string name="settings_notifications_off_hint">Litsebiso tse kenang li timiloe - lihora tse khutsitseng le likhopotso ha li sebetse.</string>
+    <string name="settings_app_lock_status_on">Buletsoe · PIN e hlokahalang ho bula Melaetsa</string>
+    <string name="settings_app_lock_status_off">Koala · hloka PIN ho bula Melaetsa</string>
+    <string name="settings_auto_backup_folder_hint">Khetha foldara ea \"backup\" pele</string>
+    <string name="settings_licenses_title">Lilaesense tsa mohloli o bulehileng</string>
+    <string name="settings_licenses_summary">Apache 2.0 le litsebiso tsa motho oa boraro</string>
+    <string name="settings_auto_backup_interval_title">bekapo khafetsa</string>
 </resources>

@@ -115,7 +115,7 @@
     <string name="settings_export_summary">اس آلہ پر تمام SMS اور MMS کو JSON فائل کے طور پر محفوظ کریں۔</string>
     <string name="export_success">برآمد</string>
     <string name="export_failed">برآمد نہیں ہو سکا</string>
-    <string name="settings_section_security">سیکورٹی</string>
+    <string name="settings_section_security">سیکیورٹی اور رازداری</string>
     <string name="settings_app_lock_title">ایپ لاک</string>
     <string name="settings_app_lock_summary">پیغامات کھولنے کے لیے ایک PIN درکار ہے۔</string>
     <string name="settings_secure_window_title">ایپ سوئچر میں مواد چھپائیں۔</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">\"%1$s\" کے لیے کوئی زبان نہیں ملی</string>
     <string name="settings_section_notifications">اطلاعات</string>
     <string name="settings_notifications_title">آنے والے پیغامات کی اطلاعات</string>
-    <string name="settings_notifications_summary">نئے SMS کے لیے اطلاعات اور فوری جواب دکھائیں۔</string>
+    <string name="settings_notifications_summary">نئے SMS اور MMS کے لیے اطلاعات اور فوری جواب دکھائیں۔</string>
     <string name="settings_notification_channel">سسٹم کی اطلاع کی ترتیبات</string>
     <string name="settings_notification_channel_summary">آواز، وائبریشن اور ڈسٹرب نہ کریں۔</string>
     <string name="settings_section_default_sim">ڈیفالٹ سم</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">ڈیفالٹ پر ری سیٹ کریں۔</string>
     <string name="chat_vibration_title">کمپن</string>
     <string name="chat_sound_custom">حسب ضرورت آواز</string>
-    <string name="settings_section_storage">ذخیرہ</string>
+    <string name="settings_section_storage">اسٹوریج اور بیک اپ</string>
     <string name="settings_retention_title">پیغامات رکھیں</string>
     <string name="settings_retention_off">ہمیشہ کے لیے</string>
     <string name="settings_retention_days">%1$d دن</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">آٹو بیک اپ کی تاریخ</string>
     <string name="storage_backup_history_failed">ناکام</string>
     <string name="storage_backup_history_restore">بحال کریں۔</string>
-    <string name="settings_section_messages">پیغامات</string>
+    <string name="settings_section_messages">چیٹس اور پیغامات</string>
     <string name="settings_signature_title">دستخط</string>
     <string name="settings_signature_summary">باہر جانے والے SMS اور MMS میں اپنے دستخط شامل کریں۔ خودکار جوابات اور دوبارہ بھیجے بغیر دستخط شدہ رہتے ہیں۔</string>
     <string name="settings_signature_text_title">دستخطی متن</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. اوپری دائیں کونے میں تھری ڈاٹ مینو کو تھپتھپائیں اور \"محدود ترتیبات کی اجازت دیں\" کو منتخب کریں۔</string>
     <string name="permission_restricted_step_confirm">3. پن یا فنگر پرنٹ کے ساتھ تصدیق کریں، واپس جائیں اور دوبارہ \"اجازت دیں\" کو تھپتھپائیں۔</string>
     <string name="permission_restricted_note">رسائی کی اجازت دینے کی پہلی کوشش کے بعد \"محدود ترتیبات کی اجازت دیں\" آئٹم اس مینو میں ظاہر ہوتا ہے۔</string>
+    <string name="settings_search_hint">تلاش کی ترتیبات</string>
+    <string name="settings_search_empty">کوئی ترتیبات نہیں ملیں۔</string>
+    <string name="settings_section_rules">قواعد اور فلٹرز</string>
+    <string name="settings_section_sim">سم کارڈز</string>
+    <string name="settings_notifications_off_hint">آنے والی اطلاعات بند ہیں — خاموش گھنٹے اور یاد دہانیوں کا کوئی اثر نہیں ہوتا ہے۔</string>
+    <string name="settings_app_lock_status_on">آن · پیغامات کھولنے کے لیے PIN درکار ہے۔</string>
+    <string name="settings_app_lock_status_off">آف · پیغامات کو کھولنے کے لیے ایک پن درکار ہے۔</string>
+    <string name="settings_auto_backup_folder_hint">پہلے بیک اپ فولڈر کا انتخاب کریں۔</string>
+    <string name="settings_licenses_title">اوپن سورس لائسنس</string>
+    <string name="settings_licenses_summary">اپاچی 2.0 اور تھرڈ پارٹی نوٹس</string>
+    <string name="settings_auto_backup_interval_title">بیک اپ فریکوئنسی</string>
 </resources>

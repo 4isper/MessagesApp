@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Simpan semua SMS dan MMS sebagai file JSON di perangkat ini</string>
     <string name="export_success">Diekspor</string>
     <string name="export_failed">Tidak dapat mengekspor</string>
-    <string name="settings_section_security">Keamanan</string>
+    <string name="settings_section_security">Keamanan &amp; privasi</string>
     <string name="settings_app_lock_title">Kunci aplikasi</string>
     <string name="settings_app_lock_summary">Memerlukan PIN untuk membuka Pesan</string>
     <string name="settings_secure_window_title">Sembunyikan konten di pengalih aplikasi</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Tidak ditemukan bahasa untuk “%1$s”</string>
     <string name="settings_section_notifications">Pemberitahuan</string>
     <string name="settings_notifications_title">Notifikasi pesan masuk</string>
-    <string name="settings_notifications_summary">Tampilkan notifikasi dan balasan cepat untuk SMS baru</string>
+    <string name="settings_notifications_summary">Tampilkan notifikasi dan balasan cepat untuk SMS dan MMS baru</string>
     <string name="settings_notification_channel">Pengaturan notifikasi sistem</string>
     <string name="settings_notification_channel_summary">Suara, getaran, dan Jangan Ganggu</string>
     <string name="settings_section_default_sim">SIM bawaan</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Atur ulang ke default</string>
     <string name="chat_vibration_title">Getaran</string>
     <string name="chat_sound_custom">Suara khusus</string>
-    <string name="settings_section_storage">Penyimpanan</string>
+    <string name="settings_section_storage">Penyimpanan &amp; cadangan</string>
     <string name="settings_retention_title">Simpan pesan</string>
     <string name="settings_retention_off">Selamanya</string>
     <string name="settings_retention_days">%1$d hari</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Riwayat pencadangan otomatis</string>
     <string name="storage_backup_history_failed">gagal</string>
     <string name="storage_backup_history_restore">Memulihkan</string>
-    <string name="settings_section_messages">Pesan</string>
+    <string name="settings_section_messages">Obrolan &amp; pesan</string>
     <string name="settings_signature_title">Tanda tangan</string>
     <string name="settings_signature_summary">Tambahkan tanda tangan Anda ke SMS dan MMS keluar. Balasan otomatis dan pengiriman ulang tetap tidak ditandatangani.</string>
     <string name="settings_signature_text_title">Teks tanda tangan</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Ketuk menu tiga titik di pojok kanan atas dan pilih “Izinkan pengaturan terbatas”</string>
     <string name="permission_restricted_step_confirm">3. Konfirmasikan dengan PIN atau sidik jari, kembali dan ketuk “Izinkan” lagi</string>
     <string name="permission_restricted_note">Item “Izinkan pengaturan terbatas” muncul di menu ini setelah upaya pertama untuk mengizinkan akses.</string>
+    <string name="settings_search_hint">Pengaturan pencarian</string>
+    <string name="settings_search_empty">Tidak ada pengaturan yang ditemukan</string>
+    <string name="settings_section_rules">Aturan &amp; filter</string>
+    <string name="settings_section_sim">kartu SIM</string>
+    <string name="settings_notifications_off_hint">Notifikasi masuk tidak aktif — jam tenang dan pengingat tidak berpengaruh.</string>
+    <string name="settings_app_lock_status_on">Aktif · PIN diperlukan untuk membuka Pesan</string>
+    <string name="settings_app_lock_status_off">Mati · memerlukan PIN untuk membuka Pesan</string>
+    <string name="settings_auto_backup_folder_hint">Pilih folder cadangan terlebih dahulu</string>
+    <string name="settings_licenses_title">Lisensi sumber terbuka</string>
+    <string name="settings_licenses_summary">Apache 2.0 dan pemberitahuan pihak ketiga</string>
+    <string name="settings_auto_backup_interval_title">Frekuensi cadangan</string>
 </resources>

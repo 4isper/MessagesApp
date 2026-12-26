@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Ҫак хатӗр ҫинче пур SMS тата MMS JSON файл пек упрӑр</string>
     <string name="export_success">Экспортланӑ</string>
     <string name="export_failed">Экспорта кӑларма май килмерӗ</string>
-    <string name="settings_section_security">Хӑрушсӑрлӑх</string>
+    <string name="settings_section_security">Хӑрушсӑрлӑх тата вӑрттӑнлӑх</string>
     <string name="settings_app_lock_title">Приложени ҫӑраҫҫи</string>
     <string name="settings_app_lock_summary">Ҫырусене уҫма PIN-код кирлӗ</string>
     <string name="settings_secure_window_title">Приложени коммутаторӗнче контента пытарӑр</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">«%1$s» валли чӗлхесем тупӑнман</string>
     <string name="settings_section_notifications">Пӗлтерӳсем</string>
     <string name="settings_notifications_title">Кирекен хыпарсем ҫинчен пӗлтерекен пӗлтерӳсем</string>
-    <string name="settings_notifications_summary">Ҫӗнӗ СМС-сем валли пӗлтерӳсем тата хӑвӑрт хуравсем кӑтартӑр</string>
+    <string name="settings_notifications_summary">Ҫӗнӗ SMS тата MMS валли пӗлтерӳсем тата хӑвӑрт хуравсем кӑтартӑр</string>
     <string name="settings_notification_channel">Система пӗлтерӗвӗн настройкисем</string>
     <string name="settings_notification_channel_summary">Сасӑ, вибраци тата «Ан чӑрмантар»</string>
     <string name="settings_section_default_sim">Стандартлӑ SIM-карта</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Ҫӗнӗрен ҫӗнӗрен лартмалла</string>
     <string name="chat_vibration_title">Вибраци</string>
     <string name="chat_sound_custom">Ятарлӑ сасӑ</string>
-    <string name="settings_section_storage">Управ</string>
+    <string name="settings_section_storage">Упрамалли тата резерв копийӗ</string>
     <string name="settings_retention_title">Хыпарсене упрӑр</string>
     <string name="settings_retention_off">Яланлӑх</string>
     <string name="settings_retention_days">%1$d кун</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Авторезерв копийӗн историйӗ</string>
     <string name="storage_backup_history_failed">ӑнӑҫсӑр пулчӗ</string>
     <string name="storage_backup_history_restore">Юсаса ҫитер</string>
-    <string name="settings_section_messages">Хыпарсем</string>
+    <string name="settings_section_messages">Чатсем тата хыпарсем</string>
     <string name="settings_signature_title">Алӑ пусни</string>
     <string name="settings_signature_summary">Хӑвӑрӑн алӑ пусӑма ярса паракан СМС-семпе ММС-сене хушӑр. Автоответсем тата тепӗр хут ярса панисем алӑ пусмасӑр тӑраҫҫӗ.</string>
     <string name="settings_signature_text_title">Алӑ пуснӑ текст</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Ҫӳлти сылтӑм кӗтесри виҫӗ пӑнчӑллӑ меню ҫине пусӑр та «Чарӑнчӑк настройкӑсене ирӗк пама» суйласа илӗр</string>
     <string name="permission_restricted_step_confirm">3. PIN-кодпа е пӳрне йӗрӗпе ҫирӗплетӗр, каялла таврӑнӑр та тепӗр хут «Разрешить» ҫине пусӑр</string>
     <string name="permission_restricted_note">Ҫак менюра «Пӗрремӗш хут кӗме ирӗк пама хӑтланнӑ хыҫҫӑн «Асӑрхатнӑ настройкӑсене ирӗк пар» пункт курӑнать.</string>
+    <string name="settings_search_hint">Шырав настройкисем</string>
+    <string name="settings_search_empty">Настройкӑсем тупӑнман</string>
+    <string name="settings_section_rules">Правилӑсем тата фильтрсем</string>
+    <string name="settings_section_sim">SIM-карттӑсем</string>
+    <string name="settings_notifications_off_hint">Кирекен пӗлтерӳсем сӳннӗ — лӑпкӑ сехетсемпе аса илтерӳсем нимӗнле витӗм те кӳмеҫҫӗ.</string>
+    <string name="settings_app_lock_status_on">Ҫутӑ · Хыпарсене уҫма PIN кирлӗ</string>
+    <string name="settings_app_lock_status_off">Выкл · Ҫырусене уҫма PIN кирлӗ</string>
+    <string name="settings_auto_backup_folder_hint">Малтан резерв копийӗн папкине суйласа илӗр</string>
+    <string name="settings_licenses_title">Уҫӑ ҫӑлкуҫлӑ лицензисем</string>
+    <string name="settings_licenses_summary">Apache 2.0 тата виҫҫӗмӗш ҫын пӗлтерӗвӗсем</string>
+    <string name="settings_auto_backup_interval_title">Резерв частоти</string>
 </resources>

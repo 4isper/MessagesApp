@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Sàbhail a h-uile SMS agus MMS mar fhaidhle JSON air an inneal seo</string>
     <string name="export_success">Às-mhalairt</string>
     <string name="export_failed">Cha b\' urrainn dhuinn às-mhalairt</string>
-    <string name="settings_section_security">Tèarainteachd</string>
+    <string name="settings_section_security">Tèarainteachd &amp; prìobhaideachd</string>
     <string name="settings_app_lock_title">Glasadh app</string>
     <string name="settings_app_lock_summary">Feumaidh PIN gus Teachdaireachdan fhosgladh</string>
     <string name="settings_secure_window_title">Falaich susbaint ann an app switcher</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Cha deach cànan a lorg airson \"%1$s\"</string>
     <string name="settings_section_notifications">Brathan</string>
     <string name="settings_notifications_title">Brathan teachdaireachd a’ tighinn a-steach</string>
-    <string name="settings_notifications_summary">Seall fiosan agus freagairt sgiobalta airson SMS ùr</string>
+    <string name="settings_notifications_summary">Seall fiosan agus freagairt sgiobalta airson SMS agus MMS ùra</string>
     <string name="settings_notification_channel">Roghainnean fios siostam</string>
     <string name="settings_notification_channel_summary">Fuaim, crith agus Na cuir dragh air</string>
     <string name="settings_section_default_sim">SIM bunaiteach</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Ath-shuidheachadh gu default</string>
     <string name="chat_vibration_title">Crith</string>
     <string name="chat_sound_custom">Fuaim gnàthaichte</string>
-    <string name="settings_section_storage">Stòradh</string>
+    <string name="settings_section_storage">Stòradh &amp; cùl-taic</string>
     <string name="settings_retention_title">Cùm teachdaireachdan</string>
     <string name="settings_retention_off">Gu bràth</string>
     <string name="settings_retention_days">%1$d latha</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Eachdraidh cùl-taic fèin-ghluasadach</string>
     <string name="storage_backup_history_failed">dh\'fhàillig</string>
     <string name="storage_backup_history_restore">Ath-bheothaich</string>
-    <string name="settings_section_messages">Teachdaireachdan</string>
+    <string name="settings_section_messages">Còmhraidhean &amp; teachdaireachdan</string>
     <string name="settings_signature_title">Ainm-sgrìobhte</string>
     <string name="settings_signature_summary">Cuir d’ ainm-sgrìobhte ri SMS agus MMS a tha a’ dol a-mach. Bidh fèin-fhreagairt agus ath-chuiridhean fhathast gun ainm.</string>
     <string name="settings_signature_text_title">Teacs ainm-sgrìobhte</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Tap air a \'chlàr-taice trì-dot anns an oisean gu h-àrd air an làimh dheis agus tagh \"Ceadaich roghainnean cuingealaichte\"</string>
     <string name="permission_restricted_step_confirm">3. Dearbhaich le PIN no lorgan-meòir, a \'dol air ais agus thoir gnogag air \"Ceadaich\" a-rithist</string>
     <string name="permission_restricted_note">Nochdaidh an nì “Ceadaich roghainnean cuibhrichte” sa chlàr seo às deidh a’ chiad oidhirp air ruigsinneachd a cheadachadh.</string>
+    <string name="settings_search_hint">Rannsaich roghainnean</string>
+    <string name="settings_search_empty">Cha deach roghainnean a lorg</string>
+    <string name="settings_section_rules">Riaghailtean &amp; criathragan</string>
+    <string name="settings_section_sim">Cairtean SIM</string>
+    <string name="settings_notifications_off_hint">Tha fiosan a tha a’ tighinn a-steach dheth - chan eil buaidh aig uairean sàmhach agus cuimhneachain.</string>
+    <string name="settings_app_lock_status_on">Air · PIN a dhìth gus teachdaireachdan fhosgladh</string>
+    <string name="settings_app_lock_status_off">dheth · feumaidh PIN gus Teachdaireachdan fhosgladh</string>
+    <string name="settings_auto_backup_folder_hint">Tagh pasgan cùl-taice an toiseach</string>
+    <string name="settings_licenses_title">Ceadan còd fosgailte</string>
+    <string name="settings_licenses_summary">Apache 2.0 agus fiosan treas-phàrtaidh</string>
+    <string name="settings_auto_backup_interval_title">Tricead cùl-taic</string>
 </resources>

@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Stoor alle SMS en MMS as \'n JSON-lêer op hierdie toestel</string>
     <string name="export_success">Uitgevoer</string>
     <string name="export_failed">Kon nie uitvoer nie</string>
-    <string name="settings_section_security">Sekuriteit</string>
+    <string name="settings_section_security">Sekuriteit en privaatheid</string>
     <string name="settings_app_lock_title">Toepassingslot</string>
     <string name="settings_app_lock_summary">Vereis \'n PIN om Boodskappe oop te maak</string>
     <string name="settings_secure_window_title">Versteek inhoud in app-wisselaar</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Geen tale gevind vir “%1$s” nie</string>
     <string name="settings_section_notifications">Kennisgewings</string>
     <string name="settings_notifications_title">Kennisgewings oor inkomende boodskappe</string>
-    <string name="settings_notifications_summary">Wys kennisgewings en antwoord vinnig vir nuwe SMS</string>
+    <string name="settings_notifications_summary">Wys kennisgewings en vinnige antwoorde vir nuwe SMS en MMS</string>
     <string name="settings_notification_channel">Stelselkennisgewinginstellings</string>
     <string name="settings_notification_channel_summary">Klank, vibrasie en Moenie Steur Nie</string>
     <string name="settings_section_default_sim">Verstek SIM</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Stel terug na verstek</string>
     <string name="chat_vibration_title">Vibrasie</string>
     <string name="chat_sound_custom">Pasgemaakte klank</string>
-    <string name="settings_section_storage">Berging</string>
+    <string name="settings_section_storage">Berging en rugsteun</string>
     <string name="settings_retention_title">Hou boodskappe</string>
     <string name="settings_retention_off">Vir altyd</string>
     <string name="settings_retention_days">%1$d dae</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Outo-rugsteun geskiedenis</string>
     <string name="storage_backup_history_failed">misluk</string>
     <string name="storage_backup_history_restore">Herstel</string>
-    <string name="settings_section_messages">Boodskappe</string>
+    <string name="settings_section_messages">Kletse en boodskappe</string>
     <string name="settings_signature_title">Handtekening</string>
     <string name="settings_signature_summary">Voeg jou handtekening by uitgaande SMS en MMS. Outo-antwoorde en hersends bly ongeteken.</string>
     <string name="settings_signature_text_title">Handtekening teks</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Tik die driekolkieslys in die regter boonste hoek en kies \"Laat beperkte instellings toe\"</string>
     <string name="permission_restricted_step_confirm">3. Bevestig met PIN of vingerafdruk, gaan terug en tik weer \"Laat toe\".</string>
     <string name="permission_restricted_note">Die item \"Laat beperkte instellings toe\" verskyn in hierdie kieslys na die eerste poging om toegang toe te laat.</string>
+    <string name="settings_search_hint">Soek instellings</string>
+    <string name="settings_search_empty">Geen instellings gevind nie</string>
+    <string name="settings_section_rules">Reëls en filters</string>
+    <string name="settings_section_sim">SIM-kaarte</string>
+    <string name="settings_notifications_off_hint">Inkomende kennisgewings is af - stil ure en onthounotas het geen effek nie.</string>
+    <string name="settings_app_lock_status_on">Aan · PIN word vereis om Boodskappe oop te maak</string>
+    <string name="settings_app_lock_status_off">Af · vereis \'n PIN om Boodskappe oop te maak</string>
+    <string name="settings_auto_backup_folder_hint">Kies eers \'n rugsteunlêergids</string>
+    <string name="settings_licenses_title">Oopbron lisensies</string>
+    <string name="settings_licenses_summary">Apache 2.0 en derdeparty-kennisgewings</string>
+    <string name="settings_auto_backup_interval_title">Rugsteun frekwensie</string>
 </resources>

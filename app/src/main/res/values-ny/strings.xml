@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Sungani ma SMS onse ndi MMS ngati fayilo ya JSON pachipangizochi</string>
     <string name="export_success">Zotumizidwa kunja</string>
     <string name="export_failed">Sizinathe kutumiza</string>
-    <string name="settings_section_security">Chitetezo</string>
+    <string name="settings_section_security">Chitetezo &amp; zachinsinsi</string>
     <string name="settings_app_lock_title">App loko</string>
     <string name="settings_app_lock_summary">Pamafunika PIN kuti mutsegule Mauthenga</string>
     <string name="settings_secure_window_title">Bisani zomwe zili mu pulogalamu yosinthira</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Palibe zilankhulo zomwe zapezeka za \"%1$s\"</string>
     <string name="settings_section_notifications">Zidziwitso</string>
     <string name="settings_notifications_title">Mauthenga obwera</string>
-    <string name="settings_notifications_summary">Onetsani zidziwitso ndikuyankha mwachangu ma SMS atsopano</string>
+    <string name="settings_notifications_summary">Onetsani zidziwitso ndikuyankha mwachangu ma SMS ndi MMS atsopano</string>
     <string name="settings_notification_channel">Zokonda pazidziwitso zadongosolo</string>
     <string name="settings_notification_channel_summary">Phokoso, kugwedezeka ndi Musasokoneze</string>
     <string name="settings_section_default_sim">SIM yofikira</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Bwezerani kukhala osasintha</string>
     <string name="chat_vibration_title">Kugwedezeka</string>
     <string name="chat_sound_custom">Kumveka mwamakonda</string>
-    <string name="settings_section_storage">Kusungirako</string>
+    <string name="settings_section_storage">Kusunga &amp; zosunga zobwezeretsera</string>
     <string name="settings_retention_title">Sungani mauthenga</string>
     <string name="settings_retention_off">Kwamuyaya</string>
     <string name="settings_retention_days">%1$d masiku</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Mbiri yosunga zobwezeretsera</string>
     <string name="storage_backup_history_failed">analephera</string>
     <string name="storage_backup_history_restore">Bwezerani</string>
-    <string name="settings_section_messages">Mauthenga</string>
+    <string name="settings_section_messages">Macheza &amp; mauthenga</string>
     <string name="settings_signature_title">Siginecha</string>
     <string name="settings_signature_summary">Onjezani siginecha yanu ku SMS ndi MMS zomwe zikutuluka. Mayankho okhawo ndi kutumizanso amakhala osasainidwa.</string>
     <string name="settings_signature_text_title">Mawu osayina</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Dinani menyu ya madontho atatu pakona yakumanja yakumanja ndikusankha \"Lolani zoikamo zoletsedwa\"</string>
     <string name="permission_restricted_step_confirm">3. Tsimikizirani ndi PIN kapena chala, bwererani ndikudina \"Lolani\" kachiwiri</string>
     <string name="permission_restricted_note">Chinthu cha \"Lolani zoletsedwa\" chikuwonekera mumndandandawu mutayesa koyamba kulola kulowa.</string>
+    <string name="settings_search_hint">Sakani zokonda</string>
+    <string name="settings_search_empty">Palibe zokonda zomwe zapezeka</string>
+    <string name="settings_section_rules">Malamulo &amp; Zosefera</string>
+    <string name="settings_section_sim">SIM makadi</string>
+    <string name="settings_notifications_off_hint">Zidziwitso zobwera ndizozimitsidwa - maola opanda phokoso ndipo zikumbutso zilibe kanthu.</string>
+    <string name="settings_app_lock_status_on">Yatsegulidwa · PIN yofunikira kuti mutsegule Mauthenga</string>
+    <string name="settings_app_lock_status_off">Yazimitsa · pafunika PIN kuti mutsegule Mauthenga</string>
+    <string name="settings_auto_backup_folder_hint">Sankhani foda yosunga zobwezeretsera poyamba</string>
+    <string name="settings_licenses_title">Malayisensi otsegula</string>
+    <string name="settings_licenses_summary">Apache 2.0 ndi zidziwitso za chipani chachitatu</string>
+    <string name="settings_auto_backup_interval_title">Kusunga pafupipafupi</string>
 </resources>

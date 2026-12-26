@@ -115,7 +115,7 @@
     <string name="settings_export_summary">سڀني ايس ايم ايس ۽ ايم ايم ايس کي هن ڊوائيس تي JSON فائل طور محفوظ ڪريو</string>
     <string name="export_success">برآمد ٿيل</string>
     <string name="export_failed">برآمد نه ٿي سگهيو</string>
-    <string name="settings_section_security">سيڪيورٽي</string>
+    <string name="settings_section_security">سيڪيورٽي ۽ رازداري</string>
     <string name="settings_app_lock_title">ايپ لاڪ</string>
     <string name="settings_app_lock_summary">پيغام کولڻ لاءِ پن جي ضرورت آهي</string>
     <string name="settings_secure_window_title">ايپ سوئچر ۾ مواد لڪايو</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">”%1$s“ لاءِ ڪابه ٻولي نه ملي</string>
     <string name="settings_section_notifications">نوٽيفڪيشن</string>
     <string name="settings_notifications_title">ايندڙ پيغام جون اطلاعون</string>
-    <string name="settings_notifications_summary">نوٽيفڪيشن ڏيکاريو ۽ نئين ايس ايم ايس لاء تڪڙو جواب</string>
+    <string name="settings_notifications_summary">نوٽيفڪيشن ڏيکاريو ۽ نئين ايس ايم ايس ۽ ايم ايم ايس لاء تڪڙو جواب</string>
     <string name="settings_notification_channel">سسٽم نوٽيفڪيشن سيٽنگون</string>
     <string name="settings_notification_channel_summary">آواز، وائبريشن ۽ ڊسٽرب نه ڪريو</string>
     <string name="settings_section_default_sim">ڊفالٽ سم</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">ڊفالٽ تي ري سيٽ ڪريو</string>
     <string name="chat_vibration_title">وائبريشن</string>
     <string name="chat_sound_custom">حسب ضرورت آواز</string>
-    <string name="settings_section_storage">ذخيرو</string>
+    <string name="settings_section_storage">اسٽوريج ۽ بيڪ اپ</string>
     <string name="settings_retention_title">پيغام رکو</string>
     <string name="settings_retention_off">سدائين</string>
     <string name="settings_retention_days">%1$d ڏينهن</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">خودڪار بيڪ اپ تاريخ</string>
     <string name="storage_backup_history_failed">ناڪام</string>
     <string name="storage_backup_history_restore">بحال ڪريو</string>
-    <string name="settings_section_messages">نياپا</string>
+    <string name="settings_section_messages">چيٽ ۽ پيغام</string>
     <string name="settings_signature_title">دستخط</string>
     <string name="settings_signature_summary">ٻاھر نڪرندڙ ايس ايم ايس ۽ ايم ايم ايس ۾ پنھنجو دستخط شامل ڪريو. پاڻمرادو جواب ۽ ٻيهر موڪليا وڃن ٿا اڻ دستخط ٿيل.</string>
     <string name="settings_signature_text_title">دستخطي متن</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. مٿي ساڄي ڪنڊ ۾ ٽي-ڊٽ مينيو تي ٽيپ ڪريو ۽ چونڊيو \"محدود سيٽنگون جي اجازت ڏيو\"</string>
     <string name="permission_restricted_step_confirm">3. پن يا فنگر پرنٽ سان تصديق ڪريو، واپس وڃو ۽ \"اجازت ڏيو\" تي ٽيپ ڪريو</string>
     <string name="permission_restricted_note">رسائي جي اجازت ڏيڻ جي پهرين ڪوشش کان پوءِ هن مينيو ۾ \"محدود سيٽنگن جي اجازت ڏيو\" شئي ظاهر ٿئي ٿي.</string>
+    <string name="settings_search_hint">ڳولها سيٽنگون</string>
+    <string name="settings_search_empty">ڪا به سيٽنگ نه ملي</string>
+    <string name="settings_section_rules">ضابطا ۽ فلٽر</string>
+    <string name="settings_section_sim">سم ڪارڊ</string>
+    <string name="settings_notifications_off_hint">اچڻ واريون اطلاعون بند آهن - خاموش ڪلاڪ ۽ ياد ڏياريندڙن جو ڪو اثر ناهي.</string>
+    <string name="settings_app_lock_status_on">آن · پيغام کولڻ لاءِ پن گھربل</string>
+    <string name="settings_app_lock_status_off">بند · پيغام کولڻ لاءِ پن جي ضرورت آهي</string>
+    <string name="settings_auto_backup_folder_hint">پهرين هڪ بيڪ اپ فولڊر چونڊيو</string>
+    <string name="settings_licenses_title">اوپن سورس لائسنس</string>
+    <string name="settings_licenses_summary">Apache 2.0 ۽ ٽئين پارٽي نوٽيس</string>
+    <string name="settings_auto_backup_interval_title">بيڪ اپ تعدد</string>
 </resources>

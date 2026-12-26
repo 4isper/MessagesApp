@@ -115,7 +115,7 @@
     <string name="settings_export_summary">將所有短訊同彩信儲存為呢部裝置嘅 JSON 檔案</string>
     <string name="export_success">匯出咗</string>
     <string name="export_failed">匯出唔到</string>
-    <string name="settings_section_security">保安</string>
+    <string name="settings_section_security">安全同私隱</string>
     <string name="settings_app_lock_title">應用程式鎖定</string>
     <string name="settings_app_lock_summary">需要 PIN 先可以打開「訊息」</string>
     <string name="settings_secure_window_title">將內容隱藏喺應用程式切換器入面</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">搵唔到「 %1$s 」嘅語言</string>
     <string name="settings_section_notifications">通知</string>
     <string name="settings_notifications_title">收到嘅訊息通知</string>
-    <string name="settings_notifications_summary">顯示新短訊嘅通知同埋快速回覆</string>
+    <string name="settings_notifications_summary">顯示新短訊同彩信嘅通知同埋快速回覆</string>
     <string name="settings_notification_channel">系統通知設定</string>
     <string name="settings_notification_channel_summary">聲音、震動同埋請勿打擾</string>
     <string name="settings_section_default_sim">預設 SIM 卡</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">重設為預設</string>
     <string name="chat_vibration_title">震動</string>
     <string name="chat_sound_custom">自訂聲音</string>
-    <string name="settings_section_storage">儲存室</string>
+    <string name="settings_section_storage">儲存同備份</string>
     <string name="settings_retention_title">保留訊息</string>
     <string name="settings_retention_off">永遠</string>
     <string name="settings_retention_days">%1$d days</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">自動備份記錄</string>
     <string name="storage_backup_history_failed">失敗咗</string>
     <string name="storage_backup_history_restore">修復</string>
-    <string name="settings_section_messages">訊息</string>
+    <string name="settings_section_messages">即時通訊同訊息</string>
     <string name="settings_signature_title">簽名</string>
     <string name="settings_signature_summary">將你嘅簽名加入傳出嘅短訊同彩信。自動回覆同重新發送都係冇簽名嘅。</string>
     <string name="settings_signature_text_title">簽名文字</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. 㩒一下右上角嘅三點選單，然後揀「允許受限制嘅設定」</string>
     <string name="permission_restricted_step_confirm">3. 用 PIN 或指紋確認，返去再撳一次「允許」</string>
     <string name="permission_restricted_note">喺第一次嘗試允許存取之後，呢個選單會出現「允許受限制嘅設定」項目。</string>
+    <string name="settings_search_hint">搜尋設定</string>
+    <string name="settings_search_empty">搵唔到設定</string>
+    <string name="settings_section_rules">規則同過濾器</string>
+    <string name="settings_section_sim">SIM 卡</string>
+    <string name="settings_notifications_off_hint">來電通知已經閂咗 — 靜音時間同提醒都冇效果。</string>
+    <string name="settings_app_lock_status_on">開 · 打開訊息需要 PIN 碼</string>
+    <string name="settings_app_lock_status_off">閂 · 需要 PIN 先可以打開訊息</string>
+    <string name="settings_auto_backup_folder_hint">先揀個備份資料夾</string>
+    <string name="settings_licenses_title">開放源碼授權</string>
+    <string name="settings_licenses_summary">Apache 2.0同第三方通知</string>
+    <string name="settings_auto_backup_interval_title">備份頻率</string>
 </resources>

@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Warda tur SMS i MMS komo un archivo JSON riba e aparato aki</string>
     <string name="export_success">Eksportá</string>
     <string name="export_failed">No por a eksportá</string>
-    <string name="settings_section_security">Seguridat</string>
+    <string name="settings_section_security">Seguridat i privasidat</string>
     <string name="settings_app_lock_title">Blokeo di app</string>
     <string name="settings_app_lock_summary">Mester di un PIN pa habri Mensahenan</string>
     <string name="settings_secure_window_title">Skonde kontenido den app switcher</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">No a haña idioma pa “%1$s”</string>
     <string name="settings_section_notifications">Notifikashonnan</string>
     <string name="settings_notifications_title">Notifikashonnan di mensahe entrante</string>
-    <string name="settings_notifications_summary">Mustra notifikashonnan i kontesta rápido pa SMS nobo</string>
+    <string name="settings_notifications_summary">Mustra notifikashonnan i kontesta rápido pa SMS i MMS nobo</string>
     <string name="settings_notification_channel">Konfigurashon di notifikashon di sistema</string>
     <string name="settings_notification_channel_summary">Zonido, vibrashon i No Molestia</string>
     <string name="settings_section_default_sim">SIM predeterminá</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Reset na predeterminá</string>
     <string name="chat_vibration_title">Vibrashon</string>
     <string name="chat_sound_custom">Zonido personalisá</string>
-    <string name="settings_section_storage">Almasenahe</string>
+    <string name="settings_section_storage">Almasenamentu i backup</string>
     <string name="settings_retention_title">Warda mensahenan</string>
     <string name="settings_retention_off">Pa sèmper</string>
     <string name="settings_retention_days">%1$d dia</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Historia di backup outomátiko</string>
     <string name="storage_backup_history_failed">a faya</string>
     <string name="storage_backup_history_restore">Rekuperá</string>
-    <string name="settings_section_messages">Mensahenan</string>
+    <string name="settings_section_messages">Kòmbersashonnan i mensahenan</string>
     <string name="settings_signature_title">Firma</string>
     <string name="settings_signature_summary">Agregá bo firma na SMS i MMS saliente. Kontesta outomátiko i reenvio ta keda sin firma.</string>
     <string name="settings_signature_text_title">Teksto di firma</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Primi e menú di tres punto den e skina drechi ariba i skohe “Permití settingnan restringí”</string>
     <string name="permission_restricted_step_confirm">3. Konfirmá ku PIN òf marka di dede, bai bèk i primi “Permití” atrobe</string>
     <string name="permission_restricted_note">E artíkulo “Permití settingnan restringí” ta aparesé den e menú aki despues di e promé intento pa permití akseso.</string>
+    <string name="settings_search_hint">Settingnan di búskeda</string>
+    <string name="settings_search_empty">No a haña setting</string>
+    <string name="settings_section_rules">Reglanan i filternan</string>
+    <string name="settings_section_sim">SIM tarhetanan</string>
+    <string name="settings_notifications_off_hint">Notifikashonnan entrante ta paga — oranan trankil i rekordatorionan no tin efekto.</string>
+    <string name="settings_app_lock_status_on">On · PIN nesesario pa habri Mensahenan</string>
+    <string name="settings_app_lock_status_off">Off · mester di un PIN pa habri Mensahenan</string>
+    <string name="settings_auto_backup_folder_hint">Skohe un map di backup promé</string>
+    <string name="settings_licenses_title">Lisensianan di kódigo habrí</string>
+    <string name="settings_licenses_summary">Apache 2.0 i avisonan di terser parti</string>
+    <string name="settings_auto_backup_interval_title">Frekuensha di backup</string>
 </resources>

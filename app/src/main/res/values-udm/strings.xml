@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Та устройствоын вань SMS-ъёсты но MMS-ъёсты JSON-файл сямен возе</string>
     <string name="export_success">Экспортировать каремын</string>
     <string name="export_failed">Экспортировать карыны ӧз быгаты</string>
-    <string name="settings_section_security">Кышка</string>
+    <string name="settings_section_security">Кышкыттэмлык но конфиденциальность</string>
     <string name="settings_app_lock_title">Приложениез пытсан</string>
     <string name="settings_app_lock_summary">Сообщениосты усьтон понна PIN-код кулэ</string>
     <string name="settings_secure_window_title">Приложение переключательын контентэз лушканы</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">«%1$s» понна кылъёс шедьтэмын ӧвӧл</string>
     <string name="settings_section_notifications">Ивортонъёс</string>
     <string name="settings_notifications_title">Вуись ивортонъёс сярысь ивортонъёс</string>
-    <string name="settings_notifications_summary">Возьматэ ивортонъёсты но ӝог ответ понна выль SMS</string>
+    <string name="settings_notifications_summary">Возьматэ ивортонъёсты но ӝог ответ понна выль SMS но MMS</string>
     <string name="settings_notification_channel">Системалэн ивортонэзлэн настройкаосыз</string>
     <string name="settings_notification_channel_summary">Куара, вибраци но эн люкеты</string>
     <string name="settings_section_default_sim">SIM-карта умолчание</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Умолчание вылэ выжтыны</string>
     <string name="chat_vibration_title">Вибрациос</string>
     <string name="chat_sound_custom">Пользовательской куара</string>
-    <string name="settings_section_storage">Утён</string>
+    <string name="settings_section_storage">Хранилище но резервной копирование</string>
     <string name="settings_retention_title">Сообщениосты возе</string>
     <string name="settings_retention_off">Пыраклы</string>
     <string name="settings_retention_days">%1$d нунал</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Авто-резервной копирование историез</string>
     <string name="storage_backup_history_failed">пӧрмымтэ</string>
     <string name="storage_backup_history_restore">Выльдыны</string>
-    <string name="settings_section_messages">Сообщениос</string>
+    <string name="settings_section_messages">Чатъёс но ивортонъёс</string>
     <string name="settings_signature_title">Гожтӥськем</string>
     <string name="settings_signature_summary">Подписьтэс ватсалэ лэзись SMS-ъёсы но MMS-ъёсы. Автоответъёс но выльысь келянъёс пусъемын ӧвӧл.</string>
     <string name="settings_signature_text_title">Подпись текст</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Вылӥ бур палаз куинь точкаен менюез зӥбыса, «Разрешить ограниченные настройки» быръе</string>
     <string name="permission_restricted_step_confirm">3. PIN-кодаен яке пальтоен юнматэ, берытске но выльысь «Разрешить» кнопкаез зӥбе</string>
     <string name="permission_restricted_note">«Разрешить ограниченные настройки» пункт та менюын потоз, нырысетӥ пыронэз лэзьыны турттэм бере.</string>
+    <string name="settings_search_hint">Утчан настройкаос</string>
+    <string name="settings_search_empty">Ӧвӧл настройкаос шедьтэмын</string>
+    <string name="settings_section_rules">Правилоос но фильтръёс</string>
+    <string name="settings_section_sim">SIM-картаос</string>
+    <string name="settings_notifications_off_hint">Вуись ивортонъёс ӧвӧл — шыпыт часъёс но тодэ ваёнъёс уг шӧдӥськы.</string>
+    <string name="settings_app_lock_status_on">On · PIN кулэ, сообщениосты усьтон понна</string>
+    <string name="settings_app_lock_status_off">Выключать · кулэ PIN-кода, сообщениосты усьтон понна</string>
+    <string name="settings_auto_backup_folder_hint">Нырысь ик резервной папкаез быръе</string>
+    <string name="settings_licenses_title">Усьтэм лицензиос</string>
+    <string name="settings_licenses_summary">Apache 2.0 но куинетӥ ласянь ивортонъёс</string>
+    <string name="settings_auto_backup_interval_title">Резервной копирование частотаез</string>
 </resources>

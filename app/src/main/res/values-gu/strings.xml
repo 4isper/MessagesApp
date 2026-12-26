@@ -115,7 +115,7 @@
     <string name="settings_export_summary">આ ઉપકરણ પર બધા SMS અને MMSને JSON ફાઇલ તરીકે સાચવો</string>
     <string name="export_success">નિકાસ કરેલ</string>
     <string name="export_failed">નિકાસ કરી શકાયું નથી</string>
-    <string name="settings_section_security">સુરક્ષા</string>
+    <string name="settings_section_security">સુરક્ષા અને ગોપનીયતા</string>
     <string name="settings_app_lock_title">એપ લોક</string>
     <string name="settings_app_lock_summary">Messages ખોલવા માટે PIN જરૂરી છે</string>
     <string name="settings_secure_window_title">એપ્લિકેશન સ્વિચરમાં સામગ્રી છુપાવો</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">“%1$s” માટે કોઈ ભાષા મળી નથી</string>
     <string name="settings_section_notifications">સૂચનાઓ</string>
     <string name="settings_notifications_title">ઇનકમિંગ સંદેશ સૂચનાઓ</string>
-    <string name="settings_notifications_summary">નવા SMS માટે સૂચનાઓ અને ઝડપી જવાબ બતાવો</string>
+    <string name="settings_notifications_summary">નવા SMS અને MMS માટે સૂચનાઓ અને ઝડપી જવાબ બતાવો</string>
     <string name="settings_notification_channel">સિસ્ટમ સૂચના સેટિંગ્સ</string>
     <string name="settings_notification_channel_summary">ધ્વનિ, કંપન અને ખલેલ પાડશો નહીં</string>
     <string name="settings_section_default_sim">ડિફૉલ્ટ સિમ</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">ડિફૉલ્ટ પર ફરીથી સેટ કરો</string>
     <string name="chat_vibration_title">કંપન</string>
     <string name="chat_sound_custom">કસ્ટમ અવાજ</string>
-    <string name="settings_section_storage">સંગ્રહ</string>
+    <string name="settings_section_storage">સંગ્રહ અને બેકઅપ</string>
     <string name="settings_retention_title">સંદેશાઓ રાખો</string>
     <string name="settings_retention_off">કાયમ</string>
     <string name="settings_retention_days">%1$d દિવસ</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">સ્વતઃ બેકઅપ ઇતિહાસ</string>
     <string name="storage_backup_history_failed">નિષ્ફળ</string>
     <string name="storage_backup_history_restore">પુનઃસ્થાપિત કરો</string>
-    <string name="settings_section_messages">સંદેશાઓ</string>
+    <string name="settings_section_messages">ચેટ્સ અને સંદેશાઓ</string>
     <string name="settings_signature_title">સહી</string>
     <string name="settings_signature_summary">આઉટગોઇંગ SMS અને MMS માં તમારી સહી ઉમેરો. સ્વતઃ-જવાબો અને ફરીથી મોકલો સહી કર્યા વિના રહે છે.</string>
     <string name="settings_signature_text_title">સહી લખાણ</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. ઉપર-જમણા ખૂણામાં ત્રણ-બિંદુ મેનૂને ટેપ કરો અને \"પ્રતિબંધિત સેટિંગ્સને મંજૂરી આપો\" પસંદ કરો</string>
     <string name="permission_restricted_step_confirm">3. PIN અથવા ફિંગરપ્રિન્ટ વડે પુષ્ટિ કરો, પાછા જાઓ અને ફરીથી \"મંજૂરી આપો\" પર ટેપ કરો</string>
     <string name="permission_restricted_note">\"પ્રતિબંધિત સેટિંગ્સને મંજૂરી આપો\" આઇટમ ઍક્સેસની મંજૂરી આપવાના પ્રથમ પ્રયાસ પછી આ મેનૂમાં દેખાય છે.</string>
+    <string name="settings_search_hint">શોધ સેટિંગ્સ</string>
+    <string name="settings_search_empty">કોઈ સેટિંગ્સ મળી નથી</string>
+    <string name="settings_section_rules">નિયમો અને ફિલ્ટર્સ</string>
+    <string name="settings_section_sim">સિમ કાર્ડ્સ</string>
+    <string name="settings_notifications_off_hint">ઇનકમિંગ સૂચનાઓ બંધ છે — શાંત કલાકો અને રીમાઇન્ડર્સની કોઈ અસર નથી.</string>
+    <string name="settings_app_lock_status_on">ચાલુ · Messages ખોલવા માટે PIN જરૂરી છે</string>
+    <string name="settings_app_lock_status_off">બંધ · Messages ખોલવા માટે PIN જરૂરી છે</string>
+    <string name="settings_auto_backup_folder_hint">પહેલા બેકઅપ ફોલ્ડર પસંદ કરો</string>
+    <string name="settings_licenses_title">ઓપન સોર્સ લાઇસન્સ</string>
+    <string name="settings_licenses_summary">Apache 2.0 અને તૃતીય-પક્ષ સૂચનાઓ</string>
+    <string name="settings_auto_backup_interval_title">બેકઅપ આવર્તન</string>
 </resources>

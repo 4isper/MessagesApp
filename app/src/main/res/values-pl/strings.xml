@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Zapisz wszystkie SMS-y i MMS-y jako plik JSON na tym urządzeniu</string>
     <string name="export_success">Eksportowane</string>
     <string name="export_failed">Nie udało się wyeksportować</string>
-    <string name="settings_section_security">Bezpieczeństwo</string>
+    <string name="settings_section_security">Bezpieczeństwo i prywatność</string>
     <string name="settings_app_lock_title">Blokada aplikacji</string>
     <string name="settings_app_lock_summary">Wymagaj kodu PIN, aby otworzyć Wiadomości</string>
     <string name="settings_secure_window_title">Ukryj zawartość w przełączniku aplikacji</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Nie znaleziono języków dla „%1$s”</string>
     <string name="settings_section_notifications">Powiadomienia</string>
     <string name="settings_notifications_title">Powiadomienia o przychodzących wiadomościach</string>
-    <string name="settings_notifications_summary">Pokazuj powiadomienia i szybką odpowiedź na nowe SMS-y</string>
+    <string name="settings_notifications_summary">Pokazuj powiadomienia i szybką odpowiedź na nowe SMS-y i MMS-y</string>
     <string name="settings_notification_channel">Ustawienia powiadomień systemowych</string>
     <string name="settings_notification_channel_summary">Dźwięk, wibracje i tryb Nie przeszkadzać</string>
     <string name="settings_section_default_sim">Domyślna karta SIM</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Przywróć ustawienia domyślne</string>
     <string name="chat_vibration_title">Wibracja</string>
     <string name="chat_sound_custom">Niestandardowy dźwięk</string>
-    <string name="settings_section_storage">Składowanie</string>
+    <string name="settings_section_storage">Przechowywanie i tworzenie kopii zapasowych</string>
     <string name="settings_retention_title">Zachowaj wiadomości</string>
     <string name="settings_retention_off">Na zawsze</string>
     <string name="settings_retention_days">%1$d dni</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Historia automatycznego tworzenia kopii zapasowych</string>
     <string name="storage_backup_history_failed">przegrany</string>
     <string name="storage_backup_history_restore">Przywrócić</string>
-    <string name="settings_section_messages">Wiadomości</string>
+    <string name="settings_section_messages">Czaty i wiadomości</string>
     <string name="settings_signature_title">Podpis</string>
     <string name="settings_signature_summary">Dodaj swój podpis do wychodzących wiadomości SMS i MMS. Automatyczne odpowiedzi i ponowne wysłanie pozostają niepodpisane.</string>
     <string name="settings_signature_text_title">Tekst podpisu</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Kliknij menu z trzema kropkami w prawym górnym rogu i wybierz „Zezwalaj na ograniczone ustawienia”</string>
     <string name="permission_restricted_step_confirm">3. Potwierdź kodem PIN lub odciskiem palca, wróć i ponownie dotknij „Zezwalaj”.</string>
     <string name="permission_restricted_note">Pozycja „Zezwalaj na ograniczone ustawienia” pojawia się w tym menu po pierwszej próbie zezwolenia na dostęp.</string>
+    <string name="settings_search_hint">Ustawienia wyszukiwania</string>
+    <string name="settings_search_empty">Nie znaleziono ustawień</string>
+    <string name="settings_section_rules">Reguły i filtry</string>
+    <string name="settings_section_sim">Karty SIM</string>
+    <string name="settings_notifications_off_hint">Powiadomienia przychodzące są wyłączone — godziny ciszy i przypomnienia nie działają.</string>
+    <string name="settings_app_lock_status_on">Włącz · Do otwarcia Wiadomości wymagany jest PIN</string>
+    <string name="settings_app_lock_status_off">Wyłączone · wymagaj kodu PIN, aby otworzyć Wiadomości</string>
+    <string name="settings_auto_backup_folder_hint">Najpierw wybierz folder kopii zapasowej</string>
+    <string name="settings_licenses_title">Licencje open source</string>
+    <string name="settings_licenses_summary">Apache 2.0 i powiadomienia stron trzecich</string>
+    <string name="settings_auto_backup_interval_title">Częstotliwość tworzenia kopii zapasowych</string>
 </resources>

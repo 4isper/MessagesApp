@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Gcina zonke iiSMS kunye neMMS njengefayile yeJSON kwesi sixhobo</string>
     <string name="export_success">Ithunyelwe kumazwe angaphandle</string>
     <string name="export_failed">Ayikwazanga ukuthumela ngaphandle</string>
-    <string name="settings_section_security">Ukhuseleko</string>
+    <string name="settings_section_security">Ukhuseleko &amp; ubumfihlo</string>
     <string name="settings_app_lock_title">App lock</string>
     <string name="settings_app_lock_summary">Funa i-PIN ukuvula iMiyalezo</string>
     <string name="settings_secure_window_title">Fihla umxholo kwi-app switcher</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Akukho zilwimi zifunyenweyo ze \"%1$s\"</string>
     <string name="settings_section_notifications">Izaziso</string>
     <string name="settings_notifications_title">Izaziso zomyalezo ongenayo</string>
-    <string name="settings_notifications_summary">Bonisa izaziso kunye nempendulo ekhawulezayo yeSMS entsha</string>
+    <string name="settings_notifications_summary">Bonisa izaziso kunye nempendulo ekhawulezayo yeSMS entsha kunye neMMS</string>
     <string name="settings_notification_channel">Iisetingi zesaziso senkqubo</string>
     <string name="settings_notification_channel_summary">Isandi, ukungcangcazela kwaye ungaphazamisi</string>
     <string name="settings_section_default_sim">I-SIM ehlala ikho</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Phinda umisele ummiselo</string>
     <string name="chat_vibration_title">Ukungcangcazela</string>
     <string name="chat_sound_custom">Isandi esiqhelekileyo</string>
-    <string name="settings_section_storage">Ugcino</string>
+    <string name="settings_section_storage">Ugcino &amp; nenkxaso</string>
     <string name="settings_retention_title">Gcina imiyalezo</string>
     <string name="settings_retention_off">Ngonaphakade</string>
     <string name="settings_retention_days">%1$d iintsuku</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Imbali yogcino oluzenzekelayo</string>
     <string name="storage_backup_history_failed">ayiphumelelanga</string>
     <string name="storage_backup_history_restore">Buyisela</string>
-    <string name="settings_section_messages">Imiyalezo</string>
+    <string name="settings_section_messages">Iincoko &amp; nemiyalezo</string>
     <string name="settings_signature_title">Umsayino</string>
     <string name="settings_signature_summary">Yongeza utyikityo lwakho kwiSMS ephumayo kunye neMMS. Ukuziphendula nokuthumela kwakhona kuhlala kungatyikitywanga.</string>
     <string name="settings_signature_text_title">Utyikityo lombhalo</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Cofa imenyu enamanqaku amathathu kwikona ephezulu ngasekunene kwaye ukhethe \"Vumela useto oluthintelweyo\"</string>
     <string name="permission_restricted_step_confirm">3. Qinisekisa ngePIN okanye umnwe, buyela umva kwaye ucofe “Vumela” kwakhona</string>
     <string name="permission_restricted_note">Into ethi \"Vumela useto oluthintelweyo\" ivela kule menyu emva komzamo wokuqala wokuvumela ufikelelo.</string>
+    <string name="settings_search_hint">Khangela useto</string>
+    <string name="settings_search_empty">Akukho zicwangciso zifunyenweyo</string>
+    <string name="settings_section_rules">Imithetho &amp; nezihluzi</string>
+    <string name="settings_section_sim">IiSIM khadi</string>
+    <string name="settings_notifications_off_hint">Izaziso ezingenayo zicinyiwe - iiyure ezithuleyo kwaye izikhumbuzi azinasiphumo.</string>
+    <string name="settings_app_lock_status_on">Vula · I-PIN iyafuneka ukuze uvule iMiyalezo</string>
+    <string name="settings_app_lock_status_off">Cima · kufuna i-PIN ukuze uvule iMiyalezo</string>
+    <string name="settings_auto_backup_folder_hint">Khetha ifolda yogcino kuqala</string>
+    <string name="settings_licenses_title">Iimvume zomthombo ovulekileyo</string>
+    <string name="settings_licenses_summary">Apache 2.0 kunye nezaziso zomntu wesithathu</string>
+    <string name="settings_auto_backup_interval_title">Backup frequency</string>
 </resources>

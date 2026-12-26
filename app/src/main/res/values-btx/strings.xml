@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Simpan kerina SMS ras MMS jadi file JSON i bas perangkat enda .</string>
     <string name="export_success">I ekspor</string>
     <string name="export_failed">La banci i ekspor</string>
-    <string name="settings_section_security">Keamanen</string>
+    <string name="settings_section_security">Keamanan &amp; privasi .</string>
     <string name="settings_app_lock_title">Kunci aplikasi</string>
     <string name="settings_app_lock_summary">Perlu PIN guna mbuka Pesan .</string>
     <string name="settings_secure_window_title">Buniken isi i bas pengalihen aplikasi .</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">La lit bahasa si idatken guna “%1$s”</string>
     <string name="settings_section_notifications">Pemberitahuan</string>
     <string name="settings_notifications_title">Pemberitahuan pesan si masuk .</string>
-    <string name="settings_notifications_summary">Cidahken pemberitahuan ras balasen si pedas man SMS si mbaru .</string>
+    <string name="settings_notifications_summary">Cidahken pemberitahuan ras balasen si pedas man SMS ras MMS si mbaru .</string>
     <string name="settings_notification_channel">Pengaturan pemberitahuan sistem .</string>
     <string name="settings_notification_channel_summary">Sora, getaren ras Ula Ganggu .</string>
     <string name="settings_section_default_sim">SIM si enggo ibahan</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Reset ku si enggo ibahan .</string>
     <string name="chat_vibration_title">Getaren</string>
     <string name="chat_sound_custom">Sora si khusus .</string>
-    <string name="settings_section_storage">Ingan nusunsa</string>
+    <string name="settings_section_storage">Penyimpanan &amp; cadangan</string>
     <string name="settings_retention_title">Simpanlah pesan .</string>
     <string name="settings_retention_off">Jumpa bulan ras matawari</string>
     <string name="settings_retention_days">%1$d wari</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Riwayat cadangan otomatis</string>
     <string name="storage_backup_history_failed">bangkas</string>
     <string name="storage_backup_history_restore">Pekenken</string>
-    <string name="settings_section_messages">Pesan</string>
+    <string name="settings_section_messages">Obrolen &amp; pesan</string>
     <string name="settings_signature_title">Tanda tangan</string>
     <string name="settings_signature_summary">Tambahken tanda tanganndu ku SMS ras MMS si ndarat. Otomatis balasen ras kirimen mulihi tetap la itandatangani.</string>
     <string name="settings_signature_text_title">Teks tanda tangan</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Ketuk menu si lit telu titikna i sudut kanan atas janah pilih “Ijinken pengaturen si terbatas” .</string>
     <string name="permission_restricted_step_confirm">3. Konfirmasi alu PIN ntah pe sidik jari, mulihken janah tap “Izinkan” mulihi .</string>
     <string name="permission_restricted_note">Item “Ijinken pengaturen si terbatas” muncul bas menu enda kenca iusahakenndu tangtangna ngijinken akses.</string>
+    <string name="settings_search_hint">Pengaturan pencarian</string>
+    <string name="settings_search_empty">La lit pengaturen si idat</string>
+    <string name="settings_section_rules">Aturan ras saringan</string>
+    <string name="settings_section_sim">Kartu SIM .</string>
+    <string name="settings_notifications_off_hint">Pemberitahuan si masuk mate — jam si tenang ras peringet-ingeten la lit pengaruhna.</string>
+    <string name="settings_app_lock_status_on">On · PIN si iperluken guna mbuka Pesan .</string>
+    <string name="settings_app_lock_status_off">Off · perlu PIN guna mbuka Pesan .</string>
+    <string name="settings_auto_backup_folder_hint">Pilih lebe sada folder cadangan .</string>
+    <string name="settings_licenses_title">Lisensi sumber terbuka .</string>
+    <string name="settings_licenses_summary">Apache 2.0 ras pemberitahuan pihak si peteluken .</string>
+    <string name="settings_auto_backup_interval_title">Frekuensi cadangan .</string>
 </resources>

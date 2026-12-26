@@ -115,7 +115,7 @@
     <string name="settings_export_summary">I-save la ngan deng SMS ampo MMS bilang JSON file keng device ayni</string>
     <string name="export_success">Mipalual</string>
     <string name="export_failed">E malyaring i-export</string>
-    <string name="settings_section_security">Seguridad</string>
+    <string name="settings_section_security">Seguridad &amp; privacy</string>
     <string name="settings_app_lock_title">App lock</string>
     <string name="settings_app_lock_summary">kailangan me ing PIN para makabuklat kang mensahi</string>
     <string name="settings_secure_window_title">Itago me ing laman keng app switcher</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Ala yang ikit a amanu para keng “%1$s”</string>
     <string name="settings_section_notifications">Pabalu</string>
     <string name="settings_notifications_title">Pabalu kareng lulub a mensahi</string>
-    <string name="settings_notifications_summary">Ikit la reng abisu at mabilis a pakibat para kareng bayung SMS</string>
+    <string name="settings_notifications_summary">Ikit la reng abisu ampo mabilis a pakibat para kareng bayung SMS ampo MMS</string>
     <string name="settings_notification_channel">Settings ning pabalu ning sistema</string>
     <string name="settings_notification_channel_summary">tigtigan, pamangag at e ka makagulu</string>
     <string name="settings_section_default_sim">Default SIM</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Ibalik ya keng default</string>
     <string name="chat_vibration_title">Vibration</string>
     <string name="chat_sound_custom">Custom sound</string>
-    <string name="settings_section_storage">Pidukanan</string>
+    <string name="settings_section_storage">Storage &amp; backup</string>
     <string name="settings_retention_title">Itabi la reng mensahi</string>
     <string name="settings_retention_off">Angga-angga</string>
     <string name="settings_retention_days">%1$d aldo</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Auto-backup history</string>
     <string name="storage_backup_history_failed">megkamali</string>
     <string name="storage_backup_history_restore">Ibalik</string>
-    <string name="settings_section_messages">Mensahi</string>
+    <string name="settings_section_messages">Chats &amp; messages</string>
     <string name="settings_signature_title">Pirma</string>
     <string name="settings_signature_summary">Idagdag me ing kekang pirma kareng lulual a SMS ampo MMS. Deng auto-replies ampo resends manatili lang alang pirma.</string>
     <string name="settings_signature_text_title">Signature text</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Pindutan me ing atlung tuldok a menu keng babo-wanan a sulok at pilinan me ing \"Allow restricted settings\"</string>
     <string name="permission_restricted_step_confirm">3. Kumpirma gamit ing PIN o fingerprint, balikan me at i-tap me ing \"Allow\" pasibayu</string>
     <string name="permission_restricted_note">Ing “Allow restricted settings” item lulual ya keng menu ayni kaybat ning mumunang pamagpursigi para paintulutan ing access.</string>
+    <string name="settings_search_hint">Manintun settings</string>
+    <string name="settings_search_empty">Ala yang ikit a setting</string>
+    <string name="settings_section_rules">Rules &amp; filters</string>
+    <string name="settings_section_sim">SIM cards</string>
+    <string name="settings_notifications_off_hint">Deng daratang a notipikasyon maka-off la — ala lang epektu deng oras a tahimik ampo reng paganaka.</string>
+    <string name="settings_app_lock_status_on">On · PIN kailangan para makabuklat kareng mensahi</string>
+    <string name="settings_app_lock_status_off">Off · kailangan ing PIN para makabuklat la reng mensahi</string>
+    <string name="settings_auto_backup_folder_hint">Mamili kang backup folder muna</string>
+    <string name="settings_licenses_title">Open source licenses</string>
+    <string name="settings_licenses_summary">Apache 2.0 ampo third-party a pabalu</string>
+    <string name="settings_auto_backup_interval_title">Backup frequency</string>
 </resources>

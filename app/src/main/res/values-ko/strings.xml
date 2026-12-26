@@ -115,7 +115,7 @@
     <string name="settings_export_summary">이 장치에 모든 SMS 및 MMS를 JSON 파일로 저장</string>
     <string name="export_success">수출됨</string>
     <string name="export_failed">내보낼 수 없습니다.</string>
-    <string name="settings_section_security">보안</string>
+    <string name="settings_section_security">보안 및 개인정보 보호</string>
     <string name="settings_app_lock_title">앱 잠금</string>
     <string name="settings_app_lock_summary">메시지를 열려면 PIN이 필요합니다.</string>
     <string name="settings_secure_window_title">앱 전환기에서 콘텐츠 숨기기</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">“%1$s”에 대한 언어를 찾을 수 없습니다.</string>
     <string name="settings_section_notifications">알림</string>
     <string name="settings_notifications_title">수신 메시지 알림</string>
-    <string name="settings_notifications_summary">새 SMS에 대한 알림 및 빠른 답장 표시</string>
+    <string name="settings_notifications_summary">새 SMS 및 MMS에 대한 알림 및 빠른 답장 표시</string>
     <string name="settings_notification_channel">시스템 알림 설정</string>
     <string name="settings_notification_channel_summary">소리, 진동 및 방해금지 모드</string>
     <string name="settings_section_default_sim">기본 SIM</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">기본값으로 재설정</string>
     <string name="chat_vibration_title">진동</string>
     <string name="chat_sound_custom">맞춤 사운드</string>
-    <string name="settings_section_storage">저장</string>
+    <string name="settings_section_storage">저장 및 백업</string>
     <string name="settings_retention_title">메시지 보관</string>
     <string name="settings_retention_off">영원히</string>
     <string name="settings_retention_days">%1$d일</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">자동 백업 기록</string>
     <string name="storage_backup_history_failed">실패한</string>
     <string name="storage_backup_history_restore">복원하다</string>
-    <string name="settings_section_messages">메시지</string>
+    <string name="settings_section_messages">채팅 및 메시지</string>
     <string name="settings_signature_title">서명</string>
     <string name="settings_signature_summary">발신 SMS 및 MMS에 서명을 추가하세요. 자동 회신 및 재전송은 서명되지 않은 상태로 유지됩니다.</string>
     <string name="settings_signature_text_title">서명 텍스트</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. 오른쪽 상단에 있는 점 3개 메뉴를 누르고 \'제한된 설정 허용\'을 선택하세요.</string>
     <string name="permission_restricted_step_confirm">3. PIN 또는 지문으로 확인하고 뒤로 돌아가서 “허용”을 다시 탭하세요.</string>
     <string name="permission_restricted_note">첫 번째 액세스 허용 시도 후에 이 메뉴에 \"제한된 설정 허용\" 항목이 나타납니다.</string>
+    <string name="settings_search_hint">검색 설정</string>
+    <string name="settings_search_empty">설정을 찾을 수 없습니다.</string>
+    <string name="settings_section_rules">규칙 및 필터</string>
+    <string name="settings_section_sim">SIM 카드</string>
+    <string name="settings_notifications_off_hint">수신 알림이 꺼져 있습니다. 조용한 시간과 미리 알림은 효과가 없습니다.</string>
+    <string name="settings_app_lock_status_on">사용 중 · 메시지를 열려면 PIN이 필요합니다.</string>
+    <string name="settings_app_lock_status_off">꺼짐 · 메시지를 열려면 PIN이 필요합니다.</string>
+    <string name="settings_auto_backup_folder_hint">먼저 백업 폴더를 선택하세요</string>
+    <string name="settings_licenses_title">오픈소스 라이선스</string>
+    <string name="settings_licenses_summary">Apache 2.0 및 타사 고지 사항</string>
+    <string name="settings_auto_backup_interval_title">백업 빈도</string>
 </resources>

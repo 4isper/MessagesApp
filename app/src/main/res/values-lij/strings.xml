@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Salvâ tutti i SMS e i MMS comme un file JSON in sce sto dispoxitivo</string>
     <string name="export_success">Esportou</string>
     <string name="export_failed">No l\'é stæto poscibile esportâ</string>
-    <string name="settings_section_security">Seguessa</string>
+    <string name="settings_section_security">Seguessa e privacy</string>
     <string name="settings_app_lock_title">Blocco de app</string>
     <string name="settings_app_lock_summary">Domanda un PIN pe arvî i Messaggi</string>
     <string name="settings_secure_window_title">Asconde o contegnuo into commutatô d\'app</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Nisciuña lengua a l’é stæta attrovâ pe “%1$s”</string>
     <string name="settings_section_notifications">Notificaçioin</string>
     <string name="settings_notifications_title">Notificaçioin de messaggi in arrivo</string>
-    <string name="settings_notifications_summary">Mostra e notificaçioin e responde a-a spedia pe-i neuvi SMS</string>
+    <string name="settings_notifications_summary">Mostra e notificaçioin e responde a-a spedia pe di neuvi SMS e MMS</string>
     <string name="settings_notification_channel">Impostaçioin de notificaçioin do scistema</string>
     <string name="settings_notification_channel_summary">Son, vibraçion e No desturbâ</string>
     <string name="settings_section_default_sim">SIM predefinio</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Resettâ a-o predefinio</string>
     <string name="chat_vibration_title">Vibraçion</string>
     <string name="chat_sound_custom">Son personalizzou</string>
-    <string name="settings_section_storage">Depöxito</string>
+    <string name="settings_section_storage">Archiviaçion e backup</string>
     <string name="settings_retention_title">Conservâ i messaggi</string>
     <string name="settings_retention_off">Pe delongo</string>
     <string name="settings_retention_days">%1$d giorni</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Cronologia do backup automatico</string>
     <string name="storage_backup_history_failed">fallio</string>
     <string name="storage_backup_history_restore">Aggiustâ</string>
-    <string name="settings_section_messages">Messaggi</string>
+    <string name="settings_section_messages">Chat e messaggi</string>
     <string name="settings_signature_title">Firma</string>
     <string name="settings_signature_summary">Azzonta a vòstra firma a-i SMS e a-i MMS in sciô cammin. E respòste automatiche e e reinviaçioin arrestan sensa firmâ.</string>
     <string name="settings_signature_text_title">Testo da firma</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Tocca o menù à trei ponti into canto in çimma à drita e çerne “Conmette impostaçioin restreite”</string>
     <string name="permission_restricted_step_confirm">3. Confermâ co-o PIN ò l’impronta digitale, tornâ inderê e toccâ torna “Consenti” .</string>
     <string name="permission_restricted_note">L’elemento “Consenti impostaçioin restreite” o comparisce inte sto menù dòppo o primmo tentativo de permette l’accesso.</string>
+    <string name="settings_search_hint">Impostaçioin de reçerca</string>
+    <string name="settings_search_empty">No s\'é attrovou de impostaçioin</string>
+    <string name="settings_section_rules">Regole e filtri</string>
+    <string name="settings_section_sim">Schede SIM</string>
+    <string name="settings_notifications_off_hint">E notificaçioin che vëgnan son desconnectæ – e oe tranquille e i rappòrti no gh\'an nisciun effetto.</string>
+    <string name="settings_app_lock_status_on">On · PIN neçessäio pe arvî i Messaggi</string>
+    <string name="settings_app_lock_status_off">Off · domanda un PIN pe arvî i Messaggi</string>
+    <string name="settings_auto_backup_folder_hint">Scegli primma unna cartella de backup .</string>
+    <string name="settings_licenses_title">Liçense à codiçe averta</string>
+    <string name="settings_licenses_summary">Apache 2.0 e avvixi de terse parte</string>
+    <string name="settings_auto_backup_interval_title">Frequensa de backup</string>
 </resources>

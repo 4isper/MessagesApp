@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Сачувајте све СМС и ММС као ЈСОН датотеку на овом уређају</string>
     <string name="export_success">Извезено</string>
     <string name="export_failed">Није могуће извести</string>
-    <string name="settings_section_security">Безбедност</string>
+    <string name="settings_section_security">Безбедност и приватност</string>
     <string name="settings_app_lock_title">Закључавање апликације</string>
     <string name="settings_app_lock_summary">Захтевајте ПИН да бисте отворили Мессагес</string>
     <string name="settings_secure_window_title">Сакриј садржај у преклопнику апликација</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Није пронађен ниједан језик за „%1$s“</string>
     <string name="settings_section_notifications">Обавештења</string>
     <string name="settings_notifications_title">Обавештења о долазним порукама</string>
-    <string name="settings_notifications_summary">Прикажите обавештења и брзи одговор за нови СМС</string>
+    <string name="settings_notifications_summary">Прикажите обавештења и брзи одговор за нове СМС и ММС</string>
     <string name="settings_notification_channel">Подешавања системских обавештења</string>
     <string name="settings_notification_channel_summary">Звук, вибрација и Не узнемиравај</string>
     <string name="settings_section_default_sim">Дефаулт СИМ</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Ресетујте на подразумеване вредности</string>
     <string name="chat_vibration_title">Вибрације</string>
     <string name="chat_sound_custom">Прилагођени звук</string>
-    <string name="settings_section_storage">Складиштење</string>
+    <string name="settings_section_storage">Складиштење и резервна копија</string>
     <string name="settings_retention_title">Чувајте поруке</string>
     <string name="settings_retention_off">Заувек</string>
     <string name="settings_retention_days">%1$d дана</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Историја аутоматског прављења резервних копија</string>
     <string name="storage_backup_history_failed">пропао</string>
     <string name="storage_backup_history_restore">Ресторе</string>
-    <string name="settings_section_messages">Поруке</string>
+    <string name="settings_section_messages">Ћаскања и поруке</string>
     <string name="settings_signature_title">Потпис</string>
     <string name="settings_signature_summary">Додајте свој потпис у одлазне СМС и ММС поруке. Аутоматски одговори и поновно слање остају непотписани.</string>
     <string name="settings_signature_text_title">Текст потписа</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Додирните мени са три тачке у горњем десном углу и изаберите „Дозволи ограничена подешавања“</string>
     <string name="permission_restricted_step_confirm">3. Потврдите ПИН-ом или отиском прста, вратите се и поново додирните „Дозволи“.</string>
     <string name="permission_restricted_note">Ставка „Дозволи ограничена подешавања“ се појављује у овом менију након првог покушаја да се дозволи приступ.</string>
+    <string name="settings_search_hint">Подешавања претраге</string>
+    <string name="settings_search_empty">Нису пронађена подешавања</string>
+    <string name="settings_section_rules">Правила и филтери</string>
+    <string name="settings_section_sim">СИМ картице</string>
+    <string name="settings_notifications_off_hint">Долазна обавештења су искључена — тихи сати и подсетници немају ефекта.</string>
+    <string name="settings_app_lock_status_on">Укључено · Потребан је ПИН за отварање порука</string>
+    <string name="settings_app_lock_status_off">Искључено · захтевајте ПИН да бисте отворили Поруке</string>
+    <string name="settings_auto_backup_folder_hint">Прво изаберите фасциклу резервне копије</string>
+    <string name="settings_licenses_title">Лиценце отвореног кода</string>
+    <string name="settings_licenses_summary">Апацхе 2.0 и обавештења трећих страна</string>
+    <string name="settings_auto_backup_interval_title">Учесталост резервне копије</string>
 </resources>

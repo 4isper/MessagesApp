@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Simpan ma sude SMS dohot MMS gabe file JSON di perangkat on .</string>
     <string name="export_success">Diekspor</string>
     <string name="export_failed">Dang boi diekspor</string>
-    <string name="settings_section_security">Hadameon</string>
+    <string name="settings_section_security">Keamanan &amp; privasi .</string>
     <string name="settings_app_lock_title">Kunci aplikasi</string>
     <string name="settings_app_lock_summary">Porlu do PIN laho mambuka Pesan .</string>
     <string name="settings_secure_window_title">Tabunihon isi di pengali aplikasi</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Ndang adong dapot bahasa tu “%1$s”</string>
     <string name="settings_section_notifications">Pemberitahuan</string>
     <string name="settings_notifications_title">Pemberitahuan pesan na masuk .</string>
-    <string name="settings_notifications_summary">Patuduhon pemberitahuan jala hatop mambalos SMS na baru .</string>
+    <string name="settings_notifications_summary">Patuduhon pemberitahuan jala hatop mambalos SMS dohot MMS na baru .</string>
     <string name="settings_notification_channel">Pengaturan pemberitahuan sistem .</string>
     <string name="settings_notification_channel_summary">Suara, getaran dan Jangan Ganggu .</string>
     <string name="settings_section_default_sim">SIM bawaan</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Atur muse tu bawaan .</string>
     <string name="chat_vibration_title">Getaran</string>
     <string name="chat_sound_custom">Soara adat .</string>
-    <string name="settings_section_storage">Panyippanan</string>
+    <string name="settings_section_storage">Penyimpanan &amp; cadangan</string>
     <string name="settings_retention_title">Simpan pesan .</string>
     <string name="settings_retention_off">Salelengna</string>
     <string name="settings_retention_days">%1$d ari</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Riwayat cadangan otomatis</string>
     <string name="storage_backup_history_failed">sundat</string>
     <string name="storage_backup_history_restore">Pamalumon</string>
-    <string name="settings_section_messages">Pesan</string>
+    <string name="settings_section_messages">Obrolan &amp; pesan</string>
     <string name="settings_signature_title">Tanda tangan</string>
     <string name="settings_signature_summary">Tambahon ma tanda tanganmu tu SMS dohot MMS na kaluar. Otomatis mambalos dohot mangirim muse tinggal ndang ditandatangani.</string>
     <string name="settings_signature_text_title">Teks tanda tangan</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Ketuk ma menu tolu titik di sudut kanan atas jala pillit ma “Izinkan pengaturan terbatas” .</string>
     <string name="permission_restricted_step_confirm">3. Pastihon ma marhite PIN manang sidik jari, mulak ma jala ketuk ma muse “Izinkan” .</string>
     <string name="permission_restricted_note">Di menu on, tarida ma item “Izinkan pengaturan terbatas” dung parjolo sahali diuji laho mangizinhon akses.</string>
+    <string name="settings_search_hint">Pengaturan pencarian .</string>
+    <string name="settings_search_empty">Dang adong pengaturan na dapot</string>
+    <string name="settings_section_rules">Aturan &amp; saringan</string>
+    <string name="settings_section_sim">Kartu SIM .</string>
+    <string name="settings_notifications_off_hint">Pemberitahuan na masuk ndang marpanghorhon — jam na hohom dohot sipaingot ndang marpanghorhon.</string>
+    <string name="settings_app_lock_status_on">On · PIN dihaporluhon laho mambuka Pesan</string>
+    <string name="settings_app_lock_status_off">Mati · porlu PIN laho mambuka Pesan</string>
+    <string name="settings_auto_backup_folder_hint">Pillit ma jolo map cadangan .</string>
+    <string name="settings_licenses_title">Lisensi sumber terbuka</string>
+    <string name="settings_licenses_summary">Apache 2.0 dohot pemberitahuan pihak ketiga .</string>
+    <string name="settings_auto_backup_interval_title">Frekuensi cadangan .</string>
 </resources>

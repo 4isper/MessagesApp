@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Hisnu SMS e MMS fof e fiilngo JSON e ooɗoo kaɓirgol</string>
     <string name="export_success">Njaltinaama</string>
     <string name="export_failed">Waawaa yaltinde</string>
-    <string name="settings_section_security">Jam</string>
+    <string name="settings_section_security">Kisal &amp; sirlu</string>
     <string name="settings_app_lock_title">Koppi app</string>
     <string name="settings_app_lock_summary">Ɗaɓɓu PIN ngam udditude Mesaasuuji</string>
     <string name="settings_secure_window_title">Suuɗde loowdi e nder waylo-waylo app</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Alaa ɗemɗe tawaaɗe wonande “%1$s”</string>
     <string name="settings_section_notifications">Notifikaaji</string>
     <string name="settings_notifications_title">Notifikaaji mesaas naatoowo</string>
-    <string name="settings_notifications_summary">Hollit humpitooji e jaabawol yaawngol ngam SMS keso</string>
+    <string name="settings_notifications_summary">Hollit humpitooji e jaabawol yaawngol ngam SMS e MMS keso</string>
     <string name="settings_notification_channel">Cuɓe humpito system</string>
     <string name="settings_notification_channel_summary">Sonngo, dimmbagol e Woto ƴakku</string>
     <string name="settings_section_default_sim">SIM mo njiɗɗaa</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Resndo e mbaydi</string>
     <string name="chat_vibration_title">Dimmbagol</string>
     <string name="chat_sound_custom">Sonngo aada</string>
-    <string name="settings_section_storage">Sigorde</string>
+    <string name="settings_section_storage">Deftordu &amp; jokkorgal</string>
     <string name="settings_retention_title">Mbaɗtu mesasuuji</string>
     <string name="settings_retention_off">Ha abada</string>
     <string name="settings_retention_days">%1$d balɗe</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Daartol reentaade oto</string>
     <string name="storage_backup_history_failed">sallay</string>
     <string name="storage_backup_history_restore">Lornugo</string>
-    <string name="settings_section_messages">Mesaasuuji</string>
+    <string name="settings_section_messages">Jeewte &amp; mesasuuji</string>
     <string name="settings_signature_title">Didol jungo</string>
     <string name="settings_signature_summary">Ɓeydu siyno maa e SMS e MMS yaltuɗo. Jaabawuuli e neldugol otooji ina keddii tawa siynaaka.</string>
     <string name="settings_signature_text_title">Binndol siyno</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Tappu menyu toɓɓe tati to dow-nyaamo, cuɓo-ɗaa “Jaɓde dottaaɗe keertiiɗe” .</string>
     <string name="permission_restricted_step_confirm">3. Tabitin e PIN walla e limre, ngartaa, tappu “Allow” kadi</string>
     <string name="permission_restricted_note">Piye “Accu kuutorɗe keertiiɗe” feeñata ko e ndeeɗoo menyu caggal eɓɓoore adannde ngam jaɓde naatde.</string>
+    <string name="settings_search_hint">Dottaaɗe njiylawu</string>
+    <string name="settings_search_empty">Alaa dottaaɗe tawaa</string>
+    <string name="settings_section_rules">Kuule &amp; filtoraaji</string>
+    <string name="settings_section_sim">Kaayitaaji SIM</string>
+    <string name="settings_notifications_off_hint">Notifikaaji naatɗi ɗii ngoppaama — waktuuji deƴƴuɗi e siftorde alaa ko nafata.</string>
+    <string name="settings_app_lock_status_on">On · PIN ina haani ngam udditde Mesaasuuji</string>
+    <string name="settings_app_lock_status_off">Off · ɗaɓɓu PIN ngam udditude Mesaasuuji</string>
+    <string name="settings_auto_backup_folder_hint">Suɓo ko adii fof foldere restoraaji</string>
+    <string name="settings_licenses_title">Lislaamuuji udditiiɗi</string>
+    <string name="settings_licenses_summary">Apache 2.0 e humpitooji goɗɗi</string>
+    <string name="settings_auto_backup_interval_title">Keewgol backup</string>
 </resources>

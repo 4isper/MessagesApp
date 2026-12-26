@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Sanc bépp SMS ak MMS ci fichier JSON ci aparey bii</string>
     <string name="export_success">Exporté</string>
     <string name="export_failed">Mënu ñu yóbbu</string>
-    <string name="settings_section_security">Kaarànge</string>
+    <string name="settings_section_security">Kaaraange &amp; nëbbëtu</string>
     <string name="settings_app_lock_title">tëjug aplikaasioŋ</string>
     <string name="settings_app_lock_summary">Dafay laaj nga am PIN ngir ubbi mesaas yi</string>
     <string name="settings_secure_window_title">nëbb ëmbiit li ci coppite aplikaasioŋ</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Amul benn làkk buñ gis ngir \"%1$s\"</string>
     <string name="settings_section_notifications">yëgle yi</string>
     <string name="settings_notifications_title">yëgle mesaas yiy dugg</string>
-    <string name="settings_notifications_summary">Waneel yëgle yi ak tontu ci saasi ngir SMS yu bees</string>
+    <string name="settings_notifications_summary">Waneel yëgle yi ak tontu yu gaaw ci SMS ak MMS yu bees</string>
     <string name="settings_notification_channel">jekkal yëgle sistem</string>
     <string name="settings_notification_channel_summary">Son, yëngu ak bul yàq</string>
     <string name="settings_section_default_sim">SIM biñ jagleel</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Reset ci default</string>
     <string name="chat_vibration_title">yëngu</string>
     <string name="chat_sound_custom">Son buñ jagleel</string>
-    <string name="settings_section_storage">Deñc</string>
+    <string name="settings_section_storage">Dencukaay &amp; sauvegarde</string>
     <string name="settings_retention_title">Denc mesaas yi</string>
     <string name="settings_retention_off">Ba fàww</string>
     <string name="settings_retention_days">%1$d fan</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Jaar-jaaru sauvegarde otomatik</string>
     <string name="storage_backup_history_failed">lajj lajjal</string>
     <string name="storage_backup_history_restore">Indi fitna</string>
-    <string name="settings_section_messages">mesaas yi</string>
+    <string name="settings_section_messages">Waxtaan ak mesaas</string>
     <string name="settings_signature_title">Xaatim</string>
     <string name="settings_signature_summary">Yokk sa anamu siife ci SMS ak MMS yiy dem. Tontu otomatik ak yónneewaat duñu siñe.</string>
     <string name="settings_signature_text_title">Bindu siife</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Bësal mënu bi am ñatti poñ ci koñu kaw ci ndeyjoor ba noppi nga tànn \"Nangu jekkal yu tënk\"</string>
     <string name="permission_restricted_step_confirm">3. Firndelal ak PIN wala emprent baraam, dellu ci ginaaw te bës \"Nangu\"</string>
     <string name="permission_restricted_note">\"Nangu jekkal yu tënk\" dafay feeñ ci mënu bii ginaaw bi nga njëkkee nangu jëfandikoo.</string>
+    <string name="settings_search_hint">Seetug jekkal</string>
+    <string name="settings_search_empty">Gisu ñu benn jekkal</string>
+    <string name="settings_section_rules">Regle yi ak segg yi</string>
+    <string name="settings_section_sim">kart SIM</string>
+    <string name="settings_notifications_off_hint">Yégle yiy dugg dañu fay — waxtu yu dal yi ak fàttalikaay yi amul benn njariñ.</string>
+    <string name="settings_app_lock_status_on">Taal · PIN bi war ngir ubbi mesaas yi</string>
+    <string name="settings_app_lock_status_off">Off · fàww nga am PIN ngir ubbi mesaas yi</string>
+    <string name="settings_auto_backup_folder_hint">Tannal ab dosiye backup bu njëkk</string>
+    <string name="settings_licenses_title">Lisaas yu ubbeeku</string>
+    <string name="settings_licenses_summary">Apache 2.0 ak yëgle yu ñeneen</string>
+    <string name="settings_auto_backup_interval_title">Frequency sauvegarde</string>
 </resources>

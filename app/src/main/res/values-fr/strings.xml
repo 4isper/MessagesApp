@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Enregistrez tous les SMS et MMS sous forme de fichier JSON sur cet appareil</string>
     <string name="export_success">Exporté</string>
     <string name="export_failed">Impossible d\'exporter</string>
-    <string name="settings_section_security">Sécurité</string>
+    <string name="settings_section_security">Sécurité et confidentialité</string>
     <string name="settings_app_lock_title">Verrouillage d\'application</string>
     <string name="settings_app_lock_summary">Exiger un code PIN pour ouvrir les messages</string>
     <string name="settings_secure_window_title">Masquer le contenu dans le sélecteur d\'application</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Aucune langue trouvée pour « %1$s »</string>
     <string name="settings_section_notifications">Notifications</string>
     <string name="settings_notifications_title">Notifications de messages entrants</string>
-    <string name="settings_notifications_summary">Afficher les notifications et une réponse rapide pour les nouveaux SMS</string>
+    <string name="settings_notifications_summary">Afficher les notifications et une réponse rapide pour les nouveaux SMS et MMS</string>
     <string name="settings_notification_channel">Paramètres de notification du système</string>
     <string name="settings_notification_channel_summary">Son, vibration et Ne pas déranger</string>
     <string name="settings_section_default_sim">Carte SIM par défaut</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Réinitialiser aux valeurs par défaut</string>
     <string name="chat_vibration_title">Vibration</string>
     <string name="chat_sound_custom">Son personnalisé</string>
-    <string name="settings_section_storage">Stockage</string>
+    <string name="settings_section_storage">Stockage et sauvegarde</string>
     <string name="settings_retention_title">Conserver les messages</string>
     <string name="settings_retention_off">Pour toujours</string>
     <string name="settings_retention_days">%1$d jours</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Historique de sauvegarde automatique</string>
     <string name="storage_backup_history_failed">échoué</string>
     <string name="storage_backup_history_restore">Restaurer</string>
-    <string name="settings_section_messages">Messages</string>
+    <string name="settings_section_messages">Discussions et messages</string>
     <string name="settings_signature_title">Signature</string>
     <string name="settings_signature_summary">Ajoutez votre signature aux SMS et MMS sortants. Les réponses automatiques et les renvois restent non signés.</string>
     <string name="settings_signature_text_title">Texte de la signature</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Appuyez sur le menu à trois points dans le coin supérieur droit et choisissez « Autoriser les paramètres restreints »</string>
     <string name="permission_restricted_step_confirm">3. Confirmez avec votre code PIN ou votre empreinte digitale, revenez en arrière et appuyez à nouveau sur « Autoriser »</string>
     <string name="permission_restricted_note">L\'élément « Autoriser les paramètres restreints » apparaît dans ce menu après la première tentative d\'autorisation d\'accès.</string>
+    <string name="settings_search_hint">Paramètres de recherche</string>
+    <string name="settings_search_empty">Aucun paramètre trouvé</string>
+    <string name="settings_section_rules">Règles et filtres</string>
+    <string name="settings_section_sim">Cartes SIM</string>
+    <string name="settings_notifications_off_hint">Les notifications entrantes sont désactivées : les heures calmes et les rappels n\'ont aucun effet.</string>
+    <string name="settings_app_lock_status_on">Activé · PIN requis pour ouvrir les messages</string>
+    <string name="settings_app_lock_status_off">Désactivé · nécessiter un code PIN pour ouvrir les messages</string>
+    <string name="settings_auto_backup_folder_hint">Choisissez d\'abord un dossier de sauvegarde</string>
+    <string name="settings_licenses_title">Licences open source</string>
+    <string name="settings_licenses_summary">Apache 2.0 et avis de tiers</string>
+    <string name="settings_auto_backup_interval_title">Fréquence de sauvegarde</string>
 </resources>

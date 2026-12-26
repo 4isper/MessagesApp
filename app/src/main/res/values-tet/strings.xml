@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Rai SMS no MMS hotu-hotu hanesan arkivu JSON iha dispozitivu ida-ne\'e</string>
     <string name="export_success">Esporta ona</string>
     <string name="export_failed">Labele esporta</string>
-    <string name="settings_section_security">Seguransa</string>
+    <string name="settings_section_security">Seguransa &amp; privasidade</string>
     <string name="settings_app_lock_title">Trava aplikasaun</string>
     <string name="settings_app_lock_summary">Presiza PIN ida atu loke Mensajen sira</string>
     <string name="settings_secure_window_title">Subar konteúdu iha app switcher</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">La hetan lian ba “%1$s”</string>
     <string name="settings_section_notifications">Notifikasaun sira</string>
     <string name="settings_notifications_title">Notifikasaun mensajen sira ne\'ebé tama</string>
-    <string name="settings_notifications_summary">Hatudu notifikasaun no resposta lalais ba SMS foun</string>
+    <string name="settings_notifications_summary">Hatudu notifikasaun no resposta lalais ba SMS no MMS foun</string>
     <string name="settings_notification_channel">Konfigurasaun notifikasaun sistema nian</string>
     <string name="settings_notification_channel_summary">Son, vibrasaun no Labele Perturba</string>
     <string name="settings_section_default_sim">SIM padraun</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Reset ba padraun</string>
     <string name="chat_vibration_title">Vibrasaun</string>
     <string name="chat_sound_custom">Son personalizadu</string>
-    <string name="settings_section_storage">Garájen</string>
+    <string name="settings_section_storage">Armazenamentu &amp; backup</string>
     <string name="settings_retention_title">Rai mensajen sira</string>
     <string name="settings_retention_off">Ba nafatin</string>
     <string name="settings_retention_days">%1$d loron</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Istória auto-backup</string>
     <string name="storage_backup_history_failed">falla</string>
     <string name="storage_backup_history_restore">Restaura</string>
-    <string name="settings_section_messages">Mensajen sira</string>
+    <string name="settings_section_messages">Chat &amp; mensajen sira</string>
     <string name="settings_signature_title">Asinatura</string>
     <string name="settings_signature_summary">Hatama ita-boot nia asinatura ba SMS no MMS ne\'ebé sai. Resposta automátika no haruka filafali sira la asina.</string>
     <string name="settings_signature_text_title">Testu asinatura</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Toka iha menu pontu tolu iha kantu leten-loos no hili \"Permite konfigurasaun restrita sira\"</string>
     <string name="permission_restricted_step_confirm">3. Konfirma ho PIN ka fingerprint, fila fali no toke fali \"Permite\"</string>
     <string name="permission_restricted_note">Item \"Permite konfigurasaun restrita\" mosu iha menu ida-ne\'e hafoin tentativa dahuluk atu permite asesu.</string>
+    <string name="settings_search_hint">Buka konfigurasaun sira</string>
+    <string name="settings_search_empty">La hetan konfigurasaun sira</string>
+    <string name="settings_section_rules">Regra sira &amp; filtru sira</string>
+    <string name="settings_section_sim">kartaun SIM sira</string>
+    <string name="settings_notifications_off_hint">Notifikasaun sira ne\'ebé tama mate ona — oras sira ne\'ebé hakmatek no lembransa sira laiha efeitu.</string>
+    <string name="settings_app_lock_status_on">Iha · Presiza PIN atu loke Mensajen sira</string>
+    <string name="settings_app_lock_status_off">Off · presiza PIN ida atu loke Mensajen sira</string>
+    <string name="settings_auto_backup_folder_hint">Hili uluk pasta backup ida</string>
+    <string name="settings_licenses_title">Lisensa sira ho kódigu nakloke</string>
+    <string name="settings_licenses_summary">Apache 2.0 no avizu sira hosi parte datoluk</string>
+    <string name="settings_auto_backup_interval_title">Frekuénsia backup</string>
 </resources>

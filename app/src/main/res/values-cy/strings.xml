@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Arbedwch yr holl SMS ac MMS fel ffeil JSON ar y ddyfais hon</string>
     <string name="export_success">Wedi\'i allforio</string>
     <string name="export_failed">Methu allforio</string>
-    <string name="settings_section_security">Diogelwch</string>
+    <string name="settings_section_security">Diogelwch a phreifatrwydd</string>
     <string name="settings_app_lock_title">Clo app</string>
     <string name="settings_app_lock_summary">Angen PIN i agor Negeseuon</string>
     <string name="settings_secure_window_title">Cuddio cynnwys yn switcher app</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Heb ganfod ieithoedd ar gyfer \"%1$s\"</string>
     <string name="settings_section_notifications">Hysbysiadau</string>
     <string name="settings_notifications_title">Hysbysiadau neges sy\'n dod i mewn</string>
-    <string name="settings_notifications_summary">Dangos hysbysiadau ac ateb cyflym ar gyfer SMS newydd</string>
+    <string name="settings_notifications_summary">Dangos hysbysiadau ac ateb cyflym ar gyfer SMS a MMS newydd</string>
     <string name="settings_notification_channel">Gosodiadau hysbysu system</string>
     <string name="settings_notification_channel_summary">Sain, dirgryniad a Peidiwch ag Aflonyddu</string>
     <string name="settings_section_default_sim">SIM diofyn</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Ailosod i ddiofyn</string>
     <string name="chat_vibration_title">Dirgryniad</string>
     <string name="chat_sound_custom">Sain personol</string>
-    <string name="settings_section_storage">Storio</string>
+    <string name="settings_section_storage">Storio a gwneud copi wrth gefn</string>
     <string name="settings_retention_title">Cadw negeseuon</string>
     <string name="settings_retention_off">Am Byth</string>
     <string name="settings_retention_days">%1$d diwrnod</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Hanes wrth gefn yn awtomatig</string>
     <string name="storage_backup_history_failed">methu</string>
     <string name="storage_backup_history_restore">Adfer</string>
-    <string name="settings_section_messages">Negeseuon</string>
+    <string name="settings_section_messages">Sgyrsiau a negeseuon</string>
     <string name="settings_signature_title">Llofnod</string>
     <string name="settings_signature_summary">Ychwanegwch eich llofnod at SMS ac MMS sy\'n mynd allan. Mae awto-atebion ac ailanfon yn aros heb eu llofnodi.</string>
     <string name="settings_signature_text_title">Llofnod testun</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Tapiwch y ddewislen tri dot yn y gornel dde uchaf a dewis \"Caniatáu gosodiadau cyfyngedig\"</string>
     <string name="permission_restricted_step_confirm">3. Cadarnhau gyda PIN neu olion bysedd, mynd yn ôl a tap \"Caniatáu\" eto</string>
     <string name="permission_restricted_note">Mae\'r eitem “Caniatáu gosodiadau cyfyngedig” yn ymddangos yn y ddewislen hon ar ôl yr ymgais gyntaf i ganiatáu mynediad.</string>
+    <string name="settings_search_hint">Gosodiadau chwilio</string>
+    <string name="settings_search_empty">Heb ganfod gosodiadau</string>
+    <string name="settings_section_rules">Rheolau a ffilterau</string>
+    <string name="settings_section_sim">Cardiau SIM</string>
+    <string name="settings_notifications_off_hint">Mae hysbysiadau sy\'n dod i mewn wedi\'u diffodd - nid yw oriau tawel a nodiadau atgoffa yn cael unrhyw effaith.</string>
+    <string name="settings_app_lock_status_on">Ymlaen · Mae angen PIN i agor Negeseuon</string>
+    <string name="settings_app_lock_status_off">Wedi diffodd · angen PIN i agor Negeseuon</string>
+    <string name="settings_auto_backup_folder_hint">Dewiswch ffolder wrth gefn yn gyntaf</string>
+    <string name="settings_licenses_title">Trwyddedau ffynhonnell agored</string>
+    <string name="settings_licenses_summary">Apache 2.0 a hysbysiadau trydydd parti</string>
+    <string name="settings_auto_backup_interval_title">Amlder wrth gefn</string>
 </resources>

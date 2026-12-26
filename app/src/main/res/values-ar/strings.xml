@@ -115,7 +115,7 @@
     <string name="settings_export_summary">احفظ جميع رسائل SMS وMMS كملف JSON على هذا الجهاز</string>
     <string name="export_success">تصدير</string>
     <string name="export_failed">لا يمكن التصدير</string>
-    <string name="settings_section_security">حماية</string>
+    <string name="settings_section_security">الأمن والخصوصية</string>
     <string name="settings_app_lock_title">قفل التطبيق</string>
     <string name="settings_app_lock_summary">يتطلب رقم التعريف الشخصي لفتح الرسائل</string>
     <string name="settings_secure_window_title">إخفاء المحتوى في مبدل التطبيقات</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">لم يتم العثور على لغات لـ \"%1$s\"</string>
     <string name="settings_section_notifications">إشعارات</string>
     <string name="settings_notifications_title">إشعارات الرسائل الواردة</string>
-    <string name="settings_notifications_summary">عرض الإخطارات والرد السريع على الرسائل القصيرة الجديدة</string>
+    <string name="settings_notifications_summary">عرض الإخطارات والرد السريع على الرسائل القصيرة ورسائل الوسائط المتعددة الجديدة</string>
     <string name="settings_notification_channel">إعدادات إشعارات النظام</string>
     <string name="settings_notification_channel_summary">الصوت والاهتزاز وعدم الإزعاج</string>
     <string name="settings_section_default_sim">بطاقة SIM الافتراضية</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">إعادة التعيين إلى الوضع الافتراضي</string>
     <string name="chat_vibration_title">اهتزاز</string>
     <string name="chat_sound_custom">صوت مخصص</string>
-    <string name="settings_section_storage">تخزين</string>
+    <string name="settings_section_storage">التخزين والنسخ الاحتياطي</string>
     <string name="settings_retention_title">احتفظ بالرسائل</string>
     <string name="settings_retention_off">للأبد</string>
     <string name="settings_retention_days">%1$d يوم</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">تاريخ النسخ الاحتياطي التلقائي</string>
     <string name="storage_backup_history_failed">فشل</string>
     <string name="storage_backup_history_restore">يعيد</string>
-    <string name="settings_section_messages">رسائل</string>
+    <string name="settings_section_messages">الدردشات والرسائل</string>
     <string name="settings_signature_title">إمضاء</string>
     <string name="settings_signature_summary">أضف توقيعك إلى الرسائل القصيرة ورسائل الوسائط المتعددة الصادرة. تظل الردود التلقائية وإعادة الإرسال بدون توقيع.</string>
     <string name="settings_signature_text_title">نص التوقيع</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. اضغط على قائمة النقاط الثلاث في الزاوية العلوية اليمنى واختر \"السماح بالإعدادات المقيدة\"</string>
     <string name="permission_restricted_step_confirm">3. قم بالتأكيد باستخدام رقم التعريف الشخصي أو بصمة الإصبع، ثم عد وانقر على \"السماح\" مرة أخرى</string>
     <string name="permission_restricted_note">يظهر عنصر \"السماح بالإعدادات المقيدة\" في هذه القائمة بعد المحاولة الأولى للسماح بالوصول.</string>
+    <string name="settings_search_hint">إعدادات البحث</string>
+    <string name="settings_search_empty">لم يتم العثور على إعدادات</string>
+    <string name="settings_section_rules">القواعد والمرشحات</string>
+    <string name="settings_section_sim">بطاقات SIM</string>
+    <string name="settings_notifications_off_hint">تم إيقاف الإشعارات الواردة - ليس لساعات الهدوء والتذكيرات أي تأثير.</string>
+    <string name="settings_app_lock_status_on">قيد التشغيل · مطلوب رقم التعريف الشخصي لفتح الرسائل</string>
+    <string name="settings_app_lock_status_off">متوقف · يتطلب رقم PIN لفتح الرسائل</string>
+    <string name="settings_auto_backup_folder_hint">اختر مجلد النسخ الاحتياطي أولاً</string>
+    <string name="settings_licenses_title">تراخيص مفتوحة المصدر</string>
+    <string name="settings_licenses_summary">Apache 2.0 وإشعارات الطرف الثالث</string>
+    <string name="settings_auto_backup_interval_title">تردد النسخ الاحتياطي</string>
 </resources>

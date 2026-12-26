@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Ndai jak kaw SMS hte MMS yawng hpe JSON file hku nna shinggyin da u .</string>
     <string name="export_success">Maigan de dut shabra ai</string>
     <string name="export_failed">Export n lu galaw ai</string>
-    <string name="settings_section_security">Shim lam</string>
+    <string name="settings_section_security">Hkamja lam hte shimlum lam</string>
     <string name="settings_app_lock_title">App hpe pat da ai</string>
     <string name="settings_app_lock_summary">Message ni hpe hpaw na matu PIN ra ai</string>
     <string name="settings_secure_window_title">App galai ai hta lawm ai lam ni hpe makoi da u</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">“%1$s” a matu ga n mu lu ai</string>
     <string name="settings_section_notifications">Shana shana ai lam ni</string>
     <string name="settings_notifications_title">Shang wa ai shiga shana ai lam ni</string>
-    <string name="settings_notifications_summary">SMS nnan a matu ndau shana ai lam ni hpe madun nna lawan bai htang u</string>
+    <string name="settings_notifications_summary">SMS hte MMS nnan ni a matu ndau shana ai lam ni hpe madun nna lawan ai hku bai htang ai</string>
     <string name="settings_notification_channel">System shana shana ai lam</string>
     <string name="settings_notification_channel_summary">Nsen, katsi katsang hte hkum sharu shatsang</string>
     <string name="settings_section_default_sim">Default SIM</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Default de bai gram lajang u</string>
     <string name="chat_vibration_title">Hkrun lam</string>
     <string name="chat_sound_custom">Custom nsen</string>
-    <string name="settings_section_storage">Gunrai tawn da shara</string>
+    <string name="settings_section_storage">Hkrang hte shingbyi shara</string>
     <string name="settings_retention_title">Message ni hpe tawn da u</string>
     <string name="settings_retention_off">Prat tup</string>
     <string name="settings_retention_days">%1$d nhtoi</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Tinang hkrai backup galaw ai labau</string>
     <string name="storage_backup_history_failed">hkrat sum mat ai</string>
     <string name="storage_backup_history_restore">Gram lajang ai</string>
-    <string name="settings_section_messages">Shiga ni</string>
+    <string name="settings_section_messages">Chat hte shiga ni</string>
     <string name="settings_signature_title">Lata masat</string>
     <string name="settings_signature_summary">Shapraw ai SMS hte MMS ni hta na a lata masat hpe bang da u. Auto-reply hte bai sa dat ai ni gaw sign n galaw ai sha nga ai.</string>
     <string name="settings_signature_text_title">Lata masat laika</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Lawu hkran hkra maga de na 3-dot menu hpe dip nna “Allow restricted settings” hpe lata la na.</string>
     <string name="permission_restricted_step_confirm">3. PIN (sh) lata masat hte confirm galaw nna, bai nhtang wa nna “Allow” hpe bai dip dat u .</string>
     <string name="permission_restricted_note">Shawng ningnan lang ahkang jaw na matu shakut ai hpang, ndai menu hta “Allow restricted settings” ngu ai hpe mu lu na re.</string>
+    <string name="settings_search_hint">Setting ni hpe tam u</string>
+    <string name="settings_search_empty">Setting n mu ai</string>
+    <string name="settings_section_rules">Tara ni hte hka ja ai lam ni</string>
+    <string name="settings_section_sim">SIM card ni</string>
+    <string name="settings_notifications_off_hint">Shang wa ai ndau shana ai lam ni hpe pat da ai — katsi katsang re ai aten hte shadum ai lam ni gaw hpa akyu n nga ai.</string>
+    <string name="settings_app_lock_status_on">On · Message ni hpe hpaw na matu PIN ra ai</string>
+    <string name="settings_app_lock_status_off">Off · Message ni hpe hpaw na matu PIN ra ai</string>
+    <string name="settings_auto_backup_folder_hint">Backup folder langai hpe shawng lata la u .</string>
+    <string name="settings_licenses_title">Hpaw da ai npawt nhpang license ni</string>
+    <string name="settings_licenses_summary">Apache 2.0 hte kaga masha ni a ndau shana ai lam ni</string>
+    <string name="settings_auto_backup_interval_title">Backup galaw ai aten</string>
 </resources>

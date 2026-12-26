@@ -115,7 +115,7 @@
     <string name="settings_export_summary">ଏହି ଡିଭାଇସରେ JSON ଫାଇଲ୍ ଭାବରେ ସମସ୍ତ SMS ଏବଂ MMS କୁ ସେଭ୍ କରନ୍ତୁ |</string>
     <string name="export_success">ରପ୍ତାନି ହୋଇଛି |</string>
     <string name="export_failed">ରପ୍ତାନି ହୋଇପାରିଲା ନାହିଁ |</string>
-    <string name="settings_section_security">ସୁରକ୍ଷା</string>
+    <string name="settings_section_security">ସୁରକ୍ଷା ଏବଂ ଗୋପନୀୟତା</string>
     <string name="settings_app_lock_title">ଆପ୍ ଲକ୍ |</string>
     <string name="settings_app_lock_summary">ବାର୍ତ୍ତା ଖୋଲିବାକୁ ଏକ PIN ଆବଶ୍ୟକ |</string>
     <string name="settings_secure_window_title">ଆପ୍ ସୁଇଚରରେ ବିଷୟବସ୍ତୁ ଲୁଚାନ୍ତୁ |</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">“%1$s” ପାଇଁ କ languages ​​ଣସି ଭାଷା ମିଳିଲା ନାହିଁ |</string>
     <string name="settings_section_notifications">ବିଜ୍ଞପ୍ତିଗୁଡିକ</string>
     <string name="settings_notifications_title">ଆସୁଥିବା ବାର୍ତ୍ତା ବିଜ୍ଞପ୍ତିଗୁଡିକ |</string>
-    <string name="settings_notifications_summary">ନୂତନ SMS ପାଇଁ ବିଜ୍ଞପ୍ତି ଏବଂ ଶୀଘ୍ର ଉତ୍ତର ଦେଖାନ୍ତୁ |</string>
+    <string name="settings_notifications_summary">ନୂତନ SMS ଏବଂ MMS ପାଇଁ ବିଜ୍ଞପ୍ତି ଏବଂ ଶୀଘ୍ର ଉତ୍ତର ଦେଖାନ୍ତୁ |</string>
     <string name="settings_notification_channel">ସିଷ୍ଟମ୍ ବିଜ୍ଞପ୍ତି ସେଟିଂସମୂହ |</string>
     <string name="settings_notification_channel_summary">ଧ୍ୱନି, କମ୍ପନ ଏବଂ ବିଚଳିତ କର ନାହିଁ |</string>
     <string name="settings_section_default_sim">ଡିଫଲ୍ଟ ସିମ୍ |</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">ଡିଫଲ୍ଟକୁ ପୁନ et ସେଟ୍ କରନ୍ତୁ |</string>
     <string name="chat_vibration_title">କମ୍ପନ</string>
     <string name="chat_sound_custom">କଷ୍ଟମ୍ ଧ୍ୱନି |</string>
-    <string name="settings_section_storage">ଭଣ୍ଡାର</string>
+    <string name="settings_section_storage">ସଂରକ୍ଷଣ ଏବଂ ନକଲ ସଂରକ୍ଷଣ</string>
     <string name="settings_retention_title">ବାର୍ତ୍ତା ରଖନ୍ତୁ |</string>
     <string name="settings_retention_off">ସବୁଦିନ ପାଇଁ |</string>
     <string name="settings_retention_days">%1$d ଦିନ |</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">ଅଟୋ-ବ୍ୟାକଅପ୍ ଇତିହାସ |</string>
     <string name="storage_backup_history_failed">ବିଫଳ ହେଲା |</string>
     <string name="storage_backup_history_restore">ପୁନରୁଦ୍ଧାର କରନ୍ତୁ |</string>
-    <string name="settings_section_messages">ବାର୍ତ୍ତାଗୁଡିକ</string>
+    <string name="settings_section_messages">ଚାଟ୍ ଏବଂ ବାର୍ତ୍ତା |</string>
     <string name="settings_signature_title">ଦସ୍ତଖତ</string>
     <string name="settings_signature_summary">ଯାଉଥିବା SMS ଏବଂ MMS ରେ ଆପଣଙ୍କର ଦସ୍ତଖତ ଯୋଡନ୍ତୁ | ସ୍ auto ତ - ଉତ୍ତର ଏବଂ ପୁନ es ପଠାଯାଇଥାଏ |</string>
     <string name="settings_signature_text_title">ଦସ୍ତଖତ ପାଠ</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2। ଉପର-ଡାହାଣ କୋଣରେ ଥିବା ତିନି-ଡଟ୍ ମେନୁକୁ ଟ୍ୟାପ୍ କରନ୍ତୁ ଏବଂ “ସୀମିତ ସେଟିଂସମୂହକୁ ଅନୁମତି ଦିଅନ୍ତୁ” ବାଛନ୍ତୁ |</string>
     <string name="permission_restricted_step_confirm">3। PIN କିମ୍ବା ଫିଙ୍ଗର ପ୍ରିଣ୍ଟ ସହିତ ନିଶ୍ଚିତ କରନ୍ତୁ, ପଛକୁ ଯାଆନ୍ତୁ ଏବଂ “ଅନୁମତି” ଟ୍ୟାପ୍ କରନ୍ତୁ |</string>
     <string name="permission_restricted_note">“ସୀମିତ ସେଟିଂସମୂହକୁ ଅନୁମତି ଦିଅନ୍ତୁ” ଆଇଟମ୍ ପ୍ରବେଶକୁ ଅନୁମତି ଦେବାକୁ ପ୍ରଥମ ପ୍ରୟାସ ପରେ ଏହି ମେନୁରେ ଦୃଶ୍ୟମାନ ହୁଏ |</string>
+    <string name="settings_search_hint">ସନ୍ଧାନ ସେଟିଂସମୂହ |</string>
+    <string name="settings_search_empty">କ settings ଣସି ସେଟିଂ ମିଳିଲା ନାହିଁ |</string>
+    <string name="settings_section_rules">ନିୟମ ଏବଂ ଫିଲ୍ଟର୍ |</string>
+    <string name="settings_section_sim">ସିମ୍ କାର୍ଡ |</string>
+    <string name="settings_notifications_off_hint">ଆସୁଥିବା ବିଜ୍ଞପ୍ତିଗୁଡିକ ବନ୍ଦ ଅଛି - ଶାନ୍ତ ଘଣ୍ଟା ଏବଂ ସ୍ମାରକଗୁଡିକର କ effect ଣସି ପ୍ରଭାବ ନାହିଁ |</string>
+    <string name="settings_app_lock_status_on">ବାର୍ତ୍ତା ଖୋଲିବା ପାଇଁ PIN ଆବଶ୍ୟକ |</string>
+    <string name="settings_app_lock_status_off">ଅଫ୍ ମେସେଜ୍ ଖୋଲିବାକୁ ଏକ PIN ଆବଶ୍ୟକ କରେ |</string>
+    <string name="settings_auto_backup_folder_hint">ପ୍ରଥମେ ଏକ ବ୍ୟାକଅପ୍ ଫୋଲ୍ଡର୍ ବାଛନ୍ତୁ |</string>
+    <string name="settings_licenses_title">ମୁକ୍ତ ଉତ୍ସ ଲାଇସେନ୍ସ |</string>
+    <string name="settings_licenses_summary">ଆପାଚେ 2.0 ଏବଂ ତୃତୀୟ-ପକ୍ଷ ବିଜ୍ଞପ୍ତି |</string>
+    <string name="settings_auto_backup_interval_title">ବ୍ୟାକଅପ୍ ଫ୍ରିକ୍ୱେନ୍ସି |</string>
 </resources>

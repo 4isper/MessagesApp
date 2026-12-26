@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Барлық SMS және MMS файлдарын осы құрылғыда JSON файлы ретінде сақтаңыз</string>
     <string name="export_success">Экспортталды</string>
     <string name="export_failed">Экспорттау мүмкін болмады</string>
-    <string name="settings_section_security">Қауіпсіздік</string>
+    <string name="settings_section_security">Қауіпсіздік және құпиялылық</string>
     <string name="settings_app_lock_title">Қолданба құлпы</string>
     <string name="settings_app_lock_summary">Messages қолданбасын ашу үшін PIN кодын талап етіңіз</string>
     <string name="settings_secure_window_title">Қолданба ауыстырғышындағы мазмұнды жасыру</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">“%1$s” үшін ешбір тіл табылмады</string>
     <string name="settings_section_notifications">Хабарландырулар</string>
     <string name="settings_notifications_title">Кіріс хабарлама хабарландырулары</string>
-    <string name="settings_notifications_summary">Жаңа SMS үшін хабарландыруларды көрсету және жылдам жауап беру</string>
+    <string name="settings_notifications_summary">Жаңа SMS және MMS үшін хабарландыруларды көрсету және жылдам жауап беру</string>
     <string name="settings_notification_channel">Жүйелік хабарландыру параметрлері</string>
     <string name="settings_notification_channel_summary">Дыбыс, діріл және Мазаламау режимі</string>
     <string name="settings_section_default_sim">Әдепкі SIM</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Әдепкіге қайта орнату</string>
     <string name="chat_vibration_title">Діріл</string>
     <string name="chat_sound_custom">Арнаулы дыбыс</string>
-    <string name="settings_section_storage">Сақтау</string>
+    <string name="settings_section_storage">Сақтау және сақтық көшірме</string>
     <string name="settings_retention_title">Хабарламаларды сақтаңыз</string>
     <string name="settings_retention_off">Мәңгі</string>
     <string name="settings_retention_days">%1$d күн</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Автоматты сақтық көшірме журналы</string>
     <string name="storage_backup_history_failed">сәтсіз аяқталды</string>
     <string name="storage_backup_history_restore">Қалпына келтіру</string>
-    <string name="settings_section_messages">Хабарламалар</string>
+    <string name="settings_section_messages">Чаттар мен хабарлар</string>
     <string name="settings_signature_title">Қол қою</string>
     <string name="settings_signature_summary">Шығыс SMS және MMS хабарларына қолтаңбаңызды қосыңыз. Автоматты жауаптар мен қайта жіберулер қолтаңбасыз қалады.</string>
     <string name="settings_signature_text_title">Қолтаңба мәтіні</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Жоғарғы оң жақ бұрыштағы үш нүктелі мәзірді түртіп, «Шектеулі параметрлерге рұқсат беру» опциясын таңдаңыз.</string>
     <string name="permission_restricted_step_confirm">3. PIN коды немесе саусақ ізі арқылы растаңыз, артқа қайтып, «Рұқсат ету» түймесін қайтадан түртіңіз</string>
     <string name="permission_restricted_note">«Шектеулі параметрлерге рұқсат беру» тармағы кіруге рұқсат беруге бірінші әрекеттен кейін осы мәзірде пайда болады.</string>
+    <string name="settings_search_hint">Іздеу параметрлері</string>
+    <string name="settings_search_empty">Параметрлер табылмады</string>
+    <string name="settings_section_rules">Ережелер мен сүзгілер</string>
+    <string name="settings_section_sim">SIM карталары</string>
+    <string name="settings_notifications_off_hint">Кіріс хабарландырулар өшірулі — тыныш сағаттар мен еске салғыштар әсер етпейді.</string>
+    <string name="settings_app_lock_status_on">Қосулы · Хабарламаларды ашу үшін PIN коды қажет</string>
+    <string name="settings_app_lock_status_off">Өшірулі · Хабарламаларды ашу үшін PIN код қажет</string>
+    <string name="settings_auto_backup_folder_hint">Алдымен сақтық көшірме қалтаны таңдаңыз</string>
+    <string name="settings_licenses_title">Ашық бастапқы лицензиялар</string>
+    <string name="settings_licenses_summary">Apache 2.0 және үшінші тарап ескертулері</string>
+    <string name="settings_auto_backup_interval_title">Сақтық көшірме жиілігі</string>
 </resources>

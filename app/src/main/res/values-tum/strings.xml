@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Sungani ma SMS ghose na MMS nga ni fayilo ya JSON pa chipangizo ichi</string>
     <string name="export_success">Kutumizgika</string>
     <string name="export_failed">Tingakwaniska yayi kutumizga</string>
-    <string name="settings_section_security">Walonda</string>
+    <string name="settings_section_security">Chitetezo na chisisi</string>
     <string name="settings_app_lock_title">Kujara pulogiramu</string>
     <string name="settings_app_lock_summary">Mukwenera kuŵa na PIN kuti mujure mauthenga</string>
     <string name="settings_secure_window_title">Bisani ivyo vili mu app switcher</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Palije viyowoyero ivyo vyasangika pa “%1$s”</string>
     <string name="settings_section_notifications">Vimanyisko</string>
     <string name="settings_notifications_title">Vimanyisko vya uthenga wakunjira</string>
-    <string name="settings_notifications_summary">Longorani vimanyikwiro na kuzgora mwaluŵiro SMS yiphya</string>
+    <string name="settings_notifications_summary">Longorani vimanyikwiro na kuzgora mwaluŵiro pa SMS na MMS yiphya</string>
     <string name="settings_notification_channel">Kuŵika vyakumanyiska vya dongosolo</string>
     <string name="settings_notification_channel_summary">Mazgu, kugwedezeka na Kutimbanizga yayi</string>
     <string name="settings_section_default_sim">SIM yakukhazikika</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Kuŵikaso pakwamba</string>
     <string name="chat_vibration_title">Kugwedezeka</string>
     <string name="chat_sound_custom">Mazgu ghakupangika</string>
-    <string name="settings_section_storage">Mwakusungila</string>
+    <string name="settings_section_storage">Kusunga &amp; kusunga</string>
     <string name="settings_retention_title">Sungani mauthenga</string>
     <string name="settings_retention_off">Muyilayila</string>
     <string name="settings_retention_days">%1$d mazuŵa</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Mbiri yakusungika mwaŵene</string>
     <string name="storage_backup_history_failed">kutondeka</string>
     <string name="storage_backup_history_restore">Wezgelapo</string>
-    <string name="settings_section_messages">Mauthenga</string>
+    <string name="settings_section_messages">Kuchezga na mauthenga</string>
     <string name="settings_signature_title">Siginitchala</string>
     <string name="settings_signature_summary">Sazgilanipo siginecha yinu ku SMS na MMS izo zikufuma. Mazgoro ghakujiyimira paŵekha na kutumizgaso ghakukhala ghambura kusayinika.</string>
     <string name="settings_signature_text_title">Malemba ghakusayinira</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Dofyani pa menyu ya madontho ghatatu iyo yili pachanya kumalyero na kusankha “Zomerezgani vyakuŵikapo vyakukanizgika” .</string>
     <string name="permission_restricted_step_confirm">3. Simikizgani na PIN panji chidindo cha minwe, welerani na kukhwaska “Zomerezgani” kachiŵiri .</string>
     <string name="permission_restricted_note">Chinthu chakuti “Zomerezgani vyakuŵikapo vyakukanizgika” chikuwoneka mu menyu iyi para mwayezga kakwamba kuzomerezga kuti munthu waŵepo.</string>
+    <string name="settings_search_hint">Kupenja vyakunozga</string>
+    <string name="settings_search_empty">Palije ivyo vyasangika</string>
+    <string name="settings_section_rules">Malango na vyakusefa</string>
+    <string name="settings_section_sim">Makadi a SIM</string>
+    <string name="settings_notifications_off_hint">Vimanyikwiro ivyo vikwiza vikuzima — maora ghambura chiwawa na vikumbusko vikukhwaska yayi.</string>
+    <string name="settings_app_lock_status_on">Pa · PIN yikukhumbikwa kuti mujure mauthenga</string>
+    <string name="settings_app_lock_status_off">Kuzima · kukhumba PIN kuti ujule mauthenga</string>
+    <string name="settings_auto_backup_folder_hint">Sankhani dankha chikwatu chakusungirako</string>
+    <string name="settings_licenses_title">Malayisensi ghakujulika</string>
+    <string name="settings_licenses_summary">Apache 2.0 na vimanyikwiro vya ŵanyake</string>
+    <string name="settings_auto_backup_interval_title">Kubwezereska pafupipafupi</string>
 </resources>

@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Bata a-SMS na a-MMS kue tongana mbeni fichier JSON na ndo ti appareil so .</string>
     <string name="export_success">A tokua ni</string>
     <string name="export_failed">A lingbi ti tokua ni pëpe</string>
-    <string name="settings_section_security">Batango ti aye</string>
+    <string name="settings_section_security">Sécurité &amp; confidentialité</string>
     <string name="settings_app_lock_title">Application verrouillage</string>
     <string name="settings_app_lock_summary">A hunda ti wara mbeni PIN ti zi na aMessage .</string>
     <string name="settings_secure_window_title">Honde ye so ayeke na yâ ti changement ti application</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">A wara ayanga ti kodoro oko pëpe teti “%1$s” .</string>
     <string name="settings_section_notifications">Asango</string>
     <string name="settings_notifications_title">Asango so ayeke lï</string>
-    <string name="settings_notifications_summary">Fa asango nga na kiringo tënë hio na afini SMS .</string>
+    <string name="settings_notifications_summary">Fa asango nga na kiringo tënë hio na afini SMS nga na MMS .</string>
     <string name="settings_notification_channel">Paramètre ti système ti fango tënë</string>
     <string name="settings_notification_channel_summary">Son, vibration na Derange pas .</string>
     <string name="settings_section_default_sim">SIM ti defaut</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Reset na defaut .</string>
     <string name="chat_vibration_title">Vibration</string>
     <string name="chat_sound_custom">Son ti zo</string>
-    <string name="settings_section_storage">Batango ye</string>
+    <string name="settings_section_storage">Ndo ti batango ye nga na sauvegarde</string>
     <string name="settings_retention_title">Bata asango .</string>
     <string name="settings_retention_off">Lakuelakue</string>
     <string name="settings_retention_days">%1$d lango</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Histoire ti sauvegarde automatique</string>
     <string name="storage_backup_history_failed">ati</string>
     <string name="storage_backup_history_restore">Kiri aye na fini</string>
-    <string name="settings_section_messages">Asango</string>
+    <string name="settings_section_messages">Asango nga na asango</string>
     <string name="settings_signature_title">Sungo ti maboko</string>
     <string name="settings_signature_summary">Zia signature ti mo na yâ ti a-SMS nga na a-MMS so mo yeke tokua. A-auto-réponse na a-reenvoir angbâ ti sû maboko na gbe ni pëpe.</string>
     <string name="settings_signature_text_title">Mbeti ti signature</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Zia menu ti akete point ota so ayeke na nduzu na mbage ti koli na soro “Permettre les paramètres restrictés” .</string>
     <string name="permission_restricted_step_confirm">3. Confirmé na PIN wala na empreinte ti maboko, kiri na peko na pika “Permettre” encore .</string>
     <string name="permission_restricted_note">Ye so atene “Permettre les paramètres restrictés” ayeke sigigi na yâ ti menu so na peko ti kozo tara ti mû lege na zo ti lï dä.</string>
+    <string name="settings_search_hint">Paramètre ti gingo ye .</string>
+    <string name="settings_search_empty">A wara a-paramètre oko pëpe</string>
+    <string name="settings_section_rules">Andia &amp; afiltre</string>
+    <string name="settings_section_sim">Acarte SIM</string>
+    <string name="settings_notifications_off_hint">A-avis so ayeke ga ayeke kanga — angbonga so ayeke kpô nga na adango bê ayeke sara ye oko pëpe.</string>
+    <string name="settings_app_lock_status_on">Na · PIN so a hunda ti zi na aMessage</string>
+    <string name="settings_app_lock_status_off">Off · hunda mbeni PIN ti zi na aMessage .</string>
+    <string name="settings_auto_backup_folder_hint">Soro mbeni dossier ti sauvegarde kozoni .</string>
+    <string name="settings_licenses_title">A-licence ti source ouverte</string>
+    <string name="settings_licenses_summary">Apache 2.0 na ambeni mbeti nde .</string>
+    <string name="settings_auto_backup_interval_title">Fréquence ti sauvegarde</string>
 </resources>

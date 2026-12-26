@@ -115,7 +115,7 @@
     <string name="settings_export_summary">SMS-a MMS-a sammaso fail JSONbero gənatə kəla naura adəben</string>
     <string name="export_success">Lardǝro tǝluwo</string>
     <string name="export_failed">Raksǝ lardǝ diyabero sutuluyinba</string>
-    <string name="settings_section_security">Nzəliwo</string>
+    <string name="settings_section_security">Nzəliwo-a nəmgade-a</string>
     <string name="settings_app_lock_title">Kokko manhajabe</string>
     <string name="settings_app_lock_summary">Kawuliwa katəro PIN məradəzəna</string>
     <string name="settings_secure_window_title">Awo suro manhajaben dagənadə gərane</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Təlamma “%1$s” nankaro təbandənyi.</string>
     <string name="settings_section_notifications">Wartǝgǝma</string>
     <string name="settings_notifications_title">Kawuli isayinma</string>
-    <string name="settings_notifications_summary">Warmatəgə-a duwaro SMS bəlinro jaaptə-a fəlezə</string>
+    <string name="settings_notifications_summary">Warmatəgə-a duwaro SMS-a MMS-a bəlinro jaaptə-a fəlezə</string>
     <string name="settings_notification_channel">Nizam notǝgǝram</string>
     <string name="settings_notification_channel_summary">Kowo-a, vibration-a kuru Wande Hangalzanyi</string>
     <string name="settings_section_default_sim">SIM buro salakbe</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Waltə awo buroye ro kalaktə</string>
     <string name="chat_vibration_title">Sartə</string>
     <string name="chat_sound_custom">Kowo adabe</string>
-    <string name="settings_section_storage">Gənatə</string>
+    <string name="settings_section_storage">Gǝnatǝ-a kuru gǝnatǝ-a</string>
     <string name="settings_retention_title">Kawuliwa gənanəmin</string>
     <string name="settings_retention_off">Abadan</string>
     <string name="settings_retention_days">%1$d kawu</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Gargam kǝlanzǝn gǝnatǝ</string>
     <string name="storage_backup_history_failed">sukkuruwuna</string>
     <string name="storage_backup_history_restore">Bəlintəgə</string>
-    <string name="settings_section_messages">Kawuliwa</string>
+    <string name="settings_section_messages">Zande-a kawuliwa-a</string>
     <string name="settings_signature_title">Mukko yikko</string>
     <string name="settings_signature_summary">Musko nzə SMS-a MMS-a ro fəlejin. Jaawuwa kəlanzəlaro yiwo-a kuru waltəm zutə-adə musko təkkənyi.</string>
     <string name="settings_signature_text_title">Ruwo musko yikoye</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Menu dot yakkəbe suro kotə sami-kəmburambedən tapne kuru “Allow settings restricted” karne.</string>
     <string name="permission_restricted_step_confirm">3. PIN au ngulondolan tawatkəgəne, waltə kuru “Allow” dəga waltə tapne</string>
     <string name="permission_restricted_note">“Allow restricted settings” də suro menu adəyen fəlejin ngawo jarabtə buro salakbe lan.</string>
+    <string name="settings_search_hint">Kulashi settings</string>
+    <string name="settings_search_empty">Settings tǝbandǝnyi</string>
+    <string name="settings_section_rules">Kaida-a kuru saktəramma-a</string>
+    <string name="settings_section_sim">Kati SIMbe</string>
+    <string name="settings_notifications_off_hint">Notifications isayin də off — awa nabtəye-a taktə-adə faidanza ba.</string>
+    <string name="settings_app_lock_status_on">Kǝlan · PIN mǝradǝtǝna kawuliwa katǝro</string>
+    <string name="settings_app_lock_status_off">Off · PIN məradəzəna kawuliwa katəro</string>
+    <string name="settings_auto_backup_folder_hint">Buro salakkin folda ngawobe karne</string>
+    <string name="settings_licenses_title">Lasisiya furtu kaata</string>
+    <string name="settings_licenses_summary">Apache 2.0 kuru warmatəgə am gadebe</string>
+    <string name="settings_auto_backup_interval_title">Nǝmngǝwu ngawoye</string>
 </resources>

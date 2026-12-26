@@ -115,7 +115,7 @@
     <string name="settings_export_summary">K’uula chixjunil li SMS ut li MMS jo’ jun li archivo JSON sa’ li k’anjeleb’aal a’in .</string>
     <string name="export_success">Xk\'eemank chaq sa\' jalan chik tenamit</string>
     <string name="export_failed">Ink\'a\' kiru xtaqlankil</string>
-    <string name="settings_section_security">Ilbil</string>
+    <string name="settings_section_security">Kolb’a-ib’ &amp; muqmuukil na’leb’</string>
     <string name="settings_app_lock_title">Xtz\'apb\'al li aplicación</string>
     <string name="settings_app_lock_summary">Na’ajman ru jun li PIN re xteeb’al li esil .</string>
     <string name="settings_secure_window_title">Muq li k’a’ru wan sa’ li k’anjeleb’aal</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Maajun li aatinob’aal natawman choq’ re “%1$s” .</string>
     <string name="settings_section_notifications">Eb’ li esil</string>
     <string name="settings_notifications_title">Xk’eeb’al resil li esil li yoo chi ok</string>
-    <string name="settings_notifications_summary">K’ut li esil ut li sumenk sa’ junpaat choq’ reheb’ li ak’ SMS .</string>
+    <string name="settings_notifications_summary">K’ut li esil ut li sumenk sa’ junpaat choq’ reheb’ li ak’ SMS ut MMS .</string>
     <string name="settings_notification_channel">Xk’uub’ankil li esil re li k’uub’anb’il na’leb’</string>
     <string name="settings_notification_channel_summary">Sonido, vibración ut Maak’e chi ch’a’ajko’k .</string>
     <string name="settings_section_default_sim">Li SIM li ak wank chaq</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Xk’eeb’al wi’chik sa’ li xb’eenil .</string>
     <string name="chat_vibration_title">Li vibración</string>
     <string name="chat_sound_custom">Xyaab’ kuxej k’uub’anb’il</string>
-    <string name="settings_section_storage">Xokbal naaj</string>
+    <string name="settings_section_storage">K’uulank &amp; xkolb’al rix</string>
     <string name="settings_retention_title">K’uulaheb’ li esil .</string>
     <string name="settings_retention_off">Re junelik</string>
     <string name="settings_retention_days">%1$d kutan</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Li resilal li xkolb’al rix xjunes rib’</string>
     <string name="storage_backup_history_failed">xsach sa\' xnimal</string>
     <string name="storage_backup_history_restore">Xokbal</string>
-    <string name="settings_section_messages">Eb\' li esil</string>
+    <string name="settings_section_messages">Li aatinak ut li esil</string>
     <string name="settings_signature_title">Juch</string>
     <string name="settings_signature_summary">Taak’e laa firma sa’ li SMS ut li MMS li neke’el chaq. Lix sumenkil ut li xtaqlankil wi’chik neke’kana chi maak’a’eb’ xhuhil.</string>
     <string name="settings_signature_text_title">Xtz\'iib\'ankil li firma</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Tat-ok saʼ li menú li wank oxibʼ chi chʼina-usil naʼlebʼ li wank saʼ xnim uqʼ ut taasikʼ ru «Kanabʼ li kʼanjelobʼaal li qʼetbʼil» .</string>
     <string name="permission_restricted_step_confirm">3. Xk’ojob’ankil rik’in PIN malaj xhuhil li ruq’, sutq’iiq ut xpitz’b’al wi’chik “K’e chi kanaak” .</string>
     <string name="permission_restricted_note">Li k’a’aq re ru “Kanab’ li k’uub’anb’il na’leb’ li q’etb’il” nak’utun sa’ li menu a’in chirix li xb’een xyalb’al xkanab’ankil li ok.</string>
+    <string name="settings_search_hint">Xsik’b’al li k’uub’anb’il na’leb’</string>
+    <string name="settings_search_empty">Maajun li k’uub’anb’il na’leb’ natawman</string>
+    <string name="settings_section_rules">Xchaq’rab’il &amp; filtro</string>
+    <string name="settings_section_sim">Tarjeta SIM</string>
+    <string name="settings_notifications_off_hint">Eb’ li esil li neke’ok chaq neke’chup —li ch’anch’ookil hoonal ut li jultikahom maak’a’ neke’xb’aanu.</string>
+    <string name="settings_app_lock_status_on">On · PIN na’ajmank re xteeb’al li esil .</string>
+    <string name="settings_app_lock_status_off">Off · na’ajman ru jun li PIN re xteeb’al li esil .</string>
+    <string name="settings_auto_backup_folder_hint">Sik’ ru xb’een wa jun li k’uuleb’aal hu .</string>
+    <string name="settings_licenses_title">Li liceens re li k’anjeleb’aal</string>
+    <string name="settings_licenses_summary">Apache 2.0 ut li rox ch’uut chi esil .</string>
+    <string name="settings_auto_backup_interval_title">Xk’ihal li k’aak’alenk</string>
 </resources>

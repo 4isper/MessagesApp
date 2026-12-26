@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Salva tuti i SMS e i MMS come file JSON su sto dispositivo</string>
     <string name="export_success">Esportà</string>
     <string name="export_failed">No se pol esportar</string>
-    <string name="settings_section_security">Sicuressa</string>
+    <string name="settings_section_security">Sicuresa e privacy</string>
     <string name="settings_app_lock_title">Bloco de l\'app</string>
     <string name="settings_app_lock_summary">Bisogna un PIN pa verxare i mesaji</string>
     <string name="settings_secure_window_title">Scónda el contenuto inte l’app switcher</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">No ghe xe stà catà łengua pa “%1$s”</string>
     <string name="settings_section_notifications">Notifeghe</string>
     <string name="settings_notifications_title">Notifeghe dei mesaji in entrata</string>
-    <string name="settings_notifications_summary">Mostra łe notifeghe e ła risposta vełoce pa i novi SMS</string>
+    <string name="settings_notifications_summary">Mostra łe notifeghe e ła risposta vełoce pa novi SMS e MMS</string>
     <string name="settings_notification_channel">Inpostasion de notifeghe del sistema</string>
     <string name="settings_notification_channel_summary">Sono, vibrasion e No disturbar</string>
     <string name="settings_section_default_sim">SIM predefinìa</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Reseta al vałor predefinìo</string>
     <string name="chat_vibration_title">Vibrasion</string>
     <string name="chat_sound_custom">Son personalixà</string>
-    <string name="settings_section_storage">Deposito</string>
+    <string name="settings_section_storage">Archiviasion e backup</string>
     <string name="settings_retention_title">Tegner i mesaji</string>
     <string name="settings_retention_off">Par senpre</string>
     <string name="settings_retention_days">%1$d dì</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Cronologia de ła backup automatica</string>
     <string name="storage_backup_history_failed">falìo</string>
     <string name="storage_backup_history_restore">Justar</string>
-    <string name="settings_section_messages">Mesaji</string>
+    <string name="settings_section_messages">Chat e mesaji</string>
     <string name="settings_signature_title">Firma</string>
     <string name="settings_signature_summary">Aggiungete la vostra firma ai SMS e MMS in uscita. Łe auto-risposte e łe riinvii łe resta sensa firme.</string>
     <string name="settings_signature_text_title">Testo de firma</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Toca el menù a tre ponti in alto a destra e scegli “Consenti inpostasion ristrete”</string>
     <string name="permission_restricted_step_confirm">3. Conferma co un PIN o co l’impronta, torna indrìo e premi “Permeti” da novo</string>
     <string name="permission_restricted_note">L’ełemento “Permeti inpostasion ristrete” ła vien fora in sto menù dopo el primo tentativo de permetarghe l’aceso.</string>
+    <string name="settings_search_hint">Inpostasion de ricerca</string>
+    <string name="settings_search_empty">No ghe xe stà catà inpostasion</string>
+    <string name="settings_section_rules">Regołe e filtri</string>
+    <string name="settings_section_sim">Schede SIM</string>
+    <string name="settings_notifications_off_hint">Łe notifeghe łe xe spente — łe ore de silénsio e i promemoria no ga efeto.</string>
+    <string name="settings_app_lock_status_on">On · PIN necesario pa verxare i mesaji</string>
+    <string name="settings_app_lock_status_off">Spento · ghe vol un PIN pa verxare i mesaji</string>
+    <string name="settings_auto_backup_folder_hint">Prima scegli na cartèła de backup</string>
+    <string name="settings_licenses_title">License open source</string>
+    <string name="settings_licenses_summary">Apache 2.0 e notìssie de terse parti</string>
+    <string name="settings_auto_backup_interval_title">Frequensa de backup</string>
 </resources>

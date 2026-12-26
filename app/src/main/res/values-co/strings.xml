@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Salvà tutti i SMS è MMS cum\'è un schedariu JSON nant\'à stu dispusitivu</string>
     <string name="export_success">Esportatu</string>
     <string name="export_failed">Ùn si pudia micca esportà</string>
-    <string name="settings_section_security">Sicurezza</string>
+    <string name="settings_section_security">Sicurezza è privacy</string>
     <string name="settings_app_lock_title">Lock App</string>
     <string name="settings_app_lock_summary">Richiede un PIN per apre i missaghji</string>
     <string name="settings_secure_window_title">Oculta u cuntenutu in l\'app switcher</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Nisuna lingua trovata per \"%1$s\"</string>
     <string name="settings_section_notifications">Notificazioni</string>
     <string name="settings_notifications_title">Notificazioni di messagi entranti</string>
-    <string name="settings_notifications_summary">Mostra notificazioni è risposta rapida per i novi SMS</string>
+    <string name="settings_notifications_summary">Mostra notifiche è risposta rapida per i novi SMS è MMS</string>
     <string name="settings_notification_channel">Paràmetri di notificazione di u sistema</string>
     <string name="settings_notification_channel_summary">Sonu, vibrazione è Ùn disturbe micca</string>
     <string name="settings_section_default_sim">SIM predeterminata</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Resetta à u default</string>
     <string name="chat_vibration_title">Vibrazioni</string>
     <string name="chat_sound_custom">Sonu persunalizatu</string>
-    <string name="settings_section_storage">Storage</string>
+    <string name="settings_section_storage">Storage &amp; backup</string>
     <string name="settings_retention_title">Mantene i missaghji</string>
     <string name="settings_retention_off">Per sempre</string>
     <string name="settings_retention_days">%1$d ghjorni</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Storia di salvezza automatica</string>
     <string name="storage_backup_history_failed">fiascatu</string>
     <string name="storage_backup_history_restore">Risturà</string>
-    <string name="settings_section_messages">Missaghji</string>
+    <string name="settings_section_messages">Chats &amp; missaghji</string>
     <string name="settings_signature_title">Firma</string>
     <string name="settings_signature_summary">Aghjunghjite a vostra firma à SMS è MMS in uscita. Risposte automatiche è risenvi ùn sò micca firmati.</string>
     <string name="settings_signature_text_title">Testu di firma</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Tap the three-dot menu in the top-right corner è sceglite \"Permette i paràmetri limitati\"</string>
     <string name="permission_restricted_step_confirm">3. Cunfirmà cù PIN o impronta digitale, vultà è tuccà \"Permette\" di novu</string>
     <string name="permission_restricted_note">L\'elementu \"Permette i paràmetri ristretti\" appare in questu menu dopu à u primu tentativu di permette l\'accessu.</string>
+    <string name="settings_search_hint">Paràmetri di ricerca</string>
+    <string name="settings_search_empty">Nisun paràmetru trovu</string>
+    <string name="settings_section_rules">Regoli è filtri</string>
+    <string name="settings_section_sim">carte SIM</string>
+    <string name="settings_notifications_off_hint">E notificazioni entrate sò disattivate - ore tranquille è ricordi ùn anu micca effettu.</string>
+    <string name="settings_app_lock_status_on">On · PIN necessariu per apre i missaghji</string>
+    <string name="settings_app_lock_status_off">Off · bisognu di un PIN per apre i missaghji</string>
+    <string name="settings_auto_backup_folder_hint">Prima sceglite un cartulare di salvezza</string>
+    <string name="settings_licenses_title">Licenze open source</string>
+    <string name="settings_licenses_summary">Apache 2.0 è avvisi di terze parti</string>
+    <string name="settings_auto_backup_interval_title">Frequenza di salvezza</string>
 </resources>

@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Bika SMS zose na MMS nka dosiye ya JSON kuriki gikoresho</string>
     <string name="export_success">Kohereza hanze</string>
     <string name="export_failed">Ntushobora kohereza hanze</string>
-    <string name="settings_section_security">Umutekano</string>
+    <string name="settings_section_security">Umutekano &amp; ubuzima bwite</string>
     <string name="settings_app_lock_title">Gufunga porogaramu</string>
     <string name="settings_app_lock_summary">Saba PIN kugirango ufungure Ubutumwa</string>
     <string name="settings_secure_window_title">Hisha ibiri muri sisitemu ya porogaramu</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Nta ndimi ziboneka kuri \"%1$s\"</string>
     <string name="settings_section_notifications">Kumenyesha</string>
     <string name="settings_notifications_title">Kumenyesha ubutumwa bwinjira</string>
-    <string name="settings_notifications_summary">Erekana imenyesha nigisubizo cyihuse kuri SMS nshya</string>
+    <string name="settings_notifications_summary">Erekana imenyesha nigisubizo cyihuse kuri SMS nshya na MMS</string>
     <string name="settings_notification_channel">Igenamiterere rya sisitemu</string>
     <string name="settings_notification_channel_summary">Ijwi, kunyeganyega kandi Ntugahungabanye</string>
     <string name="settings_section_default_sim">SIM isanzwe</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Ongera usubiremo</string>
     <string name="chat_vibration_title">Kunyeganyega</string>
     <string name="chat_sound_custom">Ijwi ryihariye</string>
-    <string name="settings_section_storage">Ububiko</string>
+    <string name="settings_section_storage">Ububiko &amp; backup</string>
     <string name="settings_retention_title">Komeza ubutumwa</string>
     <string name="settings_retention_off">Iteka ryose</string>
     <string name="settings_retention_days">%1$d iminsi</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Amateka yimodoka</string>
     <string name="storage_backup_history_failed">byananiranye</string>
     <string name="storage_backup_history_restore">Kugarura</string>
-    <string name="settings_section_messages">Ubutumwa</string>
+    <string name="settings_section_messages">Ibiganiro &amp; ubutumwa</string>
     <string name="settings_signature_title">Umukono</string>
     <string name="settings_signature_summary">Ongeraho umukono wawe kuri SMS na MMS zisohoka. Auto-gusubiza no kohereza guma udashyizweho umukono.</string>
     <string name="settings_signature_text_title">Inyandiko y\'umukono</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Kanda kuri menu ya utudomo dutatu hejuru yiburyo-iburyo hanyuma uhitemo \"Emerera igenamiterere ryabujijwe\"</string>
     <string name="permission_restricted_step_confirm">3. Emeza na PIN cyangwa igikumwe, subira inyuma hanyuma ukande \"Emera\"</string>
     <string name="permission_restricted_note">Ikintu cya \"Emerera igenamigambi ryagabanijwe\" rigaragara muriyi menu nyuma yo kugerageza kwemerera kwinjira.</string>
+    <string name="settings_search_hint">Shakisha igenamiterere</string>
+    <string name="settings_search_empty">Nta igenamiterere ryabonetse</string>
+    <string name="settings_section_rules">Amategeko &amp; Akayunguruzo</string>
+    <string name="settings_section_sim">Ikarita ya SIM</string>
+    <string name="settings_notifications_off_hint">Amatangazo yinjira arahagarara - amasaha atuje kandi yibutsa nta ngaruka.</string>
+    <string name="settings_app_lock_status_on">Kuri · PIN isabwa gufungura Ubutumwa</string>
+    <string name="settings_app_lock_status_off">Off · bisaba PIN kugirango ufungure Ubutumwa</string>
+    <string name="settings_auto_backup_folder_hint">Hitamo mbere ububiko bwububiko</string>
+    <string name="settings_licenses_title">Gufungura impushya</string>
+    <string name="settings_licenses_summary">Apache 2.0 hamwe nandi matangazo</string>
+    <string name="settings_auto_backup_interval_title">Inshuro zinyuma</string>
 </resources>

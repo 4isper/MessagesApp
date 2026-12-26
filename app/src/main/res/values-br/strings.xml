@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Enrollañ an holl SMSoù ha MMSoù evel ur restr JSON war an dafariad-mañ</string>
     <string name="export_success">Ezporzhiet</string>
     <string name="export_failed">N\'haller ket ezporzhiañ</string>
-    <string name="settings_section_security">Surentez</string>
+    <string name="settings_section_security">Surentez ha prevezded</string>
     <string name="settings_app_lock_title">Prennañ an arload</string>
     <string name="settings_app_lock_summary">Ret eo kaout ur PIN evit digeriñ ar c\'hemennadennoù</string>
     <string name="settings_secure_window_title">Kuzhat endalc\'hadoù e-barzh ar c\'hemmadur arloadoù</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Yezh ebet bet kavet evit “%1$s”</string>
     <string name="settings_section_notifications">Kemennadennoù</string>
     <string name="settings_notifications_title">Kemennadennoù kemennadennoù o tont</string>
-    <string name="settings_notifications_summary">Diskouez ar c\'hemennadennoù hag ar respontoù buan evit SMSoù nevez</string>
+    <string name="settings_notifications_summary">Diskouez kemennadennoù ha respontoù buan evit SMSoù ha MMSoù nevez</string>
     <string name="settings_notification_channel">Arventennoù kemennadennoù ar reizhiad</string>
     <string name="settings_notification_channel_summary">Son, krenadenn ha Arabat distreiñ</string>
     <string name="settings_section_default_sim">SIM dre ziouer</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Adderaouekaat d\'an dre ziouer</string>
     <string name="chat_vibration_title">Krenadenn</string>
     <string name="chat_sound_custom">Son personelaet</string>
-    <string name="settings_section_storage">Sanailhañ</string>
+    <string name="settings_section_storage">Stokañ ha gwareziñ</string>
     <string name="settings_retention_title">Mirout kemennadennoù</string>
     <string name="settings_retention_off">Da viken</string>
     <string name="settings_retention_days">%1$d devezh</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Istor an enrollañ emgefre</string>
     <string name="storage_backup_history_failed">c\'hwitet</string>
     <string name="storage_backup_history_restore">Assevel</string>
-    <string name="settings_section_messages">Kemennadennoù</string>
+    <string name="settings_section_messages">Flapadennoù ha kemennadennoù</string>
     <string name="settings_signature_title">Sinadur</string>
     <string name="settings_signature_summary">Ouzhpennit ho sinadur d\'an SMSoù ha d\'an MMSoù kaset. Ar respontoù emgefre hag an adkasoù a chom hep sinañ.</string>
     <string name="settings_signature_text_title">Testenn sinadur</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Pouezit war al lañser teir pik er c\'horn a-zehoù uhelañ ha dibabit “Aotren arventennoù strishaet”</string>
     <string name="permission_restricted_step_confirm">3. Kadarnaat gant PIN pe roudoù-biz, distreiñ ha pouezañ war “Aotren” en-dro</string>
     <string name="permission_restricted_note">An elfenn “Aotren arventennoù strishaet” a zeu war wel er meni-mañ goude ar c\'hentañ klask aotreañ an tremen.</string>
+    <string name="settings_search_hint">Arventennoù ar c\'hlask</string>
+    <string name="settings_search_empty">N\'eus bet kavet arventenn ebet</string>
+    <string name="settings_section_rules">Reolennoù ha siloù</string>
+    <string name="settings_section_sim">kartennoù SIM</string>
+    <string name="settings_notifications_off_hint">Diweredekaet eo ar c\'hemennadennoù deuet — n\'eus efed ebet gant an eurioù sioul hag ar soñjoù.</string>
+    <string name="settings_app_lock_status_on">War · PIN ret evit digeriñ ar c\'hemennadennoù</string>
+    <string name="settings_app_lock_status_off">Diweredekaet · ret eo kaout ur PIN evit digeriñ ar c\'hemennadennoù</string>
+    <string name="settings_auto_backup_folder_hint">Dibabit un teuliad gwareziñ da gentañ</string>
+    <string name="settings_licenses_title">Aotreoù tarzh digor</string>
+    <string name="settings_licenses_summary">Apache 2.0 ha kemennadennoù tredeog</string>
+    <string name="settings_auto_backup_interval_title">Frekañs gwareziñ</string>
 </resources>

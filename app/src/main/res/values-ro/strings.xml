@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Salvați toate SMS-urile și MMS-urile ca fișier JSON pe acest dispozitiv</string>
     <string name="export_success">Exportat</string>
     <string name="export_failed">Nu s-a putut exporta</string>
-    <string name="settings_section_security">Securitate</string>
+    <string name="settings_section_security">Securitate și confidențialitate</string>
     <string name="settings_app_lock_title">Blocare aplicație</string>
     <string name="settings_app_lock_summary">Solicitați un PIN pentru a deschide Mesaje</string>
     <string name="settings_secure_window_title">Ascundeți conținutul în comutatorul de aplicații</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Nu s-au găsit limbi pentru „%1$s”</string>
     <string name="settings_section_notifications">Notificări</string>
     <string name="settings_notifications_title">Notificări de mesaje primite</string>
-    <string name="settings_notifications_summary">Afișează notificări și răspuns rapid pentru SMS-uri noi</string>
+    <string name="settings_notifications_summary">Afișați notificări și răspuns rapid pentru SMS-uri și MMS noi</string>
     <string name="settings_notification_channel">Setări de notificare de sistem</string>
     <string name="settings_notification_channel_summary">Sunete, vibrații și Nu deranjați</string>
     <string name="settings_section_default_sim">SIM implicit</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Resetați la valoarea implicită</string>
     <string name="chat_vibration_title">Vibrație</string>
     <string name="chat_sound_custom">Sunet personalizat</string>
-    <string name="settings_section_storage">Depozitare</string>
+    <string name="settings_section_storage">Stocare și backup</string>
     <string name="settings_retention_title">Păstrați mesajele</string>
     <string name="settings_retention_off">Pentru totdeauna</string>
     <string name="settings_retention_days">%1$d zile</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Istoricul de backup automat</string>
     <string name="storage_backup_history_failed">a eșuat</string>
     <string name="storage_backup_history_restore">Restabili</string>
-    <string name="settings_section_messages">Mesaje</string>
+    <string name="settings_section_messages">Chat-uri și mesaje</string>
     <string name="settings_signature_title">Semnătura</string>
     <string name="settings_signature_summary">Adăugați semnătura la SMS-urile și MMS-urile trimise. Răspunsurile automate și retrimiterile rămân nesemnate.</string>
     <string name="settings_signature_text_title">Textul semnăturii</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Atingeți meniul cu trei puncte din colțul din dreapta sus și alegeți „Permite setări restricționate”</string>
     <string name="permission_restricted_step_confirm">3. Confirmați cu codul PIN sau amprenta, reveniți și apăsați din nou „Permite”.</string>
     <string name="permission_restricted_note">Elementul „Permite setări restricționate” apare în acest meniu după prima încercare de a permite accesul.</string>
+    <string name="settings_search_hint">Setări de căutare</string>
+    <string name="settings_search_empty">Nu s-au găsit setări</string>
+    <string name="settings_section_rules">Reguli și filtre</string>
+    <string name="settings_section_sim">Cartele SIM</string>
+    <string name="settings_notifications_off_hint">Notificările primite sunt dezactivate – orele de liniște și mementourile nu au niciun efect.</string>
+    <string name="settings_app_lock_status_on">Activat · PIN necesar pentru a deschide Mesaje</string>
+    <string name="settings_app_lock_status_off">Dezactivat · necesită un PIN pentru a deschide Mesaje</string>
+    <string name="settings_auto_backup_folder_hint">Alegeți mai întâi un folder de rezervă</string>
+    <string name="settings_licenses_title">Licențe open source</string>
+    <string name="settings_licenses_summary">Apache 2.0 și notificări ale terților</string>
+    <string name="settings_auto_backup_interval_title">Frecvența de rezervă</string>
 </resources>

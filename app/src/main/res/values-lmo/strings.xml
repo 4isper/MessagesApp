@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Salva tüt i SMS e i MMS cuma un file JSON sü chestu dispusitif</string>
     <string name="export_success">Esportà</string>
     <string name="export_failed">Pudeva minga esportar</string>
-    <string name="settings_section_security">Segurtaa</string>
+    <string name="settings_section_security">Sicurezza e riservatezza</string>
     <string name="settings_app_lock_title">Blocco di aplicaziun</string>
     <string name="settings_app_lock_summary">Dumanda un PIN per dervir i Messagg</string>
     <string name="settings_secure_window_title">Ascünd el contenù in del commutatur de aplicaziun</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Nissun linguagg truvà per “%1$s”</string>
     <string name="settings_section_notifications">Notificaziun</string>
     <string name="settings_notifications_title">Notificaziun di messagg en rivà</string>
-    <string name="settings_notifications_summary">Mostra i notifikaziun e rispòsta rapida ai nœuf SMS</string>
+    <string name="settings_notifications_summary">Mostra i notifikaziun e rispòsta rapida per nœuf SMS e MMS</string>
     <string name="settings_notification_channel">Impostaziun di notifich del sistèm</string>
     <string name="settings_notification_channel_summary">Son, vibrazion e No disturbar</string>
     <string name="settings_section_default_sim">SIM predefinì</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Ripristina al predefinì</string>
     <string name="chat_vibration_title">Vibraziun</string>
     <string name="chat_sound_custom">Son personalizà</string>
-    <string name="settings_section_storage">Magazin</string>
+    <string name="settings_section_storage">Archiviaziun e backup</string>
     <string name="settings_retention_title">Cunservà i messagg</string>
     <string name="settings_retention_off">Per semper</string>
     <string name="settings_retention_days">%1$dì</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Storia del backup automatich</string>
     <string name="storage_backup_history_failed">fallid</string>
     <string name="storage_backup_history_restore">Riparar</string>
-    <string name="settings_section_messages">Messaj</string>
+    <string name="settings_section_messages">Chat e messaj</string>
     <string name="settings_signature_title">Firma</string>
     <string name="settings_signature_summary">Aggiungi la tua firma ai SMS e ai MMS in uscita. I rispost automatich e i riinvia restan minga firmà.</string>
     <string name="settings_signature_text_title">Test de la firma</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Tocca el menù a tri punt in del angul superiur a destra e scerni “Permett impostaziun ristrett”</string>
     <string name="permission_restricted_step_confirm">3. Cunferma cun PIN o imprunta digital, turna indrée e tocca ancamò “Permett”</string>
     <string name="permission_restricted_note">L’element “Permett impostaziun ristrett” cumparirà en chestu menù dopu el prim tentatif de cunsentir l’access.</string>
+    <string name="settings_search_hint">Impostaziun de ricerca</string>
+    <string name="settings_search_empty">Nissun impostaziun truvà</string>
+    <string name="settings_section_rules">Regole e filter</string>
+    <string name="settings_section_sim">Schede SIM</string>
+    <string name="settings_notifications_off_hint">I notifikaziun che rivan sun desligaa: i ur de quiete e i ricurd g’han no effett.</string>
+    <string name="settings_app_lock_status_on">On · PIN necessari per dervir i Messagg</string>
+    <string name="settings_app_lock_status_off">Off · dumanda un PIN per dervir i Messagg</string>
+    <string name="settings_auto_backup_folder_hint">Scegli prima una cartella de backup</string>
+    <string name="settings_licenses_title">Licenz open source</string>
+    <string name="settings_licenses_summary">Apache 2.0 e avvisi de terz part</string>
+    <string name="settings_auto_backup_interval_title">Frequenza de backup</string>
 </resources>

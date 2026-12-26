@@ -115,7 +115,7 @@
     <string name="settings_export_summary">सगळे SMS आनी MMS ह्या डिव्हायसाचेर JSON फायल म्हणून जतनाय घेयात</string>
     <string name="export_success">निर्यात केल्लें</string>
     <string name="export_failed">निर्यात करूंक शकलें ना</string>
-    <string name="settings_section_security">सुरक्षा</string>
+    <string name="settings_section_security">सुरक्षा आनी गुप्तताय</string>
     <string name="settings_app_lock_title">अॅप लॉक करप</string>
     <string name="settings_app_lock_summary">संदेश उगडपाक पिन जाय</string>
     <string name="settings_secure_window_title">ऍप्लिकेशन स्वीचरांत सामुग्री लिपोवची</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">“%1$s” खातीर भासो मेळूंक ना.</string>
     <string name="settings_section_notifications">अधिसुचोवण्यो</string>
     <string name="settings_notifications_title">येवपी संदेश अधिसुचोवण्यो</string>
-    <string name="settings_notifications_summary">नव्या एसएमएस खातीर अधिसुचोवण्यो दाखोवच्यो आनी बेगीन जाप दिवची</string>
+    <string name="settings_notifications_summary">नव्या एसएमएस आनी एमएमएस खातीर अधिसुचोवण्यो दाखोवच्यो आनी बेगीन जाप दिवची</string>
     <string name="settings_notification_channel">प्रणाली अधिसुचोवणी मांडावळी</string>
     <string name="settings_notification_channel_summary">आवाज, कंपन आनी डू नॉट डिस्टर्ब</string>
     <string name="settings_section_default_sim">डिफॉल्ट सिम</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">पूर्वनिर्धारीत करपाक रीसेट करात</string>
     <string name="chat_vibration_title">कंपन जावप</string>
     <string name="chat_sound_custom">सानुकूल आवाज</string>
-    <string name="settings_section_storage">सांठवण</string>
+    <string name="settings_section_storage">साठवण आनी बॅकअप</string>
     <string name="settings_retention_title">संदेश दवरात</string>
     <string name="settings_retention_off">कायम</string>
     <string name="settings_retention_days">%1$d दीस</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">ऑटो-बॅकअप इतिहास</string>
     <string name="storage_backup_history_failed">अपेशी</string>
     <string name="storage_backup_history_restore">पूर्ववत करप</string>
-    <string name="settings_section_messages">संदेश</string>
+    <string name="settings_section_messages">गप्पा &amp; संदेश</string>
     <string name="settings_signature_title">सय</string>
     <string name="settings_signature_summary">आउटगोइंग एसएमएस आनी एमएमएसांत तुमची स्वाक्षरी जोडची. ऑटो-जाप आनी परतून धाडप सायन नासतना उरता.</string>
     <string name="settings_signature_text_title">स्वाक्षरी मजकूर</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. वयल्या उजव्या कोनशांतल्या तीन बिंदू मेनूचेर टॅप करात आनी “प्रतिबंधीत सेटिंग्ज परवानगी दिवची” निवडात.</string>
     <string name="permission_restricted_step_confirm">3. पिन वा बोटांच्या छाप्या वरवीं पुष्टी करात, परत वचून परतून “परवानगी” टॅप करात</string>
     <string name="permission_restricted_note">प्रवेश परवानगी दिवपाचो पयलो यत्न केल्या उपरांत “प्रतिबंधीत मांडावळी परवानगी दिवची” आयटम ह्या मेनूंत दिसता.</string>
+    <string name="settings_search_hint">सोद मांडावळी</string>
+    <string name="settings_search_empty">सेटिंग्ज मेळूंक नात</string>
+    <string name="settings_section_rules">नेम आनी फिल्टर</string>
+    <string name="settings_section_sim">सिम कार्डां वापरतात</string>
+    <string name="settings_notifications_off_hint">येवपी अधिसुचोवण्यो बंद आसात — शांत वरां आनी स्मरणपत्रांचो कसलोच परिणाम जायना.</string>
+    <string name="settings_app_lock_status_on">चालू · संदेश उगडपाक पिन जाय</string>
+    <string name="settings_app_lock_status_off">बंद · संदेश उगडपाक पिन जाय</string>
+    <string name="settings_auto_backup_folder_hint">पयलीं बॅकअप फोल्डर निवडात</string>
+    <string name="settings_licenses_title">मुक्त स्रोत परवाने</string>
+    <string name="settings_licenses_summary">अपाचे 2.0 आनी तिसऱ्या पक्षाचीं सुचोवण्यो</string>
+    <string name="settings_auto_backup_interval_title">बॅकअप कंप्रता</string>
 </resources>

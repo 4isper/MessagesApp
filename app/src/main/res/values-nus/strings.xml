@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Gɔ̱ri SMS kɛnɛ MMS diaal ɛ la JSON pai̱l kä di̱bai̱ ɛmɛ</string>
     <string name="export_success">Ɛkpörted</string>
     <string name="export_failed">/Ka̱n jɛ luäŋ kɛ jäkni</string>
-    <string name="settings_section_security">Ga̱ŋ</string>
+    <string name="settings_section_security">Seki̱ri̱ti̱ &amp; pri̱bai̱thi̱</string>
     <string name="settings_app_lock_title">App lock</string>
     <string name="settings_app_lock_summary">Gör PIN kɛ ɣöö ba Messages kulɛ lëp</string>
     <string name="settings_secure_window_title">Tɛ̱̈ɛ̱̈ min te rɛy app i̱thwi̱cɛr</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">/Thiɛlɛ thuk ti̱ ca jiek kɛ kui̱ “%1$s”</string>
     <string name="settings_section_notifications">Nöti̱pi̱këcini̱</string>
     <string name="settings_notifications_title">Ruac in bëë rɛydɛ</string>
-    <string name="settings_notifications_summary">Nyuɔ̱thni läri kɛnɛ luɔ̱c SMS mi pay tuɔk kɛ pɛ̈th</string>
+    <string name="settings_notifications_summary">Nyuɔ̱thɛ läri kɛnɛ luɔ̱cdɛ kɛ pɛ̈th kɛ kui̱ SMS kɛnɛ MMS tin pay ben</string>
     <string name="settings_notification_channel">Thi̱thtɛm nöti̱pi̱këcin thɛttiŋni̱</string>
     <string name="settings_notification_channel_summary">Jɔw, pɛ̈th kɛnɛ /Cu jɛ ya̱r</string>
     <string name="settings_section_default_sim">Depuɔlt SIM</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Ri̱thɛt kä di̱puɔlt</string>
     <string name="chat_vibration_title">Bai̱brɛciɔn</string>
     <string name="chat_sound_custom">Ka̱thtɔm jɔw</string>
-    <string name="settings_section_storage">Gua̱th tɔwä ŋɔa̱kni</string>
+    <string name="settings_section_storage">Gua̱th tɔ̱wä &amp; bɛkäp</string>
     <string name="settings_retention_title">Käp ruaacni̱</string>
     <string name="settings_retention_off">Wä nhia̱m</string>
     <string name="settings_retention_days">%1$d ni̱n</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Ɣɔ̱tö-bɛk-ap ɣi̱thtöri̱</string>
     <string name="storage_backup_history_failed">pɛ̱ɛ̱n</string>
     <string name="storage_backup_history_restore">Nyɔk loc thin</string>
-    <string name="settings_section_messages">Ruacni̱</string>
+    <string name="settings_section_messages">Chatni̱ kɛnɛ ruaacni̱</string>
     <string name="settings_signature_title">Thäny</string>
     <string name="settings_signature_summary">Gɔ̱ri thaanydu kä SMS kɛnɛ MMS tin wä raar. Luɔ̱cdɛ kärɔa kɛnɛ ja̱kdɛ bi̱kɛ te thi̱n ɛ /ka̱nɛ thaany.</string>
     <string name="settings_signature_text_title">Thi̱gnature text</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Tap kä menu in tekɛ do̱tni̱ da̱ŋ diɔ̱k min te nhial-cuëëc kä kuany “Allow restricted settings”</string>
     <string name="permission_restricted_step_confirm">3. Gɔ̱ri jɛ piny kɛ PIN kiɛ ciökdu, wër jɔk kä tap “Allow” ɛ nyɔk</string>
     <string name="permission_restricted_note">Kä “Allow restricted settings” min ca gɔ̱r bɛ cu jɔɔc rɛy menu ɛmɛ kɛ kɔr kä mëë ca ɣɔ̱n kɛ nhiam ɛn ɣöö ba nhɔk i̱ ba wä thi̱n.</string>
+    <string name="settings_search_hint">Gör gua̱th tin ca la̱th thi̱n</string>
+    <string name="settings_search_empty">/Thiɛlɛ thɛtiŋni̱ ti̱ ca jiek</string>
+    <string name="settings_section_rules">Ruuli̱ &amp; pi̱li̱tɛri̱</string>
+    <string name="settings_section_sim">SIM ka̱a̱dni̱</string>
+    <string name="settings_notifications_off_hint">Nöti̱pi̱këcini̱ tin bëë rɛydiɛn ca kɛ ŋok — thaakni̱ ti̱ thiɛl jɔw kɛnɛ ti̱mni̱ thiɛlɛ mi̱ ci̱ rɔ gɛr.</string>
+    <string name="settings_app_lock_status_on">Kä · PIN min görkɛ kɛ ɣöö ba Messages lɛp</string>
+    <string name="settings_app_lock_status_off">Off · go̱o̱ri PIN kɛ ɣöö ba Messages lɛp</string>
+    <string name="settings_auto_backup_folder_hint">Kuɛn backup pöldɛr kɛ nhiam</string>
+    <string name="settings_licenses_title">Lai̱thɛnthi̱ni̱ tin ca lɛp</string>
+    <string name="settings_licenses_summary">Apache 2.0 kɛnɛ lär in diɔ̱ɔ̱kdiɛn</string>
+    <string name="settings_auto_backup_interval_title">Backup prekuɛnthi̱</string>
 </resources>

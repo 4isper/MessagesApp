@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Haapa\'o i te mau SMS e te mau MMS atoa ei kōnae JSON i ni\'a i teie rave\'a</string>
     <string name="export_success">Ua haponohia</string>
     <string name="export_failed">Aita e ti\'a ia hapono atu</string>
-    <string name="settings_section_security">Ha\'amanuira\'a</string>
+    <string name="settings_section_security">Parururaa e te oraraa taa ê</string>
     <string name="settings_app_lock_title">Te mauhaa o te faanahoraa</string>
     <string name="settings_app_lock_summary">E mea titauhia te hoê PIN no te iriti i te mau poro\'i</string>
     <string name="settings_secure_window_title">Huna i te mau mea i roto i te tauiraa faanahoraa</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Aita e reo i itehia no te “%1$s”</string>
     <string name="settings_section_notifications">Te mau faaararaa</string>
     <string name="settings_notifications_title">Te mau faaararaa poro\'i tomo mai</string>
-    <string name="settings_notifications_summary">A faaite i te mau faaararaa e te mau pahonoraa vitiviti no te mau SMS apî</string>
+    <string name="settings_notifications_summary">A faaite i te mau faaararaa e te mau pahonoraa vitiviti no te mau SMS e te mau MMS apî</string>
     <string name="settings_notification_channel">Te mau faanahoraa faaararaa o te rave\'a</string>
     <string name="settings_notification_channel_summary">Eiaha e faahuehue i te reo, te aueueraa fenua, e te</string>
     <string name="settings_section_default_sim">SIM tau\'a</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">A faaho\'i faahou i te reira</string>
     <string name="chat_vibration_title">Te aueueraa</string>
     <string name="chat_sound_custom">Te reo matauhia</string>
-    <string name="settings_section_storage">Fa\'anaho</string>
+    <string name="settings_section_storage">Te vahi tape\'araa e te faaho\'i-faahou-raa</string>
     <string name="settings_retention_title">A tape\'a i te mau poro\'i</string>
     <string name="settings_retention_off">Nā</string>
     <string name="settings_retention_days">%1$d mahana</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Aamu faaho\'i-faahou-raa</string>
     <string name="storage_backup_history_failed">putu</string>
     <string name="storage_backup_history_restore">Ho\'ē\'ē</string>
-    <string name="settings_section_messages">Ngā poroi</string>
+    <string name="settings_section_messages">Te mau aparauraa e te mau poro\'i</string>
     <string name="settings_signature_title">Parau ha\'ati\'ira\'a</string>
     <string name="settings_signature_summary">A tapiri i ta outou rima i roto i te mau SMS e te mau MMS. E vai noa te mau pahonoraa e te mau faaho\'iraa mai.</string>
     <string name="settings_signature_text_title">Te papa\'iraa rima</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Pato i ni\'a i te tahua e toru toti i te poro atau i ni\'a roa e ma\'iti i te \"Faati\'a i te mau faanahoraa taoti\'ahia\"</string>
     <string name="permission_restricted_step_confirm">3. A haapapû na roto i te PIN e aore râ, te hoho\'a rima, a ho\'i e a pato\'i faahou i ni\'a i te \"Allow\".</string>
     <string name="permission_restricted_note">I muri a\'e i te tamataraa matamua no te farii i te reira, e itehia te tuhaa \" A faati\'a i te mau faanahoraa taoti\'ahia \" i roto i teie tahua.</string>
+    <string name="settings_search_hint">Imi i te mau faanahoraa</string>
+    <string name="settings_search_empty">Aita e faanahoraa i itehia</string>
+    <string name="settings_section_rules">Te mau ture e te mau tātari</string>
+    <string name="settings_section_sim">Nga tareta SIM</string>
+    <string name="settings_notifications_off_hint">Aita te mau faaararaa e tomo mai ra—aita e ohipa no te mau hora maniania ore e te mau haamana\'oraa.</string>
+    <string name="settings_app_lock_status_on">I ni\'a · E mea titauhia te PIN no te iriti i te mau poro\'i</string>
+    <string name="settings_app_lock_status_off">Off · E mea titauhia te hoê PIN no te iriti i te mau poro\'i</string>
+    <string name="settings_auto_backup_folder_hint">A maiti na mua i te hoê tauihaa faaho\'i-faahou-raa</string>
+    <string name="settings_licenses_title">Te mau parau faati\'a puna</string>
+    <string name="settings_licenses_summary">Apache 2.0 e te toru o te pŭpŭ</string>
+    <string name="settings_auto_backup_interval_title">Auau faaho\'i-faahou-raa</string>
 </resources>

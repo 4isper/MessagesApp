@@ -115,7 +115,7 @@
     <string name="settings_export_summary">SMS-it aamma MMS-it tamarmik JSON-fil-itut atortumi tassani allattukkit</string>
     <string name="export_success">Avammut tunineqarpoq</string>
     <string name="export_failed">Tunisassiorsinnaanngilaq</string>
-    <string name="settings_section_security">Isumannaallisaaneq</string>
+    <string name="settings_section_security">Isumannaallisaaneq &amp; inuit ataasiakkaat</string>
     <string name="settings_app_lock_title">App-imik lås</string>
     <string name="settings_app_lock_summary">Messages ammarniarlugu PIN-imik piumasaqarpoq</string>
     <string name="settings_secure_window_title">App-inik allanngortitsisumi imarisaannik toqqorsineq</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">“%1$s”-imut oqaatsit nassaarineqanngillat.</string>
     <string name="settings_section_notifications">Nalunaaruteqarneq</string>
     <string name="settings_notifications_title">Nalunaarutiginninnerit isertitat</string>
-    <string name="settings_notifications_summary">SMS-it nutaat pillugit nalunaarutit takutikkit aamma sukkasuumik akissuteqarit</string>
+    <string name="settings_notifications_summary">SMS-it MMS-illu nutaat pillugit nalunaarutit takutikkit aammalu sukkasuumik akissuteqarit</string>
     <string name="settings_notification_channel">Systemimi nalunaarutiginninnermut inissititerneq</string>
     <string name="settings_notification_channel_summary">Nipit, vibration aamma Ajornartorsiuteqanngitsumik</string>
     <string name="settings_section_default_sim">SIM-imik atortoq</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Standardimut nutarterlugu</string>
     <string name="chat_vibration_title">Vibrations</string>
     <string name="chat_sound_custom">Nipit naleqqussagaasut</string>
-    <string name="settings_section_storage">Toqqorsineq</string>
+    <string name="settings_section_storage">Lager &amp; sillimmasiissut</string>
     <string name="settings_retention_title">Paasissutissat pigikkit</string>
     <string name="settings_retention_off">Qaqugumut</string>
     <string name="settings_retention_days">%1$d ullut</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Oqaluttuassartaq auto-sillimmaserneqartoq</string>
     <string name="storage_backup_history_failed">ajutoorpoq</string>
     <string name="storage_backup_history_restore">Pilerseqqippaa</string>
-    <string name="settings_section_messages">Paasissutissat</string>
+    <string name="settings_section_messages">Chat &amp; allakkat</string>
     <string name="settings_signature_title">Atsiorneq</string>
     <string name="settings_signature_summary">SMS-inut aamma MMS-inut allaffissornikkut ilanngukkit. Auto-akissutit aamma nassiussinerit allaffigineqanngillat.</string>
     <string name="settings_signature_text_title">Allaffimmi allaaserisaq</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Qulaani talerperliup tungaani pingasunik punkteqartoq tooruk taavalu ”Inissiissutit killilersugaasut akueriuk” toqqaruk .</string>
     <string name="permission_restricted_step_confirm">3. PIN-imik imaluunniit fingerprint-imik uppernarsaruk, uteqqillutit ”Allow”-imik tooruk</string>
     <string name="permission_restricted_note">”Inissiissutit killilersugaasut akuerikkit” siullerpaamik isertitsisinnaanermik misileraaneq kingorna menu-mi tassani takussaavoq.</string>
+    <string name="settings_search_hint">Ujaasineq inissititernerit</string>
+    <string name="settings_search_empty">Inniminniinerit nassaarineqanngillat</string>
+    <string name="settings_section_rules">Maleruagassat &amp; filterit</string>
+    <string name="settings_section_sim">SIM-kortit</string>
+    <string name="settings_notifications_off_hint">Nalunaarutiginninnerit isertitat qaminneqarput — nalunaaquttap ingerlanerani nipit aamma eqqaamasat sunniuteqanngillat.</string>
+    <string name="settings_app_lock_status_on">On · PIN pisariaqarpoq Allakkat ammarnissaannut</string>
+    <string name="settings_app_lock_status_off">Off · PIN-imik piumasaqarpoq Messages ammarniarlugit</string>
+    <string name="settings_auto_backup_folder_hint">Siullermik backup-mappe toqqaruk</string>
+    <string name="settings_licenses_title">Avammut akuersissutit</string>
+    <string name="settings_licenses_summary">Apache 2.0 aammalu allanut nalunaarutit</string>
+    <string name="settings_auto_backup_interval_title">Sillimmasiisarfimmi frekvensi</string>
 </resources>

@@ -115,7 +115,7 @@
     <string name="settings_export_summary">ဤစက်ပစ္စည်းပေါ်တွင် SMS နှင့် MMS အားလုံးကို JSON ဖိုင်အဖြစ် သိမ်းဆည်းပါ။</string>
     <string name="export_success">တင်ပို့ခဲ့သည်။</string>
     <string name="export_failed">တင်ပို့၍မရပါ။</string>
-    <string name="settings_section_security">လုံခြုံရေး</string>
+    <string name="settings_section_security">လုံခြုံရေးနှင့် လျှို့ဝှက်ရေး</string>
     <string name="settings_app_lock_title">အက်ပ်လော့ခ်</string>
     <string name="settings_app_lock_summary">Messages ကိုဖွင့်ရန် ပင်နံပါတ်တစ်ခု လိုအပ်ပါသည်။</string>
     <string name="settings_secure_window_title">အက်ပ်ပြောင်းကိရိယာတွင် အကြောင်းအရာကို ဝှက်ထားပါ။</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">“%1$s” အတွက် မည်သည့်ဘာသာစကားမှ ရှာမတွေ့ပါ</string>
     <string name="settings_section_notifications">အသိပေးချက်များ</string>
     <string name="settings_notifications_title">အဝင်မက်ဆေ့ဂျ် အသိပေးချက်များ</string>
-    <string name="settings_notifications_summary">အကြောင်းကြားချက်များကို ပြပြီး SMS အသစ်အတွက် အမြန်စာပြန်ပါ။</string>
+    <string name="settings_notifications_summary">SMS နှင့် MMS အသစ်များအတွက် အကြောင်းကြားချက်များကို ပြသပြီး အမြန်ပြန်ကြားပါ။</string>
     <string name="settings_notification_channel">စနစ်သတိပေးချက် ဆက်တင်များ</string>
     <string name="settings_notification_channel_summary">အသံ၊ တုန်ခါမှုနှင့် Do Not Disturb</string>
     <string name="settings_section_default_sim">မူရင်း SIM</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">မူရင်းသို့ ပြန်လည်သတ်မှတ်ပါ။</string>
     <string name="chat_vibration_title">တုန်ခါမှု</string>
     <string name="chat_sound_custom">စိတ်ကြိုက်အသံ</string>
-    <string name="settings_section_storage">သိုလှောင်မှု</string>
+    <string name="settings_section_storage">သိုလှောင်မှုနှင့် အရန်သိမ်းခြင်း။</string>
     <string name="settings_retention_title">မက်ဆေ့ချ်များကို သိမ်းဆည်းပါ။</string>
     <string name="settings_retention_off">ထာဝရ</string>
     <string name="settings_retention_days">%1$d ရက်</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">အလိုအလျောက် အရန်သိမ်းခြင်းမှတ်တမ်း</string>
     <string name="storage_backup_history_failed">မအောင်မြင်</string>
     <string name="storage_backup_history_restore">ပြန်ယူပါ။</string>
-    <string name="settings_section_messages">စာတို</string>
+    <string name="settings_section_messages">ချတ်များနှင့် မက်ဆေ့ချ်များ</string>
     <string name="settings_signature_title">လက်မှတ်</string>
     <string name="settings_signature_summary">အထွက် SMS နှင့် MMS သို့ သင့်လက်မှတ်ကို ထည့်ပါ။ အလိုအလျောက် ပြန်စာများနှင့် ပြန်လည်ပေးပို့မှုများသည် လက်မှတ်မထိုးဘဲ ရှိနေသည်။</string>
     <string name="settings_signature_text_title">လက်မှတ်စာသား</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. ညာဘက်အပေါ်ထောင့်ရှိ အစက်သုံးစက် မီနူးကို နှိပ်ပြီး “ကန့်သတ်ဆက်တင်များကို ခွင့်ပြုပါ” ကို ရွေးချယ်ပါ။</string>
     <string name="permission_restricted_step_confirm">3. PIN သို့မဟုတ် လက်ဗွေဖြင့် အတည်ပြုပါ၊ ပြန်သွားပြီး “ခွင့်ပြုပါ” ကို ထပ်မံနှိပ်ပါ။</string>
     <string name="permission_restricted_note">ဝင်ရောက်ခွင့်ပြုရန် ပထမဆုံးကြိုးစားပြီးနောက် “ကန့်သတ်ဆက်တင်များကို ခွင့်ပြုပါ” ဟူသောအရာကို ဤမီနူးတွင် ပေါ်လာသည်။</string>
+    <string name="settings_search_hint">ဆက်တင်များကို ရှာဖွေပါ။</string>
+    <string name="settings_search_empty">ဆက်တင်များမတွေ့ပါ။</string>
+    <string name="settings_section_rules">စည်းကမ်းများနှင့် စစ်ထုတ်မှုများ</string>
+    <string name="settings_section_sim">ဆင်းမ်ကတ်များ</string>
+    <string name="settings_notifications_off_hint">အဝင်သတိပေးချက်များ ပိတ်ထားသည် — တိတ်ဆိတ်သောအချိန်များနှင့် သတိပေးချက်များ အကျိုးသက်ရောက်မှုမရှိပါ။</string>
+    <string name="settings_app_lock_status_on">ဖွင့်ထားရန် · Messages ကိုဖွင့်ရန် PIN လိုအပ်သည်။</string>
+    <string name="settings_app_lock_status_off">ပိတ်ထားသည် · မက်ဆေ့ဂျ်များကိုဖွင့်ရန် ပင်နံပါတ်တစ်ခု လိုအပ်သည်။</string>
+    <string name="settings_auto_backup_folder_hint">အရန်ဖိုင်တွဲကို ဦးစွာရွေးချယ်ပါ။</string>
+    <string name="settings_licenses_title">Open Source လိုင်စင်များ</string>
+    <string name="settings_licenses_summary">Apache 2.0 နှင့် ပြင်ပမှ သတိပေးချက်များ</string>
+    <string name="settings_auto_backup_interval_title">Backup အကြိမ်ရေ</string>
 </resources>

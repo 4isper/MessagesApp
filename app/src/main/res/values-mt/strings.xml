@@ -219,7 +219,7 @@
     <string name="language_search_empty">Ma nstabet l-ebda lingwa għal “%1$s”</string>
     <string name="settings_section_notifications">Notifiki</string>
     <string name="settings_notifications_title">Notifiki ta\' messaġġi deħlin</string>
-    <string name="settings_notifications_summary">Uri notifiki u tweġiba mgħaġġla għal SMS ġdid</string>
+    <string name="settings_notifications_summary">Uri notifiki u tweġiba mgħaġġla għal SMS u MMS ġodda</string>
     <string name="settings_notification_channel">Is-settings tan-notifika tas-sistema</string>
     <string name="settings_notification_channel_summary">Ħoss, vibrazzjoni u Tfixkilx</string>
     <string name="settings_section_default_sim">SIM default</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Irrisettja għal default</string>
     <string name="chat_vibration_title">Vibrazzjoni</string>
     <string name="chat_sound_custom">Ħoss tad-dwana</string>
-    <string name="settings_section_storage">Ħażna</string>
+    <string name="settings_section_storage">Ħażna u backup</string>
     <string name="settings_retention_title">Żomm il-messaġġi</string>
     <string name="settings_retention_off">Għal dejjem</string>
     <string name="settings_retention_days">%1$d jum</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Storja ta\' backup awtomatiku</string>
     <string name="storage_backup_history_failed">fallew</string>
     <string name="storage_backup_history_restore">Irrestawra</string>
-    <string name="settings_section_messages">Messaġġi</string>
+    <string name="settings_section_messages">Chats u messaġġi</string>
     <string name="settings_signature_title">Firma</string>
     <string name="settings_signature_summary">Żid il-firma tiegħek ma\' SMS u MMS ħerġin. It-tweġibiet awtomatiċi u l-bdil mill-ġdid jibqgħu mhux iffirmati.</string>
     <string name="settings_signature_text_title">Test tal-firma</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Tektek il-menu bi tliet tikek fir-rokna ta\' fuq tal-lemin u agħżel \"Ħalli settings ristretti\"</string>
     <string name="permission_restricted_step_confirm">3. Ikkonferma bil-PIN jew il-marki tas-swaba\', mur lura u tektek \"Ħalli\" mill-ġdid</string>
     <string name="permission_restricted_note">L-oġġett \"Ippermetti settings ristretti\" tidher f\'dan il-menu wara l-ewwel tentattiv biex tippermetti l-aċċess.</string>
+    <string name="settings_search_hint">Fittex settings</string>
+    <string name="settings_search_empty">Ma nstab l-ebda setting</string>
+    <string name="settings_section_rules">Regoli u filtri</string>
+    <string name="settings_section_sim">SIM cards</string>
+    <string name="settings_notifications_off_hint">Notifiki deħlin huma mitfija — sigħat kwieti u tfakkiriet m\'għandhom l-ebda effett.</string>
+    <string name="settings_app_lock_status_on">Fuq · PIN meħtieġ biex tiftaħ Messaġġi</string>
+    <string name="settings_app_lock_status_off">Mitfi · jeħtieġ PIN biex tiftaħ Messaġġi</string>
+    <string name="settings_auto_backup_folder_hint">Agħżel folder backup l-ewwel</string>
+    <string name="settings_licenses_title">Liċenzji ta\' sors miftuħ</string>
+    <string name="settings_licenses_summary">Apache 2.0 u avviżi ta\' partijiet terzi</string>
+    <string name="settings_auto_backup_interval_title">Frekwenza tal-backup</string>
 </resources>

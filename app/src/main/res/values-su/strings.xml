@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Simpen sadaya SMS sareng MMS salaku file JSON dina alat ieu</string>
     <string name="export_success">Diékspor</string>
     <string name="export_failed">Teu bisa ngekspor</string>
-    <string name="settings_section_security">Kaamanan</string>
+    <string name="settings_section_security">Kaamanan &amp; privasi</string>
     <string name="settings_app_lock_title">Konci aplikasi</string>
     <string name="settings_app_lock_summary">Merlukeun PIN pikeun muka Messages</string>
     <string name="settings_secure_window_title">Sumputkeun eusi dina switcher aplikasi</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Teu kapanggih basa pikeun \"%1$s\"</string>
     <string name="settings_section_notifications">Bewara</string>
     <string name="settings_notifications_title">Bewara talatah asup</string>
-    <string name="settings_notifications_summary">Tampilkeun bewara sareng balesan gancang kanggo SMS énggal</string>
+    <string name="settings_notifications_summary">Tampilkeun bewara sareng balesan gancang kanggo SMS sareng MMS énggal</string>
     <string name="settings_notification_channel">Setélan béwara sistem</string>
     <string name="settings_notification_channel_summary">Sora, geter jeung Ulah Ganggu</string>
     <string name="settings_section_default_sim">SIM standar</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Reset ka standar</string>
     <string name="chat_vibration_title">Geter</string>
     <string name="chat_sound_custom">sora custom</string>
-    <string name="settings_section_storage">Panyimpenan</string>
+    <string name="settings_section_storage">Panyimpenan &amp; cadangan</string>
     <string name="settings_retention_title">Tetep pesen</string>
     <string name="settings_retention_off">Salawasna</string>
     <string name="settings_retention_days">%1$d poé</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Sajarah cadangan otomatis</string>
     <string name="storage_backup_history_failed">gagal</string>
     <string name="storage_backup_history_restore">Mulangkeun</string>
-    <string name="settings_section_messages">Talatah</string>
+    <string name="settings_section_messages">Obrolan &amp; pesen</string>
     <string name="settings_signature_title">Tanda tangan</string>
     <string name="settings_signature_summary">Tambahkeun tanda tangan anjeun ka SMS sareng MMS kaluar. Balesan otomatis sareng kiriman deui tetep teu ditandatanganan.</string>
     <string name="settings_signature_text_title">Téks tanda tangan</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Ketok menu tilu titik di pojok katuhu luhur tur pilih \"Ngidinan setélan diwatesan\"</string>
     <string name="permission_restricted_step_confirm">3. Konfirmasi ku PIN atawa sidik, balik sarta ketok \"Ngidinan\" deui</string>
     <string name="permission_restricted_note">Item \"Ngidinan setelan diwatesan\" nembongan dina ménu ieu sanggeus usaha munggaran pikeun ngidinan aksés.</string>
+    <string name="settings_search_hint">Setélan pilarian</string>
+    <string name="settings_search_empty">Taya setélan kapanggih</string>
+    <string name="settings_section_rules">Aturan &amp; saringan</string>
+    <string name="settings_section_sim">kartu SIM</string>
+    <string name="settings_notifications_off_hint">Bewara asup pareum - jam sepi sareng panginget teu aya pangaruhna.</string>
+    <string name="settings_app_lock_status_on">Hurung · PIN diperlukeun pikeun muka Talatah</string>
+    <string name="settings_app_lock_status_off">Pareum · merlukeun PIN pikeun muka Talatah</string>
+    <string name="settings_auto_backup_folder_hint">Pilih polder cadangan heula</string>
+    <string name="settings_licenses_title">Lisensi open source</string>
+    <string name="settings_licenses_summary">Apache 2.0 sareng bewara pihak katilu</string>
+    <string name="settings_auto_backup_interval_title">Frékuénsi cadangan</string>
 </resources>

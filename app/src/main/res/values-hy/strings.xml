@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Պահպանեք բոլոր SMS-ները և MMS-երը որպես JSON ֆայլ այս սարքում</string>
     <string name="export_success">Արտահանված</string>
     <string name="export_failed">Չհաջողվեց արտահանել</string>
-    <string name="settings_section_security">Անվտանգություն</string>
+    <string name="settings_section_security">Անվտանգություն և գաղտնիություն</string>
     <string name="settings_app_lock_title">Հավելվածի կողպեք</string>
     <string name="settings_app_lock_summary">Messages-ը բացելու համար պահանջվում է PIN</string>
     <string name="settings_secure_window_title">Թաքցնել բովանդակությունը հավելվածների փոխարկիչում</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">«%1$s»-ի համար լեզու չի գտնվել</string>
     <string name="settings_section_notifications">Ծանուցումներ</string>
     <string name="settings_notifications_title">Մուտքային հաղորդագրությունների ծանուցումներ</string>
-    <string name="settings_notifications_summary">Ցույց տալ ծանուցումները և արագ պատասխանել նոր SMS-ի համար</string>
+    <string name="settings_notifications_summary">Ցույց տալ ծանուցումները և արագ պատասխանել նոր SMS-ի և MMS-ի համար</string>
     <string name="settings_notification_channel">Համակարգի ծանուցման կարգավորումներ</string>
     <string name="settings_notification_channel_summary">Ձայն, թրթռում և «Չանհանգստացնել»:</string>
     <string name="settings_section_default_sim">Կանխադրված SIM</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Վերականգնել լռելյայն</string>
     <string name="chat_vibration_title">Վիբրացիա</string>
     <string name="chat_sound_custom">Պատվերով ձայն</string>
-    <string name="settings_section_storage">Պահպանում</string>
+    <string name="settings_section_storage">Պահպանում և կրկնօրինակում</string>
     <string name="settings_retention_title">Պահպանեք հաղորդագրությունները</string>
     <string name="settings_retention_off">Ընդմիշտ</string>
     <string name="settings_retention_days">%1$d օր</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Ավտոմատ կրկնօրինակման պատմություն</string>
     <string name="storage_backup_history_failed">ձախողվեց</string>
     <string name="storage_backup_history_restore">Վերականգնել</string>
-    <string name="settings_section_messages">Հաղորդագրություններ</string>
+    <string name="settings_section_messages">Զրույցներ և հաղորդագրություններ</string>
     <string name="settings_signature_title">Ստորագրություն</string>
     <string name="settings_signature_summary">Ավելացրեք ձեր ստորագրությունը ելքային SMS-ին և MMS-ին: Ավտոմատ պատասխանները և նորից ուղարկումները մնում են անստորագիր:</string>
     <string name="settings_signature_text_title">Ստորագրության տեքստ</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Կտտացրեք վերևի աջ անկյունում գտնվող երեք կետանոց ընտրացանկին և ընտրեք «Թույլատրել սահմանափակ կարգավորումները»</string>
     <string name="permission_restricted_step_confirm">3. Հաստատեք PIN-ով կամ մատնահետքով, վերադարձեք և կրկին հպեք «Թույլատրել»:</string>
     <string name="permission_restricted_note">«Թույլատրել սահմանափակ կարգավորումները» տարրը հայտնվում է այս ընտրացանկում մուտքը թույլատրելու առաջին փորձից հետո:</string>
+    <string name="settings_search_hint">Որոնման կարգավորումներ</string>
+    <string name="settings_search_empty">Պարամետրեր չեն գտնվել</string>
+    <string name="settings_section_rules">Կանոններ և զտիչներ</string>
+    <string name="settings_section_sim">SIM քարտեր</string>
+    <string name="settings_notifications_off_hint">Մուտքային ծանուցումներն անջատված են. հանգիստ ժամերն ու հիշեցումները ազդեցություն չունեն:</string>
+    <string name="settings_app_lock_status_on">Միացված է · Messages-ը բացելու համար անհրաժեշտ է PIN</string>
+    <string name="settings_app_lock_status_off">Անջատված է · Messages-ը բացելու համար անհրաժեշտ է PIN</string>
+    <string name="settings_auto_backup_folder_hint">Նախ ընտրեք պահուստային թղթապանակ</string>
+    <string name="settings_licenses_title">Բաց կոդով լիցենզիաներ</string>
+    <string name="settings_licenses_summary">Apache 2.0 և երրորդ կողմի ծանուցումներ</string>
+    <string name="settings_auto_backup_interval_title">Կրկնօրինակման հաճախականությունը</string>
 </resources>

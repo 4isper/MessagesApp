@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Taqi SMS ukat MMS ukanak mä JSON archiwjamaw aka dispositivo ukan imañama</string>
     <string name="export_success">Ukax yaqha markanakar apayatawa</string>
     <string name="export_failed">Janiw exportación lurañjamäkänti</string>
-    <string name="settings_section_security">Jark\'aqawi</string>
+    <string name="settings_section_security">Seguridad &amp; privacidad uka tuqita</string>
     <string name="settings_app_lock_title">App ukax mä bloqueo ukhamawa</string>
     <string name="settings_app_lock_summary">Yatiyawinak jist’arañatakix PIN ukax wakisiwa</string>
     <string name="settings_secure_window_title">Contenido ukax app switcher ukan imantatawa</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">“%1$s” ukatakix janiw kuna arunakas jikxataskiti.</string>
     <string name="settings_section_notifications">Yatiyawinaka</string>
     <string name="settings_notifications_title">Yatiyawinak mantanir yatiyawinaka</string>
-    <string name="settings_notifications_summary">Yatiyawinak uñacht’ayaña ukat machaq SMS ukar jank’ak jaysaña</string>
+    <string name="settings_notifications_summary">Yatiyawinak uñacht’ayaña ukat machaq SMS ukat MMS ukanakatak jank’ak jaysaña</string>
     <string name="settings_notification_channel">Sistema de notificación ukaxa utt’ayatawa</string>
     <string name="settings_notification_channel_summary">Sonido, vibración ukat Jan ch’axwaña</string>
     <string name="settings_section_default_sim">SIM ukax mä default ukhamawa</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Ukhamarusa, ukaxa mä juk’a pachanakwa lurasi</string>
     <string name="chat_vibration_title">Vibración ukaxa wali ch’amawa</string>
     <string name="chat_sound_custom">Ukax mä juk’a pachanakanwa</string>
-    <string name="settings_section_storage">Imata</string>
+    <string name="settings_section_storage">Almacenamiento &amp; copia de seguridad ukanak luraña</string>
     <string name="settings_retention_title">Yatiyäwinak imañamawa</string>
     <string name="settings_retention_off">Wiñayataki</string>
     <string name="settings_retention_days">%1$d urunaka</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Kimsa chimpunaka menú ukarux ch’iqa alaya tuqiru ch’iqt’aña ukatxa “Permitir configuración restringida” ukxa ajlliñawa.</string>
     <string name="permission_restricted_step_confirm">3. PIN jan ukaxa huella digital ukampiwa chiqañchaña, qhipäxaru kutt’aña ukatxa “Permitir” ukxa mayampi ch’iqt’aña</string>
     <string name="permission_restricted_note">Aka menú ukanxa Permitir configuración restringida ukaxa uñstiwa nayrïri yant’awi tukuyatatxa.</string>
+    <string name="settings_search_hint">Uñakipt’añataki wakicht’awinaka</string>
+    <string name="settings_search_empty">Janiw kuna configuración ukanakas jikxataskiti</string>
+    <string name="settings_section_rules">Kamachinaka &amp; filtros ukanaka</string>
+    <string name="settings_section_sim">SIM tarjetanaka</string>
+    <string name="settings_notifications_off_hint">Yatiyawinak mantanir ukanakax jist’antatawa — amukt’at pachanaka ukat amtawinakax janiw kuna efectos ukanipkiti.</string>
+    <string name="settings_app_lock_status_on">On · PIN ukax wakisiwa Yatiyawinak jist’arañataki</string>
+    <string name="settings_app_lock_status_off">Off · Mensajes jist’arañatakix PIN ukax wakisiwa</string>
+    <string name="settings_auto_backup_folder_hint">Nayraqatax mä carpeta de respaldo ajlliñamawa</string>
+    <string name="settings_licenses_title">Jist’arat qillqat licencias ukanaka</string>
+    <string name="settings_licenses_summary">Apache 2.0 ukat kimsïr jaqinakan yatiyawinakapa</string>
+    <string name="settings_auto_backup_interval_title">Frecuencia de respaldo ukaxa mä juk’a pachanakwa lurasi</string>
 </resources>

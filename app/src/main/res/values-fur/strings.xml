@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Salvâ ducj i SMS e i MMS come file JSON su chest dispositîf</string>
     <string name="export_success">Esportât</string>
     <string name="export_failed">Nol è stât podût esportâ</string>
-    <string name="settings_section_security">Sigurece</string>
+    <string name="settings_section_security">Sicurece e riservatece</string>
     <string name="settings_app_lock_title">Blocament de aplicazion</string>
     <string name="settings_app_lock_summary">Bisugne di un PIN par vierzi i Messaçs</string>
     <string name="settings_secure_window_title">Scuindi contignûts intal comutadôr di aplicazions</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Nissune lenghe cjatade par “%1$s”</string>
     <string name="settings_section_notifications">Notificazions</string>
     <string name="settings_notifications_title">Notificazions di messaçs in jentrade</string>
-    <string name="settings_notifications_summary">Mostra notificazions e rispueste svelte ai gnûfs SMS</string>
+    <string name="settings_notifications_summary">Mostrâ notificazions e rispuindi svelt ai gnûfs SMS e MMS</string>
     <string name="settings_notification_channel">Impostazions di notificazion dal sisteme</string>
     <string name="settings_notification_channel_summary">Sun, vibrazion e No disturbâ</string>
     <string name="settings_section_default_sim">SIM predefinît</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Azerâ al predefinît</string>
     <string name="chat_vibration_title">Vibrazion</string>
     <string name="chat_sound_custom">Sun personalizât</string>
-    <string name="settings_section_storage">Memorie</string>
+    <string name="settings_section_storage">Archiviazion e backup</string>
     <string name="settings_retention_title">Mantignî i messaçs</string>
     <string name="settings_retention_off">Simpri</string>
     <string name="settings_retention_days">%1$d dîs</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Storie dal backup automatic</string>
     <string name="storage_backup_history_failed">falît</string>
     <string name="storage_backup_history_restore">Ripristinâ</string>
-    <string name="settings_section_messages">Messaçs</string>
+    <string name="settings_section_messages">Cjacaris e messaçs</string>
     <string name="settings_signature_title">Firme</string>
     <string name="settings_signature_summary">Azontâ la tô firma ai SMS e ai MMS in jesside. Lis rispuestis automatichis e i riinviâts a restin cence firma.</string>
     <string name="settings_signature_text_title">Test de firma</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Tocjâ il menût a trê ponts tal cjanton adalt a diestre e sielzi “Permeti impostazions limitadis”</string>
     <string name="permission_restricted_step_confirm">3. Confermâ cul PIN o cul impront digjitâl, tornâ indaûr e tocjâ di gnûf “Permeti”</string>
     <string name="permission_restricted_note">La votazion “Permeti impostazions limitadis” e compâr in chest menût dopo dal prin tentatîf di permeti l’acès.</string>
+    <string name="settings_search_hint">Impostazions di ricercje</string>
+    <string name="settings_search_empty">Nissune impostazion cjatade</string>
+    <string name="settings_section_rules">Regulis e filtris</string>
+    <string name="settings_section_sim">Schedis SIM</string>
+    <string name="settings_notifications_off_hint">Lis notificazions che a vegnin a son spentis - lis oris trancuilis e i ricuards a no àn nissun efiet.</string>
+    <string name="settings_app_lock_status_on">On · PIN necessari par vierzi Messaçs</string>
+    <string name="settings_app_lock_status_off">Off · al covente un PIN par vierzi Messaçs</string>
+    <string name="settings_auto_backup_folder_hint">Sielzi prime une cjarte di backup</string>
+    <string name="settings_licenses_title">Licencis di codiç viert</string>
+    <string name="settings_licenses_summary">Apache 2.0 e avîs di tierce part</string>
+    <string name="settings_auto_backup_interval_title">Frecuence di backup</string>
 </resources>

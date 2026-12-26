@@ -115,7 +115,7 @@
     <string name="settings_export_summary">همه پیامک ها و فراپیام ها را به عنوان یک فایل JSON در این دستگاه ذخیره کنید</string>
     <string name="export_success">صادر شد</string>
     <string name="export_failed">صادر نشد</string>
-    <string name="settings_section_security">امنیت</string>
+    <string name="settings_section_security">امنیت و حریم خصوصی</string>
     <string name="settings_app_lock_title">قفل برنامه</string>
     <string name="settings_app_lock_summary">برای باز کردن پیام‌ها به پین ​​نیاز دارید</string>
     <string name="settings_secure_window_title">مخفی کردن محتوا در تغییر دهنده برنامه</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">هیچ زبانی برای «%1$s» یافت نشد</string>
     <string name="settings_section_notifications">اطلاعیه ها</string>
     <string name="settings_notifications_title">اعلان پیام های دریافتی</string>
-    <string name="settings_notifications_summary">نمایش اعلان ها و پاسخ سریع برای پیامک های جدید</string>
+    <string name="settings_notifications_summary">نمایش اعلان ها و پاسخ سریع برای پیامک و MMS جدید</string>
     <string name="settings_notification_channel">تنظیمات اعلان سیستم</string>
     <string name="settings_notification_channel_summary">صدا، لرزش و مزاحم نشوید</string>
     <string name="settings_section_default_sim">سیم کارت پیش فرض</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">به حالت پیش فرض بازنشانی کنید</string>
     <string name="chat_vibration_title">لرزش</string>
     <string name="chat_sound_custom">صدای سفارشی</string>
-    <string name="settings_section_storage">ذخیره سازی</string>
+    <string name="settings_section_storage">ذخیره سازی و پشتیبان گیری</string>
     <string name="settings_retention_title">پیام ها را نگه دارید</string>
     <string name="settings_retention_off">برای همیشه</string>
     <string name="settings_retention_days">%1$d روز</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">سابقه پشتیبان گیری خودکار</string>
     <string name="storage_backup_history_failed">شکست خورد</string>
     <string name="storage_backup_history_restore">بازیابی کنید</string>
-    <string name="settings_section_messages">پیام ها</string>
+    <string name="settings_section_messages">چت و پیام</string>
     <string name="settings_signature_title">امضا</string>
     <string name="settings_signature_summary">امضای خود را به SMS و MMS خروجی اضافه کنید. پاسخ‌های خودکار و ارسال‌های مجدد بدون امضا می‌مانند.</string>
     <string name="settings_signature_text_title">متن امضا</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. روی منوی سه نقطه در گوشه سمت راست بالا ضربه بزنید و \"Allow limited settings\" را انتخاب کنید.</string>
     <string name="permission_restricted_step_confirm">3. با پین یا اثر انگشت تأیید کنید، به عقب برگردید و دوباره روی «Allow» ضربه بزنید</string>
     <string name="permission_restricted_note">مورد \"مجاز تنظیمات محدود\" در این منو پس از اولین تلاش برای اجازه دسترسی ظاهر می شود.</string>
+    <string name="settings_search_hint">تنظیمات جستجو</string>
+    <string name="settings_search_empty">تنظیماتی پیدا نشد</string>
+    <string name="settings_section_rules">قوانین و فیلترها</string>
+    <string name="settings_section_sim">سیم کارت ها</string>
+    <string name="settings_notifications_off_hint">اعلان‌های دریافتی خاموش هستند - ساعت‌های بی‌صدا و یادآوری‌ها تاثیری ندارند.</string>
+    <string name="settings_app_lock_status_on">روشن · برای باز کردن پیام‌ها به پین ​​نیاز است</string>
+    <string name="settings_app_lock_status_off">خاموش · برای باز کردن پیام‌ها به پین ​​نیاز دارید</string>
+    <string name="settings_auto_backup_folder_hint">ابتدا یک پوشه پشتیبان انتخاب کنید</string>
+    <string name="settings_licenses_title">مجوزهای منبع باز</string>
+    <string name="settings_licenses_summary">آپاچی 2.0 و اطلاعیه های شخص ثالث</string>
+    <string name="settings_auto_backup_interval_title">فرکانس پشتیبان گیری</string>
 </resources>

@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Gwok SMS man MMS zo calu JSON file iwi jam tic eni</string>
     <string name="export_success">Jucwalo woko</string>
     <string name="export_failed">Copu ngo cwalo woko</string>
-    <string name="settings_section_security">Jakur</string>
+    <string name="settings_section_security">Gwok man bedo giri</string>
     <string name="settings_app_lock_title">Ceng pa app</string>
     <string name="settings_app_lock_summary">Mitu PIN pi yabo waraga</string>
     <string name="settings_secure_window_title">Kan lembe i app switcher</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Dho moko ope pi \"%1$s\"</string>
     <string name="settings_section_notifications">Nyuthu lembe</string>
     <string name="settings_notifications_title">Lembe ma bino</string>
-    <string name="settings_notifications_summary">Nyuth lwongo man dwokowang pio pio pi SMS manyen</string>
+    <string name="settings_notifications_summary">Nyuth lwongo man dwokowang pio pio pi SMS man MMS manyen</string>
     <string name="settings_notification_channel">Kite mi poyo wic pa jam tic</string>
     <string name="settings_notification_channel_summary">Dwol, yeng yeng man kud nyayu lworo</string>
     <string name="settings_section_default_sim">SIM macon</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Dwok piny macon</string>
     <string name="chat_vibration_title">Yeng yeng</string>
     <string name="chat_sound_custom">Dwol ma juyike</string>
-    <string name="settings_section_storage">Gwoko</string>
+    <string name="settings_section_storage">Gwok man gwoko piny</string>
     <string name="settings_retention_title">Keth lembe</string>
     <string name="settings_retention_off">Rundi ku rundi</string>
     <string name="settings_retention_days">%1$d nindu</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Gwoko lembe mukadho</string>
     <string name="storage_backup_history_failed">opodho</string>
     <string name="storage_backup_history_restore">Dwog cen</string>
-    <string name="settings_section_messages">Lembe</string>
+    <string name="settings_section_messages">Wec &amp; wec</string>
     <string name="settings_signature_title">Keth cingi</string>
     <string name="settings_signature_summary">Med cingi i SMS man MMS ma cwalo. Dwoko wang lembe man cwalo kendo bedo ma jukwanu ngo.</string>
     <string name="settings_signature_text_title">Lembe ma jukiewo ku cing</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Di wi menu ma tye ku dot adek in kore ma malu man iyer \"Yer lembe ma juketho\"</string>
     <string name="permission_restricted_step_confirm">3. Yik ku PIN nyo lanyuth pa cing, dok cen man igud \"Yer\" kendu</string>
     <string name="permission_restricted_note">Lembe ma jukiewo ni \"Yer lembe ma juketho\" nyutre i menu eni ingey temo mir acel mi yio twero.</string>
+    <string name="settings_search_hint">Yeny kabedo</string>
+    <string name="settings_search_empty">Lembe moko mbe ma junwango</string>
+    <string name="settings_section_rules">Cik &amp; filter</string>
+    <string name="settings_section_sim">SIM cards</string>
+    <string name="settings_notifications_off_hint">Lembe ma bino utimbre ngo — sawa ma ling man poyo wic epe ku tic moku cii.</string>
+    <string name="settings_app_lock_status_on">On · PIN mitere pi yabo waraga</string>
+    <string name="settings_app_lock_status_off">Off · mitu PIN mi yabu waraga</string>
+    <string name="settings_auto_backup_folder_hint">Yer kabedo peri mi gwoko piny ma kwong</string>
+    <string name="settings_licenses_title">Open source licenses</string>
+    <string name="settings_licenses_summary">Apache 2.0 man lembe pa dhanu mange</string>
+    <string name="settings_auto_backup_interval_title">Frequency mi gwoko</string>
 </resources>

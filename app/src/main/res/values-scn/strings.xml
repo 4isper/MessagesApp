@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Sarba tutti li SMS e li MMS comu nu file JSON supra stu dispusitivu</string>
     <string name="export_success">Esportatu</string>
     <string name="export_failed">Nun potti espurtari</string>
-    <string name="settings_section_security">Sicurizza</string>
+    <string name="settings_section_security">Sicurizza e privacy</string>
     <string name="settings_app_lock_title">Bloccu di l\'app</string>
     <string name="settings_app_lock_summary">Richiedi nu PIN pi apriri li messaggi</string>
     <string name="settings_secure_window_title">Nascondi lu cuntinutu nnô canciaturi di l\'app</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Nun s\'attruvaru lingui pi \"%1$s\"</string>
     <string name="settings_section_notifications">Nutificazzioni</string>
     <string name="settings_notifications_title">Nutificazzioni di messaggi \'n arrivu</string>
-    <string name="settings_notifications_summary">Mustra li nutificazzioni e rispunni lestu ê novi SMS</string>
+    <string name="settings_notifications_summary">Mustra li nutificazzioni e risposta lesta pi novi SMS e MMS</string>
     <string name="settings_notification_channel">Paràmitri di nutificazzioni dû sistema</string>
     <string name="settings_notification_channel_summary">Sonu, vibrazzioni e Nun disturbari</string>
     <string name="settings_section_default_sim">SIM di basi</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Ripristina ô difault</string>
     <string name="chat_vibration_title">Vibrazzioni</string>
     <string name="chat_sound_custom">Sonu pirsunalizzatu</string>
-    <string name="settings_section_storage">Dipòsitu</string>
+    <string name="settings_section_storage">Archiviazzioni e backup</string>
     <string name="settings_retention_title">Sarvari li messaggi</string>
     <string name="settings_retention_off">Pi sempri</string>
     <string name="settings_retention_days">%1$d days</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Cronuluggìa dû backup autumàticu</string>
     <string name="storage_backup_history_failed">fallitu</string>
     <string name="storage_backup_history_restore">Abbissari</string>
-    <string name="settings_section_messages">Messaggi</string>
+    <string name="settings_section_messages">Chat e messaggi</string>
     <string name="settings_signature_title">Firma</string>
     <string name="settings_signature_summary">Aggiungi la tò firmata ê SMS e ê MMS uscenti. Li risposti autumàtichi e li rimannati arrestanu senza firma.</string>
     <string name="settings_signature_text_title">Testu dâ firma</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Tocca lu menù a tri punti nnô cantu supra a manu dritta e scegghi “Cunsenti li paràmitri ristritti”</string>
     <string name="permission_restricted_step_confirm">3. Cunfirmari cû PIN o l\'impronta digitali, turna e tocca n\'autra vota \"Cunsenti\"</string>
     <string name="permission_restricted_note">L\'uggettu \"Cunsenti paràmitri ristritti\" cumpari nna stu menù doppu lu primu tintativu di cunsentiri l\'accessu.</string>
+    <string name="settings_search_hint">Paràmitri di ricerca</string>
+    <string name="settings_search_empty">Nun s\'attruvaru paràmitri</string>
+    <string name="settings_section_rules">Règuli e filtri</string>
+    <string name="settings_section_sim">Schedi SIM</string>
+    <string name="settings_notifications_off_hint">Li nutificazzioni arrivanti sunu disattivati ​​- l\'uri tranquilli e li ricurdaturi nun hannu nuḍḍu effettu.</string>
+    <string name="settings_app_lock_status_on">Accesu · PIN nicissariu pi apriri li messaggi</string>
+    <string name="settings_app_lock_status_off">Off · richiedi nu PIN pi apriri li messaggi</string>
+    <string name="settings_auto_backup_folder_hint">Scegghi prima na cartella di backup</string>
+    <string name="settings_licenses_title">Licenza open source</string>
+    <string name="settings_licenses_summary">Apache 2.0 e avvisi di terzi parti</string>
+    <string name="settings_auto_backup_interval_title">Friquenza di backup</string>
 </resources>

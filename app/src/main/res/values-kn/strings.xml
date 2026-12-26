@@ -115,7 +115,7 @@
     <string name="settings_export_summary">ಈ ಸಾಧನದಲ್ಲಿ ಎಲ್ಲಾ SMS ಮತ್ತು MMS ಅನ್ನು JSON ಫೈಲ್ ಆಗಿ ಉಳಿಸಿ</string>
     <string name="export_success">ರಫ್ತು ಮಾಡಲಾಗಿದೆ</string>
     <string name="export_failed">ರಫ್ತು ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</string>
-    <string name="settings_section_security">ಭದ್ರತೆ</string>
+    <string name="settings_section_security">ಭದ್ರತೆ ಮತ್ತು ಗೌಪ್ಯತೆ</string>
     <string name="settings_app_lock_title">ಅಪ್ಲಿಕೇಶನ್ ಲಾಕ್</string>
     <string name="settings_app_lock_summary">ಸಂದೇಶಗಳನ್ನು ತೆರೆಯಲು ಪಿನ್ ಅಗತ್ಯವಿದೆ</string>
     <string name="settings_secure_window_title">ಅಪ್ಲಿಕೇಶನ್ ಸ್ವಿಚರ್‌ನಲ್ಲಿ ವಿಷಯವನ್ನು ಮರೆಮಾಡಿ</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">\"%1$s\" ಗೆ ಯಾವುದೇ ಭಾಷೆಗಳು ಕಂಡುಬಂದಿಲ್ಲ</string>
     <string name="settings_section_notifications">ಅಧಿಸೂಚನೆಗಳು</string>
     <string name="settings_notifications_title">ಒಳಬರುವ ಸಂದೇಶ ಅಧಿಸೂಚನೆಗಳು</string>
-    <string name="settings_notifications_summary">ಹೊಸ SMS ಗಾಗಿ ಅಧಿಸೂಚನೆಗಳು ಮತ್ತು ತ್ವರಿತ ಪ್ರತ್ಯುತ್ತರವನ್ನು ತೋರಿಸಿ</string>
+    <string name="settings_notifications_summary">ಹೊಸ SMS ಮತ್ತು MMS ಗಾಗಿ ಅಧಿಸೂಚನೆಗಳು ಮತ್ತು ತ್ವರಿತ ಪ್ರತ್ಯುತ್ತರವನ್ನು ತೋರಿಸಿ</string>
     <string name="settings_notification_channel">ಸಿಸ್ಟಂ ಅಧಿಸೂಚನೆ ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
     <string name="settings_notification_channel_summary">ಧ್ವನಿ, ಕಂಪನ ಮತ್ತು ಅಡಚಣೆ ಮಾಡಬೇಡಿ</string>
     <string name="settings_section_default_sim">ಡೀಫಾಲ್ಟ್ ಸಿಮ್</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">ಡೀಫಾಲ್ಟ್‌ಗೆ ಮರುಹೊಂದಿಸಿ</string>
     <string name="chat_vibration_title">ಕಂಪನ</string>
     <string name="chat_sound_custom">ಕಸ್ಟಮ್ ಧ್ವನಿ</string>
-    <string name="settings_section_storage">ಸಂಗ್ರಹಣೆ</string>
+    <string name="settings_section_storage">ಸಂಗ್ರಹಣೆ ಮತ್ತು ಬ್ಯಾಕಪ್</string>
     <string name="settings_retention_title">ಸಂದೇಶಗಳನ್ನು ಇರಿಸಿಕೊಳ್ಳಿ</string>
     <string name="settings_retention_off">ಎಂದೆಂದಿಗೂ</string>
     <string name="settings_retention_days">%1$d ದಿನಗಳು</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">ಸ್ವಯಂ ಬ್ಯಾಕಪ್ ಇತಿಹಾಸ</string>
     <string name="storage_backup_history_failed">ವಿಫಲವಾಯಿತು</string>
     <string name="storage_backup_history_restore">ಮರುಸ್ಥಾಪಿಸಿ</string>
-    <string name="settings_section_messages">ಸಂದೇಶಗಳು</string>
+    <string name="settings_section_messages">ಚಾಟ್‌ಗಳು ಮತ್ತು ಸಂದೇಶಗಳು</string>
     <string name="settings_signature_title">ಸಹಿ</string>
     <string name="settings_signature_summary">ಹೊರಹೋಗುವ SMS ಮತ್ತು MMS ಗೆ ನಿಮ್ಮ ಸಹಿಯನ್ನು ಸೇರಿಸಿ. ಸ್ವಯಂ-ಪ್ರತ್ಯುತ್ತರಗಳು ಮತ್ತು ಮರುಕಳುಹಿಸುವಿಕೆಯು ಸಹಿ ಮಾಡದೆ ಉಳಿಯುತ್ತದೆ.</string>
     <string name="settings_signature_text_title">ಸಹಿ ಪಠ್ಯ</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. ಮೇಲಿನ ಬಲ ಮೂಲೆಯಲ್ಲಿರುವ ಮೂರು-ಡಾಟ್ ಮೆನುವನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ ಮತ್ತು \"ನಿರ್ಬಂಧಿತ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಅನುಮತಿಸಿ\" ಆಯ್ಕೆಮಾಡಿ</string>
     <string name="permission_restricted_step_confirm">3. ಪಿನ್ ಅಥವಾ ಫಿಂಗರ್‌ಪ್ರಿಂಟ್‌ನೊಂದಿಗೆ ದೃಢೀಕರಿಸಿ, ಹಿಂತಿರುಗಿ ಮತ್ತು ಮತ್ತೆ \"ಅನುಮತಿಸು\" ಟ್ಯಾಪ್ ಮಾಡಿ</string>
     <string name="permission_restricted_note">ಪ್ರವೇಶವನ್ನು ಅನುಮತಿಸುವ ಮೊದಲ ಪ್ರಯತ್ನದ ನಂತರ \"ನಿರ್ಬಂಧಿತ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಅನುಮತಿಸಿ\" ಐಟಂ ಈ ಮೆನುವಿನಲ್ಲಿ ಕಾಣಿಸಿಕೊಳ್ಳುತ್ತದೆ.</string>
+    <string name="settings_search_hint">ಹುಡುಕಾಟ ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string name="settings_search_empty">ಯಾವುದೇ ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಕಂಡುಬಂದಿಲ್ಲ</string>
+    <string name="settings_section_rules">ನಿಯಮಗಳು ಮತ್ತು ಫಿಲ್ಟರ್‌ಗಳು</string>
+    <string name="settings_section_sim">ಸಿಮ್ ಕಾರ್ಡ್‌ಗಳು</string>
+    <string name="settings_notifications_off_hint">ಒಳಬರುವ ಅಧಿಸೂಚನೆಗಳು ಆಫ್ ಆಗಿವೆ - ಶಾಂತ ಗಂಟೆಗಳು ಮತ್ತು ಜ್ಞಾಪನೆಗಳು ಯಾವುದೇ ಪರಿಣಾಮ ಬೀರುವುದಿಲ್ಲ.</string>
+    <string name="settings_app_lock_status_on">ಆನ್ · ಸಂದೇಶಗಳನ್ನು ತೆರೆಯಲು ಪಿನ್ ಅಗತ್ಯವಿದೆ</string>
+    <string name="settings_app_lock_status_off">ಆಫ್ · ಸಂದೇಶಗಳನ್ನು ತೆರೆಯಲು ಪಿನ್ ಅಗತ್ಯವಿದೆ</string>
+    <string name="settings_auto_backup_folder_hint">ಮೊದಲು ಬ್ಯಾಕಪ್ ಫೋಲ್ಡರ್ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="settings_licenses_title">ಮುಕ್ತ ಮೂಲ ಪರವಾನಗಿಗಳು</string>
+    <string name="settings_licenses_summary">ಅಪಾಚೆ 2.0 ಮತ್ತು ಮೂರನೇ ವ್ಯಕ್ತಿಯ ಸೂಚನೆಗಳು</string>
+    <string name="settings_auto_backup_interval_title">ಬ್ಯಾಕಪ್ ಆವರ್ತನ</string>
 </resources>

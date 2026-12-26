@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Llapan SMS chaymanta MMS JSON willañiqi hina kay dispositivopi waqaychay</string>
     <string name="export_success">Hawa llaqtakunaman apachisqa</string>
     <string name="export_failed">Mana hawa llaqtakunaman apachiyta atirqanchu</string>
-    <string name="settings_section_security">Harkay</string>
+    <string name="settings_section_security">Seguridad &amp; privacidad nisqa</string>
     <string name="settings_app_lock_title">App bloqueo</string>
     <string name="settings_app_lock_summary">Willakuykunata kichanapaq huk PIN nisqa mañakuy</string>
     <string name="settings_secure_window_title">App switcher nisqapi contenidota pakay</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">“%1$s” nisqapaqqa manam simikuna tarikunchu.</string>
     <string name="settings_section_notifications">Willakuykuna</string>
     <string name="settings_notifications_title">Yaykumuq willakuy willakuykuna</string>
-    <string name="settings_notifications_summary">Willakuykunata rikuchiy chaymanta musuq SMS kaqpaq utqaylla kutichiy</string>
+    <string name="settings_notifications_summary">Willakuykunata rikuchiy chaymanta utqaylla kutichiy musuq SMS chaymanta MMS kaqpaq</string>
     <string name="settings_notification_channel">Llamkana willaypaq churanakuna</string>
     <string name="settings_notification_channel_summary">Sonido, vibración y Ama Disturbio</string>
     <string name="settings_section_default_sim">SIM ñawpaqmanta churasqa</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Ñawpaqmanta churasqaman kutichiy</string>
     <string name="chat_vibration_title">Vibración nisqa</string>
     <string name="chat_sound_custom">Sapanchasqa t’uqyay</string>
-    <string name="settings_section_storage">Waqaychana</string>
+    <string name="settings_section_storage">Waqaychay &amp; waqaychasqa</string>
     <string name="settings_retention_title">Willakuykunata waqaychay</string>
     <string name="settings_retention_off">Wiñaypaq</string>
     <string name="settings_retention_days">%1$d p\'unchawkuna</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Kikinmanta copia de seguridad ruwaymanta willakuy</string>
     <string name="storage_backup_history_failed">pantasqa</string>
     <string name="storage_backup_history_restore">Kawsarichiy</string>
-    <string name="settings_section_messages">Willakuykuna</string>
+    <string name="settings_section_messages">Chats &amp; mensajekuna</string>
     <string name="settings_signature_title">Yupichay</string>
     <string name="settings_signature_summary">Firmaykita yapay SMS chaymanta MMS lluqsiqkunaman. Auto-kutichiykuna chaymanta wakmanta apachiykuna mana firmasqa qhipakunku.</string>
     <string name="settings_signature_text_title">Firma qillqa</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Paña pata k’uchupi kinsa ch’ikuyoq menú nisqapi ñit’iy hinaspa “Permitir configuración restringida” nisqapi akllay.</string>
     <string name="permission_restricted_step_confirm">3. PINwan utaq huella digitalwan takyachiy, kutiy hinaspa “Permitir” nisqapi yapamanta ñitiy</string>
     <string name="permission_restricted_note">Kay menú nisqapi “Ajustes restringidos nisqakunata saqiy” nisqa elemento rikurin, punta kuti yaykuyta saqiyta munasqaykimanta.</string>
+    <string name="settings_search_hint">Maskaypa churanakuna</string>
+    <string name="settings_search_empty">Mana ima churanakuna tarisqachu</string>
+    <string name="settings_section_rules">Kamachiykuna &amp; filtrokuna</string>
+    <string name="settings_section_sim">SIM tarjetakuna</string>
+    <string name="settings_notifications_off_hint">Yaykuq willakuykunata apagasqa kanku — ch\'in pachakuna chaymanta yuyarichiykuna mana ima ruwayniyuqchu.</string>
+    <string name="settings_app_lock_status_on">On · PIN nisqa Mensajekunata kichanapaq necesitakun</string>
+    <string name="settings_app_lock_status_off">Off · Willayta kichanapaq PIN nisqa necesitakun</string>
+    <string name="settings_auto_backup_folder_hint">Ñawpaqtaqa huk waqaychasqa qillqana mayt\'uta akllay</string>
+    <string name="settings_licenses_title">Kichasqa qullqisapa licenciakuna</string>
+    <string name="settings_licenses_summary">Apache 2.0 chaymanta kimsa kaq willaykuna</string>
+    <string name="settings_auto_backup_interval_title">Frecuencia de respaldo nisqa</string>
 </resources>

@@ -115,7 +115,7 @@
     <string name="settings_export_summary">මෙම උපාංගයේ සියලුම SMS සහ MMS JSON ගොනුවක් ලෙස සුරකින්න</string>
     <string name="export_success">අපනයනය කරන ලදී</string>
     <string name="export_failed">අපනයනය කළ නොහැකි විය</string>
-    <string name="settings_section_security">ආරක්ෂාව</string>
+    <string name="settings_section_security">ආරක්ෂාව සහ පෞද්ගලිකත්වය</string>
     <string name="settings_app_lock_title">යෙදුම් අගුල</string>
     <string name="settings_app_lock_summary">පණිවිඩ විවෘත කිරීමට PIN එකක් අවශ්‍ය වේ</string>
     <string name="settings_secure_window_title">යෙදුම් ස්විචරයේ අන්තර්ගතය සඟවන්න</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">\"%1$s\" සඳහා භාෂා කිසිවක් හමු නොවීය</string>
     <string name="settings_section_notifications">දැනුම්දීම්</string>
     <string name="settings_notifications_title">එන පණිවිඩ දැනුම්දීම්</string>
-    <string name="settings_notifications_summary">නව SMS සඳහා දැනුම්දීම් සහ ඉක්මන් පිළිතුරු පෙන්වන්න</string>
+    <string name="settings_notifications_summary">නව SMS සහ MMS සඳහා දැනුම්දීම් සහ ඉක්මන් පිළිතුරු පෙන්වන්න</string>
     <string name="settings_notification_channel">පද්ධති දැනුම්දීම් සැකසුම්</string>
     <string name="settings_notification_channel_summary">ශබ්දය, කම්පනය සහ බාධා නොකරන්න</string>
     <string name="settings_section_default_sim">පෙරනිමි SIM</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">පෙරනිමියට යළි පිහිටුවන්න</string>
     <string name="chat_vibration_title">කම්පනය</string>
     <string name="chat_sound_custom">අභිරුචි ශබ්දය</string>
-    <string name="settings_section_storage">ගබඩා කිරීම</string>
+    <string name="settings_section_storage">ගබඩා කිරීම සහ උපස්ථය</string>
     <string name="settings_retention_title">පණිවිඩ තබා ගන්න</string>
     <string name="settings_retention_off">සදහටම</string>
     <string name="settings_retention_days">දින %1$d</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">ස්වයංක්‍රීය උපස්ථ ඉතිහාසය</string>
     <string name="storage_backup_history_failed">අසාර්ථක විය</string>
     <string name="storage_backup_history_restore">ප්‍රතිෂ්ඨාපනය කරන්න</string>
-    <string name="settings_section_messages">පණිවිඩ</string>
+    <string name="settings_section_messages">කතාබස් සහ පණිවිඩ</string>
     <string name="settings_signature_title">අත්සන</string>
     <string name="settings_signature_summary">පිටතට යන SMS සහ MMS වෙත ඔබගේ අත්සන එක් කරන්න. ස්වයංක්‍රීය පිළිතුරු සහ නැවත යැවීම් අත්සන් නොකර පවතී.</string>
     <string name="settings_signature_text_title">අත්සන පෙළ</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. ඉහළ-දකුණු කෙළවරේ ඇති තිත් තුනේ මෙනුව තට්ටු කර \"සීමා කළ සැකසුම් වලට ඉඩ දෙන්න\" තෝරන්න</string>
     <string name="permission_restricted_step_confirm">3. PIN හෝ ඇඟිලි සලකුණ සමඟ තහවුරු කරන්න, ආපසු ගොස් නැවත \"ඉඩ දෙන්න\" තට්ටු කරන්න</string>
     <string name="permission_restricted_note">\"සීමා කළ සිටුවම් වලට ඉඩ දෙන්න\" අයිතමය මෙම මෙනුවෙහි ප්රවේශ වීමට ඉඩ දීමට පළමු උත්සාහයෙන් පසුව දිස්වේ.</string>
+    <string name="settings_search_hint">සෙවුම් සැකසුම්</string>
+    <string name="settings_search_empty">සැකසීම් හමු නොවීය</string>
+    <string name="settings_section_rules">නීති සහ පෙරහන්</string>
+    <string name="settings_section_sim">SIM කාඩ්පත්</string>
+    <string name="settings_notifications_off_hint">එන දැනුම්දීම් ක්‍රියාවිරහිතයි - නිහඬ පැය සහ සිහිකැඳවීම්වලට බලපෑමක් නැත.</string>
+    <string name="settings_app_lock_status_on">On · Messages විවෘත කිරීමට PIN අවශ්‍ය වේ</string>
+    <string name="settings_app_lock_status_off">ක්‍රියාවිරහිතයි · පණිවිඩ විවෘත කිරීමට PIN එකක් අවශ්‍ය වේ</string>
+    <string name="settings_auto_backup_folder_hint">පළමුව උපස්ථ ෆෝල්ඩරයක් තෝරන්න</string>
+    <string name="settings_licenses_title">විවෘත මූලාශ්‍ර බලපත්‍ර</string>
+    <string name="settings_licenses_summary">Apache 2.0 සහ තෙවන පාර්ශ්ව නිවේදන</string>
+    <string name="settings_auto_backup_interval_title">උපස්ථ සංඛ්යාතය</string>
 </resources>

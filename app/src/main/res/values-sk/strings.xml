@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Uložte všetky SMS a MMS ako súbor JSON do tohto zariadenia</string>
     <string name="export_success">Exportované</string>
     <string name="export_failed">Nepodarilo sa exportovať</string>
-    <string name="settings_section_security">Bezpečnosť</string>
+    <string name="settings_section_security">Bezpečnosť a súkromie</string>
     <string name="settings_app_lock_title">Zámok aplikácie</string>
     <string name="settings_app_lock_summary">Na otvorenie Správ vyžadovať PIN</string>
     <string name="settings_secure_window_title">Skryť obsah v prepínači aplikácií</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Pre dopyt „%1$s“ sa nenašli žiadne jazyky</string>
     <string name="settings_section_notifications">Upozornenia</string>
     <string name="settings_notifications_title">Upozornenia na prichádzajúce správy</string>
-    <string name="settings_notifications_summary">Zobrazovať upozornenia a rýchlo odpovedať na nové SMS</string>
+    <string name="settings_notifications_summary">Zobrazte upozornenia a rýchlo odpovedajte na nové SMS a MMS</string>
     <string name="settings_notification_channel">Nastavenia upozornení systému</string>
     <string name="settings_notification_channel_summary">Zvuk, vibrácie a režim Nerušiť</string>
     <string name="settings_section_default_sim">Predvolená SIM karta</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Obnoviť predvolené nastavenie</string>
     <string name="chat_vibration_title">Vibrácie</string>
     <string name="chat_sound_custom">Vlastný zvuk</string>
-    <string name="settings_section_storage">Skladovanie</string>
+    <string name="settings_section_storage">Ukladanie a zálohovanie</string>
     <string name="settings_retention_title">Uchovávajte správy</string>
     <string name="settings_retention_off">navždy</string>
     <string name="settings_retention_days">%1$d dní</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">História automatického zálohovania</string>
     <string name="storage_backup_history_failed">nepodarilo</string>
     <string name="storage_backup_history_restore">Obnoviť</string>
-    <string name="settings_section_messages">Správy</string>
+    <string name="settings_section_messages">Rozhovory a správy</string>
     <string name="settings_signature_title">Podpis</string>
     <string name="settings_signature_summary">Pridajte svoj podpis do odchádzajúcich SMS a MMS. Automatické odpovede a opätovné odoslania zostanú nepodpísané.</string>
     <string name="settings_signature_text_title">Podpisový text</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Klepnite na trojbodkovú ponuku v pravom hornom rohu a vyberte možnosť „Povoliť obmedzené nastavenia“</string>
     <string name="permission_restricted_step_confirm">3. Potvrďte pomocou PIN alebo odtlačku prsta, vráťte sa späť a znova klepnite na „Povoliť“.</string>
     <string name="permission_restricted_note">Po prvom pokuse o povolenie prístupu sa v tejto ponuke zobrazí položka „Povoliť obmedzené nastavenia“.</string>
+    <string name="settings_search_hint">Nastavenia vyhľadávania</string>
+    <string name="settings_search_empty">Nenašli sa žiadne nastavenia</string>
+    <string name="settings_section_rules">Pravidlá a filtre</string>
+    <string name="settings_section_sim">SIM karty</string>
+    <string name="settings_notifications_off_hint">Prichádzajúce upozornenia sú vypnuté – tiché hodiny a pripomienky nemajú žiadny vplyv.</string>
+    <string name="settings_app_lock_status_on">Zapnuté · Na otvorenie aplikácie Správy sa vyžaduje PIN</string>
+    <string name="settings_app_lock_status_off">Vypnuté · vyžadovať PIN na otvorenie Správy</string>
+    <string name="settings_auto_backup_folder_hint">Najprv vyberte záložný priečinok</string>
+    <string name="settings_licenses_title">Licencie s otvoreným zdrojom</string>
+    <string name="settings_licenses_summary">Apache 2.0 a upozornenia tretích strán</string>
+    <string name="settings_auto_backup_interval_title">Záložná frekvencia</string>
 </resources>

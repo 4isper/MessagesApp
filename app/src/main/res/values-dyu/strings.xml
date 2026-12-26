@@ -115,7 +115,7 @@
     <string name="settings_export_summary">SMS ni MMS bɛɛ mara i n’a fɔ JSON file min be sɔrɔ o minan kɔnɔ .</string>
     <string name="export_success">Labɔli</string>
     <string name="export_failed">A ma se ka bɔ kɛnɛma</string>
-    <string name="settings_section_security">Lakana</string>
+    <string name="settings_section_security">Lakanali ani gundokow</string>
     <string name="settings_app_lock_title">App datugu</string>
     <string name="settings_app_lock_summary">PIN ɲini ka cikanw dayɛlɛ</string>
     <string name="settings_secure_window_title">Kɔnɔnakow dogo porogaramu yɛlɛmalan kɔnɔ</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Kaan si ma sɔrɔ “%1$s” kama.</string>
     <string name="settings_section_notifications">Ladilikanw</string>
     <string name="settings_notifications_title">Laseli cikan minw be na</string>
-    <string name="settings_notifications_summary">Ladilikanw yira ani SMS kuraw jaabi joona</string>
+    <string name="settings_notifications_summary">SMS ni MMS kuraw ka kunnafoniw ani jaabili telimanw yira</string>
     <string name="settings_notification_channel">Sisitɛmu kunnafoni paramɛtiriw</string>
     <string name="settings_notification_channel_summary">Mankan, yɛrɛyɛrɛ ani Kana mɔgɔ tɔɔrɔ</string>
     <string name="settings_section_default_sim">SIM fɔlɔ</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">A yɛlɛma ka kɛ i n’a fɔ fɔlɔ la</string>
     <string name="chat_vibration_title">Yɛrɛyɛrɛ</string>
     <string name="chat_sound_custom">Mankan min labɛnna</string>
-    <string name="settings_section_storage">Marayɔrɔ</string>
+    <string name="settings_section_storage">Marali ani marayɔrɔ</string>
     <string name="settings_retention_title">Aw ye cikanw mara</string>
     <string name="settings_retention_off">Abada</string>
     <string name="settings_retention_days">%1$d tile</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Tariku marali yɛrɛ yɛrɛ la</string>
     <string name="storage_backup_history_failed">dɛsɛla</string>
     <string name="storage_backup_history_restore">Ka lasegin</string>
-    <string name="settings_section_messages">Cikanw</string>
+    <string name="settings_section_messages">Baro ni cikanw</string>
     <string name="settings_signature_title">Bolonɔ</string>
     <string name="settings_signature_summary">I bolonɔ bila SMS ni MMS minw be ci. Jaabi minw be sɔrɔ u yɛrɛ ma ani minw be ci tugun, u tɛ bolonɔ bila u la.</string>
     <string name="settings_signature_text_title">Bolonɔ sɛbɛn</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. I bolo digi yɔrɔ saba kan min be sɔrɔ sanfɛ kinibolo fan fɛ ani i ka “Allow les paramètres restrictés” sugandi .</string>
     <string name="permission_restricted_step_confirm">3. A sɛmɛntiya ni PIN wala bolonɔ ye, kɔsegi ka “Allow” digi tugun .</string>
     <string name="permission_restricted_note">“Allow les paramètres restrictés” yɔrɔ be bɔ o yɔrɔ la, n’i y’a ɲini fɔlɔ ka sira di mɔgɔw ma u ka se ka don yen.</string>
+    <string name="settings_search_hint">ɲinini paramɛtiriw</string>
+    <string name="settings_search_empty">Paramɛtiri si ma sɔrɔ</string>
+    <string name="settings_section_rules">Sariya ni filtɛriw</string>
+    <string name="settings_section_sim">SIM karitiw</string>
+    <string name="settings_notifications_off_hint">Laseli minw be na, u be faga — lɛrɛ sumaninw ani hakilijigikow tɛ nɔɔ foyi to.</string>
+    <string name="settings_app_lock_status_on">On · PIN ka kan ka sɔrɔ ka cikanw dayɛlɛ</string>
+    <string name="settings_app_lock_status_off">Off · PIN ɲini ka cikanw dayɛlɛ</string>
+    <string name="settings_auto_backup_folder_hint">Aw ye dosiye dɔ sugandi fɔlɔ .</string>
+    <string name="settings_licenses_title">Layisɛni dayɛlɛninw</string>
+    <string name="settings_licenses_summary">Apache 2.0 ani mɔgɔ wɛrɛw ka kunnafoniw .</string>
+    <string name="settings_auto_backup_interval_title">Backup siɲɛ caman</string>
 </resources>

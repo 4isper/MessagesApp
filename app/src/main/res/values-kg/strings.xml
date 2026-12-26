@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Lunda SMS mpi MMS yonso bonso fichier JSON na apareyi yai .</string>
     <string name="export_success">Bo me tinda yo na nganda</string>
     <string name="export_failed">Kulendaka ve kutinda</string>
-    <string name="settings_section_security">Lutaninu</string>
+    <string name="settings_section_security">Lutaninu &amp; kinsweki</string>
     <string name="settings_app_lock_title">Kukanga application</string>
     <string name="settings_app_lock_summary">Lomba PIN sambu na kukangula Bansangu</string>
     <string name="settings_secure_window_title">Bumba mambu na kati ya kima ya ke sobaka application</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Ata ndinga mosi ve me monana sambu na “%1$s”</string>
     <string name="settings_section_notifications">Bansangu</string>
     <string name="settings_notifications_title">Bansangu ya ke kota</string>
-    <string name="settings_notifications_summary">Monisa bansangu mpi mvutu ya nswalu sambu na SMS ya mpa</string>
+    <string name="settings_notifications_summary">Monisa bansangu mpi mvutu ya nswalu sambu na SMS mpi MMS ya mpa</string>
     <string name="settings_notification_channel">Baparametre ya nsangu ya systeme</string>
     <string name="settings_notification_channel_summary">Makelele, kunikana mpi Kuyangisa Ve</string>
     <string name="settings_section_default_sim">SIM ya luyantiku</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Vutula na kisika na yo</string>
     <string name="chat_vibration_title">Kunikana</string>
     <string name="chat_sound_custom">Makelele ya bo me yidika</string>
-    <string name="settings_section_storage">Kisika ya kubumba bima</string>
+    <string name="settings_section_storage">Kubumba mpi kubumba</string>
     <string name="settings_retention_title">Lunda bansangu</string>
     <string name="settings_retention_off">Mvula na mvula</string>
     <string name="settings_retention_days">%1$d bilumbu</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Sauvegarde ya nge mosi</string>
     <string name="storage_backup_history_failed">nungaka ve</string>
     <string name="storage_backup_history_restore">Kuvutula</string>
-    <string name="settings_section_messages">Bansangu</string>
+    <string name="settings_section_messages">Masolo &amp; bansangu</string>
     <string name="settings_signature_title">Siniatire</string>
     <string name="settings_signature_summary">Yika sinyatire na nge na SMS mpi na MMS yina ke basika. Bamvutu ya automatique mpi kutinda diaka ke bikala ya kukonda kidimbu.</string>
     <string name="settings_signature_text_title">Masonuku ya sinyatire</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Fina na menu ya matonsi tatu yina kele na zulu na diboko ya kitata mpi pona “Pesa nzila na baparametre yina bo me buyisaka” .</string>
     <string name="permission_restricted_step_confirm">3. Ndimisa ti PIN to kidimbu ya musapi, vutuka mpi niema diaka “Pesa nzila” .</string>
     <string name="permission_restricted_note">E kunku “Yambula e nsiku miasikidiswa” kimonekanga muna menú yayi vava ovavanga vana nswa wa kota muna nkumbu antete.</string>
+    <string name="settings_search_hint">Sosa parametre</string>
+    <string name="settings_search_empty">Ata parametre mosi ve me monana</string>
+    <string name="settings_section_rules">Bansiku &amp; bafiltre</string>
+    <string name="settings_section_sim">Bakarte SIM</string>
+    <string name="settings_notifications_off_hint">Ba nsangu ya ke kota me kangama — bangunga ya pima mpi bangibusa ke vandaka ve ti bupusi.</string>
+    <string name="settings_app_lock_status_on">Na · PIN kele mfunu sambu na kukangula Bansangu</string>
+    <string name="settings_app_lock_status_off">Kukanga · lomba PIN sambu na kukangula Bansangu</string>
+    <string name="settings_auto_backup_folder_hint">Pona ntete dossier ya kubumba</string>
+    <string name="settings_licenses_title">Nswa ya kukangula</string>
+    <string name="settings_licenses_summary">Apache 2.0 ye nsangu za wantu ankaka</string>
+    <string name="settings_auto_backup_interval_title">Mbala mingi</string>
 </resources>

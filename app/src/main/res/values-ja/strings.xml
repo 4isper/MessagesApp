@@ -115,7 +115,7 @@
     <string name="settings_export_summary">すべての SMS と MMS を JSON ファイルとしてこのデバイスに保存します</string>
     <string name="export_success">輸出済み</string>
     <string name="export_failed">エクスポートできませんでした</string>
-    <string name="settings_section_security">安全</string>
+    <string name="settings_section_security">セキュリティとプライバシー</string>
     <string name="settings_app_lock_title">アプリロック</string>
     <string name="settings_app_lock_summary">メッセージを開くには PIN が必要です</string>
     <string name="settings_secure_window_title">アプリスイッチャーでコンテンツを非表示にする</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">「%1$s」に対応する言語が見つかりませんでした</string>
     <string name="settings_section_notifications">通知</string>
     <string name="settings_notifications_title">受信メッセージの通知</string>
-    <string name="settings_notifications_summary">新しい SMS に対する通知とクイック返信を表示する</string>
+    <string name="settings_notifications_summary">新しい SMS および MMS に対する通知とクイック返信を表示します</string>
     <string name="settings_notification_channel">システム通知設定</string>
     <string name="settings_notification_channel_summary">音、振動、おやすみモード</string>
     <string name="settings_section_default_sim">デフォルトSIM</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">デフォルトにリセットする</string>
     <string name="chat_vibration_title">振動</string>
     <string name="chat_sound_custom">カスタムサウンド</string>
-    <string name="settings_section_storage">ストレージ</string>
+    <string name="settings_section_storage">ストレージとバックアップ</string>
     <string name="settings_retention_title">メッセージを残す</string>
     <string name="settings_retention_off">永遠に</string>
     <string name="settings_retention_days">%1$d 日</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">自動バックアップ履歴</string>
     <string name="storage_backup_history_failed">失敗した</string>
     <string name="storage_backup_history_restore">復元する</string>
-    <string name="settings_section_messages">メッセージ</string>
+    <string name="settings_section_messages">チャットとメッセージ</string>
     <string name="settings_signature_title">サイン</string>
     <string name="settings_signature_summary">送信 SMS および MMS に署名を追加します。自動返信と再送信は未署名のままです。</string>
     <string name="settings_signature_text_title">署名テキスト</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. 右上隅にある三点メニューをタップし、「制限付き設定を許可する」を選択します</string>
     <string name="permission_restricted_step_confirm">3. PIN または指紋で確認し、戻ってもう一度「許可」をタップします</string>
     <string name="permission_restricted_note">最初にアクセスを許可しようとすると、「制限付き設定を許可する」項目がこのメニューに表示されます。</string>
+    <string name="settings_search_hint">検索設定</string>
+    <string name="settings_search_empty">設定が見つかりません</string>
+    <string name="settings_section_rules">ルールとフィルター</string>
+    <string name="settings_section_sim">SIMカード</string>
+    <string name="settings_notifications_off_hint">受信通知はオフになっています。静かな時間帯やリマインダーは効果がありません。</string>
+    <string name="settings_app_lock_status_on">オン · メッセージを開くには PIN が必要です</string>
+    <string name="settings_app_lock_status_off">オフ · メッセージを開くには PIN が必要です</string>
+    <string name="settings_auto_backup_folder_hint">最初にバックアップフォルダーを選択してください</string>
+    <string name="settings_licenses_title">オープンソースライセンス</string>
+    <string name="settings_licenses_summary">Apache 2.0 およびサードパーティの通知</string>
+    <string name="settings_auto_backup_interval_title">バックアップ頻度</string>
 </resources>

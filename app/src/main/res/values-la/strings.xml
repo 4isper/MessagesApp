@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Serva omnia SMS et MMS sicut JSON lima in hac fabrica</string>
     <string name="export_success">emitur</string>
     <string name="export_failed">Non export</string>
-    <string name="settings_section_security">Securitas</string>
+    <string name="settings_section_security">Securitas &amp; secretum</string>
     <string name="settings_app_lock_title">App cincinno</string>
     <string name="settings_app_lock_summary">Requirere ACUS aperire Messages</string>
     <string name="settings_secure_window_title">Celare contentus in app switcher</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Linguae nullae repertae \"%1$s\"</string>
     <string name="settings_section_notifications">Acta Vicimediorum</string>
     <string name="settings_notifications_title">Ineuntes nuntius notificationes</string>
-    <string name="settings_notifications_summary">Ostende notificationes et velox responsum ad novum SMS</string>
+    <string name="settings_notifications_summary">Ostende notificationes et velox responsio ad novum SMS et MMS</string>
     <string name="settings_notification_channel">Ratio notitia occasus</string>
     <string name="settings_notification_channel_summary">Sonus, vibratio et Non Disturb</string>
     <string name="settings_section_default_sim">Default SIM</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Reset ad default</string>
     <string name="chat_vibration_title">Vibratio</string>
     <string name="chat_sound_custom">Consuetudo soni</string>
-    <string name="settings_section_storage">Repono</string>
+    <string name="settings_section_storage">Repono &amp; tergum</string>
     <string name="settings_retention_title">Serva mandata</string>
     <string name="settings_retention_off">aeternus</string>
     <string name="settings_retention_days">%1$d days</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Auto-backup history</string>
     <string name="storage_backup_history_failed">defecit</string>
     <string name="storage_backup_history_restore">Restituere</string>
-    <string name="settings_section_messages">Mandata</string>
+    <string name="settings_section_messages">Sermones &amp; nuntii</string>
     <string name="settings_signature_title">Subscriptio</string>
     <string name="settings_signature_summary">Addere subscriptionem tuam ad exitum SMS et MMS. Auto- responsa et resends unsigned manere.</string>
     <string name="settings_signature_text_title">Subscriptio textus</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. SPISSAMENTUM in tres-dot menu in vertice-ius anguli et elige \"Sinite restricted occasus\"</string>
     <string name="permission_restricted_step_confirm">3. confirma ACUS vel fingerprints, vade et ICTUS \"Sinite\" iterum</string>
     <string name="permission_restricted_note">The \"Sinite quid occasus\" item in hac tabula apparet postquam primum conatum aditum patitur.</string>
+    <string name="settings_search_hint">Quaerere occasus</string>
+    <string name="settings_search_empty">Non occasus invenerunt</string>
+    <string name="settings_section_rules">Praecepta &amp; Filtra</string>
+    <string name="settings_section_sim">SIM pecto</string>
+    <string name="settings_notifications_off_hint">Ineuntes notificationes absunt - horae quietae et admonitiones nullum habent effectum.</string>
+    <string name="settings_app_lock_status_on">In · PIN ad epistulas apertas requiritur</string>
+    <string name="settings_app_lock_status_off">Off · ACUS postulare nuntiis apertis</string>
+    <string name="settings_auto_backup_folder_hint">Elige tergum folder primum</string>
+    <string name="settings_licenses_title">Apertum fontem licentiae</string>
+    <string name="settings_licenses_summary">Apache 2.0 et tertia pars animadvertit</string>
+    <string name="settings_auto_backup_interval_title">Tergum frequency</string>
 </resources>

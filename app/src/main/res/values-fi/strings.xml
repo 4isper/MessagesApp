@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Tallenna kaikki teksti- ja multimediaviestit JSON-tiedostoina tälle laitteelle</string>
     <string name="export_success">Vietiin</string>
     <string name="export_failed">Ei voitu viedä</string>
-    <string name="settings_section_security">Turvallisuus</string>
+    <string name="settings_section_security">Turvallisuus ja yksityisyys</string>
     <string name="settings_app_lock_title">Sovelluksen lukitus</string>
     <string name="settings_app_lock_summary">Vaadi PIN-koodi viestien avaamiseen</string>
     <string name="settings_secure_window_title">Piilota sisältö sovellusten vaihtajassa</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Ei kieliä haulle %1$s</string>
     <string name="settings_section_notifications">Ilmoitukset</string>
     <string name="settings_notifications_title">Saapuvien viestien ilmoitukset</string>
-    <string name="settings_notifications_summary">Näytä ilmoitukset ja nopea vastaus uusiin tekstiviesteihin</string>
+    <string name="settings_notifications_summary">Näytä ilmoitukset ja nopea vastaus uusista teksti- ja multimediaviesteistä</string>
     <string name="settings_notification_channel">Järjestelmän ilmoitusasetukset</string>
     <string name="settings_notification_channel_summary">Ääni, värinä ja Älä häiritse</string>
     <string name="settings_section_default_sim">Oletus-SIM</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Palauta oletusarvo</string>
     <string name="chat_vibration_title">Tärinä</string>
     <string name="chat_sound_custom">Mukautettu ääni</string>
-    <string name="settings_section_storage">Varastointi</string>
+    <string name="settings_section_storage">Tallennus ja varmuuskopiointi</string>
     <string name="settings_retention_title">Säilytä viestejä</string>
     <string name="settings_retention_off">Ikuisesti</string>
     <string name="settings_retention_days">%1$d päivää</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Automaattinen varmuuskopiointihistoria</string>
     <string name="storage_backup_history_failed">epäonnistunut</string>
     <string name="storage_backup_history_restore">Palauttaa</string>
-    <string name="settings_section_messages">Viestit</string>
+    <string name="settings_section_messages">Chatit ja viestit</string>
     <string name="settings_signature_title">Allekirjoitus</string>
     <string name="settings_signature_summary">Lisää allekirjoituksesi lähteviin teksti- ja multimediaviesteihin. Automaattiset vastaukset ja uudelleenlähetykset pysyvät allekirjoittamattomina.</string>
     <string name="settings_signature_text_title">Allekirjoitusteksti</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Napauta kolmen pisteen valikkoa oikeassa yläkulmassa ja valitse \"Salli rajoitetut asetukset\".</string>
     <string name="permission_restricted_step_confirm">3. Vahvista PIN-koodilla tai sormenjäljellä, palaa takaisin ja napauta \"Salli\" uudelleen</string>
     <string name="permission_restricted_note">\"Salli rajoitetut asetukset\" -kohta tulee näkyviin tähän valikkoon ensimmäisen kerran, kun yritetään sallia pääsy.</string>
+    <string name="settings_search_hint">Hakuasetukset</string>
+    <string name="settings_search_empty">Asetuksia ei löytynyt</string>
+    <string name="settings_section_rules">Säännöt ja suodattimet</string>
+    <string name="settings_section_sim">SIM-kortit</string>
+    <string name="settings_notifications_off_hint">Saapuvat ilmoitukset ovat pois päältä – hiljaiset tunnit ja muistutukset eivät vaikuta.</string>
+    <string name="settings_app_lock_status_on">Päällä · PIN vaaditaan viestien avaamiseen</string>
+    <string name="settings_app_lock_status_off">Ei käytössä · vaadi PIN-koodi viestien avaamiseen</string>
+    <string name="settings_auto_backup_folder_hint">Valitse ensin varmuuskopiokansio</string>
+    <string name="settings_licenses_title">Avoimen lähdekoodin lisenssit</string>
+    <string name="settings_licenses_summary">Apache 2.0 ja kolmannen osapuolen ilmoitukset</string>
+    <string name="settings_auto_backup_interval_title">Varmuuskopiointitaajuus</string>
 </resources>

@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Энэ түхеэрэлгэ дээрэ бүхы SMS ба MMS-үүдые JSON файл болгон хадагалха</string>
     <string name="export_success">Экспортировалагдаһан</string>
     <string name="export_failed">Экспортировалжа шадаагүй</string>
-    <string name="settings_section_security">Хамгаалалга</string>
+    <string name="settings_section_security">Аюулгүй байдал ба нюуса</string>
     <string name="settings_app_lock_title">Апп түлхюур</string>
     <string name="settings_app_lock_summary">Мэдээсэлнүүдые нээхэдээ PIN хэрэгтэй</string>
     <string name="settings_secure_window_title">Апп һэлгэгшэ соо агуулга нюуха</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">“%1$s”-дэ хэлэнүүд олдоогүй</string>
     <string name="settings_section_notifications">Мэдэгдэлнүүд</string>
     <string name="settings_notifications_title">Оролсоһон мэдээсэлэй мэдээсэлнүүд</string>
-    <string name="settings_notifications_summary">Шэнэ SMS-үүдтэ мэдээсэл ба түргэн харюу харуулха</string>
+    <string name="settings_notifications_summary">Шэнэ SMS ба MMS-үүдтэ мэдээсэл ба түргэн харюу харуулха</string>
     <string name="settings_notification_channel">Системын мэдээсэлэй тохиргоонууд</string>
     <string name="settings_notification_channel_summary">Абяан, чичиргээ ба бү һанаагаа зобо</string>
     <string name="settings_section_default_sim">Үндэһэн SIM</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Үндэһэн байдалда һэргээхэ</string>
     <string name="chat_vibration_title">Чичиргээ</string>
     <string name="chat_sound_custom">Захиалгаар абяа</string>
-    <string name="settings_section_storage">Хадгалха газар</string>
+    <string name="settings_section_storage">Хадагалха ба нөөсэлэлгэ</string>
     <string name="settings_retention_title">Мэдээсэлнүүдые хадагалха</string>
     <string name="settings_retention_off">Хододоо</string>
     <string name="settings_retention_days">%1$d үдэр</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Автомат нөөсэлэлгын түүхэ</string>
     <string name="storage_backup_history_failed">болоогүй</string>
     <string name="storage_backup_history_restore">Һэргээхэ</string>
-    <string name="settings_section_messages">Мэдээсэлнүүд</string>
+    <string name="settings_section_messages">Хөөрэлдөөнүүд ба мэдээсэлнүүд</string>
     <string name="settings_signature_title">Гар табилга</string>
     <string name="settings_signature_summary">Гараһан SMS болон MMS-үүдтэ гараа табигты. Авто-харюунууд ба дахин эльгээлгэнүүд гараа табигдаагүй байха.</string>
     <string name="settings_signature_text_title">Гар табиһан текст</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Баруун дээдын буланда гурбан точкотой меню дээрэ дараад, “Хизгаарлагдамал тохиргоонуудые зүбшөөрхэ” гэһэн зүйлые шэлэхэ</string>
     <string name="permission_restricted_step_confirm">3. PIN гү, али хуруунай мүрөөр баталжа, һөөргөө бусажа, дахин “Зүбшөөхэ” дараха</string>
     <string name="permission_restricted_note">Энэ меню соо “Хизгаарлагдамал тохиргоонуудые зүбшөөрхэ” гэһэн зүйл нэбтэрхые зүбшөөрхэ түрүүшын оролдолгын һүүлдэ бии болоно.</string>
+    <string name="settings_search_hint">Бэдэрэлгын тохиргоонууд</string>
+    <string name="settings_search_empty">Тохиргоонууд олдоогүй</string>
+    <string name="settings_section_rules">Дүримүүд ба шүүгшэд</string>
+    <string name="settings_section_sim">SIM картанууд</string>
+    <string name="settings_notifications_off_hint">Оролсоһон мэдээсэлнүүд унтарһан байна — намдуу сагууд ба һануулганууд ямаршье нүлөө үзүүлнэгүй.</string>
+    <string name="settings_app_lock_status_on">Асаатай · Мэдээсэлнүүдые нээхэдээ PIN хэрэгтэй</string>
+    <string name="settings_app_lock_status_off">Унтарһан · мэдээсэл нээхэдээ PIN хэрэгтэй</string>
+    <string name="settings_auto_backup_folder_hint">Нэн түрүүн нөөсэлэлгын папка шэлэхэ</string>
+    <string name="settings_licenses_title">Нээмэл эхинэй лицензинүүд</string>
+    <string name="settings_licenses_summary">Апачи 2.0 ба гурбадахи талын мэдээсэлнүүд</string>
+    <string name="settings_auto_backup_interval_title">Нөөсэ дабтамжа</string>
 </resources>

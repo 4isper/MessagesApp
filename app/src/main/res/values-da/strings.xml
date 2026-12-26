@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Gem alle SMS og MMS som en JSON-fil på denne enhed</string>
     <string name="export_success">Eksporteret</string>
     <string name="export_failed">Kunne ikke eksportere</string>
-    <string name="settings_section_security">Sikkerhed</string>
+    <string name="settings_section_security">Sikkerhed og privatliv</string>
     <string name="settings_app_lock_title">App lås</string>
     <string name="settings_app_lock_summary">Kræv en pinkode for at åbne Beskeder</string>
     <string name="settings_secure_window_title">Skjul indhold i app switcher</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Ingen sprog fundet for \"%1$s\"</string>
     <string name="settings_section_notifications">Meddelelser</string>
     <string name="settings_notifications_title">Notifikationer om indgående beskeder</string>
-    <string name="settings_notifications_summary">Vis meddelelser og hurtigt svar for ny SMS</string>
+    <string name="settings_notifications_summary">Vis meddelelser og hurtigt svar for nye SMS og MMS</string>
     <string name="settings_notification_channel">Indstillinger for systemmeddelelser</string>
     <string name="settings_notification_channel_summary">Lyd, vibration og Forstyr ikke</string>
     <string name="settings_section_default_sim">Standard SIM</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Nulstil til standard</string>
     <string name="chat_vibration_title">Vibration</string>
     <string name="chat_sound_custom">Brugerdefineret lyd</string>
-    <string name="settings_section_storage">Opbevaring</string>
+    <string name="settings_section_storage">Opbevaring og backup</string>
     <string name="settings_retention_title">Behold beskeder</string>
     <string name="settings_retention_off">For altid</string>
     <string name="settings_retention_days">%1$d dage</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Automatisk backup historie</string>
     <string name="storage_backup_history_failed">mislykkedes</string>
     <string name="storage_backup_history_restore">Gendan</string>
-    <string name="settings_section_messages">Beskeder</string>
+    <string name="settings_section_messages">Chats og beskeder</string>
     <string name="settings_signature_title">Signatur</string>
     <string name="settings_signature_summary">Tilføj din signatur til udgående SMS og MMS. Automatiske svar og genafsendelser forbliver usignerede.</string>
     <string name="settings_signature_text_title">Signatur tekst</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Tryk på menuen med tre prikker i øverste højre hjørne, og vælg \"Tillad begrænsede indstillinger\"</string>
     <string name="permission_restricted_step_confirm">3. Bekræft med PIN-kode eller fingeraftryk, gå tilbage og tryk på \"Tillad\" igen</string>
     <string name="permission_restricted_note">Punktet \"Tillad begrænsede indstillinger\" vises i denne menu efter det første forsøg på at tillade adgang.</string>
+    <string name="settings_search_hint">Søgeindstillinger</string>
+    <string name="settings_search_empty">Ingen indstillinger fundet</string>
+    <string name="settings_section_rules">Regler og filtre</string>
+    <string name="settings_section_sim">SIM-kort</string>
+    <string name="settings_notifications_off_hint">Indgående meddelelser er slået fra - stille timer og påmindelser har ingen effekt.</string>
+    <string name="settings_app_lock_status_on">Til · PIN-kode kræves for at åbne Beskeder</string>
+    <string name="settings_app_lock_status_off">Fra · kræver en PIN-kode for at åbne Beskeder</string>
+    <string name="settings_auto_backup_folder_hint">Vælg først en backup-mappe</string>
+    <string name="settings_licenses_title">Open source-licenser</string>
+    <string name="settings_licenses_summary">Apache 2.0 og tredjepartsmeddelelser</string>
+    <string name="settings_auto_backup_interval_title">Sikkerhedskopieringsfrekvens</string>
 </resources>

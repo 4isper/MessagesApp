@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Váldde buot SMS ja MMS JSON-fiilan dán rusttegis</string>
     <string name="export_success">Viežžan</string>
     <string name="export_failed">Ii sáhttán viežžat</string>
-    <string name="settings_section_security">Oadjebasvuohta</string>
+    <string name="settings_section_security">Sihkkarvuohta ja persovnnalašvuohta</string>
     <string name="settings_app_lock_title">Áppa lássin</string>
     <string name="settings_app_lock_summary">Dárbbašat PIN-koda vai beasat rahpat dieđuid</string>
     <string name="settings_secure_window_title">Čuohpat sisdoalu app-válljemis</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Ii gávdnon giella “%1$s” várás</string>
     <string name="settings_section_notifications">Dieđiheamit</string>
     <string name="settings_notifications_title">Boahttevaš dieđuid dieđiheamit</string>
-    <string name="settings_notifications_summary">Čájet dieđiheami ja jođánit vástidit ođđa SMS:ii</string>
+    <string name="settings_notifications_summary">Čájet dieđiheami ja jođánit vástidit ođđa SMS:ii ja MMS:ii</string>
     <string name="settings_notification_channel">Systema dieđihanheiveheamit</string>
     <string name="settings_notification_channel_summary">Jietna, vibrašuvdna ja Ale hehtte</string>
     <string name="settings_section_default_sim">Dábálaš SIM-koarta</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Nuppástuhttit standárda</string>
     <string name="chat_vibration_title">Vibrašuvdna</string>
     <string name="chat_sound_custom">Iešheanalaš jietna</string>
-    <string name="settings_section_storage">Vuorkun</string>
+    <string name="settings_section_storage">Vurken ja várrejuvvon</string>
     <string name="settings_retention_title">Doala dieđuid</string>
     <string name="settings_retention_off">Agalaččat</string>
     <string name="settings_retention_days">%1$d beaivvi</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Automáhtalaččat várrejuvvon historjá</string>
     <string name="storage_backup_history_failed">eahpelihkostuvvan</string>
     <string name="storage_backup_history_restore">Máhcahit</string>
-    <string name="settings_section_messages">Dieđut</string>
+    <string name="settings_section_messages">Ságastallamat ja dieđut</string>
     <string name="settings_signature_title">Vuolláičálus</string>
     <string name="settings_signature_summary">Bija vuolláičállaga sáddejuvvon SMS:ii ja MMS:ii. Automáhtalaš vástádusat ja ođđasit sáddemat eai leat vuolláičállojuvvon.</string>
     <string name="settings_signature_text_title">Signaturteaksta</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Deadde golmmačuoggásaš meny bajimus gurut bealde ja vállje “Dohkket ráddjejuvvon njuolggadusaid”</string>
     <string name="permission_restricted_step_confirm">3. Duođaš PIN-kodain dahje giehtačállosiin, mannet ruovttoluotta ja deaddilat fas “Allow”</string>
     <string name="permission_restricted_note">“Dohkket ráddjejuvvon njuolggadusaid”-čuokkis boahtá ovdan dán meny:s maŋŋel go leat vuosttaš geardde geahččalan dohkkehit sisabeassama.</string>
+    <string name="settings_search_hint">Ohcanásahusat</string>
+    <string name="settings_search_empty">Ii gávdnon heiveheapmi</string>
+    <string name="settings_section_rules">Njuolggadusat ja filterat</string>
+    <string name="settings_section_sim">SIM-koarttat</string>
+    <string name="settings_notifications_off_hint">Boahttevaš dieđiheamit leat heaittihuvvon — čoaskkis áiggit ja muittuhusat eai váikkut.</string>
+    <string name="settings_app_lock_status_on">On · PIN-koda dárbbašuvvo go galgá rahpat dieđuid</string>
+    <string name="settings_app_lock_status_off">Heaittihuvvon · dárbbašat PIN-koda vai beasat rahpat dieđuid</string>
+    <string name="settings_auto_backup_folder_hint">Vállje vuos várremappa</string>
+    <string name="settings_licenses_title">Rabas álgoálgosaš liseanssat</string>
+    <string name="settings_licenses_summary">Apache 2.0 ja goalmmát beali dieđáhusat</string>
+    <string name="settings_auto_backup_interval_title">Backup-frekveansa</string>
 </resources>

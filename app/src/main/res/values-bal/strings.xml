@@ -115,7 +115,7 @@
     <string name="settings_export_summary">کلیں ایس ایم ایس ءُ ایم ایم ایس ءَ اے ڈیوائس ءِ سرا JSON فائل ءِ رنگ ءَ سیو کن اِت</string>
     <string name="export_success">برآمد کنگ بوتگ</string>
     <string name="export_failed">برآمد نہ بوت</string>
-    <string name="settings_section_security">دیمپانی</string>
+    <string name="settings_section_security">سیکورٹی ءُ رازداری</string>
     <string name="settings_app_lock_title">ایپ لاک</string>
     <string name="settings_app_lock_summary">پیغاماں پچ کنغ واستا پن ئے لوٹ ایں</string>
     <string name="settings_secure_window_title">ایپ سوئچر نیاما مواد ئا پُشدر کن</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">پہ “%1$s” ءَ ھچ زبان دست نہ کپتگ</string>
     <string name="settings_section_notifications">نوٹیفکیشن</string>
     <string name="settings_notifications_title">آؤکیں پیغام ءِ نوٹیفکیشن</string>
-    <string name="settings_notifications_summary">نوکیں ایس ایم ایس ءِ واستہ نوٹیفکیشن ءُ ترندیں پسو ءِ پیشدارگ</string>
+    <string name="settings_notifications_summary">نوکیں ایس ایم ایس ءُ ایم ایم ایس ءِ ھاتر ءَ نوٹیفکیشن ءُ ترندیں پسو ءِ پیشدارگ</string>
     <string name="settings_notification_channel">سسٹم ئے نوٹیفکیشن ئے ترتیب</string>
     <string name="settings_notification_channel_summary">آواز، کمپن ءُ پریشان مہ کن</string>
     <string name="settings_section_default_sim">ڈیفالٹ سم</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">ڈیفالٹ ئا پذا ری سیٹ کن</string>
     <string name="chat_vibration_title">کمپن</string>
     <string name="chat_sound_custom">وثی مرضی ئے توار</string>
-    <string name="settings_section_storage">امبار</string>
+    <string name="settings_section_storage">سٹوریج ءُ بیک اپ</string>
     <string name="settings_retention_title">پیغاماں بہ دار</string>
     <string name="settings_retention_off">دائمی</string>
     <string name="settings_retention_days">%1$d days</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">وت بیک اپ ءِ راجدپتر</string>
     <string name="storage_backup_history_failed">بے سوب</string>
     <string name="storage_backup_history_restore">بود دیگ</string>
-    <string name="settings_section_messages">پیغام</string>
+    <string name="settings_section_messages">گپ ءُ تران ءُ پیغام</string>
     <string name="settings_signature_title">دَزرَند</string>
     <string name="settings_signature_summary">وتی دستخط ءَ چہ درکپوکیں ایس ایم ایس ءُ ایم ایم ایس ءَ ھوار کن اِت۔ آٹو ریپلائز ءُ دوبارہ دیم دیگ بے دستخط بنت۔</string>
     <string name="settings_signature_text_title">دستخط ئے نبشتانک</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. بُرز ءِ دائیں کونے ءَ سئے ڈاٹ مینو ءَ ٹیپ کن اِت ءُ “محدودیں ترتیبات ءِ اجازت” ءَ گچین کن اِت</string>
     <string name="permission_restricted_step_confirm">3. پن یا فنگر پرنٹ ءِ گوما تصدیق کن اِت، پدا رو اِت ءُ پدا “اجازت” ءَ ٹیپ کن اِت</string>
     <string name="permission_restricted_note">رسائی ءِ اجازت دیگ ءِ اولی کوشست ءَ پد اے مینو ءَ “محدود ترتیبات ءِ اجازت” ءِ چیز گندگ بیت۔</string>
+    <string name="settings_search_hint">سرچ ئے ترتیبات</string>
+    <string name="settings_search_empty">ہچ وڑیں ترتیب نہ رستگ</string>
+    <string name="settings_section_rules">رھبند ءُ فلٹر</string>
+    <string name="settings_section_sim">سم کارڈ</string>
+    <string name="settings_notifications_off_hint">آؤکیں نوٹیفکیشن بند انت — ھاموشیں وھد ءُ یاد دہانی ءِ ھچ اثر نہ بیت۔</string>
+    <string name="settings_app_lock_status_on">پیغاماں پچ کنغ واستا پین لوٹیت</string>
+    <string name="settings_app_lock_status_off">بند · پیغام ءِ پچ کنگ ءِ ھاترا پن ءِ لوٹ اِنت</string>
+    <string name="settings_auto_backup_folder_hint">اولی بیک اپ فولڈرے گچین کن</string>
+    <string name="settings_licenses_title">اوپن سورس لائسنس</string>
+    <string name="settings_licenses_summary">اپاچی 2.0 ءُ سیمی مردم ءِ نوٹس</string>
+    <string name="settings_auto_backup_interval_title">بیک اپ فریکوئنسی</string>
 </resources>

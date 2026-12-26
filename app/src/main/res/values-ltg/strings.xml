@@ -115,7 +115,7 @@
     <string name="settings_export_summary">100 doc#1159 Vysus SMS i MMS saglobuot kai JSON failu itamā īreicē .</string>
     <string name="export_success">Eksportāts</string>
     <string name="export_failed">Navarēja eksportēt .</string>
-    <string name="settings_section_security">Drūseiba</string>
+    <string name="settings_section_security">Drūšeiba i privatums</string>
     <string name="settings_app_lock_title">Lītuotnis atslāga</string>
     <string name="settings_app_lock_summary">100 doc#1159 Vajag PIN kodu , lai atvārtu zinis .</string>
     <string name="settings_secure_window_title">Slēpt saturu lītuotņu puormaiņā</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Nav atrostys volūdys “%1$s”</string>
     <string name="settings_section_notifications">Paziņuojumi</string>
     <string name="settings_notifications_title">Īnuokūšūs ziņu paziņuojumi .</string>
-    <string name="settings_notifications_summary">Rōdeit paziņōjumus un dreizu atbiļdi uz jaunim SMS .</string>
+    <string name="settings_notifications_summary">100 doc#1159 Rōdeit paziņōjumus un dreizu atbiļdi uz jaunim SMS un MMS .</string>
     <string name="settings_notification_channel">Sistemys paziņuojumu īstatejumi .</string>
     <string name="settings_notification_channel_summary">Skaņa, vibracejis i Natraucej .</string>
     <string name="settings_section_default_sim">Nuklusātuo SIM karte</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Atiestateit iz nūklusātū .</string>
     <string name="chat_vibration_title">Vibracejis</string>
     <string name="chat_sound_custom">Pīlāguota skaņa</string>
-    <string name="settings_section_storage">Nūlyktova</string>
+    <string name="settings_section_storage">Kruotuve i dubliešona</string>
     <string name="settings_retention_title">Turēt zinis .</string>
     <string name="settings_retention_off">Iz myužim</string>
     <string name="settings_retention_days">%1$d dīnys</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Automātiskuos dubliešonys viesture</string>
     <string name="storage_backup_history_failed">naizadevīs</string>
     <string name="storage_backup_history_restore">Atjaunot</string>
-    <string name="settings_section_messages">Ziņuojumi</string>
+    <string name="settings_section_messages">Čati i ziņuojumi</string>
     <string name="settings_signature_title">Paroksts</string>
     <string name="settings_signature_summary">Pīvīnoj sovu parokstu izejūšajim SMS i MMS. Autoatbiļdis i atkuortuoti syutejumi palīk naparaksteiti.</string>
     <string name="settings_signature_text_title">Paroksta teksts .</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Pīsaskar treis punktu izvēlnei augšejā lobajā styurī i izavielej “Atļaut īrūbežuotus īstatejumus” .</string>
     <string name="permission_restricted_step_confirm">3. Apstyprynoj ar PIN voi pierstu nūspīdumu, ej atpakaļ i vēļreiz pīsakoņ “Atļaut” .</string>
     <string name="permission_restricted_note">Itamā izvēlnē piec pyrmuo mieginuojuma atļaut pīkļuvi pasaruoda punkts “Atļaut īrūbežuotus īstatejumus”.</string>
+    <string name="settings_search_hint">Mekliešonys īstatejumi .</string>
+    <string name="settings_search_empty">Nav atrosti īstatejumi .</string>
+    <string name="settings_section_rules">Nūteikumi i filtri</string>
+    <string name="settings_section_sim">SIM kartis .</string>
+    <string name="settings_notifications_off_hint">Īnuokūšī paziņuojumi ir izslāgti — klusuos stuņdis i atguodynuojumi nav nikaidys ītekmis.</string>
+    <string name="settings_app_lock_status_on">Īslēgts · PIN vajadzeigs, lai atvārtu Ziņuos</string>
+    <string name="settings_app_lock_status_off">Izslāgts · vajadzeigs PIN, lai atvārtu Ziņuos</string>
+    <string name="settings_auto_backup_folder_hint">100 doc#1159 Pyrma izavielej rezervis mapeiti .</string>
+    <string name="settings_licenses_title">Atvārtuo koda licencis .</string>
+    <string name="settings_licenses_summary">Apache 2.0 i trešūs pušu paziņuojumi .</string>
+    <string name="settings_auto_backup_interval_title">Dubļuošonys bīžums .</string>
 </resources>

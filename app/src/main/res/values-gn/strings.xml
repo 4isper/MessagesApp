@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Eñongatu opaite SMS ha MMS peteĩ JSON vore ramo ko tembipuru’ípe</string>
     <string name="export_success">Ojeguerahauka tetã ambuére</string>
     <string name="export_failed">Ndaikatúi ojegueraha ambue tetãme</string>
-    <string name="settings_section_security">Kyhyje\'ỹ</string>
+    <string name="settings_section_security">Seguridad &amp; privacidad rehegua</string>
     <string name="settings_app_lock_title">App bloqueo rehegua</string>
     <string name="settings_app_lock_summary">Eikotevẽ peteĩ PIN reipe’a hag̃ua Marandu</string>
     <string name="settings_secure_window_title">Oñomi contenido app switcher-pe</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Ndojejuhúi ñe’ẽ “%1$s”-pe g̃uarã.</string>
     <string name="settings_section_notifications">Marandukuéra</string>
     <string name="settings_notifications_title">Marandu oúva marandu</string>
-    <string name="settings_notifications_summary">Ehechauka momarandu ha embohovái pya’e SMS pyahúpe g̃uarã</string>
+    <string name="settings_notifications_summary">Ehechauka momarandu ha embohovái pya’e SMS ha MMS pyahúpe g̃uarã</string>
     <string name="settings_notification_channel">Sistema marandu ñemboheko</string>
     <string name="settings_notification_channel_summary">Sonido, vibración ha Ani Reperturba</string>
     <string name="settings_section_default_sim">SIM por defecto rehegua</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Oñemoĩjey ñepyrũrãme</string>
     <string name="chat_vibration_title">Vibración rehegua</string>
     <string name="chat_sound_custom">Sonido personalizado</string>
-    <string name="settings_section_storage">Mono\'õha</string>
+    <string name="settings_section_storage">Ñongatuha &amp; jekopytyjoja</string>
     <string name="settings_retention_title">Eñongatu marandu</string>
     <string name="settings_retention_off">Arerã</string>
     <string name="settings_retention_days">%1$d ára</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Tembiasakue jekopytyjoja ijeheguigua</string>
     <string name="storage_backup_history_failed">ñesẽvai</string>
     <string name="storage_backup_history_restore">Mbohekopyahu</string>
-    <string name="settings_section_messages">Marandukuéra</string>
+    <string name="settings_section_messages">Ñe’ẽñemi &amp; marandu</string>
     <string name="settings_signature_title">Teraguapy</string>
     <string name="settings_signature_summary">Emoĩ nde firma SMS ha MMS osẽvape. Umi auto-mbohovái ha umi envío opyta ndojefirmaiva’erã.</string>
     <string name="settings_signature_text_title">Texto firma rehegua</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Epoko pe menú mbohapy punto rehegua oĩva yvate gotyo akatúape ha eiporavo “Eheja umi configuración restringida” .</string>
     <string name="permission_restricted_step_confirm">3. Ñamoañete PIN térã huella digital rupive, jaha jey ha japoko jey “Apermiti” rehe</string>
     <string name="permission_restricted_note">Pe mba’e “Eheja umi configuración restringida” ojekuaa ko menúpe oñeha’ã rire peteĩha ojeheja hag̃ua ojeike.</string>
+    <string name="settings_search_hint">Ojeheka ñemboheko</string>
+    <string name="settings_search_empty">Ndojejuhúi ñemboheko</string>
+    <string name="settings_section_rules">Reglas &amp; filtro-kuéra rehegua</string>
+    <string name="settings_section_sim">Tarjeta SIM rehegua</string>
+    <string name="settings_notifications_off_hint">Umi marandu oúva oñembogue — aravo kirirĩ ha mandu’a ndorekói efecto.</string>
+    <string name="settings_app_lock_status_on">On · PIN oñeikotevẽva ojeipe’a hag̃ua Marandu</string>
+    <string name="settings_app_lock_status_off">Off · oikotevẽ peteĩ PIN ojeipe’a hag̃ua Marandu</string>
+    <string name="settings_auto_backup_folder_hint">Eiporavo raẽ peteĩ carpeta de copia de seguridad</string>
+    <string name="settings_licenses_title">Umi licencia código abierto rehegua</string>
+    <string name="settings_licenses_summary">Apache 2.0 ha mbohapýha marandu</string>
+    <string name="settings_auto_backup_interval_title">Frecuencia de copia de seguridad rehegua</string>
 </resources>

@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Simpan ngasengi SMS siagang MMS salaku file JSON ri anne perangkat</string>
     <string name="export_success">Niekspor</string>
     <string name="export_failed">takkulleai ni ekspor</string>
-    <string name="settings_section_security">Keamanan</string>
+    <string name="settings_section_security">Keamanan &amp; privasi</string>
     <string name="settings_app_lock_title">Kunci aplikasi</string>
     <string name="settings_app_lock_summary">Parallui PIN untuk ansungkei pesan</string>
     <string name="settings_secure_window_title">Ancokkoi konten ri app switcher</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Tena basa ni gappa untuk “%1$s”</string>
     <string name="settings_section_notifications">Notifikasi</string>
     <string name="settings_notifications_title">Pemberitahuan pesan antama</string>
-    <string name="settings_notifications_summary">Pappicinikangi pa\'pau siagang pa\'balasa\' linta\' untuk SMS beru</string>
+    <string name="settings_notifications_summary">Pappicinikangi pappakainga siagang pappiali linta untuk SMS siagang MMS beru</string>
     <string name="settings_notification_channel">Pangngatoroang pa\'pau sistem</string>
     <string name="settings_notification_channel_summary">Sa\'ra, getaran siagang teako ganggu</string>
     <string name="settings_section_default_sim">SIM bawaan</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Reset mange ri default</string>
     <string name="chat_vibration_title">Getaran</string>
     <string name="chat_sound_custom">Sa\'ra khusus</string>
-    <string name="settings_section_storage">Pammolikan</string>
+    <string name="settings_section_storage">Pammolikang siagang cadangan</string>
     <string name="settings_retention_title">Paentengi pesan</string>
     <string name="settings_retention_off">Salamana</string>
     <string name="settings_retention_days">%1$d allo</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Riwaya cadangan otomatis</string>
     <string name="storage_backup_history_failed">gagala</string>
     <string name="storage_backup_history_restore">Appakamulih</string>
-    <string name="settings_section_messages">Pesan</string>
+    <string name="settings_section_messages">Chat &amp; pesan</string>
     <string name="settings_signature_title">Tanda tangan</string>
     <string name="settings_signature_summary">tambai tanda tangannu ri SMS siagang MMS assulu. Pa\'balasa\' otomatis siagang pa\'kiring ammotere\' anre\' na\'kulle nitandatangani.</string>
     <string name="settings_signature_text_title">Teks tanda tangan</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Ketuk menu tallu titik ri sudu kanang rate nampa pilei “Ijinkan pengaturan terbatas”</string>
     <string name="permission_restricted_step_confirm">3. Konfirmasi siagang PIN atau sidik jari, ammotere siagang tap “Allow” pole</string>
     <string name="permission_restricted_note">Item “Izinkan pengaturan terbatas” ammumba ri menu anne ribokoangna usaha maka se’re untu’ ngijinkan akses.</string>
+    <string name="settings_search_hint">Pa\'sadiaang pa\'boya</string>
+    <string name="settings_search_empty">Tena pangaturanna ni gappa</string>
+    <string name="settings_section_rules">Atorang siagang saringan</string>
+    <string name="settings_section_sim">kartu sim</string>
+    <string name="settings_notifications_off_hint">Pemberitahuan antama matei — jam tenang siagang pappakainga tena wassele.</string>
+    <string name="settings_app_lock_status_on">On · PIN niparalluangi untu\' ansungkei pesan</string>
+    <string name="settings_app_lock_status_off">Off · parallui PIN untuk ansungkei pesan</string>
+    <string name="settings_auto_backup_folder_hint">Pilei folder cadangan riolo</string>
+    <string name="settings_licenses_title">Lisensi sumber terbuka</string>
+    <string name="settings_licenses_summary">Apache 2.0 siagang pemberitahuan pihak maka tallu</string>
+    <string name="settings_auto_backup_interval_title">Frekuensi cadangan</string>
 </resources>

@@ -115,7 +115,7 @@
     <string name="settings_export_summary">এই ডিভাইচত সকলো SMS আৰু MMS এটা JSON ফাইল হিচাপে সংৰক্ষণ কৰক</string>
     <string name="export_success">ৰপ্তানি কৰা হৈছে</string>
     <string name="export_failed">ৰপ্তানি কৰিব পৰা নগ\'ল</string>
-    <string name="settings_section_security">সুৰক্ষা</string>
+    <string name="settings_section_security">নিৰাপত্তা আৰু গোপনীয়তা</string>
     <string name="settings_app_lock_title">এপ লক</string>
     <string name="settings_app_lock_summary">বাৰ্তাসমূহ খোলিবলৈ এটা পিনৰ প্ৰয়োজন</string>
     <string name="settings_secure_window_title">এপ চুইচাৰত বিষয়বস্তু লুকুৱাওক</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">“%1$s”ৰ বাবে কোনো ভাষা পোৱা নগ\'ল</string>
     <string name="settings_section_notifications">জাননীসমূহ</string>
     <string name="settings_notifications_title">অহা বাৰ্তাৰ জাননী</string>
-    <string name="settings_notifications_summary">নতুন এছএমএছৰ বাবে জাননী আৰু দ্ৰুত উত্তৰ দেখুৱাওক</string>
+    <string name="settings_notifications_summary">নতুন এছএমএছ আৰু এমএমএছৰ বাবে জাননী আৰু দ্ৰুত উত্তৰ দেখুৱাওক</string>
     <string name="settings_notification_channel">চিস্টেম অধিসূচনা সংহতিসমূহ</string>
     <string name="settings_notification_channel_summary">শব্দ, কম্পন আৰু বিঘ্নিত নকৰিব</string>
     <string name="settings_section_default_sim">অবিকল্পিত চিম</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">অবিকল্পিতলৈ পুনৰায় সেট কৰক</string>
     <string name="chat_vibration_title">কম্পন</string>
     <string name="chat_sound_custom">কাষ্টম শব্দ</string>
-    <string name="settings_section_storage">সংৰক্ষণ</string>
+    <string name="settings_section_storage">সংৰক্ষণ আৰু বেকআপ</string>
     <string name="settings_retention_title">বাৰ্তা ৰাখক</string>
     <string name="settings_retention_off">চিৰদিন</string>
     <string name="settings_retention_days">%1$d দিন</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">স্বয়ংক্ৰিয় বেকআপ ইতিহাস</string>
     <string name="storage_backup_history_failed">ব্যৰ্থ হৈছিল</string>
     <string name="storage_backup_history_restore">পুনৰ সঞ্চয় কৰা</string>
-    <string name="settings_section_messages">বাৰ্তাসমূহ</string>
+    <string name="settings_section_messages">আড্ডা আৰু বাৰ্তা</string>
     <string name="settings_signature_title">চহী</string>
     <string name="settings_signature_summary">আউটগোয়িং এছএমএছ আৰু এমএমএছত আপোনাৰ স্বাক্ষৰ যোগ কৰক। অটো-উত্তৰ আৰু পুনৰ প্ৰেৰণসমূহ স্বাক্ষৰহীন হৈ থাকে।</string>
     <string name="settings_signature_text_title">স্বাক্ষৰ লিখা</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. ওপৰৰ সোঁফালৰ চুকত থকা তিনিটা বিন্দুৰ মেনু টেপ কৰক আৰু “নিষিদ্ধ ছেটিংছৰ অনুমতি দিয়ক” বাছক।</string>
     <string name="permission_restricted_step_confirm">3. পিন বা আঙুলিৰ ছাপৰ সহায়ত নিশ্চিত কৰক, পিছলৈ যাওক আৰু পুনৰ “অনুমতি দিয়ক” টেপ কৰক</string>
     <string name="permission_restricted_note">অভিগমৰ অনুমতি দিয়াৰ প্ৰথম প্ৰচেষ্টাৰ পিছত এই মেনুত “নিষিদ্ধ সংহতিসমূহৰ অনুমতি দিয়ক” বস্তুটো ওলায়।</string>
+    <string name="settings_search_hint">সন্ধান ছেটিংছ</string>
+    <string name="settings_search_empty">কোনো ছেটিংছ পোৱা নগ\'ল</string>
+    <string name="settings_section_rules">নিয়ম আৰু ফিল্টাৰ</string>
+    <string name="settings_section_sim">চিম কাৰ্ড</string>
+    <string name="settings_notifications_off_hint">অহা জাননীসমূহ বন্ধ — নিস্তব্ধ সময় আৰু সোঁৱৰাই দিয়াৰ কোনো প্ৰভাৱ নাই।</string>
+    <string name="settings_app_lock_status_on">অন ​​· বাৰ্তা খোলিবলৈ পিনৰ প্ৰয়োজন</string>
+    <string name="settings_app_lock_status_off">অফ · বাৰ্তাসমূহ খোলিবলৈ এটা পিনৰ প্ৰয়োজন</string>
+    <string name="settings_auto_backup_folder_hint">প্ৰথমে এটা বেকআপ ফোল্ডাৰ বাছক</string>
+    <string name="settings_licenses_title">মুক্ত উৎস অনুজ্ঞাপত্ৰসমূহ</string>
+    <string name="settings_licenses_summary">Apache 2.0 আৰু তৃতীয় পক্ষৰ জাননী</string>
+    <string name="settings_auto_backup_interval_title">বেকআপ ফ্ৰিকুৱেন্সি</string>
 </resources>

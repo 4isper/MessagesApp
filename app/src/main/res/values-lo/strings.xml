@@ -115,7 +115,7 @@
     <string name="settings_export_summary">ບັນທຶກ SMS ແລະ MMS ທັງໝົດເປັນໄຟລ໌ JSON ໃນອຸປະກອນນີ້</string>
     <string name="export_success">ສົ່ງອອກ</string>
     <string name="export_failed">ບໍ່ສາມາດສົ່ງອອກໄດ້</string>
-    <string name="settings_section_security">ຄວາມປອດໄພ</string>
+    <string name="settings_section_security">ຄວາມປອດໄພ &amp; ຄວາມເປັນສ່ວນຕົວ</string>
     <string name="settings_app_lock_title">ລັອກແອັບ</string>
     <string name="settings_app_lock_summary">ຕ້ອງການ PIN ເພື່ອເປີດ Messages</string>
     <string name="settings_secure_window_title">ເຊື່ອງເນື້ອຫາຢູ່ໃນຕົວປ່ຽນແອັບ</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">ບໍ່ພົບພາສາສຳລັບ “%1$s”</string>
     <string name="settings_section_notifications">ການແຈ້ງເຕືອນ</string>
     <string name="settings_notifications_title">ການແຈ້ງເຕືອນຂໍ້ຄວາມເຂົ້າມາ</string>
-    <string name="settings_notifications_summary">ສະແດງການແຈ້ງເຕືອນ ແລະຕອບກັບດ່ວນສຳລັບ SMS ໃໝ່</string>
+    <string name="settings_notifications_summary">ສະແດງການແຈ້ງເຕືອນ ແລະຕອບກັບດ່ວນສຳລັບ SMS ແລະ MMS ໃໝ່</string>
     <string name="settings_notification_channel">ການຕັ້ງຄ່າການແຈ້ງເຕືອນລະບົບ</string>
     <string name="settings_notification_channel_summary">ສຽງ, ການສັ່ນສະເທືອນ ແລະ ຫ້າມລົບກວນ</string>
     <string name="settings_section_default_sim">SIM ເລີ່ມຕົ້ນ</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">ຣີເຊັດເປັນຄ່າເລີ່ມຕົ້ນ</string>
     <string name="chat_vibration_title">ການສັ່ນສະເທືອນ</string>
     <string name="chat_sound_custom">ສຽງແບບກຳນົດເອງ</string>
-    <string name="settings_section_storage">ການເກັບຮັກສາ</string>
+    <string name="settings_section_storage">ການເກັບຮັກສາ &amp; ສໍາຮອງຂໍ້ມູນ</string>
     <string name="settings_retention_title">ຮັກສາຂໍ້ຄວາມ</string>
     <string name="settings_retention_off">ຕະຫຼອດໄປ</string>
     <string name="settings_retention_days">%1$d ມື້</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">ປະຫວັດການສໍາຮອງຂໍ້ມູນອັດຕະໂນມັດ</string>
     <string name="storage_backup_history_failed">ລົ້ມເຫລວ</string>
     <string name="storage_backup_history_restore">ຟື້ນຟູ</string>
-    <string name="settings_section_messages">ຂໍ້ຄວາມ</string>
+    <string name="settings_section_messages">ການສົນທະນາ ແລະຂໍ້ຄວາມ</string>
     <string name="settings_signature_title">ລາຍເຊັນ</string>
     <string name="settings_signature_summary">ເພີ່ມລາຍເຊັນຂອງທ່ານໃສ່ SMS ແລະ MMS ຂາອອກ. ການຕອບຄືນອັດຕະໂນມັດ ແລະ ການສົ່ງຄືນຍັງບໍ່ມີລາຍເຊັນ.</string>
     <string name="settings_signature_text_title">ຂໍ້ຄວາມລາຍເຊັນ</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. ແຕະທີ່ເມນູສາມຈຸດຢູ່ມຸມຂວາເທິງ ແລະເລືອກ “ອະນຸຍາດການຕັ້ງຄ່າທີ່ຈຳກັດ”.</string>
     <string name="permission_restricted_step_confirm">3. ຢືນຢັນດ້ວຍ PIN ຫຼືລາຍນິ້ວມື, ກັບໄປແລະແຕະ “ອະນຸຍາດ” ອີກຄັ້ງ</string>
     <string name="permission_restricted_note">ລາຍການ “ອະນຸຍາດການຕັ້ງຄ່າຈຳກັດ” ຈະປາກົດຢູ່ໃນເມນູນີ້ຫຼັງຈາກຄວາມພະຍາຍາມທໍາອິດເພື່ອອະນຸຍາດໃຫ້ເຂົ້າເຖິງ.</string>
+    <string name="settings_search_hint">ການຕັ້ງຄ່າການຊອກຫາ</string>
+    <string name="settings_search_empty">ບໍ່ພົບການຕັ້ງຄ່າ</string>
+    <string name="settings_section_rules">ກົດລະບຽບ &amp; ການກັ່ນຕອງ</string>
+    <string name="settings_section_sim">ຊິມກາດ</string>
+    <string name="settings_notifications_off_hint">ການແຈ້ງເຕືອນຂາເຂົ້າຖືກປິດໄວ້ — ຊົ່ວໂມງງຽບ ແລະການແຈ້ງເຕືອນບໍ່ມີຜົນ.</string>
+    <string name="settings_app_lock_status_on">ເປີດ · ຕ້ອງໃຊ້ PIN ເພື່ອເປີດ Messages</string>
+    <string name="settings_app_lock_status_off">ປິດ · ຕ້ອງການ PIN ເພື່ອເປີດ Messages</string>
+    <string name="settings_auto_backup_folder_hint">ເລືອກໂຟນເດີສຳຮອງກ່ອນ</string>
+    <string name="settings_licenses_title">ໃບອະນຸຍາດແຫຼ່ງເປີດ</string>
+    <string name="settings_licenses_summary">Apache 2.0 ແລະແຈ້ງການພາກສ່ວນທີສາມ</string>
+    <string name="settings_auto_backup_interval_title">ຄວາມຖີ່ຂອງການສໍາຮອງຂໍ້ມູນ</string>
 </resources>

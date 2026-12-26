@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Chengetedza zveshe SMS ne MMS se JSON faira pane iyi mudziyo .</string>
     <string name="export_success">Zvakatengeswa</string>
     <string name="export_failed">Hazvina kukwanisa kuendesa kunze</string>
-    <string name="settings_section_security">Kuchengetedzeka</string>
+    <string name="settings_section_security">Kuchengeteka &amp; kuvanzika</string>
     <string name="settings_app_lock_title">App inovharwa</string>
     <string name="settings_app_lock_summary">Inoda PIN kuti uvhure Mashoko</string>
     <string name="settings_secure_window_title">Hisha zviri mukati mechirongwa chinoshandura</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Hapana mitauro yakawanikwa ye \"%1$s\" .</string>
     <string name="settings_section_notifications">Zviziviso</string>
     <string name="settings_notifications_title">Zviziviso zvemashoko anopinda</string>
-    <string name="settings_notifications_summary">Kombidze zviziviso uye nekukurumidza kupindura SMS itsva</string>
+    <string name="settings_notifications_summary">Kombidze zviziviso uye nekukurumidza kupindura kune itsva SMS uye MMS</string>
     <string name="settings_notification_channel">Sisitimu yekuzivisa marongero</string>
     <string name="settings_notification_channel_summary">Ruzha, kudengenyeka uye Usavhiringidze .</string>
     <string name="settings_section_default_sim">SIM yakajairika</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Reset kune yakajairika</string>
     <string name="chat_vibration_title">Kudengenyeka</string>
     <string name="chat_sound_custom">Ruzha rwetsika</string>
-    <string name="settings_section_storage">Kuviga</string>
+    <string name="settings_section_storage">Kuchengeta &amp; kuchengetedza</string>
     <string name="settings_retention_title">Chengeta mashoko .</string>
     <string name="settings_retention_off">Nariini</string>
     <string name="settings_retention_days">%1$d mazuwa</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Nhoroondo yekuchengetedza-kuchengetedza</string>
     <string name="storage_backup_history_failed">kuphosa</string>
     <string name="storage_backup_history_restore">Kupetudza</string>
-    <string name="settings_section_messages">Mashoko</string>
+    <string name="settings_section_messages">Chats &amp; mashoko</string>
     <string name="settings_signature_title">Sinayi</string>
     <string name="settings_signature_summary">Wedzera chinyorwa chako kune SMS uye MMS inobuda. Auto-inopindura uye inotumira zvakare inogara isina kusainwa.</string>
     <string name="settings_signature_text_title">Mazwi ekusayina</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Tokonya menyu ine madhodhi matatu iri pakona yepamusoro-kurudyi uye sarudza \"Bvumidza zvirongwa zvakarambidzwa\" .</string>
     <string name="permission_restricted_step_confirm">3. Simbisa ne PIN kana zvigunwe, dzokera uye tora \"Bvumidza\" zvakare .</string>
     <string name="permission_restricted_note">“Bvumidza zviro zvakarambidzwa” zvinooneka mumenyu iyi mushure mokuedza kwekutanga kubvumira kupinda.</string>
+    <string name="settings_search_hint">Tsvaka zvirongwa</string>
+    <string name="settings_search_empty">Hapana zvirongwa zvakawanikwa</string>
+    <string name="settings_section_rules">Mitemo &amp; zvisefo</string>
+    <string name="settings_section_sim">SIM makadhi .</string>
+    <string name="settings_notifications_off_hint">Zviziviso zvinopinda zvakadzimwa — maawa akanyarara uye zviyeuchidzo hazvina zvazvinoita.</string>
+    <string name="settings_app_lock_status_on">On · PIN inodiwa kuvhura Mashoko</string>
+    <string name="settings_app_lock_status_off">Off · zvinoda PIN kuti uvhure Mashoko</string>
+    <string name="settings_auto_backup_folder_hint">Sarudza faira rekuchengetedza kutanga .</string>
+    <string name="settings_licenses_title">Marezinesi akavhurika</string>
+    <string name="settings_licenses_summary">Apache 2.0 uye zviziviso zvechitatu-bato .</string>
+    <string name="settings_auto_backup_interval_title">Kuchengetedza kakawanda</string>
 </resources>

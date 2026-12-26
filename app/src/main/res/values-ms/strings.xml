@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Simpan semua SMS dan MMS sebagai fail JSON pada peranti ini</string>
     <string name="export_success">Dieksport</string>
     <string name="export_failed">Tidak dapat mengeksport</string>
-    <string name="settings_section_security">Keselamatan</string>
+    <string name="settings_section_security">Keselamatan &amp; privasi</string>
     <string name="settings_app_lock_title">Kunci apl</string>
     <string name="settings_app_lock_summary">Memerlukan PIN untuk membuka Messages</string>
     <string name="settings_secure_window_title">Sembunyikan kandungan dalam penukar apl</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Tiada bahasa ditemui untuk \"%1$s\"</string>
     <string name="settings_section_notifications">Pemberitahuan</string>
     <string name="settings_notifications_title">Pemberitahuan mesej masuk</string>
-    <string name="settings_notifications_summary">Tunjukkan pemberitahuan dan balasan pantas untuk SMS baharu</string>
+    <string name="settings_notifications_summary">Tunjukkan pemberitahuan dan balasan pantas untuk SMS dan MMS baharu</string>
     <string name="settings_notification_channel">Tetapan pemberitahuan sistem</string>
     <string name="settings_notification_channel_summary">Bunyi, getaran dan Jangan Ganggu</string>
     <string name="settings_section_default_sim">SIM lalai</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Tetapkan semula kepada lalai</string>
     <string name="chat_vibration_title">Getaran</string>
     <string name="chat_sound_custom">Bunyi tersuai</string>
-    <string name="settings_section_storage">Penyimpanan</string>
+    <string name="settings_section_storage">Storan &amp; sandaran</string>
     <string name="settings_retention_title">Simpan mesej</string>
     <string name="settings_retention_off">Selamanya</string>
     <string name="settings_retention_days">%1$d hari</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Sejarah auto-sandar</string>
     <string name="storage_backup_history_failed">gagal</string>
     <string name="storage_backup_history_restore">Pulihkan</string>
-    <string name="settings_section_messages">Mesej</string>
+    <string name="settings_section_messages">Sembang &amp; mesej</string>
     <string name="settings_signature_title">Tandatangan</string>
     <string name="settings_signature_summary">Tambahkan tandatangan anda pada SMS dan MMS keluar. Balasan automatik dan hantaran semula kekal tidak ditandatangani.</string>
     <string name="settings_signature_text_title">Teks tandatangan</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Ketik menu tiga titik di penjuru kanan sebelah atas dan pilih \"Benarkan tetapan terhad\"</string>
     <string name="permission_restricted_step_confirm">3. Sahkan dengan PIN atau cap jari, kembali dan ketik \"Benarkan\" sekali lagi</string>
     <string name="permission_restricted_note">Item \"Benarkan tetapan terhad\" muncul dalam menu ini selepas percubaan pertama untuk membenarkan akses.</string>
+    <string name="settings_search_hint">Tetapan carian</string>
+    <string name="settings_search_empty">Tiada tetapan ditemui</string>
+    <string name="settings_section_rules">Peraturan &amp; penapis</string>
+    <string name="settings_section_sim">kad SIM</string>
+    <string name="settings_notifications_off_hint">Pemberitahuan masuk dimatikan — waktu senyap dan peringatan tidak memberi kesan.</string>
+    <string name="settings_app_lock_status_on">Hidup · PIN diperlukan untuk membuka Mesej</string>
+    <string name="settings_app_lock_status_off">Mati · memerlukan PIN untuk membuka Mesej</string>
+    <string name="settings_auto_backup_folder_hint">Pilih folder sandaran dahulu</string>
+    <string name="settings_licenses_title">Lesen sumber terbuka</string>
+    <string name="settings_licenses_summary">Apache 2.0 dan notis pihak ketiga</string>
+    <string name="settings_auto_backup_interval_title">Kekerapan sandaran</string>
 </resources>

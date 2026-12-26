@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Desa tots els SMS i MMS com a fitxer JSON en aquest dispositiu</string>
     <string name="export_success">Exportat</string>
     <string name="export_failed">No s\'ha pogut exportar</string>
-    <string name="settings_section_security">Seguretat</string>
+    <string name="settings_section_security">Seguretat i privadesa</string>
     <string name="settings_app_lock_title">Bloqueig de l\'aplicació</string>
     <string name="settings_app_lock_summary">Requereix un PIN per obrir Missatges</string>
     <string name="settings_secure_window_title">Amaga el contingut al commutador d\'aplicacions</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">No s\'han trobat idiomes per a “%1$s”</string>
     <string name="settings_section_notifications">Notificacions</string>
     <string name="settings_notifications_title">Notificacions de missatges entrants</string>
-    <string name="settings_notifications_summary">Mostra les notificacions i la resposta ràpida per a SMS nous</string>
+    <string name="settings_notifications_summary">Mostra les notificacions i la resposta ràpida per a nous SMS i MMS</string>
     <string name="settings_notification_channel">Configuració de notificacions del sistema</string>
     <string name="settings_notification_channel_summary">So, vibració i No Molestis</string>
     <string name="settings_section_default_sim">SIM per defecte</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Restableix els valors predeterminats</string>
     <string name="chat_vibration_title">Vibració</string>
     <string name="chat_sound_custom">So personalitzat</string>
-    <string name="settings_section_storage">Emmagatzematge</string>
+    <string name="settings_section_storage">Emmagatzematge i còpia de seguretat</string>
     <string name="settings_retention_title">Conserveu els missatges</string>
     <string name="settings_retention_off">Per sempre</string>
     <string name="settings_retention_days">%1$d dies</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Historial de còpies de seguretat automàtica</string>
     <string name="storage_backup_history_failed">fracassat</string>
     <string name="storage_backup_history_restore">Restaurar</string>
-    <string name="settings_section_messages">Missatges</string>
+    <string name="settings_section_messages">Xats i missatges</string>
     <string name="settings_signature_title">Signatura</string>
     <string name="settings_signature_summary">Afegeix la teva signatura als SMS i MMS sortints. Les respostes automàtiques i els reenviaments es mantenen sense signar.</string>
     <string name="settings_signature_text_title">Text de la signatura</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Toqueu el menú de tres punts a l\'extrem superior dret i trieu \"Permetre la configuració restringida\"</string>
     <string name="permission_restricted_step_confirm">3. Confirmeu amb PIN o empremta digital, torneu enrere i torneu a tocar \"Permetre\".</string>
     <string name="permission_restricted_note">L\'element \"Permet la configuració restringida\" apareix en aquest menú després del primer intent de permetre l\'accés.</string>
+    <string name="settings_search_hint">Configuració de cerca</string>
+    <string name="settings_search_empty">No s\'ha trobat cap configuració</string>
+    <string name="settings_section_rules">Regles i filtres</string>
+    <string name="settings_section_sim">Targetes SIM</string>
+    <string name="settings_notifications_off_hint">Les notificacions entrants estan desactivades: les hores tranquil·les i els recordatoris no tenen cap efecte.</string>
+    <string name="settings_app_lock_status_on">Activat · Cal un PIN per obrir Missatges</string>
+    <string name="settings_app_lock_status_off">Desactivat · requereix un PIN per obrir Missatges</string>
+    <string name="settings_auto_backup_folder_hint">Trieu primer una carpeta de còpia de seguretat</string>
+    <string name="settings_licenses_title">Llicències de codi obert</string>
+    <string name="settings_licenses_summary">Apache 2.0 i avisos de tercers</string>
+    <string name="settings_auto_backup_interval_title">Freqüència de còpia de seguretat</string>
 </resources>

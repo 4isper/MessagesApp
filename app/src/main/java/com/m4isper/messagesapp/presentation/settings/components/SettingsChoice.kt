@@ -27,12 +27,15 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.heading
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.m4isper.messagesapp.ui.components.AppBottomSheet
@@ -60,15 +63,20 @@ fun SettingsSection(
         modifier =
             Modifier
                 .fillMaxWidth()
-                .padding(horizontal = spacing.m, vertical = spacing.xs),
+                .padding(horizontal = spacing.m, vertical = spacing.s),
     ) {
         Column(modifier = Modifier.padding(vertical = spacing.s)) {
-            Text(
-                text = title,
-                style = MaterialTheme.typography.titleSmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-                modifier = Modifier.padding(horizontal = spacing.m, vertical = spacing.xs),
-            )
+            if (title.isNotBlank()) {
+                Text(
+                    text = title,
+                    style = MaterialTheme.typography.titleSmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    modifier =
+                        Modifier
+                            .padding(horizontal = spacing.m, vertical = spacing.xs)
+                            .semantics { heading() },
+                )
+            }
             Column(modifier = Modifier.selectableGroup()) {
                 content()
             }
@@ -84,6 +92,7 @@ fun SettingsChoiceRow(
     value: String,
     onClick: () -> Unit,
     testTag: String,
+    enabled: Boolean = true,
 ) {
     val spacing = LocalSpacing.current
     Row(
@@ -92,7 +101,8 @@ fun SettingsChoiceRow(
             Modifier
                 .fillMaxWidth()
                 .testTag(testTag)
-                .clickable(role = Role.Button, onClick = onClick)
+                .alpha(if (enabled) ENABLED_ALPHA else DISABLED_ALPHA)
+                .clickable(enabled = enabled, role = Role.Button, onClick = onClick)
                 .heightIn(min = spacing.xxl + spacing.xl)
                 .padding(horizontal = spacing.m, vertical = spacing.xs),
     ) {
@@ -134,6 +144,7 @@ fun SettingsActionRow(
     testTag: String,
     subtitle: String? = null,
     trailingIcon: ImageVector = Icons.AutoMirrored.Filled.KeyboardArrowRight,
+    enabled: Boolean = true,
 ) {
     val spacing = LocalSpacing.current
     Row(
@@ -142,7 +153,8 @@ fun SettingsActionRow(
             Modifier
                 .fillMaxWidth()
                 .testTag(testTag)
-                .clickable(role = Role.Button, onClick = onClick)
+                .alpha(if (enabled) ENABLED_ALPHA else DISABLED_ALPHA)
+                .clickable(enabled = enabled, role = Role.Button, onClick = onClick)
                 .heightIn(min = spacing.xxl + spacing.xl)
                 .padding(horizontal = spacing.m, vertical = spacing.xs),
     ) {
@@ -162,7 +174,7 @@ fun SettingsActionRow(
                     text = subtitle,
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    maxLines = if (LocalDensity.current.fontScale >= LARGE_FONT_SCALE) 2 else 1,
+                    maxLines = 2,
                     overflow = TextOverflow.Ellipsis,
                     modifier = Modifier.testTag("${testTag}_subtitle"),
                 )
@@ -185,6 +197,7 @@ fun SettingsSwitch(
     onCheckedChange: (Boolean) -> Unit,
     testTag: String,
     description: String? = null,
+    enabled: Boolean = true,
 ) {
     val spacing = LocalSpacing.current
     Row(
@@ -193,7 +206,9 @@ fun SettingsSwitch(
             Modifier
                 .fillMaxWidth()
                 .testTag(testTag)
+                .alpha(if (enabled) ENABLED_ALPHA else DISABLED_ALPHA)
                 .toggleable(
+                    enabled = enabled,
                     value = checked,
                     role = Role.Switch,
                     onValueChange = onCheckedChange,
@@ -225,8 +240,39 @@ fun SettingsSwitch(
         Switch(
             checked = checked,
             onCheckedChange = null,
+            enabled = enabled,
         )
     }
+}
+
+/** Подзаголовок внутри карточки: например, имя SIM перед её звуком и вибрацией. */
+@Composable
+fun SettingsSubheading(
+    title: String,
+    modifier: Modifier = Modifier,
+) {
+    val spacing = LocalSpacing.current
+    Text(
+        text = title,
+        style = MaterialTheme.typography.labelLarge,
+        color = MaterialTheme.colorScheme.primary,
+        modifier = modifier.padding(start = spacing.m, end = spacing.m, top = spacing.s, bottom = spacing.xs),
+    )
+}
+
+/** Пояснение между строками: не действие и не настройка (например, почему строки неактивны). */
+@Composable
+fun SettingsNote(
+    text: String,
+    modifier: Modifier = Modifier,
+) {
+    val spacing = LocalSpacing.current
+    Text(
+        text = text,
+        style = MaterialTheme.typography.bodySmall,
+        color = MaterialTheme.colorScheme.onSurfaceVariant,
+        modifier = modifier.padding(horizontal = spacing.m, vertical = spacing.xs),
+    )
 }
 
 /** Строка справочных данных: версия приложения и подобное. */
@@ -329,3 +375,5 @@ fun SettingsLeadingIcon(
 
 /** Порог крупного шрифта: подписи строк настроек получают вторую строку. */
 private const val LARGE_FONT_SCALE = 1.5f
+private const val ENABLED_ALPHA = 1f
+private const val DISABLED_ALPHA = 0.38f

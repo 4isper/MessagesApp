@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Vhulungani SMS na MMS dzoṱhe sa faela ya JSON kha tshishumiswa itshi</string>
     <string name="export_success">Zwo rumelwa nnḓa</string>
     <string name="export_failed">A thi koni u rumela nnḓa</string>
-    <string name="settings_section_security">Tsireledzo</string>
+    <string name="settings_section_security">Tsireledzo &amp; tshiphiri</string>
     <string name="settings_app_lock_title">Khiya app</string>
     <string name="settings_app_lock_summary">U ṱoḓa PIN u vula milaedza</string>
     <string name="settings_secure_window_title">U dzumba zwi re ngomu kha tshitshimbi tsha app</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Ahuna nyambo dzo wanalaho dza “%1$s”</string>
     <string name="settings_section_notifications">Nḓivhadzo</string>
     <string name="settings_notifications_title">Nḓivhadzo dza milaedza i dzhenaho</string>
-    <string name="settings_notifications_summary">Sumbedzani nḓivhadzo na phindulo nga u ṱavhanya ya SMS ntswa</string>
+    <string name="settings_notifications_summary">Sumbedzani nḓivhadzo na phindulo nga u ṱavhanya ya SMS na MMS ntswa</string>
     <string name="settings_notification_channel">Zwiṱirathedzhi zwa nḓivhadzo ya sisiṱeme</string>
     <string name="settings_notification_channel_summary">Mubvumo, u dzinginyea na U sa Thithisa .</string>
     <string name="settings_section_default_sim">SIM ya mvelele</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Setha hafhu kha mvelele</string>
     <string name="chat_vibration_title">U dzinginyea</string>
     <string name="chat_sound_custom">Mubvumo wo khetheaho</string>
-    <string name="settings_section_storage">Mbulungo</string>
+    <string name="settings_section_storage">Vhudzulo &amp; bekhaphu</string>
     <string name="settings_retention_title">Vhulungani milaedza</string>
     <string name="settings_retention_off">U ya nga hu sa gumi</string>
     <string name="settings_retention_days">%1$d maduvha</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Ḓivhazwakale ya u ḓi-bekha</string>
     <string name="storage_backup_history_failed">feila</string>
     <string name="storage_backup_history_restore">Vhuedzedza</string>
-    <string name="settings_section_messages">Milaedza</string>
+    <string name="settings_section_messages">Nyambedzano na milaedza</string>
     <string name="settings_signature_title">Tsaino</string>
     <string name="settings_signature_summary">Engedzani u saina haṋu kha SMS na MMS dzi bvaho. Phindulo dza u ḓiitela na u rumela hafhu zwi dzula zwi songo sainiwa.</string>
     <string name="settings_signature_text_title">Maṅwalo a u saina</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Kha vha ṋaṋise kha menyu wa madodo mararu kha khona ya nṱha-nga-tsha u ḽa nahone vha khethe “Tendela zwishumiswa zwo thivhelwaho” .</string>
     <string name="permission_restricted_step_confirm">3. Ṱhogomelani nga PIN kana minwe, vhuyelelani murahu ni ṱoḓe “Tendela” hafhu .</string>
     <string name="permission_restricted_note">Tshithu tshine tsha ri “Tendela zwishumiswa zwo thivhelwaho” tshi bvelela kha menyu uyu nga murahu ha u lingedza lwa u thoma u tendela u swikelela.</string>
+    <string name="settings_search_hint">Zwishumiswa zwa u setsha</string>
+    <string name="settings_search_empty">Ahuna zwishumiswa zwo wanalaho</string>
+    <string name="settings_section_rules">Milayo &amp; zwiṱuṱuwedzi</string>
+    <string name="settings_section_sim">SIM khadi</string>
+    <string name="settings_notifications_off_hint">Nḓivhadzo dzi dzhenaho dzo dzimiwa — awara dzo dzikaho na khumbudzo a zwi na mvelelo.</string>
+    <string name="settings_app_lock_status_on">Kha · PIN i ṱoḓea u vula Milaedza</string>
+    <string name="settings_app_lock_status_off">Off · ṱoḓa PIN u vula milaedza</string>
+    <string name="settings_auto_backup_folder_hint">Khethani foldara ya bekhaphu u thoma</string>
+    <string name="settings_licenses_title">Laisentsi dza tshisima tsho vuleaho</string>
+    <string name="settings_licenses_summary">Apache 2.0 na nḓivhadzo dza vhaṅwe</string>
+    <string name="settings_auto_backup_interval_title">Tshifhinga tsha bekhaphu</string>
 </resources>

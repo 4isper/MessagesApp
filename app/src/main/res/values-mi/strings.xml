@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Tiakina nga SMS me te MMS katoa hei konae JSON ki tenei taputapu</string>
     <string name="export_success">Kua kaweake</string>
     <string name="export_failed">Kāore i taea te kaweake</string>
-    <string name="settings_section_security">Haumarutanga</string>
+    <string name="settings_section_security">Haumarutanga me te tūmataiti</string>
     <string name="settings_app_lock_title">Maukati taupānga</string>
     <string name="settings_app_lock_summary">Me tono PIN hei whakatuwhera i nga Karere</string>
     <string name="settings_secure_window_title">Huna ihirangi i roto i te kaihuri taupānga</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Karekau he reo i kitea mo \"%1$s\"</string>
     <string name="settings_section_notifications">Whakamōhiotanga</string>
     <string name="settings_notifications_title">Nga whakamohiotanga karere taumai</string>
-    <string name="settings_notifications_summary">Whakaatuhia nga panui me te whakautu tere mo te SMS hou</string>
+    <string name="settings_notifications_summary">Whakaatuhia nga whakamohiotanga me te whakautu tere mo te SMS me te MMS hou</string>
     <string name="settings_notification_channel">Tautuhinga whakamohiotanga punaha</string>
     <string name="settings_notification_channel_summary">Oro, wiri me Kaua e Rararo</string>
     <string name="settings_section_default_sim">Sim taunoa</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Tautuhi ki te taunoa</string>
     <string name="chat_vibration_title">Wiri</string>
     <string name="chat_sound_custom">Oro ritenga</string>
-    <string name="settings_section_storage">Rokiroki</string>
+    <string name="settings_section_storage">Te rokiroki me te taapiri</string>
     <string name="settings_retention_title">Puritia nga karere</string>
     <string name="settings_retention_off">mo ake tonu atu</string>
     <string name="settings_retention_days">%1$d rā</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Hītori pūrua-aunoa</string>
     <string name="storage_backup_history_failed">i rahua</string>
     <string name="storage_backup_history_restore">Whakaora</string>
-    <string name="settings_section_messages">Nga Karere</string>
+    <string name="settings_section_messages">Nga korerorero me nga karere</string>
     <string name="settings_signature_title">Waitohu</string>
     <string name="settings_signature_summary">Tāpirihia to waitohu ki te SMS putaatu me te MMS. Ko nga whakautu-aunoa me te tuku ano ka noho kore haina.</string>
     <string name="settings_signature_text_title">Kuputuhi waitohu</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Patohia te tahua ira-toru i te kokonga matau-runga ka kowhiria \"Whakaaetia nga tautuhinga aukati\"</string>
     <string name="permission_restricted_step_confirm">3. Whakaaetia me te PIN, te tapumati ranei, hoki ki muri ka paato \"Tukua\" ano</string>
     <string name="permission_restricted_note">Ka puta te tuemi \"Whakaaetia nga tautuhinga here\" ki tenei tahua i muri i te nganatanga tuatahi ki te tuku uru.</string>
+    <string name="settings_search_hint">Tautuhinga rapu</string>
+    <string name="settings_search_empty">Karekau he tautuhinga i kitea</string>
+    <string name="settings_section_rules">Ture &amp; whiriwhiringa</string>
+    <string name="settings_section_sim">Nga kaari SIM</string>
+    <string name="settings_notifications_off_hint">Ka mutu nga whakamohiotanga taumai — karekau he painga o nga haora ata noho me nga whakamaumahara.</string>
+    <string name="settings_app_lock_status_on">Kei te · PIN hei whakatuwhera i nga Karere</string>
+    <string name="settings_app_lock_status_off">Weto · me tono PIN hei whakatuwhera i nga Karere</string>
+    <string name="settings_auto_backup_folder_hint">Kōwhiria he kōpaki pūrua i te tuatahi</string>
+    <string name="settings_licenses_title">Nga raihana puna tuwhera</string>
+    <string name="settings_licenses_summary">Apache 2.0 me nga panui tuatoru</string>
+    <string name="settings_auto_backup_interval_title">auau tārua</string>
 </resources>

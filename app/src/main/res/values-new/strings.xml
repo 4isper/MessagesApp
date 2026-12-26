@@ -115,7 +115,7 @@
     <string name="settings_export_summary">थुगु डिभाइसय् दक्वं एसएमएस व एमएमएसयात जेएसओएन फाइलया कथं सेभ या ।</string>
     <string name="export_success">निर्यात यात</string>
     <string name="export_failed">निर्यात याये मफुत ।</string>
-    <string name="settings_section_security">सुरक्षा</string>
+    <string name="settings_section_security">सुरक्षा व गोपनीयता</string>
     <string name="settings_app_lock_title">एप लक</string>
     <string name="settings_app_lock_summary">हसना चायेकेत पिन माः</string>
     <string name="settings_secure_window_title">एप स्वीचरय् सामग्री सुचुकि ।</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">\"%1$s\" या निंतिं छुं नं भाय् मलू</string>
     <string name="settings_section_notifications">सुचं</string>
     <string name="settings_notifications_title">दुहां वयाच्वंगु हसना सुचं</string>
-    <string name="settings_notifications_summary">न्हूगु एसएमएसया निंतिं सुचं क्यँ अले याकनं लिसः ब्यु ।</string>
+    <string name="settings_notifications_summary">न्हूगु एसएमएस व एमएमएसया निंतिं सुचं क्यनादिसँ अले याकनं लिसः बियादिसँ ।</string>
     <string name="settings_notification_channel">सिस्टम सुचं सेटिङ्ग</string>
     <string name="settings_notification_channel_summary">सः, कम्पन व पंगः थने मते</string>
     <string name="settings_section_default_sim">डिफल्ट सिम</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">डिफल्टय् रिसेट</string>
     <string name="chat_vibration_title">कम्पन</string>
     <string name="chat_sound_custom">अनुकूलित सः</string>
-    <string name="settings_section_storage">भण्डारण</string>
+    <string name="settings_section_storage">भण्डारण व ब्याकअप</string>
     <string name="settings_retention_title">हसना तयादिसँ ।</string>
     <string name="settings_retention_off">सदां</string>
     <string name="settings_retention_days">%1$d days</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">अटो-ब्याकअप इतिहास</string>
     <string name="storage_backup_history_failed">असफल</string>
     <string name="storage_backup_history_restore">पुनर्स्थापना</string>
-    <string name="settings_section_messages">हसना</string>
+    <string name="settings_section_messages">खँल्हाबल्हा व हसना</string>
     <string name="settings_signature_title">सही</string>
     <string name="settings_signature_summary">पिहां वनीगु एसएमएस व एमएमएसय् छिगु ल्हाःचिं तनादिसँ । स्वतः लिसः बीगु व हानं छ्वयेगु ल्हाःचिं मदयेक च्वनी ।</string>
     <string name="settings_signature_text_title">ल्हाःचिंया टेक्स्ट</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">२.च्वय् जवय् च्वंगु कुनय् च्वंगु स्वंगू डट मेनुइ ट्याप यानाः “प्रतिबन्धित सेटिङयात अनुमति बियादिसँ” ल्ययादिसँ ।</string>
     <string name="permission_restricted_step_confirm">३. पिन बाय् फिंगरप्रिन्टं पक्का या, लिहां हुँ अले हानं “अनुमति” तियादिसँ ।</string>
     <string name="permission_restricted_note">न्हापांखुसी दुहां वनेत अनुमति बीगु कुतः यायेधुंकाः थ्व मेनुइ “प्रतिबन्धित सेटिङयात अनुमति बियादिसँ” धइगु आइटम खनेदइ ।</string>
+    <string name="settings_search_hint">सेटिङ्ग मालेगु</string>
+    <string name="settings_search_empty">छुं नं सेटिङ्ग मलू</string>
+    <string name="settings_section_rules">नियम व फिल्टर</string>
+    <string name="settings_section_sim">सिम कार्ड ३.</string>
+    <string name="settings_notifications_off_hint">दुहां वइगु सुचं बन्द जुयाच्वंगु दु — शान्त ई व रिमाइन्डरया छुं प्रभाव मदु ।</string>
+    <string name="settings_app_lock_status_on">चायेकि · हसना चायेकेत पिन माः</string>
+    <string name="settings_app_lock_status_off">बन्द · हसना चायेकेत पिन माः</string>
+    <string name="settings_auto_backup_folder_hint">न्हापां बाय् कअप फोल्डर ल्य ।</string>
+    <string name="settings_licenses_title">खुल्ला स्रोत लाइसेन्स</string>
+    <string name="settings_licenses_summary">अपाचे २.० व स्वंगूगु पक्षया सुचं</string>
+    <string name="settings_auto_backup_interval_title">ब्याकअप फ्रिक्वेन्सी</string>
 </resources>

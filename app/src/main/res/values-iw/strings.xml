@@ -115,7 +115,7 @@
     <string name="settings_export_summary">שמור את כל ה-SMS וה-MMS כקובץ JSON במכשיר זה</string>
     <string name="export_success">מְיוּצָא</string>
     <string name="export_failed">לא ניתן היה לייצא</string>
-    <string name="settings_section_security">בִּטָחוֹן</string>
+    <string name="settings_section_security">אבטחה ופרטיות</string>
     <string name="settings_app_lock_title">נעילת אפליקציה</string>
     <string name="settings_app_lock_summary">דרוש PIN כדי לפתוח את Messages</string>
     <string name="settings_secure_window_title">הסתר תוכן במחליף אפליקציות</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">לא נמצאו שפות עבור \"%1$s\"</string>
     <string name="settings_section_notifications">התראות</string>
     <string name="settings_notifications_title">התראות על הודעות נכנסות</string>
-    <string name="settings_notifications_summary">הצג התראות ותשובה מהירה עבור SMS חדש</string>
+    <string name="settings_notifications_summary">הצג התראות ותשובה מהירה עבור SMS ו-MMS חדשים</string>
     <string name="settings_notification_channel">הגדרות התראות מערכת</string>
     <string name="settings_notification_channel_summary">צליל, רטט ואל תפריע</string>
     <string name="settings_section_default_sim">סים ברירת מחדל</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">אפס לברירת המחדל</string>
     <string name="chat_vibration_title">רֶטֶט</string>
     <string name="chat_sound_custom">צליל מותאם אישית</string>
-    <string name="settings_section_storage">אִחסוּן</string>
+    <string name="settings_section_storage">אחסון וגיבוי</string>
     <string name="settings_retention_title">שמור הודעות</string>
     <string name="settings_retention_off">לָנֶצַח</string>
     <string name="settings_retention_days">%1$d ימים</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">היסטוריית גיבוי אוטומטי</string>
     <string name="storage_backup_history_failed">נִכשָׁל</string>
     <string name="storage_backup_history_restore">לְשַׁחְזֵר</string>
-    <string name="settings_section_messages">הודעות</string>
+    <string name="settings_section_messages">צ\'אטים והודעות</string>
     <string name="settings_signature_title">חֲתִימָה</string>
     <string name="settings_signature_summary">הוסף את החתימה שלך ל-SMS ו-MMS יוצאים. תשובות אוטומטיות ושליחות חוזרות נשארות ללא חתימה.</string>
     <string name="settings_signature_text_title">טקסט חתימה</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. הקש על תפריט שלוש הנקודות בפינה השמאלית העליונה ובחר \"אפשר הגדרות מוגבלות\"</string>
     <string name="permission_restricted_step_confirm">3. אשר באמצעות PIN או טביעת אצבע, חזור והקש שוב על \"אפשר\".</string>
     <string name="permission_restricted_note">הפריט \"אפשר הגדרות מוגבלות\" מופיע בתפריט זה לאחר הניסיון הראשון לאפשר גישה.</string>
+    <string name="settings_search_hint">הגדרות חיפוש</string>
+    <string name="settings_search_empty">לא נמצאו הגדרות</string>
+    <string name="settings_section_rules">כללים ומסננים</string>
+    <string name="settings_section_sim">כרטיסי סים</string>
+    <string name="settings_notifications_off_hint">התראות נכנסות כבויות - שעות שקט ותזכורות לא משפיעות.</string>
+    <string name="settings_app_lock_status_on">פועל · PIN נדרש לפתיחת הודעות</string>
+    <string name="settings_app_lock_status_off">כבוי · דרוש PIN כדי לפתוח הודעות</string>
+    <string name="settings_auto_backup_folder_hint">תחילה בחר תיקיית גיבוי</string>
+    <string name="settings_licenses_title">רישיונות קוד פתוח</string>
+    <string name="settings_licenses_summary">Apache 2.0 והודעות צד שלישי</string>
+    <string name="settings_auto_backup_interval_title">תדירות גיבוי</string>
 </resources>

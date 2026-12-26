@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Бо херекселге шупту СМС-терни болгаш ММС-терни JSON файл кылдыр кадагалап алыңар</string>
     <string name="export_success">Экспорттаан</string>
     <string name="export_failed">Экспорттап шыдаваан</string>
-    <string name="settings_section_security">Айыыл чогу</string>
+    <string name="settings_section_security">Камгалал болгаш чажыт чорук</string>
     <string name="settings_app_lock_title">Приложениениң хаалгазы</string>
     <string name="settings_app_lock_summary">Медээлерни ажыдарда PIN херек</string>
     <string name="settings_secure_window_title">Приложение солчукчузунда арынны чажырар</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">“%1$s”-ке дылдар тывылбаан</string>
     <string name="settings_section_notifications">Уведомлениелер</string>
     <string name="settings_notifications_title">Кирген медээлер дугайында дыңнадыглар</string>
-    <string name="settings_notifications_summary">Чаа СМС-ке дыңнадыгларны болгаш дүрген харыыны көргүзер</string>
+    <string name="settings_notifications_summary">Чаа SMS биле MMS дээш дыңнадыгларны болгаш дүрген харыыны көргүзер</string>
     <string name="settings_notification_channel">Системаның дыңнадыгларының настройкалары</string>
     <string name="settings_notification_channel_summary">Үн, шимчээшкин болгаш дүвүретпес</string>
     <string name="settings_section_default_sim">SIM-карта</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Баштайгы байдалче эгидип алыңар</string>
     <string name="chat_vibration_title">Диригжидилге</string>
     <string name="chat_sound_custom">Бот-тускайлаң үн</string>
-    <string name="settings_section_storage">Шыгжаар чер</string>
+    <string name="settings_section_storage">Сактыры болгаш камгалал</string>
     <string name="settings_retention_title">Медээлерни кадагалаңар</string>
     <string name="settings_retention_off">Кезээде</string>
     <string name="settings_retention_days">%1$d хонук</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Автокаптаашкын төөгүзү</string>
     <string name="storage_backup_history_failed">чедимче чок</string>
     <string name="storage_backup_history_restore">Катап тургузар</string>
-    <string name="settings_section_messages">Медээлер</string>
+    <string name="settings_section_messages">Чаттар болгаш медээлер</string>
     <string name="settings_signature_title">Хол үжүү</string>
     <string name="settings_signature_summary">Үнүп турар СМС-терге болгаш ММС-терге кол үжүүңерни немеп алыңар. Авто-харыылар болгаш катап чорудуптар чүүлдер ат чок артар.</string>
     <string name="settings_signature_text_title">Кол бижик</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Үстүкү оң талакы булуңда үш точкалыг менюну базыпкаш, «Харыылаттынган настройкаларны чөпшээрээр» деп чүвени шилип алыңар</string>
     <string name="permission_restricted_step_confirm">3. PIN азы дактилоскоп-биле бадыткааш, дедир эглип келгеш, катап “Чөпшээрээр” деп базыптыңар</string>
     <string name="permission_restricted_note">Бир дугаар киржилгезин чөпшээрээн соонда, бо менюда «Харыылаттынган настройкаларны чөпшээрээр» деп пункт көстүп кээр.</string>
+    <string name="settings_search_hint">Дилээшкинниң настройкалары</string>
+    <string name="settings_search_empty">Настройкалар тывылбаан</string>
+    <string name="settings_section_rules">Дүрүмнер болгаш фильтрлер</string>
+    <string name="settings_section_sim">сим карталар</string>
+    <string name="settings_notifications_off_hint">Кирип турар дыңнадыглар өжүп калган — оожум шактар ​​болгаш сагындырыглар кандыг-даа салдар чок.</string>
+    <string name="settings_app_lock_status_on">Ажылдап турар · Медээлерни ажыдарынга PIN херек</string>
+    <string name="settings_app_lock_status_off">Офф · Медээлерни ажыдарда PIN херек</string>
+    <string name="settings_auto_backup_folder_hint">Баштай копия папказын шилип алыңар</string>
+    <string name="settings_licenses_title">Ажык үндезин лицензиялар</string>
+    <string name="settings_licenses_summary">Апачи 2.0 болгаш үшкү таланың медээлери</string>
+    <string name="settings_auto_backup_interval_title">Резервтиг частота</string>
 </resources>

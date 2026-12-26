@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Бу тэрилгэ бары СМС-тары уонна ММС-тары JSON-файл быһыытынан харай</string>
     <string name="export_success">Экспорттаммыт</string>
     <string name="export_failed">Экспорт кыайан тахсыбата</string>
-    <string name="settings_section_security">Куттал суох буолуута</string>
+    <string name="settings_section_security">Куттал суох буолуута уонна конфиденциальность</string>
     <string name="settings_app_lock_title">Приложение блокировката</string>
     <string name="settings_app_lock_summary">Сообщениялары арыйарга PIN наада</string>
     <string name="settings_secure_window_title">Приложение коммутаторыгар ис хоһоону кистиир</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">“%1$s” тыллара булуллубатах</string>
     <string name="settings_section_notifications">Биллэриилэр</string>
     <string name="settings_notifications_title">Киирэр сурук биллэриилэрэ</string>
-    <string name="settings_notifications_summary">Саҥа СМС-ка биллэриилэри уонна түргэн хоруйу көрдөр</string>
+    <string name="settings_notifications_summary">Саҥа SMS уонна MMS биллэриилэри уонна түргэн эппиэти көрдөр</string>
     <string name="settings_notification_channel">Систиэмэ биллэриитин настройкалара</string>
     <string name="settings_notification_channel_summary">Тыас, вибрация уонна Мэһэйдээмэ</string>
     <string name="settings_section_default_sim">СИМ-карта</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Сброс по умолчанию</string>
     <string name="chat_vibration_title">Вибрация</string>
     <string name="chat_sound_custom">Тустаах тыас</string>
-    <string name="settings_section_storage">Ууруу</string>
+    <string name="settings_section_storage">Хранилище уонна резервнай копия</string>
     <string name="settings_retention_title">Суруктары тутуҥ</string>
     <string name="settings_retention_off">Куруутун</string>
     <string name="settings_retention_days">%1$d күн</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Авто-резервнай копия историята</string>
     <string name="storage_backup_history_failed">сатамматах</string>
     <string name="storage_backup_history_restore">Көннөр</string>
-    <string name="settings_section_messages">Суруктар</string>
+    <string name="settings_section_messages">Чаттар уонна суруктар</string>
     <string name="settings_signature_title">Илии баттааһына</string>
     <string name="settings_signature_summary">Барар СМС-тарга уонна ММС-тарга илии баттааһыныҥ эбэн биэр. Автоматически хоруйдар уонна хаттаан ыытыылар илии баттааһына суох хаалаллар.</string>
     <string name="settings_signature_text_title">Илии баттааһын тиэкис</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Үөһээ уҥа муннукка баар үс точкалаах менюну баттаан баран “Хааччахтаах настройкалары көҥүллүүр” диэни талыҥ</string>
     <string name="permission_restricted_step_confirm">3. PIN эбэтэр тарбах бэлиэтинэн бигэргэт, төттөрү баран “Көҥүл” диэни баттаа</string>
     <string name="permission_restricted_note">Бу менюҕа киириини көҥүллүүр бастакы сорунуу кэнниттэн “Хааччахтаах настройкалары көҥүллүүр” диэн пуун көстөр.</string>
+    <string name="settings_search_hint">Настройкалары көрдөөһүн</string>
+    <string name="settings_search_empty">Настройкалар булуллубатахтар</string>
+    <string name="settings_section_rules">Быраабылалар уонна фильтрдар</string>
+    <string name="settings_section_sim">сим-каарталар</string>
+    <string name="settings_notifications_off_hint">Киирэр биллэриилэр умуллубуттар — тыаһа суох чаастар уонна өйдөтүүлэр туох да дьайыыта суохтар.</string>
+    <string name="settings_app_lock_status_on">Суруйуулары арыйарга PIN наада</string>
+    <string name="settings_app_lock_status_off">Отключен · суруктары арыйарга PIN наада</string>
+    <string name="settings_auto_backup_folder_hint">Бастаан резервнай папканы талыҥ</string>
+    <string name="settings_licenses_title">Аһаҕас ис хоһоонноох лицензиялар</string>
+    <string name="settings_licenses_summary">Apache 2.0 уонна үһүс өттүттэн биллэриилэр</string>
+    <string name="settings_auto_backup_interval_title">Резервнай копия частотата</string>
 </resources>

@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Bika ubutumwa bwose bwa SMS na MMS nka dosiye ya JSON kuri iki gikoresho</string>
     <string name="export_success">Vyoherejwe hanze</string>
     <string name="export_failed">Ntibishobora kwohereza hanze</string>
-    <string name="settings_section_security">Umutekano</string>
+    <string name="settings_section_security">Umutekano n\'ubuzima bwite</string>
     <string name="settings_app_lock_title">Ugufunga porogaramu</string>
     <string name="settings_app_lock_summary">Saba PIN kugira ngo ufungure ubutumwa</string>
     <string name="settings_secure_window_title">Hisha ibirimwo mu guhindura porogaramu</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Nta ndimi zabonetse kuri “%1$s”</string>
     <string name="settings_section_notifications">Amatangazo</string>
     <string name="settings_notifications_title">Imenyekanisha ry\'ubutumwa bwinjira</string>
-    <string name="settings_notifications_summary">Erekana amatangazo n\'inyishu yihuse ku butumwa bushasha</string>
+    <string name="settings_notifications_summary">Erekana amatangazo n\'inyishu yihuse ku butumwa bushasha bwa SMS na MMS</string>
     <string name="settings_notification_channel">Imenyekanisha rya sisitemu</string>
     <string name="settings_notification_channel_summary">Ijwi, ukunyiganyiga na Ntubabaze</string>
     <string name="settings_section_default_sim">SIM mburabuzi</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Gusubiramwo mburabuzi</string>
     <string name="chat_vibration_title">Inyungu</string>
     <string name="chat_sound_custom">Ijwi ry\'umugenzo</string>
-    <string name="settings_section_storage">Kubikwa</string>
+    <string name="settings_section_storage">Ububiko n\'ububiko</string>
     <string name="settings_retention_title">Bika ubutumwa</string>
     <string name="settings_retention_off">Ibihe bidashira</string>
     <string name="settings_retention_days">%1$d imisi</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Amateka y\'ububiko bwite</string>
     <string name="storage_backup_history_failed">vyarananiye</string>
     <string name="storage_backup_history_restore">Gusubiramwo</string>
-    <string name="settings_section_messages">Ubutumwa</string>
+    <string name="settings_section_messages">Ibiganiro n\'ubutumwa</string>
     <string name="settings_signature_title">Isinyuro</string>
     <string name="settings_signature_summary">Yongerako umukono wawe kuri SMS na MMS zisohoka. Inyishu zihita n\'izosubira kohereza ziguma zitashizweko umukono.</string>
     <string name="settings_signature_text_title">Umwandiko w\'umukono</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Kanda ku rutonde rw’utudomo dutatu ruri hejuru iburyo maze uhitemwo “Kwemera ibintu bibujijwe”</string>
     <string name="permission_restricted_step_confirm">3. Wemeze ukoresheje PIN canke urutoke, subirayo hanyuma ukande kuri “Allow” kandi</string>
     <string name="permission_restricted_note">Ikintu kivuga ngo “Kwemera ibintu bibujijwe” kiraboneka muri iyi menyu inyuma y’ukugerageza kwa mbere kwemera ko umuntu ashobora kugikoresha.</string>
+    <string name="settings_search_hint">Gushakisha amagenamiterere</string>
+    <string name="settings_search_empty">Nta mitunganyirize yabonetse</string>
+    <string name="settings_section_rules">Amategeko n\'amayunguruzo</string>
+    <string name="settings_section_sim">Ikarata SIM</string>
+    <string name="settings_notifications_off_hint">Amatangazo yinjira arazimye — amasaha y’uguceceka n’ivyibutsa ntaco bimaze.</string>
+    <string name="settings_app_lock_status_on">Ku · PIN isabwa kugira ngo ufungure ubutumwa</string>
+    <string name="settings_app_lock_status_off">Izimye · bisaba PIN kugira ngo ufungure ubutumwa</string>
+    <string name="settings_auto_backup_folder_hint">Hitamwo ububiko bwa mbere</string>
+    <string name="settings_licenses_title">Uruhusha rw\'inkomoko yuguruye</string>
+    <string name="settings_licenses_summary">Apache 2.0 n\'amatangazo y\'abandi</string>
+    <string name="settings_auto_backup_interval_title">Incuro zo gusubiza inyuma</string>
 </resources>

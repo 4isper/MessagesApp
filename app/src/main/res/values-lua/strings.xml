@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Lama SMS ne MMS yonso bu mukanda wa JSON pa tshiamu etshi</string>
     <string name="export_success">Kupatula</string>
     <string name="export_failed">Kakuvua mushindu wa kutuma to</string>
-    <string name="settings_section_security">Bukubi</string>
+    <string name="settings_section_security">Bukubi ne malu masokoka</string>
     <string name="settings_app_lock_title">App lock</string>
     <string name="settings_app_lock_summary">Bidi bikengela PIN bua kunzulula mesaje</string>
     <string name="settings_secure_window_title">Sokoka bintu mu app switcher</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Kakuena miakulu mipeta bua \"%1$s\"</string>
     <string name="settings_section_notifications">Mamanyisha</string>
     <string name="settings_notifications_title">Mamanyisha a mesaje adi afika</string>
-    <string name="settings_notifications_summary">Leja mamanyisha ne diandamuna dia lukasa bua SMS mipiamipia</string>
+    <string name="settings_notifications_summary">Leja mamanyisha ne diandamuna dia lukasa bua SMS ne MMS mipiamipia</string>
     <string name="settings_notification_channel">Malongolola a dimanyisha dia tshiamu</string>
     <string name="settings_notification_channel_summary">Mutoyi, dikankamika ne Kututatshishi to</string>
     <string name="settings_section_default_sim">SIM wa kumpala</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Kupingaja ku tshibangidilu</string>
     <string name="chat_vibration_title">Dikankamika</string>
     <string name="chat_sound_custom">Mutoyi wa pa buende</string>
-    <string name="settings_section_storage">Tshibombelu</string>
+    <string name="settings_section_storage">Dilama ne dilama</string>
     <string name="settings_retention_title">Lama mesaje</string>
     <string name="settings_retention_off">Bua kashidi</string>
     <string name="settings_retention_days">%1$d matuku</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Dilama dia bintu bia kale</string>
     <string name="storage_backup_history_failed">kubula</string>
     <string name="storage_backup_history_restore">Kuibakulula</string>
-    <string name="settings_section_messages">Mikenji</string>
+    <string name="settings_section_messages">Miyuki ne mesaje</string>
     <string name="settings_signature_title">Sinyatile</string>
     <string name="settings_signature_summary">Weja tshiala tshieba ku SMS ne MMS idi ipatuka. Diandamuna dia nkaya ne dituma dia kabidi didi dishala kadiyi difunda.</string>
     <string name="settings_signature_text_title">Mêyi a tshiala</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Toneka pa menu wa tutotshi tusatu mu ditumba dia kuulu dia dia balume ne usungula \"Allow restricted settings\"</string>
     <string name="permission_restricted_step_confirm">3. Ikala ujadika ne PIN anyi tshimanyinu tshia munu, pingana ne tuaku kabidi pa “Allow”</string>
     <string name="permission_restricted_note">Tshintu tshia \"Allow restricted settings\" tshidi tshimueneka mu menu eu kunyima kua diteta dia kumpala dia kuitaba bua kubuelamu.</string>
+    <string name="settings_search_hint">Malongolola a kukeba</string>
+    <string name="settings_search_empty">Kakuena malu adibu balongolole to</string>
+    <string name="settings_section_rules">Mikenji ne bipimu</string>
+    <string name="settings_section_sim">Makalata a SIM</string>
+    <string name="settings_notifications_off_hint">Mamanyisha adi alua adi ajika — mêba a ditalala ne bivulukilu kabiena ne tshidibi bienza to.</string>
+    <string name="settings_app_lock_status_on">Pa · PIN udi ukengela bua kukangula mesaje</string>
+    <string name="settings_app_lock_status_off">Off · udi dijinga ne PIN bua kukangula mesaje</string>
+    <string name="settings_auto_backup_folder_hint">Sungula kumpala tshilaminu tshia kulama</string>
+    <string name="settings_licenses_title">Ma licence a open source</string>
+    <string name="settings_licenses_summary">Apache 2.0 ne mamanyisha a bantu bakuabu</string>
+    <string name="settings_auto_backup_interval_title">Misangu ya kulama</string>
 </resources>

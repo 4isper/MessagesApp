@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Na\'setbe todu i SMS yan MMS gi un JSON na file gi este na dipattamenton</string>
     <string name="export_success">Ma\'ekspåtta</string>
     <string name="export_failed">Ti siña ma na\'huyong</string>
-    <string name="settings_section_security">Inasegura</string>
+    <string name="settings_section_security">Siguridåt yan pribåsi</string>
     <string name="settings_app_lock_title">App lock</string>
     <string name="settings_app_lock_summary">nisisåriu na guaha PIN para un abri i mensåhi siha</string>
     <string name="settings_secure_window_title">Na\'ma\'å\'ñao i app switcher</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Ti ma sodda\' lengguåhi para “%1$s”</string>
     <string name="settings_section_notifications">Notifikasion siha</string>
     <string name="settings_notifications_title">Notifikasion mensåhi siha ni\' manhålom</string>
-    <string name="settings_notifications_summary">Fa\'nu\'i notisia yan ineppe para i nuebu na SMS</string>
+    <string name="settings_notifications_summary">Fa\'nu\'i notisia yan ineppe para i nuebu na SMS yan MMS</string>
     <string name="settings_notification_channel">Setbisio put notisian sistema</string>
     <string name="settings_notification_channel_summary">Sunidu, vibrasion yan Cha\'-mu Na\'ma\'å\'ñao</string>
     <string name="settings_section_default_sim">SIM ni\' ma\'usa</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Na\'lå\'la\' ta\'lo gi i default</string>
     <string name="chat_vibration_title">Vibrasion</string>
     <string name="chat_sound_custom">Kustumbren sunidu</string>
-    <string name="settings_section_storage">Sagan pinelu</string>
+    <string name="settings_section_storage">I ma\'a\'atan yan i ma\'a\'atan</string>
     <string name="settings_retention_title">Manma\'å\'ñao i mensåhi siha</string>
     <string name="settings_retention_off">Tainhinekok</string>
     <string name="settings_retention_days">%1$d dihas</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">I historian i auto-backup</string>
     <string name="storage_backup_history_failed">dimalas</string>
     <string name="storage_backup_history_restore">Na nuebu tatti</string>
-    <string name="settings_section_messages">Mensåhi siha</string>
+    <string name="settings_section_messages">Chat yan mensåhi siha</string>
     <string name="settings_signature_title">Fitma</string>
     <string name="settings_signature_summary">Adda\' i sinañgan-mu gi i SMS yan MMS ni\' manmåfatto. I ineppe siha yan i manmamanda ta\'lo ti ma firma.</string>
     <string name="settings_signature_text_title">Teston sinañgan</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Påtta i tres-punto na menu gi i sanhilo\' na kanton agapa\' ya un ågang “Allow restricted settings”</string>
     <string name="permission_restricted_step_confirm">3. Konfitma gi PIN pat fingerprint, bira hao tatte ya un takpange “Allow” ta\'lo</string>
     <string name="permission_restricted_note">I “Allow restricted settings” na kosas ha a\'a\'paka\' gi este na menu despues di i fine\'nina na intension para un na\'i akseso.</string>
+    <string name="settings_search_hint">Inaligao i setbisio siha</string>
+    <string name="settings_search_empty">Ti ma sodda\' i setbisio siha</string>
+    <string name="settings_section_rules">Areklamento yan filter siha</string>
+    <string name="settings_section_sim">SIM cards</string>
+    <string name="settings_notifications_off_hint">Ti ma\'apasi i notisia siha ni\' manmåtto — i ora siha ni\' silensiu yan i manma\'pos na notisia siha ti ma\'afekta.</string>
+    <string name="settings_app_lock_status_on">PIN ni\' nisisåriu para u mababa i mensåhi siha</string>
+    <string name="settings_app_lock_status_off">Off · nisisåriu na un PIN para un abri i mensåhi siha</string>
+    <string name="settings_auto_backup_folder_hint">Na\'i un backup na folder fine\'nina</string>
+    <string name="settings_licenses_title">Lisensia siha ni\' ma\'a\'agang \"open source\"</string>
+    <string name="settings_licenses_summary">Apache 2.0 yan notisian otro na taotao siha</string>
+    <string name="settings_auto_backup_interval_title">Frekuensian backup</string>
 </resources>

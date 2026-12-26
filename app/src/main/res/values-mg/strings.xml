@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Tehirizo ho rakitra JSON amin\'ity fitaovana ity ny SMS sy MMS rehetra</string>
     <string name="export_success">Naondrana</string>
     <string name="export_failed">Tsy afaka nanondrana</string>
-    <string name="settings_section_security">ARO</string>
+    <string name="settings_section_security">Fiarovana &amp; fiainana manokana</string>
     <string name="settings_app_lock_title">Hidin\'ny fampiharana</string>
     <string name="settings_app_lock_summary">Mitaky PIN hanokafana Messages</string>
     <string name="settings_secure_window_title">Afeno ny atiny ao amin\'ny app switcher</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Tsy misy fiteny hita ho an\'ny \"%1$s\"</string>
     <string name="settings_section_notifications">fampahatsiahivana</string>
     <string name="settings_notifications_title">Fampandrenesana hafatra tonga</string>
-    <string name="settings_notifications_summary">Asehoy ny fampandrenesana ary valio haingana ny SMS vaovao</string>
+    <string name="settings_notifications_summary">Asehoy ny fampandrenesana ary valio haingana ny SMS sy MMS vaovao</string>
     <string name="settings_notification_channel">Fikirana fampahafantarana ny rafitra</string>
     <string name="settings_notification_channel_summary">Feo, hovitrovitra ary Aza manelingelina</string>
     <string name="settings_section_default_sim">SIM Default</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Avereno amin\'ny default</string>
     <string name="chat_vibration_title">hovitrovitra</string>
     <string name="chat_sound_custom">Feo mahazatra</string>
-    <string name="settings_section_storage">fitahirizana</string>
+    <string name="settings_section_storage">Fitehirizana &amp; backup</string>
     <string name="settings_retention_title">Mitazona hafatra</string>
     <string name="settings_retention_off">MANDRAKIZAY</string>
     <string name="settings_retention_days">%1$d andro</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Auto-backup tantara</string>
     <string name="storage_backup_history_failed">tsy nahomby</string>
     <string name="storage_backup_history_restore">Ampodio</string>
-    <string name="settings_section_messages">Hafatra</string>
+    <string name="settings_section_messages">Chat &amp; hafatra</string>
     <string name="settings_signature_title">sonia</string>
     <string name="settings_signature_summary">Ampio ny sonianao amin\'ny SMS sy MMS mivoaka. Mijanona tsy misy sonia ny valiny ho azy sy ny fandefasana indray.</string>
     <string name="settings_signature_text_title">Lahatsoratra sonia</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Tsindrio ny menio teboka telo eo amin\'ny zorony ambony havanana ary safidio ny \"Avelao ny fanovana voafetra\"</string>
     <string name="permission_restricted_step_confirm">3. Hamafiso amin\'ny PIN na fanondro, miverena ary tsindrio indray ny \"Allow\".</string>
     <string name="permission_restricted_note">Ny singa \"Avelao ny fanovana voafetra\" dia miseho amin\'ity sakafo ity taorian\'ny andrana voalohany namela ny fidirana.</string>
+    <string name="settings_search_hint">Fikarohana fikarohana</string>
+    <string name="settings_search_empty">Tsy hita ny kira</string>
+    <string name="settings_section_rules">Fitsipika &amp; sivana</string>
+    <string name="settings_section_sim">karatra SIM</string>
+    <string name="settings_notifications_off_hint">Tsy mandeha ny fampandrenesana miditra — ora mangina ary tsy misy fiantraikany ny fampahatsiahivana.</string>
+    <string name="settings_app_lock_status_on">Amin\'ny · PIN ilaina hanokafana Messages</string>
+    <string name="settings_app_lock_status_off">Off · mitaky PIN hanokafana Messages</string>
+    <string name="settings_auto_backup_folder_hint">Mifidiana lahatahiry backup aloha</string>
+    <string name="settings_licenses_title">Fahazoan-dàlana misokatra</string>
+    <string name="settings_licenses_summary">Apache 2.0 sy fampandrenesana avy amin\'ny antoko fahatelo</string>
+    <string name="settings_auto_backup_interval_title">Famerenana matetika</string>
 </resources>

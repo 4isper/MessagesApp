@@ -115,7 +115,7 @@
     <string name="settings_export_summary">შეინახეთ ყველა SMS და MMS JSON ფაილის სახით ამ მოწყობილობაზე</string>
     <string name="export_success">ექსპორტირებული</string>
     <string name="export_failed">ექსპორტი ვერ მოხერხდა</string>
-    <string name="settings_section_security">უსაფრთხოება</string>
+    <string name="settings_section_security">უსაფრთხოება და კონფიდენციალურობა</string>
     <string name="settings_app_lock_title">აპლიკაციის დაბლოკვა</string>
     <string name="settings_app_lock_summary">Messages-ის გასახსნელად მოითხოვეთ PIN-კოდი</string>
     <string name="settings_secure_window_title">კონტენტის დამალვა აპის გადამრთველში</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">„%1$s“-ისთვის ენები ვერ მოიძებნა</string>
     <string name="settings_section_notifications">შეტყობინებები</string>
     <string name="settings_notifications_title">შემომავალი შეტყობინების შეტყობინებები</string>
-    <string name="settings_notifications_summary">შეტყობინებების ჩვენება და სწრაფი პასუხი ახალი SMS-ისთვის</string>
+    <string name="settings_notifications_summary">შეტყობინებების ჩვენება და სწრაფი პასუხი ახალ SMS-სა და MMS-ზე</string>
     <string name="settings_notification_channel">სისტემის შეტყობინებების პარამეტრები</string>
     <string name="settings_notification_channel_summary">ხმა, ვიბრაცია და არ შემაწუხოთ</string>
     <string name="settings_section_default_sim">ნაგულისხმევი SIM</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">ნაგულისხმევად გადატვირთვა</string>
     <string name="chat_vibration_title">ვიბრაცია</string>
     <string name="chat_sound_custom">მორგებული ხმა</string>
-    <string name="settings_section_storage">შენახვა</string>
+    <string name="settings_section_storage">შენახვა და სარეზერვო</string>
     <string name="settings_retention_title">შეინახეთ შეტყობინებები</string>
     <string name="settings_retention_off">სამუდამოდ</string>
     <string name="settings_retention_days">%1$d დღე</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">ავტომატური სარეზერვო ისტორია</string>
     <string name="storage_backup_history_failed">ვერ მოხერხდა</string>
     <string name="storage_backup_history_restore">აღდგენა</string>
-    <string name="settings_section_messages">შეტყობინებები</string>
+    <string name="settings_section_messages">ჩეთები და შეტყობინებები</string>
     <string name="settings_signature_title">ხელმოწერა</string>
     <string name="settings_signature_summary">დაამატეთ თქვენი ხელმოწერა გამავალ SMS-სა და MMS-ზე. ავტომატური პასუხები და ხელახალი გაგზავნა ხელმოუწერელი რჩება.</string>
     <string name="settings_signature_text_title">ხელმოწერის ტექსტი</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. შეეხეთ სამპუნქტიან მენიუს ზედა მარჯვენა კუთხეში და აირჩიეთ „შეზღუდული პარამეტრების დაშვება“</string>
     <string name="permission_restricted_step_confirm">3. დაადასტურეთ PIN-ით ან თითის ანაბეჭდით, დაბრუნდით და კვლავ შეეხეთ „დაშვებას“.</string>
     <string name="permission_restricted_note">პუნქტი „შეზღუდული პარამეტრების დაშვება“ გამოჩნდება ამ მენიუში წვდომის დაშვების პირველი მცდელობის შემდეგ.</string>
+    <string name="settings_search_hint">ძებნის პარამეტრები</string>
+    <string name="settings_search_empty">პარამეტრები ვერ მოიძებნა</string>
+    <string name="settings_section_rules">წესები და ფილტრები</string>
+    <string name="settings_section_sim">SIM ბარათები</string>
+    <string name="settings_notifications_off_hint">შემომავალი შეტყობინებები გამორთულია - მშვიდი საათები და შეხსენებები არ მოქმედებს.</string>
+    <string name="settings_app_lock_status_on">ჩართულია · Messages-ის გასახსნელად საჭიროა PIN</string>
+    <string name="settings_app_lock_status_off">გამორთულია · Messages-ის გასახსნელად საჭიროა PIN</string>
+    <string name="settings_auto_backup_folder_hint">ჯერ აირჩიეთ სარეზერვო საქაღალდე</string>
+    <string name="settings_licenses_title">ღია კოდის ლიცენზიები</string>
+    <string name="settings_licenses_summary">Apache 2.0 და მესამე მხარის შეტყობინებები</string>
+    <string name="settings_auto_backup_interval_title">სარეზერვო სიხშირე</string>
 </resources>

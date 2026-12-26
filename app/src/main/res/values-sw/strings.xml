@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Hifadhi SMS na MMS zote kama faili ya JSON kwenye kifaa hiki</string>
     <string name="export_success">Imesafirishwa</string>
     <string name="export_failed">Haikuweza kuhamisha</string>
-    <string name="settings_section_security">Usalama</string>
+    <string name="settings_section_security">Usalama na faragha</string>
     <string name="settings_app_lock_title">Kufunga programu</string>
     <string name="settings_app_lock_summary">Inahitaji PIN ili kufungua Messages</string>
     <string name="settings_secure_window_title">Ficha maudhui katika kibadilisha programu</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Hakuna lugha zilizopatikana za \"%1$s\"</string>
     <string name="settings_section_notifications">Arifa</string>
     <string name="settings_notifications_title">Arifa za ujumbe unaoingia</string>
-    <string name="settings_notifications_summary">Onyesha arifa na jibu la haraka kwa SMS mpya</string>
+    <string name="settings_notifications_summary">Onyesha arifa na jibu la haraka kwa SMS na MMS mpya</string>
     <string name="settings_notification_channel">Mipangilio ya arifa za mfumo</string>
     <string name="settings_notification_channel_summary">Sauti, mtetemo na Usinisumbue</string>
     <string name="settings_section_default_sim">SIM chaguo-msingi</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Weka upya kwa chaguomsingi</string>
     <string name="chat_vibration_title">Mtetemo</string>
     <string name="chat_sound_custom">Sauti maalum</string>
-    <string name="settings_section_storage">Hifadhi</string>
+    <string name="settings_section_storage">Hifadhi na chelezo</string>
     <string name="settings_retention_title">Weka ujumbe</string>
     <string name="settings_retention_off">Milele</string>
     <string name="settings_retention_days">Siku %1$d</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Historia ya kuhifadhi nakala kiotomatiki</string>
     <string name="storage_backup_history_failed">imeshindwa</string>
     <string name="storage_backup_history_restore">Rejesha</string>
-    <string name="settings_section_messages">Ujumbe</string>
+    <string name="settings_section_messages">Gumzo na ujumbe</string>
     <string name="settings_signature_title">Sahihi</string>
     <string name="settings_signature_summary">Ongeza sahihi yako kwa SMS na MMS zinazotoka. Majibu ya kiotomatiki na kutuma tena husalia bila saini.</string>
     <string name="settings_signature_text_title">Maandishi ya saini</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Gusa menyu ya vitone tatu kwenye kona ya juu kulia na uchague \"Ruhusu mipangilio iliyowekewa vikwazo\"</string>
     <string name="permission_restricted_step_confirm">3. Thibitisha kwa PIN au alama ya vidole, rudi nyuma na ugonge \"Ruhusu\" tena</string>
     <string name="permission_restricted_note">Kipengee cha \"Ruhusu mipangilio iliyozuiliwa\" kinaonekana kwenye menyu hii baada ya jaribio la kwanza la kuruhusu ufikiaji.</string>
+    <string name="settings_search_hint">Mipangilio ya utafutaji</string>
+    <string name="settings_search_empty">Hakuna mipangilio iliyopatikana</string>
+    <string name="settings_section_rules">Sheria na vichungi</string>
+    <string name="settings_section_sim">SIM kadi</string>
+    <string name="settings_notifications_off_hint">Arifa zinazoingia zimezimwa - saa za utulivu na vikumbusho havina athari.</string>
+    <string name="settings_app_lock_status_on">Imewashwa · PIN inahitajika ili kufungua Messages</string>
+    <string name="settings_app_lock_status_off">Imezimwa · hitaji PIN ili kufungua Messages</string>
+    <string name="settings_auto_backup_folder_hint">Chagua folda ya chelezo kwanza</string>
+    <string name="settings_licenses_title">Leseni za chanzo huria</string>
+    <string name="settings_licenses_summary">Apache 2.0 na arifa za watu wengine</string>
+    <string name="settings_auto_backup_interval_title">Masafa ya kuhifadhi nakala</string>
 </resources>

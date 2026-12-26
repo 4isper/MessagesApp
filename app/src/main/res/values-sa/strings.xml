@@ -115,7 +115,7 @@
     <string name="settings_export_summary">अस्मिन् उपकरणे सर्वाणि SMS तथा MMS JSON सञ्चिकारूपेण रक्षन्तु</string>
     <string name="export_success">निर्यातितम्</string>
     <string name="export_failed">निर्यातं कर्तुं न शक्तवान्</string>
-    <string name="settings_section_security">सुरक्षा</string>
+    <string name="settings_section_security">सुरक्षा एवं गोपनीयता</string>
     <string name="settings_app_lock_title">एप्लिकेशन ताला</string>
     <string name="settings_app_lock_summary">Messages उद्घाटयितुं PIN आवश्यकम्</string>
     <string name="settings_secure_window_title">app switcher इत्यस्मिन् सामग्रीं गोपयन्तु</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">“%1$s” इत्यस्य कृते कोऽपि भाषाः न प्राप्यन्ते ।</string>
     <string name="settings_section_notifications">अधिसूचना</string>
     <string name="settings_notifications_title">आगच्छन्तः सन्देशसूचनाः</string>
-    <string name="settings_notifications_summary">नूतन-एस.एम.एस.-कृते सूचनाः दर्शयन्तु, त्वरित-उत्तरं च ददातु</string>
+    <string name="settings_notifications_summary">नूतन-एसएमएस-एमएमएस-योः कृते सूचनाः दर्शयन्तु, त्वरितम् उत्तरं च ददातु</string>
     <string name="settings_notification_channel">सिस्टम् सूचना सेटिंग्स्</string>
     <string name="settings_notification_channel_summary">शब्दः, स्पन्दनं च मा बाधयतु च</string>
     <string name="settings_section_default_sim">पूर्वनिर्धारित सिम</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">पूर्वनिर्धारितरूपेण पुनः सेट् कुर्वन्तु</string>
     <string name="chat_vibration_title">स्पन्दनम्</string>
     <string name="chat_sound_custom">कस्टम ध्वनि</string>
-    <string name="settings_section_storage">संग्रहण</string>
+    <string name="settings_section_storage">भण्डारण एवं बैकअप</string>
     <string name="settings_retention_title">सन्देशान् स्थापयन्तु</string>
     <string name="settings_retention_off">सदा</string>
     <string name="settings_retention_days">%1$d दिवसाः</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">स्वतः बैकअप इतिहासः</string>
     <string name="storage_backup_history_failed">असफल</string>
     <string name="storage_backup_history_restore">निर्यत्</string>
-    <string name="settings_section_messages">सन्देशाः</string>
+    <string name="settings_section_messages">गपशपाः &amp; सन्देशाः</string>
     <string name="settings_signature_title">हस्ताक्षर</string>
     <string name="settings_signature_summary">बहिर्गच्छन्तं SMS तथा MMS इत्यत्र स्वस्य हस्ताक्षरं योजयन्तु। स्वतः उत्तरं पुनः प्रेषणं च अहस्ताक्षरितं तिष्ठति ।</string>
     <string name="settings_signature_text_title">हस्ताक्षर पाठ</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. उपरि दक्षिणकोणे त्रिबिन्दुयुक्तं मेनू ट्याप् कृत्वा “Allow restricted settings” इति चिनोतु ।</string>
     <string name="permission_restricted_step_confirm">3. पिन अथवा अङ्गुलिचिह्नेन पुष्टिं कुर्वन्तु, पुनः गत्वा पुनः “Allow” इति ट्याप् कुर्वन्तु</string>
     <string name="permission_restricted_note">अस्मिन् मेन्यू मध्ये प्रवेशस्य अनुमतिं दातुं प्रथमप्रयासस्य अनन्तरं “Allow restricted settings” इति द्रव्यं दृश्यते ।</string>
+    <string name="settings_search_hint">सेटिंग्स् अन्वेषणं कुर्वन्तु</string>
+    <string name="settings_search_empty">कोऽपि सेटिङ्ग्स् न प्राप्तः</string>
+    <string name="settings_section_rules">नियमाः &amp; छानकाः</string>
+    <string name="settings_section_sim">सिमकार्ड्</string>
+    <string name="settings_notifications_off_hint">आगच्छन्तः सूचनाः निष्क्रियाः सन्ति — शान्तघण्टाः स्मारकाः च कोऽपि प्रभावः नास्ति ।</string>
+    <string name="settings_app_lock_status_on">On · Messages उद्घाटयितुं PIN आवश्यकम्</string>
+    <string name="settings_app_lock_status_off">Off · Messages उद्घाटयितुं PIN आवश्यकम्</string>
+    <string name="settings_auto_backup_folder_hint">प्रथमं बैकअप फोल्डर् चिनोतु</string>
+    <string name="settings_licenses_title">मुक्तस्रोतस्य अनुज्ञापत्राणि</string>
+    <string name="settings_licenses_summary">अपाचे २.० तथा तृतीयपक्षस्य सूचनाः</string>
+    <string name="settings_auto_backup_interval_title">बैकअप आवृत्ति</string>
 </resources>

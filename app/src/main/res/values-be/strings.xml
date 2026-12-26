@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Захаваць усе SMS і MMS у выглядзе файла JSON на гэтай прыладзе</string>
     <string name="export_success">Экспартаваны</string>
     <string name="export_failed">Не ўдалося экспартаваць</string>
-    <string name="settings_section_security">Бяспека</string>
+    <string name="settings_section_security">Бяспека і прыватнасць</string>
     <string name="settings_app_lock_title">Блакаванне праграмы</string>
     <string name="settings_app_lock_summary">Патрабаваць PIN-код для адкрыцця Паведамленняў</string>
     <string name="settings_secure_window_title">Схаваць кантэнт у пераключальніку праграм</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Мовы для «%1$s» не знойдзены</string>
     <string name="settings_section_notifications">Апавяшчэнні</string>
     <string name="settings_notifications_title">Апавяшчэнні аб уваходных паведамленнях</string>
-    <string name="settings_notifications_summary">Паказваць апавяшчэнні і хуткі адказ на новыя SMS</string>
+    <string name="settings_notifications_summary">Паказваць апавяшчэнні і хуткі адказ на новыя SMS і MMS</string>
     <string name="settings_notification_channel">Налады сістэмных апавяшчэнняў</string>
     <string name="settings_notification_channel_summary">Гук, вібрацыя і рэжым \"Не турбаваць\".</string>
     <string name="settings_section_default_sim">Стандартная SIM-карта</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Скід па змаўчанні</string>
     <string name="chat_vibration_title">Вібрацыя</string>
     <string name="chat_sound_custom">Індывідуальны гук</string>
-    <string name="settings_section_storage">Захоўванне</string>
+    <string name="settings_section_storage">Захоўванне і рэзервовае капіраванне</string>
     <string name="settings_retention_title">Захоўвайце паведамленні</string>
     <string name="settings_retention_off">Назаўжды</string>
     <string name="settings_retention_days">%1$d дзён</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Гісторыя аўтаматычнага рэзервовага капіравання</string>
     <string name="storage_backup_history_failed">не атрымалася</string>
     <string name="storage_backup_history_restore">Аднавіць</string>
-    <string name="settings_section_messages">Паведамленні</string>
+    <string name="settings_section_messages">Чаты і паведамленні</string>
     <string name="settings_signature_title">Подпіс</string>
     <string name="settings_signature_summary">Дадайце свой подпіс да выходных SMS і MMS. Аўтаматычныя адказы і паўторныя адпраўкі застаюцца без подпісу.</string>
     <string name="settings_signature_text_title">Тэкст подпісу</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Дакраніцеся да меню з трыма кропкамі ў правым верхнім куце і выберыце «Дазволіць абмежаваныя налады»</string>
     <string name="permission_restricted_step_confirm">3. Пацвердзіце з дапамогай PIN-кода або адбітка пальца, вярніцеся і зноў націсніце «Дазволіць».</string>
     <string name="permission_restricted_note">Пункт «Дазволіць абмежаваныя налады» з\'яўляецца ў гэтым меню пасля першай спробы дазволіць доступ.</string>
+    <string name="settings_search_hint">Налады пошуку</string>
+    <string name="settings_search_empty">Налады не знойдзены</string>
+    <string name="settings_section_rules">Правілы і фільтры</string>
+    <string name="settings_section_sim">SIM-карты</string>
+    <string name="settings_notifications_off_hint">Уваходныя апавяшчэнні адключаны — гадзіны цішыні і напамінкі не дзейнічаюць.</string>
+    <string name="settings_app_lock_status_on">Уключана · Для адкрыцця паведамленняў патрабуецца PIN-код</string>
+    <string name="settings_app_lock_status_off">Выключана · патрабуецца PIN-код для адкрыцця паведамленняў</string>
+    <string name="settings_auto_backup_folder_hint">Спачатку абярыце тэчку рэзервовага капіявання</string>
+    <string name="settings_licenses_title">Ліцэнзіі з адкрытым зыходным кодам</string>
+    <string name="settings_licenses_summary">Apache 2.0 і паведамленні трэціх асоб</string>
+    <string name="settings_auto_backup_interval_title">Частата рэзервовага капіявання</string>
 </resources>

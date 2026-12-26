@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Дерриге а SMS а, MMS а JSON файл санна ларде оцу гӀирс тӀехь .</string>
     <string name="export_success">Экспорт йина</string>
     <string name="export_failed">Экспорт ян аьтто ца баьлла</string>
-    <string name="settings_section_security">Кхерамзалла</string>
+    <string name="settings_section_security">Кхерамзалла а, къайленаш а</string>
     <string name="settings_app_lock_title">Апп дӀакъовла</string>
     <string name="settings_app_lock_summary">Хаамаш схьабелла PIN-код оьшу</string>
     <string name="settings_secure_window_title">Апп хийцаран гӀирсехь чулацам къайлабаккха</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">«%1$s» меттанаш ца карийна.</string>
     <string name="settings_section_notifications">Хаамбарш</string>
     <string name="settings_notifications_title">ЧудогӀучу хаамех лаьцна хаамаш</string>
-    <string name="settings_notifications_summary">Керлачу СМС-на хаамаш а, сиха жоп а гайта</string>
+    <string name="settings_notifications_summary">Керлачу СМС-на а, ММС-на а хаамаш гайта а, сиха жоп дала а</string>
     <string name="settings_notification_channel">Системан хаамийн параметраш</string>
     <string name="settings_notification_channel_summary">Звук, вибраци а, новкъарло ма е</string>
     <string name="settings_section_default_sim">СИМ-карта стандартан</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Сбросить хьалха санна .</string>
     <string name="chat_vibration_title">Вибраци</string>
     <string name="chat_sound_custom">Къовсаман аз .</string>
-    <string name="settings_section_storage">Ларма</string>
+    <string name="settings_section_storage">Ӏалашдар а, резерван копеш а</string>
     <string name="settings_retention_title">Хаамаш ларбе</string>
     <string name="settings_retention_off">Гуттаренна</string>
     <string name="settings_retention_days">%1$d денош</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Автоматически резерван истори</string>
     <string name="storage_backup_history_failed">аьтто боха</string>
     <string name="storage_backup_history_restore">ЮхаметтахӀотто</string>
-    <string name="settings_section_messages">Хаамаш</string>
+    <string name="settings_section_messages">Чаташ а, хаамаш а</string>
     <string name="settings_signature_title">Куьг яздар</string>
     <string name="settings_signature_summary">Хьайн куьг язде арадолуш долчу СМС-на а, ММС-на а. Авто-жоьпаш а, юха дӀахьажор а куьг ца яздина дуьсу.</string>
     <string name="settings_signature_text_title">Куьйгяздаран текст</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Лакхахь аьтту агӀор долчу кхаа точкан меню тӀе а таӀийна, «Разрешить ограниченные настройки» хьажа .</string>
     <string name="permission_restricted_step_confirm">3. PIN-кодца я пӀелгийн ларца тӀечӀагӀде, юха а гӀой, юха а «Разрешить» тӀе хьажа .</string>
     <string name="permission_restricted_note">«Дозрешить ограниченные настройки» пункт гучуйолу оцу меню чохь, дуьххьара дӀакхача бакъо елла гӀоьртинчул тӀаьхьа.</string>
+    <string name="settings_search_hint">Настройкаш леха .</string>
+    <string name="settings_search_empty">Цхьа а настройка ца карийна</string>
+    <string name="settings_section_rules">Бакъонаш а, фильтраш а</string>
+    <string name="settings_section_sim">сим-карташ .</string>
+    <string name="settings_notifications_off_hint">ЧубогӀу хаамаш дӀабаьхна — тийна сахьташ а, дагадоуьйтуш дерг а цхьа а Ӏаткъам бац.</string>
+    <string name="settings_app_lock_status_on">Вкл · PIN-код оьшу Хаамаш схьабелла</string>
+    <string name="settings_app_lock_status_off">Выкл · PIN-код оьшу Хаамаш схьабелла</string>
+    <string name="settings_auto_backup_folder_hint">Цкъа хьалха резерван папка харжа .</string>
+    <string name="settings_licenses_title">Схьайиллина хьостан лицензеш</string>
+    <string name="settings_licenses_summary">Apache 2.0 а, кхоалгӀачу агӀонан хаамаш а</string>
+    <string name="settings_auto_backup_interval_title">Резерван кесталла .</string>
 </resources>

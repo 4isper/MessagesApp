@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Бутюн СМС ве ММС-лерни бу махсулатта JSON файлы оларакъ сакъламакъ .</string>
     <string name="export_success">Ихрадж этильди</string>
     <string name="export_failed">Экспорт этип оламады</string>
-    <string name="settings_section_security">Телюкесизлик</string>
+    <string name="settings_section_security">Хавфсызлыкъ ве гизлилик</string>
     <string name="settings_app_lock_title">Къулланманынъ килити</string>
     <string name="settings_app_lock_summary">Хаберлерни ачмакъ ичюн PIN-код керек .</string>
     <string name="settings_secure_window_title">Къулланма коммутаторында мундериджени гизлемек .</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">«%1$s» ичюн тиллер тапылмады</string>
     <string name="settings_section_notifications">Хабердарлыкълар</string>
     <string name="settings_notifications_title">Келген хаберлер акъкъында хабердарлыкълар .</string>
-    <string name="settings_notifications_summary">Янъы СМС ичюн хабердарлыкъларны косьтер ве тез джевап бер</string>
+    <string name="settings_notifications_summary">Янъы СМС ве ММС ичюн хабердарлыкъларны косьтер ве тез джевап бер</string>
     <string name="settings_notification_channel">Система хабердарлыкъ параметрлери .</string>
     <string name="settings_notification_channel_summary">Сес, титрев ве «Разыма» .</string>
     <string name="settings_section_default_sim">Стандарт сим-карта</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Стандарт ерине къайтармакъ .</string>
     <string name="chat_vibration_title">Титрев</string>
     <string name="chat_sound_custom">Озь сес .</string>
-    <string name="settings_section_storage">Магъаза</string>
+    <string name="settings_section_storage">Сакълав ве архив</string>
     <string name="settings_retention_title">Хаберлерни сакъламакъ .</string>
     <string name="settings_retention_off">Эбедиен</string>
     <string name="settings_retention_days">%1$d кунь</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Автоматик архив тарихы</string>
     <string name="storage_backup_history_failed">хайырсыз</string>
     <string name="storage_backup_history_restore">Гъайрыдан къурмакъ</string>
-    <string name="settings_section_messages">Хаберлер .</string>
+    <string name="settings_section_messages">Чатлар ве хаберлер</string>
     <string name="settings_signature_title">Имза</string>
     <string name="settings_signature_summary">Чыкъкъан СМС ве ММС-лерге озь имзанъны къош. Автоджеваплар ве янъыдан ёлланмалар имзасыз къала.</string>
     <string name="settings_signature_text_title">Имза метни .</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Юкъарыдаки сагъ кошедеки учь нокъталы менюге басынъыз ве «Сыгъындырылгъан параметрлерге рухсет бермек»ни сечип алынъыз.</string>
     <string name="permission_restricted_step_confirm">3. PIN я да пармакъ излеринен тасдыкъла, кери къайт ве кене «Рухсат» ярдымынен .</string>
     <string name="permission_restricted_note">Бу менюде «Сыгъындырылгъан параметрлерге рухсет бермек» пункты киришке рухсет бермеге биринджи арекеттен сонъ пейда ола.</string>
+    <string name="settings_search_hint">Къыдырув параметрлери .</string>
+    <string name="settings_search_empty">Параметрлер тапылмады</string>
+    <string name="settings_section_rules">Къаиде ве фильтрлер</string>
+    <string name="settings_section_sim">Сим-карталар .</string>
+    <string name="settings_notifications_off_hint">Келген хаберлер сёндюрильген — тынч саатлер ве хатырлатмалар ич бир тесир этмейлер.</string>
+    <string name="settings_app_lock_status_on">Янгъан · Хаберлерни ачмакъ ичюн PIN-код керек</string>
+    <string name="settings_app_lock_status_off">Сёндюрильген · Хаберлерни ачмакъ ичюн PIN-код керек</string>
+    <string name="settings_auto_backup_folder_hint">Башта запас папканы сечип алынъыз .</string>
+    <string name="settings_licenses_title">Ачыкъ менбалы лицензиялар .</string>
+    <string name="settings_licenses_summary">Apache 2.0 ве учюнджи тараф хаберлери .</string>
+    <string name="settings_auto_backup_interval_title">Запас сыкълыгъы .</string>
 </resources>

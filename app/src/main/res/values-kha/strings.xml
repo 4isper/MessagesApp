@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Save ia baroh ki SMS bad ki MMS kum ka JSON file ha kane ka tiar .</string>
     <string name="export_success">La shalan shabar</string>
     <string name="export_failed">Ym lah ban phah shabar</string>
-    <string name="settings_section_security">Jinglongshngain</string>
+    <string name="settings_section_security">Ka jingshngain bad jinglong kyrpang</string>
     <string name="settings_app_lock_title">Khang ia ka app</string>
     <string name="settings_app_lock_summary">Donkam ia ka PIN ban plie ia ki khubor</string>
     <string name="settings_secure_window_title">Pynsah ia ki jingdon ha ka jingpynkylla app</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Ym shym la shem ia ki ktien na ka bynta “%1$s” .</string>
     <string name="settings_section_notifications">Ki jingpynbna</string>
     <string name="settings_notifications_title">Ki jingpynbna khubor ba wan</string>
-    <string name="settings_notifications_summary">Pyni ia ki jingpynbna bad jubab kloi ia ki SMS ba thymmai</string>
+    <string name="settings_notifications_summary">Pyni ia ki jingpynbna bad jubab kloi na ka bynta ki SMS bad MMS ba thymmai</string>
     <string name="settings_notification_channel">Ki jingpynbeit ia ka jingpynbna system</string>
     <string name="settings_notification_channel_summary">Ka sur, ka jingkhih bad Wat pynthut .</string>
     <string name="settings_section_default_sim">Ka SIM ba la buh lypa</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Pynphai biang sha ka jinglong tynrai</string>
     <string name="chat_vibration_title">Ka jingkhih</string>
     <string name="chat_sound_custom">Ka sur ba la shna kyrpang</string>
-    <string name="settings_section_storage">Jaka buh</string>
+    <string name="settings_section_storage">Ka jingbuh bad jingkynmaw</string>
     <string name="settings_retention_title">Pynsah ia ki khubor</string>
     <string name="settings_retention_off">Junom</string>
     <string name="settings_retention_days">%1$d sngi</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Ka histori jong ka jingpynkylla hi dalade</string>
     <string name="storage_backup_history_failed">bym longkam</string>
     <string name="storage_backup_history_restore">Pynbha biang</string>
-    <string name="settings_section_messages">Ki khubor</string>
+    <string name="settings_section_messages">Ki jingiakren bad ki khubor</string>
     <string name="settings_signature_title">Jingsoi</string>
     <string name="settings_signature_summary">Pynrung ia ka jingsoi jong phi ha ki SMS bad MMS kiba mih. Ki jingkynthoh bad ki jingphah biang kin sah khlem da soi.</string>
     <string name="settings_signature_text_title">Ka jingthoh jingsoi</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Tap ia ka menu kaba don lai tylli ki dak ha ka liang kadiang ba shalor bad jied “Ailad ia ki jingpynbeit ba la khang” .</string>
     <string name="permission_restricted_step_confirm">3. Pynthikna da ka PIN lane ka dak kti, leit biang bad tap “Ail” biang .</string>
     <string name="permission_restricted_note">Ka “Ailad ia ki jingpynbeit ba la khang” ka paw ha kane ka menu hadien ba la pyrshang nyngkong ban ailad ban rung.</string>
+    <string name="settings_search_hint">Ki jingpynbeit wad</string>
+    <string name="settings_search_empty">Ym shym la lap ia ki jingpynbeit</string>
+    <string name="settings_section_rules">Ki kyndon bad ki jingpynkhuid</string>
+    <string name="settings_section_sim">Ki sim card</string>
+    <string name="settings_notifications_off_hint">Ki jingpynbna kiba wan ki off — ki kynta ba sngap jar bad ki jingpynkynmaw kim don jingktah ei ei.</string>
+    <string name="settings_app_lock_status_on">On · PIN donkam ban plie ia ki khubor</string>
+    <string name="settings_app_lock_status_off">Off · donkam ia u PIN ban plie ia ki khubor</string>
+    <string name="settings_auto_backup_folder_hint">Jied shwa ia ka folder backup .</string>
+    <string name="settings_licenses_title">Ki laisen ba plie</string>
+    <string name="settings_licenses_summary">Ka Apache 2.0 bad ki jingpynbna jong kiwei pat</string>
+    <string name="settings_auto_backup_interval_title">Ka jingpynkylla</string>
 </resources>

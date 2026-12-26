@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Hlayisa ti-SMS hinkwato na MMS tanihi fayili ya JSON eka xitirhisiwa lexi</string>
     <string name="export_success">Ku rhumeriwa ehandle</string>
     <string name="export_failed">A swi swi kotanga ku rhumela ehandle</string>
-    <string name="settings_section_security">Vuhlayiseki</string>
+    <string name="settings_section_security">Vuhlayiseki &amp; vuhlayiseki bya xihundla</string>
     <string name="settings_app_lock_title">Xilotlelo xa app</string>
     <string name="settings_app_lock_summary">Lava PIN ku pfula Mahungu</string>
     <string name="settings_secure_window_title">Fihla leswi nga endzeni eka app switcher</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Ku hava tindzimi leti kumiweke ta “%1$s” .</string>
     <string name="settings_section_notifications">Switiviso</string>
     <string name="settings_notifications_title">Switiviso swa marungula lama nghenaka</string>
-    <string name="settings_notifications_summary">Kombisa switiviso na nhlamulo ya xihatla ya SMS leyintshwa</string>
+    <string name="settings_notifications_summary">Kombisa switiviso na nhlamulo ya xihatla ya SMS na MMS leyintshwa</string>
     <string name="settings_notification_channel">Switirhisiwa swa xitiviso xa sisiteme</string>
     <string name="settings_notification_channel_summary">Mpfumawulo, ku rhurhumela na U nga kavanyeti</string>
     <string name="settings_section_default_sim">SIM ya ntolovelo</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Seta nakambe eka default</string>
     <string name="chat_vibration_title">Ku rhurhumela</string>
     <string name="chat_sound_custom">Mpfumawulo wa ntolovelo</string>
-    <string name="settings_section_storage">Vuhlayiselo</string>
+    <string name="settings_section_storage">Vuhlayiselo &amp; vuhlayiselo bya vuhlayiselo</string>
     <string name="settings_retention_title">Hlayisa marungula</string>
     <string name="settings_retention_off">Hilaha ku nga heriki</string>
     <string name="settings_retention_days">%1$d masiku</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Matimu ya auto-backup</string>
     <string name="storage_backup_history_failed">hluleka</string>
     <string name="storage_backup_history_restore">Vuyisela</string>
-    <string name="settings_section_messages">Mahungu</string>
+    <string name="settings_section_messages">Ti chat &amp; marungula</string>
     <string name="settings_signature_title">Nsayino</string>
     <string name="settings_signature_summary">Engetelani sayina ya wena eka SMS na MMS leyi humaka. Ti-auto-replies na ti resends ti tshama ti nga sayiniwanga.</string>
     <string name="settings_signature_text_title">Tsalwa ra xisayini</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Khoma menyu ya tinhla tinharhu ekhonweni ya le henhla ya xinene kutani u hlawula “Allow restricted settings” .</string>
     <string name="permission_restricted_step_confirm">3. Tiyisisa hi PIN kumbe fingerprint, tlhelela endzhaku u tlhela u khoma “Allow” nakambe</string>
     <string name="permission_restricted_note">Nchumu lowu nge “Pfumelela swiyimiso leswi siveleriweke” wu humelela eka menyu leyi endzhaku ka matshalatshala yo sungula yo pfumelela ku nghena.</string>
+    <string name="settings_search_hint">Switirhisiwa swo lavisisa</string>
+    <string name="settings_search_empty">Ku hava swiyimiso leswi kumiweke</string>
+    <string name="settings_section_rules">Milawu &amp; swisefo</string>
+    <string name="settings_section_sim">Makhadi ya SIM</string>
+    <string name="settings_notifications_off_hint">Switiviso leswi nghenaka swi timiwile — tiawara to rhula na switsundzuxo a swi na vuyelo.</string>
+    <string name="settings_app_lock_status_on">On · PIN ya laveka ku pfula Mahungu</string>
+    <string name="settings_app_lock_status_off">Off · lava PIN ku pfula Mahungu</string>
+    <string name="settings_auto_backup_folder_hint">Hlawula folda ya vuhlayiselo ku sungula</string>
+    <string name="settings_licenses_title">Tilayisense ta xihlovo lexi pfulekeke</string>
+    <string name="settings_licenses_summary">Apache 2.0 na switiviso swa vanhu va vunharhu</string>
+    <string name="settings_auto_backup_interval_title">Frequency ya backup</string>
 </resources>

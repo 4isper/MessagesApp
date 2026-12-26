@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Бүх SMS болон MMS-ийг энэ төхөөрөмж дээр JSON файл болгон хадгална уу</string>
     <string name="export_success">Экспортолсон</string>
     <string name="export_failed">Экспорт хийж чадсангүй</string>
-    <string name="settings_section_security">Аюулгүй байдал</string>
+    <string name="settings_section_security">Аюулгүй байдал ба нууцлал</string>
     <string name="settings_app_lock_title">Апп түгжээ</string>
     <string name="settings_app_lock_summary">Мессежийг нээхийн тулд ПИН код шаардана уу</string>
     <string name="settings_secure_window_title">Апп шилжүүлэгч дотор агуулгыг нуух</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">“%1$s” хэл олдсонгүй</string>
     <string name="settings_section_notifications">Мэдэгдэл</string>
     <string name="settings_notifications_title">Ирж буй мессежийн мэдэгдэл</string>
-    <string name="settings_notifications_summary">Мэдэгдэл харуулах, шинэ SMS-д хурдан хариу өгөх</string>
+    <string name="settings_notifications_summary">Шинэ SMS болон MMS-д мэдэгдэл харуулах, хурдан хариу бичих</string>
     <string name="settings_notification_channel">Системийн мэдэгдлийн тохиргоо</string>
     <string name="settings_notification_channel_summary">Дуу чимээ, чичиргээ болон Бүү саад бол</string>
     <string name="settings_section_default_sim">Өгөгдмөл SIM</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Өгөгдмөл рүү дахин тохируулна уу</string>
     <string name="chat_vibration_title">Чичиргээ</string>
     <string name="chat_sound_custom">Захиалгат дуу</string>
-    <string name="settings_section_storage">Хадгалах</string>
+    <string name="settings_section_storage">Хадгалах ба нөөцлөх</string>
     <string name="settings_retention_title">Зурвас хадгалах</string>
     <string name="settings_retention_off">Үүрд</string>
     <string name="settings_retention_days">%1$d өдөр</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Түүхийг автоматаар нөөцлөх</string>
     <string name="storage_backup_history_failed">амжилтгүй болсон</string>
     <string name="storage_backup_history_restore">Сэргээх</string>
-    <string name="settings_section_messages">Мессежүүд</string>
+    <string name="settings_section_messages">Чат, мессеж</string>
     <string name="settings_signature_title">Гарын үсэг</string>
     <string name="settings_signature_summary">Гарсан SMS болон MMS-д гарын үсгээ нэмнэ үү. Автоматаар хариулах, дахин илгээх нь гарын үсэг зураагүй хэвээр үлдэнэ.</string>
     <string name="settings_signature_text_title">Гарын үсэг зурах текст</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Баруун дээд буланд байрлах гурван цэгийн цэсийг товшоод \"Хязгаарлагдмал тохиргоог зөвшөөрөх\" гэснийг сонгоно уу.</string>
     <string name="permission_restricted_step_confirm">3. ПИН эсвэл хурууны хээгээр баталгаажуулаад буцаж очоод \"Зөвшөөрөх\" дээр дахин товшино уу</string>
     <string name="permission_restricted_note">Хандалтыг зөвшөөрөх эхний оролдлогын дараа \"Хязгаарлагдмал тохиргоог зөвшөөрөх\" зүйл энэ цэсэнд гарч ирнэ.</string>
+    <string name="settings_search_hint">Хайлтын тохиргоо</string>
+    <string name="settings_search_empty">Тохиргоо олдсонгүй</string>
+    <string name="settings_section_rules">Дүрэм ба шүүлтүүрүүд</string>
+    <string name="settings_section_sim">SIM картууд</string>
+    <string name="settings_notifications_off_hint">Ирж буй мэдэгдлүүд унтраалттай - чимээгүй цаг, сануулагч ямар ч нөлөө үзүүлэхгүй.</string>
+    <string name="settings_app_lock_status_on">Асаалттай · Мессежийг нээхийн тулд PIN код шаардлагатай</string>
+    <string name="settings_app_lock_status_off">Унтраах · Мессежийг нээхийн тулд PIN код оруулах шаардлагатай</string>
+    <string name="settings_auto_backup_folder_hint">Эхлээд нөөц хавтас сонгоно уу</string>
+    <string name="settings_licenses_title">Нээлттэй эхийн лицензүүд</string>
+    <string name="settings_licenses_summary">Apache 2.0 болон гуравдагч талын мэдэгдэл</string>
+    <string name="settings_auto_backup_interval_title">Нөөц давтамж</string>
 </resources>

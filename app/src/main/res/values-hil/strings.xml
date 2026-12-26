@@ -115,7 +115,7 @@
     <string name="settings_export_summary">I-save ang tanan nga SMS kag MMS bilang isa ka JSON file sa sini nga device</string>
     <string name="export_success">Gin-eksport</string>
     <string name="export_failed">Indi maka-export</string>
-    <string name="settings_section_security">Sekyuridad</string>
+    <string name="settings_section_security">Seguridad kag privacy</string>
     <string name="settings_app_lock_title">App lock</string>
     <string name="settings_app_lock_summary">Kinahanglan ang PIN para mabuksan ang mga Mensahe</string>
     <string name="settings_secure_window_title">Itago ang kaundan sa app switcher</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Wala sing nakita nga mga lenguahe para sa “%1$s”</string>
     <string name="settings_section_notifications">Mga abiso</string>
     <string name="settings_notifications_title">Mga abiso sang nagasulod nga mensahe</string>
-    <string name="settings_notifications_summary">Ipakita ang mga abiso kag madasig nga sabat para sa bag-o nga SMS</string>
+    <string name="settings_notifications_summary">Ipakita ang mga abiso kag madasig nga sabat para sa bag-o nga SMS kag MMS</string>
     <string name="settings_notification_channel">Mga setting sang abiso sang sistema</string>
     <string name="settings_notification_channel_summary">Tunog, pagtiyog kag Indi Magtublag</string>
     <string name="settings_section_default_sim">Default nga SIM</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">I-reset sa default</string>
     <string name="chat_vibration_title">Pagtiyog</string>
     <string name="chat_sound_custom">Pasadya nga tunog</string>
-    <string name="settings_section_storage">Talaguan</string>
+    <string name="settings_section_storage">Pagtipig kag pag-backup</string>
     <string name="settings_retention_title">Hupti ang mga mensahe</string>
     <string name="settings_retention_off">Hasta sano</string>
     <string name="settings_retention_days">%1$d ka adlaw</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Kasaysayan sang auto-backup</string>
     <string name="storage_backup_history_failed">napaslawan</string>
     <string name="storage_backup_history_restore">Ibalik</string>
-    <string name="settings_section_messages">Mga Mensahe</string>
+    <string name="settings_section_messages">Mga chat kag mga mensahe</string>
     <string name="settings_signature_title">Perma</string>
     <string name="settings_signature_summary">Idugang ang imo pirma sa nagaguwa nga SMS kag MMS. Ang mga auto-replies kag resends nagapabilin nga wala mapirmahan.</string>
     <string name="settings_signature_text_title">Pirma nga teksto</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. I-tap ang tatlo ka tuldok nga menu sa ibabaw-tuo nga kanto kag pilia ang \"Tuguti ang mga limitado nga mga setting\"</string>
     <string name="permission_restricted_step_confirm">3. Kumpirmahi gamit ang PIN ukon fingerprint, balik kag i-tap liwat ang \"Tuguti\"</string>
     <string name="permission_restricted_note">Ang \"Tuguti ang mga limitado nga mga setting\" nga butang makita sa sini nga menu pagkatapos sang una nga pagtinguha nga tugutan ang pag-access.</string>
+    <string name="settings_search_hint">Mga setting sa pagpangita</string>
+    <string name="settings_search_empty">Wala sing nakita nga mga setting</string>
+    <string name="settings_section_rules">Mga pagsulundan kag mga pagsala</string>
+    <string name="settings_section_sim">mga SIM card</string>
+    <string name="settings_notifications_off_hint">Ang mga nagasulod nga mga abiso wala — ang mga oras nga malinong kag mga pahanumdom wala sing epekto.</string>
+    <string name="settings_app_lock_status_on">On · PIN nga kinahanglanon sa pagbukas sang mga Mensahe</string>
+    <string name="settings_app_lock_status_off">Off · kinahanglan ang PIN para mabuksan ang mga Mensahe</string>
+    <string name="settings_auto_backup_folder_hint">Pilia anay ang isa ka backup nga folder</string>
+    <string name="settings_licenses_title">Mga lisensya sa bukas nga ginhalinan</string>
+    <string name="settings_licenses_summary">Apache 2.0 kag mga pahibalo sang ikatlo nga partido</string>
+    <string name="settings_auto_backup_interval_title">Frequency sang backup</string>
 </resources>

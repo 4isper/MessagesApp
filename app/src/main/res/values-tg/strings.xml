@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Ҳама SMS ва MMS-ро ҳамчун файли JSON дар ин дастгоҳ захира кунед</string>
     <string name="export_success">содирот</string>
     <string name="export_failed">содир карда натавонист</string>
-    <string name="settings_section_security">Амният</string>
+    <string name="settings_section_security">Амният ва махфият</string>
     <string name="settings_app_lock_title">Қулфи барнома</string>
     <string name="settings_app_lock_summary">Барои кушодани Паёмҳо PIN-ро талаб кунед</string>
     <string name="settings_secure_window_title">Мундариҷаро дар ивазкунандаи барнома пинҳон кунед</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Ягон забон барои \"%1$s\" ёфт нашуд</string>
     <string name="settings_section_notifications">Огоҳиномаҳо</string>
     <string name="settings_notifications_title">Огоҳиҳои паёмҳои воридотӣ</string>
-    <string name="settings_notifications_summary">Нишон додани огоҳиҳо ва ҷавоби зуд барои SMS-и нав</string>
+    <string name="settings_notifications_summary">Нишон додани огоҳиҳо ва ҷавоби зуд барои SMS ва MMS нав</string>
     <string name="settings_notification_channel">Танзимоти огоҳии система</string>
     <string name="settings_notification_channel_summary">Садо, ларзиш ва халал нарасонед</string>
     <string name="settings_section_default_sim">SIM-и пешфарз</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Ба ҳолати пешфарз барқарор кунед</string>
     <string name="chat_vibration_title">Вибрация</string>
     <string name="chat_sound_custom">Овози фармоишӣ</string>
-    <string name="settings_section_storage">Нигоҳдорӣ</string>
+    <string name="settings_section_storage">Нигоҳдорӣ ва нусхабардорӣ</string>
     <string name="settings_retention_title">Паёмҳоро нигоҳ доред</string>
     <string name="settings_retention_off">То абад</string>
     <string name="settings_retention_days">%1$d рӯз</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Таърихи нусхабардории худкор</string>
     <string name="storage_backup_history_failed">ноком шуд</string>
     <string name="storage_backup_history_restore">Барқарор кардан</string>
-    <string name="settings_section_messages">Паёмҳо</string>
+    <string name="settings_section_messages">Чатҳо ва паёмҳо</string>
     <string name="settings_signature_title">Имзо</string>
     <string name="settings_signature_summary">Имзои худро ба SMS ва MMS-и содиротӣ илова кунед. Ҷавобҳои худкор ва фиристодани дубора бе имзо мемонанд.</string>
     <string name="settings_signature_text_title">Матни имзо</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Менюи се нуқтаро дар кунҷи рости боло клик кунед ва \"Иҷозат додан ба танзимоти маҳдуд\" -ро интихоб кунед</string>
     <string name="permission_restricted_step_confirm">3. Бо PIN ё изи ангушт тасдиқ кунед, баргардед ва бори дигар \"Иҷозат додан\" -ро клик кунед</string>
     <string name="permission_restricted_note">Ҷузъи \"Иҷозати танзимоти маҳдуд\" дар ин меню пас аз кӯшиши аввалин барои иҷозати дастрасӣ пайдо мешавад.</string>
+    <string name="settings_search_hint">Танзимоти ҷустуҷӯ</string>
+    <string name="settings_search_empty">Ягон танзимот ёфт нашуд</string>
+    <string name="settings_section_rules">Қоидаҳо ва филтрҳо</string>
+    <string name="settings_section_sim">SIM-кортҳо</string>
+    <string name="settings_notifications_off_hint">Огоҳиҳои воридотӣ хомӯшанд — соатҳои ором ва ёдраскуниҳо таъсир надоранд.</string>
+    <string name="settings_app_lock_status_on">Фаъол · PIN барои кушодани Паёмҳо лозим аст</string>
+    <string name="settings_app_lock_status_off">Хомӯш · Барои кушодани Паёмҳо PIN-ро талаб кунед</string>
+    <string name="settings_auto_backup_folder_hint">Аввал папкаи эҳтиётиро интихоб кунед</string>
+    <string name="settings_licenses_title">Литсензияҳои кушодаасос</string>
+    <string name="settings_licenses_summary">Apache 2.0 ва огоҳиҳои тарафи сеюм</string>
+    <string name="settings_auto_backup_interval_title">Басомади эҳтиётӣ</string>
 </resources>

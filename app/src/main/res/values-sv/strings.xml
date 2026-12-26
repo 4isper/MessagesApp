@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Spara alla SMS och MMS som en JSON-fil på den här enheten</string>
     <string name="export_success">Exporterad</string>
     <string name="export_failed">Det gick inte att exportera</string>
-    <string name="settings_section_security">Säkerhet</string>
+    <string name="settings_section_security">Säkerhet och integritet</string>
     <string name="settings_app_lock_title">Applås</string>
     <string name="settings_app_lock_summary">Kräv en PIN-kod för att öppna Messages</string>
     <string name="settings_secure_window_title">Dölj innehåll i appväxlaren</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Inga språk hittades för \"%1$s\"</string>
     <string name="settings_section_notifications">Aviseringar</string>
     <string name="settings_notifications_title">Aviseringar om inkommande meddelanden</string>
-    <string name="settings_notifications_summary">Visa aviseringar och snabbt svar för nya SMS</string>
+    <string name="settings_notifications_summary">Visa aviseringar och snabbt svar för nya SMS och MMS</string>
     <string name="settings_notification_channel">Systemaviseringsinställningar</string>
     <string name="settings_notification_channel_summary">Ljud, vibrationer och Stör ej</string>
     <string name="settings_section_default_sim">Standard SIM</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Återställ till standard</string>
     <string name="chat_vibration_title">Vibration</string>
     <string name="chat_sound_custom">Anpassat ljud</string>
-    <string name="settings_section_storage">Lagring</string>
+    <string name="settings_section_storage">Lagring &amp; backup</string>
     <string name="settings_retention_title">Behåll meddelanden</string>
     <string name="settings_retention_off">Evigt</string>
     <string name="settings_retention_days">%1$d dagar</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Historik för automatisk säkerhetskopiering</string>
     <string name="storage_backup_history_failed">misslyckades</string>
     <string name="storage_backup_history_restore">Återställa</string>
-    <string name="settings_section_messages">Meddelanden</string>
+    <string name="settings_section_messages">Chattar och meddelanden</string>
     <string name="settings_signature_title">Signatur</string>
     <string name="settings_signature_summary">Lägg till din signatur i utgående SMS och MMS. Automatiska svar och återsändningar förblir osignerade.</string>
     <string name="settings_signature_text_title">Signaturtext</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Tryck på menyn med tre punkter i det övre högra hörnet och välj \"Tillåt begränsade inställningar\"</string>
     <string name="permission_restricted_step_confirm">3. Bekräfta med PIN-kod eller fingeravtryck, gå tillbaka och tryck på \"Tillåt\" igen</string>
     <string name="permission_restricted_note">Alternativet \"Tillåt begränsade inställningar\" visas i den här menyn efter det första försöket att tillåta åtkomst.</string>
+    <string name="settings_search_hint">Sökinställningar</string>
+    <string name="settings_search_empty">Inga inställningar hittades</string>
+    <string name="settings_section_rules">Regler &amp; filter</string>
+    <string name="settings_section_sim">SIM-kort</string>
+    <string name="settings_notifications_off_hint">Inkommande aviseringar är avstängda – tysta timmar och påminnelser har ingen effekt.</string>
+    <string name="settings_app_lock_status_on">På · PIN-kod krävs för att öppna Meddelanden</string>
+    <string name="settings_app_lock_status_off">Av · kräver en PIN-kod för att öppna Meddelanden</string>
+    <string name="settings_auto_backup_folder_hint">Välj en säkerhetskopieringsmapp först</string>
+    <string name="settings_licenses_title">Licenser med öppen källkod</string>
+    <string name="settings_licenses_summary">Apache 2.0 och meddelanden från tredje part</string>
+    <string name="settings_auto_backup_interval_title">Säkerhetskopieringsfrekvens</string>
 </resources>

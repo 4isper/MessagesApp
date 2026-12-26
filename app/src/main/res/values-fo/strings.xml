@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Goym øll SMS og MMS sum eina JSON fílu á hesi eindini</string>
     <string name="export_success">Útflutt</string>
     <string name="export_failed">Kundi ikki útflyta</string>
-    <string name="settings_section_security">Trygd</string>
+    <string name="settings_section_security">Trygd og privatlív</string>
     <string name="settings_app_lock_title">Applás</string>
     <string name="settings_app_lock_summary">Krevst PIN-kotu fyri at lata boð upp</string>
     <string name="settings_secure_window_title">Fjal innihald í appskiftinum</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Eingi mál eru funnin fyri “%1$s”</string>
     <string name="settings_section_notifications">Fráboðanir</string>
     <string name="settings_notifications_title">Innkomandi boð fráboðanir</string>
-    <string name="settings_notifications_summary">Vís fráboðanir og skjótt svar til nýggj SMS</string>
+    <string name="settings_notifications_summary">Vís fráboðanir og skjótt svar fyri nýggj SMS og MMS</string>
     <string name="settings_notification_channel">Innstillingar fyri skipanarfráboðanir</string>
     <string name="settings_notification_channel_summary">Ljóð, vibratiónir og Ikki órógva</string>
     <string name="settings_section_default_sim">Forsett SIM-kort</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Nullstilla til forsett</string>
     <string name="chat_vibration_title">Ristingar</string>
     <string name="chat_sound_custom">Sersniðgivið ljóð</string>
-    <string name="settings_section_storage">Goymslurúm</string>
+    <string name="settings_section_storage">Goymsla og backup</string>
     <string name="settings_retention_title">Goym boð</string>
     <string name="settings_retention_off">Altíð</string>
     <string name="settings_retention_days">%1$d dagar</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Sjálvvirkandi backup søga</string>
     <string name="storage_backup_history_failed">miseydnað</string>
     <string name="storage_backup_history_restore">Umvæla</string>
-    <string name="settings_section_messages">Boð</string>
+    <string name="settings_section_messages">Kjak og boð</string>
     <string name="settings_signature_title">Undirskrift</string>
     <string name="settings_signature_summary">Legg tína undirskrift til útgangandi SMS og MMS. Sjálvvirkandi svar og endursendingar eru óundirskrivaðar.</string>
     <string name="settings_signature_text_title">Undirskriftartekstur</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Trýst á valmyndina við trimum punktum í ovasta høgra horni og vel “Loyva avmarkaðum innstillingum”</string>
     <string name="permission_restricted_step_confirm">3. Staðfest við PIN-kotu ella fingramerki, far aftur og trýst á “Loyva” aftur</string>
     <string name="permission_restricted_note">Luturin “Loyva avmarkaðum innstillingum” sæst í hesi valmyndini eftir fyrstu royndina at loyva atgongd.</string>
+    <string name="settings_search_hint">Leita innstillingar</string>
+    <string name="settings_search_empty">Ongar innstillingar eru funnar</string>
+    <string name="settings_section_rules">Reglur og filtur</string>
+    <string name="settings_section_sim">SIM-kort</string>
+    <string name="settings_notifications_off_hint">Innkomandi fráboðanir eru sløktar — stillar tímar og áminningar hava onga ávirkan.</string>
+    <string name="settings_app_lock_status_on">Tendrað · PIN-kotu krevst fyri at lata upp Boð</string>
+    <string name="settings_app_lock_status_off">Sløkt · krevur PIN-kotu fyri at lata Boð upp</string>
+    <string name="settings_auto_backup_folder_hint">Vel eina backup-mappu fyrst</string>
+    <string name="settings_licenses_title">Opin kelduloyvi</string>
+    <string name="settings_licenses_summary">Apache 2.0 og fráboðanir frá triðjaparti</string>
+    <string name="settings_auto_backup_interval_title">Backup títtleiki</string>
 </resources>

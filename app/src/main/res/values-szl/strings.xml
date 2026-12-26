@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Zapisuj wszyske SMS i MMS za plik JSON na tym urzōndzyniu</string>
     <string name="export_success">Eksportowane</string>
     <string name="export_failed">Niy mōg eksportować</string>
-    <string name="settings_section_security">Bezpieczyństwo</string>
+    <string name="settings_section_security">Bezpiyczyństwo i prywatność</string>
     <string name="settings_app_lock_title">Blokada aplikacyje</string>
     <string name="settings_app_lock_summary">Wymogaj kodu PIN, coby ôtworzyć Wiadōmości</string>
     <string name="settings_secure_window_title">Ukryj treść we przełōnczniku aplikacyji</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Niy znojdziōno jynzykōw dlo “%1$s”</string>
     <string name="settings_section_notifications">Notyfikacyje</string>
     <string name="settings_notifications_title">Notyfikacyje przichodzōncych wiadōmości</string>
-    <string name="settings_notifications_summary">Pokaż notyfikacyje i gibko ôdpowiydź na nowe SMS</string>
+    <string name="settings_notifications_summary">Pokazuj notyfikacyje i gibko ôdpowiydź na nowe SMS i MMS</string>
     <string name="settings_notification_channel">Ustawiynia notyfikacyje systymu</string>
     <string name="settings_notification_channel_summary">Klang, dyrgania i Niy zakłōcaj</string>
     <string name="settings_section_default_sim">Domyślno karta SIM</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Resetuj na domyślne</string>
     <string name="chat_vibration_title">Dyrgania</string>
     <string name="chat_sound_custom">Niysztandardowy źwiynk</string>
-    <string name="settings_section_storage">Magazynowanie</string>
+    <string name="settings_section_storage">Przechowowanie i kopije zapasowe</string>
     <string name="settings_retention_title">Trzimaj kōmunikaty</string>
     <string name="settings_retention_off">Na dycki</string>
     <string name="settings_retention_days">%1$d dni</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Historyjo automatycznego kopijōw zapasowych</string>
     <string name="storage_backup_history_failed">przegrany</string>
     <string name="storage_backup_history_restore">Prziwrōcić</string>
-    <string name="settings_section_messages">Wiadōmości</string>
+    <string name="settings_section_messages">Czaty i wiadōmości</string>
     <string name="settings_signature_title">Podpis</string>
     <string name="settings_signature_summary">Przidej swōj podpis do wychodzōncych SMS i MMS. Automatyczne ôdpowiedzi i ponowne wysyłania ôstowajōm niypodpisane.</string>
     <string name="settings_signature_text_title">Tekst podpisu</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Stuknij na trzikropkowe menu w prawyj górnyj rōnce i ôbiyrz “Przizwolać na ôgraniczōne ustawiynia”</string>
     <string name="permission_restricted_step_confirm">3. Potwierdź ze pōmocōm kodu PIN abo ôdcisku palca, wrōć i kliknij zaś na “Przizwolić”</string>
     <string name="permission_restricted_note">Po piyrszyj prōbie przizwolynio na dostymp w tym menu pokozuje sie pōzycyjo “Przizwolić na ôgraniczōne ustawiynia”.</string>
+    <string name="settings_search_hint">Ustawiynia wyszukowanio</string>
+    <string name="settings_search_empty">Niy znojdziōno ustawiyń</string>
+    <string name="settings_section_rules">Prawidła i filtry</string>
+    <string name="settings_section_sim">Karty SIM</string>
+    <string name="settings_notifications_off_hint">Przichodzōnce notyfikacyje sōm wyłōnczōne — ciche godziny i przipomniynia niy majōm żodnego wpływu.</string>
+    <string name="settings_app_lock_status_on">Włōnczōny · PIN wymogany do ôtworzynio Wiadōmości</string>
+    <string name="settings_app_lock_status_off">Wyłōnczōne · potrzebujesz kodu PIN, coby ôtworzyć Wiadōmości</string>
+    <string name="settings_auto_backup_folder_hint">Nojprzōd ôbiyraj folder rezerwny</string>
+    <string name="settings_licenses_title">Licyncyje z ôdewrzōnym zdrzōdłym</string>
+    <string name="settings_licenses_summary">Apache 2.0 i zawiadomiynia ôd ôsōb trzecich</string>
+    <string name="settings_auto_backup_interval_title">Frekwyncyjo zapasowo</string>
 </resources>

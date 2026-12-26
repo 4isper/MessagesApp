@@ -115,7 +115,7 @@
     <string name="settings_export_summary">इस डिवाइस पर सभी एसएमएस और एमएमएस को JSON फ़ाइल के रूप में सहेजें</string>
     <string name="export_success">निर्यात किए गए</string>
     <string name="export_failed">निर्यात नहीं किया जा सका</string>
-    <string name="settings_section_security">सुरक्षा</string>
+    <string name="settings_section_security">सुरक्षा एवं गोपनीयता</string>
     <string name="settings_app_lock_title">ऐप लॉक</string>
     <string name="settings_app_lock_summary">संदेश खोलने के लिए एक पिन की आवश्यकता है</string>
     <string name="settings_secure_window_title">ऐप स्विचर में सामग्री छिपाएँ</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">“%1$s” के लिए कोई भाषा नहीं मिली</string>
     <string name="settings_section_notifications">सूचनाएं</string>
     <string name="settings_notifications_title">आने वाली संदेश सूचनाएं</string>
-    <string name="settings_notifications_summary">नए एसएमएस के लिए सूचनाएं और त्वरित उत्तर दिखाएं</string>
+    <string name="settings_notifications_summary">नए एसएमएस और एमएमएस के लिए सूचनाएं और त्वरित उत्तर दिखाएं</string>
     <string name="settings_notification_channel">सिस्टम अधिसूचना सेटिंग्स</string>
     <string name="settings_notification_channel_summary">ध्वनि, कंपन और परेशान न करें</string>
     <string name="settings_section_default_sim">डिफ़ॉल्ट सिम</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">वितथ पर ले जाएं</string>
     <string name="chat_vibration_title">कंपन</string>
     <string name="chat_sound_custom">कस्टम ध्वनि</string>
-    <string name="settings_section_storage">भंडारण</string>
+    <string name="settings_section_storage">भंडारण एवं बैकअप</string>
     <string name="settings_retention_title">संदेश रखें</string>
     <string name="settings_retention_off">हमेशा के लिए</string>
     <string name="settings_retention_days">%1$d दिन</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">ऑटो-बैकअप इतिहास</string>
     <string name="storage_backup_history_failed">असफल</string>
     <string name="storage_backup_history_restore">पुनर्स्थापित करना</string>
-    <string name="settings_section_messages">संदेशों</string>
+    <string name="settings_section_messages">चैट और संदेश</string>
     <string name="settings_signature_title">हस्ताक्षर</string>
     <string name="settings_signature_summary">आउटगोइंग एसएमएस और एमएमएस में अपना हस्ताक्षर जोड़ें। स्वतः-उत्तर और पुनः भेजना अहस्ताक्षरित रहेगा।</string>
     <string name="settings_signature_text_title">हस्ताक्षर पाठ</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. ऊपरी दाएं कोने में तीन-बिंदु मेनू पर टैप करें और \"प्रतिबंधित सेटिंग्स की अनुमति दें\" चुनें</string>
     <string name="permission_restricted_step_confirm">3. पिन या फिंगरप्रिंट से पुष्टि करें, वापस जाएं और फिर से \"अनुमति दें\" पर टैप करें</string>
     <string name="permission_restricted_note">पहुंच की अनुमति देने के पहले प्रयास के बाद इस मेनू में \"प्रतिबंधित सेटिंग्स की अनुमति दें\" आइटम दिखाई देता है।</string>
+    <string name="settings_search_hint">सेटिंग खोजें</string>
+    <string name="settings_search_empty">कोई सेटिंग नहीं मिली</string>
+    <string name="settings_section_rules">नियम और फ़िल्टर</string>
+    <string name="settings_section_sim">सिम कार्ड</string>
+    <string name="settings_notifications_off_hint">आने वाली सूचनाएं बंद हैं - शांत घंटों और अनुस्मारक का कोई प्रभाव नहीं पड़ता है।</string>
+    <string name="settings_app_lock_status_on">संदेश खोलने के लिए · पिन आवश्यक है</string>
+    <string name="settings_app_lock_status_off">बंद · संदेशों को खोलने के लिए एक पिन की आवश्यकता है</string>
+    <string name="settings_auto_backup_folder_hint">पहले एक बैकअप फ़ोल्डर चुनें</string>
+    <string name="settings_licenses_title">ओपन सोर्स लाइसेंस</string>
+    <string name="settings_licenses_summary">अपाचे 2.0 और तृतीय-पक्ष नोटिस</string>
+    <string name="settings_auto_backup_interval_title">बैकअप आवृत्ति</string>
 </resources>

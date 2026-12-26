@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Был ҡоролмала бөтә СМС һәм ММС-тарҙы JSON файлы итеп һаҡлағыҙ</string>
     <string name="export_success">Экспортҡа сығарылған</string>
     <string name="export_failed">Экспортлай алманы</string>
-    <string name="settings_section_security">Хәүефһеҙлек</string>
+    <string name="settings_section_security">Хәүефһеҙлек һәм шәхси тормош</string>
     <string name="settings_app_lock_title">Ҡушымтаны бикләү</string>
     <string name="settings_app_lock_summary">Хәбәрҙәрҙе асыу өсөн PIN-код талап ителә</string>
     <string name="settings_secure_window_title">Ҡулланма коммутаторында йөкмәткене йәшерергә</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">«%1$s» өсөн телдәр табылмаған.</string>
     <string name="settings_section_notifications">Хәбәр итеүҙәр</string>
     <string name="settings_notifications_title">Килгән хәбәрҙәр тураһында хәбәрҙәр</string>
-    <string name="settings_notifications_summary">Яңы СМС өсөн хәбәрҙәр күрһәтеү һәм тиҙ яуап биреү</string>
+    <string name="settings_notifications_summary">Яңы СМС һәм ММС өсөн хәбәрҙәр күрһәтеү һәм тиҙ яуап биреү</string>
     <string name="settings_notification_channel">Система хәбәр итеү параметрҙары</string>
     <string name="settings_notification_channel_summary">Тауыш, вибрация һәм Боҙмағыҙ</string>
     <string name="settings_section_default_sim">СИМ-карта</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Сбросить по умолчанию</string>
     <string name="chat_vibration_title">Вибрация</string>
     <string name="chat_sound_custom">Ҡулланыусы тауыш</string>
-    <string name="settings_section_storage">Һаҡлау</string>
+    <string name="settings_section_storage">Һаҡлау һәм резерв копияһы</string>
     <string name="settings_retention_title">Хәбәрҙәрҙе һаҡлау</string>
     <string name="settings_retention_off">Мәңгелеккә</string>
     <string name="settings_retention_days">%1$d көн</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Авто-резерв тарихы</string>
     <string name="storage_backup_history_failed">еңелгән</string>
     <string name="storage_backup_history_restore">Элекке хәленә ҡайтарырға</string>
-    <string name="settings_section_messages">Хәбәрҙәр</string>
+    <string name="settings_section_messages">Чаттар һәм хәбәрҙәр</string>
     <string name="settings_signature_title">Ҡултамға</string>
     <string name="settings_signature_summary">Ҡултамғағыҙҙы сыҡҡан СМС һәм ММС-тарға өҫтәгеҙ. Автояуаптар һәм ҡабаттан ебәрелгәндәр ҡултамғаһыҙ ҡала.</string>
     <string name="settings_signature_text_title">Ҡултамға тексы</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Өс нөктәле менюға баҫып, өҫкө уң мөйөшөндә һәм һайлау “Рөхсәт сикләнгән параметрҙар” .</string>
     <string name="permission_restricted_step_confirm">3. PIN-код йәки бармаҡ эҙе менән раҫлау, кире барып, ҡағыла “Рөхсәт” тағы .</string>
     <string name="permission_restricted_note">Был менюла рөхсәт итеү өсөн тәүге тырышлыҡтан һуң “Сикләнгән параметрҙарға рөхсәт итеү” пункты күренә.</string>
+    <string name="settings_search_hint">Эҙләү параметрҙары</string>
+    <string name="settings_search_empty">Көйләүҙәр табылмаған</string>
+    <string name="settings_section_rules">Ҡағиҙәләр һәм фильтрҙар</string>
+    <string name="settings_section_sim">сим-карталар</string>
+    <string name="settings_notifications_off_hint">Килгән хәбәрҙәр һүндерелгән — тыныс сәғәттәр һәм иҫкәртмәләр бер ниндәй ҙә йоғонто яһамай.</string>
+    <string name="settings_app_lock_status_on">· Хәбәрҙәрҙе асыу өсөн PIN-код кәрәк</string>
+    <string name="settings_app_lock_status_off">Һүндерелгән · Хәбәрҙәрҙе асыу өсөн PIN-код кәрәк</string>
+    <string name="settings_auto_backup_folder_hint">Тәүҙә резерв папкаһын һайлағыҙ</string>
+    <string name="settings_licenses_title">Асыҡ сығанаҡлы лицензиялар</string>
+    <string name="settings_licenses_summary">Apache 2.0 һәм өсөнсө яҡ иҫкәртмәләре</string>
+    <string name="settings_auto_backup_interval_title">Резерв йышлығы</string>
 </resources>

@@ -115,7 +115,7 @@
     <string name="settings_export_summary">SMShli SMS we MMS-i bu enjamda JSON faýly hökmünde ýazdyryň</string>
     <string name="export_success">Eksport edildi</string>
     <string name="export_failed">Eksport edip bolmady</string>
-    <string name="settings_section_security">Howpsuzlyk</string>
+    <string name="settings_section_security">Howpsuzlyk we gizlinlik</string>
     <string name="settings_app_lock_title">Programma gulpy</string>
     <string name="settings_app_lock_summary">Habarlary açmak üçin PIN talap ediň</string>
     <string name="settings_secure_window_title">Mazmuny kommutatorda gizläň</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">“%1$s” üçin dil tapylmady</string>
     <string name="settings_section_notifications">Duýduryşlar</string>
     <string name="settings_notifications_title">Gelýän habar habarnamalary</string>
-    <string name="settings_notifications_summary">Täze SMS üçin bildirişleri we çalt jogap görkeziň</string>
+    <string name="settings_notifications_summary">Täze SMS we MMS üçin bildirişleri we çalt jogap görkeziň</string>
     <string name="settings_notification_channel">Ulgam habarnamalary</string>
     <string name="settings_notification_channel_summary">Ses, yrgyldy we biynjalyk etmäň</string>
     <string name="settings_section_default_sim">Bellenen SIM</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Dymmaklyk</string>
     <string name="chat_vibration_title">Wibrasiýa</string>
     <string name="chat_sound_custom">Omörite ses</string>
-    <string name="settings_section_storage">Saklamak</string>
+    <string name="settings_section_storage">Saklamak we ätiýaçlyk nusgasy</string>
     <string name="settings_retention_title">Habarlary saklaň</string>
     <string name="settings_retention_off">Baky</string>
     <string name="settings_retention_days">%1$d gün</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Awto-ätiýaçlyk taryhy</string>
     <string name="storage_backup_history_failed">şowsuz</string>
     <string name="storage_backup_history_restore">Dikelt</string>
-    <string name="settings_section_messages">Habarlar</string>
+    <string name="settings_section_messages">Söhbetler we habarlar</string>
     <string name="settings_signature_title">Gol</string>
     <string name="settings_signature_summary">Çykýan SMS we MMS-e goluňyzy goşuň. Awtomatiki jogaplar we ibermek gol çekilmän galýar.</string>
     <string name="settings_signature_text_title">Goluň teksti</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. rightokarky sag burçdaky üç nokatly menýuda basyň we \"Çäklendirilen sazlamalara rugsat\" saýlaň.</string>
     <string name="permission_restricted_step_confirm">3. PIN ýa-da barmak yzy bilen tassyklaň, yza gaýdyň we \"Rugsat\" düwmesine basyň</string>
     <string name="permission_restricted_note">\"Çäklendirilen sazlamalara rugsat beriň\" elementi, giriş rugsat bermek üçin ilkinji synanyşykdan soň bu menýuda peýda bolýar.</string>
+    <string name="settings_search_hint">Gözleg sazlamalary</string>
+    <string name="settings_search_empty">Sazlamalar tapylmady</string>
+    <string name="settings_section_rules">Düzgünler we süzgüçler</string>
+    <string name="settings_section_sim">SIM kartalar</string>
+    <string name="settings_notifications_off_hint">Gelýän habarnamalar öçürildi - asuda sagatlar we ýatlatmalar hiç hili täsir etmeýär.</string>
+    <string name="settings_app_lock_status_on">On · PIN habarlary açmak üçin zerur</string>
+    <string name="settings_app_lock_status_off">Öçürmek · Habarlary açmak üçin PIN talap edýär</string>
+    <string name="settings_auto_backup_folder_hint">Ilki bilen ätiýaçlyk bukjany saýlaň</string>
+    <string name="settings_licenses_title">Açyk çeşme ygtyýarnamalary</string>
+    <string name="settings_licenses_summary">Apache 2.0 we üçünji tarap habarnamalary</string>
+    <string name="settings_auto_backup_interval_title">Uptiýaçlyk ýygylygy</string>
 </resources>

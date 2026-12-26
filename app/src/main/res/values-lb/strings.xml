@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Späichert all SMS an MMS als JSON Datei op dësem Apparat</string>
     <string name="export_success">Exportéiert</string>
     <string name="export_failed">Konnt net exportéieren</string>
-    <string name="settings_section_security">Sécherheet</string>
+    <string name="settings_section_security">Sécherheet &amp; Privatsphär</string>
     <string name="settings_app_lock_title">App Spär</string>
     <string name="settings_app_lock_summary">Erfuerdert e PIN fir Messagen opzemaachen</string>
     <string name="settings_secure_window_title">Verstoppen Inhalt am App Switcher</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Keng Sprooche fonnt fir \"%1$s\"</string>
     <string name="settings_section_notifications">Notifikatiounen</string>
     <string name="settings_notifications_title">Entréeën Message Notifikatiounen</string>
-    <string name="settings_notifications_summary">Show Notifikatiounen a séier Äntwert fir nei SMS</string>
+    <string name="settings_notifications_summary">Show Notifikatiounen a séier Äntwert fir nei SMSen an MMS</string>
     <string name="settings_notification_channel">System Notifikatioun Astellunge</string>
     <string name="settings_notification_channel_summary">Toun, Schwéngung a Stéiert net</string>
     <string name="settings_section_default_sim">Standard SIM</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Zerécksetzen op Default</string>
     <string name="chat_vibration_title">Vibratioun</string>
     <string name="chat_sound_custom">Benotzerdefinéiert Toun</string>
-    <string name="settings_section_storage">Stockage</string>
+    <string name="settings_section_storage">Späicheren &amp; Backup</string>
     <string name="settings_retention_title">Halt Messagen</string>
     <string name="settings_retention_off">Fir ëmmer</string>
     <string name="settings_retention_days">%1$d Deeg</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Auto-Backup Geschicht</string>
     <string name="storage_backup_history_failed">gescheitert</string>
     <string name="storage_backup_history_restore">Restauréieren</string>
-    <string name="settings_section_messages">Messagen</string>
+    <string name="settings_section_messages">Chats &amp; Messagen</string>
     <string name="settings_signature_title">Ënnerschrëft</string>
     <string name="settings_signature_summary">Füügt Är Ënnerschrëft op erausginn SMS an MMS. Auto-Äntwerten an nei Sendungen bleiwen net ënnerschriwwen.</string>
     <string name="settings_signature_text_title">Ënnerschrëft Text</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Tippen op den dräi-Punkt Menü an der oberer rechter Ecke a wielt \"Erlaabt limitéiert Astellungen\"</string>
     <string name="permission_restricted_step_confirm">3. Confirméieren mat PIN oder Fangerofdrock, goen zréck a fléissendem \"Erlaabt\" erëm</string>
     <string name="permission_restricted_note">Den Element \"Erlaabt limitéiert Astellungen\" erschéngt an dësem Menü nom éischte Versuch fir Zougang z\'erméiglechen.</string>
+    <string name="settings_search_hint">Sich Astellungen</string>
+    <string name="settings_search_empty">Keng Astellunge fonnt</string>
+    <string name="settings_section_rules">Regelen &amp; Filteren</string>
+    <string name="settings_section_sim">SIM Kaarten</string>
+    <string name="settings_notifications_off_hint">Entréeën Notifikatiounen sinn aus - roueg Stonnen an Erënnerungen hunn keen Effekt.</string>
+    <string name="settings_app_lock_status_on">On · PIN néideg fir Messagen opzemaachen</string>
+    <string name="settings_app_lock_status_off">Off · e PIN erfuerderen fir Messagen opzemaachen</string>
+    <string name="settings_auto_backup_folder_hint">Wielt als éischt e Backup-Ordner</string>
+    <string name="settings_licenses_title">Open Source Lizenzen</string>
+    <string name="settings_licenses_summary">Apache 2.0 an Drëtt Partei Notifikatiounen</string>
+    <string name="settings_auto_backup_interval_title">Backupsatellit Frequenz</string>
 </resources>

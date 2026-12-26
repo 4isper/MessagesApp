@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Ḥrez akk SMS d MMS am ufaylu JSON deg wallal-a</string>
     <string name="export_success">Yettwasuffeɣ</string>
     <string name="export_failed">Ur yezmir ara ad yessufeɣ</string>
-    <string name="settings_section_security">Laman</string>
+    <string name="settings_section_security">Taɣellist d tuffra</string>
     <string name="settings_app_lock_title">Asekkil n useɣzan</string>
     <string name="settings_app_lock_summary">Ilaq PIN i uldi n yizen</string>
     <string name="settings_secure_window_title">Effer agbur deg ubeddel n useɣzan</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Ulac tutlayin i “%1$s” .</string>
     <string name="settings_section_notifications">Iberdan</string>
     <string name="settings_notifications_title">Iberdan n yizen i d-ikeččmen</string>
-    <string name="settings_notifications_summary">Sken-d iberdan d tririt s lemɣawla i SMS amaynut</string>
+    <string name="settings_notifications_summary">Sken-d tiɣriwin d tririt s lemɣawla i SMS d MMS imaynuten</string>
     <string name="settings_notification_channel">Iseɣnanen n ulɣu n unagraw</string>
     <string name="settings_notification_channel_summary">Ṣṣut, aḥezzeb d Ur ttḥezzib ara</string>
     <string name="settings_section_default_sim">SIM amenzu</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Asersi ɣer umezwaru</string>
     <string name="chat_vibration_title">Arrgaz</string>
     <string name="chat_sound_custom">Ṣṣut n umeẓlu</string>
-    <string name="settings_section_storage">Asexzen</string>
+    <string name="settings_section_storage">Aḥezzeb d uḥezzeb</string>
     <string name="settings_retention_title">Ḥrez iznan</string>
     <string name="settings_retention_off">I lebda</string>
     <string name="settings_retention_days">%1$d ussan</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Amezruy n uḥezzeb s wudem awurman</string>
     <string name="storage_backup_history_failed">yexṣer</string>
     <string name="storage_backup_history_restore">Selhu</string>
-    <string name="settings_section_messages">Izen</string>
+    <string name="settings_section_messages">Timeslayin d yizen</string>
     <string name="settings_signature_title">Azmal</string>
     <string name="settings_signature_summary">Rnu asenqed-ik i SMS d MMS i d-yeffɣen. Tiririyin s timmad-nsent d tiwwura n uɛiwed n tɣawsiwin qqiment ur ttwasemlent ara.</string>
     <string name="settings_signature_text_title">Aḍris n ustenyi</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Ḍefret aḍris n kraḍ n tneqḍin yellan deg tlemmast n ufella n yidis ayeffus, ssin akin fren “Ssexdem isefka yettwaḥerzen” .</string>
     <string name="permission_restricted_step_confirm">3. Ssekneḍ s PIN neɣ s tmeẓẓuɣt, uɣal ɣer deffir u ṭṭef “Allow” tikkelt nniḍen .</string>
     <string name="permission_restricted_note">Taɣult “Ssiweḍ isefka yettwaḥerzen” ad d-tban deg umuɣ-a deffir ma tɛerḍeḍ tamezwarut ad tessiweḍ anekcum.</string>
+    <string name="settings_search_hint">Anadi n islugnan</string>
+    <string name="settings_search_empty">Ur d-ufin ara islugnan</string>
+    <string name="settings_section_rules">Ilugan d yifilṭren</string>
+    <string name="settings_section_sim">Tikarḍiwin SIM</string>
+    <string name="settings_notifications_off_hint">Ibeddilen i d-ikeččmen ttwaxṣmen — tiswiɛin n tsusmi d usmekti ur sɛin ara azal.</string>
+    <string name="settings_app_lock_status_on">Deg · PIN ilaqen i uldi n yizen</string>
+    <string name="settings_app_lock_status_off">Ixuṣṣ · yessefk PIN iwakken ad teldiḍ izen</string>
+    <string name="settings_auto_backup_folder_hint">Fren aḍris n uɛaqeb deg tazwara</string>
+    <string name="settings_licenses_title">Ttawilat n uɣbalu yeldin</string>
+    <string name="settings_licenses_summary">Apache 2.0 d yisalan n tama tis kraḍt</string>
+    <string name="settings_auto_backup_interval_title">Tazmert n uḥezzeb</string>
 </resources>

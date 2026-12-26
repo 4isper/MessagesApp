@@ -115,7 +115,7 @@
     <string name="settings_export_summary">ኩሉ SMSን MMSን ከም JSON ፋይል ኣብዚ መሳርሒ ኣቐምጦ</string>
     <string name="export_success">ናብ ወጻኢ ዝለኣኽ</string>
     <string name="export_failed">ሰደድ ክገብር ኣይከኣለን</string>
-    <string name="settings_section_security">ድሕንነት</string>
+    <string name="settings_section_security">ድሕነት &amp; ብሕታዊነት</string>
     <string name="settings_app_lock_title">ኣፕ ሎክ</string>
     <string name="settings_app_lock_summary">መልእኽቲ ንምኽፋት ፒን የድሊ</string>
     <string name="settings_secure_window_title">ትሕዝቶ ኣብ app switcher ምሕባእ</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">ን “%1$s” ዝኸውን ቋንቋታት ኣይተረኽበን</string>
     <string name="settings_section_notifications">መፍለጢታት</string>
     <string name="settings_notifications_title">ዝኣቱ መልእኽቲ መፍለጢ</string>
-    <string name="settings_notifications_summary">ንሓድሽ ኤስኤምኤስ መተሓሳሰቢታትን ቅልጡፍ መልስን ኣርእዩ</string>
+    <string name="settings_notifications_summary">ንሓድሽ ኤስኤምኤስን ኤምኤምኤስን መተሓሳሰቢታትን ቅልጡፍ መልስን ኣርእዩ</string>
     <string name="settings_notification_channel">ናይ ስርዓት መፍለጢ ቅጥዕታት</string>
     <string name="settings_notification_channel_summary">ድምጺ፡ ምንቅጥቃጥ ከምኡ’ውን ኣይትረበሽ</string>
     <string name="settings_section_default_sim">ነባሪ ሲም</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">ናብ ነባሪ ምምላስ</string>
     <string name="chat_vibration_title">ምንቅጥቃጥ</string>
     <string name="chat_sound_custom">ብሕታዊ ድምጺ</string>
-    <string name="settings_section_storage">መኽዚን</string>
+    <string name="settings_section_storage">መኽዘን &amp; ምትሕብባር</string>
     <string name="settings_retention_title">መልእኽትታት ምሓዝ</string>
     <string name="settings_retention_off">ንኹሉ ግዜ</string>
     <string name="settings_retention_days">%1$d መዓልታት</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">ኣውቶ-ባክኣፕ ታሪኽ</string>
     <string name="storage_backup_history_failed">ወዲቑ</string>
     <string name="storage_backup_history_restore">ምምላስ</string>
-    <string name="settings_section_messages">መልእኽትታት</string>
+    <string name="settings_section_messages">ቻትስ &amp; መልእኽትታት</string>
     <string name="settings_signature_title">ክታም</string>
     <string name="settings_signature_summary">ፌርማኹም ኣብ ዝወጽእ ኤስኤምኤስን ኤምኤምኤስን ወስኹሉ። ኣውቶ-መልስን ዳግማይ ምልኣኽን ከይተፈረመ ይጸንሕ።</string>
     <string name="settings_signature_text_title">ፊርማ ጽሑፍ</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. ኣብ ላዕለዋይ የማናይ ኩርናዕ ዘሎ ሰለስተ ነጥቢ ዘለዎ ዝርዝር ጠውቕ እሞ “Allow restricted settings” ምረጽ።</string>
     <string name="permission_restricted_step_confirm">3. ብፒን ወይ ኣሰር ኣጻብዕቲ ኣረጋግጽ፡ ንድሕሪት ተመሊስና እንደገና “Allow” ንጽቀጥ</string>
     <string name="permission_restricted_note">ኣብዚ ዝርዝር ድሕሪ እቲ ናይ መጀመርታ ፈተነ ምእታው ንምፍቃድ “Allow restricted settings” ዝብል ኣርእስቲ ይቐርብ።</string>
+    <string name="settings_search_hint">ቅጥዕታት ምድላይ</string>
+    <string name="settings_search_empty">ዝኾነ ቅጥዕታት ኣይተረኽበን።</string>
+    <string name="settings_section_rules">ሕግታትን መጽረዪታትን</string>
+    <string name="settings_section_sim">ሲም ካርድታት</string>
+    <string name="settings_notifications_off_hint">ዝኣትዉ መፍለጢታት ጠፊኦም እዮም — ጽምው ዝበለ ሰዓታትን መዘኻኸሪታትን ጽልዋ የብሎምን።</string>
+    <string name="settings_app_lock_status_on">On · Messages ንምኽፋት PIN የድሊ</string>
+    <string name="settings_app_lock_status_off">Off · Messages ንምኽፋት PIN የድልየካ</string>
+    <string name="settings_auto_backup_folder_hint">መጀመርታ ናይ መጠባበቒ ማህደር ምረጽ</string>
+    <string name="settings_licenses_title">ክፉት ምንጪ ፍቓድ</string>
+    <string name="settings_licenses_summary">ኣፓቺ 2.0ን ናይ ሳልሳይ ወገን ምልክታታትን</string>
+    <string name="settings_auto_backup_interval_title">ፍሪኩዌንሲ ምትሕብባር</string>
 </resources>

@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Guluu guiráʼ SMS ne MMS casi ti archivu JSON lu dispositivo riʼ .</string>
     <string name="export_success">Biree ni</string>
     <string name="export_failed">Qué ñanda ñuni exportarbe</string>
-    <string name="settings_section_security">Seguridad</string>
+    <string name="settings_section_security">Seguridad ne privacidad</string>
     <string name="settings_app_lock_title">Bloqueo de aplicación</string>
     <string name="settings_app_lock_summary">Caquiiñeʼ gápaluʼ ti PIN para guiree Mensaje .</string>
     <string name="settings_secure_window_title">Bicaachiʼ contenidu ni nuu lu cambiador de aplicación .</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Cadi dxandíʼ diʼ «%1$s»</string>
     <string name="settings_section_notifications">Ca notificación</string>
     <string name="settings_notifications_title">Ca notificación ni zeeda lu mensaje</string>
-    <string name="settings_notifications_summary">Biluíʼ ca notificación ne bicabi nagueendaca para SMS nacubi .</string>
+    <string name="settings_notifications_summary">Biluíʼ ca notificación ne bicabi nagueendaca para SMS ne MMS nacubi .</string>
     <string name="settings_notification_channel">Configuración de notificación stiʼ sistema</string>
     <string name="settings_notification_channel_summary">Sonido, vibración ne Cadi guchiiñaluʼ .</string>
     <string name="settings_section_default_sim">SIM ni nuu ante</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Biʼniʼ restablecer ni ante</string>
     <string name="chat_vibration_title">Vibración</string>
     <string name="chat_sound_custom">Sonidu personalizadu</string>
-    <string name="settings_section_storage">Ra rapaca xiixa</string>
+    <string name="settings_section_storage">Almacenamiento ne copia de seguridad</string>
     <string name="settings_retention_title">Gupa ca mensaje ca .</string>
     <string name="settings_retention_off">Nabé</string>
     <string name="settings_retention_days">%1$d dxi</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Historial de copia de seguridad automática</string>
     <string name="storage_backup_history_failed">bichee</string>
     <string name="storage_backup_history_restore">Rusichaahui xiixa\' sti biaje</string>
-    <string name="settings_section_messages">Ca mensaje</string>
+    <string name="settings_section_messages">Ca chat ne ca mensaje</string>
     <string name="settings_signature_title">Ricaa lá</string>
     <string name="settings_signature_summary">Bicaa firma stiluʼ lu ca SMS ne MMS ni chiguseendaluʼ. Ca auto-respuesta ne ca reenvío ca qué raca firmarcaʼ.</string>
     <string name="settings_signature_text_title">Texto stiʼ firma</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Biʼniʼ clic lu menú ni napa chonna puntu ni nuu ladu derechu guibáʼ ne biyubi «Permitir configuración restringida» .</string>
     <string name="permission_restricted_step_confirm">3. Biʼniʼ confirmar né PIN o huella digital, biguetaʼ ne biʼniʼ clic lu «Permitir» sti biaje .</string>
     <string name="permission_restricted_note">Lu menú riʼ rihuinni «Permitir configuración restringida» despué de primé biaje gucaláʼdxiluʼ nudiiluʼ lugar ñuu binni raqué.</string>
+    <string name="settings_search_hint">Biyubi ca configuración stini</string>
+    <string name="settings_search_empty">Qué nidxelaʼ configuración</string>
+    <string name="settings_section_rules">Regla ne filtru</string>
+    <string name="settings_section_sim">Tarjeta SIM</string>
+    <string name="settings_notifications_off_hint">Ca notificación ni zeeda ca maʼ bicueezacabe cani — hora tranquila ne ca recuerdu ca maʼ qué gápacani nin ti efecto.</string>
+    <string name="settings_app_lock_status_on">On · PIN ni caquiiñeʼ para guiree Mensaje</string>
+    <string name="settings_app_lock_status_off">Off · caquiiñeʼ gápaluʼ ti PIN para guiree Mensaje</string>
+    <string name="settings_auto_backup_folder_hint">Biyubi ti carpeta de copia de seguridad primé .</string>
+    <string name="settings_licenses_title">Licencia de código abierto</string>
+    <string name="settings_licenses_summary">Apache 2.0 ne ca avisu stiʼ terceros .</string>
+    <string name="settings_auto_backup_interval_title">Frecuencia de copia de seguridad</string>
 </resources>

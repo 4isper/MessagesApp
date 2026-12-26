@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Simpen kabbhi SMS bân MMS mènangka file JSON è perangkat panèka</string>
     <string name="export_success">èèkspor</string>
     <string name="export_failed">ta\' bisa èkspor</string>
-    <string name="settings_section_security">Satpam</string>
+    <string name="settings_section_security">Keamanan &amp; privasi</string>
     <string name="settings_app_lock_title">Kunci aplikasi</string>
     <string name="settings_app_lock_summary">parlo PIN kaangghuy mokka\' pessen</string>
     <string name="settings_secure_window_title">Notop konten è app switcher</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Tadha\' bhâsa sè ètemmoè ghâbây “%1$s”</string>
     <string name="settings_section_notifications">Pemberitahuan</string>
     <string name="settings_notifications_title">Pemberitahuan pessen sè maso\'</string>
-    <string name="settings_notifications_summary">Nojjhuaghi notifikasi bân jawaban ghâncang ghâbây SMS anyar</string>
+    <string name="settings_notifications_summary">Nojjhuaghi notifikasi bân jawaban ghâncang ghâbây SMS bân MMS anyar</string>
     <string name="settings_notification_channel">Pangaturan pemberitahuan sistem</string>
     <string name="settings_notification_channel_summary">Monyena, getaran bân Jhâ\' Ganggu</string>
     <string name="settings_section_default_sim">SIM bawaan</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Atur polè ka bawaan</string>
     <string name="chat_vibration_title">Getaran</string>
     <string name="chat_sound_custom">Monyena khusus</string>
-    <string name="settings_section_storage">Kennengngan kaangguy nyèmpen</string>
+    <string name="settings_section_storage">Panyempenan bân cadangan</string>
     <string name="settings_retention_title">Simpen pessen</string>
     <string name="settings_retention_off">Sampek mate</string>
     <string name="settings_retention_days">%1$d arè</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Riwayat cadangan otomatis</string>
     <string name="storage_backup_history_failed">tak deddi</string>
     <string name="storage_backup_history_restore">Mabelih</string>
-    <string name="settings_section_messages">Pessen</string>
+    <string name="settings_section_messages">Oca\'an bân pessen</string>
     <string name="settings_signature_title">Tèken</string>
     <string name="settings_signature_summary">Tambahaghi tandha tanganna ka SMS bân MMS sè kalowar. Balasan otomatis bân kirim polè pagghun ta\' ètandatangani.</string>
     <string name="settings_signature_text_title">Teks tandha tangan</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Ketok menu tello\' titik è pojok kanan attas bân pilih \"Izinkan pengaturan terbatas\"</string>
     <string name="permission_restricted_step_confirm">3. Konfirmasi kalabân PIN otabâ sidik jari, abali bân tap \"Ijinkan\" polè</string>
     <string name="permission_restricted_note">Item \"Ijinkan pengaturan terbatas\" muncul è menu panèka saamponna usaha pertama kaangghuy ngijinkan aksès.</string>
+    <string name="settings_search_hint">pangaturan panèlusuran</string>
+    <string name="settings_search_empty">Tadha\' pangaturan sè ètemmoè</string>
+    <string name="settings_section_rules">Aturan bân saringan</string>
+    <string name="settings_section_sim">kartu SIM</string>
+    <string name="settings_notifications_off_hint">Pemberitahuan sè maso\' èpatè\'è — jam sèppe bân pènget ta\' andi\' pangaro.</string>
+    <string name="settings_app_lock_status_on">On · PIN parlo kaangghuy mokka\' pessen</string>
+    <string name="settings_app_lock_status_off">Off · parlo PIN kaangghuy mokka\' Pessen</string>
+    <string name="settings_auto_backup_folder_hint">Pèlè folder cadangan dhimen</string>
+    <string name="settings_licenses_title">Lisensi sumber terbuka</string>
+    <string name="settings_licenses_summary">Apache 2.0 bân pemberitahuan pihak katello\'</string>
+    <string name="settings_auto_backup_interval_title">Frekuensi cadangan</string>
 </resources>

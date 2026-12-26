@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Dzra SMS kple MMS katã ɖo abe JSON faɛl ene le mɔ̃ sia dzi</string>
     <string name="export_success">Wotsɔe yi duta</string>
     <string name="export_failed">Mete ŋu ɖoe ɖe duta o</string>
-    <string name="settings_section_security">Dedienɔnɔ</string>
+    <string name="settings_section_security">Dedienɔnɔ &amp; ame ŋutɔ ƒe nyawo gbɔ kpɔkpɔ</string>
     <string name="settings_app_lock_title">App ƒe ʋuʋu</string>
     <string name="settings_app_lock_summary">Bia be nàzã PIN hafi aʋu Gbedasiwo</string>
     <string name="settings_secure_window_title">Ɣla emenyawo ɖe app switcher me</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Womekpɔ gbegbɔgblɔ aɖeke na “%1$s” o.</string>
     <string name="settings_section_notifications">Nyatakakawo</string>
     <string name="settings_notifications_title">Gbedasɛwo ƒe nyatakaka siwo va</string>
-    <string name="settings_notifications_summary">Fia nyatakakawo eye nàɖo eŋu kaba na SMS yeyewo</string>
+    <string name="settings_notifications_summary">Fia nyatakakawo eye nàɖo eŋu kaba na SMS kple MMS yeyewo</string>
     <string name="settings_notification_channel">System ƒe nyatakaka nana ƒe ɖoɖowo</string>
     <string name="settings_notification_channel_summary">Gbeɖiɖi, ʋuʋudedi kple Mègaɖe fu o</string>
     <string name="settings_section_default_sim">SIM si woɖo ɖi</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Gbugbɔ ɖoe ɖe default dzi</string>
     <string name="chat_vibration_title">Ʋuʋudedi</string>
     <string name="chat_sound_custom">Gbeɖiɖi si wowɔ ɖe ɖoɖo nu</string>
-    <string name="settings_section_storage">Nudzadzraɖo</string>
+    <string name="settings_section_storage">Nudzraɖoƒe &amp; nudzraɖoƒe</string>
     <string name="settings_retention_title">Dzra gbedasiwo ɖo</string>
     <string name="settings_retention_off">Tegbee</string>
     <string name="settings_retention_days">%1$d ŋkekewo</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Auto-backup ŋutinya</string>
     <string name="storage_backup_history_failed">dze anyi</string>
     <string name="storage_backup_history_restore">Ɖoe eteƒe</string>
-    <string name="settings_section_messages">Gbedasɛwo</string>
+    <string name="settings_section_messages">Dzeɖoɖowo &amp; gbedasiwo</string>
     <string name="settings_signature_title">Asinu dzesi</string>
     <string name="settings_signature_summary">Tsɔ wò asidede agbalẽ te kpe ɖe SMS kple MMS siwo nèdona ɖa ŋu. Auto-replies kple resends nɔa anyi si womede asi ete o.</string>
     <string name="settings_signature_text_title">Nuŋɔŋlɔ si wode asi ete</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Zi dzesi etɔ̃ siwo le ɖusime le etame dzi eye nàtia “Allow restricted settings” .</string>
     <string name="permission_restricted_step_confirm">3. Tsɔ PIN alo asibidɛ ƒe dzesi ɖo kpe edzi, trɔ yi megbe eye nàgazi “Allow” dzi ake</string>
     <string name="permission_restricted_note">Nusi nye “Allow restricted settings” adze le menu sia me le agbagbadzedze gbãtɔ be woaɖe mɔ ɖe mɔɖeɖe ɖe eŋu megbe.</string>
+    <string name="settings_search_hint">Didi ƒe ɖoɖowo</string>
+    <string name="settings_search_empty">Womekpɔ ɖoɖo aɖeke o</string>
+    <string name="settings_section_rules">Sewo &amp; nusiwo woɖena ɖa</string>
+    <string name="settings_section_sim">SIM-kaɖiwo</string>
+    <string name="settings_notifications_off_hint">Nyatakaka siwo va la tsi — gaƒoƒo siwo me ɖoɖoezizi le kple ŋkuɖodzinyawo mekpɔa ŋusẽ aɖeke ɖe ame dzi o.</string>
+    <string name="settings_app_lock_status_on">On · PIN hiã hafi woate ŋu aʋu Gbedasiwo</string>
+    <string name="settings_app_lock_status_off">Off · hiã PIN hafi aʋu Gbedasiwo</string>
+    <string name="settings_auto_backup_folder_hint">Tia agbalẽdzraɖoƒe si nàtsɔ adzrae ɖo gbã</string>
+    <string name="settings_licenses_title">Mɔɖegbalẽ siwo le ʋuʋu ɖi</string>
+    <string name="settings_licenses_summary">Apache 2.0 kple ame etɔ̃lia ƒe gbeƒãɖeɖewo</string>
+    <string name="settings_auto_backup_interval_title">Backup frequency</string>
 </resources>

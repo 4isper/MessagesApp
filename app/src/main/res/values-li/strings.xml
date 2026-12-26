@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Sla alle SMS en MMS op es un JSON-bestand op dit apparaat</string>
     <string name="export_success">Geëxporteerd</string>
     <string name="export_failed">Kon neet exportere</string>
-    <string name="settings_section_security">Beveiliging</string>
+    <string name="settings_section_security">Veiligheid &amp; privacy</string>
     <string name="settings_app_lock_title">App-sjloet</string>
     <string name="settings_app_lock_summary">‘n PIN nuudig um beriechte te opene</string>
     <string name="settings_secure_window_title">Inhoud verberge in de appswischer</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Gein taole gevoonde veur “%1$s”</string>
     <string name="settings_section_notifications">Kennisgevinge</string>
     <string name="settings_notifications_title">Inkomende beriechtemeldinge</string>
-    <string name="settings_notifications_summary">Meldinge toene en snel antwoorde veur nuie SMS</string>
+    <string name="settings_notifications_summary">Meldinge en snel antwoorde toene veur nuie SMS en MMS</string>
     <string name="settings_notification_channel">Systeemmeldingsinstellinge</string>
     <string name="settings_notification_channel_summary">Geluid, vibratie en Niet verstore</string>
     <string name="settings_section_default_sim">Standaard SIM</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Reset op standaard</string>
     <string name="chat_vibration_title">Trillinge</string>
     <string name="chat_sound_custom">Aangepaste geluid</string>
-    <string name="settings_section_storage">Opsjlaag</string>
+    <string name="settings_section_storage">Opslag &amp; reservekopie</string>
     <string name="settings_retention_title">Boodsjappe behawwe</string>
     <string name="settings_retention_off">Veur altied</string>
     <string name="settings_retention_days">%1$d daag</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Automatische reservekopiegesjiedenis</string>
     <string name="storage_backup_history_failed">misluk</string>
     <string name="storage_backup_history_restore">Hersjtille</string>
-    <string name="settings_section_messages">Berichte</string>
+    <string name="settings_section_messages">Chats &amp; beriechte</string>
     <string name="settings_signature_title">Handteikening</string>
     <string name="settings_signature_summary">Voeg eur handtekening toe aan oetgaonde SMS en MMS. Automatische antwoorde en herstuur blieve neet geteikend.</string>
     <string name="settings_signature_text_title">Teks vaan handtekening</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Tik op ‘t menu mit drie punte in de rechterbovehook en kies “Beperkte insjtellinge toesjtaon”</string>
     <string name="permission_restricted_step_confirm">3. Bevestig mit PIN of vingeraafdrök, gaon trök en tik nog ‘nmaol op “Toestèlle”</string>
     <string name="permission_restricted_note">‘t Item “Beperkte insjtellinge touwsjtaon” versjient in dit menu nao de ierste poging um touwgaank touw te staon.</string>
+    <string name="settings_search_hint">Zoekinstellinge</string>
+    <string name="settings_search_empty">Gein insjtellinge gevoonde</string>
+    <string name="settings_section_rules">Regels &amp; filters</string>
+    <string name="settings_section_sim">SIM-kaarte</string>
+    <string name="settings_notifications_off_hint">Inkoumende notificaties zien oetgesjakeld — rustige oere en herinneringe höbbe gein effek.</string>
+    <string name="settings_app_lock_status_on">Aan · PIN nuudig um Berichte te opene</string>
+    <string name="settings_app_lock_status_off">Aaf · ‘n PIN nuudig um beriechte te opene</string>
+    <string name="settings_auto_backup_folder_hint">Kies iers un backupmap</string>
+    <string name="settings_licenses_title">Open source licenties</string>
+    <string name="settings_licenses_summary">Apache 2.0 en kennisgevinge vaan derde partije</string>
+    <string name="settings_auto_backup_interval_title">Reservefrequentie</string>
 </resources>

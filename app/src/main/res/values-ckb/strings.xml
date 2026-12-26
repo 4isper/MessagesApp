@@ -115,7 +115,7 @@
     <string name="settings_export_summary">هەموو کورتەنامە و MMS وەک فایلێکی JSON لەسەر ئەم ئامێرە پاشەکەوت بکە</string>
     <string name="export_success">هەناردە کراوە</string>
     <string name="export_failed">نەیتوانی هەناردە بکات</string>
-    <string name="settings_section_security">ئاسایش</string>
+    <string name="settings_section_security">ئاسایش و نهێنی</string>
     <string name="settings_app_lock_title">قفڵی ئەپەکان</string>
     <string name="settings_app_lock_summary">بۆ کردنەوەی نامەکان پێویستی بە PIN هەیە</string>
     <string name="settings_secure_window_title">ناوەڕۆک لە ئەپ سویچەردا شاردەوە</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">هیچ زمانێک بۆ “%1$s” نەدۆزرایەوە</string>
     <string name="settings_section_notifications">ئاگادارکردنەوەکان</string>
     <string name="settings_notifications_title">ئاگادارکردنەوەی پەیامی هاتوو</string>
-    <string name="settings_notifications_summary">ئاگادارکردنەوەکان پیشان بدە و وەڵامی خێرا بدە بۆ کورتەنامە نوێیەکان</string>
+    <string name="settings_notifications_summary">ئاگادارکردنەوە و وەڵامدانەوەی خێرا بۆ کورتەنامە و MMS نوێ پیشان بدە</string>
     <string name="settings_notification_channel">ڕێکخستنەکانی ئاگادارکردنەوەی سیستەم</string>
     <string name="settings_notification_channel_summary">دەنگ و لەرزین و تێک مەکە</string>
     <string name="settings_section_default_sim">سیمیۆمی پێشوەختە</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">ڕێست بکە بۆ پێشوەختە</string>
     <string name="chat_vibration_title">لەرزین</string>
     <string name="chat_sound_custom">دەنگی تایبەت بەخۆت</string>
-    <string name="settings_section_storage">کۆگا</string>
+    <string name="settings_section_storage">هەڵگرتن و پاشەکەوتکردن</string>
     <string name="settings_retention_title">پەیامەکان بهێڵەرەوە</string>
     <string name="settings_retention_off">بۆ هەمیشە</string>
     <string name="settings_retention_days">%1$d ڕۆژ</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">مێژووی پاشەکەوتکردنی ئۆتۆماتیکی</string>
     <string name="storage_backup_history_failed">شکستی هێنا</string>
     <string name="storage_backup_history_restore">گەڕاندنەوە</string>
-    <string name="settings_section_messages">پەیامەکان</string>
+    <string name="settings_section_messages">چات و نامە</string>
     <string name="settings_signature_title">واژۆ</string>
     <string name="settings_signature_summary">واژۆکەت زیاد بکە بۆ کورتەنامە و MMS ی دەرچوو. وەڵامدانەوەی ئۆتۆماتیکی و دووبارە ناردنەوە بەبێ واژۆ دەمێننەوە.</string>
     <string name="settings_signature_text_title">دەقی واژۆ</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. لە گۆشەی سەرەوەی لای ڕاستدا پەنجە بنێ بە مینیوی سێ خاڵی و “Allow restricted settings” هەڵبژێرە.</string>
     <string name="permission_restricted_step_confirm">3. بە PIN یان پەنجەمۆر پشتڕاستی بکەرەوە، بچۆ دواوە و دووبارە پەنجە بنێ بە “Allow”</string>
     <string name="permission_restricted_note">بابەتی “رێگە بە ڕێکخستنە سنووردارەکان بدە” لەم مینیوەدا دەردەکەوێت دوای یەکەم هەوڵدان بۆ ڕێگەدان بە دەستگەیشتن.</string>
+    <string name="settings_search_hint">ڕێکخستنەکانی گەڕان</string>
+    <string name="settings_search_empty">هیچ ڕێکخستنێک نەدۆزراوەتەوە</string>
+    <string name="settings_section_rules">یاسا و فلتەرەکان</string>
+    <string name="settings_section_sim">سیمکارتەکان</string>
+    <string name="settings_notifications_off_hint">ئاگادارکردنەوەکانی هاتوو کوژاوەتەوە — کاتژمێرە بێدەنگەکان و بیرخستنەوەکان هیچ کاریگەرییەکیان نییە.</string>
+    <string name="settings_app_lock_status_on">On · PIN پێویستە بۆ کردنەوەی Messages</string>
+    <string name="settings_app_lock_status_off">کوژاوە · پێویستت بە PIN هەیە بۆ کردنەوەی نامەکان</string>
+    <string name="settings_auto_backup_folder_hint">سەرەتا فۆڵدەرێکی پاشەکەوت هەڵبژێرە</string>
+    <string name="settings_licenses_title">مۆڵەتی سەرچاوە کراوە</string>
+    <string name="settings_licenses_summary">ئاپاچی ٢.٠ و ئاگادارییەکانی لایەنی سێیەم</string>
+    <string name="settings_auto_backup_interval_title">فرێکوێنسی پاشەکەوتکردن</string>
 </resources>

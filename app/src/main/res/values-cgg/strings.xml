@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Biika SMS zoona na MMS nka fairo ya JSON aha kikwato eki</string>
     <string name="export_success">Okwohereza aheeru</string>
     <string name="export_failed">Tikirikubaasa kutwara aheeru</string>
-    <string name="settings_section_security">Ebyokwerinda</string>
+    <string name="settings_section_security">Obukuumi &amp; eby\'ekihama</string>
     <string name="settings_app_lock_title">Okukinga app</string>
     <string name="settings_app_lock_summary">Yetenga PIN kwigura obutumwa</string>
     <string name="settings_secure_window_title">Shereka ebiri omu app switcher</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Tihariho ndimi ezishangirwe ahabwa “%1$s”</string>
     <string name="settings_section_notifications">Ebimanyiso</string>
     <string name="settings_notifications_title">Obutumwa oburikwija</string>
-    <string name="settings_notifications_summary">Yoreka ebimanyiso kandi ogarukyemu juba SMS ensya</string>
+    <string name="settings_notifications_summary">Yoreka ebimanyiso kandi ogarukyemu juba SMS na MMS ensya</string>
     <string name="settings_notification_channel">Entebekanisa y\'okumanyisa enkora</string>
     <string name="settings_notification_channel_summary">Amakuru, okutengeeta n’okutateganisa</string>
     <string name="settings_section_default_sim">SIM eya buriijo</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Garuka aha nkora</string>
     <string name="chat_vibration_title">Okutengeeta</string>
     <string name="chat_sound_custom">Eiraka ry\'omutaano</string>
-    <string name="settings_section_storage">Eibikiro</string>
+    <string name="settings_section_storage">Okubiika &amp; okubiika</string>
     <string name="settings_retention_title">Biika obutumwa</string>
     <string name="settings_retention_off">Obutwire</string>
     <string name="settings_retention_days">%1$d ebiro</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Ebyafaayo by\'okwegaruzaho</string>
     <string name="storage_backup_history_failed">kikaremwa</string>
     <string name="storage_backup_history_restore">Okugarura busya</string>
-    <string name="settings_section_messages">Obutumwa</string>
+    <string name="settings_section_messages">Ebigambo &amp; obutumwa</string>
     <string name="settings_signature_title">Omukono</string>
     <string name="settings_signature_summary">Yongyera omukono gwawe aha SMS na MMS ezirikurugayo. Ebigarukwamu n\'okugaruka kwohereza nibiguma bitaine mukono.</string>
     <string name="settings_signature_text_title">Ekihandiiko ky\'omukono</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Kwata aha rupapura orurimu obutonyezi bushatu aha mutwe aha rubaju rwa buryo reero otoorane “Ikiriza ebitebeekanisiibwe ebizibiirwe” .</string>
     <string name="permission_restricted_step_confirm">3. Hamya na PIN nari akabonero k’enkumu, ogarukye ogarukye okore “Allow” .</string>
     <string name="permission_restricted_note">Ekicweka “Ikiriza ebitebeekanisiibwe ebizibiirwe” nikireebeka omu nkora egi bwanyima y’okubanza kugyezaho kwikiriza abantu kuzayo.</string>
+    <string name="settings_search_hint">Okuronda okutebekanisa</string>
+    <string name="settings_search_empty">Tihariho ntebeekanisa eyashangirwe</string>
+    <string name="settings_section_rules">Ebiragiro &amp; ebicencura</string>
+    <string name="settings_section_sim">SIM kaadi</string>
+    <string name="settings_notifications_off_hint">Ebimanyiso ebirikwija nibizima — eshaaha z’okuhuumura n’okwijutsya tibiine mugasho.</string>
+    <string name="settings_app_lock_status_on">On · PIN neeyetengyesa kwigura obutumwa</string>
+    <string name="settings_app_lock_status_off">Off · noyetaaga PIN kwigura obutumwa</string>
+    <string name="settings_auto_backup_folder_hint">Toorana folda y\'okugaruzaho okubanza</string>
+    <string name="settings_licenses_title">Orusa rw\'entandikwa</string>
+    <string name="settings_licenses_summary">Apache 2.0 n’ebihandiiko by’abandi</string>
+    <string name="settings_auto_backup_interval_title">Emirundi ei orikugaruza enyima</string>
 </resources>

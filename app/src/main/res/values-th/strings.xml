@@ -115,7 +115,7 @@
     <string name="settings_export_summary">บันทึก SMS และ MMS ทั้งหมดเป็นไฟล์ JSON บนอุปกรณ์นี้</string>
     <string name="export_success">ส่งออกแล้ว</string>
     <string name="export_failed">ไม่สามารถส่งออกได้</string>
-    <string name="settings_section_security">ความปลอดภัย</string>
+    <string name="settings_section_security">ความปลอดภัยและความเป็นส่วนตัว</string>
     <string name="settings_app_lock_title">ล็อคแอพ</string>
     <string name="settings_app_lock_summary">ต้องใช้ PIN เพื่อเปิดข้อความ</string>
     <string name="settings_secure_window_title">ซ่อนเนื้อหาในตัวสลับแอป</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">ไม่พบภาษาสำหรับ “%1$s”</string>
     <string name="settings_section_notifications">การแจ้งเตือน</string>
     <string name="settings_notifications_title">การแจ้งเตือนข้อความที่เข้ามา</string>
-    <string name="settings_notifications_summary">แสดงการแจ้งเตือนและการตอบกลับอย่างรวดเร็วสำหรับ SMS ใหม่</string>
+    <string name="settings_notifications_summary">แสดงการแจ้งเตือนและการตอบกลับอย่างรวดเร็วสำหรับ SMS และ MMS ใหม่</string>
     <string name="settings_notification_channel">การตั้งค่าการแจ้งเตือนของระบบ</string>
     <string name="settings_notification_channel_summary">เสียง การสั่น และห้ามรบกวน</string>
     <string name="settings_section_default_sim">ซิมเริ่มต้น</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">รีเซ็ตเป็นค่าเริ่มต้น</string>
     <string name="chat_vibration_title">การสั่นสะเทือน</string>
     <string name="chat_sound_custom">เสียงที่กำหนดเอง</string>
-    <string name="settings_section_storage">พื้นที่จัดเก็บ</string>
+    <string name="settings_section_storage">การจัดเก็บและสำรองข้อมูล</string>
     <string name="settings_retention_title">เก็บข้อความไว้</string>
     <string name="settings_retention_off">ตลอดไป</string>
     <string name="settings_retention_days">%1$d วัน</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">ประวัติการสำรองข้อมูลอัตโนมัติ</string>
     <string name="storage_backup_history_failed">ล้มเหลว</string>
     <string name="storage_backup_history_restore">คืนค่า</string>
-    <string name="settings_section_messages">ข้อความ</string>
+    <string name="settings_section_messages">แชทและข้อความ</string>
     <string name="settings_signature_title">ลายเซ็น</string>
     <string name="settings_signature_summary">เพิ่มลายเซ็นของคุณไปยัง SMS และ MMS ขาออก การตอบกลับอัตโนมัติและส่งซ้ำจะไม่มีการลงนาม</string>
     <string name="settings_signature_text_title">ข้อความลายเซ็น</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. แตะเมนูสามจุดที่มุมขวาบนแล้วเลือก \"อนุญาตการตั้งค่าแบบจำกัด\"</string>
     <string name="permission_restricted_step_confirm">3. ยืนยันด้วย PIN หรือลายนิ้วมือ ย้อนกลับแล้วแตะ \"อนุญาต\" อีกครั้ง</string>
     <string name="permission_restricted_note">รายการ “อนุญาตการตั้งค่าแบบจำกัด” จะปรากฏในเมนูนี้หลังจากพยายามอนุญาตการเข้าถึงครั้งแรก</string>
+    <string name="settings_search_hint">การตั้งค่าการค้นหา</string>
+    <string name="settings_search_empty">ไม่พบการตั้งค่า</string>
+    <string name="settings_section_rules">กฎและตัวกรอง</string>
+    <string name="settings_section_sim">ซิมการ์ด</string>
+    <string name="settings_notifications_off_hint">การแจ้งเตือนที่เข้ามาปิดอยู่ — เวลาเงียบและการเตือนจะไม่มีผลใดๆ</string>
+    <string name="settings_app_lock_status_on">เปิด · ต้องใช้ PIN เพื่อเปิดข้อความ</string>
+    <string name="settings_app_lock_status_off">ปิด · ต้องใช้ PIN เพื่อเปิดข้อความ</string>
+    <string name="settings_auto_backup_folder_hint">เลือกโฟลเดอร์สำรองก่อน</string>
+    <string name="settings_licenses_title">ใบอนุญาตโอเพ่นซอร์ส</string>
+    <string name="settings_licenses_summary">ประกาศ Apache 2.0 และบุคคลที่สาม</string>
+    <string name="settings_auto_backup_interval_title">ความถี่การสำรองข้อมูล</string>
 </resources>

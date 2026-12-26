@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Simpan sado SMS jo MMS sabagai file JSON pado parangkat ko .</string>
     <string name="export_success">Diekspor</string>
     <string name="export_failed">Indak dapek maekspor</string>
-    <string name="settings_section_security">Kaamanan</string>
+    <string name="settings_section_security">Kaamanan jo privasi</string>
     <string name="settings_app_lock_title">Kunci aplikasi</string>
     <string name="settings_app_lock_summary">Paralu PIN untuak mambukak Pasan</string>
     <string name="settings_secure_window_title">Sambunyikan konten di pangganti aplikasi</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Indak ado bahaso nan ditamukan untuak “%1$s”</string>
     <string name="settings_section_notifications">Pamberitahuan</string>
     <string name="settings_notifications_title">Pamberitahuan pasan masuak</string>
-    <string name="settings_notifications_summary">Tunjuakkan pamberitahuan jo balasan capek untuak SMS baru</string>
+    <string name="settings_notifications_summary">Tunjuakkan pamberitahuan jo balasan capek untuak SMS jo MMS baru</string>
     <string name="settings_notification_channel">Pangaturan pamberitahuan sistem</string>
     <string name="settings_notification_channel_summary">Suaro, getaran dan Jan Ganggu</string>
     <string name="settings_section_default_sim">SIM lalai</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Atur baliak ka lalai</string>
     <string name="chat_vibration_title">Getaran</string>
     <string name="chat_sound_custom">Bunyi adaik</string>
-    <string name="settings_section_storage">Panyimpanan</string>
+    <string name="settings_section_storage">Panyimpanan &amp; cadangan</string>
     <string name="settings_retention_title">Simpan pasan</string>
     <string name="settings_retention_off">Salamonyo</string>
     <string name="settings_retention_days">%1$d hari</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Riwayaik cadangan otomatis</string>
     <string name="storage_backup_history_failed">gagal</string>
     <string name="storage_backup_history_restore">Mamuliahan</string>
-    <string name="settings_section_messages">Pasan</string>
+    <string name="settings_section_messages">Obrolan &amp; pasan</string>
     <string name="settings_signature_title">Tando tangan</string>
     <string name="settings_signature_summary">Tambahkan tando tangan sanak ka SMS jo MMS nan kalua. Balasan otomatis jo mangirim ulang tatap indak ditandotangani.</string>
     <string name="settings_signature_text_title">Teks tando tangan</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Ketuk menu tigo titiak di suduik kanan ateh dan piliah “Izinkan pangaturan nan dibatasi” .</string>
     <string name="permission_restricted_step_confirm">3. Konfirmasi jo PIN atau sidik jari, baliak dan tap “Izinkan” baliak .</string>
     <string name="permission_restricted_note">Item “Izinkan pangaturan nan dibatasi” muncua di menu ko sasudah usaho partamo untuak mangizinkan akses.</string>
+    <string name="settings_search_hint">Pangaturan pancarian</string>
+    <string name="settings_search_empty">Indak ado pangaturan nan ditamukan</string>
+    <string name="settings_section_rules">Aturan &amp; saringan</string>
+    <string name="settings_section_sim">Kartu SIM</string>
+    <string name="settings_notifications_off_hint">Pamberitahuan nan masuak mati — jam sunyi jo pangingat indak ado pangaruahnyo.</string>
+    <string name="settings_app_lock_status_on">Hiduik · PIN diparalukan untuak mambukak Pasan</string>
+    <string name="settings_app_lock_status_off">Mati · paralu PIN untuak mambukak Pasan</string>
+    <string name="settings_auto_backup_folder_hint">Piliah folder cadangan dulu .</string>
+    <string name="settings_licenses_title">Lisensi sumber tabukak</string>
+    <string name="settings_licenses_summary">Apache 2.0 jo pamberitahuan pihak katigo</string>
+    <string name="settings_auto_backup_interval_title">Frekuensi cadangan</string>
 </resources>

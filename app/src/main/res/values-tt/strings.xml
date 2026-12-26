@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Барлык SMS һәм MMSны бу җайланмада JSON файл итеп саклагыз</string>
     <string name="export_success">Экспорт</string>
     <string name="export_failed">Экспортлый алмыйм</string>
-    <string name="settings_section_security">Куркынычсызлык</string>
+    <string name="settings_section_security">Куркынычсызлык һәм хосусыйлык</string>
     <string name="settings_app_lock_title">Кушымта йозак</string>
     <string name="settings_app_lock_summary">Хәбәрләр ачу өчен PIN таләп итегез</string>
     <string name="settings_secure_window_title">Кушымта алмаштыргычында эчтәлекне яшерегез</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">\"%1$s\" өчен телләр табылмады</string>
     <string name="settings_section_notifications">Хәбәрләр</string>
     <string name="settings_notifications_title">Килгән хәбәрләр</string>
-    <string name="settings_notifications_summary">Яңа SMS өчен хәбәрләр һәм тиз җавап күрсәтегез</string>
+    <string name="settings_notifications_summary">Яңа SMS һәм MMS өчен хәбәрләр һәм тиз җавап күрсәтегез</string>
     <string name="settings_notification_channel">Система хәбәр итү көйләүләре</string>
     <string name="settings_notification_channel_summary">Тавыш, тибрәнү һәм борчылмагыз</string>
     <string name="settings_section_default_sim">Килешенгән SIM</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Килешү буенча кире кайтару</string>
     <string name="chat_vibration_title">Тибрәнү</string>
     <string name="chat_sound_custom">Махсус тавыш</string>
-    <string name="settings_section_storage">Саклау</string>
+    <string name="settings_section_storage">Саклау һәм резервлау</string>
     <string name="settings_retention_title">Хәбәрләрне саклагыз</string>
     <string name="settings_retention_off">Мәңге</string>
     <string name="settings_retention_days">%1$d көн</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Авто-резерв тарихы</string>
     <string name="storage_backup_history_failed">уңышсыз</string>
     <string name="storage_backup_history_restore">Реставрация</string>
-    <string name="settings_section_messages">Хәбәрләр</string>
+    <string name="settings_section_messages">Чатлар һәм хәбәрләр</string>
     <string name="settings_signature_title">Имза</string>
     <string name="settings_signature_summary">Чыгып баручы SMS һәм MMSка имзаны өстәгез. Авто-җаваплар һәм җибәрү имзасыз кала.</string>
     <string name="settings_signature_text_title">Имза тексты</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Өске уң почмактагы өч нокталы менюга басыгыз һәм \"Чикләнгән көйләүләргә рөхсәт\" сайлагыз.</string>
     <string name="permission_restricted_step_confirm">3. PIN яки бармак эзе белән раслагыз, кире кайтыгыз һәм \"Рөхсәт\" төймәсенә басыгыз</string>
     <string name="permission_restricted_note">\"Чикләнгән көйләүләргә рөхсәт\" пункты бу менюда беренче рөхсәтне караганнан соң күренә.</string>
+    <string name="settings_search_hint">Эзләү көйләүләре</string>
+    <string name="settings_search_empty">Көйләүләр табылмады</string>
+    <string name="settings_section_rules">Кагыйдәләр һәм фильтрлар</string>
+    <string name="settings_section_sim">SIM-карталар</string>
+    <string name="settings_notifications_off_hint">Килгән хәбәрләр сүнгән - тыныч сәгатьләр һәм искәртмәләр бернинди тәэсир итми.</string>
+    <string name="settings_app_lock_status_on">On · PIN Хәбәрләр ачу өчен кирәк</string>
+    <string name="settings_app_lock_status_off">Off · Хәбәрләр ачу өчен PIN кирәк</string>
+    <string name="settings_auto_backup_folder_hint">Башта резерв папканы сайлагыз</string>
+    <string name="settings_licenses_title">Ачык чыганак лицензияләре</string>
+    <string name="settings_licenses_summary">Apache 2.0 һәм өченче як хәбәрләре</string>
+    <string name="settings_auto_backup_interval_title">Резерв ешлыгы</string>
 </resources>

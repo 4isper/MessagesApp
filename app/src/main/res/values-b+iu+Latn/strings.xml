@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Sanirvailutit tamainnik SMS-nik ammalu MMS-nik JSON titiqqaqutititut tavvani qaritaujarmi</string>
     <string name="export_success">Aullaqtitausimajut</string>
     <string name="export_failed">Aullaqtittijunnanngilaq</string>
-    <string name="settings_section_security">Nauttiqsuqtit</string>
+    <string name="settings_section_security">Attanajjaiqsimaniq amma kanngunaqtuliriniq</string>
     <string name="settings_app_lock_title">Qaritaujakkut tuksirauti matujauninga</string>
     <string name="settings_app_lock_summary">PIN-mik pijariaqaqputit matuiqsiniarluni titiqqanik</string>
     <string name="settings_secure_window_title">Ijiqsimalugu ilulingit qaritaujakkut aaqqiksuijjutimi</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Uqausirnik nanisijuqanngittuq “%1$s”-mut</string>
     <string name="settings_section_notifications">Qaujikkaijjutit</string>
     <string name="settings_notifications_title">Tikippalliajut tusagaksat qaujikkaijjutit</string>
-    <string name="settings_notifications_summary">Takuksautittilutit qaujikkaijjutinik ammalu kiukautigilutit nutaanut titiqqanut</string>
+    <string name="settings_notifications_summary">Takuksautittilutit qaujikkaijjutinik ammalu kiuttautigilutit nutaanut SMS-nut ammalu MMS-nut</string>
     <string name="settings_notification_channel">Qaritaujakkut qaujikkaijjutit aaqqiksimaningit</string>
     <string name="settings_notification_channel_summary">Nipi, quaqsaarnarniq amma pavvisattailimaniq</string>
     <string name="settings_section_default_sim">Aaqqiksimanirijanga SIM</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Aaqqigiarlugu aaqqiksimanirijanganut</string>
     <string name="chat_vibration_title">Nipittarniq</string>
     <string name="chat_sound_custom">Aaqqiksuqtausimajuq nipinga</string>
-    <string name="settings_section_storage">Tuqquivik</string>
+    <string name="settings_section_storage">Tuqquivik amma nalliukkumaaqaqtittiniq</string>
     <string name="settings_retention_title">Tusagaksait pisimalugit</string>
     <string name="settings_retention_off">Isuqanngittumut</string>
     <string name="settings_retention_days">%1$d ulluit</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Nangminiq nalliukkumaaqarniq</string>
     <string name="storage_backup_history_failed">Kajusinngiinnaqtuq</string>
     <string name="storage_backup_history_restore">Utiqtittiniq</string>
-    <string name="settings_section_messages">Tusagaksat</string>
+    <string name="settings_section_messages">Uqaqatigiingniq amma tusagaksat</string>
     <string name="settings_signature_title">Atiliurusiq</string>
     <string name="settings_signature_summary">Ilaliutilugu atiliurutigijait titiqqanut titiqqanut ammalu titiqqanut titiqqanut. Kiujjutauttautigijut amma aullaqtitaukkanniqtut atiliuqtausimanngilat.</string>
     <string name="settings_signature_text_title">Atiliuqsimajut titiraqsimajut</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. naqillugu pingasunik titiraqsimajunik nirijaksanik qulaani taliqpiani niruarlugulu “pijunnaqtittilutit kigliqaqtitausimajunik aaqqiksimaniujunik”</string>
     <string name="permission_restricted_step_confirm">3. nalunaiqsilutit PIN-mik uvvaluunniit titiraqsimajumik, utirlutit naqillugulu “ajunngititauluni” sulikkanniq</string>
     <string name="permission_restricted_note">“pijunnaqtittiniq kigliqaqtitausimajunik aaqqiksimaniujunik” saqqijaaqpuq tavvani nirijaksani sivulliqpaami pijunnaqtittinasualauqtillutit tikiutinirmik.</string>
+    <string name="settings_search_hint">Qinirnirmut aaqqiksimaningit</string>
+    <string name="settings_search_empty">Aaqqiksimaningit nanijaulaunngittut</string>
+    <string name="settings_section_rules">Maligait amma salummaqsaijjutit</string>
+    <string name="settings_section_sim">Sim auktajuut</string>
+    <string name="settings_notifications_off_hint">Tikippalliajut qaujikkaijjutiit qaminngajut — nipiqannginniujut ikarrait amma iqqaitittijjutiit aktuiniqanngilat.</string>
+    <string name="settings_app_lock_status_on">Ikittuq · PIN pijariaqaqtuq matuiqsiniarluni titiqqanik</string>
+    <string name="settings_app_lock_status_off">Qamittijuq · PIN-mik pijariaqaqpuq matuiqsiniarluni titiqqanik</string>
+    <string name="settings_auto_backup_folder_hint">Niruarlugu nalliukkumaangujuq paippaaquti sivulliqpaami</string>
+    <string name="settings_licenses_title">Matuingajut laisansit</string>
+    <string name="settings_licenses_summary">Apache 2.0 ammalu silataaniittunut qaujikkaijjutit</string>
+    <string name="settings_auto_backup_interval_title">Nalliukkumaangujut qangakkuuqattarningit</string>
 </resources>

@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Αποθηκεύστε όλα τα SMS και MMS ως αρχείο JSON σε αυτήν τη συσκευή</string>
     <string name="export_success">Εξάγονται</string>
     <string name="export_failed">Δεν ήταν δυνατή η εξαγωγή</string>
-    <string name="settings_section_security">Ασφάλεια</string>
+    <string name="settings_section_security">Ασφάλεια και απόρρητο</string>
     <string name="settings_app_lock_title">Κλείδωμα εφαρμογής</string>
     <string name="settings_app_lock_summary">Απαιτείται PIN για να ανοίξετε τα Μηνύματα</string>
     <string name="settings_secure_window_title">Απόκρυψη περιεχομένου στο πρόγραμμα εναλλαγής εφαρμογών</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Δεν βρέθηκαν γλώσσες για το \"%1$s\"</string>
     <string name="settings_section_notifications">Ειδοποιήσεις</string>
     <string name="settings_notifications_title">Ειδοποιήσεις εισερχόμενων μηνυμάτων</string>
-    <string name="settings_notifications_summary">Εμφάνιση ειδοποιήσεων και γρήγορη απάντηση για νέα SMS</string>
+    <string name="settings_notifications_summary">Εμφάνιση ειδοποιήσεων και γρήγορη απάντηση για νέα SMS και MMS</string>
     <string name="settings_notification_channel">Ρυθμίσεις ειδοποιήσεων συστήματος</string>
     <string name="settings_notification_channel_summary">Ήχος, δόνηση και Μην ενοχλείτε</string>
     <string name="settings_section_default_sim">Προεπιλεγμένη SIM</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Επαναφορά στην προεπιλογή</string>
     <string name="chat_vibration_title">Δόνηση</string>
     <string name="chat_sound_custom">Προσαρμοσμένος ήχος</string>
-    <string name="settings_section_storage">Αποθήκευση</string>
+    <string name="settings_section_storage">Αποθήκευση και δημιουργία αντιγράφων ασφαλείας</string>
     <string name="settings_retention_title">Κρατήστε μηνύματα</string>
     <string name="settings_retention_off">Πάντα</string>
     <string name="settings_retention_days">%1$d ημέρες</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Ιστορικό αυτόματης δημιουργίας αντιγράφων ασφαλείας</string>
     <string name="storage_backup_history_failed">αποτυχημένος</string>
     <string name="storage_backup_history_restore">Επαναφέρω</string>
-    <string name="settings_section_messages">Μηνύματα</string>
+    <string name="settings_section_messages">Συζητήσεις &amp; μηνύματα</string>
     <string name="settings_signature_title">Υπογραφή</string>
     <string name="settings_signature_summary">Προσθέστε την υπογραφή σας στα εξερχόμενα SMS και MMS. Οι αυτόματες απαντήσεις και οι επαναποστολές παραμένουν ανυπόγραφες.</string>
     <string name="settings_signature_text_title">Κείμενο υπογραφής</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Πατήστε το μενού με τις τρεις κουκκίδες στην επάνω δεξιά γωνία και επιλέξτε \"Να επιτρέπονται περιορισμένες ρυθμίσεις\"</string>
     <string name="permission_restricted_step_confirm">3. Επιβεβαιώστε με PIN ή δακτυλικό αποτύπωμα, επιστρέψτε και πατήστε ξανά «Να επιτρέπεται».</string>
     <string name="permission_restricted_note">Το στοιχείο \"Να επιτρέπονται περιορισμένες ρυθμίσεις\" εμφανίζεται σε αυτό το μενού μετά την πρώτη προσπάθεια να επιτραπεί η πρόσβαση.</string>
+    <string name="settings_search_hint">Ρυθμίσεις αναζήτησης</string>
+    <string name="settings_search_empty">Δεν βρέθηκαν ρυθμίσεις</string>
+    <string name="settings_section_rules">Κανόνες και φίλτρα</string>
+    <string name="settings_section_sim">κάρτες SIM</string>
+    <string name="settings_notifications_off_hint">Οι εισερχόμενες ειδοποιήσεις είναι απενεργοποιημένες — οι ώρες ησυχίας και οι υπενθυμίσεις δεν έχουν κανένα αποτέλεσμα.</string>
+    <string name="settings_app_lock_status_on">Ενεργό · Απαιτείται PIN για το άνοιγμα των Μηνυμάτων</string>
+    <string name="settings_app_lock_status_off">Απενεργοποίηση · απαιτείται PIN για να ανοίξετε τα Μηνύματα</string>
+    <string name="settings_auto_backup_folder_hint">Επιλέξτε πρώτα έναν φάκελο αντιγράφων ασφαλείας</string>
+    <string name="settings_licenses_title">Άδειες ανοιχτού κώδικα</string>
+    <string name="settings_licenses_summary">Apache 2.0 και ειδοποιήσεις τρίτων</string>
+    <string name="settings_auto_backup_interval_title">Συχνότητα δημιουργίας αντιγράφων ασφαλείας</string>
 </resources>

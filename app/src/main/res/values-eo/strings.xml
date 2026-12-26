@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Konservu ĉiujn SMS kaj MMS kiel JSON-dosieron sur ĉi tiu aparato</string>
     <string name="export_success">Eksportita</string>
     <string name="export_failed">Ne eblis eksporti</string>
-    <string name="settings_section_security">Sekureco</string>
+    <string name="settings_section_security">Sekureco kaj privateco</string>
     <string name="settings_app_lock_title">Aplika seruro</string>
     <string name="settings_app_lock_summary">Postuli PIN por malfermi Mesaĝojn</string>
     <string name="settings_secure_window_title">Kaŝi enhavon en app-ŝaltilo</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Neniuj lingvoj trovitaj por “%1$s”</string>
     <string name="settings_section_notifications">Sciigoj</string>
     <string name="settings_notifications_title">Alvenantaj mesaĝaj sciigoj</string>
-    <string name="settings_notifications_summary">Montru sciigojn kaj rapidan respondon por novaj SMS</string>
+    <string name="settings_notifications_summary">Montru sciigojn kaj rapidan respondon por novaj SMS kaj MMS</string>
     <string name="settings_notification_channel">Sistemaj sciigaj agordoj</string>
     <string name="settings_notification_channel_summary">Sono, vibro kaj Ne ĝenu</string>
     <string name="settings_section_default_sim">Defaŭlta SIM</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Restarigi al defaŭlta</string>
     <string name="chat_vibration_title">Vibro</string>
     <string name="chat_sound_custom">Propra sono</string>
-    <string name="settings_section_storage">Stokado</string>
+    <string name="settings_section_storage">Stokado kaj sekurkopio</string>
     <string name="settings_retention_title">Konservu mesaĝojn</string>
     <string name="settings_retention_off">Por ĉiam</string>
     <string name="settings_retention_days">%1$d tagoj</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Aŭtomata rezerva historio</string>
     <string name="storage_backup_history_failed">malsukcesis</string>
     <string name="storage_backup_history_restore">Restarigi</string>
-    <string name="settings_section_messages">Mesaĝoj</string>
+    <string name="settings_section_messages">Babilejoj kaj mesaĝoj</string>
     <string name="settings_signature_title">Subskribo</string>
     <string name="settings_signature_summary">Aldonu vian subskribon al eksiĝintaj SMS kaj MMS. Aŭtomataj respondoj kaj resendoj restas nesubskribitaj.</string>
     <string name="settings_signature_text_title">Subskriba teksto</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Frapu la tri-punktan menuon en la supra dekstra angulo kaj elektu \"Permesi limigitajn agordojn\"</string>
     <string name="permission_restricted_step_confirm">3. Konfirmu per PIN aŭ fingrospuro, reiru kaj frapeti \"Permesi\" denove</string>
     <string name="permission_restricted_note">La ero \"Permesi limigitajn agordojn\" aperas en ĉi tiu menuo post la unua provo permesi aliron.</string>
+    <string name="settings_search_hint">Serĉaj agordoj</string>
+    <string name="settings_search_empty">Neniuj agordoj trovitaj</string>
+    <string name="settings_section_rules">Reguloj kaj filtriloj</string>
+    <string name="settings_section_sim">SIM-kartoj</string>
+    <string name="settings_notifications_off_hint">Alvenantaj sciigoj estas malŝaltitaj — trankvilaj horoj kaj memorigiloj ne efikas.</string>
+    <string name="settings_app_lock_status_on">Enŝaltita · PIN necesa por malfermi Mesaĝojn</string>
+    <string name="settings_app_lock_status_off">Malŝaltita · postulas PIN por malfermi Mesaĝojn</string>
+    <string name="settings_auto_backup_folder_hint">Elektu rezervan dosierujon unue</string>
+    <string name="settings_licenses_title">Malfermfontaj permesiloj</string>
+    <string name="settings_licenses_summary">Apache 2.0 kaj triaj avizoj</string>
+    <string name="settings_auto_backup_interval_title">Rezerva ofteco</string>
 </resources>

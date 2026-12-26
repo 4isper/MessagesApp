@@ -115,7 +115,7 @@
     <string name="settings_export_summary">এই ডিভাইসে একটি JSON ফাইল হিসাবে সমস্ত SMS এবং MMS সংরক্ষণ করুন৷</string>
     <string name="export_success">রপ্তানি হয়েছে</string>
     <string name="export_failed">রপ্তানি করা যায়নি</string>
-    <string name="settings_section_security">নিরাপত্তা</string>
+    <string name="settings_section_security">নিরাপত্তা এবং গোপনীয়তা</string>
     <string name="settings_app_lock_title">অ্যাপ লক</string>
     <string name="settings_app_lock_summary">বার্তা খুলতে একটি পিন প্রয়োজন৷</string>
     <string name="settings_secure_window_title">অ্যাপ সুইচারে সামগ্রী লুকান</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">\"%1$s\" এর জন্য কোনো ভাষা পাওয়া যায়নি</string>
     <string name="settings_section_notifications">বিজ্ঞপ্তি</string>
     <string name="settings_notifications_title">ইনকামিং বার্তা বিজ্ঞপ্তি</string>
-    <string name="settings_notifications_summary">নতুন SMS এর জন্য বিজ্ঞপ্তি এবং দ্রুত উত্তর দেখান</string>
+    <string name="settings_notifications_summary">নতুন এসএমএস এবং এমএমএসের জন্য বিজ্ঞপ্তি এবং দ্রুত উত্তর দেখান</string>
     <string name="settings_notification_channel">সিস্টেম বিজ্ঞপ্তি সেটিংস</string>
     <string name="settings_notification_channel_summary">শব্দ, কম্পন এবং বিরক্ত করবেন না</string>
     <string name="settings_section_default_sim">ডিফল্ট সিম</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">ডিফল্টে রিসেট করুন</string>
     <string name="chat_vibration_title">কম্পন</string>
     <string name="chat_sound_custom">কাস্টম শব্দ</string>
-    <string name="settings_section_storage">স্টোরেজ</string>
+    <string name="settings_section_storage">স্টোরেজ এবং ব্যাকআপ</string>
     <string name="settings_retention_title">বার্তা রাখুন</string>
     <string name="settings_retention_off">চিরকাল</string>
     <string name="settings_retention_days">%1$d দিন</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">অটো-ব্যাকআপ ইতিহাস</string>
     <string name="storage_backup_history_failed">ব্যর্থ</string>
     <string name="storage_backup_history_restore">পুনরুদ্ধার করুন</string>
-    <string name="settings_section_messages">বার্তা</string>
+    <string name="settings_section_messages">চ্যাট এবং বার্তা</string>
     <string name="settings_signature_title">স্বাক্ষর</string>
     <string name="settings_signature_summary">বহির্গামী এসএমএস এবং এমএমএসে আপনার স্বাক্ষর যোগ করুন। স্বয়ংক্রিয়-উত্তর এবং পুনরায় পাঠান স্বাক্ষরবিহীন থাকে।</string>
     <string name="settings_signature_text_title">স্বাক্ষর পাঠ্য</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. উপরের-ডান কোণায় তিন-বিন্দু মেনুতে আলতো চাপুন এবং \"সীমাবদ্ধ সেটিংসের অনুমতি দিন\" নির্বাচন করুন</string>
     <string name="permission_restricted_step_confirm">3. পিন বা আঙুলের ছাপ দিয়ে নিশ্চিত করুন, ফিরে যান এবং আবার \"অনুমতি দিন\" এ আলতো চাপুন৷</string>
     <string name="permission_restricted_note">অ্যাক্সেসের অনুমতি দেওয়ার প্রথম প্রচেষ্টার পরে এই মেনুতে \"সীমাবদ্ধ সেটিংসের অনুমতি দিন\" আইটেমটি উপস্থিত হয়৷</string>
+    <string name="settings_search_hint">অনুসন্ধান সেটিংস</string>
+    <string name="settings_search_empty">কোনো সেটিংস পাওয়া যায়নি</string>
+    <string name="settings_section_rules">নিয়ম এবং ফিল্টার</string>
+    <string name="settings_section_sim">সিম কার্ড</string>
+    <string name="settings_notifications_off_hint">ইনকামিং বিজ্ঞপ্তি বন্ধ আছে — শান্ত ঘন্টা এবং অনুস্মারক কোন প্রভাব নেই.</string>
+    <string name="settings_app_lock_status_on">চালু · বার্তা খুলতে পিন প্রয়োজন</string>
+    <string name="settings_app_lock_status_off">বন্ধ · বার্তা খুলতে একটি পিন প্রয়োজন৷</string>
+    <string name="settings_auto_backup_folder_hint">প্রথমে একটি ব্যাকআপ ফোল্ডার চয়ন করুন</string>
+    <string name="settings_licenses_title">ওপেন সোর্স লাইসেন্স</string>
+    <string name="settings_licenses_summary">Apache 2.0 এবং তৃতীয় পক্ষের নোটিশ</string>
+    <string name="settings_auto_backup_interval_title">ব্যাকআপ ফ্রিকোয়েন্সি</string>
 </resources>

@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Kopwe isoni meinisin ekkewe SMS me MMS pwe ew JSON file won ei pisek .</string>
     <string name="export_success">A katowu</string>
     <string name="export_failed">Ese tongeni uwei</string>
-    <string name="settings_section_security">Sekiuriti</string>
+    <string name="settings_section_security">Tumun &amp; tumunun pisek</string>
     <string name="settings_app_lock_title">Apw loki</string>
     <string name="settings_app_lock_summary">Mi namwot ew PIN ren omw kopwe tongeni suuki ekkewe porous .</string>
     <string name="settings_secure_window_title">Kopwe opano masowan non ewe nenien siwinin app .</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Ese wor fos ra kuna ren “%1$s” .</string>
     <string name="settings_section_notifications">Ekkewe esinesin</string>
     <string name="settings_notifications_title">Ekkewe esinesin usun porous mi feito</string>
-    <string name="settings_notifications_summary">Pwarata ekkewe esinesin me mwitir ponuweni ekkewe minefoon SMS .</string>
+    <string name="settings_notifications_summary">Pwarata ekkewe esinesin me mwitir ponuweni ekkewe minefoon SMS me MMS .</string>
     <string name="settings_notification_channel">Ekkewe kokkotun esinesin non ewe system</string>
     <string name="settings_notification_channel_summary">Sousou, ngingi me Kosapw Aosukosuka .</string>
     <string name="settings_section_default_sim">SIM mi nomw</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Reset ngeni ewe nenien angang .</string>
     <string name="chat_vibration_title">Vibrasion</string>
     <string name="chat_sound_custom">Sounfiu</string>
-    <string name="settings_section_storage">Soko</string>
+    <string name="settings_section_storage">Ewe nenien iseis &amp; nenien iseis</string>
     <string name="settings_retention_title">Kopwe tumunu ekkewe porous .</string>
     <string name="settings_retention_off">Feinfeino</string>
     <string name="settings_retention_days">%1$d ran</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Uruwon otot</string>
     <string name="storage_backup_history_failed">kkuf</string>
     <string name="storage_backup_history_restore">Eniwini sefan</string>
-    <string name="settings_section_messages">Ekkewe porous</string>
+    <string name="settings_section_messages">Chat &amp; porous</string>
     <string name="settings_signature_title">Sain</string>
     <string name="settings_signature_summary">Kopwe apachanong om sain ngeni ekkewe SMS me MMS mi tou. Ekkewe otot-ponuwen me ekkewe send rese sain.</string>
     <string name="settings_signature_text_title">Tettenin sain</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Tap won ewe menu mei wor 3-dot non ewe kinikinin asan me finata “Mut ngeni ekkewe setting mi pinepin” .</string>
     <string name="permission_restricted_step_confirm">3. Kopwe affata ren PIN ika pisekin pwarata, niwin sefan me tapwei “Mut ngeni” sefan .</string>
     <string name="permission_restricted_note">Ewe kinikin “Mut ngeni ekkewe setting mi pinepin” a pwa non ei menu mwirin ewe aewin sossot ne mut ngeni an epwe tonong.</string>
+    <string name="settings_search_hint">Ekkewe setin kutta .</string>
+    <string name="settings_search_empty">Ese wor setting a kuna</string>
+    <string name="settings_section_rules">Ekkewe alluk &amp; ekkewe minen alillis</string>
+    <string name="settings_section_sim">Sim card</string>
+    <string name="settings_notifications_off_hint">Ekkewe esinesin mi tonong ra off — ekkewe awa mi kinamwe me ekkewe achechem ese wor ar pochokun.</string>
+    <string name="settings_app_lock_status_on">On · PIN mi namwot pwe kopwe tongeni suuki ekkewe porous</string>
+    <string name="settings_app_lock_status_off">Off · mi namwot ew PIN ren omw kopwe suuki ekkewe porous</string>
+    <string name="settings_auto_backup_folder_hint">Fili ew foun pwei akkomw .</string>
+    <string name="settings_licenses_title">Ekkewe license mi suk</string>
+    <string name="settings_licenses_summary">Apache 2.0 me ekkewe pisekin esinesin seni ekkewe chon oruni .</string>
+    <string name="settings_auto_backup_interval_title">Ekkewe fansoun backup</string>
 </resources>

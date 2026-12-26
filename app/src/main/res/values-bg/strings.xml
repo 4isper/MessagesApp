@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Запазете всички SMS и MMS като JSON файл на това устройство</string>
     <string name="export_success">Изнесени</string>
     <string name="export_failed">Неуспешно експортиране</string>
-    <string name="settings_section_security">сигурност</string>
+    <string name="settings_section_security">Сигурност и поверителност</string>
     <string name="settings_app_lock_title">Заключване на приложението</string>
     <string name="settings_app_lock_summary">Изискване на ПИН за отваряне на Съобщения</string>
     <string name="settings_secure_window_title">Скриване на съдържанието в превключвателя на приложения</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Няма намерени езици за „%1$s“</string>
     <string name="settings_section_notifications">Известия</string>
     <string name="settings_notifications_title">Известия за входящи съобщения</string>
-    <string name="settings_notifications_summary">Показване на известия и бърз отговор за нови SMS</string>
+    <string name="settings_notifications_summary">Показване на известия и бърз отговор за нови SMS и MMS</string>
     <string name="settings_notification_channel">Настройки на системните известия</string>
     <string name="settings_notification_channel_summary">Звук, вибрация и режим „Не безпокойте“.</string>
     <string name="settings_section_default_sim">SIM по подразбиране</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Възстановяване по подразбиране</string>
     <string name="chat_vibration_title">Вибрация</string>
     <string name="chat_sound_custom">Персонализиран звук</string>
-    <string name="settings_section_storage">Съхранение</string>
+    <string name="settings_section_storage">Съхранение и архивиране</string>
     <string name="settings_retention_title">Пазете съобщенията</string>
     <string name="settings_retention_off">Завинаги</string>
     <string name="settings_retention_days">%1$d дни</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Автоматично архивиране на историята</string>
     <string name="storage_backup_history_failed">не успя</string>
     <string name="storage_backup_history_restore">Възстановяване</string>
-    <string name="settings_section_messages">Съобщения</string>
+    <string name="settings_section_messages">Чатове и съобщения</string>
     <string name="settings_signature_title">Подпис</string>
     <string name="settings_signature_summary">Добавете своя подпис към изходящи SMS и MMS. Автоматичните отговори и повторното изпращане остават неподписани.</string>
     <string name="settings_signature_text_title">Текст на подписа</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Докоснете менюто с три точки в горния десен ъгъл и изберете „Разрешаване на ограничени настройки“</string>
     <string name="permission_restricted_step_confirm">3. Потвърдете с ПИН или пръстов отпечатък, върнете се и докоснете отново „Разреши“.</string>
     <string name="permission_restricted_note">Елементът „Разрешаване на ограничени настройки“ се появява в това меню след първия опит за разрешаване на достъп.</string>
+    <string name="settings_search_hint">Настройки за търсене</string>
+    <string name="settings_search_empty">Няма намерени настройки</string>
+    <string name="settings_section_rules">Правила и филтри</string>
+    <string name="settings_section_sim">SIM карти</string>
+    <string name="settings_notifications_off_hint">Входящите известия са изключени — тихите часове и напомнянията нямат ефект.</string>
+    <string name="settings_app_lock_status_on">Включено · Изисква се PIN за отваряне на Съобщения</string>
+    <string name="settings_app_lock_status_off">Изключено · изискване на ПИН за отваряне на Съобщения</string>
+    <string name="settings_auto_backup_folder_hint">Първо изберете папка за архивиране</string>
+    <string name="settings_licenses_title">Лицензи с отворен код</string>
+    <string name="settings_licenses_summary">Apache 2.0 и бележки на трети страни</string>
+    <string name="settings_auto_backup_interval_title">Резервна честота</string>
 </resources>

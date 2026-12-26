@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Ta\'akikubáa tuláakal le SMS yéetel MMS bey jump\'éel archivo JSON ti\' le nu\'ukulil</string>
     <string name="export_success">jóok\'sa\'an</string>
     <string name="export_failed">Ma\' páajchaj u jóok\'sa\'al</string>
-    <string name="settings_section_security">Seguridad</string>
+    <string name="settings_section_security">Seguridad yéetel yojeta\'al mixba\'al</string>
     <string name="settings_app_lock_title">Bloqueo le ka\'anatako\'ob</string>
     <string name="settings_app_lock_summary">K\'a\'abet jump\'éel PIN uti\'al u je\'ebel mensajes</string>
     <string name="settings_secure_window_title">Ta\'akikubáa ba\'ax yaan te\' app switcher</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Mix jump\'éel t\'aan kaxta\'ab uti\'al \"%1$s\"</string>
     <string name="settings_section_notifications">Notificaciones</string>
     <string name="settings_notifications_title">Notificaciones u k\'ubent\'aano\'ob ku taalo\'ob</string>
-    <string name="settings_notifications_summary">We\'esik notificaciones yéetel núukik séeba\'an uti\'al túumben SMS</string>
+    <string name="settings_notifications_summary">We\'esik notificaciones yéetel núukik séeba\'an uti\'al túumben SMS yéetel MMS</string>
     <string name="settings_notification_channel">Configuración u notificación le yaan</string>
     <string name="settings_notification_channel_summary">juum, vibración yéetel ma\' molestar</string>
     <string name="settings_section_default_sim">SIM tumen defecto</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">K\'a\'ajsik ti\' le predeterminado</string>
     <string name="chat_vibration_title">Vibración</string>
     <string name="chat_sound_custom">Juum personalizado</string>
-    <string name="settings_section_storage">Ta\'akba\'al</string>
+    <string name="settings_section_storage">Almacenamiento yéetel ju\'unil ti\' seguridad</string>
     <string name="settings_retention_title">Mantenga le mensajes</string>
     <string name="settings_retention_off">Maantats</string>
     <string name="settings_retention_days">%1$d k\'iino\'ob</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Historia u auto-ju\'unil ti\' seguridad</string>
     <string name="storage_backup_history_failed">k\'aschajij</string>
     <string name="storage_backup_history_restore">Restauraante</string>
-    <string name="settings_section_messages">Mensajes</string>
+    <string name="settings_section_messages">Chats yéetel mensajes</string>
     <string name="settings_signature_title">Joronts\'íib</string>
     <string name="settings_signature_summary">Ts\'áa a firma ti\' SMS yéetel MMS ku jóok\'ol. Le auto-respuestas yéetel le reenvíos ku p\'áatal ma\' firmados.</string>
     <string name="settings_signature_text_title">Analte\'o\' firma</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Pulse ti\' le menú óoxp\'éel ti\'its ti\' le ti\'its\'o\' superior k\'abil beya\' ka elija \"Permitir ajustes restringidos\"</string>
     <string name="permission_restricted_step_confirm">3. Confirme yéetel PIN wa huella dactilar, suut ka pulse \"Permitir\" tu ka\'atéen</string>
     <string name="permission_restricted_note">Le elemento \"Permitir ajustes restringidos\" ku chíikpajal ti\' le menú ka\' le yáax intento u permitir le muuk\'.</string>
+    <string name="settings_search_hint">Kaxant configuración</string>
+    <string name="settings_search_empty">Ma\' kaxta\'ab mix jump\'éel configuración</string>
+    <string name="settings_section_rules">Reglas yéetel filtros</string>
+    <string name="settings_section_sim">tarjetas SIM</string>
+    <string name="settings_notifications_off_hint">Le notificaciones ku taalo\'obo\' táan apagadas - horas silenciosas yéetel recordatorios mina\'an mix efecto.</string>
+    <string name="settings_app_lock_status_on">On · PIN k\'a\'abéet uti\'al u je\'ebel mensajes</string>
+    <string name="settings_app_lock_status_off">Off · k\'a\'abet jump\'éel PIN uti\'al u je\'ebel mensajes</string>
+    <string name="settings_auto_backup_folder_hint">yáax yéey jump\'éel carpeta ju\'unil ti\' seguridad</string>
+    <string name="settings_licenses_title">Licencias u código abierto</string>
+    <string name="settings_licenses_summary">Apache 2.0 yéetel avisos u terceros</string>
+    <string name="settings_auto_backup_interval_title">Frecuencia u ju\'unil ti\' seguridad</string>
 </resources>

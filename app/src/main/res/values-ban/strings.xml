@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Simpen SMS lan MMS makasami pinaka berkas JSON ring piranti puniki</string>
     <string name="export_success">Kaekspor</string>
     <string name="export_failed">Nénten prasida kaekspor</string>
-    <string name="settings_section_security">Kaamanan</string>
+    <string name="settings_section_security">Keamanan &amp; privasi</string>
     <string name="settings_app_lock_title">Kunci apl</string>
     <string name="settings_app_lock_summary">Merluang PIN anggén mukak Pabesen</string>
     <string name="settings_secure_window_title">Ilidang kontén ring pangentos apl</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Nénten wénten basa sané kapanggih anggén “%1$s”</string>
     <string name="settings_section_notifications">Pakéling</string>
     <string name="settings_notifications_title">Pakéling pabesen sané ngranjing</string>
-    <string name="settings_notifications_summary">Tampilang pakéling lan balesan gelis anggén SMS anyar</string>
+    <string name="settings_notifications_summary">Tampilang pakéling lan balesan gelis anggén SMS lan MMS anyar</string>
     <string name="settings_notification_channel">Setélan pakéling sistem</string>
     <string name="settings_notification_channel_summary">Suara, getar miwah Sampunang Ganggu</string>
     <string name="settings_section_default_sim">SIM default</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Atur malih ka default</string>
     <string name="chat_vibration_title">Getar</string>
     <string name="chat_sound_custom">Suara uwahan</string>
-    <string name="settings_section_storage">Genah nyimpen</string>
+    <string name="settings_section_storage">Panyimpenan &amp; cadangan</string>
     <string name="settings_retention_title">Simpen pabesen</string>
     <string name="settings_retention_off">Selaminé</string>
     <string name="settings_retention_days">%1$d rahina</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Riwayat cadangan otomatis</string>
     <string name="storage_backup_history_failed">ten berasil</string>
     <string name="storage_backup_history_restore">Mulihang</string>
-    <string name="settings_section_messages">Pabesen</string>
+    <string name="settings_section_messages">Obrolan &amp; pabesen</string>
     <string name="settings_signature_title">Tanda tangan</string>
     <string name="settings_signature_summary">Wewehin tanda tangan Sametoné ring SMS lan MMS sané medal. Panyawis otomatis lan ngirim malih nénten katanda tanganin.</string>
     <string name="settings_signature_text_title">Teks tanda tangan</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Ketuk menu tiga titik ring bucu tengen duur lan pilih “Ijinkan pengaturan terbatas”</string>
     <string name="permission_restricted_step_confirm">3. Konfirmasi antuk PIN utawi sidik jari, mawali lan ketok “Ijinkan” malih</string>
     <string name="permission_restricted_note">Item “Ijinin setélan sané kawatesin” medal ring menu puniki risampuné upaya kapertama ngicénin akses.</string>
+    <string name="settings_search_hint">Setélan panyliksikan</string>
+    <string name="settings_search_empty">Nénten wénten setélan sané kapanggih</string>
+    <string name="settings_section_rules">Uger-uger &amp; saringan</string>
+    <string name="settings_section_sim">Kartu SIM</string>
+    <string name="settings_notifications_off_hint">Pakéling sané ngranjing mati — jam sepi lan panginget nénten mapangaruh.</string>
+    <string name="settings_app_lock_status_on">Idup · PIN kaperluang anggén mukak Pabesen</string>
+    <string name="settings_app_lock_status_off">Mati · merluang PIN anggén mukak Pabesen</string>
+    <string name="settings_auto_backup_folder_hint">Pilih dumun folder cadangan</string>
+    <string name="settings_licenses_title">Lisensi sumber terbuka</string>
+    <string name="settings_licenses_summary">Apache 2.0 miwah pawarah-warah pihak ketiga</string>
+    <string name="settings_auto_backup_interval_title">Frekuensi cadangan</string>
 </resources>

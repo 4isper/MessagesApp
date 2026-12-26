@@ -115,7 +115,7 @@
     <string name="settings_export_summary">ⵃⵔⴻⵣ ⴰⴽⴽ SMS ⴷ MMS ⴰⵎ ⵓⴼⴰⵢⵍⵓ JSON ⴷⴻⴳ ⵓⵙⴻⵍⴽⵉⵎⴰ</string>
     <string name="export_success">ⵢⴻⵜⵜⵡⴰⵙⵓⴼⴻⵖ</string>
     <string name="export_failed">ⵓⵔ ⵢⴻⵣⵎⵉⵔ ⴰⵔⴰ ⴰⴷ ⵢⴻⵙⵙⵉⵡⴻⴹ</string>
-    <string name="settings_section_security">ⵍⴰⵎⴰⵏ</string>
+    <string name="settings_section_security">ⵜⴰⵖⴻⵍⵍⵉⵙⵜ ⴷ ⵜⵓⴼⴼⵔⴰ</string>
     <string name="settings_app_lock_title">ⴰⵙⴻⴽⵍⴻⵙ ⵏ ⵜⴻⵙⵏⴰⵍⵍⵓⵏⵜ</string>
     <string name="settings_app_lock_summary">ⵉⵍⴰⵇ PIN ⵉⵡⴰⴽⴽⴻⵏ ⴰⴷ ⵜⴻⵍⴷⵉⴹ ⵉⵣⴻⵏ</string>
     <string name="settings_secure_window_title">ⴼⴼⴻⵔ ⴰⴳⴱⵓⵔ ⴷⴻⴳ ⵓⵎⴱⴻⴷⴷⴻⵍ ⵏ ⵓⵙⴻⵖⵣⴰⵏ</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">ⵓⵔ ⵜⵜⵡⴰⴼⴽⴰⵏⵜ ⴰⵔⴰ ⵜⵓⵜⵍⴰⵢⵉⵏ ⵉ “%1$s”</string>
     <string name="settings_section_notifications">ⵉⴱⴻⴷⴷⵉⵍⴻⵏ</string>
     <string name="settings_notifications_title">ⵉⴱⴻⴷⴷⵉⵍⴻⵏ ⵏ ⵢⵉⵣⴻⵏ ⵉⴷ ⵉⴽⴻⵞⵞⵎⴻⵏ</string>
-    <string name="settings_notifications_summary">ⵙⴽⴻⵏⴷ ⵉⵙⴻⴱⵜⴰⵔ ⴷ ⵜⵔⵉⵔⵉⵜ ⵙ ⵍⴻⵎⵖⴰⵡⵍⴰ ⵉ SMS ⴰⵎⴰⵢⵏⵓⵜ</string>
+    <string name="settings_notifications_summary">ⵙⴽⴻⵏⴷ ⵉⵙⴻⴱⵜⴰⵔ ⴷ ⵜⵔⵉⵔⵉⵜ ⵙ ⵍⴻⵎⵖⴰⵡⵍⴰ ⵉ SMS ⴷ MMS ⵉⵎⴰⵢⵏⵓⵜⴻⵏ</string>
     <string name="settings_notification_channel">ⵉⵙⴻⵖⵡⴰⵏ ⵏ ⵓⴱⴻⴳⴳⴻⵏ ⵏ ⵓⵏⴰⴳⵔⴰⵡ</string>
     <string name="settings_notification_channel_summary">ⵚⵚⵓⵜ, ⴰⵃⴻⵣⵣⴻⴱ ⴷ Ur ⵜⵜⵛⴻⴳⴳⵉⵄⴻⵏ ⴰⵔⴰ</string>
     <string name="settings_section_default_sim">SIM ⴰⵎⴻⵣⵡⴰⵔⵓ</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">ⵙⴱⴻⴷⴷ ⵖⴻⵔ ⵓⵎⴻⵏⵣⵓ</string>
     <string name="chat_vibration_title">ⴰⵔⴳⴰⵣ</string>
     <string name="chat_sound_custom">ⵚⵚⵓⵜ ⴰⵎⴻⵙⴱⴰⵟⵍⵉ</string>
-    <string name="settings_section_storage">ⴰⵙⴻⵅⵣⴻⵏ</string>
+    <string name="settings_section_storage">ⴰⵃⴻⵣⵣⴻⴱ ⴷ ⵓⵙⴻⵖⵣⴻⴼ</string>
     <string name="settings_retention_title">ⵃⵔⴻⵣ ⵉⵣⴻⵏ</string>
     <string name="settings_retention_off">ⵉ ⵍⴻⴱⴷⴰ</string>
     <string name="settings_retention_days">%1$d days</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">ⴰⵎⴻⵣⵔⵓⵢ ⵏ ⵓⵍⵖⵓ ⵙ ⵡⵓⴷⴻⵎ ⴰⵡⵓⵔⵎⴰⵏ</string>
     <string name="storage_backup_history_failed">ⵢⴻⵅⵚⴻⵔ</string>
     <string name="storage_backup_history_restore">ⵙⴻⵍⵀⵓ</string>
-    <string name="settings_section_messages">ⵉⵣⴻⵏ</string>
+    <string name="settings_section_messages">ⴰⵎⴻⵙⵍⴰⵢ ⴷ ⵢⵉⵣⴻⵏ</string>
     <string name="settings_signature_title">ⴰⵣⵎⴰⵍ</string>
     <string name="settings_signature_summary">ⵔⵏⵓ ⴰⵙⴻⵏⵇⴻⴷⵉⴽ ⵉ SMS ⴷ MMS ⵉ ⴷⵢⴻⴼⴼⵖⴻⵏ. ⵜⵉⵔⵉⵔⵉⵢⵉⵏ ⵏ ⵜⵎⴰⵛⵉⵏⵉⵏ ⴷ ⵓⵛⴻⴳⴳⴻⵄ ⵏ ⵜⵖⴰⵡⵙⵉⵡⵉⵏ ⵇⵇⵉⵎⴻⵏⵜ ⵓⵔ ⵜⵜⵡⴰⵙⴻⵎⵍⴻⵏⵜ ⴰⵔⴰ.</string>
     <string name="settings_signature_text_title">ⴰⴹⵔⵉⵙ ⵏ ⵓⵣⴻⵎⵎⵓⵔ</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. ⴹⴻⴼⵔⴻⵜ ⴰⴹⵔⵉⵙ ⵏ ⴽⵔⴰⴹ ⵏ ⵜⵏⴻⵇⴹⵉⵏ ⵢⴻⵍⵍⴰⵏ ⴷⴻⴳ ⵜⵍⴻⵎⵎⴰⵙⵜ ⵏ ⵓⴼⴻⵍⵍⴰ ⵏ ⵢⵉⴷⵉⵙ ⴰⵢⴻⴼⴼⵓⵙ, ⴼⵔⴻⵏⴷ “ⴻⴵⴵ ⵉⵙⴻⴼⴽⴰ ⵢⴻⵜⵜⵡⴰⵃⴻⵔⵣⴻⵏ” .</string>
     <string name="permission_restricted_step_confirm">3. Ssekneḍ ⵙ PIN ⵏⴻⵖ ⵙ ⵜⵎⴻⵥⵥⵓⵖⵜ, ⵓⵖⴰⵍ ⵖⴻⵔ ⴷⴻⴼⴼⵉⵔ ⵓ ⵟⵟⴻⴼ “Allow” ⵜⵉⴽⴽⴻⵍⵜ ⵏⵏⵉⴹⴻⵏ .</string>
     <string name="permission_restricted_note">ⵜⴰⵖⵓⵍⵜ “ⴻⴵⴵ ⵉⵙⴻⴼⴽⴰ ⵢⴻⵜⵜⵡⴰⵃⴻⵔⵣⴻⵏ” ⴰⴷ ⴷⵜⴱⴰⵏ ⴷⴻⴳ ⵓⵎⵓⵖⴰ ⴷⴻⴼⴼⵉⵔ ⵏ ⵄⴻⵡⵡⴻⵍ ⴰⵎⴻⵣⵡⴰⵔⵓ ⵏ ⵓⵄⴻⵡⵡⴻⵍ ⵏ ⵓⵏⴻⴽⵛⵓⵎ.</string>
+    <string name="settings_search_hint">ⵉⵙⴻⵖⵡⴰⵏ ⵏ ⵓⵏⴰⴷⵉ</string>
+    <string name="settings_search_empty">ⵓⵔ ⵜⵜⵡⴰⴼⴻⵏ ⴰⵔⴰ ⵉⵙⴻⵖⵡⴰⵏ</string>
+    <string name="settings_section_rules">ⵉⵍⵓⴳⴰⵏ ⴷ ⵢⵉⴼⵉⵍⵟⵔⴻⵏ</string>
+    <string name="settings_section_sim">ⵜⵉⴽⴰⵔⴹⵉⵡⵉⵏ ⵏ SIM</string>
+    <string name="settings_notifications_off_hint">ⵉⴱⴻⴷⴷⵉⵍⴻⵏ ⵉ ⴷⵉⴽⴻⵞⵞⵎⴻⵏ ⵜⵜⵡⴰⵅⵚⵎⴻⵏ — ⵜⵉⵙⵡⵉⵄⵉⵏ ⵏ ⵜⵙⵓⵙⵎⵉ ⴷ ⵓⵙⵎⴻⴽⵜⵉ ⵓⵔ ⵙⵄⵉⵏ ⴰⵔⴰ ⴰⵣⴰⵍ.</string>
+    <string name="settings_app_lock_status_on">ⵖⴻⴼ · PIN ⵢⴻⵜⵜⵡⴰⵃⵡⴰⴵⴻⵏ ⵉⵡⴰⴽⴽⴻⵏ ⴰⴷ ⵜⴻⵍⴷⵉⴹ ⵉⵣⴻⵏ</string>
+    <string name="settings_app_lock_status_off">ⵉⵖⴻⵍ · ⵢⴻⵙⵙⴻⴼⴽ PIN ⵉⵡⴰⴽⴽⴻⵏ ⴰⴷ ⵜⴻⵍⴷⵉⴹ ⵉⵣⴻⵏ</string>
+    <string name="settings_auto_backup_folder_hint">ⴼⵔⴻⵏ ⴰⴹⵔⵉⵙ ⵏ ⵓⵖⴻⵍⵍⴻⵜ ⴷⴻⴳ ⵜⴰⵣⵡⴰⵔⴰ</string>
+    <string name="settings_licenses_title">ⵉⵣⴻⵔⴼⴰⵏ ⵏ ⵓⵖⴱⴰⵍⵓ ⵢⴻⵍⴷⵉⵏ</string>
+    <string name="settings_licenses_summary">Apache 2.0 ⴷ ⵢⵉⵙⴰⵍⴰⵏ ⵏ ⵜⴻⵔⴱⴰⵄⵜ ⵜⵉⵙ ⴽⵔⴰⴹⵜ</string>
+    <string name="settings_auto_backup_interval_title">ⵜⴰⵣⵔⴰⵔⵜ ⵏ ⵓⵖⴻⵍⵍⴻⵜ</string>
 </resources>

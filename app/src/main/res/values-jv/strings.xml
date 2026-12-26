@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Simpen kabeh SMS lan MMS minangka file JSON ing piranti iki</string>
     <string name="export_success">Diekspor</string>
     <string name="export_failed">Ora bisa ngekspor</string>
-    <string name="settings_section_security">Keamanan</string>
+    <string name="settings_section_security">Keamanan &amp; privasi</string>
     <string name="settings_app_lock_title">Kunci aplikasi</string>
     <string name="settings_app_lock_summary">Mbutuhake PIN kanggo mbukak Pesen</string>
     <string name="settings_secure_window_title">Singidaken isi ing app switcher</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Ora ditemokake basa kanggo \"%1$s\"</string>
     <string name="settings_section_notifications">Kabar</string>
     <string name="settings_notifications_title">Kabar pesen mlebu</string>
-    <string name="settings_notifications_summary">Tampilake kabar lan balesan cepet kanggo SMS anyar</string>
+    <string name="settings_notifications_summary">Tampilake kabar lan balesan cepet kanggo SMS lan MMS anyar</string>
     <string name="settings_notification_channel">Setelan kabar sistem</string>
     <string name="settings_notification_channel_summary">Swara, geter lan Aja Ganggu</string>
     <string name="settings_section_default_sim">SIM standar</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Reset menyang gawan</string>
     <string name="chat_vibration_title">Getaran</string>
     <string name="chat_sound_custom">Swara khusus</string>
-    <string name="settings_section_storage">Panyimpenan</string>
+    <string name="settings_section_storage">Panyimpenan &amp; serep</string>
     <string name="settings_retention_title">Simpen pesen</string>
     <string name="settings_retention_off">Langgeng</string>
     <string name="settings_retention_days">%1$d dina</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">riwayat serep otomatis</string>
     <string name="storage_backup_history_failed">gagal</string>
     <string name="storage_backup_history_restore">Mulihake</string>
-    <string name="settings_section_messages">Pesen</string>
+    <string name="settings_section_messages">Obrolan &amp; pesen</string>
     <string name="settings_signature_title">teken</string>
     <string name="settings_signature_summary">Tambah tandha tangan sampeyan menyang SMS lan MMS sing metu. Balesan otomatis lan dikirim maneh ora ditandatangani.</string>
     <string name="settings_signature_text_title">Teks teken</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Tutul menu telung titik ing pojok tengen ndhuwur banjur pilih \"Allow setelan diwatesi\"</string>
     <string name="permission_restricted_step_confirm">3. Konfirmasi nganggo PIN utawa bekas driji, bali banjur tutul \"Allow\" maneh</string>
     <string name="permission_restricted_note">Item \"Allow setelan diwatesi\" katon ing menu iki sawise nyoba pisanan kanggo ngidini akses.</string>
+    <string name="settings_search_hint">Setelan telusuran</string>
+    <string name="settings_search_empty">Ora ana setelan sing ditemokake</string>
+    <string name="settings_section_rules">Aturan &amp; saringan</string>
+    <string name="settings_section_sim">kertu SIM</string>
+    <string name="settings_notifications_off_hint">Kabar sing mlebu ora aktif - jam sepi lan pangeling ora ana pengaruhe.</string>
+    <string name="settings_app_lock_status_on">Aktif · PIN dibutuhake kanggo mbukak Pesen</string>
+    <string name="settings_app_lock_status_off">Mati · mbutuhake PIN kanggo mbukak Pesen</string>
+    <string name="settings_auto_backup_folder_hint">Pilih folder serep dhisik</string>
+    <string name="settings_licenses_title">Lisensi sumber terbuka</string>
+    <string name="settings_licenses_summary">Apache 2.0 lan kabar pihak katelu</string>
+    <string name="settings_auto_backup_interval_title">Frekuensi serep</string>
 </resources>

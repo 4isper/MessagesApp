@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Idulin amin nga SMS ken MMS kas JSON file iti daytoy nga alikamen</string>
     <string name="export_success">Nailako iti sabali a pagilian</string>
     <string name="export_failed">Saan a mabalin ti ag-export</string>
-    <string name="settings_section_security">Seguridad</string>
+    <string name="settings_section_security">Seguridad &amp; kinapribado</string>
     <string name="settings_app_lock_title">App lock ti app</string>
     <string name="settings_app_lock_summary">Masapul ti PIN tapno malukatan dagiti Mensahe</string>
     <string name="settings_secure_window_title">Ilemmeng ti linaon iti app switcher</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Awan ti nasarakan a pagsasao para iti “%1$s” .</string>
     <string name="settings_section_notifications">Dagiti Pakaammo</string>
     <string name="settings_notifications_title">Dagiti sumsumrek a pakaammo ti mensahe</string>
-    <string name="settings_notifications_summary">Ipakita dagiti pakaammo ken napartak a sungbat para kadagiti baro nga SMS</string>
+    <string name="settings_notifications_summary">Ipakita dagiti pakaammo ken napartak a sungbat para kadagiti baro nga SMS ken MMS</string>
     <string name="settings_notification_channel">Dagiti setting ti pakaammo ti sistema</string>
     <string name="settings_notification_channel_summary">Uni, panagdayyeg ken Saan a Mangriribuk</string>
     <string name="settings_section_default_sim">Default nga SIM</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">I-reset iti default</string>
     <string name="chat_vibration_title">Panagtayyek</string>
     <string name="chat_sound_custom">Kostumbre nga uni</string>
-    <string name="settings_section_storage">Pagikkan</string>
+    <string name="settings_section_storage">Pagidulin &amp; panag-backup</string>
     <string name="settings_retention_title">Idulin dagiti mensahe</string>
     <string name="settings_retention_off">Agnanayon nga awan inggana</string>
     <string name="settings_retention_days">%1$d nga aldaw</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Auto-backup ti pakasaritaan</string>
     <string name="storage_backup_history_failed">nagbabak</string>
     <string name="storage_backup_history_restore">Isubli manen</string>
-    <string name="settings_section_messages">Dagiti Mensahe</string>
+    <string name="settings_section_messages">Chat &amp; mensahe</string>
     <string name="settings_signature_title">Pirma</string>
     <string name="settings_signature_summary">Inayonmo ti pirmam iti outgoing SMS ken MMS. Agtalinaed a di napirmaan dagiti auto-replies ken resends.</string>
     <string name="settings_signature_text_title">Teksto ti pirma</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. I-tap-mo ti tallo a tulnek a menu iti ngato a kannawan a suli sa pilien ti “Allow restricted settings” .</string>
     <string name="permission_restricted_step_confirm">3. Pasingkedan babaen ti PIN wenno fingerprint, agsubli ken i-tap manen ti “Allow”.</string>
     <string name="permission_restricted_note">Agparang ti “Allow restricted settings” a banag iti daytoy a menu kalpasan ti umuna a panangpadas a mangipalubos iti iseserrek.</string>
+    <string name="settings_search_hint">Dagiti setting ti panagbirok</string>
+    <string name="settings_search_empty">Awan ti nasarakan a setting</string>
+    <string name="settings_section_rules">Paglintegan &amp; pagsala</string>
+    <string name="settings_section_sim">Dagiti SIM card</string>
+    <string name="settings_notifications_off_hint">Naiddep dagiti sumsumrek a pakaammo — awan epekto dagiti naulimek nga oras ken palagip.</string>
+    <string name="settings_app_lock_status_on">On · Masapul ti PIN tapno malukatan dagiti Mensahe</string>
+    <string name="settings_app_lock_status_off">Off · kasapulan ti PIN tapno malukatan dagiti Mensahe</string>
+    <string name="settings_auto_backup_folder_hint">Pilien nga umuna ti backup folder</string>
+    <string name="settings_licenses_title">Dagiti lisensia ti open source</string>
+    <string name="settings_licenses_summary">Apache 2.0 ken dagiti pakaammo ti third-party</string>
+    <string name="settings_auto_backup_interval_title">Frekuensia ti panag-backup</string>
 </resources>

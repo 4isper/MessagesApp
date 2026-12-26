@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Gwok SMS ki MMS weny ma calo gin ma ki lwongo ni JSON i cim ni</string>
     <string name="export_success">ki cwalo woko</string>
     <string name="export_failed">Pe kitwero cwalo woko</string>
-    <string name="settings_section_security">Gwoko kuc</string>
+    <string name="settings_section_security">Gwoko kuc ki bedo piri keni</string>
     <string name="settings_app_lock_title">Ceng app</string>
     <string name="settings_app_lock_summary">Mito PIN me yabo kwena</string>
     <string name="settings_secure_window_title">Kano gin ma tye i app switcher</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Pe ki nongo leb mo pi \"%1$s\"</string>
     <string name="settings_section_notifications">Ngec</string>
     <string name="settings_notifications_title">Ngec ma tye ka bino</string>
-    <string name="settings_notifications_summary">Nyut ngec ki lagam oyoto pi SMS manyen</string>
+    <string name="settings_notifications_summary">Nyut ngec ki lagam oyoto pi SMS ki MMS manyen</string>
     <string name="settings_notification_channel">Kit me miyo ngec bot jami ma ki tiyo kwede</string>
     <string name="settings_notification_channel_summary">Dwon, yeng yeng ki Pe I yello</string>
     <string name="settings_section_default_sim">SIM macon</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Dwok cen i kit macon</string>
     <string name="chat_vibration_title">Yengo</string>
     <string name="chat_sound_custom">Dwon ma ki yubu piri keni</string>
-    <string name="settings_section_storage">Kit me gwoko</string>
+    <string name="settings_section_storage">Ka gwoko ki gwoko</string>
     <string name="settings_retention_title">Gwok kwena</string>
     <string name="settings_retention_off">Naka naka</string>
     <string name="settings_retention_days">%1$d nino</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Gwoko lok macon piri keni</string>
     <string name="storage_backup_history_failed">odeg</string>
     <string name="storage_backup_history_restore">Dwoko</string>
-    <string name="settings_section_messages">Kwena</string>
+    <string name="settings_section_messages">Lok ki kwena</string>
     <string name="settings_signature_title">Cing</string>
     <string name="settings_signature_summary">Med cingi i SMS ki MMS ma ki cwalo. Lagam ma ki dwoko ki cwalo odoco bedo ma pe ki keto cing iye.</string>
     <string name="settings_signature_text_title">Coc ma ki keto cing iye</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Dii i kom menu ma tye ki dot adek ma tye tung acuc malo ki iyero \"Yer jami ma ki gengo\"</string>
     <string name="permission_restricted_step_confirm">3. Mok ki PIN onyo lanyut cing, dok cen ki dii \"Yer\" odoco</string>
     <string name="permission_restricted_note">Gin ma ki waco ni \"Yer jami ma ki gengo\" obi nen i menu ni ingee temo me acel me ye ni ki donyo.</string>
+    <string name="settings_search_hint">Yeny kama ki keto iye</string>
+    <string name="settings_search_empty">Pe ki nongo gin mo ma ki keto iye</string>
+    <string name="settings_section_rules">cik ki jami ma ki yero</string>
+    <string name="settings_section_sim">SIM cards</string>
+    <string name="settings_notifications_off_hint">Lok ma bino tye ka tic — cawa me ling ki poyo wic pe tye ki adwogi mo.</string>
+    <string name="settings_app_lock_status_on">On · PIN ma mite me yabo kwena</string>
+    <string name="settings_app_lock_status_off">Otum · mito PIN me yabo kwena</string>
+    <string name="settings_auto_backup_folder_hint">Yer kabedo ma ibi gwoko iye jami mukwongo</string>
+    <string name="settings_licenses_title">Lacenc ma ki yabo</string>
+    <string name="settings_licenses_summary">Apache 2.0 ki ngec pa ngat mukene</string>
+    <string name="settings_auto_backup_interval_title">Kit ma ki gwoko kwede</string>
 </resources>

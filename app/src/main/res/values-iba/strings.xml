@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Simpan semua SMS enggau MMS nyadi fail JSON ba perengka tu .</string>
     <string name="export_success">Dieksport</string>
     <string name="export_failed">Enda ulih eksport</string>
-    <string name="settings_section_security">Pemaik</string>
+    <string name="settings_section_security">Pengelikun enggau privasi</string>
     <string name="settings_app_lock_title">Kunci app</string>
     <string name="settings_app_lock_summary">Begunaka PIN dikena muka Pesan .</string>
     <string name="settings_secure_window_title">Lamun isi dalam penukar app</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Nadai jaku ditemu ungkup “%1$s”</string>
     <string name="settings_section_notifications">Pemadah</string>
     <string name="settings_notifications_title">Pemadah pesan ti datai</string>
-    <string name="settings_notifications_summary">Tunjukka notifikasyen enggau balas jampat ungkup SMS baru</string>
+    <string name="settings_notifications_summary">Tunjukka notifikasyen enggau balas jampat ungkup SMS enggau MMS baru</string>
     <string name="settings_notification_channel">Atur pemadah sistem</string>
     <string name="settings_notification_channel_summary">Bunyi, getar enggau Anang Ngachau</string>
     <string name="settings_section_default_sim">SIM lalai</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Reset ngagai asal</string>
     <string name="chat_vibration_title">Getar</string>
     <string name="chat_sound_custom">Bunyi adat</string>
-    <string name="settings_section_storage">Setor</string>
+    <string name="settings_section_storage">Penyimpan enggau sandaran</string>
     <string name="settings_retention_title">Simpan pesan</string>
     <string name="settings_retention_off">Belama iya</string>
     <string name="settings_retention_days">%1$d hari</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Sejarah sandaran automatik</string>
     <string name="storage_backup_history_failed">gagal</string>
     <string name="storage_backup_history_restore">Nyimpan baru</string>
-    <string name="settings_section_messages">Pesan</string>
+    <string name="settings_section_messages">Randau enggau pesan</string>
     <string name="settings_signature_title">Tandatangan</string>
     <string name="settings_signature_summary">Tambahka sain jari nuan ngagai SMS enggau MMS ti pansut. Auto-balas enggau nganjung baru mengkang enda disain.</string>
     <string name="settings_signature_text_title">Teks tandatangan</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Ketik menu tiga titik ba sukut atas kanan lalu pilih “Ngemendarka atur ti disekat” .</string>
     <string name="permission_restricted_step_confirm">3. Pesah ngena PIN tauka cap jari, pulai baru lalu tekan “Allow” baru .</string>
     <string name="permission_restricted_note">Item “Ngemendarka atur ti disekat” bisi ayan ba menu tu pengudah keterubah iya nguji ngemendarka akses.</string>
+    <string name="settings_search_hint">Atur ngiga</string>
+    <string name="settings_search_empty">Nadai setting ditemu</string>
+    <string name="settings_section_rules">Atur enggau penapis</string>
+    <string name="settings_section_sim">Kad SIM</string>
+    <string name="settings_notifications_off_hint">Pemberitahuan ti datai dipadamka — jam ti sunyi enggau pengingat nadai meri empas.</string>
+    <string name="settings_app_lock_status_on">On · PIN diguna kena muka Pesan</string>
+    <string name="settings_app_lock_status_off">Mati · begunaka PIN dikena muka Pesan</string>
+    <string name="settings_auto_backup_folder_hint">Pilih folder sandaran dulu .</string>
+    <string name="settings_licenses_title">Lisin sumber tebuka</string>
+    <string name="settings_licenses_summary">Apache 2.0 enggau notis piak ketiga</string>
+    <string name="settings_auto_backup_interval_title">Frekuensi sandaran</string>
 </resources>

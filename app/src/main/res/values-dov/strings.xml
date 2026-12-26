@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Bamba SMS a MMS zyoonse mbuli fayela lya JSON aachibelesyo eechi</string>
     <string name="export_success">Zyakatumwa kunze</string>
     <string name="export_failed">Tachikonzeka kutumina kunze</string>
-    <string name="settings_section_security">Butabilizi</string>
+    <string name="settings_section_security">Kukwabililwa akukwabilila</string>
     <string name="settings_app_lock_title">Kujala kwaapp</string>
     <string name="settings_app_lock_summary">Kuyandika PIN kuti ujalule milumbe</string>
     <string name="settings_secure_window_title">Sisa zili mukati mu app switcher</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Taakwe myaambo yakajanwa ya \"%1$s\"</string>
     <string name="settings_section_notifications">Zizibisyo</string>
     <string name="settings_notifications_title">Zizibisyo zyamulumbe uuboola</string>
-    <string name="settings_notifications_summary">Tondezya zizibisyo akuvwiila chakufwambaana ku SMS mpya</string>
+    <string name="settings_notifications_summary">Tondezya zizibisyo akuvwiila chakufwambaana kuli SMS a MMS zipya</string>
     <string name="settings_notification_channel">Zibeela zyakuzibisya zya system</string>
     <string name="settings_notification_channel_summary">Ijwi, kuzungaana a Utanyonganyi</string>
     <string name="settings_section_default_sim">SIM yachiindi</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Kojokezya mbuli mbukwakabede</string>
     <string name="chat_vibration_title">Kuzungaana</string>
     <string name="chat_sound_custom">Ijwi lyakulisalila</string>
-    <string name="settings_section_storage">Kwakubambila</string>
+    <string name="settings_section_storage">Kubamba akubamba</string>
     <string name="settings_retention_title">Kobamba milumbe</string>
     <string name="settings_retention_off">Aatu</string>
     <string name="settings_retention_days">%1$d mazuba</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Makani aakaindi aakulikwabilila</string>
     <string name="storage_backup_history_failed">wakachilwa</string>
     <string name="storage_backup_history_restore">Bweedezya</string>
-    <string name="settings_section_messages">Milumbe</string>
+    <string name="settings_section_messages">Mibandi a milumbe</string>
     <string name="settings_signature_title">Siginecha</string>
     <string name="settings_signature_summary">Bikka zyina lyako ku SMS a MMS zizwa. Bwiinguzi bwakulisalila akutumina alimwi takusainwi pe.</string>
     <string name="settings_signature_text_title">Malembe aasainidwe</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Tyanka menyu yamadoti otatwe aali atala kululyo mpawo usale \"Zumizya zintu zikasyidwe\"</string>
     <string name="permission_restricted_step_confirm">3. Kosinizya a PIN naakuti chitondezyo chamunwe, kojokela musule mpawo utyanke \"Zumizya\" alimwi</string>
     <string name="permission_restricted_note">\"Zumizya zintu zikasyidwe\" chintu chilibonya mu menyu eeyi musule lyakusola kutaanguna kuzumizya kunjila.</string>
+    <string name="settings_search_hint">Yanduulisisya</string>
+    <string name="settings_search_empty">Taakwe mabambe aajanika</string>
+    <string name="settings_section_rules">Milawu azisefa</string>
+    <string name="settings_section_sim">makkaadi aa SIM</string>
+    <string name="settings_notifications_off_hint">Zizibisyo ziboola zilizimidwe — mawoola aakuumuna aziyeezyo tazikwe nchito pe.</string>
+    <string name="settings_app_lock_status_on">On · PIN yeelede kujalula milumbe</string>
+    <string name="settings_app_lock_status_off">Kuzima · kuyandika PIN kuti ujalule milumbe</string>
+    <string name="settings_auto_backup_folder_hint">Kosaanguna kusala folda yakuyobola</string>
+    <string name="settings_licenses_title">Malayisensi aajalukide</string>
+    <string name="settings_licenses_summary">Apache 2.0 antoomwe azizibisyo zyabantu bambi</string>
+    <string name="settings_auto_backup_interval_title">Mweelwe wakubamba</string>
 </resources>

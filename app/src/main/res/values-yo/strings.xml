@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Fi gbogbo SMS ati MMS pamọ bi faili JSON sori ẹrọ yii</string>
     <string name="export_success">Si ilẹ okeere</string>
     <string name="export_failed">Ko le okeere</string>
-    <string name="settings_section_security">Aabo</string>
+    <string name="settings_section_security">Aabo &amp; asiri</string>
     <string name="settings_app_lock_title">App titiipa</string>
     <string name="settings_app_lock_summary">Beere PIN kan lati ṣii Awọn ifiranṣẹ</string>
     <string name="settings_secure_window_title">Tọju akoonu ni app switcher</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Ko si ede fun \"%1$s\"</string>
     <string name="settings_section_notifications">Awọn iwifunni</string>
     <string name="settings_notifications_title">Awọn iwifunni ifiranṣẹ ti nwọle</string>
-    <string name="settings_notifications_summary">Ṣe afihan awọn iwifunni ati idahun iyara fun SMS tuntun</string>
+    <string name="settings_notifications_summary">Ṣe afihan awọn iwifunni ati idahun iyara fun SMS ati MMS tuntun</string>
     <string name="settings_notification_channel">Eto iwifunni eto</string>
     <string name="settings_notification_channel_summary">Ohun, gbigbọn ati Maṣe daamu</string>
     <string name="settings_section_default_sim">SIM aiyipada</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Tunto si aiyipada</string>
     <string name="chat_vibration_title">Gbigbọn</string>
     <string name="chat_sound_custom">Ohun aṣa</string>
-    <string name="settings_section_storage">Ibi ipamọ</string>
+    <string name="settings_section_storage">Ibi ipamọ &amp; afẹyinti</string>
     <string name="settings_retention_title">Jeki awọn ifiranṣẹ</string>
     <string name="settings_retention_off">Titi ayeraye</string>
     <string name="settings_retention_days">%1$d ọjọ</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Itan afẹyinti aifọwọyi</string>
     <string name="storage_backup_history_failed">kuna</string>
     <string name="storage_backup_history_restore">Mu pada</string>
-    <string name="settings_section_messages">Awọn ifiranṣẹ</string>
+    <string name="settings_section_messages">Awọn ibaraẹnisọrọ &amp; awọn ifiranṣẹ</string>
     <string name="settings_signature_title">Ibuwọlu</string>
     <string name="settings_signature_summary">Ṣafikun ibuwọlu rẹ si SMS ti njade ati MMS. Awọn idahun-laifọwọyi ati awọn irapada duro laifọwọsi.</string>
     <string name="settings_signature_text_title">Ọrọ Ibuwọlu</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Fọwọ ba akojọ aṣayan aami-mẹta ni igun apa ọtun oke ati yan “Gba awọn eto ihamọ laaye”</string>
     <string name="permission_restricted_step_confirm">3. Jẹrisi pẹlu PIN tabi itẹka, pada sẹhin ki o tẹ “Gba laaye” lẹẹkansi</string>
     <string name="permission_restricted_note">Ohun kan \"Gba awọn eto ihamọ\" han ninu akojọ aṣayan yii lẹhin igbiyanju akọkọ lati gba wiwọle si.</string>
+    <string name="settings_search_hint">Awọn eto wiwa</string>
+    <string name="settings_search_empty">Ko si eto ti a ri</string>
+    <string name="settings_section_rules">Ofin &amp; Ajọ</string>
+    <string name="settings_section_sim">Awọn kaadi SIM</string>
+    <string name="settings_notifications_off_hint">Awọn iwifunni ti nwọle wa ni pipa - awọn wakati idakẹjẹ ati awọn olurannileti ko ni ipa kankan.</string>
+    <string name="settings_app_lock_status_on">Lori · PIN nilo lati ṣii Awọn ifiranṣẹ</string>
+    <string name="settings_app_lock_status_off">Paa · beere PIN lati ṣii Awọn ifiranṣẹ</string>
+    <string name="settings_auto_backup_folder_hint">Yan folda afẹyinti ni akọkọ</string>
+    <string name="settings_licenses_title">Ṣii awọn iwe-aṣẹ orisun</string>
+    <string name="settings_licenses_summary">Apache 2.0 ati awọn akiyesi ẹni-kẹta</string>
+    <string name="settings_auto_backup_interval_title">Igbohunsafẹfẹ afẹyinti</string>
 </resources>

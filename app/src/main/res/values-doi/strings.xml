@@ -115,7 +115,7 @@
     <string name="settings_export_summary">इस डिवाइस पर सारे एसएमएस ते एमएमएस गी जेएसओएन फाइल दे रूप च सेव करो</string>
     <string name="export_success">निर्यात कीता गेआ</string>
     <string name="export_failed">निर्यात नेईं करी सकेआ</string>
-    <string name="settings_section_security">सुरक्षा</string>
+    <string name="settings_section_security">सुरक्षा ते निजता</string>
     <string name="settings_app_lock_title">ऐप लॉक करना</string>
     <string name="settings_app_lock_summary">संदेशें गी खोलने लेई पिन दी लोड़ होंदी ऐ</string>
     <string name="settings_secure_window_title">ऐप स्विचर च सामग्री छुपाओ</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">“%1$s” लेई कोई भाशा नेईं मिली।</string>
     <string name="settings_section_notifications">सूचनाएं दी</string>
     <string name="settings_notifications_title">आने आले संदेश सूचनाएं</string>
-    <string name="settings_notifications_summary">नमें एसएमएस लेई सूचनाएं ते त्वरित जवाब दस्सो</string>
+    <string name="settings_notifications_summary">नमें एसएमएस ते एमएमएस लेई सूचनाएं ते त्वरित जवाब दस्सो</string>
     <string name="settings_notification_channel">सिस्टम सूचना सेटिंग्स</string>
     <string name="settings_notification_channel_summary">ध्वनि, कंपन ते परेशान नेईं करो</string>
     <string name="settings_section_default_sim">डिफ़ॉल्ट सिम</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">डिफ़ॉल्ट पर रीसेट करो</string>
     <string name="chat_vibration_title">कंपन करना</string>
     <string name="chat_sound_custom">कस्टम साउंड</string>
-    <string name="settings_section_storage">स्टोरज</string>
+    <string name="settings_section_storage">भंडारण ते बैकअप</string>
     <string name="settings_retention_title">मैसेज रखे</string>
     <string name="settings_retention_off">उक्का</string>
     <string name="settings_retention_days">%1$d दिन</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">ऑटो-बैकअप इतिहास</string>
     <string name="storage_backup_history_failed">नकाम</string>
     <string name="storage_backup_history_restore">मुड़-स्थापत करना</string>
-    <string name="settings_section_messages">संदेश दे</string>
+    <string name="settings_section_messages">चैट्स &amp; मैसेज</string>
     <string name="settings_signature_title">दस्तखत</string>
     <string name="settings_signature_summary">आउटगोइंग एसएमएस ते एमएमएस च अपना हस्ताक्षर जोड़ो। ऑटो-जवाब ते दुबारा भेजना बिना हस्ताक्षर कीते रौंह्दे न।</string>
     <string name="settings_signature_text_title">हस्ताक्षर पाठ</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. ऊपर-दाएं कोने च त्रै-बिंदु मेनू पर टैप करो ते “प्रतिबंधित सेटिंग्स दी अनुमति देओ” चुनो।</string>
     <string name="permission_restricted_step_confirm">3. पिन जां फिंगरप्रिंट कन्नै पुष्टि करो, वापस जाओ ते “अनुमति” गी दुबारा टैप करो</string>
     <string name="permission_restricted_note">एक्सेस दी इजाजत देने दी पैह् ली कोशश दे बाद इस मेनू च \"प्रतिबंधित सेटिंग्स दी अनुमति\" आइटम दिक्खने गी मिलदी ऐ।</string>
+    <string name="settings_search_hint">सेटिंग्स दी खोज करो</string>
+    <string name="settings_search_empty">कोई सेटिंग्स नहीं मिली</string>
+    <string name="settings_section_rules">नियम &amp; फ़िल्टर</string>
+    <string name="settings_section_sim">सिम कार्ड</string>
+    <string name="settings_notifications_off_hint">आने आह् ली सूचनाएं बंद न — शांत घंटे ते याददाश्त दा कोई असर नेईं होंदा ऐ।</string>
+    <string name="settings_app_lock_status_on">चालू · संदेश खोलने लेई पिन दी लोड़ ऐ</string>
+    <string name="settings_app_lock_status_off">बंद · संदेशें गी खोलने लेई पिन दी लोड़ होंदी ऐ</string>
+    <string name="settings_auto_backup_folder_hint">पैह् ले इक बैकअप फोल्डर चुनो</string>
+    <string name="settings_licenses_title">ओपन सोर्स लाइसेंस</string>
+    <string name="settings_licenses_summary">अपाचे 2.0 ते त्रीयें पार्टी दे नोटिस</string>
+    <string name="settings_auto_backup_interval_title">बैकअप आवृत्ति</string>
 </resources>

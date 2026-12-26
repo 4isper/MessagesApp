@@ -115,7 +115,7 @@
     <string name="settings_export_summary">inkih tan SMS kee MMS JSON faayil ta yahaazal daagis</string>
     <string name="export_success">Iroh ruuben</string>
     <string name="export_failed">iroh yawqem maduuda</string>
-    <string name="settings_section_security">Dacayri</string>
+    <string name="settings_section_security">Amaan kee cankiinu</string>
     <string name="settings_app_lock_title">Assabalta alfenta</string>
     <string name="settings_app_lock_summary">Farmooma fakaanam PIN faxxinta</string>
     <string name="settings_secure_window_title">assabalta alif addatino qellis</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Wali afitte mageytimta \"%1$s\"</string>
     <string name="settings_section_notifications">Maysaxxagoogi</string>
     <string name="settings_notifications_title">Tamaateh tan farmô maysaxxagoogi</string>
-    <string name="settings_notifications_summary">maysaxxagoogi uybulluy qusba SMS sissik gacsa</string>
+    <string name="settings_notifications_summary">maysaxxagoogi uybulluy kee sissik gacsa qusba SMS kee MMS</string>
     <string name="settings_notification_channel">maknay maysaxxagah guddaaqa</string>
     <string name="settings_notification_channel_summary">Xongolo, diriirigo kee mataqbina</string>
     <string name="settings_section_default_sim">sugte SIM</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">sugtem fan qagitaak daffes</string>
     <string name="chat_vibration_title">diriirigo</string>
     <string name="chat_sound_custom">madruur xongolo</string>
-    <string name="settings_section_storage">Gaaboyseyna</string>
+    <string name="settings_section_storage">kobxiseena kee qeebi</string>
     <string name="settings_retention_title">Farmooma dacrisa</string>
     <string name="settings_retention_off">Ummaan</string>
     <string name="settings_retention_days">%1$d ayroora</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Sinnih-gabbaaqih aydaadu</string>
     <string name="storage_backup_history_failed">radeh</string>
     <string name="storage_backup_history_restore">Elle sugennah gacsa</string>
-    <string name="settings_section_messages">Farmooma</string>
+    <string name="settings_section_messages">Walal kee farmooma</string>
     <string name="settings_signature_title">Firma</string>
     <string name="settings_signature_summary">Iroh tawqe SMS kee MMS fanah isi ferma osis. Sisdikuk gacsaanam kee qagitak ruubaanam asta sinnim sugta.</string>
     <string name="settings_signature_text_title">Fermâ kutbe</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. xag sidiica ximmo le gaayimat dagak migdi gonat kee doorit \" idnis waado farmooma\"</string>
     <string name="permission_restricted_step_confirm">3. PIN akkek feera raatat diggos, wadirih gexaay \" idnis\" qagitak xag</string>
     <string name="permission_restricted_note">“Waadot tan farmooma idnis” inta qaynat ta oyti addal qimmoh addah wadba idnisaanamih gibbatuuk lakal tanbulle.</string>
+    <string name="settings_search_hint">guddaaqa gorrisa</string>
+    <string name="settings_search_empty">uli guddaaqa mageytimta</string>
+    <string name="settings_section_rules">madqooqi kee maydaddaaroori</string>
+    <string name="settings_section_sim">SIM karxitte</string>
+    <string name="settings_notifications_off_hint">Tama maysaxxagoogi culteh — tibba le saaqoota kee kassiisitte uli taqabi mali.</string>
+    <string name="settings_app_lock_status_on">Fakut · PIN farmooma fakaanam faxximta</string>
+    <string name="settings_app_lock_status_off">alif · farmooma faktuh PIN faxxa</string>
+    <string name="settings_auto_backup_folder_hint">Qimbol tiqobbaroh folxer doora</string>
+    <string name="settings_licenses_title">Fakut tan raceenah idinitte</string>
+    <string name="settings_licenses_summary">Apache 2.0 kee sidoc haytoh exxah maysaxxagoogi</string>
+    <string name="settings_auto_backup_interval_title">qagaaqagitak qagaaqagitak</string>
 </resources>

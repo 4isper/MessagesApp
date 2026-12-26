@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Saghey ooilley ny SMS as MMS myr coadan JSON er y ghraih shoh</string>
     <string name="export_success">Eisht magh</string>
     <string name="export_failed">Cha b\'oddym cur magh</string>
-    <string name="settings_section_security">Lhiettal loghtyn</string>
+    <string name="settings_section_security">Slaynt &amp; pryssoonaghys</string>
     <string name="settings_app_lock_title">Glass app</string>
     <string name="settings_app_lock_summary">Ta feme er PIN dy foshlit Teachtyn</string>
     <string name="settings_secure_window_title">Foddee yn obbyr \'sy \'app switcher\'</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Cha nel çhengey erbee er ny gheddyn son “%1$s”</string>
     <string name="settings_section_notifications">Focklyn</string>
     <string name="settings_notifications_title">Foddeeaghtyn teacht cheet stiagh</string>
-    <string name="settings_notifications_summary">Show fysseree as freggyrt smoo son SMS noa</string>
+    <string name="settings_notifications_summary">Show fysseree as freggyrt smoo son SMS as MMS noa</string>
     <string name="settings_notification_channel">Roishtyn foill y system</string>
     <string name="settings_notification_channel_summary">Sound, vibrashon as Nagh jean oo ymmyd jeh</string>
     <string name="settings_section_default_sim">SIM ry-hoi</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Reset gys stayd</string>
     <string name="chat_vibration_title">Creeaght;</string>
     <string name="chat_sound_custom">Sound custom</string>
-    <string name="settings_section_storage">Tastey</string>
+    <string name="settings_section_storage">Stoo as co-chowrey</string>
     <string name="settings_retention_title">Keep teachtyn</string>
     <string name="settings_retention_off">Harrish</string>
     <string name="settings_retention_days">%1$d laa</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Taishbyney auto-backup</string>
     <string name="storage_backup_history_failed">daïll</string>
     <string name="storage_backup_history_restore">Aachouyral</string>
-    <string name="settings_section_messages">Teaghlagh</string>
+    <string name="settings_section_messages">Chats &amp; teachtyn</string>
     <string name="settings_signature_title">Ennym screeuit</string>
     <string name="settings_signature_summary">Cur rish dty ainm rish SMS as MMS ta goll magh. Freggyrtyn auto-auto as re-sendaghyn t\'ad gyn sign.</string>
     <string name="settings_signature_text_title">Text ainm-screeuyn</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Tap y three-dot menu \'sy chorneil ushtey-deyrey as chooie “Cur stiagh stiurey stiurey”</string>
     <string name="permission_restricted_step_confirm">3. Dearbhagh lesh PIN ny lhoob-finger, gow rish as tap “Cur-my-ner” reesht .</string>
     <string name="permission_restricted_note">Ta’n obbyr “Cur stiagh stiagh” ry-akin ayns y list shoh erreish da’n chiad ymmyd y yannoo.</string>
+    <string name="settings_search_hint">Roishtyn ronsaghey</string>
+    <string name="settings_search_empty">Cha nel soiaghey erbee er ny gheddyn</string>
+    <string name="settings_section_rules">Reiltyssyn as screeuyn</string>
+    <string name="settings_section_sim">Caartyn SIM</string>
+    <string name="settings_notifications_off_hint">Ta ny fysseree ta cheet stiagh er-mayrn — cha nel ooryn quiet as cowrey erbee erbee.</string>
+    <string name="settings_app_lock_status_on">On · PIN ry-hoi ry-foshley Teachtyn</string>
+    <string name="settings_app_lock_status_off">Off · feme PIN dy foshlit Teachtyn</string>
+    <string name="settings_auto_backup_folder_hint">Taght folder backup er-dy-hoshiaght</string>
+    <string name="settings_licenses_title">Liceenyn fondagh foshlit</string>
+    <string name="settings_licenses_summary">Apache 2.0 as fysseree treealtagh</string>
+    <string name="settings_auto_backup_interval_title">Frequency co-choyrt</string>
 </resources>

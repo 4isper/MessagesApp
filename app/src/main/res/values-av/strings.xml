@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Хвасар гьабе киналго СМС-ал ва ММС-ал JSON-файл хӀисабалда гьаб аппараталда</string>
     <string name="export_success">Экспорт гьабуна</string>
     <string name="export_failed">Экспорт гьабизе кӀвечӀо</string>
-    <string name="settings_section_security">Охрана</string>
+    <string name="settings_section_security">ХӀинкъигьечӀолъи ва тайпа</string>
     <string name="settings_app_lock_title">Приложение замок</string>
     <string name="settings_app_lock_summary">ТӀалаб гьабула PIN-код, лъазабиял рагьизе</string>
     <string name="settings_secure_window_title">Приложениязул коммутаторалда жаниб контент бахчизе</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">«%1$s» -алъе мацӀал ратичӀо</string>
     <string name="settings_section_notifications">Уведомления</string>
     <string name="settings_notifications_title">Жанире рачӀунел хабаразул лъазабиял</string>
-    <string name="settings_notifications_summary">Бихьизе лъазабиял ва хехаб жаваб цӀияб СМСалъе</string>
+    <string name="settings_notifications_summary">Бихьизе лъазабиял ва хехаб жаваб кьезе цӀиял СМС ва ММС</string>
     <string name="settings_notification_channel">Системаялъул лъазабиязул параметрал</string>
     <string name="settings_notification_channel_summary">Звук, вибрация и Не беспокоить</string>
     <string name="settings_section_default_sim">SIM-карта по умолчанию</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Сбросить по умолчанию</string>
     <string name="chat_vibration_title">Вибрация</string>
     <string name="chat_sound_custom">Заказалъулаб гьаракь</string>
-    <string name="settings_section_storage">Щибниги цӀунизе бараб бакӀ</string>
+    <string name="settings_section_storage">Хранилище ва резервалъулаб копия</string>
     <string name="settings_retention_title">Хабарал цӀуне .</string>
     <string name="settings_retention_off">Кидагоялъе</string>
     <string name="settings_retention_days">%1$d къо</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Автоматияб резервалъулаб копия гьабиялъул тарих</string>
     <string name="storage_backup_history_failed">битӀ ккечӀеб</string>
     <string name="storage_backup_history_restore">Бахъун чӀезабизе</string>
-    <string name="settings_section_messages">Хабарал</string>
+    <string name="settings_section_messages">Чатал ва лъазабиял</string>
     <string name="settings_signature_title">Гъолбас гьаби</string>
     <string name="settings_signature_summary">Дурго гъулбас лъезе ккола къватӀире риччалел СМСазда ва ММСазда. Автоответал ва цӀидасан ритӀулел жал гъулбас гьечӀого хутӀула.</string>
     <string name="settings_signature_text_title">Гьумералъул текст</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. ТӀадехун кваранаб рахъалда бугеб лъабго точкаялъул менюялда тӀад кӀутӀун, тӀаса бище «Разрешить ограниченные настройки» .</string>
     <string name="permission_restricted_step_confirm">3. ПИН-кодалдалъун яги килщазул лъалкӀалдалъун тасдикъ гьабе, нахъе ине ва цӀидасан «Разрешить» -алда тӀад кӀутӀизе .</string>
     <string name="permission_restricted_note">«Разрешить ограниченные настройки» абураб пункт баккула гьеб менюялда тӀоцебесеб нухалда рес кьезе хӀалбихьун хадуб.</string>
+    <string name="settings_search_hint">ЦӀех-рехалъул параметрал</string>
+    <string name="settings_search_empty">Настройкаби ратичӀо</string>
+    <string name="settings_section_rules">КъагӀидаби ва фильтрал</string>
+    <string name="settings_section_sim">Сим-картаби</string>
+    <string name="settings_notifications_off_hint">Жанире рачӀунел лъазабиял свинабун руго — гӀодоре риччарал сагӀтаз ва ракӀалде щвеяз щибго асар гьабуларо.</string>
+    <string name="settings_app_lock_status_on">Вкл · ПИН-код къваригӀуна Сообщения рагьизе</string>
+    <string name="settings_app_lock_status_off">Выкл · требуется PIN-код для открытия Сообщений</string>
+    <string name="settings_auto_backup_folder_hint">Цин резервалъулаб папка тӀаса бище .</string>
+    <string name="settings_licenses_title">Рагьарал лицензиял</string>
+    <string name="settings_licenses_summary">Apache 2.0 ва лъабабилеб рахъалъул лъазабиял</string>
+    <string name="settings_auto_backup_interval_title">Резервалъулаб частота</string>
 </resources>

@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Guarde todos los SMS y MMS como un archivo JSON en este dispositivo</string>
     <string name="export_success">Exportado</string>
     <string name="export_failed">No se pudo exportar</string>
-    <string name="settings_section_security">Seguridad</string>
+    <string name="settings_section_security">Seguridad y privacidad</string>
     <string name="settings_app_lock_title">Bloqueo de aplicaciones</string>
     <string name="settings_app_lock_summary">Requerir un PIN para abrir Mensajes</string>
     <string name="settings_secure_window_title">Ocultar contenido en el selector de aplicaciones</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">No se encontraron idiomas para “%1$s”</string>
     <string name="settings_section_notifications">Notificaciones</string>
     <string name="settings_notifications_title">Notificaciones de mensajes entrantes</string>
-    <string name="settings_notifications_summary">Mostrar notificaciones y respuesta rápida para nuevos SMS</string>
+    <string name="settings_notifications_summary">Mostrar notificaciones y respuesta rápida para nuevos SMS y MMS</string>
     <string name="settings_notification_channel">Configuración de notificaciones del sistema</string>
     <string name="settings_notification_channel_summary">Sonido, vibración y No Molestar</string>
     <string name="settings_section_default_sim">Tarjeta SIM predeterminada</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Restablecer los valores predeterminados</string>
     <string name="chat_vibration_title">Vibración</string>
     <string name="chat_sound_custom">Sonido personalizado</string>
-    <string name="settings_section_storage">Almacenamiento</string>
+    <string name="settings_section_storage">Almacenamiento y copia de seguridad</string>
     <string name="settings_retention_title">Mantener mensajes</string>
     <string name="settings_retention_off">Para siempre</string>
     <string name="settings_retention_days">%1$d días</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Historial de copias de seguridad automáticas</string>
     <string name="storage_backup_history_failed">fallido</string>
     <string name="storage_backup_history_restore">Restaurar</string>
-    <string name="settings_section_messages">Mensajes</string>
+    <string name="settings_section_messages">Chats y mensajes</string>
     <string name="settings_signature_title">Firma</string>
     <string name="settings_signature_summary">Agregue su firma a los SMS y MMS salientes. Las respuestas automáticas y los reenvíos permanecen sin firmar.</string>
     <string name="settings_signature_text_title">Texto de firma</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Toque el menú de tres puntos en la esquina superior derecha y elija \"Permitir configuraciones restringidas\".</string>
     <string name="permission_restricted_step_confirm">3. Confirme con PIN o huella digital, regrese y toque \"Permitir\" nuevamente</string>
     <string name="permission_restricted_note">El elemento \"Permitir configuraciones restringidas\" aparece en este menú después del primer intento de permitir el acceso.</string>
+    <string name="settings_search_hint">Configuración de búsqueda</string>
+    <string name="settings_search_empty">No se encontraron configuraciones</string>
+    <string name="settings_section_rules">Reglas y filtros</string>
+    <string name="settings_section_sim">Tarjetas SIM</string>
+    <string name="settings_notifications_off_hint">Las notificaciones entrantes están desactivadas: las horas de silencio y los recordatorios no tienen efecto.</string>
+    <string name="settings_app_lock_status_on">Activado · Se requiere PIN para abrir Mensajes</string>
+    <string name="settings_app_lock_status_off">Desactivado · requerir un PIN para abrir Mensajes</string>
+    <string name="settings_auto_backup_folder_hint">Elija primero una carpeta de respaldo</string>
+    <string name="settings_licenses_title">Licencias de código abierto</string>
+    <string name="settings_licenses_summary">Apache 2.0 y avisos de terceros</string>
+    <string name="settings_auto_backup_interval_title">Frecuencia de respaldo</string>
 </resources>

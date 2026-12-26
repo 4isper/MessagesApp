@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Зачувајте ги сите SMS и MMS како JSON-датотека на овој уред</string>
     <string name="export_success">Извезено</string>
     <string name="export_failed">Не можеше да се извезе</string>
-    <string name="settings_section_security">Безбедност</string>
+    <string name="settings_section_security">Безбедност и приватност</string>
     <string name="settings_app_lock_title">Заклучување на апликацијата</string>
     <string name="settings_app_lock_summary">Потребен е PIN за отворање на Messages</string>
     <string name="settings_secure_window_title">Скриј содржина во менувачот на апликации</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Не се најдени јазици за „%1$s“</string>
     <string name="settings_section_notifications">Известувања</string>
     <string name="settings_notifications_title">Известувања за дојдовни пораки</string>
-    <string name="settings_notifications_summary">Прикажи известувања и брз одговор за нова СМС</string>
+    <string name="settings_notifications_summary">Прикажи известувања и брз одговор за нови SMS и MMS</string>
     <string name="settings_notification_channel">Поставки за известување на системот</string>
     <string name="settings_notification_channel_summary">Звук, вибрации и Не вознемирувај</string>
     <string name="settings_section_default_sim">Стандардна SIM</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Ресетирање на стандардно</string>
     <string name="chat_vibration_title">Вибрации</string>
     <string name="chat_sound_custom">Прилагоден звук</string>
-    <string name="settings_section_storage">Складирање</string>
+    <string name="settings_section_storage">Складирање и резервна копија</string>
     <string name="settings_retention_title">Чувајте ги пораките</string>
     <string name="settings_retention_off">Засекогаш</string>
     <string name="settings_retention_days">%1$d дена</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Историја на автоматска резервна копија</string>
     <string name="storage_backup_history_failed">не успеа</string>
     <string name="storage_backup_history_restore">Врати</string>
-    <string name="settings_section_messages">Пораки</string>
+    <string name="settings_section_messages">Разговори и пораки</string>
     <string name="settings_signature_title">Потпис</string>
     <string name="settings_signature_summary">Додајте го вашиот потпис на појдовни SMS и MMS. Автоматските одговори и праќањата остануваат непотпишани.</string>
     <string name="settings_signature_text_title">Текст за потпис</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Допрете го менито со три точки во горниот десен агол и изберете „Дозволи ограничени поставки“</string>
     <string name="permission_restricted_step_confirm">3. Потврдете со PIN или отпечаток од прст, вратете се назад и повторно допрете „Дозволи“.</string>
     <string name="permission_restricted_note">Ставката „Дозволи ограничени поставки“ се појавува во ова мени по првиот обид да се дозволи пристап.</string>
+    <string name="settings_search_hint">Поставки за пребарување</string>
+    <string name="settings_search_empty">Не се пронајдени поставки</string>
+    <string name="settings_section_rules">Правила и филтри</string>
+    <string name="settings_section_sim">SIM картички</string>
+    <string name="settings_notifications_off_hint">Дојдовните известувања се исклучени - тивките часови и потсетниците немаат ефект.</string>
+    <string name="settings_app_lock_status_on">Вклучено · Потребен е PIN за отворање на Messages</string>
+    <string name="settings_app_lock_status_off">Исклучено · бара PIN за отворање на Messages</string>
+    <string name="settings_auto_backup_folder_hint">Прво изберете резервна папка</string>
+    <string name="settings_licenses_title">Лиценци со отворен код</string>
+    <string name="settings_licenses_summary">Apache 2.0 и известувања од трети лица</string>
+    <string name="settings_auto_backup_interval_title">Фреквенција на резервна копија</string>
 </resources>

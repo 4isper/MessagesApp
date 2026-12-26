@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Tüm SMS ve MMS\'leri bu cihaza JSON dosyası olarak kaydedin</string>
     <string name="export_success">Dışa aktarıldı</string>
     <string name="export_failed">Dışa aktarılamadı</string>
-    <string name="settings_section_security">Güvenlik</string>
+    <string name="settings_section_security">Güvenlik ve gizlilik</string>
     <string name="settings_app_lock_title">Uygulama kilidi</string>
     <string name="settings_app_lock_summary">Mesajlar\'ı açmak için PIN iste</string>
     <string name="settings_secure_window_title">Uygulama değiştiricideki içeriği gizle</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">“%1$s” için dil bulunamadı</string>
     <string name="settings_section_notifications">Bildirimler</string>
     <string name="settings_notifications_title">Gelen mesaj bildirimleri</string>
-    <string name="settings_notifications_summary">Yeni SMS için bildirimleri ve hızlı yanıtı göster</string>
+    <string name="settings_notifications_summary">Yeni SMS ve MMS için bildirimleri ve hızlı yanıtı göster</string>
     <string name="settings_notification_channel">Sistem bildirim ayarları</string>
     <string name="settings_notification_channel_summary">Ses, titreşim ve Rahatsız Etmeyin</string>
     <string name="settings_section_default_sim">Varsayılan SIM</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Varsayılana sıfırla</string>
     <string name="chat_vibration_title">Titreşim</string>
     <string name="chat_sound_custom">Özel ses</string>
-    <string name="settings_section_storage">Depolamak</string>
+    <string name="settings_section_storage">Depolama ve yedekleme</string>
     <string name="settings_retention_title">Mesajları sakla</string>
     <string name="settings_retention_off">Sonsuza kadar</string>
     <string name="settings_retention_days">%1$d gün</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Otomatik yedekleme geçmişi</string>
     <string name="storage_backup_history_failed">arızalı</string>
     <string name="storage_backup_history_restore">Eski haline getirmek</string>
-    <string name="settings_section_messages">Mesajlar</string>
+    <string name="settings_section_messages">Sohbetler ve mesajlar</string>
     <string name="settings_signature_title">İmza</string>
     <string name="settings_signature_summary">İmzanızı giden SMS ve MMS\'e ekleyin. Otomatik yanıtlar ve yeniden gönderimler imzasız kalır.</string>
     <string name="settings_signature_text_title">İmza metni</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Sağ üst köşedeki üç noktalı menüye dokunun ve \"Kısıtlanmış ayarlara izin ver\"i seçin</string>
     <string name="permission_restricted_step_confirm">3. PIN veya parmak iziyle onaylayın, geri dönün ve tekrar \"İzin Ver\"e dokunun</string>
     <string name="permission_restricted_note">Erişime izin vermek için yapılan ilk denemeden sonra bu menüde \"Kısıtlanmış ayarlara izin ver\" öğesi görünür.</string>
+    <string name="settings_search_hint">Arama ayarları</string>
+    <string name="settings_search_empty">Hiçbir ayar bulunamadı</string>
+    <string name="settings_section_rules">Kurallar ve filtreler</string>
+    <string name="settings_section_sim">SIM kartlar</string>
+    <string name="settings_notifications_off_hint">Gelen bildirimler kapalı; sessiz saatler ve hatırlatıcıların hiçbir etkisi yok.</string>
+    <string name="settings_app_lock_status_on">Açık · Mesajları açmak için PIN gerekli</string>
+    <string name="settings_app_lock_status_off">Kapalı · Mesajlar\'ı açmak için PIN gerektir</string>
+    <string name="settings_auto_backup_folder_hint">Önce bir yedekleme klasörü seçin</string>
+    <string name="settings_licenses_title">Açık kaynak lisansları</string>
+    <string name="settings_licenses_summary">Apache 2.0 ve üçüncü taraf bildirimleri</string>
+    <string name="settings_auto_backup_interval_title">Yedekleme sıklığı</string>
 </resources>

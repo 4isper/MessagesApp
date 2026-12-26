@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Ket SMS kod MMS duto kaka fail mar JSON e masinni</string>
     <string name="export_success">Ooro oko</string>
     <string name="export_failed">Ok nyal oro oko</string>
-    <string name="settings_section_security">Arita</string>
+    <string name="settings_section_security">Rieko kod weche mag siri</string>
     <string name="settings_app_lock_title">Loko program</string>
     <string name="settings_app_lock_summary">Dwaro PIN mondo oyab ote</string>
     <string name="settings_secure_window_title">Pando weche e masin mar loko program</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">Onge dhok ma yudore mar “%1$s”</string>
     <string name="settings_section_notifications">Ong\'eyo</string>
     <string name="settings_notifications_title">Oboke mag ote mabiro</string>
-    <string name="settings_notifications_summary">Nyis lendo kod duoko mapiyo mar SMS manyien</string>
+    <string name="settings_notifications_summary">Nyis lendo kod duoko mapiyo mar SMS kod MMS manyien</string>
     <string name="settings_notification_channel">Chenro mag lendo mag sistem</string>
     <string name="settings_notification_channel_summary">Duol, yiengniruok kod Kik Iketh</string>
     <string name="settings_section_default_sim">SIM mapile</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Set kendo kaka chon</string>
     <string name="chat_vibration_title">Yiengni</string>
     <string name="chat_sound_custom">Duol ma owinjore</string>
-    <string name="settings_section_storage">Kano</string>
+    <string name="settings_section_storage">Kar keno kod rito</string>
     <string name="settings_retention_title">Ket ote</string>
     <string name="settings_retention_off">Nyaka chieng</string>
     <string name="settings_retention_days">%1$d ndalo</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Historia mar rito gik moko owuon</string>
     <string name="storage_backup_history_failed">rem chopo dwaro</string>
     <string name="storage_backup_history_restore">Duoko ewang\'e</string>
-    <string name="settings_section_messages">Ote</string>
+    <string name="settings_section_messages">Mbaka kod ote</string>
     <string name="settings_signature_title">Seyi</string>
     <string name="settings_signature_summary">Med lweti mari e SMS kod MMS ma ioro. Dwoke ma ng’ato dwoko kendo oro kendo ok oketi lwedo.</string>
     <string name="settings_signature_text_title">Ndiko mar saini</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Duong’ menyu ma nigi dots adek ma ni e kona mamalo ma yo nyandwat kendo yier “Yiene keto gik ma ogeng’o”</string>
     <string name="permission_restricted_step_confirm">3. Siem gi PIN kata ranyisi mar lwedo, dok chien kendo iduong’ “Yiene” kendo</string>
     <string name="permission_restricted_note">Gima wacho ni “Yiene gik ma ogeng’o” biro nenore e menyu ma kae bang’ temo mokwongo mar yie mondo ng’ato odonj.</string>
+    <string name="settings_search_hint">Chenro mag manyo</string>
+    <string name="settings_search_empty">Onge chenro ma oyudre</string>
+    <string name="settings_section_rules">Chike kod filta</string>
+    <string name="settings_section_sim">kadi mag SIM</string>
+    <string name="settings_notifications_off_hint">Ong’eyo mabiro ok okethore — seche ma onge ng’ato ma winjoe kod paro ma iparo onge gi teko moro amora.</string>
+    <string name="settings_app_lock_status_on">On · PIN dwarore mondo oyab ote</string>
+    <string name="settings_app_lock_status_off">Owuok · dwaro PIN mondo oyab ote</string>
+    <string name="settings_auto_backup_folder_hint">Yier folda mar rito mokuongo</string>
+    <string name="settings_licenses_title">Laisens mag mbui ma oyawore</string>
+    <string name="settings_licenses_summary">Apache 2.0 kod lendo mag jomamoko</string>
+    <string name="settings_auto_backup_interval_title">Frekwensi mar rito</string>
 </resources>

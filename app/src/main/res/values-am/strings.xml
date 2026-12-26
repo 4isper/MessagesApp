@@ -115,7 +115,7 @@
     <string name="settings_export_summary">በዚህ መሳሪያ ላይ ሁሉንም ኤስኤምኤስ እና ኤምኤምኤስ እንደ JSON ፋይል ያስቀምጡ</string>
     <string name="export_success">ወደ ውጭ ተልኳል።</string>
     <string name="export_failed">ወደ ውጭ መላክ አልተቻለም</string>
-    <string name="settings_section_security">ደህንነት</string>
+    <string name="settings_section_security">ደህንነት እና ግላዊነት</string>
     <string name="settings_app_lock_title">የመተግበሪያ መቆለፊያ</string>
     <string name="settings_app_lock_summary">መልዕክቶችን ለመክፈት ፒን ጠይቅ</string>
     <string name="settings_secure_window_title">በመተግበሪያ መቀየሪያ ውስጥ ይዘትን ደብቅ</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">ለ\"%1$s\" ምንም ቋንቋዎች አልተገኙም</string>
     <string name="settings_section_notifications">ማሳወቂያዎች</string>
     <string name="settings_notifications_title">የገቢ መልእክት ማሳወቂያዎች</string>
-    <string name="settings_notifications_summary">ለአዲስ ኤስኤምኤስ ማሳወቂያዎችን አሳይ እና ፈጣን ምላሽ</string>
+    <string name="settings_notifications_summary">ለአዲስ ኤስኤምኤስ እና ኤምኤምኤስ ማሳወቂያዎችን አሳይ እና ፈጣን ምላሽ</string>
     <string name="settings_notification_channel">የስርዓት ማሳወቂያ ቅንብሮች</string>
     <string name="settings_notification_channel_summary">ድምፅ፣ ንዝረት እና አትረብሽ</string>
     <string name="settings_section_default_sim">ነባሪ ሲም</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">ወደ ነባሪ ዳግም አስጀምር</string>
     <string name="chat_vibration_title">ንዝረት</string>
     <string name="chat_sound_custom">ብጁ ድምፅ</string>
-    <string name="settings_section_storage">ማከማቻ</string>
+    <string name="settings_section_storage">ማከማቻ እና ምትኬ</string>
     <string name="settings_retention_title">መልዕክቶችን ያስቀምጡ</string>
     <string name="settings_retention_off">ለዘላለም</string>
     <string name="settings_retention_days">%1$d ቀናት</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">ራስ-ምትኬ ታሪክ</string>
     <string name="storage_backup_history_failed">አልተሳካም</string>
     <string name="storage_backup_history_restore">እነበረበት መልስ</string>
-    <string name="settings_section_messages">መልዕክቶች</string>
+    <string name="settings_section_messages">ቻቶች እና መልዕክቶች</string>
     <string name="settings_signature_title">ፊርማ</string>
     <string name="settings_signature_summary">ወደ ወጪ ኤስኤምኤስ እና ኤምኤምኤስ ፊርማዎን ያክሉ። ራስ-ምላሾች እና መልእክቶች ሳይፈረሙ ይቆያሉ።</string>
     <string name="settings_signature_text_title">የፊርማ ጽሑፍ</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. በላይኛው ቀኝ ጥግ ላይ ያለውን ባለ ሶስት ነጥብ ሜኑ ይንኩ እና \"የተገደቡ ቅንብሮችን ፍቀድ\" ን ይምረጡ።</string>
     <string name="permission_restricted_step_confirm">3. በፒን ወይም በጣት አሻራ አረጋግጥ፣ ተመለስ እና \"ፍቀድ\"ን እንደገና ንካ</string>
     <string name="permission_restricted_note">መዳረሻ ለመፍቀድ ከመጀመሪያው ሙከራ በኋላ \"የተገደቡ ቅንብሮችን ፍቀድ\" የሚለው ንጥል በዚህ ምናሌ ውስጥ ይታያል.</string>
+    <string name="settings_search_hint">የፍለጋ ቅንብሮች</string>
+    <string name="settings_search_empty">ምንም ቅንጅቶች አልተገኙም።</string>
+    <string name="settings_section_rules">ደንቦች እና ማጣሪያዎች</string>
+    <string name="settings_section_sim">ሲም ካርዶች</string>
+    <string name="settings_notifications_off_hint">ገቢ ማሳወቂያዎች ጠፍተዋል - ጸጥ ያሉ ሰዓቶች እና አስታዋሾች ምንም ውጤት የላቸውም።</string>
+    <string name="settings_app_lock_status_on">በርቷል · መልዕክቶችን ለመክፈት ፒን ያስፈልጋል</string>
+    <string name="settings_app_lock_status_off">ጠፍቷል · መልዕክቶችን ለመክፈት ፒን ያስፈልጋል</string>
+    <string name="settings_auto_backup_folder_hint">መጀመሪያ የምትኬ አቃፊ ምረጥ</string>
+    <string name="settings_licenses_title">ክፍት ምንጭ ፈቃዶች</string>
+    <string name="settings_licenses_summary">Apache 2.0 እና የሶስተኛ ወገን ማስታወቂያዎች</string>
+    <string name="settings_auto_backup_interval_title">የመጠባበቂያ ድግግሞሽ</string>
 </resources>

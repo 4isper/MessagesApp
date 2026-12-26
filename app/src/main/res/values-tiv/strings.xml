@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Save SMS man MMS cii ken faile u JSON sha ikyagh kin .</string>
     <string name="export_success">I tindi ken won</string>
     <string name="export_failed">U fatyo u tindin ken won ga</string>
-    <string name="settings_section_security">Kura</string>
+    <string name="settings_section_security">Mkor man kwagh u myer</string>
     <string name="settings_app_lock_title">App u eren tom</string>
     <string name="settings_app_lock_summary">Ka i gba u u lu a PIN ve u bugh loho ye .</string>
     <string name="settings_secure_window_title">Hide akaa ken kwagh u geman app</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">I zua a zwa ugen sha ci u “%1$s” ga.</string>
     <string name="settings_section_notifications">Akaa a pasen kwagh</string>
     <string name="settings_notifications_title">Mbamhen mba loho u van</string>
-    <string name="settings_notifications_summary">Tese akaa a i we u la shi na mlumun fese sha ci u SMS u he</string>
+    <string name="settings_notifications_summary">Tese akaa a i we u la shi na mlumun fese sha ci u SMS man MMS mba hev .</string>
     <string name="settings_notification_channel">Akaa a tesen kwagh u a lu ken mzough la</string>
     <string name="settings_notification_channel_summary">Imo i ungwan, mzeyol man De Vihin Ior Ga .</string>
     <string name="settings_section_default_sim">SIM u i ver la</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Hide ver sha inja</string>
     <string name="chat_vibration_title">Mtenger</string>
     <string name="chat_sound_custom">Imo i sha inja</string>
-    <string name="settings_section_storage">Koson</string>
+    <string name="settings_section_storage">Ijiir i koson kwagh man kwagh u hiden a mi ijime</string>
     <string name="settings_retention_title">Kuran loho .</string>
     <string name="settings_retention_off">Shawon</string>
     <string name="settings_retention_days">%1$d ayange</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Kwagh u yange er ken ijime</string>
     <string name="storage_backup_history_failed">gba</string>
     <string name="storage_backup_history_restore">Hide</string>
-    <string name="settings_section_messages">Loho</string>
+    <string name="settings_section_messages">Iliam man loho</string>
     <string name="settings_signature_title">Wegh ku wan</string>
     <string name="settings_signature_summary">Seer ikyav you sha SMS man MMS mba u lu tindin la. Mbamlumun mba sha tseeneke ve man mba hiden tindin a mi la cii ve lu a ikyav ga.</string>
     <string name="settings_signature_text_title">Kwaghngeren u wan uwegh</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Kighir ape i nger akaa atar a a lu sha ityough ki takerada la, maa tsua “Na ian i eren akaa a i yange u la” .</string>
     <string name="permission_restricted_step_confirm">3. Tese ikyav sha PIN shin ikyav i uwegh, hide za kighir “Allow” la shi .</string>
     <string name="permission_restricted_note">Kwagh u i yer ér “Allow restricted settings” la una due ken ikyav ne shighe u u nôngo u hiihii u nan ian i nyôron ker la.</string>
+    <string name="settings_search_hint">Ker akaa a i ver la</string>
+    <string name="settings_search_empty">I zua a akaa a veren ga</string>
+    <string name="settings_section_rules">Atindi man akaa a sôron</string>
+    <string name="settings_section_sim">SIM kaade</string>
+    <string name="settings_notifications_off_hint">Ior mba ve lu van la cii mba eren tom ga — ahwa a lun ving man akaa a umbur kwagh la nga a inja ga.</string>
+    <string name="settings_app_lock_status_on">On · PIN u i gbe u a bugh loho la</string>
+    <string name="settings_app_lock_status_off">Off · gba u u lu a PIN u bughun loho</string>
+    <string name="settings_auto_backup_folder_hint">Tsua kwagh u u soo u eren tom a mi la hiihii .</string>
+    <string name="settings_licenses_title">Ian i eren tom a mi</string>
+    <string name="settings_licenses_summary">Apache 2.0 man akaa agen a i gber sha mi la .</string>
+    <string name="settings_auto_backup_interval_title">Kwagh u hiden a mi ijime</string>
 </resources>

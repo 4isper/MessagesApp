@@ -115,7 +115,7 @@
     <string name="settings_export_summary">Bütün SMS ve MMS-lerni bu mahsulatta JSON faylı olaraq saqla</string>
     <string name="export_success">İhrac etildi</string>
     <string name="export_failed">Eksport etip olamadı</string>
-    <string name="settings_section_security">Telükesizlik</string>
+    <string name="settings_section_security">Havfsızlıq ve gizlilik</string>
     <string name="settings_app_lock_title">Qullanmanıñ kiliti</string>
     <string name="settings_app_lock_summary">Haberlerni açmaq içün PIN-kod kerek</string>
     <string name="settings_secure_window_title">Qullanma kommutatorında mündericeni gizlemek</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">«%1$s» içün tiller tapılmadı</string>
     <string name="settings_section_notifications">Haberdarlıqlar</string>
     <string name="settings_notifications_title">Kelgen haberler aqqında haberdarlıqlar</string>
-    <string name="settings_notifications_summary">Yañı SMS içün haberdarlıqlarnı köster ve tez cevap ber</string>
+    <string name="settings_notifications_summary">Yañı SMS ve MMS içün haberdarlıqlarnı köster ve tez cevap ber</string>
     <string name="settings_notification_channel">Sistema haberdarlığınıñ parametrleri</string>
     <string name="settings_notification_channel_summary">Ses, titrev ve «Bozma»</string>
     <string name="settings_section_default_sim">Standart SIM-karta</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">Standartqa qaytarmaq</string>
     <string name="chat_vibration_title">Titrev</string>
     <string name="chat_sound_custom">Öz ses</string>
-    <string name="settings_section_storage">Mağaza</string>
+    <string name="settings_section_storage">Saqlav ve arhiv</string>
     <string name="settings_retention_title">Haberlerni saqlamaq</string>
     <string name="settings_retention_off">Ebediyen</string>
     <string name="settings_retention_days">%1$d kün</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">Avtomatik arhiv tarihı</string>
     <string name="storage_backup_history_failed">hayırsız</string>
     <string name="storage_backup_history_restore">Ğayrıdan qurmaq</string>
-    <string name="settings_section_messages">Haberler</string>
+    <string name="settings_section_messages">Çatlar ve haberler</string>
     <string name="settings_signature_title">Imza</string>
     <string name="settings_signature_summary">Çıqqan SMS ve MMS-lerge öz imzañnı qoş. Avtocevaplar ve yañıdan yollavlar imzasız qalalar.</string>
     <string name="settings_signature_text_title">İmza metni</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. Yuqarı sağ köşedeki üç noqtalı menüge basıñız ve «Sıñırlanğan parametrlerge ruhset bermek»ni seçip alıñız.</string>
     <string name="permission_restricted_step_confirm">3. PIN ya da parmaq izlerinen tasdıqla, keri qayt ve kene «Ruhsat» yardımınen bas</string>
     <string name="permission_restricted_note">Bu menüde kirişke ruhset bermege birinci tırışuvdan soñ «Sıñırlanğan parametrlerge ruhset bermek» punktı peyda ola.</string>
+    <string name="settings_search_hint">Qıdıruv parametrleri</string>
+    <string name="settings_search_empty">Parametrler tapılmadı</string>
+    <string name="settings_section_rules">Qaide ve filtrler</string>
+    <string name="settings_section_sim">SİM-kartalar</string>
+    <string name="settings_notifications_off_hint">Kelgen haberler söndürilgen — tınç saatler ve hatırlatmalar iç bir tesir etmey.</string>
+    <string name="settings_app_lock_status_on">Yaqılğan · Haberlerni açmaq içün PIN-kod kerek</string>
+    <string name="settings_app_lock_status_off">Söndürilgen · Haberlerni açmaq içün PIN-kod kerek</string>
+    <string name="settings_auto_backup_folder_hint">Başta zapas papkanı seçip alıñız</string>
+    <string name="settings_licenses_title">Açıq menbalı litsenziyalar</string>
+    <string name="settings_licenses_summary">Apache 2.0 ve üçünci taraf haberleri</string>
+    <string name="settings_auto_backup_interval_title">Zapas sıqlığı</string>
 </resources>

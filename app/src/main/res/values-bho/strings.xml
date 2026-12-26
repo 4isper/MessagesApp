@@ -115,7 +115,7 @@
     <string name="settings_export_summary">एह डिवाइस पर सगरी एसएमएस आ एमएमएस के जेएसओएन फाइल के रूप में सेव करीं</string>
     <string name="export_success">निर्यात कइल गइल बा</string>
     <string name="export_failed">निर्यात ना हो पावल</string>
-    <string name="settings_section_security">सुरक्षा</string>
+    <string name="settings_section_security">सुरक्षा &amp; निजता के बारे में बतावल गइल बा</string>
     <string name="settings_app_lock_title">ऐप लॉक के बा</string>
     <string name="settings_app_lock_summary">संदेश खोले खातिर पिन के जरूरत बा</string>
     <string name="settings_secure_window_title">ऐप स्विचर में सामग्री छिपाईं</string>
@@ -219,7 +219,7 @@
     <string name="language_search_empty">“%1$s” खातिर कवनो भाषा ना मिलल।</string>
     <string name="settings_section_notifications">सूचना दिहल गइल बा</string>
     <string name="settings_notifications_title">आवे वाला संदेश के सूचना</string>
-    <string name="settings_notifications_summary">नया एसएमएस खातिर सूचना आ त्वरित जवाब देखाईं</string>
+    <string name="settings_notifications_summary">नया एसएमएस आ एमएमएस खातिर सूचना आ त्वरित जवाब देखाईं</string>
     <string name="settings_notification_channel">सिस्टम के सूचना सेटिंग्स के बारे में बतावल गइल बा</string>
     <string name="settings_notification_channel_summary">आवाज, कंपन आ परेशान मत करीं</string>
     <string name="settings_section_default_sim">डिफ़ॉल्ट सिम के बा</string>
@@ -358,7 +358,7 @@
     <string name="chat_sound_reset">डिफ़ॉल्ट पर रीसेट करीं</string>
     <string name="chat_vibration_title">कंपन होला</string>
     <string name="chat_sound_custom">कस्टम साउंड के बा</string>
-    <string name="settings_section_storage">भंडारण</string>
+    <string name="settings_section_storage">भंडारण अउर बैकअप के काम होला</string>
     <string name="settings_retention_title">संदेश रखे के बा</string>
     <string name="settings_retention_off">हरमेशा खातिर</string>
     <string name="settings_retention_days">%1$d दिन के बा</string>
@@ -703,7 +703,7 @@
     <string name="storage_backup_history_title">ऑटो-बैकअप के इतिहास बा</string>
     <string name="storage_backup_history_failed">असफल</string>
     <string name="storage_backup_history_restore">बहाल कईल</string>
-    <string name="settings_section_messages">संदेश दिहल जाला</string>
+    <string name="settings_section_messages">चैट &amp; संदेश दिहल जाला</string>
     <string name="settings_signature_title">हस्ताक्षर</string>
     <string name="settings_signature_summary">आउटगोइंग एसएमएस आ एमएमएस में आपन हस्ताक्षर जोड़ीं. ऑटो-रिप्लाई आ रिसेंड बिना साइन कइल रहेला.</string>
     <string name="settings_signature_text_title">हस्ताक्षर के पाठ बा</string>
@@ -727,4 +727,15 @@
     <string name="permission_restricted_step_menu">2. ऊपर-दाहिना कोना में तीन बिंदु वाला मेनू पर टैप करीं आ “प्रतिबंधित सेटिंग्स के अनुमति दीं” चुनीं.</string>
     <string name="permission_restricted_step_confirm">3. पिन भा फिंगरप्रिंट से पुष्टि करीं, वापस जाके “अनुमति” पर दोबारा टैप करीं</string>
     <string name="permission_restricted_note">प्रतिबंधित सेटिंग के अनुमति दीं आइटम एह मेनू में पहुँच के अनुमति देवे के पहिला कोसिस के बाद लउके ला।</string>
+    <string name="settings_search_hint">खोज सेटिंग्स के बारे में बतावल गइल बा</string>
+    <string name="settings_search_empty">कवनो सेटिंग ना मिलल</string>
+    <string name="settings_section_rules">नियम &amp; फिल्टर के बारे में बतावल गइल बा</string>
+    <string name="settings_section_sim">सिम कार्ड के इस्तेमाल कइल जाला</string>
+    <string name="settings_notifications_off_hint">आवे वाला सूचना बंद बा — शांत घंटे आ रिमाइंडर के कवनो असर ना पड़ेला.</string>
+    <string name="settings_app_lock_status_on">चालू · संदेश खोले खातिर पिन के जरूरत होला</string>
+    <string name="settings_app_lock_status_off">बंद · संदेश खोले खातिर पिन के जरूरत होला</string>
+    <string name="settings_auto_backup_folder_hint">पहिले कवनो बैकअप फोल्डर चुनीं</string>
+    <string name="settings_licenses_title">ओपन सोर्स लाइसेंस के बारे में बतावल गइल बा</string>
+    <string name="settings_licenses_summary">अपाचे 2.0 आ थर्ड पार्टी के नोटिस दिहल गइल बा</string>
+    <string name="settings_auto_backup_interval_title">बैकअप के आवृत्ति के बा</string>
 </resources>
