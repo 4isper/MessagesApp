@@ -12,6 +12,7 @@ import android.os.Build
 import androidx.core.app.NotificationCompat
 import androidx.core.app.Person
 import androidx.core.app.RemoteInput
+import androidx.core.content.ContextCompat
 import androidx.core.graphics.drawable.IconCompat
 import androidx.core.net.toUri
 import com.m4isper.messagesapp.MainActivity
@@ -170,6 +171,7 @@ object IncomingSmsNotifier {
             NotificationCompat
                 .Builder(context, channelId)
                 .setSmallIcon(R.drawable.ic_stat_message)
+                .setColor(ContextCompat.getColor(context, R.color.brand_teal))
                 .setContentIntent(content)
                 .setAutoCancel(true)
                 .setCategory(NotificationCompat.CATEGORY_MESSAGE)

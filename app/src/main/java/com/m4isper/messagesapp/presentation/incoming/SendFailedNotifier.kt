@@ -7,6 +7,7 @@ import android.content.Context
 import android.content.Intent
 import android.os.Build
 import androidx.core.app.NotificationCompat
+import androidx.core.content.ContextCompat
 import com.m4isper.messagesapp.MainActivity
 import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.presentation.common.format.displayLabel
@@ -45,6 +46,7 @@ object SendFailedNotifier {
             NotificationCompat
                 .Builder(ui, channelId)
                 .setSmallIcon(R.drawable.ic_stat_message)
+                .setColor(ContextCompat.getColor(ui, R.color.brand_teal))
                 .setContentTitle(ui.getString(R.string.notification_send_failed_title))
                 .setContentText(
                     if (hideContent) {

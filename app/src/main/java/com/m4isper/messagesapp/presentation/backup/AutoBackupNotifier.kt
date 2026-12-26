@@ -8,6 +8,7 @@ import android.content.Context
 import android.content.Intent
 import android.os.Build
 import androidx.core.app.NotificationCompat
+import androidx.core.content.ContextCompat
 import com.m4isper.messagesapp.MainActivity
 import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.domain.model.AppSettings
@@ -77,6 +78,7 @@ object AutoBackupNotifier {
             NotificationCompat
                 .Builder(ui, CHANNEL_ID)
                 .setSmallIcon(R.drawable.ic_stat_backup)
+                .setColor(ContextCompat.getColor(ui, R.color.brand_teal))
                 .setContentTitle(ui.getString(R.string.notification_backup_title))
                 .setContentText(text)
                 .setStyle(NotificationCompat.BigTextStyle().bigText(text))

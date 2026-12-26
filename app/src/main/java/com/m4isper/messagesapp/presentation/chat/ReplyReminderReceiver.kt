@@ -8,6 +8,7 @@ import android.content.Context
 import android.content.Intent
 import android.os.Build
 import androidx.core.app.NotificationCompat
+import androidx.core.content.ContextCompat
 import com.m4isper.messagesapp.MainActivity
 import com.m4isper.messagesapp.MessagesApplication
 import com.m4isper.messagesapp.R
@@ -97,6 +98,7 @@ class ReplyReminderReceiver : BroadcastReceiver() {
             NotificationCompat
                 .Builder(ui, channelId)
                 .setSmallIcon(R.drawable.ic_stat_message)
+                .setColor(ContextCompat.getColor(ui, R.color.brand_teal))
                 .setContentTitle(ui.getString(R.string.reply_reminder_title))
                 .setContentText(ui.getString(R.string.reply_reminder_text, displayTitle))
                 .setContentIntent(contentIntent)
