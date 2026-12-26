@@ -5,10 +5,24 @@ import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.domain.model.ImportWriteResult
 import com.m4isper.messagesapp.domain.model.SearchMessageHit
 import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.first
 
+@Suppress("TooManyFunctions") // Репозиторий диалогов: список, отметки, поиск, экспорт/импорт и снимок для виджетов.
 interface ConversationRepository {
     /** Диалоги, новые сверху; поток обновляется при изменении SMS/MMS в провайдере. */
     fun observeConversations(): Flow<List<ConversationSummary>>
+
+    /**
+     * Свежий снимок списка диалогов без подписки на поток: для виджетов, ярлыков
+     * и уведомлений, которым важен актуальный результат сразу после изменения провайдера.
+     */
+    suspend fun loadConversationsSnapshot(): List<ConversationSummary> = observeConversations().first()
+
+    /**
+     * Принудительно перечитывает список у активных подписчиков. Нужен после выдачи
+     * разрешений: провайдер при этом не меняется и сам о перезагрузке не сообщит.
+     */
+    fun invalidateConversations() = Unit
 
     /** Помечает все сообщения диалога прочитанными. */
     suspend fun markRead(threadId: Long)

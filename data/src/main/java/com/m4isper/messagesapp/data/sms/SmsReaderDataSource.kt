@@ -34,7 +34,7 @@ data class RawConversation(
  */
 @Inject
 @SingleIn(AppScope::class)
-@Suppress("TooManyFunctions") // Чтение SMS/MMS: ветки, сообщения, непрочитанные и состояния прочтения.
+@Suppress("TooManyFunctions", "LargeClass") // Чтение SMS/MMS: ветки, сообщения, непрочитанные и короткая история.
 class SmsReaderDataSource(
     private val context: Context,
 ) {
@@ -120,6 +120,55 @@ class SmsReaderDataSource(
         return messages
             .sortedWith(compareBy<Message> { it.timestampMillis }.thenBy { it.stableKey })
             .map { message -> message.withLocalRead(localRead) }
+    }
+
+    /** Последние [limit] сообщений ветки по возрастанию времени: без чтения всей истории. */
+    fun loadRecentMessages(
+        threadId: Long,
+        limit: Int,
+        localRead: LocalReadState = LocalReadState(),
+    ): List<Message> {
+        if (limit <= 0) return emptyList()
+        val messages =
+            recentMessagesOf(SmsUris.SMS, threadId, limit, SMS_PROJECTION) { smsMessageOf(it) } +
+                recentMessagesOf(SmsUris.MMS, threadId, limit, MMS_PROJECTION) { mmsMessageOf(it) }
+        return messages
+            .sortedWith(compareBy<Message> { it.timestampMillis }.thenBy { it.stableKey })
+            .takeLast(limit)
+            .map { message -> message.withLocalRead(localRead) }
+    }
+
+    private fun recentMessagesOf(
+        table: Uri,
+        threadId: Long,
+        limit: Int,
+        projection: Array<String>,
+        mapRow: (Cursor) -> Message?,
+    ): List<Message> {
+        val result = mutableListOf<Message>()
+        val cursor =
+            try {
+                resolver.query(
+                    table,
+                    projection,
+                    "${SmsColumns.THREAD_ID} = ?",
+                    arrayOf(threadId.toString()),
+                    "${SmsColumns.DATE} DESC",
+                )
+            } catch (e: SecurityException) {
+                Log.w(TAG, "Recent messages are unavailable for $table", e)
+                null
+            } catch (e: IllegalArgumentException) {
+                Log.w(TAG, "Recent messages table is unavailable on this device", e)
+                null
+            }
+        cursor?.use { rows ->
+            while (result.size < limit && rows.moveToNext()) {
+                val message = mapRow(rows) ?: continue
+                result += message
+            }
+        }
+        return result
     }
 
     /** Прочитанность сообщений ветки в провайдере: ключ сообщения → флаг `read`. */
@@ -464,6 +513,28 @@ class SmsReaderDataSource(
         const val PART_CL = "cl"
         const val PART_FN = "fn"
         const val SMIL_TYPE = "application/smil"
+
+        val SMS_PROJECTION =
+            arrayOf(
+                SmsColumns.ID,
+                SmsColumns.THREAD_ID,
+                SmsColumns.ADDRESS,
+                SmsColumns.BODY,
+                SmsColumns.DATE,
+                SmsColumns.TYPE,
+                SmsColumns.READ,
+                SmsColumns.STATUS,
+                SmsColumns.SUB_ID,
+            )
+        val MMS_PROJECTION =
+            arrayOf(
+                SmsColumns.ID,
+                SmsColumns.THREAD_ID,
+                SmsColumns.DATE,
+                SmsColumns.MMS_MESSAGE_BOX,
+                SmsColumns.READ,
+                SmsColumns.MMS_SUBJECT,
+            )
     }
 }
 

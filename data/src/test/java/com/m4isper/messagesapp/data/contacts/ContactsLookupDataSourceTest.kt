@@ -1,6 +1,8 @@
 package com.m4isper.messagesapp.data.contacts
 
 import android.Manifest
+import android.os.Looper
+import android.provider.ContactsContract
 import com.m4isper.messagesapp.data.testing.FakeProvider
 import com.m4isper.messagesapp.data.testing.cursorOf
 import com.m4isper.messagesapp.data.testing.registerFakeProvider
@@ -67,12 +69,18 @@ class ContactsLookupDataSourceTest {
     }
 
     @Test
-    fun `unknown number stays the number and is not cached`() {
+    fun `unknown number stays the number and is cached until contacts change`() {
         shadowOf(application).grantPermissions(Manifest.permission.READ_CONTACTS)
         provider.onQuery = { cursorOf() }
 
         assertEquals(Participant(address = "+79990001122"), contacts.lookup("+79990001122"))
         assertEquals(Participant(address = "+79990001122"), contacts.lookup("+79990001122"))
+        assertEquals(1, provider.queries.size)
+
+        application.contentResolver.notifyChange(ContactsContract.Contacts.CONTENT_URI, null)
+        shadowOf(Looper.getMainLooper()).idle()
+
+        contacts.lookup("+79990001122")
         assertEquals(2, provider.queries.size)
     }
 

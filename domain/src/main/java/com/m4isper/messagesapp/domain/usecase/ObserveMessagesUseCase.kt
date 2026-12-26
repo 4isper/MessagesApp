@@ -8,4 +8,10 @@ class ObserveMessagesUseCase(
     private val repository: MessageRepository,
 ) {
     operator fun invoke(threadId: Long): Flow<List<Message>> = repository.observeMessages(threadId)
+
+    /** Последние [limit] сообщений ветки: короткая история для превью уведомления. */
+    suspend fun recent(
+        threadId: Long,
+        limit: Int,
+    ): List<Message> = repository.loadRecentMessages(threadId, limit)
 }

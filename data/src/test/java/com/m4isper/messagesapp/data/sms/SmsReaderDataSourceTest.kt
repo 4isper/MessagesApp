@@ -144,6 +144,27 @@ class SmsReaderDataSourceTest {
     }
 
     @Test
+    fun `recent messages take only the requested number of newest rows`() {
+        provider.onQuery = { call ->
+            if (call.uri.toString() == "content://sms") {
+                cursorOf(
+                    smsRow(3, SmsColumns.TYPE_INBOX, SmsColumns.STATUS_NONE, read = 1, subId = null),
+                    smsRow(2, SmsColumns.TYPE_INBOX, SmsColumns.STATUS_NONE, read = 1, subId = null),
+                    smsRow(1, SmsColumns.TYPE_INBOX, SmsColumns.STATUS_NONE, read = 1, subId = null),
+                )
+            } else {
+                null
+            }
+        }
+
+        val recent = reader.loadRecentMessages(7L, 2)
+
+        assertEquals(listOf(2L, 3L), recent.map { it.id })
+        val smsQuery = provider.queries.first { it.uri.toString() == "content://sms" }
+        assertEquals("date DESC", smsQuery.sortOrder)
+    }
+
+    @Test
     fun `messages overlay local read state`() {
         provider.onQuery = { call ->
             if (call.uri.toString() == "content://sms") {

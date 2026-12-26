@@ -1,6 +1,8 @@
 package com.m4isper.messagesapp.data.repository
 
 import android.content.Context
+import com.m4isper.messagesapp.data.common.PROVIDER_QUIET_MILLIS
+import com.m4isper.messagesapp.data.common.debounceProviderChanges
 import com.m4isper.messagesapp.data.common.observeUris
 import com.m4isper.messagesapp.data.contacts.ContactsLookupDataSource
 import com.m4isper.messagesapp.data.sms.LocalReadState
@@ -21,10 +23,17 @@ import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.ContributesBinding
 import dev.zacsweers.metro.Inject
 import dev.zacsweers.metro.SingleIn
+import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.MutableSharedFlow
+import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.combine
-import kotlinx.coroutines.flow.flowOn
+import kotlinx.coroutines.flow.conflate
+import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.flow.merge
+import kotlinx.coroutines.flow.shareIn
 import kotlinx.coroutines.withContext
 
 @Suppress("TooManyFunctions") // Репозиторий диалогов: список, чтение, поиск, экспорт, импорт и удаление.
@@ -41,12 +50,35 @@ class ConversationRepositoryImpl(
     private val contacts: ContactsLookupDataSource,
     private val localReadStore: LocalReadStore,
 ) : ConversationRepository {
-    override fun observeConversations(): Flow<List<ConversationSummary>> =
+    private val listScope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
+    private val invalidation = MutableSharedFlow<Unit>(extraBufferCapacity = 1)
+
+    /**
+     * Единый поток списка для всех экранов, виджетов и ярлыков: один запрос к провайдеру
+     * на изменение, последний снимок остаётся в replay-кэше для мгновенного возврата.
+     */
+    private val sharedConversations: Flow<List<ConversationSummary>> =
         combine(
-            context.contentResolver.observeUris(SmsUris.SMS, SmsUris.MMS, SmsUris.CONVERSATIONS),
+            merge(
+                context.contentResolver
+                    .observeUris(SmsUris.SMS, SmsUris.MMS, SmsUris.CONVERSATIONS)
+                    .debounceProviderChanges(PROVIDER_QUIET_MILLIS),
+                invalidation,
+            ),
             localReadStore.state,
-        ) { _, localRead -> loadConversations(localRead) }
-            .flowOn(Dispatchers.IO)
+        ) { _, localRead -> localRead }
+            .conflate()
+            .map { localRead -> loadConversations(localRead) }
+            .shareIn(listScope, SharingStarted.WhileSubscribed(STOP_TIMEOUT_MILLIS), replay = 1)
+
+    override fun observeConversations(): Flow<List<ConversationSummary>> = sharedConversations
+
+    override fun invalidateConversations() {
+        invalidation.tryEmit(Unit)
+    }
+
+    override suspend fun loadConversationsSnapshot(): List<ConversationSummary> =
+        withContext(Dispatchers.IO) { loadConversations(localReadStore.state.value) }
 
     override suspend fun markRead(threadId: Long) {
         withContext(Dispatchers.IO) {
@@ -150,5 +182,9 @@ class ConversationRepositoryImpl(
                 messageCount = row.messageCount,
             )
         }
+    }
+
+    private companion object {
+        const val STOP_TIMEOUT_MILLIS = 5_000L
     }
 }

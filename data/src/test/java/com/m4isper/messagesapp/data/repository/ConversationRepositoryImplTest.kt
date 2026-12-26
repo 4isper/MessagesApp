@@ -13,9 +13,17 @@ import com.m4isper.messagesapp.data.sms.SmsWriterDataSource
 import com.m4isper.messagesapp.data.testing.FakeProvider
 import com.m4isper.messagesapp.data.testing.cursorOf
 import com.m4isper.messagesapp.data.testing.registerFakeProvider
+import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.domain.model.Participant
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.async
+import kotlinx.coroutines.coroutineScope
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.filterNotNull
 import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.launch
 import kotlinx.coroutines.runBlocking
+import kotlinx.coroutines.withTimeout
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
@@ -118,6 +126,72 @@ class ConversationRepositoryImplTest {
             assertEquals(listOf(Participant(address = "+79990000013")), second.participants)
             assertEquals(1, second.unreadCount)
             assertEquals(1, second.messageCount)
+        }
+
+    @Test
+    fun `invalidate reloads shared list for active subscriber after permissions granted`() =
+        runBlocking {
+            // До выдачи разрешения провайдер отвечает SecurityException: кэшируется пустой список.
+            provider.onQuery = { throw SecurityException("no permission") }
+            val latest = MutableStateFlow<List<ConversationSummary>?>(null)
+            val collector =
+                launch(Dispatchers.Default) {
+                    repository.observeConversations().collect { list -> latest.value = list }
+                }
+            val empty = withTimeout(5_000) { latest.filterNotNull().first() }
+            assertEquals(emptyList<ConversationSummary>(), empty)
+
+            // Разрешение выдано: провайдер отвечает, но сам о изменениях не сообщает.
+            provider.onQuery = { call ->
+                when (call.uri.toString()) {
+                    "content://mms-sms/conversations?simple=true" ->
+                        cursorOf(
+                            mapOf(
+                                SmsColumns.ID to 1L,
+                                SmsColumns.DATE to 300L,
+                                SmsColumns.MESSAGE_COUNT to 2,
+                                SmsColumns.SNIPPET to "Свежее",
+                                SmsColumns.RECIPIENT_IDS to "10",
+                            ),
+                        )
+                    "content://mms-sms/canonical-addresses" ->
+                        cursorOf(mapOf(SmsColumns.CANONICAL_ID to 10L, SmsColumns.CANONICAL_ADDRESS to "+79990000010"))
+                    "content://sms", "content://mms" -> cursorOf()
+                    else -> null
+                }
+            }
+            repository.invalidateConversations()
+
+            val loaded =
+                withTimeout(5_000) {
+                    latest.filterNotNull().first { list -> list.isNotEmpty() }
+                }
+            assertEquals(listOf(1L), loaded.map { it.threadId })
+            collector.cancel()
+        }
+
+    @Test
+    fun `concurrent observers share a single conversation load`() =
+        runBlocking {
+            coroutineScope {
+                val first = async { repository.observeConversations().first() }
+                val second = async { repository.observeConversations().first() }
+                first.await()
+                second.await()
+            }
+
+            val loads = provider.queries.count { it.uri.toString() == "content://mms-sms/conversations?simple=true" }
+            assertEquals(1, loads)
+        }
+
+    @Test
+    fun `snapshot returns fresh list without subscribing to flow`() =
+        runBlocking {
+            val list = repository.loadConversationsSnapshot()
+
+            assertEquals(listOf(1L, 3L), list.map { it.threadId })
+            val loads = provider.queries.count { it.uri.toString() == "content://mms-sms/conversations?simple=true" }
+            assertEquals(1, loads)
         }
 
     @Test

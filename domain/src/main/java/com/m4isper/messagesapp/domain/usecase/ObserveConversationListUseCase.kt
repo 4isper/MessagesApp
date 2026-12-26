@@ -12,6 +12,7 @@ import com.m4isper.messagesapp.domain.repository.ConversationRepository
 import com.m4isper.messagesapp.domain.repository.SpamStore
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.flowOf
 
 private data class ListSections(
@@ -57,5 +58,29 @@ class ObserveConversationListUseCase(
                 customizations = custom,
             )
         }
+    }
+
+    /** Сбрасывает кэш списка у репозитория: например, после выдачи разрешений на SMS. */
+    fun refresh() = conversations.invalidateConversations()
+
+    /** Свежий снимок списка для виджетов, ярлыков и уведомлений сразу после изменения провайдера. */
+    suspend fun loadFresh(): ConversationList {
+        val sections =
+            ListSections(
+                conversations = conversations.loadConversationsSnapshot(),
+                archivedThreadIds = archiveStore.observeArchivedThreadIds().first(),
+                blockedAddresses = blockStore.observeBlockedAddresses().first(),
+                flags = flagsStore.observeFlags().first(),
+                spamAddresses = spamStore.observeSpamAddresses().first(),
+            )
+        val customizations = customizationStore?.observeCustomizations()?.first() ?: emptyMap()
+        return groupConversations(
+            conversations = sections.conversations,
+            archivedThreadIds = sections.archivedThreadIds,
+            blockedAddresses = sections.blockedAddresses,
+            flags = sections.flags,
+            spamAddresses = sections.spamAddresses,
+            customizations = customizations,
+        )
     }
 }

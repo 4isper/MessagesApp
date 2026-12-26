@@ -1,5 +1,6 @@
 package com.m4isper.messagesapp.data.repository
 
+import android.Manifest
 import com.m4isper.messagesapp.data.contacts.ContactsLookupDataSource
 import com.m4isper.messagesapp.data.mms.SharedPrefsMmsReportStore
 import com.m4isper.messagesapp.data.sms.LocalReadStore
@@ -23,6 +24,7 @@ import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.RuntimeEnvironment
+import org.robolectric.Shadows.shadowOf
 
 @RunWith(RobolectricTestRunner::class)
 class MessageRepositoryImplTest {
@@ -203,6 +205,54 @@ class MessageRepositoryImplTest {
             val messages = repository.observeMessages(5L).first()
 
             assertEquals(listOf(true, false), messages.map { it.isRead })
+        }
+
+    @Test
+    fun `recent messages request newest rows and keep only the limit`() =
+        runBlocking {
+            provider.onQuery = { call ->
+                when {
+                    call.uri.toString() == "content://sms" && call.sortOrder == "date DESC" ->
+                        cursorOf(
+                            smsRow(id = 3, type = SmsColumns.TYPE_INBOX, date = 300),
+                            smsRow(id = 2, type = SmsColumns.TYPE_INBOX, date = 200),
+                            smsRow(id = 1, type = SmsColumns.TYPE_INBOX, date = 100),
+                        )
+                    else -> null
+                }
+            }
+
+            val recent = repository.loadRecentMessages(5L, 2)
+
+            assertEquals(listOf("sms-2", "sms-3"), recent.map { it.stableKey })
+            val smsQuery = provider.queries.first { it.uri.toString() == "content://sms" }
+            assertEquals("date DESC", smsQuery.sortOrder)
+        }
+
+    @Test
+    fun `sender label is resolved once per unique address per load`() =
+        runBlocking {
+            val contactsProvider = registerFakeProvider("com.android.contacts")
+            shadowOf(context).grantPermissions(Manifest.permission.READ_CONTACTS)
+            contactsProvider.onQuery = {
+                cursorOf(mapOf("_id" to 7L, "display_name" to "Анна", "photo_uri" to null))
+            }
+            provider.onQuery = { call ->
+                if (call.uri.toString() == "content://sms") {
+                    cursorOf(
+                        smsRow(id = 1, type = SmsColumns.TYPE_INBOX, date = 100, read = 0),
+                        smsRow(id = 2, type = SmsColumns.TYPE_INBOX, date = 200, read = 0),
+                        smsRow(id = 3, type = SmsColumns.TYPE_INBOX, date = 300, read = 0),
+                    )
+                } else {
+                    null
+                }
+            }
+
+            val messages = repository.observeMessages(5L).first()
+
+            assertTrue(messages.all { it.senderLabel == "Анна" })
+            assertEquals(1, contactsProvider.queries.size)
         }
 
     @Test
