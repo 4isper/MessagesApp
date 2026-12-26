@@ -56,7 +56,7 @@ internal object WidgetConversations {
     /** Читает актуальный список из репозитория; ошибки чтения дают пустой список. */
     suspend fun load(context: Context): List<ConversationSummary> {
         val graph = (context.applicationContext as? MessagesApplication)?.appGraph
-        return runCatching { graph?.observeConversationList()?.first()?.active }
+        return runCatching { graph?.observeConversationList?.loadFresh()?.active }
             .getOrNull()
             .orEmpty()
     }

@@ -14,6 +14,7 @@ import com.m4isper.messagesapp.presentation.common.format.displayLabel
 import com.m4isper.messagesapp.presentation.incoming.IncomingSmsNotifier
 import com.m4isper.messagesapp.presentation.intent.ACTION_OPEN_CHAT
 import com.m4isper.messagesapp.presentation.settings.withAppLanguage
+import java.util.concurrent.atomic.AtomicReference
 
 /**
  * Ярлыки на долгом нажатии иконки и цели Direct Share: до трёх диалогов,
@@ -37,20 +38,27 @@ object ConversationShortcuts {
             ?.toLongOrNull()
             ?.takeIf { it > 0 }
 
+    private val lastSignature = AtomicReference<String?>(null)
+
     suspend fun update(
         context: Context,
         conversations: List<ConversationSummary>,
         enabled: Boolean = true,
     ) {
         val app = context.applicationContext.withAppLanguage()
-        val shortcuts =
-            if (enabled) {
-                selectShortcutConversations(conversations, MAX_SHORTCUTS)
-                    .map { conversation -> shortcutOf(app, conversation) }
+        val selected = if (enabled) selectShortcutConversations(conversations, MAX_SHORTCUTS) else emptyList()
+        // Список меняется на каждое сообщение, а ярлыки — только когда меняется их состав/подпись.
+        val signature =
+            if (!enabled) {
+                "locked"
             } else {
-                // Замок включён: динамические ярлыки с именами и превью не светим.
-                emptyList()
+                selected.joinToString("|") { conversation ->
+                    val primary = conversation.primary
+                    "${conversation.threadId}:${conversation.title}:${primary?.address}:${primary?.contactId}"
+                }
             }
+        if (lastSignature.getAndSet(signature) == signature) return
+        val shortcuts = if (enabled) selected.map { conversation -> shortcutOf(app, conversation) } else emptyList()
         ShortcutManagerCompat.setDynamicShortcuts(app, shortcuts)
     }
 

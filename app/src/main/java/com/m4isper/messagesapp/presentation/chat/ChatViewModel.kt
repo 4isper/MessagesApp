@@ -79,9 +79,11 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.catch
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.flatMapLatest
 import kotlinx.coroutines.flow.flowOf
 import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.flow.onEach
 import kotlinx.coroutines.flow.onStart
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
@@ -671,47 +673,48 @@ class ChatViewModel(
             currentTarget = { target.value },
         )
 
-    private val messages: Flow<Loadable<List<Message>>> =
+    /**
+     * Единственный поток сообщений открытого чата: побочные эффекты (ошибки отправки,
+     * отметка о прочтении) идут здесь же, а не в отдельном коллекторе. Пока экран чата
+     * не подписан, поток не держит загрузки в фоне.
+     */
+    private val messageContent: StateFlow<Loadable<List<Message>>> =
         combine(target, refreshTrigger) { current, _ -> current?.threadId }
             .distinctUntilChanged()
-            .flatMapLatest { threadId ->
-                if (threadId == null) {
-                    flowOf(Loadable.Empty)
-                } else {
-                    observeMessages(threadId)
-                        .map<List<Message>, Loadable<List<Message>>> {
-                            if (it.isEmpty()) Loadable.Empty else Loadable.Content(it)
-                        }.onStart { emit(Loadable.Loading) }
-                        .catch { emit(Loadable.Error(it)) }
-                }
+            .flatMapLatest { threadId -> messagesOf(threadId) }
+            .onEach(::onMessageContent)
+            .stateIn(viewModelScope, SharingStarted.WhileSubscribed(STOP_TIMEOUT_MILLIS), Loadable.Loading)
+
+    private fun messagesOf(threadId: Long?): Flow<Loadable<List<Message>>> =
+        if (threadId == null) {
+            flowOf(Loadable.Empty)
+        } else {
+            observeMessages(threadId)
+                .map<List<Message>, Loadable<List<Message>>> {
+                    if (it.isEmpty()) Loadable.Empty else Loadable.Content(it)
+                }.onStart { emit(Loadable.Loading) }
+                .catch { emit(Loadable.Error(it)) }
+        }
+
+    private fun onMessageContent(content: Loadable<List<Message>>) {
+        when (content) {
+            is Loadable.Content -> {
+                failureTracker.track(content.data) { message -> event.value = ChatEvent.Failed(message) }
+                unread.onMessages(target.value?.threadId, content.data, readTracker::markReadOnOpen)
             }
+            Loadable.Empty ->
+                unread.onMessages(
+                    target.value?.threadId,
+                    emptyList(),
+                    readTracker::markReadOnOpen,
+                )
+            else -> Unit
+        }
+    }
 
     private val failureTracker = ChatFailureTracker()
 
     init {
-        viewModelScope.launch {
-            messages.collect { content ->
-                when (content) {
-                    is Loadable.Content -> {
-                        failureTracker.track(content.data) { message -> event.value = ChatEvent.Failed(message) }
-                        unread.onMessages(target.value?.threadId, content.data, readTracker::markReadOnOpen)
-                    }
-                    Loadable.Empty ->
-                        unread.onMessages(
-                            target.value?.threadId,
-                            emptyList(),
-                            readTracker::markReadOnOpen,
-                        )
-                    else -> Unit
-                }
-            }
-        }
-        viewModelScope.launch {
-            observeConversationList()
-                .map { list -> list.active }
-                .catch { emit(emptyList()) }
-                .collect { active -> forwardTargets.value = active }
-        }
         viewModelScope.launch {
             observeTemplates()
                 .catch { emit(emptyList()) }
@@ -721,6 +724,15 @@ class ChatViewModel(
             observeScheduled()
                 .catch { emit(emptyList()) }
                 .collect { list -> scheduled.value = list }
+        }
+    }
+
+    /** Подгружает список диалогов для листа «Переслать» по требованию, а не постоянно. */
+    fun loadForwardTargets() {
+        viewModelScope.launch {
+            forwardTargets.value =
+                runCatching { observeConversationList().first().active }
+                    .getOrDefault(emptyList())
         }
     }
 
@@ -744,7 +756,7 @@ class ChatViewModel(
     private val conversationState: Flow<ChatUiState> =
         combine(
             target,
-            messages,
+            messageContent,
             composerState,
             isSending,
             event,

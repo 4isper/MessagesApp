@@ -161,7 +161,7 @@ class SmsDeliverReceiver : BroadcastReceiver() {
         application: MessagesApplication,
         sms: SavedIncomingSms,
     ): List<Message> =
-        runCatching { application.appGraph.observeMessages(sms.threadId).first() }
+        runCatching { application.appGraph.observeMessages.recent(sms.threadId, NOTIFICATION_HISTORY_LIMIT) }
             .getOrElse { error ->
                 Log.w(TAG, "Falling back to a single-message notification", error)
                 listOf(
@@ -182,5 +182,6 @@ class SmsDeliverReceiver : BroadcastReceiver() {
         const val TAG = "SmsDeliverReceiver"
         const val EXTRA_SUBSCRIPTION = "subscription"
         const val MILLIS_PER_MINUTE = 60_000L
+        const val NOTIFICATION_HISTORY_LIMIT = 8
     }
 }

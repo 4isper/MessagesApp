@@ -839,6 +839,7 @@ fun ChatScreen(
     }
 
     forwardText?.let { text ->
+        LaunchedEffect(text) { viewModel.loadForwardTargets() }
         ForwardSheet(
             targets = uiState.forwardTargets,
             onPick = { target ->

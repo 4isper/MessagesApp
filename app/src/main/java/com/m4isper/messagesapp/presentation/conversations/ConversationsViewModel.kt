@@ -63,6 +63,7 @@ import kotlinx.coroutines.flow.onStart
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 import java.util.UUID
+import java.util.concurrent.atomic.AtomicBoolean
 
 sealed interface ConversationsEvent {
     data class Deleted(
@@ -169,11 +170,18 @@ class ConversationsViewModel(
             onFailure = { event.value = ConversationsEvent.DeleteFailed },
         )
 
+    private val loadedOnce = AtomicBoolean(false)
+
     private val conversations: Flow<Loadable<ConversationList>> =
         refreshTrigger.flatMapLatest {
             observeConversationList()
-                .map<ConversationList, Loadable<ConversationList>> { Loadable.Content(it) }
-                .onStart { emit(Loadable.Loading) }
+                .map<ConversationList, Loadable<ConversationList>> { list ->
+                    loadedOnce.set(true)
+                    Loadable.Content(list)
+                }
+                // Skeleton нужен только на первой загрузке; при возврате на экран
+                // показываем прошлый список и обновляем его в фоне.
+                .onStart { if (!loadedOnce.get()) emit(Loadable.Loading) }
                 .catch { emit(Loadable.Error(it)) }
         }
 
@@ -420,6 +428,7 @@ class ConversationsViewModel(
     /** Перечитывает список: после выдачи разрешений или возврата из настроек. */
     fun refresh() {
         refreshTrigger.value += 1
+        observeConversationList.refresh()
     }
 
     /** Ставит диалог в очередь удаления: снекбар с «Отменить» открывает окно отмены. */

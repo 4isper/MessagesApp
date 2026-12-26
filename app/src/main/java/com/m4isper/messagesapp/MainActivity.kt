@@ -30,8 +30,10 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.semantics.clearAndSetSemantics
+import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.lifecycleScope
+import androidx.lifecycle.repeatOnLifecycle
 import com.m4isper.messagesapp.di.AppGraph
 import com.m4isper.messagesapp.domain.model.AppSecurity
 import com.m4isper.messagesapp.domain.model.AppSettings
@@ -67,6 +69,7 @@ import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 
 class MainActivity : ComponentActivity() {
     private var requestCounter = 0L
@@ -241,16 +244,22 @@ class MainActivity : ComponentActivity() {
     private fun syncWidgetsAndShortcuts() {
         val graph = (applicationContext as? MessagesApplication)?.appGraph ?: return
         lifecycleScope.launch {
-            combine(
-                graph.observeConversationList(),
-                graph.observeSecurity(),
-            ) { list, security -> list.active to security.appLockEnabled }
-                .distinctUntilChanged()
-                .collect { (active, locked) ->
-                    WidgetConversations.publish(applicationContext, active, locked)
-                    ConversationShortcuts.update(applicationContext, active, enabled = !locked)
-                    MessagesWidgetProvider.refresh(applicationContext)
-                }
+            // В фоне не держим наблюдатель за провайдером: виджет обновляют приёмники
+            // и JobScheduler, а при возврате в приложение список догоняет сам.
+            repeatOnLifecycle(Lifecycle.State.STARTED) {
+                combine(
+                    graph.observeConversationList(),
+                    graph.observeSecurity(),
+                ) { list, security -> list.active to security.appLockEnabled }
+                    .distinctUntilChanged()
+                    .collect { (active, locked) ->
+                        withContext(Dispatchers.Default) {
+                            WidgetConversations.publish(applicationContext, active, locked)
+                            ConversationShortcuts.update(applicationContext, active, enabled = !locked)
+                            MessagesWidgetProvider.refresh(applicationContext)
+                        }
+                    }
+            }
         }
     }
 

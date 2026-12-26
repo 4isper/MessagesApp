@@ -56,8 +56,8 @@ internal fun WidgetConfigScreen(
                         emptyList()
                     } else {
                         graph
-                            ?.observeConversationList()
-                            ?.first()
+                            ?.observeConversationList
+                            ?.loadFresh()
                             ?.active
                             .orEmpty()
                     }
