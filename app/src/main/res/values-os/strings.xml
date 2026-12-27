@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Ног хъусынгæнинаг</string>
     <string name="shortcut_archive">Архив</string>
     <string name="shortcut_chat_long">Ныхас кæнын %1$s-имæ</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Юникод %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d баззад</string>
+    <string name="chat_sms_counter_unicode">Юникод %1$d · %2$d баззад</string>
     <string name="chat_sms_counter_a11y">Фыстæджы хай %1$d, баззад %2$d нысаны</string>
     <string name="settings_import_title">Импорт ныхæстæ</string>
     <string name="settings_import_summary">Сног кæнын хъусынгæнинæгтæ JSON экспортæй кæнæ SMS-ы резервон æмæ сног кæныны файлæй</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Ногæй бафæлварут биометрион æрбайгом кæнын</string>
     <string name="mms_vcard_label">Контакт</string>
     <string name="mms_vcard_open_failed">Контакт байгом кæнын нæ бантыст</string>
+    <string name="chat_add_action">Æмхасæн кæнын</string>
+    <string name="chat_add_section_attach">Бакæнын</string>
+    <string name="chat_add_section_message">Уац</string>
+    <string name="chat_mms_counter">MMS · %1$s %2$s-æй</string>
+    <string name="chat_sim_badge_a11y">Арвит: %1$s</string>
+    <string name="chat_subject_hide">Темæ æмбæхсын</string>
+    <string name="chat_subject_chip">Темæ: %1$s</string>
+    <string name="chat_attach_remove_named">%1$s аиуварс кæнын</string>
+    <string name="scheduled_cancel_at">Æрæхгæнут нысангонд хъусынгæнинаг %1$s-æн</string>
+    <string name="chat_record_action">Хъæлæсон хъусынгæнинаг ныффыссын</string>
+    <string name="chat_recording_failed">Хъæлæсон хъусынгæнинаг ныффыссын нæ бантыст</string>
+    <string name="chat_voice_chip">Хъæлæсон хъусынгæнинаг · %1$s</string>
+    <string name="chat_attach_loading">Æфтауын...</string>
+    <string name="scheduled_canceled">Пълангонд хъусынгæнинаг æрцыд æрæхгæд</string>
 </resources>

@@ -5,6 +5,7 @@ import com.m4isper.messagesapp.domain.repository.SimChoiceStore
 import com.m4isper.messagesapp.domain.repository.SimRepository
 import com.m4isper.messagesapp.domain.usecase.LoadSimChoiceUseCase
 import com.m4isper.messagesapp.domain.usecase.LoadSimsUseCase
+import com.m4isper.messagesapp.domain.usecase.LoadSystemDefaultSimUseCase
 import com.m4isper.messagesapp.domain.usecase.SaveSimChoiceUseCase
 import com.m4isper.messagesapp.domain.usecase.SetSimNotificationUseCase
 import dev.zacsweers.metro.Provides
@@ -14,6 +15,10 @@ import dev.zacsweers.metro.Provides
 interface SimUseCaseProviders {
     @Provides
     fun provideLoadSimsUseCase(repository: SimRepository): LoadSimsUseCase = LoadSimsUseCase(repository)
+
+    @Provides
+    fun provideLoadSystemDefaultSimUseCase(repository: SimRepository): LoadSystemDefaultSimUseCase =
+        LoadSystemDefaultSimUseCase(repository)
 
     @Provides
     fun provideLoadSimChoiceUseCase(store: SimChoiceStore): LoadSimChoiceUseCase = LoadSimChoiceUseCase(store)

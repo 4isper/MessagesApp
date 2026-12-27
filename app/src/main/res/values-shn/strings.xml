@@ -255,7 +255,7 @@
     <string name="shortcut_archive">တီႈၵႂၢၼ်းမၢႆမီႈ</string>
     <string name="shortcut_chat_long">ဢုပ်ႇၵၼ်ၸွမ်း %1$s</string>
     <string name="chat_sms_counter">သူင်ႇလိၵ်ႈ %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">ယူႇၼီႇၶူတ်ႉ %1$d · %2$d</string>
+    <string name="chat_sms_counter_unicode">ယူႇၼီႇၶူတ်ႉ %1$d · %2$d ၵိုတ်းဝႆႉ</string>
     <string name="chat_sms_counter_a11y">တွၼ်ႈၶေႃႈၵႂၢမ်း %1$d, တူဝ်လိၵ်ႈ %2$d ဢၼ်ၵိုတ်းဝႆႉ</string>
     <string name="settings_import_title">ဢဝ်ၶဝ်ႈဢုပ်ႇၵၼ်</string>
     <string name="settings_import_summary">ၶိုၼ်းဢဝ်ၶေႃႈၵႂၢမ်း ဢၼ်လုၵ်ႉတီႈ JSON ဢၼ်သူင်ႇဢွၵ်ႇ ဢမ်ႇၼၼ် ၾၢႆႇ SMS ဢၼ်ၵမ်ႉထႅမ်လႄႈ ၶိုၼ်းဢဝ်</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">ၶိုၼ်းၸၢမ်းတူၺ်း လွင်ႈပိုတ်ႇၽုၺ်ႇ ပၢႆးၸႂ်</string>
     <string name="mms_vcard_label">ႁဵင်းၵပ်းသိုပ်ႇ</string>
     <string name="mms_vcard_open_failed">ဢမ်ႇၸၢင်ႈၽုၺ်ႇၵပ်းသိုပ်ႇလႆႈ</string>
+    <string name="chat_add_action">လေႃး</string>
+    <string name="chat_add_section_attach">သႂ်ႇၸွမ်း</string>
+    <string name="chat_add_section_message">လိၵ်ႈပွတ်း</string>
+    <string name="chat_mms_counter">MMS · %1$s ၶွင် %2$s</string>
+    <string name="chat_sim_badge_a11y">သူင်ႇမႃးတီႈ: %1$s</string>
+    <string name="chat_subject_hide">လပ်ႉႁူဝ်ၶေႃႈ</string>
+    <string name="chat_subject_chip">ႁူဝ်ၶေႃႈ: %1$s</string>
+    <string name="chat_attach_remove_named">ဢဝ်ဢွၵ်ႇ %1$s</string>
+    <string name="scheduled_cancel_at">ယႃႉပႅတ်ႈ ၶေႃႈၵႂၢမ်း ဢၼ်ၶပ်ႉၶိုင်ဝႆႉ တွၼ်ႈတႃႇ %1$s</string>
+    <string name="chat_record_action">ဢတ်းသဵင်ၶေႃႈၵႂၢမ်း</string>
+    <string name="chat_recording_failed">ဢမ်ႇၸၢင်ႈမၢႆဝႆႉၶေႃႈၵႂၢမ်းသဵင်</string>
+    <string name="chat_voice_chip">ၶေႃႈၵႂၢမ်းသဵင် · %1$s</string>
+    <string name="chat_attach_loading">ၽိူမ်ႉထႅမ်...</string>
+    <string name="scheduled_canceled">ၶေႃႈၵႂၢမ်းဢၼ်လႆႈၶပ်ႉၶိုင်ဝႆႉၼၼ်ႉ လႆႈယႃႉပႅတ်ႈ</string>
 </resources>

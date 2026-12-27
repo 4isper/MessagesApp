@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Mezu berria</string>
     <string name="shortcut_archive">Artxiboa</string>
     <string name="shortcut_chat_long">Txateatu %1$s-rekin</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">%1$d SMSa · %2$d geratzen da</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d geratzen da</string>
     <string name="chat_sms_counter_a11y">%1$d mezuaren zatia, %2$d karaktere geratzen dira</string>
     <string name="settings_import_title">Inportatu elkarrizketak</string>
     <string name="settings_import_summary">Leheneratu JSON esportazio edo SMSen babeskopia eta leheneratu fitxategi batetik mezuak</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Saiatu berriro desblokeatu biometrikoa</string>
     <string name="mms_vcard_label">Kontaktua</string>
     <string name="mms_vcard_open_failed">Ezin izan da kontaktua ireki</string>
+    <string name="chat_add_action">Gehitu</string>
+    <string name="chat_add_section_attach">Erantsi</string>
+    <string name="chat_add_section_message">Mezua</string>
+    <string name="chat_mms_counter">MMS · %1$s/%2$s</string>
+    <string name="chat_sim_badge_a11y">Bidali hemendik: %1$s</string>
+    <string name="chat_subject_hide">Ezkutatu gaia</string>
+    <string name="chat_subject_chip">Gaia: %1$s</string>
+    <string name="chat_attach_remove_named">Kendu %1$s</string>
+    <string name="scheduled_cancel_at">Utzi %1$s-ren programatutako mezua</string>
+    <string name="chat_record_action">Grabatu ahots-mezua</string>
+    <string name="chat_recording_failed">Ezin izan da ahots-mezua grabatu</string>
+    <string name="chat_voice_chip">Ahots-mezua · %1$s</string>
+    <string name="chat_attach_loading">Gehitzen…</string>
+    <string name="scheduled_canceled">Programatutako mezua bertan behera utzi da</string>
 </resources>

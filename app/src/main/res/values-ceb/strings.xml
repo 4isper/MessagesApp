@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Bag-ong mensahe</string>
     <string name="shortcut_archive">Archive</string>
     <string name="shortcut_chat_long">Pakig-chat sa %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d ang nahabilin</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d ang nahabilin</string>
     <string name="chat_sms_counter_a11y">Bahin sa mensahe %1$d, %2$d nga mga karakter ang nahabilin</string>
     <string name="settings_import_title">Import nga mga panag-istoryahanay</string>
     <string name="settings_import_summary">Iuli ang mga mensahe gikan sa JSON export o SMS Backup &amp; Restore file</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Sulayi pag-usab ang biometric unlock</string>
     <string name="mms_vcard_label">Kontaka</string>
     <string name="mms_vcard_open_failed">Dili maablihan ang kontak</string>
+    <string name="chat_add_action">Idugang</string>
+    <string name="chat_add_section_attach">Ilakip</string>
+    <string name="chat_add_section_message">Mensahe</string>
+    <string name="chat_mms_counter">MMS · %1$s sa %2$s</string>
+    <string name="chat_sim_badge_a11y">Ipadala gikan sa: %1$s</string>
+    <string name="chat_subject_hide">Tagoa ang hilisgutan</string>
+    <string name="chat_subject_chip">Hilisgutan: %1$s</string>
+    <string name="chat_attach_remove_named">Kuhaa ang %1$s</string>
+    <string name="scheduled_cancel_at">Ikansela ang nakaeskedyul nga mensahe para sa %1$s</string>
+    <string name="chat_record_action">Pagrekord sa mensahe sa tingog</string>
+    <string name="chat_recording_failed">Dili marekord ang mensahe sa tingog</string>
+    <string name="chat_voice_chip">Mensahe sa tingog · %1$s</string>
+    <string name="chat_attach_loading">Gidugang…</string>
+    <string name="scheduled_canceled">Gikansela ang naka-iskedyul nga mensahe</string>
 </resources>

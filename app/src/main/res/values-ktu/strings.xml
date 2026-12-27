@@ -255,7 +255,7 @@
     <string name="shortcut_archive">Bima ya ntama</string>
     <string name="shortcut_chat_long">Solula ti %1$s</string>
     <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d me bikala</string>
     <string name="chat_sms_counter_a11y">Kitini ya nsangu %1$d, bisono %2$d me bikala</string>
     <string name="settings_import_title">Kukotisa masolo</string>
     <string name="settings_import_summary">Vutula bansangu ya me katuka na JSON to na fichier ya SMS ya Sauvegarde &amp; Vutula .</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Meka diaka kukangula biométrique</string>
     <string name="mms_vcard_label">Contact</string>
     <string name="mms_vcard_open_failed">Lendaka ve kukangula contact</string>
+    <string name="chat_add_action">Kuyika</string>
+    <string name="chat_add_section_attach">Kukangisa</string>
+    <string name="chat_add_section_message">Nsangu</string>
+    <string name="chat_mms_counter">MMS · %1$s of %2$s</string>
+    <string name="chat_sim_badge_a11y">Tinda katuka na: %1$s</string>
+    <string name="chat_subject_hide">Bumba ntu-dyambu</string>
+    <string name="chat_subject_chip">Ntu-dyambu: %1$s</string>
+    <string name="chat_attach_remove_named">Katula %1$s</string>
+    <string name="scheduled_cancel_at">Katula nsangu ya bo me yidika sambu na %1$s</string>
+    <string name="chat_record_action">Kukanga nsangu ya ndinga</string>
+    <string name="chat_recording_failed">Bo lendaka kukanga ve nsangu ya ndinga</string>
+    <string name="chat_voice_chip">Nsangu ya ndinga · %1$s</string>
+    <string name="chat_attach_loading">Kuyika...</string>
+    <string name="scheduled_canceled">Bo me katula nsangu yina bo me yidika</string>
 </resources>

@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">नया सन्देश</string>
     <string name="shortcut_archive">पुरालेख</string>
     <string name="shortcut_chat_long">%1$s के साथ चैट करें</string>
-    <string name="chat_sms_counter">एसएमएस %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">यूनिकोड %1$d · %2$d</string>
+    <string name="chat_sms_counter">एसएमएस %1$d · %2$d शेष</string>
+    <string name="chat_sms_counter_unicode">यूनिकोड %1$d · %2$d बाएँ</string>
     <string name="chat_sms_counter_a11y">संदेश भाग %1$d, %2$d अक्षर शेष</string>
     <string name="settings_import_title">वार्तालाप आयात करें</string>
     <string name="settings_import_summary">JSON निर्यात या SMS बैकअप और पुनर्स्थापना फ़ाइल से संदेशों को पुनर्स्थापित करें</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">बायोमेट्रिक अनलॉक का पुनः प्रयास करें</string>
     <string name="mms_vcard_label">संपर्क</string>
     <string name="mms_vcard_open_failed">संपर्क नहीं खुल सका</string>
+    <string name="chat_add_action">जोड़ना</string>
+    <string name="chat_add_section_attach">संलग्न करना</string>
+    <string name="chat_add_section_message">संदेश</string>
+    <string name="chat_mms_counter">एमएमएस · %1$s में से %2$s</string>
+    <string name="chat_sim_badge_a11y">यहां से भेजें: %1$s</string>
+    <string name="chat_subject_hide">विषय छिपाएँ</string>
+    <string name="chat_subject_chip">विषय: %1$s</string>
+    <string name="chat_attach_remove_named">%1$s हटाएँ</string>
+    <string name="scheduled_cancel_at">%1$s के लिए शेड्यूल किया गया संदेश रद्द करें</string>
+    <string name="chat_record_action">ध्वनि संदेश रिकॉर्ड करें</string>
+    <string name="chat_recording_failed">ध्वनि संदेश रिकॉर्ड नहीं किया जा सका</string>
+    <string name="chat_voice_chip">ध्वनि संदेश · %1$s</string>
+    <string name="chat_attach_loading">जोड़ा जा रहा है...</string>
+    <string name="scheduled_canceled">शेड्यूल किया गया संदेश रद्द कर दिया गया</string>
 </resources>

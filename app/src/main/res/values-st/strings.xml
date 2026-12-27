@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Molaetsa o mocha</string>
     <string name="shortcut_archive">Boloka</string>
     <string name="shortcut_chat_long">Buisana le %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d e setseng</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d e setseng</string>
     <string name="chat_sms_counter_a11y">Karolo ea molaetsa %1$d, %2$d litlhaku tse setseng</string>
     <string name="settings_import_title">Kenya lipuisano</string>
     <string name="settings_import_summary">Khutlisetsa melaetsa ho tsoa ho JSON kapa ho Backup ea SMS &amp; Khutlisa faele</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Leka hape ho notlolla biometric</string>
     <string name="mms_vcard_label">Ikopanye</string>
     <string name="mms_vcard_open_failed">Ha e khone ho bula lebitso</string>
+    <string name="chat_add_action">Eketsa</string>
+    <string name="chat_add_section_attach">Hokela</string>
+    <string name="chat_add_section_message">Molaetsa</string>
+    <string name="chat_mms_counter">MMS · %1$s ya %2$s</string>
+    <string name="chat_sim_badge_a11y">Romella ho tsoa ho: %1$s</string>
+    <string name="chat_subject_hide">Pata taba</string>
+    <string name="chat_subject_chip">Sehlooho: %1$s</string>
+    <string name="chat_attach_remove_named">Tlosa %1$s</string>
+    <string name="scheduled_cancel_at">Hlakola molaetsa o hlophisitsoeng bakeng sa %1$s</string>
+    <string name="chat_record_action">Rekota molaetsa oa lentsoe</string>
+    <string name="chat_recording_failed">Ha e khone ho hatisa molaetsa oa lentsoe</string>
+    <string name="chat_voice_chip">Molaetsa oa lentsoe · %1$s</string>
+    <string name="chat_attach_loading">Ea eketsa...</string>
+    <string name="scheduled_canceled">Molaetsa o reriloeng o hlakotsoe</string>
 </resources>

@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Nouvo mesaz</string>
     <string name="shortcut_archive">Arsiv</string>
     <string name="shortcut_chat_long">Chat avek %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d finn reste</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d gos</string>
     <string name="chat_sms_counter_a11y">Parti mesaz %1$d, %2$d karakter ki reste</string>
     <string name="settings_import_title">Inport bann konversasion</string>
     <string name="settings_import_summary">Restor bann mesaz depi enn exportasion JSON ou enn fisie SMS Backup &amp; Restore</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Resey debloke biometrik</string>
     <string name="mms_vcard_label">Kontak</string>
     <string name="mms_vcard_open_failed">Pa finn kapav ouver kontak</string>
+    <string name="chat_add_action">Azoute</string>
+    <string name="chat_add_section_attach">Atase</string>
+    <string name="chat_add_section_message">Mesaz</string>
+    <string name="chat_mms_counter">MMS · %1$s de %2$s</string>
+    <string name="chat_sim_badge_a11y">Avoy depi: %1$s</string>
+    <string name="chat_subject_hide">Kasiet size</string>
+    <string name="chat_subject_chip">Size: %1$s</string>
+    <string name="chat_attach_remove_named">Retir %1$s</string>
+    <string name="scheduled_cancel_at">Anile mesaz ki finn programe pou %1$s</string>
+    <string name="chat_record_action">Anrezistre mesaz vokal</string>
+    <string name="chat_recording_failed">Pa finn kapav anrezistre mesaz vokal-la</string>
+    <string name="chat_voice_chip">Mesaz vokal · %1$s</string>
+    <string name="chat_attach_loading">Pe azoute...</string>
+    <string name="scheduled_canceled">Mesaz ki finn programe finn anile</string>
 </resources>

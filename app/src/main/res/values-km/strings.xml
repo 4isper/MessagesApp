@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">សារថ្មី។</string>
     <string name="shortcut_archive">បណ្ណសារ</string>
     <string name="shortcut_chat_long">ជជែកជាមួយ %1$s</string>
-    <string name="chat_sms_counter">សារ SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">យូនីកូដ %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · នៅសល់ %2$d</string>
+    <string name="chat_sms_counter_unicode">យូនីកូដ %1$d · នៅសល់ %2$d</string>
     <string name="chat_sms_counter_a11y">សារផ្នែក %1$d នៅសល់តួអក្សរ %2$d</string>
     <string name="settings_import_title">នាំចូលការសន្ទនា</string>
     <string name="settings_import_summary">ស្តារសារពីការនាំចេញ JSON ឬការបម្រុងទុកសារ SMS និងឯកសារស្តារឡើងវិញ</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">ព្យាយាមដោះសោជីវមាត្រម្តងទៀត</string>
     <string name="mms_vcard_label">ទំនាក់ទំនង</string>
     <string name="mms_vcard_open_failed">មិនអាចបើកទំនាក់ទំនងបានទេ។</string>
+    <string name="chat_add_action">បន្ថែម</string>
+    <string name="chat_add_section_attach">ភ្ជាប់</string>
+    <string name="chat_add_section_message">សារ</string>
+    <string name="chat_mms_counter">MMS · %1$s នៃ %2$s</string>
+    <string name="chat_sim_badge_a11y">ផ្ញើពី៖ %1$s</string>
+    <string name="chat_subject_hide">លាក់ប្រធានបទ</string>
+    <string name="chat_subject_chip">ប្រធានបទ៖ %1$s</string>
+    <string name="chat_attach_remove_named">យក %1$s ចេញ</string>
+    <string name="scheduled_cancel_at">បោះបង់សារដែលបានកំណត់ពេលសម្រាប់ %1$s</string>
+    <string name="chat_record_action">កត់ត្រាសារជាសំឡេង</string>
+    <string name="chat_recording_failed">មិនអាចថតសារជាសំឡេងបានទេ។</string>
+    <string name="chat_voice_chip">សារជាសំឡេង · %1$s</string>
+    <string name="chat_attach_loading">កំពុង​បន្ថែម...</string>
+    <string name="scheduled_canceled">សារដែលបានកំណត់ពេលត្រូវបានលុបចោល</string>
 </resources>

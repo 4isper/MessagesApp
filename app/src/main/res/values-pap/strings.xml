@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Mensahe nobo</string>
     <string name="shortcut_archive">Archivo</string>
     <string name="shortcut_chat_long">Chat ku %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d a keda</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d left</string>
     <string name="chat_sms_counter_a11y">Parti di mensahe %1$d, %2$d karakter restante</string>
     <string name="settings_import_title">Kombersashonnan di importashon</string>
     <string name="settings_import_summary">Restorá mensahenan for di un eksportashon di JSON òf un archivo di Backup i Restorá SMS</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Purba desblokeo biométriko di nobo</string>
     <string name="mms_vcard_label">Kontakto</string>
     <string name="mms_vcard_open_failed">No por a habri kontakto</string>
+    <string name="chat_add_action">Agregá</string>
+    <string name="chat_add_section_attach">Athuntá</string>
+    <string name="chat_add_section_message">Mensahe</string>
+    <string name="chat_mms_counter">MMS · %1$s di %2$s</string>
+    <string name="chat_sim_badge_a11y">Manda for di: %1$s</string>
+    <string name="chat_subject_hide">Skonde tema</string>
+    <string name="chat_subject_chip">Tema: %1$s</string>
+    <string name="chat_attach_remove_named">Kita %1$s</string>
+    <string name="scheduled_cancel_at">Kanselá mensahe programá pa %1$s</string>
+    <string name="chat_record_action">Graba mensahe di bos</string>
+    <string name="chat_recording_failed">No por a graba e mensahe di bos</string>
+    <string name="chat_voice_chip">Mensahe di bos · %1$s</string>
+    <string name="chat_attach_loading">Agregando…</string>
+    <string name="scheduled_canceled">Mensahe programá kanselá</string>
 </resources>

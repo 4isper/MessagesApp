@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Mensajen foun</string>
     <string name="shortcut_archive">Arkivu</string>
     <string name="shortcut_chat_long">Chat ho %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d left</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d left</string>
     <string name="chat_sms_counter_a11y">Parte mensajen %1$d, %2$d karakter restu</string>
     <string name="settings_import_title">Importa konversa sira</string>
     <string name="settings_import_summary">Restaura mensajen sira husi esportasaun JSON ka arkivu SMS Backup &amp; Restore</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Koko fali loke biométriku</string>
     <string name="mms_vcard_label">Kontaktu</string>
     <string name="mms_vcard_open_failed">Labele loke kontaktu</string>
+    <string name="chat_add_action">Aumenta</string>
+    <string name="chat_add_section_attach">Aneksa</string>
+    <string name="chat_add_section_message">Mensajen</string>
+    <string name="chat_mms_counter">MMS · %1$s husi %2$s</string>
+    <string name="chat_sim_badge_a11y">Haruka husi: %1$s</string>
+    <string name="chat_subject_hide">Subar asuntu</string>
+    <string name="chat_subject_chip">Asuntu: %1$s</string>
+    <string name="chat_attach_remove_named">Hasai %1$s</string>
+    <string name="scheduled_cancel_at">Kansela mensajen ne\'ebé ajenda ona ba %1$s</string>
+    <string name="chat_record_action">Grava mensajen lian nian</string>
+    <string name="chat_recording_failed">La konsege grava mensajen lian nian</string>
+    <string name="chat_voice_chip">Mensajen lian nian · %1$s</string>
+    <string name="chat_attach_loading">Hatama...</string>
+    <string name="scheduled_canceled">Mensajen ne\'ebé ajenda ona kansela ona</string>
 </resources>

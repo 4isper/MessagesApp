@@ -632,8 +632,11 @@ class FakeScheduledStore : ScheduledMessageStore {
 
 class FakeSimRepository : SimRepository {
     var sims: List<SimInfo> = emptyList()
+    var systemDefaultSimId: Int? = null
 
     override suspend fun activeSims(): List<SimInfo> = sims
+
+    override suspend fun defaultSmsSimId(): Int? = systemDefaultSimId
 }
 
 class FakeSimChoiceStore : SimChoiceStore {

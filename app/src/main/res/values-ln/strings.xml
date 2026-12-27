@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Message ya sika</string>
     <string name="shortcut_archive">Biloko babomba</string>
     <string name="shortcut_chat_long">Chat na %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d etikali</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d etikali</string>
     <string name="chat_sms_counter_a11y">Eteni ya nsango %1$d, %2$d bilembo etikali</string>
     <string name="settings_import_title">Kokɔtisa masolo na mboka mopaya</string>
     <string name="settings_import_summary">Zongisa ba messages oyo ewutaki na exportation JSON to fichier ya SMS Backup &amp; Restore</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Meka lisusu kofungola biométrique</string>
     <string name="mms_vcard_label">Kokutana</string>
     <string name="mms_vcard_open_failed">Ekokaki kofungola contact te</string>
+    <string name="chat_add_action">Kobakisa</string>
+    <string name="chat_add_section_attach">Kokanga</string>
+    <string name="chat_add_section_message">Nsango</string>
+    <string name="chat_mms_counter">MMS · %1$s ya %2$s</string>
+    <string name="chat_sim_badge_a11y">Tinda uta na: %1$s</string>
+    <string name="chat_subject_hide">Bomba likambo oyo ezali kolobela</string>
+    <string name="chat_subject_chip">Likambo: %1$s</string>
+    <string name="chat_attach_remove_named">Longola %1$s</string>
+    <string name="scheduled_cancel_at">Bolongola nsango oyo ebongisami mpo na %1$s</string>
+    <string name="chat_record_action">Enregistrer message ya mongongo</string>
+    <string name="chat_recording_failed">Ekokaki te ko enregistrer message ya mongongo</string>
+    <string name="chat_voice_chip">Message ya mongongo · %1$s</string>
+    <string name="chat_attach_loading">Kobakisa...</string>
+    <string name="scheduled_canceled">Message programmé elongolami</string>
 </resources>

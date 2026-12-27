@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Ennaan eo ekãl</string>
     <string name="shortcut_archive">Kakwōn</string>
     <string name="shortcut_chat_long">Kōnono ibben %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d left</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d left</string>
     <string name="chat_sms_counter_a11y">Mõttan ennaan eo %1$d, %2$d letter ko rej bed wot</string>
     <string name="settings_import_title">Bōktok bwebwenato ko</string>
     <string name="settings_import_summary">Bar jeblak melele ko jen juon JSON export ak juon SMS Backup &amp; Restore file</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Bar kajeoñ in kōtlok biometric</string>
     <string name="mms_vcard_label">Armij eo ñan kebaak</string>
     <string name="mms_vcard_open_failed">Ejjab maroñ in kōpellok kōtaan eo</string>
+    <string name="chat_add_action">Koba</string>
+    <string name="chat_add_section_attach">Ekoba</string>
+    <string name="chat_add_section_message">Majej</string>
+    <string name="chat_mms_counter">MMS · %1$s in %2$s</string>
+    <string name="chat_sim_badge_a11y">Jilkintok jen: %1$s</string>
+    <string name="chat_subject_hide">Tile unin kōnono eo</string>
+    <string name="chat_subject_chip">Unin: %1$s</string>
+    <string name="chat_attach_remove_named">Jolok %1$s</string>
+    <string name="scheduled_cancel_at">Kanne ennaan eo kar kōjjeḷā kake ñan %1$s</string>
+    <string name="chat_record_action">Rekoote ennaan in ainikien</string>
+    <string name="chat_recording_failed">Ejjab maroñ in rekoote ennaan in ainikien eo</string>
+    <string name="chat_voice_chip">Ennaan in ainikien · %1$s</string>
+    <string name="chat_attach_loading">Kobaik...</string>
+    <string name="scheduled_canceled">Ennaan eo kar kōjjeļļā kake kar kansela</string>
 </resources>

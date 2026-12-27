@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Fe\'au fou</string>
     <string name="shortcut_archive">Fa\'amaumauga</string>
     <string name="shortcut_chat_long">Talanoa ma %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d o totoe</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d totoe</string>
     <string name="chat_sms_counter_a11y">Vaega fe\'au %1$d, %2$d mataitusi o totoe</string>
     <string name="settings_import_title">Auina mai talanoaga</string>
     <string name="settings_import_summary">Toe fa\'afo\'i fe\'au mai le JSON fa\'atau atu po\'o le SMS Backup &amp; Restore faila</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Toe taumafai tatala biometric</string>
     <string name="mms_vcard_label">Fa\'afeso\'ota\'i</string>
     <string name="mms_vcard_open_failed">Le mafai ona tatala fesootaiga</string>
+    <string name="chat_add_action">Faaopoopo</string>
+    <string name="chat_add_section_attach">Fa\'apipi\'i</string>
+    <string name="chat_add_section_message">Savali</string>
+    <string name="chat_mms_counter">MMS · %1$s o %2$s</string>
+    <string name="chat_sim_badge_a11y">Lafo mai: %1$s</string>
+    <string name="chat_subject_hide">Natia le mataupu</string>
+    <string name="chat_subject_chip">Mataupu: %1$s</string>
+    <string name="chat_attach_remove_named">Aveese %1$s</string>
+    <string name="scheduled_cancel_at">Fa\'aleaogaina le fe\'au fa\'atulaga mo %1$s</string>
+    <string name="chat_record_action">Faamaumau savali leo</string>
+    <string name="chat_recording_failed">Le mafai ona pu\'eina le fe\'au leo</string>
+    <string name="chat_voice_chip">Feau leo ​​· %1$s</string>
+    <string name="chat_attach_loading">Fa\'aopoopo…</string>
+    <string name="scheduled_canceled">Ua faaleaogaina le savali faatulagaina</string>
 </resources>

@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Nœuf messaj</string>
     <string name="shortcut_archive">Arqiviar</string>
     <string name="shortcut_chat_long">Chat cun %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d mancià</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d sinistra</string>
     <string name="chat_sms_counter_a11y">Part del messagg %1$d, carater che restan %2$d</string>
     <string name="settings_import_title">Importa cunversaziun</string>
     <string name="settings_import_summary">Restaura i messagg de un’esportaziun JSON o de un file SMS de Backup e Restaura</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Pruvar ancamò el sblocco biometrich</string>
     <string name="mms_vcard_label">Contat</string>
     <string name="mms_vcard_open_failed">Pudeva minga dervir el cuntatt</string>
+    <string name="chat_add_action">Jontar</string>
+    <string name="chat_add_section_attach">Allegar</string>
+    <string name="chat_add_section_message">Messaj</string>
+    <string name="chat_mms_counter">MMS · %1$s of %2$s</string>
+    <string name="chat_sim_badge_a11y">Invia da: %1$s</string>
+    <string name="chat_subject_hide">Ascünd l’argument</string>
+    <string name="chat_subject_chip">Argoment: %1$s</string>
+    <string name="chat_attach_remove_named">Cavar via %1$s</string>
+    <string name="scheduled_cancel_at">Annulla messagg programmà per %1$s</string>
+    <string name="chat_record_action">Registra un messaj vocal</string>
+    <string name="chat_recording_failed">Pudeva minga registrar el messagg vocal</string>
+    <string name="chat_voice_chip">Messaj vocal · %1$s</string>
+    <string name="chat_attach_loading">Aggiungendo...</string>
+    <string name="scheduled_canceled">Messagg programmà annullà</string>
 </resources>

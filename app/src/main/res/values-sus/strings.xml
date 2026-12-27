@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Masenyi nEnE</string>
     <string name="shortcut_archive">Cé fori ragatakhi</string>
     <string name="shortcut_chat_long">Wo nun %1$s wOyEn</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d left</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d left</string>
     <string name="chat_sms_counter_a11y">Masenyi yire %1$d, %2$d sEbEli luxi</string>
     <string name="settings_import_title">Wo xa wOyEn yi raso</string>
     <string name="settings_import_summary">Wo xa masen gni ra gbilen JSON ma xa na mu SMS Backup &amp; Restore file</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Wo xa biometriki rafelen manE</string>
     <string name="mms_vcard_label">Masotoki</string>
     <string name="mms_vcard_open_failed">Wo mu nOma wo xa kontak rabide</string>
+    <string name="chat_add_action">Asa fari</string>
+    <string name="chat_add_section_attach">Khiri</string>
+    <string name="chat_add_section_message">Gnounkhoui</string>
+    <string name="chat_mms_counter">MMS · %1$s of %2$s</string>
+    <string name="chat_sim_badge_a11y">Wo rasanba kelife: %1$s</string>
+    <string name="chat_subject_hide">Fe nOxun fe</string>
+    <string name="chat_subject_chip">Fe: %1$s</string>
+    <string name="chat_attach_remove_named">Wo %1$s ba</string>
+    <string name="scheduled_cancel_at">Wo xa masen gni kana %1$s bE</string>
+    <string name="chat_record_action">Wo xa masen gni sEbE</string>
+    <string name="chat_recording_failed">Wo mu nOma masen gni sEbEde</string>
+    <string name="chat_voice_chip">Xui masen gni · %1$s</string>
+    <string name="chat_attach_loading">A safe...</string>
+    <string name="scheduled_canceled">Masenyi naxan nu lanxi a ma a bara kana</string>
 </resources>

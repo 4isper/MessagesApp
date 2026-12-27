@@ -255,7 +255,7 @@
     <string name="shortcut_archive">پہمیان کرتگیں کاگد</string>
     <string name="shortcut_chat_long">%1$s ئا گوں گپ کن</string>
     <string name="chat_sms_counter">ایس ایم ایس %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">یونیکوڈ %1$d · %2$d</string>
+    <string name="chat_sms_counter_unicode">یونیکوڈ %1$d · %2$d چپ ایں</string>
     <string name="chat_sms_counter_a11y">پیغام ئے بہر %1$d، %2$d آب مان انت</string>
     <string name="settings_import_title">گپ ءُ تران درآمد کن</string>
     <string name="settings_import_summary">پیغاماں چہ JSON ءِ برآمد یا SMS ءِ بیک اپ ءُ ریسٹور فائل ءَ پدا جوڑ کن</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">بائیومیٹرک انلاک ءِ پدا جہد کن</string>
     <string name="mms_vcard_label">نزیکی</string>
     <string name="mms_vcard_open_failed">رابطہ پچ نہ بوت</string>
+    <string name="chat_add_action">پِر کَنَگ</string>
+    <string name="chat_add_section_attach">ہمگرنچ</string>
+    <string name="chat_add_section_message">کلوہ</string>
+    <string name="chat_mms_counter">MMS · %1$s of %2$s</string>
+    <string name="chat_sim_badge_a11y">چہ: %1$s ءَ دیم دیئگ</string>
+    <string name="chat_subject_hide">مضمون ئا شُوم کن</string>
+    <string name="chat_subject_chip">مضمون: %1$s</string>
+    <string name="chat_attach_remove_named">%1$s ءَ کشّ اِت</string>
+    <string name="scheduled_cancel_at">%1$s ءِ واستہ شیڈول کتگیں پیغام ءَ منسوخ کن</string>
+    <string name="chat_record_action">آواز ءِ پیغام ءَ ریکارڈ کن اِت</string>
+    <string name="chat_recording_failed">آواز ءِ پیغام ریکارڈ نہ بوت</string>
+    <string name="chat_voice_chip">آواز ءِ پیغام · %1$s</string>
+    <string name="chat_attach_loading">ھوار کنگ ءَ اِنت...</string>
+    <string name="scheduled_canceled">شیڈول کثغیں پیغام منسوخ بیثہ</string>
 </resources>

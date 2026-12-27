@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Nou missatge</string>
     <string name="shortcut_archive">Arxiu</string>
     <string name="shortcut_chat_long">Xateja amb %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d restant</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d restant</string>
     <string name="chat_sms_counter_a11y">Part del missatge %1$d, queden %2$d caràcters</string>
     <string name="settings_import_title">Importa converses</string>
     <string name="settings_import_summary">Restaura els missatges d\'una exportació JSON o d\'un fitxer de còpia de seguretat i restauració d\'SMS</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Torna a provar el desbloqueig biomètric</string>
     <string name="mms_vcard_label">Contacte</string>
     <string name="mms_vcard_open_failed">No s\'ha pogut obrir el contacte</string>
+    <string name="chat_add_action">Afegeix</string>
+    <string name="chat_add_section_attach">Adjuntar</string>
+    <string name="chat_add_section_message">Missatge</string>
+    <string name="chat_mms_counter">MMS · %1$s de %2$s</string>
+    <string name="chat_sim_badge_a11y">Envia des de: %1$s</string>
+    <string name="chat_subject_hide">Amaga el tema</string>
+    <string name="chat_subject_chip">Assumpte: %1$s</string>
+    <string name="chat_attach_remove_named">Elimina %1$s</string>
+    <string name="scheduled_cancel_at">Cancel·la el missatge programat per a %1$s</string>
+    <string name="chat_record_action">Grava el missatge de veu</string>
+    <string name="chat_recording_failed">No s\'ha pogut gravar el missatge de veu</string>
+    <string name="chat_voice_chip">Missatge de veu · %1$s</string>
+    <string name="chat_attach_loading">S\'està afegint…</string>
+    <string name="scheduled_canceled">S\'ha cancel·lat el missatge programat</string>
 </resources>

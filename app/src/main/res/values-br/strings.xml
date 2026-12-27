@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Kemennadenn nevez</string>
     <string name="shortcut_archive">Diell</string>
     <string name="shortcut_chat_long">Flapañ gant %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d dilezet</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d dilezet</string>
     <string name="chat_sms_counter_a11y">Rann kemennadenn %1$d, %2$d arouezenn a chom</string>
     <string name="settings_import_title">Enporzhiañ kaozeadennoù</string>
     <string name="settings_import_summary">Adderaouekaat kemennadennoù diwar un ezporzhiadur JSON pe ur restr Gwareziñ ha Adderaouekaat SMS</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Klaskit dibrennañ biometrikel en-dro</string>
     <string name="mms_vcard_label">Darempred</string>
     <string name="mms_vcard_open_failed">N\'haller ket digeriñ an darempred</string>
+    <string name="chat_add_action">Ouzhpennañ</string>
+    <string name="chat_add_section_attach">Stagañ</string>
+    <string name="chat_add_section_message">Kemennadenn</string>
+    <string name="chat_mms_counter">MMS · %1$s eus %2$s</string>
+    <string name="chat_sim_badge_a11y">Kas eus : %1$s</string>
+    <string name="chat_subject_hide">Kuzhat an danvez</string>
+    <string name="chat_subject_chip">Danvez : %1$s</string>
+    <string name="chat_attach_remove_named">Dilemel %1$s</string>
+    <string name="scheduled_cancel_at">Nullañ ar gemennadenn programmet evit %1$s</string>
+    <string name="chat_record_action">Enrollañ ur gemennadenn dre gomz</string>
+    <string name="chat_recording_failed">N\'eus ket bet gallet enrollañ ar gemennadenn dre gomz</string>
+    <string name="chat_voice_chip">Kemennadenn dre gomz · %1$s</string>
+    <string name="chat_attach_loading">Ouzhpennañ...</string>
+    <string name="scheduled_canceled">Nullet eo bet ar gemennadenn programmet</string>
 </resources>

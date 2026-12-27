@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Mharidzo itsva</string>
     <string name="shortcut_archive">Archive</string>
     <string name="shortcut_chat_long">Kurukurai ne%1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d yasara</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d yasara</string>
     <string name="chat_sms_counter_a11y">Meseji chikamu %1$d, %2$d mavara asara</string>
     <string name="settings_import_title">Pinza nhaurirano</string>
     <string name="settings_import_summary">Dzosera mameseji kubva kuJSON kutumira kana SMS Backup &amp; Dzosera faira</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Edzazve kukiinura biometric</string>
     <string name="mms_vcard_label">Contact</string>
     <string name="mms_vcard_open_failed">Hatina kukwanisa kuvhura contact</string>
+    <string name="chat_add_action">Wedzera</string>
+    <string name="chat_add_section_attach">Natanidza</string>
+    <string name="chat_add_section_message">Mharidzo</string>
+    <string name="chat_mms_counter">MMS · %1$s ye %2$s</string>
+    <string name="chat_sim_badge_a11y">Tumira kubva ku: %1$s</string>
+    <string name="chat_subject_hide">Viga nyaya</string>
+    <string name="chat_subject_chip">Musoro: %1$s</string>
+    <string name="chat_attach_remove_named">Bvisa %1$s</string>
+    <string name="scheduled_cancel_at">Kanzura meseji yakarongwa ye%1$s</string>
+    <string name="chat_record_action">Rekodha meseji yezwi</string>
+    <string name="chat_recording_failed">Hatina kukwanisa kurekodha izwi iri</string>
+    <string name="chat_voice_chip">Inzwi remashoko · %1$s</string>
+    <string name="chat_attach_loading">Kuwedzera...</string>
+    <string name="scheduled_canceled">Meseji yakarongwa yakanzurwa</string>
 </resources>

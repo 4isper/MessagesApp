@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Nevo mesažo</string>
     <string name="shortcut_archive">Arhìva</string>
     <string name="shortcut_chat_long">Vorbin e %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d ačhilo</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d ačhilo</string>
     <string name="chat_sms_counter_a11y">Mesažo kotor %1$d, %2$d karakterura ačhile</string>
     <string name="settings_import_title">Importisaren vorbimata</string>
     <string name="settings_import_summary">Restaurisar e mesaźură katar jekh JSON exporto vaj jekh SMS Backup &amp; Restore file</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Probisar pale o biometrikano putaripen</string>
     <string name="mms_vcard_label">Kontàkto</string>
     <string name="mms_vcard_open_failed">Nashti te putarel pes o kontakto</string>
+    <string name="chat_add_action">Kidel</string>
+    <string name="chat_add_section_attach">Umblavel</string>
+    <string name="chat_add_section_message">Mesàźo</string>
+    <string name="chat_mms_counter">MMS · %1$s katar %2$s</string>
+    <string name="chat_sim_badge_a11y">Bićhal katar: %1$s</string>
+    <string name="chat_subject_hide">Garav o subjekto</string>
+    <string name="chat_subject_chip">Subjekto: %1$s</string>
+    <string name="chat_attach_remove_named">Te lel pes %1$s</string>
+    <string name="scheduled_cancel_at">Te nakhavel pes o planirime mesažo vaś %1$s</string>
+    <string name="chat_record_action">Xramosar o glaso mesažo</string>
+    <string name="chat_recording_failed">Nashti te xramosarav o glasosko mesažo</string>
+    <string name="chat_voice_chip">Glasno mesažo · %1$s</string>
+    <string name="chat_attach_loading">Thovindoj…</string>
+    <string name="scheduled_canceled">Planirimo mesažo sas phandlo</string>
 </resources>

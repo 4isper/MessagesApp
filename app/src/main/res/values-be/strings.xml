@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Новае паведамленне</string>
     <string name="shortcut_archive">Архіў</string>
     <string name="shortcut_chat_long">Чат з %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Юнікод %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d засталося</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d засталося</string>
     <string name="chat_sms_counter_a11y">Частка паведамлення %1$d, засталося сімвалаў: %2$d</string>
     <string name="settings_import_title">Імпартаваць размовы</string>
     <string name="settings_import_summary">Аднаўленне паведамленняў з экспарту JSON або файла рэзервовага капіравання і аднаўлення SMS</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Паўтарыце біяметрычную разблакіроўку</string>
     <string name="mms_vcard_label">Кантакт</string>
     <string name="mms_vcard_open_failed">Не атрымалася адкрыць кантакт</string>
+    <string name="chat_add_action">Дадаць</string>
+    <string name="chat_add_section_attach">Прымацаваць</string>
+    <string name="chat_add_section_message">паведамленне</string>
+    <string name="chat_mms_counter">MMS · %1$s з %2$s</string>
+    <string name="chat_sim_badge_a11y">Адправіць з: %1$s</string>
+    <string name="chat_subject_hide">Схаваць тэму</string>
+    <string name="chat_subject_chip">Тэма: %1$s</string>
+    <string name="chat_attach_remove_named">Выдаліць %1$s</string>
+    <string name="scheduled_cancel_at">Адмяніць запланаванае паведамленне для %1$s</string>
+    <string name="chat_record_action">Запісаць галасавое паведамленне</string>
+    <string name="chat_recording_failed">Не ўдалося запісаць галасавое паведамленне</string>
+    <string name="chat_voice_chip">Галасавое паведамленне · %1$s</string>
+    <string name="chat_attach_loading">Даданне…</string>
+    <string name="scheduled_canceled">Запланаванае паведамленне адменена</string>
 </resources>

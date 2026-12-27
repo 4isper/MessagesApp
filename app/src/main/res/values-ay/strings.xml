@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Machaq yatiyawi</string>
     <string name="shortcut_archive">Imata</string>
     <string name="shortcut_chat_long">%1$s ukampiw aruskipt’añama</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d ukat juk’ampinaka</string>
-    <string name="chat_sms_counter_unicode">Unicódigo %1$d · %2$d ukax mä juk’a pachanakanwa</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d ukax utjiwa</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d ukax utjiwa</string>
     <string name="chat_sms_counter_a11y">Yatiyawi chiqa %1$d, %2$d chimpunakax qhiparaski</string>
     <string name="settings_import_title">Importación aruskipäwinaka</string>
     <string name="settings_import_summary">JSON exportación jan ukax SMS Backup &amp; Restore qillqatat yatiyawinak kutt’ayaña</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Biométrico jist’araña mayampi yant’aña</string>
     <string name="mms_vcard_label">Kuntaktu</string>
     <string name="mms_vcard_open_failed">Janiw contacto jist’arañ atkänti</string>
+    <string name="chat_add_action">Yapxataña</string>
+    <string name="chat_add_section_attach">Apthapiña</string>
+    <string name="chat_add_section_message">Yatiya</string>
+    <string name="chat_mms_counter">MMS · %1$s ukat %2$s</string>
+    <string name="chat_sim_badge_a11y">Ukax akham uñt’ayatawa: %1$s</string>
+    <string name="chat_subject_hide">Uka tuqit imantaña</string>
+    <string name="chat_subject_chip">Uka tuqitxa: %1$s</string>
+    <string name="chat_attach_remove_named">%1$s ukax apsutawa</string>
+    <string name="scheduled_cancel_at">%1$s ukatakix wakicht’at yatiyaw chhaqtayaña</string>
+    <string name="chat_record_action">Arut yatiyaw qillqt’aña</string>
+    <string name="chat_recording_failed">Janiw arup yatiyaw grabañ atkänti</string>
+    <string name="chat_voice_chip">Arut yatiyawi · %1$s</string>
+    <string name="chat_attach_loading">Ukhamarus...</string>
+    <string name="scheduled_canceled">Programado yatiyawix cancelatawa</string>
 </resources>

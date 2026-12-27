@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Izen amaynut</string>
     <string name="shortcut_archive">Amyag</string>
     <string name="shortcut_chat_long">Ameslay s %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unikod %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d yeqqimen</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d yeqqimen</string>
     <string name="chat_sms_counter_a11y">Aḥric n yizen %1$d, %2$d isekkilen i d-yeqqimen</string>
     <string name="settings_import_title">Asekcem n yimeslayen</string>
     <string name="settings_import_summary">Asenqes n yizen seg usiweḍ JSON neɣ seg ufaylu n SMS Backup &amp; Restore</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Ɛreḍ aɛiwed n uslelli abiyumitri</string>
     <string name="mms_vcard_label">Anermis</string>
     <string name="mms_vcard_open_failed">Ur yezmir ara ad yeldi assaɣ</string>
+    <string name="chat_add_action">Rrnu</string>
+    <string name="chat_add_section_attach">Yeqqen</string>
+    <string name="chat_add_section_message">Awal</string>
+    <string name="chat_mms_counter">MMS · %1$s of %2$s</string>
+    <string name="chat_sim_badge_a11y">Azen seg: %1$s</string>
+    <string name="chat_subject_hide">Effer asentel</string>
+    <string name="chat_subject_chip">Asentel: %1$s</string>
+    <string name="chat_attach_remove_named">Kkes %1$s</string>
+    <string name="scheduled_cancel_at">Bṭel izen yettwaheggan i %1$s</string>
+    <string name="chat_record_action">Ssekles izen s taɣect</string>
+    <string name="chat_recording_failed">Ur yezmir ara ad yessekles izen n taɣect</string>
+    <string name="chat_voice_chip">Izen s taɣect · %1$s</string>
+    <string name="chat_attach_loading">Rnu...</string>
+    <string name="scheduled_canceled">Izen yettwaheggan yettwabṭel</string>
 </resources>

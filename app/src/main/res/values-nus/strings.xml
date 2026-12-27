@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Ruac mi̱ pay ben</string>
     <string name="shortcut_archive">Ti ca tɔw</string>
     <string name="shortcut_chat_long">Ruac kɛ %1$s</string>
-    <string name="chat_sms_counter">I̱thmi̱thni̱ %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Yuni̱kɔd %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d cɛ duɔth</string>
+    <string name="chat_sms_counter_unicode">Yuni̱kɔɔd %1$d · %2$d min ci̱ duɔth</string>
     <string name="chat_sms_counter_a11y">Ruac tha̱a̱ŋdɛ %1$d, %2$d ciɛŋni̱ tin ci̱ duɔth</string>
     <string name="settings_import_title">Import ruaacni̱</string>
     <string name="settings_import_summary">Luɔ̱c ruaacni̱ kä JSON ɣɛkpörth kiɛ SMS Backup &amp; Luɔ̱c pai̱l</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Ɣɔ̱nɛ baömetrik kɛ lëp</string>
     <string name="mms_vcard_label">Thiëk</string>
     <string name="mms_vcard_open_failed">/Ka̱n kɔntak lɛp</string>
+    <string name="chat_add_action">Ma̱t</string>
+    <string name="chat_add_section_attach">La̱th thi̱n</string>
+    <string name="chat_add_section_message">Rua̱c</string>
+    <string name="chat_mms_counter">MMS · %1$s of %2$s</string>
+    <string name="chat_sim_badge_a11y">Jäk kä: %1$s</string>
+    <string name="chat_subject_hide">Ɛn ruac ɛmɔ tɛ̱̈ɛ̱̈</string>
+    <string name="chat_subject_chip">Ruɔ̱t: %1$s</string>
+    <string name="chat_attach_remove_named">Kämni jɛ raar %1$s</string>
+    <string name="scheduled_cancel_at">Kämni ruac in ca rialikä kɛ kui̱ %1$s</string>
+    <string name="chat_record_action">Rekɔrd jɔaw ruac</string>
+    <string name="chat_recording_failed">/Ka̱n ruac jɔaw luäŋ kɛ ri̱kɔrdi̱d</string>
+    <string name="chat_voice_chip">Ruac kɛ jɔw · %1$s</string>
+    <string name="chat_attach_loading">Matdɛ...</string>
+    <string name="scheduled_canceled">Ruac in ca la̱th lät ca woc</string>
 </resources>

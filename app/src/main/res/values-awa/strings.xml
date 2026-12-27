@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">नवा संदेश</string>
     <string name="shortcut_archive">लेखागार</string>
     <string name="shortcut_chat_long">%1$s के साथ चैट करा</string>
-    <string name="chat_sms_counter">एसएमएस %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">यूनिकोड %1$d · %2$d</string>
+    <string name="chat_sms_counter">एसएमएस %1$d · %2$d बाईं ओर</string>
+    <string name="chat_sms_counter_unicode">यूनिकोड %1$d · %2$d बाईं ओर</string>
     <string name="chat_sms_counter_a11y">संदेश भाग %1$d, %2$d वर्ण शेष हैं</string>
     <string name="settings_import_title">आयात बातचीत</string>
     <string name="settings_import_summary">जेएसओएन निर्यात या एसएमएस बैकअप अऊर पुनर्स्थापना फ़ाइल से संदेशन का पुनर्स्थापित करा</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">बायोमेट्रिक अनलॉक फिर से आजमावा</string>
     <string name="mms_vcard_label">सम्पर्क</string>
     <string name="mms_vcard_open_failed">संपर्क नाहीं खोल पावा</string>
+    <string name="chat_add_action">जोड़ब</string>
+    <string name="chat_add_section_attach">जोरब</string>
+    <string name="chat_add_section_message">संदेस</string>
+    <string name="chat_mms_counter">एमएमएस · %1$s का %2$s</string>
+    <string name="chat_sim_badge_a11y">से भेजौ: %1$s</string>
+    <string name="chat_subject_hide">विषय छुपावा</string>
+    <string name="chat_subject_chip">विषय: %1$s</string>
+    <string name="chat_attach_remove_named">%1$s हटावा जाय</string>
+    <string name="scheduled_cancel_at">%1$s के लिए निर्धारित संदेश रद्द करा</string>
+    <string name="chat_record_action">आवाज संदेश रिकॉर्ड करा</string>
+    <string name="chat_recording_failed">आवाज संदेश रिकॉर्ड नाहीं कीन जा सकत रहा</string>
+    <string name="chat_voice_chip">आवाज संदेश · %1$s</string>
+    <string name="chat_attach_loading">जोड़त अहैं...</string>
+    <string name="scheduled_canceled">निर्धारित संदेश रद्द होइ गवा</string>
 </resources>

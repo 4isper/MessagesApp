@@ -255,7 +255,7 @@
     <string name="shortcut_archive">Areusip</string>
     <string name="shortcut_chat_long">Chat ngon %1$s</string>
     <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unikod %1$d · %2$d</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d tinggai</string>
     <string name="chat_sms_counter_a11y">Bagian peusan %1$d, %2$d karakter nyang mantong na</string>
     <string name="settings_import_title">Impor percakapan</string>
     <string name="settings_import_summary">Peugisa peusan nibak ekspor JSON atawa file Cadangan &amp; Peugisa SMS .</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Coba lom buka kunci biometrik</string>
     <string name="mms_vcard_label">Kontak</string>
     <string name="mms_vcard_open_failed">Hana jeuet neubuka kontak</string>
+    <string name="chat_add_action">Tamah</string>
+    <string name="chat_add_section_attach">Sangkot</string>
+    <string name="chat_add_section_message">Peusan</string>
+    <string name="chat_mms_counter">MMS · %1$s of %2$s</string>
+    <string name="chat_sim_badge_a11y">Neukirém nibak: %1$s</string>
+    <string name="chat_subject_hide">Peusom subjek</string>
+    <string name="chat_subject_chip">Subjek: %1$s</string>
+    <string name="chat_attach_remove_named">Peuhah %1$s</string>
+    <string name="scheduled_cancel_at">Batalkan peusan nyang ka geujadwalkan keu %1$s</string>
+    <string name="chat_record_action">Rekam peusan su</string>
+    <string name="chat_recording_failed">Hana jeuet geureukam peusan su</string>
+    <string name="chat_voice_chip">Peusan su · %1$s</string>
+    <string name="chat_attach_loading">Meutamah...</string>
+    <string name="scheduled_canceled">Peusan nyang ka geujadwalkan ka geubatasi</string>
 </resources>

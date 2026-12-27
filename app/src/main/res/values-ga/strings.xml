@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Teachtaireacht nua</string>
     <string name="shortcut_archive">Cartlann</string>
     <string name="shortcut_chat_long">Déan comhrá le %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d fágtha</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d fágtha</string>
     <string name="chat_sms_counter_a11y">Cuid teachtaireachta %1$d, %2$d carachtar fágtha</string>
     <string name="settings_import_title">Iompórtáil comhráite</string>
     <string name="settings_import_summary">Athchóirigh teachtaireachtaí ó easpórtáil JSON nó ó chomhad Cúltaca &amp; Athchóirigh SMS</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Bain triail eile as díghlasáil bithmhéadrach</string>
     <string name="mms_vcard_label">Teagmháil</string>
     <string name="mms_vcard_open_failed">Níorbh fhéidir an teagmhálaí a oscailt</string>
+    <string name="chat_add_action">Cuir</string>
+    <string name="chat_add_section_attach">Ceangail</string>
+    <string name="chat_add_section_message">Teachtaireacht</string>
+    <string name="chat_mms_counter">MMS · %1$s de %2$s</string>
+    <string name="chat_sim_badge_a11y">Seol ó: %1$s</string>
+    <string name="chat_subject_hide">Folaigh ábhar</string>
+    <string name="chat_subject_chip">Ábhar: %1$s</string>
+    <string name="chat_attach_remove_named">Bain %1$s</string>
+    <string name="scheduled_cancel_at">Cealaigh teachtaireacht sceidealaithe le haghaidh %1$s</string>
+    <string name="chat_record_action">Taifead teachtaireacht gutha</string>
+    <string name="chat_recording_failed">Níorbh fhéidir an teachtaireacht gutha a thaifeadadh</string>
+    <string name="chat_voice_chip">Teachtaireacht gutha · %1$s</string>
+    <string name="chat_attach_loading">Ag cur…</string>
+    <string name="scheduled_canceled">Cuireadh an teachtaireacht sceidealaithe ar ceal</string>
 </resources>

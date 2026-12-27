@@ -127,8 +127,9 @@ private fun ComposerPreview() {
                 onDraftChange = {},
                 onSend = {},
                 sending = false,
-                onTemplatesClick = {},
-                onScheduleClick = {},
+                onAddClick = {},
+                simBadgeLabel = "Рабочая",
+                onSimBadgeClick = {},
             )
         }
     }

@@ -255,7 +255,7 @@
     <string name="shortcut_archive">Umtapo</string>
     <string name="shortcut_chat_long">Coca ne %1$s</string>
     <string name="chat_sms_counter">I-SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">I-Unikhodi %1$d · %2$d</string>
+    <string name="chat_sms_counter_unicode">I-Unikhodi %1$d · %2$d lesele</string>
     <string name="chat_sms_counter_a11y">Incenye yemlayeto %1$d, %2$d tinhlavu letisele</string>
     <string name="settings_import_title">Ngenisa tingcoco</string>
     <string name="settings_import_summary">Buyisela imilayeto levela ekutfumeleni kwe-JSON noma kufayela le-SMS Backup &amp; Buyisela</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Phindza uzame kuvula nge-biometric</string>
     <string name="mms_vcard_label">Tsintsa</string>
     <string name="mms_vcard_open_failed">Ayikhoni kuvula umxhumano</string>
+    <string name="chat_add_action">Hlanganisa</string>
+    <string name="chat_add_section_attach">Hlanganisa</string>
+    <string name="chat_add_section_message">Umyaleto</string>
+    <string name="chat_mms_counter">MMS · %1$s of %2$s</string>
+    <string name="chat_sim_badge_a11y">Tfumela kusuka ku: %1$s</string>
+    <string name="chat_subject_hide">Fihla sihloko</string>
+    <string name="chat_subject_chip">Sihloko: %1$s</string>
+    <string name="chat_attach_remove_named">Susa %1$s</string>
+    <string name="scheduled_cancel_at">Khansela umlayeto lohleliwe we %1$s</string>
+    <string name="chat_record_action">Rekhoda umlayeto welivi</string>
+    <string name="chat_recording_failed">Awukhoni kurekhoda umlayeto welivi</string>
+    <string name="chat_voice_chip">Umlayeto welivi · %1$s</string>
+    <string name="chat_attach_loading">Kufaka...</string>
+    <string name="scheduled_canceled">Umlayeto lohleliwe ukhanseliwe</string>
 </resources>

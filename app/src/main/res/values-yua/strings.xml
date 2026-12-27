@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Túumben k\'ubent\'aan</string>
     <string name="shortcut_archive">Áarchibo</string>
     <string name="shortcut_chat_long">T\'aan yéetel %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d izquierda</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d izquierda</string>
     <string name="chat_sms_counter_a11y">Jaats k\'ubent\'aano\' %1$d, %2$d caracteres ku p\'áatal</string>
     <string name="settings_import_title">Importar tsikbalo\'ob</string>
     <string name="settings_import_summary">K\'a\'ajsik mensajes ti\' jump\'éel jo\'osa\'al JSON wa jump\'éel archivo SMS Backup &amp; Restore</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Ka\'a k\'aax u desbloqueo biométrico</string>
     <string name="mms_vcard_label">Máax ku</string>
     <string name="mms_vcard_open_failed">Ma\' páajchaj u je\'ek\'abtik máax ku</string>
+    <string name="chat_add_action">Ts\'áaj</string>
+    <string name="chat_add_section_attach">Áadjuntar</string>
+    <string name="chat_add_section_message">K\'ubent\'aan</string>
+    <string name="chat_mms_counter">MMS · %1$s ti\' %2$s</string>
+    <string name="chat_sim_badge_a11y">Túuxtik tak: %1$s</string>
+    <string name="chat_subject_hide">Ta\'akmaj ba\'al</string>
+    <string name="chat_subject_chip">U t\'aanil: %1$s</string>
+    <string name="chat_attach_remove_named">luk\'es %1$s</string>
+    <string name="scheduled_cancel_at">Cancelar le k\'ubent\'aano\' uti\'al %1$s</string>
+    <string name="chat_record_action">K\'a\'abet u t\'aan t\'aan</string>
+    <string name="chat_recording_failed">Ma\' páajchaj u k\'a\'abetkuunsa\'al le t\'aano\'</string>
+    <string name="chat_voice_chip">T\'aan · %1$s</string>
+    <string name="chat_attach_loading">Ku ts\'áabal...</string>
+    <string name="scheduled_canceled">K\'ubent\'aano\' programado cancelado</string>
 </resources>

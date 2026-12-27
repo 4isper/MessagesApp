@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Саҥа сурук</string>
     <string name="shortcut_archive">Архыып</string>
     <string name="shortcut_chat_long">%1$s кытта кэпсэт</string>
-    <string name="chat_sms_counter">СМС %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Юникод %1$d · %2$d</string>
+    <string name="chat_sms_counter">СМС %1$d · %2$d хаалбыт</string>
+    <string name="chat_sms_counter_unicode">Юникод %1$d · %2$d хаалбыт</string>
     <string name="chat_sms_counter_a11y">Сурук чааһа %1$d, %2$d символ хаалбыт</string>
     <string name="settings_import_title">Кэпсэтиилэри киллэрии</string>
     <string name="settings_import_summary">JSON экспорттан эбэтэр SMS Backup &amp; Restore файлтан суруктары төнүннэрии</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Биометрическай блокировканы хаттаан оҥоро сатаа</string>
     <string name="mms_vcard_label">Ситим</string>
     <string name="mms_vcard_open_failed">Сибээһи кыайан арыйбата</string>
+    <string name="chat_add_action">Эбии</string>
+    <string name="chat_add_section_attach">Сыһыар</string>
+    <string name="chat_add_section_message">Биллэрии</string>
+    <string name="chat_mms_counter">MMS · %1$s %2$s</string>
+    <string name="chat_sim_badge_a11y">Мантан ыыт: %1$s</string>
+    <string name="chat_subject_hide">Тиэмэни кистиир</string>
+    <string name="chat_subject_chip">Тиэмэ: %1$s</string>
+    <string name="chat_attach_remove_named">%1$s суох оҥор</string>
+    <string name="scheduled_cancel_at">%1$s былааннаммыт суругун суох оҥор</string>
+    <string name="chat_record_action">Куоластаах суругу суруй</string>
+    <string name="chat_recording_failed">Куоластаах суругу кыайан суруйбатылар</string>
+    <string name="chat_voice_chip">Куоластаах сурук · %1$s</string>
+    <string name="chat_attach_loading">Эбии...</string>
+    <string name="scheduled_canceled">Былааннаммыт сурук көтүрүлүннэ</string>
 </resources>

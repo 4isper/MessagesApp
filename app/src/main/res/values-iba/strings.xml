@@ -255,7 +255,7 @@
     <string name="shortcut_archive">Arkib</string>
     <string name="shortcut_chat_long">Berandau enggau %1$s</string>
     <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unikod %1$d · %2$d</string>
+    <string name="chat_sms_counter_unicode">Unikod %1$d · %2$d tinggal</string>
     <string name="chat_sms_counter_a11y">Pesan bagi %1$d, %2$d urup agi tinggal</string>
     <string name="settings_import_title">Import randau</string>
     <string name="settings_import_summary">Pulaika pesan ari eksport JSON tauka fail Sandaran &amp; Pulaika SMS .</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Uji baru muka kunchi biometrik</string>
     <string name="mms_vcard_label">Kenalan</string>
     <string name="mms_vcard_open_failed">Enda ulih muka kontak</string>
+    <string name="chat_add_action">Nambah</string>
+    <string name="chat_add_section_attach">Lampir</string>
+    <string name="chat_add_section_message">Surat</string>
+    <string name="chat_mms_counter">MMS · %1$s of %2$s</string>
+    <string name="chat_sim_badge_a11y">Kirum ari: %1$s</string>
+    <string name="chat_subject_hide">Lamun subjek</string>
+    <string name="chat_subject_chip">Subjek: %1$s</string>
+    <string name="chat_attach_remove_named">Buai %1$s</string>
+    <string name="scheduled_cancel_at">Kinsil pesan ti udah ditetapka ungkup %1$s</string>
+    <string name="chat_record_action">Rekod pesan nyawa</string>
+    <string name="chat_recording_failed">Enda ulih ngerikod pesan suara</string>
+    <string name="chat_voice_chip">Pesan suara · %1$s</string>
+    <string name="chat_attach_loading">Nambahka...</string>
+    <string name="scheduled_canceled">Pesan ti udah ditetapka dikinsil</string>
 </resources>

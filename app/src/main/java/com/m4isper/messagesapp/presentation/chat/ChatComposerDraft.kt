@@ -50,13 +50,14 @@ internal class ChatComposerDraft(
      */
     suspend fun loadAttachments(
         uris: List<String>,
+        durationSeconds: Int? = null,
         stillOpen: () -> Boolean,
     ): AttachmentRejectReason? {
         isAttaching.value = true
         val loaded = attachments.value.toMutableList()
         var rejected: AttachmentRejectReason? = null
         for (uri in uris) {
-            rejected = addOne(uri, loaded, rejected)
+            rejected = addOne(uri, loaded, rejected, durationSeconds)
         }
         val outcome =
             if (stillOpen()) {
@@ -73,13 +74,15 @@ internal class ChatComposerDraft(
         uri: String,
         loaded: MutableList<MmsAttachmentDraft>,
         alreadyRejected: AttachmentRejectReason?,
+        durationSeconds: Int?,
     ): AttachmentRejectReason? {
         if (loaded.size >= MmsLimits.MAX_ATTACHMENTS) {
             return alreadyRejected ?: AttachmentRejectReason.TOO_MANY
         }
         val failure =
             when (val result = loadAttachment(uri, quality())) {
-                is MmsAttachmentLoad.Loaded -> addIfFits(result.attachment, loaded)
+                is MmsAttachmentLoad.Loaded ->
+                    addIfFits(result.attachment.copy(durationSeconds = durationSeconds), loaded)
                 MmsAttachmentLoad.TooLarge -> AttachmentRejectReason.TOO_LARGE
                 MmsAttachmentLoad.Failed -> AttachmentRejectReason.FAILED
             }

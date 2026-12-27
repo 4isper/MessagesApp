@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Шинэ мессеж</string>
     <string name="shortcut_archive">Архив</string>
     <string name="shortcut_chat_long">%1$s-тай чатлах</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Юникод %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d үлдсэн</string>
+    <string name="chat_sms_counter_unicode">Юникод %1$d · %2$d үлдсэн</string>
     <string name="chat_sms_counter_a11y">Мессежийн %1$d хэсэг, %2$d тэмдэгт үлдсэн</string>
     <string name="settings_import_title">Харилцан яриа импортлох</string>
     <string name="settings_import_summary">JSON экспорт эсвэл SMS нөөцлөх, сэргээх файлаас мессежийг сэргээнэ үү</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Биометрийн түгжээг тайлахыг дахин оролдоно уу</string>
     <string name="mms_vcard_label">Холбоо барих</string>
     <string name="mms_vcard_open_failed">Харилцагчийг нээж чадсангүй</string>
+    <string name="chat_add_action">Нэмэх</string>
+    <string name="chat_add_section_attach">Хавсаргах</string>
+    <string name="chat_add_section_message">Мессеж</string>
+    <string name="chat_mms_counter">MMS · %2$s-ийн %1$s</string>
+    <string name="chat_sim_badge_a11y">Илгээх: %1$s</string>
+    <string name="chat_subject_hide">Сэдвийг нуух</string>
+    <string name="chat_subject_chip">Гарчиг: %1$s</string>
+    <string name="chat_attach_remove_named">%1$s-г устга</string>
+    <string name="scheduled_cancel_at">%1$s-д төлөвлөсөн мессежийг цуцал</string>
+    <string name="chat_record_action">Дуут мессеж бичих</string>
+    <string name="chat_recording_failed">Дуут мессежийг бичиж чадсангүй</string>
+    <string name="chat_voice_chip">Дуут мессеж · %1$s</string>
+    <string name="chat_attach_loading">Нэмэж байна...</string>
+    <string name="scheduled_canceled">Төлөвлөсөн мессежийг цуцалсан</string>
 </resources>

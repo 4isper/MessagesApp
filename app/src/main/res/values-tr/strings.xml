@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Yeni mesaj</string>
     <string name="shortcut_archive">Arşiv</string>
     <string name="shortcut_chat_long">%1$s ile sohbet et</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d kaldı</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d kaldı</string>
     <string name="chat_sms_counter_a11y">Mesaj bölümü %1$d, %2$d karakter kaldı</string>
     <string name="settings_import_title">Konuşmaları içe aktar</string>
     <string name="settings_import_summary">JSON dışa aktarımından veya SMS Yedekleme ve Geri Yükleme dosyasından mesajları geri yükleme</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Biyometrik kilit açmayı yeniden dene</string>
     <string name="mms_vcard_label">Temas etmek</string>
     <string name="mms_vcard_open_failed">Kişi açılamadı</string>
+    <string name="chat_add_action">Eklemek</string>
+    <string name="chat_add_section_attach">Eklemek</string>
+    <string name="chat_add_section_message">Mesaj</string>
+    <string name="chat_mms_counter">MMS · %1$s / %2$s</string>
+    <string name="chat_sim_badge_a11y">Gönderen: %1$s</string>
+    <string name="chat_subject_hide">Konuyu gizle</string>
+    <string name="chat_subject_chip">Konu: %1$s</string>
+    <string name="chat_attach_remove_named">%1$s\'ı kaldır</string>
+    <string name="scheduled_cancel_at">%1$s için planlanmış mesajı iptal et</string>
+    <string name="chat_record_action">Sesli mesajı kaydet</string>
+    <string name="chat_recording_failed">Sesli mesaj kaydedilemedi</string>
+    <string name="chat_voice_chip">Sesli mesaj · %1$s</string>
+    <string name="chat_attach_loading">Ekleniyor…</string>
+    <string name="scheduled_canceled">Planlanan mesaj iptal edildi</string>
 </resources>

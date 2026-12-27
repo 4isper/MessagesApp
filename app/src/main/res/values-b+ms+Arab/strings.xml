@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">ميسيج بارو</string>
     <string name="shortcut_archive">اركيب</string>
     <string name="shortcut_chat_long">بربوال دڠن %1$s</string>
-    <string name="chat_sms_counter">سمس %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">اونيكود %1$d · %2$d</string>
+    <string name="chat_sms_counter">سمس %1$d · %2$d كيري</string>
+    <string name="chat_sms_counter_unicode">اونيكود %1$d · %2$d كيري</string>
     <string name="chat_sms_counter_a11y">بهاڬين ميسيج %1$d، %2$d حروف يڠ ماسيه اد</string>
     <string name="settings_import_title">ڤربوالن ايمڤورت</string>
     <string name="settings_import_summary">ڤوليهكن ميسيج دري ايكسڤورت JSON اتاو فايل ڤنندا ارس &amp; ڤموليهن SMS</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">چوبا سمولا بوك كونچي بيوميتريك</string>
     <string name="mms_vcard_label">هوبوڠي</string>
     <string name="mms_vcard_open_failed">تيدق داڤت ممبوك هوبوڠن</string>
+    <string name="chat_add_action">تمبه</string>
+    <string name="chat_add_section_attach">لمڤيركن</string>
+    <string name="chat_add_section_message">ميسيج</string>
+    <string name="chat_mms_counter">MMS · %1$s دري %2$s</string>
+    <string name="chat_sim_badge_a11y">هانتر دري: %1$s</string>
+    <string name="chat_subject_hide">سمبوڽيكن سوبجيك</string>
+    <string name="chat_subject_chip">سوبجيك: %1$s</string>
+    <string name="chat_attach_remove_named">بواڠ %1$s</string>
+    <string name="scheduled_cancel_at">باطلكن ميسيج يڠ دجدوالكن اونتوق %1$s</string>
+    <string name="chat_record_action">راكم ميسيج سوارا</string>
+    <string name="chat_recording_failed">تيدق داڤت مراكم ميسيج سوارا</string>
+    <string name="chat_voice_chip">ميسيج سوارا · %1$s</string>
+    <string name="chat_attach_loading">منمبه...</string>
+    <string name="scheduled_canceled">ميسيج يڠ دجدوالكن دبطلكن</string>
 </resources>

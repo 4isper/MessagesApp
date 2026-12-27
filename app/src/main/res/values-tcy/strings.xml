@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">ಪೊಸ ಸಂದೇಶ</string>
     <string name="shortcut_archive">ಸಂಗ್ರಹ</string>
     <string name="shortcut_chat_long">%1$s ನೊಟ್ಟುಗು ಚಾಟ್ ಮಲ್ಪುಲೆ</string>
-    <string name="chat_sms_counter">ಎಸ್ ಎಂ ಎಸ್ %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">ಯೂನಿಕೋಡ್ %1$d · %2$d</string>
+    <string name="chat_sms_counter">ಎಸ್ ಎಂ ಎಸ್ %1$d · %2$d ಎಡ</string>
+    <string name="chat_sms_counter_unicode">ಯೂನಿಕೋಡ್ %1$d · %2$d ಎಡ</string>
     <string name="chat_sms_counter_a11y">ಸಂದೇಶದ ಭಾಗ %1$d, %2$d ಅಕ್ಷರೊಲು ಉಳಿಯೊಂದುಂಡು</string>
     <string name="settings_import_title">ಸಂಭಾಷಣೆಲೆನ್ ಆಮದು ಮಲ್ಪುಲೆ</string>
     <string name="settings_import_summary">JSON ರಫ್ತು ಅತ್ತಂದೆ SMS ಬ್ಯಾಕಪ್ &amp; ರಿಸ್ಟೋರ್ ಫೈಲ್ ಡ್ದ್ ಸಂದೇಶೊಲೆನ್ ಮರುಸ್ಥಾಪಿಸೊಡು</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">ಬಯೋಮೆಟ್ರಿಕ್ ಅನ್ಲಾಕ್ ನ್ ಪುನರ್ ಪ್ರಯತ್ನ ಮಲ್ಪುಲೆ</string>
     <string name="mms_vcard_label">ಸಂಪರ್ಕ</string>
     <string name="mms_vcard_open_failed">ಸಂಪರ್ಕೊನು ತೆರೆಯೆರೆ ಆಯಿಜಿ</string>
+    <string name="chat_add_action">ಸೇರಾವು</string>
+    <string name="chat_add_section_attach">ಪತ್ತಾವುನು</string>
+    <string name="chat_add_section_message">ಸಂದೇಶ</string>
+    <string name="chat_mms_counter">ಎಂಎಂಎಸ್ · %1$s ದ %2$s</string>
+    <string name="chat_sim_badge_a11y">ಡ್ದ್ ಕಡಪುಡುಲೆ: %1$s</string>
+    <string name="chat_subject_hide">ವಿಷಯೊನು ಮುಚ್ಚುಲೆ</string>
+    <string name="chat_subject_chip">ವಿಷಯ: %1$s</string>
+    <string name="chat_attach_remove_named">%1$s ನ್ ದೆತ್ತ್ ಪಾಡ್ಲೆ</string>
+    <string name="scheduled_cancel_at">%1$s ಗ್ ನಿಗದಿತ ಸಂದೇಶೊನು ರದ್ದು ಮಲ್ಪುಲೆ</string>
+    <string name="chat_record_action">ಧ್ವನಿ ಸಂದೇಶೊನು ರೆಕಾರ್ಡ್ ಮಲ್ಪುಲೆ</string>
+    <string name="chat_recording_failed">ಧ್ವನಿ ಸಂದೇಶೊನು ರೆಕಾರ್ಡ್ ಮಲ್ಪೆರೆ ಸಾಧ್ಯ ಆಯಿಜಿ</string>
+    <string name="chat_voice_chip">ಧ್ವನಿ ಸಂದೇಶ · %1$s</string>
+    <string name="chat_attach_loading">ಸೇರ್ಪಾವೊಂದುಲ್ಲೆ...</string>
+    <string name="scheduled_canceled">ನಿಗದಿತ ಸಂದೇಶ ರದ್ದು ಆತ್ಂಡ್</string>
 </resources>

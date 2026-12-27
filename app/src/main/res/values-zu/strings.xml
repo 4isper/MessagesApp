@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Umlayezo omusha</string>
     <string name="shortcut_archive">Faka kungobo yomlando</string>
     <string name="shortcut_chat_long">Xoxa no-%1$s</string>
-    <string name="chat_sms_counter">I-SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">I-Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">I-SMS %1$d · %2$d esele</string>
+    <string name="chat_sms_counter_unicode">I-Unicode %1$d · %2$d esele</string>
     <string name="chat_sms_counter_a11y">Ingxenye yomlayezo %1$d, %2$d izinhlamvu ezisele</string>
     <string name="settings_import_title">Ngenisa izingxoxo</string>
     <string name="settings_import_summary">Buyisela imilayezo evela ekuthunyelweni kwe-JSON noma i-SMS Backup &amp; Buyisela ifayela</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Zama futhi ukuvula i-biometric</string>
     <string name="mms_vcard_label">Oxhumana naye</string>
     <string name="mms_vcard_open_failed">Ayikwazanga ukuvula oxhumana naye</string>
+    <string name="chat_add_action">Engeza</string>
+    <string name="chat_add_section_attach">Namathisela</string>
+    <string name="chat_add_section_message">Umlayezo</string>
+    <string name="chat_mms_counter">I-MMS · %1$s kokungu-%2$s</string>
+    <string name="chat_sim_badge_a11y">Thumela usuka ku: %1$s</string>
+    <string name="chat_subject_hide">Fihla isihloko</string>
+    <string name="chat_subject_chip">Isihloko: %1$s</string>
+    <string name="chat_attach_remove_named">Susa i-%1$s</string>
+    <string name="scheduled_cancel_at">Khansela umlayezo ohleliwe we-%1$s</string>
+    <string name="chat_record_action">Rekhoda umlayezo wezwi</string>
+    <string name="chat_recording_failed">Ayikwazanga ukurekhoda umlayezo wezwi</string>
+    <string name="chat_voice_chip">Umlayezo wezwi · %1$s</string>
+    <string name="chat_attach_loading">Iyangeza...</string>
+    <string name="scheduled_canceled">Umlayezo ohleliwe ukhanseliwe</string>
 </resources>

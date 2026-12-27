@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Jauna ziņa</string>
     <string name="shortcut_archive">Arhīvs</string>
     <string name="shortcut_chat_long">Tērzējiet ar %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · Atlikusi %2$d</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · Atlikušais %2$d</string>
     <string name="chat_sms_counter_a11y">Ziņojuma daļa %1$d, atlikušas %2$d rakstzīmes</string>
     <string name="settings_import_title">Importēt sarunas</string>
     <string name="settings_import_summary">Atjaunojiet ziņojumus no JSON eksporta vai SMS dublēšanas un atjaunošanas faila</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Mēģiniet vēlreiz ar biometrisko atbloķēšanu</string>
     <string name="mms_vcard_label">Sazināties</string>
     <string name="mms_vcard_open_failed">Nevarēja atvērt kontaktu</string>
+    <string name="chat_add_action">Pievienot</string>
+    <string name="chat_add_section_attach">Pievienojiet</string>
+    <string name="chat_add_section_message">Ziņa</string>
+    <string name="chat_mms_counter">MMS · %1$s no %2$s</string>
+    <string name="chat_sim_badge_a11y">Sūtīt no: %1$s</string>
+    <string name="chat_subject_hide">Paslēpt tēmu</string>
+    <string name="chat_subject_chip">Temats: %1$s</string>
+    <string name="chat_attach_remove_named">Noņemt %1$s</string>
+    <string name="scheduled_cancel_at">Atcelt ieplānoto ziņojumu %1$s</string>
+    <string name="chat_record_action">Ierakstīt balss ziņojumu</string>
+    <string name="chat_recording_failed">Nevarēja ierakstīt balss ziņojumu</string>
+    <string name="chat_voice_chip">Balss ziņa · %1$s</string>
+    <string name="chat_attach_loading">Notiek pievienošana…</string>
+    <string name="scheduled_canceled">Ieplānotais ziņojums ir atcelts</string>
 </resources>

@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">አዲስ መልእክት</string>
     <string name="shortcut_archive">ማህደር</string>
     <string name="shortcut_chat_long">ከ%1$s ጋር ተወያይ</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">ዩኒኮድ %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d ይቀራል</string>
+    <string name="chat_sms_counter_unicode">ዩኒኮድ %1$d · %2$d ይቀራል</string>
     <string name="chat_sms_counter_a11y">መልእክት ክፍል %1$d፣ %2$d ቁምፊዎች ይቀራሉ</string>
     <string name="settings_import_title">ንግግሮችን አስመጣ</string>
     <string name="settings_import_summary">ከJSON ወደ ውጭ መላክ ወይም የኤስኤምኤስ ምትኬ እና እነበረበት መልስ ፋይል ወደነበሩበት ይመልሱ</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">የባዮሜትሪክ መክፈቻን እንደገና ይሞክሩ</string>
     <string name="mms_vcard_label">ተገናኝ</string>
     <string name="mms_vcard_open_failed">እውቂያ መክፈት አልተቻለም</string>
+    <string name="chat_add_action">አክል</string>
+    <string name="chat_add_section_attach">ያያይዙ</string>
+    <string name="chat_add_section_message">መልእክት</string>
+    <string name="chat_mms_counter">ኤምኤምኤስ · %1$s ከ%2$s</string>
+    <string name="chat_sim_badge_a11y">ከ %1$s ላክ</string>
+    <string name="chat_subject_hide">ርዕሰ ጉዳዩን ደብቅ</string>
+    <string name="chat_subject_chip">ርዕሰ ጉዳይ፡ %1$s</string>
+    <string name="chat_attach_remove_named">%1$s አስወግድ</string>
+    <string name="scheduled_cancel_at">ለ%1$s የታቀደውን መልእክት ሰርዝ</string>
+    <string name="chat_record_action">የድምጽ መልእክት ይቅረጹ</string>
+    <string name="chat_recording_failed">የድምጽ መልእክቱን መቅዳት አልተቻለም</string>
+    <string name="chat_voice_chip">የድምጽ መልእክት · %1$s</string>
+    <string name="chat_attach_loading">በማከል ላይ…</string>
+    <string name="scheduled_canceled">መርሐግብር የተያዘለት መልእክት ተሰርዟል።</string>
 </resources>

@@ -32,13 +32,11 @@ import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
@@ -50,7 +48,6 @@ import androidx.compose.material.icons.automirrored.filled.Chat
 import androidx.compose.material.icons.filled.Alarm
 import androidx.compose.material.icons.filled.Call
 import androidx.compose.material.icons.filled.CheckCircle
-import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.ContentCopy
 import androidx.compose.material.icons.filled.DateRange
 import androidx.compose.material.icons.filled.ErrorOutline
@@ -69,7 +66,6 @@ import androidx.compose.material.icons.filled.Report
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.filled.Share
 import androidx.compose.material.icons.filled.Snooze
-import androidx.compose.material.icons.outlined.Schedule
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -95,6 +91,7 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.snapshotFlow
+import androidx.compose.runtime.withFrameNanos
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -104,6 +101,7 @@ import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.platform.LocalSoftwareKeyboardController
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
@@ -127,10 +125,13 @@ import com.m4isper.messagesapp.domain.model.ScheduledMessage
 import com.m4isper.messagesapp.domain.model.SendFailureReason
 import com.m4isper.messagesapp.domain.model.SimInfo
 import com.m4isper.messagesapp.domain.util.ignoreFailure
+import com.m4isper.messagesapp.presentation.chat.components.ChatComposerTray
 import com.m4isper.messagesapp.presentation.chat.components.MessageBubble
 import com.m4isper.messagesapp.presentation.chat.components.MessageComposer
 import com.m4isper.messagesapp.presentation.chat.components.ReplyPreview
-import com.m4isper.messagesapp.presentation.chat.components.SimSelector
+import com.m4isper.messagesapp.presentation.chat.components.SimPickerSheet
+import com.m4isper.messagesapp.presentation.chat.components.VoiceRecordingBar
+import com.m4isper.messagesapp.presentation.chat.components.simBadgeLabel
 import com.m4isper.messagesapp.presentation.common.Loadable
 import com.m4isper.messagesapp.presentation.common.contacts.addContact
 import com.m4isper.messagesapp.presentation.common.contacts.dialNumber
@@ -139,7 +140,6 @@ import com.m4isper.messagesapp.presentation.common.contacts.pickContactIntent
 import com.m4isper.messagesapp.presentation.common.format.displayLabel
 import com.m4isper.messagesapp.presentation.common.format.formatChatDayHeader
 import com.m4isper.messagesapp.presentation.common.format.formatMessageDateTime
-import com.m4isper.messagesapp.presentation.common.format.formatMessageTime
 import com.m4isper.messagesapp.presentation.common.format.rememberTimePattern
 import com.m4isper.messagesapp.presentation.common.permissions.hasPermission
 import com.m4isper.messagesapp.presentation.security.AppLockScreen
@@ -222,8 +222,12 @@ fun ChatScreen(
     // Фокус с клавиатуры внутри чата: на широком экране он решает, кому адресованы горячие клавиши.
     var chatHasFocus by remember { mutableStateOf(false) }
     val inputFocusRequester = remember { FocusRequester() }
+    val subjectFocusRequester = remember { FocusRequester() }
+    var focusSubjectRequested by remember { mutableStateOf(false) }
+    var subjectEditing by remember { mutableStateOf(false) }
     val chatRootFocusRequester = remember { FocusRequester() }
     val keyboard = LocalSoftwareKeyboardController.current
+    val focusManager = LocalFocusManager.current
     var searchOpen by remember { mutableStateOf(false) }
     var searchQuery by remember { mutableStateOf("") }
     var matchIndex by remember { mutableStateOf(0) }
@@ -285,6 +289,10 @@ fun ChatScreen(
         if (voiceRecorder.start()) {
             recordingSeconds = 0
             recordingStartedAt = SystemClock.elapsedRealtime()
+            focusManager.clearFocus()
+            keyboard?.hide()
+        } else {
+            Toast.makeText(context, R.string.chat_recording_failed, Toast.LENGTH_SHORT).show()
         }
     }
     val recordPermission =
@@ -295,6 +303,13 @@ fun ChatScreen(
                 Toast.makeText(context, R.string.chat_recording_denied, Toast.LENGTH_SHORT).show()
             }
         }
+    val startVoiceRecording: () -> Unit = {
+        if (hasPermission(context, Manifest.permission.RECORD_AUDIO)) {
+            startRecording()
+        } else {
+            recordPermission.launch(Manifest.permission.RECORD_AUDIO)
+        }
+    }
     LaunchedEffect(recordingStartedAt) {
         val started = recordingStartedAt ?: return@LaunchedEffect
         while (true) {
@@ -434,7 +449,23 @@ fun ChatScreen(
         onHandled = viewModel::onEventHandled,
         onRetry = viewModel::retry,
     )
+    // Тема MMS выбрана в листе «+»: переводим фокус в появившееся поле темы,
+    // иначе набранный текст продолжает уходить в тело сообщения.
+    LaunchedEffect(focusSubjectRequested, uiState.subjectVisible) {
+        if (focusSubjectRequested && uiState.subjectVisible) {
+            withFrameNanos { }
+            ignoreFailure { subjectFocusRequester.requestFocus() }
+            keyboard?.show()
+            focusSubjectRequested = false
+        }
+    }
+    // Тема скрыта (отправка, очистка, смена диалога) — поле правки больше не нужно.
+    LaunchedEffect(uiState.subjectVisible) {
+        if (!uiState.subjectVisible) subjectEditing = false
+    }
     val copiedText = stringResource(R.string.chat_copied)
+    val scheduledCanceledText = stringResource(R.string.scheduled_canceled)
+    val undoText = stringResource(R.string.action_undo)
     val spamMovedText = stringResource(R.string.chat_spam_moved)
     val spamRulesAction = stringResource(R.string.spam_rules_title)
     val onCopyOtp: (String) -> Unit = { code -> copyToClipboard(context, code, copiedText) }
@@ -650,13 +681,21 @@ fun ChatScreen(
                 onSelectSim = viewModel::chooseSim,
                 focusRequester = inputFocusRequester,
                 scheduled = chatScheduled,
-                onCancelScheduled = viewModel::cancelScheduled,
-                onTemplatesClick =
-                    if (uiState.templates.isNotEmpty()) {
-                        { templatesOpen = true }
-                    } else {
-                        null
-                    },
+                onCancelScheduled = { id ->
+                    val item = chatScheduled.firstOrNull { it.id == id }
+                    viewModel.cancelScheduled(id)
+                    if (item != null) {
+                        scope.launch {
+                            val result =
+                                snackbarHostState.showSnackbar(
+                                    message = scheduledCanceledText,
+                                    actionLabel = undoText,
+                                    duration = SnackbarDuration.Long,
+                                )
+                            if (result == SnackbarResult.ActionPerformed) viewModel.restoreScheduled(item)
+                        }
+                    }
+                },
                 templateSuggestions =
                     if (uiState.draft.isBlank() &&
                         !selectionMode
@@ -670,30 +709,41 @@ fun ChatScreen(
                         applyReplyTemplate(uiState.draft, applyTemplateVariables(template.text, uiState.title)),
                     )
                 },
-                onScheduleClick =
-                    if (uiState.draft.isNotBlank() ||
-                        uiState.attachments.isNotEmpty() ||
-                        uiState.subject.isNotBlank()
-                    ) {
-                        { scheduleOpen = true }
-                    } else {
-                        null
-                    },
                 attachments = uiState.attachments,
                 isAttaching = uiState.isAttaching,
-                onAttachClick = { attachmentSheetOpen = true },
+                onAddClick = { attachmentSheetOpen = true },
+                onMicClick = startVoiceRecording,
                 onRemoveAttachment = viewModel::removeAttachment,
                 subject = uiState.subject,
                 subjectVisible = uiState.subjectVisible,
+                subjectEditing = subjectEditing,
                 onSubjectChange = viewModel::onSubjectChange,
-                onHideSubject = viewModel::hideSubjectField,
+                onHideSubject = {
+                    subjectEditing = false
+                    viewModel.hideSubjectField()
+                },
+                onSubjectEditingDone = {
+                    subjectEditing = false
+                    if (uiState.subject.isBlank()) viewModel.hideSubjectField()
+                },
+                onSubjectChipClick = {
+                    subjectEditing = true
+                    focusSubjectRequested = true
+                },
+                subjectFocusRequester = subjectFocusRequester,
                 replyTo = replyPreview,
                 onCancelReply = viewModel::cancelReply,
                 recordingSeconds = recordingStartedAt?.let { recordingSeconds },
                 onStopRecording = {
+                    val seconds = recordingSeconds
                     recordingStartedAt = null
                     recordingSeconds = 0
-                    voiceRecorder.stop()?.let { uri -> viewModel.addAttachments(listOf(uri)) }
+                    val uri = voiceRecorder.stop()
+                    if (uri != null) {
+                        viewModel.addVoiceAttachment(uri, seconds)
+                    } else {
+                        Toast.makeText(context, R.string.chat_recording_failed, Toast.LENGTH_SHORT).show()
+                    }
                 },
                 onCancelRecording = {
                     recordingStartedAt = null
@@ -912,11 +962,7 @@ fun ChatScreen(
             },
             onVoice = {
                 attachmentSheetOpen = false
-                if (hasPermission(context, Manifest.permission.RECORD_AUDIO)) {
-                    startRecording()
-                } else {
-                    recordPermission.launch(Manifest.permission.RECORD_AUDIO)
-                }
+                startVoiceRecording()
             },
             onContact = {
                 attachmentSheetOpen = false
@@ -934,8 +980,31 @@ fun ChatScreen(
             },
             onSubject = {
                 attachmentSheetOpen = false
+                subjectEditing = true
                 viewModel.showSubjectField()
+                focusSubjectRequested = true
             },
+            onTemplates =
+                if (uiState.templates.isNotEmpty()) {
+                    {
+                        attachmentSheetOpen = false
+                        templatesOpen = true
+                    }
+                } else {
+                    null
+                },
+            onSchedule =
+                if (uiState.draft.isNotBlank() ||
+                    uiState.attachments.isNotEmpty() ||
+                    uiState.subject.isNotBlank()
+                ) {
+                    {
+                        attachmentSheetOpen = false
+                        scheduleOpen = true
+                    }
+                } else {
+                    null
+                },
             onDismiss = { attachmentSheetOpen = false },
         )
     }
@@ -1217,135 +1286,99 @@ private fun ChatBottomBar(
     focusRequester: FocusRequester?,
     scheduled: List<ScheduledMessage>,
     onCancelScheduled: (String) -> Unit,
-    onTemplatesClick: (() -> Unit)?,
     templateSuggestions: List<MessageTemplate>,
     onTemplateSuggestion: (MessageTemplate) -> Unit,
-    onScheduleClick: (() -> Unit)?,
     attachments: List<MmsAttachmentDraft>,
     isAttaching: Boolean,
-    onAttachClick: () -> Unit,
+    onAddClick: () -> Unit,
+    onMicClick: () -> Unit,
     onRemoveAttachment: (Int) -> Unit,
     subject: String,
     subjectVisible: Boolean,
+    subjectEditing: Boolean,
     onSubjectChange: (String) -> Unit,
     onHideSubject: () -> Unit,
+    onSubjectEditingDone: () -> Unit,
+    onSubjectChipClick: () -> Unit,
+    subjectFocusRequester: FocusRequester?,
     replyTo: ReplyPreview?,
     onCancelReply: () -> Unit,
     recordingSeconds: Int?,
     onStopRecording: () -> Unit,
     onCancelRecording: () -> Unit,
 ) {
+    var simSheetOpen by remember { mutableStateOf(false) }
+    val badgeLabel = simBadgeLabel(sims = sims, chosenSimId = chosenSimId, defaultSimId = defaultSimId)
+    val showTray =
+        replyTo != null ||
+            attachments.isNotEmpty() ||
+            isAttaching ||
+            subjectVisible ||
+            scheduled.isNotEmpty() ||
+            templateSuggestions.isNotEmpty()
     ReadingWidth {
         Column {
-            // Чип выбора SIM имеет смысл только при нескольких активных картах.
-            if (sims.size > 1) {
-                SimSelector(
-                    sims = sims,
-                    chosenSimId = chosenSimId,
-                    defaultSimId = defaultSimId,
-                    onSelect = onSelectSim,
-                )
-            }
-            if (scheduled.isNotEmpty()) {
-                ScheduledMessagesRow(scheduled = scheduled, onCancel = onCancelScheduled)
-            }
             if (recordingSeconds != null) {
-                VoiceRecordingRow(
+                VoiceRecordingBar(
                     seconds = recordingSeconds,
                     onStop = onStopRecording,
                     onCancel = onCancelRecording,
                 )
-            }
-            if (templateSuggestions.isNotEmpty()) {
-                TemplateSuggestionsRow(
-                    suggestions = templateSuggestions,
-                    onPick = onTemplateSuggestion,
+            } else {
+                val tray: (@Composable () -> Unit)? =
+                    if (showTray) {
+                        {
+                            ChatComposerTray(
+                                replyTo = replyTo,
+                                onCancelReply = onCancelReply,
+                                attachments = attachments,
+                                onRemoveAttachment = onRemoveAttachment,
+                                subject = subject,
+                                subjectEditing = subjectEditing,
+                                onSubjectChange = onSubjectChange,
+                                onSubjectEditingDone = onSubjectEditingDone,
+                                onSubjectChipClick = onSubjectChipClick,
+                                onHideSubject = onHideSubject,
+                                subjectFocusRequester = subjectFocusRequester,
+                                scheduled = scheduled,
+                                onCancelScheduled = onCancelScheduled,
+                                suggestions = templateSuggestions,
+                                onSuggestion = onTemplateSuggestion,
+                                isAttaching = isAttaching,
+                            )
+                        }
+                    } else {
+                        null
+                    }
+                MessageComposer(
+                    draft = draft,
+                    onDraftChange = onDraftChange,
+                    onSend = onSend,
+                    sending = sending,
+                    focusRequester = focusRequester,
+                    onAddClick = onAddClick,
+                    onMicClick = onMicClick,
+                    attachments = attachments,
+                    isAttaching = isAttaching,
+                    subject = subject,
+                    tray = tray,
+                    simBadgeLabel = badgeLabel,
+                    onSimBadgeClick = { simSheetOpen = true },
                 )
             }
-            MessageComposer(
-                draft = draft,
-                onDraftChange = onDraftChange,
-                onSend = onSend,
-                sending = sending,
-                focusRequester = focusRequester,
-                onTemplatesClick = onTemplatesClick,
-                onScheduleClick = onScheduleClick,
-                attachments = attachments,
-                isAttaching = isAttaching,
-                onAttachClick = onAttachClick,
-                onRemoveAttachment = onRemoveAttachment,
-                subject = subject,
-                subjectVisible = subjectVisible,
-                onSubjectChange = onSubjectChange,
-                onHideSubject = onHideSubject,
-                replyTo = replyTo,
-                onCancelReply = onCancelReply,
-            )
         }
     }
-}
-
-/** Плашка отложенного сообщения над композером: время отправки, превью и отмена. */
-@Composable
-private fun ScheduledMessagesRow(
-    scheduled: List<ScheduledMessage>,
-    onCancel: (String) -> Unit,
-) {
-    val spacing = LocalSpacing.current
-    val zone = remember { ZoneId.systemDefault() }
-    val locale = LocalConfiguration.current.locales[0]
-    val timePattern = rememberTimePattern()
-    Column(
-        modifier = Modifier.fillMaxWidth().padding(horizontal = spacing.m, vertical = spacing.xs),
-        verticalArrangement = Arrangement.spacedBy(spacing.xs),
-    ) {
-        scheduled.forEach { item ->
-            Row(
-                modifier =
-                    Modifier
-                        .fillMaxWidth()
-                        .clip(MaterialTheme.shapes.medium)
-                        .background(MaterialTheme.colorScheme.surfaceContainerHigh)
-                        .padding(start = spacing.s, end = spacing.xs),
-                verticalAlignment = Alignment.CenterVertically,
-            ) {
-                Icon(
-                    imageVector = Icons.Outlined.Schedule,
-                    contentDescription = null,
-                    tint = MaterialTheme.colorScheme.onSurfaceVariant,
-                    modifier = Modifier.size(SCHEDULED_ICON_SIZE),
-                )
-                Spacer(modifier = Modifier.width(spacing.xs))
-                Column(modifier = Modifier.weight(1f).padding(vertical = spacing.xs)) {
-                    Text(
-                        text =
-                            stringResource(
-                                R.string.scheduled_label,
-                                formatMessageTime(item.sendAtMillis, zone, locale, timePattern),
-                            ),
-                        style = MaterialTheme.typography.labelMedium,
-                        color = MaterialTheme.colorScheme.onSurface,
-                    )
-                    Text(
-                        text = item.body,
-                        style = MaterialTheme.typography.bodySmall,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                        maxLines = 1,
-                        overflow = TextOverflow.Ellipsis,
-                    )
-                }
-                IconButton(
-                    onClick = { onCancel(item.id) },
-                    modifier = Modifier.size(SCHEDULED_CANCEL_SIZE).testTag("scheduled_cancel"),
-                ) {
-                    Icon(
-                        imageVector = Icons.Filled.Close,
-                        contentDescription = stringResource(R.string.scheduled_cancel),
-                        modifier = Modifier.size(SCHEDULED_ICON_SIZE),
-                    )
-                }
-            }
-        }
+    if (simSheetOpen && sims.size > 1) {
+        SimPickerSheet(
+            sims = sims,
+            chosenSimId = chosenSimId,
+            defaultSimId = defaultSimId,
+            onSelect = { subscriptionId ->
+                simSheetOpen = false
+                onSelectSim(subscriptionId)
+            },
+            onDismiss = { simSheetOpen = false },
+        )
     }
 }
 
@@ -2068,8 +2101,6 @@ private const val MMS_DIR = "mms"
 private const val MMS_FILE_PROVIDER_SUFFIX = "mmsfiles"
 private const val RECORDING_TICK_MS = 250L
 private const val MILLIS_PER_SECOND = 1000L
-private val SCHEDULED_ICON_SIZE = 16.dp
-private val SCHEDULED_CANCEL_SIZE = 36.dp
 private const val LOAD_OLDER_KEY = "load-older"
 private const val SKELETON_ROWS = 4
 private const val SKELETON_MIN_ALPHA = 0.35f

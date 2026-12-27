@@ -255,7 +255,7 @@
     <string name="shortcut_archive">Sunga vinthu</string>
     <string name="shortcut_chat_long">Chezgani na %1$s</string>
     <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unikhodi %1$d · %2$d</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d yakhalako</string>
     <string name="chat_sms_counter_a11y">Chigaŵa cha uthenga %1$d, %2$d malembo ghakukhalapo</string>
     <string name="settings_import_title">Kutumizga vyakudumbiskana</string>
     <string name="settings_import_summary">Bwezgeranipo mauthenga kufuma ku JSON kutumizgika panji SMS Backup &amp; Bwezgeranipo fayilo</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Yezgaso kujura vya biometric</string>
     <string name="mms_vcard_label">Kulumikizgana</string>
     <string name="mms_vcard_open_failed">Kutondeka kujura contact</string>
+    <string name="chat_add_action">Sazga</string>
+    <string name="chat_add_section_attach">Sazgako</string>
+    <string name="chat_add_section_message">Uthenga</string>
+    <string name="chat_mms_counter">MMS · %1$s ya %2$s</string>
+    <string name="chat_sim_badge_a11y">Tumirani kufuma ku: %1$s</string>
+    <string name="chat_subject_hide">Bisani nkhani</string>
+    <string name="chat_subject_chip">Nkhani: %1$s</string>
+    <string name="chat_attach_remove_named">Fumiskanipo %1$s</string>
+    <string name="scheduled_cancel_at">Kukanizga uthenga uwo ukanozgeka kwa %1$s</string>
+    <string name="chat_record_action">Lembani uthenga wa mazgu</string>
+    <string name="chat_recording_failed">Uthenga wa mazgu ukalembeka yayi</string>
+    <string name="chat_voice_chip">Uthenga wa mazgu · %1$s</string>
+    <string name="chat_attach_loading">Kusazgirapo...</string>
+    <string name="scheduled_canceled">Uthenga uwo ukanozgeka ukafumiskikapo</string>
 </resources>

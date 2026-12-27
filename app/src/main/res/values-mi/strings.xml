@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Karere hou</string>
     <string name="shortcut_archive">Pūranga</string>
     <string name="shortcut_chat_long">Kōrerorero me %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Waehereao %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d kei te toe</string>
+    <string name="chat_sms_counter_unicode">Waehereao %1$d · %2$d kei te toe</string>
     <string name="chat_sms_counter_a11y">Wāhanga karere %1$d, %2$d pūāhua e toe ana</string>
     <string name="settings_import_title">Kawemai nga korerorero</string>
     <string name="settings_import_summary">Whakaorangia nga karere mai i te kaweake JSON, he SMS Pūrua &amp; Whakaora kōnae ranei</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Ngana ano i te iriti biometric</string>
     <string name="mms_vcard_label">Whakapā</string>
     <string name="mms_vcard_open_failed">Kāore i taea te tūwhera hoapā</string>
+    <string name="chat_add_action">Tāpiri</string>
+    <string name="chat_add_section_attach">Whakapiri</string>
+    <string name="chat_add_section_message">Karere</string>
+    <string name="chat_mms_counter">MMS · %1$s o %2$s</string>
+    <string name="chat_sim_badge_a11y">Tukuna mai i: %1$s</string>
+    <string name="chat_subject_hide">Huna kaupapa</string>
+    <string name="chat_subject_chip">Kaupapa: %1$s</string>
+    <string name="chat_attach_remove_named">Tango %1$s</string>
+    <string name="scheduled_cancel_at">Whakakorehia te karere kua whakaritea mo %1$s</string>
+    <string name="chat_record_action">Tuhia te karere reo</string>
+    <string name="chat_recording_failed">Kāore i taea te tuhi i te karere reo</string>
+    <string name="chat_voice_chip">Karere reo · %1$s</string>
+    <string name="chat_attach_loading">Tāpiri…</string>
+    <string name="scheduled_canceled">Kua whakakorehia te karere kua whakaritea</string>
 </resources>

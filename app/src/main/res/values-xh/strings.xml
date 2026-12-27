@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Umyalezo omtsha</string>
     <string name="shortcut_archive">Gcina</string>
     <string name="shortcut_chat_long">Ncokola ne-%1$s</string>
-    <string name="chat_sms_counter">I-SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">I-Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">I-SMS %1$d · %2$d eseleyo</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d eseleyo</string>
     <string name="chat_sms_counter_a11y">Icandelo lomyalezo %1$d, %2$d oonobumba abaseleyo</string>
     <string name="settings_import_title">Ngenisa iincoko</string>
     <string name="settings_import_summary">Buyisela imiyalezo evela kwi-JSON yokuthumela ngaphandle okanye i-SMS Backup &amp; Buyisela ifayile</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Phinda uzame ukuvula ibhayometriki</string>
     <string name="mms_vcard_label">Qhagamshelana</string>
     <string name="mms_vcard_open_failed">Ayikwazanga ukuvula umfowunelwa</string>
+    <string name="chat_add_action">Yongeza</string>
+    <string name="chat_add_section_attach">Qhoboshela</string>
+    <string name="chat_add_section_message">Umyalezo</string>
+    <string name="chat_mms_counter">I-MMS · %1$s ye-%2$s</string>
+    <string name="chat_sim_badge_a11y">Thumela usuka ku: %1$s</string>
+    <string name="chat_subject_hide">Fihla umxholo</string>
+    <string name="chat_subject_chip">Umxholo: %1$s</string>
+    <string name="chat_attach_remove_named">Susa i-%1$s</string>
+    <string name="scheduled_cancel_at">Rhoxisa umyalezo ocwangcisiweyo we-%1$s</string>
+    <string name="chat_record_action">Rekhoda umyalezo welizwi</string>
+    <string name="chat_recording_failed">Ayikwazanga ukurekhoda umyalezo welizwi</string>
+    <string name="chat_voice_chip">Umyalezo welizwi · %1$s</string>
+    <string name="chat_attach_loading">Iyadibanisa...</string>
+    <string name="scheduled_canceled">Umyalezo ocwangcisiweyo urhoxisiwe</string>
 </resources>

@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Nýggj boð</string>
     <string name="shortcut_archive">Skráseta</string>
     <string name="shortcut_chat_long">Kjak við %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Einkoda %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$dagur · %2$dagur eftir</string>
+    <string name="chat_sms_counter_unicode">Einkoda %1$d · %2$d eftir</string>
     <string name="chat_sms_counter_a11y">Boðpartur %1$d, %2$d stavir eftir</string>
     <string name="settings_import_title">Innflyt samrøður</string>
     <string name="settings_import_summary">Endurnýggja boð frá einum JSON útflutningi ella einari SMS Backup &amp; Restore fílu</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Royn biometriskt upplæsing aftur</string>
     <string name="mms_vcard_label">Samband</string>
     <string name="mms_vcard_open_failed">Kundi ikki opna kontaktina</string>
+    <string name="chat_add_action">Leggja avtrat</string>
+    <string name="chat_add_section_attach">Festa</string>
+    <string name="chat_add_section_message">Boð</string>
+    <string name="chat_mms_counter">MMS · %1$s av %2$s</string>
+    <string name="chat_sim_badge_a11y">Send frá: %1$s</string>
+    <string name="chat_subject_hide">Fjal evnið</string>
+    <string name="chat_subject_chip">Evni: %1$s</string>
+    <string name="chat_attach_remove_named">Strika %1$s</string>
+    <string name="scheduled_cancel_at">Avlýs skipað boð fyri %1$s</string>
+    <string name="chat_record_action">Tak talboð upp</string>
+    <string name="chat_recording_failed">Kundi ikki taka talboðini upp</string>
+    <string name="chat_voice_chip">Talboð · %1$s</string>
+    <string name="chat_attach_loading">Leggja afturat...</string>
+    <string name="scheduled_canceled">Ætlað boð avlýst</string>
 </resources>

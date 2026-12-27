@@ -255,7 +255,7 @@
     <string name="shortcut_archive">Tashtlann</string>
     <string name="shortcut_chat_long">Caghlaa lesh %1$s</string>
     <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Uncode %1$d · %2$d</string>
+    <string name="chat_sms_counter_unicode">Uncode %1$d · %2$d er-mayrn</string>
     <string name="chat_sms_counter_a11y">Part teacht %1$d, %2$d lioaryn ta er-mayrn</string>
     <string name="settings_import_title">Import caghlaaghyn</string>
     <string name="settings_import_summary">Reayll teachtyn veih export JSON ny coadan SMS Backup &amp; Restore</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Feayrish y biometric</string>
     <string name="mms_vcard_label">Cur-lhiat</string>
     <string name="mms_vcard_open_failed">Cha b\'aashagh y cho-chowrey</string>
+    <string name="chat_add_action">Cur er</string>
+    <string name="chat_add_section_attach">Greimmey</string>
+    <string name="chat_add_section_message">Chaghteraght</string>
+    <string name="chat_mms_counter">MMS · %1$s of %2$s</string>
+    <string name="chat_sim_badge_a11y">Cur veih: %1$s</string>
+    <string name="chat_subject_hide">Foddee cur-my-ner</string>
+    <string name="chat_subject_chip">Cur-my-ner: %1$s</string>
+    <string name="chat_attach_remove_named">Cur magh %1$s</string>
+    <string name="scheduled_cancel_at">Cur stiagh teacht skeealt son %1$s</string>
+    <string name="chat_record_action">Record y ghlare</string>
+    <string name="chat_recording_failed">Cha b\'aashagh y theayr goan y scrieu</string>
+    <string name="chat_voice_chip">Teaghlagh goan · %1$s</string>
+    <string name="chat_attach_loading">Cur rish...</string>
+    <string name="scheduled_canceled">Teaghlagh er ny scughey</string>
 </resources>

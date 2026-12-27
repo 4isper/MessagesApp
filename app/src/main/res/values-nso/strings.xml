@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Molaetša o mofsa</string>
     <string name="shortcut_archive">Bokgobadingwalo</string>
     <string name="shortcut_chat_long">Moqoqo le %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d e šetše</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d e šetše</string>
     <string name="chat_sms_counter_a11y">Karolo ya molaetša %1$d, %2$d ditlhaka tše di šetšego</string>
     <string name="settings_import_title">Tsenya dipoledišano ka ntle</string>
     <string name="settings_import_summary">Bušetša melaetša go tšwa go thomelontle ya JSON goba faele ya SMS Backup &amp; Restore</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Leka gape go notlolla biometric</string>
     <string name="mms_vcard_label">Kgokaganyo</string>
     <string name="mms_vcard_open_failed">Ga se a kgona go bula kgokagano</string>
+    <string name="chat_add_action">Hlakanya</string>
+    <string name="chat_add_section_attach">Kgomaretša</string>
+    <string name="chat_add_section_message">Molaetša</string>
+    <string name="chat_mms_counter">MMS · %1$s of %2$s</string>
+    <string name="chat_sim_badge_a11y">Romela go tšwa go: %1$s</string>
+    <string name="chat_subject_hide">Pata taba</string>
+    <string name="chat_subject_chip">Taba: %1$s</string>
+    <string name="chat_attach_remove_named">Tlosa %1$s</string>
+    <string name="scheduled_cancel_at">Khansela molaetša wo o rulagantšwego bakeng sa %1$s</string>
+    <string name="chat_record_action">Rekota molaetša wa lentšu</string>
+    <string name="chat_recording_failed">Ga se a kgona go rekota molaetša wa lentšu</string>
+    <string name="chat_voice_chip">Molaetša wa lentšu · %1$s</string>
+    <string name="chat_attach_loading">Go tlaleletša...</string>
+    <string name="scheduled_canceled">Molaetša wo o rulagantšwego o phumotšwe</string>
 </resources>

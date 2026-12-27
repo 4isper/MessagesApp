@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Balon mensahe</string>
     <string name="shortcut_archive">Daan iran koleksion</string>
     <string name="shortcut_chat_long">Mitongtong ed %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d left</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d left</string>
     <string name="chat_sms_counter_a11y">Say parte na mensahe %1$d, %2$d ya karakter so nakekeraan</string>
     <string name="settings_import_title">Import conversations</string>
     <string name="settings_import_summary">Ipawil iray mensahe manlapud JSON export odino SMS Backup &amp; Restore file</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Salien lamet so biometric unlock</string>
     <string name="mms_vcard_label">Kontak</string>
     <string name="mms_vcard_open_failed">Ag nalukasan so kontak</string>
+    <string name="chat_add_action">Iyarum</string>
+    <string name="chat_add_section_attach">Ikabit</string>
+    <string name="chat_add_section_message">Mensahe</string>
+    <string name="chat_mms_counter">MMS · %1$s na %2$s</string>
+    <string name="chat_sim_badge_a11y">Ipawit manlapud: %1$s</string>
+    <string name="chat_subject_hide">Itago so tema</string>
+    <string name="chat_subject_chip">Tema: %1$s</string>
+    <string name="chat_attach_remove_named">Ekalen so %1$s</string>
+    <string name="scheduled_cancel_at">Kanselaen so akaeskedyul ya mensahe parad %1$s</string>
+    <string name="chat_record_action">Irekord so boses ya mensahe</string>
+    <string name="chat_recording_failed">Agko narekord so boses ya mensahe</string>
+    <string name="chat_voice_chip">Voice message · %1$s</string>
+    <string name="chat_attach_loading">Mangiyarum...</string>
+    <string name="scheduled_canceled">Kanselado so akaeskedyul ya mensahe</string>
 </resources>

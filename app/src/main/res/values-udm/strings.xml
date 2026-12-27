@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Выль ивортон</string>
     <string name="shortcut_archive">Архивировать</string>
     <string name="shortcut_chat_long">%1$s-эн чат</string>
-    <string name="chat_sms_counter">СМС %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Юникод %1$d · %2$d</string>
+    <string name="chat_sms_counter">СМС %1$d · %2$d кылиз</string>
+    <string name="chat_sms_counter_unicode">Юникод %1$d · %2$d кылиз</string>
     <string name="chat_sms_counter_a11y">Сообщение люкетэз %1$d, %2$d символъёс кылемын</string>
     <string name="settings_import_title">Импортировать вераськонъёс</string>
     <string name="settings_import_summary">JSON экспортысь яке SMS Backup &amp; Restore файлысь ивортонъёсты берыктон</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Биометрической разблокировкаез выльысь тырше</string>
     <string name="mms_vcard_label">Кусып возён</string>
     <string name="mms_vcard_open_failed">Контактэз усьтыны ӧз быгаты</string>
+    <string name="chat_add_action">Ватсаны</string>
+    <string name="chat_add_section_attach">Юнматыны</string>
+    <string name="chat_add_section_message">Сообщение</string>
+    <string name="chat_mms_counter">MMS · %1$s %2$s пӧлысь</string>
+    <string name="chat_sim_badge_a11y">Ыстэ: %1$s</string>
+    <string name="chat_subject_hide">Темаез лушканы</string>
+    <string name="chat_subject_chip">Тема: %1$s</string>
+    <string name="chat_attach_remove_named">%1$s поттыны</string>
+    <string name="scheduled_cancel_at">%1$s понна чаклам ивортонэз пытсано</string>
+    <string name="chat_record_action">Куараез гожтыны</string>
+    <string name="chat_recording_failed">Куараез гожтыны ӧз быгаты</string>
+    <string name="chat_voice_chip">Куараен ивортон · %1$s</string>
+    <string name="chat_attach_loading">Ӵошатыса...</string>
+    <string name="scheduled_canceled">Чаклам ивортон пытсамын</string>
 </resources>

@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Hafatra vaovao</string>
     <string name="shortcut_archive">tahiry</string>
     <string name="shortcut_chat_long">Miresaka amin\'ny %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d sisa</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d sisa</string>
     <string name="chat_sms_counter_a11y">Fizarana hafatra %1$d, %2$d tarehintsoratra sisa</string>
     <string name="settings_import_title">Manafatra resaka</string>
     <string name="settings_import_summary">Avereno ny hafatra avy amin\'ny fanondranana JSON na rakitra SMS Backup &amp; Restore</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Andramo indray ny fanokafana biometrika</string>
     <string name="mms_vcard_label">Contact</string>
     <string name="mms_vcard_open_failed">Tsy afaka nanokatra fifandraisana</string>
+    <string name="chat_add_action">hametraka</string>
+    <string name="chat_add_section_attach">mampiditra</string>
+    <string name="chat_add_section_message">hAFATRA</string>
+    <string name="chat_mms_counter">MMS · %1$s amin\'ny %2$s</string>
+    <string name="chat_sim_badge_a11y">Alefaso avy amin\'ny: %1$s</string>
+    <string name="chat_subject_hide">Afeno ny lohahevitra</string>
+    <string name="chat_subject_chip">Lohahevitra: %1$s</string>
+    <string name="chat_attach_remove_named">Esory ny %1$s</string>
+    <string name="scheduled_cancel_at">Foana ny hafatra voalahatra ho an\'ny %1$s</string>
+    <string name="chat_record_action">Raketo hafatra feo</string>
+    <string name="chat_recording_failed">Tsy afaka nandrakitra ny hafatra feo</string>
+    <string name="chat_voice_chip">Hafatra am-peo · %1$s</string>
+    <string name="chat_attach_loading">Manampy…</string>
+    <string name="scheduled_canceled">Nofoanana ny hafatra voalahatra</string>
 </resources>

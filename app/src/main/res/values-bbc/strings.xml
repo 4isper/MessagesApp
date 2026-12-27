@@ -255,7 +255,7 @@
     <string name="shortcut_archive">Partinggal</string>
     <string name="shortcut_chat_long">Manghatai dohot %1$s</string>
     <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unikode %1$d · %2$d</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d tinggal</string>
     <string name="chat_sms_counter_a11y">Bagian barita %1$d, %2$d karakter na tading</string>
     <string name="settings_import_title">Impor panghataion .</string>
     <string name="settings_import_summary">Paulak ma barita sian ekspor JSON manang file Cadangan &amp; Pulihon SMS .</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Coba ma muse mambuka kunci biometrik</string>
     <string name="mms_vcard_label">Guitan</string>
     <string name="mms_vcard_open_failed">Dang boi dibuka kontak</string>
+    <string name="chat_add_action">Manambai</string>
+    <string name="chat_add_section_attach">Mandalhop</string>
+    <string name="chat_add_section_message">Tona</string>
+    <string name="chat_mms_counter">MMS · %1$s of %2$s</string>
+    <string name="chat_sim_badge_a11y">Kirim sian: %1$s</string>
+    <string name="chat_subject_hide">Tabunihon topik</string>
+    <string name="chat_subject_chip">Topik: %1$s</string>
+    <string name="chat_attach_remove_named">Hapus ma %1$s</string>
+    <string name="scheduled_cancel_at">Batalhon ma barita na dijadwalhon tu %1$s</string>
+    <string name="chat_record_action">Rekam pesan suara .</string>
+    <string name="chat_recording_failed">Dang boi direkam pesan suara .</string>
+    <string name="chat_voice_chip">Pesan suara · %1$s</string>
+    <string name="chat_attach_loading">Manambai...</string>
+    <string name="scheduled_canceled">Pesan na dijadwalhon dibatalhon</string>
 </resources>

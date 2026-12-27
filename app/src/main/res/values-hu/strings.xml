@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Új üzenet</string>
     <string name="shortcut_archive">Archívum</string>
     <string name="shortcut_chat_long">Csevegés: %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d van hátra</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d van hátra</string>
     <string name="chat_sms_counter_a11y">Üzenet %1$d rész, %2$d karakter van hátra</string>
     <string name="settings_import_title">Beszélgetések importálása</string>
     <string name="settings_import_summary">Üzenetek visszaállítása JSON-exportálásból vagy SMS biztonsági mentési és visszaállítási fájlból</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Próbálja újra a biometrikus feloldást</string>
     <string name="mms_vcard_label">Érintkezés</string>
     <string name="mms_vcard_open_failed">Nem sikerült megnyitni a névjegyet</string>
+    <string name="chat_add_action">Hozzáadás</string>
+    <string name="chat_add_section_attach">Csatolás</string>
+    <string name="chat_add_section_message">Üzenet</string>
+    <string name="chat_mms_counter">MMS · %2$s/%1$s</string>
+    <string name="chat_sim_badge_a11y">Küldés innen: %1$s</string>
+    <string name="chat_subject_hide">Tárgy elrejtése</string>
+    <string name="chat_subject_chip">Tárgy: %1$s</string>
+    <string name="chat_attach_remove_named">%1$s eltávolítása</string>
+    <string name="scheduled_cancel_at">Ütemezett üzenet törlése %1$s számára</string>
+    <string name="chat_record_action">Hangüzenet rögzítése</string>
+    <string name="chat_recording_failed">Nem sikerült rögzíteni a hangüzenetet</string>
+    <string name="chat_voice_chip">Hangüzenet · %1$s</string>
+    <string name="chat_attach_loading">Hozzáadás…</string>
+    <string name="scheduled_canceled">Ütemezett üzenet törölve</string>
 </resources>

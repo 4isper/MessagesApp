@@ -255,7 +255,7 @@
     <string name="shortcut_archive">Архив</string>
     <string name="shortcut_chat_long">Чат %1$s дорӧ .</string>
     <string name="chat_sms_counter">СМС %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Юникод %1$d · %2$d .</string>
+    <string name="chat_sms_counter_unicode">Юникод %1$d · %2$d кольӧма .</string>
     <string name="chat_sms_counter_a11y">Юӧр юкӧн %1$d, %2$d символ кольӧма</string>
     <string name="settings_import_title">Импортируйтны сёрнитчӧмъяс .</string>
     <string name="settings_import_summary">Восстановитны юӧръяс JSON экспортысь либӧ SMS Backup &amp; Restore файлысь .</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Перепробуйте биометрический разблокировка .</string>
     <string name="mms_vcard_label">Йитӧд</string>
     <string name="mms_vcard_open_failed">Эз вермы восьтыны контакт .</string>
+    <string name="chat_add_action">Содтыны</string>
+    <string name="chat_add_section_attach">Содтыны</string>
+    <string name="chat_add_section_message">Юӧр</string>
+    <string name="chat_mms_counter">ММС · %1$s %2$s дорысь</string>
+    <string name="chat_sim_badge_a11y">Ыстыны: %1$s .</string>
+    <string name="chat_subject_hide">Пыртны тема .</string>
+    <string name="chat_subject_chip">Тема: %1$s .</string>
+    <string name="chat_attach_remove_named">Лэдзны %1$s .</string>
+    <string name="scheduled_cancel_at">Отмена планӧвӧй юӧр %1$s вылӧ .</string>
+    <string name="chat_record_action">Запись гӧлӧсӧн юӧр .</string>
+    <string name="chat_recording_failed">Гӧлӧсӧн юӧрсӧ эз вермы гижны .</string>
+    <string name="chat_voice_chip">Гӧлӧсӧн юӧртӧм · %1$s</string>
+    <string name="chat_attach_loading">Содтӧд...</string>
+    <string name="scheduled_canceled">Планӧвӧй юӧр бырӧдӧма .</string>
 </resources>

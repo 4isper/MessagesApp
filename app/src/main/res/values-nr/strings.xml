@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Umlayezo omutjha</string>
     <string name="shortcut_archive">Ibulungelomlando</string>
     <string name="shortcut_chat_long">Xoxa no-%1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">I-Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">I-SMS %1$d · %2$d isele</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d kwesokunxele</string>
     <string name="chat_sms_counter_a11y">Ingcenye yomlayezo %1$d, %2$d iinhlamvu eziseleko</string>
     <string name="settings_import_title">Ukungenisa iingcoco</string>
     <string name="settings_import_summary">Buyisela imilayezo evela ekuthunyelweni kwe-JSON nofana ifayela lokubuyisela i-SMS</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Linga godu ukuvula nge-biometric</string>
     <string name="mms_vcard_label">Ukuthintana</string>
     <string name="mms_vcard_open_failed">Angeze kwakghona ukuvula ukuthintana</string>
+    <string name="chat_add_action">Ukungezelela</string>
+    <string name="chat_add_section_attach">Namathisela</string>
+    <string name="chat_add_section_message">Umlayezo</string>
+    <string name="chat_mms_counter">MMS · %1$s of %2$s</string>
+    <string name="chat_sim_badge_a11y">Thumela ukusuka: %1$s</string>
+    <string name="chat_subject_hide">Fihla isihloko</string>
+    <string name="chat_subject_chip">Isihloko: %1$s</string>
+    <string name="chat_attach_remove_named">Susa %1$s</string>
+    <string name="scheduled_cancel_at">Khansela umlayezo ohleliweko we-%1$s</string>
+    <string name="chat_record_action">Rekhoda umlayezo wephimbo</string>
+    <string name="chat_recording_failed">Angeze kwakghona ukurekhoda umlayezo wephimbo</string>
+    <string name="chat_voice_chip">Umlayezo wephimbo · %1$s</string>
+    <string name="chat_attach_loading">Ukungezelela...</string>
+    <string name="scheduled_canceled">Umlayezo ohleliweko ukhanseliwe</string>
 </resources>

@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Bagong mensahe</string>
     <string name="shortcut_archive">Arkayb</string>
     <string name="shortcut_chat_long">Makipag-olay sa %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d nawalat</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d wala</string>
     <string name="chat_sms_counter_a11y">An parte kan mensahe %1$d, %2$d na mga karakter an natatada</string>
     <string name="settings_import_title">Mag-import nin mga orolay</string>
     <string name="settings_import_summary">Ibalik an mga mensahe gikan sa sarong JSON export o sarong SMS Backup &amp; Restore file</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Probaran giraray an biometric unlock</string>
     <string name="mms_vcard_label">Kontakon</string>
     <string name="mms_vcard_open_failed">Dai nakabukas nin kontak</string>
+    <string name="chat_add_action">Dagdag</string>
+    <string name="chat_add_section_attach">Kadukot</string>
+    <string name="chat_add_section_message">Mensahe</string>
+    <string name="chat_mms_counter">MMS · %1$s kan %2$s</string>
+    <string name="chat_sim_badge_a11y">Ipadara gikan sa: %1$s</string>
+    <string name="chat_subject_hide">Itago an tema</string>
+    <string name="chat_subject_chip">Subject: %1$s</string>
+    <string name="chat_attach_remove_named">Haleon an %1$s</string>
+    <string name="scheduled_cancel_at">Kanselaron an nakatalaan na mensahe para sa %1$s</string>
+    <string name="chat_record_action">Irekord an boses na mensahe</string>
+    <string name="chat_recording_failed">Dai narekord an mensahe sa boses</string>
+    <string name="chat_voice_chip">Mensahe sa boses · %1$s</string>
+    <string name="chat_attach_loading">Nagdadagdag...</string>
+    <string name="scheduled_canceled">Kanselado an nakaiskedyul na mensahe</string>
 </resources>

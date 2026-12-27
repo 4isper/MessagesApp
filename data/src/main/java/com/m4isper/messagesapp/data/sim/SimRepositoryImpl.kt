@@ -32,6 +32,23 @@ class SimRepositoryImpl(
             readActiveSims()
         }
 
+    override suspend fun defaultSmsSimId(): Int? =
+        withContext(Dispatchers.IO) {
+            if (ContextCompat.checkSelfPermission(context, Manifest.permission.READ_PHONE_STATE) !=
+                PackageManager.PERMISSION_GRANTED
+            ) {
+                return@withContext null
+            }
+            try {
+                SubscriptionManager
+                    .getDefaultSmsSubscriptionId()
+                    .takeIf { it != SubscriptionManager.INVALID_SUBSCRIPTION_ID }
+            } catch (e: SecurityException) {
+                Log.w(TAG, "Default SMS subscription requires READ_PHONE_STATE", e)
+                null
+            }
+        }
+
     /**
      * Читает активные подписки. Разрешение READ_PHONE_STATE проверяется явно выше,
      * но lint не видит проверку перед свойством SubscriptionManager, поэтому

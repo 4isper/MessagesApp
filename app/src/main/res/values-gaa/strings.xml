@@ -255,7 +255,7 @@
     <string name="shortcut_archive">Nitoohe</string>
     <string name="shortcut_chat_long">Wiemɔ kɛ %1$s</string>
     <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Yunikod %1$d · %2$d</string>
+    <string name="chat_sms_counter_unicode">Yunikod %1$d · %2$d eshwɛ</string>
     <string name="chat_sms_counter_a11y">Shɛɛ sane fã %1$d, %2$d niŋmaa okadii ni eshwɛ</string>
     <string name="settings_import_title">Kɛ sanegbaai aba</string>
     <string name="settings_import_summary">Ku sɛɛ okɛ shɛɛ saji kɛjɛ JSON sɛɛgbɛtsɔɔmɔ loo SMS Backup &amp; Restore faili mli</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Kaa biometrik gbelemɔ ekoŋŋ</string>
     <string name="mms_vcard_label">Moko ni ole</string>
     <string name="mms_vcard_open_failed">Enyɛɛɛ egbele kontakt lɛ</string>
+    <string name="chat_add_action">Kɛtsa</string>
+    <string name="chat_add_section_attach">Fata</string>
+    <string name="chat_add_section_message">Mɛsaji</string>
+    <string name="chat_mms_counter">MMS · %1$s kɛjɛ %2$s</string>
+    <string name="chat_sim_badge_a11y">Maje kɛjɛ: %1$s</string>
+    <string name="chat_subject_hide">Tee saneyitso lɛ</string>
+    <string name="chat_subject_chip">Yitso: %1$s</string>
+    <string name="chat_attach_remove_named">Jiemɔ %1$s</string>
+    <string name="scheduled_cancel_at">Kpa shɛɛ sane ni ato he gbɛjianɔ kɛha %1$s</string>
+    <string name="chat_record_action">Ŋmaa gbee shɛɛ sane</string>
+    <string name="chat_recording_failed">Enyɛɛɛ etswa gbee sane lɛ</string>
+    <string name="chat_voice_chip">Gbee sane · %1$s</string>
+    <string name="chat_attach_loading">Kɛfata he...</string>
+    <string name="scheduled_canceled">Afo shɛɛ sane ni ato he gbɛjianɔ lɛ mli</string>
 </resources>

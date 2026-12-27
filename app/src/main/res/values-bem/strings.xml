@@ -255,7 +255,7 @@
     <string name="shortcut_archive">Umakusungila</string>
     <string name="shortcut_chat_long">Landa na %1$s</string>
     <string name="chat_sms_counter">Imbila %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unikodi %1$d · %2$d</string>
+    <string name="chat_sms_counter_unicode">Icikomo ca Unikodi %1$d · %2$d icashala</string>
     <string name="chat_sms_counter_a11y">Iciputulwa ca mashiwi %1$d, ifishibilo %2$d ifyashala</string>
     <string name="settings_import_title">Ukuleta imilandile</string>
     <string name="settings_import_summary">Bwesheni amashiwi ukufuma ku JSON ukutuma kunse nangu SMS Ukusunga no Bwesesha failo</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Esheni nakabili ukufungulula</string>
     <string name="mms_vcard_label">Ukukumana</string>
     <string name="mms_vcard_open_failed">Teti twisule ukulanshanya</string>
+    <string name="chat_add_action">Ukulundapo</string>
+    <string name="chat_add_section_attach">Ukukakatika</string>
+    <string name="chat_add_section_message">Imbila</string>
+    <string name="chat_mms_counter">MMS · %1$s of %2$s</string>
+    <string name="chat_sim_badge_a11y">Tuma ukufuma kuli: %1$s</string>
+    <string name="chat_subject_hide">Fiseni umutwe</string>
+    <string name="chat_subject_chip">Icikomo: %1$s</string>
+    <string name="chat_attach_remove_named">Fumyapo %1$s</string>
+    <string name="scheduled_cancel_at">Fumyeni imbila iyatantikwa iya %1$s</string>
+    <string name="chat_record_action">Lembeni imbila ye shiwi</string>
+    <string name="chat_recording_failed">Tatwakwanisha ukukopa imbila ya mashiwi</string>
+    <string name="chat_voice_chip">Imbila ye shiwi · %1$s</string>
+    <string name="chat_attach_loading">Ukulundapo...</string>
+    <string name="scheduled_canceled">Imbila iyatantikwa yalikanshiwa</string>
 </resources>

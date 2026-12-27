@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Pessen anyar</string>
     <string name="shortcut_archive">Arsip</string>
     <string name="shortcut_chat_long">Oca\' kalabân %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d èbâgi</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d left</string>
     <string name="chat_sms_counter_a11y">Bagian pessen %1$d, %2$d aksara sè èsalaaghi</string>
     <string name="settings_import_title">Impor parcakapan</string>
     <string name="settings_import_summary">Mabâli pessen dâri èkspor JSON otabâ file Cadangan &amp; Mabâli SMS</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Coba polè mokka\' kunci biometrik</string>
     <string name="mms_vcard_label">Kontak</string>
     <string name="mms_vcard_open_failed">ta\' bisa mokka\' kontak</string>
+    <string name="chat_add_action">Nambeagi</string>
+    <string name="chat_add_section_attach">Cekka</string>
+    <string name="chat_add_section_message">Pessen</string>
+    <string name="chat_mms_counter">MMS · %1$s dâri %2$s</string>
+    <string name="chat_sim_badge_a11y">Kirim dâri: %1$s</string>
+    <string name="chat_subject_hide">Ngetek subjek</string>
+    <string name="chat_subject_chip">Subjek: %1$s</string>
+    <string name="chat_attach_remove_named">èpaèlang %1$s</string>
+    <string name="scheduled_cancel_at">Batalaghi pessen sè èjadwalaghi ghâbây %1$s</string>
+    <string name="chat_record_action">Rekam pessen sowara</string>
+    <string name="chat_recording_failed">ta\' bisa ngarekam pessen sowara</string>
+    <string name="chat_voice_chip">Pessen sowara · %1$s</string>
+    <string name="chat_attach_loading">Nambah...</string>
+    <string name="scheduled_canceled">Pessen sè èjadwalaghi èbatallaghi</string>
 </resources>

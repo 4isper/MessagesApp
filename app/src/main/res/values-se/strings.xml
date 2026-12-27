@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Ođđa diehtu</string>
     <string name="shortcut_archive">Arkiiva</string>
     <string name="shortcut_chat_long">Ságastallat %1$s:in</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d báhcán</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d báhcán</string>
     <string name="chat_sms_counter_a11y">Dieđu oassi %1$d, %2$d mearkka fas</string>
     <string name="settings_import_title">Buvttadit ságastallamiid</string>
     <string name="settings_import_summary">Máhcahit dieđuid JSON-eksporttas dahje SMS-várren- ja fas máhcahanfiillas</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Geahččal ođđasit biometriijalaš rahpama</string>
     <string name="mms_vcard_label">Oktavuohta</string>
     <string name="mms_vcard_open_failed">Ii sáhttán rahpat oktavuođa</string>
+    <string name="chat_add_action">Lasihit</string>
+    <string name="chat_add_section_attach">Laktit</string>
+    <string name="chat_add_section_message">Diehtu</string>
+    <string name="chat_mms_counter">MMS · %1$s %2$s</string>
+    <string name="chat_sim_badge_a11y">Sádde dáppe: %1$s</string>
+    <string name="chat_subject_hide">Čuohpat fáttá</string>
+    <string name="chat_subject_chip">Fáddá: %1$s</string>
+    <string name="chat_attach_remove_named">Váldde eret %1$s</string>
+    <string name="scheduled_cancel_at">Heaittit plánejuvvon dieđu %1$s:ii</string>
+    <string name="chat_record_action">Čále jietnadieđu</string>
+    <string name="chat_recording_failed">Ii sáhttán govvet jietnadieđu</string>
+    <string name="chat_voice_chip">Jietnadiehtu · %1$s</string>
+    <string name="chat_attach_loading">Lassin…</string>
+    <string name="scheduled_canceled">Plánejuvvon diehtu heaittihuvvui</string>
 </resources>

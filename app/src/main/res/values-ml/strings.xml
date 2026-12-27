@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">പുതിയ സന്ദേശം</string>
     <string name="shortcut_archive">ആർക്കൈവ്</string>
     <string name="shortcut_chat_long">%1$s-മായി ചാറ്റ് ചെയ്യുക</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">യൂണികോഡ് %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d ശേഷിക്കുന്നു</string>
+    <string name="chat_sms_counter_unicode">യൂണിക്കോഡ് %1$d · %2$d ശേഷിക്കുന്നു</string>
     <string name="chat_sms_counter_a11y">സന്ദേശം ഭാഗം %1$d, %2$d പ്രതീകങ്ങൾ ശേഷിക്കുന്നു</string>
     <string name="settings_import_title">സംഭാഷണങ്ങൾ ഇറക്കുമതി ചെയ്യുക</string>
     <string name="settings_import_summary">ഒരു JSON എക്‌സ്‌പോർട്ടിൽ നിന്നോ SMS ബാക്കപ്പിൽ നിന്നോ പുനഃസ്ഥാപിക്കുന്ന ഫയലിൽ നിന്നോ സന്ദേശങ്ങൾ പുനഃസ്ഥാപിക്കുക</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">ബയോമെട്രിക് അൺലോക്ക് വീണ്ടും ശ്രമിക്കുക</string>
     <string name="mms_vcard_label">ബന്ധപ്പെടുക</string>
     <string name="mms_vcard_open_failed">കോൺടാക്റ്റ് തുറക്കാനായില്ല</string>
+    <string name="chat_add_action">ചേർക്കുക</string>
+    <string name="chat_add_section_attach">അറ്റാച്ചുചെയ്യുക</string>
+    <string name="chat_add_section_message">സന്ദേശം</string>
+    <string name="chat_mms_counter">MMS · %1$s / %2$s</string>
+    <string name="chat_sim_badge_a11y">ഇതിൽ നിന്ന് അയയ്ക്കുക: %1$s</string>
+    <string name="chat_subject_hide">വിഷയം മറയ്ക്കുക</string>
+    <string name="chat_subject_chip">വിഷയം: %1$s</string>
+    <string name="chat_attach_remove_named">%1$s നീക്കം ചെയ്യുക</string>
+    <string name="scheduled_cancel_at">%1$s-ന് ഷെഡ്യൂൾ ചെയ്ത സന്ദേശം റദ്ദാക്കുക</string>
+    <string name="chat_record_action">ശബ്ദ സന്ദേശം രേഖപ്പെടുത്തുക</string>
+    <string name="chat_recording_failed">ശബ്ദ സന്ദേശം റെക്കോർഡ് ചെയ്യാനായില്ല</string>
+    <string name="chat_voice_chip">ശബ്ദ സന്ദേശം · %1$s</string>
+    <string name="chat_attach_loading">ചേർക്കുന്നു...</string>
+    <string name="scheduled_canceled">ഷെഡ്യൂൾ ചെയ്ത സന്ദേശം റദ്ദാക്കി</string>
 </resources>

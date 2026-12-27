@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Nouveau message</string>
     <string name="shortcut_archive">Archive</string>
     <string name="shortcut_chat_long">Discutez avec %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d restants</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d restant</string>
     <string name="chat_sms_counter_a11y">Partie du message %1$d, %2$d caractères restants</string>
     <string name="settings_import_title">Importer des conversations</string>
     <string name="settings_import_summary">Restaurer les messages à partir d\'une exportation JSON ou d\'un fichier de sauvegarde et de restauration SMS</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Réessayez le déverrouillage biométrique</string>
     <string name="mms_vcard_label">Coordonnées</string>
     <string name="mms_vcard_open_failed">Impossible d\'ouvrir le contact</string>
+    <string name="chat_add_action">Ajouter</string>
+    <string name="chat_add_section_attach">Attache</string>
+    <string name="chat_add_section_message">Message</string>
+    <string name="chat_mms_counter">MMS · %1$s sur %2$s</string>
+    <string name="chat_sim_badge_a11y">Envoyer depuis : %1$s</string>
+    <string name="chat_subject_hide">Masquer le sujet</string>
+    <string name="chat_subject_chip">Objet : %1$s</string>
+    <string name="chat_attach_remove_named">Supprimer %1$s</string>
+    <string name="scheduled_cancel_at">Annuler le message programmé pour %1$s</string>
+    <string name="chat_record_action">Enregistrer un message vocal</string>
+    <string name="chat_recording_failed">Impossible d\'enregistrer le message vocal</string>
+    <string name="chat_voice_chip">Message vocal · %1$s</string>
+    <string name="chat_attach_loading">Ajout…</string>
+    <string name="scheduled_canceled">Message programmé annulé</string>
 </resources>

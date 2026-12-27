@@ -255,7 +255,7 @@
     <string name="shortcut_archive">Tuqquqtausimajut</string>
     <string name="shortcut_chat_long">Uqaqatigilugu %1$s</string>
     <string name="chat_sms_counter">Qarasaujakkut titirarviksaq %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Juunikut %1$d · %2$d</string>
+    <string name="chat_sms_counter_unicode">Juunikut %1$d · %2$d saumiani</string>
     <string name="chat_sms_counter_a11y">Tusagaksaq ilanga %1$d, %2$d titiraqsimajut amiakkungit</string>
     <string name="settings_import_title">Tikitittiniq uqaqatigiingniujunik</string>
     <string name="settings_import_summary">Utiqtittiniq titiqqanik JSON-mik aullaqtittinirmik uvvaluunniit SMS-mik nalliukkumaamik &amp; utiqtittinirmik titiqqaqutimik</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Uuktukkannirlugu uumajurnut matuiqsijjuti</string>
     <string name="mms_vcard_label">Qaujigiarviksaq</string>
     <string name="mms_vcard_open_failed">Matuiqsijunnanngilaq qaujigiarviksamik</string>
+    <string name="chat_add_action">Ilalugu</string>
+    <string name="chat_add_section_attach">Ilaliutisimajuq</string>
+    <string name="chat_add_section_message">Tusaqtaujuksaq</string>
+    <string name="chat_mms_counter">MMS · %1$s of %2$s</string>
+    <string name="chat_sim_badge_a11y">Naksiujjijuq uvanngat: %1$s</string>
+    <string name="chat_subject_hide">Ijiqsimalugu pijjutinga</string>
+    <string name="chat_subject_chip">Pijjutilik: %1$s</string>
+    <string name="chat_attach_remove_named">Piijarlugu %1$s</string>
+    <string name="scheduled_cancel_at">Nuqqaqtillugu aaqqiktausimajuq tusagaksaq %1$s-mut</string>
+    <string name="chat_record_action">Nipiliuriniq nipikkut tusagaksamik</string>
+    <string name="chat_recording_failed">Nipiliurunnalaunngilaq nipinga tusagaksaq</string>
+    <string name="chat_voice_chip">Nipikkut tusagaksaq · %1$s</string>
+    <string name="chat_attach_loading">Ilagiaqsiniq...</string>
+    <string name="scheduled_canceled">Aaqqiktausimajuq tusagaksaq nuqqaqtitauvuq</string>
 </resources>

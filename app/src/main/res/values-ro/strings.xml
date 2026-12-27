@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Mesaj nou</string>
     <string name="shortcut_archive">Arhivă</string>
     <string name="shortcut_chat_long">Conversați cu %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d rămas</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d rămas</string>
     <string name="chat_sms_counter_a11y">Partea mesajului %1$d, au rămas %2$d caractere</string>
     <string name="settings_import_title">Importați conversații</string>
     <string name="settings_import_summary">Restaurați mesajele dintr-un export JSON sau dintr-un fișier SMS Backup &amp; Restore</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Reîncercați deblocarea biometrică</string>
     <string name="mms_vcard_label">Contact</string>
     <string name="mms_vcard_open_failed">Contactul nu a putut fi deschis</string>
+    <string name="chat_add_action">Adăuga</string>
+    <string name="chat_add_section_attach">Atașați</string>
+    <string name="chat_add_section_message">Mesaj</string>
+    <string name="chat_mms_counter">MMS · %1$s din %2$s</string>
+    <string name="chat_sim_badge_a11y">Trimite de la: %1$s</string>
+    <string name="chat_subject_hide">Ascunde subiectul</string>
+    <string name="chat_subject_chip">Subiect: %1$s</string>
+    <string name="chat_attach_remove_named">Eliminați %1$s</string>
+    <string name="scheduled_cancel_at">Anulați mesajul programat pentru %1$s</string>
+    <string name="chat_record_action">Înregistrați mesajul vocal</string>
+    <string name="chat_recording_failed">Nu s-a putut înregistra mesajul vocal</string>
+    <string name="chat_voice_chip">Mesaj vocal · %1$s</string>
+    <string name="chat_attach_loading">Se adaugă…</string>
+    <string name="scheduled_canceled">Mesajul programat a fost anulat</string>
 </resources>

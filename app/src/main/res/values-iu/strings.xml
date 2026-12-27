@@ -255,7 +255,7 @@
     <string name="shortcut_archive">ᑐᖅᑯᖅᑕᐅᓯᒪᔪᑦ</string>
     <string name="shortcut_chat_long">ᐅᖃᖃᑎᖃᕐᓗᑎᑦ %1$s</string>
     <string name="chat_sms_counter">ᑎᑎᖅᑲᐅᓯᐊᖅ %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">ᔫᓂᑯᑦ %1$d · %2$d</string>
+    <string name="chat_sms_counter_unicode">ᔫᓂᑯᑦ %1$d · %2$d ᕿᒪᒃᑕᐅᓯᒪᔪᖅ</string>
     <string name="chat_sms_counter_a11y">ᑐᓴᒐᒃᓴᖅ ᐃᓚᖓ %1$d, %2$d ᑎᑎᕋᐅᓯᑦ ᐊᒥᐊᒃᑯᖏᑦ</string>
     <string name="settings_import_title">ᑎᑭᑎᑦᑎᓂᖅ ᐅᖃᖃᑎᒌᖕᓂᐅᔪᓂᒃ</string>
     <string name="settings_import_summary">ᐅᑎᖅᑎᑦᓯᓂᖅ ᑎᑎᖅᑲᓂᒃ JSON-ᒥᒃ ᐊᐅᓪᓚᖅᑎᑕᐅᓯᒪᔪᒥᒃ ᐅᕝᕙᓘᓐᓃᑦ SMS-ᒥᒃ ᓇᓪᓕᐅᒃᑯᒫᒥᒃ &amp; ᐅᑎᖅᑎᑦᓯᓂᖅ ᑎᑎᖅᑲᖁᑎᒥᒃ</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">ᐆᒃᑐᒃᑲᓐᓂᕐᓗᒍ ᐆᒪᔪᕐᓄᑦ ᒪᑐᐃᖅᓯᔾᔪᑎ</string>
     <string name="mms_vcard_label">ᖃᐅᔨᒋᐊᕐᕕᒃᓴᖅ</string>
     <string name="mms_vcard_open_failed">ᒪᑐᐃᖅᓯᔪᓐᓇᙱᓚᖅ ᖃᐅᔨᒋᐊᕐᕕᒃᓴᒥᒃ</string>
+    <string name="chat_add_action">ᐃᓚᓗᒍ</string>
+    <string name="chat_add_section_attach">ᐃᓚᓕᐅᑎᓯᒪᔪᖅ</string>
+    <string name="chat_add_section_message">ᑐᓴᖅᑕᐅᔪᒃᓴᖅ</string>
+    <string name="chat_mms_counter">MMS · %1$s of %2$s</string>
+    <string name="chat_sim_badge_a11y">ᓇᒃᓯᐅᔾᔨᓂᖅ ᐅᑯᓇᙵᑦ: %1$s</string>
+    <string name="chat_subject_hide">ᐃᔨᖅᓯᒪᓗᒍ ᐱᔾᔪᑎᖓ</string>
+    <string name="chat_subject_chip">ᐱᔾᔪᑎᓕᒃ: %1$s</string>
+    <string name="chat_attach_remove_named">ᐲᕐᓗᒍ %1$s</string>
+    <string name="scheduled_cancel_at">ᓄᖅᑲᖅᑎᓪᓗᒍ ᐋᖅᑭᒃᑕᐅᓯᒪᔪᖅ ᑐᓴᒐᒃᓴᖅ ᐅᑯᓄᖓ %1$s</string>
+    <string name="chat_record_action">ᓂᐱᓕᐅᕐᓗᒍ ᓂᐱᒃᑯᑦ ᑐᓴᒐᒃᓴᖅ</string>
+    <string name="chat_recording_failed">ᓂᐱᓕᐅᕈᓐᓇᓚᐅᙱᓚᖅ ᓂᐱᒃᑯᑦ ᑐᓴᒐᒃᓴᒥᒃ</string>
+    <string name="chat_voice_chip">ᓂᐱᒃᑯᑦ ᑐᓴᒐᒃᓴᖅ · %1$s</string>
+    <string name="chat_attach_loading">ᐃᓚᒋᐊᖅᓯᓂᖅ...</string>
+    <string name="scheduled_canceled">ᐋᖅᑭᒃᑕᐅᓯᒪᔪᖅ ᑐᓴᒐᒃᓴᖅ ᓄᖅᑲᖅᑎᑕᐅᕗᖅ</string>
 </resources>

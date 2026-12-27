@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">nuebu na mensåhi</string>
     <string name="shortcut_archive">I-arkivu</string>
     <string name="shortcut_chat_long">Chat yan %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d gi sanhilo\'</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d left</string>
     <string name="chat_sms_counter_a11y">I mensåhi %1$d, %2$d na letra siha</string>
     <string name="settings_import_title">I fino\' CHamoru</string>
     <string name="settings_import_summary">Na\'lå\'la\' ta\'lo i mensåhi siha ginen un JSON na inekspåtta pat un SMS Backup &amp; Restore na file</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Påra ta\'lo i biometric unlock</string>
     <string name="mms_vcard_label">A\'gang</string>
     <string name="mms_vcard_open_failed">Ti siña hu abri i kontak</string>
+    <string name="chat_add_action">Na dania</string>
+    <string name="chat_add_section_attach">Na chettun</string>
+    <string name="chat_add_section_message">Mensahi</string>
+    <string name="chat_mms_counter">MMS · %1$s gi %2$s</string>
+    <string name="chat_sim_badge_a11y">Na\'hanao ginen: %1$s</string>
+    <string name="chat_subject_hide">Na\'ma\'å\'ñao i asunto</string>
+    <string name="chat_subject_chip">Asunto: %1$s</string>
+    <string name="chat_attach_remove_named">Na\'suha %1$s</string>
+    <string name="scheduled_cancel_at">Kansela i ma\'ayek na mensåhi para %1$s</string>
+    <string name="chat_record_action">Rikåha i mensåhi ni\' bos</string>
+    <string name="chat_recording_failed">Ti siña hu rekoknisa i mensåhi ni\' bos</string>
+    <string name="chat_voice_chip">Mensåhi gi bos · %1$s</string>
+    <string name="chat_attach_loading">Ha addåpta…</string>
+    <string name="scheduled_canceled">Ma kansela i mensåhi ni\' ma håtme</string>
 </resources>

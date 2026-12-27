@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Yangi xabar</string>
     <string name="shortcut_archive">Arxiv</string>
     <string name="shortcut_chat_long">%1$s bilan suhbatlashing</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">%1$d · %2$d SMS qoldi</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d qoldi</string>
     <string name="chat_sms_counter_a11y">Xabarning %1$d qismi, %2$d ta belgi qoldi</string>
     <string name="settings_import_title">Suhbatlarni import qilish</string>
     <string name="settings_import_summary">JSON eksporti yoki SMS Zaxiralash va tiklash faylidan xabarlarni tiklang</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Biometrik qulfdan chiqarishni qaytadan urining</string>
     <string name="mms_vcard_label">Aloqa</string>
     <string name="mms_vcard_open_failed">Kontaktni ochib bo‘lmadi</string>
+    <string name="chat_add_action">Qo\'shish</string>
+    <string name="chat_add_section_attach">Biriktiring</string>
+    <string name="chat_add_section_message">Xabar</string>
+    <string name="chat_mms_counter">MMS · %1$s / %2$s</string>
+    <string name="chat_sim_badge_a11y">Kimdan jo‘natish: %1$s</string>
+    <string name="chat_subject_hide">Mavzuni yashirish</string>
+    <string name="chat_subject_chip">Mavzu: %1$s</string>
+    <string name="chat_attach_remove_named">%1$s.ni olib tashlang</string>
+    <string name="scheduled_cancel_at">%1$s uchun rejalashtirilgan xabarni bekor qiling</string>
+    <string name="chat_record_action">Ovozli xabarni yozib oling</string>
+    <string name="chat_recording_failed">Ovozli xabarni yozib bo‘lmadi</string>
+    <string name="chat_voice_chip">Ovozli xabar · %1$s</string>
+    <string name="chat_attach_loading">Qo‘shilmoqda…</string>
+    <string name="scheduled_canceled">Rejalashtirilgan xabar bekor qilindi</string>
 </resources>

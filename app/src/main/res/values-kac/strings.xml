@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Shiga nnan</string>
     <string name="shortcut_archive">Hkam la lu ai</string>
     <string name="shortcut_chat_long">%1$s hte ga shaga u</string>
-    <string name="chat_sms_counter">SMS %1$d %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d ngam ai</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d ngam sai</string>
     <string name="chat_sms_counter_a11y">Shiga daw %1$d, %2$d laika si ngam ai</string>
     <string name="settings_import_title">Ga shaga ai lam ni hpe import</string>
     <string name="settings_import_summary">JSON shapraw ai (sh) SMS Backup &amp; Restore file kaw na shiga ni hpe bai gram lajang u</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Biometric hpaw ai hpe bai shakut yu u</string>
     <string name="mms_vcard_label">Matut mahkai ai</string>
     <string name="mms_vcard_open_failed">Matut mahkai lam n lu hpaw ai</string>
+    <string name="chat_add_action">Jat ai</string>
+    <string name="chat_add_section_attach">Shakap ai</string>
+    <string name="chat_add_section_message">Matsun maroi laika</string>
+    <string name="chat_mms_counter">MMS · %1$s of %2$s</string>
+    <string name="chat_sim_badge_a11y">Ndai kaw na sa dat ai: %1$s</string>
+    <string name="chat_subject_hide">Ga baw hpe makoi da u</string>
+    <string name="chat_subject_chip">Ga baw: %1$s</string>
+    <string name="chat_attach_remove_named">%1$s hpe shaw kau u</string>
+    <string name="scheduled_cancel_at">%1$s a matu aten masat da ai shiga hpe jahkring kau u</string>
+    <string name="chat_record_action">Nsen shiga hpe ka da u</string>
+    <string name="chat_recording_failed">Nsen shiga hpe n lu rim da ai</string>
+    <string name="chat_voice_chip">Nsen shiga · %1$s</string>
+    <string name="chat_attach_loading">Jat bang nga ai...</string>
+    <string name="scheduled_canceled">Lajang da ai shiga hpe jahkring kau ai</string>
 </resources>

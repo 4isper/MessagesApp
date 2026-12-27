@@ -48,6 +48,8 @@ data class MmsAttachmentDraft(
     val contentType: String,
     val fileName: String,
     val data: ByteArray,
+    /** Длительность голосовой заметки в секундах; null — обычное вложение. */
+    val durationSeconds: Int? = null,
 ) {
     val isImage: Boolean
         get() = contentType.startsWith("image/")

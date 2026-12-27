@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Messaġġ ġdid</string>
     <string name="shortcut_archive">Arkivju</string>
     <string name="shortcut_chat_long">Chat ma\' %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · Fadal %2$d</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d fadal</string>
     <string name="chat_sms_counter_a11y">Parti tal-messaġġ %1$d, fadal %2$d karattri</string>
     <string name="settings_import_title">Importa konversazzjonijiet</string>
     <string name="settings_import_summary">Irrestawra messaġġi minn esportazzjoni JSON jew fajl SMS Backup &amp; Restore</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Erġa\' pprova nisfrutta bijometrika</string>
     <string name="mms_vcard_label">Kuntatt</string>
     <string name="mms_vcard_open_failed">Ma setax jiftaħ il-kuntatt</string>
+    <string name="chat_add_action">Żid</string>
+    <string name="chat_add_section_attach">Waħħal</string>
+    <string name="chat_add_section_message">Messaġġ</string>
+    <string name="chat_mms_counter">MMS · %1$s minn %2$s</string>
+    <string name="chat_sim_badge_a11y">Ibgħat minn: %1$s</string>
+    <string name="chat_subject_hide">Aħbi s-suġġett</string>
+    <string name="chat_subject_chip">Suġġett: %1$s</string>
+    <string name="chat_attach_remove_named">Neħħi %1$s</string>
+    <string name="scheduled_cancel_at">Ikkanċella messaġġ skedat għal %1$s</string>
+    <string name="chat_record_action">Irreġistra messaġġ bil-vuċi</string>
+    <string name="chat_recording_failed">Ma setax jirreġistra l-messaġġ tal-vuċi</string>
+    <string name="chat_voice_chip">Messaġġ bil-vuċi · %1$s</string>
+    <string name="chat_attach_loading">Żieda…</string>
+    <string name="scheduled_canceled">Messaġġ skedat ikkanċellat</string>
 </resources>

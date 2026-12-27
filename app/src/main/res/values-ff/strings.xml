@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Mesaas keso</string>
     <string name="shortcut_archive">Sigorde ɗereji</string>
     <string name="shortcut_chat_long">Yeewtidde e %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Yunikod %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d heddii</string>
+    <string name="chat_sms_counter_unicode">Unikod %1$d · %2$d heddii</string>
     <string name="chat_sms_counter_a11y">Feccere mesaas %1$d, %2$d alkule heddiiɗe</string>
     <string name="settings_import_title">Naatnu jeewte</string>
     <string name="settings_import_summary">Wartir mesasuuji ummoraade e yaltinnde JSON walla fiilde SMS Backup &amp; Restore</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Enndu kadi udditde biometiri</string>
     <string name="mms_vcard_label">Footugo</string>
     <string name="mms_vcard_open_failed">Waawaa udditaade jokkorde</string>
+    <string name="chat_add_action">Besdugo</string>
+    <string name="chat_add_section_attach">Haɓɓi</string>
+    <string name="chat_add_section_message">Wolde</string>
+    <string name="chat_mms_counter">MMS · %1$s e %2$s</string>
+    <string name="chat_sim_badge_a11y">Neldu ummoraade e: %1$s</string>
+    <string name="chat_subject_hide">Suuɗde tiitoonde</string>
+    <string name="chat_subject_chip">Tiitoonde: %1$s</string>
+    <string name="chat_attach_remove_named">Ittu %1$s</string>
+    <string name="scheduled_cancel_at">Woppu mesaas toɗɗaaɗo ngam %1$s</string>
+    <string name="chat_record_action">Winndu mesaas daande</string>
+    <string name="chat_recording_failed">Waawaa winndude mesaas daande</string>
+    <string name="chat_voice_chip">Mesaas daande · %1$s</string>
+    <string name="chat_attach_loading">Ɓeydude...</string>
+    <string name="scheduled_canceled">Mesaas teskinɗo oo dartinaama</string>
 </resources>

@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Ný skilaboð</string>
     <string name="shortcut_archive">Skjalasafn</string>
     <string name="shortcut_chat_long">Spjallaðu við %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d eftir</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d eftir</string>
     <string name="chat_sms_counter_a11y">Skilaboðahluti %1$d, %2$d stafir eftir</string>
     <string name="settings_import_title">Flytja inn samtöl</string>
     <string name="settings_import_summary">Endurheimtu skilaboð frá JSON útflutningi eða SMS öryggisafritun og endurheimtu skrá</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Reyndu aftur líffræðileg tölfræðiopnun</string>
     <string name="mms_vcard_label">Hafðu samband</string>
     <string name="mms_vcard_open_failed">Gat ekki opnað tengilið</string>
+    <string name="chat_add_action">Bæta við</string>
+    <string name="chat_add_section_attach">Hengdu við</string>
+    <string name="chat_add_section_message">Skilaboð</string>
+    <string name="chat_mms_counter">MMS · %1$s af %2$s</string>
+    <string name="chat_sim_badge_a11y">Senda frá: %1$s</string>
+    <string name="chat_subject_hide">Fela efni</string>
+    <string name="chat_subject_chip">Efni: %1$s</string>
+    <string name="chat_attach_remove_named">Fjarlægðu %1$s</string>
+    <string name="scheduled_cancel_at">Hætta við áætluð skilaboð fyrir %1$s</string>
+    <string name="chat_record_action">Taktu upp talskilaboð</string>
+    <string name="chat_recording_failed">Ekki tókst að taka upp raddskilaboðin</string>
+    <string name="chat_voice_chip">Talskilaboð · %1$s</string>
+    <string name="chat_attach_loading">Bætir við...</string>
+    <string name="scheduled_canceled">Hætt við tímasett skilaboð</string>
 </resources>

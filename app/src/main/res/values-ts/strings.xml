@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Rungula lerintshwa</string>
     <string name="shortcut_archive">Hlayisa</string>
     <string name="shortcut_chat_long">Ku burisana na %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Yunikhodi %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d yi sale</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d yi sale</string>
     <string name="chat_sms_counter_a11y">Xiphemu xa rungula %1$d, %2$d swihlawulekisi swa sala</string>
     <string name="settings_import_title">Nghenisa mabulo</string>
     <string name="settings_import_summary">Vuyisela marungula ku suka eka ku rhumeriwa ka JSON kumbe fayili ya SMS Backup &amp; Restore</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Ringeta nakambe ku pfula hi byometriki</string>
     <string name="mms_vcard_label">Hlanganisa</string>
     <string name="mms_vcard_open_failed">A swi swi kotanga ku pfula vuhlanganisi</string>
+    <string name="chat_add_action">Katsa</string>
+    <string name="chat_add_section_attach">Namarhela</string>
+    <string name="chat_add_section_message">Hungu</string>
+    <string name="chat_mms_counter">MMS · %1$s ya %2$s</string>
+    <string name="chat_sim_badge_a11y">Rhumela ku suka eka: %1$s</string>
+    <string name="chat_subject_hide">Fihla mhaka</string>
+    <string name="chat_subject_chip">Nhlokomhaka: %1$s</string>
+    <string name="chat_attach_remove_named">Susa %1$s</string>
+    <string name="scheduled_cancel_at">Khansela rungula leri hleriweke ra %1$s</string>
+    <string name="chat_record_action">Rekhoda rungula ra rito</string>
+    <string name="chat_recording_failed">A nga swi kotanga ku rhekhoda rungula ra rito</string>
+    <string name="chat_voice_chip">Rungula ra rito · %1$s</string>
+    <string name="chat_attach_loading">Ku engetela...</string>
+    <string name="scheduled_canceled">Rungula leri hleriweke ri khanseliwile</string>
 </resources>

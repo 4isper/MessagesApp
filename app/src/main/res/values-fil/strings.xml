@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Bagong mensahe</string>
     <string name="shortcut_archive">Archive</string>
     <string name="shortcut_chat_long">Makipag-chat kay %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d ang natitira</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d ang natitira</string>
     <string name="chat_sms_counter_a11y">Bahagi ng mensahe %1$d, %2$d character ang natitira</string>
     <string name="settings_import_title">Mag-import ng mga pag-uusap</string>
     <string name="settings_import_summary">I-restore ang mga mensahe mula sa isang JSON export o isang SMS Backup &amp; Restore file</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Subukan muli ang biometric unlock</string>
     <string name="mms_vcard_label">Makipag-ugnayan</string>
     <string name="mms_vcard_open_failed">Hindi mabuksan ang contact</string>
+    <string name="chat_add_action">Idagdag</string>
+    <string name="chat_add_section_attach">Kalakip</string>
+    <string name="chat_add_section_message">Mensahe</string>
+    <string name="chat_mms_counter">MMS · %1$s ng %2$s</string>
+    <string name="chat_sim_badge_a11y">Ipadala mula sa: %1$s</string>
+    <string name="chat_subject_hide">Itago ang paksa</string>
+    <string name="chat_subject_chip">Paksa: %1$s</string>
+    <string name="chat_attach_remove_named">Alisin ang %1$s</string>
+    <string name="scheduled_cancel_at">Kanselahin ang nakaiskedyul na mensahe para sa %1$s</string>
+    <string name="chat_record_action">Mag-record ng voice message</string>
+    <string name="chat_recording_failed">Hindi ma-record ang voice message</string>
+    <string name="chat_voice_chip">Voice message · %1$s</string>
+    <string name="chat_attach_loading">Idinaragdag…</string>
+    <string name="scheduled_canceled">Kinansela ang nakaiskedyul na mensahe</string>
 </resources>

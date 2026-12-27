@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">නව පණිවිඩයක්</string>
     <string name="shortcut_archive">සංරක්ෂිතය</string>
     <string name="shortcut_chat_long">%1$s සමඟ කතාබස් කරන්න</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">යුනිකෝඩ් %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d ඉතිරියි</string>
+    <string name="chat_sms_counter_unicode">යුනිකෝඩ් %1$d · %2$d ඉතිරියි</string>
     <string name="chat_sms_counter_a11y">පණිවිඩ කොටස %1$d, අක්ෂර %2$d ඉතිරිව ඇත</string>
     <string name="settings_import_title">සංවාද ආයාත කරන්න</string>
     <string name="settings_import_summary">JSON අපනයනයකින් හෝ SMS උපස්ථ සහ ප්‍රතිසාධන ගොනුවකින් පණිවිඩ ප්‍රතිසාධනය කරන්න</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">ජෛවමිතික අගුලු හැරීම නැවත උත්සාහ කරන්න</string>
     <string name="mms_vcard_label">අමතන්න</string>
     <string name="mms_vcard_open_failed">සම්බන්ධතාවය විවෘත කිරීමට නොහැකි විය</string>
+    <string name="chat_add_action">එකතු කරන්න</string>
+    <string name="chat_add_section_attach">අමුණන්න</string>
+    <string name="chat_add_section_message">පණිවිඩය</string>
+    <string name="chat_mms_counter">MMS · %2$s හි %1$s</string>
+    <string name="chat_sim_badge_a11y">වෙතින් යවන්න: %1$s</string>
+    <string name="chat_subject_hide">විෂය සඟවන්න</string>
+    <string name="chat_subject_chip">විෂය: %1$s</string>
+    <string name="chat_attach_remove_named">%1$s ඉවත් කරන්න</string>
+    <string name="scheduled_cancel_at">%1$s සඳහා නියමිත පණිවිඩය අවලංගු කරන්න</string>
+    <string name="chat_record_action">හඬ පණිවිඩය පටිගත කරන්න</string>
+    <string name="chat_recording_failed">හඬ පණිවිඩය පටිගත කළ නොහැකි විය</string>
+    <string name="chat_voice_chip">හඬ පණිවිඩය · %1$s</string>
+    <string name="chat_attach_loading">එකතු කරමින්...</string>
+    <string name="scheduled_canceled">නියමිත පණිවිඩය අවලංගු කරන ලදී</string>
 </resources>

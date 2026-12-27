@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">نوی پیغام</string>
     <string name="shortcut_archive">آرشیف</string>
     <string name="shortcut_chat_long">له %1$s سره خبرې وکړئ</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">یونیکوډ %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d پاتې</string>
+    <string name="chat_sms_counter_unicode">یونیکوډ %1$d · %2$d پاتې دی</string>
     <string name="chat_sms_counter_a11y">د پیغام برخه %1$d، %2$d حروف پاتې دي</string>
     <string name="settings_import_title">خبرې اترې وارد کړئ</string>
     <string name="settings_import_summary">د JSON صادراتو یا د SMS بیک اپ او ریسټور فایل څخه پیغامونه بحال کړئ</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">د بایومتریک انلاک بیا هڅه وکړئ</string>
     <string name="mms_vcard_label">اړیکه</string>
     <string name="mms_vcard_open_failed">اړیکه خلاصه نشوه</string>
+    <string name="chat_add_action">اضافه کړئ</string>
+    <string name="chat_add_section_attach">نښلول</string>
+    <string name="chat_add_section_message">پیغام</string>
+    <string name="chat_mms_counter">MMS · %1$s له %2$s</string>
+    <string name="chat_sim_badge_a11y">لیږل له: %1$s</string>
+    <string name="chat_subject_hide">موضوع پټ کړئ</string>
+    <string name="chat_subject_chip">موضوع: %1$s</string>
+    <string name="chat_attach_remove_named">%1$s لرې کړئ</string>
+    <string name="scheduled_cancel_at">د %1$s لپاره ټاکل شوی پیغام لغوه کړئ</string>
+    <string name="chat_record_action">غږیز پیغام ثبت کړئ</string>
+    <string name="chat_recording_failed">غږیز پیغام ثبت نکړای شو</string>
+    <string name="chat_voice_chip">غږیز پیغام · %1$s</string>
+    <string name="chat_attach_loading">اضافه کول…</string>
+    <string name="scheduled_canceled">ټاکل شوی پیغام لغوه شو</string>
 </resources>

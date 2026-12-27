@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">نواں سنیہا</string>
     <string name="shortcut_archive">آرکائیو کیتا</string>
     <string name="shortcut_chat_long">%1$s نال گل بات کرو</string>
-    <string name="chat_sms_counter">ایس ایم ایس %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">یونیکوڈ %1$d · %2$d</string>
+    <string name="chat_sms_counter">ایس ایم ایس %1$d · %2$d رہ گیا</string>
+    <string name="chat_sms_counter_unicode">یونیکوڈ %1$d · %2$d چھڈیا</string>
     <string name="chat_sms_counter_a11y">سنیہا دا حصہ %1$d، %2$d اکھر باقی نیں</string>
     <string name="settings_import_title">گل باتاں درآمد کرو</string>
     <string name="settings_import_summary">جے ایس او این ایکسپورٹ یا ایس ایم ایس بیک اپ اینڈ ریسٹور فائل توں سنیہے بحال کرو</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">بائیو میٹرک ان لاک دوبارہ آزماؤ</string>
     <string name="mms_vcard_label">رابطہ</string>
     <string name="mms_vcard_open_failed">رابطہ نئیں کھولیا جا سکیا</string>
+    <string name="chat_add_action">شامل کرنا</string>
+    <string name="chat_add_section_attach">نال لانا</string>
+    <string name="chat_add_section_message">سنیہہ</string>
+    <string name="chat_mms_counter">ایم ایم ایس · %2$s دے %1$s</string>
+    <string name="chat_sim_badge_a11y">توں بھیجو: %1$s</string>
+    <string name="chat_subject_hide">موضوع لُکا لوو</string>
+    <string name="chat_subject_chip">موضوع: %1$s</string>
+    <string name="chat_attach_remove_named">%1$s ہٹا دیو</string>
+    <string name="scheduled_cancel_at">%1$s لئی شیڈول کیتا گیا سنیہا منسوخ کرو</string>
+    <string name="chat_record_action">وائس میسج ریکارڈ کرو</string>
+    <string name="chat_recording_failed">وائس میسج ریکارڈ نئیں کر سکیا</string>
+    <string name="chat_voice_chip">آواز دا سنیہا · %1$s</string>
+    <string name="chat_attach_loading">شامل کرنا...</string>
+    <string name="scheduled_canceled">شیڈول کیتا گیا پیغام منسوخ کر دتا گیا</string>
 </resources>

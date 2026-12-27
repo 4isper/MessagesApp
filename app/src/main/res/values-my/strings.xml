@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">မက်ဆေ့ခ်ျအသစ်</string>
     <string name="shortcut_archive">စုစည်းမှု</string>
     <string name="shortcut_chat_long">%1$s နှင့် ချတ်လုပ်ပါ။</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">ယူနီကုဒ် %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d ကျန်သည်။</string>
+    <string name="chat_sms_counter_unicode">ယူနီကုဒ် %1$d · %2$d ကျန်သည်။</string>
     <string name="chat_sms_counter_a11y">မက်ဆေ့ဂျ်အပိုင်း %1$d၊ စာလုံး %2$d ကျန်ပါသည်။</string>
     <string name="settings_import_title">စကားဝိုင်းများကို တင်သွင်းပါ။</string>
     <string name="settings_import_summary">JSON ထုတ်ယူမှု သို့မဟုတ် SMS Backup &amp; Restore ဖိုင်မှ မက်ဆေ့ဂျ်များကို ပြန်လည်ရယူပါ။</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">ဇီဝမက်ထရစ်လော့ခ်ကို ပြန်စမ်းကြည့်ပါ။</string>
     <string name="mms_vcard_label">ဆက်သွယ်ရန်</string>
     <string name="mms_vcard_open_failed">အဆက်အသွယ်ကို ဖွင့်၍မရပါ။</string>
+    <string name="chat_add_action">ထည့်ပါ။</string>
+    <string name="chat_add_section_attach">တွဲပါ။</string>
+    <string name="chat_add_section_message">မက်ဆေ့ချ်</string>
+    <string name="chat_mms_counter">MMS · %1$s မှ %2$s</string>
+    <string name="chat_sim_badge_a11y">ထံမှ ပို့ပါ- %1$s</string>
+    <string name="chat_subject_hide">အကြောင်းအရာကို ဖျောက်ပါ။</string>
+    <string name="chat_subject_chip">အကြောင်းအရာ- %1$s</string>
+    <string name="chat_attach_remove_named">%1$s ကို ဖယ်ရှားပါ။</string>
+    <string name="scheduled_cancel_at">%1$s အတွက် စီစဉ်ထားသော စာတိုကို ပယ်ဖျက်ပါ။</string>
+    <string name="chat_record_action">အသံမက်ဆေ့ခ်ျကို မှတ်တမ်းတင်ပါ။</string>
+    <string name="chat_recording_failed">အသံမက်ဆေ့ဂျ်ကို မှတ်တမ်းတင်၍မရပါ။</string>
+    <string name="chat_voice_chip">အသံမက်ဆေ့ဂျ် · %1$s</string>
+    <string name="chat_attach_loading">ထည့်နေသည်...</string>
+    <string name="scheduled_canceled">စီစဉ်ထားသော မက်ဆေ့ချ်ကို ပယ်ဖျက်လိုက်ပါပြီ။</string>
 </resources>

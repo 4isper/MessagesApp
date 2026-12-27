@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Teachdaireachd ùr</string>
     <string name="shortcut_archive">Tasglann</string>
     <string name="shortcut_chat_long">Bruidhinn ri %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">Tha SMS %1$d · %2$d air fhàgail</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · Dh\'fhalbh %2$d</string>
     <string name="chat_sms_counter_a11y">Pàirt teachdaireachd %1$d, %2$d caractar air fhàgail</string>
     <string name="settings_import_title">Cuir a-steach còmhraidhean</string>
     <string name="settings_import_summary">Thoir air ais teachdaireachdan bho às-mhalairt JSON no faidhle SMS Backup &amp; Restore</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Feuch a-rithist fuasgladh biometric</string>
     <string name="mms_vcard_label">Cuir fios</string>
     <string name="mms_vcard_open_failed">Cha b\' urrainn dhuinn conaltradh fhosgladh</string>
+    <string name="chat_add_action">Cuir ris</string>
+    <string name="chat_add_section_attach">Ceangail</string>
+    <string name="chat_add_section_message">Teachdaireachd</string>
+    <string name="chat_mms_counter">MMS · %1$s à %2$s</string>
+    <string name="chat_sim_badge_a11y">Cuir o: %1$s</string>
+    <string name="chat_subject_hide">Falaich cuspair</string>
+    <string name="chat_subject_chip">Cuspair: %1$s</string>
+    <string name="chat_attach_remove_named">Thoir air falbh %1$s</string>
+    <string name="scheduled_cancel_at">Sguir dhen teachdaireachd clàraichte airson %1$s</string>
+    <string name="chat_record_action">Clàraich teachdaireachd guth</string>
+    <string name="chat_recording_failed">Cha b\' urrainn dhuinn an teachdaireachd guth a chlàradh</string>
+    <string name="chat_voice_chip">Teachdaireachd gutha · %1$s</string>
+    <string name="chat_attach_loading">A’ cur…</string>
+    <string name="scheduled_canceled">Chaidh an teachdaireachd clàraichte a chuir dheth</string>
 </resources>

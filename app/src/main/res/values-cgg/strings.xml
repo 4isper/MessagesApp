@@ -255,7 +255,7 @@
     <string name="shortcut_archive">Kuhangura</string>
     <string name="shortcut_chat_long">Gaaniira na %1$s</string>
     <string name="chat_sms_counter">Obutumwa %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Yunikodi %1$d · %2$d</string>
+    <string name="chat_sms_counter_unicode">Yunikodi %1$d · %2$d esigaireho</string>
     <string name="chat_sms_counter_a11y">Ekicweka ky\'obutumwa %1$d, %2$d enyuguta ezisigaireho</string>
     <string name="settings_import_title">Reeta ebiganiiro</string>
     <string name="settings_import_summary">Garuzaho obutumwa kuruga omu JSON okushohoza nari SMS Backup &amp; Garuzaho fairo</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Garuka ogyezeho kwiguraho</string>
     <string name="mms_vcard_label">Kuronda</string>
     <string name="mms_vcard_open_failed">Tikirikubaasa kwiguraho enkoragana</string>
+    <string name="chat_add_action">Okwongyera</string>
+    <string name="chat_add_section_attach">Okukwatisyaho</string>
+    <string name="chat_add_section_message">Amakuru</string>
+    <string name="chat_mms_counter">MMS · %1$s ahari %2$s</string>
+    <string name="chat_sim_badge_a11y">Yohereza kuruga: %1$s</string>
+    <string name="chat_subject_hide">Shereka enshonga</string>
+    <string name="chat_subject_chip">Omutwe: %1$s</string>
+    <string name="chat_attach_remove_named">Yihaho %1$s</string>
+    <string name="scheduled_cancel_at">Sazamu obutumwa obutebekanisiibwe ahabwa %1$s</string>
+    <string name="chat_record_action">Rekoda obutumwa bw\'eiraka</string>
+    <string name="chat_recording_failed">Tikirikubaasa kukwata obutumwa bw\'eiraka</string>
+    <string name="chat_voice_chip">Obutumwa bw\'eiraka · %1$s</string>
+    <string name="chat_attach_loading">Okwongyeraho...</string>
+    <string name="scheduled_canceled">Obutumwa obutebeekanisiibwe bwasazibwamu</string>
 </resources>

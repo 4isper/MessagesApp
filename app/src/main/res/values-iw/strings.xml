@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">הודעה חדשה</string>
     <string name="shortcut_archive">ארכיון</string>
     <string name="shortcut_chat_long">צ\'אט עם %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · נותר %2$d</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · נותרו %2$d</string>
     <string name="chat_sms_counter_a11y">חלק ההודעה %1$d, נותרו %2$d תווים</string>
     <string name="settings_import_title">ייבוא ​​שיחות</string>
     <string name="settings_import_summary">שחזר הודעות מיצוא JSON או קובץ גיבוי ושחזור SMS</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">נסה שוב פתיחה ביומטרית</string>
     <string name="mms_vcard_label">מַגָע</string>
     <string name="mms_vcard_open_failed">לא ניתן היה לפתוח איש קשר</string>
+    <string name="chat_add_action">לְהוֹסִיף</string>
+    <string name="chat_add_section_attach">לְצַרֵף</string>
+    <string name="chat_add_section_message">הוֹדָעָה</string>
+    <string name="chat_mms_counter">MMS · %1$s מתוך %2$s</string>
+    <string name="chat_sim_badge_a11y">שלח מ: %1$s</string>
+    <string name="chat_subject_hide">הסתר נושא</string>
+    <string name="chat_subject_chip">נושא: %1$s</string>
+    <string name="chat_attach_remove_named">הסר %1$s</string>
+    <string name="scheduled_cancel_at">בטל הודעה מתוזמנת עבור %1$s</string>
+    <string name="chat_record_action">הקלט הודעה קולית</string>
+    <string name="chat_recording_failed">לא ניתן היה להקליט את ההודעה הקולית</string>
+    <string name="chat_voice_chip">הודעה קולית · %1$s</string>
+    <string name="chat_attach_loading">מוֹסִיף…</string>
+    <string name="scheduled_canceled">ההודעה המתוזמנת בוטלה</string>
 </resources>

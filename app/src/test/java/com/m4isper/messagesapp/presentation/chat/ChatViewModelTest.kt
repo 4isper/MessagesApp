@@ -11,6 +11,7 @@ import com.m4isper.messagesapp.domain.model.MmsAttachmentDraft
 import com.m4isper.messagesapp.domain.model.MmsAttachmentLoad
 import com.m4isper.messagesapp.domain.model.SendFailureReason
 import com.m4isper.messagesapp.domain.model.SendMessageResult
+import com.m4isper.messagesapp.domain.model.SimInfo
 import com.m4isper.messagesapp.domain.security.hashPin
 import com.m4isper.messagesapp.domain.usecase.AddScheduledMessageUseCase
 import com.m4isper.messagesapp.domain.usecase.BuildContactVCardUseCase
@@ -22,6 +23,7 @@ import com.m4isper.messagesapp.domain.usecase.LoadDraftUseCase
 import com.m4isper.messagesapp.domain.usecase.LoadMmsAttachmentUseCase
 import com.m4isper.messagesapp.domain.usecase.LoadSimChoiceUseCase
 import com.m4isper.messagesapp.domain.usecase.LoadSimsUseCase
+import com.m4isper.messagesapp.domain.usecase.LoadSystemDefaultSimUseCase
 import com.m4isper.messagesapp.domain.usecase.MarkConversationReadUseCase
 import com.m4isper.messagesapp.domain.usecase.MarkConversationUnreadUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationFlagsUseCase
@@ -149,6 +151,7 @@ class ChatViewModelTest {
             saveDraft = SaveDraftUseCase(drafts),
             clearDraft = ClearDraftUseCase(drafts),
             loadSims = LoadSimsUseCase(sims),
+            loadSystemDefaultSim = LoadSystemDefaultSimUseCase(sims),
             loadSimChoice = LoadSimChoiceUseCase(simChoice),
             saveSimChoice = SaveSimChoiceUseCase(simChoice),
             observeSettings = ObserveSettingsUseCase(settings),
@@ -1125,5 +1128,59 @@ class ChatViewModelTest {
                 viewModel.uiState.value.pinnedKeys
                     .isEmpty(),
             )
+        }
+
+    @Test
+    fun `voice attachment stores duration for chip label`() =
+        runTest {
+            val attachment = MmsAttachmentDraft("audio/mp4", "voice_1.m4a", byteArrayOf(1, 2, 3))
+            attachmentLoader.results["content://voice/1"] = MmsAttachmentLoad.Loaded(attachment)
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            viewModel.open(threadId = 7L, address = "+79990001122", title = "Контакт", contactId = null)
+            advanceUntilIdle()
+
+            viewModel.addVoiceAttachment("content://voice/1", durationSeconds = 7)
+            advanceUntilIdle()
+
+            val stored =
+                viewModel.uiState.value.attachments
+                    .single()
+            assertEquals(7, stored.durationSeconds)
+            assertEquals("voice_1.m4a", stored.fileName)
+        }
+
+    @Test
+    fun `system default sim resolves default label target`() =
+        runTest {
+            sims.sims = listOf(SimInfo(1, "Личная"), SimInfo(2, "Рабочая"))
+            sims.systemDefaultSimId = 2
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            viewModel.open(threadId = 7L, address = "+79990001122", title = "Контакт", contactId = null)
+            advanceUntilIdle()
+
+            assertEquals(2, viewModel.uiState.value.defaultSimId)
+        }
+
+    @Test
+    fun `canceled scheduled message can be restored`() =
+        runTest {
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            viewModel.open(threadId = 7L, address = "+79990001122", title = "Контакт", contactId = null)
+            advanceUntilIdle()
+            viewModel.onDraftChange("Позже")
+            viewModel.scheduleDraftAt(System.currentTimeMillis() + 3_600_000L)
+            advanceUntilIdle()
+            val stored = scheduled.state.value.single()
+
+            viewModel.cancelScheduled(stored.id)
+            advanceUntilIdle()
+            assertTrue(scheduled.state.value.isEmpty())
+
+            viewModel.restoreScheduled(stored)
+            advanceUntilIdle()
+            assertEquals(listOf(stored), scheduled.state.value)
         }
 }

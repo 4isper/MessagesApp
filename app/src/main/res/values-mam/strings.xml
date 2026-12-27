@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">ak´aj tqanil</string>
     <string name="shortcut_archive">Xk´u´b´il</string>
     <string name="shortcut_chat_long">Qyolin tuk´e %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d left</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d t-xe</string>
     <string name="chat_sms_counter_a11y">Tnej tqanil %1$d, %2$d t-xilen t-xilen</string>
     <string name="settings_import_title">Q´onxa ky-yolb´il</string>
     <string name="settings_import_summary">Q´onxa juntl majl tqanil ti´j jun JSON exportación moqa jun SMS Backup &amp; Restore archivo</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">B´inchama juntl majl t-xlekumal biométrico</string>
     <string name="mms_vcard_label">Tzyul</string>
     <string name="mms_vcard_open_failed">Mya b´ant t-jaqo´n t-xim</string>
+    <string name="chat_add_action">Tz\'aqsil</string>
+    <string name="chat_add_section_attach">B\'uyil</string>
+    <string name="chat_add_section_message">Q-yol</string>
+    <string name="chat_mms_counter">MMS · %1$s te %2$s</string>
+    <string name="chat_sim_badge_a11y">Q´onxa toj: %1$s</string>
+    <string name="chat_subject_hide">Ewin t-xim</string>
+    <string name="chat_subject_chip">Tqanil: %1$s</string>
+    <string name="chat_attach_remove_named">Q´i´n %1$s</string>
+    <string name="scheduled_cancel_at">Q´onk t-xilen tqanil t-xilen te %1$s</string>
+    <string name="chat_record_action">tz´ib´inxa jun tqanil</string>
+    <string name="chat_recording_failed">Mya b´ant t-xi ttz´ib´in aju tqanil te tq´ajq´ajel twi´</string>
+    <string name="chat_voice_chip">tqanil · %1$s</string>
+    <string name="chat_attach_loading">N-chi tzaj tqona...</string>
+    <string name="scheduled_canceled">A tqanil tzaj q´o´n t-xilen ma tz´el tpa´n</string>
 </resources>

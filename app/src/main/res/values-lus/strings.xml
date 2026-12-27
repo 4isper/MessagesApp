@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Thuchah thar</string>
     <string name="shortcut_archive">Dahthatna</string>
     <string name="shortcut_chat_long">%1$s nen inbiakna neihpui rawh</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d a ni</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d a ni</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d a la awm</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d a awm tawh</string>
     <string name="chat_sms_counter_a11y">Message part %1$d, %2$d character la awm</string>
     <string name="settings_import_title">Inbiakna te import rawh</string>
     <string name="settings_import_summary">JSON export emaw SMS Backup &amp; Restore file atanga message lo lut te chu restore thin ang che</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Biometric unlock chu han ti leh teh</string>
     <string name="mms_vcard_label">Inbepawp</string>
     <string name="mms_vcard_open_failed">Contact a hawng thei lo</string>
+    <string name="chat_add_action">Belh</string>
+    <string name="chat_add_section_attach">Zawm belh</string>
+    <string name="chat_add_section_message">Thuthawn</string>
+    <string name="chat_mms_counter">MMS · %1$s atanga %2$s</string>
+    <string name="chat_sim_badge_a11y">Heta tang hian thawn rawh: %1$s</string>
+    <string name="chat_subject_hide">Thupui thup rawh</string>
+    <string name="chat_subject_chip">Thupui: %1$s</string>
+    <string name="chat_attach_remove_named">%1$s chu paih chhuak rawh</string>
+    <string name="scheduled_cancel_at">%1$s atan scheduled message chu cancel rawh</string>
+    <string name="chat_record_action">Voice message record rawh</string>
+    <string name="chat_recording_failed">Voice message a record thei lo</string>
+    <string name="chat_voice_chip">Aw hmanga thuchah · %1$s</string>
+    <string name="chat_attach_loading">A belh leh a...</string>
+    <string name="scheduled_canceled">Scheduled message chu cancel a ni</string>
 </resources>

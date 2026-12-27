@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Novus nuntius</string>
     <string name="shortcut_archive">Archive</string>
     <string name="shortcut_chat_long">Chat cum%1$s *</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d left</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d left</string>
     <string name="chat_sms_counter_a11y">Nuntius pars %1$d, %2$d characteribus manentibus</string>
     <string name="settings_import_title">Colloquia importare</string>
     <string name="settings_import_summary">Restitue nuntios ex JSON export vel SMS Tergum &amp; redde lima</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Retry biometric unlock</string>
     <string name="mms_vcard_label">Contactus</string>
     <string name="mms_vcard_open_failed">Non aperire contactum</string>
+    <string name="chat_add_action">Add</string>
+    <string name="chat_add_section_attach">Documentum affigere</string>
+    <string name="chat_add_section_message">Nuntius</string>
+    <string name="chat_mms_counter">MMS · %1$s of %2$s</string>
+    <string name="chat_sim_badge_a11y">Mitte ab: %1$s</string>
+    <string name="chat_subject_hide">Celare subiectum</string>
+    <string name="chat_subject_chip">Subiecti: %1$s</string>
+    <string name="chat_attach_remove_named">Remove %1$s</string>
+    <string name="scheduled_cancel_at">Cancel scheduled message for %1$s</string>
+    <string name="chat_record_action">Record vox nuntium</string>
+    <string name="chat_recording_failed">Non recordarentur vocis nuntius</string>
+    <string name="chat_voice_chip">Vocis nuntius · %1$s</string>
+    <string name="chat_attach_loading">Addens…</string>
+    <string name="scheduled_canceled">Scheduled nuntius cancellatus</string>
 </resources>

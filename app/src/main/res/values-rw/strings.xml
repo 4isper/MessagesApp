@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Ubutumwa bushya</string>
     <string name="shortcut_archive">Ububiko</string>
     <string name="shortcut_chat_long">Ganira na%1$s</string>
-    <string name="chat_sms_counter">SMS%1$d ·%2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode%1$d ·%2$d</string>
+    <string name="chat_sms_counter">SMS%1$d ·%2$d hasigaye</string>
+    <string name="chat_sms_counter_unicode">Unicode%1$d ·%2$d hasigaye</string>
     <string name="chat_sms_counter_a11y">Igice cyubutumwa%1$d,%2$d inyuguti zisigaye</string>
     <string name="settings_import_title">Kuzana ibiganiro</string>
     <string name="settings_import_summary">Kugarura ubutumwa buvuye muri JSON yohereza cyangwa SMS Yibitseho &amp; Kugarura dosiye</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Ongera ugerageze gufungura biometric</string>
     <string name="mms_vcard_label">Twandikire</string>
     <string name="mms_vcard_open_failed">Ntushobora gufungura umubonano</string>
+    <string name="chat_add_action">Ongeraho</string>
+    <string name="chat_add_section_attach">Ongeraho</string>
+    <string name="chat_add_section_message">Ubutumwa</string>
+    <string name="chat_mms_counter">MMS ·%1$s ya%2$s</string>
+    <string name="chat_sim_badge_a11y">Kohereza kuva:%1$s</string>
+    <string name="chat_subject_hide">Hisha ingingo</string>
+    <string name="chat_subject_chip">Ingingo:%1$s</string>
+    <string name="chat_attach_remove_named">Kuraho%1$s</string>
+    <string name="scheduled_cancel_at">Kuraho ubutumwa buteganijwe kuri%1$s</string>
+    <string name="chat_record_action">Andika ubutumwa bwijwi</string>
+    <string name="chat_recording_failed">Ntushobora kwandika ubutumwa bwijwi</string>
+    <string name="chat_voice_chip">Ubutumwa bw\'ijwi ·%1$s</string>
+    <string name="chat_attach_loading">Ongeraho…</string>
+    <string name="scheduled_canceled">Ubutumwa bwateganijwe bwahagaritswe</string>
 </resources>

@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Paasissutissaq nutaaq</string>
     <string name="shortcut_archive">Toqqorsivik</string>
     <string name="shortcut_chat_long">%1$s-imik oqaloqatigiit</string>
-    <string name="chat_sms_counter">SMS-imik %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unikode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d sinnerusoq</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d sinnerusoq</string>
     <string name="chat_sms_counter_a11y">Paasissutissat ilaat %1$d, %2$d allagartat sinnerupput</string>
     <string name="settings_import_title">Oqaloqatigiinnerit tunisassiat</string>
     <string name="settings_import_summary">JSON-imik export-imik imaluunniit SMS-imik Backup &amp; Restore-mik allakkiat iluarsisinnaavatit</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Biometrimik ammaassineq misiliigit</string>
     <string name="mms_vcard_label">Atassuteqaat</string>
     <string name="mms_vcard_open_failed">Attaveqarfigisinnaanngilaq</string>
+    <string name="chat_add_action">Ikkuppaa</string>
+    <string name="chat_add_section_attach">Kakkiussaq</string>
+    <string name="chat_add_section_message">Nalunaarut</string>
+    <string name="chat_mms_counter">MMS · %1$s of %2$s</string>
+    <string name="chat_sim_badge_a11y">Nassiussaq: %1$s</string>
+    <string name="chat_subject_hide">Sammisaq toqqoruk</string>
+    <string name="chat_subject_chip">Sammisaq: %1$s</string>
+    <string name="chat_attach_remove_named">%1$s-it peerlugit</string>
+    <string name="scheduled_cancel_at">%1$s-imut pilersaarusiorneqarsimasoq unitsiguk</string>
+    <string name="chat_record_action">Nipit atorlugit nalunaaruteqarneq</string>
+    <string name="chat_recording_failed">Nipit nalunaarusiaat immiussinnaanngilaq</string>
+    <string name="chat_voice_chip">Nipit atorlugit nalunaarusiaq · %1$s</string>
+    <string name="chat_attach_loading">Ilanngullugu...</string>
+    <string name="scheduled_canceled">Pilersaarusiorneqarsimasoq nalunaarutigineqartoq unitsinneqarpoq</string>
 </resources>

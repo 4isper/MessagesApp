@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">འཕྲིན་དོན་གསརཔ།</string>
     <string name="shortcut_archive">གཏན་མཛོད</string>
     <string name="shortcut_chat_long">%1$s དང་མཉམ་དུ་ཁ་བརྡ།</string>
-    <string name="chat_sms_counter">འཕྲིན་ཐུང་ %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">ཡུ་ནི་ཀོཌ་ %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d ལྷག་ཡོད།</string>
+    <string name="chat_sms_counter_unicode">ཡུ་ནི་ཀོཌ་ %1$d · %2$d གཡོན།</string>
     <string name="chat_sms_counter_a11y">འཕྲིན་དོན་ཆ་ཤས་ %1$d, %2$d ཡིག་འབྲུ་ལྷག་ལུས་ཡོད།</string>
     <string name="settings_import_title">ཁ་སླབ་ཚུ་ནང་འདྲེན་འབད།</string>
     <string name="settings_import_summary">ཇེ་ཨེསི་ཨོ་ཨེན་ཕྱིར་འདྲེན་ ཡང་ན་ ཨེསི་ཨེམ་ཨེསི་རྒྱབ་ཐག་དང་སླར་གསོ་ཡིག་སྣོད་ཅིག་ལས་ འཕྲིན་དོན་ཚུ་སླར་གསོ་འབད།</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">སྐྱེ་ལྡན་ཚད་འཇལ་གྱི་ལྡེ་མིག་ཕྱེ་ནི་ཡང་བསྐྱར་འབད་རྩོལ་བསྐྱེད།</string>
     <string name="mms_vcard_label">འབྲེལ༌བ༌འཐབ༌ནི</string>
     <string name="mms_vcard_open_failed">འབྲེལ་བ་འཐབ་ས་ཁ་ཕྱེ་མ་ཚུགས།</string>
+    <string name="chat_add_action">བསྡོམ༌ནི</string>
+    <string name="chat_add_section_attach">སྦྱར༌ནི</string>
+    <string name="chat_add_section_message">བརྡ་འཕྲིན</string>
+    <string name="chat_mms_counter">MMS · %1$s གི་ %2$s གི།</string>
+    <string name="chat_sim_badge_a11y">ལས་བསྐུར་: %1$s</string>
+    <string name="chat_subject_hide">དོན་ཚན་སྦ།</string>
+    <string name="chat_subject_chip">བརྗོད་གཞི།: %1$s</string>
+    <string name="chat_attach_remove_named">%1$s རྩ་བསྐྲད་གཏང་།</string>
+    <string name="scheduled_cancel_at">%1$s གི་དོན་ལུ་ དུས་བསྒྲིགས་འཕྲིན་དོན་ཆ་མེད་གཏང་།</string>
+    <string name="chat_record_action">སྐད་འཕྲིན་སྒྲ་བཟུང་།</string>
+    <string name="chat_recording_failed">སྐད་འཕྲིན་སྒྲ་བཟུང་འབད་མ་ཚུགས།</string>
+    <string name="chat_voice_chip">སྐད་འཕྲིན་ · %1$s</string>
+    <string name="chat_attach_loading">ཁ་སྐོང་འབད་དོ།</string>
+    <string name="scheduled_canceled">དུས་བསྒྲིགས་འབད་ཡོད་པའི་འཕྲིན་དོན་ཆ་མེད་བཏང་ཡོདཔ།</string>
 </resources>

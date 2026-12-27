@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Farriin cusub</string>
     <string name="shortcut_archive">Kaydka</string>
     <string name="shortcut_chat_long">La hadal %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d hadhay</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d ayaa hadhay</string>
     <string name="chat_sms_counter_a11y">Qaybta fariinta %1$d, %2$d xarfaha ayaa hadhay</string>
     <string name="settings_import_title">Soo deji wada sheekaysiga</string>
     <string name="settings_import_summary">Soo celi fariimaha ka yimid dhoofinta JSON ama kaabta SMS &amp; faylka soo celinta</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Isku day furitaanka biometric</string>
     <string name="mms_vcard_label">Xiriir</string>
     <string name="mms_vcard_open_failed">Waa la furi waayay xidhiidhka</string>
+    <string name="chat_add_action">Ku dar</string>
+    <string name="chat_add_section_attach">Ku lifaaq</string>
+    <string name="chat_add_section_message">Fariinta</string>
+    <string name="chat_mms_counter">MMS · %1$s ee %2$s</string>
+    <string name="chat_sim_badge_a11y">Ka soo dir: %1$s</string>
+    <string name="chat_subject_hide">Qari mawduuca</string>
+    <string name="chat_subject_chip">Mawduuca: %1$s</string>
+    <string name="chat_attach_remove_named">Ka saar %1$s</string>
+    <string name="scheduled_cancel_at">Jooji fariinta la qorsheeyay ee %1$s</string>
+    <string name="chat_record_action">Qor fariinta codka</string>
+    <string name="chat_recording_failed">Waa duubi kari waayay fariinta codka</string>
+    <string name="chat_voice_chip">Fariinta codka · %1$s</string>
+    <string name="chat_attach_loading">Ku darida…</string>
+    <string name="scheduled_canceled">Fariinta la qorsheeyay waa la joojiyay</string>
 </resources>

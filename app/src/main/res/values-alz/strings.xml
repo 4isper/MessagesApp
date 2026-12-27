@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Lembe manyen</string>
     <string name="shortcut_archive">Kagwok</string>
     <string name="shortcut_chat_long">Wec ku %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d left</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d left</string>
     <string name="chat_sms_counter_a11y">Thenge pa lembe %1$d, %2$d ma udong</string>
     <string name="settings_import_title">Kelo wec</string>
     <string name="settings_import_summary">Dwok lembe kud i JSON nyo SMS Backup &amp; Restore file</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Tem kendu biometric yabu</string>
     <string name="mms_vcard_label">Penji</string>
     <string name="mms_vcard_open_failed">Acopo yabo ngo wec</string>
+    <string name="chat_add_action">Medi</string>
+    <string name="chat_add_section_attach">Mwon</string>
+    <string name="chat_add_section_message">Kwenda</string>
+    <string name="chat_mms_counter">MMS · %1$s pa %2$s</string>
+    <string name="chat_sim_badge_a11y">Cwal kud i: %1$s</string>
+    <string name="chat_subject_hide">Kan wi lembe</string>
+    <string name="chat_subject_chip">Wi lembe: %1$s</string>
+    <string name="chat_attach_remove_named">Kwany %1$s</string>
+    <string name="scheduled_cancel_at">Wek lembe ma juketho pi %1$s</string>
+    <string name="chat_record_action">Mak wec mi dwal</string>
+    <string name="chat_recording_failed">Acopo mako ngo lembe ma jukyewo ku dwal</string>
+    <string name="chat_voice_chip">Lembe mi dwal · %1$s</string>
+    <string name="chat_attach_loading">Medu...</string>
+    <string name="scheduled_canceled">Lembe ma juyike juweko</string>
 </resources>

@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">ЦӀияб хабар</string>
     <string name="shortcut_archive">Идара</string>
     <string name="shortcut_chat_long">%1$sгун гара-чӀвари гьабе</string>
-    <string name="chat_sms_counter">СМС %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Юникод %1$d · %2$d</string>
+    <string name="chat_sms_counter">СМС %1$d · %2$d хутӀана</string>
+    <string name="chat_sms_counter_unicode">Юникод %1$d · %2$d хутӀана</string>
     <string name="chat_sms_counter_a11y">Хабаралъул бутӀа %1$d, хутӀана %2$d символ</string>
     <string name="settings_import_title">КӀалъа-басаял рачине</string>
     <string name="settings_import_summary">Восстановить сообщения из экспорта JSON или файла резервного копирования и восстановления SMS</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">ЦӀидасан хӀалбихье биометриялъулаб разблокировка</string>
     <string name="mms_vcard_label">Бухьен</string>
     <string name="mms_vcard_open_failed">Контакт рагьизе кӀвечӀо</string>
+    <string name="chat_add_action">Дагьабги базе</string>
+    <string name="chat_add_section_attach">РекӀинабизе</string>
+    <string name="chat_add_section_message">Кагъат</string>
+    <string name="chat_mms_counter">ММС · %1$s из %2$s</string>
+    <string name="chat_sim_badge_a11y">БитӀе: %1$s</string>
+    <string name="chat_subject_hide">Тема бахчизе .</string>
+    <string name="chat_subject_chip">Тема: %1$s</string>
+    <string name="chat_attach_remove_named">%1$s бахъе</string>
+    <string name="scheduled_cancel_at">Отмена запланированного сообщения для %1$s</string>
+    <string name="chat_record_action">Запись голосового сообщения</string>
+    <string name="chat_recording_failed">Не удалось записать голосовое сообщение</string>
+    <string name="chat_voice_chip">Гьаракьалъул хабар · %1$s</string>
+    <string name="chat_attach_loading">ТӀаде жубалеб...</string>
+    <string name="scheduled_canceled">Запланированное сообщение отменено</string>
 </resources>

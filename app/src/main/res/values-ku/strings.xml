@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Peyama nû</string>
     <string name="shortcut_archive">Arşîv</string>
     <string name="shortcut_chat_long">Bi %1$s re sohbet bikin</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d maye</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d maye</string>
     <string name="chat_sms_counter_a11y">Beşa %1$d peyamê bide, %2$d tîpên mane</string>
     <string name="settings_import_title">Axaftinan derxînin</string>
     <string name="settings_import_summary">Peyamên ji hinardekirinek JSON an pelek Backup &amp; Vegerandina SMS-ê vegerînin</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Vekirina biyometrîk ji nû ve biceribîne</string>
     <string name="mms_vcard_label">Têkelî</string>
     <string name="mms_vcard_open_failed">Nikare têkilî veke</string>
+    <string name="chat_add_action">Lêzêdekirin</string>
+    <string name="chat_add_section_attach">Pêvcebirandin</string>
+    <string name="chat_add_section_message">Agah</string>
+    <string name="chat_mms_counter">MMS · %1$s ji %2$s</string>
+    <string name="chat_sim_badge_a11y">Bişîne ji: %1$s</string>
+    <string name="chat_subject_hide">Mijar veşêre</string>
+    <string name="chat_subject_chip">Mijar: %1$s</string>
+    <string name="chat_attach_remove_named">%1$s rake</string>
+    <string name="scheduled_cancel_at">Peyama plansazkirî ji bo %1$s betal bike</string>
+    <string name="chat_record_action">Peyama deng tomar bikin</string>
+    <string name="chat_recording_failed">Nekarî peyama dengî tomar bike</string>
+    <string name="chat_voice_chip">Peyama deng · %1$s</string>
+    <string name="chat_attach_loading">Zêdekirin…</string>
+    <string name="scheduled_canceled">Peyama plansazkirî hate betal kirin</string>
 </resources>

@@ -10,7 +10,9 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.ScheduleSend
 import androidx.compose.material.icons.automirrored.filled.Subject
 import androidx.compose.material.icons.filled.AttachFile
 import androidx.compose.material.icons.filled.Image
@@ -51,7 +53,7 @@ import com.m4isper.messagesapp.ui.theme.LocalSpacing
 import java.time.DayOfWeek
 import java.time.ZoneId
 
-/** Лист вложения MMS: выбрать картинку из галереи или любой файл. */
+/** Лист «+»: вложения MMS, тема и быстрые действия над черновиком. */
 @Composable
 fun AttachmentSheet(
     onPhoto: () -> Unit,
@@ -61,17 +63,19 @@ fun AttachmentSheet(
     onFile: () -> Unit,
     onSubject: () -> Unit,
     onDismiss: () -> Unit,
+    onTemplates: (() -> Unit)? = null,
+    onSchedule: (() -> Unit)? = null,
 ) {
-    val spacing = LocalSpacing.current
     AppBottomSheet(
         onDismissRequest = onDismiss,
         modifier = Modifier.testTag("attachment_sheet"),
     ) {
-        Text(
-            text = stringResource(R.string.chat_attach_action),
-            style = MaterialTheme.typography.titleLarge,
-        )
-        Column(modifier = Modifier.padding(top = spacing.s)) {
+        Column(modifier = Modifier.fillMaxWidth().verticalScroll(rememberScrollState())) {
+            Text(
+                text = stringResource(R.string.chat_add_action),
+                style = MaterialTheme.typography.titleLarge,
+            )
+            AttachmentSection(title = stringResource(R.string.chat_add_section_attach))
             AttachmentOption(
                 label = stringResource(R.string.chat_attach_photo),
                 icon = Icons.Filled.Image,
@@ -102,14 +106,43 @@ fun AttachmentSheet(
                 testTag = "attach_file",
                 onClick = onFile,
             )
+            AttachmentSection(title = stringResource(R.string.chat_add_section_message))
             AttachmentOption(
                 label = stringResource(R.string.chat_mms_subject),
                 icon = Icons.AutoMirrored.Filled.Subject,
                 testTag = "attach_subject",
                 onClick = onSubject,
             )
+            if (onTemplates != null) {
+                AttachmentOption(
+                    label = stringResource(R.string.chat_templates_title),
+                    icon = Icons.Filled.Quickreply,
+                    testTag = "attach_templates",
+                    onClick = onTemplates,
+                )
+            }
+            if (onSchedule != null) {
+                AttachmentOption(
+                    label = stringResource(R.string.chat_schedule_action),
+                    icon = Icons.AutoMirrored.Filled.ScheduleSend,
+                    testTag = "attach_schedule",
+                    onClick = onSchedule,
+                )
+            }
         }
     }
+}
+
+/** Заголовок группы действий внутри листа «+». */
+@Composable
+private fun AttachmentSection(title: String) {
+    val spacing = LocalSpacing.current
+    Text(
+        text = title,
+        style = MaterialTheme.typography.titleSmall,
+        color = MaterialTheme.colorScheme.onSurfaceVariant,
+        modifier = Modifier.padding(top = spacing.m, bottom = spacing.xs),
+    )
 }
 
 @Composable

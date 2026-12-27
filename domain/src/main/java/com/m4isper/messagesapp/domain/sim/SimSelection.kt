@@ -20,3 +20,13 @@ fun resolveEffectiveSim(
     appDefault: Int?,
     sims: List<SimInfo>,
 ): Int? = resolveSimChoice(threadChoice, sims) ?: resolveSimChoice(appDefault, sims)
+
+/**
+ * SIM по умолчанию для подписи: выбор в настройках приложения, иначе системная
+ * SIM для SMS. Нужна только для отображения, пока выбор не сделан явно.
+ */
+fun resolveDefaultSim(
+    appDefault: Int?,
+    systemDefault: Int?,
+    sims: List<SimInfo>,
+): Int? = resolveSimChoice(appDefault, sims) ?: resolveSimChoice(systemDefault, sims)

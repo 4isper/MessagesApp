@@ -255,7 +255,7 @@
     <string name="shortcut_archive">Arcivari</string>
     <string name="shortcut_chat_long">Chiacchiari cu %1$s</string>
     <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d sinistra</string>
     <string name="chat_sms_counter_a11y">Parti dû missaggiu %1$d, carattari arristanti %2$d</string>
     <string name="settings_import_title">Mpurtari cunversazzioni</string>
     <string name="settings_import_summary">Ristabbiliri li messaggi di n\'esportazzioni JSON o di nu file di backup e ripristinu SMS</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Riprova lu sbloccu biumètricu</string>
     <string name="mms_vcard_label">Cuntattu</string>
     <string name="mms_vcard_open_failed">Nun potti grapiri lu cuntattu</string>
+    <string name="chat_add_action">Agghiùnciri</string>
+    <string name="chat_add_section_attach">Allijari</string>
+    <string name="chat_add_section_message">Missaggiu</string>
+    <string name="chat_mms_counter">MMS · %1$s of %2$s</string>
+    <string name="chat_sim_badge_a11y">Mannari di: %1$s</string>
+    <string name="chat_subject_hide">Nascondi l\'argumentu</string>
+    <string name="chat_subject_chip">Suggettu: %1$s</string>
+    <string name="chat_attach_remove_named">Rimuovi %1$s</string>
+    <string name="scheduled_cancel_at">Annulla lu missaggiu prugrammatu pi %1$s</string>
+    <string name="chat_record_action">Riggistra nu missaggiu vucali</string>
+    <string name="chat_recording_failed">Nun potti arrigistrari lu missaggiu vucali</string>
+    <string name="chat_voice_chip">Missaggiu vucali · %1$s</string>
+    <string name="chat_attach_loading">Aggiungiri...</string>
+    <string name="scheduled_canceled">Messaggiu prugrammatu annullatu</string>
 </resources>

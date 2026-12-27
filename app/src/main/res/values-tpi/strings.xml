@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Nupela toksave</string>
     <string name="shortcut_archive">I putim i stap</string>
     <string name="shortcut_chat_long">Toktok wantaim %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d i stap</string>
+    <string name="chat_sms_counter_unicode">Yunikod %1$d · %2$d i stap</string>
     <string name="chat_sms_counter_a11y">Mesej hap %1$d, %2$d leta i stap yet</string>
     <string name="settings_import_title">Ol toktok i kam insait</string>
     <string name="settings_import_summary">Putim bek ol toksave long wanpela JSON ekspot o wanpela SMS Bekap na Putim bek fail</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Traim gen \'biometric unlock\'</string>
     <string name="mms_vcard_label">Kontektim</string>
     <string name="mms_vcard_open_failed">No inap long opim kontek</string>
+    <string name="chat_add_action">Bungim</string>
+    <string name="chat_add_section_attach">Pas</string>
+    <string name="chat_add_section_message">Mesej</string>
+    <string name="chat_mms_counter">MMS · %1$s bilong %2$s</string>
+    <string name="chat_sim_badge_a11y">Salim long: %1$s</string>
+    <string name="chat_subject_hide">Haitim sabjek</string>
+    <string name="chat_subject_chip">Tok: %1$s</string>
+    <string name="chat_attach_remove_named">Rausim %1$s</string>
+    <string name="scheduled_cancel_at">Kenselim sediul mesej bilong %1$s</string>
+    <string name="chat_record_action">Rekodim nek mesej</string>
+    <string name="chat_recording_failed">Mi no inap long rekodim dispela nek mesej</string>
+    <string name="chat_voice_chip">Vois mesej · %1$s</string>
+    <string name="chat_attach_loading">Putim...</string>
+    <string name="scheduled_canceled">Ol i kenselim ol toksave we ol i bin makim</string>
 </resources>

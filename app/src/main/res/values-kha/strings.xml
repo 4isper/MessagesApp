@@ -255,7 +255,7 @@
     <string name="shortcut_archive">Dulir barim</string>
     <string name="shortcut_chat_long">Ka jingiakren bad ka %1$s</string>
     <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d sah</string>
     <string name="chat_sms_counter_a11y">Ka bynta jong ka khubor %1$d, %2$d ki dak kiba sah</string>
     <string name="settings_import_title">Pynrung ia ki jingiakren</string>
     <string name="settings_import_summary">Pynphai biang ia ki khubor na ka jingpynmih JSON lane ka SMS Backup &amp; Pynphai biang ia ka file .</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Pyrshang biang ban plie ia ka biometric</string>
     <string name="mms_vcard_label">Ban ia tyngkhuh</string>
     <string name="mms_vcard_open_failed">Ym lah ban plie ia ka jingiakynduh</string>
+    <string name="chat_add_action">Bteng</string>
+    <string name="chat_add_section_attach">Pyndait</string>
+    <string name="chat_add_section_message">Khubor</string>
+    <string name="chat_mms_counter">MMS · %1$s jong ka %2$s</string>
+    <string name="chat_sim_badge_a11y">Phah na: %1$s</string>
+    <string name="chat_subject_hide">Burieh ia ka sobjek</string>
+    <string name="chat_subject_chip">Ka sobjek: %1$s</string>
+    <string name="chat_attach_remove_named">Pynduh ia ka %1$s</string>
+    <string name="scheduled_cancel_at">Pynsangeh ia ka khubor ba la buh por na ka bynta %1$s</string>
+    <string name="chat_record_action">Rekod ia ka khubor sur</string>
+    <string name="chat_recording_failed">Ym lah ban record ia ka khubor sur</string>
+    <string name="chat_voice_chip">Ka khubor sur · %1$s</string>
+    <string name="chat_attach_loading">Ka jingpynrung...</string>
+    <string name="scheduled_canceled">Ka khubor ba la buh por la pynsangeh</string>
 </resources>

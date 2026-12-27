@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Mulumbe mupya</string>
     <string name="shortcut_archive">Kubambilwa</string>
     <string name="shortcut_chat_long">Amubandike a %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d yasyaala</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d yasyaala</string>
     <string name="chat_sms_counter_a11y">Mulumbe %1$d, %2$d mabala aasyeede</string>
     <string name="settings_import_title">Kunjizya mibandi</string>
     <string name="settings_import_summary">Bweedezya milumbe kuzwa ku JSON export naakuti SMS Backup &amp; Restore file</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Amusole alimwi kujalula biometric</string>
     <string name="mms_vcard_label">Kujatika muntu</string>
     <string name="mms_vcard_open_failed">Tachikonzyi kujalula luwaile</string>
+    <string name="chat_add_action">Yungizya</string>
+    <string name="chat_add_section_attach">Jatanisya</string>
+    <string name="chat_add_section_message">Mulumbe</string>
+    <string name="chat_mms_counter">MMS · %1$s ya %2$s</string>
+    <string name="chat_sim_badge_a11y">Tuma kuzwa kuli: %1$s</string>
+    <string name="chat_subject_hide">Sisa makani</string>
+    <string name="chat_subject_chip">Mutwe: %1$s</string>
+    <string name="chat_attach_remove_named">Gwisya %1$s</string>
+    <string name="scheduled_cancel_at">Leka mulumbe wakabikkidwe wa %1$s</string>
+    <string name="chat_record_action">Lekkooda mulumbe wajwi</string>
+    <string name="chat_recording_failed">Teewakakonzya kulekkooda mulumbe wajwi</string>
+    <string name="chat_voice_chip">Mulumbe wajwi · %1$s</string>
+    <string name="chat_attach_loading">Kuyungizya...</string>
+    <string name="scheduled_canceled">Mulumbe wakabikkidwe wakakanzigwa</string>
 </resources>

@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">नूतनः सन्देशः</string>
     <string name="shortcut_archive">लेखागार</string>
     <string name="shortcut_chat_long">%1$s इत्यनेन सह गपशपं कुर्वन्तु</string>
-    <string name="chat_sms_counter">एसएमएस %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">यूनिकोड %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d अवशिष्टम्</string>
+    <string name="chat_sms_counter_unicode">यूनिकोड %1$d · %2$d अवशिष्टम्</string>
     <string name="chat_sms_counter_a11y">सन्देशभागः %1$d, %2$d वर्णाः अवशिष्टाः</string>
     <string name="settings_import_title">वार्तालापान् आयातयन्तु</string>
     <string name="settings_import_summary">JSON निर्यातात् अथवा SMS Backup &amp; Restore सञ्चिकातः सन्देशान् पुनःस्थापयन्तु</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">बायोमेट्रिक अनलॉक पुनः प्रयासं कुर्वन्तु</string>
     <string name="mms_vcard_label">संपर्कः</string>
     <string name="mms_vcard_open_failed">सम्पर्कं उद्घाटयितुं न शक्तवान्</string>
+    <string name="chat_add_action">संयोजयति</string>
+    <string name="chat_add_section_attach">आवप्</string>
+    <string name="chat_add_section_message">सन्देशः</string>
+    <string name="chat_mms_counter">MMS · %2$s इत्यस्य %1$s</string>
+    <string name="chat_sim_badge_a11y">तः प्रेषयतु: %1$s</string>
+    <string name="chat_subject_hide">विषयं गोपयतु</string>
+    <string name="chat_subject_chip">विषयः %1$s</string>
+    <string name="chat_attach_remove_named">%1$s निष्कासयन्तु</string>
+    <string name="scheduled_cancel_at">%1$s कृते निर्धारितसन्देशं रद्दं कुर्वन्तु</string>
+    <string name="chat_record_action">स्वरसन्देशं अभिलेखयन्तु</string>
+    <string name="chat_recording_failed">ध्वनिसन्देशं रिकार्ड् कर्तुं न शक्तवान्</string>
+    <string name="chat_voice_chip">स्वरसन्देशः · %1$s</string>
+    <string name="chat_attach_loading">योजयन्...</string>
+    <string name="scheduled_canceled">अनुसूचितः सन्देशः रद्दः</string>
 </resources>

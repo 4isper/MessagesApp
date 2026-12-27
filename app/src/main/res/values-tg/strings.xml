@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Паёми нав</string>
     <string name="shortcut_archive">Архив</string>
     <string name="shortcut_chat_long">Бо %1$s сӯҳбат кунед</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Юникод %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d монд</string>
+    <string name="chat_sms_counter_unicode">Юникод %1$d · %2$d мондааст</string>
     <string name="chat_sms_counter_a11y">Қисми паём %1$d, %2$d аломат боқӣ мондааст</string>
     <string name="settings_import_title">Сӯҳбатҳоро ворид кунед</string>
     <string name="settings_import_summary">Барқарор кардани паёмҳо аз содироти JSON ё файли SMS Backup &amp; Restore</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Қулфи биометриро дубора кӯшиш кунед</string>
     <string name="mms_vcard_label">Тамос</string>
     <string name="mms_vcard_open_failed">Тамос кушода нашуд</string>
+    <string name="chat_add_action">Илова</string>
+    <string name="chat_add_section_attach">Замима кунед</string>
+    <string name="chat_add_section_message">Паём</string>
+    <string name="chat_mms_counter">MMS · %1$s аз %2$s</string>
+    <string name="chat_sim_badge_a11y">Ирсол аз: %1$s</string>
+    <string name="chat_subject_hide">Пинҳон кардани мавзӯъ</string>
+    <string name="chat_subject_chip">Мавзӯъ: %1$s</string>
+    <string name="chat_attach_remove_named">%1$s-ро нест кунед</string>
+    <string name="scheduled_cancel_at">Паёми ба нақша гирифташударо барои %1$s бекор кунед</string>
+    <string name="chat_record_action">Паёми овозиро сабт кунед</string>
+    <string name="chat_recording_failed">Паёми овозиро сабт карда натавонист</string>
+    <string name="chat_voice_chip">Паёми овозӣ · %1$s</string>
+    <string name="chat_attach_loading">Илова кардан…</string>
+    <string name="scheduled_canceled">Паёми ба нақша гирифташуда бекор карда шуд</string>
 </resources>

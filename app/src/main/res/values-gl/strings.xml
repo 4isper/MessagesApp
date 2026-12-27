@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Nova mensaxe</string>
     <string name="shortcut_archive">Arquivo</string>
     <string name="shortcut_chat_long">Chatea con %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d restante</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d restante</string>
     <string name="chat_sms_counter_a11y">Parte da mensaxe %1$d, quedan %2$d caracteres</string>
     <string name="settings_import_title">Importar conversas</string>
     <string name="settings_import_summary">Restaura as mensaxes dunha exportación JSON ou dun ficheiro de copia de seguranza e restauración de SMS</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Volve tentar o desbloqueo biométrico</string>
     <string name="mms_vcard_label">Contacto</string>
     <string name="mms_vcard_open_failed">Non se puido abrir o contacto</string>
+    <string name="chat_add_action">Engadir</string>
+    <string name="chat_add_section_attach">Achegar</string>
+    <string name="chat_add_section_message">Mensaxe</string>
+    <string name="chat_mms_counter">MMS · %1$s de %2$s</string>
+    <string name="chat_sim_badge_a11y">Enviar desde: %1$s</string>
+    <string name="chat_subject_hide">Ocultar asunto</string>
+    <string name="chat_subject_chip">Asunto: %1$s</string>
+    <string name="chat_attach_remove_named">Eliminar %1$s</string>
+    <string name="scheduled_cancel_at">Cancela a mensaxe programada para %1$s</string>
+    <string name="chat_record_action">Gravar mensaxe de voz</string>
+    <string name="chat_recording_failed">Non se puido gravar a mensaxe de voz</string>
+    <string name="chat_voice_chip">Mensaxe de voz · %1$s</string>
+    <string name="chat_attach_loading">Engadindo…</string>
+    <string name="scheduled_canceled">Cancelouse a mensaxe programada</string>
 </resources>

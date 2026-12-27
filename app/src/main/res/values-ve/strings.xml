@@ -255,7 +255,7 @@
     <string name="shortcut_archive">Akhaivi</string>
     <string name="shortcut_chat_long">Kha vha ambe na %1$s</string>
     <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Yunikhoudu %1$d · %2$d</string>
+    <string name="chat_sms_counter_unicode">Yunikhoudu %1$d · %2$d yo salaho</string>
     <string name="chat_sms_counter_a11y">Tshipiḓa tsha mulaedza %1$d, %2$d ya maḽeḓere o salaho</string>
     <string name="settings_import_title">U dzhia nyambedzano</string>
     <string name="settings_import_summary">Vhuyedzedzani milaedza u bva kha u rumela nnḓa ha JSON kana faila ya SMS Backup &amp; Restore</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Lingedzani hafhu u vula biometric</string>
     <string name="mms_vcard_label">Khwamano</string>
     <string name="mms_vcard_open_failed">A thi koni u vula vhukwamani</string>
+    <string name="chat_add_action">Engedza</string>
+    <string name="chat_add_section_attach">Ṱuma</string>
+    <string name="chat_add_section_message">Mulaedza</string>
+    <string name="chat_mms_counter">MMS · %1$s of %2$s</string>
+    <string name="chat_sim_badge_a11y">Rumelani u bva kha: %1$s</string>
+    <string name="chat_subject_hide">U dzumba thero</string>
+    <string name="chat_subject_chip">Thero: %1$s</string>
+    <string name="chat_attach_remove_named">Bvisani %1$s</string>
+    <string name="scheduled_cancel_at">Khansela mulaedza wo dzudzanywaho wa %1$s</string>
+    <string name="chat_record_action">Rekhodani mulaedza wa ipfi</string>
+    <string name="chat_recording_failed">A thi koni u rekhoda mulaedza wa ipfi</string>
+    <string name="chat_voice_chip">Mulaedza wa ipfi · %1$s</string>
+    <string name="chat_attach_loading">U engedza...</string>
+    <string name="scheduled_canceled">Mulaedza wo dzudzanywaho wo khanselwa</string>
 </resources>

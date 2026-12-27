@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Шэнэ мэдээсэл</string>
     <string name="shortcut_archive">Архив</string>
     <string name="shortcut_chat_long">%1$s-тай хөөрэлдэхэ</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Юникод %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d үлэһэн</string>
+    <string name="chat_sms_counter_unicode">Юникод %1$d · %2$d үлэһэн</string>
     <string name="chat_sms_counter_a11y">Мэдээсэлэй хуби %1$d, %2$d үзэгүүд үлөө</string>
     <string name="settings_import_title">Хөөрэлдөөнүүдые оруулха</string>
     <string name="settings_import_summary">JSON экспортын гү, али SMS нөөсэ ба һэргээлгын файлһаа мэдээсэлнүүдые һэргээхэ</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Биометрическэ түлхюур нээхэеэ дахин туршагты</string>
     <string name="mms_vcard_label">Холбоо барисаа байгуулха</string>
     <string name="mms_vcard_open_failed">Харилсаа холбоо нээжэ шадаагүй</string>
+    <string name="chat_add_action">Нэмэхэ</string>
+    <string name="chat_add_section_attach">Хадаха</string>
+    <string name="chat_add_section_message">Бэшэг</string>
+    <string name="chat_mms_counter">MMS · %2$s-эй %1$s</string>
+    <string name="chat_sim_badge_a11y">%1$s-һээ эльгээхэ</string>
+    <string name="chat_subject_hide">Сэдэб нюуха</string>
+    <string name="chat_subject_chip">Сэдэб: %1$s</string>
+    <string name="chat_attach_remove_named">%1$s усадхаха</string>
+    <string name="scheduled_cancel_at">%1$s-да түсэблэгдэһэн мэдээсэл болюулха</string>
+    <string name="chat_record_action">Дуунай мэдээсэл бэшэхэ</string>
+    <string name="chat_recording_failed">Дуунай мэдээсэл бэшэжэ шадаагүй</string>
+    <string name="chat_voice_chip">Дуунай мэдээсэл · %1$s</string>
+    <string name="chat_attach_loading">Нэмэжэ байнаб...</string>
+    <string name="scheduled_canceled">Түсэблэгдэһэн мэдээсэл болюулагдаба</string>
 </resources>

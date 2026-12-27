@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">נייַ אָנזאָג</string>
     <string name="shortcut_archive">אַרטשיווע</string>
     <string name="shortcut_chat_long">שמועסן מיט %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">אוניקאָד %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d לינקס</string>
+    <string name="chat_sms_counter_unicode">אוניקאָד %1$d · %2$d לינקס</string>
     <string name="chat_sms_counter_a11y">אָנזאָג טייל %1$d, %2$d אותיות בלייבן</string>
     <string name="settings_import_title">אַרייַנפיר שמועסן</string>
     <string name="settings_import_summary">ומקערן אַרטיקלען פֿון אַ JSON אַרויספירן אָדער אַ SMS באַקקופּ &amp; ריסטאָר טעקע</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">פרובירט ווידער אַ ביאָמעטריק ופשליסן</string>
     <string name="mms_vcard_label">קאָנטאַקט</string>
     <string name="mms_vcard_open_failed">קען נישט עפענען קאָנטאַקט</string>
+    <string name="chat_add_action">לייג</string>
+    <string name="chat_add_section_attach">צוטשעפּען</string>
+    <string name="chat_add_section_message">אָנזאָג</string>
+    <string name="chat_mms_counter">MMS · %1$s פון %2$s</string>
+    <string name="chat_sim_badge_a11y">שיקן פֿון: %1$s</string>
+    <string name="chat_subject_hide">באַהאַלטן ונטערטעניק</string>
+    <string name="chat_subject_chip">טעמע: %1$s</string>
+    <string name="chat_attach_remove_named">אַראָפּנעמען %1$s</string>
+    <string name="scheduled_cancel_at">באָטל מאַכן סקעדזשולד אָנזאָג פֿאַר %1$s</string>
+    <string name="chat_record_action">רעקאָרד קול אָנזאָג</string>
+    <string name="chat_recording_failed">קען נישט רעקאָרדירן די קול אָנזאָג</string>
+    <string name="chat_voice_chip">קול אָנזאָג · %1$s</string>
+    <string name="chat_attach_loading">לייגט צו...</string>
+    <string name="scheduled_canceled">סקעדזשולד אָנזאָג קאַנסאַלד</string>
 </resources>

@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">ሓድሽ መልእኽቲ</string>
     <string name="shortcut_archive">መዝገበ</string>
     <string name="shortcut_chat_long">ምስ %1$s ዕላል ግበር</string>
-    <string name="chat_sms_counter">ኤስኤምኤስ %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">ዩኒኮድ %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d ተሪፉ ኣሎ።</string>
+    <string name="chat_sms_counter_unicode">ዩኒኮድ %1$d · %2$d ተሪፉ</string>
     <string name="chat_sms_counter_a11y">መልእኽቲ ክፋል %1$d, %2$d ፊደላት ተሪፎም</string>
     <string name="settings_import_title">ዕላላት ካብ ወጻኢ ምእታው</string>
     <string name="settings_import_summary">ካብ JSON export ወይ SMS Backup &amp; Restore ፋይል ዝመጹ መልእኽትታት ምምላስ</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">ባዮሜትሪክ ምኽፋት ዳግማይ ፈትን።</string>
     <string name="mms_vcard_label">መርከቢ</string>
     <string name="mms_vcard_open_failed">ርክብ ክኸፍት ኣይከኣለን</string>
+    <string name="chat_add_action">ምድማር</string>
+    <string name="chat_add_section_attach">ምትሕሓዝ</string>
+    <string name="chat_add_section_message">መልእኽቲ</string>
+    <string name="chat_mms_counter">MMS · %1$s ናይ %2$s</string>
+    <string name="chat_sim_badge_a11y">ካብ: %1$s ስደድ</string>
+    <string name="chat_subject_hide">ኣርእስቲ ሕባእ</string>
+    <string name="chat_subject_chip">ርእሰ ነገር፡ %1$s</string>
+    <string name="chat_attach_remove_named">%1$s ኣወግድ</string>
+    <string name="scheduled_cancel_at">ን %1$s ዝተመደበ መልእኽቲ ስረዝ</string>
+    <string name="chat_record_action">መልእኽቲ ድምጺ ምቕራጽ</string>
+    <string name="chat_recording_failed">ነቲ ናይ ድምጺ መልእኽቲ ክቐርጾ ኣይከኣለን</string>
+    <string name="chat_voice_chip">መልእኽቲ ድምጺ · %1$s</string>
+    <string name="chat_attach_loading">ወሲኹ...</string>
+    <string name="scheduled_canceled">መደብ ዝተገብረሉ መልእኽቲ ተሰሪዙ</string>
 </resources>

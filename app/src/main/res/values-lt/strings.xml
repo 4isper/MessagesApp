@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Nauja žinutė</string>
     <string name="shortcut_archive">Archyvas</string>
     <string name="shortcut_chat_long">Kalbėkitės su %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unikodas %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · Liko %2$d</string>
+    <string name="chat_sms_counter_unicode">Unikodas %1$d · Liko %2$d</string>
     <string name="chat_sms_counter_a11y">Pranešimo dalis %1$d, liko %2$d simbolių</string>
     <string name="settings_import_title">Importuoti pokalbius</string>
     <string name="settings_import_summary">Atkurkite pranešimus iš JSON eksporto arba SMS atsarginės kopijos ir atkūrimo failo</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Bandykite dar kartą biometrinį atrakinimą</string>
     <string name="mms_vcard_label">Susisiekite</string>
     <string name="mms_vcard_open_failed">Nepavyko atidaryti kontakto</string>
+    <string name="chat_add_action">Pridėti</string>
+    <string name="chat_add_section_attach">Prikabinti</string>
+    <string name="chat_add_section_message">Pranešimas</string>
+    <string name="chat_mms_counter">MMS · %1$s iš %2$s</string>
+    <string name="chat_sim_badge_a11y">Siųsti iš: %1$s</string>
+    <string name="chat_subject_hide">Slėpti temą</string>
+    <string name="chat_subject_chip">Tema: %1$s</string>
+    <string name="chat_attach_remove_named">Pašalinti %1$s</string>
+    <string name="scheduled_cancel_at">Atšaukti suplanuotą pranešimą, skirtą %1$s</string>
+    <string name="chat_record_action">Įrašyti balso pranešimą</string>
+    <string name="chat_recording_failed">Nepavyko įrašyti balso pranešimo</string>
+    <string name="chat_voice_chip">Balso žinutė · %1$s</string>
+    <string name="chat_attach_loading">Pridedama…</string>
+    <string name="scheduled_canceled">Suplanuotas pranešimas atšauktas</string>
 </resources>

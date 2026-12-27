@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Nytt meddelande</string>
     <string name="shortcut_archive">Arkiv</string>
     <string name="shortcut_chat_long">Chatta med %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d kvar</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d kvar</string>
     <string name="chat_sms_counter_a11y">Meddelandedel %1$d, %2$d tecken kvar</string>
     <string name="settings_import_title">Importera konversationer</string>
     <string name="settings_import_summary">Återställ meddelanden från en JSON-export eller en SMS Backup &amp; Restore-fil</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Försök med biometrisk upplåsning igen</string>
     <string name="mms_vcard_label">Kontakta</string>
     <string name="mms_vcard_open_failed">Det gick inte att öppna kontakten</string>
+    <string name="chat_add_action">Tillägga</string>
+    <string name="chat_add_section_attach">Bifoga</string>
+    <string name="chat_add_section_message">Meddelande</string>
+    <string name="chat_mms_counter">MMS · %1$s av %2$s</string>
+    <string name="chat_sim_badge_a11y">Skicka från: %1$s</string>
+    <string name="chat_subject_hide">Dölj ämne</string>
+    <string name="chat_subject_chip">Ämne: %1$s</string>
+    <string name="chat_attach_remove_named">Ta bort %1$s</string>
+    <string name="scheduled_cancel_at">Avbryt schemalagt meddelande för %1$s</string>
+    <string name="chat_record_action">Spela in röstmeddelande</string>
+    <string name="chat_recording_failed">Det gick inte att spela in röstmeddelandet</string>
+    <string name="chat_voice_chip">Röstmeddelande · %1$s</string>
+    <string name="chat_attach_loading">Lägger till...</string>
+    <string name="scheduled_canceled">Schemalagt meddelande avbröts</string>
 </resources>

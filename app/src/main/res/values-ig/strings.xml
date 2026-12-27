@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Ozi ọhụrụ</string>
     <string name="shortcut_archive">Ebe nchekwa</string>
     <string name="shortcut_chat_long">Jiri %1$s kparịta ụka</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d hapụrụ</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d hapụrụ</string>
     <string name="chat_sms_counter_a11y">Akụkụ ozi %1$d, %2$d mkpụrụedemede fọdụrụ</string>
     <string name="settings_import_title">Bubata mkparịta ụka</string>
     <string name="settings_import_summary">Weghachite ozi sitere na mbupụ JSON ma ọ bụ SMS ndabere &amp; weghachite faịlụ</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Gbalịa kpọghee biometric</string>
     <string name="mms_vcard_label">Kpọtụrụ</string>
     <string name="mms_vcard_open_failed">Enweghị ike imepe kọntaktị</string>
+    <string name="chat_add_action">Tinye</string>
+    <string name="chat_add_section_attach">Tinye</string>
+    <string name="chat_add_section_message">Ozi</string>
+    <string name="chat_mms_counter">MMS · %1$s nke %2$s</string>
+    <string name="chat_sim_badge_a11y">Ziga na: %1$s</string>
+    <string name="chat_subject_hide">Zoo isiokwu</string>
+    <string name="chat_subject_chip">Isiokwu: %1$s</string>
+    <string name="chat_attach_remove_named">Wepu %1$s</string>
+    <string name="scheduled_cancel_at">Kagbuo ozi ahaziri maka %1$s</string>
+    <string name="chat_record_action">Dekọọ ozi olu</string>
+    <string name="chat_recording_failed">Enweghị ike ịdekọ ozi olu</string>
+    <string name="chat_voice_chip">Ozi olu · %1$s</string>
+    <string name="chat_attach_loading">Na-agbakwụnye…</string>
+    <string name="scheduled_canceled">Akagbuola ozi ahaziri</string>
 </resources>

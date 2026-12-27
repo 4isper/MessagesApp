@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">புதிய செய்தி</string>
     <string name="shortcut_archive">காப்பகம்</string>
     <string name="shortcut_chat_long">%1$s உடன் அரட்டையடிக்கவும்</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">யூனிகோட் %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d மீதமுள்ளது</string>
+    <string name="chat_sms_counter_unicode">யூனிகோட் %1$d · %2$d மீதமுள்ளது</string>
     <string name="chat_sms_counter_a11y">செய்தி பகுதி %1$d, %2$d எழுத்துகள் மீதமுள்ளன</string>
     <string name="settings_import_title">உரையாடல்களை இறக்குமதி செய்யவும்</string>
     <string name="settings_import_summary">JSON ஏற்றுமதி அல்லது SMS காப்புப்பிரதி மற்றும் மீட்டமைக் கோப்பிலிருந்து செய்திகளை மீட்டெடுக்கவும்</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">பயோமெட்ரிக் அன்லாக்கை மீண்டும் முயற்சிக்கவும்</string>
     <string name="mms_vcard_label">தொடர்பு கொள்ளவும்</string>
     <string name="mms_vcard_open_failed">தொடர்பைத் திறக்க முடியவில்லை</string>
+    <string name="chat_add_action">சேர்</string>
+    <string name="chat_add_section_attach">இணைக்கவும்</string>
+    <string name="chat_add_section_message">செய்தி</string>
+    <string name="chat_mms_counter">MMS · %2$s இல் %1$s</string>
+    <string name="chat_sim_badge_a11y">இதிலிருந்து அனுப்பு: %1$s</string>
+    <string name="chat_subject_hide">விஷயத்தை மறை</string>
+    <string name="chat_subject_chip">தலைப்பு: %1$s</string>
+    <string name="chat_attach_remove_named">%1$sஐ அகற்று</string>
+    <string name="scheduled_cancel_at">%1$sக்கான திட்டமிடப்பட்ட செய்தியை ரத்துசெய்</string>
+    <string name="chat_record_action">குரல் செய்தியை பதிவு செய்யவும்</string>
+    <string name="chat_recording_failed">குரல் செய்தியை பதிவு செய்ய முடியவில்லை</string>
+    <string name="chat_voice_chip">குரல் செய்தி · %1$s</string>
+    <string name="chat_attach_loading">சேர்க்கிறது…</string>
+    <string name="scheduled_canceled">திட்டமிடப்பட்ட செய்தி ரத்துசெய்யப்பட்டது</string>
 </resources>

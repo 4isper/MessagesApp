@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Pappasanna beru</string>
     <string name="shortcut_archive">Arsip</string>
     <string name="shortcut_chat_long">A\'bicara siagang %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d kiri</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d kiri</string>
     <string name="chat_sms_counter_a11y">Bageang pesan %1$d, %2$d karakter sisa</string>
     <string name="settings_import_title">Impor pa\'bicaraang</string>
     <string name="settings_import_summary">Paentengi ammotere pesan battu ri ekspor JSON atau file SMS Backup &amp; Restore</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Cobai pole buka kunci biometrik</string>
     <string name="mms_vcard_label">Kontak</string>
     <string name="mms_vcard_open_failed">Tena nakkulle ansungkei kontak</string>
+    <string name="chat_add_action">Annambah</string>
+    <string name="chat_add_section_attach">Addakki</string>
+    <string name="chat_add_section_message">Pappipasang</string>
+    <string name="chat_mms_counter">MMS · %1$s battu ri %2$s</string>
+    <string name="chat_sim_badge_a11y">Kirim battu ri: %1$s</string>
+    <string name="chat_subject_hide">Ancokkoi subjek</string>
+    <string name="chat_subject_chip">Subjek: %1$s</string>
+    <string name="chat_attach_remove_named">Pasulu %1$s</string>
+    <string name="scheduled_cancel_at">Batalkan pesan yang dijadwalkan untuk %1$s</string>
+    <string name="chat_record_action">Rekammi pappasang sa\'ra</string>
+    <string name="chat_recording_failed">Tena nakkulle anrekam pesan suara</string>
+    <string name="chat_voice_chip">Pesan suara · %1$s</string>
+    <string name="chat_attach_loading">Natambai...</string>
+    <string name="scheduled_canceled">Pesan yang dijadwalkan dibatalkan</string>
 </resources>

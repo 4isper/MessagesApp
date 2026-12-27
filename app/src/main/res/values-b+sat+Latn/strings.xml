@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Nawa sombad</string>
     <string name="shortcut_archive">Duk̕ o̱ṛak̕</string>
     <string name="shortcut_chat_long">%1$s sãote galmarao me</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unikọḍ %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d baṅgaḱa</string>
+    <string name="chat_sms_counter_unicode">Unikod %1$d · %2$d baṅ tahena</string>
     <string name="chat_sms_counter_a11y">Sombad bhag %1$d, %2$d akhorko taheyena</string>
     <string name="settings_import_title">Gapalmarao ạgu me</string>
     <string name="settings_import_summary">JSON ạkhriń se SMS Beckup &amp; ạkhriń file khon khoborko ạkhriń me</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Bayometrik unlok reak’ arhõ̱ kurumuṭu me̱</string>
     <string name="mms_vcard_label">Jo̱gajug</string>
     <string name="mms_vcard_open_failed">Jogajog baṅ jhić daṛeaḱa</string>
+    <string name="chat_add_action">Se̱le̱t̕</string>
+    <string name="chat_add_section_attach">Larga</string>
+    <string name="chat_add_section_message">Sandes</string>
+    <string name="chat_mms_counter">MMS · %1$s of %2$s</string>
+    <string name="chat_sim_badge_a11y">%1$s khon ko kol me</string>
+    <string name="chat_subject_hide">Bishay ukạo me̱</string>
+    <string name="chat_subject_chip">Bisoy: %1$s</string>
+    <string name="chat_attach_remove_named">%1$s hatao me</string>
+    <string name="scheduled_cancel_at">%1$s lạgit́ thik akan sombad bạtil me</string>
+    <string name="chat_record_action">Aṛaṅ sạmbad record me</string>
+    <string name="chat_recording_failed">Aṛaṅ sạmbad baṅ record daṛeak̕</string>
+    <string name="chat_voice_chip">Aṛaṅ kho̱bo̱r · %1$s</string>
+    <string name="chat_attach_loading">Joṛao...</string>
+    <string name="scheduled_canceled">Niạmạri sombad baṅ hoe akana</string>
 </resources>

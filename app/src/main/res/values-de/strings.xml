@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Neue Nachricht</string>
     <string name="shortcut_archive">Archiv</string>
     <string name="shortcut_chat_long">Chatten Sie mit %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d übrig</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d übrig</string>
     <string name="chat_sms_counter_a11y">Nachrichtenteil %1$d, %2$d Zeichen übrig</string>
     <string name="settings_import_title">Konversationen importieren</string>
     <string name="settings_import_summary">Stellen Sie Nachrichten aus einem JSON-Export oder einer SMS-Sicherungs- und Wiederherstellungsdatei wieder her</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Versuchen Sie erneut, die biometrische Entsperrung durchzuführen</string>
     <string name="mms_vcard_label">Kontakt</string>
     <string name="mms_vcard_open_failed">Der Kontakt konnte nicht geöffnet werden</string>
+    <string name="chat_add_action">Hinzufügen</string>
+    <string name="chat_add_section_attach">Befestigen</string>
+    <string name="chat_add_section_message">Nachricht</string>
+    <string name="chat_mms_counter">MMS · %1$s von %2$s</string>
+    <string name="chat_sim_badge_a11y">Senden von: %1$s</string>
+    <string name="chat_subject_hide">Betreff ausblenden</string>
+    <string name="chat_subject_chip">Betreff: %1$s</string>
+    <string name="chat_attach_remove_named">%1$s entfernen</string>
+    <string name="scheduled_cancel_at">Geplante Nachricht für %1$s abbrechen</string>
+    <string name="chat_record_action">Sprachnachricht aufzeichnen</string>
+    <string name="chat_recording_failed">Die Sprachnachricht konnte nicht aufgezeichnet werden</string>
+    <string name="chat_voice_chip">Sprachnachricht · %1$s</string>
+    <string name="chat_attach_loading">Hinzufügen…</string>
+    <string name="scheduled_canceled">Geplante Nachricht abgebrochen</string>
 </resources>

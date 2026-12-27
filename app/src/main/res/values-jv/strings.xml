@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Pesen anyar</string>
     <string name="shortcut_archive">Arsip</string>
     <string name="shortcut_chat_long">Ngobrol karo %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d isih</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d sisa</string>
     <string name="chat_sms_counter_a11y">Bagean pesen %1$d, isih %2$d karakter</string>
     <string name="settings_import_title">Impor obrolan</string>
     <string name="settings_import_summary">Mulihake pesen saka ekspor JSON utawa file Serep &amp; Pulihake SMS</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Coba bukak kunci biometrik maneh</string>
     <string name="mms_vcard_label">Kontak</string>
     <string name="mms_vcard_open_failed">Ora bisa mbukak kontak</string>
+    <string name="chat_add_action">Tambah</string>
+    <string name="chat_add_section_attach">Pasang</string>
+    <string name="chat_add_section_message">Pesen</string>
+    <string name="chat_mms_counter">MMS · %1$s saka %2$s</string>
+    <string name="chat_sim_badge_a11y">Kirim saka: %1$s</string>
+    <string name="chat_subject_hide">Singidaken subyek</string>
+    <string name="chat_subject_chip">Topik: %1$s</string>
+    <string name="chat_attach_remove_named">Mbusak %1$s</string>
+    <string name="scheduled_cancel_at">Batal pesen sing dijadwal kanggo %1$s</string>
+    <string name="chat_record_action">Rekam pesen swara</string>
+    <string name="chat_recording_failed">Ora bisa ngrekam pesen swara</string>
+    <string name="chat_voice_chip">Pesen swara · %1$s</string>
+    <string name="chat_attach_loading">Nambahake…</string>
+    <string name="scheduled_canceled">Pesen sing dijadwal dibatalake</string>
 </resources>

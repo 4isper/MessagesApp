@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Yankuik tlajtoli</string>
     <string name="shortcut_archive">Amatltlapia</string>
     <string name="shortcut_chat_long">Xi tlajto ika %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d left</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d left</string>
     <string name="chat_sms_counter_a11y">Tlajtoli tlen %1$d, %2$d tlajtoli tlen poliui</string>
     <string name="settings_import_title">Xiki uika tlajtoli</string>
     <string name="settings_import_summary">Xijkuepa tlajtoli tlen se JSON exportación o se SMS Backup &amp; Restore file</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Xijyejyeko sempa tijtlapos biométrico</string>
     <string name="mms_vcard_label">Tetsinuiliya</string>
     <string name="mms_vcard_open_failed">Ax ueliyaya tijtlapos tlajtoli</string>
+    <string name="chat_add_action">Piuili</string>
+    <string name="chat_add_section_attach">Titlalis</string>
+    <string name="chat_add_section_message">Amatlakuiloli</string>
+    <string name="chat_mms_counter">MMS · %1$s tlen %2$s</string>
+    <string name="chat_sim_badge_a11y">Xititlani tlen: %1$s</string>
+    <string name="chat_subject_hide">Xijtlaati tlajtoli</string>
+    <string name="chat_subject_chip">Tlamachtili: %1$s</string>
+    <string name="chat_attach_remove_named">Xikixti %1$s</string>
+    <string name="scheduled_cancel_at">Xijtlamiltika tlajtoli tlen mosentlalijtok para %1$s</string>
+    <string name="chat_record_action">Xikijkuilo tlajtoli</string>
+    <string name="chat_recording_failed">Ax uelki tijtsontekontlalik nopa tlajtoli</string>
+    <string name="chat_voice_chip">Tlajtoli ika tlajtoli · %1$s</string>
+    <string name="chat_attach_loading">Niktlalia...</string>
+    <string name="scheduled_canceled">Tlajtoli tlen mosentlalijtoyaj kiixpolojkej</string>
 </resources>

@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Ergaa haaraa</string>
     <string name="shortcut_archive">Kuusaa</string>
     <string name="shortcut_chat_long">%1$s waliin haasa\'aa</string>
-    <string name="chat_sms_counter">Ergaa gabaabaa %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Yuunikoodii %1$d · %2$d</string>
+    <string name="chat_sms_counter">Ergaa gabaabaa %1$d · %2$d hafe</string>
+    <string name="chat_sms_counter_unicode">Yuunikoodii %1$d · %2$d hafe</string>
     <string name="chat_sms_counter_a11y">Kutaa ergaa %1$d, %2$d arfiileen hafan</string>
     <string name="settings_import_title">Haasaa galchuu</string>
     <string name="settings_import_summary">Ergaawwan al-ergii JSON ykn faayilii SMS Backup &amp; Restore irraa deebisi</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Qulfii baayoomeetirii irra deebi\'ii yaali</string>
     <string name="mms_vcard_label">Quunnamuu</string>
     <string name="mms_vcard_open_failed">Quunnamtii banuun hin dandeenye</string>
+    <string name="chat_add_action">Ida\'uu</string>
+    <string name="chat_add_section_attach">Itti maxxansuu</string>
+    <string name="chat_add_section_message">Ergaa</string>
+    <string name="chat_mms_counter">MMS · %1$s kan %2$s</string>
+    <string name="chat_sim_badge_a11y">Irraa ergaa: %1$s</string>
+    <string name="chat_subject_hide">Dhimma dhoksi</string>
+    <string name="chat_subject_chip">Mata duree: %1$s</string>
+    <string name="chat_attach_remove_named">%1$s haqi</string>
+    <string name="scheduled_cancel_at">Ergaa sagantaa %1$s haqi</string>
+    <string name="chat_record_action">Ergaa sagalee waraabi</string>
+    <string name="chat_recording_failed">Ergaa sagalee waraabuu hin dandeenye</string>
+    <string name="chat_voice_chip">Ergaa sagalee · %1$s</string>
+    <string name="chat_attach_loading">Itti dabaluudhaan...</string>
+    <string name="scheduled_canceled">Ergaan sagantaa qabame haqame</string>
 </resources>

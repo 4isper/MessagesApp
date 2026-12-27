@@ -255,7 +255,7 @@
     <string name="shortcut_archive">Sɛbɛmarayɔrɔ</string>
     <string name="shortcut_chat_long">Kumaɲɔgɔnya kɛ ni %1$s ye</string>
     <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Yunikodi %1$d · %2$d</string>
+    <string name="chat_sms_counter_unicode">Unikodi %1$d · %2$d tora</string>
     <string name="chat_sms_counter_a11y">Cikan yɔrɔ %1$d, %2$d sɛbɛnni tɔ</string>
     <string name="settings_import_title">Barow ladon</string>
     <string name="settings_import_summary">Ka cikanw lase kɔfɛ ka bɔ JSON bɔyɔrɔ la wala SMS lase yɔrɔ dɔ la .</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Biyometriki dayɛlɛli lajɛ tugun</string>
     <string name="mms_vcard_label">Kɔntakti</string>
     <string name="mms_vcard_open_failed">A ma se ka ɲɔgɔnye dayɛlɛ</string>
+    <string name="chat_add_action">Fara</string>
+    <string name="chat_add_section_attach">Ka siri</string>
+    <string name="chat_add_section_message">Ci</string>
+    <string name="chat_mms_counter">MMS · %1$s ka bɔ %2$s</string>
+    <string name="chat_sim_badge_a11y">Ci ka bɔ: %1$s</string>
+    <string name="chat_subject_hide">Barokun dogo</string>
+    <string name="chat_subject_chip">Barokun: %1$s</string>
+    <string name="chat_attach_remove_named">%1$s bɔ</string>
+    <string name="scheduled_cancel_at">Cikan porogaramu lalɔ %1$s kama</string>
+    <string name="chat_record_action">Kanɲɛ cikanw sɛbɛ</string>
+    <string name="chat_recording_failed">Kankan cikan ma se ka sɛbɛn</string>
+    <string name="chat_voice_chip">Kan cikan · %1$s</string>
+    <string name="chat_attach_loading">Ka fara a kan...</string>
+    <string name="scheduled_canceled">Cikan min tun labɛnna, o bɔra</string>
 </resources>

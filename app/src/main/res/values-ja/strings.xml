@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">新しいメッセージ</string>
     <string name="shortcut_archive">アーカイブ</string>
     <string name="shortcut_chat_long">%1$s とチャットする</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">ユニコード %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d が残っています</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d 残り</string>
     <string name="chat_sms_counter_a11y">メッセージ部分 %1$d、残り %2$d 文字</string>
     <string name="settings_import_title">会話をインポートする</string>
     <string name="settings_import_summary">JSON エクスポートまたは SMS バックアップ &amp; 復元ファイルからメッセージを復元する</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">生体認証によるロック解除を再試行してください</string>
     <string name="mms_vcard_label">接触</string>
     <string name="mms_vcard_open_failed">連絡先を開けませんでした</string>
+    <string name="chat_add_action">追加</string>
+    <string name="chat_add_section_attach">添付する</string>
+    <string name="chat_add_section_message">メッセージ</string>
+    <string name="chat_mms_counter">MMS · %1$s / %2$s</string>
+    <string name="chat_sim_badge_a11y">送信元: %1$s</string>
+    <string name="chat_subject_hide">件名を隠す</string>
+    <string name="chat_subject_chip">件名: %1$s</string>
+    <string name="chat_attach_remove_named">%1$sを削除</string>
+    <string name="scheduled_cancel_at">%1$s にスケジュールされたメッセージをキャンセルします</string>
+    <string name="chat_record_action">音声メッセージを録音する</string>
+    <string name="chat_recording_failed">音声メッセージを録音できませんでした</string>
+    <string name="chat_voice_chip">音声メッセージ · %1$s</string>
+    <string name="chat_attach_loading">追加中…</string>
+    <string name="scheduled_canceled">スケジュールされたメッセージがキャンセルされました</string>
 </resources>

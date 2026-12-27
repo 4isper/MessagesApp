@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Mensaje nacubi</string>
     <string name="shortcut_archive">Runi archivar</string>
     <string name="shortcut_chat_long">Bizeeteʼ né %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicódico %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d ni biaana</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d ni biaana</string>
     <string name="chat_sms_counter_a11y">Mensaje parte %1$d, %2$d carácter ni riaana</string>
     <string name="settings_import_title">Importar ca diidxaʼ riguixhená</string>
     <string name="settings_import_summary">Biʼniʼ restaurar ca mensaje ni zeeda lu ti exportación JSON o ti archivu SMS Copia de seguridad y restauración .</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Biʼniʼ desbloquear biométrico sti biaje .</string>
     <string name="mms_vcard_label">Contactu</string>
     <string name="mms_vcard_open_failed">Qué ñanda diʼ nuxheleʼ contactu</string>
+    <string name="chat_add_action">Riguu</string>
+    <string name="chat_add_section_attach">Ruquiidi</string>
+    <string name="chat_add_section_message">Diidxa</string>
+    <string name="chat_mms_counter">MMS · %1$s de %2$s</string>
+    <string name="chat_sim_badge_a11y">Biseendaʼ de: %1$s</string>
+    <string name="chat_subject_hide">Bicaachiʼ tema ca</string>
+    <string name="chat_subject_chip">Tema: %1$s</string>
+    <string name="chat_attach_remove_named">Biree %1$s</string>
+    <string name="scheduled_cancel_at">Cancelar mensaje programado para %1$s .</string>
+    <string name="chat_record_action">Grabar mensaje de voz .</string>
+    <string name="chat_recording_failed">Qué ñanda ñuni grabarbe mensaje de voz que .</string>
+    <string name="chat_voice_chip">Mensaje de voz · %1$s</string>
+    <string name="chat_attach_loading">Añadir...</string>
+    <string name="scheduled_canceled">Cancelar mensaje ni maʼ guca programar</string>
 </resources>

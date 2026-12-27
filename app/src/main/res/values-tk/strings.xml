@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Täze habar</string>
     <string name="shortcut_archive">Arhiw</string>
     <string name="shortcut_chat_long">%1$s bilen söhbetdeşlik</string>
-    <string name="chat_sms_counter">SMS%1$d ·%2$d</string>
-    <string name="chat_sms_counter_unicode">Icunikod%1$d ·%2$d</string>
+    <string name="chat_sms_counter">SMS%1$d ·%2$d galdy</string>
+    <string name="chat_sms_counter_unicode">Icunikod%1$d ·%2$d galdy</string>
     <string name="chat_sms_counter_a11y">Habar bölegi%1$d,%2$d nyşanlar galan</string>
     <string name="settings_import_title">Gepleşikleri import ediň</string>
     <string name="settings_import_summary">JSON eksportyndan habarlary dikeltmek ýa-da SMS ätiýaçlyk we dikeltmek faýly</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Biometrik gulpy täzeden synap görüň</string>
     <string name="mms_vcard_label">Habarlaşyň</string>
     <string name="mms_vcard_open_failed">Aragatnaşyk açyp bolmady</string>
+    <string name="chat_add_action">Goş</string>
+    <string name="chat_add_section_attach">Berkidiň</string>
+    <string name="chat_add_section_message">Habar</string>
+    <string name="chat_mms_counter">MMS ·%1$s%2$s</string>
+    <string name="chat_sim_badge_a11y">Iberiň:%1$s</string>
+    <string name="chat_subject_hide">Temany gizläň</string>
+    <string name="chat_subject_chip">Mowzuk:%1$s</string>
+    <string name="chat_attach_remove_named">%1$s aýyryň</string>
+    <string name="scheduled_cancel_at">%1$s üçin meýilleşdirilen habary ýatyryň</string>
+    <string name="chat_record_action">Ses habaryny ýazga alyň</string>
+    <string name="chat_recording_failed">Ses habaryny ýazga alyp bolmady</string>
+    <string name="chat_voice_chip">Ses habary ·%1$s</string>
+    <string name="chat_attach_loading">Goşmak…</string>
+    <string name="scheduled_canceled">Meýilleşdirilen habar ýatyryldy</string>
 </resources>

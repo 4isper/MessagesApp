@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Nová správa</string>
     <string name="shortcut_archive">Archív</string>
     <string name="shortcut_chat_long">Rozhovor s používateľom %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · Zostáva %2$d</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · Zostáva %2$d</string>
     <string name="chat_sms_counter_a11y">Časť správy %1$d, zostávajúce znaky: %2$d</string>
     <string name="settings_import_title">Importujte konverzácie</string>
     <string name="settings_import_summary">Obnovte správy z exportu JSON alebo súboru SMS Backup &amp; Restore</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Znova skúste biometrické odomknutie</string>
     <string name="mms_vcard_label">Kontaktovať</string>
     <string name="mms_vcard_open_failed">Kontakt sa nepodarilo otvoriť</string>
+    <string name="chat_add_action">Pridať</string>
+    <string name="chat_add_section_attach">Pripojiť</string>
+    <string name="chat_add_section_message">Správa</string>
+    <string name="chat_mms_counter">MMS · %1$s z %2$s</string>
+    <string name="chat_sim_badge_a11y">Odoslať z: %1$s</string>
+    <string name="chat_subject_hide">Skryť predmet</string>
+    <string name="chat_subject_chip">Predmet: %1$s</string>
+    <string name="chat_attach_remove_named">Odstrániť %1$s</string>
+    <string name="scheduled_cancel_at">Zrušiť naplánovanú správu pre %1$s</string>
+    <string name="chat_record_action">Nahrajte hlasovú správu</string>
+    <string name="chat_recording_failed">Hlasovú správu sa nepodarilo nahrať</string>
+    <string name="chat_voice_chip">Hlasová správa · %1$s</string>
+    <string name="chat_attach_loading">Pridáva sa…</string>
+    <string name="scheduled_canceled">Naplánovaná správa bola zrušená</string>
 </resources>

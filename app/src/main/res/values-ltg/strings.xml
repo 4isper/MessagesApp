@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Jauns viestejums .</string>
     <string name="shortcut_archive">Arhivs</string>
     <string name="shortcut_chat_long">Čats ar %1$s .</string>
-    <string name="chat_sms_counter">SMS %1$dīnā · %2$dīnā</string>
-    <string name="chat_sms_counter_unicode">Unikods %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$dīna · %2$dīna atlyka</string>
+    <string name="chat_sms_counter_unicode">Unikods %1$d · %2$d atlyka</string>
     <string name="chat_sms_counter_a11y">Ziņuojuma daļa %1$d, atlykušys %2$d zeimis</string>
     <string name="settings_import_title">Importēt sarunys .</string>
     <string name="settings_import_summary">100 doc#1281 Atjaunuot ziņuojumus nu JSON eksporta voi SMS dubliešonys i atjaunuošonys faila .</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Atkuortuoti raudzeit biometriskū atblokuošonu .</string>
     <string name="mms_vcard_label">Kontakts</string>
     <string name="mms_vcard_open_failed">Navarēja atvērt kontaktu .</string>
+    <string name="chat_add_action">Davīnuot</string>
+    <string name="chat_add_section_attach">Davīnuot</string>
+    <string name="chat_add_section_message">Ziņa</string>
+    <string name="chat_mms_counter">MMS · %1$s nu %2$s</string>
+    <string name="chat_sim_badge_a11y">Sūtīt nu: %1$s</string>
+    <string name="chat_subject_hide">Slēpt temu</string>
+    <string name="chat_subject_chip">Temats: %1$s</string>
+    <string name="chat_attach_remove_named">Izjimt %1$s</string>
+    <string name="scheduled_cancel_at">Atceļt plānuotū ziņu par %1$s .</string>
+    <string name="chat_record_action">Īraksteit bolsa ziņu .</string>
+    <string name="chat_recording_failed">Navarēja īraksteit bolsa ziņu .</string>
+    <string name="chat_voice_chip">Bolsa ziņa · %1$s</string>
+    <string name="chat_attach_loading">Pīvīnojūt...</string>
+    <string name="scheduled_canceled">Plānuotais ziņuojums atcalts</string>
 </resources>

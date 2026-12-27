@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">కొత్త సందేశం</string>
     <string name="shortcut_archive">ఆర్కైవ్</string>
     <string name="shortcut_chat_long">%1$sతో చాట్ చేయండి</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">యూనికోడ్ %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d మిగిలి ఉంది</string>
+    <string name="chat_sms_counter_unicode">యూనికోడ్ %1$d · %2$d మిగిలి ఉంది</string>
     <string name="chat_sms_counter_a11y">సందేశం భాగం %1$d, %2$d అక్షరాలు మిగిలి ఉన్నాయి</string>
     <string name="settings_import_title">సంభాషణలను దిగుమతి చేయండి</string>
     <string name="settings_import_summary">JSON ఎగుమతి లేదా SMS బ్యాకప్ &amp; రీస్టోర్ ఫైల్ నుండి సందేశాలను పునరుద్ధరించండి</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">బయోమెట్రిక్ అన్‌లాక్‌ని మళ్లీ ప్రయత్నించండి</string>
     <string name="mms_vcard_label">సంప్రదించండి</string>
     <string name="mms_vcard_open_failed">పరిచయాన్ని తెరవడం సాధ్యపడలేదు</string>
+    <string name="chat_add_action">జోడించు</string>
+    <string name="chat_add_section_attach">అటాచ్ చేయండి</string>
+    <string name="chat_add_section_message">సందేశం</string>
+    <string name="chat_mms_counter">MMS · %2$sలో %1$s</string>
+    <string name="chat_sim_badge_a11y">దీని నుండి పంపండి: %1$s</string>
+    <string name="chat_subject_hide">విషయాన్ని దాచు</string>
+    <string name="chat_subject_chip">విషయం: %1$s</string>
+    <string name="chat_attach_remove_named">%1$sని తీసివేయండి</string>
+    <string name="scheduled_cancel_at">%1$s కోసం షెడ్యూల్ చేసిన సందేశాన్ని రద్దు చేయండి</string>
+    <string name="chat_record_action">వాయిస్ సందేశాన్ని రికార్డ్ చేయండి</string>
+    <string name="chat_recording_failed">వాయిస్ సందేశాన్ని రికార్డ్ చేయడం సాధ్యపడలేదు</string>
+    <string name="chat_voice_chip">వాయిస్ సందేశం · %1$s</string>
+    <string name="chat_attach_loading">జోడిస్తోంది...</string>
+    <string name="scheduled_canceled">షెడ్యూల్ చేయబడిన సందేశం రద్దు చేయబడింది</string>
 </resources>

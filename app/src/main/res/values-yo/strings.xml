@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Ifiranṣẹ titun</string>
     <string name="shortcut_archive">Ifipamọ</string>
     <string name="shortcut_chat_long">Wiregbe pẹlu %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d osi</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d osi</string>
     <string name="chat_sms_counter_a11y">Ifiranṣẹ apakan %1$d, %2$d ohun kikọ ti o ku</string>
     <string name="settings_import_title">Gbe awọn ibaraẹnisọrọ wọle</string>
     <string name="settings_import_summary">Pada awọn ifiranṣẹ pada lati okeere JSON tabi SMS Afẹyinti &amp; faili pada</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Tun igbiyanju biometric ṣiṣi silẹ</string>
     <string name="mms_vcard_label">Olubasọrọ</string>
     <string name="mms_vcard_open_failed">Ko le ṣi olubasọrọ</string>
+    <string name="chat_add_action">Fi kun</string>
+    <string name="chat_add_section_attach">So</string>
+    <string name="chat_add_section_message">Ifiranṣẹ</string>
+    <string name="chat_mms_counter">MMS · %1$s ti %2$s</string>
+    <string name="chat_sim_badge_a11y">Firanṣẹ lati: %1$s</string>
+    <string name="chat_subject_hide">Tọju koko-ọrọ</string>
+    <string name="chat_subject_chip">Koko-ọrọ: %1$s</string>
+    <string name="chat_attach_remove_named">Yọ %1$s kuro</string>
+    <string name="scheduled_cancel_at">Fagilee ifiranṣẹ ti a ṣeto fun %1$s</string>
+    <string name="chat_record_action">Gba ifiranṣẹ ohun silẹ</string>
+    <string name="chat_recording_failed">Ko le ṣe igbasilẹ ifiranṣẹ ohun naa</string>
+    <string name="chat_voice_chip">Ifọrọranṣẹ · %1$s</string>
+    <string name="chat_attach_loading">Nfi…</string>
+    <string name="scheduled_canceled">Ifiranṣẹ ti a se eto parẹ</string>
 </resources>

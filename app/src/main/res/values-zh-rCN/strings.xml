@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">新消息</string>
     <string name="shortcut_archive">档案</string>
     <string name="shortcut_chat_long">与%1$s聊天</string>
-    <string name="chat_sms_counter">短信 %1$d·%2$d</string>
-    <string name="chat_sms_counter_unicode">统一码 %1$d · %2$d</string>
+    <string name="chat_sms_counter">短信 %1$d · 还剩 %2$d</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · 还剩 %2$d</string>
     <string name="chat_sms_counter_a11y">邮件部分 %1$d，剩余 %2$d 个字符</string>
     <string name="settings_import_title">导入对话</string>
     <string name="settings_import_summary">从 JSON 导出或 SMS 备份和恢复文件恢复消息</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">重试生物识别解锁</string>
     <string name="mms_vcard_label">接触</string>
     <string name="mms_vcard_open_failed">无法打开联系方式</string>
+    <string name="chat_add_action">添加</string>
+    <string name="chat_add_section_attach">附</string>
+    <string name="chat_add_section_message">信息</string>
+    <string name="chat_mms_counter">彩信·%1$s（%2$s）</string>
+    <string name="chat_sim_badge_a11y">发送自：%1$s</string>
+    <string name="chat_subject_hide">隐藏主题</string>
+    <string name="chat_subject_chip">主题：%1$s</string>
+    <string name="chat_attach_remove_named">删除%1$s</string>
+    <string name="scheduled_cancel_at">取消 %1$s 的预定消息</string>
+    <string name="chat_record_action">录制语音留言</string>
+    <string name="chat_recording_failed">无法录制语音留言</string>
+    <string name="chat_voice_chip">语音留言·%1$s</string>
+    <string name="chat_attach_loading">添加...</string>
+    <string name="scheduled_canceled">预定消息已取消</string>
 </resources>

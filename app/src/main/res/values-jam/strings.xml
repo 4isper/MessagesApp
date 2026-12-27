@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">New message</string>
     <string name="shortcut_archive">Archive</string>
     <string name="shortcut_chat_long">Chat wid %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d lef</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d left</string>
     <string name="chat_sms_counter_a11y">Message part %1$d, %2$d characters remaining</string>
     <string name="settings_import_title">Import conversations</string>
     <string name="settings_import_summary">Restore messages fram a JSON export or an SMS Backup &amp; Restore file</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Retry biometric unlock</string>
     <string name="mms_vcard_label">Call up</string>
     <string name="mms_vcard_open_failed">No couldn\'t open contact</string>
+    <string name="chat_add_action">Add aan</string>
+    <string name="chat_add_section_attach">Hole on pon</string>
+    <string name="chat_add_section_message">Messij</string>
+    <string name="chat_mms_counter">MMS · %1$s of %2$s</string>
+    <string name="chat_sim_badge_a11y">Sen fram: %1$s</string>
+    <string name="chat_subject_hide">Hide subject</string>
+    <string name="chat_subject_chip">Subject: %1$s</string>
+    <string name="chat_attach_remove_named">Tek weh %1$s</string>
+    <string name="scheduled_cancel_at">Cancel scheduled message fi %1$s</string>
+    <string name="chat_record_action">Record voice message</string>
+    <string name="chat_recording_failed">Mi couldn\'t record di voice message</string>
+    <string name="chat_voice_chip">Voice message · %1$s</string>
+    <string name="chat_attach_loading">Adding…</string>
+    <string name="scheduled_canceled">Scheduled message canceled</string>
 </resources>

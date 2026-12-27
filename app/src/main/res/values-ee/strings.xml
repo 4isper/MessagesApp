@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Gbedasi yeye</string>
     <string name="shortcut_archive">Nudzraɖoƒe</string>
     <string name="shortcut_chat_long">Dzeɖoɖo kple %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unikɔd %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d susɔ</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d susɔ</string>
     <string name="chat_sms_counter_a11y">Gbedasɛ ƒe akpa %1$d, %2$d ŋɔŋlɔdzesiwo susɔ</string>
     <string name="settings_import_title">Dzeɖoɖowo tso duta</string>
     <string name="settings_import_summary">Gbugbɔ gbedasiwo tso JSON dɔdɔ alo SMS Backup &amp; Restore faɛl me</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Gbugbɔ te biometric ʋuʋu kpɔ</string>
     <string name="mms_vcard_label">Kadodo</string>
     <string name="mms_vcard_open_failed">Mete ŋu ʋu kadodo o</string>
+    <string name="chat_add_action">Kpee ɖe eŋu</string>
+    <string name="chat_add_section_attach">Le ɖe eŋu</string>
+    <string name="chat_add_section_message">Gbedeasi</string>
+    <string name="chat_mms_counter">MMS · %1$s ƒe %2$s</string>
+    <string name="chat_sim_badge_a11y">Ðo ɖa tso: %1$s</string>
+    <string name="chat_subject_hide">Ɣla nyati la</string>
+    <string name="chat_subject_chip">Nyati: %1$s</string>
+    <string name="chat_attach_remove_named">Ðe %1$s ɖa</string>
+    <string name="scheduled_cancel_at">Te fli ɖe gbedasi si woɖo ɖi na %1$s</string>
+    <string name="chat_record_action">Lé gbeɖiɖi ƒe gbedasi ɖe mɔ̃ dzi</string>
+    <string name="chat_recording_failed">Mete ŋu lé gbedasi la ɖe mɔ̃ dzi o</string>
+    <string name="chat_voice_chip">Gbeɖiɖi ƒe gbedasi · %1$s</string>
+    <string name="chat_attach_loading">Esi míetsɔe kpee be...</string>
+    <string name="scheduled_canceled">Wote fli ɖe gbedasi si woɖo ɖi la me</string>
 </resources>

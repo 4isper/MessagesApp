@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Xov xwm tshiab</string>
     <string name="shortcut_archive">Cov ntaub ntawv</string>
     <string name="shortcut_chat_long">Tham nrog %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d tshuav</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d laug</string>
     <string name="chat_sms_counter_a11y">Message part %1$d, %2$d cov cim tseem tshuav</string>
     <string name="settings_import_title">Ntshuam kev sib tham</string>
     <string name="settings_import_summary">Restore cov lus los ntawm JSON export lossis SMS thaub qab &amp; Restore cov ntaub ntawv</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Rov sim biometric xauv</string>
     <string name="mms_vcard_label">Hu rau</string>
     <string name="mms_vcard_open_failed">Qhib kev sib cuag tsis tau</string>
+    <string name="chat_add_action">Ntxiv</string>
+    <string name="chat_add_section_attach">Txuas</string>
+    <string name="chat_add_section_message">Xov xwm</string>
+    <string name="chat_mms_counter">MMS · %1$s ntawm %2$s</string>
+    <string name="chat_sim_badge_a11y">Xa los ntawm: %1$s</string>
+    <string name="chat_subject_hide">Nkaum cov ntsiab lus</string>
+    <string name="chat_subject_chip">Kawm Subject: %1$s</string>
+    <string name="chat_attach_remove_named">Tshem tawm %1$s</string>
+    <string name="scheduled_cancel_at">Ncua tseg cov lus teem tseg rau %1$s</string>
+    <string name="chat_record_action">Sau suab lus</string>
+    <string name="chat_recording_failed">Sau tsis tau lub suab lus</string>
+    <string name="chat_voice_chip">Suab lus · %1$s</string>
+    <string name="chat_attach_loading">Ntxiv…</string>
+    <string name="scheduled_canceled">Cov lus teem tseg raug tso tseg</string>
 </resources>

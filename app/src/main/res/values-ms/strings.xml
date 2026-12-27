@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Mesej baharu</string>
     <string name="shortcut_archive">Arkib</string>
     <string name="shortcut_chat_long">Sembang dengan %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d lagi</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d lagi</string>
     <string name="chat_sms_counter_a11y">Bahagian mesej %1$d, tinggal %2$d aksara</string>
     <string name="settings_import_title">Import perbualan</string>
     <string name="settings_import_summary">Pulihkan mesej daripada eksport JSON atau fail Sandaran &amp; Pulihkan SMS</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Cuba semula buka kunci biometrik</string>
     <string name="mms_vcard_label">Kenalan</string>
     <string name="mms_vcard_open_failed">Tidak dapat membuka kenalan</string>
+    <string name="chat_add_action">Tambah</string>
+    <string name="chat_add_section_attach">Lampirkan</string>
+    <string name="chat_add_section_message">Mesej</string>
+    <string name="chat_mms_counter">MMS · %1$s daripada %2$s</string>
+    <string name="chat_sim_badge_a11y">Hantar daripada: %1$s</string>
+    <string name="chat_subject_hide">Sembunyikan subjek</string>
+    <string name="chat_subject_chip">Subjek: %1$s</string>
+    <string name="chat_attach_remove_named">Alih keluar %1$s</string>
+    <string name="scheduled_cancel_at">Batalkan mesej yang dijadualkan untuk %1$s</string>
+    <string name="chat_record_action">Rakam mesej suara</string>
+    <string name="chat_recording_failed">Tidak dapat merakam mesej suara</string>
+    <string name="chat_voice_chip">Mesej suara · %1$s</string>
+    <string name="chat_attach_loading">Menambah…</string>
+    <string name="scheduled_canceled">Mesej yang dijadualkan dibatalkan</string>
 </resources>

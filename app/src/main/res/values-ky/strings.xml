@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Жаңы билдирүү</string>
     <string name="shortcut_archive">Архив</string>
     <string name="shortcut_chat_long">%1$s менен маектешиңиз</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Юникод %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d калды</string>
+    <string name="chat_sms_counter_unicode">Юникод %1$d · %2$d калды</string>
     <string name="chat_sms_counter_a11y">Билдирүү бөлүгү %1$d, %2$d белги калды</string>
     <string name="settings_import_title">Сүйлөшүүлөрдү импорттоо</string>
     <string name="settings_import_summary">JSON экспортунан же SMS камдык көчүрмөсүн сактоо жана калыбына келтирүү файлынан билдирүүлөрдү калыбына келтириңиз</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Биометрикалык кулпусун ачууну кайталап көрүңүз</string>
     <string name="mms_vcard_label">Байланыш</string>
     <string name="mms_vcard_open_failed">Байланыш ачылбай койду</string>
+    <string name="chat_add_action">кошуу</string>
+    <string name="chat_add_section_attach">Тирке</string>
+    <string name="chat_add_section_message">Кабар</string>
+    <string name="chat_mms_counter">MMS · %2$s ичинен %1$s</string>
+    <string name="chat_sim_badge_a11y">Төмөнкүдөн жөнөтүү: %1$s</string>
+    <string name="chat_subject_hide">Теманы жашыруу</string>
+    <string name="chat_subject_chip">Тема: %1$s</string>
+    <string name="chat_attach_remove_named">%1$s өчүрүү</string>
+    <string name="scheduled_cancel_at">%1$s үчүн пландаштырылган билдирүүнү жокко чыгаруу</string>
+    <string name="chat_record_action">Үн билдирүү жаздыруу</string>
+    <string name="chat_recording_failed">Үн билдирүүсү жаздырылган жок</string>
+    <string name="chat_voice_chip">Үн билдирүү · %1$s</string>
+    <string name="chat_attach_loading">Кошуу…</string>
+    <string name="scheduled_canceled">Пландаштырылган билдирүү жокко чыгарылды</string>
 </resources>

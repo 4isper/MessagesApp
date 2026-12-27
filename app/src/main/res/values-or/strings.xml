@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">ନୂତନ ବାର୍ତ୍ତା |</string>
     <string name="shortcut_archive">ଅଭିଲେଖାଗାର</string>
     <string name="shortcut_chat_long">%1$s ସହିତ ଚାଟ୍ କରନ୍ତୁ |</string>
-    <string name="chat_sms_counter">SMS%1$d ·%2$d</string>
-    <string name="chat_sms_counter_unicode">ୟୁନିକୋଡ୍%1$d ·%2$d</string>
+    <string name="chat_sms_counter">SMS%1$d ·%2$d ବାକି ଅଛି |</string>
+    <string name="chat_sms_counter_unicode">ୟୁନିକୋଡ୍%1$d ·%2$d ବାକି ଅଛି |</string>
     <string name="chat_sms_counter_a11y">ବାର୍ତ୍ତା ଅଂଶ%1$d,%2$d ଅକ୍ଷର ବାକି ଅଛି |</string>
     <string name="settings_import_title">ବାର୍ତ୍ତାଳାପ ଆମଦାନି କରନ୍ତୁ |</string>
     <string name="settings_import_summary">ଏକ JSON ରପ୍ତାନି କିମ୍ବା ଏକ SMS ବ୍ୟାକଅପ୍ ଏବଂ ଫାଇଲ୍ ପୁନରୁଦ୍ଧାରରୁ ବାର୍ତ୍ତା ପୁନରୁଦ୍ଧାର କରନ୍ତୁ |</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">ବାୟୋମେଟ୍ରିକ୍ ଅନଲକ୍ ପୁନ ry ଚେଷ୍ଟା କରନ୍ତୁ |</string>
     <string name="mms_vcard_label">ଯୋଗାଯୋଗ କରନ୍ତୁ |</string>
     <string name="mms_vcard_open_failed">ସମ୍ପର୍କ ଖୋଲିପାରିଲା ନାହିଁ |</string>
+    <string name="chat_add_action">ଯୋଡନ୍ତୁ |</string>
+    <string name="chat_add_section_attach">ସଂଲଗ୍ନ କରନ୍ତୁ |</string>
+    <string name="chat_add_section_message">ବାର୍ତ୍ତା |</string>
+    <string name="chat_mms_counter">%2$s ର MMS ·%1$s |</string>
+    <string name="chat_sim_badge_a11y">ଠାରୁ ପଠାନ୍ତୁ:%1$s</string>
+    <string name="chat_subject_hide">ବିଷୟ ଲୁଚାନ୍ତୁ |</string>
+    <string name="chat_subject_chip">ବିଷୟ:%1$s</string>
+    <string name="chat_attach_remove_named">%1$s ଅପସାରଣ କରନ୍ତୁ |</string>
+    <string name="scheduled_cancel_at">%1$s ପାଇଁ ନିର୍ଧାରିତ ବାର୍ତ୍ତା ବାତିଲ୍ କରନ୍ତୁ |</string>
+    <string name="chat_record_action">ଭଏସ୍ ମେସେଜ୍ ରେକର୍ଡ କରନ୍ତୁ |</string>
+    <string name="chat_recording_failed">ଭଏସ୍ ମେସେଜ୍ ରେକର୍ଡ କରିପାରିଲା ନାହିଁ |</string>
+    <string name="chat_voice_chip">ଭଏସ୍ ମେସେଜ୍ ·%1$s |</string>
+    <string name="chat_attach_loading">ଯୋଗ କରୁଛି…</string>
+    <string name="scheduled_canceled">ଅନୁସୂଚିତ ବାର୍ତ୍ତା ବାତିଲ ହୋଇଛି |</string>
 </resources>

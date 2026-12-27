@@ -255,7 +255,7 @@
     <string name="shortcut_archive">Tasaayi</string>
     <string name="shortcut_chat_long">Waxtaan ak %1$s</string>
     <string name="chat_sms_counter">SMS %1$d %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$des</string>
     <string name="chat_sms_counter_a11y">Wàllu mesaas bi %1$d, %2$d araf yi des</string>
     <string name="settings_import_title">Yobbu ay waxtaan</string>
     <string name="settings_import_summary">Defaraat mesaas yi bawoo ci ab JSON export wala ab SMS Backup &amp; Defaraat fichier</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Jéemaat tijji biometrik</string>
     <string name="mms_vcard_label">Jokkalante</string>
     <string name="mms_vcard_open_failed">Mënu ma ubbi jokkool</string>
+    <string name="chat_add_action">Dojor</string>
+    <string name="chat_add_section_attach">Takk</string>
+    <string name="chat_add_section_message">Bataaxal</string>
+    <string name="chat_mms_counter">MMS · %1$s of %2$s</string>
+    <string name="chat_sim_badge_a11y">Yonnee ci: %1$s</string>
+    <string name="chat_subject_hide">nëbb mbir mi</string>
+    <string name="chat_subject_chip">Mbir: %1$s</string>
+    <string name="chat_attach_remove_named">Dindi %1$s</string>
+    <string name="scheduled_cancel_at">Fomm mesaas biñ nara joxe ngir %1$s</string>
+    <string name="chat_record_action">Enregistre mesaas bu baat</string>
+    <string name="chat_recording_failed">Mënu ma enregistre mesaas bi</string>
+    <string name="chat_voice_chip">mesaasu baat · %1$s</string>
+    <string name="chat_attach_loading">Yokk...</string>
+    <string name="scheduled_canceled">fomm mesaas biñ nara joxe</string>
 </resources>

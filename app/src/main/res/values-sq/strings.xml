@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Mesazh i ri</string>
     <string name="shortcut_archive">Arkivi</string>
     <string name="shortcut_chat_long">Bisedoni me %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d mbetur</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d mbetur</string>
     <string name="chat_sms_counter_a11y">Pjesa e mesazhit %1$d, %2$d karaktere të mbetura</string>
     <string name="settings_import_title">Importoni biseda</string>
     <string name="settings_import_summary">Rikthe mesazhet nga një eksportim JSON ose një skedar \"Rezervimi dhe rivendosja e SMS\".</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Provo sërish shkyçjen biometrike</string>
     <string name="mms_vcard_label">Kontaktoni</string>
     <string name="mms_vcard_open_failed">Kontakti nuk mund të hapej</string>
+    <string name="chat_add_action">Shtoni</string>
+    <string name="chat_add_section_attach">Bashkangjit</string>
+    <string name="chat_add_section_message">Mesazh</string>
+    <string name="chat_mms_counter">MMS · %1$s nga %2$s</string>
+    <string name="chat_sim_badge_a11y">Dërgo nga: %1$s</string>
+    <string name="chat_subject_hide">Fshih subjektin</string>
+    <string name="chat_subject_chip">Tema: %1$s</string>
+    <string name="chat_attach_remove_named">Hiq %1$s</string>
+    <string name="scheduled_cancel_at">Anulo mesazhin e planifikuar për %1$s</string>
+    <string name="chat_record_action">Regjistroni mesazhin zanor</string>
+    <string name="chat_recording_failed">Mesazhi zanor nuk mund të regjistrohej</string>
+    <string name="chat_voice_chip">Mesazh zanor · %1$s</string>
+    <string name="chat_attach_loading">Po shtohet…</string>
+    <string name="scheduled_canceled">Mesazhi i planifikuar u anulua</string>
 </resources>

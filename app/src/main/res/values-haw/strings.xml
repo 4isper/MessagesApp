@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Memo hou</string>
     <string name="shortcut_archive">Waihona waihona</string>
     <string name="shortcut_chat_long">Kūkākūkā me %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d koe</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d koe</string>
     <string name="chat_sms_counter_a11y">Mahele memo %1$d, %2$d mau huapalapala i koe</string>
     <string name="settings_import_title">Hoʻokomo i nā kamaʻilio</string>
     <string name="settings_import_summary">Hoʻihoʻi i nā memo mai kahi JSON hoʻoiho a i ʻole kahi faila SMS Backup &amp; Restore</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">E ho\'āʻo hou i ka wehe biometric</string>
     <string name="mms_vcard_label">Hoʻopili</string>
     <string name="mms_vcard_open_failed">ʻAʻole hiki ke wehe i ka pilina</string>
+    <string name="chat_add_action">Hoʻohui</string>
+    <string name="chat_add_section_attach">Hoʻopili</string>
+    <string name="chat_add_section_message">ʻŌlelo</string>
+    <string name="chat_mms_counter">MMS · %1$s o %2$s</string>
+    <string name="chat_sim_badge_a11y">Hoʻouna mai: %1$s</string>
+    <string name="chat_subject_hide">Hūnā kumuhana</string>
+    <string name="chat_subject_chip">Kumuhana: %1$s</string>
+    <string name="chat_attach_remove_named">Wehe i %1$s</string>
+    <string name="scheduled_cancel_at">Hoʻopau i ka memo i hoʻonohonoho ʻia no %1$s</string>
+    <string name="chat_record_action">E hoʻopaʻa i ka memo leo</string>
+    <string name="chat_recording_failed">ʻAʻole hiki ke hoʻopaʻa i ka memo leo</string>
+    <string name="chat_voice_chip">Leo memo · %1$s</string>
+    <string name="chat_attach_loading">Hoʻohui ʻia…</string>
+    <string name="scheduled_canceled">Hoʻopau ʻia ka memo i hoʻonohonoho ʻia</string>
 </resources>

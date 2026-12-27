@@ -6,21 +6,10 @@ import android.content.Context
 import android.content.Intent
 import android.os.Build
 import android.widget.Toast
-import androidx.compose.foundation.background
-import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.layout.width
-import androidx.compose.foundation.shape.CircleShape
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.Check
-import androidx.compose.material.icons.filled.Close
 import androidx.compose.material3.HorizontalDivider
-import androidx.compose.material3.Icon
-import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -31,11 +20,8 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.clip
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
-import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.LifecycleResumeEffect
 import com.m4isper.messagesapp.R
 import com.m4isper.messagesapp.domain.model.Message
@@ -186,50 +172,3 @@ internal fun UnreadDivider(text: String) {
         HorizontalDivider(modifier = Modifier.weight(1f), color = MaterialTheme.colorScheme.primary)
     }
 }
-
-/** Строка идущей записи голосовой заметки: таймер, отмена и остановка с прикреплением. */
-@Composable
-internal fun VoiceRecordingRow(
-    seconds: Int,
-    onStop: () -> Unit,
-    onCancel: () -> Unit,
-) {
-    val spacing = LocalSpacing.current
-    Row(
-        modifier =
-            Modifier
-                .fillMaxWidth()
-                .padding(horizontal = spacing.m, vertical = spacing.xs)
-                .testTag("voice_recording_row"),
-        verticalAlignment = Alignment.CenterVertically,
-    ) {
-        Box(modifier = Modifier.size(RECORDING_DOT_SIZE).clip(CircleShape).background(MaterialTheme.colorScheme.error))
-        Spacer(modifier = Modifier.width(spacing.s))
-        Text(
-            text = stringResource(R.string.chat_recording_label, formatRecordingElapsed(seconds)),
-            style = MaterialTheme.typography.bodyMedium,
-            modifier = Modifier.weight(1f).testTag("voice_recording_label"),
-        )
-        IconButton(
-            onClick = onCancel,
-            modifier = Modifier.testTag("voice_recording_cancel"),
-        ) {
-            Icon(
-                imageVector = Icons.Filled.Close,
-                contentDescription = stringResource(R.string.chat_recording_cancel),
-            )
-        }
-        IconButton(
-            onClick = onStop,
-            modifier = Modifier.testTag("voice_recording_stop"),
-        ) {
-            Icon(
-                imageVector = Icons.Filled.Check,
-                contentDescription = stringResource(R.string.chat_recording_stop),
-                tint = MaterialTheme.colorScheme.primary,
-            )
-        }
-    }
-}
-
-private val RECORDING_DOT_SIZE = 10.dp

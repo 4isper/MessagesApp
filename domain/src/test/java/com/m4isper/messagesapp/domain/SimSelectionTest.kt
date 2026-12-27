@@ -2,6 +2,7 @@ package com.m4isper.messagesapp.domain
 
 import com.m4isper.messagesapp.domain.conversations.simKey
 import com.m4isper.messagesapp.domain.model.SimInfo
+import com.m4isper.messagesapp.domain.sim.resolveDefaultSim
 import com.m4isper.messagesapp.domain.sim.resolveEffectiveSim
 import com.m4isper.messagesapp.domain.sim.resolveSimChoice
 import org.junit.jupiter.api.Assertions.assertEquals
@@ -55,5 +56,20 @@ class SimSelectionTest {
     fun `sim choice key matches draft key for thread and address`() {
         assertEquals("thread:5", simKey(threadId = 5L, address = "+79990001122"))
         assertEquals("address:+79990001122", simKey(threadId = null, address = " +79990001122 "))
+    }
+
+    @Test
+    fun `default sim prefers app setting over system default`() {
+        assertEquals(1, resolveDefaultSim(appDefault = 1, systemDefault = 2, sims = sims))
+    }
+
+    @Test
+    fun `default sim falls back to system default when app default is unset`() {
+        assertEquals(2, resolveDefaultSim(appDefault = null, systemDefault = 2, sims = sims))
+    }
+
+    @Test
+    fun `default sim ignores inactive selections`() {
+        assertNull(resolveDefaultSim(appDefault = 8, systemDefault = 9, sims = sims))
     }
 }

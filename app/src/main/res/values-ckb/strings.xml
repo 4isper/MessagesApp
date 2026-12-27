@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">پەیامی نوێ</string>
     <string name="shortcut_archive">ئەرشیف</string>
     <string name="shortcut_chat_long">لەگەڵ %1$s چات بکە</string>
-    <string name="chat_sms_counter">کورتەنامە %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">یونیکۆد %1$d · %2$d</string>
+    <string name="chat_sms_counter">کورتەنامە %1$d · %2$d ماوە</string>
+    <string name="chat_sms_counter_unicode">یونیکۆد %1$d · %2$d ماوە</string>
     <string name="chat_sms_counter_a11y">بەشی پەیام %1$d، %2$d پیتەکانی ماونەتەوە</string>
     <string name="settings_import_title">گفتوگۆکان هاوردە بکە</string>
     <string name="settings_import_summary">گەڕاندنەوەی پەیامەکان لە هەناردەکردنی JSON یان فایلێکی SMS Backup &amp; Restore</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">دووبارە هەوڵبدەرەوە قفڵی بایۆمەتری بکەرەوە</string>
     <string name="mms_vcard_label">پەیوەندی</string>
     <string name="mms_vcard_open_failed">نەیتوانی پەیوەندی بکاتەوە</string>
+    <string name="chat_add_action">زیادکردن</string>
+    <string name="chat_add_section_attach">هاوپێچکردن</string>
+    <string name="chat_add_section_message">پەیام</string>
+    <string name="chat_mms_counter">MMS · %1$s لە %2$s</string>
+    <string name="chat_sim_badge_a11y">ناردن لە: %1$s</string>
+    <string name="chat_subject_hide">بابەتەکە بشارەوە</string>
+    <string name="chat_subject_chip">بابەت: %1$s</string>
+    <string name="chat_attach_remove_named">%1$s لابەرە</string>
+    <string name="scheduled_cancel_at">هەڵوەشاندنەوەی پەیامی بەرنامە بۆ داڕێژراو بۆ %1$s</string>
+    <string name="chat_record_action">تۆمارکردنی پەیامی دەنگی</string>
+    <string name="chat_recording_failed">نەیتوانی پەیامی دەنگی تۆمار بکات</string>
+    <string name="chat_voice_chip">پەیامی دەنگی · %1$s</string>
+    <string name="chat_attach_loading">زیادکردنی...</string>
+    <string name="scheduled_canceled">پەیامی بەرنامە بۆ داڕێژراو هەڵوەشایەوە</string>
 </resources>

@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Novu missaghju</string>
     <string name="shortcut_archive">Archive</string>
     <string name="shortcut_chat_long">Chat cù %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d restante</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d manca</string>
     <string name="chat_sms_counter_a11y">Parte di u messagiu %1$d, %2$d caratteri rimanenti</string>
     <string name="settings_import_title">Importa cunversazione</string>
     <string name="settings_import_summary">Risturà i missaghji da una esportazione JSON o un schedariu SMS Backup &amp; Restore</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Riprova u sbloccare biometricu</string>
     <string name="mms_vcard_label">Cuntattu</string>
     <string name="mms_vcard_open_failed">Ùn pudia apre u cuntattu</string>
+    <string name="chat_add_action">Add</string>
+    <string name="chat_add_section_attach">Attaccà</string>
+    <string name="chat_add_section_message">Missaghju</string>
+    <string name="chat_mms_counter">MMS · %1$s di %2$s</string>
+    <string name="chat_sim_badge_a11y">Mandate da: %1$s</string>
+    <string name="chat_subject_hide">Oculte u sughjettu</string>
+    <string name="chat_subject_chip">Oggettu: %1$s</string>
+    <string name="chat_attach_remove_named">Elimina %1$s</string>
+    <string name="scheduled_cancel_at">Cancella u messagiu pianificatu per %1$s</string>
+    <string name="chat_record_action">Registra u messagiu di voce</string>
+    <string name="chat_recording_failed">Ùn pudia micca arregistrà u messagiu vocale</string>
+    <string name="chat_voice_chip">Missaghju vocale · %1$s</string>
+    <string name="chat_attach_loading">Aghjunghjendu…</string>
+    <string name="scheduled_canceled">Missaghju pianificatu annullatu</string>
 </resources>

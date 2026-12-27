@@ -255,7 +255,7 @@
     <string name="shortcut_archive">Nenien isois</string>
     <string name="shortcut_chat_long">Chat ren %1$s .</string>
     <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unikot %1$d · %2$d</string>
+    <string name="chat_sms_counter_unicode">Unikot %1$d · %2$d mi nomw</string>
     <string name="chat_sms_counter_a11y">Kinikinin poraus %1$d, %2$d ekkewe taropwe mi nom</string>
     <string name="settings_import_title">Ekkewe porausfengen .</string>
     <string name="settings_import_summary">Kopwe niwinsefaniti ekkewe porous seni ew JSON export ika ew SMS Kopwe niwinsefaniti &amp; Niwinsefaniti file .</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Kopwe sotuni sefani ewe biometric</string>
     <string name="mms_vcard_label">Kori</string>
     <string name="mms_vcard_open_failed">Ese tongeni suuki ewe kontak</string>
+    <string name="chat_add_action">Kapach</string>
+    <string name="chat_add_section_attach">Pachengeni</string>
+    <string name="chat_add_section_message">Emwirimwir</string>
+    <string name="chat_mms_counter">MMS · %1$s of %2$s</string>
+    <string name="chat_sim_badge_a11y">Kopwe tinalo seni: %1$s</string>
+    <string name="chat_subject_hide">Kopwe opano ewe itelap</string>
+    <string name="chat_subject_chip">Popun: %1$s</string>
+    <string name="chat_attach_remove_named">Kopwe angei %1$s</string>
+    <string name="scheduled_cancel_at">Kansel ewe porous mi kokkot fan iten %1$s .</string>
+    <string name="chat_record_action">Rekotun ewe porausen mongungu .</string>
+    <string name="chat_recording_failed">Ese tongeni rekotuni ewe porausen mongungu .</string>
+    <string name="chat_voice_chip">Porausen mongungu · %1$s</string>
+    <string name="chat_attach_loading">A apachanong...</string>
+    <string name="scheduled_canceled">Ewe pworaus mi fen akkota a kansel</string>
 </resources>

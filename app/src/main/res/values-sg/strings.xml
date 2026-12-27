@@ -255,7 +255,7 @@
     <string name="shortcut_archive">Batango mbeti</string>
     <string name="shortcut_chat_long">Sara lisoro na %1$s</string>
     <string name="chat_sms_counter">SMS %1$d %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d angbâ</string>
     <string name="chat_sms_counter_a11y">Mbage ti tokua ni %1$d, %2$d ti atënë so angbâ</string>
     <string name="settings_import_title">Importé alisoro .</string>
     <string name="settings_import_summary">Zia asango so alondo na mbeni exportation ti JSON wala na yâ ti mbeni fichier ti SMS Sauvegarde &amp; Restaurer .</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Kiri mo tara ti zi déverrouillage biométrique .</string>
     <string name="mms_vcard_label">Asango ti zo</string>
     <string name="mms_vcard_open_failed">A lingbi ti zi contact ni pëpe</string>
+    <string name="chat_add_action">Za da</string>
+    <string name="chat_add_section_attach">Akanga na aye</string>
+    <string name="chat_add_section_message">Mbeti</string>
+    <string name="chat_mms_counter">MMS · %1$s of %2$s</string>
+    <string name="chat_sim_badge_a11y">Tokua ni na: %1$s</string>
+    <string name="chat_subject_hide">Honde tënë ni</string>
+    <string name="chat_subject_chip">Tënë: %1$s</string>
+    <string name="chat_attach_remove_named">Zia %1$s</string>
+    <string name="scheduled_cancel_at">Annulé message so a leke awe ndali ti %1$s</string>
+    <string name="chat_record_action">Enregistré atënë ti go</string>
+    <string name="chat_recording_failed">A lingbi ti enregistré message ti go ni pëpe .</string>
+    <string name="chat_voice_chip">Tënë ti go · %1$s</string>
+    <string name="chat_attach_loading">Ti zia...</string>
+    <string name="scheduled_canceled">A zi message so a leke ti tokua ni awe</string>
 </resources>

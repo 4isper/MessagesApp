@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Loho u he</string>
     <string name="shortcut_archive">Ijiir akaatse</string>
     <string name="shortcut_chat_long">Lam a %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d shi her</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d shi her</string>
     <string name="chat_sms_counter_a11y">Vegher u loho %1$d, %2$d ikyav mbi shi her</string>
     <string name="settings_import_title">Import iliam</string>
     <string name="settings_import_summary">Hide a loho u u dugh ken JSON shin SMS u i yer ér Backup &amp; Restore la .</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Hide nôngo u bughun biometric</string>
     <string name="mms_vcard_label">Ijiir i or</string>
     <string name="mms_vcard_open_failed">M fatyo u bughun ikyar ga</string>
+    <string name="chat_add_action">Seer</string>
+    <string name="chat_add_section_attach">Isee</string>
+    <string name="chat_add_section_message">Loho</string>
+    <string name="chat_mms_counter">MMS · %1$s u %2$s</string>
+    <string name="chat_sim_badge_a11y">Tindi hen: %1$s</string>
+    <string name="chat_subject_hide">Hide itinekwagh</string>
+    <string name="chat_subject_chip">Itinekwagh: %1$s</string>
+    <string name="chat_attach_remove_named">Dugh %1$s kera</string>
+    <string name="scheduled_cancel_at">De loho u i ver la sha ci u %1$s</string>
+    <string name="chat_record_action">Rekodi loho u sha imo .</string>
+    <string name="chat_recording_failed">M kera fatyo u ngeren loho u imo la ga.</string>
+    <string name="chat_voice_chip">Loho u sha imo · %1$s</string>
+    <string name="chat_attach_loading">U seer...</string>
+    <string name="scheduled_canceled">I vihi loho u i ver la.</string>
 </resources>

@@ -255,7 +255,7 @@
     <string name="shortcut_archive">Veika maroroi</string>
     <string name="shortcut_chat_long">Veitalanoa kei na %1$s</string>
     <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d dejado</string>
     <string name="chat_sms_counter_a11y">Na tiki ni itukutuku %1$d, %2$d na matanivola e vo</string>
     <string name="settings_import_title">Vakacuruma na veitalanoa</string>
     <string name="settings_import_summary">Vakalesui mai na itukutuku mai na dua na JSON vakau se dua na SMS Vakalesui mai &amp; Vakalesui mai na faile .</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Tovolea tale na dolavi ni biometric</string>
     <string name="mms_vcard_label">Veitaratara</string>
     <string name="mms_vcard_open_failed">Sega ni rawa ni dolava na veitaratara</string>
+    <string name="chat_add_action">Vakuria</string>
+    <string name="chat_add_section_attach">Vakauta vata</string>
+    <string name="chat_add_section_message">Itukutuku</string>
+    <string name="chat_mms_counter">MMS · %1$s de %2$s</string>
+    <string name="chat_sim_badge_a11y">Vakauta mai: %1$s</string>
+    <string name="chat_subject_hide">Vunitaka na ulutaga</string>
+    <string name="chat_subject_chip">Ulutaga: %1$s</string>
+    <string name="chat_attach_remove_named">Kauta laivi na %1$s</string>
+    <string name="scheduled_cancel_at">Bokoca na itukutuku sa tuvanaki tu me baleta na %1$s</string>
+    <string name="chat_record_action">Rekotaka na itukutuku ni domo</string>
+    <string name="chat_recording_failed">Sega ni rawa ni katoni na itukutuku ni domo</string>
+    <string name="chat_voice_chip">Tukutuku ni domo · %1$s</string>
+    <string name="chat_attach_loading">Vakacuruma...</string>
+    <string name="scheduled_canceled">Sa bokoci na itukutuku sa tuvanaki</string>
 </resources>

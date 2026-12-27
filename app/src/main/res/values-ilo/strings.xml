@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Baro a mensahe</string>
     <string name="shortcut_archive">Dokumento</string>
     <string name="shortcut_chat_long">Chat ti %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d nga</string>
-    <string name="chat_sms_counter_unicode">Unicode nga %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d ti nabati</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d ti nabati</string>
     <string name="chat_sms_counter_a11y">Paset ti mensahe %1$d, %2$d dagiti karakter a nabati</string>
     <string name="settings_import_title">Import dagiti saritaan</string>
     <string name="settings_import_summary">Isubli dagiti mensahe manipud iti JSON export wenno SMS Backup &amp; Restore file</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Padasen manen ti biometric unlock</string>
     <string name="mms_vcard_label">Kontaken</string>
     <string name="mms_vcard_open_failed">Saan a mabalin a luktan ti kontak</string>
+    <string name="chat_add_action">Agnayon</string>
+    <string name="chat_add_section_attach">Iragpin</string>
+    <string name="chat_add_section_message">Mensahe</string>
+    <string name="chat_mms_counter">MMS · %1$s ti %2$s</string>
+    <string name="chat_sim_badge_a11y">Ipatulod manipud iti: %1$s</string>
+    <string name="chat_subject_hide">Ilemmeng ti suheto</string>
+    <string name="chat_subject_chip">Suheto: %1$s</string>
+    <string name="chat_attach_remove_named">Ikkaten ti %1$s</string>
+    <string name="scheduled_cancel_at">Kanselaen ti naikeddeng a mensahe para iti %1$s</string>
+    <string name="chat_record_action">Irekord ti mensahe ti boses</string>
+    <string name="chat_recording_failed">Saan a mairekord ti voice message</string>
+    <string name="chat_voice_chip">Mensahe ti boses · %1$s</string>
+    <string name="chat_attach_loading">Innayonna...</string>
+    <string name="scheduled_canceled">Nakansela ti naikeddeng a mensahe</string>
 </resources>

@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Musuq willakuy</string>
     <string name="shortcut_archive">Kipu</string>
     <string name="shortcut_chat_long">%1$s nisqawan rimanakuy</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d nisqa</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d saqisqa</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d saqisqa</string>
     <string name="chat_sms_counter_a11y">Willakuy raki %1$d, %2$d qillqakuna puchuq</string>
     <string name="settings_import_title">Rimanakuykunata hawa llaqtakunamanta apamuy</string>
     <string name="settings_import_summary">Willayta kutichiy huk JSON hawaman apachiymanta utaq huk SMS Waqaychasqa &amp; Kutichiy willañiqimanta</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Yapamanta kallpachakuy biométrico kichayta</string>
     <string name="mms_vcard_label">Tupaqmasi</string>
     <string name="mms_vcard_open_failed">Mana contacto kichayta atirqanchu</string>
+    <string name="chat_add_action">Yapay</string>
+    <string name="chat_add_section_attach">Huñuchay</string>
+    <string name="chat_add_section_message">Willakuy</string>
+    <string name="chat_mms_counter">MMS · %1$s nisqamanta %2$s nisqamanta</string>
+    <string name="chat_sim_badge_a11y">Kaymanta kachay: %1$s</string>
+    <string name="chat_subject_hide">Materiata pakay</string>
+    <string name="chat_subject_chip">Tema: %1$s</string>
+    <string name="chat_attach_remove_named">%1$s nisqakunata hurquy</string>
+    <string name="scheduled_cancel_at">%1$s nisqapaq programasqa willayta qulluy</string>
+    <string name="chat_record_action">Kunkawan willakuyta grabay</string>
+    <string name="chat_recording_failed">Mana kunka willakuyta grabayta atirqanchu</string>
+    <string name="chat_voice_chip">Kunka willakuy · %1$s</string>
+    <string name="chat_attach_loading">Yapaspa...</string>
+    <string name="scheduled_canceled">Programado willakuy cancelasqa</string>
 </resources>

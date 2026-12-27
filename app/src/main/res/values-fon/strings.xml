@@ -255,7 +255,7 @@
     <string name="shortcut_archive">Blo</string>
     <string name="shortcut_chat_long">Xóɖɔɖókpɔ́ xá %1$s</string>
     <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unikɔdu %1$d · %2$d</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d kpo</string>
     <string name="chat_sms_counter_a11y">Wɛn ɔ sín akpáxwé %1$d, wekwín %2$d kpo</string>
     <string name="settings_import_title">Xóɖɔɖókpɔ́ lɛ hɛn wá</string>
     <string name="settings_import_summary">Sɔ́ wɛn lɛ jlaɖó sín JSON sɛ́dó mɛ alǒ SMS Backup &amp; Restore sín wema ɖé mɛ .</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Vɔ tɛnkpɔn bo hun biométrique</string>
     <string name="mms_vcard_label">Ylɔ̌</string>
     <string name="mms_vcard_open_failed">Mi sixú hun xóɖɔɖókpɔ́ ǎ</string>
+    <string name="chat_add_action">Dŏ gɔ́</string>
+    <string name="chat_add_section_attach">Ɖŏ</string>
+    <string name="chat_add_section_message">Wɛn</string>
+    <string name="chat_mms_counter">MMS · %1$s ɖò %2$s mɛ</string>
+    <string name="chat_sim_badge_a11y">Sɔ́ dó sín: %1$s</string>
+    <string name="chat_subject_hide">Hwla xóta ɔ</string>
+    <string name="chat_subject_chip">Xóta: %1$s</string>
+    <string name="chat_attach_remove_named">Sún %1$s</string>
+    <string name="scheduled_cancel_at">Súnsún wɛn e è bló tuto na é nú %1$s</string>
+    <string name="chat_record_action">Sɔ́ gbè dó wlan wɛn</string>
+    <string name="chat_recording_failed">È sixú wlán gbeɖiɖó ɔ́ ǎ</string>
+    <string name="chat_voice_chip">Gbeɖiɖó · %1$s</string>
+    <string name="chat_attach_loading">Gɔ́ na...</string>
+    <string name="scheduled_canceled">È súnsún wɛn e è bló tuto na é</string>
 </resources>

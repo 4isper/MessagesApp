@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">ਨਵਾਂ ਸੁਨੇਹਾ</string>
     <string name="shortcut_archive">ਪੁਰਾਲੇਖ</string>
     <string name="shortcut_chat_long">%1$s ਨਾਲ ਚੈਟ ਕਰੋ</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">ਯੂਨੀਕੋਡ %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d ਬਾਕੀ</string>
+    <string name="chat_sms_counter_unicode">ਯੂਨੀਕੋਡ %1$d · %2$d ਬਾਕੀ</string>
     <string name="chat_sms_counter_a11y">ਸੁਨੇਹਾ ਭਾਗ %1$d, %2$d ਅੱਖਰ ਬਾਕੀ</string>
     <string name="settings_import_title">ਗੱਲਬਾਤ ਆਯਾਤ ਕਰੋ</string>
     <string name="settings_import_summary">JSON ਨਿਰਯਾਤ ਜਾਂ ਇੱਕ SMS ਬੈਕਅੱਪ ਅਤੇ ਰੀਸਟੋਰ ਫਾਈਲ ਤੋਂ ਸੁਨੇਹਿਆਂ ਨੂੰ ਰੀਸਟੋਰ ਕਰੋ</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">ਬਾਇਓਮੈਟ੍ਰਿਕ ਅਨਲੌਕ ਦੀ ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ</string>
     <string name="mms_vcard_label">ਸੰਪਰਕ ਕਰੋ</string>
     <string name="mms_vcard_open_failed">ਸੰਪਰਕ ਖੋਲ੍ਹਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ</string>
+    <string name="chat_add_action">ਸ਼ਾਮਲ ਕਰੋ</string>
+    <string name="chat_add_section_attach">ਨੱਥੀ ਕਰੋ</string>
+    <string name="chat_add_section_message">ਸੁਨੇਹਾ</string>
+    <string name="chat_mms_counter">MMS · %2$s ਵਿੱਚੋਂ %1$s</string>
+    <string name="chat_sim_badge_a11y">ਇਸ ਤੋਂ ਭੇਜੋ: %1$s</string>
+    <string name="chat_subject_hide">ਵਿਸ਼ਾ ਲੁਕਾਓ</string>
+    <string name="chat_subject_chip">ਵਿਸ਼ਾ: %1$s</string>
+    <string name="chat_attach_remove_named">%1$s ਨੂੰ ਹਟਾਓ</string>
+    <string name="scheduled_cancel_at">%1$s ਲਈ ਨਿਯਤ ਸੁਨੇਹੇ ਨੂੰ ਰੱਦ ਕਰੋ</string>
+    <string name="chat_record_action">ਵੌਇਸ ਸੁਨੇਹਾ ਰਿਕਾਰਡ ਕਰੋ</string>
+    <string name="chat_recording_failed">ਵੌਇਸ ਸੁਨੇਹੇ ਨੂੰ ਰਿਕਾਰਡ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ</string>
+    <string name="chat_voice_chip">ਵੌਇਸ ਸੁਨੇਹਾ · %1$s</string>
+    <string name="chat_attach_loading">ਜੋੜ ਰਿਹਾ ਹੈ...</string>
+    <string name="scheduled_canceled">ਨਿਯਤ ਸੁਨੇਹਾ ਰੱਦ ਕੀਤਾ ਗਿਆ</string>
 </resources>

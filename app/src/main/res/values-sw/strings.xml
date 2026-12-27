@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Ujumbe mpya</string>
     <string name="shortcut_archive">Hifadhi</string>
     <string name="shortcut_chat_long">Piga gumzo na %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d zimesalia</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d imesalia</string>
     <string name="chat_sms_counter_a11y">Sehemu ya ujumbe %1$d, vibambo %2$d vimesalia</string>
     <string name="settings_import_title">Ingiza mazungumzo</string>
     <string name="settings_import_summary">Rejesha ujumbe kutoka kwa uhamishaji wa JSON au Nakala ya SMS na Rejesha faili</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Jaribu tena kufungua kibayometriki</string>
     <string name="mms_vcard_label">Wasiliana</string>
     <string name="mms_vcard_open_failed">Haikuweza kufungua anwani</string>
+    <string name="chat_add_action">Ongeza</string>
+    <string name="chat_add_section_attach">Ambatisha</string>
+    <string name="chat_add_section_message">Ujumbe</string>
+    <string name="chat_mms_counter">MMS · %1$s ya %2$s</string>
+    <string name="chat_sim_badge_a11y">Tuma kutoka: %1$s</string>
+    <string name="chat_subject_hide">Ficha somo</string>
+    <string name="chat_subject_chip">Mada: %1$s</string>
+    <string name="chat_attach_remove_named">Ondoa %1$s</string>
+    <string name="scheduled_cancel_at">Ghairi ujumbe ulioratibiwa wa %1$s</string>
+    <string name="chat_record_action">Rekodi ujumbe wa sauti</string>
+    <string name="chat_recording_failed">Haikuweza kurekodi ujumbe wa sauti</string>
+    <string name="chat_voice_chip">Ujumbe wa sauti · %1$s</string>
+    <string name="chat_attach_loading">Inaongeza...</string>
+    <string name="scheduled_canceled">Ujumbe ulioratibiwa umeghairiwa</string>
 </resources>

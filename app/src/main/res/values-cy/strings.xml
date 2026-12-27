@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Neges newydd</string>
     <string name="shortcut_archive">Archif</string>
     <string name="shortcut_chat_long">Sgwrsio gyda %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">Neges %1$d · %2$d ar ôl</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d ar ôl</string>
     <string name="chat_sms_counter_a11y">Neges ran %1$d, %2$d nod yn weddill</string>
     <string name="settings_import_title">Mewnforio sgyrsiau</string>
     <string name="settings_import_summary">Adfer negeseuon o allforyn JSON neu ffeil SMS Backup &amp; Restore</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Rhowch gynnig arall ar ddatgloi biometrig</string>
     <string name="mms_vcard_label">Cysylltwch</string>
     <string name="mms_vcard_open_failed">Methu agor cyswllt</string>
+    <string name="chat_add_action">Ychwanegu</string>
+    <string name="chat_add_section_attach">Atodwch</string>
+    <string name="chat_add_section_message">Neges</string>
+    <string name="chat_mms_counter">MMS · %1$s o %2$s</string>
+    <string name="chat_sim_badge_a11y">Anfon o: %1$s</string>
+    <string name="chat_subject_hide">Cuddio pwnc</string>
+    <string name="chat_subject_chip">Pwnc: %1$s</string>
+    <string name="chat_attach_remove_named">Dileu %1$s</string>
+    <string name="scheduled_cancel_at">Canslo\'r neges sydd wedi\'i hamserlennu ar gyfer %1$s</string>
+    <string name="chat_record_action">Cofnodi neges llais</string>
+    <string name="chat_recording_failed">Methu recordio\'r neges llais</string>
+    <string name="chat_voice_chip">Neges llais · %1$s</string>
+    <string name="chat_attach_loading">Wrthi\'n ychwanegu…</string>
+    <string name="scheduled_canceled">Neges oedd wedi\'i threfnu wedi\'i chanslo</string>
 </resources>

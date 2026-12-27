@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Uus sõnum</string>
     <string name="shortcut_archive">Arhiiv</string>
     <string name="shortcut_chat_long">Vestelge kasutajaga %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d jäänud</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d jäänud</string>
     <string name="chat_sms_counter_a11y">Sõnumi osa %1$d, %2$d tähemärki jäänud</string>
     <string name="settings_import_title">Importige vestlused</string>
     <string name="settings_import_summary">Sõnumite taastamine JSON-ekspordist või SMS-i varundus- ja taastefailist</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Proovige uuesti biomeetrilist avamist</string>
     <string name="mms_vcard_label">Võtke ühendust</string>
     <string name="mms_vcard_open_failed">Kontakti ei saanud avada</string>
+    <string name="chat_add_action">Lisa</string>
+    <string name="chat_add_section_attach">Kinnitage</string>
+    <string name="chat_add_section_message">Sõnum</string>
+    <string name="chat_mms_counter">MMS · %1$s/%2$s</string>
+    <string name="chat_sim_badge_a11y">Saada aadressilt: %1$s</string>
+    <string name="chat_subject_hide">Peida teema</string>
+    <string name="chat_subject_chip">Teema: %1$s</string>
+    <string name="chat_attach_remove_named">Eemalda %1$s</string>
+    <string name="scheduled_cancel_at">Tühista ajastatud sõnum aadressile %1$s</string>
+    <string name="chat_record_action">Salvestage häälsõnum</string>
+    <string name="chat_recording_failed">Häälsõnumit ei saanud salvestada</string>
+    <string name="chat_voice_chip">Häälsõnum · %1$s</string>
+    <string name="chat_attach_loading">Lisamine…</string>
+    <string name="scheduled_canceled">Ajastatud sõnum tühistati</string>
 </resources>

@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Neie Message</string>
     <string name="shortcut_archive">Archiv</string>
     <string name="shortcut_chat_long">Chat mat %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d lénks</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d lénks</string>
     <string name="chat_sms_counter_a11y">Message Deel %1$d, %2$d Zeeche bleiwen</string>
     <string name="settings_import_title">Import Gespréicher</string>
     <string name="settings_import_summary">Restauréiert Messagen vun engem JSON Export oder enger SMS Backup &amp; Restauréieren Datei</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Probéiert nach eng Kéier biometresch Spär</string>
     <string name="mms_vcard_label">Kontakt</string>
     <string name="mms_vcard_open_failed">Konnt de Kontakt net opmaachen</string>
+    <string name="chat_add_action">Addéieren</string>
+    <string name="chat_add_section_attach">Befestegt</string>
+    <string name="chat_add_section_message">Message</string>
+    <string name="chat_mms_counter">MMS · %1$s vun %2$s</string>
+    <string name="chat_sim_badge_a11y">Schéckt vun: %1$s</string>
+    <string name="chat_subject_hide">Verstoppen Thema</string>
+    <string name="chat_subject_chip">Betreff: %1$s</string>
+    <string name="chat_attach_remove_named">%1$s ewechhuelen</string>
+    <string name="scheduled_cancel_at">Geplangte Message fir %1$s annuléieren</string>
+    <string name="chat_record_action">Rekord Stëmm Message</string>
+    <string name="chat_recording_failed">Konnt d\'Stëmmmeldung net ophuelen</string>
+    <string name="chat_voice_chip">Stëmmmeldung · %1$s</string>
+    <string name="chat_attach_loading">Füügt ...</string>
+    <string name="scheduled_canceled">Geplangte Message annuléiert</string>
 </resources>

@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Нове повідомлення</string>
     <string name="shortcut_archive">Архів</string>
     <string name="shortcut_chat_long">Спілкуйтеся в чаті з %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · Залишилося %2$d</string>
+    <string name="chat_sms_counter_unicode">Юнікод %1$d · Залишилося %2$d</string>
     <string name="chat_sms_counter_a11y">Частина повідомлення %1$d, залишилося %2$d символів</string>
     <string name="settings_import_title">Імпорт розмов</string>
     <string name="settings_import_summary">Відновіть повідомлення з файлу експорту JSON або резервного копіювання та відновлення SMS</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Повторіть спробу біометричного розблокування</string>
     <string name="mms_vcard_label">контакт</string>
     <string name="mms_vcard_open_failed">Не вдалося відкрити контакт</string>
+    <string name="chat_add_action">додати</string>
+    <string name="chat_add_section_attach">Прикріпіть</string>
+    <string name="chat_add_section_message">повідомлення</string>
+    <string name="chat_mms_counter">MMS · %1$s з %2$s</string>
+    <string name="chat_sim_badge_a11y">Надіслати з: %1$s</string>
+    <string name="chat_subject_hide">Приховати тему</string>
+    <string name="chat_subject_chip">Тема: %1$s</string>
+    <string name="chat_attach_remove_named">Видалити %1$s</string>
+    <string name="scheduled_cancel_at">Скасувати заплановане повідомлення для %1$s</string>
+    <string name="chat_record_action">Записати голосове повідомлення</string>
+    <string name="chat_recording_failed">Не вдалося записати голосове повідомлення</string>
+    <string name="chat_voice_chip">Голосове повідомлення · %1$s</string>
+    <string name="chat_attach_loading">Додавання…</string>
+    <string name="scheduled_canceled">Заплановане повідомлення скасовано</string>
 </resources>

@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">رسالة جديدة</string>
     <string name="shortcut_archive">أرشيف</string>
     <string name="shortcut_chat_long">الدردشة مع %1$s</string>
-    <string name="chat_sms_counter">رسالة نصية قصيرة %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">يونيكود %1$d · %2$d</string>
+    <string name="chat_sms_counter">رسالة نصية قصيرة %1$d · متبقي %2$d</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · متبقي %2$d</string>
     <string name="chat_sms_counter_a11y">جزء الرسالة %1$d، متبقي %2$d حرفًا</string>
     <string name="settings_import_title">استيراد المحادثات</string>
     <string name="settings_import_summary">استعادة الرسائل من تصدير JSON أو ملف النسخ الاحتياطي والاستعادة عبر الرسائل القصيرة</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">أعد محاولة فتح القفل البيومتري</string>
     <string name="mms_vcard_label">اتصال</string>
     <string name="mms_vcard_open_failed">تعذر فتح جهة الاتصال</string>
+    <string name="chat_add_action">يضيف</string>
+    <string name="chat_add_section_attach">نعلق</string>
+    <string name="chat_add_section_message">رسالة</string>
+    <string name="chat_mms_counter">رسائل الوسائط المتعددة · %1$s من %2$s</string>
+    <string name="chat_sim_badge_a11y">أرسل من: %1$s</string>
+    <string name="chat_subject_hide">إخفاء الموضوع</string>
+    <string name="chat_subject_chip">الموضوع: %1$s</string>
+    <string name="chat_attach_remove_named">قم بإزالة %1$s</string>
+    <string name="scheduled_cancel_at">إلغاء الرسالة المجدولة لـ %1$s</string>
+    <string name="chat_record_action">تسجيل رسالة صوتية</string>
+    <string name="chat_recording_failed">تعذر تسجيل الرسالة الصوتية</string>
+    <string name="chat_voice_chip">رسالة صوتية · %1$s</string>
+    <string name="chat_attach_loading">جارٍ الإضافة…</string>
+    <string name="scheduled_canceled">تم إلغاء الرسالة المجدولة</string>
 </resources>

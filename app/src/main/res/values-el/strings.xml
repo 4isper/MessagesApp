@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Νέο μήνυμα</string>
     <string name="shortcut_archive">Αρχείο</string>
     <string name="shortcut_chat_long">Συζήτηση με %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · Απομένει %2$d</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · Απομένουν %2$d</string>
     <string name="chat_sms_counter_a11y">Μέρος μηνύματος %1$d, απομένουν %2$d χαρακτήρες</string>
     <string name="settings_import_title">Εισαγωγή συνομιλιών</string>
     <string name="settings_import_summary">Επαναφορά μηνυμάτων από εξαγωγή JSON ή αρχείο SMS Backup &amp; Restore</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Δοκιμάστε ξανά το βιομετρικό ξεκλείδωμα</string>
     <string name="mms_vcard_label">Επαφή</string>
     <string name="mms_vcard_open_failed">Δεν ήταν δυνατό το άνοιγμα της επαφής</string>
+    <string name="chat_add_action">Προσθέτω</string>
+    <string name="chat_add_section_attach">Συνδέω</string>
+    <string name="chat_add_section_message">Μήνυμα</string>
+    <string name="chat_mms_counter">MMS · %1$s από %2$s</string>
+    <string name="chat_sim_badge_a11y">Αποστολή από: %1$s</string>
+    <string name="chat_subject_hide">Απόκρυψη θέματος</string>
+    <string name="chat_subject_chip">Θέμα: %1$s</string>
+    <string name="chat_attach_remove_named">Κατάργηση %1$s</string>
+    <string name="scheduled_cancel_at">Ακύρωση προγραμματισμένου μηνύματος για %1$s</string>
+    <string name="chat_record_action">Ηχογράφηση φωνητικού μηνύματος</string>
+    <string name="chat_recording_failed">Δεν ήταν δυνατή η ηχογράφηση του φωνητικού μηνύματος</string>
+    <string name="chat_voice_chip">Φωνητικό μήνυμα · %1$s</string>
+    <string name="chat_attach_loading">Αθροιση…</string>
+    <string name="scheduled_canceled">Το προγραμματισμένο μήνυμα ακυρώθηκε</string>
 </resources>

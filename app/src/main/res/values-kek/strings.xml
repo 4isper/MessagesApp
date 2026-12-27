@@ -255,7 +255,7 @@
     <string name="shortcut_archive">Huhil</string>
     <string name="shortcut_chat_long">Aatinan rik’in %1$s .</string>
     <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter_unicode">Li Unicode %1$d · %2$d kikanaak</string>
     <string name="chat_sms_counter_a11y">Xraqalil li esil %1$d, %2$d li tz’iib’ li kikana</string>
     <string name="settings_import_title">Xk’amb’al chaq li aatinak</string>
     <string name="settings_import_summary">K’ojob’ wi’chik li esil chalen chaq jun li exportación JSON malaj jun li archivo SMS Backup &amp; Restore .</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Yal wi’chik li biométrico re xjachb’al ru .</string>
     <string name="mms_vcard_label">Xbolebaal</string>
     <string name="mms_vcard_open_failed">Ink\'a\' kiru xteeb\'al li contacto</string>
+    <string name="chat_add_action">Xkebal</string>
+    <string name="chat_add_section_attach">Xk\'eeb\'al</string>
+    <string name="chat_add_section_message">Tziib</string>
+    <string name="chat_mms_counter">MMS · %1$s re li %2$s</string>
+    <string name="chat_sim_badge_a11y">Taqla chalen chaq: %1$s</string>
+    <string name="chat_subject_hide">Muq li na’leb’</string>
+    <string name="chat_subject_chip">Xk’ab’a’: %1$s</string>
+    <string name="chat_attach_remove_named">Xrisinkil li %1$s .</string>
+    <string name="scheduled_cancel_at">Xtz’eqtaanankil li esil k’uub’anb’il choq’ re %1$s .</string>
+    <string name="chat_record_action">Xtz’iib’ankil li esil sa’ xyaab’ kuxej .</string>
+    <string name="chat_recording_failed">Ink\'a\' kiru xyiib\'ankil li esil sa\' xyaab\' kuxej</string>
+    <string name="chat_voice_chip">Xyaab’ kuxej esil · %1$s</string>
+    <string name="chat_attach_loading">Xk\'eeb\'al...</string>
+    <string name="scheduled_canceled">Li esil k’uub’anb’il xsachman</string>
 </resources>

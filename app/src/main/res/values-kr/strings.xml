@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Kawuli bǝlin</string>
     <string name="shortcut_archive">Gənanoram</string>
     <string name="shortcut_chat_long">Zande %1$s lan</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unikod %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d koltǝna</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d wofila</string>
     <string name="chat_sms_counter_a11y">Nasha kawulibe %1$d, %2$d alamawa gafsǝnama</string>
     <string name="settings_import_title">Zandewa ikkobe</string>
     <string name="settings_import_summary">Kawuliwa JSON lan tuwudin au SMS Backup &amp; Fayil waltəm kalaktəyin</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Biometric kazə waltə jarabne</string>
     <string name="mms_vcard_label">Manatəgə</string>
     <string name="mms_vcard_open_failed">Raksǝ kǝla kǝlta kazǝnyi</string>
+    <string name="chat_add_action">Saptə</string>
+    <string name="chat_add_section_attach">Ndəptəgə</string>
+    <string name="chat_add_section_message">Kawuli</string>
+    <string name="chat_mms_counter">MMS · %1$s of %2$s</string>
+    <string name="chat_sim_badge_a11y">Zutə na: %1$s</string>
+    <string name="chat_subject_hide">Mauduwu gəratə</string>
+    <string name="chat_subject_chip">Mauduwu: %1$s</string>
+    <string name="chat_attach_remove_named">%1$s tutuluwuna</string>
+    <string name="scheduled_cancel_at">Kawuli jadawa %1$s ye dəga dabne</string>
+    <string name="chat_record_action">Kawuli kowoye gotə</string>
+    <string name="chat_recording_failed">Kawuli kowoyedə gotinba</string>
+    <string name="chat_voice_chip">Kawuli kowoye · %1$s</string>
+    <string name="chat_attach_loading">Nzəra...</string>
+    <string name="scheduled_canceled">Kawuli tǝdǝnadǝ daftǝna</string>
 </resources>

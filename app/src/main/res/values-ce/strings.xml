@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Керла хаам</string>
     <string name="shortcut_archive">Архив</string>
     <string name="shortcut_chat_long">Чат %1$s -ца</string>
-    <string name="chat_sms_counter">СМС %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Юникод %1$d · %2$d</string>
+    <string name="chat_sms_counter">СМС %1$d · %2$d дисина</string>
+    <string name="chat_sms_counter_unicode">Юникод %1$d · %2$d йисина</string>
     <string name="chat_sms_counter_a11y">Хаамийн дакъа %1$d, %2$d хьаьркаш дисина</string>
     <string name="settings_import_title">Къамелаш чудаха</string>
     <string name="settings_import_summary">JSON экспортера я SMS Backup &amp; Restore файлера хаамаш меттахӀиттор .</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Юха а хьажа биометрически дӀакъовлар .</string>
     <string name="mms_vcard_label">Контакт</string>
     <string name="mms_vcard_open_failed">Контакт схьаелла ца кхиира</string>
+    <string name="chat_add_action">ТӀетохар</string>
+    <string name="chat_add_section_attach">ДӀатоха</string>
+    <string name="chat_add_section_message">Хаам</string>
+    <string name="chat_mms_counter">ММС · %1$s дӀа %2$s</string>
+    <string name="chat_sim_badge_a11y">ДӀахьажор: %1$s</string>
+    <string name="chat_subject_hide">Тема къайлаяккха</string>
+    <string name="chat_subject_chip">Тема: %1$s</string>
+    <string name="chat_attach_remove_named">ДӀаяккха %1$s</string>
+    <string name="scheduled_cancel_at">ДӀаяккха лерина хаам %1$s</string>
+    <string name="chat_record_action">ДӀаязде озан хаам .</string>
+    <string name="chat_recording_failed">Озаца хаам дӀаязбан аьтто ца баьлла</string>
+    <string name="chat_voice_chip">Озаца хаам · %1$s</string>
+    <string name="chat_attach_loading">ТӀетохар...</string>
+    <string name="scheduled_canceled">ХӀоттийна хаам юкъахбаьккхина</string>
 </resources>

@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Чаа медээ</string>
     <string name="shortcut_archive">Архив</string>
     <string name="shortcut_chat_long">%1$s-биле чугаалажыр</string>
-    <string name="chat_sms_counter">СМС %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Юникод %1$d · %2$d</string>
+    <string name="chat_sms_counter">СМС %1$d · %2$d арткан</string>
+    <string name="chat_sms_counter_unicode">Юникод %1$d · %2$d арткан</string>
     <string name="chat_sms_counter_a11y">Медээ кезээ %1$d, %2$d демдек арткан</string>
     <string name="settings_import_title">Чугааларны киирер</string>
     <string name="settings_import_summary">JSON экспорттан азы SMS Backup &amp; Restore файлдан медээлерни катап тургузар</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Биометриктиг ажыдыышкынны катап шенеп көрүңер</string>
     <string name="mms_vcard_label">Харылзаа</string>
     <string name="mms_vcard_open_failed">Харылзааны ажыдып шыдаваан</string>
+    <string name="chat_add_action">Немээр</string>
+    <string name="chat_add_section_attach">Чыпшырар</string>
+    <string name="chat_add_section_message">Дыңнадыг</string>
+    <string name="chat_mms_counter">MMS · %1$s %2$s</string>
+    <string name="chat_sim_badge_a11y">%1$s-тен чорудар</string>
+    <string name="chat_subject_hide">Теманы чажыр</string>
+    <string name="chat_subject_chip">Тема: %1$s</string>
+    <string name="chat_attach_remove_named">%1$s үндүрер</string>
+    <string name="scheduled_cancel_at">%1$s-ке планнаттынган медээни соксадыр</string>
+    <string name="chat_record_action">үннүг медээни бижидер</string>
+    <string name="chat_recording_failed">үннүг медээни бижип шыдаваан</string>
+    <string name="chat_voice_chip">үннүг медээ · %1$s</string>
+    <string name="chat_attach_loading">Немеп турар...</string>
+    <string name="scheduled_canceled">Планнаан медээ соксаткан</string>
 </resources>

@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Bag-o nga mensahe</string>
     <string name="shortcut_archive">Koleksyon</string>
     <string name="shortcut_chat_long">Pag-istorya ha %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d nga nabilin</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d left</string>
     <string name="chat_sms_counter_a11y">Bahin han mensahe %1$d, %2$d mga agi nga nahabilin</string>
     <string name="settings_import_title">Pag-import hin mga iristorya</string>
     <string name="settings_import_summary">Ibalik an mga mensahe tikang hin usa nga JSON nga pag-eksport o usa nga SMS nga Backup &amp; Ibalik nga file .</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Sarihi utro an pag-abri han biometric</string>
     <string name="mms_vcard_label">Kontak</string>
     <string name="mms_vcard_open_failed">Waray maabrihi an kontak</string>
+    <string name="chat_add_action">Pagdugang</string>
+    <string name="chat_add_section_attach">Iginlakip</string>
+    <string name="chat_add_section_message">Mensahe</string>
+    <string name="chat_mms_counter">MMS · %1$s han %2$s</string>
+    <string name="chat_sim_badge_a11y">Ipadara tikang ha: %1$s</string>
+    <string name="chat_subject_hide">Itago an topiko</string>
+    <string name="chat_subject_chip">Topiko: %1$s</string>
+    <string name="chat_attach_remove_named">Kuhaa an %1$s</string>
+    <string name="scheduled_cancel_at">Kanselaha an nakatalaan nga mensahe para han %1$s</string>
+    <string name="chat_record_action">Irekord an mensahe ha tingog .</string>
+    <string name="chat_recording_failed">Waray mairekord an mensahe ha tingog</string>
+    <string name="chat_voice_chip">Tingog nga mensahe · %1$s</string>
+    <string name="chat_attach_loading">Pagdugang...</string>
+    <string name="scheduled_canceled">Ginkansela an nakatalaan nga mensahe</string>
 </resources>

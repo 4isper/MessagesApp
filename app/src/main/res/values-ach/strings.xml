@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">kwena manyen</string>
     <string name="shortcut_archive">Gwoko jemi</string>
     <string name="shortcut_chat_long">Lok ki %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d left</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d left</string>
     <string name="chat_sms_counter_a11y">dul kwena %1$d, %2$d coc ma odong</string>
     <string name="settings_import_title">kelo lok ma ki waco i lobo mukene</string>
     <string name="settings_import_summary">Dwok kwena ki i JSON ma ki cwalo woko onyo SMS ma ki gwoko ki dwoko cen</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Tem odoco me yabo gin ma ki lwongo ni biometric</string>
     <string name="mms_vcard_label">Rwate</string>
     <string name="mms_vcard_open_failed">Pe atwero yabo lok</string>
+    <string name="chat_add_action">Med</string>
+    <string name="chat_add_section_attach">Keto</string>
+    <string name="chat_add_section_message">Kwena</string>
+    <string name="chat_mms_counter">MMS · %1$s me %2$s</string>
+    <string name="chat_sim_badge_a11y">Cwal ki: %1$s</string>
+    <string name="chat_subject_hide">Kano lok ni</string>
+    <string name="chat_subject_chip">Wi lok: %1$s</string>
+    <string name="chat_attach_remove_named">Kwanyo %1$s</string>
+    <string name="scheduled_cancel_at">Juku kwena ma ki keto pi %1$s</string>
+    <string name="chat_record_action">Mako lok ma ki loko ki dwan</string>
+    <string name="chat_recording_failed">Pe kitwero mako kwena ma ki waco ni</string>
+    <string name="chat_voice_chip">Lok ki dwan · %1$s</string>
+    <string name="chat_attach_loading">Medo...</string>
+    <string name="scheduled_canceled">kwena ma ki keto ni ki jwayo</string>
 </resources>

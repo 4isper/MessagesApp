@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">يېڭى ئۇچۇر</string>
     <string name="shortcut_archive">ئارخىپ</string>
     <string name="shortcut_chat_long">%1$s بىلەن پاراڭلىشىڭ</string>
-    <string name="chat_sms_counter">قىسقا ئۇچۇر%1$d ·%2$d</string>
-    <string name="chat_sms_counter_unicode">يۇنىكود%1$d ·%2$d</string>
+    <string name="chat_sms_counter">قىسقا ئۇچۇر%1$d ·%2$d قالدى</string>
+    <string name="chat_sms_counter_unicode">يۇنىكود%1$d ·%2$d قالدى</string>
     <string name="chat_sms_counter_a11y">ئۇچۇر قىسمى%1$d ،%2$d ھەرپلەر قالدى</string>
     <string name="settings_import_title">سۆھبەتنى ئەكىرىڭ</string>
     <string name="settings_import_summary">JSON ئېكسپورتى ياكى قىسقا ئۇچۇر زاپاسلاش ۋە ئەسلىگە كەلتۈرۈش ھۆججىتىدىن كەلگەن ئۇچۇرلارنى ئەسلىگە كەلتۈرۈڭ</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">بىئولوگىيەلىك قۇلۇپنى قايتا سىناڭ</string>
     <string name="mms_vcard_label">ئالاقىلىشىڭ</string>
     <string name="mms_vcard_open_failed">ئالاقىنى ئاچالمىدى</string>
+    <string name="chat_add_action">قوش</string>
+    <string name="chat_add_section_attach">Attach</string>
+    <string name="chat_add_section_message">ئۇچۇر</string>
+    <string name="chat_mms_counter">MMS ·%1$s نىڭ%2$s</string>
+    <string name="chat_sim_badge_a11y">ئەۋەتىش:%1$s</string>
+    <string name="chat_subject_hide">تېمىنى يوشۇرۇش</string>
+    <string name="chat_subject_chip">تېما:%1$s</string>
+    <string name="chat_attach_remove_named">%1$s نى چىقىرىۋېتىڭ</string>
+    <string name="scheduled_cancel_at">%1$s ئۈچۈن پىلانلانغان ئۇچۇرنى ئەمەلدىن قالدۇرۇڭ</string>
+    <string name="chat_record_action">ئاۋازلىق ئۇچۇرنى خاتىرىلەڭ</string>
+    <string name="chat_recording_failed">ئاۋازلىق ئۇچۇرنى خاتىرىلىيەلمىدى</string>
+    <string name="chat_voice_chip">ئاۋازلىق ئۇچۇر ·%1$s</string>
+    <string name="chat_attach_loading">قوشۇش…</string>
+    <string name="scheduled_canceled">پىلانلانغان ئۇچۇر ئەمەلدىن قالدۇرۇلدى</string>
 </resources>

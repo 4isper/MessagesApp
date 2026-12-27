@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Янъы хабер .</string>
     <string name="shortcut_archive">Архив</string>
     <string name="shortcut_chat_long">%1$s иле лакъырды этинъиз</string>
-    <string name="chat_sms_counter">СМС %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Юникод %1$d · %2$d</string>
+    <string name="chat_sms_counter">СМС %1$d · %2$d къалды</string>
+    <string name="chat_sms_counter_unicode">Юникод %1$d · %2$d къалды</string>
     <string name="chat_sms_counter_a11y">Хабернинъ къысмы %1$d, %2$d ишаретлер къалды</string>
     <string name="settings_import_title">Субетлерни импорт этмек .</string>
     <string name="settings_import_summary">JSON экспортындан я да SMS Backup &amp; Restore файлындан хаберлерни къайтарынъыз .</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Биометрик къулфны ачмакъны янъыдан бакъынъыз .</string>
     <string name="mms_vcard_label">Багъ</string>
     <string name="mms_vcard_open_failed">Контактны ачып оламады</string>
+    <string name="chat_add_action">Къошмакъ</string>
+    <string name="chat_add_section_attach">Къошмакъ</string>
+    <string name="chat_add_section_message">Беянат</string>
+    <string name="chat_mms_counter">ММС · %1$s %2$s ден</string>
+    <string name="chat_sim_badge_a11y">Ёлланмакъ ичюн: %1$s</string>
+    <string name="chat_subject_hide">Мевзуны гизлемек .</string>
+    <string name="chat_subject_chip">Мевзу: %1$s</string>
+    <string name="chat_attach_remove_named">%1$s чыкъармакъ .</string>
+    <string name="scheduled_cancel_at">%1$s ичюн планлы хаберни лягъу этинъиз</string>
+    <string name="chat_record_action">Сесли хаберни язып алынъыз .</string>
+    <string name="chat_recording_failed">Сес хаберини язып оламады .</string>
+    <string name="chat_voice_chip">Сесли хабер · %1$s</string>
+    <string name="chat_attach_loading">Къошув...</string>
+    <string name="scheduled_canceled">Планлаштырылгъан хабер лягъу этильди</string>
 </resources>

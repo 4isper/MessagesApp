@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Nouvo mesaj</string>
     <string name="shortcut_archive">Achiv</string>
     <string name="shortcut_chat_long">Chat ak %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unikod %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d rete</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d kite</string>
     <string name="chat_sms_counter_a11y">Pati mesaj %1$d, %2$d karaktè ki rete</string>
     <string name="settings_import_title">Enpòte konvèsasyon</string>
     <string name="settings_import_summary">Retabli mesaj ki soti nan yon ekspòtasyon JSON oswa yon dosye SMS Backup &amp; Restore</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Reesye debloke byometrik</string>
     <string name="mms_vcard_label">Kontakte</string>
     <string name="mms_vcard_open_failed">Pa t \'kapab louvri kontak</string>
+    <string name="chat_add_action">Ajoute</string>
+    <string name="chat_add_section_attach">Tache</string>
+    <string name="chat_add_section_message">Mesaj</string>
+    <string name="chat_mms_counter">MMS · %1$s sou %2$s</string>
+    <string name="chat_sim_badge_a11y">Voye soti nan: %1$s</string>
+    <string name="chat_subject_hide">Kache sijè</string>
+    <string name="chat_subject_chip">Sijè: %1$s</string>
+    <string name="chat_attach_remove_named">Retire %1$s</string>
+    <string name="scheduled_cancel_at">Anile mesaj pwograme pou %1$s</string>
+    <string name="chat_record_action">Ekri mesaj vwa</string>
+    <string name="chat_recording_failed">Pa t \'kapab anrejistre mesaj vwa a</string>
+    <string name="chat_voice_chip">Mesaj vwa · %1$s</string>
+    <string name="chat_attach_loading">Ajoute...</string>
+    <string name="scheduled_canceled">Mesaj pwograme anile</string>
 </resources>

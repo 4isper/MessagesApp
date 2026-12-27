@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Yañı haber</string>
     <string name="shortcut_archive">Arhiv</string>
     <string name="shortcut_chat_long">%1$s ile qonuşıñız</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Yunikod %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d qaldı</string>
+    <string name="chat_sms_counter_unicode">Yunikod %1$d · %2$d qaldı</string>
     <string name="chat_sms_counter_a11y">Haberniñ qısmı %1$d, %2$d işaret qaldı</string>
     <string name="settings_import_title">Subetlerni import etmek</string>
     <string name="settings_import_summary">JSON eksportından ya da SMS Backup &amp; Restore faylından haberlerni qaytarıñız</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Biometrik qulfnı açmaqnı yañıdan baqıñız</string>
     <string name="mms_vcard_label">Bağ</string>
     <string name="mms_vcard_open_failed">Kontaktnı açıp olamadı</string>
+    <string name="chat_add_action">Qoşmaq</string>
+    <string name="chat_add_section_attach">Qoşmaq</string>
+    <string name="chat_add_section_message">Beyanat</string>
+    <string name="chat_mms_counter">MMS · %1$s %2$s dan</string>
+    <string name="chat_sim_badge_a11y">Yollamaq içün: %1$s</string>
+    <string name="chat_subject_hide">Mevzunı gizlemek</string>
+    <string name="chat_subject_chip">Mevzu: %1$s</string>
+    <string name="chat_attach_remove_named">%1$s çıqarıñız</string>
+    <string name="scheduled_cancel_at">%1$s içün planlı haberni lâğu etiñiz</string>
+    <string name="chat_record_action">Sesli haberni yazıp alıñız</string>
+    <string name="chat_recording_failed">Sesli haberni yazıp olamadılar</string>
+    <string name="chat_voice_chip">Sesli haber · %1$s</string>
+    <string name="chat_attach_loading">Qoşmaq...</string>
+    <string name="scheduled_canceled">Planlaştırılğan haber lâğu etildi</string>
 </resources>

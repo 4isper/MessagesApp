@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Адырраҭара ҿыц</string>
     <string name="shortcut_archive">Архив</string>
     <string name="shortcut_chat_long">Ацәажәара %1$s</string>
-    <string name="chat_sms_counter">СМС %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Уникод %1$d · %2$d</string>
+    <string name="chat_sms_counter">СМС %1$d · %2$d аанхеит</string>
+    <string name="chat_sms_counter_unicode">Юникод %1$d · %2$d аанхеит</string>
     <string name="chat_sms_counter_a11y">Ацҳара ахәҭа %1$d, %2$d иаанхаз асимволқәа</string>
     <string name="settings_import_title">Аимпорт аиҿцәажәарақәа</string>
     <string name="settings_import_summary">JSON аекспорт аҟынтәи адырраҭарақәа реиҭашьақәыргылара мамзаргьы SMS Аҵәахра &amp; Афаил аиҭашьақәыргылара</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Абиометриатә аартра даҽазнык иԥышәшәа</string>
     <string name="mms_vcard_label">Аконтакт</string>
     <string name="mms_vcard_open_failed">Аконтакт аартра ауам</string>
+    <string name="chat_add_action">Ацҵара</string>
+    <string name="chat_add_section_attach">Аидҳәалара</string>
+    <string name="chat_add_section_message">Ацҳамҭа</string>
+    <string name="chat_mms_counter">ММС · %1$s %2$s рҟынтә</string>
+    <string name="chat_sim_badge_a11y">Ишьҭтәуп: %1$s</string>
+    <string name="chat_subject_hide">Атема ҵәахтәуп</string>
+    <string name="chat_subject_chip">Атема: %1$s</string>
+    <string name="chat_attach_remove_named">Ианыхтәуп %1$s</string>
+    <string name="scheduled_cancel_at">Иаԥыхтәуп иазԥхьагәаҭоу адырраҭара %1$s азы</string>
+    <string name="chat_record_action">Абжьытә дырраҭара анҵара</string>
+    <string name="chat_recording_failed">Абжьытә дырраҭара анҵара ауам</string>
+    <string name="chat_voice_chip">Абжьытә дырраҭара · %1$s</string>
+    <string name="chat_attach_loading">Ацҵара...</string>
+    <string name="scheduled_canceled">Иазԥхьагәаҭоу адырраҭара аԥыхуп</string>
 </resources>

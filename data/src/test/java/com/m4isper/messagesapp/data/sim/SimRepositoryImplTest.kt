@@ -6,6 +6,7 @@ import android.telephony.SubscriptionManager
 import com.m4isper.messagesapp.domain.model.SimInfo
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
@@ -77,4 +78,12 @@ class SimRepositoryImplTest {
         .setDisplayName(displayName)
         .setCarrierName(carrierName)
         .buildSubscriptionInfo()
+
+    @Test
+    fun `system default sim without permission is null`() =
+        runBlocking {
+            shadowOf(application).denyPermissions(Manifest.permission.READ_PHONE_STATE)
+
+            assertNull(repository.defaultSmsSimId())
+        }
 }

@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Նոր հաղորդագրություն</string>
     <string name="shortcut_archive">Արխիվ</string>
     <string name="shortcut_chat_long">Զրուցեք %1$s-ի հետ</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Յունիկոդ %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · Մնացել է %2$d</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · Մնացել է %2$d</string>
     <string name="chat_sms_counter_a11y">Հաղորդագրության մասը %1$d, մնացել է %2$d նիշ</string>
     <string name="settings_import_title">Ներմուծեք խոսակցություններ</string>
     <string name="settings_import_summary">Վերականգնել հաղորդագրությունները JSON արտահանումից կամ SMS Backup &amp; Restore ֆայլից</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Կրկին փորձեք կենսաչափական ապակողպումը</string>
     <string name="mms_vcard_label">Կապ</string>
     <string name="mms_vcard_open_failed">Չհաջողվեց բացել կոնտակտը</string>
+    <string name="chat_add_action">Ավելացնել</string>
+    <string name="chat_add_section_attach">Կցել</string>
+    <string name="chat_add_section_message">Հաղորդագրություն</string>
+    <string name="chat_mms_counter">MMS · %1$s %2$s-ից</string>
+    <string name="chat_sim_badge_a11y">Ուղարկել՝ %1$s-ից</string>
+    <string name="chat_subject_hide">Թաքցնել թեման</string>
+    <string name="chat_subject_chip">Թեմա՝ %1$s</string>
+    <string name="chat_attach_remove_named">Հեռացնել %1$s-ը</string>
+    <string name="scheduled_cancel_at">Չեղարկել ծրագրված հաղորդագրությունը %1$s-ի համար</string>
+    <string name="chat_record_action">Ձայնագրեք ձայնային հաղորդագրություն</string>
+    <string name="chat_recording_failed">Չհաջողվեց ձայնագրել ձայնային հաղորդագրությունը</string>
+    <string name="chat_voice_chip">Ձայնային հաղորդագրություն · %1$s</string>
+    <string name="chat_attach_loading">Ավելացվում է…</string>
+    <string name="scheduled_canceled">Պլանավորված հաղորդագրությունը չեղարկվել է</string>
 </resources>

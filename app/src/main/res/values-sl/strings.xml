@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Novo sporočilo</string>
     <string name="shortcut_archive">Arhiv</string>
     <string name="shortcut_chat_long">Klepetajte z %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · Še %2$d</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d še</string>
     <string name="chat_sms_counter_a11y">Del sporočila %1$d, še %2$d znakov</string>
     <string name="settings_import_title">Uvoz pogovorov</string>
     <string name="settings_import_summary">Obnovite sporočila iz izvoza JSON ali datoteke varnostnega kopiranja in obnovitve SMS</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Znova poskusite z biometričnim odklepanjem</string>
     <string name="mms_vcard_label">Kontakt</string>
     <string name="mms_vcard_open_failed">Stika ni bilo mogoče odpreti</string>
+    <string name="chat_add_action">Dodaj</string>
+    <string name="chat_add_section_attach">Priložite</string>
+    <string name="chat_add_section_message">Sporočilo</string>
+    <string name="chat_mms_counter">MMS · %1$s od %2$s</string>
+    <string name="chat_sim_badge_a11y">Pošlji iz: %1$s</string>
+    <string name="chat_subject_hide">Skrij zadevo</string>
+    <string name="chat_subject_chip">Zadeva: %1$s</string>
+    <string name="chat_attach_remove_named">Odstrani %1$s</string>
+    <string name="scheduled_cancel_at">Prekliči načrtovano sporočilo za %1$s</string>
+    <string name="chat_record_action">Posnemi glasovno sporočilo</string>
+    <string name="chat_recording_failed">Glasovnega sporočila ni bilo mogoče posneti</string>
+    <string name="chat_voice_chip">Glasovno sporočilo · %1$s</string>
+    <string name="chat_attach_loading">Dodajanje ...</string>
+    <string name="scheduled_canceled">Načrtovano sporočilo je preklicano</string>
 </resources>

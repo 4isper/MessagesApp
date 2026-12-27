@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Fekau fo\'ou</string>
     <string name="shortcut_archive">Feitu\'u tauhi lēkooti fakahisitolia</string>
     <string name="shortcut_chat_long">Talanoa mo e %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unikouti %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d toenga</string>
+    <string name="chat_sms_counter_unicode">ʻIunikouti %1$d · %2$d ʻoku toe</string>
     <string name="chat_sms_counter_a11y">Konga \'o e fekau %1$d, %2$d \'oku toe \'a e ngaahi mata\'itohi</string>
     <string name="settings_import_title">Fakahū mai e ngaahi fetalanoaʻaki</string>
     <string name="settings_import_summary">Fakafoki \'a e ngaahi fekau mei ha JSON export pe ko ha SMS Backup &amp; Fakafoki \'a e faile .</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Toe feinga ke fakaava \'a e paiometric</string>
     <string name="mms_vcard_label">Fetu\'utaki</string>
     <string name="mms_vcard_open_failed">\'Ikai lava ke fakaava \'a e fetu\'utaki</string>
+    <string name="chat_add_action">Tānaki</string>
+    <string name="chat_add_section_attach">Pipiki</string>
+    <string name="chat_add_section_message">Fekau</string>
+    <string name="chat_mms_counter">MMS · %1$s \'o e %2$s</string>
+    <string name="chat_sim_badge_a11y">Fekau\'i mei he: %1$s</string>
+    <string name="chat_subject_hide">Fufū e kaveingá</string>
+    <string name="chat_subject_chip">Kaveinga: %1$s</string>
+    <string name="chat_attach_remove_named">To\'o \'a e %1$s</string>
+    <string name="scheduled_cancel_at">Kaniseli \'a e fekau kuo fakataimitēpile\'i ki he %1$s</string>
+    <string name="chat_record_action">Lekooti ʻa e pōpoaki leʻó</string>
+    <string name="chat_recording_failed">Naʻe ʻikai lava ke lekooti ʻa e pōpoaki leʻó</string>
+    <string name="chat_voice_chip">Fekau le\'o · %1$s</string>
+    <string name="chat_attach_loading">Tānaki atu...</string>
+    <string name="scheduled_canceled">Kuo kaniseli ʻa e pōpoaki kuo fakataimitēpileʻí</string>
 </resources>

@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Nyu mɛsej</string>
     <string name="shortcut_archive">Kip fayl</string>
     <string name="shortcut_chat_long">Chat wit %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Yunikɔd %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d lɛf</string>
+    <string name="chat_sms_counter_unicode">Yunikɔd %1$d · %2$d lɛf</string>
     <string name="chat_sms_counter_a11y">Mesej pat %1$d, %2$d karakta dɛn we lɛf</string>
     <string name="settings_import_title">Impɔt tɔk-tɔk dɛn</string>
     <string name="settings_import_summary">Ristɔr mɛsej dɛn frɔm wan JSON ɛkspɔt ɔ wan SMS Backup &amp; Restore fayl</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Tray bak fɔ ɔplɔk bayometrik</string>
     <string name="mms_vcard_label">Kɔl</string>
     <string name="mms_vcard_open_failed">I nɔ bin ebul fɔ opin kɔntakt</string>
+    <string name="chat_add_action">Ad</string>
+    <string name="chat_add_section_attach">Kam nia</string>
+    <string name="chat_add_section_message">Mesɛj</string>
+    <string name="chat_mms_counter">MMS · %1$s ɔf %2$s</string>
+    <string name="chat_sim_badge_a11y">Send frɔm: %1$s</string>
+    <string name="chat_subject_hide">Ayd sɔbjɛkt</string>
+    <string name="chat_subject_chip">Sɔbjɛkt: %1$s</string>
+    <string name="chat_attach_remove_named">Rimov %1$s</string>
+    <string name="scheduled_cancel_at">Kansel mɛsej we dɛn dɔn sɛtul fɔ %1$s</string>
+    <string name="chat_record_action">Rikɔd vɔys mɛsej</string>
+    <string name="chat_recording_failed">I nɔ bin ebul fɔ rikodɔ di vɔys mɛsej</string>
+    <string name="chat_voice_chip">Voys mɛsej · %1$s</string>
+    <string name="chat_attach_loading">We yu de ad...</string>
+    <string name="scheduled_canceled">Di mɛsej we dɛn dɔn sɛtul dɔn kansel</string>
 </resources>

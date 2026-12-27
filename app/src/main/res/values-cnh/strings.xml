@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Cakuat thar</string>
     <string name="shortcut_archive">Catialmi chiahnak</string>
     <string name="shortcut_chat_long">%1$s he bia i ruah</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d a tang</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d left</string>
     <string name="chat_sms_counter_a11y">Cakuat tthen %1$d, %2$d cafang a tang rih</string>
     <string name="settings_import_title">Biaruahnak luhter</string>
     <string name="settings_import_summary">JSON chuahmi asiloah SMS Backup &amp; Restore file chungin cakuat pawl kha lak ṭhan</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Biometric on kha i zuam ṭhan</string>
     <string name="mms_vcard_label">Pehtlaihnak</string>
     <string name="mms_vcard_open_failed">Pehtlaihnak on khawh a si lo</string>
+    <string name="chat_add_action">Bet chap</string>
+    <string name="chat_add_section_attach">Thilchih</string>
+    <string name="chat_add_section_message">Cakuat</string>
+    <string name="chat_mms_counter">MMS · %1$s of %2$s</string>
+    <string name="chat_sim_badge_a11y">%1$s in kuat</string>
+    <string name="chat_subject_hide">A konglam thuh</string>
+    <string name="chat_subject_chip">A tlangpi: %1$s</string>
+    <string name="chat_attach_remove_named">%1$s kha hloh</string>
+    <string name="scheduled_cancel_at">%1$s caah timhtuahnak thawngthanhnak kha ngol</string>
+    <string name="chat_record_action">Aw thawngthanhnak kha khumh</string>
+    <string name="chat_recording_failed">Aw thawngthanhnak cu kan khumh kho lo</string>
+    <string name="chat_voice_chip">Aw thawngthanhnak · %1$s</string>
+    <string name="chat_attach_loading">Chap...</string>
+    <string name="scheduled_canceled">Caan khiahmi thawngthanhnak cu hrawh a si</string>
 </resources>

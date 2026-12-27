@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">އާ މެސެޖެއް</string>
     <string name="shortcut_archive">އާކައިވް</string>
     <string name="shortcut_chat_long">%1$s އާއި ޗެޓް ކުރާށެވެ</string>
-    <string name="chat_sms_counter">އެސްއެމްއެސް %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">ޔުނިކޯޑް %1$d · %2$d</string>
+    <string name="chat_sms_counter">އެސްއެމްއެސް %1$d · %2$d ބާކީ</string>
+    <string name="chat_sms_counter_unicode">ޔުނިކޯޑް %1$d · %2$d ބާކީ އޮތީ</string>
     <string name="chat_sms_counter_a11y">މެސެޖް ބައި %1$d، %2$d އަކުރުތައް ބާކީ ހުރެއެވެ</string>
     <string name="settings_import_title">ވާހަކަތައް އިމްޕޯޓްކުރުން</string>
     <string name="settings_import_summary">ޖޭއެސްއޯއެން އެކްސްޕޯޓެއް ނުވަތަ އެސްއެމްއެސް ބެކަޕް އެންޑް ރިސްޓޯރ ފައިލަކުން މެސެޖުތައް ރިސްޓޯރ ކުރުން</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">ބަޔޮމެޓްރިކް އަންލޮކް އަލުން މަސައްކަތް ކުރާށެވެ</string>
     <string name="mms_vcard_label">ކޮންޓެކްޓް</string>
     <string name="mms_vcard_open_failed">ކޮންޓެކްޓް ހުޅުވޭ ގޮތެއް ނުވިއެވެ</string>
+    <string name="chat_add_action">އެއްކުރުން</string>
+    <string name="chat_add_section_attach">އެކުލެވުން</string>
+    <string name="chat_add_section_message">މެސެޖް</string>
+    <string name="chat_mms_counter">އެމްއެމްއެސް · %2$s ގެ %1$s</string>
+    <string name="chat_sim_badge_a11y">ފޮނުވާނީ: %1$s އިންނެވެ</string>
+    <string name="chat_subject_hide">މައުޟޫޢު ފޮރުވާށެވެ</string>
+    <string name="chat_subject_chip">މައުޟޫޢު: %1$s</string>
+    <string name="chat_attach_remove_named">%1$s ނައްތާލާށެވެ</string>
+    <string name="scheduled_cancel_at">%1$s އަށް ޝެޑިއުލް ކުރެވިފައިވާ މެސެޖު ކެންސަލް ކުރުން</string>
+    <string name="chat_record_action">އަޑު މެސެޖު ރެކޯޑް ކުރާށެވެ</string>
+    <string name="chat_recording_failed">ވޮއިސް މެސެޖް ރެކޯޑް ނުކުރެވުނެވެ</string>
+    <string name="chat_voice_chip">އަޑު މެސެޖު · %1$s</string>
+    <string name="chat_attach_loading">އިތުރަށް...</string>
+    <string name="scheduled_canceled">ޝެޑިއުލް ކޮށްފައިވާ މެސެޖު ކެންސަލް ކޮށްފި އެވެ</string>
 </resources>

@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Obubaka obupya</string>
     <string name="shortcut_archive">Okutereka</string>
     <string name="shortcut_chat_long">Chat ne %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Yunikoodi %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d esigadde</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d esigadde</string>
     <string name="chat_sms_counter_a11y">Ekitundu ky\'obubaka %1$d, %2$d ennukuta ezisigadde</string>
     <string name="settings_import_title">Yingiza emboozi</string>
     <string name="settings_import_summary">Okuzza obubaka okuva mu JSON export oba fayiro ya SMS Backup &amp; Restore</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Ddamu gezaako okusumulula biometric</string>
     <string name="mms_vcard_label">Okutuukirira</string>
     <string name="mms_vcard_open_failed">Teyasobodde kuggulawo contact</string>
+    <string name="chat_add_action">Okwongerako</string>
+    <string name="chat_add_section_attach">Okusibako</string>
+    <string name="chat_add_section_message">Obubaka</string>
+    <string name="chat_mms_counter">MMS · %1$s eza %2$s</string>
+    <string name="chat_sim_badge_a11y">Sindika okuva ku: %1$s</string>
+    <string name="chat_subject_hide">Kweka ensonga</string>
+    <string name="chat_subject_chip">Omulamwa: %1$s</string>
+    <string name="chat_attach_remove_named">Ggyawo %1$s</string>
+    <string name="scheduled_cancel_at">Sazaamu obubaka obutegekeddwa ku %1$s</string>
+    <string name="chat_record_action">Wandiika obubaka bw’eddoboozi</string>
+    <string name="chat_recording_failed">Teyasobodde kukwata bubaka bwa ddoboozi</string>
+    <string name="chat_voice_chip">Obubaka bw\'eddoboozi · %1$s</string>
+    <string name="chat_attach_loading">Okwongerako...</string>
+    <string name="scheduled_canceled">Obubaka obutegekeddwa busaziddwamu</string>
 </resources>

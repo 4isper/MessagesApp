@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">ახალი შეტყობინება</string>
     <string name="shortcut_archive">არქივი</string>
     <string name="shortcut_chat_long">ჩატი %1$s-თან</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">უნიკოდ %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · დარჩა %2$d</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · დარჩა %2$d</string>
     <string name="chat_sms_counter_a11y">შეტყობინების ნაწილი %1$d, დარჩენილია %2$d სიმბოლო</string>
     <string name="settings_import_title">საუბრების იმპორტი</string>
     <string name="settings_import_summary">აღადგინეთ შეტყობინებები JSON ექსპორტიდან ან SMS სარეზერვო და აღდგენის ფაილიდან</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">ხელახლა სცადეთ ბიომეტრიული განბლოკვა</string>
     <string name="mms_vcard_label">კონტაქტი</string>
     <string name="mms_vcard_open_failed">კონტაქტის გახსნა ვერ მოხერხდა</string>
+    <string name="chat_add_action">დამატება</string>
+    <string name="chat_add_section_attach">მიამაგრეთ</string>
+    <string name="chat_add_section_message">შეტყობინება</string>
+    <string name="chat_mms_counter">MMS · %1$s %2$s-დან</string>
+    <string name="chat_sim_badge_a11y">გაგზავნა: %1$s-დან</string>
+    <string name="chat_subject_hide">თემის დამალვა</string>
+    <string name="chat_subject_chip">თემა: %1$s</string>
+    <string name="chat_attach_remove_named">%1$s წაშლა</string>
+    <string name="scheduled_cancel_at">გააუქმეთ დაგეგმილი შეტყობინება %1$s-ისთვის</string>
+    <string name="chat_record_action">ჩაწერეთ ხმოვანი შეტყობინება</string>
+    <string name="chat_recording_failed">ხმოვანი შეტყობინების ჩაწერა ვერ მოხერხდა</string>
+    <string name="chat_voice_chip">ხმოვანი შეტყობინება · %1$s</string>
+    <string name="chat_attach_loading">ემატება…</string>
+    <string name="scheduled_canceled">დაგეგმილი შეტყობინება გაუქმდა</string>
 </resources>

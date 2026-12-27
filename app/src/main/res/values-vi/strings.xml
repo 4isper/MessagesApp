@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Tin nhắn mới</string>
     <string name="shortcut_archive">Lưu trữ</string>
     <string name="shortcut_chat_long">Trò chuyện với %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · Còn lại %2$d</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · Còn lại %2$d</string>
     <string name="chat_sms_counter_a11y">Phần tin nhắn %1$d, còn lại %2$d ký tự</string>
     <string name="settings_import_title">Nhập cuộc hội thoại</string>
     <string name="settings_import_summary">Khôi phục tin nhắn từ tệp xuất JSON hoặc tệp Sao lưu &amp; Khôi phục SMS</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Thử lại mở khóa sinh trắc học</string>
     <string name="mms_vcard_label">Liên hệ</string>
     <string name="mms_vcard_open_failed">Không thể mở liên hệ</string>
+    <string name="chat_add_action">Thêm vào</string>
+    <string name="chat_add_section_attach">Gắn</string>
+    <string name="chat_add_section_message">Tin nhắn</string>
+    <string name="chat_mms_counter">MMS · %1$s trong số %2$s</string>
+    <string name="chat_sim_badge_a11y">Gửi từ: %1$s</string>
+    <string name="chat_subject_hide">Ẩn chủ đề</string>
+    <string name="chat_subject_chip">Chủ đề: %1$s</string>
+    <string name="chat_attach_remove_named">Xóa %1$s</string>
+    <string name="scheduled_cancel_at">Hủy tin nhắn đã lên lịch cho %1$s</string>
+    <string name="chat_record_action">Ghi tin nhắn thoại</string>
+    <string name="chat_recording_failed">Không thể ghi âm tin nhắn thoại</string>
+    <string name="chat_voice_chip">Tin nhắn thoại · %1$s</string>
+    <string name="chat_attach_loading">Đang thêm…</string>
+    <string name="scheduled_canceled">Đã hủy tin nhắn theo lịch trình</string>
 </resources>

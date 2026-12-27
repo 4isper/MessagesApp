@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Nova mesaĝo</string>
     <string name="shortcut_archive">Arkivo</string>
     <string name="shortcut_chat_long">Babilu kun %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unikodo %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d restas</string>
+    <string name="chat_sms_counter_unicode">Unikodo %1$d · %2$d restas</string>
     <string name="chat_sms_counter_a11y">Mesaĝa parto %1$d, %2$d signoj restas</string>
     <string name="settings_import_title">Importi konversaciojn</string>
     <string name="settings_import_summary">Restarigu mesaĝojn de JSON-eksporto aŭ SMS-Sekurkopio kaj Restarigi dosieron</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Reprovi biometrian malŝlosi</string>
     <string name="mms_vcard_label">Kontaktu</string>
     <string name="mms_vcard_open_failed">Ne eblis malfermi kontakton</string>
+    <string name="chat_add_action">Aldoni</string>
+    <string name="chat_add_section_attach">Alligi</string>
+    <string name="chat_add_section_message">Mesaĝo</string>
+    <string name="chat_mms_counter">MMS · %1$s el %2$s</string>
+    <string name="chat_sim_badge_a11y">Sendu de: %1$s</string>
+    <string name="chat_subject_hide">Kaŝi temon</string>
+    <string name="chat_subject_chip">Temo: %1$s</string>
+    <string name="chat_attach_remove_named">Forigi %1$s</string>
+    <string name="scheduled_cancel_at">Nuligi planitan mesaĝon por %1$s</string>
+    <string name="chat_record_action">Registri voĉmesaĝon</string>
+    <string name="chat_recording_failed">Ne eblis registri la voĉmesaĝon</string>
+    <string name="chat_voice_chip">Voĉa mesaĝo · %1$s</string>
+    <string name="chat_attach_loading">Aldonante…</string>
+    <string name="scheduled_canceled">Planita mesaĝo nuligita</string>
 </resources>

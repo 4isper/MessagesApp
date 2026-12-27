@@ -20,6 +20,7 @@ import com.m4isper.messagesapp.domain.model.ScheduledMessage
 import com.m4isper.messagesapp.domain.model.SendFailureReason
 import com.m4isper.messagesapp.domain.model.SendMessageResult
 import com.m4isper.messagesapp.domain.model.SimInfo
+import com.m4isper.messagesapp.domain.sim.resolveDefaultSim
 import com.m4isper.messagesapp.domain.sim.resolveEffectiveSim
 import com.m4isper.messagesapp.domain.sim.resolveSimChoice
 import com.m4isper.messagesapp.domain.usecase.AddScheduledMessageUseCase
@@ -32,6 +33,7 @@ import com.m4isper.messagesapp.domain.usecase.LoadDraftUseCase
 import com.m4isper.messagesapp.domain.usecase.LoadMmsAttachmentUseCase
 import com.m4isper.messagesapp.domain.usecase.LoadSimChoiceUseCase
 import com.m4isper.messagesapp.domain.usecase.LoadSimsUseCase
+import com.m4isper.messagesapp.domain.usecase.LoadSystemDefaultSimUseCase
 import com.m4isper.messagesapp.domain.usecase.MarkConversationReadUseCase
 import com.m4isper.messagesapp.domain.usecase.MarkConversationUnreadUseCase
 import com.m4isper.messagesapp.domain.usecase.ObserveConversationFlagsUseCase
@@ -199,6 +201,8 @@ private class ChatDraftScheduler(
     }
 
     fun cancel(id: String) = scheduledDrafts.cancel(id)
+
+    fun restore(message: ScheduledMessage) = scheduledDrafts.restore(message)
 }
 
 /** Пометка адреса открытого чата как спама. */
@@ -592,6 +596,7 @@ class ChatViewModel(
     private val clearDraft: ClearDraftUseCase,
     scheduledAttachmentFiles: ScheduledAttachmentFiles,
     private val loadSims: LoadSimsUseCase,
+    private val loadSystemDefaultSim: LoadSystemDefaultSimUseCase,
     private val loadSimChoice: LoadSimChoiceUseCase,
     private val saveSimChoice: SaveSimChoiceUseCase,
     observeSettings: ObserveSettingsUseCase,
@@ -628,6 +633,7 @@ class ChatViewModel(
     private val event = MutableStateFlow<ChatEvent?>(null)
     private val refreshTrigger = MutableStateFlow(0)
     private val sims = MutableStateFlow<List<SimInfo>>(emptyList())
+    private val systemDefaultSimId = MutableStateFlow<Int?>(null)
     private val chosenSimId = MutableStateFlow<Int?>(null)
     private val forwardTargets = MutableStateFlow<List<ConversationSummary>>(emptyList())
     private val templates = MutableStateFlow<List<MessageTemplate>>(emptyList())
@@ -782,15 +788,16 @@ class ChatViewModel(
             combine(
                 conversationState,
                 combine(starred.keys, pinned.keys) { starredKeys, pinnedKeys -> starredKeys to pinnedKeys },
-                sims,
+                combine(sims, systemDefaultSimId) { available, systemDefault -> available to systemDefault },
                 chosenSimId,
                 settings,
-            ) { state, markers, availableSims, chosen, prefs ->
+            ) { state, markers, simsPair, chosen, prefs ->
+                val availableSims = simsPair.first
                 state.copy(
                     sims = availableSims,
                     selectedSimId = resolveEffectiveSim(chosen, prefs.defaultSimId, availableSims),
                     chosenSimId = resolveSimChoice(chosen, availableSims),
-                    defaultSimId = resolveSimChoice(prefs.defaultSimId, availableSims),
+                    defaultSimId = resolveDefaultSim(prefs.defaultSimId, simsPair.second, availableSims),
                     chatTextSize = prefs.chatTextSize,
                     starredKeys = markers.first,
                     pinnedKeys = markers.second,
@@ -874,9 +881,11 @@ class ChatViewModel(
         }
         viewModelScope.launch {
             val available = loadSims()
+            val systemDefault = loadSystemDefaultSim()
             val stored = loadSimChoice(simKey(next.threadId, next.address))
             if (target.value == next) {
                 sims.value = available
+                systemDefaultSimId.value = systemDefault
                 chosenSimId.value = stored
             }
         }
@@ -962,6 +971,23 @@ class ChatViewModel(
         val opened = target.value
         viewModelScope.launch {
             val rejected = composerDraft.loadAttachments(uris) { target.value == opened }
+            if (rejected != null) event.value = ChatEvent.AttachmentRejected(rejected)
+        }
+    }
+
+    /** Добавляет голосовую заметку, сохраняя её длительность для подписи чипа. */
+    fun addVoiceAttachment(
+        uri: String,
+        durationSeconds: Int,
+    ) {
+        if (composerDraft.isAttaching.value) return
+        val opened = target.value
+        viewModelScope.launch {
+            val rejected =
+                composerDraft.loadAttachments(
+                    listOf(uri),
+                    durationSeconds = durationSeconds,
+                ) { target.value == opened }
             if (rejected != null) event.value = ChatEvent.AttachmentRejected(rejected)
         }
     }
@@ -1146,6 +1172,9 @@ class ChatViewModel(
     ) = draftScheduler.scheduleAt(sendAtMillis, repeat, repeatDays)
 
     fun cancelScheduled(id: String) = draftScheduler.cancel(id)
+
+    /** Возвращает отменённое отложенное сообщение (действие Undo в снекбаре). */
+    fun restoreScheduled(message: ScheduledMessage) = draftScheduler.restore(message)
 
     /** «Отметить непрочитанным» из меню чата: возвращает ветку непрочитанной и уводит в список. */
     fun markUnreadAndClose(onDone: () -> Unit) {

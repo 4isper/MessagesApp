@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Nieuw bericht</string>
     <string name="shortcut_archive">Archief</string>
     <string name="shortcut_chat_long">Chat met %1$s</string>
-    <string name="chat_sms_counter">SMS-bericht %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · Nog %2$d over</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d resterend</string>
     <string name="chat_sms_counter_a11y">Berichtgedeelte %1$d, %2$d tekens resterend</string>
     <string name="settings_import_title">Gesprekken importeren</string>
     <string name="settings_import_summary">Herstel berichten vanuit een JSON-export of een SMS Backup &amp; Restore-bestand</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Probeer biometrische ontgrendeling opnieuw</string>
     <string name="mms_vcard_label">Contact</string>
     <string name="mms_vcard_open_failed">Kan contact niet openen</string>
+    <string name="chat_add_action">Toevoegen</string>
+    <string name="chat_add_section_attach">Bijvoegen</string>
+    <string name="chat_add_section_message">Bericht</string>
+    <string name="chat_mms_counter">MMS · %1$s van %2$s</string>
+    <string name="chat_sim_badge_a11y">Verzonden vanaf: %1$s</string>
+    <string name="chat_subject_hide">Onderwerp verbergen</string>
+    <string name="chat_subject_chip">Onderwerp: %1$s</string>
+    <string name="chat_attach_remove_named">Verwijder %1$s</string>
+    <string name="scheduled_cancel_at">Annuleer het geplande bericht voor %1$s</string>
+    <string name="chat_record_action">Spraakbericht opnemen</string>
+    <string name="chat_recording_failed">Kan het spraakbericht niet opnemen</string>
+    <string name="chat_voice_chip">Spraakbericht · %1$s</string>
+    <string name="chat_attach_loading">Toevoegen…</string>
+    <string name="scheduled_canceled">Gepland bericht geannuleerd</string>
 </resources>

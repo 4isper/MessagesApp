@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Ny besked</string>
     <string name="shortcut_archive">Arkiv</string>
     <string name="shortcut_chat_long">Chat med %1$s</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d tilbage</string>
+    <string name="chat_sms_counter_unicode">Unicode %1$d · %2$d tilbage</string>
     <string name="chat_sms_counter_a11y">Beskeddel %1$d, %2$d tegn tilbage</string>
     <string name="settings_import_title">Importer samtaler</string>
     <string name="settings_import_summary">Gendan beskeder fra en JSON-eksport eller en SMS Backup &amp; Restore-fil</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Prøv biometrisk oplåsning igen</string>
     <string name="mms_vcard_label">Kontakte</string>
     <string name="mms_vcard_open_failed">Kontakten kunne ikke åbnes</string>
+    <string name="chat_add_action">Tilføje</string>
+    <string name="chat_add_section_attach">Vedhæft</string>
+    <string name="chat_add_section_message">Besked</string>
+    <string name="chat_mms_counter">MMS · %1$s af %2$s</string>
+    <string name="chat_sim_badge_a11y">Send fra: %1$s</string>
+    <string name="chat_subject_hide">Skjul emne</string>
+    <string name="chat_subject_chip">Emne: %1$s</string>
+    <string name="chat_attach_remove_named">Fjern %1$s</string>
+    <string name="scheduled_cancel_at">Annuller planlagt besked for %1$s</string>
+    <string name="chat_record_action">Optag talebesked</string>
+    <string name="chat_recording_failed">Kunne ikke optage talebeskeden</string>
+    <string name="chat_voice_chip">Talebesked · %1$s</string>
+    <string name="chat_attach_loading">Tilføjer...</string>
+    <string name="scheduled_canceled">Planlagt besked annulleret</string>
 </resources>

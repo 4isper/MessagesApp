@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">پیام جدید</string>
     <string name="shortcut_archive">بایگانی</string>
     <string name="shortcut_chat_long">با %1$s گپ بزنید</string>
-    <string name="chat_sms_counter">SMS %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">یونیکود %1$d · %2$d</string>
+    <string name="chat_sms_counter">SMS %1$d · %2$d چپ</string>
+    <string name="chat_sms_counter_unicode">یونیکود %1$d · %2$d چپ</string>
     <string name="chat_sms_counter_a11y">بخش پیام %1$d، %2$d کاراکتر باقی مانده است</string>
     <string name="settings_import_title">مکالمات وارداتی</string>
     <string name="settings_import_summary">پیام ها را از یک صادرات JSON یا یک فایل پشتیبان گیری و بازیابی SMS بازگردانید</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">باز کردن بایومتریک را دوباره امتحان کنید</string>
     <string name="mms_vcard_label">تماس</string>
     <string name="mms_vcard_open_failed">تماس را باز کرده نتوانست</string>
+    <string name="chat_add_action">اضافه کردن</string>
+    <string name="chat_add_section_attach">ضمیمه کردن</string>
+    <string name="chat_add_section_message">پیام</string>
+    <string name="chat_mms_counter">MMS · %1$s از %2$s</string>
+    <string name="chat_sim_badge_a11y">ارسال از: %1$s</string>
+    <string name="chat_subject_hide">پنهان کردن موضوع</string>
+    <string name="chat_subject_chip">موضوع: %1$s</string>
+    <string name="chat_attach_remove_named">%1$s را حذف کنید</string>
+    <string name="scheduled_cancel_at">لغو پیام برنامه ریزی شده برای %1$s</string>
+    <string name="chat_record_action">ثبت پیام صوتی</string>
+    <string name="chat_recording_failed">پیام صوتی ثبت نشد</string>
+    <string name="chat_voice_chip">پیام صوتی · %1$s</string>
+    <string name="chat_attach_loading">اضافه کردن...</string>
+    <string name="scheduled_canceled">پیام برنامه ریزی شده لغو شد</string>
 </resources>

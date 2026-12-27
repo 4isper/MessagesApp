@@ -254,8 +254,8 @@
     <string name="shortcut_new_message">Нова порука</string>
     <string name="shortcut_archive">Архива</string>
     <string name="shortcut_chat_long">Ћаскајте са %1$s</string>
-    <string name="chat_sms_counter">СМС %1$d · %2$d</string>
-    <string name="chat_sms_counter_unicode">Уницоде %1$d · %2$d</string>
+    <string name="chat_sms_counter">СМС %1$d · Остао је %2$d</string>
+    <string name="chat_sms_counter_unicode">Уницоде %1$d · Остало је %2$d</string>
     <string name="chat_sms_counter_a11y">Део поруке %1$d, преосталих знакова: %2$d</string>
     <string name="settings_import_title">Увезите разговоре</string>
     <string name="settings_import_summary">Вратите поруке из ЈСОН експорта или СМС датотеке за резервну копију и враћање</string>
@@ -749,4 +749,18 @@
     <string name="app_lock_retry_biometrics">Покушајте поново биометријско откључавање</string>
     <string name="mms_vcard_label">Контакт</string>
     <string name="mms_vcard_open_failed">Није могуће отворити контакт</string>
+    <string name="chat_add_action">Додај</string>
+    <string name="chat_add_section_attach">Приложити</string>
+    <string name="chat_add_section_message">Порука</string>
+    <string name="chat_mms_counter">ММС · %1$s од %2$s</string>
+    <string name="chat_sim_badge_a11y">Пошаљите од: %1$s</string>
+    <string name="chat_subject_hide">Сакриј тему</string>
+    <string name="chat_subject_chip">Тема: %1$s</string>
+    <string name="chat_attach_remove_named">Уклоните %1$s</string>
+    <string name="scheduled_cancel_at">Откажи заказану поруку за %1$s</string>
+    <string name="chat_record_action">Снимите гласовну поруку</string>
+    <string name="chat_recording_failed">Није могуће снимити гласовну поруку</string>
+    <string name="chat_voice_chip">Гласовна порука · %1$s</string>
+    <string name="chat_attach_loading">Додавање…</string>
+    <string name="scheduled_canceled">Заказана порука је отказана</string>
 </resources>

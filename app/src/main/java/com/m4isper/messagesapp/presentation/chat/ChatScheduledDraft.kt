@@ -66,4 +66,12 @@ internal class ChatScheduledDraft(
         alarmScheduler.cancel(id)
         scope.launch { cancelScheduledMessage(id) }
     }
+
+    /** Возвращает отменённое сообщение в расписание (Undo в снекбаре). */
+    fun restore(message: ScheduledMessage) {
+        scope.launch {
+            addScheduledMessage(message)
+            alarmScheduler.schedule(message)
+        }
+    }
 }
