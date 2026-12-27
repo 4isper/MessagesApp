@@ -2,11 +2,11 @@ package com.m4isper.messagesapp.presentation.settings
 
 import android.content.Context
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.Article
+import androidx.compose.material.icons.automirrored.filled.Article
+import androidx.compose.material.icons.automirrored.filled.OpenInNew
 import androidx.compose.material.icons.filled.Code
 import androidx.compose.material.icons.filled.FavoriteBorder
 import androidx.compose.material.icons.filled.MailOutline
-import androidx.compose.material.icons.filled.OpenInNew
 import androidx.compose.material.icons.filled.PrivacyTip
 import androidx.compose.material.icons.filled.Public
 import androidx.compose.runtime.Composable
@@ -79,7 +79,7 @@ internal fun aboutRows(
                 subtitle = DEVELOPER_WEBSITE_LABEL,
                 onClick = { openWebsite(context, DEVELOPER_WEBSITE_URL) },
                 testTag = "settings_developer_website",
-                trailingIcon = Icons.Filled.OpenInNew,
+                trailingIcon = Icons.AutoMirrored.Filled.OpenInNew,
             )
         },
         SettingsRowSpec(
@@ -95,7 +95,7 @@ internal fun aboutRows(
                 subtitle = DEVELOPER_EMAIL,
                 onClick = { openEmail(context, DEVELOPER_EMAIL) },
                 testTag = "settings_contact_developer",
-                trailingIcon = Icons.Filled.OpenInNew,
+                trailingIcon = Icons.AutoMirrored.Filled.OpenInNew,
             )
         },
         SettingsRowSpec(
@@ -111,7 +111,7 @@ internal fun aboutRows(
                 subtitle = PRIVACY_HOST,
                 onClick = { openWebsite(context, PRIVACY_URL) },
                 testTag = "settings_privacy_policy",
-                trailingIcon = Icons.Filled.OpenInNew,
+                trailingIcon = Icons.AutoMirrored.Filled.OpenInNew,
             )
         },
         SettingsRowSpec(
@@ -133,7 +133,7 @@ internal fun aboutRows(
             keywords = "licenses open source apache notice copyright",
         ) {
             SettingsActionRow(
-                icon = Icons.Filled.Article,
+                icon = Icons.AutoMirrored.Filled.Article,
                 title = stringResource(R.string.settings_licenses_title),
                 subtitle = stringResource(R.string.settings_licenses_summary),
                 onClick = { handlers.onOpenSubScreen(SettingsSubScreen.LICENSES) },
@@ -153,7 +153,7 @@ internal fun aboutRows(
                 subtitle = REPOSITORY_LABEL,
                 onClick = { openWebsite(context, REPOSITORY_URL) },
                 testTag = "settings_source_code",
-                trailingIcon = Icons.Filled.OpenInNew,
+                trailingIcon = Icons.AutoMirrored.Filled.OpenInNew,
             )
         },
         SettingsRowSpec(

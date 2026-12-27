@@ -6,6 +6,7 @@ import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.Forward
+import androidx.compose.material.icons.automirrored.filled.OpenInNew
 import androidx.compose.material.icons.automirrored.filled.ScheduleSend
 import androidx.compose.material.icons.filled.Archive
 import androidx.compose.material.icons.filled.AutoDelete
@@ -27,7 +28,6 @@ import androidx.compose.material.icons.filled.Language
 import androidx.compose.material.icons.filled.Lock
 import androidx.compose.material.icons.filled.Notifications
 import androidx.compose.material.icons.filled.NotificationsOff
-import androidx.compose.material.icons.filled.OpenInNew
 import androidx.compose.material.icons.filled.Palette
 import androidx.compose.material.icons.filled.Password
 import androidx.compose.material.icons.filled.Quickreply
@@ -497,7 +497,7 @@ private fun notificationsRows(
                 subtitle = stringResource(R.string.settings_notification_channel_summary),
                 onClick = { openNotificationSettings(context) },
                 testTag = "settings_notification_channel",
-                trailingIcon = Icons.Filled.OpenInNew,
+                trailingIcon = Icons.AutoMirrored.Filled.OpenInNew,
             )
         },
         SettingsRowSpec(
@@ -513,7 +513,7 @@ private fun notificationsRows(
                 subtitle = stringResource(R.string.settings_bubbles_summary),
                 onClick = { openBubbleSettings(context) },
                 testTag = "settings_bubbles",
-                trailingIcon = Icons.Filled.OpenInNew,
+                trailingIcon = Icons.AutoMirrored.Filled.OpenInNew,
             )
         },
     )

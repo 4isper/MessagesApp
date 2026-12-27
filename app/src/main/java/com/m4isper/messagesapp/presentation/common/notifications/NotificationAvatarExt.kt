@@ -13,5 +13,5 @@ fun NotificationCompat.Builder.withContactAvatar(
     label: String,
 ): NotificationCompat.Builder =
     apply {
-        ContactAvatars.forAddress(context, address, label)?.plain?.let { icon -> setLargeIcon(icon.toIcon()) }
+        ContactAvatars.forAddress(context, address, label)?.plain?.let { icon -> setLargeIcon(icon.toIcon(context)) }
     }
