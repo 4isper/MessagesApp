@@ -9,7 +9,6 @@ import android.media.RingtoneManager
 import android.net.Uri
 import android.os.Build
 import android.os.SystemClock
-import android.provider.ContactsContract
 import android.widget.Toast
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
@@ -136,6 +135,7 @@ import com.m4isper.messagesapp.presentation.common.Loadable
 import com.m4isper.messagesapp.presentation.common.contacts.addContact
 import com.m4isper.messagesapp.presentation.common.contacts.dialNumber
 import com.m4isper.messagesapp.presentation.common.contacts.openContact
+import com.m4isper.messagesapp.presentation.common.contacts.pickContactIntent
 import com.m4isper.messagesapp.presentation.common.format.displayLabel
 import com.m4isper.messagesapp.presentation.common.format.formatChatDayHeader
 import com.m4isper.messagesapp.presentation.common.format.formatMessageDateTime
@@ -237,7 +237,8 @@ fun ChatScreen(
         rememberLauncherForActivityResult(ActivityResultContracts.OpenMultipleDocuments()) { uris ->
             viewModel.addAttachments(uris.map { uri -> uri.toString() })
         }
-    // Системный выбор телефона контакта: URI строки Data превращается во вложение vCard.
+    // Выбор телефона контакта: «Контакты» (или системный выбор) отдают строку Data
+    // либо lookup-URI, который превращается во вложение vCard.
     val contactPicker =
         rememberLauncherForActivityResult(ActivityResultContracts.StartActivityForResult()) { result ->
             val picked = result.data?.data
@@ -249,9 +250,7 @@ fun ChatScreen(
         rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
             if (granted) {
                 ignoreFailure {
-                    contactPicker.launch(
-                        Intent(Intent.ACTION_PICK, ContactsContract.CommonDataKinds.Phone.CONTENT_URI),
-                    )
+                    contactPicker.launch(pickContactIntent(context))
                 }
             } else {
                 Toast.makeText(context, R.string.chat_attach_contact_denied, Toast.LENGTH_SHORT).show()
@@ -923,9 +922,7 @@ fun ChatScreen(
                 attachmentSheetOpen = false
                 if (hasPermission(context, Manifest.permission.READ_CONTACTS)) {
                     ignoreFailure {
-                        contactPicker.launch(
-                            Intent(Intent.ACTION_PICK, ContactsContract.CommonDataKinds.Phone.CONTENT_URI),
-                        )
+                        contactPicker.launch(pickContactIntent(context))
                     }
                 } else {
                     contactsPermission.launch(Manifest.permission.READ_CONTACTS)

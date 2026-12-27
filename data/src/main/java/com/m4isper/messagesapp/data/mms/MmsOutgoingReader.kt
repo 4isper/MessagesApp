@@ -9,6 +9,7 @@ import android.util.Log
 import com.m4isper.messagesapp.data.mmslib.pdu.PduHeaders
 import com.m4isper.messagesapp.domain.model.MmsAttachmentDraft
 import com.m4isper.messagesapp.domain.model.OutgoingMms
+import com.m4isper.messagesapp.domain.model.VCard
 import java.io.ByteArrayOutputStream
 import java.io.InputStream
 
@@ -97,6 +98,8 @@ internal class MmsOutgoingReader(
         val inlineText = if (cursor.isNull(3)) "" else cursor.getString(3).orEmpty()
         return when {
             contentType.isEmpty() || contentType == MMS_SMIL_TYPE -> true
+            // Карточка контакта — вложение, хоть её тип и начинается с text/.
+            VCard.looksLikeVCard(contentType, name) -> appendAttachment(id, contentType, name, attachments)
             contentType.startsWith("text/") -> {
                 appendText(id, inlineText, texts)
                 true

@@ -4,6 +4,7 @@ import com.m4isper.messagesapp.domain.model.ContactCard
 import com.m4isper.messagesapp.domain.model.ContactPhone
 import com.m4isper.messagesapp.domain.model.VCard
 import org.junit.jupiter.api.Assertions.assertEquals
+import org.junit.jupiter.api.Assertions.assertFalse
 import org.junit.jupiter.api.Assertions.assertTrue
 import org.junit.jupiter.api.Test
 
@@ -84,5 +85,16 @@ class VCardTest {
             VCard.fileName(ContactCard(displayName = "  ", phones = listOf(ContactPhone("+79990001122")))),
         )
         assertEquals("contact.vcf", VCard.fileName(ContactCard(displayName = "<>?")))
+    }
+
+    @Test
+    fun `vcard is recognized by mime type or vcf file name`() {
+        assertTrue(VCard.looksLikeVCard("text/x-vcard"))
+        assertTrue(VCard.looksLikeVCard("TEXT/VCARD"))
+        assertTrue(VCard.looksLikeVCard("text/directory"))
+        assertTrue(VCard.looksLikeVCard("application/vcard"))
+        assertTrue(VCard.looksLikeVCard("application/octet-stream", "Anna.VCF"))
+        assertFalse(VCard.looksLikeVCard("text/plain", "note.txt"))
+        assertFalse(VCard.looksLikeVCard("image/jpeg", "photo.jpg"))
     }
 }

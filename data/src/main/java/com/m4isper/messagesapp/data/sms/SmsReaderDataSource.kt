@@ -13,6 +13,7 @@ import com.m4isper.messagesapp.domain.model.MessageDirection
 import com.m4isper.messagesapp.domain.model.MessageStatus
 import com.m4isper.messagesapp.domain.model.MmsAttachment
 import com.m4isper.messagesapp.domain.model.MmsSlide
+import com.m4isper.messagesapp.domain.model.VCard
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.Inject
 import dev.zacsweers.metro.SingleIn
@@ -399,9 +400,27 @@ class SmsReaderDataSource(
             val meta = metaOf(cursor)
             when {
                 meta.contentType == SMIL_TYPE -> attachSmil(meta, builder)
+                isVCard(meta) && meta.partId > 0 -> attachVCard(meta, builder)
                 meta.contentType.startsWith("text/") -> attachText(meta, builder)
                 meta.contentType.isNotEmpty() && meta.partId > 0 -> attachMedia(meta, builder)
             }
+        }
+
+        /** vCard-часть: карточка контакта — вложение, а не текст сообщения. */
+        private fun isVCard(meta: MmsPartMeta): Boolean =
+            VCard.looksLikeVCard(meta.contentType, meta.name.ifEmpty { meta.fileName })
+
+        /** Карточка контакта не идёт ни в тело сообщения, ни в слайды: её открывают из чипа. */
+        private fun attachVCard(
+            meta: MmsPartMeta,
+            builder: MmsPartsBuilder,
+        ) {
+            builder.attachments +=
+                MmsAttachment(
+                    partId = meta.partId,
+                    contentType = meta.contentType.ifEmpty { VCard.MIME_TYPE },
+                    fileName = meta.name.ifEmpty { meta.fileName },
+                )
         }
 
         private fun metaOf(cursor: Cursor): MmsPartMeta {

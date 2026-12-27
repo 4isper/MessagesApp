@@ -423,6 +423,75 @@ class SmsReaderDataSourceTest {
     }
 
     @Test
+    fun `mms vcard part becomes an attachment instead of body text`() {
+        provider.onQuery = { call ->
+            when (call.uri.toString()) {
+                "content://sms" -> null
+                "content://mms" ->
+                    cursorOf(
+                        mmsRow(id = 8, box = SmsColumns.MMS_BOX_INBOX, dateSeconds = 14, subject = "Тема", read = 0),
+                    )
+                "content://mms/part" ->
+                    cursorOf(
+                        mapOf(
+                            "_id" to 70L,
+                            "mid" to 8L,
+                            "ct" to "text/plain",
+                            "text" to "Держи контакт",
+                            "name" to null,
+                        ),
+                        mapOf("_id" to 71L, "mid" to 8L, "ct" to "text/x-vcard", "text" to null, "name" to "Anna.vcf"),
+                    )
+                else -> null
+            }
+        }
+
+        val mms = reader.loadMessages(7L).single()
+
+        assertEquals("Тема\nДержи контакт", mms.body)
+        assertEquals(
+            listOf(MmsAttachment(partId = 71L, contentType = "text/x-vcard", fileName = "Anna.vcf")),
+            mms.attachments,
+        )
+        assertTrue(mms.attachments.single().isVCard)
+        assertTrue(mms.slides.isEmpty())
+    }
+
+    @Test
+    fun `mms vcard stored inline does not leak into the body`() {
+        provider.onQuery = { call ->
+            when (call.uri.toString()) {
+                "content://sms" -> null
+                "content://mms" ->
+                    cursorOf(
+                        mmsRow(id = 9, box = SmsColumns.MMS_BOX_SENT, dateSeconds = 15, subject = "", read = 1),
+                    )
+                "content://mms/part" ->
+                    cursorOf(
+                        mapOf(
+                            "_id" to 72L,
+                            "mid" to 9L,
+                            "ct" to "text/vcard",
+                            "text" to "BEGIN:VCARD\nFN:Anna\nEND:VCARD",
+                            "name" to null,
+                            "fn" to "contact.vcf",
+                        ),
+                    )
+                else -> null
+            }
+        }
+
+        val mms = reader.loadMessages(7L).single()
+
+        assertEquals("", mms.body)
+        assertEquals(
+            listOf(MmsAttachment(partId = 72L, contentType = "text/vcard", fileName = "contact.vcf")),
+            mms.attachments,
+        )
+        assertTrue(mms.attachments.single().isVCard)
+    }
+
+    @Test
     fun `mms smil presentation becomes ordered slides with captions`() {
         provider.onQuery = { call ->
             when (call.uri.toString()) {

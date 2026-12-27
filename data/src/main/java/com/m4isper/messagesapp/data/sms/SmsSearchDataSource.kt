@@ -9,6 +9,7 @@ import android.util.Log
 import com.m4isper.messagesapp.domain.model.BackupAttachment
 import com.m4isper.messagesapp.domain.model.BackupMessage
 import com.m4isper.messagesapp.domain.model.SearchMessageHit
+import com.m4isper.messagesapp.domain.model.VCard
 import dev.zacsweers.metro.AppScope
 import dev.zacsweers.metro.Inject
 import dev.zacsweers.metro.SingleIn
@@ -319,17 +320,20 @@ class SmsSearchDataSource(
         querySafely(
             resolver = resolver,
             uri = SmsUris.MMS_PART,
-            projection = arrayOf(PART_TEXT),
+            projection = arrayOf(PART_CT, PART_TEXT),
             selection = "$PART_MID = ? AND $PART_CT LIKE 'text/%'",
             args = arrayOf(mmsId.toString()),
             sort = null,
             onCursor = { cursor ->
                 while (cursor.moveToNext()) {
-                    cursor
-                        .stringAt(PART_TEXT)
-                        .trim()
-                        .takeIf { it.isNotEmpty() }
-                        ?.let(parts::add)
+                    // vCard — вложение (едет в экспорт отдельной частью), а не текст тела.
+                    if (!VCard.looksLikeVCard(cursor.stringAt(PART_CT))) {
+                        cursor
+                            .stringAt(PART_TEXT)
+                            .trim()
+                            .takeIf { it.isNotEmpty() }
+                            ?.let(parts::add)
+                    }
                 }
             },
         )
@@ -457,7 +461,8 @@ internal fun loadMmsAttachmentFlags(
         onCursor = { cursor ->
             while (cursor.moveToNext() && !hasPhoto) {
                 val contentType = cursor.stringAt(MMS_PART_CT).trim().lowercase()
-                if (contentType.isNotEmpty() && !contentType.startsWith("text/") && contentType != SMIL_TYPE) {
+                val isText = contentType.startsWith("text/") && !VCard.looksLikeVCard(contentType)
+                if (contentType.isNotEmpty() && !isText && contentType != SMIL_TYPE) {
                     hasAttachment = true
                 }
                 if (contentType.startsWith("image/")) hasPhoto = true
@@ -467,7 +472,10 @@ internal fun loadMmsAttachmentFlags(
     return MmsAttachmentFlags(hasAttachment = hasAttachment || hasPhoto, hasPhoto = hasPhoto)
 }
 
-/** Нетекстовые части MMS (кроме SMIL): типы, имена файлов и содержимое в base64 для экспорта. */
+/**
+ * Вложения MMS для экспорта: нетекстовые части (кроме SMIL) и vCard. У vCard,
+ * сохранённой провайдером в колонке `text`, содержимое берётся оттуда же.
+ */
 private fun loadMmsAttachments(
     resolver: ContentResolver,
     mmsId: Long,
@@ -476,7 +484,7 @@ private fun loadMmsAttachments(
     querySafely(
         resolver = resolver,
         uri = SmsUris.MMS_PART,
-        projection = arrayOf("_id", MMS_PART_CT, PART_NAME),
+        projection = arrayOf("_id", MMS_PART_CT, PART_NAME, MMS_PART_TEXT),
         selection = "$MMS_PART_MID = ?",
         args = arrayOf(mmsId.toString()),
         sort = null,
@@ -490,9 +498,15 @@ private fun loadMmsAttachments(
                         .trim()
                         .lowercase()
                 val name = cursor.getString(2).orEmpty().trim()
-                val skip = contentType.isEmpty() || contentType.startsWith("text/") || contentType == SMIL_TYPE
+                val isVCard = VCard.looksLikeVCard(contentType, name)
+                val skip =
+                    contentType.isEmpty() || contentType == SMIL_TYPE || (contentType.startsWith("text/") && !isVCard)
                 if (!skip && partId > 0) {
-                    attachments += BackupAttachment(contentType, name, readPartBase64(resolver, partId))
+                    val inlineText = cursor.stringAt(MMS_PART_TEXT).trim()
+                    val dataBase64 =
+                        readPartBase64(resolver, partId)
+                            ?: inlineText.takeIf { isVCard && it.isNotEmpty() }?.toByteArray()?.let(::encodeBase64)
+                    attachments += BackupAttachment(contentType, name, dataBase64)
                 }
             }
         },
@@ -531,6 +545,7 @@ private fun InputStream.readAtMost(limit: Int): ByteArray? {
 private const val PART_NAME = "name"
 private const val MMS_PART_CT = "ct"
 private const val MMS_PART_MID = "mid"
+private const val MMS_PART_TEXT = "text"
 private const val SMIL_TYPE = "application/smil"
 private const val MMS_PART_URI_PREFIX = "content://mms/part"
 private const val MAX_BACKUP_ATTACHMENT_BYTES = 4 * 1024 * 1024

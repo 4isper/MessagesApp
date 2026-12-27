@@ -2,6 +2,7 @@ package com.m4isper.messagesapp.data.mms
 
 import android.content.ContentValues
 import android.content.Context
+import android.database.Cursor
 import android.provider.Telephony
 import android.util.Base64
 import android.util.Log
@@ -14,6 +15,7 @@ import com.m4isper.messagesapp.data.sms.mergeSubjectAndText
 import com.m4isper.messagesapp.domain.model.BackupAttachment
 import com.m4isper.messagesapp.domain.model.BackupMessage
 import com.m4isper.messagesapp.domain.model.MmsPartData
+import com.m4isper.messagesapp.domain.model.VCard
 import com.m4isper.messagesapp.domain.util.ignoreFailure
 
 /**
@@ -152,14 +154,27 @@ internal class MmsBackupImporter(
     private fun textPartsByMessage(): Map<Long, List<String>> {
         val parts = mutableMapOf<Long, MutableList<String>>()
         resolver
-            .query(SmsUris.MMS_PART, arrayOf(PART_MID, PART_TEXT), "$PART_CT LIKE 'text/%'", null, null)
+            .query(SmsUris.MMS_PART, arrayOf(PART_MID, PART_TEXT, PART_CT), "$PART_CT LIKE 'text/%'", null, null)
             ?.use { cursor ->
-                while (cursor.moveToNext()) {
-                    val text = if (cursor.isNull(1)) "" else cursor.getString(1).orEmpty().trim()
-                    if (text.isNotEmpty()) parts.getOrPut(cursor.getLong(0)) { mutableListOf() }.add(text)
-                }
+                while (cursor.moveToNext()) collectTextPart(cursor, parts)
             }
         return parts
+    }
+
+    private fun collectTextPart(
+        cursor: Cursor,
+        parts: MutableMap<Long, MutableList<String>>,
+    ) {
+        // vCard — вложение, в текст тела (и отпечаток) не входит — как и при экспорте.
+        if (VCard.looksLikeVCard(cursor.textAt(PART_CT))) return
+        val text = cursor.textAt(PART_TEXT).trim()
+        if (text.isNotEmpty()) parts.getOrPut(cursor.getLong(0)) { mutableListOf() }.add(text)
+    }
+
+    /** Колонка курсора или пустая строка, если провайдер её не вернул. */
+    private fun Cursor.textAt(column: String): String {
+        val index = getColumnIndex(column)
+        return if (index >= 0 && !isNull(index)) getString(index).orEmpty() else ""
     }
 
     private companion object {

@@ -9,9 +9,24 @@ object VCard {
     const val MIME_TYPE = "text/x-vcard"
     const val FILE_EXTENSION = "vcf"
     const val MAX_LINE_OCTETS = 75
+
+    /** Типы MIME, которыми vCard приходит в MMS (в нижнем регистре). */
+    val MIME_TYPES: Set<String> = setOf(MIME_TYPE, "text/vcard", "text/directory", "application/vcard")
+
     private const val CRLF = "\r\n"
     private const val MAX_FILE_STEM = 40
     private const val DEFAULT_FILE_STEM = "contact"
+
+    /**
+     * Похоже ли вложение на vCard: тип из [MIME_TYPES] или имя файла с расширением
+     * [FILE_EXTENSION] (некоторые телефоны шлют карточку как `application/octet-stream`).
+     */
+    fun looksLikeVCard(
+        contentType: String,
+        fileName: String = "",
+    ): Boolean =
+        contentType.trim().lowercase() in MIME_TYPES ||
+            fileName.trim().substringAfterLast('.', "").lowercase() == FILE_EXTENSION
 
     fun build(card: ContactCard): String {
         val displayName = displayNameOf(card)

@@ -1,6 +1,7 @@
 package com.m4isper.messagesapp.data.sms
 
 import android.net.Uri
+import android.util.Base64
 import com.m4isper.messagesapp.data.testing.FakeProvider
 import com.m4isper.messagesapp.data.testing.cursorOf
 import com.m4isper.messagesapp.data.testing.registerFakeProvider
@@ -283,6 +284,76 @@ class SmsSearchDataSourceTest {
                     BackupAttachment("audio/amr", "", dataBase64 = null),
                 ),
                 mms.attachments,
+            )
+        }
+
+    @Test
+    fun `backup keeps vcard parts as attachments and out of the body`() =
+        runBlocking {
+            val binaryVCard = "BEGIN:VCARD\r\nFN:Anna\r\nEND:VCARD\r\n".toByteArray()
+            val inlineVCard = "BEGIN:VCARD\r\nFN:Nikita\r\nEND:VCARD"
+            provider.onQuery = { call ->
+                when (call.uri.toString()) {
+                    "content://sms" -> null
+                    "content://mms" ->
+                        cursorOf(
+                            mapOf(
+                                SmsColumns.ID to 4L,
+                                SmsColumns.THREAD_ID to 9L,
+                                SmsColumns.DATE to 2L,
+                                SmsColumns.MMS_MESSAGE_BOX to SmsColumns.MMS_BOX_INBOX,
+                                SmsColumns.READ to 1,
+                                SmsColumns.MMS_SUBJECT to "Тема",
+                            ),
+                        )
+                    "content://mms/part" ->
+                        if (call.selection.orEmpty().contains("ct LIKE 'text/%'")) {
+                            cursorOf(
+                                mapOf("ct" to "text/plain", "text" to "Текст"),
+                                mapOf("ct" to "text/vcard", "text" to inlineVCard),
+                            )
+                        } else {
+                            cursorOf(
+                                mapOf("_id" to 51L, "ct" to "image/jpeg", "name" to "photo.jpg", "text" to null),
+                                mapOf("_id" to 52L, "ct" to "text/x-vcard", "name" to "Anna.vcf", "text" to null),
+                                mapOf(
+                                    "_id" to 53L,
+                                    "ct" to "text/vcard",
+                                    "name" to "Nikita.vcf",
+                                    "text" to inlineVCard,
+                                ),
+                                mapOf("_id" to 54L, "ct" to "text/plain", "name" to null, "text" to "Текст"),
+                            )
+                        }
+                    "content://mms/4/addr" ->
+                        cursorOf(mapOf("address" to "+79990005566", "type" to 137))
+                    else -> null
+                }
+            }
+            shadowOf(context.contentResolver)
+                .registerInputStream(Uri.parse("content://mms/part/51"), ByteArrayInputStream(byteArrayOf(1, 2, 3)))
+            shadowOf(context.contentResolver)
+                .registerInputStream(Uri.parse("content://mms/part/52"), ByteArrayInputStream(binaryVCard))
+
+            val mms = source.loadBackupMessages().single()
+
+            assertEquals("Тема\nТекст", mms.body)
+            assertEquals(
+                listOf(
+                    "image/jpeg" to "photo.jpg",
+                    "text/x-vcard" to "Anna.vcf",
+                    "text/vcard" to "Nikita.vcf",
+                ),
+                mms.attachments.map { it.contentType to it.fileName },
+            )
+            assertEquals("AQID", mms.attachments[0].dataBase64)
+            assertEquals(
+                binaryVCard.toList(),
+                Base64.decode(mms.attachments[1].dataBase64, Base64.NO_WRAP).toList(),
+            )
+            assertEquals(
+                inlineVCard,
+                String(Base64.decode(mms.attachments[2].dataBase64, Base64.NO_WRAP), Charsets.UTF_8),
             )
         }
 }

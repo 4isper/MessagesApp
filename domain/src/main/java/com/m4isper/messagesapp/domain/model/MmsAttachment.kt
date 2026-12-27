@@ -16,6 +16,10 @@ data class MmsAttachment(
     /** Аудиозапись или голосовая заметка: проигрывается прямо в пузыре без сети. */
     val isAudio: Boolean
         get() = contentType.startsWith("audio/") || isAudioFileName(fileName)
+
+    /** Карточка контакта vCard: открывается в «Контактах» на предпросмотр импорта. */
+    val isVCard: Boolean
+        get() = VCard.looksLikeVCard(contentType, fileName)
 }
 
 /** Некоторые провайдеры отдают голосовые как application/octet-stream — смотрим на расширение. */
