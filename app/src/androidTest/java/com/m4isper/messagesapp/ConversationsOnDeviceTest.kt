@@ -1,12 +1,16 @@
 package com.m4isper.messagesapp
 
 import android.content.Context
+import android.os.SystemClock
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.createEmptyComposeRule
 import androidx.compose.ui.test.onAllNodesWithTag
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performTouchInput
+import androidx.compose.ui.test.swipeLeft
+import androidx.compose.ui.test.swipeRight
 import androidx.test.core.app.ActivityScenario
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -19,7 +23,7 @@ import org.junit.runner.RunWith
 /**
  * Сквозные сценарии на настоящем устройстве/эмуляторе с реальным Telephony-провайдером
  * и постоянным хранилищем предпочтений:
- * — отмена архивации и удаления возвращает диалог в список на экране;
+ * — отмена архивации и удаления (в том числе свайпом) возвращает диалог в список на экране;
  * — новое входящее SMS от незнакомого номера появляется вверху списка.
  *
  * Требуется установленное debug-приложение; роль SMS и разрешения тест выдаёт сам.
@@ -177,5 +181,42 @@ class ConversationsOnDeviceTest {
 
         compose.onNodeWithTag(conversationTag(firstThread)).assertIsDisplayed()
         compose.onNodeWithTag(conversationTag(secondThread)).assertIsDisplayed()
+    }
+
+    @Test
+    fun swipedToDeleteChatReturnsAfterUndoAndIsNotDismissedAgain() {
+        val (threadId, _) = launchWithSeededChat("Сообщение для проверки отмены свайпа-удаления")
+        val tag = conversationTag(threadId)
+
+        compose.onNodeWithTag(tag).performTouchInput { swipeLeft() }
+        waitUntilGone(tag)
+
+        clickAnyOf("Отменить", "Undo")
+        waitUntilShown(tag)
+        // Строка не должна повторно «смахнуться» из восстановленного dismissed-состояния.
+        SystemClock.sleep(700)
+        compose.waitForIdle()
+
+        compose.onNodeWithTag(tag).assertIsDisplayed()
+        assertTrue(
+            "Отмена свайп-удаления не должна трогать провайдер",
+            DeviceSmsSupport.messageCountInThread(context, threadId) > 0,
+        )
+    }
+
+    @Test
+    fun swipedToArchiveChatReturnsAfterUndoAndIsNotArchivedAgain() {
+        val (threadId, _) = launchWithSeededChat("Сообщение для проверки отмены свайпа-архивации")
+        val tag = conversationTag(threadId)
+
+        compose.onNodeWithTag(tag).performTouchInput { swipeRight() }
+        waitUntilGone(tag)
+
+        clickAnyOf("Отменить", "Undo")
+        waitUntilShown(tag)
+        SystemClock.sleep(700)
+        compose.waitForIdle()
+
+        compose.onNodeWithTag(tag).assertIsDisplayed()
     }
 }

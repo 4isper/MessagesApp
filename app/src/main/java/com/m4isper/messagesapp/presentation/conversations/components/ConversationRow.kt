@@ -38,9 +38,10 @@ import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.SwipeToDismissBox
+import androidx.compose.material3.SwipeToDismissBoxDefaults
+import androidx.compose.material3.SwipeToDismissBoxState
 import androidx.compose.material3.SwipeToDismissBoxValue
 import androidx.compose.material3.Text
-import androidx.compose.material3.rememberSwipeToDismissBoxState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
@@ -220,7 +221,19 @@ private fun SwipeableConversationCard(
     modifier: Modifier = Modifier,
     content: @Composable RowScope.() -> Unit,
 ) {
-    val swipeState = rememberSwipeToDismissBoxState()
+    // Состояние свайпа не переживает уход строки из списка. rememberSwipeToDismissBoxState
+    // сохраняется через rememberSaveable, а LazyColumn хранит saveable-состояние элементов
+    // по ключу: возвращённая «Отменить» строка восстановилась бы уже в dismissed-состоянии,
+    // SwipeToDismissBox тут же снова вызвал бы onDismiss и повторно архивировал или удалил
+    // бы диалог — строка «мигала» и пропадала.
+    val positionalThreshold = SwipeToDismissBoxDefaults.positionalThreshold
+    val swipeState =
+        remember {
+            SwipeToDismissBoxState(
+                initialValue = SwipeToDismissBoxValue.Settled,
+                positionalThreshold = positionalThreshold,
+            )
+        }
     val scope = rememberCoroutineScope()
     SwipeToDismissBox(
         state = swipeState,
