@@ -24,3 +24,6 @@ dependencyResolutionManagement {
 
 rootProject.name = "MessagesApp"
 include(":app")
+include(":baselineprofile")
+include(":data")
+include(":domain")

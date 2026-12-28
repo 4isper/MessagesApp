@@ -8,8 +8,16 @@
 /.idea/navEditor.xml
 /.idea/assetWizardSettings.xml
 .DS_Store
-/build
-/captures
+build/
+captures/
 .externalNativeBuild
 .cxx
 local.properties
+*.apk
+*.aab
+.kotlin
+.scratch/
+.workbuddy-ai/
+/.idea/deviceManager.xml
+# Сырые кадры для сторов — локальный расходник, в git только подписи (store/captions.md)
+/store/screenshots/

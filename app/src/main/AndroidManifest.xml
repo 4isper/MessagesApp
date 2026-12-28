@@ -2,19 +2,53 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
 
+    <!-- Телефония не обязательна: планшеты без GSM тоже могут установить приложение. -->
+    <uses-feature
+        android:name="android.hardware.telephony"
+        android:required="false" />
+
+    <!-- Никакого INTERNET: сообщения не покидают устройство иначе как через SMS. -->
+    <uses-permission android:name="android.permission.READ_SMS" />
+    <uses-permission android:name="android.permission.SEND_SMS" />
+    <uses-permission android:name="android.permission.RECEIVE_SMS" />
+    <uses-permission android:name="android.permission.RECEIVE_MMS" />
+    <uses-permission android:name="android.permission.READ_CONTACTS" />
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <!-- Перезапуск слежения за SMS-провайдером для виджета после перезагрузки. -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    <!-- Видимость «Контактов» (com.m4isper.contactsapp): карточка, создание и выбор
+         контакта идут в них, если приложение установлено. -->
+    <queries>
+        <package android:name="com.m4isper.contactsapp" />
+    </queries>
+
+    <!-- Бэкап и перенос данных отключены: в приватных prefs лежат черновики, шаблоны,
+         отложенные SMS, списки блокировки и PIN-верификатор. SMS/MMS хранятся в системном
+         Telephony-провайдере и бэкапятся системой отдельно. -->
     <application
-        android:allowBackup="true"
+        android:name=".MessagesApplication"
+        android:allowBackup="false"
         android:dataExtractionRules="@xml/data_extraction_rules"
+        android:enableOnBackInvokedCallback="true"
         android:fullBackupContent="@xml/backup_rules"
         android:icon="@mipmap/ic_launcher"
         android:label="@string/app_name"
+        android:localeConfig="@xml/locales_config"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:theme="@style/Theme.MessagesApp">
+        android:theme="@style/Theme.MessagesApp"
+        tools:targetApi="33">
+        <!-- allowEmbedded и resizeableActivity нужны, чтобы диалог открывался в пузыре уведомления. -->
         <activity
             android:name=".MainActivity"
+            android:allowEmbedded="true"
             android:exported="true"
-            android:label="@string/app_name"
+            android:launchMode="singleTop"
+            android:resizeableActivity="true"
             android:theme="@style/Theme.MessagesApp"
             android:windowSoftInputMode="adjustResize">
             <intent-filter>
@@ -22,7 +56,223 @@
 
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
+
+            <!-- Составление SMS из других приложений и системного диалёра. -->
+            <intent-filter>
+                <action android:name="android.intent.action.SENDTO" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+
+                <data android:scheme="sms" />
+                <data android:scheme="smsto" />
+                <data android:scheme="mms" />
+                <data android:scheme="mmsto" />
+            </intent-filter>
+
+            <!-- Поделиться текстом из другого приложения: открыть «Новое сообщение» с этим текстом. -->
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+
+                <data android:mimeType="text/plain" />
+            </intent-filter>
+
+            <!-- Статические ярлыки на долгом нажатии иконки. -->
+            <meta-data
+                android:name="android.app.shortcuts"
+                android:resource="@xml/shortcuts" />
         </activity>
+
+        <!-- Входящие SMS: приходит только SMS-приложению по умолчанию. -->
+        <receiver
+            android:name=".presentation.incoming.SmsDeliverReceiver"
+            android:exported="true"
+            android:permission="android.permission.BROADCAST_SMS">
+            <intent-filter>
+                <action android:name="android.provider.Telephony.SMS_DELIVER" />
+            </intent-filter>
+        </receiver>
+
+        <!-- Входящие MMS (WAP push). Обязателен для роли SMS-приложения по умолчанию. -->
+        <receiver
+            android:name=".presentation.incoming.MmsReceiver"
+            android:exported="true"
+            android:permission="android.permission.BROADCAST_WAP_PUSH">
+            <intent-filter>
+                <action android:name="android.provider.Telephony.WAP_PUSH_DELIVER" />
+
+                <data android:mimeType="application/vnd.wap.mms-message" />
+            </intent-filter>
+        </receiver>
+
+        <!-- Результат отправки SMS от SmsManager: только для своих PendingIntent. -->
+        <receiver
+            android:name="com.m4isper.messagesapp.data.sms.SmsSentReceiver"
+            android:exported="false" />
+
+        <!-- Отчёт о доставке SMS от SmsManager: только для своих PendingIntent. -->
+        <receiver
+            android:name="com.m4isper.messagesapp.data.sms.SmsDeliveredReceiver"
+            android:exported="false" />
+
+        <!-- Быстрый ответ, «Прочитано», копирование кода и повтор из уведомлений. -->
+        <receiver
+            android:name=".presentation.incoming.SmsNotificationActionReceiver"
+            android:exported="false" />
+
+        <!-- Асинхронный провал отправки из фона: уведомление с Retry. -->
+        <receiver
+            android:name=".presentation.incoming.SmsSendFailedReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.m4isper.messagesapp.action.SMS_SEND_FAILED" />
+            </intent-filter>
+        </receiver>
+
+        <!-- Автоповтор неудачной отправки SMS/MMS: следующая попытка по будильнику. -->
+        <receiver
+            android:name=".presentation.incoming.AutoRetryReceiver"
+            android:exported="false" />
+
+        <!-- Напоминание о непрочитанных через несколько минут после входящего. -->
+        <receiver
+            android:name=".presentation.incoming.UnreadReminderReceiver"
+            android:exported="false" />
+
+        <!-- Будильник отложенного SMS: отправляет сообщение в назначенное время. -->
+        <receiver
+            android:name=".presentation.chat.ScheduledSendReceiver"
+            android:exported="false" />
+        <!-- Восстановление будильников отложенных SMS после перезагрузки и обновления. -->
+        <receiver
+            android:name=".presentation.chat.ScheduledSendBootReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+        </receiver>
+        <!-- Будильник отложенного чата: снимает отложку и возвращает диалог в список. -->
+        <receiver
+            android:name=".presentation.snooze.SnoozeExpiryReceiver"
+            android:exported="false" />
+
+        <!-- Будильник напоминания ответить на сообщение. -->
+        <receiver
+            android:name=".presentation.chat.ReplyReminderReceiver"
+            android:exported="false" />
+
+        <!-- Повторная отправка упавшего сообщения из уведомления. -->
+
+        <!-- Виджет на главном экране: последние диалоги. -->
+        <receiver
+            android:name=".presentation.widget.MessagesWidgetProvider"
+            android:exported="false"
+            android:label="@string/widget_title">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/messages_widget_info" />
+        </receiver>
+
+        <!-- Результат системной загрузки MMS (PendingIntent из MmsService) и повтор после MMS_ERROR_RETRY. -->
+        <receiver
+            android:name=".presentation.incoming.MmsDownloadReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.m4isper.messagesapp.action.MMS_DOWNLOAD_RESULT" />
+                <action android:name="com.m4isper.messagesapp.action.MMS_DOWNLOAD_RETRY" />
+            </intent-filter>
+        </receiver>
+
+        <!-- Результат системной отправки MMS и повтор после MMS_ERROR_RETRY. -->
+        <receiver
+            android:name=".presentation.incoming.MmsSentReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.m4isper.messagesapp.action.MMS_SEND_RESULT" />
+                <action android:name="com.m4isper.messagesapp.action.MMS_SEND_RETRY" />
+            </intent-filter>
+        </receiver>
+
+        <!-- Временные PDU-файлы для обмена с телефонным процессом: только чтение/запись по grant. -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.mmsfiles"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/mms_file_paths" />
+        </provider>
+
+        <!-- Настройка виджета: выбор закреплённого диалога или последних переписок. -->
+        <activity
+            android:name=".presentation.widget.WidgetConfigActivity"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:label="@string/widget_config_title"
+            android:theme="@style/Theme.MessagesApp">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE" />
+            </intent-filter>
+        </activity>
+
+        <!-- Слежение за SMS-провайдером, пока виджет есть на экране. -->
+        <service
+            android:name=".presentation.widget.WidgetContentUpdateService"
+            android:exported="true"
+            android:permission="android.permission.BIND_JOB_SERVICE" />
+
+        <!-- Возвращает задачу слежения после перезагрузки. -->
+        <receiver
+            android:name=".presentation.widget.WidgetBootReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+
+        <!-- Плитка быстрых настроек «Новое сообщение». -->
+        <service
+            android:name=".presentation.shortcuts.NewMessageTileService"
+            android:exported="true"
+            android:icon="@drawable/ic_shortcut_message"
+            android:label="@string/tile_new_message"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+        </service>
+
+        <!-- Быстрый ответ из уведомлений и гарнитур. Обязателен для роли SMS-приложения. -->
+        <service
+            android:name=".presentation.incoming.HeadlessSmsSendService"
+            android:exported="true"
+            android:permission="android.permission.SEND_RESPOND_VIA_MESSAGE">
+            <intent-filter>
+                <action android:name="android.intent.action.RESPOND_VIA_MESSAGE" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+
+                <data android:scheme="sms" />
+                <data android:scheme="smsto" />
+                <data android:scheme="mms" />
+                <data android:scheme="mmsto" />
+            </intent-filter>
+        </service>
+            <receiver
+            android:name=".presentation.retention.RetentionReceiver"
+            android:exported="false" />
+
+        <!-- Будильник автобэкапа: JSON в выбранную папку SAF. -->
+        <receiver
+            android:name=".presentation.backup.AutoBackupReceiver"
+            android:exported="false" />
     </application>
 
 </manifest>
