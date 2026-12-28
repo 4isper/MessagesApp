@@ -117,7 +117,7 @@ MessagesApp/
 - **Data** — threads from `content://mms-sms/conversations?simple=true`, messages from `content://sms` and `content://mms` (including `mms/<id>/addr` and `mms/<id>/part`), contact names and photos from `PhoneLookup` (no contact copies).
 - **MMS** — PDU codec vendored from AOSP Messaging `mmslib` (Apache 2.0, see [NOTICE](NOTICE)) with the package renamed and a `PduComposer` fix (`Message-Size` written as a plain Long-integer). Sending and downloading are delegated to the system `MmsService` through `SmsManager.sendMultimediaMessage` / `downloadMultimediaMessage`; the app keeps a temporary outbox row, the PDU file and retry state in private storage and reconciles them in `MmsSentReceiver`.
 - **Quality gates** — Detekt + ktlint on every module and a `checkArchitecture` task that fails the build on a module boundary import.
-- **Tests** — JVM tests on every module: `:domain` use cases, `:data` Robolectric tests with a fake `ContentProvider` (provider I/O, MMS codec, PDU fuzzing, persistence, import/export, backup rotation), `:app` ViewModel and Compose UI tests (chat, settings, folders, forwarding, export, trash, media, hardware shortcuts), locale smoke tests for every shipped language, and `@Preview`s.
+- **Tests** — JVM tests on every module: `:domain` use cases, `:data` Robolectric tests with a fake `ContentProvider` (provider I/O, MMS codec, PDU fuzzing, persistence, import/export, backup rotation), `:app` ViewModel and Compose UI tests (chat, settings, folders, forwarding, export, trash, media, hardware shortcuts), locale smoke tests for every shipped language, and `@Preview`s. On-device instrumented tests in `:app` (`androidTest`) drive the real Telephony provider and preferences: archive, batch archive and delete undo return conversations on screen, a new incoming SMS from an unknown number appears at the top of the list; the tests grant the SMS role and permissions themselves.
 - **Baseline profile** — committed `baseline-prof.txt` and `startup-prof.txt` cover cold start into the conversation list and opening/scrolling a chat; embedded into the release APK as `assets/dexopt/baseline.prof`.
 
 ---
@@ -168,6 +168,7 @@ Requires JDK 21 and the Android SDK for `compileSdk` 37.
 ```bash
 ./gradlew :app:assembleDebug                     # debug APK
 ./gradlew test                                   # unit tests: domain + data + app
+./gradlew :app:connectedDebugAndroidTest         # instrumented tests on a connected device/emulator
 ./gradlew detekt ktlintCheck                     # static analysis, all modules
 ./gradlew checkArchitecture                      # module boundaries, by imports
 ./gradlew :app:lintDebug                         # Android lint (MissingTranslation is an error)
