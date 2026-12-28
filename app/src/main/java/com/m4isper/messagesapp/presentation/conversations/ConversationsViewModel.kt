@@ -59,6 +59,7 @@ import kotlinx.coroutines.flow.catch
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.flatMapLatest
 import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.flow.onEach
 import kotlinx.coroutines.flow.onStart
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
@@ -73,12 +74,13 @@ sealed interface ConversationsEvent {
     data object DeleteFailed : ConversationsEvent
 
     data class Archived(
-        val threadId: Long,
+        val threadIds: Set<Long>,
     ) : ConversationsEvent
 
     /** Адреса всех участников: отмена блокировки снимает её со всех сразу. */
     data class Blocked(
         val addresses: List<String>,
+        val threadId: Long,
     ) : ConversationsEvent
 }
 
@@ -103,6 +105,8 @@ data class ConversationsUiState(
     val selectedFolderId: String? = null,
     /** Число непрочитанных чатов в каждой папке (нулевые не входят). */
     val folderCounts: Map<String, Int> = emptyMap(),
+    /** Диалоги, восстановленные отменой: список должен показать их на экране. */
+    val revealThreadIds: Set<Long> = emptySet(),
 )
 
 private data class ConversationFilterInput(
@@ -111,6 +115,12 @@ private data class ConversationFilterInput(
     val folders: ChatFolders,
     val folderId: String?,
     val starredThreadIds: Set<Long>,
+)
+
+private data class ConversationTransient(
+    val event: ConversationsEvent?,
+    val window: DeleteWindow?,
+    val revealThreadIds: Set<Long>,
 )
 
 @OptIn(ExperimentalCoroutinesApi::class)
@@ -156,6 +166,7 @@ class ConversationsViewModel(
     private val query = MutableStateFlow("")
     private val refreshTrigger = MutableStateFlow(0)
     private val event = MutableStateFlow<ConversationsEvent?>(null)
+    private val reveal = MutableStateFlow<Set<Long>>(emptySet())
     private val snoozeController =
         ConversationSnoozeController(
             viewModelScope,
@@ -175,6 +186,10 @@ class ConversationsViewModel(
     private val conversations: Flow<Loadable<ConversationList>> =
         refreshTrigger.flatMapLatest {
             observeConversationList()
+                // Пока открыт поиск, результаты по сообщениям пересчитываются вслед за
+                // провайдером: удалённый или изменённый чат не должен оставлять мёртвые
+                // совпадения в секции «Сообщения».
+                .onEach { if (query.value.isNotBlank()) scheduleSearch(query.value.trim()) }
                 .map<ConversationList, Loadable<ConversationList>> { list ->
                     loadedOnce.set(true)
                     Loadable.Content(list)
@@ -208,14 +223,20 @@ class ConversationsViewModel(
             ConversationFilterInput(text, activeFilter, folders, folderId, starred)
         }
 
+    private val transient: Flow<ConversationTransient> =
+        combine(event, pendingDelete.window, reveal) { pendingEvent, window, revealIds ->
+            ConversationTransient(pendingEvent, window, revealIds)
+        }
+
     val uiState: StateFlow<ConversationsUiState> =
         combine(
             conversations,
             filterInput,
-            event,
-            pendingDelete.window,
+            transient,
             observeDrafts(),
-        ) { content, input, pendingEvent, window, drafts ->
+        ) { content, input, transientState, drafts ->
+            val pendingEvent = transientState.event
+            val window = transientState.window
             // Удаляемый диалог скрыт, пока открыто окно отмены: провайдер ещё не тронут.
             val pendingIds = window?.threadIds.orEmpty()
             val loaded = (content as? Loadable.Content)?.data
@@ -254,6 +275,7 @@ class ConversationsViewModel(
                 chatFolders = currentFolders,
                 selectedFolderId = selectedFolderId,
                 folderCounts = folderUnreadCounts(searched, currentFolders),
+                revealThreadIds = transientState.revealThreadIds,
             )
         }.combine(searchHits) { state, hits ->
             // Совпадения из закрытых чатов не должны всплывать в поиске по списку.
@@ -265,10 +287,14 @@ class ConversationsViewModel(
                     .map { it.threadId }
                     .toSet()
             val folderThreads = parseSearchQuery(state.query).folderThreadIds(state.chatFolders)
+            // Удаляемый диалог скрыт окном отмены: его совпадения тоже прячем до отмены или коммита.
+            val pendingIds = state.deleteWindow?.threadIds.orEmpty()
             state.copy(
                 searchHits =
                     hits.filter { hit ->
-                        hit.threadId !in lockedIds && (folderThreads == null || hit.threadId in folderThreads)
+                        hit.threadId !in lockedIds &&
+                            hit.threadId !in pendingIds &&
+                            (folderThreads == null || hit.threadId in folderThreads)
                     },
             )
         }.combine(contacts) { state, list -> state.copy(contacts = list) }
@@ -365,12 +391,19 @@ class ConversationsViewModel(
 
     fun onQueryChange(value: String) {
         query.value = value
-        searchJob?.cancel()
         val trimmed = value.trim()
         if (trimmed.isEmpty()) {
+            searchJob?.cancel()
+            searchJob = null
             searchHits.value = emptyList()
             return
         }
+        scheduleSearch(trimmed)
+    }
+
+    /** Перезапускает полнотекстовый поиск по текущему запросу (с дебаунсом). */
+    private fun scheduleSearch(trimmed: String) {
+        searchJob?.cancel()
         searchJob =
             viewModelScope.launch {
                 delay(SEARCH_DEBOUNCE_MS)
@@ -433,18 +466,22 @@ class ConversationsViewModel(
 
     /** Ставит диалог в очередь удаления: снекбар с «Отменить» открывает окно отмены. */
     fun deleteConversation(threadId: Long) {
-        pendingDelete.stage(threadId)
-        event.value = ConversationsEvent.Deleted(threadId)
+        if (pendingDelete.stage(threadId)) event.value = ConversationsEvent.Deleted(threadId)
     }
 
     /** Отмена обратимого действия из снекбара: удаление, архивация или блокировка. */
     fun undo(event: ConversationsEvent) {
         when (event) {
-            is ConversationsEvent.Deleted -> pendingDelete.undo()
-            is ConversationsEvent.Archived -> undoArchive(event.threadId)
-            is ConversationsEvent.Blocked -> undoBlock(event.addresses)
+            is ConversationsEvent.Deleted -> reveal.value = pendingDelete.undo()
+            is ConversationsEvent.Archived -> undoArchive(event.threadIds)
+            is ConversationsEvent.Blocked -> undoBlock(event.addresses, event.threadId)
             ConversationsEvent.DeleteFailed -> Unit
         }
+    }
+
+    /** Список прокрутил восстановленный отменой диалог в зону видимости. */
+    fun onRevealHandled() {
+        reveal.value = emptySet()
     }
 
     fun deleteWindowClosed() {
@@ -454,14 +491,13 @@ class ConversationsViewModel(
     /** Пакетное удаление из режима выбора: одно окно отмены на все выбранные диалоги. */
     fun deleteConversations(threadIds: Set<Long>) {
         if (threadIds.isEmpty()) return
-        threadIds.forEach(pendingDelete::stage)
-        event.value = ConversationsEvent.Deleted(threadIds.first())
+        val staged = threadIds.filter(pendingDelete::stage)
+        if (staged.isNotEmpty()) event.value = ConversationsEvent.Deleted(staged.first())
     }
 
+    /** Пакетная архивация из режима выбора: одно событие и одна отмена на все диалоги. */
     fun archiveConversations(threadIds: Set<Long>) {
-        viewModelScope.launch {
-            threadIds.forEach { id -> setConversationArchived(id, archived = true) }
-        }
+        archiveThreads(threadIds)
     }
 
     /** Пакетно закрепляет или открепляет выбранные диалоги. */
@@ -491,15 +527,22 @@ class ConversationsViewModel(
     }
 
     fun archiveConversation(threadId: Long) {
+        archiveThreads(setOf(threadId))
+    }
+
+    private fun archiveThreads(threadIds: Set<Long>) {
+        if (threadIds.isEmpty()) return
         viewModelScope.launch {
-            setConversationArchived(threadId, archived = true)
-            event.value = ConversationsEvent.Archived(threadId)
+            threadIds.forEach { id -> setConversationArchived(id, archived = true) }
+            event.value = ConversationsEvent.Archived(threadIds)
         }
     }
 
-    private fun undoArchive(threadId: Long) {
+    private fun undoArchive(threadIds: Set<Long>) {
+        if (threadIds.isEmpty()) return
         viewModelScope.launch {
-            setConversationArchived(threadId, archived = false)
+            threadIds.forEach { id -> setConversationArchived(id, archived = false) }
+            reveal.value = threadIds
         }
     }
 
@@ -507,13 +550,17 @@ class ConversationsViewModel(
         viewModelScope.launch {
             blockConversationUseCase(conversation)
             val addresses = conversation.participants.map { it.address }.filter { it.isNotBlank() }
-            event.value = ConversationsEvent.Blocked(addresses)
+            event.value = ConversationsEvent.Blocked(addresses, conversation.threadId)
         }
     }
 
-    private fun undoBlock(addresses: List<String>) {
+    private fun undoBlock(
+        addresses: List<String>,
+        threadId: Long,
+    ) {
         viewModelScope.launch {
             addresses.forEach { address -> unblockAddress(address) }
+            reveal.value = setOf(threadId)
         }
     }
 

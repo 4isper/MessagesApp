@@ -136,5 +136,13 @@ class LockedViewModelTest {
             runCurrent()
             val restored = viewModel.uiState.value.content as Loadable.Content
             assertEquals(listOf(1L), restored.data.map { it.threadId })
+            assertEquals(setOf(1L), viewModel.uiState.value.revealThreadIds)
+
+            viewModel.onRevealHandled()
+            runCurrent()
+            assertTrue(
+                viewModel.uiState.value.revealThreadIds
+                    .isEmpty(),
+            )
         }
 }

@@ -24,6 +24,7 @@ import com.m4isper.messagesapp.domain.model.MmsAttachmentLoad
 import com.m4isper.messagesapp.domain.model.MmsQuality
 import com.m4isper.messagesapp.domain.model.MmsSendOutcome
 import com.m4isper.messagesapp.domain.model.MmsSendRequest
+import com.m4isper.messagesapp.domain.model.PhoneContact
 import com.m4isper.messagesapp.domain.model.ScheduledMessage
 import com.m4isper.messagesapp.domain.model.SearchMessageHit
 import com.m4isper.messagesapp.domain.model.SendMessageResult
@@ -38,6 +39,7 @@ import com.m4isper.messagesapp.domain.repository.AutoBackupStorage
 import com.m4isper.messagesapp.domain.repository.BlockStore
 import com.m4isper.messagesapp.domain.repository.ChatFolderStore
 import com.m4isper.messagesapp.domain.repository.ContactCardRepository
+import com.m4isper.messagesapp.domain.repository.ContactsRepository
 import com.m4isper.messagesapp.domain.repository.ConversationCustomizationStore
 import com.m4isper.messagesapp.domain.repository.ConversationFlagsStore
 import com.m4isper.messagesapp.domain.repository.ConversationRepository
@@ -48,6 +50,7 @@ import com.m4isper.messagesapp.domain.repository.MessageSender
 import com.m4isper.messagesapp.domain.repository.MmsAttachmentLoader
 import com.m4isper.messagesapp.domain.repository.MmsSender
 import com.m4isper.messagesapp.domain.repository.PinnedMessageStore
+import com.m4isper.messagesapp.domain.repository.SavedSearchStore
 import com.m4isper.messagesapp.domain.repository.ScheduledMessageStore
 import com.m4isper.messagesapp.domain.repository.SecurityStore
 import com.m4isper.messagesapp.domain.repository.SettingsStore
@@ -244,9 +247,11 @@ class FakeConversationRepository : ConversationRepository {
         return importResult ?: ImportWriteResult(imported = messages.size, duplicates = 0, failed = 0)
     }
 
+    var deleteResult: Boolean = true
+
     override suspend fun deleteConversation(threadId: Long): Boolean {
         deletedThreads += threadId
-        return true
+        return deleteResult
     }
 
     var existingThreadIds: Set<Long> = emptySet()
@@ -907,6 +912,31 @@ class FakeSecurityStore : SecurityStore {
 
     override suspend fun setHideNotificationPreviews(enabled: Boolean) {
         state.value = state.value.copy(hideNotificationPreviews = enabled)
+    }
+}
+
+class FakeSavedSearchStore : SavedSearchStore {
+    val state = MutableStateFlow<List<String>>(emptyList())
+
+    override fun observeSavedSearches(): Flow<List<String>> = state
+
+    override suspend fun add(query: String) {
+        val trimmed = query.trim()
+        if (trimmed.isNotEmpty() && trimmed !in state.value) state.value = state.value + trimmed
+    }
+
+    override suspend fun remove(query: String) {
+        state.value = state.value - query
+    }
+}
+
+class FakeContactsRepository : ContactsRepository {
+    var contacts: List<PhoneContact> = emptyList()
+    var error: Exception? = null
+
+    override suspend fun loadContacts(): List<PhoneContact> {
+        error?.let { throw it }
+        return contacts
     }
 }
 

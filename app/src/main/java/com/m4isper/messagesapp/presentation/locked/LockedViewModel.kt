@@ -46,6 +46,14 @@ data class LockedUiState(
     val biometricsEnabled: Boolean = false,
     val event: LockedEvent? = null,
     val deleteWindow: DeleteWindow? = null,
+    /** Диалоги, восстановленные отменой удаления: список должен показать их на экране. */
+    val revealThreadIds: Set<Long> = emptySet(),
+)
+
+private data class LockedTransient(
+    val event: LockedEvent?,
+    val window: DeleteWindow?,
+    val revealThreadIds: Set<Long>,
 )
 
 @Inject
@@ -59,6 +67,7 @@ class LockedViewModel(
     private val session: ChatLockSession,
 ) : ViewModel() {
     private val event = MutableStateFlow<LockedEvent?>(null)
+    private val reveal = MutableStateFlow<Set<Long>>(emptySet())
     private val pendingDelete =
         PendingDelete(
             scope = viewModelScope,
@@ -73,8 +82,10 @@ class LockedViewModel(
             }.onStart { emit(Loadable.Loading) }
             .catch { emit(Loadable.Error(it)) }
 
-    private val transient: Flow<Pair<LockedEvent?, DeleteWindow?>> =
-        combine(event, pendingDelete.window) { pendingEvent, window -> pendingEvent to window }
+    private val transient: Flow<LockedTransient> =
+        combine(event, pendingDelete.window, reveal) { pendingEvent, window, revealIds ->
+            LockedTransient(pendingEvent, window, revealIds)
+        }
 
     val uiState: StateFlow<LockedUiState> =
         combine(
@@ -83,8 +94,9 @@ class LockedViewModel(
             session.lockedListUnlocked,
             observeDrafts(),
             transient,
-        ) { content, security, unlocked, drafts, eventAndWindow ->
-            val (pendingEvent, window) = eventAndWindow
+        ) { content, security, unlocked, drafts, transientState ->
+            val pendingEvent = transientState.event
+            val window = transientState.window
             val pendingIds = window?.threadIds.orEmpty()
             val visible =
                 if (content is Loadable.Content) {
@@ -103,6 +115,7 @@ class LockedViewModel(
                 biometricsEnabled = security.appLockBiometrics,
                 event = pendingEvent,
                 deleteWindow = window,
+                revealThreadIds = transientState.revealThreadIds,
             )
         }.stateIn(
             scope = viewModelScope,
@@ -117,12 +130,16 @@ class LockedViewModel(
 
     /** Скрывает диалог сразу и запускает окно отмены: провайдер чистится по таймеру. */
     fun deleteConversation(threadId: Long) {
-        pendingDelete.stage(threadId)
-        event.value = LockedEvent.Deleted(threadId)
+        if (pendingDelete.stage(threadId)) event.value = LockedEvent.Deleted(threadId)
     }
 
     fun undoDelete() {
-        pendingDelete.undo()
+        reveal.value = pendingDelete.undo()
+    }
+
+    /** Список прокрутил восстановленный отменой диалог в зону видимости. */
+    fun onRevealHandled() {
+        reveal.value = emptySet()
     }
 
     fun deleteWindowClosed() {

@@ -241,6 +241,7 @@ fun ConversationsScreen(
         onOpenTrash = onOpenTrash,
         onFilterChange = viewModel::setFilter,
         onFolderFilterChange = viewModel::setFolderFilter,
+        onRevealHandled = viewModel::onRevealHandled,
         modifier = modifier,
     )
 
@@ -397,6 +398,7 @@ private fun ConversationsEventEffect(
     val deletedText = stringResource(R.string.conversations_deleted)
     val deleteFailedText = stringResource(R.string.conversations_delete_failed)
     val archivedText = stringResource(R.string.conversations_archived)
+    val archivedManyTemplate = stringResource(R.string.conversations_archived_many)
     val blockedText = stringResource(R.string.conversations_blocked)
     val undoText = stringResource(R.string.action_undo)
     val currentEvent by rememberUpdatedState(event)
@@ -412,7 +414,12 @@ private fun ConversationsEventEffect(
                     when (pending) {
                         is ConversationsEvent.Deleted -> deletedText
                         ConversationsEvent.DeleteFailed -> deleteFailedText
-                        is ConversationsEvent.Archived -> archivedText
+                        is ConversationsEvent.Archived ->
+                            if (pending.threadIds.size == 1) {
+                                archivedText
+                            } else {
+                                archivedManyTemplate.format(pending.threadIds.size)
+                            }
                         is ConversationsEvent.Blocked -> blockedText
                     }
                 if (pending is ConversationsEvent.Deleted) IncomingSmsNotifier.cancel(context, pending.threadId)
@@ -492,6 +499,7 @@ private fun ConversationsScaffold(
     onOpenTrash: () -> Unit,
     onFilterChange: (ConversationFilter) -> Unit,
     onFolderFilterChange: (String?) -> Unit,
+    onRevealHandled: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
     val spacing = LocalSpacing.current
@@ -724,6 +732,8 @@ private fun ConversationsScaffold(
                                     onTogglePin = onTogglePinRequest,
                                     onToggleMute = onToggleMuteRequest,
                                     bottomPadding = innerPadding.calculateBottomPadding() + spacing.fabClearance,
+                                    revealThreadIds = uiState.revealThreadIds,
+                                    onRevealHandled = onRevealHandled,
                                 )
                             content.data.active.isEmpty() &&
                                 (uiState.filter != ConversationFilter.ALL || uiState.selectedFolderId != null) ->
@@ -759,6 +769,8 @@ private fun ConversationsScaffold(
                                         selectedIds = if (id in selectedIds) selectedIds - id else selectedIds + id
                                     },
                                     bottomPadding = innerPadding.calculateBottomPadding() + spacing.fabClearance,
+                                    revealThreadIds = uiState.revealThreadIds,
+                                    onRevealHandled = onRevealHandled,
                                 )
                         }
                     }

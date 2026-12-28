@@ -4,6 +4,7 @@ import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
@@ -16,6 +17,17 @@ import com.m4isper.messagesapp.domain.conversations.parseSearchQuery
 import com.m4isper.messagesapp.domain.model.ConversationSummary
 import com.m4isper.messagesapp.domain.model.SearchMessageHit
 import com.m4isper.messagesapp.ui.theme.LocalSpacing
+
+/** Позиция чата в LazyColumn с учётом секции найденных сообщений над списком диалогов. */
+private fun conversationItemIndex(
+    conversations: List<ConversationSummary>,
+    hitsCount: Int,
+    threadIds: Set<Long>,
+): Int {
+    val position = conversations.indexOfFirst { conversation -> conversation.threadId in threadIds }
+    if (position < 0) return -1
+    return position + if (hitsCount > 0) hitsCount + 1 else 0
+}
 
 /**
  * Список диалогов карточками. Общий для основного списка и архива:
@@ -45,10 +57,18 @@ fun ConversationList(
     hits: List<SearchMessageHit> = emptyList(),
     hitsQuery: String = "",
     onOpenHit: ((SearchMessageHit) -> Unit)? = null,
+    revealThreadIds: Set<Long> = emptySet(),
+    onRevealHandled: () -> Unit = {},
 ) {
     val spacing = LocalSpacing.current
     val highlightQuery = remember(hitsQuery) { parseSearchQuery(hitsQuery).text }
+    val listState = rememberLazyListState()
+    RevealRestoredItem(listState, revealThreadIds, onRevealHandled) { ids ->
+        conversationItemIndex(conversations, hits.size, ids)
+    }
+    KeepNewTopConversationsVisible(listState, conversations)
     LazyColumn(
+        state = listState,
         modifier = modifier.fillMaxSize().testTag(testTag),
         contentPadding = PaddingValues(top = spacing.xs, bottom = bottomPadding),
     ) {

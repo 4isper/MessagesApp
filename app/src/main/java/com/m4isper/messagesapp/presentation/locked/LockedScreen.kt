@@ -142,6 +142,8 @@ fun LockedScreen(
                             },
                             bottomPadding = innerPadding.calculateBottomPadding() + spacing.m,
                             testTag = "locked_list",
+                            revealThreadIds = uiState.revealThreadIds,
+                            onRevealHandled = viewModel::onRevealHandled,
                         )
                     }
             }

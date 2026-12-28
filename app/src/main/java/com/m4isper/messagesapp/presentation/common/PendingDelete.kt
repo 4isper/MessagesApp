@@ -31,12 +31,17 @@ class PendingDelete(
     val window: StateFlow<DeleteWindow?> = _window.asStateFlow()
     private var job: Job? = null
 
-    /** Ставит диалог в очередь удаления; повторный вызов добавляет его в то же окно. */
-    fun stage(threadId: Long) {
-        if (_window.value?.closing == true) return
+    /**
+     * Ставит диалог в очередь удаления; повторный вызов добавляет его в то же окно.
+     * Пока идёт коммит (`closing`), окно уже не принимает диалоги — возвращаем `false`,
+     * чтобы экран не показывал снекбар «Удалено» для несостоявшегося удаления.
+     */
+    fun stage(threadId: Long): Boolean {
+        if (_window.value?.closing == true) return false
         job?.cancel()
         _window.value = DeleteWindow(threadIds = _window.value?.threadIds.orEmpty() + threadId)
         job = scope.launch { commitAfterTimeout() }
+        return true
     }
 
     private suspend fun commitAfterTimeout() {
@@ -48,12 +53,17 @@ class PendingDelete(
         if (failure) onFailure()
     }
 
-    /** Отменяет удаление: диалоги возвращаются в список. После коммита — no-op. */
-    fun undo() {
-        if (_window.value?.closing == true) return
+    /**
+     * Отменяет удаление: диалоги возвращаются в список. После коммита — no-op.
+     * Возвращает восстановленные id, чтобы экран мог прокрутить к ним список.
+     */
+    fun undo(): Set<Long> {
+        if (_window.value?.closing == true) return emptySet()
+        val restored = _window.value?.threadIds.orEmpty()
         job?.cancel()
         job = null
         _window.value = null
+        return restored
     }
 
     /** Окно закрыто (снекбар погашен) — сбрасываем состояние. */

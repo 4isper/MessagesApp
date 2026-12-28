@@ -131,6 +131,50 @@ class PendingDeleteTest {
         }
 
     @Test
+    fun `undo returns every restored thread id`() =
+        runTest {
+            val pending = PendingDelete(this, { true }, {})
+            pending.stage(7L)
+            pending.stage(8L)
+            runCurrent()
+
+            assertEquals(setOf(7L, 8L), pending.undo())
+            assertNull(pending.window.value)
+        }
+
+    @Test
+    fun `undo after commit restores nothing`() =
+        runTest {
+            val pending = PendingDelete(this, { true }, {})
+            pending.stage(7L)
+            advanceTimeBy(UNDO_TIMEOUT_MILLIS + 1)
+            runCurrent()
+
+            assertTrue(pending.undo().isEmpty())
+        }
+
+    @Test
+    fun `stage is rejected while the window is committing`() =
+        runTest {
+            val deleted = mutableListOf<Long>()
+            val pending =
+                PendingDelete(this, { id ->
+                    deleted += id
+                    true
+                }, {})
+            pending.stage(7L)
+            advanceTimeBy(UNDO_TIMEOUT_MILLIS + 1)
+            runCurrent()
+
+            assertEquals(false, pending.stage(8L))
+            advanceTimeBy(UNDO_TIMEOUT_MILLIS + 1)
+            runCurrent()
+
+            assertEquals(DeleteWindow(closing = true), pending.window.value)
+            assertEquals(listOf(7L), deleted)
+        }
+
+    @Test
     fun `clear cancels pending deletion when the screen goes away`() =
         runTest {
             val deleted = mutableListOf<Long>()

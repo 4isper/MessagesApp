@@ -199,6 +199,8 @@ fun ArchiveScreen(
                     viewModel.deleteConversation(conversation.threadId)
                 },
                 onUnarchive = { conversation -> viewModel.unarchive(conversation.threadId) },
+                revealThreadIds = uiState.revealThreadIds,
+                onRevealHandled = viewModel::onRevealHandled,
                 selectionMode = selectionMode,
                 selectedIds = selectedIds,
                 onToggleSelected = { conversation ->
@@ -271,6 +273,8 @@ private data class ArchiveActions(
     val onDeleteRequest: (ConversationSummary) -> Unit,
     val onSwipeDelete: (ConversationSummary) -> Unit,
     val onUnarchive: (ConversationSummary) -> Unit,
+    val revealThreadIds: Set<Long> = emptySet(),
+    val onRevealHandled: () -> Unit = {},
     val selectionMode: Boolean = false,
     val selectedIds: Set<Long> = emptySet(),
     val onToggleSelected: (ConversationSummary) -> Unit = {},
@@ -422,6 +426,8 @@ private fun ArchiveListOrEmpty(
                 hits = hits,
                 hitsQuery = query,
                 onOpenHit = actions.onOpenHit,
+                revealThreadIds = actions.revealThreadIds,
+                onRevealHandled = actions.onRevealHandled,
             )
     }
 }

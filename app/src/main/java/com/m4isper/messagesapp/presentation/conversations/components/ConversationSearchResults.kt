@@ -13,6 +13,7 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyListScope
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.MaterialTheme
@@ -42,6 +43,17 @@ import com.m4isper.messagesapp.presentation.common.format.rememberTimePattern
 import com.m4isper.messagesapp.ui.theme.LocalSpacing
 import java.time.ZoneId
 
+/** Позиция чата в общем LazyColumn поиска: над ним заголовок «Чаты» и, если есть, секция сообщений. */
+private fun searchChatItemIndex(
+    conversations: List<ConversationSummary>,
+    hitsCount: Int,
+    threadIds: Set<Long>,
+): Int {
+    val position = conversations.indexOfFirst { conversation -> conversation.threadId in threadIds }
+    if (position < 0) return -1
+    return position + if (hitsCount > 0) hitsCount + 2 else 1
+}
+
 /**
  * Результаты поиска по списку: сверху найденные по тексту сообщения с фрагментом
  * и подсветкой совпадения, ниже — диалоги, совпавшие по имени или номеру.
@@ -63,11 +75,21 @@ fun ConversationSearchResults(
     onToggleMute: (ConversationSummary) -> Unit,
     bottomPadding: Dp = 0.dp,
     modifier: Modifier = Modifier,
+    revealThreadIds: Set<Long> = emptySet(),
+    onRevealHandled: () -> Unit = {},
 ) {
     val spacing = LocalSpacing.current
     val highlightQuery = remember(query) { parseSearchQuery(query).text }
     val byThread = conversations.associateBy { conversation -> conversation.threadId }
+    val listState = rememberLazyListState()
+    // Секции идут единым списком: заголовок «Сообщения» + найденные сообщения, затем
+    // заголовок «Чаты» + строки диалогов. Позиция восстановленного чата считается с
+    // учётом обеих секций, чтобы прокрутка попала точно в него.
+    RevealRestoredItem(listState, revealThreadIds, onRevealHandled) { ids ->
+        searchChatItemIndex(conversations, hits.size, ids)
+    }
     LazyColumn(
+        state = listState,
         modifier = modifier.fillMaxSize().testTag("search_results"),
         contentPadding = PaddingValues(top = spacing.xs, bottom = bottomPadding),
     ) {

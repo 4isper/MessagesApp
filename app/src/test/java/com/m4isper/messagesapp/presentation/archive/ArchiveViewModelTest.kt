@@ -29,6 +29,7 @@ import kotlinx.coroutines.test.TestScope
 import kotlinx.coroutines.test.UnconfinedTestDispatcher
 import kotlinx.coroutines.test.advanceUntilIdle
 import kotlinx.coroutines.test.resetMain
+import kotlinx.coroutines.test.runCurrent
 import kotlinx.coroutines.test.runTest
 import kotlinx.coroutines.test.setMain
 import org.junit.After
@@ -230,5 +231,91 @@ class ArchiveViewModelTest {
             viewModel.deleteConversations(setOf(3L))
             advanceUntilIdle()
             assertTrue(conversations.deletedThreads.contains(3L))
+        }
+
+    @Test
+    fun `undo delete in archive restores rows and requests reveal`() =
+        runTest {
+            conversations.conversations.value =
+                listOf(
+                    summary(1L, "Анна", "Привет", 300L),
+                    summary(2L, "Борис", "Дела", 200L),
+                    summary(3L, "Работа", "Отчёт", 100L),
+                )
+            archive.archived.value = setOf(1L, 2L)
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            advanceUntilIdle()
+
+            viewModel.deleteConversations(setOf(1L, 2L))
+            runCurrent()
+            assertTrue(viewModel.visibleIds().isEmpty())
+            assertTrue(conversations.deletedThreads.isEmpty())
+
+            viewModel.undoDelete()
+            runCurrent()
+            assertEquals(listOf(1L, 2L), viewModel.visibleIds())
+            assertEquals(setOf(1L, 2L), viewModel.uiState.value.revealThreadIds)
+            assertTrue(conversations.deletedThreads.isEmpty())
+
+            viewModel.onRevealHandled()
+            advanceUntilIdle()
+            assertTrue(
+                viewModel.uiState.value.revealThreadIds
+                    .isEmpty(),
+            )
+        }
+
+    @Test
+    fun `archive search hides hits of a chat pending deletion and refreshes after provider change`() =
+        runTest {
+            conversations.conversations.value =
+                listOf(
+                    summary(1L, "Анна", "Привет", 300L),
+                    summary(2L, "Борис", "Дела", 200L),
+                    summary(3L, "Работа", "Отчёт", 100L),
+                )
+            archive.archived.value = setOf(1L, 2L, 3L)
+            conversations.searchResult =
+                listOf(
+                    SearchMessageHit(3L, "sms-30", "+79990003", "Работа", 100L),
+                    SearchMessageHit(2L, "sms-20", "+79990002", "Борис", 200L),
+                )
+            val viewModel = createViewModel()
+            collectState(viewModel)
+            advanceUntilIdle()
+            viewModel.setQuery("Отчёт")
+            advanceUntilIdle()
+            assertEquals(
+                listOf(3L, 2L),
+                viewModel.uiState.value.searchHits
+                    .map { it.threadId },
+            )
+
+            viewModel.deleteConversation(3L)
+            runCurrent()
+            assertEquals(
+                listOf(2L),
+                viewModel.uiState.value.searchHits
+                    .map { it.threadId },
+            )
+
+            viewModel.undoDelete()
+            runCurrent()
+            assertEquals(
+                listOf(3L, 2L),
+                viewModel.uiState.value.searchHits
+                    .map { it.threadId },
+            )
+
+            // После коммита удаления провайдер отдаёт новый список — поиск пересчитывается.
+            conversations.searchResult = listOf(SearchMessageHit(2L, "sms-20", "+79990002", "Борис", 200L))
+            conversations.conversations.value = conversations.conversations.value.filterNot { it.threadId == 3L }
+            advanceUntilIdle()
+            assertEquals(
+                listOf(2L),
+                viewModel.uiState.value.searchHits
+                    .map { it.threadId },
+            )
         }
 }

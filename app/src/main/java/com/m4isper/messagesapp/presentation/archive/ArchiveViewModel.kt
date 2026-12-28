@@ -36,6 +36,7 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.catch
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.flow.onEach
 import kotlinx.coroutines.flow.onStart
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
@@ -57,6 +58,14 @@ data class ArchiveUiState(
     val folderCounts: Map<String, Int> = emptyMap(),
     val query: String = "",
     val searchHits: List<SearchMessageHit> = emptyList(),
+    /** Диалоги, восстановленные отменой удаления: список должен показать их на экране. */
+    val revealThreadIds: Set<Long> = emptySet(),
+)
+
+private data class ArchiveTransient(
+    val event: ArchiveEvent?,
+    val window: DeleteWindow?,
+    val revealThreadIds: Set<Long>,
 )
 
 private data class ArchiveFolderInput(
@@ -90,6 +99,7 @@ class ArchiveViewModel(
     private val event = MutableStateFlow<ArchiveEvent?>(null)
     private val selectedFolder = MutableStateFlow<String?>(null)
     private val query = MutableStateFlow("")
+    private val reveal = MutableStateFlow<Set<Long>>(emptySet())
     private val searchHits = MutableStateFlow<List<SearchMessageHit>>(emptyList())
     private var searchJob: Job? = null
     private val pendingDelete =
@@ -101,6 +111,9 @@ class ArchiveViewModel(
 
     private val archived: Flow<Loadable<List<ConversationSummary>>> =
         observeConversationList()
+            // Результаты поиска по архиву пересчитываются вслед за провайдером, чтобы
+            // удалённые или изменённые чаты не оставляли устаревших совпадений.
+            .onEach { if (query.value.isNotBlank()) scheduleSearch(query.value.trim()) }
             .map<ConversationList, Loadable<List<ConversationSummary>>> { Loadable.Content(it.archived) }
             .onStart { emit(Loadable.Loading) }
             .catch { emit(Loadable.Error(it)) }
@@ -125,14 +138,20 @@ class ArchiveViewModel(
             ArchiveFilterInput(folder.folders, folder.folderId, folder.starredThreadIds, raw, hits)
         }
 
+    private val transient: Flow<ArchiveTransient> =
+        combine(event, pendingDelete.window, reveal) { pendingEvent, window, revealIds ->
+            ArchiveTransient(pendingEvent, window, revealIds)
+        }
+
     val uiState: StateFlow<ArchiveUiState> =
         combine(
             archived,
-            event,
-            pendingDelete.window,
+            transient,
             observeDrafts(),
             filterInput,
-        ) { content, pendingEvent, window, drafts, input ->
+        ) { content, transientState, drafts, input ->
+            val pendingEvent = transientState.event
+            val window = transientState.window
             val pendingIds = window?.threadIds.orEmpty()
             val selectedFolderId =
                 input.folderId?.takeIf { id -> input.folders.folders.any { folder -> folder.id == id } }
@@ -159,6 +178,7 @@ class ArchiveViewModel(
                 folderCounts = folderCounts,
                 query = input.query,
                 searchHits = visibleHits,
+                revealThreadIds = transientState.revealThreadIds,
             )
         }.stateIn(
             scope = viewModelScope,
@@ -177,12 +197,19 @@ class ArchiveViewModel(
     /** Строка поиска по архиву: фильтр диалогов и полнотекстовый поиск по их сообщениям. */
     fun setQuery(value: String) {
         query.value = value
-        searchJob?.cancel()
         val trimmed = value.trim()
         if (trimmed.isEmpty()) {
+            searchJob?.cancel()
+            searchJob = null
             searchHits.value = emptyList()
             return
         }
+        scheduleSearch(trimmed)
+    }
+
+    /** Перезапускает поиск по архиву для текущего запроса (с дебаунсом). */
+    private fun scheduleSearch(trimmed: String) {
+        searchJob?.cancel()
         searchJob =
             viewModelScope.launch {
                 delay(SEARCH_DEBOUNCE_MS)
@@ -235,18 +262,22 @@ class ArchiveViewModel(
     /** Пакетное удаление из архива: одно окно отмены на все выбранные чаты. */
     fun deleteConversations(threadIds: Set<Long>) {
         if (threadIds.isEmpty()) return
-        threadIds.forEach(pendingDelete::stage)
-        event.value = ArchiveEvent.Deleted(threadIds.first())
+        val staged = threadIds.filter(pendingDelete::stage)
+        if (staged.isNotEmpty()) event.value = ArchiveEvent.Deleted(staged.first())
     }
 
     /** Скрывает диалог сразу и запускает окно отмены: провайдер чистится по таймеру. */
     fun deleteConversation(threadId: Long) {
-        pendingDelete.stage(threadId)
-        event.value = ArchiveEvent.Deleted(threadId)
+        if (pendingDelete.stage(threadId)) event.value = ArchiveEvent.Deleted(threadId)
     }
 
     fun undoDelete() {
-        pendingDelete.undo()
+        reveal.value = pendingDelete.undo()
+    }
+
+    /** Список прокрутил восстановленный отменой диалог в зону видимости. */
+    fun onRevealHandled() {
+        reveal.value = emptySet()
     }
 
     fun deleteWindowClosed() {
