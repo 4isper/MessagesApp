@@ -15,7 +15,7 @@ plugins {
 // из скрипта модуля мешает configuration cache.
 val appFileName = "MessagesApp"
 
-val appVersionName = "0.1.0"
+val appVersionName = "1.0.0"
 
 fun git(vararg args: String): String =
     providers
